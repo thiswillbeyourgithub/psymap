@@ -563,6 +563,22 @@ def build() -> None:
     )
 
 
+class NoCacheHandler(http.server.SimpleHTTPRequestHandler):
+    """
+    Static file handler that makes browsers revalidate every file.
+
+    SimpleHTTPRequestHandler sends Last-Modified but no Cache-Control, so
+    browsers cache by heuristic (about 10 % of the file's age): a phone kept
+    an old style.css for hours after an update, showing the new HTML with
+    the old CSS. "no-cache" means "store, but ask before reuse": each reload
+    costs a 304 Not Modified per file, not a full download.
+    """
+
+    def end_headers(self) -> None:
+        self.send_header("Cache-Control", "no-cache")
+        super().end_headers()
+
+
 @cli.command()
 @click.option("--host", default="127.0.0.1", show_default=True, help="Address to bind (0.0.0.0 for every interface).")
 @click.option("--port", default=8000, show_default=True, help="TCP port.")
@@ -574,7 +590,7 @@ def serve(host: str, port: int, rebuild: bool) -> None:
     # The site is static: the standard library server is enough for a small
     # team; for a public deployment copy web/ (with data.jsonl) to any
     # static host instead.
-    handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(WEB_DIR))
+    handler = functools.partial(NoCacheHandler, directory=str(WEB_DIR))
     with http.server.ThreadingHTTPServer((host, port), handler) as httpd:
         logger.info(f"serving {WEB_DIR} on http://{host}:{port}/")
         httpd.serve_forever()

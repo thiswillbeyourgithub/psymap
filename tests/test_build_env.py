@@ -104,3 +104,22 @@ def test_communes_offline_fallback(local_communes, monkeypatch: pytest.MonkeyPat
     monkeypatch.setattr(build_data, "fetch_official_communes", offline)
     monkeypatch.setenv("PSYMAP_ALLOW_LOCAL_COMMUNES", "1")
     assert build_data.load_communes()["91"][0]["nom"] == "Old"
+
+
+def test_serve_sends_no_cache(tmp_path) -> None:
+    """Regression: without Cache-Control a phone kept an old style.css after
+    an update (new HTML, old CSS: blue theme and a broken top bar)."""
+    import functools
+    import http.server
+    import threading
+    import urllib.request
+
+    (tmp_path / "style.css").write_text("body{}", encoding="utf-8")
+    handler = functools.partial(build_data.NoCacheHandler, directory=str(tmp_path))
+    with http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler) as httpd:
+        threading.Thread(target=httpd.serve_forever, daemon=True).start()
+        try:
+            with urllib.request.urlopen(f"http://127.0.0.1:{httpd.server_port}/style.css") as resp:
+                assert resp.headers["Cache-Control"] == "no-cache"
+        finally:
+            httpd.shutdown()
