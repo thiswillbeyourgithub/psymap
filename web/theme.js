@@ -1,0 +1,62 @@
+/*
+ * Day / night theme, shared by every page of psymap (index.html, print.html).
+ *
+ * The palette is the purple one of the neurarium project: style.css holds the
+ * night tokens in `:root` and the day tokens in `:root[data-theme="light"]`.
+ * This script only decides which one applies and wires the sun / moon button.
+ *
+ * Decision: the visitor's last click (stored in localStorage) wins; with no
+ * stored choice the system preference (prefers-color-scheme) is followed.
+ * neurarium ignores the system preference and always starts dark, but psymap
+ * is mostly used on phones in clinics where a dark page in daylight is hard
+ * to read, so following the phone setting is the better default here.
+ *
+ * It is a classic (non-module) script loaded synchronously in <head>, so the
+ * attribute is set before the first paint: a module would run after it and
+ * the page would flash in the wrong theme.
+ */
+(function () {
+  var KEY = "psymap.theme";
+  var root = document.documentElement;
+
+  function stored() {
+    // Storage can be disabled (private mode, strict settings): no choice.
+    try {
+      var v = localStorage.getItem(KEY);
+      return v === "dark" || v === "light" ? v : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function systemTheme() {
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+
+  function apply(theme) {
+    root.setAttribute("data-theme", theme);
+  }
+
+  apply(stored() || systemTheme());
+
+  // Follow live system changes (automatic night mode) until the visitor
+  // makes an explicit choice.
+  if (window.matchMedia) {
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () {
+      if (!stored()) apply(systemTheme());
+    });
+  }
+
+  // Any element with data-theme-toggle flips the theme (the button lives in
+  // the page body, which does not exist yet when this script runs).
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest || !e.target.closest("[data-theme-toggle]")) return;
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    try {
+      localStorage.setItem(KEY, next);
+    } catch (err) {
+      // Best effort: the choice still holds until the page is reloaded.
+    }
+    apply(next);
+  });
+})();

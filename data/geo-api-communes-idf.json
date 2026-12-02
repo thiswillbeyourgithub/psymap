@@ -1,0 +1,9025 @@
+{
+ "75": [
+  {
+   "nom": "Paris 1er Arrondissement",
+   "code": "75101",
+   "codesPostaux": [
+    "75001"
+   ]
+  },
+  {
+   "nom": "Paris 2e Arrondissement",
+   "code": "75102",
+   "codesPostaux": [
+    "75002"
+   ]
+  },
+  {
+   "nom": "Paris 3e Arrondissement",
+   "code": "75103",
+   "codesPostaux": [
+    "75003"
+   ]
+  },
+  {
+   "nom": "Paris 4e Arrondissement",
+   "code": "75104",
+   "codesPostaux": [
+    "75004"
+   ]
+  },
+  {
+   "nom": "Paris 5e Arrondissement",
+   "code": "75105",
+   "codesPostaux": [
+    "75005"
+   ]
+  },
+  {
+   "nom": "Paris 6e Arrondissement",
+   "code": "75106",
+   "codesPostaux": [
+    "75006"
+   ]
+  },
+  {
+   "nom": "Paris 7e Arrondissement",
+   "code": "75107",
+   "codesPostaux": [
+    "75007"
+   ]
+  },
+  {
+   "nom": "Paris 8e Arrondissement",
+   "code": "75108",
+   "codesPostaux": [
+    "75008"
+   ]
+  },
+  {
+   "nom": "Paris 9e Arrondissement",
+   "code": "75109",
+   "codesPostaux": [
+    "75009"
+   ]
+  },
+  {
+   "nom": "Paris 10e Arrondissement",
+   "code": "75110",
+   "codesPostaux": [
+    "75010"
+   ]
+  },
+  {
+   "nom": "Paris 11e Arrondissement",
+   "code": "75111",
+   "codesPostaux": [
+    "75011"
+   ]
+  },
+  {
+   "nom": "Paris 12e Arrondissement",
+   "code": "75112",
+   "codesPostaux": [
+    "75012"
+   ]
+  },
+  {
+   "nom": "Paris 13e Arrondissement",
+   "code": "75113",
+   "codesPostaux": [
+    "75013"
+   ]
+  },
+  {
+   "nom": "Paris 14e Arrondissement",
+   "code": "75114",
+   "codesPostaux": [
+    "75014"
+   ]
+  },
+  {
+   "nom": "Paris 15e Arrondissement",
+   "code": "75115",
+   "codesPostaux": [
+    "75015"
+   ]
+  },
+  {
+   "nom": "Paris 16e Arrondissement",
+   "code": "75116",
+   "codesPostaux": [
+    "75016",
+    "75116"
+   ]
+  },
+  {
+   "nom": "Paris 17e Arrondissement",
+   "code": "75117",
+   "codesPostaux": [
+    "75017"
+   ]
+  },
+  {
+   "nom": "Paris 18e Arrondissement",
+   "code": "75118",
+   "codesPostaux": [
+    "75018"
+   ]
+  },
+  {
+   "nom": "Paris 19e Arrondissement",
+   "code": "75119",
+   "codesPostaux": [
+    "75019"
+   ]
+  },
+  {
+   "nom": "Paris 20e Arrondissement",
+   "code": "75120",
+   "codesPostaux": [
+    "75020"
+   ]
+  }
+ ],
+ "77": [
+  {
+   "nom": "Achères-la-Forêt",
+   "code": "77001",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Amillis",
+   "code": "77002",
+   "codesPostaux": [
+    "77120"
+   ]
+  },
+  {
+   "nom": "Amponville",
+   "code": "77003",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Andrezel",
+   "code": "77004",
+   "codesPostaux": [
+    "77390"
+   ]
+  },
+  {
+   "nom": "Annet-sur-Marne",
+   "code": "77005",
+   "codesPostaux": [
+    "77410"
+   ]
+  },
+  {
+   "nom": "Arbonne-la-Forêt",
+   "code": "77006",
+   "codesPostaux": [
+    "77630"
+   ]
+  },
+  {
+   "nom": "Argentières",
+   "code": "77007",
+   "codesPostaux": [
+    "77390"
+   ]
+  },
+  {
+   "nom": "Armentières-en-Brie",
+   "code": "77008",
+   "codesPostaux": [
+    "77440"
+   ]
+  },
+  {
+   "nom": "Arville",
+   "code": "77009",
+   "codesPostaux": [
+    "77890"
+   ]
+  },
+  {
+   "nom": "Aubepierre-Ozouer-le-Repos",
+   "code": "77010",
+   "codesPostaux": [
+    "77720"
+   ]
+  },
+  {
+   "nom": "Aufferville",
+   "code": "77011",
+   "codesPostaux": [
+    "77570"
+   ]
+  },
+  {
+   "nom": "Augers-en-Brie",
+   "code": "77012",
+   "codesPostaux": [
+    "77560"
+   ]
+  },
+  {
+   "nom": "Aulnoy",
+   "code": "77013",
+   "codesPostaux": [
+    "77120"
+   ]
+  },
+  {
+   "nom": "Avon",
+   "code": "77014",
+   "codesPostaux": [
+    "77210"
+   ]
+  },
+  {
+   "nom": "Baby",
+   "code": "77015",
+   "codesPostaux": [
+    "77480"
+   ]
+  },
+  {
+   "nom": "Bagneaux-sur-Loing",
+   "code": "77016",
+   "codesPostaux": [
+    "77167"
+   ]
+  },
+  {
+   "nom": "Bailly-Romainvilliers",
+   "code": "77018",
+   "codesPostaux": [
+    "77700"
+   ]
+  },
+  {
+   "nom": "Balloy",
+   "code": "77019",
+   "codesPostaux": [
+    "77118"
+   ]
+  },
+  {
+   "nom": "Bannost-Villegagnon",
+   "code": "77020",
+   "codesPostaux": [
+    "77970"
+   ]
+  },
+  {
+   "nom": "Barbey",
+   "code": "77021",
+   "codesPostaux": [
+    "77130"
+   ]
+  },
+  {
+   "nom": "Barbizon",
+   "code": "77022",
+   "codesPostaux": [
+    "77630"
+   ]
+  },
+  {
+   "nom": "Barcy",
+   "code": "77023",
+   "codesPostaux": [
+    "77910"
+   ]
+  },
+  {
+   "nom": "Bassevelle",
+   "code": "77024",
+   "codesPostaux": [
+    "77750"
+   ]
+  },
+  {
+   "nom": "Bazoches-lès-Bray",
+   "code": "77025",
+   "codesPostaux": [
+    "77118"
+   ]
+  },
+  {
+   "nom": "Beauchery-Saint-Martin",
+   "code": "77026",
+   "codesPostaux": [
+    "77560"
+   ]
+  },
+  {
+   "nom": "Beaumont-du-Gâtinais",
+   "code": "77027",
+   "codesPostaux": [
+    "77890"
+   ]
+  },
+  {
+   "nom": "Beauvoir",
+   "code": "77029",
+   "codesPostaux": [
+    "77390"
+   ]
+  },
+  {
+   "nom": "Bellot",
+   "code": "77030",
+   "codesPostaux": [
+    "77510"
+   ]
+  },
+  {
+   "nom": "Bernay-Vilbert",
+   "code": "77031",
+   "codesPostaux": [
+    "77540"
+   ]
+  },
+  {
+   "nom": "Beton-Bazoches",
+   "code": "77032",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Bezalles",
+   "code": "77033",
+   "codesPostaux": [
+    "77970"
+   ]
+  },
+  {
+   "nom": "Blandy",
+   "code": "77034",
+   "codesPostaux": [
+    "77115"
+   ]
+  },
+  {
+   "nom": "Blennes",
+   "code": "77035",
+   "codesPostaux": [
+    "77940"
+   ]
+  },
+  {
+   "nom": "Boisdon",
+   "code": "77036",
+   "codesPostaux": [
+    "77970"
+   ]
+  },
+  {
+   "nom": "Bois-le-Roi",
+   "code": "77037",
+   "codesPostaux": [
+    "77590"
+   ]
+  },
+  {
+   "nom": "Boissettes",
+   "code": "77038",
+   "codesPostaux": [
+    "77350"
+   ]
+  },
+  {
+   "nom": "Boissise-la-Bertrand",
+   "code": "77039",
+   "codesPostaux": [
+    "77350"
+   ]
+  },
+  {
+   "nom": "Boissise-le-Roi",
+   "code": "77040",
+   "codesPostaux": [
+    "77310"
+   ]
+  },
+  {
+   "nom": "Boissy-aux-Cailles",
+   "code": "77041",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Boissy-le-Châtel",
+   "code": "77042",
+   "codesPostaux": [
+    "77169"
+   ]
+  },
+  {
+   "nom": "Boitron",
+   "code": "77043",
+   "codesPostaux": [
+    "77750"
+   ]
+  },
+  {
+   "nom": "Bombon",
+   "code": "77044",
+   "codesPostaux": [
+    "77720"
+   ]
+  },
+  {
+   "nom": "Bougligny",
+   "code": "77045",
+   "codesPostaux": [
+    "77570"
+   ]
+  },
+  {
+   "nom": "Boulancourt",
+   "code": "77046",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Bouleurs",
+   "code": "77047",
+   "codesPostaux": [
+    "77580"
+   ]
+  },
+  {
+   "nom": "Bourron-Marlotte",
+   "code": "77048",
+   "codesPostaux": [
+    "77780"
+   ]
+  },
+  {
+   "nom": "Boutigny",
+   "code": "77049",
+   "codesPostaux": [
+    "77470"
+   ]
+  },
+  {
+   "nom": "Bransles",
+   "code": "77050",
+   "codesPostaux": [
+    "77620"
+   ]
+  },
+  {
+   "nom": "Bray-sur-Seine",
+   "code": "77051",
+   "codesPostaux": [
+    "77480"
+   ]
+  },
+  {
+   "nom": "Bréau",
+   "code": "77052",
+   "codesPostaux": [
+    "77720"
+   ]
+  },
+  {
+   "nom": "Brie-Comte-Robert",
+   "code": "77053",
+   "codesPostaux": [
+    "77170"
+   ]
+  },
+  {
+   "nom": "La Brosse-Montceaux",
+   "code": "77054",
+   "codesPostaux": [
+    "77940"
+   ]
+  },
+  {
+   "nom": "Brou-sur-Chantereine",
+   "code": "77055",
+   "codesPostaux": [
+    "77177"
+   ]
+  },
+  {
+   "nom": "Burcy",
+   "code": "77056",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Bussières",
+   "code": "77057",
+   "codesPostaux": [
+    "77750"
+   ]
+  },
+  {
+   "nom": "Bussy-Saint-Georges",
+   "code": "77058",
+   "codesPostaux": [
+    "77600"
+   ]
+  },
+  {
+   "nom": "Bussy-Saint-Martin",
+   "code": "77059",
+   "codesPostaux": [
+    "77600"
+   ]
+  },
+  {
+   "nom": "Buthiers",
+   "code": "77060",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Cannes-Écluse",
+   "code": "77061",
+   "codesPostaux": [
+    "77130"
+   ]
+  },
+  {
+   "nom": "Carnetin",
+   "code": "77062",
+   "codesPostaux": [
+    "77400"
+   ]
+  },
+  {
+   "nom": "La Celle-sur-Morin",
+   "code": "77063",
+   "codesPostaux": [
+    "77515"
+   ]
+  },
+  {
+   "nom": "Cély",
+   "code": "77065",
+   "codesPostaux": [
+    "77930"
+   ]
+  },
+  {
+   "nom": "Cerneux",
+   "code": "77066",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Cesson",
+   "code": "77067",
+   "codesPostaux": [
+    "77240"
+   ]
+  },
+  {
+   "nom": "Cessoy-en-Montois",
+   "code": "77068",
+   "codesPostaux": [
+    "77520"
+   ]
+  },
+  {
+   "nom": "Chailly-en-Bière",
+   "code": "77069",
+   "codesPostaux": [
+    "77930"
+   ]
+  },
+  {
+   "nom": "Chailly-en-Brie",
+   "code": "77070",
+   "codesPostaux": [
+    "77120"
+   ]
+  },
+  {
+   "nom": "Chaintreaux",
+   "code": "77071",
+   "codesPostaux": [
+    "77460"
+   ]
+  },
+  {
+   "nom": "Chalautre-la-Grande",
+   "code": "77072",
+   "codesPostaux": [
+    "77171"
+   ]
+  },
+  {
+   "nom": "Chalautre-la-Petite",
+   "code": "77073",
+   "codesPostaux": [
+    "77160"
+   ]
+  },
+  {
+   "nom": "Chalifert",
+   "code": "77075",
+   "codesPostaux": [
+    "77144"
+   ]
+  },
+  {
+   "nom": "Chalmaison",
+   "code": "77076",
+   "codesPostaux": [
+    "77650"
+   ]
+  },
+  {
+   "nom": "Chambry",
+   "code": "77077",
+   "codesPostaux": [
+    "77910"
+   ]
+  },
+  {
+   "nom": "Chamigny",
+   "code": "77078",
+   "codesPostaux": [
+    "77260"
+   ]
+  },
+  {
+   "nom": "Champagne-sur-Seine",
+   "code": "77079",
+   "codesPostaux": [
+    "77430"
+   ]
+  },
+  {
+   "nom": "Champcenest",
+   "code": "77080",
+   "codesPostaux": [
+    "77560"
+   ]
+  },
+  {
+   "nom": "Champdeuil",
+   "code": "77081",
+   "codesPostaux": [
+    "77390"
+   ]
+  },
+  {
+   "nom": "Champeaux",
+   "code": "77082",
+   "codesPostaux": [
+    "77720"
+   ]
+  },
+  {
+   "nom": "Champs-sur-Marne",
+   "code": "77083",
+   "codesPostaux": [
+    "77420"
+   ]
+  },
+  {
+   "nom": "Changis-sur-Marne",
+   "code": "77084",
+   "codesPostaux": [
+    "77660"
+   ]
+  },
+  {
+   "nom": "Chanteloup-en-Brie",
+   "code": "77085",
+   "codesPostaux": [
+    "77600"
+   ]
+  },
+  {
+   "nom": "La Chapelle-Gauthier",
+   "code": "77086",
+   "codesPostaux": [
+    "77720"
+   ]
+  },
+  {
+   "nom": "La Chapelle-Iger",
+   "code": "77087",
+   "codesPostaux": [
+    "77540"
+   ]
+  },
+  {
+   "nom": "La Chapelle-la-Reine",
+   "code": "77088",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "La Chapelle-Rablais",
+   "code": "77089",
+   "codesPostaux": [
+    "77370"
+   ]
+  },
+  {
+   "nom": "La Chapelle-Saint-Sulpice",
+   "code": "77090",
+   "codesPostaux": [
+    "77160"
+   ]
+  },
+  {
+   "nom": "Les Chapelles-Bourbon",
+   "code": "77091",
+   "codesPostaux": [
+    "77610"
+   ]
+  },
+  {
+   "nom": "La Chapelle-Moutils",
+   "code": "77093",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Charmentray",
+   "code": "77094",
+   "codesPostaux": [
+    "77410"
+   ]
+  },
+  {
+   "nom": "Charny",
+   "code": "77095",
+   "codesPostaux": [
+    "77410"
+   ]
+  },
+  {
+   "nom": "Chartrettes",
+   "code": "77096",
+   "codesPostaux": [
+    "77590"
+   ]
+  },
+  {
+   "nom": "Chartronges",
+   "code": "77097",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Châteaubleau",
+   "code": "77098",
+   "codesPostaux": [
+    "77370"
+   ]
+  },
+  {
+   "nom": "Château-Landon",
+   "code": "77099",
+   "codesPostaux": [
+    "77570"
+   ]
+  },
+  {
+   "nom": "Le Châtelet-en-Brie",
+   "code": "77100",
+   "codesPostaux": [
+    "77820"
+   ]
+  },
+  {
+   "nom": "Châtenay-sur-Seine",
+   "code": "77101",
+   "codesPostaux": [
+    "77126"
+   ]
+  },
+  {
+   "nom": "Châtenoy",
+   "code": "77102",
+   "codesPostaux": [
+    "77167"
+   ]
+  },
+  {
+   "nom": "Châtillon-la-Borde",
+   "code": "77103",
+   "codesPostaux": [
+    "77820"
+   ]
+  },
+  {
+   "nom": "Châtres",
+   "code": "77104",
+   "codesPostaux": [
+    "77610"
+   ]
+  },
+  {
+   "nom": "Chauffry",
+   "code": "77106",
+   "codesPostaux": [
+    "77169"
+   ]
+  },
+  {
+   "nom": "Chaumes-en-Brie",
+   "code": "77107",
+   "codesPostaux": [
+    "77390"
+   ]
+  },
+  {
+   "nom": "Chelles",
+   "code": "77108",
+   "codesPostaux": [
+    "77500"
+   ]
+  },
+  {
+   "nom": "Chenoise-Cucharmoy",
+   "code": "77109",
+   "codesPostaux": [
+    "77160"
+   ]
+  },
+  {
+   "nom": "Chenou",
+   "code": "77110",
+   "codesPostaux": [
+    "77570"
+   ]
+  },
+  {
+   "nom": "Chessy",
+   "code": "77111",
+   "codesPostaux": [
+    "77700"
+   ]
+  },
+  {
+   "nom": "Chevrainvilliers",
+   "code": "77112",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Chevru",
+   "code": "77113",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Chevry-Cossigny",
+   "code": "77114",
+   "codesPostaux": [
+    "77173"
+   ]
+  },
+  {
+   "nom": "Chevry-en-Sereine",
+   "code": "77115",
+   "codesPostaux": [
+    "77710"
+   ]
+  },
+  {
+   "nom": "Choisy-en-Brie",
+   "code": "77116",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Citry",
+   "code": "77117",
+   "codesPostaux": [
+    "77730"
+   ]
+  },
+  {
+   "nom": "Claye-Souilly",
+   "code": "77118",
+   "codesPostaux": [
+    "77410"
+   ]
+  },
+  {
+   "nom": "Clos-Fontaine",
+   "code": "77119",
+   "codesPostaux": [
+    "77370"
+   ]
+  },
+  {
+   "nom": "Cocherel",
+   "code": "77120",
+   "codesPostaux": [
+    "77440"
+   ]
+  },
+  {
+   "nom": "Collégien",
+   "code": "77121",
+   "codesPostaux": [
+    "77090"
+   ]
+  },
+  {
+   "nom": "Combs-la-Ville",
+   "code": "77122",
+   "codesPostaux": [
+    "77380"
+   ]
+  },
+  {
+   "nom": "Compans",
+   "code": "77123",
+   "codesPostaux": [
+    "77290"
+   ]
+  },
+  {
+   "nom": "Conches-sur-Gondoire",
+   "code": "77124",
+   "codesPostaux": [
+    "77600"
+   ]
+  },
+  {
+   "nom": "Condé-Sainte-Libiaire",
+   "code": "77125",
+   "codesPostaux": [
+    "77450"
+   ]
+  },
+  {
+   "nom": "Congis-sur-Thérouanne",
+   "code": "77126",
+   "codesPostaux": [
+    "77440"
+   ]
+  },
+  {
+   "nom": "Coubert",
+   "code": "77127",
+   "codesPostaux": [
+    "77170"
+   ]
+  },
+  {
+   "nom": "Couilly-Pont-aux-Dames",
+   "code": "77128",
+   "codesPostaux": [
+    "77860"
+   ]
+  },
+  {
+   "nom": "Coulombs-en-Valois",
+   "code": "77129",
+   "codesPostaux": [
+    "77840"
+   ]
+  },
+  {
+   "nom": "Coulommes",
+   "code": "77130",
+   "codesPostaux": [
+    "77580"
+   ]
+  },
+  {
+   "nom": "Coulommiers",
+   "code": "77131",
+   "codesPostaux": [
+    "77120"
+   ]
+  },
+  {
+   "nom": "Coupvray",
+   "code": "77132",
+   "codesPostaux": [
+    "77700"
+   ]
+  },
+  {
+   "nom": "Courcelles-en-Bassée",
+   "code": "77133",
+   "codesPostaux": [
+    "77126"
+   ]
+  },
+  {
+   "nom": "Courchamp",
+   "code": "77134",
+   "codesPostaux": [
+    "77560"
+   ]
+  },
+  {
+   "nom": "Courpalay",
+   "code": "77135",
+   "codesPostaux": [
+    "77540"
+   ]
+  },
+  {
+   "nom": "Courquetaine",
+   "code": "77136",
+   "codesPostaux": [
+    "77390"
+   ]
+  },
+  {
+   "nom": "Courtacon",
+   "code": "77137",
+   "codesPostaux": [
+    "77560"
+   ]
+  },
+  {
+   "nom": "Courtomer",
+   "code": "77138",
+   "codesPostaux": [
+    "77390"
+   ]
+  },
+  {
+   "nom": "Courtry",
+   "code": "77139",
+   "codesPostaux": [
+    "77181"
+   ]
+  },
+  {
+   "nom": "Coutençon",
+   "code": "77140",
+   "codesPostaux": [
+    "77154"
+   ]
+  },
+  {
+   "nom": "Coutevroult",
+   "code": "77141",
+   "codesPostaux": [
+    "77580"
+   ]
+  },
+  {
+   "nom": "Crécy-la-Chapelle",
+   "code": "77142",
+   "codesPostaux": [
+    "77580"
+   ]
+  },
+  {
+   "nom": "Crégy-lès-Meaux",
+   "code": "77143",
+   "codesPostaux": [
+    "77124"
+   ]
+  },
+  {
+   "nom": "Crèvecœur-en-Brie",
+   "code": "77144",
+   "codesPostaux": [
+    "77610"
+   ]
+  },
+  {
+   "nom": "Crisenoy",
+   "code": "77145",
+   "codesPostaux": [
+    "77390"
+   ]
+  },
+  {
+   "nom": "Croissy-Beaubourg",
+   "code": "77146",
+   "codesPostaux": [
+    "77183"
+   ]
+  },
+  {
+   "nom": "La Croix-en-Brie",
+   "code": "77147",
+   "codesPostaux": [
+    "77370"
+   ]
+  },
+  {
+   "nom": "Crouy-sur-Ourcq",
+   "code": "77148",
+   "codesPostaux": [
+    "77840"
+   ]
+  },
+  {
+   "nom": "Cuisy",
+   "code": "77150",
+   "codesPostaux": [
+    "77165"
+   ]
+  },
+  {
+   "nom": "Dagny",
+   "code": "77151",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Dammarie-les-Lys",
+   "code": "77152",
+   "codesPostaux": [
+    "77190"
+   ]
+  },
+  {
+   "nom": "Dammartin-en-Goële",
+   "code": "77153",
+   "codesPostaux": [
+    "77230"
+   ]
+  },
+  {
+   "nom": "Dammartin-sur-Tigeaux",
+   "code": "77154",
+   "codesPostaux": [
+    "77163"
+   ]
+  },
+  {
+   "nom": "Dampmart",
+   "code": "77155",
+   "codesPostaux": [
+    "77400"
+   ]
+  },
+  {
+   "nom": "Darvault",
+   "code": "77156",
+   "codesPostaux": [
+    "77140"
+   ]
+  },
+  {
+   "nom": "Dhuisy",
+   "code": "77157",
+   "codesPostaux": [
+    "77440"
+   ]
+  },
+  {
+   "nom": "Diant",
+   "code": "77158",
+   "codesPostaux": [
+    "77940"
+   ]
+  },
+  {
+   "nom": "Donnemarie-Dontilly",
+   "code": "77159",
+   "codesPostaux": [
+    "77520"
+   ]
+  },
+  {
+   "nom": "Dormelles",
+   "code": "77161",
+   "codesPostaux": [
+    "77130"
+   ]
+  },
+  {
+   "nom": "Doue",
+   "code": "77162",
+   "codesPostaux": [
+    "77510"
+   ]
+  },
+  {
+   "nom": "Douy-la-Ramée",
+   "code": "77163",
+   "codesPostaux": [
+    "77139"
+   ]
+  },
+  {
+   "nom": "Échouboulains",
+   "code": "77164",
+   "codesPostaux": [
+    "77830"
+   ]
+  },
+  {
+   "nom": "Les Écrennes",
+   "code": "77165",
+   "codesPostaux": [
+    "77820"
+   ]
+  },
+  {
+   "nom": "Égligny",
+   "code": "77167",
+   "codesPostaux": [
+    "77126"
+   ]
+  },
+  {
+   "nom": "Égreville",
+   "code": "77168",
+   "codesPostaux": [
+    "77620"
+   ]
+  },
+  {
+   "nom": "Émerainville",
+   "code": "77169",
+   "codesPostaux": [
+    "77184"
+   ]
+  },
+  {
+   "nom": "Esbly",
+   "code": "77171",
+   "codesPostaux": [
+    "77450"
+   ]
+  },
+  {
+   "nom": "Esmans",
+   "code": "77172",
+   "codesPostaux": [
+    "77940"
+   ]
+  },
+  {
+   "nom": "Étrépilly",
+   "code": "77173",
+   "codesPostaux": [
+    "77139"
+   ]
+  },
+  {
+   "nom": "Everly",
+   "code": "77174",
+   "codesPostaux": [
+    "77157"
+   ]
+  },
+  {
+   "nom": "Évry-Grégy-sur-Yerre",
+   "code": "77175",
+   "codesPostaux": [
+    "77166"
+   ]
+  },
+  {
+   "nom": "Faremoutiers",
+   "code": "77176",
+   "codesPostaux": [
+    "77515"
+   ]
+  },
+  {
+   "nom": "Favières",
+   "code": "77177",
+   "codesPostaux": [
+    "77220"
+   ]
+  },
+  {
+   "nom": "Faÿ-lès-Nemours",
+   "code": "77178",
+   "codesPostaux": [
+    "77167"
+   ]
+  },
+  {
+   "nom": "Féricy",
+   "code": "77179",
+   "codesPostaux": [
+    "77133"
+   ]
+  },
+  {
+   "nom": "Férolles-Attilly",
+   "code": "77180",
+   "codesPostaux": [
+    "77150"
+   ]
+  },
+  {
+   "nom": "Ferrières-en-Brie",
+   "code": "77181",
+   "codesPostaux": [
+    "77164"
+   ]
+  },
+  {
+   "nom": "La Ferté-Gaucher",
+   "code": "77182",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "La Ferté-sous-Jouarre",
+   "code": "77183",
+   "codesPostaux": [
+    "77260"
+   ]
+  },
+  {
+   "nom": "Flagy",
+   "code": "77184",
+   "codesPostaux": [
+    "77940"
+   ]
+  },
+  {
+   "nom": "Fleury-en-Bière",
+   "code": "77185",
+   "codesPostaux": [
+    "77930"
+   ]
+  },
+  {
+   "nom": "Fontainebleau",
+   "code": "77186",
+   "codesPostaux": [
+    "77300"
+   ]
+  },
+  {
+   "nom": "Fontaine-Fourches",
+   "code": "77187",
+   "codesPostaux": [
+    "77480"
+   ]
+  },
+  {
+   "nom": "Fontaine-le-Port",
+   "code": "77188",
+   "codesPostaux": [
+    "77590"
+   ]
+  },
+  {
+   "nom": "Fontains",
+   "code": "77190",
+   "codesPostaux": [
+    "77370"
+   ]
+  },
+  {
+   "nom": "Fontenailles",
+   "code": "77191",
+   "codesPostaux": [
+    "77370"
+   ]
+  },
+  {
+   "nom": "Fontenay-Trésigny",
+   "code": "77192",
+   "codesPostaux": [
+    "77610"
+   ]
+  },
+  {
+   "nom": "Forfry",
+   "code": "77193",
+   "codesPostaux": [
+    "77165"
+   ]
+  },
+  {
+   "nom": "Forges",
+   "code": "77194",
+   "codesPostaux": [
+    "77130"
+   ]
+  },
+  {
+   "nom": "Fouju",
+   "code": "77195",
+   "codesPostaux": [
+    "77390"
+   ]
+  },
+  {
+   "nom": "Fresnes-sur-Marne",
+   "code": "77196",
+   "codesPostaux": [
+    "77410"
+   ]
+  },
+  {
+   "nom": "Frétoy",
+   "code": "77197",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Fromont",
+   "code": "77198",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Fublaines",
+   "code": "77199",
+   "codesPostaux": [
+    "77470"
+   ]
+  },
+  {
+   "nom": "Garentreville",
+   "code": "77200",
+   "codesPostaux": [
+    "77890"
+   ]
+  },
+  {
+   "nom": "Gastins",
+   "code": "77201",
+   "codesPostaux": [
+    "77370"
+   ]
+  },
+  {
+   "nom": "La Genevraye",
+   "code": "77202",
+   "codesPostaux": [
+    "77690"
+   ]
+  },
+  {
+   "nom": "Germigny-l'Évêque",
+   "code": "77203",
+   "codesPostaux": [
+    "77910"
+   ]
+  },
+  {
+   "nom": "Germigny-sous-Coulombs",
+   "code": "77204",
+   "codesPostaux": [
+    "77840"
+   ]
+  },
+  {
+   "nom": "Gesvres-le-Chapitre",
+   "code": "77205",
+   "codesPostaux": [
+    "77165"
+   ]
+  },
+  {
+   "nom": "Giremoutiers",
+   "code": "77206",
+   "codesPostaux": [
+    "77120"
+   ]
+  },
+  {
+   "nom": "Gironville",
+   "code": "77207",
+   "codesPostaux": [
+    "77890"
+   ]
+  },
+  {
+   "nom": "Gouaix",
+   "code": "77208",
+   "codesPostaux": [
+    "77114"
+   ]
+  },
+  {
+   "nom": "Gouvernes",
+   "code": "77209",
+   "codesPostaux": [
+    "77400"
+   ]
+  },
+  {
+   "nom": "La Grande-Paroisse",
+   "code": "77210",
+   "codesPostaux": [
+    "77130"
+   ]
+  },
+  {
+   "nom": "Grandpuits-Bailly-Carrois",
+   "code": "77211",
+   "codesPostaux": [
+    "77720"
+   ]
+  },
+  {
+   "nom": "Gravon",
+   "code": "77212",
+   "codesPostaux": [
+    "77118"
+   ]
+  },
+  {
+   "nom": "Gressy",
+   "code": "77214",
+   "codesPostaux": [
+    "77410"
+   ]
+  },
+  {
+   "nom": "Gretz-Armainvilliers",
+   "code": "77215",
+   "codesPostaux": [
+    "77220"
+   ]
+  },
+  {
+   "nom": "Grez-sur-Loing",
+   "code": "77216",
+   "codesPostaux": [
+    "77880"
+   ]
+  },
+  {
+   "nom": "Grisy-Suisnes",
+   "code": "77217",
+   "codesPostaux": [
+    "77166"
+   ]
+  },
+  {
+   "nom": "Grisy-sur-Seine",
+   "code": "77218",
+   "codesPostaux": [
+    "77480"
+   ]
+  },
+  {
+   "nom": "Guérard",
+   "code": "77219",
+   "codesPostaux": [
+    "77580"
+   ]
+  },
+  {
+   "nom": "Guercheville",
+   "code": "77220",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Guermantes",
+   "code": "77221",
+   "codesPostaux": [
+    "77600"
+   ]
+  },
+  {
+   "nom": "Guignes",
+   "code": "77222",
+   "codesPostaux": [
+    "77390"
+   ]
+  },
+  {
+   "nom": "Gurcy-le-Châtel",
+   "code": "77223",
+   "codesPostaux": [
+    "77520"
+   ]
+  },
+  {
+   "nom": "Hautefeuille",
+   "code": "77224",
+   "codesPostaux": [
+    "77515"
+   ]
+  },
+  {
+   "nom": "La Haute-Maison",
+   "code": "77225",
+   "codesPostaux": [
+    "77580"
+   ]
+  },
+  {
+   "nom": "Héricy",
+   "code": "77226",
+   "codesPostaux": [
+    "77850"
+   ]
+  },
+  {
+   "nom": "Hermé",
+   "code": "77227",
+   "codesPostaux": [
+    "77114"
+   ]
+  },
+  {
+   "nom": "Hondevilliers",
+   "code": "77228",
+   "codesPostaux": [
+    "77510"
+   ]
+  },
+  {
+   "nom": "La Houssaye-en-Brie",
+   "code": "77229",
+   "codesPostaux": [
+    "77610"
+   ]
+  },
+  {
+   "nom": "Ichy",
+   "code": "77230",
+   "codesPostaux": [
+    "77890"
+   ]
+  },
+  {
+   "nom": "Isles-les-Meldeuses",
+   "code": "77231",
+   "codesPostaux": [
+    "77440"
+   ]
+  },
+  {
+   "nom": "Isles-lès-Villenoy",
+   "code": "77232",
+   "codesPostaux": [
+    "77450"
+   ]
+  },
+  {
+   "nom": "Iverny",
+   "code": "77233",
+   "codesPostaux": [
+    "77165"
+   ]
+  },
+  {
+   "nom": "Jablines",
+   "code": "77234",
+   "codesPostaux": [
+    "77450"
+   ]
+  },
+  {
+   "nom": "Jaignes",
+   "code": "77235",
+   "codesPostaux": [
+    "77440"
+   ]
+  },
+  {
+   "nom": "Jaulnes",
+   "code": "77236",
+   "codesPostaux": [
+    "77480"
+   ]
+  },
+  {
+   "nom": "Jossigny",
+   "code": "77237",
+   "codesPostaux": [
+    "77600"
+   ]
+  },
+  {
+   "nom": "Jouarre",
+   "code": "77238",
+   "codesPostaux": [
+    "77640"
+   ]
+  },
+  {
+   "nom": "Jouy-le-Châtel",
+   "code": "77239",
+   "codesPostaux": [
+    "77970"
+   ]
+  },
+  {
+   "nom": "Jouy-sur-Morin",
+   "code": "77240",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Juilly",
+   "code": "77241",
+   "codesPostaux": [
+    "77230"
+   ]
+  },
+  {
+   "nom": "Jutigny",
+   "code": "77242",
+   "codesPostaux": [
+    "77650"
+   ]
+  },
+  {
+   "nom": "Lagny-sur-Marne",
+   "code": "77243",
+   "codesPostaux": [
+    "77400"
+   ]
+  },
+  {
+   "nom": "Larchant",
+   "code": "77244",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Laval-en-Brie",
+   "code": "77245",
+   "codesPostaux": [
+    "77148"
+   ]
+  },
+  {
+   "nom": "Léchelle",
+   "code": "77246",
+   "codesPostaux": [
+    "77171"
+   ]
+  },
+  {
+   "nom": "Lescherolles",
+   "code": "77247",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Lesches",
+   "code": "77248",
+   "codesPostaux": [
+    "77450"
+   ]
+  },
+  {
+   "nom": "Lésigny",
+   "code": "77249",
+   "codesPostaux": [
+    "77150"
+   ]
+  },
+  {
+   "nom": "Leudon-en-Brie",
+   "code": "77250",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Lieusaint",
+   "code": "77251",
+   "codesPostaux": [
+    "77127"
+   ]
+  },
+  {
+   "nom": "Limoges-Fourches",
+   "code": "77252",
+   "codesPostaux": [
+    "77550"
+   ]
+  },
+  {
+   "nom": "Lissy",
+   "code": "77253",
+   "codesPostaux": [
+    "77550"
+   ]
+  },
+  {
+   "nom": "Liverdy-en-Brie",
+   "code": "77254",
+   "codesPostaux": [
+    "77220"
+   ]
+  },
+  {
+   "nom": "Livry-sur-Seine",
+   "code": "77255",
+   "codesPostaux": [
+    "77000"
+   ]
+  },
+  {
+   "nom": "Lizines",
+   "code": "77256",
+   "codesPostaux": [
+    "77650"
+   ]
+  },
+  {
+   "nom": "Lizy-sur-Ourcq",
+   "code": "77257",
+   "codesPostaux": [
+    "77440"
+   ]
+  },
+  {
+   "nom": "Lognes",
+   "code": "77258",
+   "codesPostaux": [
+    "77185"
+   ]
+  },
+  {
+   "nom": "Longperrier",
+   "code": "77259",
+   "codesPostaux": [
+    "77230"
+   ]
+  },
+  {
+   "nom": "Longueville",
+   "code": "77260",
+   "codesPostaux": [
+    "77650"
+   ]
+  },
+  {
+   "nom": "Lorrez-le-Bocage-Préaux",
+   "code": "77261",
+   "codesPostaux": [
+    "77710"
+   ]
+  },
+  {
+   "nom": "Louan-Villegruis-Fontaine",
+   "code": "77262",
+   "codesPostaux": [
+    "77560"
+   ]
+  },
+  {
+   "nom": "Luisetaines",
+   "code": "77263",
+   "codesPostaux": [
+    "77520"
+   ]
+  },
+  {
+   "nom": "Lumigny-Nesles-Ormeaux",
+   "code": "77264",
+   "codesPostaux": [
+    "77540"
+   ]
+  },
+  {
+   "nom": "Luzancy",
+   "code": "77265",
+   "codesPostaux": [
+    "77138"
+   ]
+  },
+  {
+   "nom": "Machault",
+   "code": "77266",
+   "codesPostaux": [
+    "77133"
+   ]
+  },
+  {
+   "nom": "La Madeleine-sur-Loing",
+   "code": "77267",
+   "codesPostaux": [
+    "77570"
+   ]
+  },
+  {
+   "nom": "Magny-le-Hongre",
+   "code": "77268",
+   "codesPostaux": [
+    "77700"
+   ]
+  },
+  {
+   "nom": "Maincy",
+   "code": "77269",
+   "codesPostaux": [
+    "77950"
+   ]
+  },
+  {
+   "nom": "Maisoncelles-en-Brie",
+   "code": "77270",
+   "codesPostaux": [
+    "77580"
+   ]
+  },
+  {
+   "nom": "Maisoncelles-en-Gâtinais",
+   "code": "77271",
+   "codesPostaux": [
+    "77570"
+   ]
+  },
+  {
+   "nom": "Maison-Rouge",
+   "code": "77272",
+   "codesPostaux": [
+    "77370"
+   ]
+  },
+  {
+   "nom": "Marchémoret",
+   "code": "77273",
+   "codesPostaux": [
+    "77230"
+   ]
+  },
+  {
+   "nom": "Marcilly",
+   "code": "77274",
+   "codesPostaux": [
+    "77139"
+   ]
+  },
+  {
+   "nom": "Les Marêts",
+   "code": "77275",
+   "codesPostaux": [
+    "77560"
+   ]
+  },
+  {
+   "nom": "Mareuil-lès-Meaux",
+   "code": "77276",
+   "codesPostaux": [
+    "77100"
+   ]
+  },
+  {
+   "nom": "Marles-en-Brie",
+   "code": "77277",
+   "codesPostaux": [
+    "77610"
+   ]
+  },
+  {
+   "nom": "Marolles-en-Brie",
+   "code": "77278",
+   "codesPostaux": [
+    "77120"
+   ]
+  },
+  {
+   "nom": "Marolles-sur-Seine",
+   "code": "77279",
+   "codesPostaux": [
+    "77130"
+   ]
+  },
+  {
+   "nom": "Mary-sur-Marne",
+   "code": "77280",
+   "codesPostaux": [
+    "77440"
+   ]
+  },
+  {
+   "nom": "Mauperthuis",
+   "code": "77281",
+   "codesPostaux": [
+    "77120"
+   ]
+  },
+  {
+   "nom": "Mauregard",
+   "code": "77282",
+   "codesPostaux": [
+    "77990"
+   ]
+  },
+  {
+   "nom": "May-en-Multien",
+   "code": "77283",
+   "codesPostaux": [
+    "77145"
+   ]
+  },
+  {
+   "nom": "Meaux",
+   "code": "77284",
+   "codesPostaux": [
+    "77100"
+   ]
+  },
+  {
+   "nom": "Le Mée-sur-Seine",
+   "code": "77285",
+   "codesPostaux": [
+    "77350"
+   ]
+  },
+  {
+   "nom": "Meigneux",
+   "code": "77286",
+   "codesPostaux": [
+    "77520"
+   ]
+  },
+  {
+   "nom": "Meilleray",
+   "code": "77287",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Melun",
+   "code": "77288",
+   "codesPostaux": [
+    "77000"
+   ]
+  },
+  {
+   "nom": "Melz-sur-Seine",
+   "code": "77289",
+   "codesPostaux": [
+    "77171"
+   ]
+  },
+  {
+   "nom": "Méry-sur-Marne",
+   "code": "77290",
+   "codesPostaux": [
+    "77730"
+   ]
+  },
+  {
+   "nom": "Le Mesnil-Amelot",
+   "code": "77291",
+   "codesPostaux": [
+    "77990"
+   ]
+  },
+  {
+   "nom": "Messy",
+   "code": "77292",
+   "codesPostaux": [
+    "77410"
+   ]
+  },
+  {
+   "nom": "Misy-sur-Yonne",
+   "code": "77293",
+   "codesPostaux": [
+    "77130"
+   ]
+  },
+  {
+   "nom": "Mitry-Mory",
+   "code": "77294",
+   "codesPostaux": [
+    "77290"
+   ]
+  },
+  {
+   "nom": "Moisenay",
+   "code": "77295",
+   "codesPostaux": [
+    "77950"
+   ]
+  },
+  {
+   "nom": "Moissy-Cramayel",
+   "code": "77296",
+   "codesPostaux": [
+    "77550"
+   ]
+  },
+  {
+   "nom": "Mondreville",
+   "code": "77297",
+   "codesPostaux": [
+    "77570"
+   ]
+  },
+  {
+   "nom": "Mons-en-Montois",
+   "code": "77298",
+   "codesPostaux": [
+    "77520"
+   ]
+  },
+  {
+   "nom": "Montceaux-lès-Meaux",
+   "code": "77300",
+   "codesPostaux": [
+    "77470"
+   ]
+  },
+  {
+   "nom": "Montceaux-lès-Provins",
+   "code": "77301",
+   "codesPostaux": [
+    "77151"
+   ]
+  },
+  {
+   "nom": "Moncourt-Fromonville",
+   "code": "77302",
+   "codesPostaux": [
+    "77140"
+   ]
+  },
+  {
+   "nom": "Montdauphin",
+   "code": "77303",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Montenils",
+   "code": "77304",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Montereau-Fault-Yonne",
+   "code": "77305",
+   "codesPostaux": [
+    "77130"
+   ]
+  },
+  {
+   "nom": "Montereau-sur-le-Jard",
+   "code": "77306",
+   "codesPostaux": [
+    "77950"
+   ]
+  },
+  {
+   "nom": "Montévrain",
+   "code": "77307",
+   "codesPostaux": [
+    "77144"
+   ]
+  },
+  {
+   "nom": "Montgé-en-Goële",
+   "code": "77308",
+   "codesPostaux": [
+    "77230"
+   ]
+  },
+  {
+   "nom": "Monthyon",
+   "code": "77309",
+   "codesPostaux": [
+    "77122"
+   ]
+  },
+  {
+   "nom": "Montigny-le-Guesdier",
+   "code": "77310",
+   "codesPostaux": [
+    "77480"
+   ]
+  },
+  {
+   "nom": "Montigny-Lencoup",
+   "code": "77311",
+   "codesPostaux": [
+    "77520"
+   ]
+  },
+  {
+   "nom": "Montigny-sur-Loing",
+   "code": "77312",
+   "codesPostaux": [
+    "77690"
+   ]
+  },
+  {
+   "nom": "Montmachoux",
+   "code": "77313",
+   "codesPostaux": [
+    "77940"
+   ]
+  },
+  {
+   "nom": "Montolivet",
+   "code": "77314",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Montry",
+   "code": "77315",
+   "codesPostaux": [
+    "77450"
+   ]
+  },
+  {
+   "nom": "Moret-Loing-et-Orvanne",
+   "code": "77316",
+   "codesPostaux": [
+    "77250"
+   ]
+  },
+  {
+   "nom": "Mormant",
+   "code": "77317",
+   "codesPostaux": [
+    "77720"
+   ]
+  },
+  {
+   "nom": "Mortcerf",
+   "code": "77318",
+   "codesPostaux": [
+    "77163"
+   ]
+  },
+  {
+   "nom": "Mortery",
+   "code": "77319",
+   "codesPostaux": [
+    "77160"
+   ]
+  },
+  {
+   "nom": "Mouroux",
+   "code": "77320",
+   "codesPostaux": [
+    "77120"
+   ]
+  },
+  {
+   "nom": "Mousseaux-lès-Bray",
+   "code": "77321",
+   "codesPostaux": [
+    "77480"
+   ]
+  },
+  {
+   "nom": "Moussy-le-Neuf",
+   "code": "77322",
+   "codesPostaux": [
+    "77230"
+   ]
+  },
+  {
+   "nom": "Moussy-le-Vieux",
+   "code": "77323",
+   "codesPostaux": [
+    "77230"
+   ]
+  },
+  {
+   "nom": "Mouy-sur-Seine",
+   "code": "77325",
+   "codesPostaux": [
+    "77480"
+   ]
+  },
+  {
+   "nom": "Nandy",
+   "code": "77326",
+   "codesPostaux": [
+    "77176"
+   ]
+  },
+  {
+   "nom": "Nangis",
+   "code": "77327",
+   "codesPostaux": [
+    "77370"
+   ]
+  },
+  {
+   "nom": "Nanteau-sur-Essonne",
+   "code": "77328",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Nanteau-sur-Lunain",
+   "code": "77329",
+   "codesPostaux": [
+    "77710"
+   ]
+  },
+  {
+   "nom": "Nanteuil-lès-Meaux",
+   "code": "77330",
+   "codesPostaux": [
+    "77100"
+   ]
+  },
+  {
+   "nom": "Nanteuil-sur-Marne",
+   "code": "77331",
+   "codesPostaux": [
+    "77730"
+   ]
+  },
+  {
+   "nom": "Nantouillet",
+   "code": "77332",
+   "codesPostaux": [
+    "77230"
+   ]
+  },
+  {
+   "nom": "Nemours",
+   "code": "77333",
+   "codesPostaux": [
+    "77140"
+   ]
+  },
+  {
+   "nom": "Chauconin-Neufmontiers",
+   "code": "77335",
+   "codesPostaux": [
+    "77124"
+   ]
+  },
+  {
+   "nom": "Neufmoutiers-en-Brie",
+   "code": "77336",
+   "codesPostaux": [
+    "77610"
+   ]
+  },
+  {
+   "nom": "Noisiel",
+   "code": "77337",
+   "codesPostaux": [
+    "77186"
+   ]
+  },
+  {
+   "nom": "Noisy-Rudignon",
+   "code": "77338",
+   "codesPostaux": [
+    "77940"
+   ]
+  },
+  {
+   "nom": "Noisy-sur-École",
+   "code": "77339",
+   "codesPostaux": [
+    "77123"
+   ]
+  },
+  {
+   "nom": "Nonville",
+   "code": "77340",
+   "codesPostaux": [
+    "77140"
+   ]
+  },
+  {
+   "nom": "Noyen-sur-Seine",
+   "code": "77341",
+   "codesPostaux": [
+    "77114"
+   ]
+  },
+  {
+   "nom": "Obsonville",
+   "code": "77342",
+   "codesPostaux": [
+    "77890"
+   ]
+  },
+  {
+   "nom": "Ocquerre",
+   "code": "77343",
+   "codesPostaux": [
+    "77440"
+   ]
+  },
+  {
+   "nom": "Oissery",
+   "code": "77344",
+   "codesPostaux": [
+    "77178"
+   ]
+  },
+  {
+   "nom": "Orly-sur-Morin",
+   "code": "77345",
+   "codesPostaux": [
+    "77750"
+   ]
+  },
+  {
+   "nom": "Les Ormes-sur-Voulzie",
+   "code": "77347",
+   "codesPostaux": [
+    "77134"
+   ]
+  },
+  {
+   "nom": "Ormesson",
+   "code": "77348",
+   "codesPostaux": [
+    "77167"
+   ]
+  },
+  {
+   "nom": "Othis",
+   "code": "77349",
+   "codesPostaux": [
+    "77280"
+   ]
+  },
+  {
+   "nom": "Ozoir-la-Ferrière",
+   "code": "77350",
+   "codesPostaux": [
+    "77330"
+   ]
+  },
+  {
+   "nom": "Ozouer-le-Voulgis",
+   "code": "77352",
+   "codesPostaux": [
+    "77390"
+   ]
+  },
+  {
+   "nom": "Paley",
+   "code": "77353",
+   "codesPostaux": [
+    "77710"
+   ]
+  },
+  {
+   "nom": "Pamfou",
+   "code": "77354",
+   "codesPostaux": [
+    "77830"
+   ]
+  },
+  {
+   "nom": "Paroy",
+   "code": "77355",
+   "codesPostaux": [
+    "77520"
+   ]
+  },
+  {
+   "nom": "Passy-sur-Seine",
+   "code": "77356",
+   "codesPostaux": [
+    "77480"
+   ]
+  },
+  {
+   "nom": "Pécy",
+   "code": "77357",
+   "codesPostaux": [
+    "77970"
+   ]
+  },
+  {
+   "nom": "Penchard",
+   "code": "77358",
+   "codesPostaux": [
+    "77124"
+   ]
+  },
+  {
+   "nom": "Perthes",
+   "code": "77359",
+   "codesPostaux": [
+    "77930"
+   ]
+  },
+  {
+   "nom": "Pézarches",
+   "code": "77360",
+   "codesPostaux": [
+    "77131"
+   ]
+  },
+  {
+   "nom": "Pierre-Levée",
+   "code": "77361",
+   "codesPostaux": [
+    "77580"
+   ]
+  },
+  {
+   "nom": "Le Pin",
+   "code": "77363",
+   "codesPostaux": [
+    "77181"
+   ]
+  },
+  {
+   "nom": "Le Plessis-aux-Bois",
+   "code": "77364",
+   "codesPostaux": [
+    "77165"
+   ]
+  },
+  {
+   "nom": "Le Plessis-Feu-Aussoux",
+   "code": "77365",
+   "codesPostaux": [
+    "77540"
+   ]
+  },
+  {
+   "nom": "Le Plessis-l'Évêque",
+   "code": "77366",
+   "codesPostaux": [
+    "77165"
+   ]
+  },
+  {
+   "nom": "Le Plessis-Placy",
+   "code": "77367",
+   "codesPostaux": [
+    "77440"
+   ]
+  },
+  {
+   "nom": "Poigny",
+   "code": "77368",
+   "codesPostaux": [
+    "77160"
+   ]
+  },
+  {
+   "nom": "Poincy",
+   "code": "77369",
+   "codesPostaux": [
+    "77470"
+   ]
+  },
+  {
+   "nom": "Poligny",
+   "code": "77370",
+   "codesPostaux": [
+    "77167"
+   ]
+  },
+  {
+   "nom": "Pommeuse",
+   "code": "77371",
+   "codesPostaux": [
+    "77515"
+   ]
+  },
+  {
+   "nom": "Pomponne",
+   "code": "77372",
+   "codesPostaux": [
+    "77400"
+   ]
+  },
+  {
+   "nom": "Pontault-Combault",
+   "code": "77373",
+   "codesPostaux": [
+    "77340"
+   ]
+  },
+  {
+   "nom": "Pontcarré",
+   "code": "77374",
+   "codesPostaux": [
+    "77135"
+   ]
+  },
+  {
+   "nom": "Précy-sur-Marne",
+   "code": "77376",
+   "codesPostaux": [
+    "77410"
+   ]
+  },
+  {
+   "nom": "Presles-en-Brie",
+   "code": "77377",
+   "codesPostaux": [
+    "77220"
+   ]
+  },
+  {
+   "nom": "Pringy",
+   "code": "77378",
+   "codesPostaux": [
+    "77310"
+   ]
+  },
+  {
+   "nom": "Provins",
+   "code": "77379",
+   "codesPostaux": [
+    "77160"
+   ]
+  },
+  {
+   "nom": "Puisieux",
+   "code": "77380",
+   "codesPostaux": [
+    "77139"
+   ]
+  },
+  {
+   "nom": "Quiers",
+   "code": "77381",
+   "codesPostaux": [
+    "77720"
+   ]
+  },
+  {
+   "nom": "Quincy-Voisins",
+   "code": "77382",
+   "codesPostaux": [
+    "77860"
+   ]
+  },
+  {
+   "nom": "Rampillon",
+   "code": "77383",
+   "codesPostaux": [
+    "77370"
+   ]
+  },
+  {
+   "nom": "Réau",
+   "code": "77384",
+   "codesPostaux": [
+    "77550"
+   ]
+  },
+  {
+   "nom": "Rebais",
+   "code": "77385",
+   "codesPostaux": [
+    "77510"
+   ]
+  },
+  {
+   "nom": "Recloses",
+   "code": "77386",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Remauville",
+   "code": "77387",
+   "codesPostaux": [
+    "77710"
+   ]
+  },
+  {
+   "nom": "Reuil-en-Brie",
+   "code": "77388",
+   "codesPostaux": [
+    "77260"
+   ]
+  },
+  {
+   "nom": "La Rochette",
+   "code": "77389",
+   "codesPostaux": [
+    "77000"
+   ]
+  },
+  {
+   "nom": "Roissy-en-Brie",
+   "code": "77390",
+   "codesPostaux": [
+    "77680"
+   ]
+  },
+  {
+   "nom": "Rouilly",
+   "code": "77391",
+   "codesPostaux": [
+    "77160"
+   ]
+  },
+  {
+   "nom": "Rouvres",
+   "code": "77392",
+   "codesPostaux": [
+    "77230"
+   ]
+  },
+  {
+   "nom": "Rozay-en-Brie",
+   "code": "77393",
+   "codesPostaux": [
+    "77540"
+   ]
+  },
+  {
+   "nom": "Rubelles",
+   "code": "77394",
+   "codesPostaux": [
+    "77950"
+   ]
+  },
+  {
+   "nom": "Rumont",
+   "code": "77395",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Rupéreux",
+   "code": "77396",
+   "codesPostaux": [
+    "77560"
+   ]
+  },
+  {
+   "nom": "Saâcy-sur-Marne",
+   "code": "77397",
+   "codesPostaux": [
+    "77730"
+   ]
+  },
+  {
+   "nom": "Sablonnières",
+   "code": "77398",
+   "codesPostaux": [
+    "77510"
+   ]
+  },
+  {
+   "nom": "Saint-Augustin",
+   "code": "77400",
+   "codesPostaux": [
+    "77515"
+   ]
+  },
+  {
+   "nom": "Sainte-Aulde",
+   "code": "77401",
+   "codesPostaux": [
+    "77260"
+   ]
+  },
+  {
+   "nom": "Saint-Barthélemy",
+   "code": "77402",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Saint-Brice",
+   "code": "77403",
+   "codesPostaux": [
+    "77160"
+   ]
+  },
+  {
+   "nom": "Sainte-Colombe",
+   "code": "77404",
+   "codesPostaux": [
+    "77650"
+   ]
+  },
+  {
+   "nom": "Saint-Cyr-sur-Morin",
+   "code": "77405",
+   "codesPostaux": [
+    "77750"
+   ]
+  },
+  {
+   "nom": "Saint-Denis-lès-Rebais",
+   "code": "77406",
+   "codesPostaux": [
+    "77510"
+   ]
+  },
+  {
+   "nom": "Saint-Fargeau-Ponthierry",
+   "code": "77407",
+   "codesPostaux": [
+    "77310"
+   ]
+  },
+  {
+   "nom": "Saint-Fiacre",
+   "code": "77408",
+   "codesPostaux": [
+    "77470"
+   ]
+  },
+  {
+   "nom": "Saint-Germain-Laval",
+   "code": "77409",
+   "codesPostaux": [
+    "77130"
+   ]
+  },
+  {
+   "nom": "Saint-Germain-Laxis",
+   "code": "77410",
+   "codesPostaux": [
+    "77950"
+   ]
+  },
+  {
+   "nom": "Saint-Germain-sous-Doue",
+   "code": "77411",
+   "codesPostaux": [
+    "77169"
+   ]
+  },
+  {
+   "nom": "Saint-Germain-sur-École",
+   "code": "77412",
+   "codesPostaux": [
+    "77930"
+   ]
+  },
+  {
+   "nom": "Saint-Germain-sur-Morin",
+   "code": "77413",
+   "codesPostaux": [
+    "77860"
+   ]
+  },
+  {
+   "nom": "Saint-Hilliers",
+   "code": "77414",
+   "codesPostaux": [
+    "77160"
+   ]
+  },
+  {
+   "nom": "Saint-Jean-les-Deux-Jumeaux",
+   "code": "77415",
+   "codesPostaux": [
+    "77660"
+   ]
+  },
+  {
+   "nom": "Saint-Just-en-Brie",
+   "code": "77416",
+   "codesPostaux": [
+    "77370"
+   ]
+  },
+  {
+   "nom": "Saint-Léger",
+   "code": "77417",
+   "codesPostaux": [
+    "77510"
+   ]
+  },
+  {
+   "nom": "Saint-Loup-de-Naud",
+   "code": "77418",
+   "codesPostaux": [
+    "77650"
+   ]
+  },
+  {
+   "nom": "Saint-Mammès",
+   "code": "77419",
+   "codesPostaux": [
+    "77670"
+   ]
+  },
+  {
+   "nom": "Saint-Mard",
+   "code": "77420",
+   "codesPostaux": [
+    "77230"
+   ]
+  },
+  {
+   "nom": "Saint-Mars-Vieux-Maisons",
+   "code": "77421",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Saint-Martin-des-Champs",
+   "code": "77423",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Saint-Martin-du-Boschet",
+   "code": "77424",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Saint-Martin-en-Bière",
+   "code": "77425",
+   "codesPostaux": [
+    "77630"
+   ]
+  },
+  {
+   "nom": "Saint-Méry",
+   "code": "77426",
+   "codesPostaux": [
+    "77720"
+   ]
+  },
+  {
+   "nom": "Saint-Mesmes",
+   "code": "77427",
+   "codesPostaux": [
+    "77410"
+   ]
+  },
+  {
+   "nom": "Saint-Ouen-en-Brie",
+   "code": "77428",
+   "codesPostaux": [
+    "77720"
+   ]
+  },
+  {
+   "nom": "Saint-Ouen-sur-Morin",
+   "code": "77429",
+   "codesPostaux": [
+    "77750"
+   ]
+  },
+  {
+   "nom": "Saint-Pathus",
+   "code": "77430",
+   "codesPostaux": [
+    "77178"
+   ]
+  },
+  {
+   "nom": "Saint-Pierre-lès-Nemours",
+   "code": "77431",
+   "codesPostaux": [
+    "77140"
+   ]
+  },
+  {
+   "nom": "Saint-Rémy-de-la-Vanne",
+   "code": "77432",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Beautheil-Saints",
+   "code": "77433",
+   "codesPostaux": [
+    "77120"
+   ]
+  },
+  {
+   "nom": "Saint-Sauveur-lès-Bray",
+   "code": "77434",
+   "codesPostaux": [
+    "77480"
+   ]
+  },
+  {
+   "nom": "Saint-Sauveur-sur-École",
+   "code": "77435",
+   "codesPostaux": [
+    "77930"
+   ]
+  },
+  {
+   "nom": "Saint-Siméon",
+   "code": "77436",
+   "codesPostaux": [
+    "77169"
+   ]
+  },
+  {
+   "nom": "Saint-Soupplets",
+   "code": "77437",
+   "codesPostaux": [
+    "77165"
+   ]
+  },
+  {
+   "nom": "Saint-Thibault-des-Vignes",
+   "code": "77438",
+   "codesPostaux": [
+    "77400"
+   ]
+  },
+  {
+   "nom": "Salins",
+   "code": "77439",
+   "codesPostaux": [
+    "77148"
+   ]
+  },
+  {
+   "nom": "Sammeron",
+   "code": "77440",
+   "codesPostaux": [
+    "77260"
+   ]
+  },
+  {
+   "nom": "Samois-sur-Seine",
+   "code": "77441",
+   "codesPostaux": [
+    "77920"
+   ]
+  },
+  {
+   "nom": "Samoreau",
+   "code": "77442",
+   "codesPostaux": [
+    "77210"
+   ]
+  },
+  {
+   "nom": "Sancy",
+   "code": "77443",
+   "codesPostaux": [
+    "77580"
+   ]
+  },
+  {
+   "nom": "Sancy-lès-Provins",
+   "code": "77444",
+   "codesPostaux": [
+    "77320"
+   ]
+  },
+  {
+   "nom": "Savigny-le-Temple",
+   "code": "77445",
+   "codesPostaux": [
+    "77176"
+   ]
+  },
+  {
+   "nom": "Savins",
+   "code": "77446",
+   "codesPostaux": [
+    "77650"
+   ]
+  },
+  {
+   "nom": "Seine-Port",
+   "code": "77447",
+   "codesPostaux": [
+    "77240"
+   ]
+  },
+  {
+   "nom": "Sept-Sorts",
+   "code": "77448",
+   "codesPostaux": [
+    "77260"
+   ]
+  },
+  {
+   "nom": "Serris",
+   "code": "77449",
+   "codesPostaux": [
+    "77700"
+   ]
+  },
+  {
+   "nom": "Servon",
+   "code": "77450",
+   "codesPostaux": [
+    "77170"
+   ]
+  },
+  {
+   "nom": "Signy-Signets",
+   "code": "77451",
+   "codesPostaux": [
+    "77640"
+   ]
+  },
+  {
+   "nom": "Sigy",
+   "code": "77452",
+   "codesPostaux": [
+    "77520"
+   ]
+  },
+  {
+   "nom": "Sivry-Courtry",
+   "code": "77453",
+   "codesPostaux": [
+    "77115"
+   ]
+  },
+  {
+   "nom": "Sognolles-en-Montois",
+   "code": "77454",
+   "codesPostaux": [
+    "77520"
+   ]
+  },
+  {
+   "nom": "Soignolles-en-Brie",
+   "code": "77455",
+   "codesPostaux": [
+    "77111"
+   ]
+  },
+  {
+   "nom": "Soisy-Bouy",
+   "code": "77456",
+   "codesPostaux": [
+    "77650"
+   ]
+  },
+  {
+   "nom": "Solers",
+   "code": "77457",
+   "codesPostaux": [
+    "77111"
+   ]
+  },
+  {
+   "nom": "Souppes-sur-Loing",
+   "code": "77458",
+   "codesPostaux": [
+    "77460"
+   ]
+  },
+  {
+   "nom": "Sourdun",
+   "code": "77459",
+   "codesPostaux": [
+    "77171"
+   ]
+  },
+  {
+   "nom": "Tancrou",
+   "code": "77460",
+   "codesPostaux": [
+    "77440"
+   ]
+  },
+  {
+   "nom": "Thénisy",
+   "code": "77461",
+   "codesPostaux": [
+    "77520"
+   ]
+  },
+  {
+   "nom": "Thieux",
+   "code": "77462",
+   "codesPostaux": [
+    "77230"
+   ]
+  },
+  {
+   "nom": "Thomery",
+   "code": "77463",
+   "codesPostaux": [
+    "77810"
+   ]
+  },
+  {
+   "nom": "Thorigny-sur-Marne",
+   "code": "77464",
+   "codesPostaux": [
+    "77400"
+   ]
+  },
+  {
+   "nom": "Thoury-Férottes",
+   "code": "77465",
+   "codesPostaux": [
+    "77940"
+   ]
+  },
+  {
+   "nom": "Tigeaux",
+   "code": "77466",
+   "codesPostaux": [
+    "77163"
+   ]
+  },
+  {
+   "nom": "La Tombe",
+   "code": "77467",
+   "codesPostaux": [
+    "77130"
+   ]
+  },
+  {
+   "nom": "Torcy",
+   "code": "77468",
+   "codesPostaux": [
+    "77200"
+   ]
+  },
+  {
+   "nom": "Touquin",
+   "code": "77469",
+   "codesPostaux": [
+    "77131"
+   ]
+  },
+  {
+   "nom": "Tournan-en-Brie",
+   "code": "77470",
+   "codesPostaux": [
+    "77220"
+   ]
+  },
+  {
+   "nom": "Tousson",
+   "code": "77471",
+   "codesPostaux": [
+    "77123"
+   ]
+  },
+  {
+   "nom": "La Trétoire",
+   "code": "77472",
+   "codesPostaux": [
+    "77510"
+   ]
+  },
+  {
+   "nom": "Treuzy-Levelay",
+   "code": "77473",
+   "codesPostaux": [
+    "77710"
+   ]
+  },
+  {
+   "nom": "Trilbardou",
+   "code": "77474",
+   "codesPostaux": [
+    "77450"
+   ]
+  },
+  {
+   "nom": "Trilport",
+   "code": "77475",
+   "codesPostaux": [
+    "77470"
+   ]
+  },
+  {
+   "nom": "Trocy-en-Multien",
+   "code": "77476",
+   "codesPostaux": [
+    "77440"
+   ]
+  },
+  {
+   "nom": "Ury",
+   "code": "77477",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Ussy-sur-Marne",
+   "code": "77478",
+   "codesPostaux": [
+    "77260"
+   ]
+  },
+  {
+   "nom": "Vaires-sur-Marne",
+   "code": "77479",
+   "codesPostaux": [
+    "77360"
+   ]
+  },
+  {
+   "nom": "Valence-en-Brie",
+   "code": "77480",
+   "codesPostaux": [
+    "77830"
+   ]
+  },
+  {
+   "nom": "Vanvillé",
+   "code": "77481",
+   "codesPostaux": [
+    "77370"
+   ]
+  },
+  {
+   "nom": "Varennes-sur-Seine",
+   "code": "77482",
+   "codesPostaux": [
+    "77130"
+   ]
+  },
+  {
+   "nom": "Varreddes",
+   "code": "77483",
+   "codesPostaux": [
+    "77910"
+   ]
+  },
+  {
+   "nom": "Vaucourtois",
+   "code": "77484",
+   "codesPostaux": [
+    "77580"
+   ]
+  },
+  {
+   "nom": "Le Vaudoué",
+   "code": "77485",
+   "codesPostaux": [
+    "77123"
+   ]
+  },
+  {
+   "nom": "Vaudoy-en-Brie",
+   "code": "77486",
+   "codesPostaux": [
+    "77141"
+   ]
+  },
+  {
+   "nom": "Vaux-le-Pénil",
+   "code": "77487",
+   "codesPostaux": [
+    "77000"
+   ]
+  },
+  {
+   "nom": "Vaux-sur-Lunain",
+   "code": "77489",
+   "codesPostaux": [
+    "77710"
+   ]
+  },
+  {
+   "nom": "Vendrest",
+   "code": "77490",
+   "codesPostaux": [
+    "77440"
+   ]
+  },
+  {
+   "nom": "Verdelot",
+   "code": "77492",
+   "codesPostaux": [
+    "77510"
+   ]
+  },
+  {
+   "nom": "Verneuil-l'Étang",
+   "code": "77493",
+   "codesPostaux": [
+    "77390"
+   ]
+  },
+  {
+   "nom": "Vernou-la-Celle-sur-Seine",
+   "code": "77494",
+   "codesPostaux": [
+    "77670"
+   ]
+  },
+  {
+   "nom": "Vert-Saint-Denis",
+   "code": "77495",
+   "codesPostaux": [
+    "77240"
+   ]
+  },
+  {
+   "nom": "Vieux-Champagne",
+   "code": "77496",
+   "codesPostaux": [
+    "77370"
+   ]
+  },
+  {
+   "nom": "Vignely",
+   "code": "77498",
+   "codesPostaux": [
+    "77450"
+   ]
+  },
+  {
+   "nom": "Villebéon",
+   "code": "77500",
+   "codesPostaux": [
+    "77710"
+   ]
+  },
+  {
+   "nom": "Villecerf",
+   "code": "77501",
+   "codesPostaux": [
+    "77250"
+   ]
+  },
+  {
+   "nom": "Villemaréchal",
+   "code": "77504",
+   "codesPostaux": [
+    "77710"
+   ]
+  },
+  {
+   "nom": "Villemareuil",
+   "code": "77505",
+   "codesPostaux": [
+    "77470"
+   ]
+  },
+  {
+   "nom": "Villemer",
+   "code": "77506",
+   "codesPostaux": [
+    "77250"
+   ]
+  },
+  {
+   "nom": "Villenauxe-la-Petite",
+   "code": "77507",
+   "codesPostaux": [
+    "77480"
+   ]
+  },
+  {
+   "nom": "Villeneuve-le-Comte",
+   "code": "77508",
+   "codesPostaux": [
+    "77174"
+   ]
+  },
+  {
+   "nom": "Villeneuve-les-Bordes",
+   "code": "77509",
+   "codesPostaux": [
+    "77154"
+   ]
+  },
+  {
+   "nom": "Villeneuve-Saint-Denis",
+   "code": "77510",
+   "codesPostaux": [
+    "77174"
+   ]
+  },
+  {
+   "nom": "Villeneuve-sous-Dammartin",
+   "code": "77511",
+   "codesPostaux": [
+    "77230"
+   ]
+  },
+  {
+   "nom": "Villeneuve-sur-Bellot",
+   "code": "77512",
+   "codesPostaux": [
+    "77510"
+   ]
+  },
+  {
+   "nom": "Villenoy",
+   "code": "77513",
+   "codesPostaux": [
+    "77124"
+   ]
+  },
+  {
+   "nom": "Villeparisis",
+   "code": "77514",
+   "codesPostaux": [
+    "77270"
+   ]
+  },
+  {
+   "nom": "Villeroy",
+   "code": "77515",
+   "codesPostaux": [
+    "77410"
+   ]
+  },
+  {
+   "nom": "Ville-Saint-Jacques",
+   "code": "77516",
+   "codesPostaux": [
+    "77130"
+   ]
+  },
+  {
+   "nom": "Villevaudé",
+   "code": "77517",
+   "codesPostaux": [
+    "77410"
+   ]
+  },
+  {
+   "nom": "Villiers-en-Bière",
+   "code": "77518",
+   "codesPostaux": [
+    "77190"
+   ]
+  },
+  {
+   "nom": "Villiers-Saint-Georges",
+   "code": "77519",
+   "codesPostaux": [
+    "77560"
+   ]
+  },
+  {
+   "nom": "Villiers-sous-Grez",
+   "code": "77520",
+   "codesPostaux": [
+    "77760"
+   ]
+  },
+  {
+   "nom": "Villiers-sur-Morin",
+   "code": "77521",
+   "codesPostaux": [
+    "77580"
+   ]
+  },
+  {
+   "nom": "Villiers-sur-Seine",
+   "code": "77522",
+   "codesPostaux": [
+    "77114"
+   ]
+  },
+  {
+   "nom": "Villuis",
+   "code": "77523",
+   "codesPostaux": [
+    "77480"
+   ]
+  },
+  {
+   "nom": "Vimpelles",
+   "code": "77524",
+   "codesPostaux": [
+    "77520"
+   ]
+  },
+  {
+   "nom": "Vinantes",
+   "code": "77525",
+   "codesPostaux": [
+    "77230"
+   ]
+  },
+  {
+   "nom": "Vincy-Manœuvre",
+   "code": "77526",
+   "codesPostaux": [
+    "77139"
+   ]
+  },
+  {
+   "nom": "Voinsles",
+   "code": "77527",
+   "codesPostaux": [
+    "77540"
+   ]
+  },
+  {
+   "nom": "Voisenon",
+   "code": "77528",
+   "codesPostaux": [
+    "77950"
+   ]
+  },
+  {
+   "nom": "Voulangis",
+   "code": "77529",
+   "codesPostaux": [
+    "77580"
+   ]
+  },
+  {
+   "nom": "Voulton",
+   "code": "77530",
+   "codesPostaux": [
+    "77560"
+   ]
+  },
+  {
+   "nom": "Voulx",
+   "code": "77531",
+   "codesPostaux": [
+    "77940"
+   ]
+  },
+  {
+   "nom": "Vulaines-lès-Provins",
+   "code": "77532",
+   "codesPostaux": [
+    "77160"
+   ]
+  },
+  {
+   "nom": "Vulaines-sur-Seine",
+   "code": "77533",
+   "codesPostaux": [
+    "77870"
+   ]
+  },
+  {
+   "nom": "Yèbles",
+   "code": "77534",
+   "codesPostaux": [
+    "77390"
+   ]
+  }
+ ],
+ "78": [
+  {
+   "nom": "Ablis",
+   "code": "78003",
+   "codesPostaux": [
+    "78660"
+   ]
+  },
+  {
+   "nom": "Achères",
+   "code": "78005",
+   "codesPostaux": [
+    "78260"
+   ]
+  },
+  {
+   "nom": "Adainville",
+   "code": "78006",
+   "codesPostaux": [
+    "78113"
+   ]
+  },
+  {
+   "nom": "Aigremont",
+   "code": "78007",
+   "codesPostaux": [
+    "78240"
+   ]
+  },
+  {
+   "nom": "Allainville",
+   "code": "78009",
+   "codesPostaux": [
+    "78660"
+   ]
+  },
+  {
+   "nom": "Les Alluets-le-Roi",
+   "code": "78010",
+   "codesPostaux": [
+    "78580"
+   ]
+  },
+  {
+   "nom": "Andelu",
+   "code": "78013",
+   "codesPostaux": [
+    "78770"
+   ]
+  },
+  {
+   "nom": "Andrésy",
+   "code": "78015",
+   "codesPostaux": [
+    "78570"
+   ]
+  },
+  {
+   "nom": "Arnouville-lès-Mantes",
+   "code": "78020",
+   "codesPostaux": [
+    "78790"
+   ]
+  },
+  {
+   "nom": "Aubergenville",
+   "code": "78029",
+   "codesPostaux": [
+    "78410"
+   ]
+  },
+  {
+   "nom": "Auffargis",
+   "code": "78030",
+   "codesPostaux": [
+    "78610"
+   ]
+  },
+  {
+   "nom": "Auffreville-Brasseuil",
+   "code": "78031",
+   "codesPostaux": [
+    "78930"
+   ]
+  },
+  {
+   "nom": "Aulnay-sur-Mauldre",
+   "code": "78033",
+   "codesPostaux": [
+    "78126"
+   ]
+  },
+  {
+   "nom": "Auteuil",
+   "code": "78034",
+   "codesPostaux": [
+    "78770"
+   ]
+  },
+  {
+   "nom": "Autouillet",
+   "code": "78036",
+   "codesPostaux": [
+    "78770"
+   ]
+  },
+  {
+   "nom": "Bailly",
+   "code": "78043",
+   "codesPostaux": [
+    "78870"
+   ]
+  },
+  {
+   "nom": "Bazainville",
+   "code": "78048",
+   "codesPostaux": [
+    "78550"
+   ]
+  },
+  {
+   "nom": "Bazemont",
+   "code": "78049",
+   "codesPostaux": [
+    "78580"
+   ]
+  },
+  {
+   "nom": "Bazoches-sur-Guyonne",
+   "code": "78050",
+   "codesPostaux": [
+    "78490"
+   ]
+  },
+  {
+   "nom": "Béhoust",
+   "code": "78053",
+   "codesPostaux": [
+    "78910"
+   ]
+  },
+  {
+   "nom": "Bennecourt",
+   "code": "78057",
+   "codesPostaux": [
+    "78270"
+   ]
+  },
+  {
+   "nom": "Beynes",
+   "code": "78062",
+   "codesPostaux": [
+    "78650"
+   ]
+  },
+  {
+   "nom": "Blaru",
+   "code": "78068",
+   "codesPostaux": [
+    "78270"
+   ]
+  },
+  {
+   "nom": "Boinville-en-Mantois",
+   "code": "78070",
+   "codesPostaux": [
+    "78930"
+   ]
+  },
+  {
+   "nom": "Boinville-le-Gaillard",
+   "code": "78071",
+   "codesPostaux": [
+    "78660"
+   ]
+  },
+  {
+   "nom": "Boinvilliers",
+   "code": "78072",
+   "codesPostaux": [
+    "78200"
+   ]
+  },
+  {
+   "nom": "Bois-d'Arcy",
+   "code": "78073",
+   "codesPostaux": [
+    "78390"
+   ]
+  },
+  {
+   "nom": "Boissets",
+   "code": "78076",
+   "codesPostaux": [
+    "78910"
+   ]
+  },
+  {
+   "nom": "La Boissière-École",
+   "code": "78077",
+   "codesPostaux": [
+    "78125"
+   ]
+  },
+  {
+   "nom": "Boissy-Mauvoisin",
+   "code": "78082",
+   "codesPostaux": [
+    "78200"
+   ]
+  },
+  {
+   "nom": "Boissy-sans-Avoir",
+   "code": "78084",
+   "codesPostaux": [
+    "78490"
+   ]
+  },
+  {
+   "nom": "Bonnelles",
+   "code": "78087",
+   "codesPostaux": [
+    "78830"
+   ]
+  },
+  {
+   "nom": "Bonnières-sur-Seine",
+   "code": "78089",
+   "codesPostaux": [
+    "78270"
+   ]
+  },
+  {
+   "nom": "Bouafle",
+   "code": "78090",
+   "codesPostaux": [
+    "78410"
+   ]
+  },
+  {
+   "nom": "Bougival",
+   "code": "78092",
+   "codesPostaux": [
+    "78380"
+   ]
+  },
+  {
+   "nom": "Bourdonné",
+   "code": "78096",
+   "codesPostaux": [
+    "78113"
+   ]
+  },
+  {
+   "nom": "Breuil-Bois-Robert",
+   "code": "78104",
+   "codesPostaux": [
+    "78930"
+   ]
+  },
+  {
+   "nom": "Bréval",
+   "code": "78107",
+   "codesPostaux": [
+    "78980"
+   ]
+  },
+  {
+   "nom": "Les Bréviaires",
+   "code": "78108",
+   "codesPostaux": [
+    "78610"
+   ]
+  },
+  {
+   "nom": "Brueil-en-Vexin",
+   "code": "78113",
+   "codesPostaux": [
+    "78440"
+   ]
+  },
+  {
+   "nom": "Buc",
+   "code": "78117",
+   "codesPostaux": [
+    "78530"
+   ]
+  },
+  {
+   "nom": "Buchelay",
+   "code": "78118",
+   "codesPostaux": [
+    "78200"
+   ]
+  },
+  {
+   "nom": "Bullion",
+   "code": "78120",
+   "codesPostaux": [
+    "78830"
+   ]
+  },
+  {
+   "nom": "Carrières-sous-Poissy",
+   "code": "78123",
+   "codesPostaux": [
+    "78955"
+   ]
+  },
+  {
+   "nom": "Carrières-sur-Seine",
+   "code": "78124",
+   "codesPostaux": [
+    "78420"
+   ]
+  },
+  {
+   "nom": "La Celle-les-Bordes",
+   "code": "78125",
+   "codesPostaux": [
+    "78720"
+   ]
+  },
+  {
+   "nom": "La Celle-Saint-Cloud",
+   "code": "78126",
+   "codesPostaux": [
+    "78170"
+   ]
+  },
+  {
+   "nom": "Cernay-la-Ville",
+   "code": "78128",
+   "codesPostaux": [
+    "78720"
+   ]
+  },
+  {
+   "nom": "Chambourcy",
+   "code": "78133",
+   "codesPostaux": [
+    "78240"
+   ]
+  },
+  {
+   "nom": "Chanteloup-les-Vignes",
+   "code": "78138",
+   "codesPostaux": [
+    "78570"
+   ]
+  },
+  {
+   "nom": "Chapet",
+   "code": "78140",
+   "codesPostaux": [
+    "78130"
+   ]
+  },
+  {
+   "nom": "Châteaufort",
+   "code": "78143",
+   "codesPostaux": [
+    "78117"
+   ]
+  },
+  {
+   "nom": "Chatou",
+   "code": "78146",
+   "codesPostaux": [
+    "78400"
+   ]
+  },
+  {
+   "nom": "Chaufour-lès-Bonnières",
+   "code": "78147",
+   "codesPostaux": [
+    "78270"
+   ]
+  },
+  {
+   "nom": "Chavenay",
+   "code": "78152",
+   "codesPostaux": [
+    "78450"
+   ]
+  },
+  {
+   "nom": "Le Chesnay-Rocquencourt",
+   "code": "78158",
+   "codesPostaux": [
+    "78150"
+   ]
+  },
+  {
+   "nom": "Chevreuse",
+   "code": "78160",
+   "codesPostaux": [
+    "78460"
+   ]
+  },
+  {
+   "nom": "Choisel",
+   "code": "78162",
+   "codesPostaux": [
+    "78460"
+   ]
+  },
+  {
+   "nom": "Civry-la-Forêt",
+   "code": "78163",
+   "codesPostaux": [
+    "78910"
+   ]
+  },
+  {
+   "nom": "Clairefontaine-en-Yvelines",
+   "code": "78164",
+   "codesPostaux": [
+    "78120"
+   ]
+  },
+  {
+   "nom": "Les Clayes-sous-Bois",
+   "code": "78165",
+   "codesPostaux": [
+    "78340"
+   ]
+  },
+  {
+   "nom": "Coignières",
+   "code": "78168",
+   "codesPostaux": [
+    "78310"
+   ]
+  },
+  {
+   "nom": "Condé-sur-Vesgre",
+   "code": "78171",
+   "codesPostaux": [
+    "78113"
+   ]
+  },
+  {
+   "nom": "Conflans-Sainte-Honorine",
+   "code": "78172",
+   "codesPostaux": [
+    "78700"
+   ]
+  },
+  {
+   "nom": "Courgent",
+   "code": "78185",
+   "codesPostaux": [
+    "78790"
+   ]
+  },
+  {
+   "nom": "Cravent",
+   "code": "78188",
+   "codesPostaux": [
+    "78270"
+   ]
+  },
+  {
+   "nom": "Crespières",
+   "code": "78189",
+   "codesPostaux": [
+    "78121"
+   ]
+  },
+  {
+   "nom": "Croissy-sur-Seine",
+   "code": "78190",
+   "codesPostaux": [
+    "78290"
+   ]
+  },
+  {
+   "nom": "Dammartin-en-Serve",
+   "code": "78192",
+   "codesPostaux": [
+    "78111"
+   ]
+  },
+  {
+   "nom": "Dampierre-en-Yvelines",
+   "code": "78193",
+   "codesPostaux": [
+    "78720"
+   ]
+  },
+  {
+   "nom": "Dannemarie",
+   "code": "78194",
+   "codesPostaux": [
+    "78550"
+   ]
+  },
+  {
+   "nom": "Davron",
+   "code": "78196",
+   "codesPostaux": [
+    "78810"
+   ]
+  },
+  {
+   "nom": "Drocourt",
+   "code": "78202",
+   "codesPostaux": [
+    "78440"
+   ]
+  },
+  {
+   "nom": "Ecquevilly",
+   "code": "78206",
+   "codesPostaux": [
+    "78920"
+   ]
+  },
+  {
+   "nom": "Élancourt",
+   "code": "78208",
+   "codesPostaux": [
+    "78990"
+   ]
+  },
+  {
+   "nom": "Émancé",
+   "code": "78209",
+   "codesPostaux": [
+    "78125"
+   ]
+  },
+  {
+   "nom": "Épône",
+   "code": "78217",
+   "codesPostaux": [
+    "78680"
+   ]
+  },
+  {
+   "nom": "Les Essarts-le-Roi",
+   "code": "78220",
+   "codesPostaux": [
+    "78690"
+   ]
+  },
+  {
+   "nom": "L'Étang-la-Ville",
+   "code": "78224",
+   "codesPostaux": [
+    "78620"
+   ]
+  },
+  {
+   "nom": "Évecquemont",
+   "code": "78227",
+   "codesPostaux": [
+    "78740"
+   ]
+  },
+  {
+   "nom": "La Falaise",
+   "code": "78230",
+   "codesPostaux": [
+    "78410"
+   ]
+  },
+  {
+   "nom": "Favrieux",
+   "code": "78231",
+   "codesPostaux": [
+    "78200"
+   ]
+  },
+  {
+   "nom": "Feucherolles",
+   "code": "78233",
+   "codesPostaux": [
+    "78810"
+   ]
+  },
+  {
+   "nom": "Flacourt",
+   "code": "78234",
+   "codesPostaux": [
+    "78200"
+   ]
+  },
+  {
+   "nom": "Flexanville",
+   "code": "78236",
+   "codesPostaux": [
+    "78910"
+   ]
+  },
+  {
+   "nom": "Flins-Neuve-Église",
+   "code": "78237",
+   "codesPostaux": [
+    "78790"
+   ]
+  },
+  {
+   "nom": "Flins-sur-Seine",
+   "code": "78238",
+   "codesPostaux": [
+    "78410"
+   ]
+  },
+  {
+   "nom": "Follainville-Dennemont",
+   "code": "78239",
+   "codesPostaux": [
+    "78520"
+   ]
+  },
+  {
+   "nom": "Fontenay-le-Fleury",
+   "code": "78242",
+   "codesPostaux": [
+    "78330"
+   ]
+  },
+  {
+   "nom": "Fontenay-Mauvoisin",
+   "code": "78245",
+   "codesPostaux": [
+    "78200"
+   ]
+  },
+  {
+   "nom": "Fontenay-Saint-Père",
+   "code": "78246",
+   "codesPostaux": [
+    "78440"
+   ]
+  },
+  {
+   "nom": "Freneuse",
+   "code": "78255",
+   "codesPostaux": [
+    "78840"
+   ]
+  },
+  {
+   "nom": "Gaillon-sur-Montcient",
+   "code": "78261",
+   "codesPostaux": [
+    "78250"
+   ]
+  },
+  {
+   "nom": "Galluis",
+   "code": "78262",
+   "codesPostaux": [
+    "78490"
+   ]
+  },
+  {
+   "nom": "Gambais",
+   "code": "78263",
+   "codesPostaux": [
+    "78950"
+   ]
+  },
+  {
+   "nom": "Gambaiseuil",
+   "code": "78264",
+   "codesPostaux": [
+    "78490"
+   ]
+  },
+  {
+   "nom": "Garancières",
+   "code": "78265",
+   "codesPostaux": [
+    "78890"
+   ]
+  },
+  {
+   "nom": "Gargenville",
+   "code": "78267",
+   "codesPostaux": [
+    "78440"
+   ]
+  },
+  {
+   "nom": "Gazeran",
+   "code": "78269",
+   "codesPostaux": [
+    "78125"
+   ]
+  },
+  {
+   "nom": "Gommecourt",
+   "code": "78276",
+   "codesPostaux": [
+    "78270"
+   ]
+  },
+  {
+   "nom": "Goupillières",
+   "code": "78278",
+   "codesPostaux": [
+    "78770"
+   ]
+  },
+  {
+   "nom": "Goussonville",
+   "code": "78281",
+   "codesPostaux": [
+    "78930"
+   ]
+  },
+  {
+   "nom": "Grandchamp",
+   "code": "78283",
+   "codesPostaux": [
+    "78113"
+   ]
+  },
+  {
+   "nom": "Gressey",
+   "code": "78285",
+   "codesPostaux": [
+    "78550"
+   ]
+  },
+  {
+   "nom": "Grosrouvre",
+   "code": "78289",
+   "codesPostaux": [
+    "78490"
+   ]
+  },
+  {
+   "nom": "Guernes",
+   "code": "78290",
+   "codesPostaux": [
+    "78520"
+   ]
+  },
+  {
+   "nom": "Guerville",
+   "code": "78291",
+   "codesPostaux": [
+    "78930"
+   ]
+  },
+  {
+   "nom": "Guitrancourt",
+   "code": "78296",
+   "codesPostaux": [
+    "78440"
+   ]
+  },
+  {
+   "nom": "Guyancourt",
+   "code": "78297",
+   "codesPostaux": [
+    "78280"
+   ]
+  },
+  {
+   "nom": "Hardricourt",
+   "code": "78299",
+   "codesPostaux": [
+    "78250"
+   ]
+  },
+  {
+   "nom": "Hargeville",
+   "code": "78300",
+   "codesPostaux": [
+    "78790"
+   ]
+  },
+  {
+   "nom": "La Hauteville",
+   "code": "78302",
+   "codesPostaux": [
+    "78113"
+   ]
+  },
+  {
+   "nom": "Herbeville",
+   "code": "78305",
+   "codesPostaux": [
+    "78580"
+   ]
+  },
+  {
+   "nom": "Hermeray",
+   "code": "78307",
+   "codesPostaux": [
+    "78125"
+   ]
+  },
+  {
+   "nom": "Houdan",
+   "code": "78310",
+   "codesPostaux": [
+    "78550"
+   ]
+  },
+  {
+   "nom": "Houilles",
+   "code": "78311",
+   "codesPostaux": [
+    "78800"
+   ]
+  },
+  {
+   "nom": "Issou",
+   "code": "78314",
+   "codesPostaux": [
+    "78440"
+   ]
+  },
+  {
+   "nom": "Jambville",
+   "code": "78317",
+   "codesPostaux": [
+    "78440"
+   ]
+  },
+  {
+   "nom": "Notre-Dame-de-la-Mer",
+   "code": "78320",
+   "codesPostaux": [
+    "78270"
+   ]
+  },
+  {
+   "nom": "Jouars-Pontchartrain",
+   "code": "78321",
+   "codesPostaux": [
+    "78760"
+   ]
+  },
+  {
+   "nom": "Jouy-en-Josas",
+   "code": "78322",
+   "codesPostaux": [
+    "78350"
+   ]
+  },
+  {
+   "nom": "Jouy-Mauvoisin",
+   "code": "78324",
+   "codesPostaux": [
+    "78200"
+   ]
+  },
+  {
+   "nom": "Jumeauville",
+   "code": "78325",
+   "codesPostaux": [
+    "78580"
+   ]
+  },
+  {
+   "nom": "Juziers",
+   "code": "78327",
+   "codesPostaux": [
+    "78820"
+   ]
+  },
+  {
+   "nom": "Lainville-en-Vexin",
+   "code": "78329",
+   "codesPostaux": [
+    "78440"
+   ]
+  },
+  {
+   "nom": "Lévis-Saint-Nom",
+   "code": "78334",
+   "codesPostaux": [
+    "78320"
+   ]
+  },
+  {
+   "nom": "Limay",
+   "code": "78335",
+   "codesPostaux": [
+    "78520"
+   ]
+  },
+  {
+   "nom": "Limetz-Villez",
+   "code": "78337",
+   "codesPostaux": [
+    "78270"
+   ]
+  },
+  {
+   "nom": "Les Loges-en-Josas",
+   "code": "78343",
+   "codesPostaux": [
+    "78350"
+   ]
+  },
+  {
+   "nom": "Lommoye",
+   "code": "78344",
+   "codesPostaux": [
+    "78270"
+   ]
+  },
+  {
+   "nom": "Longnes",
+   "code": "78346",
+   "codesPostaux": [
+    "78980"
+   ]
+  },
+  {
+   "nom": "Longvilliers",
+   "code": "78349",
+   "codesPostaux": [
+    "78730"
+   ]
+  },
+  {
+   "nom": "Louveciennes",
+   "code": "78350",
+   "codesPostaux": [
+    "78430"
+   ]
+  },
+  {
+   "nom": "Magnanville",
+   "code": "78354",
+   "codesPostaux": [
+    "78200"
+   ]
+  },
+  {
+   "nom": "Magny-les-Hameaux",
+   "code": "78356",
+   "codesPostaux": [
+    "78114"
+   ]
+  },
+  {
+   "nom": "Maisons-Laffitte",
+   "code": "78358",
+   "codesPostaux": [
+    "78600"
+   ]
+  },
+  {
+   "nom": "Mantes-la-Jolie",
+   "code": "78361",
+   "codesPostaux": [
+    "78200"
+   ]
+  },
+  {
+   "nom": "Mantes-la-Ville",
+   "code": "78362",
+   "codesPostaux": [
+    "78711"
+   ]
+  },
+  {
+   "nom": "Marcq",
+   "code": "78364",
+   "codesPostaux": [
+    "78770"
+   ]
+  },
+  {
+   "nom": "Mareil-le-Guyon",
+   "code": "78366",
+   "codesPostaux": [
+    "78490"
+   ]
+  },
+  {
+   "nom": "Mareil-Marly",
+   "code": "78367",
+   "codesPostaux": [
+    "78750"
+   ]
+  },
+  {
+   "nom": "Mareil-sur-Mauldre",
+   "code": "78368",
+   "codesPostaux": [
+    "78124"
+   ]
+  },
+  {
+   "nom": "Marly-le-Roi",
+   "code": "78372",
+   "codesPostaux": [
+    "78160"
+   ]
+  },
+  {
+   "nom": "Maule",
+   "code": "78380",
+   "codesPostaux": [
+    "78580"
+   ]
+  },
+  {
+   "nom": "Maulette",
+   "code": "78381",
+   "codesPostaux": [
+    "78550"
+   ]
+  },
+  {
+   "nom": "Maurecourt",
+   "code": "78382",
+   "codesPostaux": [
+    "78780"
+   ]
+  },
+  {
+   "nom": "Maurepas",
+   "code": "78383",
+   "codesPostaux": [
+    "78310"
+   ]
+  },
+  {
+   "nom": "Médan",
+   "code": "78384",
+   "codesPostaux": [
+    "78670"
+   ]
+  },
+  {
+   "nom": "Ménerville",
+   "code": "78385",
+   "codesPostaux": [
+    "78200"
+   ]
+  },
+  {
+   "nom": "Méré",
+   "code": "78389",
+   "codesPostaux": [
+    "78490"
+   ]
+  },
+  {
+   "nom": "Méricourt",
+   "code": "78391",
+   "codesPostaux": [
+    "78270"
+   ]
+  },
+  {
+   "nom": "Le Mesnil-le-Roi",
+   "code": "78396",
+   "codesPostaux": [
+    "78600"
+   ]
+  },
+  {
+   "nom": "Le Mesnil-Saint-Denis",
+   "code": "78397",
+   "codesPostaux": [
+    "78320"
+   ]
+  },
+  {
+   "nom": "Les Mesnuls",
+   "code": "78398",
+   "codesPostaux": [
+    "78490"
+   ]
+  },
+  {
+   "nom": "Meulan-en-Yvelines",
+   "code": "78401",
+   "codesPostaux": [
+    "78250"
+   ]
+  },
+  {
+   "nom": "Mézières-sur-Seine",
+   "code": "78402",
+   "codesPostaux": [
+    "78970"
+   ]
+  },
+  {
+   "nom": "Mézy-sur-Seine",
+   "code": "78403",
+   "codesPostaux": [
+    "78250"
+   ]
+  },
+  {
+   "nom": "Millemont",
+   "code": "78404",
+   "codesPostaux": [
+    "78940"
+   ]
+  },
+  {
+   "nom": "Milon-la-Chapelle",
+   "code": "78406",
+   "codesPostaux": [
+    "78470"
+   ]
+  },
+  {
+   "nom": "Mittainville",
+   "code": "78407",
+   "codesPostaux": [
+    "78125"
+   ]
+  },
+  {
+   "nom": "Moisson",
+   "code": "78410",
+   "codesPostaux": [
+    "78840"
+   ]
+  },
+  {
+   "nom": "Mondreville",
+   "code": "78413",
+   "codesPostaux": [
+    "78980"
+   ]
+  },
+  {
+   "nom": "Montainville",
+   "code": "78415",
+   "codesPostaux": [
+    "78124"
+   ]
+  },
+  {
+   "nom": "Montalet-le-Bois",
+   "code": "78416",
+   "codesPostaux": [
+    "78440"
+   ]
+  },
+  {
+   "nom": "Montchauvet",
+   "code": "78417",
+   "codesPostaux": [
+    "78790"
+   ]
+  },
+  {
+   "nom": "Montesson",
+   "code": "78418",
+   "codesPostaux": [
+    "78360"
+   ]
+  },
+  {
+   "nom": "Montfort-l'Amaury",
+   "code": "78420",
+   "codesPostaux": [
+    "78490"
+   ]
+  },
+  {
+   "nom": "Montigny-le-Bretonneux",
+   "code": "78423",
+   "codesPostaux": [
+    "78180"
+   ]
+  },
+  {
+   "nom": "Morainvilliers",
+   "code": "78431",
+   "codesPostaux": [
+    "78630"
+   ]
+  },
+  {
+   "nom": "Mousseaux-sur-Seine",
+   "code": "78437",
+   "codesPostaux": [
+    "78270"
+   ]
+  },
+  {
+   "nom": "Mulcent",
+   "code": "78439",
+   "codesPostaux": [
+    "78790"
+   ]
+  },
+  {
+   "nom": "Les Mureaux",
+   "code": "78440",
+   "codesPostaux": [
+    "78130"
+   ]
+  },
+  {
+   "nom": "Neauphle-le-Château",
+   "code": "78442",
+   "codesPostaux": [
+    "78640"
+   ]
+  },
+  {
+   "nom": "Neauphle-le-Vieux",
+   "code": "78443",
+   "codesPostaux": [
+    "78640"
+   ]
+  },
+  {
+   "nom": "Neauphlette",
+   "code": "78444",
+   "codesPostaux": [
+    "78980"
+   ]
+  },
+  {
+   "nom": "Nézel",
+   "code": "78451",
+   "codesPostaux": [
+    "78410"
+   ]
+  },
+  {
+   "nom": "Noisy-le-Roi",
+   "code": "78455",
+   "codesPostaux": [
+    "78590"
+   ]
+  },
+  {
+   "nom": "Oinville-sur-Montcient",
+   "code": "78460",
+   "codesPostaux": [
+    "78250"
+   ]
+  },
+  {
+   "nom": "Orcemont",
+   "code": "78464",
+   "codesPostaux": [
+    "78125"
+   ]
+  },
+  {
+   "nom": "Orgerus",
+   "code": "78465",
+   "codesPostaux": [
+    "78910"
+   ]
+  },
+  {
+   "nom": "Orgeval",
+   "code": "78466",
+   "codesPostaux": [
+    "78630"
+   ]
+  },
+  {
+   "nom": "Orphin",
+   "code": "78470",
+   "codesPostaux": [
+    "78125"
+   ]
+  },
+  {
+   "nom": "Orsonville",
+   "code": "78472",
+   "codesPostaux": [
+    "78660"
+   ]
+  },
+  {
+   "nom": "Orvilliers",
+   "code": "78474",
+   "codesPostaux": [
+    "78910"
+   ]
+  },
+  {
+   "nom": "Osmoy",
+   "code": "78475",
+   "codesPostaux": [
+    "78910"
+   ]
+  },
+  {
+   "nom": "Paray-Douaville",
+   "code": "78478",
+   "codesPostaux": [
+    "78660"
+   ]
+  },
+  {
+   "nom": "Le Pecq",
+   "code": "78481",
+   "codesPostaux": [
+    "78230"
+   ]
+  },
+  {
+   "nom": "Perdreauville",
+   "code": "78484",
+   "codesPostaux": [
+    "78200"
+   ]
+  },
+  {
+   "nom": "Le Perray-en-Yvelines",
+   "code": "78486",
+   "codesPostaux": [
+    "78610"
+   ]
+  },
+  {
+   "nom": "Plaisir",
+   "code": "78490",
+   "codesPostaux": [
+    "78370"
+   ]
+  },
+  {
+   "nom": "Poigny-la-Forêt",
+   "code": "78497",
+   "codesPostaux": [
+    "78125"
+   ]
+  },
+  {
+   "nom": "Poissy",
+   "code": "78498",
+   "codesPostaux": [
+    "78300"
+   ]
+  },
+  {
+   "nom": "Ponthévrard",
+   "code": "78499",
+   "codesPostaux": [
+    "78730"
+   ]
+  },
+  {
+   "nom": "Porcheville",
+   "code": "78501",
+   "codesPostaux": [
+    "78440"
+   ]
+  },
+  {
+   "nom": "Le Port-Marly",
+   "code": "78502",
+   "codesPostaux": [
+    "78560"
+   ]
+  },
+  {
+   "nom": "Prunay-le-Temple",
+   "code": "78505",
+   "codesPostaux": [
+    "78910"
+   ]
+  },
+  {
+   "nom": "Prunay-en-Yvelines",
+   "code": "78506",
+   "codesPostaux": [
+    "78660"
+   ]
+  },
+  {
+   "nom": "La Queue-les-Yvelines",
+   "code": "78513",
+   "codesPostaux": [
+    "78940"
+   ]
+  },
+  {
+   "nom": "Raizeux",
+   "code": "78516",
+   "codesPostaux": [
+    "78125"
+   ]
+  },
+  {
+   "nom": "Rambouillet",
+   "code": "78517",
+   "codesPostaux": [
+    "78120"
+   ]
+  },
+  {
+   "nom": "Rennemoulin",
+   "code": "78518",
+   "codesPostaux": [
+    "78590"
+   ]
+  },
+  {
+   "nom": "Richebourg",
+   "code": "78520",
+   "codesPostaux": [
+    "78550"
+   ]
+  },
+  {
+   "nom": "Rochefort-en-Yvelines",
+   "code": "78522",
+   "codesPostaux": [
+    "78730"
+   ]
+  },
+  {
+   "nom": "Rolleboise",
+   "code": "78528",
+   "codesPostaux": [
+    "78270"
+   ]
+  },
+  {
+   "nom": "Rosay",
+   "code": "78530",
+   "codesPostaux": [
+    "78790"
+   ]
+  },
+  {
+   "nom": "Rosny-sur-Seine",
+   "code": "78531",
+   "codesPostaux": [
+    "78710"
+   ]
+  },
+  {
+   "nom": "Sailly",
+   "code": "78536",
+   "codesPostaux": [
+    "78440"
+   ]
+  },
+  {
+   "nom": "Saint-Arnoult-en-Yvelines",
+   "code": "78537",
+   "codesPostaux": [
+    "78730"
+   ]
+  },
+  {
+   "nom": "Saint-Cyr-l'École",
+   "code": "78545",
+   "codesPostaux": [
+    "78210"
+   ]
+  },
+  {
+   "nom": "Saint-Forget",
+   "code": "78548",
+   "codesPostaux": [
+    "78720"
+   ]
+  },
+  {
+   "nom": "Saint-Germain-de-la-Grange",
+   "code": "78550",
+   "codesPostaux": [
+    "78640"
+   ]
+  },
+  {
+   "nom": "Saint-Germain-en-Laye",
+   "code": "78551",
+   "codesPostaux": [
+    "78100",
+    "78112"
+   ]
+  },
+  {
+   "nom": "Saint-Hilarion",
+   "code": "78557",
+   "codesPostaux": [
+    "78125"
+   ]
+  },
+  {
+   "nom": "Saint-Illiers-la-Ville",
+   "code": "78558",
+   "codesPostaux": [
+    "78980"
+   ]
+  },
+  {
+   "nom": "Saint-Illiers-le-Bois",
+   "code": "78559",
+   "codesPostaux": [
+    "78980"
+   ]
+  },
+  {
+   "nom": "Saint-Lambert",
+   "code": "78561",
+   "codesPostaux": [
+    "78470"
+   ]
+  },
+  {
+   "nom": "Saint-Léger-en-Yvelines",
+   "code": "78562",
+   "codesPostaux": [
+    "78610"
+   ]
+  },
+  {
+   "nom": "Saint-Martin-de-Bréthencourt",
+   "code": "78564",
+   "codesPostaux": [
+    "78660"
+   ]
+  },
+  {
+   "nom": "Saint-Martin-des-Champs",
+   "code": "78565",
+   "codesPostaux": [
+    "78790"
+   ]
+  },
+  {
+   "nom": "Saint-Martin-la-Garenne",
+   "code": "78567",
+   "codesPostaux": [
+    "78520"
+   ]
+  },
+  {
+   "nom": "Sainte-Mesme",
+   "code": "78569",
+   "codesPostaux": [
+    "78730"
+   ]
+  },
+  {
+   "nom": "Saint-Nom-la-Bretèche",
+   "code": "78571",
+   "codesPostaux": [
+    "78860"
+   ]
+  },
+  {
+   "nom": "Saint-Rémy-lès-Chevreuse",
+   "code": "78575",
+   "codesPostaux": [
+    "78470"
+   ]
+  },
+  {
+   "nom": "Saint-Rémy-l'Honoré",
+   "code": "78576",
+   "codesPostaux": [
+    "78690"
+   ]
+  },
+  {
+   "nom": "Sartrouville",
+   "code": "78586",
+   "codesPostaux": [
+    "78500"
+   ]
+  },
+  {
+   "nom": "Saulx-Marchais",
+   "code": "78588",
+   "codesPostaux": [
+    "78650"
+   ]
+  },
+  {
+   "nom": "Senlisse",
+   "code": "78590",
+   "codesPostaux": [
+    "78720"
+   ]
+  },
+  {
+   "nom": "Septeuil",
+   "code": "78591",
+   "codesPostaux": [
+    "78790"
+   ]
+  },
+  {
+   "nom": "Soindres",
+   "code": "78597",
+   "codesPostaux": [
+    "78200"
+   ]
+  },
+  {
+   "nom": "Sonchamp",
+   "code": "78601",
+   "codesPostaux": [
+    "78120"
+   ]
+  },
+  {
+   "nom": "Tacoignières",
+   "code": "78605",
+   "codesPostaux": [
+    "78910"
+   ]
+  },
+  {
+   "nom": "Le Tartre-Gaudran",
+   "code": "78606",
+   "codesPostaux": [
+    "78113"
+   ]
+  },
+  {
+   "nom": "Le Tertre-Saint-Denis",
+   "code": "78608",
+   "codesPostaux": [
+    "78980"
+   ]
+  },
+  {
+   "nom": "Tessancourt-sur-Aubette",
+   "code": "78609",
+   "codesPostaux": [
+    "78250"
+   ]
+  },
+  {
+   "nom": "Thiverval-Grignon",
+   "code": "78615",
+   "codesPostaux": [
+    "78850"
+   ]
+  },
+  {
+   "nom": "Thoiry",
+   "code": "78616",
+   "codesPostaux": [
+    "78770"
+   ]
+  },
+  {
+   "nom": "Tilly",
+   "code": "78618",
+   "codesPostaux": [
+    "78790"
+   ]
+  },
+  {
+   "nom": "Toussus-le-Noble",
+   "code": "78620",
+   "codesPostaux": [
+    "78117"
+   ]
+  },
+  {
+   "nom": "Trappes",
+   "code": "78621",
+   "codesPostaux": [
+    "78190"
+   ]
+  },
+  {
+   "nom": "Le Tremblay-sur-Mauldre",
+   "code": "78623",
+   "codesPostaux": [
+    "78490"
+   ]
+  },
+  {
+   "nom": "Triel-sur-Seine",
+   "code": "78624",
+   "codesPostaux": [
+    "78510"
+   ]
+  },
+  {
+   "nom": "Vaux-sur-Seine",
+   "code": "78638",
+   "codesPostaux": [
+    "78740"
+   ]
+  },
+  {
+   "nom": "Vélizy-Villacoublay",
+   "code": "78640",
+   "codesPostaux": [
+    "78140"
+   ]
+  },
+  {
+   "nom": "Verneuil-sur-Seine",
+   "code": "78642",
+   "codesPostaux": [
+    "78480"
+   ]
+  },
+  {
+   "nom": "Vernouillet",
+   "code": "78643",
+   "codesPostaux": [
+    "78540"
+   ]
+  },
+  {
+   "nom": "La Verrière",
+   "code": "78644",
+   "codesPostaux": [
+    "78320"
+   ]
+  },
+  {
+   "nom": "Versailles",
+   "code": "78646",
+   "codesPostaux": [
+    "78000"
+   ]
+  },
+  {
+   "nom": "Vert",
+   "code": "78647",
+   "codesPostaux": [
+    "78930"
+   ]
+  },
+  {
+   "nom": "Le Vésinet",
+   "code": "78650",
+   "codesPostaux": [
+    "78110"
+   ]
+  },
+  {
+   "nom": "Vicq",
+   "code": "78653",
+   "codesPostaux": [
+    "78490"
+   ]
+  },
+  {
+   "nom": "Vieille-Église-en-Yvelines",
+   "code": "78655",
+   "codesPostaux": [
+    "78125"
+   ]
+  },
+  {
+   "nom": "La Villeneuve-en-Chevrie",
+   "code": "78668",
+   "codesPostaux": [
+    "78270"
+   ]
+  },
+  {
+   "nom": "Villennes-sur-Seine",
+   "code": "78672",
+   "codesPostaux": [
+    "78670"
+   ]
+  },
+  {
+   "nom": "Villepreux",
+   "code": "78674",
+   "codesPostaux": [
+    "78450"
+   ]
+  },
+  {
+   "nom": "Villette",
+   "code": "78677",
+   "codesPostaux": [
+    "78930"
+   ]
+  },
+  {
+   "nom": "Villiers-le-Mahieu",
+   "code": "78681",
+   "codesPostaux": [
+    "78770"
+   ]
+  },
+  {
+   "nom": "Villiers-Saint-Frédéric",
+   "code": "78683",
+   "codesPostaux": [
+    "78640"
+   ]
+  },
+  {
+   "nom": "Viroflay",
+   "code": "78686",
+   "codesPostaux": [
+    "78220"
+   ]
+  },
+  {
+   "nom": "Voisins-le-Bretonneux",
+   "code": "78688",
+   "codesPostaux": [
+    "78960"
+   ]
+  }
+ ],
+ "91": [
+  {
+   "nom": "Abbéville-la-Rivière",
+   "code": "91001",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Angerville",
+   "code": "91016",
+   "codesPostaux": [
+    "91670"
+   ]
+  },
+  {
+   "nom": "Angervilliers",
+   "code": "91017",
+   "codesPostaux": [
+    "91470"
+   ]
+  },
+  {
+   "nom": "Arpajon",
+   "code": "91021",
+   "codesPostaux": [
+    "91290"
+   ]
+  },
+  {
+   "nom": "Arrancourt",
+   "code": "91022",
+   "codesPostaux": [
+    "91690"
+   ]
+  },
+  {
+   "nom": "Athis-Mons",
+   "code": "91027",
+   "codesPostaux": [
+    "91200"
+   ]
+  },
+  {
+   "nom": "Authon-la-Plaine",
+   "code": "91035",
+   "codesPostaux": [
+    "91410"
+   ]
+  },
+  {
+   "nom": "Auvernaux",
+   "code": "91037",
+   "codesPostaux": [
+    "91830"
+   ]
+  },
+  {
+   "nom": "Auvers-Saint-Georges",
+   "code": "91038",
+   "codesPostaux": [
+    "91580"
+   ]
+  },
+  {
+   "nom": "Avrainville",
+   "code": "91041",
+   "codesPostaux": [
+    "91630"
+   ]
+  },
+  {
+   "nom": "Ballainvilliers",
+   "code": "91044",
+   "codesPostaux": [
+    "91160"
+   ]
+  },
+  {
+   "nom": "Ballancourt-sur-Essonne",
+   "code": "91045",
+   "codesPostaux": [
+    "91610"
+   ]
+  },
+  {
+   "nom": "Baulne",
+   "code": "91047",
+   "codesPostaux": [
+    "91590"
+   ]
+  },
+  {
+   "nom": "Bièvres",
+   "code": "91064",
+   "codesPostaux": [
+    "91570"
+   ]
+  },
+  {
+   "nom": "Blandy",
+   "code": "91067",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Boigneville",
+   "code": "91069",
+   "codesPostaux": [
+    "91720"
+   ]
+  },
+  {
+   "nom": "Bois-Herpin",
+   "code": "91075",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Boissy-la-Rivière",
+   "code": "91079",
+   "codesPostaux": [
+    "91690"
+   ]
+  },
+  {
+   "nom": "Boissy-le-Cutté",
+   "code": "91080",
+   "codesPostaux": [
+    "91590"
+   ]
+  },
+  {
+   "nom": "Boissy-le-Sec",
+   "code": "91081",
+   "codesPostaux": [
+    "91870"
+   ]
+  },
+  {
+   "nom": "Boissy-sous-Saint-Yon",
+   "code": "91085",
+   "codesPostaux": [
+    "91790"
+   ]
+  },
+  {
+   "nom": "Bondoufle",
+   "code": "91086",
+   "codesPostaux": [
+    "91070"
+   ]
+  },
+  {
+   "nom": "Boullay-les-Troux",
+   "code": "91093",
+   "codesPostaux": [
+    "91470"
+   ]
+  },
+  {
+   "nom": "Bouray-sur-Juine",
+   "code": "91095",
+   "codesPostaux": [
+    "91850"
+   ]
+  },
+  {
+   "nom": "Boussy-Saint-Antoine",
+   "code": "91097",
+   "codesPostaux": [
+    "91800"
+   ]
+  },
+  {
+   "nom": "Boutervilliers",
+   "code": "91098",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Boutigny-sur-Essonne",
+   "code": "91099",
+   "codesPostaux": [
+    "91820"
+   ]
+  },
+  {
+   "nom": "Bouville",
+   "code": "91100",
+   "codesPostaux": [
+    "91880"
+   ]
+  },
+  {
+   "nom": "Brétigny-sur-Orge",
+   "code": "91103",
+   "codesPostaux": [
+    "91220"
+   ]
+  },
+  {
+   "nom": "Breuillet",
+   "code": "91105",
+   "codesPostaux": [
+    "91650"
+   ]
+  },
+  {
+   "nom": "Breux-Jouy",
+   "code": "91106",
+   "codesPostaux": [
+    "91650"
+   ]
+  },
+  {
+   "nom": "Brières-les-Scellés",
+   "code": "91109",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Briis-sous-Forges",
+   "code": "91111",
+   "codesPostaux": [
+    "91640"
+   ]
+  },
+  {
+   "nom": "Brouy",
+   "code": "91112",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Brunoy",
+   "code": "91114",
+   "codesPostaux": [
+    "91800"
+   ]
+  },
+  {
+   "nom": "Bruyères-le-Châtel",
+   "code": "91115",
+   "codesPostaux": [
+    "91680"
+   ]
+  },
+  {
+   "nom": "Buno-Bonnevaux",
+   "code": "91121",
+   "codesPostaux": [
+    "91720"
+   ]
+  },
+  {
+   "nom": "Bures-sur-Yvette",
+   "code": "91122",
+   "codesPostaux": [
+    "91440"
+   ]
+  },
+  {
+   "nom": "Cerny",
+   "code": "91129",
+   "codesPostaux": [
+    "91590"
+   ]
+  },
+  {
+   "nom": "Chalo-Saint-Mars",
+   "code": "91130",
+   "codesPostaux": [
+    "91780"
+   ]
+  },
+  {
+   "nom": "Chalou-Moulineux",
+   "code": "91131",
+   "codesPostaux": [
+    "91740"
+   ]
+  },
+  {
+   "nom": "Chamarande",
+   "code": "91132",
+   "codesPostaux": [
+    "91730"
+   ]
+  },
+  {
+   "nom": "Champcueil",
+   "code": "91135",
+   "codesPostaux": [
+    "91750"
+   ]
+  },
+  {
+   "nom": "Champlan",
+   "code": "91136",
+   "codesPostaux": [
+    "91160"
+   ]
+  },
+  {
+   "nom": "Champmotteux",
+   "code": "91137",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Chatignonville",
+   "code": "91145",
+   "codesPostaux": [
+    "91410"
+   ]
+  },
+  {
+   "nom": "Chauffour-lès-Étréchy",
+   "code": "91148",
+   "codesPostaux": [
+    "91580"
+   ]
+  },
+  {
+   "nom": "Cheptainville",
+   "code": "91156",
+   "codesPostaux": [
+    "91630"
+   ]
+  },
+  {
+   "nom": "Chevannes",
+   "code": "91159",
+   "codesPostaux": [
+    "91750"
+   ]
+  },
+  {
+   "nom": "Chilly-Mazarin",
+   "code": "91161",
+   "codesPostaux": [
+    "91380"
+   ]
+  },
+  {
+   "nom": "Corbeil-Essonnes",
+   "code": "91174",
+   "codesPostaux": [
+    "91100"
+   ]
+  },
+  {
+   "nom": "Corbreuse",
+   "code": "91175",
+   "codesPostaux": [
+    "91410"
+   ]
+  },
+  {
+   "nom": "Le Coudray-Montceaux",
+   "code": "91179",
+   "codesPostaux": [
+    "91830"
+   ]
+  },
+  {
+   "nom": "Courances",
+   "code": "91180",
+   "codesPostaux": [
+    "91490"
+   ]
+  },
+  {
+   "nom": "Courdimanche-sur-Essonne",
+   "code": "91184",
+   "codesPostaux": [
+    "91720"
+   ]
+  },
+  {
+   "nom": "Courson-Monteloup",
+   "code": "91186",
+   "codesPostaux": [
+    "91680"
+   ]
+  },
+  {
+   "nom": "Crosne",
+   "code": "91191",
+   "codesPostaux": [
+    "91560"
+   ]
+  },
+  {
+   "nom": "Dannemois",
+   "code": "91195",
+   "codesPostaux": [
+    "91490"
+   ]
+  },
+  {
+   "nom": "D'Huison-Longueville",
+   "code": "91198",
+   "codesPostaux": [
+    "91590"
+   ]
+  },
+  {
+   "nom": "Dourdan",
+   "code": "91200",
+   "codesPostaux": [
+    "91410"
+   ]
+  },
+  {
+   "nom": "Draveil",
+   "code": "91201",
+   "codesPostaux": [
+    "91210"
+   ]
+  },
+  {
+   "nom": "Écharcon",
+   "code": "91204",
+   "codesPostaux": [
+    "91540"
+   ]
+  },
+  {
+   "nom": "Égly",
+   "code": "91207",
+   "codesPostaux": [
+    "91520"
+   ]
+  },
+  {
+   "nom": "Épinay-sous-Sénart",
+   "code": "91215",
+   "codesPostaux": [
+    "91860"
+   ]
+  },
+  {
+   "nom": "Épinay-sur-Orge",
+   "code": "91216",
+   "codesPostaux": [
+    "91360"
+   ]
+  },
+  {
+   "nom": "Étampes",
+   "code": "91223",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Étiolles",
+   "code": "91225",
+   "codesPostaux": [
+    "91450"
+   ]
+  },
+  {
+   "nom": "Étréchy",
+   "code": "91226",
+   "codesPostaux": [
+    "91580"
+   ]
+  },
+  {
+   "nom": "Évry-Courcouronnes",
+   "code": "91228",
+   "codesPostaux": [
+    "91000",
+    "91080"
+   ]
+  },
+  {
+   "nom": "La Ferté-Alais",
+   "code": "91232",
+   "codesPostaux": [
+    "91590"
+   ]
+  },
+  {
+   "nom": "Fleury-Mérogis",
+   "code": "91235",
+   "codesPostaux": [
+    "91700"
+   ]
+  },
+  {
+   "nom": "Fontaine-la-Rivière",
+   "code": "91240",
+   "codesPostaux": [
+    "91690"
+   ]
+  },
+  {
+   "nom": "Fontenay-lès-Briis",
+   "code": "91243",
+   "codesPostaux": [
+    "91640"
+   ]
+  },
+  {
+   "nom": "Fontenay-le-Vicomte",
+   "code": "91244",
+   "codesPostaux": [
+    "91540"
+   ]
+  },
+  {
+   "nom": "La Forêt-le-Roi",
+   "code": "91247",
+   "codesPostaux": [
+    "91410"
+   ]
+  },
+  {
+   "nom": "La Forêt-Sainte-Croix",
+   "code": "91248",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Forges-les-Bains",
+   "code": "91249",
+   "codesPostaux": [
+    "91470"
+   ]
+  },
+  {
+   "nom": "Gif-sur-Yvette",
+   "code": "91272",
+   "codesPostaux": [
+    "91190"
+   ]
+  },
+  {
+   "nom": "Gironville-sur-Essonne",
+   "code": "91273",
+   "codesPostaux": [
+    "91720"
+   ]
+  },
+  {
+   "nom": "Gometz-la-Ville",
+   "code": "91274",
+   "codesPostaux": [
+    "91400"
+   ]
+  },
+  {
+   "nom": "Gometz-le-Châtel",
+   "code": "91275",
+   "codesPostaux": [
+    "91940"
+   ]
+  },
+  {
+   "nom": "Les Granges-le-Roi",
+   "code": "91284",
+   "codesPostaux": [
+    "91410"
+   ]
+  },
+  {
+   "nom": "Grigny",
+   "code": "91286",
+   "codesPostaux": [
+    "91350"
+   ]
+  },
+  {
+   "nom": "Guibeville",
+   "code": "91292",
+   "codesPostaux": [
+    "91630"
+   ]
+  },
+  {
+   "nom": "Guigneville-sur-Essonne",
+   "code": "91293",
+   "codesPostaux": [
+    "91590"
+   ]
+  },
+  {
+   "nom": "Guillerval",
+   "code": "91294",
+   "codesPostaux": [
+    "91690"
+   ]
+  },
+  {
+   "nom": "Igny",
+   "code": "91312",
+   "codesPostaux": [
+    "91430"
+   ]
+  },
+  {
+   "nom": "Itteville",
+   "code": "91315",
+   "codesPostaux": [
+    "91760"
+   ]
+  },
+  {
+   "nom": "Janville-sur-Juine",
+   "code": "91318",
+   "codesPostaux": [
+    "91510"
+   ]
+  },
+  {
+   "nom": "Janvry",
+   "code": "91319",
+   "codesPostaux": [
+    "91640"
+   ]
+  },
+  {
+   "nom": "Juvisy-sur-Orge",
+   "code": "91326",
+   "codesPostaux": [
+    "91260"
+   ]
+  },
+  {
+   "nom": "Lardy",
+   "code": "91330",
+   "codesPostaux": [
+    "91510"
+   ]
+  },
+  {
+   "nom": "Leudeville",
+   "code": "91332",
+   "codesPostaux": [
+    "91630"
+   ]
+  },
+  {
+   "nom": "Leuville-sur-Orge",
+   "code": "91333",
+   "codesPostaux": [
+    "91310"
+   ]
+  },
+  {
+   "nom": "Limours",
+   "code": "91338",
+   "codesPostaux": [
+    "91470"
+   ]
+  },
+  {
+   "nom": "Linas",
+   "code": "91339",
+   "codesPostaux": [
+    "91310"
+   ]
+  },
+  {
+   "nom": "Lisses",
+   "code": "91340",
+   "codesPostaux": [
+    "91090"
+   ]
+  },
+  {
+   "nom": "Longjumeau",
+   "code": "91345",
+   "codesPostaux": [
+    "91160"
+   ]
+  },
+  {
+   "nom": "Longpont-sur-Orge",
+   "code": "91347",
+   "codesPostaux": [
+    "91310"
+   ]
+  },
+  {
+   "nom": "Maisse",
+   "code": "91359",
+   "codesPostaux": [
+    "91720"
+   ]
+  },
+  {
+   "nom": "Marcoussis",
+   "code": "91363",
+   "codesPostaux": [
+    "91460"
+   ]
+  },
+  {
+   "nom": "Marolles-en-Beauce",
+   "code": "91374",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Marolles-en-Hurepoix",
+   "code": "91376",
+   "codesPostaux": [
+    "91630"
+   ]
+  },
+  {
+   "nom": "Massy",
+   "code": "91377",
+   "codesPostaux": [
+    "91300"
+   ]
+  },
+  {
+   "nom": "Mauchamps",
+   "code": "91378",
+   "codesPostaux": [
+    "91730"
+   ]
+  },
+  {
+   "nom": "Mennecy",
+   "code": "91386",
+   "codesPostaux": [
+    "91540"
+   ]
+  },
+  {
+   "nom": "Le Mérévillois",
+   "code": "91390",
+   "codesPostaux": [
+    "91660"
+   ]
+  },
+  {
+   "nom": "Mérobert",
+   "code": "91393",
+   "codesPostaux": [
+    "91780"
+   ]
+  },
+  {
+   "nom": "Mespuits",
+   "code": "91399",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Milly-la-Forêt",
+   "code": "91405",
+   "codesPostaux": [
+    "91490"
+   ]
+  },
+  {
+   "nom": "Moigny-sur-École",
+   "code": "91408",
+   "codesPostaux": [
+    "91490"
+   ]
+  },
+  {
+   "nom": "Les Molières",
+   "code": "91411",
+   "codesPostaux": [
+    "91470"
+   ]
+  },
+  {
+   "nom": "Mondeville",
+   "code": "91412",
+   "codesPostaux": [
+    "91590"
+   ]
+  },
+  {
+   "nom": "Monnerville",
+   "code": "91414",
+   "codesPostaux": [
+    "91930"
+   ]
+  },
+  {
+   "nom": "Montgeron",
+   "code": "91421",
+   "codesPostaux": [
+    "91230"
+   ]
+  },
+  {
+   "nom": "Montlhéry",
+   "code": "91425",
+   "codesPostaux": [
+    "91310"
+   ]
+  },
+  {
+   "nom": "Morangis",
+   "code": "91432",
+   "codesPostaux": [
+    "91420"
+   ]
+  },
+  {
+   "nom": "Morigny-Champigny",
+   "code": "91433",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Morsang-sur-Orge",
+   "code": "91434",
+   "codesPostaux": [
+    "91390"
+   ]
+  },
+  {
+   "nom": "Morsang-sur-Seine",
+   "code": "91435",
+   "codesPostaux": [
+    "91250"
+   ]
+  },
+  {
+   "nom": "Nainville-les-Roches",
+   "code": "91441",
+   "codesPostaux": [
+    "91750"
+   ]
+  },
+  {
+   "nom": "La Norville",
+   "code": "91457",
+   "codesPostaux": [
+    "91290"
+   ]
+  },
+  {
+   "nom": "Nozay",
+   "code": "91458",
+   "codesPostaux": [
+    "91620"
+   ]
+  },
+  {
+   "nom": "Ollainville",
+   "code": "91461",
+   "codesPostaux": [
+    "91340"
+   ]
+  },
+  {
+   "nom": "Oncy-sur-École",
+   "code": "91463",
+   "codesPostaux": [
+    "91490"
+   ]
+  },
+  {
+   "nom": "Ormoy",
+   "code": "91468",
+   "codesPostaux": [
+    "91540"
+   ]
+  },
+  {
+   "nom": "Ormoy-la-Rivière",
+   "code": "91469",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Orsay",
+   "code": "91471",
+   "codesPostaux": [
+    "91400"
+   ]
+  },
+  {
+   "nom": "Orveau",
+   "code": "91473",
+   "codesPostaux": [
+    "91590"
+   ]
+  },
+  {
+   "nom": "Palaiseau",
+   "code": "91477",
+   "codesPostaux": [
+    "91120"
+   ]
+  },
+  {
+   "nom": "Paray-Vieille-Poste",
+   "code": "91479",
+   "codesPostaux": [
+    "91550",
+    "94390"
+   ]
+  },
+  {
+   "nom": "Pecqueuse",
+   "code": "91482",
+   "codesPostaux": [
+    "91470"
+   ]
+  },
+  {
+   "nom": "Le Plessis-Pâté",
+   "code": "91494",
+   "codesPostaux": [
+    "91220"
+   ]
+  },
+  {
+   "nom": "Plessis-Saint-Benoist",
+   "code": "91495",
+   "codesPostaux": [
+    "91410"
+   ]
+  },
+  {
+   "nom": "Prunay-sur-Essonne",
+   "code": "91507",
+   "codesPostaux": [
+    "91720"
+   ]
+  },
+  {
+   "nom": "Puiselet-le-Marais",
+   "code": "91508",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Pussay",
+   "code": "91511",
+   "codesPostaux": [
+    "91740"
+   ]
+  },
+  {
+   "nom": "Quincy-sous-Sénart",
+   "code": "91514",
+   "codesPostaux": [
+    "91480"
+   ]
+  },
+  {
+   "nom": "Richarville",
+   "code": "91519",
+   "codesPostaux": [
+    "91410"
+   ]
+  },
+  {
+   "nom": "Ris-Orangis",
+   "code": "91521",
+   "codesPostaux": [
+    "91130"
+   ]
+  },
+  {
+   "nom": "Roinville",
+   "code": "91525",
+   "codesPostaux": [
+    "91410"
+   ]
+  },
+  {
+   "nom": "Roinvilliers",
+   "code": "91526",
+   "codesPostaux": [
+    "91150"
+   ]
+  },
+  {
+   "nom": "Saclas",
+   "code": "91533",
+   "codesPostaux": [
+    "91690"
+   ]
+  },
+  {
+   "nom": "Saclay",
+   "code": "91534",
+   "codesPostaux": [
+    "91400"
+   ]
+  },
+  {
+   "nom": "Saint-Aubin",
+   "code": "91538",
+   "codesPostaux": [
+    "91190"
+   ]
+  },
+  {
+   "nom": "Saint-Chéron",
+   "code": "91540",
+   "codesPostaux": [
+    "91530"
+   ]
+  },
+  {
+   "nom": "Saint-Cyr-la-Rivière",
+   "code": "91544",
+   "codesPostaux": [
+    "91690"
+   ]
+  },
+  {
+   "nom": "Saint-Cyr-sous-Dourdan",
+   "code": "91546",
+   "codesPostaux": [
+    "91410"
+   ]
+  },
+  {
+   "nom": "Saint-Escobille",
+   "code": "91547",
+   "codesPostaux": [
+    "91410"
+   ]
+  },
+  {
+   "nom": "Sainte-Geneviève-des-Bois",
+   "code": "91549",
+   "codesPostaux": [
+    "91700"
+   ]
+  },
+  {
+   "nom": "Saint-Germain-lès-Arpajon",
+   "code": "91552",
+   "codesPostaux": [
+    "91180"
+   ]
+  },
+  {
+   "nom": "Saint-Germain-lès-Corbeil",
+   "code": "91553",
+   "codesPostaux": [
+    "91250"
+   ]
+  },
+  {
+   "nom": "Saint-Hilaire",
+   "code": "91556",
+   "codesPostaux": [
+    "91780"
+   ]
+  },
+  {
+   "nom": "Saint-Jean-de-Beauregard",
+   "code": "91560",
+   "codesPostaux": [
+    "91940"
+   ]
+  },
+  {
+   "nom": "Saint-Maurice-Montcouronne",
+   "code": "91568",
+   "codesPostaux": [
+    "91530"
+   ]
+  },
+  {
+   "nom": "Saint-Michel-sur-Orge",
+   "code": "91570",
+   "codesPostaux": [
+    "91240"
+   ]
+  },
+  {
+   "nom": "Saint-Pierre-du-Perray",
+   "code": "91573",
+   "codesPostaux": [
+    "91280"
+   ]
+  },
+  {
+   "nom": "Saintry-sur-Seine",
+   "code": "91577",
+   "codesPostaux": [
+    "91250"
+   ]
+  },
+  {
+   "nom": "Saint-Sulpice-de-Favières",
+   "code": "91578",
+   "codesPostaux": [
+    "91910"
+   ]
+  },
+  {
+   "nom": "Saint-Vrain",
+   "code": "91579",
+   "codesPostaux": [
+    "91770"
+   ]
+  },
+  {
+   "nom": "Saint-Yon",
+   "code": "91581",
+   "codesPostaux": [
+    "91650"
+   ]
+  },
+  {
+   "nom": "Saulx-les-Chartreux",
+   "code": "91587",
+   "codesPostaux": [
+    "91160"
+   ]
+  },
+  {
+   "nom": "Savigny-sur-Orge",
+   "code": "91589",
+   "codesPostaux": [
+    "91600"
+   ]
+  },
+  {
+   "nom": "Sermaise",
+   "code": "91593",
+   "codesPostaux": [
+    "91530"
+   ]
+  },
+  {
+   "nom": "Soisy-sur-École",
+   "code": "91599",
+   "codesPostaux": [
+    "91840"
+   ]
+  },
+  {
+   "nom": "Soisy-sur-Seine",
+   "code": "91600",
+   "codesPostaux": [
+    "91450"
+   ]
+  },
+  {
+   "nom": "Souzy-la-Briche",
+   "code": "91602",
+   "codesPostaux": [
+    "91580"
+   ]
+  },
+  {
+   "nom": "Congerville-Thionville",
+   "code": "91613",
+   "codesPostaux": [
+    "91740"
+   ]
+  },
+  {
+   "nom": "Tigery",
+   "code": "91617",
+   "codesPostaux": [
+    "91250"
+   ]
+  },
+  {
+   "nom": "Torfou",
+   "code": "91619",
+   "codesPostaux": [
+    "91730"
+   ]
+  },
+  {
+   "nom": "Valpuiseaux",
+   "code": "91629",
+   "codesPostaux": [
+    "91720"
+   ]
+  },
+  {
+   "nom": "Le Val-Saint-Germain",
+   "code": "91630",
+   "codesPostaux": [
+    "91530"
+   ]
+  },
+  {
+   "nom": "Varennes-Jarcy",
+   "code": "91631",
+   "codesPostaux": [
+    "91480"
+   ]
+  },
+  {
+   "nom": "Vaugrigneuse",
+   "code": "91634",
+   "codesPostaux": [
+    "91640"
+   ]
+  },
+  {
+   "nom": "Vauhallan",
+   "code": "91635",
+   "codesPostaux": [
+    "91430"
+   ]
+  },
+  {
+   "nom": "Vayres-sur-Essonne",
+   "code": "91639",
+   "codesPostaux": [
+    "91820"
+   ]
+  },
+  {
+   "nom": "Verrières-le-Buisson",
+   "code": "91645",
+   "codesPostaux": [
+    "91370"
+   ]
+  },
+  {
+   "nom": "Vert-le-Grand",
+   "code": "91648",
+   "codesPostaux": [
+    "91810"
+   ]
+  },
+  {
+   "nom": "Vert-le-Petit",
+   "code": "91649",
+   "codesPostaux": [
+    "91710"
+   ]
+  },
+  {
+   "nom": "Videlles",
+   "code": "91654",
+   "codesPostaux": [
+    "91890"
+   ]
+  },
+  {
+   "nom": "Vigneux-sur-Seine",
+   "code": "91657",
+   "codesPostaux": [
+    "91270"
+   ]
+  },
+  {
+   "nom": "Villabé",
+   "code": "91659",
+   "codesPostaux": [
+    "91100"
+   ]
+  },
+  {
+   "nom": "Villebon-sur-Yvette",
+   "code": "91661",
+   "codesPostaux": [
+    "91140"
+   ]
+  },
+  {
+   "nom": "Villeconin",
+   "code": "91662",
+   "codesPostaux": [
+    "91580"
+   ]
+  },
+  {
+   "nom": "La Ville-du-Bois",
+   "code": "91665",
+   "codesPostaux": [
+    "91620"
+   ]
+  },
+  {
+   "nom": "Villejust",
+   "code": "91666",
+   "codesPostaux": [
+    "91140"
+   ]
+  },
+  {
+   "nom": "Villemoisson-sur-Orge",
+   "code": "91667",
+   "codesPostaux": [
+    "91360"
+   ]
+  },
+  {
+   "nom": "Villeneuve-sur-Auvers",
+   "code": "91671",
+   "codesPostaux": [
+    "91580"
+   ]
+  },
+  {
+   "nom": "Villiers-le-Bâcle",
+   "code": "91679",
+   "codesPostaux": [
+    "91190"
+   ]
+  },
+  {
+   "nom": "Villiers-sur-Orge",
+   "code": "91685",
+   "codesPostaux": [
+    "91700"
+   ]
+  },
+  {
+   "nom": "Viry-Châtillon",
+   "code": "91687",
+   "codesPostaux": [
+    "91170"
+   ]
+  },
+  {
+   "nom": "Wissous",
+   "code": "91689",
+   "codesPostaux": [
+    "91320"
+   ]
+  },
+  {
+   "nom": "Yerres",
+   "code": "91691",
+   "codesPostaux": [
+    "91330"
+   ]
+  },
+  {
+   "nom": "Les Ulis",
+   "code": "91692",
+   "codesPostaux": [
+    "91940"
+   ]
+  }
+ ],
+ "92": [
+  {
+   "nom": "Antony",
+   "code": "92002",
+   "codesPostaux": [
+    "92160"
+   ]
+  },
+  {
+   "nom": "Asnières-sur-Seine",
+   "code": "92004",
+   "codesPostaux": [
+    "92600"
+   ]
+  },
+  {
+   "nom": "Bagneux",
+   "code": "92007",
+   "codesPostaux": [
+    "92220"
+   ]
+  },
+  {
+   "nom": "Bois-Colombes",
+   "code": "92009",
+   "codesPostaux": [
+    "92270"
+   ]
+  },
+  {
+   "nom": "Boulogne-Billancourt",
+   "code": "92012",
+   "codesPostaux": [
+    "92100"
+   ]
+  },
+  {
+   "nom": "Bourg-la-Reine",
+   "code": "92014",
+   "codesPostaux": [
+    "92340"
+   ]
+  },
+  {
+   "nom": "Châtenay-Malabry",
+   "code": "92019",
+   "codesPostaux": [
+    "92290"
+   ]
+  },
+  {
+   "nom": "Châtillon",
+   "code": "92020",
+   "codesPostaux": [
+    "92320"
+   ]
+  },
+  {
+   "nom": "Chaville",
+   "code": "92022",
+   "codesPostaux": [
+    "92370"
+   ]
+  },
+  {
+   "nom": "Clamart",
+   "code": "92023",
+   "codesPostaux": [
+    "92140"
+   ]
+  },
+  {
+   "nom": "Clichy",
+   "code": "92024",
+   "codesPostaux": [
+    "92110"
+   ]
+  },
+  {
+   "nom": "Colombes",
+   "code": "92025",
+   "codesPostaux": [
+    "92700"
+   ]
+  },
+  {
+   "nom": "Courbevoie",
+   "code": "92026",
+   "codesPostaux": [
+    "92400"
+   ]
+  },
+  {
+   "nom": "Fontenay-aux-Roses",
+   "code": "92032",
+   "codesPostaux": [
+    "92260"
+   ]
+  },
+  {
+   "nom": "Garches",
+   "code": "92033",
+   "codesPostaux": [
+    "92380"
+   ]
+  },
+  {
+   "nom": "La Garenne-Colombes",
+   "code": "92035",
+   "codesPostaux": [
+    "92250"
+   ]
+  },
+  {
+   "nom": "Gennevilliers",
+   "code": "92036",
+   "codesPostaux": [
+    "92230"
+   ]
+  },
+  {
+   "nom": "Issy-les-Moulineaux",
+   "code": "92040",
+   "codesPostaux": [
+    "92130"
+   ]
+  },
+  {
+   "nom": "Levallois-Perret",
+   "code": "92044",
+   "codesPostaux": [
+    "92300"
+   ]
+  },
+  {
+   "nom": "Malakoff",
+   "code": "92046",
+   "codesPostaux": [
+    "92240"
+   ]
+  },
+  {
+   "nom": "Marnes-la-Coquette",
+   "code": "92047",
+   "codesPostaux": [
+    "92430"
+   ]
+  },
+  {
+   "nom": "Meudon",
+   "code": "92048",
+   "codesPostaux": [
+    "92190",
+    "92360"
+   ]
+  },
+  {
+   "nom": "Montrouge",
+   "code": "92049",
+   "codesPostaux": [
+    "92120"
+   ]
+  },
+  {
+   "nom": "Nanterre",
+   "code": "92050",
+   "codesPostaux": [
+    "92000"
+   ]
+  },
+  {
+   "nom": "Neuilly-sur-Seine",
+   "code": "92051",
+   "codesPostaux": [
+    "92200"
+   ]
+  },
+  {
+   "nom": "Le Plessis-Robinson",
+   "code": "92060",
+   "codesPostaux": [
+    "92350"
+   ]
+  },
+  {
+   "nom": "Puteaux",
+   "code": "92062",
+   "codesPostaux": [
+    "92800"
+   ]
+  },
+  {
+   "nom": "Rueil-Malmaison",
+   "code": "92063",
+   "codesPostaux": [
+    "92500"
+   ]
+  },
+  {
+   "nom": "Saint-Cloud",
+   "code": "92064",
+   "codesPostaux": [
+    "92210"
+   ]
+  },
+  {
+   "nom": "Sceaux",
+   "code": "92071",
+   "codesPostaux": [
+    "92330"
+   ]
+  },
+  {
+   "nom": "Sèvres",
+   "code": "92072",
+   "codesPostaux": [
+    "92310"
+   ]
+  },
+  {
+   "nom": "Suresnes",
+   "code": "92073",
+   "codesPostaux": [
+    "92150"
+   ]
+  },
+  {
+   "nom": "Vanves",
+   "code": "92075",
+   "codesPostaux": [
+    "92170"
+   ]
+  },
+  {
+   "nom": "Vaucresson",
+   "code": "92076",
+   "codesPostaux": [
+    "92420"
+   ]
+  },
+  {
+   "nom": "Ville-d'Avray",
+   "code": "92077",
+   "codesPostaux": [
+    "92410"
+   ]
+  },
+  {
+   "nom": "Villeneuve-la-Garenne",
+   "code": "92078",
+   "codesPostaux": [
+    "92390"
+   ]
+  }
+ ],
+ "93": [
+  {
+   "nom": "Aubervilliers",
+   "code": "93001",
+   "codesPostaux": [
+    "93300"
+   ]
+  },
+  {
+   "nom": "Aulnay-sous-Bois",
+   "code": "93005",
+   "codesPostaux": [
+    "93600"
+   ]
+  },
+  {
+   "nom": "Bagnolet",
+   "code": "93006",
+   "codesPostaux": [
+    "93170"
+   ]
+  },
+  {
+   "nom": "Le Blanc-Mesnil",
+   "code": "93007",
+   "codesPostaux": [
+    "93150"
+   ]
+  },
+  {
+   "nom": "Bobigny",
+   "code": "93008",
+   "codesPostaux": [
+    "93000"
+   ]
+  },
+  {
+   "nom": "Bondy",
+   "code": "93010",
+   "codesPostaux": [
+    "93140"
+   ]
+  },
+  {
+   "nom": "Le Bourget",
+   "code": "93013",
+   "codesPostaux": [
+    "93350"
+   ]
+  },
+  {
+   "nom": "Clichy-sous-Bois",
+   "code": "93014",
+   "codesPostaux": [
+    "93390"
+   ]
+  },
+  {
+   "nom": "Coubron",
+   "code": "93015",
+   "codesPostaux": [
+    "93470"
+   ]
+  },
+  {
+   "nom": "La Courneuve",
+   "code": "93027",
+   "codesPostaux": [
+    "93120"
+   ]
+  },
+  {
+   "nom": "Drancy",
+   "code": "93029",
+   "codesPostaux": [
+    "93700"
+   ]
+  },
+  {
+   "nom": "Dugny",
+   "code": "93030",
+   "codesPostaux": [
+    "93440"
+   ]
+  },
+  {
+   "nom": "Épinay-sur-Seine",
+   "code": "93031",
+   "codesPostaux": [
+    "93800"
+   ]
+  },
+  {
+   "nom": "Gagny",
+   "code": "93032",
+   "codesPostaux": [
+    "93220"
+   ]
+  },
+  {
+   "nom": "Gournay-sur-Marne",
+   "code": "93033",
+   "codesPostaux": [
+    "93460"
+   ]
+  },
+  {
+   "nom": "L'Île-Saint-Denis",
+   "code": "93039",
+   "codesPostaux": [
+    "93450"
+   ]
+  },
+  {
+   "nom": "Les Lilas",
+   "code": "93045",
+   "codesPostaux": [
+    "93260"
+   ]
+  },
+  {
+   "nom": "Livry-Gargan",
+   "code": "93046",
+   "codesPostaux": [
+    "93190"
+   ]
+  },
+  {
+   "nom": "Montfermeil",
+   "code": "93047",
+   "codesPostaux": [
+    "93370"
+   ]
+  },
+  {
+   "nom": "Montreuil",
+   "code": "93048",
+   "codesPostaux": [
+    "93100"
+   ]
+  },
+  {
+   "nom": "Neuilly-Plaisance",
+   "code": "93049",
+   "codesPostaux": [
+    "93360"
+   ]
+  },
+  {
+   "nom": "Neuilly-sur-Marne",
+   "code": "93050",
+   "codesPostaux": [
+    "93330"
+   ]
+  },
+  {
+   "nom": "Noisy-le-Grand",
+   "code": "93051",
+   "codesPostaux": [
+    "93160"
+   ]
+  },
+  {
+   "nom": "Noisy-le-Sec",
+   "code": "93053",
+   "codesPostaux": [
+    "93130"
+   ]
+  },
+  {
+   "nom": "Pantin",
+   "code": "93055",
+   "codesPostaux": [
+    "93500"
+   ]
+  },
+  {
+   "nom": "Les Pavillons-sous-Bois",
+   "code": "93057",
+   "codesPostaux": [
+    "93320"
+   ]
+  },
+  {
+   "nom": "Le Pré-Saint-Gervais",
+   "code": "93061",
+   "codesPostaux": [
+    "93310"
+   ]
+  },
+  {
+   "nom": "Le Raincy",
+   "code": "93062",
+   "codesPostaux": [
+    "93340"
+   ]
+  },
+  {
+   "nom": "Romainville",
+   "code": "93063",
+   "codesPostaux": [
+    "93230"
+   ]
+  },
+  {
+   "nom": "Rosny-sous-Bois",
+   "code": "93064",
+   "codesPostaux": [
+    "93110"
+   ]
+  },
+  {
+   "nom": "Saint-Denis",
+   "code": "93066",
+   "codesPostaux": [
+    "93200",
+    "93210",
+    "93380"
+   ]
+  },
+  {
+   "nom": "Saint-Ouen-sur-Seine",
+   "code": "93070",
+   "codesPostaux": [
+    "93400"
+   ]
+  },
+  {
+   "nom": "Sevran",
+   "code": "93071",
+   "codesPostaux": [
+    "93270"
+   ]
+  },
+  {
+   "nom": "Stains",
+   "code": "93072",
+   "codesPostaux": [
+    "93240"
+   ]
+  },
+  {
+   "nom": "Tremblay-en-France",
+   "code": "93073",
+   "codesPostaux": [
+    "93290"
+   ]
+  },
+  {
+   "nom": "Vaujours",
+   "code": "93074",
+   "codesPostaux": [
+    "93410"
+   ]
+  },
+  {
+   "nom": "Villemomble",
+   "code": "93077",
+   "codesPostaux": [
+    "93250"
+   ]
+  },
+  {
+   "nom": "Villepinte",
+   "code": "93078",
+   "codesPostaux": [
+    "93420"
+   ]
+  },
+  {
+   "nom": "Villetaneuse",
+   "code": "93079",
+   "codesPostaux": [
+    "93430"
+   ]
+  }
+ ],
+ "94": [
+  {
+   "nom": "Ablon-sur-Seine",
+   "code": "94001",
+   "codesPostaux": [
+    "94480"
+   ]
+  },
+  {
+   "nom": "Alfortville",
+   "code": "94002",
+   "codesPostaux": [
+    "94140"
+   ]
+  },
+  {
+   "nom": "Arcueil",
+   "code": "94003",
+   "codesPostaux": [
+    "94110"
+   ]
+  },
+  {
+   "nom": "Boissy-Saint-Léger",
+   "code": "94004",
+   "codesPostaux": [
+    "94470"
+   ]
+  },
+  {
+   "nom": "Bonneuil-sur-Marne",
+   "code": "94011",
+   "codesPostaux": [
+    "94380"
+   ]
+  },
+  {
+   "nom": "Bry-sur-Marne",
+   "code": "94015",
+   "codesPostaux": [
+    "94360"
+   ]
+  },
+  {
+   "nom": "Cachan",
+   "code": "94016",
+   "codesPostaux": [
+    "94230"
+   ]
+  },
+  {
+   "nom": "Champigny-sur-Marne",
+   "code": "94017",
+   "codesPostaux": [
+    "94500"
+   ]
+  },
+  {
+   "nom": "Charenton-le-Pont",
+   "code": "94018",
+   "codesPostaux": [
+    "94220"
+   ]
+  },
+  {
+   "nom": "Chennevières-sur-Marne",
+   "code": "94019",
+   "codesPostaux": [
+    "94430"
+   ]
+  },
+  {
+   "nom": "Chevilly-Larue",
+   "code": "94021",
+   "codesPostaux": [
+    "94550"
+   ]
+  },
+  {
+   "nom": "Choisy-le-Roi",
+   "code": "94022",
+   "codesPostaux": [
+    "94600"
+   ]
+  },
+  {
+   "nom": "Créteil",
+   "code": "94028",
+   "codesPostaux": [
+    "94000"
+   ]
+  },
+  {
+   "nom": "Fontenay-sous-Bois",
+   "code": "94033",
+   "codesPostaux": [
+    "94120"
+   ]
+  },
+  {
+   "nom": "Fresnes",
+   "code": "94034",
+   "codesPostaux": [
+    "94260"
+   ]
+  },
+  {
+   "nom": "Gentilly",
+   "code": "94037",
+   "codesPostaux": [
+    "94250"
+   ]
+  },
+  {
+   "nom": "L'Haÿ-les-Roses",
+   "code": "94038",
+   "codesPostaux": [
+    "94240"
+   ]
+  },
+  {
+   "nom": "Ivry-sur-Seine",
+   "code": "94041",
+   "codesPostaux": [
+    "94200"
+   ]
+  },
+  {
+   "nom": "Joinville-le-Pont",
+   "code": "94042",
+   "codesPostaux": [
+    "94340"
+   ]
+  },
+  {
+   "nom": "Le Kremlin-Bicêtre",
+   "code": "94043",
+   "codesPostaux": [
+    "94270"
+   ]
+  },
+  {
+   "nom": "Limeil-Brévannes",
+   "code": "94044",
+   "codesPostaux": [
+    "94450"
+   ]
+  },
+  {
+   "nom": "Maisons-Alfort",
+   "code": "94046",
+   "codesPostaux": [
+    "94700"
+   ]
+  },
+  {
+   "nom": "Mandres-les-Roses",
+   "code": "94047",
+   "codesPostaux": [
+    "94520"
+   ]
+  },
+  {
+   "nom": "Marolles-en-Brie",
+   "code": "94048",
+   "codesPostaux": [
+    "94440"
+   ]
+  },
+  {
+   "nom": "Nogent-sur-Marne",
+   "code": "94052",
+   "codesPostaux": [
+    "94130"
+   ]
+  },
+  {
+   "nom": "Noiseau",
+   "code": "94053",
+   "codesPostaux": [
+    "94880"
+   ]
+  },
+  {
+   "nom": "Orly",
+   "code": "94054",
+   "codesPostaux": [
+    "94310"
+   ]
+  },
+  {
+   "nom": "Ormesson-sur-Marne",
+   "code": "94055",
+   "codesPostaux": [
+    "94490"
+   ]
+  },
+  {
+   "nom": "Périgny",
+   "code": "94056",
+   "codesPostaux": [
+    "94520"
+   ]
+  },
+  {
+   "nom": "Le Perreux-sur-Marne",
+   "code": "94058",
+   "codesPostaux": [
+    "94170"
+   ]
+  },
+  {
+   "nom": "Le Plessis-Trévise",
+   "code": "94059",
+   "codesPostaux": [
+    "94420"
+   ]
+  },
+  {
+   "nom": "La Queue-en-Brie",
+   "code": "94060",
+   "codesPostaux": [
+    "94510"
+   ]
+  },
+  {
+   "nom": "Rungis",
+   "code": "94065",
+   "codesPostaux": [
+    "94150"
+   ]
+  },
+  {
+   "nom": "Saint-Mandé",
+   "code": "94067",
+   "codesPostaux": [
+    "94160"
+   ]
+  },
+  {
+   "nom": "Saint-Maur-des-Fossés",
+   "code": "94068",
+   "codesPostaux": [
+    "94100",
+    "94210"
+   ]
+  },
+  {
+   "nom": "Saint-Maurice",
+   "code": "94069",
+   "codesPostaux": [
+    "94410"
+   ]
+  },
+  {
+   "nom": "Santeny",
+   "code": "94070",
+   "codesPostaux": [
+    "94440"
+   ]
+  },
+  {
+   "nom": "Sucy-en-Brie",
+   "code": "94071",
+   "codesPostaux": [
+    "94370"
+   ]
+  },
+  {
+   "nom": "Thiais",
+   "code": "94073",
+   "codesPostaux": [
+    "94320"
+   ]
+  },
+  {
+   "nom": "Valenton",
+   "code": "94074",
+   "codesPostaux": [
+    "94460"
+   ]
+  },
+  {
+   "nom": "Villecresnes",
+   "code": "94075",
+   "codesPostaux": [
+    "94440"
+   ]
+  },
+  {
+   "nom": "Villejuif",
+   "code": "94076",
+   "codesPostaux": [
+    "94800"
+   ]
+  },
+  {
+   "nom": "Villeneuve-le-Roi",
+   "code": "94077",
+   "codesPostaux": [
+    "94290"
+   ]
+  },
+  {
+   "nom": "Villeneuve-Saint-Georges",
+   "code": "94078",
+   "codesPostaux": [
+    "94190"
+   ]
+  },
+  {
+   "nom": "Villiers-sur-Marne",
+   "code": "94079",
+   "codesPostaux": [
+    "94350"
+   ]
+  },
+  {
+   "nom": "Vincennes",
+   "code": "94080",
+   "codesPostaux": [
+    "94300"
+   ]
+  },
+  {
+   "nom": "Vitry-sur-Seine",
+   "code": "94081",
+   "codesPostaux": [
+    "94400"
+   ]
+  }
+ ],
+ "95": [
+  {
+   "nom": "Ableiges",
+   "code": "95002",
+   "codesPostaux": [
+    "95450"
+   ]
+  },
+  {
+   "nom": "Aincourt",
+   "code": "95008",
+   "codesPostaux": [
+    "95510"
+   ]
+  },
+  {
+   "nom": "Ambleville",
+   "code": "95011",
+   "codesPostaux": [
+    "95420",
+    "95710"
+   ]
+  },
+  {
+   "nom": "Amenucourt",
+   "code": "95012",
+   "codesPostaux": [
+    "95510"
+   ]
+  },
+  {
+   "nom": "Andilly",
+   "code": "95014",
+   "codesPostaux": [
+    "95580"
+   ]
+  },
+  {
+   "nom": "Argenteuil",
+   "code": "95018",
+   "codesPostaux": [
+    "95100"
+   ]
+  },
+  {
+   "nom": "Arnouville",
+   "code": "95019",
+   "codesPostaux": [
+    "95400"
+   ]
+  },
+  {
+   "nom": "Arronville",
+   "code": "95023",
+   "codesPostaux": [
+    "95810"
+   ]
+  },
+  {
+   "nom": "Arthies",
+   "code": "95024",
+   "codesPostaux": [
+    "95420"
+   ]
+  },
+  {
+   "nom": "Asnières-sur-Oise",
+   "code": "95026",
+   "codesPostaux": [
+    "95270"
+   ]
+  },
+  {
+   "nom": "Attainville",
+   "code": "95028",
+   "codesPostaux": [
+    "95570"
+   ]
+  },
+  {
+   "nom": "Auvers-sur-Oise",
+   "code": "95039",
+   "codesPostaux": [
+    "95430"
+   ]
+  },
+  {
+   "nom": "Avernes",
+   "code": "95040",
+   "codesPostaux": [
+    "95450"
+   ]
+  },
+  {
+   "nom": "Baillet-en-France",
+   "code": "95042",
+   "codesPostaux": [
+    "95560"
+   ]
+  },
+  {
+   "nom": "Banthelu",
+   "code": "95046",
+   "codesPostaux": [
+    "95420"
+   ]
+  },
+  {
+   "nom": "Beauchamp",
+   "code": "95051",
+   "codesPostaux": [
+    "95250"
+   ]
+  },
+  {
+   "nom": "Beaumont-sur-Oise",
+   "code": "95052",
+   "codesPostaux": [
+    "95260"
+   ]
+  },
+  {
+   "nom": "Le Bellay-en-Vexin",
+   "code": "95054",
+   "codesPostaux": [
+    "95750"
+   ]
+  },
+  {
+   "nom": "Bellefontaine",
+   "code": "95055",
+   "codesPostaux": [
+    "95270"
+   ]
+  },
+  {
+   "nom": "Belloy-en-France",
+   "code": "95056",
+   "codesPostaux": [
+    "95270"
+   ]
+  },
+  {
+   "nom": "Bernes-sur-Oise",
+   "code": "95058",
+   "codesPostaux": [
+    "95340"
+   ]
+  },
+  {
+   "nom": "Berville",
+   "code": "95059",
+   "codesPostaux": [
+    "95810"
+   ]
+  },
+  {
+   "nom": "Bessancourt",
+   "code": "95060",
+   "codesPostaux": [
+    "95550"
+   ]
+  },
+  {
+   "nom": "Béthemont-la-Forêt",
+   "code": "95061",
+   "codesPostaux": [
+    "95840"
+   ]
+  },
+  {
+   "nom": "Bezons",
+   "code": "95063",
+   "codesPostaux": [
+    "95870"
+   ]
+  },
+  {
+   "nom": "Boisemont",
+   "code": "95074",
+   "codesPostaux": [
+    "95000"
+   ]
+  },
+  {
+   "nom": "Boissy-l'Aillerie",
+   "code": "95078",
+   "codesPostaux": [
+    "95650"
+   ]
+  },
+  {
+   "nom": "Bonneuil-en-France",
+   "code": "95088",
+   "codesPostaux": [
+    "95500"
+   ]
+  },
+  {
+   "nom": "Bouffémont",
+   "code": "95091",
+   "codesPostaux": [
+    "95570"
+   ]
+  },
+  {
+   "nom": "Bouqueval",
+   "code": "95094",
+   "codesPostaux": [
+    "95720"
+   ]
+  },
+  {
+   "nom": "Bray-et-Lû",
+   "code": "95101",
+   "codesPostaux": [
+    "95710"
+   ]
+  },
+  {
+   "nom": "Bréançon",
+   "code": "95102",
+   "codesPostaux": [
+    "95640"
+   ]
+  },
+  {
+   "nom": "Brignancourt",
+   "code": "95110",
+   "codesPostaux": [
+    "95640"
+   ]
+  },
+  {
+   "nom": "Bruyères-sur-Oise",
+   "code": "95116",
+   "codesPostaux": [
+    "95820"
+   ]
+  },
+  {
+   "nom": "Buhy",
+   "code": "95119",
+   "codesPostaux": [
+    "95770"
+   ]
+  },
+  {
+   "nom": "Butry-sur-Oise",
+   "code": "95120",
+   "codesPostaux": [
+    "95430"
+   ]
+  },
+  {
+   "nom": "Cergy",
+   "code": "95127",
+   "codesPostaux": [
+    "95000",
+    "95800"
+   ]
+  },
+  {
+   "nom": "Champagne-sur-Oise",
+   "code": "95134",
+   "codesPostaux": [
+    "95660"
+   ]
+  },
+  {
+   "nom": "La Chapelle-en-Vexin",
+   "code": "95139",
+   "codesPostaux": [
+    "95420"
+   ]
+  },
+  {
+   "nom": "Charmont",
+   "code": "95141",
+   "codesPostaux": [
+    "95420"
+   ]
+  },
+  {
+   "nom": "Chars",
+   "code": "95142",
+   "codesPostaux": [
+    "95750"
+   ]
+  },
+  {
+   "nom": "Châtenay-en-France",
+   "code": "95144",
+   "codesPostaux": [
+    "95190"
+   ]
+  },
+  {
+   "nom": "Chaumontel",
+   "code": "95149",
+   "codesPostaux": [
+    "95270"
+   ]
+  },
+  {
+   "nom": "Chaussy",
+   "code": "95150",
+   "codesPostaux": [
+    "95710"
+   ]
+  },
+  {
+   "nom": "Chauvry",
+   "code": "95151",
+   "codesPostaux": [
+    "95560"
+   ]
+  },
+  {
+   "nom": "Chennevières-lès-Louvres",
+   "code": "95154",
+   "codesPostaux": [
+    "95380"
+   ]
+  },
+  {
+   "nom": "Chérence",
+   "code": "95157",
+   "codesPostaux": [
+    "95510"
+   ]
+  },
+  {
+   "nom": "Cléry-en-Vexin",
+   "code": "95166",
+   "codesPostaux": [
+    "95420"
+   ]
+  },
+  {
+   "nom": "Commeny",
+   "code": "95169",
+   "codesPostaux": [
+    "95450"
+   ]
+  },
+  {
+   "nom": "Condécourt",
+   "code": "95170",
+   "codesPostaux": [
+    "95450"
+   ]
+  },
+  {
+   "nom": "Cormeilles-en-Parisis",
+   "code": "95176",
+   "codesPostaux": [
+    "95240"
+   ]
+  },
+  {
+   "nom": "Cormeilles-en-Vexin",
+   "code": "95177",
+   "codesPostaux": [
+    "95830"
+   ]
+  },
+  {
+   "nom": "Courcelles-sur-Viosne",
+   "code": "95181",
+   "codesPostaux": [
+    "95650"
+   ]
+  },
+  {
+   "nom": "Courdimanche",
+   "code": "95183",
+   "codesPostaux": [
+    "95800"
+   ]
+  },
+  {
+   "nom": "Deuil-la-Barre",
+   "code": "95197",
+   "codesPostaux": [
+    "95170"
+   ]
+  },
+  {
+   "nom": "Domont",
+   "code": "95199",
+   "codesPostaux": [
+    "95330"
+   ]
+  },
+  {
+   "nom": "Eaubonne",
+   "code": "95203",
+   "codesPostaux": [
+    "95600"
+   ]
+  },
+  {
+   "nom": "Écouen",
+   "code": "95205",
+   "codesPostaux": [
+    "95440"
+   ]
+  },
+  {
+   "nom": "Enghien-les-Bains",
+   "code": "95210",
+   "codesPostaux": [
+    "95880"
+   ]
+  },
+  {
+   "nom": "Ennery",
+   "code": "95211",
+   "codesPostaux": [
+    "95300"
+   ]
+  },
+  {
+   "nom": "Épiais-lès-Louvres",
+   "code": "95212",
+   "codesPostaux": [
+    "95380"
+   ]
+  },
+  {
+   "nom": "Épiais-Rhus",
+   "code": "95213",
+   "codesPostaux": [
+    "95810"
+   ]
+  },
+  {
+   "nom": "Épinay-Champlâtreux",
+   "code": "95214",
+   "codesPostaux": [
+    "95270"
+   ]
+  },
+  {
+   "nom": "Éragny-sur-Oise",
+   "code": "95218",
+   "codesPostaux": [
+    "95610"
+   ]
+  },
+  {
+   "nom": "Ermont",
+   "code": "95219",
+   "codesPostaux": [
+    "95120"
+   ]
+  },
+  {
+   "nom": "Ézanville",
+   "code": "95229",
+   "codesPostaux": [
+    "95460"
+   ]
+  },
+  {
+   "nom": "Fontenay-en-Parisis",
+   "code": "95241",
+   "codesPostaux": [
+    "95190"
+   ]
+  },
+  {
+   "nom": "Fosses",
+   "code": "95250",
+   "codesPostaux": [
+    "95470"
+   ]
+  },
+  {
+   "nom": "Franconville",
+   "code": "95252",
+   "codesPostaux": [
+    "95130"
+   ]
+  },
+  {
+   "nom": "Frémainville",
+   "code": "95253",
+   "codesPostaux": [
+    "95450"
+   ]
+  },
+  {
+   "nom": "Frémécourt",
+   "code": "95254",
+   "codesPostaux": [
+    "95830"
+   ]
+  },
+  {
+   "nom": "Frépillon",
+   "code": "95256",
+   "codesPostaux": [
+    "95740"
+   ]
+  },
+  {
+   "nom": "La Frette-sur-Seine",
+   "code": "95257",
+   "codesPostaux": [
+    "95530"
+   ]
+  },
+  {
+   "nom": "Frouville",
+   "code": "95258",
+   "codesPostaux": [
+    "95690"
+   ]
+  },
+  {
+   "nom": "Garges-lès-Gonesse",
+   "code": "95268",
+   "codesPostaux": [
+    "95140"
+   ]
+  },
+  {
+   "nom": "Genainville",
+   "code": "95270",
+   "codesPostaux": [
+    "95420"
+   ]
+  },
+  {
+   "nom": "Génicourt",
+   "code": "95271",
+   "codesPostaux": [
+    "95650"
+   ]
+  },
+  {
+   "nom": "Gonesse",
+   "code": "95277",
+   "codesPostaux": [
+    "95500"
+   ]
+  },
+  {
+   "nom": "Goussainville",
+   "code": "95280",
+   "codesPostaux": [
+    "95190"
+   ]
+  },
+  {
+   "nom": "Grisy-les-Plâtres",
+   "code": "95287",
+   "codesPostaux": [
+    "95810"
+   ]
+  },
+  {
+   "nom": "Groslay",
+   "code": "95288",
+   "codesPostaux": [
+    "95410"
+   ]
+  },
+  {
+   "nom": "Guiry-en-Vexin",
+   "code": "95295",
+   "codesPostaux": [
+    "95450"
+   ]
+  },
+  {
+   "nom": "Haravilliers",
+   "code": "95298",
+   "codesPostaux": [
+    "95640"
+   ]
+  },
+  {
+   "nom": "Haute-Isle",
+   "code": "95301",
+   "codesPostaux": [
+    "95780"
+   ]
+  },
+  {
+   "nom": "Le Heaulme",
+   "code": "95303",
+   "codesPostaux": [
+    "95640"
+   ]
+  },
+  {
+   "nom": "Hédouville",
+   "code": "95304",
+   "codesPostaux": [
+    "95690"
+   ]
+  },
+  {
+   "nom": "Herblay-sur-Seine",
+   "code": "95306",
+   "codesPostaux": [
+    "95220"
+   ]
+  },
+  {
+   "nom": "Hérouville-en-Vexin",
+   "code": "95308",
+   "codesPostaux": [
+    "95300"
+   ]
+  },
+  {
+   "nom": "Hodent",
+   "code": "95309",
+   "codesPostaux": [
+    "95420"
+   ]
+  },
+  {
+   "nom": "L'Isle-Adam",
+   "code": "95313",
+   "codesPostaux": [
+    "95290"
+   ]
+  },
+  {
+   "nom": "Jagny-sous-Bois",
+   "code": "95316",
+   "codesPostaux": [
+    "95850"
+   ]
+  },
+  {
+   "nom": "Jouy-le-Moutier",
+   "code": "95323",
+   "codesPostaux": [
+    "95280"
+   ]
+  },
+  {
+   "nom": "Labbeville",
+   "code": "95328",
+   "codesPostaux": [
+    "95690"
+   ]
+  },
+  {
+   "nom": "Lassy",
+   "code": "95331",
+   "codesPostaux": [
+    "95270"
+   ]
+  },
+  {
+   "nom": "Livilliers",
+   "code": "95341",
+   "codesPostaux": [
+    "95300"
+   ]
+  },
+  {
+   "nom": "Longuesse",
+   "code": "95348",
+   "codesPostaux": [
+    "95450"
+   ]
+  },
+  {
+   "nom": "Louvres",
+   "code": "95351",
+   "codesPostaux": [
+    "95380"
+   ]
+  },
+  {
+   "nom": "Luzarches",
+   "code": "95352",
+   "codesPostaux": [
+    "95270"
+   ]
+  },
+  {
+   "nom": "Maffliers",
+   "code": "95353",
+   "codesPostaux": [
+    "95560"
+   ]
+  },
+  {
+   "nom": "Magny-en-Vexin",
+   "code": "95355",
+   "codesPostaux": [
+    "95420"
+   ]
+  },
+  {
+   "nom": "Mareil-en-France",
+   "code": "95365",
+   "codesPostaux": [
+    "95850"
+   ]
+  },
+  {
+   "nom": "Margency",
+   "code": "95369",
+   "codesPostaux": [
+    "95580"
+   ]
+  },
+  {
+   "nom": "Marines",
+   "code": "95370",
+   "codesPostaux": [
+    "95640"
+   ]
+  },
+  {
+   "nom": "Marly-la-Ville",
+   "code": "95371",
+   "codesPostaux": [
+    "95670"
+   ]
+  },
+  {
+   "nom": "Maudétour-en-Vexin",
+   "code": "95379",
+   "codesPostaux": [
+    "95420"
+   ]
+  },
+  {
+   "nom": "Menouville",
+   "code": "95387",
+   "codesPostaux": [
+    "95810"
+   ]
+  },
+  {
+   "nom": "Menucourt",
+   "code": "95388",
+   "codesPostaux": [
+    "95180"
+   ]
+  },
+  {
+   "nom": "Mériel",
+   "code": "95392",
+   "codesPostaux": [
+    "95630"
+   ]
+  },
+  {
+   "nom": "Méry-sur-Oise",
+   "code": "95394",
+   "codesPostaux": [
+    "95540"
+   ]
+  },
+  {
+   "nom": "Le Mesnil-Aubry",
+   "code": "95395",
+   "codesPostaux": [
+    "95720"
+   ]
+  },
+  {
+   "nom": "Moisselles",
+   "code": "95409",
+   "codesPostaux": [
+    "95570"
+   ]
+  },
+  {
+   "nom": "Montgeroult",
+   "code": "95422",
+   "codesPostaux": [
+    "95650"
+   ]
+  },
+  {
+   "nom": "Montigny-lès-Cormeilles",
+   "code": "95424",
+   "codesPostaux": [
+    "95370"
+   ]
+  },
+  {
+   "nom": "Montlignon",
+   "code": "95426",
+   "codesPostaux": [
+    "95680"
+   ]
+  },
+  {
+   "nom": "Montmagny",
+   "code": "95427",
+   "codesPostaux": [
+    "95360"
+   ]
+  },
+  {
+   "nom": "Montmorency",
+   "code": "95428",
+   "codesPostaux": [
+    "95160"
+   ]
+  },
+  {
+   "nom": "Montreuil-sur-Epte",
+   "code": "95429",
+   "codesPostaux": [
+    "95770"
+   ]
+  },
+  {
+   "nom": "Montsoult",
+   "code": "95430",
+   "codesPostaux": [
+    "95560"
+   ]
+  },
+  {
+   "nom": "Mours",
+   "code": "95436",
+   "codesPostaux": [
+    "95260"
+   ]
+  },
+  {
+   "nom": "Moussy",
+   "code": "95438",
+   "codesPostaux": [
+    "95640"
+   ]
+  },
+  {
+   "nom": "Nerville-la-Forêt",
+   "code": "95445",
+   "codesPostaux": [
+    "95590"
+   ]
+  },
+  {
+   "nom": "Nesles-la-Vallée",
+   "code": "95446",
+   "codesPostaux": [
+    "95690"
+   ]
+  },
+  {
+   "nom": "Neuilly-en-Vexin",
+   "code": "95447",
+   "codesPostaux": [
+    "95640"
+   ]
+  },
+  {
+   "nom": "Neuville-sur-Oise",
+   "code": "95450",
+   "codesPostaux": [
+    "95000"
+   ]
+  },
+  {
+   "nom": "Nointel",
+   "code": "95452",
+   "codesPostaux": [
+    "95590"
+   ]
+  },
+  {
+   "nom": "Noisy-sur-Oise",
+   "code": "95456",
+   "codesPostaux": [
+    "95270"
+   ]
+  },
+  {
+   "nom": "Nucourt",
+   "code": "95459",
+   "codesPostaux": [
+    "95420"
+   ]
+  },
+  {
+   "nom": "Omerville",
+   "code": "95462",
+   "codesPostaux": [
+    "95420"
+   ]
+  },
+  {
+   "nom": "Osny",
+   "code": "95476",
+   "codesPostaux": [
+    "95520"
+   ]
+  },
+  {
+   "nom": "Parmain",
+   "code": "95480",
+   "codesPostaux": [
+    "95620"
+   ]
+  },
+  {
+   "nom": "Le Perchay",
+   "code": "95483",
+   "codesPostaux": [
+    "95450"
+   ]
+  },
+  {
+   "nom": "Persan",
+   "code": "95487",
+   "codesPostaux": [
+    "95340"
+   ]
+  },
+  {
+   "nom": "Pierrelaye",
+   "code": "95488",
+   "codesPostaux": [
+    "95220",
+    "95480"
+   ]
+  },
+  {
+   "nom": "Piscop",
+   "code": "95489",
+   "codesPostaux": [
+    "95350"
+   ]
+  },
+  {
+   "nom": "Le Plessis-Bouchard",
+   "code": "95491",
+   "codesPostaux": [
+    "95130"
+   ]
+  },
+  {
+   "nom": "Le Plessis-Gassot",
+   "code": "95492",
+   "codesPostaux": [
+    "95720"
+   ]
+  },
+  {
+   "nom": "Le Plessis-Luzarches",
+   "code": "95493",
+   "codesPostaux": [
+    "95270"
+   ]
+  },
+  {
+   "nom": "Pontoise",
+   "code": "95500",
+   "codesPostaux": [
+    "95000",
+    "95300"
+   ]
+  },
+  {
+   "nom": "Presles",
+   "code": "95504",
+   "codesPostaux": [
+    "95590"
+   ]
+  },
+  {
+   "nom": "Puiseux-en-France",
+   "code": "95509",
+   "codesPostaux": [
+    "95380"
+   ]
+  },
+  {
+   "nom": "Puiseux-Pontoise",
+   "code": "95510",
+   "codesPostaux": [
+    "95650"
+   ]
+  },
+  {
+   "nom": "La Roche-Guyon",
+   "code": "95523",
+   "codesPostaux": [
+    "95780"
+   ]
+  },
+  {
+   "nom": "Roissy-en-France",
+   "code": "95527",
+   "codesPostaux": [
+    "95700"
+   ]
+  },
+  {
+   "nom": "Ronquerolles",
+   "code": "95529",
+   "codesPostaux": [
+    "95340"
+   ]
+  },
+  {
+   "nom": "Sagy",
+   "code": "95535",
+   "codesPostaux": [
+    "95450"
+   ]
+  },
+  {
+   "nom": "Saint-Brice-sous-Forêt",
+   "code": "95539",
+   "codesPostaux": [
+    "95350"
+   ]
+  },
+  {
+   "nom": "Saint-Clair-sur-Epte",
+   "code": "95541",
+   "codesPostaux": [
+    "95770"
+   ]
+  },
+  {
+   "nom": "Saint-Cyr-en-Arthies",
+   "code": "95543",
+   "codesPostaux": [
+    "95510"
+   ]
+  },
+  {
+   "nom": "Saint-Gervais",
+   "code": "95554",
+   "codesPostaux": [
+    "95420"
+   ]
+  },
+  {
+   "nom": "Saint-Gratien",
+   "code": "95555",
+   "codesPostaux": [
+    "95210"
+   ]
+  },
+  {
+   "nom": "Saint-Leu-la-Forêt",
+   "code": "95563",
+   "codesPostaux": [
+    "95320"
+   ]
+  },
+  {
+   "nom": "Saint-Martin-du-Tertre",
+   "code": "95566",
+   "codesPostaux": [
+    "95270"
+   ]
+  },
+  {
+   "nom": "Saint-Ouen-l'Aumône",
+   "code": "95572",
+   "codesPostaux": [
+    "95310"
+   ]
+  },
+  {
+   "nom": "Saint-Prix",
+   "code": "95574",
+   "codesPostaux": [
+    "95390"
+   ]
+  },
+  {
+   "nom": "Saint-Witz",
+   "code": "95580",
+   "codesPostaux": [
+    "95470"
+   ]
+  },
+  {
+   "nom": "Sannois",
+   "code": "95582",
+   "codesPostaux": [
+    "95110"
+   ]
+  },
+  {
+   "nom": "Santeuil",
+   "code": "95584",
+   "codesPostaux": [
+    "95640"
+   ]
+  },
+  {
+   "nom": "Sarcelles",
+   "code": "95585",
+   "codesPostaux": [
+    "95200"
+   ]
+  },
+  {
+   "nom": "Seraincourt",
+   "code": "95592",
+   "codesPostaux": [
+    "95450"
+   ]
+  },
+  {
+   "nom": "Seugy",
+   "code": "95594",
+   "codesPostaux": [
+    "95270"
+   ]
+  },
+  {
+   "nom": "Soisy-sous-Montmorency",
+   "code": "95598",
+   "codesPostaux": [
+    "95230"
+   ]
+  },
+  {
+   "nom": "Survilliers",
+   "code": "95604",
+   "codesPostaux": [
+    "95470"
+   ]
+  },
+  {
+   "nom": "Taverny",
+   "code": "95607",
+   "codesPostaux": [
+    "95150"
+   ]
+  },
+  {
+   "nom": "Théméricourt",
+   "code": "95610",
+   "codesPostaux": [
+    "95450"
+   ]
+  },
+  {
+   "nom": "Theuville",
+   "code": "95611",
+   "codesPostaux": [
+    "95810"
+   ]
+  },
+  {
+   "nom": "Le Thillay",
+   "code": "95612",
+   "codesPostaux": [
+    "95500"
+   ]
+  },
+  {
+   "nom": "Us",
+   "code": "95625",
+   "codesPostaux": [
+    "95450"
+   ]
+  },
+  {
+   "nom": "Vallangoujard",
+   "code": "95627",
+   "codesPostaux": [
+    "95810"
+   ]
+  },
+  {
+   "nom": "Valmondois",
+   "code": "95628",
+   "codesPostaux": [
+    "95760"
+   ]
+  },
+  {
+   "nom": "Vaudherland",
+   "code": "95633",
+   "codesPostaux": [
+    "95500"
+   ]
+  },
+  {
+   "nom": "Vauréal",
+   "code": "95637",
+   "codesPostaux": [
+    "95490"
+   ]
+  },
+  {
+   "nom": "Vémars",
+   "code": "95641",
+   "codesPostaux": [
+    "95470"
+   ]
+  },
+  {
+   "nom": "Vétheuil",
+   "code": "95651",
+   "codesPostaux": [
+    "95510"
+   ]
+  },
+  {
+   "nom": "Viarmes",
+   "code": "95652",
+   "codesPostaux": [
+    "95270"
+   ]
+  },
+  {
+   "nom": "Vienne-en-Arthies",
+   "code": "95656",
+   "codesPostaux": [
+    "95510"
+   ]
+  },
+  {
+   "nom": "Vigny",
+   "code": "95658",
+   "codesPostaux": [
+    "95450"
+   ]
+  },
+  {
+   "nom": "Villaines-sous-Bois",
+   "code": "95660",
+   "codesPostaux": [
+    "95570"
+   ]
+  },
+  {
+   "nom": "Villeron",
+   "code": "95675",
+   "codesPostaux": [
+    "95380"
+   ]
+  },
+  {
+   "nom": "Villers-en-Arthies",
+   "code": "95676",
+   "codesPostaux": [
+    "95510"
+   ]
+  },
+  {
+   "nom": "Villiers-Adam",
+   "code": "95678",
+   "codesPostaux": [
+    "95840"
+   ]
+  },
+  {
+   "nom": "Villiers-le-Bel",
+   "code": "95680",
+   "codesPostaux": [
+    "95400"
+   ]
+  },
+  {
+   "nom": "Villiers-le-Sec",
+   "code": "95682",
+   "codesPostaux": [
+    "95720"
+   ]
+  },
+  {
+   "nom": "Wy-dit-Joli-Village",
+   "code": "95690",
+   "codesPostaux": [
+    "95420"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+pymupdf
+click
+loguru
+pytest

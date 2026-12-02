@@ -1,0 +1,453 @@
+/*
+ * psymap user interface: renders the results of search.js.
+ *
+ * Everything runs in the browser from data.jsonl; the only network request
+ * besides the static files is the optional address check (BAN geocoder of
+ * the IGN, data.geopf.fr), sent only when the user presses the button.
+ *
+ * The query is mirrored in the URL fragment (#q=...) so a result can be
+ * bookmarked or shared.
+ */
+
+import {
+  buildIndex, search, communeSectorSummary, norm,
+  communeCompletions, streetCompletions, searchFields,
+} from "./search.js";
+import { esc, tel, pdfLink, cpoaHtml, structureKey, loadData, LOAD_ERROR } from "./common.js";
+
+const GEOCODER = "https://data.geopf.fr/geocodage/search";
+const $ = (sel) => document.querySelector(sel);
+const input = $("#q");
+const out = $("#results");
+let idx = null;
+
+/* Structures picked for the print page, as common.js structureKey strings.
+ * Kept across searches (a patient may need an adult and a child CMP, or two
+ * addresses) and across reloads of the tab (sessionStorage, which is never
+ * shared with other tabs and is dropped when the tab closes). */
+const SEL_KEY = "psymap.selection";
+const selected = new Set(JSON.parse(sessionStorage.getItem(SEL_KEY) || "[]"));
+
+const PRINTER_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>`;
+
+/** Guide page link (common.js pdfLink bound to the loaded data). */
+const srcLink = (dept, page, what) => pdfLink(idx.data, dept, page, what);
+
+/** Card of one sector: code, attachment, structures with phones, source. */
+function sectorHtml(code, kind) {
+  const s = idx.data.sectors[code];
+  const title = kind === "a" ? "Adulte" : "Enfant / ado";
+  if (!s) return `<div class="sector"><div class="sh"><span class="kind">${title}</span> <b>${esc(code || "?")}</b></div><p class="warn">Secteur introuvable dans le guide.</p>${cpoaHtml(idx.data, "Secteur introuvable.")}</div>`;
+  // CMP first (already sorted at build time), the others behind a toggle.
+  const cmp = s.st.filter((x) => /CMP|CMPP|Centre médico/i.test(x[0]));
+  const main = cmp.length ? cmp : s.st.slice(0, 1);
+  const rest = s.st.filter((x) => !main.includes(x));
+  // Each structure: a checkbox to add it to the print selection, its
+  // details, and a print button (see the click handler for shift+click).
+  const st = (x) => {
+    const key = structureKey(code, s.st.indexOf(x));
+    const on = selected.has(key);
+    return `<li class="stl${on ? " sel" : ""}" data-key="${esc(key)}">
+      <input type="checkbox" class="pick" data-pick${on ? " checked" : ""} aria-label="Ajouter à la page à imprimer" title="Ajouter à la page à imprimer">
+      <div class="stb"><span class="sn">${esc(x[0])}</span>${x[1] ? `<span class="sa">${esc(x[1])}</span>` : ""}${x[2].map(tel).join(" ")}</div>
+      <button type="button" class="icon-btn" data-print aria-label="Page à imprimer pour le patient" title="Page à imprimer pour le patient (Maj+clic : ajouter à la sélection)">${PRINTER_SVG}</button>
+    </li>`;
+  };
+  const notes = [];
+  if (s.shared.length) notes.push(`Bloc commun avec ${s.shared.map(esc).join(", ")}.`);
+  if (!s.own) notes.push("Pas de page propre dans le guide : coordonnées tirées d'une liste intersectorielle.");
+  return `<div class="sector">
+    <div class="sh"><span class="kind">${title}</span> <b>${esc(code)}</b></div>
+    ${s.att ? `<div class="att">${esc(s.att)}</div>` : ""}
+    <ul class="st">${main.map(st).join("")}</ul>
+    ${rest.length ? `<details><summary>${rest.length} autre(s) structure(s)</summary><ul class="st">${rest.map(st).join("")}</ul></details>` : ""}
+    ${notes.length ? `<p class="note">${notes.join(" ")}</p>` : ""}
+    ${srcLink(s.d, s.page, "Fiche secteur")}
+  </div>`;
+}
+
+/** The two sectors of an index row or commune part, side by side. */
+const sectorsHtml = (a, c) => `<div class="pair">${sectorHtml(a, "a")}${sectorHtml(c, "c")}</div>`;
+
+const STATUS = {
+  match: "",
+  parity: `<p class="warn">Le numéro n'entre dans une tranche qu'en ignorant la parité (pair / impair) : vérifiez dans le guide.</p>`,
+  check: `<p class="warn">Tranche de numéros non reconnue automatiquement : lisez-la.</p>`,
+  choose: `<p class="info">Rue partagée entre plusieurs secteurs : précisez le numéro ou choisissez la tranche.</p>`,
+  outside: `<p class="warn">Le numéro n'entre dans aucune tranche listée : vérifiez dans le guide.</p>`,
+};
+
+/** One index row: commune, house-number range, sectors, source. */
+function rowHtml(r, withSectors) {
+  const c = idx.communes[r.commune];
+  return `<div class="row">
+    <div class="rh"><span class="cm">${esc(c.name)}</span>${r.qualifier ? ` <span class="ql">n° ${esc(r.qualifier)}</span>` : ` <span class="ql">toute la voie</span>`}</div>
+    ${withSectors ? sectorsHtml(r.adult, r.child) : `<div class="codes">${esc(r.adult)} / ${esc(r.child)}</div>`}
+    ${srcLink(c.d, r.page, "Index des rues")}
+  </div>`;
+}
+
+function groupHtml(g) {
+  const area = g.otherArea
+    ? `<p class="warn">Trouvée dans un autre arrondissement / une autre commune que celle saisie (le guide contient quelques erreurs d'arrondissement) : vérifiez.</p>`
+    : "";
+  // With several "best" rows (no number typed) the sectors are shown only
+  // once per distinct pair, to keep the page short on mobile.
+  const seen = new Set();
+  const best = g.best
+    .map((r) => {
+      const k = r.adult + r.child;
+      const full = !seen.has(k);
+      seen.add(k);
+      return rowHtml(r, full);
+    })
+    .join("");
+  const others = g.others.length
+    ? `<details><summary>${g.others.length} autre(s) tranche(s) / arrondissement(s) de cette voie</summary>${g.others.map((r) => rowHtml(r, false)).join("")}</details>`
+    : "";
+  // A number outside every listed range may be a guide gap or a wrong
+  // number: the CPOA can orient the patient meanwhile.
+  const cpoa = g.status === "outside" ? cpoaHtml(idx.data, "Numéro hors des tranches du guide.") : "";
+  return `<article class="card"><h2>${esc(g.label)}</h2>${STATUS[g.status]}${area}${best}${others}${cpoa}</article>`;
+}
+
+function communeHtml(c) {
+  const name = `${esc(c.name)} <span class="cp">${esc(c.cp.join(", "))}</span>`;
+  if (c.streets && !c.parts.length) {
+    // Paris arrondissements, Saint-Denis and Montreuil streets: the sector
+    // depends on the street.
+    const sum = communeSectorSummary(idx, c.i);
+    return `<article class="card"><h2>${name}</h2>
+      <p class="info">Le secteur dépend de la rue : tapez aussi le nom de la rue.</p>
+      <p class="small">Secteurs de cette commune dans l'index : ${sum.map((x) => `${esc(x.adult)} / ${esc(x.child)} (${x.n} voies)`).join(", ")}</p>
+    </article>`;
+  }
+  if (!c.parts.length) {
+    return `<article class="card"><h2>${name}</h2><p class="warn">Commune absente de l'index du guide ${esc(idx.data.guides[c.d].title)}. Consultez les cartes du guide.</p>${srcLink(c.d, 1, "Guide")}${cpoaHtml(idx.data, "Secteur introuvable.")}</article>`;
+  }
+  const multi = c.parts.length > 1;
+  const parts = c.parts
+    .map(
+      (p) => `<div class="row">
+      ${multi || p.part ? `<div class="rh"><span class="cm">${esc(p.label)}</span></div>` : ""}
+      ${sectorsHtml(p.a, p.c)}
+      ${srcLink(c.d, p.page, "Index des communes")}
+    </div>`,
+    )
+    .join("");
+  const streetHint = c.streets ? `<p class="info">Pour cette commune le guide a aussi un index des rues : tapez la rue pour être sûr.</p>` : "";
+  const split = multi ? `<p class="info">Commune partagée entre plusieurs secteurs : le quartier décide.</p>` : "";
+  return `<article class="card"><h2>${name}</h2>${split}${streetHint}${parts}</article>`;
+}
+
+function render() {
+  const raw = input.value;
+  history.replaceState(null, "", raw ? "#q=" + encodeURIComponent(raw) : location.pathname);
+  if (!raw.trim()) {
+    out.innerHTML = "";
+    return;
+  }
+  showResult(search(idx, raw), "Vérifiez l'orthographe, ou utilisez « Vérifier l'adresse » ci-dessus.");
+}
+
+/**
+ * Render a search.js result (from `search` or `searchFields`).
+ * @param {object} r the result
+ * @param {string} hint advice after "Aucun résultat." when nothing matched
+ */
+function showResult(r, hint) {
+  const html = [];
+  if (r.suggestions.length) {
+    html.push(
+      `<div class="sugg">${r.fuzzy ? "Vouliez-vous dire" : "Communes"} : ${r.suggestions
+        .map((ci) => `<button type="button" data-fill="${esc(idx.communes[ci].name)}">${esc(idx.communes[ci].name)}</button>`)
+        .join("")}</div>`,
+    );
+  }
+  html.push(...r.communes.map(communeHtml));
+  html.push(...r.groups.map(groupHtml));
+  if (r.more) html.push(`<p class="small">… ${r.more} autre(s) voie(s) : précisez la recherche (commune, code postal).</p>`);
+  if (!r.communes.length && !r.groups.length && !r.suggestions.length) {
+    html.push(`<p class="info">Aucun résultat. ${esc(hint)}</p>`);
+    html.push(cpoaHtml(idx.data, "Adresse introuvable."));
+  }
+  out.innerHTML = html.join("");
+}
+
+/*
+ * Advanced search: commune, then street, then number, each field with an
+ * autocomplete list. The commune field resolves to commune indices
+ * (adv.communes), possibly several ("Paris (tous les arrondissements)");
+ * the street list only offers the streets of those communes, so a picked
+ * label is an exact index label and the results are unambiguous.
+ * Not mirrored in the URL: the commune is only known once picked from the
+ * list, a free-text "#q=" link is the shareable form.
+ */
+const adv = { on: false, communes: [] };
+const fCommune = $("#f-commune");
+const fStreet = $("#f-street");
+const fNumber = $("#f-number");
+
+/**
+ * Minimal accessible autocomplete (combobox pattern) for an input and its
+ * <ul role="listbox">: arrows move, Enter picks (the first item when none is
+ * highlighted, the fastest path when the right answer is on top), Escape or
+ * leaving the field closes. Typo-corrected items (fuzzy) come after a
+ * "Vouliez-vous dire" heading.
+ * @param {HTMLInputElement} inp
+ * @param {HTMLUListElement} list
+ * @param {(text: string) => Array<{label: string, detail: string, fuzzy: boolean}>} complete
+ * @param {(item: object) => void} onPick called after the input got item.label
+ */
+function autocomplete(inp, list, complete, onPick) {
+  let items = [];
+  let active = -1;
+  const options = () => list.querySelectorAll("[data-k]");
+  const close = () => {
+    list.hidden = true;
+    inp.setAttribute("aria-expanded", "false");
+    inp.removeAttribute("aria-activedescendant");
+    active = -1;
+  };
+  const open = () => {
+    items = inp.disabled ? [] : complete(inp.value);
+    active = -1;
+    if (!items.length) return close();
+    const firstFuzzy = items.findIndex((x) => x.fuzzy);
+    list.innerHTML = items
+      .map(
+        (x, k) =>
+          (k === firstFuzzy ? `<li class="dym" role="presentation">Vouliez-vous dire :</li>` : "") +
+          `<li role="option" id="${list.id}-${k}" data-k="${k}">${esc(x.label)}${x.detail ? ` <span class="ad">${esc(x.detail)}</span>` : ""}</li>`,
+      )
+      .join("");
+    list.hidden = false;
+    inp.setAttribute("aria-expanded", "true");
+  };
+  const highlight = (k) => {
+    active = k;
+    options().forEach((li, j) => li.setAttribute("aria-selected", String(j === k)));
+    inp.setAttribute("aria-activedescendant", `${list.id}-${k}`);
+    options()[k].scrollIntoView({ block: "nearest" });
+  };
+  const choose = (k) => {
+    const x = items[k];
+    inp.value = x.label;
+    close();
+    onPick(x);
+  };
+  inp.addEventListener("input", open);
+  inp.addEventListener("focus", open);
+  inp.addEventListener("blur", close);
+  inp.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      if (list.hidden) open();
+      if (!items.length) return;
+      e.preventDefault();
+      highlight((active + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length);
+    } else if (e.key === "Enter" && !list.hidden) {
+      e.preventDefault();
+      choose(Math.max(active, 0));
+    } else if (e.key === "Escape") close();
+  });
+  // pointerdown (not click) with preventDefault keeps the focus in the
+  // input: otherwise its blur would close the list before the tap lands.
+  list.addEventListener("pointerdown", (e) => {
+    const li = e.target.closest("[data-k]");
+    if (!li) return;
+    e.preventDefault();
+    choose(+li.dataset.k);
+  });
+}
+
+/** Set the communes of the advanced search and enable the street field when
+ * at least one of them has a street index (Paris, Saint-Denis, Montreuil;
+ * elsewhere the commune card gives the sector directly). */
+function setCommunes(communes) {
+  adv.communes = communes;
+  const indexed = communes.some((ci) => idx.communes[ci].streets);
+  fStreet.disabled = fNumber.disabled = !indexed;
+  if (!indexed) fStreet.value = fNumber.value = "";
+  fStreet.placeholder = !communes.length ? "Choisissez d'abord la commune" : indexed ? "ex. rue Lecourbe" : "Pas d'index des rues";
+  const note = $("#adv-note");
+  note.hidden = !communes.length || indexed;
+  note.textContent = "Le guide ne liste pas les rues de cette commune : son secteur (ou ses quartiers) est donné ci-dessous.";
+}
+
+function renderAdv() {
+  const street = fStreet.value.trim();
+  if (!adv.communes.length) {
+    out.innerHTML = fCommune.value.trim() ? `<p class="info">Choisissez une commune dans la liste.</p>` : "";
+    return;
+  }
+  const r = searchFields(idx, { communes: adv.communes, street, number: fNumber.value });
+  if (street && !r.groups.length) {
+    out.innerHTML = `<p class="info">Voie introuvable dans l'index du guide. Vérifiez l'orthographe ou choisissez une voie dans la liste.</p>${cpoaHtml(idx.data, "Adresse introuvable.")}`;
+  } else if (!street && adv.communes.length > 1) {
+    // "Paris (tous les arrondissements)": 20 commune cards would say nothing.
+    out.innerHTML = `<p class="info">Tapez le nom de la voie.</p>`;
+  } else showResult(r, "");
+}
+
+autocomplete(fCommune, $("#ac-commune"), (t) => communeCompletions(idx, t), (x) => {
+  setCommunes(x.communes);
+  renderAdv();
+  if (!fStreet.disabled) fStreet.focus();
+});
+// Typed without picking: accepted when it is exactly a commune label
+// ("Étampes", "paris 15e"), else the results wait for a pick.
+fCommune.addEventListener("input", () => {
+  const exact = communeCompletions(idx, fCommune.value).find((x) => norm(x.label) === norm(fCommune.value));
+  setCommunes(exact ? exact.communes : []);
+  renderAdv();
+});
+autocomplete(fStreet, $("#ac-street"), (t) => streetCompletions(idx, adv.communes, t), () => {
+  renderAdv();
+  fNumber.focus();
+});
+fStreet.addEventListener("input", renderAdv);
+fNumber.addEventListener("input", renderAdv);
+
+$("#adv-toggle").addEventListener("click", () => {
+  adv.on = !adv.on;
+  document.body.classList.toggle("adv-on", adv.on);
+  $("#adv").hidden = !adv.on;
+  $(".bar").hidden = $("#geo").hidden = adv.on;
+  $("#ban").innerHTML = "";
+  const b = $("#adv-toggle");
+  b.setAttribute("aria-expanded", String(adv.on));
+  b.textContent = adv.on ? "Recherche simple (texte libre)" : "Recherche avancée (commune, voie, numéro)";
+  if (adv.on) {
+    history.replaceState(null, "", location.pathname);
+    renderAdv();
+    fCommune.focus();
+  } else {
+    render();
+    input.focus();
+  }
+});
+
+/** Add or remove a structure from the print selection, everywhere it is shown. */
+function toggleSelected(key, on = !selected.has(key)) {
+  if (on) selected.add(key);
+  else selected.delete(key);
+  sessionStorage.setItem(SEL_KEY, JSON.stringify([...selected]));
+  for (const li of document.querySelectorAll(`li[data-key="${CSS.escape(key)}"]`)) {
+    li.classList.toggle("sel", on);
+    li.querySelector("[data-pick]").checked = on;
+  }
+  renderSelBar();
+}
+
+/** Bottom bar with the size of the selection, shown when it is not empty. */
+function renderSelBar() {
+  const bar = $("#selbar");
+  bar.hidden = selected.size === 0;
+  $("#selcount").textContent = `${selected.size} structure${selected.size > 1 ? "s" : ""} sélectionnée${selected.size > 1 ? "s" : ""}`;
+}
+
+/** Open the print page (print.js) with these structures, in a new tab so the
+ * search stays as it was. */
+function openPrint(keys) {
+  window.open("print.html#s=" + encodeURIComponent(keys.join(",")), "_blank", "noopener");
+}
+
+/** Optional address check with the national address base (BAN). */
+async function geocode() {
+  const box = $("#ban");
+  const q = input.value.trim();
+  if (q.length < 3) return;
+  box.innerHTML = `<p class="small">Recherche…</p>`;
+  try {
+    const resp = await fetch(`${GEOCODER}?q=${encodeURIComponent(q)}&limit=5&index=address`);
+    const json = await resp.json();
+    const feats = (json.features || []).filter((f) => /^(75|77|78|91|92|93|94|95)/.test(f.properties.postcode || ""));
+    box.innerHTML = feats.length
+      ? `<div class="sugg">Adresses officielles : ${feats
+          .map((f) => {
+            const p = f.properties;
+            // Arrondissement for Paris ("Paris 15e") because the index uses it.
+            const city = p.district ? p.district.replace(" Arrondissement", "") : p.city;
+            const fill = `${p.name} ${p.postcode} ${city}`;
+            return `<button type="button" data-fill="${esc(fill)}">${esc(p.label)}</button>`;
+          })
+          .join("")}</div>`
+      : `<p class="small">Aucune adresse d'Île-de-France trouvée.</p>`;
+  } catch (e) {
+    box.innerHTML = `<p class="warn">Service d'adresses injoignable.</p>`;
+  }
+}
+
+/** Copy the "#q=..." URL fragment into the input; true if it changed it. */
+function loadHash() {
+  const m = location.hash.match(/^#q=(.*)$/);
+  const q = m ? decodeURIComponent(m[1]) : "";
+  if (q === input.value) return false;
+  input.value = q;
+  return true;
+}
+
+let timer = null;
+input.addEventListener("input", () => {
+  clearTimeout(timer);
+  timer = setTimeout(render, 120);
+});
+// Print selection. The checkbox toggles a structure; shift+click on the print
+// button or anywhere on the structure (except links) toggles it too, so
+// several structures can be gathered quickly with the mouse. A plain click on
+// the print button opens the print page: with that structure alone when
+// nothing is selected, else with the selection plus that structure.
+document.addEventListener("change", (e) => {
+  if (!e.target.matches("[data-pick]")) return;
+  toggleSelected(e.target.closest("li").dataset.key, e.target.checked);
+});
+document.addEventListener("click", (e) => {
+  const li = e.target.closest("li[data-key]");
+  if (!li || e.target.matches("[data-pick]")) return;
+  const key = li.dataset.key;
+  if (e.shiftKey && !e.target.closest("a")) {
+    e.preventDefault();
+    toggleSelected(key);
+  } else if (e.target.closest("[data-print]")) {
+    if (selected.size) toggleSelected(key, true);
+    openPrint(selected.size ? [...selected] : [key]);
+  }
+});
+$("#sel-print").addEventListener("click", () => openPrint([...selected]));
+$("#sel-clear").addEventListener("click", () => {
+  for (const key of [...selected]) toggleSelected(key, false);
+});
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-fill]");
+  if (!b) return;
+  input.value = b.dataset.fill;
+  $("#ban").innerHTML = "";
+  render();
+  input.focus();
+});
+$("#geo").addEventListener("click", geocode);
+$("#about-btn").addEventListener("click", () => $("#about").showModal());
+$("#clear").addEventListener("click", () => {
+  input.value = "";
+  $("#ban").innerHTML = "";
+  render();
+  input.focus();
+});
+
+loadData()
+  .then((data) => {
+    idx = buildIndex(data);
+    $("#meta").textContent = `Données : guides Psycom (${Object.entries(data.guides)
+      .map(([d, g]) => `${d} ${g.edition}`)
+      .join(", ")}), extraites le ${data.generated}.`;
+    loadHash();
+    renderSelBar();
+    // Links to "#q=..." (or editing the URL) run a new search.
+    window.addEventListener("hashchange", () => loadHash() && render());
+    input.disabled = false;
+    input.placeholder = "ex. 12 rue Lecourbe 75015, Étampes, rue Hoche Montreuil";
+    render();
+  })
+  .catch(() => {
+    out.innerHTML = `<p class="warn">${LOAD_ERROR}</p>`;
+  });

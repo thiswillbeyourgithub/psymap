@@ -1,0 +1,103 @@
+"""
+Read and write web/data.jsonl, the data file of the psymap web app.
+
+The file is generated (by `build_data.py build` or `serve`) and never
+committed: it holds the phone numbers and addresses extracted from the
+Psycom PDFs. It is JSON Lines, one record per line, each with a type `t`:
+
+    {"t": "meta", "generated": "2026-12-02", "guides": {...}, "cpoa": {...}}
+    {"t": "sector", "code": "75G04", "d": "75", "page": 135, "att": ..., ...}
+    {"t": "commune", "d": "93", "name": "Saint-Denis", ...}
+    {"t": "street", "r": ["Abbé Groult rue", 14, "1-49", [[1, 1, 49]], "75G16", "75I07", 247]}
+
+Reading it back gives the dict documented in the header of build_data.py
+(`{"generated", "guides", "cpoa", "sectors", "communes", "streets"}`), which
+is what the parsers' tests and the web app work with. Line order matters for
+one thing only: a street refers to its commune by index, i.e. by the rank of
+its line among the commune lines.
+
+The browser reads the same format with `parseDataJsonl` in web/common.js:
+the two readers must stay in sync (tests/test_data.py and the node tests
+both load the file through them).
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Iterator
+
+
+def _records(data: dict) -> Iterator[dict]:
+    """Yield the JSONL records of a data dict, in file order."""
+    yield {"t": "meta", "generated": data["generated"], "guides": data["guides"], "cpoa": data["cpoa"]}
+    for code, sector in data["sectors"].items():
+        yield {"t": "sector", "code": code, **sector}
+    for commune in data["communes"]:
+        yield {"t": "commune", **commune}
+    for street in data["streets"]:
+        # Streets stay arrays (about 7000 of them, mostly Paris): repeating
+        # their 7 keys on every line would double the file size.
+        yield {"t": "street", "r": street}
+
+
+def write_data(data: dict, path: Path) -> None:
+    """
+    Write a data dict as JSON Lines.
+
+    Parameters
+    ----------
+    data : dict
+        Dict with the keys generated, guides, cpoa, sectors, communes,
+        streets (see build_data.py).
+    path : Path
+        Output file, usually web/data.jsonl.
+    """
+    path.parent.mkdir(parents=True, exist_ok=True)
+    # Compact separators: the file is downloaded by the browser.
+    lines = (json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in _records(data))
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def read_data(path: Path) -> dict:
+    """
+    Read web/data.jsonl back into a data dict.
+
+    Parameters
+    ----------
+    path : Path
+        File written by write_data.
+
+    Returns
+    -------
+    dict
+        Same dict as given to write_data.
+
+    Examples
+    --------
+    >>> import tempfile
+    >>> d = {"generated": "2026-12-02", "guides": {}, "cpoa": {},
+    ...      "sectors": {"75G01": {"d": "75"}}, "communes": [{"name": "X"}],
+    ...      "streets": [["A rue", 0, "", [], "75G01", "75I01", 3]]}
+    >>> p = Path(tempfile.mkdtemp()) / "d.jsonl"
+    >>> write_data(d, p)
+    >>> read_data(p) == d
+    True
+    """
+    data: dict = {"sectors": {}, "communes": [], "streets": []}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line:
+            continue
+        rec = json.loads(line)
+        kind = rec.pop("t")
+        if kind == "meta":
+            data.update(rec)
+        elif kind == "sector":
+            data["sectors"][rec.pop("code")] = rec
+        elif kind == "commune":
+            data["communes"].append(rec)
+        elif kind == "street":
+            data["streets"].append(rec["r"])
+        else:
+            raise ValueError(f"unknown record type {kind!r} in {path}")
+    return data

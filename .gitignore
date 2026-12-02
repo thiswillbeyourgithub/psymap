@@ -1,0 +1,4 @@
+# Generated from the Psycom PDFs by parser/build_data.py (phone numbers and
+# addresses of the guides): never committed.
+web/data.jsonl
+data/psycom-guides-sante-mentale/

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>psymap : secteur psychiatrique d'une adresse en Île-de-France</title>
+  <meta name="description" content="Trouver le secteur de psychiatrie adulte et infanto-juvénile d'une adresse d'Île-de-France, d'après les guides santé mentale du Psycom.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Synchronous on purpose: sets the day/night theme before the first paint. -->
+  <script src="theme.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="ident">
+      <a class="brand" href="./">psymap</a>
+      <span class="by">par <a href="https://olicorne.org" target="_blank" rel="noopener">Olivier Cornelis</a></span>
+    </div>
+    <span class="badge" title="Outil en cours de développement : vérifiez toujours dans le guide">expérimental</span>
+    <nav>
+      <button type="button" class="link" id="about-btn">À propos</button>
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="Thème jour / nuit" title="Thème jour / nuit">
+        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+      </button>
+    </nav>
+  </header>
+  <div class="searchbox">
+    <form id="f" role="search" onsubmit="return false">
+      <div class="bar">
+        <input id="q" type="search" disabled placeholder="Chargement…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Adresse, rue ou commune" enterkeyhint="search">
+        <button id="clear" type="button" aria-label="Effacer">×</button>
+      </div>
+      <!-- Advanced search: one field per part of the address, each with
+           an autocomplete list (app.js autocomplete, search.js
+           communeCompletions / streetCompletions). Replaces the bar above
+           when shown. -->
+      <div id="adv" hidden>
+        <div class="field ac-wrap">
+          <label for="f-commune">Commune, arrondissement ou code postal</label>
+          <input id="f-commune" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ac-commune" enterkeyhint="next" placeholder="ex. Montreuil, Paris 15e, 91150">
+          <ul id="ac-commune" class="ac" role="listbox" hidden></ul>
+        </div>
+        <div class="adv-row">
+          <div class="field ac-wrap grow">
+            <label for="f-street">Voie</label>
+            <input id="f-street" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ac-street" enterkeyhint="next" disabled placeholder="Choisissez d'abord la commune">
+            <ul id="ac-street" class="ac" role="listbox" hidden></ul>
+          </div>
+          <div class="field num">
+            <label for="f-number">N°</label>
+            <input id="f-number" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="search" disabled>
+          </div>
+        </div>
+        <p id="adv-note" class="small" hidden></p>
+      </div>
+      <div class="modes">
+        <button id="adv-toggle" type="button" class="link" aria-expanded="false" aria-controls="adv">Recherche avancée (commune, voie, numéro)</button>
+        <button id="geo" type="button" class="link">Vérifier l'adresse (envoie la saisie à la Base Adresse Nationale)</button>
+      </div>
+    </form>
+    <div id="ban"></div>
+  </div>
+  <main id="results" aria-live="polite"></main>
+  <div id="selbar" hidden>
+    <span id="selcount"></span>
+    <button type="button" id="sel-print" class="primary">Imprimer</button>
+    <button type="button" id="sel-clear" class="link">Vider</button>
+  </div>
+  <footer>
+    <p id="meta"></p>
+    <p>Extraction automatique des <a href="https://www.psycom.org/sorienter/les-guides-sante-mentale/" target="_blank" rel="noopener">guides santé mentale du Psycom</a> : vérifiez toujours dans le guide (liens « page du PDF »). Les guides 92 et 94 datent de 2018.</p>
+  </footer>
+  <dialog id="about" aria-labelledby="about-title">
+    <form method="dialog"><button class="icon-btn close" aria-label="Fermer">×</button></form>
+    <h2 id="about-title">À propos de psymap</h2>
+    <p>psymap trouve le <b>secteur de psychiatrie</b> adulte et infanto-juvénile d'une adresse, avec les coordonnées du CMP et des autres structures du secteur, pour imprimer facilement ces informations pour un patient.</p>
+    <p><b>Île-de-France uniquement pour l'instant.</b> Les données sont extraites automatiquement des <a href="https://www.psycom.org/sorienter/les-guides-sante-mentale/" target="_blank" rel="noopener">guides santé mentale du Psycom</a> (un par département). L'extraction peut se tromper et les guides peuvent être anciens (92 et 94 : 2018) : vérifiez toujours dans le guide grâce au lien « page du PDF » de chaque résultat.</p>
+    <p><b>Outil expérimental</b>, sans garantie. Si l'adresse ou le secteur est introuvable, appelez le CPOA (urgences psychiatriques régionales) dont le numéro s'affiche alors.</p>
+    <p>La recherche se fait entièrement dans votre navigateur : rien n'est envoyé, sauf si vous cliquez sur « Vérifier l'adresse » (Base Adresse Nationale). Le texte libre de la page d'impression n'est jamais enregistré.</p>
+    <p>Réalisé par <a href="https://olicorne.org" target="_blank" rel="noopener">Olivier Cornelis</a> avec l'aide de Claude Code. Logiciel libre sous licence <a href="https://www.gnu.org/licenses/agpl-3.0.fr.html" target="_blank" rel="noopener">AGPL v3</a>. Police Atkinson Hyperlegible Next (licence SIL OFL).</p>
+  </dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

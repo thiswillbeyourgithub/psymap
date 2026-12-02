@@ -1,0 +1,224 @@
+"""
+Invariants of the built web/data.jsonl.
+
+These tests check what the app relies on: every index page gave a plausible
+number of rows, every street and commune resolves to an adult and a child
+sector, every sector has a source page and at least one phone number, and
+every official Île-de-France commune is present.
+
+Street rows are lists: [label, commune index, qualifier, ranges, adult code,
+child code, PDF page]. Commune parts are {"label", "part", "a", "c", "page"}.
+"""
+
+import collections
+import re
+
+import pytest
+
+STREET_LABEL, STREET_COMMUNE, STREET_QUAL, STREET_RANGES, STREET_ADULT, STREET_CHILD, STREET_PAGE = range(7)
+
+# Official communes the guides do not list, checked by hand.
+# Wy-dit-Joli-Village (95): missing from the commune index of the 95 guide.
+ABSENT_FROM_GUIDES = {"95690"}
+
+# Minimum rows on every index page except the last one of each index. Real
+# values (2026-12 build): Paris street index 78-95 rows per page, Saint-Denis
+# / Montreuil street index 31-47, commune indexes 24-47. A page far below
+# these means the table layout was misread and rows were dropped, as
+# happened on Paris page 294 (2 rows instead of 87).
+MIN_STREET_ROWS = {"75": 60, "93": 25}
+MIN_COMMUNE_ROWS = 20
+MAX_ROWS = 120  # two columns of ~50 lines
+
+
+def street_rows_per_page(data: dict) -> dict[str, collections.Counter]:
+    """{dept: Counter({pdf page: number of street rows})}."""
+    out: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
+    for s in data["streets"]:
+        out[data["communes"][s[STREET_COMMUNE]]["d"]][s[STREET_PAGE]] += 1
+    return out
+
+
+def commune_rows_per_page(data: dict) -> dict[str, collections.Counter]:
+    """{dept: Counter({pdf page: number of commune index rows})}."""
+    out: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
+    for c in data["communes"]:
+        for p in c["parts"]:
+            out[c["d"]][p["page"]] += 1
+    return out
+
+
+def check_pages(per_page: collections.Counter, minimum: int) -> list[str]:
+    """Problems of one index: missing pages inside its range, too few or too
+    many rows on a page (the last page of an index may be short)."""
+    pages = sorted(per_page)
+    problems = [f"page {p} has no row" for p in range(pages[0], pages[-1] + 1) if p not in per_page]
+    for p in pages[:-1]:
+        if per_page[p] < minimum:
+            problems.append(f"page {p}: only {per_page[p]} rows")
+    problems += [f"page {p}: {n} rows" for p, n in per_page.items() if n > MAX_ROWS]
+    return problems
+
+
+# ---------------------------------------------------------------- index pages
+def test_every_department_is_indexed(data: dict) -> None:
+    depts = set(street_rows_per_page(data)) | set(commune_rows_per_page(data))
+    assert depts == set(data["guides"]) == {"75", "77", "78", "91", "92", "93", "94", "95"}
+
+
+@pytest.mark.parametrize("dept", sorted(MIN_STREET_ROWS))
+def test_street_index_pages_have_enough_rows(data: dict, dept: str) -> None:
+    per_page = street_rows_per_page(data)[dept]
+    assert check_pages(per_page, MIN_STREET_ROWS[dept]) == []
+
+
+def test_commune_index_pages_have_enough_rows(data: dict) -> None:
+    for dept, per_page in commune_rows_per_page(data).items():
+        assert check_pages(per_page, MIN_COMMUNE_ROWS) == [], dept
+
+
+def test_only_paris_and_93_have_street_indexes(data: dict) -> None:
+    assert set(street_rows_per_page(data)) == {"75", "93"}
+
+
+# ---------------------------------------------------------------- streets
+def test_every_street_has_both_sectors(data: dict) -> None:
+    bad = [s for s in data["streets"] if not s[STREET_ADULT] or not s[STREET_CHILD]]
+    assert bad == []
+
+
+def test_street_sectors_exist(data: dict) -> None:
+    codes = {c for s in data["streets"] for c in (s[STREET_ADULT], s[STREET_CHILD])}
+    assert codes - set(data["sectors"]) == set()
+
+
+def test_street_rows_are_well_formed(data: dict) -> None:
+    n_communes = len(data["communes"])
+    for s in data["streets"]:
+        assert len(s) == 7, s
+        assert s[STREET_LABEL].strip() and not re.match(r"^\d+-", s[STREET_LABEL]), s
+        assert 0 <= s[STREET_COMMUNE] < n_communes, s
+        assert data["communes"][s[STREET_COMMUNE]]["streets"], s
+        assert isinstance(s[STREET_PAGE], int) and s[STREET_PAGE] > 0, s
+        # Ranges: None when the qualifier could not be parsed, else
+        # [parity (1 odd, 0 even, None both), first, last (None = FIN)].
+        if s[STREET_RANGES] is not None:
+            assert bool(s[STREET_RANGES]) == bool(s[STREET_QUAL]), s
+            for parity, first, last in s[STREET_RANGES]:
+                assert parity in (0, 1, None), s
+                assert last is None or first <= last, s
+
+
+def test_few_unparsed_qualifiers(data: dict) -> None:
+    unparsed = [s for s in data["streets"] if s[STREET_RANGES] is None]
+    assert len(unparsed) < 0.01 * len(data["streets"])
+
+
+def find_street(data: dict, label: str, commune: str) -> list[list]:
+    return [s for s in data["streets"] if s[STREET_LABEL] == label and data["communes"][s[STREET_COMMUNE]]["name"] == commune]
+
+
+def test_known_streets(data: dict) -> None:
+    """Spot checks against the PDFs (page numbers are physical PDF pages)."""
+    rows = {s[STREET_QUAL]: s for s in find_street(data, "Abbé Groult rue", "Paris 15e")}
+    assert {q: (s[STREET_ADULT], s[STREET_CHILD]) for q, s in rows.items()} == {
+        "1-49": ("75G16", "75I07"),
+        "2-46": ("75G16", "75I07"),
+        "51-FIN, 48-FIN": ("75G14", "75I07"),
+    }
+    assert rows["51-FIN, 48-FIN"][STREET_RANGES] == [[1, 51, None], [0, 48, None]]
+    assert rows["1-49"][STREET_PAGE] == 247
+    hoche = {s[STREET_QUAL]: s[STREET_ADULT] for s in find_street(data, "Hoche rue", "Montreuil")}
+    assert hoche == {"Impairs 1 > Fin": "93G10", "Pairs 2 > 134": "93G11"}
+    # Rows of Paris index page 294, once dropped (street named "Nom de ...").
+    assert find_street(data, "Nom de Jésus c.", "Paris 11e")
+    assert find_street(data, "Néva rue", "Paris 8e")
+
+
+def test_known_guide_typos_are_kept(data: dict) -> None:
+    """The Paris guide has a few wrong arrondissements; they are kept as
+    printed (the app warns when the row is found in another arrondissement)
+    so that a source check gives the same thing as the app."""
+    assert find_street(data, "Lecourbe rue", "Paris 5e")[0][STREET_QUAL] == "245-FIN, 200-FIN"
+    assert find_street(data, "Asseline rue", "Paris 4e")
+    assert find_street(data, "Lucien Sampaix rue", "Paris 10e")[0][STREET_ADULT] == "75G27"
+
+
+# ---------------------------------------------------------------- communes
+def test_every_official_commune_is_present(data: dict, official: dict) -> None:
+    ours = {c["insee"] for c in data["communes"]}
+    theirs = {c["code"] for communes in official.values() for c in communes}
+    assert theirs - ours == set()
+
+
+def test_every_commune_resolves_to_sectors(data: dict) -> None:
+    """Each commune has a street index or commune index rows, all of them
+    with an adult and a child sector that exist."""
+    missing = []
+    for c in data["communes"]:
+        if not c["streets"] and not c["parts"]:
+            missing.append(c["insee"])
+        for p in c["parts"]:
+            assert p["a"] in data["sectors"] and p["c"] in data["sectors"], (c["name"], p)
+            assert isinstance(p["page"], int) and p["page"] > 0, (c["name"], p)
+    assert set(missing) == ABSENT_FROM_GUIDES
+
+
+def test_split_communes_label_their_parts(data: dict) -> None:
+    for c in data["communes"]:
+        if len(c["parts"]) > 1:
+            labels = [p["label"] for p in c["parts"]]
+            assert len(set(labels)) == len(labels), (c["name"], labels)
+
+
+def test_merged_communes(data: dict) -> None:
+    """Pierrefitte-sur-Seine merged into Saint-Denis in 2025: searching the
+    old name must still work through the alias."""
+    sd = [c for c in data["communes"] if c["insee"] == "93066"][0]
+    assert "Pierrefitte-sur-Seine" in sd["alias"]
+    assert any("Pierrefitte" in p["label"] for p in sd["parts"])
+
+
+# ---------------------------------------------------------------- sectors
+def test_every_sector_has_a_phone(data: dict) -> None:
+    no_phone = [code for code, s in data["sectors"].items() if not any(st[2] for st in s["st"])]
+    assert no_phone == []
+
+
+def test_phones_are_normalized(data: dict) -> None:
+    for code, s in data["sectors"].items():
+        for name, _addr, phones in s["st"]:
+            for p in phones:
+                assert re.fullmatch(r"0\d( \d\d){4}", p), (code, name, p)
+
+
+def test_cpoa_fallback_present(data: dict) -> None:
+    """The app tells users to call the CPOA when nothing is found."""
+    cpoa = data["cpoa"]
+    assert cpoa["phones"]
+    for p in cpoa["phones"]:
+        assert re.fullmatch(r"0\d( \d\d){4}", p), p
+    assert cpoa["d"] in data["guides"] and cpoa["page"] > 0
+
+
+def test_every_sector_has_a_source_page(data: dict) -> None:
+    for code, s in data["sectors"].items():
+        assert s["d"] in data["guides"], code
+        assert code.startswith(s["d"]), code
+        assert isinstance(s["page"], int) and s["page"] > 0, code
+        assert s["st"], code
+
+
+def test_cmp_listed_first(data: dict) -> None:
+    """The app shows the CMP (the usual first contact) first."""
+    for code, s in data["sectors"].items():
+        names = [st[0] for st in s["st"]]
+        has_cmp = [bool(re.search(r"CMP|Centre médico", n, re.I)) for n in names]
+        if any(has_cmp):
+            assert has_cmp[0], (code, names[:3])
+
+
+def test_every_sector_is_used(data: dict) -> None:
+    used = {c for s in data["streets"] for c in (s[STREET_ADULT], s[STREET_CHILD])}
+    used |= {x for c in data["communes"] for p in c["parts"] for x in (p["a"], p["c"])}
+    assert set(data["sectors"]) - used == set()

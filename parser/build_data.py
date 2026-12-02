@@ -1,0 +1,584 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["pymupdf", "click", "loguru"]
+# ///
+"""
+Build the data file of the psymap web app from the Psycom guides.
+
+Commands::
+
+    uv run parser/build_data.py serve             # build if needed, then serve web/
+    uv run parser/build_data.py build             # parse PDFs -> web/data.jsonl
+    uv run parser/build_data.py download          # fetch the 8 Psycom PDFs
+    uv run parser/build_data.py fetch-communes    # refresh the local communes fallback
+
+The data file (web/data.jsonl, format in datafile.py) is generated, never
+committed: it holds the phone numbers and addresses of the guides.
+
+Environment variables (a flag is on when set to 1, true, yes or on):
+
+PSYMAP_DOWNLOAD_PDFS
+    `build` and `serve` download the missing PDFs from the hardcoded URLs
+    of GUIDES. Off by default: the build then stops and says which PDF is
+    missing.
+PSYMAP_ALLOW_PDF_HASH_MISMATCH
+    Accept PDFs whose SHA-256 differs from GUIDES (a new edition uploaded at
+    the same URL), with a warning. Off by default: the parsers were written
+    for the exact layout of each file, a new one must be checked by running
+    the tests.
+PSYMAP_ALLOW_LOCAL_COMMUNES
+    The official commune list is fetched from geo.api.gouv.fr at each build.
+    When that fails, use the last good copy, data/geo-api-communes-idf.json
+    (committed, refreshed by every successful fetch). Off by default, so a
+    network problem is never silently papered over with an older list.
+
+Data, as read back by datafile.read_data (stored as JSON Lines), designed to
+stay small because the whole file is loaded by the browser:
+
+    {
+      "generated": "2026-12-01",
+      "guides": {"75": {"title": "Paris", "edition": "2021", "url": "..."}},
+    "cpoa": {"name": ..., "addr": ..., "phones": [...], "note": ..., "d": "75", "page": 157},
+      "sectors": {
+        "75G04": {
+          "d": "75", "page": 135,            # physical PDF page of the block
+          "att": "Rattaché au GHU ...",
+          "own": true,                       # false: info from an intersector list
+          "shared": [],                      # other codes of a shared block
+          "st": [["CMP", "39, rue de Varenne, 75007 Paris", ["01 45 65 64 00"]]]
+        }
+      },
+      "communes": [
+        {"d": "93", "name": "Saint-Denis", "insee": "93066", "cp": ["93200"],
+         "alias": ["Pierrefitte-sur-Seine"], # other names typed by users
+         "streets": true,                    # a street index exists
+         "parts": [{"label": "Saint-Denis (sud)", "part": "sud",
+                    "a": "93G03", "c": "93I01", "page": 219}]}
+      ],
+      "streets": [
+        # [label, commune index, qualifier, ranges, adult, child, index page]
+        ["Abbé Groult rue", 14, "1-49", [[1, 1, 49]], "75G16", "75I07", 247]
+      ]
+    }
+
+Streets are arrays rather than objects because there are about 7000 of them
+(mostly Paris) and repeating the keys would double the file size.
+`ranges` is the parsed qualifier (see communes.parse_qualifier): a list of
+`[parity, first, last]` (parity 1 odd, 0 even, null both; last null for the
+end of the street), `[]` for a whole street, `null` when it could not be
+parsed.
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import functools
+import hashlib
+import http.server
+import json
+import os
+import sys
+import urllib.request
+from pathlib import Path
+
+import click
+import fitz
+from loguru import logger
+
+# The parser modules live next to this script. Added explicitly so that the
+# script also works when run with `python -I` (isolated mode drops the
+# script directory from sys.path).
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from datafile import write_data  # noqa: E402
+from communes import match_commune, normalize_name, parse_qualifier, split_part  # noqa: E402
+from index_parser import IndexRow, parse_index  # noqa: E402
+from pdf_layout import footer_page_offset  # noqa: E402
+from sector_parser import SectorInfo, parse_sector, scan_headings  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+PDF_DIR = ROOT / "data" / "psycom-guides-sante-mentale"
+COMMUNES_FILE = ROOT / "data" / "geo-api-communes-idf.json"
+WEB_DIR = ROOT / "web"
+OUT_FILE = WEB_DIR / "data.jsonl"
+
+# Psycom "Guide santé mentale" of each Île-de-France department.
+# Listed on https://www.psycom.org/sorienter/les-guides-sante-mentale/
+# sha256 is the hash of the PDF the parsers were written and tested against:
+# the parsers rely on the exact layout of each edition (see parser/*.py), so
+# a different file (new edition uploaded at the same URL) is refused unless
+# PSYMAP_ALLOW_PDF_HASH_MISMATCH is set, and then the tests tell what broke.
+GUIDES: dict[str, dict[str, str]] = {
+    "75": {
+        "title": "Paris",
+        "edition": "2021",
+        "url": "https://www.psycom.org/wp-content/uploads/2024/04/Guide-75-PSYCOM_2021_WEB.pdf",
+        "sha256": "5476a6714b61c1a2aa8dfacef9dc02358dc1f510f6b4734e677f56475680653b",
+    },
+    "77": {
+        "title": "Seine-et-Marne",
+        "edition": "2025",
+        "url": "https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_Guide77_2025_WEB2.pdf",
+        "sha256": "b57b3d64583f05c2c60b605fd5f1f3d2da56150130863c8edba6d1e82af9250b",
+    },
+    "78": {
+        "title": "Yvelines",
+        "edition": "2026",
+        "url": "https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_Guide78_2026_WEB.pdf",
+        "sha256": "ad288a7ace7c7bd10e12996dfc3cf7c41c4fdf2a506b0e507551c7ba9119e770",
+    },
+    "91": {
+        "title": "Essonne",
+        "edition": "2026",
+        "url": "https://www.psycom.org/wp-content/uploads/2026/10/PSYCOM_Guide91_WEB.pdf",
+        "sha256": "71bcecdaeb44a39adffb1ca107e4c8fac1beb21e1c05a7fd4b0fa62b76eb77b3",
+    },
+    "92": {
+        "title": "Hauts-de-Seine",
+        "edition": "2018",
+        "url": "https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_GS92_2018_web.pdf",
+        "sha256": "35d21645b1cc546385f95d81af4bfce9641388016136d7d339c10d2b2be3e19b",
+    },
+    "93": {
+        "title": "Seine-Saint-Denis",
+        "edition": "2022",
+        "url": "https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_Guide93_2022_WEB.pdf",
+        "sha256": "e6fdd1d7ab99e76c0a282297c322c8500da1550aa57e0a244919c9afbefa8dc5",
+    },
+    "94": {
+        "title": "Val-de-Marne",
+        "edition": "2018",
+        "url": "https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_GS94_2018_WEB.pdf",
+        "sha256": "a2678e38169e36e8f1a809ca92af2b3e899f0cadbb69f67618ffb237ae6ed7b4",
+    },
+    "95": {
+        "title": "Val-d'Oise",
+        "edition": "2025",
+        "url": "https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM-GS95-WEB.pdf",
+        "sha256": "49d0087190b620192c83514cda6034c13cca9476c4c3baa2dba000412ba81391",
+    },
+}
+
+# Regional psychiatric emergency service, shown by the web app whenever an
+# address or a sector cannot be found ("call the CPOA"). It is not a sector,
+# so the sector parser never sees it; every guide prints the same block
+# (e.g. Paris guide p. 157 of the PDF, 95 guide p. 49), the Paris one is used
+# as the source. tests/test_pdf_consistency.py checks that this page still
+# carries these phone numbers, so a new edition of the guide that changes them
+# fails the tests instead of silently showing stale numbers.
+CPOA: dict = {
+    "name": "Centre psychiatrique d'orientation et d'accueil (CPOA)",
+    "addr": "Hôpital Sainte-Anne, 1, rue Cabanis, 75014 Paris",
+    "phones": ["01 45 65 81 09", "01 45 65 81 10"],
+    "note": "Urgences psychiatriques régionales, à partir de 16 ans, 24 heures sur 24, 7 jours sur 7.",
+    "d": "75",
+    "page": 157,
+}
+
+# Communes printed in a guide that have since merged into another commune.
+# They are kept as a part of the new commune (their sectors did not change).
+# - Pierrefitte-sur-Seine merged into Saint-Denis on 2025-01-01 (its postcode
+#   93380 is now listed under Saint-Denis by geo.api).
+# - Gouzangrez no longer exists in geo.api and its postcode 95450 is now
+#   listed under Commeny, which is in the same sectors (95G12 / 95I02).
+MERGED_COMMUNES: dict[str, dict[str, str]] = {
+    "93": {"pierrefitte sur seine": "Saint-Denis"},
+    "95": {"gouzangrez": "Commeny"},
+}
+
+
+def guide_path(dept: str) -> Path:
+    """
+    Local path of the PDF of a department guide.
+
+    Parameters
+    ----------
+    dept : str
+        Department number.
+
+    Returns
+    -------
+    Path
+        Path in the data directory, named like the remote file.
+    """
+    return PDF_DIR / GUIDES[dept]["url"].rsplit("/", 1)[1]
+
+
+@click.group()
+def cli() -> None:
+    """Build the psymap data from the Psycom mental health guides."""
+
+
+def env_flag(name: str) -> bool:
+    """
+    Whether an environment variable is set to a true value.
+
+    Parameters
+    ----------
+    name : str
+        Variable name, e.g. "PSYMAP_DOWNLOAD_PDFS".
+
+    Returns
+    -------
+    bool
+        True for "1", "true", "yes", "on" (any case), False when unset or
+        anything else, so that `VAR=0` really means off.
+    """
+    return os.environ.get(name, "").strip().lower() in {"1", "true", "yes", "on"}
+
+
+def sha256(path: Path) -> str:
+    """Hex SHA-256 of a file, read by chunks (the PDFs weigh up to 7 MB)."""
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def download_guide(dept: str) -> None:
+    """Download the PDF of a guide from its hardcoded URL."""
+    PDF_DIR.mkdir(parents=True, exist_ok=True)
+    logger.info(f"{dept}: downloading {GUIDES[dept]['url']}")
+    urllib.request.urlretrieve(GUIDES[dept]["url"], guide_path(dept))
+
+
+def check_guide(dept: str) -> None:
+    """
+    Check the SHA-256 of a downloaded guide against GUIDES.
+
+    Parameters
+    ----------
+    dept : str
+        Department number.
+
+    Raises
+    ------
+    click.ClickException
+        On a mismatch, unless PSYMAP_ALLOW_PDF_HASH_MISMATCH is set (then
+        only a warning is logged).
+    """
+    path = guide_path(dept)
+    got = sha256(path)
+    if got == GUIDES[dept]["sha256"]:
+        return
+    msg = f"{dept}: {path.name} has SHA-256 {got}, expected {GUIDES[dept]['sha256']} (new edition?)"
+    if env_flag("PSYMAP_ALLOW_PDF_HASH_MISMATCH"):
+        logger.warning(msg + ": used anyway (PSYMAP_ALLOW_PDF_HASH_MISMATCH), run the tests")
+        return
+    raise click.ClickException(msg + ". Set PSYMAP_ALLOW_PDF_HASH_MISMATCH=1 to use it anyway.")
+
+
+def ensure_guides() -> None:
+    """
+    Make sure every guide PDF is present and is the expected file.
+
+    Missing PDFs are downloaded when PSYMAP_DOWNLOAD_PDFS is set, else the
+    build stops with the list of missing files.
+    """
+    missing = [d for d in GUIDES if not guide_path(d).exists()]
+    if missing and not env_flag("PSYMAP_DOWNLOAD_PDFS"):
+        raise click.ClickException(
+            f"missing PDFs for {', '.join(missing)} in {PDF_DIR}: run the `download` command "
+            "or set PSYMAP_DOWNLOAD_PDFS=1"
+        )
+    for dept in missing:
+        download_guide(dept)
+    for dept in GUIDES:
+        check_guide(dept)
+
+
+def fetch_official_communes() -> dict[str, list[dict]]:
+    """
+    Official communes of Île-de-France from geo.api.gouv.fr.
+
+    Returns
+    -------
+    dict[str, list[dict]]
+        {dept: [{"nom", "code", "codesPostaux"}, ...]} in the API order;
+        for Paris, the 20 arrondissements (the commune itself is useless).
+    """
+    base = "https://geo.api.gouv.fr/communes?fields=nom,code,codesPostaux"
+    out: dict[str, list[dict]] = {}
+    for dept in GUIDES:
+        extra = "&type=arrondissement-municipal" if dept == "75" else ""
+        with urllib.request.urlopen(f"{base}&codeDepartement={dept}{extra}", timeout=30) as resp:
+            out[dept] = json.load(resp)
+        logger.info(f"{dept}: {len(out[dept])} communes")
+    return out
+
+
+def save_communes(official: dict[str, list[dict]]) -> None:
+    """Write the local communes fallback (data/geo-api-communes-idf.json)."""
+    COMMUNES_FILE.parent.mkdir(parents=True, exist_ok=True)
+    COMMUNES_FILE.write_text(json.dumps(official, ensure_ascii=False, indent=1), encoding="utf-8")
+    logger.info(f"wrote {COMMUNES_FILE}")
+
+
+def load_communes() -> dict[str, list[dict]]:
+    """
+    Official communes for the build: online first, local copy as fallback.
+
+    A successful fetch also refreshes the local copy, so the fallback is the
+    last list that worked (a change shows up in `git diff`). When the fetch
+    fails, the local copy is used only if PSYMAP_ALLOW_LOCAL_COMMUNES is set.
+    """
+    try:
+        official = fetch_official_communes()
+    except OSError as e:  # urllib errors (URLError, timeouts) are OSErrors
+        if not env_flag("PSYMAP_ALLOW_LOCAL_COMMUNES") or not COMMUNES_FILE.exists():
+            raise click.ClickException(
+                f"cannot fetch the communes from geo.api.gouv.fr ({e}). Set PSYMAP_ALLOW_LOCAL_COMMUNES=1 "
+                f"to use the local copy {COMMUNES_FILE.relative_to(ROOT)}."
+            ) from e
+        logger.warning(f"geo.api.gouv.fr unreachable ({e}): using {COMMUNES_FILE} (PSYMAP_ALLOW_LOCAL_COMMUNES)")
+        return json.loads(COMMUNES_FILE.read_text(encoding="utf-8"))
+    save_communes(official)
+    return official
+
+
+@cli.command()
+@click.option("--force", is_flag=True, help="Download again even if the file exists.")
+def download(force: bool) -> None:
+    """Download the Psycom guides into data/psycom-guides-sante-mentale."""
+    for dept in GUIDES:
+        if guide_path(dept).exists() and not force:
+            logger.info(f"{dept}: {guide_path(dept).name} already there")
+        else:
+            download_guide(dept)
+        check_guide(dept)
+
+
+@cli.command("fetch-communes")
+def fetch_communes() -> None:
+    """Refresh the local communes fallback from geo.api.gouv.fr."""
+    save_communes(fetch_official_communes())
+
+
+def sector_entry(info: SectorInfo, dept: str) -> dict:
+    """
+    Serialize a parsed sector for the data file.
+
+    Parameters
+    ----------
+    info : SectorInfo
+        Parsed sector.
+    dept : str
+        Department of the guide.
+
+    Returns
+    -------
+    dict
+        Compact sector entry (see the module docstring).
+    """
+    # CMP first: it is the entry point a clinician usually calls.
+    # Text without address nor phone is layout noise caught at the end of a
+    # block (e.g. the "Sur fond vert : les structures de soins sectorisées"
+    # legend of the 92 guide), not a structure.
+    structures = [s for s in info.structures if s.address or s.phones]
+    structures.sort(key=lambda s: not s.is_cmp)
+    return {
+        "d": dept,
+        "page": info.pdf_page,
+        "att": info.attachment,
+        "own": info.own_block,
+        "shared": info.shared_with,
+        "st": [[s.name, s.address, s.phones] for s in structures],
+    }
+
+
+class CommuneTable:
+    """
+    The list of communes of the data file, with lookups by INSEE code.
+
+    Every official commune gets an entry, even the ones the guide index does
+    not cover, so the app can say "commune found but not in the guide index"
+    instead of "unknown commune".
+    """
+
+    def __init__(self, official: dict[str, list[dict]]) -> None:
+        self.entries: list[dict] = []
+        self.by_insee: dict[str, int] = {}
+        for dept, communes in official.items():
+            for c in communes:
+                name = c["nom"]
+                if dept == "75":
+                    # "Paris 15e Arrondissement" -> "Paris 15e", as in the app.
+                    name = name.replace(" Arrondissement", "")
+                self.by_insee[c["code"]] = len(self.entries)
+                self.entries.append(
+                    {"d": dept, "name": name, "insee": c["code"], "cp": c["codesPostaux"], "alias": [], "streets": False, "parts": []}
+                )
+
+    def index(self, insee: str) -> int:
+        """Position of a commune in `entries`."""
+        return self.by_insee[insee]
+
+
+def resolve_commune(label: str, dept: str, official: list[dict]) -> tuple[dict | None, str]:
+    """
+    Find the official commune of a guide label, handling merged communes.
+
+    Parameters
+    ----------
+    label : str
+        Commune label from the guide.
+    dept : str
+        Department.
+    official : list[dict]
+        Official communes of the department.
+
+    Returns
+    -------
+    tuple[dict | None, str]
+        Official commune and part label (for a merged commune the part is its
+        former name, e.g. "ancienne commune Pierrefitte-sur-Seine").
+    """
+    merged = MERGED_COMMUNES.get(dept, {}).get(normalize_name(label))
+    if merged:
+        target = next(c for c in official if c["nom"] == merged)
+        return target, f"ancienne commune {label}"
+    return match_commune(label, official)
+
+
+def commune_alias(label: str, official_name: str, merged: bool) -> str | None:
+    """
+    Name under which users may know a commune, taken from a guide label.
+
+    The app finds communes by name, so the old or longer names printed in the
+    guides are worth keeping: "Montreuil-sous-Bois" (Montreuil), "Saint-Ouen"
+    (Saint-Ouen-sur-Seine), "Pierrefitte-sur-Seine" (merged into Saint-Denis).
+
+    Parameters
+    ----------
+    label : str
+        Commune label from the guide index.
+    official_name : str
+        Official name of the matched commune.
+    merged : bool
+        True when the label is a former commune merged into `official_name`.
+
+    Returns
+    -------
+    str | None
+        The alias, or None when the label adds nothing. Labels whose first
+        word differs from the official name are dropped unless merged: they
+        are glyph-damaged text from the 93 guide ("ondy" for Bondy) that
+        nobody would type.
+    """
+    base = split_part(label)[0]
+    if normalize_name(base) == normalize_name(official_name):
+        return None
+    if merged or normalize_name(base).split()[0] == normalize_name(official_name).split()[0]:
+        return base
+    return None
+
+
+def paris_insee(row: IndexRow) -> str:
+    """INSEE code of the arrondissement of a Paris street row (75101-75120)."""
+    return f"751{row.arrondissement:02d}"
+
+
+@cli.command("build")
+def build_cmd() -> None:
+    """Check (or download) the guides, parse them, write web/data.jsonl."""
+    build()
+
+
+def build() -> None:
+    """Build web/data.jsonl (see the `build` command)."""
+    ensure_guides()
+    official = load_communes()
+    table = CommuneTable(official)
+    sectors: dict[str, dict] = {}
+    streets: list[list] = []
+    guides: dict[str, dict] = {}
+    for dept, meta in GUIDES.items():
+        doc = fitz.open(guide_path(dept))
+        offset = footer_page_offset(doc)
+        rows = parse_index(doc, dept)
+        scan = scan_headings(doc)
+        guides[dept] = {"title": meta["title"], "edition": meta["edition"], "url": meta["url"]}
+        logger.info(f"{dept}: {len(rows)} index rows, page offset {offset}")
+
+        # Sectors referenced by the index, with the page the index gives
+        # (printed page -> physical page) as a hint to find the block.
+        hints: dict[str, int | None] = {}
+        for r in rows:
+            for code, page in ((r.adult, r.adult_page), (r.child, r.child_page)):
+                if code and code not in hints:
+                    hints[code] = page - offset if page else None
+        for code, hint in hints.items():
+            info = parse_sector(scan, code, hint)
+            if info is None:
+                logger.warning(f"{dept}: no block found for sector {code}")
+                continue
+            sectors[code] = sector_entry(info, dept)
+
+        for r in rows:
+            if r.kind == "commune":
+                commune, part = resolve_commune(r.label, dept, official[dept])
+                if commune is None:
+                    logger.warning(f"{dept}: commune {r.label!r} not matched")
+                    continue
+                entry = table.entries[table.index(commune["code"])]
+                entry["parts"].append(
+                    {"label": r.label, "part": part, "a": r.adult, "c": r.child, "page": r.pdf_page}
+                )
+                alias = commune_alias(r.label, commune["nom"], merged=part.startswith("ancienne commune"))
+                if alias and alias not in entry["alias"]:
+                    entry["alias"].append(alias)
+                continue
+            # Street row: Paris arrondissement, or a 93 commune street index.
+            if dept == "75":
+                insee = paris_insee(r)
+            else:
+                commune, _ = match_commune(r.commune, official[dept])
+                if commune is None:
+                    logger.warning(f"{dept}: street index commune {r.commune!r} not matched")
+                    continue
+                insee = commune["code"]
+            idx = table.index(insee)
+            table.entries[idx]["streets"] = True
+            # "ʑ" is a ">" with a broken glyph in the Montreuil index: shown
+            # as ">" so the user reads what the PDF displays.
+            qualifier = r.qualifier.replace("ʑ", ">")
+            streets.append([r.label, idx, qualifier, parse_qualifier(qualifier), r.adult, r.child, r.pdf_page])
+
+    uncovered = [e["name"] for e in table.entries if not e["parts"] and not e["streets"]]
+    if uncovered:
+        logger.warning(f"official communes absent from the guide indexes: {uncovered}")
+    data = {
+        "generated": dt.date.today().isoformat(),
+        "guides": guides,
+        "cpoa": CPOA,
+        "sectors": dict(sorted(sectors.items())),
+        "communes": table.entries,
+        "streets": streets,
+    }
+    write_data(data, OUT_FILE)
+    logger.info(
+        f"wrote {OUT_FILE} ({OUT_FILE.stat().st_size // 1024} KiB): {len(sectors)} sectors, "
+        f"{len(table.entries)} communes, {len(streets)} streets"
+    )
+
+
+@cli.command()
+@click.option("--host", default="127.0.0.1", show_default=True, help="Address to bind (0.0.0.0 for every interface).")
+@click.option("--port", default=8000, show_default=True, help="TCP port.")
+@click.option("--rebuild", is_flag=True, help="Build the data again even if web/data.jsonl exists.")
+def serve(host: str, port: int, rebuild: bool) -> None:
+    """Build web/data.jsonl if missing, then serve the web app."""
+    if rebuild or not OUT_FILE.exists():
+        build()
+    # The site is static: the standard library server is enough for a small
+    # team; for a public deployment copy web/ (with data.jsonl) to any
+    # static host instead.
+    handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(WEB_DIR))
+    with http.server.ThreadingHTTPServer((host, port), handler) as httpd:
+        logger.info(f"serving {WEB_DIR} on http://{host}:{port}/")
+        httpd.serve_forever()
+
+
+if __name__ == "__main__":
+    cli()
