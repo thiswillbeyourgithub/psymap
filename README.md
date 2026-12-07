@@ -51,6 +51,8 @@ Thème violet jour / nuit (bouton soleil / lune dans la barre du haut). Par déf
 
 La recherche est entièrement locale : le navigateur charge `data.jsonl` (environ 870 Kio) et cherche lui-même. Seul le bouton « Vérifier l'adresse » de la recherche simple envoie la saisie à un service externe, la [Base Adresse Nationale](https://adresse.data.gouv.fr/) (géocodeur `data.geopf.fr`), et uniquement au clic.
 
+Mesure d'audience (optionnelle, désactivée par défaut) : si les variables `PSYMAP_UMAMI_*` sont définies, les pages chargent le script [umami](https://umami.is/), qui compte les visites sans cookie. L'adresse cherchée n'est jamais transmise : elle est dans la partie `#q=...` de l'URL, que le script ignore (`data-exclude-hash`). La démo en ligne utilise cette mesure.
+
 ## Installation et lancement
 
 Les données (numéros de téléphone, adresses des structures) ne sont **pas versionnées** : elles sont générées à partir des PDF du Psycom, eux non plus pas versionnés. Une seule commande télécharge les PDF, construit les données et lance le site :
@@ -71,6 +73,7 @@ Autres commandes :
 python parser/build_data.py download         # télécharge les 8 PDF dans data/psycom-guides-sante-mentale/
 python parser/build_data.py build            # PDF -> web/data.jsonl (environ 1 min)
 python parser/build_data.py fetch-communes   # met à jour la copie locale des communes officielles
+python parser/build_data.py site-config      # affiche site-config.js (mesure d'audience, voir plus bas)
 ```
 
 Pour mettre le site en ligne, lancez `build` puis copiez le dossier `web/` (avec `data.jsonl`) sur n'importe quel hébergement statique. Le site ne fonctionne pas ouvert en `file://`.
@@ -85,13 +88,18 @@ Les extracteurs dépendent de la mise en page exacte de chaque édition des guid
 
 ### Variables d'environnement
 
-Toutes sont désactivées par défaut. Une variable est activée avec `1`, `true`, `yes` ou `on`. Voir aussi `env.example`.
+Toutes sont désactivées par défaut, sauf `PSYMAP_UMAMI_DNT`. Une variable est activée avec `1`, `true`, `yes` ou `on`. Voir aussi `env.example`.
 
 | Variable | Effet |
 |---|---|
 | `PSYMAP_DOWNLOAD_PDFS` | `build` et `serve` téléchargent les PDF manquants (URL écrites dans `GUIDES`). Sinon la construction s'arrête et indique les PDF manquants. |
 | `PSYMAP_ALLOW_PDF_HASH_MISMATCH` | Accepte un PDF dont le SHA-256 diffère de celui attendu, avec un avertissement. |
 | `PSYMAP_ALLOW_LOCAL_COMMUNES` | Utilise `data/geo-api-communes-idf.json` si geo.api.gouv.fr est injoignable. |
+| `PSYMAP_UMAMI_URL` | Adresse du script umami (par exemple `https://u.example.org/script.js`). Avec `PSYMAP_UMAMI_WEBSITE_ID`, active la mesure d'audience. |
+| `PSYMAP_UMAMI_WEBSITE_ID` | Identifiant du site dans umami. |
+| `PSYMAP_UMAMI_DNT` | Respecte le réglage « Do Not Track » du navigateur (activé par défaut, `0` pour compter aussi ces visites). |
+
+Les réglages umami sont lus par `serve`, qui sert `site-config.js` à partir d'eux, et par la commande `python parser/build_data.py site-config`, qui affiche ce fichier. Pour un hébergement statique, enregistrez sa sortie dans le dossier publié sous le nom `site-config.js`. Sans ce fichier, les pages fonctionnent, sans mesure d'audience.
 
 Le format de `web/data.jsonl` (JSON Lines, une ligne par secteur, commune ou rue) est décrit dans `parser/datafile.py`, et le contenu de chaque champ dans l'en-tête de `parser/build_data.py`.
 
@@ -107,7 +115,7 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils ne so
 - `tests/test_parsers.py` : tests unitaires des fonctions d'extraction (téléphones, en-têtes de secteur, blocs de structures, communes, tranches de numéros dont la notation de Montreuil), avec un test de non-régression pour chaque bug corrigé.
 - `tests/test_data.py` : invariants des données. Chaque page d'index a un nombre plausible de lignes, sans page manquante. Chaque rue et chaque commune a un secteur adulte et un secteur enfant qui existent. Chaque secteur a une page source et au moins un numéro de téléphone. Toutes les communes officielles d'Île-de-France sont présentes. Le test vérifie aussi quelques rues connues.
 - `tests/test_pdf_consistency.py` : sur chaque page d'index, le nombre de lignes extraites doit valoir exactement la moitié du nombre de codes secteur imprimés dans le PDF (chaque ligne a un code adulte et un code enfant).
-- `tests/test_build_env.py` : vérification des SHA-256, téléchargement des PDF et repli sur les communes locales, selon les variables d'environnement.
+- `tests/test_build_env.py` : vérification des SHA-256, téléchargement des PDF, repli sur les communes locales et réglages umami, selon les variables d'environnement.
 - `tests/test_search.mjs`, `tests/test_common.mjs` : moteur de recherche, autocomplétion et fonctions partagées des pages (`node --test tests/*.mjs`, aussi lancé par pytest si `node` est installé). Le test retrouve une rue sur quatre de l'index à partir d'une saisie naturelle (« rue Chemin Vert 75011 »).
 
 ## Organisation
@@ -117,9 +125,9 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils ne so
 - `parser/sector_parser.py` : fiches secteur (structures, adresses, téléphones).
 - `parser/communes.py` : rapprochement avec les communes officielles, lecture des tranches de numéros.
 - `parser/datafile.py` : lecture et écriture de `web/data.jsonl`.
-- `parser/build_data.py` : ligne de commande (`serve`, `build`, `download`, `fetch-communes`), vérification des PDF, assemblage des données.
+- `parser/build_data.py` : ligne de commande (`serve`, `build`, `download`, `fetch-communes`, `site-config`), vérification des PDF, assemblage des données.
 - `web/search.js` : moteur de recherche et autocomplétion (fonctions pures, testées avec node).
-- `web/common.js` : lecture de `data.jsonl` et rendu partagé par les deux pages (téléphones, liens vers les guides, CPOA, structures).
+- `web/common.js` : lecture de `data.jsonl`, rendu partagé par les deux pages (téléphones, liens vers les guides, CPOA, structures) et ajout du script umami.
 - `web/app.js`, `web/index.html` : page de recherche, pensée d'abord pour le téléphone.
 - `web/print.js`, `web/print.html` : fiche à imprimer.
 - `web/theme.js`, `web/style.css` : thème violet jour / nuit.
