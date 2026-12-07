@@ -2,3 +2,5 @@
 # addresses of the guides): never committed.
 web/data.jsonl
 data/psycom-guides-sante-mentale/
+# Deploy script for the author's own VPS only (see its header).
+deploy.sh
