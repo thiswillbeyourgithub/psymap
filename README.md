@@ -6,7 +6,7 @@ Trouver en quelques secondes le **secteur de psychiatrie** (adulte et infanto-ju
 
 Les données sont extraites automatiquement des [guides santé mentale du Psycom](https://www.psycom.org/sorienter/les-guides-sante-mentale/) (un guide par département). Chaque résultat cite sa source : un lien vers le PDF du guide à la bonne page (`#page=N`).
 
-Démo en ligne : TODO (URL d'hébergement).
+Démo en ligne : <https://psymap.olicorne.org>.
 
 Par [Olivier Cornelis](https://olicorne.org). Projet développé avec [Claude Code](https://claude.com/claude-code). Licence AGPLv3 (voir `LICENSE`).
 
