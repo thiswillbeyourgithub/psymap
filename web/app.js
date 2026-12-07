@@ -427,6 +427,7 @@ document.addEventListener("click", (e) => {
 });
 $("#geo").addEventListener("click", geocode);
 $("#about-btn").addEventListener("click", () => $("#about").showModal());
+$("#totop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 $("#clear").addEventListener("click", () => {
   input.value = "";
   $("#ban").innerHTML = "";

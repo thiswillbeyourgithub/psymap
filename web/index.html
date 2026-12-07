@@ -31,6 +31,11 @@
       <div class="bar">
         <input id="q" type="search" disabled placeholder="Chargement…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Adresse, rue ou commune" enterkeyhint="search">
         <button id="clear" type="button" aria-label="Effacer">×</button>
+        <!-- Back to top lives here, not in the top bar: the top bar scrolls
+             away while this search block stays pinned (style.css .searchbox). -->
+        <button id="totop" type="button" aria-label="Retour en haut" title="Retour en haut">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+        </button>
       </div>
       <!-- Advanced search: one field per part of the address, each with
            an autocomplete list (app.js autocomplete, search.js
