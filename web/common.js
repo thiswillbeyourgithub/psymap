@@ -46,6 +46,37 @@ export async function loadData() {
 }
 
 /**
+ * Add the umami analytics tag described by site-config.js, if any.
+ *
+ * site-config.js (generated from the PSYMAP_UMAMI_* environment variables by
+ * parser/build_data.py, see its docstring) sets for example
+ *   window.PSYMAP_CONFIG = {umami: {url: "https://u.example.org/script.js",
+ *                                   websiteId: "02fbf761-...", dnt: "false"}}
+ * and this adds to <head>
+ *   <script src="https://u.example.org/script.js" data-website-id="02fbf761-..."
+ *           data-do-not-track="false" data-exclude-hash="true"></script>
+ * data-exclude-hash is essential: the searched address is in the URL hash
+ * (#q=40 rue ...), and the print page hash holds the chosen sectors, which
+ * umami would otherwise record with every page view.
+ * A script added this way runs asynchronously, like a "defer" one.
+ *
+ * @param {object} [cfg] the config, window.PSYMAP_CONFIG by default
+ * @param {Document} [doc] the document, a stand-in in the node tests
+ * @returns {HTMLScriptElement|null} the added tag, null when analytics is off
+ */
+export function injectAnalytics(cfg = globalThis.PSYMAP_CONFIG, doc = globalThis.document) {
+  const u = cfg?.umami;
+  if (!u?.url || !u?.websiteId) return null;
+  const s = doc.createElement("script");
+  s.setAttribute("src", u.url);
+  s.setAttribute("data-website-id", u.websiteId);
+  s.setAttribute("data-do-not-track", u.dnt === "false" ? "false" : "true");
+  s.setAttribute("data-exclude-hash", "true");
+  doc.head.appendChild(s);
+  return s;
+}
+
+/**
  * Message shown when loadData() fails.
  */
 export const LOAD_ERROR =

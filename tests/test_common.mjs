@@ -6,7 +6,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { esc, structure, structureKey, parseKeys, parseDataJsonl } from "../web/common.js";
+import { esc, structure, structureKey, parseKeys, parseDataJsonl, injectAnalytics } from "../web/common.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
 
@@ -55,4 +55,29 @@ test("parseDataJsonl rejects unknown records", () => {
   // A newer build with a record type this page does not know must fail
   // loudly instead of rendering partial data.
   assert.throws(() => parseDataJsonl('{"t":"meta","generated":"x","guides":{},"cpoa":{}}\n{"t":"zone"}'), /unknown record type zone/);
+});
+
+test("injectAnalytics adds the umami tag, never sending the URL hash", () => {
+  // Minimal stand-in for document: only what injectAnalytics uses.
+  const appended = [];
+  const doc = {
+    createElement: (tag) => ({ tag, attrs: {}, setAttribute(k, v) { this.attrs[k] = v; } }),
+    head: { appendChild: (el) => appended.push(el) },
+  };
+  assert.equal(injectAnalytics({}, doc), null);
+  assert.equal(injectAnalytics(undefined, doc), null);
+  assert.equal(injectAnalytics({ umami: { url: "https://u.example.org/s.js" } }, doc), null);
+  assert.equal(appended.length, 0);
+
+  injectAnalytics({ umami: { url: "https://u.example.org/s.js", websiteId: "abc-1", dnt: "false" } }, doc);
+  assert.equal(appended.length, 1);
+  assert.equal(appended[0].tag, "script");
+  assert.deepEqual(appended[0].attrs, {
+    src: "https://u.example.org/s.js",
+    "data-website-id": "abc-1",
+    "data-do-not-track": "false",
+    "data-exclude-hash": "true",
+  });
+  injectAnalytics({ umami: { url: "https://u.example.org/s.js", websiteId: "abc-1" } }, doc);
+  assert.equal(appended[1].attrs["data-do-not-track"], "true");
 });

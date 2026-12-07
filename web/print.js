@@ -9,7 +9,7 @@
  * contain the patient's name, so it is never stored nor put in the URL.
  */
 
-import { esc, tel, pdfLink, cpoaHtml, structure, parseKeys, loadData, LOAD_ERROR } from "./common.js";
+import { esc, tel, pdfLink, cpoaHtml, structure, parseKeys, loadData, LOAD_ERROR, injectAnalytics } from "./common.js";
 
 const $ = (sel) => document.querySelector(sel);
 let data = null;
@@ -69,6 +69,8 @@ document.addEventListener("click", (e) => {
 window.addEventListener("hashchange", render);
 // Ctrl+P works too, not only the button.
 window.addEventListener("beforeprint", syncNote);
+
+injectAnalytics();
 
 loadData()
   .then((d) => {
