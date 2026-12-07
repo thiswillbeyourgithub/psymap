@@ -11,6 +11,7 @@ Commands::
     uv run parser/build_data.py build             # parse PDFs -> web/data.jsonl
     uv run parser/build_data.py download          # fetch the 8 Psycom PDFs
     uv run parser/build_data.py fetch-communes    # refresh the local communes fallback
+    uv run parser/build_data.py site-config       # print site-config.js (analytics)
 
 The data file (web/data.jsonl, format in datafile.py) is generated, never
 committed: it holds the phone numbers and addresses of the guides.
@@ -31,6 +32,21 @@ PSYMAP_ALLOW_LOCAL_COMMUNES
     When that fails, use the last good copy, data/geo-api-communes-idf.json
     (committed, refreshed by every successful fetch). Off by default, so a
     network problem is never silently papered over with an older list.
+
+Analytics (optional, off unless both URL and website id are set): the pages
+load `site-config.js`, which `serve` generates on the fly and deploy.sh
+generates with the `site-config` command (it is never a file in web/, so a
+copy of web/ holds no analytics setting). web/common.js injectAnalytics then
+adds the umami tracker tag.
+
+PSYMAP_UMAMI_URL
+    Full URL of the umami tracker script, e.g. https://u.example.org/script.js
+PSYMAP_UMAMI_WEBSITE_ID
+    Website id given by umami, e.g. 02fbf761-2e5a-43b7-999c-f6c078c39bd2
+PSYMAP_UMAMI_DNT
+    Whether the tracker respects the browser's Do Not Track setting
+    (data-do-not-track). On by default; set to 0 (or false, no, off) to
+    count those visits too.
 
 Data, as read back by datafile.read_data (stored as JSON Lines), designed to
 stay small because the whole file is loaded by the browser:
@@ -77,7 +93,9 @@ import hashlib
 import http.server
 import json
 import os
+import re
 import sys
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -101,6 +119,15 @@ PDF_DIR = ROOT / "data" / "psycom-guides-sante-mentale"
 COMMUNES_FILE = ROOT / "data" / "geo-api-communes-idf.json"
 WEB_DIR = ROOT / "web"
 OUT_FILE = WEB_DIR / "data.jsonl"
+# Served next to the pages (see site_config_js), never written to WEB_DIR.
+SITE_CONFIG_NAME = "site-config.js"
+
+# Accepted values of the umami variables (same rules as the author's other
+# projects). The value ends up inside a <script> tag of every page, so
+# anything outside these plain URL / id characters is refused rather than
+# escaped: a typo then fails loudly at startup instead of shipping a broken tag.
+UMAMI_URL_RE = re.compile(r"^https?://[a-z0-9._\-]+(:\d+)?(/[a-zA-Z0-9._~\-/]*)?$", re.IGNORECASE)
+UMAMI_ID_RE = re.compile(r"^[a-zA-Z0-9\-]{1,64}$")
 
 # Psycom "Guide santé mentale" of each Île-de-France department.
 # Listed on https://www.psycom.org/sorienter/les-guides-sante-mentale/
@@ -225,6 +252,54 @@ def env_flag(name: str) -> bool:
         anything else, so that `VAR=0` really means off.
     """
     return os.environ.get(name, "").strip().lower() in {"1", "true", "yes", "on"}
+
+
+def site_config_js() -> str:
+    """
+    Content of site-config.js, built from the PSYMAP_UMAMI_* variables.
+
+    Returns
+    -------
+    str
+        A script that sets `window.PSYMAP_CONFIG`, read by
+        web/common.js injectAnalytics. For example, with the three variables
+        set::
+
+            window.PSYMAP_CONFIG = {"umami": {"url": "https://u.example.org/script.js",
+                                    "websiteId": "02fbf761-...", "dnt": "false"}};
+
+        and `window.PSYMAP_CONFIG = {};` (no analytics) when both URL and id
+        are unset. The file is generated in both cases so that the pages
+        never request a missing file.
+
+    Raises
+    ------
+    click.ClickException
+        When only one of URL and id is set (half a setup is a mistake, not
+        a way to disable analytics), or a value is malformed.
+    """
+    url = os.environ.get("PSYMAP_UMAMI_URL", "").strip()
+    website_id = os.environ.get("PSYMAP_UMAMI_WEBSITE_ID", "").strip()
+    dnt = os.environ.get("PSYMAP_UMAMI_DNT", "").strip().lower()
+    if bool(url) != bool(website_id):
+        raise click.ClickException("set both PSYMAP_UMAMI_URL and PSYMAP_UMAMI_WEBSITE_ID, or neither")
+    config: dict = {}
+    if url:
+        if not UMAMI_URL_RE.match(url):
+            raise click.ClickException(f"PSYMAP_UMAMI_URL is not a plain http(s) URL: {url!r}")
+        if not UMAMI_ID_RE.match(website_id):
+            raise click.ClickException(f"PSYMAP_UMAMI_WEBSITE_ID is not a umami id: {website_id!r}")
+        # Same spellings as env_flag, but unset means on here: respecting
+        # Do Not Track is the polite default, ignoring it must be asked.
+        if dnt in {"", "1", "true", "yes", "on"}:
+            dnt = "true"
+        elif dnt in {"0", "false", "no", "off"}:
+            dnt = "false"
+        else:
+            raise click.ClickException(f"PSYMAP_UMAMI_DNT must be true or false, not {dnt!r}")
+        # The tag attribute data-do-not-track takes the strings "true" or "false".
+        config["umami"] = {"url": url, "websiteId": website_id, "dnt": dnt}
+    return f"// Generated by parser/build_data.py (PSYMAP_UMAMI_* variables), do not edit.\nwindow.PSYMAP_CONFIG = {json.dumps(config)};\n"
 
 
 def sha256(path: Path) -> str:
@@ -563,9 +638,14 @@ def build() -> None:
     )
 
 
-class NoCacheHandler(http.server.SimpleHTTPRequestHandler):
+class SiteHandler(http.server.SimpleHTTPRequestHandler):
     """
-    Static file handler that makes browsers revalidate every file.
+    Static file handler that serves site-config.js from memory and makes
+    browsers revalidate every file.
+
+    site-config.js is answered from the `site_config` text given at startup
+    (see site_config_js) instead of a file in web/, so that the analytics
+    settings live in environment variables only.
 
     SimpleHTTPRequestHandler sends Last-Modified but no Cache-Control, so
     browsers cache by heuristic (about 10 % of the file's age): a phone kept
@@ -574,9 +654,30 @@ class NoCacheHandler(http.server.SimpleHTTPRequestHandler):
     costs a 304 Not Modified per file, not a full download.
     """
 
+    def __init__(self, *args, site_config: str = "", **kwargs) -> None:
+        # Set before super().__init__, which handles the request right away.
+        self.site_config = site_config.encode("utf-8")
+        super().__init__(*args, **kwargs)
+
+    def do_GET(self) -> None:
+        if urllib.parse.urlsplit(self.path).path != f"/{SITE_CONFIG_NAME}":
+            super().do_GET()
+            return
+        self.send_response(200)
+        self.send_header("Content-Type", "text/javascript; charset=utf-8")
+        self.send_header("Content-Length", str(len(self.site_config)))
+        self.end_headers()
+        self.wfile.write(self.site_config)
+
     def end_headers(self) -> None:
         self.send_header("Cache-Control", "no-cache")
         super().end_headers()
+
+
+@cli.command("site-config")
+def site_config_cmd() -> None:
+    """Print site-config.js (umami analytics settings) to stdout."""
+    click.echo(site_config_js(), nl=False)
 
 
 @cli.command()
@@ -585,12 +686,14 @@ class NoCacheHandler(http.server.SimpleHTTPRequestHandler):
 @click.option("--rebuild", is_flag=True, help="Build the data again even if web/data.jsonl exists.")
 def serve(host: str, port: int, rebuild: bool) -> None:
     """Build web/data.jsonl if missing, then serve the web app."""
+    # First, so that a malformed PSYMAP_UMAMI_* stops before a long build.
+    site_config = site_config_js()
     if rebuild or not OUT_FILE.exists():
         build()
     # The site is static: the standard library server is enough for a small
     # team; for a public deployment copy web/ (with data.jsonl) to any
     # static host instead.
-    handler = functools.partial(NoCacheHandler, directory=str(WEB_DIR))
+    handler = functools.partial(SiteHandler, directory=str(WEB_DIR), site_config=site_config)
     with http.server.ThreadingHTTPServer((host, port), handler) as httpd:
         logger.info(f"serving {WEB_DIR} on http://{host}:{port}/")
         httpd.serve_forever()

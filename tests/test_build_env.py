@@ -1,6 +1,7 @@
 """
 Tests of the build guards driven by environment variables (build_data.py):
-PDF hash check, PDF download switch, local communes fallback.
+PDF hash check, PDF download switch, local communes fallback, umami
+analytics settings (site-config.js), and the local web server.
 
 They never touch the network nor the real PDFs: GUIDES paths and the fetch
 function are monkeypatched onto temporary files.
@@ -106,20 +107,78 @@ def test_communes_offline_fallback(local_communes, monkeypatch: pytest.MonkeyPat
     assert build_data.load_communes()["91"][0]["nom"] == "Old"
 
 
-def test_serve_sends_no_cache(tmp_path) -> None:
-    """Regression: without Cache-Control a phone kept an old style.css after
-    an update (new HTML, old CSS: blue theme and a broken top bar)."""
+def fetch_from_site_handler(directory, path: str, site_config: str = "") -> tuple[dict, bytes]:
+    """GET `path` from a SiteHandler serving `directory`; (headers, body)."""
     import functools
     import http.server
     import threading
     import urllib.request
 
-    (tmp_path / "style.css").write_text("body{}", encoding="utf-8")
-    handler = functools.partial(build_data.NoCacheHandler, directory=str(tmp_path))
+    handler = functools.partial(build_data.SiteHandler, directory=str(directory), site_config=site_config)
     with http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler) as httpd:
         threading.Thread(target=httpd.serve_forever, daemon=True).start()
         try:
-            with urllib.request.urlopen(f"http://127.0.0.1:{httpd.server_port}/style.css") as resp:
-                assert resp.headers["Cache-Control"] == "no-cache"
+            with urllib.request.urlopen(f"http://127.0.0.1:{httpd.server_port}{path}") as resp:
+                return dict(resp.headers), resp.read()
         finally:
             httpd.shutdown()
+
+
+def test_serve_sends_no_cache(tmp_path) -> None:
+    """Regression: without Cache-Control a phone kept an old style.css after
+    an update (new HTML, old CSS: blue theme and a broken top bar)."""
+    (tmp_path / "style.css").write_text("body{}", encoding="utf-8")
+    headers, _ = fetch_from_site_handler(tmp_path, "/style.css")
+    assert headers["Cache-Control"] == "no-cache"
+
+
+def test_serve_site_config_from_memory(tmp_path) -> None:
+    """site-config.js comes from the environment, not from a file in web/."""
+    headers, body = fetch_from_site_handler(tmp_path, "/site-config.js?v=1", site_config="window.X = 1;\n")
+    assert body == b"window.X = 1;\n"
+    assert headers["Content-Type"].startswith("text/javascript")
+    assert headers["Cache-Control"] == "no-cache"
+
+
+URL = "https://u.example.org/getinfo"
+ID = "02fbf761-2e5a-43b7-999c-f6c078c39bd2"
+
+
+def site_config(monkeypatch: pytest.MonkeyPatch, **env: str) -> dict:
+    """PSYMAP_CONFIG produced by site_config_js with only `env` set."""
+    for name in ("PSYMAP_UMAMI_URL", "PSYMAP_UMAMI_WEBSITE_ID", "PSYMAP_UMAMI_DNT"):
+        monkeypatch.delenv(name, raising=False)
+    for name, value in env.items():
+        monkeypatch.setenv(name, value)
+    js = build_data.site_config_js()
+    prefix = "window.PSYMAP_CONFIG = "
+    line = next(l for l in js.splitlines() if l.startswith(prefix))
+    return json.loads(line[len(prefix) : -1])
+
+
+def test_site_config_disabled(monkeypatch: pytest.MonkeyPatch) -> None:
+    assert site_config(monkeypatch) == {}
+
+
+@pytest.mark.parametrize("dnt,expected", [(None, "true"), ("1", "true"), ("false", "false"), ("0", "false")])
+def test_site_config_enabled(monkeypatch: pytest.MonkeyPatch, dnt, expected: str) -> None:
+    env = {"PSYMAP_UMAMI_URL": URL, "PSYMAP_UMAMI_WEBSITE_ID": ID}
+    if dnt is not None:
+        env["PSYMAP_UMAMI_DNT"] = dnt
+    assert site_config(monkeypatch, **env) == {"umami": {"url": URL, "websiteId": ID, "dnt": expected}}
+
+
+@pytest.mark.parametrize(
+    "env",
+    [
+        {"PSYMAP_UMAMI_URL": URL},  # id missing
+        {"PSYMAP_UMAMI_WEBSITE_ID": ID},  # URL missing
+        {"PSYMAP_UMAMI_URL": "javascript:alert(1)", "PSYMAP_UMAMI_WEBSITE_ID": ID},
+        {"PSYMAP_UMAMI_URL": 'https://u.example.org/x"><script>', "PSYMAP_UMAMI_WEBSITE_ID": ID},
+        {"PSYMAP_UMAMI_URL": URL, "PSYMAP_UMAMI_WEBSITE_ID": "id with spaces"},
+        {"PSYMAP_UMAMI_URL": URL, "PSYMAP_UMAMI_WEBSITE_ID": ID, "PSYMAP_UMAMI_DNT": "maybe"},
+    ],
+)
+def test_site_config_refuses_bad_values(monkeypatch: pytest.MonkeyPatch, env: dict) -> None:
+    with pytest.raises(click.ClickException):
+        site_config(monkeypatch, **env)
