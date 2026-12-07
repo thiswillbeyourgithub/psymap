@@ -73,7 +73,7 @@ body {
 }
 /* Form controls do not inherit the page font by default. */
 button, input, textarea, select { font-family: inherit; }
-/* Top bar: name, author, experimental badge, about, theme. It scrolls away;
+/* Top bar: name (with a badge on the print page), author, about, theme. It scrolls away;
    only the search block below it stays on screen (sticky), so the results
    keep as much height as possible on a phone. */
 .top {

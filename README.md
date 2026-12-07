@@ -1,6 +1,6 @@
 # psymap
 
-> **Expérimental.** Fonctionne uniquement pour l'**Île-de-France** pour l'instant (Paris, 77, 78, 91, 92, 93, 94, 95). Vérifiez toujours le résultat dans le guide source.
+> Fonctionne uniquement pour l'**Île-de-France** pour l'instant (Paris, 77, 78, 91, 92, 93, 94, 95). Vérifiez toujours le résultat dans le guide source.
 
 Trouver en quelques secondes le **secteur de psychiatrie** (adulte et infanto-juvénile) d'un patient à partir de son adresse, avec le ou les numéros de téléphone du secteur (CMP en premier), et imprimer une fiche pour le patient.
 
