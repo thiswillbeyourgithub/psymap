@@ -21,30 +21,33 @@
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
-/* Purple palette of neurarium. Night tokens in :root (also the fallback when
-   theme.js cannot run), day tokens under data-theme="light", set by theme.js.
-   The accents are neurarium's; the neutrals (--bg, --card, --fg, --muted)
-   are neurarium's greys shifted from a blue hue (#0e1116, rgb 14 17 22) to a
-   purple one (#110e18, rgb 17 14 24), because the blue-grey read as a blue
-   theme on phone screens. Contrast is unchanged (same lightness).
-   --accent paints grounds and borders; purple TEXT (links) uses
-   --accent-text, which is paler at night and deeper by day so links keep
-   their contrast on both grounds. */
+/* Purple theme of olicorne.org (its "notice--purple" box), the same as the
+   author's catatogif site: indigo #4b0082 on a #ede6f3 tint by day, near
+   white neutrals. Indigo is unreadable on a dark ground, so the night theme
+   uses a lighter purple of the same hue (#b794e6, contrast about 7:1 on
+   --bg) on neutral dark greys.
+   Night tokens in :root (also the fallback when theme.js cannot run), day
+   tokens under data-theme="light", set by theme.js.
+   --accent paints grounds and borders, --accent-text purple TEXT (links);
+   both are the same colour here but kept apart so either can be tuned.
+   --on-accent is the text on an --accent ground (button.primary): dark at
+   night because white on the light purple would be barely readable.
+   --info-bg is the purple tint, --line the separators (fg at 15 %). */
 :root {
   color-scheme: dark;
   --font-ui: "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --fg: #ece8f4;
-  --muted: #a59db5;
-  --bg: #110e18;
-  --card: #1b1726;
-  --accent: #8a5cf0;
-  --accent-text: #b48bff;
-  --accent-soft: rgba(138, 92, 240, 0.35);
-  --on-accent: #ffffff;
+  --fg: #e8e8e8;
+  --muted: #9a9a9a;
+  --bg: #161618;
+  --card: #222226;
+  --accent: #b794e6;
+  --accent-text: #b794e6;
+  --accent-soft: rgba(183, 148, 230, 0.3);
+  --on-accent: #161618;
   --warn: #f0913f;
   --warn-bg: rgba(240, 145, 63, 0.13);
-  --info-bg: rgba(138, 92, 240, 0.14);
-  --line: rgba(255, 255, 255, 0.1);
+  --info-bg: #2a2036;
+  --line: rgba(232, 232, 232, 0.15);
   /* Native widgets (checkboxes, radio, range) and the Android tap flash
      default to the browser blue: route them to the purple too. */
   accent-color: var(--accent);
@@ -52,17 +55,18 @@
 }
 :root[data-theme="light"] {
   color-scheme: light;
-  --fg: #1e1a28;
-  --muted: #665d75;
-  --bg: #f5f3fa;
-  --card: #fcfbff;
-  --accent: #7c4ddb;
-  --accent-text: #5f2fc4;
-  --accent-soft: rgba(124, 77, 219, 0.22);
+  --fg: #1d1d1f;
+  --muted: #666;
+  --bg: #fafafa;
+  --card: #fff;
+  --accent: #4b0082;
+  --accent-text: #4b0082;
+  --accent-soft: rgba(75, 0, 130, 0.16);
+  --on-accent: #fff;
   --warn: #9a4700;
   --warn-bg: rgba(240, 145, 63, 0.14);
-  --info-bg: rgba(124, 77, 219, 0.11);
-  --line: rgba(30, 20, 50, 0.13);
+  --info-bg: #ede6f3;
+  --line: rgba(29, 29, 31, 0.15);
 }
 * { box-sizing: border-box; }
 body {

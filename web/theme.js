@@ -1,13 +1,13 @@
 /*
  * Day / night theme, shared by every page of psymap (index.html, print.html).
  *
- * The palette is the purple one of the neurarium project: style.css holds the
+ * The palette is the purple one of olicorne.org (see style.css), which holds the
  * night tokens in `:root` and the day tokens in `:root[data-theme="light"]`.
  * This script only decides which one applies and wires the sun / moon button.
  *
  * Decision: the visitor's last click (stored in localStorage) wins; with no
  * stored choice the system preference (prefers-color-scheme) is followed.
- * neurarium ignores the system preference and always starts dark, but psymap
+ * The neurarium project ignores the system preference and always starts dark, but psymap
  * is mostly used on phones in clinics where a dark page in daylight is hard
  * to read, so following the phone setting is the better default here.
  *
