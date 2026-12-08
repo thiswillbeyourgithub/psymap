@@ -1,14 +1,18 @@
 """
 Tests of the build guards driven by environment variables (build_data.py):
-PDF hash check, PDF download switch, local communes fallback, umami
+PDF hash check, PDF download switch (and its retries), optional GHU Paris
+guide, local communes fallback, umami
 analytics settings (site-config.js), and the local web server.
 
 They never touch the network nor the real PDFs: GUIDES paths and the fetch
 function are monkeypatched onto temporary files.
 """
 
+import hashlib
+import http.client
 import json
 import urllib.error
+import urllib.request
 
 import click
 import pytest
@@ -71,6 +75,84 @@ def test_missing_pdf_downloaded(fake_guide, monkeypatch: pytest.MonkeyPatch) -> 
     monkeypatch.setattr(build_data, "download_guide", lambda dept: fake_guide.write_bytes(b"good"))
     build_data.ensure_guides()
     assert fake_guide.read_bytes() == b"good"
+
+
+class FakeResponse:
+    """Minimal urlopen() result: a context manager whose read() gives a body."""
+
+    def __init__(self, body: bytes) -> None:
+        self.body = body
+
+    def __enter__(self) -> "FakeResponse":
+        return self
+
+    def __exit__(self, *exc) -> None:
+        return None
+
+    def read(self) -> bytes:
+        return self.body
+
+
+def test_fetch_pdf_retries_a_cut_download(tmp_path, monkeypatch: pytest.MonkeyPatch) -> None:
+    # The GHU server sometimes stops mid-body (IncompleteRead): the next
+    # attempt must succeed and the cut body must never be written.
+    calls = []
+
+    def urlopen(req, timeout):
+        calls.append(req.get_header("User-agent"))
+        if len(calls) == 1:
+            raise http.client.IncompleteRead(b"partial", 10)
+        return FakeResponse(b"full")
+
+    monkeypatch.setattr(urllib.request, "urlopen", urlopen)
+    path = tmp_path / "sub" / "g.pdf"
+    build_data.fetch_pdf(url="http://example.invalid/g.pdf", path=path)
+    assert path.read_bytes() == b"full"
+    assert calls == [build_data.BROWSER_UA] * 2
+
+
+def test_fetch_pdf_gives_up(tmp_path, monkeypatch: pytest.MonkeyPatch) -> None:
+    def urlopen(req, timeout):
+        raise urllib.error.URLError("down")
+
+    monkeypatch.setattr(urllib.request, "urlopen", urlopen)
+    path = tmp_path / "g.pdf"
+    with pytest.raises(OSError, match="download failed"):
+        build_data.fetch_pdf(url="http://example.invalid/g.pdf", path=path, attempts=2)
+    assert not path.exists()
+
+
+@pytest.fixture
+def fake_ghu(tmp_path, monkeypatch: pytest.MonkeyPatch):
+    """A missing GHU guide whose expected hash is the one of b"ghu"."""
+    path = tmp_path / "ghu.pdf"
+    monkeypatch.setattr(build_data, "ghu_guide_path", lambda: path)
+    monkeypatch.setattr(build_data, "GHU_GUIDE", {"url": "http://example.invalid/ghu.pdf", "sha256": hashlib.sha256(b"ghu").hexdigest()})
+    monkeypatch.delenv("PSYMAP_DOWNLOAD_PDFS", raising=False)
+    return path
+
+
+def test_ghu_guide_is_optional(fake_ghu, monkeypatch: pytest.MonkeyPatch) -> None:
+    # Missing and downloads off: no aliases, but no failure either.
+    assert build_data.ensure_ghu_guide() is None
+    # Downloads on but the server is down: same.
+    monkeypatch.setenv("PSYMAP_DOWNLOAD_PDFS", "1")
+
+    def fetch_pdf(*, url, path):
+        raise OSError("down")
+
+    monkeypatch.setattr(build_data, "fetch_pdf", fetch_pdf)
+    assert build_data.ensure_ghu_guide() is None
+
+
+def test_ghu_guide_downloaded_and_checked(fake_ghu, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("PSYMAP_DOWNLOAD_PDFS", "1")
+    monkeypatch.setattr(build_data, "fetch_pdf", lambda *, url, path: path.write_bytes(b"ghu"))
+    assert build_data.ensure_ghu_guide() == fake_ghu
+    # A changed edition is refused like a changed Psycom guide.
+    fake_ghu.write_bytes(b"other")
+    with pytest.raises(click.ClickException):
+        build_data.ensure_ghu_guide()
 
 
 @pytest.fixture

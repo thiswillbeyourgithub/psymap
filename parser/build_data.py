@@ -21,7 +21,9 @@ Environment variables (a flag is on when set to 1, true, yes or on):
 PSYMAP_DOWNLOAD_PDFS
     `build` and `serve` download the missing PDFs from the hardcoded URLs
     of GUIDES. Off by default: the build then stops and says which PDF is
-    missing.
+    missing. The GHU Paris guide (ghu_parser.GHU_GUIDE, source of the
+    search aliases "al" of the Paris structures) is downloaded the same way,
+    but it is optional: without it the build only warns and writes no alias.
 PSYMAP_ALLOW_PDF_HASH_MISMATCH
     Accept PDFs whose SHA-256 differs from GUIDES (a new edition uploaded at
     the same URL), with a warning. Off by default: the parsers were written
@@ -66,7 +68,9 @@ stay small because the whole file is loaded by the browser:
              "p": ["01 45 65 64 00"]},
             # optional keys, omitted when empty: "f" fax numbers, "e"
             # emails, "note" (opening hours, public...), "site" (site the
-            # structure belongs to, whose address it shares)
+            # structure belongs to, whose address it shares), "al" other
+            # names from the GHU Paris guide (["CMP Amsterdam"], see
+            # ghu_parser.py), Paris sectors only
             {"n": "CMP Javel", "site": "CMP Centre Eugène Millon",
              "a": "3-5, rue Eugène Millon, 75015 Paris",
              "p": ["01 45 65 61 11"], "f": ["01 45 65 61 10"]}
@@ -114,6 +118,7 @@ from __future__ import annotations
 import datetime as dt
 import functools
 import hashlib
+import http.client
 import http.server
 import json
 import os
@@ -144,6 +149,7 @@ from index_parser import IndexRow, parse_index  # noqa: E402
 from pdf_layout import footer_page_offset  # noqa: E402
 from sector_parser import SectorInfo, Structure, codes_overlap, parse_sector, scan_headings  # noqa: E402
 from unit_parser import Unit, parse_units  # noqa: E402
+from ghu_parser import GHU_GUIDE, ghu_guide_path, match_aliases, parse_ghu_guide  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 PDF_DIR = ROOT / "data" / "psycom-guides-sante-mentale"
@@ -343,21 +349,66 @@ def sha256(path: Path) -> str:
     return h.hexdigest()
 
 
-def download_guide(dept: str) -> None:
-    """Download the PDF of a guide from its hardcoded URL."""
-    PDF_DIR.mkdir(parents=True, exist_ok=True)
-    logger.info(f"{dept}: downloading {GUIDES[dept]['url']}")
-    urllib.request.urlretrieve(GUIDES[dept]["url"], guide_path(dept))
+# The GHU Paris website answers 403 to the Python user agent, so every PDF
+# is requested as a browser would.
+BROWSER_UA = "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
 
 
-def check_guide(dept: str) -> None:
+def fetch_pdf(*, url: str, path: Path, attempts: int = 3) -> None:
     """
-    Check the SHA-256 of a downloaded guide against GUIDES.
+    Download a PDF, retrying when the server cuts the response short.
+
+    The GHU Paris server sometimes stops after ~4 MB of its 4.3 MB guide
+    (http.client.IncompleteRead): each attempt reads the whole body before
+    writing, so a cut download never leaves a truncated file behind.
 
     Parameters
     ----------
-    dept : str
-        Department number.
+    url : str
+        Address of the PDF.
+    path : Path
+        Where to write it.
+    attempts : int
+        Number of tries before giving up.
+
+    Raises
+    ------
+    OSError
+        The last network error (http.client.IncompleteRead is one) when
+        every attempt failed.
+    """
+    path.parent.mkdir(parents=True, exist_ok=True)
+    logger.info(f"downloading {url}")
+    for attempt in range(1, attempts + 1):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA})
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                body = resp.read()
+            path.write_bytes(body)
+            return
+        except (OSError, http.client.HTTPException) as e:
+            logger.warning(f"{url}: attempt {attempt}/{attempts} failed ({e!r})")
+            if attempt == attempts:
+                raise OSError(f"{url}: download failed: {e!r}") from e
+
+
+def download_guide(dept: str) -> None:
+    """Download the PDF of a guide from its hardcoded URL."""
+    fetch_pdf(url=GUIDES[dept]["url"], path=guide_path(dept))
+
+
+def check_pdf(*, path: Path, expected: str, label: str) -> None:
+    """
+    Check the SHA-256 of a downloaded PDF.
+
+    Parameters
+    ----------
+    path : Path
+        The PDF.
+    expected : str
+        Hex SHA-256 of the file the parsers were written against.
+    label : str
+        What the PDF is, for the messages ("75", "GHU Paris").
 
     Raises
     ------
@@ -365,15 +416,70 @@ def check_guide(dept: str) -> None:
         On a mismatch, unless PSYMAP_ALLOW_PDF_HASH_MISMATCH is set (then
         only a warning is logged).
     """
-    path = guide_path(dept)
     got = sha256(path)
-    if got == GUIDES[dept]["sha256"]:
+    if got == expected:
         return
-    msg = f"{dept}: {path.name} has SHA-256 {got}, expected {GUIDES[dept]['sha256']} (new edition?)"
+    msg = f"{label}: {path.name} has SHA-256 {got}, expected {expected} (new edition?)"
     if env_flag("PSYMAP_ALLOW_PDF_HASH_MISMATCH"):
         logger.warning(msg + ": used anyway (PSYMAP_ALLOW_PDF_HASH_MISMATCH), run the tests")
         return
     raise click.ClickException(msg + ". Set PSYMAP_ALLOW_PDF_HASH_MISMATCH=1 to use it anyway.")
+
+
+def check_guide(dept: str) -> None:
+    """Check the SHA-256 of a downloaded guide against GUIDES (see `check_pdf`)."""
+    check_pdf(path=guide_path(dept), expected=GUIDES[dept]["sha256"], label=dept)
+
+
+def ensure_ghu_guide() -> Path | None:
+    """
+    The GHU Paris guide, downloaded when missing and PSYMAP_DOWNLOAD_PDFS is
+    set, checked like the Psycom guides.
+
+    It only gives search aliases, so it is optional: when it is missing (not
+    downloaded, or the GHU website is down) the build goes on without
+    aliases, with a warning.
+
+    Returns
+    -------
+    Path | None
+        The checked PDF, None when it is not available.
+    """
+    path = ghu_guide_path()
+    if not path.exists() and env_flag("PSYMAP_DOWNLOAD_PDFS"):
+        try:
+            fetch_pdf(url=GHU_GUIDE["url"], path=path)
+        except OSError as e:
+            logger.warning(f"GHU Paris guide: {e}: no search aliases")
+            return None
+    if not path.exists():
+        logger.warning(f"GHU Paris guide missing ({path}): no search aliases. Run `download` or set PSYMAP_DOWNLOAD_PDFS=1")
+        return None
+    check_pdf(path=path, expected=GHU_GUIDE["sha256"], label="GHU Paris")
+    return path
+
+
+def add_aliases(sectors: dict[str, dict], pdf: Path) -> int:
+    """
+    Add the GHU Paris names of the Paris structures as "al" (see
+    ghu_parser.match_aliases for the matching rules).
+
+    Parameters
+    ----------
+    sectors : dict[str, dict]
+        Sector entries of the data file, changed in place.
+    pdf : Path
+        The GHU Paris guide.
+
+    Returns
+    -------
+    int
+        Number of structures that got aliases.
+    """
+    aliases = match_aliases(parse_ghu_guide(pdf), sectors)
+    for (code, i), names in aliases.items():
+        sectors[code]["st"][i]["al"] = names
+    return len(aliases)
 
 
 def ensure_guides() -> None:
@@ -447,13 +553,19 @@ def load_communes() -> dict[str, list[dict]]:
 @cli.command()
 @click.option("--force", is_flag=True, help="Download again even if the file exists.")
 def download(force: bool) -> None:
-    """Download the Psycom guides into data/psycom-guides-sante-mentale."""
+    """Download the Psycom guides and the GHU Paris guide into data/psycom-guides-sante-mentale."""
     for dept in GUIDES:
         if guide_path(dept).exists() and not force:
             logger.info(f"{dept}: {guide_path(dept).name} already there")
         else:
             download_guide(dept)
         check_guide(dept)
+    ghu = ghu_guide_path()
+    if ghu.exists() and not force:
+        logger.info(f"GHU Paris: {ghu.name} already there")
+    else:
+        fetch_pdf(url=GHU_GUIDE["url"], path=ghu)
+    check_pdf(path=ghu, expected=GHU_GUIDE["sha256"], label="GHU Paris")
 
 
 @cli.command("fetch-communes")
@@ -764,6 +876,10 @@ def build() -> None:
             # as ">" so the user reads what the PDF displays.
             qualifier = r.qualifier.replace("ʑ", ">")
             streets.append([r.label, idx, qualifier, parse_qualifier(qualifier), r.adult, r.child, r.pdf_page])
+
+    ghu = ensure_ghu_guide()
+    if ghu is not None:
+        logger.info(f"GHU Paris: aliases for {add_aliases(sectors, ghu)} Paris structures")
 
     uncovered = [e["name"] for e in table.entries if not e["parts"] and not e["streets"]]
     if uncovered:
