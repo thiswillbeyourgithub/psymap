@@ -192,6 +192,16 @@ def test_phones_are_normalized(data: dict) -> None:
                 assert re.fullmatch(r"0\d( \d\d){4}", p), (code, st["n"], p)
 
 
+def test_structure_names_are_names(data: dict) -> None:
+    """Regression: the 93I03 "Projet 2023" announcement box, printed in the
+    name style, was read as a 442-character structure name. The longest real
+    names are about 120 characters ("UNITÉ DE PSYCHIATRIE DE LIAISON
+    INFANTO-JUVÉNILE - CENTRE HOSPITALIER ...")."""
+    for code, s in data["sectors"].items():
+        for st in s["st"]:
+            assert len(st["n"]) < 150 and not st["n"].startswith("Projet "), (code, st["n"][:60])
+
+
 def test_cpoa_fallback_present(data: dict) -> None:
     """The app tells users to call the CPOA when nothing is found."""
     cpoa = data["cpoa"]

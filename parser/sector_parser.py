@@ -89,6 +89,12 @@ EMAIL_TAIL_RE = re.compile(r"^[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}$")
 RUNNING_HEADER_RE = re.compile(r"^Offre de soins, d.accompagnements et d.entraide")
 # Page number, which is the last line of the content stream.
 PAGE_NUMBER_RE = re.compile(r"^\d{1,3}$")
+# Announcement box ("Projet 2023 / Ouverture d'une structure de soins située
+# ... / Cette structure accueillera ..."), printed in the structure name style
+# inside a sector block (93I03). Its lines would otherwise make one long
+# structure name. The box is dropped from its title to the first larger
+# vertical gap (see `page_lines`).
+ANNOUNCE_RE = re.compile(r"^Projet \d{4}$")
 # Section headers that end a sector block (see `is_section_end`).
 STOP_RE = re.compile(
     r"^(INTERSECTORIEL|STRUCTURES\b|SOINS ET ACCOMPAGNEMENTS|NON SECTORIS|OFFRE D|"
@@ -422,7 +428,11 @@ def page_lines(page: fitz.Page) -> list[Line]:
     stray bullet does not decide the style of a whole line.
 
     The running page header and the trailing page number are dropped (see
-    `RUNNING_HEADER_RE` and `PAGE_NUMBER_RE`).
+    `RUNNING_HEADER_RE` and `PAGE_NUMBER_RE`), and so are announcement boxes
+    (`ANNOUNCE_RE`): from their title down to the first vertical gap larger
+    than 1.6 line heights, the gap that separates the box from the next
+    structure. In 93I03 the box lines are 10 pt apart and the next "CMP"
+    comes 20 pt below the last box line.
 
     Parameters
     ----------
@@ -435,6 +445,9 @@ def page_lines(page: fitz.Page) -> list[Line]:
         Lines.
     """
     out: list[Line] = []
+    # Top y of the last line of the announcement box being skipped, None
+    # outside a box.
+    box_y: float | None = None
     for block in page.get_text("dict")["blocks"]:
         for line in block.get("lines", []):  # image blocks have no "lines"
             text = "".join(s["text"] for s in line["spans"]).replace("\x07", "").strip()
@@ -444,6 +457,13 @@ def page_lines(page: fitz.Page) -> list[Line]:
             main = max(spans, key=lambda s: len(s["text"].strip()))
             style = (main["font"], main["color"])
             if RUNNING_HEADER_RE.match(text):
+                continue
+            y = line["bbox"][1]
+            if box_y is not None and 0 <= y - box_y <= 1.6 * main["size"]:
+                box_y = y
+                continue
+            box_y = y if ANNOUNCE_RE.match(text) else None
+            if box_y is not None:
                 continue
             out.append(Line(text, kind=style_kind(*style), style=style))
     if out and PAGE_NUMBER_RE.match(out[-1]):
