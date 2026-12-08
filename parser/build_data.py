@@ -61,7 +61,16 @@ stay small because the whole file is loaded by the browser:
           "att": "Rattaché au GHU ...",
           "own": true,                       # false: info from an intersector list
           "shared": [],                      # other codes of a shared block
-          "st": [["CMP", "39, rue de Varenne, 75007 Paris", ["01 45 65 64 00"]]]
+          "st": [                            # structures, CMP first
+            {"n": "CMP", "a": "39, rue de Varenne, 75007 Paris",
+             "p": ["01 45 65 64 00"]},
+            # optional keys, omitted when empty: "f" fax numbers, "e"
+            # emails, "note" (opening hours, public...), "site" (site the
+            # structure belongs to, whose address it shares)
+            {"n": "CMP Javel", "site": "CMP Centre Eugène Millon",
+             "a": "3-5, rue Eugène Millon, 75015 Paris",
+             "p": ["01 45 65 61 11"], "f": ["01 45 65 61 10"]}
+          ]
         }
       },
       "communes": [
@@ -118,7 +127,7 @@ from datafile import write_data  # noqa: E402
 from communes import match_commune, normalize_name, parse_qualifier, split_part  # noqa: E402
 from index_parser import IndexRow, parse_index  # noqa: E402
 from pdf_layout import footer_page_offset  # noqa: E402
-from sector_parser import SectorInfo, parse_sector, scan_headings  # noqa: E402
+from sector_parser import SectorInfo, Structure, parse_sector, scan_headings  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 PDF_DIR = ROOT / "data" / "psycom-guides-sante-mentale"
@@ -437,6 +446,32 @@ def fetch_communes() -> None:
     save_communes(fetch_official_communes())
 
 
+def structure_entry(s: Structure) -> dict:
+    """
+    Serialize a parsed structure for the data file.
+
+    Name, address and phones are always present (the app reads them without
+    checks). The other fields are only written when not empty, as most
+    structures have neither fax nor email: this keeps the data file small.
+
+    Parameters
+    ----------
+    s : Structure
+        Parsed structure.
+
+    Returns
+    -------
+    dict
+        e.g. ``{"n": "CMP", "a": "1, rue X, 75001 Paris", "p": ["01 .."],
+        "f": ["01 .."]}`` (see the module docstring).
+    """
+    entry: dict = {"n": s.name, "a": s.address, "p": s.phones}
+    for key, value in (("f", s.fax), ("e", s.emails), ("note", s.note), ("site", s.site)):
+        if value:
+            entry[key] = value
+    return entry
+
+
 def sector_entry(info: SectorInfo, dept: str) -> dict:
     """
     Serialize a parsed sector for the data file.
@@ -465,7 +500,7 @@ def sector_entry(info: SectorInfo, dept: str) -> dict:
         "att": info.attachment,
         "own": info.own_block,
         "shared": info.shared_with,
-        "st": [[s.name, s.address, s.phones] for s in structures],
+        "st": [structure_entry(s) for s in structures],
     }
 
 

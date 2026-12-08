@@ -9,7 +9,7 @@
  * contain the patient's name, so it is never stored nor put in the URL.
  */
 
-import { esc, tel, pdfLink, cpoaHtml, structure, parseKeys, loadData, LOAD_ERROR, injectAnalytics, showVersion } from "./common.js";
+import { esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, parseKeys, loadData, LOAD_ERROR, injectAnalytics, showVersion } from "./common.js";
 
 const $ = (sel) => document.querySelector(sel);
 let data = null;
@@ -20,7 +20,7 @@ const hashKeys = () => {
   return m ? decodeURIComponent(m[1]).split(",").filter(Boolean) : [];
 };
 
-/** One structure as printed: name, site, address, phones, sector, source. */
+/** One structure as printed: name, site, address, phones, fax, emails, note, sector, source. */
 function itemHtml({ key, code, i }) {
   const s = data.sectors[code];
   const x = structure(s, i);
@@ -32,6 +32,7 @@ function itemHtml({ key, code, i }) {
     ${x.site ? `<p class="site">Site : ${esc(x.site)}</p>` : ""}
     ${x.addr ? `<p class="addr">${esc(x.addr)}</p>` : ""}
     ${x.phones.length ? `<p class="phones">${x.phones.map(tel).join(" ")}</p>` : ""}
+    ${extrasHtml(x) ? `<p class="extras">${extrasHtml(x)}</p>` : ""}
     <p class="small">Secteur ${esc(code)} (${kind}).${s.att ? ` ${esc(s.att)}.` : ""}</p>
     <p class="noprint">${pdfLink(data, s.d, s.page, "Fiche secteur")}</p>
   </section>`;

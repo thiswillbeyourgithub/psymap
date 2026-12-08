@@ -141,33 +141,50 @@ export function cpoaHtml(data, reason) {
 }
 
 /**
- * A structure of a sector, with the address of its site when the guide
- * prints it only once above several structures. The 15e arrondissement block
- * reads "CMP Centre Eugène Millon / 3-5, rue Eugène Millon" (no phone), then
- * "CMP Vaugirard : 01 45 65 61 19", "CMP Javel : 01 45 65 61 11" (no
- * address): printed alone, CMP Javel would lose its address. So a structure
- * without address takes the one of the closest structure above it that has
- * an address and no phone (the site header).
+ * A structure of a sector, with readable keys and every optional field
+ * present (data.jsonl omits the empty ones to stay small, see the
+ * docstring of parser/build_data.py).
+ *
+ * `site` is the site the structure belongs to when the guide prints one
+ * address above several structures: the 15e block reads "CMP Centre Eugène
+ * Millon / 3-5, rue Eugène Millon", then "CMP Vaugirard", "CMP Javel" with
+ * one phone each. The parser gives each of them the address and the name of
+ * the site, so a structure printed alone keeps its address.
  * @param {object} sector data.sectors[code]
  * @param {number} i index in sector.st
- * @returns {{name: string, site: string|null, addr: string, phones: string[]}}
- * @example structure(data.sectors["75G16"], 1)
+ * @returns {{name: string, site: string|null, addr: string, phones: string[],
+ *   fax: string[], emails: string[], note: string}}
+ * @example structure(data.sectors["75G16"], 0)
  *   // {name: "CMP Javel", site: "CMP Centre Eugène Millon",
- *   //  addr: "3-5, rue Eugène Millon, 75015 Paris", phones: ["01 45 65 61 11"]}
+ *   //  addr: "3-5, rue Eugène Millon, 75015 Paris", phones: ["01 45 65 61 11"],
+ *   //  fax: [], emails: [], note: ""}
  */
 export function structure(sector, i) {
-  const [name, addr, phones] = sector.st[i];
-  let site = null;
-  let siteAddr = addr;
-  if (!addr) {
-    let j = i - 1;
-    while (j >= 0 && !sector.st[j][1]) j--;
-    if (j >= 0 && !sector.st[j][2].length) {
-      site = sector.st[j][0];
-      siteAddr = sector.st[j][1];
-    }
-  }
-  return { name, site, addr: siteAddr, phones };
+  const x = sector.st[i];
+  return {
+    name: x.n,
+    site: x.site || null,
+    addr: x.a,
+    phones: x.p,
+    fax: x.f || [],
+    emails: x.e || [],
+    note: x.note || "",
+  };
+}
+
+/**
+ * Fax numbers, emails and note of a structure (see `structure`), as HTML
+ * paragraphs shared by the search cards and the print page. Fax numbers are
+ * plain text: a tel: link would make a phone call a fax machine.
+ * @param {ReturnType<typeof structure>} x
+ * @returns {string} "" when the structure has none of them
+ */
+export function extrasHtml(x) {
+  const out = [];
+  if (x.fax.length) out.push(`<span class="fax">Fax : ${x.fax.map(esc).join(", ")}</span>`);
+  if (x.emails.length) out.push(`<span class="mail">${x.emails.map((e) => `<a href="mailto:${esc(e)}">${esc(e)}</a>`).join(" ")}</span>`);
+  if (x.note) out.push(`<span class="snote">${esc(x.note)}</span>`);
+  return out.join("");
 }
 
 /**

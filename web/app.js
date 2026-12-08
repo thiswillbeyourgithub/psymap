@@ -13,7 +13,7 @@ import {
   buildIndex, search, communeSectorSummary, norm,
   communeCompletions, streetCompletions, searchFields,
 } from "./search.js";
-import { esc, tel, pdfLink, cpoaHtml, structureKey, loadData, LOAD_ERROR, injectAnalytics, showVersion } from "./common.js";
+import { esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, structureKey, loadData, LOAD_ERROR, injectAnalytics, showVersion } from "./common.js";
 
 const GEOCODER = "https://data.geopf.fr/geocodage/search";
 const $ = (sel) => document.querySelector(sel);
@@ -39,17 +39,18 @@ function sectorHtml(code, kind) {
   const title = kind === "a" ? "Adulte" : "Enfant / ado";
   if (!s) return `<div class="sector"><div class="sh"><span class="kind">${title}</span> <b>${esc(code || "?")}</b></div><p class="warn">Secteur introuvable dans le guide.</p>${cpoaHtml(idx.data, "Secteur introuvable.")}</div>`;
   // CMP first (already sorted at build time), the others behind a toggle.
-  const cmp = s.st.filter((x) => /CMP|CMPP|Centre médico/i.test(x[0]));
-  const main = cmp.length ? cmp : s.st.slice(0, 1);
-  const rest = s.st.filter((x) => !main.includes(x));
+  const all = s.st.map((_, i) => ({ i, ...structure(s, i) }));
+  const cmp = all.filter((x) => /CMP|CMPP|Centre médico/i.test(x.name));
+  const main = cmp.length ? cmp : all.slice(0, 1);
+  const rest = all.filter((x) => !main.includes(x));
   // Each structure: a checkbox to add it to the print selection, its
   // details, and a print button (see the click handler for shift+click).
   const st = (x) => {
-    const key = structureKey(code, s.st.indexOf(x));
+    const key = structureKey(code, x.i);
     const on = selected.has(key);
     return `<li class="stl${on ? " sel" : ""}" data-key="${esc(key)}">
       <input type="checkbox" class="pick" data-pick${on ? " checked" : ""} aria-label="Ajouter à la page à imprimer" title="Ajouter à la page à imprimer">
-      <div class="stb"><span class="sn">${esc(x[0])}</span>${x[1] ? `<span class="sa">${esc(x[1])}</span>` : ""}${x[2].map(tel).join(" ")}</div>
+      <div class="stb"><span class="sn">${esc(x.name)}</span>${x.site ? `<span class="sa">${esc(x.site)}</span>` : ""}${x.addr ? `<span class="sa">${esc(x.addr)}</span>` : ""}${x.phones.map(tel).join(" ")}${extrasHtml(x)}</div>
       <button type="button" class="icon-btn" data-print aria-label="Page à imprimer pour le patient" title="Page à imprimer pour le patient (Maj+clic : ajouter à la sélection)">${PRINTER_SVG}</button>
     </li>`;
   };

@@ -6,7 +6,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { esc, structure, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion } from "../web/common.js";
+import { esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion } from "../web/common.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
 
@@ -15,32 +15,50 @@ test("esc", () => {
   assert.equal(esc(null), "");
 });
 
-test("structure inherits the address of its site header", () => {
-  // 15e: "CMP Centre Eugène Millon / 3-5, rue Eugène Millon" (no phone)
-  // heads "CMP Vaugirard" and "CMP Javel", printed without address.
+test("structure of a site unit keeps the site name and address", () => {
+  // 15e: "CMP Centre Eugène Millon / 3-5, rue Eugène Millon" heads "CMP
+  // Vaugirard", "CMP Grenelle" and "CMP Javel", one phone per sector.
   const s = data.sectors["75G16"];
-  const i = s.st.findIndex((x) => x[0] === "CMP Javel");
-  assert.ok(i > 0);
+  const i = s.st.findIndex((x) => x.n === "CMP Javel");
+  assert.ok(i >= 0);
   assert.deepEqual(structure(s, i), {
     name: "CMP Javel",
     site: "CMP Centre Eugène Millon",
     addr: "3-5, rue Eugène Millon, 75015 Paris",
     phones: ["01 45 65 61 11"],
+    fax: [],
+    emails: [],
+    note: "",
   });
 });
 
-test("structure with its own address is left alone", () => {
-  const s = data.sectors["75I07"];
-  const x = structure(s, 0);
-  assert.equal(x.site, null);
-  assert.equal(x.addr, s.st[0][1]);
+test("structure fills the optional fields omitted by data.jsonl", () => {
+  const s = { st: [{ n: "CMP", a: "1 rue X", p: ["01 00 00 00 00"], f: ["01 00 00 00 01"], e: ["a@b.fr"] }] };
+  assert.deepEqual(structure(s, 0), {
+    name: "CMP",
+    site: null,
+    addr: "1 rue X",
+    phones: ["01 00 00 00 00"],
+    fax: ["01 00 00 00 01"],
+    emails: ["a@b.fr"],
+    note: "",
+  });
 });
 
-test("structure without address and no site header keeps no address", () => {
-  // Synthetic sector: the entry above has a phone, so it is a structure,
-  // not a site header, and its address must not be borrowed.
-  const s = { st: [["CMP A", "1 rue X", ["01 00 00 00 00"]], ["CMP B", "", ["01 11 11 11 11"]]] };
-  assert.deepEqual(structure(s, 1), { name: "CMP B", site: null, addr: "", phones: ["01 11 11 11 11"] });
+test("extrasHtml: fax as text, emails as mailto links, nothing when empty", () => {
+  const x = structure({ st: [{ n: "CMP", a: "", p: [], f: ["01 00 00 00 01"], e: ["a@b.fr"], note: "<i>" }] }, 0);
+  const html = extrasHtml(x);
+  assert.match(html, /Fax : 01 00 00 00 01/);
+  assert.doesNotMatch(html, /tel:/);
+  assert.match(html, /href="mailto:a@b.fr"/);
+  assert.match(html, /&lt;i&gt;/);
+  assert.equal(extrasHtml(structure({ st: [{ n: "CMP", a: "", p: [] }] }, 0)), "");
+});
+
+test("some structures of the real data have fax and emails", () => {
+  const all = Object.values(data.sectors).flatMap((s) => s.st);
+  assert.ok(all.filter((x) => x.f).length > 50);
+  assert.ok(all.filter((x) => x.e).length > 50);
 });
 
 test("structureKey and parseKeys round trip, unknown keys dropped", () => {

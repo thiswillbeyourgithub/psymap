@@ -181,15 +181,15 @@ def test_merged_communes(data: dict) -> None:
 
 # ---------------------------------------------------------------- sectors
 def test_every_sector_has_a_phone(data: dict) -> None:
-    no_phone = [code for code, s in data["sectors"].items() if not any(st[2] for st in s["st"])]
+    no_phone = [code for code, s in data["sectors"].items() if not any(st["p"] for st in s["st"])]
     assert no_phone == []
 
 
 def test_phones_are_normalized(data: dict) -> None:
     for code, s in data["sectors"].items():
-        for name, _addr, phones in s["st"]:
-            for p in phones:
-                assert re.fullmatch(r"0\d( \d\d){4}", p), (code, name, p)
+        for st in s["st"]:
+            for p in st["p"] + st.get("f", []):
+                assert re.fullmatch(r"0\d( \d\d){4}", p), (code, st["n"], p)
 
 
 def test_cpoa_fallback_present(data: dict) -> None:
@@ -212,7 +212,7 @@ def test_every_sector_has_a_source_page(data: dict) -> None:
 def test_cmp_listed_first(data: dict) -> None:
     """The app shows the CMP (the usual first contact) first."""
     for code, s in data["sectors"].items():
-        names = [st[0] for st in s["st"]]
+        names = [st["n"] for st in s["st"]]
         has_cmp = [bool(re.search(r"CMP|Centre médico", n, re.I)) for n in names]
         if any(has_cmp):
             assert has_cmp[0], (code, names[:3])
