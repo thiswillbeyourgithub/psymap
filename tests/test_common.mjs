@@ -6,7 +6,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { esc, structure, structureKey, parseKeys, parseDataJsonl, injectAnalytics } from "../web/common.js";
+import { esc, structure, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion } from "../web/common.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
 
@@ -80,4 +80,15 @@ test("injectAnalytics adds the umami tag, never sending the URL hash", () => {
   });
   injectAnalytics({ umami: { url: "https://u.example.org/s.js", websiteId: "abc-1" } }, doc);
   assert.equal(appended[1].attrs["data-do-not-track"], "true");
+});
+
+test("showVersion fills every version slot, or clears them without a version", () => {
+  const slots = [{ textContent: "stale" }, { textContent: "" }];
+  const doc = { querySelectorAll: (sel) => (sel === "[data-app-version]" ? slots : []) };
+  assert.equal(showVersion({ version: "0.2.0" }, doc), "v0.2.0");
+  assert.deepEqual(slots.map((s) => s.textContent), ["v0.2.0", "v0.2.0"]);
+  // An old cached site-config.js without version: no "vundefined".
+  assert.equal(showVersion({}, doc), "");
+  assert.equal(showVersion(undefined, doc), "");
+  assert.deepEqual(slots.map((s) => s.textContent), ["", ""]);
 });

@@ -13,7 +13,7 @@ import {
   buildIndex, search, communeSectorSummary, norm,
   communeCompletions, streetCompletions, searchFields,
 } from "./search.js";
-import { esc, tel, pdfLink, cpoaHtml, structureKey, loadData, LOAD_ERROR, injectAnalytics } from "./common.js";
+import { esc, tel, pdfLink, cpoaHtml, structureKey, loadData, LOAD_ERROR, injectAnalytics, showVersion } from "./common.js";
 
 const GEOCODER = "https://data.geopf.fr/geocodage/search";
 const $ = (sel) => document.querySelector(sel);
@@ -436,6 +436,7 @@ $("#clear").addEventListener("click", () => {
 });
 
 injectAnalytics();
+showVersion();
 
 loadData()
   .then((data) => {

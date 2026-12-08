@@ -9,7 +9,7 @@
  * contain the patient's name, so it is never stored nor put in the URL.
  */
 
-import { esc, tel, pdfLink, cpoaHtml, structure, parseKeys, loadData, LOAD_ERROR, injectAnalytics } from "./common.js";
+import { esc, tel, pdfLink, cpoaHtml, structure, parseKeys, loadData, LOAD_ERROR, injectAnalytics, showVersion } from "./common.js";
 
 const $ = (sel) => document.querySelector(sel);
 let data = null;
@@ -71,6 +71,7 @@ window.addEventListener("hashchange", render);
 window.addEventListener("beforeprint", syncNote);
 
 injectAnalytics();
+showVersion();
 
 loadData()
   .then((d) => {

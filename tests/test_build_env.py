@@ -157,7 +157,14 @@ def site_config(monkeypatch: pytest.MonkeyPatch, **env: str) -> dict:
 
 
 def test_site_config_disabled(monkeypatch: pytest.MonkeyPatch) -> None:
-    assert site_config(monkeypatch) == {}
+    assert site_config(monkeypatch) == {"version": build_data.__version__}
+
+
+def test_site_config_version_format() -> None:
+    """The top bar shows __version__ as is: keep it a plain X.Y.Z."""
+    import re
+
+    assert re.fullmatch(r"\d+\.\d+\.\d+", build_data.__version__)
 
 
 @pytest.mark.parametrize("dnt,expected", [(None, "true"), ("1", "true"), ("false", "false"), ("0", "false")])
@@ -165,7 +172,10 @@ def test_site_config_enabled(monkeypatch: pytest.MonkeyPatch, dnt, expected: str
     env = {"PSYMAP_UMAMI_URL": URL, "PSYMAP_UMAMI_WEBSITE_ID": ID}
     if dnt is not None:
         env["PSYMAP_UMAMI_DNT"] = dnt
-    assert site_config(monkeypatch, **env) == {"umami": {"url": URL, "websiteId": ID, "dnt": expected}}
+    assert site_config(monkeypatch, **env) == {
+        "version": build_data.__version__,
+        "umami": {"url": URL, "websiteId": ID, "dnt": expected},
+    }
 
 
 @pytest.mark.parametrize(

@@ -96,6 +96,9 @@ button, input, textarea, select { font-family: inherit; }
 .ident { display: flex; flex-direction: column; line-height: 1.1; min-width: 0; }
 .name { display: flex; align-items: center; flex-wrap: wrap; column-gap: 0.45rem; row-gap: 0.15rem; }
 .brand { font-weight: 800; font-size: 1.15rem; color: var(--accent-text); text-decoration: none; letter-spacing: 0.01em; }
+/* App version next to the brand, filled by common.js showVersion. */
+.ver { color: var(--muted); font-size: 0.72rem; font-weight: 400; }
+.ver:empty { display: none; }
 .by { color: var(--muted); font-size: 0.78rem; margin-top: 0.1rem; }
 .by a { color: inherit; }
 .badge {

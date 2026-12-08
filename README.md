@@ -101,6 +101,10 @@ Toutes sont désactivées par défaut, sauf `PSYMAP_UMAMI_DNT`. Une variable est
 
 Les réglages umami sont lus par `serve`, qui sert `site-config.js` à partir d'eux, et par la commande `python parser/build_data.py site-config`, qui affiche ce fichier. Pour un hébergement statique, enregistrez sa sortie dans le dossier publié sous le nom `site-config.js`. Sans ce fichier, les pages fonctionnent, sans mesure d'audience.
 
+### Version
+
+Le numéro de version, affiché dans la barre du haut à côté de « psymap », est défini à un seul endroit : `__version__` dans `parser/build_data.py`. Il passe par `site-config.js` (`window.PSYMAP_CONFIG.version`), si bien qu'un changement de version demande seulement de relancer `serve` ou de regénérer `site-config.js`, pas de reconstruire les données.
+
 Le format de `web/data.jsonl` (JSON Lines, une ligne par secteur, commune ou rue) est décrit dans `parser/datafile.py`, et le contenu de chaque champ dans l'en-tête de `parser/build_data.py`.
 
 ## Tests
