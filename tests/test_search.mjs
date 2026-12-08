@@ -11,7 +11,7 @@ import { readFileSync } from "node:fs";
 import { parseDataJsonl } from "../web/common.js";
 import {
   buildIndex, search, norm, numberStatus, communeSectorSummary,
-  communeCompletions, streetCompletions, searchFields, ALL_PARIS,
+  communeCompletions, streetCompletions, searchFields, ALL_PARIS, searchStructures, structureWords,
 } from "../web/search.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
@@ -193,4 +193,40 @@ test("misspelled commune typed alone: did you mean", () => {
   assert.equal(idx.communes[v.suggestions[0]].name, "Vincennes");
   // Not for an exact partial name (those are plain suggestions).
   assert.equal(search(idx, "saint ou").fuzzy, false);
+});
+
+// Structure search: names are taken from the real data.
+const names = (q) => searchStructures(idx, q).structures.map((x) => x.name);
+
+test("structureWords expands acronyms both ways", () => {
+  const w = structureWords("CMP Javel");
+  for (const x of ["cmp", "javel", "centre", "medico", "psychologique"]) assert.ok(w.has(x), x);
+  assert.ok(structureWords("Hôpital de jour Les Arbres").has("hdj"));
+});
+
+test("searchStructures by sector code", () => {
+  assert.deepEqual(searchStructures(idx, "75g16").sectors, ["75G16"]);
+  assert.deepEqual(searchStructures(idx, "75 G 16").sectors, ["75G16"]);
+  // A joint sector is found by either of its codes.
+  assert.deepEqual(searchStructures(idx, "75G02").sectors, ["75G01-02"]);
+  // A code typed in part lists the sectors it starts.
+  assert.ok(searchStructures(idx, "75g1").sectors.includes("75G16"));
+});
+
+test("searchStructures by name, acronym and meaning", () => {
+  assert.equal(names("cmp javel")[0], "CMP Javel");
+  assert.equal(names("CATTP rochefort")[0], "CATTP Rochefort");
+  const artemisia = "Centre médico-psychologique CMP Artemisia";
+  assert.equal(names("cmp artemisia")[0], artemisia);
+  assert.equal(names("centre medico psychologique artemisia")[0], artemisia);
+});
+
+test("searchStructures groups a structure shared by sectors", () => {
+  const r = searchStructures(idx, "urgences psychiatriques pontoise").structures[0];
+  assert.deepEqual(r.hits.map((h) => h.code), ["95G01", "95G02"]);
+});
+
+test("searchStructures ignores addresses", () => {
+  assert.equal(names("12 rue lecourbe").length, 0);
+  assert.equal(names("12 rue de la paix").length, 0);
 });

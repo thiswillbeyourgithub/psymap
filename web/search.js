@@ -22,7 +22,13 @@
  * the Paris guide has a few wrong arrondissements (e.g. a "Lecourbe rue" row
  * printed in the 5e instead of the 15e), so a street found in another
  * arrondissement is still shown, flagged.
+ *
+ * A second, independent search (searchStructures, at the end of this file)
+ * finds sectors by code ("75G16") and structures by name, site, acronym or
+ * acronym meaning ("cmp javel", "centre medico psychologique javel").
  */
+
+import { structure } from "./common.js";
 
 // Words ignored in street names: the Paris index drops them ("Abbé Groult
 // rue" for "rue de l'Abbé Groult") so users' "de la" must not count.
@@ -214,7 +220,20 @@ export function buildIndex(data) {
   for (const c of communes) {
     if (c.d === "75") parisArr.set(parseInt(c.insee.slice(3), 10), c.i);
   }
-  return { data, streets, communes, byPostcode, parisArr };
+  // Structures for searchStructures. `key` identifies a structure printed
+  // in several sector blocks (same name, address and phones).
+  const structures = [];
+  for (const [code, sector] of Object.entries(data.sectors)) {
+    sector.st.forEach((_, i) => {
+      const x = structure(sector, i);
+      structures.push({
+        code, i, name: x.name,
+        key: [x.name, x.addr, ...x.phones].join("|"),
+        words: structureWords(`${x.name} ${x.site || ""}`),
+      });
+    });
+  }
+  return { data, streets, communes, byPostcode, parisArr, structures };
 }
 
 /**
@@ -697,4 +716,122 @@ export function communeSectorSummary(idx, communeIndex) {
   return [...counts.entries()]
     .map(([k, n]) => ({ adult: k.split("|")[0], child: k.split("|")[1], n }))
     .sort((a, b) => b.n - a.n);
+}
+
+/*
+ * Structure search: "cmp javel", "centre medico psychologique javel",
+ * "hopital de jour", "75G16". Independent of the address search above: the
+ * app shows both, structures first.
+ */
+
+// Acronyms of the guides and their meanings, normalized with `norm`. Used
+// in both directions: "CMP Javel" is also found by "centre medico
+// psychologique", and "Centre médico-psychologique Artemisia" by "cmp".
+// Only the well-established meanings are listed; an acronym whose meaning
+// is printed next to it in the guide ("Unité mobile ... (UMAAC)") needs no
+// entry.
+export const ACRONYMS = {
+  cmp: "centre medico psychologique",
+  cmpp: "centre medico psycho pedagogique",
+  cattp: "centre d accueil therapeutique a temps partiel",
+  hj: "hopital de jour",
+  hdj: "hopital de jour",
+  had: "hospitalisation a domicile",
+  vad: "visites a domicile",
+  sad: "soins a domicile",
+  uia: "unite intersectorielle d accueil",
+  uhtp: "unite d hospitalisation temps plein",
+  empp: "equipe mobile psychiatrie precarite",
+  empsa: "equipe mobile psychiatrie du sujet age",
+  emppa: "equipe mobile psychiatrie de la personne agee",
+  cpoa: "centre psychiatrique d orientation et d accueil",
+  camsp: "centre d action medico sociale precoce",
+  csapa: "centre de soins d accompagnement et de prevention en addictologie",
+  aft: "accueil familial therapeutique",
+  uapb: "unite d accompagnement parents bebes",
+  mda: "maison des adolescents",
+  ime: "institut medico educatif",
+  sessad: "service d education speciale et de soins a domicile",
+  gem: "groupe d entraide mutuelle",
+  ghu: "groupe hospitalier universitaire",
+  eps: "etablissement public de sante",
+  chs: "centre hospitalier specialise",
+};
+
+/**
+ * Searchable words of a structure: its name and site, plus the acronyms of
+ * the meanings it spells out and the meanings of the acronyms it uses.
+ * @param {string} text name and site of the structure
+ * @returns {Set<string>} e.g. "CMP Javel" -> {cmp, javel, centre, medico,
+ *   psychologique}
+ */
+export function structureWords(text) {
+  const n = norm(text);
+  const words = new Set(n.split(" ").filter(Boolean));
+  for (const [acro, meaning] of Object.entries(ACRONYMS)) {
+    if (words.has(acro)) meaning.split(" ").forEach((w) => words.add(w));
+    if (` ${n} `.includes(` ${meaning} `)) words.add(acro);
+  }
+  return words;
+}
+
+/**
+ * Codes a sector code stands for, lower case: "75G01-02" -> ["75g01-02",
+ * "75g01", "75g02"], so typing "75G02" finds the joint sector. Other suffixes
+ * ("95G05-A", "75I09-Sud") are part of the code.
+ */
+function sectorCodes(code) {
+  const c = code.toLowerCase();
+  const m = c.match(/^(\d\d[gi])(\d\d)-(\d\d)$/);
+  return m ? [c, m[1] + m[2], m[1] + m[3]] : [c];
+}
+
+// A typed sector code: "75G16", "75 g 16", "75g1" (prefix), "95g05-a".
+const SECTOR_QUERY_RE = /^(\d\d)\s*([gi])\s*(\d{0,2}(?:-[a-z0-9]+)?)$/i;
+
+/**
+ * Sectors whose code is typed, and structures whose name, site or acronyms
+ * hold every typed word.
+ *
+ * A structure printed in several sector blocks (a site shared by sectors
+ * 75G20 and 75G21) is one result listing all its sectors. Results are
+ * ordered by number of exactly typed words, then CMP first.
+ * @param {object} idx from buildIndex
+ * @param {string} raw user input
+ * @param {number} limit maximum number of structure results
+ * @returns {{sectors: string[], structures: Array<{name: string,
+ *   hits: Array<{code: string, i: number}>}>, more: number}}
+ * @example searchStructures(idx, "cmp javel")
+ *   // {sectors: [], structures: [{name: "CMP Javel", hits: [{code: "75G16", i: 0}]}], more: 0}
+ */
+export function searchStructures(idx, raw, limit = 8) {
+  const m = raw.trim().match(SECTOR_QUERY_RE);
+  if (m) {
+    const q = (m[1] + m[2] + m[3]).toLowerCase();
+    const sectors = Object.keys(idx.data.sectors).filter((code) => sectorCodes(code).some((c) => c.startsWith(q)));
+    return { sectors, structures: [], more: 0 };
+  }
+  const toks = norm(raw).split(" ").filter((t) => t && !STOPWORDS.has(t));
+  if (!toks.length) return { sectors: [], structures: [], more: 0 };
+  const found = new Map();
+  for (const st of idx.structures) {
+    let exact = 0;
+    const ok = toks.every((t) => {
+      if (st.words.has(t)) return ++exact;
+      // Prefixes from 2 letters ("hop" for hopital), not single letters.
+      return t.length > 1 && [...st.words].some((w) => w.startsWith(t));
+    });
+    if (!ok) continue;
+    const prev = found.get(st.key);
+    if (prev) prev.hits.push({ code: st.code, i: st.i });
+    else found.set(st.key, { name: st.name, cmp: st.words.has("cmp"), exact, hits: [{ code: st.code, i: st.i }] });
+  }
+  const list = [...found.values()].sort(
+    (a, b) => b.exact - a.exact || Number(b.cmp) - Number(a.cmp) || a.hits[0].code.localeCompare(b.hits[0].code),
+  );
+  return {
+    sectors: [],
+    structures: list.slice(0, limit).map(({ name, hits }) => ({ name, hits })),
+    more: Math.max(0, list.length - limit),
+  };
 }

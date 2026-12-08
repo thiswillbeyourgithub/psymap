@@ -11,7 +11,7 @@
 
 import {
   buildIndex, search, communeSectorSummary, norm,
-  communeCompletions, streetCompletions, searchFields,
+  communeCompletions, streetCompletions, searchFields, searchStructures,
 } from "./search.js";
 import { esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, structureKey, loadData, LOAD_ERROR, injectAnalytics, showVersion } from "./common.js";
 
@@ -34,6 +34,45 @@ const PRINTER_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
 const srcLink = (dept, page, what) => pdfLink(idx.data, dept, page, what);
 
 /** Card of one sector: code, attachment, structures with phones, source. */
+/**
+ * One structure: a checkbox to add it to the print selection, its details,
+ * and a print button (see the click handler for shift+click). Shared by the
+ * sector cards and the structure search results.
+ * @param {string} code sector code holding the structure
+ * @param {object} x `structure(sector, i)` plus its index `i`
+ * @param {string} extra HTML appended to the details (sector codes in the
+ *   structure search results)
+ */
+function structureLi(code, x, extra = "") {
+  const key = structureKey(code, x.i);
+  const on = selected.has(key);
+  return `<li class="stl${on ? " sel" : ""}" data-key="${esc(key)}">
+    <input type="checkbox" class="pick" data-pick${on ? " checked" : ""} aria-label="Ajouter à la page à imprimer" title="Ajouter à la page à imprimer">
+    <div class="stb"><span class="sn">${esc(x.name)}</span>${x.site ? `<span class="sa">${esc(x.site)}</span>` : ""}${x.addr ? `<span class="sa">${esc(x.addr)}</span>` : ""}${x.phones.map(tel).join(" ")}${extrasHtml(x)}${extra}</div>
+    <button type="button" class="icon-btn" data-print aria-label="Page à imprimer pour le patient" title="Page à imprimer pour le patient (Maj+clic : ajouter à la sélection)">${PRINTER_SVG}</button>
+  </li>`;
+}
+
+/**
+ * Sector cards and structures matching a sector code or a structure name
+ * ("75G16", "cmp javel", "hopital de jour"), shown above the address results.
+ * @param {{sectors: string[], structures: Array<{name: string, hits: Array<{code: string, i: number}>}>, more: number}} r
+ *   from searchStructures
+ * @returns {string} HTML, empty when nothing matched
+ */
+function structuresHtml(r) {
+  // The sector letter tells adult (G, "général") from child (I, "infanto-juvénile").
+  const cards = r.sectors.map((code) => sectorHtml(code, /^\d\dI/i.test(code) ? "c" : "a"));
+  if (!r.structures.length) return cards.join("");
+  const items = r.structures.map(({ hits }) => {
+    const { code, i } = hits[0];
+    const codes = hits.map((h) => h.code).join(", ");
+    return structureLi(code, { i, ...structure(idx.data.sectors[code], i) }, `<span class="note">Secteur${hits.length > 1 ? "s" : ""} ${esc(codes)}</span>`);
+  });
+  const more = r.more ? `<p class="small">… ${r.more} autre(s) structure(s) : précisez la recherche.</p>` : "";
+  return cards.join("") + `<div class="sector"><div class="sh"><b>Structures correspondantes</b></div><ul class="st">${items.join("")}</ul>${more}</div>`;
+}
+
 function sectorHtml(code, kind) {
   const s = idx.data.sectors[code];
   const title = kind === "a" ? "Adulte" : "Enfant / ado";
@@ -43,17 +82,7 @@ function sectorHtml(code, kind) {
   const cmp = all.filter((x) => /CMP|CMPP|Centre médico/i.test(x.name));
   const main = cmp.length ? cmp : all.slice(0, 1);
   const rest = all.filter((x) => !main.includes(x));
-  // Each structure: a checkbox to add it to the print selection, its
-  // details, and a print button (see the click handler for shift+click).
-  const st = (x) => {
-    const key = structureKey(code, x.i);
-    const on = selected.has(key);
-    return `<li class="stl${on ? " sel" : ""}" data-key="${esc(key)}">
-      <input type="checkbox" class="pick" data-pick${on ? " checked" : ""} aria-label="Ajouter à la page à imprimer" title="Ajouter à la page à imprimer">
-      <div class="stb"><span class="sn">${esc(x.name)}</span>${x.site ? `<span class="sa">${esc(x.site)}</span>` : ""}${x.addr ? `<span class="sa">${esc(x.addr)}</span>` : ""}${x.phones.map(tel).join(" ")}${extrasHtml(x)}</div>
-      <button type="button" class="icon-btn" data-print aria-label="Page à imprimer pour le patient" title="Page à imprimer pour le patient (Maj+clic : ajouter à la sélection)">${PRINTER_SVG}</button>
-    </li>`;
-  };
+  const st = (x) => structureLi(code, x);
   const notes = [];
   if (s.shared.length) notes.push(`Bloc commun avec ${s.shared.map(esc).join(", ")}.`);
   if (!s.own) notes.push("Pas de page propre dans le guide : coordonnées tirées d'une liste intersectorielle.");
@@ -148,16 +177,18 @@ function render() {
     out.innerHTML = "";
     return;
   }
-  showResult(search(idx, raw), "Vérifiez l'orthographe, ou utilisez « Vérifier l'adresse » ci-dessus.");
+  showResult(search(idx, raw), "Vérifiez l'orthographe, ou utilisez « Vérifier l'adresse » ci-dessus.", structuresHtml(searchStructures(idx, raw)));
 }
 
 /**
  * Render a search.js result (from `search` or `searchFields`).
  * @param {object} r the result
  * @param {string} hint advice after "Aucun résultat." when nothing matched
+ * @param {string} before HTML shown first (structuresHtml), which also
+ *   counts as a result
  */
-function showResult(r, hint) {
-  const html = [];
+function showResult(r, hint, before = "") {
+  const html = [before];
   if (r.suggestions.length) {
     html.push(
       `<div class="sugg">${r.fuzzy ? "Vouliez-vous dire" : "Communes"} : ${r.suggestions
@@ -168,7 +199,7 @@ function showResult(r, hint) {
   html.push(...r.communes.map(communeHtml));
   html.push(...r.groups.map(groupHtml));
   if (r.more) html.push(`<p class="small">… ${r.more} autre(s) voie(s) : précisez la recherche (commune, code postal).</p>`);
-  if (!r.communes.length && !r.groups.length && !r.suggestions.length) {
+  if (!before && !r.communes.length && !r.groups.length && !r.suggestions.length) {
     html.push(`<p class="info">Aucun résultat. ${esc(hint)}</p>`);
     html.push(cpoaHtml(idx.data, "Adresse introuvable."));
   }
