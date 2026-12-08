@@ -10,7 +10,7 @@ import pytest
 from communes import match_commune, normalize_name, parse_qualifier, split_part
 from index_parser import index_columns, is_qualifier, merge_star_codes
 from pdf_layout import Word
-from sector_parser import HEADING_RE, Line, extract_phones, heading_codes, parse_block
+from sector_parser import HEADING_RE, Line, extract_phones, heading_codes, is_section_end, parse_block
 
 
 # ---------------------------------------------------------------- phones
@@ -287,6 +287,20 @@ def test_parse_block_emails(rows: list[tuple[str, str]], email: str) -> None:
     head = [("name", "CMP"), ("body", "1, rue de Paris"), ("body", "75001 Paris"), ("body", "01 00 00 00 00")]
     _, st = parse_block(styled(head + rows), code="75G01")
     assert st[0].emails == [email]
+
+
+@pytest.mark.parametrize(
+    "kind, text, expected",
+    [
+        ("strong", "INTERSECTORIEL", True),
+        ("strong", "URGENCES", True),
+        # 95 guide p26: a structure name, inside the 95I01 block.
+        ("name", "URGENCES PSYCHIATRIQUES -", False),
+        ("name", "CMP Rochefort", False),
+    ],
+)
+def test_is_section_end(kind: str, text: str, expected: bool) -> None:
+    assert is_section_end(Line(text, kind=kind)) is expected
 
 
 # ---------------------------------------------------------------- communes

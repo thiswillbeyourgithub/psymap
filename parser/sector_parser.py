@@ -89,10 +89,34 @@ EMAIL_TAIL_RE = re.compile(r"^[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}$")
 RUNNING_HEADER_RE = re.compile(r"^Offre de soins, d.accompagnements et d.entraide")
 # Page number, which is the last line of the content stream.
 PAGE_NUMBER_RE = re.compile(r"^\d{1,3}$")
+# Section headers that end a sector block (see `is_section_end`).
 STOP_RE = re.compile(
     r"^(INTERSECTORIEL|STRUCTURES\b|SOINS ET ACCOMPAGNEMENTS|NON SECTORIS|OFFRE D|"
     r"SOINS SECTORIS|URGENCES?\b|POUR EN SAVOIR)"
 )
+
+
+def is_section_end(line: Line) -> bool:
+    """
+    Whether a line is a section header that ends the current sector block.
+
+    Section headers ("INTERSECTORIEL", "URGENCES"...) are bold. A colored
+    structure name can start with the same word, e.g. "URGENCES
+    PSYCHIATRIQUES - CENTRE HOSPITALIER D'ARGENTEUIL" inside the 95I01
+    block: it used to end the block, dropping that structure and the next
+    ones.
+
+    Parameters
+    ----------
+    line : Line
+        Styled line.
+
+    Returns
+    -------
+    bool
+        True for a section header.
+    """
+    return line.kind != "name" and bool(STOP_RE.match(line))
 
 
 class Line(str):
@@ -1161,7 +1185,7 @@ def parse_sector(scan: HeadingScan, code: str, hint_page: int | None) -> SectorI
     pno, lines, heading = found
     block: list[Line] = []
     for ln in lines[heading.body_start :]:
-        if STOP_RE.match(ln) or is_heading(ln, heading):
+        if is_section_end(ln) or is_heading(ln, heading):
             break
         block.append(ln)
     attachment, structures = parse_block(block, code=lookup)

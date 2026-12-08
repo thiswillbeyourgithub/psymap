@@ -7,6 +7,11 @@ words of the PDF directly, without the table parser, must give twice the
 number of rows the build extracted from that page. A dropped or duplicated
 row shows up as a mismatch on its page.
 
+Likewise every phone number printed in the "SOINS SECTORISÉS" section of a
+sector page must be attributed to some structure of the data file, as a
+phone or a fax: a structure dropped by the sector parser shows up as a
+phone of the PDF that the app never displays.
+
 Skipped when the PDFs are not downloaded (they are not committed, run
 `python parser/build_data.py download`).
 """
@@ -21,7 +26,7 @@ import fitz  # noqa: E402
 from build_data import guide_path  # noqa: E402
 from index_parser import CODE_RE, merge_star_codes  # noqa: E402
 from pdf_layout import horizontal_words  # noqa: E402
-from sector_parser import extract_phones  # noqa: E402
+from sector_parser import extract_phones, is_section_end, page_lines  # noqa: E402
 
 
 def rows_per_page(data: dict) -> collections.Counter:
@@ -75,3 +80,48 @@ def test_cpoa_phones_on_source_page(data: dict) -> None:
     # numbers, as the sector parser does.
     printed = {p for line in text.splitlines() for p in extract_phones(line)}
     assert set(cpoa["phones"]) <= printed
+
+
+def sector_section_phones(page: fitz.Page) -> list[str]:
+    """Phones printed between "SOINS SECTORISÉS" and the next section header.
+
+    The other sections of a sector page (intersectorial or non-sectorized
+    structures, associations) are not shown by the app, so their phones are
+    not expected in the data file.
+    """
+    out: list[str] = []
+    inside = False
+    for ln in page_lines(page):
+        if ln.startswith("SOINS SECTORIS"):
+            inside = True
+        elif inside and is_section_end(ln):
+            inside = False
+        elif inside:
+            out += extract_phones(ln)
+    return out
+
+
+def test_every_sector_phone_is_attributed(data: dict) -> None:
+    """E.g. "URGENCES PSYCHIATRIQUES - CENTRE HOSPITALIER D'ARGENTEUIL"
+    (95I01) once ended its block as if it were the "URGENCES" section
+    header, and its phone 01 34 23 20 01 was shown nowhere.
+
+    Only the pages of sectors with their own block are scanned: a block that
+    continues on the next page is not checked past the page break.
+    """
+    known: dict[str, set[str]] = collections.defaultdict(set)
+    pages: dict[str, set[int]] = collections.defaultdict(set)
+    for s in data["sectors"].values():
+        for st in s["st"]:
+            known[s["d"]] |= set(st["p"]) | set(st.get("f", []))
+        if s["own"]:
+            pages[s["d"]].add(s["page"])
+    missing_pdfs = [d for d in pages if not guide_path(d).exists()]
+    if missing_pdfs:
+        pytest.skip(f"PDFs not downloaded for {sorted(missing_pdfs)}")
+    lost = []
+    for dept, dept_pages in sorted(pages.items()):
+        doc = fitz.open(guide_path(dept))
+        for page in sorted(dept_pages):
+            lost += [(dept, page, p) for p in sector_section_phones(doc[page - 1]) if p not in known[dept]]
+    assert lost == []
