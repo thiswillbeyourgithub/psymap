@@ -221,6 +221,19 @@ test("searchStructures by sector code", () => {
   assert.ok(searchStructures(idx, "75g1").sectors.includes("75G16"));
 });
 
+test("searchStructures by sector code without department", () => {
+  // "g18": the 18th adult sector of every department that has one.
+  assert.deepEqual(searchStructures(idx, "g18").sectors, ["75G18", "78G18", "92G18", "93G18"]);
+  // A joint sector is found by either of its numbers.
+  assert.ok(searchStructures(idx, "g06").sectors.includes("75G05-06"));
+  assert.deepEqual(searchStructures(idx, " I 05 ").sectors, searchStructures(idx, "i05").sectors);
+  // A suffixed code counts as its number.
+  assert.ok(searchStructures(idx, "g05").sectors.includes("95G05-A"));
+  // One digit or a lone letter is not a code yet: structure search.
+  assert.deepEqual(searchStructures(idx, "g1").sectors, []);
+  assert.deepEqual(searchStructures(idx, "g").sectors, []);
+});
+
 test("searchStructures by name, acronym and meaning", () => {
   assert.equal(names("cmp javel")[0], "CMP Javel");
   assert.equal(names("CATTP rochefort")[0], "CATTP Rochefort");

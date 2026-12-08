@@ -22,7 +22,7 @@ Tapez une adresse, une rue ou une commune, par exemple :
 - `saint ou` : saisie partielle, avec des propositions de communes ;
 - `vincenes` : faute de frappe, avec « Vouliez-vous dire : Vincennes » ;
 - `Paris 15e` : les secteurs de l'arrondissement (le secteur dépend alors de la rue) ;
-- `75G16` ou `75g02` : la fiche du secteur (un secteur commun comme 75G01-02 est trouvé par chacun de ses codes) ;
+- `75G16` ou `75g02` : la fiche du secteur (un secteur commun comme 75G01-02 est trouvé par chacun de ses codes). Sans département, `g18` ou `i05` donne ce secteur dans chaque département ;
 - `cmp javel`, `cattp rochefort`, `hopital de jour` : les structures dont le nom contient ces mots. Les sigles courants sont reconnus dans les deux sens : `centre medico psychologique artemisia` trouve « CMP Artemisia », et `hdj` trouve les « Hôpital de jour ».
 - `cmp amsterdam` : à Paris, le nom donné à une structure par le guide du GHU Paris, quand le guide Psycom l'appelle seulement « CMP » (voir « Noms du guide GHU Paris »).
 

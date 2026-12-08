@@ -837,8 +837,31 @@ function sectorCodes(code) {
   return m ? [c, m[1] + m[2], m[1] + m[3]] : [c];
 }
 
-// A typed sector code: "75G16", "75 g 16", "75g1" (prefix), "95g05-a".
-const SECTOR_QUERY_RE = /^(\d\d)\s*([gi])\s*(\d{0,2}(?:-[a-z0-9]+)?)$/i;
+// A typed sector code: "75G16", "75 g 16", "75g1" (prefix), "95g05-a", or
+// without department "g18" (every department's 18th adult sector).
+const SECTOR_QUERY_RE = /^(\d\d)?\s*([gi])\s*(\d{0,2}(?:-[a-z0-9]+)?)$/i;
+
+/**
+ * Sectors whose code matches a typed code, in data order (by department).
+ *
+ * With a department the typed code is a prefix: "75g1" -> 75G10 to 75G19.
+ * Without one it needs both digits and matches the number exactly, in every
+ * department: "g18" -> 75G17-18, 78G18, 91G18, 92G18... but not 91G01 for
+ * "g1", which would list a hundred sectors while "g18" is being typed. A
+ * suffixed code counts as its number: "g05" also gives 95G05-A.
+ * @param {object} data from parseDataJsonl
+ * @param {string[]} m match of SECTOR_QUERY_RE
+ * @returns {string[] | null} codes, null when the input is not a sector code
+ *   ("g", "g1": left to the structure search)
+ */
+function sectorQuery(data, m) {
+  const [, dept, letter, rest] = m;
+  const q = (letter + rest).toLowerCase();
+  if (dept) return Object.keys(data.sectors).filter((code) => sectorCodes(code).some((c) => c.startsWith(dept + q)));
+  if (!/^\d\d/.test(rest)) return null;
+  const hit = (c) => c.slice(2) === q || c.slice(2).startsWith(q + "-");
+  return Object.keys(data.sectors).filter((code) => sectorCodes(code).some(hit));
+}
 
 /**
  * Sectors whose code is typed, and structures whose name, site or acronyms
@@ -860,11 +883,8 @@ const SECTOR_QUERY_RE = /^(\d\d)\s*([gi])\s*(\d{0,2}(?:-[a-z0-9]+)?)$/i;
  */
 export function searchStructures(idx, raw, limit = 8) {
   const m = raw.trim().match(SECTOR_QUERY_RE);
-  if (m) {
-    const q = (m[1] + m[2] + m[3]).toLowerCase();
-    const sectors = Object.keys(idx.data.sectors).filter((code) => sectorCodes(code).some((c) => c.startsWith(q)));
-    return { sectors, structures: [], more: 0 };
-  }
+  const sectors = m && sectorQuery(idx.data, m);
+  if (sectors) return { sectors, structures: [], more: 0 };
   const toks = norm(raw).split(" ").filter((t) => t && !STOPWORDS.has(t));
   if (!toks.length) return { sectors: [], structures: [], more: 0 };
   const found = new Map();
