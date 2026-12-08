@@ -528,7 +528,15 @@ function loadHash() {
 // adaptiveDebounce); Enter searches at once.
 const typed = adaptiveDebounce(() => input.value !== shown && render());
 input.addEventListener("input", typed);
-$("#f").addEventListener("submit", () => (adv.on ? advTyped : typed).flush());
+// Enter is caught as a key, not as the form "submit" event: the form has
+// several text fields (advanced search) and no submit button, so browsers
+// never submit it implicitly. The autocomplete fields handle Enter
+// themselves (autocomplete), the number field ends the advanced search.
+$("#f").addEventListener("keydown", (e) => {
+  if (e.key !== "Enter" || !e.target.matches("#q, #f-number")) return;
+  e.preventDefault();
+  (adv.on ? advTyped : typed).flush();
+});
 // Print selection. The checkbox toggles a structure; shift+click on the print
 // button or anywhere on the structure (except links) toggles it too, so
 // several structures can be gathered quickly with the mouse. A plain click on
