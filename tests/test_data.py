@@ -232,3 +232,35 @@ def test_every_sector_is_used(data: dict) -> None:
     used = {c for s in data["streets"] for c in (s[STREET_ADULT], s[STREET_CHILD])}
     used |= {x for c in data["communes"] for p in c["parts"] for x in (p["a"], p["c"])}
     assert set(data["sectors"]) - used == set()
+
+
+def find_units(data: dict, dept: str, name: str) -> list[dict]:
+    """Units of a department whose (single) structure has this exact name."""
+    return [u for u in data["units"] if u["d"] == dept and u["st"][0]["n"] == name]
+
+
+def test_units_are_well_formed(data: dict) -> None:
+    """Every unit (intersector, non-sectorized or emergency structure) has a
+    category, a source page, one named structure with a postcode in its
+    address, and only references sectors that exist (the app looks them up
+    to list the unit on the matching sector cards)."""
+    assert data["units"]
+    for u in data["units"]:
+        assert u["cat"] in {"inter", "nonsect", "urg"}, u
+        assert u["d"] in data["guides"] and isinstance(u["page"], int) and u["page"] > 0, u
+        assert len(u["st"]) == 1 and u["st"][0]["n"], u
+        assert re.search(r"\b\d{5}\b", u["st"][0]["a"]), u
+        assert u.get("age", "") in {"", "a", "c", "y"}, u
+        for code in u.get("s", []) + u.get("z", []):
+            assert code in data["sectors"], (code, u["st"][0]["n"])
+
+
+def test_known_units(data: dict) -> None:
+    """Units checked by hand in the guides."""
+    # 95 guide p55: the CMP of the Pontoise intersector serves 95G01 and 95G02.
+    (cmp,) = find_units(data, "95", "CMP - HÔPITAL NOVO SITE DE PONTOISE")
+    assert cmp["cat"] == "inter" and cmp["s"] == ["95G01", "95G02"]
+    # 75 guide p129: a sectorized emergency service, about the whole
+    # department, so without the zone of the previous page.
+    (emapsy,) = find_units(data, "75", "Équipe mobile et d’accueil psychiatrique (EMAPSY)")
+    assert emapsy["cat"] == "urg" and emapsy["s"] == ["75G01-02"] and "z" not in emapsy

@@ -63,13 +63,6 @@ SECTION_RES: list[tuple[re.Pattern, str | None]] = [
 # Sections whose structures become units. "sect" blocks are sector_parser's.
 KEPT_SECTIONS = ("inter", "nonsect", "urg")
 
-# Category labels shown by the web app.
-SECTION_LABELS = {
-    "inter": "Intersectoriel",
-    "nonsect": "Non sectorisé",
-    "urg": "Urgences",
-}
-
 # Sub-category headers of the non-sectorized lists: "OFFRE DE SOINS",
 # "Offre d’accompagnements", "ENTRAIDE", and the 94 guide bullets
 # "••services d’accompagnements", "••scolarité, formation".
@@ -130,7 +123,7 @@ class Unit:
     page : int
         1-based physical PDF page.
     section : str
-        "inter", "nonsect" or "urg" (see `SECTION_LABELS`).
+        "inter", "nonsect" or "urg" (labels in web/common.js UNIT_LABELS).
     sub : str
         Sub-category as printed ("Offre de soins"), or "".
     age : str
@@ -216,12 +209,35 @@ def is_sub(line: str) -> bool:
 
 def clean_sub(line: str) -> str:
     """
-    Sub-category label as shown: "••services d’accompagnements" ->
-    "Services d’accompagnements", "OFFRE DE SOINS" -> "Offre de soins".
+    Sub-category label as shown.
+
+    Bullets are dropped and upper case is lowered: "••services
+    d’accompagnements" -> "Services d’accompagnements", "OFFRE DE SOINS" ->
+    "Offre de soins". The place that ends the emergency headers is dropped
+    too, since lowering "À PARIS" would lose the capital and the department
+    is known anyway: "SERVICES D’URGENCES NON SECTORISÉS À PARIS" ->
+    "Services d’urgences non sectorisés", "Structures répondant aux urgences
+    psychiatriques pour l’ensemble du Val-d’Oise" -> "Structures répondant
+    aux urgences psychiatriques pour tout le département".
+
+    Examples
+    --------
+    >>> clean_sub("ACCUEIL DES URGENCES PSYCHIATRIQUES PÉDIATRIQUES EN SEINE-ET-MARNE")
+    'Accueil des urgences psychiatriques pédiatriques'
+    >>> clean_sub("STRUCTURES RÉPONDANT AUX URGENCES POUR L’ENSEMBLE DU DÉPARTEMENT DE PARIS")
+    'Structures répondant aux urgences pour tout le département'
+    >>> clean_sub("Structures répondant aux urgences pour l’ensemble du Val-d’Oise")
+    'Structures répondant aux urgences pour tout le département'
     """
     text = line.lstrip("•").strip()
     if text.isupper():
         text = text.lower()
+    # Case-insensitive here only: the text may have been lowered above.
+    if re.match(URG_SUB_RE.pattern, text, re.IGNORECASE):
+        whole = re.search(r"\s+pour l.ensemble\b", text, re.IGNORECASE)
+        text = re.sub(r"\s+(pour l.ensemble|à|en|dans l[ea’']?)\s.*$", "", text, flags=re.IGNORECASE)
+        if whole:
+            text += " pour tout le département"
     return text[:1].upper() + text[1:]
 
 
@@ -362,9 +378,10 @@ def parse_units(doc: fitz.Document) -> list[Unit]:
             is_header, new = section_of(ln)
             if is_header:
                 flush(trailing_strong=True)
-                if new == "sect" and section != "sect":
+                if (new == "sect" and section != "sect") or new == "urg":
                     # Sector blocks after the lists of the previous zone:
-                    # a new zone starts.
+                    # a new zone starts. The emergency pages are about the
+                    # whole department: no zone.
                     zone = []
                 if new != section or new is None:
                     sub = ""

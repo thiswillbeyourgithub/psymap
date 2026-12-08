@@ -73,6 +73,21 @@ stay small because the whole file is loaded by the browser:
           ]
         }
       },
+      "units": [                             # see unit_parser.py
+        # intersector ("inter"), non-sectorized ("nonsect") and emergency
+        # ("urg") units of the zone pages, deduplicated per guide
+        {"d": "95", "page": 55, "cat": "inter",
+         "st": [{"n": "CMP - HÔPITAL NOVO SITE DE PONTOISE", ...}],
+                                             # one structure, same keys as
+                                             # in sectors (a list so the app
+                                             # reads both the same way)
+         # optional keys, omitted when empty: "sub" sub-category as printed
+         # ("Offre de soins"), "age" ("a" adults, "c" children, "y" 12-25
+         # ans), "s" keys of the sectors served (from the "Secteurs ..."
+         # tags), "z" keys of the sectors of the zone de proximité the unit
+         # is listed in
+         "s": ["95G01", "95G02"], "z": ["95G01", "95G02"]}
+      ],
       "communes": [
         {"d": "93", "name": "Saint-Denis", "insee": "93066", "cp": ["93200"],
          "alias": ["Pierrefitte-sur-Seine"], # other names typed by users
@@ -127,7 +142,8 @@ from datafile import write_data  # noqa: E402
 from communes import match_commune, normalize_name, parse_qualifier, split_part  # noqa: E402
 from index_parser import IndexRow, parse_index  # noqa: E402
 from pdf_layout import footer_page_offset  # noqa: E402
-from sector_parser import SectorInfo, Structure, parse_sector, scan_headings  # noqa: E402
+from sector_parser import SectorInfo, Structure, codes_overlap, parse_sector, scan_headings  # noqa: E402
+from unit_parser import Unit, parse_units  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 PDF_DIR = ROOT / "data" / "psycom-guides-sante-mentale"
@@ -504,6 +520,86 @@ def sector_entry(info: SectorInfo, dept: str) -> dict:
     }
 
 
+def sector_keys(codes: list[str], keys: list[str]) -> list[str]:
+    """
+    Data file keys of the sectors a list of guide codes stands for.
+
+    The guides write "75G05" in an intersector tag where the data file key
+    is the merged sector "75G05-06" (and the other way round), so codes are
+    matched by overlap, not equality.
+
+    Parameters
+    ----------
+    codes : list[str]
+        Codes read in the guide, e.g. ["75G05", "75G07"].
+    keys : list[str]
+        Keys of the data file sectors of the same department.
+
+    Returns
+    -------
+    list[str]
+        Matching keys, sorted, e.g. ["75G05-06", "75G07"].
+
+    Examples
+    --------
+    >>> sector_keys(["75G05", "75G07"], ["75G05-06", "75G07", "75G08-09"])
+    ['75G05-06', '75G07']
+    """
+    return sorted(k for k in keys if codes_overlap([k], codes))
+
+
+def unit_entries(units: list[Unit], dept: str, keys: list[str]) -> list[dict]:
+    """
+    Serialize the units of a guide for the data file, deduplicated.
+
+    A guide lists the same unit in several places: an intersector CMP in
+    each zone it serves, an emergency service on the adult and the child
+    pages. Units with the same category, name, address and phones become
+    one entry whose served sectors and zones are the union of all, and
+    whose age is dropped when the copies disagree (it serves both).
+
+    Parameters
+    ----------
+    units : list[Unit]
+        Units of one guide, from parse_units.
+    dept : str
+        Department of the guide.
+    keys : list[str]
+        Keys of the data file sectors of that department (see sector_keys).
+
+    Returns
+    -------
+    list[dict]
+        Unit entries (see the module docstring), in page order.
+    """
+    merged: dict[tuple, dict] = {}
+    for u in units:
+        s = u.structure
+        key = (u.section, s.name, s.address, tuple(s.phones))
+        served = sector_keys(s.owners, keys)
+        zone = sector_keys(u.zone, keys)
+        entry = merged.get(key)
+        if entry is None:
+            merged[key] = {
+                "d": dept,
+                "page": u.page,
+                "cat": u.section,
+                "sub": u.sub,
+                "age": u.age,
+                "s": served,
+                "z": zone,
+                "st": [structure_entry(s)],
+            }
+            continue
+        if entry["age"] != u.age:
+            entry["age"] = ""
+        entry["s"] = sorted(set(entry["s"]) | set(served))
+        entry["z"] = sorted(set(entry["z"]) | set(zone))
+    # Empty optional keys are dropped, as in structure_entry, to keep the
+    # file small.
+    return [{k: v for k, v in e.items() if v or k in ("d", "page", "cat", "st")} for e in merged.values()]
+
+
 class CommuneTable:
     """
     The list of communes of the data file, with lookups by INSEE code.
@@ -608,6 +704,7 @@ def build() -> None:
     official = load_communes()
     table = CommuneTable(official)
     sectors: dict[str, dict] = {}
+    units: list[dict] = []
     streets: list[list] = []
     guides: dict[str, dict] = {}
     for dept, meta in GUIDES.items():
@@ -631,6 +728,12 @@ def build() -> None:
                 logger.warning(f"{dept}: no block found for sector {code}")
                 continue
             sectors[code] = sector_entry(info, dept)
+
+        # After the sectors: units refer to them by data file key.
+        dept_keys = [k for k, v in sectors.items() if v["d"] == dept]
+        dept_units = unit_entries(parse_units(doc), dept, dept_keys)
+        units += dept_units
+        logger.info(f"{dept}: {len(dept_units)} intersector, non-sectorized and emergency units")
 
         for r in rows:
             if r.kind == "commune":
@@ -670,12 +773,13 @@ def build() -> None:
         "guides": guides,
         "cpoa": CPOA,
         "sectors": dict(sorted(sectors.items())),
+        "units": units,
         "communes": table.entries,
         "streets": streets,
     }
     write_data(data, OUT_FILE)
     logger.info(
-        f"wrote {OUT_FILE} ({OUT_FILE.stat().st_size // 1024} KiB): {len(sectors)} sectors, "
+        f"wrote {OUT_FILE} ({OUT_FILE.stat().st_size // 1024} KiB): {len(sectors)} sectors, {len(units)} units, "
         f"{len(table.entries)} communes, {len(streets)} streets"
     )
 

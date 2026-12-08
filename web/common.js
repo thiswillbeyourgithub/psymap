@@ -12,14 +12,15 @@
  * read_data in parser/datafile.py: both must stay in sync.
  * @param {string} text file content
  * @returns {{generated: string, guides: object, cpoa: object,
- *   sectors: Object<string, object>, communes: object[], streets: Array[]}}
+ *   sectors: Object<string, object>, communes: object[], streets: Array[],
+ *   units: object[]}}
  * @example parseDataJsonl('{"t":"meta","generated":"2026-12-02","guides":{},"cpoa":{}}\n' +
  *   '{"t":"sector","code":"75G01","d":"75"}')
- *   // {sectors: {"75G01": {d: "75"}}, communes: [], streets: [],
+ *   // {sectors: {"75G01": {d: "75"}}, communes: [], streets: [], units: [],
  *   //  generated: "2026-12-02", guides: {}, cpoa: {}}
  */
 export function parseDataJsonl(text) {
-  const data = { sectors: {}, communes: [], streets: [] };
+  const data = { sectors: {}, communes: [], streets: [], units: [] };
   for (const line of text.split("\n")) {
     if (!line) continue;
     const { t, ...rec } = JSON.parse(line);
@@ -29,6 +30,8 @@ export function parseDataJsonl(text) {
       data.sectors[code] = sector;
     } else if (t === "commune") data.communes.push(rec);
     else if (t === "street") data.streets.push(rec.r);
+    // Units keep the file order: their index j is their code "U<j>".
+    else if (t === "unit") data.units.push(rec);
     else throw new Error(`unknown record type ${t} in data.jsonl`);
   }
   return data;

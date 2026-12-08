@@ -7,11 +7,13 @@ Psycom PDFs. It is JSON Lines, one record per line, each with a type `t`:
 
     {"t": "meta", "generated": "2026-12-02", "guides": {...}, "cpoa": {...}}
     {"t": "sector", "code": "75G04", "d": "75", "page": 135, "att": ..., ...}
+    {"t": "unit", "d": "95", "page": 55, "cat": "inter", "s": [...], "st": [...]}
     {"t": "commune", "d": "93", "name": "Saint-Denis", ...}
     {"t": "street", "r": ["Abbé Groult rue", 14, "1-49", [[1, 1, 49]], "75G16", "75I07", 247]}
 
 Reading it back gives the dict documented in the header of build_data.py
-(`{"generated", "guides", "cpoa", "sectors", "communes", "streets"}`), which
+(`{"generated", "guides", "cpoa", "sectors", "units", "communes",
+"streets"}`), which
 is what the parsers' tests and the web app work with. Line order matters for
 one thing only: a street refers to its commune by index, i.e. by the rank of
 its line among the commune lines.
@@ -33,6 +35,8 @@ def _records(data: dict) -> Iterator[dict]:
     yield {"t": "meta", "generated": data["generated"], "guides": data["guides"], "cpoa": data["cpoa"]}
     for code, sector in data["sectors"].items():
         yield {"t": "sector", "code": code, **sector}
+    for unit in data["units"]:
+        yield {"t": "unit", **unit}
     for commune in data["communes"]:
         yield {"t": "commune", **commune}
     for street in data["streets"]:
@@ -48,8 +52,8 @@ def write_data(data: dict, path: Path) -> None:
     Parameters
     ----------
     data : dict
-        Dict with the keys generated, guides, cpoa, sectors, communes,
-        streets (see build_data.py).
+        Dict with the keys generated, guides, cpoa, sectors, units,
+        communes, streets (see build_data.py).
     path : Path
         Output file, usually web/data.jsonl.
     """
@@ -77,14 +81,15 @@ def read_data(path: Path) -> dict:
     --------
     >>> import tempfile
     >>> d = {"generated": "2026-12-02", "guides": {}, "cpoa": {},
-    ...      "sectors": {"75G01": {"d": "75"}}, "communes": [{"name": "X"}],
+    ...      "sectors": {"75G01": {"d": "75"}}, "units": [{"d": "75", "cat": "urg"}],
+    ...      "communes": [{"name": "X"}],
     ...      "streets": [["A rue", 0, "", [], "75G01", "75I01", 3]]}
     >>> p = Path(tempfile.mkdtemp()) / "d.jsonl"
     >>> write_data(d, p)
     >>> read_data(p) == d
     True
     """
-    data: dict = {"sectors": {}, "communes": [], "streets": []}
+    data: dict = {"sectors": {}, "units": [], "communes": [], "streets": []}
     for line in path.read_text(encoding="utf-8").splitlines():
         if not line:
             continue
@@ -94,6 +99,8 @@ def read_data(path: Path) -> dict:
             data.update(rec)
         elif kind == "sector":
             data["sectors"][rec.pop("code")] = rec
+        elif kind == "unit":
+            data["units"].append(rec)
         elif kind == "commune":
             data["communes"].append(rec)
         elif kind == "street":
