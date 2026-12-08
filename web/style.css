@@ -286,6 +286,18 @@ a { color: var(--accent-text); }
 .fax, .snote { color: var(--muted); }
 .snote { font-style: italic; }
 .mail a { overflow-wrap: anywhere; }
+/* Where a structure is listed (sectors, unit lists): one line each. The
+   category of a unit (app.js unitsHtml, common.js unitLabel) is a framed
+   label, so an intersector or emergency structure never passes for one of
+   the sector's own structures. */
+.stb .note { display: block; }
+.stb .ulabel {
+  display: table; /* own line, as wide as its text */
+  margin-top: 0.2rem;
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--accent-soft);
+  border-radius: 0.3rem;
+}
 .tel {
   display: inline-block;
   margin: 0.15rem 0.4rem 0 0;

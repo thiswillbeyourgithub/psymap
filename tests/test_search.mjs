@@ -11,7 +11,7 @@ import { readFileSync } from "node:fs";
 import { parseDataJsonl } from "../web/common.js";
 import {
   buildIndex, search, norm, numberStatus, communeSectorSummary,
-  communeCompletions, streetCompletions, searchFields, ALL_PARIS, searchStructures, structureWords,
+  communeCompletions, streetCompletions, searchFields, ALL_PARIS, searchStructures, structureWords, unitIndex,
 } from "../web/search.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
@@ -222,8 +222,32 @@ test("searchStructures by name, acronym and meaning", () => {
 });
 
 test("searchStructures groups a structure shared by sectors", () => {
+  // Printed in the blocks of 95G01 and 95G02, and in the intersector list
+  // of the 95 guide (a unit, code "U<j>").
   const r = searchStructures(idx, "urgences psychiatriques pontoise").structures[0];
-  assert.deepEqual(r.hits.map((h) => h.code), ["95G01", "95G02"]);
+  assert.equal(r.name, "URGENCES PSYCHIATRIQUES - HÔPITAL NOVO SITE DE PONTOISE");
+  const codes = r.hits.map((h) => h.code);
+  assert.deepEqual(codes.slice(0, 2), ["95G01", "95G02"]);
+  assert.equal(codes.length, 3);
+  assert.equal(data.units[+codes[2].slice(1)].cat, "inter");
+});
+
+test("searchStructures finds units by name and by list heading", () => {
+  // An emergency service listed only on the emergency pages of the guide.
+  const r = searchStructures(idx, "sau necker").structures[0];
+  assert.equal(r.name, "SAU Hôpital Necker");
+  assert.equal(data.units[+r.hits[0].code.slice(1)].cat, "urg");
+  // "pédiatriques" is only in the heading of its list.
+  assert.equal(names("pediatriques necker")[0], "SAU Hôpital Necker");
+});
+
+test("unitIndex ties units to sectors, zones and departments", () => {
+  const u = unitIndex({ units: [{ d: "95", s: ["95G01"], z: ["95G01", "95I05"] }, { d: "95" }] });
+  assert.deepEqual([...u.bySector], [["95G01", [{ j: 0, rel: "s" }]], ["95I05", [{ j: 0, rel: "z" }]]]);
+  assert.deepEqual([...u.byDept], [["95", [1]]]);
+  // Real data: the Pontoise intersector CMP is listed for 95G01.
+  const cmp = idx.bySector.get("95G01").map(({ j }) => data.units[j].st[0].n);
+  assert.ok(cmp.includes("CMP - HÔPITAL NOVO SITE DE PONTOISE"));
 });
 
 test("searchStructures ignores addresses", () => {

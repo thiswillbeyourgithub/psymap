@@ -144,7 +144,7 @@ export function cpoaHtml(data, reason) {
 }
 
 /**
- * A structure of a sector, with readable keys and every optional field
+ * A structure of a sector or a unit (see `holder`), with readable keys and every optional field
  * present (data.jsonl omits the empty ones to stay small, see the
  * docstring of parser/build_data.py).
  *
@@ -153,7 +153,7 @@ export function cpoaHtml(data, reason) {
  * Millon / 3-5, rue Eugène Millon", then "CMP Vaugirard", "CMP Javel" with
  * one phone each. The parser gives each of them the address and the name of
  * the site, so a structure printed alone keeps its address.
- * @param {object} sector data.sectors[code]
+ * @param {object} sector data.sectors[code], or a unit data.units[j]
  * @param {number} i index in sector.st
  * @returns {{name: string, site: string|null, addr: string, phones: string[],
  *   fax: string[], emails: string[], note: string}}
@@ -191,17 +191,91 @@ export function extrasHtml(x) {
 }
 
 /**
- * Selection keys of structures for the print page: "<sector code>:<index in
- * sector.st>", e.g. "75G16:1". Sector codes never contain ":" ("75G01-02",
- * "75I09-Sud", "95G05-A").
+ * Selection keys of structures for the print page: "<holder code>:<index in
+ * holder.st>", e.g. "75G16:1" or "U12:0" (see `holder`). Sector codes never
+ * contain ":" ("75G01-02", "75I09-Sud", "95G05-A").
  */
 export const structureKey = (code, i) => `${code}:${i}`;
+
+/**
+ * Identity of a structure across holders: the same CMP printed in the
+ * blocks of sectors 75G20 and 75G21, or both in a sector block and in the
+ * intersector list, has the same name, address and phones. Used to merge
+ * search results and to avoid listing a unit twice on a sector card.
+ * @param {ReturnType<typeof structure>} x
+ * @returns {string} e.g. "CMP Javel|3-5, rue Eugène Millon, 75015 Paris|01 45 65 61 11"
+ */
+export const structureId = (x) => [x.name, x.addr, ...x.phones].join("|");
+
+/**
+ * Labels of the unit categories (data.units[j].cat, see
+ * parser/unit_parser.py): structures listed in the guides outside the sector
+ * blocks.
+ */
+export const UNIT_LABELS = {
+  inter: "Intersectoriel",
+  nonsect: "Non sectorisé",
+  urg: "Urgences",
+};
+
+/**
+ * Code of a unit, used wherever a sector code is (selection keys, search
+ * hits): "U" and its index in data.units. Sector codes start with the
+ * department number, so they never start with "U".
+ * @param {number} j index in data.units
+ * @returns {string} e.g. "U12"
+ */
+export const unitCode = (j) => `U${j}`;
+
+/**
+ * The record holding the structures of a code: a sector (data.sectors) or
+ * a unit (data.units, code "U<j>"). Both have `d`, `page` and `st`, so
+ * `structure(holder(data, code), i)` works for either.
+ * @param {object} data parsed data
+ * @param {string} code "75G16" or "U12"
+ * @returns {object|undefined} undefined for an unknown code
+ */
+export const holder = (data, code) => (code.startsWith("U") ? data.units[+code.slice(1)] : data.sectors[code]);
+
+/**
+ * Adult ("a") or child ("c") sector, from the letter of its code: G for
+ * "général" (adults), I for "infanto-juvénile".
+ * @param {string} code e.g. "75G16" -> "a", "75I07" -> "c"
+ * @returns {"a"|"c"}
+ */
+export const sectorKind = (code) => (/^\d\dI/i.test(code) ? "c" : "a");
+
+/**
+ * Ages a unit takes: its `age` when the guide prints it ("a" adults, "c"
+ * children, "y" both), else the kinds of the sectors it serves, else both.
+ * @param {object} unit data.units[j]
+ * @returns {Array<"a"|"c">} e.g. {age: "y"} -> ["a", "c"],
+ *   {s: ["95G01", "95G02"]} -> ["a"], {} -> ["a", "c"]
+ */
+export function unitKinds(unit) {
+  if (unit.age === "a" || unit.age === "c") return [unit.age];
+  if (unit.age === "y" || !unit.s?.length) return ["a", "c"];
+  return [...new Set(unit.s.map(sectorKind))].sort();
+}
+
+/**
+ * One line describing a unit: its category, the sectors it serves and the
+ * heading of its list in the guide, so a unit never passes for a sector
+ * structure.
+ * @param {object} unit data.units[j]
+ * @returns {string} plain text, e.g. "Intersectoriel, secteurs 95G01, 95G02"
+ *   or "Urgences (Accueil des urgences psychiatriques pédiatriques)"
+ */
+export function unitLabel(unit) {
+  const s = unit.s?.length ? `, secteur${unit.s.length > 1 ? "s" : ""} ${unit.s.join(", ")}` : "";
+  return `${UNIT_LABELS[unit.cat]}${s}${unit.sub ? ` (${unit.sub})` : ""}`;
+}
 
 /**
  * Parse selection keys back, dropping unknown ones (a link made with an
  * older data file).
  * @param {object} data parsed data
- * @param {string[]} keys e.g. ["75G16:1", "75I07:0"]
+ * @param {string[]} keys e.g. ["75G16:1", "75I07:0", "U12:0"]
  * @returns {Array<{key: string, code: string, i: number}>}
  */
 export function parseKeys(data, keys) {
@@ -210,7 +284,7 @@ export function parseKeys(data, keys) {
     const k = key.lastIndexOf(":");
     const code = key.slice(0, k);
     const i = parseInt(key.slice(k + 1), 10);
-    if (data.sectors[code] && data.sectors[code].st[i]) out.push({ key, code, i });
+    if (holder(data, code)?.st[i]) out.push({ key, code, i });
   }
   return out;
 }

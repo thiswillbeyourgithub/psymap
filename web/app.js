@@ -13,7 +13,10 @@ import {
   buildIndex, search, communeSectorSummary, norm,
   communeCompletions, streetCompletions, searchFields, searchStructures,
 } from "./search.js";
-import { esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, structureKey, loadData, LOAD_ERROR, injectAnalytics, showVersion, adaptiveDebounce } from "./common.js";
+import {
+  esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, structureKey, structureId, holder, sectorKind, unitCode, unitKinds, unitLabel,
+  loadData, LOAD_ERROR, injectAnalytics, showVersion, adaptiveDebounce,
+} from "./common.js";
 
 const GEOCODER = "https://data.geopf.fr/geocodage/search";
 const $ = (sel) => document.querySelector(sel);
@@ -36,27 +39,23 @@ const AGES_KEY = "psymap.ages";
 const AGES = ["both", "a", "c"];
 let ages = AGES.includes(localStorage.getItem(AGES_KEY)) ? localStorage.getItem(AGES_KEY) : "both";
 
-/**
- * Adult ("a") or child ("c") sector, from the letter of its code: G for
- * "général" (adults), I for "infanto-juvénile".
- * @param {string} code e.g. "75G16" -> "a", "75I07" -> "c"
- * @returns {"a"|"c"}
- */
-const sectorKind = (code) => (/^\d\dI/i.test(code) ? "c" : "a");
-/** Whether the age selector shows sectors of this kind. */
+/** Whether the age selector shows sectors of this kind ("a" or "c"). */
 const showKind = (kind) => ages === "both" || ages === kind;
+/** Whether the age selector shows a search hit: a sector structure by the
+ * letter of its sector code, a unit ("U<j>") by the ages it takes. */
+const showHit = (code) => (code.startsWith("U") ? unitKinds(holder(idx.data, code)).some(showKind) : showKind(sectorKind(code)));
 
 const PRINTER_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>`;
 
 /** Guide page link (common.js pdfLink bound to the loaded data). */
 const srcLink = (dept, page, what) => pdfLink(idx.data, dept, page, what);
 
-/** Card of one sector: code, attachment, structures with phones, source. */
 /**
  * One structure: a checkbox to add it to the print selection, its details,
  * and a print button (see the click handler for shift+click). Shared by the
  * sector cards and the structure search results.
- * @param {string} code sector code holding the structure
+ * @param {string} code code of the sector or unit holding the structure
+ *   (common.js holder)
  * @param {object} x `structure(sector, i)` plus its index `i`
  * @param {string} extra HTML appended to the details (sector codes in the
  *   structure search results)
@@ -85,14 +84,20 @@ function structuresHtml(r) {
   const cards = r.sectors.map((code) => sectorHtml(code, sectorKind(code)));
   // Structures keep only the sectors of the selected ages; one shared by
   // adult and child sectors stays if either is selected.
-  const shown = r.structures
-    .map((x) => ({ ...x, hits: x.hits.filter((h) => showKind(sectorKind(h.code))) }))
-    .filter((x) => x.hits.length);
+  const shown = r.structures.map((x) => ({ ...x, hits: x.hits.filter((h) => showHit(h.code)) })).filter((x) => x.hits.length);
   if (!shown.length) return cards.join("");
   const items = shown.map(({ hits }) => {
     const { code, i } = hits[0];
-    const codes = hits.map((h) => h.code).join(", ");
-    return structureLi(code, { i, ...structure(idx.data.sectors[code], i) }, `<span class="note">Secteur${hits.length > 1 ? "s" : ""} ${esc(codes)}</span>`);
+    // Where the structure is listed: its sectors, then its unit lists
+    // labeled by category, e.g. "Secteurs 95G01, 95G02" and
+    // "Intersectoriel, secteurs 95G01, 95G02".
+    // Unit labels are framed like on the sector cards (unitsHtml).
+    const sectors = hits.filter((h) => !h.code.startsWith("U")).map((h) => h.code);
+    const units = [...new Set(hits.filter((h) => h.code.startsWith("U")).map((h) => unitLabel(holder(idx.data, h.code))))];
+    const extra =
+      (sectors.length ? `<span class="note">Secteur${sectors.length > 1 ? "s" : ""} ${esc(sectors.join(", "))}</span>` : "") +
+      units.map((n) => `<span class="note ulabel">${esc(n)}</span>`).join("");
+    return structureLi(code, { i, ...structure(holder(idx.data, code), i) }, extra);
   });
   const more = r.more ? `<p class="small">… ${r.more} autre(s) structure(s) : précisez la recherche.</p>` : "";
   return cards.join("") + `<div class="sector"><div class="sh"><b>Structures correspondantes</b></div><ul class="st">${items.join("")}</ul>${more}</div>`;
@@ -116,10 +121,58 @@ function sectorHtml(code, kind) {
     ${s.att ? `<div class="att">${esc(s.att)}</div>` : ""}
     <ul class="st">${main.map(st).join("")}</ul>
     ${rest.length ? `<details><summary>${rest.length} autre(s) structure(s)</summary><ul class="st">${rest.map(st).join("")}</ul></details>` : ""}
+    ${unitsHtml(code, kind, s)}
     ${notes.length ? `<p class="note">${notes.join(" ")}</p>` : ""}
     ${srcLink(s.d, s.page, "Fiche secteur")}
   </div>`;
 }
+
+/**
+ * Units of a sector card: the structures the guide lists outside the
+ * sector blocks (intersector, non-sectorized and emergency lists, see
+ * common.js holder) that concern this sector, in collapsed groups whose
+ * title says how they relate to it:
+ *   - the units serving this sector (`s` of the unit), by category;
+ *   - the units of its zone of proximity that serve no given sector;
+ *   - the units of the whole department (emergency services).
+ * Each unit also says its category and the sectors it serves
+ * (common.js unitLabel), and only the units of the card's age are shown
+ * (the zone of an adult sector lists child structures too).
+ * A unit also printed in the sector block (same name, address and phones)
+ * is not repeated.
+ * @param {string} code sector code
+ * @param {"a"|"c"} kind age of the card
+ * @param {object} s data.sectors[code]
+ * @returns {string} HTML, "" when no unit concerns the sector
+ */
+function unitsHtml(code, kind, s) {
+  const own = new Set(s.st.map((_, i) => structureId(structure(s, i))));
+  const rels = [...(idx.bySector.get(code) || []), ...(idx.byDept.get(s.d) || []).map((j) => ({ j, rel: "d" }))];
+  const groups = new Map(GROUPS.map((g) => [g.id, []]));
+  const seen = new Set();
+  for (const { j, rel } of rels) {
+    const u = idx.data.units[j];
+    const x = structure(u, 0);
+    const id = structureId(x);
+    if (own.has(id) || seen.has(id) || !unitKinds(u).includes(kind)) continue;
+    seen.add(id);
+    const gid = rel === "s" ? `s-${u.cat}` : rel;
+    groups.get(gid).push(structureLi(unitCode(j), { i: 0, ...x }, `<span class="note ulabel">${esc(unitLabel(u))}</span>${srcLink(u.d, u.page, "Page du guide")}`));
+  }
+  return GROUPS.filter((g) => groups.get(g.id).length)
+    .map((g) => `<details class="units"><summary>${groups.get(g.id).length} ${g.title}</summary><ul class="st">${groups.get(g.id).join("")}</ul></details>`)
+    .join("");
+}
+
+// Groups of unitsHtml, in display order: id ("s-<category>" for the units
+// serving the sector, "z" zone, "d" department) and summary after the count.
+const GROUPS = [
+  { id: "s-inter", title: "structure(s) intersectorielle(s) desservant ce secteur" },
+  { id: "s-nonsect", title: "structure(s) non sectorisée(s) desservant ce secteur" },
+  { id: "s-urg", title: "service(s) d'urgences de ce secteur" },
+  { id: "z", title: "autre(s) structure(s) de la zone de proximité (non rattachées à ce secteur)" },
+  { id: "d", title: "service(s) d'urgences et structure(s) pour tout le département" },
+];
 
 /** The two sectors of an index row or commune part, side by side. */
 const sectorsHtml = (a, c) => {

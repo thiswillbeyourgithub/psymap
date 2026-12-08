@@ -28,7 +28,7 @@
  * acronym meaning ("cmp javel", "centre medico psychologique javel").
  */
 
-import { structure } from "./common.js";
+import { structure, structureId, unitCode } from "./common.js";
 
 // Words ignored in street names: the Paris index drops them ("Abbé Groult
 // rue" for "rue de l'Abbé Groult") so users' "de la" must not count.
@@ -220,20 +220,52 @@ export function buildIndex(data) {
   for (const c of communes) {
     if (c.d === "75") parisArr.set(parseInt(c.insee.slice(3), 10), c.i);
   }
-  // Structures for searchStructures. `key` identifies a structure printed
-  // in several sector blocks (same name, address and phones).
+  // Structures for searchStructures: those of the sector blocks, then the
+  // units (one structure each, code "U<j>"). `key` identifies a structure
+  // printed in several blocks or lists (common.js structureId), so a CMP
+  // both in a sector block and in the intersector list is one result. The
+  // heading of a unit list ("Accueil des urgences psychiatriques
+  // pédiatriques") is searchable too, in `sub`: "urgences pediatriques"
+  // finds them (see searchStructures for its weight).
   const structures = [];
-  for (const [code, sector] of Object.entries(data.sectors)) {
-    sector.st.forEach((_, i) => {
-      const x = structure(sector, i);
-      structures.push({
-        code, i, name: x.name,
-        key: [x.name, x.addr, ...x.phones].join("|"),
-        words: structureWords(`${x.name} ${x.site || ""}`),
-      });
+  const add = (code, h, i, sub = "") => {
+    const x = structure(h, i);
+    structures.push({
+      code, i, name: x.name, key: structureId(x),
+      words: structureWords(`${x.name} ${x.site || ""}`),
+      sub: sub ? structureWords(sub) : null,
     });
-  }
-  return { data, streets, communes, byPostcode, parisArr, structures };
+  };
+  for (const [code, sector] of Object.entries(data.sectors)) sector.st.forEach((_, i) => add(code, sector, i));
+  data.units.forEach((u, j) => add(unitCode(j), u, 0, u.sub || ""));
+  return { data, streets, communes, byPostcode, parisArr, structures, ...unitIndex(data) };
+}
+
+/**
+ * Units to list on each sector card, by relation (see app.js sectorHtml):
+ *   - `bySector`: sector code -> [{j, rel}], rel "s" when the unit serves
+ *     the sector (intersector CMP of 95G01 and 95G02), "z" when the unit is
+ *     only in its zone of proximity (non-sectorized structures of the zone);
+ *   - `byDept`: department -> [j] of the units tied to no sector nor zone
+ *     (emergency services of the whole department).
+ * @param {object} data parsed data
+ * @returns {{bySector: Map<string, Array<{j: number, rel: "s"|"z"}>>, byDept: Map<string, number[]>}}
+ * @example unitIndex({units: [{d: "95", s: ["95G01"], z: ["95G01", "95I05"]}, {d: "95"}]})
+ *   // {bySector: Map {"95G01" => [{j: 0, rel: "s"}], "95I05" => [{j: 0, rel: "z"}]},
+ *   //  byDept: Map {"95" => [1]}}
+ */
+export function unitIndex(data) {
+  const bySector = new Map();
+  const byDept = new Map();
+  const push = (m, k, v) => (m.has(k) ? m.get(k).push(v) : m.set(k, [v]));
+  data.units.forEach((u, j) => {
+    const s = u.s || [];
+    const z = (u.z || []).filter((c) => !s.includes(c));
+    for (const code of s) push(bySector, code, { j, rel: "s" });
+    for (const code of z) push(bySector, code, { j, rel: "z" });
+    if (!s.length && !z.length) push(byDept, u.d, j);
+  });
+  return { bySector, byDept };
 }
 
 /**
@@ -794,7 +826,9 @@ const SECTOR_QUERY_RE = /^(\d\d)\s*([gi])\s*(\d{0,2}(?:-[a-z0-9]+)?)$/i;
  * hold every typed word.
  *
  * A structure printed in several sector blocks (a site shared by sectors
- * 75G20 and 75G21) is one result listing all its sectors. Results are
+ * 75G20 and 75G21) is one result listing all its sectors. Units (intersector,
+ * non-sectorized and emergency structures, see common.js holder) are hits
+ * with a code "U<j>". Results are
  * ordered by number of exactly typed words, then CMP first, then shorter
  * names first.
  * @param {object} idx from buildIndex
@@ -819,8 +853,14 @@ export function searchStructures(idx, raw, limit = 8) {
     let exact = 0;
     const ok = toks.every((t) => {
       if (st.words.has(t)) return ++exact;
+      // A word of the heading of a unit list counts half: for "urgences
+      // psychiatriques pontoise", "URGENCES PSYCHIATRIQUES - HÔPITAL NOVO"
+      // ranks before "Hôpital NOVO - Site de Pontoise" listed under
+      // "Structures répondant aux urgences psychiatriques".
+      if (st.sub?.has(t)) return (exact += 0.5);
       // Prefixes from 2 letters ("hop" for hopital), not single letters.
-      return t.length > 1 && [...st.words].some((w) => w.startsWith(t));
+      const pre = (w) => w.startsWith(t);
+      return t.length > 1 && ([...st.words].some(pre) || (st.sub !== null && [...st.sub].some(pre)));
     });
     if (!ok) continue;
     const prev = found.get(st.key);

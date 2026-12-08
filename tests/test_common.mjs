@@ -6,7 +6,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, adaptiveDebounce } from "../web/common.js";
+import {
+  esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, adaptiveDebounce,
+  holder, unitCode, sectorKind, unitKinds, unitLabel, structureId,
+} from "../web/common.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
 
@@ -62,11 +65,43 @@ test("some structures of the real data have fax and emails", () => {
 });
 
 test("structureKey and parseKeys round trip, unknown keys dropped", () => {
-  const keys = [structureKey("75G16", 1), structureKey("75I07", 0), "75G99:0", "75G16:999", "garbage"];
+  const keys = [structureKey("75G16", 1), structureKey("75I07", 0), structureKey(unitCode(3), 0), "75G99:0", "75G16:999", "U99999:0", "U3:1", "garbage"];
   assert.deepEqual(parseKeys(data, keys), [
     { key: "75G16:1", code: "75G16", i: 1 },
     { key: "75I07:0", code: "75I07", i: 0 },
+    { key: "U3:0", code: "U3", i: 0 },
   ]);
+});
+
+test("holder finds sectors and units, structure reads both", () => {
+  assert.equal(holder(data, "75G16"), data.sectors["75G16"]);
+  assert.equal(holder(data, "U3"), data.units[3]);
+  assert.equal(holder(data, "U99999"), undefined);
+  assert.equal(structure(holder(data, "U3"), 0).name, data.units[3].st[0].n);
+});
+
+test("sectorKind and unitKinds", () => {
+  assert.equal(sectorKind("75G16"), "a");
+  assert.equal(sectorKind("75I07"), "c");
+  assert.deepEqual(unitKinds({ age: "c", s: ["95G01"] }), ["c"]);
+  assert.deepEqual(unitKinds({ age: "y" }), ["a", "c"]);
+  assert.deepEqual(unitKinds({ s: ["95G01", "95G02"] }), ["a"]);
+  assert.deepEqual(unitKinds({ s: ["95G01", "95I02"] }), ["a", "c"]);
+  // Nothing tells the age: shown with both.
+  assert.deepEqual(unitKinds({ z: ["95I05"] }), ["a", "c"]);
+});
+
+test("unitLabel says the category, the served sectors and the list heading", () => {
+  assert.equal(unitLabel({ cat: "inter", s: ["95G01", "95G02"] }), "Intersectoriel, secteurs 95G01, 95G02");
+  assert.equal(unitLabel({ cat: "urg", sub: "Accueil des urgences psychiatriques pédiatriques" }), "Urgences (Accueil des urgences psychiatriques pédiatriques)");
+  assert.equal(unitLabel({ cat: "nonsect", s: ["92G01"] }), "Non sectorisé, secteur 92G01");
+});
+
+test("structureId is the same for a structure printed twice", () => {
+  // The Pontoise intersector CMP: in the 95G01 block and in the intersector list.
+  const u = data.units.find((x) => x.st[0].n === "CMP - HÔPITAL NOVO SITE DE PONTOISE" && x.s?.includes("95G01"));
+  const i = data.sectors["95G01"].st.findIndex((x) => x.n === u.st[0].n);
+  assert.equal(structureId(structure(u, 0)), structureId(structure(data.sectors["95G01"], i)));
 });
 
 test("parseDataJsonl rejects unknown records", () => {
