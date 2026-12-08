@@ -11,7 +11,7 @@
 
 import {
   buildIndex, search, communeSectorSummary, norm,
-  communeCompletions, streetCompletions, searchFields, searchStructures,
+  communeCompletions, streetCompletions, searchFields, searchStructures, isCmp,
 } from "./search.js";
 import {
   esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, structureKey, structureId, holder, sectorKind, unitCode, unitKinds, unitLabel,
@@ -109,7 +109,7 @@ function sectorHtml(code, kind) {
   if (!s) return `<div class="sector"><div class="sh"><span class="kind">${title}</span> <b>${esc(code || "?")}</b></div><p class="warn">Secteur introuvable dans le guide.</p>${cpoaHtml(idx.data, "Secteur introuvable.")}</div>`;
   // CMP first (already sorted at build time), the others behind a toggle.
   const all = s.st.map((_, i) => ({ i, ...structure(s, i) }));
-  const cmp = all.filter((x) => /CMP|CMPP|Centre médico/i.test(x.name));
+  const cmp = all.filter((x) => isCmp(x.name));
   const main = cmp.length ? cmp : all.slice(0, 1);
   const rest = all.filter((x) => !main.includes(x));
   const st = (x) => structureLi(code, x);

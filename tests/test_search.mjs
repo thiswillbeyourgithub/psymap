@@ -11,7 +11,7 @@ import { readFileSync } from "node:fs";
 import { parseDataJsonl } from "../web/common.js";
 import {
   buildIndex, search, norm, numberStatus, communeSectorSummary,
-  communeCompletions, streetCompletions, searchFields, ALL_PARIS, searchStructures, structureWords, unitIndex,
+  communeCompletions, streetCompletions, searchFields, ALL_PARIS, searchStructures, structureWords, unitIndex, isCmp,
 } from "../web/search.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
@@ -197,6 +197,14 @@ test("misspelled commune typed alone: did you mean", () => {
 
 // Structure search: names are taken from the real data.
 const names = (q) => searchStructures(idx, q).structures.map((x) => x.name);
+
+test("isCmp: acronym or full name, adult or child", () => {
+  assert.equal(isCmp("CMP Javel"), true);
+  assert.equal(isCmp("Centre médico-psychologique Artemisia"), true);
+  assert.equal(isCmp("CMPP Pichon-Rivière"), true);
+  assert.equal(isCmp("Hôpital de jour"), false);
+  assert.equal(isCmp("CATTP Rochefort"), false);
+});
 
 test("structureWords expands acronyms both ways", () => {
   const w = structureWords("CMP Javel");
