@@ -249,7 +249,19 @@ a { color: var(--accent-text); }
 .codes { font-weight: 600; margin: 0.2rem 0; }
 /* Adult and child sectors stacked on phones, side by side on wider screens. */
 .pair { display: grid; gap: 0.5rem; }
-@media (min-width: 40rem) { .pair { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 40rem) { .pair:not(.one) { grid-template-columns: 1fr 1fr; } }
+/* Age selector: a compact segmented control under the search bar. */
+.ages { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.35rem; font-size: 0.85rem; }
+.ages label {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  cursor: pointer;
+  user-select: none;
+}
+.ages input { position: absolute; opacity: 0; pointer-events: none; }
+.ages label:has(input:checked) { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.ages label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 1px; }
 .sector { border-left: 3px solid var(--accent); padding: 0.1rem 0 0.1rem 0.6rem; }
 .sh b { font-size: 1.05rem; }
 .kind {

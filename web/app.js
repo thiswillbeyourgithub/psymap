@@ -28,6 +28,24 @@ let idx = null;
 const SEL_KEY = "psymap.selection";
 const selected = new Set(JSON.parse(sessionStorage.getItem(SEL_KEY) || "[]"));
 
+/* Which sectors to show: "a" adult only, "c" child only, "both". Kept across
+ * visits in localStorage (unlike the selection above, it is a lasting
+ * preference: a child psychiatrist always wants the child sectors). Applied
+ * when rendering (sectorsHtml, structuresHtml), so a change re-renders. */
+const AGES_KEY = "psymap.ages";
+const AGES = ["both", "a", "c"];
+let ages = AGES.includes(localStorage.getItem(AGES_KEY)) ? localStorage.getItem(AGES_KEY) : "both";
+
+/**
+ * Adult ("a") or child ("c") sector, from the letter of its code: G for
+ * "général" (adults), I for "infanto-juvénile".
+ * @param {string} code e.g. "75G16" -> "a", "75I07" -> "c"
+ * @returns {"a"|"c"}
+ */
+const sectorKind = (code) => (/^\d\dI/i.test(code) ? "c" : "a");
+/** Whether the age selector shows sectors of this kind. */
+const showKind = (kind) => ages === "both" || ages === kind;
+
 const PRINTER_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>`;
 
 /** Guide page link (common.js pdfLink bound to the loaded data). */
@@ -62,9 +80,16 @@ function structureLi(code, x, extra = "") {
  */
 function structuresHtml(r) {
   // The sector letter tells adult (G, "général") from child (I, "infanto-juvénile").
-  const cards = r.sectors.map((code) => sectorHtml(code, /^\d\dI/i.test(code) ? "c" : "a"));
-  if (!r.structures.length) return cards.join("");
-  const items = r.structures.map(({ hits }) => {
+  // Typed sector codes are shown whatever the age selector says: the user
+  // asked for that sector.
+  const cards = r.sectors.map((code) => sectorHtml(code, sectorKind(code)));
+  // Structures keep only the sectors of the selected ages; one shared by
+  // adult and child sectors stays if either is selected.
+  const shown = r.structures
+    .map((x) => ({ ...x, hits: x.hits.filter((h) => showKind(sectorKind(h.code))) }))
+    .filter((x) => x.hits.length);
+  if (!shown.length) return cards.join("");
+  const items = shown.map(({ hits }) => {
     const { code, i } = hits[0];
     const codes = hits.map((h) => h.code).join(", ");
     return structureLi(code, { i, ...structure(idx.data.sectors[code], i) }, `<span class="note">Secteur${hits.length > 1 ? "s" : ""} ${esc(codes)}</span>`);
@@ -97,7 +122,11 @@ function sectorHtml(code, kind) {
 }
 
 /** The two sectors of an index row or commune part, side by side. */
-const sectorsHtml = (a, c) => `<div class="pair">${sectorHtml(a, "a")}${sectorHtml(c, "c")}</div>`;
+const sectorsHtml = (a, c) => {
+  const cards = [showKind("a") ? sectorHtml(a, "a") : "", showKind("c") ? sectorHtml(c, "c") : ""];
+  // A single card spans the whole width.
+  return `<div class="pair${ages === "both" ? "" : " one"}">${cards.join("")}</div>`;
+};
 
 const STATUS = {
   match: "",
@@ -456,6 +485,17 @@ document.addEventListener("click", (e) => {
   $("#ban").innerHTML = "";
   render();
   input.focus();
+});
+// Age selector: restore the saved choice, save and re-render on change.
+const agesRadio = (v) => document.querySelector(`input[name="ages"][value="${v}"]`);
+agesRadio(ages).checked = true;
+document.addEventListener("change", (e) => {
+  if (e.target.name !== "ages") return;
+  ages = e.target.value;
+  localStorage.setItem(AGES_KEY, ages);
+  if (!idx) return;
+  if (adv.on) renderAdv();
+  else render();
 });
 $("#geo").addEventListener("click", geocode);
 $("#about-btn").addEventListener("click", () => $("#about").showModal());

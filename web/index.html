@@ -60,6 +60,13 @@
         </div>
         <p id="adv-note" class="small" hidden></p>
       </div>
+      <!-- Age selector (app.js `ages`): which sectors the results show.
+           Remembered across visits. -->
+      <div class="ages" role="radiogroup" aria-label="Secteurs affichés">
+        <label><input type="radio" name="ages" value="both" checked> Adulte et enfant</label>
+        <label><input type="radio" name="ages" value="a"> Adulte</label>
+        <label><input type="radio" name="ages" value="c"> Enfant / ado</label>
+      </div>
       <div class="modes">
         <button id="adv-toggle" type="button" class="link" aria-expanded="false" aria-controls="adv">Recherche avancée (commune, voie, numéro)</button>
         <button id="geo" type="button" class="link">Vérifier l'adresse (envoie la saisie à la Base Adresse Nationale)</button>
