@@ -1028,8 +1028,10 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
             after = lines[i + used] if i + used < n else Line("")
             if state == "name" and cur is not None and cur.name and not cur.address_lines:
                 cur.owners = codes
-            elif after.kind == "name" or not after:
-                # Introduces the next structures.
+            elif after.kind == "name" or not after or base is None:
+                # Introduces the next structures. Also when no named
+                # structure came before (base is None): there is no site to
+                # open a unit of, as on a continuation page of the 94 guide.
                 block_owners = codes
             else:
                 # "Site Henri Ey / address / Secteur 75G19 / 3e étage / phone":

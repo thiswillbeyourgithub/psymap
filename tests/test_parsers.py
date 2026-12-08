@@ -289,6 +289,25 @@ def test_parse_block_emails(rows: list[tuple[str, str]], email: str) -> None:
     assert st[0].emails == [email]
 
 
+def test_parse_block_tag_without_previous_name() -> None:
+    """A tag after a structure without a styled name used to crash
+    (`base` was None when opening a unit of the current site), as on a
+    continuation page of the 94 guide."""
+    _, st = parse_block(
+        styled(
+            [
+                ("body", "12, rue Pasteur - 94000 Créteil"),
+                ("body", "01 45 00 00 01"),
+                ("strong", "Secteurs 94G01 / 94G02"),
+                ("strong", "Unité mobile"),
+                ("body", "01 45 00 00 02"),
+            ]
+        )
+    )
+    # No crash, and no phone lost.
+    assert sorted(p for s in st for p in s.phones) == ["01 45 00 00 01", "01 45 00 00 02"]
+
+
 @pytest.mark.parametrize(
     "kind, text, expected",
     [
