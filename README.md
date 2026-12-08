@@ -24,6 +24,7 @@ Tapez une adresse, une rue ou une commune, par exemple :
 - `Paris 15e` : les secteurs de l'arrondissement (le secteur dépend alors de la rue) ;
 - `75G16` ou `75g02` : la fiche du secteur (un secteur commun comme 75G01-02 est trouvé par chacun de ses codes) ;
 - `cmp javel`, `cattp rochefort`, `hopital de jour` : les structures dont le nom contient ces mots. Les sigles courants sont reconnus dans les deux sens : `centre medico psychologique artemisia` trouve « CMP Artemisia », et `hdj` trouve les « Hôpital de jour ».
+- `cmp amsterdam` : à Paris, le nom donné à une structure par le guide du GHU Paris, quand le guide Psycom l'appelle seulement « CMP » (voir « Noms du guide GHU Paris »).
 
 Quand la saisie est ambiguë (rue sans ville, rue partagée sans numéro, numéro hors des tranches listées, parité douteuse), tous les résultats possibles sont affichés avec un avertissement.
 
@@ -88,7 +89,7 @@ Le script est aussi lançable sans installation grâce à son en-tête PEP 723 :
 Autres commandes :
 
 ```sh
-python parser/build_data.py download         # télécharge les 8 PDF dans data/psycom-guides-sante-mentale/
+python parser/build_data.py download         # télécharge les 8 guides Psycom et le guide GHU Paris dans data/psycom-guides-sante-mentale/
 python parser/build_data.py build            # PDF -> web/data.jsonl (environ 1 min)
 python parser/build_data.py fetch-communes   # met à jour la copie locale des communes officielles
 python parser/build_data.py site-config      # affiche site-config.js (mesure d'audience, voir plus bas)
@@ -100,6 +101,12 @@ Pour mettre le site en ligne, lancez `build` puis copiez le dossier `web/` (avec
 
 Les extracteurs dépendent de la mise en page exacte de chaque édition des guides. Le SHA-256 attendu de chaque PDF est donc écrit dans `GUIDES` (`parser/build_data.py`), à côté de son URL. Si le Psycom publie une nouvelle édition à la même adresse, la construction s'arrête avec un message explicite. On peut forcer la construction avec `PSYMAP_ALLOW_PDF_HASH_MISMATCH=1`, puis lancer les tests pour voir ce qui a changé.
 
+### Noms du guide GHU Paris
+
+Le guide Psycom de Paris nomme la plupart des structures par leur seul type (« CMP », « CATTP »). Le GHU Paris, qui gère l'essentiel de la psychiatrie parisienne, publie son propre « Guide des structures » (édition de janvier 2024) où les mêmes lieux ont un nom propre : le « CMP » du 7 rue de Bucarest (75G05-06) y est le « CMP Amsterdam ». `parser/ghu_parser.py` lit ce guide et rapproche ses structures de celles du guide Psycom par l'adresse et le type. Le nom GHU devient un alias : il est cherchable et affiché sous la structure (« Aussi appelé « CMP Amsterdam » (guide GHU Paris) »), sans remplacer le nom du guide Psycom.
+
+Ce guide est facultatif : `download` le télécharge, comme `build` et `serve` avec `PSYMAP_DOWNLOAD_PDFS=1`, et son SHA-256 est vérifié comme celui des guides Psycom. S'il manque, ou si le site du GHU est injoignable, la construction continue sans alias, avec un avertissement. Le serveur du GHU coupe parfois le téléchargement en cours de route : il est alors retenté.
+
 ### Communes officielles
 
 À chaque construction, la liste des communes d'Île-de-France est téléchargée depuis [geo.api.gouv.fr](https://geo.api.gouv.fr/). Elle sert à vérifier qu'aucune commune ne manque et à corriger les noms mal extraits. Chaque téléchargement réussi met à jour `data/geo-api-communes-idf.json`, qui est versionné : un changement apparaît dans `git diff`. Si le service est injoignable, la construction échoue, sauf avec `PSYMAP_ALLOW_LOCAL_COMMUNES=1` qui utilise cette copie locale.
@@ -110,7 +117,7 @@ Toutes sont désactivées par défaut, sauf `PSYMAP_UMAMI_DNT`. Une variable est
 
 | Variable | Effet |
 |---|---|
-| `PSYMAP_DOWNLOAD_PDFS` | `build` et `serve` téléchargent les PDF manquants (URL écrites dans `GUIDES`). Sinon la construction s'arrête et indique les PDF manquants. |
+| `PSYMAP_DOWNLOAD_PDFS` | `build` et `serve` téléchargent les PDF manquants (URL écrites dans `GUIDES`, et `GHU_GUIDE` dans `parser/ghu_parser.py`). Sinon la construction s'arrête et indique les guides Psycom manquants (le guide GHU Paris, facultatif, donne seulement un avertissement). |
 | `PSYMAP_ALLOW_PDF_HASH_MISMATCH` | Accepte un PDF dont le SHA-256 diffère de celui attendu, avec un avertissement. |
 | `PSYMAP_ALLOW_LOCAL_COMMUNES` | Utilise `data/geo-api-communes-idf.json` si geo.api.gouv.fr est injoignable. |
 | `PSYMAP_UMAMI_URL` | Adresse du script umami (par exemple `https://u.example.org/script.js`). Avec `PSYMAP_UMAMI_WEBSITE_ID`, active la mesure d'audience. |
@@ -138,7 +145,8 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils ne so
 - `tests/test_unit_parser.py` : extraction des structures intersectorielles, non sectorisées et des urgences (catégorie de page, secteurs desservis, zone de proximité, titres de listes), sur des pages simulées et sur le guide 95 s'il est présent.
 - `tests/test_data.py` : invariants des données. Chaque page d'index a un nombre plausible de lignes, sans page manquante. Chaque rue et chaque commune a un secteur adulte et un secteur enfant qui existent. Chaque secteur a une page source et au moins un numéro de téléphone. Toutes les communes officielles d'Île-de-France sont présentes. Les structures hors secteur ont une catégorie, une adresse avec code postal et ne citent que des secteurs existants. Le test vérifie aussi quelques rues et structures connues.
 - `tests/test_pdf_consistency.py` : sur chaque page d'index, le nombre de lignes extraites doit valoir exactement la moitié du nombre de codes secteur imprimés dans le PDF (chaque ligne a un code adulte et un code enfant).
-- `tests/test_build_env.py` : vérification des SHA-256, téléchargement des PDF, repli sur les communes locales et réglages umami, selon les variables d'environnement.
+- `tests/test_ghu_parser.py` : lecture du guide GHU Paris et rapprochement de ses noms avec les structures du guide Psycom (« CMP Amsterdam »), sur des lignes simulées et sur le PDF s'il est présent.
+- `tests/test_build_env.py` : vérification des SHA-256, téléchargement des PDF (avec reprise d'un téléchargement coupé, guide GHU Paris facultatif), repli sur les communes locales et réglages umami, selon les variables d'environnement.
 - `tests/test_search.mjs`, `tests/test_common.mjs` : moteur de recherche, autocomplétion et fonctions partagées des pages (`node --test tests/*.mjs`, aussi lancé par pytest si `node` est installé). Le test retrouve une rue sur quatre de l'index à partir d'une saisie naturelle (« rue Chemin Vert 75011 »).
 
 ## Organisation
@@ -146,6 +154,8 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils ne so
 - `parser/pdf_layout.py` : mots et lignes d'une page PDF (PyMuPDF).
 - `parser/index_parser.py` : index des rues (Paris, Saint-Denis, Montreuil) et index des communes.
 - `parser/sector_parser.py` : fiches secteur (structures, adresses, téléphones).
+- `parser/unit_parser.py` : structures intersectorielles, non sectorisées et urgences.
+- `parser/ghu_parser.py` : noms des structures parisiennes dans le guide GHU Paris (alias de recherche).
 - `parser/communes.py` : rapprochement avec les communes officielles, lecture des tranches de numéros.
 - `parser/datafile.py` : lecture et écriture de `web/data.jsonl`.
 - `parser/build_data.py` : ligne de commande (`serve`, `build`, `download`, `fetch-communes`, `site-config`), vérification des PDF, assemblage des données.
@@ -165,6 +175,7 @@ Deux morceaux de logique existent en double, une fois en Python (construction) e
 Vérifiez toujours dans le guide (lien « page du PDF » sous chaque résultat).
 
 - Les guides 92 et 94 datent de 2018, les sectorisations ont pu changer depuis.
+- Alias GHU Paris : seules les structures dont l'adresse et le type concordent sans ambiguïté reçoivent un alias (5 pour l'édition de janvier 2024). Un même nom peut couvrir plusieurs adresses (« CMP Périnatalité et Petite Enfance » pour trois CMP du 75I03).
 - Paris : le guide contient quelques erreurs d'arrondissement (par exemple une ligne « Lecourbe rue 245-FIN, 200-FIN » imprimée dans le 5e). Elles sont gardées telles quelles et l'application signale un résultat trouvé dans un autre arrondissement que celui saisi.
 - Seine-Saint-Denis : certaines lettres du PDF sont cassées (« ondy » pour Bondy), corrigées par rapprochement approximatif avec les noms officiels. Certains noms de structures du guide 93 restent illisibles (par exemple « CMP et AFT ... ċesoins »).
 - Communes fusionnées depuis l'édition du guide : Pierrefitte-sur-Seine est rattachée à Saint-Denis (2025). Gouzangrez est rattachée à Commeny, ce rattachement n'a pas été vérifié. L'ancien nom reste cherchable.

@@ -282,7 +282,7 @@ a { color: var(--accent-text); }
 .sn { display: block; font-size: 0.9rem; }
 .sa { display: block; color: var(--muted); font-size: 0.85rem; }
 /* Fax, emails and note of a structure (common.js extrasHtml). */
-.fax, .mail, .snote { display: block; font-size: 0.85rem; }
+.fax, .mail, .snote, .alias { display: block; font-size: 0.85rem; }
 .fax, .snote { color: var(--muted); }
 .snote { font-style: italic; }
 .mail a { overflow-wrap: anywhere; }

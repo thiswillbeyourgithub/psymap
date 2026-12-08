@@ -32,6 +32,7 @@ test("structure of a site unit keeps the site name and address", () => {
     fax: [],
     emails: [],
     note: "",
+    aliases: [],
   });
 });
 
@@ -45,6 +46,7 @@ test("structure fills the optional fields omitted by data.jsonl", () => {
     fax: ["01 00 00 00 01"],
     emails: ["a@b.fr"],
     note: "",
+    aliases: [],
   });
 });
 
@@ -56,6 +58,14 @@ test("extrasHtml: fax as text, emails as mailto links, nothing when empty", () =
   assert.match(html, /href="mailto:a@b.fr"/);
   assert.match(html, /&lt;i&gt;/);
   assert.equal(extrasHtml(structure({ st: [{ n: "CMP", a: "", p: [] }] }, 0)), "");
+});
+
+test("extrasHtml: the GHU Paris aliases come first, escaped", () => {
+  // "al" is only set on the Paris structures the GHU guide names differently.
+  const x = structure({ st: [{ n: "CMP", a: "", p: [], al: ["CMP Amsterdam", "<b>"] }] }, 0);
+  assert.deepEqual(x.aliases, ["CMP Amsterdam", "<b>"]);
+  const html = extrasHtml(x);
+  assert.match(html, /^<span class="alias">Aussi appelé « CMP Amsterdam », « &lt;b&gt; »/);
 });
 
 test("some structures of the real data have fax and emails", () => {

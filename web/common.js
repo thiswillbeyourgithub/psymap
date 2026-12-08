@@ -155,12 +155,16 @@ export function cpoaHtml(data, reason) {
  * the site, so a structure printed alone keeps its address.
  * @param {object} sector data.sectors[code], or a unit data.units[j]
  * @param {number} i index in sector.st
+ * `aliases` are other names of the structure, from the GHU Paris guide
+ * (Paris only, see parser/ghu_parser.py): the 75G05-06 "CMP" of 7 rue de
+ * Bucarest is "CMP Amsterdam" there. They are searchable and shown, never
+ * in place of the Psycom name.
  * @returns {{name: string, site: string|null, addr: string, phones: string[],
- *   fax: string[], emails: string[], note: string}}
+ *   fax: string[], emails: string[], note: string, aliases: string[]}}
  * @example structure(data.sectors["75G16"], 0)
  *   // {name: "CMP Javel", site: "CMP Centre Eugène Millon",
  *   //  addr: "3-5, rue Eugène Millon, 75015 Paris", phones: ["01 45 65 61 11"],
- *   //  fax: [], emails: [], note: ""}
+ *   //  fax: [], emails: [], note: "", aliases: []}
  */
 export function structure(sector, i) {
   const x = sector.st[i];
@@ -172,18 +176,21 @@ export function structure(sector, i) {
     fax: x.f || [],
     emails: x.e || [],
     note: x.note || "",
+    aliases: x.al || [],
   };
 }
 
 /**
- * Fax numbers, emails and note of a structure (see `structure`), as HTML
- * paragraphs shared by the search cards and the print page. Fax numbers are
- * plain text: a tel: link would make a phone call a fax machine.
+ * Other names, fax numbers, emails and note of a structure (see
+ * `structure`), as HTML paragraphs shared by the search cards and the print
+ * page. Fax numbers are plain text: a tel: link would make a phone call a
+ * fax machine.
  * @param {ReturnType<typeof structure>} x
  * @returns {string} "" when the structure has none of them
  */
 export function extrasHtml(x) {
   const out = [];
+  if (x.aliases.length) out.push(`<span class="alias">Aussi appelé ${x.aliases.map((a) => `« ${esc(a)} »`).join(", ")} (guide GHU Paris)</span>`);
   if (x.fax.length) out.push(`<span class="fax">Fax : ${x.fax.map(esc).join(", ")}</span>`);
   if (x.emails.length) out.push(`<span class="mail">${x.emails.map((e) => `<a href="mailto:${esc(e)}">${esc(e)}</a>`).join(" ")}</span>`);
   if (x.note) out.push(`<span class="snote">${esc(x.note)}</span>`);

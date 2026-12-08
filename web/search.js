@@ -232,7 +232,9 @@ export function buildIndex(data) {
     const x = structure(h, i);
     structures.push({
       code, i, name: x.name, key: structureId(x),
-      words: structureWords(`${x.name} ${x.site || ""}`),
+      // GHU Paris aliases count as the name: "cmp amsterdam" finds the
+      // 75G05-06 "CMP" of 7 rue de Bucarest.
+      words: structureWords(`${x.name} ${x.site || ""} ${x.aliases.join(" ")}`),
       sub: sub ? structureWords(sub) : null,
     });
   };
