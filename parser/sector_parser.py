@@ -1,11 +1,12 @@
 """
 Parse the sector pages of the Psycom guides: for each sector code, find the
 "SOINS SECTORISÉS / Secteur 75G04" block and extract its structures (CMP, HJ,
-CATTP, hospitalisation...) with address and phone numbers.
+CATTP, hospitalisation...) with address, phone and fax numbers, emails and
+descriptive notes.
 
-We rely on the PDF content stream order (`page.get_text()` without sorting):
-in these InDesign exports it follows the logical reading flow of each column,
-e.g.::
+We rely on the PDF content stream order (`page.get_text("dict")` without
+sorting): in these InDesign exports it follows the logical reading flow of
+each column, e.g.::
 
     SOINS SECTORISÉS
     Secteur 75G04
@@ -21,6 +22,17 @@ e.g.::
     INTERSECTORIELLES          <- end of the sector block
 
 which is much more reliable than reconstructing columns geometrically.
+
+Text alone is ambiguous ("6e étage" or "Site Henri Ey" look like structure
+names, "2 - 18 ans" looks like a street number), so every line also carries
+the font style of its text (see `style_kind`). All the guides share the same
+typographic conventions:
+
+- structure names are colored and extra bold ("CMP Rochefort"),
+- descriptions are italic ("Troubles aigus, subaigus", "2 - 18 ans"),
+- addresses, phones, emails and in-block sector tags ("Secteur 75G19") are in
+  a regular or light font,
+- headings, attachments ("Rattaché au ...") and site names are bold.
 """
 
 from __future__ import annotations
@@ -34,25 +46,147 @@ import fitz
 # "01.45.65.64.00", "0145656400".
 # The guides separate digit pairs with spaces, dots, no-break spaces, and in
 # recent guides thin spaces (U+2009) or narrow no-break spaces (U+202F).
-SEP = r"[ .\u00a0\u2009\u202f]"
+SEP = r"[ .   ]"
 PHONE_RE = re.compile(rf"(?<!\d)0\d(?:{SEP}?\d{{2}}){{4}}(?!\d)")
 # After a full number the guides sometimes list siblings by their last digits:
 # "01 46 74 31 09 / 31 11 / 31 12" or "01 41 44 38 87/38 88".
 PHONE_SUFFIX_RE = re.compile(rf"^{SEP}*[/-]{SEP}*((?:\d{{2}}{SEP}?){{1,4}})(?!\d)")
+# "01 45 65 64 00 fax 01 45 65 64 01", "fax : 01 69 25 43 88": everything
+# after the label is a fax number.
+FAX_RE = re.compile(r"\bfax\b\s*:?", re.IGNORECASE)
 POSTCODE_RE = re.compile(r"\b(7[5789]|9[1-5])\d{3}\b")
+# "31-33, rue Henri Rochefort" is an address, but "2 - 18 ans" is an age range
+# (see `AGE_RE`), hence the comma or space required after "\d+-\d+".
 ADDRESS_START_RE = re.compile(
-    r"^(\d+[\s,]|\d+\s?(bis|ter|[A-D])\b|\d+-\d+|(rue|avenue|av\.|bd|boulevard|place|allée|chemin|"
+    r"^(\d+[\s,]|\d+\s?(bis|ter|[A-D])\b|\d+-\d+[\s,]|(rue|avenue|av\.|bd|boulevard|place|allée|chemin|"
     r"route|quai|square|impasse|cours|esplanade|parvis|villa|cité|résidence|rond-point|"
     r"promenade|passage|sentier|mail)\b)",
     re.IGNORECASE,
 )
+# Age ranges of child structures ("2 - 18 ans", "0 à 3 ans"): a note, never an
+# address.
+AGE_RE = re.compile(r"\d+\s*ans\b", re.IGNORECASE)
+# Location inside a site ("6e étage", "Bâtiment Jean Delay"): part of the
+# address, never a structure name.
+FLOOR_RE = re.compile(
+    r"^(\d+\s*(er|re|e|ème|ème)\s+étage|rez-de-|bâtiment|bat\.|pavillon|niveau|aile|escalier)",
+    re.IGNORECASE,
+)
+# "mail 92g01-thoretton@eps-" (92 guide) or a plain "x@y.fr" line. Some
+# guides have a broken "@" glyph extracted as "ʧ".
+EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)*")
+# "Site Henri Ey", "Site Sainte-Anne": a hospital site, written like a name.
+SITE_RE = re.compile(r"^Site\s+\S")
+# Second half of an email cut at a hyphen or a dot: "rogerprevot.fr".
+EMAIL_TAIL_RE = re.compile(r"^[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}$")
 # Section titles that end a sector block. Case-sensitive on purpose: titles
 # are always upper case, while structure names can contain the same words in
 # lower case ("CAC Unité d'accueil thérapeutique" / "intersectorielle").
+# Running page header of the guides ("Offre de soins, d'accompagnements et
+# d'entraide classée par zone de proximité · Adultes (18 ans et +)"). It is
+# stored at the end of the content stream of some pages, so without this filter
+# it is glued to the last structure of the page as a name.
+RUNNING_HEADER_RE = re.compile(r"^Offre de soins, d.accompagnements et d.entraide")
+# Page number, which is the last line of the content stream.
+PAGE_NUMBER_RE = re.compile(r"^\d{1,3}$")
 STOP_RE = re.compile(
     r"^(INTERSECTORIEL|STRUCTURES\b|SOINS ET ACCOMPAGNEMENTS|NON SECTORIS|OFFRE D|"
     r"SOINS SECTORIS|URGENCES?\b|POUR EN SAVOIR)"
 )
+
+
+class Line(str):
+    """
+    A page text line that also knows the font style of its text.
+
+    Subclassing `str` keeps every regex and string method working on lines,
+    while the parser can still ask `line.kind`.
+
+    Attributes
+    ----------
+    kind : str
+        "name", "note", "body" or "strong", see `style_kind`.
+    style : tuple[str, int]
+        Raw (font name, color) of the line, used to group continuation lines
+        written in the very same style (attachment on two lines).
+    """
+
+    kind: str
+    style: tuple[str, int]
+
+    def __new__(cls, text: str, kind: str = "body", style: tuple[str, int] = ("", 0)) -> "Line":
+        obj = super().__new__(cls, text)
+        obj.kind = kind
+        obj.style = style
+        return obj
+
+
+def style_kind(font: str, color: int) -> str:
+    """
+    Classify a font style into the role it plays in the guides.
+
+    Examples of fonts found in the guides: "HelveticaNeueLTStd-LtIt" (note),
+    "HelveticaNeueLTPro-Lt" or "Helvetica-Regular" (body),
+    "HelveticaNeueLTPro-Md" in color (name), "HelveticaNeueLTPro-Bd" or
+    black "HelveticaNeueLTPro-Md" (strong: attachments, site names).
+
+    Parameters
+    ----------
+    font : str
+        PDF font name of the span.
+    color : int
+        sRGB color of the span as an integer (0 is black).
+
+    Returns
+    -------
+    str
+        "note" for italic descriptions, "body" for regular text (addresses,
+        phones, in-block sector tags), "name" for colored structure names and
+        "strong" for any other bold text (headings, attachments, site names,
+        sub-unit names).
+    """
+    if "Italic" in font or font.endswith("It"):
+        return "note"
+    if "Regular" in font or font.endswith("-Lt") or "Light" in font:
+        return "body"
+    if color not in (0, 0xFFFFFF) and ("ExtraBold" in font or font.endswith("-Md")):
+        return "name"
+    return "strong"
+
+
+def join_lines(parts: list[str]) -> str:
+    """
+    Join wrapped text lines with spaces, except after a hyphenated line end.
+
+    Examples
+    --------
+    >>> join_lines(["Patients avec des troubles", "pharmaco résistants"])
+    'Patients avec des troubles pharmaco résistants'
+    >>> join_lines(["Villeneuve-", "la-Garenne"])
+    'Villeneuve-la-Garenne'
+
+    Parameters
+    ----------
+    parts : list[str]
+        Lines.
+
+    Returns
+    -------
+    str
+        Joined text with whitespace collapsed.
+    """
+    out = ""
+    for p in parts:
+        p = p.strip()
+        if not p:
+            continue
+        if not out:
+            out = p
+        elif out.endswith("-") and not out.endswith(" -"):
+            out += p
+        else:
+            out += " " + p
+    return re.sub(r"\s+", " ", out)
 
 
 @dataclass
@@ -63,23 +197,53 @@ class Structure:
     Attributes
     ----------
     name : str
-        Name lines joined ("CMP", "HJ", "CMP CHANTELOUP-LES-VIGNES - CHI...").
-    address : str
-        Address lines joined with ", ".
+        Name lines joined ("CMP", "HJ", "Unités d'hospitalisation Site Henri
+        Ey", "Unités d'hospitalisation « Sarah Bernhardt » - Unité d'entrants
+        ouverte").
+    address_lines : list[str]
+        Address lines in reading order ("15, avenue de la Porte de Choisy",
+        "3e étage", "75013 Paris"). See the `address` property.
     phones : list[str]
         Normalized phone numbers ("01 45 65 64 00"), fax excluded.
     fax : list[str]
         Fax numbers when labelled as such.
-    sector : str
-        In a block shared by several sectors, the sector this structure
-        belongs to when the guide says so ("CMP / Secteur 75G27"), else "".
+    emails : list[str]
+        Email addresses.
+    note_lines : list[str]
+        Descriptive lines ("Troubles aigus, subaigus", "2 - 18 ans"). See the
+        `note` property.
+    owners : list[str]
+        In a block shared by several sectors, the sectors this structure
+        belongs to when the guide says so ("CMP Rochefort / Secteur 75G19"),
+        else empty (it belongs to every sector of the block).
+    site : str
+        For a unit listed under a site header, the name of that site ("CMP
+        Vaugirard" under "CMP Centre Eugène Millon", whose address it
+        shares), else "".
+    parent : Structure | None
+        Site header this structure was split from, if any. Internal: lets the
+        parser drop headers that only exist to give their address to units.
     """
 
     name: str = ""
-    address: str = ""
+    address_lines: list[str] = field(default_factory=list)
     phones: list[str] = field(default_factory=list)
     fax: list[str] = field(default_factory=list)
-    sector: str = ""
+    emails: list[str] = field(default_factory=list)
+    note_lines: list[str] = field(default_factory=list)
+    owners: list[str] = field(default_factory=list)
+    site: str = ""
+    parent: "Structure | None" = field(default=None, repr=False, compare=False)
+
+    @property
+    def address(self) -> str:
+        """Address lines joined with ", "."""
+        return ", ".join(self.address_lines)
+
+    @property
+    def note(self) -> str:
+        """Note lines joined into one text."""
+        return join_lines(self.note_lines)
 
     @property
     def is_cmp(self) -> bool:
@@ -180,7 +344,7 @@ def extract_phones(line: str) -> list[str]:
         pos = m.end()
         # Expand "/ 31 11" style suffixes that only give the last pairs.
         while True:
-            rest = line[pos:].lstrip(" /-\u2009\u202f\u00a0")
+            rest = line[pos:].lstrip(" /-   ")
             if PHONE_RE.match(rest):
                 break  # a full number follows: the outer loop handles it
             sm = PHONE_SUFFIX_RE.match(line[pos:])
@@ -196,12 +360,45 @@ def extract_phones(line: str) -> list[str]:
     return out
 
 
-def page_lines(page: fitz.Page) -> list[str]:
+def split_fax(line: str) -> tuple[list[str], list[str]]:
     """
-    Text lines of a page in content-stream order, stripped, empty lines dropped.
+    Split the numbers of a line into phones and fax numbers.
 
-    The BEL character (\\x07) that prefixes some InDesign paragraphs is
-    removed as well.
+    Examples
+    --------
+    >>> split_fax("01 45 65 64 00 fax 01 45 65 64 01")
+    (['01 45 65 64 00'], ['01 45 65 64 01'])
+    >>> split_fax("fax : 01 69 25 43 88")
+    ([], ['01 69 25 43 88'])
+
+    Parameters
+    ----------
+    line : str
+        Text line.
+
+    Returns
+    -------
+    tuple[list[str], list[str]]
+        Phones found before the "fax" label, numbers found after it.
+    """
+    m = FAX_RE.search(line)
+    if not m:
+        return extract_phones(line), []
+    return extract_phones(line[: m.start()]), extract_phones(line[m.end() :])
+
+
+def page_lines(page: fitz.Page) -> list[Line]:
+    """
+    Text lines of a page in content-stream order, with their style kind.
+
+    Lines are stripped and empty lines dropped. The BEL character (\\x07)
+    that prefixes some InDesign paragraphs is removed as well. The style of a
+    line is the one of its longest non-blank span, so that a bold "Secteur
+    75G14 :" label does not hide the regular phone that follows... and a
+    stray bullet does not decide the style of a whole line.
+
+    The running page header and the trailing page number are dropped (see
+    `RUNNING_HEADER_RE` and `PAGE_NUMBER_RE`).
 
     Parameters
     ----------
@@ -210,11 +407,24 @@ def page_lines(page: fitz.Page) -> list[str]:
 
     Returns
     -------
-    list[str]
+    list[Line]
         Lines.
     """
-    lines = (ln.replace("\x07", "").strip() for ln in page.get_text().splitlines())
-    return [ln for ln in lines if ln]
+    out: list[Line] = []
+    for block in page.get_text("dict")["blocks"]:
+        for line in block.get("lines", []):  # image blocks have no "lines"
+            text = "".join(s["text"] for s in line["spans"]).replace("\x07", "").strip()
+            if not text:
+                continue
+            spans = [s for s in line["spans"] if s["text"].strip()]
+            main = max(spans, key=lambda s: len(s["text"].strip()))
+            style = (main["font"], main["color"])
+            if RUNNING_HEADER_RE.match(text):
+                continue
+            out.append(Line(text, kind=style_kind(*style), style=style))
+    if out and PAGE_NUMBER_RE.match(out[-1]):
+        out.pop()
+    return out
 
 
 # Sector code inside page text: "75G04", "75G01-02", "95G05-A", and the
@@ -226,11 +436,88 @@ CODES_PART = rf"(?:{CODE_TOKEN}[,\s]*(?:et\s+)?)+"
 HEADING_RE = re.compile(rf"^Secteurs?\s+({CODES_PART})(Sud|Nord|Est|Ouest)?$")
 # Second line of a long heading: "77G05 77G06 77G07 77G08 77G09".
 CONTINUATION_RE = re.compile(rf"^{CODES_PART}$")
-# Inside a shared block, a line can attribute what follows to one sector:
-# "Secteur 75G14 : 01 45 65 61 19" (phone of that sector only), or a
-# "Secteur 75G27" line alone right after "CMP" (that CMP is 75G27's).
+# Codes of an in-block owner tag, which also use "/" as separator:
+# "Secteurs 94G01 / 94G02 / 94G03 / 94G04".
+TAG_CODES = rf"(?:{CODE_TOKEN}\s*(?:[,/]|\bet\b)?\s*)+"
+# In-block owner tags: "Secteur 75G19", "Secteurs 75G20-21",
+# "Structure intersectorielle : 92G01, 92G02,".
+TAG_RE = re.compile(rf"^(?:Secteurs?\s+|Structures?\s+intersectorielles?\s*:\s*)({TAG_CODES})$")
+# Second line of a tag: "/ 94G05" or "92G03, 92G04".
+TAG_CONTINUATION_RE = re.compile(rf"^[,/]?\s*({TAG_CODES})$")
+# A line can attribute a phone to one sector: "Secteur 75G14 : 01 45 65 61 19".
 INLINE_SECTOR_RE = re.compile(rf"^Secteurs?\s+({CODE_TOKEN})\s*:")
 OWNER_TAG_RE = re.compile(rf"^Secteur\s+({CODE_TOKEN})$")
+
+
+def expand_code(code: str) -> list[str]:
+    """
+    Expand a combined sector code into the sectors it stands for.
+
+    Examples
+    --------
+    >>> expand_code("75G20-21")
+    ['75G20', '75G21']
+    >>> expand_code("75G05-G06")
+    ['75G05', '75G06']
+    >>> expand_code("95G05-A")
+    ['95G05-A']
+
+    Parameters
+    ----------
+    code : str
+        Sector code. A numeric suffix is a range of merged sectors, any other
+        suffix ("-A", "-Sud") is a sub-sector and is kept as is.
+
+    Returns
+    -------
+    list[str]
+        Individual sector codes.
+    """
+    m = re.match(r"^(\d{2}[GI])(\d{2})-[GI]?(\d{2})$", code)
+    if not m:
+        return [code]
+    prefix, first, last = m.group(1), int(m.group(2)), int(m.group(3))
+    if last < first:
+        return [code]
+    return [f"{prefix}{n:02d}" for n in range(first, last + 1)]
+
+
+def codes_overlap(a: list[str], b: list[str]) -> bool:
+    """
+    Tell whether two lists of sector codes share a sector once expanded.
+
+    "75G20" and "75G20-21" overlap, so a "Secteur 75G20" tag inside the block
+    of the merged sector "75G20-21" is kept for it.
+
+    Parameters
+    ----------
+    a, b : list[str]
+        Sector codes.
+
+    Returns
+    -------
+    bool
+        True if at least one individual sector is in both.
+    """
+    ea = {c for code in a for c in expand_code(code)}
+    return any(c in ea for code in b for c in expand_code(code))
+
+
+def tag_codes(text: str) -> list[str]:
+    """
+    Codes listed in an owner tag line.
+
+    Parameters
+    ----------
+    text : str
+        Tag line or tag continuation line.
+
+    Returns
+    -------
+    list[str]
+        Sector codes in order.
+    """
+    return re.findall(CODE_TOKEN, text)
 
 
 def heading_codes(match: re.Match) -> list[str]:
@@ -284,6 +571,35 @@ class Heading:
     sectorised: bool
 
 
+def is_heading(line: str, enclosing: Heading | None) -> bool:
+    """
+    Tell whether a line is a sector heading, as opposed to an in-block tag.
+
+    Real headings are bold. The same "Secteurs 75G19, 75G20-21" text in a
+    regular font inside a block is an owner tag of the structure around it
+    (Paris p. 167), and must neither start a new block nor end the current
+    one.
+
+    Parameters
+    ----------
+    line : str
+        Page line (a `Line` when read from a page; plain strings are judged
+        on their text only).
+    enclosing : Heading | None
+        The heading whose block we are in, if any.
+
+    Returns
+    -------
+    bool
+        True for a heading.
+    """
+    if not HEADING_RE.match(line):
+        return False
+    if getattr(line, "kind", "") == "body":
+        return False
+    return not (enclosing and is_owner_tag(line, enclosing))
+
+
 def find_headings(lines: list[str]) -> list[Heading]:
     """
     Find all sector headings of a page.
@@ -313,14 +629,8 @@ def find_headings(lines: list[str]) -> list[Heading]:
         elif re.match(r"^(INTERSECTORIEL|STRUCTURES|SOINS ET ACCOMPAGNEMENTS|NON SECTORIS)", ln):
             mode = "inter"
             enclosing = None
-        m = HEADING_RE.match(ln)
-        if m and enclosing and is_owner_tag(ln, enclosing):
-            # "Secteur 75G27" under "Secteurs 75G27, 75G28, 75G29": not a new
-            # heading, it tells which sector the CMP above belongs to.
-            i += 1
-            continue
-        if m:
-            codes = heading_codes(m)
+        if is_heading(ln, enclosing):
+            codes = heading_codes(HEADING_RE.match(ln))
             j = i + 1
             while j < len(lines) and CONTINUATION_RE.match(lines[j]):
                 codes += re.findall(CODE_TOKEN, lines[j])
@@ -337,6 +647,10 @@ def is_owner_tag(line: str, enclosing: Heading) -> bool:
     """
     Tell whether a "Secteur X" line is an owner tag inside a shared block.
 
+    Fallback of `is_heading` for lines whose style is unknown or bold: a tag
+    naming a sector of the multi-sector heading above cannot be a heading of
+    its own.
+
     Parameters
     ----------
     line : str
@@ -348,10 +662,11 @@ def is_owner_tag(line: str, enclosing: Heading) -> bool:
     -------
     bool
         True if `line` names a single sector that is one of the codes of the
-        enclosing multi-sector heading.
+        enclosing multi-sector heading (expanded: "Secteur 75G20" is in
+        "Secteurs 75G19, 75G20-21").
     """
     m = OWNER_TAG_RE.match(line)
-    return bool(m) and len(enclosing.codes) > 1 and m.group(1) in enclosing.codes
+    return bool(m) and len(enclosing.codes) > 1 and codes_overlap([m.group(1)], enclosing.codes)
 
 
 def heading_rank(h: Heading, code: str) -> int | None:
@@ -383,7 +698,7 @@ def heading_rank(h: Heading, code: str) -> int | None:
 
 
 # One entry per heading of the guide: (physical page, page lines, heading).
-HeadingScan = list[tuple[int, list[str], Heading]]
+HeadingScan = list[tuple[int, list[Line], Heading]]
 
 
 def scan_headings(doc: fitz.Document) -> HeadingScan:
@@ -411,7 +726,7 @@ def scan_headings(doc: fitz.Document) -> HeadingScan:
     return out
 
 
-def find_block(scan: HeadingScan, code: str, hint_page: int | None) -> tuple[int, list[str], Heading] | None:
+def find_block(scan: HeadingScan, code: str, hint_page: int | None) -> tuple[int, list[Line], Heading] | None:
     """
     Find the best heading for a sector in the whole guide.
 
@@ -432,7 +747,7 @@ def find_block(scan: HeadingScan, code: str, hint_page: int | None) -> tuple[int
 
     Returns
     -------
-    tuple[int, list[str], Heading] | None
+    tuple[int, list[Line], Heading] | None
         Physical page number, the page lines and the chosen heading.
     """
     best = None
@@ -449,91 +764,368 @@ def find_block(scan: HeadingScan, code: str, hint_page: int | None) -> tuple[int
     return best[1], best[2], best[3]
 
 
+def is_address(line: str) -> bool:
+    """
+    Tell whether a line looks like a street address or a postcode line.
+
+    Parameters
+    ----------
+    line : str
+        Text line.
+
+    Returns
+    -------
+    bool
+        True for "31-33, rue Henri Rochefort" or "75017 Paris", False for an
+        age range like "2 - 18 ans".
+    """
+    if AGE_RE.search(line):
+        return False
+    return bool(POSTCODE_RE.search(line)) or bool(ADDRESS_START_RE.match(line))
+
+
+def set_floor(address_lines: list[str], floor: str) -> list[str]:
+    """
+    Put a floor into a site address, replacing the floor of the site.
+
+    Example: the site "15, avenue de la Porte de Choisy / 1er étage / 75013
+    Paris" has a unit "Secteur 75G19 / 3e étage", whose address must read
+    "15, avenue de la Porte de Choisy, 3e étage, 75013 Paris".
+
+    Parameters
+    ----------
+    address_lines : list[str]
+        Address lines of the site.
+    floor : str
+        Floor or building line of the unit.
+
+    Returns
+    -------
+    list[str]
+        New address lines: the floor goes before the postcode line.
+    """
+    out = [a for a in address_lines if not FLOOR_RE.match(a)]
+    at = next((i for i, a in enumerate(out) if POSTCODE_RE.search(a)), len(out))
+    return out[:at] + [floor] + out[at:]
+
+
+def extract_email(lines: list[str], i: int) -> tuple[str, int]:
+    """
+    Read the email address starting at line `i`, joining a wrapped one.
+
+    Examples of wrapped emails: "mail 92g01-thoretton@eps-" / "rogerprevot.fr"
+    gives "92g01-thoretton@eps-rogerprevot.fr" (the hyphen is part of the
+    domain, the break comes after it).
+
+    Parameters
+    ----------
+    lines : list[str]
+        Block lines.
+    i : int
+        Index of the line holding the "@" (or its broken "ʧ" glyph).
+
+    Returns
+    -------
+    tuple[str, int]
+        The email ("" if none could be read) and the number of lines used.
+    """
+    text = lines[i].replace("ʧ", "@")
+    m = EMAIL_RE.search(text)
+    if not m:
+        return "", 1
+    email = m.group(0)
+    nxt = lines[i + 1] if i + 1 < len(lines) else ""
+    # The address continues on the next line when it stops right after a
+    # hyphen or a dot, or has no dot after the "@" yet ("x@eps-").
+    cut = email.endswith(("-", ".")) or "." not in email.split("@")[1]
+    if cut and EMAIL_TAIL_RE.match(nxt):
+        return email + nxt, 2
+    return email.rstrip("."), 1
+
+
 def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]:
     """
     Turn the lines of a sector block into structures.
 
-    A structure is: one or more name lines, then address lines, then phone
-    lines. A text line appearing after an address or a phone starts the next
-    structure.
+    A structure is: one or more name lines (colored bold), optional italic
+    note lines, address lines, then phone, fax and email lines. Around that
+    simple shape the guides have a few recurring layouts, all handled here:
+
+    - Owner tags ("Secteur 75G19", "Secteurs 94G01 / 94G02") after a name
+      give the sectors owning that structure; before a name, the sectors of
+      every following structure.
+    - A site header followed by units: "Site Henri Ey / address / Secteur
+      75G19 / 3e étage / phone / Secteur 75G20 / 4e étage / phone", or
+      "CMP Centre Eugène Millon / address / CMP Vaugirard / Secteur 75G14 :
+      phone", or "Unités Sarah Bernhardt / - Unité d'entrants ouverte /
+      address / phone". Each unit becomes a structure that copies the site
+      address, and the header is dropped when it has no phone of its own.
+    - After a phone, a new street address is a second site of the same
+      structure, and a parenthesized text ("(déménagement prévu en 2019 :
+      ...)") is a note.
 
     Parameters
     ----------
     lines : list[str]
         Lines after the "Secteur XXX" heading, up to the next stop line.
+        `Line` objects; plain strings are read as "body" lines.
     code : str, optional
-        Sector code. In shared blocks lines like "Secteur 75G15 : 01 45..."
-        belong to one sector only, so the ones of other sectors are skipped.
+        Sector code. In shared blocks, structures owned by other sectors
+        only are dropped.
 
     Returns
     -------
     tuple[str, list[Structure]]
         The "Rattaché à ..." attachment text and the structures.
     """
-    attachment_parts: list[str] = []
-    structures: list[Structure] = []
-    cur = Structure()
-    state = "name"  # name -> address -> phone
+    lines = [ln if isinstance(ln, Line) else Line(ln) for ln in lines]
+    n = len(lines)
     i = 0
-    # "Rattaché au GHU Paris psychiatrie" + continuation line "& neurosciences".
-    while i < len(lines) and (lines[i].lower().startswith("rattach") or (attachment_parts and lines[i].startswith("&"))):
+
+    # "Rattaché au GHU Paris psychiatrie" + "& neurosciences", or "Rattaché au
+    # Centre hospitalier" + "les Murets": continuation lines share the exact
+    # style of the first line. The 92 guide then lists the communes of the
+    # sector in another font ("Gennevilliers", "Villeneuve-"), skipped below.
+    attachment_parts: list[str] = []
+    if i < n and lines[i].lower().startswith("rattach"):
         attachment_parts.append(lines[i])
         i += 1
-    skip_next = False
-    for ln in lines[i:]:
-        if skip_next:
-            skip_next = False
-            if PHONE_RE.match(ln):
-                continue
-        tag = OWNER_TAG_RE.match(ln)
-        if tag:
-            cur.sector = tag.group(1)
-            continue
-        m = INLINE_SECTOR_RE.match(ln)
-        if m and code and m.group(1) != code:
-            # "Secteur 75G16 : 01 45 65 80 99 /" may continue on the next line.
-            skip_next = ln.rstrip().endswith("/")
-            if state == "name" and cur.name:
-                # The structure named just above has no address: it is one of
-                # the per-sector CMPs of a shared block, owned by that other
-                # sector ("CMP Vaugirard" / "Secteur 75G14 : 01 ..." /
-                # "CMP Javel" / "Secteur 75G16 : 01 ..."). Without this its
-                # name would be glued to the next structure's name.
-                cur.sector = m.group(1)
-                structures.append(cur)
-                cur = Structure()
-            continue
-        phones = extract_phones(ln)
-        is_fax = ln.lower().startswith("fax")
-        if phones:
-            if is_fax:
-                cur.fax += phones
-            else:
-                cur.phones += phones
-            state = "phone"
-            continue
-        if "@" in ln or ln.lower().startswith(("www.", "http")):
-            continue
-        is_addr = bool(POSTCODE_RE.search(ln)) or bool(ADDRESS_START_RE.match(ln))
-        if is_addr and state in ("name", "address") and cur.name:
-            cur.address = f"{cur.address}, {ln}" if cur.address else ln
-            state = "address"
-            continue
-        # Plain text: new structure if the current one is complete.
-        if state in ("address", "phone"):
-            structures.append(cur)
-            cur = Structure()
-            state = "name"
-        cur.name = f"{cur.name} {ln}".strip() if cur.name else ln
-    if cur.name or cur.phones:
+        while (
+            i < n
+            and lines[i].style == lines[i - 1].style
+            and lines[i].kind != "name"
+            and not (TAG_RE.match(lines[i]) or extract_phones(lines[i]) or is_address(lines[i]))
+        ):
+            attachment_parts.append(lines[i])
+            i += 1
+
+    structures: list[Structure] = []
+    cur: Structure | None = None
+    # Last structure opened by a name line: the site whose name and address
+    # units copy.
+    base: Structure | None = None
+    # name -> address -> phone. "name": reading the name and notes,
+    # "address": reading address lines, "phone": numbers/emails seen.
+    state = "name"
+    # Owners announced before any name ("Secteurs 94G01 / ... / 94G05" then
+    # "Équipe Mobile ..."): they apply to every following structure.
+    block_owners: list[str] = []
+    in_paren = False
+
+    def start(name: str, *, parent: Structure | None = None, site: str = "", address: list[str] | None = None) -> Structure:
+        """Open a new structure and make it current."""
+        nonlocal cur, state
+        cur = Structure(
+            name=name,
+            address_lines=list(address or []),
+            owners=list(block_owners),
+            site=site,
+            parent=parent,
+        )
         structures.append(cur)
+        state = "address" if address else "name"
+        return cur
+
+    def unit(*, name: str = "", site: str = "", owners: list[str] | None = None) -> None:
+        """Open a unit of the current site `base`, copying its address."""
+        start(name or base.name, parent=base, site=site, address=base.address_lines)
+        if owners:
+            cur.owners = owners
+
+    def read_tag(j: int) -> tuple[list[str], int]:
+        """Codes of the tag at line j and the number of lines it spans."""
+        codes = tag_codes(lines[j])
+        used = 1
+        while j + used < n and TAG_CONTINUATION_RE.match(lines[j + used]) and (
+            lines[j + used - 1].rstrip().endswith((",", "/")) or lines[j + used].startswith(("/", ","))
+        ):
+            codes += tag_codes(lines[j + used])
+            used += 1
+        return codes, used
+
+    while i < n:
+        ln = lines[i]
+        nxt = lines[i + 1] if i + 1 < n else Line("")
+
+        # Before the first name, only tags matter: the 92 commune lists and
+        # other preamble lines are not structures.
+        if cur is None and ln.kind != "name":
+            if TAG_RE.match(ln):
+                block_owners, used = read_tag(i)
+                i += used
+                continue
+            if not (extract_phones(ln) or is_address(ln)):
+                i += 1
+                continue
+            # A structure without a styled name (unknown layout): keep its
+            # data rather than losing phones.
+            start("")
+
+        if in_paren:
+            cur.note_lines.append(ln)
+            in_paren = ")" not in ln
+            i += 1
+            continue
+
+        # Emails: "x@y.fr", "mail x@y.fr", possibly wrapped on two lines.
+        if "@" in ln or "ʧ" in ln:
+            email, used = extract_email(lines, i)
+            if email and cur is not None and email not in cur.emails:
+                cur.emails.append(email)
+            i += used
+            continue
+        if ln.lower().startswith(("www.", "http")):
+            i += 1
+            continue
+
+        # Owner tags: "Secteur 75G19", "Secteurs 94G01 / 94G02".
+        if TAG_RE.match(ln):
+            codes, used = read_tag(i)
+            after = lines[i + used] if i + used < n else Line("")
+            if state == "name" and cur is not None and cur.name and not cur.address_lines:
+                cur.owners = codes
+            elif after.kind == "name" or not after:
+                # Introduces the next structures.
+                block_owners = codes
+            else:
+                # "Site Henri Ey / address / Secteur 75G19 / 3e étage / phone":
+                # a unit of the site.
+                unit(owners=codes)
+            i += used
+            continue
+
+        # "Secteur 75G14 : 01 45 65 61 19": a phone of one sector only.
+        m = INLINE_SECTOR_RE.match(ln)
+        if m:
+            if state != "name" and base is not None and (cur.phones or cur is base):
+                # "Site Sainte-Anne / address / Secteur 75G14 : 01 ... /
+                # Secteur 75G15 : 01 ...": one unit of the site per sector.
+                unit(owners=[m.group(1)])
+            else:
+                cur.owners = [m.group(1)]
+            phones, fax = split_fax(ln[m.end() :])
+            cur.phones += phones
+            cur.fax += fax
+            state = "phone"
+            i += 1
+            continue
+
+        phones, fax = split_fax(ln)
+        if phones or fax:
+            cur.phones += [p for p in phones if p not in cur.phones]
+            cur.fax += [p for p in fax if p not in cur.fax]
+            state = "phone"
+            i += 1
+            continue
+
+        if ln.kind == "name" and cur is not None and cur.name and state == "name" and SITE_RE.match(ln):
+            # "Unités d'hospitalisation" / "Site Henri Ey": the site is where
+            # the structure is, part of its address rather than of its name.
+            cur.address_lines.append(ln)
+            state = "address"
+            i += 1
+            continue
+        if ln.kind == "name":
+            if cur is None or state != "name" or cur.parent is not None:
+                start(ln)
+                base = cur
+            else:
+                cur.name = join_lines([cur.name, ln])
+            i += 1
+            continue
+
+        # "- Unité d'entrants ouverte" under "Unités d'hospitalisation « Sarah
+        # Bernhardt »": a named unit of that site.
+        if re.match(r"^[-–]\s+\S", ln) and base is not None:
+            unit(name=f"{base.name} - {ln[1:].strip()}")
+            i += 1
+            continue
+
+        # A unit named right before its phone, under a site header:
+        # "CMP Centre Eugène Millon / address / CMP Vaugirard / Secteur
+        # 75G14 : 01 ...", "Site des Hôpitaux de Saint-Maurice / address /
+        # Unité d'hospitalisation Averroès / 01 ...", or a phone label "CMP /
+        # address / Petite et jeune enfance : 2-6 ans : / 01 ...".
+        if (
+            base is not None
+            and (state == "phone" or (state == "address" and cur is base))
+            and not (is_address(ln) or FLOOR_RE.match(ln) or ln.startswith("("))
+            and (INLINE_SECTOR_RE.match(nxt) or (ln.kind == "strong" and any(split_fax(nxt))))
+        ):
+            if ln.rstrip().endswith(":"):
+                # French typography puts a no-break space before the colon.
+                label = re.sub(r"[\s:]+$", "", ln)
+                unit(name=f"{base.name} - {label}")
+            else:
+                unit(name=ln, site=base.name)
+            i += 1
+            continue
+
+        # Descriptions: italic text, age ranges and bullet lists.
+        if ln.startswith("•"):
+            cur.note_lines.append(ln)
+            i += 1
+            continue
+        if ln.kind == "note" or AGE_RE.search(ln):
+            cur.note_lines.append(ln)
+            i += 1
+            continue
+
+        if state == "phone":
+            if ln.startswith("("):
+                # "(déménagement prévu en 2019 :" ... "94360 Bry-sur-Marne)".
+                cur.note_lines.append(ln)
+                in_paren = ")" not in ln
+            elif is_address(ln) and base is not None:
+                # A second site of the same structure.
+                start(base.name, address=[ln])
+            elif FLOOR_RE.match(ln) and base is not None:
+                start(base.name, parent=base, address=set_floor(base.address_lines, ln))
+            elif is_address(nxt) and base is not None:
+                # Site name line ("Centre hospitalier les Murets") before the
+                # street address of a second site.
+                start(base.name, address=[ln])
+            else:
+                cur.note_lines.append(ln)
+            i += 1
+            continue
+
+        # state "name" or "address", a regular or bold line.
+        if is_address(ln) or FLOOR_RE.match(ln):
+            if cur.parent is not None and FLOOR_RE.match(ln):
+                cur.address_lines = set_floor(cur.address_lines, ln)
+            else:
+                cur.address_lines.append(ln)
+            state = "address"
+        elif state == "address" or is_address(nxt) or FLOOR_RE.match(nxt):
+            # Site or building name inside an address ("Centre hospitalier
+            # les Murets" before "17 rue du Général Leclerc").
+            if cur.parent is not None and state == "address" and not cur.phones:
+                cur.address_lines.append(ln)
+            elif cur.parent is not None:
+                cur.address_lines = [ln]
+                state = "address"
+            else:
+                cur.address_lines.append(ln)
+                state = "address"
+        elif not cur.name:
+            cur.name = ln
+        else:
+            cur.note_lines.append(ln)
+        i += 1
+
+    # A site header whose units carry the phones is not a structure of its
+    # own ("Unités d'hospitalisation Site Henri Ey", "CMP Centre Eugène
+    # Millon"): its name and address live on in its units.
+    parents = {id(s.parent) for s in structures if s.parent is not None}
+    structures = [
+        s for s in structures if not (id(s) in parents and not (s.phones or s.fax or s.emails))
+    ]
     if code:
-        structures = [s for s in structures if not s.sector or s.sector == code]
-    # Fix "NAME -\nREST" line breaks: "CMP ACHÈRES - CHI POISSY –" style
-    # names are kept as is; only collapse double spaces.
+        structures = [s for s in structures if not s.owners or codes_overlap(s.owners, [code])]
     for s in structures:
-        s.name = re.sub(r"\s+", " ", s.name)
-    return " ".join(attachment_parts), structures
+        s.name = re.sub(r"\s+", " ", s.name).strip()
+    return join_lines(attachment_parts), structures
 
 
 def parse_sector(scan: HeadingScan, code: str, hint_page: int | None) -> SectorInfo | None:
@@ -567,9 +1159,9 @@ def parse_sector(scan: HeadingScan, code: str, hint_page: int | None) -> SectorI
     if found is None:
         return None
     pno, lines, heading = found
-    block: list[str] = []
+    block: list[Line] = []
     for ln in lines[heading.body_start :]:
-        if STOP_RE.match(ln) or (HEADING_RE.match(ln) and not is_owner_tag(ln, heading)):
+        if STOP_RE.match(ln) or is_heading(ln, heading):
             break
         block.append(ln)
     attachment, structures = parse_block(block, code=lookup)

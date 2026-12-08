@@ -10,7 +10,7 @@ import pytest
 from communes import match_commune, normalize_name, parse_qualifier, split_part
 from index_parser import index_columns, is_qualifier, merge_star_codes
 from pdf_layout import Word
-from sector_parser import HEADING_RE, extract_phones, heading_codes, parse_block
+from sector_parser import HEADING_RE, Line, extract_phones, heading_codes, parse_block
 
 
 # ---------------------------------------------------------------- phones
@@ -42,18 +42,30 @@ def test_heading_codes(heading: str, codes: list[str]) -> None:
 
 
 # ---------------------------------------------------------------- sector blocks
+def styled(rows: list[tuple[str, str]]) -> list[Line]:
+    """Build the styled lines `page_lines` would return for ``rows``.
+
+    Each row is ``(kind, text)`` with the kinds of `style_kind`: "name"
+    (colored structure name), "strong" (other bold text), "body" (regular
+    text) and "note" (italic). The rows below are copied from real pages.
+    """
+    return [Line(text, kind=kind) for kind, text in rows]
+
+
 def test_parse_block_basic() -> None:
     att, st = parse_block(
-        [
-            "Rattaché au GHU Paris psychiatrie",
-            "& neurosciences",
-            "CMP",
-            "40, rue Ordener, 75018 Paris",
-            "01 42 59 83 40",
-            "CATTP",
-            "8, rue Jean Dolfus, 75018 Paris",
-            "01 42 28 83 63",
-        ],
+        styled(
+            [
+                ("strong", "Rattaché au GHU Paris psychiatrie"),
+                ("strong", "& neurosciences"),
+                ("name", "CMP"),
+                ("body", "40, rue Ordener, 75018 Paris"),
+                ("body", "01 42 59 83 40"),
+                ("name", "CATTP"),
+                ("body", "8, rue Jean Dolfus, 75018 Paris"),
+                ("body", "01 42 28 83 63"),
+            ]
+        ),
         code="75G23",
     )
     assert att == "Rattaché au GHU Paris psychiatrie & neurosciences"
@@ -63,20 +75,218 @@ def test_parse_block_basic() -> None:
     ]
 
 
-def test_parse_block_per_sector_cmp_of_shared_block() -> None:
-    """Shared Paris 15e block: each "CMP X" line is followed by the phone of
-    its own sector only. "CMP Vaugirard" (75G14) used to be glued to "CMP
-    Javel" and shown for 75G16."""
-    lines = [
-        "CMP Vaugirard",
-        "Secteur 75G14 : 01 45 65 61 19",
-        "CMP Javel",
-        "Secteur 75G16 : 01 45 65 61 11",
+# Paris guide p162 (15e): one site name, then one CMP per sector, each with
+# the phone of its own sector only.
+P162 = styled(
+    [
+        ("name", "CMP Centre Eugène Millon"),
+        ("body", "3-5, rue Eugène Millon"),
+        ("body", "75015 Paris"),
+        ("strong", "CMP Vaugirard"),
+        ("body", "Secteur 75G14 : 01 45 65 61 19"),
+        ("strong", "CMP Grenelle"),
+        ("body", "Secteur 75G15 : 01 45 65 61 21"),
+        ("strong", "CMP Javel"),
+        ("body", "Secteur 75G16 : 01 45 65 61 11"),
     ]
-    _, st = parse_block(lines, code="75G16")
-    assert [(s.name, s.phones) for s in st] == [("CMP Javel", ["01 45 65 61 11"])]
-    _, st = parse_block(lines, code="75G14")
-    assert [(s.name, s.phones) for s in st] == [("CMP Vaugirard", ["01 45 65 61 19"])]
+)
+
+
+@pytest.mark.parametrize(
+    "code, name, phone",
+    [
+        ("75G14", "CMP Vaugirard", "01 45 65 61 19"),
+        ("75G15", "CMP Grenelle", "01 45 65 61 21"),
+        ("75G16", "CMP Javel", "01 45 65 61 11"),
+    ],
+)
+def test_parse_block_per_sector_cmp_of_shared_block(code: str, name: str, phone: str) -> None:
+    """"CMP Vaugirard" (75G14) used to be glued to "CMP Javel" and shown for
+    75G16. Each unit keeps the address and the name of its site."""
+    _, st = parse_block(P162, code=code)
+    assert [(s.name, s.site, s.address, s.phones) for s in st] == [
+        (name, "CMP Centre Eugène Millon", "3-5, rue Eugène Millon, 75015 Paris", [phone])
+    ]
+
+
+# Paris guide p167 (17e): owner tags in regular font under the names, floors
+# inside the address, fax lines, and one hospital site split per floor.
+P167 = styled(
+    [
+        ("strong", "Rattachés au GHU Paris psychiatrie"),
+        ("strong", "& neurosciences"),
+        ("name", "Unité intersectorielle d’accueil (UIA)"),
+        ("name", "Unité d’hospitalisation"),
+        ("body", "Secteurs 75G19, 75G20-21"),
+        ("name", "Site Henri Ey"),
+        ("body", "15, avenue de la Porte de Choisy"),
+        ("body", "1er étage"),
+        ("body", "75013 Paris"),
+        ("body", "01 69 25 43 87 / 01 69 25 43 86"),
+        ("body", "fax : 01 69 25 43 88"),
+        ("name", "CMP Rochefort"),
+        ("body", "Secteur 75G19"),
+        ("body", "31-33, rue Henri Rochefort"),
+        ("body", "75017 Paris"),
+        ("body", "01 47 66 04 50"),
+        ("name", "CATTP"),
+        ("body", "Secteurs 75G20-21"),
+        ("body", "5, rue Lebouteux"),
+        ("body", "75017 Paris"),
+        ("body", "01 44 15 99 64"),
+        ("body", "fax : 01 44 15 99 63"),
+        ("name", "HJ"),
+        ("note", "Troubles aigus, subaigus"),
+        ("body", "17, rue Armaillé"),
+        ("body", "75017 Paris"),
+        ("body", "01 56 68 70 22"),
+        ("name", "Unités d’hospitalisation"),
+        ("name", "Site Henri Ey"),
+        ("body", "15, avenue de la Porte de Choisy"),
+        ("body", "1er étage"),
+        ("body", "75013 Paris"),
+        ("body", "Secteur 75G19"),
+        ("body", "3e étage"),
+        ("body", "01 69 25 44 00"),
+        ("body", "Secteur 75G20"),
+        ("body", "4e étage"),
+        ("body", "01 69 25 44 11"),
+    ]
+)
+
+
+def test_parse_block_owner_tags_and_floors() -> None:
+    """The owner tags used to be ignored (CMP Rochefort shown for 75G20) and
+    the floors used to become structure names ("3e étage")."""
+    _, st = parse_block(P167, code="75G19")
+    got = [(s.name, s.address, s.phones, s.fax, s.note) for s in st]
+    assert got == [
+        (
+            "Unité intersectorielle d’accueil (UIA) Unité d’hospitalisation",
+            "Site Henri Ey, 15, avenue de la Porte de Choisy, 1er étage, 75013 Paris",
+            ["01 69 25 43 87", "01 69 25 43 86"],
+            ["01 69 25 43 88"],
+            "",
+        ),
+        ("CMP Rochefort", "31-33, rue Henri Rochefort, 75017 Paris", ["01 47 66 04 50"], [], ""),
+        ("HJ", "17, rue Armaillé, 75017 Paris", ["01 56 68 70 22"], [], "Troubles aigus, subaigus"),
+        (
+            "Unités d’hospitalisation",
+            "Site Henri Ey, 15, avenue de la Porte de Choisy, 3e étage, 75013 Paris",
+            ["01 69 25 44 00"],
+            [],
+            "",
+        ),
+    ]
+    _, st = parse_block(P167, code="75G20")
+    assert [s.name for s in st] == [
+        "Unité intersectorielle d’accueil (UIA) Unité d’hospitalisation",
+        "CATTP",
+        "HJ",
+        "Unités d’hospitalisation",
+    ]
+    assert st[1].fax == ["01 44 15 99 63"]
+    assert "4e étage" in st[3].address
+
+
+def test_parse_block_emails_units_and_slash_tags() -> None:
+    """94 guide p66: "fax" lines without colon, emails, "- Unité" sub-units of
+    a named group and owner tags separated by "/" over two lines."""
+    lines = styled(
+        [
+            ("name", "Centre médico-psychologique CMP"),
+            ("name", "Artemisia"),
+            ("body", "70, rue de Fontenay"),
+            ("body", "94300 Vincennes"),
+            ("body", "01 43 28 96 18"),
+            ("body", "fax 01 43 28 70 33"),
+            ("body", "secretariat.cmpvincennes@ght94n.fr"),
+            ("name", "Unités d’hospitalisation « Sarah Bernhardt »"),
+            ("strong", "- Unité d’hospitalisation entrants protégée"),
+            ("strong", "Centre hospitalier les Murets"),
+            ("body", "17 rue du Général Leclerc"),
+            ("body", "94510 La Queue-en-Brie"),
+            ("body", "01 45 93 71 82"),
+            ("body", "secretariat.1er-secteur@ght94n.fr"),
+            ("strong", "- Unité d’entrants ouverte"),
+            ("strong", "Centre hospitalier les Murets"),
+            ("body", "17, rue du Général Leclerc"),
+            ("body", "94510 La Queue-en-Brie"),
+            ("body", "01 45 93 71 82"),
+            ("strong", "Secteurs 94G01 / 94G02 / 94G03 / 94G04"),
+            ("strong", "/ 94G05"),
+            ("name", "Équipe Mobile Psychiatrie Précarité EMPP"),
+            ("body", "17, rue du Général Leclerc"),
+            ("body", "94510 La Queue-en-Brie"),
+            ("body", "01 45 93 77 09"),
+            ("body", "empp@ght94n.fr"),
+        ]
+    )
+    _, st = parse_block(lines, code="94G01")
+    assert [(s.name, s.phones, s.fax, s.emails) for s in st] == [
+        (
+            "Centre médico-psychologique CMP Artemisia",
+            ["01 43 28 96 18"],
+            ["01 43 28 70 33"],
+            ["secretariat.cmpvincennes@ght94n.fr"],
+        ),
+        (
+            "Unités d’hospitalisation « Sarah Bernhardt » - Unité d’hospitalisation entrants protégée",
+            ["01 45 93 71 82"],
+            [],
+            ["secretariat.1er-secteur@ght94n.fr"],
+        ),
+        ("Unités d’hospitalisation « Sarah Bernhardt » - Unité d’entrants ouverte", ["01 45 93 71 82"], [], []),
+        ("Équipe Mobile Psychiatrie Précarité EMPP", ["01 45 93 77 09"], [], ["empp@ght94n.fr"]),
+    ]
+    assert st[1].address.startswith("Centre hospitalier les Murets, 17 rue")
+    assert st[3].owners == ["94G01", "94G02", "94G03", "94G04", "94G05"]
+    _, st = parse_block(lines, code="94G06")
+    assert [s.name for s in st] == [
+        "Centre médico-psychologique CMP Artemisia",
+        "Unités d’hospitalisation « Sarah Bernhardt » - Unité d’hospitalisation entrants protégée",
+        "Unités d’hospitalisation « Sarah Bernhardt » - Unité d’entrants ouverte",
+    ]
+
+
+def test_parse_block_labelled_phones() -> None:
+    """Paris guide p43 (75I06): bold "label :" lines before a phone are units
+    of the CMP. The age range used to be eaten as a note, and the fax glued
+    on the phone line was read as a phone."""
+    _, st = parse_block(
+        styled(
+            [
+                ("name", "CMP"),
+                ("body", "26, boulevard Brune"),
+                ("body", "75014 Paris"),
+                ("strong", "Petite et jeune enfance : 2-6 ans :"),
+                ("body", "01 45 65 81 25"),
+                ("strong", "Grande enfance : 6-12 ans :"),
+                ("body", "01 45 65 61 15 / fax : 01 43 20 48 99"),
+            ]
+        ),
+        code="75I06",
+    )
+    assert [(s.name, s.address, s.phones, s.fax) for s in st] == [
+        ("CMP - Petite et jeune enfance : 2-6 ans", "26, boulevard Brune, 75014 Paris", ["01 45 65 81 25"], []),
+        ("CMP - Grande enfance : 6-12 ans", "26, boulevard Brune, 75014 Paris", ["01 45 65 61 15"], ["01 43 20 48 99"]),
+    ]
+
+
+@pytest.mark.parametrize(
+    "rows, email",
+    [
+        # "mail" prefix and email wrapped after a "-" of the domain (92 guide).
+        ([("body", "mail 92g01-thoretton@eps-"), ("body", "rogerprevot.fr")], "92g01-thoretton@eps-rogerprevot.fr"),
+        # "ʧ" is how some guides encode the "@" glyph.
+        ([("body", "cmp.pierrefitteʧch-stdenis.fr")], "cmp.pierrefitte@ch-stdenis.fr"),
+        ([("body", "Mail : cmp@exemple.fr")], "cmp@exemple.fr"),
+    ],
+)
+def test_parse_block_emails(rows: list[tuple[str, str]], email: str) -> None:
+    head = [("name", "CMP"), ("body", "1, rue de Paris"), ("body", "75001 Paris"), ("body", "01 00 00 00 00")]
+    _, st = parse_block(styled(head + rows), code="75G01")
+    assert st[0].emails == [email]
 
 
 # ---------------------------------------------------------------- communes
