@@ -11,7 +11,7 @@
 
 import {
   esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, parseKeys, holder, sectorKind, unitLabel,
-  loadData, LOAD_ERROR, injectAnalytics, showVersion,
+  loadData, LOAD_ERROR, injectAnalytics, showVersion, SITE,
 } from "./common.js";
 
 const $ = (sel) => document.querySelector(sel);
@@ -52,7 +52,7 @@ function render() {
     : `<p class="warn noprint">Aucune structure sélectionnée : retournez à la recherche et cliquez sur l'icône imprimante d'une structure.</p>`;
   $("#cpoa").innerHTML = $("#with-cpoa").checked ? cpoaHtml(data, "Urgences psychiatriques.") : "";
   const guides = [...new Set(items.map((it) => holder(data, it.code).d))].map((d) => `${data.guides[d].title} ${data.guides[d].edition}`);
-  $("#foot").textContent = `Source : guide${guides.length > 1 ? "s" : ""} santé mentale du Psycom${guides.length ? ` (${guides.join(", ")})` : ""}. Imprimé le ${new Date().toLocaleDateString("fr-FR")} avec psymap.`;
+  $("#foot").textContent = `Source : guide${guides.length > 1 ? "s" : ""} santé mentale du Psycom${guides.length ? ` (${guides.join(", ")})` : ""}. Imprimé le ${new Date().toLocaleDateString("fr-FR")} avec psymap (${SITE}).`;
 }
 
 /** Mirror the textarea into the div that is printed instead of it. */

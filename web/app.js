@@ -15,7 +15,7 @@ import {
 } from "./search.js";
 import {
   esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
-  loadData, LOAD_ERROR, injectAnalytics, showVersion, adaptiveDebounce,
+  loadData, LOAD_ERROR, injectAnalytics, showVersion, adaptiveDebounce, SITE,
 } from "./common.js";
 
 const GEOCODER = "https://data.geopf.fr/geocodage/search";
@@ -585,6 +585,8 @@ $("#clear").addEventListener("click", () => {
 
 injectAnalytics();
 showVersion();
+$("#site").textContent = SITE;
+$("#site").href = `https://${SITE}`;
 
 loadData()
   .then((data) => {
