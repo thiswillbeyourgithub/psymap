@@ -25,18 +25,21 @@
     </nav>
   </header>
   <main id="sheet">
-    <h1 id="title">Coordonnées de votre lieu de soins</h1>
-    <label class="noprint small" for="note">Message pour le patient (facultatif, imprimé tel quel, jamais enregistré) :</label>
-    <textarea id="note" class="noprint" rows="4" placeholder="ex. Vous avez rendez-vous le …/…/… à …h… dans ce CMP sectorisé."></textarea>
-    <!-- Paper copy of the note: a textarea prints with its scrollbar and cuts
-         long text, a div with pre-wrap prints every line. -->
-    <div id="note-print" class="printonly"></div>
-    <div id="items"></div>
+    <p class="noprint info">Toute la fiche est modifiable : cliquez dans le texte pour l'adapter au patient (rendez-vous, horaires, structure à rayer...). Ce que vous écrivez n'est jamais enregistré ni envoyé, et disparaît en rechargeant la page.</p>
     <label class="noprint small"><input type="checkbox" id="with-cpoa" checked> Ajouter les urgences psychiatriques (CPOA)</label>
-    <div id="cpoa"></div>
-    <p class="small" id="foot"></p>
+    <!-- The printed sheet, edited in place (print.js). The controls inside
+         (remove buttons, guide links) are contenteditable="false" and
+         noprint. -->
+    <div id="doc" contenteditable="true" spellcheck="true">
+      <h1 id="title">Coordonnées de votre lieu de soins</h1>
+      <div id="note" data-placeholder="Message pour le patient, par exemple : Vous avez rendez-vous le …/…/… à …h… dans ce CMP sectorisé."></div>
+      <div id="items"></div>
+      <div id="cpoa"></div>
+      <p class="small" id="foot"></p>
+    </div>
     <div class="noprint actions">
       <button type="button" id="print" class="primary">Imprimer</button>
+      <button type="button" id="reset" class="link">Rétablir le texte d'origine</button>
       <a href="./">Retour à la recherche</a>
     </div>
   </main>

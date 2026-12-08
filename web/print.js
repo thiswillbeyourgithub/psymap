@@ -1,12 +1,18 @@
 /*
  * psymap print page: the structures picked on the search page (app.js), a
- * free text for the patient ("vous avez rendez-vous le ... dans ce CMP
+ * message for the patient ("vous avez rendez-vous le ... dans ce CMP
  * sectorisé") and a button that opens the browser's print dialog.
  *
  * The structures come from the URL fragment, "#s=75G16:1,75I07:0,U12:0" (see
  * common.js structureKey and holder), and are read back from data.jsonl, so the page can
- * be reloaded or bookmarked. The free text stays in the page only: it may
- * contain the patient's name, so it is never stored nor put in the URL.
+ * be reloaded or bookmarked.
+ *
+ * The whole sheet (#doc) is contenteditable, so the clinician adapts any
+ * line to the patient before printing. Edits stay in the page only: they
+ * may contain the patient's name, so they are never stored nor put in the
+ * URL. To keep them, the sheet is rendered once (load, or a fragment edited
+ * by hand); removing a structure or toggling the CPOA only touches its own
+ * element, and "Rétablir le texte d'origine" renders it again.
  */
 
 import {
@@ -33,49 +39,57 @@ function itemHtml({ key, code, i }) {
     ? `${esc(unitLabel(s))}.`
     : `Secteur ${esc(code)} (${sectorKind(code) === "c" ? "enfants et adolescents" : "adultes"}).${s.att ? ` ${esc(s.att)}.` : ""}`;
   return `<section class="item">
-    <button type="button" class="icon-btn noprint" data-remove="${esc(key)}" aria-label="Retirer" title="Retirer de la page">×</button>
+    <button type="button" class="icon-btn noprint" contenteditable="false" data-remove="${esc(key)}" aria-label="Retirer" title="Retirer de la page">×</button>
     <h2>${esc(x.name)}</h2>
     ${x.site ? `<p class="site">Site : ${esc(x.site)}</p>` : ""}
     ${x.addr ? `<p class="addr">${esc(x.addr)}</p>` : ""}
     ${x.phones.length ? `<p class="phones">${x.phones.map(tel).join(" ")}</p>` : ""}
     ${extrasHtml(x) ? `<p class="extras">${extrasHtml(x)}</p>` : ""}
     <p class="small">${where}</p>
-    <p class="noprint">${pdfLink(data, s.d, s.page, unit ? "Page du guide" : "Fiche secteur")}</p>
+    <p class="noprint" contenteditable="false">${pdfLink(data, s.d, s.page, unit ? "Page du guide" : "Fiche secteur")}</p>
   </section>`;
 }
 
+/** CPOA block, on its own so toggling it keeps the edits elsewhere. */
+const renderCpoa = () => {
+  $("#cpoa").innerHTML = $("#with-cpoa").checked ? cpoaHtml(data, "Urgences psychiatriques.") : "";
+};
+
+/** The whole sheet from the fragment, dropping every edit. */
 function render() {
   const items = parseKeys(data, hashKeys());
+  $("#note").innerHTML = "";
   $("#title").textContent = items.length > 1 ? "Coordonnées de vos lieux de soins" : "Coordonnées de votre lieu de soins";
   $("#items").innerHTML = items.length
     ? items.map(itemHtml).join("")
-    : `<p class="warn noprint">Aucune structure sélectionnée : retournez à la recherche et cliquez sur l'icône imprimante d'une structure.</p>`;
-  $("#cpoa").innerHTML = $("#with-cpoa").checked ? cpoaHtml(data, "Urgences psychiatriques.") : "";
+    : `<p class="warn noprint" contenteditable="false">Aucune structure sélectionnée : retournez à la recherche et cliquez sur l'icône imprimante d'une structure.</p>`;
+  renderCpoa();
   const guides = [...new Set(items.map((it) => holder(data, it.code).d))].map((d) => `${data.guides[d].title} ${data.guides[d].edition}`);
   $("#foot").textContent = `Source : guide${guides.length > 1 ? "s" : ""} santé mentale du Psycom${guides.length ? ` (${guides.join(", ")})` : ""}. Imprimé le ${new Date().toLocaleDateString("fr-FR")} avec psymap (${SITE}).`;
 }
 
-/** Mirror the textarea into the div that is printed instead of it. */
-const syncNote = () => {
-  $("#note-print").textContent = $("#note").value;
-};
-
-$("#note").addEventListener("input", syncNote);
-$("#with-cpoa").addEventListener("change", render);
-$("#print").addEventListener("click", () => {
-  syncNote();
-  window.print();
+// An emptied note may keep a stray <br>: clear it so its placeholder (CSS
+// #note:empty) comes back and it takes no room on paper. Input events fire
+// on the editing host (#doc), not on the note itself.
+$("#doc").addEventListener("input", () => {
+  const n = $("#note");
+  if (!n.textContent.trim() && n.innerHTML) n.innerHTML = "";
 });
-// Removing a structure rewrites the fragment, which re-renders.
+$("#with-cpoa").addEventListener("change", renderCpoa);
+$("#print").addEventListener("click", () => window.print());
+$("#reset").addEventListener("click", render);
+// Removing a structure drops its block only, so the other edits stay, and
+// updates the fragment with replaceState, which fires no hashchange (a
+// reload then shows the remaining structures).
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-remove]");
   if (!b) return;
   const keys = hashKeys().filter((k) => k !== b.dataset.remove);
-  location.hash = "s=" + encodeURIComponent(keys.join(","));
+  history.replaceState(null, "", "#s=" + encodeURIComponent(keys.join(",")));
+  b.closest(".item").remove();
 });
+// A fragment edited by hand: another set of structures, rendered anew.
 window.addEventListener("hashchange", render);
-// Ctrl+P works too, not only the button.
-window.addEventListener("beforeprint", syncNote);
 
 injectAnalytics();
 showVersion();

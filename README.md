@@ -54,9 +54,9 @@ Chacune porte une étiquette encadrée avec sa catégorie (« Intersectoriel »,
 
 ### Fiche à imprimer pour le patient
 
-Chaque structure (CMP, CATTP, hôpital de jour...) a une icône d'impression. Elle ouvre une page avec les coordonnées de la structure et un champ de texte libre, par exemple « Vous avez rendez-vous le 12/01 à 14 h dans ce CMP sectorisé. ». Le bouton « Imprimer » ouvre la fenêtre d'impression du navigateur, avec une mise en page noir sur blanc.
+Chaque structure (CMP, CATTP, hôpital de jour...) a une icône d'impression. Elle ouvre une page avec les coordonnées de la structure. Toute la fiche est modifiable sur place : cliquez dans le texte pour changer le titre, ajouter un message sous le titre (par exemple « Vous avez rendez-vous le 12/01 à 14 h dans ce CMP sectorisé. »), corriger un horaire ou rayer une ligne. « Rétablir le texte d'origine » annule toutes ces modifications. Le bouton « Imprimer » ouvre la fenêtre d'impression du navigateur, avec une mise en page noir sur blanc.
 
-Pour mettre plusieurs structures sur la même fiche, cochez leurs cases (ou Maj+clic sur la ligne d'une structure), puis « Imprimer » dans la barre de sélection qui apparaît en bas. Le texte libre n'est jamais enregistré ni envoyé.
+Pour mettre plusieurs structures sur la même fiche, cochez leurs cases (ou Maj+clic sur la ligne d'une structure), puis « Imprimer » dans la barre de sélection qui apparaît en bas. Le texte modifié n'est jamais enregistré ni envoyé : il disparaît en rechargeant la page.
 
 ### Adresse ou secteur introuvable
 

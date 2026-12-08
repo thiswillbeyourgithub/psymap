@@ -373,21 +373,18 @@ button.primary {
    on paper with the controls hidden. */
 .print-page #sheet { max-width: 44rem; margin: 0 auto; padding: 0.8rem 0.9rem 2rem; }
 .print-page h1 { font-size: 1.35rem; margin: 0.4rem 0 0.8rem; }
+/* The editable sheet: a dashed frame on screen tells it can be typed in. */
+#doc { outline: 1px dashed var(--line); outline-offset: 0.4rem; border-radius: 0.2rem; margin-top: 0.8rem; }
+#doc:focus { outline: 2px dashed var(--accent); }
 #note {
-  display: block;
-  width: 100%;
-  margin: 0.3rem 0 0.8rem;
-  padding: 0.6rem 0.7rem;
-  font-size: 1rem;
-  border: 1px solid var(--line);
-  border-radius: 0.5rem;
-  background: var(--card);
-  color: var(--fg);
-  resize: vertical;
+  min-height: 1.4em;
+  margin: 0 0 1rem;
+  padding: 0.3rem 0;
+  font-size: 1.1rem;
+  white-space: pre-wrap;
 }
-#note-print { white-space: pre-wrap; font-size: 1.1rem; margin: 0 0 1rem; }
-#note-print:empty { display: none; }
-.printonly { display: none; }
+/* Placeholder of the empty note (print.js keeps it truly :empty). */
+#note:empty::before { content: attr(data-placeholder); color: var(--muted); font-style: italic; }
 .item {
   position: relative;
   border: 1px solid var(--line);
@@ -407,8 +404,8 @@ button.primary {
 .actions { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; }
 @media print {
   .noprint, #selbar, .searchbox, .top, footer { display: none !important; }
-  .printonly { display: block; }
-  #note-print:empty { display: none; }
+  #note:empty { display: none; }
+  #doc { outline: none !important; margin-top: 0; }
   :root, :root[data-theme="light"] { --fg: #000; --muted: #333; --bg: #fff; --card: #fff; --line: #999; --info-bg: #fff; --accent: #000; --accent-text: #000; }
   body { background: #fff; color: #000; }
   .tel { background: none; padding: 0; color: #000; }
