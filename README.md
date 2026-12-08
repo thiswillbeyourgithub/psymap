@@ -21,11 +21,17 @@ Tapez une adresse, une rue ou une commune, par exemple :
 - `Étampes` : commune partagée entre plusieurs secteurs, avec chaque quartier ;
 - `saint ou` : saisie partielle, avec des propositions de communes ;
 - `vincenes` : faute de frappe, avec « Vouliez-vous dire : Vincennes » ;
-- `Paris 15e` : les secteurs de l'arrondissement (le secteur dépend alors de la rue).
+- `Paris 15e` : les secteurs de l'arrondissement (le secteur dépend alors de la rue) ;
+- `75G16` ou `75g02` : la fiche du secteur (un secteur commun comme 75G01-02 est trouvé par chacun de ses codes) ;
+- `cmp javel`, `cattp rochefort`, `hopital de jour` : les structures dont le nom contient ces mots. Les sigles courants sont reconnus dans les deux sens : `centre medico psychologique artemisia` trouve « CMP Artemisia », et `hdj` trouve les « Hôpital de jour ».
 
 Quand la saisie est ambiguë (rue sans ville, rue partagée sans numéro, numéro hors des tranches listées, parité douteuse), tous les résultats possibles sont affichés avec un avertissement.
 
 La requête est reprise dans l'URL (`#q=...`), un résultat peut donc être mis en favori ou partagé.
+
+### Adulte, enfant ou les deux
+
+Les boutons « Adulte et enfant », « Adulte » et « Enfant / ado » sous la barre de recherche restreignent les secteurs et les structures affichés. Le choix est gardé d'une visite à l'autre (stockage local du navigateur). Un code secteur tapé (`75I07`) est toujours affiché.
 
 ### Recherche avancée
 
@@ -153,4 +159,5 @@ Vérifiez toujours dans le guide (lien « page du PDF » sous chaque résultat).
 - 95G05-A n'a pas de fiche propre, la fiche 95G05 est utilisée. Les secteurs 77G09, 77G10, 95G01 et 95G02 n'ont pas de fiche propre : leurs coordonnées viennent d'une liste intersectorielle (signalé dans l'application).
 - Quelques tranches de numéros ambiguës (par exemple « Pairs 2 > 24 Impairs ») ne sont pas interprétées : l'application demande de les lire.
 - L'état de la recherche avancée n'est pas repris dans l'URL (contrairement à la recherche simple).
+- Seules les structures des fiches secteur (« Soins sectorisés ») sont reprises. Les structures intersectorielles, non sectorisées et médico-sociales des guides ne sont pas affichées.
 - Certains lecteurs PDF sur mobile ignorent `#page=N`, d'où le numéro de page écrit dans le lien.
