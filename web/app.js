@@ -476,6 +476,8 @@ function toggleSelected(key, on = !selected.has(key)) {
 function renderSelBar() {
   const bar = $("#selbar");
   bar.hidden = selected.size === 0;
+  // The bar is fixed over the page: keep room for it (style.css #selbar).
+  document.body.classList.toggle("with-selbar", !bar.hidden);
   $("#selcount").textContent = `${selected.size} structure${selected.size > 1 ? "s" : ""} sélectionnée${selected.size > 1 ? "s" : ""}`;
 }
 

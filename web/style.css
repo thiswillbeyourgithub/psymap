@@ -335,9 +335,15 @@ details summary { cursor: pointer; color: var(--accent-text); font-size: 0.88rem
   font-size: 0.92rem;
 }
 .cpoa p { margin: 0.25rem 0; }
-/* Print selection bar, pinned at the bottom of the screen. */
+/* Print selection bar, pinned at the bottom of the screen. Fixed, not
+   sticky: a sticky bar sits right under the results when they are shorter
+   than the screen, i.e. in the middle of it. Being out of the flow, it would
+   cover the end of the page, so the body gets its height as bottom padding
+   while it is shown (.with-selbar, set by app.js renderSelBar). */
 #selbar {
-  position: sticky;
+  position: fixed;
+  left: 0;
+  right: 0;
   bottom: 0;
   z-index: 2;
   display: flex;
@@ -348,6 +354,7 @@ details summary { cursor: pointer; color: var(--accent-text); font-size: 0.88rem
   border-top: 2px solid var(--accent);
 }
 #selcount { flex: 1; font-size: 0.9rem; }
+body.with-selbar { padding-bottom: 4rem; }
 button.primary {
   padding: 0.5rem 0.9rem;
   border: 0;
