@@ -71,6 +71,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from communes import normalize_name  # noqa: E402
+from paths import OUT_FILE, PDF_DIR  # noqa: E402
 from sector_parser import extract_phones, split_fax  # noqa: E402
 
 # Phone numbers are normalized by sector_parser.normalize_phone through
@@ -87,8 +88,6 @@ GHU_GUIDE = {
     "edition": "janvier 2024",
 }
 
-ROOT = Path(__file__).resolve().parent.parent
-GUIDES_DIR = ROOT / "data" / "psycom-guides-sante-mentale"
 
 # Colors of structure titles (see module docstring) and their font size. The
 # size-12 headings and the 11-pt intro text are excluded by the size window.
@@ -187,7 +186,7 @@ def ghu_guide_path() -> Path:
         Path in the (git-ignored) data directory; it may not exist, download
         it from `GHU_GUIDE["url"]` with a browser User-Agent.
     """
-    return GUIDES_DIR / "Guide des structures GHU_2024.pdf"
+    return PDF_DIR / "Guide des structures GHU_2024.pdf"
 
 
 # ---------------------------------------------------------------------------
@@ -603,7 +602,7 @@ def cli() -> None:
 @cli.command()
 @click.option("--pdf", "pdf_path", type=click.Path(path_type=Path), default=None, help="GHU PDF (default: data dir).")
 @click.option(
-    "--data", "data_path", type=click.Path(path_type=Path), default=ROOT / "web" / "data.jsonl", help="Built data file."
+    "--data", "data_path", type=click.Path(path_type=Path), default=OUT_FILE, help="Built data file."
 )
 @click.option("--entries/--no-entries", "show_entries", default=False, help="Also print every parsed GHU site.")
 def survey(pdf_path: Path | None, data_path: Path, show_entries: bool) -> None:

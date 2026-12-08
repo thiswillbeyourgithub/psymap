@@ -16,8 +16,7 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "parser"))
 
-
-DATA_FILE = ROOT / "web" / "data.jsonl"
+from paths import COMMUNES_FILE, OUT_FILE as DATA_FILE  # noqa: E402
 
 
 @pytest.fixture(scope="session")
@@ -37,4 +36,4 @@ def data() -> dict:
 @pytest.fixture(scope="session")
 def official() -> list[dict]:
     """Official IDF communes (data/geo-api-communes-idf.json)."""
-    return json.loads((ROOT / "data" / "geo-api-communes-idf.json").read_text(encoding="utf-8"))
+    return json.loads(COMMUNES_FILE.read_text(encoding="utf-8"))

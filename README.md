@@ -158,6 +158,7 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils ne so
 - `parser/ghu_parser.py` : noms des structures parisiennes dans le guide GHU Paris (alias de recherche).
 - `parser/communes.py` : rapprochement avec les communes officielles, lecture des tranches de numéros.
 - `parser/datafile.py` : lecture et écriture de `web/data.jsonl`.
+- `parser/paths.py` : emplacements des PDF, des communes officielles et de `web/data.jsonl`, définis une seule fois.
 - `parser/build_data.py` : ligne de commande (`serve`, `build`, `download`, `fetch-communes`, `site-config`), vérification des PDF, assemblage des données.
 - `web/search.js` : moteur de recherche et autocomplétion (fonctions pures, testées avec node).
 - `web/common.js` : lecture de `data.jsonl`, rendu partagé par les deux pages (téléphones, liens vers les guides, CPOA, structures) et ajout du script umami.

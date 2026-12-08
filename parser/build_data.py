@@ -150,12 +150,8 @@ from pdf_layout import footer_page_offset  # noqa: E402
 from sector_parser import SectorInfo, Structure, codes_overlap, parse_sector, scan_headings  # noqa: E402
 from unit_parser import Unit, parse_units  # noqa: E402
 from ghu_parser import GHU_GUIDE, ghu_guide_path, match_aliases, parse_ghu_guide  # noqa: E402
-
-ROOT = Path(__file__).resolve().parent.parent
-PDF_DIR = ROOT / "data" / "psycom-guides-sante-mentale"
-COMMUNES_FILE = ROOT / "data" / "geo-api-communes-idf.json"
-WEB_DIR = ROOT / "web"
-OUT_FILE = WEB_DIR / "data.jsonl"
+# Module globals of build_data, so the tests can monkeypatch them here.
+from paths import COMMUNES_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
 SITE_CONFIG_NAME = "site-config.js"
 
