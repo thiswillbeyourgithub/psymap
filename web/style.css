@@ -249,6 +249,10 @@ a { color: var(--accent-text); }
 .codes { font-weight: 600; margin: 0.2rem 0; }
 /* Adult and child sectors stacked on phones, side by side on wider screens. */
 .pair { display: grid; gap: 0.5rem; }
+/* Sector cards found by code, one under the other ("g18": 75G18, 78G18...):
+   spaced and ruled so each card reads as its own block. */
+.cards { display: grid; gap: 0.9rem; }
+.cards > .sector + .sector { border-top: 1px solid var(--line); padding-top: 0.8rem; }
 @media (min-width: 40rem) { .pair:not(.one) { grid-template-columns: 1fr 1fr; } }
 /* Age selector: a compact segmented control under the search bar. */
 .ages { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.35rem; font-size: 0.85rem; }

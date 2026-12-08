@@ -85,7 +85,9 @@ function structuresHtml(r) {
   // Structures keep only the sectors of the selected ages; one shared by
   // adult and child sectors stays if either is selected.
   const shown = r.structures.map((x) => ({ ...x, hits: x.hits.filter((h) => showHit(h.code)) })).filter((x) => x.hits.length);
-  if (!shown.length) return cards.join("");
+  // .cards spaces the blocks out ("g18" lists one card per department).
+  const wrap = (blocks) => (blocks.length ? `<div class="cards">${blocks.join("")}</div>` : "");
+  if (!shown.length) return wrap(cards);
   const items = shown.map(({ hits }) => {
     const { code, i } = hits[0];
     // Where the structure is listed: its sectors, then its unit lists
@@ -100,7 +102,7 @@ function structuresHtml(r) {
     return structureLi(code, { i, ...structure(holder(idx.data, code), i) }, extra);
   });
   const more = r.more ? `<p class="small">… ${r.more} autre(s) structure(s) : précisez la recherche.</p>` : "";
-  return cards.join("") + `<div class="sector"><div class="sh"><b>Structures correspondantes</b></div><ul class="st">${items.join("")}</ul>${more}</div>`;
+  return wrap([...cards, `<div class="sector"><div class="sh"><b>Structures correspondantes</b></div><ul class="st">${items.join("")}</ul>${more}</div>`]);
 }
 
 function sectorHtml(code, kind) {
