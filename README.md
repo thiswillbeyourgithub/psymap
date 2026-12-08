@@ -39,6 +39,18 @@ Le bouton « Recherche avancée » remplace la barre de recherche par trois cham
 
 Le champ voie n'est actif que pour les communes dont le guide donne un index des rues (Paris, Saint-Denis, Montreuil). Pour les autres communes, le secteur dépend de la commune ou du quartier, affiché directement.
 
+### Structures intersectorielles, non sectorisées et urgences
+
+En plus des fiches secteur, les guides listent des structures par zone de proximité (intersectorielles, non sectorisées) et les services d'urgences. Elles sont cherchables par leur nom (« sau necker », « emapsy ») et par le titre de leur liste (« urgences pédiatriques »).
+
+Sur la fiche d'un secteur, elles apparaissent dans des groupes repliés dont le titre dit le lien avec le secteur :
+
+- structures intersectorielles, non sectorisées ou urgences **desservant ce secteur** (le guide cite le secteur) ;
+- autres structures de la **zone de proximité**, non rattachées à ce secteur ;
+- services d'urgences et structures **pour tout le département**.
+
+Chacune porte une étiquette encadrée avec sa catégorie (« Intersectoriel », « Non sectorisé », « Urgences »), les secteurs qu'elle dessert et le titre de sa liste dans le guide, pour ne jamais la confondre avec une structure propre au secteur. Seules celles de l'âge de la fiche (adulte ou enfant) sont montrées. Une structure déjà imprimée dans la fiche secteur n'est pas répétée.
+
 ### Fiche à imprimer pour le patient
 
 Chaque structure (CMP, CATTP, hôpital de jour...) a une icône d'impression. Elle ouvre une page avec les coordonnées de la structure et un champ de texte libre, par exemple « Vous avez rendez-vous le 12/01 à 14 h dans ce CMP sectorisé. ». Le bouton « Imprimer » ouvre la fenêtre d'impression du navigateur, avec une mise en page noir sur blanc.
@@ -55,7 +67,7 @@ Thème violet jour / nuit (bouton soleil / lune dans la barre du haut). Par déf
 
 ### Confidentialité
 
-La recherche est entièrement locale : le navigateur charge `data.jsonl` (environ 870 Kio) et cherche lui-même. Seul le bouton « Vérifier l'adresse » de la recherche simple envoie la saisie à un service externe, la [Base Adresse Nationale](https://adresse.data.gouv.fr/) (géocodeur `data.geopf.fr`), et uniquement au clic.
+La recherche est entièrement locale : le navigateur charge `data.jsonl` (environ 1,4 Mio, 220 Kio une fois compressé par le serveur) et cherche lui-même. Seul le bouton « Vérifier l'adresse » de la recherche simple envoie la saisie à un service externe, la [Base Adresse Nationale](https://adresse.data.gouv.fr/) (géocodeur `data.geopf.fr`), et uniquement au clic.
 
 Mesure d'audience (optionnelle, désactivée par défaut) : si les variables `PSYMAP_UMAMI_*` sont définies, les pages chargent le script [umami](https://umami.is/), qui compte les visites sans cookie. L'adresse cherchée n'est jamais transmise : elle est dans la partie `#q=...` de l'URL, que le script ignore (`data-exclude-hash`). La démo en ligne utilise cette mesure.
 
@@ -111,7 +123,7 @@ Les réglages umami sont lus par `serve`, qui sert `site-config.js` à partir d'
 
 Le numéro de version, affiché dans la barre du haut à côté de « psymap », est défini à un seul endroit : `__version__` dans `parser/build_data.py`. Il passe par `site-config.js` (`window.PSYMAP_CONFIG.version`), si bien qu'un changement de version demande seulement de relancer `serve` ou de regénérer `site-config.js`, pas de reconstruire les données.
 
-Le format de `web/data.jsonl` (JSON Lines, une ligne par secteur, commune ou rue) est décrit dans `parser/datafile.py`, et le contenu de chaque champ dans l'en-tête de `parser/build_data.py`.
+Le format de `web/data.jsonl` (JSON Lines, une ligne par secteur, structure hors secteur, commune ou rue) est décrit dans `parser/datafile.py`, et le contenu de chaque champ dans l'en-tête de `parser/build_data.py`.
 
 ## Tests
 
@@ -123,7 +135,8 @@ python -m pytest tests
 Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils ne sont pas présents.
 
 - `tests/test_parsers.py` : tests unitaires des fonctions d'extraction (téléphones, en-têtes de secteur, blocs de structures, communes, tranches de numéros dont la notation de Montreuil), avec un test de non-régression pour chaque bug corrigé.
-- `tests/test_data.py` : invariants des données. Chaque page d'index a un nombre plausible de lignes, sans page manquante. Chaque rue et chaque commune a un secteur adulte et un secteur enfant qui existent. Chaque secteur a une page source et au moins un numéro de téléphone. Toutes les communes officielles d'Île-de-France sont présentes. Le test vérifie aussi quelques rues connues.
+- `tests/test_unit_parser.py` : extraction des structures intersectorielles, non sectorisées et des urgences (catégorie de page, secteurs desservis, zone de proximité, titres de listes), sur des pages simulées et sur le guide 95 s'il est présent.
+- `tests/test_data.py` : invariants des données. Chaque page d'index a un nombre plausible de lignes, sans page manquante. Chaque rue et chaque commune a un secteur adulte et un secteur enfant qui existent. Chaque secteur a une page source et au moins un numéro de téléphone. Toutes les communes officielles d'Île-de-France sont présentes. Les structures hors secteur ont une catégorie, une adresse avec code postal et ne citent que des secteurs existants. Le test vérifie aussi quelques rues et structures connues.
 - `tests/test_pdf_consistency.py` : sur chaque page d'index, le nombre de lignes extraites doit valoir exactement la moitié du nombre de codes secteur imprimés dans le PDF (chaque ligne a un code adulte et un code enfant).
 - `tests/test_build_env.py` : vérification des SHA-256, téléchargement des PDF, repli sur les communes locales et réglages umami, selon les variables d'environnement.
 - `tests/test_search.mjs`, `tests/test_common.mjs` : moteur de recherche, autocomplétion et fonctions partagées des pages (`node --test tests/*.mjs`, aussi lancé par pytest si `node` est installé). Le test retrouve une rue sur quatre de l'index à partir d'une saisie naturelle (« rue Chemin Vert 75011 »).
@@ -159,5 +172,6 @@ Vérifiez toujours dans le guide (lien « page du PDF » sous chaque résultat).
 - 95G05-A n'a pas de fiche propre, la fiche 95G05 est utilisée. Les secteurs 77G09, 77G10, 95G01 et 95G02 n'ont pas de fiche propre : leurs coordonnées viennent d'une liste intersectorielle (signalé dans l'application).
 - Quelques tranches de numéros ambiguës (par exemple « Pairs 2 > 24 Impairs ») ne sont pas interprétées : l'application demande de les lire.
 - L'état de la recherche avancée n'est pas repris dans l'URL (contrairement à la recherche simple).
-- Seules les structures des fiches secteur (« Soins sectorisés ») sont reprises. Les structures intersectorielles, non sectorisées et médico-sociales des guides ne sont pas affichées.
+- Les structures intersectorielles, non sectorisées et les urgences sont reprises des listes par zone et des pages d'urgences. Les pages par thème (médico-social, ressources, associations) ne le sont pas. Quelques noms de services d'urgences restent collés à la ligne suivante dans le PDF (par exemple le CPOA ou le SAU de l'hôpital Trousseau à Paris).
+- Les liens de la page à imprimer désignent les structures par leur position dans les données : après une reconstruction des données à partir d'une nouvelle édition d'un guide, un ancien lien peut désigner une autre structure.
 - Certains lecteurs PDF sur mobile ignorent `#page=N`, d'où le numéro de page écrit dans le lien.
