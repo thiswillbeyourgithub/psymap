@@ -116,7 +116,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -280,11 +280,11 @@ def site_config_js() -> str:
         (showVersion and injectAnalytics). For example, with the three
         variables set::
 
-            window.PSYMAP_CONFIG = {"version": "0.1.0",
+            window.PSYMAP_CONFIG = {"version": "0.2.0",
                                     "umami": {"url": "https://u.example.org/script.js",
                                     "websiteId": "02fbf761-...", "dnt": "false"}};
 
-        and `window.PSYMAP_CONFIG = {"version": "0.1.0"};` (no analytics)
+        and `window.PSYMAP_CONFIG = {"version": "0.2.0"};` (no analytics)
         when both URL and id are unset. The version lives here rather than
         in data.jsonl so that a bump does not need a data rebuild.
 
