@@ -16,6 +16,7 @@ import {
 import {
   esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
   loadData, LOAD_ERROR, injectAnalytics, showVersion, adaptiveDebounce, SITE,
+  RECENT_KEY, pruneRecent, addRecent,
 } from "./common.js";
 
 const GEOCODER = "https://data.geopf.fr/geocodage/search";
@@ -40,6 +41,47 @@ const AGES = ["both", "a", "c"];
 let ages = AGES.includes(localStorage.getItem(AGES_KEY)) ? localStorage.getItem(AGES_KEY) : "both";
 
 /** Whether the age selector shows sectors of this kind ("a" or "c"). */
+/* Recent searches (common.js addRecent / pruneRecent: last 5, 72 h, this
+ * browser only). Shown in place of the results while the search box is
+ * empty, as buttons that fill it (the [data-fill] handler). A query is
+ * remembered once it has results and the typing has paused for
+ * RECENT_IDLE_MS, so the letters typed on the way ("12 rue l") are not
+ * kept; Enter, a suggestion button or leaving the page remembers it at once.
+ * A read failure (corrupted value, storage disabled) gives an empty list
+ * rather than a broken page. */
+const RECENT_IDLE_MS = 2000;
+function readRecent() {
+  try {
+    return pruneRecent(JSON.parse(localStorage.getItem(RECENT_KEY)), Date.now());
+  } catch {
+    return [];
+  }
+}
+function writeRecent(list) {
+  try {
+    if (list.length) localStorage.setItem(RECENT_KEY, JSON.stringify(list));
+    else localStorage.removeItem(RECENT_KEY);
+  } catch {
+    // Storage full or disabled: the feature is a convenience, skip it.
+  }
+}
+let toRemember = "";
+const remember = adaptiveDebounce(() => writeRecent(addRecent(readRecent(), toRemember, Date.now())), {
+  min: RECENT_IDLE_MS,
+  max: RECENT_IDLE_MS,
+});
+/** Buttons for the recent searches, or "" when there are none. Expired
+ * entries are also deleted from the storage here, so a patient address does
+ * not stay in the browser past 72 h just because nobody searched since. */
+function recentHtml() {
+  const list = readRecent();
+  writeRecent(list);
+  if (!list.length) return "";
+  return `<div class="sugg recent">Recherches récentes (gardées 72 h dans ce navigateur) : ${list
+    .map((e) => `<button type="button" data-fill="${esc(e.q)}">${esc(e.q)}</button>`)
+    .join("")}<button type="button" id="recent-clear" class="link">Effacer</button></div>`;
+}
+
 const showKind = (kind) => ages === "both" || ages === kind;
 /** Whether the age selector shows a search hit: a sector structure by the
  * letter of its sector code, a unit ("U<j>") by the ages it takes. */
@@ -263,10 +305,15 @@ function render() {
   shown = raw;
   history.replaceState(null, "", raw ? "#q=" + encodeURIComponent(raw) : location.pathname);
   if (!raw.trim()) {
-    out.innerHTML = "";
+    remember.cancel();
+    out.innerHTML = recentHtml();
     return;
   }
-  showResult(search(idx, raw), "Vérifiez l'orthographe, ou utilisez « Vérifier l'adresse » ci-dessus.", structuresHtml(searchStructures(idx, raw)));
+  const found = showResult(search(idx, raw), "Vérifiez l'orthographe, ou utilisez « Vérifier l'adresse » ci-dessus.", structuresHtml(searchStructures(idx, raw)));
+  if (found) {
+    toRemember = raw;
+    remember();
+  } else remember.cancel();
 }
 
 /**
@@ -275,6 +322,7 @@ function render() {
  * @param {string} hint advice after "Aucun résultat." when nothing matched
  * @param {string} before HTML shown first (structuresHtml), which also
  *   counts as a result
+ * @returns {boolean} whether anything was found
  */
 function showResult(r, hint, before = "") {
   const html = [before];
@@ -288,11 +336,13 @@ function showResult(r, hint, before = "") {
   html.push(...r.communes.map(communeHtml));
   html.push(...r.groups.map(groupHtml));
   if (r.more) html.push(`<p class="small">… ${r.more} autre(s) voie(s) : précisez la recherche (commune, code postal).</p>`);
-  if (!before && !r.communes.length && !r.groups.length && !r.suggestions.length) {
+  const found = Boolean(before || r.communes.length || r.groups.length || r.suggestions.length);
+  if (!found) {
     html.push(`<p class="info">Aucun résultat. ${esc(hint)}</p>`);
     html.push(cpoaHtml(idx.data, "Adresse introuvable."));
   }
   out.innerHTML = html.join("");
+  return found;
 }
 
 /*
@@ -536,7 +586,10 @@ $("#f").addEventListener("keydown", (e) => {
   if (e.key !== "Enter" || !e.target.matches("#q, #f-number")) return;
   e.preventDefault();
   (adv.on ? advTyped : typed).flush();
+  remember.flush();
 });
+// A query still waiting for its pause is remembered when leaving the page.
+window.addEventListener("pagehide", () => remember.flush());
 // Print selection. The checkbox toggles a structure; shift+click on the print
 // button or anywhere on the structure (except links) toggles it too, so
 // several structures can be gathered quickly with the mouse. A plain click on
@@ -568,7 +621,14 @@ document.addEventListener("click", (e) => {
   input.value = b.dataset.fill;
   $("#ban").innerHTML = "";
   render();
+  remember.flush();
   input.focus();
+});
+out.addEventListener("click", (e) => {
+  if (e.target.id !== "recent-clear") return;
+  remember.cancel();
+  writeRecent([]);
+  render();
 });
 // Age selector: restore the saved choice, save and re-render on change.
 const agesRadio = (v) => document.querySelector(`input[name="ages"][value="${v}"]`);

@@ -8,7 +8,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, adaptiveDebounce,
-  holder, unitCode, sectorKind, unitKinds, unitLabel,
+  holder, unitCode, sectorKind, unitKinds, unitLabel, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
 } from "../web/common.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
@@ -176,4 +176,37 @@ test("adaptiveDebounce waits longer when the work is slow", async (t) => {
   assert.equal(runs, before + 1);
   d(); d.cancel(); t.mock.timers.tick(1000);
   assert.equal(runs, before + 1);
+});
+
+test("recent searches: newest first, at most 5, dropped after 72 h", () => {
+  const h = 3600 * 1000;
+  let list = [];
+  for (const [q, t] of [["Étampes", 1], ["Montreuil", 2], ["75G16", 3], ["g18", 4], ["Pontoise", 5], ["Clamart", 6]]) {
+    list = addRecent(list, q, t * h);
+  }
+  assert.deepEqual(list.map((e) => e.q), ["Clamart", "Pontoise", "g18", "75G16", "Montreuil"]);
+  // 72 h after "Montreuil" (t = 2 h) it is gone, the others are still there.
+  assert.deepEqual(pruneRecent(list, 74 * h).map((e) => e.q), ["Clamart", "Pontoise", "g18", "75G16"]);
+  assert.deepEqual(pruneRecent(list, 80 * h), []);
+  assert.equal(RECENT_MAX, 5);
+  assert.equal(RECENT_TTL_MS, 72 * h);
+});
+
+test("recent searches: a query typed further replaces its prefix, a repeat moves up", () => {
+  let list = addRecent([], "12 rue lec", 1);
+  list = addRecent(list, "Étampes", 2);
+  list = addRecent(list, "12 rue Lecourbe 75015", 3);
+  assert.deepEqual(list, [{ q: "12 rue Lecourbe 75015", t: 3 }, { q: "Étampes", t: 2 }]);
+  // Searching it again (other case, spaces) keeps one entry, at the top.
+  list = addRecent(list, " étampes ", 4);
+  assert.deepEqual(list.map((e) => e.q), ["étampes", "12 rue Lecourbe 75015"]);
+  // Shortening a query also replaces it (backspace then pause).
+  assert.deepEqual(addRecent(list, "12 rue", 5).map((e) => e.q), ["12 rue", "étampes"]);
+  assert.deepEqual(addRecent(list, "   ", 5), list);
+});
+
+test("recent searches: a corrupted stored value gives an empty list", () => {
+  for (const bad of [null, "x", {}, [null, 3, { q: 1, t: 1 }, { q: "a" }, { q: "", t: 1 }, { q: "ok", t: 99 }]]) {
+    assert.deepEqual(pruneRecent(bad, 10), []);
+  }
 });

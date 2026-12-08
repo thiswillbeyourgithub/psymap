@@ -346,3 +346,65 @@ export function adaptiveDebounce(fn, { min = 120, max = 700, factor = 2, now = (
   d.delay = delay;
   return d;
 }
+
+/*
+ * Recent searches of the main search box, so a doctor can get back to the
+ * address of a patient seen earlier in the day without typing it again.
+ *
+ * They hold patient addresses, so they are kept as little as possible: in
+ * localStorage of this browser only (never sent), at most RECENT_MAX entries,
+ * each dropped RECENT_TTL_MS after it was last searched, and the search page
+ * has a button to forget them all. localStorage rather than sessionStorage
+ * because the point is to survive closing the tab (a consultation the next
+ * morning); the expiry is applied by pruneRecent each time the list is read
+ * or written, as localStorage itself never expires.
+ *
+ * The functions below are pure (list in, list out, injectable clock) so they
+ * can be tested in node; app.js does the reading and writing.
+ * Shape of the stored list, newest first:
+ *   [{ q: "12 rue Lecourbe 75015", t: 1765200000000 }, { q: "Étampes", t: ... }]
+ */
+export const RECENT_KEY = "psymap.recent";
+export const RECENT_MAX = 5;
+export const RECENT_TTL_MS = 72 * 3600 * 1000;
+
+/**
+ * Keep the valid, unexpired entries of a recent searches list, newest first,
+ * at most RECENT_MAX.
+ * @param {unknown} list parsed localStorage value (anything: an old or
+ *   hand-edited value must not break the page)
+ * @param {number} now current time, ms since epoch
+ * @returns {Array<{q: string, t: number}>}
+ */
+export function pruneRecent(list, now) {
+  if (!Array.isArray(list)) return [];
+  return list
+    .filter((e) => e && typeof e.q === "string" && e.q.trim() && Number.isFinite(e.t) && now - e.t < RECENT_TTL_MS && e.t <= now)
+    .sort((a, b) => b.t - a.t)
+    .slice(0, RECENT_MAX);
+}
+
+/**
+ * Put a query at the top of a recent searches list.
+ *
+ * An entry that the new query extends or shortens is replaced instead of
+ * kept, because the list is fed while typing (after a pause, see app.js):
+ * "12 rue lec" then "12 rue lecourbe 75015" leaves only the latter, and
+ * searching an entry again just moves it to the top. Comparison ignores
+ * case and surrounding spaces.
+ * @param {unknown} list current list (pruned here)
+ * @param {string} q query as typed
+ * @param {number} now current time, ms since epoch
+ * @returns {Array<{q: string, t: number}>} the new list
+ * @example
+ *   addRecent([{ q: "12 rue lec", t: 1 }], "12 rue Lecourbe", 2)
+ *   // -> [{ q: "12 rue Lecourbe", t: 2 }]
+ */
+export function addRecent(list, q, now) {
+  const key = (s) => s.trim().toLowerCase();
+  const k = key(q);
+  const kept = pruneRecent(list, now);
+  if (!k) return kept;
+  const others = kept.filter((e) => !k.startsWith(key(e.q)) && !key(e.q).startsWith(k));
+  return pruneRecent([{ q: q.trim(), t: now }, ...others], now);
+}

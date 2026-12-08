@@ -328,6 +328,9 @@ details summary { cursor: pointer; color: var(--accent-text); font-size: 0.88rem
   font-size: 0.9rem;
   cursor: pointer;
 }
+/* "Effacer" of the recent searches (app.js recentHtml): a plain link, not
+   one more pill that could be mistaken for a search. */
+.sugg button.link { border: 0; border-radius: 0; background: none; color: var(--accent-text); padding: 0.4rem 0.3rem; font-size: 0.85rem; }
 /* "Call the CPOA" box: emergency fallback, so it stands out from the info
    boxes with the accent border. */
 .cpoa {

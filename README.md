@@ -30,6 +30,10 @@ Quand la saisie est ambiguë (rue sans ville, rue partagée sans numéro, numér
 
 La requête est reprise dans l'URL (`#q=...`), un résultat peut donc être mis en favori ou partagé.
 
+### Recherches récentes
+
+Quand la barre de recherche est vide, les 5 dernières recherches qui ont donné un résultat sont proposées sous forme de boutons. Une recherche est retenue après une pause de 2 secondes dans la frappe, ou tout de suite avec Entrée (les lettres tapées en chemin, comme « 12 rue l », ne sont pas gardées). Chacune est effacée 72 heures après avoir été cherchée pour la dernière fois, et le lien « Effacer » les supprime toutes. Elles restent dans le stockage local de ce navigateur et ne sont jamais envoyées.
+
 ### Adulte, enfant ou les deux
 
 Les boutons « Adulte et enfant », « Adulte » et « Enfant / ado » sous la barre de recherche restreignent les secteurs et les structures affichés. Le choix est gardé d'une visite à l'autre (stockage local du navigateur). Un code secteur tapé (`75I07`) est toujours affiché.
@@ -69,6 +73,8 @@ Thème violet jour / nuit (bouton soleil / lune dans la barre du haut). Par déf
 ### Confidentialité
 
 La recherche est entièrement locale : le navigateur charge `data.jsonl` (environ 1,4 Mio, 220 Kio une fois compressé par le serveur) et cherche lui-même. Seul le bouton « Vérifier l'adresse » de la recherche simple envoie la saisie à un service externe, la [Base Adresse Nationale](https://adresse.data.gouv.fr/) (géocodeur `data.geopf.fr`), et uniquement au clic.
+
+Ce qui est gardé dans le navigateur : le choix adulte/enfant, les 5 dernières recherches pendant 72 heures au plus (elles peuvent contenir l'adresse d'un patient, d'où la durée courte et le lien « Effacer ») et, le temps de l'onglet, les structures cochées pour l'impression. Rien de cela n'est envoyé. Sur un poste partagé, pensez à « Effacer ».
 
 Mesure d'audience (optionnelle, désactivée par défaut) : si les variables `PSYMAP_UMAMI_*` sont définies, les pages chargent le script [umami](https://umami.is/), qui compte les visites sans cookie. L'adresse cherchée n'est jamais transmise : elle est dans la partie `#q=...` de l'URL, que le script ignore (`data-exclude-hash`). La démo en ligne utilise cette mesure.
 
