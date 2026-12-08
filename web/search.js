@@ -795,7 +795,8 @@ const SECTOR_QUERY_RE = /^(\d\d)\s*([gi])\s*(\d{0,2}(?:-[a-z0-9]+)?)$/i;
  *
  * A structure printed in several sector blocks (a site shared by sectors
  * 75G20 and 75G21) is one result listing all its sectors. Results are
- * ordered by number of exactly typed words, then CMP first.
+ * ordered by number of exactly typed words, then CMP first, then shorter
+ * names first.
  * @param {object} idx from buildIndex
  * @param {string} raw user input
  * @param {number} limit maximum number of structure results
@@ -827,7 +828,10 @@ export function searchStructures(idx, raw, limit = 8) {
     else found.set(st.key, { name: st.name, cmp: st.words.has("cmp"), exact, hits: [{ code: st.code, i: st.i }] });
   }
   const list = [...found.values()].sort(
-    (a, b) => b.exact - a.exact || Number(b.cmp) - Number(a.cmp) || a.hits[0].code.localeCompare(b.hits[0].code),
+    // Shorter names first among equals: the typed words are then a larger
+    // part of the name ("HJ Les Arbres" before a long paragraph that only
+    // mentions an "HJ").
+    (a, b) => b.exact - a.exact || Number(b.cmp) - Number(a.cmp) || a.name.length - b.name.length || a.hits[0].code.localeCompare(b.hits[0].code),
   );
   return {
     sectors: [],
