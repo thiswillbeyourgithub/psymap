@@ -13,7 +13,7 @@ import {
   buildIndex, search, communeSectorSummary, norm,
   communeCompletions, streetCompletions, searchFields, searchStructures,
 } from "./search.js";
-import { esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, structureKey, loadData, LOAD_ERROR, injectAnalytics, showVersion } from "./common.js";
+import { esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, structureKey, loadData, LOAD_ERROR, injectAnalytics, showVersion, adaptiveDebounce } from "./common.js";
 
 const GEOCODER = "https://data.geopf.fr/geocodage/search";
 const $ = (sel) => document.querySelector(sel);
@@ -199,8 +199,13 @@ function communeHtml(c) {
   return `<article class="card"><h2>${name}</h2>${split}${streetHint}${parts}</article>`;
 }
 
+// Query of the results on screen, so a keystroke that does not change the
+// text (arrows, shift) does not search again.
+let shown = null;
+
 function render() {
   const raw = input.value;
+  shown = raw;
   history.replaceState(null, "", raw ? "#q=" + encodeURIComponent(raw) : location.pathname);
   if (!raw.trim()) {
     out.innerHTML = "";
@@ -291,16 +296,25 @@ function autocomplete(inp, list, complete, onPick) {
     inp.setAttribute("aria-activedescendant", `${list.id}-${k}`);
     options()[k].scrollIntoView({ block: "nearest" });
   };
+  // Completions while typing are debounced like the main search; focus and
+  // arrows open the list at once.
+  const typedOpen = adaptiveDebounce(open);
   const choose = (k) => {
+    typedOpen.cancel();
     const x = items[k];
     inp.value = x.label;
     close();
     onPick(x);
   };
-  inp.addEventListener("input", open);
+  inp.addEventListener("input", typedOpen);
   inp.addEventListener("focus", open);
-  inp.addEventListener("blur", close);
+  inp.addEventListener("blur", () => {
+    typedOpen.cancel();
+    close();
+  });
   inp.addEventListener("keydown", (e) => {
+    // Arrows and Enter act on the list of what is typed now.
+    if (["ArrowDown", "ArrowUp", "Enter"].includes(e.key)) typedOpen.flush();
     if (e.key === "ArrowDown" || e.key === "ArrowUp") {
       if (list.hidden) open();
       if (!items.length) return;
@@ -351,23 +365,28 @@ function renderAdv() {
 }
 
 autocomplete(fCommune, $("#ac-commune"), (t) => communeCompletions(idx, t), (x) => {
+  communeTyped.cancel();
   setCommunes(x.communes);
   renderAdv();
   if (!fStreet.disabled) fStreet.focus();
 });
 // Typed without picking: accepted when it is exactly a commune label
 // ("Étampes", "paris 15e"), else the results wait for a pick.
-fCommune.addEventListener("input", () => {
+// Debounced like the main search (adaptiveDebounce).
+const communeTyped = adaptiveDebounce(() => {
   const exact = communeCompletions(idx, fCommune.value).find((x) => norm(x.label) === norm(fCommune.value));
   setCommunes(exact ? exact.communes : []);
   renderAdv();
 });
+fCommune.addEventListener("input", communeTyped);
+const advTyped = adaptiveDebounce(renderAdv);
 autocomplete(fStreet, $("#ac-street"), (t) => streetCompletions(idx, adv.communes, t), () => {
+  advTyped.cancel();
   renderAdv();
   fNumber.focus();
 });
-fStreet.addEventListener("input", renderAdv);
-fNumber.addEventListener("input", renderAdv);
+fStreet.addEventListener("input", advTyped);
+fNumber.addEventListener("input", advTyped);
 
 $("#adv-toggle").addEventListener("click", () => {
   adv.on = !adv.on;
@@ -448,11 +467,11 @@ function loadHash() {
   return true;
 }
 
-let timer = null;
-input.addEventListener("input", () => {
-  clearTimeout(timer);
-  timer = setTimeout(render, 120);
-});
+// Search while typing, after a pause that grows on slow devices (see
+// adaptiveDebounce); Enter searches at once.
+const typed = adaptiveDebounce(() => input.value !== shown && render());
+input.addEventListener("input", typed);
+$("#f").addEventListener("submit", () => (adv.on ? advTyped : typed).flush());
 // Print selection. The checkbox toggles a structure; shift+click on the print
 // button or anywhere on the structure (except links) toggles it too, so
 // several structures can be gathered quickly with the mouse. A plain click on

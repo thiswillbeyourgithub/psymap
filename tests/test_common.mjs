@@ -6,7 +6,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion } from "../web/common.js";
+import { esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, adaptiveDebounce } from "../web/common.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
 
@@ -109,4 +109,33 @@ test("showVersion fills every version slot, or clears them without a version", (
   assert.equal(showVersion({}, doc), "");
   assert.equal(showVersion(undefined, doc), "");
   assert.deepEqual(slots.map((s) => s.textContent), ["", ""]);
+});
+
+test("adaptiveDebounce waits longer when the work is slow", async (t) => {
+  t.mock.timers.enable({ apis: ["setTimeout"] });
+  let clock = 0;
+  let runs = 0;
+  // Each run "takes" `work` ms of the fake clock.
+  let work = 10;
+  const d = adaptiveDebounce(() => { runs++; clock += work; }, { now: () => clock });
+  assert.equal(d.delay(), 120); // nothing measured yet: the minimum
+  d(); d(); d();
+  t.mock.timers.tick(119);
+  assert.equal(runs, 0);
+  t.mock.timers.tick(1);
+  assert.equal(runs, 1); // three keystrokes, one run
+  assert.equal(d.delay(), 120); // 2 x 10 ms is under the minimum
+  work = 300; // a slow phone
+  d(); t.mock.timers.tick(120);
+  d(); t.mock.timers.tick(700);
+  assert.ok(d.delay() > 300, d.delay());
+  assert.ok(d.delay() <= 700);
+  // flush runs a pending call at once, and only a pending one.
+  const before = runs;
+  d.flush();
+  assert.equal(runs, before);
+  d(); d.flush();
+  assert.equal(runs, before + 1);
+  d(); d.cancel(); t.mock.timers.tick(1000);
+  assert.equal(runs, before + 1);
 });

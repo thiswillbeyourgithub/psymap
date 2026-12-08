@@ -211,3 +211,58 @@ export function parseKeys(data, keys) {
   }
   return out;
 }
+
+/**
+ * Debounce whose delay follows the measured cost of `fn`, so typing stays
+ * fluid on slow phones.
+ *
+ * A fixed short delay (120 ms) is fine on a desktop where a search takes
+ * ~20-90 ms, but on a phone 5-10 times slower a search started between two
+ * keystrokes blocks the page for most of a second and the keyboard lags.
+ * Here the delay is `factor` times the smoothed duration of the previous
+ * runs, clamped to [min, max]: about 120 ms on a desktop, up to `max` on a
+ * slow phone, so the search waits for a pause in the typing.
+ * @param {() => void} fn work to run (search and render)
+ * @param {object} [opts]
+ * @param {number} [opts.min=120] shortest delay, ms
+ * @param {number} [opts.max=700] longest delay, ms
+ * @param {number} [opts.factor=2] delay per ms of work
+ * @param {() => number} [opts.now] clock, injectable for tests
+ * @returns {{(): void, flush: () => void, cancel: () => void, delay: () => number}}
+ *   call it on each keystroke; `flush()` runs a pending call now (Enter key,
+ *   arrows of an autocomplete list that must see up-to-date items);
+ *   `cancel()` drops it (a pick that already rendered); `delay()` is the
+ *   current delay
+ * @example
+ *   const typed = adaptiveDebounce(render);
+ *   input.addEventListener("input", typed);
+ */
+export function adaptiveDebounce(fn, { min = 120, max = 700, factor = 2, now = () => performance.now() } = {}) {
+  let timer = null;
+  let cost = null; // smoothed duration of fn, ms; null before the first run
+  const delay = () => Math.min(max, Math.max(min, factor * (cost ?? 0)));
+  const run = () => {
+    timer = null;
+    const t = now();
+    fn();
+    const took = now() - t;
+    // Moving average: one slow run (garbage collection) does not double the
+    // delay for good, a lasting slowness does within a few runs.
+    cost = cost === null ? took : 0.6 * cost + 0.4 * took;
+  };
+  const d = () => {
+    clearTimeout(timer);
+    timer = setTimeout(run, delay());
+  };
+  d.flush = () => {
+    if (timer === null) return;
+    clearTimeout(timer);
+    run();
+  };
+  d.cancel = () => {
+    clearTimeout(timer);
+    timer = null;
+  };
+  d.delay = delay;
+  return d;
+}
