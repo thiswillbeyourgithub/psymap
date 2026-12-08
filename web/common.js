@@ -205,16 +205,6 @@ export function extrasHtml(x) {
 export const structureKey = (code, i) => `${code}:${i}`;
 
 /**
- * Identity of a structure across holders: the same CMP printed in the
- * blocks of sectors 75G20 and 75G21, or both in a sector block and in the
- * intersector list, has the same name, address and phones. Used to merge
- * search results and to avoid listing a unit twice on a sector card.
- * @param {ReturnType<typeof structure>} x
- * @returns {string} e.g. "CMP Javel|3-5, rue Eugène Millon, 75015 Paris|01 45 65 61 11"
- */
-export const structureId = (x) => [x.name, x.addr, ...x.phones].join("|");
-
-/**
  * Labels of the unit categories (data.units[j].cat, see
  * parser/unit_parser.py): structures listed in the guides outside the sector
  * blocks.

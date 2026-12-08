@@ -11,10 +11,10 @@
 
 import {
   buildIndex, search, communeSectorSummary, norm,
-  communeCompletions, streetCompletions, searchFields, searchStructures, isCmp,
+  communeCompletions, streetCompletions, searchFields, searchStructures, isCmp, structureId,
 } from "./search.js";
 import {
-  esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, structureKey, structureId, holder, sectorKind, unitCode, unitKinds, unitLabel,
+  esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
   loadData, LOAD_ERROR, injectAnalytics, showVersion, adaptiveDebounce,
 } from "./common.js";
 

@@ -28,7 +28,7 @@
  * acronym meaning ("cmp javel", "centre medico psychologique javel").
  */
 
-import { structure, structureId, unitCode } from "./common.js";
+import { structure, unitCode } from "./common.js";
 
 // Words ignored in street names: the Paris index drops them ("Abbé Groult
 // rue" for "rue de l'Abbé Groult") so users' "de la" must not count.
@@ -774,6 +774,7 @@ export const ACRONYMS = {
   had: "hospitalisation a domicile",
   vad: "visites a domicile",
   sad: "soins a domicile",
+  sau: "service d accueil des urgences",
   uia: "unite intersectorielle d accueil",
   uhtp: "unite d hospitalisation temps plein",
   empp: "equipe mobile psychiatrie precarite",
@@ -808,6 +809,26 @@ export function structureWords(text) {
     if (` ${n} `.includes(` ${meaning} `)) words.add(acro);
   }
   return words;
+}
+
+/**
+ * Identity of a structure across holders: the same CMP printed in the
+ * blocks of sectors 75G20 and 75G21, or both in a sector block and in the
+ * intersector list, has the same address, phones and name. Used to merge
+ * search results and to avoid listing a unit twice on a sector card.
+ *
+ * The name is compared as a set of words with the acronyms spelled out, so
+ * the two names the 75 guide gives the Necker emergency service, "SAU
+ * Hôpital Necker" (emergency list) and "Service d'accueil des urgences
+ * (SAU) Hôpital Necker" (offer of care list), are one structure. The
+ * acronyms themselves are dropped (their meaning stays): "HJ ..." and
+ * "HDJ ..." then compare equal too.
+ * @param {{name: string, addr: string, phones: string[]}} x from common.js structure
+ * @returns {string} e.g. "3-5, rue Eugène Millon, 75015 Paris|01 45 65 61 11|cmp:centre javel medico psychologique"
+ */
+export function structureId(x) {
+  const words = [...structureWords(x.name)].filter((w) => !STOPWORDS.has(w) && !(w in ACRONYMS)).sort();
+  return [x.addr, ...x.phones, words.join(" ")].join("|");
 }
 
 /**

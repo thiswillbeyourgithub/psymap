@@ -8,10 +8,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { parseDataJsonl } from "../web/common.js";
+import { parseDataJsonl, structure } from "../web/common.js";
 import {
   buildIndex, search, norm, numberStatus, communeSectorSummary,
-  communeCompletions, streetCompletions, searchFields, ALL_PARIS, searchStructures, structureWords, unitIndex, isCmp,
+  communeCompletions, streetCompletions, searchFields, ALL_PARIS, searchStructures, structureWords, unitIndex, isCmp, structureId,
 } from "../web/search.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
@@ -198,6 +198,22 @@ test("misspelled commune typed alone: did you mean", () => {
 // Structure search: names are taken from the real data.
 const names = (q) => searchStructures(idx, q).structures.map((x) => x.name);
 
+test("structureId is the same for a structure printed twice", () => {
+  // The Pontoise intersector CMP: in the 95G01 block and in the intersector list.
+  const u = data.units.find((x) => x.st[0].n === "CMP - HÔPITAL NOVO SITE DE PONTOISE" && x.s?.includes("95G01"));
+  const i = data.sectors["95G01"].st.findIndex((x) => x.n === u.st[0].n);
+  assert.equal(structureId(structure(u, 0)), structureId(structure(data.sectors["95G01"], i)));
+});
+
+test("structureId: same words with acronyms spelled out, same place", () => {
+  const at = (name, addr = "149-161, rue de Sèvres, 75015 Paris") => structureId({ name, addr, phones: ["01 44 49 42 90"] });
+  assert.equal(at("SAU Hôpital Necker"), at("Service d'accueil des urgences (SAU) Hôpital Necker"));
+  assert.equal(at("HJ Les Arbres"), at("Hôpital de jour Les Arbres"));
+  // Another name or another address is another structure.
+  assert.notEqual(at("SAU Hôpital Necker"), at("CMP Necker"));
+  assert.notEqual(at("SAU Hôpital Necker"), at("SAU Hôpital Necker", "1 rue X, 75015 Paris"));
+});
+
 test("isCmp: acronym or full name, adult or child", () => {
   assert.equal(isCmp("CMP Javel"), true);
   assert.equal(isCmp("Centre médico-psychologique Artemisia"), true);
@@ -260,6 +276,10 @@ test("searchStructures finds units by name and by list heading", () => {
   assert.equal(data.units[+r.hits[0].code.slice(1)].cat, "urg");
   // "pédiatriques" is only in the heading of its list.
   assert.equal(names("pediatriques necker")[0], "SAU Hôpital Necker");
+  // Its second name in the guide, in the offer of care list, is the same
+  // result (see structureId), with both lists as hits.
+  assert.equal(r.hits.length, 2);
+  assert.deepEqual(r.hits.map((h) => data.units[+h.code.slice(1)].cat).sort(), ["nonsect", "urg"]);
 });
 
 // The aliases come from the optional GHU Paris guide: without it the build

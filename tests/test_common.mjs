@@ -8,7 +8,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, adaptiveDebounce,
-  holder, unitCode, sectorKind, unitKinds, unitLabel, structureId,
+  holder, unitCode, sectorKind, unitKinds, unitLabel,
 } from "../web/common.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
@@ -105,13 +105,6 @@ test("unitLabel says the category, the served sectors and the list heading", () 
   assert.equal(unitLabel({ cat: "inter", s: ["95G01", "95G02"] }), "Intersectoriel, secteurs 95G01, 95G02");
   assert.equal(unitLabel({ cat: "urg", sub: "Accueil des urgences psychiatriques pédiatriques" }), "Urgences (Accueil des urgences psychiatriques pédiatriques)");
   assert.equal(unitLabel({ cat: "nonsect", s: ["92G01"] }), "Non sectorisé, secteur 92G01");
-});
-
-test("structureId is the same for a structure printed twice", () => {
-  // The Pontoise intersector CMP: in the 95G01 block and in the intersector list.
-  const u = data.units.find((x) => x.st[0].n === "CMP - HÔPITAL NOVO SITE DE PONTOISE" && x.s?.includes("95G01"));
-  const i = data.sectors["95G01"].st.findIndex((x) => x.n === u.st[0].n);
-  assert.equal(structureId(structure(u, 0)), structureId(structure(data.sectors["95G01"], i)));
 });
 
 test("parseDataJsonl rejects unknown records", () => {
