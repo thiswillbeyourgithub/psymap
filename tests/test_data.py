@@ -211,6 +211,7 @@ def test_structure_names_are_names(data: dict) -> None:
         ("92G21", "HDJ François Rabelais"),
         ("94G10", "Centre médico-psychologique CMP"),
         ("75G12", "Équipe de Liaison Intersectorielle"),
+        ("75G12", "SAFT Accueil familial thérapeutique"),
     ],
 )
 def test_sector_continuation_pages_are_read(data: dict, code: str, name: str) -> None:

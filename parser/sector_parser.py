@@ -1169,7 +1169,14 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
             i += 1
             continue
         if ln.kind == "name":
-            if cur is None or state != "name" or cur.parent is not None:
+            # A name after an email is the next structure: "Équipe de
+            # Liaison ... ELIAHS 13" / notes "Sur orientation du service
+            # social..." / "eliahs13@asm13.org" (no address of its own) /
+            # "SAFT Accueil familial thérapeutique" (75 guide p154) used to
+            # make one structure. A name after notes alone stays the site
+            # of the same structure: "Unité de soins psycho-sociaux HJ" /
+            # notes / "Institut Paris Brune" / address (75G17).
+            if cur is None or state != "name" or cur.parent is not None or cur.emails:
                 start(ln)
                 base = cur
             else:

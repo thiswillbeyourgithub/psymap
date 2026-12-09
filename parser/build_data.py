@@ -135,7 +135,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.2.3"
+__version__ = "0.2.4"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -616,7 +616,9 @@ def sector_entry(info: SectorInfo, dept: str) -> dict:
     # Text without address nor phone is layout noise caught at the end of a
     # block (e.g. the "Sur fond vert : les structures de soins sectorisées"
     # legend of the 92 guide), not a structure.
-    structures = [s for s in info.structures if s.address or s.phones]
+    # An email alone is enough: the ELIAHS teams of the 75 guide only give
+    # one ("eliahs13@asm13.org") and must stay searchable.
+    structures = [s for s in info.structures if s.address or s.phones or s.emails]
     structures.sort(key=lambda s: not s.is_cmp)
     return {
         "d": dept,

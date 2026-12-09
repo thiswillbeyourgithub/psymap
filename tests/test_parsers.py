@@ -249,6 +249,42 @@ def test_parse_block_emails_units_and_slash_tags() -> None:
     ]
 
 
+def test_parse_block_name_after_email_is_new_structure() -> None:
+    """75 guide p154: a team with only notes and an email, then the next
+    structure. Regression: "SAFT" was glued to the ELIAHS 13 name because
+    no address had been read. A name after notes alone stays the site of
+    the same structure ("Institut Paris Brune", 75G17)."""
+    lines = styled(
+        [
+            ("name", "Équipe de Liaison Intersectorielle d’Accompagnement"),
+            ("name", "entre Habitat et Soins ELIAHS 13"),
+            ("note", "Sur orientation du service social."),
+            ("body", "eliahs13@asm13.org"),
+            ("name", "SAFT Accueil familial thérapeutique"),
+            ("name", "Hôpital L’Eau vive"),
+            ("body", "11 rue Albert Bayet"),
+            ("body", "75013 Paris"),
+            ("body", "01 40 77 43 00"),
+            ("name", "Unité de soins psycho-sociaux HJ"),
+            ("note", "Réservé aux patients du secteur."),
+            ("name", "Institut Paris Brune"),
+            ("body", "49 boulevard Brune"),
+            ("body", "75014 Paris"),
+            ("body", "01 40 52 66 66"),
+        ]
+    )
+    _, st = parse_block(lines, code="75G12")
+    assert [(s.name, s.phones, s.emails) for s in st] == [
+        (
+            "Équipe de Liaison Intersectorielle d’Accompagnement entre Habitat et Soins ELIAHS 13",
+            [],
+            ["eliahs13@asm13.org"],
+        ),
+        ("SAFT Accueil familial thérapeutique Hôpital L’Eau vive", ["01 40 77 43 00"], []),
+        ("Unité de soins psycho-sociaux HJ Institut Paris Brune", ["01 40 52 66 66"], []),
+    ]
+
+
 def test_parse_block_labelled_phones() -> None:
     """Paris guide p43 (75I06): bold "label :" lines before a phone are units
     of the CMP. The age range used to be eaten as a note, and the fax glued
