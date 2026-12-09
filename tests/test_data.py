@@ -288,6 +288,27 @@ def test_units_are_well_formed(data: dict) -> None:
             assert code in data["sectors"], (code, u["st"][0]["n"])
 
 
+def test_no_labels_in_unit_notes(data: dict) -> None:
+    """Regression: zone, page and sub-category labels printed after a unit
+    ended its note ("6-14 ans AUTRES", "... POUR LES ÉTUDIANTS", "CLICHY 22
+    ADULTES", "PALAISEAU ET COMMUNES À PROXIMITÉ", 93 commune lists), and the
+    second line of a "Secteurs 77G01 77G02 77G03 77G04" / "77G05 77G06
+    77G07" tag ended the address of the unit before it."""
+    label = re.compile(
+        r"(\bAUTRES|LOGEMENT / HÉBERGEMENT|POUR LES ÉTUDIANTS|SCOLARITÉ, FORMATION|À PROXIMITÉ|\d+ ADULTES|"
+        r"ACCÈS DIRECT SUR PROCÉDURE|(?:^|, )\d+e arrondissement|VILLETANEUSE)$"
+    )
+    # The arrondissement label is a line of its own, so it follows the start
+    # of the note or a ", " join: "... enfants du 13e arrondissement" (75 p42)
+    # is prose.
+    for u in data["units"]:
+        st = u["st"][0]
+        assert not label.search(st.get("note", "")), (u["d"], u["page"], st["n"], st["note"][-60:])
+        assert not re.search(r"\b\d\d[GI]\d\d\b", st["a"]), (u["d"], u["page"], st["n"], st["a"])
+    (epsylone,) = find_units(data, "77", "EMPP ÉQUIPE MOBILE PSYCHIATRIE PRÉCARITÉ EPSYLONE - GHSIF")
+    assert epsylone["s"] == ["77G01", "77G02", "77G03", "77G04", "77G05", "77G06", "77G07"]
+
+
 def test_known_units(data: dict) -> None:
     """Units checked by hand in the guides."""
     # 95 guide p55: the CMP of the Pontoise intersector serves 95G01 and 95G02.

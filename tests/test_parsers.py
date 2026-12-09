@@ -249,6 +249,30 @@ def test_parse_block_emails_units_and_slash_tags() -> None:
     ]
 
 
+def test_parse_block_tag_continuation_in_same_style() -> None:
+    """77 guide p60: a tag wrapped without separator continues on a line of
+    the same style. Regression: "77G05 77G06 77G07" was read as the end of
+    the address of the structure before the tag."""
+    tag = ("NunitoSans-Bold", 0)
+    lines = [
+        Line("PSYCHIATRIE D'URGENCE ET DE LIAISON - GHSIF", kind="name"),
+        Line("270, avenue Marc Jacquet", kind="body"),
+        Line("77000 Melun", kind="body"),
+        Line("01 81 74 19 23", kind="body"),
+        Line("Secteurs 77G01 77G02 77G03 77G04", kind="strong", style=tag),
+        Line("77G05 77G06 77G07", kind="strong", style=tag),
+        Line("EMPP ÉQUIPE MOBILE PSYCHIATRIE PRÉCARITÉ EPSYLONE - GHSIF", kind="name"),
+        Line("2, rue Fréteau de Pény", kind="body"),
+        Line("77000 Melun", kind="body"),
+        Line("01 64 71 69 45", kind="body"),
+    ]
+    _, st = parse_block(lines)
+    assert [(s.address, s.owners) for s in st] == [
+        ("270, avenue Marc Jacquet, 77000 Melun", []),
+        ("2, rue Fréteau de Pény, 77000 Melun", ["77G01", "77G02", "77G03", "77G04", "77G05", "77G06", "77G07"]),
+    ]
+
+
 def test_parse_block_name_after_email_is_new_structure() -> None:
     """75 guide p154: a team with only notes and an email, then the next
     structure. Regression: "SAFT" was glued to the ELIAHS 13 name because

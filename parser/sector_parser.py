@@ -570,8 +570,8 @@ TAG_CODES = rf"(?:{CODE_TOKEN}\s*(?:[,/]|\bet\b)?\s*)+"
 # In-block owner tags: "Secteur 75G19", "Secteurs 75G20-21",
 # "Structure intersectorielle : 92G01, 92G02,".
 TAG_RE = re.compile(rf"^(?:Secteurs?\s+|Structures?\s+intersectorielles?\s*:\s*)({TAG_CODES})$")
-# Second line of a tag: "/ 94G05" or "92G03, 92G04".
-TAG_CONTINUATION_RE = re.compile(rf"^[,/]?\s*({TAG_CODES})$")
+# Second line of a tag: "/ 94G05", "92G03, 92G04" or "et 75G20-21".
+TAG_CONTINUATION_RE = re.compile(rf"^(?:[,/]|et\b)?\s*({TAG_CODES})$")
 # A line can attribute a phone to one sector: "Secteur 75G14 : 01 45 65 61 19".
 INLINE_SECTOR_RE = re.compile(rf"^Secteurs?\s+({CODE_TOKEN})\s*:")
 OWNER_TAG_RE = re.compile(rf"^Secteur\s+({CODE_TOKEN})$")
@@ -1074,11 +1074,21 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
             cur.owners = owners
 
     def read_tag(j: int) -> tuple[list[str], int]:
-        """Codes of the tag at line j and the number of lines it spans."""
+        """
+        Codes of the tag at line j and the number of lines it spans.
+
+        A codes-only line continues the tag when a separator joins the two
+        ("Secteurs 94G01 / 94G02 / 94G03 / 94G04" + "/ 94G05") or when it
+        has the same style as the tag ("Secteurs 77G01 77G02 77G03 77G04" +
+        "77G05 77G06 77G07", 77 guide). The 77 continuations used to land in
+        the address of the structure before the tag.
+        """
         codes = tag_codes(lines[j])
         used = 1
         while j + used < n and TAG_CONTINUATION_RE.match(lines[j + used]) and (
-            lines[j + used - 1].rstrip().endswith((",", "/")) or lines[j + used].startswith(("/", ","))
+            lines[j + used - 1].rstrip().endswith((",", "/"))
+            or lines[j + used].startswith(("/", ",", "et "))
+            or (lines[j].style[0] != "" and lines[j + used].style == lines[j].style)
         ):
             codes += tag_codes(lines[j + used])
             used += 1
@@ -1247,6 +1257,11 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
             else:
                 cur.address_lines.append(ln)
             state = "address"
+        elif state == "name" and cur.note_lines and ln[:1].islower():
+            # Bold note running on a second line right before the address:
+            # "Conventionnement avec" / "le secteur 75I04" / "13, rue du
+            # Sahel" (75 guide p39). A site name never starts in lower case.
+            cur.note_lines.append(ln)
         elif state == "address" or is_address(nxt) or FLOOR_RE.match(nxt):
             # Site or building name inside an address ("Centre hospitalier
             # les Murets" before "17 rue du Général Leclerc").
