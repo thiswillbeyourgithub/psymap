@@ -222,6 +222,13 @@ def is_section_end(line: Line) -> bool:
     return line.kind != "name" and bool(STOP_RE.match(line))
 
 
+# White text is printed on a coloured background: sector tags and phones in
+# coloured boxes, but also labels that are not part of any description (map
+# labels "Bobigny" / "Bondy", the commune "NEUILLY-SUR-MARNE" above a tag, page
+# furniture, cross-reference banners). See `parse_block`.
+WHITE = 0xFFFFFF
+
+
 class Line(str):
     """
     A page text line that also knows the font style of its text.
@@ -276,7 +283,7 @@ def style_kind(font: str, color: int) -> str:
         return "note"
     if "Regular" in font or font.endswith("-Lt") or "Light" in font:
         return "body"
-    if color not in (0, 0xFFFFFF) and ("ExtraBold" in font or font.endswith("-Md")):
+    if color not in (0, WHITE) and ("ExtraBold" in font or font.endswith("-Md")):
         return "name"
     return "strong"
 
@@ -1387,6 +1394,12 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
         structures = [s for s in structures if not s.owners or codes_overlap(s.owners, [code])]
     for s in structures:
         s.name = re.sub(r"\s+", " ", s.name).strip()
+        # White lines are labels on a coloured background, never a
+        # description: the map labels "Bobigny" / "Bondy" / ... after the CPOA
+        # and the commune "NEUILLY-SUR-MARNE" above the CAC tag (93 guide p29),
+        # or the banner "Pour les services d'urgences psychiatriques, se
+        # reporter à la page 27..." (75 guide) used to end the notes.
+        s.note_lines = [ln for ln in s.note_lines if getattr(ln, "style", ("", 0))[1] != WHITE]
     return join_lines(attachment_parts), structures
 
 

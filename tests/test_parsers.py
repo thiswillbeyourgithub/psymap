@@ -443,6 +443,36 @@ def test_parse_block_drops_wrapped_websites() -> None:
     ]
 
 
+def test_parse_block_drops_white_labels_from_notes() -> None:
+    """93 guide p29: white text is printed on a coloured background (map
+    labels, a commune above a sector tag), never part of a description.
+    Regression: the CAC note was "NEUILLY-SUR-MARNE" and the CPOA note ended
+    with "Bobigny Bondy Montreuil"."""
+    white = ("NunitoSans-Bold", 0xFFFFFF)
+    lines = [
+        Line("Centre d’accueil et de crise CAC", kind="name"),
+        Line("NEUILLY-SUR-MARNE", kind="strong", style=white),
+        Line("202, avenue Jean Jaurès", kind="body"),
+        Line("93330 Neuilly-sur-Marne", kind="body"),
+        Line("01 43 09 35 30", kind="strong", style=white),
+        Line("Centre psychiatrique d’orientation et d’accueil (CPOA)", kind="name"),
+        Line("Urgences psychiatriques et accueils sans RDV", kind="note"),
+        Line("1, rue Cabanis - 75014 Paris", kind="body"),
+        Line("01 45 65 81 09", kind="strong", style=white),
+        Line("Bobigny", kind="strong", style=white),
+        Line("Bondy", kind="strong", style=white),
+    ]
+    _, st = parse_block(lines, code="93")
+    assert [(s.name, s.phones, s.note_lines) for s in st] == [
+        ("Centre d’accueil et de crise CAC", ["01 43 09 35 30"], []),
+        (
+            "Centre psychiatrique d’orientation et d’accueil (CPOA)",
+            ["01 45 65 81 09"],
+            ["Urgences psychiatriques et accueils sans RDV"],
+        ),
+    ]
+
+
 def test_parse_block_labelled_phones() -> None:
     """Paris guide p43 (75I06): bold "label :" lines before a phone are units
     of the CMP. The age range used to be eaten as a note, and the fax glued
