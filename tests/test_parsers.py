@@ -422,6 +422,25 @@ def test_parse_block_description_bullets_and_hours() -> None:
     ]
 
 
+def test_parse_block_toll_free_phone_and_hyphen_wrapped_website() -> None:
+    """93 guide p82: "0800 971 721" was not read as a phone and, with the
+    pieces of a website wrapped after "-", ended up in the address."""
+    lines = styled(
+        [
+            ("name", "Etap'ADO"),
+            ("body", "23, rue Delizy"),
+            ("body", "93500 Pantin"),
+            ("body", "0800 971 721"),
+            ("body", "etapado@sauvegarde93.fr"),
+            ("body", "www.sauvegarde93.fr/etap-ado-"),
+            ("body", "service-accueil-ecoute-adolescents-"),
+            ("body", "difficulte"),
+        ]
+    )
+    _, st = parse_block(lines, code="93")
+    assert [(s.address, s.phones, s.note_lines) for s in st] == [("23, rue Delizy, 93500 Pantin", ["0800 971 721"], [])]
+
+
 def test_parse_block_drops_wrapped_websites() -> None:
     """93 guide p34, p118 and p133: websites are dropped, and so must be
     their wrapped tails. Regression: "et-jacques-prevert/" and

@@ -1029,7 +1029,7 @@ def extract_email(lines: list[str], i: int) -> tuple[str, int]:
     return email.rstrip("."), 1
 
 
-def is_url_piece(line: str) -> bool:
+def is_url_piece(line: str, continues: bool = False) -> bool:
     """
     Tell whether a line is a website or a piece of a wrapped one.
 
@@ -1041,10 +1041,19 @@ def is_url_piece(line: str) -> bool:
     lower case token with a slash: addresses, names and notes have spaces or
     start in upper case or with a digit ("64/66, rue Robespierre").
 
+    A website wrapped after a hyphen can go on with pieces without a slash:
+    "www.sauvegarde93.fr/etap-ado-" / "service-accueil-ecoute-adolescents-"
+    / "difficulte" (93 guide p82). These are only pieces when the caller
+    says the line before was an unfinished website (`continues`): on its
+    own a lower case token can be the wrapped end of a city ("Villeneuve-"
+    / "la-Garenne").
+
     Parameters
     ----------
     line : str
         One line of a sector block.
+    continues : bool
+        Whether the line before was a website piece ending with "-" or "/".
 
     Returns
     -------
@@ -1055,11 +1064,13 @@ def is_url_piece(line: str) -> bool:
     --------
     >>> [is_url_piece(x) for x in ["www.psycom.org", "marsoulan/", "64/66, rue Robespierre", "et/ou des proches"]]
     [True, True, False, False]
+    >>> [is_url_piece("difficulte", continues=c) for c in (False, True)]
+    [False, True]
     """
     text = line.strip()
     if text.lower().startswith(("www.", "http")):
         return True
-    return " " not in text and "@" not in text and "/" in text and text[:1].islower()
+    return " " not in text and "@" not in text and ("/" in text or continues) and text[:1].islower()
 
 
 def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]:
@@ -1126,6 +1137,9 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
     # name -> address -> phone. "name": reading the name and notes,
     # "address": reading address lines, "phone": numbers/emails seen.
     state = "name"
+    # Index of the line that would go on with a website wrapped after "-"
+    # or "/", see is_url_piece.
+    url_next = -1
     # Owners announced before any name ("Secteurs 94G01 / ... / 94G05" then
     # "Équipe Mobile ..."): they apply to every following structure.
     block_owners: list[str] = []
@@ -1203,7 +1217,10 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
                 cur.emails.append(email)
             i += used
             continue
-        if is_url_piece(ln):
+        if is_url_piece(ln, continues=url_next == i):
+            # The next line may go on with this website (see is_url_piece).
+            if ln.rstrip().endswith(("-", "/")):
+                url_next = i + 1
             i += 1
             continue
 
