@@ -1422,6 +1422,26 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
             # "Conventionnement avec" / "le secteur 75I04" / "13, rue du
             # Sahel" (75 guide p39). A site name never starts in lower case.
             cur.note_lines.append(ln)
+        elif (
+            state == "address"
+            and ln.kind == "strong"
+            and POSTCODE_RE.search(lines[i - 1])
+            and getattr(nxt, "kind", "") != "strong"
+        ):
+            # Bold text right after the city line is a description or a
+            # phone label, not part of the address: "55, boulevard Maréchal
+            # Joffre - 77300 Fontainebleau" / "En journée, pavillon" /
+            # "Mère-enfant" / phone (77 guide p23), "75014 Paris" /
+            # "Hospitalisations complètes" / "(pavillon Benjamin Ball) :" /
+            # phone (75 guide p165). The state moves to "phone" so that the
+            # rest of the label ("(pavillon ...)") also goes to the notes.
+            # Two bold lines in a row are a sub-unit header instead
+            # ("94410 Saint-Maurice" / "Unité d'hospitalisation Louise
+            # Michel" / "Porte P23", 75 guide p150), left to the unit rules.
+            # Buildings printed there are regular text ("Pavillon 14 et 15")
+            # and stay in the address.
+            cur.note_lines.append(ln)
+            state = "phone"
         elif state == "address" or is_address(nxt) or FLOOR_RE.match(nxt):
             # Site or building name inside an address ("Centre hospitalier
             # les Murets" before "17 rue du Général Leclerc").

@@ -442,6 +442,43 @@ def test_parse_block_toll_free_phone_and_hyphen_wrapped_website() -> None:
     assert [(s.address, s.phones, s.note_lines) for s in st] == [("23, rue Delizy, 93500 Pantin", ["0800 971 721"], [])]
 
 
+def test_parse_block_bold_label_after_city_is_a_note() -> None:
+    """77 guide p23 and 75 guide p165: a bold line right after the city line
+    is a description or phone label, it used to end the address
+    ("..., 77300 Fontainebleau, En journée, pavillon")."""
+    lines = styled(
+        [
+            ("name", "Centre hospitalier du Sud Seine-et-Marne"),
+            ("strong", "Site de Fontainebleau"),
+            ("body", "55, boulevard Maréchal Joffre - 77300 Fontainebleau"),
+            ("strong", "En journée, pavillon"),
+            ("note", "Mère-enfant"),
+            ("body", "01 60 74 12 96"),
+            ("strong", "La nuit, bâtiment"),
+            ("note", "« Nouvel Hôpital »"),
+            ("body", "01 60 74 32 10"),
+            ("name", "Unité d’hospitalisation"),
+            ("strong", "Site Sainte-Anne"),
+            ("body", "1, rue Cabanis"),
+            ("body", "75014 Paris"),
+            ("strong", "Hospitalisations complètes"),
+            ("body", "(pavillon Benjamin Ball) :"),
+            ("body", "01 45 65 80 75"),
+        ]
+    )
+    _, st = parse_block(lines)
+    assert [(s.address, s.note_lines) for s in st] == [
+        (
+            "Site de Fontainebleau, 55, boulevard Maréchal Joffre - 77300 Fontainebleau",
+            ["En journée, pavillon", "Mère-enfant", "La nuit, bâtiment", "« Nouvel Hôpital »"],
+        ),
+        (
+            "Site Sainte-Anne, 1, rue Cabanis, 75014 Paris",
+            ["Hospitalisations complètes", "(pavillon Benjamin Ball) :"],
+        ),
+    ]
+
+
 def test_parse_block_drops_wrapped_websites() -> None:
     """93 guide p34, p118 and p133: websites are dropped, and so must be
     their wrapped tails. Regression: "et-jacques-prevert/" and
