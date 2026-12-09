@@ -53,6 +53,7 @@ from sector_parser import (
     furniture_length,
     heading_codes,
     is_heading,
+    is_label,
     page_lines,
     parse_block,
 )
@@ -295,71 +296,6 @@ def merge_headers(lines: list[Line]) -> list[Line]:
         out.append(ln)
         i += 1
     return out
-
-
-# Arrondissement label of the 75 lists: "3e arrondissement", "1er arrondissement".
-ARRONDISSEMENT_RE = re.compile(r"^\d+(e|er) arrondissement$")
-
-
-def is_label(line: Line, prev: Line | None) -> bool:
-    """
-    Whether a line is a zone, page or sub-category label, not text of the
-    structure read before it.
-
-    Labels have no lower case letter and come after the contact data of a
-    structure: "SCOLARITÉ, FORMATION", "AUTRES", "POUR LES ÉTUDIANTS" (75
-    guide), "PALAISEAU ET COMMUNES À PROXIMITÉ" (91), commune lists
-    "ÉPINAY-SUR-SEINE, L’ÎLE SAINT-DENIS, ..." (93), "ACCÈS DIRECT" / "SUR
-    PROCÉDURE" after a bold sentence (75 p126), the "CLICHY" / "22" /
-    "ADULTES" page header of the 92 guide. They used to end up at the end of
-    the notes of that structure. "3e arrondissement" labels of the 75 lists
-    are caught too.
-
-    Upper case bold lines right after a name, or after another upper case
-    bold line, are subtitles of the structure ("CMP - HÔPITAL NOVO" / "SITE
-    DE PONTOISE", 95 guide) and stay. Names are never labels: the 78 and 91
-    guides print them in upper case. A lone number is only a label in bold
-    (page number): the regular "15" of a SAMU is its phone.
-
-    Parameters
-    ----------
-    line : Line
-        Line to test.
-    prev : Line | None
-        Last line kept before it, None at the start of a chunk.
-
-    Examples
-    --------
-    >>> is_label(Line("AUTRES", kind="body"), Line("01 43 71 60 57", kind="body"))
-    True
-    >>> is_label(Line("SITE DE PONTOISE", kind="strong"), Line("CMP - HÔPITAL NOVO", kind="name"))
-    False
-    >>> is_label(Line("ACCÈS DIRECT", kind="strong"), Line("du 27 septembre 2013.", kind="strong"))
-    True
-    >>> is_label(Line("22", kind="strong"), Line("01 41 61 22 84", kind="body"))
-    True
-    >>> is_label(Line("15", kind="body"), Line("CUMP 77", kind="name"))
-    False
-    >>> is_label(Line("92230 GENNEVILLIERS", kind="body"), Line("37 rue Deslandes", kind="body"))
-    False
-    >>> is_label(Line("3e arrondissement", kind="strong"), None)
-    True
-    """
-    if line.kind not in ("strong", "body") or TAG_CONTINUATION_RE.match(line):
-        # "77G05 77G06 77G07": second line of an owner tag, see
-        # sector_parser.parse_block.
-        return False
-    if ARRONDISSEMENT_RE.match(line):
-        return True
-    if any(c.islower() for c in line):
-        return False
-    if line.kind == "body" and any(c.isdigit() for c in line):
-        # Address or phone of the 92 guide, whose cities are in upper case:
-        # "92230 GENNEVILLIERS". Regular labels never hold a digit.
-        return False
-    if not any(c.isalpha() for c in line) and not (line.kind == "strong" and line.strip().isdigit()):
-        return False
-    return prev is None or prev.kind in ("body", "note") or (prev.kind == "strong" and not prev.isupper())
 
 
 def is_unit(structure: Structure) -> bool:

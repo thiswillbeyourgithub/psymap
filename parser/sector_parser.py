@@ -1403,6 +1403,79 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
     return join_lines(attachment_parts), structures
 
 
+# Arrondissement label of the 75 lists: "3e arrondissement", "1er arrondissement".
+ARRONDISSEMENT_RE = re.compile(r"^\d+(e|er) arrondissement$")
+
+
+def is_label(line: Line, prev: Line | None) -> bool:
+    """
+    Whether a line is a zone, page or sub-category label, not text of the
+    structure read before it.
+
+    Labels have no lower case letter and come after the contact data of a
+    structure: "SCOLARITÉ, FORMATION", "AUTRES", "POUR LES ÉTUDIANTS" (75
+    guide), "PALAISEAU ET COMMUNES À PROXIMITÉ" (91), commune lists
+    "ÉPINAY-SUR-SEINE, L’ÎLE SAINT-DENIS, ..." (93), "ACCÈS DIRECT" / "SUR
+    PROCÉDURE" after a bold sentence (75 p126), the "CLICHY" / "22" /
+    "ADULTES" page header of the 92 guide. They used to end up at the end of
+    the notes of that structure. "3e arrondissement" labels of the 75 lists
+    are caught too. Used by unit_parser on its lists and by `block_lines` on
+    sector blocks (single commune zone labels "LEVALLOIS-PERRET" and the
+    "ADULTES" page tab of the 92 guide).
+
+    Upper case bold lines right after a name, or after another upper case
+    bold line, are subtitles of the structure ("CMP - HÔPITAL NOVO" / "SITE
+    DE PONTOISE", 95 guide) and stay. Names are never labels: the 78 and 91
+    guides print them in upper case. A lone number is only a label in bold
+    (page number): the regular "15" of a SAMU is its phone.
+
+    Parameters
+    ----------
+    line : Line
+        Line to test.
+    prev : Line | None
+        Last line kept before it, None at the start of a chunk.
+
+    Examples
+    --------
+    >>> is_label(Line("AUTRES", kind="body"), Line("01 43 71 60 57", kind="body"))
+    True
+    >>> is_label(Line("SITE DE PONTOISE", kind="strong"), Line("CMP - HÔPITAL NOVO", kind="name"))
+    False
+    >>> is_label(Line("ACCÈS DIRECT", kind="strong"), Line("du 27 septembre 2013.", kind="strong"))
+    True
+    >>> is_label(Line("22", kind="strong"), Line("01 41 61 22 84", kind="body"))
+    True
+    >>> is_label(Line("15", kind="body"), Line("CUMP 77", kind="name"))
+    False
+    >>> is_label(Line("92230 GENNEVILLIERS", kind="body"), Line("37 rue Deslandes", kind="body"))
+    False
+    >>> is_label(Line("3e arrondissement", kind="strong"), None)
+    True
+    >>> is_label(Line("BILLANCOURT", kind="body"), Line("92100 BOULOGNE-", kind="body"))
+    False
+    """
+    if line.kind not in ("strong", "body") or TAG_CONTINUATION_RE.match(line):
+        # "77G05 77G06 77G07": second line of an owner tag, see
+        # sector_parser.parse_block.
+        return False
+    if prev is not None and prev.rstrip().endswith("-"):
+        # Wrapped end of an upper case word of the 92 guide: "92100
+        # BOULOGNE-" + "BILLANCOURT" is one city, never a label.
+        return False
+    if ARRONDISSEMENT_RE.match(line):
+        return True
+    if any(c.islower() for c in line):
+        return False
+    if line.kind == "body" and any(c.isdigit() for c in line):
+        # Address or phone of the 92 guide, whose cities are in upper case:
+        # "92230 GENNEVILLIERS". Regular labels never hold a digit.
+        return False
+    if not any(c.isalpha() for c in line) and not (line.kind == "strong" and line.strip().isdigit()):
+        return False
+    return prev is None or prev.kind in ("body", "note") or (prev.kind == "strong" and not prev.isupper())
+
+
 def block_lines(scan: HeadingScan, pno: int, lines: list[Line], heading: Heading) -> list[Line]:
     """
     Lines of a sector block, from its heading to the next section title or
@@ -1459,7 +1532,8 @@ def block_lines(scan: HeadingScan, pno: int, lines: list[Line], heading: Heading
             # the content stream of the heading page, after the block.
             # The zone label printed at the page bottom ("NANTERRE /
             # NEUILLY-SUR-SEINE /" + "PUTEAU / SURESNES", bold upper case)
-            # is furniture too here. Not in `furniture_length`, because
+            # is furniture too here (whatever line came before it). Not in
+            # `furniture_length`, because
             # unit_parser reads bold "LOGEMENT / HÉBERGEMENT" as a header.
             # Place names have no digit, unlike the wrapped end of a sector
             # tag ("Secteurs 94G01 / 94G02 / 94G03 / 94G04" + "/ 94G05"),
@@ -1471,6 +1545,14 @@ def block_lines(scan: HeadingScan, pno: int, lines: list[Line], heading: Heading
                 continue
             if is_section_end(ln) or is_heading(ln, heading):
                 return block
+            # A single zone ("LEVALLOIS-PERRET") and the "ADULTES" page tab
+            # of the 92 guide, after the data of the last structure, are
+            # labels too (see `is_label`). This test comes after the section
+            # end one because section titles ("OFFRE DE SOINS") look like
+            # labels as well but must close the block.
+            if block and not re.search(r"\d", ln) and is_label(ln, block[-1]):
+                i += 1
+                continue
             started = started or ln.kind == "name"
             if started:
                 block.append(ln)

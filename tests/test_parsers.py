@@ -10,7 +10,17 @@ import pytest
 from communes import match_commune, normalize_name, parse_qualifier, split_part
 from index_parser import index_columns, is_qualifier, merge_star_codes
 from pdf_layout import Word
-from sector_parser import HEADING_RE, Line, extract_phones, heading_codes, is_section_end, parse_block
+from sector_parser import (
+    HEADING_RE,
+    Heading,
+    HeadingScan,
+    Line,
+    block_lines,
+    extract_phones,
+    heading_codes,
+    is_section_end,
+    parse_block,
+)
 
 
 # ---------------------------------------------------------------- phones
@@ -470,6 +480,38 @@ def test_parse_block_drops_white_labels_from_notes() -> None:
             ["01 45 65 81 09"],
             ["Urgences psychiatriques et accueils sans RDV"],
         ),
+    ]
+
+
+def test_block_lines_drops_single_zone_labels() -> None:
+    # 92 guide p23: the "ADULTES" page tab and the "LEVALLOIS-PERRET" zone
+    # label at the page bottom follow the phone of the last structure and
+    # used to end its notes. The wrapped "BILLANCOURT" of "BOULOGNE-" is
+    # address text, and "URGENCES" still closes the block.
+    page = [
+        Line(text, kind=kind)
+        for kind, text in [
+            ("name", "HDJ"),
+            ("body", "23 rue de Plaisance, 92250 LA GARENNE-COLOMBES"),
+            ("body", "01 41 19 75 20"),
+            ("strong", "ADULTES"),
+            ("strong", "LEVALLOIS-PERRET"),
+            ("name", "CMP"),
+            ("body", "41 rue de Saint Denis, 92100 BOULOGNE-"),
+            ("body", "BILLANCOURT"),
+            ("strong", "URGENCES"),
+            ("name", "SAU"),
+        ]
+    ]
+    heading = Heading(codes=["92G01"], body_start=0, sectorised=True)
+    block = block_lines(HeadingScan(pages=[page], headings=[]), pno=1, lines=page, heading=heading)
+    assert [str(ln) for ln in block] == [
+        "HDJ",
+        "23 rue de Plaisance, 92250 LA GARENNE-COLOMBES",
+        "01 41 19 75 20",
+        "CMP",
+        "41 rue de Saint Denis, 92100 BOULOGNE-",
+        "BILLANCOURT",
     ]
 
 
