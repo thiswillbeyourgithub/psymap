@@ -2,6 +2,8 @@
 
 Trouver en quelques secondes le **secteur de psychiatrie** (adulte et enfant) d'un patient à partir de son adresse, avec les numéros de téléphone du secteur, et imprimer une fiche pour le patient.
 
+[![capture de psymap](docs/screenshot.webp)](https://psymap.olicorne.org)
+
 > [!WARNING]
 > Île-de-France uniquement pour l'instant (Paris, 77, 78, 91, 92, 93, 94, 95). Vérifiez toujours le résultat dans le guide source.
 
