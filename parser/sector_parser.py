@@ -1346,7 +1346,11 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
             ):
                 start(ln)
                 base = cur
-            else:
+            elif not (len(ln.split()) >= 3 and cur.name.startswith(" ".join(ln.split()))):
+                # A name line repeating the start of the name is a layout
+                # slip of the guide: "Unité de pédopsychiatrie périnatale" /
+                # "EPS Ville-Évrard" / "Unité de pédopsychiatrie périnatale"
+                # (93 guide p39). Short lines ("CMP") are never dropped.
                 cur.name = join_lines([cur.name, ln])
             i += 1
             continue

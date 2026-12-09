@@ -546,6 +546,24 @@ def test_parse_block_joins_site_name_wrapped_after_function_word() -> None:
     ]
 
 
+def test_parse_block_skips_repeated_name_line() -> None:
+    """93 guide p39 prints "Unité de pédopsychiatrie périnatale" twice
+    around "EPS Ville-Évrard": the name used to repeat it."""
+    lines = styled(
+        [
+            ("name", "Unité de pédopsychiatrie périnatale"),
+            ("name", "EPS Ville-Évrard"),
+            ("name", "Unité de pédopsychiatrie périnatale"),
+            ("note", "0 - 1 an et demi"),
+            ("body", "53/55, boulevard de la Boissière"),
+            ("body", "93130 Noisy-le-Sec"),
+            ("body", "01 48 58 96 04"),
+        ]
+    )
+    _, st = parse_block(lines)
+    assert [s.name for s in st] == ["Unité de pédopsychiatrie périnatale EPS Ville-Évrard"]
+
+
 def test_parse_block_drops_wrapped_websites() -> None:
     """93 guide p34, p118 and p133: websites are dropped, and so must be
     their wrapped tails. Regression: "et-jacques-prevert/" and
