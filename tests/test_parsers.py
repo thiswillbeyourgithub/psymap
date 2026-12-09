@@ -512,6 +512,34 @@ def test_parse_block_italic_bullets_are_notes() -> None:
     ]
 
 
+def test_parse_block_joins_site_name_wrapped_after_function_word() -> None:
+    """94 guide p77: "Centre hospitalier Intercommunal de" went to the notes
+    and "Villeneuve-Saint-Georges" alone to the address. Regular text ending
+    the same way is a description and stays out of the address (75 guide
+    p174)."""
+    lines = styled(
+        [
+            ("name", "Unité d’hospitalisation"),
+            ("strong", "Centre hospitalier Intercommunal de"),
+            ("strong", "Villeneuve-Saint-Georges"),
+            ("body", "40, allée de la Source"),
+            ("body", "94195 Villeneuve-Saint-Georges"),
+            ("body", "01 43 86 24 83"),
+            ("name", "Plateforme de réhabilitation"),
+            ("body", "Dispositif d’évaluation et de soins de"),
+            ("body", "réhabilitation psychosociale"),
+            ("body", "18-20, rue d’Auvergne"),
+            ("body", "75009 Paris"),
+            ("body", "01 42 81 27 22"),
+        ]
+    )
+    _, st = parse_block(lines)
+    assert [(s.address, s.note_lines) for s in st] == [
+        ("Centre hospitalier Intercommunal de Villeneuve-Saint-Georges, 40, allée de la Source, 94195 Villeneuve-Saint-Georges", []),
+        ("18-20, rue d’Auvergne, 75009 Paris", ["Dispositif d’évaluation et de soins de", "réhabilitation psychosociale"]),
+    ]
+
+
 def test_parse_block_drops_wrapped_websites() -> None:
     """93 guide p34, p118 and p133: websites are dropped, and so must be
     their wrapped tails. Regression: "et-jacques-prevert/" and

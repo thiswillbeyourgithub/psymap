@@ -66,6 +66,10 @@ SHORT_PHONES = {"15"}
 # inside ("Siège social du CROUS de Paris"), which parse_block uses to tell a
 # site from the next structure after a description.
 OWN_ACRONYM_RE = re.compile(r"\([A-Z]{2,}[A-Z0-9 ]*\)|^[A-Z]{3,}\b|\b[A-Z]{3,}$")
+# A line ending with a function word wraps a phrase onto the next line:
+# "Centre hospitalier Intercommunal de" / "Villeneuve-Saint-Georges".
+MID_PHRASE_RE = re.compile(r"(?:^|\s)(?:de|du|des|d’|d'|la|le|les|l’|l'|et|à|au|aux|en|sur)$", re.IGNORECASE)
+
 POSTCODE_RE = re.compile(r"\b(7[5789]|9[1-5])\d{3}\b")
 # "31-33, rue Henri Rochefort" is an address, but "2 - 18 ans" is an age range
 # (see `AGE_RE`), hence the comma or space required after "\d+-\d+".
@@ -1421,6 +1425,9 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
             continue
 
         # state "name" or "address", a regular or bold line.
+        wraps_site = bool(
+            ln.kind == "strong" and MID_PHRASE_RE.search(ln) and i + 2 < n and is_address(lines[i + 2])
+        )
         if is_address(ln) or FLOOR_RE.match(ln):
             if cur.parent is not None and FLOOR_RE.match(ln):
                 cur.address_lines = set_floor(cur.address_lines, ln)
@@ -1452,9 +1459,26 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
             # and stay in the address.
             cur.note_lines.append(ln)
             state = "phone"
-        elif state == "address" or is_address(nxt) or FLOOR_RE.match(nxt):
+        elif (
+            state == "address"
+            or is_address(nxt)
+            or FLOOR_RE.match(nxt)
+            or wraps_site
+        ):
             # Site or building name inside an address ("Centre hospitalier
             # les Murets" before "17 rue du Général Leclerc").
+            if wraps_site and not is_address(nxt):
+                # A bold site name wrapped after a function word is one
+                # address line: "Centre hospitalier Intercommunal de" /
+                # "Villeneuve-Saint-Georges" / "40, allée de la Source" (94
+                # guide p77) put its first half in the notes, or would
+                # read "... Intercommunal de, Villeneuve-Saint-Georges".
+                # Regular text there is a description instead ("Dispositif
+                # d'évaluation et de soins de" / "réhabilitation
+                # psychosociale", 75 guide p174; "(Structure d'accueil
+                # d'enfants en", 92 guide p38).
+                ln = Line(join_lines([ln, nxt]), kind=ln.kind, style=ln.style)
+                i += 1
             if cur.parent is not None and state == "address" and not cur.phones:
                 cur.address_lines.append(ln)
             elif cur.parent is not None:
