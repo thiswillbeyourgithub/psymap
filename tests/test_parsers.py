@@ -18,6 +18,7 @@ from sector_parser import (
     Structure,
     block_lines,
     extract_phones,
+    furniture_length,
     heading_codes,
     is_section_end,
     parse_block,
@@ -543,6 +544,23 @@ def test_structure_address_joins_hyphenated_city() -> None:
     # p80 copy of a p30 unit from being merged with it.
     st = Structure(name="CMP", address_lines=["41\u2005rue de Saint Denis", "92100 BOULOGNE-", "BILLANCOURT"])
     assert st.address == "41 rue de Saint Denis, 92100 BOULOGNE-BILLANCOURT"
+
+
+def test_furniture_length_scope_box() -> None:
+    # 75 guide p86: the box of the "adolescents et jeunes adultes" pages
+    # followed the email of BAPU Luxembourg and ended up in its notes.
+    page = [
+        Line(text, kind="body", style=("NunitoSans-Regular", 0))
+        for text in [
+            "bapu.paris@croix-rouge.fr",
+            "Cette partie recense uniquement les dispositifs de soins et d’accompagnements",
+            "spécialement dédiés aux adolescents et jeunes adultes.",
+            "En fonction de son âge, la personne concernée peut également être accueillie",
+            "dans les structures « enfants » ou « adultes » recensées dans ce guide.",
+            "01 43 29 65 72",
+        ]
+    ]
+    assert [furniture_length(page, i) for i in range(len(page))] == [0, 4, 0, 0, 0, 0]
 
 
 def test_parse_block_labelled_phones() -> None:

@@ -145,6 +145,15 @@ LEGEND_RE = re.compile(r"^(Légende\s*:\s*)?En (vert|bleu|rose|orange|rouge) les
 # service.fr • Ressources pour l’autisme : ..." (75, 77, 78, 91, 93, 95),
 # "Ressources en addictologie : www.addictaide.fr - ..." (94).
 RESOURCE_RE = re.compile(r"^(Coordonnées des professionnels de santé|Professionnels de santé exerçant|Ressources en addictologie)")
+# Box of the "adolescents et jeunes adultes" pages of the 75 guide (p82,
+# p86, p100), in the body style of structure data: "Cette partie recense
+# uniquement les dispositifs ..." / ... / "dans les structures « enfants »
+# ou « adultes » recensées dans ce guide." It used to end the notes of the
+# structure printed before it (BAPU Luxembourg).
+SCOPE_BOX_RE = re.compile(r"^Cette partie recense uniquement")
+# The box is at most this many lines long; past that the end was not found
+# and only its first line is skipped.
+SCOPE_BOX_LINES = 6
 
 
 def furniture_length(lines: list[Line], i: int) -> int:
@@ -180,6 +189,12 @@ def furniture_length(lines: list[Line], i: int) -> int:
     [2, 0, 0]
     >>> furniture_length([Line("Légende", kind="strong")], 0)
     1
+    >>> box = [Line("Cette partie recense uniquement les dispositifs", kind="body"),
+    ...        Line("spécialement dédiés aux adolescents et jeunes adultes.", kind="body"),
+    ...        Line("recensées dans ce guide.", kind="body"),
+    ...        Line("01 43 29 65 72", kind="body")]
+    >>> furniture_length(box, 0)
+    3
     """
     ln = lines[i]
     if ln.kind == "name" and PROSE_RE.match(ln):
@@ -193,6 +208,10 @@ def furniture_length(lines: list[Line], i: int) -> int:
         return j - i
     if LEGEND_RE.match(ln) or (ln.kind == "strong" and ln.strip() == "Légende"):
         return 1
+    if SCOPE_BOX_RE.match(ln):
+        box = lines[i : i + SCOPE_BOX_LINES]
+        ends = [k for k, x in enumerate(box) if x.style == ln.style and x.rstrip().endswith("ce guide.")]
+        return ends[0] + 1 if ends else 1
     if RESOURCE_RE.match(ln):
         j = i + 1
         while j < len(lines) and lines[j].kind == ln.kind and (lines[j][:1].islower() or lines[j].startswith("www.")):
