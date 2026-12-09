@@ -1315,7 +1315,11 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
             # d'intervention précoce (EMIP)" after the notes of the
             # "Centre de psychopathologie périnatale (CPBB)" (75 guide p159)
             # lists services of the CPBB, which has no address of its own:
-            # splitting at "(EMIP)" would drop the CPBB name.
+            # splitting at "(EMIP)" would drop the CPBB name. A name after
+            # an italic bullet list is the next structure too: "Hospitalisation
+            # à temps partiel :" / "- UTPA" / "12-16 ans" / "Hospitalisation
+            # à temps complet" / "- Unité de soins ..." / "Service d'accueil
+            # familial thérapeutique" (94 guide p28) used to make one name.
             new_after_notes = False
             if cur is not None and cur.note_lines and lines[i - 1].kind != "name":
                 first_end = i + 1
@@ -1326,7 +1330,9 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
                 ):
                     first_end += 1
                 first_name = " ".join(lines[i:first_end])
-                new_after_notes = bool(OWN_ACRONYM_RE.search(first_name))
+                new_after_notes = bool(OWN_ACRONYM_RE.search(first_name)) or any(
+                    re.match(r"^[-–]\s+\S", x) for x in cur.note_lines
+                )
             if (
                 cur is None
                 or state != "name"
@@ -1350,13 +1356,17 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
         # "CPOA - adressée par ...", with the end of the sentence as their
         # address. It falls through to the note lines below. Lower case alone
         # is not enough: "Unités d'hospitalisation / address / phone / - unité
-        # de suicidologie," (94 guide p85) lists real units.
+        # de suicidologie," (94 guide p85) lists real units. Italic bullets
+        # are a description instead: "CAIRE 93 ... EPS Ville-Évrard" / "-
+        # Favoriser le développement de" / ... / "- Participer à
+        # l'homogénéisation" (93 guide p152) used to name the structure after
+        # its last bullet.
         in_sentence = (
             ln[1:].strip()[:1].islower()
             and i > 0
             and lines[i - 1].rstrip().endswith((":", ";"))
         )
-        if re.match(r"^[-–]\s+\S", ln) and not in_sentence and base is not None:
+        if re.match(r"^[-–]\s+\S", ln) and not in_sentence and ln.kind != "note" and base is not None:
             unit(name=f"{base.name} - {ln[1:].strip()}")
             i += 1
             continue

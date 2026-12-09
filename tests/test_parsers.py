@@ -479,6 +479,39 @@ def test_parse_block_bold_label_after_city_is_a_note() -> None:
     ]
 
 
+def test_parse_block_italic_bullets_are_notes() -> None:
+    """93 guide p152: italic bullets describe the structure, they used to
+    make units, the last one ("CAIRE 93 ... - Participer à
+    l'homogénéisation") taking the address. 94 guide p28: a name after an
+    italic bullet list is the next structure, not a continuation of the
+    name."""
+    lines = styled(
+        [
+            ("name", "CAIRE 93 - Coordination d’actions"),
+            ("name", "EPS Ville-Évrard"),
+            ("note", "- Établir un réseau actif de RPS"),
+            ("note", "- Participer à l’homogénéisation"),
+            ("note", "des compétences"),
+            ("note", "Pavillon Vendée - RDC"),
+            ("body", "202, avenue Jean Jaurès"),
+            ("body", "93330 Neuilly-sur-Marne"),
+            ("body", "01 43 09 33 26"),
+            ("name", "Hospitalisation à temps complet"),
+            ("note", "- Unité de soins et d’observation Dolto (USO)"),
+            ("note", "4-9 ans"),
+            ("name", "Service d’accueil familial thérapeutique"),
+            ("body", "7, rue Benserade"),
+            ("body", "94250 Gentilly"),
+            ("body", "01 41 24 37 83"),
+        ]
+    )
+    _, st = parse_block(lines)
+    assert [(s.name, s.address) for s in st if s.phones] == [
+        ("CAIRE 93 - Coordination d’actions EPS Ville-Évrard", "202, avenue Jean Jaurès, 93330 Neuilly-sur-Marne"),
+        ("Service d’accueil familial thérapeutique", "7, rue Benserade, 94250 Gentilly"),
+    ]
+
+
 def test_parse_block_drops_wrapped_websites() -> None:
     """93 guide p34, p118 and p133: websites are dropped, and so must be
     their wrapped tails. Regression: "et-jacques-prevert/" and
