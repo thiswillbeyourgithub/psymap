@@ -59,9 +59,14 @@ logging.getLogger("fontTools").setLevel(logging.ERROR)
 # module docstring, step 3), keyed like _numbering: family and glyph count,
 # so that another NunitoSans build with another numbering is not affected.
 # Read by hand from the words they appear in, in the 93 guide (2022 edition): "Mise en ?uvre", "entra?nement", "ta?-chi",
-# "Schizo' Oui ?" (an association), "boîte aux lettres n? 35".
+# "Schizo' Oui ?" (an association), "boîte aux lettres n? 35", "L'?le Saint-Denis" (Î, drawn
+# only in Italic; it comes right after I = 0x54, Iacute, Ibreve in the glyph order) and "?A
+# Delaunay Belleville" (the "ZA", zone d'activités, of route de la Poterie in Saint-Denis).
+# Without an entry PyMuPDF prints the glyph id itself: 0x57 came out as "W", "l'Wle".
 FALLBACK_GIDS: dict[tuple[str, int], dict[int, str]] = {
     ("NunitoSans", 777): {
+        0x57: "Î",
+        0xE8: "Z",
         0x18D: "œ",
         0x143: "î",
         0x145: "ï",

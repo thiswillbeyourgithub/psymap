@@ -50,7 +50,18 @@ def test_93_guide_text_is_decoded() -> None:
         pytest.skip("93 guide not downloaded, run `python parser/build_data.py download`")
     with open_pdf(path) as doc:
         text = "".join(page.get_text() for page in doc)
+        # A glyph without any mapping is U+FFFD in the trace, while get_text
+        # prints its id as a character: glyph 0x57 gave "l'Wle Saint-Denis".
+        unmapped = [
+            (pno + 1, span["font"])
+            for pno, page in enumerate(doc)
+            for span in page.get_texttrace()
+            if any(c[0] == 0xFFFD for c in span["chars"])
+        ]
+    assert unmapped == []
     assert GLYPH_ID_CHARS.findall(text) == []
+    assert "l’Île Saint-Denis" in text
+    assert "ZA Delaunay Belleville" in text
     # Words garbled before the repair (93 guide p117 and p118).
     assert "Hospitalisations au long cours Pavillon « Trèfles »" in " ".join(text.split())
     assert "Mise en œuvre de programmes" in text
