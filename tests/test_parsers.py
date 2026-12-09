@@ -309,6 +309,106 @@ def test_parse_block_name_after_email_is_new_structure() -> None:
     ]
 
 
+def test_parse_block_acronym_name_after_notes_is_new_structure() -> None:
+    """78 guide p60: the SAMU with its bold "15", the CUMP with a description
+    and no address, then the CPOA. Regression: the three were one structure
+    named "SAMU Cellule ... (CUMP 78) Centre hospitalier de Versailles Centre
+    psychiatrique d'orientation et d'accueil (CPOA)" with the CPOA address,
+    because a name after notes was read as a site of the same structure. The
+    CPOA carries its own acronym, so it starts a new structure."""
+    lines = styled(
+        [
+            ("name", "SAMU"),
+            ("strong", "15"),
+            ("name", "Cellule d’urgence médico-psychologique 78 (CUMP 78)"),
+            ("name", "Centre hospitalier de Versailles"),
+            ("body", "Rattachée au SAMU, elle intervient à l’occasion d’évènements"),
+            ("body", "exceptionnels (attentats, accidents graves)."),
+            ("name", "Centre psychiatrique d’orientation et d’accueil (CPOA)"),
+            ("strong", "Service d’urgence psychiatrique régional"),
+            ("strong", "(à partir de 16 ans)"),
+            ("body", "1, rue Cabanis - 75014 Paris"),
+            ("body", "01 45 65 81 09"),
+        ]
+    )
+    _, st = parse_block(lines, code="78")
+    assert [(s.name, s.address, s.phones) for s in st] == [
+        ("SAMU", "", ["15"]),
+        ("Cellule d’urgence médico-psychologique 78 (CUMP 78) Centre hospitalier de Versailles", "", []),
+        ("Centre psychiatrique d’orientation et d’accueil (CPOA)", "1, rue Cabanis - 75014 Paris", ["01 45 65 81 09"]),
+    ]
+
+
+def test_parse_block_services_after_notes_stay_with_structure() -> None:
+    """75 guide p159: the CPBB has notes but no address, then lists its
+    services "Consultations / HJ ... / Équipe mobile ... (EMIP)". Only the
+    first name of the run decides whether a new structure starts, so the
+    "(EMIP)" acronym further down must not drop the CPBB name."""
+    lines = styled(
+        [
+            ("name", "Centre de psychopathologie"),
+            ("name", "périnatale (CPBB)"),
+            ("note", "Femmes enceintes, enfants de moins de 3 ans"),
+            ("name", "Consultations"),
+            ("name", "HJ Centre jour Grain d’Aile"),
+            ("name", "Équipe mobile d’intervention précoce (EMIP)"),
+            ("body", "26, boulevard Brune, 75014 Paris"),
+            ("body", "01 45 65 64 80"),
+        ]
+    )
+    _, st = parse_block(lines, code="75")
+    assert [s.name for s in st] == [
+        "Centre de psychopathologie périnatale (CPBB) Consultations HJ Centre jour Grain d’Aile"
+        " Équipe mobile d’intervention précoce (EMIP)"
+    ]
+
+
+def test_parse_block_description_bullets_and_hours() -> None:
+    """93 guide p29 (and 75 p30): the CPOA description has opening hours and
+    lower case bullets after "circonstances :". Regressions: "24 heures sur
+    24, 7 jours sur 7" was read as an address, and each bullet became a unit
+    named "CPOA - adressée par ..." with the rest of the sentence as its
+    address. Lower case bullets right under an address are units though
+    ("- unité de suicidologie,", 94 guide p85)."""
+    cpoa = styled(
+        [
+            ("name", "Centre psychiatrique"),
+            ("name", "d’orientation et d’accueil CPOA"),
+            ("strong", "24 heures sur 24, 7 jours sur 7"),
+            ("strong", "Situé au Centre hospitalier Sainte-Anne, le CPOA accueille toute"),
+            ("strong", "personne quelles que soient les circonstances :"),
+            ("strong", "- venant d’elle-même ou accompagnée par des proches ;"),
+            ("strong", "- adressée par un médecin, un hôpital général ou conduite"),
+            ("strong", "par des services sociaux."),
+            ("body", "Hôpital Sainte-Anne, 1, rue Cabanis - 75014 Paris"),
+            ("body", "01 45 65 81 09"),
+        ]
+    )
+    _, st = parse_block(cpoa, code="93")
+    assert [(s.name, s.address) for s in st] == [
+        ("Centre psychiatrique d’orientation et d’accueil CPOA", "Hôpital Sainte-Anne, 1, rue Cabanis - 75014 Paris"),
+    ]
+    assert "- adressée par un médecin" in " ".join(st[0].note_lines)
+
+    units = styled(
+        [
+            ("name", "Unités d’hospitalisation"),
+            ("strong", "Hôpital du Kremlin-Bicêtre"),
+            ("body", "78, rue du Général Leclerc"),
+            ("body", "94275 Le Kremlin-Bicêtre Cedex"),
+            ("body", "01 45 21 22 78"),
+            ("body", "- unité de soins intensifs psychiatriques,"),
+            ("body", "- unité de suicidologie,"),
+        ]
+    )
+    _, st = parse_block(units, code="94")
+    assert [s.name for s in st] == [
+        "Unités d’hospitalisation",
+        "Unités d’hospitalisation - unité de soins intensifs psychiatriques,",
+        "Unités d’hospitalisation - unité de suicidologie,",
+    ]
+
+
 def test_parse_block_labelled_phones() -> None:
     """Paris guide p43 (75I06): bold "label :" lines before a phone are units
     of the CMP. The age range used to be eaten as a note, and the fax glued

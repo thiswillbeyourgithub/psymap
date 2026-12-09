@@ -54,6 +54,16 @@ PHONE_SUFFIX_RE = re.compile(rf"^{SEP}*[/-]{SEP}*((?:\d{{2}}{SEP}?){{1,4}})(?!\d
 # "01 45 65 64 00 fax 01 45 65 64 01", "fax : 01 69 25 43 88": everything
 # after the label is a fax number.
 FAX_RE = re.compile(r"\bfax\b\s*:?", re.IGNORECASE)
+# The SAMU is listed with its short number alone on a bold line ("SAMU" /
+# "15", 77, 78, 91 and 95 guides). Bare numbers on regular lines are index
+# references and page numbers, hence the bold-only rule in parse_block.
+SHORT_PHONES = {"15"}
+# A structure name carrying its own acronym: in parentheses ("(CPOA)",
+# "(CUMP 91)"), opening the name ("SAU Hôpital Armand Trousseau") or closing
+# it ("Centre d'accueil et de crise CAC"). Site names have none, or only
+# inside ("Siège social du CROUS de Paris"), which parse_block uses to tell a
+# site from the next structure after a description.
+OWN_ACRONYM_RE = re.compile(r"\([A-Z]{2,}[A-Z0-9 ]*\)|^[A-Z]{3,}\b|\b[A-Z]{3,}$")
 POSTCODE_RE = re.compile(r"\b(7[5789]|9[1-5])\d{3}\b")
 # "31-33, rue Henri Rochefort" is an address, but "2 - 18 ans" is an age range
 # (see `AGE_RE`), hence the comma or space required after "\d+-\d+".
@@ -66,6 +76,9 @@ ADDRESS_START_RE = re.compile(
 # Age ranges of child structures ("2 - 18 ans", "0 à 3 ans"): a note, never an
 # address.
 AGE_RE = re.compile(r"\d+\s*ans\b", re.IGNORECASE)
+# Opening hours ("24 heures sur 24, 7 jours sur 7", "8 h 30-18 h 30"): a note,
+# never an address, although they start with a number like "13, rue ...".
+HOURS_RE = re.compile(r"^\d+\s*(h|heures?|jours?)\b", re.IGNORECASE)
 # Location inside a site ("6e étage", "Bâtiment Jean Delay"): part of the
 # address, never a structure name.
 FLOOR_RE = re.compile(
@@ -918,9 +931,14 @@ def is_address(line: str) -> bool:
     -------
     bool
         True for "31-33, rue Henri Rochefort" or "75017 Paris", False for an
-        age range like "2 - 18 ans".
+        age range like "2 - 18 ans" or opening hours like "24 heures sur 24".
+
+    Examples
+    --------
+    >>> is_address("13, rue du Sahel"), is_address("24 heures sur 24, 7 jours sur 7")
+    (True, False)
     """
-    if AGE_RE.search(line):
+    if AGE_RE.search(line) or HOURS_RE.match(line):
         return False
     return bool(POSTCODE_RE.search(line)) or bool(ADDRESS_START_RE.match(line))
 
@@ -1164,6 +1182,8 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
             continue
 
         phones, fax = split_fax(ln)
+        if not phones and ln.kind == "strong" and ln.strip() in SHORT_PHONES and cur is not None:
+            phones = [ln.strip()]
         if phones or fax:
             cur.phones += [p for p in phones if p not in cur.phones]
             cur.fax += [p for p in fax if p not in cur.fax]
@@ -1183,10 +1203,41 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
             # Liaison ... ELIAHS 13" / notes "Sur orientation du service
             # social..." / "eliahs13@asm13.org" (no address of its own) /
             # "SAFT Accueil familial thérapeutique" (75 guide p154) used to
-            # make one structure. A name after notes alone stays the site
-            # of the same structure: "Unité de soins psycho-sociaux HJ" /
-            # notes / "Institut Paris Brune" / address (75G17).
-            if cur is None or state != "name" or cur.parent is not None or cur.emails:
+            # make one structure. A name after notes is usually the site of
+            # the same structure: "Unité de soins psycho-sociaux HJ" / notes
+            # / "Institut Paris Brune" (75G17), "Consultations d'orientation
+            # pédopsychiatrique (COP)" / notes / "Hôpital de la
+            # Pitié-Salpêtrière" / notes / address (75 guide p29). But a
+            # name with an acronym of its own is the next structure:
+            # "Cellule d'urgence médico-psychologique 78 (CUMP 78)" / notes /
+            # "Centre psychiatrique d'orientation et d'accueil (CPOA)" (78
+            # guide p60) used to make one structure (see `OWN_ACRONYM_RE`).
+            # Only the first name of a run of name lines counts: the first
+            # line plus its lower case continuations ("Centre psychiatrique /
+            # d'orientation et d'accueil CPOA", 93 guide p29). The run
+            # "Consultations / HJ Centre jour Grain d'Aile / Équipe mobile
+            # d'intervention précoce (EMIP)" after the notes of the
+            # "Centre de psychopathologie périnatale (CPBB)" (75 guide p159)
+            # lists services of the CPBB, which has no address of its own:
+            # splitting at "(EMIP)" would drop the CPBB name.
+            new_after_notes = False
+            if cur is not None and cur.note_lines and lines[i - 1].kind != "name":
+                first_end = i + 1
+                while (
+                    first_end < n
+                    and lines[first_end].kind == "name"
+                    and lines[first_end][:1].islower()
+                ):
+                    first_end += 1
+                first_name = " ".join(lines[i:first_end])
+                new_after_notes = bool(OWN_ACRONYM_RE.search(first_name))
+            if (
+                cur is None
+                or state != "name"
+                or cur.parent is not None
+                or cur.emails
+                or new_after_notes
+            ):
                 start(ln)
                 base = cur
             else:
@@ -1195,8 +1246,21 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
             continue
 
         # "- Unité d'entrants ouverte" under "Unités d'hospitalisation « Sarah
-        # Bernhardt »": a named unit of that site.
-        if re.match(r"^[-–]\s+\S", ln) and base is not None:
+        # Bernhardt »": a named unit of that site. A bullet starting in lower
+        # case right after a line ending with ":" or ";" is an item of a
+        # sentence instead: "soient les circonstances :" / "- venant
+        # d'elle-même ou accompagnée par des proches ;" / "- adressée par un
+        # médecin, ..." under the CPOA (75 guide p30) used to make units named
+        # "CPOA - adressée par ...", with the end of the sentence as their
+        # address. It falls through to the note lines below. Lower case alone
+        # is not enough: "Unités d'hospitalisation / address / phone / - unité
+        # de suicidologie," (94 guide p85) lists real units.
+        in_sentence = (
+            ln[1:].strip()[:1].islower()
+            and i > 0
+            and lines[i - 1].rstrip().endswith((":", ";"))
+        )
+        if re.match(r"^[-–]\s+\S", ln) and not in_sentence and base is not None:
             unit(name=f"{base.name} - {ln[1:].strip()}")
             i += 1
             continue
