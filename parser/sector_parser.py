@@ -1371,7 +1371,16 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
             and lines[i - 1].rstrip().endswith((":", ";"))
         )
         if re.match(r"^[-–]\s+\S", ln) and not in_sentence and ln.kind != "note" and base is not None:
-            unit(name=f"{base.name} - {ln[1:].strip()}")
+            item = ln[1:].strip()
+            if MID_PHRASE_RE.search(item) and nxt[:1].islower():
+                # An item wrapped after a function word: "- unité de
+                # pathologies complexes et" / "résistantes." (94 guide p85),
+                # whose tail ended the address.
+                item = join_lines([item, nxt])
+                i += 1
+            # List punctuation is not part of the name ("- unité de
+            # suicidologie," / ... / "résistantes.").
+            unit(name=f"{base.name} - {item.rstrip(',;. ')}")
             i += 1
             continue
 

@@ -413,14 +413,20 @@ def test_parse_block_description_bullets_and_hours() -> None:
             ("body", "01 45 21 22 78"),
             ("body", "- unité de soins intensifs psychiatriques,"),
             ("body", "- unité de suicidologie,"),
+            ("body", "- unité de pathologies complexes et"),
+            ("body", "résistantes."),
         ]
     )
     _, st = parse_block(units, code="94")
+    # The list punctuation is dropped, and the tail of a wrapped item
+    # ("résistantes.") no longer ends the address.
     assert [s.name for s in st] == [
         "Unités d’hospitalisation",
-        "Unités d’hospitalisation - unité de soins intensifs psychiatriques,",
-        "Unités d’hospitalisation - unité de suicidologie,",
+        "Unités d’hospitalisation - unité de soins intensifs psychiatriques",
+        "Unités d’hospitalisation - unité de suicidologie",
+        "Unités d’hospitalisation - unité de pathologies complexes et résistantes",
     ]
+    assert st[-1].address == "Hôpital du Kremlin-Bicêtre, 78, rue du Général Leclerc, 94275 Le Kremlin-Bicêtre Cedex"
 
 
 def test_parse_block_toll_free_phone_and_hyphen_wrapped_website() -> None:
