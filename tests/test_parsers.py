@@ -32,6 +32,8 @@ from sector_parser import (
         ("01 45 65 77 75 / 01 45 65 80 05", ["01 45 65 77 75", "01 45 65 80 05"]),
         ("Tél. : 01.48.87.79.33", ["01 48 87 79 33"]),
         ("9, rue de l'Alliance, 94300 Vincennes", []),
+        # 92 guide p25: toll-free numbers are printed in 4-3-3 groups.
+        ("Tel public : 0800 835 790 (n°vert,", ["0800 835 790"]),
     ],
 )
 def test_extract_phones(line: str, expected: list[str]) -> None:

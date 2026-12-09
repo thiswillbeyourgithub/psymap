@@ -47,7 +47,9 @@ import fitz
 # The guides separate digit pairs with spaces, dots, no-break spaces, and in
 # recent guides thin spaces (U+2009) or narrow no-break spaces (U+202F).
 SEP = r"[ .   ]"
-PHONE_RE = re.compile(rf"(?<!\d)0\d(?:{SEP}?\d{{2}}){{4}}(?!\d)")
+# Toll-free numbers are printed in 4-3-3 groups: "0800 971 721" (93 guide
+# p82), "Tel public : 0800 835 790" (92 guide p25).
+PHONE_RE = re.compile(rf"(?<!\d)(?:0\d(?:{SEP}?\d{{2}}){{4}}|08\d\d{SEP}?\d{{3}}{SEP}?\d{{3}})(?!\d)")
 # After a full number the guides sometimes list siblings by their last digits:
 # "01 46 74 31 09 / 31 11 / 31 12" or "01 41 44 38 87/38 88".
 PHONE_SUFFIX_RE = re.compile(rf"^{SEP}*[/-]{SEP}*((?:\d{{2}}{SEP}?){{1,4}})(?!\d)")
@@ -438,7 +440,15 @@ class SectorInfo:
 
 def normalize_phone(raw: str) -> str:
     """
-    Normalize a phone number to "01 23 45 67 89".
+    Normalize a phone number to "01 23 45 67 89", or "0800 971 721" for the
+    toll-free numbers, which are always printed that way.
+
+    Examples
+    --------
+    >>> normalize_phone("01.45.65.64.00")
+    '01 45 65 64 00'
+    >>> normalize_phone("0800971721")
+    '0800 971 721'
 
     Parameters
     ----------
@@ -451,6 +461,8 @@ def normalize_phone(raw: str) -> str:
         Normalized number.
     """
     digits = re.sub(r"\D", "", raw)
+    if digits.startswith("080"):
+        return f"{digits[:4]} {digits[4:7]} {digits[7:]}"
     return " ".join(digits[i : i + 2] for i in range(0, 10, 2))
 
 
