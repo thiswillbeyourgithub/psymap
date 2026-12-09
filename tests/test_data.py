@@ -202,6 +202,38 @@ def test_structure_names_are_names(data: dict) -> None:
             assert len(st["n"]) < 150 and not st["n"].startswith("Projet "), (code, st["n"][:60])
 
 
+@pytest.mark.parametrize(
+    "code, name",
+    [
+        # Blocks that run over to the next page (sector_parser.block_lines).
+        ("93I04", "CMP Enfants Tremblay-en-France"),
+        ("77I02", "CMP MELUN - GHSIF"),
+        ("92G21", "HDJ François Rabelais"),
+        ("94G10", "Centre médico-psychologique CMP"),
+        ("75G12", "Équipe de Liaison Intersectorielle"),
+    ],
+)
+def test_sector_continuation_pages_are_read(data: dict, code: str, name: str) -> None:
+    """Regression: a sector block ended with its page, losing the structures
+    printed on the next page (93I04 had 5 structures out of 15)."""
+    names = [st["n"] for st in data["sectors"][code]["st"]]
+    assert any(n.startswith(name) for n in names), (code, names)
+
+
+def test_no_page_furniture_in_sectors(data: dict) -> None:
+    """Regression: page titles, legends, resource footers and zone labels
+    ("ANTONY / BOURG-LA-REINE") were read as structure names, addresses or
+    notes, e.g. a "OFFRE DE SOINS, D’ACCOMPAGNEMENTS ET D’ENTRAIDE, CLASSÉE
+    PAR ZONE DE PROXIMITÉ Sur fond vert : ... HDJ François Rabelais" name."""
+    furniture = re.compile(
+        r"CLASSÉE PAR|Sur fond (vert|rose)|Légende|ameli-direct|Ressources en addictologie|[A-Z]{3,} / [A-Z]{3,}"
+    )
+    for code, s in data["sectors"].items():
+        for st in s["st"]:
+            for key in ("n", "a", "note"):
+                assert not furniture.search(st.get(key, "")), (code, key, st.get(key, "")[:100])
+
+
 def test_cpoa_fallback_present(data: dict) -> None:
     """The app tells users to call the CPOA when nothing is found."""
     cpoa = data["cpoa"]

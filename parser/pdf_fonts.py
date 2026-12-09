@@ -11,7 +11,7 @@ the extracted text is garbage while the page looks fine:
     "1, rue Cabanis, ȁȂ ȅȆ ȇȆ ȉȂ ȁȊ"   (glyphs 0x201..0x20A are "0".."9")
     "l'équipe du q¡"                    ("CMP")
 
-which breaks the phone numbers, the structure names (no "BPOS", no "CMP")
+which breaks the phone numbers, the structure names (no "CMP")
 and the notes. The embedded subsets carry no cmap nor glyph names, so the
 glyph ids cannot be decoded from the fonts themselves.
 

@@ -102,6 +102,90 @@ STOP_RE = re.compile(
 )
 
 
+# Page titles: "OFFRE DE SOINS ET D’ACCOMPAGNEMENTS CLASSÉE PAR ZONE DE
+# PROXIMITÉ • 0-18 ANS", "... CLASSÉE PAR CATÉGORIE • 18 ANS ET +", and the
+# 92 variant "OFFRE DE SOINS, D’ACCOMPAGNEMENTS ET D’ENTRAIDE, CLASSÉE PAR
+# ZONE DE PROXIMITÉ" (styled like a structure name there).
+TITLE_RE = re.compile(r"class[ée]e par (zone|cat[ée]gorie)", re.IGNORECASE)
+
+# Introduction sentences styled like names on the emergency pages: "Certains
+# services sont implantés dans les hôpitaux généraux ; ... (Carte 4)",
+# "D’autres services font partie de l’offre de soins ...", and the 92 legend
+# "Sur fond vert : les structures de soins sectorisées." (or "Sur fond rose"
+# on the child pages). Dropped up to the line that ends the sentence (see
+# `furniture_length`).
+PROSE_RE = re.compile(r"^(Certains services|D.autres services|Sur fond)")
+
+# Legend lines of the 94 guide, one per line under a bold "Légende" or all
+# on one "Légende : En vert ... / En bleu ..." line: "En vert
+# les structures sectorisées", "Légende : En rouge les structures
+# sectorisées" (child pages).
+LEGEND_RE = re.compile(r"^(Légende\s*:\s*)?En (vert|bleu|rose|orange|rouge) les structures")
+
+# Resource footer of the zone pages, wrapped on lines starting in lower
+# case or with "www.": "Coordonnées des professionnels de santé exerçant" /
+# "en libéral dans la commune : ameli-direct.ameli.fr" (92, 94),
+# "Professionnels de santé exerçant en libéral : ameli-direct.ameli.fr •
+# Ressources en addictologie : www.addictaide.fr –" / "www.drogues-infos-
+# service.fr • Ressources pour l’autisme : ..." (75, 77, 78, 91, 93, 95),
+# "Ressources en addictologie : www.addictaide.fr - ..." (94).
+RESOURCE_RE = re.compile(r"^(Coordonnées des professionnels de santé|Professionnels de santé exerçant|Ressources en addictologie)")
+
+
+def furniture_length(lines: list[Line], i: int) -> int:
+    """
+    Number of lines of page furniture (legend, introduction sentence or
+    resource footer) starting at `lines[i]`, 0 when `lines[i]` is a regular
+    line.
+
+    Used by unit_parser on every page and by `block_lines` at the top of the
+    page a sector block continues on, so that "Sur fond vert : les
+    structures de soins sectorisées." or "Légende : En vert les structures
+    sectorisées / ..." (both styled like structure names) are not read as
+    the name of the next structure.
+
+    Parameters
+    ----------
+    lines : list[Line]
+        Page lines from `page_lines`.
+    i : int
+        Index of the line to look at.
+
+    Returns
+    -------
+    int
+        How many lines to skip.
+
+    Examples
+    --------
+    >>> page = [Line("Sur fond vert : les structures", kind="name"),
+    ...         Line("de soins sectorisées.", kind="name"),
+    ...         Line("CMP Centre Jean Wier", kind="name")]
+    >>> [furniture_length(page, i) for i in range(3)]
+    [2, 0, 0]
+    >>> furniture_length([Line("Légende", kind="strong")], 0)
+    1
+    """
+    ln = lines[i]
+    if ln.kind == "name" and PROSE_RE.match(ln):
+        # The sentence runs on lines of the same style up to its final
+        # "." or ")".
+        j = i
+        while j < len(lines) and lines[j].kind == ln.kind:
+            j += 1
+            if lines[j - 1].rstrip().endswith((".", ")")):
+                break
+        return j - i
+    if LEGEND_RE.match(ln) or (ln.kind == "strong" and ln.strip() == "Légende"):
+        return 1
+    if RESOURCE_RE.match(ln):
+        j = i + 1
+        while j < len(lines) and lines[j].kind == ln.kind and (lines[j][:1].islower() or lines[j].startswith("www.")):
+            j += 1
+        return j - i
+    return 0
+
+
 def is_section_end(line: Line) -> bool:
     """
     Whether a line is a section header that ends the current sector block.
@@ -741,8 +825,24 @@ def heading_rank(h: Heading, code: str) -> int | None:
     return 2
 
 
-# One entry per heading of the guide: (physical page, page lines, heading).
-HeadingScan = list[tuple[int, list[Line], Heading]]
+@dataclass
+class HeadingScan:
+    """
+    Every sector heading of a guide, with the lines of every page.
+
+    Attributes
+    ----------
+    pages : list[list[Line]]
+        Lines of each page, `pages[pno - 1]` for physical page `pno`. All
+        pages are kept, not only those with a heading: a sector block cut by
+        the page end continues on the next page (see `block_lines`), which
+        usually has no heading of its own.
+    headings : list[tuple[int, Heading]]
+        (physical page, heading), in guide order.
+    """
+
+    pages: list[list[Line]]
+    headings: list[tuple[int, Heading]]
 
 
 def scan_headings(doc: fitz.Document) -> HeadingScan:
@@ -760,14 +860,11 @@ def scan_headings(doc: fitz.Document) -> HeadingScan:
     Returns
     -------
     HeadingScan
-        Headings with their page number and page lines.
+        Headings with their page number, and the lines of every page.
     """
-    out: HeadingScan = []
-    for pno in range(1, doc.page_count + 1):
-        lines = page_lines(doc[pno - 1])
-        for h in find_headings(lines):
-            out.append((pno, lines, h))
-    return out
+    pages = [page_lines(page) for page in doc]
+    headings = [(pno, h) for pno, lines in enumerate(pages, start=1) for h in find_headings(lines)]
+    return HeadingScan(pages=pages, headings=headings)
 
 
 def find_block(scan: HeadingScan, code: str, hint_page: int | None) -> tuple[int, list[Line], Heading] | None:
@@ -795,17 +892,17 @@ def find_block(scan: HeadingScan, code: str, hint_page: int | None) -> tuple[int
         Physical page number, the page lines and the chosen heading.
     """
     best = None
-    for pno, lines, h in scan:
+    for pno, h in scan.headings:
         rank = heading_rank(h, code)
         if rank is None:
             continue
         dist = abs(pno - hint_page) if hint_page else 0
         key = (rank, len(h.codes), dist if dist <= 2 else 3, pno)
         if best is None or key < best[0]:
-            best = (key, pno, lines, h)
+            best = (key, pno, h)
     if best is None:
         return None
-    return best[1], best[2], best[3]
+    return best[1], scan.pages[best[1] - 1], best[2]
 
 
 def is_address(line: str) -> bool:
@@ -1174,6 +1271,81 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
     return join_lines(attachment_parts), structures
 
 
+def block_lines(scan: HeadingScan, pno: int, lines: list[Line], heading: Heading) -> list[Line]:
+    """
+    Lines of a sector block, from its heading to the next section title or
+    heading, continued on the next page when the page ends first.
+
+    A long block runs over to the next page, e.g. 93I04 (93 guide p40-41):
+    the content stream of p40 ends inside the block, and the stream of p41
+    starts with the running title, the page number and the zone heading,
+    then "CMP Enfants Tremblay-en-France" and six more 93I04 structures,
+    then the next section title. A block ended by a title on its own page
+    does not look at the next page.
+
+    The top of the next page is page furniture, which must neither end the
+    block nor stick to the last structure: the running title (bold on the
+    93 and 77 guides, where it would match `STOP_RE`, name styled on the 92
+    guide), the page number, the age group, the zone label ("ANTONY /
+    BOURG-LA-REINE"), resource lines ("Ressources en addictologie : ..."),
+    "Sur fond vert : ..." and "Légende : ..." lines (`furniture_length`).
+    So on that page everything up to the first other structure name is
+    dropped, unless a section title or heading comes first, which still
+    ends the block (the structures of the new section are not ours).
+
+    Every continuation found this way was checked against the PDFs: 92G05
+    p23-24 ("EPS Roger Prévot au CASH de Nanterre", then the next section),
+    92I03 p77-78, 94G03 p68-69, 94G10 p78-79, 93I04 p40-41, 77I02 p30-31...
+
+    Parameters
+    ----------
+    scan : HeadingScan
+        Output of `scan_headings` for the guide.
+    pno : int
+        Physical page of the heading.
+    lines : list[Line]
+        Lines of that page after the heading.
+    heading : Heading
+        Heading of the block.
+
+    Returns
+    -------
+    list[Line]
+        Block lines, without the closing title.
+    """
+    block: list[Line] = []
+    pages = [lines] + ([scan.pages[pno]] if pno < len(scan.pages) else [])
+    for k, page in enumerate(pages):
+        # On the heading page every line after the heading is ours; on the
+        # next page only from the first structure name on.
+        started = k == 0
+        i = 0
+        while i < len(page):
+            ln = page[i]
+            # Furniture is dropped on both pages: the 92 guide stores its
+            # title, page number and "Sur fond vert" legend at the end of
+            # the content stream of the heading page, after the block.
+            # The zone label printed at the page bottom ("NANTERRE /
+            # NEUILLY-SUR-SEINE /" + "PUTEAU / SURESNES", bold upper case)
+            # is furniture too here. Not in `furniture_length`, because
+            # unit_parser reads bold "LOGEMENT / HÉBERGEMENT" as a header.
+            # Place names have no digit, unlike the wrapped end of a sector
+            # tag ("Secteurs 94G01 / 94G02 / 94G03 / 94G04" + "/ 94G05"),
+            # which is upper case too and must reach parse_block.
+            zone_label = ln.kind == "strong" and ln.isupper() and "/" in ln and not re.search(r"\d", ln)
+            skip = furniture_length(page, i) or (1 if TITLE_RE.search(ln) or zone_label else 0)
+            if skip:
+                i += skip
+                continue
+            if is_section_end(ln) or is_heading(ln, heading):
+                return block
+            started = started or ln.kind == "name"
+            if started:
+                block.append(ln)
+            i += 1
+    return block
+
+
 def parse_sector(scan: HeadingScan, code: str, hint_page: int | None) -> SectorInfo | None:
     """
     Locate and parse the block of one sector.
@@ -1205,11 +1377,7 @@ def parse_sector(scan: HeadingScan, code: str, hint_page: int | None) -> SectorI
     if found is None:
         return None
     pno, lines, heading = found
-    block: list[Line] = []
-    for ln in lines[heading.body_start :]:
-        if is_section_end(ln) or is_heading(ln, heading):
-            break
-        block.append(ln)
+    block = block_lines(scan, pno, lines[heading.body_start :], heading)
     attachment, structures = parse_block(block, code=lookup)
     return SectorInfo(
         code=code,

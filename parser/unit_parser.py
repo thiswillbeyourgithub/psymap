@@ -43,7 +43,18 @@ from dataclasses import dataclass, field
 
 import fitz
 
-from sector_parser import HEADING_RE, Line, Structure, TAG_RE, heading_codes, is_heading, page_lines, parse_block
+from sector_parser import (
+    HEADING_RE,
+    TAG_RE,
+    TITLE_RE,
+    Line,
+    Structure,
+    furniture_length,
+    heading_codes,
+    is_heading,
+    page_lines,
+    parse_block,
+)
 
 # Section headers, matched on bold lines that are not structure names (see
 # `section_of`). Upper case only: "Urgences" in mixed case is a legend line
@@ -75,18 +86,6 @@ SUB_RE = re.compile(r"^(OFFRE D|Offre d|ENTRAIDE$|Entraide$|••)")
 # parse_block would glue them to the name of the next structure.
 URG_SUB_RE = re.compile(r"^(SERVICES D.URGENCES|ACCUEIL DES URGENCES|STRUCTURES RÉPONDANT|Structures répondant)")
 
-# Introduction sentences styled like names on the emergency pages: "Certains
-# services sont implantés dans les hôpitaux généraux ; ... (Carte 4)",
-# "D’autres services font partie de l’offre de soins ...", and the 92 legend
-# "Sur fond vert : les structures de soins sectorisées.". Dropped up to the
-# line that ends the sentence.
-PROSE_RE = re.compile(r"^(Certains services|D.autres services|Sur fond)")
-
-# Legend lines of the 94 guide, one per line under a bold "Légende" or all
-# on one "Légende : En vert ... / En bleu ..." line: "En vert
-# les structures sectorisées", "En bleu les structures non sectorisées".
-LEGEND_RE = re.compile(r"^(Légende\s*:\s*)?En (vert|bleu|rose|orange) les structures")
-
 # Upper case owner tag of the sectorized emergency pages of the 75 guide:
 # "SECTEURS 75G03, 75G04" (TAG_RE wants "Secteurs").
 UPPER_TAG_RE = re.compile(r"^SECTEURS?(?=\s)")
@@ -95,10 +94,6 @@ UPPER_TAG_RE = re.compile(r"^SECTEURS?(?=\s)")
 # maps ("1 inter-secteur : 95I01, Argenteuil, ...") or introduction pages
 # ("QU’EST-CE QU’UN SECTEUR DE PSYCHIATRIE ?") has none.
 POSTCODE_RE = re.compile(r"\b\d{5}\b")
-
-# Page titles: "OFFRE DE SOINS ET D’ACCOMPAGNEMENTS CLASSÉE PAR ZONE DE
-# PROXIMITÉ • 0-18 ANS", "... CLASSÉE PAR CATÉGORIE • 18 ANS ET +".
-TITLE_RE = re.compile(r"class[ée]e par (zone|cat[ée]gorie)", re.IGNORECASE)
 
 # Age group announced by a page title: "... ZONE DE PROXIMITÉ • 0-18 ANS",
 # "Enfants (0-18 ans)", "• 18 ANS ET +", "• 12-25 ANS".
@@ -255,7 +250,8 @@ def merge_headers(lines: list[Line]) -> list[Line]:
     -------
     list[Line]
         Same lines, except that a multi-line `URG_SUB_RE` header becomes one
-        Line of kind "sub", a `PROSE_RE` sentence is removed and "SECTEURS
+        Line of kind "sub", a legend or introduction sentence
+        (`furniture_length`) is removed and "SECTEURS
         75G03, 75G04" reads "Secteurs 75G03, 75G04".
 
     Examples
@@ -285,15 +281,11 @@ def merge_headers(lines: list[Line]) -> list[Line]:
                 i += 1
             out.append(Line(" ".join(parts), kind="sub", style=ln.style))
             continue
-        if ln.kind == "name" and PROSE_RE.match(ln):
-            # Skip to the end of the sentence, on the same style.
-            while i < len(lines) and lines[i].kind == ln.kind:
-                i += 1
-                if lines[i - 1].rstrip().endswith((".", ")")):
-                    break
-            continue
-        if LEGEND_RE.match(ln) or (ln.kind == "strong" and ln.strip() == "Légende"):
-            i += 1
+        skip = furniture_length(lines, i)
+        if skip:
+            # Introduction sentence or legend (see sector_parser.PROSE_RE
+            # and LEGEND_RE).
+            i += skip
             continue
         if ln.kind == "strong" and UPPER_TAG_RE.match(ln):
             fixed = UPPER_TAG_RE.sub("Secteurs" if ln.startswith("SECTEURS") else "Secteur", ln)
