@@ -409,6 +409,40 @@ def test_parse_block_description_bullets_and_hours() -> None:
     ]
 
 
+def test_parse_block_drops_wrapped_websites() -> None:
+    """93 guide p34, p118 and p133: websites are dropped, and so must be
+    their wrapped tails. Regression: "et-jacques-prevert/" and
+    "residence-handicap/la-maison-du- pommier-pourpre/" ended up as notes."""
+    lines = styled(
+        [
+            ("name", "CMPP Camille Claudel"),
+            ("body", "35, rue Danielle Casanova"),
+            ("body", "93200 Saint-Denis"),
+            ("body", "01 42 43 90 51"),
+            ("body", "www.eu-asso.fr/cmpp-camille-claudel-"),
+            ("body", "et-jacques-prevert/"),
+            ("name", "MAS Le Pommier pourpre"),
+            ("body", "2, avenue Romain Rolland"),
+            ("body", "93200 Saint-Denis"),
+            ("body", "01 49 71 39 50"),
+            ("body", "adef-residences.com/etablissement/"),
+            ("body", "residence-handicap/la-maison-du-"),
+            ("body", "pommier-pourpre/"),
+            ("name", "GEM Les Envolées"),
+            ("note", "Pavillon L3"),
+            ("body", "Boulevard Robert Ballanger"),
+            ("body", "93600 Aulnay-sous-Bois"),
+            ("body", "gemlesenvolees.wordpress.com/"),
+        ]
+    )
+    _, st = parse_block(lines, code="93")
+    assert [(s.name, s.note_lines) for s in st] == [
+        ("CMPP Camille Claudel", []),
+        ("MAS Le Pommier pourpre", []),
+        ("GEM Les Envolées", ["Pavillon L3"]),
+    ]
+
+
 def test_parse_block_labelled_phones() -> None:
     """Paris guide p43 (75I06): bold "label :" lines before a phone are units
     of the CMP. The age range used to be eaten as a note, and the fax glued

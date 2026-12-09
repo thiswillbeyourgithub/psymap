@@ -1002,6 +1002,39 @@ def extract_email(lines: list[str], i: int) -> tuple[str, int]:
     return email.rstrip("."), 1
 
 
+def is_url_piece(line: str) -> bool:
+    """
+    Tell whether a line is a website or a piece of a wrapped one.
+
+    Websites are not kept, but their wrapped tails used to end up in the
+    notes: "www.eu-asso.fr/cmpp-camille-claudel-" / "et-jacques-prevert/" (93
+    guide p34), "adef-residences.com/etablissement/" /
+    "residence-handicap/la-maison-du-" / "pommier-pourpre/" (p118), or a
+    website without "www." ("esatmetierstl.com/", p132). A piece is a single
+    lower case token with a slash: addresses, names and notes have spaces or
+    start in upper case or with a digit ("64/66, rue Robespierre").
+
+    Parameters
+    ----------
+    line : str
+        One line of a sector block.
+
+    Returns
+    -------
+    bool
+        True when the line is (part of) a website.
+
+    Examples
+    --------
+    >>> [is_url_piece(x) for x in ["www.psycom.org", "marsoulan/", "64/66, rue Robespierre", "et/ou des proches"]]
+    [True, True, False, False]
+    """
+    text = line.strip()
+    if text.lower().startswith(("www.", "http")):
+        return True
+    return " " not in text and "@" not in text and "/" in text and text[:1].islower()
+
+
 def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]:
     """
     Turn the lines of a sector block into structures.
@@ -1143,7 +1176,7 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
                 cur.emails.append(email)
             i += used
             continue
-        if ln.lower().startswith(("www.", "http")):
+        if is_url_piece(ln):
             i += 1
             continue
 
