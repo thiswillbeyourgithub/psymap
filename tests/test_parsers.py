@@ -15,6 +15,7 @@ from sector_parser import (
     Heading,
     HeadingScan,
     Line,
+    Structure,
     block_lines,
     extract_phones,
     heading_codes,
@@ -513,6 +514,14 @@ def test_block_lines_drops_single_zone_labels() -> None:
         "41 rue de Saint Denis, 92100 BOULOGNE-",
         "BILLANCOURT",
     ]
+
+
+def test_structure_address_joins_hyphenated_city() -> None:
+    # 92 guide p80: "92100 BOULOGNE-" / "BILLANCOURT" read as
+    # "BOULOGNE-, BILLANCOURT"; Unicode spaces ("85\u2005bis") kept the
+    # p80 copy of a p30 unit from being merged with it.
+    st = Structure(name="CMP", address_lines=["41\u2005rue de Saint Denis", "92100 BOULOGNE-", "BILLANCOURT"])
+    assert st.address == "41 rue de Saint Denis, 92100 BOULOGNE-BILLANCOURT"
 
 
 def test_parse_block_labelled_phones() -> None:

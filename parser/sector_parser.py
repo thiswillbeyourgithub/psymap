@@ -288,9 +288,9 @@ def style_kind(font: str, color: int) -> str:
     return "strong"
 
 
-def join_lines(parts: list[str]) -> str:
+def join_lines(parts: list[str], sep: str = " ") -> str:
     """
-    Join wrapped text lines with spaces, except after a hyphenated line end.
+    Join wrapped text lines with `sep`, except after a hyphenated line end.
 
     Examples
     --------
@@ -298,11 +298,16 @@ def join_lines(parts: list[str]) -> str:
     'Patients avec des troubles pharmaco résistants'
     >>> join_lines(["Villeneuve-", "la-Garenne"])
     'Villeneuve-la-Garenne'
+    >>> join_lines(["41 rue de Saint Denis", "92100 BOULOGNE-", "BILLANCOURT"], sep=", ")
+    '41 rue de Saint Denis, 92100 BOULOGNE-BILLANCOURT'
 
     Parameters
     ----------
     parts : list[str]
         Lines.
+    sep : str
+        Separator between lines that do not end with a hyphen: " " for
+        wrapped text, ", " for address lines.
 
     Returns
     -------
@@ -319,7 +324,7 @@ def join_lines(parts: list[str]) -> str:
         elif out.endswith("-") and not out.endswith(" -"):
             out += p
         else:
-            out += " " + p
+            out += sep + p
     return re.sub(r"\s+", " ", out)
 
 
@@ -371,8 +376,11 @@ class Structure:
 
     @property
     def address(self) -> str:
-        """Address lines joined with ", "."""
-        return ", ".join(self.address_lines)
+        """
+        Address lines joined with ", ", except a city wrapped after a hyphen
+        ("92100 BOULOGNE-" + "BILLANCOURT"), which is joined back.
+        """
+        return join_lines(self.address_lines, sep=", ")
 
     @property
     def note(self) -> str:
