@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["pymupdf", "click", "loguru"]
+# dependencies = ["pymupdf", "fonttools", "click", "loguru"]
 # ///
 """
 Alternative names of the Paris structures, from the GHU Paris guide.
@@ -72,6 +72,7 @@ from loguru import logger
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from communes import normalize_name  # noqa: E402
 from paths import OUT_FILE, PDF_DIR  # noqa: E402
+from pdf_fonts import open_pdf  # noqa: E402
 from sector_parser import extract_phones, split_fax  # noqa: E402
 
 # Phone numbers are normalized by sector_parser.normalize_phone through
@@ -359,7 +360,7 @@ def parse_ghu_guide(pdf_path: Path) -> list[GhuEntry]:
         which `match_aliases` filters out.
     """
     entries: list[GhuEntry] = []
-    with fitz.open(pdf_path) as doc:
+    with open_pdf(pdf_path) as doc:
         for page_no, page in enumerate(doc, start=1):
             title: str | None = None  # current cleaned title, None = none/category
             raw_title = ""  # title being accumulated over wrapped lines

@@ -210,13 +210,14 @@ def test_is_unit_needs_name_and_postcode() -> None:
 def test_real_95_pontoise_intersector_units() -> None:
     """On the real 95 guide, the Pontoise intersector units serve 95G01
     and 95G02 and belong to the zone of 95G01 to 95G02."""
-    fitz = pytest.importorskip("fitz")
+    pytest.importorskip("fitz")
     from build_data import guide_path
+    from pdf_fonts import open_pdf
 
     path = guide_path("95")
     if not path.exists():
         pytest.skip("95 guide not downloaded")
-    units = parse_units(fitz.open(path))
+    units = parse_units(open_pdf(path))
     cmp_novo = [u for u in units if u.section == "inter" and u.structure.name == "CMP - HÔPITAL NOVO SITE DE PONTOISE"]
     assert cmp_novo
     assert cmp_novo[0].structure.owners == ["95G01", "95G02"]

@@ -1,4 +1,5 @@
 pymupdf
+fonttools
 click
 loguru
 pytest

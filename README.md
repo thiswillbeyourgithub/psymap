@@ -83,7 +83,7 @@ Mesure d'audience (optionnelle, désactivée par défaut) : si les variables `PS
 Les données (numéros de téléphone, adresses des structures) ne sont **pas versionnées** : elles sont générées à partir des PDF du Psycom, eux non plus pas versionnés. Une seule commande télécharge les PDF, construit les données et lance le site :
 
 ```sh
-uv pip install -r requirements.txt   # pymupdf, click, loguru, pytest
+uv pip install -r requirements.txt   # pymupdf, fonttools, click, loguru, pytest
 
 PSYMAP_DOWNLOAD_PDFS=1 python parser/build_data.py serve
 ```
@@ -158,6 +158,7 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils ne so
 ## Organisation
 
 - `parser/pdf_layout.py` : mots et lignes d'une page PDF (PyMuPDF).
+- `parser/pdf_fonts.py` : ouverture des PDF avec réparation des polices sous-ensembles dont la table ToUnicode est incomplète (guide 93 : chiffres et lettres sinon remplacés par des numéros de glyphes).
 - `parser/index_parser.py` : index des rues (Paris, Saint-Denis, Montreuil) et index des communes.
 - `parser/sector_parser.py` : fiches secteur (structures, adresses, téléphones).
 - `parser/unit_parser.py` : structures intersectorielles, non sectorisées et urgences.

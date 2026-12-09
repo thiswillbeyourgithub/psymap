@@ -25,6 +25,7 @@ import fitz  # noqa: E402
 
 from build_data import guide_path  # noqa: E402
 from index_parser import CODE_RE, merge_star_codes  # noqa: E402
+from pdf_fonts import open_pdf  # noqa: E402
 from pdf_layout import horizontal_words  # noqa: E402
 from sector_parser import extract_phones, is_section_end, page_lines  # noqa: E402
 
@@ -59,7 +60,7 @@ def test_index_rows_match_pdf_codes(data: dict) -> None:
     missing = [d for d in depts if not guide_path(d).exists()]
     if missing:
         pytest.skip(f"PDFs not downloaded for {sorted(missing)}")
-    docs = {d: fitz.open(guide_path(d)) for d in depts}
+    docs = {d: open_pdf(guide_path(d)) for d in depts}
     mismatches = []
     for (dept, page), n in sorted(per_page.items()):
         codes = count_codes(docs[dept][page - 1])
@@ -74,7 +75,7 @@ def test_cpoa_phones_on_source_page(data: dict) -> None:
     path = guide_path(cpoa["d"])
     if not path.exists():
         pytest.skip("PDF not downloaded")
-    text = fitz.open(path)[cpoa["page"] - 1].get_text()
+    text = open_pdf(path)[cpoa["page"] - 1].get_text()
     assert "CPOA" in text
     # The PDF separates digit pairs with thin spaces: compare normalized
     # numbers, as the sector parser does.
@@ -121,7 +122,7 @@ def test_every_sector_phone_is_attributed(data: dict) -> None:
         pytest.skip(f"PDFs not downloaded for {sorted(missing_pdfs)}")
     lost = []
     for dept, dept_pages in sorted(pages.items()):
-        doc = fitz.open(guide_path(dept))
+        doc = open_pdf(guide_path(dept))
         for page in sorted(dept_pages):
             lost += [(dept, page, p) for p in sector_section_phones(doc[page - 1]) if p not in known[dept]]
     assert lost == []

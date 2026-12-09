@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["pymupdf", "click", "loguru"]
+# dependencies = ["pymupdf", "fonttools", "click", "loguru"]
 # ///
 """
 Build the data file of the psymap web app from the Psycom guides.
@@ -129,14 +129,13 @@ import urllib.request
 from pathlib import Path
 
 import click
-import fitz
 from loguru import logger
 
 # Single source of truth of the app version. It is shown in the top bar of
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.2.1"
+__version__ = "0.2.2"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -146,6 +145,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import write_data  # noqa: E402
 from communes import match_commune, normalize_name, parse_qualifier, split_part  # noqa: E402
 from index_parser import IndexRow, parse_index  # noqa: E402
+from pdf_fonts import open_pdf  # noqa: E402
 from pdf_layout import footer_page_offset  # noqa: E402
 from sector_parser import SectorInfo, Structure, codes_overlap, parse_sector, scan_headings  # noqa: E402
 from unit_parser import Unit, parse_units  # noqa: E402
@@ -816,7 +816,7 @@ def build() -> None:
     streets: list[list] = []
     guides: dict[str, dict] = {}
     for dept, meta in GUIDES.items():
-        doc = fitz.open(guide_path(dept))
+        doc = open_pdf(guide_path(dept))
         offset = footer_page_offset(doc)
         rows = parse_index(doc, dept)
         scan = scan_headings(doc)
