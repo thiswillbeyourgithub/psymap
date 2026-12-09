@@ -122,6 +122,15 @@ test("street not indexed in a named commune keeps the commune cards", () => {
   assert.ok(r.communes.some((c) => c.name === "Évry-Courcouronnes"));
 });
 
+test("unknown street in a one-sector commune shows that commune", () => {
+  // "st ouen" used to be taken back as the end of the street name, finding
+  // only "Saint-Ouen av." of Paris (without the typed "truc"), so the card of
+  // Saint-Ouen-sur-Seine (93G02 for the whole commune) was not shown.
+  const r = search(idx, "1 rue truc st ouen");
+  assert.deepEqual(r.communes.map((c) => c.name), ["Saint-Ouen-sur-Seine"]);
+  assert.deepEqual(r.groups, []);
+});
+
 test("every street is found with a natural query", () => {
   // Users type "rue Chemin Vert 75011", the index prints "Chemin vert rue":
   // the type word moves to the front. One street out of 4 keeps the test

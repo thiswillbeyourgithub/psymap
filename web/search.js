@@ -436,11 +436,17 @@ export function search(idx, raw, maxGroups = 12) {
     // end of the street name instead ("rue Folie Méricourt" typed without
     // postcode). The retry is kept only when its best street does contain
     // those words, so "3 avenue de la République Évry" (street not indexed,
-    // the Évry card is the answer) is left alone.
+    // the Évry card is the answer) is left alone. The rest of the typed
+    // street must match that street too: in "1 rue truc st ouen" the retry
+    // finds "Saint-Ouen av." of Paris (streetScore forgives one missing word
+    // out of 3, here "truc"), but "truc" is not in it, so the street is just
+    // not indexed and the Saint-Ouen-sur-Seine card (one sector for the
+    // whole commune) is the answer.
     const q2 = parseQuery(idx, raw, { communeNames: false });
     const list2 = streetGroups(idx, q2);
     const words = q.communeText.split(" ").filter((w) => !STOPWORDS.has(w));
-    if (list2.length && words.every((w) => list2[0].rows[0].key.core.includes(w))) {
+    const key2 = list2.length ? list2[0].rows[0].key : null;
+    if (key2 && words.every((w) => key2.core.includes(w)) && streetScore(q.street, key2) > 0) {
       q = q2;
       list = list2;
     }
