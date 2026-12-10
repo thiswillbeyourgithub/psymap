@@ -1096,6 +1096,78 @@ def is_url_piece(line: str, continues: bool = False) -> bool:
     return " " not in text and "@" not in text and ("/" in text or continues) and text[:1].islower()
 
 
+def merge_sub_sector_units(structures: list[Structure]) -> list[Structure]:
+    """
+    Merge the per-sub-sector units of one site that a merged sector keeps.
+
+    The Paris guide p167 lists one site with a floor and a phone per sector:
+    "Unités d'hospitalisation / Site Henri Ey / Secteur 75G19 / 3e étage /
+    01 69 25 44 00 / Secteur 75G20 / 4e étage / 01 69 25 44 11 / Secteur
+    75G21 / 5e étage / 01 69 25 44 21". parse_block makes one unit per tag,
+    so the card of the merged sector 75G20-21 (both tags overlap its code)
+    showed two "Unités d'hospitalisation" that only differed by their floor:
+    the tag saying which sub-sector each one serves was lost, and users read
+    them as duplicates. They become one structure whose note says which
+    floor and phone serve which sub-sector:
+
+        name  "Unités d'hospitalisation"
+        addr  "Site Henri Ey, 15, avenue de la Porte de Choisy, 75013 Paris"
+        p     ["01 69 25 44 11", "01 69 25 44 21"]
+        note  "Secteur 75G20 : 4e étage, 01 69 25 44 11 ; Secteur 75G21 :
+               5e étage, 01 69 25 44 21"
+
+    Only units of the same site (same `parent`) with owner tags are merged,
+    and only when their addresses agree once the floors are removed: a site
+    whose units sit in different streets keeps them apart.
+
+    Parameters
+    ----------
+    structures : list[Structure]
+        Structures of a block, already filtered to one sector code.
+
+    Returns
+    -------
+    list[Structure]
+        Same list, each group of units replaced by one structure at the
+        place of its first unit.
+    """
+
+    def street(s: Structure) -> tuple[str, ...]:
+        """Address lines without the floor or building lines."""
+        return tuple(a for a in s.address_lines if not FLOOR_RE.match(a))
+
+    groups: dict[tuple, list[Structure]] = {}
+    for s in structures:
+        if s.parent is not None and s.owners:
+            groups.setdefault((id(s.parent), street(s)), []).append(s)
+    out: list[Structure] = []
+    for s in structures:
+        group = groups.get((id(s.parent), street(s))) if s.parent is not None and s.owners else None
+        if group is None or len(group) < 2:
+            out.append(s)
+            continue
+        if s is not group[0]:
+            continue
+        labels = []
+        for u in group:
+            floors = [a for a in u.address_lines if FLOOR_RE.match(a)]
+            labels.append(f"Secteur {', '.join(u.owners)} : {', '.join([*floors, ' / '.join(u.phones)])}")
+        merged = Structure(
+            name=s.name,
+            address_lines=list(street(s)),
+            note_lines=[" ; ".join(labels)],
+            owners=sorted({c for u in group for c in u.owners}),
+            site=s.site,
+            parent=s.parent,
+        )
+        for u in group:
+            for attr in ("phones", "fax", "emails", "note_lines"):
+                target = getattr(merged, attr)
+                target += [v for v in getattr(u, attr) if v not in target]
+        out.append(merged)
+    return out
+
+
 def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]:
     """
     Turn the lines of a sector block into structures.
@@ -1515,6 +1587,7 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
     ]
     if code:
         structures = [s for s in structures if not s.owners or codes_overlap(s.owners, [code])]
+        structures = merge_sub_sector_units(structures)
     for s in structures:
         s.name = re.sub(r"\s+", " ", s.name).strip()
         # White lines are labels on a coloured background, never a
