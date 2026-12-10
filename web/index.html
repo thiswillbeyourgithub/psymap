@@ -68,11 +68,23 @@ status bar color; theme.js keeps it equal to the page background. -->
         <p id="adv-note" class="small" hidden></p>
       </div>
       <!-- Age selector (app.js `ages`): which sectors the results show.
-           Remembered across visits. -->
-      <div class="ages" role="radiogroup" aria-label="Secteurs affichés">
+           Remembered across visits. Styled as a .seg segmented control. -->
+      <div class="seg" role="radiogroup" aria-label="Secteurs affichés">
         <label><input type="radio" name="ages" value="both" checked> Adulte et enfant</label>
         <label><input type="radio" name="ages" value="a"> Adulte</label>
         <label><input type="radio" name="ages" value="c"> Enfant / ado</label>
+      </div>
+      <!-- Zone selector: placeholder for the coming extension beyond
+           Ile-de-France. "Toute la France" stays disabled (greyed, with a
+           tooltip saying it is in progress) until other regions are parsed;
+           no JS reads it yet, so Ile-de-France remains the only data set.
+           The tooltip sits on the label because a disabled input receives
+           no hover events. Once enabled, it must stay off by default and
+           keep its visible "expérimental" tag. -->
+      <div class="seg" role="radiogroup" aria-label="Zone couverte">
+        <label><input type="radio" name="zone" value="idf" checked> Île-de-France</label>
+        <label class="off" title="En cours : l'extension au reste de la France est en préparation. Seule l'Île-de-France est disponible pour l'instant."><input type="radio" name="zone" value="fr" disabled aria-describedby="zone-wip"> Toute la France <span class="tag">expérimental</span></label>
+        <span id="zone-wip" hidden>En cours de préparation, seule l'Île-de-France est disponible pour l'instant.</span>
       </div>
       <div class="modes">
         <button id="adv-toggle" type="button" class="link" aria-expanded="false" aria-controls="adv">Recherche avancée (commune, voie, numéro)</button>

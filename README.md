@@ -6,6 +6,8 @@ Trouver en quelques secondes le **secteur de psychiatrie** (adulte et enfant) d'
 
 > [!WARNING]
 > Île-de-France uniquement pour l'instant (Paris, 77, 78, 91, 92, 93, 94, 95). Vérifiez toujours le résultat dans le guide source.
+>
+> L'extension au reste de la France est en préparation : le choix « Toute la France » (marqué expérimental) est visible sous la barre de recherche mais reste grisé pour l'instant.
 
 - **Démo en ligne** : <https://psymap.olicorne.org>
 - **Source des données** : les [guides santé mentale du Psycom](https://www.psycom.org/sorienter/les-guides-sante-mentale/), un par département. Chaque résultat renvoie à la bonne page du PDF.

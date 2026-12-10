@@ -254,18 +254,33 @@ a { color: var(--accent-text); }
 .cards { display: grid; gap: 0.9rem; }
 .cards > .sector + .sector { border-top: 1px solid var(--line); padding-top: 0.8rem; }
 @media (min-width: 40rem) { .pair:not(.one) { grid-template-columns: 1fr 1fr; } }
-/* Age selector: a compact segmented control under the search bar. */
-.ages { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.35rem; font-size: 0.85rem; }
-.ages label {
+/* Segmented controls under the search bar (age selector, zone selector):
+   radio inputs hidden behind pill-shaped labels. */
+.seg { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.35rem; font-size: 0.85rem; }
+.seg label {
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 0.15rem 0.6rem;
   cursor: pointer;
   user-select: none;
 }
-.ages input { position: absolute; opacity: 0; pointer-events: none; }
-.ages label:has(input:checked) { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
-.ages label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 1px; }
+.seg input { position: absolute; opacity: 0; pointer-events: none; }
+.seg label:has(input:checked) { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.seg label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 1px; }
+/* A choice not available yet ("Toute la France"): greyed, but the help
+   cursor invites hovering to read the tooltip explaining why. */
+.seg label.off { color: var(--muted); border-style: dashed; cursor: help; }
+/* Small warning-coloured badge, e.g. "expérimental" next to a choice. */
+.tag {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--warn);
+  background: var(--warn-bg);
+  border-radius: 999px;
+  padding: 0 0.35rem;
+  margin-left: 0.2rem;
+}
 .sector { border-left: 3px solid var(--accent); padding: 0.1rem 0 0.1rem 0.6rem; }
 .sh b { font-size: 1.05rem; }
 .kind {
