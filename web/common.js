@@ -186,12 +186,16 @@ export function cpoaHtml(data, reason) {
  * (Paris only, see parser/ghu_parser.py): the 75G05-06 "CMP" of 7 rue de
  * Bucarest is "CMP Amsterdam" there. They are searchable and shown, never
  * in place of the Psycom name.
+ * `group` is the number the build shares between the copies of a structure
+ * printed several times (key "k", see parser/identity.py and search.js
+ * structureId), null for a structure printed once.
  * @returns {{name: string, site: string|null, addr: string, phones: string[],
- *   fax: string[], emails: string[], note: string, aliases: string[]}}
+ *   fax: string[], emails: string[], note: string, aliases: string[],
+ *   group: number|null}}
  * @example structure(data.sectors["75G16"], 0)
  *   // {name: "CMP Javel", site: "CMP Centre Eugène Millon",
  *   //  addr: "3-5, rue Eugène Millon, 75015 Paris", phones: ["01 45 65 61 11"],
- *   //  fax: [], emails: [], note: "", aliases: []}
+ *   //  fax: [], emails: [], note: "", aliases: [], group: null}
  */
 export function structure(sector, i) {
   const x = sector.st[i];
@@ -204,6 +208,7 @@ export function structure(sector, i) {
     emails: x.e || [],
     note: x.note || "",
     aliases: x.al || [],
+    group: x.k ?? null,
   };
 }
 

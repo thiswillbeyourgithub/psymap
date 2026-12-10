@@ -182,8 +182,8 @@ function sectorHtml(code, kind) {
  * Each unit also says its category and the sectors it serves
  * (common.js unitLabel), and only the units of the card's age are shown
  * (the zone of an adult sector lists child structures too).
- * A unit also printed in the sector block (same name, address and phones)
- * is not repeated.
+ * A unit also printed in the sector block, or in two lists, is shown once
+ * (same structure, see search.js structureId).
  * @param {string} code sector code
  * @param {"a"|"c"} kind age of the card
  * @param {object} s data.sectors[code]

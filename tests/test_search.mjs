@@ -214,13 +214,27 @@ test("structureId is the same for a structure printed twice", () => {
   assert.equal(structureId(structure(u, 0)), structureId(structure(data.sectors["95G01"], i)));
 });
 
-test("structureId: same words with acronyms spelled out, same place", () => {
-  const at = (name, addr = "149-161, rue de Sèvres, 75015 Paris") => structureId({ name, addr, phones: ["01 44 49 42 90"] });
-  assert.equal(at("SAU Hôpital Necker"), at("Service d'accueil des urgences (SAU) Hôpital Necker"));
-  assert.equal(at("HJ Les Arbres"), at("Hôpital de jour Les Arbres"));
-  // Another name or another address is another structure.
+test("structureId: the build group, else the exact name, address and phones", () => {
+  const at = (name, group = null, addr = "149-161, rue de Sèvres, 75015 Paris") => structureId({ name, addr, phones: ["01 44 49 42 90"], group });
+  // Two names of one structure, grouped by the build (parser/identity.py).
+  assert.equal(at("SAU Hôpital Necker", 3), at("Service d'accueil des urgences (SAU) Hôpital Necker", 3));
+  // No group: only exact copies are one structure.
+  assert.equal(at("CMP Necker"), at("CMP Necker"));
   assert.notEqual(at("SAU Hôpital Necker"), at("CMP Necker"));
-  assert.notEqual(at("SAU Hôpital Necker"), at("SAU Hôpital Necker", "1 rue X, 75015 Paris"));
+  assert.notEqual(at("CMP Necker"), at("CMP Necker", null, "1 rue X, 75015 Paris"));
+});
+
+test("searchStructures shows the CPOA once, whatever its spelling in each guide", () => {
+  // Printed in the emergency list of every guide and in the Paris offer of
+  // care, as "CPOA" / "Hôpital Sainte-Anne : 1, rue Cabanis - 75014 Paris",
+  // "CPOA Hôpital Sainte-Anne" / "1, rue Cabanis, 75014 Paris", etc.
+  const r = searchStructures(idx, "cpoa").structures;
+  const cpoa = r.filter((x) => x.name.startsWith("Centre psychiatrique d’orientation et d’accueil"));
+  assert.equal(cpoa.length, 1);
+  assert.ok(cpoa[0].hits.length >= 5);
+  assert.deepEqual(new Set(cpoa[0].hits.map((h) => data.units[+h.code.slice(1)].d)), new Set(["75", "77", "78", "91", "93", "95"]));
+  // The family consultation of the CPOA has other phones: another result.
+  assert.ok(r.some((x) => x.name.startsWith("Consultations famille sans patient")));
 });
 
 test("isCmp: acronym or full name, adult or child", () => {

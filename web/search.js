@@ -222,7 +222,7 @@ export function buildIndex(data) {
   }
   // Structures for searchStructures: those of the sector blocks, then the
   // units (one structure each, code "U<j>"). `key` identifies a structure
-  // printed in several blocks or lists (common.js structureId), so a CMP
+  // printed in several blocks or lists (structureId), so a CMP
   // both in a sector block and in the intersector list is one result. The
   // heading of a unit list ("Accueil des urgences psychiatriques
   // pédiatriques") is searchable too, in `sub`: "urgences pediatriques"
@@ -819,22 +819,23 @@ export function structureWords(text) {
 
 /**
  * Identity of a structure across holders: the same CMP printed in the
- * blocks of sectors 75G20 and 75G21, or both in a sector block and in the
- * intersector list, has the same address, phones and name. Used to merge
- * search results and to avoid listing a unit twice on a sector card.
+ * blocks of sectors 75G20 and 75G21, in a sector block and in the
+ * intersector list, or the CPOA of Sainte-Anne printed in every guide. Used
+ * to merge search results and to avoid listing a unit twice on a sector
+ * card.
  *
- * The name is compared as a set of words with the acronyms spelled out, so
- * the two names the 75 guide gives the Necker emergency service, "SAU
- * Hôpital Necker" (emergency list) and "Service d'accueil des urgences
- * (SAU) Hôpital Necker" (offer of care list), are one structure. The
- * acronyms themselves are dropped (their meaning stays): "HJ ..." and
- * "HDJ ..." then compare equal too.
- * @param {{name: string, addr: string, phones: string[]}} x from common.js structure
- * @returns {string} e.g. "3-5, rue Eugène Millon, 75015 Paris|01 45 65 61 11|cmp:centre javel medico psychologique"
+ * The copies are rarely written the same way ("CPOA" / "Hôpital
+ * Sainte-Anne : 1, rue Cabanis - 75014 Paris" and "CPOA Hôpital
+ * Sainte-Anne" / "1, rue Cabanis, 75014 Paris"), so the build finds them
+ * (parser/identity.py) and gives them the same group number, `group` of
+ * common.js structure. A structure without a group was found printed once
+ * with phones; the exact name, address and phones then still merge the
+ * copies of a structure that has no phone.
+ * @param {{name: string, addr: string, phones: string[], group: number|null}} x from common.js structure
+ * @returns {string} e.g. "k146" (group), or "3-5, rue Eugène Millon, 75015 Paris|01 45 65 61 11|CMP Javel"
  */
 export function structureId(x) {
-  const words = [...structureWords(x.name)].filter((w) => !STOPWORDS.has(w) && !(w in ACRONYMS)).sort();
-  return [x.addr, ...x.phones, words.join(" ")].join("|");
+  return x.group !== null ? `k${x.group}` : [x.addr, ...x.phones, x.name].join("|");
 }
 
 /**

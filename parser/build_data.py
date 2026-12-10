@@ -71,6 +71,9 @@ stay small because the whole file is loaded by the browser:
             # structure belongs to, whose address it shares), "al" other
             # names from the GHU Paris guide (["CMP Amsterdam"], see
             # ghu_parser.py), Paris sectors only
+            # "k" group number shared by the copies of a structure printed
+            # several times, in sectors and units alike (the CPOA of every
+            # guide), which the app shows once (see identity.py)
             {"n": "CMP Javel", "site": "CMP Centre Eugène Millon",
              "a": "3-5, rue Eugène Millon, 75015 Paris",
              "p": ["01 45 65 61 11"], "f": ["01 45 65 61 10"]}
@@ -135,7 +138,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.3.1"
+__version__ = "0.3.2"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -149,6 +152,7 @@ from pdf_fonts import open_pdf  # noqa: E402
 from pdf_layout import footer_page_offset  # noqa: E402
 from sector_parser import SectorInfo, Structure, codes_overlap, parse_sector, scan_headings  # noqa: E402
 from unit_parser import Unit, parse_units  # noqa: E402
+from identity import assign_identities  # noqa: E402
 from ghu_parser import GHU_GUIDE, ghu_guide_path, match_aliases, parse_ghu_guide  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
 from paths import COMMUNES_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
@@ -879,6 +883,12 @@ def build() -> None:
     if ghu is not None:
         logger.info(f"GHU Paris: aliases for {add_aliases(sectors, ghu)} Paris structures")
 
+    # After the aliases, which do not count, and on the sorted sectors so the
+    # group numbers follow the order of the data file.
+    sectors = dict(sorted(sectors.items()))
+    groups = assign_identities(sectors=sectors, units=units)
+    logger.info(f"{groups} groups of structures printed several times (key \"k\")")
+
     uncovered = [e["name"] for e in table.entries if not e["parts"] and not e["streets"]]
     if uncovered:
         logger.warning(f"official communes absent from the guide indexes: {uncovered}")
@@ -886,7 +896,7 @@ def build() -> None:
         "generated": dt.date.today().isoformat(),
         "guides": guides,
         "cpoa": CPOA,
-        "sectors": dict(sorted(sectors.items())),
+        "sectors": sectors,
         "units": units,
         "communes": table.entries,
         "streets": streets,

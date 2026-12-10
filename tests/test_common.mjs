@@ -33,6 +33,7 @@ test("structure of a site unit keeps the site name and address", () => {
     emails: [],
     note: "",
     aliases: [],
+    group: null,
   });
 });
 
@@ -47,7 +48,14 @@ test("structure fills the optional fields omitted by data.jsonl", () => {
     emails: ["a@b.fr"],
     note: "",
     aliases: [],
+    group: null,
   });
+});
+
+test("structure: group is the build key k of a structure printed several times", () => {
+  // k 0 is a group too, so it must not read as "no group".
+  assert.equal(structure({ st: [{ n: "CPOA", a: "", p: [], k: 0 }] }, 0).group, 0);
+  assert.equal(structure({ st: [{ n: "CMP", a: "", p: [] }] }, 0).group, null);
 });
 
 test("extrasHtml: fax as text, emails as mailto links, nothing when empty", () => {

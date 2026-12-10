@@ -214,6 +214,15 @@ Ce guide est facultatif. Il est téléchargé et vérifié (SHA-256) comme les a
 </details>
 
 <details>
+<summary>Structures imprimées plusieurs fois</summary>
+
+Une même structure apparaît souvent à plusieurs endroits, rarement écrite pareil. Exemple : le CPOA de Sainte-Anne est dans la liste des urgences de chaque guide, avec « Hôpital Sainte-Anne » tantôt dans l'adresse, tantôt dans le nom, tantôt absent.
+
+`parser/identity.py` donne aux copies un même numéro de groupe (clé `k`) : mêmes téléphones, même adresse du numéro de rue au code postal, et les mots d'un nom tous présents dans l'autre. L'application affiche alors chaque groupe une seule fois, dans la recherche comme sur les fiches secteur. Les enregistrements ne sont pas fusionnés : chacun garde son guide, sa liste et sa page source. Le détail des règles est en tête du fichier.
+
+</details>
+
+<details>
 <summary>Communes officielles</summary>
 
 À chaque construction, la liste des communes d'Île-de-France est téléchargée depuis [geo.api.gouv.fr](https://geo.api.gouv.fr/). Elle sert à vérifier qu'aucune commune ne manque et à corriger les noms mal extraits.
@@ -250,6 +259,7 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils sont 
 | `test_data.py` | Invariants des données : chaque rue et commune a des secteurs adulte et enfant existants, chaque secteur a une page source et un téléphone, toutes les communes officielles sont présentes, etc. |
 | `test_pdf_consistency.py` | Sur chaque page d'index, le nombre de lignes extraites vaut la moitié du nombre de codes secteur imprimés. |
 | `test_ghu_parser.py` | Lecture du guide GHU Paris et rapprochement des noms. |
+| `test_identity.py` | Regroupement des copies d'une structure (CPOA écrit de cinq façons) sans fusionner deux services d'un même standard (urgences pédiatriques et psychiatriques). |
 | `test_build_env.py` | SHA-256, téléchargement (reprise, guide GHU facultatif), repli sur les communes locales, réglages umami, serveur local. |
 | `test_pwa.py` | Application installable : chaque fichier de la liste de `sw.js` existe et chaque fichier chargé par les pages y figure, icônes du manifeste. |
 | `test_search.mjs`, `test_common.mjs` | Moteur de recherche, autocomplétion et fonctions partagées (`node --test tests/*.mjs`, aussi lancé par pytest si `node` est installé). Retrouve une rue sur quatre de l'index à partir d'une saisie naturelle. |
@@ -270,6 +280,7 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils sont 
 | `parser/sector_parser.py` | Fiches secteur (structures, adresses, téléphones) |
 | `parser/unit_parser.py` | Structures intersectorielles, non sectorisées et urgences |
 | `parser/ghu_parser.py` | Noms des structures parisiennes du guide GHU Paris |
+| `parser/identity.py` | Copies d'une même structure imprimée plusieurs fois (le CPOA dans chaque guide), affichées une seule fois |
 | `parser/communes.py` | Rapprochement avec les communes officielles, tranches de numéros |
 | `parser/datafile.py` | Lecture et écriture de `web/data.jsonl` |
 | `parser/paths.py` | Emplacements des fichiers, définis une seule fois |
