@@ -222,6 +222,15 @@ def test_serve_site_config_from_memory(tmp_path) -> None:
     assert headers["Cache-Control"] == "no-cache"
 
 
+def test_serve_manifest_mime_type(tmp_path) -> None:
+    """The PWA manifest gets its own MIME type, not application/octet-stream."""
+    (tmp_path / "manifest.webmanifest").write_text("{}", encoding="utf-8")
+    headers, _ = fetch_from_site_handler(tmp_path, "/manifest.webmanifest")
+    # SimpleHTTPRequestHandler spells it "Content-type", and the dict of
+    # fetch_from_site_handler is case sensitive.
+    assert headers["Content-type"] == "application/manifest+json"
+
+
 URL = "https://u.example.org/getinfo"
 ID = "02fbf761-2e5a-43b7-999c-f6c078c39bd2"
 

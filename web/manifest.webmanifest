@@ -1,0 +1,17 @@
+{
+  "name": "psymap : secteur psychiatrique d'une adresse",
+  "short_name": "psymap",
+  "description": "Trouver le secteur de psychiatrie adulte et infanto-juvénile d'une adresse d'Île-de-France, d'après les guides santé mentale du Psycom.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#4b0082",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -15,7 +15,7 @@ import {
 } from "./search.js";
 import {
   esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
-  loadData, LOAD_ERROR, injectAnalytics, showVersion, adaptiveDebounce, SITE,
+  loadData, LOAD_ERROR, injectAnalytics, registerServiceWorker, showVersion, adaptiveDebounce, SITE,
   RECENT_KEY, pruneRecent, addRecent,
 } from "./common.js";
 
@@ -652,6 +652,7 @@ $("#clear").addEventListener("click", () => {
 });
 
 injectAnalytics();
+registerServiceWorker();
 showVersion();
 $("#site").textContent = SITE;
 $("#site").href = `https://${SITE}`;

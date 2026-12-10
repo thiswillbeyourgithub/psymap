@@ -125,6 +125,17 @@ Pour plusieurs structures sur la même fiche : cochez leurs cases (ou Maj+clic s
 
 </details>
 
+<details>
+<summary>Application installable, utilisation hors ligne</summary>
+
+psymap est une application web installable (PWA) : « Ajouter à l'écran d'accueil » (Android, iPhone) ou l'icône d'installation de la barre d'adresse (Chrome, Edge) l'ouvre ensuite comme une application, sans barre de navigateur.
+
+Une fois la page ouverte une première fois, elle marche **sans réseau** (sous-sol d'hôpital, pas de signal) : recherche et fiche d'impression utilisent la dernière copie des données vue en ligne. En ligne, chaque fichier est toujours redemandé au serveur, donc une mise à jour des données apparaît dès le chargement suivant. Hors ligne, « Vérifier l'adresse » ne fonctionne pas.
+
+Cela demande `https` (ou `localhost`) : avec `serve --host 0.0.0.0` en `http` sur un réseau local, le site marche, mais seulement en ligne.
+
+</details>
+
 ## Confidentialité
 
 La recherche est **entièrement locale** : le navigateur charge `data.jsonl` (environ 220 Kio compressé) et cherche lui-même. Seul le bouton « Vérifier l'adresse » envoie la saisie à un service externe (la [Base Adresse Nationale](https://adresse.data.gouv.fr/)), et uniquement au clic.
@@ -136,7 +147,8 @@ Gardé localement, jamais envoyé :
 
 - le choix adulte / enfant ;
 - les 5 dernières recherches, 72 heures au plus (elles peuvent contenir l'adresse d'un patient : sur un poste partagé, pensez à « Effacer ») ;
-- le temps de l'onglet, les structures cochées pour l'impression.
+- le temps de l'onglet, les structures cochées pour l'impression ;
+- une copie des fichiers du site et des données, pour l'utilisation hors ligne (jamais les recherches).
 
 Mesure d'audience (désactivée par défaut) : si les variables `PSYMAP_UMAMI_*` sont définies, les pages chargent [umami](https://umami.is/), qui compte les visites sans cookie. L'adresse cherchée n'est jamais transmise : elle est dans la partie `#q=...` de l'URL, que le script ignore (`data-exclude-hash`). La démo en ligne utilise cette mesure.
 
@@ -238,7 +250,8 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils sont 
 | `test_data.py` | Invariants des données : chaque rue et commune a des secteurs adulte et enfant existants, chaque secteur a une page source et un téléphone, toutes les communes officielles sont présentes, etc. |
 | `test_pdf_consistency.py` | Sur chaque page d'index, le nombre de lignes extraites vaut la moitié du nombre de codes secteur imprimés. |
 | `test_ghu_parser.py` | Lecture du guide GHU Paris et rapprochement des noms. |
-| `test_build_env.py` | SHA-256, téléchargement (reprise, guide GHU facultatif), repli sur les communes locales, réglages umami. |
+| `test_build_env.py` | SHA-256, téléchargement (reprise, guide GHU facultatif), repli sur les communes locales, réglages umami, serveur local. |
+| `test_pwa.py` | Application installable : chaque fichier de la liste de `sw.js` existe et chaque fichier chargé par les pages y figure, icônes du manifeste. |
 | `test_search.mjs`, `test_common.mjs` | Moteur de recherche, autocomplétion et fonctions partagées (`node --test tests/*.mjs`, aussi lancé par pytest si `node` est installé). Retrouve une rue sur quatre de l'index à partir d'une saisie naturelle. |
 
 </details>
@@ -265,6 +278,8 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils sont 
 | `web/app.js`, `web/index.html` | Page de recherche, pensée d'abord pour le téléphone |
 | `web/print.js`, `web/print.html` | Fiche à imprimer |
 | `web/theme.js`, `web/style.css` | Thème violet jour / nuit |
+| `web/sw.js`, `web/manifest.webmanifest` | Application installable et hors ligne (stratégie expliquée en tête de `sw.js`) |
+| `web/icons/` | Icône : `icon.svg` est la source, les PNG en sont tirés par `rsvg-convert -w 192 -h 192 icon.svg -o icon-192.png` (de même 512 et 180 pour `apple-touch-icon.png`) |
 
 </details>
 

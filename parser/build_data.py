@@ -135,7 +135,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.2.19"
+__version__ = "0.3.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -913,6 +913,14 @@ class SiteHandler(http.server.SimpleHTTPRequestHandler):
     the old CSS. "no-cache" means "store, but ask before reuse": each reload
     costs a 304 Not Modified per file, not a full download.
     """
+
+    # The web app manifest (PWA, see web/sw.js): mimetypes does not know the
+    # .webmanifest extension on every Python version, and would answer
+    # application/octet-stream.
+    extensions_map = {
+        **http.server.SimpleHTTPRequestHandler.extensions_map,
+        ".webmanifest": "application/manifest+json",
+    }
 
     def __init__(self, *args, site_config: str = "", **kwargs) -> None:
         # Set before super().__init__, which handles the request right away.

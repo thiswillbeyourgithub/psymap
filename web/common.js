@@ -105,6 +105,27 @@ export function injectAnalytics(cfg = globalThis.PSYMAP_CONFIG, doc = globalThis
 }
 
 /**
+ * Register sw.js, the service worker that makes psymap installable and
+ * usable offline (strategy explained at the top of sw.js).
+ *
+ * A function called by each page rather than code run at import, so the
+ * node tests can import this module. Browsers only expose
+ * navigator.serviceWorker on https or localhost: on plain http (serve
+ * --host 0.0.0.0 on a local network) the site simply works online only.
+ * A failed registration only loses offline use, so it is logged, not shown.
+ *
+ * @param {Navigator} [nav] the navigator, a stand-in in the node tests
+ * @returns {Promise<ServiceWorkerRegistration|null>} null when unsupported
+ */
+export function registerServiceWorker(nav = globalThis.navigator) {
+  if (!nav?.serviceWorker) return Promise.resolve(null);
+  return nav.serviceWorker.register("sw.js").catch((err) => {
+    console.warn("psymap: service worker not registered, no offline use", err);
+    return null;
+  });
+}
+
+/**
  * Message shown when loadData() fails.
  */
 export const LOAD_ERROR =

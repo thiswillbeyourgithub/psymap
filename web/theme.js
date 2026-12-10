@@ -33,8 +33,18 @@
     return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
   }
 
+  // <meta name="theme-color"> colors the browser bar, and the status bar of
+  // the installed app (PWA). It follows the page background so the bar does
+  // not stay purple over a dark page. The color is read from style.css
+  // (--bg) rather than written here a second time: this script comes after
+  // the stylesheet link, and the browser waits for that stylesheet before
+  // running it, so the computed value is already there.
+  var themeMeta = document.querySelector('meta[name="theme-color"]');
+
   function apply(theme) {
     root.setAttribute("data-theme", theme);
+    var bg = getComputedStyle(root).getPropertyValue("--bg").trim();
+    if (themeMeta && bg) themeMeta.setAttribute("content", bg);
   }
 
   apply(stored() || systemTheme());

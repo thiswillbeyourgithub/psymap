@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>psymap : page à imprimer</title>
   <link rel="stylesheet" href="style.css">
+<!-- Installable app (PWA): manifest, icons (web/icons, rendered from
+icon.svg), offline use through sw.js. theme-color is the browser bar /
+status bar color; theme.js keeps it equal to the page background. -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#4b0082">
   <!-- Synchronous on purpose: sets the day/night theme before the first paint. -->
   <script src="theme.js"></script>
   <!-- Optional analytics settings (window.PSYMAP_CONFIG), generated from

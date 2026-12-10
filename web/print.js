@@ -17,7 +17,7 @@
 
 import {
   esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, parseKeys, holder, sectorKind, unitLabel,
-  loadData, LOAD_ERROR, injectAnalytics, showVersion, SITE,
+  loadData, LOAD_ERROR, injectAnalytics, registerServiceWorker, showVersion, SITE,
 } from "./common.js";
 
 const $ = (sel) => document.querySelector(sel);
@@ -92,6 +92,7 @@ document.addEventListener("click", (e) => {
 window.addEventListener("hashchange", render);
 
 injectAnalytics();
+registerServiceWorker();
 showVersion();
 
 loadData()

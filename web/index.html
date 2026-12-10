@@ -6,6 +6,13 @@
   <title>psymap : secteur psychiatrique d'une adresse en Île-de-France</title>
   <meta name="description" content="Trouver le secteur de psychiatrie adulte et infanto-juvénile d'une adresse d'Île-de-France, d'après les guides santé mentale du Psycom.">
   <link rel="stylesheet" href="style.css">
+<!-- Installable app (PWA): manifest, icons (web/icons, rendered from
+icon.svg), offline use through sw.js. theme-color is the browser bar /
+status bar color; theme.js keeps it equal to the page background. -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#4b0082">
   <!-- Synchronous on purpose: sets the day/night theme before the first paint. -->
   <script src="theme.js"></script>
   <!-- Optional analytics settings (window.PSYMAP_CONFIG), generated from
