@@ -313,9 +313,30 @@ def style_kind(font: str, color: int) -> str:
     return "strong"
 
 
-def join_lines(parts: list[str], sep: str = " ") -> str:
+def words_of(text: str) -> set[str]:
+    """
+    Lower case words of a text, split at anything that is not a letter.
+
+    Examples
+    --------
+    >>> sorted(words_of("Unité d'hospitalisation de jour"))
+    ['d', 'de', 'hospitalisation', 'jour', 'unité']
+    """
+    return set(re.findall(r"[^\W\d_]+", text.lower()))
+
+
+def join_lines(parts: list[str], sep: str = " ", vocabulary: set[str] = frozenset()) -> str:
     """
     Join wrapped text lines with `sep`, except after a hyphenated line end.
+
+    A hyphen at a line end is usually part of the text ("Villeneuve-" +
+    "la-Garenne", "médico-" + "psychologique") and is kept. It is a
+    typographic cut when the two halves glued together make a word of
+    `vocabulary` (the words printed around, see parse_block): the 92 guide
+    p38 cuts "EPS Erasme - Unité d'hospitali-" + "sation de psychiatrie
+    générale", and the same block prints "Unité d'hospitalisation" whole.
+    Then the hyphen is dropped. A word of the text that is never printed
+    whole nearby cannot be told from a compound and keeps its hyphen.
 
     Examples
     --------
@@ -325,6 +346,10 @@ def join_lines(parts: list[str], sep: str = " ") -> str:
     'Villeneuve-la-Garenne'
     >>> join_lines(["41 rue de Saint Denis", "92100 BOULOGNE-", "BILLANCOURT"], sep=", ")
     '41 rue de Saint Denis, 92100 BOULOGNE-BILLANCOURT'
+    >>> join_lines(["Unité d'hospitali-", "sation"], vocabulary={"hospitalisation"})
+    "Unité d'hospitalisation"
+    >>> join_lines(["Centre médico-", "psychologique"], vocabulary={"hospitalisation"})
+    'Centre médico-psychologique'
 
     Parameters
     ----------
@@ -333,6 +358,9 @@ def join_lines(parts: list[str], sep: str = " ") -> str:
     sep : str
         Separator between lines that do not end with a hyphen: " " for
         wrapped text, ", " for address lines.
+    vocabulary : set[str], optional
+        Lower case words (see `words_of`) that a word cut by a line end
+        hyphen may be. Empty: every hyphen is kept.
 
     Returns
     -------
@@ -347,7 +375,14 @@ def join_lines(parts: list[str], sep: str = " ") -> str:
         if not out:
             out = p
         elif out.endswith("-") and not out.endswith(" -"):
-            out += p
+            # Last letters before the hyphen and first letters after it:
+            # "hospitali" and "sation".
+            head = re.search(r"([^\W\d_]*)-$", out).group(1)
+            tail = re.match(r"[^\W\d_]*", p).group(0)
+            if head and tail[:1].islower() and (head + tail).lower() in vocabulary:
+                out = out[:-1] + p
+            else:
+                out += p
         else:
             out += sep + p
     return re.sub(r"\s+", " ", out)
@@ -1205,6 +1240,9 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
     """
     lines = [ln if isinstance(ln, Line) else Line(ln) for ln in lines]
     n = len(lines)
+    # Words printed in the block, to tell a word cut at a line end from a
+    # compound word (see join_lines).
+    vocabulary = words_of(" ".join(lines))
     i = 0
 
     # "Rattaché au GHU Paris psychiatrie" + "& neurosciences", or "Rattaché au
@@ -1423,7 +1461,7 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
                 # slip of the guide: "Unité de pédopsychiatrie périnatale" /
                 # "EPS Ville-Évrard" / "Unité de pédopsychiatrie périnatale"
                 # (93 guide p39). Short lines ("CMP") are never dropped.
-                cur.name = join_lines([cur.name, ln])
+                cur.name = join_lines([cur.name, ln], vocabulary=vocabulary)
             i += 1
             continue
 

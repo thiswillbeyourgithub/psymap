@@ -221,6 +221,37 @@ def test_parse_block_merges_sub_sector_units_of_merged_sector() -> None:
     ]
 
 
+def test_parse_block_glues_a_word_cut_at_a_line_end() -> None:
+    """92 guide p38 cuts "hospitali-" / "sation" in a name: the name used to
+    keep the hyphen, so it differed from the same unit printed whole p27 (and
+    the two copies were shown twice). A compound word keeps its hyphen."""
+    lines = styled(
+        [
+            ("name", "EPS Erasme - Unité d'hospitali-"),
+            ("name", "sation de psychiatrie générale"),
+            ("body", "143 av. Armand Guillebaud"),
+            ("body", "92160 ANTONY"),
+            ("body", "01 46 74 31 09 / 31 11 / 31 12"),
+            ("name", "Centre médico-"),
+            ("name", "psychologique"),
+            ("body", "143 av. Armand Guillebaud"),
+            ("body", "92160 ANTONY"),
+            ("body", "01 46 74 31 00"),
+            # Further down the same block prints the word whole.
+            ("name", "- Unité d'hospitalisation de"),
+            ("name", "jour"),
+            ("body", "145 av. Armand Guillebaud"),
+            ("body", "92160 ANTONY"),
+            ("body", "01 46 74 31 71"),
+        ]
+    )
+    _, st = parse_block(lines)
+    assert [s.name for s in st][:2] == [
+        "EPS Erasme - Unité d'hospitalisation de psychiatrie générale",
+        "Centre médico-psychologique",
+    ]
+
+
 def test_parse_block_emails_units_and_slash_tags() -> None:
     """94 guide p66: "fax" lines without colon, emails, "- Unité" sub-units of
     a named group and owner tags separated by "/" over two lines."""
