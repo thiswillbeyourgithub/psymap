@@ -6,7 +6,7 @@
 Sectors of the Hauts-de-France departments, outside the Psycom guides.
 
 Psycom only covers Île-de-France. For the departments around it, psymap reads
-two regional documents instead (the first extension is the Oise, 60):
+two regional documents instead (the Oise, 60, then the Aisne, 02):
 
 1. The arrêté of the ARS Hauts-de-France DOS-SDES-AUT n°2023-76 of
    2023-12-26 ("portant désignation des établissements de santé assurant la
@@ -82,7 +82,7 @@ HDF_SOURCES: dict[str, dict[str, str]] = {
 # Departments read from these documents, with their name. Only the ones whose
 # tables were checked are listed: adding one is a matter of adding it here
 # and checking the tests (tests/test_hdf_parser.py).
-HDF_DEPTS: dict[str, str] = {"60": "Oise"}
+HDF_DEPTS: dict[str, str] = {"60": "Oise", "02": "Aisne"}
 
 # Official communes (geo.api.gouv.fr) whose INSEE code is not the one of
 # their arrêté row, mapped to the row to read. The arrêté (December 2023)
@@ -91,6 +91,13 @@ HDF_DEPTS: dict[str, str] = {"60": "Oise"}
 # to Beaumont-les-Nonains and 60694 to Les Hauts-Talican. That territory was
 # one row of the arrêté, so both communes take its sectors.
 ARRETE_INSEE: dict[str, str] = {"60694": "60054"}
+
+# Arrêté rows of communes that no longer exist, mapped to the official
+# commune that absorbed them. Their sectors must be those of that commune
+# (tests/test_hdf_parser.py checks it), so the row is simply not used: the
+# arrêté lists Filain (02311) next to Pargny-Filain (02589), merged into
+# Pargny-et-Filain, both 02G02 / 02I02.
+ARRETE_OBSOLETE: dict[str, str] = {"02311": "02589"}
 
 # A sector code as printed in the arrêté ("60 G 01", "59G01"), with the
 # department, the kind and the number captured.

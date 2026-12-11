@@ -208,8 +208,8 @@ export const ZONES = ["idf", "fr"];
  * sources. Streets refer to communes by their index in data.communes, and
  * the build writes the Île-de-France communes first (parser/build_data.py
  * fetch_official_communes), so the kept communes are a prefix of the list
- * and every street index stays valid: with 1285 IDF communes then 680 Oise
- * ones, communes[0..1284] are kept as is. Units ("U<j>", indices in
+ * and every street index stays valid: with 1285 IDF communes then the
+ * Hauts-de-France ones, communes[0..1284] are kept as is. Units ("U<j>", indices in
  * data.units) all come from the Psycom guides, so they are kept whole and
  * their codes stay the same in both zones.
  * @param {object} data parsed data (left untouched)

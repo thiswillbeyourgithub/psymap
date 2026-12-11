@@ -14,7 +14,7 @@ import pytest
 pytest.importorskip("fitz")
 import fitz  # noqa: E402
 
-from hdf_parser import HDF_DEPTS, join_wrapped, parse_annuaire, parse_arrete, source_path  # noqa: E402
+from hdf_parser import ARRETE_OBSOLETE, HDF_DEPTS, join_wrapped, parse_annuaire, parse_arrete, source_path  # noqa: E402
 
 
 def open_source(key: str) -> fitz.Document:
@@ -46,13 +46,31 @@ def test_arrete_row_counts(arrete: list) -> None:
     assert per_dept == {"62": 1780, "02": 1595, "80": 1549, "60": 1358, "59": 1305}
 
 
+# Communes the arrêté lists in one table only, checked by hand: Hargicourt
+# (02370) has its child row (02I01, page 89) but no adult row. The build
+# leaves it without sectors (tests/test_data.py ABSENT_FROM_GUIDES).
+ONE_KIND_ONLY = {"02370": "I"}
+
+
 @pytest.mark.parametrize("dept", sorted(HDF_DEPTS))
 def test_arrete_one_row_per_commune_and_kind(arrete: list, dept: str) -> None:
     rows = [r for r in arrete if r.code[:2] == dept]
     kinds = collections.Counter((r.insee, r.code[2]) for r in rows)
     assert max(kinds.values()) == 1
     assert {k for _, k in kinds} == {"G", "I"}
-    assert len({i for i, _ in kinds}) * 2 == len(rows)
+    by_insee = collections.defaultdict(set)
+    for insee, kind in kinds:
+        by_insee[insee].add(kind)
+    partial = {i: "".join(k) for i, k in by_insee.items() if len(k) == 1}
+    assert partial == {i: k for i, k in ONE_KIND_ONLY.items() if i[:2] == dept}
+
+
+def test_obsolete_rows_match_their_successor(arrete: list) -> None:
+    codes = collections.defaultdict(set)
+    for r in arrete:
+        codes[r.insee].add(r.code)
+    for old, new in ARRETE_OBSOLETE.items():
+        assert codes[old] and codes[old] == codes[new], (old, new)
 
 
 def test_arrete_known_rows(arrete: list) -> None:
@@ -88,3 +106,7 @@ def test_annuaire_known_cmp(annuaire: list) -> None:
     # A block cut by a page break (60G03.2 on pages 19-20) keeps its address.
     clermont = [c for c in oise if c.code == "60G03"]
     assert len(clermont) == 4 and all(c.phones for c in clermont)
+    # Aisne, the first block of the annuaire (page 7).
+    aisne = [c for c in annuaire if c.code[:2] == "02"]
+    assert len(aisne) == 16
+    assert (aisne[0].code, aisne[0].address, aisne[0].page) == ("02G04", "22, rue Saint-Martin, 02000 Laon", 7)

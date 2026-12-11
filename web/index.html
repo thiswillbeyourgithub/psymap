@@ -76,13 +76,13 @@ status bar color; theme.js keeps it equal to the page background. -->
       </div>
       <!-- Zone selector (app.js `zone`, common.js zoneData): Ile-de-France
            (Psycom guides) or every department psymap has, which adds the
-           ones read from other sources (Oise so far). "Toute la France" is
+           ones read from other sources (Oise and Aisne so far). "Toute la France" is
            experimental: never the default, and it keeps its visible tag.
            Remembered across visits like the ages. -->
       <div class="seg" role="radiogroup" aria-label="Zone couverte">
         <label><input type="radio" name="zone" value="idf" checked> Île-de-France</label>
-        <label title="Ajoute les départements hors Île-de-France déjà couverts (Oise pour l'instant), d'après les arrêtés de sectorisation des ARS."><input type="radio" name="zone" value="fr" aria-describedby="zone-fr"> Toute la France <span class="tag">expérimental</span></label>
-        <span id="zone-fr" hidden>Expérimental : hors Île-de-France, seule l'Oise est couverte pour l'instant.</span>
+        <label title="Ajoute les départements hors Île-de-France déjà couverts (Oise et Aisne pour l'instant), d'après les arrêtés de sectorisation des ARS."><input type="radio" name="zone" value="fr" aria-describedby="zone-fr"> Toute la France <span class="tag">expérimental</span></label>
+        <span id="zone-fr" hidden>Expérimental : hors Île-de-France, seules l'Oise et l'Aisne sont couvertes pour l'instant.</span>
       </div>
       <div class="modes">
         <button id="adv-toggle" type="button" class="link" aria-expanded="false" aria-controls="adv">Recherche avancée (commune, voie, numéro)</button>
@@ -101,14 +101,14 @@ status bar color; theme.js keeps it equal to the page background. -->
     <!-- Filled from common.js SITE by app.js. -->
     <p><a id="site"></a></p>
     <p id="meta"></p>
-    <p>Extraction automatique des <a href="https://www.psycom.org/sorienter/les-guides-sante-mentale/" target="_blank" rel="noopener">guides santé mentale du Psycom</a> et, pour l'Oise (expérimental), de l'arrêté de sectorisation de l'ARS Hauts-de-France et de l'annuaire des CMP de la F2RSM Psy : vérifiez toujours dans la source (liens « page du PDF »). Les guides 92 et 94 datent de 2018.</p>
+    <p>Extraction automatique des <a href="https://www.psycom.org/sorienter/les-guides-sante-mentale/" target="_blank" rel="noopener">guides santé mentale du Psycom</a> et, pour l'Oise et l'Aisne (expérimental), de l'arrêté de sectorisation de l'ARS Hauts-de-France et de l'annuaire des CMP de la F2RSM Psy : vérifiez toujours dans la source (liens « page du PDF »). Les guides 92 et 94 datent de 2018.</p>
     <p>Mesure d'audience sans cookie par une instance auto-hébergée d'<a href="https://github.com/umami-software/umami" target="_blank" rel="noopener">umami</a>, qui ne reçoit jamais l'adresse cherchée.</p>
   </footer>
   <dialog id="about" aria-labelledby="about-title">
     <form method="dialog"><button class="icon-btn close" aria-label="Fermer">×</button></form>
     <h2 id="about-title">À propos de psymap</h2>
     <p>psymap trouve le <b>secteur de psychiatrie</b> adulte et infanto-juvénile d'une adresse, avec les coordonnées du CMP et des autres structures du secteur, pour imprimer facilement ces informations pour un patient.</p>
-    <p><b>Île-de-France</b>, plus l'<b>Oise</b> en expérimental (zone « Toute la France »). En Île-de-France, les données sont extraites automatiquement des <a href="https://www.psycom.org/sorienter/les-guides-sante-mentale/" target="_blank" rel="noopener">guides santé mentale du Psycom</a> (un par département). Pour l'Oise, les secteurs viennent de l'<a href="https://www.hauts-de-france.gouv.fr/sites/default/files/contenu/telechargement/113554/849229/file/recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf" target="_blank" rel="noopener">arrêté de sectorisation de l'ARS Hauts-de-France</a> (2023) et les CMP de l'<a href="https://www.f2rsmpsy.fr/fichs/32486.pdf" target="_blank" rel="noopener">annuaire de la F2RSM Psy</a> (2025). L'extraction peut se tromper et les sources peuvent être anciennes (guides 92 et 94 : 2018) : vérifiez toujours grâce au lien « page du PDF » de chaque résultat.</p>
+    <p><b>Île-de-France</b>, plus l'<b>Oise</b> et l'<b>Aisne</b> en expérimental (zone « Toute la France »). En Île-de-France, les données sont extraites automatiquement des <a href="https://www.psycom.org/sorienter/les-guides-sante-mentale/" target="_blank" rel="noopener">guides santé mentale du Psycom</a> (un par département). Pour l'Oise et l'Aisne, les secteurs viennent de l'<a href="https://www.hauts-de-france.gouv.fr/sites/default/files/contenu/telechargement/113554/849229/file/recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf" target="_blank" rel="noopener">arrêté de sectorisation de l'ARS Hauts-de-France</a> (2023) et les CMP de l'<a href="https://www.f2rsmpsy.fr/fichs/32486.pdf" target="_blank" rel="noopener">annuaire de la F2RSM Psy</a> (2025). L'extraction peut se tromper et les sources peuvent être anciennes (guides 92 et 94 : 2018) : vérifiez toujours grâce au lien « page du PDF » de chaque résultat.</p>
     <p><b>Sans garantie.</b> Si l'adresse ou le secteur est introuvable, appelez le CPOA (urgences psychiatriques franciliennes) dont le numéro s'affiche alors ; hors Île-de-France, appelez le 15.</p>
     <p>La recherche se fait entièrement dans votre navigateur : l'adresse saisie n'est envoyée nulle part, sauf si vous cliquez sur « Vérifier l'adresse » (Base Adresse Nationale). Le texte modifié sur la page d'impression n'est jamais enregistré. Les 5 dernières recherches sont gardées 72 heures au plus dans ce navigateur, sans jamais être envoyées (lien « Effacer » sous la barre de recherche vide). Sur psymap.olicorne.org, les visites sont comptées par une mesure d'audience sans cookie (umami), qui ne reçoit jamais l'adresse cherchée.</p>
     <p>Réalisé par <a href="https://olicorne.org" target="_blank" rel="noopener">Olivier Cornelis</a> avec l'aide de Claude Code. Logiciel libre sous licence <a href="https://www.gnu.org/licenses/agpl-3.0.fr.html" target="_blank" rel="noopener">AGPL v3</a>. Police Atkinson Hyperlegible Next (licence SIL OFL).</p>

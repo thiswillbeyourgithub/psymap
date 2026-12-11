@@ -5,12 +5,12 @@ Trouver en quelques secondes le **secteur de psychiatrie** (adulte et enfant) d'
 [![capture de psymap](docs/screenshot.webp)](https://psymap.olicorne.org)
 
 > [!WARNING]
-> Île-de-France (Paris, 77, 78, 91, 92, 93, 94, 95), plus l'Oise (60) en expérimental. Vérifiez toujours le résultat dans la source.
+> Île-de-France (Paris, 77, 78, 91, 92, 93, 94, 95), plus l'Oise (60) et l'Aisne (02) en expérimental. Vérifiez toujours le résultat dans la source.
 >
 > L'extension au reste de la France est en cours : le choix « Toute la France » (marqué expérimental, jamais choisi par défaut) sous la barre de recherche ajoute les départements déjà couverts hors Île-de-France.
 
 - **Démo en ligne** : <https://psymap.olicorne.org>
-- **Source des données** : les [guides santé mentale du Psycom](https://www.psycom.org/sorienter/les-guides-sante-mentale/), un par département d'Île-de-France. Pour l'Oise : l'[arrêté de sectorisation de l'ARS Hauts-de-France n°2023-76](https://www.hauts-de-france.gouv.fr/sites/default/files/contenu/telechargement/113554/849229/file/recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf) (secteur de chaque commune) et l'[annuaire des CMP de la F2RSM Psy](https://www.f2rsmpsy.fr/fichs/32486.pdf) (coordonnées). Chaque résultat renvoie à la bonne page du PDF.
+- **Source des données** : les [guides santé mentale du Psycom](https://www.psycom.org/sorienter/les-guides-sante-mentale/), un par département d'Île-de-France. Pour l'Oise et l'Aisne : l'[arrêté de sectorisation de l'ARS Hauts-de-France n°2023-76](https://www.hauts-de-france.gouv.fr/sites/default/files/contenu/telechargement/113554/849229/file/recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf) (secteur de chaque commune) et l'[annuaire des CMP de la F2RSM Psy](https://www.f2rsmpsy.fr/fichs/32486.pdf) (coordonnées). Chaque résultat renvoie à la bonne page du PDF.
 - **Auteur** : [Olivier Cornelis](https://olicorne.org). Développé avec [Claude Code](https://claude.com/claude-code). Licence AGPLv3 (voir `LICENSE`).
 
 ## Sommaire
@@ -83,7 +83,7 @@ Les boutons « Adulte et enfant », « Adulte » et « Enfant / ado » restreign
 <details>
 <summary>Zone : Île-de-France ou toute la France (expérimental)</summary>
 
-Par défaut, la recherche porte sur l'Île-de-France. Le choix « Toute la France » ajoute les départements lus dans d'autres sources (l'Oise pour l'instant). Le choix est gardé d'une visite à l'autre.
+Par défaut, la recherche porte sur l'Île-de-France. Le choix « Toute la France » ajoute les départements lus dans d'autres sources (l'Oise et l'Aisne pour l'instant). Le choix est gardé d'une visite à l'autre.
 
 Hors Île-de-France, une commune donne directement ses secteurs adulte et enfant, chacun avec le lien vers sa page de l'arrêté ; il n'y a pas d'index des rues. Les fiches secteur listent les CMP de l'annuaire F2RSM Psy. Le CPOA étant parisien, l'application rappelle d'appeler le 15 en cas d'urgence.
 
@@ -236,7 +236,7 @@ Une même structure apparaît souvent à plusieurs endroits, rarement écrite pa
 <details>
 <summary>Communes officielles</summary>
 
-À chaque construction, la liste des communes d'Île-de-France et de l'Oise est téléchargée depuis [geo.api.gouv.fr](https://geo.api.gouv.fr/). Elle sert à vérifier qu'aucune commune ne manque et à corriger les noms mal extraits.
+À chaque construction, la liste des communes d'Île-de-France, de l'Oise et de l'Aisne est téléchargée depuis [geo.api.gouv.fr](https://geo.api.gouv.fr/). Elle sert à vérifier qu'aucune commune ne manque et à corriger les noms mal extraits.
 
 Chaque téléchargement met à jour `data/geo-api-communes.json`, versionné : un changement apparaît dans `git diff`. Si le service est injoignable, la construction échoue, sauf avec `PSYMAP_ALLOW_LOCAL_COMMUNES=1`.
 
@@ -328,7 +328,7 @@ Vérifiez toujours dans le guide (lien « page du PDF » sous chaque résultat).
 - **Seine-Saint-Denis** : certaines lettres du PDF sont cassées (« ondy » pour Bondy), corrigées par rapprochement avec les noms officiels. Certains noms de structures restent illisibles (« CMP et AFT ... ċesoins »).
 - **Communes fusionnées** : Pierrefitte-sur-Seine est rattachée à Saint-Denis (2025). Gouzangrez est rattachée à Commeny (non vérifié). L'ancien nom reste cherchable.
 - **Wy-dit-Joli-Village** (95) est absente de l'index du guide 95.
-- **Oise (expérimental)** : l'arrêté ARS date de décembre 2023 et l'annuaire F2RSM de février 2025. La commune des Hauts-Talican (60694, commune nouvelle) est lue sous le code 60054 de l'arrêté. Les CMP de l'annuaire portent souvent un nom générique (« CMP adultes ») : les chercher par ville (« cmp beauvais ») ne marche pas, tapez plutôt la commune ou le code secteur (`60G01`).
+- **Oise et Aisne (expérimental)** : l'arrêté ARS date de décembre 2023 et l'annuaire F2RSM de février 2025. La commune des Hauts-Talican (60694, commune nouvelle) est lue sous le code 60054 de l'arrêté. Les CMP de l'annuaire portent souvent un nom générique (« CMP adultes ») : les chercher par ville (« cmp beauvais ») ne marche pas, tapez plutôt la commune ou le code secteur (`60G01`). Dans l'Aisne, Hargicourt (02370) n'a pas de ligne dans les tableaux adultes de l'arrêté (seulement 02I01, page 89) : elle est donc absente des résultats. L'arrêté liste aussi l'ancienne commune de Filain (02311), avec les mêmes secteurs que Pargny-et-Filain qui l'a absorbée : cette ligne est ignorée.
 - **Secteurs sans fiche propre** : 95G05-A utilise la fiche 95G05. Les coordonnées de 77G09, 77G10, 95G01 et 95G02 viennent d'une liste intersectorielle (signalé dans l'application).
 - **Tranches ambiguës** (« Pairs 2 > 24 Impairs ») : non interprétées, l'application demande de les lire.
 - **Recherche avancée** : son état n'est pas repris dans l'URL.

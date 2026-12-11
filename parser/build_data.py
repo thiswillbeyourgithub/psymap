@@ -4,7 +4,7 @@
 # ///
 """
 Build the data file of the psymap web app from the Psycom guides
-(Île-de-France) and the Hauts-de-France documents (hdf_parser.py, Oise).
+(Île-de-France) and the Hauts-de-France documents (hdf_parser.py, Oise and Aisne).
 
 Commands::
 
@@ -152,7 +152,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.5.0"
+__version__ = "0.6.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -168,7 +168,7 @@ from sector_parser import SectorInfo, Structure, codes_overlap, parse_sector, sc
 from unit_parser import Unit, parse_units  # noqa: E402
 from identity import assign_identities  # noqa: E402
 from ghu_parser import GHU_GUIDE, ghu_guide_path, match_aliases, parse_ghu_guide  # noqa: E402
-from hdf_parser import ARRETE_INSEE, HDF_DEPTS, HDF_SOURCES, ArreteRow, parse_annuaire, parse_arrete, source_path  # noqa: E402
+from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, HDF_DEPTS, HDF_SOURCES, ArreteRow, parse_annuaire, parse_arrete, source_path  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
 from paths import COMMUNES_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
@@ -919,13 +919,18 @@ def add_hdf(*, table: CommuneTable, sectors: dict[str, dict], guides: dict[str, 
         insee = ARRETE_INSEE.get(entry["insee"], entry["insee"])
         kinds = by_insee.get(insee, {})
         adult, child = kinds.get("G"), kinds.get("I")
+        # Marked as used even when incomplete, so the warning below only
+        # lists arrêté codes that match no official commune at all.
+        used.add(insee)
         if adult is None or child is None:
+            # A part needs both sectors (the UI shows them side by side), so
+            # the commune stays without parts, like a commune missing from a
+            # Psycom index (Hargicourt, 02370, has no adult row).
             logger.warning(f"HdF: {entry['name']} ({insee}) lacks an adult or a child row in the arrêté")
             continue
-        used.add(insee)
         entry["g"] = "hdf-arrete"
         entry["parts"].append({"label": entry["name"], "part": "", "a": adult.code, "c": child.code, "page": adult.page, "pc": child.page})
-    unused = sorted(set(by_insee) - used)
+    unused = sorted(set(by_insee) - used - set(ARRETE_OBSOLETE))
     if unused:
         logger.warning(f"HdF: arrêté communes unknown to geo.api: {unused}")
 

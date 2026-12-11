@@ -22,7 +22,9 @@ STREET_LABEL, STREET_COMMUNE, STREET_QUAL, STREET_RANGES, STREET_ADULT, STREET_C
 
 # Official communes the guides do not list, checked by hand.
 # Wy-dit-Joli-Village (95): missing from the commune index of the 95 guide.
-ABSENT_FROM_GUIDES = {"95690"}
+# Hargicourt (02): missing from the adult tables of the HdF arrêté (see
+# tests/test_hdf_parser.py ONE_KIND_ONLY).
+ABSENT_FROM_GUIDES = {"95690", "02370"}
 
 # Minimum rows on every index page except the last one of each index. Real
 # values (2026-12 build): Paris street index 78-95 rows per page, Saint-Denis
@@ -36,7 +38,7 @@ MAX_ROWS = 120  # two columns of ~50 lines
 PSYCOM_DEPTS = {"75", "77", "78", "91", "92", "93", "94", "95"}
 # Hauts-de-France departments and the sources they come from (keys of
 # data["guides"], named by the "g" key of their records).
-HDF_DEPTS = {"60"}
+HDF_DEPTS = {"60", "02"}
 HDF_SOURCES = {"hdf-arrete", "f2rsm-cmp"}
 
 
@@ -94,7 +96,7 @@ def test_hdf_records_cite_their_source(data: dict) -> None:
     """Every Hauts-de-France commune part gives both arrêté pages, and every
     sector cites the CMP annuaire with the établissement of the arrêté."""
     for c in data["communes"]:
-        if c["d"] in HDF_DEPTS:
+        if c["d"] in HDF_DEPTS and c["insee"] not in ABSENT_FROM_GUIDES:
             assert c["g"] == "hdf-arrete" and len(c["parts"]) == 1, c
             p = c["parts"][0]
             assert p["a"][2] == "G" and p["c"][2] == "I" and p["page"] > 0 and p["pc"] > p["page"], c
@@ -111,6 +113,9 @@ def test_known_hdf_communes(data: dict) -> None:
     assert {k: by_insee["60057"]["parts"][0][k] for k in ("a", "c", "page", "pc")} == {"a": "60G01", "c": "60I02", "page": 38, "pc": 122}
     for insee in ("60054", "60694"):
         assert {k: by_insee[insee]["parts"][0][k] for k in ("a", "c")} == {"a": "60G02", "c": "60I02"}, insee
+    # Aisne: Pargny-et-Filain is printed "Pargny-Filain" (pages 10 and 95),
+    # next to the obsolete Filain row (see hdf_parser.ARRETE_OBSOLETE).
+    assert {k: by_insee["02589"]["parts"][0][k] for k in ("a", "c", "page", "pc")} == {"a": "02G02", "c": "02I02", "page": 10, "pc": 95}
     assert data["sectors"]["60G01"]["st"][0] == {"n": "CMP adultes", "a": "26, rue du Pont Arcole, 60000 Beauvais", "p": ["03 44 02 53 85"]}
 
 
