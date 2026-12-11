@@ -1,6 +1,7 @@
 /*
  * HTML helpers shared by the search page (app.js) and the print page
- * (print.js), so both render phones, guide links and the CPOA the same way.
+ * (print.js), so both render phones, source links, footers and the CPOA the
+ * same way, and the zone filter (zoneData) used by the search page.
  *
  * They take the parsed data as an argument instead of reading a module
  * global: each page loads it itself with loadData().
@@ -140,16 +141,94 @@ export const esc = (s) =>
 export const tel = (p) => `<a class="tel" href="tel:${p.replace(/\D/g, "")}">${esc(p)}</a>`;
 
 /**
- * Link to a physical page of a guide. #page=N works in desktop viewers and
- * Firefox; some mobile viewers ignore it, hence the page in the text.
+ * Key in data.guides of the document a record comes from: its `g` when it
+ * has one (records read from the Hauts-de-France documents, e.g.
+ * "hdf-arrete"), else its department, whose Psycom guide is keyed by it.
+ * @param {{d: string, g?: string}} rec a commune, sector or unit
+ * @returns {string} e.g. {d: "75"} -> "75", {d: "60", g: "hdf-arrete"} -> "hdf-arrete"
+ */
+export const src = (rec) => rec.g ?? rec.d;
+
+/**
+ * Name of a source document in the text: its `name` when the build gives
+ * one (Hauts-de-France documents, e.g. "arrêté ARS Hauts-de-France
+ * n°2023-76 du 26/12/2023"), else "guide <title> <edition>" (Psycom guides,
+ * e.g. "guide Paris 2021").
+ * @param {{name?: string, title: string, edition: string}} g data.guides[key]
+ * @returns {string}
+ */
+const sourceName = (g) => g.name ?? `guide ${g.title} ${g.edition}`;
+
+/**
+ * Link to a physical page of a source document. #page=N works in desktop
+ * viewers and Firefox; some mobile viewers ignore it, hence the page in the
+ * text.
  * @param {object} data parsed data
- * @param {string} dept guide department ("75")
+ * @param {string} key key in data.guides, see `src` ("75", "hdf-arrete")
  * @param {number} page 1-based physical PDF page
  * @param {string} what what the page is ("Fiche secteur")
+ * @example pdfLink(data, "75", 12, "Fiche secteur")
+ *   // <a ...>Fiche secteur : guide Paris 2021, page 12 du PDF</a>
  */
-export function pdfLink(data, dept, page, what) {
-  const g = data.guides[dept];
-  return `<a class="src" href="${esc(g.url)}#page=${page}" target="_blank" rel="noopener">${esc(what)} : guide ${esc(g.title)} ${esc(g.edition)}, page ${page} du PDF</a>`;
+export function pdfLink(data, key, page, what) {
+  const g = data.guides[key];
+  return `<a class="src" href="${esc(g.url)}#page=${page}" target="_blank" rel="noopener">${esc(what)} : ${esc(sourceName(g))}, page ${page} du PDF</a>`;
+}
+
+/**
+ * The sources of some records, as one plain-text phrase for the footers of
+ * the search page and of the printed sheet. The Psycom guides are grouped,
+ * the other documents named one by one.
+ * @param {object} data parsed data
+ * @param {string[]} keys keys in data.guides (see `src`), repeats allowed
+ * @returns {string} "" for no key, e.g. ["75", "92", "hdf-arrete"] ->
+ *   "guides santé mentale du Psycom (Paris 2021, Hauts-de-Seine 2025) ; arrêté ARS Hauts-de-France n°2023-76 du 26/12/2023"
+ */
+export function sourcesText(data, keys) {
+  const gs = [...new Set(keys)].map((k) => data.guides[k]);
+  const psycom = gs.filter((g) => !g.name).map((g) => `${g.title} ${g.edition}`);
+  const out = gs.filter((g) => g.name).map((g) => g.name);
+  if (psycom.length) out.unshift(`guide${psycom.length > 1 ? "s" : ""} santé mentale du Psycom (${psycom.join(", ")})`);
+  return out.join(" ; ");
+}
+
+/*
+ * Zones of the zone selector (index.html, app.js). "idf" is the historical
+ * coverage, from the Psycom guides; "fr" adds the departments read from
+ * other documents (Hauts-de-France so far, see parser/hdf_parser.py), still
+ * experimental, so it is never the default.
+ */
+export const IDF_DEPTS = new Set(["75", "77", "78", "91", "92", "93", "94", "95"]);
+export const ZONES = ["idf", "fr"];
+
+/**
+ * The data restricted to a zone, for buildIndex.
+ *
+ * "fr" keeps everything. "idf" keeps the Île-de-France communes, sectors and
+ * sources. Streets refer to communes by their index in data.communes, and
+ * the build writes the Île-de-France communes first (parser/build_data.py
+ * fetch_official_communes), so the kept communes are a prefix of the list
+ * and every street index stays valid: with 1285 IDF communes then 680 Oise
+ * ones, communes[0..1284] are kept as is. Units ("U<j>", indices in
+ * data.units) all come from the Psycom guides, so they are kept whole and
+ * their codes stay the same in both zones.
+ * @param {object} data parsed data (left untouched)
+ * @param {"idf"|"fr"} zone
+ * @returns {object} a shallow copy with `zone` set
+ * @throws {Error} when the Île-de-France communes are not a prefix
+ */
+export function zoneData(data, zone) {
+  if (zone !== "idf") return { ...data, zone };
+  const communes = data.communes.filter((c) => IDF_DEPTS.has(c.d));
+  if (communes.some((c, i) => data.communes[i] !== c)) throw new Error("data.jsonl: Île-de-France communes must come first");
+  const keep = (obj, ok) => Object.fromEntries(Object.entries(obj).filter(([k, v]) => ok(k, v)));
+  return {
+    ...data,
+    zone,
+    communes,
+    sectors: keep(data.sectors, (_, s) => IDF_DEPTS.has(s.d)),
+    guides: keep(data.guides, (k) => IDF_DEPTS.has(k)),
+  };
 }
 
 /**
@@ -158,6 +237,8 @@ export function pdfLink(data, dept, page, what) {
  * anyone from 16 years old, whatever their address (data.cpoa, from the
  * guides, see parser/build_data.py).
  * @param {object} data parsed data
+ * With `data.zone` "fr" (see zoneData), a line adds that outside
+ * Île-de-France the emergency number is the 15.
  * @param {string} reason first sentence, e.g. "Adresse introuvable."
  */
 export function cpoaHtml(data, reason) {
@@ -166,6 +247,7 @@ export function cpoaHtml(data, reason) {
     <p><b>${esc(reason)}</b> En cas de doute ou d'urgence, appelez le <b>CPOA</b> : ${esc(c.note)}</p>
     <p>${c.phones.map(tel).join(" ")}</p>
     <p class="small">${esc(c.name)}, ${esc(c.addr)}.</p>
+    ${data.zone === "fr" ? `<p class="small">Le CPOA est un service parisien : hors Île-de-France, appelez le <b>15</b> (SAMU) en cas d'urgence.</p>` : ""}
     ${pdfLink(data, c.d, c.page, "Source")}
   </div>`;
 }

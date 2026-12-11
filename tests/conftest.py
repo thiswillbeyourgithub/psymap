@@ -35,5 +35,5 @@ def data() -> dict:
 
 @pytest.fixture(scope="session")
 def official() -> list[dict]:
-    """Official IDF communes (data/geo-api-communes-idf.json)."""
+    """Official communes (data/geo-api-communes.json)."""
     return json.loads(COMMUNES_FILE.read_text(encoding="utf-8"))

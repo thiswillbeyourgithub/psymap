@@ -1,0 +1,90 @@
+"""
+Tests of parser/hdf_parser.py on the real Hauts-de-France documents (the
+ARS arrêté of the RAA n°110 and the F2RSM CMP annuaire).
+
+The expected values were checked by hand in the PDFs. Skipped when the PDFs
+are not downloaded (`python parser/build_data.py download`).
+"""
+
+import collections
+import re
+
+import pytest
+
+pytest.importorskip("fitz")
+import fitz  # noqa: E402
+
+from hdf_parser import HDF_DEPTS, join_wrapped, parse_annuaire, parse_arrete, source_path  # noqa: E402
+
+
+def open_source(key: str) -> fitz.Document:
+    path = source_path(key)
+    if not path.exists():
+        pytest.skip(f"{key} not downloaded: {path}")
+    return fitz.open(path)
+
+
+@pytest.fixture(scope="module")
+def arrete() -> list:
+    """Rows of every department: the whole document must parse."""
+    return parse_arrete(open_source("hdf-arrete"))
+
+
+@pytest.fixture(scope="module")
+def annuaire() -> list:
+    return parse_annuaire(open_source("f2rsm-cmp"))
+
+
+def test_join_wrapped() -> None:
+    assert join_wrapped(["Saint-Erme-Outre-et-", "Ramecourt"]) == "Saint-Erme-Outre-et-Ramecourt"
+    assert join_wrapped(["Beauvais"]) == "Beauvais"
+
+
+def test_arrete_row_counts(arrete: list) -> None:
+    # Rows per department, both kinds: a dropped or doubled row changes them.
+    per_dept = collections.Counter(r.code[:2] for r in arrete)
+    assert per_dept == {"62": 1780, "02": 1595, "80": 1549, "60": 1358, "59": 1305}
+
+
+@pytest.mark.parametrize("dept", sorted(HDF_DEPTS))
+def test_arrete_one_row_per_commune_and_kind(arrete: list, dept: str) -> None:
+    rows = [r for r in arrete if r.code[:2] == dept]
+    kinds = collections.Counter((r.insee, r.code[2]) for r in rows)
+    assert max(kinds.values()) == 1
+    assert {k for _, k in kinds} == {"G", "I"}
+    assert len({i for i, _ in kinds}) * 2 == len(rows)
+
+
+def test_arrete_known_rows(arrete: list) -> None:
+    by_key = {(r.insee, r.code[2]): r for r in arrete}
+    beauvais = by_key[("60057", "G")]
+    assert (beauvais.commune, beauvais.code, beauvais.etab, beauvais.page) == ("Beauvais", "60G01", "EPSM de l'Oise", 38)
+    assert by_key[("60057", "I")].code == "60I02"
+    # A name wrapped on two lines at a hyphen (Aisne).
+    assert any(r.commune == "Monceau-le-Neuf-et-Faucouzy" for r in arrete)
+
+
+@pytest.mark.parametrize("dept", sorted(HDF_DEPTS))
+def test_every_sector_has_a_cmp(arrete: list, annuaire: list, dept: str) -> None:
+    sectors = {r.code for r in arrete if r.code[:2] == dept}
+    with_cmp = {c.code for c in annuaire if c.code[:2] == dept}
+    assert sectors == with_cmp
+    for c in annuaire:
+        if c.code[:2] == dept:
+            # Written like a Psycom address: "..., 60000 Beauvais".
+            assert c.phones and re.search(rf", {dept}\d{{3}} \S", c.address), c
+
+
+def test_annuaire_known_cmp(annuaire: list) -> None:
+    oise = [c for c in annuaire if c.code[:2] == "60"]
+    assert len(oise) == 28
+    first = next(c for c in oise if c.code == "60G01")
+    assert (first.name, first.address, first.phones, first.page) == (
+        "CMP adultes",
+        "26, rue du Pont Arcole, 60000 Beauvais",
+        ["03 44 02 53 85"],
+        18,
+    )
+    # A block cut by a page break (60G03.2 on pages 19-20) keeps its address.
+    clermont = [c for c in oise if c.code == "60G03"]
+    assert len(clermont) == 4 and all(c.phones for c in clermont)

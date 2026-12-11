@@ -8,7 +8,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, adaptiveDebounce,
-  holder, unitCode, sectorKind, unitKinds, unitLabel, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
+  holder, unitCode, sectorKind, unitKinds, unitLabel, src, pdfLink, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
 } from "../web/common.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
@@ -217,4 +217,55 @@ test("recent searches: a corrupted stored value gives an empty list", () => {
   for (const bad of [null, "x", {}, [null, 3, { q: 1, t: 1 }, { q: "a" }, { q: "", t: 1 }, { q: "ok", t: 99 }]]) {
     assert.deepEqual(pruneRecent(bad, 10), []);
   }
+});
+
+test("src: a record's own source, else its department's Psycom guide", () => {
+  assert.equal(src({ d: "75" }), "75");
+  assert.equal(src({ d: "60", g: "hdf-arrete" }), "hdf-arrete");
+  const beauvais = data.communes.find((c) => c.insee === "60057");
+  assert.ok(data.guides[src(beauvais)].name.startsWith("arrêté ARS Hauts-de-France"));
+});
+
+test("pdfLink cites a Psycom guide by title and edition, another source by name", () => {
+  assert.match(pdfLink(data, "75", 12, "Fiche secteur"), /Fiche secteur : guide Paris 2021, page 12 du PDF</);
+  const html = pdfLink(data, "f2rsm-cmp", 5, "Fiche secteur");
+  assert.match(html, /href="https:\/\/www\.f2rsmpsy\.fr\/fichs\/32486\.pdf#page=5"/);
+  assert.match(html, /Fiche secteur : annuaire des CMP des Hauts-de-France, F2RSM Psy, février 2025, page 5 du PDF</);
+});
+
+test("sourcesText groups the Psycom guides and names the other sources", () => {
+  assert.equal(sourcesText(data, []), "");
+  assert.equal(sourcesText(data, ["75"]), "guide santé mentale du Psycom (Paris 2021)");
+  assert.equal(
+    sourcesText(data, ["hdf-arrete", "75", "92", "75"]),
+    `guides santé mentale du Psycom (Paris 2021, Hauts-de-Seine ${data.guides["92"].edition}) ; ${data.guides["hdf-arrete"].name}`,
+  );
+});
+
+test("zoneData idf keeps the Île-de-France records, streets still point at their commune", () => {
+  const idf = zoneData(data, "idf");
+  assert.equal(idf.zone, "idf");
+  assert.ok(idf.communes.length < data.communes.length);
+  assert.ok(idf.communes.every((c) => IDF_DEPTS.has(c.d)));
+  assert.ok(Object.values(idf.sectors).every((s) => IDF_DEPTS.has(s.d)));
+  assert.deepEqual(Object.keys(idf.guides).sort(), [...IDF_DEPTS].sort());
+  // Every street commune index is still an Île-de-France commune.
+  assert.ok(idf.streets.every((r) => idf.communes[r[1]] === data.communes[r[1]]));
+  assert.equal(idf.units, data.units);
+  // The input is left untouched, "fr" keeps everything.
+  assert.ok(data.communes.some((c) => c.d === "60"));
+  const fr = zoneData(data, "fr");
+  assert.equal(fr.zone, "fr");
+  assert.equal(fr.communes, data.communes);
+  assert.ok(fr.sectors["60G01"]);
+});
+
+test("zoneData refuses data whose Île-de-France communes are not first", () => {
+  const bad = { ...data, communes: [{ d: "60" }, { d: "75" }] };
+  assert.throws(() => zoneData(bad, "idf"), /must come first/);
+});
+
+test("cpoaHtml adds the 15 outside Île-de-France only", () => {
+  assert.doesNotMatch(cpoaHtml(zoneData(data, "idf"), "Adresse introuvable."), /SAMU/);
+  assert.match(cpoaHtml(zoneData(data, "fr"), "Adresse introuvable."), /appelez le <b>15<\/b> \(SAMU\)/);
 });

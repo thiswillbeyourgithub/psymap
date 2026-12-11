@@ -4,10 +4,13 @@ Invariants of the built web/data.jsonl.
 These tests check what the app relies on: every index page gave a plausible
 number of rows, every street and commune resolves to an adult and a child
 sector, every sector has a source page and at least one phone number, and
-every official Île-de-France commune is present.
+every official commune of the covered departments is present (the eight
+Île-de-France ones of the Psycom guides, and the Hauts-de-France ones read
+from the ARS arrêté and the F2RSM annuaire, see parser/hdf_parser.py).
 
 Street rows are lists: [label, commune index, qualifier, ranges, adult code,
-child code, PDF page]. Commune parts are {"label", "part", "a", "c", "page"}.
+child code, PDF page]. Commune parts are {"label", "part", "a", "c", "page"},
+plus "pc" (page of the child sector) for the Hauts-de-France communes.
 """
 
 import collections
@@ -29,6 +32,17 @@ ABSENT_FROM_GUIDES = {"95690"}
 MIN_STREET_ROWS = {"75": 60, "93": 25}
 MIN_COMMUNE_ROWS = 20
 MAX_ROWS = 120  # two columns of ~50 lines
+
+PSYCOM_DEPTS = {"75", "77", "78", "91", "92", "93", "94", "95"}
+# Hauts-de-France departments and the sources they come from (keys of
+# data["guides"], named by the "g" key of their records).
+HDF_DEPTS = {"60"}
+HDF_SOURCES = {"hdf-arrete", "f2rsm-cmp"}
+
+
+def source(record: dict) -> str:
+    """Key of data["guides"] a record comes from (web/common.js src)."""
+    return record.get("g", record["d"])
 
 
 def street_rows_per_page(data: dict) -> dict[str, collections.Counter]:
@@ -63,7 +77,41 @@ def check_pages(per_page: collections.Counter, minimum: int) -> list[str]:
 # ---------------------------------------------------------------- index pages
 def test_every_department_is_indexed(data: dict) -> None:
     depts = set(street_rows_per_page(data)) | set(commune_rows_per_page(data))
-    assert depts == set(data["guides"]) == {"75", "77", "78", "91", "92", "93", "94", "95"}
+    assert depts == PSYCOM_DEPTS | HDF_DEPTS
+    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES
+
+
+def test_idf_communes_come_first(data: dict) -> None:
+    """Streets point at communes by index: the Hauts-de-France communes are
+    appended after the IDF ones, so extending the map never renumbers them."""
+    depts = [c["d"] for c in data["communes"]]
+    first_hdf = next(i for i, d in enumerate(depts) if d in HDF_DEPTS)
+    assert set(depts[:first_hdf]) == PSYCOM_DEPTS
+    assert set(depts[first_hdf:]) == HDF_DEPTS
+
+
+def test_hdf_records_cite_their_source(data: dict) -> None:
+    """Every Hauts-de-France commune part gives both arrêté pages, and every
+    sector cites the CMP annuaire with the établissement of the arrêté."""
+    for c in data["communes"]:
+        if c["d"] in HDF_DEPTS:
+            assert c["g"] == "hdf-arrete" and len(c["parts"]) == 1, c
+            p = c["parts"][0]
+            assert p["a"][2] == "G" and p["c"][2] == "I" and p["page"] > 0 and p["pc"] > p["page"], c
+    for code, s in data["sectors"].items():
+        if s["d"] in HDF_DEPTS:
+            assert s["g"] == "f2rsm-cmp" and s["att"].startswith("Établissement désigné : "), code
+
+
+def test_known_hdf_communes(data: dict) -> None:
+    """Checked by hand in the arrêté (pages 38, 122, 40 and 125) and in the
+    annuaire (page 18). Les Hauts-Talican is listed under its former INSEE
+    code 60054 (see hdf_parser.ARRETE_INSEE)."""
+    by_insee = {c["insee"]: c for c in data["communes"]}
+    assert {k: by_insee["60057"]["parts"][0][k] for k in ("a", "c", "page", "pc")} == {"a": "60G01", "c": "60I02", "page": 38, "pc": 122}
+    for insee in ("60054", "60694"):
+        assert {k: by_insee[insee]["parts"][0][k] for k in ("a", "c")} == {"a": "60G02", "c": "60I02"}, insee
+    assert data["sectors"]["60G01"]["st"][0] == {"n": "CMP adultes", "a": "26, rue du Pont Arcole, 60000 Beauvais", "p": ["03 44 02 53 85"]}
 
 
 @pytest.mark.parametrize("dept", sorted(MIN_STREET_ROWS))
@@ -246,7 +294,7 @@ def test_cpoa_fallback_present(data: dict) -> None:
 
 def test_every_sector_has_a_source_page(data: dict) -> None:
     for code, s in data["sectors"].items():
-        assert s["d"] in data["guides"], code
+        assert source(s) in data["guides"], code
         assert code.startswith(s["d"]), code
         assert isinstance(s["page"], int) and s["page"] > 0, code
         assert s["st"], code

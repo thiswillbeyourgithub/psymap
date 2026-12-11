@@ -5,7 +5,7 @@ guide, local communes fallback, umami
 analytics settings (site-config.js), and the local web server.
 
 They never touch the network nor the real PDFs: GUIDES paths and the fetch
-function are monkeypatched onto temporary files.
+function are monkeypatched onto temporary files (and HDF_SOURCES emptied).
 """
 
 import hashlib
@@ -43,6 +43,7 @@ def fake_guide(tmp_path, monkeypatch: pytest.MonkeyPatch):
     monkeypatch.setattr(build_data, "guide_path", lambda dept: tmp_path / f"{dept}.pdf")
     good = "770e607624d689265ca6c44884d0807d9b054d23c473c106c72be9de08b7376c"  # sha256(b"good")
     monkeypatch.setattr(build_data, "GUIDES", {"75": {"url": "http://example.invalid/75.pdf", "sha256": good}})
+    monkeypatch.setattr(build_data, "HDF_SOURCES", {})
     for var in ("PSYMAP_DOWNLOAD_PDFS", "PSYMAP_ALLOW_PDF_HASH_MISMATCH"):
         monkeypatch.delenv(var, raising=False)
     return pdf
@@ -50,30 +51,30 @@ def fake_guide(tmp_path, monkeypatch: pytest.MonkeyPatch):
 
 def test_hash_ok(fake_guide) -> None:
     fake_guide.write_bytes(b"good")
-    build_data.ensure_guides()
+    build_data.ensure_pdfs()
 
 
 def test_hash_mismatch_refused(fake_guide) -> None:
     fake_guide.write_bytes(b"new edition")
     with pytest.raises(click.ClickException, match="PSYMAP_ALLOW_PDF_HASH_MISMATCH"):
-        build_data.ensure_guides()
+        build_data.ensure_pdfs()
 
 
 def test_hash_mismatch_allowed(fake_guide, monkeypatch: pytest.MonkeyPatch) -> None:
     fake_guide.write_bytes(b"new edition")
     monkeypatch.setenv("PSYMAP_ALLOW_PDF_HASH_MISMATCH", "1")
-    build_data.ensure_guides()
+    build_data.ensure_pdfs()
 
 
 def test_missing_pdf_without_download(fake_guide) -> None:
     with pytest.raises(click.ClickException, match="PSYMAP_DOWNLOAD_PDFS"):
-        build_data.ensure_guides()
+        build_data.ensure_pdfs()
 
 
 def test_missing_pdf_downloaded(fake_guide, monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setenv("PSYMAP_DOWNLOAD_PDFS", "1")
-    monkeypatch.setattr(build_data, "download_guide", lambda dept: fake_guide.write_bytes(b"good"))
-    build_data.ensure_guides()
+    monkeypatch.setattr(build_data, "fetch_pdf", lambda *, url, path: path.write_bytes(b"good"))
+    build_data.ensure_pdfs()
     assert fake_guide.read_bytes() == b"good"
 
 
@@ -283,3 +284,27 @@ def test_site_config_enabled(monkeypatch: pytest.MonkeyPatch, dnt, expected: str
 def test_site_config_refuses_bad_values(monkeypatch: pytest.MonkeyPatch, env: dict) -> None:
     with pytest.raises(click.ClickException):
         site_config(monkeypatch, **env)
+
+
+def test_required_pdfs_cover_every_source() -> None:
+    # The Psycom guides and the Hauts-de-France documents go through the same
+    # download and hash check: none may be left out of required_pdfs.
+    labels = set(build_data.required_pdfs())
+    assert labels == set(build_data.GUIDES) | set(build_data.HDF_SOURCES)
+    for path, meta in build_data.required_pdfs().values():
+        assert meta["url"].startswith("https://") and len(meta["sha256"]) == 64, path
+
+
+def test_hdf_departments_come_after_idf(monkeypatch: pytest.MonkeyPatch) -> None:
+    # Appending a department must not renumber the IDF communes (streets
+    # refer to them by index): the IDF departments are fetched first.
+    asked = []
+
+    class Resp(FakeResponse):
+        def __init__(self, url: str) -> None:
+            asked.append(url.split("codeDepartement=")[1][:2])
+            super().__init__(b"[]")
+
+    monkeypatch.setattr(urllib.request, "urlopen", lambda url, timeout: Resp(url))
+    build_data.fetch_official_communes()
+    assert asked == [*build_data.GUIDES, *build_data.HDF_DEPTS]

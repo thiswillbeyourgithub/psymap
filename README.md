@@ -5,12 +5,12 @@ Trouver en quelques secondes le **secteur de psychiatrie** (adulte et enfant) d'
 [![capture de psymap](docs/screenshot.webp)](https://psymap.olicorne.org)
 
 > [!WARNING]
-> Île-de-France uniquement pour l'instant (Paris, 77, 78, 91, 92, 93, 94, 95). Vérifiez toujours le résultat dans le guide source.
+> Île-de-France (Paris, 77, 78, 91, 92, 93, 94, 95), plus l'Oise (60) en expérimental. Vérifiez toujours le résultat dans la source.
 >
-> L'extension au reste de la France est en préparation : le choix « Toute la France » (marqué expérimental) est visible sous la barre de recherche mais reste grisé pour l'instant.
+> L'extension au reste de la France est en cours : le choix « Toute la France » (marqué expérimental, jamais choisi par défaut) sous la barre de recherche ajoute les départements déjà couverts hors Île-de-France.
 
 - **Démo en ligne** : <https://psymap.olicorne.org>
-- **Source des données** : les [guides santé mentale du Psycom](https://www.psycom.org/sorienter/les-guides-sante-mentale/), un par département. Chaque résultat renvoie à la bonne page du PDF.
+- **Source des données** : les [guides santé mentale du Psycom](https://www.psycom.org/sorienter/les-guides-sante-mentale/), un par département d'Île-de-France. Pour l'Oise : l'[arrêté de sectorisation de l'ARS Hauts-de-France n°2023-76](https://www.hauts-de-france.gouv.fr/sites/default/files/contenu/telechargement/113554/849229/file/recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf) (secteur de chaque commune) et l'[annuaire des CMP de la F2RSM Psy](https://www.f2rsmpsy.fr/fichs/32486.pdf) (coordonnées). Chaque résultat renvoie à la bonne page du PDF.
 - **Auteur** : [Olivier Cornelis](https://olicorne.org). Développé avec [Claude Code](https://claude.com/claude-code). Licence AGPLv3 (voir `LICENSE`).
 
 ## Sommaire
@@ -77,6 +77,15 @@ Quand la barre de recherche est vide, les 5 dernières recherches qui ont donné
 <summary>Filtre adulte / enfant</summary>
 
 Les boutons « Adulte et enfant », « Adulte » et « Enfant / ado » restreignent les secteurs et structures affichés. Le choix est gardé d'une visite à l'autre. Un code secteur tapé (`75I07`) est toujours affiché.
+
+</details>
+
+<details>
+<summary>Zone : Île-de-France ou toute la France (expérimental)</summary>
+
+Par défaut, la recherche porte sur l'Île-de-France. Le choix « Toute la France » ajoute les départements lus dans d'autres sources (l'Oise pour l'instant). Le choix est gardé d'une visite à l'autre.
+
+Hors Île-de-France, une commune donne directement ses secteurs adulte et enfant, chacun avec le lien vers sa page de l'arrêté ; il n'y a pas d'index des rues. Les fiches secteur listent les CMP de l'annuaire F2RSM Psy. Le CPOA étant parisien, l'application rappelle d'appeler le 15 en cas d'urgence.
 
 </details>
 
@@ -186,7 +195,7 @@ Toutes sont désactivées par défaut, sauf `PSYMAP_UMAMI_DNT`. Activer avec `1`
 |---|---|
 | `PSYMAP_DOWNLOAD_PDFS` | `build` et `serve` téléchargent les PDF manquants. Sinon la construction s'arrête et liste les guides Psycom manquants (le guide GHU Paris, facultatif, donne seulement un avertissement). |
 | `PSYMAP_ALLOW_PDF_HASH_MISMATCH` | Accepte un PDF dont le SHA-256 diffère de celui attendu, avec un avertissement. |
-| `PSYMAP_ALLOW_LOCAL_COMMUNES` | Utilise `data/geo-api-communes-idf.json` si geo.api.gouv.fr est injoignable. |
+| `PSYMAP_ALLOW_LOCAL_COMMUNES` | Utilise `data/geo-api-communes.json` si geo.api.gouv.fr est injoignable. |
 | `PSYMAP_UMAMI_URL` | Adresse du script umami (par exemple `https://u.example.org/script.js`). Avec `PSYMAP_UMAMI_WEBSITE_ID`, active la mesure d'audience. |
 | `PSYMAP_UMAMI_WEBSITE_ID` | Identifiant du site dans umami. |
 | `PSYMAP_UMAMI_DNT` | Respecte « Do Not Track » (activé par défaut, `0` pour compter aussi ces visites). |
@@ -227,9 +236,9 @@ Une même structure apparaît souvent à plusieurs endroits, rarement écrite pa
 <details>
 <summary>Communes officielles</summary>
 
-À chaque construction, la liste des communes d'Île-de-France est téléchargée depuis [geo.api.gouv.fr](https://geo.api.gouv.fr/). Elle sert à vérifier qu'aucune commune ne manque et à corriger les noms mal extraits.
+À chaque construction, la liste des communes d'Île-de-France et de l'Oise est téléchargée depuis [geo.api.gouv.fr](https://geo.api.gouv.fr/). Elle sert à vérifier qu'aucune commune ne manque et à corriger les noms mal extraits.
 
-Chaque téléchargement met à jour `data/geo-api-communes-idf.json`, versionné : un changement apparaît dans `git diff`. Si le service est injoignable, la construction échoue, sauf avec `PSYMAP_ALLOW_LOCAL_COMMUNES=1`.
+Chaque téléchargement met à jour `data/geo-api-communes.json`, versionné : un changement apparaît dans `git diff`. Si le service est injoignable, la construction échoue, sauf avec `PSYMAP_ALLOW_LOCAL_COMMUNES=1`.
 
 </details>
 
@@ -282,12 +291,13 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils sont 
 | `parser/sector_parser.py` | Fiches secteur (structures, adresses, téléphones) |
 | `parser/unit_parser.py` | Structures intersectorielles, non sectorisées et urgences |
 | `parser/ghu_parser.py` | Noms des structures parisiennes du guide GHU Paris |
+| `parser/hdf_parser.py` | Hauts-de-France : secteur de chaque commune (arrêté ARS) et CMP de chaque secteur (annuaire F2RSM Psy) |
 | `parser/identity.py` | Copies d'une même structure imprimée plusieurs fois (le CPOA dans chaque guide), affichées une seule fois |
 | `parser/communes.py` | Rapprochement avec les communes officielles, tranches de numéros |
 | `parser/datafile.py` | Lecture et écriture de `web/data.jsonl` |
 | `parser/paths.py` | Emplacements des fichiers, définis une seule fois |
 | `web/search.js` | Moteur de recherche et autocomplétion (fonctions pures) |
-| `web/common.js` | Lecture des données, rendu partagé, ajout du script umami |
+| `web/common.js` | Lecture des données, rendu partagé (liens et noms des sources), filtre de zone, ajout du script umami |
 | `web/app.js`, `web/index.html` | Page de recherche, pensée d'abord pour le téléphone |
 | `web/print.js`, `web/print.html` | Fiche à imprimer |
 | `web/theme.js`, `web/style.css` | Thème violet jour / nuit |
@@ -318,6 +328,7 @@ Vérifiez toujours dans le guide (lien « page du PDF » sous chaque résultat).
 - **Seine-Saint-Denis** : certaines lettres du PDF sont cassées (« ondy » pour Bondy), corrigées par rapprochement avec les noms officiels. Certains noms de structures restent illisibles (« CMP et AFT ... ċesoins »).
 - **Communes fusionnées** : Pierrefitte-sur-Seine est rattachée à Saint-Denis (2025). Gouzangrez est rattachée à Commeny (non vérifié). L'ancien nom reste cherchable.
 - **Wy-dit-Joli-Village** (95) est absente de l'index du guide 95.
+- **Oise (expérimental)** : l'arrêté ARS date de décembre 2023 et l'annuaire F2RSM de février 2025. La commune des Hauts-Talican (60694, commune nouvelle) est lue sous le code 60054 de l'arrêté. Les CMP de l'annuaire portent souvent un nom générique (« CMP adultes ») : les chercher par ville (« cmp beauvais ») ne marche pas, tapez plutôt la commune ou le code secteur (`60G01`).
 - **Secteurs sans fiche propre** : 95G05-A utilise la fiche 95G05. Les coordonnées de 77G09, 77G10, 95G01 et 95G02 viennent d'une liste intersectorielle (signalé dans l'application).
 - **Tranches ambiguës** (« Pairs 2 > 24 Impairs ») : non interprétées, l'application demande de les lire.
 - **Recherche avancée** : son état n'est pas repris dans l'URL.

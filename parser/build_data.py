@@ -3,13 +3,14 @@
 # dependencies = ["pymupdf", "fonttools", "click", "loguru"]
 # ///
 """
-Build the data file of the psymap web app from the Psycom guides.
+Build the data file of the psymap web app from the Psycom guides
+(Île-de-France) and the Hauts-de-France documents (hdf_parser.py, Oise).
 
 Commands::
 
     uv run parser/build_data.py serve             # build if needed, then serve web/
     uv run parser/build_data.py build             # parse PDFs -> web/data.jsonl
-    uv run parser/build_data.py download          # fetch the 8 Psycom PDFs
+    uv run parser/build_data.py download          # fetch the PDFs (Psycom, HdF, GHU)
     uv run parser/build_data.py fetch-communes    # refresh the local communes fallback
     uv run parser/build_data.py site-config       # print site-config.js (analytics)
 
@@ -20,18 +21,18 @@ Environment variables (a flag is on when set to 1, true, yes or on):
 
 PSYMAP_DOWNLOAD_PDFS
     `build` and `serve` download the missing PDFs from the hardcoded URLs
-    of GUIDES. Off by default: the build then stops and says which PDF is
+    of GUIDES and hdf_parser.HDF_SOURCES. Off by default: the build then stops and says which PDF is
     missing. The GHU Paris guide (ghu_parser.GHU_GUIDE, source of the
     search aliases "al" of the Paris structures) is downloaded the same way,
     but it is optional: without it the build only warns and writes no alias.
 PSYMAP_ALLOW_PDF_HASH_MISMATCH
-    Accept PDFs whose SHA-256 differs from GUIDES (a new edition uploaded at
+    Accept PDFs whose SHA-256 differs from GUIDES or HDF_SOURCES (a new edition uploaded at
     the same URL), with a warning. Off by default: the parsers were written
     for the exact layout of each file, a new one must be checked by running
     the tests.
 PSYMAP_ALLOW_LOCAL_COMMUNES
     The official commune list is fetched from geo.api.gouv.fr at each build.
-    When that fails, use the last good copy, data/geo-api-communes-idf.json
+    When that fails, use the last good copy, data/geo-api-communes.json
     (committed, refreshed by every successful fetch). Off by default, so a
     network problem is never silently papered over with an older list.
 
@@ -55,11 +56,19 @@ stay small because the whole file is loaded by the browser:
 
     {
       "generated": "2026-12-01",
-      "guides": {"75": {"title": "Paris", "edition": "2021", "url": "..."}},
+      "guides": {"75": {"title": "Paris", "edition": "2021", "url": "..."},
+                 # other sources, cited by "name" instead of "guide <title>
+                 # <edition>" (see hdf_parser.HDF_SOURCES)
+                 "hdf-arrete": {"name": "arrêté ARS ...", "title": ...,
+                                "edition": "2023", "url": "..."}},
     "cpoa": {"name": ..., "addr": ..., "phones": [...], "note": ..., "d": "75", "page": 157},
       "sectors": {
         "75G04": {
           "d": "75", "page": 135,            # physical PDF page of the block
+          # optional "g": key of "guides" the record comes from, when it is
+          # not the department's Psycom guide (Oise: "f2rsm-cmp" for the
+          # sectors, "hdf-arrete" for the communes); the app reads the
+          # source as g ?? d
           "att": "Rattaché au GHU ...",
           "own": true,                       # false: info from an intersector list
           "shared": [],                      # other codes of a shared block
@@ -100,7 +109,12 @@ stay small because the whole file is loaded by the browser:
          "alias": ["Pierrefitte-sur-Seine"], # other names typed by users
          "streets": true,                    # a street index exists
          "parts": [{"label": "Saint-Denis (sud)", "part": "sud",
-                    "a": "93G03", "c": "93I01", "page": 219}]}
+                    "a": "93G03", "c": "93I01", "page": 219}]},
+        # Oise: the adult and child sectors are on different pages of the
+        # arrêté, "pc" is the page of the child one
+        {"d": "60", "g": "hdf-arrete", "name": "Beauvais", ...,
+         "parts": [{"label": "Beauvais", "part": "", "a": "60G01",
+                    "c": "60I01", "page": 38, "pc": 117}]}
       ],
       "streets": [
         # [label, commune index, qualifier, ranges, adult, child, index page]
@@ -138,7 +152,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.4.0"
+__version__ = "0.5.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -154,6 +168,7 @@ from sector_parser import SectorInfo, Structure, codes_overlap, parse_sector, sc
 from unit_parser import Unit, parse_units  # noqa: E402
 from identity import assign_identities  # noqa: E402
 from ghu_parser import GHU_GUIDE, ghu_guide_path, match_aliases, parse_ghu_guide  # noqa: E402
+from hdf_parser import ARRETE_INSEE, HDF_DEPTS, HDF_SOURCES, ArreteRow, parse_annuaire, parse_arrete, source_path  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
 from paths import COMMUNES_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
@@ -392,11 +407,6 @@ def fetch_pdf(*, url: str, path: Path, attempts: int = 3) -> None:
                 raise OSError(f"{url}: download failed: {e!r}") from e
 
 
-def download_guide(dept: str) -> None:
-    """Download the PDF of a guide from its hardcoded URL."""
-    fetch_pdf(url=GUIDES[dept]["url"], path=guide_path(dept))
-
-
 def check_pdf(*, path: Path, expected: str, label: str) -> None:
     """
     Check the SHA-256 of a downloaded PDF.
@@ -424,11 +434,6 @@ def check_pdf(*, path: Path, expected: str, label: str) -> None:
         logger.warning(msg + ": used anyway (PSYMAP_ALLOW_PDF_HASH_MISMATCH), run the tests")
         return
     raise click.ClickException(msg + ". Set PSYMAP_ALLOW_PDF_HASH_MISMATCH=1 to use it anyway.")
-
-
-def check_guide(dept: str) -> None:
-    """Check the SHA-256 of a downloaded guide against GUIDES (see `check_pdf`)."""
-    check_pdf(path=guide_path(dept), expected=GUIDES[dept]["sha256"], label=dept)
 
 
 def ensure_ghu_guide() -> Path | None:
@@ -482,28 +487,77 @@ def add_aliases(sectors: dict[str, dict], pdf: Path) -> int:
     return len(aliases)
 
 
-def ensure_guides() -> None:
+def required_pdfs() -> dict[str, tuple[Path, dict[str, str]]]:
     """
-    Make sure every guide PDF is present and is the expected file.
+    Every PDF the build cannot do without: the Psycom guides, then the
+    Hauts-de-France documents (hdf_parser.HDF_SOURCES).
+
+    Both tables share the "url" and "sha256" keys, so one download and check
+    path serves them all (ensure_pdfs, `download`). The optional GHU Paris
+    guide is not listed: a failure on it only costs search aliases (see
+    ensure_ghu_guide).
+
+    Returns
+    -------
+    dict[str, tuple[Path, dict[str, str]]]
+        {label: (local path, entry with "url" and "sha256")}, e.g.
+        ``{"75": (Path(".../Guide-75-PSYCOM_2021_WEB.pdf"), GUIDES["75"]),
+        "hdf-arrete": (Path(".../raa-hdf-2024-110.pdf"), HDF_SOURCES["hdf-arrete"])}``.
+    """
+    out = {dept: (guide_path(dept), meta) for dept, meta in GUIDES.items()}
+    out.update({key: (source_path(key), meta) for key, meta in HDF_SOURCES.items()})
+    return out
+
+
+def get_pdf(*, label: str, path: Path, meta: dict[str, str], force: bool = False) -> None:
+    """
+    Download a PDF unless it is already there (or `force`), then check it.
+
+    Parameters
+    ----------
+    label : str
+        What the PDF is, for the messages ("75", "hdf-arrete", "GHU Paris").
+    path : Path
+        Local path.
+    meta : dict[str, str]
+        Entry with the "url" and the expected "sha256".
+    force : bool
+        Download even when the file exists.
+    """
+    if path.exists() and not force:
+        logger.info(f"{label}: {path.name} already there")
+    else:
+        fetch_pdf(url=meta["url"], path=path)
+    check_pdf(path=path, expected=meta["sha256"], label=label)
+
+
+def ensure_pdfs() -> None:
+    """
+    Make sure every required PDF (see required_pdfs) is present and is the
+    expected file.
 
     Missing PDFs are downloaded when PSYMAP_DOWNLOAD_PDFS is set, else the
-    build stops with the list of missing files.
+    build stops with the list of missing files (all of them at once, so one
+    `download` fixes everything).
     """
-    missing = [d for d in GUIDES if not guide_path(d).exists()]
+    pdfs = required_pdfs()
+    missing = [label for label, (path, _) in pdfs.items() if not path.exists()]
     if missing and not env_flag("PSYMAP_DOWNLOAD_PDFS"):
         raise click.ClickException(
             f"missing PDFs for {', '.join(missing)} in {PDF_DIR}: run the `download` command "
             "or set PSYMAP_DOWNLOAD_PDFS=1"
         )
-    for dept in missing:
-        download_guide(dept)
-    for dept in GUIDES:
-        check_guide(dept)
+    for label, (path, meta) in pdfs.items():
+        get_pdf(label=label, path=path, meta=meta)
 
 
 def fetch_official_communes() -> dict[str, list[dict]]:
     """
-    Official communes of Île-de-France from geo.api.gouv.fr.
+    Official communes of the covered departments from geo.api.gouv.fr.
+
+    Île-de-France (GUIDES) comes first, then the Hauts-de-France departments
+    (HDF_DEPTS): the build numbers the communes in this order (CommuneTable),
+    so appending a department never shifts the index of an IDF commune.
 
     Returns
     -------
@@ -513,7 +567,7 @@ def fetch_official_communes() -> dict[str, list[dict]]:
     """
     base = "https://geo.api.gouv.fr/communes?fields=nom,code,codesPostaux"
     out: dict[str, list[dict]] = {}
-    for dept in GUIDES:
+    for dept in [*GUIDES, *HDF_DEPTS]:
         extra = "&type=arrondissement-municipal" if dept == "75" else ""
         with urllib.request.urlopen(f"{base}&codeDepartement={dept}{extra}", timeout=30) as resp:
             out[dept] = json.load(resp)
@@ -522,7 +576,7 @@ def fetch_official_communes() -> dict[str, list[dict]]:
 
 
 def save_communes(official: dict[str, list[dict]]) -> None:
-    """Write the local communes fallback (data/geo-api-communes-idf.json)."""
+    """Write the local communes fallback (data/geo-api-communes.json)."""
     COMMUNES_FILE.parent.mkdir(parents=True, exist_ok=True)
     COMMUNES_FILE.write_text(json.dumps(official, ensure_ascii=False, indent=1), encoding="utf-8")
     logger.info(f"wrote {COMMUNES_FILE}")
@@ -553,19 +607,10 @@ def load_communes() -> dict[str, list[dict]]:
 @cli.command()
 @click.option("--force", is_flag=True, help="Download again even if the file exists.")
 def download(force: bool) -> None:
-    """Download the Psycom guides and the GHU Paris guide into data/psycom-guides-sante-mentale."""
-    for dept in GUIDES:
-        if guide_path(dept).exists() and not force:
-            logger.info(f"{dept}: {guide_path(dept).name} already there")
-        else:
-            download_guide(dept)
-        check_guide(dept)
-    ghu = ghu_guide_path()
-    if ghu.exists() and not force:
-        logger.info(f"GHU Paris: {ghu.name} already there")
-    else:
-        fetch_pdf(url=GHU_GUIDE["url"], path=ghu)
-    check_pdf(path=ghu, expected=GHU_GUIDE["sha256"], label="GHU Paris")
+    """Download the required PDFs (Psycom guides, Hauts-de-France documents) and the GHU Paris guide into data/psycom-guides-sante-mentale."""
+    for label, (path, meta) in required_pdfs().items():
+        get_pdf(label=label, path=path, meta=meta, force=force)
+    get_pdf(label="GHU Paris", path=ghu_guide_path(), meta=GHU_GUIDE, force=force)
 
 
 @cli.command("fetch-communes")
@@ -806,6 +851,85 @@ def paris_insee(row: IndexRow) -> str:
     return f"751{row.arrondissement:02d}"
 
 
+def add_hdf(*, table: CommuneTable, sectors: dict[str, dict], guides: dict[str, dict]) -> None:
+    """
+    Add the Hauts-de-France departments of HDF_DEPTS to the data.
+
+    The communes come from the arrêté (one adult and one child row each),
+    the structures of a sector from the CMPs of the F2RSM annuaire. Unlike
+    the Psycom guides there is no street index and no intersector unit.
+
+    Parameters
+    ----------
+    table : CommuneTable
+        Communes of the data file, whose HdF entries get their parts.
+    sectors : dict[str, dict]
+        Sector entries, completed in place, e.g. "60G02" ->
+        ``{"d": "60", "g": "f2rsm-cmp", "page": 18, "att": "Établissement
+        désigné : EPSM de l'Oise", "own": True, "shared": [], "st": [{"n":
+        "CMP adultes Séraphine", "a": "34, rue Pierre Budin, 60240
+        Chaumont-en-Vexin", "p": ["03 44 49 01 82"]}]}``.
+    guides : dict[str, dict]
+        Sources of the data file, completed with HDF_SOURCES.
+    """
+    for key, meta in HDF_SOURCES.items():
+        guides[key] = {k: meta[k] for k in ("name", "title", "edition", "url")}
+    depts = set(HDF_DEPTS)
+    rows = parse_arrete(open_pdf(source_path("hdf-arrete")), depts)
+    cmps = parse_annuaire(open_pdf(source_path("f2rsm-cmp")), depts)
+    logger.info(f"HdF {sorted(depts)}: {len(rows)} arrêté rows, {len(cmps)} CMPs")
+
+    # Sectors: every code of the arrêté, with the CMPs of the annuaire. The
+    # source page is the one of the first CMP (the "Fiche secteur" link of
+    # the app); a sector without CMP points at the arrêté instead and fails
+    # tests/test_data.py (no phone), as a Psycom sector without block would.
+    by_code: dict[str, list] = {}
+    for c in cmps:
+        by_code.setdefault(c.code, []).append(c)
+    for r in rows:
+        if r.code in sectors:
+            continue
+        found = by_code.get(r.code, [])
+        if not found:
+            logger.warning(f"HdF: no CMP in the annuaire for sector {r.code}")
+        sectors[r.code] = {
+            "d": r.code[:2],
+            "g": "f2rsm-cmp" if found else "hdf-arrete",
+            "page": found[0].page if found else r.page,
+            "att": f"Établissement désigné : {r.etab}",
+            "own": True,
+            "shared": [],
+            "st": [{"n": c.name, "a": c.address, "p": c.phones} for c in found],
+        }
+    unknown = sorted(set(by_code) - set(sectors))
+    if unknown:
+        logger.warning(f"HdF: CMPs of sectors absent from the arrêté: {unknown}")
+
+    # Communes: the arrêté lists each one once per kind ("G" adult, "I"
+    # child), on different pages. One part per commune, as for an unsplit
+    # commune of a Psycom guide. The part label is the official name: the
+    # arrêté sometimes prints an older one (see ARRETE_INSEE).
+    by_insee: dict[str, dict[str, ArreteRow]] = {}
+    for r in rows:
+        by_insee.setdefault(r.insee, {})[r.code[2]] = r
+    used: set[str] = set()
+    for entry in table.entries:
+        if entry["d"] not in depts:
+            continue
+        insee = ARRETE_INSEE.get(entry["insee"], entry["insee"])
+        kinds = by_insee.get(insee, {})
+        adult, child = kinds.get("G"), kinds.get("I")
+        if adult is None or child is None:
+            logger.warning(f"HdF: {entry['name']} ({insee}) lacks an adult or a child row in the arrêté")
+            continue
+        used.add(insee)
+        entry["g"] = "hdf-arrete"
+        entry["parts"].append({"label": entry["name"], "part": "", "a": adult.code, "c": child.code, "page": adult.page, "pc": child.page})
+    unused = sorted(set(by_insee) - used)
+    if unused:
+        logger.warning(f"HdF: arrêté communes unknown to geo.api: {unused}")
+
+
 @cli.command("build")
 def build_cmd() -> None:
     """Check (or download) the guides, parse them, write web/data.jsonl."""
@@ -814,7 +938,7 @@ def build_cmd() -> None:
 
 def build() -> None:
     """Build web/data.jsonl (see the `build` command)."""
-    ensure_guides()
+    ensure_pdfs()
     official = load_communes()
     table = CommuneTable(official)
     sectors: dict[str, dict] = {}
@@ -878,6 +1002,10 @@ def build() -> None:
             # as ">" so the user reads what the PDF displays.
             qualifier = r.qualifier.replace("ʑ", ">")
             streets.append([r.label, idx, qualifier, parse_qualifier(qualifier), r.adult, r.child, r.pdf_page])
+
+    # After the Psycom guides: the Hauts-de-France communes come after the
+    # IDF ones in `table` anyway (see fetch_official_communes).
+    add_hdf(table=table, sectors=sectors, guides=guides)
 
     ghu = ensure_ghu_guide()
     if ghu is not None:

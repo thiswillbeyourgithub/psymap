@@ -12,6 +12,10 @@ sector page must be attributed to some structure of the data file, as a
 phone or a fax: a structure dropped by the sector parser shows up as a
 phone of the PDF that the app never displays.
 
+Both checks cover the Psycom guides only: records with a "g" key come from
+other documents (Hauts-de-France, see parser/hdf_parser.py and
+tests/test_hdf_parser.py).
+
 Skipped when the PDFs are not downloaded (they are not committed, run
 `python parser/build_data.py download`).
 """
@@ -36,6 +40,8 @@ def rows_per_page(data: dict) -> collections.Counter:
     for s in data["streets"]:
         out[(data["communes"][s[1]]["d"], s[6])] += 1
     for c in data["communes"]:
+        if "g" in c:
+            continue
         for p in c["parts"]:
             out[(c["d"], p["page"])] += 1
     return out
@@ -113,6 +119,8 @@ def test_every_sector_phone_is_attributed(data: dict) -> None:
     known: dict[str, set[str]] = collections.defaultdict(set)
     pages: dict[str, set[int]] = collections.defaultdict(set)
     for s in data["sectors"].values():
+        if "g" in s:
+            continue
         for st in s["st"]:
             known[s["d"]] |= set(st["p"]) | set(st.get("f", []))
         if s["own"]:

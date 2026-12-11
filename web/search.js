@@ -1,7 +1,8 @@
 /*
  * psymap search engine: from a free-text address to the matching index rows
- * of the Psycom guides. Pure functions, no DOM, so it can be tested with node
- * (tests/test_search.mjs) and used by app.js.
+ * of the sources (Psycom guides, Hauts-de-France arrêté). Pure functions, no
+ * DOM, so it can be tested with node (tests/test_search.mjs) and used by
+ * app.js.
  *
  * How a query is read, e.g. "12 bis rue de l'Abbé Groult 75015":
  *
@@ -54,7 +55,10 @@ const STREET_TYPES = {
   res: "residence", balcon: "balcon", arcades: "arcades", jardin: "jardin",
 };
 
-const POSTCODE_RE = /\b(?:75|77|78|91|92|93|94|95)\d{3}\b/;
+// Any French postcode, not only the Île-de-France ones: the index may hold
+// other departments (zone "fr", common.js zoneData), and an unknown postcode
+// only gives no commune hint (parseQuery).
+const POSTCODE_RE = /\b\d{5}\b/;
 const HOUSE_RE = /^(\d{1,4}) ?(?:bis|ter|quater|b|t)?\b/;
 const ORDINAL_RE = /^(\d{1,2})(?:e|er|eme|ieme)$/;
 

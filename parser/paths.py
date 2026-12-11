@@ -25,6 +25,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PDF_DIR = ROOT / "data" / "psycom-guides-sante-mentale"
-COMMUNES_FILE = ROOT / "data" / "geo-api-communes-idf.json"
+COMMUNES_FILE = ROOT / "data" / "geo-api-communes.json"
 WEB_DIR = ROOT / "web"
 OUT_FILE = WEB_DIR / "data.jsonl"

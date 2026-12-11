@@ -8,14 +8,17 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { parseDataJsonl, structure } from "../web/common.js";
+import { parseDataJsonl, structure, zoneData } from "../web/common.js";
 import {
   buildIndex, search, norm, numberStatus, communeSectorSummary,
   communeCompletions, streetCompletions, searchFields, ALL_PARIS, searchStructures, structureWords, unitIndex, isCmp, structureId,
 } from "../web/search.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
-const idx = buildIndex(data);
+// Most tests run on the default zone, Île-de-France; the "fr" index (with
+// the Hauts-de-France departments) has its own tests at the end.
+const idx = buildIndex(zoneData(data, "idf"));
+const idxFr = buildIndex(zoneData(data, "fr"));
 const first = (q) => search(idx, q).groups[0];
 
 test("norm mirrors parser/communes.py normalize_name", () => {
@@ -329,4 +332,21 @@ test("unitIndex ties units to sectors, zones and departments", () => {
 test("searchStructures ignores addresses", () => {
   assert.equal(names("12 rue lecourbe").length, 0);
   assert.equal(names("12 rue de la paix").length, 0);
+});
+
+test("zone fr: Oise communes are found, by name or postcode; zone idf ignores them", () => {
+  const names = (ix, q) => search(ix, q).communes.map((c) => c.name);
+  assert.ok(names(idxFr, "beauvais").includes("Beauvais"));
+  assert.ok(names(idxFr, "60000").includes("Beauvais"));
+  assert.ok(!names(idx, "beauvais").includes("Beauvais"));
+  // Same postcode handling as Île-de-France: "60000 Beauvais" is Beauvais.
+  assert.deepEqual(names(idxFr, "60000 Beauvais"), ["Beauvais"]);
+});
+
+test("zone fr: Oise sectors are found by code, Île-de-France results unchanged", () => {
+  assert.deepEqual(searchStructures(idxFr, "60G01").sectors, ["60G01"]);
+  assert.deepEqual(searchStructures(idx, "60G01").sectors, []);
+  assert.ok(searchStructures(idxFr, "cmp mary cassatt").structures.some((x) => x.name === "CMP adultes Mary Cassatt"));
+  const key = (ix, q) => search(ix, q).groups.map((g) => [g.label, g.status]);
+  assert.deepEqual(key(idxFr, "12 rue Lecourbe 75015"), key(idx, "12 rue Lecourbe 75015"));
 });

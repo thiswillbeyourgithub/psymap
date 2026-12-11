@@ -16,7 +16,7 @@
  */
 
 import {
-  esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, parseKeys, holder, sectorKind, unitLabel,
+  esc, tel, pdfLink, cpoaHtml, src, sourcesText, IDF_DEPTS, structure, extrasHtml, parseKeys, holder, sectorKind, unitLabel,
   loadData, LOAD_ERROR, injectAnalytics, registerServiceWorker, showVersion, SITE,
 } from "./common.js";
 
@@ -46,13 +46,16 @@ function itemHtml({ key, code, i }) {
     ${x.phones.length ? `<p class="phones">${x.phones.map(tel).join(" ")}</p>` : ""}
     ${extrasHtml(x) ? `<p class="extras">${extrasHtml(x)}</p>` : ""}
     <p class="small">${where}</p>
-    <p class="noprint" contenteditable="false">${pdfLink(data, s.d, s.page, unit ? "Page du guide" : "Fiche secteur")}</p>
+    <p class="noprint" contenteditable="false">${pdfLink(data, src(s), s.page, unit ? "Page du guide" : "Fiche secteur")}</p>
   </section>`;
 }
 
 /** CPOA block, on its own so toggling it keeps the edits elsewhere. */
 const renderCpoa = () => {
-  $("#cpoa").innerHTML = $("#with-cpoa").checked ? cpoaHtml(data, "Urgences psychiatriques.") : "";
+  // The CPOA is Parisian: a sheet with a structure outside Île-de-France
+  // also gets the "call the 15" line (zone "fr", see common.js cpoaHtml).
+  const outside = parseKeys(data, hashKeys()).some((it) => !IDF_DEPTS.has(holder(data, it.code).d));
+  $("#cpoa").innerHTML = $("#with-cpoa").checked ? cpoaHtml({ ...data, zone: outside ? "fr" : "idf" }, "Urgences psychiatriques.") : "";
 };
 
 /** The whole sheet from the fragment, dropping every edit. */
@@ -64,8 +67,8 @@ function render() {
     ? items.map(itemHtml).join("")
     : `<p class="warn noprint" contenteditable="false">Aucune structure sélectionnée : retournez à la recherche et cliquez sur l'icône imprimante d'une structure.</p>`;
   renderCpoa();
-  const guides = [...new Set(items.map((it) => holder(data, it.code).d))].map((d) => `${data.guides[d].title} ${data.guides[d].edition}`);
-  $("#foot").textContent = `Source : guide${guides.length > 1 ? "s" : ""} santé mentale du Psycom${guides.length ? ` (${guides.join(", ")})` : ""}. Imprimé le ${new Date().toLocaleDateString("fr-FR")} avec psymap (${SITE}).`;
+  const sources = sourcesText(data, items.map((it) => src(holder(data, it.code))));
+  $("#foot").textContent = `${sources ? `Source : ${sources}. ` : ""}Imprimé le ${new Date().toLocaleDateString("fr-FR")} avec psymap (${SITE}).`;
 }
 
 // An emptied note may keep a stray <br>: clear it so its placeholder (CSS

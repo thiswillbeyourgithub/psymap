@@ -267,9 +267,6 @@ a { color: var(--accent-text); }
 .seg input { position: absolute; opacity: 0; pointer-events: none; }
 .seg label:has(input:checked) { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
 .seg label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 1px; }
-/* A choice not available yet ("Toute la France"): greyed, but the help
-   cursor invites hovering to read the tooltip explaining why. */
-.seg label.off { color: var(--muted); border-style: dashed; cursor: help; }
 /* Small warning-coloured badge, e.g. "expérimental" next to a choice. */
 .tag {
   font-size: 0.68rem;

@@ -14,7 +14,7 @@ import {
   communeCompletions, streetCompletions, searchFields, searchStructures, isCmp, structureId,
 } from "./search.js";
 import {
-  esc, tel, pdfLink, cpoaHtml, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
+  esc, tel, pdfLink, cpoaHtml, src, sourcesText, zoneData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
   loadData, LOAD_ERROR, injectAnalytics, registerServiceWorker, showVersion, adaptiveDebounce, SITE,
   RECENT_KEY, pruneRecent, addRecent,
 } from "./common.js";
@@ -40,7 +40,14 @@ const AGES_KEY = "psymap.ages";
 const AGES = ["both", "a", "c"];
 let ages = AGES.includes(localStorage.getItem(AGES_KEY)) ? localStorage.getItem(AGES_KEY) : "both";
 
-/** Whether the age selector shows sectors of this kind ("a" or "c"). */
+/* Zone searched (common.js ZONES and zoneData): "idf" by default, "fr" adds
+ * the experimental departments outside Île-de-France. Kept across visits
+ * like the ages. `fullData` is the whole data.jsonl, `idx` is rebuilt from
+ * its zone restriction on each change (buildIndex takes ~100 ms). */
+const ZONE_KEY = "psymap.zone";
+let zone = ZONES.includes(localStorage.getItem(ZONE_KEY)) ? localStorage.getItem(ZONE_KEY) : "idf";
+let fullData = null;
+
 /* Recent searches (common.js addRecent / pruneRecent: last 5, 72 h, this
  * browser only). Shown in place of the results while the search box is
  * empty, as buttons that fill it (the [data-fill] handler). A query is
@@ -82,6 +89,7 @@ function recentHtml() {
     .join("")}<button type="button" id="recent-clear" class="link">Effacer</button></div>`;
 }
 
+/** Whether the age selector shows sectors of this kind ("a" or "c"). */
 const showKind = (kind) => ages === "both" || ages === kind;
 /** Whether the age selector shows a search hit: a sector structure by the
  * letter of its sector code, a unit ("U<j>") by the ages it takes. */
@@ -90,7 +98,8 @@ const showHit = (code) => (code.startsWith("U") ? unitKinds(holder(idx.data, cod
 const PRINTER_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>`;
 
 /** Guide page link (common.js pdfLink bound to the loaded data). */
-const srcLink = (dept, page, what) => pdfLink(idx.data, dept, page, what);
+// `key` is the source of the record, see common.js src.
+const srcLink = (key, page, what) => pdfLink(idx.data, key, page, what);
 
 /**
  * One structure: a checkbox to add it to the print selection, its details,
@@ -167,7 +176,7 @@ function sectorHtml(code, kind) {
     ${rest.length ? `<details><summary>${rest.length} autre(s) structure(s)</summary><ul class="st">${rest.map(st).join("")}</ul></details>` : ""}
     ${unitsHtml(code, kind, s)}
     ${notes.length ? `<p class="note">${notes.join(" ")}</p>` : ""}
-    ${srcLink(s.d, s.page, "Fiche secteur")}
+    ${srcLink(src(s), s.page, "Fiche secteur")}
   </div>`;
 }
 
@@ -201,7 +210,7 @@ function unitsHtml(code, kind, s) {
     if (own.has(id) || seen.has(id) || !unitKinds(u).includes(kind)) continue;
     seen.add(id);
     const gid = rel === "s" ? `s-${u.cat}` : rel;
-    groups.get(gid).push(structureLi(unitCode(j), { i: 0, ...x }, `<span class="note ulabel">${esc(unitLabel(u))}</span>${srcLink(u.d, u.page, "Page du guide")}`));
+    groups.get(gid).push(structureLi(unitCode(j), { i: 0, ...x }, `<span class="note ulabel">${esc(unitLabel(u))}</span>${srcLink(src(u), u.page, "Page du guide")}`));
   }
   return GROUPS.filter((g) => groups.get(g.id).length)
     .map((g) => `<details class="units"><summary>${groups.get(g.id).length} ${g.title}</summary><ul class="st">${groups.get(g.id).join("")}</ul></details>`)
@@ -239,7 +248,7 @@ function rowHtml(r, withSectors) {
   return `<div class="row">
     <div class="rh"><span class="cm">${esc(c.name)}</span>${r.qualifier ? ` <span class="ql">n° ${esc(r.qualifier)}</span>` : ` <span class="ql">toute la voie</span>`}</div>
     ${withSectors ? sectorsHtml(r.adult, r.child) : `<div class="codes">${esc(r.adult)} / ${esc(r.child)}</div>`}
-    ${srcLink(c.d, r.page, "Index des rues")}
+    ${srcLink(src(c), r.page, "Index des rues")}
   </div>`;
 }
 
@@ -267,6 +276,18 @@ function groupHtml(g) {
   return `<article class="card"><h2>${esc(g.label)}</h2>${STATUS[g.status]}${area}${best}${others}${cpoa}</article>`;
 }
 
+/**
+ * Source links of a commune part. A Psycom guide gives both sectors on one
+ * index page (`page`); the Hauts-de-France arrêté has one table per age,
+ * so the adult sector is on `page` and the child one on `pc`.
+ * @example partSources({d: "60", g: "hdf-arrete"}, {page: 38, pc: 122})
+ *   // two links: "Secteur adulte : arrêté ..., page 38 du PDF", "Secteur enfant : ..., page 122 du PDF"
+ */
+function partSources(c, p) {
+  if (p.pc === undefined) return srcLink(src(c), p.page, "Index des communes");
+  return `${showKind("a") ? srcLink(src(c), p.page, "Secteur adulte") : ""}${showKind("c") ? srcLink(src(c), p.pc, "Secteur enfant") : ""}`;
+}
+
 function communeHtml(c) {
   const name = `${esc(c.name)} <span class="cp">${esc(c.cp.join(", "))}</span>`;
   if (c.streets && !c.parts.length) {
@@ -279,7 +300,11 @@ function communeHtml(c) {
     </article>`;
   }
   if (!c.parts.length) {
-    return `<article class="card"><h2>${name}</h2><p class="warn">Commune absente de l'index du guide ${esc(idx.data.guides[c.d].title)}. Consultez les cartes du guide.</p>${srcLink(c.d, 1, "Guide")}${cpoaHtml(idx.data, "Secteur introuvable.")}</article>`;
+    // Only Psycom guides have maps to fall back on; a commune missing from
+    // another source has no guide entry under its department.
+    const g = idx.data.guides[src(c)];
+    const where = g ? `Commune absente de l'index du guide ${esc(g.title)}. Consultez les cartes du guide.` : "Commune absente des sources.";
+    return `<article class="card"><h2>${name}</h2><p class="warn">${where}</p>${g ? srcLink(src(c), 1, "Guide") : ""}${cpoaHtml(idx.data, "Secteur introuvable.")}</article>`;
   }
   const multi = c.parts.length > 1;
   const parts = c.parts
@@ -287,7 +312,7 @@ function communeHtml(c) {
       (p) => `<div class="row">
       ${multi || p.part ? `<div class="rh"><span class="cm">${esc(p.label)}</span></div>` : ""}
       ${sectorsHtml(p.a, p.c)}
-      ${srcLink(c.d, p.page, "Index des communes")}
+      ${partSources(c, p)}
     </div>`,
     )
     .join("");
@@ -338,7 +363,10 @@ function showResult(r, hint, before = "") {
   if (r.more) html.push(`<p class="small">… ${r.more} autre(s) voie(s) : précisez la recherche (commune, code postal).</p>`);
   const found = Boolean(before || r.communes.length || r.groups.length || r.suggestions.length);
   if (!found) {
-    html.push(`<p class="info">Aucun résultat. ${esc(hint)}</p>`);
+    // In Île-de-France mode an address elsewhere finds nothing: say where to
+    // look instead of only blaming the spelling.
+    const other = zone === "idf" ? " Adresse hors Île-de-France ? Choisissez la zone « Toute la France » (expérimental)." : "";
+    html.push(`<p class="info">Aucun résultat. ${esc(hint)}${other}</p>`);
     html.push(cpoaHtml(idx.data, "Adresse introuvable."));
   }
   out.innerHTML = html.join("");
@@ -548,7 +576,9 @@ async function geocode() {
   try {
     const resp = await fetch(`${GEOCODER}?q=${encodeURIComponent(q)}&limit=5&index=address`);
     const json = await resp.json();
-    const feats = (json.features || []).filter((f) => /^(75|77|78|91|92|93|94|95)/.test(f.properties.postcode || ""));
+    // Only addresses of the departments searched (those of the zone).
+    const depts = new Set(idx.communes.map((c) => c.d));
+    const feats = (json.features || []).filter((f) => depts.has((f.properties.postcode || "").slice(0, 2)));
     box.innerHTML = feats.length
       ? `<div class="sugg">Adresses officielles : ${feats
           .map((f) => {
@@ -559,7 +589,7 @@ async function geocode() {
             return `<button type="button" data-fill="${esc(fill)}">${esc(p.label)}</button>`;
           })
           .join("")}</div>`
-      : `<p class="small">Aucune adresse d'Île-de-France trouvée.</p>`;
+      : `<p class="small">Aucune adresse trouvée ${zone === "idf" ? "en Île-de-France" : `dans les départements couverts (${[...depts].sort().join(", ")})`}.</p>`;
   } catch (e) {
     box.innerHTML = `<p class="warn">Service d'adresses injoignable.</p>`;
   }
@@ -641,6 +671,20 @@ document.addEventListener("change", (e) => {
   if (adv.on) renderAdv();
   else render();
 });
+// Zone selector: same as the ages, but the index itself changes.
+const zoneRadio = (v) => document.querySelector(`input[name="zone"][value="${v}"]`);
+zoneRadio(zone).checked = true;
+document.addEventListener("change", (e) => {
+  if (e.target.name !== "zone") return;
+  zone = e.target.value;
+  localStorage.setItem(ZONE_KEY, zone);
+  if (!fullData) return;
+  useZone();
+  // Communes picked in the advanced search may be outside the new zone.
+  setCommunes(adv.communes.filter((ci) => ci < idx.communes.length));
+  if (adv.on) renderAdv();
+  else render();
+});
 $("#geo").addEventListener("click", geocode);
 $("#about-btn").addEventListener("click", () => $("#about").showModal());
 $("#totop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
@@ -657,12 +701,16 @@ showVersion();
 $("#site").textContent = SITE;
 $("#site").href = `https://${SITE}`;
 
+/** Index the data of the current zone and show its sources in the footer. */
+function useZone() {
+  idx = buildIndex(zoneData(fullData, zone));
+  $("#meta").textContent = `Données : ${sourcesText(idx.data, Object.keys(idx.data.guides))}, extraites le ${fullData.generated}.`;
+}
+
 loadData()
   .then((data) => {
-    idx = buildIndex(data);
-    $("#meta").textContent = `Données : guides Psycom (${Object.entries(data.guides)
-      .map(([d, g]) => `${d} ${g.edition}`)
-      .join(", ")}), extraites le ${data.generated}.`;
+    fullData = data;
+    useZone();
     loadHash();
     renderSelBar();
     // Links to "#q=..." (or editing the URL) run a new search.
