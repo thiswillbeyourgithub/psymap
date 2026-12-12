@@ -1,0 +1,1838 @@
+old,new,name
+01039,01138,Béon
+01059,01453,Brénaz
+01091,01033,Châtillon-en-Michaille
+01097,01453,Chavornay
+01122,01185,Cormaranche-en-Bugey
+01144,01025,Dommartin
+01154,01130,Étrez
+01172,01095,Germagnat
+01176,01187,Le Grand-Abergement
+01182,01338,Groslée
+01186,01185,Hostiaz
+01205,01033,Lancrans
+01218,01453,Lochieu
+01221,01036,Lompnieu
+01271,01286,Nattages
+01292,01187,Le Petit-Abergement
+01300,01204,Le Poizat
+01312,01426,Pressiat
+01316,01098,Pugieu
+01330,01187,Ruffieu
+01340,01015,Saint-Bois
+01341,01227,Saint-Champ
+01409,01187,Songieu
+01413,01215,Surjoux
+01414,01036,Sutrieu
+01417,01185,Thézillieu
+01442,01036,Vieu
+02311,02589,Filain
+03123,03158,Givarlais
+03153,03158,Louroux-Hodement
+03318,03168,Vitray
+04100,04120,Larche
+04198,04033,Saint-Vincent-les-Forts
+05002,05139,Agnières-en-Dévoluy
+05005,05118,Antonaves
+05020,05132,Bénévent-et-Charbillac
+05034,05118,Châteauneuf-de-Chabre
+05042,05139,La Cluse
+05043,05039,Les Costes
+05067,05132,Les Infournas
+05069,05053,Lagrand
+05088,05024,Montmorin
+05120,05001,Ristolas
+05138,05139,Saint-Disdier
+05141,05039,Saint-Eusèbe-en-Champsaur
+05143,05053,Saint-Genis
+05150,05024,Sainte-Marie
+05175,05101,Vallouise
+07016,07011,Asperjoc
+07135,07262,Laval-d'Aurelle
+07252,07103,Saint-Julien-Boutières
+07256,07165,Saint-Julien-Labrousse
+08007,08116,Les Alleux
+08009,08311,Amblimont
+08042,08173,Balaives-et-Butz
+08072,08491,Bosseval-et-Briancourt
+08079,08173,Boutancourt
+08114,08115,Chéhéry
+08152,08173,Élan
+08261,08116,Louvergny
+08267,08145,Mairy
+08294,08053,La Moncelle
+08300,08439,Le Mont-Dieu
+08371,08053,Rubécourt-et-Lamécourt
+08441,08198,Termes
+08443,08490,Terron-sur-Aisne
+08475,08053,Villers-Cernay
+08493,08490,Vrizy
+09028,09296,Aulos
+09135,09334,Goulier
+09255,09056,Saint-Amans
+09286,09334,Sem
+09287,09088,Senconac
+09302,09334,Suc-et-Sentenac
+09317,09062,Uchentein
+10277,10003,Palis
+10415,10003,Villemaur-sur-Vanne
+11050,11304,Brenac
+11097,11323,Conilhac-de-la-Montagne
+11171,11080,Gueytes-et-Labastide
+11298,11251,Pradelles-en-Val
+11329,11131,Rouvenac
+12005,12223,Alpuech
+12014,12224,Aurelle-Verlac
+12020,12090,Balsac
+12040,12270,Buzeins
+12076,12218,Conques-en-Rouergue
+12081,12177,Coussergues
+12087,12177,Cruéjouls
+12112,12223,Graissac
+12114,12218,Grand-Vabre
+12117,12223,Lacalm
+12123,12270,Lapanouse
+12126,12270,Lavernhe
+12173,12218,Noailhac
+12196,12270,Recoules-Prévinquières
+12245,12021,Saint-Salvadou
+12271,12120,Sévérac-l'Église
+12279,12223,La Terrisse
+12285,12021,Vabre-Tizac
+12304,12223,Vitrac-en-Viadène
+14002,14150,Acqueville
+14004,14281,Aignerville
+14008,14355,Amblie
+14011,14581,Aurseulles
+14013,14150,Angoville
+14028,14371,Auquainville
+14029,14371,Les Autels-Saint-Bazile
+14031,14431,Les Authieux-Papion
+14052,14061,Beaulieu
+14056,14027,Bauquay
+14058,14371,Bellou
+14065,14726,Bernières-le-Patry
+14073,14579,La Bigne
+14074,14005,Billy
+14075,14410,Bissières
+14081,14654,Boissey
+14099,14654,Bretteville-sur-Dives
+14105,14576,La Brévière
+14109,14098,Brouay
+14113,14726,Burcy
+14115,14061,Bures-les-Monts
+14128,14027,Campandré-Valcongrain
+14129,14061,Campeaux
+14139,14061,Carville
+14142,14342,Castilly
+14144,14689,Caumont-sur-Orne
+14148,14371,Cerqueux
+14151,14658,Champ-du-Boult
+14152,14174,La Chapelle-Engerbold
+14153,14576,La Chapelle-Haute-Grue
+14154,14570,La Chapelle-Yvon
+14155,14371,Cheffreville-Tonnencourt
+14156,14726,Chênedollé
+14157,14098,Cheux
+14158,14456,Chicheboville
+14164,14349,Clinchamps-sur-Orne
+14170,14014,Colomby-sur-Thaon
+14176,14005,Conteville
+14178,14474,Corbon
+14185,14514,Coudray-Rabut
+14186,14406,Coulombs
+14187,14762,Coulonces
+14188,14579,Coulvain
+14189,14431,Coupesarte
+14192,14658,Courson
+14201,14431,Crèvecœur-en-Auge
+14208,14431,Croissanville
+14210,14371,La Croupte
+14212,14406,Cully
+14213,14689,Curcy-sur-Orne
+14217,14672,Dampierre
+14219,14027,Danvou-la-Ferrière
+14222,14726,Le Désert
+14235,14281,Écrammeville
+14253,14726,Estry
+14255,14061,Étouvy
+14259,14371,Familly
+14264,14061,La Ferrière-Harang
+14265,14371,Fervaques
+14268,14005,Fierville-Bray
+14279,14658,Fontenermont
+14292,14740,Friardel
+14294,14554,Garcelles-Secqueville
+14296,14658,Le Gast
+14300,14743,Gerrots
+14307,14713,Goupillières
+14313,14431,Grandchamp-le-Château
+14317,14061,La Graverie
+14324,14689,Hamars
+14330,14371,Heurtevent
+14331,14654,Hiéville
+14339,14538,Hubert-Folie
+14350,14672,La Lande-sur-Drôme
+14356,14543,Lasson
+14359,14431,Lécaude
+14361,14174,Lénault
+14372,14143,Livry
+14373,14475,Le Locheur
+14376,14336,Longraye
+14376,14581,Longraye
+14382,14281,Louvières
+14386,14431,Magny-la-Campagne
+14387,14431,Magny-le-Freule
+14388,14762,Maisoncelles-la-Jourdan
+14395,14061,Malloué
+14413,14347,Le Mesnil-Auzouf
+14414,14371,Le Mesnil-Bacley
+14415,14658,Le Mesnil-Benoist
+14416,14658,Le Mesnil-Caussois
+14417,14658,Mesnil-Clinchamps
+14418,14371,Le Mesnil-Durand
+14420,14371,Le Mesnil-Germain
+14422,14431,Le Mesnil-Mauger
+14423,14098,Le Mesnil-Patry
+14429,14371,Meulles
+14432,14475,Missy
+14433,14654,Mittois
+14440,14061,Montamy
+14441,14061,Mont-Bertrand
+14442,14726,Montchamp
+14443,14061,Montchauvet
+14444,14431,Monteille
+14450,14654,Montviette
+14459,14371,Les Moutiers-Hubert
+14462,14342,Neuilly-la-Forêt
+14471,14371,Notre-Dame-de-Courson
+14477,14027,Ondefontaine
+14481,14342,Les Oubeaux
+14489,14654,Ouville-la-Bien-Tournée
+14493,14431,Percy-en-Auge
+14503,14726,Pierres
+14505,14150,Placy
+14508,14027,Le Plessis-Grimoult
+14513,50592,Pont-Farcy
+14517,14005,Poussy-la-Campagne
+14518,14371,Préaux-Saint-Sébastien
+14521,14726,Presles
+14523,14174,Proussy
+14525,14098,Putot-en-Bessin
+14532,14061,Le Reculey
+14539,14726,La Rocque
+14544,14027,Roucamps
+14545,14762,Roullours
+14548,14406,Rucqueville
+14549,14726,Rully
+14551,14591,Russy
+14553,14037,Saint-Agnan-le-Malherbe
+14564,14726,Saint-Charles-de-Percy
+14568,14098,Sainte-Croix-Grand-Tonne
+14573,14061,Saint-Denis-Maisoncelles
+14577,14200,Saint-Gabriel-Brécy
+14580,14654,Saint-Georges-en-Auge
+14583,14576,Saint-Germain-de-Montgommery
+14584,14762,Saint-Germain-de-Tallevende-la-Lande-Vaumont
+14585,14174,Saint-Germain-du-Crioult
+14596,14672,Saint-Jean-des-Essartiers
+14597,14357,Saint-Jean-le-Blanc
+14599,14570,Saint-Julien-de-Mailloc
+14600,14431,Saint-Julien-le-Faucon
+14604,14126,Saint-Laurent-du-Mont
+14608,14527,Saint-Loup-de-Fribois
+14611,14658,Saint-Manvieu-Bocage
+14615,14371,Sainte-Marguerite-des-Loges
+14616,14654,Sainte-Marguerite-de-Viette
+14618,14061,Sainte-Marie-Laumont
+14623,14408,Saint-Martin-de-Fontenay
+14628,14689,Saint-Martin-de-Sallen
+14629,14061,Saint-Martin-des-Besaces
+14632,14061,Saint-Martin-Don
+14633,14371,Saint-Martin-du-Mesnil-Oury
+14634,14371,Saint-Michel-de-Livet
+14636,14061,Saint-Ouen-des-Besaces
+14638,14371,Saint-Ouen-le-Houx
+14647,14570,Saint-Pierre-de-Mailloc
+14653,14174,Saint-Pierre-la-Vieille
+14655,14061,Saint-Pierre-Tarentaine
+14662,14357,Saint-Vigor-des-Mézerets
+14670,14543,Secqueville-en-Bessin
+14671,14658,Sept-Frères
+14686,14726,Le Theil-Bocage
+14688,14654,Thiéville
+14690,14355,Tierceville
+14691,14538,Tilly-la-Campagne
+14693,14570,Tordouet
+14695,14581,Torteval-Quesnay
+14696,14371,Tortisambert
+14697,14654,L'Oudon
+14702,14475,Tournay-sur-Odon
+14703,14150,Tournebu
+14704,14061,Le Tourneur
+14717,14762,Truttemer-le-Grand
+14718,14762,Truttemer-le-Petit
+14722,14143,La Vacquerie
+14727,14035,Vaubadon
+14729,14654,Vaudeloges
+14730,14762,Vaudry
+14746,14726,Viessoix
+14749,14431,Vieux-Fumé
+14750,14654,Vieux-Pont-en-Auge
+14757,14200,Villiers-le-Sec
+14763,14342,Vouilly
+15044,15138,Chastel-sur-Murat
+15068,15108,Faverolles
+15071,15181,Fournoulès
+15099,15142,Lavastrie
+15136,15027,Mourjou
+15145,15142,Oradour
+15150,15268,Pers
+15195,15108,Saint-Just
+15197,15108,Saint-Marc
+15227,15142,Sériers
+16004,16230,Aignes-et-Puypéroux
+16010,16186,Ambleville
+16017,16339,Anville
+16021,16175,Aubeville
+16033,16023,Bayers
+16043,16148,Bignac
+16051,16339,Bonneville
+16092,16082,Chavenat
+16094,16023,Chenommet
+16115,16046,Cressac-Saint-Genis
+16129,16204,Éraville
+16140,16206,Fontclaireau
+16147,16198,Gardes-le-Pontaroux
+16149,16192,Genouillac
+16156,16286,Gourville
+16172,16082,Juillaguet
+16179,16224,Lamérac
+16201,16175,Mainfonds
+16202,16153,Mainxe
+16214,16192,Mazières
+16226,16393,Montignac-Charente
+16228,16339,Montigné
+16238,16023,Moutonneau
+16247,16204,Nonaville
+16257,16175,Péreuil
+16259,16192,La Péruse
+16262,16286,Plaizac
+16274,16406,Rancogne
+16294,16230,Saint-Amant-de-Montmoreau
+16296,16300,Saint-Amant-de-Bonnieure
+16309,16300,Sainte-Colombe
+16314,16230,Saint-Eutrope
+16322,16106,Saint-Germain-de-Confolens
+16328,16230,Saint-Laurent-de-Belzagot
+16332,16046,Saint-Léger
+16344,16281,Saint-Projet-Saint-Constant
+16351,16233,Saint-Simeux
+16355,16097,Saint-Sulpice-de-Cognac
+16371,16286,Sonneville
+16376,16192,Suris
+16386,16204,Touzac
+16391,16110,Tuzie
+16410,16110,Villegats
+16411,16005,Villejésus
+16417,16204,Viville
+17040,17277,La Benâte
+17103,17457,Chervettes
+17169,17344,La Frédière
+17189,17219,Hiers-Brouage
+17238,17295,Moings
+17272,17340,Péré
+17334,17268,Saint-Georges-de-Longuepierre
+17352,17457,Saint-Laurent-de-la-Barrière
+17371,17295,Saint-Maurice-de-Tavernole
+17392,17160,Saint-Romain-sur-Gironde
+18123,18023,Laverdines
+18131,18173,Lugny-Bourbonnais
+18222,18073,Sainte-Lunaise
+18239,18023,Saligny-le-Vif
+19032,19019,Brivezac
+19092,19143,Le Jardin
+19127,19098,Marc-la-Tour
+19183,19010,Saint-Bazile-de-la-Roche
+19185,19101,Saint-Bonnet-Avalouze
+19218,19252,Saint-Julien-près-Bort
+19223,19248,Saint-Martin-Sepert
+19230,19248,Saint-Pardoux-Corbier
+19282,19123,Venarsal
+21073,21272,Bierre-lès-Semur
+21213,21452,Crimolois
+21318,21327,Ivry-en-Montagne
+21486,21352,Pluvault
+21507,21183,Premières
+21513,21178,Quemigny-Poisot
+21551,21084,Saint-Germain-Source-Seine
+21621,21623,Tart-l'Abbaye
+21658,21195,Vauchignon
+22007,22055,Binic
+22027,22241,Le Cambout
+22038,22206,Châtelaudren
+22043,22241,Coëtlogon
+22051,22084,Dolo
+22058,22183,La Ferrière
+22066,22046,Le Gouray
+22078,22264,Hengoat
+22080,22203,L'Hermitage-Lorge
+22100,22219,Langast
+22102,22046,Langourla
+22123,22050,Léhon
+22151,22093,Meslin
+22154,22093,Morieux
+22167,22107,Perret
+22173,22093,Planguenoual
+22191,22046,Plessala
+22192,22209,Plessix-Balisson
+22200,22237,Pléven
+22247,22264,Pommerit-Jaudy
+22253,22264,Pouldouran
+22290,22107,Saint-Gelven
+22292,22046,Saint-Gilles-du-Mené
+22297,22046,Saint-Gouéno
+22298,22158,Saint-Guen
+22303,22046,Saint-Jacut-du-Mené
+22309,22147,Saint-Launeuc
+22357,22209,Trégon
+22367,22251,Tréméloir
+23023,23149,Blaudeix
+23121,23109,Malval
+23126,23189,Masbaraud-Mérignat
+23161,23149,Rimondeix
+23231,23192,Saint-Pierre-de-Fursac
+24013,24053,Atur
+24033,24253,Beaussac
+24041,24087,Bézenac
+24044,24026,Blis-et-Born
+24047,24147,La Boissière-d'Ans
+24065,24312,Breuilh
+24079,24064,Cantillac
+24089,24325,Cazoulès
+24092,24362,Cendrieux
+24093,24554,Cercles
+24099,24253,Champeaux-et-la-Chapelle-Pommier
+24103,24026,Le Change
+24118,24316,Chenaud
+24127,24364,Coly
+24166,24026,Eyliac
+24170,24064,Eyvirat
+24178,24490,Festalemps
+24181,24534,Flaugeac
+24198,24064,La Gonterie-Boulouneix
+24203,24253,Les Graulges
+24204,24117,Grèzes
+24219,24028,Labouquerie
+24233,24259,Laveyssière
+24235,24253,Léguillac-de-Cercles
+24239,24540,Ligueux
+24249,24172,Manaurie
+24258,24312,Marsaneix
+24270,24026,Milhac-d'Auberoche
+24283,24253,Monsec
+24298,24142,Mouzens
+24310,24028,Nojals-et-Clotte
+24314,24325,Orliaguet
+24333,24216,Ponteyraud
+24343,24376,Puymangou
+24344,24253,Puyrenier
+24363,24035,Saint-Amand-de-Belvès
+24368,24490,Saint-Antoine-Cumond
+24369,24026,Saint-Antoine-d'Auberoche
+24389,24172,Saint-Cirq
+24391,24064,Saint-Crépin-de-Richemont
+24402,24423,Sainte-Eulalie-d'Eymet
+24427,24259,Saint-Jean-d'Eyraud
+24430,24064,Saint-Julien-de-Bourdeilles
+24431,24259,Saint-Julien-de-Crempse
+24433,24423,Saint-Julien-d'Eymet
+24435,24362,Saint-Laurent-des-Bâtons
+24439,24053,Saint-Laurent-sur-Manoire
+24447,24053,Sainte-Marie-de-Chignac
+24475,24147,Saint-Pantaly-d'Ans
+24497,24028,Sainte-Sabine-Born
+24503,24253,Saint-Sulpice-de-Mareuil
+24530,24064,Sencenac-Puy-de-Fourches
+24561,24064,Valeuil
+24579,24253,Vieux-Mareuil
+25027,25245,Arguel
+25028,25424,Athose
+25034,25035,Auxon-Dessous
+25076,25434,Bonnevaux-le-Prieuré
+25123,25222,Charbonnières-les-Sapins
+25128,25424,Chasnans
+25134,25185,Châtillon-sur-Lison
+25137,25368,Chaudefontaine
+25140,25156,Chaux-lès-Clerval
+25250,25558,Foucherans
+25282,25060,Goux-les-Usiers
+25297,25364,Le Gratteris
+25302,25424,Hautepierre-le-Châtelet
+25303,25390,Hauterive-la-Fresse
+25319,25334,Labergement-du-Navois
+25347,25390,La Longeville
+25398,25390,Montflovin
+25399,25460,Montfort
+25480,25424,Rantechaux
+25509,25438,Routelle
+25530,25529,Sancey-le-Long
+25531,25156,Santoche
+25533,25223,Saraz
+25549,25060,Sombacour
+25576,25575,Vaire-le-Petit
+25585,25424,Vanclans
+25587,25078,Vauchamps
+25593,25147,Vaux-les-Prés
+25610,25222,Verrières-du-Grosbois
+25620,25390,Ville-du-Pont
+25628,25375,Villers-sous-Montrond
+26158,26091,Laux-Montaux
+26184,26210,Miribel
+26187,26001,Molières-Glandaz
+26219,26216,Mureils
+26297,26210,Saint-Bonnet-de-Valclérieux
+26354,26086,Treschenu-Creyers
+26366,26179,Veaunes
+26371,26289,Véronne
+27007,27049,Ajou
+27024,27198,Le Roncenay-Authenay
+27041,27049,La Barre-en-Ouche
+27058,27676,Les Trois Lacs
+27060,27213,Berthenonville
+27084,27105,Bosc-Bénard-Commin
+27088,27049,Bosc-Renoult-en-Ouche
+27092,27062,Bosguérard-de-Marcouville
+27093,27090,Bosnormand
+27121,27213,Bus-Saint-Rémy
+27122,27213,Cahaignes
+27128,27213,Cantiers
+27131,27425,Carsix
+27143,27685,Champignolles
+27145,27157,Chanteloup
+27150,27554,La Chapelle-Réanville
+27159,27112,Cintray
+27160,27213,Civières
+27166,27198,Condé-sur-Iton
+27172,27032,Corneuil
+27175,27070,Corny
+27195,27578,Dame-Marie
+27197,27213,Dampsmesnil
+27211,27191,Écardenville-sur-Eure
+27221,27049,Épinay
+27223,27085,Épreville-en-Roumois
+27225,27157,Les Essarts
+27244,27085,Flancourt-Catelon
+27250,27191,Fontaine-Heudebourg
+27253,27425,Fontaine-la-Soret
+27255,27213,Fontenay-en-Vexin
+27257,27213,Forêt-la-Folie
+27262,27213,Fourges
+27264,27213,Fours-en-Vexin
+27265,27679,Francheville
+27268,27447,Le Fresne
+27270,27070,Fresne-l'Archevêque
+27274,27294,Gaillardbois-Cressenville
+27283,27049,Gisay-la-Coudre
+27292,27049,Gouttières
+27293,27198,Gouville
+27296,27049,Granchain
+27297,27198,Grandvilliers
+27303,27565,Guernanville
+27305,27112,La Guéroulde
+27308,27213,Guitry
+27344,27062,Houlbec-près-le-Gros-Theil
+27356,27049,Jonquerets-de-Livet
+27362,27049,Landepéreuse
+27387,27198,Manthelon
+27402,27447,Le Mesnil-Hardray
+27416,27198,Buis-sur-Damville
+27449,27213,Panilleuse
+27452,27425,Perriers-la-Campagne
+27484,27277,Quessigny
+27491,27198,Roman
+27499,27049,La Roussière
+27503,27198,Le Sacq
+27506,27011,Saint-Amand-des-Hautes-Terres
+27510,27448,Saint-Aquilin-de-Pacy
+27513,27049,Saint-Aubin-des-Hayes
+27515,27049,Saint-Aubin-le-Guichard
+27519,27022,Sainte-Barbe-sur-Gaillon
+27523,27516,Saint-Clair-d'Arcey
+27526,27107,Sainte-Croix-sur-Aizier
+27532,27157,Saint-Denis-du-Béhélan
+27549,27467,Saint-Germain-Village
+27551,27541,Saint-Jean-de-la-Léqueraye
+27566,27049,Sainte-Marguerite-en-Ouche
+27573,27578,Saint-Nicolas-d'Attez
+27574,27302,Saint-Nicolas-du-Bosc
+27581,27263,Saint-Ouen-des-Champs
+27588,27554,Saint-Pierre-d'Autils
+27596,27049,Saint-Pierre-du-Mesnil
+27600,27516,Saint-Quentin-des-Isles
+27607,27263,Saint-Thurien
+27626,27089,Theillement
+27628,27049,Thevray
+27634,27032,Thomer-la-Sôgne
+27636,27638,Le Thuit-Anger
+27637,27105,Thuit-Hébert
+27639,27638,Le Thuit-Simer
+27642,27290,Le Tilleul-Othon
+27647,27676,Tosny
+27648,27412,Tostes
+27651,27471,Tournedos-sur-Seine
+27651,27701,Tournedos-sur-Seine
+27653,27213,Tourny
+27657,27089,Touville
+27687,27022,Vieux-Villez
+27688,27693,Villalet
+28002,28199,Allaines-Mervilliers
+28017,28103,Autheuil
+28020,28406,Baignolet
+28025,28319,Barmainville
+28042,28015,Bleury
+28044,28012,Boisgasson
+28063,28236,Brunelles
+28066,28127,Bullou
+28069,28185,Champagne
+28083,28103,Charray
+28093,28012,Châtillon-en-Dunois
+28101,28330,Civry
+28112,28236,Coudreceau
+28115,28012,Courtalain
+28133,28103,Douy
+28145,28406,Fains-la-Folie
+28150,28103,La Ferté-Villeneuil
+28165,28331,Frétigny
+28179,28406,Germignonville
+28204,28012,Langey
+28205,28334,Lanneray
+28224,28330,Lutz-en-Dunois
+28241,28103,Le Mée
+28250,28127,Mézières-au-Perche
+28258,28422,Montainville
+28262,28103,Montigny-le-Gannelon
+28276,28319,Neuvy-en-Beauce
+28288,28183,Orlu
+28295,28330,Ozoir-le-Breuil
+28297,28383,Pézy
+28311,28199,Le Puiset
+28318,28103,Romilly-sur-Aigre
+28320,28422,Rouvray-Saint-Florentin
+28340,28103,Saint-Hilaire-sur-Yerre
+28356,28012,Saint-Pellerin
+28361,28015,Bleury-Saint-Symphorien
+28376,28018,Soizé
+28402,28254,Vérigny
+28412,28406,Villeau
+28416,28422,Villeneuve-Saint-Nicolas
+29052,29003,Esquibien
+29127,29266,Loc-Eguiner-Saint-Thégonnec
+29129,29227,Locmaria-Berrien
+29149,29076,Milizac
+29203,29021,Plounéour-Trez
+29219,29199,Le Ponthou
+30094,30329,Corbès
+30157,30052,Mars
+30190,30339,Notre-Dame-de-la-Rouvière
+31298,31471,Lez
+31307,31412,Lunax
+31438,31277,Pradère-les-Bourguets
+32067,32365,Cabas-Loumassès
+32074,32344,Cannet
+32168,32079,Labarrère
+32260,32365,Monbardon
+32413,32365,Sarcos
+33091,33268,Cantenac
+33092,33008,Cantois
+33107,33106,Castillon-de-Castets
+33267,33380,Marcillac
+33338,33055,Prignac-en-Médoc
+33371,33018,Saint-Antoine
+33409,33008,Saint-Genis-du-Bois
+33495,33018,Salignac
+34093,34144,Dio-et-Valquières
+34330,34246,Vérargues
+35011,35292,Baillé
+35048,35168,Campel
+35053,35220,Chancé
+35083,35191,Coglès
+35100,35163,Dompierre-du-Chemin
+35112,35062,Fleurigné
+35113,35004,La Fontenelle
+35129,35176,Guipry
+35147,35308,Lanhélin
+35158,35060,Le Lou-du-Lac
+35209,35069,Ossé
+35254,35069,Saint-Aubin-du-Pavail
+35267,35257,Saint-Étienne-en-Coglès
+35269,35282,Saint-Georges-de-Chesné
+35293,35282,Saint-Marc-sur-Couesnon
+35301,35184,Saint-M'Hervon
+35303,35004,Saint-Ouen-la-Rouërie
+35323,35191,La Selle-en-Coglès
+35341,35004,Tremblay
+35344,35308,Tressé
+35348,35282,Vendel
+36072,36244,Faverolles-en-Berry
+36151,36229,Parpeçay
+36183,36229,Sainte-Cécile
+36201,36093,Saint-Martin-de-Lamps
+36206,36093,Saint-Pierre-de-Lamps
+36245,36202,Villers-les-Ormes
+37102,37123,Les Essards
+37120,37232,Ingrandes-de-Touraine
+37135,37021,Louestault
+37209,37254,Saint-Bauld
+37227,37232,Saint-Michel-sur-Loire
+38014,38297,Arandon
+38016,38479,Arzay
+38021,38225,Autrans
+38024,38152,Badinières
+38025,38284,Balbins
+38028,38001,La Bâtie-Divisin
+38121,38479,Commelle
+38125,38456,Cordéac
+38145,38359,Dionay
+38165,38001,Fitilieu
+38262,38439,Morêtel-de-Mailles
+38274,38479,Nantoin
+38293,38560,Panissage
+38302,38073,Le Périer
+38305,38292,Le Pin
+38306,38163,Pinsot
+38312,38407,Pommiers-la-Placette
+38367,38395,Saint-Bernard
+38435,38395,Saint-Pancrasse
+38534,38253,Vénosc
+38541,38022,Veyrins-Thuellin
+39023,39378,L'Aubépin
+39036,39209,La Balme-d'Épy
+39064,39576,Bonnaud
+39069,39485,Bourcia
+39075,39199,Bréry
+39089,39137,Cézia
+39113,39339,Chassal
+39115,39258,Château-des-Prés
+39123,39290,Chatonnay
+39135,39378,Chazelles
+39148,39016,Chisséria
+39158,39530,Coisia
+39161,39331,Communailles-en-Montagne
+39186,39491,Cuttura
+39195,39273,Dessia
+39213,39329,Esserval-Combe
+39215,39021,Essia
+39224,39290,Fétigny
+39226,39209,Florentia
+39243,39577,Froideville
+39260,39177,Granges-sur-Baume
+39264,39576,Grusse
+39287,39137,Lavans-sur-Valouse
+39294,39368,Lézat
+39303,39485,Louvenne
+39309,39537,Mallerey
+39332,39177,Mirebel
+39340,39329,Molpré
+39341,39510,Les Molunes
+39347,39273,Montagna-le-Templier
+39371,39368,La Mouille
+39382,39209,Nantey
+39395,39043,Orbagna
+39414,39190,Le Petit-Mercey
+39414,39302,Le Petit-Mercey
+39417,39130,Les Piards
+39438,39286,Ponthoux
+39440,39286,Pratz
+39442,39130,Prénovel
+39474,39576,Sainte-Agnès
+39482,39017,Saint-Germain-lès-Arlay
+39483,39137,Saint-Hymetière
+39484,39378,Saint-Jean-d'Étreux
+39488,39021,Saint-Laurent-la-Roche
+39506,39290,Savigna
+39509,39209,Senaud
+39524,39367,Tancua
+39542,39583,Valfin-sur-Valouse
+39544,39021,Varessia
+39548,39434,Vaux-sur-Poligny
+39549,39576,Vercia
+39562,39130,Villard-sur-Bienne
+39564,39485,Villechantria
+39566,39018,Villeneuve-lès-Charnod
+40009,40197,Arjuzanx
+40048,40243,Boos
+40107,40197,Garrosse
+40302,40197,Sindères
+41005,41248,Arville
+41011,41171,Baigneaux
+41015,41171,Beauvilliers
+41023,41151,Bourré
+41033,41142,Chambon-sur-Cisse
+41056,41173,La Colombe
+41064,41055,Coulanges
+41082,41059,Feings
+41092,41059,Fougères-sur-Bièvre
+41133,41173,Membrolles
+41165,41248,Oigny
+41169,41142,Orchaise
+41170,41059,Ouchamps
+41183,41173,Prénouvellon
+41197,41248,Saint-Agil
+41202,41248,Saint-Avit
+41210,41171,Sainte-Gemmes
+41240,41055,Seillac
+41244,41173,Semerville
+41257,41059,Thenay
+41263,41070,Tréhet
+41264,41173,Tripleville
+41270,41173,Verdes
+41272,41167,Veuves
+42004,42268,Amions
+42072,42217,La Côte-en-Couzan
+42082,42268,Dancé
+42109,42084,L'Hôpital-sous-Rochefort
+42114,42039,Jeansagnière
+42252,42084,Saint-Laurent-Rochefort
+42291,42245,Saint-Thurin
+43081,43245,Croisances
+43176,43221,Saint-Didier-d'Allier
+43255,43090,Vazeilles-près-Saugues
+44004,44163,Anetz
+44008,44029,Barbechat
+44011,44213,Belligné
+44017,44180,Bonnœuvre
+44034,44213,La Chapelle-Saint-Sauveur
+44040,44005,Chéméré
+44059,44021,Fresnay-en-Retz
+44060,49160,Le Fresne-sur-Loire
+44093,44180,Maumusson
+44147,44213,La Rouxière
+44160,44003,Saint-Géréon
+44181,44087,Saint-Même-le-Tenu
+44191,44180,Saint-Sulpice-des-Landes
+44219,44180,Vritz
+45057,45191,Labrosse
+45106,45191,Coudray
+45190,45191,Mainvilliers
+45192,45191,Manchecourt
+45211,45129,Montcorbon
+45221,45191,Nangeville
+45236,45191,Orveau-Bellesauve
+45267,45051,Saint-Aignan-des-Gués
+45287,45307,Saint-Loup-de-Gonois
+46014,46263,Bagat-en-Quercy
+46019,46138,Beaumat
+46025,46201,Belmontet
+46048,46311,Calviac
+46067,46232,Cazillac
+46071,46311,Comiac
+46077,46156,Cours
+46099,46033,Fargues
+46110,46138,Fontanes-du-Causse
+46141,46311,Lacam-d'Ourcet
+46150,46311,Lamativie
+46158,46262,Lascabanes
+46166,46201,Lebreil
+46217,46172,Pern
+46248,46063,Sainte-Alauzie
+46261,46201,Sainte-Croix
+46274,46262,Saint-Laurent-Lolmie
+46275,46252,Saint-Martin-de-Vers
+46278,46033,Saint-Matré
+46285,46263,Saint-Pantaléon
+46287,46103,Saint-Paul-de-Loubressac
+46291,46138,Saint-Sauveur-la-Vallée
+46298,46083,Sarrazac
+46300,46033,Saux
+46325,46138,Vaillac
+46326,46201,Valprionde
+46327,46156,Valroufié
+46331,46268,Vers
+48014,48027,Bagnols-les-Bains
+48022,48050,Bédouès
+48023,48027,Belvezet
+48033,48017,Canilhac
+48040,48027,Chasseradès
+48047,48009,La Chaze-de-Peyre
+48049,48099,Chirac
+48057,48127,Estables
+48060,48009,Fau-de-Peyre
+48062,48105,Fontanes
+48066,48116,Fraissinet-de-Lozère
+48076,48009,Javols
+48078,48126,Lachamp
+48084,48139,Laval-Atger
+48093,48027,Mas-d'Orcières
+48101,48146,Montbrun
+48120,48087,Prinsuéjols
+48122,48146,Quézac
+48125,48094,Le Recoux
+48133,48127,Saint-Amans
+48134,48152,Saint-Andéol-de-Clerguemort
+48142,48009,Sainte-Colombe-de-Peyre
+48154,48094,Saint-Georges-de-Lévéjac
+48162,48166,Saint-Julien-d'Arpaon
+48164,48027,Saint-Julien-du-Tournel
+48172,48116,Saint-Maurice-de-Ventalon
+48180,48094,Saint-Rome-de-Dolan
+48183,48009,Saint-Sauveur-de-Peyre
+48184,48038,Saint-Symphorien
+48186,48061,La Salle-Prunet
+48189,48127,Servières
+48195,48094,Les Vignes
+48197,48127,La Villedieu
+49001,49050,Les Alleuds
+49004,49307,Andard
+49005,49176,Andigné
+49006,49023,Andrezé
+49013,49228,Auverse
+49014,49331,Aviré
+49019,49307,Bauné
+49024,49244,Beausse
+49025,49163,Beauvau
+49031,49018,Bocé
+49032,49307,La Bohalle
+49033,49218,La Boissière-sur-Èvre
+49034,49244,Botz-en-Mauges
+49037,49331,Le Bourg-d'Iré
+49039,49244,Bourgneuf-en-Mauges
+49040,49126,Bouzillé
+49042,49307,Brain-sur-l'Authion
+49043,49367,Brain-sur-Longuenée
+49044,49228,Breil
+49046,49060,Brézé
+49047,49125,Brigné
+49049,49138,Brion
+49051,49080,Brissarthe
+49052,49228,Broc
+49059,49373,Les Cerqueux-sous-Passavant
+49062,49228,Chalonnes-sous-le-Lude
+49065,49080,Les Hauts d'Anjou
+49066,49345,Champ-sur-Layon
+49069,49126,Orée d'Anjou
+49071,49092,Chanzeaux
+49072,49023,La Chapelle-du-Genêt
+49073,49248,La Chapelle-Hullin
+49074,49092,La Chapelle-Rousselin
+49075,49244,La Chapelle-Saint-Florent
+49077,49331,La Chapelle-sur-Oudon
+49078,49050,Charcé-Saint-Ellier-sur-Aubance
+49079,49018,Chartrené
+49081,49331,Châtelais
+49083,49218,Chaudron-en-Mauges
+49084,49163,Chaumont-d'Anjou
+49085,49218,La Chaussaire
+49087,49228,Chavaignes
+49088,49248,Chazé-Henry
+49091,49050,Chemellier
+49093,49220,Chemiré-sur-Sarthe
+49094,49261,Chênehutte-Trèves-Cunault
+49095,49067,Chenillé-Changé
+49096,49080,Cherré
+49097,49018,Cheviré-le-Rouge
+49098,49228,Chigné
+49101,49018,Clefs-Val d'Anjou
+49103,49248,Combrée
+49104,49125,Concourson-sur-Layon
+49105,49080,Contigné
+49106,49307,Corné
+49108,49183,La Cornuaille
+49111,49092,Cossé-d'Anjou
+49115,49050,Coutures
+49116,49018,Cuon
+49117,49307,La Daguenière
+49119,49220,Daumeray
+49122,49228,Dénezé-sous-le-Lude
+49128,49018,Échemiré
+49133,49345,Faveraye-Mâchelles
+49134,49345,Faye-d'Anjou
+49136,49331,La Ferrière-de-Flée
+49137,49218,Le Fief-Sauvin
+49139,49194,Fontaine-Milon
+49141,49125,Forges
+49142,49373,La Fosse-de-Tigné
+49143,49018,Fougeré
+49144,44180,Freigné
+49145,49218,Le Fuilet
+49147,49021,Gée
+49148,49367,Gené
+49149,49261,Gennes-Val de Loire
+49150,49228,Genneteil
+49151,49023,Gesté
+49153,49092,Valanjou
+49154,49261,Grézillé
+49156,49248,Grugé-l'Hôpital
+49157,49018,Le Guédeniau
+49158,49331,L'Hôtellerie-de-Flée
+49159,49174,Huillé
+49162,49023,Jallais
+49165,49023,La Jubaudière
+49169,49092,La Jumellière
+49172,49126,Landemont
+49173,49228,Lasse
+49175,49228,Linières-Bouton
+49177,49126,Liré
+49179,49301,Le Longeron
+49181,49003,Louerre
+49184,49331,Louvaines
+49185,49163,Lué-en-Baugeois
+49186,49050,Luigné
+49187,49331,Marans
+49189,49080,Marigné
+49190,49244,Le Marillais
+49191,49086,Martigné-Briand
+49196,49200,La Meignanne
+49197,49228,Meigné-le-Vicomte
+49198,49125,Meigné
+49199,49092,Melay
+49202,49228,Méon
+49204,49244,Le Mesnil-en-Vallée
+49206,49301,Montfaucon-Montigné
+49207,49125,Montfort
+49208,49331,Montguillon
+49210,49301,Montigné-sur-Moine
+49212,49244,Montjean-sur-Loire
+49213,49018,Montpollin
+49225,49092,Neuvy-en-Mauges
+49226,49248,Noëllet
+49227,49086,Notre-Dame-d'Allençon
+49229,49331,Noyant-la-Gravoyère
+49230,49003,Noyant-la-Plaine
+49232,49373,Nueil-sur-Layon
+49233,49331,Nyoiseau
+49234,49228,Parçay-les-Pins
+49238,49323,Pellouailles-les-Vignes
+49239,49023,Le Pin-en-Mauges
+49242,49200,Le Plessis-Macé
+49243,49023,La Poitevinière
+49245,49018,Pontigné
+49249,49367,La Pouëze
+49250,49248,La Prévière
+49251,49200,Pruillé
+49252,49218,Le Puiset-Doré
+49254,49080,Querré
+49256,49345,Rablay-sur-Layon
+49258,49301,La Renaudière
+49263,49301,Roussay
+49264,49301,Saint-André-de-la-Marche
+49265,49292,Saint-Aubin-de-Luigné
+49268,49092,Sainte-Christine
+49270,49126,Saint-Christophe-la-Couperie
+49273,49301,Saint-Crespin-sur-Moine
+49274,49060,Saint-Cyr-en-Bourg
+49276,49244,Saint-Florent-le-Vieil
+49277,49331,Sainte-Gemmes-d'Andigné
+49279,49261,Saint-Georges-des-Sept-Voies
+49280,49138,Saint-Georges-du-Bois
+49281,49092,Saint-Georges-des-Gardes
+49282,49125,Saint-Georges-sur-Layon
+49285,49301,Saint-Germain-sur-Moine
+49289,49298,Saint-Jean-de-Linières
+49290,49167,Saint-Jean-des-Mauvrets
+49295,49244,Saint-Laurent-de-la-Plaine
+49296,49126,Saint-Laurent-des-Autels
+49297,49244,Saint-Laurent-du-Mottay
+49300,49092,Saint-Lézin
+49303,49018,Saint-Martin-d'Arcé
+49304,49261,Saint-Martin-de-la-Place
+49305,49331,Saint-Martin-du-Bois
+49309,49248,Saint-Michel-et-Chanveaux
+49312,49023,Saint-Philbert-en-Mauges
+49313,49218,Saint-Pierre-Montlimart
+49314,49218,Saint-Quentin-en-Mauges
+49315,49018,Saint-Quentin-lès-Beaurepaire
+49316,49218,Saint-Rémy-en-Mauges
+49317,49050,Saint-Rémy-la-Varenne
+49318,49050,Saint-Saturnin-sur-Loire
+49319,49331,Saint-Sauveur-de-Flée
+49320,49126,Saint-Sauveur-de-Landemont
+49321,49160,Saint-Sigismond
+49322,49029,Saint-Sulpice
+49324,49218,La Salle-et-Chapelle-Aubry
+49325,49092,La Salle-de-Vihiers
+49327,49050,Saulgé-l'Hôpital
+49335,49080,Sœurdres
+49337,49377,Soucelles
+49342,49373,Tancoigné
+49346,49261,Le Thoureil
+49348,49373,Tigné
+49349,49301,Tillières
+49350,49301,Torfou
+49351,49092,La Tourlandry
+49354,49248,Le Tremblay
+49356,49373,Trémont
+49360,49126,La Varenne
+49363,49050,Vauchrétien
+49365,49125,Les Verchers-sur-Layon
+49366,49248,Vergonnes
+49372,49018,Le Vieil-Baugé
+49375,49023,Villedieu-la-Blouère
+49376,49183,Villemoisan
+49380,49018,Vaulandry
+50001,50041,Acqueville
+50005,50400,Amfreville
+50007,50550,Ancteville
+50009,50565,Angey
+50010,50099,Angoville-au-Plain
+50012,50267,Angoville-sur-Ay
+50014,50215,Anneville-sur-Mer
+50015,50272,Annoville
+50018,50487,Argouges
+50020,50041,Auderville
+50035,50236,Baudreville
+50035,50528,Baudreville
+50037,50260,La Bazoge
+50043,50260,Bellefontaine
+50051,50523,Beuzeville-au-Plain
+50056,50359,Bion
+50057,50041,Biville
+50061,50215,Boisroger
+50063,50236,Bolleville
+50063,50528,Bolleville
+50071,50535,Braffais
+50073,50041,Branville-Hague
+50075,50601,Brectouville
+50080,50099,Brévands
+50089,50099,Brucheville
+50100,50487,Carnet
+50103,50523,Carquebut
+50107,50099,Catz
+50114,50115,Les Chambres
+50116,50565,Champcey
+50119,50431,Les Champs-de-Losque
+50123,50239,La Chapelle-en-Juger
+50125,50260,Chasseguey
+50127,50523,Chef-du-Pont
+50128,50393,Le Chefresne
+50131,50260,Chérencé-le-Roussel
+50132,50168,Les Chéris
+50133,50391,Chèvreville
+50134,50363,Chevry
+50136,50273,Coigny
+50140,50419,Contrières
+50153,50400,Cretteville
+50154,50487,La Croix-Avranchin
+50160,50097,Denneville
+50160,50412,Denneville
+50163,50041,Digulleville
+50170,50523,Écoquenéauville
+50170,50609,Écoquenéauville
+50171,50041,Éculleville
+50173,50129,Équeurdreville-Hainneville
+50179,50591,Ferrières
+50180,50592,Fervaches
+50187,50041,Flottemanville-Hague
+50189,50436,Fontenay
+50191,50523,Foucarville
+50202,50601,Giéville
+50203,50129,La Glacerie
+50204,50236,Glatigny
+50206,50597,La Gohannière
+50211,50142,Gouberville
+50212,50400,Gourbesville
+50213,50546,Gourfaleur
+50220,50041,Gréville-Hague
+50223,50419,Guéhébert
+50224,50601,Guilberville
+50242,50041,Herqueville
+50244,50419,Hérenguerville
+50245,50591,Heussé
+50248,50409,Le Hommet-d'Arthenay
+50249,50099,Houesville
+50250,50400,Houtteville
+50254,50591,Husson
+50255,50419,Hyenville
+50257,50041,Jobourg
+50280,50292,Lozon
+50284,50410,Macey
+50287,50546,La Mancellière-sur-Vire
+50293,50391,Martigny
+50301,50197,Le Mesnil-Amand
+50303,50216,Le Mesnil-Angot
+50308,50550,Le Mesnilbus
+50313,50546,Le Mesnil-Herman
+50316,50363,Le Mesnil-Opac
+50318,50260,Le Mesnil-Rainfray
+50319,50139,Le Mesnil-Raoult
+50320,50197,Le Mesnil-Rogues
+50323,50260,Le Mesnil-Tôve
+50325,50431,Le Mesnil-Vigot
+50329,50391,Milly
+50330,50236,Mobecq
+50333,50400,Les Moitiers-en-Bauptois
+50337,50487,Montanel
+50339,50388,Montchaton
+50343,50236,Montgardon
+50348,50099,Montmartin-en-Graignes
+50354,50215,Montsurvent
+50355,50565,Montviron
+50358,50417,Morsalines
+50375,50142,Néville-sur-Mer
+50380,50492,Notre-Dame-d'Elle
+50381,50359,Notre-Dame-du-Touchet
+50383,50129,Octeville
+50385,50041,Omonville-la-Petite
+50386,50041,Omonville-la-Rogue
+50396,50082,Les Perques
+50404,50444,Placy-Montaigu
+50406,50535,Plomb
+50414,50492,Précorbin
+50415,50273,Prétot-Sainte-Suzanne
+50416,50129,Querqueville
+50418,50082,Quettetot
+50427,50523,Ravenoville
+50432,50142,Réthoville
+50434,50565,La Rochelle-Normande
+50438,50550,La Ronde-Haye
+50440,50639,Rouffigny
+50441,50492,Rouxeville
+50449,50550,Saint-Aubin-du-Perron
+50458,50099,Saint-Côme-du-Mont
+50460,50041,Sainte-Croix-Hague
+50465,50095,Saint-Ébremond-de-Bonfossé
+50470,50564,Saint-Georges-de-Bohon
+50477,50041,Saint-Germain-des-Vaux
+50485,50099,Saint-Hilaire-Petitville
+50494,50359,Saint-Jean-du-Corail
+50497,50273,Saint-Jores
+50503,50412,Saint-Lô-d'Ourville
+50508,50591,Sainte-Marie-du-Bois
+50515,50484,Saint-Martin-de-Landelles
+50516,50025,Saint-Martin-des-Champs
+50520,50082,Saint-Martin-le-Hébert
+50524,50550,Saint-Michel-de-la-Pierre
+50534,50099,Saint-Pellerin
+50544,50236,Saint-Rémy-des-Landes
+50545,50546,Saint-Romphaire
+50557,50090,Saint-Symphorien-des-Monts
+50558,50236,Saint-Symphorien-le-Valois
+50573,50215,Servigny
+50581,50546,Soulles
+50583,50197,Sourdeval-les-Bois
+50586,50236,Surville
+50595,50209,Le Theil
+50600,50041,Tonneville
+50602,50129,Tourlaville
+50605,50419,Trelly
+50608,50139,Troisgots
+50611,50041,Urville-Nacqueville
+50614,50082,Le Valdécie
+50620,50041,Vasteville
+50622,50550,Vaudrimesnil
+50623,50041,Vauville
+50625,50582,Vengeons
+50627,50487,Vergoncey
+50630,50410,Vessey
+50631,50099,Les Veys
+50635,50492,Vidouville
+50636,50099,Vierville
+50638,50359,Villechien
+50640,50487,Villiers-le-Pré
+50642,50400,Vindefontaine
+50644,50484,Virey
+50646,50082,Le Vrétot
+51063,51457,Binson-et-Orquigny
+51064,51030,Bisseuil
+51205,51485,Dampierre-au-Temple
+51261,51075,Fresne-lès-Reims
+51271,51612,Gionges
+51331,51564,Louvois
+51347,51030,Mareuil-sur-Ay
+51411,51612,Oger
+51637,51457,Villers-sous-Châtillon
+51651,51612,Voipreux
+52036,52449,Balesmes-sur-Marne
+52180,52411,Droyes
+52225,52064,Goncourt
+52239,52529,Heuilley-Cotton
+52262,52140,Lamothe-en-Blaisy
+52293,52411,Longeville-sur-la-Laines
+52296,52411,Louze
+52340,52405,Montsaugeon
+52351,52064,Nijon
+52379,52187,Pautaines-Augeville
+52427,52266,Robert-Magny
+52427,52331,Robert-Magny
+52509,52405,Vaux-sous-Aubigny
+53004,53124,Ampoigné
+53006,53029,Argenton-Notre-Dame
+53014,53062,Azé
+53032,53228,Blandouet
+53050,53255,Chammes
+53065,53097,Châtres-la-Forêt
+53092,53161,Deux-Évailles
+53095,53017,Épineux-le-Seguin
+53138,53104,Longuefuye
+53159,53161,Montourtier
+53194,53137,Ruillé-le-Gravelais
+53205,53161,Saint-Céneré
+53207,53097,Saint-Christophe-du-Luat
+53215,53062,Saint-Fort
+53231,53029,Saint-Laurent-des-Mortiers
+53239,53249,Saint-Martin-de-Connée
+53241,53029,Saint-Michel-de-Feins
+53244,53161,Saint-Ouën-des-Vallons
+53252,53185,Saint-Samson
+53254,53136,Saint-Sulpice
+53274,53249,Vimarcé
+54341,54099,Mance
+54342,54099,Mancieulles
+54506,54557,Sexey-les-Bois
+55030,55150,Baudignécourt
+55164,55537,Douaumont
+56016,56173,Bieuzy
+56037,56197,La Chapelle-Caro
+56038,56061,La Chapelle-Gaceline
+56049,56213,Croixanvec
+56059,56102,Les Forges
+56064,56061,Glénac
+56138,56165,Monterrein
+56142,56144,Moustoir-Remungol
+56150,56251,Noyalo
+56183,56033,Quelneuc
+56187,56197,Quily
+56192,56144,Remungol
+57184,57021,Dornot
+57432,57148,Maizery
+57523,57482,Ogy
+57585,57439,Ritzing
+57722,57578,Vionville
+58022,58204,Balleray
+58100,58026,Dompierre-sur-Héry
+58167,58026,Michaugues
+59070,59006,Bermeries
+59154,59588,Coudekerque-Village
+59248,59183,Fort-Mardyck
+59355,59350,Lomme
+59404,59260,Les Moëres
+59540,59183,Saint-Pol-sur-Mer
+60018,60088,Anserville
+60038,60256,Bachivillers
+60080,60209,Boissy-le-Bois
+60096,60245,Boutavent
+60246,60088,Fosseuse
+60300,60209,Hardivillers-en-Vexin
+60417,60570,Montherlant
+60453,60196,La Neuville-d'Aumont
+60455,60054,La Neuville-Garnier
+60475,60682,Ognon
+60532,60196,Ressons-l'Abbaye
+60649,60029,Troussures
+60690,60644,Villers-sur-Trie
+61003,61167,Anceins
+61004,61168,Antoigny
+61009,61474,Aubry-en-Exmes
+61016,61491,Autheuil
+61017,61275,Les Authieux-du-Puits
+61019,61474,Avernes-sous-Exmes
+61022,61483,Bagnoles-de-l'Orne
+61025,61211,La Baroche-sous-Lucé
+61027,61153,Batilly
+61031,61486,Beauchêne
+61033,61211,Beaulandais
+61042,61345,Bellou-sur-Huisne
+61045,61491,Bivilliers
+61047,61167,Bocquencé
+61057,61474,Le Bourg-Saint-Léonard
+61058,61007,Bréel
+61059,61491,Bresolettes
+61065,61491,Bubertré
+61073,61007,La Carneille
+61083,61474,Chambois
+61090,61491,Champs
+61106,61339,Chênedouit
+61109,61292,Clairefougère
+61110,61474,La Cochère
+61112,61309,Colonard-Corubert
+61115,61116,Condeau
+61125,61116,Coulonges-les-Sablons
+61127,61153,La Courbe
+61128,61050,Courcerault
+61131,61474,Courménil
+61135,61096,Couterne
+61136,61167,Couvains
+61144,61309,Dancé
+61147,61345,Dorceau
+61154,61196,Eperrais
+61155,61324,L'Épinay-le-Comte
+61157,61474,Exmes
+61161,61474,Fel
+61172,61228,Fontenai-les-Louvets
+61173,61153,Fontenai-sur-Orne
+61174,61339,La Forêt-Auvray
+61175,61341,Forges
+61177,61486,Frênes
+61179,61339,La Fresnaye-au-Sauvage
+61184,61167,Gauville
+61185,61484,Gémages
+61186,61096,Geneslay
+61188,61275,La Genevraie
+61191,61167,Glos-la-Ferrière
+61192,61275,Godisson
+61200,61096,Haleine
+61201,61145,La Haute-Chapelle
+61204,61484,L'Hermitière
+61205,61167,Heugon
+61220,61230,La Lande-sur-Eure
+61223,61486,Larchamp
+61226,61491,Lignerolles
+61231,61228,Longuenoë
+61235,61211,Loré
+61236,61153,Loucé
+61239,61211,Lucé
+61245,61050,Maison-Maugis
+61246,61484,Mâle
+61247,61230,Malétable
+61249,61375,Marcei
+61250,61230,Marchainville
+61253,61081,Marmouillé
+61254,61167,Marnefer
+61270,61339,Ménil-Jean
+61280,61230,Monceaux-au-Perche
+61282,61167,Monnai
+61285,61194,Montgaroult
+61296,61230,Moulicent
+61299,61429,Moussonvilliers
+61305,61230,Neuilly-sur-Eure
+61306,61081,Neuville-près-Sées
+61310,61275,Nonant-le-Pin
+61311,61429,Normandel
+61313,61007,Notre-Dame-du-Rocher
+61315,61474,Omméel
+61318,61196,Origny-le-Butin
+61320,61460,Orville
+61325,61196,La Perrière
+61335,61491,La Poterie-au-Perche
+61337,61309,Préaux-du-Perche
+61338,61491,Prépotin
+61340,61339,Rabodanges
+61343,61491,Randonnai
+61353,61007,Ronfeugerai
+61354,61339,Les Rotours
+61355,61145,Rouellé
+61356,61484,La Rouge
+61359,61484,Saint-Agnan-sur-Erre
+61364,61339,Saint-Aubert-sur-Orne
+61368,61309,Saint-Aubin-des-Grois
+61377,61486,Saint-Cornier-des-Landes
+61378,61339,Sainte-Croix-sur-Orne
+61380,61211,Saint-Denis-de-Villenette
+61383,61228,Saint-Didier-sous-Écouves
+61403,61294,Saint-Hilaire-la-Gérard
+61409,61309,Saint-Jean-de-la-Forêt
+61410,61486,Saint-Jean-des-Bois
+61417,61375,Saint-Loyer-des-Champs
+61428,61463,Saint-Maurice-du-Désert
+61430,61050,Saint-Maurice-sur-Huisne
+61431,61483,Saint-Michel-des-Andaines
+61434,61167,Saint-Nicolas-des-Laitiers
+61437,61196,Saint-Ouen-de-la-Cour
+61441,61153,Saint-Ouen-sur-Maire
+61449,61474,Saint-Pierre-la-Rivière
+61455,61324,Saint-Siméon
+61458,61230,Saint-Victor-de-Réno
+61465,61007,Ségrie-Fontaine
+61468,61194,Sentilly
+61469,61211,Sept-Forges
+61470,61153,Serans
+61471,61196,Sérigny
+61477,61474,Survie
+61478,61007,Taillebois
+61489,61007,Les Tourailles
+61496,61474,Urou-et-Crennes
+61504,61474,Villebadin
+61506,61167,Villers-en-Ouche
+61509,61341,Vingt-Hanaps
+61511,61375,Vrigny
+61513,61486,Yvrandes
+62210,62154,Canteleux
+62226,62691,Clarques
+62294,62295,Enguinegatte
+62431,62471,Herbelles
+62461,62447,Huby-Saint-Leu
+62549,62447,Marconne
+62743,62447,Sainte-Austreberthe
+62807,62757,Tatinghem
+63018,63160,Aulhat-Saint-Privat
+63068,63244,Cellule
+63078,63448,Chaméane
+63127,63335,Creste
+63133,63226,Dallet
+63266,63255,Orsonnette
+63330,63109,Saint-Cirgues-sur-Couze
+64020,64225,Ance
+64541,64300,Urdès
+65027,65282,Armenteule
+65122,65092,Camous
+65188,65192,Gavarnie
+65312,65081,Molère
+65480,65399,Vizos
+67014,67418,Auenheim
+67041,67004,Birkenwald
+67158,67539,Gingsheim
+67207,67539,Hohatzenheim
+67297,67539,Mittelhausen
+67374,67495,Pfettisheim
+67402,67372,Ringeldorf
+67431,67004,Salenthal
+67439,67202,Schaffhouse-sur-Zorn
+67469,67004,Singrist
+67496,67372,Uberach
+67512,67372,La Walck
+67560,67153,Zœbersdorf
+68031,68006,Bernwiller
+68070,68056,Didenheim
+68108,68240,Grentzingen
+68133,68240,Henflingen
+68164,68162,Kientzheim
+68206,68012,Michelbach
+68233,68201,Niederbruck
+68272,68143,Riedwihr
+68310,68162,Sigolsheim
+68314,68219,Soppe-le-Haut
+68319,68320,Spechbach-le-Bas
+69015,69135,Avenas
+69025,69248,Bourg-de-Thizy
+69041,69248,La Chapelle-de-Mardore
+69048,69179,Chassagny
+69073,69157,Dareizé
+69101,69114,Jarnioux
+69128,69248,Mardore
+69129,69248,Marnand
+69144,69208,Nuelles
+69146,69024,Oingt
+69147,69157,Les Olmes
+69150,69135,Ouroux
+69152,69149,Pierre-Bénite
+69158,69066,Pont-Trambouze
+69159,69114,Porte des Pierres Dorées
+69185,69135,Saint-Christophe
+69195,69228,Saint-Didier-sous-Riverie
+69210,69135,Saint-Jacques-des-Arrêts
+69211,69019,Saint-Jean-d'Ardières
+69213,69179,Saint-Jean-de-Touslas
+69221,69255,Saint-Laurent-de-Vaux
+69222,69024,Saint-Laurent-d'Oingt
+69223,69157,Saint-Loup
+69224,69135,Saint-Mamert
+69237,69228,Saint-Sorlin
+69247,69066,Thel
+69251,69135,Trades
+70264,70180,Georfans
+70281,70418,Greucourt
+70345,70489,Miellin
+70375,70491,Motey-sur-Saône
+70475,70245,Saint-Valbert
+70497,70285,Tavey
+70530,70180,Vellechevreux-et-Courbenans
+70551,70418,Vezet
+70557,70152,Villefrancon
+71055,71134,Brandon
+71131,71566,Ciel
+71138,71578,Clux
+71180,71582,Donzy-le-National
+71211,71443,Géanges
+71265,71204,La Loyère
+71288,71582,Massy
+71304,71134,Montagny-sur-Grosne
+71375,71279,Le Rousset
+71492,71042,Saint-Ythaire
+71587,71582,Vitry-lès-Cluny
+72033,72219,Bernay-en-Champagne
+72063,72262,La Chapelle-Gaugain
+72069,72137,Chassé
+72081,72080,Cherreau
+72082,72308,Le Chevain
+72097,72138,Coulombiers
+72108,72025,Cré-sur-Loir
+72116,72189,Dissé-sous-Ballon
+72117,72176,Dissé-sous-le-Lude
+72159,72262,Lavenay
+72162,72137,Lignières-la-Carelle
+72203,72071,Montabon
+72207,72137,Montigny
+72240,72262,Poncé-sur-le-Loir
+72258,72137,Roullée
+72284,72138,Saint-Germain-sur-Sarthe
+72287,72155,Saint-Gervais-en-Belin
+72288,72363,Saint-Hilaire-le-Lierru
+72298,72382,Saint-Mars-de-Locquenay
+72301,72023,Saint-Mars-sous-Ballon
+72304,72128,Sainte-Osmane
+72318,72137,Saint-Rigomer-des-Bois
+72384,72071,Vouvray-sur-Loir
+73002,73212,Aiguebelle
+73038,73150,Bellentre
+73045,73003,Le Bois
+73046,73187,Bonneval
+73056,73290,Bramans
+73062,73010,Cessens
+73080,73135,Le Châtel
+73093,73150,La Côte-d'Aime
+73108,73010,Épersy
+73111,73215,Étable
+73112,73187,Feissons-sur-Isère
+73115,73284,Fontaine-le-Puits
+73118,73151,Francin
+73126,73006,Granier
+73127,73236,Gresin
+73143,73290,Lanslebourg-Mont-Cenis
+73144,73290,Lanslevillard
+73158,73010,Mognard
+73163,73235,Montaimont
+73167,73235,Montgellafrey
+73169,73006,Montgirod
+73198,73227,La Perrière
+73203,73135,Pontamafrey-Montpascal
+73238,73010,Saint-Germain-la-Chambotte
+73239,73010,Saint-Girod
+73244,73257,Saint-Jean-de-Belleville
+73260,73236,Saint-Maurice-de-Rotherens
+73264,73263,Saint-Offenge-Dessus
+73266,73003,Saint-Oyen
+73287,73290,Sollières-Sardières
+73305,73150,Valezan
+73321,73257,Villarlurin
+74011,74010,Annecy-le-Vieux
+74022,74282,Aviernoz
+74084,74167,Cons-Sainte-Colombe
+74093,74010,Cran-Gevrier
+74110,74212,Entremont
+74120,74282,Évires
+74181,74112,Metz-Tessy
+74182,74010,Meythet
+74187,74275,Montmin
+74204,74282,Les Ollières
+74217,74010,Pringy
+74245,74282,Saint-Martin-Bellevue
+74268,74010,Seynod
+74270,74123,Seythenex
+74274,74289,Val-de-Fier
+76027,76618,Assigny
+76031,76476,Auberville-la-Campagne
+76037,76618,Auquemesnil
+76044,76258,Auzouville-Auberbosc
+76073,76618,Belleville-sur-Mer
+76078,76258,Bennetot
+76080,76258,Bermonville
+76081,76618,Berneval-le-Grand
+76089,76289,Betteville
+76098,76618,Biville-sur-Mer
+76127,76146,Bosc-Roger-sur-Buchy
+76137,76618,Bracquemont
+76145,76618,Brunville
+76191,76034,Cressy
+76215,76618,Derchigny
+76248,76146,Estouteville-Écalles
+76267,76289,La Folletière
+76277,76276,Le Fossé
+76301,76618,Glicourt
+76310,76618,Gouchaupre
+76326,76618,Greny
+76337,76618,Guilmécourt
+76358,76455,Le Héron
+76376,76618,Intraville
+76444,76289,Mont-de-l'If
+76496,76618,Penly
+76525,76258,Ricarville
+76607,76258,Sainte-Marguerite-sur-Fauville
+76625,76401,Saint-Nicolas-de-Bliquetuit
+76639,76258,Saint-Pierre-Lavis
+76643,76618,Saint-Quentin-au-Bosc
+76659,76164,Saint-Wandrille-Rançon
+76674,76034,Sévis
+76696,76618,Tocqueville-sur-Eu
+76701,76476,Touffreville-la-Cable
+76704,76618,Tourville-la-Chapelle
+76713,76476,Triquerville
+76729,76041,Veauville-lès-Baons
+76742,76164,Villequier
+77028,77433,Beautheil
+77149,77109,Cucharmoy
+77166,77316,Écuelles
+77170,77316,Épisy
+77299,77316,Montarlot
+77399,77504,Saint-Ange-le-Viel
+77491,77316,Veneux-les-Sablons
+78251,78551,Fourqueux
+78503,78320,Port-Villez
+78524,78158,Rocquencourt
+79004,79185,Aigonnay
+79006,79136,Les Alleuds
+79011,79140,Ardilleux
+79017,79195,Les Aubiers
+79027,79083,La Bataille
+79033,79078,Belleville
+79035,79077,Le Beugnon
+79037,79013,Boësse
+79039,79078,Boisserolles
+79043,79014,Bouillé-Loretz
+79044,79063,Bouillé-Saint-Paul
+79045,79140,Bouin
+79051,79179,Le Breuil-Bernard
+79053,79013,Le Breuil-sous-Argenton
+79054,79196,Brie
+79060,79307,Caunay
+79068,79105,Chantecorps
+79072,79013,La Chapelle-Gaudin
+79075,79179,La Chapelle-Saint-Étienne
+79098,79217,La Couarde
+79099,79013,La Coudre
+79107,79083,Crézières
+79113,79280,Étusson
+79168,79063,Massais
+79171,79329,Mauzé-Thouarsais
+79173,79174,Mazières-sur-Béronne
+79178,79329,Missé
+79180,79307,Montalembert
+79187,79013,Moutiers-sous-Argenton
+79188,79179,Moutiers-sous-Chantemerle
+79199,79174,Paizay-le-Tort
+79205,79307,Pers
+79211,79140,Pioussay
+79212,79307,Pliboux
+79214,79251,Pouffonds
+79219,79334,Priaires
+79222,79179,Pugny
+79240,79185,Sainte-Blandine
+79247,79078,Saint-Étienne-la-Cigogne
+79260,79196,Saint-Jouin-de-Marnes
+79261,79179,Saint-Jouin-de-Milly
+79264,79174,Saint-Léger-de-la-Martinière
+79279,79174,Saint-Martin-lès-Melle
+79282,79061,Saint-Médard
+79292,79329,Sainte-Radegonde
+79305,79013,Sanzay
+79314,79064,Sompt
+79318,79285,Soutiers
+79321,79196,Taizé-Maulais
+79325,79005,Tessonnière
+79327,79185,Thorigné
+79328,79334,Thorigny-sur-le-Mignon
+79330,79083,Tillou
+79333,79013,Ulcot
+79353,79030,Vitré
+79356,79242,Voultegon
+80175,80505,Carnoy
+80209,80625,Contoire
+80370,80369,Frohen-le-Petit
+80389,80442,Grécourt
+80419,80625,Hargicourt
+80447,80621,Hyencourt-le-Grand
+80532,80295,Méricourt-sur-Somme
+80551,80509,Misery
+80594,80485,Neuville-lès-Lœuilly
+80608,80621,Omiécourt
+80761,80485,Tilloy-lès-Conty
+80830,80155,Yaucourt-Bussus
+81091,81062,Ferrières
+81107,81132,Guitalens
+81113,81218,Labastide-Dénat
+81153,81062,Le Margnès
+81155,81026,Marsal
+81226,81233,Ronel
+81241,81233,Saint-Antonin-de-Lacalm
+81260,81233,Saint-Lieux-Lafenasse
+81296,81233,Terre-Clapier
+81301,81233,Le Travet
+85021,85076,La Bernardière
+85027,85146,Boufféré
+85030,85084,Boulogne
+85037,85289,Breuil-Barret
+85041,85292,Cezais
+85043,85213,Chaillé-sous-les-Ormeaux
+85044,85009,Chaix
+85048,85302,Chambretaud
+85052,85152,La Chapelle-Achard
+85053,85289,La Chapelle-aux-Lys
+85060,85194,Château-d'Olonne
+85063,85090,Les Châtelliers-Châteaumur
+85068,85036,La Claye
+85069,85008,Les Clouzeaux
+85091,85080,Fontaines
+85107,85146,La Guyonnière
+85150,85197,Mormaison
+85166,85194,Olonne-sur-Mer
+85168,85162,Oulmes
+85180,85090,La Pommeraie-sur-Sèvre
+85217,85146,Saint-Georges-de-Montaigu
+85219,85154,Saint-Germain-l'Aiguiller
+85224,85146,Saint-Hilaire-de-Loulay
+85233,85223,Saint-Jean-de-Beugné
+85257,85090,Saint-Michel-Mont-Mercure
+85271,85292,Saint-Sulpice-en-Pareds
+85272,85197,Saint-Sulpice-le-Verdon
+85279,85019,Saligny
+85299,85177,Velluire
+85307,85001,La Faute-sur-Mer
+86021,86123,Benassay
+86030,86281,Blaslay
+86043,86082,Ceaux-en-Couhé
+86056,86123,La Chapelle-Montreuil
+86060,86281,Charrais
+86067,86082,Châtillon
+86071,86281,Cheneché
+86146,86115,Marigny-Brizay
+86166,86123,Montreuil-Bonnin
+86188,86082,Payré
+86208,86053,Le Rochereau
+86219,86019,Saint-Cyr
+86231,86247,Saint-Macoux
+86259,86245,Senillé
+86277,86160,Varennes
+86277,86281,Varennes
+86278,86082,Vaux
+87026,87097,Bussière-Boffy
+87055,87028,Darnac
+87136,87028,Saint-Barbant
+87173,87128,Saint-Pardoux
+87184,87128,Saint-Symphorien-sur-Couze
+87196,87028,Thiat
+88018,88218,Aumontzey
+88112,88361,Colroy-la-Grande
+88204,88465,Girmont
+88234,88029,Harsault
+88235,88029,Hautmougey
+88282,88176,Le Magny
+88337,88465,Oncourt
+88392,88475,Rocourt
+88393,88321,Rollainville
+89001,89130,Accolay
+89070,89086,Chambeugle
+89078,89003,Champvallon
+89097,89086,Chêne-Arnoult
+89103,89086,Chevillon
+89107,89411,Chigy
+89109,89197,Cisery
+89138,89086,Dicy
+89174,89405,Fontenailles
+89178,89086,Fontenouilles
+89192,89086,Grandchamp
+89213,89196,Laduz
+89241,89086,Malicorne
+89243,89086,Marchais-Beton
+89260,89405,Molesmes
+89275,89196,Neuilly
+89294,89086,Perreux
+89317,89086,Prunoy
+89330,89441,Sacy
+89340,89420,Sainte-Colombe-sur-Loing
+89343,89086,Saint-Denis-sur-Ouanne
+89356,89334,Saint-Martin-sur-Ocre
+89358,89086,Saint-Martin-sur-Ouanne
+89366,89388,Saint-Romain-le-Preux
+89381,89197,Sceaux
+89421,89197,Trévilly
+89429,89411,Vareilles
+89448,89197,Vignes
+89454,89086,Villefranche
+89457,89196,Villemer
+89473,89003,Villiers-sur-Tholon
+89484,89003,Volgré
+90073,90068,Moval
+91182,91228,Courcouronnes
+91222,91390,Estouches
+93059,93066,Pierrefitte-sur-Seine
+95259,95040,Gadancourt
+95282,95169,Gouzangrez

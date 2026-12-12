@@ -14,11 +14,20 @@ PDF_DIR : Path
     Git-ignored directory holding the downloaded PDFs: the Psycom guides and
     the optional GHU Paris guide.
 COMMUNES_FILE : Path
-    Versioned local copy of the official IDF communes (geo.api.gouv.fr).
+    Versioned local copy of the official communes (geo.api.gouv.fr).
+ANAP_FILE : Path
+    Versioned extract of the ANAP map of the psychiatric sectors of France
+    (one row per commune, written by fetch_anap.py, read by anap_parser.py).
+ANAP_MOVES_FILE : Path
+    Versioned table of the INSEE codes of ANAP_FILE that are no longer
+    communes, with the current commune(s) they became part of (fetch_anap.py).
 WEB_DIR : Path
     The static web app, served or published as is.
 OUT_FILE : Path
     The generated data file of the web app (see datafile.py).
+FRANCE_FILE : Path
+    The generated data file of the other departments (ANAP map), same
+    format, loaded by the app only in the zone "Toute la France".
 """
 
 from pathlib import Path
@@ -26,5 +35,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PDF_DIR = ROOT / "data" / "psycom-guides-sante-mentale"
 COMMUNES_FILE = ROOT / "data" / "geo-api-communes.json"
+ANAP_FILE = ROOT / "data" / "anap-zones.csv"
+ANAP_MOVES_FILE = ROOT / "data" / "anap-insee-moves.csv"
 WEB_DIR = ROOT / "web"
 OUT_FILE = WEB_DIR / "data.jsonl"
+FRANCE_FILE = WEB_DIR / "france.jsonl"
