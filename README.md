@@ -5,12 +5,12 @@ Trouver en quelques secondes le **secteur de psychiatrie** (adulte et enfant) d'
 [![capture de psymap](docs/screenshot.webp)](https://psymap.olicorne.org)
 
 > [!WARNING]
-> Île-de-France (Paris, 77, 78, 91, 92, 93, 94, 95), plus l'Oise (60) et l'Aisne (02) en expérimental. Vérifiez toujours le résultat dans la source.
+> Île-de-France (Paris, 77, 78, 91, 92, 93, 94, 95). Le reste de la France métropolitaine est en expérimental. Vérifiez toujours le résultat dans la source.
 >
-> L'extension au reste de la France est en cours : le choix « Toute la France » (marqué expérimental, jamais choisi par défaut) sous la barre de recherche ajoute les départements déjà couverts hors Île-de-France.
+> Le choix « Toute la France » (marqué expérimental, jamais choisi par défaut) sous la barre de recherche ajoute l'Oise (60) et l'Aisne (02), avec les coordonnées des CMP, et les autres départements de métropole d'après la carte de l'ANAP, qui donne les secteurs de chaque commune et l'établissement désigné, mais pas les CMP ni leurs téléphones.
 
 - **Démo en ligne** : <https://psymap.olicorne.org>
-- **Source des données** : les [guides santé mentale du Psycom](https://www.psycom.org/sorienter/les-guides-sante-mentale/), un par département d'Île-de-France. Pour l'Oise et l'Aisne : l'[arrêté de sectorisation de l'ARS Hauts-de-France n°2023-76](https://www.hauts-de-france.gouv.fr/sites/default/files/contenu/telechargement/113554/849229/file/recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf) (secteur de chaque commune) et l'[annuaire des CMP de la F2RSM Psy](https://www.f2rsmpsy.fr/fichs/32486.pdf) (coordonnées). Chaque résultat renvoie à la bonne page du PDF.
+- **Source des données** : les [guides santé mentale du Psycom](https://www.psycom.org/sorienter/les-guides-sante-mentale/), un par département d'Île-de-France. Pour l'Oise et l'Aisne : l'[arrêté de sectorisation de l'ARS Hauts-de-France n°2023-76](https://www.hauts-de-france.gouv.fr/sites/default/files/contenu/telechargement/113554/849229/file/recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf) (secteur de chaque commune) et l'[annuaire des CMP de la F2RSM Psy](https://www.f2rsmpsy.fr/fichs/32486.pdf) (coordonnées). Pour les autres départements de métropole : la [carte des zones d'intervention en psychiatrie de l'ANAP](https://public.tableau.com/views/CarteZonesInterventionsPsychiatriquesANAP/Zonesintervention) (mise à jour du 30/09/2026). Chaque résultat renvoie à la bonne page du PDF, ou à la carte ANAP filtrée sur la commune concernée.
 - **Auteur** : [Olivier Cornelis](https://olicorne.org). Développé avec [Claude Code](https://claude.com/claude-code). Licence AGPLv3 (voir `LICENSE`).
 
 ## Sommaire
@@ -85,9 +85,14 @@ Les boutons « Adulte et enfant », « Adulte » et « Enfant / ado » restreign
 <details>
 <summary>Zone : Île-de-France ou toute la France (expérimental)</summary>
 
-Par défaut, la recherche porte sur l'Île-de-France. Le choix « Toute la France » ajoute les départements lus dans d'autres sources (l'Oise et l'Aisne pour l'instant). Le choix est gardé d'une visite à l'autre.
+Par défaut, la recherche porte sur l'Île-de-France. Le choix « Toute la France » ajoute les départements lus dans d'autres sources. Le choix est gardé d'une visite à l'autre.
 
-Hors Île-de-France, une commune donne directement ses secteurs adulte et enfant, chacun avec le lien vers sa page de l'arrêté ; il n'y a pas d'index des rues. Les fiches secteur listent les CMP de l'annuaire F2RSM Psy. Le CPOA étant parisien, l'application rappelle d'appeler le 15 en cas d'urgence.
+Hors Île-de-France, une commune donne directement ses secteurs adulte et enfant ; il n'y a pas d'index des rues. Le CPOA étant parisien, l'application rappelle d'appeler le 15 en cas d'urgence.
+
+- **Oise et Aisne** : chaque secteur renvoie à sa page de l'arrêté ARS, et les fiches secteur listent les CMP de l'annuaire F2RSM Psy.
+- **Autres départements** (carte ANAP) : chaque résultat renvoie à la carte ANAP filtrée sur la commune, par exemple <https://public.tableau.com/views/CarteZonesInterventionsPsychiatriquesANAP/Zonesintervention?Code%20INSEE=06088&:showVizHome=no> pour Nice. Une fiche secteur donne seulement l'établissement désigné : contactez-le pour connaître le CMP. Une commune coupée entre plusieurs secteurs (Nice en a 6) les liste tous, la carte ne disant pas quel quartier va où.
+
+Ces départements sont dans un second fichier, `france.jsonl` (environ 650 Kio compressé), chargé seulement quand « Toute la France » est choisi : la page d'Île-de-France reste aussi légère qu'avant.
 
 </details>
 
@@ -151,7 +156,7 @@ Cela demande `https` (ou `localhost`) : avec `serve --host 0.0.0.0` en `http` su
 
 ## Confidentialité
 
-La recherche est **entièrement locale** : le navigateur charge `data.jsonl` (environ 220 Kio compressé) et cherche lui-même. Seul le bouton « Vérifier l'adresse » envoie la saisie à un service externe (la [Base Adresse Nationale](https://adresse.data.gouv.fr/)), et uniquement au clic.
+La recherche est **entièrement locale** : le navigateur charge `data.jsonl` (environ 220 Kio compressé), plus `france.jsonl` (environ 650 Kio) dans la zone « Toute la France », et cherche lui-même. Seul le bouton « Vérifier l'adresse » envoie la saisie à un service externe (la [Base Adresse Nationale](https://adresse.data.gouv.fr/)), et uniquement au clic.
 
 <details>
 <summary>Ce qui est gardé dans le navigateur, mesure d'audience</summary>
@@ -176,20 +181,25 @@ Les résultats sont dessinés en JavaScript, donc un assistant IA (ChatGPT, Clau
 - `/md/commune/75115.md` : secteurs de la commune, et tableau des rues quand elle est découpée par rues ;
 - `/md/secteur/75G16.md` : structures du secteur (CMP en premier), unités qui le desservent, communes concernées.
 
-Donner l'adresse `https://psymap.olicorne.org/llms.txt` à un assistant suffit : il suit les liens tout seul. Chaque page renvoie à la page du PDF source, comme l'application.
+Donner l'adresse `https://psymap.olicorne.org/llms.txt` à un assistant suffit : il suit les liens tout seul. Chaque page renvoie à la page du PDF source ou à la carte ANAP filtrée, comme l'application.
 
 <details>
 <summary>Comment les assistants trouvent ces pages</summary>
 
 Les pages HTML les signalent (`<link rel="alternate" type="text/markdown">`, une note cachée `#agent-note` lue par les extracteurs de texte, la meta description, un `<noscript>`). En ligne, Caddy ajoute un en-tête `Link`, répond le Markdown à une requête `Accept: text/markdown` ou d'un agent IA connu (et à `curl`), redirige les adresses devinées (`/.well-known/llms.txt`, `/index.md`...) et répond une 404 en Markdown. Ces règles sont dans `docs/caddy-agents.caddy`, à coller dans le bloc du site.
 
-Les pages sont générées depuis `web/data.jsonl` par `parser/llm_pages.py`, jamais écrites dans `web/` : `serve` les sert depuis la mémoire, et `python parser/build_data.py markdown --out DOSSIER` les écrit à côté du dossier publié (`DOSSIER/llms.txt`, `DOSSIER/md/...`).
+Les pages sont générées depuis `web/data.jsonl` et `web/france.jsonl` par `parser/llm_pages.py`, jamais écrites dans `web/` : `serve` les sert depuis la mémoire, et `python parser/build_data.py markdown --out DOSSIER` les écrit à côté du dossier publié (`DOSSIER/llms.txt`, `DOSSIER/md/...`).
 
 </details>
 
 ## Réutiliser les données
 
-Toute la base structurée est un seul fichier, celui que lit l'application : <https://psymap.olicorne.org/data.jsonl> (environ 1,7 Mio, 220 Kio compressé), ou `web/data.jsonl` après `build`. Il contient toutes les zones (Île-de-France et départements expérimentaux) et se met à jour à chaque déploiement. Citez les sources : chaque fiche renvoie à une entrée de `guides` (lien du PDF, et page dans le champ `page`).
+Toute la base structurée tient en deux fichiers, ceux que lit l'application, mis à jour à chaque déploiement (ou `web/*.jsonl` après `build`) :
+
+- <https://psymap.olicorne.org/data.jsonl> (environ 1,7 Mio, 220 Kio compressé) : l'Île-de-France, l'Oise et l'Aisne ;
+- <https://psymap.olicorne.org/france.jsonl> (environ 6,4 Mio, 650 Kio compressé) : les autres départements de métropole, d'après la carte ANAP.
+
+Citez les sources : chaque fiche renvoie à une entrée de `guides`. Pour un PDF, c'est le lien `url` et la page dans le champ `page`. Pour la carte ANAP, `page` est un code INSEE à mettre à la place de `{}` dans le modèle de lien `link`.
 
 <details>
 <summary>Format</summary>
@@ -199,17 +209,19 @@ Toute la base structurée est un seul fichier, celui que lit l'application : <ht
 ```json
 {"t":"meta","generated":"2026-12-11","guides":{"75":{"title":"Paris","edition":"2021","url":"https://...pdf"},"hdf-arrete":{"name":"arrêté ARS Hauts-de-France n°2023-76 du 26/12/2023",...}},"cpoa":{...}}
 {"t":"sector","code":"60G01","d":"60","g":"f2rsm-cmp","page":18,"att":"Établissement désigné : EPSM de l'Oise","own":true,"shared":[],"st":[{"n":"CMP adultes","a":"26, rue du Pont Arcole, 60000 Beauvais","p":["03 44 02 53 85"]}]}
+{"t":"sector","code":"01G02","d":"01","g":"anap","page":"01001","att":"Établissement désigné : Centre Psychotherapeutique de l Ain","own":true,"shared":[],"st":[]}
 {"t":"unit","d":"75","page":29,"cat":"urg","sub":"Accueil des urgences psychiatriques pédiatriques","age":"c","st":[{"n":"SAU Hôpital Armand Trousseau",...}]}
 {"t":"commune","d":"60","g":"hdf-arrete","name":"Beauvais","insee":"60057","cp":["60000"],"alias":[],"streets":false,"parts":[{"label":"Beauvais","part":"","a":"60G01","c":"60I02","page":38,"pc":122}]}
 {"t":"street","r":["Lecourbe rue",14,"1-243",[[1,1,243]],"75G14","75I07",284]}
 ```
 
-- `meta` (une seule ligne, la première) : date de construction, sources (`guides`, par département Psycom ou par nom de source), CPOA.
+- `meta` (une seule ligne, la première) : date de construction, sources (`guides`, par département Psycom ou par nom de source), CPOA. Dans `france.jsonl`, la seule source est `anap` et `cpoa` vaut `null`.
 - `sector` : un secteur (`G` adulte, `I` enfant) et ses structures `st` (`n` nom, `a` adresse, `p` téléphones, et parfois `f` fax, `e` courriels, `note`, `site`).
 - `unit` : une structure hors des fiches secteur (`cat` : `inter` intersectoriel, `nonsect` non sectorisé, `urg` urgences ; `s` secteurs desservis).
 - `commune` : une commune (code INSEE) et ses secteurs `parts` (`a` adulte, `c` enfant ; plusieurs parts quand la commune est coupée en quartiers). `parts` vide et `streets` vrai : la commune est découpée par rues.
 - `street` : une ligne d'index des rues, en tableau pour gagner de la place : `[nom, rang de la commune, numéros tels qu'imprimés, numéros lus, secteur adulte, secteur enfant, page]`. Le rang est celui de la commune parmi les lignes `commune` du fichier (la 15e ligne `commune` a le rang 14). Numéros lus : liste de `[parité, premier, dernier]` (parité 1 impair, 0 pair, `null` les deux ; dernier `null` jusqu'au bout de la rue), `[]` pour toute la rue, `null` si illisible.
 - Source d'une fiche : son champ `g` s'il existe, sinon son département `d`, à chercher dans `meta.guides`.
+- Pour tout charger d'un coup, concaténez les lignes des deux fichiers en sautant la ligne `meta` du second : les rangs de commune des lignes `street` restent justes, `france.jsonl` n'ayant pas de rues (c'est ce que font `merge_data` et `mergeData`).
 
 Pour Python, `read_data` de `parser/datafile.py` relit le fichier en dictionnaire ; le détail de chaque champ est en tête de `parser/build_data.py`. Exemple sans dépendance :
 
@@ -241,6 +253,7 @@ python parser/build_data.py build            # PDF -> web/data.jsonl (environ 1 
 python parser/build_data.py fetch-communes   # met à jour la copie locale des communes officielles
 python parser/build_data.py site-config      # affiche site-config.js (mesure d'audience)
 python parser/build_data.py markdown --out D # écrit llms.txt et md/ (pages pour assistants IA) dans D
+uv run parser/fetch_anap.py                  # extrait la carte ANAP dans data/anap-zones.csv (à lancer à chaque mise à jour de la carte)
 ```
 
 Options de `serve` : `--host` (par exemple `0.0.0.0` pour le réseau local), `--port`, `--rebuild` pour reconstruire les données même si elles existent.
@@ -266,9 +279,11 @@ Les réglages umami sont lus par `serve`, qui sert `site-config.js`, et par `sit
 </details>
 
 <details>
-<summary>Vérification des PDF</summary>
+<summary>Vérification des PDF et de la carte ANAP</summary>
 
 Les extracteurs dépendent de la mise en page exacte de chaque édition. Le SHA-256 attendu de chaque PDF est écrit dans `GUIDES` (`parser/build_data.py`), à côté de son URL. Si le Psycom publie une nouvelle édition à la même adresse, la construction s'arrête avec un message explicite.
+
+La carte ANAP n'a pas de PDF : `parser/fetch_anap.py` l'extrait du classeur Tableau (le module `tableauhyperapi` pèse 90 Mo, d'où un script séparé, lancé à la main) dans `data/anap-zones.csv`, versionné, avec les anciens codes INSEE des communes fusionnées dans `data/anap-insee-moves.csv`. La construction n'a donc besoin ni de Tableau ni du réseau pour l'ANAP, et vérifie le SHA-256 du CSV (`ANAP_SOURCE` de `parser/anap_parser.py`) comme celui d'un PDF.
 
 Pour forcer : `PSYMAP_ALLOW_PDF_HASH_MISMATCH=1`, puis lancer les tests pour voir ce qui a changé.
 
@@ -297,7 +312,7 @@ Une même structure apparaît souvent à plusieurs endroits, rarement écrite pa
 <details>
 <summary>Communes officielles</summary>
 
-À chaque construction, la liste des communes d'Île-de-France, de l'Oise et de l'Aisne est téléchargée depuis [geo.api.gouv.fr](https://geo.api.gouv.fr/). Elle sert à vérifier qu'aucune commune ne manque et à corriger les noms mal extraits.
+À chaque construction, la liste des communes de France métropolitaine est téléchargée depuis [geo.api.gouv.fr](https://geo.api.gouv.fr/). Elle sert à vérifier qu'aucune commune ne manque et à corriger les noms mal extraits.
 
 Chaque téléchargement met à jour `data/geo-api-communes.json`, versionné : un changement apparaît dans `git diff`. Si le service est injoignable, la construction échoue, sauf avec `PSYMAP_ALLOW_LOCAL_COMMUNES=1`.
 
@@ -329,6 +344,8 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils sont 
 | `test_parsers.py` | Fonctions d'extraction (téléphones, en-têtes de secteur, structures, communes, tranches de numéros), avec un test de non-régression par bug corrigé. |
 | `test_unit_parser.py` | Structures intersectorielles, non sectorisées et urgences, sur des pages simulées et sur le guide 95. |
 | `test_data.py` | Invariants des données : chaque rue et commune a des secteurs adulte et enfant existants, chaque secteur a une page source et un téléphone, toutes les communes officielles sont présentes, etc. |
+| `test_anap_parser.py` | Lecture de la carte ANAP sur des lignes simulées : codes secteur (Corse comprise), communes coupées, communes déléguées et anciennes communes. |
+| `test_france.py` | Invariants de `web/france.jsonl` : chaque fiche a un lien vers la carte ANAP, chaque secteur cité existe, communes connues (Nice, Afa, Marseille 1er). |
 | `test_pdf_consistency.py` | Sur chaque page d'index, le nombre de lignes extraites vaut la moitié du nombre de codes secteur imprimés. |
 | `test_ghu_parser.py` | Lecture du guide GHU Paris et rapprochement des noms. |
 | `test_identity.py` | Regroupement des copies d'une structure (CPOA écrit de cinq façons) sans fusionner deux services d'un même standard (urgences pédiatriques et psychiatriques). |
@@ -353,9 +370,12 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils sont 
 | `parser/unit_parser.py` | Structures intersectorielles, non sectorisées et urgences |
 | `parser/ghu_parser.py` | Noms des structures parisiennes du guide GHU Paris |
 | `parser/hdf_parser.py` | Hauts-de-France : secteur de chaque commune (arrêté ARS) et CMP de chaque secteur (annuaire F2RSM Psy) |
+| `parser/anap_parser.py` | Reste de la France : secteurs de chaque commune d'après la carte ANAP (`data/anap-zones.csv`) |
+| `parser/fetch_anap.py` | Extraction de la carte ANAP dans `data/` (lancé à la main, voir « Vérification des PDF et de la carte ANAP ») |
+| `parser/departments.py` | Noms des départements de métropole |
 | `parser/identity.py` | Copies d'une même structure imprimée plusieurs fois (le CPOA dans chaque guide), affichées une seule fois |
 | `parser/communes.py` | Rapprochement avec les communes officielles, tranches de numéros |
-| `parser/datafile.py` | Lecture et écriture de `web/data.jsonl` |
+| `parser/datafile.py` | Lecture, écriture et fusion de `web/data.jsonl` et `web/france.jsonl` |
 | `parser/llm_pages.py` | Pages Markdown pour les assistants IA (`llms.txt`, `md/`) |
 | `parser/paths.py` | Emplacements des fichiers, définis une seule fois |
 | `web/search.js` | Moteur de recherche et autocomplétion (fonctions pures) |
@@ -375,6 +395,8 @@ Deux morceaux de logique existent en Python (construction) et en JavaScript (nav
 
 - la normalisation des noms : `normalize_name` (`parser/communes.py`) et `norm` (`web/search.js`). Un test node compare `norm` aux doctests Python ;
 - la lecture de `data.jsonl` : `read_data` (`parser/datafile.py`) et `parseDataJsonl` (`web/common.js`). Les tests Python et node chargent les données par ces deux fonctions ;
+- la fusion avec `france.jsonl` : `merge_data` (`parser/datafile.py`) et `mergeData` (`web/common.js`) ;
+- le lien vers une source : `source_link` (`parser/llm_pages.py`) et `sourceLink` (`web/common.js`), page d'un PDF ou modèle de lien de la carte ANAP ;
 - les noms affichés, repris par les pages Markdown pour qu'un assistant lise les mêmes mots que l'application : noms des catégories de structures (`UNIT_LABELS` de `parser/llm_pages.py` et de `web/common.js`) et nom d'une source (`source_name` et `sourceName`).
 
 </details>
@@ -392,6 +414,7 @@ Vérifiez toujours dans le guide (lien « page du PDF » sous chaque résultat).
 - **Communes fusionnées** : Pierrefitte-sur-Seine est rattachée à Saint-Denis (2025). Gouzangrez est rattachée à Commeny (non vérifié). L'ancien nom reste cherchable.
 - **Wy-dit-Joli-Village** (95) est absente de l'index du guide 95.
 - **Oise et Aisne (expérimental)** : l'arrêté ARS date de décembre 2023 et l'annuaire F2RSM de février 2025. La commune des Hauts-Talican (60694, commune nouvelle) est lue sous le code 60054 de l'arrêté. Les CMP de l'annuaire portent souvent un nom générique (« CMP adultes ») : les chercher par ville (« cmp beauvais ») ne marche pas, tapez plutôt la commune ou le code secteur (`60G01`). Dans l'Aisne, Hargicourt (02370) n'a pas de ligne dans les tableaux adultes de l'arrêté (seulement 02I01, page 89) : elle est donc absente des résultats. L'arrêté liste aussi l'ancienne commune de Filain (02311), avec les mêmes secteurs que Pargny-et-Filain qui l'a absorbée : cette ligne est ignorée.
+- **Autres départements (carte ANAP, expérimental)** : pas de CMP ni de téléphone, seulement l'établissement désigné de chaque secteur. 87 communes, surtout des grandes villes, sont coupées entre plusieurs secteurs sans que la carte dise quel quartier va où (Nantes en a 11, Toulouse 8, Nice 6). 37 communes n'y figurent pas du tout, dont Vitry-le-François (51) et Bar-sur-Seine (10) : l'application les dit absentes des sources. Les noms de la carte sont en majuscules sans apostrophes : l'application affiche les noms officiels. Le lien d'un secteur ouvre la carte filtrée sur la première commune du secteur (un filtre sur le code secteur n'a pas pu être vérifié). La licence de réutilisation des données ANAP n'est pas indiquée sur la carte.
 - **Secteurs sans fiche propre** : 95G05-A utilise la fiche 95G05. Les coordonnées de 77G09, 77G10, 95G01 et 95G02 viennent d'une liste intersectorielle (signalé dans l'application).
 - **Tranches ambiguës** (« Pairs 2 > 24 Impairs ») : non interprétées, l'application demande de les lire.
 - **Recherche avancée** : son état n'est pas repris dans l'URL.

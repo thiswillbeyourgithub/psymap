@@ -63,10 +63,13 @@ rewrite @agent_md {md_twin}
 header @md Content-Type "text/markdown; charset=utf-8"
 header @md X-Robots-Tag noindex
 
-# The whole data file is public on purpose (README, "Réutiliser les
-# données"): let another site's JavaScript fetch it too. It holds no secret
-# and no cookie is involved, so "*" is safe.
-header /data.jsonl Access-Control-Allow-Origin "*"
+# The two data files are public on purpose (README, "Réutiliser les
+# données"): let another site's JavaScript fetch them too. They hold no
+# secret and no cookie is involved, so "*" is safe. france.jsonl is about
+# 6.4 MB raw and 650 KB compressed: the site block needs "encode" (gzip or
+# zstd) for it, as for data.jsonl.
+@data path /data.jsonl /france.jsonl
+header @data Access-Control-Allow-Origin "*"
 
 # (4) An address with no file (a guessed /md/commune/paris.md, a mistyped
 # llms.txt) says where the readable version is instead of an empty 404.
@@ -82,7 +85,8 @@ handle_errors 404 {
 
 		- https://{host}/llms.txt : ce qu'est le site et comment le lire (commencez ici)
 		- https://{host}/md/commune/<code INSEE>.md : secteurs d'une commune, par exemple https://{host}/md/commune/75115.md
-		- https://{host}/data.jsonl : toute la base, un objet JSON par ligne
+		- https://{host}/data.jsonl : la base (Île-de-France, Oise, Aisne), un objet JSON par ligne
+		- https://{host}/france.jsonl : les autres départements (carte ANAP), même format
 		- https://{host}/ : l'application, dans un navigateur
 		MD 404
 }
