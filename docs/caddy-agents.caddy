@@ -1,4 +1,5 @@
-# psymap: pointing AI assistants and agents at the Markdown pages.
+# psymap: pointing AI assistants and agents at the Markdown pages, and
+# opening the data file to other sites.
 #
 # To paste INSIDE the site block that serves psymap (on the author's VPS:
 # the psymap.olicorne.org block of ~/docker/caddy/Caddyfile, whose
@@ -61,6 +62,11 @@ rewrite @agent_md {md_twin}
 @md path /llms.txt /md/*
 header @md Content-Type "text/markdown; charset=utf-8"
 header @md X-Robots-Tag noindex
+
+# The whole data file is public on purpose (README, "Réutiliser les
+# données"): let another site's JavaScript fetch it too. It holds no secret
+# and no cookie is involved, so "*" is safe.
+header /data.jsonl Access-Control-Allow-Origin "*"
 
 # (4) An address with no file (a guessed /md/commune/paris.md, a mistyped
 # llms.txt) says where the readable version is instead of an empty 404.

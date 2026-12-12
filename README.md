@@ -19,6 +19,7 @@ Trouver en quelques secondes le **secteur de psychiatrie** (adulte et enfant) d'
 - [Utilisation](#utilisation)
 - [Confidentialité](#confidentialité)
 - [Assistants IA](#assistants-ia)
+- [Réutiliser les données](#réutiliser-les-données)
 - [Installation et mise en ligne](#installation-et-mise-en-ligne)
 - [Tests](#tests)
 - [Organisation du code](#organisation-du-code)
@@ -183,6 +184,44 @@ Donner l'adresse `https://psymap.olicorne.org/llms.txt` à un assistant suffit :
 Les pages HTML les signalent (`<link rel="alternate" type="text/markdown">`, une note cachée `#agent-note` lue par les extracteurs de texte, la meta description, un `<noscript>`). En ligne, Caddy ajoute un en-tête `Link`, répond le Markdown à une requête `Accept: text/markdown` ou d'un agent IA connu (et à `curl`), redirige les adresses devinées (`/.well-known/llms.txt`, `/index.md`...) et répond une 404 en Markdown. Ces règles sont dans `docs/caddy-agents.caddy`, à coller dans le bloc du site.
 
 Les pages sont générées depuis `web/data.jsonl` par `parser/llm_pages.py`, jamais écrites dans `web/` : `serve` les sert depuis la mémoire, et `python parser/build_data.py markdown --out DOSSIER` les écrit à côté du dossier publié (`DOSSIER/llms.txt`, `DOSSIER/md/...`).
+
+</details>
+
+## Réutiliser les données
+
+Toute la base structurée est un seul fichier, celui que lit l'application : <https://psymap.olicorne.org/data.jsonl> (environ 1,7 Mio, 220 Kio compressé), ou `web/data.jsonl` après `build`. Il contient toutes les zones (Île-de-France et départements expérimentaux) et se met à jour à chaque déploiement. Citez les sources : chaque fiche renvoie à une entrée de `guides` (lien du PDF, et page dans le champ `page`).
+
+<details>
+<summary>Format</summary>
+
+[JSON Lines](https://jsonlines.org/) : un objet JSON par ligne, dont le champ `t` donne le type. Une ligne de chaque type :
+
+```json
+{"t":"meta","generated":"2026-12-11","guides":{"75":{"title":"Paris","edition":"2021","url":"https://...pdf"},"hdf-arrete":{"name":"arrêté ARS Hauts-de-France n°2023-76 du 26/12/2023",...}},"cpoa":{...}}
+{"t":"sector","code":"60G01","d":"60","g":"f2rsm-cmp","page":18,"att":"Établissement désigné : EPSM de l'Oise","own":true,"shared":[],"st":[{"n":"CMP adultes","a":"26, rue du Pont Arcole, 60000 Beauvais","p":["03 44 02 53 85"]}]}
+{"t":"unit","d":"75","page":29,"cat":"urg","sub":"Accueil des urgences psychiatriques pédiatriques","age":"c","st":[{"n":"SAU Hôpital Armand Trousseau",...}]}
+{"t":"commune","d":"60","g":"hdf-arrete","name":"Beauvais","insee":"60057","cp":["60000"],"alias":[],"streets":false,"parts":[{"label":"Beauvais","part":"","a":"60G01","c":"60I02","page":38,"pc":122}]}
+{"t":"street","r":["Lecourbe rue",14,"1-243",[[1,1,243]],"75G14","75I07",284]}
+```
+
+- `meta` (une seule ligne, la première) : date de construction, sources (`guides`, par département Psycom ou par nom de source), CPOA.
+- `sector` : un secteur (`G` adulte, `I` enfant) et ses structures `st` (`n` nom, `a` adresse, `p` téléphones, et parfois `f` fax, `e` courriels, `note`, `site`).
+- `unit` : une structure hors des fiches secteur (`cat` : `inter` intersectoriel, `nonsect` non sectorisé, `urg` urgences ; `s` secteurs desservis).
+- `commune` : une commune (code INSEE) et ses secteurs `parts` (`a` adulte, `c` enfant ; plusieurs parts quand la commune est coupée en quartiers). `parts` vide et `streets` vrai : la commune est découpée par rues.
+- `street` : une ligne d'index des rues, en tableau pour gagner de la place : `[nom, rang de la commune, numéros tels qu'imprimés, numéros lus, secteur adulte, secteur enfant, page]`. Le rang est celui de la commune parmi les lignes `commune` du fichier (la 15e ligne `commune` a le rang 14). Numéros lus : liste de `[parité, premier, dernier]` (parité 1 impair, 0 pair, `null` les deux ; dernier `null` jusqu'au bout de la rue), `[]` pour toute la rue, `null` si illisible.
+- Source d'une fiche : son champ `g` s'il existe, sinon son département `d`, à chercher dans `meta.guides`.
+
+Pour Python, `read_data` de `parser/datafile.py` relit le fichier en dictionnaire ; le détail de chaque champ est en tête de `parser/build_data.py`. Exemple sans dépendance :
+
+```python
+import json, urllib.request
+
+lines = urllib.request.urlopen("https://psymap.olicorne.org/data.jsonl").read().decode().splitlines()
+records = [json.loads(line) for line in lines]
+communes = [r for r in records if r["t"] == "commune"]
+beauvais = next(c for c in communes if c["insee"] == "60057")
+print(beauvais["parts"][0]["a"], beauvais["parts"][0]["c"])  # 60G01 60I02
+```
 
 </details>
 
