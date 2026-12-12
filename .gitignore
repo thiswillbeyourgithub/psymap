@@ -1,6 +1,7 @@
 # Generated from the Psycom PDFs by parser/build_data.py (phone numbers and
 # addresses of the guides): never committed.
 web/data.jsonl
+web/france.jsonl
 data/psycom-guides-sante-mentale/
 # Deploy script for the author's own VPS only (see its header).
 deploy.sh
