@@ -46,8 +46,10 @@ def test_precache_covers_page_assets() -> None:
     """Every local script, stylesheet, icon and font the two pages load is
     precached, otherwise the offline page would start without it."""
     entries = set(precache_entries())
-    # site-config.js is optional (OPTIONAL in sw.js); sw.js is the worker.
-    skip = {"site-config.js", "sw.js"}
+    # site-config.js is optional (OPTIONAL in sw.js); sw.js is the worker;
+    # llms.txt is a link for AI assistants (<link rel="alternate">,
+    # <noscript>), never loaded by the page.
+    skip = {"site-config.js", "sw.js", "llms.txt"}
     for page in ("index.html", "print.html"):
         html = (WEB_DIR / page).read_text(encoding="utf-8")
         refs = set(re.findall(r'(?:src|href)="([^"#:]+)"', html)) - skip - {"./"}

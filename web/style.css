@@ -75,6 +75,17 @@ body {
   color: var(--fg);
   background: var(--bg);
 }
+/* Clipped but still in the text of the page (unlike display:none, which
+   HTML-to-text converters drop): the #agent-note of the pages, read by AI
+   agents, never seen on screen. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 /* Form controls do not inherit the page font by default. */
 button, input, textarea, select { font-family: inherit; }
 /* Top bar: name (with a badge on the print page), author, about, theme. It scrolls away;

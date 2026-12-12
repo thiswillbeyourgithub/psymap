@@ -1,0 +1,73 @@
+"""
+Tests of parser/llm_pages.py, the Markdown pages for AI assistants, built
+from the real web/data.jsonl (skipped until it is built, see conftest.py).
+
+Written with Claude Code.
+"""
+
+import re
+
+import pytest
+
+from llm_pages import esc_cell, render_pages
+
+# Links between the pages are root-relative; any other target is external.
+LOCAL_LINK_RE = re.compile(r"\]\((/[^)\s]*)\)")
+
+
+@pytest.fixture(scope="module")
+def pages(data: dict) -> dict[str, str]:
+    names = {"75": "Paris", "60": "Oise", "02": "Aisne"}
+    return render_pages(data=data, dept_names=names, experimental={"60", "02"})
+
+
+def test_every_commune_and_sector_has_a_page(pages: dict, data: dict) -> None:
+    assert {f"md/commune/{c['insee']}.md" for c in data["communes"]} <= set(pages)
+    assert {f"md/secteur/{code}.md" for code in data["sectors"]} <= set(pages)
+
+
+def test_local_links_resolve(pages: dict) -> None:
+    """An agent following a link never lands on a 404: every root-relative
+    link names a generated page, the data dump or the app itself."""
+    targets = set(pages) | {"data.jsonl", ""}
+    broken = {(path, link) for path, text in pages.items() for link in LOCAL_LINK_RE.findall(text) if link[1:] not in targets}
+    assert not broken, sorted(broken)[:5]
+
+
+def test_llms_txt_lists_departments(pages: dict) -> None:
+    text = pages["llms.txt"]
+    assert text.startswith("# psymap\n")
+    assert "[60 Oise](/md/departement/60.md) (expérimental)" in text
+    assert "[75 Paris](/md/departement/75.md)\n" in text
+    assert "[data.jsonl](/data.jsonl)" in text
+
+
+def test_paris_street_table(pages: dict) -> None:
+    """Paris 15e is split by street only: its page is a street table whose
+    sector cells link to the sector pages (index of the 75 guide, p. 284)."""
+    text = pages["md/commune/75115.md"]
+    assert "| Lecourbe rue | 1-243 | [75G14](/md/secteur/75G14.md) | [75I07](/md/secteur/75I07.md) | [284](" in text
+
+
+def test_hdf_commune_cites_both_pages(pages: dict) -> None:
+    """The arrêté gives the adult and child sectors of Beauvais on pages 38
+    and 122 (see tests/test_data.py test_known_hdf_communes)."""
+    text = pages["md/commune/60057.md"]
+    assert "adulte [60G01](/md/secteur/60G01.md), enfant [60I02](/md/secteur/60I02.md)" in text
+    assert "#page=38)" in text and "#page=122)" in text
+
+
+def test_sector_page_lists_its_communes(pages: dict) -> None:
+    text = pages["md/secteur/60G01.md"]
+    assert "26, rue du Pont Arcole, 60000 Beauvais" in text
+    assert "- [Beauvais](/md/commune/60057.md)" in text
+
+
+def test_commune_without_sector(pages: dict) -> None:
+    """Hargicourt has no adult row in the arrêté (tests/test_data.py
+    ABSENT_FROM_GUIDES): its page says so instead of being empty."""
+    assert "Commune absente des sources" in pages["md/commune/02370.md"]
+
+
+def test_esc_cell() -> None:
+    assert esc_cell("1-49 | 2-50\nbis") == "1-49 \\| 2-50 bis"

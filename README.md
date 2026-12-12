@@ -18,6 +18,7 @@ Trouver en quelques secondes le **secteur de psychiatrie** (adulte et enfant) d'
 - [Démarrage rapide](#démarrage-rapide)
 - [Utilisation](#utilisation)
 - [Confidentialité](#confidentialité)
+- [Assistants IA](#assistants-ia)
 - [Installation et mise en ligne](#installation-et-mise-en-ligne)
 - [Tests](#tests)
 - [Organisation du code](#organisation-du-code)
@@ -165,11 +166,31 @@ Mesure d'audience (désactivée par défaut) : si les variables `PSYMAP_UMAMI_*`
 
 </details>
 
+## Assistants IA
+
+Les résultats sont dessinés en JavaScript, donc un assistant IA (ChatGPT, Claude, Perplexity...) qui lit la page n'y voit rien. Les mêmes données existent en Markdown, en pages statiques reliées entre elles :
+
+- `/llms.txt` : ce qu'est psymap, les précautions, la liste des départements (point d'entrée, au format [llms.txt](https://llmstxt.org/)) ;
+- `/md/departement/75.md` : communes du département et structures non rattachées à un secteur ;
+- `/md/commune/75115.md` : secteurs de la commune, et tableau des rues quand elle est découpée par rues ;
+- `/md/secteur/75G16.md` : structures du secteur (CMP en premier), unités qui le desservent, communes concernées.
+
+Donner l'adresse `https://psymap.olicorne.org/llms.txt` à un assistant suffit : il suit les liens tout seul. Chaque page renvoie à la page du PDF source, comme l'application.
+
+<details>
+<summary>Comment les assistants trouvent ces pages</summary>
+
+Les pages HTML les signalent (`<link rel="alternate" type="text/markdown">`, une note cachée `#agent-note` lue par les extracteurs de texte, la meta description, un `<noscript>`). En ligne, Caddy ajoute un en-tête `Link`, répond le Markdown à une requête `Accept: text/markdown` ou d'un agent IA connu (et à `curl`), redirige les adresses devinées (`/.well-known/llms.txt`, `/index.md`...) et répond une 404 en Markdown. Ces règles sont dans `docs/caddy-agents.caddy`, à coller dans le bloc du site.
+
+Les pages sont générées depuis `web/data.jsonl` par `parser/llm_pages.py`, jamais écrites dans `web/` : `serve` les sert depuis la mémoire, et `python parser/build_data.py markdown --out DOSSIER` les écrit à côté du dossier publié (`DOSSIER/llms.txt`, `DOSSIER/md/...`).
+
+</details>
+
 ## Installation et mise en ligne
 
 Les données et les PDF ne sont **pas versionnés** : voir [Démarrage rapide](#démarrage-rapide). Le script se lance aussi sans installation grâce à son en-tête PEP 723 : `uv run parser/build_data.py serve`.
 
-Pour mettre le site en ligne : lancez `build`, puis copiez le dossier `web/` sur n'importe quel hébergement statique. Le site ne fonctionne pas ouvert en `file://`.
+Pour mettre le site en ligne : lancez `build`, puis copiez le dossier `web/` sur n'importe quel hébergement statique, avec les pages Markdown de `markdown --out` (voir [Assistants IA](#assistants-ia)) dans le même dossier publié. Le site ne fonctionne pas ouvert en `file://`.
 
 <details>
 <summary>Commandes et options</summary>
@@ -180,6 +201,7 @@ python parser/build_data.py download         # télécharge les 8 guides Psycom 
 python parser/build_data.py build            # PDF -> web/data.jsonl (environ 1 min)
 python parser/build_data.py fetch-communes   # met à jour la copie locale des communes officielles
 python parser/build_data.py site-config      # affiche site-config.js (mesure d'audience)
+python parser/build_data.py markdown --out D # écrit llms.txt et md/ (pages pour assistants IA) dans D
 ```
 
 Options de `serve` : `--host` (par exemple `0.0.0.0` pour le réseau local), `--port`, `--rebuild` pour reconstruire les données même si elles existent.
@@ -295,6 +317,7 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils sont 
 | `parser/identity.py` | Copies d'une même structure imprimée plusieurs fois (le CPOA dans chaque guide), affichées une seule fois |
 | `parser/communes.py` | Rapprochement avec les communes officielles, tranches de numéros |
 | `parser/datafile.py` | Lecture et écriture de `web/data.jsonl` |
+| `parser/llm_pages.py` | Pages Markdown pour les assistants IA (`llms.txt`, `md/`) |
 | `parser/paths.py` | Emplacements des fichiers, définis une seule fois |
 | `web/search.js` | Moteur de recherche et autocomplétion (fonctions pures) |
 | `web/common.js` | Lecture des données, rendu partagé (liens et noms des sources), filtre de zone, ajout du script umami |
@@ -312,7 +335,8 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils sont 
 Deux morceaux de logique existent en Python (construction) et en JavaScript (navigateur), et doivent rester identiques :
 
 - la normalisation des noms : `normalize_name` (`parser/communes.py`) et `norm` (`web/search.js`). Un test node compare `norm` aux doctests Python ;
-- la lecture de `data.jsonl` : `read_data` (`parser/datafile.py`) et `parseDataJsonl` (`web/common.js`). Les tests Python et node chargent les données par ces deux fonctions.
+- la lecture de `data.jsonl` : `read_data` (`parser/datafile.py`) et `parseDataJsonl` (`web/common.js`). Les tests Python et node chargent les données par ces deux fonctions ;
+- les noms affichés, repris par les pages Markdown pour qu'un assistant lise les mêmes mots que l'application : noms des catégories de structures (`UNIT_LABELS` de `parser/llm_pages.py` et de `web/common.js`) et nom d'une source (`source_name` et `sourceName`).
 
 </details>
 

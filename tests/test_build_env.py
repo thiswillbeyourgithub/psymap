@@ -190,14 +190,14 @@ def test_communes_offline_fallback(local_communes, monkeypatch: pytest.MonkeyPat
     assert build_data.load_communes()["91"][0]["nom"] == "Old"
 
 
-def fetch_from_site_handler(directory, path: str, site_config: str = "") -> tuple[dict, bytes]:
+def fetch_from_site_handler(directory, path: str, generated: dict | None = None) -> tuple[dict, bytes]:
     """GET `path` from a SiteHandler serving `directory`; (headers, body)."""
     import functools
     import http.server
     import threading
     import urllib.request
 
-    handler = functools.partial(build_data.SiteHandler, directory=str(directory), site_config=site_config)
+    handler = functools.partial(build_data.SiteHandler, directory=str(directory), generated=generated)
     with http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler) as httpd:
         threading.Thread(target=httpd.serve_forever, daemon=True).start()
         try:
@@ -217,10 +217,21 @@ def test_serve_sends_no_cache(tmp_path) -> None:
 
 def test_serve_site_config_from_memory(tmp_path) -> None:
     """site-config.js comes from the environment, not from a file in web/."""
-    headers, body = fetch_from_site_handler(tmp_path, "/site-config.js?v=1", site_config="window.X = 1;\n")
+    generated = {"/site-config.js": ("text/javascript; charset=utf-8", b"window.X = 1;\n")}
+    headers, body = fetch_from_site_handler(tmp_path, "/site-config.js?v=1", generated=generated)
     assert body == b"window.X = 1;\n"
     assert headers["Content-Type"].startswith("text/javascript")
     assert headers["Cache-Control"] == "no-cache"
+
+
+def test_markdown_refuses_web_dir(tmp_path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """The Markdown pages are deploy-time output: never written into web/,
+    where git would see them as untracked files."""
+    from click.testing import CliRunner
+
+    monkeypatch.setattr(build_data, "WEB_DIR", tmp_path)
+    result = CliRunner().invoke(build_data.cli, ["markdown", "--out", str(tmp_path)])
+    assert result.exit_code != 0 and "outside web/" in result.output
 
 
 def test_serve_manifest_mime_type(tmp_path) -> None:

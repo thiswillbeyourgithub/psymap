@@ -13,6 +13,12 @@ Commands::
     uv run parser/build_data.py download          # fetch the PDFs (Psycom, HdF, GHU)
     uv run parser/build_data.py fetch-communes    # refresh the local communes fallback
     uv run parser/build_data.py site-config       # print site-config.js (analytics)
+    uv run parser/build_data.py markdown --out D  # write llms.txt and md/ into D
+
+The Markdown pages for AI assistants (llm_pages.py) are generated from
+web/data.jsonl: `serve` answers them from memory, deploy.sh writes them with
+`markdown --out` next to web/, so neither they nor site-config.js are ever
+files in web/.
 
 The data file (web/data.jsonl, format in datafile.py) is generated, never
 committed: it holds the phone numbers and addresses of the guides.
@@ -152,14 +158,15 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.6.0"
+__version__ = "0.7.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
 # script directory from sys.path).
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from datafile import write_data  # noqa: E402
+from datafile import read_data, write_data  # noqa: E402
+from llm_pages import render_pages  # noqa: E402
 from communes import match_commune, normalize_name, parse_qualifier, split_part  # noqa: E402
 from index_parser import IndexRow, parse_index  # noqa: E402
 from pdf_fonts import open_pdf  # noqa: E402
@@ -1041,14 +1048,32 @@ def build() -> None:
     )
 
 
+def markdown_pages() -> dict[str, str]:
+    """
+    The Markdown pages for AI assistants, from web/data.jsonl.
+
+    Returns
+    -------
+    dict[str, str]
+        Path relative to the site root -> content, e.g. {"llms.txt": ...,
+        "md/commune/75115.md": ...} (see llm_pages.render_pages).
+    """
+    # Department names: the Psycom guide titles, then the Hauts-de-France
+    # departments, flagged experimental like in the app's zone selector.
+    names = {d: g["title"] for d, g in GUIDES.items()} | HDF_DEPTS
+    return render_pages(data=read_data(OUT_FILE), dept_names=names, experimental=set(HDF_DEPTS))
+
+
 class SiteHandler(http.server.SimpleHTTPRequestHandler):
     """
-    Static file handler that serves site-config.js from memory and makes
+    Static file handler that serves generated files from memory and makes
     browsers revalidate every file.
 
-    site-config.js is answered from the `site_config` text given at startup
-    (see site_config_js) instead of a file in web/, so that the analytics
-    settings live in environment variables only.
+    site-config.js (see site_config_js) and the Markdown pages for AI
+    assistants (see markdown_pages) are answered from the `generated` dict
+    given at startup instead of files in web/, so that the analytics
+    settings live in environment variables only and web/ holds no generated
+    page besides data.jsonl.
 
     SimpleHTTPRequestHandler sends Last-Modified but no Cache-Control, so
     browsers cache by heuristic (about 10 % of the file's age): a phone kept
@@ -1065,20 +1090,23 @@ class SiteHandler(http.server.SimpleHTTPRequestHandler):
         ".webmanifest": "application/manifest+json",
     }
 
-    def __init__(self, *args, site_config: str = "", **kwargs) -> None:
+    def __init__(self, *args, generated: dict[str, tuple[str, bytes]] | None = None, **kwargs) -> None:
         # Set before super().__init__, which handles the request right away.
-        self.site_config = site_config.encode("utf-8")
+        # Path ("/site-config.js") -> (Content-Type, body).
+        self.generated = generated or {}
         super().__init__(*args, **kwargs)
 
     def do_GET(self) -> None:
-        if urllib.parse.urlsplit(self.path).path != f"/{SITE_CONFIG_NAME}":
+        found = self.generated.get(urllib.parse.unquote(urllib.parse.urlsplit(self.path).path))
+        if found is None:
             super().do_GET()
             return
+        ctype, body = found
         self.send_response(200)
-        self.send_header("Content-Type", "text/javascript; charset=utf-8")
-        self.send_header("Content-Length", str(len(self.site_config)))
+        self.send_header("Content-Type", ctype)
+        self.send_header("Content-Length", str(len(body)))
         self.end_headers()
-        self.wfile.write(self.site_config)
+        self.wfile.write(body)
 
     def end_headers(self) -> None:
         self.send_header("Cache-Control", "no-cache")
@@ -1089,6 +1117,22 @@ class SiteHandler(http.server.SimpleHTTPRequestHandler):
 def site_config_cmd() -> None:
     """Print site-config.js (umami analytics settings) to stdout."""
     click.echo(site_config_js(), nl=False)
+
+
+@cli.command("markdown")
+@click.option("--out", "out_dir", required=True, type=click.Path(file_okay=False, path_type=Path), help="Folder to write llms.txt and md/ into (not web/).")
+def markdown_cmd(out_dir: Path) -> None:
+    """Write the Markdown pages for AI assistants (llms.txt, md/) into a folder."""
+    if out_dir.resolve() == WEB_DIR.resolve():
+        # The pages are deploy-time output, like site-config.js: written
+        # into web/ they would show up as untracked files in git.
+        raise click.ClickException("write the pages outside web/ (deploy.sh uses a temporary folder)")
+    pages = markdown_pages()
+    for rel, text in pages.items():
+        path = out_dir / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+    logger.info(f"{len(pages)} Markdown pages written to {out_dir}")
 
 
 @cli.command()
@@ -1104,7 +1148,10 @@ def serve(host: str, port: int, rebuild: bool) -> None:
     # The site is static: the standard library server is enough for a small
     # team; for a public deployment copy web/ (with data.jsonl) to any
     # static host instead.
-    handler = functools.partial(SiteHandler, directory=str(WEB_DIR), site_config=site_config)
+    md = "text/markdown; charset=utf-8"
+    generated = {f"/{SITE_CONFIG_NAME}": ("text/javascript; charset=utf-8", site_config.encode("utf-8"))}
+    generated |= {f"/{rel}": (md, text.encode("utf-8")) for rel, text in markdown_pages().items()}
+    handler = functools.partial(SiteHandler, directory=str(WEB_DIR), generated=generated)
     with http.server.ThreadingHTTPServer((host, port), handler) as httpd:
         logger.info(f"serving {WEB_DIR} on http://{host}:{port}/")
         httpd.serve_forever()
