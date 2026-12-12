@@ -3,25 +3,37 @@
 # dependencies = ["pymupdf", "fonttools", "click", "loguru"]
 # ///
 """
-Build the data file of the psymap web app from the Psycom guides
-(Île-de-France) and the Hauts-de-France documents (hdf_parser.py, Oise and Aisne).
+Build the data files of the psymap web app from the Psycom guides
+(Île-de-France), the Hauts-de-France documents (hdf_parser.py, Oise and
+Aisne) and, for the other departments, the ANAP map (anap_parser.py).
+
+Two files of the same format are written:
+
+- web/data.jsonl: Île-de-France and Hauts-de-France, loaded by the app at
+  startup (zone "Île-de-France");
+- web/france.jsonl: the ANAP sectors and communes of the other metropolitan
+  departments (about 530 KB compressed, twice data.jsonl), loaded only when
+  the experimental zone "Toute la France" is chosen. Its communes follow
+  those of data.jsonl (CommuneTable order), so the app simply appends them.
 
 Commands::
 
     uv run parser/build_data.py serve             # build if needed, then serve web/
-    uv run parser/build_data.py build             # parse PDFs -> web/data.jsonl
+    uv run parser/build_data.py build             # parse sources -> web/data.jsonl, web/france.jsonl
     uv run parser/build_data.py download          # fetch the PDFs (Psycom, HdF, GHU)
     uv run parser/build_data.py fetch-communes    # refresh the local communes fallback
     uv run parser/build_data.py site-config       # print site-config.js (analytics)
     uv run parser/build_data.py markdown --out D  # write llms.txt and md/ into D
 
 The Markdown pages for AI assistants (llm_pages.py) are generated from
-web/data.jsonl: `serve` answers them from memory, deploy.sh writes them with
+web/data.jsonl and web/france.jsonl: `serve` answers them from memory, deploy.sh writes them with
 `markdown --out` next to web/, so neither they nor site-config.js are ever
 files in web/.
 
-The data file (web/data.jsonl, format in datafile.py) is generated, never
-committed: it holds the phone numbers and addresses of the guides.
+The data files (web/data.jsonl and web/france.jsonl, format in datafile.py)
+are generated, never committed: they hold the phone numbers and addresses of
+the guides. The ANAP extract they come from (data/anap-zones.csv) is
+committed, see fetch_anap.py.
 
 Environment variables (a flag is on when set to 1, true, yes or on):
 
@@ -32,7 +44,8 @@ PSYMAP_DOWNLOAD_PDFS
     search aliases "al" of the Paris structures) is downloaded the same way,
     but it is optional: without it the build only warns and writes no alias.
 PSYMAP_ALLOW_PDF_HASH_MISMATCH
-    Accept PDFs whose SHA-256 differs from GUIDES or HDF_SOURCES (a new edition uploaded at
+    Accept PDFs whose SHA-256 differs from GUIDES or HDF_SOURCES, or an
+    ANAP extract differing from anap_parser.ANAP_SOURCE (a new edition uploaded at
     the same URL), with a warning. Off by default: the parsers were written
     for the exact layout of each file, a new one must be checked by running
     the tests.
@@ -66,7 +79,13 @@ stay small because the whole file is loaded by the browser:
                  # other sources, cited by "name" instead of "guide <title>
                  # <edition>" (see hdf_parser.HDF_SOURCES)
                  "hdf-arrete": {"name": "arrêté ARS ...", "title": ...,
-                                "edition": "2023", "url": "..."}},
+                                "edition": "2023", "url": "..."},
+                 # sources that are not PDFs: "link" replaces "<url>#page=N"
+                 # ("{}" = the record's "page", here an INSEE code), "at"
+                 # replaces "page N du PDF" in the link text
+                 "anap": {"name": "carte ANAP ...", ..., "link":
+                          "https://...?Code%20INSEE={}&...", "at":
+                          "carte filtrée sur la commune {}"}},
     "cpoa": {"name": ..., "addr": ..., "phones": [...], "note": ..., "d": "75", "page": 157},
       "sectors": {
         "75G04": {
@@ -158,14 +177,16 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.8.0"
+__version__ = "0.9.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
 # script directory from sys.path).
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from datafile import read_data, write_data  # noqa: E402
+from datafile import merge_data, read_data, write_data  # noqa: E402
+from anap_parser import ANAP_SOURCE, add_anap, read_moves, read_rows  # noqa: E402
+from departments import DEPT_NAMES  # noqa: E402
 from llm_pages import render_pages  # noqa: E402
 from communes import match_commune, normalize_name, parse_qualifier, split_part  # noqa: E402
 from index_parser import IndexRow, parse_index  # noqa: E402
@@ -177,7 +198,7 @@ from identity import assign_identities  # noqa: E402
 from ghu_parser import GHU_GUIDE, ghu_guide_path, match_aliases, parse_ghu_guide  # noqa: E402
 from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, HDF_DEPTS, HDF_SOURCES, ArreteRow, parse_annuaire, parse_arrete, source_path  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
-from paths import COMMUNES_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
+from paths import ANAP_FILE, ANAP_MOVES_FILE, COMMUNES_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
 SITE_CONFIG_NAME = "site-config.js"
 
@@ -558,34 +579,63 @@ def ensure_pdfs() -> None:
         get_pdf(label=label, path=path, meta=meta)
 
 
+# Communes whose sectors are given per municipal arrondissement: Paris,
+# Marseille, Lyon. The app lists their arrondissements instead.
+SPLIT_COMMUNES = {"75056", "13055", "69123"}
+
+
 def fetch_official_communes() -> dict[str, list[dict]]:
     """
-    Official communes of the covered departments from geo.api.gouv.fr.
+    Official communes of the metropolitan departments from geo.api.gouv.fr.
 
     Île-de-France (GUIDES) comes first, then the Hauts-de-France departments
-    (HDF_DEPTS): the build numbers the communes in this order (CommuneTable),
-    so appending a department never shifts the index of an IDF commune.
+    (HDF_DEPTS), then the others (DEPT_NAMES order): the build numbers the
+    communes in this order (CommuneTable), so the communes of data.jsonl are
+    a prefix of the list and france.jsonl only appends to it (streets refer
+    to their commune by index).
+
+    Two requests (all communes, all municipal arrondissements) rather than
+    one per department: about 3 MB in total either way, but 2 round trips
+    instead of 96.
 
     Returns
     -------
     dict[str, list[dict]]
         {dept: [{"nom", "code", "codesPostaux"}, ...]} in the API order;
-        for Paris, the 20 arrondissements (the commune itself is useless).
+        for Paris, Marseille and Lyon, their arrondissements instead of the
+        commune itself (the sectors are given per arrondissement).
     """
-    base = "https://geo.api.gouv.fr/communes?fields=nom,code,codesPostaux"
-    out: dict[str, list[dict]] = {}
-    for dept in [*GUIDES, *HDF_DEPTS]:
-        extra = "&type=arrondissement-municipal" if dept == "75" else ""
-        with urllib.request.urlopen(f"{base}&codeDepartement={dept}{extra}", timeout=30) as resp:
-            out[dept] = json.load(resp)
-        logger.info(f"{dept}: {len(out[dept])} communes")
+    base = "https://geo.api.gouv.fr/communes?fields=nom,code,codesPostaux,codeDepartement"
+    with urllib.request.urlopen(base, timeout=60) as resp:
+        communes = json.load(resp)
+    with urllib.request.urlopen(f"{base}&type=arrondissement-municipal", timeout=60) as resp:
+        arrondissements = json.load(resp)
+    out: dict[str, list[dict]] = {d: [] for d in [*GUIDES, *HDF_DEPTS, *DEPT_NAMES]}
+    for c in communes:
+        dept = c.pop("codeDepartement")
+        # Overseas departments (971...) are not covered: not in DEPT_NAMES.
+        if dept not in out:
+            continue
+        if c["code"] in SPLIT_COMMUNES:
+            continue
+        out[dept].append(c)
+    for a in arrondissements:
+        out[a.pop("codeDepartement")].append(a)
+    logger.info(f"{sum(map(len, out.values()))} communes in {len(out)} departments")
     return out
 
 
 def save_communes(official: dict[str, list[dict]]) -> None:
     """Write the local communes fallback (data/geo-api-communes.json)."""
     COMMUNES_FILE.parent.mkdir(parents=True, exist_ok=True)
-    COMMUNES_FILE.write_text(json.dumps(official, ensure_ascii=False, indent=1), encoding="utf-8")
+    # One commune per line: compact (about 35000 communes) yet readable in
+    # `git diff` when geo.api changes a commune.
+    lines = []
+    for i, (dept, communes) in enumerate(official.items()):
+        body = ",\n".join(json.dumps(c, ensure_ascii=False) for c in communes)
+        sep = "," if i < len(official) - 1 else ""
+        lines.append(f"{json.dumps(dept)}: [\n{body}\n]{sep}")
+    COMMUNES_FILE.write_text("{\n" + "\n".join(lines) + "\n}\n", encoding="utf-8")
     logger.info(f"wrote {COMMUNES_FILE}")
 
 
@@ -780,10 +830,9 @@ class CommuneTable:
         self.by_insee: dict[str, int] = {}
         for dept, communes in official.items():
             for c in communes:
-                name = c["nom"]
-                if dept == "75":
-                    # "Paris 15e Arrondissement" -> "Paris 15e", as in the app.
-                    name = name.replace(" Arrondissement", "")
+                # "Paris 15e Arrondissement" -> "Paris 15e", as in the app
+                # (also "Marseille 1er", "Lyon 3e").
+                name = c["nom"].replace(" Arrondissement", "")
                 self.by_insee[c["code"]] = len(self.entries)
                 self.entries.append(
                     {"d": dept, "name": name, "insee": c["code"], "cp": c["codesPostaux"], "alias": [], "streets": False, "parts": []}
@@ -1019,6 +1068,20 @@ def build() -> None:
     # IDF ones in `table` anyway (see fetch_official_communes).
     add_hdf(table=table, sectors=sectors, guides=guides)
 
+    # Last: every other department from the ANAP map, whose rows of the
+    # departments above are ignored (their sources are more precise: CMPs,
+    # streets). The CSV is checked like a PDF: a new extraction must be
+    # reviewed before use.
+    check_pdf(path=ANAP_FILE, expected=ANAP_SOURCE["sha256"], label="ANAP")
+    add_anap(
+        entries=table.entries,
+        sectors=sectors,
+        guides=guides,
+        skip={*GUIDES, *HDF_DEPTS},
+        rows=read_rows(ANAP_FILE),
+        moves=read_moves(ANAP_MOVES_FILE),
+    )
+
     ghu = ensure_ghu_guide()
     if ghu is not None:
         logger.info(f"GHU Paris: aliases for {add_aliases(sectors, ghu)} Paris structures")
@@ -1029,28 +1092,50 @@ def build() -> None:
     groups = assign_identities(sectors=sectors, units=units)
     logger.info(f"{groups} groups of structures printed several times (key \"k\")")
 
-    uncovered = [e["name"] for e in table.entries if not e["parts"] and not e["streets"]]
+    uncovered = [f"{e['name']} ({e['insee']})" for e in table.entries if not e["parts"] and not e["streets"]]
     if uncovered:
-        logger.warning(f"official communes absent from the guide indexes: {uncovered}")
-    data = {
-        "generated": dt.date.today().isoformat(),
-        "guides": guides,
-        "cpoa": CPOA,
-        "sectors": sectors,
-        "units": units,
-        "communes": table.entries,
-        "streets": streets,
+        logger.warning(f"{len(uncovered)} official communes absent from the sources: {uncovered}")
+
+    # Split: the ANAP records go to france.jsonl. Its communes are the end of
+    # table.entries (see fetch_official_communes), so the street indexes of
+    # data.jsonl stay valid once the app appends them (datafile.merge_data).
+    today = dt.date.today().isoformat()
+    local = {*GUIDES, *HDF_DEPTS}
+    n_local = sum(1 for e in table.entries if e["d"] in local)
+    assert all(e["d"] in local for e in table.entries[:n_local]), "IDF/HdF communes must come first"
+    files = {
+        OUT_FILE: {
+            "generated": today,
+            "guides": {k: v for k, v in guides.items() if k != "anap"},
+            "cpoa": CPOA,
+            "sectors": {k: v for k, v in sectors.items() if v.get("g") != "anap"},
+            "units": units,
+            "communes": table.entries[:n_local],
+            "streets": streets,
+        },
+        FRANCE_FILE: {
+            "generated": today,
+            "guides": {"anap": guides["anap"]},
+            # The CPOA is the Paris psychiatric emergency desk: not repeated
+            # here, the app keeps the one of data.jsonl.
+            "cpoa": None,
+            "sectors": {k: v for k, v in sectors.items() if v.get("g") == "anap"},
+            "units": [],
+            "communes": table.entries[n_local:],
+            "streets": [],
+        },
     }
-    write_data(data, OUT_FILE)
-    logger.info(
-        f"wrote {OUT_FILE} ({OUT_FILE.stat().st_size // 1024} KiB): {len(sectors)} sectors, {len(units)} units, "
-        f"{len(table.entries)} communes, {len(streets)} streets"
-    )
+    for path, data in files.items():
+        write_data(data, path)
+        logger.info(
+            f"wrote {path} ({path.stat().st_size // 1024} KiB): {len(data['sectors'])} sectors, {len(data['units'])} units, "
+            f"{len(data['communes'])} communes, {len(data['streets'])} streets"
+        )
 
 
 def markdown_pages() -> dict[str, str]:
     """
-    The Markdown pages for AI assistants, from web/data.jsonl.
+    The Markdown pages for AI assistants, from web/data.jsonl and web/france.jsonl.
 
     Returns
     -------
@@ -1058,10 +1143,16 @@ def markdown_pages() -> dict[str, str]:
         Path relative to the site root -> content, e.g. {"llms.txt": ...,
         "md/commune/75115.md": ...} (see llm_pages.render_pages).
     """
-    # Department names: the Psycom guide titles, then the Hauts-de-France
-    # departments, flagged experimental like in the app's zone selector.
-    names = {d: g["title"] for d, g in GUIDES.items()} | HDF_DEPTS
-    return render_pages(data=read_data(OUT_FILE), dept_names=names, experimental=set(HDF_DEPTS))
+    data = read_data(OUT_FILE)
+    # france.jsonl is optional here (an older build may lack it): the pages
+    # then cover Île-de-France and Hauts-de-France only.
+    if FRANCE_FILE.exists():
+        data = merge_data(data, read_data(FRANCE_FILE))
+    # Department names: the Psycom guide titles, then every other one. All
+    # but Île-de-France are flagged experimental, as in the app's zone
+    # selector.
+    names = DEPT_NAMES | {d: g["title"] for d, g in GUIDES.items()}
+    return render_pages(data=data, dept_names=names, experimental=set(DEPT_NAMES) - set(GUIDES))
 
 
 class SiteHandler(http.server.SimpleHTTPRequestHandler):

@@ -11,6 +11,9 @@ Psycom PDFs. It is JSON Lines, one record per line, each with a type `t`:
     {"t": "commune", "d": "93", "name": "Saint-Denis", ...}
     {"t": "street", "r": ["Abbé Groult rue", 14, "1-49", [[1, 1, 49]], "75G16", "75I07", 247]}
 
+web/france.jsonl (the departments from the ANAP map) has the same format;
+merge_data appends it to web/data.jsonl.
+
 Reading it back gives the dict documented in the header of build_data.py
 (`{"generated", "guides", "cpoa", "sectors", "units", "communes",
 "streets"}`), which
@@ -108,3 +111,42 @@ def read_data(path: Path) -> dict:
         else:
             raise ValueError(f"unknown record type {kind!r} in {path}")
     return data
+
+
+def merge_data(base: dict, extra: dict) -> dict:
+    """
+    Add a second data file (web/france.jsonl) to a first one (web/data.jsonl).
+
+    Mirrors `mergeData` of web/common.js (the app does the same in the
+    browser). The communes of `extra` are appended, so the street indexes
+    of `base` stay valid: build_data.py writes the two files from one commune
+    list, base first. Meta fields (generated, cpoa) are those of `base`.
+
+    Parameters
+    ----------
+    base, extra : dict
+        Data dicts as returned by read_data.
+
+    Returns
+    -------
+    dict
+        A new dict; the inputs are not modified.
+
+    Examples
+    --------
+    >>> a = {"generated": "d", "guides": {"75": {}}, "cpoa": {}, "sectors": {"75G01": {}},
+    ...      "units": [], "communes": [{"name": "A"}], "streets": [["r", 0]]}
+    >>> b = {"generated": "d", "guides": {"anap": {}}, "cpoa": None, "sectors": {"01G01": {}},
+    ...      "units": [], "communes": [{"name": "B"}], "streets": []}
+    >>> m = merge_data(a, b)
+    >>> sorted(m["guides"]), [c["name"] for c in m["communes"]], m["streets"]
+    (['75', 'anap'], ['A', 'B'], [['r', 0]])
+    """
+    return {
+        **base,
+        "guides": {**base["guides"], **extra["guides"]},
+        "sectors": {**base["sectors"], **extra["sectors"]},
+        "units": base["units"] + extra["units"],
+        "communes": base["communes"] + extra["communes"],
+        "streets": base["streets"] + extra["streets"],
+    }

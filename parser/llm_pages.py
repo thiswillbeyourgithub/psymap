@@ -17,8 +17,9 @@ browse on its own, without any server-side code (they are static files)::
 
 An agent answering "which sector for 12 rue Lecourbe, Paris?" goes
 llms.txt -> departement/75.md -> commune/75115.md (street table) ->
-secteur/75G16.md. Every page cites its source PDF with a "#page=" link, as
-the app does.
+secteur/75G16.md. Every page cites its source with a link to check it, as
+the app does: a "#page=" link into a PDF, or for the departments from the
+ANAP map, that map filtered on the commune (source_link).
 
 Links are root-relative ("/md/commune/75115.md"): the pages work on any
 host (the public site, `build_data.py serve`) without hardcoding the domain.
@@ -36,6 +37,7 @@ Written with Claude Code.
 from __future__ import annotations
 
 from collections import defaultdict
+from urllib.parse import quote
 
 # Departments whose data does not come from a Psycom guide (see
 # hdf_parser.HDF_DEPTS), flagged as experimental like in the app's zone
@@ -94,9 +96,14 @@ def source_name(guide: dict) -> str:
     return guide.get("name") or f"guide {guide['title']} {guide['edition']}"
 
 
-def pdf_link(data: dict, key: str, page: int, what: str = "source") -> str:
+def source_link(data: dict, key: str, page: int | str, what: str = "source") -> str:
     """
-    Markdown link to a page of a source PDF.
+    Markdown link to the place of a source a record comes from.
+
+    Mirrors `sourceLink` of web/common.js. For a PDF, the page; for a
+    source with a "link" template (the ANAP map, see anap_parser.py), the
+    template filled with the record's "page" (an INSEE code there), so every
+    record can be checked online either way.
 
     Parameters
     ----------
@@ -105,17 +112,21 @@ def pdf_link(data: dict, key: str, page: int, what: str = "source") -> str:
     key : str
         Key of data["guides"]: the department for a Psycom record, the "g"
         of the record otherwise (the app reads it as `g ?? d`).
-    page : int
-        Physical page of the PDF (1-based).
+    page : int | str
+        Physical page of the PDF (1-based), or the value for the "link"
+        template, e.g. "01001".
     what : str
         Text before the source name.
 
     Returns
     -------
     str
-        e.g. "[source : guide Paris 2021, page 162](https://...pdf#page=162)".
+        e.g. "[source : guide Paris 2021, page 162](https://...pdf#page=162)",
+        "[source : carte ANAP ..., carte filtrée sur la commune 01001](https://...?Code%20INSEE=01001&...)".
     """
     g = data["guides"][key]
+    if "link" in g:
+        return f"[{what} : {source_name(g)}, {g['at'].replace('{}', str(page))}]({g['link'].replace('{}', quote(str(page)))})"
     return f"[{what} : {source_name(g)}, page {page}]({g['url']}#page={page})"
 
 
@@ -200,7 +211,7 @@ def cpoa_md(data: dict) -> str:
     """
     c = data["cpoa"]
     item = structure_md({"n": c["name"], "a": c["addr"], "p": c["phones"], "note": c.get("note", "")})
-    return f"{item}\n  {pdf_link(data, c['d'], c['page'])}"
+    return f"{item}\n  {source_link(data, c['d'], c['page'])}"
 
 
 def render_llms_txt(data: dict, dept_names: dict[str, str], experimental: set[str]) -> str:
@@ -228,8 +239,9 @@ def render_llms_txt(data: dict, dept_names: dict[str, str], experimental: set[st
         "",
         "> Secteur de psychiatrie (adulte « G » et enfant/adolescent « I ») d'une adresse, avec les "
         "structures (CMP, hôpitaux, urgences) qui le desservent. Île-de-France d'après les guides santé "
-        "mentale du Psycom ; quelques départements voisins en expérimental d'après les arrêtés de "
-        "sectorisation des ARS.",
+        "mentale du Psycom ; en expérimental, l'Oise et l'Aisne d'après l'arrêté de sectorisation de "
+        "l'ARS, et le reste de la France métropolitaine d'après la carte nationale de l'ANAP (secteurs "
+        "et établissement désigné, sans les CMP).",
         "",
         CAVEAT,
         "",
@@ -263,9 +275,11 @@ def render_llms_txt(data: dict, dept_names: dict[str, str], experimental: set[st
         "",
         "## Données brutes",
         "",
-        "- [data.jsonl](/data.jsonl) : toute la base structurée (communes, rues, secteurs, "
-        "structures), un objet JSON par ligne, celle que lit l'application. Format décrit dans le "
-        "README du dépôt.",
+        "- [data.jsonl](/data.jsonl) : la base structurée de l'Île-de-France, de l'Oise et de "
+        "l'Aisne (communes, rues, secteurs, structures), un objet JSON par ligne, celle que lit "
+        "l'application. Format décrit dans le README du dépôt.",
+        "- [france.jsonl](/france.jsonl) : les autres départements (carte ANAP), même format, à "
+        "ajouter à data.jsonl (ses communes suivent celles de data.jsonl).",
         "- [Application web](/) : la même recherche pour une personne, dans un navigateur.",
         "",
         "## Sources",
@@ -340,7 +354,7 @@ def unit_md(u: dict, data: dict) -> str:
     extra = [x for x in (u.get("sub"), AGE_LABELS.get(u.get("age", ""))) if x]
     if u.get("s"):
         extra.append("secteurs " + ", ".join(sector_link(code, data) for code in u["s"]))
-    extra.append(pdf_link(data, src_key(u), u["page"]))
+    extra.append(source_link(data, src_key(u), u["page"]))
     return structure_md(u["st"][0]) + "\n  " + " ; ".join(extra)
 
 
@@ -374,9 +388,9 @@ def render_commune(c: dict, streets: list[list], data: dict) -> str:
             lines.append(f"- **{label}** : adulte {sector_link(p['a'], data)}, enfant {sector_link(p['c'], data)}")
             if "pc" in p:
                 # Arrêté of an ARS: adult and child tables on different pages.
-                lines.append(f"  {pdf_link(data, src_key(c), p['page'], 'adulte')} ; {pdf_link(data, src_key(c), p['pc'], 'enfant')}")
+                lines.append(f"  {source_link(data, src_key(c), p['page'], 'adulte')} ; {source_link(data, src_key(c), p['pc'], 'enfant')}")
             else:
-                lines.append(f"  {pdf_link(data, src_key(c), p['page'])}")
+                lines.append(f"  {source_link(data, src_key(c), p['page'])}")
         lines.append("")
     if streets:
         lines += [
@@ -424,9 +438,14 @@ def render_secteur(code: str, data: dict, communes: list[str], units: list[dict]
     lines = [f"# Secteur {code} ({kind})", ""]
     if s.get("att"):
         lines += [s["att"], ""]
-    lines += [CAVEAT, "", "## Structures du secteur", "", "Le CMP (centre médico-psychologique) est la porte d'entrée habituelle.", ""]
-    lines += [structure_md(st) for st in s["st"]]
-    lines += ["", pdf_link(data, src_key(s), s["page"])]
+    lines += [CAVEAT, "", "## Structures du secteur", ""]
+    if s["st"]:
+        lines += ["Le CMP (centre médico-psychologique) est la porte d'entrée habituelle.", ""]
+        lines += [structure_md(st) for st in s["st"]]
+    else:
+        # ANAP sectors: the map gives the établissement, not its CMPs.
+        lines.append(NO_STRUCTURE)
+    lines += ["", source_link(data, src_key(s), s["page"])]
     if s["shared"]:
         lines.append(f"Bloc commun avec {', '.join(sector_link(x, data) for x in s['shared'])}.")
     if not s["own"]:
@@ -441,6 +460,11 @@ def render_secteur(code: str, data: dict, communes: list[str], units: list[dict]
         lines += [f"- {x}" for x in communes]
         lines.append("")
     return "\n".join(lines)
+
+
+# Shown for a sector whose source lists no structure (ANAP map), same text
+# as the app (web/app.js sectorHtml).
+NO_STRUCTURE = "Pas de coordonnées dans la source : contactez l'établissement désigné pour connaître le CMP du secteur."
 
 
 def render_pages(data: dict, dept_names: dict[str, str], experimental: set[str]) -> dict[str, str]:

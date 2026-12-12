@@ -16,7 +16,7 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "parser"))
 
-from paths import COMMUNES_FILE, OUT_FILE as DATA_FILE  # noqa: E402
+from paths import COMMUNES_FILE, FRANCE_FILE, OUT_FILE as DATA_FILE  # noqa: E402
 
 
 @pytest.fixture(scope="session")
@@ -31,6 +31,18 @@ def data() -> dict:
     from datafile import read_data
 
     return read_data(DATA_FILE)
+
+
+@pytest.fixture(scope="session")
+def france() -> dict:
+    """The built web/france.jsonl (the ANAP departments, loaded by the app
+    only in the experimental "Toute la France" zone), skipped until built
+    like data.jsonl."""
+    if not FRANCE_FILE.exists():
+        pytest.skip("web/france.jsonl not built, run `python parser/build_data.py build`")
+    from datafile import read_data
+
+    return read_data(FRANCE_FILE)
 
 
 @pytest.fixture(scope="session")

@@ -54,6 +54,7 @@ from pathlib import Path
 import fitz
 
 from paths import PDF_DIR
+from departments import DEPT_NAMES
 
 # Downloaded documents. "name" is how the web app cites them in its source
 # links and footers (web/common.js pdfLink, sourcesText), where the Psycom
@@ -82,7 +83,8 @@ HDF_SOURCES: dict[str, dict[str, str]] = {
 # Departments read from these documents, with their name. Only the ones whose
 # tables were checked are listed: adding one is a matter of adding it here
 # and checking the tests (tests/test_hdf_parser.py).
-HDF_DEPTS: dict[str, str] = {"60": "Oise", "02": "Aisne"}
+# Names from departments.py, the single list of department names.
+HDF_DEPTS: dict[str, str] = {d: DEPT_NAMES[d] for d in ("60", "02")}
 
 # Official communes (geo.api.gouv.fr) whose INSEE code is not the one of
 # their arrêté row, mapped to the row to read. The arrêté (December 2023)

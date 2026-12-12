@@ -198,8 +198,11 @@ def test_known_guide_typos_are_kept(data: dict) -> None:
 
 
 # ---------------------------------------------------------------- communes
-def test_every_official_commune_is_present(data: dict, official: dict) -> None:
-    ours = {c["insee"] for c in data["communes"]}
+def test_every_official_commune_is_present(data: dict, france: dict, official: dict) -> None:
+    """data/geo-api-communes.json lists every metropolitan commune: those of
+    the Psycom and Hauts-de-France departments are in data.jsonl, the others
+    in france.jsonl (see tests/test_france.py)."""
+    ours = {c["insee"] for c in data["communes"] + france["communes"]}
     theirs = {c["code"] for communes in official.values() for c in communes}
     assert theirs - ours == set()
 

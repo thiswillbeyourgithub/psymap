@@ -29,7 +29,7 @@ def test_every_commune_and_sector_has_a_page(pages: dict, data: dict) -> None:
 def test_local_links_resolve(pages: dict) -> None:
     """An agent following a link never lands on a 404: every root-relative
     link names a generated page, the data dump or the app itself."""
-    targets = set(pages) | {"data.jsonl", ""}
+    targets = set(pages) | {"data.jsonl", "france.jsonl", ""}
     broken = {(path, link) for path, text in pages.items() for link in LOCAL_LINK_RE.findall(text) if link[1:] not in targets}
     assert not broken, sorted(broken)[:5]
 

@@ -306,16 +306,25 @@ def test_required_pdfs_cover_every_source() -> None:
         assert meta["url"].startswith("https://") and len(meta["sha256"]) == 64, path
 
 
-def test_hdf_departments_come_after_idf(monkeypatch: pytest.MonkeyPatch) -> None:
+def test_official_communes_order(monkeypatch: pytest.MonkeyPatch) -> None:
     # Appending a department must not renumber the IDF communes (streets
-    # refer to them by index): the IDF departments are fetched first.
-    asked = []
+    # refer to them by index, data.jsonl must be a prefix of the list for
+    # france.jsonl to be appended): IDF first, then Hauts-de-France, then the
+    # rest, whatever the API order. Paris, Marseille and Lyon are replaced by
+    # their arrondissements, overseas departments are left out.
+    def c(code: str, nom: str) -> dict:
+        return {"nom": nom, "code": code, "codesPostaux": [], "codeDepartement": code[:2]}
 
-    class Resp(FakeResponse):
-        def __init__(self, url: str) -> None:
-            asked.append(url.split("codeDepartement=")[1][:2])
-            super().__init__(b"[]")
+    communes = [c("01001", "A"), c("13055", "Marseille"), c("60057", "B"), c("75056", "Paris"), c("77001", "C"), {**c("97101", "D"), "codeDepartement": "971"}]
+    arrondissements = [c("13201", "Marseille 1er Arrondissement"), c("75101", "Paris 1er Arrondissement")]
 
-    monkeypatch.setattr(urllib.request, "urlopen", lambda url, timeout: Resp(url))
-    build_data.fetch_official_communes()
-    assert asked == [*build_data.GUIDES, *build_data.HDF_DEPTS]
+    def urlopen(url: str, timeout: int) -> FakeResponse:
+        body = arrondissements if "arrondissement-municipal" in url else communes
+        return FakeResponse(json.dumps(body).encode())
+
+    monkeypatch.setattr(urllib.request, "urlopen", urlopen)
+    out = build_data.fetch_official_communes()
+    order = [x["code"] for d in out.values() for x in d]
+    assert order == ["75101", "77001", "60057", "01001", "13201"]
+    assert list(out)[: len(build_data.GUIDES) + len(build_data.HDF_DEPTS)] == [*build_data.GUIDES, *build_data.HDF_DEPTS]
+    assert "971" not in out and all("codeDepartement" not in x for d in out.values() for x in d)
