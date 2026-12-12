@@ -865,13 +865,14 @@ export function isCmp(name) {
  */
 function sectorCodes(code) {
   const c = code.toLowerCase();
-  const m = c.match(/^(\d\d[gi])(\d\d)-(\d\d)$/);
+  const m = c.match(/^(\d[\dab][gi])(\d\d)-(\d\d)$/);
   return m ? [c, m[1] + m[2], m[1] + m[3]] : [c];
 }
 
-// A typed sector code: "75G16", "75 g 16", "75g1" (prefix), "95g05-a", or
-// without department "g18" (every department's 18th adult sector).
-const SECTOR_QUERY_RE = /^(\d\d)?\s*([gi])\s*(\d{0,2}(?:-[a-z0-9]+)?)$/i;
+// A typed sector code: "75G16", "75 g 16", "75g1" (prefix), "95g05-a",
+// "2ag01" (Corsica: departments 2A and 2B, zone "fr"), or without department
+// "g18" (every department's 18th adult sector).
+const SECTOR_QUERY_RE = /^(\d[\dab])?\s*([gi])\s*(\d{0,2}(?:-[a-z0-9]+)?)$/i;
 
 /**
  * Sectors whose code matches a typed code, in data order (by department).
@@ -889,7 +890,9 @@ const SECTOR_QUERY_RE = /^(\d\d)?\s*([gi])\s*(\d{0,2}(?:-[a-z0-9]+)?)$/i;
 function sectorQuery(data, m) {
   const [, dept, letter, rest] = m;
   const q = (letter + rest).toLowerCase();
-  if (dept) return Object.keys(data.sectors).filter((code) => sectorCodes(code).some((c) => c.startsWith(dept + q)));
+  // dept is lowered too: sectorCodes gives lower case codes, and "2AG01"
+  // (Corsica) must find "2ag01".
+  if (dept) return Object.keys(data.sectors).filter((code) => sectorCodes(code).some((c) => c.startsWith(dept.toLowerCase() + q)));
   if (!/^\d\d/.test(rest)) return null;
   const hit = (c) => c.slice(2) === q || c.slice(2).startsWith(q + "-");
   return Object.keys(data.sectors).filter((code) => sectorCodes(code).some(hit));

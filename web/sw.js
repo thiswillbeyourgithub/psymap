@@ -30,6 +30,11 @@ const CACHE = "psymap-v1";
 // Everything both pages need to start offline. cache.addAll fails the whole
 // install if one file is missing, which is wanted: a half-filled cache would
 // break offline use silently. tests/test_pwa.py checks every entry exists.
+// france.jsonl (the ANAP departments, about 6 MB) is left out on purpose:
+// only the experimental "Toute la France" zone fetches it (app.js
+// ensureFrance), so precaching it would make every install download it.
+// Once fetched it is stored by networkFirst like any other file, so that
+// zone works offline too after one online use.
 const PRECACHE = [
   "./",
   "print.html",

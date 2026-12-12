@@ -8,7 +8,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, adaptiveDebounce,
-  holder, unitCode, sectorKind, unitKinds, unitLabel, src, pdfLink, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
+  holder, unitCode, sectorKind, unitKinds, unitLabel, src, sourceLink, mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
 } from "../web/common.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
@@ -226,9 +226,9 @@ test("src: a record's own source, else its department's Psycom guide", () => {
   assert.ok(data.guides[src(beauvais)].name.startsWith("arrêté ARS Hauts-de-France"));
 });
 
-test("pdfLink cites a Psycom guide by title and edition, another source by name", () => {
-  assert.match(pdfLink(data, "75", 12, "Fiche secteur"), /Fiche secteur : guide Paris 2021, page 12 du PDF</);
-  const html = pdfLink(data, "f2rsm-cmp", 5, "Fiche secteur");
+test("sourceLink cites a Psycom guide by title and edition, another source by name", () => {
+  assert.match(sourceLink(data, "75", 12, "Fiche secteur"), /Fiche secteur : guide Paris 2021, page 12 du PDF</);
+  const html = sourceLink(data, "f2rsm-cmp", 5, "Fiche secteur");
   assert.match(html, /href="https:\/\/www\.f2rsmpsy\.fr\/fichs\/32486\.pdf#page=5"/);
   assert.match(html, /Fiche secteur : annuaire des CMP des Hauts-de-France, F2RSM Psy, février 2025, page 5 du PDF</);
 });
@@ -268,4 +268,29 @@ test("zoneData refuses data whose Île-de-France communes are not first", () => 
 test("cpoaHtml adds the 15 outside Île-de-France only", () => {
   assert.doesNotMatch(cpoaHtml(zoneData(data, "idf"), "Adresse introuvable."), /SAMU/);
   assert.match(cpoaHtml(zoneData(data, "fr"), "Adresse introuvable."), /appelez le <b>15<\/b> \(SAMU\)/);
+});
+
+test("sectorKind reads Corsican codes", () => {
+  assert.equal(sectorKind("2AI01"), "c");
+  assert.equal(sectorKind("2BG03"), "a");
+});
+
+test("sourceLink fills the link template of a source without PDF", () => {
+  // The ANAP map is filtered by an INSEE code instead of "#page=N".
+  const d = { guides: { anap: { name: "carte ANAP", link: "https://x.test/map?Code%20INSEE={}&v=1", at: "carte filtrée sur la commune {}" } } };
+  const html = sourceLink(d, "anap", "2A001", "Fiche secteur");
+  assert.match(html, /href="https:\/\/x\.test\/map\?Code%20INSEE=2A001&amp;v=1"/);
+  assert.match(html, />Fiche secteur : carte ANAP, carte filtrée sur la commune 2A001</);
+});
+
+test("mergeData appends the extra records and keeps the base meta", () => {
+  const base = { version: 1, guides: { 75: {} }, sectors: { "75G01": {} }, units: [1], communes: [{ insee: "75101" }], streets: [[0]] };
+  const extra = { version: 2, guides: { anap: {} }, sectors: { "01G01": {} }, units: [], communes: [{ insee: "01001" }], streets: [] };
+  const m = mergeData(base, extra);
+  assert.equal(m.version, 1);
+  assert.deepEqual(Object.keys(m.guides), ["75", "anap"]);
+  assert.deepEqual(Object.keys(m.sectors), ["75G01", "01G01"]);
+  assert.deepEqual(m.communes.map((c) => c.insee), ["75101", "01001"]);
+  assert.deepEqual(m.streets, [[0]]);
+  assert.deepEqual(base.communes.length, 1);
 });

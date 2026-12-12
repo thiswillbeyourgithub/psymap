@@ -14,7 +14,7 @@ import {
   communeCompletions, streetCompletions, searchFields, searchStructures, isCmp, structureId,
 } from "./search.js";
 import {
-  esc, tel, pdfLink, cpoaHtml, src, sourcesText, zoneData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
+  esc, tel, sourceLink, cpoaHtml, src, sourcesText, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
   loadData, LOAD_ERROR, injectAnalytics, registerServiceWorker, showVersion, adaptiveDebounce, SITE,
   RECENT_KEY, pruneRecent, addRecent,
 } from "./common.js";
@@ -42,11 +42,20 @@ let ages = AGES.includes(localStorage.getItem(AGES_KEY)) ? localStorage.getItem(
 
 /* Zone searched (common.js ZONES and zoneData): "idf" by default, "fr" adds
  * the experimental departments outside Île-de-France. Kept across visits
- * like the ages. `fullData` is the whole data.jsonl, `idx` is rebuilt from
- * its zone restriction on each change (buildIndex takes ~100 ms). */
+ * like the ages. `fullData` is data.jsonl, plus france.jsonl once loaded;
+ * `idx` is rebuilt from its zone restriction on each change (buildIndex
+ * takes ~100 ms for data.jsonl alone).
+ *
+ * france.jsonl (the other departments, from the ANAP map, about 530 KB
+ * compressed, twice data.jsonl) is only fetched the first time the zone
+ * "fr" is used: most users stay in Île-de-France and should not pay for it.
+ * `franceLoad` is that fetch, shared by every caller; it is reset on
+ * failure so the next zone change tries again. */
 const ZONE_KEY = "psymap.zone";
 let zone = ZONES.includes(localStorage.getItem(ZONE_KEY)) ? localStorage.getItem(ZONE_KEY) : "idf";
 let fullData = null;
+let franceLoad = null;
+let franceLoaded = false;
 
 /* Recent searches (common.js addRecent / pruneRecent: last 5, 72 h, this
  * browser only). Shown in place of the results while the search box is
@@ -97,9 +106,12 @@ const showHit = (code) => (code.startsWith("U") ? unitKinds(holder(idx.data, cod
 
 const PRINTER_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>`;
 
-/** Guide page link (common.js pdfLink bound to the loaded data). */
+/** Source link, PDF page or ANAP map (common.js sourceLink bound to the loaded data). */
 // `key` is the source of the record, see common.js src.
-const srcLink = (key, page, what) => pdfLink(idx.data, key, page, what);
+const srcLink = (key, page, what) => sourceLink(idx.data, key, page, what);
+/** Text of a source link: `pdfWhat` ("Fiche secteur") for a PDF page, a
+ * neutral one for a source that is a filtered map (no fiche, no index). */
+const srcWhat = (key, pdfWhat) => (idx.data.guides[key].link ? "Vérifier sur la carte" : pdfWhat);
 
 /**
  * One structure: a checkbox to add it to the print selection, its details,
@@ -169,6 +181,9 @@ function sectorHtml(code, kind) {
   const notes = [];
   if (s.shared.length) notes.push(`Bloc commun avec ${s.shared.map(esc).join(", ")}.`);
   if (!s.own) notes.push("Pas de page propre dans le guide : coordonnées tirées d'une liste intersectorielle.");
+  // ANAP sectors: the map gives the établissement désigné, not its CMPs.
+  // Same text as parser/llm_pages.py NO_STRUCTURE.
+  if (!s.st.length) notes.push("Pas de coordonnées dans la source : contactez l'établissement désigné pour connaître le CMP du secteur.");
   return `<div class="sector">
     <div class="sh"><span class="kind">${title}</span> <b>${esc(code)}</b></div>
     ${s.att ? `<div class="att">${esc(s.att)}</div>` : ""}
@@ -176,7 +191,7 @@ function sectorHtml(code, kind) {
     ${rest.length ? `<details><summary>${rest.length} autre(s) structure(s)</summary><ul class="st">${rest.map(st).join("")}</ul></details>` : ""}
     ${unitsHtml(code, kind, s)}
     ${notes.length ? `<p class="note">${notes.join(" ")}</p>` : ""}
-    ${srcLink(src(s), s.page, "Fiche secteur")}
+    ${srcLink(src(s), s.page, srcWhat(src(s), "Fiche secteur"))}
   </div>`;
 }
 
@@ -284,7 +299,7 @@ function groupHtml(g) {
  *   // two links: "Secteur adulte : arrêté ..., page 38 du PDF", "Secteur enfant : ..., page 122 du PDF"
  */
 function partSources(c, p) {
-  if (p.pc === undefined) return srcLink(src(c), p.page, "Index des communes");
+  if (p.pc === undefined) return srcLink(src(c), p.page, srcWhat(src(c), "Index des communes"));
   return `${showKind("a") ? srcLink(src(c), p.page, "Secteur adulte") : ""}${showKind("c") ? srcLink(src(c), p.pc, "Secteur enfant") : ""}`;
 }
 
@@ -317,7 +332,10 @@ function communeHtml(c) {
     )
     .join("");
   const streetHint = c.streets ? `<p class="info">Pour cette commune le guide a aussi un index des rues : tapez la rue pour être sûr.</p>` : "";
-  const split = multi ? `<p class="info">Commune partagée entre plusieurs secteurs : le quartier décide.</p>` : "";
+  // The ANAP map gives the sectors of a split city (Nice: 6 adult sectors)
+  // but not which quartier goes to which.
+  const unknownSplit = idx.data.guides[src(c)].link ? " La source ne dit pas lesquels : renseignez-vous auprès des établissements désignés." : "";
+  const split = multi ? `<p class="info">Commune partagée entre plusieurs secteurs : le quartier décide.${unknownSplit}</p>` : "";
   return `<article class="card"><h2>${name}</h2>${split}${streetHint}${parts}</article>`;
 }
 
@@ -679,11 +697,8 @@ document.addEventListener("change", (e) => {
   zone = e.target.value;
   localStorage.setItem(ZONE_KEY, zone);
   if (!fullData) return;
-  useZone();
-  // Communes picked in the advanced search may be outside the new zone.
-  setCommunes(adv.communes.filter((ci) => ci < idx.communes.length));
-  if (adv.on) renderAdv();
-  else render();
+  refreshZone();
+  ensureFrance();
 });
 $("#geo").addEventListener("click", geocode);
 $("#about-btn").addEventListener("click", () => $("#about").showModal());
@@ -704,7 +719,37 @@ $("#site").href = `https://${SITE}`;
 /** Index the data of the current zone and show its sources in the footer. */
 function useZone() {
   idx = buildIndex(zoneData(fullData, zone));
-  $("#meta").textContent = `Données : ${sourcesText(idx.data, Object.keys(idx.data.guides))}, extraites le ${fullData.generated}.`;
+  const pending = zone === "fr" && !franceLoaded ? " Chargement des autres départements…" : "";
+  $("#meta").textContent = `Données : ${sourcesText(idx.data, Object.keys(idx.data.guides))}, extraites le ${fullData.generated}.${pending}`;
+}
+
+/** Re-index after a zone or data change, and redraw what is on screen. */
+function refreshZone() {
+  useZone();
+  // Communes picked in the advanced search may be outside the new zone.
+  setCommunes(adv.communes.filter((ci) => ci < idx.communes.length));
+  if (adv.on) renderAdv();
+  else render();
+}
+
+/**
+ * Fetch france.jsonl once (see `franceLoad`), then redraw if the zone is
+ * still "fr". On failure the app keeps working with data.jsonl alone.
+ */
+function ensureFrance() {
+  if (franceLoaded || zone !== "fr") return;
+  franceLoad ??= loadData("france.jsonl").then(
+    (extra) => {
+      fullData = mergeData(fullData, extra);
+      franceLoaded = true;
+      if (zone === "fr") refreshZone();
+    },
+    (err) => {
+      console.warn("france.jsonl", err);
+      franceLoad = null;
+      $("#meta").textContent += " Échec du chargement des autres départements.";
+    },
+  );
 }
 
 loadData()
@@ -718,6 +763,7 @@ loadData()
     input.disabled = false;
     input.placeholder = "ex. 12 rue Lecourbe 75015, Étampes, rue Hoche Montreuil";
     render();
+    ensureFrance();
   })
   .catch(() => {
     out.innerHTML = `<p class="warn">${LOAD_ERROR}</p>`;

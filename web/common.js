@@ -39,14 +39,39 @@ export function parseDataJsonl(text) {
 }
 
 /**
- * Load and parse data.jsonl, next to the page. The file is generated (not
+ * Load and parse a data file next to the page. The files are generated (not
  * committed): a 404 means the build did not run, hence the explicit error.
+ * @param {string} file "data.jsonl" (Île-de-France and Hauts-de-France,
+ *   loaded at startup) or "france.jsonl" (the other departments, from the
+ *   ANAP map, loaded only for the zone "fr", see mergeData)
  * @returns {Promise<object>} the parsed data (see parseDataJsonl)
  */
-export async function loadData() {
-  const r = await fetch("data.jsonl");
-  if (!r.ok) throw new Error(`data.jsonl: HTTP ${r.status}`);
+export async function loadData(file = "data.jsonl") {
+  const r = await fetch(file);
+  if (!r.ok) throw new Error(`${file}: HTTP ${r.status}`);
   return parseDataJsonl(await r.text());
+}
+
+/**
+ * Add france.jsonl to data.jsonl. Mirror of merge_data in
+ * parser/datafile.py. The communes of `extra` are appended: the build writes
+ * both files from one commune list, data.jsonl first, so the street indexes
+ * stay valid and the Île-de-France communes stay a prefix (zoneData).
+ * @param {object} base parsed data.jsonl (left untouched)
+ * @param {object} extra parsed france.jsonl (left untouched)
+ * @returns {object} a new data object, with the meta fields of `base`
+ * @example mergeData({communes: [a], guides: {"75": g}, ...}, {communes: [b], guides: {anap: h}, ...})
+ *   // {communes: [a, b], guides: {"75": g, anap: h}, ...}
+ */
+export function mergeData(base, extra) {
+  return {
+    ...base,
+    guides: { ...base.guides, ...extra.guides },
+    sectors: { ...base.sectors, ...extra.sectors },
+    units: [...base.units, ...extra.units],
+    communes: [...base.communes, ...extra.communes],
+    streets: [...base.streets, ...extra.streets],
+  };
 }
 
 /**
@@ -160,19 +185,31 @@ export const src = (rec) => rec.g ?? rec.d;
 const sourceName = (g) => g.name ?? `guide ${g.title} ${g.edition}`;
 
 /**
- * Link to a physical page of a source document. #page=N works in desktop
- * viewers and Firefox; some mobile viewers ignore it, hence the page in the
- * text.
+ * Link to the place of a source a record comes from, so every result can be
+ * checked. Mirror of source_link in parser/llm_pages.py.
+ *
+ * For a PDF, its physical page: #page=N works in desktop viewers and
+ * Firefox; some mobile viewers ignore it, hence the page in the text. A
+ * source that is not a PDF (the ANAP map, parser/anap_parser.py) has a
+ * `link` template whose "{}" takes the record's `page` (there an INSEE
+ * code, the map then shows that commune with its sectors) and an `at`
+ * template for the text.
  * @param {object} data parsed data
- * @param {string} key key in data.guides, see `src` ("75", "hdf-arrete")
- * @param {number} page 1-based physical PDF page
+ * @param {string} key key in data.guides, see `src` ("75", "hdf-arrete", "anap")
+ * @param {number|string} page 1-based physical PDF page, or the value of the
+ *   `link` template (e.g. "01001")
  * @param {string} what what the page is ("Fiche secteur")
- * @example pdfLink(data, "75", 12, "Fiche secteur")
+ * @example sourceLink(data, "75", 12, "Fiche secteur")
  *   // <a ...>Fiche secteur : guide Paris 2021, page 12 du PDF</a>
+ * @example sourceLink(data, "anap", "01001", "Index des communes")
+ *   // <a href="https://public.tableau.com/...?Code%20INSEE=01001&...">Index des communes :
+ *   //   carte ANAP ..., carte filtrée sur la commune 01001</a>
  */
-export function pdfLink(data, key, page, what) {
+export function sourceLink(data, key, page, what) {
   const g = data.guides[key];
-  return `<a class="src" href="${esc(g.url)}#page=${page}" target="_blank" rel="noopener">${esc(what)} : ${esc(sourceName(g))}, page ${page} du PDF</a>`;
+  const href = g.link ? g.link.replace("{}", encodeURIComponent(page)) : `${g.url}#page=${page}`;
+  const at = g.at ? g.at.replace("{}", page) : `page ${page} du PDF`;
+  return `<a class="src" href="${esc(href)}" target="_blank" rel="noopener">${esc(what)} : ${esc(sourceName(g))}, ${esc(at)}</a>`;
 }
 
 /**
@@ -195,7 +232,8 @@ export function sourcesText(data, keys) {
 /*
  * Zones of the zone selector (index.html, app.js). "idf" is the historical
  * coverage, from the Psycom guides; "fr" adds the departments read from
- * other documents (Hauts-de-France so far, see parser/hdf_parser.py), still
+ * other documents (Oise and Aisne, see parser/hdf_parser.py, then the rest
+ * of metropolitan France from the ANAP map, france.jsonl, see app.js), still
  * experimental, so it is never the default.
  */
 export const IDF_DEPTS = new Set(["75", "77", "78", "91", "92", "93", "94", "95"]);
@@ -248,7 +286,7 @@ export function cpoaHtml(data, reason) {
     <p>${c.phones.map(tel).join(" ")}</p>
     <p class="small">${esc(c.name)}, ${esc(c.addr)}.</p>
     ${data.zone === "fr" ? `<p class="small">Le CPOA est un service parisien : hors Île-de-France, appelez le <b>15</b> (SAMU) en cas d'urgence.</p>` : ""}
-    ${pdfLink(data, c.d, c.page, "Source")}
+    ${sourceLink(data, c.d, c.page, "Source")}
   </div>`;
 }
 
@@ -354,7 +392,7 @@ export const holder = (data, code) => (code.startsWith("U") ? data.units[+code.s
  * @param {string} code e.g. "75G16" -> "a", "75I07" -> "c"
  * @returns {"a"|"c"}
  */
-export const sectorKind = (code) => (/^\d\dI/i.test(code) ? "c" : "a");
+export const sectorKind = (code) => (/^\d[\dab]I/i.test(code) ? "c" : "a");
 
 /**
  * Ages a unit takes: its `age` when the guide prints it ("a" adults, "c"

@@ -16,7 +16,7 @@
  */
 
 import {
-  esc, tel, pdfLink, cpoaHtml, src, sourcesText, IDF_DEPTS, structure, extrasHtml, parseKeys, holder, sectorKind, unitLabel,
+  esc, tel, sourceLink, cpoaHtml, src, sourcesText, IDF_DEPTS, structure, extrasHtml, parseKeys, holder, sectorKind, unitLabel,
   loadData, LOAD_ERROR, injectAnalytics, registerServiceWorker, showVersion, SITE,
 } from "./common.js";
 
@@ -46,7 +46,7 @@ function itemHtml({ key, code, i }) {
     ${x.phones.length ? `<p class="phones">${x.phones.map(tel).join(" ")}</p>` : ""}
     ${extrasHtml(x) ? `<p class="extras">${extrasHtml(x)}</p>` : ""}
     <p class="small">${where}</p>
-    <p class="noprint" contenteditable="false">${pdfLink(data, src(s), s.page, unit ? "Page du guide" : "Fiche secteur")}</p>
+    <p class="noprint" contenteditable="false">${sourceLink(data, src(s), s.page, unit ? "Page du guide" : "Fiche secteur")}</p>
   </section>`;
 }
 

@@ -8,7 +8,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { parseDataJsonl, structure, zoneData } from "../web/common.js";
+import { mergeData, parseDataJsonl, structure, zoneData } from "../web/common.js";
 import {
   buildIndex, search, norm, numberStatus, communeSectorSummary,
   communeCompletions, streetCompletions, searchFields, ALL_PARIS, searchStructures, structureWords, unitIndex, isCmp, structureId,
@@ -349,4 +349,26 @@ test("zone fr: Oise sectors are found by code, Île-de-France results unchanged"
   assert.ok(searchStructures(idxFr, "cmp mary cassatt").structures.some((x) => x.name === "CMP adultes Mary Cassatt"));
   const key = (ix, q) => search(ix, q).groups.map((g) => [g.label, g.status]);
   assert.deepEqual(key(idxFr, "12 rue Lecourbe 75015"), key(idx, "12 rue Lecourbe 75015"));
+});
+
+// The ANAP departments (web/france.jsonl), merged as web/app.js does when
+// the "Toute la France" zone is picked.
+const france = parseDataJsonl(readFileSync(new URL("../web/france.jsonl", import.meta.url), "utf8"));
+const idxAll = buildIndex(zoneData(mergeData(data, france), "fr"));
+
+test("zone fr with france.jsonl: Corsican sector codes in either case", () => {
+  // "2AG01" used to find nothing: the typed department was not lowered
+  // while the sector codes are compared in lower case.
+  assert.deepEqual(searchStructures(idxAll, "2AG01").sectors, ["2AG01"]);
+  assert.deepEqual(searchStructures(idxAll, "2ag01").sectors, ["2AG01"]);
+  assert.ok(searchStructures(idxAll, "2BI").sectors.every((c) => c.startsWith("2BI")));
+  assert.deepEqual(searchStructures(idxAll, "13G11").sectors, ["13G11"]);
+});
+
+test("zone fr with france.jsonl: ANAP communes are found, IDF ones unchanged", () => {
+  const names = (ix, q) => search(ix, q).communes.map((c) => c.name);
+  assert.ok(names(idxAll, "afa").includes("Afa"));
+  assert.ok(names(idxAll, "nice").includes("Nice"));
+  const key = (ix, q) => search(ix, q).groups.map((g) => [g.label, g.status]);
+  assert.deepEqual(key(idxAll, "12 rue Lecourbe 75015"), key(idx, "12 rue Lecourbe 75015"));
 });
