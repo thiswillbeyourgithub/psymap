@@ -303,7 +303,7 @@ def add_anap(
     skip: set[str],
     rows: list[AnapRow],
     moves: dict[str, list[tuple[str, str]]],
-) -> None:
+) -> set[str]:
     """
     Add the ANAP sectors and commune parts of the departments not in `skip`.
 
@@ -328,6 +328,13 @@ def add_anap(
         read_rows(ANAP_FILE).
     moves : dict[str, list[tuple[str, str]]]
         read_moves(ANAP_MOVES_FILE).
+
+    Returns
+    -------
+    set[str]
+        Codes of the sectors added here, e.g. {"01G02", "59G01", ...}: the
+        sectors of france.jsonl. Not the ones whose "g" is "anap", since
+        build_data.add_f2rsm_cmps changes it for those with a CMP.
     """
     guides["anap"] = {k: ANAP_SOURCE[k] for k in SOURCE_KEYS}
     rows = [r for r in rows if r.insee[:2] not in skip]
@@ -345,9 +352,11 @@ def add_anap(
         for code, etab in ((r.adult, r.adult_etab), (r.child, r.child_etab)):
             etabs.setdefault(code, []).append(etab)
             first.setdefault(code, r.insee)
+    added: set[str] = set()
     for code in sorted(etabs):
         if code in sectors:
             continue
+        added.add(code)
         sectors[code] = {
             "d": code[:2],
             "g": "anap",
@@ -378,3 +387,4 @@ def add_anap(
     unused = sorted(set(by_insee) - used)
     if unused:
         logger.warning(f"ANAP: {len(unused)} INSEE codes match no official commune: {unused[:20]}")
+    return added

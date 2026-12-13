@@ -241,7 +241,8 @@ def render_llms_txt(data: dict, dept_names: dict[str, str], experimental: set[st
         "structures (CMP, hôpitaux, urgences) qui le desservent. Île-de-France d'après les guides santé "
         "mentale du Psycom ; en expérimental, l'Oise et l'Aisne d'après l'arrêté de sectorisation de "
         "l'ARS, et le reste de la France métropolitaine d'après la carte nationale de l'ANAP (secteurs "
-        "et établissement désigné, sans les CMP).",
+        "et établissement désigné, sans les CMP sauf dans le Nord, le Pas-de-Calais et la Somme, où ils "
+        "viennent de l'annuaire F2RSM Psy).",
         "",
         CAVEAT,
         "",
@@ -443,7 +444,8 @@ def render_secteur(code: str, data: dict, communes: list[str], units: list[dict]
         lines += ["Le CMP (centre médico-psychologique) est la porte d'entrée habituelle.", ""]
         lines += [structure_md(st) for st in s["st"]]
     else:
-        # ANAP sectors: the map gives the établissement, not its CMPs.
+        # ANAP sectors outside the 59, 62 and 80: the map gives the
+        # établissement, not its CMPs.
         lines.append(NO_STRUCTURE)
     lines += ["", source_link(data, src_key(s), s["page"])]
     if s["shared"]:

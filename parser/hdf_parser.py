@@ -24,7 +24,8 @@ two regional documents instead (the Oise, 60, then the Aisne, 02):
    The adult tables (G) come first (PDF pages 7-87), then the child ones (I,
    pages 88-165). In the 60 and 02 tables every commune appears once per
    kind; in the 59, 62 and 80 tables some big cities are split into parts
-   ("ROUBAIX CENTRE, EST et NORD"), not handled yet.
+   ("ROUBAIX CENTRE, EST et NORD"), not handled: those three departments
+   take their communes from the ANAP map instead (see CMP_ONLY_DEPTS).
 
 2. The "Annuaire des CMP des Hauts-de-France" of the F2RSM Psy (février
    2025, 55 pages), which gives the CMP of every sector, one block each::
@@ -40,6 +41,10 @@ two regional documents instead (the Oise, 60, then the Aisne, 02):
    "Annuaire des CMP | ..." banner and the page number: all are skipped. A
    block can start at the bottom of a page and end on the next one (60G03.2
    on pages 19-20), so the pages are read as one stream of lines.
+
+The annuaire also covers the Nord, the Pas-de-Calais and the Somme (59, 62,
+80): there it only gives the CMPs of the ANAP sectors (CMP_ONLY_DEPTS,
+build_data.add_f2rsm_cmps).
 
 Both PDFs are downloaded at build time and checked by SHA-256 like the
 Psycom guides (see build_data.py, HDF_SOURCES).
@@ -85,6 +90,15 @@ HDF_SOURCES: dict[str, dict[str, str]] = {
 # and checking the tests (tests/test_hdf_parser.py).
 # Names from departments.py, the single list of department names.
 HDF_DEPTS: dict[str, str] = {d: DEPT_NAMES[d] for d in ("60", "02")}
+
+# Departments whose communes come from the ANAP map (france.jsonl, see
+# anap_parser.py) but whose sectors get their CMPs from the F2RSM annuaire.
+# The arrêté is not used there: besides its unhandled city splits, it is
+# older than the ANAP map and disagrees with it on 267 commune rows of these
+# departments (258 of them child sectors of the 62, e.g. Berck, 62108: 62I08
+# in the arrêté, 62I02 for ANAP), while the 2025 annuaire agrees with ANAP
+# where the arrêté is outdated (59I13, Wattrelos, absent from the arrêté).
+CMP_ONLY_DEPTS: dict[str, str] = {d: DEPT_NAMES[d] for d in ("59", "62", "80")}
 
 # Official communes (geo.api.gouv.fr) whose INSEE code is not the one of
 # their arrêté row, mapped to the row to read. The arrêté (December 2023)
@@ -170,6 +184,28 @@ class Cmp:
     address: str
     phones: list[str] = field(default_factory=list)
     page: int = 0
+
+
+def cmp_structures(cmps: list[Cmp]) -> list[dict]:
+    """
+    The "st" list of a sector entry (datafile.py) from its CMPs.
+
+    Shared by the Oise / Aisne sectors (build_data.add_hdf) and the ANAP
+    sectors of CMP_ONLY_DEPTS (build_data.add_f2rsm_cmps), so both write the
+    same structure fields.
+
+    Parameters
+    ----------
+    cmps : list[Cmp]
+        CMPs of one sector, in annuaire order.
+
+    Returns
+    -------
+    list[dict]
+        E.g. ``[{"n": "CMP adultes Séraphine", "a": "34, rue Pierre Budin,
+        60240 Chaumont-en-Vexin", "p": ["03 44 49 01 82"]}]``.
+    """
+    return [{"n": c.name, "a": c.address, "p": c.phones} for c in cmps]
 
 
 def source_path(key: str) -> Path:

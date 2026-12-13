@@ -5,7 +5,9 @@ ANAP map, see parser/anap_parser.py), skipped until it is built.
 The point of these checks is that every record stays verifiable online like
 the Psycom ones: a commune part or a sector of the ANAP source carries an
 INSEE code as "page", which the "link" template of data["guides"]["anap"]
-turns into a filtered view of the ANAP map.
+turns into a filtered view of the ANAP map. The exception is the sectors of
+the Nord, Pas-de-Calais and Somme that have CMPs in the F2RSM annuaire
+(build_data.add_f2rsm_cmps): they cite its PDF page, like the Oise ones.
 
 Written with Claude Code.
 """
@@ -26,23 +28,32 @@ SECTOR_RE = re.compile(r"\d[\dAB][GI]\d\d")
 # the source. Far more would mean a broken merge between ANAP and
 # geo.api.gouv.fr.
 MAX_WITHOUT_SECTOR = 60
+# Departments whose ANAP sectors take their CMPs from the F2RSM annuaire
+# (hdf_parser.CMP_ONLY_DEPTS), and the ones it has no CMP for (February 2025
+# edition, checked by hand: none of these codes is in the PDF).
+CMP_ONLY_DEPTS = {"59", "62", "80"}
+NO_F2RSM_CMP = {"59G17", "62G01", "62G19", "80G08"}
 
 
 def test_departments(france: dict) -> None:
     assert {c["d"] for c in france["communes"]} == set(DEPT_NAMES) - PSYCOM_DEPTS - HDF_DEPTS
-    assert set(france["guides"]) == {"anap"}
+    assert set(france["guides"]) == {"anap", "f2rsm-cmp"}
     assert france["units"] == [] and france["streets"] == []
 
 
 def test_every_record_has_an_online_link(france: dict) -> None:
-    """Each part and sector names an INSEE code the link template accepts."""
+    """Each part and ANAP sector names an INSEE code the link template
+    accepts; each F2RSM sector a page of the annuaire."""
     g = france["guides"]["anap"]
     assert g["link"].startswith("https://") and "{}" in g["link"]
     for c in france["communes"]:
         for p in c["parts"]:
             assert INSEE_RE.fullmatch(p["page"]), (c["insee"], p)
     for code, s in france["sectors"].items():
-        assert s["g"] == "anap" and INSEE_RE.fullmatch(s["page"]), code
+        if s["g"] == "f2rsm-cmp":
+            assert s["d"] in CMP_ONLY_DEPTS and isinstance(s["page"], int) and s["page"] > 0 and s["st"], code
+        else:
+            assert s["g"] == "anap" and INSEE_RE.fullmatch(s["page"]), code
         assert SECTOR_RE.fullmatch(code) and code.startswith(s["d"]), code
         assert s["att"].startswith("Établissement"), code
 
@@ -81,3 +92,18 @@ def test_known_communes(france: dict) -> None:
 
 def test_multi_etablissement_sector(france: dict) -> None:
     assert france["sectors"]["63I01"]["att"].startswith("Établissements désignés (selon la commune) : ")
+
+
+def test_f2rsm_cmps(france: dict) -> None:
+    """Every ANAP sector of the 59, 62 and 80 has its F2RSM CMPs, except the
+    known gaps, and nowhere else. Checked by hand in the annuaire (page 38):
+    59I13, the child sector of Wattrelos, has a CMP at Roubaix, with its
+    phone. 62I08 (Berck in the arrêté) is not a sector: ANAP gives its
+    communes to 62I02, so its CMPs (Berck, Étaples) are not shown."""
+    for code, s in france["sectors"].items():
+        expected = s["d"] in CMP_ONLY_DEPTS and code not in NO_F2RSM_CMP
+        assert (s["g"] == "f2rsm-cmp") == expected, code
+    s = france["sectors"]["59I13"]
+    assert s["page"] == 38
+    assert {"n": "CMP infanto-juvénile", "a": "304, avenue Alfred Motte, 59100 Roubaix", "p": ["03 20 75 09 81"]} in s["st"]
+    assert "62I08" not in france["sectors"]
