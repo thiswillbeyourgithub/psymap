@@ -8,7 +8,8 @@ INSEE code as "page", which the "link" template of data["guides"]["anap"]
 turns into a filtered view of the ANAP map. The exception is the sectors
 that have CMPs in a regional document (build_data.add_cmps): the F2RSM
 annuaire for the Nord, Pas-de-Calais and Somme, the CH Guillaume Régnier
-leaflet for the Ille-et-Vilaine. They cite its PDF page, like the Oise ones.
+leaflet for the Ille-et-Vilaine, the CH Gérard Marchant one for the Toulouse
+adult sectors. They cite its PDF page, like the Oise ones.
 
 Written with Claude Code.
 """
@@ -38,8 +39,11 @@ NO_F2RSM_CMP = {"59G17", "62G01", "62G19", "80G08"}
 # the 35 sectors it runs, the others belong to the Saint-Malo and Redon
 # hospitals.
 REGNIER_SECTORS = {"35G03", "35G04", "35G05", "35G06", "35G07", "35G08", "35G09", "35G10", "35I02", "35I03", "35I04"}
+# Same for the CH Gérard Marchant leaflet (marchant_parser.py, 2018): the 8
+# Toulouse adult sectors, not the child ones (31I01-31I03).
+MARCHANT_SECTORS = {f"31G0{n}" for n in range(1, 9)}
 # Expected "g" of every sector that is not an ANAP one, and its department.
-CMP_SOURCES = {"f2rsm-cmp": CMP_ONLY_DEPTS, "ghr-cmp": {"35"}}
+CMP_SOURCES = {"f2rsm-cmp": CMP_ONLY_DEPTS, "ghr-cmp": {"35"}, "chgm-cmp": {"31"}}
 
 
 def test_departments(france: dict) -> None:
@@ -128,3 +132,18 @@ def test_regnier_cmps(france: dict) -> None:
     assert s["st"][0] == {"n": "Centre Médico-Psychologique - St Exupéry", "a": "5 square Saint-Exupéry, 35000 RENNES", "p": ["02 99 63 54 55"]}
     assert [st["n"] for st in france["sectors"]["35G05"]["st"]] == ["Centre Thérapeutique de Jour - Les Colombes"]
     assert "35G12" not in france["sectors"] and "35I09" not in france["sectors"]
+
+
+def test_marchant_cmps(france: dict) -> None:
+    """The Toulouse adult sectors have the CMP of the CH Gérard Marchant
+    leaflet, with the quartiers it serves, and only those. Checked by hand
+    in the PDF (page 2): the CMP des Arènes serves sectors 2 and 6, each
+    with its own quartiers; sector 7 is the CHU one."""
+    for code, s in france["sectors"].items():
+        assert (s["g"] == "chgm-cmp") == (code in MARCHANT_SECTORS), code
+    arenes = france["sectors"]["31G06"]["st"]
+    assert len(arenes) == 1 and france["sectors"]["31G06"]["page"] == 2
+    assert {k: arenes[0][k] for k in "nap"} == {"n": "CMP des Arènes", "a": "2 et 4, rue de Négogousses, 31000 Toulouse", "p": ["05 62 74 23 70"]}
+    assert arenes[0]["note"].startswith("Quartiers de Toulouse : Casselardit, Purpan, Lardenne, Barigoude,")
+    assert "Le Mirail" in france["sectors"]["31G02"]["st"][0]["note"]
+    assert france["sectors"]["31G07"]["st"][0]["n"] == "CMP La Grave - CHU"

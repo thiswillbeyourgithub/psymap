@@ -14,9 +14,9 @@ Two files of the same format are written:
 - web/france.jsonl: the ANAP sectors and communes of the other metropolitan
   departments, with the CMPs of regional documents for some of them
   (add_cmps: F2RSM annuaire for the Nord, Pas-de-Calais and Somme, CH
-  Guillaume Régnier leaflet for the Ille-et-Vilaine; about 650 KB
-  compressed), loaded only when
-  the experimental zone "Toute la France" is chosen. Its communes follow
+  Guillaume Régnier leaflet for the Ille-et-Vilaine, CH Gérard Marchant
+  leaflet for the Toulouse adult sectors; about 650 KB compressed), loaded
+  only when the experimental zone "Toute la France" is chosen. Its communes follow
   those of data.jsonl (CommuneTable order), so the app simply appends them.
 
 Commands::
@@ -180,7 +180,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.11.1"
+__version__ = "0.12.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -202,6 +202,7 @@ from ghu_parser import GHU_GUIDE, ghu_guide_path, match_aliases, parse_ghu_guide
 from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS, ArreteRow, Cmp, cmp_structures, parse_annuaire, parse_arrete  # noqa: E402
 from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
 from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier  # noqa: E402
+from marchant_parser import DEPT as MARCHANT_DEPT, parse_marchant  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
 from paths import ANAP_FILE, ANAP_MOVES_FILE, COMMUNES_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
@@ -1004,7 +1005,8 @@ def add_cmps(
     Give the ANAP sectors of some departments the CMPs of a regional
     document: the F2RSM annuaire for the Nord, the Pas-de-Calais and the
     Somme (hdf_parser.CMP_ONLY_DEPTS), the CH Guillaume Régnier leaflet for
-    the Ille-et-Vilaine (regnier_parser.py).
+    the Ille-et-Vilaine (regnier_parser.py), the CH Gérard Marchant one for
+    the Toulouse adult sectors (marchant_parser.py).
 
     The communes stay those of the ANAP map (see hdf_parser.CMP_ONLY_DEPTS
     for why the arrêté is not used in the Nord); only the sectors change: a
@@ -1047,7 +1049,8 @@ def add_cmps(
     # has 62I08, whose communes ANAP gives to 62I02, and no CMP for 59G17,
     # 62G01, 62G19 and 80G08; the Régnier leaflet has the adolescent
     # intersector I09 and none of the sectors of the Saint-Malo and Redon
-    # hospitals (35G01, 35G02, 35G11, 35I01).
+    # hospitals (35G01, 35G02, 35G11, 35I01); the Marchant leaflet only has
+    # the adult sectors (31I01-31I03 stay without CMP).
     without = [c for c in targets if c not in by_code]
     orphans = sorted(set(by_code) - set(targets))
     logger.info(f"{key} {sorted(depts)}: CMPs for {len(targets) - len(without)} of {len(targets)} ANAP sectors")
@@ -1181,6 +1184,14 @@ def build() -> None:
         depts={REGNIER_DEPT},
         cmps=parse_regnier(open_pdf(source_path("ghr-cmp"))),
     )
+    add_cmps(
+        sectors=sectors,
+        codes=france_codes,
+        guides=guides,
+        key="chgm-cmp",
+        depts={MARCHANT_DEPT},
+        cmps=parse_marchant(open_pdf(source_path("chgm-cmp"))),
+    )
 
     ghu = ensure_ghu_guide()
     if ghu is not None:
@@ -1205,8 +1216,8 @@ def build() -> None:
     assert all(e["d"] in local for e in table.entries[:n_local]), "IDF/HdF communes must come first"
     # Each file lists the sources its own records cite (record_source), so a
     # source of one region only is not dragged into the other file:
-    # "f2rsm-cmp" is in both (Oise sectors, Nord sectors), "ghr-cmp" only in
-    # france.jsonl.
+    # "f2rsm-cmp" is in both (Oise sectors, Nord sectors), "ghr-cmp" and
+    # "chgm-cmp" only in france.jsonl.
     local_sectors = {k: v for k, v in sectors.items() if k not in france_codes}
     # A commune absent from every source (the "uncovered" ones above) cites
     # nothing: its department may have no guide ("01" in france.jsonl).

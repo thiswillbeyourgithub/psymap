@@ -7,7 +7,8 @@ guides (build_data.required_pdfs), so a new edition is never used before
 being reviewed. Each one is parsed by its own module:
 
 - "hdf-arrete" and "f2rsm-cmp": hdf_parser.py (Hauts-de-France);
-- "ghr-cmp": regnier_parser.py (Ille-et-Vilaine).
+- "ghr-cmp": regnier_parser.py (Ille-et-Vilaine);
+- "chgm-cmp": marchant_parser.py (Toulouse, Haute-Garonne).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -48,6 +49,16 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "url": "https://www.ch-guillaumeregnier.fr/data/Les_soins_ambulatoire_en_psychiatrie.pdf",
         "sha256": "10c3480e0bd830fd3b4212821e97c00a031d000e15f5370076d68f91b351edde",
         "file": "ch-guillaume-regnier-soins-ambulatoires-2025.pdf",
+    },
+    # Undated leaflet: "2018" is its PDF creation date (2018-08-28), the
+    # date of the sector maps published with it.
+    "chgm-cmp": {
+        "name": "« Psychiatrie adulte : où consulter ? », CH Gérard Marchant, 2018",
+        "title": "Où consulter CH Gérard Marchant",
+        "edition": "2018",
+        "url": "https://www.ch-marchant.fr/automne_modules_files/pmedia/public/r36556_9_plaquette_ouconsulter_web.pdf",
+        "sha256": "e85c7998e2ff1fc89ed1d069142b5f65c2985da5b6f0ac6c7a9722c00bcf4082",
+        "file": "ch-gerard-marchant-ou-consulter-2018.pdf",
     },
 }
 

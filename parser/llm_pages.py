@@ -242,8 +242,8 @@ def render_llms_txt(data: dict, dept_names: dict[str, str], experimental: set[st
         "mentale du Psycom ; en expérimental, l'Oise et l'Aisne d'après l'arrêté de sectorisation de "
         "l'ARS, et le reste de la France métropolitaine d'après la carte nationale de l'ANAP (secteurs "
         "et établissement désigné, sans les CMP sauf dans le Nord, le Pas-de-Calais et la Somme, où ils "
-        "viennent de l'annuaire F2RSM Psy, et dans la plupart des secteurs d'Ille-et-Vilaine, d'après le "
-        "CH Guillaume Régnier).",
+        "viennent de l'annuaire F2RSM Psy, dans la plupart des secteurs d'Ille-et-Vilaine, d'après le "
+        "CH Guillaume Régnier, et dans les secteurs adultes de Toulouse, d'après le CH Gérard Marchant).",
         "",
         CAVEAT,
         "",
