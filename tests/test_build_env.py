@@ -5,7 +5,7 @@ guide, local communes fallback, umami
 analytics settings (site-config.js), and the local web server.
 
 They never touch the network nor the real PDFs: GUIDES paths and the fetch
-function are monkeypatched onto temporary files (and HDF_SOURCES emptied).
+function are monkeypatched onto temporary files (and PDF_SOURCES emptied).
 """
 
 import hashlib
@@ -43,7 +43,7 @@ def fake_guide(tmp_path, monkeypatch: pytest.MonkeyPatch):
     monkeypatch.setattr(build_data, "guide_path", lambda dept: tmp_path / f"{dept}.pdf")
     good = "770e607624d689265ca6c44884d0807d9b054d23c473c106c72be9de08b7376c"  # sha256(b"good")
     monkeypatch.setattr(build_data, "GUIDES", {"75": {"url": "http://example.invalid/75.pdf", "sha256": good}})
-    monkeypatch.setattr(build_data, "HDF_SOURCES", {})
+    monkeypatch.setattr(build_data, "PDF_SOURCES", {})
     for var in ("PSYMAP_DOWNLOAD_PDFS", "PSYMAP_ALLOW_PDF_HASH_MISMATCH"):
         monkeypatch.delenv(var, raising=False)
     return pdf
@@ -301,7 +301,7 @@ def test_required_pdfs_cover_every_source() -> None:
     # The Psycom guides and the Hauts-de-France documents go through the same
     # download and hash check: none may be left out of required_pdfs.
     labels = set(build_data.required_pdfs())
-    assert labels == set(build_data.GUIDES) | set(build_data.HDF_SOURCES)
+    assert labels == set(build_data.GUIDES) | set(build_data.PDF_SOURCES)
     for path, meta in build_data.required_pdfs().values():
         assert meta["url"].startswith("https://") and len(meta["sha256"]) == 64, path
 

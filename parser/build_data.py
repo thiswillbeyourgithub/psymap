@@ -12,8 +12,10 @@ Two files of the same format are written:
 - web/data.jsonl: Île-de-France and Hauts-de-France, loaded by the app at
   startup (zone "Île-de-France");
 - web/france.jsonl: the ANAP sectors and communes of the other metropolitan
-  departments, with the F2RSM CMPs for the Nord, Pas-de-Calais and Somme
-  (about 650 KB compressed), loaded only when
+  departments, with the CMPs of regional documents for some of them
+  (add_cmps: F2RSM annuaire for the Nord, Pas-de-Calais and Somme, CH
+  Guillaume Régnier leaflet for the Ille-et-Vilaine; about 650 KB
+  compressed), loaded only when
   the experimental zone "Toute la France" is chosen. Its communes follow
   those of data.jsonl (CommuneTable order), so the app simply appends them.
 
@@ -40,12 +42,12 @@ Environment variables (a flag is on when set to 1, true, yes or on):
 
 PSYMAP_DOWNLOAD_PDFS
     `build` and `serve` download the missing PDFs from the hardcoded URLs
-    of GUIDES and hdf_parser.HDF_SOURCES. Off by default: the build then stops and says which PDF is
+    of GUIDES and pdf_sources.PDF_SOURCES. Off by default: the build then stops and says which PDF is
     missing. The GHU Paris guide (ghu_parser.GHU_GUIDE, source of the
     search aliases "al" of the Paris structures) is downloaded the same way,
     but it is optional: without it the build only warns and writes no alias.
 PSYMAP_ALLOW_PDF_HASH_MISMATCH
-    Accept PDFs whose SHA-256 differs from GUIDES or HDF_SOURCES, or an
+    Accept PDFs whose SHA-256 differs from GUIDES or PDF_SOURCES, or an
     ANAP extract differing from anap_parser.ANAP_SOURCE (a new edition uploaded at
     the same URL), with a warning. Off by default: the parsers were written
     for the exact layout of each file, a new one must be checked by running
@@ -78,7 +80,7 @@ stay small because the whole file is loaded by the browser:
       "generated": "2026-12-01",
       "guides": {"75": {"title": "Paris", "edition": "2021", "url": "..."},
                  # other sources, cited by "name" instead of "guide <title>
-                 # <edition>" (see hdf_parser.HDF_SOURCES)
+                 # <edition>" (see pdf_sources.PDF_SOURCES)
                  "hdf-arrete": {"name": "arrêté ARS ...", "title": ...,
                                 "edition": "2023", "url": "..."},
                  # sources that are not PDFs: "link" replaces "<url>#page=N"
@@ -178,7 +180,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.10.0"
+__version__ = "0.11.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -197,7 +199,9 @@ from sector_parser import SectorInfo, Structure, codes_overlap, parse_sector, sc
 from unit_parser import Unit, parse_units  # noqa: E402
 from identity import assign_identities  # noqa: E402
 from ghu_parser import GHU_GUIDE, ghu_guide_path, match_aliases, parse_ghu_guide  # noqa: E402
-from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS, HDF_SOURCES, ArreteRow, cmp_structures, parse_annuaire, parse_arrete, source_path  # noqa: E402
+from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS, ArreteRow, Cmp, cmp_structures, parse_annuaire, parse_arrete  # noqa: E402
+from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
+from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
 from paths import ANAP_FILE, ANAP_MOVES_FILE, COMMUNES_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
@@ -519,7 +523,7 @@ def add_aliases(sectors: dict[str, dict], pdf: Path) -> int:
 def required_pdfs() -> dict[str, tuple[Path, dict[str, str]]]:
     """
     Every PDF the build cannot do without: the Psycom guides, then the
-    Hauts-de-France documents (hdf_parser.HDF_SOURCES).
+    regional documents (pdf_sources.PDF_SOURCES).
 
     Both tables share the "url" and "sha256" keys, so one download and check
     path serves them all (ensure_pdfs, `download`). The optional GHU Paris
@@ -531,10 +535,10 @@ def required_pdfs() -> dict[str, tuple[Path, dict[str, str]]]:
     dict[str, tuple[Path, dict[str, str]]]
         {label: (local path, entry with "url" and "sha256")}, e.g.
         ``{"75": (Path(".../Guide-75-PSYCOM_2021_WEB.pdf"), GUIDES["75"]),
-        "hdf-arrete": (Path(".../raa-hdf-2024-110.pdf"), HDF_SOURCES["hdf-arrete"])}``.
+        "hdf-arrete": (Path(".../raa-hdf-2024-110.pdf"), PDF_SOURCES["hdf-arrete"])}``.
     """
     out = {dept: (guide_path(dept), meta) for dept, meta in GUIDES.items()}
-    out.update({key: (source_path(key), meta) for key, meta in HDF_SOURCES.items()})
+    out.update({key: (source_path(key), meta) for key, meta in PDF_SOURCES.items()})
     return out
 
 
@@ -927,10 +931,11 @@ def add_hdf(*, table: CommuneTable, sectors: dict[str, dict], guides: dict[str, 
         "CMP adultes Séraphine", "a": "34, rue Pierre Budin, 60240
         Chaumont-en-Vexin", "p": ["03 44 49 01 82"]}]}``.
     guides : dict[str, dict]
-        Sources of the data file, completed with HDF_SOURCES.
+        Sources of the data file, completed with the arrêté and the
+        annuaire.
     """
-    for key, meta in HDF_SOURCES.items():
-        guides[key] = {k: meta[k] for k in ("name", "title", "edition", "url")}
+    for key in ("hdf-arrete", "f2rsm-cmp"):
+        guides[key] = guide_entry(key)
     depts = set(HDF_DEPTS)
     rows = parse_arrete(open_pdf(source_path("hdf-arrete")), depts)
     cmps = parse_annuaire(open_pdf(source_path("f2rsm-cmp")), depts)
@@ -992,18 +997,22 @@ def add_hdf(*, table: CommuneTable, sectors: dict[str, dict], guides: dict[str, 
         logger.warning(f"HdF: arrêté communes unknown to geo.api: {unused}")
 
 
-def add_f2rsm_cmps(*, sectors: dict[str, dict], codes: set[str], guides: dict[str, dict]) -> None:
+def add_cmps(
+    *, sectors: dict[str, dict], codes: set[str], guides: dict[str, dict], key: str, depts: set[str], cmps: list[Cmp]
+) -> None:
     """
-    Give the ANAP sectors of CMP_ONLY_DEPTS (Nord, Pas-de-Calais, Somme)
-    the CMPs of the F2RSM annuaire.
+    Give the ANAP sectors of some departments the CMPs of a regional
+    document: the F2RSM annuaire for the Nord, the Pas-de-Calais and the
+    Somme (hdf_parser.CMP_ONLY_DEPTS), the CH Guillaume Régnier leaflet for
+    the Ille-et-Vilaine (regnier_parser.py).
 
     The communes stay those of the ANAP map (see hdf_parser.CMP_ONLY_DEPTS
-    for why the arrêté is not used there); only the sectors change: a
-    sector with CMPs gets them as structures and cites the annuaire page of
-    the first one ("g": "f2rsm-cmp", "page": a PDF page), exactly like an
-    Oise sector, so the app links its "Fiche secteur" to the PDF. Its "att"
-    (the établissement named by ANAP) is kept. A sector without CMP stays an
-    ANAP one (link to the map, no structure).
+    for why the arrêté is not used in the Nord); only the sectors change: a
+    sector with CMPs gets them as structures and cites the document page of
+    the first one ("g": key, "page": a PDF page), exactly like an Oise
+    sector, so the app links its "Fiche secteur" to the PDF. Its "att" (the
+    établissement named by ANAP) is kept. A sector without CMP stays an ANAP
+    one (link to the map, no structure).
 
     Parameters
     ----------
@@ -1017,27 +1026,52 @@ def add_f2rsm_cmps(*, sectors: dict[str, dict], codes: set[str], guides: dict[st
         Codes of the ANAP sectors (add_anap's result): only those are
         changed, never a sector of the Oise or the Aisne.
     guides : dict[str, dict]
-        Sources of the data file, completed with the annuaire.
+        Sources of the data file, completed with the document.
+    key : str
+        Key of the document in pdf_sources.PDF_SOURCES, e.g. "ghr-cmp".
+    depts : set[str]
+        Departments whose ANAP sectors take their CMPs from the document.
+    cmps : list[Cmp]
+        CMPs read from the document, in page order.
     """
-    depts = set(CMP_ONLY_DEPTS)
-    meta = HDF_SOURCES["f2rsm-cmp"]
-    guides["f2rsm-cmp"] = {k: meta[k] for k in ("name", "title", "edition", "url")}
-    by_code: dict[str, list] = {}
-    for c in parse_annuaire(open_pdf(source_path("f2rsm-cmp")), depts):
+    guides[key] = guide_entry(key)
+    by_code: dict[str, list[Cmp]] = {}
+    for c in cmps:
         by_code.setdefault(c.code, []).append(c)
     targets = sorted(c for c in codes if sectors[c]["d"] in depts)
     for code in targets:
         found = by_code.get(code)
         if found:
-            sectors[code].update(g="f2rsm-cmp", page=found[0].page, st=cmp_structures(found))
-    # Expected in the February 2025 annuaire (tests/test_france.py): 62I08,
-    # whose communes ANAP gives to 62I02, and no CMP for 59G17, 62G01,
-    # 62G19 and 80G08.
+            sectors[code].update(g=key, page=found[0].page, st=cmp_structures(found))
+    # Expected (tests/test_france.py): the F2RSM annuaire of February 2025
+    # has 62I08, whose communes ANAP gives to 62I02, and no CMP for 59G17,
+    # 62G01, 62G19 and 80G08; the Régnier leaflet has the adolescent
+    # intersector I09 and none of the sectors of the Saint-Malo and Redon
+    # hospitals (35G01, 35G02, 35G11, 35I01).
     without = [c for c in targets if c not in by_code]
     orphans = sorted(set(by_code) - set(targets))
-    logger.info(f"F2RSM {sorted(depts)}: CMPs for {len(targets) - len(without)} of {len(targets)} ANAP sectors")
+    logger.info(f"{key} {sorted(depts)}: CMPs for {len(targets) - len(without)} of {len(targets)} ANAP sectors")
     if without or orphans:
-        logger.warning(f"F2RSM {sorted(depts)}: ANAP sectors without CMP {without}, CMPs of sectors unknown to ANAP {orphans}")
+        logger.warning(f"{key} {sorted(depts)}: ANAP sectors without CMP {without}, CMPs of sectors unknown to ANAP {orphans}")
+
+
+def record_source(record: dict) -> str:
+    """
+    Key in "guides" of the source a record cites, the way the app reads it
+    (web/common.js: ``g ?? d``).
+
+    Parameters
+    ----------
+    record : dict
+        A sector, unit or commune entry, e.g. ``{"d": "60", "g":
+        "hdf-arrete", ...}`` or ``{"d": "75", "page": 135, ...}``.
+
+    Returns
+    -------
+    str
+        E.g. "hdf-arrete", or "75" for a record of the Paris Psycom guide.
+    """
+    return record.get("g") or record["d"]
 
 
 @cli.command("build")
@@ -1130,7 +1164,23 @@ def build() -> None:
         rows=read_rows(ANAP_FILE),
         moves=read_moves(ANAP_MOVES_FILE),
     )
-    add_f2rsm_cmps(sectors=sectors, codes=france_codes, guides=guides)
+    # The CMPs of some ANAP sectors, from regional documents (add_cmps).
+    add_cmps(
+        sectors=sectors,
+        codes=france_codes,
+        guides=guides,
+        key="f2rsm-cmp",
+        depts=set(CMP_ONLY_DEPTS),
+        cmps=parse_annuaire(open_pdf(source_path("f2rsm-cmp")), set(CMP_ONLY_DEPTS)),
+    )
+    add_cmps(
+        sectors=sectors,
+        codes=france_codes,
+        guides=guides,
+        key="ghr-cmp",
+        depts={REGNIER_DEPT},
+        cmps=parse_regnier(open_pdf(source_path("ghr-cmp"))),
+    )
 
     ghu = ensure_ghu_guide()
     if ghu is not None:
@@ -1153,15 +1203,23 @@ def build() -> None:
     local = {*GUIDES, *HDF_DEPTS}
     n_local = sum(1 for e in table.entries if e["d"] in local)
     assert all(e["d"] in local for e in table.entries[:n_local]), "IDF/HdF communes must come first"
-    # The sources of france.jsonl are those its records cite ("anap", and
-    # "f2rsm-cmp" for the Nord sectors, also in data.jsonl for the Oise).
-    france_guides = {s["g"] for k, s in sectors.items() if k in france_codes}
+    # Each file lists the sources its own records cite (record_source), so a
+    # source of one region only is not dragged into the other file:
+    # "f2rsm-cmp" is in both (Oise sectors, Nord sectors), "ghr-cmp" only in
+    # france.jsonl.
+    local_sectors = {k: v for k, v in sectors.items() if k not in france_codes}
+    # A commune absent from every source (the "uncovered" ones above) cites
+    # nothing: its department may have no guide ("01" in france.jsonl).
+    cited = [e for e in table.entries if e["parts"] or e["streets"]]
+    local_guides = {record_source(r) for r in [*local_sectors.values(), *units, *cited] if r["d"] in local}
+    france_sectors = {k: v for k, v in sectors.items() if k in france_codes}
+    france_guides = {record_source(r) for r in [*france_sectors.values(), *cited] if r["d"] not in local}
     files = {
         OUT_FILE: {
             "generated": today,
-            "guides": {k: v for k, v in guides.items() if k != "anap"},
+            "guides": {k: v for k, v in guides.items() if k in local_guides},
             "cpoa": CPOA,
-            "sectors": {k: v for k, v in sectors.items() if k not in france_codes},
+            "sectors": local_sectors,
             "units": units,
             "communes": table.entries[:n_local],
             "streets": streets,
@@ -1172,7 +1230,7 @@ def build() -> None:
             # The CPOA is the Paris psychiatric emergency desk: not repeated
             # here, the app keeps the one of data.jsonl.
             "cpoa": None,
-            "sectors": {k: v for k, v in sectors.items() if k in france_codes},
+            "sectors": france_sectors,
             "units": [],
             "communes": table.entries[n_local:],
             "streets": [],

@@ -5,9 +5,10 @@ ANAP map, see parser/anap_parser.py), skipped until it is built.
 The point of these checks is that every record stays verifiable online like
 the Psycom ones: a commune part or a sector of the ANAP source carries an
 INSEE code as "page", which the "link" template of data["guides"]["anap"]
-turns into a filtered view of the ANAP map. The exception is the sectors of
-the Nord, Pas-de-Calais and Somme that have CMPs in the F2RSM annuaire
-(build_data.add_f2rsm_cmps): they cite its PDF page, like the Oise ones.
+turns into a filtered view of the ANAP map. The exception is the sectors
+that have CMPs in a regional document (build_data.add_cmps): the F2RSM
+annuaire for the Nord, Pas-de-Calais and Somme, the CH Guillaume Régnier
+leaflet for the Ille-et-Vilaine. They cite its PDF page, like the Oise ones.
 
 Written with Claude Code.
 """
@@ -33,25 +34,31 @@ MAX_WITHOUT_SECTOR = 60
 # edition, checked by hand: none of these codes is in the PDF).
 CMP_ONLY_DEPTS = {"59", "62", "80"}
 NO_F2RSM_CMP = {"59G17", "62G01", "62G19", "80G08"}
+# Same for the CH Guillaume Régnier leaflet (regnier_parser.py, June 2025):
+# the 35 sectors it runs, the others belong to the Saint-Malo and Redon
+# hospitals.
+REGNIER_SECTORS = {"35G03", "35G04", "35G05", "35G06", "35G07", "35G08", "35G09", "35G10", "35I02", "35I03", "35I04"}
+# Expected "g" of every sector that is not an ANAP one, and its department.
+CMP_SOURCES = {"f2rsm-cmp": CMP_ONLY_DEPTS, "ghr-cmp": {"35"}}
 
 
 def test_departments(france: dict) -> None:
     assert {c["d"] for c in france["communes"]} == set(DEPT_NAMES) - PSYCOM_DEPTS - HDF_DEPTS
-    assert set(france["guides"]) == {"anap", "f2rsm-cmp"}
+    assert set(france["guides"]) == {"anap", *CMP_SOURCES}
     assert france["units"] == [] and france["streets"] == []
 
 
 def test_every_record_has_an_online_link(france: dict) -> None:
     """Each part and ANAP sector names an INSEE code the link template
-    accepts; each F2RSM sector a page of the annuaire."""
+    accepts; each sector with regional CMPs a page of its document."""
     g = france["guides"]["anap"]
     assert g["link"].startswith("https://") and "{}" in g["link"]
     for c in france["communes"]:
         for p in c["parts"]:
             assert INSEE_RE.fullmatch(p["page"]), (c["insee"], p)
     for code, s in france["sectors"].items():
-        if s["g"] == "f2rsm-cmp":
-            assert s["d"] in CMP_ONLY_DEPTS and isinstance(s["page"], int) and s["page"] > 0 and s["st"], code
+        if s["g"] in CMP_SOURCES:
+            assert s["d"] in CMP_SOURCES[s["g"]] and isinstance(s["page"], int) and s["page"] > 0 and s["st"], code
         else:
             assert s["g"] == "anap" and INSEE_RE.fullmatch(s["page"]), code
         assert SECTOR_RE.fullmatch(code) and code.startswith(s["d"]), code
@@ -107,3 +114,17 @@ def test_f2rsm_cmps(france: dict) -> None:
     assert s["page"] == 38
     assert {"n": "CMP infanto-juvénile", "a": "304, avenue Alfred Motte, 59100 Roubaix", "p": ["03 20 75 09 81"]} in s["st"]
     assert "62I08" not in france["sectors"]
+
+
+def test_regnier_cmps(france: dict) -> None:
+    """The sectors of the CH Guillaume Régnier have the structures of its
+    leaflet, and only those. Checked by hand in the PDF: "Secteur
+    G03-G12" (page 4) is ANAP's 35G03, whose first structure is the CMP St
+    Exupéry; 35G05 only lists its day centre (page 9)."""
+    for code, s in france["sectors"].items():
+        assert (s["g"] == "ghr-cmp") == (code in REGNIER_SECTORS), code
+    s = france["sectors"]["35G03"]
+    assert s["page"] == 4
+    assert s["st"][0] == {"n": "Centre Médico-Psychologique - St Exupéry", "a": "5 square Saint-Exupéry, 35000 RENNES", "p": ["02 99 63 54 55"]}
+    assert [st["n"] for st in france["sectors"]["35G05"]["st"]] == ["Centre Thérapeutique de Jour - Les Colombes"]
+    assert "35G12" not in france["sectors"] and "35I09" not in france["sectors"]

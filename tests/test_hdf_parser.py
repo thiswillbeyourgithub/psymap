@@ -14,7 +14,8 @@ import pytest
 pytest.importorskip("fitz")
 import fitz  # noqa: E402
 
-from hdf_parser import ARRETE_OBSOLETE, HDF_DEPTS, join_wrapped, parse_annuaire, parse_arrete, source_path  # noqa: E402
+from hdf_parser import ARRETE_OBSOLETE, HDF_DEPTS, join_wrapped, parse_annuaire, parse_arrete  # noqa: E402
+from pdf_sources import source_path  # noqa: E402
 
 
 def open_source(key: str) -> fitz.Document:

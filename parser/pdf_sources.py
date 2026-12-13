@@ -1,0 +1,89 @@
+"""
+The downloaded PDFs other than the Psycom guides: regional documents that
+give the sectors of a commune or the CMPs of a sector outside Île-de-France.
+
+They are downloaded at build time and checked by SHA-256 like the Psycom
+guides (build_data.required_pdfs), so a new edition is never used before
+being reviewed. Each one is parsed by its own module:
+
+- "hdf-arrete" and "f2rsm-cmp": hdf_parser.py (Hauts-de-France);
+- "ghr-cmp": regnier_parser.py (Ille-et-Vilaine).
+
+Keeping them in one table, apart from their parsers, lets the build, the
+`download` command and the tests treat every PDF the same way.
+"""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+from paths import PDF_DIR
+
+# Downloaded documents. "name" is how the web app cites them in its source
+# links and footers (web/common.js pdfLink, sourcesText), where the Psycom
+# guides are cited as "guide <title> <edition>". The keys are the "g" value
+# of the data file records that come from them (see build_data.py).
+PDF_SOURCES: dict[str, dict[str, str]] = {
+    "hdf-arrete": {
+        "name": "arrêté ARS Hauts-de-France n°2023-76 du 26/12/2023",
+        "title": "Hauts-de-France",
+        "edition": "2023",
+        "url": "https://www.hauts-de-france.gouv.fr/sites/default/files/contenu/telechargement/113554/849229/file/"
+        "recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf",
+        "sha256": "330ef4759ac14274fb93cb8d0eb930109d8db70dd46318ebd78383dd091f9929",
+        "file": "raa-hdf-2024-110.pdf",
+    },
+    "f2rsm-cmp": {
+        "name": "annuaire des CMP des Hauts-de-France, F2RSM Psy, février 2025",
+        "title": "Annuaire des CMP F2RSM Psy",
+        "edition": "février 2025",
+        "url": "https://www.f2rsmpsy.fr/fichs/32486.pdf",
+        "sha256": "89ec7c8f373edc569d6508faac6cab7fb6efaa78cfa7b03413b658968564081e",
+        "file": "f2rsm-annuaire-cmp-2025.pdf",
+    },
+    "ghr-cmp": {
+        "name": "« Les soins ambulatoires en psychiatrie », CH Guillaume Régnier, 02/06/2025",
+        "title": "Soins ambulatoires CH Guillaume Régnier",
+        "edition": "juin 2025",
+        "url": "https://www.ch-guillaumeregnier.fr/data/Les_soins_ambulatoire_en_psychiatrie.pdf",
+        "sha256": "10c3480e0bd830fd3b4212821e97c00a031d000e15f5370076d68f91b351edde",
+        "file": "ch-guillaume-regnier-soins-ambulatoires-2025.pdf",
+    },
+}
+
+
+def source_path(key: str) -> Path:
+    """
+    Local path of a document of PDF_SOURCES.
+
+    Parameters
+    ----------
+    key : str
+        Key of PDF_SOURCES, e.g. "hdf-arrete".
+
+    Returns
+    -------
+    Path
+        Path in the git-ignored PDF directory (next to the Psycom guides).
+    """
+    return PDF_DIR / PDF_SOURCES[key]["file"]
+
+
+def guide_entry(key: str) -> dict[str, str]:
+    """
+    The "guides" entry of the data file for a document of PDF_SOURCES: the
+    fields the web app needs to cite it (the hash and the local file name
+    only matter to the build).
+
+    Parameters
+    ----------
+    key : str
+        Key of PDF_SOURCES, e.g. "ghr-cmp".
+
+    Returns
+    -------
+    dict[str, str]
+        E.g. ``{"name": "annuaire des CMP ...", "title": "...", "edition":
+        "février 2025", "url": "https://www.f2rsmpsy.fr/fichs/32486.pdf"}``.
+    """
+    return {k: PDF_SOURCES[key][k] for k in ("name", "title", "edition", "url")}

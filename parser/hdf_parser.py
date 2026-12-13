@@ -44,46 +44,21 @@ two regional documents instead (the Oise, 60, then the Aisne, 02):
 
 The annuaire also covers the Nord, the Pas-de-Calais and the Somme (59, 62,
 80): there it only gives the CMPs of the ANAP sectors (CMP_ONLY_DEPTS,
-build_data.add_f2rsm_cmps).
+build_data.add_cmps).
 
 Both PDFs are downloaded at build time and checked by SHA-256 like the
-Psycom guides (see build_data.py, HDF_SOURCES).
+Psycom guides (see pdf_sources.py).
 """
 
 from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
-from pathlib import Path
 
 import fitz
 
-from paths import PDF_DIR
 from departments import DEPT_NAMES
-
-# Downloaded documents. "name" is how the web app cites them in its source
-# links and footers (web/common.js pdfLink, sourcesText), where the Psycom
-# guides are cited as "guide <title> <edition>". The keys are the "g" value
-# of the data file records that come from them (see build_data.py).
-HDF_SOURCES: dict[str, dict[str, str]] = {
-    "hdf-arrete": {
-        "name": "arrêté ARS Hauts-de-France n°2023-76 du 26/12/2023",
-        "title": "Hauts-de-France",
-        "edition": "2023",
-        "url": "https://www.hauts-de-france.gouv.fr/sites/default/files/contenu/telechargement/113554/849229/file/"
-        "recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf",
-        "sha256": "330ef4759ac14274fb93cb8d0eb930109d8db70dd46318ebd78383dd091f9929",
-        "file": "raa-hdf-2024-110.pdf",
-    },
-    "f2rsm-cmp": {
-        "name": "annuaire des CMP des Hauts-de-France, F2RSM Psy, février 2025",
-        "title": "Annuaire des CMP F2RSM Psy",
-        "edition": "février 2025",
-        "url": "https://www.f2rsmpsy.fr/fichs/32486.pdf",
-        "sha256": "89ec7c8f373edc569d6508faac6cab7fb6efaa78cfa7b03413b658968564081e",
-        "file": "f2rsm-annuaire-cmp-2025.pdf",
-    },
-}
+from pdf_sources import source_path
 
 # Departments read from these documents, with their name. Only the ones whose
 # tables were checked are listed: adding one is a matter of adding it here
@@ -191,7 +166,7 @@ def cmp_structures(cmps: list[Cmp]) -> list[dict]:
     The "st" list of a sector entry (datafile.py) from its CMPs.
 
     Shared by the Oise / Aisne sectors (build_data.add_hdf) and the ANAP
-    sectors of CMP_ONLY_DEPTS (build_data.add_f2rsm_cmps), so both write the
+    sectors with regional CMPs (build_data.add_cmps), so all write the
     same structure fields.
 
     Parameters
@@ -206,23 +181,6 @@ def cmp_structures(cmps: list[Cmp]) -> list[dict]:
         60240 Chaumont-en-Vexin", "p": ["03 44 49 01 82"]}]``.
     """
     return [{"n": c.name, "a": c.address, "p": c.phones} for c in cmps]
-
-
-def source_path(key: str) -> Path:
-    """
-    Local path of a document of HDF_SOURCES.
-
-    Parameters
-    ----------
-    key : str
-        Key of HDF_SOURCES, e.g. "hdf-arrete".
-
-    Returns
-    -------
-    Path
-        Path in the git-ignored PDF directory (next to the Psycom guides).
-    """
-    return PDF_DIR / HDF_SOURCES[key]["file"]
 
 
 def join_wrapped(lines: list[str]) -> str:

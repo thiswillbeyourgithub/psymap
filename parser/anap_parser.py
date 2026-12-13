@@ -334,7 +334,7 @@ def add_anap(
     set[str]
         Codes of the sectors added here, e.g. {"01G02", "59G01", ...}: the
         sectors of france.jsonl. Not the ones whose "g" is "anap", since
-        build_data.add_f2rsm_cmps changes it for those with a CMP.
+        build_data.add_cmps changes it for those with a CMP.
     """
     guides["anap"] = {k: ANAP_SOURCE[k] for k in SOURCE_KEYS}
     rows = [r for r in rows if r.insee[:2] not in skip]
