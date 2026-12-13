@@ -71,6 +71,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from communes import normalize_name  # noqa: E402
+from hdf_parser import postcode_comma  # noqa: E402
 from paths import OUT_FILE, PDF_DIR  # noqa: E402
 from pdf_fonts import open_pdf  # noqa: E402
 from sector_parser import extract_phones, split_fax  # noqa: E402
@@ -332,8 +333,7 @@ def _clean_address(text: str) -> str:
     """
     text = SECTOR_LABEL_RE.sub("", text)
     text = re.sub(r"\s*\(.*$", "", text)  # "(enceinte l'hôpital ...)"
-    text = re.sub(r"\s*[-–]\s*(?=\d{5}\b)", ", ", text)  # "rue X - 75008 Paris"
-    text = re.sub(r"(?<!,)\s+(?=\d{5}\b)", ", ", text)  # "rue X 75019 Paris"
+    text = postcode_comma(text)
     return re.sub(r"\s+", " ", text).strip(" ,")
 
 

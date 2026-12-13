@@ -152,6 +152,10 @@ class Cmp:
         Phone numbers, e.g. ["03 44 49 01 82"].
     page : int
         Physical PDF page of the "§" line.
+    note : str
+        Optional text shown under the structure (the "note" field of the
+        data file, see build_data.structure_entry), e.g. the Toulouse
+        quartiers a CMP serves (marchant_parser.py). Empty for the F2RSM.
     """
 
     code: str
@@ -159,6 +163,7 @@ class Cmp:
     address: str
     phones: list[str] = field(default_factory=list)
     page: int = 0
+    note: str = ""
 
 
 def cmp_structures(cmps: list[Cmp]) -> list[dict]:
@@ -178,9 +183,43 @@ def cmp_structures(cmps: list[Cmp]) -> list[dict]:
     -------
     list[dict]
         E.g. ``[{"n": "CMP adultes Séraphine", "a": "34, rue Pierre Budin,
-        60240 Chaumont-en-Vexin", "p": ["03 44 49 01 82"]}]``.
+        60240 Chaumont-en-Vexin", "p": ["03 44 49 01 82"]}]``, plus a
+        "note" key for the CMPs that have one (written only then, like
+        build_data.structure_entry, to keep the data file small).
     """
-    return [{"n": c.name, "a": c.address, "p": c.phones} for c in cmps]
+    return [{"n": c.name, "a": c.address, "p": c.phones, **({"note": c.note} if c.note else {})} for c in cmps]
+
+
+def postcode_comma(address: str) -> str:
+    """
+    Write an address like the Psycom ones: a comma before the postcode.
+
+    The sources print "rue X - 75008 Paris", "rue X – 35000 RENNES" (en
+    dash) or "rue X 31200 Toulouse"; the web app and the structure
+    identities (identity.py) compare addresses, so all parsers write them
+    the same way through this function.
+
+    Examples
+    --------
+    >>> postcode_comma("34, rue Pierre Budin - 60240 Chaumont-en-Vexin")
+    '34, rue Pierre Budin, 60240 Chaumont-en-Vexin'
+    >>> postcode_comma("57 bd de l'Embouchure (bat. A) 31200 Toulouse")
+    "57 bd de l'Embouchure (bat. A), 31200 Toulouse"
+    >>> postcode_comma("8, rue X, 75001 Paris")
+    '8, rue X, 75001 Paris'
+
+    Parameters
+    ----------
+    address : str
+        One line address.
+
+    Returns
+    -------
+    str
+        The address with ", " before its postcode.
+    """
+    address = re.sub(r"\s*[-–]\s*(?=\d{5}\b)", ", ", address)  # "rue X - 75008 Paris"
+    return re.sub(r"(?<!,)\s+(?=\d{5}\b)", ", ", address)  # "rue X 75019 Paris"
 
 
 def join_wrapped(lines: list[str]) -> str:
@@ -336,7 +375,7 @@ def parse_annuaire(doc: fitz.Document, depts: set[str] | None = None) -> list[Cm
         if not POSTCODE_RE.search(address):
             raise ValueError(f"annuaire page {page}: no postcode in the address of {start.group(1)!r}: {body}")
         if depts is None or code[:2] in depts:
-            cmps.append(Cmp(code=code, name=start.group(1).strip(), address=re.sub(r" - (\d{5} )", r", \1", address), phones=phones, page=page))
+            cmps.append(Cmp(code=code, name=start.group(1).strip(), address=postcode_comma(address), phones=phones, page=page))
     return cmps
 
 

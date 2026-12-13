@@ -7,6 +7,7 @@ are not downloaded (`python parser/build_data.py download`).
 """
 
 import collections
+import doctest
 import re
 
 import pytest
@@ -14,6 +15,7 @@ import pytest
 pytest.importorskip("fitz")
 import fitz  # noqa: E402
 
+import hdf_parser  # noqa: E402
 from hdf_parser import ARRETE_OBSOLETE, HDF_DEPTS, join_wrapped, parse_annuaire, parse_arrete  # noqa: E402
 from pdf_sources import source_path  # noqa: E402
 
@@ -39,6 +41,21 @@ def annuaire() -> list:
 def test_join_wrapped() -> None:
     assert join_wrapped(["Saint-Erme-Outre-et-", "Ramecourt"]) == "Saint-Erme-Outre-et-Ramecourt"
     assert join_wrapped(["Beauvais"]) == "Beauvais"
+
+
+def test_postcode_comma_doctests() -> None:
+    # The examples of postcode_comma: dash, en dash and no separator.
+    finder = doctest.DocTestFinder()
+    runner = doctest.DocTestRunner()
+    for test in finder.find(hdf_parser.postcode_comma, "postcode_comma", globs={"postcode_comma": hdf_parser.postcode_comma}):
+        runner.run(test)
+    assert runner.failures == 0 and runner.tries == 3
+
+
+def test_annuaire_dash_glued_to_street(annuaire: list) -> None:
+    # "Route de Cambrai- 59580 Aniche": the dash has no space before it,
+    # which the first address rule of the F2RSM parser missed.
+    assert any(c.address == "Site CH Dechy Route de Cambrai, 59580 Aniche" for c in annuaire)
 
 
 def test_arrete_row_counts(arrete: list) -> None:

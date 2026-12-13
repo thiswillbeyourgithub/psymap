@@ -50,7 +50,7 @@ import re
 import click
 import fitz
 
-from hdf_parser import PHONE_RE, Cmp
+from hdf_parser import PHONE_RE, Cmp, postcode_comma
 from pdf_sources import source_path
 
 # Department covered, the sector codes of the leaflet lack it ("G04").
@@ -151,11 +151,9 @@ def parse_page(lines: list[str], page: int) -> Cmp | None:
     # Wrapped names end with a dash or a word, either way a space joins them
     # ("Centre Médico-Psychologique -" + "Saint-Aubin d'Aubigné").
     name = " ".join(body[: first - 1])
-    # " - " before the postcode becomes ", ", like the Psycom and F2RSM
-    # addresses ("5 square Saint-Exupéry, 35000 RENNES"); the en dash of
-    # some pages too.
-    address = re.sub(r"\s+[-–]\s+(\d{5}\b)", r", \1", body[first - 1])
-    return Cmp(code=sector_code(labels[0]), name=name, address=address, phones=phones, page=page)
+    # "5 square Saint-Exupéry - 35000 RENNES" (or with an en dash) becomes
+    # "5 square Saint-Exupéry, 35000 RENNES".
+    return Cmp(code=sector_code(labels[0]), name=name, address=postcode_comma(body[first - 1]), phones=phones, page=page)
 
 
 def parse_regnier(doc: fitz.Document) -> list[Cmp]:
