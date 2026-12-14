@@ -466,6 +466,17 @@ button.primary {
 .item .phones .tel { font-size: 1.1rem; }
 .item [data-remove] { position: absolute; top: 0.5rem; right: 0.5rem; }
 .actions { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; }
+/* Users who ask the system for reduced motion get no smooth scrolling and
+   no decorative transition or animation, including ones added later.
+   app.js also checks this media query for its scrollTo calls. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
 /* Paper margins: the sheet itself has no padding on paper (.print-page
    #sheet below), so without an @page margin the text would run to the edge
    of the printable area when the print dialog's margins are "none" or

@@ -770,7 +770,13 @@ document.addEventListener("change", (e) => {
 });
 $("#geo").addEventListener("click", geocode);
 $("#about-btn").addEventListener("click", () => $("#about").showModal());
-$("#totop").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+// Smooth scroll is decorative: users who ask the system for reduced motion
+// get an instant jump (CSS scroll-behavior cannot override an explicit
+// behavior: "smooth" passed to scrollTo).
+$("#totop").addEventListener("click", () => window.scrollTo({
+  top: 0,
+  behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+}));
 $("#clear").addEventListener("click", () => {
   input.value = "";
   $("#ban").innerHTML = "";
