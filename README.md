@@ -352,6 +352,12 @@ python -m pytest tests
 
 Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils sont absents.
 
+Un hook `pre-push` versionné (`.githooks/pre-push`) refuse de pousser autre chose que la branche `main` vers `main` (la branche `old` contient des données des guides dans son historique), puis lance `scripts/check_js.py` (noms utilisés sans être définis dans `web/*.js`, erreur que le navigateur ne montre qu'à l'exécution de la ligne) et les tests. À activer une fois par clone :
+
+```sh
+git config core.hooksPath .githooks
+```
+
 <details>
 <summary>Contenu des tests</summary>
 
