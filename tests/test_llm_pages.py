@@ -9,7 +9,7 @@ import re
 
 import pytest
 
-from llm_pages import esc_cell, render_pages
+from llm_pages import esc_cell, render_pages, source_link
 
 # Links between the pages are root-relative; any other target is external.
 LOCAL_LINK_RE = re.compile(r"\]\((/[^)\s]*)\)")
@@ -71,3 +71,15 @@ def test_commune_without_sector(pages: dict) -> None:
 
 def test_esc_cell() -> None:
     assert esc_cell("1-49 | 2-50\nbis") == "1-49 \\| 2-50 bis"
+
+
+def test_source_link_adds_the_archived_copy() -> None:
+    # Mirror of the sourceLink test of tests/test_common.mjs: a PDF with an
+    # "archive" (Wayback Machine copy) gets the same page of that copy.
+    data = {"guides": {"75": {"title": "Paris", "edition": "2021", "url": "https://x.test/g.pdf", "archive": "https://web.archive.org/web/1id_/https://x.test/g.pdf"}}}
+    assert source_link(data, "75", 12) == (
+        "[source : guide Paris 2021, page 12](https://x.test/g.pdf#page=12)"
+        " ([copie archivée](https://web.archive.org/web/1id_/https://x.test/g.pdf#page=12))"
+    )
+    del data["guides"]["75"]["archive"]
+    assert source_link(data, "75", 12) == "[source : guide Paris 2021, page 12](https://x.test/g.pdf#page=12)"

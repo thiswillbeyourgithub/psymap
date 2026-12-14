@@ -21,6 +21,12 @@ pytest.importorskip("fitz")  # build_data imports pymupdf at module level
 import build_data  # noqa: E402
 
 
+@pytest.fixture(autouse=True)
+def no_retry_pause(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Skip the pause of fetch_bytes between attempts, so retries cost no test time."""
+    monkeypatch.setattr(build_data.time, "sleep", lambda seconds: None)
+
+
 @pytest.mark.parametrize(
     "value,expected",
     [("1", True), ("TRUE", True), (" yes ", True), ("on", True), ("0", False), ("false", False), ("", False)],
@@ -81,8 +87,11 @@ def test_missing_pdf_downloaded(fake_guide, monkeypatch: pytest.MonkeyPatch) -> 
 class FakeResponse:
     """Minimal urlopen() result: a context manager whose read() gives a body."""
 
-    def __init__(self, body: bytes) -> None:
+    def __init__(self, body: bytes, length: int | None = None) -> None:
         self.body = body
+        # Content-Length header, absent unless given (the case of servers
+        # that stream without announcing a size).
+        self.headers = {} if length is None else {"Content-Length": str(length)}
 
     def __enter__(self) -> "FakeResponse":
         return self
@@ -110,6 +119,15 @@ def test_fetch_pdf_retries_a_cut_download(tmp_path, monkeypatch: pytest.MonkeyPa
     build_data.fetch_pdf(url="http://example.invalid/g.pdf", path=path)
     assert path.read_bytes() == b"full"
     assert calls == [build_data.BROWSER_UA] * 2
+
+
+def test_fetch_bytes_retries_a_silently_short_body(monkeypatch: pytest.MonkeyPatch) -> None:
+    # The Wayback Machine sometimes ends a body early without an error: a
+    # body shorter than its Content-Length must be retried, not hashed.
+    bodies = [FakeResponse(b"fu", length=4), FakeResponse(b"full", length=4)]
+    monkeypatch.setattr(urllib.request, "urlopen", lambda req, timeout: bodies.pop(0))
+    assert build_data.fetch_bytes(url="http://example.invalid/g.pdf") == b"full"
+    assert bodies == []
 
 
 def test_fetch_pdf_gives_up(tmp_path, monkeypatch: pytest.MonkeyPatch) -> None:
@@ -304,6 +322,38 @@ def test_required_pdfs_cover_every_source() -> None:
     assert labels == set(build_data.GUIDES) | set(build_data.PDF_SOURCES)
     for path, meta in build_data.required_pdfs().values():
         assert meta["url"].startswith("https://") and len(meta["sha256"]) == 64, path
+
+
+def test_every_cited_source_has_an_archive() -> None:
+    # Every document cited by the app must have a Wayback Machine copy of the
+    # pinned file ("id_" form, the raw PDF), in case the publisher removes
+    # it. The GHU guide is exempt: its only snapshot is another file (see
+    # ghu_parser.GHU_GUIDE).
+    for label, (_, meta) in build_data.required_pdfs().items():
+        assert meta["archive"].startswith("https://web.archive.org/web/"), label
+        assert meta["archive"].endswith("id_/" + meta["url"]), label
+
+
+def test_source_status(tmp_path) -> None:
+    # One copy per verdict: the local file and the URL are the pinned file,
+    # the archive is another file.
+    meta = {"url": "u", "archive": "a", "sha256": hashlib.sha256(b"good").hexdigest()}
+    path = tmp_path / "g.pdf"
+    path.write_bytes(b"good")
+    bodies = {"u": b"good", "a": b"cut"}
+    status = build_data.source_status(meta=meta, path=path, fetch=lambda url: bodies[url])
+    assert status == {"local": "ok", "url": "ok", "archive": f"different ({hashlib.sha256(b'cut').hexdigest()[:8]}...)"}
+
+
+def test_source_status_unreachable_and_missing(tmp_path) -> None:
+    # A dead URL is reported, not raised, so one check covers every source;
+    # no local copy and no "archive" entry are both "missing".
+    def fetch(url):
+        raise OSError("HTTP Error 404")
+
+    meta = {"url": "u", "sha256": "0" * 64}
+    status = build_data.source_status(meta=meta, path=tmp_path / "none.pdf", fetch=fetch)
+    assert status == {"local": "missing", "url": "unreachable (HTTP Error 404)", "archive": "missing"}
 
 
 def test_official_communes_order(monkeypatch: pytest.MonkeyPatch) -> None:

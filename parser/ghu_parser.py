@@ -84,6 +84,10 @@ from sector_parser import extract_phones, split_fax  # noqa: E402
 # then the server sometimes cuts the response short (http.client.
 # IncompleteRead after ~4 MB out of 4320720 bytes): retry, and compare the
 # hash.
+# No "archive" (Wayback Machine copy, see build_data.GUIDES): the only
+# snapshot (20261214113241) is another, smaller file (3.9 MB, probably cut
+# short by the same server), so `check-sources` reports it as missing.
+# TODO: save it again on web.archive.org and add it once its hash matches.
 GHU_GUIDE = {
     "url": "https://www.ghu-paris.fr/sites/default/files/media/downloads/Guide%20des%20structures%20GHU_2024.pdf",
     "sha256": "0f9aed27a0e221f6ec2b2a4da7ea9f9392029f0360909f680de2478a5d19c0b8",

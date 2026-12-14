@@ -20,8 +20,9 @@ from pathlib import Path
 
 from paths import PDF_DIR
 
-# Downloaded documents. "name" is how the web app cites them in its source
-# links and footers (web/common.js pdfLink, sourcesText), where the Psycom
+# Downloaded documents. "archive" is a Wayback Machine copy of the same file
+# (see build_data.GUIDES, checked by `check-sources`). "name" is how the web
+# app cites them in its source links and footers (web/common.js pdfLink, sourcesText), where the Psycom
 # guides are cited as "guide <title> <edition>". The keys are the "g" value
 # of the data file records that come from them (see build_data.py).
 PDF_SOURCES: dict[str, dict[str, str]] = {
@@ -31,6 +32,8 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "edition": "2023",
         "url": "https://www.hauts-de-france.gouv.fr/sites/default/files/contenu/telechargement/113554/849229/file/"
         "recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf",
+        "archive": "https://web.archive.org/web/20261214113253id_/https://www.hauts-de-france.gouv.fr/sites/default/files/"
+        "contenu/telechargement/113554/849229/file/recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf",
         "sha256": "330ef4759ac14274fb93cb8d0eb930109d8db70dd46318ebd78383dd091f9929",
         "file": "raa-hdf-2024-110.pdf",
     },
@@ -39,6 +42,7 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "title": "Annuaire des CMP F2RSM Psy",
         "edition": "février 2025",
         "url": "https://www.f2rsmpsy.fr/fichs/32486.pdf",
+        "archive": "https://web.archive.org/web/20251226061000id_/https://www.f2rsmpsy.fr/fichs/32486.pdf",
         "sha256": "89ec7c8f373edc569d6508faac6cab7fb6efaa78cfa7b03413b658968564081e",
         "file": "f2rsm-annuaire-cmp-2025.pdf",
     },
@@ -47,6 +51,7 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "title": "Soins ambulatoires CH Guillaume Régnier",
         "edition": "juin 2025",
         "url": "https://www.ch-guillaumeregnier.fr/data/Les_soins_ambulatoire_en_psychiatrie.pdf",
+        "archive": "https://web.archive.org/web/20260306113453id_/https://www.ch-guillaumeregnier.fr/data/Les_soins_ambulatoire_en_psychiatrie.pdf",
         "sha256": "10c3480e0bd830fd3b4212821e97c00a031d000e15f5370076d68f91b351edde",
         "file": "ch-guillaume-regnier-soins-ambulatoires-2025.pdf",
     },
@@ -57,6 +62,7 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "title": "Où consulter CH Gérard Marchant",
         "edition": "2018",
         "url": "https://www.ch-marchant.fr/automne_modules_files/pmedia/public/r36556_9_plaquette_ouconsulter_web.pdf",
+        "archive": "https://web.archive.org/web/20260513104224id_/https://www.ch-marchant.fr/automne_modules_files/pmedia/public/r36556_9_plaquette_ouconsulter_web.pdf",
         "sha256": "e85c7998e2ff1fc89ed1d069142b5f65c2985da5b6f0ac6c7a9722c00bcf4082",
         "file": "ch-gerard-marchant-ou-consulter-2018.pdf",
     },
@@ -95,6 +101,7 @@ def guide_entry(key: str) -> dict[str, str]:
     -------
     dict[str, str]
         E.g. ``{"name": "annuaire des CMP ...", "title": "...", "edition":
-        "février 2025", "url": "https://www.f2rsmpsy.fr/fichs/32486.pdf"}``.
+        "février 2025", "url": "https://www.f2rsmpsy.fr/fichs/32486.pdf",
+        "archive": "https://web.archive.org/web/20251226061000id_/https://..."}``.
     """
-    return {k: PDF_SOURCES[key][k] for k in ("name", "title", "edition", "url")}
+    return {k: PDF_SOURCES[key][k] for k in ("name", "title", "edition", "url", "archive")}

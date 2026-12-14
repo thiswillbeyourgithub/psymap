@@ -194,22 +194,29 @@ const sourceName = (g) => g.name ?? `guide ${g.title} ${g.edition}`;
  * `link` template whose "{}" takes the record's `page` (there an INSEE
  * code, the map then shows that commune with its sectors) and an `at`
  * template for the text.
+ *
+ * A PDF with an `archive` (Wayback Machine copy of the very same file, see
+ * GUIDES in parser/build_data.py) gets a second link to the same page of
+ * that copy, so the result can still be checked if the publisher removes
+ * or replaces the PDF.
  * @param {object} data parsed data
  * @param {string} key key in data.guides, see `src` ("75", "hdf-arrete", "anap")
  * @param {number|string} page 1-based physical PDF page, or the value of the
  *   `link` template (e.g. "01001")
  * @param {string} what what the page is ("Fiche secteur")
  * @example sourceLink(data, "75", 12, "Fiche secteur")
- *   // <a ...>Fiche secteur : guide Paris 2021, page 12 du PDF</a>
+ *   // <span class="src"><a ...>Fiche secteur : guide Paris 2021, page 12 du PDF</a>
+ *   //   (<a ...web.archive.org/...#page=12>copie archivée</a>)</span>
  * @example sourceLink(data, "anap", "01001", "Index des communes")
- *   // <a href="https://public.tableau.com/...?Code%20INSEE=01001&...">Index des communes :
- *   //   carte ANAP ..., carte filtrée sur la commune 01001</a>
+ *   // <span class="src"><a href="https://public.tableau.com/...?Code%20INSEE=01001&...">Index des communes :
+ *   //   carte ANAP ..., carte filtrée sur la commune 01001</a></span>
  */
 export function sourceLink(data, key, page, what) {
   const g = data.guides[key];
-  const href = g.link ? g.link.replace("{}", encodeURIComponent(page)) : `${g.url}#page=${page}`;
-  const at = g.at ? g.at.replace("{}", page) : `page ${page} du PDF`;
-  return `<a class="src" href="${esc(href)}" target="_blank" rel="noopener">${esc(what)} : ${esc(sourceName(g))}, ${esc(at)}</a>`;
+  const a = (href, text) => `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
+  if (g.link) return `<span class="src">${a(g.link.replace("{}", encodeURIComponent(page)), `${what} : ${sourceName(g)}, ${g.at.replace("{}", page)}`)}</span>`;
+  const archived = g.archive ? ` (${a(`${g.archive}#page=${page}`, "copie archivée")})` : "";
+  return `<span class="src">${a(`${g.url}#page=${page}`, `${what} : ${sourceName(g)}, page ${page} du PDF`)}${archived}</span>`;
 }
 
 /**

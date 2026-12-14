@@ -25,6 +25,7 @@ Commands::
     uv run parser/build_data.py build             # parse sources -> web/data.jsonl, web/france.jsonl
     uv run parser/build_data.py download          # fetch the PDFs (Psycom, HdF, GHU)
     uv run parser/build_data.py fetch-communes    # refresh the local communes fallback
+    uv run parser/build_data.py check-sources     # every PDF still online (url and archive), same file
     uv run parser/build_data.py site-config       # print site-config.js (analytics)
     uv run parser/build_data.py markdown --out D  # write llms.txt and md/ into D
 
@@ -169,6 +170,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -180,7 +182,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.13.0"
+__version__ = "0.14.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -217,6 +219,13 @@ UMAMI_ID_RE = re.compile(r"^[a-zA-Z0-9\-]{1,64}$")
 
 # Psycom "Guide santé mentale" of each Île-de-France department.
 # Listed on https://www.psycom.org/sorienter/les-guides-sante-mentale/
+# "archive" is a Wayback Machine copy of the same file (same SHA-256, checked
+# by the `check-sources` command), linked next to every source link so a
+# result can still be checked if the publisher removes or replaces the PDF.
+# The "id_" form serves the raw PDF, without the Wayback banner frame, so
+# "#page=N" works on it like on the original.
+# The 95 guide used to be at .../PSYCOM-GS95-WEB.pdf, which now redirects
+# (301) to the same file under the name below.
 # sha256 is the hash of the PDF the parsers were written and tested against:
 # the parsers rely on the exact layout of each edition (see parser/*.py), so
 # a different file (new edition uploaded at the same URL) is refused unless
@@ -226,48 +235,56 @@ GUIDES: dict[str, dict[str, str]] = {
         "title": "Paris",
         "edition": "2021",
         "url": "https://www.psycom.org/wp-content/uploads/2024/04/Guide-75-PSYCOM_2021_WEB.pdf",
+        "archive": "https://web.archive.org/web/20240831043950id_/https://www.psycom.org/wp-content/uploads/2024/04/Guide-75-PSYCOM_2021_WEB.pdf",
         "sha256": "5476a6714b61c1a2aa8dfacef9dc02358dc1f510f6b4734e677f56475680653b",
     },
     "77": {
         "title": "Seine-et-Marne",
         "edition": "2025",
         "url": "https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_Guide77_2025_WEB2.pdf",
+        "archive": "https://web.archive.org/web/20261214113143id_/https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_Guide77_2025_WEB2.pdf",
         "sha256": "b57b3d64583f05c2c60b605fd5f1f3d2da56150130863c8edba6d1e82af9250b",
     },
     "78": {
         "title": "Yvelines",
         "edition": "2026",
         "url": "https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_Guide78_2026_WEB.pdf",
+        "archive": "https://web.archive.org/web/20261214113216id_/https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_Guide78_2026_WEB.pdf",
         "sha256": "ad288a7ace7c7bd10e12996dfc3cf7c41c4fdf2a506b0e507551c7ba9119e770",
     },
     "91": {
         "title": "Essonne",
         "edition": "2026",
         "url": "https://www.psycom.org/wp-content/uploads/2026/10/PSYCOM_Guide91_WEB.pdf",
+        "archive": "https://web.archive.org/web/20261214113230id_/https://www.psycom.org/wp-content/uploads/2026/10/PSYCOM_Guide91_WEB.pdf",
         "sha256": "71bcecdaeb44a39adffb1ca107e4c8fac1beb21e1c05a7fd4b0fa62b76eb77b3",
     },
     "92": {
         "title": "Hauts-de-Seine",
         "edition": "2018",
         "url": "https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_GS92_2018_web.pdf",
+        "archive": "https://web.archive.org/web/20261214113056id_/https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_GS92_2018_web.pdf",
         "sha256": "35d21645b1cc546385f95d81af4bfce9641388016136d7d339c10d2b2be3e19b",
     },
     "93": {
         "title": "Seine-Saint-Denis",
         "edition": "2022",
         "url": "https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_Guide93_2022_WEB.pdf",
+        "archive": "https://web.archive.org/web/20240830170044id_/https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_Guide93_2022_WEB.pdf",
         "sha256": "e6fdd1d7ab99e76c0a282297c322c8500da1550aa57e0a244919c9afbefa8dc5",
     },
     "94": {
         "title": "Val-de-Marne",
         "edition": "2018",
         "url": "https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_GS94_2018_WEB.pdf",
+        "archive": "https://web.archive.org/web/20240925211511id_/https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_GS94_2018_WEB.pdf",
         "sha256": "a2678e38169e36e8f1a809ca92af2b3e899f0cadbb69f67618ffb237ae6ed7b4",
     },
     "95": {
         "title": "Val-d'Oise",
         "edition": "2025",
-        "url": "https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM-GS95-WEB.pdf",
+        "url": "https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_Guide95_WEB.pdf",
+        "archive": "https://web.archive.org/web/20261214113132id_/https://www.psycom.org/wp-content/uploads/2024/04/PSYCOM_Guide95_WEB.pdf",
         "sha256": "49d0087190b620192c83514cda6034c13cca9476c4c3baa2dba000412ba81391",
     },
 }
@@ -403,13 +420,59 @@ def sha256(path: Path) -> str:
 BROWSER_UA = "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
 
 
-def fetch_pdf(*, url: str, path: Path, attempts: int = 3) -> None:
+def fetch_bytes(*, url: str, attempts: int = 3) -> bytes:
     """
-    Download a PDF, retrying when the server cuts the response short.
+    Download a whole file into memory, retrying when the server cuts the
+    response short.
 
     The GHU Paris server sometimes stops after ~4 MB of its 4.3 MB guide
-    (http.client.IncompleteRead): each attempt reads the whole body before
-    writing, so a cut download never leaves a truncated file behind.
+    (http.client.IncompleteRead): each attempt reads the whole body, so the
+    callers never see a truncated file (fetch_pdf writes only a complete
+    body, check-sources hashes only a complete body). The Wayback Machine
+    sometimes ends a body early without any error: a body shorter than its
+    Content-Length counts as cut too. It also answers 429 when asked for
+    several files in a row, hence the growing pause between attempts (2 s,
+    then 4 s, ...).
+
+    Parameters
+    ----------
+    url : str
+        Address of the file.
+    attempts : int
+        Number of tries before giving up.
+
+    Returns
+    -------
+    bytes
+        The body.
+
+    Raises
+    ------
+    OSError
+        The last network error (http.client.IncompleteRead is one) when
+        every attempt failed.
+    """
+    logger.info(f"downloading {url}")
+    for attempt in range(1, attempts + 1):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA})
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                body = resp.read()
+                expected = resp.headers.get("Content-Length")
+            if expected is not None and len(body) != int(expected):
+                raise http.client.IncompleteRead(partial=body, expected=int(expected) - len(body))
+            return body
+        except (OSError, http.client.HTTPException) as e:
+            logger.warning(f"{url}: attempt {attempt}/{attempts} failed ({e!r})")
+            if attempt == attempts:
+                raise OSError(f"{url}: download failed: {e!r}") from e
+            time.sleep(2 * attempt)
+    raise AssertionError("unreachable: the last attempt returns or raises")
+
+
+def fetch_pdf(*, url: str, path: Path, attempts: int = 3) -> None:
+    """
+    Download a PDF to a file (see fetch_bytes for the retries).
 
     Parameters
     ----------
@@ -419,26 +482,9 @@ def fetch_pdf(*, url: str, path: Path, attempts: int = 3) -> None:
         Where to write it.
     attempts : int
         Number of tries before giving up.
-
-    Raises
-    ------
-    OSError
-        The last network error (http.client.IncompleteRead is one) when
-        every attempt failed.
     """
     path.parent.mkdir(parents=True, exist_ok=True)
-    logger.info(f"downloading {url}")
-    for attempt in range(1, attempts + 1):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA})
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                body = resp.read()
-            path.write_bytes(body)
-            return
-        except (OSError, http.client.HTTPException) as e:
-            logger.warning(f"{url}: attempt {attempt}/{attempts} failed ({e!r})")
-            if attempt == attempts:
-                raise OSError(f"{url}: download failed: {e!r}") from e
+    path.write_bytes(fetch_bytes(url=url, attempts=attempts))
 
 
 def check_pdf(*, path: Path, expected: str, label: str) -> None:
@@ -671,9 +717,84 @@ def load_communes() -> dict[str, list[dict]]:
 @click.option("--force", is_flag=True, help="Download again even if the file exists.")
 def download(force: bool) -> None:
     """Download the required PDFs (Psycom guides, Hauts-de-France documents) and the GHU Paris guide into data/psycom-guides-sante-mentale."""
-    for label, (path, meta) in required_pdfs().items():
+    for label, (path, meta) in all_pdfs().items():
         get_pdf(label=label, path=path, meta=meta, force=force)
-    get_pdf(label="GHU Paris", path=ghu_guide_path(), meta=GHU_GUIDE, force=force)
+
+
+def all_pdfs() -> dict[str, tuple[Path, dict[str, str]]]:
+    """
+    Every PDF the project relies on: required_pdfs plus the optional GHU
+    Paris guide, for the commands that treat them all alike (`download`,
+    `check-sources`).
+
+    Returns
+    -------
+    dict[str, tuple[Path, dict[str, str]]]
+        Same shape as required_pdfs, with a "GHU Paris" entry at the end.
+    """
+    return required_pdfs() | {"GHU Paris": (ghu_guide_path(), GHU_GUIDE)}
+
+
+def source_status(*, meta: dict[str, str], path: Path, fetch=fetch_bytes) -> dict[str, str]:
+    """
+    Whether the online copies of a source still serve the pinned file.
+
+    The pinned file is the one of "sha256", the parsers were written against
+    it. Three copies are compared with it: the local one (data/, kept in
+    case the publisher removes the PDF), the publisher's "url" and the
+    Wayback Machine "archive". Each comes out as one word, e.g.
+    ``{"local": "ok", "url": "ok", "archive": "different (b04efdad...)"}``:
+
+    - "ok": same SHA-256;
+    - "different (<first hash chars>)": another file (new edition, or a
+      truncated copy, as the GHU guide snapshot);
+    - "unreachable (<error>)": network or HTTP error (a 404 means the
+      publisher moved or removed it: update "url", the archive still works);
+    - "missing": no local copy (run `download`), or no "archive" entry.
+
+    Parameters
+    ----------
+    meta : dict[str, str]
+        Source entry with "url", "sha256" and possibly "archive".
+    path : Path
+        Local copy.
+    fetch : callable
+        fetch_bytes, replaced by a fake in the tests (no network).
+
+    Returns
+    -------
+    dict[str, str]
+        {"local": ..., "url": ..., "archive": ...}.
+    """
+    def verdict(digest: str) -> str:
+        return "ok" if digest == meta["sha256"] else f"different ({digest[:8]}...)"
+
+    out = {"local": verdict(sha256(path)) if path.exists() else "missing"}
+    for key in ("url", "archive"):
+        if not meta.get(key):
+            out[key] = "missing"
+            continue
+        try:
+            out[key] = verdict(hashlib.sha256(fetch(url=meta[key])).hexdigest())
+        except OSError as e:
+            out[key] = f"unreachable ({e})"
+    return out
+
+
+@cli.command("check-sources")
+def check_sources() -> None:
+    """Check that every source PDF is still online, at its URL and in the Wayback Machine, and is the pinned file."""
+    bad = 0
+    for label, (path, meta) in all_pdfs().items():
+        status = source_status(meta=meta, path=path)
+        line = ", ".join(f"{k} {v}" for k, v in status.items())
+        if all(v == "ok" for v in status.values()):
+            logger.info(f"{label}: {line}")
+        else:
+            bad += 1
+            logger.warning(f"{label}: {line}")
+    if bad:
+        raise click.ClickException(f"{bad} source(s) with a problem, see the warnings above")
 
 
 @cli.command("fetch-communes")
@@ -1097,7 +1218,7 @@ def build() -> None:
         offset = footer_page_offset(doc)
         rows = parse_index(doc, dept)
         scan = scan_headings(doc)
-        guides[dept] = {"title": meta["title"], "edition": meta["edition"], "url": meta["url"]}
+        guides[dept] = {k: meta[k] for k in ("title", "edition", "url", "archive")}
         logger.info(f"{dept}: {len(rows)} index rows, page offset {offset}")
 
         # Sectors referenced by the index, with the page the index gives

@@ -233,6 +233,17 @@ test("sourceLink cites a Psycom guide by title and edition, another source by na
   assert.match(html, /Fiche secteur : annuaire des CMP des Hauts-de-France, F2RSM Psy, février 2025, page 5 du PDF</);
 });
 
+test("sourceLink adds the same page of the archived copy of a PDF", () => {
+  // Every PDF source has a Wayback Machine copy (build_data.GUIDES "archive"),
+  // linked so a result stays checkable if the publisher removes the PDF.
+  for (const key of ["75", "f2rsm-cmp"]) {
+    const html = sourceLink(data, key, 7, "Source");
+    assert.ok(data.guides[key].archive.startsWith("https://web.archive.org/web/"));
+    assert.ok(html.includes(`href="${data.guides[key].archive}#page=7"`), html);
+    assert.match(html, />copie archivée<\/a>\)<\/span>$/);
+  }
+});
+
 test("sourcesText groups the Psycom guides and names the other sources", () => {
   assert.equal(sourcesText(data, []), "");
   assert.equal(sourcesText(data, ["75"]), "guide santé mentale du Psycom (Paris 2021)");

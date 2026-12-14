@@ -10,7 +10,7 @@ Trouver en quelques secondes le **secteur de psychiatrie** (adulte et enfant) d'
 > Le choix « Toute la France » (marqué expérimental, jamais choisi par défaut) sous la barre de recherche ajoute l'Oise (60) et l'Aisne (02), avec les coordonnées des CMP, et les autres départements de métropole d'après la carte de l'ANAP, qui donne les secteurs de chaque commune et l'établissement désigné, mais pas les CMP ni leurs téléphones (sauf dans le Nord, le Pas-de-Calais et la Somme, où les CMP viennent de l'annuaire F2RSM Psy, pour la plupart des secteurs d'Ille-et-Vilaine, d'après le CH Guillaume Régnier, et pour les secteurs adultes de Toulouse, d'après le CH Gérard Marchant).
 
 - **Démo en ligne** : <https://psymap.olicorne.org>
-- **Source des données** : les [guides santé mentale du Psycom](https://www.psycom.org/sorienter/les-guides-sante-mentale/), un par département d'Île-de-France. Pour l'Oise et l'Aisne : l'[arrêté de sectorisation de l'ARS Hauts-de-France n°2023-76](https://www.hauts-de-france.gouv.fr/sites/default/files/contenu/telechargement/113554/849229/file/recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf) (secteur de chaque commune) et l'[annuaire des CMP de la F2RSM Psy](https://www.f2rsmpsy.fr/fichs/32486.pdf) (coordonnées). Pour les autres départements de métropole : la [carte des zones d'intervention en psychiatrie de l'ANAP](https://public.tableau.com/views/CarteZonesInterventionsPsychiatriquesANAP/Zonesintervention) (mise à jour du 30/09/2026), avec les CMP de l'annuaire F2RSM Psy pour le Nord, le Pas-de-Calais et la Somme, et ceux du [livret « Les soins ambulatoires en psychiatrie » du CH Guillaume Régnier](https://www.ch-guillaumeregnier.fr/data/Les_soins_ambulatoire_en_psychiatrie.pdf) (juin 2025) pour les secteurs rennais d'Ille-et-Vilaine, et ceux de la [plaquette « Psychiatrie adulte : où consulter ? » du CH Gérard Marchant](https://www.ch-marchant.fr/automne_modules_files/pmedia/public/r36556_9_plaquette_ouconsulter_web.pdf) (2018) pour les secteurs adultes de Toulouse. Chaque résultat renvoie à la bonne page du PDF, ou à la carte ANAP filtrée sur la commune concernée.
+- **Source des données** : les [guides santé mentale du Psycom](https://www.psycom.org/sorienter/les-guides-sante-mentale/), un par département d'Île-de-France. Pour l'Oise et l'Aisne : l'[arrêté de sectorisation de l'ARS Hauts-de-France n°2023-76](https://www.hauts-de-france.gouv.fr/sites/default/files/contenu/telechargement/113554/849229/file/recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf) (secteur de chaque commune) et l'[annuaire des CMP de la F2RSM Psy](https://www.f2rsmpsy.fr/fichs/32486.pdf) (coordonnées). Pour les autres départements de métropole : la [carte des zones d'intervention en psychiatrie de l'ANAP](https://public.tableau.com/views/CarteZonesInterventionsPsychiatriquesANAP/Zonesintervention) (mise à jour du 30/09/2026), avec les CMP de l'annuaire F2RSM Psy pour le Nord, le Pas-de-Calais et la Somme, et ceux du [livret « Les soins ambulatoires en psychiatrie » du CH Guillaume Régnier](https://www.ch-guillaumeregnier.fr/data/Les_soins_ambulatoire_en_psychiatrie.pdf) (juin 2025) pour les secteurs rennais d'Ille-et-Vilaine, et ceux de la [plaquette « Psychiatrie adulte : où consulter ? » du CH Gérard Marchant](https://www.ch-marchant.fr/automne_modules_files/pmedia/public/r36556_9_plaquette_ouconsulter_web.pdf) (2018) pour les secteurs adultes de Toulouse. Chaque résultat renvoie à la bonne page du PDF, ou à la carte ANAP filtrée sur la commune concernée. Chaque PDF a aussi une copie archivée sur la [Wayback Machine](https://web.archive.org/) (même fichier, même empreinte SHA-256), liée à côté de la source, au cas où l'éditeur le retirerait.
 - **Auteur** : [Olivier Cornelis](https://olicorne.org). Développé avec [Claude Code](https://claude.com/claude-code). Licence AGPLv3 (voir `LICENSE`).
 
 ## Sommaire
@@ -202,7 +202,7 @@ Toute la base structurée tient en deux fichiers, ceux que lit l'application, mi
 - <https://psymap.olicorne.org/data.jsonl> (environ 1,7 Mio, 220 Kio compressé) : l'Île-de-France, l'Oise et l'Aisne ;
 - <https://psymap.olicorne.org/france.jsonl> (environ 6,4 Mio, 650 Kio compressé) : les autres départements de métropole, d'après la carte ANAP.
 
-Citez les sources : chaque fiche renvoie à une entrée de `guides`. Pour un PDF, c'est le lien `url` et la page dans le champ `page`. Pour la carte ANAP, `page` est un code INSEE à mettre à la place de `{}` dans le modèle de lien `link`.
+Citez les sources : chaque fiche renvoie à une entrée de `guides`. Pour un PDF, c'est le lien `url` et la page dans le champ `page`, avec `archive`, une copie du même fichier sur la Wayback Machine. Pour la carte ANAP, `page` est un code INSEE à mettre à la place de `{}` dans le modèle de lien `link`.
 
 <details>
 <summary>Format</summary>
@@ -242,7 +242,7 @@ print(beauvais["parts"][0]["a"], beauvais["parts"][0]["c"])  # 60G01 60I02
 
 ## Installation et mise en ligne
 
-Les données et les PDF ne sont **pas versionnés** : voir [Démarrage rapide](#démarrage-rapide). Le script se lance aussi sans installation grâce à son en-tête PEP 723 : `uv run parser/build_data.py serve`.
+Les données et les PDF ne sont **pas versionnés** (les PDF appartiennent à leurs éditeurs) : voir [Démarrage rapide](#démarrage-rapide). `download` les met dans `data/psycom-guides-sante-mentale/`, qui sert de copie locale. Si un éditeur retire un PDF, sa copie archivée (clé `archive` de `GUIDES` dans `parser/build_data.py` et de `parser/pdf_sources.py`) est le même fichier : il suffit de la mettre comme `url`. Le script se lance aussi sans installation grâce à son en-tête PEP 723 : `uv run parser/build_data.py serve`.
 
 Pour mettre le site en ligne : lancez `build`, puis copiez le dossier `web/` sur n'importe quel hébergement statique, avec les pages Markdown de `markdown --out` (voir [Assistants IA](#assistants-ia)) dans le même dossier publié. Le site ne fonctionne pas ouvert en `file://`.
 
@@ -254,6 +254,7 @@ python parser/build_data.py serve            # construit si besoin et lance le s
 python parser/build_data.py download         # télécharge les 8 guides Psycom et le guide GHU Paris
 python parser/build_data.py build            # PDF -> web/data.jsonl (environ 1 min)
 python parser/build_data.py fetch-communes   # met à jour la copie locale des communes officielles
+python parser/build_data.py check-sources    # vérifie que chaque PDF est toujours en ligne, à son adresse et dans la Wayback Machine, et que c'est le même fichier
 python parser/build_data.py site-config      # affiche site-config.js (mesure d'audience)
 python parser/build_data.py markdown --out D # écrit llms.txt et md/ (pages pour assistants IA) dans D
 uv run parser/fetch_anap.py                  # extrait la carte ANAP dans data/anap-zones.csv (à lancer à chaque mise à jour de la carte)

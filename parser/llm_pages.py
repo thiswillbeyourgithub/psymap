@@ -100,7 +100,8 @@ def source_link(data: dict, key: str, page: int | str, what: str = "source") -> 
     """
     Markdown link to the place of a source a record comes from.
 
-    Mirrors `sourceLink` of web/common.js. For a PDF, the page; for a
+    Mirrors `sourceLink` of web/common.js. For a PDF, the page (and the
+    same page of its Wayback Machine copy when it has one); for a
     source with a "link" template (the ANAP map, see anap_parser.py), the
     template filled with the record's "page" (an INSEE code there), so every
     record can be checked online either way.
@@ -121,13 +122,17 @@ def source_link(data: dict, key: str, page: int | str, what: str = "source") -> 
     Returns
     -------
     str
-        e.g. "[source : guide Paris 2021, page 162](https://...pdf#page=162)",
+        e.g. "[source : guide Paris 2021, page 162](https://...pdf#page=162)
+        ([copie archivée](https://web.archive.org/web/...pdf#page=162))",
         "[source : carte ANAP ..., carte filtrée sur la commune 01001](https://...?Code%20INSEE=01001&...)".
     """
     g = data["guides"][key]
     if "link" in g:
         return f"[{what} : {source_name(g)}, {g['at'].replace('{}', str(page))}]({g['link'].replace('{}', quote(str(page)))})"
-    return f"[{what} : {source_name(g)}, page {page}]({g['url']}#page={page})"
+    # The Wayback Machine copy of the same PDF (see build_data.GUIDES), in
+    # case the publisher removes it.
+    archived = f" ([copie archivée]({g['archive']}#page={page}))" if g.get("archive") else ""
+    return f"[{what} : {source_name(g)}, page {page}]({g['url']}#page={page}){archived}"
 
 
 def structure_md(st: dict) -> str:
