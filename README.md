@@ -148,6 +148,16 @@ Pour plusieurs structures sur la même fiche : cochez leurs cases (ou Maj+clic s
 </details>
 
 <details>
+<summary>Erreurs, nouvelles versions, mode débogage</summary>
+
+- **Erreurs** : une erreur s'affiche dans un bandeau rouge en haut de la page (avec son message réel), jamais seulement dans la console. Le bouton « Copier les journaux » de « À propos » copie les derniers messages de la console, à joindre à un signalement.
+- **Nouvelle version** : un onglet resté ouvert sur une ancienne version propose un bouton « Recharger » quand il revient au premier plan.
+- **Nouveautés** : après une mise à jour, une fenêtre montre les nouveautés depuis votre dernière visite. L'historique complet est dans « À propos ».
+- **Mode débogage** : ajouter `?debug=1` à l'adresse (par exemple `https://psymap.olicorne.org/?debug=1`) ouvre une console à l'écran ([eruda](https://github.com/liriliri/eruda)), pratique sur téléphone.
+
+</details>
+
+<details>
 <summary>Application installable, utilisation hors ligne</summary>
 
 psymap est une application web installable (PWA) : « Ajouter à l'écran d'accueil » (Android, iPhone) ou l'icône d'installation de la barre d'adresse (Chrome, Edge) l'ouvre ensuite comme une application, sans barre de navigateur.
@@ -170,6 +180,7 @@ Gardé localement, jamais envoyé :
 - le choix adulte / enfant ;
 - les 5 dernières recherches, 72 heures au plus (elles peuvent contenir l'adresse d'un patient : sur un poste partagé, pensez à « Effacer ») ;
 - le temps de l'onglet, les structures cochées pour l'impression ;
+- la dernière version dont les nouveautés ont été vues ;
 - une copie des fichiers du site et des données, pour l'utilisation hors ligne (jamais les recherches).
 
 Mesure d'audience (désactivée par défaut) : si les variables `PSYMAP_UMAMI_*` sont définies, les pages chargent [umami](https://umami.is/), qui compte les visites sans cookie. L'adresse cherchée n'est jamais transmise : elle est dans la partie `#q=...` de l'URL, que le script ignore (`data-exclude-hash`). La démo en ligne utilise cette mesure.
@@ -381,57 +392,7 @@ git config core.hooksPath .githooks
 
 ## Organisation du code
 
-<details>
-<summary>Fichiers</summary>
-
-| Fichier | Rôle |
-|---|---|
-| `parser/build_data.py` | Ligne de commande, vérification des PDF, assemblage des données |
-| `parser/pdf_layout.py` | Mots et lignes d'une page PDF (PyMuPDF) |
-| `parser/pdf_fonts.py` | Réparation des polices dont la table ToUnicode est incomplète (guide 93) |
-| `parser/index_parser.py` | Index des rues (Paris, Saint-Denis, Montreuil) et des communes |
-| `parser/sector_parser.py` | Fiches secteur (structures, adresses, téléphones) |
-| `parser/unit_parser.py` | Structures intersectorielles, non sectorisées et urgences |
-| `parser/ghu_parser.py` | Noms des structures parisiennes du guide GHU Paris |
-| `parser/hdf_parser.py` | Hauts-de-France : secteur de chaque commune de l'Oise et de l'Aisne (arrêté ARS) et CMP de chaque secteur des cinq départements (annuaire F2RSM Psy) |
-| `parser/regnier_parser.py` | Ille-et-Vilaine : CMP des secteurs du CH Guillaume Régnier (livret « Les soins ambulatoires en psychiatrie ») |
-| `parser/marchant_parser.py` | Haute-Garonne : CMP des secteurs adultes de Toulouse (plaquette « Psychiatrie adulte : où consulter ? » du CH Gérard Marchant), avec les quartiers de chacun |
-| `parser/pdf_sources.py` | Liste des PDF régionaux téléchargés (adresse, empreinte SHA-256) |
-| `parser/ban.py` | Voies absentes des index des rues : position des numéros d'après la Base Adresse Nationale (`data/ban-voies.csv`), et voies indexées les plus proches |
-| `parser/anap_parser.py` | Reste de la France : secteurs de chaque commune d'après la carte ANAP (`data/anap-zones.csv`) |
-| `parser/fetch_anap.py` | Extraction de la carte ANAP dans `data/` (lancé à la main, voir « Vérification des PDF et de la carte ANAP ») |
-| `parser/departments.py` | Noms des départements de métropole |
-| `parser/identity.py` | Copies d'une même structure imprimée plusieurs fois (le CPOA dans chaque guide), affichées une seule fois |
-| `parser/communes.py` | Rapprochement avec les communes officielles, tranches de numéros |
-| `parser/issues.py` | Incohérences des sources (quartier donné à deux secteurs, désaccord entre un guide et la carte ANAP, secteur sans CMP...), affichées avec les résultats |
-| `parser/coverage.py` | Fiabilité de chaque département : `ok` (Vérifié, source officielle de moins de 5 ans), `fragile` (source de plus de 5 ans, ou carte ANAP complétée par un annuaire de CMP), `unchecked` (Non vérifié, carte ANAP seule), `absent` |
-| `parser/datafile.py` | Lecture, écriture et fusion de `web/data.jsonl` et `web/france.jsonl` |
-| `parser/llm_pages.py` | Pages Markdown pour les assistants IA (`llms.txt`, `md/`) |
-| `parser/paths.py` | Emplacements des fichiers, définis une seule fois |
-| `web/search.js` | Moteur de recherche et autocomplétion (fonctions pures) |
-| `web/common.js` | Lecture des données, rendu partagé (liens et noms des sources), filtre de zone, ajout du script umami |
-| `web/app.js`, `web/index.html` | Page de recherche, pensée d'abord pour le téléphone |
-| `web/status.js`, `web/status/index.html` | Page « État des sources » (`/status/`) : fiabilité de chaque département, toutes les incohérences, communes absentes des sources, soit la feuille de route des données. Pas en cache hors ligne |
-| `web/print.js`, `web/print.html` | Fiche à imprimer |
-| `web/theme.js`, `web/style.css` | Thème violet jour / nuit |
-| `web/sw.js`, `web/manifest.webmanifest` | Application installable et hors ligne (stratégie expliquée en tête de `sw.js`) |
-| `web/icons/` | Icône : `icon.svg` est la source, les PNG en sont tirés par `rsvg-convert -w 192 -h 192 icon.svg -o icon-192.png` (de même 512 et 180 pour `apple-touch-icon.png`) |
-
-</details>
-
-<details>
-<summary>Logique en double Python / JavaScript</summary>
-
-Deux morceaux de logique existent en Python (construction) et en JavaScript (navigateur), et doivent rester identiques :
-
-- la normalisation des noms : `normalize_name` (`parser/communes.py`) et `norm` (`web/search.js`). Un test node compare `norm` aux doctests Python ;
-- la lecture de `data.jsonl` : `read_data` (`parser/datafile.py`) et `parseDataJsonl` (`web/common.js`). Les tests Python et node chargent les données par ces deux fonctions ;
-- la fusion avec `france.jsonl` : `merge_data` (`parser/datafile.py`) et `mergeData` (`web/common.js`) ;
-- le lien vers une source : `source_link` (`parser/llm_pages.py`) et `sourceLink` (`web/common.js`), page d'un PDF ou modèle de lien de la carte ANAP ;
-- les incohérences d'une commune ou d'un secteur et leur rendu : `place_issues` (`parser/datafile.py`) et `placeIssues` (`web/common.js`), `issues_md` (`parser/llm_pages.py`) et `issuesHtml` (`web/common.js`) ;
-- les noms affichés, repris par les pages Markdown pour qu'un assistant lise les mêmes mots que l'application : noms des catégories de structures (`UNIT_LABELS` de `parser/llm_pages.py` et de `web/common.js`) et nom d'une source (`source_name` et `sourceName`).
-
-</details>
+Le rôle de chaque fichier, l'ordre de chargement des scripts, ce qui est gardé dans le navigateur et la logique écrite à la fois en Python et en JavaScript sont décrits dans [ARCHITECTURE.md](ARCHITECTURE.md) (en anglais).
 
 ## Limites connues
 

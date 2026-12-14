@@ -1,0 +1,122 @@
+# Architecture
+
+How psymap is built, served and checked. The README (in French) says what the site does and how to run it; this file says how its parts fit together. Written with Claude Code.
+
+## Overview
+
+A static site with no JavaScript build step and no package manager. One Python command line (`parser/build_data.py`) turns the source PDFs and maps into two data files; the pages, the stylesheet and the scripts in `web/` are hand-written and served as is. A few files are generated at serve or deploy time and never written into `web/`.
+
+```
+data/psycom-guides-sante-mentale/*.pdf  (downloaded, not versioned, checked by SHA-256)
+data/anap-zones.csv, data/ban-voies.csv, data/geo-api-communes.json  (versioned extracts)
+        |
+        v
+parser/build_data.py build ──> web/data.jsonl (Île-de-France), web/france.jsonl (rest of France)   (gitignored)
+        |
+        v
+parser/build_data.py serve           ──> web/ + generated files from memory (local)
+parser/build_data.py generate --out D ──> generated files written into a copy of web/ (deploy)
+        |
+        v
+deploy.sh (gitignored) ──> stage web/ + generate --out, rsync to the VPS, served by the shared caddy
+```
+
+The generated files (`generated_files()` in `parser/build_data.py`):
+
+- `site-config.js`: `window.PSYMAP_CONFIG` (version, umami settings), from `__version__` and the `PSYMAP_UMAMI_*` variables;
+- `changelog.json`: the release notes of `docs/changelog/<version>/fr.md`, newest first (`parser/changelog.py`);
+- `llms.txt` and `md/...`: the Markdown pages for AI assistants (`parser/llm_pages.py`);
+- with analytics on, the three HTML pages again, their CSP meta allowing the umami origin.
+
+## In the browser
+
+Every page (`index.html`, `print.html`, `status/index.html`) loads, in this order:
+
+| file | kind | role |
+| ---- | ---- | ---- |
+| `style.css` | | the only stylesheet: palette tokens, layout, dialogs, banners |
+| `theme.js` | classic, blocking | day / night theme before first paint (stored choice, else the system setting) |
+| `logger.js` | classic, blocking | ring buffer of the console output, in memory only, for "Copier les journaux" |
+| `error-banner.js` | classic, blocking | red dismissible banners for uncaught errors, rejected promises, failed scripts; `data-optional` elements are ignored. Also `showBanner()` for info banners |
+| `debug.js` | classic, blocking | `?debug=1` loads the vendored eruda console (`vendor/eruda/`), otherwise does nothing |
+| `site-config.js` | classic, optional | `window.PSYMAP_CONFIG`, generated (see above) |
+| `app.js` / `print.js` / `status.js` | module | the page itself |
+
+The modules share `common.js` (data loading, shared rendering, zone filter, umami tag, `initPage()` with the "new version online" check, the release notes helpers) and the search page also imports `search.js` (search engine and autocompletion, pure functions). `sw.js` is the service worker (offline use, strategy explained at its top).
+
+Stored in `localStorage`: `psymap.theme`, `psymap.ages` (adult / child filter), `psymap.zone`, `psymap.recent` (last searches, 72 hours at most) and `psymap.changelogSeen` (last version whose notes were seen). In `sessionStorage`: `psymap.selection` (structures ticked for printing).
+
+## Serving
+
+Each HTML page carries its Content-Security-Policy in a `<meta http-equiv>` tag, equal to `csp_policy()` (a test checks it): only same-origin scripts, no inline script nor `on*` attribute, connections only to the IGN geocoder and umami. The headers a meta cannot set (`frame-ancestors`, `nosniff`, ...) are in `docs/caddy-agents.caddy`, with the rules that serve the Markdown pages to AI agents.
+
+Analytics settings live in `.env` (see `env.example`), never in the repository.
+
+## Versioning
+
+`__version__` in `parser/build_data.py` is the only version source. Each version has French release notes in `docs/changelog/<version>/fr.md` (format in `parser/changelog.py`); `tests/test_changelog.py` fails when the current version has none. The page shows the versions this browser has not seen yet in a "Nouveautés" dialog, and the full history from "À propos".
+
+## Checks
+
+- `python -m pytest tests`: the whole suite, node tests (`tests/*.mjs`) included through `tests/test_search_node.py`. The README lists what each test file covers.
+- `.githooks/pre-push` (activate with `git config core.hooksPath .githooks`): refuses any push but `main` to `main` (`.githooks/refuse_branch.sh`: the branch `old` holds data from the guides in its history), then runs `scripts/check_js.py` and pytest.
+
+## Files
+
+| File | Role |
+|---|---|
+| `parser/build_data.py` | Command line, PDF checks, data assembly, generated files, CSP, `__version__` |
+| `parser/pdf_layout.py` | Words and lines of a PDF page (PyMuPDF) |
+| `parser/pdf_fonts.py` | Repair of fonts whose ToUnicode table is incomplete (guide 93) |
+| `parser/index_parser.py` | Street index (Paris, Saint-Denis, Montreuil) and commune index |
+| `parser/sector_parser.py` | Sector pages (structures, addresses, phone numbers) |
+| `parser/unit_parser.py` | Inter-sector and non-sectorised structures, emergencies |
+| `parser/ghu_parser.py` | Names of the Paris structures from the GHU Paris guide |
+| `parser/hdf_parser.py` | Hauts-de-France: sector of each commune of the Oise and Aisne (ARS decree) and CMPs of each sector of the five departments (F2RSM Psy directory) |
+| `parser/regnier_parser.py` | Ille-et-Vilaine: CMPs of the CH Guillaume Régnier sectors |
+| `parser/marchant_parser.py` | Haute-Garonne: CMPs of the Toulouse adult sectors (CH Gérard Marchant leaflet), with the districts of each |
+| `parser/pdf_sources.py` | Regional PDFs downloaded (URL, SHA-256) |
+| `parser/ban.py` | Streets missing from the street indexes: position of the house numbers from the Base Adresse Nationale (`data/ban-voies.csv`), nearest indexed streets |
+| `parser/anap_parser.py` | Rest of France: sectors of each commune from the ANAP map (`data/anap-zones.csv`, `data/anap-insee-moves.csv`) |
+| `parser/fetch_anap.py` | Extraction of the ANAP map into `data/` (run by hand) |
+| `parser/departments.py` | Names of the metropolitan departments |
+| `parser/identity.py` | Copies of one structure printed several times (the CPOA in every guide), shown once |
+| `parser/communes.py` | Matching with the official communes (`data/geo-api-communes.json`), house number ranges |
+| `parser/issues.py` | Inconsistencies between sources, shown with the results |
+| `parser/coverage.py` | Reliability tier of each department (`ok`, `fragile`, `unchecked`, `absent`) |
+| `parser/datafile.py` | Reading, writing and merging `web/data.jsonl` and `web/france.jsonl` |
+| `parser/llm_pages.py` | Markdown pages for AI assistants (`llms.txt`, `md/`) |
+| `parser/changelog.py` | Parser of the release notes (`docs/changelog/`) |
+| `parser/paths.py` | File locations, defined once |
+| `web/search.js` | Search engine and autocompletion (pure functions) |
+| `web/common.js` | Data loading, shared rendering, zone filter, umami tag, update check, release notes helpers |
+| `web/app.js`, `web/index.html` | Search page, phone first |
+| `web/status.js`, `web/status/index.html` | "État des sources" page (`/status/`): reliability of each department, all inconsistencies, communes missing from the sources. Not cached offline |
+| `web/print.js`, `web/print.html` | Printable sheet |
+| `web/theme.js`, `web/style.css` | Purple day / night theme |
+| `web/logger.js`, `web/error-banner.js`, `web/debug.js` | Console ring buffer, error banners, `?debug=1` (see the table above) |
+| `web/sw.js`, `web/manifest.webmanifest` | Installable and offline app |
+| `web/icons/` | Icon: `icon.svg` is the source, the PNGs come from `rsvg-convert -w 192 -h 192 icon.svg -o icon-192.png` (same for 512, and 180 for `apple-touch-icon.png`) |
+| `web/vendor/` | Third-party files served same-origin: eruda (debug console) and the Atkinson Hyperlegible Next font, each with its license |
+| `data/*.csv`, `data/geo-api-communes.json` | Versioned extracts of the ANAP map, the BAN and the official communes, checked by SHA-256 |
+| `docs/changelog/` | Release notes, one `fr.md` per version |
+| `docs/caddy-agents.caddy` | Caddy rules for AI agents and security headers, to paste in the site block |
+| `docs/screenshot.webp` | README screenshot |
+| `tests/` | pytest and node tests (table in the README) |
+| `scripts/check_js.py` | Unbound names in `web/*.js` (copied from catatogif) |
+| `.githooks/` | Versioned `pre-push` hook and its branch guard |
+| `.github/dependabot.yml` | Weekly updates of `requirements.txt` |
+| `env.example` | Environment variables (umami, downloads) |
+| `requirements.txt` | Python dependencies |
+
+## Logic duplicated in Python and JavaScript
+
+Some logic exists in Python (build) and in JavaScript (browser) and must stay identical:
+
+- name normalisation: `normalize_name` (`parser/communes.py`) and `norm` (`web/search.js`). A node test compares `norm` to the Python doctests;
+- reading `data.jsonl`: `read_data` (`parser/datafile.py`) and `parseDataJsonl` (`web/common.js`). The Python and node tests load the data through these two functions;
+- merging with `france.jsonl`: `merge_data` (`parser/datafile.py`) and `mergeData` (`web/common.js`);
+- the link to a source: `source_link` (`parser/llm_pages.py`) and `sourceLink` (`web/common.js`), page of a PDF or ANAP map link template;
+- the inconsistencies of a commune or sector and their rendering: `place_issues` (`parser/datafile.py`) and `placeIssues` (`web/common.js`), `issues_md` (`parser/llm_pages.py`) and `issuesHtml` (`web/common.js`);
+- the displayed names, reused by the Markdown pages so an assistant reads the same words as the app: structure category names (`UNIT_LABELS` in `parser/llm_pages.py` and `web/common.js`) and source names (`source_name` and `sourceName`);
+- the geocoder origin: `GEOCODER_ORIGIN` (`parser/build_data.py`, for the CSP) and `GEOCODER` (`web/app.js`), checked by a test.
