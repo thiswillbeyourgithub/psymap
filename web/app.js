@@ -17,7 +17,7 @@ import {
   esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, sourcesText, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
   loadData, LOAD_ERROR, showError, initPage, adaptiveDebounce, SITE,
   RECENT_KEY, pruneRecent, addRecent, debugMode, formatLogs,
-  compareVersions, unseenVersions, takeSeenVersion, changelogHtml,
+  compareVersions, unseenVersions, takeSeenVersion, changelogHtml, storageGet, storageSet,
 } from "./common.js";
 
 const GEOCODER = "https://data.geopf.fr/geocodage/search";
@@ -29,9 +29,19 @@ let idx = null;
 /* Structures picked for the print page, as common.js structureKey strings.
  * Kept across searches (a patient may need an adult and a child CMP, or two
  * addresses) and across reloads of the tab (sessionStorage, which is never
- * shared with other tabs and is dropped when the tab closes). */
+ * shared with other tabs and is dropped when the tab closes). Every storage
+ * access goes through common.js storageGet/storageSet, which never throw:
+ * with cookies blocked the page works, without remembering anything. */
 const SEL_KEY = "psymap.selection";
-const selected = new Set(JSON.parse(sessionStorage.getItem(SEL_KEY) || "[]"));
+function readSelection() {
+  try {
+    const keys = JSON.parse(storageGet("sessionStorage", SEL_KEY));
+    return Array.isArray(keys) ? keys : [];
+  } catch {
+    return []; // corrupted value
+  }
+}
+const selected = new Set(readSelection());
 
 /* Which sectors to show: "a" adult only, "c" child only, "both". Kept across
  * visits in localStorage (unlike the selection above, it is a lasting
@@ -39,7 +49,8 @@ const selected = new Set(JSON.parse(sessionStorage.getItem(SEL_KEY) || "[]"));
  * when rendering (sectorsHtml, structuresHtml), so a change re-renders. */
 const AGES_KEY = "psymap.ages";
 const AGES = ["both", "a", "c"];
-let ages = AGES.includes(localStorage.getItem(AGES_KEY)) ? localStorage.getItem(AGES_KEY) : "both";
+const savedAges = storageGet("localStorage", AGES_KEY);
+let ages = AGES.includes(savedAges) ? savedAges : "both";
 
 /* Zone searched (common.js ZONES and zoneData): "idf" by default, "fr" adds
  * the experimental departments outside Île-de-France. Kept across visits
@@ -53,7 +64,8 @@ let ages = AGES.includes(localStorage.getItem(AGES_KEY)) ? localStorage.getItem(
  * `franceLoad` is that fetch, shared by every caller; it is reset on
  * failure so the next zone change tries again. */
 const ZONE_KEY = "psymap.zone";
-let zone = ZONES.includes(localStorage.getItem(ZONE_KEY)) ? localStorage.getItem(ZONE_KEY) : "idf";
+const savedZone = storageGet("localStorage", ZONE_KEY);
+let zone = ZONES.includes(savedZone) ? savedZone : "idf";
 let fullData = null;
 let franceLoad = null;
 let franceLoaded = false;
@@ -69,18 +81,14 @@ let franceLoaded = false;
 const RECENT_IDLE_MS = 2000;
 function readRecent() {
   try {
-    return pruneRecent(JSON.parse(localStorage.getItem(RECENT_KEY)), Date.now());
+    return pruneRecent(JSON.parse(storageGet("localStorage", RECENT_KEY)), Date.now());
   } catch {
     return [];
   }
 }
 function writeRecent(list) {
-  try {
-    if (list.length) localStorage.setItem(RECENT_KEY, JSON.stringify(list));
-    else localStorage.removeItem(RECENT_KEY);
-  } catch {
-    // Storage full or disabled: the feature is a convenience, skip it.
-  }
+  // Storage full or disabled: the feature is a convenience, skip it.
+  storageSet("localStorage", RECENT_KEY, list.length ? JSON.stringify(list) : null);
 }
 let toRemember = "";
 const remember = adaptiveDebounce(() => writeRecent(addRecent(readRecent(), toRemember, Date.now())), {
@@ -625,7 +633,7 @@ $("#adv-toggle").addEventListener("click", () => {
 function toggleSelected(key, on = !selected.has(key)) {
   if (on) selected.add(key);
   else selected.delete(key);
-  sessionStorage.setItem(SEL_KEY, JSON.stringify([...selected]));
+  storageSet("sessionStorage", SEL_KEY, JSON.stringify([...selected]));
   for (const li of document.querySelectorAll(`li[data-key="${CSS.escape(key)}"]`)) {
     li.classList.toggle("sel", on);
     li.querySelector("[data-pick]").checked = on;
@@ -758,7 +766,7 @@ agesRadio(ages).checked = true;
 document.addEventListener("change", (e) => {
   if (e.target.name !== "ages") return;
   ages = e.target.value;
-  localStorage.setItem(AGES_KEY, ages);
+  storageSet("localStorage", AGES_KEY, ages);
   if (!idx) return;
   if (adv.on) renderAdv();
   else render();
@@ -769,7 +777,7 @@ zoneRadio(zone).checked = true;
 document.addEventListener("change", (e) => {
   if (e.target.name !== "zone") return;
   zone = e.target.value;
-  localStorage.setItem(ZONE_KEY, zone);
+  storageSet("localStorage", ZONE_KEY, zone);
   if (!fullData) return;
   refreshZone();
   ensureFrance();

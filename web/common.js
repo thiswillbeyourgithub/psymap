@@ -383,25 +383,59 @@ export function unseenVersions(versions, seen, current) {
 }
 
 /**
+ * Web Storage access that never throws, for every script of the page
+ * (`area` is "localStorage" or "sessionStorage"). With cookies blocked,
+ * merely reading window.localStorage throws a SecurityError, and a full or
+ * private-mode storage may refuse writes: the page must still work, the
+ * saved choices then only last until the reload.
+ *
+ *   storageGet("localStorage", "psymap.zone")      // -> "fr", null when unset or unavailable
+ *   storageSet("localStorage", "psymap.zone", "fr") // -> true, false when refused
+ *   storageSet("localStorage", "psymap.zone", null) // removes the key
+ *
+ * @param {"localStorage"|"sessionStorage"} area
+ * @param {string} key
+ * @param {object} [g] the global object, a stand-in in the node tests
+ * @returns {string|null}
+ */
+export function storageGet(area, key, g = globalThis) {
+  try {
+    // g[area] inside the try: the property read itself may throw.
+    return g[area].getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Write (or, with `value` null, remove) a key; see storageGet.
+ * @param {"localStorage"|"sessionStorage"} area
+ * @param {string} key
+ * @param {string|null} value
+ * @param {object} [g]
+ * @returns {boolean} whether the storage accepted it
+ */
+export function storageSet(area, key, value, g = globalThis) {
+  try {
+    if (value === null) g[area].removeItem(key);
+    else g[area].setItem(key, value);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/**
  * Read the last version this browser ran, then record `current` (when
- * known). localStorage may be missing or throw (private mode, storage
- * disabled): the window then never opens, which is harmless.
+ * known). Without storage the window never opens, which is harmless.
  *
  * @param {string|undefined} current the version of the page
  * @param {object} [g] the global object, a stand-in in the node tests
  * @returns {string|null} the previous version, null on a first visit
  */
 export function takeSeenVersion(current, g = globalThis) {
-  let seen = null;
-  try {
-    // Read inside the try: with cookies blocked, merely reading
-    // window.localStorage throws a SecurityError.
-    const storage = g.localStorage;
-    seen = storage.getItem(CHANGELOG_SEEN_KEY);
-    if (current) storage.setItem(CHANGELOG_SEEN_KEY, current);
-  } catch {
-    // no storage: behave as a first visit
-  }
+  const seen = storageGet("localStorage", CHANGELOG_SEEN_KEY, g);
+  if (current) storageSet("localStorage", CHANGELOG_SEEN_KEY, current, g);
   return seen;
 }
 

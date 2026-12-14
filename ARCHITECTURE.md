@@ -44,7 +44,7 @@ Every page (`index.html`, `print.html`, `status/index.html`) loads, in this orde
 
 The modules share `common.js` (data loading, shared rendering, zone filter, umami tag, `initPage()` with the "new version online" check, the release notes helpers) and the search page also imports `search.js` (search engine and autocompletion, pure functions). `sw.js` is the service worker (offline use, strategy explained at its top).
 
-Stored in `localStorage`: `psymap.theme`, `psymap.ages` (adult / child filter), `psymap.zone`, `psymap.recent` (last searches, 72 hours at most) and `psymap.changelogSeen` (last version whose notes were seen). In `sessionStorage`: `psymap.selection` (structures ticked for printing).
+Stored in `localStorage`: `psymap.theme`, `psymap.ages` (adult / child filter), `psymap.zone`, `psymap.recent` (last searches, 72 hours at most) and `psymap.changelogSeen` (last version whose notes were seen). In `sessionStorage`: `psymap.selection` (structures ticked for printing). Every access goes through `storageGet`/`storageSet` of `common.js`, which never throw (with cookies blocked, even reading `window.localStorage` throws): the page then works without remembering anything. `theme.js`, a classic script run before the modules, wraps its own accesses; a test in `tests/test_common.mjs` keeps the other scripts off direct Web Storage access.
 
 ## Serving
 

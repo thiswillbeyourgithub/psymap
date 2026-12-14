@@ -5,11 +5,11 @@
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import {
   esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, showError, LOAD_ERROR, parseConfigVersion, isNewDeploy, watchForUpdates, UPDATE_CHECK_MS, debugMode, formatLogs, REDACTED, adaptiveDebounce,
   holder, unitCode, sectorKind, unitKinds, unitLabel, src, sourceLink, placeIssues, issuesHtml, issueText, tierBadge, tierHtml, mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
-  parseVersion, compareVersions, unseenVersions, takeSeenVersion, changelogHtml, CHANGELOG_SEEN_KEY,
+  parseVersion, compareVersions, unseenVersions, takeSeenVersion, changelogHtml, CHANGELOG_SEEN_KEY, storageGet, storageSet,
 } from "../web/common.js";
 import { statusHtml } from "../web/status.js";
 import "../web/logger.js";
@@ -549,6 +549,40 @@ test("takeSeenVersion returns the previous version and records the current one",
   const blocked = { get localStorage() { throw new Error("SecurityError"); } };
   assert.equal(takeSeenVersion("0.21.0", blocked), null);
   assert.equal(takeSeenVersion("0.21.0", {}), null);
+});
+
+test("storageGet and storageSet never throw, whatever the storage does", () => {
+  const store = new Map();
+  const ok = { localStorage: { getItem: (k) => store.get(k) ?? null, setItem: (k, v) => store.set(k, v), removeItem: (k) => store.delete(k) } };
+  assert.equal(storageGet("localStorage", "k", ok), null);
+  assert.equal(storageSet("localStorage", "k", "v", ok), true);
+  assert.equal(storageGet("localStorage", "k", ok), "v");
+  assert.equal(storageSet("localStorage", "k", null, ok), true);
+  assert.equal(store.has("k"), false, "null removes the key");
+  // Cookies blocked: reading the property itself throws a SecurityError
+  // (this crashed the whole search page when app.js read its saved
+  // preferences at load).
+  const blocked = { get localStorage() { throw new Error("SecurityError"); }, get sessionStorage() { throw new Error("SecurityError"); } };
+  assert.equal(storageGet("localStorage", "k", blocked), null);
+  assert.equal(storageGet("sessionStorage", "k", blocked), null);
+  assert.equal(storageSet("sessionStorage", "k", "v", blocked), false);
+  // Full storage: the write is refused.
+  const full = { localStorage: { getItem: () => null, setItem: () => { throw new Error("QuotaExceededError"); } } };
+  assert.equal(storageSet("localStorage", "k", "v", full), false);
+  assert.equal(storageGet("localStorage", "k", {}), null, "no storage at all");
+});
+
+test("the page scripts reach Web Storage only through storageGet/storageSet", () => {
+  // A direct localStorage.getItem at module load throws with cookies
+  // blocked and stops the whole module: the search page stayed empty.
+  // theme.js is exempt: a classic script run before the modules, which
+  // wraps each access in its own try (it cannot import common.js).
+  const dir = new URL("../web/", import.meta.url);
+  const direct = /\b(?:local|session)Storage\s*[.[]/;
+  for (const name of readdirSync(dir).filter((n) => n.endsWith(".js") && n !== "theme.js")) {
+    const code = readFileSync(new URL(name, dir), "utf8").replace(/\/\*[\s\S]*?\*\/|\/\/.*$/gm, "");
+    assert.doesNotMatch(code, direct, `${name} uses Web Storage directly`);
+  }
 });
 
 test("changelogHtml escapes every text", () => {
