@@ -13,7 +13,7 @@
  * Written with Claude Code.
  */
 
-import { esc, issueText, tierBadge, loadData, mergeData, LOAD_ERROR, showError, injectAnalytics, showVersion } from "./common.js";
+import { esc, issueText, tierBadge, loadData, mergeData, LOAD_ERROR, showError, initPage } from "./common.js";
 
 /**
  * Summary of the tiers: how many departments each, as list items with their
@@ -113,8 +113,7 @@ export function statusHtml(data) {
 
 // Browser only: the node tests import statusHtml without a document.
 if (globalThis.document) {
-  showVersion();
-  injectAnalytics();
+  initPage({ serviceWorker: false });
   const out = document.getElementById("status");
   Promise.all([loadData("../data.jsonl"), loadData("../france.jsonl")]).then(
     ([base, extra]) => {

@@ -85,6 +85,10 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET" || new URL(req.url).origin !== self.location.origin) return;
+  // fetch(url, {cache: "no-store"}) asks for the network only (common.js
+  // watchForUpdates reading the deployed version): offline it must fail,
+  // not get the cached copy, so the page simply keeps running.
+  if (req.cache === "no-store") return;
   event.respondWith(networkFirst(req));
 });
 

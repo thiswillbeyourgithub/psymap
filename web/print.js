@@ -17,7 +17,7 @@
 
 import {
   esc, tel, sourceLink, cpoaHtml, src, sourcesText, IDF_DEPTS, structure, extrasHtml, parseKeys, holder, sectorKind, unitLabel,
-  loadData, LOAD_ERROR, showError, injectAnalytics, registerServiceWorker, showVersion, SITE,
+  loadData, LOAD_ERROR, showError, initPage, SITE,
 } from "./common.js";
 
 const $ = (sel) => document.querySelector(sel);
@@ -94,9 +94,8 @@ document.addEventListener("click", (e) => {
 // A fragment edited by hand: another set of structures, rendered anew.
 window.addEventListener("hashchange", render);
 
-injectAnalytics();
-registerServiceWorker();
-showVersion();
+// A reload would lose the edits of this page (never stored), say so.
+initPage({ updateNote: "Recharger efface les modifications faites sur cette page." });
 
 loadData()
   .then((d) => {

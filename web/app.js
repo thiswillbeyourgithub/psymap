@@ -15,7 +15,7 @@ import {
 } from "./search.js";
 import {
   esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, sourcesText, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
-  loadData, LOAD_ERROR, showError, injectAnalytics, registerServiceWorker, showVersion, adaptiveDebounce, SITE,
+  loadData, LOAD_ERROR, showError, initPage, adaptiveDebounce, SITE,
   RECENT_KEY, pruneRecent, addRecent,
 } from "./common.js";
 
@@ -786,9 +786,7 @@ $("#clear").addEventListener("click", () => {
   input.focus();
 });
 
-injectAnalytics();
-registerServiceWorker();
-showVersion();
+initPage();
 $("#site").textContent = SITE;
 $("#site").href = `https://${SITE}`;
 

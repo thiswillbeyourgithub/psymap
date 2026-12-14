@@ -15,7 +15,10 @@
    an ad blocker) is left alone: the page works without it.
 
    Exposes window.showErrorBanner(message) so app code can surface a caught
-   error the same way (common.js showError wraps it).
+   error the same way (common.js showError wraps it), and
+   window.showBanner(message, {kind: "info", action: {label, run}}) for a
+   neutral notice with a button, e.g. the "new version" offer of common.js
+   watchForUpdates.
 
    Adapted from catatogif's site/js/error-banner.js (itself from
    justelesdocs), French only. Written by Claude Code (Opus 5.5). */
@@ -37,13 +40,17 @@
   }
 
   function showErrorBanner(message) {
+    showBanner(message, {});
+  }
+
+  function showBanner(message, opts) {
     if (!message) return;
     message = String(message);
     var doc = g.document;
     var root = stack();
     if (!root) {
       // An error before <body> was parsed: show it as soon as the body exists.
-      doc.addEventListener("DOMContentLoaded", function () { showErrorBanner(message); });
+      doc.addEventListener("DOMContentLoaded", function () { showBanner(message, opts); });
       return;
     }
     var existing = active.get(message);
@@ -55,8 +62,9 @@
     if (active.size >= MAX_BANNERS) return;
 
     var banner = doc.createElement("div");
-    banner.className = "error-banner";
-    banner.setAttribute("role", "alert");
+    var info = opts && opts.kind === "info";
+    banner.className = info ? "error-banner info-banner" : "error-banner";
+    banner.setAttribute("role", info ? "status" : "alert");
     var text = doc.createElement("span");
     text.textContent = message;
     var countEl = doc.createElement("span");
@@ -71,6 +79,14 @@
     });
     banner.appendChild(text);
     banner.appendChild(countEl);
+    if (opts && opts.action) {
+      var act = doc.createElement("button");
+      act.type = "button";
+      act.className = "banner-action";
+      act.textContent = opts.action.label;
+      act.addEventListener("click", opts.action.run);
+      banner.appendChild(act);
+    }
     banner.appendChild(close);
     root.appendChild(banner);
     active.set(message, { count: 1, countEl: countEl });
@@ -102,4 +118,5 @@
   });
 
   g.showErrorBanner = showErrorBanner;
+  g.showBanner = showBanner;
 })(globalThis);

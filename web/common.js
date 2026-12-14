@@ -167,6 +167,110 @@ export function registerServiceWorker(nav = globalThis.navigator) {
   });
 }
 
+/** Minimum delay between two version checks of watchForUpdates (ms). */
+export const UPDATE_CHECK_MS = 30000;
+
+/**
+ * The version a site-config.js body declares, or null.
+ *
+ *   parseConfigVersion('window.PSYMAP_CONFIG = {"version": "0.19.0"};')
+ *   // -> "0.19.0"
+ *
+ * @param {string} text the body of site-config.js
+ * @returns {string|null}
+ */
+export function parseConfigVersion(text) {
+  const m = /"version":\s*"([^"]+)"/.exec(text || "");
+  return m ? m[1] : null;
+}
+
+/**
+ * Whether a tab running version `local` should offer a reload for the
+ * deployed version `remote`. Both must be known and differ, and `offered`
+ * (the version already offered by this tab) is not offered twice.
+ *
+ *   isNewDeploy("0.18.5", "0.19.0", null)     // -> true
+ *   isNewDeploy("0.18.5", "0.19.0", "0.19.0") // -> false, already offered
+ *   isNewDeploy("0.19.0", "0.19.0", null)     // -> false, up to date
+ *   isNewDeploy("0.19.0", null, null)         // -> false, unreadable answer
+ *
+ * @param {string|undefined} local the version of the page on screen
+ * @param {string|null} remote the version the server now serves
+ * @param {string|null} offered the version already offered, if any
+ * @returns {boolean}
+ */
+export function isNewDeploy(local, remote, offered) {
+  return Boolean(local && remote && remote !== local && remote !== offered);
+}
+
+/**
+ * Offer to reload a tab left open on an older deploy.
+ *
+ * A fresh load is always current (network-first service worker, no-cache
+ * headers), so a stale page only comes back when the browser revives a tab
+ * it kept (a phone's frozen tab, the back/forward cache). So when the tab
+ * becomes visible or focused again (at most once per UPDATE_CHECK_MS), when
+ * it is restored from the back/forward cache and when the connection comes
+ * back, this fetches site-config.js past every cache (sw.js lets
+ * cache: "no-store" requests through) and, if it names another version
+ * than the page's, shows a banner with a "Recharger" button. A banner rather
+ * than an automatic reload: the print page holds edits that are never
+ * stored. The search itself lives in the URL hash, so a reload keeps it.
+ * Offline the fetch fails and nothing happens.
+ *
+ * @param {object} [cfg] the config, window.PSYMAP_CONFIG by default
+ * @param {object} [g] the global object, a stand-in in the node tests
+ * @param {string} [note] extra sentence for the banner (print page)
+ * @returns {((force?: boolean) => Promise<void>)|null} the check function,
+ *   null when the page has no version (no site-config.js) or no document
+ */
+export function watchForUpdates(cfg = globalThis.PSYMAP_CONFIG, g = globalThis, note = "") {
+  const local = cfg?.version;
+  if (!local || !g.document) return null;
+  // Next to common.js, so the status/ page asks for the same file.
+  const url = new URL("site-config.js", import.meta.url).href;
+  let last = 0;
+  let offered = null;
+  const check = async (force = false) => {
+    const now = Date.now();
+    if (!force && now - last < UPDATE_CHECK_MS) return;
+    last = now;
+    let remote;
+    try {
+      const resp = await g.fetch(url, { cache: "no-store" });
+      if (!resp.ok) return;
+      remote = parseConfigVersion(await resp.text());
+    } catch {
+      return; // offline: keep the page as it is
+    }
+    if (!isNewDeploy(local, remote, offered)) return;
+    offered = remote;
+    const text = `Une nouvelle version de psymap (v${remote}) est en ligne.${note ? ` ${note}` : ""}`;
+    g.showBanner?.(text, { kind: "info", action: { label: "Recharger", run: () => g.location.reload() } });
+  };
+  g.document.addEventListener("visibilitychange", () => g.document.visibilityState === "visible" && check());
+  g.addEventListener("focus", () => check());
+  g.addEventListener("online", () => check(true));
+  g.addEventListener("pageshow", (e) => e.persisted && check(true));
+  return check;
+}
+
+/**
+ * Start-up shared by every page: analytics, service worker, version slots
+ * and the stale-tab check.
+ *
+ * @param {object} [opts]
+ * @param {boolean} [opts.serviceWorker] register sw.js (false on status/,
+ *   which is online only and outside the worker's folder scope)
+ * @param {string} [opts.updateNote] extra sentence of the "new version" banner
+ */
+export function initPage({ serviceWorker = true, updateNote = "" } = {}) {
+  injectAnalytics();
+  if (serviceWorker) registerServiceWorker();
+  showVersion();
+  watchForUpdates(globalThis.PSYMAP_CONFIG, globalThis, updateNote);
+}
+
 /**
  * Show a failure to the user as a red banner (error-banner.js, a classic
  * script loaded in the <head> of every page), or in the console if that

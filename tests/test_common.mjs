@@ -7,7 +7,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
-  esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, showError, LOAD_ERROR, adaptiveDebounce,
+  esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, showError, LOAD_ERROR, parseConfigVersion, isNewDeploy, watchForUpdates, UPDATE_CHECK_MS, adaptiveDebounce,
   holder, unitCode, sectorKind, unitKinds, unitLabel, src, sourceLink, placeIssues, issuesHtml, issueText, tierBadge, tierHtml, mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
 } from "../web/common.js";
 import { statusHtml } from "../web/status.js";
@@ -408,4 +408,63 @@ test("LOAD_ERROR is plain text (the banner shows it with textContent)", () => {
   // esc() and so displayed as visible "<code>" tags.
   assert.doesNotMatch(LOAD_ERROR, /[<>&]/);
   assert.match(LOAD_ERROR, /python parser\/build_data.py serve/);
+});
+
+test("parseConfigVersion reads the version of a site-config.js body", () => {
+  assert.equal(parseConfigVersion('// x\nwindow.PSYMAP_CONFIG = {"version": "0.19.0", "umami": {"url": "u"}};\n'), "0.19.0");
+  assert.equal(parseConfigVersion("window.PSYMAP_CONFIG = {};"), null);
+  assert.equal(parseConfigVersion(""), null);
+  assert.equal(parseConfigVersion(undefined), null);
+});
+
+test("isNewDeploy offers each newer deploy once, never on unknown versions", () => {
+  assert.equal(isNewDeploy("0.18.5", "0.19.0", null), true);
+  assert.equal(isNewDeploy("0.18.5", "0.19.0", "0.19.0"), false);
+  assert.equal(isNewDeploy("0.18.5", "0.19.1", "0.19.0"), true);
+  assert.equal(isNewDeploy("0.19.0", "0.19.0", null), false);
+  assert.equal(isNewDeploy("0.19.0", null, null), false);
+  assert.equal(isNewDeploy(undefined, "0.19.0", null), false);
+});
+
+test("watchForUpdates: offers a reload once, throttles, stays quiet offline", async () => {
+  // Stand-in global: records listeners, fetches, banners and reloads.
+  const banners = [];
+  let reloads = 0;
+  let answer = () => ({ ok: true, text: async () => 'window.PSYMAP_CONFIG = {"version": "0.19.0"};' });
+  const fetches = [];
+  const g = {
+    document: { visibilityState: "visible", addEventListener() {} },
+    addEventListener() {},
+    fetch: async (url, init) => { fetches.push([url, init]); return answer(); },
+    showBanner: (text, opts) => banners.push({ text, opts }),
+    location: { reload: () => reloads++ },
+  };
+  assert.equal(watchForUpdates({}, g), null);
+  assert.equal(watchForUpdates({ version: "0.19.0" }, {}), null);
+
+  const check = watchForUpdates({ version: "0.18.5" }, g, "Note.");
+  await check();
+  assert.equal(fetches.length, 1);
+  assert.match(fetches[0][0], /\/web\/site-config\.js$/);
+  assert.deepEqual(fetches[0][1], { cache: "no-store" });
+  assert.equal(banners.length, 1);
+  assert.equal(banners[0].text, "Une nouvelle version de psymap (v0.19.0) est en ligne. Note.");
+  assert.equal(banners[0].opts.kind, "info");
+  banners[0].opts.action.run();
+  assert.equal(reloads, 1);
+
+  // Within UPDATE_CHECK_MS: no request; forced: a request but no second offer.
+  await check();
+  assert.equal(fetches.length, 1);
+  await check(true);
+  assert.equal(fetches.length, 2);
+  assert.equal(banners.length, 1);
+
+  // Offline (fetch rejects) or a 404: nothing shown, nothing thrown.
+  answer = () => { throw new TypeError("Failed to fetch"); };
+  await check(true);
+  answer = () => ({ ok: false, text: async () => "" });
+  await check(true);
+  assert.equal(banners.length, 1);
+  assert.ok(UPDATE_CHECK_MS >= 10000);
 });

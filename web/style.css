@@ -472,6 +472,9 @@ button.primary {
 .error-banner { position: relative; background: rgba(150, 30, 35, .96); color: #ffe3e5; font-size: .85rem; line-height: 1.35; text-align: center; padding: .55rem 2.75rem; border-bottom: 1px solid rgba(255, 255, 255, .2); overflow-wrap: anywhere; }
 .banner-close { position: absolute; top: .35rem; right: .75rem; padding: 0 .25rem; font-size: 1.15rem; line-height: 1.2; color: inherit; background: none; border: 0; cursor: pointer; opacity: .8; }
 .banner-close:hover, .banner-close:focus-visible { opacity: 1; }
+/* A neutral notice (the "new version" offer) in the accent violet. */
+.info-banner { background: rgba(88, 52, 170, .96); color: #fff; }
+.banner-action { margin-left: .6rem; padding: .1rem .6rem; font: inherit; font-weight: 600; color: inherit; background: rgba(255, 255, 255, .18); border: 1px solid rgba(255, 255, 255, .6); border-radius: .3rem; cursor: pointer; }
 .actions { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; }
 /* Users who ask the system for reduced motion get no smooth scrolling and
    no decorative transition or animation, including ones added later.
