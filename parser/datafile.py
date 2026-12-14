@@ -5,7 +5,8 @@ The file is generated (by `build_data.py build` or `serve`) and never
 committed: it holds the phone numbers and addresses extracted from the
 Psycom PDFs. It is JSON Lines, one record per line, each with a type `t`:
 
-    {"t": "meta", "generated": "2026-12-02", "guides": {...}, "cpoa": {...}}
+    {"t": "meta", "generated": "2026-12-02", "guides": {...}, "cpoa": {...},
+     "coverage": {"75": {"tier": "ok", ...}}, "tiers": {...}, "kinds": {...}}
     {"t": "sector", "code": "75G04", "d": "75", "page": 135, "att": ..., ...}
     {"t": "unit", "d": "95", "page": 55, "cat": "inter", "s": [...], "st": [...]}
     {"t": "commune", "d": "93", "name": "Saint-Denis", ...}
@@ -36,10 +37,20 @@ import json
 from pathlib import Path
 from typing import Iterator
 
+# Meta fields written only when the data dict has them: the reliability
+# tier of each department of the file and the legends of the tiers
+# (coverage.py), the headings of the issue kinds (issues.KINDS). They are
+# data rather than JavaScript constants so the status page (web/status.js)
+# has no copy of them.
+OPTIONAL_META = ("coverage", "tiers", "kinds")
+
 
 def _records(data: dict) -> Iterator[dict]:
     """Yield the JSONL records of a data dict, in file order."""
-    yield {"t": "meta", "generated": data["generated"], "guides": data["guides"], "cpoa": data["cpoa"]}
+    meta = {"generated": data["generated"], "guides": data["guides"], "cpoa": data["cpoa"]}
+    # Optional: a data dict built by a test may lack them.
+    meta |= {k: data[k] for k in OPTIONAL_META if k in data}
+    yield {"t": "meta", **meta}
     for code, sector in data["sectors"].items():
         yield {"t": "sector", "code": code, **sector}
     for unit in data["units"]:
@@ -131,7 +142,8 @@ def merge_data(base: dict, extra: dict) -> dict:
     Mirrors `mergeData` of web/common.js (the app does the same in the
     browser). The communes of `extra` are appended, so the street indexes
     of `base` stay valid: build_data.py writes the two files from one commune
-    list, base first. Meta fields (generated, cpoa) are those of `base`.
+    list, base first. Meta fields (generated, cpoa, tiers, kinds) are those
+    of `base`, except "coverage" which joins both.
 
     Parameters
     ----------
@@ -161,6 +173,8 @@ def merge_data(base: dict, extra: dict) -> dict:
         "communes": base["communes"] + extra["communes"],
         "streets": base["streets"] + extra["streets"],
         "issues": base.get("issues", []) + extra.get("issues", []),
+        # Each file has the tiers of its own departments.
+        "coverage": {**base.get("coverage", {}), **extra.get("coverage", {})},
     }
 
 

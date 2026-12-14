@@ -156,7 +156,15 @@ stay small because the whole file is loaded by the browser:
         {"kind": "overlap", "d": "31", "insee": ["31555"],
          "codes": ["31G04", "31G08"], "text": "Le quartier « Guilheméry » ...",
          "src": [["chgm-cmp", 2, "Quartiers des CMP"]]}
-      ]
+      ],
+      "coverage": {                          # see coverage.py
+        # reliability tier of each department of the file
+        "92": {"name": "Hauts-de-Seine", "tier": "fragile", "why": "...",
+               "src": ["92"], "communes": 36, "missing": [],
+               "sectors": 23, "cmp": 23}
+      },
+      "tiers": {"ok": ["Vérifié", "Source officielle récente ..."], ...},
+      "kinds": {"overlap": "Quartier attribué à plusieurs secteurs", ...}
     }
 
 Streets are arrays rather than objects because there are about 7000 of them
@@ -190,7 +198,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.16.0"
+__version__ = "0.17.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -213,7 +221,8 @@ from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS,
 from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
 from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier  # noqa: E402
 from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant  # noqa: E402
-from issues import anap_mismatches, area_overlaps, cmp_gaps  # noqa: E402
+from coverage import TIERS, dept_coverage  # noqa: E402
+from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
 from paths import ANAP_FILE, ANAP_MOVES_FILE, COMMUNES_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
@@ -1362,6 +1371,13 @@ def build() -> None:
     if uncovered:
         logger.warning(f"{len(uncovered)} official communes absent from the sources: {uncovered}")
 
+    # Reliability tier of each department, for the app and the status page.
+    coverage = dept_coverage(
+        entries=table.entries, sectors=sectors, guides=guides, names=DEPT_NAMES, today=dt.date.today()
+    )
+    tiers = {t: [d for d, c in coverage.items() if c["tier"] == t] for t in TIERS}
+    logger.info(f"tiers: { {t: len(ds) for t, ds in tiers.items()} }, absent: {tiers['absent']}")
+
     # Split: the ANAP records go to france.jsonl. Its communes are the end of
     # table.entries (see fetch_official_communes), so the street indexes of
     # data.jsonl stay valid once the app appends them (datafile.merge_data).
@@ -1395,6 +1411,9 @@ def build() -> None:
             "communes": table.entries[:n_local],
             "streets": streets,
             "issues": local_issues,
+            "coverage": {d: c for d, c in coverage.items() if d in local},
+            "tiers": TIERS,
+            "kinds": KINDS,
         },
         FRANCE_FILE: {
             "generated": today,
@@ -1407,6 +1426,9 @@ def build() -> None:
             "communes": table.entries[n_local:],
             "streets": [],
             "issues": france_issues,
+            "coverage": {d: c for d, c in coverage.items() if d not in local},
+            "tiers": TIERS,
+            "kinds": KINDS,
         },
     }
     for path, data in files.items():

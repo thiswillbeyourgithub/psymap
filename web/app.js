@@ -14,7 +14,7 @@ import {
   communeCompletions, streetCompletions, searchFields, searchStructures, isCmp, structureId,
 } from "./search.js";
 import {
-  esc, tel, sourceLink, placeIssues, issuesHtml, cpoaHtml, src, sourcesText, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
+  esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, sourcesText, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
   loadData, LOAD_ERROR, injectAnalytics, registerServiceWorker, showVersion, adaptiveDebounce, SITE,
   RECENT_KEY, pruneRecent, addRecent,
 } from "./common.js";
@@ -314,13 +314,15 @@ function communeHtml(c) {
   // Discrepancies of the sources about this commune (a Toulouse quartier
   // listed by two CMPs), above its sectors.
   const issues = issuesAt({ insee: c.insee });
+  // Reliability of the department's sources, last on the card.
+  const tier = tierHtml(idx.data, c.d);
   if (c.streets && !c.parts.length) {
     // Paris arrondissements, Saint-Denis and Montreuil streets: the sector
     // depends on the street.
     const sum = communeSectorSummary(idx, c.i);
     return `<article class="card"><h2>${name}</h2>${issues}
       <p class="info">Le secteur dépend de la rue : tapez aussi le nom de la rue.</p>
-      <p class="small">Secteurs de cette commune dans l'index : ${sum.map((x) => `${esc(x.adult)} / ${esc(x.child)} (${x.n} voies)`).join(", ")}</p>
+      <p class="small">Secteurs de cette commune dans l'index : ${sum.map((x) => `${esc(x.adult)} / ${esc(x.child)} (${x.n} voies)`).join(", ")}</p>${tier}
     </article>`;
   }
   if (!c.parts.length) {
@@ -328,7 +330,7 @@ function communeHtml(c) {
     // another source has no guide entry under its department.
     const g = idx.data.guides[src(c)];
     const where = g ? `Commune absente de l'index du guide ${esc(g.title)}. Consultez les cartes du guide.` : "Commune absente des sources.";
-    return `<article class="card"><h2>${name}</h2><p class="warn">${where}</p>${issues}${g ? srcLink(src(c), 1, "Guide") : ""}${cpoaHtml(idx.data, "Secteur introuvable.")}</article>`;
+    return `<article class="card"><h2>${name}</h2><p class="warn">${where}</p>${issues}${g ? srcLink(src(c), 1, "Guide") : ""}${cpoaHtml(idx.data, "Secteur introuvable.")}${tier}</article>`;
   }
   const multi = c.parts.length > 1;
   const parts = c.parts
@@ -345,7 +347,7 @@ function communeHtml(c) {
   // but not which quartier goes to which.
   const unknownSplit = idx.data.guides[src(c)].link ? " La source ne dit pas lesquels : renseignez-vous auprès des établissements désignés." : "";
   const split = multi ? `<p class="info">Commune partagée entre plusieurs secteurs : le quartier décide.${unknownSplit}</p>` : "";
-  return `<article class="card"><h2>${name}</h2>${split}${issues}${streetHint}${parts}</article>`;
+  return `<article class="card"><h2>${name}</h2>${split}${issues}${streetHint}${parts}${tier}</article>`;
 }
 
 // Query of the results on screen, so a keystroke that does not change the

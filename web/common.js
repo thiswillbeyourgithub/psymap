@@ -62,6 +62,7 @@ export async function loadData(file = "data.jsonl") {
  * @param {object} base parsed data.jsonl (left untouched)
  * @param {object} extra parsed france.jsonl (left untouched)
  * @returns {object} a new data object, with the meta fields of `base`
+ *   except "coverage", which joins both
  * @example mergeData({communes: [a], guides: {"75": g}, ...}, {communes: [b], guides: {anap: h}, ...})
  *   // {communes: [a, b], guides: {"75": g, anap: h}, ...}
  */
@@ -74,6 +75,9 @@ export function mergeData(base, extra) {
     communes: [...base.communes, ...extra.communes],
     streets: [...base.streets, ...extra.streets],
     issues: [...base.issues, ...extra.issues],
+    // Reliability tier of each department (parser/coverage.py): each file
+    // has its own departments.
+    coverage: { ...base.coverage, ...extra.coverage },
   };
 }
 
@@ -240,6 +244,17 @@ export function placeIssues(data, { insee, code }) {
 }
 
 /**
+ * One issue as HTML: its text, then the links to its sources (sourceLink),
+ * so it can be checked. Shared by the cards (issuesHtml) and the status page.
+ * @param {object} data parsed data
+ * @param {object} issue an issue record (parser/issues.py)
+ * @returns {string} HTML
+ */
+export function issueText(data, issue) {
+  return `${esc(issue.text)}${issue.src.map(([key, page, what]) => sourceLink(data, key, page, what)).join("")}`;
+}
+
+/**
  * An admonition listing some issues, each with the links to its sources
  * (sourceLink), so the user sees the discrepancy and can check it.
  * @param {object} data parsed data
@@ -250,8 +265,37 @@ export function placeIssues(data, { insee, code }) {
  */
 export function issuesHtml(data, issues) {
   if (!issues.length) return "";
-  const items = issues.map((i) => `<li>${esc(i.text)}${i.src.map(([key, page, what]) => sourceLink(data, key, page, what)).join("")}</li>`);
+  const items = issues.map((i) => `<li>${issueText(data, i)}</li>`);
   return `<div class="warn issues"><b>Sources en désaccord ou imprécises :</b><ul>${items.join("")}</ul></div>`;
+}
+
+/**
+ * Badge of a reliability tier (parser/coverage.py), colored by its key.
+ * @param {object} data parsed data, with the "tiers" legends of the meta record
+ * @param {string} tier "ok", "fragile", "unchecked" or "absent"
+ * @returns {string} HTML, e.g. '<span class="tier tier-ok" title="Source officielle récente ...">Vérifié</span>'
+ */
+export function tierBadge(data, tier) {
+  const [label, about] = data.tiers?.[tier] ?? [tier, ""];
+  return `<span class="tier tier-${esc(tier)}" title="${esc(about)}">${esc(label)}</span>`;
+}
+
+/**
+ * Reliability line of a department, under a commune card: its tier, why
+ * (except when all is well) and a link to its row of the status page.
+ * @param {object} data parsed data
+ * @param {string} d department code, e.g. "92"
+ * @param {string} [status] URL of the status page, relative to the page
+ * @returns {string} HTML, "" for a data file without "coverage" (old cache)
+ * @example tierHtml(data, "92")
+ *   // '<p class="small">Fiabilité des données (Hauts-de-Seine) : <span class="tier tier-fragile" ...>Fragile</span>
+ *   //  guide Hauts-de-Seine 2018 : édition de plus de 5 ans ... <a href="status/#d-92">État des sources</a></p>'
+ */
+export function tierHtml(data, d, status = "status/") {
+  const c = data.coverage?.[d];
+  if (!c) return "";
+  const why = c.tier === "ok" ? "" : ` ${esc(c.why)}`;
+  return `<p class="small">Fiabilité des données (${esc(c.name)}) : ${tierBadge(data, c.tier)}${why} <a href="${status}#d-${esc(d)}">État des sources</a></p>`;
 }
 
 /**

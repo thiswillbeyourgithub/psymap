@@ -8,8 +8,9 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, adaptiveDebounce,
-  holder, unitCode, sectorKind, unitKinds, unitLabel, src, sourceLink, placeIssues, issuesHtml, mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
+  holder, unitCode, sectorKind, unitKinds, unitLabel, src, sourceLink, placeIssues, issuesHtml, issueText, tierBadge, tierHtml, mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
 } from "../web/common.js";
+import { statusHtml } from "../web/status.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
 
@@ -335,4 +336,48 @@ test("zoneData idf keeps the Île-de-France issues and the sources they cite", (
   const idf = zoneData(d, "idf");
   assert.deepEqual(idf.issues, [d.issues[0]]);
   assert.ok(idf.guides.anap && !idf.guides["chgm-cmp"]);
+});
+
+test("tierBadge shows the label of a tier, its legend as tooltip", () => {
+  assert.match(tierBadge(data, "ok"), /^<span class="tier tier-ok" title="Source officielle[^"]*">Vérifié<\/span>$/);
+  // Unknown tier (newer build than the page): its key, no legend.
+  assert.equal(tierBadge({}, "new"), '<span class="tier tier-new" title="">new</span>');
+});
+
+test("tierHtml says why a department is not ok, links its status row", () => {
+  // Hauts-de-Seine: 2018 guide, more than 5 years old.
+  const h = tierHtml(data, "92");
+  assert.match(h, /tier-fragile/);
+  assert.match(h, /2018/);
+  assert.match(h, /href="status\/#d-92"/);
+  // Paris is ok: no explanation, just the badge and the link.
+  assert.doesNotMatch(tierHtml(data, "75"), /Psycom/);
+  assert.match(tierHtml(data, "75", "../status/"), /href="..\/status\/#d-75"/);
+  assert.equal(tierHtml({}, "75"), "");
+});
+
+test("issueText escapes the text and appends the source links", () => {
+  const i = data.issues.find((x) => x.kind === "mismatch");
+  const t = issueText(data, i);
+  assert.ok(t.startsWith(esc(i.text)));
+  assert.match(t, /class="src"/);
+});
+
+test("mergeData joins the coverage of both files", () => {
+  const empty = { sectors: {}, communes: [], streets: [], units: [], issues: [], guides: {} };
+  const m = mergeData({ ...empty, coverage: { 75: { tier: "ok" } } }, { ...empty, coverage: { "01": { tier: "unchecked" } } });
+  assert.deepEqual(Object.keys(m.coverage).sort(), ["01", "75"]);
+});
+
+test("statusHtml: one row per department, worst tier first, every issue listed", () => {
+  const h = statusHtml(data);
+  for (const d of Object.keys(data.coverage)) assert.match(h, new RegExp(`<tr id="d-${d}">`));
+  // The fragile 92 comes before the ok 75.
+  assert.ok(h.indexOf('id="d-92"') < h.indexOf('id="d-75"'));
+  // Each issue appears once, under its kind heading.
+  for (const [kind, label] of Object.entries(data.kinds)) {
+    const n = data.issues.filter((i) => i.kind === kind).length;
+    if (n) assert.ok(h.includes(`${esc(label)} (${n})`));
+  }
+  for (const i of data.issues) assert.ok(h.includes(esc(i.text)));
 });

@@ -46,6 +46,10 @@
   --on-accent: #161618;
   --warn: #f0913f;
   --warn-bg: rgba(240, 145, 63, 0.13);
+  /* Reliability tiers (.tier): green "Vérifié", red "Absent"; "Fragile"
+     uses --warn, "Non vérifié" --muted. */
+  --ok: #6cc788;
+  --bad: #f07a7a;
   --info-bg: #2a2036;
   --line: rgba(232, 232, 232, 0.15);
   /* Native widgets (checkboxes, radio, range) and the Android tap flash
@@ -65,6 +69,8 @@
   --on-accent: #fff;
   --warn: #9a4700;
   --warn-bg: rgba(240, 145, 63, 0.14);
+  --ok: #1d7a3a;
+  --bad: #b42318;
   --info-bg: #ede6f3;
   --line: rgba(29, 29, 31, 0.15);
 }
@@ -341,6 +347,33 @@ a { color: var(--accent-text); }
 /* Issues (common.js issuesHtml): a list, each item with its source links. */
 .issues ul { margin: 0.2rem 0 0; padding-left: 1.1rem; }
 .issues li + li { margin-top: 0.3rem; }
+
+/* Reliability tier of a department (common.js tierBadge): an outlined pill
+   in the tier color, readable in both themes without a colored ground. */
+.tier {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0 0.45rem;
+  border: 1px solid currentColor;
+  border-radius: 1rem;
+  white-space: nowrap;
+}
+.tier-ok { color: var(--ok); }
+.tier-fragile { color: var(--warn); }
+.tier-unchecked { color: var(--muted); }
+.tier-absent { color: var(--bad); }
+
+/* Status page (status/index.html, status.js): wide tables scroll inside
+   their own box on a phone instead of widening the page. */
+.status-page .scroll { overflow-x: auto; }
+.status-page table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+.status-page th, .status-page td { text-align: left; vertical-align: top; padding: 0.3rem 0.4rem; border-bottom: 1px solid var(--line); }
+.status-page th { color: var(--muted); font-weight: 600; }
+.status-page td.num { text-align: right; white-space: nowrap; }
+.status-page tr:target { background: var(--accent-soft); }
+.status-page details { margin: 0.4rem 0; }
+.status-page summary { cursor: pointer; font-weight: 600; }
 .info { background: var(--info-bg); }
 details summary { cursor: pointer; color: var(--accent-text); font-size: 0.88rem; margin: 0.4rem 0; }
 .sugg { margin: 0.3rem 0 0.5rem; font-size: 0.85rem; color: var(--muted); }

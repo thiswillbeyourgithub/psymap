@@ -50,8 +50,10 @@ def test_precache_covers_page_assets() -> None:
     # llms.txt is a link for AI assistants (<link rel="alternate">,
     # <noscript>), never loaded by the page; france.jsonl is a download link
     # of the "À propos" dialog, fetched by app.js only in the "Toute la
-    # France" zone and left out of the precache on purpose (see sw.js).
-    skip = {"site-config.js", "sw.js", "llms.txt", "france.jsonl"}
+    # France" zone and left out of the precache on purpose (see sw.js);
+    # status/ is the "État des sources" page, a link of the footer that needs
+    # france.jsonl too, so it is online only.
+    skip = {"site-config.js", "sw.js", "llms.txt", "france.jsonl", "status/"}
     for page in ("index.html", "print.html"):
         html = (WEB_DIR / page).read_text(encoding="utf-8")
         refs = set(re.findall(r'(?:src|href)="([^"#:]+)"', html)) - skip - {"./"}

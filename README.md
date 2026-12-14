@@ -219,7 +219,7 @@ Citez les sources : chaque fiche renvoie à une entrée de `guides`. Pour un PDF
 {"t":"issue","kind":"overlap","d":"31","insee":["31555"],"codes":["31G04","31G08"],"text":"Le quartier « Guilheméry » est listé pour 2 secteurs : ...","src":[["chgm-cmp",2,"Quartiers des CMP"]]}
 ```
 
-- `meta` (une seule ligne, la première) : date de construction, sources (`guides`, par département Psycom ou par nom de source), CPOA. Dans `france.jsonl`, les sources sont `anap`, `f2rsm-cmp` (secteurs du Nord, du Pas-de-Calais et de la Somme) `ghr-cmp` (secteurs du CH Guillaume Régnier en Ille-et-Vilaine) et `chgm-cmp` (secteurs adultes du CH Gérard Marchant en Haute-Garonne), et `cpoa` vaut `null`.
+- `meta` (une seule ligne, la première) : date de construction, sources (`guides`, par département Psycom ou par nom de source), CPOA. Dans `france.jsonl`, les sources sont `anap`, `f2rsm-cmp` (secteurs du Nord, du Pas-de-Calais et de la Somme) `ghr-cmp` (secteurs du CH Guillaume Régnier en Ille-et-Vilaine) et `chgm-cmp` (secteurs adultes du CH Gérard Marchant en Haute-Garonne), et `cpoa` vaut `null`. Le `meta` porte aussi `coverage`, la fiabilité de chaque département du fichier (`parser/coverage.py`), par exemple `"92": {"name": "Hauts-de-Seine", "tier": "fragile", "why": "...", "src": ["92"], "communes": 36, "missing": [], "sectors": 23, "cmp": 23}`, ainsi que `tiers` (libellé et explication de chaque niveau) et `kinds` (titre de chaque type d'incohérence).
 - `sector` : un secteur (`G` adulte, `I` enfant) et ses structures `st` (`n` nom, `a` adresse, `p` téléphones, et parfois `f` fax, `e` courriels, `note`, `site`).
 - `unit` : une structure hors des fiches secteur (`cat` : `inter` intersectoriel, `nonsect` non sectorisé, `urg` urgences ; `s` secteurs desservis).
 - `commune` : une commune (code INSEE) et ses secteurs `parts` (`a` adulte, `c` enfant ; plusieurs parts quand la commune est coupée en quartiers). `parts` vide et `streets` vrai : la commune est découpée par rues.
@@ -387,12 +387,14 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils sont 
 | `parser/identity.py` | Copies d'une même structure imprimée plusieurs fois (le CPOA dans chaque guide), affichées une seule fois |
 | `parser/communes.py` | Rapprochement avec les communes officielles, tranches de numéros |
 | `parser/issues.py` | Incohérences des sources (quartier donné à deux secteurs, désaccord entre un guide et la carte ANAP, secteur sans CMP...), affichées avec les résultats |
+| `parser/coverage.py` | Fiabilité de chaque département : `ok` (Vérifié, source officielle de moins de 5 ans), `fragile` (source de plus de 5 ans, ou carte ANAP complétée par un annuaire de CMP), `unchecked` (Non vérifié, carte ANAP seule), `absent` |
 | `parser/datafile.py` | Lecture, écriture et fusion de `web/data.jsonl` et `web/france.jsonl` |
 | `parser/llm_pages.py` | Pages Markdown pour les assistants IA (`llms.txt`, `md/`) |
 | `parser/paths.py` | Emplacements des fichiers, définis une seule fois |
 | `web/search.js` | Moteur de recherche et autocomplétion (fonctions pures) |
 | `web/common.js` | Lecture des données, rendu partagé (liens et noms des sources), filtre de zone, ajout du script umami |
 | `web/app.js`, `web/index.html` | Page de recherche, pensée d'abord pour le téléphone |
+| `web/status.js`, `web/status/index.html` | Page « État des sources » (`/status/`) : fiabilité de chaque département, toutes les incohérences, communes absentes des sources, soit la feuille de route des données. Pas en cache hors ligne |
 | `web/print.js`, `web/print.html` | Fiche à imprimer |
 | `web/theme.js`, `web/style.css` | Thème violet jour / nuit |
 | `web/sw.js`, `web/manifest.webmanifest` | Application installable et hors ligne (stratégie expliquée en tête de `sw.js`) |
