@@ -694,6 +694,9 @@ input.addEventListener("input", typed);
 // several text fields (advanced search) and no submit button, so browsers
 // never submit it implicitly. The autocomplete fields handle Enter
 // themselves (autocomplete), the number field ends the advanced search.
+// Never submitted anyway (no inline handler: the Content-Security-Policy
+// forbids them), in case a browser submits it implicitly.
+$("#f").addEventListener("submit", (e) => e.preventDefault());
 $("#f").addEventListener("keydown", (e) => {
   if (e.key !== "Enter" || !e.target.matches("#q, #f-number")) return;
   e.preventDefault();

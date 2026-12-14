@@ -2,6 +2,9 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <!-- Content-Security-Policy, written by parser/build_data.py csp_policy
+       (serve and deploy add the analytics server when there is one). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' https://data.geopf.fr; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>psymap : secteur psychiatrique d'une adresse en Île-de-France</title>
   <meta name="description" content="Trouver le secteur de psychiatrie adulte et infanto-juvénile d'une adresse d'Île-de-France, d'après les guides santé mentale du Psycom. Assistants IA : version Markdown sur /llms.txt.">
@@ -50,7 +53,7 @@ status bar color; theme.js keeps it equal to the page background. -->
     </nav>
   </header>
   <div class="searchbox">
-    <form id="f" role="search" onsubmit="return false">
+    <form id="f" role="search">
       <div class="bar">
         <input id="q" type="search" disabled placeholder="Chargement…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Adresse, rue ou commune" enterkeyhint="search">
         <button id="clear" type="button" aria-label="Effacer">×</button>

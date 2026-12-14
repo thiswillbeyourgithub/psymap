@@ -25,8 +25,8 @@ Links are root-relative ("/md/commune/75115.md"): the pages work on any
 host (the public site, `build_data.py serve`) without hardcoding the domain.
 
 The pages are never written into web/: `build_data.py serve` answers them
-from memory, and deploy.sh writes them with `build_data.py markdown --out`
-into the temporary folder it sends next to web/ (like site-config.js), so
+from memory, and deploy.sh writes them with `build_data.py generate --out`
+into the staging copy of web/ it sends (like site-config.js), so
 the repo holds no generated file and .gitignore needs no new entry. How the
 public site points agents at them (Accept: text/markdown, agent
 User-Agents, Markdown 404) is in docs/caddy-agents.caddy.

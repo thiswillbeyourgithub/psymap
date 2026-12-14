@@ -28,12 +28,17 @@ Commands::
     uv run parser/build_data.py fetch-ban         # refresh the BAN extract (ban.py)
     uv run parser/build_data.py check-sources     # every PDF still online (url and archive), same file
     uv run parser/build_data.py site-config       # print site-config.js (analytics)
-    uv run parser/build_data.py markdown --out D  # write llms.txt and md/ into D
+    uv run parser/build_data.py generate --out D  # write site-config.js, llms.txt, md/ (and pages, see CSP) into D
 
 The Markdown pages for AI assistants (llm_pages.py) are generated from
 web/data.jsonl and web/france.jsonl: `serve` answers them from memory, deploy.sh writes them with
-`markdown --out` next to web/, so neither they nor site-config.js are ever
+`generate --out` into a staging copy of web/, so neither they nor site-config.js are ever
 files in web/.
+
+Content-Security-Policy: every page carries it in a <meta> (csp_policy).
+The tracked pages allow no analytics server; with PSYMAP_UMAMI_URL set,
+`serve` and `generate` give the pages with the umami origin added
+(generated_files).
 
 The data files (web/data.jsonl and web/france.jsonl, format in datafile.py)
 are generated, never committed: they hold the phone numbers and addresses of
@@ -62,7 +67,7 @@ PSYMAP_ALLOW_LOCAL_COMMUNES
 
 Analytics (optional, off unless both URL and website id are set): the pages
 load `site-config.js`, which `serve` generates on the fly and deploy.sh
-generates with the `site-config` command (it is never a file in web/, so a
+generates with the `generate` command (it is never a file in web/, so a
 copy of web/ holds no analytics setting). web/common.js injectAnalytics then
 adds the umami tracker tag.
 
@@ -206,7 +211,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.20.0"
+__version__ = "0.20.1"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -243,6 +248,13 @@ SITE_CONFIG_NAME = "site-config.js"
 # escaped: a typo then fails loudly at startup instead of shipping a broken tag.
 UMAMI_URL_RE = re.compile(r"^https?://[a-z0-9._\-]+(:\d+)?(/[a-zA-Z0-9._~\-/]*)?$", re.IGNORECASE)
 UMAMI_ID_RE = re.compile(r"^[a-zA-Z0-9\-]{1,64}$")
+
+# Content-Security-Policy (see csp_policy): the pages holding the <meta>,
+# relative to WEB_DIR, and the origin of the address search, also written
+# in web/app.js (GEOCODER, checked by tests/test_pwa.py).
+CSP_PAGES = ("index.html", "print.html", "status/index.html")
+CSP_META_RE = re.compile(r'(<meta http-equiv="Content-Security-Policy" content=")([^"]*)(">)')
+GEOCODER_ORIGIN = "https://data.geopf.fr"
 
 # Psycom "Guide santé mentale" of each Île-de-France department.
 # Listed on https://www.psycom.org/sorienter/les-guides-sante-mentale/
@@ -384,6 +396,45 @@ def env_flag(name: str) -> bool:
     return os.environ.get(name, "").strip().lower() in {"1", "true", "yes", "on"}
 
 
+def umami_config() -> dict[str, str] | None:
+    """
+    The validated PSYMAP_UMAMI_* variables, or None when analytics is off.
+
+    Returns
+    -------
+    dict[str, str] | None
+        {"url": ..., "websiteId": ..., "dnt": "true" or "false"} when both
+        URL and id are set, None when both are unset.
+
+    Raises
+    ------
+    click.ClickException
+        When only one of URL and id is set (half a setup is a mistake, not
+        a way to disable analytics), or a value is malformed.
+    """
+    url = os.environ.get("PSYMAP_UMAMI_URL", "").strip()
+    website_id = os.environ.get("PSYMAP_UMAMI_WEBSITE_ID", "").strip()
+    dnt = os.environ.get("PSYMAP_UMAMI_DNT", "").strip().lower()
+    if bool(url) != bool(website_id):
+        raise click.ClickException("set both PSYMAP_UMAMI_URL and PSYMAP_UMAMI_WEBSITE_ID, or neither")
+    if not url:
+        return None
+    if not UMAMI_URL_RE.match(url):
+        raise click.ClickException(f"PSYMAP_UMAMI_URL is not a plain http(s) URL: {url!r}")
+    if not UMAMI_ID_RE.match(website_id):
+        raise click.ClickException(f"PSYMAP_UMAMI_WEBSITE_ID is not a umami id: {website_id!r}")
+    # Same spellings as env_flag, but unset means on here: respecting
+    # Do Not Track is the polite default, ignoring it must be asked.
+    if dnt in {"", "1", "true", "yes", "on"}:
+        dnt = "true"
+    elif dnt in {"0", "false", "no", "off"}:
+        dnt = "false"
+    else:
+        raise click.ClickException(f"PSYMAP_UMAMI_DNT must be true or false, not {dnt!r}")
+    # The tag attribute data-do-not-track takes the strings "true" or "false".
+    return {"url": url, "websiteId": website_id, "dnt": dnt}
+
+
 def site_config_js() -> str:
     """
     Content of site-config.js: app version and PSYMAP_UMAMI_* variables.
@@ -406,31 +457,101 @@ def site_config_js() -> str:
     Raises
     ------
     click.ClickException
-        When only one of URL and id is set (half a setup is a mistake, not
-        a way to disable analytics), or a value is malformed.
+        From umami_config, for a malformed or half analytics setup.
     """
-    url = os.environ.get("PSYMAP_UMAMI_URL", "").strip()
-    website_id = os.environ.get("PSYMAP_UMAMI_WEBSITE_ID", "").strip()
-    dnt = os.environ.get("PSYMAP_UMAMI_DNT", "").strip().lower()
-    if bool(url) != bool(website_id):
-        raise click.ClickException("set both PSYMAP_UMAMI_URL and PSYMAP_UMAMI_WEBSITE_ID, or neither")
     config: dict = {"version": __version__}
-    if url:
-        if not UMAMI_URL_RE.match(url):
-            raise click.ClickException(f"PSYMAP_UMAMI_URL is not a plain http(s) URL: {url!r}")
-        if not UMAMI_ID_RE.match(website_id):
-            raise click.ClickException(f"PSYMAP_UMAMI_WEBSITE_ID is not a umami id: {website_id!r}")
-        # Same spellings as env_flag, but unset means on here: respecting
-        # Do Not Track is the polite default, ignoring it must be asked.
-        if dnt in {"", "1", "true", "yes", "on"}:
-            dnt = "true"
-        elif dnt in {"0", "false", "no", "off"}:
-            dnt = "false"
-        else:
-            raise click.ClickException(f"PSYMAP_UMAMI_DNT must be true or false, not {dnt!r}")
-        # The tag attribute data-do-not-track takes the strings "true" or "false".
-        config["umami"] = {"url": url, "websiteId": website_id, "dnt": dnt}
+    umami = umami_config()
+    if umami:
+        config["umami"] = umami
     return f"// Generated by parser/build_data.py (__version__, PSYMAP_UMAMI_* variables), do not edit.\nwindow.PSYMAP_CONFIG = {json.dumps(config)};\n"
+
+
+def csp_policy(analytics_origin: str = "") -> str:
+    """
+    The Content-Security-Policy of the pages, as written in their <meta>.
+
+    Parameters
+    ----------
+    analytics_origin : str
+        Origin of the umami server ("https://u.example.org"), allowed to
+        serve the tracker script and receive its beacons; "" without
+        analytics.
+
+    Returns
+    -------
+    str
+        For example, with no analytics::
+
+            default-src 'self'; script-src 'self'; connect-src 'self' https://data.geopf.fr; ...
+
+        The tracked pages hold csp_policy("") (tests/test_pwa.py checks it);
+        `serve` and `generate` rewrite it with the umami origin when
+        analytics is on (see generated_files). Scripts are all files of
+        the site: no inline script, no eval. Styles allow 'unsafe-inline'
+        and fonts and images data: URLs only for the ?debug=1 console
+        (eruda injects <style> tags and a data: icon font); the app itself
+        sets no inline style. frame-ancestors is ignored in a <meta>: it
+        belongs to the server headers (docs/caddy-agents.caddy).
+    """
+    extra = f" {analytics_origin}" if analytics_origin else ""
+    return "; ".join(
+        [
+            "default-src 'self'",
+            f"script-src 'self'{extra}",
+            # The address search (web/app.js GEOCODER), then umami's beacons.
+            f"connect-src 'self' {GEOCODER_ORIGIN}{extra}",
+            "img-src 'self' data:",
+            "style-src 'self' 'unsafe-inline'",
+            "font-src 'self' data:",
+            "object-src 'none'",
+            "base-uri 'self'",
+            # The search form never submits (app.js cancels it).
+            "form-action 'none'",
+        ]
+    )
+
+
+def analytics_origin() -> str:
+    """
+    Origin of the umami server from PSYMAP_UMAMI_URL, "" when analytics is off.
+
+    Returns
+    -------
+    str
+        "https://u.example.org" for "https://u.example.org/script.js".
+    """
+    umami = umami_config()
+    if not umami:
+        return ""
+    parts = urllib.parse.urlsplit(umami["url"])
+    return f"{parts.scheme}://{parts.netloc}"
+
+
+def page_with_csp(html: str, policy: str) -> str:
+    """
+    A page with its Content-Security-Policy <meta> set to `policy`.
+
+    Parameters
+    ----------
+    html : str
+        Content of one of CSP_PAGES.
+    policy : str
+        From csp_policy.
+
+    Returns
+    -------
+    str
+        The same page, only the content of the CSP meta changed.
+
+    Raises
+    ------
+    click.ClickException
+        When the page has no CSP meta, or more than one.
+    """
+    new, count = CSP_META_RE.subn(lambda m: m.group(1) + policy + m.group(3), html)
+    if count != 1:
+        raise click.ClickException(f"expected one Content-Security-Policy meta, found {count}")
+    return new
 
 
 def sha256(path: Path) -> str:
@@ -1560,20 +1681,75 @@ def site_config_cmd() -> None:
     click.echo(site_config_js(), nl=False)
 
 
-@cli.command("markdown")
-@click.option("--out", "out_dir", required=True, type=click.Path(file_okay=False, path_type=Path), help="Folder to write llms.txt and md/ into (not web/).")
-def markdown_cmd(out_dir: Path) -> None:
-    """Write the Markdown pages for AI assistants (llms.txt, md/) into a folder."""
+def generated_files() -> dict[str, tuple[str, bytes]]:
+    """
+    Every file the site needs besides web/: what `serve` answers from
+    memory and `generate` writes for a deploy.
+
+    Returns
+    -------
+    dict[str, tuple[str, bytes]]
+        Path relative to the site root -> (Content-Type, body), e.g.
+        {"site-config.js": ("text/javascript; charset=utf-8", b"..."),
+        "llms.txt": ("text/markdown; charset=utf-8", b"..."), ...}. With
+        analytics on, also the CSP_PAGES with the umami origin added to
+        their Content-Security-Policy, replacing the copies of web/.
+
+    Raises
+    ------
+    click.ClickException
+        From umami_config, for a malformed or half analytics setup.
+    """
+    files = {SITE_CONFIG_NAME: ("text/javascript; charset=utf-8", site_config_js().encode("utf-8"))}
+    origin = analytics_origin()
+    if origin:
+        policy = csp_policy(origin)
+        for rel in CSP_PAGES:
+            page = page_with_csp((WEB_DIR / rel).read_text(encoding="utf-8"), policy)
+            files[rel] = ("text/html; charset=utf-8", page.encode("utf-8"))
+    md = "text/markdown; charset=utf-8"
+    files |= {rel: (md, text.encode("utf-8")) for rel, text in markdown_pages().items()}
+    return files
+
+
+@cli.command("generate")
+@click.option("--out", "out_dir", required=True, type=click.Path(file_okay=False, path_type=Path), help="Folder to write into (not web/), published together with web/.")
+def generate_cmd(out_dir: Path) -> None:
+    """Write site-config.js, llms.txt, md/ and, with analytics, the pages with their CSP into a folder."""
     if out_dir.resolve() == WEB_DIR.resolve():
-        # The pages are deploy-time output, like site-config.js: written
-        # into web/ they would show up as untracked files in git.
-        raise click.ClickException("write the pages outside web/ (deploy.sh uses a temporary folder)")
-    pages = markdown_pages()
-    for rel, text in pages.items():
+        # Deploy-time output: written into web/ the files would show up as
+        # untracked (or modified, for the pages) in git.
+        raise click.ClickException("write the files outside web/ (deploy.sh uses a staging folder)")
+    files = generated_files()
+    for rel, (_, body) in files.items():
         path = out_dir / rel
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(text, encoding="utf-8")
-    logger.info(f"{len(pages)} Markdown pages written to {out_dir}")
+        path.write_bytes(body)
+    logger.info(f"{len(files)} files written to {out_dir}")
+
+
+def served_paths(files: dict[str, tuple[str, bytes]]) -> dict[str, tuple[str, bytes]]:
+    """
+    The URL paths of generated_files for SiteHandler.
+
+    Parameters
+    ----------
+    files : dict[str, tuple[str, bytes]]
+        From generated_files.
+
+    Returns
+    -------
+    dict[str, tuple[str, bytes]]
+        {"/llms.txt": ..., "/status/index.html": ..., "/status/": ...}: a
+        folder's index.html also answers the folder address, as the file
+        server does for the files of web/.
+    """
+    paths = {}
+    for rel, value in files.items():
+        paths[f"/{rel}"] = value
+        if rel == "index.html" or rel.endswith("/index.html"):
+            paths["/" + rel.removesuffix("index.html")] = value
+    return paths
 
 
 @cli.command()
@@ -1583,16 +1759,13 @@ def markdown_cmd(out_dir: Path) -> None:
 def serve(host: str, port: int, rebuild: bool) -> None:
     """Build web/data.jsonl if missing, then serve the web app."""
     # First, so that a malformed PSYMAP_UMAMI_* stops before a long build.
-    site_config = site_config_js()
+    umami_config()
     if rebuild or not OUT_FILE.exists():
         build()
     # The site is static: the standard library server is enough for a small
     # team; for a public deployment copy web/ (with data.jsonl) to any
-    # static host instead.
-    md = "text/markdown; charset=utf-8"
-    generated = {f"/{SITE_CONFIG_NAME}": ("text/javascript; charset=utf-8", site_config.encode("utf-8"))}
-    generated |= {f"/{rel}": (md, text.encode("utf-8")) for rel, text in markdown_pages().items()}
-    handler = functools.partial(SiteHandler, directory=str(WEB_DIR), generated=generated)
+    # static host instead, plus the output of `generate`.
+    handler = functools.partial(SiteHandler, directory=str(WEB_DIR), generated=served_paths(generated_files()))
     with http.server.ThreadingHTTPServer((host, port), handler) as httpd:
         logger.info(f"serving {WEB_DIR} on http://{host}:{port}/")
         httpd.serve_forever()

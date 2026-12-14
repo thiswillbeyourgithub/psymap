@@ -242,13 +242,13 @@ def test_serve_site_config_from_memory(tmp_path) -> None:
     assert headers["Cache-Control"] == "no-cache"
 
 
-def test_markdown_refuses_web_dir(tmp_path, monkeypatch: pytest.MonkeyPatch) -> None:
-    """The Markdown pages are deploy-time output: never written into web/,
-    where git would see them as untracked files."""
+def test_generate_refuses_web_dir(tmp_path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """The generated files are deploy-time output: never written into web/,
+    where git would see them as untracked or modified files."""
     from click.testing import CliRunner
 
     monkeypatch.setattr(build_data, "WEB_DIR", tmp_path)
-    result = CliRunner().invoke(build_data.cli, ["markdown", "--out", str(tmp_path)])
+    result = CliRunner().invoke(build_data.cli, ["generate", "--out", str(tmp_path)])
     assert result.exit_code != 0 and "outside web/" in result.output
 
 
@@ -313,6 +313,74 @@ def test_site_config_enabled(monkeypatch: pytest.MonkeyPatch, dnt, expected: str
 def test_site_config_refuses_bad_values(monkeypatch: pytest.MonkeyPatch, env: dict) -> None:
     with pytest.raises(click.ClickException):
         site_config(monkeypatch, **env)
+
+
+def csp_meta(html: str) -> str:
+    """Content of the Content-Security-Policy <meta> of a page."""
+    m = build_data.CSP_META_RE.search(html)
+    assert m, "no Content-Security-Policy meta"
+    return m.group(2)
+
+
+def test_pages_hold_the_csp() -> None:
+    """The tracked pages carry csp_policy() without analytics, the single
+    source of the policy: edit csp_policy, then the three metas."""
+    for rel in build_data.CSP_PAGES:
+        assert csp_meta((build_data.WEB_DIR / rel).read_text(encoding="utf-8")) == build_data.csp_policy(), rel
+
+
+def test_csp_allows_the_geocoder() -> None:
+    """GEOCODER_ORIGIN (connect-src) is the origin of web/app.js GEOCODER:
+    a new geocoder address must also change the policy."""
+    import re
+
+    app = (build_data.WEB_DIR / "app.js").read_text(encoding="utf-8")
+    geocoder = re.search(r'const GEOCODER = "([^"]+)"', app).group(1)
+    assert geocoder.startswith(build_data.GEOCODER_ORIGIN + "/")
+    assert f"connect-src 'self' {build_data.GEOCODER_ORIGIN}" in build_data.csp_policy()
+
+
+def test_csp_policy_with_analytics() -> None:
+    policy = build_data.csp_policy("https://u.example.org")
+    assert "script-src 'self' https://u.example.org;" in policy
+    assert "connect-src 'self' https://data.geopf.fr https://u.example.org;" in policy
+    # Never inline scripts nor eval.
+    assert "unsafe-eval" not in policy and "script-src 'self' 'unsafe-inline'" not in policy
+
+
+def test_page_with_csp_needs_one_meta() -> None:
+    page = '<head><meta http-equiv="Content-Security-Policy" content="old"></head>'
+    assert csp_meta(build_data.page_with_csp(page, "new")) == "new"
+    with pytest.raises(click.ClickException):
+        build_data.page_with_csp("<head></head>", "new")
+    with pytest.raises(click.ClickException):
+        build_data.page_with_csp(page + page, "new")
+
+
+@pytest.fixture
+def no_markdown(monkeypatch: pytest.MonkeyPatch) -> None:
+    """generated_files without the Markdown pages (they need web/data.jsonl)."""
+    monkeypatch.setattr(build_data, "markdown_pages", lambda: {"llms.txt": "# psymap\n"})
+
+
+def test_generated_files_without_analytics(monkeypatch: pytest.MonkeyPatch, no_markdown) -> None:
+    """No analytics: the pages of web/ are served as they are."""
+    site_config(monkeypatch)
+    assert set(build_data.generated_files()) == {"site-config.js", "llms.txt"}
+
+
+def test_generated_files_add_the_umami_origin(monkeypatch: pytest.MonkeyPatch, no_markdown) -> None:
+    """With analytics, every page gets the umami origin in its policy,
+    otherwise the browser would block the tracker script."""
+    site_config(monkeypatch, PSYMAP_UMAMI_URL=URL, PSYMAP_UMAMI_WEBSITE_ID=ID)
+    files = build_data.generated_files()
+    for rel in build_data.CSP_PAGES:
+        ctype, body = files[rel]
+        assert ctype.startswith("text/html")
+        assert csp_meta(body.decode("utf-8")) == build_data.csp_policy("https://u.example.org"), rel
+    paths = build_data.served_paths(files)
+    assert paths["/"] is paths["/index.html"] and paths["/status/"] is paths["/status/index.html"]
+    assert paths["/llms.txt"] is files["llms.txt"]
 
 
 def test_required_pdfs_cover_every_source() -> None:

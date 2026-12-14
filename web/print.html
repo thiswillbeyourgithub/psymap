@@ -2,6 +2,9 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <!-- Content-Security-Policy, written by parser/build_data.py csp_policy
+       (serve and deploy add the analytics server when there is one). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' https://data.geopf.fr; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>psymap : page à imprimer</title>
   <link rel="stylesheet" href="style.css">

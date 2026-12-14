@@ -72,6 +72,18 @@ def test_pages_load_error_banner_first() -> None:
         assert banner and 0 <= banner.start() < module, page
 
 
+def test_pages_have_no_inline_code() -> None:
+    """The Content-Security-Policy allows no inline script: an inline
+    handler (onsubmit="...") or <script> body would be blocked silently.
+    Regression: the search form had onsubmit="return false"."""
+    for page in ("index.html", "print.html", "status/index.html"):
+        html = (WEB_DIR / page).read_text(encoding="utf-8")
+        assert not re.search(r"\son[a-z]+\s*=", html), page
+        assert not re.search(r"javascript:", html, flags=re.I), page
+        # Every <script> tag loads a file and has an empty body.
+        assert re.findall(r"<script\b[^>]*>([^<]*)</script>", html) == [""] * html.count("<script"), page
+
+
 def test_manifest_icons() -> None:
     manifest = json.loads((WEB_DIR / "manifest.webmanifest").read_text(encoding="utf-8"))
     assert manifest["start_url"] == "./" and manifest["display"] == "standalone"
