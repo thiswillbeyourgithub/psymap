@@ -16,7 +16,7 @@ import {
 import {
   esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, sourcesText, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
   loadData, LOAD_ERROR, showError, initPage, adaptiveDebounce, SITE,
-  RECENT_KEY, pruneRecent, addRecent,
+  RECENT_KEY, pruneRecent, addRecent, debugMode, formatLogs,
 } from "./common.js";
 
 const GEOCODER = "https://data.geopf.fr/geocodage/search";
@@ -772,6 +772,36 @@ document.addEventListener("change", (e) => {
 });
 $("#geo").addEventListener("click", geocode);
 $("#about-btn").addEventListener("click", () => $("#about").showModal());
+// "Copier les journaux" (About): console entries recorded by logger.js, the
+// searched address hidden unless the user opened the page with ?debug=1.
+if (debugMode()) {
+  $("#copy-logs-note").textContent = "Mode débogage : l'adresse cherchée y figure, vérifiez avant de partager.";
+}
+$("#copy-logs").addEventListener("click", async (e) => {
+  const btn = e.currentTarget;
+  const hash = location.hash.slice(1);
+  let decoded = hash;
+  try {
+    decoded = decodeURIComponent(hash);
+  } catch {
+    // a malformed fragment: the raw one is hidden anyway
+  }
+  const text = formatLogs(globalThis.psymapLogs?.entries() ?? [], {
+    version: globalThis.PSYMAP_CONFIG?.version,
+    userAgent: navigator.userAgent,
+    href: location.href,
+    debug: debugMode(),
+    secrets: [input.value, hash, decoded, decoded.replace(/^q=/, ""), ...readRecent().map((r) => r.q)],
+  });
+  try {
+    await navigator.clipboard.writeText(text);
+    btn.textContent = "Journaux copiés";
+    setTimeout(() => { btn.textContent = "Copier les journaux"; }, 2000);
+  } catch (err) {
+    console.warn("clipboard", err);
+    showError("Copie impossible dans le presse-papiers (navigateur trop ancien ou page non sécurisée).");
+  }
+});
 // Smooth scroll is decorative: users who ask the system for reduced motion
 // get an instant jump (CSS scroll-behavior cannot override an explicit
 // behavior: "smooth" passed to scrollTo).

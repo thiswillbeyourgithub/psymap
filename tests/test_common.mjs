@@ -7,10 +7,11 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
-  esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, showError, LOAD_ERROR, parseConfigVersion, isNewDeploy, watchForUpdates, UPDATE_CHECK_MS, adaptiveDebounce,
+  esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, showError, LOAD_ERROR, parseConfigVersion, isNewDeploy, watchForUpdates, UPDATE_CHECK_MS, debugMode, formatLogs, REDACTED, adaptiveDebounce,
   holder, unitCode, sectorKind, unitKinds, unitLabel, src, sourceLink, placeIssues, issuesHtml, issueText, tierBadge, tierHtml, mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
 } from "../web/common.js";
 import { statusHtml } from "../web/status.js";
+import "../web/logger.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
 
@@ -467,4 +468,46 @@ test("watchForUpdates: offers a reload once, throttles, stays quiet offline", as
   await check(true);
   assert.equal(banners.length, 1);
   assert.ok(UPDATE_CHECK_MS >= 10000);
+});
+
+test("logger.js ring buffer keeps the last entries only, and no console wrap without a document", () => {
+  const ring = globalThis.psymapMakeRing(3);
+  for (const i of [1, 2, 3, 4, 5]) ring.push(i);
+  assert.deepEqual(ring.entries(), [3, 4, 5]);
+  // entries() is a copy: changing it does not touch the buffer.
+  ring.entries().push(99);
+  assert.deepEqual(ring.entries(), [3, 4, 5]);
+  assert.equal(globalThis.psymapLogs, undefined);
+});
+
+test("debugMode follows the flag set by debug.js", () => {
+  assert.equal(debugMode({}), false);
+  assert.equal(debugMode({ psymapDebug: true }), true);
+});
+
+test("formatLogs hides the searched address outside debug mode only", () => {
+  const entries = [
+    { t: "2026-12-14T10:00:00.000Z", level: "warn", text: "no match for 12 rue X 75015" },
+    { t: "2026-12-14T10:00:01.000Z", level: "error", text: "geocoder failed" },
+  ];
+  const info = {
+    version: "0.20.0", userAgent: "UA/1", href: "https://h/index.html?x=1#q=12%20rue%20X%2075015",
+    secrets: ["12 rue X", "12 rue X 75015", "", " ", "q=12%20rue%20X%2075015"],
+  };
+  const hidden = formatLogs(entries, { ...info, debug: false });
+  assert.equal(hidden, [
+    "psymap v0.20.0",
+    "Navigateur : UA/1",
+    "Page : https://h/index.html",
+    "Mode débogage : non (adresse cherchée masquée)",
+    "2 entrée(s) :",
+    `2026-12-14T10:00:00.000Z [warn] no match for ${REDACTED}`,
+    "2026-12-14T10:00:01.000Z [error] geocoder failed",
+  ].join("\n"));
+  assert.doesNotMatch(hidden, /rue X|75015/);
+
+  const shown = formatLogs(entries, { ...info, debug: true });
+  assert.match(shown, /Page : https:\/\/h\/index.html\?x=1#q=12%20rue%20X%2075015/);
+  assert.match(shown, /no match for 12 rue X 75015/);
+  assert.match(formatLogs([], { userAgent: "UA", href: "https://h/", debug: false }), /^psymap v\?\n[\s\S]*0 entrée\(s\) :$/);
 });

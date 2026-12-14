@@ -16,9 +16,13 @@ status bar color; theme.js keeps it equal to the page background. -->
 <meta name="theme-color" content="#8a5cf0">
   <!-- Synchronous on purpose: sets the day/night theme before the first paint. -->
   <script src="theme.js"></script>
+  <!-- Console ring buffer for "Copier les journaux", first to record everything. -->
+  <script src="logger.js"></script>
   <!-- Red error banners (window.showErrorBanner), loaded before the modules
        so it also reports one that fails to load. -->
   <script src="error-banner.js"></script>
+  <!-- ?debug=1 loads the vendored eruda console; a no-op otherwise. -->
+  <script src="debug.js"></script>
   <!-- Optional analytics settings (window.PSYMAP_CONFIG), generated from
        environment variables by parser/build_data.py: see common.js injectAnalytics. -->
   <script src="site-config.js" data-optional="1"></script>
@@ -126,6 +130,7 @@ status bar color; theme.js keeps it equal to the page background. -->
     <p>La recherche se fait entièrement dans votre navigateur : l'adresse saisie n'est envoyée nulle part, sauf si vous cliquez sur « Vérifier l'adresse » (Base Adresse Nationale). Le texte modifié sur la page d'impression n'est jamais enregistré. Les 5 dernières recherches sont gardées 72 heures au plus dans ce navigateur, sans jamais être envoyées (lien « Effacer » sous la barre de recherche vide). Sur psymap.olicorne.org, les visites sont comptées par une mesure d'audience sans cookie (umami), qui ne reçoit jamais l'adresse cherchée.</p>
     <p>Réalisé par <a href="https://olicorne.org" target="_blank" rel="noopener">Olivier Cornelis</a> avec l'aide de Claude Code. Logiciel libre sous licence <a href="https://www.gnu.org/licenses/agpl-3.0.fr.html" target="_blank" rel="noopener">AGPL v3</a>. Police Atkinson Hyperlegible Next (licence SIL OFL).</p>
     <p>Le <a href="https://github.com/thiswillbeyourgithub/psymap" target="_blank" rel="noopener">code source</a> est sur GitHub. Une erreur dans un secteur, une adresse introuvable, une idée ? <a href="https://github.com/thiswillbeyourgithub/psymap/issues" target="_blank" rel="noopener">Signaler un problème</a> (compte GitHub nécessaire).</p>
+    <p><button type="button" id="copy-logs">Copier les journaux</button> <span class="small" id="copy-logs-note">Version, navigateur et messages techniques de cette page, à joindre à un signalement. L'adresse cherchée en est retirée.</span></p>
   </dialog>
   <script type="module" src="app.js"></script>
 </body>

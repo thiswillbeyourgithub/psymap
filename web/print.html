@@ -15,9 +15,13 @@ status bar color; theme.js keeps it equal to the page background. -->
 <meta name="theme-color" content="#8a5cf0">
   <!-- Synchronous on purpose: sets the day/night theme before the first paint. -->
   <script src="theme.js"></script>
+  <!-- Console ring buffer for "Copier les journaux", first to record everything. -->
+  <script src="logger.js"></script>
   <!-- Red error banners (window.showErrorBanner), loaded before the modules
        so it also reports one that fails to load. -->
   <script src="error-banner.js"></script>
+  <!-- ?debug=1 loads the vendored eruda console; a no-op otherwise. -->
+  <script src="debug.js"></script>
   <!-- Optional analytics settings (window.PSYMAP_CONFIG), generated from
        environment variables by parser/build_data.py: see common.js injectAnalytics. -->
   <script src="site-config.js" data-optional="1"></script>

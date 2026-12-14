@@ -167,6 +167,59 @@ export function registerServiceWorker(nav = globalThis.navigator) {
   });
 }
 
+/** Whether the page runs in debug mode (?debug=1, flagged by debug.js). */
+export function debugMode(g = globalThis) {
+  return g.psymapDebug === true;
+}
+
+/** What replaces the searched address in copied logs outside debug mode. */
+export const REDACTED = "[adresse masquée]";
+
+/**
+ * The text copied by "Copier les journaux": a header (version, browser,
+ * page) then the console entries recorded by logger.js, oldest first.
+ *
+ * Outside debug mode the searched address never leaves: the page URL loses
+ * its query and fragment (#q=12 rue ...), and every `secrets` string (the
+ * search box, the fragment, the recent searches) is replaced by REDACTED
+ * wherever it appears in a message. In debug mode the user chose to share
+ * everything, so nothing is hidden. Example, outside debug mode:
+ *
+ *   formatLogs([{t: "2026-12-14T10:00:00.000Z", level: "warn", text: "no match for 12 rue X"}],
+ *              {version: "0.20.0", userAgent: "UA", href: "https://h/#q=12%20rue%20X",
+ *               debug: false, secrets: ["12 rue X"]})
+ *   // psymap v0.20.0
+ *   // Navigateur : UA
+ *   // Page : https://h/
+ *   // Mode débogage : non (adresse cherchée masquée)
+ *   // 1 entrée(s) :
+ *   // 2026-12-14T10:00:00.000Z [warn] no match for [adresse masquée]
+ *
+ * @param {Array<{t: string, level: string, text: string}>} entries
+ * @param {object} info
+ * @param {string} [info.version] the app version
+ * @param {string} info.userAgent navigator.userAgent
+ * @param {string} info.href location.href
+ * @param {boolean} info.debug debug mode
+ * @param {string[]} [info.secrets] strings to hide outside debug mode
+ * @returns {string}
+ */
+export function formatLogs(entries, { version, userAgent, href, debug, secrets = [] }) {
+  // Longest first, so "12 rue X 75015" is hidden whole before "12 rue X".
+  const hidden = debug ? [] : [...new Set(secrets.map((s) => (s || "").trim()).filter((s) => s.length >= 2))]
+    .sort((a, b) => b.length - a.length);
+  const hide = (text) => hidden.reduce((t, s) => t.split(s).join(REDACTED), String(text));
+  const page = debug ? href : String(href).replace(/[?#].*$/s, "");
+  return [
+    `psymap v${version || "?"}`,
+    `Navigateur : ${userAgent}`,
+    `Page : ${page}`,
+    `Mode débogage : ${debug ? "oui (adresse cherchée incluse)" : "non (adresse cherchée masquée)"}`,
+    `${entries.length} entrée(s) :`,
+    ...entries.map((e) => `${e.t} [${e.level}] ${hide(e.text)}`),
+  ].join("\n");
+}
+
 /** Minimum delay between two version checks of watchForUpdates (ms). */
 export const UPDATE_CHECK_MS = 30000;
 
