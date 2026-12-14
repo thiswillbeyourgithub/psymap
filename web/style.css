@@ -428,6 +428,12 @@ button.primary {
 .item .phones .tel { font-size: 1.1rem; }
 .item [data-remove] { position: absolute; top: 0.5rem; right: 0.5rem; }
 .actions { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; }
+/* Paper margins: the sheet itself has no padding on paper (.print-page
+   #sheet below), so without an @page margin the text would run to the edge
+   of the printable area when the print dialog's margins are "none" or
+   minimal. 15 mm on each side is what a letter needs; browsers apply it
+   when the dialog's margins are left on "default". */
+@page { margin: 15mm 18mm; }
 @media print {
   .noprint, #selbar, .searchbox, .top, footer { display: none !important; }
   #note:empty { display: none; }
