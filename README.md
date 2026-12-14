@@ -201,7 +201,7 @@ Donner l'adresse `https://psymap.olicorne.org/llms.txt` à un assistant suffit :
 <details>
 <summary>Comment les assistants trouvent ces pages</summary>
 
-Les pages HTML les signalent (`<link rel="alternate" type="text/markdown">`, une note cachée `#agent-note` lue par les extracteurs de texte, la meta description, un `<noscript>`). En ligne, Caddy ajoute un en-tête `Link`, répond le Markdown à une requête `Accept: text/markdown` ou d'un agent IA connu (et à `curl`), redirige les adresses devinées (`/.well-known/llms.txt`, `/index.md`...) et répond une 404 en Markdown. Ces règles sont dans `docs/caddy-agents.caddy`, à coller dans le bloc du site.
+Les pages HTML les signalent (`<link rel="alternate" type="text/markdown">`, une note cachée `#agent-note` lue par les extracteurs de texte, la meta description, un `<noscript>`). En ligne, Caddy ajoute un en-tête `Link`, répond le Markdown à une requête `Accept: text/markdown` ou d'un agent IA connu (et à `curl`), redirige les adresses devinées (`/.well-known/llms.txt`, `/index.md`...) et répond une 404 en Markdown. Ces règles sont dans `docker/Caddyfile` (voir [Installation et mise en ligne](#installation-et-mise-en-ligne)).
 
 Les pages sont générées depuis `web/data.jsonl` et `web/france.jsonl` par `parser/llm_pages.py`, jamais écrites dans `web/` : `serve` les sert depuis la mémoire, et `python parser/build_data.py generate --out DOSSIER` les écrit à côté du dossier publié (`DOSSIER/llms.txt`, `DOSSIER/md/...`).
 
@@ -262,7 +262,17 @@ Les données et les PDF ne sont **pas versionnés** (les PDF appartiennent à le
 
 Pour mettre le site en ligne : lancez `build`, puis copiez le dossier `web/` sur n'importe quel hébergement statique, puis lancez `generate --out` sur ce dossier publié : il y ajoute `site-config.js`, `changelog.json` (notes de version), les pages Markdown (voir [Assistants IA](#assistants-ia)) et, avec la mesure d'audience, les pages HTML dont la politique de sécurité autorise le serveur umami. `generate` refuse d'écrire dans `web/`. Le site ne fonctionne pas ouvert en `file://`.
 
-Chaque page HTML porte sa politique de sécurité du contenu (CSP) dans une balise `<meta http-equiv="Content-Security-Policy">` : seuls les scripts du site (et celui d'umami s'il est activé) s'exécutent, aucun code JavaScript n'est écrit dans le HTML, et les seules requêtes vers l'extérieur vont au géocodeur de l'IGN (`https://data.geopf.fr`) et à umami. Les en-têtes HTTP à ajouter côté serveur (`frame-ancestors`, `nosniff`...) sont dans `docs/caddy-agents.caddy`.
+Le dossier `docker/` sert ce dossier publié avec Docker : un conteneur Caddy (`docker/Caddyfile`) qui écoute sur `127.0.0.1:8559`, en lecture seule, sans journal d'accès, avec les en-têtes de sécurité et les règles pour les assistants IA. Il attend le site dans un dossier `site/` voisin de `docker/` (`docker-compose.yml` monte `../site`), et se place derrière un proxy qui gère le HTTPS (par exemple `reverse_proxy localhost:8559` dans un Caddy) :
+
+```sh
+mkdir site && cp -r web/. site/
+uv run parser/build_data.py generate --out site
+cd docker && docker compose up -d --build
+```
+
+Une mise à jour des données ou des pages ne demande que de remplacer les fichiers de `site/` ; seule une modification de `docker/` demande de relancer `docker compose up -d --build`. C'est ce que fait `deploy.sh` pour psymap.olicorne.org (script local, hors du dépôt).
+
+Chaque page HTML porte sa politique de sécurité du contenu (CSP) dans une balise `<meta http-equiv="Content-Security-Policy">` : seuls les scripts du site (et celui d'umami s'il est activé) s'exécutent, aucun code JavaScript n'est écrit dans le HTML, et les seules requêtes vers l'extérieur vont au géocodeur de l'IGN (`https://data.geopf.fr`) et à umami. Les en-têtes HTTP qu'une balise `<meta>` ne peut pas poser (`frame-ancestors`, `nosniff`...) sont dans `docker/Caddyfile`.
 
 <details>
 <summary>Commandes et options</summary>

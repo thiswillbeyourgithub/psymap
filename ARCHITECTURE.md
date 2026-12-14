@@ -18,7 +18,10 @@ parser/build_data.py serve           ──> web/ + generated files from memory 
 parser/build_data.py generate --out D ──> generated files written into a copy of web/ (deploy)
         |
         v
-deploy.sh (gitignored) ──> stage web/ + generate --out, rsync to the VPS, served by the shared caddy
+deploy.sh (gitignored) ──> stage web/ + generate --out, rsync to the VPS site/ + docker/, compose up
+        |
+        v
+docker/ (Caddy container, 127.0.0.1:8559) ──> behind the VPS's shared caddy (TLS, logs only)
 ```
 
 The generated files (`generated_files()` in `parser/build_data.py`):
@@ -48,7 +51,7 @@ Stored in `localStorage`: `psymap.theme`, `psymap.ages` (adult / child filter), 
 
 ## Serving
 
-Each HTML page carries its Content-Security-Policy in a `<meta http-equiv>` tag, equal to `csp_policy()` (a test checks it): only same-origin scripts, no inline script nor `on*` attribute, connections only to the IGN geocoder and umami. The headers a meta cannot set (`frame-ancestors`, `nosniff`, ...) are in `docs/caddy-agents.caddy`, with the rules that serve the Markdown pages to AI agents.
+Each HTML page carries its Content-Security-Policy in a `<meta http-equiv>` tag, equal to `csp_policy()` (a test checks it): only same-origin scripts, no inline script nor `on*` attribute, connections only to the IGN geocoder and umami. The headers a meta cannot set (`frame-ancestors`, `nosniff`, ...) are in `docker/Caddyfile`, with the rules that serve the Markdown pages to AI agents. That Caddyfile is baked into the image of `docker/docker-compose.yml`, which serves the published folder `../site` read-only on `127.0.0.1:8559` with no access log; TLS, the public log and the maintenance page belong to the reverse proxy in front.
 
 Analytics settings live in `.env` (see `env.example`), never in the repository.
 
@@ -100,7 +103,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `web/vendor/` | Third-party files served same-origin: eruda (debug console) and the Atkinson Hyperlegible Next font, each with its license |
 | `data/*.csv`, `data/geo-api-communes.json` | Versioned extracts of the ANAP map, the BAN and the official communes, checked by SHA-256 |
 | `docs/changelog/` | Release notes, one `fr.md` per version |
-| `docs/caddy-agents.caddy` | Caddy rules for AI agents and security headers, to paste in the site block |
+| `docker/` | `docker-compose.yml`, `Dockerfile`, `Caddyfile` (security headers, rules for AI agents, Markdown 404): the container that serves the published site |
 | `docs/screenshot.webp` | README screenshot |
 | `tests/` | pytest and node tests (table in the README) |
 | `scripts/check_js.py` | Unbound names in `web/*.js` (copied from catatogif) |
