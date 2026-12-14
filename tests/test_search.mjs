@@ -388,3 +388,45 @@ test("caps lifted by the Afficher tout button (cap = Infinity in app.js)", () =>
   assert.equal(sAll.structures.length, s.structures.length + s.more);
   assert.equal(sAll.more, 0);
 });
+
+// Streets missing from the street indexes but known to the Base Adresse
+// Nationale (parser/ban.py, search.js approxVoies).
+test("a street missing from the index gets the sector of its nearest indexed street, flagged approximate", () => {
+  // Allée Yvette Guilbert (Paris 17e) is newer than the 2021 Paris index;
+  // Rue Cardinet is 81 m away.
+  for (const q of ["allée yvette guilbert 75017", "allee yvette guilbert", "yvette guilbert paris"]) {
+    const r = search(idx, q);
+    assert.equal(r.approx.length, 1, q);
+    const v = r.approx[0];
+    assert.equal(v.name, "Allée Yvette Guilbert");
+    assert.equal(v.id, "75117_9987");
+    assert.equal(idx.communes[v.commune].insee, "75117");
+    assert.equal(v.near[0].s.label, "Cardinet rue");
+    assert.deepEqual([v.near[0].s.adult, v.near[0].s.child], ["75G20-21", "75I09"]);
+    // The approximate card replaces the "depends on the street" card.
+    assert.equal(r.communes.length, 0, q);
+  }
+  // Same answer from the advanced search.
+  const f = searchFields(idx, { communes: pick("paris 17").communes, street: "allée yvette guilbert", number: "" });
+  assert.equal(f.approx[0]?.id, "75117_9987");
+});
+
+test("no approximation for an indexed street, nor outside the typed commune", () => {
+  for (const q of ["rue de rivoli", "rue bayard 75008", "15 rue cardinet 75017"]) {
+    const r = search(idx, q);
+    assert.ok(r.groups.length, q);
+    assert.deepEqual(r.approx, [], q);
+  }
+  // The street is in the 17e, not the 18e: the 18e card stays.
+  const r = search(idx, "allée yvette guilbert 75018");
+  assert.deepEqual(r.approx, []);
+  assert.deepEqual(r.communes.map((c) => c.insee), ["75118"]);
+});
+
+test("no approximation for the former commune of Pierrefitte inside Saint-Denis", () => {
+  // Pierrefitte-sur-Seine is part of Saint-Denis since 2025 but has its own
+  // sector (93G03) and no street index: its streets (rue Gaëtan Bruyère)
+  // must not get the sector of the nearest Saint-Denis streets.
+  assert.ok(!idx.voies.some((v) => v.name === "Rue Gaëtan Bruyère"));
+  assert.deepEqual(search(idx, "rue gaetan bruyere saint-denis").approx, []);
+});

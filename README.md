@@ -43,6 +43,7 @@ Tapez une adresse, une rue, une commune, un code secteur ou un nom de structure 
 | `40 rue de l'abbé groult paris 15` | La tranche de numéros qui contient le 40, et ses secteurs |
 | `Étampes` | Commune partagée : chaque quartier et son secteur |
 | `vincenes` | Faute de frappe : « Vouliez-vous dire : Vincennes » |
+| `allée yvette guilbert 75017` | Voie absente de l'index du guide (plus récente que lui) : secteur **approximatif**, celui des voies indexées les plus proches (rue Cardinet, à 81 m), à confirmer auprès du CMP |
 | `75G16` | La fiche du secteur |
 | `cmp javel`, `hdj` | Les structures dont le nom contient ces mots |
 
@@ -202,7 +203,7 @@ Toute la base structurée tient en deux fichiers, ceux que lit l'application, mi
 - <https://psymap.olicorne.org/data.jsonl> (environ 1,7 Mio, 220 Kio compressé) : l'Île-de-France, l'Oise et l'Aisne ;
 - <https://psymap.olicorne.org/france.jsonl> (environ 6,4 Mio, 650 Kio compressé) : les autres départements de métropole, d'après la carte ANAP.
 
-Citez les sources : chaque fiche renvoie à une entrée de `guides`. Pour un PDF, c'est le lien `url` et la page dans le champ `page`, avec `archive`, une copie du même fichier sur la Wayback Machine. Pour la carte ANAP, `page` est un code INSEE à mettre à la place de `{}` dans le modèle de lien `link`.
+Citez les sources : chaque fiche renvoie à une entrée de `guides`. Pour un PDF, c'est le lien `url` et la page dans le champ `page`, avec `archive`, une copie du même fichier sur la Wayback Machine. Pour la carte ANAP, `page` est un code INSEE à mettre à la place de `{}` dans le modèle de lien `link` ; pour la Base Adresse Nationale (`ban`), c'est l'identifiant de la voie.
 
 <details>
 <summary>Format</summary>
@@ -216,6 +217,7 @@ Citez les sources : chaque fiche renvoie à une entrée de `guides`. Pour un PDF
 {"t":"unit","d":"75","page":29,"cat":"urg","sub":"Accueil des urgences psychiatriques pédiatriques","age":"c","st":[{"n":"SAU Hôpital Armand Trousseau",...}]}
 {"t":"commune","d":"60","g":"hdf-arrete","name":"Beauvais","insee":"60057","cp":["60000"],"alias":[],"streets":false,"parts":[{"label":"Beauvais","part":"","a":"60G01","c":"60I02","page":38,"pc":122}]}
 {"t":"street","r":["Lecourbe rue",14,"1-243",[[1,1,243]],"75G14","75I07",284]}
+{"t":"voie","r":["Allée Yvette Guilbert",16,"75117_9987",[[983,81]]]}
 {"t":"issue","kind":"overlap","d":"31","insee":["31555"],"codes":["31G04","31G08"],"text":"Le quartier « Guilheméry » est listé pour 2 secteurs : ...","src":[["chgm-cmp",2,"Quartiers des CMP"]]}
 ```
 
@@ -224,6 +226,7 @@ Citez les sources : chaque fiche renvoie à une entrée de `guides`. Pour un PDF
 - `unit` : une structure hors des fiches secteur (`cat` : `inter` intersectoriel, `nonsect` non sectorisé, `urg` urgences ; `s` secteurs desservis).
 - `commune` : une commune (code INSEE) et ses secteurs `parts` (`a` adulte, `c` enfant ; plusieurs parts quand la commune est coupée en quartiers). `parts` vide et `streets` vrai : la commune est découpée par rues.
 - `street` : une ligne d'index des rues, en tableau pour gagner de la place : `[nom, rang de la commune, numéros tels qu'imprimés, numéros lus, secteur adulte, secteur enfant, page]`. Le rang est celui de la commune parmi les lignes `commune` du fichier (la 15e ligne `commune` a le rang 14). Numéros lus : liste de `[parité, premier, dernier]` (parité 1 impair, 0 pair, `null` les deux ; dernier `null` jusqu'au bout de la rue), `[]` pour toute la rue, `null` si illisible.
+- `voie` (seulement dans `data.jsonl`) : une voie de Paris, Saint-Denis ou Montreuil absente de l'index des rues mais connue de la Base Adresse Nationale (voie récente ou renommée, `parser/ban.py`) : `[nom BAN, rang de la commune, identifiant BAN, voisines]`. `voisines` : les lignes `street` les plus proches, une par paire de secteurs, chacune `[rang de la ligne street parmi les lignes street du fichier, distance en mètres]`. Ses secteurs sont donc approximatifs.
 - `issue` (en fin de fichier) : une incohérence trouvée à la construction (`parser/issues.py`), de type (`kind`) : `overlap`, un quartier de Toulouse que la plaquette du CH Gérard Marchant donne à deux secteurs ; `mismatch`, une commune dont le guide Psycom ou l'arrêté ARS et la carte ANAP ne donnent pas le même secteur (Trappes : 78I05 selon le guide des Yvelines, 78I04 selon l'ANAP) ; `nocmp`, un secteur ANAP sans CMP dans le document régional qui fournit les CMP (59G17) ; `orphan`, un CMP d'un secteur que la carte ANAP ne connaît pas (62I08). `insee` : communes concernées, `codes` : secteurs concernés, `src` : sources à consulter, chacune `[source, page, libellé]`. L'application l'affiche sur la fiche de ses communes (ou de ses secteurs s'il n'a pas de commune).
 - Source d'une fiche : son champ `g` s'il existe, sinon son département `d`, à chercher dans `meta.guides`.
 - Pour tout charger d'un coup, concaténez les lignes des deux fichiers en sautant la ligne `meta` du second : les rangs de commune des lignes `street` restent justes, `france.jsonl` n'ayant pas de rues (c'est ce que font `merge_data` et `mergeData`).
@@ -256,6 +259,7 @@ python parser/build_data.py serve            # construit si besoin et lance le s
 python parser/build_data.py download         # télécharge les 8 guides Psycom et le guide GHU Paris
 python parser/build_data.py build            # PDF -> web/data.jsonl (environ 1 min)
 python parser/build_data.py fetch-communes   # met à jour la copie locale des communes officielles
+python parser/build_data.py fetch-ban        # extrait les voies de Paris, Saint-Denis et Montreuil de la Base Adresse Nationale dans data/ban-voies.csv
 python parser/build_data.py check-sources    # vérifie que chaque PDF est toujours en ligne, à son adresse et dans la Wayback Machine, et que c'est le même fichier
 python parser/build_data.py site-config      # affiche site-config.js (mesure d'audience)
 python parser/build_data.py markdown --out D # écrit llms.txt et md/ (pages pour assistants IA) dans D
@@ -290,6 +294,8 @@ Les réglages umami sont lus par `serve`, qui sert `site-config.js`, et par `sit
 Les extracteurs dépendent de la mise en page exacte de chaque édition. Le SHA-256 attendu de chaque PDF est écrit dans `GUIDES` (`parser/build_data.py`), à côté de son URL. Si le Psycom publie une nouvelle édition à la même adresse, la construction s'arrête avec un message explicite.
 
 La carte ANAP n'a pas de PDF : `parser/fetch_anap.py` l'extrait du classeur Tableau (le module `tableauhyperapi` pèse 90 Mo, d'où un script séparé, lancé à la main) dans `data/anap-zones.csv`, versionné, avec les anciens codes INSEE des communes fusionnées dans `data/anap-insee-moves.csv`. La construction n'a donc besoin ni de Tableau ni du réseau pour l'ANAP, et vérifie le SHA-256 du CSV (`ANAP_SOURCE` de `parser/anap_parser.py`) comme celui d'un PDF.
+
+La Base Adresse Nationale (BAN) n'a pas d'édition datée : son fichier `latest` change chaque semaine à la même adresse. `fetch-ban` en garde un extrait versionné, `data/ban-voies.csv` (les voies de Paris, Saint-Denis et Montreuil avec la position de chaque numéro, environ 3 Mo), dont la construction vérifie le SHA-256 (`BAN_SOURCE` de `parser/ban.py`). Pour le rafraîchir : `fetch-ban`, relire le `git diff`, puis reporter la date et l'empreinte affichées dans `BAN_SOURCE`.
 
 Pour forcer : `PSYMAP_ALLOW_PDF_HASH_MISMATCH=1`, puis lancer les tests pour voir ce qui a changé.
 
@@ -381,6 +387,7 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils sont 
 | `parser/regnier_parser.py` | Ille-et-Vilaine : CMP des secteurs du CH Guillaume Régnier (livret « Les soins ambulatoires en psychiatrie ») |
 | `parser/marchant_parser.py` | Haute-Garonne : CMP des secteurs adultes de Toulouse (plaquette « Psychiatrie adulte : où consulter ? » du CH Gérard Marchant), avec les quartiers de chacun |
 | `parser/pdf_sources.py` | Liste des PDF régionaux téléchargés (adresse, empreinte SHA-256) |
+| `parser/ban.py` | Voies absentes des index des rues : position des numéros d'après la Base Adresse Nationale (`data/ban-voies.csv`), et voies indexées les plus proches |
 | `parser/anap_parser.py` | Reste de la France : secteurs de chaque commune d'après la carte ANAP (`data/anap-zones.csv`) |
 | `parser/fetch_anap.py` | Extraction de la carte ANAP dans `data/` (lancé à la main, voir « Vérification des PDF et de la carte ANAP ») |
 | `parser/departments.py` | Noms des départements de métropole |
@@ -425,6 +432,7 @@ Vérifiez toujours dans le guide (lien « page du PDF » sous chaque résultat).
 
 - **Alias GHU Paris** : seules les structures dont l'adresse et le type concordent sans ambiguïté reçoivent un alias (5 pour l'édition de janvier 2024). Un même nom peut couvrir plusieurs adresses (« CMP Périnatalité et Petite Enfance » pour trois CMP du 75I03).
 - **Paris** : quelques erreurs d'arrondissement dans le guide (par exemple « Lecourbe rue 245-FIN, 200-FIN » imprimée dans le 5e). Elles sont gardées telles quelles et l'application signale un résultat trouvé dans un autre arrondissement que celui saisi.
+- **Voies absentes de l'index des rues** (Paris, Saint-Denis, Montreuil) : une voie plus récente que le guide (l'index de Paris date de 2021) reçoit le secteur des voies indexées les plus proches d'après la Base Adresse Nationale, marqué « approximatif » : une limite de secteur peut passer entre elles. Les places, ponts et promenades, que l'index nomme souvent autrement, ne sont pas tous rapprochés. Les voies de l'ancienne commune de Pierrefitte-sur-Seine ne sont pas concernées (secteur propre, sans index des rues). La recherche avancée ne propose pas ces voies dans sa liste, mais les trouve quand on tape leur nom.
 - **Seine-Saint-Denis** : certaines lettres du PDF sont cassées (« ondy » pour Bondy), corrigées par rapprochement avec les noms officiels. Certains noms de structures restent illisibles (« CMP et AFT ... ċesoins »).
 - **Communes fusionnées** : Pierrefitte-sur-Seine est rattachée à Saint-Denis (2025). Gouzangrez est rattachée à Commeny (non vérifié). L'ancien nom reste cherchable.
 - **Wy-dit-Joli-Village** (95) est absente de l'index du guide 95.

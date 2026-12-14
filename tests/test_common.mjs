@@ -116,6 +116,13 @@ test("unitLabel says the category, the served sectors and the list heading", () 
   assert.equal(unitLabel({ cat: "nonsect", s: ["92G01"] }), "Non sectorisé, secteur 92G01");
 });
 
+test("parseDataJsonl reads the voie records (streets missing from the indexes)", () => {
+  const d = parseDataJsonl('{"t":"meta","generated":"x","guides":{},"cpoa":{}}\n{"t":"voie","r":["Allée Yvette Guilbert",16,"75117_9987",[[983,81]]]}');
+  assert.deepEqual(d.voies, [["Allée Yvette Guilbert", 16, "75117_9987", [[983, 81]]]]);
+  // A file without voie records (france.jsonl) still has the list.
+  assert.deepEqual(parseDataJsonl('{"t":"meta","generated":"x","guides":{},"cpoa":{}}').voies, []);
+});
+
 test("parseDataJsonl rejects unknown records", () => {
   // A newer build with a record type this page does not know must fail
   // loudly instead of rendering partial data.
@@ -261,8 +268,9 @@ test("zoneData idf keeps the Île-de-France records, streets still point at thei
   assert.ok(idf.communes.every((c) => IDF_DEPTS.has(c.d)));
   assert.ok(Object.values(idf.sectors).every((s) => IDF_DEPTS.has(s.d)));
   // The Psycom guides, plus the ANAP map that the mismatch issues of
-  // Île-de-France communes cite (parser/issues.py anap_mismatches).
-  assert.deepEqual(Object.keys(idf.guides).sort(), [...IDF_DEPTS, "anap"].sort());
+  // Île-de-France communes cite (parser/issues.py anap_mismatches) and the
+  // Base Adresse Nationale of the approximate streets (parser/ban.py).
+  assert.deepEqual(Object.keys(idf.guides).sort(), [...IDF_DEPTS, "anap", "ban"].sort());
   // Every street commune index is still an Île-de-France commune.
   assert.ok(idf.streets.every((r) => idf.communes[r[1]] === data.communes[r[1]]));
   assert.equal(idf.units, data.units);
@@ -298,14 +306,15 @@ test("sourceLink fills the link template of a source without PDF", () => {
 });
 
 test("mergeData appends the extra records and keeps the base meta", () => {
-  const base = { version: 1, guides: { 75: {} }, sectors: { "75G01": {} }, units: [1], communes: [{ insee: "75101" }], streets: [[0]], issues: [{ d: "75" }] };
-  const extra = { version: 2, guides: { anap: {} }, sectors: { "01G01": {} }, units: [], communes: [{ insee: "01001" }], streets: [], issues: [{ d: "31" }] };
+  const base = { version: 1, guides: { 75: {} }, sectors: { "75G01": {} }, units: [1], communes: [{ insee: "75101" }], streets: [[0]], voies: [["Rue B", 0, "75101_0001", [[0, 40]]]], issues: [{ d: "75" }] };
+  const extra = { version: 2, guides: { anap: {} }, sectors: { "01G01": {} }, units: [], communes: [{ insee: "01001" }], streets: [], voies: [], issues: [{ d: "31" }] };
   const m = mergeData(base, extra);
   assert.equal(m.version, 1);
   assert.deepEqual(Object.keys(m.guides), ["75", "anap"]);
   assert.deepEqual(Object.keys(m.sectors), ["75G01", "01G01"]);
   assert.deepEqual(m.communes.map((c) => c.insee), ["75101", "01001"]);
   assert.deepEqual(m.streets, [[0]]);
+  assert.deepEqual(m.voies, [["Rue B", 0, "75101_0001", [[0, 40]]]]);
   assert.deepEqual(m.issues, [{ d: "75" }, { d: "31" }]);
   assert.deepEqual(base.communes.length, 1);
 });
@@ -364,7 +373,7 @@ test("issueText escapes the text and appends the source links", () => {
 });
 
 test("mergeData joins the coverage of both files", () => {
-  const empty = { sectors: {}, communes: [], streets: [], units: [], issues: [], guides: {} };
+  const empty = { sectors: {}, communes: [], streets: [], voies: [], units: [], issues: [], guides: {} };
   const m = mergeData({ ...empty, coverage: { 75: { tier: "ok" } } }, { ...empty, coverage: { "01": { tier: "unchecked" } } });
   assert.deepEqual(Object.keys(m.coverage).sort(), ["01", "75"]);
 });

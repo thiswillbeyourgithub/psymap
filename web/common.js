@@ -14,14 +14,14 @@
  * @param {string} text file content
  * @returns {{generated: string, guides: object, cpoa: object,
  *   sectors: Object<string, object>, communes: object[], streets: Array[],
- *   units: object[]}}
+ *   voies: Array[], units: object[], issues: object[]}}
  * @example parseDataJsonl('{"t":"meta","generated":"2026-12-02","guides":{},"cpoa":{}}\n' +
  *   '{"t":"sector","code":"75G01","d":"75"}')
- *   // {sectors: {"75G01": {d: "75"}}, communes: [], streets: [], units: [], issues: [],
+ *   // {sectors: {"75G01": {d: "75"}}, communes: [], streets: [], voies: [], units: [], issues: [],
  *   //  generated: "2026-12-02", guides: {}, cpoa: {}}
  */
 export function parseDataJsonl(text) {
-  const data = { sectors: {}, communes: [], streets: [], units: [], issues: [] };
+  const data = { sectors: {}, communes: [], streets: [], voies: [], units: [], issues: [] };
   for (const line of text.split("\n")) {
     if (!line) continue;
     const { t, ...rec } = JSON.parse(line);
@@ -31,6 +31,9 @@ export function parseDataJsonl(text) {
       data.sectors[code] = sector;
     } else if (t === "commune") data.communes.push(rec);
     else if (t === "street") data.streets.push(rec.r);
+    // Streets missing from the street indexes, with their nearest index
+    // rows (parser/ban.py, see search.js approxVoies).
+    else if (t === "voie") data.voies.push(rec.r);
     // Units keep the file order: their index j is their code "U<j>".
     else if (t === "unit") data.units.push(rec);
     // Discrepancies found at build time (parser/issues.py), see placeIssues.
@@ -74,6 +77,9 @@ export function mergeData(base, extra) {
     units: [...base.units, ...extra.units],
     communes: [...base.communes, ...extra.communes],
     streets: [...base.streets, ...extra.streets],
+    // Voies point to street rows by index, still valid: the streets of
+    // `extra` come after those of `base`.
+    voies: [...base.voies, ...extra.voies],
     issues: [...base.issues, ...extra.issues],
     // Reliability tier of each department (parser/coverage.py): each file
     // has its own departments.
@@ -355,7 +361,9 @@ export function zoneData(data, zone) {
     zone,
     communes,
     sectors: keep(data.sectors, (_, s) => IDF_DEPTS.has(s.d)),
-    guides: keep(data.guides, (k) => IDF_DEPTS.has(k) || cited.has(k)),
+    // "ban" (Base Adresse Nationale) is the source of the approximate
+    // streets (data.voies), all in Paris, Saint-Denis and Montreuil.
+    guides: keep(data.guides, (k) => IDF_DEPTS.has(k) || cited.has(k) || k === "ban"),
     issues,
   };
 }

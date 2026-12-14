@@ -260,11 +260,17 @@ const STATUS = {
   outside: `<p class="warn">Le numéro n'entre dans aucune tranche listée : vérifiez dans le guide.</p>`,
 };
 
-/** One index row: commune, house-number range, sectors, source. */
-function rowHtml(r, withSectors) {
+/**
+ * One index row: commune, house-number range, sectors, source.
+ * @param {object} r street row (search.js buildIndex)
+ * @param {boolean} withSectors full sector cards, or only the codes
+ * @param {string} head HTML put first in the row heading, e.g. the street
+ *   and distance of a row near an approximate street ("à 81 m : Cardinet rue")
+ */
+function rowHtml(r, withSectors, head = "") {
   const c = idx.communes[r.commune];
   return `<div class="row">
-    <div class="rh"><span class="cm">${esc(c.name)}</span>${r.qualifier ? ` <span class="ql">n° ${esc(r.qualifier)}</span>` : ` <span class="ql">toute la voie</span>`}</div>
+    <div class="rh">${head}<span class="cm">${esc(c.name)}</span>${r.qualifier ? ` <span class="ql">n° ${esc(r.qualifier)}</span>` : ` <span class="ql">toute la voie</span>`}</div>
     ${withSectors ? sectorsHtml(r.adult, r.child) : `<div class="codes">${esc(r.adult)} / ${esc(r.child)}</div>`}
     ${srcLink(src(c), r.page, "Index des rues")}
   </div>`;
@@ -295,6 +301,26 @@ function groupHtml(g) {
   // or in a few for an arrondissement mismatch).
   const issues = [...new Set(g.best.map((r) => idx.communes[r.commune].insee))].map((insee) => issuesAt({ insee })).join("");
   return `<article class="card"><h2>${esc(g.label)}</h2>${STATUS[g.status]}${area}${issues}${best}${others}${cpoa}</article>`;
+}
+
+/**
+ * A street missing from the guide index but known to the Base Adresse
+ * Nationale (search.js approxVoies): the sectors of the nearest indexed
+ * streets, one row per distinct sector pair, nearest first. Flagged
+ * "approximatif": a new street usually takes the sector of its
+ * neighbours, but a sector border may run between them, hence the advice
+ * to confirm with the CMP.
+ * @param {object} v approximate street {name, commune, id, near: [{s, m}]}
+ * @returns {string} HTML card
+ */
+function approxHtml(v) {
+  const c = idx.communes[v.commune];
+  const rows = v.near.map(({ s, m }) => rowHtml(s, true, `à ${m} m : ${esc(s.label)}, `)).join("");
+  const several = v.near.length > 1 ? `<p class="warn">Les voies indexées proches relèvent de secteurs différents : la limite passe peut-être par cette voie.</p>` : "";
+  return `<article class="card"><h2>${esc(v.name)} <span class="cp">${esc(c.name)}</span> <span class="tag">approximatif</span></h2>
+    <p class="warn">Voie absente de l'index des rues du guide (créée ou renommée depuis son édition ?). Secteur estimé d'après les voies indexées les plus proches : à confirmer auprès du CMP du secteur.</p>
+    ${several}${issuesAt({ insee: c.insee })}${rows}${srcLink("ban", v.id, "Position de la voie")}${tierHtml(idx.data, c.d)}
+  </article>`;
 }
 
 /**
@@ -411,9 +437,10 @@ function showResult(r, hint, before = "") {
     );
   }
   html.push(...r.communes.map(communeHtml));
+  html.push(...r.approx.map(approxHtml));
   html.push(...r.groups.map(groupHtml));
   if (r.more) html.push(showAllHtml(r.more, "voie(s)"));
-  const found = Boolean(before || r.communes.length || r.groups.length || r.suggestions.length);
+  const found = Boolean(before || r.communes.length || r.approx.length || r.groups.length || r.suggestions.length);
   if (!found) {
     // In Île-de-France mode an address elsewhere finds nothing: say where to
     // look instead of only blaming the spelling.
@@ -542,7 +569,7 @@ function renderAdv() {
   }
   queryKey = "adv:" + JSON.stringify([adv.communes, street, fNumber.value]);
   const r = searchFields(idx, { communes: adv.communes, street, number: fNumber.value }, cap());
-  if (street && !r.groups.length) {
+  if (street && !r.groups.length && !r.approx.length) {
     out.innerHTML = `<p class="info">Voie introuvable dans l'index du guide. Vérifiez l'orthographe ou choisissez une voie dans la liste.</p>${cpoaHtml(idx.data, "Adresse introuvable.")}`;
   } else if (!street && adv.communes.length > 1) {
     // "Paris (tous les arrondissements)": 20 commune cards would say nothing.

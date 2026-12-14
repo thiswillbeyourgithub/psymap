@@ -212,6 +212,15 @@ export function buildIndex(data) {
     i,
     names: [c.name, ...c.alias].map((n) => norm(n).split(" ")),
   }));
+  // Streets missing from the street indexes, with the index rows nearest
+  // to them (parser/ban.py): `near` points at the rows themselves so the
+  // results can show their sectors. Their BAN name starts with the type
+  // ("Allée Yvette Guilbert"), hence typeFirst.
+  const voies = (data.voies ?? []).map(([name, commune, id, near]) => ({
+    name, commune, id,
+    near: near.map(([row, m]) => ({ s: streets[row], m })),
+    key: streetParts(norm(name).split(" "), true),
+  }));
   const byPostcode = new Map();
   for (const c of communes) {
     for (const cp of c.cp) {
@@ -245,7 +254,7 @@ export function buildIndex(data) {
   };
   for (const [code, sector] of Object.entries(data.sectors)) sector.st.forEach((_, i) => add(code, sector, i));
   data.units.forEach((u, j) => add(unitCode(j), u, 0, u.sub || ""));
-  return { data, streets, communes, byPostcode, parisArr, structures, ...unitIndex(data) };
+  return { data, streets, voies, communes, byPostcode, parisArr, structures, ...unitIndex(data) };
 }
 
 /**
@@ -427,10 +436,12 @@ export function parseQuery(idx, raw, { communeNames = true } = {}) {
  * @param {object} idx from buildIndex
  * @param {string} raw user input
  * @returns {{q: object, communes: object[], suggestions: number[],
- *   fuzzy: boolean, groups: object[], more: number}} communes: cards of
- *   named communes; suggestions: communes matching a partial name (or, when
- *   `fuzzy`, a misspelled one: "did you mean"); groups: street results
- *   grouped by street (rows of a split street together), best first.
+ *   fuzzy: boolean, groups: object[], more: number, approx: object[]}}
+ *   communes: cards of named communes; suggestions: communes matching a
+ *   partial name (or, when `fuzzy`, a misspelled one: "did you mean");
+ *   groups: street results grouped by street (rows of a split street
+ *   together), best first; approx: streets missing from the indexes, with
+ *   approximate sectors (approxVoies).
  */
 export function search(idx, raw, maxGroups = 12) {
   let q = parseQuery(idx, raw);
@@ -481,19 +492,52 @@ export function search(idx, raw, maxGroups = 12) {
 }
 
 /**
- * Result object shared by `search` and `searchFields`: commune cards and
- * the first street groups.
+ * Result object shared by `search` and `searchFields`: commune cards, the
+ * first street groups and the approximate streets (approxVoies).
  * Commune cards are the named communes, unless their street was found (the
- * street rows then carry the answer). When the street is not in the index,
- * the card stays: it tells the sector of the commune or that it depends on
- * the street.
+ * street rows then carry the answer) or approximated (the approximate card
+ * gives the commune's issues and tier itself). When the street is in
+ * neither, the card stays: it tells the sector of the commune or that it
+ * depends on the street.
  */
 function result(idx, q, list, maxGroups) {
+  const approx = approxVoies(idx, q, list);
   const communes = q.communes
     .map((ci) => idx.communes[ci])
     .filter((c) => !(c.streets && q.street.core.length && list.some((g) => g.inHint)))
+    .filter((c) => !approx.some((v) => v.commune === c.i))
     .slice(0, 8);
-  return { q, communes, suggestions: [], fuzzy: false, groups: list.slice(0, maxGroups), more: Math.max(0, list.length - maxGroups) };
+  return { q, communes, suggestions: [], fuzzy: false, groups: list.slice(0, maxGroups), more: Math.max(0, list.length - maxGroups), approx };
+}
+
+/**
+ * Streets typed by the user that the street indexes lack but the Base
+ * Adresse Nationale knows (idx.voies, see parser/ban.py): a street created
+ * or renamed after the guide edition, e.g. "allée yvette guilbert 75017"
+ * (absent from the 2021 Paris index), whose nearest indexed street is "Cardinet
+ * rue" 81 m away, hence 75G20-21 / 75I09 as an approximate answer.
+ *
+ * An indexed street is always the better answer, so they are only looked
+ * for when no street group of the typed commune matched; without any
+ * commune typed ("allée yvette guilbert"), only when no street matched at
+ * all, so a well-known street never comes with a guess.
+ * @param {object} idx from buildIndex
+ * @param {object} q parsed query
+ * @param {object[]} list street groups (streetGroups)
+ * @returns {object[]} at most 3 voies {name, commune, id, near, key, score},
+ *   best first
+ */
+function approxVoies(idx, q, list) {
+  if (!q.street.core.length || list.some((g) => g.inHint)) return [];
+  // "paris" typed without arrondissement: the Paris voies only.
+  const hint = new Set(q.communes.length || !q.paris ? q.communes : idx.parisArr.values());
+  if (!hint.size && list.length) return [];
+  return idx.voies
+    .filter((v) => !hint.size || hint.has(v.commune))
+    .map((v) => ({ ...v, score: streetScore(q.street, v.key) }))
+    .filter((v) => v.score > 0)
+    .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name, "fr"))
+    .slice(0, 3);
 }
 
 /** Whether every typed word starts a different word of the label (no typo
