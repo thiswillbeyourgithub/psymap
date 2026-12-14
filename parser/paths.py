@@ -21,6 +21,11 @@ ANAP_FILE : Path
 ANAP_MOVES_FILE : Path
     Versioned table of the INSEE codes of ANAP_FILE that are no longer
     communes, with the current commune(s) they became part of (fetch_anap.py).
+BAN_FILE : Path
+    Versioned extract of the Base Adresse Nationale: the house numbers of
+    the communes with a street index, for the approximate sectors of the
+    streets missing from the index (ban.py, written by `build_data.py
+    fetch-ban`).
 WEB_DIR : Path
     The static web app, served or published as is.
 OUT_FILE : Path
@@ -37,6 +42,7 @@ PDF_DIR = ROOT / "data" / "psycom-guides-sante-mentale"
 COMMUNES_FILE = ROOT / "data" / "geo-api-communes.json"
 ANAP_FILE = ROOT / "data" / "anap-zones.csv"
 ANAP_MOVES_FILE = ROOT / "data" / "anap-insee-moves.csv"
+BAN_FILE = ROOT / "data" / "ban-voies.csv"
 WEB_DIR = ROOT / "web"
 OUT_FILE = WEB_DIR / "data.jsonl"
 FRANCE_FILE = WEB_DIR / "france.jsonl"

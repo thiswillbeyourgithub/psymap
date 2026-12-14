@@ -11,9 +11,11 @@ Psycom PDFs. It is JSON Lines, one record per line, each with a type `t`:
     {"t": "unit", "d": "95", "page": 55, "cat": "inter", "s": [...], "st": [...]}
     {"t": "commune", "d": "93", "name": "Saint-Denis", ...}
     {"t": "street", "r": ["Abbé Groult rue", 14, "1-49", [[1, 1, 49]], "75G16", "75I07", 247]}
+    {"t": "voie", "r": ["Allée Yvette Guilbert", 16, "75117_9987", [[983, 81]]]}
     {"t": "issue", "kind": "overlap", "d": "31", "insee": ["31555"], "text": "...", "src": [...]}
 
-Issues are the discrepancies found at build time (see issues.py), last in
+Voies are the streets missing from the street indexes, with their nearest
+indexed rows (see ban.py). Issues are the discrepancies found at build time (see issues.py), last in
 the file; place_issues says on which commune or sector they are shown.
 
 web/france.jsonl (the departments from the ANAP map) has the same format;
@@ -21,7 +23,7 @@ merge_data appends it to web/data.jsonl.
 
 Reading it back gives the dict documented in the header of build_data.py
 (`{"generated", "guides", "cpoa", "sectors", "units", "communes",
-"streets", "issues"}`), which
+"streets", "voies", "issues"}`), which
 is what the parsers' tests and the web app work with. Line order matters for
 one thing only: a street refers to its commune by index, i.e. by the rank of
 its line among the commune lines.
@@ -61,7 +63,9 @@ def _records(data: dict) -> Iterator[dict]:
         # Streets stay arrays (about 7000 of them, mostly Paris): repeating
         # their 7 keys on every line would double the file size.
         yield {"t": "street", "r": street}
-    # .get: a data dict built by a test may have no issues.
+    # .get: a data dict built by a test may have no voies nor issues.
+    for voie in data.get("voies", []):
+        yield {"t": "voie", "r": voie}
     for issue in data.get("issues", []):
         yield {"t": "issue", **issue}
 
@@ -74,7 +78,8 @@ def write_data(data: dict, path: Path) -> None:
     ----------
     data : dict
         Dict with the keys generated, guides, cpoa, sectors, units,
-        communes, streets and optionally issues (see build_data.py).
+        communes, streets and optionally voies and issues (see
+        build_data.py).
     path : Path
         Output file, usually web/data.jsonl.
     """
@@ -96,8 +101,8 @@ def read_data(path: Path) -> dict:
     Returns
     -------
     dict
-        Same dict as given to write_data, with "issues" ([] when the file
-        has none).
+        Same dict as given to write_data, with "voies" and "issues" ([]
+        when the file has none).
 
     Examples
     --------
@@ -106,13 +111,14 @@ def read_data(path: Path) -> dict:
     ...      "sectors": {"75G01": {"d": "75"}}, "units": [{"d": "75", "cat": "urg"}],
     ...      "communes": [{"name": "X"}],
     ...      "streets": [["A rue", 0, "", [], "75G01", "75I01", 3]],
+    ...      "voies": [["Rue B", 0, "75101_0001", [[0, 40]]]],
     ...      "issues": [{"kind": "overlap", "d": "75", "text": "t", "src": [["75", 3, "x"]]}]}
     >>> p = Path(tempfile.mkdtemp()) / "d.jsonl"
     >>> write_data(d, p)
     >>> read_data(p) == d
     True
     """
-    data: dict = {"sectors": {}, "units": [], "communes": [], "streets": [], "issues": []}
+    data: dict = {"sectors": {}, "units": [], "communes": [], "streets": [], "voies": [], "issues": []}
     for line in path.read_text(encoding="utf-8").splitlines():
         if not line:
             continue
@@ -128,6 +134,8 @@ def read_data(path: Path) -> dict:
             data["communes"].append(rec)
         elif kind == "street":
             data["streets"].append(rec["r"])
+        elif kind == "voie":
+            data["voies"].append(rec["r"])
         elif kind == "issue":
             data["issues"].append(rec)
         else:
@@ -172,6 +180,9 @@ def merge_data(base: dict, extra: dict) -> dict:
         "units": base["units"] + extra["units"],
         "communes": base["communes"] + extra["communes"],
         "streets": base["streets"] + extra["streets"],
+        # Voies refer to street rows by index: valid since the streets of
+        # `extra` come after those of `base` (france.jsonl has none anyway).
+        "voies": base.get("voies", []) + extra.get("voies", []),
         "issues": base.get("issues", []) + extra.get("issues", []),
         # Each file has the tiers of its own departments.
         "coverage": {**base.get("coverage", {}), **extra.get("coverage", {})},

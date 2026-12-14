@@ -80,8 +80,9 @@ def check_pages(per_page: collections.Counter, minimum: int) -> list[str]:
 def test_every_department_is_indexed(data: dict) -> None:
     depts = set(street_rows_per_page(data)) | set(commune_rows_per_page(data))
     assert depts == PSYCOM_DEPTS | HDF_DEPTS
-    # "anap": cited by the mismatch issues only (parser/issues.py).
-    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES | {"anap"}
+    # "anap": cited by the mismatch issues only (parser/issues.py); "ban":
+    # the source of the approximate streets (parser/ban.py).
+    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES | {"anap", "ban"}
 
 
 def test_idf_communes_come_first(data: dict) -> None:

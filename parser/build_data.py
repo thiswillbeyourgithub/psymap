@@ -25,6 +25,7 @@ Commands::
     uv run parser/build_data.py build             # parse sources -> web/data.jsonl, web/france.jsonl
     uv run parser/build_data.py download          # fetch the PDFs (Psycom, HdF, GHU)
     uv run parser/build_data.py fetch-communes    # refresh the local communes fallback
+    uv run parser/build_data.py fetch-ban         # refresh the BAN extract (ban.py)
     uv run parser/build_data.py check-sources     # every PDF still online (url and archive), same file
     uv run parser/build_data.py site-config       # print site-config.js (analytics)
     uv run parser/build_data.py markdown --out D  # write llms.txt and md/ into D
@@ -149,6 +150,12 @@ stay small because the whole file is loaded by the browser:
         # [label, commune index, qualifier, ranges, adult, child, index page]
         ["Abbé Groult rue", 14, "1-49", [[1, 1, 49]], "75G16", "75I07", 247]
       ],
+      "voies": [                             # see ban.py
+        # streets absent from the street indexes (BAN name, commune index,
+        # BAN street id), with the nearest index rows of each sector pair
+        # ([street row, distance in metres]): approximate sectors
+        ["Allée Yvette Guilbert", 16, "75117_9987", [[983, 81]]]
+      ],
       "issues": [                            # see issues.py
         # discrepancies found at build time, shown on the cards of their
         # communes (or of their sectors when they have no commune) and on
@@ -186,6 +193,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 import time
 import urllib.parse
 import urllib.request
@@ -198,7 +206,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.17.0"
+__version__ = "0.18.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -206,7 +214,7 @@ __version__ = "0.17.0"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from datafile import merge_data, read_data, write_data  # noqa: E402
-from anap_parser import ANAP_SOURCE, add_anap, read_moves, read_rows  # noqa: E402
+from anap_parser import ANAP_SOURCE, SOURCE_KEYS, add_anap, read_moves, read_rows  # noqa: E402
 from departments import DEPT_NAMES  # noqa: E402
 from llm_pages import render_pages  # noqa: E402
 from communes import match_commune, normalize_name, parse_qualifier, split_part  # noqa: E402
@@ -222,9 +230,10 @@ from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
 from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier  # noqa: E402
 from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant  # noqa: E402
 from coverage import TIERS, dept_coverage  # noqa: E402
+from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
-from paths import ANAP_FILE, ANAP_MOVES_FILE, COMMUNES_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
+from paths import ANAP_FILE, ANAP_MOVES_FILE, BAN_FILE, COMMUNES_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
 SITE_CONFIG_NAME = "site-config.js"
 
@@ -821,6 +830,25 @@ def fetch_communes() -> None:
     save_communes(fetch_official_communes())
 
 
+@cli.command("fetch-ban")
+def fetch_ban() -> None:
+    """Refresh data/ban-voies.csv from the Base Adresse Nationale (see ban.py)."""
+    # The department files (6 to 8 MB each) are only needed to write the
+    # extract: kept in a temporary folder, never in the repository.
+    with tempfile.TemporaryDirectory() as tmp:
+        voies = []
+        for dept in sorted({insee[:2] for insee in STREET_COMMUNES}):
+            path = Path(tmp) / f"adresses-{dept}.csv.gz"
+            path.write_bytes(fetch_bytes(url=BAN_CSV_URL.format(dept=dept)))
+            voies += read_ban_csv(path=path, insee=STREET_COMMUNES)
+    voies.sort(key=lambda v: v.id)
+    write_extract(voies=voies, path=BAN_FILE)
+    logger.info(
+        f"wrote {BAN_FILE} ({len(voies)} streets, {sum(len(v.points) for v in voies)} house numbers), "
+        f"SHA-256 {sha256(BAN_FILE)}: review the diff, then update ban.BAN_SOURCE (name, edition, sha256)"
+    )
+
+
 def structure_entry(s: Structure) -> dict:
     """
     Serialize a parsed structure for the data file.
@@ -1357,6 +1385,17 @@ def build() -> None:
     counts = {k: sum(1 for i in issues if i["kind"] == k) for k in sorted({i["kind"] for i in issues})}
     logger.info(f"{len(issues)} issues: {counts}")
 
+    # Streets missing from the street indexes (created or renamed since the
+    # guide), with the nearest indexed rows, from the BAN extract (ban.py).
+    # Checked like the ANAP extract: a refresh must be reviewed.
+    unlisted = sorted({table.entries[s[1]]["insee"] for s in streets} - STREET_COMMUNES)
+    if unlisted:
+        raise click.ClickException(f"communes with a street index missing from ban.STREET_COMMUNES: {unlisted}")
+    check_pdf(path=BAN_FILE, expected=BAN_SOURCE["sha256"], label="BAN")
+    voies = approx_voies(voies=read_extract(BAN_FILE), streets=streets, entries=table.entries)
+    guides["ban"] = {k: BAN_SOURCE[k] for k in SOURCE_KEYS}
+    logger.info(f"BAN: {len(voies)} streets absent from the indexes, with their nearest indexed streets")
+
     ghu = ensure_ghu_guide()
     if ghu is not None:
         logger.info(f"GHU Paris: aliases for {add_aliases(sectors, ghu)} Paris structures")
@@ -1400,6 +1439,9 @@ def build() -> None:
     local_issues = [i for i in issues if i["d"] in local]
     france_issues = [i for i in issues if i["d"] not in local]
     local_guides |= {key for i in local_issues for key, *_ in i["src"]}
+    # The approximate streets cite the BAN (all in Paris and the 93).
+    if voies:
+        local_guides.add("ban")
     france_guides |= {key for i in france_issues for key, *_ in i["src"]}
     files = {
         OUT_FILE: {
@@ -1410,6 +1452,7 @@ def build() -> None:
             "units": units,
             "communes": table.entries[:n_local],
             "streets": streets,
+            "voies": voies,
             "issues": local_issues,
             "coverage": {d: c for d, c in coverage.items() if d in local},
             "tiers": TIERS,
@@ -1425,6 +1468,7 @@ def build() -> None:
             "units": [],
             "communes": table.entries[n_local:],
             "streets": [],
+            "voies": [],
             "issues": france_issues,
             "coverage": {d: c for d, c in coverage.items() if d not in local},
             "tiers": TIERS,
