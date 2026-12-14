@@ -156,6 +156,11 @@ class Cmp:
         Optional text shown under the structure (the "note" field of the
         data file, see build_data.structure_entry), e.g. the Toulouse
         quartiers a CMP serves (marchant_parser.py). Empty for the F2RSM.
+    areas : list[str]
+        Quartiers of a city the CMP serves, as printed, e.g. ["Bonnefoy",
+        "Marengo-Jolimont", ...] for the CMP Marengo of Toulouse
+        (marchant_parser.py), so issues.area_overlaps can find a quartier
+        given to two sectors. Empty for the F2RSM.
     """
 
     code: str
@@ -164,6 +169,7 @@ class Cmp:
     phones: list[str] = field(default_factory=list)
     page: int = 0
     note: str = ""
+    areas: list[str] = field(default_factory=list)
 
 
 def cmp_structures(cmps: list[Cmp]) -> list[dict]:

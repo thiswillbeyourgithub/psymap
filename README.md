@@ -216,6 +216,7 @@ Citez les sources : chaque fiche renvoie à une entrée de `guides`. Pour un PDF
 {"t":"unit","d":"75","page":29,"cat":"urg","sub":"Accueil des urgences psychiatriques pédiatriques","age":"c","st":[{"n":"SAU Hôpital Armand Trousseau",...}]}
 {"t":"commune","d":"60","g":"hdf-arrete","name":"Beauvais","insee":"60057","cp":["60000"],"alias":[],"streets":false,"parts":[{"label":"Beauvais","part":"","a":"60G01","c":"60I02","page":38,"pc":122}]}
 {"t":"street","r":["Lecourbe rue",14,"1-243",[[1,1,243]],"75G14","75I07",284]}
+{"t":"issue","kind":"overlap","d":"31","insee":["31555"],"codes":["31G04","31G08"],"text":"Le quartier « Guilheméry » est listé pour 2 secteurs : ...","src":[["chgm-cmp",2,"Quartiers des CMP"]]}
 ```
 
 - `meta` (une seule ligne, la première) : date de construction, sources (`guides`, par département Psycom ou par nom de source), CPOA. Dans `france.jsonl`, les sources sont `anap`, `f2rsm-cmp` (secteurs du Nord, du Pas-de-Calais et de la Somme) `ghr-cmp` (secteurs du CH Guillaume Régnier en Ille-et-Vilaine) et `chgm-cmp` (secteurs adultes du CH Gérard Marchant en Haute-Garonne), et `cpoa` vaut `null`.
@@ -223,6 +224,7 @@ Citez les sources : chaque fiche renvoie à une entrée de `guides`. Pour un PDF
 - `unit` : une structure hors des fiches secteur (`cat` : `inter` intersectoriel, `nonsect` non sectorisé, `urg` urgences ; `s` secteurs desservis).
 - `commune` : une commune (code INSEE) et ses secteurs `parts` (`a` adulte, `c` enfant ; plusieurs parts quand la commune est coupée en quartiers). `parts` vide et `streets` vrai : la commune est découpée par rues.
 - `street` : une ligne d'index des rues, en tableau pour gagner de la place : `[nom, rang de la commune, numéros tels qu'imprimés, numéros lus, secteur adulte, secteur enfant, page]`. Le rang est celui de la commune parmi les lignes `commune` du fichier (la 15e ligne `commune` a le rang 14). Numéros lus : liste de `[parité, premier, dernier]` (parité 1 impair, 0 pair, `null` les deux ; dernier `null` jusqu'au bout de la rue), `[]` pour toute la rue, `null` si illisible.
+- `issue` (en fin de fichier) : une incohérence trouvée à la construction (`parser/issues.py`), par exemple un quartier de Toulouse que la plaquette du CH Gérard Marchant donne à deux secteurs. `insee` : communes concernées, `codes` : secteurs concernés, `src` : sources à consulter, chacune `[source, page, libellé]`. L'application l'affiche sur la fiche de ses communes (ou de ses secteurs s'il n'a pas de commune).
 - Source d'une fiche : son champ `g` s'il existe, sinon son département `d`, à chercher dans `meta.guides`.
 - Pour tout charger d'un coup, concaténez les lignes des deux fichiers en sautant la ligne `meta` du second : les rangs de commune des lignes `street` restent justes, `france.jsonl` n'ayant pas de rues (c'est ce que font `merge_data` et `mergeData`).
 
@@ -384,6 +386,7 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils sont 
 | `parser/departments.py` | Noms des départements de métropole |
 | `parser/identity.py` | Copies d'une même structure imprimée plusieurs fois (le CPOA dans chaque guide), affichées une seule fois |
 | `parser/communes.py` | Rapprochement avec les communes officielles, tranches de numéros |
+| `parser/issues.py` | Incohérences des sources (quartier donné à deux secteurs...), affichées avec les résultats |
 | `parser/datafile.py` | Lecture, écriture et fusion de `web/data.jsonl` et `web/france.jsonl` |
 | `parser/llm_pages.py` | Pages Markdown pour les assistants IA (`llms.txt`, `md/`) |
 | `parser/paths.py` | Emplacements des fichiers, définis une seule fois |
@@ -406,6 +409,7 @@ Deux morceaux de logique existent en Python (construction) et en JavaScript (nav
 - la lecture de `data.jsonl` : `read_data` (`parser/datafile.py`) et `parseDataJsonl` (`web/common.js`). Les tests Python et node chargent les données par ces deux fonctions ;
 - la fusion avec `france.jsonl` : `merge_data` (`parser/datafile.py`) et `mergeData` (`web/common.js`) ;
 - le lien vers une source : `source_link` (`parser/llm_pages.py`) et `sourceLink` (`web/common.js`), page d'un PDF ou modèle de lien de la carte ANAP ;
+- les incohérences d'une commune ou d'un secteur et leur rendu : `place_issues` (`parser/issues.py`) et `placeIssues` (`web/common.js`), `issues_md` (`parser/llm_pages.py`) et `issuesHtml` (`web/common.js`) ;
 - les noms affichés, repris par les pages Markdown pour qu'un assistant lise les mêmes mots que l'application : noms des catégories de structures (`UNIT_LABELS` de `parser/llm_pages.py` et de `web/common.js`) et nom d'une source (`source_name` et `sourceName`).
 
 </details>

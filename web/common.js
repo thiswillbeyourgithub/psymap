@@ -17,11 +17,11 @@
  *   units: object[]}}
  * @example parseDataJsonl('{"t":"meta","generated":"2026-12-02","guides":{},"cpoa":{}}\n' +
  *   '{"t":"sector","code":"75G01","d":"75"}')
- *   // {sectors: {"75G01": {d: "75"}}, communes: [], streets: [], units: [],
+ *   // {sectors: {"75G01": {d: "75"}}, communes: [], streets: [], units: [], issues: [],
  *   //  generated: "2026-12-02", guides: {}, cpoa: {}}
  */
 export function parseDataJsonl(text) {
-  const data = { sectors: {}, communes: [], streets: [], units: [] };
+  const data = { sectors: {}, communes: [], streets: [], units: [], issues: [] };
   for (const line of text.split("\n")) {
     if (!line) continue;
     const { t, ...rec } = JSON.parse(line);
@@ -33,6 +33,8 @@ export function parseDataJsonl(text) {
     else if (t === "street") data.streets.push(rec.r);
     // Units keep the file order: their index j is their code "U<j>".
     else if (t === "unit") data.units.push(rec);
+    // Discrepancies found at build time (parser/issues.py), see placeIssues.
+    else if (t === "issue") data.issues.push(rec);
     else throw new Error(`unknown record type ${t} in data.jsonl`);
   }
   return data;
@@ -71,6 +73,7 @@ export function mergeData(base, extra) {
     units: [...base.units, ...extra.units],
     communes: [...base.communes, ...extra.communes],
     streets: [...base.streets, ...extra.streets],
+    issues: [...base.issues, ...extra.issues],
   };
 }
 
@@ -220,6 +223,38 @@ export function sourceLink(data, key, page, what) {
 }
 
 /**
+ * The issues (discrepancies found at build time, parser/issues.py) shown on
+ * the card of a commune or of a sector. Mirror of place_issues in
+ * parser/issues.py: an issue naming communes goes to them, one naming only
+ * sectors to these sectors, so a Toulouse quartier listed by two CMPs shows
+ * once on the Toulouse card and not on each of its 8 sector cards.
+ * @param {object} data parsed data
+ * @param {{insee?: string, code?: string}} where the commune or the sector
+ * @returns {object[]} matching issues, in file order
+ * @example placeIssues(data, {insee: "31555"})
+ *   // [{kind: "overlap", d: "31", insee: ["31555"], codes: ["31G04", "31G08"], text: "...", src: [...]}, ...]
+ */
+export function placeIssues(data, { insee, code }) {
+  if (insee !== undefined) return data.issues.filter((i) => (i.insee ?? []).includes(insee));
+  return data.issues.filter((i) => !i.insee && (i.codes ?? []).includes(code));
+}
+
+/**
+ * An admonition listing some issues, each with the links to its sources
+ * (sourceLink), so the user sees the discrepancy and can check it.
+ * @param {object} data parsed data
+ * @param {object[]} issues from placeIssues
+ * @returns {string} HTML, "" for no issue
+ * @example issuesHtml(data, [{text: "Le quartier « Guilheméry » ...", src: [["chgm-cmp", 2, "Quartiers des CMP"]]}])
+ *   // <div class="warn issues"><b>Sources en désaccord ...</b><ul><li>Le quartier ...<span class="src">...</span></li></ul></div>
+ */
+export function issuesHtml(data, issues) {
+  if (!issues.length) return "";
+  const items = issues.map((i) => `<li>${esc(i.text)}${i.src.map(([key, page, what]) => sourceLink(data, key, page, what)).join("")}</li>`);
+  return `<div class="warn issues"><b>Sources en désaccord ou imprécises :</b><ul>${items.join("")}</ul></div>`;
+}
+
+/**
  * The sources of some records, as one plain-text phrase for the footers of
  * the search page and of the printed sheet. The Psycom guides are grouped,
  * the other documents named one by one.
@@ -256,7 +291,9 @@ export const ZONES = ["idf", "fr"];
  * and every street index stays valid: with 1285 IDF communes then the
  * Hauts-de-France ones, communes[0..1284] are kept as is. Units ("U<j>", indices in
  * data.units) all come from the Psycom guides, so they are kept whole and
- * their codes stay the same in both zones.
+ * their codes stay the same in both zones. The Île-de-France issues
+ * (placeIssues) are kept with every source they cite, which may be a
+ * source of another region (the ANAP map, when it disagrees with a guide).
  * @param {object} data parsed data (left untouched)
  * @param {"idf"|"fr"} zone
  * @returns {object} a shallow copy with `zone` set
@@ -267,12 +304,15 @@ export function zoneData(data, zone) {
   const communes = data.communes.filter((c) => IDF_DEPTS.has(c.d));
   if (communes.some((c, i) => data.communes[i] !== c)) throw new Error("data.jsonl: Île-de-France communes must come first");
   const keep = (obj, ok) => Object.fromEntries(Object.entries(obj).filter(([k, v]) => ok(k, v)));
+  const issues = data.issues.filter((i) => IDF_DEPTS.has(i.d));
+  const cited = new Set(issues.flatMap((i) => i.src.map(([key]) => key)));
   return {
     ...data,
     zone,
     communes,
     sectors: keep(data.sectors, (_, s) => IDF_DEPTS.has(s.d)),
-    guides: keep(data.guides, (k) => IDF_DEPTS.has(k)),
+    guides: keep(data.guides, (k) => IDF_DEPTS.has(k) || cited.has(k)),
+    issues,
   };
 }
 

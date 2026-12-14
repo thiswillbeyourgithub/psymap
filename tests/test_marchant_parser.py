@@ -70,3 +70,29 @@ def test_block_without_quartiers_fails() -> None:
     lines = ["CMP X - Secteur 1", "1 rue Y - 31000 Toulouse", "Tél : 05 61 00 00 00", "La psychiatrie publique est ..."]
     with pytest.raises(ValueError, match="not understood"):
         parse_lines(lines)
+
+
+def test_areas_are_the_quartiers(cmps: list) -> None:
+    by_code = {c.code: c for c in cmps}
+    assert by_code["31G06"].areas == ["Casselardit", "Purpan", "Lardenne", "Barigoude", "St-Martin du Touch", "La Cépière"]
+
+
+def test_quartiers_listed_under_two_sectors(cmps: list) -> None:
+    """The leaflet lists 5 quartiers under two sectors, checked by hand on
+    page 2, some spelled differently ("Côte Pavée" / "Cote pavé",
+    "Saint-Etienne" / "St Étienne"). "Ginestous" twice in sector 3 alone is
+    not one of them."""
+    from issues import area_overlaps
+
+    found = area_overlaps(cmps=cmps, key="chgm-cmp", insee="31555")
+    assert [(i["text"].split("»")[0], i["codes"]) for i in found] == [
+        ("Le quartier « Fontaine Lestang ", ["31G01", "31G02"]),
+        ("Le quartier « Guilheméry ", ["31G04", "31G08"]),
+        ("Le quartier « Côte Pavée ", ["31G04", "31G08"]),
+        ("Le quartier « Château de l’Hers ", ["31G04", "31G08"]),
+        ("Le quartier « Saint-Etienne ", ["31G05", "31G07"]),
+    ]
+    assert all(i["kind"] == "overlap" and i["d"] == "31" and i["insee"] == ["31555"] for i in found)
+    assert found[1]["src"] == [["chgm-cmp", 2, "Quartiers des CMP"]]
+    # Each spelling is quoted with its CMP, for the reader to find it.
+    assert "« Cote pavé » pour le secteur 31G04 (CMP Port Saint-Sauveur)" in found[2]["text"]

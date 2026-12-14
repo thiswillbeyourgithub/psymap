@@ -14,7 +14,7 @@ import {
   communeCompletions, streetCompletions, searchFields, searchStructures, isCmp, structureId,
 } from "./search.js";
 import {
-  esc, tel, sourceLink, cpoaHtml, src, sourcesText, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
+  esc, tel, sourceLink, placeIssues, issuesHtml, cpoaHtml, src, sourcesText, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
   loadData, LOAD_ERROR, injectAnalytics, registerServiceWorker, showVersion, adaptiveDebounce, SITE,
   RECENT_KEY, pruneRecent, addRecent,
 } from "./common.js";
@@ -112,6 +112,8 @@ const srcLink = (key, page, what) => sourceLink(idx.data, key, page, what);
 /** Text of a source link: `pdfWhat` ("Fiche secteur") for a PDF page, a
  * neutral one for a source that is a filtered map (no fiche, no index). */
 const srcWhat = (key, pdfWhat) => (idx.data.guides[key].link ? "Vérifier sur la carte" : pdfWhat);
+/** Admonition of the issues of a commune ({insee}) or a sector ({code}), see common.js placeIssues. */
+const issuesAt = (where) => issuesHtml(idx.data, placeIssues(idx.data, where));
 
 /**
  * One structure: a checkbox to add it to the print selection, its details,
@@ -191,6 +193,7 @@ function sectorHtml(code, kind) {
     ${rest.length ? `<details><summary>${rest.length} autre(s) structure(s)</summary><ul class="st">${rest.map(st).join("")}</ul></details>` : ""}
     ${unitsHtml(code, kind, s)}
     ${notes.length ? `<p class="note">${notes.join(" ")}</p>` : ""}
+    ${issuesAt({ code })}
     ${srcLink(src(s), s.page, srcWhat(src(s), "Fiche secteur"))}
   </div>`;
 }
@@ -288,7 +291,10 @@ function groupHtml(g) {
   // A number outside every listed range may be a guide gap or a wrong
   // number: the CPOA can orient the patient meanwhile.
   const cpoa = g.status === "outside" ? cpoaHtml(idx.data, "Numéro hors des tranches du guide.") : "";
-  return `<article class="card"><h2>${esc(g.label)}</h2>${STATUS[g.status]}${area}${best}${others}${cpoa}</article>`;
+  // Issues of the communes of the shown rows (a street is in one commune,
+  // or in a few for an arrondissement mismatch).
+  const issues = [...new Set(g.best.map((r) => idx.communes[r.commune].insee))].map((insee) => issuesAt({ insee })).join("");
+  return `<article class="card"><h2>${esc(g.label)}</h2>${STATUS[g.status]}${area}${issues}${best}${others}${cpoa}</article>`;
 }
 
 /**
@@ -305,11 +311,14 @@ function partSources(c, p) {
 
 function communeHtml(c) {
   const name = `${esc(c.name)} <span class="cp">${esc(c.cp.join(", "))}</span>`;
+  // Discrepancies of the sources about this commune (a Toulouse quartier
+  // listed by two CMPs), above its sectors.
+  const issues = issuesAt({ insee: c.insee });
   if (c.streets && !c.parts.length) {
     // Paris arrondissements, Saint-Denis and Montreuil streets: the sector
     // depends on the street.
     const sum = communeSectorSummary(idx, c.i);
-    return `<article class="card"><h2>${name}</h2>
+    return `<article class="card"><h2>${name}</h2>${issues}
       <p class="info">Le secteur dépend de la rue : tapez aussi le nom de la rue.</p>
       <p class="small">Secteurs de cette commune dans l'index : ${sum.map((x) => `${esc(x.adult)} / ${esc(x.child)} (${x.n} voies)`).join(", ")}</p>
     </article>`;
@@ -319,7 +328,7 @@ function communeHtml(c) {
     // another source has no guide entry under its department.
     const g = idx.data.guides[src(c)];
     const where = g ? `Commune absente de l'index du guide ${esc(g.title)}. Consultez les cartes du guide.` : "Commune absente des sources.";
-    return `<article class="card"><h2>${name}</h2><p class="warn">${where}</p>${g ? srcLink(src(c), 1, "Guide") : ""}${cpoaHtml(idx.data, "Secteur introuvable.")}</article>`;
+    return `<article class="card"><h2>${name}</h2><p class="warn">${where}</p>${issues}${g ? srcLink(src(c), 1, "Guide") : ""}${cpoaHtml(idx.data, "Secteur introuvable.")}</article>`;
   }
   const multi = c.parts.length > 1;
   const parts = c.parts
@@ -336,7 +345,7 @@ function communeHtml(c) {
   // but not which quartier goes to which.
   const unknownSplit = idx.data.guides[src(c)].link ? " La source ne dit pas lesquels : renseignez-vous auprès des établissements désignés." : "";
   const split = multi ? `<p class="info">Commune partagée entre plusieurs secteurs : le quartier décide.${unknownSplit}</p>` : "";
-  return `<article class="card"><h2>${name}</h2>${split}${streetHint}${parts}</article>`;
+  return `<article class="card"><h2>${name}</h2>${split}${issues}${streetHint}${parts}</article>`;
 }
 
 // Query of the results on screen, so a keystroke that does not change the

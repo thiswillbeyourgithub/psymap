@@ -147,3 +147,14 @@ def test_marchant_cmps(france: dict) -> None:
     assert arenes[0]["note"].startswith("Quartiers de Toulouse : Casselardit, Purpan, Lardenne, Barigoude,")
     assert "Le Mirail" in france["sectors"]["31G02"]["st"][0]["note"]
     assert france["sectors"]["31G07"]["st"][0]["n"] == "CMP La Grave - CHU"
+
+
+def test_toulouse_overlaps_are_issues(france: dict) -> None:
+    """The quartiers the Marchant leaflet lists under two sectors are issues
+    of france.jsonl, on Toulouse, citing the leaflet (shown on the Toulouse
+    card by the app and on its Markdown page)."""
+    overlaps = [i for i in france["issues"] if i["kind"] == "overlap"]
+    assert len(overlaps) == 5
+    assert all(i["insee"] == ["31555"] and i["src"][0][0] == "chgm-cmp" for i in overlaps)
+    # Every cited source is in the file, so the app can link it.
+    assert {key for i in france["issues"] for key, *_ in i["src"]} <= set(france["guides"])

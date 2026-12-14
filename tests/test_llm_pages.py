@@ -83,3 +83,18 @@ def test_source_link_adds_the_archived_copy() -> None:
     )
     del data["guides"]["75"]["archive"]
     assert source_link(data, "75", 12) == "[source : guide Paris 2021, page 12](https://x.test/g.pdf#page=12)"
+
+
+def test_issues_section() -> None:
+    """An issue is listed on the page of its commune with its source, and
+    not on the pages of its sectors (issues.place_issues)."""
+    from llm_pages import render_commune, render_secteur
+
+    data = {
+        "guides": {"chgm-cmp": {"name": "dépliant", "url": "https://x/d.pdf"}},
+        "sectors": {"31G04": {"d": "31", "g": "chgm-cmp", "page": 2, "att": "", "own": True, "shared": [], "st": []}},
+        "issues": [{"kind": "overlap", "d": "31", "insee": ["31555"], "codes": ["31G04"], "text": "Quartier X.", "src": [["chgm-cmp", 2, "Quartiers"]]}],
+    }
+    commune = {"d": "31", "name": "Toulouse", "insee": "31555", "cp": ["31000"], "parts": [], "streets": False}
+    assert "- Quartier X. [Quartiers : dépliant, page 2](https://x/d.pdf#page=2)" in render_commune(commune, [], data)
+    assert "Quartier X." not in render_secteur("31G04", data, [], [])

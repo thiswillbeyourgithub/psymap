@@ -34,7 +34,10 @@ The leaflet only lists the CMPs of Toulouse itself: the other communes of
 the sectors (31G02 reaches Boussens, 60 km away) have their own CMPs, not in
 the leaflet. Each CMP therefore carries the Toulouse quartiers it serves as
 its note, which also tells a Toulouse resident which of the 8 sectors ANAP
-gives for the commune is theirs (ANAP has no quartier information).
+gives for the commune is theirs (ANAP has no quartier information). Five
+quartiers are listed under two sectors (Guilheméry, Côte Pavée, Château de
+l'Hers, Fontaine Lestang, Saint-Étienne): the build turns them into issues
+shown on the Toulouse card (issues.area_overlaps, from Cmp.areas).
 """
 
 from __future__ import annotations
@@ -49,6 +52,9 @@ from pdf_sources import source_path
 
 # Department covered: the leaflet numbers the sectors "1" to "8".
 DEPT = "31"
+# INSEE code of Toulouse, the commune whose quartiers the leaflet lists
+# (issues.area_overlaps).
+TOULOUSE_INSEE = "31555"
 # Physical page of the CMP blocks.
 PAGE = 2
 
@@ -118,7 +124,8 @@ def parse_lines(lines: list[str]) -> list[Cmp]:
         quartiers of its own sector. E.g. ``Cmp(code="31G01", name="CMP
         Villa Albert", address="236, Route Seysses, 31100 Toulouse",
         phones=["05 61 43 45 15"], page=2, note="Quartiers de Toulouse :
-        Basso Cambo, St Simon, ...")``.
+        Basso Cambo, St Simon, ...", areas=["Basso Cambo", "St Simon",
+        ...])``.
 
     Raises
     ------
@@ -152,6 +159,9 @@ def parse_lines(lines: list[str]) -> list[Cmp]:
                     phones=[PHONE_RE.match(block[phone]).group(1)],
                     page=PAGE,
                     note=f"Quartiers de Toulouse : {quartiers}. Hors de Toulouse, l'établissement désigné indique le CMP du secteur.",
+                    # The leaflet separates the quartiers with ", " (none
+                    # has a comma in its name).
+                    areas=quartiers.split(", "),
                 )
             )
     codes = sorted(c.code for c in out)

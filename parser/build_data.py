@@ -148,6 +148,14 @@ stay small because the whole file is loaded by the browser:
       "streets": [
         # [label, commune index, qualifier, ranges, adult, child, index page]
         ["Abbé Groult rue", 14, "1-49", [[1, 1, 49]], "75G16", "75I07", 247]
+      ],
+      "issues": [                            # see issues.py
+        # discrepancies found at build time, shown on the cards of their
+        # communes (or of their sectors when they have no commune) and on
+        # the status page; "src" items are [key of "guides", page, what]
+        {"kind": "overlap", "d": "31", "insee": ["31555"],
+         "codes": ["31G04", "31G08"], "text": "Le quartier « Guilheméry » ...",
+         "src": [["chgm-cmp", 2, "Quartiers des CMP"]]}
       ]
     }
 
@@ -182,7 +190,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.14.0"
+__version__ = "0.15.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -204,7 +212,8 @@ from ghu_parser import GHU_GUIDE, ghu_guide_path, match_aliases, parse_ghu_guide
 from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS, ArreteRow, Cmp, cmp_structures, parse_annuaire, parse_arrete  # noqa: E402
 from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
 from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier  # noqa: E402
-from marchant_parser import DEPT as MARCHANT_DEPT, parse_marchant  # noqa: E402
+from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant  # noqa: E402
+from issues import area_overlaps  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
 from paths import ANAP_FILE, ANAP_MOVES_FILE, COMMUNES_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
@@ -1305,14 +1314,21 @@ def build() -> None:
         depts={REGNIER_DEPT},
         cmps=parse_regnier(open_pdf(source_path("ghr-cmp"))),
     )
+    marchant = parse_marchant(open_pdf(source_path("chgm-cmp")))
     add_cmps(
         sectors=sectors,
         codes=france_codes,
         guides=guides,
         key="chgm-cmp",
         depts={MARCHANT_DEPT},
-        cmps=parse_marchant(open_pdf(source_path("chgm-cmp"))),
+        cmps=marchant,
     )
+
+    # Discrepancies shown with the results and on the status page
+    # (issues.py). Expected: the 5 Toulouse quartiers the Marchant leaflet
+    # lists under two sectors.
+    issues = area_overlaps(cmps=marchant, key="chgm-cmp", insee=TOULOUSE_INSEE)
+    logger.info(f"{len(issues)} issues: {sorted({i['kind'] for i in issues})}")
 
     ghu = ensure_ghu_guide()
     if ghu is not None:
@@ -1346,6 +1362,12 @@ def build() -> None:
     local_guides = {record_source(r) for r in [*local_sectors.values(), *units, *cited] if r["d"] in local}
     france_sectors = {k: v for k, v in sectors.items() if k in france_codes}
     france_guides = {record_source(r) for r in [*france_sectors.values(), *cited] if r["d"] not in local}
+    # An issue goes to the file of its department, with the sources it cites
+    # (an IDF commune may cite the ANAP map, which data.jsonl lacks otherwise).
+    local_issues = [i for i in issues if i["d"] in local]
+    france_issues = [i for i in issues if i["d"] not in local]
+    local_guides |= {key for i in local_issues for key, *_ in i["src"]}
+    france_guides |= {key for i in france_issues for key, *_ in i["src"]}
     files = {
         OUT_FILE: {
             "generated": today,
@@ -1355,6 +1377,7 @@ def build() -> None:
             "units": units,
             "communes": table.entries[:n_local],
             "streets": streets,
+            "issues": local_issues,
         },
         FRANCE_FILE: {
             "generated": today,
@@ -1366,13 +1389,14 @@ def build() -> None:
             "units": [],
             "communes": table.entries[n_local:],
             "streets": [],
+            "issues": france_issues,
         },
     }
     for path, data in files.items():
         write_data(data, path)
         logger.info(
             f"wrote {path} ({path.stat().st_size // 1024} KiB): {len(data['sectors'])} sectors, {len(data['units'])} units, "
-            f"{len(data['communes'])} communes, {len(data['streets'])} streets"
+            f"{len(data['communes'])} communes, {len(data['streets'])} streets, {len(data['issues'])} issues"
         )
 
 

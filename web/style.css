@@ -338,6 +338,9 @@ a { color: var(--accent-text); }
 .src { display: block; font-size: 0.8rem; margin-top: 0.25rem; }
 .warn, .info { font-size: 0.88rem; padding: 0.4rem 0.55rem; border-radius: 0.4rem; margin: 0.3rem 0; }
 .warn { background: var(--warn-bg); color: var(--warn); }
+/* Issues (common.js issuesHtml): a list, each item with its source links. */
+.issues ul { margin: 0.2rem 0 0; padding-left: 1.1rem; }
+.issues li + li { margin-top: 0.3rem; }
 .info { background: var(--info-bg); }
 details summary { cursor: pointer; color: var(--accent-text); font-size: 0.88rem; margin: 0.4rem 0; }
 .sugg { margin: 0.3rem 0 0.5rem; font-size: 0.85rem; color: var(--muted); }

@@ -10,13 +10,17 @@ Psycom PDFs. It is JSON Lines, one record per line, each with a type `t`:
     {"t": "unit", "d": "95", "page": 55, "cat": "inter", "s": [...], "st": [...]}
     {"t": "commune", "d": "93", "name": "Saint-Denis", ...}
     {"t": "street", "r": ["Abbé Groult rue", 14, "1-49", [[1, 1, 49]], "75G16", "75I07", 247]}
+    {"t": "issue", "kind": "overlap", "d": "31", "insee": ["31555"], "text": "...", "src": [...]}
+
+Issues are the discrepancies found at build time (see issues.py), last in
+the file.
 
 web/france.jsonl (the departments from the ANAP map) has the same format;
 merge_data appends it to web/data.jsonl.
 
 Reading it back gives the dict documented in the header of build_data.py
 (`{"generated", "guides", "cpoa", "sectors", "units", "communes",
-"streets"}`), which
+"streets", "issues"}`), which
 is what the parsers' tests and the web app work with. Line order matters for
 one thing only: a street refers to its commune by index, i.e. by the rank of
 its line among the commune lines.
@@ -46,6 +50,9 @@ def _records(data: dict) -> Iterator[dict]:
         # Streets stay arrays (about 7000 of them, mostly Paris): repeating
         # their 7 keys on every line would double the file size.
         yield {"t": "street", "r": street}
+    # .get: a data dict built by a test may have no issues.
+    for issue in data.get("issues", []):
+        yield {"t": "issue", **issue}
 
 
 def write_data(data: dict, path: Path) -> None:
@@ -56,7 +63,7 @@ def write_data(data: dict, path: Path) -> None:
     ----------
     data : dict
         Dict with the keys generated, guides, cpoa, sectors, units,
-        communes, streets (see build_data.py).
+        communes, streets and optionally issues (see build_data.py).
     path : Path
         Output file, usually web/data.jsonl.
     """
@@ -78,7 +85,8 @@ def read_data(path: Path) -> dict:
     Returns
     -------
     dict
-        Same dict as given to write_data.
+        Same dict as given to write_data, with "issues" ([] when the file
+        has none).
 
     Examples
     --------
@@ -86,13 +94,14 @@ def read_data(path: Path) -> dict:
     >>> d = {"generated": "2026-12-02", "guides": {}, "cpoa": {},
     ...      "sectors": {"75G01": {"d": "75"}}, "units": [{"d": "75", "cat": "urg"}],
     ...      "communes": [{"name": "X"}],
-    ...      "streets": [["A rue", 0, "", [], "75G01", "75I01", 3]]}
+    ...      "streets": [["A rue", 0, "", [], "75G01", "75I01", 3]],
+    ...      "issues": [{"kind": "overlap", "d": "75", "text": "t", "src": [["75", 3, "x"]]}]}
     >>> p = Path(tempfile.mkdtemp()) / "d.jsonl"
     >>> write_data(d, p)
     >>> read_data(p) == d
     True
     """
-    data: dict = {"sectors": {}, "units": [], "communes": [], "streets": []}
+    data: dict = {"sectors": {}, "units": [], "communes": [], "streets": [], "issues": []}
     for line in path.read_text(encoding="utf-8").splitlines():
         if not line:
             continue
@@ -108,6 +117,8 @@ def read_data(path: Path) -> dict:
             data["communes"].append(rec)
         elif kind == "street":
             data["streets"].append(rec["r"])
+        elif kind == "issue":
+            data["issues"].append(rec)
         else:
             raise ValueError(f"unknown record type {kind!r} in {path}")
     return data
@@ -135,12 +146,12 @@ def merge_data(base: dict, extra: dict) -> dict:
     Examples
     --------
     >>> a = {"generated": "d", "guides": {"75": {}}, "cpoa": {}, "sectors": {"75G01": {}},
-    ...      "units": [], "communes": [{"name": "A"}], "streets": [["r", 0]]}
+    ...      "units": [], "communes": [{"name": "A"}], "streets": [["r", 0]], "issues": [{"d": "75"}]}
     >>> b = {"generated": "d", "guides": {"anap": {}}, "cpoa": None, "sectors": {"01G01": {}},
-    ...      "units": [], "communes": [{"name": "B"}], "streets": []}
+    ...      "units": [], "communes": [{"name": "B"}], "streets": [], "issues": [{"d": "31"}]}
     >>> m = merge_data(a, b)
-    >>> sorted(m["guides"]), [c["name"] for c in m["communes"]], m["streets"]
-    (['75', 'anap'], ['A', 'B'], [['r', 0]])
+    >>> sorted(m["guides"]), [c["name"] for c in m["communes"]], m["streets"], m["issues"]
+    (['75', 'anap'], ['A', 'B'], [['r', 0]], [{'d': '75'}, {'d': '31'}])
     """
     return {
         **base,
@@ -149,4 +160,5 @@ def merge_data(base: dict, extra: dict) -> dict:
         "units": base["units"] + extra["units"],
         "communes": base["communes"] + extra["communes"],
         "streets": base["streets"] + extra["streets"],
+        "issues": base.get("issues", []) + extra.get("issues", []),
     }

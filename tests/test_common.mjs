@@ -8,7 +8,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, adaptiveDebounce,
-  holder, unitCode, sectorKind, unitKinds, unitLabel, src, sourceLink, mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
+  holder, unitCode, sectorKind, unitKinds, unitLabel, src, sourceLink, placeIssues, issuesHtml, mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
 } from "../web/common.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
@@ -295,13 +295,42 @@ test("sourceLink fills the link template of a source without PDF", () => {
 });
 
 test("mergeData appends the extra records and keeps the base meta", () => {
-  const base = { version: 1, guides: { 75: {} }, sectors: { "75G01": {} }, units: [1], communes: [{ insee: "75101" }], streets: [[0]] };
-  const extra = { version: 2, guides: { anap: {} }, sectors: { "01G01": {} }, units: [], communes: [{ insee: "01001" }], streets: [] };
+  const base = { version: 1, guides: { 75: {} }, sectors: { "75G01": {} }, units: [1], communes: [{ insee: "75101" }], streets: [[0]], issues: [{ d: "75" }] };
+  const extra = { version: 2, guides: { anap: {} }, sectors: { "01G01": {} }, units: [], communes: [{ insee: "01001" }], streets: [], issues: [{ d: "31" }] };
   const m = mergeData(base, extra);
   assert.equal(m.version, 1);
   assert.deepEqual(Object.keys(m.guides), ["75", "anap"]);
   assert.deepEqual(Object.keys(m.sectors), ["75G01", "01G01"]);
   assert.deepEqual(m.communes.map((c) => c.insee), ["75101", "01001"]);
   assert.deepEqual(m.streets, [[0]]);
+  assert.deepEqual(m.issues, [{ d: "75" }, { d: "31" }]);
   assert.deepEqual(base.communes.length, 1);
+});
+
+test("placeIssues: an issue with communes goes to them, one without to its sectors", () => {
+  const onCommune = { d: "31", insee: ["31555"], codes: ["31G04"] };
+  const onSector = { d: "62", codes: ["62I08"] };
+  const d = { issues: [onCommune, onSector] };
+  assert.deepEqual(placeIssues(d, { insee: "31555" }), [onCommune]);
+  assert.deepEqual(placeIssues(d, { code: "31G04" }), []);
+  assert.deepEqual(placeIssues(d, { code: "62I08" }), [onSector]);
+});
+
+test("issuesHtml lists each issue, escaped, with its source links", () => {
+  const d = { guides: { "chgm-cmp": { name: "dépliant", url: "https://x.test/d.pdf" } } };
+  const html = issuesHtml(d, [{ text: "Quartier <X>.", src: [["chgm-cmp", 2, "Quartiers des CMP"]] }]);
+  assert.match(html, /^<div class="warn issues">/);
+  assert.match(html, /<li>Quartier &lt;X&gt;\.<span class="src"><a href="https:\/\/x\.test\/d\.pdf#page=2"/);
+  assert.equal(issuesHtml(d, []), "");
+});
+
+test("zoneData idf keeps the Île-de-France issues and the sources they cite", () => {
+  const d = {
+    ...data,
+    guides: { ...data.guides, anap: {}, "chgm-cmp": {} },
+    issues: [{ d: "93", src: [["anap", "93048", "x"]] }, { d: "31", src: [["chgm-cmp", 2, "x"]] }],
+  };
+  const idf = zoneData(d, "idf");
+  assert.deepEqual(idf.issues, [d.issues[0]]);
+  assert.ok(idf.guides.anap && !idf.guides["chgm-cmp"]);
 });

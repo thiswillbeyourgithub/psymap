@@ -39,6 +39,8 @@ from __future__ import annotations
 from collections import defaultdict
 from urllib.parse import quote
 
+from issues import place_issues
+
 # Departments whose data does not come from a Psycom guide (see
 # hdf_parser.HDF_DEPTS), flagged as experimental like in the app's zone
 # selector. Passed in by the caller rather than imported, so this module
@@ -365,6 +367,36 @@ def unit_md(u: dict, data: dict) -> str:
     return structure_md(u["st"][0]) + "\n  " + " ; ".join(extra)
 
 
+def issues_md(data: dict, issues: list[dict]) -> list[str]:
+    """
+    Section listing some issues with their sources.
+
+    Mirrors issuesHtml of web/common.js (same heading, one item per issue
+    followed by its source links).
+
+    Parameters
+    ----------
+    data : dict
+        The data dict.
+    issues : list[dict]
+        From issues.place_issues.
+
+    Returns
+    -------
+    list[str]
+        Lines, [] for no issue, e.g. ["## Sources en désaccord ou
+        imprécises", "", "- Le quartier « Guilheméry » ... [Quartiers des
+        CMP : ..., page 2](...)", ""].
+    """
+    if not issues:
+        return []
+    lines = ["## Sources en désaccord ou imprécises", ""]
+    for i in issues:
+        links = " ; ".join(source_link(data, key, page, what) for key, page, what in i["src"])
+        lines.append(f"- {i['text']} {links}")
+    return [*lines, ""]
+
+
 def render_commune(c: dict, streets: list[list], data: dict) -> str:
     """
     Page of a commune: its sectors, and its street table if it has one.
@@ -388,6 +420,7 @@ def render_commune(c: dict, streets: list[list], data: dict) -> str:
     if c.get("alias"):
         lines.append(f"Aussi appelée : {', '.join(c['alias'])}.")
     lines += ["", CAVEAT, ""]
+    lines += issues_md(data, place_issues(issues=data.get("issues", []), insee=c["insee"]))
     if c["parts"]:
         lines += ["## Secteurs", ""]
         for p in c["parts"]:
@@ -459,6 +492,7 @@ def render_secteur(code: str, data: dict, communes: list[str], units: list[dict]
     if not s["own"]:
         lines.append("Pas de page propre dans le guide : coordonnées tirées d'une liste intersectorielle.")
     lines.append("")
+    lines += issues_md(data, place_issues(issues=data.get("issues", []), code=code))
     if units:
         lines += ["## Autres structures desservant ce secteur", ""]
         lines += [unit_md(u, data) for u in units]
