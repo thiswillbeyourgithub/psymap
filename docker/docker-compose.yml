@@ -1,0 +1,93 @@
+# psymap served by its own hardened Caddy container (written with Claude
+# Code, after neurarium/docker/docker-compose.yml).
+#
+# The site is static: Caddy only serves files. What it serves is the
+# published site folder ../site, i.e. a copy of web/ plus the files written
+# by `parser/build_data.py generate --out ../site` (site-config.js,
+# changelog.json, llms.txt, md/, ...; see the README, "Installation et mise
+# en ligne"). deploy.sh rsyncs that folder to ~/docker/psymap/site on the
+# author's VPS, next to this docker/ folder (~/docker/psymap/docker), then
+# runs `docker compose build --pull` and `up -d` here.
+#
+# Usage, from this folder:  docker compose up -d --build
+# then put any TLS reverse proxy in front of 127.0.0.1:8559, e.g. in Caddy:
+#   psymap.example.org {
+#       reverse_proxy localhost:8559
+#   }
+#
+# No .env and no environment: the only settings (umami analytics, version)
+# are written into site-config.js at deploy time by `generate`.
+
+# Project name set explicitly: compose otherwise names a project after the
+# folder of its compose file, `docker`, shared with the author's other
+# projects on the same host, and two projects with the same name and a
+# service of the same name replace each other's container.
+name: psymap
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: psymap:local
+    # Stable name for `docker logs psymap` / `docker inspect psymap`
+    # (deploy.sh checks its state after an update).
+    container_name: psymap
+    restart: unless-stopped
+
+    # ── Hardening (same posture as neurarium) ──────────────────────────
+    # Non-root (UID 1000, the owner of the files on the VPS), every
+    # capability dropped, no privilege escalation, read-only root
+    # filesystem: a compromised Caddy can neither write to the image nor to
+    # the site (mounted :ro). Port 8559 is unprivileged, so no capability is
+    # needed (see the setcap note in Dockerfile).
+    user: "1000:1000"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      # Caddy wants a few writable paths even when only serving files.
+      # Size-capped, since tmpfs is RAM: an uncapped one could be filled to
+      # exhaust the host memory. Owned by UID 1000 for the non-root process.
+      - /tmp:mode=1777,size=16m
+      - /data:uid=1000,gid=1000,mode=0700,size=16m
+      - /config:uid=1000,gid=1000,mode=0700,size=4m
+    # Resource ceilings against a denial of service: a static-file Caddy
+    # needs little CPU and memory, and a handful of processes (pids counts
+    # threads too; Caddy runs on a few dozen).
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 128M
+          pids: 128
+    # Keep this container's pages out of swap.
+    mem_swappiness: 0
+    # A container can be "running" while Caddy answers nothing (a broken
+    # Caddyfile, a missing ../site), so ask for a real file. busybox wget
+    # ships with the alpine image; manifest.webmanifest is small and always
+    # present (and not rewritten to Markdown for wget's User-Agent, unlike /).
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8559/manifest.webmanifest"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+    # Rotate the container's stdout log (Caddy's startup and error lines;
+    # there is no access log) so it cannot fill the disk.
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+    volumes:
+      # The published site folder only, read-only, never the repo: docker/,
+      # .git, .env and the parser stay out of the web root.
+      - ../site:/srv:ro
+
+    # Bound to loopback only: the TLS reverse proxy on the host forwards to
+    # it (the VPS caddy runs with network_mode: host, so localhost:8559).
+    ports:
+      - "127.0.0.1:8559:8559"

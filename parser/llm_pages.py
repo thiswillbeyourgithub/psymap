@@ -29,7 +29,7 @@ from memory, and deploy.sh writes them with `build_data.py generate --out`
 into the staging copy of web/ it sends (like site-config.js), so
 the repo holds no generated file and .gitignore needs no new entry. How the
 public site points agents at them (Accept: text/markdown, agent
-User-Agents, Markdown 404) is in docs/caddy-agents.caddy.
+User-Agents, Markdown 404) is in docker/Caddyfile.
 
 Written with Claude Code.
 """

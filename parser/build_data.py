@@ -212,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.21.1"
+__version__ = "0.21.2"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -494,7 +494,7 @@ def csp_policy(analytics_origin: str = "") -> str:
         and fonts and images data: URLs only for the ?debug=1 console
         (eruda injects <style> tags and a data: icon font); the app itself
         sets no inline style. frame-ancestors is ignored in a <meta>: it
-        belongs to the server headers (docs/caddy-agents.caddy).
+        belongs to the server headers (docker/Caddyfile).
     """
     extra = f" {analytics_origin}" if analytics_origin else ""
     return "; ".join(

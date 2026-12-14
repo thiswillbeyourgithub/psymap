@@ -1,0 +1,5 @@
+# The build context is this docker/ folder and the Dockerfile only COPYs the
+# Caddyfile: deny everything else, so that a .env or any stray file dropped
+# here later never ends up in the image (fails closed).
+*
+!Caddyfile
