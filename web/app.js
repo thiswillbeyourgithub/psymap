@@ -17,6 +17,7 @@ import {
   esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, sourcesText, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
   loadData, LOAD_ERROR, showError, initPage, adaptiveDebounce, SITE,
   RECENT_KEY, pruneRecent, addRecent, debugMode, formatLogs,
+  compareVersions, unseenVersions, takeSeenVersion, changelogHtml,
 } from "./common.js";
 
 const GEOCODER = "https://data.geopf.fr/geocodage/search";
@@ -775,6 +776,37 @@ document.addEventListener("change", (e) => {
 });
 $("#geo").addEventListener("click", geocode);
 $("#about-btn").addEventListener("click", () => $("#about").showModal());
+// "Nouveautés" (common.js, changelog.json): opened once after an update
+// with the releases this browser has not run yet, and from About with every
+// release. changelog.json is fetched only then, not on every visit.
+async function showReleases(title, pick) {
+  const resp = await fetch("changelog.json");
+  if (!resp.ok) throw new Error(`changelog.json: HTTP ${resp.status}`);
+  const releases = pick(await resp.json());
+  if (!releases.length) return;
+  $("#whats-new-title").textContent = title;
+  $("#whats-new-list").innerHTML = changelogHtml(releases);
+  $("#whats-new").showModal();
+}
+$("#whats-new-btn").addEventListener("click", () => {
+  $("#about").close();
+  showReleases("Historique des versions", (all) => all).catch((err) => {
+    console.warn("changelog", err);
+    showError("Impossible de charger l'historique des versions. Vérifiez votre connexion.");
+  });
+});
+{
+  const current = globalThis.PSYMAP_CONFIG?.version;
+  const seen = takeSeenVersion(current);
+  if (seen && current && compareVersions(current, seen) > 0) {
+    const pick = (all) => {
+      const fresh = unseenVersions(all.map((r) => r.version), seen, current);
+      return all.filter((r) => fresh.includes(r.version));
+    };
+    // Not worth a red banner: the visitor did not ask for these notes.
+    showReleases("Nouveautés depuis votre dernière visite", pick).catch((err) => console.warn("changelog", err));
+  }
+}
 // "Copier les journaux" (About): console entries recorded by logger.js, the
 // searched address hidden unless the user opened the page with ?debug=1.
 if (debugMode()) {

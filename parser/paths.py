@@ -28,6 +28,9 @@ BAN_FILE : Path
     fetch-ban`).
 WEB_DIR : Path
     The static web app, served or published as is.
+CHANGELOG_DIR : Path
+    Release notes, one docs/changelog/<version>/fr.md per version
+    (changelog.py), served as changelog.json.
 OUT_FILE : Path
     The generated data file of the web app (see datafile.py).
 FRANCE_FILE : Path
@@ -44,5 +47,6 @@ ANAP_FILE = ROOT / "data" / "anap-zones.csv"
 ANAP_MOVES_FILE = ROOT / "data" / "anap-insee-moves.csv"
 BAN_FILE = ROOT / "data" / "ban-voies.csv"
 WEB_DIR = ROOT / "web"
+CHANGELOG_DIR = ROOT / "docs" / "changelog"
 OUT_FILE = WEB_DIR / "data.jsonl"
 FRANCE_FILE = WEB_DIR / "france.jsonl"

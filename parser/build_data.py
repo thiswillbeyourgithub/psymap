@@ -28,12 +28,13 @@ Commands::
     uv run parser/build_data.py fetch-ban         # refresh the BAN extract (ban.py)
     uv run parser/build_data.py check-sources     # every PDF still online (url and archive), same file
     uv run parser/build_data.py site-config       # print site-config.js (analytics)
-    uv run parser/build_data.py generate --out D  # write site-config.js, llms.txt, md/ (and pages, see CSP) into D
+    uv run parser/build_data.py generate --out D  # write site-config.js, changelog.json, llms.txt, md/ (and pages, see CSP) into D
 
 The Markdown pages for AI assistants (llm_pages.py) are generated from
 web/data.jsonl and web/france.jsonl: `serve` answers them from memory, deploy.sh writes them with
 `generate --out` into a staging copy of web/, so neither they nor site-config.js are ever
-files in web/.
+files in web/. Same for changelog.json, the release notes of docs/changelog/
+(changelog.py) shown in the "Nouveautés" window.
 
 Content-Security-Policy: every page carries it in a <meta> (csp_policy).
 The tracked pages allow no analytics server; with PSYMAP_UMAMI_URL set,
@@ -211,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.20.1"
+__version__ = "0.21.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -222,6 +223,7 @@ from datafile import merge_data, read_data, write_data  # noqa: E402
 from anap_parser import ANAP_SOURCE, SOURCE_KEYS, add_anap, read_moves, read_rows  # noqa: E402
 from departments import DEPT_NAMES  # noqa: E402
 from llm_pages import render_pages  # noqa: E402
+from changelog import load_changelog  # noqa: E402
 from communes import match_commune, normalize_name, parse_qualifier, split_part  # noqa: E402
 from index_parser import IndexRow, parse_index  # noqa: E402
 from pdf_fonts import open_pdf  # noqa: E402
@@ -238,9 +240,10 @@ from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
-from paths import ANAP_FILE, ANAP_MOVES_FILE, BAN_FILE, COMMUNES_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
+from paths import ANAP_FILE, ANAP_MOVES_FILE, BAN_FILE, CHANGELOG_DIR, COMMUNES_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
 SITE_CONFIG_NAME = "site-config.js"
+CHANGELOG_NAME = "changelog.json"
 
 # Accepted values of the umami variables (same rules as the author's other
 # projects). The value ends up inside a <script> tag of every page, so
@@ -1691,6 +1694,7 @@ def generated_files() -> dict[str, tuple[str, bytes]]:
     dict[str, tuple[str, bytes]]
         Path relative to the site root -> (Content-Type, body), e.g.
         {"site-config.js": ("text/javascript; charset=utf-8", b"..."),
+        "changelog.json": ("application/json", b"[...]"),
         "llms.txt": ("text/markdown; charset=utf-8", b"..."), ...}. With
         analytics on, also the CSP_PAGES with the umami origin added to
         their Content-Security-Policy, replacing the copies of web/.
@@ -1698,9 +1702,15 @@ def generated_files() -> dict[str, tuple[str, bytes]]:
     Raises
     ------
     click.ClickException
-        From umami_config, for a malformed or half analytics setup.
+        From umami_config, for a malformed or half analytics setup, or for
+        a malformed docs/changelog/ file.
     """
     files = {SITE_CONFIG_NAME: ("text/javascript; charset=utf-8", site_config_js().encode("utf-8"))}
+    try:
+        releases = load_changelog(CHANGELOG_DIR)
+    except ValueError as e:
+        raise click.ClickException(str(e)) from None
+    files[CHANGELOG_NAME] = ("application/json", json.dumps(releases, ensure_ascii=False).encode("utf-8"))
     origin = analytics_origin()
     if origin:
         policy = csp_policy(origin)
@@ -1715,7 +1725,7 @@ def generated_files() -> dict[str, tuple[str, bytes]]:
 @cli.command("generate")
 @click.option("--out", "out_dir", required=True, type=click.Path(file_okay=False, path_type=Path), help="Folder to write into (not web/), published together with web/.")
 def generate_cmd(out_dir: Path) -> None:
-    """Write site-config.js, llms.txt, md/ and, with analytics, the pages with their CSP into a folder."""
+    """Write site-config.js, changelog.json, llms.txt, md/ and, with analytics, the pages with their CSP into a folder."""
     if out_dir.resolve() == WEB_DIR.resolve():
         # Deploy-time output: written into web/ the files would show up as
         # untracked (or modified, for the pages) in git.

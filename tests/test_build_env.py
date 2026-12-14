@@ -366,7 +366,12 @@ def no_markdown(monkeypatch: pytest.MonkeyPatch) -> None:
 def test_generated_files_without_analytics(monkeypatch: pytest.MonkeyPatch, no_markdown) -> None:
     """No analytics: the pages of web/ are served as they are."""
     site_config(monkeypatch)
-    assert set(build_data.generated_files()) == {"site-config.js", "llms.txt"}
+    files = build_data.generated_files()
+    assert set(files) == {"site-config.js", "changelog.json", "llms.txt"}
+    # The release notes of the "Nouveautés" window, newest first.
+    ctype, body = files["changelog.json"]
+    assert ctype == "application/json"
+    assert json.loads(body)[0]["version"] == build_data.__version__
 
 
 def test_generated_files_add_the_umami_origin(monkeypatch: pytest.MonkeyPatch, no_markdown) -> None:

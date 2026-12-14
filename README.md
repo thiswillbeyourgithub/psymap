@@ -249,7 +249,7 @@ print(beauvais["parts"][0]["a"], beauvais["parts"][0]["c"])  # 60G01 60I02
 
 Les données et les PDF ne sont **pas versionnés** (les PDF appartiennent à leurs éditeurs) : voir [Démarrage rapide](#démarrage-rapide). `download` les met dans `data/psycom-guides-sante-mentale/`, qui sert de copie locale. Si un éditeur retire un PDF, sa copie archivée (clé `archive` de `GUIDES` dans `parser/build_data.py` et de `parser/pdf_sources.py`) est le même fichier : il suffit de la mettre comme `url`. Le script se lance aussi sans installation grâce à son en-tête PEP 723 : `uv run parser/build_data.py serve`.
 
-Pour mettre le site en ligne : lancez `build`, puis copiez le dossier `web/` sur n'importe quel hébergement statique, puis lancez `generate --out` sur ce dossier publié : il y ajoute `site-config.js`, les pages Markdown (voir [Assistants IA](#assistants-ia)) et, avec la mesure d'audience, les pages HTML dont la politique de sécurité autorise le serveur umami. `generate` refuse d'écrire dans `web/`. Le site ne fonctionne pas ouvert en `file://`.
+Pour mettre le site en ligne : lancez `build`, puis copiez le dossier `web/` sur n'importe quel hébergement statique, puis lancez `generate --out` sur ce dossier publié : il y ajoute `site-config.js`, `changelog.json` (notes de version), les pages Markdown (voir [Assistants IA](#assistants-ia)) et, avec la mesure d'audience, les pages HTML dont la politique de sécurité autorise le serveur umami. `generate` refuse d'écrire dans `web/`. Le site ne fonctionne pas ouvert en `file://`.
 
 Chaque page HTML porte sa politique de sécurité du contenu (CSP) dans une balise `<meta http-equiv="Content-Security-Policy">` : seuls les scripts du site (et celui d'umami s'il est activé) s'exécutent, aucun code JavaScript n'est écrit dans le HTML, et les seules requêtes vers l'extérieur vont au géocodeur de l'IGN (`https://data.geopf.fr`) et à umami. Les en-têtes HTTP à ajouter côté serveur (`frame-ancestors`, `nosniff`...) sont dans `docs/caddy-agents.caddy`.
 
@@ -264,7 +264,7 @@ python parser/build_data.py fetch-communes   # met à jour la copie locale des c
 python parser/build_data.py fetch-ban        # extrait les voies de Paris, Saint-Denis et Montreuil de la Base Adresse Nationale dans data/ban-voies.csv
 python parser/build_data.py check-sources    # vérifie que chaque PDF est toujours en ligne, à son adresse et dans la Wayback Machine, et que c'est le même fichier
 python parser/build_data.py site-config      # affiche site-config.js (mesure d'audience)
-python parser/build_data.py generate --out D # écrit site-config.js, llms.txt, md/ et, avec umami, les pages avec leur CSP dans D
+python parser/build_data.py generate --out D # écrit site-config.js, changelog.json, llms.txt, md/ et, avec umami, les pages avec leur CSP dans D
 uv run parser/fetch_anap.py                  # extrait la carte ANAP dans data/anap-zones.csv (à lancer à chaque mise à jour de la carte)
 ```
 
@@ -336,6 +336,8 @@ Chaque téléchargement met à jour `data/geo-api-communes.json`, versionné : u
 <summary>Version et format des données</summary>
 
 Le numéro de version, affiché dans la barre du haut, est défini à un seul endroit : `__version__` dans `parser/build_data.py`. Il passe par `site-config.js` (`window.PSYMAP_CONFIG.version`) : changer de version demande seulement de relancer `serve` ou de regénérer `site-config.js`.
+
+Chaque version a ses notes de version en français dans `docs/changelog/<version>/fr.md` (format décrit dans `parser/changelog.py`), et `tests/test_changelog.py` échoue si la version courante n'en a pas. `serve` et `generate` les servent sous `changelog.json` : après une mise à jour, la fenêtre « Nouveautés » montre les versions que ce navigateur n'a pas encore vues (la dernière version vue est gardée dans le `localStorage`, rien n'est montré à la première visite), et « À propos » donne l'historique complet.
 
 Le format de `web/data.jsonl` (une ligne par secteur, structure hors secteur, commune ou rue) est décrit dans `parser/datafile.py`, et le contenu de chaque champ dans l'en-tête de `parser/build_data.py`.
 

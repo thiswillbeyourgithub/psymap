@@ -9,6 +9,7 @@ import { readFileSync } from "node:fs";
 import {
   esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, showError, LOAD_ERROR, parseConfigVersion, isNewDeploy, watchForUpdates, UPDATE_CHECK_MS, debugMode, formatLogs, REDACTED, adaptiveDebounce,
   holder, unitCode, sectorKind, unitKinds, unitLabel, src, sourceLink, placeIssues, issuesHtml, issueText, tierBadge, tierHtml, mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
+  parseVersion, compareVersions, unseenVersions, takeSeenVersion, changelogHtml, CHANGELOG_SEEN_KEY,
 } from "../web/common.js";
 import { statusHtml } from "../web/status.js";
 import "../web/logger.js";
@@ -510,4 +511,48 @@ test("formatLogs hides the searched address outside debug mode only", () => {
   assert.match(shown, /Page : https:\/\/h\/index.html\?x=1#q=12%20rue%20X%2075015/);
   assert.match(shown, /no match for 12 rue X 75015/);
   assert.match(formatLogs([], { userAgent: "UA", href: "https://h/", debug: false }), /^psymap v\?\n[\s\S]*0 entrée\(s\) :$/);
+});
+
+test("compareVersions sorts numerically, unreadable first", () => {
+  assert.deepEqual(parseVersion(" 0.10.2 "), [0, 10, 2]);
+  assert.equal(parseVersion("v1"), null);
+  assert.equal(compareVersions("0.10.0", "0.9.0"), 1);
+  assert.equal(compareVersions("0.9.0", "0.10.0"), -1);
+  assert.equal(compareVersions("1.0.0", "1.0.0"), 0);
+  assert.equal(compareVersions("junk", "0.0.1"), -1);
+});
+
+test("unseenVersions: the releases after the last one seen, none on a first visit", () => {
+  const all = ["0.21.0", "0.20.0", "0.19.0", "0.10.0"];
+  assert.deepEqual(unseenVersions(all, "0.19.0", "0.21.0"), ["0.21.0", "0.20.0"]);
+  assert.deepEqual(unseenVersions(all, null, "0.21.0"), []);
+  assert.deepEqual(unseenVersions(all, "0.21.0", "0.21.0"), []);
+  // Notes of a version newer than the page (a page older than its
+  // changelog.json) are not announced yet.
+  assert.deepEqual(unseenVersions(all, "0.19.0", "0.20.0"), ["0.20.0"]);
+  assert.deepEqual(unseenVersions(all, "0.9.0", "0.10.0"), ["0.10.0"]);
+});
+
+test("takeSeenVersion returns the previous version and records the current one", () => {
+  const store = new Map();
+  const storage = { localStorage: { getItem: (k) => store.get(k) ?? null, setItem: (k, v) => store.set(k, v) } };
+  assert.equal(takeSeenVersion("0.20.0", storage), null);
+  assert.equal(store.get(CHANGELOG_SEEN_KEY), "0.20.0");
+  assert.equal(takeSeenVersion("0.21.0", storage), "0.20.0");
+  assert.equal(takeSeenVersion(undefined, storage), "0.21.0");
+  assert.equal(store.get(CHANGELOG_SEEN_KEY), "0.21.0", "no version: nothing recorded");
+  // Storage disabled: behaves as a first visit. With cookies blocked even
+  // reading window.localStorage throws (this used to escape, as the
+  // property was read in a default parameter, outside the try).
+  const broken = { localStorage: { getItem: () => { throw new Error("SecurityError"); }, setItem: () => {} } };
+  assert.equal(takeSeenVersion("0.21.0", broken), null);
+  const blocked = { get localStorage() { throw new Error("SecurityError"); } };
+  assert.equal(takeSeenVersion("0.21.0", blocked), null);
+  assert.equal(takeSeenVersion("0.21.0", {}), null);
+});
+
+test("changelogHtml escapes every text", () => {
+  const html = changelogHtml([{ version: "0.21.0", date: "2026-12-14", sections: [{ title: "Nouveautés", items: ["<b>x</b> & y"] }] }]);
+  assert.equal(html, '<section class="release"><h3>Version 0.21.0 <span class="small">(14/12/2026)</span></h3><h4>Nouveautés</h4><ul><li>&lt;b&gt;x&lt;/b&gt; &amp; y</li></ul></section>');
+  assert.equal(changelogHtml([]), "");
 });

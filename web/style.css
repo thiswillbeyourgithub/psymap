@@ -170,6 +170,10 @@ dialog {
 dialog::backdrop { background: rgba(0, 0, 0, 0.5); }
 dialog h2 { margin-top: 0; font-size: 1.15rem; }
 dialog .close { float: right; }
+/* "Nouveautés" window: one block per release, newest first. */
+.release h3 { font-size: 1rem; margin: 1rem 0 0.3rem; }
+.release h4 { font-size: 0.9rem; margin: 0.5rem 0 0.2rem; color: var(--muted); }
+.release ul { margin: 0; padding-left: 1.2rem; }
 .bar { display: flex; gap: 0.3rem; }
 /* Elements with their own display (flex bars) must still obey [hidden]. */
 [hidden] { display: none !important; }
