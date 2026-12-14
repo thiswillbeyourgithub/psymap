@@ -190,7 +190,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.15.0"
+__version__ = "0.16.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -213,7 +213,7 @@ from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS,
 from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
 from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier  # noqa: E402
 from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant  # noqa: E402
-from issues import area_overlaps  # noqa: E402
+from issues import anap_mismatches, area_overlaps, cmp_gaps  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
 from paths import ANAP_FILE, ANAP_MOVES_FILE, COMMUNES_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
@@ -1130,7 +1130,7 @@ def add_hdf(*, table: CommuneTable, sectors: dict[str, dict], guides: dict[str, 
 
 def add_cmps(
     *, sectors: dict[str, dict], codes: set[str], guides: dict[str, dict], key: str, depts: set[str], cmps: list[Cmp]
-) -> None:
+) -> list[dict]:
     """
     Give the ANAP sectors of some departments the CMPs of a regional
     document: the F2RSM annuaire for the Nord, the Pas-de-Calais and the
@@ -1165,6 +1165,12 @@ def add_cmps(
         Departments whose ANAP sectors take their CMPs from the document.
     cmps : list[Cmp]
         CMPs read from the document, in page order.
+
+    Returns
+    -------
+    list[dict]
+        Issues for the gaps between the document and the map
+        (issues.cmp_gaps): sectors without CMP, CMPs of unknown sectors.
     """
     guides[key] = guide_entry(key)
     by_code: dict[str, list[Cmp]] = {}
@@ -1182,10 +1188,14 @@ def add_cmps(
     # hospitals (35G01, 35G02, 35G11, 35I01); the Marchant leaflet only has
     # the adult sectors (31I01-31I03 stay without CMP).
     without = [c for c in targets if c not in by_code]
-    orphans = sorted(set(by_code) - set(targets))
+    orphans = [c for c in cmps if c.code not in targets]
     logger.info(f"{key} {sorted(depts)}: CMPs for {len(targets) - len(without)} of {len(targets)} ANAP sectors")
     if without or orphans:
-        logger.warning(f"{key} {sorted(depts)}: ANAP sectors without CMP {without}, CMPs of sectors unknown to ANAP {orphans}")
+        logger.warning(
+            f"{key} {sorted(depts)}: ANAP sectors without CMP {without}, "
+            f"CMPs of sectors unknown to ANAP {sorted({c.code for c in orphans})}"
+        )
+    return cmp_gaps(key=key, guides=guides, sectors=sectors, without=without, orphans=orphans)
 
 
 def record_source(record: dict) -> str:
@@ -1289,16 +1299,21 @@ def build() -> None:
     # streets). The CSV is checked like a PDF: a new extraction must be
     # reviewed before use.
     check_pdf(path=ANAP_FILE, expected=ANAP_SOURCE["sha256"], label="ANAP")
+    local = {*GUIDES, *HDF_DEPTS}
+    anap_rows = read_rows(ANAP_FILE)
+    anap_moves = read_moves(ANAP_MOVES_FILE)
     france_codes = add_anap(
         entries=table.entries,
         sectors=sectors,
         guides=guides,
-        skip={*GUIDES, *HDF_DEPTS},
-        rows=read_rows(ANAP_FILE),
-        moves=read_moves(ANAP_MOVES_FILE),
+        skip=local,
+        rows=anap_rows,
+        moves=anap_moves,
     )
-    # The CMPs of some ANAP sectors, from regional documents (add_cmps).
-    add_cmps(
+    # The CMPs of some ANAP sectors, from regional documents (add_cmps),
+    # whose gaps with the map are the first issues: discrepancies shown with
+    # the results and on the status page (issues.py).
+    issues = add_cmps(
         sectors=sectors,
         codes=france_codes,
         guides=guides,
@@ -1306,7 +1321,7 @@ def build() -> None:
         depts=set(CMP_ONLY_DEPTS),
         cmps=parse_annuaire(open_pdf(source_path("f2rsm-cmp")), set(CMP_ONLY_DEPTS)),
     )
-    add_cmps(
+    issues += add_cmps(
         sectors=sectors,
         codes=france_codes,
         guides=guides,
@@ -1315,7 +1330,7 @@ def build() -> None:
         cmps=parse_regnier(open_pdf(source_path("ghr-cmp"))),
     )
     marchant = parse_marchant(open_pdf(source_path("chgm-cmp")))
-    add_cmps(
+    issues += add_cmps(
         sectors=sectors,
         codes=france_codes,
         guides=guides,
@@ -1323,12 +1338,15 @@ def build() -> None:
         depts={MARCHANT_DEPT},
         cmps=marchant,
     )
-
-    # Discrepancies shown with the results and on the status page
-    # (issues.py). Expected: the 5 Toulouse quartiers the Marchant leaflet
-    # lists under two sectors.
-    issues = area_overlaps(cmps=marchant, key="chgm-cmp", insee=TOULOUSE_INSEE)
-    logger.info(f"{len(issues)} issues: {sorted({i['kind'] for i in issues})}")
+    # The 5 Toulouse quartiers the Marchant leaflet lists under two sectors.
+    issues += area_overlaps(cmps=marchant, key="chgm-cmp", insee=TOULOUSE_INSEE)
+    # The communes of the departments with a better source whose ANAP rows
+    # disagree with it (a few dozen in the Yvelines, Essonne...).
+    issues += anap_mismatches(
+        entries=table.entries, streets=streets, rows=anap_rows, moves=anap_moves, depts=local, guides=guides
+    )
+    counts = {k: sum(1 for i in issues if i["kind"] == k) for k in sorted({i["kind"] for i in issues})}
+    logger.info(f"{len(issues)} issues: {counts}")
 
     ghu = ensure_ghu_guide()
     if ghu is not None:
@@ -1348,7 +1366,6 @@ def build() -> None:
     # table.entries (see fetch_official_communes), so the street indexes of
     # data.jsonl stay valid once the app appends them (datafile.merge_data).
     today = dt.date.today().isoformat()
-    local = {*GUIDES, *HDF_DEPTS}
     n_local = sum(1 for e in table.entries if e["d"] in local)
     assert all(e["d"] in local for e in table.entries[:n_local]), "IDF/HdF communes must come first"
     # Each file lists the sources its own records cite (record_source), so a

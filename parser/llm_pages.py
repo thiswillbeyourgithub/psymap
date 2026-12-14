@@ -39,7 +39,7 @@ from __future__ import annotations
 from collections import defaultdict
 from urllib.parse import quote
 
-from issues import place_issues
+from datafile import place_issues
 
 # Departments whose data does not come from a Psycom guide (see
 # hdf_parser.HDF_DEPTS), flagged as experimental like in the app's zone

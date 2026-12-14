@@ -13,7 +13,7 @@ Psycom PDFs. It is JSON Lines, one record per line, each with a type `t`:
     {"t": "issue", "kind": "overlap", "d": "31", "insee": ["31555"], "text": "...", "src": [...]}
 
 Issues are the discrepancies found at build time (see issues.py), last in
-the file.
+the file; place_issues says on which commune or sector they are shown.
 
 web/france.jsonl (the departments from the ANAP map) has the same format;
 merge_data appends it to web/data.jsonl.
@@ -162,3 +162,38 @@ def merge_data(base: dict, extra: dict) -> dict:
         "streets": base["streets"] + extra["streets"],
         "issues": base.get("issues", []) + extra.get("issues", []),
     }
+
+
+def place_issues(*, issues: list[dict], insee: str | None = None, code: str | None = None) -> list[dict]:
+    """
+    The issues shown on the card or page of a commune or of a sector.
+
+    Mirror of placeIssues in web/common.js: an issue with communes goes to
+    them, one without communes to its sectors. A Toulouse quartier listed by
+    two CMPs is thus shown once on the Toulouse card, not on each of its 8
+    sector cards.
+
+    Examples
+    --------
+    >>> a = {"insee": ["31555"], "codes": ["31G04"]}
+    >>> b = {"codes": ["31G04"]}
+    >>> place_issues(issues=[a, b], insee="31555") == [a], place_issues(issues=[a, b], code="31G04") == [b]
+    (True, True)
+
+    Parameters
+    ----------
+    issues : list[dict]
+        data["issues"].
+    insee : str | None
+        Commune of the page.
+    code : str | None
+        Sector of the page.
+
+    Returns
+    -------
+    list[dict]
+        The matching issues, in file order.
+    """
+    if insee is not None:
+        return [i for i in issues if insee in i.get("insee", [])]
+    return [i for i in issues if not i.get("insee") and code in i.get("codes", [])]

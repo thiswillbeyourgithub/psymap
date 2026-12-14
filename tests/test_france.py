@@ -158,3 +158,17 @@ def test_toulouse_overlaps_are_issues(france: dict) -> None:
     assert all(i["insee"] == ["31555"] and i["src"][0][0] == "chgm-cmp" for i in overlaps)
     # Every cited source is in the file, so the app can link it.
     assert {key for i in france["issues"] for key, *_ in i["src"]} <= set(france["guides"])
+
+
+def test_cmp_gaps_are_issues(france: dict) -> None:
+    """The sectors a regional CMP document has no CMP for carry a "nocmp"
+    issue (shown on their card), and the CMPs of the sectors the map does
+    not know (62I08 of the F2RSM annuaire, the adolescent intersector 35I09
+    of the Régnier leaflet) an "orphan" one (status page)."""
+    nocmp = {c for i in france["issues"] if i["kind"] == "nocmp" for c in i["codes"]}
+    assert NO_F2RSM_CMP <= nocmp
+    assert {"31I01", "31I02", "31I03"} <= nocmp
+    orphans = {c for i in france["issues"] if i["kind"] == "orphan" for c in i["codes"]}
+    assert orphans == {"62I08", "35I09"}
+    # A nocmp issue names a sector of the file, so the app shows it.
+    assert nocmp <= set(france["sectors"])

@@ -224,7 +224,7 @@ Citez les sources : chaque fiche renvoie à une entrée de `guides`. Pour un PDF
 - `unit` : une structure hors des fiches secteur (`cat` : `inter` intersectoriel, `nonsect` non sectorisé, `urg` urgences ; `s` secteurs desservis).
 - `commune` : une commune (code INSEE) et ses secteurs `parts` (`a` adulte, `c` enfant ; plusieurs parts quand la commune est coupée en quartiers). `parts` vide et `streets` vrai : la commune est découpée par rues.
 - `street` : une ligne d'index des rues, en tableau pour gagner de la place : `[nom, rang de la commune, numéros tels qu'imprimés, numéros lus, secteur adulte, secteur enfant, page]`. Le rang est celui de la commune parmi les lignes `commune` du fichier (la 15e ligne `commune` a le rang 14). Numéros lus : liste de `[parité, premier, dernier]` (parité 1 impair, 0 pair, `null` les deux ; dernier `null` jusqu'au bout de la rue), `[]` pour toute la rue, `null` si illisible.
-- `issue` (en fin de fichier) : une incohérence trouvée à la construction (`parser/issues.py`), par exemple un quartier de Toulouse que la plaquette du CH Gérard Marchant donne à deux secteurs. `insee` : communes concernées, `codes` : secteurs concernés, `src` : sources à consulter, chacune `[source, page, libellé]`. L'application l'affiche sur la fiche de ses communes (ou de ses secteurs s'il n'a pas de commune).
+- `issue` (en fin de fichier) : une incohérence trouvée à la construction (`parser/issues.py`), de type (`kind`) : `overlap`, un quartier de Toulouse que la plaquette du CH Gérard Marchant donne à deux secteurs ; `mismatch`, une commune dont le guide Psycom ou l'arrêté ARS et la carte ANAP ne donnent pas le même secteur (Trappes : 78I05 selon le guide des Yvelines, 78I04 selon l'ANAP) ; `nocmp`, un secteur ANAP sans CMP dans le document régional qui fournit les CMP (59G17) ; `orphan`, un CMP d'un secteur que la carte ANAP ne connaît pas (62I08). `insee` : communes concernées, `codes` : secteurs concernés, `src` : sources à consulter, chacune `[source, page, libellé]`. L'application l'affiche sur la fiche de ses communes (ou de ses secteurs s'il n'a pas de commune).
 - Source d'une fiche : son champ `g` s'il existe, sinon son département `d`, à chercher dans `meta.guides`.
 - Pour tout charger d'un coup, concaténez les lignes des deux fichiers en sautant la ligne `meta` du second : les rangs de commune des lignes `street` restent justes, `france.jsonl` n'ayant pas de rues (c'est ce que font `merge_data` et `mergeData`).
 
@@ -386,7 +386,7 @@ Les tests qui ont besoin des données ou des PDF sont ignorés tant qu'ils sont 
 | `parser/departments.py` | Noms des départements de métropole |
 | `parser/identity.py` | Copies d'une même structure imprimée plusieurs fois (le CPOA dans chaque guide), affichées une seule fois |
 | `parser/communes.py` | Rapprochement avec les communes officielles, tranches de numéros |
-| `parser/issues.py` | Incohérences des sources (quartier donné à deux secteurs...), affichées avec les résultats |
+| `parser/issues.py` | Incohérences des sources (quartier donné à deux secteurs, désaccord entre un guide et la carte ANAP, secteur sans CMP...), affichées avec les résultats |
 | `parser/datafile.py` | Lecture, écriture et fusion de `web/data.jsonl` et `web/france.jsonl` |
 | `parser/llm_pages.py` | Pages Markdown pour les assistants IA (`llms.txt`, `md/`) |
 | `parser/paths.py` | Emplacements des fichiers, définis une seule fois |
@@ -409,7 +409,7 @@ Deux morceaux de logique existent en Python (construction) et en JavaScript (nav
 - la lecture de `data.jsonl` : `read_data` (`parser/datafile.py`) et `parseDataJsonl` (`web/common.js`). Les tests Python et node chargent les données par ces deux fonctions ;
 - la fusion avec `france.jsonl` : `merge_data` (`parser/datafile.py`) et `mergeData` (`web/common.js`) ;
 - le lien vers une source : `source_link` (`parser/llm_pages.py`) et `sourceLink` (`web/common.js`), page d'un PDF ou modèle de lien de la carte ANAP ;
-- les incohérences d'une commune ou d'un secteur et leur rendu : `place_issues` (`parser/issues.py`) et `placeIssues` (`web/common.js`), `issues_md` (`parser/llm_pages.py`) et `issuesHtml` (`web/common.js`) ;
+- les incohérences d'une commune ou d'un secteur et leur rendu : `place_issues` (`parser/datafile.py`) et `placeIssues` (`web/common.js`), `issues_md` (`parser/llm_pages.py`) et `issuesHtml` (`web/common.js`) ;
 - les noms affichés, repris par les pages Markdown pour qu'un assistant lise les mêmes mots que l'application : noms des catégories de structures (`UNIT_LABELS` de `parser/llm_pages.py` et de `web/common.js`) et nom d'une source (`source_name` et `sourceName`).
 
 </details>

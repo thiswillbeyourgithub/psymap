@@ -15,10 +15,19 @@ An issue is a plain dict, one "issue" record of the data file (datafile.py)::
                                          # arguments of sourceLink, so every
                                          # issue can be checked in its sources
 
-Where the app shows one (web/common.js placeIssues): an issue with
-communes on the card of each of these communes, one without communes on the
-card of each of its sectors. A Toulouse quartier listed by two CMPs is thus
-shown once on the Toulouse card, not on each of its 8 sector cards.
+Where the app shows one is a rule of the data format (datafile.place_issues
+and web/common.js placeIssues). This module only finds them, at build time
+(it needs pymupdf through sector_parser, unlike llm_pages.py and the app).
+
+Kinds found (KINDS):
+
+- "overlap" (area_overlaps): a quartier of a city listed under two sectors by
+  the CMP document, e.g. Guilheméry in Toulouse under 31G04 and 31G08.
+- "mismatch" (anap_mismatches): the primary source of a commune (Psycom
+  guide, ARS arrêté) and the ANAP map give different sectors, e.g. Trappes
+  (78) in 78I05 for the Psycom guide and 78I04 for ANAP.
+- "nocmp" and "orphan" (cmp_gaps): an ANAP sector the regional CMP document
+  has no CMP for (59G17), or a CMP of a sector the map does not know (62I08).
 """
 
 from __future__ import annotations
@@ -27,15 +36,21 @@ import re
 import unicodedata
 from typing import TYPE_CHECKING
 
-# For the type hints only: llm_pages.py imports place_issues and must not
-# need pymupdf (which hdf_parser imports).
+from llm_pages import source_name
+from sector_parser import expand_code
+
+# For the type hints only.
 if TYPE_CHECKING:
+    from anap_parser import AnapRow
     from hdf_parser import Cmp
 
 # Kinds of issues, with the French heading the status page groups them under
 # (web/status.js reads the same keys).
 KINDS = {
     "overlap": "Quartier attribué à plusieurs secteurs",
+    "mismatch": "Sources en désaccord sur le secteur",
+    "nocmp": "Secteur sans CMP dans la source",
+    "orphan": "CMP d'un secteur inconnu de la carte ANAP",
 }
 
 
@@ -186,34 +201,208 @@ def area_overlaps(*, cmps: list[Cmp], key: str, insee: str, what: str = "Quartie
     return out
 
 
-def place_issues(*, issues: list[dict], insee: str | None = None, code: str | None = None) -> list[dict]:
+def quoted(name: str) -> str:
     """
-    The issues shown on the card or page of a commune or of a sector.
-
-    Mirror of placeIssues in web/common.js: an issue with communes goes to
-    them, one without communes to its sectors (see the module docstring).
+    A source name between French quotes, unless it already has them.
 
     Examples
     --------
-    >>> a = {"insee": ["31555"], "codes": ["31G04"]}
-    >>> b = {"codes": ["31G04"]}
-    >>> place_issues(issues=[a, b], insee="31555") == [a], place_issues(issues=[a, b], code="31G04") == [b]
-    (True, True)
+    >>> quoted("guide Yvelines 2026")
+    '« guide Yvelines 2026 »'
+    >>> quoted("« Les soins ambulatoires en psychiatrie », CH Guillaume Régnier")
+    '« Les soins ambulatoires en psychiatrie », CH Guillaume Régnier'
+    """
+    return name if name.startswith("«") else f"« {name} »"
+
+
+def base_codes(codes: list[str]) -> set[str]:
+    """
+    The plain sectors some codes stand for, to compare two sources.
+
+    A merged code is expanded and a sub-sector reduced to its sector, since
+    the ANAP map knows neither.
+
+    Examples
+    --------
+    >>> sorted(base_codes(["75G20-21", "95G05-A", "78I04"]))
+    ['75G20', '75G21', '78I04', '95G05']
 
     Parameters
     ----------
-    issues : list[dict]
-        data["issues"].
-    insee : str | None
-        Commune of the page.
-    code : str | None
-        Sector of the page.
+    codes : list[str]
+        Sector codes as written by a source.
+
+    Returns
+    -------
+    set[str]
+        Five-character codes.
+    """
+    return {c[:5] for code in codes for c in expand_code(code)}
+
+
+def anap_mismatches(
+    *,
+    entries: list[dict],
+    streets: list[list],
+    rows: list[AnapRow],
+    moves: dict[str, list[tuple[str, str]]],
+    depts: set[str],
+    guides: dict[str, dict],
+) -> list[dict]:
+    """
+    Issues for the communes whose primary source and the ANAP map disagree.
+
+    The departments with a Psycom guide or the Hauts-de-France arrêté ignore
+    the ANAP map (anap_parser.add_anap), but the map still has their rows:
+    comparing both catches an outdated guide, a split the guide makes and the
+    map does not, or a parsing error. Only a sector the map gives and the
+    source never gives for the commune counts: a source splitting a commune
+    into 2 sectors (streets of Montreuil) where the map has 1 of them is
+    more precise, not in disagreement.
+
+    Parameters
+    ----------
+    entries : list[dict]
+        Commune entries (build_data.CommuneTable.entries), e.g. ``{"insee":
+        "78621", "name": "Trappes", "d": "78", "parts": [{"label":
+        "Trappes", "part": "", "a": "78G08", "c": "78I05", "page": 12}],
+        "streets": False, ...}``.
+    streets : list[list]
+        Street rows [label, commune index, qualifier, parsed, adult, child,
+        page] of the street indexes (Paris, Montreuil, Saint-Denis...).
+    rows : list[AnapRow]
+        anap_parser.read_rows(ANAP_FILE), all departments.
+    moves : dict[str, list[tuple[str, str]]]
+        anap_parser.read_moves: {current INSEE: [(former INSEE, name)]}, so a
+        row of a merged commune counts for the new one.
+    depts : set[str]
+        Departments to check (the ones add_anap skipped).
+    guides : dict[str, dict]
+        Sources of the data file, for their names in the texts.
 
     Returns
     -------
     list[dict]
-        The matching issues, in file order.
+        "mismatch" issues, adult before child for each commune, e.g.::
+
+            {"kind": "mismatch", "d": "78", "insee": ["78621"],
+             "codes": ["78I04", "78I05"],
+             "text": "Pour Trappes, les sources ne donnent pas le même secteur enfant : 78I05 selon « guide Yvelines 2023 », 78I04 selon la carte ANAP. ...",
+             "src": [["78", 12, "Secteur enfant"], ["anap", "78621", "Carte ANAP"]]}
+
+        A commune absent from the map (Paris, whose rows are groups of
+        arrondissements) or from its source is skipped.
     """
-    if insee is not None:
-        return [i for i in issues if insee in i.get("insee", [])]
-    return [i for i in issues if not i.get("insee") and code in i.get("codes", [])]
+    old2new = {old: new for new, olds in moves.items() for old, _ in olds}
+    anap: dict[str, list[AnapRow]] = {}
+    for r in rows:
+        anap.setdefault(old2new.get(r.insee, r.insee), []).append(r)
+    by_commune: dict[int, list[list]] = {}
+    for s in streets:
+        by_commune.setdefault(s[1], []).append(s)
+
+    out = []
+    for idx, e in enumerate(entries):
+        theirs_rows = anap.get(e["insee"])
+        if e["d"] not in depts or not theirs_rows:
+            continue
+        key = e.get("g") or e["d"]
+        own_streets = by_commune.get(idx, [])
+        # (label, part key, street column, page of the part, ANAP attribute)
+        for label, part_key, col, part_page, attr in (
+            ("adulte", "a", 4, lambda p: p["page"], "adult"),
+            ("enfant", "c", 5, lambda p: p.get("pc", p["page"]), "child"),
+        ):
+            mine = base_codes([p[part_key] for p in e["parts"] if p[part_key]] + [s[col] for s in own_streets if s[col]])
+            theirs = {getattr(r, attr) for r in theirs_rows}
+            if not mine or theirs <= mine:
+                continue
+            page = part_page(e["parts"][0]) if e["parts"] else min(s[6] for s in own_streets)
+            out.append(
+                make_issue(
+                    kind="mismatch",
+                    d=e["d"],
+                    insee=[e["insee"]],
+                    codes=sorted(mine | theirs),
+                    text=(
+                        f"Pour {e['name']}, les sources ne donnent pas le même secteur {label} : "
+                        f"{', '.join(sorted(mine))} selon {quoted(source_name(guides[key]))}, "
+                        f"{', '.join(sorted(theirs))} selon la carte ANAP. "
+                        "Le découpage a pu changer entre leurs éditions, ou l'une d'elles se tromper : "
+                        "en cas de doute, appelez le CMP indiqué, il vous orientera."
+                    ),
+                    src=[[key, page, f"Secteur {label}"], ["anap", theirs_rows[0].insee, "Carte ANAP"]],
+                )
+            )
+    return out
+
+
+def cmp_gaps(
+    *, key: str, guides: dict[str, dict], sectors: dict[str, dict], without: list[str], orphans: list[Cmp]
+) -> list[dict]:
+    """
+    Issues for the gaps between a regional CMP document and the ANAP map
+    (build_data.add_cmps).
+
+    Parameters
+    ----------
+    key : str
+        Key of the document in "guides", e.g. "f2rsm-cmp".
+    guides : dict[str, dict]
+        Sources of the data file, with the document and "anap".
+    sectors : dict[str, dict]
+        Sector entries, for the établissement and map link of a sector.
+    without : list[str]
+        ANAP sectors the document has no CMP for, e.g. ["59G17"].
+    orphans : list[Cmp]
+        CMPs of sectors the map does not know, e.g. the 62I08 ones.
+
+    Returns
+    -------
+    list[dict]
+        A "nocmp" issue per sector of `without` (shown on its card), e.g.::
+
+            {"kind": "nocmp", "d": "59", "codes": ["59G17"],
+             "text": "L'annuaire ... ne donne pas de CMP pour le secteur 59G17 : ...",
+             "src": [["f2rsm-cmp", 1, "Document consulté"], ["anap", "59350", "Carte ANAP"]]}
+
+        and an "orphan" issue per sector of `orphans` (status page only, as
+        no card shows that sector).
+    """
+    name = quoted(source_name(guides[key]))
+    out = []
+    for code in without:
+        out.append(
+            make_issue(
+                kind="nocmp",
+                d=code[:2],
+                codes=[code],
+                text=(
+                    f"Le document {name} ne donne pas de CMP pour le secteur {code} : "
+                    f"contactez l'établissement que la carte ANAP désigne ({sectors[code]['att']})."
+                ),
+                src=[[key, 1, "Document consulté"], ["anap", sectors[code]["page"], "Carte ANAP"]],
+            )
+        )
+    by_code: dict[str, list[Cmp]] = {}
+    for c in orphans:
+        by_code.setdefault(c.code, []).append(c)
+    for code, cmps in sorted(by_code.items()):
+        # "CMP infanto-juvénile (pages 43, 46)": the 62I08 CMPs share a name.
+        names = ", ".join(dict.fromkeys(c.name for c in cmps))
+        pages = sorted({c.page for c in cmps})
+        listed = f"{names} (page{'s' if len(pages) > 1 else ''} {', '.join(map(str, pages))})"
+        out.append(
+            make_issue(
+                kind="orphan",
+                d=code[:2],
+                codes=[code],
+                text=(
+                    f"Le document {name} donne des CMP pour un secteur {code} que la carte ANAP ne connaît pas : "
+                    f"{listed}. Ses communes y sont rattachées à un autre secteur, ou ce service n'est pas sectorisé "
+                    "(intersecteur adolescents par exemple)."
+                ),
+                src=[[key, cmps[0].page, "CMP"]],
+            )
+        )
+    return out

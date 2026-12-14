@@ -80,7 +80,8 @@ def check_pages(per_page: collections.Counter, minimum: int) -> list[str]:
 def test_every_department_is_indexed(data: dict) -> None:
     depts = set(street_rows_per_page(data)) | set(commune_rows_per_page(data))
     assert depts == PSYCOM_DEPTS | HDF_DEPTS
-    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES
+    # "anap": cited by the mismatch issues only (parser/issues.py).
+    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES | {"anap"}
 
 
 def test_idf_communes_come_first(data: dict) -> None:
@@ -374,3 +375,16 @@ def test_known_units(data: dict) -> None:
     # department, so without the zone of the previous page.
     (emapsy,) = find_units(data, "75", "Équipe mobile et d’accueil psychiatrique (EMAPSY)")
     assert emapsy["cat"] == "urg" and emapsy["s"] == ["75G01-02"] and "z" not in emapsy
+
+
+def test_anap_mismatches_are_issues(data: dict) -> None:
+    """The communes of the Psycom departments whose guide and ANAP row
+    disagree carry a "mismatch" issue citing both (Trappes: 78I05 in the
+    Yvelines guide, 78I04 on the map), and data.jsonl then lists the ANAP
+    source so the app can link it."""
+    mismatches = {i["insee"][0]: i for i in data["issues"] if i["kind"] == "mismatch"}
+    assert mismatches["78621"]["codes"] == ["78I04", "78I05"]
+    assert all(i["src"][1][0] == "anap" for i in mismatches.values())
+    assert "anap" in data["guides"]
+    # Few: dozens would mean a broken comparison (codes, merged communes).
+    assert 5 <= len(mismatches) <= 40

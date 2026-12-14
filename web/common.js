@@ -225,7 +225,7 @@ export function sourceLink(data, key, page, what) {
 /**
  * The issues (discrepancies found at build time, parser/issues.py) shown on
  * the card of a commune or of a sector. Mirror of place_issues in
- * parser/issues.py: an issue naming communes goes to them, one naming only
+ * parser/datafile.py: an issue naming communes goes to them, one naming only
  * sectors to these sectors, so a Toulouse quartier listed by two CMPs shows
  * once on the Toulouse card and not on each of its 8 sector cards.
  * @param {object} data parsed data
