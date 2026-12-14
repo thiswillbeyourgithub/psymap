@@ -62,6 +62,16 @@ def test_precache_covers_page_assets() -> None:
     assert set(re.findall(r"url\(([^)]+)\)", css)) - entries == set()
 
 
+def test_pages_load_error_banner_first() -> None:
+    """Every page loads error-banner.js as a classic script before its
+    module, so a module that fails to load still gets a red banner."""
+    for page in ("index.html", "print.html", "status/index.html"):
+        html = (WEB_DIR / page).read_text(encoding="utf-8")
+        banner = re.search(r'<script src="(?:\.\./)?error-banner\.js"></script>', html)
+        module = html.find('<script type="module"')
+        assert banner and 0 <= banner.start() < module, page
+
+
 def test_manifest_icons() -> None:
     manifest = json.loads((WEB_DIR / "manifest.webmanifest").read_text(encoding="utf-8"))
     assert manifest["start_url"] == "./" and manifest["display"] == "standalone"

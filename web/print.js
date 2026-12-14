@@ -17,7 +17,7 @@
 
 import {
   esc, tel, sourceLink, cpoaHtml, src, sourcesText, IDF_DEPTS, structure, extrasHtml, parseKeys, holder, sectorKind, unitLabel,
-  loadData, LOAD_ERROR, injectAnalytics, registerServiceWorker, showVersion, SITE,
+  loadData, LOAD_ERROR, showError, injectAnalytics, registerServiceWorker, showVersion, SITE,
 } from "./common.js";
 
 const $ = (sel) => document.querySelector(sel);
@@ -104,6 +104,7 @@ loadData()
     render();
     $("#note").focus();
   })
-  .catch(() => {
-    $("#items").innerHTML = `<p class="warn">${LOAD_ERROR}</p>`;
+  .catch((err) => {
+    console.error(err);
+    showError(LOAD_ERROR);
   });

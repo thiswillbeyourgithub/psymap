@@ -7,7 +7,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
-  esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, adaptiveDebounce,
+  esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, showError, LOAD_ERROR, adaptiveDebounce,
   holder, unitCode, sectorKind, unitKinds, unitLabel, src, sourceLink, placeIssues, issuesHtml, issueText, tierBadge, tierHtml, mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
 } from "../web/common.js";
 import { statusHtml } from "../web/status.js";
@@ -149,6 +149,7 @@ test("injectAnalytics adds the umami tag, never sending the URL hash", () => {
     "data-website-id": "abc-1",
     "data-do-not-track": "false",
     "data-exclude-hash": "true",
+    "data-optional": "1",
   });
   injectAnalytics({ umami: { url: "https://u.example.org/s.js", websiteId: "abc-1" } }, doc);
   assert.equal(appended[1].attrs["data-do-not-track"], "true");
@@ -389,4 +390,22 @@ test("statusHtml: one row per department, worst tier first, every issue listed",
     if (n) assert.ok(h.includes(`${esc(label)} (${n})`));
   }
   for (const i of data.issues) assert.ok(h.includes(esc(i.text)));
+});
+
+test("showError sends plain text to the red banner, or to the console without it", () => {
+  const shown = [];
+  showError("Service d'adresses injoignable.", { showErrorBanner: (m) => shown.push(m) });
+  assert.deepEqual(shown, ["Service d'adresses injoignable."]);
+  const orig = console.error;
+  const logged = [];
+  console.error = (...a) => logged.push(a.join(" "));
+  try { showError("boom", {}); } finally { console.error = orig; }
+  assert.deepEqual(logged, ["psymap: boom"]);
+});
+
+test("LOAD_ERROR is plain text (the banner shows it with textContent)", () => {
+  // Regression: it held "<code>...</code>", which status.js passed through
+  // esc() and so displayed as visible "<code>" tags.
+  assert.doesNotMatch(LOAD_ERROR, /[<>&]/);
+  assert.match(LOAD_ERROR, /python parser\/build_data.py serve/);
 });

@@ -43,6 +43,7 @@ const PRECACHE = [
   "search.js",
   "print.js",
   "theme.js",
+  "error-banner.js",
   "style.css",
   "data.jsonl",
   "manifest.webmanifest",

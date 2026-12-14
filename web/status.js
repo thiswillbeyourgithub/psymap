@@ -13,7 +13,7 @@
  * Written with Claude Code.
  */
 
-import { esc, issueText, tierBadge, loadData, mergeData, LOAD_ERROR, injectAnalytics, showVersion } from "./common.js";
+import { esc, issueText, tierBadge, loadData, mergeData, LOAD_ERROR, showError, injectAnalytics, showVersion } from "./common.js";
 
 /**
  * Summary of the tiers: how many departments each, as list items with their
@@ -124,7 +124,8 @@ if (globalThis.document) {
     },
     (err) => {
       console.error(err);
-      out.innerHTML = `<p class="warn">${esc(LOAD_ERROR)}</p>`;
+      out.innerHTML = "";
+      showError(LOAD_ERROR);
     },
   );
 }

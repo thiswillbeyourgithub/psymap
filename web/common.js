@@ -139,6 +139,9 @@ export function injectAnalytics(cfg = globalThis.PSYMAP_CONFIG, doc = globalThis
   s.setAttribute("data-website-id", u.websiteId);
   s.setAttribute("data-do-not-track", u.dnt === "false" ? "false" : "true");
   s.setAttribute("data-exclude-hash", "true");
+  // Often blocked by an ad blocker: not a failure worth a red banner
+  // (error-banner.js skips data-optional elements).
+  s.setAttribute("data-optional", "1");
   doc.head.appendChild(s);
   return s;
 }
@@ -165,11 +168,30 @@ export function registerServiceWorker(nav = globalThis.navigator) {
 }
 
 /**
- * Message shown when loadData() fails.
+ * Show a failure to the user as a red banner (error-banner.js, a classic
+ * script loaded in the <head> of every page), or in the console if that
+ * script is missing (node tests, a page without it).
+ *
+ * The message is plain text: the banner sets it with textContent, so
+ *   showError("Service d'adresses injoignable.")
+ * shows exactly that sentence, and markup like "<code>" would appear as is.
+ *
+ * @param {string} message the plain-text sentence to show
+ * @param {object} [g] the global object, a stand-in in the node tests
+ */
+export function showError(message, g = globalThis) {
+  if (typeof g.showErrorBanner === "function") g.showErrorBanner(message);
+  else console.error("psymap:", message);
+}
+
+/**
+ * Message shown (with showError) when loadData() fails. Plain text, not
+ * HTML: it used to hold a <code> tag, which the status page escaped and so
+ * displayed as "&lt;code&gt;" (tests/test_common.mjs guards this).
  */
 export const LOAD_ERROR =
-  "Impossible de charger data.jsonl. Les données sont générées à partir des guides Psycom : lancez " +
-  "<code>python parser/build_data.py serve</code> (voir le README) et ouvrez la page via ce serveur, pas en file://.";
+  "Impossible de charger les données de psymap. Vérifiez votre connexion et rechargez la page. " +
+  "Si vous lancez le site vous-même : python parser/build_data.py serve (voir le README), puis ouvrez la page via ce serveur, pas en file://.";
 
 /** Escape text for innerHTML. */
 export const esc = (s) =>

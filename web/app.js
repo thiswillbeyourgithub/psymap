@@ -15,7 +15,7 @@ import {
 } from "./search.js";
 import {
   esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, sourcesText, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
-  loadData, LOAD_ERROR, injectAnalytics, registerServiceWorker, showVersion, adaptiveDebounce, SITE,
+  loadData, LOAD_ERROR, showError, injectAnalytics, registerServiceWorker, showVersion, adaptiveDebounce, SITE,
   RECENT_KEY, pruneRecent, addRecent,
 } from "./common.js";
 
@@ -671,7 +671,9 @@ async function geocode() {
           .join("")}</div>`
       : `<p class="small">Aucune adresse trouvée ${zone === "idf" ? "en Île-de-France" : `dans les départements couverts (${[...depts].sort().join(", ")})`}.</p>`;
   } catch (e) {
-    box.innerHTML = `<p class="warn">Service d'adresses injoignable.</p>`;
+    console.warn("geocoder", e);
+    box.innerHTML = "";
+    showError("Service d'adresses (Base Adresse Nationale) injoignable : vérifiez votre connexion. La recherche dans psymap reste possible sans lui.");
   }
 }
 
@@ -821,7 +823,7 @@ function ensureFrance() {
     (err) => {
       console.warn("france.jsonl", err);
       franceLoad = null;
-      $("#meta").textContent += " Échec du chargement des autres départements.";
+      showError("Impossible de charger les départements hors Île-de-France (france.jsonl). Vérifiez votre connexion et rechargez la page.");
     },
   );
 }
@@ -839,6 +841,8 @@ loadData()
     render();
     ensureFrance();
   })
-  .catch(() => {
-    out.innerHTML = `<p class="warn">${LOAD_ERROR}</p>`;
+  .catch((err) => {
+    console.error(err);
+    out.innerHTML = "";
+    showError(LOAD_ERROR);
   });
