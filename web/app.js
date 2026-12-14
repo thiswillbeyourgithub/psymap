@@ -164,7 +164,7 @@ function structuresHtml(r) {
       units.map((n) => `<span class="note ulabel">${esc(n)}</span>`).join("");
     return structureLi(code, { i, ...structure(holder(idx.data, code), i) }, extra);
   });
-  const more = r.more ? `<p class="small">… ${r.more} autre(s) structure(s) : précisez la recherche.</p>` : "";
+  const more = r.more ? showAllHtml(r.more, "structure(s)") : "";
   return wrap([...cards, `<div class="sector"><div class="sh"><b>Structures correspondantes</b></div><ul class="st">${items.join("")}</ul>${more}</div>`]);
 }
 
@@ -343,6 +343,28 @@ function communeHtml(c) {
 // text (arrows, shift) does not search again.
 let shown = null;
 
+// "Afficher tout": search() caps the list at 12 streets and
+// searchStructures() at 8 structures, so a short query stays readable. The
+// button lifts both caps for the query on screen only: queryKey identifies
+// that query (simple box or advanced fields), allFor the query whose button
+// was pressed, so typing anything else brings the caps back.
+let queryKey = "";
+let allFor = null;
+// Cap to pass to search/searchFields/searchStructures: undefined keeps their
+// default, Infinity shows everything (slice(0, Infinity) keeps the whole list
+// and their "more" count becomes 0).
+const cap = () => (allFor === queryKey ? Infinity : undefined);
+
+/**
+ * Count of the results left out by a cap, with the button that shows them.
+ * @param {number} more how many were left out
+ * @param {string} what what they are, e.g. "voie(s)"
+ * @returns {string} HTML
+ */
+function showAllHtml(more, what) {
+  return `<p class="small">… ${more} autre(s) ${what} non affichée(s). <button type="button" class="link" data-show-all>Afficher tout</button></p>`;
+}
+
 function render() {
   const raw = input.value;
   shown = raw;
@@ -352,7 +374,8 @@ function render() {
     out.innerHTML = recentHtml();
     return;
   }
-  const found = showResult(search(idx, raw), "Vérifiez l'orthographe, ou utilisez « Vérifier l'adresse » ci-dessus.", structuresHtml(searchStructures(idx, raw)));
+  queryKey = "q:" + raw;
+  const found = showResult(search(idx, raw, cap()), "Vérifiez l'orthographe, ou utilisez « Vérifier l'adresse » ci-dessus.", structuresHtml(searchStructures(idx, raw, cap())));
   if (found) {
     toRemember = raw;
     remember();
@@ -378,7 +401,7 @@ function showResult(r, hint, before = "") {
   }
   html.push(...r.communes.map(communeHtml));
   html.push(...r.groups.map(groupHtml));
-  if (r.more) html.push(`<p class="small">… ${r.more} autre(s) voie(s) : précisez la recherche (commune, code postal).</p>`);
+  if (r.more) html.push(showAllHtml(r.more, "voie(s)"));
   const found = Boolean(before || r.communes.length || r.groups.length || r.suggestions.length);
   if (!found) {
     // In Île-de-France mode an address elsewhere finds nothing: say where to
@@ -506,7 +529,8 @@ function renderAdv() {
     out.innerHTML = fCommune.value.trim() ? `<p class="info">Choisissez une commune dans la liste.</p>` : "";
     return;
   }
-  const r = searchFields(idx, { communes: adv.communes, street, number: fNumber.value });
+  queryKey = "adv:" + JSON.stringify([adv.communes, street, fNumber.value]);
+  const r = searchFields(idx, { communes: adv.communes, street, number: fNumber.value }, cap());
   if (street && !r.groups.length) {
     out.innerHTML = `<p class="info">Voie introuvable dans l'index du guide. Vérifiez l'orthographe ou choisissez une voie dans la liste.</p>${cpoaHtml(idx.data, "Adresse introuvable.")}`;
   } else if (!street && adv.communes.length > 1) {
@@ -673,6 +697,12 @@ document.addEventListener("click", (e) => {
   input.focus();
 });
 out.addEventListener("click", (e) => {
+  if (e.target.closest("[data-show-all]")) {
+    allFor = queryKey;
+    if (adv.on) renderAdv();
+    else render();
+    return;
+  }
   if (e.target.id !== "recent-clear") return;
   remember.cancel();
   writeRecent([]);

@@ -372,3 +372,19 @@ test("zone fr with france.jsonl: ANAP communes are found, IDF ones unchanged", (
   const key = (ix, q) => search(ix, q).groups.map((g) => [g.label, g.status]);
   assert.deepEqual(key(idxAll, "12 rue Lecourbe 75015"), key(idx, "12 rue Lecourbe 75015"));
 });
+
+test("caps lifted by the Afficher tout button (cap = Infinity in app.js)", () => {
+  // "rue" matches far more than 12 streets: capped by default, every one
+  // listed with Infinity, and nothing left to count.
+  const capped = search(idx, "rue");
+  assert.equal(capped.groups.length, 12);
+  assert.ok(capped.more > 0);
+  const all = search(idx, "rue", Infinity);
+  assert.equal(all.groups.length, capped.groups.length + capped.more);
+  assert.equal(all.more, 0);
+  const s = searchStructures(idx, "cmp");
+  assert.ok(s.more > 0);
+  const sAll = searchStructures(idx, "cmp", Infinity);
+  assert.equal(sAll.structures.length, s.structures.length + s.more);
+  assert.equal(sAll.more, 0);
+});
