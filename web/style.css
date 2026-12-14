@@ -21,17 +21,19 @@
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
-/* Purple theme of olicorne.org (its "notice--purple" box), the same as the
-   author's catatogif site: indigo #4b0082 on a #ede6f3 tint by day, near
-   white neutrals. Indigo is unreadable on a dark ground, so the night theme
-   uses a lighter purple of the same hue (#b794e6, contrast about 7:1 on
-   --bg) on neutral dark greys.
+/* One violet, #8a5cf0, in BOTH themes (the shared accent of the author's
+   webapps): the night theme does not switch to a lighter or pinker tint,
+   so links and buttons look the same by day and by night. It is a mid
+   lightness violet so it stays readable on both grounds: about 4.3:1 on
+   white, 3.7:1 on the night --card and 4.2:1 on the night --bg. The old
+   olicorne indigo #4b0082 was dropped because it falls to 1.2:1 on a dark
+   ground, and its night tint #b794e6 read as pink.
    Night tokens in :root (also the fallback when theme.js cannot run), day
    tokens under data-theme="light", set by theme.js.
    --accent paints grounds and borders, --accent-text purple TEXT (links);
    both are the same colour here but kept apart so either can be tuned.
-   --on-accent is the text on an --accent ground (button.primary): dark at
-   night because white on the light purple would be barely readable.
+   --on-accent is the text on an --accent ground (button.primary): white in
+   both themes (4.3:1, better than the dark grey at 4.2:1).
    --info-bg is the purple tint, --line the separators (fg at 15 %). */
 :root {
   color-scheme: dark;
@@ -40,10 +42,10 @@
   --muted: #9a9a9a;
   --bg: #161618;
   --card: #222226;
-  --accent: #b794e6;
-  --accent-text: #b794e6;
-  --accent-soft: rgba(183, 148, 230, 0.3);
-  --on-accent: #161618;
+  --accent: #8a5cf0;
+  --accent-text: #8a5cf0;
+  --accent-soft: rgba(138, 92, 240, 0.3);
+  --on-accent: #fff;
   --warn: #f0913f;
   --warn-bg: rgba(240, 145, 63, 0.13);
   /* Reliability tiers (.tier): green "Vérifié", red "Absent"; "Fragile"
@@ -63,9 +65,9 @@
   --muted: #666;
   --bg: #fafafa;
   --card: #fff;
-  --accent: #4b0082;
-  --accent-text: #4b0082;
-  --accent-soft: rgba(75, 0, 130, 0.16);
+  --accent: #8a5cf0;
+  --accent-text: #8a5cf0;
+  --accent-soft: rgba(138, 92, 240, 0.16);
   --on-accent: #fff;
   --warn: #9a4700;
   --warn-bg: rgba(240, 145, 63, 0.14);
