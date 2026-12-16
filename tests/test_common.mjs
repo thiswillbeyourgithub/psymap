@@ -381,11 +381,11 @@ test("mergeData joins the coverage of both files", () => {
   assert.deepEqual(Object.keys(m.coverage).sort(), ["01", "75"]);
 });
 
-test("statusHtml: one row per department, worst tier first, every issue listed", () => {
+test("statusHtml: one row per department, best tier first, every issue listed", () => {
   const h = statusHtml(data);
   for (const d of Object.keys(data.coverage)) assert.match(h, new RegExp(`<tr id="d-${d}">`));
-  // The fragile 92 comes before the ok 75.
-  assert.ok(h.indexOf('id="d-92"') < h.indexOf('id="d-75"'));
+  // The ok 75 comes before the fragile 92.
+  assert.ok(h.indexOf('id="d-75"') < h.indexOf('id="d-92"'));
   // Each issue appears once, under its kind heading.
   for (const [kind, label] of Object.entries(data.kinds)) {
     const n = data.issues.filter((i) => i.kind === kind).length;

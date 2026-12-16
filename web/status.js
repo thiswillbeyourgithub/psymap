@@ -31,14 +31,16 @@ function tiersHtml(data, depts) {
 }
 
 /**
- * Table of the departments, worst tier first (the to-do list), each row
- * with the anchor "#d-<code>" that the commune cards link to (tierHtml).
+ * Table of the departments, best tier first (data.tiers is ordered from
+ * best to worst, parser/coverage.py TIERS) so the reliable departments are
+ * read first, then by code; each row carries the anchor "#d-<code>" that the
+ * commune cards link to (tierHtml).
  * @param {object} data merged data
  * @param {[string, object][]} depts entries of data.coverage
  * @returns {string} HTML
  */
 function deptTableHtml(data, depts) {
-  const order = Object.keys(data.tiers ?? {}).reverse();
+  const order = Object.keys(data.tiers ?? {});
   const issues = {};
   for (const i of data.issues) issues[i.d] = (issues[i.d] ?? 0) + 1;
   const sorted = [...depts].sort(([a, x], [b, y]) => order.indexOf(x.tier) - order.indexOf(y.tier) || a.localeCompare(b));
