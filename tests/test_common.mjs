@@ -394,23 +394,27 @@ test("statusHtml: one row per department, best tier first, every issue listed", 
   for (const i of data.issues) assert.ok(h.includes(esc(i.text)));
 });
 
-test("statusHtml gauges: totals of the coverage, floored percentages", () => {
-  // Two made-up departments: 2 + 1 communes, the one of the "absent"
-  // department missing; 4 sectors with 1 CMP.
+test("statusHtml gauges: totals split by tier, floored percentages", () => {
+  // Three made-up departments: 2 communes in the "ok" one, 1 in the
+  // "unchecked" one (ANAP alone: a sector, no CMP), 1 missing commune in
+  // the "absent" one; 4 sectors, 2 with a CMP.
   const cov = {
-    "01": { name: "Ain", tier: "ok", why: "", communes: 2, missing: [], sectors: 3, cmp: 1 },
-    "02": { name: "Aisne", tier: "absent", why: "", communes: 1, missing: [["02001", "X"]], sectors: 1, cmp: 0 },
+    "01": { name: "Ain", tier: "ok", why: "", communes: 2, missing: [], sectors: 2, cmp: 2, complete: 2 },
+    "02": { name: "Aisne", tier: "unchecked", why: "", communes: 1, missing: [], sectors: 1, cmp: 0, complete: 0 },
+    "03": { name: "Allier", tier: "absent", why: "", communes: 1, missing: [["03001", "X"]], sectors: 1, cmp: 0, complete: 0 },
   };
   const h = statusHtml({ ...data, coverage: cov });
   const gauge = (label) => h.match(new RegExp(`<span>${label}</span><b>([^<]*)</b>`))[1];
-  assert.equal(gauge("Départements couverts"), "1 / 2 (50 %)");
-  assert.equal(gauge("Départements vérifiés"), "1 / 2 (50 %)");
-  // 2 / 3 is floored to 66 %, never rounded up (a gauge must not read
-  // 100 % while communes are missing).
-  assert.equal(gauge("Communes couvertes"), "2 / 3 (66 %)");
-  assert.equal(gauge("Communes dans un département vérifié"), "2 / 3 (66 %)");
-  assert.equal(gauge("Secteurs avec CMP"), "1 / 4 (25 %)");
-  assert.match(h, /role="meter" aria-label="Communes couvertes" aria-valuemin="0" aria-valuemax="3" aria-valuenow="2"><span style="width: 66%">/);
+  // The ANAP-only commune counts as having a sector, not towards the goal.
+  assert.equal(gauge("Objectif : communes avec secteurs et CMP"), "2 / 4 (50 %)");
+  assert.equal(gauge("Communes avec un secteur connu"), "3 / 4 (75 %)");
+  assert.equal(gauge("Secteurs avec CMP"), "2 / 4 (50 %)");
+  // 1 / 3 is floored to 33 %, never rounded up (a gauge must not read
+  // 100 % while something is missing).
+  assert.equal(gauge("Départements dont les CMP sont connus"), "1 / 3 (33 %)");
+  // One segment per tier present, in the tier colors: green 2 of 4
+  // communes, grey 1 of 4; no empty segment for the tiers at 0.
+  assert.match(h, /aria-valuenow="3"><span class="t-ok" style="width: 50%" title="Vérifié : 2"><\/span><span class="t-unchecked" style="width: 25%" title="Non vérifié : 1"><\/span><\/div>/);
 });
 
 test("showError sends plain text to the red banner, or to the console without it", () => {

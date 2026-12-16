@@ -17,45 +17,67 @@
 import { esc, issueText, tierBadge, loadData, mergeData, LOAD_ERROR, showError, initPage } from "./common.js";
 
 /**
- * One gauge: a label, "n / total (pct %)" and a bar filled to n / total.
- * The bar is a plain div (not <meter>, whose look differs per browser and
- * barely takes CSS); role="meter" and its aria values give screen readers
- * the same numbers.
+ * One gauge: a label, "n / total (pct %)", a bar filled to n / total and
+ * split into one segment per reliability tier (colors of the .tier badges:
+ * green "Vérifié", orange "Fragile", grey "Non vérifié", red "Absent"), then
+ * the count of each tier. The empty end of the bar is what is still missing.
+ * The bar is a plain div (not <meter>, which cannot be split); role="meter"
+ * and its aria values give screen readers the total.
+ * @param {object} data merged data, for the tier labels (data.tiers)
  * @param {string} label what is counted, e.g. "Communes couvertes"
- * @param {number} n how many have it, e.g. 34749
+ * @param {Object<string, number>} byTier how many have it in each tier,
+ *   e.g. {ok: 2679, fragile: 4142, unchecked: 27928, absent: 0}
  * @param {number} total how many there are, e.g. 34788
  * @param {string} about one line on what "having it" means
+ * @param {string} [cls] extra class of the card ("goal")
  * @returns {string} HTML
  */
-function gaugeHtml(label, n, total, about) {
+function gaugeHtml(data, label, byTier, total, about, cls = "") {
+  const tiers = Object.keys(data.tiers ?? {}).filter((tier) => byTier[tier]);
+  const n = tiers.reduce((s, tier) => s + byTier[tier], 0);
   // Floor, not round: 34749 / 34788 must not read "100 %" while 39
   // communes are missing.
   const pct = total ? Math.floor((100 * n) / total) : 0;
   const fmt = (x) => x.toLocaleString("fr-FR");
-  return `<div class="gauge">
+  const name = (tier) => esc(data.tiers[tier][0]);
+  // Exact widths for the segments, so they add up to the filled part.
+  const segs = tiers.map(
+    (tier) => `<span class="t-${esc(tier)}" style="width: ${(100 * byTier[tier]) / total}%" title="${name(tier)} : ${fmt(byTier[tier])}"></span>`,
+  );
+  const counts = tiers.map((tier) => `<span><i class="t-${esc(tier)}"></i>${name(tier)} ${fmt(byTier[tier])}</span>`);
+  return `<div class="gauge${cls ? ` ${cls}` : ""}">
     <div class="gauge-head"><span>${esc(label)}</span><b>${fmt(n)} / ${fmt(total)} (${pct} %)</b></div>
-    <div class="gauge-bar" role="meter" aria-label="${esc(label)}" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${n}"><span style="width: ${pct}%"></span></div>
+    <div class="gauge-bar" role="meter" aria-label="${esc(label)}" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${n}">${segs.join("")}</div>
+    <p class="gauge-tiers">${counts.join("")}</p>
     <p class="small">${esc(about)}</p>
   </div>`;
 }
 
 /**
  * The gauges at the top of the page: totals over every department of
- * data.coverage (parser/coverage.py dept_coverage), e.g. for the full data
- * 96 departments, 34788 official communes, 1115 sectors.
+ * data.coverage (parser/coverage.py dept_coverage), each split by the tier
+ * of the department, e.g. for the full data 96 departments, 34788 official
+ * communes, 1115 sectors. First the goal of psymap (every commune with its
+ * sectors and their CMPs); the ANAP map alone does not count towards it,
+ * nor towards the departments, since it gives no CMP.
+ * @param {object} data merged data
  * @param {[string, object][]} depts entries of data.coverage
  * @returns {string} HTML
  */
-function gaugesHtml(depts) {
-  const sum = (f) => depts.reduce((s, [, c]) => s + f(c), 0);
-  const count = (f) => depts.filter(([, c]) => f(c)).length;
-  const communes = sum((c) => c.communes);
+function gaugesHtml(data, depts) {
+  // Sum of f(entry) per tier, e.g. {ok: 8, fragile: 7, ...}.
+  const byTier = (f) => {
+    const out = {};
+    for (const [, c] of depts) out[c.tier] = (out[c.tier] ?? 0) + f(c);
+    return out;
+  };
+  const total = (f) => depts.reduce((s, [, c]) => s + f(c), 0);
+  const communes = total((c) => c.communes);
   return `<div class="gauges">
-    ${gaugeHtml("Départements couverts", count((c) => c.tier !== "absent"), depts.length, "Au moins une source donne le secteur de leurs communes.")}
-    ${gaugeHtml("Départements vérifiés", count((c) => c.tier === "ok"), depts.length, "Source officielle récente, CMP de chaque secteur.")}
-    ${gaugeHtml("Communes couvertes", sum((c) => c.communes - c.missing.length), communes, "Communes officielles dont une source donne le secteur.")}
-    ${gaugeHtml("Communes dans un département vérifié", sum((c) => (c.tier === "ok" ? c.communes : 0)), communes, "Le résultat de la recherche y est le plus sûr.")}
-    ${gaugeHtml("Secteurs avec CMP", sum((c) => c.cmp), sum((c) => c.sectors), "Ailleurs, seul l'établissement désigné est connu.")}
+    ${gaugeHtml(data, "Objectif : communes avec secteurs et CMP", byTier((c) => c.complete ?? 0), communes, "Secteurs adulte et enfant de la commune connus, chacun avec son CMP (adresse et téléphone).", "goal")}
+    ${gaugeHtml(data, "Communes avec un secteur connu", byTier((c) => c.communes - c.missing.length), communes, "Avec la carte ANAP seule (Non vérifié), le secteur est connu mais pas son CMP.")}
+    ${gaugeHtml(data, "Secteurs avec CMP", byTier((c) => c.cmp), total((c) => c.sectors), "Ailleurs, seul l'établissement désigné est connu.")}
+    ${gaugeHtml(data, "Départements dont les CMP sont connus", byTier((c) => (c.cmp ? 1 : 0)), depts.length, "Au moins un secteur du département a son CMP.")}
   </div>`;
 }
 
@@ -148,7 +170,7 @@ function missingHtml(depts) {
 export function statusHtml(data) {
   const depts = Object.entries(data.coverage ?? {});
   return `<p class="small">Données construites le ${esc(data.generated)}.</p>
-    <h2>En chiffres</h2>${gaugesHtml(depts)}
+    <h2>En chiffres</h2>${gaugesHtml(data, depts)}
     <h2>Fiabilité par département</h2>${tiersHtml(data, depts)}
     <p class="small">Les départements et régions d'outre-mer ne sont couverts par aucune source (la carte ANAP ne couvre que la métropole).</p>
     ${deptTableHtml(data, depts)}

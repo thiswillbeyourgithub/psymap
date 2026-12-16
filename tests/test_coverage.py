@@ -22,16 +22,19 @@ GUIDES = {
 NAMES = {"75": "Paris", "92": "Hauts-de-Seine", "59": "Nord", "01": "Ain", "02": "Aisne"}
 
 
-def entry(insee: str, g: str | None = None, covered: bool = True) -> dict:
-    """A commune entry: one part when covered, none otherwise."""
-    e = {"insee": insee, "name": f"C{insee}", "d": insee[:2], "parts": [{"a": "x"}] if covered else [], "streets": False}
+def entry(insee: str, g: str | None = None, covered: bool = True, streets: bool = False) -> dict:
+    """A commune entry: when covered, one part with the sectors "<d>G01"
+    and "<d>I01" of its department, or none and a street index."""
+    d = insee[:2]
+    parts = [{"a": f"{d}G01", "c": f"{d}I01"}] if covered and not streets else []
+    e = {"insee": insee, "name": f"C{insee}", "d": d, "parts": parts, "streets": streets}
     return e | ({"g": g} if g else {})
 
 
 def coverage(today: dt.date = dt.date(2026, 12, 14)) -> dict[str, dict]:
     """dept_coverage on one department of each case."""
     entries = [
-        entry("75101"),
+        entry("75101", streets=True),
         entry("92002"),
         entry("59001", g="anap"),
         entry("01001", g="anap"),
@@ -39,12 +42,17 @@ def coverage(today: dt.date = dt.date(2026, 12, 14)) -> dict[str, dict]:
     ]
     sectors = {
         "75G01": {"d": "75", "st": [{"n": "CMP"}]},
+        "75I01": {"d": "75", "st": [{"n": "CMP"}]},
         "92G01": {"d": "92", "st": [{"n": "CMP"}]},
+        "92I01": {"d": "92", "st": [{"n": "CMP"}]},
         "59G01": {"d": "59", "g": "f2rsm-cmp", "st": [{"n": "CMP"}]},
+        "59I01": {"d": "59", "g": "anap", "st": []},
         "59G17": {"d": "59", "g": "anap", "st": []},
         "01G01": {"d": "01", "g": "anap", "st": []},
     }
-    return dept_coverage(entries=entries, sectors=sectors, guides=GUIDES, names=NAMES, today=today)
+    # Paris (rank 0) has its sectors on its street rows only.
+    streets = [["A rue", 0, "", [], "75G01", "75I01", 3]]
+    return dept_coverage(entries=entries, streets=streets, sectors=sectors, guides=GUIDES, names=NAMES, today=today)
 
 
 def test_tier_rules() -> None:
@@ -63,9 +71,17 @@ def test_tier_rules() -> None:
     assert list(cov) == list(NAMES)
     assert {c["tier"] for c in cov.values()} <= set(TIERS)
     assert "Hauts-de-Seine 2018" in cov["92"]["why"]
-    assert "CMP de 1 secteurs sur 2" in cov["59"]["why"]
+    assert "CMP de 1 secteurs sur 3" in cov["59"]["why"]
     assert cov["59"]["src"] == ["anap", "f2rsm-cmp"]
-    assert (cov["59"]["sectors"], cov["59"]["cmp"]) == (2, 1)
+    assert (cov["59"]["sectors"], cov["59"]["cmp"]) == (3, 1)
+
+
+def test_complete_communes() -> None:
+    """A commune is complete when its adult and child sectors (from its
+    parts, or its street rows for Paris) all have a CMP: Paris and the
+    Hauts-de-Seine are, the Nord commune is not (its ANAP child sector has
+    no CMP), nor the Ain (ANAP alone) or an absent department."""
+    assert {d: c["complete"] for d, c in coverage().items()} == {"75": 1, "92": 1, "59": 0, "01": 0, "02": 0}
 
 
 def test_missing_communes() -> None:
@@ -106,4 +122,8 @@ def test_built_tiers(data: dict, france: dict) -> None:
     assert tiers["59"] == tiers["35"] == "fragile"  # ANAP map plus a CMP document
     assert tiers["01"] == "unchecked"
     assert "absent" not in tiers.values()
+    # Every Paris arrondissement has its sectors and CMPs; the ANAP map
+    # alone, or Toulouse without the CMPs of its child sectors, has none.
+    assert cov["75"]["complete"] == cov["75"]["communes"] == 20
+    assert cov["01"]["complete"] == cov["31"]["complete"] == 0
     assert set(data["coverage"]) == {"75", "77", "78", "91", "92", "93", "94", "95", "60", "02"}

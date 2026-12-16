@@ -381,13 +381,24 @@ a { color: var(--accent-text); }
 .status-page details { margin: 0.4rem 0; }
 .status-page summary { cursor: pointer; font-weight: 600; }
 /* Gauges of the status page (status.js gaugeHtml): cards on a grid, one
-   column on a phone, as many 15rem columns as fit on a wider screen. */
+   column on a phone, as many 15rem columns as fit on a wider screen; the
+   goal card takes a whole row. The bar is split into one segment per tier,
+   in the colors of the .tier badges (.t-<tier>), on a neutral ground that
+   stands for what is still missing. */
 .gauges { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.6rem; }
 .gauge { background: var(--card); border: 1px solid var(--line); border-radius: 0.6rem; padding: 0.5rem 0.7rem; }
+.gauge.goal { grid-column: 1 / -1; border-color: var(--accent); }
 .gauge-head { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.85rem; }
+.gauge.goal .gauge-head { font-size: 1rem; }
 .gauge-head b { white-space: nowrap; }
-.gauge-bar { height: 0.5rem; border-radius: 0.25rem; background: var(--accent-soft); overflow: hidden; margin: 0.35rem 0 0.25rem; }
-.gauge-bar span { display: block; height: 100%; background: var(--accent); }
+.gauge-bar { display: flex; height: 0.6rem; border-radius: 0.3rem; background: var(--line); overflow: hidden; margin: 0.35rem 0 0.25rem; }
+.gauge-bar span { height: 100%; }
+.gauge-tiers { display: flex; flex-wrap: wrap; gap: 0.2rem 0.8rem; margin: 0 0 0.15rem; font-size: 0.78rem; }
+.gauge-tiers i { display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 0.15rem; margin-right: 0.3rem; }
+.t-ok { background: var(--ok); }
+.t-fragile { background: var(--warn); }
+.t-unchecked { background: var(--muted); }
+.t-absent { background: var(--bad); }
 .gauge .small { margin: 0; }
 .info { background: var(--info-bg); }
 details summary { cursor: pointer; color: var(--accent-text); font-size: 0.88rem; margin: 0.4rem 0; }

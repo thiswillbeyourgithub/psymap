@@ -24,10 +24,15 @@ An entry, e.g. for the Hauts-de-Seine::
     "92": {"name": "Hauts-de-Seine", "tier": "fragile",
            "why": "guide Hauts-de-Seine 2018 : édition de plus de 5 ans, ...",
            "src": ["92"], "communes": 36, "missing": [],
-           "sectors": 23, "cmp": 23}
+           "sectors": 23, "cmp": 23, "complete": 36}
 
 "missing" lists the official communes absent from the sources as [INSEE,
 name] pairs (Vitry-le-François in the Marne, absent from the ANAP export).
+"cmp" counts the sectors with at least one structure (has_cmp).
+"complete" counts the communes that reached the goal of psymap: both the
+adult and the child sector of every part (or street) of the commune known,
+each with its CMP, whose structures carry their address and phone. A commune
+of the ANAP map alone is never complete (sectors without CMP).
 
 Overseas departments are not listed: no source covers them and DEPT_NAMES
 leaves them out (the status page says so).
@@ -72,6 +77,43 @@ def edition_year(guide: dict) -> int | None:
     return int(m.group(1)) if m else None
 
 
+def has_cmp(sector: dict | None) -> bool:
+    """
+    Whether a sector lists its CMP (any structure: the sector pages and
+    the CMP directories give each one with its address and phone).
+
+    Examples
+    --------
+    >>> has_cmp({"st": [{"n": "CMP"}]}), has_cmp({"st": []}), has_cmp(None)
+    (True, False, False)
+    """
+    return bool(sector and sector["st"])
+
+
+def is_complete(pairs: list[tuple[str, str]], sectors: dict[str, dict]) -> bool:
+    """
+    Whether a commune reached the goal: at least one (adult, child) sector
+    pair, and every sector of every pair has its CMP (has_cmp).
+
+    Parameters
+    ----------
+    pairs : list[tuple[str, str]]
+        (adult, child) sector codes of each part and street of the commune,
+        e.g. ``[("92G01", "92I01")]``; a code is "" when unknown.
+    sectors : dict[str, dict]
+        All sector entries, by code.
+
+    Examples
+    --------
+    >>> secs = {"92G01": {"st": [{"n": "CMP"}]}, "92I01": {"st": [{"n": "CMP"}]}, "01I01": {"st": []}}
+    >>> is_complete([("92G01", "92I01")], secs), is_complete([("92G01", "01I01")], secs)
+    (True, False)
+    >>> is_complete([("92G01", "")], secs), is_complete([], secs)
+    (False, False)
+    """
+    return bool(pairs) and all(has_cmp(sectors.get(code)) for pair in pairs for code in pair)
+
+
 def names_text(guides: dict[str, dict], keys: list[str]) -> str:
     """The names of some sources, joined by " ; " (source_name)."""
     return " ; ".join(source_name(guides[k]) for k in keys)
@@ -80,6 +122,7 @@ def names_text(guides: dict[str, dict], keys: list[str]) -> str:
 def dept_coverage(
     *,
     entries: list[dict],
+    streets: list[list],
     sectors: dict[str, dict],
     guides: dict[str, dict],
     names: dict[str, str],
@@ -94,6 +137,11 @@ def dept_coverage(
         All commune entries (build_data.CommuneTable.entries), e.g.
         ``{"insee": "92002", "name": "Antony", "d": "92", "parts": [...],
         "streets": False, ...}``.
+    streets : list[list]
+        Street index rows, ``[name, rank of the commune in entries,
+        numbers, ranges, adult sector, child sector, page]``: the sectors
+        of the communes with ``"streets": True`` (Paris, Saint-Denis,
+        Montreuil).
     sectors : dict[str, dict]
         All sector entries, e.g. "92G01" -> ``{"d": "92", "st": [...]}``.
     guides : dict[str, dict]
@@ -113,6 +161,11 @@ def dept_coverage(
     by_dept: dict[str, list[dict]] = {}
     for e in entries:
         by_dept.setdefault(e["d"], []).append(e)
+    # (adult, child) sectors of each commune rank, from its street rows.
+    street_pairs: dict[int, list[tuple[str, str]]] = {}
+    for s in streets:
+        street_pairs.setdefault(s[1], []).append((s[4], s[5]))
+    rank = {id(e): i for i, e in enumerate(entries)}
     secs_by_dept: dict[str, list[dict]] = {}
     for s in sectors.values():
         secs_by_dept.setdefault(s["d"], []).append(s)
@@ -126,7 +179,14 @@ def dept_coverage(
         commune_src = {e.get("g") or d for e in covered}
         sector_src = {s.get("g") or d for s in secs}
         src = sorted(commune_src | sector_src)
-        with_cmp = sum(1 for s in secs if s["st"])
+        with_cmp = sum(1 for s in secs if has_cmp(s))
+        complete = sum(
+            1
+            for e in covered
+            if is_complete(
+                [(p.get("a", ""), p.get("c", "")) for p in e["parts"]] + street_pairs.get(rank[id(e)], []), sectors
+            )
+        )
         if not covered:
             tier, why = "absent", "Aucune commune de ce département dans les sources."
         elif "anap" in commune_src:
@@ -157,5 +217,6 @@ def dept_coverage(
             "missing": [[e["insee"], e["name"]] for e in own if not (e["parts"] or e["streets"])],
             "sectors": len(secs),
             "cmp": with_cmp,
+            "complete": complete,
         }
     return out
