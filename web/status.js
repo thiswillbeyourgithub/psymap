@@ -1,5 +1,6 @@
 /*
- * psymap status page (status/index.html): the roadmap of the data. For each
+ * psymap status page (status/index.html): the roadmap of the data. Gauges of
+ * the totals (departments, communes, sectors with a CMP), then for each
  * department its reliability tier (computed at build time by
  * parser/coverage.py and stored in the "coverage" meta field), then every
  * discrepancy found between or inside the sources (parser/issues.py), then
@@ -14,6 +15,49 @@
  */
 
 import { esc, issueText, tierBadge, loadData, mergeData, LOAD_ERROR, showError, initPage } from "./common.js";
+
+/**
+ * One gauge: a label, "n / total (pct %)" and a bar filled to n / total.
+ * The bar is a plain div (not <meter>, whose look differs per browser and
+ * barely takes CSS); role="meter" and its aria values give screen readers
+ * the same numbers.
+ * @param {string} label what is counted, e.g. "Communes couvertes"
+ * @param {number} n how many have it, e.g. 34749
+ * @param {number} total how many there are, e.g. 34788
+ * @param {string} about one line on what "having it" means
+ * @returns {string} HTML
+ */
+function gaugeHtml(label, n, total, about) {
+  // Floor, not round: 34749 / 34788 must not read "100 %" while 39
+  // communes are missing.
+  const pct = total ? Math.floor((100 * n) / total) : 0;
+  const fmt = (x) => x.toLocaleString("fr-FR");
+  return `<div class="gauge">
+    <div class="gauge-head"><span>${esc(label)}</span><b>${fmt(n)} / ${fmt(total)} (${pct} %)</b></div>
+    <div class="gauge-bar" role="meter" aria-label="${esc(label)}" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${n}"><span style="width: ${pct}%"></span></div>
+    <p class="small">${esc(about)}</p>
+  </div>`;
+}
+
+/**
+ * The gauges at the top of the page: totals over every department of
+ * data.coverage (parser/coverage.py dept_coverage), e.g. for the full data
+ * 96 departments, 34788 official communes, 1115 sectors.
+ * @param {[string, object][]} depts entries of data.coverage
+ * @returns {string} HTML
+ */
+function gaugesHtml(depts) {
+  const sum = (f) => depts.reduce((s, [, c]) => s + f(c), 0);
+  const count = (f) => depts.filter(([, c]) => f(c)).length;
+  const communes = sum((c) => c.communes);
+  return `<div class="gauges">
+    ${gaugeHtml("Départements couverts", count((c) => c.tier !== "absent"), depts.length, "Au moins une source donne le secteur de leurs communes.")}
+    ${gaugeHtml("Départements vérifiés", count((c) => c.tier === "ok"), depts.length, "Source officielle récente, CMP de chaque secteur.")}
+    ${gaugeHtml("Communes couvertes", sum((c) => c.communes - c.missing.length), communes, "Communes officielles dont une source donne le secteur.")}
+    ${gaugeHtml("Communes dans un département vérifié", sum((c) => (c.tier === "ok" ? c.communes : 0)), communes, "Le résultat de la recherche y est le plus sûr.")}
+    ${gaugeHtml("Secteurs avec CMP", sum((c) => c.cmp), sum((c) => c.sectors), "Ailleurs, seul l'établissement désigné est connu.")}
+  </div>`;
+}
 
 /**
  * Summary of the tiers: how many departments each, as list items with their
@@ -104,6 +148,7 @@ function missingHtml(depts) {
 export function statusHtml(data) {
   const depts = Object.entries(data.coverage ?? {});
   return `<p class="small">Données construites le ${esc(data.generated)}.</p>
+    <h2>En chiffres</h2>${gaugesHtml(depts)}
     <h2>Fiabilité par département</h2>${tiersHtml(data, depts)}
     <p class="small">Les départements et régions d'outre-mer ne sont couverts par aucune source (la carte ANAP ne couvre que la métropole).</p>
     ${deptTableHtml(data, depts)}

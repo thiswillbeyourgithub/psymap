@@ -380,6 +380,15 @@ a { color: var(--accent-text); }
 .status-page tr:target { background: var(--accent-soft); }
 .status-page details { margin: 0.4rem 0; }
 .status-page summary { cursor: pointer; font-weight: 600; }
+/* Gauges of the status page (status.js gaugeHtml): cards on a grid, one
+   column on a phone, as many 15rem columns as fit on a wider screen. */
+.gauges { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.6rem; }
+.gauge { background: var(--card); border: 1px solid var(--line); border-radius: 0.6rem; padding: 0.5rem 0.7rem; }
+.gauge-head { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.85rem; }
+.gauge-head b { white-space: nowrap; }
+.gauge-bar { height: 0.5rem; border-radius: 0.25rem; background: var(--accent-soft); overflow: hidden; margin: 0.35rem 0 0.25rem; }
+.gauge-bar span { display: block; height: 100%; background: var(--accent); }
+.gauge .small { margin: 0; }
 .info { background: var(--info-bg); }
 details summary { cursor: pointer; color: var(--accent-text); font-size: 0.88rem; margin: 0.4rem 0; }
 .sugg { margin: 0.3rem 0 0.5rem; font-size: 0.85rem; color: var(--muted); }

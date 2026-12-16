@@ -394,6 +394,25 @@ test("statusHtml: one row per department, best tier first, every issue listed", 
   for (const i of data.issues) assert.ok(h.includes(esc(i.text)));
 });
 
+test("statusHtml gauges: totals of the coverage, floored percentages", () => {
+  // Two made-up departments: 2 + 1 communes, the one of the "absent"
+  // department missing; 4 sectors with 1 CMP.
+  const cov = {
+    "01": { name: "Ain", tier: "ok", why: "", communes: 2, missing: [], sectors: 3, cmp: 1 },
+    "02": { name: "Aisne", tier: "absent", why: "", communes: 1, missing: [["02001", "X"]], sectors: 1, cmp: 0 },
+  };
+  const h = statusHtml({ ...data, coverage: cov });
+  const gauge = (label) => h.match(new RegExp(`<span>${label}</span><b>([^<]*)</b>`))[1];
+  assert.equal(gauge("Départements couverts"), "1 / 2 (50 %)");
+  assert.equal(gauge("Départements vérifiés"), "1 / 2 (50 %)");
+  // 2 / 3 is floored to 66 %, never rounded up (a gauge must not read
+  // 100 % while communes are missing).
+  assert.equal(gauge("Communes couvertes"), "2 / 3 (66 %)");
+  assert.equal(gauge("Communes dans un département vérifié"), "2 / 3 (66 %)");
+  assert.equal(gauge("Secteurs avec CMP"), "1 / 4 (25 %)");
+  assert.match(h, /role="meter" aria-label="Communes couvertes" aria-valuemin="0" aria-valuemax="3" aria-valuenow="2"><span style="width: 66%">/);
+});
+
 test("showError sends plain text to the red banner, or to the console without it", () => {
   const shown = [];
   showError("Service d'adresses injoignable.", { showErrorBanner: (m) => shown.push(m) });
