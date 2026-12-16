@@ -94,7 +94,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `web/search.js` | Search engine and autocompletion (pure functions) |
 | `web/common.js` | Data loading, shared rendering, zone filter, umami tag, update check, release notes helpers |
 | `web/app.js`, `web/index.html` | Search page, phone first |
-| `web/status.js`, `web/status/index.html` | "État des sources" page (`/status/`): reliability of each department, all inconsistencies, communes missing from the sources. Not cached offline |
+| `web/status.js`, `web/status/index.html` | "État des sources" page (`/status/`): gauges of the totals, reliability of each department (best tier first), all inconsistencies, communes missing from the sources. Not cached offline |
 | `web/print.js`, `web/print.html` | Printable sheet |
 | `web/theme.js`, `web/style.css` | Purple day / night theme |
 | `web/logger.js`, `web/error-banner.js`, `web/debug.js` | Console ring buffer, error banners, `?debug=1` (see the table above) |

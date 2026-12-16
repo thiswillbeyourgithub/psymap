@@ -95,13 +95,14 @@ status bar color; theme.js keeps it equal to the page background. -->
       </div>
       <!-- Zone selector (app.js `zone`, common.js zoneData): Ile-de-France
            (Psycom guides) or every department psymap has, which adds the
-           ones read from other sources (Oise and Aisne so far). "Toute la France" is
-           experimental: never the default, and it keeps its visible tag.
+           ones read from other sources (mostly the ANAP map). "Toute la France" is
+           experimental: never the default, it keeps its visible tag, and
+           choosing it opens the #zone-fr-warn dialog (app.js).
            Remembered across visits like the ages. -->
       <div class="seg" role="radiogroup" aria-label="Zone couverte">
         <label><input type="radio" name="zone" value="idf" checked> Île-de-France</label>
-        <label title="Ajoute les départements hors Île-de-France déjà couverts (Oise et Aisne pour l'instant), d'après les arrêtés de sectorisation des ARS."><input type="radio" name="zone" value="fr" aria-describedby="zone-fr"> Toute la France <span class="tag">expérimental</span></label>
-        <span id="zone-fr" hidden>Expérimental : hors Île-de-France, seules l'Oise et l'Aisne sont couvertes pour l'instant.</span>
+        <label title="Ajoute les autres départements de métropole, couverts de façon incomplète : voir l'état des sources."><input type="radio" name="zone" value="fr" aria-describedby="zone-fr"> Toute la France <span class="tag">expérimental</span></label>
+        <span id="zone-fr" hidden>Expérimental : hors Île-de-France, les données sont incomplètes et souvent sans CMP.</span>
       </div>
       <div class="modes">
         <button id="adv-toggle" type="button" class="link" aria-expanded="false" aria-controls="adv">Recherche avancée (commune, voie, numéro)</button>
@@ -135,6 +136,18 @@ status bar color; theme.js keeps it equal to the page background. -->
     <p>Le <a href="https://github.com/thiswillbeyourgithub/psymap" target="_blank" rel="noopener">code source</a> est sur GitHub. Une erreur dans un secteur, une adresse introuvable, une idée ? <a href="https://github.com/thiswillbeyourgithub/psymap/issues" target="_blank" rel="noopener">Signaler un problème</a> (compte GitHub nécessaire).</p>
     <p><button type="button" class="link" id="whats-new-btn">Nouveautés et historique des versions</button></p>
     <p><button type="button" id="copy-logs">Copier les journaux</button> <span class="small" id="copy-logs-note">Version, navigateur et messages techniques de cette page, à joindre à un signalement. L'adresse cherchée en est retirée.</span></p>
+  </dialog>
+  <!-- Shown by app.js each time the user picks the zone "Toute la France":
+       outside Île-de-France most departments only have the ANAP map
+       (sector and designated hospital, no CMP), so the results must not be
+       read as complete. No figures here: the status page has them, built
+       from the data, so this text cannot go stale. -->
+  <dialog id="zone-fr-warn" aria-labelledby="zone-fr-warn-title">
+    <form method="dialog"><button class="icon-btn close" aria-label="Fermer">×</button></form>
+    <h2 id="zone-fr-warn-title">Données incomplètes</h2>
+    <p>Hors Île-de-France, la couverture est <b>incomplète</b> : dans la plupart des départements, psymap ne connaît que le secteur de chaque commune et l'établissement désigné (carte ANAP), sans le CMP ni recoupement avec une autre source. Vérifiez toujours grâce au lien sous chaque résultat.</p>
+    <p>La page <a href="status/">état des sources</a> donne, pour chaque département, ce qui est couvert et avec quelle fiabilité.</p>
+    <form method="dialog"><button class="primary">Compris</button></form>
   </dialog>
   <!-- Release notes (changelog.json), filled by app.js: after an update the
        versions this browser has not run yet, from About every version. -->

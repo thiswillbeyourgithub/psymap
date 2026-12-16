@@ -778,6 +778,10 @@ document.addEventListener("change", (e) => {
   if (e.target.name !== "zone") return;
   zone = e.target.value;
   storageSet("localStorage", ZONE_KEY, zone);
+  // "change" fires only on a user's click, never for the zone restored at
+  // load (set through .checked above), so the warning is not shown on every
+  // visit of someone who stays in "fr", only each time they pick it.
+  if (zone === "fr") $("#zone-fr-warn").showModal();
   if (!fullData) return;
   refreshZone();
   ensureFrance();

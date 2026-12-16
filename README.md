@@ -86,7 +86,7 @@ Les boutons « Adulte et enfant », « Adulte » et « Enfant / ado » restreign
 <details>
 <summary>Zone : Île-de-France ou toute la France (expérimental)</summary>
 
-Par défaut, la recherche porte sur l'Île-de-France. Le choix « Toute la France » ajoute les départements lus dans d'autres sources. Le choix est gardé d'une visite à l'autre.
+Par défaut, la recherche porte sur l'Île-de-France. Le choix « Toute la France » ajoute les départements lus dans d'autres sources ; à chaque fois qu'on le choisit, une fenêtre rappelle que ces données sont incomplètes et renvoie à la page « état des sources » (`/status/`), qui commence par des jauges (départements couverts et vérifiés, communes couvertes, secteurs dont le CMP est connu). Le choix est gardé d'une visite à l'autre.
 
 Hors Île-de-France, une commune donne directement ses secteurs adulte et enfant ; il n'y a pas d'index des rues. Le CPOA étant parisien, l'application rappelle d'appeler le 15 en cas d'urgence.
 
