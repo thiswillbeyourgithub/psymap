@@ -24,7 +24,7 @@ being reviewed. Each one is parsed by its own module:
   "rouvray-consultations-4": transcribed_cmps.py (Seine-Maritime, web pages).
 - "epsm29-*", "chu-brest-cmp", "chu-brest-psychiatrie-adulte",
   "ch-landerneau-psychiatrie": transcribed_cmps.py (Finistère, web pages).
-- "epsm-metz-jury-adulte", "hem-*": transcribed_cmps.py (Moselle, web pages).
+- "epsm-metz-jury-adulte", "hem-*", "chr-cmp-*": transcribed_cmps.py (Moselle, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -549,6 +549,28 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "e90c098780daf4ae9794b90d2188bac3d32906a9421df7543de226f095b18fd9",
         "file": "hem-cmpi-forbach-freyming-2026.html",
+    },
+    # Its commune list (Thionville, Terville, Audun-le-Tiche...) is ANAP 57G16.
+    "chr-cmp-1er-secteur-thionville": {
+        "name": "Page « Centre médico-psychologique 1er secteur Thionville », site du CHR Metz-Thionville, décembre 2026",
+        "title": "CHR Metz-Thionville, Centre médico-psychologique 1er secteur Thionville",
+        "edition": "décembre 2026",
+        "url": "https://chr-metz-thionville.fr/offre-de-soins/pole-psychiatrie-psychotherapie-sante-mentale/centre-medico-psychologique-1er-secteur-thionville/",
+        "archive": "https://web.archive.org/web/20261219044911id_/https://chr-metz-thionville.fr/offre-de-soins/pole-psychiatrie-psychotherapie-sante-mentale/centre-medico-psychologique-1er-secteur-thionville/",
+        "pinned": "archive",
+        "sha256": "dc5b7682a44fcd39ead380e42e2b90acb9b1838429e8b3a9cd9a2f4d12c09b41",
+        "file": "chr-cmp-1er-secteur-thionville-2026.html",
+    },
+    # Its commune list (Yutz, Guénange, Bouzonville, Cattenom...) is ANAP 57G17; FINESS put this CMP under 57G16.
+    "chr-cmp-2e-secteur-thionville": {
+        "name": "Page « Centre médico-psychologique 2e secteur Thionville », site du CHR Metz-Thionville, décembre 2026",
+        "title": "CHR Metz-Thionville, Centre médico-psychologique 2e secteur Thionville",
+        "edition": "décembre 2026",
+        "url": "https://chr-metz-thionville.fr/offre-de-soins/pole-psychiatrie-psychotherapie-sante-mentale/centre-medico-psychologique-2e-secteur-thionville/",
+        "archive": "https://web.archive.org/web/20261219044909id_/https://chr-metz-thionville.fr/offre-de-soins/pole-psychiatrie-psychotherapie-sante-mentale/centre-medico-psychologique-2e-secteur-thionville/",
+        "pinned": "archive",
+        "sha256": "0b335a82482f3d3f6ca5cb474bdff574c93a6e8a1e0bdac4b265ce7dde40264c",
+        "file": "chr-cmp-2e-secteur-thionville-2026.html",
     },
 }
 
