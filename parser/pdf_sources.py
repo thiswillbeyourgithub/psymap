@@ -32,7 +32,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-rouffach-*": same (Haut-Rhin, leaflets and a web page).
 - "cpn-cmp-*", "msm-psychiatrie": same (Meurthe-et-Moselle, web pages).
 - "chu-clermont-*", "sante-fr-ambert-cmp-63g02": same (Puy-de-Dôme, web pages).
-- "fsjd-*", "ahb-plaquette-cmp": same (Côtes-d'Armor, a web page and leaflets).
+- "fsjd-*", "ahb-plaquette-cmp", "bon-sauveur-cmp-*": same (Côtes-d'Armor, a web page and leaflets).
 - "epsm-marne-*": same (Marne, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
@@ -999,6 +999,47 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "6f755a79754f3c34b166ccb433e4aa54892b17191e125532b6dcbd2276948911",
         "file": "epsm-marne-vitry-sezanne-2026.html",
+    },
+    # Côtes-d'Armor, Fondation Bon Sauveur (Bégard). The leaflets (still
+    # online, byte-identical to their 2023 Wayback copies) name no sector;
+    # Bégard and Guingamp/Pabu are in 22G02, Paimpol and Saint-Quay-Portrieux
+    # in 22G03 on the ANAP map. The CMP page, whose Lannion address differs
+    # from the 2020 leaflet, cannot be archived (Save Page Now fails).
+    "bon-sauveur-cmp-begard": {
+        "name": "Plaquette « Centre médico-psychologique de Bégard », Fondation Bon Sauveur, janvier 2020",
+        "title": "Fondation Bon Sauveur, CMP de Bégard",
+        "edition": "janvier 2020",
+        "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Begard_CMP_Plaquette.pdf",
+        "archive": "https://web.archive.org/web/20230609104449id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Begard_CMP_Plaquette.pdf",
+        "sha256": "1cd3aa28d4fcd60d96f78b1b2ae57a3410ce3fdfcf20043febdf91c0383a8506",
+        "file": "bon-sauveur-cmp-begard-2020.pdf",
+    },
+    "bon-sauveur-cmp-guingamp": {
+        "name": "Plaquette « Centre médico-psychologique de Guingamp », Fondation Bon Sauveur, janvier 2020",
+        "title": "Fondation Bon Sauveur, CMP de Guingamp",
+        "edition": "janvier 2020",
+        "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Guingamp_CMP_Plaquette.pdf",
+        "archive": "https://web.archive.org/web/20230609104511id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Guingamp_CMP_Plaquette.pdf",
+        "sha256": "ce2fa8a6ca31ef6d4ba3dc6729ac4df3587b7f3c04081e766e3db9238b5200dc",
+        "file": "bon-sauveur-cmp-guingamp-2020.pdf",
+    },
+    "bon-sauveur-cmp-paimpol": {
+        "name": "Plaquette « Centre médico-psychologique de Paimpol », Fondation Bon Sauveur, janvier 2020",
+        "title": "Fondation Bon Sauveur, CMP de Paimpol",
+        "edition": "janvier 2020",
+        "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Paimpol_CMP_Plaquette.pdf",
+        "archive": "https://web.archive.org/web/20230609104409id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Paimpol_CMP_Plaquette.pdf",
+        "sha256": "24f46389778ddebe74bf714e36944925d4c5c6f83562a1d7e7bdc730eb3da7ce",
+        "file": "bon-sauveur-cmp-paimpol-2020.pdf",
+    },
+    "bon-sauveur-cmp-saint-quay": {
+        "name": "Plaquette « Centre médico-psychologique de Saint-Quay-Portrieux », Fondation Bon Sauveur, janvier 2020",
+        "title": "Fondation Bon Sauveur, CMP de Saint-Quay-Portrieux",
+        "edition": "janvier 2020",
+        "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Saint-Quay_CMP_Plaquette.pdf",
+        "archive": "https://web.archive.org/web/20230609104411id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Saint-Quay_CMP_Plaquette.pdf",
+        "sha256": "3d33fa4aa8c56b18ec1912f760cac90a10678f299bdd9e4f736a21000c2c3390",
+        "file": "bon-sauveur-cmp-saint-quay-2020.pdf",
     },
 }
 
