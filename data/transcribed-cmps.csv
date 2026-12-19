@@ -424,3 +424,5 @@ sante-fr-thiers-consultation-psychiatrie,0,63G01,Consultation psychiatrie adulte
 sante-fr-lunel-cmp-pagnol-34g03,0,34G03,CMP adultes Pagnol,"23 rue de l'Artisanat, 34400 Lunel",04 67 33 98 00 / 04 67 33 67 33,
 sante-fr-montpellier-cmp-pompignane-34g03,0,34G03,CMP adultes Pompignane,"502 rue Louise Michel, 34000 Montpellier",04 67 33 27 50,
 sante-fr-rioz-cmpa,0,70G04,CMP adultes de Rioz,"Rue du Clair Soleil, 70190 Rioz",03 84 68 25 00,"La fiche ne donne pas le secteur, Rioz est en 70G04 selon l'ANAP ; le numéro est le seul donné par la fiche, probablement un standard de l'AHBFC."
+sante-fr-montceau-cmp-adulte,0,71G03,CMP adulte de Montceau-les-Mines,"4 Avenue Saint-exupéry, 71300 Montceau-les-Mines",03 85 58 72 32,"La fiche ne donne pas le secteur, Montceau-les-Mines est en 71G03 selon l'ANAP."
+sante-fr-montceau-cmp-enfant,0,71I02,CMP enfant de Montceau-les-Mines,"4 Avenue Saint-exupéry, 71300 Montceau-les-Mines",03 85 58 72 32,"La fiche ne donne pas le secteur, Montceau-les-Mines est en 71I02 selon l'ANAP ; même numéro que le CMP adulte."

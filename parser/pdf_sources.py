@@ -89,6 +89,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-thiers-consultation-psychiatrie": transcribed_cmps.py (Puy-de-Dôme, web page).
 - "sante-fr-lunel-cmp-pagnol-34g03", "sante-fr-montpellier-cmp-pompignane-34g03": transcribed_cmps.py (Hérault, web pages).
 - "sante-fr-rioz-cmpa": transcribed_cmps.py (Haute-Saône, web page).
+- "sante-fr-montceau-cmp-adulte", "sante-fr-montceau-cmp-enfant": transcribed_cmps.py (Saône-et-Loire, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2332,6 +2333,27 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "92cb4b7bf28c522125ff7a417c988258576566ac097827e56ff1415fc465fd76",
         "file": "sante-fr-rioz-cmpa-2026.html",
+    },
+    # Santé.fr (ROR) pages of the adult and child CMP of Montceau-les-Mines (EPSM 71), sectors 71G03 and 71I02.
+    "sante-fr-montceau-cmp-adulte": {
+        "name": "Fiche « CMP adulte Montceau » de l'EPSM 71, Santé.fr, août 2026",
+        "title": "Santé.fr, CMP adulte de Montceau-les-Mines (EPSM 71)",
+        "edition": "août 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/montceau-les-mines/hopital-de-jour-saint-exupery/cmp-adulte-montceau",
+        "archive": "https://web.archive.org/web/20260809080237id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/montceau-les-mines/hopital-de-jour-saint-exupery/cmp-adulte-montceau",
+        "pinned": "archive",
+        "sha256": "5a676ede92a94836fac66b5659d1a4838bbfb8c41fb98bc486252beb6d3285c7",
+        "file": "sante-fr-montceau-cmp-adulte-2026.html",
+    },
+    "sante-fr-montceau-cmp-enfant": {
+        "name": "Fiche « CMP enfant Montceau » de l'EPSM 71, Santé.fr, août 2026",
+        "title": "Santé.fr, CMP enfant de Montceau-les-Mines (EPSM 71)",
+        "edition": "août 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/montceau-les-mines/hopital-de-jour-saint-exupery/cmp-enfant-montceau",
+        "archive": "https://web.archive.org/web/20260811134918id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/montceau-les-mines/hopital-de-jour-saint-exupery/cmp-enfant-montceau",
+        "pinned": "archive",
+        "sha256": "e23496653d68537680eab83503403e34122eb17a8df46877e34f943841f5c7b8",
+        "file": "sante-fr-montceau-cmp-enfant-2026.html",
     },
 }
 
