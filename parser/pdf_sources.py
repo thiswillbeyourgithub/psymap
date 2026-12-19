@@ -52,6 +52,7 @@ being reviewed. Each one is parsed by its own module:
 - "ght-coeurgrandest-cmp-adulte": same (Haute-Marne, a web page).
 - "ahbfc-annuaire-sante-mentale": same (Haute-Saône, a web page).
 - "ahbfc-annuaire-aire-urbaine": same (Haute-Saône, a web page).
+- "henri-ey-offre-2024": transcribed_cmps.py (Eure-et-Loir).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1493,6 +1494,18 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "3c6f6899cdbf5d7bf63faf741574a2002d715dd85ed44e370f448102ee1c9c68",
         "file": "ahbfc-annuaire-aire-urbaine-2026.html",
+    },
+    # Eure-et-Loir: the CMP of Chartres shared by 28G01, 28G02 and 28G06
+    # (pages 13 and 15), only in this 2024 booklet of the CH Henri Ey.
+    "henri-ey-offre-2024": {
+        "name": "« Offre de soins et hébergement 2024 », CH Henri Ey (Bonneval), 2024",
+        "title": "CH Henri Ey, offre de soins 2024",
+        "edition": "2024",
+        "url": "https://www.ch-henriey.fr/Contenu/telechargement/Offre%20de%20soins%20et%20hebergement%202024.pdf",
+        "archive": "https://web.archive.org/web/20261219141530id_/https://www.ch-henriey.fr/Contenu/telechargement/Offre%20de%20soins%20et%20hebergement%202024.pdf",
+        "pinned": "archive",
+        "sha256": "a4bf66fc4ff8bb2879e875f74a05e8f393d1302a56574b96d4983fa0931f721f",
+        "file": "ch-henri-ey-offre-de-soins-2024.pdf",
     },
 }
 
