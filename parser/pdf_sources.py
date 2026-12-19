@@ -69,6 +69,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-drome-vivarais-consultations": transcribed_cmps.py (Drôme, web page).
 - "ch-mont-de-marsan-secteur-landes-sud": transcribed_cmps.py (Landes, web page, capture of a removed page).
 - "arseaa-cmp-31i03": transcribed_cmps.py (Haute-Garonne, web page).
+- "chgm-livret-enfants": transcribed_cmps.py (Haute-Garonne, PDF).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1719,6 +1720,20 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "bd715e9d51cd4a0ea4f150ab6d2a9da38ef126acad95149d245a2144e5344a71",
         "file": "arseaa-cmp-31i03-2026.html",
+    },
+    # Haute-Garonne, CH Gérard Marchant, livret d'accueil enfants et adolescents
+    # 2025 : page 32, adresses des CMP, CATTP et hôpitaux de jour du secteur enfants
+    # 31I02. Repris : les CMP et le CATTP du Comminges (seul lieu du livret à
+    # Saint-Gaudens, sans CMP). Les hôpitaux de jour vont en note.
+    "chgm-livret-enfants": {
+        "name": "CH Gérard Marchant",
+        "title": "Livret d'accueil enfants et adolescents",
+        "edition": "2025",
+        "url": "https://www.ch-marchant.fr/automne_modules_files/pmedia/public/r36512_9_livret_accueil_enfants-adolescents_2025.pdf",
+        "archive": "https://web.archive.org/web/20261219184739id_/https://www.ch-marchant.fr/automne_modules_files/pmedia/public/r36512_9_livret_accueil_enfants-adolescents_2025.pdf",
+        "pinned": "archive",
+        "sha256": "73c89249658d52cb3c368710eeac97b1bd905a0e642143a35801d1904901b775",
+        "file": "chgm-livret-enfants-2025.pdf",
     },
 }
 
