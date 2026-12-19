@@ -36,6 +36,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-marne-*": same (Marne, web pages).
 - "ch-montfavet-offre-adulte": same (Vaucluse, a web page).
 - "chu-montpellier-secteurs": same (Hérault, a web page).
+- "chu-nantes-*": same (Loire-Atlantique, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1071,6 +1072,30 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "664f88b876268f3cca39bf3188bf8c9ef719b9cdb1af6652ab8549eb40493497",
         "file": "chu-montpellier-secteurs-2026.html",
+    },
+    # Loire-Atlantique, CHU de Nantes. Its sectors are numbered 1 to 5, not
+    # coded: sector 1 (Saint-Herblain, Indre, Couëron) is 44G01 on the ANAP
+    # map (which puts Couëron in 44G02), and the towns of sector 2 are those
+    # of 44G03 and 44G04 together. Sectors 3 to 5 are parts of Nantes, left out.
+    "chu-nantes-psychiatrie-secteur-1": {
+        "name": "Page « Psychiatrie adulte - Secteur 1 », site du CHU de Nantes, décembre 2026",
+        "title": "CHU de Nantes, psychiatrie secteur 1",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-nantes.fr/psychiatrie-secteur-1",
+        "archive": "https://web.archive.org/web/20261219061605id_/https://www.chu-nantes.fr/psychiatrie-secteur-1",
+        "pinned": "archive",
+        "sha256": "b069071999364fff0889db824ae4fd1442423619e51e046069df92798bae62ae",
+        "file": "chu-nantes-psychiatrie-secteur-1-2026.html",
+    },
+    "chu-nantes-cmp-jules-verne": {
+        "name": "Page « Centre médico-psychologique Jules Verne (CMP) », site du CHU de Nantes, décembre 2026",
+        "title": "CHU de Nantes, CMP Jules Verne",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-nantes.fr/centre-medico-psychologique-la-perouse-cmp",
+        "archive": "https://web.archive.org/web/20261219061634id_/https://www.chu-nantes.fr/centre-medico-psychologique-la-perouse-cmp",
+        "pinned": "archive",
+        "sha256": "b5031138329d04106358838b74601b15a749dbef4189f939e493dfc359d08131",
+        "file": "chu-nantes-cmp-jules-verne-2026.html",
     },
 }
 
