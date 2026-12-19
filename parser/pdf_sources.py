@@ -24,6 +24,7 @@ being reviewed. Each one is parsed by its own module:
   "rouvray-consultations-4": transcribed_cmps.py (Seine-Maritime, web pages).
 - "epsm29-*", "chu-brest-cmp", "chu-brest-psychiatrie-adulte",
   "ch-landerneau-psychiatrie": transcribed_cmps.py (Finistère, web pages).
+- "epsm-metz-jury-adulte": transcribed_cmps.py (Moselle, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -456,6 +457,24 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "07d341ce0cca73fa6b275c4e258e1ca4931bb4b502959c76b4e21cbfa66e662f",
         "file": "ch-landerneau-psychiatrie-2026.html",
+    },
+    # Its CMP1 to CMP4 serve the sectors 57G01 to 57G04 and Fameck and
+    # Clouange 57G05: the EPSM's commune-to-CMP table (www.epsm-metz-jury.fr
+    # /wp-content/uploads/2023/10/recherche_CMP_v1_042020.xlsx, a 2020
+    # working document) puts 54 of the 55 communes of its "CMP 1" in the
+    # ANAP 57G01, 9 of 15 of "CMP 2" in 57G02 (the others in 57G05, since
+    # given their own CMPs), 19 of 24 of "CMP 3" in 57G03, 34 of 35 of
+    # "CMP 4" in 57G04 and all of "CMP 5" in 57G05. Its CMP Hayange serves
+    # 57G06, which the ANAP gives to the CHR Metz-Thionville: left out.
+    "epsm-metz-jury-adulte": {
+        "name": "Page « Psychiatrie adulte », site de l'EPSM Metz-Jury, juin 2026",
+        "title": "EPSM Metz-Jury, Psychiatrie adulte",
+        "edition": "juin 2026",
+        "url": "https://www.epsm-metz-jury.fr/psychiatrie-adulte/",
+        "archive": "https://web.archive.org/web/20260612014831id_/https://www.epsm-metz-jury.fr/psychiatrie-adulte/",
+        "pinned": "archive",
+        "sha256": "75f129517787f7c1a39f60ac446a09ec27642f37bb0544e6f5508ee1d1e5d8eb",
+        "file": "epsm-metz-jury-psychiatrie-adulte-2026.html",
     },
 }
 
