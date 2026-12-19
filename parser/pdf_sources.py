@@ -65,6 +65,7 @@ being reviewed. Each one is parsed by its own module:
 - "chlaval-psychiatrie-adulte": transcribed_cmps.py (Mayenne, web page).
 - "ch-annecy-psychiatrie-adulte": transcribed_cmps.py (Haute-Savoie, web page).
 - "sante-fr-nimes-cmp-hoche-30g01": transcribed_cmps.py (Gard, web page).
+- "sante-fr-montpellier-psy-adulte-34g01", "sante-fr-marseille-cmp-lafon-13g04": transcribed_cmps.py (Hérault, Bouches-du-Rhône, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1654,6 +1655,31 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "85dbc695f0699ebc0359ead8cd6a7e0ca623d0c70433b563497dad7acfc899e4",
         "file": "sante-fr-nimes-cmp-hoche-30g01-2026.html",
+    },
+    # Hérault et Bouches-du-Rhône. Fiches Santé.fr (ROR) dont le titre porte le code
+    # de secteur : consultation de psychiatrie adulte « Montpellier 1 - 34G01 » (CHU,
+    # hôpital La Colombière) et CMP Lafon « secteur 13G04 4ème arrondissement »
+    # (AP-HM, hôpital de la Conception). Montpellier et Marseille sont partagés entre
+    # secteurs sans données de rue. Web pages.
+    "sante-fr-montpellier-psy-adulte-34g01": {
+        "name": "Santé.fr",
+        "title": "Consultation psychiatrie adulte - Montpellier 1 - 34G01 (CHU de Montpellier)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-hopital-la-colombiere/consultation-psychiatrie-adulte-montpellier-1-34g01",
+        "archive": "https://web.archive.org/web/20261219181324id_/https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-hopital-la-colombiere/consultation-psychiatrie-adulte-montpellier-1-34g01",
+        "pinned": "archive",
+        "sha256": "4c5d40d7bee85a214b16169d492d87e6b942354309cea08c23dc768c5acc2767",
+        "file": "sante-fr-montpellier-psy-adulte-34g01-2026.html",
+    },
+    "sante-fr-marseille-cmp-lafon-13g04": {
+        "name": "Santé.fr",
+        "title": "CMP Lafon - service Chabannes - secteur 13G04 (AP-HM)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-regional-chr/marseille-5e-arrondissement/ap-hm-hopital-de-la-conception-marseille/cmp-lafon-service-chabannes-secteur-13g04-4eme-arrondissement",
+        "archive": "https://web.archive.org/web/20261219181400id_/https://www.sante.fr/centre-hospitalier-regional-chr/marseille-5e-arrondissement/ap-hm-hopital-de-la-conception-marseille/cmp-lafon-service-chabannes-secteur-13g04-4eme-arrondissement",
+        "pinned": "archive",
+        "sha256": "b17bae35d5b8d2ab0a1a9bf2bd5f8005ca7eb31b2d5e264215ac8f9d1be74e75",
+        "file": "sante-fr-marseille-cmp-lafon-13g04-2026.html",
     },
 }
 
