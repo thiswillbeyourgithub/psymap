@@ -10,7 +10,8 @@ being reviewed. Each one is parsed by its own module:
 - "ghr-cmp": regnier_parser.py (Ille-et-Vilaine);
 - "chgm-cmp": marchant_parser.py (Toulouse, Haute-Garonne);
 - "epsan-secteurs", "erstein-ppac", "erstein-pemss", "erstein-ppea",
-  "hus-psy-adulte", "hus-psy-enfant": transcribed_cmps.py (Bas-Rhin, web pages).
+  "hus-psy-adulte", "hus-psy-enfant": transcribed_cmps.py (Bas-Rhin, web pages);
+- "passerelles83-adulte": transcribed_cmps.py (Var).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -135,6 +136,17 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "01d9d192fd94361180d00ed48797958a80e9fe5f2d9b1e6a3fbb4638bcb7fe43",
         "file": "hus-psy-enfant-2026.html",
+    },
+    # Repertoire of the Var mental health services (transcribed_cmps.py):
+    # the CMPs of the CHITS and CHHG adult sectors (83G01-83G09), pages 52-54.
+    "passerelles83-adulte": {
+        "name": "« Cartographie et répertoire, secteur adulte » (V6), GCSMS Passerelles 83, août 2023",
+        "title": "Répertoire adulte Passerelles 83",
+        "edition": "août 2023",
+        "url": "https://www.passerelles83.fr/wp-content/uploads/2023/08/CARTOGRAPHIEetREPERTOIRE-Adulte-GCSMSPASSERELLES83-V6.pdf",
+        "archive": "https://web.archive.org/web/20261219033622id_/https://www.passerelles83.fr/wp-content/uploads/2023/08/CARTOGRAPHIEetREPERTOIRE-Adulte-GCSMSPASSERELLES83-V6.pdf",
+        "sha256": "c326d046b4b4decc56c2cff53c4009cc1e541f17226c6b019ad4e09b45e6b3e8",
+        "file": "passerelles83-adulte-2023.pdf",
     },
 }
 

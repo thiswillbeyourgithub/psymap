@@ -31,7 +31,8 @@ FINESS_FILE : Path
     address and phone (written by fetch_finess.py, read by finess_parser.py).
 TRANSCRIBED_CMPS_FILE : Path
     Versioned table of the CMPs transcribed by hand from hospital web pages
-    (read by transcribed_cmps.py, each row checked against its page by the tests).
+    and small PDFs (read by transcribed_cmps.py, each row checked against its
+    page by the tests).
 WEB_DIR : Path
     The static web app, served or published as is.
 CHANGELOG_DIR : Path

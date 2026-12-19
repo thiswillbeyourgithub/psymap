@@ -45,8 +45,8 @@ REGNIER_SECTORS = {"35G03", "35G04", "35G05", "35G06", "35G07", "35G08", "35G09"
 MARCHANT_SECTORS = {f"31G0{n}" for n in range(1, 9)}
 # Expected "g" of every sector that is not an ANAP one, and its department.
 CMP_SOURCES = {"f2rsm-cmp": CMP_ONLY_DEPTS, "ghr-cmp": {"35"}, "chgm-cmp": {"31"}}
-# The web pages of transcribed_cmps.py, cited as a whole (page 0), with the
-# departments of their sectors, e.g. {"epsan-secteurs": {"67"}}.
+# The documents of transcribed_cmps.py with the departments of their sectors,
+# e.g. {"epsan-secteurs": {"67"}}. A web page is cited as a whole (page 0).
 TRANSCRIBED_SOURCES = {key: {c.code[:2] for c in cmps} for key, cmps in read_transcribed_cmps().items()}
 
 
@@ -69,7 +69,7 @@ def test_every_record_has_an_online_link(france: dict) -> None:
         if s["g"] in CMP_SOURCES:
             assert s["d"] in CMP_SOURCES[s["g"]] and isinstance(s["page"], int) and s["page"] > 0 and s["st"], code
         elif s["g"] in TRANSCRIBED_SOURCES:
-            assert s["d"] in TRANSCRIBED_SOURCES[s["g"]] and s["page"] == 0 and s["st"], code
+            assert s["d"] in TRANSCRIBED_SOURCES[s["g"]] and isinstance(s["page"], int) and s["st"], code
         elif s["g"] == "finess":
             assert re.fullmatch(r"\d[\dAB]\d{7}", s["page"]) and s["st"], code
         else:

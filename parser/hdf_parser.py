@@ -151,7 +151,7 @@ class Cmp:
     phones : list[str]
         Phone numbers, e.g. ["03 44 49 01 82"].
     page : int
-        Physical PDF page of the "§" line (0 for a CMP of a web page,
+        Physical PDF page of the CMP (0 for a CMP of a web page,
         transcribed_cmps.py).
     note : str
         Optional text shown under the structure (the "note" field of the

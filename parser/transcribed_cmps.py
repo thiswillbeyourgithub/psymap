@@ -1,14 +1,16 @@
 """
-The CMPs that hospitals list on a web page instead of a PDF, e.g. the EPSAN
-page of its Bas-Rhin sectors (pdf_sources.PDF_SOURCES["epsan-secteurs"]).
+The CMPs of documents too small or too irregular to deserve a parser: a
+hospital web page (the EPSAN page of its Bas-Rhin sectors,
+pdf_sources.PDF_SOURCES["epsan-secteurs"]) or a few pages of a PDF (the
+Passerelles 83 repertoire of the Var adult sectors).
 
-Each site has its own layout and changes it without notice, so there is no
-parser per site: the CMPs are transcribed by hand into data/transcribed-cmps.csv,
-one row per structure, with the PDF_SOURCES key of the page. The tests
-(tests/test_transcribed_cmps.py) check every address and phone against the text of
-the pinned capture, so a typo or a row from another page fails.
+Each document has its own layout, so the CMPs are transcribed by hand into
+data/transcribed-cmps.csv, one row per structure, with the PDF_SOURCES key
+of the document and its page. The tests (tests/test_transcribed_cmps.py)
+check every address and phone against the text of that page of the pinned
+copy, so a typo or a row from another page fails.
 
-The rows become Cmp records like those of the PDF parsers, with page 0 (a
+The rows become Cmp records like those of the PDF parsers (page 0 for a
 web page, linked as a whole), and build_data.add_cmps gives them to the
 ANAP sectors.
 """
@@ -30,8 +32,8 @@ def read_transcribed_rows(path: Path = TRANSCRIBED_CMPS_FILE) -> list[tuple[str,
     Parameters
     ----------
     path : Path
-        CSV with the columns source (a PDF_SOURCES key), code, name,
-        address, phones (separated by " / ") and note. The note may give
+        CSV with the columns source (a PDF_SOURCES key), page (physical
+        page of a PDF, 0 for a web page), code, name, address, phones (separated by " / ") and note. The note may give
         the communes a structure serves when the page lists several for a
         sector without saying which (CH d'Erstein: from the commune search
         of its site, whose results have no stable URL to archive).
@@ -53,6 +55,7 @@ def read_transcribed_rows(path: Path = TRANSCRIBED_CMPS_FILE) -> list[tuple[str,
                     name=row["name"],
                     address=row["address"],
                     phones=[p.strip() for p in row["phones"].split(" / ") if p.strip()],
+                    page=int(row["page"]),
                     note=row["note"],
                 ),
             )
@@ -64,12 +67,12 @@ def read_transcribed_cmps(path: Path = TRANSCRIBED_CMPS_FILE) -> dict[str, list[
     """
     The transcribed CMPs grouped by the page their sector cites: the page of
     its first row. A sector cites one source, but its CMPs can come from two
-    pages (67G11, between two pôles of the CH d'Erstein); each row is still
+    documents (67G11, between two pôles of the CH d'Erstein); each row is still
     checked against its own page (tests/test_transcribed_cmps.py).
 
     >>> import tempfile
-    >>> csv_text = "source,code,name,address,phones,note\\n" \\
-    ...     "a,67G11,X,1 rue A,01,\\nb,67G10,Y,2 rue B,02,\\nb,67G11,Z,3 rue C,03,\\n"
+    >>> csv_text = "source,page,code,name,address,phones,note\\n" \\
+    ...     "a,0,67G11,X,1 rue A,01,\\nb,0,67G10,Y,2 rue B,02,\\nb,0,67G11,Z,3 rue C,03,\\n"
     >>> with tempfile.NamedTemporaryFile("w", suffix=".csv", delete=False) as f:
     ...     _ = f.write(csv_text)
     >>> {k: [c.name for c in v] for k, v in read_transcribed_cmps(Path(f.name)).items()}

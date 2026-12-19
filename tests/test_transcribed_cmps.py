@@ -1,12 +1,13 @@
 """
-The CMPs transcribed from web pages (data/transcribed-cmps.csv, transcribed_cmps.py): each
-row must be found in the pinned capture of its page, so a typo, a row of
-another page or a capture replaced without review fails here.
+The CMPs transcribed by hand (data/transcribed-cmps.csv, transcribed_cmps.py):
+each row must be found on its page of the pinned copy of its document, so a
+typo, a row of another page or a copy replaced without review fails here.
 """
 
 import sys
 from pathlib import Path
 
+import fitz
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
@@ -16,28 +17,26 @@ from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
 from transcribed_cmps import page_text, read_transcribed_rows  # noqa: E402
 
 ROWS = read_transcribed_rows()
-SOURCES = sorted({key for key, _ in ROWS})
+PAGES = sorted({(key, c.page) for key, c in ROWS})
 
 
-def test_sources_are_pinned_web_pages() -> None:
-    for key in SOURCES:
-        assert PDF_SOURCES[key].get("pinned") == "archive", key
+def test_web_pages_are_pinned_to_their_capture() -> None:
+    """A web page changes at every load: only its Wayback capture can be
+    checked. A PDF may be pinned to either copy."""
+    for key, page in PAGES:
+        assert page > 0 or PDF_SOURCES[key].get("pinned") == "archive", key
 
 
-@pytest.mark.parametrize("key", SOURCES)
-def test_rows_are_on_the_page(key: str) -> None:
+@pytest.mark.parametrize(("key", "page"), PAGES)
+def test_rows_are_on_their_page(key: str, page: int) -> None:
     path = source_path(key)
     if not path.exists():
         pytest.skip(f"{key} not downloaded: {path}")
+    raw = fitz.open(path)[page - 1].get_text() if page else page_text(path.read_text(encoding="utf-8"))
     # Padded with spaces so a match is always whole words ("1, rue" must
     # not match "11, rue").
-    text = f" {norm(page_text(path.read_text(encoding='utf-8')))} "
-    missing = [
-        (c.code, what)
-        for k, c in ROWS
-        if k == key
-        for what in [c.address, *c.phones]
-        if f" {norm(what)} " not in text
-    ]
+    text = f" {norm(raw)} "
+    rows = [c for k, c in ROWS if (k, c.page) == (key, page)]
+    missing = [(c.code, what) for c in rows for what in [c.address, *c.phones] if f" {norm(what)} " not in text]
     assert not missing
-    assert all(c.phones for k, c in ROWS if k == key)
+    assert all(c.phones for c in rows)

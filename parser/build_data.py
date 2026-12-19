@@ -212,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.30.0"
+__version__ = "0.31.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1328,7 +1328,7 @@ def add_cmps(
     Somme (hdf_parser.CMP_ONLY_DEPTS), the CH Guillaume Régnier leaflet for
     the Ille-et-Vilaine (regnier_parser.py), the CH Gérard Marchant one for
     the Toulouse adult sectors (marchant_parser.py), the CMPs transcribed
-    from hospital web pages (transcribed_cmps.py). Also FINESS
+    from hospital web pages and small PDFs (transcribed_cmps.py). Also FINESS
     (finess_parser.py), for the sectors none of these gives a CMP to.
 
     The communes stay those of the ANAP map (see hdf_parser.CMP_ONLY_DEPTS
@@ -1541,8 +1541,8 @@ def build() -> None:
     )
     # The 5 Toulouse quartiers the Marchant leaflet lists under two sectors.
     issues += area_overlaps(cmps=marchant, key="chgm-cmp", insee=TOULOUSE_INSEE)
-    # The CMPs transcribed from hospital web pages (transcribed_cmps.py): only the
-    # sectors a page lists are its targets, the others of the department
+    # The CMPs transcribed by hand (transcribed_cmps.py): only the sectors a
+    # document lists are its targets, the others of the department
     # keep FINESS (EPSAN: 67G01-67G08, not the HUS and Erstein sectors).
     for key, cmps in read_transcribed_cmps().items():
         listed = {c.code for c in cmps} & france_codes

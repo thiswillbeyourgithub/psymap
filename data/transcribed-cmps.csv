@@ -1,36 +1,48 @@
-source,code,name,address,phones,note
-epsan-secteurs,67G01,Centre médico-psychologique,"24, rue de la Laine, 67160 Wissembourg",03 88 64 45 36,
-epsan-secteurs,67G01,Centre thérapeutique de jour,"4, rue de l'Artisanat, 67240 Bischwiller",03 88 64 45 36,
-epsan-secteurs,67G02,"Hôpital de jour, centre médico-psychologique adultes","1, rue de l'Europe, 67700 Saverne",03 88 64 61 02,Aussi hôpital de jour pour personnes âgées.
-epsan-secteurs,67G03,"Hôpital de jour, centre médico-psychologique","1A, rue du Château, 67500 Haguenau",03 88 64 61 03,
-epsan-secteurs,67G03,"Hôpital de jour, centre médico-psychologique pour personnes âgées","2, rue Colomé, 67500 Haguenau",03 88 64 61 03,
-epsan-secteurs,67G04,Centre de santé mentale Strasbourg Eurométropole Est,"82, rue Boecklin, 67000 Strasbourg",03 88 64 46 00,"CMP, hôpital de jour, ateliers thérapeutiques (pôle G4-8, Robertsau)."
-epsan-secteurs,67G04,Centre de santé mentale Strasbourg Eurométropole Ouest,"5, rue de Koenigshoffen, 67000 Strasbourg",03 88 64 46 00,"CMP, hôpital de jour, ateliers thérapeutiques (pôle G4-8)."
-epsan-secteurs,67G05,Antenne CMP,"43, route de Strasbourg, 67270 Hochfelden",03 88 64 61 05,Maison du Pays de la Zorn.
-epsan-secteurs,67G05,Antenne CMP,"44, rue Jacques Kablé, 67000 Strasbourg",03 88 64 61 05,
-epsan-secteurs,67G05,Centre thérapeutique de jour,"108, avenue de Strasbourg, 67173 Brumath Cedex",03 88 64 61 05,
-epsan-secteurs,67G06,"Centre médico-psychologique, hôpital de jour gérontopsychiatrique","20, rue du Général Leclerc, 67120 Molsheim",03 88 64 46 51,
-epsan-secteurs,67G06,Hôpital de jour,"11, rue du Cdt Schweisguth, 67120 Molsheim",03 88 64 46 51,
-epsan-secteurs,67G06,"Centre médico-psychologique, hôpital de jour","8, rue des Forges, 67130 Schirmeck",03 88 64 46 51,
-epsan-secteurs,67G07,Centre de santé mentale Strasbourg Eurométropole Nord,"20, rue des Officiers, 67800 Bischheim",03 88 64 46 78,"CMP, hôpital de jour de gérontopsychiatrie."
-epsan-secteurs,67G07,Hôpital de jour,"1, rue du Wissembourg, 67300 Schiltigheim",03 88 64 45 47,
-epsan-secteurs,67G08,Centre de santé mentale Strasbourg Eurométropole Ouest,"5, rue de Koenigshoffen, 67000 Strasbourg",03 88 64 46 00,"CMP, hôpital de jour, ateliers thérapeutiques (pôle G4-8)."
-epsan-secteurs,67G08,Centre de santé mentale Strasbourg Eurométropole Est,"82, rue Boecklin, 67000 Strasbourg",03 88 64 46 00,"CMP, hôpital de jour, ateliers thérapeutiques (pôle G4-8, Robertsau)."
-erstein-pemss,67G10,Centre de Jour en Santé Mentale Strasbourg Sud,"4 rue Schrag, 67100 Strasbourg",03 88 10 12 00,"Quartiers du Neudorf, du Neuhof et du Port du Rhin de Strasbourg"
-erstein-pemss,67G10,Hôpital de Jour d'Illkirch-Graffenstaden,"2 rue des Jardins, 67400 Illkirch",03 88 31 70 67 / 03 88 67 01 11,"Communes (outil de recherche du site du CH d'Erstein) : Illkirch-Graffenstaden, Ostwald"
-erstein-ppac,67G11,Centre de Jour d'Obernai,"3 avenue du Maire Gillmann, 67210 Obernai",03 88 47 03 50,"Communes (outil de recherche du site du CH d'Erstein) : Bernardswiller, Bischoffsheim, Boersch, Bourgheim, Duppigheim, Goxwiller, Innenheim, Kolbsheim, Krautergersheim, Meistratzheim, Niedernai, Obernai, Ottrott, Saint-Nabor, Valff, Zellwiller"
-erstein-ppac,67G11,Centre de Jour d'Erstein,"9 rue du Général Leclerc, 67150 Erstein",03 88 98 05 05,"Communes (outil de recherche du site du CH d'Erstein) : Bolsenheim, Daubensand, Erstein, Gerstheim, Hindisheim, Hipsheim, Ichtratzheim, Limersheim, Nordhouse, Obenheim, Osthouse, Schaeffersheim, Uttenheim, Westhouse"
-erstein-pemss,67G11,Centre de Jour de Lingolsheim,"161, rue du Maréchal Foch, 67380 Lingolsheim",03 88 77 49 49,"Communes (outil de recherche du site du CH d'Erstein) : Blaesheim, Entzheim, Fegersheim, Geispolsheim, Holtzheim, Lingolsheim, Lipsheim"
-erstein-pemss,67G11,Centre de Jour en Santé Mentale Strasbourg Sud,"4 rue Schrag, 67100 Strasbourg",03 88 10 12 00,"Communes (outil de recherche du site du CH d'Erstein) : Eschau, Plobsheim"
-erstein-ppac,67G12,Centre de Jour Liberté de Sélestat,"11 avenue de la Liberté, 67600 Sélestat",03 90 56 33 70,Les autres communes du secteur (outil de recherche du site du CH d'Erstein)
-erstein-ppac,67G12,Centre de Jour d'Obernai,"3 avenue du Maire Gillmann, 67210 Obernai",03 88 47 03 50,"Communes (outil de recherche du site du CH d'Erstein) : Barr, Bassemberg, Bernardvillé, Eichhoffen, Gertwiller, Heiligenstein, Kertzfeld, Le Hohwald, Reichsfeld, Saint-Pierre, Stotzheim"
-erstein-ppac,67G12,Centre de Jour d'Erstein,"9 rue du Général Leclerc, 67150 Erstein",03 88 98 05 05,"Communes (outil de recherche du site du CH d'Erstein) : Benfeld, Boofzheim, Herbsheim, Matzenheim, Rhinau, Sand"
-erstein-ppea,67I04,CMP/CATTP de Lingolsheim,"7 rue de l'Avenir, 67380 Lingolsheim",03 90 64 21 78,Unité territoriale Nord
-erstein-ppea,67I04,Centre de Jour d'Erstein,"13 route de Krafft, 67150 Erstein",03 90 56 33 85,Unité territoriale Sud
-erstein-ppea,67I04,Centre de Jour de Sélestat,"1 boulevard du Maréchal Foch, 67600 Sélestat",03 90 56 33 85,Unité territoriale Sud (téléphone de l'unité)
-erstein-ppea,67I04,CMP/CATTP de Schirmeck,"10 rue des Forges, 67130 Schirmeck",03 88 99 02 20,Unité Bruche
-erstein-ppea,67I04,Centre de Jour de Molsheim,"2B, route Industrielle de la Hardt, 67120 Molsheim",03 88 99 02 20,Unité Bruche (téléphone de l'unité)
-hus-psy-adulte,67G09,Centre médico-psychologique (CMP),"13 quai Fustel de Coulanges, Strasbourg",03 88 11 53 45,
-hus-psy-adulte,67G09,Unité ambulatoire de secteur,"13 quai Fustel, 67000 Strasbourg",03 88 11 62 32,Au rez-de-chaussée de la clinique de psychiatrie
-hus-psy-enfant,67I03,Consultation (Hôpital de l'Elsau),"15 rue Cranach, 67200 Strasbourg",03 88 11 59 09,"Le service a aussi des CMP à Hautepierre (03 88 24 23 32), Cronenbourg (03 88 26 21 63) et Meinau, jusqu'à 12 ans (06 26 42 74 63), dont la page ne donne pas l'adresse"
-hus-psy-enfant,67I03,"Consultations de 6 à 12 ans (Hôpital civil, bâtiment pédopsychiatrie)","1 place de l'hôpital, BP 426, 67091 Strasbourg cedex",03 88 11 63 75,
+source,page,code,name,address,phones,note
+epsan-secteurs,0,67G01,Centre médico-psychologique,"24, rue de la Laine, 67160 Wissembourg",03 88 64 45 36,
+epsan-secteurs,0,67G01,Centre thérapeutique de jour,"4, rue de l'Artisanat, 67240 Bischwiller",03 88 64 45 36,
+epsan-secteurs,0,67G02,"Hôpital de jour, centre médico-psychologique adultes","1, rue de l'Europe, 67700 Saverne",03 88 64 61 02,Aussi hôpital de jour pour personnes âgées.
+epsan-secteurs,0,67G03,"Hôpital de jour, centre médico-psychologique","1A, rue du Château, 67500 Haguenau",03 88 64 61 03,
+epsan-secteurs,0,67G03,"Hôpital de jour, centre médico-psychologique pour personnes âgées","2, rue Colomé, 67500 Haguenau",03 88 64 61 03,
+epsan-secteurs,0,67G04,Centre de santé mentale Strasbourg Eurométropole Est,"82, rue Boecklin, 67000 Strasbourg",03 88 64 46 00,"CMP, hôpital de jour, ateliers thérapeutiques (pôle G4-8, Robertsau)."
+epsan-secteurs,0,67G04,Centre de santé mentale Strasbourg Eurométropole Ouest,"5, rue de Koenigshoffen, 67000 Strasbourg",03 88 64 46 00,"CMP, hôpital de jour, ateliers thérapeutiques (pôle G4-8)."
+epsan-secteurs,0,67G05,Antenne CMP,"43, route de Strasbourg, 67270 Hochfelden",03 88 64 61 05,Maison du Pays de la Zorn.
+epsan-secteurs,0,67G05,Antenne CMP,"44, rue Jacques Kablé, 67000 Strasbourg",03 88 64 61 05,
+epsan-secteurs,0,67G05,Centre thérapeutique de jour,"108, avenue de Strasbourg, 67173 Brumath Cedex",03 88 64 61 05,
+epsan-secteurs,0,67G06,"Centre médico-psychologique, hôpital de jour gérontopsychiatrique","20, rue du Général Leclerc, 67120 Molsheim",03 88 64 46 51,
+epsan-secteurs,0,67G06,Hôpital de jour,"11, rue du Cdt Schweisguth, 67120 Molsheim",03 88 64 46 51,
+epsan-secteurs,0,67G06,"Centre médico-psychologique, hôpital de jour","8, rue des Forges, 67130 Schirmeck",03 88 64 46 51,
+epsan-secteurs,0,67G07,Centre de santé mentale Strasbourg Eurométropole Nord,"20, rue des Officiers, 67800 Bischheim",03 88 64 46 78,"CMP, hôpital de jour de gérontopsychiatrie."
+epsan-secteurs,0,67G07,Hôpital de jour,"1, rue du Wissembourg, 67300 Schiltigheim",03 88 64 45 47,
+epsan-secteurs,0,67G08,Centre de santé mentale Strasbourg Eurométropole Ouest,"5, rue de Koenigshoffen, 67000 Strasbourg",03 88 64 46 00,"CMP, hôpital de jour, ateliers thérapeutiques (pôle G4-8)."
+epsan-secteurs,0,67G08,Centre de santé mentale Strasbourg Eurométropole Est,"82, rue Boecklin, 67000 Strasbourg",03 88 64 46 00,"CMP, hôpital de jour, ateliers thérapeutiques (pôle G4-8, Robertsau)."
+erstein-pemss,0,67G10,Centre de Jour en Santé Mentale Strasbourg Sud,"4 rue Schrag, 67100 Strasbourg",03 88 10 12 00,"Quartiers du Neudorf, du Neuhof et du Port du Rhin de Strasbourg"
+erstein-pemss,0,67G10,Hôpital de Jour d'Illkirch-Graffenstaden,"2 rue des Jardins, 67400 Illkirch",03 88 31 70 67 / 03 88 67 01 11,"Communes (outil de recherche du site du CH d'Erstein) : Illkirch-Graffenstaden, Ostwald"
+erstein-ppac,0,67G11,Centre de Jour d'Obernai,"3 avenue du Maire Gillmann, 67210 Obernai",03 88 47 03 50,"Communes (outil de recherche du site du CH d'Erstein) : Bernardswiller, Bischoffsheim, Boersch, Bourgheim, Duppigheim, Goxwiller, Innenheim, Kolbsheim, Krautergersheim, Meistratzheim, Niedernai, Obernai, Ottrott, Saint-Nabor, Valff, Zellwiller"
+erstein-ppac,0,67G11,Centre de Jour d'Erstein,"9 rue du Général Leclerc, 67150 Erstein",03 88 98 05 05,"Communes (outil de recherche du site du CH d'Erstein) : Bolsenheim, Daubensand, Erstein, Gerstheim, Hindisheim, Hipsheim, Ichtratzheim, Limersheim, Nordhouse, Obenheim, Osthouse, Schaeffersheim, Uttenheim, Westhouse"
+erstein-pemss,0,67G11,Centre de Jour de Lingolsheim,"161, rue du Maréchal Foch, 67380 Lingolsheim",03 88 77 49 49,"Communes (outil de recherche du site du CH d'Erstein) : Blaesheim, Entzheim, Fegersheim, Geispolsheim, Holtzheim, Lingolsheim, Lipsheim"
+erstein-pemss,0,67G11,Centre de Jour en Santé Mentale Strasbourg Sud,"4 rue Schrag, 67100 Strasbourg",03 88 10 12 00,"Communes (outil de recherche du site du CH d'Erstein) : Eschau, Plobsheim"
+erstein-ppac,0,67G12,Centre de Jour Liberté de Sélestat,"11 avenue de la Liberté, 67600 Sélestat",03 90 56 33 70,Les autres communes du secteur (outil de recherche du site du CH d'Erstein)
+erstein-ppac,0,67G12,Centre de Jour d'Obernai,"3 avenue du Maire Gillmann, 67210 Obernai",03 88 47 03 50,"Communes (outil de recherche du site du CH d'Erstein) : Barr, Bassemberg, Bernardvillé, Eichhoffen, Gertwiller, Heiligenstein, Kertzfeld, Le Hohwald, Reichsfeld, Saint-Pierre, Stotzheim"
+erstein-ppac,0,67G12,Centre de Jour d'Erstein,"9 rue du Général Leclerc, 67150 Erstein",03 88 98 05 05,"Communes (outil de recherche du site du CH d'Erstein) : Benfeld, Boofzheim, Herbsheim, Matzenheim, Rhinau, Sand"
+erstein-ppea,0,67I04,CMP/CATTP de Lingolsheim,"7 rue de l'Avenir, 67380 Lingolsheim",03 90 64 21 78,Unité territoriale Nord
+erstein-ppea,0,67I04,Centre de Jour d'Erstein,"13 route de Krafft, 67150 Erstein",03 90 56 33 85,Unité territoriale Sud
+erstein-ppea,0,67I04,Centre de Jour de Sélestat,"1 boulevard du Maréchal Foch, 67600 Sélestat",03 90 56 33 85,Unité territoriale Sud (téléphone de l'unité)
+erstein-ppea,0,67I04,CMP/CATTP de Schirmeck,"10 rue des Forges, 67130 Schirmeck",03 88 99 02 20,Unité Bruche
+erstein-ppea,0,67I04,Centre de Jour de Molsheim,"2B, route Industrielle de la Hardt, 67120 Molsheim",03 88 99 02 20,Unité Bruche (téléphone de l'unité)
+hus-psy-adulte,0,67G09,Centre médico-psychologique (CMP),"13 quai Fustel de Coulanges, Strasbourg",03 88 11 53 45,
+hus-psy-adulte,0,67G09,Unité ambulatoire de secteur,"13 quai Fustel, 67000 Strasbourg",03 88 11 62 32,Au rez-de-chaussée de la clinique de psychiatrie
+hus-psy-enfant,0,67I03,Consultation (Hôpital de l'Elsau),"15 rue Cranach, 67200 Strasbourg",03 88 11 59 09,"Le service a aussi des CMP à Hautepierre (03 88 24 23 32), Cronenbourg (03 88 26 21 63) et Meinau, jusqu'à 12 ans (06 26 42 74 63), dont la page ne donne pas l'adresse"
+hus-psy-enfant,0,67I03,"Consultations de 6 à 12 ans (Hôpital civil, bâtiment pédopsychiatrie)","1 place de l'hôpital, BP 426, 67091 Strasbourg cedex",03 88 11 63 75,
+passerelles83-adulte,52,83G01,CMP,"107 rue Revel, 83000 Toulon",04 94 64 58 66,Toulon ouest et Le Revest-les-Eaux.
+passerelles83-adulte,52,83G02,CMP,"107 rue Revel, 83000 Toulon",04 94 64 58 44,Toulon centre.
+passerelles83-adulte,52,83G03,CMP,"107 rue Revel, 83000 Toulon",04 94 64 58 55,Toulon est.
+passerelles83-adulte,52,83G04,CMP,"CH George Sand, pavillon Arthur Rimbaud, avenue Jules Renard, 83500 La Seyne-sur-Mer",04 94 11 30 85 / 04 94 11 30 55,"Consultations le mardi et le jeudi au CCAS de Sanary, 69 avenue de la Résistance, 83110 Sanary-sur-Mer."
+passerelles83-adulte,52,83G05,CMP,"CH George Sand, pavillon Arthur Rimbaud, avenue Jules Renard, 83500 La Seyne-sur-Mer",04 94 11 30 85 / 04 94 11 30 55,
+passerelles83-adulte,53,83G06,CMP L'Escale,"Chemin Saint Pierre, 83170 Brignoles",04 94 69 33 46,"Permanence le lundi à la maison médicale de Carcès (1 quartier de l'Église), antenne au Luc-en-Provence (7 rue Jean Jaurès)."
+passerelles83-adulte,54,83G06,CMP de Cuers,"148 boulevard Gambetta, 83390 Cuers",04 94 13 50 91,"Le répertoire (2023) y rattache Carnoules, Collobrières, Pierrefeu-du-Var, Pignans et Puget-Ville."
+passerelles83-adulte,53,83G07,CMP Hyères,"9 avenue Riondet, 83400 Hyères",04 94 12 19 90,"Antennes une fois par semaine aux CCAS du Lavandou, de Carqueiranne et de Bormes-les-Mimosas."
+passerelles83-adulte,53,83G08,CMP « Les Forsythias »,"16 place Tomasini, 83130 La Garde",04 94 01 72 41,"La Garde, Le Pradet et La Valette-du-Var, antenne à La Valette (56 rue du Char de Verdun)."
+passerelles83-adulte,54,83G08,CMP de Cuers,"148 boulevard Gambetta, 83390 Cuers",04 94 13 50 91,"La Farlède, Solliès-Pont, Solliès-Toucas et Solliès-Ville."
+passerelles83-adulte,54,83G09,CMP Pôle adulte Saint-Maximin,"105 chemin du Chevalier, 83470 Saint-Maximin",04 94 37 11 17,
+passerelles83-adulte,54,83G09,CMP de Cuers,"148 boulevard Gambetta, 83390 Cuers",04 94 13 50 91,Le répertoire (2023) y rattache Belgentier et Cuers.
