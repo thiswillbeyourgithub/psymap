@@ -28,6 +28,7 @@ being reviewed. Each one is parsed by its own module:
   "epsm-metz-jury-winnicott": same, a leaflet.
 - "ch-macon-psychiatrie": transcribed_cmps.py (Saône-et-Loire, web page).
 - "chartreuse-cmp-*": same, leaflets (Côte-d'Or).
+- "epsm71-cmp-*", "grand-chalon-guide-sante-mentale": same (Saône-et-Loire).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -678,6 +679,41 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "archive": "https://web.archive.org/web/20260414032949id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/01/Plaquette_CMP_CATTG_HDJ_Longvic_Marco_Cavallo_2026.pdf",
         "sha256": "68a47ae42f27789a1b2dbd8ca3c55613f434e94336886b8dd261eec6122ffa03",
         "file": "chartreuse-cmp-longvic-2026.pdf",
+    },
+    # epsm71.fr answers 403 to scripts: both leaflets are pinned to their
+    # capture. Their commune lists match ANAP 71G05 (Autun) and 71G04 plus
+    # the Bresse communes of 71G01 (Louhans).
+    "epsm71-cmp-autun": {
+        "name": "Plaquette « CMP Adultes et CATTP La Nacelle, Autun », EPSM de Saône-et-Loire, février 2024",
+        "title": "EPSM 71, CMP et CATTP d'Autun",
+        "edition": "février 2024",
+        "url": "https://www.epsm71.fr/wp-content/uploads/2019/09/Plaquette_Autun-CMP-CATTP_Fevrier2024.pdf",
+        "archive": "https://web.archive.org/web/20250623005251id_/https://www.epsm71.fr/wp-content/uploads/2019/09/Plaquette_Autun-CMP-CATTP_Fevrier2024.pdf",
+        "pinned": "archive",
+        "sha256": "cd4a8afa05e4dec311623ca323bb47fa63a0a79d89736ffb7f00e7e1dfb1864f",
+        "file": "epsm71-cmp-autun-2024.pdf",
+    },
+    "epsm71-cmp-louhans": {
+        "name": "Plaquette « CMP et CATTP de Louhans », EPSM de Saône-et-Loire, janvier 2024",
+        "title": "EPSM 71, CMP et CATTP de Louhans",
+        "edition": "janvier 2024",
+        "url": "https://www.epsm71.fr/wp-content/uploads/2022/06/Plaquette_Louhans-CMP-CATTP_Louhans2024.pdf",
+        "archive": "https://web.archive.org/web/20250623005351id_/https://www.epsm71.fr/wp-content/uploads/2022/06/Plaquette_Louhans-CMP-CATTP_Louhans2024.pdf",
+        "pinned": "archive",
+        "sha256": "f6f1820404e3268a5a174009ddf6acc20f414c7b920acdc8c139a6633171cfdc",
+        "file": "epsm71-cmp-louhans-2024.pdf",
+    },
+    # The CMP du Chalonnais serves "Grand Chalon, cantons de Buxy, Givry,
+    # Saint-Gengoux-le-National...": Chalon-sur-Saône is split between ANAP
+    # 71G01 and 71G02, so it is listed under both.
+    "grand-chalon-guide-sante-mentale": {
+        "name": "Guide pratique de la santé mentale du Grand Chalon, 2026",
+        "title": "Grand Chalon, Guide pratique de la santé mentale",
+        "edition": "2026",
+        "url": "https://www.legrandchalon.fr/app/uploads/1/2026/09/Guide-Pratique-Sante-Mentale-Grand-chalon-2026.pdf",
+        "archive": "https://web.archive.org/web/20261219051050id_/https://www.legrandchalon.fr/app/uploads/1/2026/09/Guide-Pratique-Sante-Mentale-Grand-chalon-2026.pdf",
+        "sha256": "8e6b806532fee19635f600c25b4d07289e3adadd517936e1ae001ba1a2c54156",
+        "file": "grand-chalon-guide-sante-mentale-2026.pdf",
     },
 }
 
