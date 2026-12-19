@@ -57,6 +57,7 @@ being reviewed. Each one is parsed by its own module:
   web page).
 - "ghre-cmp-adultes", "ghre-cmpea": transcribed_cmps.py (Ille-et-Vilaine,
   web pages).
+- "ch-calais-cmp-adultes": transcribed_cmps.py (Pas-de-Calais, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1545,6 +1546,18 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "0611d29a5af8dba443be584228420366b1600d74547f9371d4d2886fac10c864",
         "file": "ghre-cmpea-2026.html",
+    },
+    # Pas-de-Calais: the single adult CMP of the CH de Calais, shared by its
+    # two adult sectors 62G01 and 62G02 (the page names no sector), web page.
+    "ch-calais-cmp-adultes": {
+        "name": "« CMP Adultes », site du CH de Calais, décembre 2026",
+        "title": "CH de Calais, CMP adultes",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-calais.fr/pole-sante-mentale-et-addictologie/cmp-adultes/",
+        "archive": "https://web.archive.org/web/20261219142453id_/https://www.ch-calais.fr/pole-sante-mentale-et-addictologie/cmp-adultes/",
+        "pinned": "archive",
+        "sha256": "02a97fa9e850313a1f857ccfadaf2f00a2063c9092ef3b4cf70f713405ef709e",
+        "file": "ch-calais-cmp-adultes-2026.html",
     },
 }
 
