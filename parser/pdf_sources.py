@@ -14,6 +14,8 @@ being reviewed. Each one is parsed by its own module:
 - "passerelles83-adulte", "passerelles83-enfant": transcribed_cmps.py (Var);
 - "chi-fsr-psychiatrie", "chi-fsr-femme-mere-enfant",
   "passerelles83-cmp-dracenie": transcribed_cmps.py (Var, web pages).
+- "epsm56-pole-saint-ave", "epsm56-pole-vannes", "epsm56-pole-enfant":
+  transcribed_cmps.py (Morbihan).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -195,6 +197,36 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "38cf9fa6283511338eeb96d51fc43f4601facc3ff2c3aa95d8cf75e9d99857c1",
         "file": "passerelles83-cmp-dracenie-2026.html",
+    },
+    # EPSM Morbihan numbers its sectors apart from ANAP (Saint-Avé "G10"
+    # covers communes ANAP puts in 56G05-56G07): each CMPS goes to every ANAP
+    # sector holding communes it serves, with a note naming them.
+    "epsm56-pole-saint-ave": {
+        "name": "« Pôle Saint-Avé - Ploërmel - Locminé », fiche de pôle, EPSM Morbihan, octobre 2025",
+        "title": "EPSM Morbihan, pôle Saint-Avé Ploërmel Locminé",
+        "edition": "octobre 2025",
+        "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/2025-10/03.%20Fiche%20de%20p%C3%B4le%20%20SAINT%20AVE%20PLOERMEL%20LOCMINE%20VF.pdf",
+        "archive": "https://web.archive.org/web/20260217185048id_/https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/2025-10/03.%20Fiche%20de%20p%C3%B4le%20%20SAINT%20AVE%20PLOERMEL%20LOCMINE%20VF.pdf",
+        "sha256": "f7fd2f1ebbb90df77bb4599162e127c4a46626127a3fa07c8920b5d662531351",
+        "file": "epsm-morbihan-pole-saint-ave-2025.pdf",
+    },
+    "epsm56-pole-vannes": {
+        "name": "« Pôle Vannes - Muzillac - Auray », fiche de pôle, EPSM Morbihan, juillet 2026",
+        "title": "EPSM Morbihan, pôle Vannes Muzillac Auray",
+        "edition": "juillet 2026",
+        "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/2026-07/02.%20Fiche%20de%20p%C3%B4le%20%20VANNES%20MUZILLAC%20AURAY.pdf",
+        "archive": "https://web.archive.org/web/20261219035259id_/https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/2026-07/02.%20Fiche%20de%20p%C3%B4le%20%20VANNES%20MUZILLAC%20AURAY.pdf",
+        "sha256": "6219951a074b52701963944e233ddd3055966cff0691f3090cddbc78ad991dbd",
+        "file": "epsm-morbihan-pole-vannes-2026.pdf",
+    },
+    "epsm56-pole-enfant": {
+        "name": "« Pôle de psychiatrie de l'enfant et de l'adolescent », fiche de pôle, EPSM Morbihan, octobre 2025",
+        "title": "EPSM Morbihan, pédopsychiatrie",
+        "edition": "octobre 2025",
+        "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/2026-07/07.%20Fiche%20de%20p%C3%B4le%20%20DE%20PSYCHIATRIE%20DE%20L%27ENFANT%20ET%20DE%20L%27ADOLESCENT%20VF-2.pdf",
+        "archive": "https://web.archive.org/web/20261219035257id_/https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/2026-07/07.%20Fiche%20de%20p%C3%B4le%20%20DE%20PSYCHIATRIE%20DE%20L%27ENFANT%20ET%20DE%20L%27ADOLESCENT%20VF-2.pdf",
+        "sha256": "85761a651b2add0d40996b9bb5dfda597673c9eb58ddb1d5e82ae518c61e3d3b",
+        "file": "epsm-morbihan-pole-enfant-2025.pdf",
     },
 }
 

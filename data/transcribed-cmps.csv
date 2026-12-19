@@ -59,3 +59,26 @@ chi-fsr-psychiatrie,0,83G11,CMP de Fréjus,"Centre la Magdeleine, 452 rue du Gé
 chi-fsr-femme-mere-enfant,0,83I04,CMP de Draguignan,"Bat 2, 380, rue Jean Aicard, 83300 Draguignan",04 94 85 08 44,
 chi-fsr-femme-mere-enfant,0,83I04,CMP de Cogolin,"Rue Blaise Pascal, 83310 Cogolin",06 07 10 53 17,"Le CMP de Saint-Raphaël « La Résidence » (04 94 40 21 48) a son secrétariat à l'hôpital de jour de Fréjus ; la page ne donne pas son adresse."
 passerelles83-cmp-dracenie,0,83G13,CMP du CH de la Dracénie,"185-227 Boulevard Joseph Collomp, 83300 Draguignan",04 94 60 56 82,"Pour les adultes, sur le site du Malmont. Le téléphone est celui donné pour le contact du CMP."
+epsm56-pole-vannes,2,56G04,CMPS d'Auray,"Auray (56400), 19 rue Général Auguste La Houlle",02 97 50 81 50,
+epsm56-pole-vannes,2,56G04,CMP de Belle-Île,"FAM de Belle-Ile, Le Palais",02 97 31 48 63,Pour Belle-Île-en-Mer.
+epsm56-pole-saint-ave,2,56G05,CMPS de Locminé,"15 Impasse de la Bouillerie, 56500 Locminé",02 97 61 02 22,Pour les communes autour de Locminé et Grand-Champ.
+epsm56-pole-vannes,1,56G05,CMPS de Vannes,"Vannes (56000), Laroiseau, 11 rue Anita Conti",02 97 62 21 00,"Pour Vannes, Arradon, Baden, Larmor-Baden, Ploeren et les îles du golfe."
+epsm56-pole-saint-ave,1,56G05,CMPS de Saint-Avé,"18 rue Ampère, ZI Kermelin, 56890 Saint-Avé",02 97 67 57 60,Pour Meucon et Plescop.
+epsm56-pole-saint-ave,1,56G06,CMPS de Saint-Avé,"18 rue Ampère, ZI Kermelin, 56890 Saint-Avé",02 97 67 57 60,"Pour Elven, Monterblanc, Saint-Nolff, Sulniac, Trédion, Treffléan et La Vraie-Croix."
+epsm56-pole-saint-ave,1,56G06,Antenne CMP de Questembert,"3 rue du Pont A'Tan, 56230 Questembert",02 97 26 18 30,Pour Questembert et les communes autour.
+epsm56-pole-vannes,1,56G06,CMPS de Vannes,"Vannes (56000), Laroiseau, 11 rue Anita Conti",02 97 62 21 00,Pour Vannes.
+epsm56-pole-vannes,2,56G07,CMPS de Muzillac,"Muzillac (56190), 3 rue du Stade",02 97 41 58 60,
+epsm56-pole-vannes,2,56G07,Antenne CMP de Nivillac,2 Rue de la Piscine,02 99 90 66 65,À Nivillac.
+epsm56-pole-vannes,2,56G07,Antenne CMP de Sarzeau,"Sarzeau (56370), Domaine de Rhuys, 1A rue Adrien Régent",02 97 48 03 37,
+epsm56-pole-vannes,1,56G07,CMPS de Vannes,"Vannes (56000), Laroiseau, 11 rue Anita Conti",02 97 62 21 00,"Pour Vannes, Séné, Theix-Noyalo, Surzur, Le Hézo et La Trinité-Surzur."
+epsm56-pole-saint-ave,1,56G07,CMPS de Saint-Avé,"18 rue Ampère, ZI Kermelin, 56890 Saint-Avé",02 97 67 57 60,Pour Saint-Avé.
+epsm56-pole-saint-ave,2,56G08,CMPS de Ploërmel,"Résidence Connect, bâtiment B, 28 bis rue du Général Leclerc, 56800 Ploërmel",02 97 73 33 88,
+epsm56-pole-saint-ave,2,56G08,Antenne CMP de Malestroit,"76 Faubourg de la Madeleine, 56140 Malestroit",02 97 73 73 57,"Pour Malestroit, Sérent, Ruffiac et les communes autour."
+epsm56-pole-enfant,1,56I02,CPEA d'Auray,"Auray (56400), 27 rue Pierre de Coubertin",02 97 56 56 90,
+epsm56-pole-enfant,1,56I02,CPEA de Locminé,"Locminé (56500), zone artisanale de Kerjean",02 97 60 09 82,
+epsm56-pole-enfant,1,56I02,CPEA de Vannes Beaupré-Lalande,"Vannes (56000), Beaupré-Lalande, 3 rue Blaise Pascal",02 97 42 53 26,
+epsm56-pole-enfant,1,56I02,CPEA de Vannes Ménimur,"Ménimur, 4 avenue Edgar Degas",02 97 63 47 00,À Vannes.
+epsm56-pole-enfant,1,56I03,CPEA de Muzillac,"Muzillac (56190), 32 rue du Hinly, centre Les Bruyères",02 97 41 61 70,
+epsm56-pole-enfant,1,56I03,CPEA de Questembert,"Questembert (56230), Espace de santé Ségalen, 3 rue du Pont à Tan",02 97 26 01 28,
+epsm56-pole-enfant,1,56I03,CPEA de Ploërmel,"Ploërmel (56800), rue Francis Mayer, Parc d'Activités de Ronsouze",02 97 74 06 85,
+epsm56-pole-enfant,1,56I03,CPEA de Vannes Ménimur,"Ménimur, 4 avenue Edgar Degas",02 97 63 47 00,"À Vannes. La fiche (2025) ne dit pas quel CPEA suit Vannes, Séné, Saint-Avé et les communes de l'est du golfe."
