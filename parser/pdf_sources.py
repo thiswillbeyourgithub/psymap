@@ -75,6 +75,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-rouffach-enfants": transcribed_cmps.py (Haut-Rhin, web page).
 - "chu-dijon-pedopsy", "chu-dijon-cmp-is-sur-tille": transcribed_cmps.py (Côte-d'Or, web pages).
 - "ptsm21-chrm-*": transcribed_cmps.py (Côte-d'Or, web pages of the PTSM21 directory).
+- "ch-nevers-psychiatrie": transcribed_cmps.py (Nièvre, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1940,6 +1941,19 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "b676d8b2db24b0d9a8d7b6af4288f4587ead0fdcd3c45c53fb24fbc7fa200299",
         "file": "epsm-marne-lieux-consultation-enfants-2026.html",
+    },
+    # Nièvre, CH de Nevers (GHT Nièvre), page psychiatrie : CMPEA du secteur
+    # enfants 58I01 (Decize, Moulins-Engilbert, Nevers, Clamecy,
+    # Cosne-sur-Loire). Web page.
+    "ch-nevers-psychiatrie": {
+        "name": "CH de Nevers",
+        "title": "Psychiatrie",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-nevers.fr/fr/psychiatrie",
+        "archive": "https://web.archive.org/web/20261219192357id_/https://www.ch-nevers.fr/fr/psychiatrie",
+        "pinned": "archive",
+        "sha256": "b34a938625530c828c1049da8f65ca245b1c82ebad7a17c2398593cddd193567",
+        "file": "ch-nevers-psychiatrie-2026.html",
     },
 }
 
