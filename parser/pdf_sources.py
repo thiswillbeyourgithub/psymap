@@ -8,7 +8,8 @@ being reviewed. Each one is parsed by its own module:
 
 - "hdf-arrete" and "f2rsm-cmp": hdf_parser.py (Hauts-de-France);
 - "ghr-cmp": regnier_parser.py (Ille-et-Vilaine);
-- "chgm-cmp": marchant_parser.py (Toulouse, Haute-Garonne).
+- "chgm-cmp": marchant_parser.py (Toulouse, Haute-Garonne);
+- "epsan-secteurs": web_cmps.py (Bas-Rhin, a web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -71,6 +72,18 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "archive": "https://web.archive.org/web/20260513104224id_/https://www.ch-marchant.fr/automne_modules_files/pmedia/public/r36556_9_plaquette_ouconsulter_web.pdf",
         "sha256": "e85c7998e2ff1fc89ed1d069142b5f65c2985da5b6f0ac6c7a9722c00bcf4082",
         "file": "ch-gerard-marchant-ou-consulter-2018.pdf",
+    },
+    # Web page (web_cmps.py): the CMPs of the EPSAN sectors (Bas-Rhin
+    # 67G01-67G08), as captured in January 2026.
+    "epsan-secteurs": {
+        "name": "« Les secteurs », site de l'EPSAN, janvier 2026",
+        "title": "Secteurs EPSAN",
+        "edition": "janvier 2026",
+        "url": "https://www.ch-epsan.fr/secteurspsy.html",
+        "archive": "https://web.archive.org/web/20260122095406id_/https://www.ch-epsan.fr/secteurspsy.html",
+        "pinned": "archive",
+        "sha256": "5d30da13c34df58339235bd5906788bcd39116ca44004faf6cacc2026ba3db1a",
+        "file": "epsan-secteurs-2026.html",
     },
 }
 

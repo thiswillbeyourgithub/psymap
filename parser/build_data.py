@@ -212,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.27.1"
+__version__ = "0.28.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -238,6 +238,7 @@ from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier  # noqa: E402
 from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant  # noqa: E402
 from finess_parser import FINESS_SOURCE, read_finess  # noqa: E402
 from finess_parser import attach as attach_finess  # noqa: E402
+from web_cmps import read_web_cmps  # noqa: E402
 from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps, finess_unlisted  # noqa: E402
@@ -1326,7 +1327,8 @@ def add_cmps(
     document: the F2RSM annuaire for the Nord, the Pas-de-Calais and the
     Somme (hdf_parser.CMP_ONLY_DEPTS), the CH Guillaume Régnier leaflet for
     the Ille-et-Vilaine (regnier_parser.py), the CH Gérard Marchant one for
-    the Toulouse adult sectors (marchant_parser.py). Also FINESS
+    the Toulouse adult sectors (marchant_parser.py), the CMPs transcribed
+    from hospital web pages (web_cmps.py). Also FINESS
     (finess_parser.py), for the sectors none of these gives a CMP to.
 
     The communes stay those of the ANAP map (see hdf_parser.CMP_ONLY_DEPTS
@@ -1539,6 +1541,19 @@ def build() -> None:
     )
     # The 5 Toulouse quartiers the Marchant leaflet lists under two sectors.
     issues += area_overlaps(cmps=marchant, key="chgm-cmp", insee=TOULOUSE_INSEE)
+    # The CMPs transcribed from hospital web pages (web_cmps.py): only the
+    # sectors a page lists are its targets, the others of the department
+    # keep FINESS (EPSAN: 67G01-67G08, not the HUS and Erstein sectors).
+    for key, cmps in read_web_cmps().items():
+        listed = {c.code for c in cmps} & france_codes
+        issues += add_cmps(
+            sectors=sectors,
+            codes=listed,
+            guides=guides,
+            key=key,
+            depts={sectors[c]["d"] for c in listed},
+            cmps=cmps,
+        )
     # Last, the CMPs FINESS gives the ANAP sectors still without one: a
     # deduction (finess_parser.py), below every document above. The
     # extract is checked like the ANAP one.
