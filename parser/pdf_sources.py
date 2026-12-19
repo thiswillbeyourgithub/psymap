@@ -1350,6 +1350,8 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
     # CMPs of Cosne, Clamecy, Varzy, Corbigny and La Charité, all towns of
     # 58G01 only on the ANAP map. The addresses have a postcode but no town,
     # which the CMP names give. Nevers is split between 58G01 and 58G04.
+    # Page 6, the "secteur Nevers", gives the CMP of Nevers, tied to 58G04,
+    # the ANAP sector made of the commune of Nevers alone.
     "chpl-cartes-adresses-secteurs": {
         "name": "« Cartes et adresses des secteurs », CH Pierre Lôo (La Charité-sur-Loire), mai 2024",
         "title": "CH Pierre Lôo, cartes et adresses des secteurs",
