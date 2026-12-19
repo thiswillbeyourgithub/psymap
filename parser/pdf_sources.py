@@ -42,6 +42,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-esquirol-consultations": same (Haute-Vienne, a web page).
 - "chs-jura-cmp-*": same (Jura, web pages).
 - "chu-tours-cmp-*": same (Indre-et-Loire, web pages).
+- "ch-novillars-guide-partenaires": same (Doubs).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1310,6 +1311,18 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "7f137ab6372eb714af933209452c3c60424b622ef93140770efd94b845d2fe7f",
         "file": "chu-tours-cmp-loches-2026.html",
+    },
+    # Doubs, CH de Novillars. Its 2024 guide gives the CMPs per pôle (A, B,
+    # C), not per sector. Valdahon is only in 25G02 on the ANAP map (page 94).
+    # The Besançon CMPs are left out: the city is split between sectors.
+    "ch-novillars-guide-partenaires": {
+        "name": "« Guide des partenaires en santé mentale du Doubs », CH de Novillars, 2024",
+        "title": "Guide des partenaires en santé mentale du Doubs",
+        "edition": "2024",
+        "url": "https://www.ch-novillars.fr/wp-content/uploads/2024/09/GUIDE-DES-PARTENAIRES-EN-SANTE-MENTALE-2024.pdf",
+        "archive": "https://web.archive.org/web/20261219064633id_/https://www.ch-novillars.fr/wp-content/uploads/2024/09/GUIDE-DES-PARTENAIRES-EN-SANTE-MENTALE-2024.pdf",
+        "sha256": "eb5dbf703d1e6ca0ed67f049a5f61d92d1d4e4df083455b7ceb875942d6c537d",
+        "file": "ch-novillars-guide-partenaires-2024.pdf",
     },
 }
 
