@@ -37,6 +37,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-montfavet-offre-adulte": same (Vaucluse, a web page).
 - "chu-montpellier-secteurs": same (Hérault, a web page).
 - "chu-nantes-*": same (Loire-Atlantique, web pages).
+- "ch-perrens-cmp", "ch-cadillac-cmp-adultes": same (Gironde, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1096,6 +1097,30 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "b5031138329d04106358838b74601b15a749dbef4189f939e493dfc359d08131",
         "file": "chu-nantes-cmp-jules-verne-2026.html",
+    },
+    # Gironde, CH Charles Perrens and CH de Cadillac. Both pages list the
+    # CMPs by pôle, without sector: Biganos is in 33G02, Mérignac in 33G04
+    # and Lormont in 33G11 on the ANAP map. The Bordeaux CMPs are left out
+    # (Bordeaux is split between several sectors).
+    "ch-perrens-cmp": {
+        "name": "Page « Centres Médico-Psychologiques (CMP) », site du CH Charles Perrens, juin 2026",
+        "title": "CH Charles Perrens, centres médico-psychologiques",
+        "edition": "juin 2026",
+        "url": "https://www.ch-perrens.fr/centres-medico-psychologiques-cmp",
+        "archive": "https://web.archive.org/web/20261219062135id_/https://www.ch-perrens.fr/centres-medico-psychologiques-cmp",
+        "pinned": "archive",
+        "sha256": "1b666bfeb7898f421bd565d288016d57d4448c9bd5836d1efa226bb8d1c11996",
+        "file": "ch-perrens-cmp-2026.html",
+    },
+    "ch-cadillac-cmp-adultes": {
+        "name": "Page « Centres médico-psychologiques adultes et personnes âgées », site du CH de Cadillac, décembre 2026",
+        "title": "CH de Cadillac, CMP adultes",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-cadillac.fr/adultes/centres-medico-psychologiques-adultes-et-personnes-agees",
+        "archive": "https://web.archive.org/web/20261219062207id_/https://www.ch-cadillac.fr/adultes/centres-medico-psychologiques-adultes-et-personnes-agees",
+        "pinned": "archive",
+        "sha256": "9e7edc5b62ec1a74c057720bdf96adbf540b95f753b210c16905b194021fff00",
+        "file": "ch-cadillac-cmp-adultes-2026.html",
     },
 }
 
