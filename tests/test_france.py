@@ -181,3 +181,11 @@ def test_cmp_gaps_are_issues(france: dict) -> None:
     assert orphans == {"62I08", "35I09"}
     # A nocmp issue names a sector of the file, so the app shows it.
     assert nocmp <= set(france["sectors"])
+
+
+def test_transcribed_page_keeps_all_cmps(france: dict) -> None:
+    """A transcribed page replaces the FINESS CMPs of its sector, so it must
+    list them all: the GH Rance Émeraude CMPEA page gives 35I01 its two
+    antennas, which FINESS had, besides Saint-Malo."""
+    names = {s["n"] for s in france["sectors"]["35I01"]["st"]}
+    assert {"CMPEA de Saint-Malo", "CMPEA de Baguer-Pican", "CMPEA de Dinard"} <= names
