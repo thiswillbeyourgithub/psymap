@@ -85,6 +85,7 @@ being reviewed. Each one is parsed by its own module:
 - "chsm-le-puy-ou-consulter": same (Haute-Loire, a web page).
 - "sante-fr-marseille-cmp-la-viste-13g15", "sante-fr-cherbourg-cattp-la-glacerie-50g01": transcribed_cmps.py (Bouches-du-Rhône, Manche, web pages).
 - "sante-fr-briancon-cmp-lescale", "sante-fr-briancon-cattp": transcribed_cmps.py (Hautes-Alpes, web pages).
+- "ch-laborit-secteur-4-chatellerault": transcribed_cmps.py (Vienne, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2274,6 +2275,17 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "fd782c1f230895999e5568042982b50dee2100a67614505b4848733a0062ce46",
         "file": "sante-fr-briancon-cattp-2026.html",
+    },
+    # CH Laborit page of its adult sector 4 (Châtellerault) = ANAP 86G04.
+    "ch-laborit-secteur-4-chatellerault": {
+        "name": "Page « Le secteur 4 : Châtellerault » du CH Henri Laborit, août 2026",
+        "title": "CH Laborit, secteur 4 (Châtellerault)",
+        "edition": "août 2026",
+        "url": "https://ch-laborit.fr/presentation-du-chl/sectorisation-soins-adultes/secteur-4-chatellerault/",
+        "archive": "https://web.archive.org/web/20260817050444id_/https://ch-laborit.fr/presentation-du-chl/sectorisation-soins-adultes/secteur-4-chatellerault/",
+        "pinned": "archive",
+        "sha256": "559ecca36a167283250aa28e68c0db2b63d4cc6d9804d2d21d92edc0fb776a29",
+        "file": "ch-laborit-secteur-4-chatellerault-2026.html",
     },
 }
 
