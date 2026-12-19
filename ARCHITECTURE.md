@@ -82,6 +82,8 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/ban.py` | Streets missing from the street indexes: position of the house numbers from the Base Adresse Nationale (`data/ban-voies.csv`), nearest indexed streets |
 | `parser/anap_parser.py` | Rest of France: sectors of each commune from the ANAP map (`data/anap-zones.csv`, `data/anap-insee-moves.csv`) |
 | `parser/fetch_anap.py` | Extraction of the ANAP map into `data/` (run by hand) |
+| `parser/finess_parser.py` | CMPs of the ANAP sectors without one, deduced from FINESS (`data/finess-cmp.csv`): sector from the name and commune of each CMP |
+| `parser/fetch_finess.py` | Extraction of the FINESS CMPs and CATTPs into `data/` (run by hand) |
 | `parser/departments.py` | Names of the metropolitan departments |
 | `parser/identity.py` | Copies of one structure printed several times (the CPOA in every guide), shown once |
 | `parser/communes.py` | Matching with the official communes (`data/geo-api-communes.json`), house number ranges |

@@ -592,7 +592,7 @@ export function issuesHtml(data, issues) {
 /**
  * Badge of a reliability tier (parser/coverage.py), colored by its key.
  * @param {object} data parsed data, with the "tiers" legends of the meta record
- * @param {string} tier "ok", "fragile", "unchecked" or "absent"
+ * @param {string} tier "ok", "fragile", "probable", "unchecked" or "absent"
  * @returns {string} HTML, e.g. '<span class="tier tier-ok" title="Source officielle récente ...">Vérifié</span>'
  */
 export function tierBadge(data, tier) {

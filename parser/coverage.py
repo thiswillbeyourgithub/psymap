@@ -15,6 +15,9 @@ The rules use what the records cite (build_data.record_source):
   completed by a regional CMP document (Nord, Pas-de-Calais, Somme,
   Ille-et-Vilaine, Haute-Garonne): the communes are unchecked but the
   sectors have CMPs.
+- "probable" (Probable): the ANAP map whose sectors only got CMPs from
+  FINESS (finess_parser.py): each CMP's sector is deduced from its name
+  and commune, not read in a document.
 - "unchecked" (Non vérifié): the ANAP map alone, i.e. a sector and its
   établissement désigné for each commune, no CMP, nothing cross-checked.
 - "absent" (Absent): no commune of the department in any source.
@@ -32,7 +35,8 @@ name] pairs (Vitry-le-François in the Marne, absent from the ANAP export).
 "complete" counts the communes that reached the goal of psymap: both the
 adult and the child sector of every part (or street) of the commune known,
 each with its CMP, whose structures carry their address and phone. A commune
-of the ANAP map alone is never complete (sectors without CMP).
+of the ANAP map alone is never complete (sectors without CMP), nor one whose
+CMP is only deduced from FINESS.
 
 Overseas departments are not listed: no source covers them and DEPT_NAMES
 leaves them out (the status page says so).
@@ -58,6 +62,10 @@ TIERS: dict[str, list[str]] = {
     "fragile": [
         "Fragile",
         f"Source officielle de plus de {OLD_YEARS} ans, ou carte ANAP complétée par un annuaire de CMP : à recouper avec le CMP.",
+    ],
+    "probable": [
+        "Probable",
+        "Carte ANAP, CMP du répertoire FINESS rattachés au secteur par déduction (nom et commune du CMP) : à vérifier auprès du CMP.",
     ],
     "unchecked": ["Non vérifié", "Carte ANAP seule : secteur et établissement désigné de chaque commune, sans CMP, non recoupés."],
     "absent": ["Absent", "Aucune donnée : aucune source trouvée pour ce département."],
@@ -93,7 +101,8 @@ def has_cmp(sector: dict | None) -> bool:
 def is_complete(pairs: list[tuple[str, str]], sectors: dict[str, dict]) -> bool:
     """
     Whether a commune reached the goal: at least one (adult, child) sector
-    pair, and every sector of every pair has its CMP (has_cmp).
+    pair, and every sector of every pair has its CMP (has_cmp) from a
+    document, not deduced from FINESS.
 
     Parameters
     ----------
@@ -110,8 +119,12 @@ def is_complete(pairs: list[tuple[str, str]], sectors: dict[str, dict]) -> bool:
     (True, False)
     >>> is_complete([("92G01", "")], secs), is_complete([], secs)
     (False, False)
+    >>> is_complete([("92G01", "92I01")], {**secs, "92I01": {"g": "finess", "st": [{"n": "CMP"}]}})
+    False
     """
-    return bool(pairs) and all(has_cmp(sectors.get(code)) for pair in pairs for code in pair)
+    return bool(pairs) and all(
+        has_cmp(s := sectors.get(code)) and s.get("g") != "finess" for pair in pairs for code in pair
+    )
 
 
 def names_text(guides: dict[str, dict], keys: list[str]) -> str:
@@ -191,7 +204,13 @@ def dept_coverage(
             tier, why = "absent", "Aucune commune de ce département dans les sources."
         elif "anap" in commune_src:
             docs = sorted(sector_src - {"anap"})
-            if docs:
+            if docs == ["finess"]:
+                tier = "probable"
+                why = (
+                    f"Communes et secteurs de la carte ANAP, non recoupés ; CMP de {with_cmp} secteurs sur {len(secs)} "
+                    f"rattachés par déduction : {names_text(guides, docs)}."
+                )
+            elif docs:
                 tier = "fragile"
                 why = (
                     f"Communes et secteurs de la carte ANAP, non recoupés ; CMP de {with_cmp} secteurs sur {len(secs)} "

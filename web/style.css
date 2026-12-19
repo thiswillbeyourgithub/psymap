@@ -49,8 +49,9 @@
   --warn: #f0913f;
   --warn-bg: rgba(240, 145, 63, 0.13);
   /* Reliability tiers (.tier): green "Vérifié", red "Absent"; "Fragile"
-     uses --warn, "Non vérifié" --muted. */
+     uses --warn, "Probable" --probable, "Non vérifié" --muted. */
   --ok: #6cc788;
+  --probable: #d6c45c;
   --bad: #f07a7a;
   --info-bg: #2a2036;
   --line: rgba(232, 232, 232, 0.15);
@@ -72,6 +73,7 @@
   --warn: #9a4700;
   --warn-bg: rgba(240, 145, 63, 0.14);
   --ok: #1d7a3a;
+  --probable: #6e6200;
   --bad: #b42318;
   --info-bg: #ede6f3;
   --line: rgba(29, 29, 31, 0.15);
@@ -367,6 +369,7 @@ a { color: var(--accent-text); }
 }
 .tier-ok { color: var(--ok); }
 .tier-fragile { color: var(--warn); }
+.tier-probable { color: var(--probable); }
 .tier-unchecked { color: var(--muted); }
 .tier-absent { color: var(--bad); }
 
@@ -397,6 +400,7 @@ a { color: var(--accent-text); }
 .gauge-tiers i { display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 0.15rem; margin-right: 0.3rem; }
 .t-ok { background: var(--ok); }
 .t-fragile { background: var(--warn); }
+.t-probable { background: var(--probable); }
 .t-unchecked { background: var(--muted); }
 .t-absent { background: var(--bad); }
 .gauge .small { margin: 0; }

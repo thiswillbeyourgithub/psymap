@@ -1,0 +1,243 @@
+"""
+Deduce the CMPs of the ANAP sectors from the FINESS directory.
+
+The ANAP map (anap_parser.py) gives each commune its sectors but no CMP.
+FINESS (fetch_finess.py, paths.FINESS_FILE) lists every CMP and CATTP of
+France with its address and phone, but not the sector it serves. This
+module attaches each one to a sector, in this order:
+
+1. its name carries the sector code ("CATTP NORD ENFANTS 80I01", "SECTEUR
+   54G09", "68 G03"): that sector;
+2. its name says the age ("CMP ADULTES ...", "CMP ENFANTS-ADO ..."): the
+   adult or child sector of its commune, when the commune has only one
+   (a city split between sectors, like Nantes, is skipped);
+3. its name does not say the age: both sectors of its commune, with a note.
+
+Checked against the departments with a Psycom guide or the arrêté (Seine-
+et-Marne, Yvelines, Essonne, Val-d'Oise, Seine-Saint-Denis, Aisne, Oise):
+of the CMPs whose age is known, 114 of 117 land in the sector the guide
+gives them (the 3 others are CMPs the guide does not list). It stays a
+deduction, which the app says (coverage tier "probable", the note of the
+source): the build only uses it for the ANAP sectors no better source
+gives a CMP to (build_data.add_cmps).
+
+Prison units (SMPR, USMP) are left out: they serve no commune.
+
+Written with Claude Code.
+"""
+
+from __future__ import annotations
+
+import csv
+import re
+import unicodedata
+from pathlib import Path
+
+from hdf_parser import Cmp
+
+# Same keys as anap_parser.ANAP_SOURCE (SOURCE_KEYS + sha256). FINESS has no
+# public page per establishment that could be checked to work without a
+# login, so the link is the dataset and the citation names the FINESS
+# number (the "page" of the sector and of each CMP).
+FINESS_SOURCE: dict[str, str] = {
+    "name": "répertoire FINESS, extraction du 04/05/2026 (secteur du CMP déduit de son nom et de sa commune)",
+    "title": "FINESS",
+    "edition": "2026-05-04",
+    "url": "https://www.data.gouv.fr/datasets/finess-extraction-du-fichier-des-etablissements/",
+    "link": "https://www.data.gouv.fr/datasets/finess-extraction-du-fichier-des-etablissements/",
+    "at": "établissement n° FINESS {}",
+    # SHA-256 of data/finess-cmp.csv, checked by the build (fetch_finess.py
+    # prints the new value).
+    "sha256": "6d2763c188242be23773d47789ca2054b080d54260bbe96b60a6102e8931f2bb",
+}
+
+NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
+
+CODE = re.compile(r"\b(\d{2}|2[AB]) ?([GI]) ?0?(\d{1,2})\b")
+CHILD = re.compile(
+    r"\b(ENFANTS?|INFANT|INFANTO|JUVENILE|ADOS?|ADOLESCENTS?|CMPEA|CMPE|CMPI|CMPIJ|PEDOPSY\w*|PETITE ENFANCE|BEBES?|PERINAT\w*)\b"
+)
+ADULT = re.compile(r"\b(ADULTES?|AD|ADU|ADULT|PERSONNES? AGEES?|GERONTO\w*|GERIAT\w*|PSYCHOGERIAT\w*)\b")
+PRISON = re.compile(r"\b(PENITENT\w*|DETENTION|MAISON D ARRET|USMP|SMPR)\b")
+
+STREET_TYPES = {
+    "R": "rue", "AV": "avenue", "BD": "boulevard", "PL": "place", "RTE": "route", "CHE": "chemin", "ALL": "allée",
+    "IMP": "impasse", "QU": "quai", "QUA": "quartier", "CRS": "cours", "GR": "grande rue", "SQ": "square",
+    "RES": "résidence", "FG": "faubourg", "CITE": "cité", "PAS": "passage", "COUR": "cour", "PARC": "parc",
+    "LOT": "lotissement", "ESP": "esplanade", "ZAC": "ZAC", "VOI": "voie", "VLA": "villa", "TRA": "traverse",
+    "RPT": "rond-point", "RLE": "ruelle", "PTE": "porte", "PROM": "promenade", "HLM": "HLM", "GAL": "galerie",
+}  # fmt: skip
+REPEATS = {"B": "bis", "T": "ter", "Q": "quater"}
+SMALL = {"de", "du", "des", "la", "le", "les", "et", "a", "au", "aux", "en", "sur", "sous", "l", "d"}
+ACRONYMS = {"CMP", "CATTP", "CATTG", "CMPEA", "CMPE", "CMPI", "CMPIJ", "CH", "CHU", "CHS", "CHI", "CHG", "EPSM", "EPS", "GHU", "HDJ", "II", "III", "IV"}
+# Cities whose FINESS commune is the whole city while the ANAP map, like
+# the app, lists its arrondissements: INSEE code of the 1st arrondissement
+# minus 1, the arrondissement being the last 2 digits of the postcode.
+ARRONDISSEMENTS = {"69123": 69380, "13055": 13200}
+
+
+def norm(text: str) -> str:
+    """
+    Upper case ASCII words, for the patterns.
+
+    >>> norm("CMP Enfants-Ado l'Étoile")
+    'CMP ENFANTS ADO L ETOILE'
+    """
+    ascii_ = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return re.sub(r"[^A-Z0-9]+", " ", ascii_.upper()).strip()
+
+
+def nice(text: str) -> str:
+    """
+    A FINESS upper case text in sentence-like case, acronyms kept.
+
+    >>> nice("CMP ENFANTS-ADO DE BOURG-EN-BRESSE"), nice("DE L'ECOLE"), nice("DU 23EME RI")
+    ('CMP Enfants-Ado de Bourg-en-Bresse', "de l'Ecole", 'du 23eme Ri')
+    """
+
+    def word(m: re.Match) -> str:
+        w = m.group(0)
+        if w[0].isdigit():
+            return w.lower()
+        if w in ACRONYMS:
+            return w
+        return w.lower() if w.lower() in SMALL else w.capitalize()
+
+    return re.sub(r"[0-9A-ZÀ-Ü]+", word, text.upper())
+
+
+def phone(raw: str) -> list[str]:
+    """
+    >>> phone("0474454647"), phone("")
+    (['04 74 45 46 47'], [])
+    """
+    return [" ".join(raw[i : i + 2] for i in range(0, 10, 2))] if len(raw) == 10 else ([raw] if raw else [])
+
+
+def address(row: dict[str, str], city: str) -> str:
+    """
+    One line address, written like the Psycom ones.
+
+    >>> row = {"numvoie": "14", "compvoie": "B", "typvoie": "R", "voie": "DE L'ECOLE", "lieuditbp": "",
+    ...        "ligneacheminement": "01000 BOURG EN BRESSE CEDEX"}
+    >>> address(row, "Bourg-en-Bresse")
+    "14 bis, rue de l'Ecole, 01000 Bourg-en-Bresse"
+    """
+    num = " ".join(x for x in (row["numvoie"], REPEATS.get(row["compvoie"], row["compvoie"].lower())) if x)
+    street = " ".join(x for x in (STREET_TYPES.get(row["typvoie"], row["typvoie"].lower()), nice(row["voie"])) if x)
+    cp = row["ligneacheminement"][:5]
+    return ", ".join(x for x in (num, street, nice(row["lieuditbp"]), f"{cp} {city}") if x)
+
+
+def commune_code(row: dict[str, str]) -> str:
+    """
+    INSEE code of a FINESS row, as the commune entries have it.
+
+    >>> commune_code({"departement": "2A", "commune": "004", "ligneacheminement": "20000 AJACCIO"})
+    '2A004'
+    >>> commune_code({"departement": "69", "commune": "123", "ligneacheminement": "69008 LYON"})
+    '69388'
+    """
+    code = row["departement"] + row["commune"]
+    if code in ARRONDISSEMENTS:
+        return str(ARRONDISSEMENTS[code] + int(row["ligneacheminement"][3:5]))
+    return code
+
+
+def age(name: str) -> str:
+    """
+    "G" (adults), "I" (children) or "" (unknown or both) from a name.
+
+    >>> age("CMP ADULTES DE BOURG"), age("CMP ENFANTS-ADO BOURG"), age("CMP DE BOURG"), age("CMP ENFANTS ADULTES")
+    ('G', 'I', '', '')
+    >>> age("CMP PERSONNES AGEES BOURG")
+    'G'
+    """
+    n = norm(name)
+    child, adult = bool(CHILD.search(n)), bool(ADULT.search(n))
+    return "I" if child and not adult else "G" if adult and not child else ""
+
+
+def explicit_code(name: str, dept: str) -> str:
+    """
+    Sector code written in a name, if it is one of the department.
+
+    >>> explicit_code("CATTP NORD ENFANTS 80I01", "80"), explicit_code("SECTEUR 68 G3", "68"), explicit_code("CMP 75G01", "93")
+    ('80I01', '68G03', '')
+    """
+    for m in CODE.finditer(norm(name)):
+        if m.group(1) == dept:
+            return f"{dept}{m.group(2)}{int(m.group(3)):02d}"
+    return ""
+
+
+def read_finess(path: Path) -> list[dict[str, str]]:
+    """The rows of paths.FINESS_FILE (fetch_finess.COLUMNS)."""
+    with path.open(newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def attach(rows: list[dict[str, str]], entries: list[dict], codes: set[str]) -> list[Cmp]:
+    """
+    The CMPs of FINESS, each with its deduced sector (module docstring).
+
+    Parameters
+    ----------
+    rows : list[dict[str, str]]
+        FINESS rows (read_finess).
+    entries : list[dict]
+        Commune entries (build_data.CommuneTable.entries), for the sectors
+        of each commune ("parts" with "a" and "c") and its official name.
+    codes : set[str]
+        Sectors that may receive a FINESS CMP: the ANAP sectors no better
+        source gives one to. A CMP of another sector is dropped.
+
+    Returns
+    -------
+    list[Cmp]
+        CMPs first then CATTPs, by FINESS number; "page" is the FINESS
+        number, also written in the note of each CMP so that every one can be
+        checked. A CMP of unknown age appears twice (adult and child sector).
+
+    Examples
+    --------
+    >>> entries = [{"insee": "01053", "name": "Bourg-en-Bresse", "parts": [{"a": "01G01", "c": "01I01"}]}]
+    >>> row = {"nofinesset": "010002236", "categetab": "156", "rslongue": "CMP ENFANTS-ADO BOURG", "departement": "01",
+    ...        "commune": "053", "numvoie": "14", "compvoie": "", "typvoie": "R", "voie": "DE L'ECOLE", "lieuditbp": "",
+    ...        "ligneacheminement": "01000 BOURG EN BRESSE", "telephone": "0474522708"}
+    >>> [(c.code, c.name, c.address, c.phones) for c in attach([row], entries, {"01G01", "01I01"})]
+    [('01I01', 'CMP Enfants-Ado Bourg', "14, rue de l'Ecole, 01000 Bourg-en-Bresse", ['04 74 52 27 08'])]
+    >>> [(c.code, c.note) for c in attach([{**row, "rslongue": "CMP BOURG"}], entries, {"01G01", "01I01"})][0]
+    ('01G01', 'N° FINESS 010002236. Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux.')
+    """
+    by_insee = {e["insee"]: e for e in entries}
+    out: list[Cmp] = []
+    for row in sorted(rows, key=lambda r: (r["categetab"] != "156", r["nofinesset"])):
+        name = row["rslongue"] or row["rs"]
+        if PRISON.search(norm(name)):
+            continue
+        commune = by_insee.get(commune_code(row))
+        if code := explicit_code(name, row["departement"]):
+            targets, note = [code], ""
+        elif commune:
+            kinds = [age(name)] if age(name) else ["G", "I"]
+            secs = {k: {p.get("a" if k == "G" else "c") for p in commune["parts"]} - {"", None} for k in kinds}
+            targets = [next(iter(s)) for s in secs.values() if len(s) == 1]
+            note = "" if age(name) else NOTE_AGE
+        else:
+            continue
+        city = commune["name"] if commune else nice(row["ligneacheminement"][6:])
+        for code in targets:
+            if code in codes:
+                out.append(
+                    Cmp(
+                        code=code,
+                        name=nice(name),
+                        address=address(row, city),
+                        phones=phone(row["telephone"]),
+                        page=row["nofinesset"],
+                        note=" ".join(x for x in (f"N° FINESS {row['nofinesset']}.", note) if x),
+                        areas=[],
+                    )
+                )
+    return out

@@ -26,6 +26,9 @@ BAN_FILE : Path
     the communes with a street index, for the approximate sectors of the
     streets missing from the index (ban.py, written by `build_data.py
     fetch-ban`).
+FINESS_FILE : Path
+    Versioned extract of the FINESS directory: its CMPs and CATTPs with
+    address and phone (written by fetch_finess.py, read by finess_parser.py).
 WEB_DIR : Path
     The static web app, served or published as is.
 CHANGELOG_DIR : Path
@@ -46,6 +49,7 @@ COMMUNES_FILE = ROOT / "data" / "geo-api-communes.json"
 ANAP_FILE = ROOT / "data" / "anap-zones.csv"
 ANAP_MOVES_FILE = ROOT / "data" / "anap-insee-moves.csv"
 BAN_FILE = ROOT / "data" / "ban-voies.csv"
+FINESS_FILE = ROOT / "data" / "finess-cmp.csv"
 WEB_DIR = ROOT / "web"
 CHANGELOG_DIR = ROOT / "docs" / "changelog"
 OUT_FILE = WEB_DIR / "data.jsonl"

@@ -18,8 +18,9 @@ GUIDES = {
     "75": {"title": "Paris", "edition": "2021", "url": "u"},
     "anap": {"name": "carte ANAP", "url": "u"},
     "f2rsm-cmp": {"name": "annuaire F2RSM", "edition": "février 2025", "url": "u"},
+    "finess": {"name": "répertoire FINESS", "edition": "2026-05-04", "url": "u"},
 }
-NAMES = {"75": "Paris", "92": "Hauts-de-Seine", "59": "Nord", "01": "Ain", "02": "Aisne"}
+NAMES = {"75": "Paris", "92": "Hauts-de-Seine", "59": "Nord", "33": "Gironde", "01": "Ain", "02": "Aisne"}
 
 
 def entry(insee: str, g: str | None = None, covered: bool = True, streets: bool = False) -> dict:
@@ -37,6 +38,7 @@ def coverage(today: dt.date = dt.date(2026, 12, 14)) -> dict[str, dict]:
         entry("75101", streets=True),
         entry("92002"),
         entry("59001", g="anap"),
+        entry("33001", g="anap"),
         entry("01001", g="anap"),
         entry("01002", g="anap", covered=False),
     ]
@@ -48,6 +50,8 @@ def coverage(today: dt.date = dt.date(2026, 12, 14)) -> dict[str, dict]:
         "59G01": {"d": "59", "g": "f2rsm-cmp", "st": [{"n": "CMP"}]},
         "59I01": {"d": "59", "g": "anap", "st": []},
         "59G17": {"d": "59", "g": "anap", "st": []},
+        "33G01": {"d": "33", "g": "finess", "st": [{"n": "CMP"}]},
+        "33I01": {"d": "33", "g": "finess", "st": [{"n": "CMP"}]},
         "01G01": {"d": "01", "g": "anap", "st": []},
     }
     # Paris (rank 0) has its sectors on its street rows only.
@@ -57,13 +61,15 @@ def coverage(today: dt.date = dt.date(2026, 12, 14)) -> dict[str, dict]:
 
 def test_tier_rules() -> None:
     """Paris 2021 ok, Hauts-de-Seine 2018 fragile (too old), Nord fragile
-    (ANAP map plus CMP annuaire), Ain unchecked (ANAP alone), Aisne absent
-    (no commune at all)."""
+    (ANAP map plus CMP annuaire), Gironde probable (ANAP map plus CMPs
+    deduced from FINESS), Ain unchecked (ANAP alone), Aisne absent (no
+    commune at all)."""
     cov = coverage()
     assert {d: c["tier"] for d, c in cov.items()} == {
         "75": "ok",
         "92": "fragile",
         "59": "fragile",
+        "33": "probable",
         "01": "unchecked",
         "02": "absent",
     }
@@ -80,8 +86,9 @@ def test_complete_communes() -> None:
     """A commune is complete when its adult and child sectors (from its
     parts, or its street rows for Paris) all have a CMP: Paris and the
     Hauts-de-Seine are, the Nord commune is not (its ANAP child sector has
-    no CMP), nor the Ain (ANAP alone) or an absent department."""
-    assert {d: c["complete"] for d, c in coverage().items()} == {"75": 1, "92": 1, "59": 0, "01": 0, "02": 0}
+    no CMP), nor the Gironde (CMPs only deduced from FINESS), the Ain (ANAP
+    alone) or an absent department."""
+    assert {d: c["complete"] for d, c in coverage().items()} == {"75": 1, "92": 1, "59": 0, "33": 0, "01": 0, "02": 0}
 
 
 def test_missing_communes() -> None:
@@ -120,7 +127,8 @@ def test_built_tiers(data: dict, france: dict) -> None:
     assert tiers["75"] == tiers["60"] == "ok"
     assert tiers["92"] == tiers["94"] == "fragile"  # 2018 guides
     assert tiers["59"] == tiers["35"] == "fragile"  # ANAP map plus a CMP document
-    assert tiers["01"] == "unchecked"
+    assert tiers["01"] == "probable"  # ANAP map plus CMPs deduced from FINESS
+    assert "unchecked" in tiers.values()
     assert "absent" not in tiers.values()
     # Every Paris arrondissement has its sectors and CMPs; the ANAP map
     # alone, or Toulouse without the CMPs of its child sectors, has none.

@@ -48,13 +48,14 @@ CMP_SOURCES = {"f2rsm-cmp": CMP_ONLY_DEPTS, "ghr-cmp": {"35"}, "chgm-cmp": {"31"
 
 def test_departments(france: dict) -> None:
     assert {c["d"] for c in france["communes"]} == set(DEPT_NAMES) - PSYCOM_DEPTS - HDF_DEPTS
-    assert set(france["guides"]) == {"anap", *CMP_SOURCES}
+    assert set(france["guides"]) == {"anap", "finess", *CMP_SOURCES}
     assert france["units"] == [] and france["streets"] == []
 
 
 def test_every_record_has_an_online_link(france: dict) -> None:
     """Each part and ANAP sector names an INSEE code the link template
-    accepts; each sector with regional CMPs a page of its document."""
+    accepts; each sector with regional CMPs a page of its document, each
+    one with FINESS CMPs a FINESS number (test_finess_parser.py)."""
     g = france["guides"]["anap"]
     assert g["link"].startswith("https://") and "{}" in g["link"]
     for c in france["communes"]:
@@ -63,6 +64,8 @@ def test_every_record_has_an_online_link(france: dict) -> None:
     for code, s in france["sectors"].items():
         if s["g"] in CMP_SOURCES:
             assert s["d"] in CMP_SOURCES[s["g"]] and isinstance(s["page"], int) and s["page"] > 0 and s["st"], code
+        elif s["g"] == "finess":
+            assert re.fullmatch(r"\d[\dAB]\d{7}", s["page"]) and s["st"], code
         else:
             assert s["g"] == "anap" and INSEE_RE.fullmatch(s["page"]), code
         assert SECTOR_RE.fullmatch(code) and code.startswith(s["d"]), code

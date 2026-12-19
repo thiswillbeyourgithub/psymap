@@ -19,7 +19,7 @@ import { esc, issueText, tierBadge, loadData, mergeData, LOAD_ERROR, showError, 
 /**
  * One gauge: a label, "n / total (pct %)", a bar filled to n / total and
  * split into one segment per reliability tier (colors of the .tier badges:
- * green "Vérifié", orange "Fragile", grey "Non vérifié", red "Absent"), then
+ * green "Vérifié", orange "Fragile", yellow "Probable", grey "Non vérifié", red "Absent"), then
  * the count of each tier. The empty end of the bar is what is still missing.
  * The bar is a plain div (not <meter>, which cannot be split); role="meter"
  * and its aria values give screen readers the total.

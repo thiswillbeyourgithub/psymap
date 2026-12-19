@@ -212,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.25.0"
+__version__ = "0.26.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -236,11 +236,13 @@ from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS,
 from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
 from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier  # noqa: E402
 from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant  # noqa: E402
+from finess_parser import FINESS_SOURCE, read_finess  # noqa: E402
+from finess_parser import attach as attach_finess  # noqa: E402
 from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
-from paths import ANAP_FILE, ANAP_MOVES_FILE, BAN_FILE, CHANGELOG_DIR, COMMUNES_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
+from paths import ANAP_FILE, ANAP_MOVES_FILE, BAN_FILE, CHANGELOG_DIR, COMMUNES_FILE, FINESS_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
 SITE_CONFIG_NAME = "site-config.js"
 CHANGELOG_NAME = "changelog.json"
@@ -1290,14 +1292,23 @@ def add_hdf(*, table: CommuneTable, sectors: dict[str, dict], guides: dict[str, 
 
 
 def add_cmps(
-    *, sectors: dict[str, dict], codes: set[str], guides: dict[str, dict], key: str, depts: set[str], cmps: list[Cmp]
+    *,
+    sectors: dict[str, dict],
+    codes: set[str],
+    guides: dict[str, dict],
+    key: str,
+    depts: set[str],
+    cmps: list[Cmp],
+    guide: dict[str, str] | None = None,
+    gaps: bool = True,
 ) -> list[dict]:
     """
     Give the ANAP sectors of some departments the CMPs of a regional
     document: the F2RSM annuaire for the Nord, the Pas-de-Calais and the
     Somme (hdf_parser.CMP_ONLY_DEPTS), the CH Guillaume Régnier leaflet for
     the Ille-et-Vilaine (regnier_parser.py), the CH Gérard Marchant one for
-    the Toulouse adult sectors (marchant_parser.py).
+    the Toulouse adult sectors (marchant_parser.py). Also FINESS
+    (finess_parser.py), for the sectors none of these gives a CMP to.
 
     The communes stay those of the ANAP map (see hdf_parser.CMP_ONLY_DEPTS
     for why the arrêté is not used in the Nord); only the sectors change: a
@@ -1326,6 +1337,12 @@ def add_cmps(
         Departments whose ANAP sectors take their CMPs from the document.
     cmps : list[Cmp]
         CMPs read from the document, in page order.
+    guide : dict[str, str] | None
+        Entry of the source in `guides`; by default the PDF_SOURCES one of
+        `key` (pdf_sources.guide_entry).
+    gaps : bool
+        Whether to report the gaps: not for FINESS, which has no CMP for
+        hundreds of sectors and does not claim to.
 
     Returns
     -------
@@ -1333,7 +1350,7 @@ def add_cmps(
         Issues for the gaps between the document and the map
         (issues.cmp_gaps): sectors without CMP, CMPs of unknown sectors.
     """
-    guides[key] = guide_entry(key)
+    guides[key] = guide or guide_entry(key)
     by_code: dict[str, list[Cmp]] = {}
     for c in cmps:
         by_code.setdefault(c.code, []).append(c)
@@ -1350,7 +1367,9 @@ def add_cmps(
     # the adult sectors (31I01-31I03 stay without CMP).
     without = [c for c in targets if c not in by_code]
     orphans = [c for c in cmps if c.code not in targets]
-    logger.info(f"{key} {sorted(depts)}: CMPs for {len(targets) - len(without)} of {len(targets)} ANAP sectors")
+    logger.info(f"{key}: CMPs for {len(targets) - len(without)} of {len(targets)} ANAP sectors of {len(depts)} departments")
+    if not gaps:
+        return []
     if without or orphans:
         logger.warning(
             f"{key} {sorted(depts)}: ANAP sectors without CMP {without}, "
@@ -1501,6 +1520,21 @@ def build() -> None:
     )
     # The 5 Toulouse quartiers the Marchant leaflet lists under two sectors.
     issues += area_overlaps(cmps=marchant, key="chgm-cmp", insee=TOULOUSE_INSEE)
+    # Last, the CMPs FINESS gives the ANAP sectors still without one: a
+    # deduction (finess_parser.py), below every document above. The
+    # extract is checked like the ANAP one.
+    check_pdf(path=FINESS_FILE, expected=FINESS_SOURCE["sha256"], label="FINESS")
+    open_codes = {c for c in france_codes if not sectors[c]["st"]}
+    add_cmps(
+        sectors=sectors,
+        codes=open_codes,
+        guides=guides,
+        key="finess",
+        depts={sectors[c]["d"] for c in open_codes},
+        cmps=attach_finess(read_finess(FINESS_FILE), table.entries, open_codes),
+        guide={k: FINESS_SOURCE[k] for k in SOURCE_KEYS},
+        gaps=False,
+    )
     # The communes of the departments with a better source whose ANAP rows
     # disagree with it (a few dozen in the Yvelines, Essonne...).
     issues += anap_mismatches(
