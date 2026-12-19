@@ -43,6 +43,7 @@ being reviewed. Each one is parsed by its own module:
 - "chs-jura-cmp-*": same (Jura, web pages).
 - "chu-tours-cmp-*": same (Indre-et-Loire, web pages).
 - "ch-novillars-guide-partenaires": same (Doubs).
+- "ch-cannes-cmp": same (Alpes-Maritimes, a web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1323,6 +1324,19 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "archive": "https://web.archive.org/web/20261219064633id_/https://www.ch-novillars.fr/wp-content/uploads/2024/09/GUIDE-DES-PARTENAIRES-EN-SANTE-MENTALE-2024.pdf",
         "sha256": "eb5dbf703d1e6ca0ed67f049a5f61d92d1d4e4df083455b7ceb875942d6c537d",
         "file": "ch-novillars-guide-partenaires-2024.pdf",
+    },
+    # Alpes-Maritimes, CH de Cannes. Its CMP page gives the CMP of its
+    # "secteur 2" (06G02); its "secteur 3" CMP, the Saint Germain, is the one
+    # the ANAP map lists in 06G03.
+    "ch-cannes-cmp": {
+        "name": "Page « CMP », site du CH de Cannes Simone Veil, décembre 2026",
+        "title": "CH de Cannes, CMP",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-cannes.fr/offre-de-soin/cmp/",
+        "archive": "https://web.archive.org/web/20261219065133id_/https://www.ch-cannes.fr/offre-de-soin/cmp/",
+        "pinned": "archive",
+        "sha256": "d14b7a9c51e2c5d2109b7515311e822a32b4799fa1865feff73e53ae7907ade2",
+        "file": "ch-cannes-cmp-2026.html",
     },
 }
 
