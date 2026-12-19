@@ -255,6 +255,15 @@ test("sourceLink adds the same page of the archived copy of a PDF", () => {
   }
 });
 
+test("sourceLink links a web page (page 0) as a whole, archive included", () => {
+  const web = { guides: { page: { name: "page « Les secteurs » de l'EPSAN", url: "https://a.fr/s.html", archive: "https://web.archive.org/web/1id_/https://a.fr/s.html" } } };
+  const html = sourceLink(web, "page", 0, "Fiche secteur");
+  assert.ok(html.includes('href="https://a.fr/s.html"'), html);
+  assert.ok(html.includes('href="https://web.archive.org/web/1id_/https://a.fr/s.html"'), html);
+  assert.match(html, /Fiche secteur : page « Les secteurs » de l&#39;EPSAN<\/a>/);
+  assert.doesNotMatch(html, /page=|du PDF/);
+});
+
 test("sourcesText groups the Psycom guides and names the other sources", () => {
   assert.equal(sourcesText(data, []), "");
   assert.equal(sourcesText(data, ["75"]), "guide santé mentale du Psycom (Paris 2021)");

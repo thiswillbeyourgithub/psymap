@@ -116,8 +116,8 @@ def source_link(data: dict, key: str, page: int | str, what: str = "source") -> 
         Key of data["guides"]: the department for a Psycom record, the "g"
         of the record otherwise (the app reads it as `g ?? d`).
     page : int | str
-        Physical page of the PDF (1-based), or the value for the "link"
-        template, e.g. "01001".
+        Physical page of the PDF (1-based), 0 for a web page, or the value
+        for the "link" template, e.g. "01001".
     what : str
         Text before the source name.
 
@@ -126,15 +126,19 @@ def source_link(data: dict, key: str, page: int | str, what: str = "source") -> 
     str
         e.g. "[source : guide Paris 2021, page 162](https://...pdf#page=162)
         ([copie archivée](https://web.archive.org/web/...pdf#page=162))",
-        "[source : carte ANAP ..., carte filtrée sur la commune 01001](https://...?Code%20INSEE=01001&...)".
+        "[source : carte ANAP ..., carte filtrée sur la commune 01001](https://...?Code%20INSEE=01001&...)",
+        "[source : page « Les secteurs » de l'EPSAN, janvier 2026](https://www.ch-epsan.fr/secteurspsy.html) (...)"
+        for a web page (page 0).
     """
     g = data["guides"][key]
     if "link" in g:
         return f"[{what} : {source_name(g)}, {g['at'].replace('{}', str(page))}]({g['link'].replace('{}', quote(str(page)))})"
     # The Wayback Machine copy of the same PDF (see build_data.GUIDES), in
-    # case the publisher removes it.
-    archived = f" ([copie archivée]({g['archive']}#page={page}))" if g.get("archive") else ""
-    return f"[{what} : {source_name(g)}, page {page}]({g['url']}#page={page}){archived}"
+    # case the publisher removes it. A web page (page 0, see
+    # pdf_sources.PDF_SOURCES) is linked as a whole.
+    at, text = (f"#page={page}", f", page {page}") if page else ("", "")
+    archived = f" ([copie archivée]({g['archive']}{at}))" if g.get("archive") else ""
+    return f"[{what} : {source_name(g)}{text}]({g['url']}{at}){archived}"
 
 
 def structure_md(st: dict) -> str:

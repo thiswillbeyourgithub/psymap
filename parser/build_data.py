@@ -760,8 +760,22 @@ def get_pdf(*, label: str, path: Path, meta: dict[str, str], force: bool = False
     if path.exists() and not force:
         logger.info(f"{label}: {path.name} already there")
     else:
-        fetch_pdf(url=meta["url"], path=path)
+        fetch_pdf(url=meta[pinned_copy(meta)], path=path)
     check_pdf(path=path, expected=meta["sha256"], label=label)
+
+
+def pinned_copy(meta: dict[str, str]) -> str:
+    """
+    Which copy of a source holds the pinned file: "url", or "archive" for a
+    web page (pdf_sources.PDF_SOURCES "pinned"), whose live copy changes at
+    every load (cookies banner, tokens) while its Wayback capture does not.
+
+    Examples
+    --------
+    >>> pinned_copy({"url": "u"}), pinned_copy({"url": "u", "pinned": "archive"})
+    ('url', 'archive')
+    """
+    return meta.get("pinned", "url")
 
 
 def ensure_pdfs() -> None:
@@ -905,6 +919,9 @@ def source_status(*, meta: dict[str, str], path: Path, fetch=fetch_bytes) -> dic
       publisher moved or removed it: update "url", the archive still works);
     - "missing": no local copy (run `download`), or no "archive" entry.
 
+    For a web page pinned to its archive (pinned_copy), the live "url" is
+    only checked to answer: "ok" when reachable.
+
     Parameters
     ----------
     meta : dict[str, str]
@@ -928,7 +945,9 @@ def source_status(*, meta: dict[str, str], path: Path, fetch=fetch_bytes) -> dic
             out[key] = "missing"
             continue
         try:
-            out[key] = verdict(hashlib.sha256(fetch(url=meta[key])).hexdigest())
+            body = fetch(url=meta[key])
+            live_page = key == "url" and pinned_copy(meta) == "archive"
+            out[key] = "ok" if live_page else verdict(hashlib.sha256(body).hexdigest())
         except OSError as e:
             out[key] = f"unreachable ({e})"
     return out

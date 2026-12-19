@@ -418,6 +418,19 @@ def test_source_status(tmp_path) -> None:
     assert status == {"local": "ok", "url": "ok", "archive": f"different ({hashlib.sha256(b'cut').hexdigest()[:8]}...)"}
 
 
+def test_source_status_web_page(tmp_path) -> None:
+    # A web page is pinned to its Wayback capture: its live copy (another
+    # body at every load) only has to answer, the capture must match.
+    meta = {"url": "u", "archive": "a", "pinned": "archive", "sha256": hashlib.sha256(b"capture").hexdigest()}
+    path = tmp_path / "p.html"
+    path.write_bytes(b"capture")
+    bodies = {"u": b"live, with today's cookies banner", "a": b"capture"}
+    status = build_data.source_status(meta=meta, path=path, fetch=lambda url: bodies[url])
+    assert status == {"local": "ok", "url": "ok", "archive": "ok"}
+    bodies["a"] = b"other capture"
+    assert build_data.source_status(meta=meta, path=path, fetch=lambda url: bodies[url])["archive"].startswith("different")
+
+
 def test_source_status_unreachable_and_missing(tmp_path) -> None:
     # A dead URL is reported, not raised, so one check covers every source;
     # no local copy and no "archive" entry are both "missing".

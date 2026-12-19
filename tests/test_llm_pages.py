@@ -85,6 +85,14 @@ def test_source_link_adds_the_archived_copy() -> None:
     assert source_link(data, "75", 12) == "[source : guide Paris 2021, page 12](https://x.test/g.pdf#page=12)"
 
 
+def test_source_link_web_page() -> None:
+    # Mirror of the web page sourceLink test of tests/test_common.mjs: page 0, no "#page=".
+    data = {"guides": {"p": {"name": "page EPSAN", "url": "https://a.fr/s.html", "archive": "https://web.archive.org/web/1id_/https://a.fr/s.html"}}}
+    assert source_link(data, "p", 0) == (
+        "[source : page EPSAN](https://a.fr/s.html) ([copie archivée](https://web.archive.org/web/1id_/https://a.fr/s.html))"
+    )
+
+
 def test_issues_section() -> None:
     """An issue is listed on the page of its commune with its source, and
     not on the pages of its sectors (issues.place_issues)."""

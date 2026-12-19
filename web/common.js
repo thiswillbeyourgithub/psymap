@@ -522,13 +522,16 @@ const sourceName = (g) => g.name ?? `guide ${g.title} ${g.edition}`;
  * code, the map then shows that commune with its sectors) and an `at`
  * template for the text.
  *
+ * A web page (`page` 0, see PDF_SOURCES in parser/pdf_sources.py) is linked
+ * as a whole, without page.
+ *
  * A PDF with an `archive` (Wayback Machine copy of the very same file, see
  * GUIDES in parser/build_data.py) gets a second link to the same page of
  * that copy, so the result can still be checked if the publisher removes
  * or replaces the PDF.
  * @param {object} data parsed data
  * @param {string} key key in data.guides, see `src` ("75", "hdf-arrete", "anap")
- * @param {number|string} page 1-based physical PDF page, or the value of the
+ * @param {number|string} page 1-based physical PDF page, 0 for a web page, or the value of the
  *   `link` template (e.g. "01001")
  * @param {string} what what the page is ("Fiche secteur")
  * @example sourceLink(data, "75", 12, "Fiche secteur")
@@ -542,8 +545,9 @@ export function sourceLink(data, key, page, what) {
   const g = data.guides[key];
   const a = (href, text) => `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
   if (g.link) return `<span class="src">${a(g.link.replace("{}", encodeURIComponent(page)), `${what} : ${sourceName(g)}, ${g.at.replace("{}", page)}`)}</span>`;
-  const archived = g.archive ? ` (${a(`${g.archive}#page=${page}`, "copie archivée")})` : "";
-  return `<span class="src">${a(`${g.url}#page=${page}`, `${what} : ${sourceName(g)}, page ${page} du PDF`)}${archived}</span>`;
+  const [at, text] = page ? [`#page=${page}`, `, page ${page} du PDF`] : ["", ""];
+  const archived = g.archive ? ` (${a(`${g.archive}${at}`, "copie archivée")})` : "";
+  return `<span class="src">${a(`${g.url}${at}`, `${what} : ${sourceName(g)}${text}`)}${archived}</span>`;
 }
 
 /**

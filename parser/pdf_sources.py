@@ -12,6 +12,12 @@ being reviewed. Each one is parsed by its own module:
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
+
+An entry can also be a web page (an hospital page listing its CMPs, see
+web_cmps.py). Its live copy changes at every load, so its "pinned" key is
+"archive": the build downloads and checks its Wayback Machine capture, and
+`check-sources` only checks that the live page still answers. The app
+links it without page number (its records have page 0).
 """
 
 from __future__ import annotations
