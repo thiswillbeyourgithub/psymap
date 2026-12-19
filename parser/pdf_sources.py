@@ -1928,6 +1928,19 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "sha256": "bb5b1913b82df77c53e63cf3ceb2a003e7136d357f0fd02fb2fdd47f22f7a522",
         "file": "ptsm21-chrm-montbard-2026.html",
     },
+    # Marne, EPSM de la Marne, page « Lieux de consultation » de la psychiatrie
+    # de l'enfant et de l'adolescent : CMP de Châlons et Vitry (secteur 51I02),
+    # d'Épernay et Sézanne (secteur 51I01). Web page.
+    "epsm-marne-lieux-consultation-enfants": {
+        "name": "EPSM de la Marne",
+        "title": "Psychiatrie de l'enfant et de l'adolescent, lieux de consultation",
+        "edition": "décembre 2026",
+        "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-lenfant-et-ladolescent/lieux-consultation",
+        "archive": "https://web.archive.org/web/20261219192149id_/https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-lenfant-et-ladolescent/lieux-consultation",
+        "pinned": "archive",
+        "sha256": "b676d8b2db24b0d9a8d7b6af4288f4587ead0fdcd3c45c53fb24fbc7fa200299",
+        "file": "epsm-marne-lieux-consultation-enfants-2026.html",
+    },
 }
 
 

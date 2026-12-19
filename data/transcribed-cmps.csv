@@ -337,3 +337,8 @@ chu-dijon-cmp-is-sur-tille,0,21I01,CMP/CATTP d'Is-sur-Tille,"10 Rue de Pins, 211
 ptsm21-chrm-enfants,0,21I03,CMP CATTP HDJ Psychiatrie de l'enfant du CH Robert Morlevat,"3, avenue Pasteur 21140 SEMUR EN AUXOIS",03 80 89 64 78,"Semur-en-Auxois. Fiche PTSM21 (0-16 ans)."
 ptsm21-chrm-saulieu,0,21G03,Antenne du CMP délocalisée à Saulieu,"2, rue Courtépée 21210 SAULIEU",03 80 89 64 72,"CH Robert Morlevat, adultes. Le CMP principal de Semur n'a pas de fiche."
 ptsm21-chrm-montbard,0,21G03,Antenne du CMP délocalisée à Montbard,"24, rue Auguste Carré 21500 MONTBARD",03 80 89 64 72,"CH Robert Morlevat, adultes. Le CMP principal de Semur n'a pas de fiche."
+epsm-marne-lieux-consultation-enfants,0,51I02,Centre Médico Psychologique pour Enfants (CMPE) - Châlons-en-Champagne,"3 rue Saint-Joseph, 51000 Châlons-en-Champagne",03.26.64.39.89,Enfants jusqu'à 12 ans.
+epsm-marne-lieux-consultation-enfants,0,51I02,Centre Médico-Psychologique (CMP) Adolescents « CAP'ADO » (Espace Dolto),"14, quai Notre Dame, 51000 Châlons-en-Champagne",03.26.26.14.63,Adolescents.
+epsm-marne-lieux-consultation-enfants,0,51I02,Centre Médico Psychologique pour Enfants et Adolescent(e)s (CMPE) - Vitry-le-François,"3, rue Charles Simon, 51300 Vitry-le-François",03.26.64.39.89,
+epsm-marne-lieux-consultation-enfants,0,51I01,Centre Médico Psychologique pour Enfants et Adolescent(e)s (CMPE) - Epernay,"36 rue des Petits Prés, 51200 Épernay",03 26 55 04 43,
+epsm-marne-lieux-consultation-enfants,0,51I01,Centre Médico-Psychologique pour Enfants et Adolescent(e)s (CMPE) - Sézanne,"72 rue Aristide Briand, 51120 Sézanne",03.26.55.04.43,
