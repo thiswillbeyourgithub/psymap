@@ -45,6 +45,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-novillars-guide-partenaires": same (Doubs).
 - "ch-cannes-cmp": same (Alpes-Maritimes, a web page).
 - "chpl-cartes-adresses-secteurs": same (Nièvre).
+- "ch-pyrenees-*": same (Pyrénées-Atlantiques, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1351,6 +1352,61 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "archive": "https://web.archive.org/web/20261219065542id_/https://ghtnievre.fr/sites/default/files/media/2024-05/CHPL-Cartes&adressesSecteurs-013(X).pdf",
         "sha256": "dbddeda402ea98d5d59596890e032fa49814126685a3e23043283f3ca15fa9af",
         "file": "chpl-cartes-adresses-secteurs-2024.pdf",
+    },
+    # Pyrénées-Atlantiques, CH des Pyrénées. One page per CMP. The towns tie
+    # them: Morlaàs and Garlin are in 64G02, Nay and Arudy in 64G03,
+    # Oloron-Sainte-Marie in 64G04 on the ANAP map. The Garlin and Nay pages
+    # say G02 and G03 too; the Arudy and Oloron pages both say G01 with the
+    # same wording, which looks copied.
+    "ch-pyrenees-morlaas": {
+        "name": "Page « Centres de jour Nord Est Béarn », site du CH des Pyrénées, décembre 2026",
+        "title": "CH des Pyrénées, Centres de jour Nord Est Béarn",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/centres-de-jour-nord-est-bearn/",
+        "archive": "https://web.archive.org/web/20261219070543id_/https://www.ch-pyrenees.fr/secteurs/centres-de-jour-nord-est-bearn/",
+        "pinned": "archive",
+        "sha256": "bdb98785f18d2b8f570f3cc93669b33fe3a17a20270ec0be194fd2ce23cb8fe5",
+        "file": "ch-pyrenees-morlaas-2026.html",
+    },
+    "ch-pyrenees-garlin": {
+        "name": "Page « C.M.P. de Garlin », site du CH des Pyrénées, décembre 2026",
+        "title": "CH des Pyrénées, C.M.P. de Garlin",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-de-garlin/",
+        "archive": "https://web.archive.org/web/20261219070602id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-de-garlin/",
+        "pinned": "archive",
+        "sha256": "5380709cc6c8ae151964857653cc1d2dbeb0a95241dea82a682497fdc6ad47dd",
+        "file": "ch-pyrenees-garlin-2026.html",
+    },
+    "ch-pyrenees-nay": {
+        "name": "Page « C.M.P.-CA.T.T.P.-H.J. Nay », site du CH des Pyrénées, décembre 2026",
+        "title": "CH des Pyrénées, C.M.P.-CA.T.T.P.-H.J. Nay",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-ca-t-t-p-h-j-nay/",
+        "archive": "https://web.archive.org/web/20261219070649id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-ca-t-t-p-h-j-nay/",
+        "pinned": "archive",
+        "sha256": "5d2782c2b47ca7b614c21914441ddb2d2454c6d1669c38e09f4875525e0e1d03",
+        "file": "ch-pyrenees-nay-2026.html",
+    },
+    "ch-pyrenees-arudy": {
+        "name": "Page « C.M.P. Arudy », site du CH des Pyrénées, décembre 2026",
+        "title": "CH des Pyrénées, C.M.P. Arudy",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-arudy/",
+        "archive": "https://web.archive.org/web/20261219070813id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-arudy/",
+        "pinned": "archive",
+        "sha256": "6c68221a19a12e3c8663f05480ff52211f67de0a936e735b24f78d521037f246",
+        "file": "ch-pyrenees-arudy-2026.html",
+    },
+    "ch-pyrenees-oloron": {
+        "name": "Page « C.M.P.-C.A.T.T.P.-H.J. Oloron », site du CH des Pyrénées, décembre 2026",
+        "title": "CH des Pyrénées, C.M.P.-C.A.T.T.P.-H.J. Oloron",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-c-a-t-t-p-h-j-oloron/",
+        "archive": "https://web.archive.org/web/20261219070835id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-c-a-t-t-p-h-j-oloron/",
+        "pinned": "archive",
+        "sha256": "919929d3430b3adc3d4239d272302615097b3af0078bf7103d1c01e484bede67",
+        "file": "ch-pyrenees-oloron-2026.html",
     },
 }
 
