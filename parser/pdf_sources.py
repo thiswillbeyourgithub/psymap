@@ -62,6 +62,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-somme-cmp-vivier": transcribed_cmps.py (Somme, web page).
 - "chu-dijon-cmp-beauregard": transcribed_cmps.py (Côte-d'Or, web page).
 - "epsm71-annuaire": transcribed_cmps.py (Saône-et-Loire, web page).
+- "chlaval-psychiatrie-adulte": transcribed_cmps.py (Mayenne, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1612,6 +1613,19 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "c0f88484bf90a48810b0a87b86c47b530cefd248d622a7c10f1e4da97d1ec091",
         "file": "epsm71-annuaire-2026.html",
+    },
+    # Page « Psychiatrie adulte » du CH de Laval : CMP Laval Est, Laval Ouest et
+    # Evron, sans code de secteur. Est = 53G03 (Évron, Bonchamp), Ouest = 53G02
+    # (Saint-Berthevin, Loiron-Ruillé) d'après les communes ANAP. Web page.
+    "chlaval-psychiatrie-adulte": {
+        "name": "CH de Laval",
+        "title": "Psychiatrie adulte (Service de Psychiatrie Adulte Lavallois)",
+        "edition": "décembre 2026",
+        "url": "https://www.chlaval.fr/services/psychiatrie-adulte/",
+        "archive": "https://web.archive.org/web/20261219180408id_/https://www.chlaval.fr/services/psychiatrie-adulte/",
+        "pinned": "archive",
+        "sha256": "a2ce27f7a0e3034bd24aaa7c9dc5044364c2e630effc77a825a146ccf9f8584b",
+        "file": "chlaval-psychiatrie-adulte-2026.html",
     },
 }
 

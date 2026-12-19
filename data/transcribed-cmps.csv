@@ -282,3 +282,6 @@ ghre-cmpea,0,35I01,CMPEA de Dinard,"4, rue de l'Isle-Celée, à Dinard",02 99 21
 chu-dijon-cmp-beauregard,0,21G01,CMP / CATTP Beauregard,"35 Rue de Beauregard 21000 Dijon",03 80 66 94 92,CMP du CHU Dijon (établissement désigné du secteur) ; la page ne cite pas le secteur.
 epsm71-annuaire,0,71G03,CATTP « L'Etoile »,"2 Bis av Saint Exupéry 71300 MONTCEAU",03 85 58 84 52,Unité adultes de l'EPSM 71 à Montceau ; l'annuaire ne donne pas l'adresse du CMP ni le secteur.
 epsm71-annuaire,0,71G03,Hôpital de Jour « Horizon »,"4 av St Exupéry 71300 MONTCEAU",03 85 58 12 32,Unité adultes de l'EPSM 71 à Montceau ; l'annuaire ne cite pas le secteur.
+chlaval-psychiatrie-adulte,0,53G02,CMP Laval Ouest,"80 rue du Bois de l'Huisserie, Laval",02 43 53 66 88,La page ne cite pas le code : secteur Ouest de Laval = 53G02 (Saint-Berthevin, Loiron-Ruillé).
+chlaval-psychiatrie-adulte,0,53G03,CMP Laval Est,"23 place des Pommeraies, Laval",02 43 53 40 92,La page ne cite pas le code : secteur Est de Laval = 53G03 (Évron, Bonchamp-lès-Laval).
+chlaval-psychiatrie-adulte,0,53G03,CMP d'Evron,"8 rue Léon Courcelles, Evron",02 43 01 24 01,
