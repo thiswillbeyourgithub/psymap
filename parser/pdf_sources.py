@@ -9,7 +9,8 @@ being reviewed. Each one is parsed by its own module:
 - "hdf-arrete" and "f2rsm-cmp": hdf_parser.py (Hauts-de-France);
 - "ghr-cmp": regnier_parser.py (Ille-et-Vilaine);
 - "chgm-cmp": marchant_parser.py (Toulouse, Haute-Garonne);
-- "epsan-secteurs": web_cmps.py (Bas-Rhin, a web page).
+- "epsan-secteurs", "erstein-ppac", "erstein-pemss", "erstein-ppea":
+  web_cmps.py (Bas-Rhin, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -84,6 +85,36 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "5d30da13c34df58339235bd5906788bcd39116ca44004faf6cacc2026ba3db1a",
         "file": "epsan-secteurs-2026.html",
+    },
+    "erstein-ppac": {
+        "name": "« Pôle du Pays d'Alsace Centrale (PPAC) », site du CH d'Erstein, mai 2026",
+        "title": "CH d'Erstein, PPAC",
+        "edition": "mai 2026",
+        "url": "https://www.ch-erstein.fr/le-ch-erstein/la-presentation-de-lhopital/lorganigramme-des-poles/pole-du-pays-dalsace-centrale-ppac",
+        "archive": "https://web.archive.org/web/20260518071350id_/https://www.ch-erstein.fr/le-ch-erstein/la-presentation-de-lhopital/lorganigramme-des-poles/pole-du-pays-dalsace-centrale-ppac",
+        "pinned": "archive",
+        "sha256": "b5e71c81e86020c6301b2f085d5d8481be50f382ec9dc7f766b08cbc106fae57",
+        "file": "erstein-ppac-2026.html",
+    },
+    "erstein-pemss": {
+        "name": "« Pôle Strasbourg Eurométropole Sud (PEMSS) », site du CH d'Erstein, septembre 2026",
+        "title": "CH d'Erstein, PEMSS",
+        "edition": "septembre 2026",
+        "url": "https://www.ch-erstein.fr/le-ch-erstein/la-presentation-de-lhopital/lorganigramme-des-poles/pole-strasbourg-eurometropole-sud-pemss",
+        "archive": "https://web.archive.org/web/20260905085440id_/https://www.ch-erstein.fr/le-ch-erstein/la-presentation-de-lhopital/lorganigramme-des-poles/pole-strasbourg-eurometropole-sud-pemss",
+        "pinned": "archive",
+        "sha256": "44b04a1ac3230298fbb4a6e6c4d224243b28caa5b997a1b35f33226f50a8586c",
+        "file": "erstein-pemss-2026.html",
+    },
+    "erstein-ppea": {
+        "name": "« Pôle Périnatalité Enfance Adolescence (PPEA) », site du CH d'Erstein, août 2026",
+        "title": "CH d'Erstein, PPEA",
+        "edition": "août 2026",
+        "url": "https://www.ch-erstein.fr/le-ch-erstein/la-presentation-de-lhopital/lorganigramme-des-poles/pole-perinatalite-enfance-et-adolescence-ppea",
+        "archive": "https://web.archive.org/web/20260809094615id_/https://www.ch-erstein.fr/le-ch-erstein/la-presentation-de-lhopital/lorganigramme-des-poles/pole-perinatalite-enfance-et-adolescence-ppea",
+        "pinned": "archive",
+        "sha256": "470c0c49975aaa7fb62bff9a6d45a8dc6d9dbd8af77e702ab04a954f430a8f58",
+        "file": "erstein-ppea-2026.html",
     },
 }
 

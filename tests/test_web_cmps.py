@@ -13,17 +13,18 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
 from finess_parser import norm  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
-from web_cmps import page_text, read_web_cmps  # noqa: E402
+from web_cmps import page_text, read_web_rows  # noqa: E402
 
-WEB_CMPS = read_web_cmps()
+WEB_ROWS = read_web_rows()
+SOURCES = sorted({key for key, _ in WEB_ROWS})
 
 
 def test_sources_are_pinned_web_pages() -> None:
-    for key in WEB_CMPS:
+    for key in SOURCES:
         assert PDF_SOURCES[key].get("pinned") == "archive", key
 
 
-@pytest.mark.parametrize("key", sorted(WEB_CMPS))
+@pytest.mark.parametrize("key", SOURCES)
 def test_rows_are_on_the_page(key: str) -> None:
     path = source_path(key)
     if not path.exists():
@@ -33,9 +34,10 @@ def test_rows_are_on_the_page(key: str) -> None:
     text = f" {norm(page_text(path.read_text(encoding='utf-8')))} "
     missing = [
         (c.code, what)
-        for c in WEB_CMPS[key]
+        for k, c in WEB_ROWS
+        if k == key
         for what in [c.address, *c.phones]
         if f" {norm(what)} " not in text
     ]
     assert not missing
-    assert all(c.phones for c in WEB_CMPS[key])
+    assert all(c.phones for k, c in WEB_ROWS if k == key)
