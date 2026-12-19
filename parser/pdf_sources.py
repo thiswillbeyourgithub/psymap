@@ -88,6 +88,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-laborit-secteur-4-chatellerault": transcribed_cmps.py (Vienne, web page).
 - "sante-fr-thiers-consultation-psychiatrie": transcribed_cmps.py (Puy-de-Dôme, web page).
 - "sante-fr-lunel-cmp-pagnol-34g03", "sante-fr-montpellier-cmp-pompignane-34g03": transcribed_cmps.py (Hérault, web pages).
+- "sante-fr-rioz-cmpa": transcribed_cmps.py (Haute-Saône, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2320,6 +2321,17 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "55bc66a643553a31c5a443d9363c850a73978d0fee6302e32978387999d97d90",
         "file": "sante-fr-montpellier-cmp-pompignane-34g03-2023.html",
+    },
+    # Santé.fr (ROR) page of the adult CMP of Rioz (AHBFC), sector 70G04.
+    "sante-fr-rioz-cmpa": {
+        "name": "Fiche « CMPA Rioz » de l'AHBFC, Santé.fr, juillet 2026",
+        "title": "Santé.fr, CMP adultes de Rioz (AHBFC)",
+        "edition": "juillet 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/rioz/cmpa-rioz/chs-st-remy-et-nfc-cmpa-rioz",
+        "archive": "https://web.archive.org/web/20260717210939id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/rioz/cmpa-rioz/chs-st-remy-et-nfc-cmpa-rioz",
+        "pinned": "archive",
+        "sha256": "92cb4b7bf28c522125ff7a417c988258576566ac097827e56ff1415fc465fd76",
+        "file": "sante-fr-rioz-cmpa-2026.html",
     },
 }
 

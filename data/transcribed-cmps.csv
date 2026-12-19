@@ -423,3 +423,4 @@ ch-laborit-secteur-4-chatellerault,0,86G04,Hôpital de jour Georges Ruetsch,"78 
 sante-fr-thiers-consultation-psychiatrie,0,63G01,Consultation psychiatrie adulte du CH de Thiers,"Route du Fau, 63300 Thiers",04 73 51 10 72 / 04 73 51 10 00,Seule consultation de psychiatrie adulte du CH de Thiers sur Santé.fr ; 04 73 51 10 00 est le standard.
 sante-fr-lunel-cmp-pagnol-34g03,0,34G03,CMP adultes Pagnol,"23 rue de l'Artisanat, 34400 Lunel",04 67 33 98 00 / 04 67 33 67 33,
 sante-fr-montpellier-cmp-pompignane-34g03,0,34G03,CMP adultes Pompignane,"502 rue Louise Michel, 34000 Montpellier",04 67 33 27 50,
+sante-fr-rioz-cmpa,0,70G04,CMP adultes de Rioz,"Rue du Clair Soleil, 70190 Rioz",03 84 68 25 00,"La fiche ne donne pas le secteur, Rioz est en 70G04 selon l'ANAP ; le numéro est le seul donné par la fiche, probablement un standard de l'AHBFC."
