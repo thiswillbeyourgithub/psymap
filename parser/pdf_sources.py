@@ -66,6 +66,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-annecy-psychiatrie-adulte": transcribed_cmps.py (Haute-Savoie, web page).
 - "sante-fr-nimes-cmp-hoche-30g01": transcribed_cmps.py (Gard, web page).
 - "sante-fr-montpellier-psy-adulte-34g01": transcribed_cmps.py (Hérault, web page).
+- "ch-drome-vivarais-consultations": transcribed_cmps.py (Drôme, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1672,6 +1673,21 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "4c5d40d7bee85a214b16169d492d87e6b942354309cea08c23dc768c5acc2767",
         "file": "sante-fr-montpellier-psy-adulte-34g01-2026.html",
+    },
+    # Drôme, CH Drôme Vivarais. La page « Venir en consultation » range ses structures
+    # adultes par secteur Nord / Centre / Sud, sans code. Le « secteur Centre Valence » a
+    # un seul CMP adulte (CMP Hugo) : Valence étant partagée entre 26G03 (avec le Diois)
+    # et 26G04 (avec Livron, Loriol, Portes), il est repris pour 26G04 seulement, qui
+    # n'avait aucune structure. Web page.
+    "ch-drome-vivarais-consultations": {
+        "name": "CH Drôme Vivarais",
+        "title": "Venir en consultation",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-dromevivarais.fr/venir-en-consultation/",
+        "archive": "https://web.archive.org/web/20261219182314id_/https://www.ch-dromevivarais.fr/venir-en-consultation/",
+        "pinned": "archive",
+        "sha256": "bf968cc5da88d3a219a4410cc3f6066d7872eafc27ead4cc5a031e8552d7e328",
+        "file": "ch-drome-vivarais-venir-en-consultation-2026.html",
     },
 }
 
