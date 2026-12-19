@@ -48,6 +48,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-pyrenees-*": same (Pyrénées-Atlantiques, web pages).
 - "ch-roanne-psychiatrie-adulte": same (Loire, a web page).
 - "ch-candelie-livret-psy": same (Lot-et-Garonne, a PDF).
+- "ch-saumur-psychiatrie-adulte": same (Maine-et-Loire, a web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1434,6 +1435,18 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "archive": "https://web.archive.org/web/20240519125440id_/https://ch-candelie.fr/images/docs/Livret_Psy_CHD_Candelie_1_compressed.pdf",
         "sha256": "b336305fdd6e3bc9f2913bf3a8bc38c318e3bb6b26a019e3e33aba6c35b271ef",
         "file": "ch-candelie-livret-psy-2024.pdf",
+    },
+    # Maine-et-Loire, CH de Saumur. Its adult psychiatry page names sector
+    # 49G10 and gives its CMP.
+    "ch-saumur-psychiatrie-adulte": {
+        "name": "Page « Psychiatrie adulte », site du CH de Saumur, décembre 2026",
+        "title": "CH de Saumur, psychiatrie adulte",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-saumur.fr/services/psychiatrie-adulte-jai-18-ans-plus",
+        "archive": "https://web.archive.org/web/20261219071919id_/https://www.ch-saumur.fr/services/psychiatrie-adulte-jai-18-ans-plus",
+        "pinned": "archive",
+        "sha256": "33c7913a590f0df2f82e0051cea37cd2d59a48ea4f80f02b6c8197a2ba6658cb",
+        "file": "ch-saumur-psychiatrie-adulte-2026.html",
     },
 }
 
