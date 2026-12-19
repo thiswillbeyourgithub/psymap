@@ -67,6 +67,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-nimes-cmp-hoche-30g01": transcribed_cmps.py (Gard, web page).
 - "sante-fr-montpellier-psy-adulte-34g01": transcribed_cmps.py (Hérault, web page).
 - "ch-drome-vivarais-consultations": transcribed_cmps.py (Drôme, web page).
+- "ch-mont-de-marsan-secteur-landes-sud": transcribed_cmps.py (Landes, web page, capture of a removed page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1688,6 +1689,20 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "bf968cc5da88d3a219a4410cc3f6066d7872eafc27ead4cc5a031e8552d7e328",
         "file": "ch-drome-vivarais-venir-en-consultation-2026.html",
+    },
+    # Landes, CH de Mont-de-Marsan. La page « Secteur Landes Sud » liste les lieux de
+    # consultation du secteur adulte sud ; toutes leurs communes sont en 40G03 sur l'ANAP.
+    # Le site du CH a été refait depuis et la page n'existe plus (404) : seule la capture
+    # de mai 2024 la garde. Repris : les lieux avec consultations médicales. Web page.
+    "ch-mont-de-marsan-secteur-landes-sud": {
+        "name": "CH de Mont-de-Marsan",
+        "title": "Secteur Landes Sud",
+        "edition": "mai 2024 (capture)",
+        "url": "https://www.ch-mt-marsan.fr/psychiatrie-adulte/secteur-landes-sud-461.html",
+        "archive": "https://web.archive.org/web/20240521110342id_/https://www.ch-mt-marsan.fr/psychiatrie-adulte/secteur-landes-sud-461.html",
+        "pinned": "archive",
+        "sha256": "2344946c04808639ce992a457363b04523505703a788cc78bc2fd296aa690942",
+        "file": "ch-mont-de-marsan-secteur-landes-sud-2024.html",
     },
 }
 
