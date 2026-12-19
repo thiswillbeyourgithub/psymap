@@ -63,6 +63,7 @@ being reviewed. Each one is parsed by its own module:
 - "chu-dijon-cmp-beauregard": transcribed_cmps.py (Côte-d'Or, web page).
 - "epsm71-annuaire": transcribed_cmps.py (Saône-et-Loire, web page).
 - "chlaval-psychiatrie-adulte": transcribed_cmps.py (Mayenne, web page).
+- "ch-annecy-psychiatrie-adulte": transcribed_cmps.py (Haute-Savoie, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1626,6 +1627,19 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "a2ce27f7a0e3034bd24aaa7c9dc5044364c2e630effc77a825a146ccf9f8584b",
         "file": "chlaval-psychiatrie-adulte-2026.html",
+    },
+    # Page « Psychiatrie adulte » du CH Annecy Genevois : secteurs 74G01-74G03 avec
+    # leurs communes, CMPA avec adresse et téléphone. Utilisée pour 74G03 seulement
+    # (74G01, 74G02 ont leurs CMP FINESS, que la page ne liste pas tous). Web page.
+    "ch-annecy-psychiatrie-adulte": {
+        "name": "CH Annecy Genevois",
+        "title": "Psychiatrie adulte",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-annecygenevois.fr/liste-des-services/psychiatrie-adulte/",
+        "archive": "https://web.archive.org/web/20261219180647id_/https://www.ch-annecygenevois.fr/liste-des-services/psychiatrie-adulte/",
+        "pinned": "archive",
+        "sha256": "12cc7415590c06fcd79a818aa2cd4bd437e574dd31e970299c7bed1e470af250",
+        "file": "ch-annecy-psychiatrie-adulte-2026.html",
     },
 }
 
