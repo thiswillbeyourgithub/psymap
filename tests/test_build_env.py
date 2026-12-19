@@ -8,6 +8,7 @@ They never touch the network nor the real PDFs: GUIDES paths and the fetch
 function are monkeypatched onto temporary files (and PDF_SOURCES emptied).
 """
 
+import gzip
 import hashlib
 import http.client
 import json
@@ -87,11 +88,13 @@ def test_missing_pdf_downloaded(fake_guide, monkeypatch: pytest.MonkeyPatch) -> 
 class FakeResponse:
     """Minimal urlopen() result: a context manager whose read() gives a body."""
 
-    def __init__(self, body: bytes, length: int | None = None) -> None:
+    def __init__(self, body: bytes, length: int | None = None, encoding: str | None = None) -> None:
         self.body = body
         # Content-Length header, absent unless given (the case of servers
         # that stream without announcing a size).
         self.headers = {} if length is None else {"Content-Length": str(length)}
+        if encoding is not None:
+            self.headers["Content-Encoding"] = encoding
 
     def __enter__(self) -> "FakeResponse":
         return self
@@ -128,6 +131,15 @@ def test_fetch_bytes_retries_a_silently_short_body(monkeypatch: pytest.MonkeyPat
     monkeypatch.setattr(urllib.request, "urlopen", lambda req, timeout: bodies.pop(0))
     assert build_data.fetch_bytes(url="http://example.invalid/g.pdf") == b"full"
     assert bodies == []
+
+
+def test_fetch_bytes_decompresses_a_gzip_encoded_body(monkeypatch: pytest.MonkeyPatch) -> None:
+    # Wayback serves some captures gzip-encoded even unasked: the local copy
+    # (and its sha256) must be the page, not the transport encoding.
+    packed = gzip.compress(b"<html>CMP</html>")
+    reply = FakeResponse(packed, length=len(packed), encoding="gzip")
+    monkeypatch.setattr(urllib.request, "urlopen", lambda req, timeout: reply)
+    assert build_data.fetch_bytes(url="http://example.invalid/p.html") == b"<html>CMP</html>"
 
 
 def test_fetch_pdf_gives_up(tmp_path, monkeypatch: pytest.MonkeyPatch) -> None:

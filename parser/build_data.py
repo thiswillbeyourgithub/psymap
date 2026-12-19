@@ -192,6 +192,7 @@ from __future__ import annotations
 
 import datetime as dt
 import functools
+import gzip
 import hashlib
 import http.client
 import http.server
@@ -212,7 +213,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.37.0"
+__version__ = "0.37.1"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -586,7 +587,9 @@ def fetch_bytes(*, url: str, attempts: int = 3) -> bytes:
     sometimes ends a body early without any error: a body shorter than its
     Content-Length counts as cut too. It also answers 429 when asked for
     several files in a row, hence the growing pause between attempts (2 s,
-    then 4 s, ...).
+    then 4 s, ...). Some of its captures come gzip-encoded even unasked
+    (Content-Encoding: gzip, which urllib keeps as is): the body is
+    decompressed, so a local copy and its sha256 are the page itself.
 
     Parameters
     ----------
@@ -613,9 +616,10 @@ def fetch_bytes(*, url: str, attempts: int = 3) -> bytes:
             with urllib.request.urlopen(req, timeout=60) as resp:
                 body = resp.read()
                 expected = resp.headers.get("Content-Length")
+                encoding = resp.headers.get("Content-Encoding")
             if expected is not None and len(body) != int(expected):
                 raise http.client.IncompleteRead(partial=body, expected=int(expected) - len(body))
-            return body
+            return gzip.decompress(body) if encoding == "gzip" else body
         except (OSError, http.client.HTTPException) as e:
             logger.warning(f"{url}: attempt {attempt}/{attempts} failed ({e!r})")
             if attempt == attempts:
