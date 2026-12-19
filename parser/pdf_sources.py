@@ -12,8 +12,8 @@ being reviewed. Each one is parsed by its own module:
 - "epsan-secteurs", "erstein-ppac", "erstein-pemss", "erstein-ppea",
   "hus-psy-adulte", "hus-psy-enfant": transcribed_cmps.py (Bas-Rhin, web pages);
 - "passerelles83-adulte", "passerelles83-enfant": transcribed_cmps.py (Var);
-- "chi-fsr-psychiatrie", "chi-fsr-femme-mere-enfant": transcribed_cmps.py
-  (Var, web pages).
+- "chi-fsr-psychiatrie", "chi-fsr-femme-mere-enfant",
+  "passerelles83-cmp-dracenie": transcribed_cmps.py (Var, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -183,6 +183,18 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "2d2562ddcd34c7f134af3dd51626cfb91dc3165174b13c518b7568ba4b81a757",
         "file": "chi-fsr-femme-mere-enfant-2026.html",
+    },
+    # Single adult CMP of CH de la Dracénie, given to the sector of
+    # its commune (Draguignan, 83G13); 83G12 keeps its FINESS CMP at Le Luc.
+    "passerelles83-cmp-dracenie": {
+        "name": "« CMP Centre hospitalier de la Dracénie », site de Passerelles 83, septembre 2026",
+        "title": "Passerelles 83, CMP du CH de la Dracénie",
+        "edition": "septembre 2026",
+        "url": "https://www.passerelles83.fr/cmp-centre-hospitalier-de-la-dracenie-2/",
+        "archive": "https://web.archive.org/web/20260905140658id_/https://www.passerelles83.fr/cmp-centre-hospitalier-de-la-dracenie-2/",
+        "pinned": "archive",
+        "sha256": "38cf9fa6283511338eeb96d51fc43f4601facc3ff2c3aa95d8cf75e9d99857c1",
+        "file": "passerelles83-cmp-dracenie-2026.html",
     },
 }
 
