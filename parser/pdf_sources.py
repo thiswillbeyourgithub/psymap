@@ -86,6 +86,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-marseille-cmp-la-viste-13g15", "sante-fr-cherbourg-cattp-la-glacerie-50g01": transcribed_cmps.py (Bouches-du-Rhône, Manche, web pages).
 - "sante-fr-briancon-cmp-lescale", "sante-fr-briancon-cattp": transcribed_cmps.py (Hautes-Alpes, web pages).
 - "ch-laborit-secteur-4-chatellerault": transcribed_cmps.py (Vienne, web page).
+- "sante-fr-thiers-consultation-psychiatrie": transcribed_cmps.py (Puy-de-Dôme, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2286,6 +2287,17 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "559ecca36a167283250aa28e68c0db2b63d4cc6d9804d2d21d92edc0fb776a29",
         "file": "ch-laborit-secteur-4-chatellerault-2026.html",
+    },
+    # Santé.fr (ROR) page of the adult psychiatry consultation of the CH de Thiers, designated establishment of 63G01.
+    "sante-fr-thiers-consultation-psychiatrie": {
+        "name": "Fiche « Consultation psychiatrie » du CH de Thiers, Santé.fr, juin 2026",
+        "title": "Santé.fr, consultation psychiatrie adulte (CH Thiers)",
+        "edition": "juin 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/thiers/ch-de-thiers/consultation-psychiatrie",
+        "archive": "https://web.archive.org/web/20260616093033id_/https://www.sante.fr/centre-hospitalier-ch/thiers/ch-de-thiers/consultation-psychiatrie",
+        "pinned": "archive",
+        "sha256": "6c07591570ecda80d235500b6f2fe9e547f621b9db58ef4153c90724a25e4ec4",
+        "file": "sante-fr-thiers-consultation-psychiatrie-2026.html",
     },
 }
 
