@@ -26,6 +26,7 @@ being reviewed. Each one is parsed by its own module:
   "ch-landerneau-psychiatrie": transcribed_cmps.py (Finistère, web pages).
 - "epsm-metz-jury-adulte", "hem-*", "chr-cmp-*": transcribed_cmps.py (Moselle, web pages);
   "epsm-metz-jury-winnicott": same, a leaflet.
+- "ch-macon-psychiatrie": transcribed_cmps.py (Saône-et-Loire, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -584,6 +585,21 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "archive": "https://web.archive.org/web/20261219045247id_/https://www.epsm-metz-jury.fr/wp-content/uploads/Copie-de-Centre-psychotherapie-Winnicott.pdf",
         "sha256": "dc61ee7f60bd0ab8d5cdc35f7ed9e04b32369179349b79e5e315740de51c8a06",
         "file": "epsm-metz-jury-winnicott-2023.pdf",
+    },
+    # The page names no sector; the CH's job profile of August 2022
+    # (https://www.ch-macon.fr/wp-content/uploads/2023/03/Psychiatrie-CMP-Hotel-Dieu.pdf,
+    # archived web.archive.org/web/20240703175849id_/...) does: "2 Centres de
+    # Santé Mentale (CMP et CATTP), l'un à Mâcon (71G06 et 71G07), l'autre à
+    # Paray-le-Monial (71G08)".
+    "ch-macon-psychiatrie": {
+        "name": "Page « Psychiatrie », site du Centre hospitalier de Mâcon, décembre 2026",
+        "title": "CH de Mâcon, Psychiatrie",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-macon.fr/patients-usagers/services/psychiatrie/",
+        "archive": "https://web.archive.org/web/20261219045813id_/https://www.ch-macon.fr/patients-usagers/services/psychiatrie/",
+        "pinned": "archive",
+        "sha256": "acfe2ae4702537f4af412bde8ada9c3410dd36e90f242143b16abc44439e45c0",
+        "file": "ch-macon-psychiatrie-2026.html",
     },
 }
 
