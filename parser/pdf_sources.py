@@ -68,7 +68,6 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-montpellier-psy-adulte-34g01": transcribed_cmps.py (Hérault, web page).
 - "ch-drome-vivarais-consultations": transcribed_cmps.py (Drôme, web page).
 - "ch-mont-de-marsan-secteur-landes-sud": transcribed_cmps.py (Landes, web page, capture of a removed page).
-- "ch-perrens-cmp": transcribed_cmps.py (Gironde, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1131,8 +1130,9 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
     },
     # Gironde, CH Charles Perrens and CH de Cadillac. Both pages list the
     # CMPs by pôle, without sector: Biganos is in 33G02, Mérignac in 33G04
-    # and Lormont in 33G11 on the ANAP map. The Bordeaux CMPs are left out
-    # (Bordeaux is split between several sectors).
+    # and Lormont in 33G11 on the ANAP map. Bordeaux is not split on the
+    # ANAP map: Caudéran is in 33G06 through its pôle (UNIVA, with Le
+    # Bouscat), Bordeaux Nord 33G08 and Bordeaux Centre 33G09 per retab.fr.
     "ch-perrens-cmp": {
         "name": "Page « Centres Médico-Psychologiques (CMP) », site du CH Charles Perrens, juin 2026",
         "title": "CH Charles Perrens, centres médico-psychologiques",
@@ -1704,20 +1704,6 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "2344946c04808639ce992a457363b04523505703a788cc78bc2fd296aa690942",
         "file": "ch-mont-de-marsan-secteur-landes-sud-2024.html",
-    },
-    # Gironde, CH Charles Perrens. La page « Centres Médico-Psychologiques (CMP) » liste les
-    # CMP adultes par pôle, sans code. Bordeaux n'est pas découpée sur l'ANAP : le pôle UNIVA
-    # (Eysines, Le Bouscat, Caudéran) donne 33G06 au CMP Caudéran, et les codes 33G08 (Bordeaux
-    # Nord) et 33G09 (Bordeaux Centre) viennent de retab.fr. Web page.
-    "ch-perrens-cmp": {
-        "name": "CH Charles Perrens",
-        "title": "Centres Médico-Psychologiques (CMP)",
-        "edition": "décembre 2026",
-        "url": "https://www.ch-perrens.fr/centres-medico-psychologiques-cmp",
-        "archive": "https://web.archive.org/web/20261219183224id_/https://www.ch-perrens.fr/centres-medico-psychologiques-cmp",
-        "pinned": "archive",
-        "sha256": "bb5ad2416aa07ce163f2ead6cbc1b8351f558dd760b511375788a1d1c543d5d4",
-        "file": "ch-perrens-centres-medico-psychologiques-2026.html",
     },
 }
 

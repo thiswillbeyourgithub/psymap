@@ -4,6 +4,7 @@ each row must be found on its page of the pinned copy of its document, so a
 typo, a row of another page or a copy replaced without review fails here.
 """
 
+import collections
 import sys
 from pathlib import Path
 
@@ -40,3 +41,20 @@ def test_rows_are_on_their_page(key: str, page: int) -> None:
     missing = [(c.code, what) for c in rows for what in [c.address, *c.phones] if f" {norm(what)} " not in text]
     assert not missing
     assert all(c.phones for c in rows)
+
+
+def test_source_keys_are_unique() -> None:
+    """A key written twice in PDF_SOURCES is silently overridden by the last
+    one, so the first entry, its capture and its rows' document are lost."""
+    import ast
+
+    path = Path(__file__).resolve().parent.parent / "parser" / "pdf_sources.py"
+    tree = ast.parse(path.read_text(encoding="utf-8"))
+    table = next(
+        n.value
+        for n in ast.walk(tree)
+        if isinstance(n, (ast.Assign, ast.AnnAssign))
+        and any(getattr(t, "id", None) == "PDF_SOURCES" for t in (n.targets if isinstance(n, ast.Assign) else [n.target]))
+    )
+    keys = [k.value for k in table.keys]
+    assert not [k for k, n in collections.Counter(keys).items() if n > 1]
