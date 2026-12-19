@@ -20,6 +20,8 @@ being reviewed. Each one is parsed by its own module:
   web pages).
 - "ahb-cmp-pontivy", "ahb-cmp-gourin": transcribed_cmps.py (Morbihan, web
   pages).
+- "rouvray-consultations-2", "rouvray-consultations-3",
+  "rouvray-consultations-4": transcribed_cmps.py (Seine-Maritime, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -252,8 +254,6 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "sha256": "17399b3a334c31f77c79a3a3d92bdbd82779d0d0066ceaef2fb299233564a4fd",
         "file": "ch-charcot-enfant-2026.html",
     },
-    # Captures made in 2026 are stored gzipped by the Wayback Machine (the
-    # build cannot read them): older plain captures are pinned instead.
     "ahb-cmp-pontivy": {
         "name": "« Centre médico-psychologique Pontivy », site de l'Association hospitalière de Bretagne, avril 2024",
         "title": "AHB, CMP de Pontivy",
@@ -273,6 +273,41 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "3874df34506f1cd799eb1036cd966596054a992ba93e892a966a9bed2895acce",
         "file": "ahb-cmp-gourin-2025.html",
+    },
+    # The CH du Rouvray lists its CMPs over 5 pages (?page=0 to 4, shown as
+    # pages 1 to 5); each CMP's own page names its sector, but splits its
+    # address in fields, so the rows cite the list. Its sectors mostly follow
+    # the ANAP numbering, with other boundaries: Gournay-en-Bray is G06 for
+    # the CH, 76G03 on the ANAP map, so rows go by the commune of the CMP.
+    "rouvray-consultations-2": {
+        "name": "« Consultations de proximité » (page 2 sur 5), site du Centre hospitalier du Rouvray, décembre 2026",
+        "title": "CH du Rouvray, consultations de proximité (page 2)",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-lerouvray.fr/usagers-familles/consultations-de-proximite?page=1",
+        "archive": "https://web.archive.org/web/20261219040917id_/https://www.ch-lerouvray.fr/usagers-familles/consultations-de-proximite?page=1",
+        "pinned": "archive",
+        "sha256": "4e736f2390b3e99649925b262b897baf2a30238e0e66ff26848c2fb59b7b5fb0",
+        "file": "rouvray-consultations-2-2026.html",
+    },
+    "rouvray-consultations-3": {
+        "name": "« Consultations de proximité » (page 3 sur 5), site du Centre hospitalier du Rouvray, décembre 2026",
+        "title": "CH du Rouvray, consultations de proximité (page 3)",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-lerouvray.fr/usagers-familles/consultations-de-proximite?page=2",
+        "archive": "https://web.archive.org/web/20261219040916id_/https://www.ch-lerouvray.fr/usagers-familles/consultations-de-proximite?page=2",
+        "pinned": "archive",
+        "sha256": "8c742e133b3933190208251f4b188b09bbdb7c80c70624fafafb0ec2c73e0f1b",
+        "file": "rouvray-consultations-3-2026.html",
+    },
+    "rouvray-consultations-4": {
+        "name": "« Consultations de proximité » (page 4 sur 5), site du Centre hospitalier du Rouvray, décembre 2026",
+        "title": "CH du Rouvray, consultations de proximité (page 4)",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-lerouvray.fr/usagers-familles/consultations-de-proximite?page=3",
+        "archive": "https://web.archive.org/web/20261219040917id_/https://www.ch-lerouvray.fr/usagers-familles/consultations-de-proximite?page=3",
+        "pinned": "archive",
+        "sha256": "3b7bb42be2c13f693b2b6a9a85c1d418876bdbcc87c1269f6a6f38b08c2033c0",
+        "file": "rouvray-consultations-4-2026.html",
     },
 }
 
