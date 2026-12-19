@@ -82,6 +82,7 @@ being reviewed. Each one is parsed by its own module:
 - "ars-paca-esper-guide-04": guide of the ARS PACA (PDF), adult CMPs of 04G01 and 04G02 and child units of 04I01 (CH de Digne).
 - "ch-ravenel-*": transcribed_cmps.py (Vosges, web pages of epsytera.fr).
 - "ahb-cmpea-*": same (Côtes-d'Armor, web pages).
+- "chsm-le-puy-ou-consulter": same (Haute-Loire, a web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2218,6 +2219,17 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "4d6279e5a93f16b2e601573da0fded13ad8ca2dccfc3320ac38202528214ab5f",
         "file": "ahb-cmpea-loudeac-2025.html",
+    },
+    # CH Sainte-Marie du Puy-en-Velay (AHSM), page « Où consulter ? » (Haute-Loire).
+    "chsm-le-puy-ou-consulter": {
+        "name": "« Où consulter ? », site du Centre hospitalier Sainte-Marie du Puy-en-Velay (AHSM), janvier 2025",
+        "title": "CH Sainte-Marie Le Puy, où consulter",
+        "edition": "janvier 2025",
+        "url": "https://www.chsmlepuyenvelay.ahsm.fr/ou-consulter/",
+        "archive": "https://web.archive.org/web/20250121223431id_/https://www.chsmlepuyenvelay.ahsm.fr/ou-consulter/",
+        "pinned": "archive",
+        "sha256": "9e3c14d9171a3b840b7a28e4b7f38f95416bae3654193d9b71a183d5b66518fe",
+        "file": "chsm-le-puy-ou-consulter-2025.html",
     },
 }
 
