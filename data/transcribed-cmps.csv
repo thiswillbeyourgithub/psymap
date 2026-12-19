@@ -416,3 +416,5 @@ chsm-le-puy-ou-consulter,0,43G02,CMP adultes Les Carmes,"4 rue des Carmes, 43000
 chsm-le-puy-ou-consulter,0,43G03,CMP adultes Les Carmes,"4 rue des Carmes, 43000 Le Puy-en-Velay",04 71 05 99 95,"Seul CMP adultes du CH Sainte-Marie au Puy-en-Velay, commune partagée entre 43G02 et 43G03 (ANAP) : rattaché aux deux secteurs."
 sante-fr-marseille-cmp-la-viste-13g15,0,13G15,CMP La Viste,"43 avenue de la Viste, 13015 Marseille",04 91 60 44 43,
 sante-fr-cherbourg-cattp-la-glacerie-50g01,0,50G01,CATTP La Glacerie (centre Pierre Male),"La Banque a Genets, 50470 Cherbourg-en-Cotentin",02 33 88 70 46,
+sante-fr-briancon-cmp-lescale,0,05G02,CMP adultes L'Escale,"24 avenue Adrien Daurelle, 05100 Briançon",04 92 25 25 25,Fiche « secteur nord » : seul CMP adulte du CH de Briançon ; numéro du standard de l'hôpital.
+sante-fr-briancon-cattp,0,05G02,CATTG adultes (ex CATTP),"24 avenue Adrien Daurelle, 05100 Briançon",04 92 25 25 25,Numéro du standard de l'hôpital.

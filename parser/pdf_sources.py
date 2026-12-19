@@ -84,6 +84,7 @@ being reviewed. Each one is parsed by its own module:
 - "ahb-cmpea-*": same (Côtes-d'Armor, web pages).
 - "chsm-le-puy-ou-consulter": same (Haute-Loire, a web page).
 - "sante-fr-marseille-cmp-la-viste-13g15", "sante-fr-cherbourg-cattp-la-glacerie-50g01": transcribed_cmps.py (Bouches-du-Rhône, Manche, web pages).
+- "sante-fr-briancon-cmp-lescale", "sante-fr-briancon-cattp": transcribed_cmps.py (Hautes-Alpes, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2252,6 +2253,27 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "91f1f65e4998c72456663e390427262f6d6e83ba8baf40501dc2e7be56747bdf",
         "file": "sante-fr-cherbourg-cattp-la-glacerie-50g01-2026.html",
+    },
+    # Santé.fr (ROR) pages of the CH des Escartons de Briançon, the designated establishment of sector 05G02 (north of the Hautes-Alpes).
+    "sante-fr-briancon-cmp-lescale": {
+        "name": "Fiche « CMP L'Escale - secteur nord » du CH des Escartons de Briançon, Santé.fr, avril 2026",
+        "title": "Santé.fr, CMP L'Escale (Briançon)",
+        "edition": "avril 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/briancon/ch-des-escartons-de-briancon/cmp-lescale-secteur-nord",
+        "archive": "https://web.archive.org/web/20260421163459id_/https://www.sante.fr/centre-hospitalier-ch/briancon/ch-des-escartons-de-briancon/cmp-lescale-secteur-nord",
+        "pinned": "archive",
+        "sha256": "cf14b3c0b4d6891c735a1d03177804eeced371bdfe106201c67fd2af4ef1536b",
+        "file": "sante-fr-briancon-cmp-lescale-2026.html",
+    },
+    "sante-fr-briancon-cattp": {
+        "name": "Fiche « Psychiatrie CATTP » du CH des Escartons de Briançon, Santé.fr, juin 2026",
+        "title": "Santé.fr, CATTP psychiatrie adulte (Briançon)",
+        "edition": "juin 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/briancon/ch-des-escartons-de-briancon/psychiatrie-cattp",
+        "archive": "https://web.archive.org/web/20260609020705id_/https://www.sante.fr/centre-hospitalier-ch/briancon/ch-des-escartons-de-briancon/psychiatrie-cattp",
+        "pinned": "archive",
+        "sha256": "fd782c1f230895999e5568042982b50dee2100a67614505b4848733a0062ce46",
+        "file": "sante-fr-briancon-cattp-2026.html",
     },
 }
 
