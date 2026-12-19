@@ -9,8 +9,8 @@ being reviewed. Each one is parsed by its own module:
 - "hdf-arrete" and "f2rsm-cmp": hdf_parser.py (Hauts-de-France);
 - "ghr-cmp": regnier_parser.py (Ille-et-Vilaine);
 - "chgm-cmp": marchant_parser.py (Toulouse, Haute-Garonne);
-- "epsan-secteurs", "erstein-ppac", "erstein-pemss", "erstein-ppea":
-  web_cmps.py (Bas-Rhin, web pages).
+- "epsan-secteurs", "erstein-ppac", "erstein-pemss", "erstein-ppea",
+  "hus-psy-adulte", "hus-psy-enfant": web_cmps.py (Bas-Rhin, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -115,6 +115,26 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "470c0c49975aaa7fb62bff9a6d45a8dc6d9dbd8af77e702ab04a954f430a8f58",
         "file": "erstein-ppea-2026.html",
+    },
+    "hus-psy-adulte": {
+        "name": "« Psychiatrie adulte », site des Hôpitaux universitaires de Strasbourg, août 2026",
+        "title": "HUS, psychiatrie adulte",
+        "edition": "août 2026",
+        "url": "https://www.chru-strasbourg.fr/service/psychiatrie-pour-adulte/",
+        "archive": "https://web.archive.org/web/20260807220336id_/https://www.chru-strasbourg.fr/service/psychiatrie-pour-adulte/",
+        "pinned": "archive",
+        "sha256": "d696b2e10f634da4328af71d4c3bdb478003cc458e6ce1df0d7de432afc30c44",
+        "file": "hus-psy-adulte-2026.html",
+    },
+    "hus-psy-enfant": {
+        "name": "« Psychiatrie de l'enfant et de l'adolescent », site des Hôpitaux universitaires de Strasbourg, septembre 2026",
+        "title": "HUS, psychiatrie de l'enfant",
+        "edition": "septembre 2026",
+        "url": "https://www.chru-strasbourg.fr/service/psychiatrie-de-lenfant-et-de-ladolescent/",
+        "archive": "https://web.archive.org/web/20260905173023id_/https://www.chru-strasbourg.fr/service/psychiatrie-de-lenfant-et-de-ladolescent/",
+        "pinned": "archive",
+        "sha256": "01d9d192fd94361180d00ed48797958a80e9fe5f2d9b1e6a3fbb4638bcb7fe43",
+        "file": "hus-psy-enfant-2026.html",
     },
 }
 
