@@ -38,6 +38,7 @@ being reviewed. Each one is parsed by its own module:
 - "chu-montpellier-secteurs": same (Hérault, a web page).
 - "chu-nantes-*": same (Loire-Atlantique, web pages).
 - "ch-perrens-cmp", "ch-cadillac-cmp-adultes": same (Gironde, web pages).
+- "ch-belair-*": same (Ardennes, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1121,6 +1122,70 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "9e7edc5b62ec1a74c057720bdf96adbf540b95f753b210c16905b194021fff00",
         "file": "ch-cadillac-cmp-adultes-2026.html",
+    },
+    # Ardennes, CH Bélair. One page per CMP, named by sector (Vallée de la
+    # Meuse, Rethélois, Sedanais, Vouzinois) without code. The towns tie them:
+    # Rethel is in 08G02, Sedan and Nouzonville in 08G03, Vouziers in 08G04 on
+    # the ANAP map (Charleville-Mézières is split between 08G02 and 08G04).
+    "ch-belair-les-charmettes-charleville-mezieres": {
+        "name": "Page « CMP Les Charmettes », site du CH Bélair, décembre 2026",
+        "title": "CH Bélair, CMP Les Charmettes",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-belair.fr/secteur-rethelois-cmp-cattp-hdj-les-charmettes-charleville-mezieres/",
+        "archive": "https://web.archive.org/web/20261219062633id_/https://www.ch-belair.fr/secteur-rethelois-cmp-cattp-hdj-les-charmettes-charleville-mezieres/",
+        "pinned": "archive",
+        "sha256": "d9b8bdc8ccc8adfe3ab30acbd6d6c5722fad2567aa92a772fab728e68dba18a6",
+        "file": "ch-belair-les-charmettes-charleville-mezieres-2026.html",
+    },
+    "ch-belair-louis-hachette-rethel": {
+        "name": "Page « CMP Louis Hachette », site du CH Bélair, décembre 2026",
+        "title": "CH Bélair, CMP Louis Hachette",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-belair.fr/secteur-rethelois-cmp-cattp-louis-hachette-rethel/",
+        "archive": "https://web.archive.org/web/20261219062657id_/https://www.ch-belair.fr/secteur-rethelois-cmp-cattp-louis-hachette-rethel/",
+        "pinned": "archive",
+        "sha256": "bf2b2baee42267b5b6b43ba97d1bb7b79e5a504f5b03a41fb3cba5b4e6c0f633",
+        "file": "ch-belair-louis-hachette-rethel-2026.html",
+    },
+    "ch-belair-la-prairie-sedan": {
+        "name": "Page « CMP La Prairie », site du CH Bélair, décembre 2026",
+        "title": "CH Bélair, CMP La Prairie",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-belair.fr/secteur-sedanais-cmp-cattp-la-prairie-sedan/",
+        "archive": "https://web.archive.org/web/20261219062756id_/https://www.ch-belair.fr/secteur-sedanais-cmp-cattp-la-prairie-sedan/",
+        "pinned": "archive",
+        "sha256": "11e11093a4280ebcb33132ef1f93965ea23871df3c37fb219a722fdb462e1899",
+        "file": "ch-belair-la-prairie-sedan-2026.html",
+    },
+    "ch-belair-aquarelle-nouzonville": {
+        "name": "Page « CMP Aquarelle », site du CH Bélair, décembre 2026",
+        "title": "CH Bélair, CMP Aquarelle",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-belair.fr/secteur-sedanais-cmp-cattp-aquarelle-nouzonville/",
+        "archive": "https://web.archive.org/web/20261219062823id_/https://www.ch-belair.fr/secteur-sedanais-cmp-cattp-aquarelle-nouzonville/",
+        "pinned": "archive",
+        "sha256": "e9fb1e878bb0e0bec08dbad36238a2cc056ad56e2285d06237554e90c6593699",
+        "file": "ch-belair-aquarelle-nouzonville-2026.html",
+    },
+    "ch-belair-camille-claudel-charleville-mezieres": {
+        "name": "Page « CMP Camille Claudel », site du CH Bélair, décembre 2026",
+        "title": "CH Bélair, CMP Camille Claudel",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-belair.fr/secteur-vouzinois-cmp-cattp-camille-claudel-charleville-mezieres/",
+        "archive": "https://web.archive.org/web/20261219062847id_/https://www.ch-belair.fr/secteur-vouzinois-cmp-cattp-camille-claudel-charleville-mezieres/",
+        "pinned": "archive",
+        "sha256": "3a8263feea305bce24f28446814b9f00fcd7436b623ea80bc7c9f9cd235b5892",
+        "file": "ch-belair-camille-claudel-charleville-mezieres-2026.html",
+    },
+    "ch-belair-heliotrope-vouziers": {
+        "name": "Page « CMP Héliotrope », site du CH Bélair, décembre 2026",
+        "title": "CH Bélair, CMP Héliotrope",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-belair.fr/secteur-vouzinois-cmp-cattp-hdj-heliotrope-vouziers/",
+        "archive": "https://web.archive.org/web/20261219062912id_/https://www.ch-belair.fr/secteur-vouzinois-cmp-cattp-hdj-heliotrope-vouziers/",
+        "pinned": "archive",
+        "sha256": "e2b00a9c2319258895a4cb9f66c48bfbd27a8354604333fb0fb3dff1d14fa7fc",
+        "file": "ch-belair-heliotrope-vouziers-2026.html",
     },
 }
 
