@@ -2065,6 +2065,48 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "sha256": "300eda63ddf03ffc5e047d3c27e9f449e451a427f60d0359786d97bb2350fa71",
         "file": "ch-esquirol-consultations-mineurs-2026.html",
     },
+    # Ardennes: child CMP and CASPEA (child day centres) of the CH Bélair, assigned
+    # by the ANAP sector of their commune, web pages.
+    "ch-belair-la-citadelle": {
+        "name": "« CMP enfants et adolescents La Citadelle », site du CH Bélair, décembre 2026",
+        "title": "CH Bélair, CMP enfants et adolescents La Citadelle",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-belair.fr/cmp-pour-enfants-et-adolescents-et-de-perinatalite-la-citadelle/",
+        "archive": "https://web.archive.org/web/20261219193915id_/https://www.ch-belair.fr/cmp-pour-enfants-et-adolescents-et-de-perinatalite-la-citadelle/",
+        "pinned": "archive",
+        "sha256": "f3e4d08385e36683aba5aa732b4b81936c4512047a4c9f85ceaf5fb18a10c26f",
+        "file": "ch-belair-la-citadelle-2026.html",
+    },
+    "ch-belair-la-farandole": {
+        "name": "« CASPEA La Farandole », site du CH Bélair, décembre 2026",
+        "title": "CH Bélair, CASPEA La Farandole",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-belair.fr/caspea-la-farandole/",
+        "archive": "https://web.archive.org/web/20261219193946id_/https://www.ch-belair.fr/caspea-la-farandole/",
+        "pinned": "archive",
+        "sha256": "8b4f097b1f92a8fe1950f6e2b2822aed68509c3b57c93b3ffdee5b7cfc0380f1",
+        "file": "ch-belair-la-farandole-2026.html",
+    },
+    "ch-belair-l-arc-en-ciel": {
+        "name": "« CASPEA L'Arc en Ciel », site du CH Bélair, décembre 2026",
+        "title": "CH Bélair, CASPEA L'Arc en Ciel",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-belair.fr/caspea-larc-en-ciel/",
+        "archive": "https://web.archive.org/web/20261219194017id_/https://www.ch-belair.fr/caspea-larc-en-ciel/",
+        "pinned": "archive",
+        "sha256": "9d2b655b9b7039c7d85ff865a532d07429b16f096fc6abc58fdf2c3c9171b9e1",
+        "file": "ch-belair-l-arc-en-ciel-2026.html",
+    },
+    "ch-belair-les-libellules": {
+        "name": "« CASPEA Les Libellules », site du CH Bélair, décembre 2026",
+        "title": "CH Bélair, CASPEA Les Libellules",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-belair.fr/caspea-les-libellules/",
+        "archive": "https://web.archive.org/web/20261219194050id_/https://www.ch-belair.fr/caspea-les-libellules/",
+        "pinned": "archive",
+        "sha256": "bd01666c2f2be660c5d76bc68bb250c8126f655f9d92de129f345d1c7ea68d2d",
+        "file": "ch-belair-les-libellules-2026.html",
+    },
 }
 
 
