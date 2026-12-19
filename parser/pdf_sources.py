@@ -87,6 +87,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-briancon-cmp-lescale", "sante-fr-briancon-cattp": transcribed_cmps.py (Hautes-Alpes, web pages).
 - "ch-laborit-secteur-4-chatellerault": transcribed_cmps.py (Vienne, web page).
 - "sante-fr-thiers-consultation-psychiatrie": transcribed_cmps.py (Puy-de-Dôme, web page).
+- "sante-fr-lunel-cmp-pagnol-34g03", "sante-fr-montpellier-cmp-pompignane-34g03": transcribed_cmps.py (Hérault, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2298,6 +2299,27 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "6c07591570ecda80d235500b6f2fe9e547f621b9db58ef4153c90724a25e4ec4",
         "file": "sante-fr-thiers-consultation-psychiatrie-2026.html",
+    },
+    # Santé.fr (ROR) pages with the sector code in their title: CHU Montpellier sector 34G03 (Lunel and Montpellier Pompignane).
+    "sante-fr-lunel-cmp-pagnol-34g03": {
+        "name": "Fiche « CMP adulte Pagnol - Lunel - 34g03 » du CHU de Montpellier, Santé.fr, juin 2026",
+        "title": "Santé.fr, CMP Pagnol Lunel (34G03)",
+        "edition": "juin 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lunel/chu-montpellier-psychiatrie-adulte-cmp-pagnol-lunel/cmp-adulte-pagnol-lunel-34g03",
+        "archive": "https://web.archive.org/web/20260618071924id_/https://www.sante.fr/centre-medico-psychologique-cmp/lunel/chu-montpellier-psychiatrie-adulte-cmp-pagnol-lunel/cmp-adulte-pagnol-lunel-34g03",
+        "pinned": "archive",
+        "sha256": "73e18a82f870644109b2da810a05e56b973d6e86da297df5fdeaf427840f41e1",
+        "file": "sante-fr-lunel-cmp-pagnol-34g03-2026.html",
+    },
+    "sante-fr-montpellier-cmp-pompignane-34g03": {
+        "name": "Fiche « CMP adulte - Montpellier Pompignane - 34g03 » du CHU de Montpellier, Santé.fr, octobre 2023",
+        "title": "Santé.fr, CMP Pompignane Montpellier (34G03)",
+        "edition": "octobre 2023",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/montpellier/chu-montpellier-psychiatrie-adulte-cmp-cattp-michel-pompignane-montpellier/cmp-adulte-montpellier-pompignane-34g03",
+        "archive": "https://web.archive.org/web/20231031131922id_/https://www.sante.fr/centre-medico-psychologique-cmp/montpellier/chu-montpellier-psychiatrie-adulte-cmp-cattp-michel-pompignane-montpellier/cmp-adulte-montpellier-pompignane-34g03",
+        "pinned": "archive",
+        "sha256": "55bc66a643553a31c5a443d9363c850a73978d0fee6302e32978387999d97d90",
+        "file": "sante-fr-montpellier-cmp-pompignane-34g03-2023.html",
     },
 }
 
