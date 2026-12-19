@@ -40,6 +40,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-perrens-cmp", "ch-cadillac-cmp-adultes": same (Gironde, web pages).
 - "ch-belair-*": same (Ardennes, web pages).
 - "ch-esquirol-consultations": same (Haute-Vienne, a web page).
+- "chs-jura-cmp-*": same (Jura, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1201,6 +1202,80 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "7e3941460ae51c3dd6814956b94dc6bf77619e9e2405df0fa06a6a1a0fb5fd39",
         "file": "ch-esquirol-consultations-2026.html",
+    },
+    # Jura, CHS Saint-Ylie Jura. One page per CMP, without sector code. The
+    # towns tie them: Dole is in 39G01, Arbois, Champagnole and Tavaux in
+    # 39G02, Lons-le-Saunier in 39G03, Saint-Claude and Morez (Hauts de Bienne)
+    # in 39G04 on the ANAP map.
+    "chs-jura-cmp-dole": {
+        "name": "Page « Centre médico-psychologique (CMP) Dole », site du CHS du Jura, décembre 2026",
+        "title": "CHS du Jura, CMP Dole",
+        "edition": "décembre 2026",
+        "url": "https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-adultes/structures/centre-medico-psychologique-cmp-adultes-dole/",
+        "archive": "https://web.archive.org/web/20261219063116id_/https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-adultes/structures/centre-medico-psychologique-cmp-adultes-dole/",
+        "pinned": "archive",
+        "sha256": "5b04b7e825e24c95e942c650d913fd5f6a9aceeb8f5669f717f4246e98bbc074",
+        "file": "chs-jura-cmp-dole-2026.html",
+    },
+    "chs-jura-cmp-arbois": {
+        "name": "Page « Centre médico-psychologique (CMP) Arbois », site du CHS du Jura, décembre 2026",
+        "title": "CHS du Jura, CMP Arbois",
+        "edition": "décembre 2026",
+        "url": "https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-adultes/structures/centre-medico-psychologique-cmp-adultes-arbois/",
+        "archive": "https://web.archive.org/web/20261219063141id_/https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-adultes/structures/centre-medico-psychologique-cmp-adultes-arbois/",
+        "pinned": "archive",
+        "sha256": "551c4c22c07f51b185b4341b699758e82f09a46b19f6b88b4f7be7e6cf7ac178",
+        "file": "chs-jura-cmp-arbois-2026.html",
+    },
+    "chs-jura-cmp-champagnole": {
+        "name": "Page « Centre médico-psychologique (CMP) Champagnole », site du CHS du Jura, décembre 2026",
+        "title": "CHS du Jura, CMP Champagnole",
+        "edition": "décembre 2026",
+        "url": "https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-adultes/structures/centre-medico-psychologique-cmp-champagnole/",
+        "archive": "https://web.archive.org/web/20261219063206id_/https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-adultes/structures/centre-medico-psychologique-cmp-champagnole/",
+        "pinned": "archive",
+        "sha256": "70a08ffbad4d350610c3f32ccc8341ed2534802358e03dcde4b63c3b84465293",
+        "file": "chs-jura-cmp-champagnole-2026.html",
+    },
+    "chs-jura-cmp-tavaux": {
+        "name": "Page « Centre médico-psychologique (CMP) Tavaux », site du CHS du Jura, décembre 2026",
+        "title": "CHS du Jura, CMP Tavaux",
+        "edition": "décembre 2026",
+        "url": "https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-adultes/structures/centre-medico-psychologique-cmp-tavaux/",
+        "archive": "https://web.archive.org/web/20261219063300id_/https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-adultes/structures/centre-medico-psychologique-cmp-tavaux/",
+        "pinned": "archive",
+        "sha256": "0b169c151c850f389290749fb5a37946463d3d427048265e761538146d9dc423",
+        "file": "chs-jura-cmp-tavaux-2026.html",
+    },
+    "chs-jura-cmp-lons-le-saunier": {
+        "name": "Page « Centre médico-psychologique (CMP) Lons-le-Saunier », site du CHS du Jura, décembre 2026",
+        "title": "CHS du Jura, CMP Lons-le-Saunier",
+        "edition": "décembre 2026",
+        "url": "https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-adultes/structures/centre-medico-psychologique-cmp-lons-le-saunier/",
+        "archive": "https://web.archive.org/web/20261219063325id_/https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-adultes/structures/centre-medico-psychologique-cmp-lons-le-saunier/",
+        "pinned": "archive",
+        "sha256": "246be290cfd3a02b35edf73da23c8b88e48a49e60f9ee6b1abe995bafd3e04de",
+        "file": "chs-jura-cmp-lons-le-saunier-2026.html",
+    },
+    "chs-jura-cmp-saint-claude": {
+        "name": "Page « Centre médico-psychologique (CMP) Saint-Claude », site du CHS du Jura, décembre 2026",
+        "title": "CHS du Jura, CMP Saint-Claude",
+        "edition": "décembre 2026",
+        "url": "https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-adultes/structures/centre-medico-psychologique-cmp-cattp-saint-claude/",
+        "archive": "https://web.archive.org/web/20261219063350id_/https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-adultes/structures/centre-medico-psychologique-cmp-cattp-saint-claude/",
+        "pinned": "archive",
+        "sha256": "c685222ccd50be9e9400e425400b3c2cdf7564e937699e3ac5ae98d23c7c6a8c",
+        "file": "chs-jura-cmp-saint-claude-2026.html",
+    },
+    "chs-jura-cmp-morez": {
+        "name": "Page « Centre médico-psychologique (CMP) Morez », site du CHS du Jura, décembre 2026",
+        "title": "CHS du Jura, CMP Morez",
+        "edition": "décembre 2026",
+        "url": "https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-adultes/structures/centre-medico-psychologique-cmp-morez-morez/",
+        "archive": "https://web.archive.org/web/20261219063414id_/https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-adultes/structures/centre-medico-psychologique-cmp-morez-morez/",
+        "pinned": "archive",
+        "sha256": "ea3d9d921bf2532f74dbc8d3076c5afc9a8b0e68be5bbe677a883cd9e3fd7238",
+        "file": "chs-jura-cmp-morez-2026.html",
     },
 }
 
