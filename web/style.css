@@ -323,10 +323,11 @@ a { color: var(--accent-text); }
 .sn { display: block; font-size: 0.9rem; }
 .sa { display: block; color: var(--muted); font-size: 0.85rem; }
 /* Fax, emails and note of a structure (common.js extrasHtml). */
-.fax, .mail, .snote, .alias { display: block; font-size: 0.85rem; }
+.fax, .mail, .snote, .alias, .web { display: block; font-size: 0.85rem; }
 .fax, .snote { color: var(--muted); }
 .snote { font-style: italic; }
 .mail a { overflow-wrap: anywhere; }
+.sector > .web { margin: 0.2rem 0; }
 /* Where a structure is listed (sectors, unit lists): one line each. The
    category of a unit (app.js unitsHtml, common.js unitLabel) is a framed
    label, so an intersector or emergency structure never passes for one of
@@ -528,6 +529,8 @@ button.primary {
   :root, :root[data-theme="light"] { --fg: #000; --muted: #333; --bg: #fff; --card: #fff; --line: #999; --info-bg: #fff; --accent: #000; --accent-text: #000; }
   body { background: #fff; color: #000; }
   .tel { background: none; padding: 0; color: #000; }
+  /* A link cannot be clicked on paper: print its address. */
+  .web a::after { content: " : " attr(href); }
   .print-page #sheet { padding: 0; max-width: none; }
   .item { border-color: #999; border-left-color: #000; padding-right: 0.8rem; }
   .cpoa { border-color: #000; }

@@ -15,7 +15,7 @@ import {
 } from "./search.js";
 import {
   esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, sourcesText, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
-  loadData, LOAD_ERROR, showError, initPage, adaptiveDebounce, SITE,
+  loadData, LOAD_ERROR, showError, webLink, initPage, adaptiveDebounce, SITE,
   RECENT_KEY, pruneRecent, addRecent, debugMode, formatLogs,
   compareVersions, unseenVersions, takeSeenVersion, changelogHtml, storageGet, storageSet,
 } from "./common.js";
@@ -195,9 +195,13 @@ function sectorHtml(code, kind) {
   // ANAP sectors: the map gives the établissement désigné, not its CMPs.
   // Same text as parser/llm_pages.py NO_STRUCTURE.
   if (!s.st.length) notes.push("Pas de coordonnées dans la source : contactez l'établissement désigné pour connaître le CMP du secteur.");
+  // Searched without result (data/websites.csv): said so, unless one of its
+  // structures has its own website.
+  if (s.w === "" && !s.st.some((x) => x.w)) notes.push("Pas de site web trouvé pour ce secteur.");
   return `<div class="sector">
     <div class="sh"><span class="kind">${title}</span> <b>${esc(code)}</b></div>
     ${s.att ? `<div class="att">${esc(s.att)}</div>` : ""}
+    ${s.w ? `<div class="web">${webLink(s.w, "Site web du secteur")}</div>` : ""}
     <ul class="st">${main.map(st).join("")}</ul>
     ${rest.length ? `<details><summary>${rest.length} autre(s) structure(s)</summary><ul class="st">${rest.map(st).join("")}</ul></details>` : ""}
     ${unitsHtml(code, kind, s)}

@@ -37,6 +37,7 @@ test("structure of a site unit keeps the site name and address", () => {
     note: "",
     aliases: [],
     group: null,
+    web: "",
   });
 });
 
@@ -52,6 +53,7 @@ test("structure fills the optional fields omitted by data.jsonl", () => {
     note: "",
     aliases: [],
     group: null,
+    web: "",
   });
 });
 
@@ -69,6 +71,13 @@ test("extrasHtml: fax as text, emails as mailto links, nothing when empty", () =
   assert.match(html, /href="mailto:a@b.fr"/);
   assert.match(html, /&lt;i&gt;/);
   assert.equal(extrasHtml(structure({ st: [{ n: "CMP", a: "", p: [] }] }, 0)), "");
+});
+
+test("extrasHtml: the website as an escaped link opening a new tab", () => {
+  const x = structure({ st: [{ n: "CMP", a: "", p: [], w: "https://e.fr/?a=1&b" }] }, 0);
+  assert.equal(x.web, "https://e.fr/?a=1&b");
+  assert.match(extrasHtml(x), /<span class="web"><a href="https:\/\/e.fr\/\?a=1&amp;b" target="_blank" rel="noopener">Site web<\/a><\/span>/);
+  assert.equal(structure({ st: [{ n: "CMP", a: "", p: [] }] }, 0).web, "");
 });
 
 test("extrasHtml: the GHU Paris aliases come first, escaped", () => {

@@ -107,6 +107,8 @@ stay small because the whole file is loaded by the browser:
           # source as g ?? d
           "att": "Rattaché au GHU ...",
           "own": true,                       # false: info from an intersector list
+          # optional "w": website of the sector (websites.py), "" when it
+          # was searched and none was found
           "shared": [],                      # other codes of a shared block
           "st": [                            # structures, CMP first
             {"n": "CMP", "a": "39, rue de Varenne, 75007 Paris",
@@ -116,6 +118,7 @@ stay small because the whole file is loaded by the browser:
             # structure belongs to, whose address it shares), "al" other
             # names from the GHU Paris guide (["CMP Amsterdam"], see
             # ghu_parser.py), Paris sectors only
+            # "w" website of the structure (websites.py)
             # "k" group number shared by the copies of a structure printed
             # several times, in sectors and units alike (the CPOA of every
             # guide), which the app shows once (see identity.py)
@@ -213,7 +216,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.39.0"
+__version__ = "0.40.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -240,11 +243,12 @@ from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchan
 from finess_parser import FINESS_SOURCE, read_finess  # noqa: E402
 from finess_parser import attach as attach_finess  # noqa: E402
 from transcribed_cmps import read_transcribed_cmps  # noqa: E402
+from websites import add_websites, read_websites, website_counts  # noqa: E402
 from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps, finess_unlisted  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
-from paths import ANAP_FILE, ANAP_MOVES_FILE, BAN_FILE, CHANGELOG_DIR, COMMUNES_FILE, FINESS_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
+from paths import ANAP_FILE, ANAP_MOVES_FILE, BAN_FILE, CHANGELOG_DIR, COMMUNES_FILE, FINESS_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR, WEBSITES_FILE  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
 SITE_CONFIG_NAME = "site-config.js"
 CHANGELOG_NAME = "changelog.json"
@@ -1610,6 +1614,12 @@ def build() -> None:
     sectors = dict(sorted(sectors.items()))
     groups = assign_identities(sectors=sectors, units=units)
     logger.info(f"{groups} groups of structures printed several times (key \"k\")")
+
+    # The websites of the sectors and of their structures (websites.py).
+    wrong = add_websites(sectors, read_websites())
+    if wrong:
+        raise click.ClickException(f"rows of {WEBSITES_FILE.name} matching nothing: {wrong}")
+    logger.info(f"websites: {website_counts(sectors)} sectors")
 
     uncovered = [f"{e['name']} ({e['insee']})" for e in table.entries if not e["parts"] and not e["streets"]]
     if uncovered:

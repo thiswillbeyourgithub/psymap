@@ -726,13 +726,14 @@ export function cpoaHtml(data, reason) {
  * `group` is the number the build shares between the copies of a structure
  * printed several times (key "k", see parser/identity.py and search.js
  * structureId), null for a structure printed once.
+ * `web` is the website of the structure (data/websites.csv), "" if none.
  * @returns {{name: string, site: string|null, addr: string, phones: string[],
  *   fax: string[], emails: string[], note: string, aliases: string[],
- *   group: number|null}}
+ *   group: number|null, web: string}}
  * @example structure(data.sectors["75G16"], 0)
  *   // {name: "CMP Javel", site: "CMP Centre Eugène Millon",
  *   //  addr: "3-5, rue Eugène Millon, 75015 Paris", phones: ["01 45 65 61 11"],
- *   //  fax: [], emails: [], note: "", aliases: [], group: null}
+ *   //  fax: [], emails: [], note: "", aliases: [], group: null, web: ""}
  */
 export function structure(sector, i) {
   const x = sector.st[i];
@@ -746,11 +747,23 @@ export function structure(sector, i) {
     note: x.note || "",
     aliases: x.al || [],
     group: x.k ?? null,
+    web: x.w || "",
   };
 }
 
 /**
- * Other names, fax numbers, emails and note of a structure (see
+ * Link to a website (data/websites.csv, http(s) only, checked by the
+ * build), opened in a new tab: the visitor keeps their search.
+ * @param {string} url
+ * @param {string} text link text
+ * @returns {string} HTML
+ * @example webLink("https://www.epsm-quimper.fr/", "Site web")
+ *   // '<a href="https://www.epsm-quimper.fr/" target="_blank" rel="noopener">Site web</a>'
+ */
+export const webLink = (url, text) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
+
+/**
+ * Other names, fax numbers, emails, note and website of a structure (see
  * `structure`), as HTML paragraphs shared by the search cards and the print
  * page. Fax numbers are plain text: a tel: link would make a phone call a
  * fax machine.
@@ -763,6 +776,7 @@ export function extrasHtml(x) {
   if (x.fax.length) out.push(`<span class="fax">Fax : ${x.fax.map(esc).join(", ")}</span>`);
   if (x.emails.length) out.push(`<span class="mail">${x.emails.map((e) => `<a href="mailto:${esc(e)}">${esc(e)}</a>`).join(" ")}</span>`);
   if (x.note) out.push(`<span class="snote">${esc(x.note)}</span>`);
+  if (x.web) out.push(`<span class="web">${webLink(x.web, "Site web")}</span>`);
   return out.join("");
 }
 

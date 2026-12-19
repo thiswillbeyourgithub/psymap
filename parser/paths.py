@@ -33,6 +33,9 @@ TRANSCRIBED_CMPS_FILE : Path
     Versioned table of the CMPs transcribed by hand from hospital web pages
     and small PDFs (read by transcribed_cmps.py, each row checked against its
     page by the tests).
+WEBSITES_FILE : Path
+    Versioned table of the websites of the sectors and of their structures
+    (read by websites.py).
 WEB_DIR : Path
     The static web app, served or published as is.
 CHANGELOG_DIR : Path
@@ -55,6 +58,7 @@ ANAP_MOVES_FILE = ROOT / "data" / "anap-insee-moves.csv"
 BAN_FILE = ROOT / "data" / "ban-voies.csv"
 FINESS_FILE = ROOT / "data" / "finess-cmp.csv"
 TRANSCRIBED_CMPS_FILE = ROOT / "data" / "transcribed-cmps.csv"
+WEBSITES_FILE = ROOT / "data" / "websites.csv"
 WEB_DIR = ROOT / "web"
 CHANGELOG_DIR = ROOT / "docs" / "changelog"
 OUT_FILE = WEB_DIR / "data.jsonl"
