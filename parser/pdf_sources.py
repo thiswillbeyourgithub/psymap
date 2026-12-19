@@ -44,6 +44,7 @@ being reviewed. Each one is parsed by its own module:
 - "chu-tours-cmp-*": same (Indre-et-Loire, web pages).
 - "ch-novillars-guide-partenaires": same (Doubs).
 - "ch-cannes-cmp": same (Alpes-Maritimes, a web page).
+- "chpl-cartes-adresses-secteurs": same (Nièvre).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1337,6 +1338,19 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "d14b7a9c51e2c5d2109b7515311e822a32b4799fa1865feff73e53ae7907ade2",
         "file": "ch-cannes-cmp-2026.html",
+    },
+    # Nièvre, CH Pierre Lôo. Its map of the north sector (page 5) gives the
+    # CMPs of Cosne, Clamecy, Varzy, Corbigny and La Charité, all towns of
+    # 58G01 only on the ANAP map. The addresses have a postcode but no town,
+    # which the CMP names give. Nevers is split between 58G01 and 58G04.
+    "chpl-cartes-adresses-secteurs": {
+        "name": "« Cartes et adresses des secteurs », CH Pierre Lôo (La Charité-sur-Loire), mai 2024",
+        "title": "CH Pierre Lôo, cartes et adresses des secteurs",
+        "edition": "mai 2024",
+        "url": "https://ghtnievre.fr/sites/default/files/media/2024-05/CHPL-Cartes&adressesSecteurs-013(X).pdf",
+        "archive": "https://web.archive.org/web/20261219065542id_/https://ghtnievre.fr/sites/default/files/media/2024-05/CHPL-Cartes&adressesSecteurs-013(X).pdf",
+        "sha256": "dbddeda402ea98d5d59596890e032fa49814126685a3e23043283f3ca15fa9af",
+        "file": "chpl-cartes-adresses-secteurs-2024.pdf",
     },
 }
 
