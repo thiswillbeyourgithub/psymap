@@ -35,6 +35,7 @@ being reviewed. Each one is parsed by its own module:
 - "fsjd-*", "ahb-plaquette-cmp", "bon-sauveur-cmp-*": same (Côtes-d'Armor, a web page and leaflets).
 - "epsm-marne-*": same (Marne, web pages).
 - "ch-montfavet-offre-adulte": same (Vaucluse, a web page).
+- "chu-montpellier-secteurs": same (Hérault, a web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1056,6 +1057,20 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "90c6da8b10dec753d7ad95f5c12e1f09696fe84587c24735bad6136ab4fce39a",
         "file": "ch-montfavet-offre-adulte-2026.html",
+    },
+    # Hérault, CHU de Montpellier. The page names its seven sectors
+    # (Montpellier Ville I, Littoral...) without code. Only "Montpellier
+    # Littoral" is tied to a code: its towns (cantons of Mauguio and Lattes,
+    # Mireval, Villeneuve-lès-Maguelone) are those of 34G05 on the ANAP map.
+    "chu-montpellier-secteurs": {
+        "name": "Page « Votre secteur géodémographique », site du CHU de Montpellier, décembre 2026",
+        "title": "CHU de Montpellier, secteurs de psychiatrie",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-montpellier.fr/fr/patients-visiteurs/hospitalisation/prise-en-charge/types-de-prise-en-charge/tout-savoir-sur-lhospitalisation-en-psychiatrie/votre-secteur-geodemographique",
+        "archive": "https://web.archive.org/web/20261219061128id_/https://www.chu-montpellier.fr/fr/patients-visiteurs/hospitalisation/prise-en-charge/types-de-prise-en-charge/tout-savoir-sur-lhospitalisation-en-psychiatrie/votre-secteur-geodemographique",
+        "pinned": "archive",
+        "sha256": "664f88b876268f3cca39bf3188bf8c9ef719b9cdb1af6652ab8549eb40493497",
+        "file": "chu-montpellier-secteurs-2026.html",
     },
 }
 
