@@ -74,6 +74,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsan-plaquette-i01": transcribed_cmps.py (Bas-Rhin).
 - "ch-rouffach-enfants": transcribed_cmps.py (Haut-Rhin, web page).
 - "chu-dijon-pedopsy", "chu-dijon-cmp-is-sur-tille": transcribed_cmps.py (Côte-d'Or, web pages).
+- "ptsm21-chrm-*": transcribed_cmps.py (Côte-d'Or, web pages of the PTSM21 directory).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1893,6 +1894,39 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "c27c3098686cb7aef86911f84bfa2063f6c9a63054742ade0dec7df50d43056b",
         "file": "chu-dijon-cmp-is-sur-tille-2026.html",
+    },
+    # Côte-d'Or, PTSM21 « Vous souhaitez un rendez-vous », fiches du CH Robert
+    # Morlevat de Semur-en-Auxois : CMP/CATTP/HDJ enfants (secteur 21I03),
+    # antennes adultes de Saulieu et Montbard (secteur 21G03). Web pages.
+    "ptsm21-chrm-enfants": {
+        "name": "PTSM21",
+        "title": "CMP CATTP HDJ Psychiatrie de l'enfant (CHRM)",
+        "edition": "décembre 2026",
+        "url": "https://www.ptsm21.fr/a-qui-s-adresser/vous-souhaitez-un-rdv/cmp-cattp-hdj-psychiatrie-de-lenfant-chrm/",
+        "archive": "https://web.archive.org/web/20261219191655id_/https://www.ptsm21.fr/a-qui-s-adresser/vous-souhaitez-un-rdv/cmp-cattp-hdj-psychiatrie-de-lenfant-chrm/",
+        "pinned": "archive",
+        "sha256": "e86b19eaea010d8d4fd86c270a91d72e6c80617e943769e03a4df25d3d2385eb",
+        "file": "ptsm21-chrm-enfants-2026.html",
+    },
+    "ptsm21-chrm-saulieu": {
+        "name": "PTSM21",
+        "title": "Antenne du CMP délocalisée à Saulieu (CHRM)",
+        "edition": "décembre 2026",
+        "url": "https://www.ptsm21.fr/a-qui-s-adresser/vous-souhaitez-un-rdv/antenne-du-cmp-delocalisee-a-saulieu-chrm/",
+        "archive": "https://web.archive.org/web/20261219191801id_/https://www.ptsm21.fr/a-qui-s-adresser/vous-souhaitez-un-rdv/antenne-du-cmp-delocalisee-a-saulieu-chrm/",
+        "pinned": "archive",
+        "sha256": "8c26a3d4c2f7e140ecaf702bf43aa50631e1d81fde6a63146f58473202f4e32a",
+        "file": "ptsm21-chrm-saulieu-2026.html",
+    },
+    "ptsm21-chrm-montbard": {
+        "name": "PTSM21",
+        "title": "Antenne du CMP délocalisée à Montbard (CHRM)",
+        "edition": "décembre 2026",
+        "url": "https://www.ptsm21.fr/a-qui-s-adresser/vous-souhaitez-un-rdv/antenne-du-cmp-delocalisee-a-montbard-chrm/",
+        "archive": "https://web.archive.org/web/20261219191833id_/https://www.ptsm21.fr/a-qui-s-adresser/vous-souhaitez-un-rdv/antenne-du-cmp-delocalisee-a-montbard-chrm/",
+        "pinned": "archive",
+        "sha256": "bb5b1913b82df77c53e63cf3ceb2a003e7136d357f0fd02fb2fdd47f22f7a522",
+        "file": "ptsm21-chrm-montbard-2026.html",
     },
 }
 
