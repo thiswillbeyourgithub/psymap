@@ -190,3 +190,13 @@ fsjd-trouver-une-unite,0,22G06,CMP Dinan,"117 rue de Brest, 22100 Dinan",02.96.3
 fsjd-trouver-une-unite,0,22G06,CMP Plancoët,"Place du Tramway, 22130 Plancoët",02.96.84.25.21,
 ahb-plaquette-cmp,2,22G07,CMP-CMPS de Rostrenen,"35 rue Ollivier Perrin, 22110 Rostrenen",02 96 57 40 65,
 ahb-plaquette-cmp,2,22G07,CMP-CMPS de Loudéac,"38 rue de Moncontour, 22600 Loudéac",02 96 25 36 80,
+epsm-marne-reims-5,0,51G05,CMP Lucien Bonnafé,"Centre Clairmarais, 10, rue Gaston Boyer, 51100 Reims",03.26.88.46.45,
+epsm-marne-reims-6,0,51G06,CMP Vincent Van Gogh,"Centre Clairmarais, 10, rue Gaston Boyer, 51100 Reims",03.26.88.53.41,
+epsm-marne-lieux-consultation,0,51G10,CMP Maupassant,"Clinique de Champagne, 1, rue de l'Université, 51100 Reims",03 26 78 39 24,"Autre site de consultation : 8, rue Roger Aubry, 51100 Reims (CHU)."
+epsm-marne-lieux-consultation,0,51G04,CMP du Centre de jour Antonin Artaud,"40, rue Talleyrand, 51100 Reims",03.26.40.01.23,
+epsm-marne-lieux-consultation,0,51G04,CMP du Centre Camille Claudel,"1, rue Brûlé-Barbey, 51170 Fismes",03 26 48 80 20,
+epsm-marne-epernay,0,51G03,CMP Foch,"38, avenue Foch, 51200 Epernay",03.26.55.43.55,
+epsm-marne-chalons,0,51G01,CMP Bayen,"41, rue Pierre Bayen, 51000 Châlons-en-Champagne",03 26 69 32 90,CMP du service châlonnais (secteurs 51G01 et 51G02).
+epsm-marne-chalons,0,51G02,CMP Bayen,"41, rue Pierre Bayen, 51000 Châlons-en-Champagne",03 26 69 32 90,CMP du service châlonnais (secteurs 51G01 et 51G02).
+epsm-marne-vitry-sezanne,0,51G08,CMP de Vitry-le-François,"Centre de Jour, 11 bis, Rue de la Pépinière, 51300 Vitry-le-François",03 26 74 42 41,
+epsm-marne-vitry-sezanne,0,51G09,CMP de Sézanne,"394, bd d'Holbeach, 51120 Sézanne",03 26 80 73 46,

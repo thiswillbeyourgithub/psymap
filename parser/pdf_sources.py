@@ -33,6 +33,7 @@ being reviewed. Each one is parsed by its own module:
 - "cpn-cmp-*", "msm-psychiatrie": same (Meurthe-et-Moselle, web pages).
 - "chu-clermont-*", "sante-fr-ambert-cmp-63g02": same (Puy-de-Dôme, web pages).
 - "fsjd-*", "ahb-plaquette-cmp": same (Côtes-d'Armor, a web page and leaflets).
+- "epsm-marne-*": same (Marne, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -934,6 +935,70 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "archive": "https://web.archive.org/web/20261219054927id_/https://www.bretagne.paps.sante.fr/system/files/2022-04/Plaquette%20commune%20CMP-CMPS-CMPEA%20V2.pdf",
         "sha256": "cc1d9164d58276b8dfa6884a94a5e7609ab49a5f3509f114bcbb87241aa8db97",
         "file": "ahb-plaquette-cmp-2022.pdf",
+    },
+    # Marne, EPSM de la Marne. The pages tie a CMP to a sector by the
+    # G0x code of the service e-mails (G03, G04, G05, G06, G08, G09, g10) or
+    # by name ("Service Reims 5"). The châlonnais service covers Châlons
+    # and Sainte-Menehould, i.e. 51G01 and 51G02 on the ANAP map.
+    "epsm-marne-reims-5": {
+        "name": "Page « Service Reims 5 », site de l'EPSM de la Marne, décembre 2026",
+        "title": "EPSM de la Marne, service Reims 5",
+        "edition": "décembre 2026",
+        "url": "https://epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/service-reims-5",
+        "archive": "https://web.archive.org/web/20260512191033id_/https://epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/service-reims-5",
+        "pinned": "archive",
+        "sha256": "a72213c780f6f6fed729b205ea986e425d18cec2a3b44c42d1965b2e652af0e3",
+        "file": "epsm-marne-reims-5-2026.html",
+    },
+    "epsm-marne-reims-6": {
+        "name": "Page « Service Reims 6 », site de l'EPSM de la Marne, décembre 2026",
+        "title": "EPSM de la Marne, service Reims 6",
+        "edition": "décembre 2026",
+        "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/service-reims-6",
+        "archive": "https://web.archive.org/web/20261219055512id_/https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/service-reims-6",
+        "pinned": "archive",
+        "sha256": "aaaa91548358bf4b5ddb8eb41fe2b429c2f439b95343696d59c02ba47b0202c9",
+        "file": "epsm-marne-reims-6-2026.html",
+    },
+    "epsm-marne-lieux-consultation": {
+        "name": "Page « Lieux de consultation », site de l'EPSM de la Marne, décembre 2026",
+        "title": "EPSM de la Marne, lieux de consultation",
+        "edition": "décembre 2026",
+        "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/lieux-consultation",
+        "archive": "https://web.archive.org/web/20261219055536id_/https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/lieux-consultation",
+        "pinned": "archive",
+        "sha256": "c3890ecedecf47c8e940c37e4e67da435ea012bb3cf7df1703c0cc388de8525b",
+        "file": "epsm-marne-lieux-consultation-2026.html",
+    },
+    "epsm-marne-epernay": {
+        "name": "Page « Le service d'Épernay (secteur ZEP) », site de l'EPSM de la Marne, décembre 2026",
+        "title": "EPSM de la Marne, service d'Épernay",
+        "edition": "décembre 2026",
+        "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/le-service-depernay-secteur-zep",
+        "archive": "https://web.archive.org/web/20261219055612id_/https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/le-service-depernay-secteur-zep",
+        "pinned": "archive",
+        "sha256": "e711ade0c031fba243053645bfdb67cee1d68f36498ab87dc3addcfbce1b36f7",
+        "file": "epsm-marne-epernay-2026.html",
+    },
+    "epsm-marne-chalons": {
+        "name": "Page « Le service châlonnais (secteur ZCH) », site de l'EPSM de la Marne, décembre 2026",
+        "title": "EPSM de la Marne, service châlonnais",
+        "edition": "décembre 2026",
+        "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/le-service-chalonnais-secteur-zch",
+        "archive": "https://web.archive.org/web/20261219055637id_/https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/le-service-chalonnais-secteur-zch",
+        "pinned": "archive",
+        "sha256": "95639123a10f85e1b6c9cc023f60aa46175f5cab74dcd241c5161dd7e3a2f3ce",
+        "file": "epsm-marne-chalons-2026.html",
+    },
+    "epsm-marne-vitry-sezanne": {
+        "name": "Page « Le service de Vitry-le-François et de Sézanne (secteur ZVI/ZSE) », site de l'EPSM de la Marne, décembre 2026",
+        "title": "EPSM de la Marne, service de Vitry-le-François et de Sézanne",
+        "edition": "décembre 2026",
+        "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/le-service-vitry-le-francois-et-sezanne-secteur-zvizse",
+        "archive": "https://web.archive.org/web/20261219055701id_/https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/le-service-vitry-le-francois-et-sezanne-secteur-zvizse",
+        "pinned": "archive",
+        "sha256": "6f755a79754f3c34b166ccb433e4aa54892b17191e125532b6dcbd2276948911",
+        "file": "epsm-marne-vitry-sezanne-2026.html",
     },
 }
 
