@@ -7,7 +7,8 @@ France with its address and phone, but not the sector it serves. This
 module attaches each one to a sector, in this order:
 
 1. its name carries the sector code ("CATTP NORD ENFANTS 80I01", "SECTEUR
-   54G09", "68 G03"): that sector;
+   54G09", "68 G03"), or the code without its department ("CMP ADULTES
+   LUNEVILLE (CPN-G03)", "CMP G17 TOURCOING"): that sector;
 2. its name says the age ("CMP ADULTES ...", "CMP ENFANTS-ADO ..."): the
    adult or child sector of its commune, when the commune has only one
    (a city split between sectors, like Nantes, is skipped);
@@ -54,6 +55,8 @@ FINESS_SOURCE: dict[str, str] = {
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
 
 CODE = re.compile(r"\b(\d{2}|2[AB]) ?([GI]) ?0?(\d{1,2})\b")
+# The code without its department, read as one of the department of the row.
+BARE_CODE = re.compile(r"(?<![0-9A-Z])([GI]) ?0?(\d{1,2})\b")
 CHILD = re.compile(
     r"\b(ENFANTS?|INFANT|INFANTO|JUVENILE|ADOS?|ADOLESCENTS?|CMPEA|CMPE|CMPI|CMPIJ|PEDOPSY\w*|PETITE ENFANCE|BEBES?|PERINAT\w*)\b"
 )
@@ -169,10 +172,19 @@ def explicit_code(name: str, dept: str) -> str:
 
     >>> explicit_code("CATTP NORD ENFANTS 80I01", "80"), explicit_code("SECTEUR 68 G3", "68"), explicit_code("CMP 75G01", "93")
     ('80I01', '68G03', '')
+    >>> explicit_code("CMP ENFANTS HAUT DU LIEVRE (CPN-I04)", "54"), explicit_code("CATTP ADULTES DELTA ( CPN-G01 )", "54")
+    ('54I04', '54G01')
+    >>> explicit_code("CMP G18 COMINES", "59"), explicit_code("CMP 75G01 G02", "93"), explicit_code("CMP BIG2", "59")
+    ('59G18', '', '')
     """
-    for m in CODE.finditer(norm(name)):
+    n = norm(name)
+    for m in CODE.finditer(n):
         if m.group(1) == dept:
             return f"{dept}{m.group(2)}{int(m.group(3)):02d}"
+    if CODE.search(n):
+        return ""
+    if m := BARE_CODE.search(n):
+        return f"{dept}{m.group(1)}{int(m.group(2)):02d}"
     return ""
 
 
