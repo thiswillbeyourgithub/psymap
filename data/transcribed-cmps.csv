@@ -82,3 +82,12 @@ epsm56-pole-enfant,1,56I03,CPEA de Muzillac,"Muzillac (56190), 32 rue du Hinly, 
 epsm56-pole-enfant,1,56I03,CPEA de Questembert,"Questembert (56230), Espace de santé Ségalen, 3 rue du Pont à Tan",02 97 26 01 28,
 epsm56-pole-enfant,1,56I03,CPEA de Ploërmel,"Ploërmel (56800), rue Francis Mayer, Parc d'Activités de Ronsouze",02 97 74 06 85,
 epsm56-pole-enfant,1,56I03,CPEA de Vannes Ménimur,"Ménimur, 4 avenue Edgar Degas",02 97 63 47 00,"À Vannes. La fiche (2025) ne dit pas quel CPEA suit Vannes, Séné, Saint-Avé et les communes de l'est du golfe."
+ch-charcot-adulte,0,56G01,Centre Blanqui,"11 rue Blanqui, 56100 Lorient",02 97 64 00 50,"CMP et CATTP, pour les 16 à 69 ans."
+ch-charcot-adulte,0,56G02,Centre Danvez,"8 rue du Dr Carpentier, 56700 Hennebont",02 97 36 59 95,"CMP et CATTP, pour les 16 à 69 ans."
+ch-charcot-adulte,0,56G02,Centre de Port-Louis,"6 rue de Gâvres, 56290 Port-Louis",02 97 82 53 40,"CMP, CATTP et hôpital de jour, pour les 16 à 69 ans."
+ch-charcot-adulte,0,56G03,Centre de Ker Nevez,"25 rue Neuve, 56240 Plouay",02 97 33 09 78,"CMP et CATTP, pour les 16 à 69 ans. La page associe Le Faouët à ce centre sans y donner d'adresse."
+ch-charcot-enfant,0,56I01,CPEA de Kervénanec (Lorient),13 Allée Gabriel Laurent,02 97 37 41 34,"Pour les 4 à 12 ans, avec une antenne au 14 rue François Robin."
+ch-charcot-enfant,0,56I01,CPEA Yves Racine (Lorient),4 rue Jean Cras,02 97 81 23 96,Pour les 4 à 12 ans.
+ch-charcot-enfant,0,56I01,CPEA Pierre Thalbot (Hennebont),26 rue Lalumec,02 97 89 49 20,Pour les 4 à 12 ans.
+ch-charcot-enfant,0,56I01,CPEA de Kéramont (Plouay),7 rue de Kéramont,02 97 33 17 38,Pour les 4 à 12 ans.
+ch-charcot-enfant,0,56I01,Dispositif ambulatoire adolescent (Lorient),2 rue de Poulorio,02 97 64 71 33,"Pour les 12 à 18 ans (CMP, CATTP, hôpital de jour)."

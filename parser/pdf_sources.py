@@ -16,6 +16,8 @@ being reviewed. Each one is parsed by its own module:
   "passerelles83-cmp-dracenie": transcribed_cmps.py (Var, web pages).
 - "epsm56-pole-saint-ave", "epsm56-pole-vannes", "epsm56-pole-enfant":
   transcribed_cmps.py (Morbihan).
+- "ch-charcot-adulte", "ch-charcot-enfant": transcribed_cmps.py (Morbihan,
+  web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -227,6 +229,26 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "archive": "https://web.archive.org/web/20261219035257id_/https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/2026-07/07.%20Fiche%20de%20p%C3%B4le%20%20DE%20PSYCHIATRIE%20DE%20L%27ENFANT%20ET%20DE%20L%27ADOLESCENT%20VF-2.pdf",
         "sha256": "85761a651b2add0d40996b9bb5dfda597673c9eb58ddb1d5e82ae518c61e3d3b",
         "file": "epsm-morbihan-pole-enfant-2025.pdf",
+    },
+    "ch-charcot-adulte": {
+        "name": "« CMP/CATTP/HDJ », site du CH Charcot (EPSM Sud Bretagne), juin 2026",
+        "title": "CH Charcot, CMP adultes",
+        "edition": "juin 2026",
+        "url": "https://www.ch-charcot56.fr/offre-de-soins/pole-de-psychiatrie-adulte/cmp-hdj-cattp/",
+        "archive": "https://web.archive.org/web/20260608115000id_/https://www.ch-charcot56.fr/offre-de-soins/pole-de-psychiatrie-adulte/cmp-hdj-cattp/",
+        "pinned": "archive",
+        "sha256": "c1176afc98a9ba06940d9407030ea24517677603cfff9bffe0c8c03f01c85b5a",
+        "file": "ch-charcot-adulte-2026.html",
+    },
+    "ch-charcot-enfant": {
+        "name": "« Pôle de psychiatrie pour l'enfant et l'adolescent », site du CH Charcot (EPSM Sud Bretagne), juillet 2026",
+        "title": "CH Charcot, pédopsychiatrie",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-charcot56.fr/offre-de-soins/pole-de-psychiatrie-pour-lenfant-et-ladolescent/",
+        "archive": "https://web.archive.org/web/20260713160530id_/https://www.ch-charcot56.fr/offre-de-soins/pole-de-psychiatrie-pour-lenfant-et-ladolescent/",
+        "pinned": "archive",
+        "sha256": "17399b3a334c31f77c79a3a3d92bdbd82779d0d0066ceaef2fb299233564a4fd",
+        "file": "ch-charcot-enfant-2026.html",
     },
 }
 
