@@ -27,6 +27,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-metz-jury-adulte", "hem-*", "chr-cmp-*": transcribed_cmps.py (Moselle, web pages);
   "epsm-metz-jury-winnicott": same, a leaflet.
 - "ch-macon-psychiatrie": transcribed_cmps.py (Saône-et-Loire, web page).
+- "chartreuse-cmp-*": same, leaflets (Côte-d'Or).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -600,6 +601,83 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "acfe2ae4702537f4af412bde8ada9c3410dd36e90f242143b16abc44439e45c0",
         "file": "ch-macon-psychiatrie-2026.html",
+    },
+    # The leaflets of the CH La Chartreuse name no sector code (Auxonne
+    # says "secteur 7"); the PTSM21 map of May 2022
+    # (https://www.ptsm21.fr/wp-content/uploads/2022/10/Cartographie-offre-de-soins-en-Psychiatrie-Adultes-GHT_Mai-2022.pdf)
+    # gives each CMP its sector: Coteaux du Suzon 2, Chenôve and Quetigny
+    # 4, Carnot 5, Beaune 6, Seurre, Auxonne and Longvic 7.
+    "chartreuse-cmp-coteaux-suzon": {
+        "name": "Plaquette « CMP/CATTG/HDJ Coteaux du Suzon », CH La Chartreuse (Dijon), 2026",
+        "title": "CH La Chartreuse, CMP/CATTG/HDJ Coteaux du Suzon",
+        "edition": "2026",
+        "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/07/Plaquette_CMP_CATTG_HDJ_Coteaux_Suzon_2026.pdf",
+        "archive": "https://web.archive.org/web/20260812030532id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/07/Plaquette_CMP_CATTG_HDJ_Coteaux_Suzon_2026.pdf",
+        "sha256": "aa0d21e4eedc3c61eeeb8e1339b0a514a10601333f1a006fc8dcdde258bcfd06",
+        "file": "chartreuse-cmp-coteaux-suzon-2026.pdf",
+    },
+    "chartreuse-cmp-quetigny": {
+        "name": "Plaquette « CMP de Quetigny », CH La Chartreuse (Dijon), 2023",
+        "title": "CH La Chartreuse, CMP de Quetigny",
+        "edition": "2023",
+        "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/11/Plaquette_CMP_Quetigny_2023.pdf",
+        "archive": "https://web.archive.org/web/20261219050210id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/11/Plaquette_CMP_Quetigny_2023.pdf",
+        "sha256": "8f1d2a05a19185bcce360d07340727263d76d3f6971c0538d8fe5db8c091371c",
+        "file": "chartreuse-cmp-quetigny-2023.pdf",
+    },
+    "chartreuse-cmp-chenove": {
+        "name": "Plaquette « CMP/CATTG/HDJ de Chenôve », CH La Chartreuse (Dijon), 2026",
+        "title": "CH La Chartreuse, CMP/CATTG/HDJ de Chenôve",
+        "edition": "2026",
+        "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/01/Plaquette_CMP_CATTG_HDJ_Chenove_2026.pdf",
+        "archive": "https://web.archive.org/web/20260414034324id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/01/Plaquette_CMP_CATTG_HDJ_Chenove_2026.pdf",
+        "sha256": "c952eb52b625a18639adad7c226403d8b7e945abfbc49c4f861a74c94eacb1f9",
+        "file": "chartreuse-cmp-chenove-2026.pdf",
+    },
+    "chartreuse-cmp-carnot": {
+        "name": "Plaquette « CMP/CATTG Carnot », CH La Chartreuse (Dijon), 2026",
+        "title": "CH La Chartreuse, CMP/CATTG Carnot",
+        "edition": "2026",
+        "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/01/Plaquette_CMP_CATTG_Carnot_2026.pdf",
+        "archive": "https://web.archive.org/web/20260414021535id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/01/Plaquette_CMP_CATTG_Carnot_2026.pdf",
+        "sha256": "e511f3aace805d58c9a27b9b5dae153bf24032a969d2fffa1d339fa98e37a528",
+        "file": "chartreuse-cmp-carnot-2026.pdf",
+    },
+    "chartreuse-cmp-beaune": {
+        "name": "Plaquette « CMP/CATTG Beaune Madeleine », CH La Chartreuse (Dijon), 2026",
+        "title": "CH La Chartreuse, CMP/CATTG Beaune Madeleine",
+        "edition": "2026",
+        "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/01/Plaquette_CMP_CATTG_Beaune_2026.pdf",
+        "archive": "https://web.archive.org/web/20260414021032id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/01/Plaquette_CMP_CATTG_Beaune_2026.pdf",
+        "sha256": "bd908b68a323251035a1da4c539d4980f1d026fe0773d1d6cc11740ec76bd6a0",
+        "file": "chartreuse-cmp-beaune-2026.pdf",
+    },
+    "chartreuse-cmp-auxonne": {
+        "name": "Plaquette « CMP/CATTG/HDJ d'Auxonne », CH La Chartreuse (Dijon), 2026",
+        "title": "CH La Chartreuse, CMP/CATTG/HDJ d'Auxonne",
+        "edition": "2026",
+        "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/01/Plaquette_CMP_CATTG_HDJ_Auxonne_2026.pdf",
+        "archive": "https://web.archive.org/web/20260414021335id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/01/Plaquette_CMP_CATTG_HDJ_Auxonne_2026.pdf",
+        "sha256": "b4d9471d829bcf55bfec2485d0453ec44fa3c45a41f79b351b846f498c86a75d",
+        "file": "chartreuse-cmp-auxonne-2026.pdf",
+    },
+    "chartreuse-cmp-seurre": {
+        "name": "Plaquette « CMP/CATTG de Seurre », CH La Chartreuse (Dijon), 2026",
+        "title": "CH La Chartreuse, CMP/CATTG de Seurre",
+        "edition": "2026",
+        "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/01/Plaquette_CMP_CATTG_Seurre_2026.pdf",
+        "archive": "https://web.archive.org/web/20260414030514id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/01/Plaquette_CMP_CATTG_Seurre_2026.pdf",
+        "sha256": "f8f9ddba3f3a4400481c3d8c1e15294391adfed179c3325111ce5d3ca2af20e4",
+        "file": "chartreuse-cmp-seurre-2026.pdf",
+    },
+    "chartreuse-cmp-longvic": {
+        "name": "Plaquette « CMP/CATTG/HDJ Marco Cavallo de Longvic », CH La Chartreuse (Dijon), 2026",
+        "title": "CH La Chartreuse, CMP/CATTG/HDJ Marco Cavallo de Longvic",
+        "edition": "2026",
+        "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/01/Plaquette_CMP_CATTG_HDJ_Longvic_Marco_Cavallo_2026.pdf",
+        "archive": "https://web.archive.org/web/20260414032949id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2026/01/Plaquette_CMP_CATTG_HDJ_Longvic_Marco_Cavallo_2026.pdf",
+        "sha256": "68a47ae42f27789a1b2dbd8ca3c55613f434e94336886b8dd261eec6122ffa03",
+        "file": "chartreuse-cmp-longvic-2026.pdf",
     },
 }
 
