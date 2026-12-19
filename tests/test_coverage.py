@@ -32,7 +32,7 @@ def entry(insee: str, g: str | None = None, covered: bool = True, streets: bool 
     return e | ({"g": g} if g else {})
 
 
-def coverage(today: dt.date = dt.date(2026, 12, 14)) -> dict[str, dict]:
+def coverage(today: dt.date = dt.date(2026, 12, 14), mismatched: frozenset[str] = frozenset()) -> dict[str, dict]:
     """dept_coverage on one department of each case."""
     entries = [
         entry("75101", streets=True),
@@ -56,7 +56,7 @@ def coverage(today: dt.date = dt.date(2026, 12, 14)) -> dict[str, dict]:
     }
     # Paris (rank 0) has its sectors on its street rows only.
     streets = [["A rue", 0, "", [], "75G01", "75I01", 3]]
-    return dept_coverage(entries=entries, streets=streets, sectors=sectors, guides=GUIDES, names=NAMES, today=today)
+    return dept_coverage(entries=entries, streets=streets, sectors=sectors, guides=GUIDES, names=NAMES, today=today, mismatched=set(mismatched))
 
 
 def test_tier_rules() -> None:
@@ -77,6 +77,9 @@ def test_tier_rules() -> None:
     assert list(cov) == list(NAMES)
     assert {c["tier"] for c in cov.values()} <= set(TIERS)
     assert "Hauts-de-Seine 2018" in cov["92"]["why"]
+    # No ANAP mismatch in the 92: its communes are confirmed, not its CMPs.
+    assert "confirmé par la carte ANAP" in cov["92"]["why"]
+    assert "a pu changer" in coverage(mismatched=frozenset({"92"}))["92"]["why"]
     assert "CMP de 1 secteurs sur 3" in cov["59"]["why"]
     assert cov["59"]["src"] == ["anap", "f2rsm-cmp"]
     assert (cov["59"]["sectors"], cov["59"]["cmp"]) == (3, 1)

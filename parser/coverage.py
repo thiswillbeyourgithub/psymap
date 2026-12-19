@@ -140,6 +140,7 @@ def dept_coverage(
     guides: dict[str, dict],
     names: dict[str, str],
     today: dt.date,
+    mismatched: set[str],
 ) -> dict[str, dict]:
     """
     The coverage entry of every department (see the module docstring).
@@ -165,6 +166,10 @@ def dept_coverage(
         the order of the result.
     today : dt.date
         Build date, to age the editions.
+    mismatched : set[str]
+        Departments with a commune whose primary source and the ANAP map
+        disagree (issues.anap_mismatches), e.g. {"78", "91"}: an old guide
+        of another department has its communes confirmed by the map.
 
     Returns
     -------
@@ -223,7 +228,14 @@ def dept_coverage(
             old = [k for k in src if (y := edition_year(guides[k])) and y < today.year - OLD_YEARS]
             if old:
                 tier = "fragile"
-                why = f"{names_text(guides, old)} : édition de plus de {OLD_YEARS} ans, le découpage a pu changer depuis."
+                why = f"{names_text(guides, old)} : édition de plus de {OLD_YEARS} ans"
+                if d in mismatched or "anap" not in guides:
+                    why += ", le découpage a pu changer depuis."
+                else:
+                    why += (
+                        f". Secteur de chaque commune confirmé par la {names_text(guides, ['anap'])}, "
+                        "mais les CMP n'ont pas été revérifiés."
+                    )
             else:
                 tier = "ok"
                 why = f"{names_text(guides, src)} : secteur de chaque commune, CMP de chaque secteur."

@@ -212,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.26.0"
+__version__ = "0.26.1"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1570,7 +1570,10 @@ def build() -> None:
 
     # Reliability tier of each department, for the app and the status page.
     coverage = dept_coverage(
-        entries=table.entries, streets=streets, sectors=sectors, guides=guides, names=DEPT_NAMES, today=dt.date.today()
+        entries=table.entries, streets=streets, sectors=sectors, guides=guides,
+        names=DEPT_NAMES,
+        today=dt.date.today(),
+        mismatched={i["d"] for i in issues if i["kind"] == "mismatch"},
     )
     tiers = {t: [d for d, c in coverage.items() if c["tier"] == t] for t in TIERS}
     logger.info(f"tiers: { {t: len(ds) for t, ds in tiers.items()} }, absent: {tiers['absent']}")
