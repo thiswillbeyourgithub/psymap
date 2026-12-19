@@ -212,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.26.1"
+__version__ = "0.27.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -240,7 +240,7 @@ from finess_parser import FINESS_SOURCE, read_finess  # noqa: E402
 from finess_parser import attach as attach_finess  # noqa: E402
 from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
-from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps  # noqa: E402
+from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps, finess_unlisted  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
 from paths import ANAP_FILE, ANAP_MOVES_FILE, BAN_FILE, CHANGELOG_DIR, COMMUNES_FILE, FINESS_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
@@ -1524,6 +1524,7 @@ def build() -> None:
     # deduction (finess_parser.py), below every document above. The
     # extract is checked like the ANAP one.
     check_pdf(path=FINESS_FILE, expected=FINESS_SOURCE["sha256"], label="FINESS")
+    finess_rows = read_finess(FINESS_FILE)
     open_codes = {c for c in france_codes if not sectors[c]["st"]}
     add_cmps(
         sectors=sectors,
@@ -1531,7 +1532,7 @@ def build() -> None:
         guides=guides,
         key="finess",
         depts={sectors[c]["d"] for c in open_codes},
-        cmps=attach_finess(read_finess(FINESS_FILE), table.entries, open_codes),
+        cmps=attach_finess(finess_rows, table.entries, open_codes),
         guide={k: FINESS_SOURCE[k] for k in SOURCE_KEYS},
         gaps=False,
     )
@@ -1539,6 +1540,14 @@ def build() -> None:
     # disagree with it (a few dozen in the Yvelines, Essonne...).
     issues += anap_mismatches(
         entries=table.entries, streets=streets, rows=anap_rows, moves=anap_moves, depts=local, guides=guides
+    )
+    # The CMPs FINESS lists in these departments at an address their source
+    # lacks (opened or moved since an old guide, in the 92 and 94 above all).
+    issues += finess_unlisted(
+        rows=finess_rows,
+        records=[r for r in [*sectors.values(), *units] if r["d"] in local],
+        guides=guides,
+        finess=FINESS_SOURCE,
     )
     counts = {k: sum(1 for i in issues if i["kind"] == k) for k in sorted({i["kind"] for i in issues})}
     logger.info(f"{len(issues)} issues: {counts}")

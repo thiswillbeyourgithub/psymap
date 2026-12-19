@@ -67,23 +67,26 @@ STREET_TYPES = {
     "LOT": "lotissement", "ESP": "esplanade", "ZAC": "ZAC", "VOI": "voie", "VLA": "villa", "TRA": "traverse",
     "RPT": "rond-point", "RLE": "ruelle", "PTE": "porte", "PROM": "promenade", "HLM": "HLM", "GAL": "galerie",
 }  # fmt: skip
+# FINESS category of the CMPs (the CATTPs are "425", see fetch_finess.py).
+CMP_CATEGORY = "156"
 REPEATS = {"B": "bis", "T": "ter", "Q": "quater"}
 SMALL = {"de", "du", "des", "la", "le", "les", "et", "a", "au", "aux", "en", "sur", "sous", "l", "d"}
 ACRONYMS = {"CMP", "CATTP", "CATTG", "CMPEA", "CMPE", "CMPI", "CMPIJ", "CH", "CHU", "CHS", "CHI", "CHG", "EPSM", "EPS", "GHU", "HDJ", "II", "III", "IV"}
 # Cities whose FINESS commune is the whole city while the ANAP map, like
 # the app, lists its arrondissements: INSEE code of the 1st arrondissement
 # minus 1, the arrondissement being the last 2 digits of the postcode.
-ARRONDISSEMENTS = {"69123": 69380, "13055": 13200}
+ARRONDISSEMENTS = {"69123": 69380, "13055": 13200, "75056": 75100}
 
 
 def norm(text: str) -> str:
     """
     Upper case ASCII words, for the patterns.
 
-    >>> norm("CMP Enfants-Ado l'Étoile")
-    'CMP ENFANTS ADO L ETOILE'
+    >>> norm("CMP Enfants-Ado l'Étoile"), norm("quai d’Asnières")
+    ('CMP ENFANTS ADO L ETOILE', 'QUAI D ASNIERES')
     """
-    ascii_ = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    # The typographic apostrophe has no ASCII form: a space, not nothing.
+    ascii_ = unicodedata.normalize("NFKD", text.replace("’", " ")).encode("ascii", "ignore").decode()
     return re.sub(r"[^A-Z0-9]+", " ", ascii_.upper()).strip()
 
 
@@ -137,6 +140,8 @@ def commune_code(row: dict[str, str]) -> str:
     '2A004'
     >>> commune_code({"departement": "69", "commune": "123", "ligneacheminement": "69008 LYON"})
     '69388'
+    >>> commune_code({"departement": "75", "commune": "056", "ligneacheminement": "75016 PARIS"})
+    '75116'
     """
     code = row["departement"] + row["commune"]
     if code in ARRONDISSEMENTS:
@@ -212,7 +217,7 @@ def attach(rows: list[dict[str, str]], entries: list[dict], codes: set[str]) -> 
     """
     by_insee = {e["insee"]: e for e in entries}
     out: list[Cmp] = []
-    for row in sorted(rows, key=lambda r: (r["categetab"] != "156", r["nofinesset"])):
+    for row in sorted(rows, key=lambda r: (r["categetab"] != CMP_CATEGORY, r["nofinesset"])):
         name = row["rslongue"] or row["rs"]
         if PRISON.search(norm(name)):
             continue

@@ -28,14 +28,21 @@ Kinds found (KINDS):
   (78) in 78I05 for the Psycom guide and 78I04 for ANAP.
 - "nocmp" and "orphan" (cmp_gaps): an ANAP sector the regional CMP document
   has no CMP for (59G17), or a CMP of a sector the map does not know (62I08).
+- "unlisted" (finess_unlisted): a CMP of the FINESS repertory whose address
+  no structure of the primary source has, e.g. the CMP of Maisons-Alfort at
+  72 avenue Gambetta, absent from the 2018 guide of the Val-de-Marne: an
+  antenna the source leaves out, or a CMP opened, moved or closed since.
 """
 
 from __future__ import annotations
 
+import datetime as dt
 import re
 import unicodedata
+from difflib import SequenceMatcher
 from typing import TYPE_CHECKING
 
+from finess_parser import CMP_CATEGORY, SMALL, address, commune_code, nice, norm
 from llm_pages import source_name
 from sector_parser import expand_code
 
@@ -51,6 +58,7 @@ KINDS = {
     "mismatch": "Sources en désaccord sur le secteur",
     "nocmp": "Secteur sans CMP dans la source",
     "orphan": "CMP d'un secteur inconnu de la carte ANAP",
+    "unlisted": "CMP du répertoire FINESS absent de la source",
 }
 
 
@@ -403,6 +411,106 @@ def cmp_gaps(
                     "(intersecteur adolescents par exemple)."
                 ),
                 src=[[key, cmps[0].page, "CMP"]],
+            )
+        )
+    return out
+
+
+def street_tokens(text: str) -> list[str]:
+    """
+    Words of an address or a FINESS street, without the small words.
+
+    >>> street_tokens("36 quai d’Asnières, 92390 VILLENEUVE-LA-GARENNE")
+    ['36', 'QUAI', 'ASNIERES', '92390', 'VILLENEUVE', 'GARENNE']
+    """
+    small = {w.upper() for w in SMALL}
+    return [w for w in norm(text).split() if w not in small]
+
+
+def has_address(row: dict[str, str], addresses: list[list[str]]) -> bool:
+    """
+    Whether one of the addresses (street_tokens of each) has the street of
+    a FINESS row: its words close to some run of the address's words, to
+    pass FINESS spellings like "CAMILLE DESMOULIN", and its number among
+    the address's words.
+
+    >>> row = {"numvoie": "7", "voie": "CAMILLE DESMOULIN"}
+    >>> has_address(row, [street_tokens("7 rue Camille Desmoulins, 92300 LEVALLOIS-PERRET")])
+    True
+    >>> has_address(row | {"numvoie": "9"}, [street_tokens("7 rue Camille Desmoulins, 92300 LEVALLOIS-PERRET")])
+    False
+    """
+    street = street_tokens(row["voie"])
+    if not street:
+        return False
+    text = " ".join(street)
+    for words in addresses:
+        if row["numvoie"] and row["numvoie"] not in words:
+            continue
+        runs = (" ".join(words[i : i + len(street)]) for i in range(len(words) - len(street) + 1))
+        if any(SequenceMatcher(None, text, run).ratio() >= 0.85 for run in runs):
+            return True
+    return False
+
+
+def finess_unlisted(
+    *, rows: list[dict[str, str]], records: list[dict], guides: dict[str, dict], finess: dict[str, str]
+) -> list[dict]:
+    """
+    Issues for the CMPs of FINESS whose address no structure of
+    the primary source of their department has (a FINESS row with the same
+    number and nearly the same street name is listed). The FINESS
+    repertory misses many CMPs, so the reverse (a structure of the source
+    absent from FINESS) says nothing.
+
+    Parameters
+    ----------
+    rows : list[dict[str, str]]
+        finess_parser.read_finess rows, all departments.
+    records : list[dict]
+        Sector and unit entries of the departments to check, e.g.
+        ``{"d": "94", "st": [{"n": "CMP", "a": "9, rue Victor Hugo, 94700
+        Maisons-Alfort"}], ...}``, citing their source like the app
+        (``g``, else the department).
+    guides : dict[str, dict]
+        Sources of the data file, for the name of the primary source.
+    finess : dict[str, str]
+        finess_parser.FINESS_SOURCE, cited by every issue.
+
+    Returns
+    -------
+    list[dict]
+        One "unlisted" issue per FINESS row, on its commune, e.g.::
+
+            {"kind": "unlisted", "d": "94", "insee": ["94046"],
+             "text": "Le répertoire FINESS (extraction du 04/05/2026) liste « CMP de Maisons Alfort » ...",
+             "src": [["finess", "940810872", "Répertoire FINESS"]]}
+    """
+    addresses: dict[str, list[list[str]]] = {}
+    keys: dict[str, set[str]] = {}
+    for r in records:
+        keys.setdefault(r["d"], set()).add(r.get("g") or r["d"])
+        addresses.setdefault(r["d"], []).extend(street_tokens(s.get("a", "")) for s in r["st"])
+    edition = dt.date.fromisoformat(finess["edition"]).strftime("%d/%m/%Y")
+    out = []
+    for row in rows:
+        d = row["departement"]
+        # CMPs only: the sources often leave the CATTPs out.
+        if row["categetab"] != CMP_CATEGORY or d not in addresses or has_address(row, addresses[d]):
+            continue
+        city = nice(row["ligneacheminement"][6:].removesuffix(" CEDEX"))
+        names = ", ".join(quoted(source_name(guides[k])) for k in sorted(keys[d]))
+        out.append(
+            make_issue(
+                kind="unlisted",
+                d=d,
+                insee=[commune_code(row)],
+                text=(
+                    f"Le répertoire FINESS (extraction du {edition}) liste « {nice(row['rs'])} » au "
+                    f"{address(row, city)}, adresse absente de {names} : antenne que la source ne liste pas, "
+                    "ou CMP ouvert, déplacé ou fermé depuis l'une des deux. À vérifier auprès de l'établissement."
+                ),
+                src=[["finess", row["nofinesset"], "Répertoire FINESS"]],
             )
         )
     return out

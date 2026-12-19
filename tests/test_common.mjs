@@ -270,10 +270,11 @@ test("zoneData idf keeps the Île-de-France records, streets still point at thei
   assert.ok(idf.communes.length < data.communes.length);
   assert.ok(idf.communes.every((c) => IDF_DEPTS.has(c.d)));
   assert.ok(Object.values(idf.sectors).every((s) => IDF_DEPTS.has(s.d)));
-  // The Psycom guides, plus the ANAP map that the mismatch issues of
-  // Île-de-France communes cite (parser/issues.py anap_mismatches) and the
-  // Base Adresse Nationale of the approximate streets (parser/ban.py).
-  assert.deepEqual(Object.keys(idf.guides).sort(), [...IDF_DEPTS, "anap", "ban"].sort());
+  // The Psycom guides, plus the ANAP map and the FINESS repertory that the
+  // mismatch and unlisted issues of Île-de-France communes cite
+  // (parser/issues.py) and the Base Adresse Nationale of the approximate
+  // streets (parser/ban.py).
+  assert.deepEqual(Object.keys(idf.guides).sort(), [...IDF_DEPTS, "anap", "ban", "finess"].sort());
   // Every street commune index is still an Île-de-France commune.
   assert.ok(idf.streets.every((r) => idf.communes[r[1]] === data.communes[r[1]]));
   assert.equal(idf.units, data.units);

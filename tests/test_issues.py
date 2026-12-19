@@ -1,7 +1,8 @@
 """
 Unit tests of parser/issues.py on small hand-made inputs: the discrepancies
 between the primary sources and the ANAP map (anap_mismatches) and between a
-regional CMP document and the map (cmp_gaps). The built files are checked in
+regional CMP document and the map (cmp_gaps), and the FINESS CMPs absent
+from the sources (finess_unlisted). The built files are checked in
 test_data.py and test_france.py.
 
 Written with Claude Code.
@@ -9,7 +10,7 @@ Written with Claude Code.
 
 from anap_parser import AnapRow
 from hdf_parser import Cmp
-from issues import anap_mismatches, cmp_gaps
+from issues import anap_mismatches, cmp_gaps, finess_unlisted
 
 GUIDES = {
     "78": {"title": "Yvelines", "edition": "2026", "url": "u"},
@@ -83,3 +84,27 @@ def test_cmp_gaps() -> None:
     assert "« annuaire F2RSM » ne donne pas de CMP pour le secteur 59G17" in nocmp["text"]
     assert orphan["kind"] == "orphan" and orphan["d"] == "62" and orphan["src"] == [["f2rsm-cmp", 43, "CMP"]]
     assert "CMP infanto-juvénile (pages 43, 46)" in orphan["text"]
+
+
+def test_finess_unlisted() -> None:
+    """Only the FINESS CMP whose street and number no structure of its
+    department has gets an issue: not the one the guide lists with another
+    spelling, nor a CATTP, nor a department without records."""
+    base = {"compvoie": "", "typvoie": "R", "lieuditbp": "", "departement": "94", "commune": "046"}
+    rows = [
+        base | {"nofinesset": "1", "categetab": "156", "rs": "CMP DE MAISONS ALFORT", "numvoie": "72", "voie": "GAMBETTA",
+                "typvoie": "AV", "ligneacheminement": "94700 MAISONS ALFORT"},
+        base | {"nofinesset": "2", "categetab": "156", "rs": "CMP", "numvoie": "9", "voie": "VICTOR HUGO",
+                "ligneacheminement": "94700 MAISONS ALFORT"},
+        base | {"nofinesset": "3", "categetab": "425", "rs": "CATTP", "numvoie": "1", "voie": "X",
+                "ligneacheminement": "94700 MAISONS ALFORT"},
+        base | {"nofinesset": "4", "categetab": "156", "rs": "CMP", "numvoie": "1", "voie": "X",
+                "departement": "33", "ligneacheminement": "33000 BORDEAUX"},
+    ]  # fmt: skip
+    records = [{"d": "94", "st": [{"n": "CMP", "a": "9, rue Victor-Hugo, 94700 Maisons-Alfort"}]}]
+    guides = {"94": {"title": "Val-de-Marne", "edition": "2018", "url": "u"}}
+    [issue] = finess_unlisted(rows=rows, records=records, guides=guides, finess={"edition": "2026-05-04"})
+    assert issue["kind"] == "unlisted" and issue["insee"] == ["94046"]
+    assert issue["src"] == [["finess", "1", "Répertoire FINESS"]]
+    assert "(extraction du 04/05/2026) liste « CMP de Maisons Alfort » au 72, avenue Gambetta" in issue["text"]
+    assert "« guide Val-de-Marne 2018 »" in issue["text"]

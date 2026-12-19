@@ -80,9 +80,10 @@ def check_pages(per_page: collections.Counter, minimum: int) -> list[str]:
 def test_every_department_is_indexed(data: dict) -> None:
     depts = set(street_rows_per_page(data)) | set(commune_rows_per_page(data))
     assert depts == PSYCOM_DEPTS | HDF_DEPTS
-    # "anap": cited by the mismatch issues only (parser/issues.py); "ban":
-    # the source of the approximate streets (parser/ban.py).
-    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES | {"anap", "ban"}
+    # "anap" and "finess": cited by the mismatch and unlisted issues only
+    # (parser/issues.py); "ban": the source of the approximate streets
+    # (parser/ban.py).
+    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES | {"anap", "ban", "finess"}
 
 
 def test_idf_communes_come_first(data: dict) -> None:
@@ -389,3 +390,17 @@ def test_anap_mismatches_are_issues(data: dict) -> None:
     assert "anap" in data["guides"]
     # Few: dozens would mean a broken comparison (codes, merged communes).
     assert 5 <= len(mismatches) <= 40
+
+
+def test_finess_unlisted_are_issues(data: dict) -> None:
+    """A FINESS CMP at an address its department's source lacks carries an
+    "unlisted" issue on its commune, citing its FINESS number (the CMP of
+    Maisons-Alfort, avenue Gambetta, absent from the 2018 Val-de-Marne
+    guide), while a CMP the guide lists at a FINESS-misspelled street does
+    not (7 rue Camille Desmoulins in Levallois, "DESMOULIN" in FINESS)."""
+    unlisted = [i for i in data["issues"] if i["kind"] == "unlisted"]
+    [alfort] = [i for i in unlisted if i["src"] == [["finess", "940810872", "Répertoire FINESS"]]]
+    assert alfort["insee"] == ["94046"] and "72, avenue Gambetta" in alfort["text"]
+    assert not [i for i in unlisted if "Desmoulin" in i["text"]]
+    # Not a flood: the sources list most FINESS CMPs.
+    assert 30 <= len(unlisted) <= 200
