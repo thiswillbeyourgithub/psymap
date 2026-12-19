@@ -9,6 +9,7 @@ import doctest
 
 import finess_parser
 from finess_parser import attach
+from paths import FINESS_FILE
 
 ENTRIES = [
     {"insee": "01053", "name": "Bourg-en-Bresse", "parts": [{"a": "01G01", "c": "01I01"}]},
@@ -73,3 +74,10 @@ def test_built_finess_sectors(france: dict) -> None:
     assert france["guides"]["finess"]["link"].startswith("https://www.data.gouv.fr/")
     for code, s in fin.items():
         assert s["st"] and s["st"][0]["note"].startswith(f"N° FINESS {s['page']}."), code
+
+
+def test_no_c1_characters() -> None:
+    """FINESS stores some apostrophes as U+0092 ("MONTS D\\x92OR"): fetch_finess must read them as Windows-1252."""
+    text = FINESS_FILE.read_text(encoding="utf-8")
+    assert not [c for c in text if "\x80" <= c <= "\x9f"]
+    assert "MONTS D’OR" in text

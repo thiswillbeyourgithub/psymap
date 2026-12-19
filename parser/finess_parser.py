@@ -48,7 +48,7 @@ FINESS_SOURCE: dict[str, str] = {
     "at": "établissement n° FINESS {}",
     # SHA-256 of data/finess-cmp.csv, checked by the build (fetch_finess.py
     # prints the new value).
-    "sha256": "6d2763c188242be23773d47789ca2054b080d54260bbe96b60a6102e8931f2bb",
+    "sha256": "4041bb772499e16df5bae1041a437711a85d6b32816a95efacbd2a4d51339ed7",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

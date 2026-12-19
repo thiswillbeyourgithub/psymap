@@ -83,6 +83,19 @@ def latest_resource() -> tuple[str, str]:
     raise click.ClickException(f"no resource titled like {RESOURCE_TITLE.pattern!r} in {DATASET_API}")
 
 
+def fix_c1(text: str) -> str:
+    """
+    The text with its C1 control characters read as Windows-1252, as FINESS
+    stores some apostrophes as U+0092.
+
+    Examples
+    --------
+    >>> fix_c1("CMP ENFANT MONTS D\x92OR")
+    'CMP ENFANT MONTS D’OR'
+    """
+    return re.sub("[\x80-\x9f]", lambda m: m[0].encode("latin-1").decode("cp1252", "replace"), text)
+
+
 def extract(text: str) -> list[dict[str, str]]:
     """
     The CMP and CATTP rows of the extraction, with their coordinates.
@@ -120,7 +133,7 @@ def main(local: Path | None) -> None:
         raw = get(url)
     else:
         raw = local.read_bytes()
-    rows = extract(raw.decode("utf-8"))
+    rows = extract(fix_c1(raw.decode("utf-8")))
     FINESS_FILE.parent.mkdir(parents=True, exist_ok=True)
     with FINESS_FILE.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=COLUMNS, lineterminator="\n")
