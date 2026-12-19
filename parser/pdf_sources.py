@@ -50,6 +50,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-candelie-livret-psy": same (Lot-et-Garonne, a PDF).
 - "ch-saumur-psychiatrie-adulte": same (Maine-et-Loire, a web page).
 - "ght-coeurgrandest-cmp-adulte": same (Haute-Marne, a web page).
+- "ahbfc-annuaire-sante-mentale": same (Haute-Saône, a web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1461,6 +1462,20 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "02f12124c2cbf9cd616c3df7b5ec679fc17a1d3570e582ef8f400827353058b7",
         "file": "ght-coeurgrandest-cmp-adulte-2026.html",
+    },
+    # Haute-Saône, AHBFC (CHS de Saint-Rémy). The directory of its mental health
+    # coordination platform lists its CMPs. Lure and Luxeuil-les-Bains are only
+    # in 70G03, Vesoul only in 70G04 on the ANAP map; the child CMPs are named
+    # 70I01 by the page itself.
+    "ahbfc-annuaire-sante-mentale": {
+        "name": "Annuaire de la plateforme de coordination en santé mentale de l'AHBFC, décembre 2026",
+        "title": "AHBFC, annuaire santé mentale",
+        "edition": "décembre 2026",
+        "url": "https://coordination-sante-mentale.fr/annuaire--1638955100.html",
+        "archive": "https://web.archive.org/web/20261219073332id_/https://coordination-sante-mentale.fr/annuaire--1638955100.html",
+        "pinned": "archive",
+        "sha256": "11bf578e4104eead21903a0939f29bf94b3eba0b4b5ae88c25a57df4a10af75c",
+        "file": "ahbfc-annuaire-sante-mentale-2026.html",
     },
 }
 
