@@ -18,7 +18,7 @@ import re
 
 from datafile import merge_data
 from departments import DEPT_NAMES
-from web_cmps import read_web_cmps
+from transcribed_cmps import read_transcribed_cmps
 
 PSYCOM_DEPTS = {"75", "77", "78", "91", "92", "93", "94", "95"}
 HDF_DEPTS = {"60", "02"}
@@ -45,14 +45,14 @@ REGNIER_SECTORS = {"35G03", "35G04", "35G05", "35G06", "35G07", "35G08", "35G09"
 MARCHANT_SECTORS = {f"31G0{n}" for n in range(1, 9)}
 # Expected "g" of every sector that is not an ANAP one, and its department.
 CMP_SOURCES = {"f2rsm-cmp": CMP_ONLY_DEPTS, "ghr-cmp": {"35"}, "chgm-cmp": {"31"}}
-# The web pages of web_cmps.py, cited as a whole (page 0), with the
+# The web pages of transcribed_cmps.py, cited as a whole (page 0), with the
 # departments of their sectors, e.g. {"epsan-secteurs": {"67"}}.
-WEB_SOURCES = {key: {c.code[:2] for c in cmps} for key, cmps in read_web_cmps().items()}
+TRANSCRIBED_SOURCES = {key: {c.code[:2] for c in cmps} for key, cmps in read_transcribed_cmps().items()}
 
 
 def test_departments(france: dict) -> None:
     assert {c["d"] for c in france["communes"]} == set(DEPT_NAMES) - PSYCOM_DEPTS - HDF_DEPTS
-    assert set(france["guides"]) == {"anap", "finess", *CMP_SOURCES, *WEB_SOURCES}
+    assert set(france["guides"]) == {"anap", "finess", *CMP_SOURCES, *TRANSCRIBED_SOURCES}
     assert france["units"] == [] and france["streets"] == []
 
 
@@ -68,8 +68,8 @@ def test_every_record_has_an_online_link(france: dict) -> None:
     for code, s in france["sectors"].items():
         if s["g"] in CMP_SOURCES:
             assert s["d"] in CMP_SOURCES[s["g"]] and isinstance(s["page"], int) and s["page"] > 0 and s["st"], code
-        elif s["g"] in WEB_SOURCES:
-            assert s["d"] in WEB_SOURCES[s["g"]] and s["page"] == 0 and s["st"], code
+        elif s["g"] in TRANSCRIBED_SOURCES:
+            assert s["d"] in TRANSCRIBED_SOURCES[s["g"]] and s["page"] == 0 and s["st"], code
         elif s["g"] == "finess":
             assert re.fullmatch(r"\d[\dAB]\d{7}", s["page"]) and s["st"], code
         else:

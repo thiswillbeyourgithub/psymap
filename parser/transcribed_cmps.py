@@ -3,9 +3,9 @@ The CMPs that hospitals list on a web page instead of a PDF, e.g. the EPSAN
 page of its Bas-Rhin sectors (pdf_sources.PDF_SOURCES["epsan-secteurs"]).
 
 Each site has its own layout and changes it without notice, so there is no
-parser per site: the CMPs are transcribed by hand into data/web-cmps.csv,
+parser per site: the CMPs are transcribed by hand into data/transcribed-cmps.csv,
 one row per structure, with the PDF_SOURCES key of the page. The tests
-(tests/test_web_cmps.py) check every address and phone against the text of
+(tests/test_transcribed_cmps.py) check every address and phone against the text of
 the pinned capture, so a typo or a row from another page fails.
 
 The rows become Cmp records like those of the PDF parsers, with page 0 (a
@@ -20,10 +20,10 @@ import html.parser
 from pathlib import Path
 
 from hdf_parser import Cmp
-from paths import WEB_CMPS_FILE
+from paths import TRANSCRIBED_CMPS_FILE
 
 
-def read_web_rows(path: Path = WEB_CMPS_FILE) -> list[tuple[str, Cmp]]:
+def read_transcribed_rows(path: Path = TRANSCRIBED_CMPS_FILE) -> list[tuple[str, Cmp]]:
     """
     The transcribed CMPs, each with the page it comes from.
 
@@ -60,32 +60,32 @@ def read_web_rows(path: Path = WEB_CMPS_FILE) -> list[tuple[str, Cmp]]:
         ]
 
 
-def read_web_cmps(path: Path = WEB_CMPS_FILE) -> dict[str, list[Cmp]]:
+def read_transcribed_cmps(path: Path = TRANSCRIBED_CMPS_FILE) -> dict[str, list[Cmp]]:
     """
     The transcribed CMPs grouped by the page their sector cites: the page of
     its first row. A sector cites one source, but its CMPs can come from two
     pages (67G11, between two pôles of the CH d'Erstein); each row is still
-    checked against its own page (tests/test_web_cmps.py).
+    checked against its own page (tests/test_transcribed_cmps.py).
 
     >>> import tempfile
     >>> csv_text = "source,code,name,address,phones,note\\n" \\
     ...     "a,67G11,X,1 rue A,01,\\nb,67G10,Y,2 rue B,02,\\nb,67G11,Z,3 rue C,03,\\n"
     >>> with tempfile.NamedTemporaryFile("w", suffix=".csv", delete=False) as f:
     ...     _ = f.write(csv_text)
-    >>> {k: [c.name for c in v] for k, v in read_web_cmps(Path(f.name)).items()}
+    >>> {k: [c.name for c in v] for k, v in read_transcribed_cmps(Path(f.name)).items()}
     {'a': ['X', 'Z'], 'b': ['Y']}
 
     Parameters
     ----------
     path : Path
-        See read_web_rows.
+        See read_transcribed_rows.
 
     Returns
     -------
     dict[str, list[Cmp]]
         {PDF_SOURCES key: CMPs of the sectors citing it, in file order}.
     """
-    rows = read_web_rows(path)
+    rows = read_transcribed_rows(path)
     first: dict[str, str] = {}
     for key, c in rows:
         first.setdefault(c.code, key)

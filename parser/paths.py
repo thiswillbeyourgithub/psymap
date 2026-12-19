@@ -29,9 +29,9 @@ BAN_FILE : Path
 FINESS_FILE : Path
     Versioned extract of the FINESS directory: its CMPs and CATTPs with
     address and phone (written by fetch_finess.py, read by finess_parser.py).
-WEB_CMPS_FILE : Path
+TRANSCRIBED_CMPS_FILE : Path
     Versioned table of the CMPs transcribed by hand from hospital web pages
-    (read by web_cmps.py, each row checked against its page by the tests).
+    (read by transcribed_cmps.py, each row checked against its page by the tests).
 WEB_DIR : Path
     The static web app, served or published as is.
 CHANGELOG_DIR : Path
@@ -53,7 +53,7 @@ ANAP_FILE = ROOT / "data" / "anap-zones.csv"
 ANAP_MOVES_FILE = ROOT / "data" / "anap-insee-moves.csv"
 BAN_FILE = ROOT / "data" / "ban-voies.csv"
 FINESS_FILE = ROOT / "data" / "finess-cmp.csv"
-WEB_CMPS_FILE = ROOT / "data" / "web-cmps.csv"
+TRANSCRIBED_CMPS_FILE = ROOT / "data" / "transcribed-cmps.csv"
 WEB_DIR = ROOT / "web"
 CHANGELOG_DIR = ROOT / "docs" / "changelog"
 OUT_FILE = WEB_DIR / "data.jsonl"

@@ -1,5 +1,5 @@
 """
-The CMPs transcribed from web pages (data/web-cmps.csv, web_cmps.py): each
+The CMPs transcribed from web pages (data/transcribed-cmps.csv, transcribed_cmps.py): each
 row must be found in the pinned capture of its page, so a typo, a row of
 another page or a capture replaced without review fails here.
 """
@@ -13,10 +13,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
 from finess_parser import norm  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
-from web_cmps import page_text, read_web_rows  # noqa: E402
+from transcribed_cmps import page_text, read_transcribed_rows  # noqa: E402
 
-WEB_ROWS = read_web_rows()
-SOURCES = sorted({key for key, _ in WEB_ROWS})
+ROWS = read_transcribed_rows()
+SOURCES = sorted({key for key, _ in ROWS})
 
 
 def test_sources_are_pinned_web_pages() -> None:
@@ -34,10 +34,10 @@ def test_rows_are_on_the_page(key: str) -> None:
     text = f" {norm(page_text(path.read_text(encoding='utf-8')))} "
     missing = [
         (c.code, what)
-        for k, c in WEB_ROWS
+        for k, c in ROWS
         if k == key
         for what in [c.address, *c.phones]
         if f" {norm(what)} " not in text
     ]
     assert not missing
-    assert all(c.phones for k, c in WEB_ROWS if k == key)
+    assert all(c.phones for k, c in ROWS if k == key)

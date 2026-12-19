@@ -10,13 +10,13 @@ being reviewed. Each one is parsed by its own module:
 - "ghr-cmp": regnier_parser.py (Ille-et-Vilaine);
 - "chgm-cmp": marchant_parser.py (Toulouse, Haute-Garonne);
 - "epsan-secteurs", "erstein-ppac", "erstein-pemss", "erstein-ppea",
-  "hus-psy-adulte", "hus-psy-enfant": web_cmps.py (Bas-Rhin, web pages).
+  "hus-psy-adulte", "hus-psy-enfant": transcribed_cmps.py (Bas-Rhin, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
 
 An entry can also be a web page (an hospital page listing its CMPs, see
-web_cmps.py). Its live copy changes at every load, so its "pinned" key is
+transcribed_cmps.py). Its live copy changes at every load, so its "pinned" key is
 "archive": the build downloads and checks its Wayback Machine capture, and
 `check-sources` only checks that the live page still answers. The app
 links it without page number (its records have page 0).
@@ -74,7 +74,7 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "sha256": "e85c7998e2ff1fc89ed1d069142b5f65c2985da5b6f0ac6c7a9722c00bcf4082",
         "file": "ch-gerard-marchant-ou-consulter-2018.pdf",
     },
-    # Web page (web_cmps.py): the CMPs of the EPSAN sectors (Bas-Rhin
+    # Web page (transcribed_cmps.py): the CMPs of the EPSAN sectors (Bas-Rhin
     # 67G01-67G08), as captured in January 2026.
     "epsan-secteurs": {
         "name": "« Les secteurs », site de l'EPSAN, janvier 2026",
