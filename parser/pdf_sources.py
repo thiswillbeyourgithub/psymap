@@ -24,7 +24,8 @@ being reviewed. Each one is parsed by its own module:
   "rouvray-consultations-4": transcribed_cmps.py (Seine-Maritime, web pages).
 - "epsm29-*", "chu-brest-cmp", "chu-brest-psychiatrie-adulte",
   "ch-landerneau-psychiatrie": transcribed_cmps.py (Finistère, web pages).
-- "epsm-metz-jury-adulte", "hem-*", "chr-cmp-*": transcribed_cmps.py (Moselle, web pages).
+- "epsm-metz-jury-adulte", "hem-*", "chr-cmp-*": transcribed_cmps.py (Moselle, web pages);
+  "epsm-metz-jury-winnicott": same, a leaflet.
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -571,6 +572,18 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "0b335a82482f3d3f6ca5cb474bdff574c93a6e8a1e0bdac4b265ce7dde40264c",
         "file": "chr-cmp-2e-secteur-thionville-2026.html",
+    },
+    # "Le CMP est sectorisé sur une zone centrée sur Metz et les 110
+    # communes aux environs": ANAP 57I01 (Metz and 115 communes), not 57I02
+    # (33 communes, CMP of Hagondange).
+    "epsm-metz-jury-winnicott": {
+        "name": "Plaquette « Centre psychothérapique Winnicott », EPSM Metz-Jury, août 2023",
+        "title": "EPSM Metz-Jury, Centre psychothérapique Winnicott",
+        "edition": "août 2023",
+        "url": "https://www.epsm-metz-jury.fr/wp-content/uploads/Copie-de-Centre-psychotherapie-Winnicott.pdf",
+        "archive": "https://web.archive.org/web/20261219045247id_/https://www.epsm-metz-jury.fr/wp-content/uploads/Copie-de-Centre-psychotherapie-Winnicott.pdf",
+        "sha256": "dc61ee7f60bd0ab8d5cdc35f7ed9e04b32369179349b79e5e315740de51c8a06",
+        "file": "epsm-metz-jury-winnicott-2023.pdf",
     },
 }
 
