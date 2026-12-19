@@ -71,6 +71,7 @@ being reviewed. Each one is parsed by its own module:
 - "arseaa-cmp-31i03": transcribed_cmps.py (Haute-Garonne, web page).
 - "chgm-livret-enfants": transcribed_cmps.py (Haute-Garonne, PDF).
 - "chu-toulouse-cmp-enfants": transcribed_cmps.py (Haute-Garonne, web page).
+- "epsan-plaquette-i01": transcribed_cmps.py (Bas-Rhin).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1749,6 +1750,18 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "128bf5f767ee3d01166e230c7d507fd8a101ab78a1d0d7c4e60673dd725d6134",
         "file": "chu-toulouse-cmp-enfants-2026.html",
+    },
+    # Bas-Rhin, EPSAN, plaquette du secteur enfants 67I01 (2025) : les CPEA
+    # de Schiltigheim, Bischwiller et Wissembourg (page 3).
+    "epsan-plaquette-i01": {
+        "name": "EPSAN",
+        "title": "Plaquette du pôle de psychiatrie infanto-juvénile 67I01",
+        "edition": "2025",
+        "url": "https://www.ch-epsan.fr/media/websites/epsan/plaquettes-de-secteur/plaquette-i01-2025.pdf",
+        "archive": "https://web.archive.org/web/20261219185512id_/https://www.ch-epsan.fr/media/websites/epsan/plaquettes-de-secteur/plaquette-i01-2025.pdf",
+        "pinned": "archive",
+        "sha256": "e0ffb1a9ac56d49c65c3185a97d12f5d815495fc52e78a4a86cfb4655e26dcd4",
+        "file": "epsan-plaquette-i01-2025.pdf",
     },
 }
 
