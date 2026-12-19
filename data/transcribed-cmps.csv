@@ -250,3 +250,5 @@ ch-pyrenees-arudy,0,64G03,CMP d'Arudy,"4 rue des Pyrénées – 64260 ARUDY",05 
 ch-pyrenees-oloron,0,64G04,CMP d'Oloron-Sainte-Marie,"1A avenue Fleming – 64400 OLORON-SAINTE-MARIE",05 59 80 75 00,"The page says sector G01, but Oloron-Sainte-Marie is in 64G04 on the ANAP map."
 ch-roanne-psychiatrie-adulte,0,42G01,Centre médico-psychologique de Roanne,"entrée 81 - 83 rue de Charlieu",04 77 44 32 81,"One CMP for both sectors, at the CH de Roanne (Roanne). The page names its sectors 1 and 2, the two adult sectors of the hospital on the ANAP map."
 ch-roanne-psychiatrie-adulte,0,42G02,Centre médico-psychologique de Roanne,"entrée 81 - 83 rue de Charlieu",04 77 44 32 80,"One CMP for both sectors, at the CH de Roanne (Roanne). The page names its sectors 1 and 2, the two adult sectors of the hospital on the ANAP map."
+ch-candelie-livret-psy,34,47G02,Centre de soins de l'Albret (antenne CMP-CATTP),"17 avenue du Maréchal Foch, 47600 Nérac",05 53 97 60 40,"Nérac is only in 47G02 on the ANAP map."
+ch-candelie-livret-psy,36,47G05,CMP-CATTP L'Ostal Dubert,"4 rue du Baron de Langsdorff, 47500 Fumel",05 53 77 79 76,"Fumel is only in 47G05 on the ANAP map."

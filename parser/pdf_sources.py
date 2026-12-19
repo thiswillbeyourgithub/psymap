@@ -47,6 +47,7 @@ being reviewed. Each one is parsed by its own module:
 - "chpl-cartes-adresses-secteurs": same (Nièvre).
 - "ch-pyrenees-*": same (Pyrénées-Atlantiques, web pages).
 - "ch-roanne-psychiatrie-adulte": same (Loire, a web page).
+- "ch-candelie-livret-psy": same (Lot-et-Garonne, a PDF).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1422,6 +1423,17 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "d1d9e7d17dbbb66ff420fa09fa0356602b4f7b1e03c58892169aeda7ff6b3885",
         "file": "ch-roanne-psychiatrie-adulte-2026.html",
+    },
+    # Lot-et-Garonne, CHD La Candélie. Its 2024 patient booklet lists the adult
+    # CMPs. Nérac is only in 47G02 and Fumel only in 47G05 on the ANAP map.
+    "ch-candelie-livret-psy": {
+        "name": "Livret d'accueil en psychiatrie du CHD La Candélie, mars 2024",
+        "title": "CHD La Candélie, livret psychiatrie",
+        "edition": "2024",
+        "url": "https://ch-candelie.fr/images/docs/Livret_Psy_CHD_Candelie_1_compressed.pdf",
+        "archive": "https://web.archive.org/web/20240519125440id_/https://ch-candelie.fr/images/docs/Livret_Psy_CHD_Candelie_1_compressed.pdf",
+        "sha256": "b336305fdd6e3bc9f2913bf3a8bc38c318e3bb6b26a019e3e33aba6c35b271ef",
+        "file": "ch-candelie-livret-psy-2024.pdf",
     },
 }
 
