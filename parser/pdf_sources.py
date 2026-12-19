@@ -77,6 +77,7 @@ being reviewed. Each one is parsed by its own module:
 - "ptsm21-chrm-*": transcribed_cmps.py (Côte-d'Or, web pages of the PTSM21 directory).
 - "ch-nevers-psychiatrie": transcribed_cmps.py (Nièvre, web page).
 - "ch-esquirol-consultations-mineurs": same (Haute-Vienne, a web page).
+- "ght-coeurgrandest-cmp-enfant": same (Meuse, a web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2106,6 +2107,18 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "bd01666c2f2be660c5d76bc68bb250c8126f655f9d92de129f345d1c7ea68d2d",
         "file": "ch-belair-les-libellules-2026.html",
+    },
+    # Meuse and Haute-Marne: child CMP directory of the GHT Coeur Grand Est
+    # (CH Bar-le-Duc Fains-Véel 55I01, CH Verdun Saint-Mihiel 55I02), web page.
+    "ght-coeurgrandest-cmp-enfant": {
+        "name": "Page « CMP-CATTP enfant », site du GHT Coeur Grand Est, décembre 2026",
+        "title": "GHT Coeur Grand Est, CMP-CATTP enfant",
+        "edition": "décembre 2026",
+        "url": "https://ght-coeurgrandest.fr/specialites/consultation-medico-psychologique-cmp-cattp-enfant/",
+        "archive": "https://web.archive.org/web/20261219195354id_/https://ght-coeurgrandest.fr/specialites/consultation-medico-psychologique-cmp-cattp-enfant/",
+        "pinned": "archive",
+        "sha256": "89613ae2bd1eb3d413c575ec2314f45c3b5c068be026bdbe0f128608690e5803",
+        "file": "ght-coeurgrandest-cmp-enfant-2026.html",
     },
 }
 

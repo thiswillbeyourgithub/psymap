@@ -362,3 +362,12 @@ ch-belair-la-citadelle,0,08I01,CMP enfants et adolescents La Citadelle,20 avenue
 ch-belair-la-farandole,0,08I01,CASPEA La Farandole,10 rue du Colonel Vaulet,03 24 40 53 90,"Pédopsychiatrie du CH Bélair ; la page ne cite pas le secteur, Revin est en 08I01 selon l'ANAP."
 ch-belair-l-arc-en-ciel,0,08I01,CASPEA L'Arc en Ciel,1 rue Jean Mermoz,03 24 56 63 05,"Pédopsychiatrie du CH Bélair ; la page ne cite pas le secteur, Rethel est en 08I01 selon l'ANAP."
 ch-belair-les-libellules,0,08I02,CASPEA Les Libellules,4 rue Berthelot,03 24 29 37 41,"Pédopsychiatrie du CH Bélair ; la page ne cite pas le secteur, Sedan est en 08I02 selon l'ANAP."
+ght-coeurgrandest-cmp-adulte,0,55G02,CMP de Verdun,12 Place Saint Nicolas Verdun,03 29 83 85 33,CH de Verdun Saint-Mihiel ; la page ne cite pas le secteur (seul secteur adulte du CH de Verdun).
+ght-coeurgrandest-cmp-adulte,0,55G02,CMP de Montmédy,20 rue de la 2ème DB USA Montmédy,03 29 80 13 03,CH de Verdun Saint-Mihiel ; la page ne cite pas le secteur (seul secteur adulte du CH de Verdun).
+ght-coeurgrandest-cmp-enfant,0,55I01,CMP enfants/adolescents de Bar-le-Duc,5 rue de Grimonbois Bar-le-Duc,03 29 76 86 86,CH de Bar-le-Duc Fains-Véel ; la page ne cite pas le secteur (seul secteur infanto-juvénile de Fains-Véel).
+ght-coeurgrandest-cmp-enfant,0,55I01,CMP de Fains-Véel,36 route de Bar à Fains-Véel,03 29 76 86 67,CH de Bar-le-Duc Fains-Véel ; la page ne cite pas le secteur (seul secteur infanto-juvénile de Fains-Véel).
+ght-coeurgrandest-cmp-enfant,0,55I01,CMP enfants de Commercy,6 rue de Saint-Mihiel,03 29 91 60 99,CH de Bar-le-Duc Fains-Véel ; la page ne cite pas le secteur (seul secteur infanto-juvénile de Fains-Véel).
+ght-coeurgrandest-cmp-enfant,0,55I01,CMP enfants de Ligny-en-Barrois,95 rue Leroux Ligny en Barrois,03 29 77 05 71,CH de Bar-le-Duc Fains-Véel ; la page ne cite pas le secteur (seul secteur infanto-juvénile de Fains-Véel).
+ght-coeurgrandest-cmp-enfant,0,55I02,CMP-CATTP de Verdun (enfants),72 rue Saint Sauveur,03 29 83 83 09,CH de Verdun Saint-Mihiel ; la page ne cite pas le secteur (seul secteur infanto-juvénile du CH de Verdun).
+ght-coeurgrandest-cmp-enfant,0,55I02,CMP-CATTP de Verdun (adolescents),18 rue d'Anthouard,03 29 83 19 25,CH de Verdun Saint-Mihiel ; la page ne cite pas le secteur (seul secteur infanto-juvénile du CH de Verdun).
+ght-coeurgrandest-cmp-enfant,0,55I02,CMP antenne de Stenay,15 Rue André Theuriet,03 29 83 19 25 / 03 29 80 69 96,CH de Verdun Saint-Mihiel ; la page ne cite pas le secteur (seul secteur infanto-juvénile du CH de Verdun).
