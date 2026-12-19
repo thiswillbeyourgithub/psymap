@@ -11,7 +11,9 @@ being reviewed. Each one is parsed by its own module:
 - "chgm-cmp": marchant_parser.py (Toulouse, Haute-Garonne);
 - "epsan-secteurs", "erstein-ppac", "erstein-pemss", "erstein-ppea",
   "hus-psy-adulte", "hus-psy-enfant": transcribed_cmps.py (Bas-Rhin, web pages);
-- "passerelles83-adulte", "passerelles83-enfant": transcribed_cmps.py (Var).
+- "passerelles83-adulte", "passerelles83-enfant": transcribed_cmps.py (Var);
+- "chi-fsr-psychiatrie", "chi-fsr-femme-mere-enfant": transcribed_cmps.py
+  (Var, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -158,6 +160,29 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "archive": "https://web.archive.org/web/20261219034247id_/https://www.passerelles83.fr/wp-content/uploads/2023/08/CARTOGRAPHIEetREPERTOIRE-EnfAdo-GCSMSPASSERELLES83-V1.pdf",
         "sha256": "1d3ee953cfcf14bb32fea28de317ecfb0c286b552525a2df25d01acfa9fcb6bc",
         "file": "passerelles83-enfant-2023.pdf",
+    },
+    # Web pages of the CHI de Fréjus Saint-Raphaël (Var 83G10, 83G11, 83I04).
+    # The adult one names no sector: its CMPs are given to the sector of
+    # their commune (Sainte-Maxime 83G10, Fréjus 83G11).
+    "chi-fsr-psychiatrie": {
+        "name": "« Psychiatrie », site du CHI de Fréjus Saint-Raphaël, juin 2026",
+        "title": "CHI Fréjus Saint-Raphaël, psychiatrie",
+        "edition": "juin 2026",
+        "url": "https://www.chi-fsr.fr/services-de-soins/pole-psychiatrie/",
+        "archive": "https://web.archive.org/web/20260607041644id_/https://www.chi-fsr.fr/services-de-soins/pole-psychiatrie/",
+        "pinned": "archive",
+        "sha256": "610501d90f17cabc08360ab194063c8cada2a1acc1088abbd489c8eb7dd1188e",
+        "file": "chi-fsr-psychiatrie-2026.html",
+    },
+    "chi-fsr-femme-mere-enfant": {
+        "name": "« Femme Mère Enfant » (pédopsychiatrie), site du CHI de Fréjus Saint-Raphaël, juillet 2026",
+        "title": "CHI Fréjus Saint-Raphaël, pédopsychiatrie",
+        "edition": "juillet 2026",
+        "url": "https://www.chi-fsr.fr/services-de-soins/pole-femme-mere-enfant/",
+        "archive": "https://web.archive.org/web/20260713154935id_/https://www.chi-fsr.fr/services-de-soins/pole-femme-mere-enfant/",
+        "pinned": "archive",
+        "sha256": "2d2562ddcd34c7f134af3dd51626cfb91dc3165174b13c518b7568ba4b81a757",
+        "file": "chi-fsr-femme-mere-enfant-2026.html",
     },
 }
 
