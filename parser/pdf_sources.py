@@ -29,6 +29,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-macon-psychiatrie": transcribed_cmps.py (Saône-et-Loire, web page).
 - "chartreuse-cmp-*": same, leaflets (Côte-d'Or).
 - "epsm71-cmp-*", "grand-chalon-guide-sante-mentale": same (Saône-et-Loire).
+- "ch-rouffach-*": same (Haut-Rhin, leaflets and a web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -714,6 +715,53 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "archive": "https://web.archive.org/web/20261219051050id_/https://www.legrandchalon.fr/app/uploads/1/2026/09/Guide-Pratique-Sante-Mentale-Grand-chalon-2026.pdf",
         "sha256": "8e6b806532fee19635f600c25b4d07289e3adadd517936e1ae001ba1a2c54156",
         "file": "grand-chalon-guide-sante-mentale-2026.pdf",
+    },
+    # Each leaflet of the CH de Rouffach covers a pole of two sectors. A
+    # CMP goes to the sector of its town in the ANAP map (Munster and
+    # Rouffach 68G02, Ensisheim 68G03, Guebwiller and Pfastatt 68G04,
+    # Thann and Masevaux 68G05, Kingersheim 68G09), the CMP of Colmar to
+    # both 68G02 and 68G03 (Colmar is split). In Mulhouse, the mail
+    # addresses "ctj.mulhouse.s9" and "kingersheim.s9" put the quai
+    # d'Isly centre in 68G09, which leaves the Terrasses du Miroir to 68G08.
+    "ch-rouffach-pole-2-3": {
+        "name": "Plaquette « Pôle d'activité clinique 2/3 », CH de Rouffach, juin 2023",
+        "title": "CH de Rouffach, pôle 2/3",
+        "edition": "juin 2023",
+        "url": "https://www.ch-rouffach.fr/wp-content/uploads/2024/01/PL-COM-35-pole-2_3.pdf",
+        "archive": "https://web.archive.org/web/20261219051429id_/https://www.ch-rouffach.fr/wp-content/uploads/2024/01/PL-COM-35-pole-2_3.pdf",
+        "sha256": "29a8323e8000c6a53f380efa8b8ab5b005bdd0de6b0449df4a962261a3ab681a",
+        "file": "ch-rouffach-pole-2-3-2023.pdf",
+    },
+    # Pole 4/5: "Centre médico-psychologique (CMP) [...] Localisation :
+    # Rouffach (Centre hospitalier), Guebwiller, Pfastatt, Thann, Masevaux"
+    # (page 1); the addresses on page 2 are those of the day centres.
+    "ch-rouffach-pole-4-5": {
+        "name": "Plaquette « Pôle Lauch-Thur-Doller », CH de Rouffach, juillet 2024",
+        "title": "CH de Rouffach, pôle Lauch-Thur-Doller",
+        "edition": "juillet 2024",
+        "url": "https://www.ch-rouffach.fr/wp-content/uploads/2024/07/2024_0731_carteo_poleLTD.pdf",
+        "archive": "https://web.archive.org/web/20261219051430id_/https://www.ch-rouffach.fr/wp-content/uploads/2024/07/2024_0731_carteo_poleLTD.pdf",
+        "sha256": "4066d7d6eb7c52189f02fafc24bca076da482749d85f63275c853d86af8789c9",
+        "file": "ch-rouffach-pole-4-5-2024.pdf",
+    },
+    "ch-rouffach-pole-8-9": {
+        "name": "Plaquette « Pôle d'activité clinique 8/9 », CH de Rouffach, août 2025",
+        "title": "CH de Rouffach, pôle 8/9",
+        "edition": "août 2025",
+        "url": "https://www.ch-rouffach.fr/wp-content/uploads/2025/12/CH_Rouffach-pole-8-9_2025.pdf",
+        "archive": "https://web.archive.org/web/20261219051430id_/https://www.ch-rouffach.fr/wp-content/uploads/2025/12/CH_Rouffach-pole-8-9_2025.pdf",
+        "sha256": "5d8a18b712bc5750c2839738d8cb719396bee43d7a487e2478d6e89f824e973a",
+        "file": "ch-rouffach-pole-8-9-2025.pdf",
+    },
+    "ch-rouffach-secteur-g10": {
+        "name": "Page « CM Roggenberg Altkirch 10 », site du CH de Rouffach, décembre 2026",
+        "title": "CH de Rouffach, secteur G10",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-rouffach.fr/cm-roggenberg-altkirch-10/",
+        "archive": "https://web.archive.org/web/20261219051433id_/https://www.ch-rouffach.fr/cm-roggenberg-altkirch-10/",
+        "pinned": "archive",
+        "sha256": "8b66df8524f345b8422f7cf5c59cbfc9191588e618832934b0d31438f32902d6",
+        "file": "ch-rouffach-secteur-g10-2026.html",
     },
 }
 
