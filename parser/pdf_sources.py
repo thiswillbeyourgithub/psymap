@@ -11,7 +11,7 @@ being reviewed. Each one is parsed by its own module:
 - "chgm-cmp": marchant_parser.py (Toulouse, Haute-Garonne);
 - "epsan-secteurs", "erstein-ppac", "erstein-pemss", "erstein-ppea",
   "hus-psy-adulte", "hus-psy-enfant": transcribed_cmps.py (Bas-Rhin, web pages);
-- "passerelles83-adulte": transcribed_cmps.py (Var).
+- "passerelles83-adulte", "passerelles83-enfant": transcribed_cmps.py (Var).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -147,6 +147,17 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "archive": "https://web.archive.org/web/20261219033622id_/https://www.passerelles83.fr/wp-content/uploads/2023/08/CARTOGRAPHIEetREPERTOIRE-Adulte-GCSMSPASSERELLES83-V6.pdf",
         "sha256": "c326d046b4b4decc56c2cff53c4009cc1e541f17226c6b019ad4e09b45e6b3e8",
         "file": "passerelles83-adulte-2023.pdf",
+    },
+    # Its child and adolescent counterpart: the CMPs of the CHITS and CHHG
+    # child sectors (83I01-83I03), pages 29-31.
+    "passerelles83-enfant": {
+        "name": "« Cartographie et répertoire, secteur enfant-adolescent » (V1), GCSMS Passerelles 83, août 2023",
+        "title": "Répertoire enfant-adolescent Passerelles 83",
+        "edition": "août 2023",
+        "url": "https://www.passerelles83.fr/wp-content/uploads/2023/08/CARTOGRAPHIEetREPERTOIRE-EnfAdo-GCSMSPASSERELLES83-V1.pdf",
+        "archive": "https://web.archive.org/web/20261219034247id_/https://www.passerelles83.fr/wp-content/uploads/2023/08/CARTOGRAPHIEetREPERTOIRE-EnfAdo-GCSMSPASSERELLES83-V1.pdf",
+        "sha256": "1d3ee953cfcf14bb32fea28de317ecfb0c286b552525a2df25d01acfa9fcb6bc",
+        "file": "passerelles83-enfant-2023.pdf",
     },
 }
 
