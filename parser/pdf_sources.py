@@ -61,6 +61,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-lm-cmp-arthur-rimbaud": transcribed_cmps.py (Nord, web page).
 - "epsm-somme-cmp-vivier": transcribed_cmps.py (Somme, web page).
 - "chu-dijon-cmp-beauregard": transcribed_cmps.py (Côte-d'Or, web page).
+- "epsm71-annuaire": transcribed_cmps.py (Saône-et-Loire, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1598,6 +1599,19 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "6b7eab53011701dd15e9765e3061189dc7077599308cf9ec5c6fd73d1286e541",
         "file": "chu-dijon-cmp-beauregard-2026.html",
+    },
+    # Saône-et-Loire: the EPSM 71 directory gives the CATTP and the day hospital of
+    # Montceau for 71G03 (its CMP brochure is an image); no sector named. The site
+    # blocks Save Page Now, so the July 2026 Wayback capture is pinned. Web page.
+    "epsm71-annuaire": {
+        "name": "« Annuaire des établissements », site de l'EPSM de Saône-et-Loire, juillet 2026",
+        "title": "EPSM 71, annuaire des établissements",
+        "edition": "juillet 2026",
+        "url": "https://www.epsm71.fr/annuaire-etablissements/",
+        "archive": "https://web.archive.org/web/20260717024437id_/https://www.epsm71.fr/annuaire-etablissements/",
+        "pinned": "archive",
+        "sha256": "c0f88484bf90a48810b0a87b86c47b530cefd248d622a7c10f1e4da97d1ec091",
+        "file": "epsm71-annuaire-2026.html",
     },
 }
 
