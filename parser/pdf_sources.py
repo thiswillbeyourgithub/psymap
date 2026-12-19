@@ -70,6 +70,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-mont-de-marsan-secteur-landes-sud": transcribed_cmps.py (Landes, web page, capture of a removed page).
 - "arseaa-cmp-31i03": transcribed_cmps.py (Haute-Garonne, web page).
 - "chgm-livret-enfants": transcribed_cmps.py (Haute-Garonne, PDF).
+- "chu-toulouse-cmp-enfants": transcribed_cmps.py (Haute-Garonne, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1734,6 +1735,20 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "73c89249658d52cb3c368710eeac97b1bd905a0e642143a35801d1904901b775",
         "file": "chgm-livret-enfants-2025.pdf",
+    },
+    # Haute-Garonne, CHU de Toulouse, page « Consultations et soins ambulatoires
+    # psychiatriques de proximité pour enfants et adolescent·es (CMP) » : les 5 CMP
+    # du secteur enfants 31I01 (le service couvre le secteur 1 : une partie de
+    # Toulouse et le nord du département). Web page.
+    "chu-toulouse-cmp-enfants": {
+        "name": "CHU de Toulouse",
+        "title": "Consultations et soins ambulatoires psychiatriques de proximité pour enfants et adolescent·es (CMP)",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-toulouse.fr/consultations-et-soins-ambulatoires-psychiatriques-de-proximite-pour-enfants-et",
+        "archive": "https://web.archive.org/web/20261219185137id_/https://www.chu-toulouse.fr/consultations-et-soins-ambulatoires-psychiatriques-de-proximite-pour-enfants-et",
+        "pinned": "archive",
+        "sha256": "128bf5f767ee3d01166e230c7d507fd8a101ab78a1d0d7c4e60673dd725d6134",
+        "file": "chu-toulouse-cmp-enfants-2026.html",
     },
 }
 

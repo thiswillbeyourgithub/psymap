@@ -5,6 +5,7 @@ typo, a row of another page or a copy replaced without review fails here.
 """
 
 import collections
+import re
 import sys
 from pathlib import Path
 
@@ -18,6 +19,9 @@ from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
 from transcribed_cmps import page_text, read_transcribed_rows  # noqa: E402
 
 ROWS = read_transcribed_rows()
+# "+33 (0)5 61 77 78 46" normalizes to "33 0 5 61 77 78 46": read it as the
+# national "05 61 77 78 46" the rows use.
+_INTERNATIONAL = re.compile(r"(?<= )33 (?:0 )?([1-9])(?=(?: \d\d){4} )")
 PAGES = sorted({(key, c.page) for key, c in ROWS})
 
 
@@ -36,7 +40,7 @@ def test_rows_are_on_their_page(key: str, page: int) -> None:
     raw = fitz.open(path)[page - 1].get_text() if page else page_text(path.read_text(encoding="utf-8"))
     # Padded with spaces so a match is always whole words ("1, rue" must
     # not match "11, rue").
-    text = f" {norm(raw)} "
+    text = _INTERNATIONAL.sub(r"0\1", f" {norm(raw)} ")
     rows = [c for k, c in ROWS if (k, c.page) == (key, page)]
     missing = [(c.code, what) for c in rows for what in [c.address, *c.phones] if f" {norm(what)} " not in text]
     assert not missing
