@@ -83,6 +83,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-ravenel-*": transcribed_cmps.py (Vosges, web pages of epsytera.fr).
 - "ahb-cmpea-*": same (Côtes-d'Armor, web pages).
 - "chsm-le-puy-ou-consulter": same (Haute-Loire, a web page).
+- "sante-fr-marseille-cmp-la-viste-13g15", "sante-fr-cherbourg-cattp-la-glacerie-50g01": transcribed_cmps.py (Bouches-du-Rhône, Manche, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2230,6 +2231,27 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "9e3c14d9171a3b840b7a28e4b7f38f95416bae3654193d9b71a183d5b66518fe",
         "file": "chsm-le-puy-ou-consulter-2025.html",
+    },
+    # Santé.fr (ROR) pages with the sector code in their title: Marseille 13G15 and Cherbourg 50G01.
+    "sante-fr-marseille-cmp-la-viste-13g15": {
+        "name": "Fiche « CMP La Viste secteur 13g15 » du CHS Édouard Toulouse, Santé.fr, août 2026",
+        "title": "Santé.fr, CMP La Viste (13G15)",
+        "edition": "août 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-de-la-viste-chs-edouard-toulouse/cmp-la-viste-secteur-13g15",
+        "archive": "https://web.archive.org/web/20260811200545id_/https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-de-la-viste-chs-edouard-toulouse/cmp-la-viste-secteur-13g15",
+        "pinned": "archive",
+        "sha256": "7312d574866b350bb830be8f16d3698d109eee6e3a1bab960972fdbb8600d697",
+        "file": "sante-fr-marseille-cmp-la-viste-13g15-2026.html",
+    },
+    "sante-fr-cherbourg-cattp-la-glacerie-50g01": {
+        "name": "Fiche « CATTP La Glacerie 50g01 FBS » de la Fondation Bon Sauveur de la Manche, Santé.fr, juillet 2026",
+        "title": "Santé.fr, CATTP La Glacerie (50G01)",
+        "edition": "juillet 2026",
+        "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/cherbourg-en-cotentin/cattp-la-glacerie-50g01-fbs",
+        "archive": "https://web.archive.org/web/20260711122844id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/cherbourg-en-cotentin/cattp-la-glacerie-50g01-fbs",
+        "pinned": "archive",
+        "sha256": "91f1f65e4998c72456663e390427262f6d6e83ba8baf40501dc2e7be56747bdf",
+        "file": "sante-fr-cherbourg-cattp-la-glacerie-50g01-2026.html",
     },
 }
 
