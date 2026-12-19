@@ -602,3 +602,81 @@ code,structure,url,note
 79G02,,,"Cherché : le site du CH de Niort ne liste pas ses CMP (seul un site tiers, santementale79.fr, le fait)."
 79G03,,,"Cherché : le site du CH de Niort ne liste pas ses CMP (seul un site tiers, santementale79.fr, le fait)."
 79I01,,,"Cherché : le site du CH de Niort ne liste pas ses CMP (seul un site tiers, santementale79.fr, le fait)."
+03G01,,https://www.ch-moulins-yzeure.fr/specialite/cmp-adulte-moulins/,CMP adulte de Moulins (CH Moulins-Yzeure).
+03G02,,https://www.ch-moulins-yzeure.fr/specialite/cmp-adulte-moulins/,CMP adulte de Moulins (CH Moulins-Yzeure).
+03G03,,https://www.ch-vichy.fr/services/psychiatrie/,Psychiatrie du CH de Vichy (CMP Vichy Est et Ouest).
+03G04,,https://www.ch-vichy.fr/services/psychiatrie/,Psychiatrie du CH de Vichy (CMP Vichy Est et Ouest).
+03G05,,https://www.ch-montlucon.fr/les-sites/,Sites du CH de Montluçon (CMP adultes et enfants).
+03G06,,https://www.ch-montlucon.fr/les-sites/,Sites du CH de Montluçon (CMP adultes et enfants).
+03I01,,https://www.ch-moulins-yzeure.fr/specialite/cmp-enfants-et-adolescents/,CMP enfants et adolescents du CH Moulins-Yzeure.
+03I03,,https://www.ch-montlucon.fr/les-sites/,Sites du CH de Montluçon (CMP adultes et enfants).
+06G04,,https://www.ch-antibes.fr/fr/Services/5/7,Psychiatrie du CH d'Antibes (CMP adultes et enfants).
+06G05,,https://www.ch-antibes.fr/fr/Services/5/7,Psychiatrie du CH d'Antibes (CMP adultes et enfants).
+06I02,,https://www.ch-antibes.fr/fr/Services/5/7,Psychiatrie du CH d'Antibes (CMP adultes et enfants).
+09G01,,https://www.ght09.fr/cmp-adultes-saint-girons-chac/,CMP adultes de Saint-Girons (GHT de l'Ariège).
+09G02,,https://www.ght09.fr/cmp-adultes-saint-girons-chac/,CMP adultes de Saint-Girons (GHT de l'Ariège).
+13G26,,https://www.ch-arles.fr/images/documents/patients-visiteurs/consultations-publiques.pdf,"Liste des consultations publiques du CH d'Arles (CMP adultes et enfants, PDF)."
+13G27,,https://www.ch-arles.fr/images/documents/patients-visiteurs/consultations-publiques.pdf,"Liste des consultations publiques du CH d'Arles (CMP adultes et enfants, PDF)."
+13I11,,https://www.ch-arles.fr/images/documents/patients-visiteurs/consultations-publiques.pdf,"Liste des consultations publiques du CH d'Arles (CMP adultes et enfants, PDF)."
+15G01,,https://www.ch-aurillac.fr/psychiatrie-2/,Structures de psychiatrie du CH d'Aurillac.
+15G02,,https://www.ch-aurillac.fr/psychiatrie-2/,Structures de psychiatrie du CH d'Aurillac.
+15I01,,https://www.ch-aurillac.fr/service/service-de-psychiatrie-de-lenfant-et-de-ladolescent/,"Psychiatrie de l'enfant du CH d'Aurillac (CMP Aurillac, Mauriac, Saint-Flour, Maurs)."
+17G05,,https://www.ch-jonzac.fr/nos-poles/pole-de-psychiatrie-adulte,Pôle de psychiatrie adulte du CH de Jonzac (sans liste de CMP).
+17G06,,https://www.ch-jonzac.fr/nos-poles/pole-de-psychiatrie-adulte,Pôle de psychiatrie adulte du CH de Jonzac (sans liste de CMP).
+17G07,,https://www.ch-jonzac.fr/nos-poles/pole-de-psychiatrie-adulte,Pôle de psychiatrie adulte du CH de Jonzac (sans liste de CMP).
+17I02,,https://www.ch-jonzac.fr/pedopsychiatrie,Pédopsychiatrie du CH de Jonzac.
+23G01,,https://www.ch-st-vaury.fr/pole-inter-etablissement-de-psychiatrie-generale-adulte/,Pôle de psychiatrie adulte du CH La Valette (centres de proximité).
+23G02,,https://www.ch-st-vaury.fr/pole-inter-etablissement-de-psychiatrie-generale-adulte/,Pôle de psychiatrie adulte du CH La Valette (centres de proximité).
+23I01,,https://www.ch-st-vaury.fr/pole-de-psychiatrie-infanto-juvenile/view/all/,"Pôle infanto-juvénile du CH La Valette (CMP Aubusson, Guéret, La Souterraine)."
+25G06,,https://www.ahbfc.fr/psychiatrie.html,Psychiatrie de l'AHBFC (sans liste de CMP).
+25G07,,https://www.ahbfc.fr/psychiatrie.html,Psychiatrie de l'AHBFC (sans liste de CMP).
+28G04,,https://www.ch-dreux.fr/Psychiatrie-adulte/5/13/38,Psychiatrie adulte du CH de Dreux.
+28G05,,https://www.ch-dreux.fr/Psychiatrie-adulte/5/13/38,Psychiatrie adulte du CH de Dreux.
+28I03,,https://www.ch-dreux.fr/Psychiatrie-infanto-juvenile/5/13/75,Psychiatrie infanto-juvénile du CH de Dreux.
+2BG01,,https://www.ch-bastia.fr/pole/geriatrie/centres-medico-psychologiques-pour-adultes/,CMP adultes du CH de Bastia.
+2BG02,,https://www.ch-bastia.fr/pole/geriatrie/centres-medico-psychologiques-pour-adultes/,CMP adultes du CH de Bastia.
+2BI01,,https://www.ch-bastia.fr/pole/geriatrie/centres-medico-psychologiques-pour-enfants-et-adolescents/,CMP enfants et adolescents du CH de Bastia.
+30G01,,https://www.chu-nimes.fr/pole-psychiatries-0,Pôle psychiatries du CHU de Nîmes.
+30G02,,https://www.chu-nimes.fr/pole-psychiatries-0,Pôle psychiatries du CHU de Nîmes.
+30G03,,https://www.ch-ales.fr/psychiatrie-adulte/,Psychiatrie adulte du CH d'Alès (CMP).
+30G04,,https://www.ch-ales.fr/psychiatrie-adulte/,Psychiatrie adulte du CH d'Alès (CMP).
+30I02,,https://www.ch-ales.fr/psychiatrie-enfant-et-adolescent/,Psychiatrie de l'enfant et de l'adolescent du CH d'Alès.
+30I03,,https://www.chu-nimes.fr/pole-psychiatries-0,Pôle psychiatries du CHU de Nîmes.
+33G16,,https://www.ch-libourne.fr/offres-de-soins/nos-services-medicaux/psychiatrie-adulte/,Psychiatrie adulte du CH de Libourne (CMP).
+33G17,,https://www.ch-libourne.fr/offres-de-soins/nos-services-medicaux/psychiatrie-adulte/,Psychiatrie adulte du CH de Libourne (CMP).
+33I07,,https://www.ch-libourne.fr/offres-de-soins/nos-services-medicaux/pedopsychiatrie/,Pédopsychiatrie du CH de Libourne.
+35G01,,https://www.gh-re.fr/cmp-st-malo/5/43/156,CMP adultes de Saint-Malo (GH Rance Émeraude).
+35G02,,https://www.gh-re.fr/cmp-st-malo/5/43/156,CMP adultes de Saint-Malo (GH Rance Émeraude).
+35I01,,https://www.gh-re.fr/CMPEA/5/43/31,CMPEA du GH Rance Émeraude.
+42G03,,https://www.ch-forez.fr/patient-visiteur/nos-poles-et-services/pole-psychiatrie/psychiatrie-adulte.html,Psychiatrie adulte du CH du Forez (CMP).
+42G04,,https://www.ch-forez.fr/patient-visiteur/nos-poles-et-services/pole-psychiatrie/psychiatrie-adulte.html,Psychiatrie adulte du CH du Forez (CMP).
+42I02,,https://www.ch-forez.fr/patient-visiteur/nos-poles-et-services/pole-mere-enfant/psychiatrie-enfant-cattp-cmp-ctp/,Psychiatrie de l'enfant du CH du Forez (CMP Montbrison et Feurs).
+46G01,,https://www.institut-camille-miret.fr/centres-medico-psychologiques-cmp/,CMP de l'Institut Camille Miret (adultes et enfants).
+46G02,,https://www.institut-camille-miret.fr/centres-medico-psychologiques-cmp/,CMP de l'Institut Camille Miret (adultes et enfants).
+46I01,,https://www.institut-camille-miret.fr/centres-medico-psychologiques-cmp/,CMP de l'Institut Camille Miret (adultes et enfants).
+49G08,,https://www.ch-cholet.fr/pole-sante-mentale-adulte,Pôle santé mentale adulte du CH de Cholet (CMP).
+49G09,,https://www.ch-cholet.fr/pole-sante-mentale-adulte,Pôle santé mentale adulte du CH de Cholet (CMP).
+50G06,,https://www.ch-estran.fr/8-2/loffre-de-soins/sante-mentale-adultes/,Santé mentale adultes du CH de l'Estran (CMP).
+50G07,,https://www.ch-estran.fr/8-2/loffre-de-soins/sante-mentale-adultes/,Santé mentale adultes du CH de l'Estran (CMP).
+50I03,,https://www.ch-estran.fr/8-2/loffre-de-soins/sante-mentale-enfant-et-adolescent/,Santé mentale enfant et adolescent du CH de l'Estran.
+59G27,,https://www.ch-douai.fr/service/cmp-cattp/,CMP adultes du CH de Douai.
+59G28,,https://www.ch-douai.fr/service/cmp-cattp/,CMP adultes du CH de Douai.
+59G33,,https://www.ch-denain.fr/app/uploads/2022/06/13294.pdf,"Plaquette du CMP adultes du CH de Denain (secteur 59G34, PDF)."
+59G34,,https://www.ch-denain.fr/app/uploads/2022/06/13294.pdf,"Plaquette du CMP adultes du CH de Denain (secteur 59G34, PDF)."
+59G35,,https://www.ch-cambrai.fr/rubrique-57.html,Consultations adultes et CMP du CH de Cambrai.
+59G36,,https://www.ch-cambrai.fr/rubrique-57.html,Consultations adultes et CMP du CH de Cambrai.
+59G37,,https://www.ch-cambrai.fr/rubrique-57.html,Consultations adultes et CMP du CH de Cambrai.
+59I08,,https://www.ch-douai.fr/service/pedopsychiatrie/,Pédopsychiatrie du CH de Douai (4 CMP).
+59I10,,https://www.ch-denain.fr/specialite/role-et-missions-des-cmp/,CMP enfants du CH de Denain.
+62G01,,https://www.ch-calais.fr/pole-sante-mentale-et-addictologie/cmp-adultes/,CMP adultes du CH de Calais.
+62G02,,https://www.ch-calais.fr/pole-sante-mentale-et-addictologie/cmp-adultes/,CMP adultes du CH de Calais.
+62I01,,https://www.ch-calais.fr/pole-sante-mentale-et-addictologie/cmp-adolescents/,CMP adolescents du CH de Calais.
+74G01,,https://www.ch-annecygenevois.fr/liste-des-services/psychiatrie-adulte/,Psychiatrie adulte du CH Annecy Genevois (CMP).
+74G02,,https://www.ch-annecygenevois.fr/liste-des-services/psychiatrie-adulte/,Psychiatrie adulte du CH Annecy Genevois (CMP).
+74G03,,https://www.ch-annecygenevois.fr/liste-des-services/psychiatrie-adulte/,Psychiatrie adulte du CH Annecy Genevois (CMP).
+76G11,,https://ght-caux-maritime.fr/offre-de-soins/sante-mentale/psychiatrie-adulte-secteur-11/,Psychiatrie adulte du CH de Dieppe (GHT Caux-Maritime).
+76G12,,https://ght-caux-maritime.fr/offre-de-soins/sante-mentale/psychiatrie-adulte-secteur-11/,Psychiatrie adulte du CH de Dieppe (GHT Caux-Maritime).
+76I04,,https://ght-caux-maritime.fr/offre-de-soins/sante-mentale/psychiatrie-enfant-adolescent/,Psychiatrie de l'enfant du CH de Dieppe (GHT Caux-Maritime).
+80G06,,https://www.ch-abbeville.fr/notre-organisation/,Organisation du CH d'Abbeville (pôle de psychiatrie).
+80G07,,https://www.ch-abbeville.fr/notre-organisation/,Organisation du CH d'Abbeville (pôle de psychiatrie).
+80I04,,https://www.ch-abbeville.fr/psychiatrie-infanto-juvenile/,Psychiatrie infanto-juvénile du CH d'Abbeville (2 CMP).
