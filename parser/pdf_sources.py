@@ -53,6 +53,8 @@ being reviewed. Each one is parsed by its own module:
 - "ahbfc-annuaire-sante-mentale": same (Haute-Saône, a web page).
 - "ahbfc-annuaire-aire-urbaine": same (Haute-Saône, a web page).
 - "henri-ey-offre-2024": transcribed_cmps.py (Eure-et-Loir).
+- "chu-nice-psychiatrie-consultation": transcribed_cmps.py (Alpes-Maritimes,
+  web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1506,6 +1508,18 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "a4bf66fc4ff8bb2879e875f74a05e8f393d1302a56574b96d4983fa0931f721f",
         "file": "ch-henri-ey-offre-de-soins-2024.pdf",
+    },
+    # Alpes-Maritimes: the adult CMP of the CHU de Nice (06G07, its only
+    # adult sector; the page does not name it), web page.
+    "chu-nice-psychiatrie-consultation": {
+        "name": "« Psychiatrie : consultations », site du CHU de Nice, décembre 2026",
+        "title": "CHU de Nice, consultations de psychiatrie",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-nice.fr/offre-de-soins/sante-mentale-addictologie-sante-publique-medecine-legale/psychiatrie/psychiatrie-consultation/",
+        "archive": "https://web.archive.org/web/20261219141804id_/https://www.chu-nice.fr/offre-de-soins/sante-mentale-addictologie-sante-publique-medecine-legale/psychiatrie/psychiatrie-consultation/",
+        "pinned": "archive",
+        "sha256": "e291f2e1f5ce9a4a8077fe59df5c5dd71cad1db960cb5dc9a79d55151adc805f",
+        "file": "chu-nice-psychiatrie-consultation-2026.html",
     },
 }
 
