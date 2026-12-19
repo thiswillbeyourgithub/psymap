@@ -18,6 +18,8 @@ being reviewed. Each one is parsed by its own module:
   transcribed_cmps.py (Morbihan).
 - "ch-charcot-adulte", "ch-charcot-enfant": transcribed_cmps.py (Morbihan,
   web pages).
+- "ahb-cmp-pontivy", "ahb-cmp-gourin": transcribed_cmps.py (Morbihan, web
+  pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -249,6 +251,28 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "17399b3a334c31f77c79a3a3d92bdbd82779d0d0066ceaef2fb299233564a4fd",
         "file": "ch-charcot-enfant-2026.html",
+    },
+    # Captures made in 2026 are stored gzipped by the Wayback Machine (the
+    # build cannot read them): older plain captures are pinned instead.
+    "ahb-cmp-pontivy": {
+        "name": "« Centre médico-psychologique Pontivy », site de l'Association hospitalière de Bretagne, avril 2024",
+        "title": "AHB, CMP de Pontivy",
+        "edition": "avril 2024",
+        "url": "https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-adultes/centre-medico-psychologique-pontivy/",
+        "archive": "https://web.archive.org/web/20240424101212id_/https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-adultes/centre-medico-psychologique-pontivy/",
+        "pinned": "archive",
+        "sha256": "c18c8b909857cc09a7413b47d6959d62319da08f20f0351311b07f044ee54c7f",
+        "file": "ahb-cmp-pontivy-2024.html",
+    },
+    "ahb-cmp-gourin": {
+        "name": "« Centre médico-psychologique Gourin », site de l'Association hospitalière de Bretagne, octobre 2025",
+        "title": "AHB, CMP de Gourin",
+        "edition": "octobre 2025",
+        "url": "https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-adultes/centre-medico-psychologique-gourin/",
+        "archive": "https://web.archive.org/web/20251028045857id_/https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-adultes/centre-medico-psychologique-gourin/",
+        "pinned": "archive",
+        "sha256": "3874df34506f1cd799eb1036cd966596054a992ba93e892a966a9bed2895acce",
+        "file": "ahb-cmp-gourin-2025.html",
     },
 }
 
