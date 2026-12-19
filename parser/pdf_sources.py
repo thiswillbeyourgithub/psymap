@@ -34,6 +34,7 @@ being reviewed. Each one is parsed by its own module:
 - "chu-clermont-*", "sante-fr-ambert-cmp-63g02": same (Puy-de-Dôme, web pages).
 - "fsjd-*", "ahb-plaquette-cmp", "bon-sauveur-cmp-*": same (Côtes-d'Armor, a web page and leaflets).
 - "epsm-marne-*": same (Marne, web pages).
+- "ch-montfavet-offre-adulte": same (Vaucluse, a web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1040,6 +1041,21 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "archive": "https://web.archive.org/web/20230609104411id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Saint-Quay_CMP_Plaquette.pdf",
         "sha256": "3d33fa4aa8c56b18ec1912f760cac90a10678f299bdd9e4f736a21000c2c3390",
         "file": "bon-sauveur-cmp-saint-quay-2020.pdf",
+    },
+    # Vaucluse, CH de Montfavet. The page lists the CMPs by town and pôle,
+    # with no sector: Carpentras is in 84G01, Orange in 84G02, Sorgues in
+    # 84G03, L'Isle-sur-la-Sorgue in 84G05, Cavaillon and Apt in 84G06 on
+    # the ANAP map. The Avignon CMPs are left out (Avignon is split between
+    # 84G03, 84G04 and 84G05).
+    "ch-montfavet-offre-adulte": {
+        "name": "Page « L'offre de soins adulte », site du CH de Montfavet, décembre 2026",
+        "title": "CH de Montfavet, offre de soins adulte",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-montfavet.fr/nos-activites/loffre-de-soins-adulte/",
+        "archive": "https://web.archive.org/web/20261219060804id_/https://www.ch-montfavet.fr/nos-activites/loffre-de-soins-adulte/",
+        "pinned": "archive",
+        "sha256": "90c6da8b10dec753d7ad95f5c12e1f09696fe84587c24735bad6136ab4fce39a",
+        "file": "ch-montfavet-offre-adulte-2026.html",
     },
 }
 

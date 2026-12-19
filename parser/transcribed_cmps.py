@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import csv
 import html.parser
+import re
 from pathlib import Path
 
 from hdf_parser import Cmp
@@ -117,13 +118,21 @@ class _Text(html.parser.HTMLParser):
             self.parts.append(data)
 
 
+# A chunk that is only a form label ("Adresse : ", "C.P. : "), dropped so the
+# fields it introduces read as one contiguous address.
+_LABEL = re.compile(r"\s*[^\W\d][\w. ]{0,20}:\s*")
+
+
 def page_text(html_text: str) -> str:
     """
-    The visible text of a web page, one chunk per line.
+    The visible text of a web page, one chunk per line, without the chunks
+    that are only form labels.
 
     >>> page_text("<p>CMP<br>24, rue de la Laine - 67160 <b>WISSEMBOURG</b></p><script>x=1</script>")
     'CMP\\n24, rue de la Laine - 67160 \\nWISSEMBOURG'
+    >>> page_text("<p><strong>Adresse : </strong>32 rond point<br><strong>C.P. : </strong>84200<br><strong>Ville : </strong>CARPENTRAS</p>")
+    '32 rond point\\n84200\\nCARPENTRAS'
     """
     parser = _Text()
     parser.feed(html_text)
-    return "\n".join(p for p in parser.parts if p.strip())
+    return "\n".join(p for p in parser.parts if p.strip() and not _LABEL.fullmatch(p))
