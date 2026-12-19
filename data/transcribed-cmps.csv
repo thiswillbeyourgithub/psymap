@@ -268,3 +268,9 @@ henri-ey-offre-2024,13,28G06,Centre médico-psychologique de Chartres,"1 rue Gab
 henri-ey-offre-2024,15,28G01,Hôpital de jour « La parenthèse »,"Villa du Parc II, 1c rue de la République, 28110 Lucé",02 37 91 51 87,HDJ commun aux secteurs 28G01; 28G02 et 28G06.
 henri-ey-offre-2024,15,28G06,Hôpital de jour « La parenthèse »,"Villa du Parc II, 1c rue de la République, 28110 Lucé",02 37 91 51 87,HDJ commun aux secteurs 28G01; 28G02 et 28G06.
 chu-nice-psychiatrie-consultation,0,06G07,Centre thérapeutique La Madeleine (CMP),"35 boulevard de La Madeleine, 06200 Nice",04 92 03 20 60,Seul CMP adultes du CHU de Nice ; la page ne cite pas le secteur.
+ghre-cmp-adultes,0,35G01,CMP Saint-Malo,"78 bd du Rosais, 35400 Saint-Malo",02 99 21 29 22,Commun à 35G01 et 35G02 (communes des deux secteurs).
+ghre-cmp-adultes,0,35G02,CMP Saint-Malo,"78 bd du Rosais, 35400 Saint-Malo",02 99 21 29 22,Commun à 35G01 et 35G02 (communes des deux secteurs).
+ghre-cmp-adultes,0,35G01,CMP Dinard,"48 Rue de la Gare, 35800 Dinard",02 99 21 28 04,
+ghre-cmp-adultes,0,35G01,CMP Combourg,"2 allée des chataigniers, 35270 Combourg",02 99 21 29 89,
+ghre-cmp-adultes,0,35G02,CMP Dol-de-Bretagne,"16 Rue Pierre Semart, 35120 Dol-de-Bretagne",02 99 21 28 10,
+ghre-cmpea,0,35I01,CMPEA de Saint-Malo,7 rue de la Marne à Saint-Malo,02 99 21 27 42 / 02 99 21 29 26,

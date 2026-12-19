@@ -55,6 +55,8 @@ being reviewed. Each one is parsed by its own module:
 - "henri-ey-offre-2024": transcribed_cmps.py (Eure-et-Loir).
 - "chu-nice-psychiatrie-consultation": transcribed_cmps.py (Alpes-Maritimes,
   web page).
+- "ghre-cmp-adultes", "ghre-cmpea": transcribed_cmps.py (Ille-et-Vilaine,
+  web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1520,6 +1522,29 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "e291f2e1f5ce9a4a8077fe59df5c5dd71cad1db960cb5dc9a79d55151adc805f",
         "file": "chu-nice-psychiatrie-consultation-2026.html",
+    },
+    # Ille-et-Vilaine: the CMPs of the GH Rance Émeraude (Saint-Malo), web
+    # pages. The adult page lists the communes of each CMP: Dinard and Combourg
+    # are in 35G01, Dol-de-Bretagne in 35G02, Saint-Malo serves both.
+    "ghre-cmp-adultes": {
+        "name": "« CMP adultes », site du GH Rance Émeraude, décembre 2026",
+        "title": "GH Rance Émeraude, CMP adultes",
+        "edition": "décembre 2026",
+        "url": "https://www.gh-re.fr/cmp-st-malo/5/43/156",
+        "archive": "https://web.archive.org/web/20261219142126id_/https://www.gh-re.fr/cmp-st-malo/5/43/156",
+        "pinned": "archive",
+        "sha256": "615f72dc6e71e539aeacf8d7766e40bc8afd6f478f5af1a05bafb065b603f49a",
+        "file": "ghre-cmp-adultes-2026.html",
+    },
+    "ghre-cmpea": {
+        "name": "« CMPEA », site du GH Rance Émeraude, décembre 2026",
+        "title": "GH Rance Émeraude, CMPEA",
+        "edition": "décembre 2026",
+        "url": "https://www.gh-re.fr/CMPEA/5/43/31",
+        "archive": "https://web.archive.org/web/20261219142150id_/https://www.gh-re.fr/CMPEA/5/43/31",
+        "pinned": "archive",
+        "sha256": "0611d29a5af8dba443be584228420366b1600d74547f9371d4d2886fac10c864",
+        "file": "ghre-cmpea-2026.html",
     },
 }
 
