@@ -134,7 +134,9 @@ def test_built_tiers(data: dict, france: dict) -> None:
     assert "unchecked" in tiers.values()
     assert "absent" not in tiers.values()
     # Every Paris arrondissement has its sectors and CMPs; the ANAP map
-    # alone, or Toulouse without the CMPs of its child sectors, has none.
+    # alone has none. In the 31, the communes of the child sector 31I03
+    # (ARSEAA page) are complete, the rest (31I01, 31I02 from FINESS) not.
     assert cov["75"]["complete"] == cov["75"]["communes"] == 20
-    assert cov["01"]["complete"] == cov["31"]["complete"] == 0
+    assert cov["01"]["complete"] == 0
+    assert 0 < cov["31"]["complete"] < cov["31"]["communes"]
     assert set(data["coverage"]) == {"75", "77", "78", "91", "92", "93", "94", "95", "60", "02"}

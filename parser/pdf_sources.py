@@ -68,6 +68,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-montpellier-psy-adulte-34g01": transcribed_cmps.py (Hérault, web page).
 - "ch-drome-vivarais-consultations": transcribed_cmps.py (Drôme, web page).
 - "ch-mont-de-marsan-secteur-landes-sud": transcribed_cmps.py (Landes, web page, capture of a removed page).
+- "arseaa-cmp-31i03": transcribed_cmps.py (Haute-Garonne, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1704,6 +1705,20 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "2344946c04808639ce992a457363b04523505703a788cc78bc2fd296aa690942",
         "file": "ch-mont-de-marsan-secteur-landes-sud-2024.html",
+    },
+    # Page « Centres Médico-Psychologiques - Aide Educative à Domicile » de l'ARSEAA
+    # (Pôle Guidance Infantile, secteur n°III de psychiatrie infanto-juvénile de la
+    # Haute-Garonne, 31I03 sur l'ANAP) : ses 9 CMP avec adresse et téléphone. FINESS
+    # n'en connaissait que les 4 hors de Toulouse. Web page.
+    "arseaa-cmp-31i03": {
+        "name": "ARSEAA, Pôle Guidance Infantile",
+        "title": "Centres Médico-Psychologiques - Aide Educative à Domicile",
+        "edition": "décembre 2026",
+        "url": "https://www.arseaa.org/etablissement/centres-medico-psychologiques-aide-educative-domicile",
+        "archive": "https://web.archive.org/web/20261219184422id_/https://www.arseaa.org/etablissement/centres-medico-psychologiques-aide-educative-domicile",
+        "pinned": "archive",
+        "sha256": "bd715e9d51cd4a0ea4f150ab6d2a9da38ef126acad95149d245a2144e5344a71",
+        "file": "arseaa-cmp-31i03-2026.html",
     },
 }
 
