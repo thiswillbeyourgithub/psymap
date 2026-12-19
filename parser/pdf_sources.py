@@ -39,6 +39,7 @@ being reviewed. Each one is parsed by its own module:
 - "chu-nantes-*": same (Loire-Atlantique, web pages).
 - "ch-perrens-cmp", "ch-cadillac-cmp-adultes": same (Gironde, web pages).
 - "ch-belair-*": same (Ardennes, web pages).
+- "ch-esquirol-consultations": same (Haute-Vienne, a web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1186,6 +1187,20 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "e2b00a9c2319258895a4cb9f66c48bfbd27a8354604333fb0fb3dff1d14fa7fc",
         "file": "ch-belair-heliotrope-vouziers-2026.html",
+    },
+    # Haute-Vienne, CH Esquirol. The page lists the adult CMPs by town
+    # ("bassin"), without sector: Magnac-Laval is in 87G02, Saint-Léonard-de-
+    # Noblat in 87G03, Saint-Junien in 87G05 on the ANAP map. The Limoges CMPs
+    # are left out (Limoges is split between the five sectors).
+    "ch-esquirol-consultations": {
+        "name": "Page « Consultations » (adultes), site du CH Esquirol, décembre 2026",
+        "title": "CH Esquirol, consultations adultes",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-esquirol-limoges.fr/offres-de-soin/consultation/?public=major",
+        "archive": "https://web.archive.org/web/20261219063033id_/https://www.ch-esquirol-limoges.fr/offres-de-soin/consultation/?public=major",
+        "pinned": "archive",
+        "sha256": "7e3941460ae51c3dd6814956b94dc6bf77619e9e2405df0fa06a6a1a0fb5fd39",
+        "file": "ch-esquirol-consultations-2026.html",
     },
 }
 
