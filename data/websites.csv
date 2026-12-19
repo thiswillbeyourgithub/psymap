@@ -680,3 +680,63 @@ code,structure,url,note
 80G06,,https://www.ch-abbeville.fr/notre-organisation/,Organisation du CH d'Abbeville (pôle de psychiatrie).
 80G07,,https://www.ch-abbeville.fr/notre-organisation/,Organisation du CH d'Abbeville (pôle de psychiatrie).
 80I04,,https://www.ch-abbeville.fr/psychiatrie-infanto-juvenile/,Psychiatrie infanto-juvénile du CH d'Abbeville (2 CMP).
+05G01,,https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte,Psychiatrie adulte du CH Buëch Durance (CMP).
+05I01,,https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-infanto-juvenile,Psychiatrie infanto-juvénile du CH Buëch Durance.
+06I04,,https://lenval.org/pedopsychiatrie/,Pédopsychiatrie de la Fondation Lenval (consultations par secteur de Nice).
+06I05,,https://lenval.org/pedopsychiatrie/,Pédopsychiatrie de la Fondation Lenval (consultations par secteur de Nice).
+08I01,,https://www.ch-belair.fr/pedopsychiatrie/,Pédopsychiatrie du CH Bélair.
+08I02,,https://www.ch-belair.fr/pedopsychiatrie/,Pédopsychiatrie du CH Bélair.
+27G05,,https://www.nh-navarre.fr/le-nouvel-hopital-de-navarre/connaitre-le-nouvel-hopital-de-navarre/trouver-un-etablissement/,"Page « Trouver un établissement » du Nouvel Hôpital de Navarre, qui gère les CMP de Bernay."
+27G06,,https://www.nh-navarre.fr/le-nouvel-hopital-de-navarre/connaitre-le-nouvel-hopital-de-navarre/trouver-un-etablissement/,"Page « Trouver un établissement » du Nouvel Hôpital de Navarre, qui gère les CMP de Vernon."
+27I01,,https://www.nh-navarre.fr/le-nouvel-hopital-de-navarre/connaitre-le-nouvel-hopital-de-navarre/trouver-un-etablissement/,"Page « Trouver un établissement » du Nouvel Hôpital de Navarre, qui gère les CMP de Bernay."
+27I03,,https://www.nh-navarre.fr/le-nouvel-hopital-de-navarre/connaitre-le-nouvel-hopital-de-navarre/trouver-un-etablissement/,"Page « Trouver un établissement » du Nouvel Hôpital de Navarre, qui gère les CMP de Vernon."
+2AG01,,https://ch-castelluccio.fr/services/psychiatrie-adulte,Psychiatrie adulte du CH de Castelluccio (CMP).
+2AG02,,https://ch-castelluccio.fr/services/psychiatrie-adulte,Psychiatrie adulte du CH de Castelluccio (CMP).
+31G07,,https://www.chu-toulouse.fr/soins-psychiatriques-ambulatoires-cmp-adultes,CMP adultes du CHU de Toulouse.
+31I01,,https://www.chu-toulouse.fr/-psychiatrie-de-l-enfant-et-de-l-adolescent-,Psychiatrie de l'enfant et de l'adolescent du CHU de Toulouse.
+33I05,,https://www.ch-cadillac.fr/petite-enfance-et-adolescence/cmp,CMP enfants du CH de Cadillac.
+33I06,,https://www.ch-cadillac.fr/petite-enfance-et-adolescence/cmp,CMP enfants du CH de Cadillac.
+34G08,,https://ch-bassindethau.fr/structures-de-psychiatrie/,Structures de psychiatrie des Hôpitaux du Bassin de Thau.
+34I03,,https://ch-bassindethau.fr/structures-de-psychiatrie/,Structures de psychiatrie des Hôpitaux du Bassin de Thau.
+36G01,,https://www.ch-chateauroux-leblanc.fr/offresoinsch/15/psychiatrie-adulte,Psychiatrie adulte du CH Châteauroux-Le Blanc (CMP de Châteauroux et antennes).
+36G02,,https://www.ch-chateauroux-leblanc.fr/offresoinsch/15/psychiatrie-adulte,Psychiatrie adulte du CH Châteauroux-Le Blanc (CMP de Châteauroux et antennes).
+37G05,,https://www.ch-chinon.fr/sites-exterieurs-de-psychotherapie-adulte.html,Sites extérieurs de psychiatrie adulte du CH du Chinonais.
+37G07,,https://www.ch-amboise-chateaurenault.fr/4729-psychiatrie-adultes.htm,Psychiatrie adultes du CH d'Amboise Château-Renault.
+37I03,,https://www.ch-chinon.fr/sites-exterieurs-de-pedopsychiatrie.html,Sites extérieurs de pédopsychiatrie du CH du Chinonais.
+39I01,,https://www.chsjura.fr/usagers/ou-consulter/,Page « Où consulter » du CHS du Jura (recherche du secteur par code postal).
+39I02,,https://www.chsjura.fr/usagers/ou-consulter/,Page « Où consulter » du CHS du Jura (recherche du secteur par code postal).
+40G04,,https://www.ch-dax.fr/l-offre-de-soins/les-consultations/psychiatrie-adulte,"Psychiatrie adulte du CH de Dax (centre de santé mentale, CMP)."
+41G02,,https://ch-blois.com/services/psychiatrie-generale,Psychiatrie générale du CH de Blois (CMP).
+41G03,,https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/psychiatrie-ambulatoire/,Psychiatrie ambulatoire du CH de Romorantin (CMP adultes et enfants).
+41I02,,https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/psychiatrie-ambulatoire/,Psychiatrie ambulatoire du CH de Romorantin (CMP adultes et enfants).
+44I01,,https://www.chu-nantes.fr/pedopsychiatrie,Pédopsychiatrie du CHU de Nantes (CMP).
+44I02,,https://www.chu-nantes.fr/pedopsychiatrie,Pédopsychiatrie du CHU de Nantes (CMP).
+45G06,,https://www.ch-montargis.fr/services/services-par-poles?tx_sitechumontargis_coverflow%5Bcontroller%5D=CoverFlow&tx_sitechumontargis_coverflow%5BserviceId%5D=10&cHash=97c1e8fc38526537dc7d962f72cead3f,Pôle psychiatrie du CH de l'agglomération montargoise (CMP adultes et enfants).
+45I03,,https://www.ch-montargis.fr/services/services-par-poles?tx_sitechumontargis_coverflow%5Bcontroller%5D=CoverFlow&tx_sitechumontargis_coverflow%5BserviceId%5D=10&cHash=97c1e8fc38526537dc7d962f72cead3f,Pôle psychiatrie du CH de l'agglomération montargoise (CMP adultes et enfants).
+51I01,,https://epsm-marne.fr/nos-offres-de-soins/psychiatrie-lenfant-et-ladolescent/lieux-consultation,Lieux de consultation enfants de l'EPSM de la Marne.
+51I02,,https://epsm-marne.fr/nos-offres-de-soins/psychiatrie-lenfant-et-ladolescent/lieux-consultation,Lieux de consultation enfants de l'EPSM de la Marne.
+55G01,,https://ght-coeurgrandest.fr/cmp-cattp-adulte-bar-le-duc-saint-mihiel-commercy-ligny-en-barrois-et-hj-adulte-commercy/,CMP et CATTP adultes du CHS de Fains-Véel (site du GHT Cœur Grand Est).
+55I01,,https://ght-coeurgrandest.fr/hopital-de-jour-centre-medico-psychologique-enfant/,Hôpital de jour et CMP enfants de Fains-Véel (site du GHT Cœur Grand Est).
+57G06,,https://chr-metz-thionville.fr/offre-de-soins/pole-psychiatrie-psychotherapie-sante-mentale/,Pôle de psychiatrie du CHR Metz-Thionville (CMP adultes et enfants).
+57I05,,https://chr-metz-thionville.fr/offre-de-soins/pole-psychiatrie-psychotherapie-sante-mentale/,Pôle de psychiatrie du CHR Metz-Thionville (CMP adultes et enfants).
+62G03,,https://www.ch-boulogne.fr/la-psychiatrie/centres-medico-psychologiques,CMP Nord et Sud du CH de Boulogne-sur-Mer.
+62G04,,https://www.ch-boulogne.fr/la-psychiatrie/centres-medico-psychologiques,CMP Nord et Sud du CH de Boulogne-sur-Mer.
+62G16,,https://www.ch-henin.fr/offre-de-soins/trouver-un-service/psychiatrie-adulte/,Psychiatrie adulte du CH d'Hénin-Beaumont (CMP).
+62I05,,https://www.ch-lens.fr/offre-de-soins/trouver-un-service/pedopsychiatrie/,Pédopsychiatrie du CH de Lens (CMP Lens et Liévin).
+62I06,,https://www.ch-henin.fr/offre-de-soins/trouver-un-service/psychiatrie-infanto-juvenile/,Psychiatrie infanto-juvénile du CH d'Hénin-Beaumont (CMP).
+68G01,,https://ch-colmar.fr/pole/psychiatrie/psychiatrie-adulte/psychiatrie-adulte/,Psychiatrie adulte des Hôpitaux civils de Colmar (CMP).
+68I01,,https://ch-colmar.fr/pole/psychiatrie/psychiatrie-infanto-juvenile/les-dispositifs-daccueil-premiere-rencontre/,Accueil en psychiatrie infanto-juvénile des Hôpitaux civils de Colmar.
+81G01,,https://www.bonsauveuralby.fr/sante-mentale/adulte/,Santé mentale adulte du Bon Sauveur d'Alby (CMP).
+81G02,,https://www.bonsauveuralby.fr/sante-mentale/adulte/,Santé mentale adulte du Bon Sauveur d'Alby (CMP).
+81G03,,https://www.bonsauveuralby.fr/sante-mentale/adulte/,Santé mentale adulte du Bon Sauveur d'Alby (CMP).
+81I01,,https://www.bonsauveuralby.fr/sante-mentale/enfants-et-adolescents/,Santé mentale enfants et adolescents du Bon Sauveur d'Alby (CMP).
+82G01,,https://www.ch-montauban.fr/pole/pole-psychiatrie-adulte/psychiatrie-adulte/page/les-centre-medicaux-psychologiques/,CMP adultes du CH de Montauban par secteur.
+82G02,,https://www.ch-montauban.fr/pole/pole-psychiatrie-adulte/psychiatrie-adulte/page/les-centre-medicaux-psychologiques/,CMP adultes du CH de Montauban par secteur.
+82G03,,https://www.ch-montauban.fr/pole/pole-psychiatrie-adulte/psychiatrie-adulte/page/les-centre-medicaux-psychologiques/,CMP adultes du CH de Montauban par secteur.
+82I01,,https://www.ch-montauban.fr/pole/pole-psychiatrie-adulte/psychiatrie-enfant-adolescent/page/centres-medicaux-psychologiques/,CMP enfants et adolescents du CH de Montauban.
+84G07,,https://www.ch-montfavet.fr/nos-activites/loffre-de-soins-adulte/,Offre de soins adultes du CH de Montfavet (CMP avec adresses).
+84I01,,https://www.ch-montfavet.fr/nos-activites/loffre-de-soins-enfant-et-adolescent/,Offre de soins enfants et adolescents du CH de Montfavet.
+84I02,,https://www.ch-montfavet.fr/nos-activites/loffre-de-soins-enfant-et-adolescent/,Offre de soins enfants et adolescents du CH de Montfavet.
+90G01,,https://www.ahbfc.fr/psychiatrie.html,Psychiatrie de l'AHBFC (sans liste de CMP).
+90G02,,https://www.ahbfc.fr/psychiatrie.html,Psychiatrie de l'AHBFC (sans liste de CMP).
+90I01,,https://www.ahbfc.fr/psychiatrie.html,Psychiatrie de l'AHBFC (sans liste de CMP).
