@@ -76,6 +76,7 @@ being reviewed. Each one is parsed by its own module:
 - "chu-dijon-pedopsy", "chu-dijon-cmp-is-sur-tille": transcribed_cmps.py (Côte-d'Or, web pages).
 - "ptsm21-chrm-*": transcribed_cmps.py (Côte-d'Or, web pages of the PTSM21 directory).
 - "ch-nevers-psychiatrie": transcribed_cmps.py (Nièvre, web page).
+- "ch-esquirol-consultations-mineurs": same (Haute-Vienne, a web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2050,6 +2051,19 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "65b36f6481e67474ed97e94537adeb4f1cc3538d7be85852db35372a9fc57ce4",
         "file": "chu-clermont-pedopsy-2026.html",
+    },
+    # Haute-Vienne: the ITARD child consultation centre of the CH Esquirol
+    # (Limoges), whose leaflet lists outreach consultations in Bellac, Beaubreuil
+    # and Eymoutiers, all in 87I01; web page.
+    "ch-esquirol-consultations-mineurs": {
+        "name": "« Consultation » (public mineur), site du CH Esquirol, décembre 2026",
+        "title": "CH Esquirol, consultations pour mineurs",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-esquirol-limoges.fr/offres-de-soin/consultation/?public=minor",
+        "archive": "https://web.archive.org/web/20261219193659id_/https://www.ch-esquirol-limoges.fr/offres-de-soin/consultation/?public=minor",
+        "pinned": "archive",
+        "sha256": "300eda63ddf03ffc5e047d3c27e9f449e451a427f60d0359786d97bb2350fa71",
+        "file": "ch-esquirol-consultations-mineurs-2026.html",
     },
 }
 
