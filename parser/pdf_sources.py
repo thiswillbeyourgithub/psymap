@@ -64,6 +64,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm71-annuaire": transcribed_cmps.py (Saône-et-Loire, web page).
 - "chlaval-psychiatrie-adulte": transcribed_cmps.py (Mayenne, web page).
 - "ch-annecy-psychiatrie-adulte": transcribed_cmps.py (Haute-Savoie, web page).
+- "sante-fr-nimes-cmp-hoche-30g01": transcribed_cmps.py (Gard, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1640,6 +1641,19 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "12cc7415590c06fcd79a818aa2cd4bd437e574dd31e970299c7bed1e470af250",
         "file": "ch-annecy-psychiatrie-adulte-2026.html",
+    },
+    # Gard, CHU de Nîmes. La fiche Santé.fr (ROR) du CMP adulte de la rue Hoche porte
+    # le code 30G01, seul CMP connu de ce secteur (Nîmes est partagé entre secteurs sans
+    # données de rue). Web page.
+    "sante-fr-nimes-cmp-hoche-30g01": {
+        "name": "Santé.fr",
+        "title": "CMP adulte - Nîmes rue Hoche - 30G01 (CHU de Nîmes)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/nimes/chu-nimes-psychiatrie-adulte-cmpa-rue-hoche-nimes/cmp-adulte-nimes-rue-hoche-30g01",
+        "archive": "https://web.archive.org/web/20261219181040id_/https://www.sante.fr/centre-medico-psychologique-cmp/nimes/chu-nimes-psychiatrie-adulte-cmpa-rue-hoche-nimes/cmp-adulte-nimes-rue-hoche-30g01",
+        "pinned": "archive",
+        "sha256": "85dbc695f0699ebc0359ead8cd6a7e0ca623d0c70433b563497dad7acfc899e4",
+        "file": "sante-fr-nimes-cmp-hoche-30g01-2026.html",
     },
 }
 
