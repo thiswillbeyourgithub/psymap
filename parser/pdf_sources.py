@@ -79,6 +79,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-esquirol-consultations-mineurs": same (Haute-Vienne, a web page).
 - "ght-coeurgrandest-cmp-enfant": same (Meuse, a web page).
 - "sante-fr-lons-cmp-enfants-39i02", "sante-fr-saint-claude-cmp-enfants-39i02": transcribed_cmps.py (Jura, web pages).
+- "ars-paca-esper-guide-04": guide of the ARS PACA (PDF), adult CMPs of 04G01 and 04G02 and child units of 04I01 (CH de Digne).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2142,6 +2143,17 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "ecb7154a113f27dd86e08ef3bc7fb1048255790864a88f265a4fd5583bc5a1a7",
         "file": "sante-fr-saint-claude-cmp-enfants-39i02-2026.html",
+    },
+    # Alpes-de-Haute-Provence (04): CMP and child units of the CH de Digne.
+    "ars-paca-esper-guide-04": {
+        "name": "Guide de santé mentale des Alpes-de-Haute-Provence (Esper Pro), ARS PACA, septembre 2025",
+        "title": "ARS PACA, guide Esper Pro des Alpes-de-Haute-Provence",
+        "edition": "2025-09",
+        "url": "https://www.paca.ars.sante.fr/system/files/2025-09/Esper%20Pro%20Guide%20-%20inte%CC%81rieur%20V15.pdf",
+        "archive": "https://web.archive.org/web/20261219200316id_/https://www.paca.ars.sante.fr/system/files/2025-09/Esper%20Pro%20Guide%20-%20inte%CC%81rieur%20V15.pdf",
+        "pinned": "archive",
+        "sha256": "f3a4b8cafa9429bdb31c0ca02b91f0fedff409d166ca9140291e01964030f357",
+        "file": "ars-paca-esper-guide-04-2025.pdf",
     },
 }
 
