@@ -59,6 +59,7 @@ being reviewed. Each one is parsed by its own module:
   web pages).
 - "ch-calais-cmp-adultes": transcribed_cmps.py (Pas-de-Calais, web page).
 - "epsm-lm-cmp-arthur-rimbaud": transcribed_cmps.py (Nord, web page).
+- "epsm-somme-cmp-vivier": transcribed_cmps.py (Somme, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1571,6 +1572,19 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "d674f6253d70089f4b4ff9b9f3efcfd40de3e31cbecb6cb0f1dc3b9f85c9de14",
         "file": "epsm-lm-cmp-arthur-rimbaud-2026.html",
+    },
+    # Somme: the CMP Vivier (CAPA), the only adult CMP of the EPSM de la Somme
+    # in Amiens, for 80G08 (west of Amiens, no other CMP); the page names no
+    # sector, web page.
+    "epsm-somme-cmp-vivier": {
+        "name": "« Centre Médico-Psychologique Vivier », site de l'EPSM de la Somme, décembre 2026",
+        "title": "EPSM de la Somme, CMP Vivier",
+        "edition": "décembre 2026",
+        "url": "https://www.epsm-somme.fr/structure/centre-medico-psychologique-vivier/",
+        "archive": "https://web.archive.org/web/20261219142936id_/https://www.epsm-somme.fr/structure/centre-medico-psychologique-vivier/",
+        "pinned": "archive",
+        "sha256": "9d668aca1cd206c181a2397597e2f0e0a67182c992122041620810ca3cf089c4",
+        "file": "epsm-somme-cmp-vivier-2026.html",
     },
 }
 
