@@ -2038,6 +2038,19 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "sha256": "a157e885f557b66348368943fbf816512a7ab89b3eaa7c40952300dda807f21f",
         "file": "cpn-cmp-enfants-luneville-2026.html",
     },
+    # Puy-de-Dôme, CHU de Clermont-Ferrand, page de la psychiatrie de l'enfant
+    # et de l'adolescent (secteur 63I03) : consultations du site Gabriel-Montpied
+    # et CMP d'Issoire. Web page.
+    "chu-clermont-pedopsy": {
+        "name": "CHU de Clermont-Ferrand",
+        "title": "Psychiatrie de l'enfant et de l'adolescent",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-clermontferrand.fr/liste-services/psychiatrie-de-lenfant-et-de-ladolescent",
+        "archive": "https://web.archive.org/web/20261219193335id_/https://www.chu-clermontferrand.fr/liste-services/psychiatrie-de-lenfant-et-de-ladolescent",
+        "pinned": "archive",
+        "sha256": "65b36f6481e67474ed97e94537adeb4f1cc3538d7be85852db35372a9fc57ce4",
+        "file": "chu-clermont-pedopsy-2026.html",
+    },
 }
 
 
