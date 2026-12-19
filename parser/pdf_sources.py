@@ -81,6 +81,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-lons-cmp-enfants-39i02", "sante-fr-saint-claude-cmp-enfants-39i02": transcribed_cmps.py (Jura, web pages).
 - "ars-paca-esper-guide-04": guide of the ARS PACA (PDF), adult CMPs of 04G01 and 04G02 and child units of 04I01 (CH de Digne).
 - "ch-ravenel-*": transcribed_cmps.py (Vosges, web pages of epsytera.fr).
+- "ahb-cmpea-*": same (Côtes-d'Armor, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2206,6 +2207,17 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "56ec13b5f1fe841aaa9e6dac06b0197056ecf510fa7eb2b7205635ea6310a72d",
         "file": "ch-ravenel-cmp-thaon-2026.html",
+    },
+    # AHB (Plouguernével), page of its child CMP of Loudéac (22I03).
+    "ahb-cmpea-loudeac": {
+        "name": "« Centre Médico-psychologique Enfants & Adolescents Loudéac », site de l'Association hospitalière de Bretagne, octobre 2025",
+        "title": "AHB, CMPEA de Loudéac",
+        "edition": "octobre 2025",
+        "url": "https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-enfants-adolescents/centre-medico-psychologique-enfants-adolescents-loudeac/",
+        "archive": "https://web.archive.org/web/20251028051538id_/https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-enfants-adolescents/centre-medico-psychologique-enfants-adolescents-loudeac/",
+        "pinned": "archive",
+        "sha256": "4d6279e5a93f16b2e601573da0fded13ad8ca2dccfc3320ac38202528214ab5f",
+        "file": "ahb-cmpea-loudeac-2025.html",
     },
 }
 
