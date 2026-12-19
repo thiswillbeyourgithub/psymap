@@ -30,6 +30,7 @@ being reviewed. Each one is parsed by its own module:
 - "chartreuse-cmp-*": same, leaflets (Côte-d'Or).
 - "epsm71-cmp-*", "grand-chalon-guide-sante-mentale": same (Saône-et-Loire).
 - "ch-rouffach-*": same (Haut-Rhin, leaflets and a web page).
+- "cpn-cmp-*", "msm-psychiatrie": same (Meurthe-et-Moselle, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -762,6 +763,108 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "8b66df8524f345b8422f7cf5c59cbfc9191588e618832934b0d31438f32902d6",
         "file": "ch-rouffach-secteur-g10-2026.html",
+    },
+    # Meurthe-et-Moselle, Centre Psychothérapique de Nancy (epsytera.fr). The
+    # CMP pages name their territory but not the sector code; the CPN
+    # "Chiffres clés 2025" (pp. 19-23,
+    # https://epsytera.fr/wp-content/uploads/2026/07/Chiffres-cles-2025-CPN-BD.pdf,
+    # archived https://web.archive.org/web/20261219052202/https://epsytera.fr/wp-content/uploads/2026/07/Chiffres-cles-2025-CPN-BD.pdf)
+    # gives the territory of each sector: G01 Nancy Ouest, Malzéville,
+    # Maxéville; G02 Champigneulles, Pompey, Pont-à-Mousson; G03
+    # arrondissement de Lunéville; G04 Laxou, Vandœuvre, Villers; G05 Nancy
+    # Est, Saint-Max, Tomblaine; G06 Terres de Lorraine (Toul); G07
+    # Saint-Nicolas-de-Port. Neuves-Maisons is in 54G07 on the ANAP map.
+    "cpn-cmp-pompey": {
+        "name": "Page « CMP – CATTG – AFT Pompey », site du Centre Psychothérapique de Nancy, décembre 2026",
+        "title": "CPN, CMP – CATTG – AFT Pompey",
+        "edition": "décembre 2026",
+        "url": "https://epsytera.fr/cpn/cmp-pompey/",
+        "archive": "https://web.archive.org/web/20261219052117id_/https://epsytera.fr/cpn/cmp-pompey/",
+        "pinned": "archive",
+        "sha256": "c8edd708f64d3d0cf93de7846ead24324db62f373162fd4d9a28c843589e2eaa",
+        "file": "cpn-cmp-pompey-2026.html",
+    },
+    "cpn-cmp-riolles": {
+        "name": "Page « CMP – CATTG Riolles Pont-à-Mousson », site du Centre Psychothérapique de Nancy, décembre 2026",
+        "title": "CPN, CMP – CATTG Riolles Pont-à-Mousson",
+        "edition": "décembre 2026",
+        "url": "https://epsytera.fr/cpn/cmp-riolles/",
+        "archive": "https://web.archive.org/web/20261219052119id_/https://epsytera.fr/cpn/cmp-riolles/",
+        "pinned": "archive",
+        "sha256": "6b3ad20c9d15a462f50d30353cfe8a5ee70f0e2a14c8b2d47e737fdeb0efcdbd",
+        "file": "cpn-cmp-riolles-2026.html",
+    },
+    "cpn-cmp-toul": {
+        "name": "Page « CMP – CATTG de Toul et EMIPP », site du Centre Psychothérapique de Nancy, décembre 2026",
+        "title": "CPN, CMP – CATTG de Toul et EMIPP",
+        "edition": "décembre 2026",
+        "url": "https://epsytera.fr/cpn/cmp-toul/",
+        "archive": "https://web.archive.org/web/20261219052122id_/https://epsytera.fr/cpn/cmp-toul/",
+        "pinned": "archive",
+        "sha256": "973d1d20d908a53df25646bb4c6de869da4369d79d63e37d8509a26f48bf05f2",
+        "file": "cpn-cmp-toul-2026.html",
+    },
+    "cpn-cmp-luneville": {
+        "name": "Page « CMP adultes de Lunéville », site du Centre Psychothérapique de Nancy, décembre 2026",
+        "title": "CPN, CMP adultes de Lunéville",
+        "edition": "décembre 2026",
+        "url": "https://epsytera.fr/cpn/cmp-adultes-de-luneville/",
+        "archive": "https://web.archive.org/web/20261219052216id_/https://epsytera.fr/cpn/cmp-adultes-de-luneville/",
+        "pinned": "archive",
+        "sha256": "e0591996edba67a9a49b85150aef48ce027298cf8fa99d6007bf99ad51d9ee0d",
+        "file": "cpn-cmp-luneville-2026.html",
+    },
+    "cpn-cmp-passerelle": {
+        "name": "Page « La passerelle (Neuves-Maisons) », site du Centre Psychothérapique de Nancy, décembre 2026",
+        "title": "CPN, La passerelle (Neuves-Maisons)",
+        "edition": "décembre 2026",
+        "url": "https://epsytera.fr/cpn/la-paserelle/",
+        "archive": "https://web.archive.org/web/20261219052241id_/https://epsytera.fr/cpn/la-paserelle/",
+        "pinned": "archive",
+        "sha256": "33902985b31fa304f12ccfcb593bdd8470c2a2c73788c28b8480d300f5b9dd42",
+        "file": "cpn-cmp-passerelle-2026.html",
+    },
+    "cpn-cmp-antigone": {
+        "name": "Page « La maison Antigone (Saint-Nicolas-de-Port) », site du Centre Psychothérapique de Nancy, décembre 2026",
+        "title": "CPN, La maison Antigone (Saint-Nicolas-de-Port)",
+        "edition": "décembre 2026",
+        "url": "https://epsytera.fr/cpn/la-maison-antigone/",
+        "archive": "https://web.archive.org/web/20261219052305id_/https://epsytera.fr/cpn/la-maison-antigone/",
+        "pinned": "archive",
+        "sha256": "3543c32cf4d583945429636e14c81575bb543f31e1839bfca7ed95d98ad2afff",
+        "file": "cpn-cmp-antigone-2026.html",
+    },
+    "cpn-cmp-jacquard": {
+        "name": "Page « CMP Jacquard adultes (Vandœuvre-lès-Nancy) », site du Centre Psychothérapique de Nancy, décembre 2026",
+        "title": "CPN, CMP Jacquard adultes (Vandœuvre-lès-Nancy)",
+        "edition": "décembre 2026",
+        "url": "https://epsytera.fr/cpn/cmp-jacquard/",
+        "archive": "https://web.archive.org/web/20261219052330id_/https://epsytera.fr/cpn/cmp-jacquard/",
+        "pinned": "archive",
+        "sha256": "c609c46d7cba66c06d4f029d949184256be1550747fd119b36af3147c9f25f95",
+        "file": "cpn-cmp-jacquard-2026.html",
+    },
+    "cpn-cmp-des-pres": {
+        "name": "Page « CMP – CATTG des Prés adultes (Essey-lès-Nancy) », site du Centre Psychothérapique de Nancy, décembre 2026",
+        "title": "CPN, CMP – CATTG des Prés adultes (Essey-lès-Nancy)",
+        "edition": "décembre 2026",
+        "url": "https://epsytera.fr/cpn/cmp-des-pres-adultes-centre-medico-psychologique/",
+        "archive": "https://web.archive.org/web/20261203194711id_/https://epsytera.fr/cpn/cmp-des-pres-adultes-centre-medico-psychologique/",
+        "pinned": "archive",
+        "sha256": "dd9fd8d4991181541dd843095fab9374456ddecad7cfadff0041ffe2c73e11b8",
+        "file": "cpn-cmp-des-pres-2026.html",
+    },
+    # The page says "Il s'agit du 9ème secteur de psychiatrie du Département de
+    # Meurthe-et-Moselle" (54G09).
+    "msm-psychiatrie": {
+        "name": "Page « Psychiatrie », site de l'Hôpital de Mont-Saint-Martin, décembre 2026",
+        "title": "Hôpital de Mont-Saint-Martin, psychiatrie",
+        "edition": "décembre 2026",
+        "url": "https://www.hopital-montsaintmartin.com/offres-de-soins/psychiatrie/",
+        "archive": "https://web.archive.org/web/20261219052422id_/https://www.hopital-montsaintmartin.com/offres-de-soins/psychiatrie/",
+        "pinned": "archive",
+        "sha256": "16e02ebf3a526652179734a14103dbc2dea7c9e1a29a1b13f5ae0dc06c78d9e1",
+        "file": "msm-psychiatrie-2026.html",
     },
 }
 
