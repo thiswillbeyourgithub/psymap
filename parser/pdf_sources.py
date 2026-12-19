@@ -32,6 +32,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-rouffach-*": same (Haut-Rhin, leaflets and a web page).
 - "cpn-cmp-*", "msm-psychiatrie": same (Meurthe-et-Moselle, web pages).
 - "chu-clermont-*", "sante-fr-ambert-cmp-63g02": same (Puy-de-Dôme, web pages).
+- "fsjd-*", "ahb-plaquette-cmp": same (Côtes-d'Armor, a web page and leaflets).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -900,6 +901,39 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "a5f6879307ccdec8d9306ae71e90039f5cc13d0c14f626e87b41ad410d98933e",
         "file": "sante-fr-ambert-cmp-63g02-2026.html",
+    },
+    # Côtes-d'Armor, CH Dinan/Saint-Brieuc (Fondation Saint Jean de Dieu) and
+    # AHB (Plouguernével). No sector codes: the Saint-Brieuc leaflet lists on
+    # p. 2 communes of both 22G04 (Plérin, Ploufragan...) and 22G05
+    # (Langueux, Hillion...); Lamballe-Armor is in 22G05 alone, Dinan and
+    # Plancoët in 22G06, Loudéac and Rostrenen in 22G07 on the ANAP map.
+    "fsjd-trouver-une-unite": {
+        "name": "Page « Trouver une unité », site du CH Dinan/Saint-Brieuc (Fondation Saint Jean de Dieu), décembre 2026",
+        "title": "CH Dinan/Saint-Brieuc, trouver une unité",
+        "edition": "décembre 2026",
+        "url": "https://chdinansaintbrieuc-fsjd.fr/offre-de-soins/trouver-une-unite/",
+        "archive": "https://web.archive.org/web/20261219054853id_/https://chdinansaintbrieuc-fsjd.fr/offre-de-soins/trouver-une-unite/",
+        "pinned": "archive",
+        "sha256": "63f6f1260dd37755704b58243308b8647aaa8fc5e4abd9e03fc6b6d611458bbd",
+        "file": "fsjd-trouver-une-unite-2026.html",
+    },
+    "fsjd-cmp-saint-brieuc": {
+        "name": "Plaquette « Centre médico-psychologique Saint-Brieuc », CH Dinan/Saint-Brieuc, décembre 2024",
+        "title": "CH Dinan/Saint-Brieuc, CMP de Saint-Brieuc",
+        "edition": "décembre 2024",
+        "url": "https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2025/01/QUAL-DREF-523-001-CMP-Saint-Brieuc-01.2025.pdf",
+        "archive": "https://web.archive.org/web/20250912121724id_/https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2025/01/QUAL-DREF-523-001-CMP-Saint-Brieuc-01.2025.pdf",
+        "sha256": "5b46acdad0e067a199bdea4473d9ff321c8544103e76e257754dafee2f21ef11",
+        "file": "fsjd-cmp-saint-brieuc-2024.pdf",
+    },
+    "ahb-plaquette-cmp": {
+        "name": "Plaquette commune CMP-CMPS-CMPEA, Association Hospitalière de Bretagne, avril 2022",
+        "title": "AHB, CMP, CMPS et CMPEA",
+        "edition": "avril 2022",
+        "url": "https://www.bretagne.paps.sante.fr/system/files/2022-04/Plaquette%20commune%20CMP-CMPS-CMPEA%20V2.pdf",
+        "archive": "https://web.archive.org/web/20261219054927id_/https://www.bretagne.paps.sante.fr/system/files/2022-04/Plaquette%20commune%20CMP-CMPS-CMPEA%20V2.pdf",
+        "sha256": "cc1d9164d58276b8dfa6884a94a5e7609ab49a5f3509f114bcbb87241aa8db97",
+        "file": "ahb-plaquette-cmp-2022.pdf",
     },
 }
 
