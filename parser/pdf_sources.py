@@ -78,6 +78,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-nevers-psychiatrie": transcribed_cmps.py (Nièvre, web page).
 - "ch-esquirol-consultations-mineurs": same (Haute-Vienne, a web page).
 - "ght-coeurgrandest-cmp-enfant": same (Meuse, a web page).
+- "sante-fr-lons-cmp-enfants-39i02", "sante-fr-saint-claude-cmp-enfants-39i02": transcribed_cmps.py (Jura, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2119,6 +2120,28 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "89613ae2bd1eb3d413c575ec2314f45c3b5c068be026bdbe0f128608690e5803",
         "file": "ght-coeurgrandest-cmp-enfant-2026.html",
+    },
+    # Jura: child day hospital, CMP and CATTP of the CHS Saint-Ylie in Lons-le-Saunier
+    # and Saint-Claude (39I02), Santé.fr pages (chsjura.fr has no child structure page).
+    "sante-fr-lons-cmp-enfants-39i02": {
+        "name": "« HJ CMP CATTP enfants ados Lons », Santé.fr, décembre 2026",
+        "title": "Santé.fr, HJ CMP CATTP enfants ados Lons-le-Saunier",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lons-le-saunier/hj-cmp-cattp-enfants-ados-lons",
+        "archive": "https://web.archive.org/web/20261219195651id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lons-le-saunier/hj-cmp-cattp-enfants-ados-lons",
+        "pinned": "archive",
+        "sha256": "0ce3600c2aad15d19f0d7a1882bc4f6019bc0fb5ccfd1542abdb0611ebdd7f14",
+        "file": "sante-fr-lons-cmp-enfants-39i02-2026.html",
+    },
+    "sante-fr-saint-claude-cmp-enfants-39i02": {
+        "name": "« HJ-CMP-CATTP enfants site CH St Claude », Santé.fr, décembre 2026",
+        "title": "Santé.fr, HJ-CMP-CATTP enfants Saint-Claude",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/saint-claude/hj-cmp-cattp-enfants-site-ch-st-claude",
+        "archive": "https://web.archive.org/web/20261219195715id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/saint-claude/hj-cmp-cattp-enfants-site-ch-st-claude",
+        "pinned": "archive",
+        "sha256": "ecb7154a113f27dd86e08ef3bc7fb1048255790864a88f265a4fd5583bc5a1a7",
+        "file": "sante-fr-saint-claude-cmp-enfants-39i02-2026.html",
     },
 }
 
