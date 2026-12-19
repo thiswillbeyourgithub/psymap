@@ -41,6 +41,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-belair-*": same (Ardennes, web pages).
 - "ch-esquirol-consultations": same (Haute-Vienne, a web page).
 - "chs-jura-cmp-*": same (Jura, web pages).
+- "chu-tours-cmp-*": same (Indre-et-Loire, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1276,6 +1277,39 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "ea3d9d921bf2532f74dbc8d3076c5afc9a8b0e68be5bbe677a883cd9e3fd7238",
         "file": "chs-jura-cmp-morez-2026.html",
+    },
+    # Indre-et-Loire, CHRU de Tours. One page per CMP. The CPU and Psychiatrie D
+    # pages name their sector (37G02, 37G03); the Loches page does not, but
+    # Loches is only in 37G06 on the ANAP map.
+    "chu-tours-cmp-cpu": {
+        "name": "Page « CMP de la Clinique psychiatrique universitaire », site du CHRU de Tours, décembre 2026",
+        "title": "CHRU de Tours, CMP de la Clinique psychiatrique universitaire",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-clinique-psychiatrique-universitaire-cpu/",
+        "archive": "https://web.archive.org/web/20261219064034id_/https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-clinique-psychiatrique-universitaire-cpu/",
+        "pinned": "archive",
+        "sha256": "ab614cc923246adeab870a0822d67ce26dadd9b2a5e3e9c020125aa90ae1c9f5",
+        "file": "chu-tours-cmp-cpu-2026.html",
+    },
+    "chu-tours-cmp-psychiatrie-d": {
+        "name": "Page « CMP Psychiatrie D », site du CHRU de Tours, décembre 2026",
+        "title": "CHRU de Tours, CMP Psychiatrie D",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-psychiatrie-d/",
+        "archive": "https://web.archive.org/web/20261219064103id_/https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-psychiatrie-d/",
+        "pinned": "archive",
+        "sha256": "bdb275ebb0db12becca96ec6286f4a226ee1d927b214bf8166165cea840a91be",
+        "file": "chu-tours-cmp-psychiatrie-d-2026.html",
+    },
+    "chu-tours-cmp-loches": {
+        "name": "Page « CMP de Loches », site du CHRU de Tours, décembre 2026",
+        "title": "CHRU de Tours, CMP de Loches",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-de-loches/",
+        "archive": "https://web.archive.org/web/20261219064127id_/https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-de-loches/",
+        "pinned": "archive",
+        "sha256": "7f137ab6372eb714af933209452c3c60424b622ef93140770efd94b845d2fe7f",
+        "file": "chu-tours-cmp-loches-2026.html",
     },
 }
 

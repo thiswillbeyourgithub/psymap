@@ -233,3 +233,6 @@ chs-jura-cmp-tavaux,0,39G02,CMP de Tavaux,"6 avenue de l'Europe, 39500 Tavaux",0
 chs-jura-cmp-lons-le-saunier,0,39G03,CMP de Lons-le-Saunier,"15 Place de Verdun, Bâtiment Le Président - 3ième étage, 39000 Lons le Saunier",03 84 82 83 23,
 chs-jura-cmp-saint-claude,0,39G04,CMP-CATTP de Saint-Claude,"Mont-Bayard - Montée de la pierre, 39200 Saint-Claude",03 84 82 83 92,
 chs-jura-cmp-morez,0,39G04,CMP de Morez,"18 quai Jobez, 39200 Morez",03 84 82 83 92,Morez fait partie de Hauts de Bienne.
+chu-tours-cmp-cpu,0,37G02,CMP de la Clinique psychiatrique universitaire,"Espace de la Chevalerie - 114-116 Avenue MAGINOT - 37100 TOURS",02 47 47 75 07,
+chu-tours-cmp-psychiatrie-d,0,37G03,CMP Psychiatrie D,"Espace de la Chevalerie - 114-116 Avenue Maginot - 37100 Tours",02 47 47 75 07,Tours is not among the 37G03 communes on the ANAP map; the page names the sector itself.
+chu-tours-cmp-loches,0,37G06,CMP de Loches,"CH Paul Martinais - 1 rue du Dr Martinais - 37600 Loches",02 47 91 31 20,
