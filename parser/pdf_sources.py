@@ -58,6 +58,7 @@ being reviewed. Each one is parsed by its own module:
 - "ghre-cmp-adultes", "ghre-cmpea": transcribed_cmps.py (Ille-et-Vilaine,
   web pages).
 - "ch-calais-cmp-adultes": transcribed_cmps.py (Pas-de-Calais, web page).
+- "epsm-lm-cmp-arthur-rimbaud": transcribed_cmps.py (Nord, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1558,6 +1559,18 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "02a97fa9e850313a1f857ccfadaf2f00a2063c9092ef3b4cf70f713405ef709e",
         "file": "ch-calais-cmp-adultes-2026.html",
+    },
+    # Nord: the CMP Arthur Rimbaud of the EPSM Lille Métropole, shared by
+    # 59G16 and 59G17 (bi-sectoral, per its URL), web page.
+    "epsm-lm-cmp-arthur-rimbaud": {
+        "name": "« Centre médico-psychologique bi-sectoriel Arthur Rimbaud », site de l'EPSM Lille Métropole, décembre 2026",
+        "title": "EPSM Lille Métropole, CMP Arthur Rimbaud",
+        "edition": "décembre 2026",
+        "url": "https://www.epsm-lille-metropole.fr/structures/59g16-17/centre-medico-psychologique-bi-sectoriel-arthur-rimbaud",
+        "archive": "https://web.archive.org/web/20261219142435id_/https://www.epsm-lille-metropole.fr/structures/59g16-17/centre-medico-psychologique-bi-sectoriel-arthur-rimbaud",
+        "pinned": "archive",
+        "sha256": "d674f6253d70089f4b4ff9b9f3efcfd40de3e31cbecb6cb0f1dc3b9f85c9de14",
+        "file": "epsm-lm-cmp-arthur-rimbaud-2026.html",
     },
 }
 
