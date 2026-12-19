@@ -60,6 +60,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-calais-cmp-adultes": transcribed_cmps.py (Pas-de-Calais, web page).
 - "epsm-lm-cmp-arthur-rimbaud": transcribed_cmps.py (Nord, web page).
 - "epsm-somme-cmp-vivier": transcribed_cmps.py (Somme, web page).
+- "chu-dijon-cmp-beauregard": transcribed_cmps.py (Côte-d'Or, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1585,6 +1586,18 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "9d668aca1cd206c181a2397597e2f0e0a67182c992122041620810ca3cf089c4",
         "file": "epsm-somme-cmp-vivier-2026.html",
+    },
+    # Côte-d'Or: the CMP/CATTP Beauregard, the CMP of the CHU Dijon (designated for
+    # 21G01); the page names no sector, web page.
+    "chu-dijon-cmp-beauregard": {
+        "name": "« CMP / CATTP Beauregard », site du CHU Dijon Bourgogne, décembre 2026",
+        "title": "CHU Dijon Bourgogne, CMP / CATTP Beauregard",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-dijon.fr/service/psychiatrie-adultes/cmp-cattp-beauregard",
+        "archive": "https://web.archive.org/web/20261219171942id_/https://www.chu-dijon.fr/service/psychiatrie-adultes/cmp-cattp-beauregard",
+        "pinned": "archive",
+        "sha256": "6b7eab53011701dd15e9765e3061189dc7077599308cf9ec5c6fd73d1286e541",
+        "file": "chu-dijon-cmp-beauregard-2026.html",
     },
 }
 
