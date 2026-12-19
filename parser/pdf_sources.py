@@ -31,6 +31,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm71-cmp-*", "grand-chalon-guide-sante-mentale": same (Saône-et-Loire).
 - "ch-rouffach-*": same (Haut-Rhin, leaflets and a web page).
 - "cpn-cmp-*", "msm-psychiatrie": same (Meurthe-et-Moselle, web pages).
+- "chu-clermont-*", "sante-fr-ambert-cmp-63g02": same (Puy-de-Dôme, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -865,6 +866,40 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "16e02ebf3a526652179734a14103dbc2dea7c9e1a29a1b13f5ae0dc06c78d9e1",
         "file": "msm-psychiatrie-2026.html",
+    },
+    # Puy-de-Dôme. The CHU page names its CMP "Cournon 63G09"; the sante.fr
+    # entry of the CH Ambert is titled "Cmp adulte (63g02)". The Gerzat CMP
+    # page gives no sector: Gerzat is in 63G08 alone among the adult sectors
+    # of the ANAP map, which the CHU (Psychiatrie A) serves.
+    "chu-clermont-psychiatrie-b": {
+        "name": "Page « Psychiatrie adulte B », site du CHU de Clermont-Ferrand, décembre 2026",
+        "title": "CHU de Clermont-Ferrand, psychiatrie adulte B",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-clermontferrand.fr/liste-services/psychiatrie-adulte/psychiatrie-adulte-b",
+        "archive": "https://web.archive.org/web/20261219053119id_/https://www.chu-clermontferrand.fr/liste-services/psychiatrie-adulte/psychiatrie-adulte-b",
+        "pinned": "archive",
+        "sha256": "9a2b170984c40dcd8880cf4f5994aaff50d6818854dddbe9da31a4c270c2b6df",
+        "file": "chu-clermont-psychiatrie-b-2026.html",
+    },
+    "chu-clermont-cmp-gerzat": {
+        "name": "Page « Ouverture d'un CMP à Gerzat », site du CHU de Clermont-Ferrand, juillet 2024",
+        "title": "CHU de Clermont-Ferrand, CMP de Gerzat",
+        "edition": "juillet 2024",
+        "url": "https://www.chu-clermontferrand.fr/ouverture-dun-cmp-gerzat",
+        "archive": "https://web.archive.org/web/20261219053155id_/https://www.chu-clermontferrand.fr/ouverture-dun-cmp-gerzat",
+        "pinned": "archive",
+        "sha256": "0438a066ca00c6681d85df715ef485b1d1e08c46291afc646917909311dc9260",
+        "file": "chu-clermont-cmp-gerzat-2024.html",
+    },
+    "sante-fr-ambert-cmp-63g02": {
+        "name": "Fiche « Cmp adulte (63g02) » du CH d'Ambert, Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte du CH d'Ambert",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/ambert/ch-ambert/cmp-adulte-63g02",
+        "archive": "https://web.archive.org/web/20261219053221id_/https://www.sante.fr/centre-hospitalier-ch/ambert/ch-ambert/cmp-adulte-63g02",
+        "pinned": "archive",
+        "sha256": "a5f6879307ccdec8d9306ae71e90039f5cc13d0c14f626e87b41ad410d98933e",
+        "file": "sante-fr-ambert-cmp-63g02-2026.html",
     },
 }
 
