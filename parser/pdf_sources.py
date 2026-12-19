@@ -72,6 +72,7 @@ being reviewed. Each one is parsed by its own module:
 - "chgm-livret-enfants": transcribed_cmps.py (Haute-Garonne, PDF).
 - "chu-toulouse-cmp-enfants": transcribed_cmps.py (Haute-Garonne, web page).
 - "epsan-plaquette-i01": transcribed_cmps.py (Bas-Rhin).
+- "ch-rouffach-enfants": transcribed_cmps.py (Haut-Rhin, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1762,6 +1763,19 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "e0ffb1a9ac56d49c65c3185a97d12f5d815495fc52e78a4a86cfb4655e26dcd4",
         "file": "epsan-plaquette-i01-2025.pdf",
+    },
+    # Haut-Rhin, CH de Rouffach, page du pôle de psychiatrie enfants et
+    # adolescents (secteur 68I02) : centres psychothérapeutiques de jour de
+    # Rouffach, Cernay et Mulhouse. Web page.
+    "ch-rouffach-enfants": {
+        "name": "CH de Rouffach",
+        "title": "Psychiatrie enfants et ados",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-rouffach.fr/offre-de-soins/psychiatrie-enfants-et-ados/",
+        "archive": "https://web.archive.org/web/20261219185835id_/https://www.ch-rouffach.fr/offre-de-soins/psychiatrie-enfants-et-ados/",
+        "pinned": "archive",
+        "sha256": "718d267eb5ba7e951360688b9237d1edd083092a48a987d6b105b378f932a6fa",
+        "file": "ch-rouffach-enfants-2026.html",
     },
 }
 
