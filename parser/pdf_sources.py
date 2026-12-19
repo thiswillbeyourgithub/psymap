@@ -49,6 +49,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-roanne-psychiatrie-adulte": same (Loire, a web page).
 - "ch-candelie-livret-psy": same (Lot-et-Garonne, a PDF).
 - "ch-saumur-psychiatrie-adulte": same (Maine-et-Loire, a web page).
+- "ght-coeurgrandest-cmp-adulte": same (Haute-Marne, a web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1447,6 +1448,19 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "33c7913a590f0df2f82e0051cea37cd2d59a48ea4f80f02b6c8197a2ba6658cb",
         "file": "ch-saumur-psychiatrie-adulte-2026.html",
+    },
+    # Haute-Marne, CH de la Haute-Marne. The GHT Coeur Grand Est page lists
+    # its adult CMPs. Joinville is only in 52G04 on the ANAP map; the CMP of
+    # Saint-Dizier is left out, the town being split between 52G03 and 52G04.
+    "ght-coeurgrandest-cmp-adulte": {
+        "name": "Page « CMP-CATTP adulte », site du GHT Coeur Grand Est, décembre 2026",
+        "title": "GHT Coeur Grand Est, CMP-CATTP adulte",
+        "edition": "décembre 2026",
+        "url": "https://ght-coeurgrandest.fr/specialites/consultation-medico-psycholique-cmp-cattp-adulte/",
+        "archive": "https://web.archive.org/web/20261219072032id_/https://ght-coeurgrandest.fr/specialites/consultation-medico-psycholique-cmp-cattp-adulte/",
+        "pinned": "archive",
+        "sha256": "02f12124c2cbf9cd616c3df7b5ec679fc17a1d3570e582ef8f400827353058b7",
+        "file": "ght-coeurgrandest-cmp-adulte-2026.html",
     },
 }
 
