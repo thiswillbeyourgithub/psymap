@@ -80,6 +80,7 @@ being reviewed. Each one is parsed by its own module:
 - "ght-coeurgrandest-cmp-enfant": same (Meuse, a web page).
 - "sante-fr-lons-cmp-enfants-39i02", "sante-fr-saint-claude-cmp-enfants-39i02": transcribed_cmps.py (Jura, web pages).
 - "ars-paca-esper-guide-04": guide of the ARS PACA (PDF), adult CMPs of 04G01 and 04G02 and child units of 04I01 (CH de Digne).
+- "ch-ravenel-*": transcribed_cmps.py (Vosges, web pages of epsytera.fr).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2154,6 +2155,57 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "f3a4b8cafa9429bdb31c0ca02b91f0fedff409d166ca9140291e01964030f357",
         "file": "ars-paca-esper-guide-04-2025.pdf",
+    },
+    # Vosges (88): adult CMPs of sector 88G03 of the CH Ravenel, one page each on epsytera.fr.
+    "ch-ravenel-cmp-la-source-mirecourt": {
+        "name": "Page « CMP « La Source » Mirecourt », site Epsytera du CH Ravenel, décembre 2026",
+        "title": "CH Ravenel, CMP « La Source » Mirecourt",
+        "edition": "décembre 2026",
+        "url": "https://epsytera.fr/ch-ravenel/centre-medico-psychologique-cmp-la-source-mirecourt/",
+        "archive": "https://web.archive.org/web/20261219200642id_/https://epsytera.fr/ch-ravenel/centre-medico-psychologique-cmp-la-source-mirecourt/",
+        "pinned": "archive",
+        "sha256": "06a82911f6891b1a5d727a6a3e31239b59a7dd84348a27aafb1dfce9bf5740de",
+        "file": "ch-ravenel-cmp-la-source-mirecourt-2026.html",
+    },
+    "ch-ravenel-cattg-mirecourt": {
+        "name": "Page « CATTP Mirecourt », site Epsytera du CH Ravenel, décembre 2026",
+        "title": "CH Ravenel, CATTP Mirecourt",
+        "edition": "décembre 2026",
+        "url": "https://epsytera.fr/ch-ravenel/centre-daccueil-therapeutique-a-temps-partiel-cattp-mirecourt/",
+        "archive": "https://web.archive.org/web/20261219200713id_/https://epsytera.fr/ch-ravenel/centre-daccueil-therapeutique-a-temps-partiel-cattp-mirecourt/",
+        "pinned": "archive",
+        "sha256": "4ecc435ab7d9c606be5b90b60ec8d9f20f8b930a17b60937e1ad60367e54fd97",
+        "file": "ch-ravenel-cattg-mirecourt-2026.html",
+    },
+    "ch-ravenel-cmp-charmes": {
+        "name": "Page « Antenne CMP de Charmes », site Epsytera du CH Ravenel, décembre 2026",
+        "title": "CH Ravenel, Antenne CMP de Charmes",
+        "edition": "décembre 2026",
+        "url": "https://epsytera.fr/ch-ravenel/antenne-centre-medico-psychologique-cmp-charmes/",
+        "archive": "https://web.archive.org/web/20261219200744id_/https://epsytera.fr/ch-ravenel/antenne-centre-medico-psychologique-cmp-charmes/",
+        "pinned": "archive",
+        "sha256": "beee10d3eb0d30d93b3b6b28175a4f06790a4c390b08434f51204f783f51b6f6",
+        "file": "ch-ravenel-cmp-charmes-2026.html",
+    },
+    "ch-ravenel-cmp-horizons-rambervillers": {
+        "name": "Page « Antenne CMP « Horizons » de Rambervillers », site Epsytera du CH Ravenel, décembre 2026",
+        "title": "CH Ravenel, Antenne CMP « Horizons » de Rambervillers",
+        "edition": "décembre 2026",
+        "url": "https://epsytera.fr/ch-ravenel/antenne-centre-medico-psychologique-horizons-cmp-rambervillers/",
+        "archive": "https://web.archive.org/web/20261219200815id_/https://epsytera.fr/ch-ravenel/antenne-centre-medico-psychologique-horizons-cmp-rambervillers/",
+        "pinned": "archive",
+        "sha256": "965606caf683889a7422dbae49b02a42aa4fc1eb35f13a045d349ffe97ec8a15",
+        "file": "ch-ravenel-cmp-horizons-rambervillers-2026.html",
+    },
+    "ch-ravenel-cmp-thaon": {
+        "name": "Page « Permanence CMP de Thaon-les-Vosges », site Epsytera du CH Ravenel, décembre 2026",
+        "title": "CH Ravenel, Permanence CMP de Thaon-les-Vosges",
+        "edition": "décembre 2026",
+        "url": "https://epsytera.fr/ch-ravenel/permanence-centre-medico-psychologique-cmp/",
+        "archive": "https://web.archive.org/web/20261219200847id_/https://epsytera.fr/ch-ravenel/permanence-centre-medico-psychologique-cmp/",
+        "pinned": "archive",
+        "sha256": "56ec13b5f1fe841aaa9e6dac06b0197056ecf510fa7eb2b7205635ea6310a72d",
+        "file": "ch-ravenel-cmp-thaon-2026.html",
     },
 }
 
