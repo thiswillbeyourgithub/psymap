@@ -24,7 +24,7 @@ being reviewed. Each one is parsed by its own module:
   "rouvray-consultations-4": transcribed_cmps.py (Seine-Maritime, web pages).
 - "epsm29-*", "chu-brest-cmp", "chu-brest-psychiatrie-adulte",
   "ch-landerneau-psychiatrie": transcribed_cmps.py (Finistère, web pages).
-- "epsm-metz-jury-adulte": transcribed_cmps.py (Moselle, web page).
+- "epsm-metz-jury-adulte", "hem-*": transcribed_cmps.py (Moselle, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -475,6 +475,80 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "75f129517787f7c1a39f60ac446a09ec27642f37bb0544e6f5508ee1d1e5d8eb",
         "file": "epsm-metz-jury-psychiatrie-adulte-2026.html",
+    },
+    # The Hôpitaux de l'Est Mosellan (CHS de Sarreguemines) name their adult
+    # CMPs by town: Bitche 57G10, Freyming 57G11, Forbach 57G12 and
+    # Sarreguemines 57G13, the main town of each ANAP sector. None names
+    # 57G14 (Sarralbe, Puttelange). Their 3 child CMPs serve 57I04.
+    "hem-cmp-sarreguemines": {
+        "name": "Page « CMP Sarreguemines », site des Hôpitaux de l'Est Mosellan, décembre 2026",
+        "title": "Hôpitaux de l'Est Mosellan, CMP Sarreguemines",
+        "edition": "décembre 2026",
+        "url": "https://hopitaux-est-mosellan.fr/service/cmp-sarreguemines/",
+        "archive": "https://web.archive.org/web/20261219044357id_/https://hopitaux-est-mosellan.fr/service/cmp-sarreguemines/",
+        "pinned": "archive",
+        "sha256": "bd29dedae947e7e8a644ff02874ef1df5c2cf31b5c8736b224b6c69cec8f8566",
+        "file": "hem-cmp-sarreguemines-2026.html",
+    },
+    "hem-cmp-bitche": {
+        "name": "Page « CMP Bitche », site des Hôpitaux de l'Est Mosellan, décembre 2026",
+        "title": "Hôpitaux de l'Est Mosellan, CMP Bitche",
+        "edition": "décembre 2026",
+        "url": "https://hopitaux-est-mosellan.fr/service/cmp-bitche-2/",
+        "archive": "https://web.archive.org/web/20261219044357id_/https://hopitaux-est-mosellan.fr/service/cmp-bitche-2/",
+        "pinned": "archive",
+        "sha256": "f9a665f134ea3fd1bd89988c6a4d7895617a0eb52f317580794410b240259047",
+        "file": "hem-cmp-bitche-2026.html",
+    },
+    "hem-cmp-forbach": {
+        "name": "Page « CMP de Forbach », site des Hôpitaux de l'Est Mosellan, décembre 2026",
+        "title": "Hôpitaux de l'Est Mosellan, CMP de Forbach",
+        "edition": "décembre 2026",
+        "url": "https://hopitaux-est-mosellan.fr/service/cmp-de-forbach/",
+        "archive": "https://web.archive.org/web/20261219044357id_/https://hopitaux-est-mosellan.fr/service/cmp-de-forbach/",
+        "pinned": "archive",
+        "sha256": "fb48fb9de7e069382b580a617bc6d7d4424651d3b18a0605ae029abf4b2daefc",
+        "file": "hem-cmp-forbach-2026.html",
+    },
+    "hem-cmp-freyming": {
+        "name": "Page « CMP de Freyming », site des Hôpitaux de l'Est Mosellan, décembre 2026",
+        "title": "Hôpitaux de l'Est Mosellan, CMP de Freyming",
+        "edition": "décembre 2026",
+        "url": "https://hopitaux-est-mosellan.fr/service/cmp-de-freyming/",
+        "archive": "https://web.archive.org/web/20261219044415id_/https://hopitaux-est-mosellan.fr/service/cmp-de-freyming/",
+        "pinned": "archive",
+        "sha256": "b882efbcf18a594e9fec09a5b9ab477fa9097b5539b8ed1cc32f946ee03df7fc",
+        "file": "hem-cmp-freyming-2026.html",
+    },
+    "hem-cmpi-sarreguemines": {
+        "name": "Page « CMP Sarreguemines La Canopée », site des Hôpitaux de l'Est Mosellan, décembre 2026",
+        "title": "Hôpitaux de l'Est Mosellan, CMP Sarreguemines La Canopée",
+        "edition": "décembre 2026",
+        "url": "https://hopitaux-est-mosellan.fr/service/cmp-sarreguemines-la-canopee/",
+        "archive": "https://web.archive.org/web/20261219044512id_/https://hopitaux-est-mosellan.fr/service/cmp-sarreguemines-la-canopee/",
+        "pinned": "archive",
+        "sha256": "1cf4c844eca21b2db1c95ab9a3d23af1a46fda4e6bac76bda166f289a8ad9df9",
+        "file": "hem-cmpi-sarreguemines-2026.html",
+    },
+    "hem-cmpi-bitche": {
+        "name": "Page « CMP Bitche- Infanto-Juvénile », site des Hôpitaux de l'Est Mosellan, décembre 2026",
+        "title": "Hôpitaux de l'Est Mosellan, CMP Bitche- Infanto-Juvénile",
+        "edition": "décembre 2026",
+        "url": "https://hopitaux-est-mosellan.fr/service/cmp-bitche/",
+        "archive": "https://web.archive.org/web/20261219044415id_/https://hopitaux-est-mosellan.fr/service/cmp-bitche/",
+        "pinned": "archive",
+        "sha256": "bdc749488d3a7b00b2edc736d7f35995fb224710b48e857b2c738cdf119b7f20",
+        "file": "hem-cmpi-bitche-2026.html",
+    },
+    "hem-cmpi-forbach-freyming": {
+        "name": "Page « CMP Inter secteur Forbach/ Freyming », site des Hôpitaux de l'Est Mosellan, décembre 2026",
+        "title": "Hôpitaux de l'Est Mosellan, CMP Inter secteur Forbach/ Freyming",
+        "edition": "décembre 2026",
+        "url": "https://hopitaux-est-mosellan.fr/service/cmp-inter-secteur-forbach-freyming/",
+        "archive": "https://web.archive.org/web/20261219044415id_/https://hopitaux-est-mosellan.fr/service/cmp-inter-secteur-forbach-freyming/",
+        "pinned": "archive",
+        "sha256": "e90c098780daf4ae9794b90d2188bac3d32906a9421df7543de226f095b18fd9",
+        "file": "hem-cmpi-forbach-freyming-2026.html",
     },
 }
 
