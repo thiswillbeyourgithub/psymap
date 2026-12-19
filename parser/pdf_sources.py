@@ -46,6 +46,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-cannes-cmp": same (Alpes-Maritimes, a web page).
 - "chpl-cartes-adresses-secteurs": same (Nièvre).
 - "ch-pyrenees-*": same (Pyrénées-Atlantiques, web pages).
+- "ch-roanne-psychiatrie-adulte": same (Loire, a web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1407,6 +1408,20 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "919929d3430b3adc3d4239d272302615097b3af0078bf7103d1c01e484bede67",
         "file": "ch-pyrenees-oloron-2026.html",
+    },
+    # Loire, CH de Roanne. Its adult psychiatry page gives one CMP, with a
+    # phone for its "secteur 1" and "secteur 2": its two adult sectors, 42G01
+    # and 42G02, on the ANAP map. The page gives the CMP entrance without
+    # postcode; the hospital is in Roanne.
+    "ch-roanne-psychiatrie-adulte": {
+        "name": "Page « Psychiatrie adulte », site du CH de Roanne, décembre 2026",
+        "title": "CH de Roanne, psychiatrie adulte",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-roanne.fr/annuaire/annuaire-des-services/service-30-psychiatrie-adulte.html",
+        "archive": "https://web.archive.org/web/20261219071312id_/https://www.ch-roanne.fr/annuaire/annuaire-des-services/service-30-psychiatrie-adulte.html",
+        "pinned": "archive",
+        "sha256": "d1d9e7d17dbbb66ff420fa09fa0356602b4f7b1e03c58892169aeda7ff6b3885",
+        "file": "ch-roanne-psychiatrie-adulte-2026.html",
     },
 }
 

@@ -248,3 +248,5 @@ ch-pyrenees-garlin,0,64G02,CMP de Garlin,"Boulevard des remparts – 64330 GARLI
 ch-pyrenees-nay,0,64G03,CMP de Nay-Pontacq,"Place Berchon – 64800 NAY",05 59 80 75 60,
 ch-pyrenees-arudy,0,64G03,CMP d'Arudy,"4 rue des Pyrénées – 64260 ARUDY",05 59 80 75 94,"The page says sector G01, but Arudy is in 64G03 on the ANAP map."
 ch-pyrenees-oloron,0,64G04,CMP d'Oloron-Sainte-Marie,"1A avenue Fleming – 64400 OLORON-SAINTE-MARIE",05 59 80 75 00,"The page says sector G01, but Oloron-Sainte-Marie is in 64G04 on the ANAP map."
+ch-roanne-psychiatrie-adulte,0,42G01,Centre médico-psychologique de Roanne,"entrée 81 - 83 rue de Charlieu",04 77 44 32 81,"One CMP for both sectors, at the CH de Roanne (Roanne). The page names its sectors 1 and 2, the two adult sectors of the hospital on the ANAP map."
+ch-roanne-psychiatrie-adulte,0,42G02,Centre médico-psychologique de Roanne,"entrée 81 - 83 rue de Charlieu",04 77 44 32 80,"One CMP for both sectors, at the CH de Roanne (Roanne). The page names its sectors 1 and 2, the two adult sectors of the hospital on the ANAP map."
