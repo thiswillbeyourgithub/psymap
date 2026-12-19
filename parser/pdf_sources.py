@@ -73,6 +73,7 @@ being reviewed. Each one is parsed by its own module:
 - "chu-toulouse-cmp-enfants": transcribed_cmps.py (Haute-Garonne, web page).
 - "epsan-plaquette-i01": transcribed_cmps.py (Bas-Rhin).
 - "ch-rouffach-enfants": transcribed_cmps.py (Haut-Rhin, web page).
+- "chu-dijon-pedopsy", "chu-dijon-cmp-is-sur-tille": transcribed_cmps.py (Côte-d'Or, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1869,6 +1870,29 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "ed9603d0e0bbad2f5590fa4b1e7344dd2ad8dcbc656942a65d44a7e562fd6f96",
         "file": "chartreuse-cmp-simone-veil-2026.pdf",
+    },
+    # Côte-d'Or, CHU Dijon Bourgogne, pages du service de psychiatrie de
+    # l'enfant et de l'adolescent (secteur 21I01) : consultations à l'Hôpital
+    # d'enfants et CMP/CATTP d'Is-sur-Tille. Web pages.
+    "chu-dijon-pedopsy": {
+        "name": "CHU Dijon Bourgogne",
+        "title": "Psychiatrie de l'enfant et de l'adolescent",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-dijon.fr/service/psychiatrie-enfant-adolescent",
+        "archive": "https://web.archive.org/web/20261219191118id_/https://www.chu-dijon.fr/service/psychiatrie-enfant-adolescent",
+        "pinned": "archive",
+        "sha256": "38dfe75fb3e4754085b5d431da2bd98ec87abb5d3159571ecc178b3dee79299f",
+        "file": "chu-dijon-pedopsy-2026.html",
+    },
+    "chu-dijon-cmp-is-sur-tille": {
+        "name": "CHU Dijon Bourgogne",
+        "title": "CMP Is-sur-Tille",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-dijon.fr/service/psychiatrie-enfant-adolescent/cmp-sur-tille",
+        "archive": "https://web.archive.org/web/20261219191144id_/https://www.chu-dijon.fr/service/psychiatrie-enfant-adolescent/cmp-sur-tille",
+        "pinned": "archive",
+        "sha256": "c27c3098686cb7aef86911f84bfa2063f6c9a63054742ade0dec7df50d43056b",
+        "file": "chu-dijon-cmp-is-sur-tille-2026.html",
     },
 }
 
