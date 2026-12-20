@@ -2473,6 +2473,9 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
     # "Mèze" covers the canton of Mèze (34G08 on the ANAP map, filled by FINESS)
     # plus Saint-Jean-de-Védas, Fabrègues and part of Montpellier, which are
     # exactly 34G06: its Montpellier unit (CATTP Le Grand Chemin) goes there.
+    # "Ville II" is 34G02: the Santé.fr URLs of its Clinique Le Guilhem end in
+    # "montpellier-2-34g02", and those of the CATTP Le Grand Chemin in
+    # "34g02-34g06", so that CATTP serves both sectors.
     "unafam-herault-sectorisation": {
         "name": "Page « La sectorisation », UNAFAM Hérault, avril 2025",
         "title": "UNAFAM Hérault, la sectorisation",
