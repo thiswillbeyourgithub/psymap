@@ -195,6 +195,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-psychiatrie-enfant-et-adolescent-cmp-chateaubriant-44i05": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
 - "sante-fr-cmp-geronto-psychiatrie-cahors-46g01": transcribed_cmps.py (Lot, web page, keep_finess).
 - "sante-fr-cmp-adulte-la-clairiere-marvejols-48g01": transcribed_cmps.py (Lozère, web page, keep_finess).
+- "sante-fr-le-puy-cattp-enfants-43i01": transcribed_cmps.py (Haute-Loire, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -3985,6 +3986,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "590b57c01cae93926757fde36f7485228320e43d738220f46df49789286b5239",
         "file": "sante-fr-cmp-adulte-la-clairiere-marvejols-48g01-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr page of the CATTP enfants du Puy-en-Velay, sister of the CMP page
+    # above (no sector code on the page, only children's sector of Haute-Loire).
+    "sante-fr-le-puy-cattp-enfants-43i01": {
+        "name": "Fiche « CATTP enfants du Puy-en-Velay (CH Sainte-Marie) » (43I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CATTP enfants du Puy-en-Velay (CH Sainte-Marie) (43I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/le-puy-en-velay/chsm43-cattp-enfants-le-puy/cattp-enfants-le-puy",
+        "archive": "https://web.archive.org/web/20261220104806id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/le-puy-en-velay/chsm43-cattp-enfants-le-puy/cattp-enfants-le-puy",
+        "pinned": "archive",
+        "sha256": "cdd562bf8be2195f7066bb4ca925ac9e73b6e82d454440444c707c2703c1f4a7",
+        "file": "sante-fr-le-puy-cattp-enfants-43i01-2026.html",
         "keep_finess": True,
     },
 }
