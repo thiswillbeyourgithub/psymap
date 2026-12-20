@@ -204,6 +204,7 @@ being reviewed. Each one is parsed by its own module:
 - "vinatier-offre-de-soins-2023": transcribed_cmps.py (Rhône, CMP Mercières of 69G06, p. 6).
 - "ch-beziers-livret-consultations-2025": transcribed_cmps.py (Hérault, CMP Béziers of 34G12 and 34G14, p. 14).
 - "ptsm21-chrm-adultes": transcribed_cmps.py (Côte-d'Or, main adult CMP of 21G03 in Semur-en-Auxois, web page).
+- "ch-redon-cmp-2021": transcribed_cmps.py (Ille-et-Vilaine, adult CMP of 35G11, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4101,6 +4102,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "11db4ddfe8524ce7e431973fef7bf4e928bae411bab81934744163f0d32f1659",
         "file": "ptsm21-chrm-adultes-2026.html",
+    },
+    # Ille-et-Vilaine, CHI Redon-Carentoir, page of its adult CMP, which serves
+    # "le secteur géographique 35G11". The site has been in maintenance (503) since
+    # at least late 2026, so the last capture of the page (2021) is the copy. Web page.
+    "ch-redon-cmp-2021": {
+        "name": "CHI Redon-Carentoir",
+        "title": "Centre médico-psychologique (CMP)",
+        "edition": "septembre 2021",
+        "url": "https://www.ch-redon-carentoir.fr/patients/je-decouvre-les-services-1945.html?tx_stratishospital_services%5Bservice%5D=34&tx_stratishospital_services%5Baction%5D=show&tx_stratishospital_services%5Bcontroller%5D=Service&cHash=5a869f784653c7dfc66d8c2c652f5664",
+        "archive": "https://web.archive.org/web/20210918155849id_/https://www.ch-redon-carentoir.fr/patients/je-decouvre-les-services-1945.html?tx_stratishospital_services%5Bservice%5D=34&tx_stratishospital_services%5Baction%5D=show&tx_stratishospital_services%5Bcontroller%5D=Service&cHash=5a869f784653c7dfc66d8c2c652f5664",
+        "pinned": "archive",
+        "sha256": "bb31d749b924358013410879b4fbb98eafd4fff86a3ef159dc01019a8c5a1bcf",
+        "file": "ch-redon-cmp-2021.html",
     },
 }
 
