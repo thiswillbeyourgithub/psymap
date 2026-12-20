@@ -318,6 +318,7 @@ being reviewed. Each one is parsed by its own module:
 - "chcb-orok-bat": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
 - "chcb-orok-bat-hdj": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
 - "epsylan-ou-consulter": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
+- "ch-thuir-annuaire-structures": transcribed_cmps.py (Pyrénées-Orientales, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -5506,6 +5507,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "27be02fefbe8b41187193e0e1b87c938168deaef4cbcbc7865567a900e1863de",
         "file": "epsylan-ou-consulter-2025.html",
         "keep_finess": True,
+    },
+    # Pyrénées-Orientales. Le CH de Thuir liste ses structures par pôle, sans code de secteur ;
+    # adultes : code de la commune, enfants : mention « secteur Nord/Sud ». CMP du pôle Perpignan
+    # (Moulin à Vent, Wilson : 66G03 ou 66G05) et CMP intersectoriel de Perpignan omis. Pas de keep_finess : les unités FINESS
+    # restantes ont d'anciennes adresses (St-Paul rue Arago, Thuir enfants) ou ne sont plus listées (Saillagouse). Web page.
+    "ch-thuir-annuaire-structures": {
+        "name": "Centre hospitalier de Thuir",
+        "title": "Annuaire : une structure",
+        "edition": "juin 2026",
+        "url": "https://www.ch-thuir.fr/annuaire/une-structure/",
+        "archive": "https://web.archive.org/web/20260610154946id_/https://www.ch-thuir.fr/annuaire/une-structure/",
+        "pinned": "archive",
+        "sha256": "59a7d36fd471c48e979e55612911a7b1721fdc12f073d605b10aa4f831f2bd93",
+        "file": "ch-thuir-annuaire-structures-2026.html",
     },
 }
 
