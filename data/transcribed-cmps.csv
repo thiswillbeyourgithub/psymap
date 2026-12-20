@@ -812,3 +812,7 @@ chs-yonne-enf-sens,0,89I01,CMP enfants de Sens,"rue Louise et Léon Vernis, 8910
 chs-yonne-enf-joigny,0,89I02,CMP enfants de Joigny,"12 avenue d’Amélia, Les Champs Blancs, 89300 Joigny",03 86 92 18 95,Code de l'intersecteur infanto-juvénile déduit de la commune.
 chs-yonne-enf-stflorentin,0,89I02,CMP enfants de Saint-Florentin,"5 rue Just Meisonnasse, 89600 St-Florentin",03 86 43 76 75,Code de l'intersecteur infanto-juvénile déduit de la commune.
 chs-yonne-enf-avallon,0,89I02,CMP enfants d'Avallon,"4 rue de la fontaine neuve, 89200 Avallon",03 86 34 86 00,Code de l'intersecteur infanto-juvénile déduit de la commune.
+ch-george-sand-vierzon,0,18G03,CMP Vierzon Mehun,1 bis rue du Mouton 18100 VIERZON,02 48 52 98 30,Code du secteur déduit de l'unité FINESS à la même adresse.
+ch-george-sand-issoudun,0,18G04,CMP Issoudun Lignières,Avenue Jean Bonnefont 36100 ISSOUDUN,02 54 49 39 39,Code du secteur déduit de l'unité FINESS à la même adresse.
+ch-george-sand-vierzon-enf,0,18I01,CMPEA / CATTP / HJ - Vierzon,1 bis rue du Mouton 18100 VIERZON,02 48 52 97 60,Code du secteur déduit de l'unité FINESS à la même adresse.
+ch-george-sand-carolus,0,18I01,CMP / CATTP / HJ enfants - Carolus,1 rue Carolus 18000 BOURGES,02 48 67 86 86,Code du secteur déduit de l'unité FINESS à la même adresse.

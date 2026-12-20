@@ -291,6 +291,10 @@ being reviewed. Each one is parsed by its own module:
 - "chs-yonne-enf-joigny": transcribed_cmps.py (Yonne, web page).
 - "chs-yonne-enf-stflorentin": transcribed_cmps.py (Yonne, web page).
 - "chs-yonne-enf-avallon": transcribed_cmps.py (Yonne, web page).
+- "ch-george-sand-vierzon": transcribed_cmps.py (Cher, web page, keep_finess).
+- "ch-george-sand-issoudun": transcribed_cmps.py (Cher, web page, keep_finess).
+- "ch-george-sand-vierzon-enf": transcribed_cmps.py (Cher, web page, keep_finess).
+- "ch-george-sand-carolus": transcribed_cmps.py (Cher, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -5177,6 +5181,53 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "7465347a346e8ebf0d08af05b4dd67a9bb94562cd859e422fe7c53bc26c0948b",
         "file": "chs-yonne-enf-avallon-2026.html",
+    },
+    # Cher. Le CH George Sand publie une fiche par service (adresse, téléphone) sans code de
+    # secteur ; le code vient de l'unité FINESS à la même adresse, et les autres unités FINESS
+    # sont gardées (keep_finess). Web pages.
+    "ch-george-sand-vierzon": {
+        "name": "Centre hospitalier George Sand",
+        "title": "CMP Vierzon Mehun",
+        "edition": "décembre 2025",
+        "url": "https://www.ch-george-sand.fr/fiche-service.php?SID=21",
+        "archive": "https://web.archive.org/web/20251209194001id_/https://www.ch-george-sand.fr/fiche-service.php?SID=21",
+        "pinned": "archive",
+        "sha256": "27c95d856d23d86ff497e48db11547105d4ed2bc1dfdbd343b98854262655d18",
+        "file": "ch-george-sand-vierzon-2025.html",
+        "keep_finess": True,
+    },
+    "ch-george-sand-issoudun": {
+        "name": "Centre hospitalier George Sand",
+        "title": "CMP Issoudun Lignières",
+        "edition": "décembre 2024",
+        "url": "https://www.ch-george-sand.fr/fiche-service.php?SID=15",
+        "archive": "https://web.archive.org/web/20241213174250id_/https://www.ch-george-sand.fr/fiche-service.php?SID=15",
+        "pinned": "archive",
+        "sha256": "601b8007657f6e6257ce6cb842aadf477f721bac5c7b3e01619da3c8cbf3a8e1",
+        "file": "ch-george-sand-issoudun-2024.html",
+        "keep_finess": True,
+    },
+    "ch-george-sand-vierzon-enf": {
+        "name": "Centre hospitalier George Sand",
+        "title": "CMPEA / CATTP / HJ - Vierzon",
+        "edition": "décembre 2024",
+        "url": "https://www.ch-george-sand.fr/fiche-service.php?SID=42",
+        "archive": "https://web.archive.org/web/20241216123907id_/https://www.ch-george-sand.fr/fiche-service.php?SID=42",
+        "pinned": "archive",
+        "sha256": "7df0b1120ac72e3ba3e066e1799c1f5b56b8d05ccb291d8e6bc5d7036f245c35",
+        "file": "ch-george-sand-vierzon-enf-2024.html",
+        "keep_finess": True,
+    },
+    "ch-george-sand-carolus": {
+        "name": "Centre hospitalier George Sand",
+        "title": "CMP / CATTP / HJ enfants - Carolus",
+        "edition": "août 2026",
+        "url": "https://www.ch-george-sand.fr/fiche-service.php?SID=34",
+        "archive": "https://web.archive.org/web/20260811130517id_/https://www.ch-george-sand.fr/fiche-service.php?SID=34",
+        "pinned": "archive",
+        "sha256": "c0186c1af589e69576369809af8d114c41931651d064f3fd9af3b3877e1203e9",
+        "file": "ch-george-sand-carolus-2026.html",
+        "keep_finess": True,
     },
 }
 
