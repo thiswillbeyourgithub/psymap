@@ -133,6 +133,9 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-caussade-cmp-adulte-82g02": transcribed_cmps.py (Tarn-et-Garonne, web page, keep_finess).
 - "sante-fr-monistrol-cattp-adultes-43g01": transcribed_cmps.py (Haute-Loire, web page, keep_finess).
 - "sante-fr-saint-jean-en-royans-antenne-26g02": transcribed_cmps.py (Drôme, web page, keep_finess).
+- "ch-laborit-secteur-1-poitiers-loudun": transcribed_cmps.py (Vienne, web page, keep_finess).
+- "ch-laborit-secteur-2-poitiers-civray": transcribed_cmps.py (Vienne, web page, keep_finess).
+- "ch-laborit-secteur-3-poitiers-montmorillon": transcribed_cmps.py (Vienne, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -3213,6 +3216,42 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "59340502e8662385a8e56d5e63156970f1b6bb75978d2b334975babe24c08f37",
         "file": "sante-fr-saint-jean-en-royans-antenne-26g02-2026.html",
+        "keep_finess": True,
+    },
+    # CH Laborit pages of its adult sectors 1 to 3 (Poitiers) = ANAP 86G01 to 86G03:
+    # the Poitiers CMP (one entrance per sector) comes first, the antennas the
+    # pages only name stay listed from FINESS (keep_finess).
+    "ch-laborit-secteur-1-poitiers-loudun": {
+        "name": "Page « Le secteur 1 : Poitiers-Loudun » du CH Henri Laborit, août 2026",
+        "title": "CH Laborit, secteur 1 (Poitiers-Loudun)",
+        "edition": "août 2026",
+        "url": "https://ch-laborit.fr/presentation-du-chl/sectorisation-soins-adultes/secteur-1-poitiers-loudun/",
+        "archive": "https://web.archive.org/web/20260817043433id_/https://ch-laborit.fr/presentation-du-chl/sectorisation-soins-adultes/secteur-1-poitiers-loudun/",
+        "pinned": "archive",
+        "sha256": "b5361abaa3658be625fc62acfb64dcf04a8005eab67e2c2b358020a0784a3f17",
+        "file": "ch-laborit-secteur-1-poitiers-loudun-2026.html",
+        "keep_finess": True,
+    },
+    "ch-laborit-secteur-2-poitiers-civray": {
+        "name": "Page « Le secteur 2 : Poitiers-Civray » du CH Henri Laborit, juin 2026",
+        "title": "CH Laborit, secteur 2 (Poitiers-Civray)",
+        "edition": "juin 2026",
+        "url": "https://ch-laborit.fr/presentation-du-chl/sectorisation-soins-adultes/secteur-2-poitiers-civray/",
+        "archive": "https://web.archive.org/web/20260614043407id_/https://ch-laborit.fr/presentation-du-chl/sectorisation-soins-adultes/secteur-2-poitiers-civray/",
+        "pinned": "archive",
+        "sha256": "14b70f3aa1c3f2db1a8610001982b6c3becfb59d9e71f081ea9da8a275cfbf90",
+        "file": "ch-laborit-secteur-2-poitiers-civray-2026.html",
+        "keep_finess": True,
+    },
+    "ch-laborit-secteur-3-poitiers-montmorillon": {
+        "name": "Page « Le secteur 3 : Poitiers-Montmorillon » du CH Henri Laborit, août 2026",
+        "title": "CH Laborit, secteur 3 (Poitiers-Montmorillon)",
+        "edition": "août 2026",
+        "url": "https://ch-laborit.fr/presentation-du-chl/sectorisation-soins-adultes/secteur-3-poitiers-montmorillon/",
+        "archive": "https://web.archive.org/web/20260817040922id_/https://ch-laborit.fr/presentation-du-chl/sectorisation-soins-adultes/secteur-3-poitiers-montmorillon/",
+        "pinned": "archive",
+        "sha256": "ab68285c84d4be86f9250e807e9e2ff0f316984f17da74df724cb31377122e55",
+        "file": "ch-laborit-secteur-3-poitiers-montmorillon-2026.html",
         "keep_finess": True,
     },
 }
