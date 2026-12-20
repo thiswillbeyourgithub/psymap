@@ -206,6 +206,18 @@ being reviewed. Each one is parsed by its own module:
 - "ptsm21-chrm-adultes": transcribed_cmps.py (Côte-d'Or, main adult CMP of 21G03 in Semur-en-Auxois, web page).
 - "ch-redon-cmp-2021": transcribed_cmps.py (Ille-et-Vilaine, adult CMP of 35G11, web page).
 - "chs-savoie-structures-2026": transcribed_cmps.py (Savoie, adult sectors and child intersecteurs, web page).
+- "mazurelle-cmp-cattg-pasteur": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "mazurelle-cmp-cattg-hopital-de-jour-val-fleuri": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "mazurelle-cmp-hopital-de-jour-georges-millandy": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "mazurelle-cmp-cattg-toulouse-lautrec": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "mazurelle-cmp-cattg-hopital-de-jour-cytises": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "mazurelle-cmp-cattg-paul-verlaine": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "mazurelle-cmp-hopital-de-jour-gaston-chaissac": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "mazurelle-cmp-cattg-camille-claudel": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "mazurelle-cmp-adultes-melusine-la-chataigneraie": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "mazurelle-hdj-cmp-cattg-adultes-bleu-chevolleau": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "mazurelle-cmp-et-cattg-montaigu": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "mazurelle-cmp-cattg-de-chantonnay": transcribed_cmps.py (Vendée, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4130,6 +4142,142 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "fc42b7f0a8f9c5f683c9d4ef666a833072d377a3ae7ee6a7bc14ca364450a5c3",
         "file": "chs-savoie-structures-2026.html",
+    },
+    # Vendée, EPSM Georges Mazurelle: one page per CMP with address and phone; its sector
+    # (Littoral 1/2, Bocage 1/2) is only the page's breadcrumb, the code comes from the
+    # FINESS units of that sector. One CMP per page, so the other FINESS units stay
+    # ("keep_finess"). Web pages.
+    "mazurelle-cmp-cattg-pasteur": {
+        "name": "EPSM de Vendée Georges Mazurelle",
+        "title": "CMP-CATTG Pasteur",
+        "edition": "février 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-cattg-pasteur/",
+        "archive": "https://web.archive.org/web/20260217181026id_/https://www.ch-mazurelle.fr/cmp-cattg-pasteur/",
+        "pinned": "archive",
+        "sha256": "09cd90bec362975c313e6fb2d6115561ba08e93ec5f9d47f3072ea0b74b1a553",
+        "file": "mazurelle-cmp-cattg-pasteur.html",
+        "keep_finess": True,
+    },
+    "mazurelle-cmp-cattg-hopital-de-jour-val-fleuri": {
+        "name": "EPSM de Vendée Georges Mazurelle",
+        "title": "CMP-CATTG et Hôpital de Jour Le Val Fleuri",
+        "edition": "février 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-cattg-hopital-de-jour-val-fleuri/",
+        "archive": "https://web.archive.org/web/20260217183106id_/https://www.ch-mazurelle.fr/cmp-cattg-hopital-de-jour-val-fleuri/",
+        "pinned": "archive",
+        "sha256": "ba991a2b84f19a0087868bb3de4c98cc7bc909f453b7b4dc40091e31aa287375",
+        "file": "mazurelle-cmp-cattg-hopital-de-jour-val-fleuri.html",
+        "keep_finess": True,
+    },
+    "mazurelle-cmp-hopital-de-jour-georges-millandy": {
+        "name": "EPSM de Vendée Georges Mazurelle",
+        "title": "CMP et Hôpital de Jour Georges Millandy",
+        "edition": "janvier 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-hopital-de-jour-georges-millandy/",
+        "archive": "https://web.archive.org/web/20260118230907id_/https://www.ch-mazurelle.fr/cmp-hopital-de-jour-georges-millandy/",
+        "pinned": "archive",
+        "sha256": "f4094b34aab16899f8e9daf4c75e0327eb6c5fde39d792c31352fb2010a9bcdd",
+        "file": "mazurelle-cmp-hopital-de-jour-georges-millandy.html",
+        "keep_finess": True,
+    },
+    "mazurelle-cmp-cattg-toulouse-lautrec": {
+        "name": "EPSM de Vendée Georges Mazurelle",
+        "title": "CMP-CATTG Toulouse Lautrec",
+        "edition": "février 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-cattg-toulouse-lautrec/",
+        "archive": "https://web.archive.org/web/20260217173830id_/https://www.ch-mazurelle.fr/cmp-cattg-toulouse-lautrec/",
+        "pinned": "archive",
+        "sha256": "ff6b33c8c242ef857955d7c27223ad95e6b2016ad7ecb320606c140a9a0b5c77",
+        "file": "mazurelle-cmp-cattg-toulouse-lautrec.html",
+        "keep_finess": True,
+    },
+    "mazurelle-cmp-cattg-hopital-de-jour-cytises": {
+        "name": "EPSM de Vendée Georges Mazurelle",
+        "title": "CMP-CATTG et Hôpital de Jour Les Cytises",
+        "edition": "février 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-cattg-hopital-de-jour-cytises/",
+        "archive": "https://web.archive.org/web/20260217174348id_/https://www.ch-mazurelle.fr/cmp-cattg-hopital-de-jour-cytises/",
+        "pinned": "archive",
+        "sha256": "3e34efc748baebfedd1be18248a5bf95e0d8ae98ed6d4501faa6cc7b672d12c8",
+        "file": "mazurelle-cmp-cattg-hopital-de-jour-cytises.html",
+        "keep_finess": True,
+    },
+    "mazurelle-cmp-cattg-paul-verlaine": {
+        "name": "EPSM de Vendée Georges Mazurelle",
+        "title": "CMP-CATTG Paul Verlaine",
+        "edition": "février 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-cattg-paul-verlaine/",
+        "archive": "https://web.archive.org/web/20260217185223id_/https://www.ch-mazurelle.fr/cmp-cattg-paul-verlaine/",
+        "pinned": "archive",
+        "sha256": "1e6bcac536dcf0e0ff3ca6d1df4ce970fa1a294a704f7f9492477326de256159",
+        "file": "mazurelle-cmp-cattg-paul-verlaine.html",
+        "keep_finess": True,
+    },
+    "mazurelle-cmp-hopital-de-jour-gaston-chaissac": {
+        "name": "EPSM de Vendée Georges Mazurelle",
+        "title": "CMP et Hôpital de Jour Gaston Chaissac",
+        "edition": "avril 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-hopital-de-jour-gaston-chaissac/",
+        "archive": "https://web.archive.org/web/20260410130732id_/https://www.ch-mazurelle.fr/cmp-hopital-de-jour-gaston-chaissac/",
+        "pinned": "archive",
+        "sha256": "ecd918426c9d911332315e22bb3de697c83719e8ad6658d4968ce15e25fa50ec",
+        "file": "mazurelle-cmp-hopital-de-jour-gaston-chaissac.html",
+        "keep_finess": True,
+    },
+    "mazurelle-cmp-cattg-camille-claudel": {
+        "name": "EPSM de Vendée Georges Mazurelle",
+        "title": "CMP-CATTG Camille Claudel",
+        "edition": "février 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-cattg-camille-claudel/",
+        "archive": "https://web.archive.org/web/20260217180328id_/https://www.ch-mazurelle.fr/cmp-cattg-camille-claudel/",
+        "pinned": "archive",
+        "sha256": "ba007f22195459ee63d8dd4804d234fbfc3dcd9f4bcfce93b3cd46cb4cd653b2",
+        "file": "mazurelle-cmp-cattg-camille-claudel.html",
+        "keep_finess": True,
+    },
+    "mazurelle-cmp-adultes-melusine-la-chataigneraie": {
+        "name": "EPSM de Vendée Georges Mazurelle",
+        "title": "CMP adultes Mélusine La Chataigneraie",
+        "edition": "avril 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-adultes-melusine-la-chataigneraie/",
+        "archive": "https://web.archive.org/web/20260410131559id_/https://www.ch-mazurelle.fr/cmp-adultes-melusine-la-chataigneraie/",
+        "pinned": "archive",
+        "sha256": "e7bcd4b19a4f4d3af2d9f3a350c4f9c8296df448f334788e47f4b46e33e885df",
+        "file": "mazurelle-cmp-adultes-melusine-la-chataigneraie.html",
+        "keep_finess": True,
+    },
+    "mazurelle-hdj-cmp-cattg-adultes-bleu-chevolleau": {
+        "name": "EPSM de Vendée Georges Mazurelle",
+        "title": "Hôpital de jour, CMP et CATTG adultes Bleu Chevolleau",
+        "edition": "février 2026",
+        "url": "https://www.ch-mazurelle.fr/hdj-cmp-cattg-adultes-bleu-chevolleau/",
+        "archive": "https://web.archive.org/web/20260217175710id_/https://www.ch-mazurelle.fr/hdj-cmp-cattg-adultes-bleu-chevolleau/",
+        "pinned": "archive",
+        "sha256": "53116a95e247277ed843ab8b756ac022982293e6f77449aee15c5871072eae01",
+        "file": "mazurelle-hdj-cmp-cattg-adultes-bleu-chevolleau.html",
+        "keep_finess": True,
+    },
+    "mazurelle-cmp-et-cattg-montaigu": {
+        "name": "EPSM de Vendée Georges Mazurelle",
+        "title": "HDJ, CMP et CATTG Les P’tits K You",
+        "edition": "février 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-et-cattg-montaigu/",
+        "archive": "https://web.archive.org/web/20260217174412id_/https://www.ch-mazurelle.fr/cmp-et-cattg-montaigu/",
+        "pinned": "archive",
+        "sha256": "6a3ae3261727a19075d2f526c0fc7898d66142279d8ea64676fdbeadc5d57fbb",
+        "file": "mazurelle-cmp-et-cattg-montaigu.html",
+        "keep_finess": True,
+    },
+    "mazurelle-cmp-cattg-de-chantonnay": {
+        "name": "EPSM de Vendée Georges Mazurelle",
+        "title": "CMP-CATTG de Chantonnay",
+        "edition": "février 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-cattg-de-chantonnay/",
+        "archive": "https://web.archive.org/web/20260217172403id_/https://www.ch-mazurelle.fr/cmp-cattg-de-chantonnay/",
+        "pinned": "archive",
+        "sha256": "ecfdb335c604e92826f46d9c91bb44b9a706b11e0d4816694af1c331b226ad0e",
+        "file": "mazurelle-cmp-cattg-de-chantonnay.html",
+        "keep_finess": True,
     },
 }
 

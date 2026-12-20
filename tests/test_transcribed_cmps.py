@@ -37,7 +37,10 @@ def test_rows_are_on_their_page(key: str, page: int) -> None:
     path = source_path(key)
     if not path.exists():
         pytest.skip(f"{key} not downloaded: {path}")
-    raw = fitz.open(path)[page - 1].get_text() if page else page_text(path.read_text(encoding="utf-8"))
+    # errors="replace": some sites cut a character in half in their truncated
+    # news titles (ch-mazurelle.fr); the CMP text itself is intact.
+    html = None if page else path.read_text(encoding="utf-8", errors="replace")
+    raw = fitz.open(path)[page - 1].get_text() if page else page_text(html)
     # Padded with spaces so a match is always whole words ("1, rue" must
     # not match "11, rue").
     text = _INTERNATIONAL.sub(r"0\1", f" {norm(raw)} ")
