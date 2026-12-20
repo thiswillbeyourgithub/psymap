@@ -97,6 +97,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-la-valette-repertoire": transcribed_cmps.py (Creuse).
 - "ch-niort-cmp-saint-maixent": transcribed_cmps.py (Deux-Sèvres, web page).
 - "chu-saint-etienne-psy-gier": transcribed_cmps.py (Loire, web page).
+- "unafam-herault-sectorisation": transcribed_cmps.py (Hérault, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2464,6 +2465,20 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "5489e69f0efcc3d37ce760b31a430b55a77ddce0ac3c9d85c711a1f974387050",
         "file": "chu-saint-etienne-psy-gier-2025.html",
+    },
+    # Hérault, UNAFAM Hérault: page describing the seven CHU de Montpellier sectors
+    # with their extra-muros units. Only the "Nord-Est" sector is tied to a code:
+    # its towns (Prades-le-Lez, Grabels, Montferrier, Clapiers, cantons of Claret,
+    # Saint-Martin-de-Londres, Les Matelles) are those of 34G07 on the ANAP map.
+    "unafam-herault-sectorisation": {
+        "name": "Page « La sectorisation », UNAFAM Hérault, avril 2025",
+        "title": "UNAFAM Hérault, la sectorisation",
+        "edition": "avril 2025",
+        "url": "https://www.unafam.org/herault/la-sectorisation",
+        "archive": "https://web.archive.org/web/20260720224247id_/https://www.unafam.org/herault/la-sectorisation",
+        "pinned": "archive",
+        "sha256": "457d77cc062a8cb5f6a9d61417b27be41780cbc422380af4bacf5ef7f172eef4",
+        "file": "unafam-herault-sectorisation-2025.html",
     },
 }
 
