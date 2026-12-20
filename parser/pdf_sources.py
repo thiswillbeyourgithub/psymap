@@ -203,6 +203,7 @@ being reviewed. Each one is parsed by its own module:
 - "ptsm-doubs-annuaire-2023": transcribed_cmps.py (Doubs, CHU consultation of 25G04, p. 76).
 - "vinatier-offre-de-soins-2023": transcribed_cmps.py (Rhône, CMP Mercières of 69G06, p. 6).
 - "ch-beziers-livret-consultations-2025": transcribed_cmps.py (Hérault, CMP Béziers of 34G12 and 34G14, p. 14).
+- "ptsm21-chrm-adultes": transcribed_cmps.py (Côte-d'Or, main adult CMP of 21G03 in Semur-en-Auxois, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4087,6 +4088,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive": "https://web.archive.org/web/20251214142607id_/https://ch-beziers.fr/app/uploads/2025/06/Livret-Patients-Consultations-examens.pdf",
         "sha256": "6eb569452d31e14b68aacee09ca7fc628b3f65e816f6ecbddf91f308c05ce91f",
         "file": "ch-beziers-livret-consultations-2025.pdf",
+    },
+    # Côte-d'Or, CH Robert Morlevat (Semur-en-Auxois), PTSM21 page of the main
+    # adult CMP of 21G03 (the Saulieu and Montbard antennas have their own pages).
+    # The page slug is "__trashed-2" but it is live and listed by PTSM21. Web page.
+    "ptsm21-chrm-adultes": {
+        "name": "PTSM21",
+        "title": "CMP Adulte (CHRM)",
+        "edition": "juin 2026",
+        "url": "https://www.ptsm21.fr/a-qui-s-adresser/vous-souhaitez-un-rdv/__trashed-2/",
+        "archive": "https://web.archive.org/web/20260612204812id_/https://www.ptsm21.fr/a-qui-s-adresser/vous-souhaitez-un-rdv/__trashed-2/",
+        "pinned": "archive",
+        "sha256": "11db4ddfe8524ce7e431973fef7bf4e928bae411bab81934744163f0d32f1659",
+        "file": "ptsm21-chrm-adultes-2026.html",
     },
 }
 
