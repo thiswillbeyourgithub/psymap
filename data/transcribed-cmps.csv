@@ -479,3 +479,7 @@ ch-ravenel-cmp-cmp-enfants-saint-die-des-vosges,0,88I02,"Centre Médico-Psycholo
 ch-ravenel-hj-enfant-hj-saint-die-des-vosges,0,88I02,"Hôpital de Jour Enfant (HJ) Saint-Dié-des-Vosges","16 rue de l’Orient 88100 Saint-Dié-des-Vosges",03 29 42 10 76,"Unité du CH Ravenel ; la page ne donne pas le code du secteur, la commune de l'unité est en 88I02 selon l'ANAP."
 ch-ravenel-cmp-enfants-gerardmer,0,88I02,"Antenne Centre Médico-Psychologique Enfants et adolescents (CMP) Gérardmer","13B boulevard de la Jamagne, 88400 Gérardmer",03 29 60 06 33,"Unité du CH Ravenel ; la page ne donne pas le code du secteur, la commune de l'unité est en 88I02 selon l'ANAP."
 sante-fr-carcassonne-cmp-adulte-11g03,0,11G03,CMP-CATTP adulte Marcou 3 (USSAP),"1 Boulevard Marcou, 11000 Carcassonne",04 68 71 02 59,
+sante-fr-carcassonne-cmp-adulte-11g02,0,11G02,CMP adulte Marcou 2 (USSAP),"1 Boulevard Marcou, 11000 Carcassonne",04 68 71 88 78,
+sante-fr-marseille-cmp-lafon-13g02,0,13G02,CMP Lafon (AP-HM),"147 boulevard baille, 13005 Marseille",04 91 38 00 00,Numéro du standard de l'AP-HM.
+sante-fr-marseille-cmp-michelet-13g06,0,13G06,CMP Michelet (AP-HM),"44 Boulevard michelet, 13008 Marseille",04 91 22 04 00,
+sante-fr-vienne-cattp-38g14,0,38G14,CATTP adultes de Vienne,"Rue des Frères Lumière, 38200 Vienne",04 74 85 04 06,

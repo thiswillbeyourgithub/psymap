@@ -99,6 +99,10 @@ being reviewed. Each one is parsed by its own module:
 - "chu-saint-etienne-psy-gier": transcribed_cmps.py (Loire, web page).
 - "unafam-herault-sectorisation": transcribed_cmps.py (Hérault, web page).
 - "sante-fr-carcassonne-cmp-adulte-11g03": transcribed_cmps.py (Aude, web page).
+- "sante-fr-carcassonne-cmp-adulte-11g02": transcribed_cmps.py (Aude, web page).
+- "sante-fr-marseille-cmp-lafon-13g02": transcribed_cmps.py (Bouches-du-Rhône, web page).
+- "sante-fr-marseille-cmp-michelet-13g06": transcribed_cmps.py (Bouches-du-Rhône, web page).
+- "sante-fr-vienne-cattp-38g14": transcribed_cmps.py (Isère, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2804,6 +2808,50 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "d8a9634392cd6109f1f801c1de385e9bd587d4c1edc5a9c0fb46b35c622f741b",
         "file": "sante-fr-carcassonne-cmp-adulte-11g03-2026.html",
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, for sectors
+    # without any structure: USSAP CMP Marcou 2 of Carcassonne (11G02), AP-HM
+    # CMP Lafon (13G02, Marseille 5e and 6e) and CMP Michelet (13G06), CATTP
+    # of Vienne (38G14, ESMPI). 04 91 38 00 00 is the AP-HM switchboard.
+    "sante-fr-carcassonne-cmp-adulte-11g02": {
+        "name": "Fiche « Cmp adulte - 11g02 - carcassonne » de l'USSAP, Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte Carcassonne (11G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/carcassonne/ussap-chs-psychiatrie-adulte-cmp-citfa-emgp-empp-marcou-2-carcassonne/cmp-adulte-11g02-carcassonne",
+        "archive": "https://web.archive.org/web/20261220102140id_/https://www.sante.fr/centre-medico-psychologique-cmp/carcassonne/ussap-chs-psychiatrie-adulte-cmp-citfa-emgp-empp-marcou-2-carcassonne/cmp-adulte-11g02-carcassonne",
+        "pinned": "archive",
+        "sha256": "b13e79f2a0284a4f611227f49c3103c3958b433ef6dc730f12c85a50ab557a39",
+        "file": "sante-fr-carcassonne-cmp-adulte-11g02-2026.html",
+    },
+    "sante-fr-marseille-cmp-lafon-13g02": {
+        "name": "Fiche « Cmp lafon - secteur 13g02 » de l'AP-HM, Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Lafon Marseille (13G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-regional-chr/marseille-5e-arrondissement/ap-hm-hopital-de-la-conception-marseille/cmp-lafon-service-dassa-secteur-13g02-5eme-et-6eme-arrondissement",
+        "archive": "https://web.archive.org/web/20261220102314id_/https://www.sante.fr/centre-hospitalier-regional-chr/marseille-5e-arrondissement/ap-hm-hopital-de-la-conception-marseille/cmp-lafon-service-dassa-secteur-13g02-5eme-et-6eme-arrondissement",
+        "pinned": "archive",
+        "sha256": "65fb341085da118bd26744bc4cf528a50b1ec1103a9dbc7e0291911d7959def5",
+        "file": "sante-fr-marseille-cmp-lafon-13g02-2026.html",
+    },
+    "sante-fr-marseille-cmp-michelet-13g06": {
+        "name": "Fiche « Cmp michelet - secteur 13g06 » de l'AP-HM, Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Michelet Marseille (13G06)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-michelet-ap-hm/cmp-michelet-rehabilitation-psychosociale-secteur-13g06",
+        "archive": "https://web.archive.org/web/20261220102354id_/https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-michelet-ap-hm/cmp-michelet-rehabilitation-psychosociale-secteur-13g06",
+        "pinned": "archive",
+        "sha256": "23d2c3d9631e00176857f59fdf125bffa1a5411393dbbfc597fa4976f6f65a16",
+        "file": "sante-fr-marseille-cmp-michelet-13g06-2026.html",
+    },
+    "sante-fr-vienne-cattp-38g14": {
+        "name": "Fiche « Cattp vienne (38g14) », Santé.fr, décembre 2026",
+        "title": "Santé.fr, CATTP Vienne (38G14)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/vienne/cattp-adultes-vienne/cattp-vienne-38g14",
+        "archive": "https://web.archive.org/web/20261220102600id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/vienne/cattp-adultes-vienne/cattp-vienne-38g14",
+        "pinned": "archive",
+        "sha256": "e1266825c0faad8462c23dc3503610e3acbd864ac6bf0fe43f5fb9f9317b77be",
+        "file": "sante-fr-vienne-cattp-38g14-2026.html",
     },
 }
 
