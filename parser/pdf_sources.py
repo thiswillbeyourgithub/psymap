@@ -261,6 +261,8 @@ being reviewed. Each one is parsed by its own module:
 - "arhm-sjd-centre-medico-psychologique-5": transcribed_cmps.py (Rhône, web page).
 - "sante-mentale-ain-nous-orienter": transcribed_cmps.py (Ain, web page, keep_finess).
 - "chsm-privas-ou-consulter": transcribed_cmps.py (Ardèche, web page).
+- "ch-camille-claudel-cmp-adultes": transcribed_cmps.py (Charente, web page).
+- "ch-camille-claudel-cmp-enfants": transcribed_cmps.py (Charente, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4811,6 +4813,31 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "83267d6324d6481a2d5468b01aac78c6840cc179e9db6068ec173c4b65fad216",
         "file": "chsm-privas-ou-consulter-2026.html",
+    },
+    # Charente, CH Camille Claudel. Ses pages listent les CMP adultes et enfants sans code ;
+    # ses six secteurs internes (Cognac, Angoulême, Soyaux, Barbezieux, La Rochefoucauld,
+    # Ruffec) ne recoupent pas les quatre secteurs ANAP, donc chaque CMP va au secteur ANAP de
+    # sa commune. Les CMP d'Angoulême, commune partagée, sont repris dans chacun de ses
+    # secteurs. FINESS classe des unités adultes en 16I01/16I02, d'où pas de keep_finess. Web pages.
+    "ch-camille-claudel-cmp-adultes": {
+        "name": "CH Camille Claudel",
+        "title": "Troubles psychiques chez l'adulte",
+        "edition": "mai 2026",
+        "url": "https://ch-claudel.fr/offre-de-soins/soins-pour-adultes/troubles-psychiques-chez-ladulte/",
+        "archive": "https://web.archive.org/web/20260510205953id_/https://ch-claudel.fr/offre-de-soins/soins-pour-adultes/troubles-psychiques-chez-ladulte/",
+        "pinned": "archive",
+        "sha256": "3aef4f39089edf6f8155d3560a4a76b958050700b272252ce842cb702b0bf6c1",
+        "file": "ch-camille-claudel-cmp-adultes-2026.html",
+    },
+    "ch-camille-claudel-cmp-enfants": {
+        "name": "CH Camille Claudel",
+        "title": "Enfance (3-8 ans)",
+        "edition": "août 2026",
+        "url": "https://ch-claudel.fr/offre-de-soins/soins-enfants-adolescents-sante-mentale/enfance-3-8-ans/",
+        "archive": "https://web.archive.org/web/20260810040946id_/https://ch-claudel.fr/offre-de-soins/soins-enfants-adolescents-sante-mentale/enfance-3-8-ans/",
+        "pinned": "archive",
+        "sha256": "3ee51495946127247725929290953571ae54cd91a37dc0231491d8190e3a6ef4",
+        "file": "ch-camille-claudel-cmp-enfants-2026.html",
     },
 }
 

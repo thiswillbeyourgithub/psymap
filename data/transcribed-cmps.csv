@@ -756,3 +756,25 @@ ch-drome-vivarais-consultations,0,07G02,CMP adultes de Tournon,68 rue Antoine Sa
 ch-drome-vivarais-consultations,0,07G02,Centre de thérapie Résonances,494 rue Jean Moulin 07500 GUILHERAND-GRANGES,04 75 81 81 20,La page ne le nomme pas CMP ; FINESS y enregistre le CMP adulte de Guilherand-Granges.
 ch-drome-vivarais-consultations,0,07I01,CMP enfants de Tournon,64 rue Antoine Sartorio 07300 TOURNON,04 75 06 94 50,
 ch-drome-vivarais-consultations,0,07I01,CMP enfants de Guilherand-Granges,380 rue Montgolfier 07500 GUILHERAND GRANGES,04 75 81 54 18,
+ch-camille-claudel-cmp-adultes,0,16G01,CMP Cognac,32 rue des Champs du Château 16100 COGNAC,05 17 22 31 15,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-adultes,0,16G01,CMP Châteauneuf,Hôpital local - Place de l’église 16120 CHÂTEAUNEUF-SUR-CHARENTE,05 45 95 38 66,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-adultes,0,16G01,CMP Jarnac,Hôpital local - 14 rue Jacques Moreau 16200 JARNAC,05 45 95 38 66,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-adultes,0,16G01,CMP Angoulême,152 rue Alfred de Vigny 16000 ANGOULÊME,05 45 95 38 66,"Angoulême est partagée entre 16G01, 16G02 et 16G03 ; le dépliant du secteur Angoulême couvre des communes de 16G01 et 16G03."
+ch-camille-claudel-cmp-adultes,0,16G03,CMP Angoulême,152 rue Alfred de Vigny 16000 ANGOULÊME,05 45 95 38 66,"Angoulême est partagée entre 16G01, 16G02 et 16G03 ; le dépliant du secteur Angoulême couvre des communes de 16G01 et 16G03."
+ch-camille-claudel-cmp-adultes,0,16G02,CMP Soyaux,22 rue Maurice Ravel 16800 SOYAUX,05 45 24 22 10,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-adultes,0,16G02,CMP Saint-Yrieix,91 boulevard de Bretagne 16710 SAINT-YRIEIX-SUR-CHARENTE,05 45 24 22 10,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-adultes,0,16G02,CMP La Rochefoucauld,1bis avenue de la gare 16110 LA ROCHEFOUCAULD,05 45 23 25 44,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-adultes,0,16G02,CMP Chabanais,Maison de santé - 4 chemin des Bouvières 16150 CHABANAIS,05 45 23 25 44,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-adultes,0,16G02,CMP Montemboeuf,Mairie - 11 place de la Mairie 16310 MONTEMBOEUF,05 45 23 25 44,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-adultes,0,16G03,CMP Barbezieux,3 place du Champ de Foire 16300 BARBEZIEUX,05 45 78 95 25,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-adultes,0,16G03,CMP Chalais,Chemin des prés 16210 CHALAIS,05 45 78 95 25,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-adultes,0,16G03,CMP Montbron,29ter avenue du Général de Gaulle 16220 MONTBRON,05 45 23 25 44,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-adultes,0,16G04,CMP Confolens,Maison de santé - Allée des Freniers 16500 CONFOLENS,05 45 23 25 44,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-adultes,0,16G04,CMP Ruffec,22 rue de l’hôpital 16700 RUFFEC,05 45 31 00 96,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-adultes,0,16G04,CMP Terres-De-Haute-Charente,5bis rue des Paleines 16270 TERRES-DE-HAUTE-CHARENTE,05 45 84 19 73,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-enfants,0,16I01,CMP Angoulême Le Grand Essart,2 rue Charles Péguy 16000 ANGOULÊME,05 45 61 72 46,Angoulême est partagée entre 16I01 et 16I02 ; la page ne dit pas quel CMP sert quel quartier.
+ch-camille-claudel-cmp-enfants,0,16I02,CMP Angoulême Le Grand Essart,2 rue Charles Péguy 16000 ANGOULÊME,05 45 61 72 46,Angoulême est partagée entre 16I01 et 16I02 ; la page ne dit pas quel CMP sert quel quartier.
+ch-camille-claudel-cmp-enfants,0,16I01,CMP Angoulême Patipata,37 rue Léonce Guimberteau 16000 ANGOULÊME,05 45 25 10 40,Angoulême est partagée entre 16I01 et 16I02 ; la page ne dit pas quel CMP sert quel quartier.
+ch-camille-claudel-cmp-enfants,0,16I02,CMP Angoulême Patipata,37 rue Léonce Guimberteau 16000 ANGOULÊME,05 45 25 10 40,Angoulême est partagée entre 16I01 et 16I02 ; la page ne dit pas quel CMP sert quel quartier.
+ch-camille-claudel-cmp-enfants,0,16I01,CMP Barbezieux les Passeroses,23-24 allée des Pinsons 16300 BARBEZIEUX,05 45 78 82 00,Secteur ANAP de la commune du CMP.
+ch-camille-claudel-cmp-enfants,0,16I02,CMP Chasseneuil Les Orpins,1 rue du grand pré 16260 CHASSENEUIL,05 45 37 62 62,Secteur ANAP de la commune du CMP.
