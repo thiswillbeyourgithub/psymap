@@ -8,7 +8,9 @@ Written with Claude Code.
 import doctest
 
 import finess_parser
-from finess_parser import attach
+from finess_parser import attach, same_structure
+from hdf_parser import Cmp
+from pdf_sources import PDF_SOURCES
 from paths import FINESS_FILE
 
 ENTRIES = [
@@ -74,6 +76,21 @@ def test_built_finess_sectors(france: dict) -> None:
     assert france["guides"]["finess"]["link"].startswith("https://www.data.gouv.fr/")
     for code, s in fin.items():
         assert s["st"] and s["st"][0]["note"].startswith(f"N° FINESS {s['page']}."), code
+
+
+def test_built_keep_finess(france: dict) -> None:
+    """A source with "keep_finess" (a Santé.fr page of one CMP) comes first in
+    its sector, followed by the other FINESS units, without the FINESS copy of
+    the structure it gives (Saint-Affrique 12G05: 69 boulevard de Verdun once)."""
+    kept = {k: s for k, s in france["sectors"].items() if PDF_SOURCES.get(s["g"], {}).get("keep_finess")}
+    assert len(kept) >= 10
+    for code, s in kept.items():
+        cmps = [Cmp(code=code, name=t["n"], address=t["a"], phones=[], page=0) for t in s["st"]]
+        assert not s["st"][0].get("note", "").startswith("N° FINESS") and len(cmps) > 1, code
+        assert all(t.get("note", "").startswith("N° FINESS") for t in s["st"][1:]), code
+        assert not any(same_structure(cmps[0], c) for c in cmps[1:]), code
+    assert [t["a"] for t in kept["12G05"]["st"]].count("69 Boulevard de Verdun, 12400 Saint-Affrique") == 1
+    assert not any("69, boulevard de Verdun" in t["a"] for t in kept["12G05"]["st"])
 
 
 def test_no_c1_characters() -> None:

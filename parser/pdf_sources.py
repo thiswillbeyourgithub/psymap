@@ -103,6 +103,16 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-marseille-cmp-lafon-13g02": transcribed_cmps.py (Bouches-du-Rhône, web page).
 - "sante-fr-marseille-cmp-michelet-13g06": transcribed_cmps.py (Bouches-du-Rhône, web page).
 - "sante-fr-vienne-cattp-38g14": transcribed_cmps.py (Isère, web page).
+- "sante-fr-saint-affrique-cmp-adultes-12g05": transcribed_cmps.py (Aveyron, web page, keep_finess).
+- "sante-fr-rodez-cmp-adolescents-12i01": transcribed_cmps.py (Aveyron, web page, keep_finess).
+- "sante-fr-marseille-cmp-pressense-13g11": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-marseille-cmp-marine-blanche-13g14": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-marseille-cmp-hugues-enfants-13i03": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-lodeve-cmp-adulte-34g04": transcribed_cmps.py (Hérault, web page, keep_finess).
+- "sante-fr-mende-cmp-enfants-48i01": transcribed_cmps.py (Lozère, web page, keep_finess).
+- "sante-fr-ceret-cmp-adulte-66g04": transcribed_cmps.py (Pyrénées-Orientales, web page, keep_finess).
+- "sante-fr-graulhet-consultations-adolescent-81i02": transcribed_cmps.py (Tarn, web page, keep_finess).
+- "sante-fr-moissac-cmp-adulte-82g03": transcribed_cmps.py (Tarn-et-Garonne, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2852,6 +2862,120 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "e1266825c0faad8462c23dc3503610e3acbd864ac6bf0fe43f5fb9f9317b77be",
         "file": "sante-fr-vienne-cattp-38g14-2026.html",
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page
+    # (the second one is the hospital switchboard).
+    "sante-fr-saint-affrique-cmp-adultes-12g05": {
+        "name": "Fiche « CMP adultes de Saint-Affrique (CH Millau) » (12G05), Santé.fr, septembre 2026",
+        "title": "Santé.fr, CMP adultes de Saint-Affrique (CH Millau) (12G05)",
+        "edition": "septembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-affrique/ch-millau-psychiatrie-adulte-cmp-st-affrique/cmp-adultes-saint-affrique-12g05",
+        "archive": "https://web.archive.org/web/20260905085551id_/https://www.sante.fr/centre-medico-psychologique-cmp/saint-affrique/ch-millau-psychiatrie-adulte-cmp-st-affrique/cmp-adultes-saint-affrique-12g05",
+        "pinned": "archive",
+        "sha256": "aeb41e0759ecb1797e8ce5bcf284c4f636f8d25435e472e8087f50914150e228",
+        "file": "sante-fr-saint-affrique-cmp-adultes-12g05-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-rodez-cmp-adolescents-12i01": {
+        "name": "Fiche « CMP adolescents de Rodez (CH Rodez) » (12I01), Santé.fr, juillet 2026",
+        "title": "Santé.fr, CMP adolescents de Rodez (CH Rodez) (12I01)",
+        "edition": "juillet 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/rodez/ch-rodez-psychiatrie-adolescents-cmp-rodez/cmp-adolescents-rodez-12i01",
+        "archive": "https://web.archive.org/web/20260710145410id_/https://www.sante.fr/centre-medico-psychologique-cmp/rodez/ch-rodez-psychiatrie-adolescents-cmp-rodez/cmp-adolescents-rodez-12i01",
+        "pinned": "archive",
+        "sha256": "19cdd446624ced691fc196f41df15d377cbe2475a8c082ebb45505e64a892878",
+        "file": "sante-fr-rodez-cmp-adolescents-12i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-marseille-cmp-pressense-13g11": {
+        "name": "Fiche « CMP Pressensé (CHS Édouard Toulouse) » (13G11), Santé.fr, août 2026",
+        "title": "Santé.fr, CMP Pressensé (CHS Édouard Toulouse) (13G11)",
+        "edition": "août 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-pressense-chs-edouard-toulouse/cmp-pressense-secteur-13g11",
+        "archive": "https://web.archive.org/web/20260814121257id_/https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-pressense-chs-edouard-toulouse/cmp-pressense-secteur-13g11",
+        "pinned": "archive",
+        "sha256": "aae3b484e7fd5fe8236c1acf0167b92840412027b05ee6216f3fe4d364e558e1",
+        "file": "sante-fr-marseille-cmp-pressense-13g11-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-marseille-cmp-marine-blanche-13g14": {
+        "name": "Fiche « CMP La Marine Blanche (CHS Édouard Toulouse) » (13G14), Santé.fr, août 2026",
+        "title": "Santé.fr, CMP La Marine Blanche (CHS Édouard Toulouse) (13G14)",
+        "edition": "août 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-la-marine-blanche-chs-edouard-toulouse/cmp-marine-blanche-secteur-13g14",
+        "archive": "https://web.archive.org/web/20260809192438id_/https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-la-marine-blanche-chs-edouard-toulouse/cmp-marine-blanche-secteur-13g14",
+        "pinned": "archive",
+        "sha256": "30cc4a02a93b99a642e4c384d2a31871a6c66bf849fd10319db006f35b1d6c83",
+        "file": "sante-fr-marseille-cmp-marine-blanche-13g14-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-marseille-cmp-hugues-enfants-13i03": {
+        "name": "Fiche « CMP Hugues enfants » (13I03), Santé.fr, août 2026",
+        "title": "Santé.fr, CMP Hugues enfants (13I03)",
+        "edition": "août 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-hugues-enfants/cmp-hugues-enfants-secteur-13i03",
+        "archive": "https://web.archive.org/web/20260811201625id_/https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-hugues-enfants/cmp-hugues-enfants-secteur-13i03",
+        "pinned": "archive",
+        "sha256": "0196071e3569ae163c8123a2c96c2e526cc98aa08d2355e5e8006695400008d3",
+        "file": "sante-fr-marseille-cmp-hugues-enfants-13i03-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-lodeve-cmp-adulte-34g04": {
+        "name": "Fiche « CMP adulte de Lodève (CHU Montpellier) » (34G04), Santé.fr, juin 2026",
+        "title": "Santé.fr, CMP adulte de Lodève (CHU Montpellier) (34G04)",
+        "edition": "juin 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lodeve/chu-montpellier-psychiatrie-adulte-cmp-cattp-lodeve/cmp-adulte-lodeve-34g04",
+        "archive": "https://web.archive.org/web/20260616063105id_/https://www.sante.fr/centre-medico-psychologique-cmp/lodeve/chu-montpellier-psychiatrie-adulte-cmp-cattp-lodeve/cmp-adulte-lodeve-34g04",
+        "pinned": "archive",
+        "sha256": "ba6d07bee4803b7d4004e2047f2c6189e8fc0abc718ac882037e1eb8e9db9f86",
+        "file": "sante-fr-lodeve-cmp-adulte-34g04-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-mende-cmp-enfants-48i01": {
+        "name": "Fiche « CMP infanto-juvénile enfants de Mende (CH François Tosquelles) » (48I01), Santé.fr, septembre 2026",
+        "title": "Santé.fr, CMP infanto-juvénile enfants de Mende (CH François Tosquelles) (48I01)",
+        "edition": "septembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/mende/ch-francois-tosquelles-psychiatrie-infanto-juvenile-cmp-enfants-mende/cmp-infanto-juvenile-enfants-mende-48i01",
+        "archive": "https://web.archive.org/web/20260905170122id_/https://www.sante.fr/centre-medico-psychologique-cmp/mende/ch-francois-tosquelles-psychiatrie-infanto-juvenile-cmp-enfants-mende/cmp-infanto-juvenile-enfants-mende-48i01",
+        "pinned": "archive",
+        "sha256": "c2d3ae71f5e878a50f1226486ce2a9c103a6a7a03a95a262a77343f550ef944f",
+        "file": "sante-fr-mende-cmp-enfants-48i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-ceret-cmp-adulte-66g04": {
+        "name": "Fiche « CMP adulte de Céret (CH Thuir) » (66G04), Santé.fr, juin 2026",
+        "title": "Santé.fr, CMP adulte de Céret (CH Thuir) (66G04)",
+        "edition": "juin 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ceret/ch-thuir-psychiatrie-adulte-cmp-ceret/cmp-adulte-ceret-66g04",
+        "archive": "https://web.archive.org/web/20260605215658id_/https://www.sante.fr/centre-medico-psychologique-cmp/ceret/ch-thuir-psychiatrie-adulte-cmp-ceret/cmp-adulte-ceret-66g04",
+        "pinned": "archive",
+        "sha256": "7ed22b9e7fd843bc9c10ad5f62b2ced9729e655a6ac30aacc1c20db26b20102e",
+        "file": "sante-fr-ceret-cmp-adulte-66g04-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-graulhet-consultations-adolescent-81i02": {
+        "name": "Fiche « Consultations psychiatrie adolescent de Graulhet (CH Lavaur) » (81I02), Santé.fr, juin 2026",
+        "title": "Santé.fr, Consultations psychiatrie adolescent de Graulhet (CH Lavaur) (81I02)",
+        "edition": "juin 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/graulhet/ch-lavaur-psychiatrie-adolescent-lieu-consult-graulhet/consultations-psychiatrie-adolescent-graulhet-81i02",
+        "archive": "https://web.archive.org/web/20260605223829id_/https://www.sante.fr/centre-medico-psychologique-cmp/graulhet/ch-lavaur-psychiatrie-adolescent-lieu-consult-graulhet/consultations-psychiatrie-adolescent-graulhet-81i02",
+        "pinned": "archive",
+        "sha256": "6f84506c542efe09ddd4396d07b1ba6027fe03ec0b5368f239c34d6e60047142",
+        "file": "sante-fr-graulhet-consultations-adolescent-81i02-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-moissac-cmp-adulte-82g03": {
+        "name": "Fiche « CMP adulte de Moissac (CH Montauban) » (82G03), Santé.fr, juillet 2026",
+        "title": "Santé.fr, CMP adulte de Moissac (CH Montauban) (82G03)",
+        "edition": "juillet 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/moissac/ch-montauban-psychiatrie-adulte-cmp-moissac/cmp-adulte-moissac-82g03",
+        "archive": "https://web.archive.org/web/20260711210433id_/https://www.sante.fr/centre-medico-psychologique-cmp/moissac/ch-montauban-psychiatrie-adulte-cmp-moissac/cmp-adulte-moissac-82g03",
+        "pinned": "archive",
+        "sha256": "88af90c7697b8ebbd6ef531ecf5ae3c2a44f4b7bddb9c15ad418515e99045f93",
+        "file": "sante-fr-moissac-cmp-adulte-82g03-2026.html",
+        "keep_finess": True,
     },
 }
 
