@@ -159,6 +159,10 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-consultation-psychiatrie-adulte-la-traversiere-montpellier-nord-est-34g07": transcribed_cmps.py (Hérault, web page).
 - "sante-fr-cmp-ch-ainay-03g07": transcribed_cmps.py (Allier, web page, keep_finess).
 - "sante-fr-cattg-03g07": transcribed_cmps.py (Allier, web page, keep_finess).
+- "sante-fr-cmp-lile-verte-secteur-13g10": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-cmp-belle-de-mai-secteur-13g12": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-cmp-villa-blanche-13g19": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-cmp-villa-melodie-13g21": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -3541,6 +3545,53 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "e26c805dd6c774ef6fefd25888ef7d94826044bcb084490ac4b404a234b35073",
         "file": "sante-fr-cattg-03g07-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-lile-verte-secteur-13g10": {
+        "name": "Fiche « CMP L'Île Verte de La Ciotat » (13G10), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP L'Île Verte de La Ciotat (13G10)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/la-ciotat/cmp-cattp-lile-verte/cmp-lile-verte-secteur-13g10",
+        "archive": "https://web.archive.org/web/20261220110622id_/https://www.sante.fr/centre-medico-psychologique-cmp/la-ciotat/cmp-cattp-lile-verte/cmp-lile-verte-secteur-13g10",
+        "pinned": "archive",
+        "sha256": "1d28524dd7e204c261684f4dd09bdcc14122ccc22bff93356c20d6feabe0ec32",
+        "file": "sante-fr-cmp-lile-verte-secteur-13g10-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-belle-de-mai-secteur-13g12": {
+        "name": "Fiche « CMP Belle de Mai » (13G12), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Belle de Mai (13G12)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-belle-de-mai-chs-edouard-toulouse/cmp-belle-de-mai-secteur-13g12",
+        "archive": "https://web.archive.org/web/20261220110702id_/https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-belle-de-mai-chs-edouard-toulouse/cmp-belle-de-mai-secteur-13g12",
+        "pinned": "archive",
+        "sha256": "8463225ae5161b49a354d160d803278f5acd1f3cec1d04059ff427a24a3fb28b",
+        "file": "sante-fr-cmp-belle-de-mai-secteur-13g12-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-villa-blanche-13g19": {
+        "name": "Fiche « CMP Villa Blanche de Salon-de-Provence » (13G19), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Villa Blanche de Salon-de-Provence (13G19)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/salon-de-provence/cmp-villa-blanche/cmp-villa-blanche-13g19",
+        "archive": "https://web.archive.org/web/20261220110915id_/https://www.sante.fr/centre-medico-psychologique-cmp/salon-de-provence/cmp-villa-blanche/cmp-villa-blanche-13g19",
+        "pinned": "archive",
+        "sha256": "79842a13822caa2947b42e4dfbca27069092bec7f8b2ddde391b0c847408ca65",
+        "file": "sante-fr-cmp-villa-blanche-13g19-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-villa-melodie-13g21": {
+        "name": "Fiche « CMP Villa Mélodie de Vitrolles » (13G21), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Villa Mélodie de Vitrolles (13G21)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/vitrolles/cmp-villa-melodie/cmp-villa-melodie-13g21",
+        "archive": "https://web.archive.org/web/20261220111014id_/https://www.sante.fr/centre-medico-psychologique-cmp/vitrolles/cmp-villa-melodie/cmp-villa-melodie-13g21",
+        "pinned": "archive",
+        "sha256": "3b8cb674a6abe36d7e118bd8334ab13237204bcbb56202944a90ec0afbe967a7",
+        "file": "sante-fr-cmp-villa-melodie-13g21-2026.html",
         "keep_finess": True,
     },
 }
