@@ -93,6 +93,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-petit-quevilly-cmp", "sante-fr-grand-quevilly-cattp-arcades": transcribed_cmps.py (Seine-Maritime, web pages).
 - "sante-fr-brioude-cmp-adultes", "sante-fr-brioude-cattp-adultes": transcribed_cmps.py (Haute-Loire, web pages).
 - "sante-fr-belfort-cmp-basquiat": transcribed_cmps.py (Territoire de Belfort, web page).
+- "sante-fr-montbeliard-cmpa": transcribed_cmps.py (Doubs, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2410,6 +2411,17 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "6c05e2b5a0860274ba3ebbcf2ef0967a753d9706bf5d7dc035a967f940e3becf",
         "file": "sante-fr-belfort-cmp-basquiat-2026.html",
+    },
+    # Santé.fr (ROR) page of the adult CMP of Montbéliard (AHBFC), sector 25G06.
+    "sante-fr-montbeliard-cmpa": {
+        "name": "Fiche « Cmpa montbeliard », Santé.fr, juillet 2026",
+        "title": "Santé.fr, CMP adultes de Montbéliard (AHBFC)",
+        "edition": "juillet 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/montbeliard/cmpa-montbeliard",
+        "archive": "https://web.archive.org/web/20260715144239id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/montbeliard/cmpa-montbeliard",
+        "pinned": "archive",
+        "sha256": "6a1d45e76f28c4612e08b884807a625bb57f5db5ced6387a9976689994905ee1",
+        "file": "sante-fr-montbeliard-cmpa-2026.html",
     },
 }
 
