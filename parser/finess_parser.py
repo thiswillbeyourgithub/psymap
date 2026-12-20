@@ -210,7 +210,10 @@ def same_structure(a: Cmp, b: Cmp) -> bool:
     same postcode and same house number (or the same street words when
     either has no number). Drops the FINESS copy of a structure a source
     gives (build_data: sources with "keep_finess"), while the CATTP at the
-    address of a CMP stays.
+    address of a CMP stays. FINESS often gives a CEDEX postcode (43009 for
+    43000 Le Puy-en-Velay): another postcode of the same town also matches,
+    but then the street words must match too (35 boulevard Hugues 13012 and
+    35 rue Paradis 13001 are two places of Marseille).
 
     >>> c = lambda n, a: Cmp(code="03G01", name=n, address=a, phones=[], page=0)
     >>> s = c("CMP adultes", "107 Rue Jean de Lingendes, 03290 Dompierre-sur-Besbre")
@@ -220,18 +223,25 @@ def same_structure(a: Cmp, b: Cmp) -> bool:
     False
     >>> same_structure(s, c("CMP Adult Lapalisse", "2, rue de la Gare, 03120 Lapalisse"))
     False
+    >>> p = c("CMP enfants", "50 Route de Montredon, 43000 Le Puy-en-Velay")
+    >>> same_structure(p, c("CMP Enfants le Puy", "50, route de Montredon, 43009 Le Puy-en-Velay Cedex"))
+    True
+    >>> m = c("CMP", "35 Boulevard Hugues, 13012 Marseille")
+    >>> same_structure(m, c("CMP", "35, rue Paradis, 13001 Marseille")), same_structure(m, c("CMP", "35, rue Paradis, 13012 Marseille"))
+    (False, True)
     """
     if kind(a.name) != kind(b.name):
         return False
-    pa, pb = norm(a.address), norm(b.address)
-    cp = [re.findall(r"\b\d{5}\b", x) for x in (pa, pb)]
-    if not cp[0] or cp[0][-1:] != cp[1][-1:]:
+    place = [re.fullmatch(r"(.*)\b(\d{5})\b(.*)", norm(x.address)) for x in (a, b)]
+    if not place[0] or not place[1]:
         return False
-    street = [re.sub(r"\b\d{5}\b.*", "", x) for x in (pa, pb)]
+    street, cp, town = zip(*(p.groups() for p in place))
+    words = [set(re.findall(r"[A-Z]{4,}", x)) for x in street]
+    if cp[0] != cp[1] and (re.sub(r" ?CEDEX.*", "", town[0]) != re.sub(r" ?CEDEX.*", "", town[1]) or not words[0] & words[1]):
+        return False
     num = [re.match(r"(\d+)\b", x) for x in street]
     if num[0] and num[1]:
         return num[0].group(1) == num[1].group(1)
-    words = [set(re.findall(r"[A-Z]{4,}", x)) for x in street]
     return bool(words[0] & words[1])
 
 
