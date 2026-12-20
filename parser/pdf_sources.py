@@ -317,6 +317,7 @@ being reviewed. Each one is parsed by its own module:
 - "chcb-hasparren": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
 - "chcb-orok-bat": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
 - "chcb-orok-bat-hdj": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
+- "epsylan-ou-consulter": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -5492,6 +5493,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "7fd2bc627767be1ee8d9c7b2fdc9ba5c3ae2445eeb2e6e326600a1294bfa79d2",
         "file": "chcb-orok-bat-hdj-2025.html",
+    },
+    # Loire-Atlantique. EPSYLAN (Blain) liste ses CMP adultes sans code de secteur ;
+    # le code vient de la commune. keep_finess garde les CATTG FINESS. Web page.
+    "epsylan-ou-consulter": {
+        "name": "EPSYLAN (Établissement psychiatrique de Loire-Atlantique Nord)",
+        "title": "Où consulter",
+        "edition": "octobre 2025",
+        "url": "https://www.ch-epsylan.fr/votre-parcours-de-soins/ou-consulter/",
+        "archive": "https://web.archive.org/web/20251016031457id_/https://www.ch-epsylan.fr/votre-parcours-de-soins/ou-consulter/",
+        "pinned": "archive",
+        "sha256": "27be02fefbe8b41187193e0e1b87c938168deaef4cbcbc7865567a900e1863de",
+        "file": "epsylan-ou-consulter-2025.html",
+        "keep_finess": True,
     },
 }
 
