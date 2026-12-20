@@ -92,6 +92,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-montceau-cmp-adulte", "sante-fr-montceau-cmp-enfant": transcribed_cmps.py (Saône-et-Loire, web pages).
 - "sante-fr-petit-quevilly-cmp", "sante-fr-grand-quevilly-cattp-arcades": transcribed_cmps.py (Seine-Maritime, web pages).
 - "sante-fr-brioude-cmp-adultes", "sante-fr-brioude-cattp-adultes": transcribed_cmps.py (Haute-Loire, web pages).
+- "sante-fr-belfort-cmp-basquiat": transcribed_cmps.py (Territoire de Belfort, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2398,6 +2399,17 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "f13d83ae5e60f37e79032e68931a56c098d63d5631449b334485c0a1723a21ba",
         "file": "sante-fr-brioude-cattp-adultes-2026.html",
+    },
+    # Santé.fr (ROR) page of the adolescent CMP Basquiat in Belfort, sector 90I01.
+    "sante-fr-belfort-cmp-basquiat": {
+        "name": "Fiche « Cmp adolescent basquiat », Santé.fr, juillet 2026",
+        "title": "Santé.fr, CMP adolescent Basquiat (Belfort)",
+        "edition": "juillet 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/belfort/centre-medico-psychologique-adolescent-basquiat/cmp-adolescent-basquiat",
+        "archive": "https://web.archive.org/web/20260717050813id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/belfort/centre-medico-psychologique-adolescent-basquiat/cmp-adolescent-basquiat",
+        "pinned": "archive",
+        "sha256": "6c05e2b5a0860274ba3ebbcf2ef0967a753d9706bf5d7dc035a967f940e3becf",
+        "file": "sante-fr-belfort-cmp-basquiat-2026.html",
     },
 }
 

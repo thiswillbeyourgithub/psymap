@@ -131,7 +131,7 @@ def test_built_tiers(data: dict, france: dict) -> None:
     assert tiers["92"] == tiers["94"] == "fragile"  # 2018 guides
     assert tiers["59"] == tiers["35"] == "fragile"  # ANAP map plus a CMP document
     assert tiers["01"] == "probable"  # ANAP map plus CMPs deduced from FINESS
-    assert "unchecked" in tiers.values()
+    assert "unchecked" not in tiers.values()  # every department has a CMP source (90 the last)
     assert "absent" not in tiers.values()
     # Every Paris arrondissement has its sectors and CMPs; the ANAP map
     # alone has none. In the 31, the communes of the child sector 31I03
