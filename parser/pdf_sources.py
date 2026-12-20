@@ -219,6 +219,7 @@ being reviewed. Each one is parsed by its own module:
 - "mazurelle-cmp-et-cattg-montaigu": transcribed_cmps.py (Vendée, web page, keep_finess).
 - "mazurelle-cmp-cattg-de-chantonnay": transcribed_cmps.py (Vendée, web page, keep_finess).
 - "ch-lvo-sante-mentale-2025": transcribed_cmps.py (Vendée, 85G05, web page).
+- "ch-st-cyr-annuaire-2025": transcribed_cmps.py (Rhône, CH Saint-Cyr pôles G34, G35, I14, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4291,6 +4292,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "f3e344f19cec0b1b2d4ac41a3e8b59a69ee25604ddb985fc3def9a13fc5779e8",
         "file": "ch-lvo-sante-mentale-2025.html",
+    },
+    # Rhône, CH de Saint-Cyr-au-Mont-d'Or, page "Annuaires": the outpatient structures of its
+    # pôles G34, G35 (adults) and I14 (children) with address and phone. The page uses pôle names,
+    # not ANAP codes, so each code comes from the FINESS unit at the same address. The FINESS
+    # Villefranche adult CMP (69G20, no street address) is absent from the page. Web page.
+    "ch-st-cyr-annuaire-2025": {
+        "name": "CH de Saint-Cyr-au-Mont-d'Or",
+        "title": "Annuaires",
+        "edition": "janvier 2025",
+        "url": "https://www.ch-st-cyr69.fr/annuaires-2/",
+        "archive": "https://web.archive.org/web/20250125025514id_/https://www.ch-st-cyr69.fr/annuaires-2/",
+        "pinned": "archive",
+        "sha256": "b578a027e4f75e2b539d8a2530b977ec87e0df4e00216f3323774f79e21a19e1",
+        "file": "ch-st-cyr-annuaire-2025.html",
     },
 }
 
