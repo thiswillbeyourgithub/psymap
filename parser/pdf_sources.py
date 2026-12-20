@@ -218,6 +218,7 @@ being reviewed. Each one is parsed by its own module:
 - "mazurelle-hdj-cmp-cattg-adultes-bleu-chevolleau": transcribed_cmps.py (Vendée, web page, keep_finess).
 - "mazurelle-cmp-et-cattg-montaigu": transcribed_cmps.py (Vendée, web page, keep_finess).
 - "mazurelle-cmp-cattg-de-chantonnay": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "ch-lvo-sante-mentale-2025": transcribed_cmps.py (Vendée, 85G05, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4278,6 +4279,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "ecfdb335c604e92826f46d9c91bb44b9a706b11e0d4816694af1c331b226ad0e",
         "file": "mazurelle-cmp-cattg-de-chantonnay.html",
         "keep_finess": True,
+    },
+    # Vendée, CH Loire Vendée Océan, page "Santé Mentale": its three adult CMPs
+    # with address and phone; the CH is the only establishment of 85G05. Web page.
+    "ch-lvo-sante-mentale-2025": {
+        "name": "CH Loire Vendée Océan",
+        "title": "Santé Mentale",
+        "edition": "décembre 2025",
+        "url": "https://www.ch-lvo.fr/service/hospitalisation-et-consultations/",
+        "archive": "https://web.archive.org/web/20251220084555id_/https://www.ch-lvo.fr/service/hospitalisation-et-consultations/",
+        "pinned": "archive",
+        "sha256": "f3e344f19cec0b1b2d4ac41a3e8b59a69ee25604ddb985fc3def9a13fc5779e8",
+        "file": "ch-lvo-sante-mentale-2025.html",
     },
 }
 
