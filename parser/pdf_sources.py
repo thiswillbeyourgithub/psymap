@@ -136,6 +136,10 @@ being reviewed. Each one is parsed by its own module:
 - "ch-laborit-secteur-1-poitiers-loudun": transcribed_cmps.py (Vienne, web page, keep_finess).
 - "ch-laborit-secteur-2-poitiers-civray": transcribed_cmps.py (Vienne, web page, keep_finess).
 - "ch-laborit-secteur-3-poitiers-montmorillon": transcribed_cmps.py (Vienne, web page, keep_finess).
+- "sante-fr-brioude-cmp-enfants-43i01": transcribed_cmps.py (Haute-Loire, web page, keep_finess).
+- "sante-fr-brioude-cattp-enfants-43i01": transcribed_cmps.py (Haute-Loire, web page, keep_finess).
+- "sante-fr-le-puy-cmp-enfants-43i01": transcribed_cmps.py (Haute-Loire, web page, keep_finess).
+- "sante-fr-romans-cattg-adulte-zola-26g02": transcribed_cmps.py (Drôme, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -3252,6 +3256,53 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "ab68285c84d4be86f9250e807e9e2ff0f316984f17da74df724cb31377122e55",
         "file": "ch-laborit-secteur-3-poitiers-montmorillon-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr (ROR) pages, each confirming one structure of a sector FINESS alone
+    # gave so far, or a second structure of a sector they already confirm: the
+    # other FINESS units of the sector stay listed after them (keep_finess).
+    "sante-fr-brioude-cmp-enfants-43i01": {
+        "name": "Fiche « CMP enfants de Brioude (CH Sainte-Marie) » (43I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants de Brioude (CH Sainte-Marie) (43I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/brioude/chsm43-cmp-enfants-brioude/cmp-enfants-brioude",
+        "archive": "https://web.archive.org/web/20261220104354id_/https://www.sante.fr/centre-medico-psychologique-cmp/brioude/chsm43-cmp-enfants-brioude/cmp-enfants-brioude",
+        "pinned": "archive",
+        "sha256": "52b4dbba7f3d0ad7dd100c992b342e77b28baae010c51158815ea30cf2888d7d",
+        "file": "sante-fr-brioude-cmp-enfants-43i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-brioude-cattp-enfants-43i01": {
+        "name": "Fiche « CATTP enfants de Brioude (CH Sainte-Marie) » (43I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CATTP enfants de Brioude (CH Sainte-Marie) (43I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/brioude/chsm-43-cattp-enfants-brioude/cattp-enfants-brioude",
+        "archive": "https://web.archive.org/web/20261220104505id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/brioude/chsm-43-cattp-enfants-brioude/cattp-enfants-brioude",
+        "pinned": "archive",
+        "sha256": "e0a514d4bc871ea2608e829b8dbba3f3f4cddc105245ff5296cb0bc6d5e290dc",
+        "file": "sante-fr-brioude-cattp-enfants-43i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-le-puy-cmp-enfants-43i01": {
+        "name": "Fiche « CMP enfants du Puy-en-Velay (CH Sainte-Marie) » (43I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants du Puy-en-Velay (CH Sainte-Marie) (43I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/le-puy-en-velay/chsm43-cmp-enfants-le-puy/cmp-enfants-le-puy",
+        "archive": "https://web.archive.org/web/20261220104635id_/https://www.sante.fr/centre-medico-psychologique-cmp/le-puy-en-velay/chsm43-cmp-enfants-le-puy/cmp-enfants-le-puy",
+        "pinned": "archive",
+        "sha256": "54d06b59fa769fb395f98a7a0531d1c27df31a6afba615a3bf9bc29acf1f79d7",
+        "file": "sante-fr-le-puy-cmp-enfants-43i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-romans-cattg-adulte-zola-26g02": {
+        "name": "Fiche « CATTG adulte Romans Zola (CH Drôme Vivarais) » (26G02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CATTG adulte Romans Zola (CH Drôme Vivarais) (26G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/romans-sur-isere/cattg-adulte-romans-zola/cattg-adulte-romans-zola",
+        "archive": "https://web.archive.org/web/20261220104031id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/romans-sur-isere/cattg-adulte-romans-zola/cattg-adulte-romans-zola",
+        "pinned": "archive",
+        "sha256": "12e05ff0c20077a584c25fde0def9d880ee9143a2b31552ca462f18db74b02ec",
+        "file": "sante-fr-romans-cattg-adulte-zola-26g02-2026.html",
         "keep_finess": True,
     },
 }
