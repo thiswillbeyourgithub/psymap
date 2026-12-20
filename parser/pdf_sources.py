@@ -140,6 +140,19 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-brioude-cattp-enfants-43i01": transcribed_cmps.py (Haute-Loire, web page, keep_finess).
 - "sante-fr-le-puy-cmp-enfants-43i01": transcribed_cmps.py (Haute-Loire, web page, keep_finess).
 - "sante-fr-romans-cattg-adulte-zola-26g02": transcribed_cmps.py (Drôme, web page, keep_finess).
+- "sante-fr-cmp-adultes-dompierre-sur-besbre-secteur-03g01": transcribed_cmps.py (Allier, web page, keep_finess).
+- "sante-fr-cmp-enfants-dompierre-sur-besbre-secteur-03i01": transcribed_cmps.py (Allier, web page, keep_finess).
+- "sante-fr-cmp-costanzo-06i05": transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).
+- "sante-fr-cmp-adultes-lavelanet-09g01": transcribed_cmps.py (Ariège, web page, keep_finess).
+- "sante-fr-cmp-foix-adultes-09g02": transcribed_cmps.py (Ariège, web page, keep_finess).
+- "sante-fr-cmp-adulte-limoux-11g01": transcribed_cmps.py (Aude, web page, keep_finess).
+- "sante-fr-cmp-adulte-lezignan-corbieres-11g04": transcribed_cmps.py (Aude, web page, keep_finess).
+- "sante-fr-cmp-infanto-juvenile-carcassonne-11i01": transcribed_cmps.py (Aude, web page, keep_finess).
+- "sante-fr-cmp-adulte-rodez-12g01": transcribed_cmps.py (Aveyron, web page, keep_finess).
+- "sante-fr-cmp-adulte-espalion-12g02": transcribed_cmps.py (Aveyron, web page, keep_finess).
+- "sante-fr-cmp-adulte-requista-12g03": transcribed_cmps.py (Aveyron, web page, keep_finess).
+- "sante-fr-cmp-adulte-capdenac-gare-12g04": transcribed_cmps.py (Aveyron, web page, keep_finess).
+- "sante-fr-cmp-infanto-juvenile-saint-affrique-12i02": transcribed_cmps.py (Aveyron, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -3303,6 +3316,152 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "12e05ff0c20077a584c25fde0def9d880ee9143a2b31552ca462f18db74b02ec",
         "file": "sante-fr-romans-cattg-adulte-zola-26g02-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-adultes-dompierre-sur-besbre-secteur-03g01": {
+        "name": "Fiche « CMP adultes de Dompierre-sur-Besbre » (03G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes de Dompierre-sur-Besbre (03G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/dompierre-sur-besbre/cmp-adultes-dompierre-sur-besbre/cmp-adultes-dompierre-sur-besbre-secteur-03g01",
+        "archive": "https://web.archive.org/web/20261220104915id_/https://www.sante.fr/centre-medico-psychologique-cmp/dompierre-sur-besbre/cmp-adultes-dompierre-sur-besbre/cmp-adultes-dompierre-sur-besbre-secteur-03g01",
+        "pinned": "archive",
+        "sha256": "053c383e80787a9af8730ac40e03a86d63f53ce4677e878e095362d7af69079e",
+        "file": "sante-fr-cmp-adultes-dompierre-sur-besbre-secteur-03g01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-enfants-dompierre-sur-besbre-secteur-03i01": {
+        "name": "Fiche « CMP enfants de Dompierre-sur-Besbre » (03I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants de Dompierre-sur-Besbre (03I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/dompierre-sur-besbre/cmp-enfants-dompierre/cmp-enfants-dompierre-sur-besbre-secteur-03i01",
+        "archive": "https://web.archive.org/web/20261220105203id_/https://www.sante.fr/centre-medico-psychologique-cmp/dompierre-sur-besbre/cmp-enfants-dompierre/cmp-enfants-dompierre-sur-besbre-secteur-03i01",
+        "pinned": "archive",
+        "sha256": "5a5cd9a19762031674b69abeda15782851858b83f93f076d863ef766f2d56d74",
+        "file": "sante-fr-cmp-enfants-dompierre-sur-besbre-secteur-03i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-costanzo-06i05": {
+        "name": "Fiche « CMP Costanzo de Nice » (06I05), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Costanzo de Nice (06I05)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/nice/cmp-costanzo-06i05",
+        "archive": "https://web.archive.org/web/20261220105331id_/https://www.sante.fr/centre-medico-psychologique-cmp/nice/cmp-costanzo-06i05",
+        "pinned": "archive",
+        "sha256": "26507a5f5a191c2b47a0e0225a97e8099f79a89c0c2ad8141c36f2f7fe5d7e29",
+        "file": "sante-fr-cmp-costanzo-06i05-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adultes-lavelanet-09g01": {
+        "name": "Fiche « CMP adultes de Lavelanet » (09G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes de Lavelanet (09G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lavelanet/ch-ariege-couserans-psychiatrie-cmp-lavelanet/cmp-adultes-lavelanet-09g01",
+        "archive": "https://web.archive.org/web/20261220105410id_/https://www.sante.fr/centre-medico-psychologique-cmp/lavelanet/ch-ariege-couserans-psychiatrie-cmp-lavelanet/cmp-adultes-lavelanet-09g01",
+        "pinned": "archive",
+        "sha256": "8b832031a1beca1bcf41d1575cbdd12b0bf2f4f8370af77463fa998c9387c3b8",
+        "file": "sante-fr-cmp-adultes-lavelanet-09g01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-foix-adultes-09g02": {
+        "name": "Fiche « CMP adultes de Foix » (09G02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes de Foix (09G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/foix/ch-ariege-couserans-psychiatrie-adulte-cmp-foix/cmp-foix-adultes-09g02",
+        "archive": "https://web.archive.org/web/20261220105450id_/https://www.sante.fr/centre-medico-psychologique-cmp/foix/ch-ariege-couserans-psychiatrie-adulte-cmp-foix/cmp-foix-adultes-09g02",
+        "pinned": "archive",
+        "sha256": "33235941ac0f6006a3898a6d4e16dda859364f58c402492851dfe781fdc0f23a",
+        "file": "sante-fr-cmp-foix-adultes-09g02-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-limoux-11g01": {
+        "name": "Fiche « CMP adulte de Limoux » (11G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte de Limoux (11G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/limoux/ussap-chs-psychiatrie-adulte-cmp-limoux/cmp-adulte-limoux-11g01",
+        "archive": "https://web.archive.org/web/20261220105603id_/https://www.sante.fr/centre-medico-psychologique-cmp/limoux/ussap-chs-psychiatrie-adulte-cmp-limoux/cmp-adulte-limoux-11g01",
+        "pinned": "archive",
+        "sha256": "34bd7e87eb568bb8fc48666a82812962de302f0bef7707bcfd0545cbe631b609",
+        "file": "sante-fr-cmp-adulte-limoux-11g01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-lezignan-corbieres-11g04": {
+        "name": "Fiche « CMP adulte de Lézignan-Corbières » (11G04), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte de Lézignan-Corbières (11G04)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lezignan-corbieres/ussap-chs-psychiatrie-adulte-infanto-juvenile-cmp-cattp-emilia-lezignan/cmp-adulte-lezignan-corbieres-11g04",
+        "archive": "https://web.archive.org/web/20261220105643id_/https://www.sante.fr/centre-medico-psychologique-cmp/lezignan-corbieres/ussap-chs-psychiatrie-adulte-infanto-juvenile-cmp-cattp-emilia-lezignan/cmp-adulte-lezignan-corbieres-11g04",
+        "pinned": "archive",
+        "sha256": "fa8c3c33c9ec2c1081398fb91200987abf35551ff4adc2e7a41a6e36ebc001f1",
+        "file": "sante-fr-cmp-adulte-lezignan-corbieres-11g04-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-infanto-juvenile-carcassonne-11i01": {
+        "name": "Fiche « CMP infanto-juvénile de Carcassonne » (11I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP infanto-juvénile de Carcassonne (11I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/carcassonne/ussap-chs-psychiatrie-infanto-juvenile-cmp-hj-carcassonne/cmp-infanto-juvenile-carcassonne-11i01",
+        "archive": "https://web.archive.org/web/20261220105726id_/https://www.sante.fr/centre-medico-psychologique-cmp/carcassonne/ussap-chs-psychiatrie-infanto-juvenile-cmp-hj-carcassonne/cmp-infanto-juvenile-carcassonne-11i01",
+        "pinned": "archive",
+        "sha256": "6e7bd86e76709f51f54c767cec6870d4c8da89dc0bc612477a02fedfcaa5fda5",
+        "file": "sante-fr-cmp-infanto-juvenile-carcassonne-11i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-rodez-12g01": {
+        "name": "Fiche « CMP adulte Bourran de Rodez » (12G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte Bourran de Rodez (12G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/rodez/ch-ste-marie-psychiatrie-adulte-cmp-bourran-rodez/cmp-adulte-rodez-12g01",
+        "archive": "https://web.archive.org/web/20261220105806id_/https://www.sante.fr/centre-medico-psychologique-cmp/rodez/ch-ste-marie-psychiatrie-adulte-cmp-bourran-rodez/cmp-adulte-rodez-12g01",
+        "pinned": "archive",
+        "sha256": "b973cde7ba635a77d32ec236bfd137a3ef471d7c28a0c87693a17c484ffa78bc",
+        "file": "sante-fr-cmp-adulte-rodez-12g01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-espalion-12g02": {
+        "name": "Fiche « CMP adulte d'Espalion » (12G02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte d'Espalion (12G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/espalion/ch-ste-marie-psychiatrie-adulte-cmp-espalion/cmp-adulte-espalion-12g02",
+        "archive": "https://web.archive.org/web/20261220105846id_/https://www.sante.fr/centre-medico-psychologique-cmp/espalion/ch-ste-marie-psychiatrie-adulte-cmp-espalion/cmp-adulte-espalion-12g02",
+        "pinned": "archive",
+        "sha256": "5075249e940f076d64a6671227f735363fbbdc82e8bc3ebc01f477c54c37e05a",
+        "file": "sante-fr-cmp-adulte-espalion-12g02-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-requista-12g03": {
+        "name": "Fiche « CMP adulte de Réquista » (12G03), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte de Réquista (12G03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/requista/ch-ste-marie-psychiatrie-adulte-cmp-requista/cmp-adulte-requista-12g03",
+        "archive": "https://web.archive.org/web/20261220110026id_/https://www.sante.fr/centre-medico-psychologique-cmp/requista/ch-ste-marie-psychiatrie-adulte-cmp-requista/cmp-adulte-requista-12g03",
+        "pinned": "archive",
+        "sha256": "91c6b30858a492ddd5833dd26b25af795f965e417a1c306299843786a607d3ea",
+        "file": "sante-fr-cmp-adulte-requista-12g03-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-capdenac-gare-12g04": {
+        "name": "Fiche « CMP adulte de Capdenac-Gare » (12G04), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte de Capdenac-Gare (12G04)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/capdenac-gare/ch-ste-marie-psychiatrie-adulte-cmp-capdenac-gare/cmp-adulte-capdenac-gare-12g04",
+        "archive": "https://web.archive.org/web/20261220110109id_/https://www.sante.fr/centre-medico-psychologique-cmp/capdenac-gare/ch-ste-marie-psychiatrie-adulte-cmp-capdenac-gare/cmp-adulte-capdenac-gare-12g04",
+        "pinned": "archive",
+        "sha256": "6e02859ee36b17d21e5fb58cf88794f3e75530972e54f110e353fb9cfa936993",
+        "file": "sante-fr-cmp-adulte-capdenac-gare-12g04-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-infanto-juvenile-saint-affrique-12i02": {
+        "name": "Fiche « CMP infanto-juvénile de Saint-Affrique » (12I02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP infanto-juvénile de Saint-Affrique (12I02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-affrique/ch-millau-psychiatrie-infanto-juvenile-cmp-st-affrique/cmp-infanto-juvenile-saint-affrique-12i02",
+        "archive": "https://web.archive.org/web/20261220110150id_/https://www.sante.fr/centre-medico-psychologique-cmp/saint-affrique/ch-millau-psychiatrie-infanto-juvenile-cmp-st-affrique/cmp-infanto-juvenile-saint-affrique-12i02",
+        "pinned": "archive",
+        "sha256": "80a1f700d681a251778adc11b0e0717475a2673a31fcfdf7471883607ae75899",
+        "file": "sante-fr-cmp-infanto-juvenile-saint-affrique-12i02-2026.html",
         "keep_finess": True,
     },
 }

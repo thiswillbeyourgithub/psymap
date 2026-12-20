@@ -188,25 +188,25 @@ def explicit_code(name: str, dept: str) -> str:
     return ""
 
 
-def kind(name: str) -> str:
+def kinds(name: str) -> set[str]:
     """
-    Kind of a structure from its name: "cattp" (CATTP, CATTG), "hj" (day
-    hospital) or "cmp" (anything else), for same_structure.
+    Kinds of a structure from its name: "cattp" (CATTP, CATTG), "hj" (day
+    hospital), "cmp" (named CMP, or anything else), for same_structure. A
+    FINESS "CMP CATTG" unit is both a CMP and a CATTG.
 
-    >>> kind("CATTG Adult Castelnaudary"), kind("Hôpital de jour Les Arceaux"), kind("CMP adultes Pagnol")
-    ('cattp', 'hj', 'cmp')
+    >>> kinds("CATTG Adult Castelnaudary"), kinds("Hôpital de jour Les Arceaux"), kinds("CMP adultes Pagnol")
+    ({'cattp'}, {'hj'}, {'cmp'})
+    >>> sorted(kinds("CMP CATTG Adult-Ssc Lavelanet"))
+    ['cattp', 'cmp']
     """
     n = norm(name)
-    if re.search(r"\bCATT", n):
-        return "cattp"
-    if re.search(r"\b(HJ|HDJ|HOPITAL DE JOUR)\b", n):
-        return "hj"
-    return "cmp"
+    found = {k for k, r in (("cattp", r"\bCATT"), ("hj", r"\b(HJ|HDJ|HOPITAL DE JOUR)\b"), ("cmp", r"\bCMP\b")) if re.search(r, n)}
+    return found or {"cmp"}
 
 
 def same_structure(a: Cmp, b: Cmp) -> bool:
     """
-    Whether two structures of a sector are the same one: same kind (`kind`),
+    Whether two structures of a sector are the same one: a kind in common (`kinds`),
     same postcode and same house number (or the same street words when
     either has no number). Drops the FINESS copy of a structure a source
     gives (build_data: sources with "keep_finess"), while the CATTP at the
@@ -221,6 +221,8 @@ def same_structure(a: Cmp, b: Cmp) -> bool:
     True
     >>> same_structure(s, c("CATTG Adult Dompierre", "107, rue Jean de Lingendes, 03290 Dompierre-sur-Besbre"))
     False
+    >>> same_structure(s, c("CMP CATTG Adult Dompierre", "107, rue Jean de Lingendes, 03290 Dompierre-sur-Besbre"))
+    True
     >>> same_structure(s, c("CMP Adult Lapalisse", "2, rue de la Gare, 03120 Lapalisse"))
     False
     >>> p = c("CMP enfants", "50 Route de Montredon, 43000 Le Puy-en-Velay")
@@ -230,7 +232,7 @@ def same_structure(a: Cmp, b: Cmp) -> bool:
     >>> same_structure(m, c("CMP", "35, rue Paradis, 13001 Marseille")), same_structure(m, c("CMP", "35, rue Paradis, 13012 Marseille"))
     (False, True)
     """
-    if kind(a.name) != kind(b.name):
+    if not kinds(a.name) & kinds(b.name):
         return False
     place = [re.fullmatch(r"(.*)\b(\d{5})\b(.*)", norm(x.address)) for x in (a, b)]
     if not place[0] or not place[1]:
