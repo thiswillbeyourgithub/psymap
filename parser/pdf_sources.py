@@ -202,6 +202,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-adulte-lannion-22g01": transcribed_cmps.py (Côtes-d'Armor, web page).
 - "ptsm-doubs-annuaire-2023": transcribed_cmps.py (Doubs, CHU consultation of 25G04, p. 76).
 - "vinatier-offre-de-soins-2023": transcribed_cmps.py (Rhône, CMP Mercières of 69G06, p. 6).
+- "ch-beziers-livret-consultations-2025": transcribed_cmps.py (Hérault, CMP Béziers of 34G12 and 34G14, p. 14).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4074,6 +4075,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive": "https://web.archive.org/web/20240602033535id_/https://www.ch-le-vinatier.fr/documents/Nouvelle_offre_de_soins_-_format_numerique_JANVIER_2023.pdf",
         "sha256": "a199320ab2bdf2d357d1b3982d2434f7492b2f0760488a698a4f5cd18c3ab62b",
         "file": "vinatier-offre-de-soins-2023.pdf",
+    },
+    # Patient booklet of the CH de Béziers (June 2025): its one Béziers CMP serves
+    # the CH sectors 10 and 11, the two city sectors 34G12 and 34G14. The site
+    # blocks scripted downloads, so the copy is the Wayback capture.
+    "ch-beziers-livret-consultations-2025": {
+        "name": "livret « Consultations externes et examens », CH de Béziers, juin 2025",
+        "title": "CH de Béziers, livret consultations externes et examens",
+        "edition": "juin 2025",
+        "url": "https://ch-beziers.fr/app/uploads/2025/06/Livret-Patients-Consultations-examens.pdf",
+        "archive": "https://web.archive.org/web/20251214142607id_/https://ch-beziers.fr/app/uploads/2025/06/Livret-Patients-Consultations-examens.pdf",
+        "sha256": "6eb569452d31e14b68aacee09ca7fc628b3f65e816f6ecbddf91f308c05ce91f",
+        "file": "ch-beziers-livret-consultations-2025.pdf",
     },
 }
 
