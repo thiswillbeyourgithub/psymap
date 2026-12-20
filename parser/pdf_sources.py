@@ -94,6 +94,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-brioude-cmp-adultes", "sante-fr-brioude-cattp-adultes": transcribed_cmps.py (Haute-Loire, web pages).
 - "sante-fr-belfort-cmp-basquiat": transcribed_cmps.py (Territoire de Belfort, web page).
 - "sante-fr-montbeliard-cmpa": transcribed_cmps.py (Doubs, web page).
+- "ch-la-valette-repertoire": transcribed_cmps.py (Creuse).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2422,6 +2423,21 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "6a1d45e76f28c4612e08b884807a625bb57f5db5ced6387a9976689994905ee1",
         "file": "sante-fr-montbeliard-cmpa-2026.html",
+    },
+    # Creuse, CH La Valette (Saint-Vaury). Its care directory (version V0923, online
+    # in 2025) gives every adult and child centre with address and phone. Creuse
+    # has two adult sectors (ANAP): the centres of Bourganeuf, Blessac, La
+    # Souterraine and Saint-Vaury are in communes of 23G01, those of Guéret,
+    # Évaux-les-Bains and Boussac in 23G02; the child units all go to 23I01.
+    "ch-la-valette-repertoire": {
+        "name": "« Répertoire de l'offre de soins », CH La Valette, version de septembre 2023 (en ligne en 2025)",
+        "title": "CH La Valette, répertoire de l'offre de soins",
+        "edition": "2023",
+        "url": "https://www.ch-st-vaury.fr/uploads/2025/04/Repertoire-de-loffre-de-soins.pdf",
+        "archive": "https://web.archive.org/web/20261220001147id_/https://www.ch-st-vaury.fr/uploads/2025/04/Repertoire-de-loffre-de-soins.pdf",
+        "pinned": "archive",
+        "sha256": "80cd7e3618027f85491d295a0fe11a18e48dae9506f62be65e84101334a7f75f",
+        "file": "ch-la-valette-repertoire-2023.pdf",
     },
 }
 

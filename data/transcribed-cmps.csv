@@ -432,3 +432,13 @@ sante-fr-brioude-cmp-adultes,0,43G04,CMP adultes de Brioude,"R veysseyre, 43100 
 sante-fr-brioude-cattp-adultes,0,43G04,CATTP adultes de Brioude,"R veysseyre, 43100 Brioude",04 71 74 98 16,"La fiche ne donne pas le secteur, Brioude est en 43G04 selon l'ANAP ; même unité que le CATTP FINESS rue de Veysseyre."
 sante-fr-belfort-cmp-basquiat,0,90I01,CMP adolescent Basquiat (12 à 16 ans),"2 Avenue des Usines, 90000 Belfort",03 84 68 25 00,"La fiche ne donne pas le secteur, Belfort n'a qu'un secteur infanto-juvénile (90I01) selon l'ANAP ; le numéro est le seul donné par la fiche, probablement un standard de l'AHBFC."
 sante-fr-montbeliard-cmpa,0,25G06,CMP adultes de Montbéliard,"Avenue Léon Blum, 25200 Montbéliard",03 84 68 25 00,"La fiche ne donne pas le secteur, Montbéliard est en 25G06 selon l'ANAP ; le numéro est le seul donné par la fiche, probablement un standard de l'AHBFC."
+ch-la-valette-repertoire,13,23G01,"Centre de proximité en santé mentale de Bourganeuf (CMP, CATTP)","19 Avenue Turgot, 23400 Bourganeuf",05 55 64 20 99,Aussi hôpital de jour.
+ch-la-valette-repertoire,14,23G01,"Centre de proximité en santé mentale de Blessac (CMP, CATTP)","Route de la foret, 23200 Blessac",05 55 83 15 74,Aussi hôpital de jour ; bassin de vie d'Aubusson.
+ch-la-valette-repertoire,16,23G01,"Centre de proximité en santé mentale de La Souterraine (CMP, CATTP)","7 Rue Claude Monet, 23300 La Souterraine",05 55 63 76 40,Aussi hôpital de jour.
+ch-la-valette-repertoire,17,23G01,CMP et CATTP de Saint-Vaury,"15 Route de la Souterraine, 23320 Saint Vaury",05 55 80 29 23,Aussi hôpital de jour post-aigu.
+ch-la-valette-repertoire,15,23G02,CMP Équipe de secteur de Guéret,"17 Avenue Pierre Mendès France, 23000 Guéret",05 55 52 37 68 / 05 55 41 78 79,
+ch-la-valette-repertoire,11,23G02,"Centre de proximité en santé mentale d'Évaux-les-Bains (CMP, CATTP)","1, les Ouches de Budelle, 23110 Evaux les Bains",05 55 65 52 63,Maison de santé pluridisciplinaire.
+ch-la-valette-repertoire,12,23G02,"Centre de proximité « Le Castillon » de Boussac (CMP, CATTP)","16 bis rue de la Gare, 23600 Boussac",05 55 65 19 19,Aussi hôpital de jour.
+ch-la-valette-repertoire,9,23I01,"CPSM enfants et adolescents d'Aubusson (CMP, ATTP)","16 rue Roger Cerclier, 23200 Aubusson",05 55 83 80 30,
+ch-la-valette-repertoire,8,23I01,"Centre de proximité pour enfants « l'Hermitage » (CMP, ATTP)","7 Rue Claude Monet, 23300 La Souterraine",05 55 63 30 99,Aussi hôpital de jour (2 ans et demi à 12 ans).
+ch-la-valette-repertoire,7,23I01,Lokalado (CMP et CATTP adolescents),"5, Avenue Mendès France, Résidence Saint François, 23000 Guéret",05 55 52 91 57,De la 6e à la fin du secondaire ; consultations aussi à Ahun, Boussac, Bourganeuf et Felletin.
