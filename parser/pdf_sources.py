@@ -265,6 +265,22 @@ being reviewed. Each one is parsed by its own module:
 - "ch-camille-claudel-cmp-enfants": transcribed_cmps.py (Charente, web page).
 - "ch-sarlat-cmp": transcribed_cmps.py (Dordogne, web page, keep_finess).
 - "cpts-viveval-parcours-sante-mentale": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "epsm74-cmp-bonneville": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "epsm74-cmp-laroche": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "epsm74-cmp-stjulien": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "epsm74-cmp-vetraz": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "epsm74-cmp-thonon": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "epsm74-cmp-evian": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "epsm74-cmp-cluses": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "epsm74-cmp-sallanches": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "epsm74-cmpi-stjulien": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "epsm74-cmpi-vetraz": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "epsm74-cmpi-laroche": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "epsm74-cmpi-thonon": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "epsm74-cmpi-evian": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "epsm74-cmpi-cluses": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "epsm74-cmpi-sallanches": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "ch-annecy-pedopsychiatrie": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4866,6 +4882,186 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "29256a511af930d28bc8acc858b2ddda0a1f9948adc3466e696f701811c756d3",
         "file": "cpts-viveval-parcours-sante-mentale-2026.html",
+        "keep_finess": True,
+    },
+    # Haute-Savoie. L'EPSM 74 publie une page par CMP (adresse, téléphone) sans code de
+    # secteur ; le code vient de l'unité FINESS à la même adresse, et les autres unités FINESS
+    # sont gardées (keep_finess). La page pédopsychiatrie du CH Annecy Genevois donne les CMPI
+    # du seul intersecteur 74I01. Web pages.
+    "epsm74-cmp-bonneville": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMP de Bonneville",
+        "edition": "janvier 2026",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-bonneville-7",
+        "archive": "https://web.archive.org/web/20260124171920id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-bonneville-7",
+        "pinned": "archive",
+        "sha256": "55f0f143da2472fc3f6a6e61bd9861d53d0fc0094ac33b7e0994672faaf2afd7",
+        "file": "epsm74-cmp-bonneville-2026.html",
+        "keep_finess": True,
+    },
+    "epsm74-cmp-laroche": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMP de La Roche-sur-Foron",
+        "edition": "octobre 2025",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-la-roche-sur-foron-14",
+        "archive": "https://web.archive.org/web/20251006083640id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-la-roche-sur-foron-14",
+        "pinned": "archive",
+        "sha256": "53859fb1cd280887623dd22ec2ba38ecdd843b3f030f05162aa05820712cb04b",
+        "file": "epsm74-cmp-laroche-2025.html",
+        "keep_finess": True,
+    },
+    "epsm74-cmp-stjulien": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMP de Saint-Julien-en-Genevois",
+        "edition": "mars 2026",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-saint-julien-en-genevois-2",
+        "archive": "https://web.archive.org/web/20260303112738id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-saint-julien-en-genevois-2",
+        "pinned": "archive",
+        "sha256": "ffc6749b877cbb94f844703d03917a81472ccdeed0cbd1529703c46b26b07dba",
+        "file": "epsm74-cmp-stjulien-2026.html",
+        "keep_finess": True,
+    },
+    "epsm74-cmp-vetraz": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMP Centre Daquin",
+        "edition": "février 2026",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-centre-daquin-vetraz-monthoux-3",
+        "archive": "https://web.archive.org/web/20260219140510id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-centre-daquin-vetraz-monthoux-3",
+        "pinned": "archive",
+        "sha256": "5396fe1ca5eef14705ed50d80de91a810b68a26bcf89d31259a15f0f706e34ae",
+        "file": "epsm74-cmp-vetraz-2026.html",
+        "keep_finess": True,
+    },
+    "epsm74-cmp-thonon": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMP de Thonon-les-Bains",
+        "edition": "février 2026",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-thonon-les-bains-25",
+        "archive": "https://web.archive.org/web/20260221122126id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-thonon-les-bains-25",
+        "pinned": "archive",
+        "sha256": "0f194a19511f9475c240f296dd3f468eb036b1bf9b84e55508cf7070d5ead251",
+        "file": "epsm74-cmp-thonon-2026.html",
+        "keep_finess": True,
+    },
+    "epsm74-cmp-evian": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMP d'Évian-les-Bains",
+        "edition": "juin 2026",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-evian-les-bains-24",
+        "archive": "https://web.archive.org/web/20260609205917id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-evian-les-bains-24",
+        "pinned": "archive",
+        "sha256": "892bbfda929c6ea47ee2da8af3ebce7d16e7ef4c0a91c19544a657ad3a46eb0c",
+        "file": "epsm74-cmp-evian-2026.html",
+        "keep_finess": True,
+    },
+    "epsm74-cmp-cluses": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMP de Cluses",
+        "edition": "octobre 2025",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-cluses-18",
+        "archive": "https://web.archive.org/web/20251006080428id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-cluses-18",
+        "pinned": "archive",
+        "sha256": "34a08723719fd8cf3752b990b909c15b9626943087c5dafc8814375488bf009d",
+        "file": "epsm74-cmp-cluses-2025.html",
+        "keep_finess": True,
+    },
+    "epsm74-cmp-sallanches": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMP de Sallanches",
+        "edition": "octobre 2025",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-sallanches-20",
+        "archive": "https://web.archive.org/web/20251006063801id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-sallanches-20",
+        "pinned": "archive",
+        "sha256": "e915311c92ffd1cbedce7aa3361f897d2b0748dab442a95322e8840a82c77451",
+        "file": "epsm74-cmp-sallanches-2025.html",
+        "keep_finess": True,
+    },
+    "epsm74-cmpi-stjulien": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMPI de Saint-Julien-en-Genevois",
+        "edition": "octobre 2025",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-infanto-juvenile-saint-julien-en-genevois-31",
+        "archive": "https://web.archive.org/web/20251006073335id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-infanto-juvenile-saint-julien-en-genevois-31",
+        "pinned": "archive",
+        "sha256": "4d5a63677d55c4bb6fc63ca85ca387bbb2718a99617512760354377ebe403521",
+        "file": "epsm74-cmpi-stjulien-2025.html",
+        "keep_finess": True,
+    },
+    "epsm74-cmpi-vetraz": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMPI de Vétraz-Monthoux",
+        "edition": "octobre 2025",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-infanto-juvenile-vetraz-monthoux-32",
+        "archive": "https://web.archive.org/web/20251006075838id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-infanto-juvenile-vetraz-monthoux-32",
+        "pinned": "archive",
+        "sha256": "dcfc0877222d28c2e853f5d91af936617f379f5155d45650f4900515108fc08f",
+        "file": "epsm74-cmpi-vetraz-2025.html",
+        "keep_finess": True,
+    },
+    "epsm74-cmpi-laroche": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMPI de La Roche-sur-Foron",
+        "edition": "octobre 2025",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-infanto-juvenile-la-roche-sur-foron-37",
+        "archive": "https://web.archive.org/web/20251006070023id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-infanto-juvenile-la-roche-sur-foron-37",
+        "pinned": "archive",
+        "sha256": "f938f196b2bf416a7e8b7fef2283a3b2fc47d347a851e36cd43476a667799584",
+        "file": "epsm74-cmpi-laroche-2025.html",
+        "keep_finess": True,
+    },
+    "epsm74-cmpi-thonon": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMPI de Thonon-les-Bains",
+        "edition": "octobre 2025",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-infanto-juvenile-thonon-les-bains-48",
+        "archive": "https://web.archive.org/web/20251006073201id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-infanto-juvenile-thonon-les-bains-48",
+        "pinned": "archive",
+        "sha256": "50f6cabd8f18030778cae32c8f36191b3fd4a4a47ceb7c8caeffbc3f3b035276",
+        "file": "epsm74-cmpi-thonon-2025.html",
+        "keep_finess": True,
+    },
+    "epsm74-cmpi-evian": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMPI d'Évian-les-Bains",
+        "edition": "octobre 2025",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-infanto-juvenile-evian-les-bains-46",
+        "archive": "https://web.archive.org/web/20251006080321id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-infanto-juvenile-evian-les-bains-46",
+        "pinned": "archive",
+        "sha256": "5597fa2bfb54792a0cfe1fa36bb9d4c25e6a2f5c343346b0dc4fcb3734cb5c12",
+        "file": "epsm74-cmpi-evian-2025.html",
+        "keep_finess": True,
+    },
+    "epsm74-cmpi-cluses": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMPI de Cluses",
+        "edition": "octobre 2025",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-infanto-juvenile-cluses-38",
+        "archive": "https://web.archive.org/web/20251006072842id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-infanto-juvenile-cluses-38",
+        "pinned": "archive",
+        "sha256": "51861cbd4049eb80bfaa8ef99ccdaece0870157cc490cc0889d0b26722190e63",
+        "file": "epsm74-cmpi-cluses-2025.html",
+        "keep_finess": True,
+    },
+    "epsm74-cmpi-sallanches": {
+        "name": "EPSM de la Haute-Savoie",
+        "title": "CMPI de Sallanches",
+        "edition": "juillet 2025",
+        "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-infanto-juvenile-sallanches-41",
+        "archive": "https://web.archive.org/web/20250711015254id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-infanto-juvenile-sallanches-41",
+        "pinned": "archive",
+        "sha256": "0189027cd1670832abcdf8bae24297ff023f633765ac18e36dc4510774a32aeb",
+        "file": "epsm74-cmpi-sallanches-2025.html",
+        "keep_finess": True,
+    },
+    "ch-annecy-pedopsychiatrie": {
+        "name": "Centre hospitalier Annecy Genevois",
+        "title": "Pédopsychiatrie",
+        "edition": "mai 2026",
+        "url": "https://www.ch-annecygenevois.fr/liste-des-services/pedopsychiatrie-unite-de-liason-ulpp/",
+        "archive": "https://web.archive.org/web/20260512190906id_/https://www.ch-annecygenevois.fr/liste-des-services/pedopsychiatrie-unite-de-liason-ulpp/",
+        "pinned": "archive",
+        "sha256": "d5a9153e4da35a8feb99de2587f7bd48e050209f35a436bd04518b5972919558",
+        "file": "ch-annecy-pedopsychiatrie-2026.html",
         "keep_finess": True,
     },
 }
