@@ -126,6 +126,13 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-bavilliers-hdj-enfants-90i01": transcribed_cmps.py (Territoire de Belfort, web page).
 - "sante-fr-montlucon-cmp-est-03g05": transcribed_cmps.py (Allier, web page, keep_finess).
 - "sante-fr-saint-flour-cmp-enfant-15i01": transcribed_cmps.py (Cantal, web page, keep_finess).
+- "sante-fr-boen-cmp-adultes-42g03": transcribed_cmps.py (Loire, web page, keep_finess).
+- "sante-fr-feurs-cmp-adultes-42g04": transcribed_cmps.py (Loire, web page, keep_finess).
+- "sante-fr-veauche-cmp-adultes-42g04": transcribed_cmps.py (Loire, web page, keep_finess).
+- "sante-fr-montauban-cmp-adulte-gambetta-82g01-82g02": transcribed_cmps.py (Tarn-et-Garonne, web page, keep_finess).
+- "sante-fr-caussade-cmp-adulte-82g02": transcribed_cmps.py (Tarn-et-Garonne, web page, keep_finess).
+- "sante-fr-monistrol-cattp-adultes-43g01": transcribed_cmps.py (Haute-Loire, web page, keep_finess).
+- "sante-fr-saint-jean-en-royans-antenne-26g02": transcribed_cmps.py (Drôme, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -3125,6 +3132,87 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "3d587ea08c588102c346de7192b4fe29d5f54b1a3f98a3261e7e88378b206bcf",
         "file": "sante-fr-saint-flour-cmp-enfant-15i01-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr (ROR) pages, each confirming one structure of a sector FINESS alone
+    # gave so far: the other FINESS units of the sector stay listed after it
+    # (keep_finess). First phone of each page (the second one, when there is
+    # one, is the hospital switchboard).
+    "sante-fr-boen-cmp-adultes-42g03": {
+        "name": "Fiche « CMP adultes de Boën-sur-Lignon (CH Forez) » (42G03), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes de Boën-sur-Lignon (CH Forez) (42G03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/boen-sur-lignon/cmp-adultes-boen-sur-lignon/cmp-boen-42g03",
+        "archive": "https://web.archive.org/web/20261220103542id_/https://www.sante.fr/centre-medico-psychologique-cmp/boen-sur-lignon/cmp-adultes-boen-sur-lignon/cmp-boen-42g03",
+        "pinned": "archive",
+        "sha256": "b7ba52f0f988975bfefd6a6513416a3e97c9b528315e15371c995c4cd73767c0",
+        "file": "sante-fr-boen-cmp-adultes-42g03-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-feurs-cmp-adultes-42g04": {
+        "name": "Fiche « CMP adultes de Feurs (CH Forez) » (42G04), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes de Feurs (CH Forez) (42G04)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/feurs/cmp-adultes-feurs/cmp-adulte-feurs-42g04",
+        "archive": "https://web.archive.org/web/20261220103706id_/https://www.sante.fr/centre-medico-psychologique-cmp/feurs/cmp-adultes-feurs/cmp-adulte-feurs-42g04",
+        "pinned": "archive",
+        "sha256": "cb172a67bc814d17d3f28b874370bd4332e4ff1d35c5592e6761e9197aaa59ae",
+        "file": "sante-fr-feurs-cmp-adultes-42g04-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-veauche-cmp-adultes-42g04": {
+        "name": "Fiche « CMP adultes de Veauche (CH Forez) » (42G04), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes de Veauche (CH Forez) (42G04)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/veauche/cmp-adultes-veauche/cmp-veauche-42g04",
+        "archive": "https://web.archive.org/web/20261220103625id_/https://www.sante.fr/centre-medico-psychologique-cmp/veauche/cmp-adultes-veauche/cmp-veauche-42g04",
+        "pinned": "archive",
+        "sha256": "2ded36309547e36b434bf028d19d9a7b830e70c96289258d80aaf4a03310421d",
+        "file": "sante-fr-veauche-cmp-adultes-42g04-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-montauban-cmp-adulte-gambetta-82g01-82g02": {
+        "name": "Fiche « CMP adulte Gambetta de Montauban (CH Montauban) » (82G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte Gambetta de Montauban (CH Montauban) (82G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/montauban/ch-montauban-psychiatrie-adulte-cmp-cattp-montauban/cmp-adulte-gambetta-montauban-82g01-82g02",
+        "archive": "https://web.archive.org/web/20261220103747id_/https://www.sante.fr/centre-medico-psychologique-cmp/montauban/ch-montauban-psychiatrie-adulte-cmp-cattp-montauban/cmp-adulte-gambetta-montauban-82g01-82g02",
+        "pinned": "archive",
+        "sha256": "6aa7cc3869662279bb0a8462179c3fb0e19d4b7adcac550fea880ad5e421932a",
+        "file": "sante-fr-montauban-cmp-adulte-gambetta-82g01-82g02-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-caussade-cmp-adulte-82g02": {
+        "name": "Fiche « CMP adulte de Caussade (CH Montauban) » (82G02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte de Caussade (CH Montauban) (82G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/negrepelisse/ch-montauban-psychiatrie-adulte-cmp-cattp-caussade/cmp-adulte-caussade-82g02",
+        "archive": "https://web.archive.org/web/20261220103827id_/https://www.sante.fr/centre-medico-psychologique-cmp/negrepelisse/ch-montauban-psychiatrie-adulte-cmp-cattp-caussade/cmp-adulte-caussade-82g02",
+        "pinned": "archive",
+        "sha256": "0e86c93e66e0acb8ff26169afdf879edafca00b7d3aec84dad3dbe8e8dc916c4",
+        "file": "sante-fr-caussade-cmp-adulte-82g02-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-monistrol-cattp-adultes-43g01": {
+        "name": "Fiche « CATTP adultes de Monistrol-sur-Loire (CH Sainte-Marie) » (43G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CATTP adultes de Monistrol-sur-Loire (CH Sainte-Marie) (43G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/monistrol-sur-loire/chsm43-cattp-adultes-monistrol-sur-loire/cattp-adultes-monistrol",
+        "archive": "https://web.archive.org/web/20261220103909id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/monistrol-sur-loire/chsm43-cattp-adultes-monistrol-sur-loire/cattp-adultes-monistrol",
+        "pinned": "archive",
+        "sha256": "2f1f5c91e3afdc1765b71ec6edf94931e82c15828498d5d09e9fe6c98d2134df",
+        "file": "sante-fr-monistrol-cattp-adultes-43g01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-saint-jean-en-royans-antenne-26g02": {
+        "name": "Fiche « Antenne de Saint-Jean-en-Royans (CH Drôme Vivarais) » (26G02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, Antenne de Saint-Jean-en-Royans (CH Drôme Vivarais) (26G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-jean-en-royans/ch-drome-vivarais-antenne-st-jean-en-royans/antenne-saint-jean-en-royans",
+        "archive": "https://web.archive.org/web/20261220103949id_/https://www.sante.fr/centre-medico-psychologique-cmp/saint-jean-en-royans/ch-drome-vivarais-antenne-st-jean-en-royans/antenne-saint-jean-en-royans",
+        "pinned": "archive",
+        "sha256": "59340502e8662385a8e56d5e63156970f1b6bb75978d2b334975babe24c08f37",
+        "file": "sante-fr-saint-jean-en-royans-antenne-26g02-2026.html",
         "keep_finess": True,
     },
 }

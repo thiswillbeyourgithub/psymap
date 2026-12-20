@@ -506,3 +506,11 @@ sante-fr-bavilliers-cmp-enfants-90i01,0,90I01,CMP enfants Aire urbaine (Centre P
 sante-fr-bavilliers-hdj-enfants-90i01,0,90I01,Hôpital de jour enfants Aire urbaine (Centre Pierre Engel),"5 Rue de Froideval, 90800 Bavilliers",03 84 68 25 00,Numéro du standard de l'AHBFC.
 sante-fr-montlucon-cmp-est-03g05,0,03G05,CMP Montluçon Est adultes,"34 Rue des Forges, 03100 Montluçon",04 70 02 17 90,
 sante-fr-saint-flour-cmp-enfant-15i01,0,15I01,CMP enfant de Saint-Flour,"34 Rue Sorel, 15100 Saint-Flour",04 71 60 47 18,
+sante-fr-boen-cmp-adultes-42g03,0,42G03,CMP adultes de Boën-sur-Lignon (CH Forez),"Place Émile Mandrillon, 42130 Boën-sur-Lignon",04 77 96 93 21,
+sante-fr-feurs-cmp-adultes-42g04,0,42G04,CMP adultes de Feurs (CH Forez),"10 Grande Rue de Randan, 42110 Feurs",04 77 27 53 06,FINESS donne encore le 26 rue Camille Pariat.
+sante-fr-veauche-cmp-adultes-42g04,0,42G04,CMP adultes de Veauche (CH Forez),"5 Rue Nouvelle, 42340 Veauche",04 77 89 46 49,
+sante-fr-montauban-cmp-adulte-gambetta-82g01-82g02,0,82G01,CMP adulte Gambetta de Montauban (CH Montauban),"14 avenue leon gambetta, 82000 Montauban",05 63 66 06 87,La fiche donne les secteurs 82G01 et 82G02.
+sante-fr-caussade-cmp-adulte-82g02,0,82G02,CMP adulte de Caussade (CH Montauban),"370 Avenue du 8 mai 1945, 82800 Nègrepelisse",05 63 65 13 87,La fiche porte le nom de Caussade mais une adresse à Nègrepelisse ; FINESS donne le 75 rue des Marchats à Nègrepelisse.
+sante-fr-monistrol-cattp-adultes-43g01,0,43G01,CATTP adultes de Monistrol-sur-Loire (CH Sainte-Marie),"17 Chemin de Chabannes, 43120 Monistrol-sur-Loire",04 63 75 00 65,"La fiche ne donne pas le secteur, celui du CATTP FINESS à la même adresse."
+sante-fr-saint-jean-en-royans-antenne-26g02,0,26G02,Antenne de Saint-Jean-en-Royans (CH Drôme Vivarais),"Avenue Maréchal Leclerc, 26190 Saint-Jean-en-Royans",04 75 73 37 30,"La fiche ne donne pas le secteur, celui du CMP FINESS à la même adresse."
+sante-fr-montauban-cmp-adulte-gambetta-82g01-82g02,0,82G02,CMP adulte Gambetta de Montauban (CH Montauban),"14 avenue leon gambetta, 82000 Montauban",05 63 66 06 87,La fiche donne les secteurs 82G01 et 82G02.

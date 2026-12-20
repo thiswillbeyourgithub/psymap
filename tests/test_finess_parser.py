@@ -79,16 +79,21 @@ def test_built_finess_sectors(france: dict) -> None:
 
 
 def test_built_keep_finess(france: dict) -> None:
-    """A source with "keep_finess" (a Santé.fr page of one CMP) comes first in
-    its sector, followed by the other FINESS units, without the FINESS copy of
-    the structure it gives (Saint-Affrique 12G05: 69 boulevard de Verdun once)."""
+    """The structures of a source with "keep_finess" (Santé.fr pages of one CMP
+    each) come first in their sector, followed by the other FINESS units,
+    without the FINESS copies of the structures they give (Saint-Affrique
+    12G05: 69 boulevard de Verdun once; Veauche 42G04, the second page of its
+    sector, once)."""
     kept = {k: s for k, s in france["sectors"].items() if PDF_SOURCES.get(s["g"], {}).get("keep_finess")}
     assert len(kept) >= 10
     for code, s in kept.items():
         cmps = [Cmp(code=code, name=t["n"], address=t["a"], phones=[], page=0) for t in s["st"]]
-        assert not s["st"][0].get("note", "").startswith("N° FINESS") and len(cmps) > 1, code
-        assert all(t.get("note", "").startswith("N° FINESS") for t in s["st"][1:]), code
-        assert not any(same_structure(cmps[0], c) for c in cmps[1:]), code
+        fin = [t.get("note", "").startswith("N° FINESS") for t in s["st"]]
+        n = fin.index(True) if True in fin else len(fin)
+        assert n > 0 and all(fin[n:]), code
+        assert not any(same_structure(a, b) for a in cmps[:n] for b in cmps[n:]), code
+    assert [t["a"] for t in kept["42G04"]["st"]].count("5 Rue Nouvelle, 42340 Veauche") == 1
+    assert not any(t["a"] == "5, rue Nouvelle, 42340 Veauche" and t["n"].startswith("CMP") for t in kept["42G04"]["st"])
     assert [t["a"] for t in kept["12G05"]["st"]].count("69 Boulevard de Verdun, 12400 Saint-Affrique") == 1
     assert not any("69, boulevard de Verdun" in t["a"] for t in kept["12G05"]["st"])
 
