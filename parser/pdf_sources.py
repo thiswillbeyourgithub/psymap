@@ -205,6 +205,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-beziers-livret-consultations-2025": transcribed_cmps.py (Hérault, CMP Béziers of 34G12 and 34G14, p. 14).
 - "ptsm21-chrm-adultes": transcribed_cmps.py (Côte-d'Or, main adult CMP of 21G03 in Semur-en-Auxois, web page).
 - "ch-redon-cmp-2021": transcribed_cmps.py (Ille-et-Vilaine, adult CMP of 35G11, web page).
+- "chs-savoie-structures-2026": transcribed_cmps.py (Savoie, adult sectors and child intersecteurs, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4115,6 +4116,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "bb31d749b924358013410879b4fbb98eafd4fff86a3ef159dc01019a8c5a1bcf",
         "file": "ch-redon-cmp-2021.html",
+    },
+    # Savoie, CHS de la Savoie, page "Structures en Savoie": every CMP with address and
+    # phone under its named sector (Aix-les-Bains, Tarentaise, Chambéry, La Combe-Maurienne)
+    # or numbered intersecteur. The codes come from the FINESS units at the same addresses;
+    # the two Chambéry adult CMPs have no FINESS unit, so no code. Web page.
+    "chs-savoie-structures-2026": {
+        "name": "CHS de la Savoie",
+        "title": "Structures en Savoie",
+        "edition": "juillet 2026",
+        "url": "https://www.chs-savoie.fr/structures-en-savoie/",
+        "archive": "https://web.archive.org/web/20260713221957id_/https://www.chs-savoie.fr/structures-en-savoie/",
+        "pinned": "archive",
+        "sha256": "fc42b7f0a8f9c5f683c9d4ef666a833072d377a3ae7ee6a7bc14ca364450a5c3",
+        "file": "chs-savoie-structures-2026.html",
     },
 }
 

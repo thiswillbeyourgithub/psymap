@@ -587,3 +587,26 @@ vinatier-offre-de-soins-2023,6,69G06,CMP Rillieux-la-Pape/Caluire-et-Cuire/Neuvi
 ch-beziers-livret-consultations-2025,14,34G12,CMP Béziers (CH de Béziers),Site Perréal - Les Arènes - Bd du Dr Mourrut 34500 Béziers,04 34 85 80 60,"Le livret ne donne pas les codes : CMP des secteurs 10 et 11 du CH, seul CMP de Béziers ; 34G12 et 34G14 sont les deux secteurs de la ville."
 ch-beziers-livret-consultations-2025,14,34G14,CMP Béziers (CH de Béziers),Site Perréal - Les Arènes - Bd du Dr Mourrut 34500 Béziers,04 34 85 80 60,"Le livret ne donne pas les codes : CMP des secteurs 10 et 11 du CH, seul CMP de Béziers ; 34G12 et 34G14 sont les deux secteurs de la ville."
 ch-redon-cmp-2021,0,35G11,CMP adultes du CH de Redon,"3 rue de Galerne, Redon",02 99 71 71 54,"La page donne le secteur 35G11 ; site de l'hôpital en maintenance depuis, capture de 2021."
+chs-savoie-structures-2026,0,73G01,CMP / CATTG adultes Pont de Beauvoisin,"45, porte de la ville 73330 PONT DE BEAUVOISIN",04 79 60 52 38,"Secteur Aix-les-Bains du CHS (nom de secteur, code déduit des unités FINESS)."
+chs-savoie-structures-2026,0,73G02,CMP / CATTG adultes Aix-les-Bains,"1425, bouvelard LEPIC 73100 AIX-LES-BAINS",04 79 60 52 48,"Secteur Aix-les-Bains du CHS (nom de secteur, code déduit des unités FINESS)."
+chs-savoie-structures-2026,0,73G02,CMP / CATTG adultes Voglans,"122, rue de la Prairie 73420 VOGLANS",04 79 60 32 34,"Secteur Aix-les-Bains du CHS (nom de secteur, code déduit des unités FINESS)."
+chs-savoie-structures-2026,0,73G02,CMP / CATTG adultes Yenne,"111, route de Chambuet 73170 YENNE",04 79 60 51 85,"Secteur Aix-les-Bains du CHS (nom de secteur, code déduit des unités FINESS)."
+chs-savoie-structures-2026,0,73G03,CMP / CATTG adultes Montmélian,"94, rue Antoine BORREL 73800 MONTMELIAN",04 79 60 52 16,"Secteur La Combe-Maurienne du CHS (nom de secteur, code déduit des unités FINESS)."
+chs-savoie-structures-2026,0,73G03,CMP adultes La Rochette,"5, place Albert Rey - 73110 LA ROCHETTE",04 79 60 30 31,"Secteur La Combe-Maurienne du CHS (nom de secteur, code déduit des unités FINESS)."
+chs-savoie-structures-2026,0,73G04,CMP / CATTG adultes de Saint Jean de Maurienne,"179, rue Docteur Grange 73300 ST JEAN DE MAURIENNE",04 79 60 51 92,"Secteur La Combe-Maurienne du CHS (nom de secteur, code déduit des unités FINESS). Le CMP d'Aiguebelle de FINESS n'y est plus."
+chs-savoie-structures-2026,0,73G04,CMP adultes Modane,"50, rue Ste Barbe - 73500 MODANE",04 79 60 31 88,"Secteur La Combe-Maurienne du CHS (nom de secteur, code déduit des unités FINESS)."
+chs-savoie-structures-2026,0,73G05,CMP / CATTG adultes Albertville,"2, rue Léontine VIBERT 73200 ALBERTVILLE",04 79 60 31 55,"Secteur Tarentaise du CHS (nom de secteur, code déduit des unités FINESS)."
+chs-savoie-structures-2026,0,73G06,CMP / CATTG adultes Moutiers,"44, rue du Chemin de Fer 73600 MOUTIERS",04 79 60 51 72,"Secteur Tarentaise du CHS (nom de secteur, code déduit des unités FINESS)."
+chs-savoie-structures-2026,0,73G06,CMP CATTG adultes Bourg-St-Maurice,139 rue du Nantet - 73700 BOURG ST MAURICE,04 79 60 52 44,"Secteur Tarentaise du CHS (nom de secteur, code déduit des unités FINESS)."
+chs-savoie-structures-2026,0,73I01,CMP / CATTG enfants et adolescents Jean Bergès Chambéry,"339, rue Costa de Beauregard - 73000 CHAMBERY",04 79 60 52 40,1er intersecteur de pédopsychiatrie du CHS.
+chs-savoie-structures-2026,0,73I01,CMP / CATTG enfants et adolescents Les Hauts de Chambéry,"270, rue du Maconnais - 73000 CHAMBERY",04 79 60 51 69,1er intersecteur de pédopsychiatrie du CHS.
+chs-savoie-structures-2026,0,73I01,CMP enfants et adolescents la Rochette,"5, place Albert Rey - 73110 LA ROCHETTE",04 79 60 52 45,1er intersecteur de pédopsychiatrie du CHS.
+chs-savoie-structures-2026,0,73I01,CMP / CATTG enfants et adolescents Montmélian,"94, rue Antoine Borrel 73800 MONTMELIAN",04 79 60 52 10,1er intersecteur de pédopsychiatrie du CHS.
+chs-savoie-structures-2026,0,73I01,CMP / CATTG enfants et adolescents Saint Jean de Maurienne,107 avenue du Mont Cenis 73300 ST JEAN DE MAURIENNE,04 79 60 52 09,1er intersecteur de pédopsychiatrie du CHS.
+chs-savoie-structures-2026,0,73I02,CMP / CATTG enfants Aix-les-Bains,"1425, boulevard LEPIC 73100 AIX LES BAINS",04 79 60 52 50,2e intersecteur de pédopsychiatrie du CHS.
+chs-savoie-structures-2026,0,73I02,CMP / CATTG enfants et adolescents Cognin,2 et 4 rue du Pont Vieux 73160 COGNIN,04 79 60 52 36,2e intersecteur de pédopsychiatrie du CHS.
+chs-savoie-structures-2026,0,73I02,CMP / CATTG enfants et adolescents Yenne,239 Chemin du Port - 73170 YENNE,04 79 60 52 54,2e intersecteur de pédopsychiatrie du CHS.
+chs-savoie-structures-2026,0,73I03,CMP / CATTG enfants d'Albertville,"2, rue Léontine VIBERT 73200 ALBERTVILLE",04 79 60 52 34,3e intersecteur de pédopsychiatrie du CHS.
+chs-savoie-structures-2026,0,73I03,CMP enfants et adolescents Bourg Saint Maurice,139 rue du Nantet - 73700 BOURG ST MAURICE,04 79 60 52 35,3e intersecteur de pédopsychiatrie du CHS.
+chs-savoie-structures-2026,0,73I03,CMP / CATTG enfants et adolescents Challes-les-Eaux,395 Av. des Massettes - 73190 CHALLES LES EAUX,04 79 60 51 77,3e intersecteur de pédopsychiatrie du CHS. FINESS le met en 73I02.
+chs-savoie-structures-2026,0,73I03,CMP / CATTG enfants et adolescents Moutiers,"61, rue Grenette - 73600 MOUTIERS",04 79 60 52 49,3e intersecteur de pédopsychiatrie du CHS.
