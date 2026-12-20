@@ -228,6 +228,7 @@ being reviewed. Each one is parsed by its own module:
 - "gh-saintes-cmp-secteur-5": transcribed_cmps.py (Charente-Maritime).
 - "gh-saintesangely-plaquette-secteur-4": transcribed_cmps.py (Charente-Maritime).
 - "gh-saintes-pedopsychiatrie": transcribed_cmps.py (Charente-Maritime).
+- "ch-ales-psychiatrie-adulte-2026", "ch-ales-psychiatrie-enfant-2026" (keep_finess): transcribed_cmps.py (Gard, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4413,6 +4414,31 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "4789b915c2232577ca33bb205d18ec4314876bcafe20921d01297d7363f5dd8a",
         "file": "gh-saintes-pedopsychiatrie.html",
+    },
+    # Gard, CH Alès-Cévennes: the adult psychiatry page lists its three CMP and the child page
+    # its two Alès CMP, without sector names; codes from the FINESS units at the same
+    # addresses. The child page lacks the Anduze, Saint-Hippolyte and Le Vigan CMP of FINESS,
+    # so those stay ("keep_finess"). Web pages.
+    "ch-ales-psychiatrie-adulte-2026": {
+        "name": "CH Alès-Cévennes",
+        "title": "Psychiatrie adulte",
+        "edition": "mai 2026",
+        "url": "https://www.ch-ales.fr/psychiatrie-adulte/",
+        "archive": "https://web.archive.org/web/20260511045907id_/https://www.ch-ales.fr/psychiatrie-adulte/",
+        "pinned": "archive",
+        "sha256": "4282acc0364f9ab6c547bdd9f947b27e278d3dce8182cc59f6bd48b5736f772e",
+        "file": "ch-ales-psychiatrie-adulte-2026.html",
+    },
+    "ch-ales-psychiatrie-enfant-2026": {
+        "name": "CH Alès-Cévennes",
+        "title": "Psychiatrie enfant et adolescent",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-ales.fr/psychiatrie-enfant-et-adolescent/",
+        "archive": "https://web.archive.org/web/20260715141230id_/https://www.ch-ales.fr/psychiatrie-enfant-et-adolescent/",
+        "pinned": "archive",
+        "sha256": "bec1f79303e0bfa6c5a550fa0682317d0106dbdeaeb2644480df5b120076c764",
+        "file": "ch-ales-psychiatrie-enfant-2026.html",
+        "keep_finess": True,
     },
 }
 
