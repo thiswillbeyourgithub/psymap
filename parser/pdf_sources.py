@@ -328,6 +328,7 @@ being reviewed. Each one is parsed by its own module:
 - "cesame-cmp-doue-en-anjou": transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).
 - "ch-cholet-sante-mentale-adulte": transcribed_cmps.py (Maine-et-Loire, web page).
 - "ch-saumur-pedopsychiatrie": transcribed_cmps.py (Maine-et-Loire, web page).
+- "ch-gdaumezon-pole-44g06", "-44g07", "-44g08": transcribed_cmps.py (Loire-Atlantique, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -5631,6 +5632,39 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "c84d72b0f38be31baf1dff26e2530d9f90d10640c12ce9b0b53fcc2a76ce3b5c",
         "file": "ch-saumur-pedopsychiatrie-2026.html",
+    },
+    # Loire-Atlantique. Pages des pôles du CH Georges Daumézon : chacune nomme un
+    # « pôle 44 G 0N » dont la liste de communes est celle du 44G0(N+1) de l'ANAP ;
+    # le code ANAP est retenu. Web pages.
+    "ch-gdaumezon-pole-44g06": {
+        "name": "CH Georges Daumézon",
+        "title": "Pôle 44 G 06",
+        "edition": "janvier 2026",
+        "url": "https://www.ch-gdaumezon.fr/pole-44g06",
+        "archive": "https://web.archive.org/web/20260119203552id_/https://www.ch-gdaumezon.fr/pole-44g06",
+        "pinned": "archive",
+        "sha256": "9f033e2780928bff309227e70aa4e879d237c7ee945690c85a33c6a4d590fefd",
+        "file": "ch-gdaumezon-pole-44g06-2026.html",
+    },
+    "ch-gdaumezon-pole-44g07": {
+        "name": "CH Georges Daumézon",
+        "title": "Pôle 44 G 07",
+        "edition": "avril 2026",
+        "url": "https://www.ch-gdaumezon.fr/pole-44g07",
+        "archive": "https://web.archive.org/web/20260411090806id_/https://www.ch-gdaumezon.fr/pole-44g07",
+        "pinned": "archive",
+        "sha256": "a5792e1e5cb7f4c51b3508dcb54f401f6af3648fa3d4cd7b476d7ec63f72b953",
+        "file": "ch-gdaumezon-pole-44g07-2026.html",
+    },
+    "ch-gdaumezon-pole-44g08": {
+        "name": "CH Georges Daumézon",
+        "title": "Pôle 44 G 08",
+        "edition": "décembre 2025",
+        "url": "https://www.ch-gdaumezon.fr/pole-44g08",
+        "archive": "https://web.archive.org/web/20251227164236id_/https://www.ch-gdaumezon.fr/pole-44g08",
+        "pinned": "archive",
+        "sha256": "23a51a266cb8b16db0fa4974834746971311d158d82816fad86cf4ead56e4654",
+        "file": "ch-gdaumezon-pole-44g08-2025.html",
     },
 }
 
