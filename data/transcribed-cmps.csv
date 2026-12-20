@@ -723,3 +723,36 @@ arhm-sjd-centre-medico-psychologique-2,0,69I09,CMP Pierre-Bénite,5 rue Jean Baj
 arhm-sjd-centre-medico-psychologique-3,0,69I09,CMP Oullins,162 Grande Rue 69600 Oullins,04 78 50 94 86,Pôle i11 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
 arhm-sjd-centre-medico-psychologique-4,0,69I09,CMP de Sainte-Foy-lès-Lyon,78 Chemin de Montray 69110 Sainte-Foy-lès-Lyon,04 37 23 71 90,Pôle i11 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
 arhm-sjd-centre-medico-psychologique-5,0,69I09,CMP de Francheville,1 bis chemin de Torey 69340 Francheville,04 37 23 71 90,Pôle i11 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+sante-mentale-ain-nous-orienter,0,01G01,CMP Adultes Bourg Espace Villard,6 bis rue Gabriel Vicaire 01000 Bourg-en-Bresse,04 74 52 27 43,Code du secteur déduit de l'unité FINESS à la même adresse.
+sante-mentale-ain-nous-orienter,0,01G01,CMP Personnes Âgées Bourg-en-Bresse,18 rue du 23ème Régiment d'Infanterie 01000 Bourg-en-Bresse,04 74 52 24 96,Code du secteur déduit de l'unité FINESS à la même adresse.
+sante-mentale-ain-nous-orienter,0,01G02,CMP Adultes Montrevel-en-Bresse,Place de la Résistance 01340 Montrevel-en-Bresse,04 74 52 27 28,Code du secteur déduit de l'unité FINESS à la même adresse.
+sante-mentale-ain-nous-orienter,0,01G02,CMP Adultes Châtillon-sur-Chalaronne,289 A avenue Dubanchet 01400 Châtillon sur Chalaronne,04 74 52 27 11,Code du secteur déduit de l'unité FINESS à la même adresse.
+sante-mentale-ain-nous-orienter,0,01G03,CMP Adultes Oyonnax,6 rue du Dr Farjon 01100 Oyonnax,04 74 52 27 31,Code du secteur déduit de l'unité FINESS à la même adresse.
+sante-mentale-ain-nous-orienter,0,01G04,CMP Adultes Ambérieu-en-Bugey,31 rue des Plattes 01500 Ambérieu-en-Bugey,04 74 52 24 46,Code du secteur déduit de l'unité FINESS à la même adresse.
+sante-mentale-ain-nous-orienter,0,01G04,CMP Adultes Belley,Ilôt Baudin 01300 Belley,04 74 52 24 88,Code du secteur déduit de l'unité FINESS à la même adresse.
+sante-mentale-ain-nous-orienter,0,01G04,CMP Adultes Montluel,284 avenue de la Gare 01120 Montluel,04 74 52 27 26,Code du secteur déduit de l'unité FINESS à la même adresse.
+sante-mentale-ain-nous-orienter,0,01I01,CMP Enfants-Ados Ambérieu-en-Bugey,60 rue Aristide Briand 01500 Ambérieu-en-Bugey,04 74 52 24 49,Code du secteur déduit de l'unité FINESS à la même adresse.
+sante-mentale-ain-nous-orienter,0,01I01,CMP Enfants-Ados Belley,Ilôt Baudin 01300 Belley,04 74 52 24 03,Code du secteur déduit de l'unité FINESS à la même adresse.
+sante-mentale-ain-nous-orienter,0,01I01,CMP Enfants-Ados Bourg-en-Bresse,14 rue de l'Ecole 01000 Bourg-en-Bresse,04 74 52 27 08,Code du secteur déduit de l'unité FINESS à la même adresse.
+sante-mentale-ain-nous-orienter,0,01I01,CMP Enfants-Ados Saint-Maurice-de-Beynost,2 rue Honoré de Balzac 01700 Saint Maurice-de-Beynost,04 74 52 27 27,Code du secteur déduit de l'unité FINESS à la même adresse.
+sante-mentale-ain-nous-orienter,0,01I01,CMP Enfants-Ados Châtillon-sur-Chalaronne,289A avenue Dubanchet 01400 Chatillon-sur-Chalaronne,04 74 52 24 04,Code du secteur déduit de l'unité FINESS à la même adresse.
+sante-mentale-ain-nous-orienter,0,01I01,CMP Enfants-Ados Châtillon-sur-Chalaronne (annexe),121 rue Owen Denis Johnson 01400 Châtillon sur Chalaronne,04 74 52 24 04,Code du secteur déduit de l'unité FINESS à la même adresse.
+sante-mentale-ain-nous-orienter,0,01I01,CMP Enfants-Ados Trévoux,Allée de L'Esme 01600 Trévoux,04 74 52 24 64,Code du secteur déduit de l'unité FINESS à la même adresse.
+chsm-privas-ou-consulter,0,07G01,CMP adultes d'Annonay,Rue Saint-Prix Barou 07100 ANNONAY,04 75 67 55 55,
+chsm-privas-ou-consulter,0,07G02,CMP adultes de Lamastre,18 rue Ferdinand Hérold 07270 LAMASTRE,04 75 06 33 11,
+chsm-privas-ou-consulter,0,07G03,CMP adultes de Privas,33 avenue de Chomérac 07000 PRIVAS,04 75 64 54 20,
+chsm-privas-ou-consulter,0,07G03,CMP adultes du Cheylard,Avenue de la Libération 07160 LE CHEYLARD,04 75 29 45 56,
+chsm-privas-ou-consulter,0,07G04,CMP adultes d'Aubenas,6 Allées de Sion 07200 AUBENAS,04 75 35 87 27,
+chsm-privas-ou-consulter,0,07G05,CMP adultes de Largentière,1 avenue de la République 07110 LARGENTIERE,04 75 39 17 06,
+chsm-privas-ou-consulter,0,07G05,CMP adultes de Bourg-Saint-Andéol,496 bis avenue Jean Moulin 07700 BOURG SAINT ANDEOL,04 75 50 19 72,
+chsm-privas-ou-consulter,0,07I01,CMP infanto-juvénile d'Annonay,Rue de la Gendarmerie 07100 ANNONAY,04 75 67 02 50,
+chsm-privas-ou-consulter,0,07I01,CMP infanto-juvénile de Lamastre,18 rue Ferdinand Hérold 07270 LAMASTRE,04 75 06 33 51,
+chsm-privas-ou-consulter,0,07I01,CMP infanto-juvénile de La Voulte,197 Rue Marie Curie Quai Jean Jaurès 07800 LA-VOULTE-SUR-RHONE,04 75 85 31 45,
+chsm-privas-ou-consulter,0,07I01,CMP infanto-juvénile du Cheylard,Avenue de la Libération 07160 LE CHEYLARD,04 75 29 99 00,
+chsm-privas-ou-consulter,0,07I02,CMP infanto-juvénile de Privas,35 avenue de Chomérac 07000 PRIVAS,04 75 64 59 08,
+chsm-privas-ou-consulter,0,07I02,CMP infanto-juvénile d'Aubenas,12 bis Les Allées de Sion 07200 AUBENAS,04 75 93 43 74,
+chsm-privas-ou-consulter,0,07I02,CMP infanto-juvénile de Bourg-Saint-Andéol,Avenue Jean Moulin 07700 BOURG-SAINT-ANDEOL,04 75 54 78 44,
+ch-drome-vivarais-consultations,0,07G02,CMP adultes de Tournon,68 rue Antoine Sartorio 07300 TOURNON,04 75 07 22 58,
+ch-drome-vivarais-consultations,0,07G02,Centre de thérapie Résonances,494 rue Jean Moulin 07500 GUILHERAND-GRANGES,04 75 81 81 20,La page ne le nomme pas CMP ; FINESS y enregistre le CMP adulte de Guilherand-Granges.
+ch-drome-vivarais-consultations,0,07I01,CMP enfants de Tournon,64 rue Antoine Sartorio 07300 TOURNON,04 75 06 94 50,
+ch-drome-vivarais-consultations,0,07I01,CMP enfants de Guilherand-Granges,380 rue Montgolfier 07500 GUILHERAND GRANGES,04 75 81 54 18,

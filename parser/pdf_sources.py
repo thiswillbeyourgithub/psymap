@@ -259,6 +259,8 @@ being reviewed. Each one is parsed by its own module:
 - "arhm-sjd-centre-medico-psychologique-3": transcribed_cmps.py (Rhône, web page).
 - "arhm-sjd-centre-medico-psychologique-4": transcribed_cmps.py (Rhône, web page).
 - "arhm-sjd-centre-medico-psychologique-5": transcribed_cmps.py (Rhône, web page).
+- "sante-mentale-ain-nous-orienter": transcribed_cmps.py (Ain, web page, keep_finess).
+- "chsm-privas-ou-consulter": transcribed_cmps.py (Ardèche, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1876,7 +1878,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     # adultes par secteur Nord / Centre / Sud, sans code. Le « secteur Centre Valence » a
     # un seul CMP adulte (CMP Hugo) : Valence étant partagée entre 26G03 (avec le Diois)
     # et 26G04 (avec Livron, Loriol, Portes), il est repris pour 26G04 seulement, qui
-    # n'avait aucune structure. Web page.
+    # n'avait aucune structure. Ses CMP ardéchois de Tournon et Guilherand-Granges vont en
+    # 07G02 (adultes) et 07I01 (enfants), comme leurs unités FINESS. Web page.
     "ch-drome-vivarais-consultations": {
         "name": "CH Drôme Vivarais",
         "title": "Venir en consultation",
@@ -4782,6 +4785,32 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "17b9fed3214ba5ede50da0bda2f2deeb7967bfe12f6e4994e392be0393a714b6",
         "file": "arhm-sjd-centre-medico-psychologique-5.html",
+    },
+    # Ain, Centre psychothérapique de l'Ain. La page « Nous orienter » liste les CMP par
+    # territoire, sans code : chaque CMP prend le secteur de l'unité FINESS à la même adresse.
+    # Les CMP de Ferney-Voltaire, Bellegarde et Oyonnax (enfants) n'y figurent pas, d'où
+    # keep_finess. Ardèche, CHSM de Privas : la page « Où consulter ? » liste ses CMP adultes
+    # et infanto-juvéniles, sectorisés comme les unités FINESS. Web pages.
+    "sante-mentale-ain-nous-orienter": {
+        "name": "Centre psychothérapique de l'Ain (Santé mentale Ain)",
+        "title": "Nous orienter",
+        "edition": "juillet 2026",
+        "url": "https://www.sante-mentale-ain.fr/prendre-soin/nous-orienter/",
+        "archive": "https://web.archive.org/web/20260717211742id_/https://www.sante-mentale-ain.fr/prendre-soin/nous-orienter/",
+        "pinned": "archive",
+        "sha256": "ae7f90db819a6e64325dca5d07aeb6edf8e57e73bc5195a30a45ac13197cf5ad",
+        "file": "sante-mentale-ain-nous-orienter-2026.html",
+        "keep_finess": True,
+    },
+    "chsm-privas-ou-consulter": {
+        "name": "CHSM Sainte-Marie de Privas",
+        "title": "Où consulter ?",
+        "edition": "janvier 2026",
+        "url": "https://www.chsmprivas.ahsm.fr/ou-consulter/",
+        "archive": "https://web.archive.org/web/20260126212238id_/https://www.chsmprivas.ahsm.fr/ou-consulter/",
+        "pinned": "archive",
+        "sha256": "83267d6324d6481a2d5468b01aac78c6840cc179e9db6068ec173c4b65fad216",
+        "file": "chsm-privas-ou-consulter-2026.html",
     },
 }
 
