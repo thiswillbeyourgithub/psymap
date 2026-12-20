@@ -91,6 +91,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-rioz-cmpa": transcribed_cmps.py (Haute-Saône, web page).
 - "sante-fr-montceau-cmp-adulte", "sante-fr-montceau-cmp-enfant": transcribed_cmps.py (Saône-et-Loire, web pages).
 - "sante-fr-petit-quevilly-cmp", "sante-fr-grand-quevilly-cattp-arcades": transcribed_cmps.py (Seine-Maritime, web pages).
+- "sante-fr-brioude-cmp-adultes", "sante-fr-brioude-cattp-adultes": transcribed_cmps.py (Haute-Loire, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2376,6 +2377,27 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "8171dc3a8c3e623b7d1f996a11a3832b35d932eb4586ea98a7d7808fd0ee563b",
         "file": "sante-fr-grand-quevilly-cattp-arcades-2026.html",
+    },
+    # Santé.fr (ROR) pages of the adult CMP and CATTP of Brioude (CH Sainte-Marie Le Puy), sector 43G04.
+    "sante-fr-brioude-cmp-adultes": {
+        "name": "Fiche « CHSM43 CMP adultes Brioude », Santé.fr, mai 2026",
+        "title": "Santé.fr, CMP adultes de Brioude (CH Sainte-Marie)",
+        "edition": "mai 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/brioude/chsm43-cmp-adultes-brioude",
+        "archive": "https://web.archive.org/web/20260510043548id_/https://www.sante.fr/centre-medico-psychologique-cmp/brioude/chsm43-cmp-adultes-brioude",
+        "pinned": "archive",
+        "sha256": "6f631461eb7afc97e023abdd212df578907bf17ea4322ba6456e8118d338b707",
+        "file": "sante-fr-brioude-cmp-adultes-2026.html",
+    },
+    "sante-fr-brioude-cattp-adultes": {
+        "name": "Fiche « CHSM 43 CATTP adultes Brioude », Santé.fr, mai 2026",
+        "title": "Santé.fr, CATTP adultes de Brioude (CH Sainte-Marie)",
+        "edition": "mai 2026",
+        "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/brioude/chsm-43-cattp-adultes-brioude",
+        "archive": "https://web.archive.org/web/20260508144450id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/brioude/chsm-43-cattp-adultes-brioude",
+        "pinned": "archive",
+        "sha256": "f13d83ae5e60f37e79032e68931a56c098d63d5631449b334485c0a1723a21ba",
+        "file": "sante-fr-brioude-cattp-adultes-2026.html",
     },
 }
 
