@@ -108,6 +108,11 @@ transcribed_cmps.py). Its live copy changes at every load, so its "pinned" key i
 "archive": the build downloads and checks its Wayback Machine capture, and
 `check-sources` only checks that the live page still answers. The app
 links it without page number (its records have page 0).
+
+A web page giving only one structure of a sector its FINESS units list too
+(a Santé.fr page of one CMP) has "keep_finess": True: the build keeps the
+other FINESS units of the sector after it (build_data.py,
+finess_parser.same_structure).
 """
 
 from __future__ import annotations
@@ -121,7 +126,7 @@ from paths import PDF_DIR
 # app cites them in its source links and footers (web/common.js pdfLink, sourcesText), where the Psycom
 # guides are cited as "guide <title> <edition>". The keys are the "g" value
 # of the data file records that come from them (see build_data.py).
-PDF_SOURCES: dict[str, dict[str, str]] = {
+PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     "hdf-arrete": {
         "name": "arrêté ARS Hauts-de-France n°2023-76 du 26/12/2023",
         "title": "Hauts-de-France",

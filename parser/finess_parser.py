@@ -188,6 +188,53 @@ def explicit_code(name: str, dept: str) -> str:
     return ""
 
 
+def kind(name: str) -> str:
+    """
+    Kind of a structure from its name: "cattp" (CATTP, CATTG), "hj" (day
+    hospital) or "cmp" (anything else), for same_structure.
+
+    >>> kind("CATTG Adult Castelnaudary"), kind("Hôpital de jour Les Arceaux"), kind("CMP adultes Pagnol")
+    ('cattp', 'hj', 'cmp')
+    """
+    n = norm(name)
+    if re.search(r"\bCATT", n):
+        return "cattp"
+    if re.search(r"\b(HJ|HDJ|HOPITAL DE JOUR)\b", n):
+        return "hj"
+    return "cmp"
+
+
+def same_structure(a: Cmp, b: Cmp) -> bool:
+    """
+    Whether two structures of a sector are the same one: same kind (`kind`),
+    same postcode and same house number (or the same street words when
+    either has no number). Drops the FINESS copy of a structure a source
+    gives (build_data: sources with "keep_finess"), while the CATTP at the
+    address of a CMP stays.
+
+    >>> c = lambda n, a: Cmp(code="03G01", name=n, address=a, phones=[], page=0)
+    >>> s = c("CMP adultes", "107 Rue Jean de Lingendes, 03290 Dompierre-sur-Besbre")
+    >>> same_structure(s, c("CMP Adult Dompierre", "107, rue Jean de Lingendes, 03290 Dompierre-sur-Besbre"))
+    True
+    >>> same_structure(s, c("CATTG Adult Dompierre", "107, rue Jean de Lingendes, 03290 Dompierre-sur-Besbre"))
+    False
+    >>> same_structure(s, c("CMP Adult Lapalisse", "2, rue de la Gare, 03120 Lapalisse"))
+    False
+    """
+    if kind(a.name) != kind(b.name):
+        return False
+    pa, pb = norm(a.address), norm(b.address)
+    cp = [re.findall(r"\b\d{5}\b", x) for x in (pa, pb)]
+    if not cp[0] or cp[0][-1:] != cp[1][-1:]:
+        return False
+    street = [re.sub(r"\b\d{5}\b.*", "", x) for x in (pa, pb)]
+    num = [re.match(r"(\d+)\b", x) for x in street]
+    if num[0] and num[1]:
+        return num[0].group(1) == num[1].group(1)
+    words = [set(re.findall(r"[A-Z]{4,}", x)) for x in street]
+    return bool(words[0] & words[1])
+
+
 def read_finess(path: Path) -> list[dict[str, str]]:
     """The rows of paths.FINESS_FILE (fetch_finess.COLUMNS)."""
     with path.open(newline="", encoding="utf-8") as f:

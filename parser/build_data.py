@@ -216,7 +216,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.139.0"
+__version__ = "0.140.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -240,7 +240,7 @@ from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS,
 from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
 from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier  # noqa: E402
 from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant  # noqa: E402
-from finess_parser import FINESS_SOURCE, read_finess  # noqa: E402
+from finess_parser import FINESS_SOURCE, read_finess, same_structure  # noqa: E402
 from finess_parser import attach as attach_finess  # noqa: E402
 from transcribed_cmps import read_transcribed_cmps  # noqa: E402
 from websites import add_websites, read_websites, website_counts  # noqa: E402
@@ -1578,6 +1578,13 @@ def build() -> None:
         guide={k: FINESS_SOURCE[k] for k in SOURCE_KEYS},
         gaps=False,
     )
+    # The sectors whose source gives one structure only ("keep_finess", a
+    # Santé.fr page of one CMP) keep their other FINESS units after it.
+    kept = {c for c in france_codes if PDF_SOURCES.get(sectors[c]["g"], {}).get("keep_finess")}
+    for cmp in attach_finess(finess_rows, table.entries, kept):
+        st = sectors[cmp.code]["st"]
+        if not any(same_structure(cmp, Cmp(code=cmp.code, name=s["n"], address=s["a"], phones=[], page=0)) for s in st):
+            st += cmp_structures([cmp])
     # The communes of the departments with a better source whose ANAP rows
     # disagree with it (a few dozen in the Yvelines, Essonne...).
     issues += anap_mismatches(
