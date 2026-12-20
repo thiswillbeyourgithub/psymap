@@ -167,6 +167,23 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-trinquetaille-secteur-13g26-adultes-13g26": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "sante-fr-cmp-intersecteur-13i05-saint-louis-13i05": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "sante-fr-cmp-herouville-14g01-chu-caen-14g01": transcribed_cmps.py (Calvados, web page, keep_finess).
+- "sante-fr-caen-sud-14g03-cmp-y-guillou-psychiatrie-consultation-14g03": transcribed_cmps.py (Calvados, web page, keep_finess).
+- "sante-fr-vire-evrecy-14g04-cmp-evrecy-psychiatrie-consultation-14g04": transcribed_cmps.py (Calvados, web page, keep_finess).
+- "sante-fr-cote-fleurie-14g08-cmp-dives-sur-mer-psychiatrie-consultation-14g08": transcribed_cmps.py (Calvados, web page, keep_finess).
+- "sante-fr-caen-plaine-14g09-cmp-chemin-vert-psychiatrie-consultation-14g09": transcribed_cmps.py (Calvados, web page, keep_finess).
+- "sante-fr-cmpea-14i01-ch-bayeux-14i01": transcribed_cmps.py (Calvados, web page, keep_finess).
+- "sante-fr-cmp-adulte-lesneven-29g05": transcribed_cmps.py (Finistère, web page, keep_finess).
+- "sante-fr-cmp-adulte-saint-martin-des-champs-29g06": transcribed_cmps.py (Finistère, web page, keep_finess).
+- "sante-fr-cmp-adulte-huelgoat-29g07": transcribed_cmps.py (Finistère, web page, keep_finess).
+- "sante-fr-cmp-adulte-nimes-les-tilleus-30g02": transcribed_cmps.py (Gard, web page, keep_finess).
+- "sante-fr-cmp-adulte-auch-32g01": transcribed_cmps.py (Gers, web page, keep_finess).
+- "sante-fr-centre-medico-psychologique-cmp-sete-34g08": transcribed_cmps.py (Hérault, web page, keep_finess).
+- "sante-fr-cattp-pezenas-34g09": transcribed_cmps.py (Hérault, web page, keep_finess).
+- "sante-fr-cmp-adulte-saint-pons-de-thomieres-34g11": transcribed_cmps.py (Hérault, web page, keep_finess).
+- "sante-fr-cmp-enfants-lunel-34i01": transcribed_cmps.py (Hérault, web page, keep_finess).
+- "sante-fr-cmp-enfant-et-adolescent-gignac-34i02": transcribed_cmps.py (Hérault, web page, keep_finess).
+- "sante-fr-cattp-adultes-redon-secteur-35g11": transcribed_cmps.py (Ille-et-Vilaine, web page, keep_finess).
+- "sante-fr-cmp-adulte-la-tour-du-pin-pont-de-beauvoisin-passins-secteur-38g11": transcribed_cmps.py (Isère, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -3643,6 +3660,196 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "757e0cb32f903ce756dd5a6d04380dfd7e1c12eec9daadbbb7bf8e26a4fe1f98",
         "file": "sante-fr-cmp-herouville-14g01-chu-caen-14g01-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-caen-sud-14g03-cmp-y-guillou-psychiatrie-consultation-14g03": {
+        "name": "Fiche « CMP Caen Sud Yves Guillou » (14G03), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Caen Sud Yves Guillou (14G03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/caen/caen-sud-14g03-cmp-yguillou-psychiatrie-consultation/caen-sud-14g03-cmp-y-guillou-psychiatrie-consultation",
+        "archive": "https://web.archive.org/web/20261220111831id_/https://www.sante.fr/centre-medico-psychologique-cmp/caen/caen-sud-14g03-cmp-yguillou-psychiatrie-consultation/caen-sud-14g03-cmp-y-guillou-psychiatrie-consultation",
+        "pinned": "archive",
+        "sha256": "375c9bc7da2136da07596f87303c9d5eeee7e92e8001c086a4f1a452737b917a",
+        "file": "sante-fr-caen-sud-14g03-cmp-y-guillou-psychiatrie-consultation-14g03-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-vire-evrecy-14g04-cmp-evrecy-psychiatrie-consultation-14g04": {
+        "name": "Fiche « CMP d'Évrecy » (14G04), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP d'Évrecy (14G04)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/evrecy/vire-evrecy-14g04-cmp-evrecy-psychiatrie-consultation/vire-evrecy-14g04-cmp-evrecy-psychiatrie-consultation",
+        "archive": "https://web.archive.org/web/20261220111912id_/https://www.sante.fr/centre-medico-psychologique-cmp/evrecy/vire-evrecy-14g04-cmp-evrecy-psychiatrie-consultation/vire-evrecy-14g04-cmp-evrecy-psychiatrie-consultation",
+        "pinned": "archive",
+        "sha256": "7d175999e7b4da36e3fd379fe16a905008ccc2afadc80b4b4463e82555005c89",
+        "file": "sante-fr-vire-evrecy-14g04-cmp-evrecy-psychiatrie-consultation-14g04-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cote-fleurie-14g08-cmp-dives-sur-mer-psychiatrie-consultation-14g08": {
+        "name": "Fiche « CMP de Dives-sur-Mer » (14G08), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP de Dives-sur-Mer (14G08)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/dives-sur-mer/cote-fleurie-14g08-cmp-dives-sur-mer-psychiatrie-consultation/cote-fleurie-14g08-cmp-dives-sur-mer-psychiatrie-consultation",
+        "archive": "https://web.archive.org/web/20261220112033id_/https://www.sante.fr/centre-medico-psychologique-cmp/dives-sur-mer/cote-fleurie-14g08-cmp-dives-sur-mer-psychiatrie-consultation/cote-fleurie-14g08-cmp-dives-sur-mer-psychiatrie-consultation",
+        "pinned": "archive",
+        "sha256": "11aca650f93c7e8928c685f3d644acc1014165e175630324a2f4b3ed7d63b05b",
+        "file": "sante-fr-cote-fleurie-14g08-cmp-dives-sur-mer-psychiatrie-consultation-14g08-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-caen-plaine-14g09-cmp-chemin-vert-psychiatrie-consultation-14g09": {
+        "name": "Fiche « CMP Caen Plaine Chemin Vert » (14G09), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Caen Plaine Chemin Vert (14G09)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/caen/caen-plaine-14g09-cmp-chemin-vert-psychiatrie-consultation/caen-plaine-14g09-cmp-chemin-vert-psychiatrie-consultation",
+        "archive": "https://web.archive.org/web/20261220112115id_/https://www.sante.fr/centre-medico-psychologique-cmp/caen/caen-plaine-14g09-cmp-chemin-vert-psychiatrie-consultation/caen-plaine-14g09-cmp-chemin-vert-psychiatrie-consultation",
+        "pinned": "archive",
+        "sha256": "eb87ad79ae89bddf9d5c57caeef4c8f333c4b1f0c5eba7ff7c5293f90a09ca47",
+        "file": "sante-fr-caen-plaine-14g09-cmp-chemin-vert-psychiatrie-consultation-14g09-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmpea-14i01-ch-bayeux-14i01": {
+        "name": "Fiche « CMP enfants et adolescents de Bayeux » (14I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants et adolescents de Bayeux (14I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/bayeux/cmpea-14i01-ch-bayeux",
+        "archive": "https://web.archive.org/web/20261220112155id_/https://www.sante.fr/centre-medico-psychologique-cmp/bayeux/cmpea-14i01-ch-bayeux",
+        "pinned": "archive",
+        "sha256": "6b9865ece2e0667f49128061ab1666e87e3a51fb42a8a102ec34f2691991e54d",
+        "file": "sante-fr-cmpea-14i01-ch-bayeux-14i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-lesneven-29g05": {
+        "name": "Fiche « CMP CATTP adultes de Lesneven » (29G05), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP CATTP adultes de Lesneven (29G05)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lesneven/chpm-cmp-cattp-valy-nevez-adultes-lesneven/cmp-adulte-lesneven-29g05",
+        "archive": "https://web.archive.org/web/20261220112346id_/https://www.sante.fr/centre-medico-psychologique-cmp/lesneven/chpm-cmp-cattp-valy-nevez-adultes-lesneven/cmp-adulte-lesneven-29g05",
+        "pinned": "archive",
+        "sha256": "2dbfb66fe12aab6cbbab14c21f47ffc11bea2df0e80a5c783dc90fdee6931804",
+        "file": "sante-fr-cmp-adulte-lesneven-29g05-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-saint-martin-des-champs-29g06": {
+        "name": "Fiche « CMP CATTP adultes de Saint-Martin-des-Champs » (29G06), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP CATTP adultes de Saint-Martin-des-Champs (29G06)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-martin-des-champs/chpm-cmp-cattp-adultes-st-martin-des-champs/cmp-adulte-saint-martin-des-champs-29g06",
+        "archive": "https://web.archive.org/web/20261220112426id_/https://www.sante.fr/centre-medico-psychologique-cmp/saint-martin-des-champs/chpm-cmp-cattp-adultes-st-martin-des-champs/cmp-adulte-saint-martin-des-champs-29g06",
+        "pinned": "archive",
+        "sha256": "33908794b90127a711291bee0be4af5355a442807561218de0cc2b1fa3684f08",
+        "file": "sante-fr-cmp-adulte-saint-martin-des-champs-29g06-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-huelgoat-29g07": {
+        "name": "Fiche « CMP CATTP adultes de Huelgoat » (29G07), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP CATTP adultes de Huelgoat (29G07)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/huelgoat/chpm-cmp-cattp-adultes-huelgoat/cmp-adulte-huelgoat-29g07",
+        "archive": "https://web.archive.org/web/20261220112545id_/https://www.sante.fr/centre-medico-psychologique-cmp/huelgoat/chpm-cmp-cattp-adultes-huelgoat/cmp-adulte-huelgoat-29g07",
+        "pinned": "archive",
+        "sha256": "d4b9e94e7845b62b74d669f4819bf3cbaf9c4018b886825920f10e8998dacd12",
+        "file": "sante-fr-cmp-adulte-huelgoat-29g07-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-nimes-les-tilleus-30g02": {
+        "name": "Fiche « CMP adultes Les Tilleuls de Nîmes » (30G02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes Les Tilleuls de Nîmes (30G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/nimes/chu-nimes-psychiatrie-adulte-cmpa-les-tilleuls-nimes/cmp-adulte-nimes-les-tilleus-30g02",
+        "archive": "https://web.archive.org/web/20261220112623id_/https://www.sante.fr/centre-medico-psychologique-cmp/nimes/chu-nimes-psychiatrie-adulte-cmpa-les-tilleuls-nimes/cmp-adulte-nimes-les-tilleus-30g02",
+        "pinned": "archive",
+        "sha256": "84b0f1edef548a41ec02451bf38d25cfee1a46cbec7a41f694ad130bc9ceb976",
+        "file": "sante-fr-cmp-adulte-nimes-les-tilleus-30g02-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-auch-32g01": {
+        "name": "Fiche « CMP CATTP adultes d'Auch » (32G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP CATTP adultes d'Auch (32G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/auch/ch-gers-psychiatrie-adulte-cmp-cattp-auch/cmp-adulte-auch-32g01",
+        "archive": "https://web.archive.org/web/20261220112703id_/https://www.sante.fr/centre-medico-psychologique-cmp/auch/ch-gers-psychiatrie-adulte-cmp-cattp-auch/cmp-adulte-auch-32g01",
+        "pinned": "archive",
+        "sha256": "7d21b8254911149d06483b570afa0557a67f0b420dd2829c3baa5c399558457a",
+        "file": "sante-fr-cmp-adulte-auch-32g01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-centre-medico-psychologique-cmp-sete-34g08": {
+        "name": "Fiche « CMP CATTP La Palanca de Sète » (34G08), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP CATTP La Palanca de Sète (34G08)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/sete/ch-hopitaux-bassin-de-thau-psychiatrie-adulte-cmpcattp-la-palanca-sete/centre-medico-psychologique-cmp-sete-34g08",
+        "archive": "https://web.archive.org/web/20261220112915id_/https://www.sante.fr/centre-medico-psychologique-cmp/sete/ch-hopitaux-bassin-de-thau-psychiatrie-adulte-cmpcattp-la-palanca-sete/centre-medico-psychologique-cmp-sete-34g08",
+        "pinned": "archive",
+        "sha256": "7db9840d18abef2c1c0135e154d84f780b480280f703197502a16a0e8772ac22",
+        "file": "sante-fr-centre-medico-psychologique-cmp-sete-34g08-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cattp-pezenas-34g09": {
+        "name": "Fiche « CATTP adultes de Pézenas » (34G09), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CATTP adultes de Pézenas (34G09)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/pezenas/ch-beziers-psychiatrie-adulte-cmpcattphdj-pezenas/cattp-pezenas-34g09",
+        "archive": "https://web.archive.org/web/20261220112955id_/https://www.sante.fr/centre-medico-psychologique-cmp/pezenas/ch-beziers-psychiatrie-adulte-cmpcattphdj-pezenas/cattp-pezenas-34g09",
+        "pinned": "archive",
+        "sha256": "31ac85daf5861f2a74c71bc5dd8a229b1208d69a1eee517a2f23cd47537bfd0f",
+        "file": "sante-fr-cattp-pezenas-34g09-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-saint-pons-de-thomieres-34g11": {
+        "name": "Fiche « CMP adultes de Saint-Pons-de-Thomières » (34G11), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes de Saint-Pons-de-Thomières (34G11)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-pons-de-thomieres/ch-beziers-psychiatrie-adulte-cmp-saint-pons-de-thomieres/cmp-adulte-saint-pons-de-thomieres-34g11",
+        "archive": "https://web.archive.org/web/20261220113117id_/https://www.sante.fr/centre-medico-psychologique-cmp/saint-pons-de-thomieres/ch-beziers-psychiatrie-adulte-cmp-saint-pons-de-thomieres/cmp-adulte-saint-pons-de-thomieres-34g11",
+        "pinned": "archive",
+        "sha256": "aab3e9ebfe7e83bb0479db9bb4b1f7f2eb27ec69a686684a9d582c3cb68ed872",
+        "file": "sante-fr-cmp-adulte-saint-pons-de-thomieres-34g11-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-enfants-lunel-34i01": {
+        "name": "Fiche « CMP enfants de Lunel » (34I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants de Lunel (34I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lunel/chu-montpellier-psychiatrie-infanto-juvenile-hj-cmp-lunel/cmp-enfants-lunel-34i01",
+        "archive": "https://web.archive.org/web/20261220113159id_/https://www.sante.fr/centre-medico-psychologique-cmp/lunel/chu-montpellier-psychiatrie-infanto-juvenile-hj-cmp-lunel/cmp-enfants-lunel-34i01",
+        "pinned": "archive",
+        "sha256": "744c2298ec918575df5390b26d146f585380d17cfc1995df5570cd94df2ff6d1",
+        "file": "sante-fr-cmp-enfants-lunel-34i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-enfant-et-adolescent-gignac-34i02": {
+        "name": "Fiche « CMP enfants et adolescents de Gignac » (34I02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants et adolescents de Gignac (34I02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/gignac/chu-montpellier-psychiatrie-infanto-juvenile-hj-cmp-cattp-gignac/cmp-enfant-et-adolescent-gignac-34i02",
+        "archive": "https://web.archive.org/web/20261220113239id_/https://www.sante.fr/centre-medico-psychologique-cmp/gignac/chu-montpellier-psychiatrie-infanto-juvenile-hj-cmp-cattp-gignac/cmp-enfant-et-adolescent-gignac-34i02",
+        "pinned": "archive",
+        "sha256": "52bad0152bc7b6c5c576476685ecd8aba8add7c3c20a8101427d67dd1300389b",
+        "file": "sante-fr-cmp-enfant-et-adolescent-gignac-34i02-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cattp-adultes-redon-secteur-35g11": {
+        "name": "Fiche « CATTP adultes de Redon » (35G11), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CATTP adultes de Redon (35G11)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/redon/chirc-cattp-redon/cattp-adultes-redon-secteur-35g11",
+        "archive": "https://web.archive.org/web/20261220113321id_/https://www.sante.fr/centre-medico-psychologique-cmp/redon/chirc-cattp-redon/cattp-adultes-redon-secteur-35g11",
+        "pinned": "archive",
+        "sha256": "e652a77b2f2d9933a45971f4bc08ceeb32d4c6fb7c5f703d1e3a9f61c1fd8a94",
+        "file": "sante-fr-cattp-adultes-redon-secteur-35g11-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-la-tour-du-pin-pont-de-beauvoisin-passins-secteur-38g11": {
+        "name": "Fiche « CMP adultes de La Tour-du-Pin » (38G11), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes de La Tour-du-Pin (38G11)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/la-tour-du-pin/cmp-adultes-la-tour-du-pin-esmpi/cmp-adulte-la-tour-du-pin-pont-de-beauvoisin-passins-secteur-38g11",
+        "archive": "https://web.archive.org/web/20261220113402id_/https://www.sante.fr/centre-medico-psychologique-cmp/la-tour-du-pin/cmp-adultes-la-tour-du-pin-esmpi/cmp-adulte-la-tour-du-pin-pont-de-beauvoisin-passins-secteur-38g11",
+        "pinned": "archive",
+        "sha256": "194057de404f9245647bcd64b90f52a15a4be2e202d77af8b69028469d934d10",
+        "file": "sante-fr-cmp-adulte-la-tour-du-pin-pont-de-beauvoisin-passins-secteur-38g11-2026.html",
         "keep_finess": True,
     },
 }
