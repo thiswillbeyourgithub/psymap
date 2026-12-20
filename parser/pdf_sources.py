@@ -2467,9 +2467,12 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "file": "chu-saint-etienne-psy-gier-2025.html",
     },
     # Hérault, UNAFAM Hérault: page describing the seven CHU de Montpellier sectors
-    # with their extra-muros units. Only the "Nord-Est" sector is tied to a code:
-    # its towns (Prades-le-Lez, Grabels, Montferrier, Clapiers, cantons of Claret,
+    # with their extra-muros units, without code. "Nord-Est" is 34G07: its towns
+    # (Prades-le-Lez, Grabels, Montferrier, Clapiers, cantons of Claret,
     # Saint-Martin-de-Londres, Les Matelles) are those of 34G07 on the ANAP map.
+    # "Mèze" covers the canton of Mèze (34G08 on the ANAP map, filled by FINESS)
+    # plus Saint-Jean-de-Védas, Fabrègues and part of Montpellier, which are
+    # exactly 34G06: its Montpellier unit (CATTP Le Grand Chemin) goes there.
     "unafam-herault-sectorisation": {
         "name": "Page « La sectorisation », UNAFAM Hérault, avril 2025",
         "title": "UNAFAM Hérault, la sectorisation",
