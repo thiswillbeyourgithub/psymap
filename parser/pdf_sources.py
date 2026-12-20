@@ -319,6 +319,15 @@ being reviewed. Each one is parsed by its own module:
 - "chcb-orok-bat-hdj": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
 - "epsylan-ou-consulter": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
 - "ch-thuir-annuaire-structures": transcribed_cmps.py (Pyrénées-Orientales, web page).
+- "cesame-cmp-roi-rene": transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).
+- "cesame-cmp-orgemont": transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).
+- "cesame-cmp-bauge": transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).
+- "cesame-cmp-saint-georges-sur-loire": transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).
+- "cesame-cmp-segre": transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).
+- "cesame-cmp-avrille": transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).
+- "cesame-cmp-doue-en-anjou": transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).
+- "ch-cholet-sante-mentale-adulte": transcribed_cmps.py (Maine-et-Loire, web page).
+- "ch-saumur-pedopsychiatrie": transcribed_cmps.py (Maine-et-Loire, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -5521,6 +5530,107 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "59a7d36fd471c48e979e55612911a7b1721fdc12f073d605b10aa4f831f2bd93",
         "file": "ch-thuir-annuaire-structures-2026.html",
+    },
+    # Maine-et-Loire. Pages du CESAME (une par structure), du CH de Cholet et du CH de Saumur, sans
+    # code de secteur : code de la commune, ou de l'annuaire ARS 2023 pour Angers et Cholet. CMP
+    # d'Angers des anciens secteurs Maine A/B (Daviers, Quémard Blandin) et CMP enfants d'Angers omis.
+    # keep_finess sur les pages CESAME (garde Trélazé). Web pages.
+    "cesame-cmp-roi-rene": {
+        "name": "CESAME",
+        "title": "CMP / VAD / HDJ Roi René",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-cesame-angers.fr/structures/cmp-vad-hdj-roi-rene",
+        "archive": "https://web.archive.org/web/20261218225410id_/https://www.ch-cesame-angers.fr/structures/cmp-vad-hdj-roi-rene",
+        "pinned": "archive",
+        "sha256": "ff23bb73aa970477314c902e6cd4f46f29e3806291794651e4b1348928f80553",
+        "file": "cesame-cmp-roi-rene-2026.html",
+        "keep_finess": True,
+    },
+    "cesame-cmp-orgemont": {
+        "name": "CESAME",
+        "title": "CMP / CATTP Orgemont",
+        "edition": "avril 2026",
+        "url": "https://www.ch-cesame-angers.fr/structures/cmp-cattp-orgemont",
+        "archive": "https://web.archive.org/web/20260415170455id_/https://www.ch-cesame-angers.fr/structures/cmp-cattp-orgemont",
+        "pinned": "archive",
+        "sha256": "28d04ef95b1fd490885f5f7154e4d7abce5ebe9760b55625f29d6d9834d86987",
+        "file": "cesame-cmp-orgemont-2026.html",
+        "keep_finess": True,
+    },
+    "cesame-cmp-bauge": {
+        "name": "CESAME",
+        "title": "CMP / CATTP / HDJ Baugé",
+        "edition": "avril 2026",
+        "url": "https://www.ch-cesame-angers.fr/structures/cmp-cattp-hdj-bauge",
+        "archive": "https://web.archive.org/web/20260415162912id_/https://www.ch-cesame-angers.fr/structures/cmp-cattp-hdj-bauge",
+        "pinned": "archive",
+        "sha256": "da2e6311f7230d3fd3587e6503cb63639f81a700e4b6e3db168b0a4dfcb13386",
+        "file": "cesame-cmp-bauge-2026.html",
+        "keep_finess": True,
+    },
+    "cesame-cmp-saint-georges-sur-loire": {
+        "name": "CESAME",
+        "title": "CMP / CATTP / HDJ Saint-Georges-sur-Loire",
+        "edition": "avril 2026",
+        "url": "https://www.ch-cesame-angers.fr/structures/cmp-cattp-hdj-saint-georges-sur-loire",
+        "archive": "https://web.archive.org/web/20260415164430id_/https://www.ch-cesame-angers.fr/structures/cmp-cattp-hdj-saint-georges-sur-loire",
+        "pinned": "archive",
+        "sha256": "3b2f52d31fe16e79bf7e6da27085e522a9b2b36a5e8e7172a9c9504d3c101173",
+        "file": "cesame-cmp-saint-georges-sur-loire-2026.html",
+        "keep_finess": True,
+    },
+    "cesame-cmp-segre": {
+        "name": "CESAME",
+        "title": "CMP / CATTP / HDJ Segré",
+        "edition": "avril 2026",
+        "url": "https://www.ch-cesame-angers.fr/structures/cmp-cattp-hdj-segre",
+        "archive": "https://web.archive.org/web/20260415165700id_/https://www.ch-cesame-angers.fr/structures/cmp-cattp-hdj-segre",
+        "pinned": "archive",
+        "sha256": "365a5bb0a4932102ba7e0b491382cc050a6f3ca31af060f3c59368f7b9dba88f",
+        "file": "cesame-cmp-segre-2026.html",
+        "keep_finess": True,
+    },
+    "cesame-cmp-avrille": {
+        "name": "CESAME",
+        "title": "CMP / CATTP / HDJ Avrillé",
+        "edition": "avril 2026",
+        "url": "https://www.ch-cesame-angers.fr/structures/cmp-cattp-hdj-avrille",
+        "archive": "https://web.archive.org/web/20260415160423id_/https://www.ch-cesame-angers.fr/structures/cmp-cattp-hdj-avrille",
+        "pinned": "archive",
+        "sha256": "aa31d31a31a31c16d01748dc76430de2fef98b3d56dacb1b7ef062e7bd76b357",
+        "file": "cesame-cmp-avrille-2026.html",
+        "keep_finess": True,
+    },
+    "cesame-cmp-doue-en-anjou": {
+        "name": "CESAME",
+        "title": "CMP / CATTP Doué-en-Anjou",
+        "edition": "avril 2026",
+        "url": "https://www.ch-cesame-angers.fr/structures/cmp-cattp-doue-en-anjou",
+        "archive": "https://web.archive.org/web/20260415171538id_/https://www.ch-cesame-angers.fr/structures/cmp-cattp-doue-en-anjou",
+        "pinned": "archive",
+        "sha256": "c4e16aadc038b5741e39e2e93d7738c5e289748a7712ae6e06141b70c1f4b710",
+        "file": "cesame-cmp-doue-en-anjou-2026.html",
+        "keep_finess": True,
+    },
+    "ch-cholet-sante-mentale-adulte": {
+        "name": "Centre hospitalier de Cholet",
+        "title": "Pôle santé mentale adulte",
+        "edition": "septembre 2026",
+        "url": "https://www.ch-cholet.fr/pole-sante-mentale-adulte",
+        "archive": "https://web.archive.org/web/20260905144455id_/https://www.ch-cholet.fr/pole-sante-mentale-adulte",
+        "pinned": "archive",
+        "sha256": "865f2a51c861d8b8176260bada20ffc9bb9a16b8c21d3e5708c19030809ef797",
+        "file": "ch-cholet-sante-mentale-adulte-2026.html",
+    },
+    "ch-saumur-pedopsychiatrie": {
+        "name": "Centre hospitalier de Saumur",
+        "title": "Pédopsychiatrie : j'ai moins de 18 ans",
+        "edition": "août 2026",
+        "url": "https://www.ch-saumur.fr/services/pedopsychiatrie-jai-moins-18-ans",
+        "archive": "https://web.archive.org/web/20260816012054id_/https://www.ch-saumur.fr/services/pedopsychiatrie-jai-moins-18-ans",
+        "pinned": "archive",
+        "sha256": "c84d72b0f38be31baf1dff26e2530d9f90d10640c12ce9b0b53fcc2a76ce3b5c",
+        "file": "ch-saumur-pedopsychiatrie-2026.html",
     },
 }
 

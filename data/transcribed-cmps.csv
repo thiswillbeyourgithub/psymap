@@ -888,3 +888,17 @@ ch-thuir-annuaire-structures,0,66I02,CMP et CATTP enfants Céret,2 rue Jules Fer
 ch-thuir-annuaire-structures,0,66I02,CMP et CATTP enfants Thuir,"chemin de Salaou, lieu-dit Léon Blum - 66300 Thuir",04 68 87 27 43,Code de la mention « secteur Nord » (66I01) ou « secteur Sud » (66I02) de la page.
 ch-thuir-annuaire-structures,0,66I02,CMP enfants Cabestany,10 -12 rue Ibn Sinaï dit Avicenne – 66330 Cabestany,04 30 53 12 00,La page le classe en « activité intersectorielle » ; code de la commune (carte ANAP).
 ch-thuir-annuaire-structures,0,66I02,CMP enfants Port-Vendres,2 bis rue Raoul Torreilles – 66660 Port-Vendres,04 68 89 47 26 / 04 30 53 12 00,Code de la mention « secteur Nord » (66I01) ou « secteur Sud » (66I02) de la page. Antenne du CMP de Céret.
+cesame-cmp-roi-rene,0,49G01,CMP adultes Roi René Angers,"7 boulevard du Roi René, 49000 Angers",02 41 80 76 10,"Code d'après l'annuaire ARS Pays de la Loire 2023 : CMP Roi René, secteur « Loire C », mêmes communes que 49G01."
+cesame-cmp-orgemont,0,49G02,CMP et CATTP adultes Orgemont Angers,"Carré d’Orgemont, 5 rue Papiau de la Verrie, Bâtiment Mayenne, 49000 Angers",02 41 80 77 12,"Code d'après l'annuaire ARS Pays de la Loire 2023 : « CMP La Roseraie », même téléphone, secteur « Loire D », mêmes communes que 49G02."
+cesame-cmp-bauge,0,49G06,"CMP, CATTP et HDJ adultes Baugé-en-Anjou","8 chemin de Rancan, 49150 Baugé-en-Anjou",02 41 82 30 82 / 02 41 80 81 70,Code du secteur de la commune (carte ANAP).
+cesame-cmp-saint-georges-sur-loire,0,49G03,"CMP, CATTP et HDJ adultes Saint-Georges-sur-Loire","3 rue Adrien Meslier, 49170 Saint-Georges-sur-Loire",02 41 80 77 03,Code du secteur de la commune (carte ANAP).
+cesame-cmp-saint-georges-sur-loire,0,49I04,CMP enfants Saint-Georges-sur-Loire,"3 rue Adrien Meslier, 49170 Saint-Georges-sur-Loire",02 41 80 77 17,Code du secteur de la commune (carte ANAP).
+cesame-cmp-segre,0,49G05,"CMP, CATTP et HDJ adultes Segré","1 chemin du Stade, 49500 Segré-en-Anjou Bleu",02 41 26 42 60,Code du secteur de la commune (carte ANAP).
+cesame-cmp-segre,0,49I04,CMP enfants Segré,"1 chemin du Stade, 49500 Segré-en-Anjou Bleu",02 41 26 42 65,Code du secteur de la commune (carte ANAP).
+cesame-cmp-avrille,0,49G05,"CMP, CATTP et HDJ adultes Avrillé","3 impasse Maryse Bastié, 49240 Avrillé",02 41 80 76 55,Code du secteur de la commune (carte ANAP).
+cesame-cmp-doue-en-anjou,0,49G07,CMP et CATTP adultes Doué-en-Anjou,"94 place René Nicolas, 49700 Doué-en-Anjou",02 41 40 37 39,Code du secteur de la commune (carte ANAP).
+ch-cholet-sante-mentale-adulte,0,49G08,CMP et CATTG adultes Cholet,Centre Ambulatoire Psychiatrique – 34 rue Nationale – 49300 CHOLET,02 41 49 71 70,Code d'après l'annuaire ARS Pays de la Loire 2023 : secteur 8 du CH de Cholet.
+ch-cholet-sante-mentale-adulte,0,49G09,CMP et CATTG adultes Beaupréau,"4 bis, rue de l’Aumônerie – 49 600 BEAUPREAU",02 41 49 63 31,Code d'après l'annuaire ARS Pays de la Loire 2023 : secteur 9 du CH de Cholet.
+ch-saumur-pedopsychiatrie,0,49I02,"CMP, CATTP et HDJ enfants Saumur (Espace Winnicott)","Espace Winnicott - 106 rue du Mouton, 49400 Saumur",02 41 40 11 80,Code du secteur de la commune (carte ANAP).
+ch-saumur-pedopsychiatrie,0,49I02,CMP et CATTP enfants Baugé-en-Anjou,"Maison de santé pluridisciplinaire - 8 boulevard du Maréchal Foch, 49150 Baugé-en-Anjou",02 41 84 10 07,Code du secteur de la commune (carte ANAP).
+ch-saumur-pedopsychiatrie,0,49I02,CMP et CATTP enfants Doué-en-Anjou,"66 Place René Nicolas, 49700 Doué-en-Anjou",02 53 85 82 02,Code du secteur de la commune (carte ANAP).
