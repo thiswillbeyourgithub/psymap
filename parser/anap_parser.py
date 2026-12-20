@@ -43,7 +43,8 @@ Quirks of the data, handled here:
   (fetch_anap.py, from the INSEE moves file) gives the current commune, whose
   part is then labelled "ancienne commune X";
 - the Ain adult sectors are sometimes written "01G04-Secteur Sud": only the
-  code is kept (sector_code), so they merge with the rows written "01G04".
+  code is kept (sector_code), so they merge with the rows written "01G04";
+- a code typo is corrected by CODE_FIXES (Saumur in 44G10 for 49G10).
 """
 
 from __future__ import annotations
@@ -81,6 +82,12 @@ SOURCE_KEYS = ("name", "title", "edition", "url", "link", "at")
 
 # "01G04", "2AI01", also at the start of "01G04-Secteur Sud".
 SECTOR_CODE_RE = re.compile(r"^(\d[\dAB][GI]\d\d)\b")
+
+# Sector codes the map gets wrong, as {(INSEE, code as written): code}.
+# Saumur (49328) is given 44G10, a CH St Nazaire sector everywhere else,
+# with CH Saumur as its établissement, whose sector is 49G10 for the other
+# 34 communes. read_rows fails when a fix no longer matches the source.
+CODE_FIXES: dict[tuple[str, str], str] = {("49328", "44G10"): "49G10"}
 
 # Words kept in lower case by clean_name, unless first.
 SMALL_WORDS = {"sur", "sous", "en", "le", "la", "les", "de", "du", "des", "aux", "au", "et", "lès", "lez", "d", "l"}
@@ -168,8 +175,10 @@ def read_rows(path: Path) -> list[AnapRow]:
 
     Rows whose sector cell is not a single code are dropped with a warning
     (only Paris has such groups, and Paris comes from its Psycom guide).
+    CODE_FIXES are applied; one matching no row raises ValueError.
     """
     out: list[AnapRow] = []
+    unused = set(CODE_FIXES)
     with path.open(encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f):
             adult, child = sector_code(r["Code Secteur Adulte"]), sector_code(r["Code Secteur Mineur"])
@@ -177,6 +186,12 @@ def read_rows(path: Path) -> list[AnapRow]:
                 if not r["Code INSEE"].startswith("75"):
                     logger.warning(f"ANAP: row {r['Code INSEE']} skipped, sectors {r['Code Secteur Adulte']!r} / {r['Code Secteur Mineur']!r}")
                 continue
+            fixed = []
+            for code in (adult, child):
+                key = (r["Code INSEE"], code)
+                unused.discard(key)
+                fixed.append(CODE_FIXES.get(key, code))
+            adult, child = fixed
             out.append(
                 AnapRow(
                     insee=r["Code INSEE"],
@@ -187,6 +202,8 @@ def read_rows(path: Path) -> list[AnapRow]:
                     child_etab=r["Établissement Mineur"].strip(),
                 )
             )
+    if unused:
+        raise ValueError(f"ANAP: CODE_FIXES matching no row of {path}: {sorted(unused)}")
     return out
 
 

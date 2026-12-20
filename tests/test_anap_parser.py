@@ -8,7 +8,7 @@ Written with Claude Code.
 
 import pytest
 
-from anap_parser import ANAP_SOURCE, SOURCE_KEYS, AnapRow, add_anap, clean_name, commune_parts, sector_code
+from anap_parser import CODE_FIXES, ANAP_SOURCE, SOURCE_KEYS, AnapRow, add_anap, clean_name, commune_parts, read_rows, sector_code
 
 
 def row(insee: str, name: str, adult: str, child: str, etab: str = "CH X") -> AnapRow:
@@ -35,6 +35,30 @@ def entry(insee: str, name: str) -> dict:
 )
 def test_sector_code(raw: str, code: str | None) -> None:
     assert sector_code(raw) == code
+
+
+def write_csv(path, rows: list[tuple[str, str, str]]) -> None:
+    """An ANAP CSV of (INSEE, adult code, child code) rows."""
+    head = "Code INSEE,Libellé Commune,Département,Région,Code Secteur Adulte,Établissement Adulte,Code Secteur Mineur,Établissement Mineur\n"
+    path.write_text(head + "".join(f"{i},X,D,R,{a},CH X,{c},CH X\n" for i, a, c in rows), encoding="utf-8")
+
+
+def test_read_rows_fixes_code_typo(tmp_path) -> None:
+    # The map gives Saumur (49328) the adult sector 44G10 of CH St Nazaire,
+    # with CH Saumur as its établissement: it is 49G10.
+    p = tmp_path / "anap.csv"
+    write_csv(p, [("49328", "44G10", "49I02"), ("44184", "44G10", "44I04")])
+    rows = read_rows(p)
+    assert [(r.insee, r.adult) for r in rows] == [("49328", "49G10"), ("44184", "44G10")]
+
+
+def test_read_rows_fails_on_stale_code_fix(tmp_path) -> None:
+    # A new extraction without the typo must fail, so the fix gets removed.
+    assert ("49328", "44G10") in CODE_FIXES
+    p = tmp_path / "anap.csv"
+    write_csv(p, [("49328", "49G10", "49I02")])
+    with pytest.raises(ValueError, match="49328"):
+        read_rows(p)
 
 
 def test_clean_name_keeps_first_small_word_capitalized() -> None:
