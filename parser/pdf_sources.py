@@ -184,6 +184,17 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-enfant-et-adolescent-gignac-34i02": transcribed_cmps.py (Hérault, web page, keep_finess).
 - "sante-fr-cattp-adultes-redon-secteur-35g11": transcribed_cmps.py (Ille-et-Vilaine, web page, keep_finess).
 - "sante-fr-cmp-adulte-la-tour-du-pin-pont-de-beauvoisin-passins-secteur-38g11": transcribed_cmps.py (Isère, web page, keep_finess).
+- "sante-fr-cmp-de-bourgoin-secteur-38g12": transcribed_cmps.py (Isère, web page, keep_finess).
+- "sante-fr-cmp-adultes-pont-de-cheruy-secteur-38g13": transcribed_cmps.py (Isère, web page, keep_finess).
+- "sante-fr-cmp-charvieu-secteur-38i06": transcribed_cmps.py (Isère, web page, keep_finess).
+- "sante-fr-cmp-consult-42g05": transcribed_cmps.py (Loire, web page, keep_finess).
+- "sante-fr-cmp-42g07": transcribed_cmps.py (Loire, web page, keep_finess).
+- "sante-fr-centre-medico-psychologique-cmp-les-iris-42i01": transcribed_cmps.py (Loire, web page, keep_finess).
+- "sante-fr-cmp-42i02": transcribed_cmps.py (Loire, web page, keep_finess).
+- "sante-fr-centre-medico-psychologique-du-loroux-bottereau-44i03": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
+- "sante-fr-psychiatrie-enfant-et-adolescent-cmp-chateaubriant-44i05": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
+- "sante-fr-cmp-geronto-psychiatrie-cahors-46g01": transcribed_cmps.py (Lot, web page, keep_finess).
+- "sante-fr-cmp-adulte-la-clairiere-marvejols-48g01": transcribed_cmps.py (Lozère, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -3850,6 +3861,130 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "194057de404f9245647bcd64b90f52a15a4be2e202d77af8b69028469d934d10",
         "file": "sante-fr-cmp-adulte-la-tour-du-pin-pont-de-beauvoisin-passins-secteur-38g11-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-de-bourgoin-secteur-38g12": {
+        "name": "Fiche « CMP adultes de Bourgoin-Jallieu » (38G12), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes de Bourgoin-Jallieu (38G12)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/bourgoin-jallieu/cmp-adultes-bourgoin-jallieu/cmp-de-bourgoin-secteur-38g12",
+        "archive": "https://web.archive.org/web/20261220113541id_/https://www.sante.fr/centre-medico-psychologique-cmp/bourgoin-jallieu/cmp-adultes-bourgoin-jallieu/cmp-de-bourgoin-secteur-38g12",
+        "pinned": "archive",
+        "sha256": "ac1e4682937f2de960b8cbc52a74bb76b04f451496720183b42729b7006732df",
+        "file": "sante-fr-cmp-de-bourgoin-secteur-38g12-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adultes-pont-de-cheruy-secteur-38g13": {
+        "name": "Fiche « CMP adultes de Pont-de-Chéruy » (38G13), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes de Pont-de-Chéruy (38G13)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/pont-de-cheruy/cmp-adultes-pont-de-cheruy/cmp-adultes-pont-de-cheruy-secteur-38g13",
+        "archive": "https://web.archive.org/web/20261220113625id_/https://www.sante.fr/centre-medico-psychologique-cmp/pont-de-cheruy/cmp-adultes-pont-de-cheruy/cmp-adultes-pont-de-cheruy-secteur-38g13",
+        "pinned": "archive",
+        "sha256": "7683dce00a7d98c289430f2636ddbc747a244e3f528df2e015b54fc339217b0b",
+        "file": "sante-fr-cmp-adultes-pont-de-cheruy-secteur-38g13-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-charvieu-secteur-38i06": {
+        "name": "Fiche « CMP enfants de Charvieu » (38I06), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants de Charvieu (38I06)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/charvieu-chavagneux/cmp-infanto-juvenile-charvieu/cmp-charvieu-secteur-38i06",
+        "archive": "https://web.archive.org/web/20261220113734id_/https://www.sante.fr/centre-medico-psychologique-cmp/charvieu-chavagneux/cmp-infanto-juvenile-charvieu/cmp-charvieu-secteur-38i06",
+        "pinned": "archive",
+        "sha256": "168e052db193cea747aad6ec878b88a8934ecfb679c4cf643c448964ab85176f",
+        "file": "sante-fr-cmp-charvieu-secteur-38i06-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-consult-42g05": {
+        "name": "Fiche « CMP adultes de Firminy » (42G05), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes de Firminy (42G05)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/firminy/cmp-adultes-firminy/cmp-consult-42g05",
+        "archive": "https://web.archive.org/web/20261220113957id_/https://www.sante.fr/centre-medico-psychologique-cmp/firminy/cmp-adultes-firminy/cmp-consult-42g05",
+        "pinned": "archive",
+        "sha256": "d7419c207440ddedeb40de4ed118efe600a6448088e8ae768acd3360761ee8d1",
+        "file": "sante-fr-cmp-consult-42g05-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-42g07": {
+        "name": "Fiche « CMP d'Andrézieux-Bouthéon » (42G07), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP d'Andrézieux-Bouthéon (42G07)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/andrezieux-boutheon/psy-plaine-cmp-andrezieux/cmp-42g07",
+        "archive": "https://web.archive.org/web/20261220114042id_/https://www.sante.fr/centre-medico-psychologique-cmp/andrezieux-boutheon/psy-plaine-cmp-andrezieux/cmp-42g07",
+        "pinned": "archive",
+        "sha256": "56b028448b906e442afdbdee04be278a3618cf64ecaf80abc590351503280ca0",
+        "file": "sante-fr-cmp-42g07-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-centre-medico-psychologique-cmp-les-iris-42i01": {
+        "name": "Fiche « CMP enfants et adolescents Les Iris (Roanne) » (42I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants et adolescents Les Iris (Roanne) (42I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/roanne/cmp-infanto-juvenile-les-iris-roanne/centre-medico-psychologique-cmp-les-iris-42i01",
+        "archive": "https://web.archive.org/web/20261220114124id_/https://www.sante.fr/centre-medico-psychologique-cmp/roanne/cmp-infanto-juvenile-les-iris-roanne/centre-medico-psychologique-cmp-les-iris-42i01",
+        "pinned": "archive",
+        "sha256": "34209227fd16757a4814b700c52b5eb2271d9a93e4e10a2b7a9e1bd6580fedaf",
+        "file": "sante-fr-centre-medico-psychologique-cmp-les-iris-42i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-42i02": {
+        "name": "Fiche « CMP-CATTP infanto-juvénile de Montbrison » (42I02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP-CATTP infanto-juvénile de Montbrison (42I02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/montbrison/cmpcattp-infanto-juvenile-montbrison/cmp-42i02",
+        "archive": "https://web.archive.org/web/20261220114204id_/https://www.sante.fr/centre-medico-psychologique-cmp/montbrison/cmpcattp-infanto-juvenile-montbrison/cmp-42i02",
+        "pinned": "archive",
+        "sha256": "50fda52802ca82523c93000abeb5ea517bee51e1048dfeada4cdfa6516cb3d58",
+        "file": "sante-fr-cmp-42i02-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-centre-medico-psychologique-du-loroux-bottereau-44i03": {
+        "name": "Fiche « CMPEA La Tannerie (Le Loroux-Bottereau) » (44I03), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMPEA La Tannerie (Le Loroux-Bottereau) (44I03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/le-loroux-bottereau/ch-georges-daumezon-cmpea-la-tannerie/centre-medico-psychologique-du-loroux-bottereau-44i03",
+        "archive": "https://web.archive.org/web/20261220114249id_/https://www.sante.fr/centre-medico-psychologique-cmp/le-loroux-bottereau/ch-georges-daumezon-cmpea-la-tannerie/centre-medico-psychologique-du-loroux-bottereau-44i03",
+        "pinned": "archive",
+        "sha256": "64f938fe4128173abf2c66939b8bf8a05bcefe1c678824ad82c8d5143146308a",
+        "file": "sante-fr-centre-medico-psychologique-du-loroux-bottereau-44i03-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-psychiatrie-enfant-et-adolescent-cmp-chateaubriant-44i05": {
+        "name": "Fiche « CMPEA de Châteaubriant » (44I05), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMPEA de Châteaubriant (44I05)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/chateaubriant/epsylan-psychiatrie-de-lenfant-et-de-ladolescent-cmpea-chateaubriant/psychiatrie-enfant-et-adolescent-cmp-chateaubriant-44i05",
+        "archive": "https://web.archive.org/web/20261220114352id_/https://www.sante.fr/centre-medico-psychologique-cmp/chateaubriant/epsylan-psychiatrie-de-lenfant-et-de-ladolescent-cmpea-chateaubriant/psychiatrie-enfant-et-adolescent-cmp-chateaubriant-44i05",
+        "pinned": "archive",
+        "sha256": "d413476d34fae02414a519df5da69d43de051c396a73af87fa74e861134dba23",
+        "file": "sante-fr-psychiatrie-enfant-et-adolescent-cmp-chateaubriant-44i05-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-geronto-psychiatrie-cahors-46g01": {
+        "name": "Fiche « CMP de gérontopsychiatrie de Cahors » (46G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP de gérontopsychiatrie de Cahors (46G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/cahors/ch-jp-falret-psychiatrie-adulte-et-infanto-juvenile-cmp-cattp-cahors/cmp-geronto-psychiatrie-cahors-46g01",
+        "archive": "https://web.archive.org/web/20261220114436id_/https://www.sante.fr/centre-medico-psychologique-cmp/cahors/ch-jp-falret-psychiatrie-adulte-et-infanto-juvenile-cmp-cattp-cahors/cmp-geronto-psychiatrie-cahors-46g01",
+        "pinned": "archive",
+        "sha256": "db8878c9edab95c5a9bf6064a4cda8294cdea30886a4bdec01c0b57e5ef8d5c1",
+        "file": "sante-fr-cmp-geronto-psychiatrie-cahors-46g01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-la-clairiere-marvejols-48g01": {
+        "name": "Fiche « CMP adulte La Clairière (Marvejols) » (48G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte La Clairière (Marvejols) (48G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marvejols/ch-francois-tosquelles-psychiatrie-adulte-cmp-la-clairiere-marvejols/cmp-adulte-la-clairiere-marvejols-48g01",
+        "archive": "https://web.archive.org/web/20261220114702id_/https://www.sante.fr/centre-medico-psychologique-cmp/marvejols/ch-francois-tosquelles-psychiatrie-adulte-cmp-la-clairiere-marvejols/cmp-adulte-la-clairiere-marvejols-48g01",
+        "pinned": "archive",
+        "sha256": "590b57c01cae93926757fde36f7485228320e43d738220f46df49789286b5239",
+        "file": "sante-fr-cmp-adulte-la-clairiere-marvejols-48g01-2026.html",
         "keep_finess": True,
     },
 }
