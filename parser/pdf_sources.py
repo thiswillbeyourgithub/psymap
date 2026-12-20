@@ -98,6 +98,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-niort-cmp-saint-maixent": transcribed_cmps.py (Deux-Sèvres, web page).
 - "chu-saint-etienne-psy-gier": transcribed_cmps.py (Loire, web page).
 - "unafam-herault-sectorisation": transcribed_cmps.py (Hérault, web page).
+- "sante-fr-carcassonne-cmp-adulte-11g03": transcribed_cmps.py (Aude, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2786,6 +2787,18 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "da12514e41c9afd9064e536367cc653df09100cf8d3e9d59bdd0d4c909894e18",
         "file": "ch-ravenel-cmp-enfants-gerardmer-2026.html",
+    },
+    # Santé.fr (ROR) page with the sector code in its title: USSAP, adult CMP Marcou 3
+    # of Carcassonne (11G03). Carcassonne is split between 11G02 and 11G03 on the ANAP map.
+    "sante-fr-carcassonne-cmp-adulte-11g03": {
+        "name": "Fiche « Cmp adulte - carcassonne - 11g03 » de l'USSAP, Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte Carcassonne (11G03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/carcassonne/ussap-chs-psychiatrie-adulte-cmp-cattp-marcou-3-carcassonne/cmp-adulte-carcassonne-11g03",
+        "archive": "https://web.archive.org/web/20261220101924id_/https://www.sante.fr/centre-medico-psychologique-cmp/carcassonne/ussap-chs-psychiatrie-adulte-cmp-cattp-marcou-3-carcassonne/cmp-adulte-carcassonne-11g03",
+        "pinned": "archive",
+        "sha256": "d8a9634392cd6109f1f801c1de385e9bd587d4c1edc5a9c0fb46b35c622f741b",
+        "file": "sante-fr-carcassonne-cmp-adulte-11g03-2026.html",
     },
 }
 
