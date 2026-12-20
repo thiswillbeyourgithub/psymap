@@ -90,6 +90,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-lunel-cmp-pagnol-34g03", "sante-fr-montpellier-cmp-pompignane-34g03": transcribed_cmps.py (Hérault, web pages).
 - "sante-fr-rioz-cmpa": transcribed_cmps.py (Haute-Saône, web page).
 - "sante-fr-montceau-cmp-adulte", "sante-fr-montceau-cmp-enfant": transcribed_cmps.py (Saône-et-Loire, web pages).
+- "sante-fr-petit-quevilly-cmp", "sante-fr-grand-quevilly-cattp-arcades": transcribed_cmps.py (Seine-Maritime, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2354,6 +2355,27 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "e23496653d68537680eab83503403e34122eb17a8df46877e34f943841f5c7b8",
         "file": "sante-fr-montceau-cmp-enfant-2026.html",
+    },
+    # Santé.fr (ROR) pages of CH du Rouvray units in Le Petit-Quevilly (76G09) and Le Grand-Quevilly (76G04).
+    "sante-fr-petit-quevilly-cmp": {
+        "name": "Fiche « CMP du CH de Petit-Quevilly » du CH du Rouvray, Santé.fr, juillet 2026",
+        "title": "Santé.fr, CMP adultes du Petit-Quevilly (CH du Rouvray)",
+        "edition": "juillet 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-petit-quevilly/cmp-cattp-adultes-petit-quevilly/cmp-du-ch-de-petit-quevilly",
+        "archive": "https://web.archive.org/web/20260716074825id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-petit-quevilly/cmp-cattp-adultes-petit-quevilly/cmp-du-ch-de-petit-quevilly",
+        "pinned": "archive",
+        "sha256": "32b0c9d935f93d95e43116721dbb238613dbed90622b57976a6334abdd605575",
+        "file": "sante-fr-petit-quevilly-cmp-2026.html",
+    },
+    "sante-fr-grand-quevilly-cattp-arcades": {
+        "name": "Fiche « CATTP de Grand-Quevilly Arcades » du CH du Rouvray, Santé.fr, juillet 2026",
+        "title": "Santé.fr, CATTP adultes Les Arcades, Grand-Quevilly (CH du Rouvray)",
+        "edition": "juillet 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-grand-quevilly/cmp-cattp-adultes-enfants-gd-quevilly/cattp-de-grand-quevilly-arcades",
+        "archive": "https://web.archive.org/web/20260722140655id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-grand-quevilly/cmp-cattp-adultes-enfants-gd-quevilly/cattp-de-grand-quevilly-arcades",
+        "pinned": "archive",
+        "sha256": "8171dc3a8c3e623b7d1f996a11a3832b35d932eb4586ea98a7d7808fd0ee563b",
+        "file": "sante-fr-grand-quevilly-cattp-arcades-2026.html",
     },
 }
 
