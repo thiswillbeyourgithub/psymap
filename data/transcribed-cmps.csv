@@ -701,3 +701,25 @@ lenval-consultations-nice-ouest,0,06I03,CMP de Carros,"3 rue des abeilles, 06510
 lenval-consultations-nice-centre-nord,0,06I04,CMP du Parc,"18 bis Avenue Gay, 06000 Nice",04.97.07.05.79,"Lenval, secteur 06I04 (Nice Centre/Nord et Vallées) ; un numéro pour les trois CMP."
 lenval-consultations-nice-centre-nord,0,06I04,CMP Magnan,"115 Promenade des Anglais, 06200 Nice",04.97.07.05.79,"Lenval, secteur 06I04 (Nice Centre/Nord et Vallées) ; un numéro pour les trois CMP."
 lenval-consultations-nice-centre-nord,0,06I04,CMP de St-Martin-du-Var,"19 avenue Pasteur, Salle Langevin, 06670 St-Martin-du-Var",04.97.07.05.79,"Lenval, secteur 06I04 (Nice Centre/Nord et Vallées) ; un numéro pour les trois CMP."
+arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp,0,69G13,CSA Saint-Symphorien-d'Ozon,3 rue de Selins 69360 Saint-Symphorien-d'Ozon,04 78 02 47 45,Pôle G27 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp-le-vieux-village,0,69G13,CSA Saint-Priest « Le Vieux Village »,10 avenue Jean Jaurès 69800 Saint-Priest,04 78 21 01 16,Pôle G27 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp-2,0,69G14,CSA de Thurins,5 place du 11 Novembre 69510 Thurins,04 78 86 37 55,Pôle G26 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-centre-medico-psychologique,0,69G15,CMP Condrieu,6 place du 8 mai 69420 Condrieu,04 74 56 82 94,Pôle G26 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-centre-medico-psychologique-les-bords-du-gier,0,69G15,CMP « Les bords du Gier »,1 rue Robespierre 69700 Givors,04 78 73 11 10,Pôle G26 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-centre-de-soins-ambulatoires-venissieux-st-fons,0,69G16,CSA de Vénissieux Saint-Fons,21 rue Jules Ferry 69200 Vénissieux,04 27 90 13 45,Pôle G27 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-centre-daction-medico-sociale-precoce-troubles-du-developpem,0,69G17,CSA Lyon 7,37 rue de la Madeleine 69007 Lyon,04 78 58 49 09,Pôle G25 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-centre-de-soins-ambulatoires-oullins,0,69G18,CSA Oullins,7 rue des Anciennes Tanneries 69600 Oullins,04 72 66 60 30,Pôle G25 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-centre-de-soins-ambulatoires-dyvours,0,69G19,CSA d'Yvours,33 rue d'Yvours 69540 Irigny,04 78 86 37 55,Pôle G26 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-cmp-cattp-csa-pour-adolescents-arthur-rimbaud,0,69I07,CSA pour adolescents Arthur Rimbaud,50 rue de Marseille 69007 Lyon,04 7294 39 80,Pôle i12 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-cmp-centre-de-soins-esther-bick,0,69I07,CMP Centre de soins Esther Bick,110 avenue Jean Jaurès 69007 Lyon,04 81 76 40 09,Pôle i12 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-cmp-saint-fons,0,69I07,CMP de Saint-Fons,5 rue Antoine Gravallon 69190 Saint Fons,04 81 76 40 09,Pôle i12 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-cmp-winnicott-venissieux,0,69I07,CMP Winnicott,2 bis avenue Marcel Cachin 69200 Vénissieux,04 27 85 15 20,Pôle i12 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-centre-de-soins-ambulatoires-monts-du-lyonnais,0,69I08,CSA Monts du Lyonnais,52 chemin de l'hôpital 69930 Saint-Laurent-de-Chamousset,04 74 70 53 72,Pôle i11 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-cmp-condrieu,0,69I08,CMP de Condrieu,6 Place du 8 Mai 1945 69420 Condrieu,04 74 56 82 90,Pôle i12 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-cmp-feyzin,0,69I08,CMP de Feyzin,72 route de Vienne 69320 Feyzin,04 81 76 40 09,Pôle i12 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-cmp-les-bords-du-gier-givors,0,69I08,CMP Les Bords du Gier,1 rue Robespierre 69700 Givors,04 72 24 17 53,Pôle i12 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-csa-pour-adolescents-givors,0,69I08,CSA pour adolescents Givors,44 rue Roger Salengro 69700 Givors,04 37 20 28 85,Pôle i12 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-centre-medico-psychologique-2,0,69I09,CMP Pierre-Bénite,5 rue Jean Bajard 69310 Pierre-Bénite,04 78 50 63 33,Pôle i11 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-centre-medico-psychologique-3,0,69I09,CMP Oullins,162 Grande Rue 69600 Oullins,04 78 50 94 86,Pôle i11 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-centre-medico-psychologique-4,0,69I09,CMP de Sainte-Foy-lès-Lyon,78 Chemin de Montray 69110 Sainte-Foy-lès-Lyon,04 37 23 71 90,Pôle i11 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.
+arhm-sjd-centre-medico-psychologique-5,0,69I09,CMP de Francheville,1 bis chemin de Torey 69340 Francheville,04 37 23 71 90,Pôle i11 du CH Saint Jean de Dieu ; secteur ANAP de la commune du CMP.

@@ -237,6 +237,28 @@ being reviewed. Each one is parsed by its own module:
 - "ch-antibes-cmp-vallauris-enfant": transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).
 - "lenval-consultations-nice-ouest": transcribed_cmps.py (Alpes-Maritimes, web page).
 - "lenval-consultations-nice-centre-nord": transcribed_cmps.py (Alpes-Maritimes, web page).
+- "arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp-le-vieux-village": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp-2": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-centre-medico-psychologique": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-centre-medico-psychologique-les-bords-du-gier": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-centre-de-soins-ambulatoires-venissieux-st-fons": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-centre-daction-medico-sociale-precoce-troubles-du-developpem": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-centre-de-soins-ambulatoires-oullins": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-centre-de-soins-ambulatoires-dyvours": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-cmp-cattp-csa-pour-adolescents-arthur-rimbaud": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-cmp-centre-de-soins-esther-bick": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-cmp-saint-fons": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-cmp-winnicott-venissieux": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-centre-de-soins-ambulatoires-monts-du-lyonnais": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-cmp-condrieu": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-cmp-feyzin": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-cmp-les-bords-du-gier-givors": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-csa-pour-adolescents-givors": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-centre-medico-psychologique-2": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-centre-medico-psychologique-3": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-centre-medico-psychologique-4": transcribed_cmps.py (Rhône, web page).
+- "arhm-sjd-centre-medico-psychologique-5": transcribed_cmps.py (Rhône, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4535,6 +4557,231 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "e839415fe575aacc546699a8da05abfbe606c5e5a6db7f11b7f5742b4eda2285",
         "file": "lenval-consultations-nice-centre-nord.html",
+    },
+    # Rhône: structure pages of the CH Saint Jean de Dieu (Fondation ARHM). Its own pole
+    # numbers (G25-G27, i11, i12) do not match ANAP codes, so each CMP goes to the ANAP sector
+    # of its commune (adult code for adult poles, child code for i11/i12). No keep_finess: FINESS
+    # files several of these child CMPs (Winnicott, Esther Bick, Francheville) under adult sectors.
+    # Web pages.
+    "arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CSA Saint-Symphorien-d'Ozon",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-cmp-cattp/",
+        "archive": "https://web.archive.org/web/20251205152413id_/https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-cmp-cattp/",
+        "pinned": "archive",
+        "sha256": "43f9b5b3910773c778359830bb0fb687863f77d2e9909bcade8e6c18bd64a9e8",
+        "file": "arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp.html",
+    },
+    "arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp-le-vieux-village": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CSA Saint-Priest « Le Vieux Village »",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-cmp-cattp-le-vieux-village/",
+        "archive": "https://web.archive.org/web/20251205154804id_/https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-cmp-cattp-le-vieux-village/",
+        "pinned": "archive",
+        "sha256": "05cd3347369f8add06144948945f1c3cef6b6e24124bb16eaaf8e6eac17d9b6f",
+        "file": "arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp-le-vieux-village.html",
+    },
+    "arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp-2": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CSA de Thurins",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-cmp-cattp-2/",
+        "archive": "https://web.archive.org/web/20251205150137id_/https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-cmp-cattp-2/",
+        "pinned": "archive",
+        "sha256": "4b4e0c7bec5aff580e1c877191ee15d927ae07546132670f1bded0e7eae4578f",
+        "file": "arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp-2.html",
+    },
+    "arhm-sjd-centre-medico-psychologique": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CMP Condrieu",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/centre-medico-psychologique/",
+        "archive": "https://web.archive.org/web/20251205140025id_/https://sjd.fondationarhm.fr/structures/centre-medico-psychologique/",
+        "pinned": "archive",
+        "sha256": "151653276ba7760fa10c6506b13b2f6aa974a711439291a2b65ceb10020ad3f8",
+        "file": "arhm-sjd-centre-medico-psychologique.html",
+    },
+    "arhm-sjd-centre-medico-psychologique-les-bords-du-gier": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CMP « Les bords du Gier »",
+        "edition": "avril 2026",
+        "url": "https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-les-bords-du-gier/",
+        "archive": "https://web.archive.org/web/20260418031007id_/https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-les-bords-du-gier/",
+        "pinned": "archive",
+        "sha256": "ca2f51b09e462438bcf265b3c60b34de689699ccc7b9aa1cc12c9411541b4b9c",
+        "file": "arhm-sjd-centre-medico-psychologique-les-bords-du-gier.html",
+    },
+    "arhm-sjd-centre-de-soins-ambulatoires-venissieux-st-fons": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CSA de Vénissieux Saint-Fons",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-venissieux-st-fons/",
+        "archive": "https://web.archive.org/web/20251205155300id_/https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-venissieux-st-fons/",
+        "pinned": "archive",
+        "sha256": "426c127bd63d60eb51ce66cfa624e9411702ff8ee2e2835f3aaacc523ca9f174",
+        "file": "arhm-sjd-centre-de-soins-ambulatoires-venissieux-st-fons.html",
+    },
+    "arhm-sjd-centre-daction-medico-sociale-precoce-troubles-du-developpem": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CSA Lyon 7",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/centre-daction-medico-sociale-precoce-troubles-du-developpement/",
+        "archive": "https://web.archive.org/web/20251205155850id_/https://sjd.fondationarhm.fr/structures/centre-daction-medico-sociale-precoce-troubles-du-developpement/",
+        "pinned": "archive",
+        "sha256": "193e5d3ae7079f367c35b696c70b5cb9e1ab04c543568deb2095f2b75960be2e",
+        "file": "arhm-sjd-centre-daction-medico-sociale-precoce-troubles-du-developpem.html",
+    },
+    "arhm-sjd-centre-de-soins-ambulatoires-oullins": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CSA Oullins",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-oullins/",
+        "archive": "https://web.archive.org/web/20251205141027id_/https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-oullins/",
+        "pinned": "archive",
+        "sha256": "3ef62cf75555776341c943e9d444b954e06514f6265cf5236b3adf64d666d010",
+        "file": "arhm-sjd-centre-de-soins-ambulatoires-oullins.html",
+    },
+    "arhm-sjd-centre-de-soins-ambulatoires-dyvours": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CSA d'Yvours",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-dyvours/",
+        "archive": "https://web.archive.org/web/20251205152851id_/https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-dyvours/",
+        "pinned": "archive",
+        "sha256": "3a7c0634b14eaad6dde829c6b74392e874a233b879c373510ec1f37dbcb6214b",
+        "file": "arhm-sjd-centre-de-soins-ambulatoires-dyvours.html",
+    },
+    "arhm-sjd-cmp-cattp-csa-pour-adolescents-arthur-rimbaud": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CSA pour adolescents Arthur Rimbaud",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/cmp-cattp-csa-pour-adolescents-arthur-rimbaud-i12/",
+        "archive": "https://web.archive.org/web/20251205151821id_/https://sjd.fondationarhm.fr/structures/cmp-cattp-csa-pour-adolescents-arthur-rimbaud-i12/",
+        "pinned": "archive",
+        "sha256": "e5a72ee22df4949878c4df647fff7e7aaf4b8ae2ca5fb9ebaff95846edf43f02",
+        "file": "arhm-sjd-cmp-cattp-csa-pour-adolescents-arthur-rimbaud.html",
+    },
+    "arhm-sjd-cmp-centre-de-soins-esther-bick": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CMP Centre de soins Esther Bick",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/cmp-centre-de-soins-esther-bick-i12/",
+        "archive": "https://web.archive.org/web/20251205151743id_/https://sjd.fondationarhm.fr/structures/cmp-centre-de-soins-esther-bick-i12/",
+        "pinned": "archive",
+        "sha256": "4d7bcd197d97d5675eff5f22435b7a2b430a06d0c7546e2d044ef7d5f6a147de",
+        "file": "arhm-sjd-cmp-centre-de-soins-esther-bick.html",
+    },
+    "arhm-sjd-cmp-saint-fons": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CMP de Saint-Fons",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/cmp-saint-fons-i12/",
+        "archive": "https://web.archive.org/web/20251205154348id_/https://sjd.fondationarhm.fr/structures/cmp-saint-fons-i12/",
+        "pinned": "archive",
+        "sha256": "e865ace60d7b1560aa1f832d0acb4ddc10ac14e6653df37d63e3c9962a2efe24",
+        "file": "arhm-sjd-cmp-saint-fons.html",
+    },
+    "arhm-sjd-cmp-winnicott-venissieux": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CMP Winnicott",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/cmp-winnicott-venissieux-i12/",
+        "archive": "https://web.archive.org/web/20251205153629id_/https://sjd.fondationarhm.fr/structures/cmp-winnicott-venissieux-i12/",
+        "pinned": "archive",
+        "sha256": "b58052e3951b2298af300ac791df5bbe005ca9c2a8d3985e85bcf878a5b2320e",
+        "file": "arhm-sjd-cmp-winnicott-venissieux.html",
+    },
+    "arhm-sjd-centre-de-soins-ambulatoires-monts-du-lyonnais": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CSA Monts du Lyonnais",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-monts-du-lyonnais/",
+        "archive": "https://web.archive.org/web/20251205140431id_/https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-monts-du-lyonnais/",
+        "pinned": "archive",
+        "sha256": "1fc163d7ddbb639b0242f88f8f3b5bd787494131b673a49c21c6b9624a6d41a0",
+        "file": "arhm-sjd-centre-de-soins-ambulatoires-monts-du-lyonnais.html",
+    },
+    "arhm-sjd-cmp-condrieu": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CMP de Condrieu",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/cmp-condrieu-i12/",
+        "archive": "https://web.archive.org/web/20251205155718id_/https://sjd.fondationarhm.fr/structures/cmp-condrieu-i12/",
+        "pinned": "archive",
+        "sha256": "39c52576b05f1f407aacb5cfc5ebd544ac772b103e23669b26afb8626c4cb8ff",
+        "file": "arhm-sjd-cmp-condrieu.html",
+    },
+    "arhm-sjd-cmp-feyzin": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CMP de Feyzin",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/cmp-feyzin-i12/",
+        "archive": "https://web.archive.org/web/20251205155537id_/https://sjd.fondationarhm.fr/structures/cmp-feyzin-i12/",
+        "pinned": "archive",
+        "sha256": "a6933a7c325d03bff590006070eb01ec095b77732fe76b76974afd57ddac461d",
+        "file": "arhm-sjd-cmp-feyzin.html",
+    },
+    "arhm-sjd-cmp-les-bords-du-gier-givors": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CMP Les Bords du Gier",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/cmp-les-bords-du-gier-givors-i12/",
+        "archive": "https://web.archive.org/web/20251205150057id_/https://sjd.fondationarhm.fr/structures/cmp-les-bords-du-gier-givors-i12/",
+        "pinned": "archive",
+        "sha256": "4277e826b32fda19445dfe99a89351be4848e07fb81b7e2f1e782af7830cbaf0",
+        "file": "arhm-sjd-cmp-les-bords-du-gier-givors.html",
+    },
+    "arhm-sjd-csa-pour-adolescents-givors": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CSA pour adolescents Givors",
+        "edition": "février 2026",
+        "url": "https://sjd.fondationarhm.fr/structures/csa-pour-adolescents-givors-i12/",
+        "archive": "https://web.archive.org/web/20260219060831id_/https://sjd.fondationarhm.fr/structures/csa-pour-adolescents-givors-i12/",
+        "pinned": "archive",
+        "sha256": "d5a887208bfeecd9e178792a1074618951049f44b3ac9b7a917791fcc2adef8c",
+        "file": "arhm-sjd-csa-pour-adolescents-givors.html",
+    },
+    "arhm-sjd-centre-medico-psychologique-2": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CMP Pierre-Bénite",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-2/",
+        "archive": "https://web.archive.org/web/20251205145024id_/https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-2/",
+        "pinned": "archive",
+        "sha256": "dca92bd581571a45fb80d4a7fdef4755c78e07c3c4bded4a7658f3c29631b011",
+        "file": "arhm-sjd-centre-medico-psychologique-2.html",
+    },
+    "arhm-sjd-centre-medico-psychologique-3": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CMP Oullins",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-3/",
+        "archive": "https://web.archive.org/web/20251205144032id_/https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-3/",
+        "pinned": "archive",
+        "sha256": "5d28aa319bba4dec6a791a1a94adc5336454adef0e09016a9ef19bce81452975",
+        "file": "arhm-sjd-centre-medico-psychologique-3.html",
+    },
+    "arhm-sjd-centre-medico-psychologique-4": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CMP de Sainte-Foy-lès-Lyon",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-4/",
+        "archive": "https://web.archive.org/web/20251205143204id_/https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-4/",
+        "pinned": "archive",
+        "sha256": "ae2ba2f0e1a4b7f6bf799458a08e1b5053cc12ac1cee58a1e81210667b80ddc7",
+        "file": "arhm-sjd-centre-medico-psychologique-4.html",
+    },
+    "arhm-sjd-centre-medico-psychologique-5": {
+        "name": "CH Saint Jean de Dieu (Fondation ARHM)",
+        "title": "CMP de Francheville",
+        "edition": "décembre 2025",
+        "url": "https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-5/",
+        "archive": "https://web.archive.org/web/20251205142048id_/https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-5/",
+        "pinned": "archive",
+        "sha256": "17b9fed3214ba5ede50da0bda2f2deeb7967bfe12f6e4994e392be0393a714b6",
+        "file": "arhm-sjd-centre-medico-psychologique-5.html",
     },
 }
 
