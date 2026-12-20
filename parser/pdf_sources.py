@@ -196,6 +196,9 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-geronto-psychiatrie-cahors-46g01": transcribed_cmps.py (Lot, web page, keep_finess).
 - "sante-fr-cmp-adulte-la-clairiere-marvejols-48g01": transcribed_cmps.py (Lozère, web page, keep_finess).
 - "sante-fr-le-puy-cattp-enfants-43i01": transcribed_cmps.py (Haute-Loire, web page, keep_finess).
+- "sante-fr-cmp-lessay-50g02-fbs-picauville-50g02": transcribed_cmps.py (Manche, web page, keep_finess).
+- "sante-fr-cmp-l-de-ferjol-50g05-fbs-manche-50g05": transcribed_cmps.py (Manche, web page, keep_finess).
+- "sante-fr-cmp-inters-50g06-07-ch-de-lestran-50g06": transcribed_cmps.py (Manche, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -3999,6 +4002,42 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "cdd562bf8be2195f7066bb4ca925ac9e73b6e82d454440444c707c2703c1f4a7",
         "file": "sante-fr-le-puy-cattp-enfants-43i01-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-lessay-50g02-fbs-picauville-50g02": {
+        "name": "Fiche « CMP de Lessay (Fondation Bon Sauveur de Picauville) » (50G02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP de Lessay (Fondation Bon Sauveur de Picauville) (50G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lessay/cmp-lessay-50g02-fbs-picauville",
+        "archive": "https://web.archive.org/web/20261220114742id_/https://www.sante.fr/centre-medico-psychologique-cmp/lessay/cmp-lessay-50g02-fbs-picauville",
+        "pinned": "archive",
+        "sha256": "0d0bc89e5ed825dd3414a8d72d0a1739c1e98651c540c8564d9ddd581572c7e8",
+        "file": "sante-fr-cmp-lessay-50g02-fbs-picauville-50g02-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-l-de-ferjol-50g05-fbs-manche-50g05": {
+        "name": "Fiche « CMP Lasthénie de Ferjol de Coutances (Fondation Bon Sauveur de la Manche) » (50G05), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Lasthénie de Ferjol de Coutances (Fondation Bon Sauveur de la Manche) (50G05)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/coutances/cmp-l-de-ferjol-50g05-fbs-manche",
+        "archive": "https://web.archive.org/web/20261220114822id_/https://www.sante.fr/centre-medico-psychologique-cmp/coutances/cmp-l-de-ferjol-50g05-fbs-manche",
+        "pinned": "archive",
+        "sha256": "96a24359009a2bae542cb8c130a6a4890a57d9046a5080d356575edcfd65dfef",
+        "file": "sante-fr-cmp-l-de-ferjol-50g05-fbs-manche-50g05-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-inters-50g06-07-ch-de-lestran-50g06": {
+        "name": "Fiche « CMP intersectoriel de Pontorson (CH de l'Estran) » (50G06), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP intersectoriel de Pontorson (CH de l'Estran) (50G06)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/pontorson/cmp-inters-50g06-07-ch-de-lestran",
+        "archive": "https://web.archive.org/web/20261220114903id_/https://www.sante.fr/centre-medico-psychologique-cmp/pontorson/cmp-inters-50g06-07-ch-de-lestran",
+        "pinned": "archive",
+        "sha256": "6fbfcaf5fcbb3be05d277b8dcb5e87b3a692a82bbf75e6528a989c327de68508",
+        "file": "sante-fr-cmp-inters-50g06-07-ch-de-lestran-50g06-2026.html",
         "keep_finess": True,
     },
 }
