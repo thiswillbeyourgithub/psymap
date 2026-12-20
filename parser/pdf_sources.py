@@ -199,6 +199,9 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-lessay-50g02-fbs-picauville-50g02": transcribed_cmps.py (Manche, web page, keep_finess).
 - "sante-fr-cmp-l-de-ferjol-50g05-fbs-manche-50g05": transcribed_cmps.py (Manche, web page, keep_finess).
 - "sante-fr-cmp-inters-50g06-07-ch-de-lestran-50g06": transcribed_cmps.py (Manche, web page, keep_finess).
+- "sante-fr-cmp-adulte-lannion-22g01": transcribed_cmps.py (Côtes-d'Armor, web page).
+- "ptsm-doubs-annuaire-2023": transcribed_cmps.py (Doubs, CHU consultation of 25G04, p. 76).
+- "vinatier-offre-de-soins-2023": transcribed_cmps.py (Rhône, CMP Mercières of 69G06, p. 6).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4039,6 +4042,38 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "6fbfcaf5fcbb3be05d277b8dcb5e87b3a692a82bbf75e6528a989c327de68508",
         "file": "sante-fr-cmp-inters-50g06-07-ch-de-lestran-50g06-2026.html",
         "keep_finess": True,
+    },
+    # Sources for three sectors with no structure so far: a Santé.fr page with the
+    # sector code in its title (22G01), the Doubs PTSM directory (25G04) and the
+    # Vinatier care offer (69G06). The PDFs are existing Wayback captures,
+    # byte-identical to the live files.
+    "sante-fr-cmp-adulte-lannion-22g01": {
+        "name": "Fiche « CMP adultes de Lannion (Fondation Bon Sauveur de Bégard) » (22G01), Santé.fr, septembre 2026",
+        "title": "Santé.fr, CMP adultes de Lannion (Fondation Bon Sauveur de Bégard) (22G01)",
+        "edition": "septembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lannion/ch-bon-sauveur-hj-cmp-cattg-adultes-lannion/cmp-adulte-lannion-22g01",
+        "archive": "https://web.archive.org/web/20260905080821id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lannion/ch-bon-sauveur-hj-cmp-cattg-adultes-lannion/cmp-adulte-lannion-22g01",
+        "pinned": "archive",
+        "sha256": "f1fe59682c34276c90720fdc32ebb30d90069f890485b3320cac7c76db2d85c9",
+        "file": "sante-fr-cmp-adulte-lannion-22g01-2026.html",
+    },
+    "ptsm-doubs-annuaire-2023": {
+        "name": "annuaire thématique du PTSM du Doubs, juin 2023",
+        "title": "PTSM du Doubs, annuaire thématique",
+        "edition": "juin 2023",
+        "url": "https://www.ch-novillars.fr/wp-content/uploads/2023/06/PTSM-ANNUAIRE-THEMATIQUE-2023-1.pdf",
+        "archive": "https://web.archive.org/web/20230803034131id_/https://www.ch-novillars.fr/wp-content/uploads/2023/06/PTSM-ANNUAIRE-THEMATIQUE-2023-1.pdf",
+        "sha256": "691635446f64b028c1eeaf6882de1a20c242c1b1811c11d7af19063b57d04f95",
+        "file": "ptsm-doubs-annuaire-2023.pdf",
+    },
+    "vinatier-offre-de-soins-2023": {
+        "name": "« Nouvelle offre de soins », CH Le Vinatier, janvier 2023",
+        "title": "CH Le Vinatier, nouvelle offre de soins",
+        "edition": "janvier 2023",
+        "url": "https://www.ch-le-vinatier.fr/documents/Nouvelle_offre_de_soins_-_format_numerique_JANVIER_2023.pdf",
+        "archive": "https://web.archive.org/web/20240602033535id_/https://www.ch-le-vinatier.fr/documents/Nouvelle_offre_de_soins_-_format_numerique_JANVIER_2023.pdf",
+        "sha256": "a199320ab2bdf2d357d1b3982d2434f7492b2f0760488a698a4f5cd18c3ab62b",
+        "file": "vinatier-offre-de-soins-2023.pdf",
     },
 }
 
