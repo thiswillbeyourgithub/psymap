@@ -329,6 +329,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-cholet-sante-mentale-adulte": transcribed_cmps.py (Maine-et-Loire, web page).
 - "ch-saumur-pedopsychiatrie": transcribed_cmps.py (Maine-et-Loire, web page).
 - "ch-gdaumezon-pole-44g06", "-44g07", "-44g08": transcribed_cmps.py (Loire-Atlantique, web pages).
+- "epsm-caen-annuaire-structures", "epsm-caen-pole-pedopsychiatrie": transcribed_cmps.py (Calvados, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -5665,6 +5666,30 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "23a51a266cb8b16db0fa4974834746971311d158d82816fad86cf4ead56e4654",
         "file": "ch-gdaumezon-pole-44g08-2025.html",
+    },
+    # Calvados. EPSM Caen : annuaire des structures (adultes, sans code ; secteurs
+    # nommés par la page du pôle adulte) et page du pôle de pédopsychiatrie (services
+    # sans code, code par commune ; keep_finess garde les CATTP). Web pages.
+    "epsm-caen-annuaire-structures": {
+        "name": "EPSM Caen",
+        "title": "Annuaire des structures",
+        "edition": "juillet 2026",
+        "url": "https://epsm-caen.fr/annuaire-des-structures/",
+        "archive": "https://web.archive.org/web/20260716201457id_/https://epsm-caen.fr/annuaire-des-structures/",
+        "pinned": "archive",
+        "sha256": "6669348c6580040a83190fca2c01a9ce7714bc8d7af3496ccd69a18d1f7d67cb",
+        "file": "epsm-caen-annuaire-structures-2026.html",
+    },
+    "epsm-caen-pole-pedopsychiatrie": {
+        "name": "EPSM Caen",
+        "title": "Le pôle de psychiatrie de l'enfant et de l'adolescent",
+        "edition": "avril 2026",
+        "url": "https://epsm-caen.fr/lepsm-caen/les-poles-dactivites/le-pole-de-psychiatrie-de-lenfant-et-de-ladolescent/",
+        "archive": "https://web.archive.org/web/20260411183222id_/https://epsm-caen.fr/lepsm-caen/les-poles-dactivites/le-pole-de-psychiatrie-de-lenfant-et-de-ladolescent/",
+        "pinned": "archive",
+        "sha256": "a8c82481bf56cd9cd6bbff1c339738a14602383eba19b9ff2b27f80994b0ccb3",
+        "file": "epsm-caen-pole-pedopsychiatrie-2026.html",
+        "keep_finess": True,
     },
 }
 
