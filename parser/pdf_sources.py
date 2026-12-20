@@ -263,6 +263,8 @@ being reviewed. Each one is parsed by its own module:
 - "chsm-privas-ou-consulter": transcribed_cmps.py (Ardèche, web page).
 - "ch-camille-claudel-cmp-adultes": transcribed_cmps.py (Charente, web page).
 - "ch-camille-claudel-cmp-enfants": transcribed_cmps.py (Charente, web page).
+- "ch-sarlat-cmp": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "cpts-viveval-parcours-sante-mentale": transcribed_cmps.py (Dordogne, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4838,6 +4840,33 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "3ee51495946127247725929290953571ae54cd91a37dc0231491d8190e3a6ef4",
         "file": "ch-camille-claudel-cmp-enfants-2026.html",
+    },
+    # Dordogne. La page CMP du CH de Sarlat cite le secteur 24G05 mais pas l'adresse de ses
+    # antennes (Le Bugue, Belvès, Montignac), gardées de FINESS (keep_finess). La page santé
+    # mentale de la CPTS Viveval (réseau de soignants du Bergeracois) donne le CMP adulte de
+    # Bergerac (24G01) et les CMP enfants du 24I01, sans code ; les autres unités FINESS de ces
+    # secteurs sont gardées (keep_finess). Web pages.
+    "ch-sarlat-cmp": {
+        "name": "Centre hospitalier de Sarlat",
+        "title": "CMP",
+        "edition": "août 2025",
+        "url": "https://ch-sarlat.wixsite.com/monsite/cmp",
+        "archive": "https://web.archive.org/web/20250825063404id_/https://ch-sarlat.wixsite.com/monsite/cmp",
+        "pinned": "archive",
+        "sha256": "c13dd897552baf16fdf2eace2153477943738e5b15533198972f3174daeb0720",
+        "file": "ch-sarlat-cmp-2025.html",
+        "keep_finess": True,
+    },
+    "cpts-viveval-parcours-sante-mentale": {
+        "name": "CPTS Viveval",
+        "title": "Parcours santé mentale",
+        "edition": "juillet 2026",
+        "url": "https://cpts-viveval.fr/parcours-sante-mentale/",
+        "archive": "https://web.archive.org/web/20260715073737id_/https://cpts-viveval.fr/parcours-sante-mentale/",
+        "pinned": "archive",
+        "sha256": "29256a511af930d28bc8acc858b2ddda0a1f9948adc3466e696f701811c756d3",
+        "file": "cpts-viveval-parcours-sante-mentale-2026.html",
+        "keep_finess": True,
     },
 }
 

@@ -778,3 +778,9 @@ ch-camille-claudel-cmp-enfants,0,16I01,CMP Angoulême Patipata,37 rue Léonce Gu
 ch-camille-claudel-cmp-enfants,0,16I02,CMP Angoulême Patipata,37 rue Léonce Guimberteau 16000 ANGOULÊME,05 45 25 10 40,Angoulême est partagée entre 16I01 et 16I02 ; la page ne dit pas quel CMP sert quel quartier.
 ch-camille-claudel-cmp-enfants,0,16I01,CMP Barbezieux les Passeroses,23-24 allée des Pinsons 16300 BARBEZIEUX,05 45 78 82 00,Secteur ANAP de la commune du CMP.
 ch-camille-claudel-cmp-enfants,0,16I02,CMP Chasseneuil Les Orpins,1 rue du grand pré 16260 CHASSENEUIL,05 45 37 62 62,Secteur ANAP de la commune du CMP.
+ch-sarlat-cmp,0,24G05,CMP de Sarlat,2 rue Lucien Dubois 24200 Sarlat,05 53 31 76 56,"La page cite le secteur 24G05 et ses antennes du Bugue, de Belvès et de Montignac, sans adresse."
+cpts-viveval-parcours-sante-mentale,0,24G01,CMP Bergerac,32 avenue du Professeur Albert Calmette – Villa Renée,05 53 27 42 46,Bergerac ; secteur de la commune.
+cpts-viveval-parcours-sante-mentale,0,24I01,CMPEA Bergerac,63 rue Rodolphe Bruzac 24100 Bergerac,05 53 27 42 44,Code du secteur déduit de l'unité FINESS de la même commune.
+cpts-viveval-parcours-sante-mentale,0,24I01,CMPEA Lalinde,12 avenue Jean Moulin 24150 Lalinde,05 53 27 45 43,Code du secteur déduit de l'unité FINESS de la même commune.
+cpts-viveval-parcours-sante-mentale,0,24I01,CMPEA Montpon,35 avenue Pasteur 24700 Montpon,05 53 80 39 43,Code du secteur déduit de l'unité FINESS de la même commune.
+cpts-viveval-parcours-sante-mentale,0,24I01,CMPEA Mussidan,4 rue Aristide Briand 24400 Mussidan,05 53 82 00 55,Code du secteur déduit de l'unité FINESS de la même commune.
