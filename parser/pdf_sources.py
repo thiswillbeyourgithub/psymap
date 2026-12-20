@@ -229,6 +229,14 @@ being reviewed. Each one is parsed by its own module:
 - "gh-saintesangely-plaquette-secteur-4": transcribed_cmps.py (Charente-Maritime).
 - "gh-saintes-pedopsychiatrie": transcribed_cmps.py (Charente-Maritime).
 - "ch-ales-psychiatrie-adulte-2026", "ch-ales-psychiatrie-enfant-2026" (keep_finess): transcribed_cmps.py (Gard, web pages).
+- "sante-fr-cmp-consultation-hopital-du-petit-paris-06g01": transcribed_cmps.py (Alpes-Maritimes, web page).
+- "ch-cannes-pedopsychiatrie": transcribed_cmps.py (Alpes-Maritimes, web page).
+- "ch-antibes-cmp-antibes-adulte": transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).
+- "ch-antibes-cmp-vence-adulte": transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).
+- "ch-antibes-cmp-valbonne-enfant": transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).
+- "ch-antibes-cmp-vallauris-enfant": transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).
+- "lenval-consultations-nice-ouest": transcribed_cmps.py (Alpes-Maritimes, web page).
+- "lenval-consultations-nice-centre-nord": transcribed_cmps.py (Alpes-Maritimes, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4439,6 +4447,94 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "bec1f79303e0bfa6c5a550fa0682317d0106dbdeaeb2644480df5b120076c764",
         "file": "ch-ales-psychiatrie-enfant-2026.html",
         "keep_finess": True,
+    },
+    # Alpes-Maritimes: Santé.fr page of the 06G01 CMP (2022, phone still on the CH Grasse site
+    # in 2026), CH Cannes child psychiatry page (06I01), CH Antibes one-CMP pages (keep_finess;
+    # the Antibes adult CMP serves both 06G04 and 06G05, which share the town), and the Lenval
+    # consultation pages of child sectors 06I03 and 06I04. Web pages.
+    "sante-fr-cmp-consultation-hopital-du-petit-paris-06g01": {
+        "name": "Santé.fr",
+        "title": "CMP consultation hôpital du Petit Paris (06G01)",
+        "edition": "août 2022",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/grasse/hopital-du-petit-paris/cmp-consultation-hopital-du-petit-paris-06g01",
+        "archive": "https://web.archive.org/web/20220819202235id_/https://www.sante.fr/centre-hospitalier-ch/grasse/hopital-du-petit-paris/cmp-consultation-hopital-du-petit-paris-06g01",
+        "pinned": "archive",
+        "sha256": "a0151961ce2e3aae9f8f82182626d95fce067b93dd8d2736e3051ff2aa40cae8",
+        "file": "sante-fr-cmp-consultation-hopital-du-petit-paris-06g01.html",
+    },
+    "ch-cannes-pedopsychiatrie": {
+        "name": "CH de Cannes Simone Veil",
+        "title": "Pédopsychiatrie",
+        "edition": "mai 2026",
+        "url": "https://www.ch-cannes.fr/offre-de-soin/pedopsychiatrie/",
+        "archive": "https://web.archive.org/web/20260518125912id_/https://www.ch-cannes.fr/offre-de-soin/pedopsychiatrie/",
+        "pinned": "archive",
+        "sha256": "35191353c03c20923e9ccd9cbf694a003598bb8ec081f4e68c6d077bafe5e3d8",
+        "file": "ch-cannes-pedopsychiatrie.html",
+    },
+    "ch-antibes-cmp-antibes-adulte": {
+        "name": "CH d'Antibes Juan-les-Pins",
+        "title": "CMP Antibes - Adulte",
+        "edition": "mai 2026",
+        "url": "https://www.ch-antibes.fr/fr/cmp-antibes-adulte/5/7/51",
+        "archive": "https://web.archive.org/web/20260510225905id_/https://www.ch-antibes.fr/fr/cmp-antibes-adulte/5/7/51",
+        "pinned": "archive",
+        "sha256": "8f1774032aee8b8f2fb8913827ab640f3210e3c0a86bdd0dcfc298b170e25097",
+        "file": "ch-antibes-cmp-antibes-adulte.html",
+        "keep_finess": True,
+    },
+    "ch-antibes-cmp-vence-adulte": {
+        "name": "CH d'Antibes Juan-les-Pins",
+        "title": "CMP Vence - Adulte",
+        "edition": "mai 2026",
+        "url": "https://www.ch-antibes.fr/fr/cmp-vence-adulte/5/7/48",
+        "archive": "https://web.archive.org/web/20260510235419id_/https://www.ch-antibes.fr/fr/cmp-vence-adulte/5/7/48",
+        "pinned": "archive",
+        "sha256": "27ce19396d93909a27d373fd330120e305f6ae58605c196d83f9369e9fb7625c",
+        "file": "ch-antibes-cmp-vence-adulte.html",
+        "keep_finess": True,
+    },
+    "ch-antibes-cmp-valbonne-enfant": {
+        "name": "CH d'Antibes Juan-les-Pins",
+        "title": "CMP Valbonne - Enfant",
+        "edition": "mai 2026",
+        "url": "https://www.ch-antibes.fr/fr/cmp-valbonne-enfant/5/7/65",
+        "archive": "https://web.archive.org/web/20260519001131id_/https://www.ch-antibes.fr/fr/cmp-valbonne-enfant/5/7/65",
+        "pinned": "archive",
+        "sha256": "9a18aa9e4eab6080c3bde4c6faa590ed11b97d72097c97d4253a6c24062fcc08",
+        "file": "ch-antibes-cmp-valbonne-enfant.html",
+        "keep_finess": True,
+    },
+    "ch-antibes-cmp-vallauris-enfant": {
+        "name": "CH d'Antibes Juan-les-Pins",
+        "title": "CMP Vallauris - Enfant",
+        "edition": "mai 2026",
+        "url": "https://www.ch-antibes.fr/fr/cmp-vallauris-enfant/5/7/41",
+        "archive": "https://web.archive.org/web/20260511004104id_/https://www.ch-antibes.fr/fr/cmp-vallauris-enfant/5/7/41",
+        "pinned": "archive",
+        "sha256": "16002528f1bab43bd7880521a1a7381110443e9f7caac370fffdb40073bcbf01",
+        "file": "ch-antibes-cmp-vallauris-enfant.html",
+        "keep_finess": True,
+    },
+    "lenval-consultations-nice-ouest": {
+        "name": "Fondation Lenval",
+        "title": "Pédopsychiatrie, consultations Nice Ouest",
+        "edition": "juillet 2026",
+        "url": "https://lenval.org/pedopsychiatrie/consultations_nice_ouest/",
+        "archive": "https://web.archive.org/web/20260722101109id_/https://lenval.org/pedopsychiatrie/consultations_nice_ouest/",
+        "pinned": "archive",
+        "sha256": "04122291b6c8d7fb39b4fc985bfd683f184b3d48459c401463606aeb5cce6e00",
+        "file": "lenval-consultations-nice-ouest.html",
+    },
+    "lenval-consultations-nice-centre-nord": {
+        "name": "Fondation Lenval",
+        "title": "Pédopsychiatrie, consultations Nice Centre/Nord et Vallées",
+        "edition": "juillet 2026",
+        "url": "https://lenval.org/pedopsychiatrie/consultations_nice_centre_nord_vesubie_var/",
+        "archive": "https://web.archive.org/web/20260722113316id_/https://lenval.org/pedopsychiatrie/consultations_nice_centre_nord_vesubie_var/",
+        "pinned": "archive",
+        "sha256": "e839415fe575aacc546699a8da05abfbe606c5e5a6db7f11b7f5742b4eda2285",
+        "file": "lenval-consultations-nice-centre-nord.html",
     },
 }
 
