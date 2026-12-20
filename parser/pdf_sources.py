@@ -95,6 +95,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-belfort-cmp-basquiat": transcribed_cmps.py (Territoire de Belfort, web page).
 - "sante-fr-montbeliard-cmpa": transcribed_cmps.py (Doubs, web page).
 - "ch-la-valette-repertoire": transcribed_cmps.py (Creuse).
+- "ch-niort-cmp-saint-maixent": transcribed_cmps.py (Deux-Sèvres, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2438,6 +2439,17 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "80cd7e3618027f85491d295a0fe11a18e48dae9506f62be65e84101334a7f75f",
         "file": "ch-la-valette-repertoire-2023.pdf",
+    },
+    # Deux-Sèvres, CH de Niort: page of its CMP of Saint-Maixent-l'École, sector 79G03.
+    "ch-niort-cmp-saint-maixent": {
+        "name": "Page « Centre médico-psychologique de Saint-Maixent », CH de Niort, février 2026",
+        "title": "CH de Niort, CMP de Saint-Maixent",
+        "edition": "février 2026",
+        "url": "https://www.ch-niort.fr/patients-residents-et-accompagnants/nos-services/centre-medico-psychologique-de-saint-maixent",
+        "archive": "https://web.archive.org/web/20260215015854id_/https://www.ch-niort.fr/patients-residents-et-accompagnants/nos-services/centre-medico-psychologique-de-saint-maixent",
+        "pinned": "archive",
+        "sha256": "c2ecacfba2b50f4cbabb3e9c5c44410266ebc227c25a304014d4a2433dff8570",
+        "file": "ch-niort-cmp-saint-maixent-2026.html",
     },
 }
 
