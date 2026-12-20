@@ -673,3 +673,8 @@ ch-jonzac-passerelle,0,17G07,Antenne Montendre,"17, avenue de Royan 17130 MONTEN
 ch-jonzac-passerelle,0,17G07,Antenne Montguyon,28-30 rue de Vassiac 17270 MONTGUYON,05 46 48 54 79,"Secteur de Jonzac (secteur 7 du pôle, code 17G07 de l'unité FINESS La Passerelle). Sur rendez-vous, numéro de La Passerelle."
 ch-jonzac-umpe-royan,0,17I02,UMPE Royan,"1, avenue du Nid d'aigle 17200 ROYAN",05 46 06 33 36,Pédopsychiatrie du CH Jonzac (17I02).
 ch-jonzac-umpe-jonzac,0,17I02,UMPE Jonzac,"11, avenue des poilus 17500 JONZAC",05 46 48 77 16,Pédopsychiatrie du CH Jonzac (17I02). L'UMPA (adolescents) est à la même adresse.
+gh-saintesangely-plaquette-secteur-4,1,17G04,CMP Saint-Jean-d'Angély (secteur 4),18 avenue du Port 17400 Saint-Jean-d’Angély,05 46 95 16 40,"Secteur 4 de la plaquette (cantons d'Aulnay, Loulay, Matha, Saint-Hilaire-de-Villefranche, Saint-Jean-d'Angély, Saint-Savinien, Tonnay-Boutonne). FINESS a un CATTP au 8 rue Michel Texier."
+gh-saintes-cmp-secteur-5,0,17G05,CMP : Centre médico psychologique (secteur 5),21 rue de l'Alma - 17100 Saintes,05.46.95.10.60,Secteur 5 du GH. FINESS le place au 116 cours Paul Doumer.
+gh-saintes-pedopsychiatrie,0,17I03,CAMPE de Saintes,15 rue de l’Alma 17100 Saintes,05.46.95.10.40,Pédopsychiatrie du GH Saintes / Saint-Jean-d'Angély (17I03 dans FINESS).
+gh-saintes-pedopsychiatrie,0,17I03,CAP’Ado : Centre d’aide psychologique pour adolescents – Saintes,16 rue St Eutrope 17100 Saintes,05.46.95.10.20,Pédopsychiatrie du GH Saintes / Saint-Jean-d'Angély (17I03 dans FINESS).
+gh-saintes-pedopsychiatrie,0,17I03,CAMPE de Saint-Jean-d’Angély,6/8 rue Jelu 17400 Saint-Jean-d’Angély,05.46.95.10.30,Pédopsychiatrie du GH Saintes / Saint-Jean-d'Angély (17I03 dans FINESS). CASPA (adolescents) à la même adresse : 05.46.95.10.32.

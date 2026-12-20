@@ -225,6 +225,9 @@ being reviewed. Each one is parsed by its own module:
 - "ch-jonzac-passerelle": transcribed_cmps.py (Charente-Maritime, web page).
 - "ch-jonzac-umpe-royan": transcribed_cmps.py (Charente-Maritime, web page).
 - "ch-jonzac-umpe-jonzac": transcribed_cmps.py (Charente-Maritime, web page).
+- "gh-saintes-cmp-secteur-5": transcribed_cmps.py (Charente-Maritime).
+- "gh-saintesangely-plaquette-secteur-4": transcribed_cmps.py (Charente-Maritime).
+- "gh-saintes-pedopsychiatrie": transcribed_cmps.py (Charente-Maritime).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4377,6 +4380,39 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "b08a415b38bed39f4fe143ff45d9654f017bd9019a7b8c9dcf292843815355f0",
         "file": "ch-jonzac-umpe-jonzac.html",
+    },
+    # Charente-Maritime, GH Saintes / Saint-Jean-d'Angély: its adult sector 4 brochure
+    # (Saint-Jean-d'Angély, 17G04), the CMP page of its sector 5 (Saintes, 17G05) and its child
+    # psychiatry page (17I03). The secteur 4 web page has no capture, hence the brochure.
+    "gh-saintes-cmp-secteur-5": {
+        "name": "GH Saintes / Saint-Jean-d'Angély",
+        "title": "CMP : Centre médico psychologique (secteur 5)",
+        "edition": "avril 2026",
+        "url": "https://saintes.gh-saintesangely.fr/service/cmp-centre-medico-psychologique-secteur-5/",
+        "archive": "https://web.archive.org/web/20260416015927id_/https://saintes.gh-saintesangely.fr/service/cmp-centre-medico-psychologique-secteur-5/",
+        "pinned": "archive",
+        "sha256": "341b7b54e1d8d02bb30aed6dee4085bb960e2f0269bae574222267b5b9221768",
+        "file": "gh-saintes-cmp-secteur-5.html",
+    },
+    "gh-saintesangely-plaquette-secteur-4": {
+        "name": "GH Saintes / Saint-Jean-d'Angély",
+        "title": "Structures extra hospitalières, psychiatrie adulte secteur 4",
+        "edition": "février 2025",
+        "url": "https://gh-saintesangely.fr/app/uploads/2023/09/9344-PLAQUETTE-SECTEUR-4-DE-PSYCHIATRIE-DE-LADULTE-EXT.pdf",
+        "archive": "https://web.archive.org/web/20250429112200id_/https://gh-saintesangely.fr/app/uploads/2023/09/9344-PLAQUETTE-SECTEUR-4-DE-PSYCHIATRIE-DE-LADULTE-EXT.pdf",
+        "pinned": "archive",
+        "sha256": "596bd874a0c26fce7432d47bdaf970807f2c7c8eb607b2b754fb2cae2d18a329",
+        "file": "gh-saintesangely-plaquette-secteur-4.pdf",
+    },
+    "gh-saintes-pedopsychiatrie": {
+        "name": "GH Saintes / Saint-Jean-d'Angély",
+        "title": "Psychiatrie infanto-juvénile",
+        "edition": "juin 2026",
+        "url": "https://saintes.gh-saintesangely.fr/specialite/psychiatrie-infanto-juvenile/",
+        "archive": "https://web.archive.org/web/20260616144506id_/https://saintes.gh-saintesangely.fr/specialite/psychiatrie-infanto-juvenile/",
+        "pinned": "archive",
+        "sha256": "4789b915c2232577ca33bb205d18ec4314876bcafe20921d01297d7363f5dd8a",
+        "file": "gh-saintes-pedopsychiatrie.html",
     },
 }
 
