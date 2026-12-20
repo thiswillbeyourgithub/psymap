@@ -96,6 +96,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-montbeliard-cmpa": transcribed_cmps.py (Doubs, web page).
 - "ch-la-valette-repertoire": transcribed_cmps.py (Creuse).
 - "ch-niort-cmp-saint-maixent": transcribed_cmps.py (Deux-Sèvres, web page).
+- "chu-saint-etienne-psy-gier": transcribed_cmps.py (Loire, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2450,6 +2451,19 @@ PDF_SOURCES: dict[str, dict[str, str]] = {
         "pinned": "archive",
         "sha256": "c2ecacfba2b50f4cbabb3e9c5c44410266ebc227c25a304014d4a2433dff8570",
         "file": "ch-niort-cmp-saint-maixent-2026.html",
+    },
+    # Loire, CHU de Saint-Étienne: page of its psychiatry sector GIER. Its CMP is in
+    # Saint-Chamond (42G11 on the ANAP map, and FINESS codes it 42g11); its CATTP
+    # and mobile team are in Rive-de-Gier, a commune of 42G08.
+    "chu-saint-etienne-psy-gier": {
+        "name": "Page « Psychiatrie Secteur GIER, pour une consultation », CHU de Saint-Étienne, mars 2025",
+        "title": "CHU de Saint-Étienne, psychiatrie secteur Gier",
+        "edition": "mars 2025",
+        "url": "https://www.chu-st-etienne.fr/Offre_De_Soins/Psy_GIER/Consultation",
+        "archive": "https://web.archive.org/web/20251014230034id_/https://www.chu-st-etienne.fr/Offre_De_Soins/Psy_GIER/Consultation",
+        "pinned": "archive",
+        "sha256": "5489e69f0efcc3d37ce760b31a430b55a77ddce0ac3c9d85c711a1f974387050",
+        "file": "chu-saint-etienne-psy-gier-2025.html",
     },
 }
 
