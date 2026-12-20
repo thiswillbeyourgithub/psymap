@@ -221,6 +221,10 @@ being reviewed. Each one is parsed by its own module:
 - "ch-lvo-sante-mentale-2025": transcribed_cmps.py (Vendée, 85G05, web page).
 - "ch-st-cyr-annuaire-2025": transcribed_cmps.py (Rhône, CH Saint-Cyr pôles G34, G35, I14, web page).
 - "ch-larochelle-psychiatrie-adulte-2026", "ch-larochelle-pedopsychiatrie-2025": transcribed_cmps.py (Charente-Maritime, web pages).
+- "ch-jonzac-espas": transcribed_cmps.py (Charente-Maritime, web page).
+- "ch-jonzac-passerelle": transcribed_cmps.py (Charente-Maritime, web page).
+- "ch-jonzac-umpe-royan": transcribed_cmps.py (Charente-Maritime, web page).
+- "ch-jonzac-umpe-jonzac": transcribed_cmps.py (Charente-Maritime, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4330,6 +4334,49 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "2369ae4ef24f393b951e60ec1d44b99a4505777312f80bc53d66c73dcc859cd6",
         "file": "ch-larochelle-pedopsychiatrie-2025.html",
+    },
+    # Charente-Maritime, CH Jonzac: the ambulatory pages of its adult sectors of Royan and
+    # Jonzac (secteurs 6 and 7 of the pôle page, 17G06 and 17G07 in FINESS) with their
+    # antennas, and the child UMPE pages of Royan and Jonzac (17I02). Web pages.
+    "ch-jonzac-espas": {
+        "name": "CH de Jonzac",
+        "title": "ESPAS / ESPRIT (secteur de Royan)",
+        "edition": "juin 2026",
+        "url": "https://www.ch-jonzac.fr/psychiatrie-adulte/secteur-de-royan/equipe-de-secteur-psychiatrique-daide-et-de-soins-espas-equipe",
+        "archive": "https://web.archive.org/web/20260618074620id_/https://www.ch-jonzac.fr/psychiatrie-adulte/secteur-de-royan/equipe-de-secteur-psychiatrique-daide-et-de-soins-espas-equipe",
+        "pinned": "archive",
+        "sha256": "e4d6134114ecc2f13a2aa8a9cea717a99cdc1da8723d3a0d58f766bb9fe3b8b3",
+        "file": "ch-jonzac-espas.html",
+    },
+    "ch-jonzac-passerelle": {
+        "name": "CH de Jonzac",
+        "title": "Centre ambulatoire La Passerelle (secteur de Jonzac)",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-jonzac.fr/psychiatrie-adulte/secteur-de-jonzac/centre-ambulatoire-la-passerelle",
+        "archive": "https://web.archive.org/web/20260714071313id_/https://www.ch-jonzac.fr/psychiatrie-adulte/secteur-de-jonzac/centre-ambulatoire-la-passerelle",
+        "pinned": "archive",
+        "sha256": "c7a4175205cab435f86dc5fa479a21915385d78df04caa035c165da52ca58a05",
+        "file": "ch-jonzac-passerelle.html",
+    },
+    "ch-jonzac-umpe-royan": {
+        "name": "CH de Jonzac",
+        "title": "UMPE Royan",
+        "edition": "mars 2026",
+        "url": "https://www.ch-jonzac.fr/pedopsychiatrie/umpe-royan",
+        "archive": "https://web.archive.org/web/20260808132017id_/https://www.ch-jonzac.fr/pedopsychiatrie/umpe-royan",
+        "pinned": "archive",
+        "sha256": "ec3e9f45bdda78c5a227972669fd7f26bf66b5d6d5be857ff898b84568ad4122",
+        "file": "ch-jonzac-umpe-royan.html",
+    },
+    "ch-jonzac-umpe-jonzac": {
+        "name": "CH de Jonzac",
+        "title": "UMPE Jonzac",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-jonzac.fr/pedopsychiatrie/umpe-jonzac",
+        "archive": "https://web.archive.org/web/20260808135824id_/https://www.ch-jonzac.fr/pedopsychiatrie/umpe-jonzac",
+        "pinned": "archive",
+        "sha256": "b08a415b38bed39f4fe143ff45d9654f017bd9019a7b8c9dcf292843815355f0",
+        "file": "ch-jonzac-umpe-jonzac.html",
     },
 }
 
