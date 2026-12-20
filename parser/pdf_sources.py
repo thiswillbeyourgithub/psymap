@@ -113,6 +113,19 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-ceret-cmp-adulte-66g04": transcribed_cmps.py (Pyrénées-Orientales, web page, keep_finess).
 - "sante-fr-graulhet-consultations-adolescent-81i02": transcribed_cmps.py (Tarn, web page, keep_finess).
 - "sante-fr-moissac-cmp-adulte-82g03": transcribed_cmps.py (Tarn-et-Garonne, web page, keep_finess).
+- "epsm-aube-cmp-sud": transcribed_cmps.py (Aube, web page).
+- "epsm-aube-cattg-sud": transcribed_cmps.py (Aube, web page).
+- "dac24-cmp-adulte-perigueux": transcribed_cmps.py (Dordogne, web page).
+- "sante-fr-montbeliard-le-discus-cmp-ado": transcribed_cmps.py (Doubs, web page).
+- "sante-fr-saint-etienne-cattp-dupuytren-42g06": transcribed_cmps.py (Loire, web page).
+- "sante-fr-thiers-consultation-pedopsychiatrie": transcribed_cmps.py (Puy-de-Dôme, web page).
+- "sante-fr-thiers-hopital-de-jour": transcribed_cmps.py (Puy-de-Dôme, web page).
+- "ahb-cmpea-rostrenen": transcribed_cmps.py (Côtes-d'Armor, web page).
+- "sante-fr-montbeliard-cattp-hdj-blum": transcribed_cmps.py (Doubs, web page).
+- "sante-fr-bavilliers-cmp-enfants-90i01": transcribed_cmps.py (Territoire de Belfort, web page).
+- "sante-fr-bavilliers-hdj-enfants-90i01": transcribed_cmps.py (Territoire de Belfort, web page).
+- "sante-fr-montlucon-cmp-est-03g05": transcribed_cmps.py (Allier, web page, keep_finess).
+- "sante-fr-saint-flour-cmp-enfant-15i01": transcribed_cmps.py (Cantal, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -2975,6 +2988,143 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "88af90c7697b8ebbd6ef531ecf5ae3c2a44f4b7bddb9c15ad418515e99045f93",
         "file": "sante-fr-moissac-cmp-adulte-82g03-2026.html",
+        "keep_finess": True,
+    },
+    # Pages archived through Save Page Now: CMP and CATTG Sud of the EPSM de l'Aube
+    # (10G04, moved to 36 avenue Pasteur), adult CMP of the CH de Périgueux (24G04,
+    # DAC 24 directory), Le Discus (25I02), CATTP Dupuytren (42G06), child consultation
+    # of the CH de Thiers (63I01), and more units for 63G01, 22I03, 25G06 and 90I01.
+    # 03 84 68 25 00 is the AHBFC switchboard. 03G05 and 15I01 keep their other FINESS units.
+    "epsm-aube-cmp-sud": {
+        "name": "Page « Centre Médico Psychologique Sud » de l'EPSM de l'Aube, décembre 2026",
+        "title": "EPSM Aube, CMP Sud",
+        "edition": "décembre 2026",
+        "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/centre-medico-psychologique-sud/",
+        "archive": "https://web.archive.org/web/20261220102725id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/centre-medico-psychologique-sud/",
+        "pinned": "archive",
+        "sha256": "9451b7fdf7b95e8e0d1699aa57d612b15f2bde7f0982d20e1834d6bd0404c441",
+        "file": "epsm-aube-cmp-sud-2026.html",
+    },
+    "epsm-aube-cattg-sud": {
+        "name": "Page « CATTG Sud » de l'EPSM de l'Aube, décembre 2026",
+        "title": "EPSM Aube, CATTG Sud",
+        "edition": "décembre 2026",
+        "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/centre-daccueil-therapeutique-temps-groupe-sud-cattg/",
+        "archive": "https://web.archive.org/web/20261220102805id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/centre-daccueil-therapeutique-temps-groupe-sud-cattg/",
+        "pinned": "archive",
+        "sha256": "097c5e5b7c22308b2e2232f749bc54771391e30cb2b46f7b858f9d66b083312a",
+        "file": "epsm-aube-cattg-sud-2026.html",
+    },
+    "dac24-cmp-adulte-perigueux": {
+        "name": "Fiche « CMP - Centre Médico-Psychologique Adulte, CH Périgueux » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP adulte CH Périgueux",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/21033",
+        "archive": "https://web.archive.org/web/20261220102849id_/https://annuaire.dac-24.fr/node/21033",
+        "pinned": "archive",
+        "sha256": "a205de0e8ac18bfb01b6a6098c884f85db1102405f2313bb3922f9ad98501180",
+        "file": "dac24-cmp-adulte-perigueux-2026.html",
+    },
+    "sante-fr-montbeliard-le-discus-cmp-ado": {
+        "name": "Fiche « Le discus - cmp ado » du Centre Jean Messagier, Santé.fr, décembre 2026",
+        "title": "Santé.fr, Le Discus CMP ado Montbéliard",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/montbeliard/centre-jean-messagier/le-discus-cmp-ado",
+        "archive": "https://web.archive.org/web/20261220103208id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/montbeliard/centre-jean-messagier/le-discus-cmp-ado",
+        "pinned": "archive",
+        "sha256": "54ce34d75cc2baf2be384d6f2a5f54b2504a5ea785985e680d6995e3b71ebf57",
+        "file": "sante-fr-montbeliard-le-discus-cmp-ado-2026.html",
+    },
+    "sante-fr-saint-etienne-cattp-dupuytren-42g06": {
+        "name": "Fiche « Cattp dupuytren (42g06) », Santé.fr, décembre 2026",
+        "title": "Santé.fr, CATTP Dupuytren Saint-Étienne (42G06)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/saint-etienne/cattp-adultes-saint-etienne/cattp-dupuytren-42g06",
+        "archive": "https://web.archive.org/web/20261220103302id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/saint-etienne/cattp-adultes-saint-etienne/cattp-dupuytren-42g06",
+        "pinned": "archive",
+        "sha256": "fcf7d27663850f1a5edf99339068e4da659914d20445d09ae7dc775a33df2c69",
+        "file": "sante-fr-saint-etienne-cattp-dupuytren-42g06-2026.html",
+    },
+    "sante-fr-thiers-consultation-pedopsychiatrie": {
+        "name": "Fiche « Consultation pédopsychiatrie » du CH de Thiers, Santé.fr, décembre 2026",
+        "title": "Santé.fr, consultation pédopsychiatrie CH Thiers",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/thiers/ch-de-thiers/consultation-pedopsychiatrie",
+        "archive": "https://web.archive.org/web/20261220103008id_/https://www.sante.fr/centre-hospitalier-ch/thiers/ch-de-thiers/consultation-pedopsychiatrie",
+        "pinned": "archive",
+        "sha256": "47e839e8dbf462a35bfee62a38fb2f9ba4301cb54b77cc60e2a7d534b79eb943",
+        "file": "sante-fr-thiers-consultation-pedopsychiatrie-2026.html",
+    },
+    "sante-fr-thiers-hopital-de-jour": {
+        "name": "Fiche « Hôpital de jour psychiatrie » du CH de Thiers, Santé.fr, décembre 2026",
+        "title": "Santé.fr, hôpital de jour psychiatrie CH Thiers",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/thiers/ch-de-thiers/hopital-de-jour-psychiatrie",
+        "archive": "https://web.archive.org/web/20261220102926id_/https://www.sante.fr/centre-hospitalier-ch/thiers/ch-de-thiers/hopital-de-jour-psychiatrie",
+        "pinned": "archive",
+        "sha256": "f1b501622c2159a13cc33c3dc9f33dc67ee16462cc1b305a6ad547fabcac8380",
+        "file": "sante-fr-thiers-hopital-de-jour-2026.html",
+    },
+    "ahb-cmpea-rostrenen": {
+        "name": "« Centre Médico-psychologique Enfants & Adolescents Rostrenen », AHB, décembre 2026",
+        "title": "AHB, CMPEA Rostrenen",
+        "edition": "décembre 2026",
+        "url": "https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-enfants-adolescents/centre-medico-psychologique-enfants-adolescents-rostrenen/",
+        "archive": "https://web.archive.org/web/20261220102231id_/https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-enfants-adolescents/centre-medico-psychologique-enfants-adolescents-rostrenen/",
+        "pinned": "archive",
+        "sha256": "9b549f60fd662af3c65eb52ffe452b4439f088663286fc1d2cf858d3611b75e5",
+        "file": "ahb-cmpea-rostrenen-2026.html",
+    },
+    "sante-fr-montbeliard-cattp-hdj-blum": {
+        "name": "Fiche « Cattp hdj l blum ahfc montbeliard », Santé.fr, décembre 2026",
+        "title": "Santé.fr, CATTP HDJ Léon Blum Montbéliard",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/montbeliard/chs-st-remy-et-nfc-cmpa-montbeliard/cattp-hdj-l-blum-ahfc-montbeliard",
+        "archive": "https://web.archive.org/web/20261220103127id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/montbeliard/chs-st-remy-et-nfc-cmpa-montbeliard/cattp-hdj-l-blum-ahfc-montbeliard",
+        "pinned": "archive",
+        "sha256": "890be768027b9f864e9d30dc825c2eac9a5c6c89276a5cb500b81cfcfcdbe1a2",
+        "file": "sante-fr-montbeliard-cattp-hdj-blum-2026.html",
+    },
+    "sante-fr-bavilliers-cmp-enfants-90i01": {
+        "name": "Fiche « Cmp enfants aire urbaine - 90i01 » du Centre Pierre Engel, Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants Aire urbaine (90I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bavilliers/centre-pierre-engel/cmp-enfants-aire-urbaine-90i01",
+        "archive": "https://web.archive.org/web/20261220102436id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bavilliers/centre-pierre-engel/cmp-enfants-aire-urbaine-90i01",
+        "pinned": "archive",
+        "sha256": "d54643e2186b4c3957278bc3205ca14429b60c8b787da2470f73323b30374a64",
+        "file": "sante-fr-bavilliers-cmp-enfants-90i01-2026.html",
+    },
+    "sante-fr-bavilliers-hdj-enfants-90i01": {
+        "name": "Fiche « Hopital de jour enfants aire urbaine - 90i01 » du Centre Pierre Engel, Santé.fr, décembre 2026",
+        "title": "Santé.fr, HDJ enfants Aire urbaine (90I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bavilliers/centre-pierre-engel/hopital-de-jour-enfants-aire-urbaine-90i01",
+        "archive": "https://web.archive.org/web/20261220102518id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bavilliers/centre-pierre-engel/hopital-de-jour-enfants-aire-urbaine-90i01",
+        "pinned": "archive",
+        "sha256": "5d57ae533ca0051e4c2d999fcd40fdd0ded0506e80440faf9901ec52ae444e09",
+        "file": "sante-fr-bavilliers-hdj-enfants-90i01-2026.html",
+    },
+    "sante-fr-montlucon-cmp-est-03g05": {
+        "name": "Fiche « Cmp montluçon est adultes (03g05) », Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Montluçon Est adultes (03G05)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/montlucon/cmp-adultes-montlucon-est/cmp-montlucon-est-adultes-03g05",
+        "archive": "https://web.archive.org/web/20261220103421id_/https://www.sante.fr/centre-medico-psychologique-cmp/montlucon/cmp-adultes-montlucon-est/cmp-montlucon-est-adultes-03g05",
+        "pinned": "archive",
+        "sha256": "fb9f3bf64c38bf7434d26d458d5a86e17ce86d7b18e3f25751bb3166f45eb763",
+        "file": "sante-fr-montlucon-cmp-est-03g05-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-saint-flour-cmp-enfant-15i01": {
+        "name": "Fiche « Cmp enfant saint flour (15i01) », Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfant Saint-Flour (15I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-flour/cmp-saint-flour/cmp-enfant-saint-flour-15i01",
+        "archive": "https://web.archive.org/web/20261220103502id_/https://www.sante.fr/centre-medico-psychologique-cmp/saint-flour/cmp-saint-flour/cmp-enfant-saint-flour-15i01",
+        "pinned": "archive",
+        "sha256": "3d587ea08c588102c346de7192b4fe29d5f54b1a3f98a3261e7e88378b206bcf",
+        "file": "sante-fr-saint-flour-cmp-enfant-15i01-2026.html",
         "keep_finess": True,
     },
 }
