@@ -156,6 +156,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-michelet-rehabilitation-psychosociale-secteur-13g05-et-13g06-13g05": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "sante-fr-cmp-saint-marcel-secteur-13g07": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "sante-fr-cmp-saint-barnabe-secteur-13g08": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-consultation-psychiatrie-adulte-la-traversiere-montpellier-nord-est-34g07": transcribed_cmps.py (Hérault, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -3502,6 +3503,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "4332574ab059e41383d12d561e6e491dcb9c2acb75fefc5f40164f3e5bed3f6f",
         "file": "sante-fr-cmp-saint-barnabe-secteur-13g08-2026.html",
         "keep_finess": True,
+    },
+    # Santé.fr (ROR) page of the CHU Montpellier adult consultation of sector 34G07
+    # (Nord-Est), listed after the UNAFAM Hérault structure of the sector.
+    "sante-fr-consultation-psychiatrie-adulte-la-traversiere-montpellier-nord-est-34g07": {
+        "name": "Fiche « Consultation adultes La Traversière (CHU Montpellier) » (34G07), Santé.fr, décembre 2026",
+        "title": "Santé.fr, Consultation adultes La Traversière (CHU Montpellier) (34G07)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-hopital-la-colombiere/consultation-psychiatrie-adulte-la-traversiere-montpellier-nord-est-34g07",
+        "archive": "https://web.archive.org/web/20261220102641id_/https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-hopital-la-colombiere/consultation-psychiatrie-adulte-la-traversiere-montpellier-nord-est-34g07",
+        "pinned": "archive",
+        "sha256": "3bd3c06dff1444e647a8945cd62fddb9fe4c14dff00b6300ebe6d5b16ff48c64",
+        "file": "sante-fr-consultation-psychiatrie-adulte-la-traversiere-montpellier-nord-est-34g07-2026.html",
     },
 }
 
