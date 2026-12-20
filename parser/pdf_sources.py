@@ -295,6 +295,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-george-sand-issoudun": transcribed_cmps.py (Cher, web page, keep_finess).
 - "ch-george-sand-vierzon-enf": transcribed_cmps.py (Cher, web page, keep_finess).
 - "ch-george-sand-carolus": transcribed_cmps.py (Cher, web page, keep_finess).
+- "nh-navarre-trouver-un-etablissement": transcribed_cmps.py (Eure, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -5228,6 +5229,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "c0186c1af589e69576369809af8d114c41931651d064f3fd9af3b3877e1203e9",
         "file": "ch-george-sand-carolus-2026.html",
         "keep_finess": True,
+    },
+    # Eure. Le NH Navarre liste ses CMP et CATTP (adresse, téléphone) sans code de secteur ;
+    # le code vient de la commune. Le CMP adultes d'Évreux (15 rue Lépouzé) et le CATTP St Taurin
+    # sont omis : Évreux est partagée entre 27G01 et 27G02. Web page.
+    "nh-navarre-trouver-un-etablissement": {
+        "name": "Nouvel Hôpital de Navarre",
+        "title": "Trouver un établissement",
+        "edition": "novembre 2025",
+        "url": "https://www.nh-navarre.fr/le-nouvel-hopital-de-navarre/connaitre-le-nouvel-hopital-de-navarre/trouver-un-etablissement/",
+        "archive": "https://web.archive.org/web/20251110232231id_/https://www.nh-navarre.fr/le-nouvel-hopital-de-navarre/connaitre-le-nouvel-hopital-de-navarre/trouver-un-etablissement/",
+        "pinned": "archive",
+        "sha256": "84d3ec8977790d1bf10e613caaf13c2cc6b6205a4a936027e382b9b1533ea828",
+        "file": "nh-navarre-trouver-un-etablissement-2025.html",
     },
 }
 

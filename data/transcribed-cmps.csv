@@ -816,3 +816,32 @@ ch-george-sand-vierzon,0,18G03,CMP Vierzon Mehun,1 bis rue du Mouton 18100 VIERZ
 ch-george-sand-issoudun,0,18G04,CMP Issoudun Lignières,Avenue Jean Bonnefont 36100 ISSOUDUN,02 54 49 39 39,Code du secteur déduit de l'unité FINESS à la même adresse.
 ch-george-sand-vierzon-enf,0,18I01,CMPEA / CATTP / HJ - Vierzon,1 bis rue du Mouton 18100 VIERZON,02 48 52 97 60,Code du secteur déduit de l'unité FINESS à la même adresse.
 ch-george-sand-carolus,0,18I01,CMP / CATTP / HJ enfants - Carolus,1 rue Carolus 18000 BOURGES,02 48 67 86 86,Code du secteur déduit de l'unité FINESS à la même adresse.
+nh-navarre-trouver-un-etablissement,0,27G01,CMP adultes Le Neubourg,"12 Rue Ernest Neuville, 27110 Le Neubourg",02 32 35 13 80,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G01,CATTP adultes Le Neubourg,"36 Rue Carnot, 27110 Le Neubourg",02 32 35 13 80,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G01,CMP adultes Bourgtheroulde,"38 Rue de Brionne, 27520 Bourgtheroulde-Infreville",02 32 31 84 30,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G01,CATTP adultes Bourgtheroulde,"38 Rue de Brionne, 27520 Bourgtheroulde-Infreville",02 32 31 84 31,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G02,CMP adultes Saint-André-de-l'Eure,"61 Rue du Chanoine Boulogne, 27220 Saint-André-de-l'Eure",02 32 33 42 58,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G03,CMP adultes Conches-en-Ouche,"1 Rue de Flandres, 27190 Conches-en-Ouche",02 32 30 24 52,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G03,CATTP adultes Conches-en-Ouche,"1 Rue de Flandres, 27190 Conches-en-Ouche",02 32 30 24 52,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G03,CMP adultes Verneuil-sur-Avre,"31 Rue de la Vannerie, 27130 Verneuil d'Avre et d'Iton",02 32 32 35 96,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G03,CATTP adultes Verneuil-sur-Avre,"130 Rue de la Vannerie, 27130 Verneuil d'Avre et d'Iton",02 32 78 86 30,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G04,CMP adultes Louviers,"73 Rue de Beaulieu, 27400 Louviers",02 32 50 29 88,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G04,CATTP adultes Louviers,"3 Rue des Quatre Vents, 27400 Louviers",02 32 50 45 44,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G05,CMP adultes Bernay,"26 Rue Leprévost de Beaumont, 27300 Bernay",02 32 44 99 46,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G05,CATTP adultes Bernay,"28Q Rue Leprévost de Beaumont, 27300 Bernay",02 32 44 10 11,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G05,CMP adultes Pont-Audemer,"6 Place André Delarue, 27500 Pont-Audemer",02 32 41 50 55,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G05,CATTP adultes Pont-Audemer,"6 Place André Delarue, 27500 Pont-Audemer",02 32 56 79 62,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G06,CMP adultes Vernon,"28 Rue de Gamilly, 27200 Vernon",02 32 71 66 70,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G06,CATTP adultes Vernon,"26 Rue de Gamilly, 27200 Vernon",02 32 51 24 65,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27G06,CMP adultes Gisors,"Route de Rouen, 27140 Gisors",02 32 33 89 90,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27I01,CMP enfants et adolescents Verneuil-sur-Avre,"78 Rue de la Vannerie, 27130 Verneuil d'Avre et d'Iton",02 32 78 86 21,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27I01,CMP enfants et adolescents Pont-Audemer,"66 Rue Jules Ferry, 27500 Pont-Audemer",02 32 20 60 00,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27I01,CMP enfants et adolescents Bernay,"26 Rue Leprévost de Beaumont, 27300 Bernay",02 32 45 63 14,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27I01,CATTP enfants Bernay,"26 Rue Leprévost de Beaumont, 27300 Bernay",02 32 45 63 41,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27I02,CMP enfants Saint-Michel Évreux,"20 Rue du Dr Michel Baudoux, 27000 Évreux",02 32 38 10 36,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27I02,CATTP enfants Saint-Michel Évreux,"20 Rue du Dr Michel Baudoux, 27000 Évreux",02 32 58 44 90,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27I02,CATTP adolescents Évreux,"72 Rue Saint-Louis, 27000 Évreux",02 32 37 02 89,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27I02,CMP enfants et adolescents Louviers,"2 Rue Saint-Jean, 27400 Louviers",02 32 40 10 00,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27I03,CMP enfants et adolescents Vernon,"88 Rue de Bizy, 27200 Vernon",02 32 71 29 20,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27I03,CMP enfants et adolescents Gisors,"Route de Rouen, 27140 Gisors",02 32 33 89 80,Code du secteur de la commune (FINESS).
+nh-navarre-trouver-un-etablissement,0,27I03,CATTP enfants Gisors,"Route de Rouen, 27140 Gisors",02 32 33 89 80,Code du secteur de la commune (FINESS).
