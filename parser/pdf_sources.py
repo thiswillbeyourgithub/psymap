@@ -296,6 +296,17 @@ being reviewed. Each one is parsed by its own module:
 - "ch-george-sand-vierzon-enf": transcribed_cmps.py (Cher, web page, keep_finess).
 - "ch-george-sand-carolus": transcribed_cmps.py (Cher, web page, keep_finess).
 - "nh-navarre-trouver-un-etablissement": transcribed_cmps.py (Eure, web page).
+- "epsm-sarthe-cmp-saint-calais": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-sarthe-cmp-conlie": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-sarthe-cmp-fresnay-sur-sarthe": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-sarthe-cmp-mamers": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-sarthe-cmp-la-fleche": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-sarthe-cmp-sable-sur-sarthe": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-sarthe-cmp-frantz-fanon-allonnes": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-sarthe-cmp-montval-sur-loir": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-sarthe-cmp-la-ferte-bernard": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-sarthe-cmp-marolles-les-braults": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-sarthe-cmp-cattg-beaumont-sur-sarthe": transcribed_cmps.py (Sarthe, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -5242,6 +5253,130 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "84d3ec8977790d1bf10e613caaf13c2cc6b6205a4a936027e382b9b1533ea828",
         "file": "nh-navarre-trouver-un-etablissement-2025.html",
+    },
+    # Sarthe. L'EPSM de la Sarthe publie une page par CMP (adresse, téléphone) sans code de
+    # secteur ; le code vient de la commune, et les autres unités FINESS sont gardées
+    # (keep_finess). Web pages.
+    "epsm-sarthe-cmp-saint-calais": {
+        "name": "EPSM de la Sarthe",
+        "title": "CMP +de 16 ans . Saint Calais",
+        "edition": "mai 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-saint-calais/",
+        "archive": "https://web.archive.org/web/20260509172557id_/https://epsm-sarthe.fr/structures/cmp-saint-calais/",
+        "pinned": "archive",
+        "sha256": "54be0e169531907526c08298dfe2a2dd4213acd2bdca0ae3aa1f673da99ee32f",
+        "file": "epsm-sarthe-cmp-saint-calais-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-conlie": {
+        "name": "EPSM de la Sarthe",
+        "title": "CMP +de 16 ans . Conlie",
+        "edition": "août 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-conlie/",
+        "archive": "https://web.archive.org/web/20260816082704id_/https://epsm-sarthe.fr/structures/cmp-conlie/",
+        "pinned": "archive",
+        "sha256": "bfbf204f40a5cc7e169ed1b17e01ac03a0d5cc2f86e406acec5dce8f8007b441",
+        "file": "epsm-sarthe-cmp-conlie-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-fresnay-sur-sarthe": {
+        "name": "EPSM de la Sarthe",
+        "title": "CMP +de 16 ans . Fresnay sur Sarthe",
+        "edition": "août 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-fresnay-sur-sarthe/",
+        "archive": "https://web.archive.org/web/20260816065244id_/https://epsm-sarthe.fr/structures/cmp-fresnay-sur-sarthe/",
+        "pinned": "archive",
+        "sha256": "97362c5d58e49dcfc36513f2197c68378a717d0d454e5e02845ef0e753cc9fa9",
+        "file": "epsm-sarthe-cmp-fresnay-sur-sarthe-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-mamers": {
+        "name": "EPSM de la Sarthe",
+        "title": "CMP +de 16 ans . Mamers",
+        "edition": "août 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-mamers/",
+        "archive": "https://web.archive.org/web/20260816063800id_/https://epsm-sarthe.fr/structures/cmp-mamers/",
+        "pinned": "archive",
+        "sha256": "0ca0a54e7bedbff5a802a2f6b07f2c03b6dc8fedea58b153c087ca304f87d4f3",
+        "file": "epsm-sarthe-cmp-mamers-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-la-fleche": {
+        "name": "EPSM de la Sarthe",
+        "title": "CMP +de 16 ans . La Flèche",
+        "edition": "mai 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-la-fleche/",
+        "archive": "https://web.archive.org/web/20260509162752id_/https://epsm-sarthe.fr/structures/cmp-la-fleche/",
+        "pinned": "archive",
+        "sha256": "43af4effa8002d509ac2bfdcbdec8524a51e0b46a61ad733e246212d60702a06",
+        "file": "epsm-sarthe-cmp-la-fleche-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-sable-sur-sarthe": {
+        "name": "EPSM de la Sarthe",
+        "title": "CMP +de 16 ans . Sablé sur Sarthe",
+        "edition": "août 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-sable-sur-sarthe/",
+        "archive": "https://web.archive.org/web/20260816063631id_/https://epsm-sarthe.fr/structures/cmp-sable-sur-sarthe/",
+        "pinned": "archive",
+        "sha256": "f6780f2c997b6ae9245063094043a4b359701514eebc664756a8536db586b2fc",
+        "file": "epsm-sarthe-cmp-sable-sur-sarthe-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-frantz-fanon-allonnes": {
+        "name": "EPSM de la Sarthe",
+        "title": "CMP Frantz Fanon +de 18 ans . Allonnes",
+        "edition": "juillet 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-frantz-fanon-allonnes/",
+        "archive": "https://web.archive.org/web/20260715132633id_/https://epsm-sarthe.fr/structures/cmp-frantz-fanon-allonnes/",
+        "pinned": "archive",
+        "sha256": "e243f6953f332ea1155316ca4bc5a40f362355ca2cd0f41d3ea517a2879a8352",
+        "file": "epsm-sarthe-cmp-frantz-fanon-allonnes-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-montval-sur-loir": {
+        "name": "EPSM de la Sarthe",
+        "title": "CMP +de 16 ans . Montval sur Loir",
+        "edition": "mai 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-montval-sur-loir/",
+        "archive": "https://web.archive.org/web/20260509165435id_/https://epsm-sarthe.fr/structures/cmp-montval-sur-loir/",
+        "pinned": "archive",
+        "sha256": "0cb108246cf1d9cf6e70801d9704851dfc5787d79ff4b608ce849dd063ffbb5a",
+        "file": "epsm-sarthe-cmp-montval-sur-loir-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-la-ferte-bernard": {
+        "name": "EPSM de la Sarthe",
+        "title": "CMP +de 16 ans . La Ferté Bernard",
+        "edition": "août 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-la-ferte-bernard/",
+        "archive": "https://web.archive.org/web/20260816064401id_/https://epsm-sarthe.fr/structures/cmp-la-ferte-bernard/",
+        "pinned": "archive",
+        "sha256": "2299da64df963a16c7fd24911f59d757e1be30de38f77123d9e6e8ebdbe6b68d",
+        "file": "epsm-sarthe-cmp-la-ferte-bernard-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-marolles-les-braults": {
+        "name": "EPSM de la Sarthe",
+        "title": "CMP +de 16 ans . Marolles les Braults",
+        "edition": "mai 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-marolles-les-braults/",
+        "archive": "https://web.archive.org/web/20260509161220id_/https://epsm-sarthe.fr/structures/cmp-marolles-les-braults/",
+        "pinned": "archive",
+        "sha256": "7e4a37741d5e9a79b395aee94b2d482e737436fb525b19c5ddf553226e972232",
+        "file": "epsm-sarthe-cmp-marolles-les-braults-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-cattg-beaumont-sur-sarthe": {
+        "name": "EPSM de la Sarthe",
+        "title": "CMP/CATTG -de 16 ans . Beaumont sur Sarthe",
+        "edition": "août 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-cattg-beaumont-sur-sarthe/",
+        "archive": "https://web.archive.org/web/20260816064036id_/https://epsm-sarthe.fr/structures/cmp-cattg-beaumont-sur-sarthe/",
+        "pinned": "archive",
+        "sha256": "39deb8e829726a43354828f32bba551c908119084da72bd9cc5110ae047487c9",
+        "file": "epsm-sarthe-cmp-cattg-beaumont-sur-sarthe-2026.html",
+        "keep_finess": True,
     },
 }
 
