@@ -72,7 +72,9 @@ def test_built_finess_sectors(france: dict) -> None:
     """Each sector with FINESS CMPs cites the FINESS number of its first
     CMP. (The regional documents keep their sectors: test_france.py.)"""
     fin = {k: s for k, s in france["sectors"].items() if s["g"] == "finess"}
-    assert len(fin) > 400
+    # A floor against a broken FINESS stage; it falls as transcribed sources
+    # replace FINESS sector by sector.
+    assert len(fin) > 300
     assert france["guides"]["finess"]["link"].startswith("https://www.data.gouv.fr/")
     for code, s in fin.items():
         assert s["st"] and s["st"][0]["note"].startswith(f"N° FINESS {s['page']}."), code

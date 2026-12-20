@@ -220,6 +220,7 @@ being reviewed. Each one is parsed by its own module:
 - "mazurelle-cmp-cattg-de-chantonnay": transcribed_cmps.py (Vendée, web page, keep_finess).
 - "ch-lvo-sante-mentale-2025": transcribed_cmps.py (Vendée, 85G05, web page).
 - "ch-st-cyr-annuaire-2025": transcribed_cmps.py (Rhône, CH Saint-Cyr pôles G34, G35, I14, web page).
+- "ch-larochelle-psychiatrie-adulte-2026", "ch-larochelle-pedopsychiatrie-2025": transcribed_cmps.py (Charente-Maritime, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -4306,6 +4307,29 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "b578a027e4f75e2b539d8a2530b977ec87e0df4e00216f3323774f79e21a19e1",
         "file": "ch-st-cyr-annuaire-2025.html",
+    },
+    # Charente-Maritime, CH La Rochelle: the adult psychiatry page lists the CMP of its numbered
+    # sectors 1 to 3 (17G01 to 17G03) and the child page those of intersecteur I. The child
+    # CMPs of Marennes and Oléron go to 17I03, the code of those communes. Web pages.
+    "ch-larochelle-psychiatrie-adulte-2026": {
+        "name": "CH de La Rochelle",
+        "title": "Psychiatrie adulte",
+        "edition": "janvier 2026",
+        "url": "https://www.ch-larochelle.fr/service/les-services-de-soins/psychiatrie/psychiatrie-adulte/",
+        "archive": "https://web.archive.org/web/20260122154448id_/https://www.ch-larochelle.fr/service/les-services-de-soins/psychiatrie/psychiatrie-adulte/",
+        "pinned": "archive",
+        "sha256": "0191bfab2f6e2f59ecd41aec3085bc61baf21f81ab5aee73e81acaf3f110a348",
+        "file": "ch-larochelle-psychiatrie-adulte-2026.html",
+    },
+    "ch-larochelle-pedopsychiatrie-2025": {
+        "name": "CH de La Rochelle",
+        "title": "Intersecteur de pédopsychiatrie de l'enfant (0-12 ans)",
+        "edition": "novembre 2025",
+        "url": "https://www.ch-larochelle.fr/service/les-services-de-soins/psychiatrie/intersecteur-de-pedopsychiatrie-de-lenfant-0-12-ans/",
+        "archive": "https://web.archive.org/web/20251117001736id_/https://www.ch-larochelle.fr/service/les-services-de-soins/psychiatrie/intersecteur-de-pedopsychiatrie-de-lenfant-0-12-ans/",
+        "pinned": "archive",
+        "sha256": "2369ae4ef24f393b951e60ec1d44b99a4505777312f80bc53d66c73dcc859cd6",
+        "file": "ch-larochelle-pedopsychiatrie-2025.html",
     },
 }
 
