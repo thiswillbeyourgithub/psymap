@@ -153,6 +153,9 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-adulte-requista-12g03": transcribed_cmps.py (Aveyron, web page, keep_finess).
 - "sante-fr-cmp-adulte-capdenac-gare-12g04": transcribed_cmps.py (Aveyron, web page, keep_finess).
 - "sante-fr-cmp-infanto-juvenile-saint-affrique-12i02": transcribed_cmps.py (Aveyron, web page, keep_finess).
+- "sante-fr-cmp-michelet-rehabilitation-psychosociale-secteur-13g05-et-13g06-13g05": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-cmp-saint-marcel-secteur-13g07": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-cmp-saint-barnabe-secteur-13g08": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -3462,6 +3465,42 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "80a1f700d681a251778adc11b0e0717475a2673a31fcfdf7471883607ae75899",
         "file": "sante-fr-cmp-infanto-juvenile-saint-affrique-12i02-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-michelet-rehabilitation-psychosociale-secteur-13g05-et-13g06-13g05": {
+        "name": "Fiche « CMP Michelet (AP-HM) » (13G05), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Michelet (AP-HM) (13G05)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-michelet-ap-hm/cmp-michelet-rehabilitation-psychosociale-secteur-13g05-et-13g06",
+        "archive": "https://web.archive.org/web/20261220110339id_/https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-michelet-ap-hm/cmp-michelet-rehabilitation-psychosociale-secteur-13g05-et-13g06",
+        "pinned": "archive",
+        "sha256": "60587ec598ba873a861fa7b211e8a6903178c7650a2c64972dd10a57c5a17a7a",
+        "file": "sante-fr-cmp-michelet-rehabilitation-psychosociale-secteur-13g05-et-13g06-13g05-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-saint-marcel-secteur-13g07": {
+        "name": "Fiche « CMP Saint-Marcel » (13G07), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Saint-Marcel (13G07)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-saint-marcel/cmp-saint-marcel-secteur-13g07",
+        "archive": "https://web.archive.org/web/20261220110417id_/https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-saint-marcel/cmp-saint-marcel-secteur-13g07",
+        "pinned": "archive",
+        "sha256": "5a52e3730ecfdc2166b685b00177154cbe49a69ec43dc1027ef91d75c8a91056",
+        "file": "sante-fr-cmp-saint-marcel-secteur-13g07-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-saint-barnabe-secteur-13g08": {
+        "name": "Fiche « CMP CATTP Saint-Barnabé » (13G08), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP CATTP Saint-Barnabé (13G08)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-cattp-saint-barnabe/cmp-saint-barnabe-secteur-13g08",
+        "archive": "https://web.archive.org/web/20261220110459id_/https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-cattp-saint-barnabe/cmp-saint-barnabe-secteur-13g08",
+        "pinned": "archive",
+        "sha256": "4332574ab059e41383d12d561e6e491dcb9c2acb75fefc5f40164f3e5bed3f6f",
+        "file": "sante-fr-cmp-saint-barnabe-secteur-13g08-2026.html",
         "keep_finess": True,
     },
 }
