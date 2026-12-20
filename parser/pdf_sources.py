@@ -284,7 +284,7 @@ being reviewed. Each one is parsed by its own module:
 - "chs-yonne-sens": transcribed_cmps.py (Yonne, web page).
 - "chs-yonne-joigny": transcribed_cmps.py (Yonne, web page).
 - "chs-yonne-st-florentin": transcribed_cmps.py (Yonne, web page).
-- "chs-yonne-toucy": transcribed_cmps.py (Yonne, web page).
+- "chs-yonne-toucy": transcribed_cmps.py (Yonne, web page, keep_finess: Bléneau and Charny stay in 89G03).
 - "chs-yonne-avallon": transcribed_cmps.py (Yonne, web page).
 - "chs-yonne-tonnerre": transcribed_cmps.py (Yonne, web page).
 - "chs-yonne-enf-sens": transcribed_cmps.py (Yonne, web page).
@@ -5116,6 +5116,7 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "5813fad8b4783e7abe18ca07629993ec7dacd34cee6a9205a073bfeb99698cbb",
         "file": "chs-yonne-toucy-2026.html",
+        "keep_finess": True,
     },
     "chs-yonne-avallon": {
         "name": "Centre hospitalier spécialisé de l'Yonne",
