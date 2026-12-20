@@ -856,3 +856,13 @@ epsm-sarthe-cmp-montval-sur-loir,0,72G06,CMP adultes Montval-sur-Loir,"5 Allée 
 epsm-sarthe-cmp-la-ferte-bernard,0,72G07,CMP adultes La Ferté-Bernard,"56 av. Pierre Brûlé, 72400 LA FERTÉ BERNARD",02 43 78 85 31,Code du secteur de la commune (FINESS).
 epsm-sarthe-cmp-marolles-les-braults,0,72G07,CMP adultes Marolles-les-Braults,"3 rue des Pommes d’amour, 72260 Marolles-les-Braults",02 43 50 34 50,Code du secteur de la commune (FINESS).
 epsm-sarthe-cmp-cattg-beaumont-sur-sarthe,0,72I03,CMP / CATTG enfants Beaumont-sur-Sarthe,"22 rue Maximilien Gaisneau, 72170 Beaumont-sur-Sarthe",02 43 78 85 75,Code du secteur de la commune (FINESS).
+chcb-cambo,0,64G06,CMP Cambo-les-Bains,24 Avenue d'Espagne - 64250 Cambo les Bains,05 59 29 33 54,Code du secteur de la page (« Secteur 6 » du CH Côte Basque).
+chcb-saint-jean-pied-de-port,0,64G06,CMP Saint-Jean-Pied-de-Port,3 route de Saint Michel - 64220 Saint Jean Pied de Port,05 59 37 05 63,Code du secteur de la page (« Secteur 6 » du CH Côte Basque).
+chcb-saint-jean-de-luz,0,64G06,CMP / CATTP Saint-Jean-de-Luz,19 Avenue Ithurralde - 64500 Saint Jean de Luz,05 59 51 46 51,Code du secteur de la page (« Secteur 6 » du CH Côte Basque).
+chcb-hendaye,0,64G06,CMP Hendaye,"15 Bis, Rue Hapetenia",05 59 51 45 57,Code du secteur de la page (« Secteur 6 » du CH Côte Basque). La page ne donne pas la commune : Hendaye.
+chcb-saint-palais,0,64G05,CMP Saint-Palais,1355 route Equilamborde / 64120 Aïcirtiz-Camou-Suhast,05 33 78 81 81,"La page le range dans le « Secteur 6 » du CH Côte Basque, mais Aïcirits-Camou-Suhast est en 64G05 sur la carte ANAP (et dans FINESS)."
+chcb-anglet,0,64G07,CMP Anglet,4 rue de Quesnel - 64600 Anglet,05 59 03 96 77,Code du secteur de la page (« Secteur 7 » du CH Côte Basque).
+chcb-biarritz,0,64G07,CMP / CATTP Biarritz,4 allée des chênes - 64600 Biarritz,05 59 22 64 65,Code du secteur de la page (« Secteur 7 » du CH Côte Basque).
+chcb-hasparren,0,64G07,CMP Hasparren,Centre Elgar - 64240 Hasparren,05 59 29 12 90,Code du secteur de la page (« Secteur 7 » du CH Côte Basque).
+chcb-orok-bat,0,64G08,CMP Orok Bat Bayonne,6 rue Blanche Hennebutte - 64100 Bayonne,05 59 29 07 70 / 05 59 29 07 73,Code du secteur de la page (« Secteur 8 » du CH Côte Basque).
+chcb-orok-bat-hdj,0,64G08,HDJ / CATTP Orok Bat Bayonne,6 rue Blanche Hennebutte - 64100 Bayonne,05 59 29 07 71 / 05 59 29 07 76,Code du secteur de la page (« Secteur 8 » du CH Côte Basque).

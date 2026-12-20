@@ -307,6 +307,16 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-sarthe-cmp-la-ferte-bernard": transcribed_cmps.py (Sarthe, web page, keep_finess).
 - "epsm-sarthe-cmp-marolles-les-braults": transcribed_cmps.py (Sarthe, web page, keep_finess).
 - "epsm-sarthe-cmp-cattg-beaumont-sur-sarthe": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "chcb-cambo": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
+- "chcb-saint-jean-pied-de-port": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
+- "chcb-saint-jean-de-luz": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
+- "chcb-hendaye": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
+- "chcb-saint-palais": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
+- "chcb-anglet": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
+- "chcb-biarritz": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
+- "chcb-hasparren": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
+- "chcb-orok-bat": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
+- "chcb-orok-bat-hdj": transcribed_cmps.py (Pyrénées-Atlantiques, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -5377,6 +5387,111 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "39deb8e829726a43354828f32bba551c908119084da72bd9cc5110ae047487c9",
         "file": "epsm-sarthe-cmp-cattg-beaumont-sur-sarthe-2026.html",
         "keep_finess": True,
+    },
+    # Pyrénées-Atlantiques, CH de la Côte Basque. Une page par structure, rangée sous « Secteur 6 »,
+    # « Secteur 7 » ou « Secteur 8 », qui sont 64G06, 64G07 et 64G08 (les communes concordent).
+    # Saint-Palais est sous « Secteur 6 » mais en 64G05 sur la carte ANAP : keep_finess garde le CMP
+    # de Mourenx (CH des Pyrénées) dans 64G05. Web pages.
+    "chcb-cambo": {
+        "name": "Centre hospitalier de la Côte Basque",
+        "title": "Centre Médico-Psychologique (CMP) de Cambo les Bains",
+        "edition": "février 2025",
+        "url": "https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1398-secteur-6/1737-centre-medico-psychologique-cmp-de-cambo-les-bains",
+        "archive": "https://web.archive.org/web/20250206152624id_/https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1398-secteur-6/1737-centre-medico-psychologique-cmp-de-cambo-les-bains",
+        "pinned": "archive",
+        "sha256": "b8ae48e79e8486abcc0face3704c6c0bffdd3f3751fa5ec70d23c002e7e7128e",
+        "file": "chcb-cambo-2025.html",
+    },
+    "chcb-saint-jean-pied-de-port": {
+        "name": "Centre hospitalier de la Côte Basque",
+        "title": "Centre Médico-Psychologique (CMP) de Saint Jean Pied de Port",
+        "edition": "février 2025",
+        "url": "https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1398-secteur-6/1745-centre-medico-psychologique-cmp-de-saint-jean-pied-de-port",
+        "archive": "https://web.archive.org/web/20250206160921id_/https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1398-secteur-6/1745-centre-medico-psychologique-cmp-de-saint-jean-pied-de-port",
+        "pinned": "archive",
+        "sha256": "de1244fde483dff718d3c1daba10cd8bfb51133cf7c1ba22d5b3cf2ae451c5da",
+        "file": "chcb-saint-jean-pied-de-port-2025.html",
+    },
+    "chcb-saint-jean-de-luz": {
+        "name": "Centre hospitalier de la Côte Basque",
+        "title": "Centre Médico-Psychologique (CMP) Centre d'Accueil Thérapeutique à Temps Partiel (CATTP) de Saint Jean de Luz",
+        "edition": "février 2025",
+        "url": "https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1398-secteur-6/1747-centre-medico-psychologique-cmp-centre-d-accueil-therapeutique-a-temps-partiel-cattp-de-saint-jean-de-luz",
+        "archive": "https://web.archive.org/web/20250206171208id_/https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1398-secteur-6/1747-centre-medico-psychologique-cmp-centre-d-accueil-therapeutique-a-temps-partiel-cattp-de-saint-jean-de-luz",
+        "pinned": "archive",
+        "sha256": "92687d2a9701884beb6a5516d653798fbb2d9c006c4fe06622123286a596ab04",
+        "file": "chcb-saint-jean-de-luz-2025.html",
+    },
+    "chcb-hendaye": {
+        "name": "Centre hospitalier de la Côte Basque",
+        "title": "Centre Médico-Psychologique (CMP) Hendaye",
+        "edition": "février 2025",
+        "url": "https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1398-secteur-6/1748-centre-medico-psychologique-cmp-hendaye",
+        "archive": "https://web.archive.org/web/20250206151521id_/https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1398-secteur-6/1748-centre-medico-psychologique-cmp-hendaye",
+        "pinned": "archive",
+        "sha256": "d0c165415133c26b490d0bb8b8a7144f9cf2c908680880e401af0364fb2e4fdf",
+        "file": "chcb-hendaye-2025.html",
+    },
+    "chcb-saint-palais": {
+        "name": "Centre hospitalier de la Côte Basque",
+        "title": "Centre Médico-Psychologique (CMP) de Saint-Palais",
+        "edition": "février 2025",
+        "url": "https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1398-secteur-6/1746-centre-medico-psychologique-cmp-de-saint-palais",
+        "archive": "https://web.archive.org/web/20250206162539id_/https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1398-secteur-6/1746-centre-medico-psychologique-cmp-de-saint-palais",
+        "pinned": "archive",
+        "sha256": "a0721199c75011303faa2388dd59ed86b6eedb9748af494a65000dce469c3a64",
+        "file": "chcb-saint-palais-2025.html",
+        "keep_finess": True,
+    },
+    "chcb-anglet": {
+        "name": "Centre hospitalier de la Côte Basque",
+        "title": "Centre Médico-Psychologique (CMP) Anglet",
+        "edition": "février 2025",
+        "url": "https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1399-secteur-7/1738-centre-medico-psychologique-cmp-de-cambo-les-bains-2",
+        "archive": "https://web.archive.org/web/20250206165714id_/https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1399-secteur-7/1738-centre-medico-psychologique-cmp-de-cambo-les-bains-2",
+        "pinned": "archive",
+        "sha256": "1f3d1311ad635166b54841752b2166917852df226e990ffb803e5a8d7cce5d77",
+        "file": "chcb-anglet-2025.html",
+    },
+    "chcb-biarritz": {
+        "name": "Centre hospitalier de la Côte Basque",
+        "title": "Centre Médico-Psychologique (CMP) - Centre d' Accueil Thérapeutique à Temps partiel (CATTP) Biarritz",
+        "edition": "février 2025",
+        "url": "https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1399-secteur-7/1739-centre-medico-psychologique-cmp-de-cambo-les-bains-3",
+        "archive": "https://web.archive.org/web/20250206150435id_/https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1399-secteur-7/1739-centre-medico-psychologique-cmp-de-cambo-les-bains-3",
+        "pinned": "archive",
+        "sha256": "54b4884c7c0fbae10975f9465356c3ef635b4e48ecb2829a2f6d254895c7281d",
+        "file": "chcb-biarritz-2025.html",
+    },
+    "chcb-hasparren": {
+        "name": "Centre hospitalier de la Côte Basque",
+        "title": "Centre Médico-Psychologique (CMP) Hasparren",
+        "edition": "février 2025",
+        "url": "https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1399-secteur-7/1740-centre-medico-psychologique-cmp-de-cambo-les-bains-4",
+        "archive": "https://web.archive.org/web/20250206153138id_/https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1399-secteur-7/1740-centre-medico-psychologique-cmp-de-cambo-les-bains-4",
+        "pinned": "archive",
+        "sha256": "fae64e87459a66382e343738c97e3e78afdaef1d7530acb930f3e6aa1a254024",
+        "file": "chcb-hasparren-2025.html",
+    },
+    "chcb-orok-bat": {
+        "name": "Centre hospitalier de la Côte Basque",
+        "title": "Centre Médico-Psychologique (CMP) Orok Bat",
+        "edition": "février 2025",
+        "url": "https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1403-secteur-8/1749-centre-medico-psychologique-cmp-orok-bat",
+        "archive": "https://web.archive.org/web/20250206154629id_/https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1403-secteur-8/1749-centre-medico-psychologique-cmp-orok-bat",
+        "pinned": "archive",
+        "sha256": "c972c4959d98895ffdc85cde32464e4ed181d8d49869fbaf3aef938b43b62701",
+        "file": "chcb-orok-bat-2025.html",
+    },
+    "chcb-orok-bat-hdj": {
+        "name": "Centre hospitalier de la Côte Basque",
+        "title": "Hopital de Jour Orok Bat (HDJ) Centre d'Accueil Thérapeutique à Temps Partiel (CATTP)",
+        "edition": "février 2025",
+        "url": "https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1403-secteur-8/1750-hopital-de-jour-orok-bat-hdj-centre-d-accueil-therapeutique-a-temps-partiel-cattp",
+        "archive": "https://web.archive.org/web/20250206162948id_/https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1403-secteur-8/1750-hopital-de-jour-orok-bat-hdj-centre-d-accueil-therapeutique-a-temps-partiel-cattp",
+        "pinned": "archive",
+        "sha256": "7fd2bc627767be1ee8d9c7b2fdc9ba5c3ae2445eeb2e6e326600a1294bfa79d2",
+        "file": "chcb-orok-bat-hdj-2025.html",
     },
 }
 
