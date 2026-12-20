@@ -157,6 +157,8 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-saint-marcel-secteur-13g07": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "sante-fr-cmp-saint-barnabe-secteur-13g08": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "sante-fr-consultation-psychiatrie-adulte-la-traversiere-montpellier-nord-est-34g07": transcribed_cmps.py (Hérault, web page).
+- "sante-fr-cmp-ch-ainay-03g07": transcribed_cmps.py (Allier, web page, keep_finess).
+- "sante-fr-cattg-03g07": transcribed_cmps.py (Allier, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -3515,6 +3517,31 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "3bd3c06dff1444e647a8945cd62fddb9fe4c14dff00b6300ebe6d5b16ff48c64",
         "file": "sante-fr-consultation-psychiatrie-adulte-la-traversiere-montpellier-nord-est-34g07-2026.html",
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-ch-ainay-03g07": {
+        "name": "Fiche « CMP adultes d'Ainay-le-Château » (03G07), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes d'Ainay-le-Château (03G07)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/ainay-le-chateau/cmp-adultes-du-ch-dainay-le-chateau/cmp-ch-ainay-03g07",
+        "archive": "https://web.archive.org/web/20261220104153id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/ainay-le-chateau/cmp-adultes-du-ch-dainay-le-chateau/cmp-ch-ainay-03g07",
+        "pinned": "archive",
+        "sha256": "8c837fc8c924fa4b420a568d5c943775393723a148c2f76917193db485c60cca",
+        "file": "sante-fr-cmp-ch-ainay-03g07-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cattg-03g07": {
+        "name": "Fiche « CATTG d'Ainay-le-Château » (03G07), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CATTG d'Ainay-le-Château (03G07)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/ainay-le-chateau/cattg-du-ch-dainay-le-chateau/cattg-03g07",
+        "archive": "https://web.archive.org/web/20261220104112id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/ainay-le-chateau/cattg-du-ch-dainay-le-chateau/cattg-03g07",
+        "pinned": "archive",
+        "sha256": "e26c805dd6c774ef6fefd25888ef7d94826044bcb084490ac4b404a234b35073",
+        "file": "sante-fr-cattg-03g07-2026.html",
+        "keep_finess": True,
     },
 }
 
