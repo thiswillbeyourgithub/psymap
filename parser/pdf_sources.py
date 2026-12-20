@@ -163,6 +163,10 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-belle-de-mai-secteur-13g12": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "sante-fr-cmp-villa-blanche-13g19": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "sante-fr-cmp-villa-melodie-13g21": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-cmp-pigonnet-13g22": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-cmp-trinquetaille-secteur-13g26-adultes-13g26": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-cmp-intersecteur-13i05-saint-louis-13i05": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-cmp-herouville-14g01-chu-caen-14g01": transcribed_cmps.py (Calvados, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -3592,6 +3596,53 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "3b8cb674a6abe36d7e118bd8334ab13237204bcbb56202944a90ec0afbe967a7",
         "file": "sante-fr-cmp-villa-melodie-13g21-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-pigonnet-13g22": {
+        "name": "Fiche « CMP Le Pigonnet d'Aix-en-Provence » (13G22), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Le Pigonnet d'Aix-en-Provence (13G22)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/aix-en-provence/cmp-le-pigonnet-aix/cmp-pigonnet-13g22",
+        "archive": "https://web.archive.org/web/20261220111145id_/https://www.sante.fr/centre-medico-psychologique-cmp/aix-en-provence/cmp-le-pigonnet-aix/cmp-pigonnet-13g22",
+        "pinned": "archive",
+        "sha256": "8314b8b61d5e0c1a52cbee271484e495f1b88142c4caf7e78caf23f4a7fa01cb",
+        "file": "sante-fr-cmp-pigonnet-13g22-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-trinquetaille-secteur-13g26-adultes-13g26": {
+        "name": "Fiche « CMP Trinquetaille d'Arles » (13G26), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Trinquetaille d'Arles (13G26)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/arles/cmp-trinquetaille-secteur-13g26-adultes/cmp-trinquetaille-secteur-13g26-adultes",
+        "archive": "https://web.archive.org/web/20261220111226id_/https://www.sante.fr/centre-medico-psychologique-cmp/arles/cmp-trinquetaille-secteur-13g26-adultes/cmp-trinquetaille-secteur-13g26-adultes",
+        "pinned": "archive",
+        "sha256": "a1aaea84839f289e7032a15ab62eb85666528b95a46e27af88ce724e0b5ee036",
+        "file": "sante-fr-cmp-trinquetaille-secteur-13g26-adultes-13g26-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-intersecteur-13i05-saint-louis-13i05": {
+        "name": "Fiche « CMP enfants Saint-Louis » (13I05), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants Saint-Louis (13I05)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-saint-louis-chs-edouard-toulouse/cmp-intersecteur-13i05-saint-louis",
+        "archive": "https://web.archive.org/web/20261220111418id_/https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-saint-louis-chs-edouard-toulouse/cmp-intersecteur-13i05-saint-louis",
+        "pinned": "archive",
+        "sha256": "2cb86dc107c218549bddf505320440af9d48fa8c8ffb522508ad006214917911",
+        "file": "sante-fr-cmp-intersecteur-13i05-saint-louis-13i05-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-herouville-14g01-chu-caen-14g01": {
+        "name": "Fiche « CMP d'Hérouville-Saint-Clair (CHU Caen) » (14G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP d'Hérouville-Saint-Clair (CHU Caen) (14G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/herouville-saint-clair/cmp-herouville-14g01-chu-caen",
+        "archive": "https://web.archive.org/web/20261220111622id_/https://www.sante.fr/centre-medico-psychologique-cmp/herouville-saint-clair/cmp-herouville-14g01-chu-caen",
+        "pinned": "archive",
+        "sha256": "757e0cb32f903ce756dd5a6d04380dfd7e1c12eec9daadbbb7bf8e26a4fe1f98",
+        "file": "sante-fr-cmp-herouville-14g01-chu-caen-14g01-2026.html",
         "keep_finess": True,
     },
 }
