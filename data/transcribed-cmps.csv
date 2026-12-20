@@ -802,3 +802,13 @@ epsm74-cmpi-sallanches,0,74I04,CMPI de Sallanches,127 rue Dominique Cancellieri 
 ch-annecy-pedopsychiatrie,0,74I01,CMPI Le Périclès,Immeuble Le Périclès – Entrée A / 2ème étage – 74370 EPAGNY METZ TESSY,04 85 52 29 00,Seul intersecteur infanto-juvénile du CH Annecy Genevois.
 ch-annecy-psychiatrie-adulte,0,74G01,CMPA / CATTP de Seynod,"8, rue Blaise Pascal",04 50 52 10 56,À Seynod. La page rattache au secteur 74G01 Seynod et Rumilly.
 ch-annecy-psychiatrie-adulte,0,74G01,CMPA Rumilly,1 rue de la Forêt - 74150 Rumilly,04 85 52 29 20,La page rattache au secteur 74G01 Seynod et Rumilly.
+chs-yonne-sens,0,89G01,CMP de Sens,"1 rue sainte béate, 89 100 Sens",03 86 83 78 80,"La page donne l'adresse électronique secteur1@chs-yonne.fr, soit le secteur 89G01."
+chs-yonne-joigny,0,89G02,CMP de Joigny,"12 avenue d’Amélia, Les champs Blancs, 89300 Joigny",03 86 92 18 95,"La page donne l'adresse électronique secteur2@chs-yonne.fr, soit le secteur 89G02."
+chs-yonne-st-florentin,0,89G02,CMP de Saint-Florentin,"5 rue Just Meisonnasse, 89 600 Saint-Florentin",03 86 43 76 75,"La page donne l'adresse électronique secteur2@chs-yonne.fr, soit le secteur 89G02."
+chs-yonne-toucy,0,89G03,CMP de Toucy,"14 bis rue des Montagnes, 89130 Toucy",03 86 44 80 02,"La page donne l'adresse électronique secteur3@chs-yonne.fr, soit le secteur 89G03."
+chs-yonne-avallon,0,89G04,CMP d'Avallon,"4 rue de la Fontaine neuve, 89200 Avallon",03 86 34 86 00,"La page donne l'adresse électronique secteur4@chs-yonne.fr, soit le secteur 89G04."
+chs-yonne-tonnerre,0,89G04,CMP de Tonnerre,"21 rue des Fontenilles, 89700 Tonnerre",03 86 54 80 70,"La page donne l'adresse électronique secteur4@chs-yonne.fr, soit le secteur 89G04."
+chs-yonne-enf-sens,0,89I01,CMP enfants de Sens,"rue Louise et Léon Vernis, 89100 Sens",03 86 83 78 85,Code de l'intersecteur infanto-juvénile déduit de la commune.
+chs-yonne-enf-joigny,0,89I02,CMP enfants de Joigny,"12 avenue d’Amélia, Les Champs Blancs, 89300 Joigny",03 86 92 18 95,Code de l'intersecteur infanto-juvénile déduit de la commune.
+chs-yonne-enf-stflorentin,0,89I02,CMP enfants de Saint-Florentin,"5 rue Just Meisonnasse, 89600 St-Florentin",03 86 43 76 75,Code de l'intersecteur infanto-juvénile déduit de la commune.
+chs-yonne-enf-avallon,0,89I02,CMP enfants d'Avallon,"4 rue de la fontaine neuve, 89200 Avallon",03 86 34 86 00,Code de l'intersecteur infanto-juvénile déduit de la commune.

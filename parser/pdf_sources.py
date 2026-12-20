@@ -281,6 +281,16 @@ being reviewed. Each one is parsed by its own module:
 - "epsm74-cmpi-cluses": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
 - "epsm74-cmpi-sallanches": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
 - "ch-annecy-pedopsychiatrie": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "chs-yonne-sens": transcribed_cmps.py (Yonne, web page).
+- "chs-yonne-joigny": transcribed_cmps.py (Yonne, web page).
+- "chs-yonne-st-florentin": transcribed_cmps.py (Yonne, web page).
+- "chs-yonne-toucy": transcribed_cmps.py (Yonne, web page).
+- "chs-yonne-avallon": transcribed_cmps.py (Yonne, web page).
+- "chs-yonne-tonnerre": transcribed_cmps.py (Yonne, web page).
+- "chs-yonne-enf-sens": transcribed_cmps.py (Yonne, web page).
+- "chs-yonne-enf-joigny": transcribed_cmps.py (Yonne, web page).
+- "chs-yonne-enf-stflorentin": transcribed_cmps.py (Yonne, web page).
+- "chs-yonne-enf-avallon": transcribed_cmps.py (Yonne, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -5063,6 +5073,109 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "d5a9153e4da35a8feb99de2587f7bd48e050209f35a436bd04518b5972919558",
         "file": "ch-annecy-pedopsychiatrie-2026.html",
         "keep_finess": True,
+    },
+    # Yonne. Le CHS de l'Yonne publie une page par CMP. Le secteur adulte vient de l'adresse
+    # électronique secteurN@ de chaque page ; l'intersecteur enfant de la commune. Sans
+    # keep_finess : FINESS range les CMP adultes aussi dans les intersecteurs enfants. Web pages.
+    "chs-yonne-sens": {
+        "name": "Centre hospitalier spécialisé de l'Yonne",
+        "title": "CMP de Sens",
+        "edition": "juin 2026",
+        "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/sens/",
+        "archive": "https://web.archive.org/web/20260624150037id_/https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/sens/",
+        "pinned": "archive",
+        "sha256": "12382676f86f9672b43e708980db318540636b70125104b91ad5e906d5c43230",
+        "file": "chs-yonne-sens-2026.html",
+    },
+    "chs-yonne-joigny": {
+        "name": "Centre hospitalier spécialisé de l'Yonne",
+        "title": "CMP de Joigny",
+        "edition": "juillet 2026",
+        "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/joigny/",
+        "archive": "https://web.archive.org/web/20260712151102id_/https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/joigny/",
+        "pinned": "archive",
+        "sha256": "366f1cb7d39419793dcbdd4a210b624b7089681732de399c966ae81f119ce88d",
+        "file": "chs-yonne-joigny-2026.html",
+    },
+    "chs-yonne-st-florentin": {
+        "name": "Centre hospitalier spécialisé de l'Yonne",
+        "title": "CMP de Saint-Florentin",
+        "edition": "juin 2026",
+        "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/st-florentin/",
+        "archive": "https://web.archive.org/web/20260607162552id_/https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/st-florentin/",
+        "pinned": "archive",
+        "sha256": "3f4b54a3e9cce83aaae804b34dc6a8604783d0902de494a100d4db3935585a3e",
+        "file": "chs-yonne-st-florentin-2026.html",
+    },
+    "chs-yonne-toucy": {
+        "name": "Centre hospitalier spécialisé de l'Yonne",
+        "title": "CMP de Toucy",
+        "edition": "juin 2026",
+        "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/toucy/",
+        "archive": "https://web.archive.org/web/20260607170418id_/https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/toucy/",
+        "pinned": "archive",
+        "sha256": "5813fad8b4783e7abe18ca07629993ec7dacd34cee6a9205a073bfeb99698cbb",
+        "file": "chs-yonne-toucy-2026.html",
+    },
+    "chs-yonne-avallon": {
+        "name": "Centre hospitalier spécialisé de l'Yonne",
+        "title": "CMP d'Avallon",
+        "edition": "septembre 2026",
+        "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/avallon/",
+        "archive": "https://web.archive.org/web/20260905140431id_/https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/avallon/",
+        "pinned": "archive",
+        "sha256": "6c6488ba9df3f03cb0ceab42ec7ee21f25b1a859801564c386b320fad319b086",
+        "file": "chs-yonne-avallon-2026.html",
+    },
+    "chs-yonne-tonnerre": {
+        "name": "Centre hospitalier spécialisé de l'Yonne",
+        "title": "CMP de Tonnerre",
+        "edition": "avril 2026",
+        "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/tonnerre/",
+        "archive": "https://web.archive.org/web/20260411182406id_/https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/tonnerre/",
+        "pinned": "archive",
+        "sha256": "838f7619dc01d97aed9eca527ea8a598b95d06b14be740a55f980ae2e4b45926",
+        "file": "chs-yonne-tonnerre-2026.html",
+    },
+    "chs-yonne-enf-sens": {
+        "name": "Centre hospitalier spécialisé de l'Yonne",
+        "title": "CMP enfants de Sens",
+        "edition": "mai 2026",
+        "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/sens/",
+        "archive": "https://web.archive.org/web/20260510113717id_/https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/sens/",
+        "pinned": "archive",
+        "sha256": "3137ba01a3c95f4e13a8722001146485f808755b86e836aadf8aafb2be93b698",
+        "file": "chs-yonne-enf-sens-2026.html",
+    },
+    "chs-yonne-enf-joigny": {
+        "name": "Centre hospitalier spécialisé de l'Yonne",
+        "title": "CMP enfants de Joigny",
+        "edition": "août 2026",
+        "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/joigny/",
+        "archive": "https://web.archive.org/web/20260814220501id_/https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/joigny/",
+        "pinned": "archive",
+        "sha256": "56bba46dc9797a348519cf1d8221afbdafe61ca85d4f30536c1f731f94a412c7",
+        "file": "chs-yonne-enf-joigny-2026.html",
+    },
+    "chs-yonne-enf-stflorentin": {
+        "name": "Centre hospitalier spécialisé de l'Yonne",
+        "title": "CMP enfants de Saint-Florentin",
+        "edition": "juin 2026",
+        "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/st-florentin/",
+        "archive": "https://web.archive.org/web/20260607170943id_/https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/st-florentin/",
+        "pinned": "archive",
+        "sha256": "a68dcae798735e2c98e1768c7253789f958f1c60649b5bc38e4375a64672512b",
+        "file": "chs-yonne-enf-stflorentin-2026.html",
+    },
+    "chs-yonne-enf-avallon": {
+        "name": "Centre hospitalier spécialisé de l'Yonne",
+        "title": "CMP enfants d'Avallon",
+        "edition": "juillet 2026",
+        "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/avallon/",
+        "archive": "https://web.archive.org/web/20260712154635id_/https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/avallon/",
+        "pinned": "archive",
+        "sha256": "7465347a346e8ebf0d08af05b4dd67a9bb94562cd859e422fe7c53bc26c0948b",
+        "file": "chs-yonne-enf-avallon-2026.html",
     },
 }
 
