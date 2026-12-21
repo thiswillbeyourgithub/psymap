@@ -360,6 +360,9 @@ being reviewed. Each one is parsed by its own module:
 - "ch-lannemezan-ppa2-tarbes-sud-lourdes-cmp": transcribed_cmps.py (Hautes-Pyrénées, web page).
 - "ch-lannemezan-ppa3-lannemezan-saint-gaudens-cmp": transcribed_cmps.py (Hautes-Pyrénées, web page).
 - "ch-lannemezan-pedopsychiatrie-unites-exterieures": transcribed_cmps.py (Hautes-Pyrénées, web page).
+- "sante-fr-cmp-adultes-blois": transcribed_cmps.py (Loir-et-Cher, web page).
+- "ch-romorantin-cmp-adulte": transcribed_cmps.py (Loir-et-Cher, web page).
+- "ch-romorantin-cmp-adolescent": transcribed_cmps.py (Loir-et-Cher, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6428,6 +6431,41 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "139f9722ff8d4d5c033d58b4881e2c99312c72298375a069ca53fe568b452407",
         "file": "ch-lannemezan-pedopsychiatrie-unites-exterieures-2026.html",
+        "keep_finess": True,
+    },
+    # Loir-et-Cher. Fiche Santé.fr du CMP adultes de Blois et pages du CH Romorantin-Lanthenay
+    # (CMP adulte et adolescent), sans code : secteur de la commune (carte ANAP). FINESS gardé à côté. Web pages.
+    "sante-fr-cmp-adultes-blois": {
+        "name": "Santé.fr",
+        "title": "Cmp adultes blois",
+        "edition": "juillet 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/blois/cmp-adultes-blois",
+        "archive": "https://web.archive.org/web/20260706140617id_/https://www.sante.fr/centre-medico-psychologique-cmp/blois/cmp-adultes-blois",
+        "pinned": "archive",
+        "sha256": "87f709a6244a963fab867295ee218a896ed8c671f68450f99479512edf577e2e",
+        "file": "sante-fr-cmp-adultes-blois-2026.html",
+        "keep_finess": True,
+    },
+    "ch-romorantin-cmp-adulte": {
+        "name": "CH Romorantin-Lanthenay",
+        "title": "Le centre médico-psychologique adulte",
+        "edition": "juillet 2024",
+        "url": "https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-adulte/le-centre-medico-psychologique-adulte/",
+        "archive": "https://web.archive.org/web/20240714133918id_/https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-adulte/le-centre-medico-psychologique-adulte/",
+        "pinned": "archive",
+        "sha256": "e8e94dbe318072ca9cffcaecc0e0dca0a48b6f304d242d80e0c2ad3f3c7804c0",
+        "file": "ch-romorantin-cmp-adulte-2024.html",
+        "keep_finess": True,
+    },
+    "ch-romorantin-cmp-adolescent": {
+        "name": "CH Romorantin-Lanthenay",
+        "title": "Le Centre Médico-psychologique Adolescent 13-18 ans",
+        "edition": "juillet 2024",
+        "url": "https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-enfant-adolescent/le-centre-medico-psychologique-adolescent-13-18-ans/",
+        "archive": "https://web.archive.org/web/20240714145349id_/https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-enfant-adolescent/le-centre-medico-psychologique-adolescent-13-18-ans/",
+        "pinned": "archive",
+        "sha256": "b64436cf3dcaf7a7d933e3f2f07ff9dbfc0017211db02b8eada2ae8f58c90566",
+        "file": "ch-romorantin-cmp-adolescent-2024.html",
         "keep_finess": True,
     },
 }
