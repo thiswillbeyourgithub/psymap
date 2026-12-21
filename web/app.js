@@ -312,8 +312,11 @@ function groupHtml(g) {
   const cpoa = g.status === "outside" ? cpoaHtml(idx.data, "Numéro hors des tranches du guide.") : "";
   // Issues of the communes of the shown rows (a street is in one commune,
   // or in a few for an arrondissement mismatch).
-  const issues = [...new Set(g.best.map((r) => idx.communes[r.commune].insee))].map((insee) => issuesAt({ insee })).join("");
-  return `<article class="card"><h2>${esc(streetLabel(g.label))}</h2>${STATUS[g.status]}${area}${issues}${best}${others}${cpoa}</article>`;
+  const communes = [...new Set(g.best.map((r) => r.commune))].map((ci) => idx.communes[ci]);
+  const issues = [...new Set(communes.map((c) => c.insee))].map((insee) => issuesAt({ insee })).join("");
+  // The commune or arrondissement next to the street name, as on the commune cards.
+  const where = [...new Set(communes.map((c) => c.name))].join(", ");
+  return `<article class="card"><h2>${esc(streetLabel(g.label))} <span class="cp">${esc(where)}</span></h2>${STATUS[g.status]}${area}${issues}${best}${others}${cpoa}</article>`;
 }
 
 /**
