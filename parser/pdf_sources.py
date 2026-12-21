@@ -473,6 +473,7 @@ being reviewed. Each one is parsed by its own module:
 - "montperrin-boetie": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "montperrin-gauguin": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "ch-arles-i11": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "chsm-nice-ou-consulter": transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -7868,6 +7869,21 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "934d3c46e8b88ab45ca64b93f07da043ccdcc43a2e028021d2297c81632aaf10",
         "file": "ch-arles-i11-2024.html",
+        "keep_finess": True,
+    },
+    # CHS Sainte-Marie Nice (AHSM) "Où consulter ?" page: lists the AHSM CMPs
+    # without sector codes. Cagnes-sur-Mer and Menton are single-sector communes,
+    # so their CMPs give 06G06 and 06G13 from the ANAP commune; the Nice CMPs
+    # (city split over six sectors) are left out. FINESS units kept (keep_finess).
+    "chsm-nice-ou-consulter": {
+        "name": "Page « Où consulter ? », site du CH Sainte-Marie Nice (AHSM), janvier 2026",
+        "title": "CH Sainte-Marie Nice, CMP Cagnes-sur-Mer",
+        "edition": "janvier 2026",
+        "url": "https://www.chsmnice.ahsm.fr/ou-consulter/",
+        "archive": "https://web.archive.org/web/20260115055607id_/https://www.chsmnice.ahsm.fr/ou-consulter/",
+        "pinned": "archive",
+        "sha256": "630650ce0a14f5470bf13ffacbda7c2a3e67f506997edb6511bb289f8bd220fd",
+        "file": "chsm-nice-ou-consulter-2026.html",
         "keep_finess": True,
     },
 }
