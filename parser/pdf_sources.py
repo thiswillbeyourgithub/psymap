@@ -474,6 +474,7 @@ being reviewed. Each one is parsed by its own module:
 - "montperrin-gauguin": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "ch-arles-i11": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "chsm-nice-ou-consulter": transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).
+- "ch-montfavet-offre-enfant": transcribed_cmps.py (Vaucluse, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -1489,7 +1490,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     # Vaucluse, CH de Montfavet. The page lists the CMPs by town and pôle,
     # with no sector: Carpentras is in 84G01, Orange in 84G02, Sorgues in
     # 84G03, L'Isle-sur-la-Sorgue in 84G05, Cavaillon and Apt in 84G06 on
-    # the ANAP map. The Avignon CMPs are left out (Avignon is split between
+    # the ANAP map, Bollène, Vaison-la-Romaine and Valréas in 84G07. The
+    # Avignon CMPs are left out (Avignon is split between
     # 84G03, 84G04 and 84G05).
     "ch-montfavet-offre-adulte": {
         "name": "Page « L'offre de soins adulte », site du CH de Montfavet, décembre 2026",
@@ -7884,6 +7886,22 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "630650ce0a14f5470bf13ffacbda7c2a3e67f506997edb6511bb289f8bd220fd",
         "file": "chsm-nice-ou-consulter-2026.html",
+        "keep_finess": True,
+    },
+    # CH de Montfavet child and adolescent offer page: CMP without sector code.
+    # Bollène, Carpentras, Orange, Sorgues, Valréas and Vaison-la-Romaine are in
+    # 84I01, Apt and Cavaillon in 84I02 on the ANAP map. The Avignon CMP (Joly
+    # Jean) is left out (Avignon is split between 84I01 and 84I02). FINESS units
+    # kept (keep_finess).
+    "ch-montfavet-offre-enfant": {
+        "name": "Page « L'offre de soins enfant et adolescent », site du CH de Montfavet, juillet 2026",
+        "title": "CH de Montfavet, CMP Enfants-Adolescents Carpentras",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-montfavet.fr/nos-activites/loffre-de-soins-enfant-et-adolescent/",
+        "archive": "https://web.archive.org/web/20260715105249id_/https://www.ch-montfavet.fr/nos-activites/loffre-de-soins-enfant-et-adolescent/",
+        "pinned": "archive",
+        "sha256": "8617c39a7c05f52beaf2b802fd712bda7988be82ead7879453b3709fef57d380",
+        "file": "ch-montfavet-offre-enfant-2026.html",
         "keep_finess": True,
     },
 }
