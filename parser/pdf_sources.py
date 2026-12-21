@@ -400,6 +400,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-site-annecy-le-vieux-74g01": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
 - "sante-fr-cmp-infanto-juvenile-cantepau-81i01": transcribed_cmps.py (Tarn, web page, keep_finess).
 - "sante-fr-cmp-lurcy-levis-03g07": transcribed_cmps.py (Allier, web page, keep_finess).
+- "ch-perrens-cmpea", "ch-cadillac-cmpea": transcribed_cmps.py (Gironde, web pages, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6947,6 +6948,30 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "592b8816b22d017d598e2d6ddadb169bbc92039cf64f61c09a2339cc9e39c2de",
         "file": "sante-fr-cmp-lurcy-levis-03g07-2026.html",
+        "keep_finess": True,
+    },
+    # Gironde child CMPs, hospital pages without sector code: each CMP goes to the
+    # sector of the FINESS CMPEA at the same address (keep_finess).
+    "ch-perrens-cmpea": {
+        "name": "Page « Centres Médico-Psychologiques de l'Enfant et Adolescent (CMPEA) », site du CH Charles Perrens, mai 2025",
+        "title": "CH Charles Perrens, CMPEA",
+        "edition": "mai 2025",
+        "url": "https://www.ch-perrens.fr/pedopsychiatrie/centres-medico-psychologiques-de-lenfant-et-adolescent-cmpea",
+        "archive": "https://web.archive.org/web/20260812054916id_/https://www.ch-perrens.fr/pedopsychiatrie/centres-medico-psychologiques-de-lenfant-et-adolescent-cmpea",
+        "pinned": "archive",
+        "sha256": "43edea4ed3b533b151e8735c6dfdd5523e5b6844629eab06de3250d42bba4b8d",
+        "file": "ch-perrens-cmpea-2026.html",
+        "keep_finess": True,
+    },
+    "ch-cadillac-cmpea": {
+        "name": "Page « Centres Médico-Psychologiques » de la petite enfance à l'adolescence, site du CH de Cadillac, 2025",
+        "title": "CH de Cadillac, CMP enfants et adolescents",
+        "edition": "2025",
+        "url": "https://www.ch-cadillac.fr/petite-enfance-et-adolescence/cmp",
+        "archive": "https://web.archive.org/web/20261219171125id_/https://www.ch-cadillac.fr/petite-enfance-et-adolescence/cmp",
+        "pinned": "archive",
+        "sha256": "bf1a03c2126d5ad7754be3d2ca8a6e507e79b8133d39ec8349ba5bfe5a4c2d16",
+        "file": "ch-cadillac-cmpea-2026.html",
         "keep_finess": True,
     },
 }
