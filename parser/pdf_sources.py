@@ -478,6 +478,15 @@ being reviewed. Each one is parsed by its own module:
 - "ch-narbonne-cmp-adultes": transcribed_cmps.py (Aude, web page, keep_finess).
 - "ch-narbonne-cmp-enfants": transcribed_cmps.py (Aude, web page, keep_finess).
 - "ch-narbonne-cmp-adolescents": transcribed_cmps.py (Aude, web page, keep_finess).
+- "chbd-cmp-chaigneau-gap": transcribed_cmps.py (Hautes-Alpes, web page, keep_finess).
+- "chbd-cmp-le-club-laragne": transcribed_cmps.py (Hautes-Alpes, web page, keep_finess).
+- "chbd-cmp-veynes": transcribed_cmps.py (Hautes-Alpes, web page, keep_finess).
+- "chbd-cmp-petit-nice-embrun": transcribed_cmps.py (Hautes-Alpes, web page, keep_finess).
+- "chbd-cmp-corto-maltese-gap": transcribed_cmps.py (Hautes-Alpes, web page.
+- "chbd-cmp-doucette-gap": transcribed_cmps.py (Hautes-Alpes, web page.
+- "chbd-cmp-les-isles-laragne": transcribed_cmps.py (Hautes-Alpes, web page.
+- "chbd-cmp-enfants-embrun": transcribed_cmps.py (Hautes-Alpes, web page.
+- "chbd-cmp-preambulle-briancon": transcribed_cmps.py (Hautes-Alpes, web page.
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -7943,6 +7952,105 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "f63d38a72f08f01e856f98efb92f3201e9e04423c99a0e61b720781e8e156e75",
         "file": "ch-narbonne-cmp-adolescents-2026.html",
         "keep_finess": True,
+    },
+    # CH Buëch-Durance (Laragne-Montéglin) unit pages. No sector code on the
+    # pages: Gap, Laragne, Veynes and Embrun are in 05G01 on the ANAP map, and
+    # 05I01 covers the whole department.
+    # Adult pages keep the other FINESS units (keep_finess); child pages do not,
+    # since FINESS lists the adult CMPs under 05I01 too.
+    "chbd-cmp-chaigneau-gap": {
+        "name": "Page « Centre de santé mentale Hélène Chaigneau » (unités de soins), CH Buëch-Durance, juin 2024",
+        "title": "CH Buëch-Durance, Centre de santé mentale Hélène Chaigneau",
+        "edition": "juin 2024",
+        "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-sante-mentale-helene-chaigneau",
+        "archive": "https://web.archive.org/web/20240612152910id_/https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-sante-mentale-helene-chaigneau",
+        "pinned": "archive",
+        "sha256": "41198f73d11dfbb4c6f8da31c744132eac0f4b7ea2ced955e8081a8d2a14592b",
+        "file": "chbd-cmp-chaigneau-gap-2024.html",
+        "keep_finess": True,
+    },
+    "chbd-cmp-le-club-laragne": {
+        "name": "Page « CMP Le Club » (unités de soins), CH Buëch-Durance, juin 2023",
+        "title": "CH Buëch-Durance, CMP Le Club",
+        "edition": "juin 2023",
+        "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/club-laragne",
+        "archive": "https://web.archive.org/web/20230606064748id_/https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/club-laragne",
+        "pinned": "archive",
+        "sha256": "2c2977560e945c3f60b2e7bab551496a14113988431b988dde4ec51d88dd1b6b",
+        "file": "chbd-cmp-le-club-laragne-2023.html",
+        "keep_finess": True,
+    },
+    "chbd-cmp-veynes": {
+        "name": "Page « CMP de Veynes » (unités de soins), CH Buëch-Durance, septembre 2023",
+        "title": "CH Buëch-Durance, CMP de Veynes",
+        "edition": "septembre 2023",
+        "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-medico-psychologie-centre-accueil-therapeutique-temps-partiel",
+        "archive": "https://web.archive.org/web/20230923233247id_/https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-medico-psychologie-centre-accueil-therapeutique-temps-partiel",
+        "pinned": "archive",
+        "sha256": "7323a8ade4ef66fb070651864a276828fb6aeb212c7ddc2ae421f86e52621565",
+        "file": "chbd-cmp-veynes-2023.html",
+        "keep_finess": True,
+    },
+    "chbd-cmp-petit-nice-embrun": {
+        "name": "Page « CMP Petit Nice » (unités de soins), CH Buëch-Durance, septembre 2023",
+        "title": "CH Buëch-Durance, CMP Petit Nice",
+        "edition": "septembre 2023",
+        "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-medico-psychologique-cmp-petit-nice-psychiatrie-liaison-centre",
+        "archive": "https://web.archive.org/web/20230923232721id_/https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-medico-psychologique-cmp-petit-nice-psychiatrie-liaison-centre",
+        "pinned": "archive",
+        "sha256": "c37709570c81910fb85e7845797fcaa7e4f10d0388bd57403812b88768a3d0da",
+        "file": "chbd-cmp-petit-nice-embrun-2023.html",
+        "keep_finess": True,
+    },
+    "chbd-cmp-corto-maltese-gap": {
+        "name": "Page « CMP Corto Maltèse » (unités de soins), CH Buëch-Durance, septembre 2023",
+        "title": "CH Buëch-Durance, CMP Corto Maltèse",
+        "edition": "septembre 2023",
+        "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-infanto-juvenile/corto-maltese-gap",
+        "archive": "https://web.archive.org/web/20230924013954id_/https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-infanto-juvenile/corto-maltese-gap",
+        "pinned": "archive",
+        "sha256": "422f2b9d6ffe92549b8cbfaec66559e6f64ed33aca1208a79bea64887fa3d986",
+        "file": "chbd-cmp-corto-maltese-gap-2023.html",
+    },
+    "chbd-cmp-doucette-gap": {
+        "name": "Page « Unité pour adolescents La Doucette » (unités de soins), CH Buëch-Durance, juillet 2024",
+        "title": "CH Buëch-Durance, Unité pour adolescents La Doucette",
+        "edition": "juillet 2024",
+        "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-infanto-juvenile/doucette-gap",
+        "archive": "https://web.archive.org/web/20240720224151id_/https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-infanto-juvenile/doucette-gap",
+        "pinned": "archive",
+        "sha256": "cffa889a1e3bc923cb600b61ffa701a07a6ae1a649d8f84429f46af00453ec05",
+        "file": "chbd-cmp-doucette-gap-2024.html",
+    },
+    "chbd-cmp-les-isles-laragne": {
+        "name": "Page « CMP Les Isles » (unités de soins), CH Buëch-Durance, juillet 2024",
+        "title": "CH Buëch-Durance, CMP Les Isles",
+        "edition": "juillet 2024",
+        "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-infanto-juvenile/isles-laragne",
+        "archive": "https://web.archive.org/web/20240720225028id_/https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-infanto-juvenile/isles-laragne",
+        "pinned": "archive",
+        "sha256": "e208cf7cbcb42c02b8fef9acdc4298b2f8724d7c8628fd0a9e8635afdb9416cf",
+        "file": "chbd-cmp-les-isles-laragne-2024.html",
+    },
+    "chbd-cmp-enfants-embrun": {
+        "name": "Page « CMP et CATTP enfants d'Embrun » (unités de soins), CH Buëch-Durance, juin 2023",
+        "title": "CH Buëch-Durance, CMP et CATTP enfants d'Embrun",
+        "edition": "juin 2023",
+        "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-infanto-juvenile/unite-soins-embrun",
+        "archive": "https://web.archive.org/web/20230606053640id_/https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-infanto-juvenile/unite-soins-embrun",
+        "pinned": "archive",
+        "sha256": "da12d550cae0f92c99ee9cb8ff025b355c04e023a8665e31bfef53be40f771c4",
+        "file": "chbd-cmp-enfants-embrun-2023.html",
+    },
+    "chbd-cmp-preambulle-briancon": {
+        "name": "Page « CMP Préambulle » (unités de soins), CH Buëch-Durance, février 2025",
+        "title": "CH Buëch-Durance, CMP Préambulle",
+        "edition": "février 2025",
+        "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-infanto-juvenile/preambulle-funambulle-briancon",
+        "archive": "https://web.archive.org/web/20250212175340id_/https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-infanto-juvenile/preambulle-funambulle-briancon",
+        "pinned": "archive",
+        "sha256": "918bd6111a052d91e702face8d0f975cfd62eb04d303a1bf5919e250913ee5e8",
+        "file": "chbd-cmp-preambulle-briancon-2025.html",
     },
 }
 

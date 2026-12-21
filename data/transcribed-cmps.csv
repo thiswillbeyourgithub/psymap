@@ -1297,3 +1297,12 @@ ch-narbonne-cmp-enfants,0,11I02,CMP Brossolette (Dispositif de soins pour enfant
 ch-narbonne-cmp-adolescents,0,11I02,CMP Dunant (Dispositif de soins pour adolescents),"12, rue Henri Dunant à Narbonne",04 68 70 12 05,"Secteur ANAP de la commune, la page ne donne pas de code."
 ch-narbonne-cmp-adultes,0,11G05,CMP de Port-la-Nouvelle,"150 rue Frédéric de Girard à Port-la-Nouvelle",04 68 42 66 20,La page ne donne que le téléphone de rendez-vous du secteur.
 ch-narbonne-cmp-enfants,0,11I02,Antenne de Lézignan,"Antenne de Lézignan 3 Cité Jean Moulin",04 68 27 13 02,"Secteur ANAP de la commune, la page ne donne pas de code."
+chbd-cmp-chaigneau-gap,0,05G01,Centre de santé mentale Hélène Chaigneau,"33 Avenue Commandant Dumont, 05000 Gap",04 92 51 80 93,"Secteur ANAP de la commune, la page ne donne pas de code."
+chbd-cmp-le-club-laragne,0,05G01,CMP Le Club,"15 Avenue Arthur Audibert, 05300 Laragne",04 92 65 10 08,"Secteur ANAP de la commune, la page ne donne pas de code."
+chbd-cmp-veynes,0,05G01,CMP de Veynes,"7 rue de la Tuilerie, 05400 Veynes",04 92 20 14 29,"Secteur ANAP de la commune, la page ne donne pas de code."
+chbd-cmp-petit-nice-embrun,0,05G01,CMP Petit Nice,"58 Rue de la Liberté, 05200 Embrun",04 92 43 51 38,"Secteur ANAP de la commune, la page ne donne pas de code."
+chbd-cmp-corto-maltese-gap,0,05I01,CMP Corto Maltèse,"Avenue Emile Didier, 05000 Gap",04 92 52 52 70,"Secteur ANAP de la commune, la page ne donne pas de code."
+chbd-cmp-doucette-gap,0,05I01,Unité pour adolescents La Doucette,"1 bis rue Carnot, 05000 Gap",04 92 52 52 70,"Secteur ANAP de la commune, la page ne donne pas de code."
+chbd-cmp-les-isles-laragne,0,05I01,CMP Les Isles,"Immeuble Guerin, 11 rue Moulin, 05300 Laragne",04 92 65 29 96,"Secteur ANAP de la commune, la page ne donne pas de code."
+chbd-cmp-enfants-embrun,0,05I01,CMP et CATTP enfants d'Embrun,"8 rue Pierre et Marie Curie, 05200 Embrun",04 92 52 52 70,"Secteur ANAP de la commune, la page ne donne pas de code."
+chbd-cmp-preambulle-briancon,0,05I01,CMP Préambulle,"13A Avenue Adrien Daurelle, 05100 Briançon",04 92 20 32 80,"Secteur ANAP de la commune, la page ne donne pas de code."
