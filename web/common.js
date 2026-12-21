@@ -727,13 +727,16 @@ export function cpoaHtml(data, reason) {
  * printed several times (key "k", see parser/identity.py and search.js
  * structureId), null for a structure printed once.
  * `web` is the website of the structure (data/websites.csv), "" if none.
+ * `src` is the key in data.guides of a structure's own source when it is
+ * not the sector's (key "g", build_data.append_structures: the Santé.fr
+ * fiche of a CMP after the older guide of its sector), "" otherwise.
  * @returns {{name: string, site: string|null, addr: string, phones: string[],
  *   fax: string[], emails: string[], note: string, aliases: string[],
- *   group: number|null, web: string}}
+ *   group: number|null, web: string, src: string}}
  * @example structure(data.sectors["75G16"], 0)
  *   // {name: "CMP Javel", site: "CMP Centre Eugène Millon",
  *   //  addr: "3-5, rue Eugène Millon, 75015 Paris", phones: ["01 45 65 61 11"],
- *   //  fax: [], emails: [], note: "", aliases: [], group: null, web: ""}
+ *   //  fax: [], emails: [], note: "", aliases: [], group: null, web: "", src: ""}
  */
 export function structure(sector, i) {
   const x = sector.st[i];
@@ -748,6 +751,7 @@ export function structure(sector, i) {
     aliases: x.al || [],
     group: x.k ?? null,
     web: x.w || "",
+    src: x.g || "",
   };
 }
 

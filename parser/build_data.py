@@ -216,7 +216,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.242.0"
+__version__ = "0.243.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1407,6 +1407,41 @@ def add_cmps(
     return cmp_gaps(key=key, guides=guides, sectors=sectors, without=without, orphans=orphans)
 
 
+def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "") -> None:
+    """
+    Add CMPs after the structures a sector already has, skipping those that
+    are already listed (finess_parser.same_structure). Used for the FINESS
+    units kept after a one-CMP page ("keep_finess") and for the documents
+    that complete an older source rather than replace it ("append", the
+    Santé.fr fiches of the Toulouse CMPs after the 2018 Marchant leaflet).
+    The sector keeps its "g" and "page"; each added structure cites `key`
+    in its own "g" (web/common.js structure) when given.
+
+    Parameters
+    ----------
+    sectors : dict[str, dict]
+        Sector entries, completed in place.
+    cmps : list[Cmp]
+        CMPs to add, each to the sector of its code.
+    key : str
+        Key in pdf_sources.PDF_SOURCES of their document, "" to cite none.
+
+    Examples
+    --------
+    >>> sectors = {"31G01": {"st": [{"n": "CMP Villa Albert", "a": "236 Route de Seysses, 31100 Toulouse", "p": []}]}}
+    >>> append_structures(sectors, [
+    ...     Cmp(code="31G01", name="CMP Villa Albert", address="236 Route de Seysses, 31100 Toulouse", phones=[], page=0),
+    ...     Cmp(code="31G01", name="CMP de Muret", address="95 Rue de Louge, 31600 Muret", phones=[], page=0),
+    ... ], key="sante-fr-cmp-adulte-muret-31g01")
+    >>> [(s["n"], s.get("g")) for s in sectors["31G01"]["st"]]
+    [('CMP Villa Albert', None), ('CMP de Muret', 'sante-fr-cmp-adulte-muret-31g01')]
+    """
+    for cmp in cmps:
+        st = sectors[cmp.code]["st"]
+        if not any(same_structure(cmp, Cmp(code=cmp.code, name=s["n"], address=s["a"], phones=[], page=0)) for s in st):
+            st += [{**s, **({"g": key} if key else {})} for s in cmp_structures([cmp])]
+
+
 def record_source(record: dict) -> str:
     """
     Key in "guides" of the source a record cites, the way the app reads it
@@ -1552,8 +1587,14 @@ def build() -> None:
     # The CMPs transcribed by hand (transcribed_cmps.py): only the sectors a
     # document lists are its targets, the others of the department
     # keep FINESS (EPSAN: 67G01-67G08, not the HUS and Erstein sectors).
+    # A document marked "append" (pdf_sources.py) completes the structures
+    # of an older source instead: the sector keeps citing that one first.
     for key, cmps in read_transcribed_cmps().items():
         listed = {c.code for c in cmps} & france_codes
+        if PDF_SOURCES[key].get("append"):
+            guides[key] = guide_entry(key)
+            append_structures(sectors, [c for c in cmps if c.code in listed], key)
+            continue
         issues += add_cmps(
             sectors=sectors,
             codes=listed,
@@ -1581,10 +1622,7 @@ def build() -> None:
     # The sectors whose source gives one structure only ("keep_finess", a
     # Santé.fr page of one CMP) keep their other FINESS units after it.
     kept = {c for c in france_codes if PDF_SOURCES.get(sectors[c]["g"], {}).get("keep_finess")}
-    for cmp in attach_finess(finess_rows, table.entries, kept):
-        st = sectors[cmp.code]["st"]
-        if not any(same_structure(cmp, Cmp(code=cmp.code, name=s["n"], address=s["a"], phones=[], page=0)) for s in st):
-            st += cmp_structures([cmp])
+    append_structures(sectors, attach_finess(finess_rows, table.entries, kept))
     # The communes of the departments with a better source whose ANAP rows
     # disagree with it (a few dozen in the Yvelines, Essonne...).
     issues += anap_mismatches(
@@ -1659,6 +1697,8 @@ def build() -> None:
     local_guides = {record_source(r) for r in [*local_sectors.values(), *units, *cited] if r["d"] in local}
     france_sectors = {k: v for k, v in sectors.items() if k in france_codes}
     france_guides = {record_source(r) for r in [*france_sectors.values(), *cited] if r["d"] not in local}
+    # Plus the sources of single structures (append_structures).
+    france_guides |= {s["g"] for v in france_sectors.values() for s in v["st"] if "g" in s}
     # An issue goes to the file of its department, with the sources it cites
     # (an IDF commune may cite the ANAP map, which data.jsonl lacks otherwise).
     local_issues = [i for i in issues if i["d"] in local]

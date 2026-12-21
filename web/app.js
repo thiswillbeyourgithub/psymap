@@ -147,7 +147,7 @@ function structureLi(code, x, extra = "") {
   const on = selected.has(key);
   return `<li class="stl${on ? " sel" : ""}" data-key="${esc(key)}">
     <input type="checkbox" class="pick" data-pick${on ? " checked" : ""} aria-label="Ajouter à la page à imprimer" title="Ajouter à la page à imprimer">
-    <div class="stb"><span class="sn">${esc(x.name)}</span>${x.site ? `<span class="sa">${esc(x.site)}</span>` : ""}${x.addr ? `<span class="sa">${esc(x.addr)}</span>` : ""}${x.phones.map(tel).join(" ")}${extrasHtml(x)}${extra}</div>
+    <div class="stb"><span class="sn">${esc(x.name)}</span>${x.site ? `<span class="sa">${esc(x.site)}</span>` : ""}${x.addr ? `<span class="sa">${esc(x.addr)}</span>` : ""}${x.phones.map(tel).join(" ")}${extrasHtml(x)}${x.src ? srcLink(x.src, 0, "Fiche de la structure") : ""}${extra}</div>
     <button type="button" class="icon-btn" data-print aria-label="Page à imprimer pour le patient" title="Page à imprimer pour le patient (Maj+clic : ajouter à la sélection)">${PRINTER_SVG}</button>
   </li>`;
 }

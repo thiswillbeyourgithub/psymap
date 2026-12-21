@@ -549,6 +549,10 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-sarthe-cmp-oyon-le-mans", "epsm-sarthe-cmp-james-pradier-le-mans", "epsm-sarthe-cmp-helene-chaigneau-le-mans": transcribed_cmps.py (Sarthe, web pages, keep_finess).
 - "sante-fr-cmp-le-parc-secteur-13g16": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "sante-fr-cmp-infanto-juvenile-fleurance-32i01": transcribed_cmps.py (Gers, web page, keep_finess).
+- "sante-fr-cmp-adulte-muret-31g01": transcribed_cmps.py (Haute-Garonne, web page, append).
+- "sante-fr-cmp-adulte-carbonne-31g02": transcribed_cmps.py (Haute-Garonne, web page, append).
+- "sante-fr-cmp-adulte-nailloux-31g04": transcribed_cmps.py (Haute-Garonne, web page, append).
+- "sante-fr-cmp-adulte-colomiers-31g06": transcribed_cmps.py (Haute-Garonne, web page, append).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -563,6 +567,11 @@ A web page giving only one structure of a sector its FINESS units list too
 (a Santé.fr page of one CMP) has "keep_finess": True: the build keeps the
 other FINESS units of the sector after it (build_data.py,
 finess_parser.same_structure).
+
+A web page that completes an older source of its sectors rather than
+replacing it has "append": True: its CMPs come after those of the older
+source, which the sector keeps citing (build_data.append_structures; the
+Santé.fr fiches of the Toulouse CMPs after the 2018 Marchant leaflet).
 """
 
 from __future__ import annotations
@@ -8876,6 +8885,53 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "373d0bf5ac7e2b28848689c02e21e1663bd6e56443f1e3b570278885e1cde235",
         "file": "sante-fr-cmp-infanto-juvenile-fleurance-32i01-2026.html",
         "keep_finess": True,
+    },
+    # Santé.fr (ROR) pages of the CH Gérard Marchant CMPs outside Toulouse, with the
+    # sector code in their title: they come after the Toulouse CMP of the 2018
+    # leaflet, which the sector keeps citing (append). First phone of each page.
+    "sante-fr-cmp-adulte-muret-31g01": {
+        "name": "Fiche « CMP adulte de Muret » (31G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte de Muret (31G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/muret/ch-marchant-psychiatrie-adulte-cmp-cattp-muret/cmp-adulte-muret-31g01",
+        "archive": "https://web.archive.org/web/20261221095609id_/https://www.sante.fr/centre-medico-psychologique-cmp/muret/ch-marchant-psychiatrie-adulte-cmp-cattp-muret/cmp-adulte-muret-31g01",
+        "pinned": "archive",
+        "sha256": "8aea1a86dde26c1babd61b16c1d97491b2468e585a7dc07150c71eb4fd222cea",
+        "file": "sante-fr-cmp-adulte-muret-31g01-2026.html",
+        "append": True,
+    },
+    "sante-fr-cmp-adulte-carbonne-31g02": {
+        "name": "Fiche « CMP adulte de Carbonne » (31G02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte de Carbonne (31G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/carbonne/ch-marchant-psychiatrie-adulte-cmp-cattp-carbonne/cmp-adulte-carbonne-31g02",
+        "archive": "https://web.archive.org/web/20261221095454id_/https://www.sante.fr/centre-medico-psychologique-cmp/carbonne/ch-marchant-psychiatrie-adulte-cmp-cattp-carbonne/cmp-adulte-carbonne-31g02",
+        "pinned": "archive",
+        "sha256": "d4e3e5049253518830cf4c8109717d2c3dcd09152eae32f74a1d16bae1def271",
+        "file": "sante-fr-cmp-adulte-carbonne-31g02-2026.html",
+        "append": True,
+    },
+    "sante-fr-cmp-adulte-nailloux-31g04": {
+        "name": "Fiche « CMP adulte de Nailloux » (31G04), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte de Nailloux (31G04)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/nailloux/ch-marchant-psychiatrie-adulte-cmp-cattp-nailloux/cmp-adulte-nailloux-31g04",
+        "archive": "https://web.archive.org/web/20261221095647id_/https://www.sante.fr/centre-medico-psychologique-cmp/nailloux/ch-marchant-psychiatrie-adulte-cmp-cattp-nailloux/cmp-adulte-nailloux-31g04",
+        "pinned": "archive",
+        "sha256": "45668e3f14d34640555f40070521a816065d89d2bb985df6654f4a3fc0670d81",
+        "file": "sante-fr-cmp-adulte-nailloux-31g04-2026.html",
+        "append": True,
+    },
+    "sante-fr-cmp-adulte-colomiers-31g06": {
+        "name": "Fiche « CMP adulte de Colomiers » (31G06), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte de Colomiers (31G06)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/colomiers/ch-marchant-psychiatrie-adulte-cmp-cattp-colomiers/cmp-adulte-colomiers-31g06",
+        "archive": "https://web.archive.org/web/20261221095531id_/https://www.sante.fr/centre-medico-psychologique-cmp/colomiers/ch-marchant-psychiatrie-adulte-cmp-cattp-colomiers/cmp-adulte-colomiers-31g06",
+        "pinned": "archive",
+        "sha256": "acce6f04c6544addaac1a3474e61eabdaff78af76d5a5f170e9905a42bb0f722",
+        "file": "sante-fr-cmp-adulte-colomiers-31g06-2026.html",
+        "append": True,
     },
 }
 

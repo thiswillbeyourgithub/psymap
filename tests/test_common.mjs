@@ -38,6 +38,7 @@ test("structure of a site unit keeps the site name and address", () => {
     aliases: [],
     group: null,
     web: "",
+    src: "",
   });
 });
 
@@ -54,7 +55,14 @@ test("structure fills the optional fields omitted by data.jsonl", () => {
     aliases: [],
     group: null,
     web: "",
+    src: "",
   });
+});
+
+test("structure: src is the key g of a structure citing its own source", () => {
+  // build_data.append_structures: a Santé.fr fiche after the Marchant CMP.
+  const s = { st: [{ n: "CMP adulte de Muret", a: "95 Rue de Louge, 31600 Muret", p: [], g: "sante-fr-cmp-adulte-muret-31g01" }] };
+  assert.equal(structure(s, 0).src, "sante-fr-cmp-adulte-muret-31g01");
 });
 
 test("structure: group is the build key k of a structure printed several times", () => {
