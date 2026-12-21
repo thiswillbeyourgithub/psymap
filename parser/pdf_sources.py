@@ -489,6 +489,9 @@ being reviewed. Each one is parsed by its own module:
 - "chbd-cmp-preambulle-briancon": transcribed_cmps.py (Hautes-Alpes, web page.
 - "ch-beziers-pedopsychiatrie-anne-frank": transcribed_cmps.py (Hérault, web page, keep_finess).
 - "ch-beziers-cmp-bedarieux": transcribed_cmps.py (Hérault, web page, keep_finess).
+- "ch-pyrenees-orthez": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
+- "ch-pyrenees-mauleon": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
+- "ch-pyrenees-cmpea-nay": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8077,6 +8080,43 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "14d19377cef87f5f2b05ebe6e2a98ded4e3b2f7c3bdb90f165aff0094b3bcf07",
         "file": "ch-beziers-cmp-bedarieux-2026.html",
+        "keep_finess": True,
+    },
+    # CH des Pyrénées unit pages archived by Save Page Now: adult CMP of Orthez
+    # ("Secteur G02" in the hospital numbering, 64G01 on the ANAP map), adult CMP
+    # of Mauléon (64G05) and child CMP-HJ of Nay (64I02), sector from the ANAP
+    # commune. FINESS units kept (keep_finess).
+    "ch-pyrenees-orthez": {
+        "name": "Page « CMP-CATTP-HJ d'Orthez », site du CH des Pyrénées, décembre 2026",
+        "title": "CH des Pyrénées, CMP-CATTP-HJ d'Orthez",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-c-a-t-t-p-h-j-orthez/",
+        "archive": "https://web.archive.org/web/20261221112050id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-c-a-t-t-p-h-j-orthez/",
+        "pinned": "archive",
+        "sha256": "af6fa68751f3cbffaa0013e7770f8d5c9915cfc33a26cf0ba6834bd75ba23fc2",
+        "file": "ch-pyrenees-orthez-2026.html",
+        "keep_finess": True,
+    },
+    "ch-pyrenees-mauleon": {
+        "name": "Page « CMP de Mauléon », site du CH des Pyrénées, décembre 2026",
+        "title": "CH des Pyrénées, CMP de Mauléon",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-mauleon/",
+        "archive": "https://web.archive.org/web/20261221112129id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-mauleon/",
+        "pinned": "archive",
+        "sha256": "a2403694ea325137b755236da3f3365e31478c293335a0d6d8138689c36d34ed",
+        "file": "ch-pyrenees-mauleon-2026.html",
+        "keep_finess": True,
+    },
+    "ch-pyrenees-cmpea-nay": {
+        "name": "Page « CMPEA-HJ de Nay », site du CH des Pyrénées, décembre 2026",
+        "title": "CH des Pyrénées, CMPEA-HJ de Nay",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-h-j-nay/",
+        "archive": "https://web.archive.org/web/20261221112204id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-h-j-nay/",
+        "pinned": "archive",
+        "sha256": "52895e1dc3fb5c6f0de2ff53acd13e250116b08584c6c50bbb1737c53d80c61c",
+        "file": "ch-pyrenees-cmpea-nay-2026.html",
         "keep_finess": True,
     },
 }
