@@ -375,6 +375,9 @@ being reviewed. Each one is parsed by its own module:
 - "ch-brive-cmp-adultes": transcribed_cmps.py (Corrèze, Indre, web page).
 - "mdph36-cmp-departemental-pivot-chateauroux": transcribed_cmps.py (Corrèze, Indre, web page).
 - "ch-chateauroux-le-blanc-psychiatrie-infanto-juvenile": transcribed_cmps.py (Corrèze, Indre, web page).
+- "sante-fr-cmp-intersectoriel-aurillac": transcribed_cmps.py (Cantal, web page).
+- "ch-aurillac-cmp-intersecteur": transcribed_cmps.py (Cantal, web page).
+- "ch-aurillac-psychiatrie-enfant-adolescent": transcribed_cmps.py (Cantal, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6619,6 +6622,42 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "72caabdf7b1c0d757a017606cc24ee5bbad93c277497f1d1a543528a2965a98c",
         "file": "ch-chateauroux-le-blanc-psychiatrie-infanto-juvenile-2025.html",
+        "keep_finess": True,
+    },
+    # Cantal. Fiche Santé.fr du CMP intersectoriel d'Aurillac et pages du CH Henri Mondor
+    # (CMP adultes intersecteur, psychiatrie de l'enfant), sans code : secteur de la commune
+    # (carte ANAP). FINESS gardé à côté. Web pages.
+    "sante-fr-cmp-intersectoriel-aurillac": {
+        "name": "Santé.fr",
+        "title": "CMP intersectoriel Aurillac (15Z01)",
+        "edition": "avril 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/aurillac/ch-henri-mondor/cmp-intersectoriel-aurillac-15z01",
+        "archive": "https://web.archive.org/web/20260421200949id_/https://www.sante.fr/centre-hospitalier-ch/aurillac/ch-henri-mondor/cmp-intersectoriel-aurillac-15z01",
+        "pinned": "archive",
+        "sha256": "b128fa468f70f3b0f0cb59d30f9d13d2d62bacf57044e1bb9c4cdcfa5e9bfa14",
+        "file": "sante-fr-cmp-intersectoriel-aurillac-2026.html",
+        "keep_finess": True,
+    },
+    "ch-aurillac-cmp-intersecteur": {
+        "name": "CH Henri Mondor d'Aurillac",
+        "title": "Centres médico-psychologiques (CMPs) intersecteur",
+        "edition": "août 2026",
+        "url": "https://www.ch-aurillac.fr/service/centres-medico-psychologiques-cmps-intersecteur/",
+        "archive": "https://web.archive.org/web/20260809230250id_/https://www.ch-aurillac.fr/service/centres-medico-psychologiques-cmps-intersecteur/",
+        "pinned": "archive",
+        "sha256": "d97c5b001ac1e3f370ebb1485bbcfe0cf34d254be1d485c12bdfa930d935a9c2",
+        "file": "ch-aurillac-cmp-intersecteur-2026.html",
+        "keep_finess": True,
+    },
+    "ch-aurillac-psychiatrie-enfant-adolescent": {
+        "name": "CH Henri Mondor d'Aurillac",
+        "title": "Service de psychiatrie de l'enfant et de l'adolescent",
+        "edition": "août 2026",
+        "url": "https://www.ch-aurillac.fr/service/service-de-psychiatrie-de-lenfant-et-de-ladolescent/",
+        "archive": "https://web.archive.org/web/20260809035022id_/https://www.ch-aurillac.fr/service/service-de-psychiatrie-de-lenfant-et-de-ladolescent/",
+        "pinned": "archive",
+        "sha256": "5b4a2585adc15b3b39f56bbcad7f2a46d60230a55e5f8d8160a438ae987e6fe7",
+        "file": "ch-aurillac-psychiatrie-enfant-adolescent-2026.html",
         "keep_finess": True,
     },
 }
