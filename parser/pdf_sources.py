@@ -334,6 +334,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-loiret-filiere-ambulatoire", "epsm-loiret-pedopsychiatrie", "ch-montargis-services": transcribed_cmps.py (Loiret, web pages).
 - "fbs-manche-cmp-adultes", "fbs-manche-temps-partiel-adultes", "fbs-manche-cmp-enfants", "ch-estran-cmp-adultes-2023": transcribed_cmps.py (Manche, web pages and PDF).
 - "chu-tours-cmp-psychiatrie-b", "chu-tours-cmp-chinon", "chu-tours-cmp-chic", "chu-tours-cmp-clocheville", "chic-amboise-psychiatrie-adultes": transcribed_cmps.py (Indre-et-Loire, web pages).
+- "ptsm79-parcours-soin", "chnds-pedopsychiatrie": transcribed_cmps.py (Deux-Sèvres, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6086,6 +6087,31 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "216319f37ed1dc2efcafb4091123698a6750ee7e860b1a42611587faf22210d9",
         "file": "chu-tours-cmp-clocheville-2026.html",
         "keep_finess": True,
+    },
+    # Deux-Sèvres. Page « parcours de soin » du PTSM 79 (santementale79.fr), qui
+    # numérote les secteurs adultes 1 à 5 : 4 Thouarsais, 5 Bressuirais ; ailleurs
+    # code du secteur de la commune. Elle met Parthenay (CMP adulte et enfants du CH
+    # de Niort) en secteur 3, l'ANAP en 79G04 et 79I02 : non repris. Page
+    # pédopsychiatrie du CH Nord Deux-Sèvres pour l'UMPEA de Thouars. Web pages.
+    "ptsm79-parcours-soin": {
+        "name": "PTSM des Deux-Sèvres (santementale79.fr)",
+        "title": "Parcours de soin",
+        "edition": "juillet 2026",
+        "url": "https://santementale79.fr/parcours-soin/",
+        "archive": "https://web.archive.org/web/20260716071603id_/https://santementale79.fr/parcours-soin/",
+        "pinned": "archive",
+        "sha256": "b7c6a50419de4c64c56fb82c57ee07014b37d3c40bf9a4d01a860cf434c6b87f",
+        "file": "ptsm79-parcours-soin-2026.html",
+    },
+    "chnds-pedopsychiatrie": {
+        "name": "CH Nord Deux-Sèvres",
+        "title": "Pédopsychiatrie",
+        "edition": "février 2026",
+        "url": "https://www.chnds.fr/Pedo-psychiatrie/5/13/5",
+        "archive": "https://web.archive.org/web/20260210063441id_/https://www.chnds.fr/Pedo-psychiatrie/5/13/5",
+        "pinned": "archive",
+        "sha256": "33c5da165ad58f21d0bb88fd2867ec11096618fd4730ae4131ffac258fc53862",
+        "file": "chnds-pedopsychiatrie-2026.html",
     },
 }
 

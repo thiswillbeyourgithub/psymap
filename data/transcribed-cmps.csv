@@ -1004,3 +1004,13 @@ chic-amboise-psychiatrie-adultes,0,37G07,CMP de Neuvy-le-Roi,Mairie,02 47 23 32 
 chic-amboise-psychiatrie-adultes,0,37G07,CMP de Vouvray,18 rue des écoles – Bât « Val des fleurs »,02 47 23 32 35 / 02 47 23 32 36,"Page sans secteur ; code du secteur de la commune (carte ANAP). Téléphone : secrétariat du service de psychiatrie adulte du CHIC, la page n'en donne pas pour ce CMP."
 chu-tours-cmp-chic,0,37G07,CMP de Château-Renault,Rue de la Foulerie,02 47 23 32 35,Page sans secteur ; code du secteur de la commune (carte ANAP).
 chu-tours-cmp-clocheville,0,37I02,CMP pédiatrique de l'hôpital Clocheville,Hôpital Clocheville 49 Bd Béranger,02 47 47 47 53,Intersecteur II de la page. Second site à l'hôpital Bretonneau (bât. B16) ; second numéro mal écrit sur la page.
+ptsm79-parcours-soin,0,79G01,CMP La Clémentine,3 impasse de la Recouvrance - 79000 Niort,05 49 78 26 99,Niort est partagée entre trois secteurs : code de l'unité FINESS « CATTP la Clementine - 79g01 ». La page du CMP sur le site du CH de Niort et FINESS donnent le 40 avenue Charles-de-Gaulle.
+ptsm79-parcours-soin,0,79G02,CMP - CATTP de Chef-Boutonne,"29, rue des Seillons - 79110 Chef-Boutonne",05 49 29 60 96,Code du secteur de la commune (carte ANAP).
+ptsm79-parcours-soin,0,79G02,CMP - CATTP de Melle,"5 ter, rue St Pierre - 79500 Melle",05 49 29 02 47 / 05 49 27 56 39,Code du secteur de la commune (carte ANAP). La page du CMP sur le site du CH de Niort donne le 05 49 27 08 29.
+ptsm79-parcours-soin,0,79G04,"CMP, HJ, CATTP de Thouars",24 Boulevard Raymond Vouhé - 79100 Thouars,05 49 67 25 70,Secteur 4 (Thouarsais) de la page.
+ptsm79-parcours-soin,0,79G05,CMP de Bressuire,71 rue de Malabry - 79300 Bressuire,05 49 74 06 68,Secteur 5 (Bressuirais) de la page.
+ptsm79-parcours-soin,0,79I01,CMP enfants et adolescents de Melle,"8, rue Eloi Ricard - 79500 Melle",05 49 78 38 10,CMP enfants et adolescents du Sud Deux-Sèvres ; code du secteur de la commune (carte ANAP).
+ptsm79-parcours-soin,0,79I01,CMP enfants (6 à 11 ans) de Niort,Rue de Goise - 79000 Niort,05 49 78 38 10,CMP enfants et adolescents du Sud Deux-Sèvres ; code du secteur de la commune (carte ANAP). Le site du CH de Niort donne le 2 rue de Romagné.
+ptsm79-parcours-soin,0,79I01,CMP adolescents de Niort,"40, avenue Charles-de-Gaulle 79000 Niort",05 49 78 38 26 / 05 49 78 38 27,CMP enfants et adolescents du Sud Deux-Sèvres ; code du secteur de la commune (carte ANAP).
+ptsm79-parcours-soin,0,79I02,UMPEA Bressuire,7 rue Jean Mermoz 79300 Bressuire,05 49 65 07 81,Code du secteur de la commune (carte ANAP).
+chnds-pedopsychiatrie,0,79I02,UMPEA Thouars,70 rue Voltaire 79100 THOUARS,05 49 68 01 56,Code du secteur de la commune (carte ANAP). Second site au 95 rue Camille Pelletan.
