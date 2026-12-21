@@ -537,6 +537,12 @@ being reviewed. Each one is parsed by its own module:
 - "fhf-ch-st-nazaire-cmp-enfants-saint-nazaire": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
 - "fhf-ch-valvert-cmp-aubagne": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "fhf-ch-valvert-cmp-enfants-la-ciotat": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "fhf-ch-martigues-cmp-marignane": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "fhf-ch-martigues-cmp-martigues-ziem": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "fhf-ch-martigues-cmp-istres": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "fhf-ch-martigues-cmp-fos": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "fhf-ch-martigues-cmp-port-de-bouc": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "fhf-ch-martigues-cmp-port-saint-louis": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8690,6 +8696,76 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "7561927d24df3d2d53ceaa76e71876b533961a6baebe579e91db1dbc6095b378",
         "file": "fhf-ch-valvert-cmp-enfants-la-ciotat-2026.html",
+        "keep_finess": True,
+    },
+    # Annuaire des établissements of the Fédération hospitalière de France (fiches updated
+    # December 2026), CH de Martigues CMPs, archived by Save Page Now. The fiches do not say
+    # adults or children: each CMP goes to the ANAP adult sector of its commune and to 13I10,
+    # like FINESS. FINESS units kept (keep_finess).
+    "fhf-ch-martigues-cmp-marignane": {
+        "name": "Fiche « CMP de Marignane » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP de Marignane",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure299-establishment422",
+        "archive": "https://web.archive.org/web/20261221121814id_/https://etablissements.fhf.fr/annuaire/establishment/structure299-establishment422",
+        "pinned": "archive",
+        "sha256": "bcf71699ef6253b6dd05fd3611338452a1295315a3bf0d3f72a74add83e019be",
+        "file": "fhf-ch-martigues-cmp-marignane-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-martigues-cmp-martigues-ziem": {
+        "name": "Fiche « CMP Ziem de Martigues » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP Ziem de Martigues",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure299-establishment426",
+        "archive": "https://web.archive.org/web/20261221121837id_/https://etablissements.fhf.fr/annuaire/establishment/structure299-establishment426",
+        "pinned": "archive",
+        "sha256": "c03f18a9ff68c20e2e5d2f7de6107ca1976b78a822d241b7b9f8f688b2fb3e70",
+        "file": "fhf-ch-martigues-cmp-martigues-ziem-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-martigues-cmp-istres": {
+        "name": "Fiche « CMP Les Heures Claires d'Istres » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP Les Heures Claires d'Istres",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure299-establishment421",
+        "archive": "https://web.archive.org/web/20261221121741id_/https://etablissements.fhf.fr/annuaire/establishment/structure299-establishment421",
+        "pinned": "archive",
+        "sha256": "789da59b966e74b01a900e5ee90f486a80dc98753a52b35cf1583fee4f85ef5d",
+        "file": "fhf-ch-martigues-cmp-istres-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-martigues-cmp-fos": {
+        "name": "Fiche « CMP de Fos-sur-Mer » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP de Fos-sur-Mer",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure299-establishment420",
+        "archive": "https://web.archive.org/web/20261221121715id_/https://etablissements.fhf.fr/annuaire/establishment/structure299-establishment420",
+        "pinned": "archive",
+        "sha256": "21786fcfa42003caf3668ebde07ae8a90868b4d0042f1a25a43b17774fa278b8",
+        "file": "fhf-ch-martigues-cmp-fos-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-martigues-cmp-port-de-bouc": {
+        "name": "Fiche « CMP de Port-de-Bouc » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP de Port-de-Bouc",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure299-establishment428",
+        "archive": "https://web.archive.org/web/20261221121903id_/https://etablissements.fhf.fr/annuaire/establishment/structure299-establishment428",
+        "pinned": "archive",
+        "sha256": "b1b53d6efe50f597380e27264d5a5ee4698d6e2572ac798a2eefa84ea7e04170",
+        "file": "fhf-ch-martigues-cmp-port-de-bouc-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-martigues-cmp-port-saint-louis": {
+        "name": "Fiche « CMP de Port-Saint-Louis-du-Rhône » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP de Port-Saint-Louis-du-Rhône",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure299-establishment8117",
+        "archive": "https://web.archive.org/web/20261221121927id_/https://etablissements.fhf.fr/annuaire/establishment/structure299-establishment8117",
+        "pinned": "archive",
+        "sha256": "b9d815d5bcd4d5b30d2833906799ddd490c9f2936fe0c628eea1bc192cfb9937",
+        "file": "fhf-ch-martigues-cmp-port-saint-louis-2026.html",
         "keep_finess": True,
     },
 }
