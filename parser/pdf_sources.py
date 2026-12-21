@@ -335,6 +335,7 @@ being reviewed. Each one is parsed by its own module:
 - "fbs-manche-cmp-adultes", "fbs-manche-temps-partiel-adultes", "fbs-manche-cmp-enfants", "ch-estran-cmp-adultes-2023": transcribed_cmps.py (Manche, web pages and PDF).
 - "chu-tours-cmp-psychiatrie-b", "chu-tours-cmp-chinon", "chu-tours-cmp-chic", "chu-tours-cmp-clocheville", "chic-amboise-psychiatrie-adultes": transcribed_cmps.py (Indre-et-Loire, web pages).
 - "ptsm79-parcours-soin", "chnds-pedopsychiatrie": transcribed_cmps.py (Deux-Sèvres, web pages).
+- "chsm-clermont-ou-consulter": transcribed_cmps.py (Puy-de-Dôme, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6112,6 +6113,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "33c5da165ad58f21d0bb88fd2867ec11096618fd4730ae4131ffac258fc53862",
         "file": "chnds-pedopsychiatrie-2026.html",
+    },
+    # Puy-de-Dôme, CH Sainte-Marie de Clermont-Ferrand, page « où consulter »,
+    # sans code de secteur. Seuls les CMP hors de Clermont-Ferrand (ville partagée
+    # entre cinq secteurs) sont repris, avec le code du secteur de leur commune :
+    # Youx (63G03), Riom (63G05, 63I02), Issoire (63G06), Saint-Éloy (63I02). Web page.
+    "chsm-clermont-ou-consulter": {
+        "name": "CH Sainte-Marie de Clermont-Ferrand",
+        "title": "Où consulter ?",
+        "edition": "janvier 2026",
+        "url": "https://www.chsmclermontferrand.ahsm.fr/ou-consulter/",
+        "archive": "https://web.archive.org/web/20260105211939id_/https://www.chsmclermontferrand.ahsm.fr/ou-consulter/",
+        "pinned": "archive",
+        "sha256": "9ce430159caac6d87ef99e55ef1f9c8531c322507894c999d184cd518fd6daf6",
+        "file": "chsm-clermont-ou-consulter-2026.html",
     },
 }
 
