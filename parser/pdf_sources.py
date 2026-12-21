@@ -331,6 +331,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-gdaumezon-pole-44g06", "-44g07", "-44g08": transcribed_cmps.py (Loire-Atlantique, web pages).
 - "epsm-caen-annuaire-structures", "epsm-caen-pole-pedopsychiatrie": transcribed_cmps.py (Calvados, web pages).
 - "bon-sauveur-alby-*", "ch-lavaur-*": transcribed_cmps.py (Tarn, web pages, one per CMP).
+- "epsm-loiret-filiere-ambulatoire", "epsm-loiret-pedopsychiatrie", "ch-montargis-services": transcribed_cmps.py (Loiret, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -5944,6 +5945,39 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "47e7533d252264ad3e7e3cbf7c8d50b48f5ad2e7934434e2a49468db3014e81b",
         "file": "ch-lavaur-cmp-enfants-mazamet-2024.html",
+    },
+    # Loiret. EPSM du Loiret (pages des filières adulte et enfant, CMP sans
+    # secteur) et CH de l'agglomération montargoise : code du secteur de la
+    # commune ; les CMP d'Orléans (ville partagée) ne sont pas repris. Web pages.
+    "epsm-loiret-filiere-ambulatoire": {
+        "name": "EPSM du Loiret",
+        "title": "Filière ambulatoire (psychiatrie de l'adulte)",
+        "edition": "juin 2026",
+        "url": "https://www.epsm-loiret.fr/nos-activites/psychiatrie-de-ladulte/filiere-ambulatoire/",
+        "archive": "https://web.archive.org/web/20260616221347id_/https://www.epsm-loiret.fr/nos-activites/psychiatrie-de-ladulte/filiere-ambulatoire/",
+        "pinned": "archive",
+        "sha256": "0ad71920518325434b32e7a6ee67a2ffc0f765ccd4b0a541b85eaebe57619535",
+        "file": "epsm-loiret-filiere-ambulatoire-2026.html",
+    },
+    "epsm-loiret-pedopsychiatrie": {
+        "name": "EPSM du Loiret",
+        "title": "Psychiatrie de l'enfant et de l'adolescent",
+        "edition": "décembre 2026",
+        "url": "https://www.epsm-loiret.fr/nos-activites/psychiatrie-de-lenfant-et-de-ladolescent/",
+        "archive": "https://web.archive.org/web/20261215181445id_/https://www.epsm-loiret.fr/nos-activites/psychiatrie-de-lenfant-et-de-ladolescent/",
+        "pinned": "archive",
+        "sha256": "ffcdc3389f40a45e49d34dc60de1f5dd1958c381f63d5e3f4608f6237090ccf6",
+        "file": "epsm-loiret-pedopsychiatrie-2026.html",
+    },
+    "ch-montargis-services": {
+        "name": "CH de l'agglomération montargoise",
+        "title": "Services par ordre alphabétique",
+        "edition": "février 2025",
+        "url": "https://www.ch-montargis.fr/services/services-par-ordre-alphabetique",
+        "archive": "https://web.archive.org/web/20250208181555id_/https://www.ch-montargis.fr/services/services-par-ordre-alphabetique",
+        "pinned": "archive",
+        "sha256": "c505f488d3d062953b1843a241e8c6c2be12ddf3a0d7916425bff043dec15ef0",
+        "file": "ch-montargis-services-2025.html",
     },
 }
 
