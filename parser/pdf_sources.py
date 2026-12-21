@@ -442,6 +442,17 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-metz-jury-pedopsychiatrie": transcribed_cmps.py (Moselle, web page, keep_finess).
 - "lorquin-cmp-enfants-dieuze": transcribed_cmps.py (Moselle, web page, keep_finess).
 - "chr-metz-thionville-cmpi": transcribed_cmps.py (Moselle, web page, keep_finess).
+- "rouvray-cmp-carnot-elbeuf": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
+- "rouvray-cmp-neufchatel-adultes": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
+- "rouvray-cmp-maromme": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
+- "rouvray-cmp-elbeuf-enfants": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
+- "rouvray-cmp-oissel-enfants": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
+- "rouvray-cmp-charles-perrault": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
+- "rouvray-cmp-mosaique": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
+- "rouvray-cmp-montville-enfants": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
+- "rouvray-cmp-saint-saens-enfants": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
+- "rouvray-cmp-neufchatel-enfants": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
+- "rouvray-cmp-plateau-enfants": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -7482,6 +7493,132 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "b0cb6ffd103a309330606988d030b059e51277f3c5656b3b204c7cd53d7c1c90",
         "file": "chr-metz-thionville-cmpi-2026.html",
+        "keep_finess": True,
+    },
+    # CH du Rouvray unit pages (2023-2025): pages that name the service
+    # (« Service de psychiatrie G08 ») give the sector, the CH's numbering
+    # matching the ANAP map for these units; the others take the ANAP sector of
+    # their commune. The other FINESS units of the sector stay listed
+    # (keep_finess).
+    "rouvray-cmp-carnot-elbeuf": {
+        "name": "Page « CMP Centre de soins Carnot (Elbeuf) », CH du Rouvray, décembre 2025",
+        "title": "CH du Rouvray, CMP Centre de soins Carnot (Elbeuf)",
+        "edition": "décembre 2025",
+        "url": "https://www.ch-lerouvray.fr/centre-medico-psychologique-centre-de-soins-carnot-pour-adultes",
+        "archive": "https://web.archive.org/web/20251204164915id_/https://www.ch-lerouvray.fr/centre-medico-psychologique-centre-de-soins-carnot-pour-adultes",
+        "pinned": "archive",
+        "sha256": "ff113f51b5e3ecaa367b92ba18e8f8f669b16e8364dbb4b30af2d34e6f1b0515",
+        "file": "rouvray-cmp-carnot-elbeuf-2025.html",
+        "keep_finess": True,
+    },
+    "rouvray-cmp-neufchatel-adultes": {
+        "name": "Page « CMP et CATTP de Neufchâtel-en-Bray (adultes) », CH du Rouvray, décembre 2025",
+        "title": "CH du Rouvray, CMP et CATTP de Neufchâtel-en-Bray (adultes)",
+        "edition": "décembre 2025",
+        "url": "https://www.ch-lerouvray.fr/centre-medico-psychologique-et-centre-daccueil-therapeutique-temps-partiel-de-neufchatel-en-bray",
+        "archive": "https://web.archive.org/web/20251204161930id_/https://www.ch-lerouvray.fr/centre-medico-psychologique-et-centre-daccueil-therapeutique-temps-partiel-de-neufchatel-en-bray",
+        "pinned": "archive",
+        "sha256": "f25401739ef3704541dc74b7a592727fe88f1914f0471b97000c0c6a7ec40949",
+        "file": "rouvray-cmp-neufchatel-adultes-2025.html",
+        "keep_finess": True,
+    },
+    "rouvray-cmp-maromme": {
+        "name": "Page « CMP de Maromme (adultes) », CH du Rouvray, mai 2024",
+        "title": "CH du Rouvray, CMP de Maromme (adultes)",
+        "edition": "mai 2024",
+        "url": "https://www.ch-lerouvray.fr/centre-medico-psychologique-de-maromme-pour-adultes",
+        "archive": "https://web.archive.org/web/20240530120752id_/https://www.ch-lerouvray.fr/centre-medico-psychologique-de-maromme-pour-adultes",
+        "pinned": "archive",
+        "sha256": "fa80ab0799185ad08b1f2665ab17dc4d11c968cf94bf39248f4c07d9760a9570",
+        "file": "rouvray-cmp-maromme-2024.html",
+        "keep_finess": True,
+    },
+    "rouvray-cmp-elbeuf-enfants": {
+        "name": "Page « CMP et CATTP d'Elbeuf (enfants et adolescents) », CH du Rouvray, décembre 2025",
+        "title": "CH du Rouvray, CMP et CATTP d'Elbeuf (enfants et adolescents)",
+        "edition": "décembre 2025",
+        "url": "https://www.ch-lerouvray.fr/centre-medico-psychologique-et-centre-daccueil-therapeutique-temps-partiel-delbeuf-pour-enfants-et",
+        "archive": "https://web.archive.org/web/20251204161923id_/https://www.ch-lerouvray.fr/centre-medico-psychologique-et-centre-daccueil-therapeutique-temps-partiel-delbeuf-pour-enfants-et",
+        "pinned": "archive",
+        "sha256": "fc6be77bede438d16a82bdb92757742537f4d6a4fcde97b702563d9c38bc220f",
+        "file": "rouvray-cmp-elbeuf-enfants-2025.html",
+        "keep_finess": True,
+    },
+    "rouvray-cmp-oissel-enfants": {
+        "name": "Page « CMP d'Oissel (enfants et adolescents) », CH du Rouvray, mai 2024",
+        "title": "CH du Rouvray, CMP d'Oissel (enfants et adolescents)",
+        "edition": "mai 2024",
+        "url": "https://www.ch-lerouvray.fr/centre-medico-psychologique-de-oissel-pour-enfants-et-adolescents",
+        "archive": "https://web.archive.org/web/20240530123639id_/https://www.ch-lerouvray.fr/centre-medico-psychologique-de-oissel-pour-enfants-et-adolescents",
+        "pinned": "archive",
+        "sha256": "2d4d0351a1f7180c0ee08445ebaa42ef60c5a4c3e5319c5af511dbf1501cbc4c",
+        "file": "rouvray-cmp-oissel-enfants-2024.html",
+        "keep_finess": True,
+    },
+    "rouvray-cmp-charles-perrault": {
+        "name": "Page « CMP et CATTP Charles Perrault (enfants et adolescents) », CH du Rouvray, décembre 2025",
+        "title": "CH du Rouvray, CMP et CATTP Charles Perrault (enfants et adolescents)",
+        "edition": "décembre 2025",
+        "url": "https://www.ch-lerouvray.fr/centre-medico-psychologique-et-centre-daccueil-therapeutique-temps-partiel-charles-perrault-pour",
+        "archive": "https://web.archive.org/web/20251204161703id_/https://www.ch-lerouvray.fr/centre-medico-psychologique-et-centre-daccueil-therapeutique-temps-partiel-charles-perrault-pour",
+        "pinned": "archive",
+        "sha256": "02b8b639d72c50253bb54e4c101b0c7866578ea63ea59e046145ce4d6de1e99d",
+        "file": "rouvray-cmp-charles-perrault-2025.html",
+        "keep_finess": True,
+    },
+    "rouvray-cmp-mosaique": {
+        "name": "Page « CMP Mosaïque à Rouen (enfants et adolescents) », CH du Rouvray, janvier 2023",
+        "title": "CH du Rouvray, CMP Mosaïque à Rouen (enfants et adolescents)",
+        "edition": "janvier 2023",
+        "url": "https://www.ch-lerouvray.fr/centre-medico-psychologique-mosaique-pour-enfants-et-adolescents",
+        "archive": "https://web.archive.org/web/20230127105815id_/https://www.ch-lerouvray.fr/centre-medico-psychologique-mosaique-pour-enfants-et-adolescents",
+        "pinned": "archive",
+        "sha256": "06e064f4e883e3f4cc1d568434c449d8695584bfa43f8e3d34d64d80f78c5ef5",
+        "file": "rouvray-cmp-mosaique-2023.html",
+        "keep_finess": True,
+    },
+    "rouvray-cmp-montville-enfants": {
+        "name": "Page « CMP antenne de Montville (enfants et adolescents) », CH du Rouvray, mai 2024",
+        "title": "CH du Rouvray, CMP antenne de Montville (enfants et adolescents)",
+        "edition": "mai 2024",
+        "url": "https://www.ch-lerouvray.fr/centre-medico-psychologique-antenne-de-montville-pour-enfants-et-adolescents",
+        "archive": "https://web.archive.org/web/20240530123515id_/https://www.ch-lerouvray.fr/centre-medico-psychologique-antenne-de-montville-pour-enfants-et-adolescents",
+        "pinned": "archive",
+        "sha256": "e47a81af493c5ee0e92226a8fb9df23ac12019dcd0be9c567d90263824de3436",
+        "file": "rouvray-cmp-montville-enfants-2024.html",
+        "keep_finess": True,
+    },
+    "rouvray-cmp-saint-saens-enfants": {
+        "name": "Page « CMP de Saint-Saëns (enfants et adolescents) », CH du Rouvray, décembre 2025",
+        "title": "CH du Rouvray, CMP de Saint-Saëns (enfants et adolescents)",
+        "edition": "décembre 2025",
+        "url": "https://www.ch-lerouvray.fr/centre-medico-psychologique-de-saint-saens-pour-enfants-et-adolescents",
+        "archive": "https://web.archive.org/web/20251204161853id_/https://www.ch-lerouvray.fr/centre-medico-psychologique-de-saint-saens-pour-enfants-et-adolescents",
+        "pinned": "archive",
+        "sha256": "f20ff90fee84908441e31b5a3be3601235d978aecb26b057bcdb534af624a49d",
+        "file": "rouvray-cmp-saint-saens-enfants-2025.html",
+        "keep_finess": True,
+    },
+    "rouvray-cmp-neufchatel-enfants": {
+        "name": "Page « CMP de Neufchâtel-en-Bray (enfants et adolescents) », CH du Rouvray, décembre 2025",
+        "title": "CH du Rouvray, CMP de Neufchâtel-en-Bray (enfants et adolescents)",
+        "edition": "décembre 2025",
+        "url": "https://www.ch-lerouvray.fr/centre-medico-psychologique-de-neufchatel-en-bray-enfants-et-adolescents",
+        "archive": "https://web.archive.org/web/20251204171510id_/https://www.ch-lerouvray.fr/centre-medico-psychologique-de-neufchatel-en-bray-enfants-et-adolescents",
+        "pinned": "archive",
+        "sha256": "5c94cb5be48a450e0dc6314a7acc08a39bff65a05700c91027b5e218461deb11",
+        "file": "rouvray-cmp-neufchatel-enfants-2025.html",
+        "keep_finess": True,
+    },
+    "rouvray-cmp-plateau-enfants": {
+        "name": "Page « CMP et CATTP du Plateau à Bois-Guillaume (enfants et adolescents) », CH du Rouvray, décembre 2025",
+        "title": "CH du Rouvray, CMP et CATTP du Plateau à Bois-Guillaume (enfants et adolescents)",
+        "edition": "décembre 2025",
+        "url": "https://www.ch-lerouvray.fr/centre-medico-psychologique-et-centre-daccueil-therapeutique-temps-partiel-du-plateau-pour-enfants",
+        "archive": "https://web.archive.org/web/20251204162826id_/https://www.ch-lerouvray.fr/centre-medico-psychologique-et-centre-daccueil-therapeutique-temps-partiel-du-plateau-pour-enfants",
+        "pinned": "archive",
+        "sha256": "a766abd10dc4755a90709a8c45f64f5bf8301f0ded747897186166a50c54e86d",
+        "file": "rouvray-cmp-plateau-enfants-2025.html",
         "keep_finess": True,
     },
 }
