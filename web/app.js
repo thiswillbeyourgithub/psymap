@@ -11,7 +11,7 @@
 
 import {
   buildIndex, search, communeSectorSummary, norm,
-  communeCompletions, streetCompletions, searchFields, searchStructures, isCmp, structureId,
+  communeCompletions, streetCompletions, searchFields, searchStructures, isCmp, structureId, streetLabel,
 } from "./search.js";
 import {
   esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, sourcesText, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
@@ -313,7 +313,7 @@ function groupHtml(g) {
   // Issues of the communes of the shown rows (a street is in one commune,
   // or in a few for an arrondissement mismatch).
   const issues = [...new Set(g.best.map((r) => idx.communes[r.commune].insee))].map((insee) => issuesAt({ insee })).join("");
-  return `<article class="card"><h2>${esc(g.label)}</h2>${STATUS[g.status]}${area}${issues}${best}${others}${cpoa}</article>`;
+  return `<article class="card"><h2>${esc(streetLabel(g.label))}</h2>${STATUS[g.status]}${area}${issues}${best}${others}${cpoa}</article>`;
 }
 
 /**
@@ -328,7 +328,7 @@ function groupHtml(g) {
  */
 function approxHtml(v) {
   const c = idx.communes[v.commune];
-  const rows = v.near.map(({ s, m }) => rowHtml(s, true, `à ${m} m : ${esc(s.label)}, `)).join("");
+  const rows = v.near.map(({ s, m }) => rowHtml(s, true, `à ${m} m : ${esc(streetLabel(s.label))}, `)).join("");
   const several = v.near.length > 1 ? `<p class="warn">Les voies indexées proches relèvent de secteurs différents : la limite passe peut-être par cette voie.</p>` : "";
   return `<article class="card"><h2>${esc(v.name)} <span class="cp">${esc(c.name)}</span> <span class="tag">approximatif</span></h2>
     <p class="warn">Voie absente de l'index des rues du guide (créée ou renommée depuis son édition ?). Secteur estimé d'après les voies indexées les plus proches : à confirmer auprès du CMP du secteur.</p>

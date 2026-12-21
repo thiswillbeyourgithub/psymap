@@ -108,6 +108,39 @@ export function streetParts(toks, typeFirst) {
   return { type, core: toks.filter((t) => !STOPWORDS.has(t)) };
 }
 
+// Accented spelling of the canonical STREET_TYPES values, for display.
+const TYPE_DISPLAY = { allee: "allée", cite: "cité", chaussee: "chaussée", peristyle: "péristyle", residence: "résidence", rondpoint: "rond-point" };
+
+/**
+ * An index label in reading order: the guides print the type last ("Collette
+ * rue", "Vendôme pl.") to sort by name, the results show it first, spelled
+ * out. Display only: the search keeps matching the index labels.
+ * A label already starting with a lower-case type ("rue de la Porte") is
+ * kept as is, and so is one without a type.
+ * @param {string} label index label
+ * @returns {string} e.g. "Collette rue" -> "rue Collette",
+ *   "Vendôme pl." -> "place Vendôme", "Ferme impasse, rue" -> "impasse, rue Ferme",
+ *   "Allée Bessie Smith Allée" -> "Allée Bessie Smith"
+ */
+export function streetLabel(label) {
+  const words = label.split(" ");
+  const types = [];
+  while (words.length > 1) {
+    const w = words[words.length - 1];
+    const t = STREET_TYPES[norm(w)];
+    // Several types are joined by commas: "Ferme impasse, rue".
+    if (!t || (types.length && !w.endsWith(","))) break;
+    types.unshift(TYPE_DISPLAY[t] ?? t);
+    words.pop();
+  }
+  if (!types.length) return label;
+  const first = STREET_TYPES[norm(words[0])];
+  // "Allée Bessie Smith Allée": the type is already in front.
+  if (first && types.length === 1 && (TYPE_DISPLAY[first] ?? first) === types[0]) return words.join(" ");
+  if (first && words[0] === words[0].toLowerCase()) return label;
+  return `${types.join(", ")} ${words.join(" ")}`;
+}
+
 /** Levenshtein distance, giving up (returning max+1) above `max`. */
 function lev(a, b, max) {
   if (Math.abs(a.length - b.length) > max) return max + 1;
@@ -648,7 +681,7 @@ export function streetCompletions(idx, communes, text, limit = 8) {
     .sort((a, b) => b.score - a.score || a.label.localeCompare(b.label, "fr"))
     .slice(0, limit)
     .map((x) => ({
-      label: x.label,
+      label: streetLabel(x.label),
       detail: wanted.size > 1 ? [...x.communes].sort((a, b) => a - b).map((ci) => idx.communes[ci].name).join(", ") : "",
       fuzzy: x.fuzzy,
     }));

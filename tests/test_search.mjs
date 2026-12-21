@@ -11,7 +11,7 @@ import { readFileSync } from "node:fs";
 import { mergeData, parseDataJsonl, structure, zoneData } from "../web/common.js";
 import {
   buildIndex, search, norm, numberStatus, communeSectorSummary,
-  communeCompletions, streetCompletions, searchFields, ALL_PARIS, searchStructures, structureWords, unitIndex, isCmp, structureId,
+  communeCompletions, streetCompletions, searchFields, ALL_PARIS, searchStructures, structureWords, unitIndex, isCmp, structureId, streetLabel,
 } from "../web/search.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
@@ -25,6 +25,19 @@ test("norm mirrors parser/communes.py normalize_name", () => {
   // Same expected values as the Python doctests.
   assert.equal(norm("L’Île Saint-Denis"), "l ile saint denis");
   assert.equal(norm("St-Ouen"), "saint ouen");
+});
+
+test("streetLabel puts the type first", () => {
+  assert.equal(streetLabel("Collette rue"), "rue Collette");
+  assert.equal(streetLabel("Vendôme pl."), "place Vendôme");
+  assert.equal(streetLabel("Morieux cite"), "cité Morieux");
+  assert.equal(streetLabel("Ferme impasse, rue"), "impasse, rue Ferme");
+  assert.equal(streetLabel("Gaston Dourdin résidence, rue, place"), "résidence, rue, place Gaston Dourdin");
+  // No type, or already in reading order: unchanged.
+  assert.equal(streetLabel("Camille Claudel"), "Camille Claudel");
+  assert.equal(streetLabel("passerelle"), "passerelle");
+  assert.equal(streetLabel("rue de la Porte"), "rue de la Porte");
+  assert.equal(streetLabel("Allée Bessie Smith Allée"), "Allée Bessie Smith");
 });
 
 test("numberStatus", () => {
@@ -42,6 +55,9 @@ test("Paris street with number picks the range", () => {
   assert.equal(g.label, "Abbé Groult rue");
   assert.equal(g.status, "match");
   assert.deepEqual(g.best.map((r) => [r.qualifier, r.adult, r.child]), [["2-46", "75G16", "75I07"]]);
+  // The completions fill the field in reading order, with the type spelled out.
+  const v = searchFields(idx, { communes: pick("paris").communes, street: "villa Lecourbe", number: "" }).groups[0];
+  assert.equal(v.label, "Lecourbe v.");
 });
 
 test("Paris street without number asks to choose", () => {
@@ -170,16 +186,16 @@ test("commune completions: prefix, postcode, typo, Paris pseudo commune", () => 
 
 test("street completions stay in the chosen communes", () => {
   const p15 = pick("paris 15").communes;
-  assert.deepEqual(streetCompletions(idx, p15, "abbe gr"), [{ label: "Abbé Groult rue", detail: "", fuzzy: false }]);
-  assert.deepEqual(streetCompletions(idx, p15, "abbe grout").map((x) => [x.label, x.fuzzy]), [["Abbé Groult rue", true]]);
+  assert.deepEqual(streetCompletions(idx, p15, "abbe gr"), [{ label: "rue Abbé Groult", detail: "", fuzzy: false }]);
+  assert.deepEqual(streetCompletions(idx, p15, "abbe grout").map((x) => [x.label, x.fuzzy]), [["rue Abbé Groult", true]]);
   // Rue Hoche exists in Montreuil and Paris 8e: only Montreuil's here.
   const m = pick("montreuil").communes;
-  assert.deepEqual(streetCompletions(idx, m, "rue hoch").map((x) => x.label), ["Hoche rue"]);
+  assert.deepEqual(streetCompletions(idx, m, "rue hoch").map((x) => x.label), ["rue Hoche"]);
   // All Paris: the arrondissements of the street are given.
   const lec = streetCompletions(idx, pick("paris").communes, "lecourbe")[0];
-  assert.deepEqual([lec.label, lec.detail], ["Lecourbe rue", "Paris 5e, Paris 15e"]);
+  assert.deepEqual([lec.label, lec.detail], ["rue Lecourbe", "Paris 5e, Paris 15e"]);
   // No typo correction ("Bon Secours imp.") next to exact prefix matches.
-  assert.deepEqual(streetCompletions(idx, pick("paris").communes, "lecourb").map((x) => x.label), ["Lecourbe rue", "Lecourbe v."]);
+  assert.deepEqual(streetCompletions(idx, pick("paris").communes, "lecourb").map((x) => x.label), ["rue Lecourbe", "villa Lecourbe"]);
 });
 
 test("searchFields finds the range like the free-text search", () => {
