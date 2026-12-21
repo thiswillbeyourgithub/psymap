@@ -381,6 +381,22 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-adulte-moulin-vent-perpignan-66g03": transcribed_cmps.py (Pyrénées-Orientales, web page, keep_finess).
 - "sante-fr-cmp-adultes-chambery-champagne-secteur-chambery-73g01": transcribed_cmps.py (Savoie, web page, keep_finess).
 - "sante-fr-cmp-infanto-juvenile-chassieu-69i05": transcribed_cmps.py (Rhône, web page, keep_finess).
+- "chai-pontcharra-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-dolto-saint-martin-d-heres": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-la-mure-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-vizille-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-vif-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-saint-marcellin-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-lemperiere-fontanil-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-voiron-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-saint-laurent-du-pont-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-la-cote-saint-andre-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-tullins-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-pontcharra": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-pont-de-claix": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-tullins": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-rives": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-saint-laurent-du-pont": transcribed_cmps.py (Isère, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6697,6 +6713,186 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "642b274548148a5bfba13e6874199bb6135021518decc448e6eaf9a7d23c5246",
         "file": "sante-fr-cmp-infanto-juvenile-chassieu-69i05-2026.html",
+        "keep_finess": True,
+    },
+    # Unit pages of the CH Alpes-Isère site (2026): each lists the communes its CMP
+    # serves, so a sector gets the CMP(s) serving most of its communes; Grenoble,
+    # split by streets, is left to FINESS. The other FINESS units of the sector
+    # stay listed (keep_finess).
+    "chai-pontcharra-adultes": {
+        "name": "Page « CMP / CATTG adultes Pontcharra » (unités de soins), CH Alpes-Isère, août 2026",
+        "title": "CH Alpes-Isère, CMP / CATTG adultes Pontcharra",
+        "edition": "août 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-pontcharra/",
+        "archive": "https://web.archive.org/web/20260810105900id_/https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-pontcharra/",
+        "pinned": "archive",
+        "sha256": "93e89d6a34a6a4b93d265553e1edf1c41484aa344546e7014488cd61a0b14f19",
+        "file": "chai-pontcharra-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-dolto-saint-martin-d-heres": {
+        "name": "Page « CMP adultes Dolto Saint-Martin-d’Hères » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMP adultes Dolto Saint-Martin-d’Hères",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/8891/",
+        "archive": "https://web.archive.org/web/20260719154451id_/https://ch-alpes-isere.fr/unite-de-soins/8891/",
+        "pinned": "archive",
+        "sha256": "b955b8467ca06f3851e065f0baff73c61944f9b917977f4d9f5a5efce292954f",
+        "file": "chai-dolto-saint-martin-d-heres-2026.html",
+        "keep_finess": True,
+    },
+    "chai-la-mure-adultes": {
+        "name": "Page « CMP / CATTG adultes La Mure » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMP / CATTG adultes La Mure",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-la-mure/",
+        "archive": "https://web.archive.org/web/20260719154315id_/https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-la-mure/",
+        "pinned": "archive",
+        "sha256": "b8ddd470e2420a141d126537d167fcb824f468652b5032b7d5b8cdf625deb6d3",
+        "file": "chai-la-mure-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-vizille-adultes": {
+        "name": "Page « CMP / CATTG adultes Vizille » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMP / CATTG adultes Vizille",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-vizille/",
+        "archive": "https://web.archive.org/web/20260719160142id_/https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-vizille/",
+        "pinned": "archive",
+        "sha256": "1b6f358b674c8989b8b0dd88545b1a495b3da5c271e6d8018fce23402c95ad2d",
+        "file": "chai-vizille-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-vif-adultes": {
+        "name": "Page « CMP / CATTG adultes Vif » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMP / CATTG adultes Vif",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-vif/",
+        "archive": "https://web.archive.org/web/20260719154916id_/https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-vif/",
+        "pinned": "archive",
+        "sha256": "2b8f8c6ed2e35ba4f35e9d7713350a5080fb08ca3e24ad9ce2a9408186ac8534",
+        "file": "chai-vif-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-saint-marcellin-adultes": {
+        "name": "Page « CMP / CATTG adultes Saint-Marcellin » (unités de soins), CH Alpes-Isère, août 2026",
+        "title": "CH Alpes-Isère, CMP / CATTG adultes Saint-Marcellin",
+        "edition": "août 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-saint-marcellin/",
+        "archive": "https://web.archive.org/web/20260810102115id_/https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-saint-marcellin/",
+        "pinned": "archive",
+        "sha256": "249d5b49e7ab43293c2abdc55ad1ec4168f06fa41b54251bfa2c5c3a91d03350",
+        "file": "chai-saint-marcellin-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-lemperiere-fontanil-adultes": {
+        "name": "Page « CMP / CATTG adultes Thérèse Lempérière – Le Fontanil-Cournillon » (unités de soins), CH Alpes-Isère, août 2026",
+        "title": "CH Alpes-Isère, CMP / CATTG adultes Thérèse Lempérière – Le Fontanil-Cournillon",
+        "edition": "août 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-therese-lemperiere-le-fontanil-cournillon/",
+        "archive": "https://web.archive.org/web/20260810113924id_/https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-therese-lemperiere-le-fontanil-cournillon/",
+        "pinned": "archive",
+        "sha256": "a3b797b67a073de91dfeafde797b201af93b087fb5faaec63cfa68022663f111",
+        "file": "chai-lemperiere-fontanil-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-voiron-adultes": {
+        "name": "Page « CMP / CATTG adultes Voiron » (unités de soins), CH Alpes-Isère, août 2026",
+        "title": "CH Alpes-Isère, CMP / CATTG adultes Voiron",
+        "edition": "août 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-voiron/",
+        "archive": "https://web.archive.org/web/20260810105135id_/https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-voiron/",
+        "pinned": "archive",
+        "sha256": "8838403171516ba414cf2ad35bc08151ad436c1a1b303dace59fd921003db855",
+        "file": "chai-voiron-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-saint-laurent-du-pont-adultes": {
+        "name": "Page « CMP / CATTG adultes Saint-Laurent-du-Pont » (unités de soins), CH Alpes-Isère, août 2026",
+        "title": "CH Alpes-Isère, CMP / CATTG adultes Saint-Laurent-du-Pont",
+        "edition": "août 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-saint-laurent-du-pont/",
+        "archive": "https://web.archive.org/web/20260810111128id_/https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-saint-laurent-du-pont/",
+        "pinned": "archive",
+        "sha256": "cce441039fc37b3bb465e943ff9593fd5beadda70bd71726d65a7cd227eaea7b",
+        "file": "chai-saint-laurent-du-pont-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-la-cote-saint-andre-adultes": {
+        "name": "Page « CMP / CATTG adultes La Côte Saint-André » (unités de soins), CH Alpes-Isère, août 2026",
+        "title": "CH Alpes-Isère, CMP / CATTG adultes La Côte Saint-André",
+        "edition": "août 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-la-cote-saint-andre/",
+        "archive": "https://web.archive.org/web/20260810101215id_/https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-la-cote-saint-andre/",
+        "pinned": "archive",
+        "sha256": "10b8f9e927bdd2b5bd8537516d97ff929f4bf9bc299e84895897c737db6bae4e",
+        "file": "chai-la-cote-saint-andre-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-tullins-adultes": {
+        "name": "Page « CMP / CATTG adultes Tullins » (unités de soins), CH Alpes-Isère, août 2026",
+        "title": "CH Alpes-Isère, CMP / CATTG adultes Tullins",
+        "edition": "août 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-tullins/",
+        "archive": "https://web.archive.org/web/20260810101441id_/https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-adultes-tullins/",
+        "pinned": "archive",
+        "sha256": "c3f871faeb8e1c959e68c8a592556e14bc1984fb54035f655ae5a4a005719cd3",
+        "file": "chai-tullins-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-pontcharra": {
+        "name": "Page « CMPEA Pontcharra » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Pontcharra",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-pontcharra/",
+        "archive": "https://web.archive.org/web/20260719155028id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-pontcharra/",
+        "pinned": "archive",
+        "sha256": "7b6d3f1ecacc931d25f3c61c06da8ebb9288630e4fc344c50e4884d6e479cd1d",
+        "file": "chai-cmpea-pontcharra-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-pont-de-claix": {
+        "name": "Page « CMPEA Pont-de-Claix » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Pont-de-Claix",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-pont-de-claix/",
+        "archive": "https://web.archive.org/web/20260719153507id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-pont-de-claix/",
+        "pinned": "archive",
+        "sha256": "30e1bf7c185c041fef62cbd0e013df9b8072f65ebeb2a4be8abdd8d4a2ccdbc1",
+        "file": "chai-cmpea-pont-de-claix-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-tullins": {
+        "name": "Page « CMPEA Tullins » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Tullins",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-tullins/",
+        "archive": "https://web.archive.org/web/20260719151232id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-tullins/",
+        "pinned": "archive",
+        "sha256": "4583fb7ab8e723aa91a36d36c53f3b7c9ff54ffa6a4d3308435e8f4f8dde471c",
+        "file": "chai-cmpea-tullins-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-rives": {
+        "name": "Page « CMPEA Rives » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Rives",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-rives/",
+        "archive": "https://web.archive.org/web/20260719151106id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-rives/",
+        "pinned": "archive",
+        "sha256": "88b013a474c4e768e4eafd33b9b0266fff9fab17260908b9d205a9a3c05fde17",
+        "file": "chai-cmpea-rives-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-saint-laurent-du-pont": {
+        "name": "Page « CMPEA Saint-Laurent-du-Pont » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Saint-Laurent-du-Pont",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-saint-laurent-du-pont/",
+        "archive": "https://web.archive.org/web/20260719145619id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-saint-laurent-du-pont/",
+        "pinned": "archive",
+        "sha256": "8880b3c510f629f334212f1c37d6a83f031941c132f0cdde2e9b8dc398f039e7",
+        "file": "chai-cmpea-saint-laurent-du-pont-2026.html",
         "keep_finess": True,
     },
 }
