@@ -397,6 +397,8 @@ being reviewed. Each one is parsed by its own module:
 - "chai-cmpea-tullins": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-cmpea-rives": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-cmpea-saint-laurent-du-pont": transcribed_cmps.py (Isère, web page, keep_finess).
+- "sante-fr-cmp-site-annecy-le-vieux-74g01": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
+- "sante-fr-cmp-infanto-juvenile-cantepau-81i01": transcribed_cmps.py (Tarn, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6893,6 +6895,31 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "8880b3c510f629f334212f1c37d6a83f031941c132f0cdde2e9b8dc398f039e7",
         "file": "chai-cmpea-saint-laurent-du-pont-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-site-annecy-le-vieux-74g01": {
+        "name": "Fiche « CMP/CATTP adultes Annecy-le-Vieux » (74G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP/CATTP adultes Annecy-le-Vieux (74G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/annecy/cmpcattp-adultes-annecy-le-vieux/cmp-site-annecy-le-vieux-74g01",
+        "archive": "https://web.archive.org/web/20261221094255id_/https://www.sante.fr/centre-medico-psychologique-cmp/annecy/cmpcattp-adultes-annecy-le-vieux/cmp-site-annecy-le-vieux-74g01",
+        "pinned": "archive",
+        "sha256": "d08afd336a3457563a61bfc2622cd2a6345c44536bb815e59cfc30c3ae04b45b",
+        "file": "sante-fr-cmp-site-annecy-le-vieux-74g01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-infanto-juvenile-cantepau-81i01": {
+        "name": "Fiche « CMP infanto-juvénile Cantepau Albi » (81I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP infanto-juvénile Cantepau Albi (81I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/albi/chs-pierre-jamet-psychiatrie-infanto-juvenile-cmp-cantepau-albi/cmp-infanto-juvenile-cantepau-81i01",
+        "archive": "https://web.archive.org/web/20261221095109id_/https://www.sante.fr/centre-medico-psychologique-cmp/albi/chs-pierre-jamet-psychiatrie-infanto-juvenile-cmp-cantepau-albi/cmp-infanto-juvenile-cantepau-81i01",
+        "pinned": "archive",
+        "sha256": "95299b5d670c58c5d7409e76eb686f813bd11a9c946053c52b6ea46c86b6c352",
+        "file": "sante-fr-cmp-infanto-juvenile-cantepau-81i01-2026.html",
         "keep_finess": True,
     },
 }
