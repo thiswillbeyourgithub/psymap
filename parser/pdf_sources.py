@@ -487,6 +487,8 @@ being reviewed. Each one is parsed by its own module:
 - "chbd-cmp-les-isles-laragne": transcribed_cmps.py (Hautes-Alpes, web page.
 - "chbd-cmp-enfants-embrun": transcribed_cmps.py (Hautes-Alpes, web page.
 - "chbd-cmp-preambulle-briancon": transcribed_cmps.py (Hautes-Alpes, web page.
+- "ch-beziers-pedopsychiatrie-anne-frank": transcribed_cmps.py (Hérault, web page, keep_finess).
+- "ch-beziers-cmp-bedarieux": transcribed_cmps.py (Hérault, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8051,6 +8053,31 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "918bd6111a052d91e702face8d0f975cfd62eb04d303a1bf5919e250913ee5e8",
         "file": "chbd-cmp-preambulle-briancon-2025.html",
+    },
+    # CH de Béziers service pages. Child psychiatry: Centre Anne Frank in Béziers
+    # (34I04). Adult: CMP of Bédarieux, "Secteur 9" in the hospital numbering,
+    # 34G10 on the ANAP map. FINESS units kept (keep_finess).
+    "ch-beziers-pedopsychiatrie-anne-frank": {
+        "name": "Page « Centre de pédopsychiatrie Anne Frank » (unités de soins), CH de Béziers, août 2026",
+        "title": "CH de Béziers, Centre de pédopsychiatrie Anne Frank",
+        "edition": "août 2026",
+        "url": "https://ch-beziers.fr/services/femme-mere-enfant-medical-center/pedo-psychiatrie/",
+        "archive": "https://web.archive.org/web/20260810203530id_/https://ch-beziers.fr/services/femme-mere-enfant-medical-center/pedo-psychiatrie/",
+        "pinned": "archive",
+        "sha256": "d5d1285b1bd03227517819bd583885531a1a2d0de1b9f345bd898548896d5460",
+        "file": "ch-beziers-pedopsychiatrie-anne-frank-2026.html",
+        "keep_finess": True,
+    },
+    "ch-beziers-cmp-bedarieux": {
+        "name": "Page « CMP et hôpital de jour de Bédarieux » (unités de soins), CH de Béziers, mai 2026",
+        "title": "CH de Béziers, CMP et hôpital de jour de Bédarieux",
+        "edition": "mai 2026",
+        "url": "https://ch-beziers.fr/services/sante-mentale-psychiatrie-adulte-enfant-medical-center/centre-medico-psychologique-hopital-de-jour-bedarieux/",
+        "archive": "https://web.archive.org/web/20260517171804id_/https://ch-beziers.fr/services/sante-mentale-psychiatrie-adulte-enfant-medical-center/centre-medico-psychologique-hopital-de-jour-bedarieux/",
+        "pinned": "archive",
+        "sha256": "14d19377cef87f5f2b05ebe6e2a98ded4e3b2f7c3bdb90f165aff0094b3bcf07",
+        "file": "ch-beziers-cmp-bedarieux-2026.html",
+        "keep_finess": True,
     },
 }
 
