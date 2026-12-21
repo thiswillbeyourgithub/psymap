@@ -1292,3 +1292,8 @@ ch-montfavet-offre-enfant,0,84I02,CMP Enfants-Adolescents Cavaillon,"63 avenue d
 ch-montfavet-offre-adulte,0,84G07,CMP de Bollène,"Pôle de santé 980 rue Alphonse Daudet, 84500 Bollène",04 90 03 89 70,"Secteur ANAP de la commune, la page ne donne pas de code."
 ch-montfavet-offre-adulte,0,84G07,CMP de Vaison-la-Romaine,"1 rue du Ventoux, 84110 Vaison-la-Romaine",04 90 03 89 76,"Secteur ANAP de la commune, la page ne donne pas de code."
 ch-montfavet-offre-adulte,0,84G07,CMP de Valréas,"2 rue Saint Augustin, 84600 Valréas",04 90 03 89 78,"Secteur ANAP de la commune, la page ne donne pas de code."
+ch-narbonne-cmp-adultes,0,11G05,CMP de Narbonne (secteur V),"1 rue Simon Castan à Narbonne",04 68 42 66 20 / 04 68 42 66 30,La page dit « secteur V ».
+ch-narbonne-cmp-enfants,0,11I02,CMP Brossolette (Dispositif de soins pour enfants),"7 rue Pierre Brossolette à Narbonne",04 68 42 65 80,"Secteur ANAP de la commune, la page ne donne pas de code."
+ch-narbonne-cmp-adolescents,0,11I02,CMP Dunant (Dispositif de soins pour adolescents),"12, rue Henri Dunant à Narbonne",04 68 70 12 05,"Secteur ANAP de la commune, la page ne donne pas de code."
+ch-narbonne-cmp-adultes,0,11G05,CMP de Port-la-Nouvelle,"150 rue Frédéric de Girard à Port-la-Nouvelle",04 68 42 66 20,La page ne donne que le téléphone de rendez-vous du secteur.
+ch-narbonne-cmp-enfants,0,11I02,Antenne de Lézignan,"Antenne de Lézignan 3 Cité Jean Moulin",04 68 27 13 02,"Secteur ANAP de la commune, la page ne donne pas de code."

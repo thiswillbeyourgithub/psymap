@@ -475,6 +475,9 @@ being reviewed. Each one is parsed by its own module:
 - "ch-arles-i11": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "chsm-nice-ou-consulter": transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).
 - "ch-montfavet-offre-enfant": transcribed_cmps.py (Vaucluse, web page, keep_finess).
+- "ch-narbonne-cmp-adultes": transcribed_cmps.py (Aude, web page, keep_finess).
+- "ch-narbonne-cmp-enfants": transcribed_cmps.py (Aude, web page, keep_finess).
+- "ch-narbonne-cmp-adolescents": transcribed_cmps.py (Aude, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -7902,6 +7905,43 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "8617c39a7c05f52beaf2b802fd712bda7988be82ead7879453b3709fef57d380",
         "file": "ch-montfavet-offre-enfant-2026.html",
+        "keep_finess": True,
+    },
+    # CH de Narbonne CMP pages. The adult page is titled "secteur V" (11G05:
+    # Narbonne CMP and Port-la-Nouvelle). The child and adolescent pages give no
+    # code: Narbonne and Lézignan-Corbières are both in 11I02 on the ANAP map.
+    # FINESS units kept (keep_finess).
+    "ch-narbonne-cmp-adultes": {
+        "name": "Page « Centre Médico Psychologique secteur V », site du CH de Narbonne, juin 2026",
+        "title": "CH de Narbonne, CMP de Narbonne (secteur V)",
+        "edition": "juin 2026",
+        "url": "https://www.ch-narbonne.fr/centre-medico-psychologique-pour-adultes/",
+        "archive": "https://web.archive.org/web/20260608082640id_/https://www.ch-narbonne.fr/centre-medico-psychologique-pour-adultes/",
+        "pinned": "archive",
+        "sha256": "f0c484939a322dffb144310e8fb8794fe6326cd6d40b1ca1b2aaec47943ec631",
+        "file": "ch-narbonne-cmp-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "ch-narbonne-cmp-enfants": {
+        "name": "Page « Centre médico-psychologique pour enfant et adolescent », site du CH de Narbonne, février 2026",
+        "title": "CH de Narbonne, CMP Brossolette (Dispositif de soins pour enfants)",
+        "edition": "février 2026",
+        "url": "https://www.ch-narbonne.fr/centre-medico-psychologique-pour-enfant-et-adolescent/",
+        "archive": "https://web.archive.org/web/20260212014751id_/https://www.ch-narbonne.fr/centre-medico-psychologique-pour-enfant-et-adolescent/",
+        "pinned": "archive",
+        "sha256": "ca34afc6a078f531ecfaf4ea60c7315e560f29f8fbd595df392c9c490425e059",
+        "file": "ch-narbonne-cmp-enfants-2026.html",
+        "keep_finess": True,
+    },
+    "ch-narbonne-cmp-adolescents": {
+        "name": "Page « Centre médico-psychologique pour adolescent », site du CH de Narbonne, juillet 2026",
+        "title": "CH de Narbonne, CMP Dunant (Dispositif de soins pour adolescents)",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-narbonne.fr/centre-medico-psychologique-pour-adolescent/",
+        "archive": "https://web.archive.org/web/20260718233639id_/https://www.ch-narbonne.fr/centre-medico-psychologique-pour-adolescent/",
+        "pinned": "archive",
+        "sha256": "f63d38a72f08f01e856f98efb92f3201e9e04423c99a0e61b720781e8e156e75",
+        "file": "ch-narbonne-cmp-adolescents-2026.html",
         "keep_finess": True,
     },
 }
