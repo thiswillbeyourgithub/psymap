@@ -419,6 +419,10 @@ being reviewed. Each one is parsed by its own module:
 - "chai-cmpea-la-cote-saint-andre": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-cmpea-saint-egreve": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-cmpea-voiron": transcribed_cmps.py (Isère, web page, keep_finess).
+- "epsm-sarthe-cmp-cattg-francoise-dolto-la-fleche": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-sarthe-cmp-cattg-sable-sur-sarthe": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-sarthe-cmp-cattg-francoise-dolto-montval-sur-loir": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-sarthe-cmp-enfants-mamers": transcribed_cmps.py (Sarthe, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -7192,6 +7196,53 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "8055f7d931578f4a73ada4f641c9661413f5a922713282d5f96e0f3fe0e8fb32",
         "file": "chai-cmpea-voiron-2026.html",
+        "keep_finess": True,
+    },
+    # EPSM de la Sarthe child CMP pages (2026): no sector code, so each CMP takes the
+    # child sector of the FINESS unit at the same address or, failing that, the only
+    # child sector with FINESS units in its commune (keep_finess).
+    "epsm-sarthe-cmp-cattg-francoise-dolto-la-fleche": {
+        "name": "EPSM de la Sarthe",
+        "title": "EPSM de la Sarthe, CMP / CATTG enfants Françoise Dolto La Flèche",
+        "edition": "août 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-cattg-francoise-dolto-la-fleche/",
+        "archive": "https://web.archive.org/web/20260816071258id_/https://epsm-sarthe.fr/structures/cmp-cattg-francoise-dolto-la-fleche/",
+        "pinned": "archive",
+        "sha256": "3d6860abaac98bd48aa17c4823af9f971489b35421caa63675ed09ca268665dc",
+        "file": "epsm-sarthe-cmp-cattg-francoise-dolto-la-fleche-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-cattg-sable-sur-sarthe": {
+        "name": "EPSM de la Sarthe",
+        "title": "EPSM de la Sarthe, CMP / CATTG enfants Sablé-sur-Sarthe",
+        "edition": "août 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-cattg-sable-sur-sarthe/",
+        "archive": "https://web.archive.org/web/20260816081235id_/https://epsm-sarthe.fr/structures/cmp-cattg-sable-sur-sarthe/",
+        "pinned": "archive",
+        "sha256": "96eddb453c96f11641af58566f5a6d2a1dce9554daccb9df7b7a23fc0b3267cd",
+        "file": "epsm-sarthe-cmp-cattg-sable-sur-sarthe-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-cattg-francoise-dolto-montval-sur-loir": {
+        "name": "EPSM de la Sarthe",
+        "title": "EPSM de la Sarthe, CMP / CATTG enfants Françoise Dolto Montval-sur-Loir",
+        "edition": "août 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-cattg-francoise-dolto-montval-sur-loir/",
+        "archive": "https://web.archive.org/web/20260816065759id_/https://epsm-sarthe.fr/structures/cmp-cattg-francoise-dolto-montval-sur-loir/",
+        "pinned": "archive",
+        "sha256": "22fa07928044305bb5ae19b77f4892068ed91225f6fe7f70b0954c8ea9d5e234",
+        "file": "epsm-sarthe-cmp-cattg-francoise-dolto-montval-sur-loir-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-enfants-mamers": {
+        "name": "EPSM de la Sarthe",
+        "title": "EPSM de la Sarthe, CMP enfants Mamers",
+        "edition": "août 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-mamers-2/",
+        "archive": "https://web.archive.org/web/20260816064238id_/https://epsm-sarthe.fr/structures/cmp-mamers-2/",
+        "pinned": "archive",
+        "sha256": "e46fe000648e9e35c3ba6065202b7fb85ebb51fdf0c3a8e00bd2b43225d17755",
+        "file": "epsm-sarthe-cmp-enfants-mamers-2026.html",
         "keep_finess": True,
     },
 }
