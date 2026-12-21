@@ -1722,6 +1722,10 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive": "https://web.archive.org/web/20261219064633id_/https://www.ch-novillars.fr/wp-content/uploads/2024/09/GUIDE-DES-PARTENAIRES-EN-SANTE-MENTALE-2024.pdf",
         "sha256": "eb5dbf703d1e6ca0ed67f049a5f61d92d1d4e4df083455b7ceb875942d6c537d",
         "file": "ch-novillars-guide-partenaires-2024.pdf",
+        # The guide gives no sector code: each CMP takes the sector of the
+        # FINESS CMP at its address or of its commune (ANAP), and the other
+        # FINESS units of the sector stay listed.
+        "keep_finess": True,
     },
     # Alpes-Maritimes, CH de Cannes. Its CMP page gives the CMP of its
     # "secteur 2" (06G02); its "secteur 3" CMP, the Saint Germain, is the one

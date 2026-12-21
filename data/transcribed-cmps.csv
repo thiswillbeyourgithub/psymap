@@ -236,7 +236,11 @@ chs-jura-cmp-morez,0,39G04,CMP de Morez,"18 quai Jobez, 39200 Morez",03 84 82 83
 chu-tours-cmp-cpu,0,37G02,CMP de la Clinique psychiatrique universitaire,"Espace de la Chevalerie - 114-116 Avenue MAGINOT - 37100 TOURS",02 47 47 75 07,
 chu-tours-cmp-psychiatrie-d,0,37G03,CMP Psychiatrie D,"Espace de la Chevalerie - 114-116 Avenue Maginot - 37100 Tours",02 47 47 75 07,Tours is not among the 37G03 communes on the ANAP map; the page names the sector itself.
 chu-tours-cmp-loches,0,37G06,CMP de Loches,"CH Paul Martinais - 1 rue du Dr Martinais - 37600 Loches",02 47 91 31 20,
+ch-novillars-guide-partenaires,96,25G01,CMP Loue Lison,"3 bis place St Martin, 25440 QUINGEY",03-81-41-85-40,"Adresse depuis fin 2024, rendez-vous par le CMP de Planoise. Secteur du CMP FINESS à la même adresse, le guide ne donne pas de code."
 ch-novillars-guide-partenaires,94,25G02,CMP Valdahon,"5, Place du Général de Gaulle, 25800 VALDAHON",03 81 40 38 00,Maison des Services.
+ch-novillars-guide-partenaires,200,25G03,CMP de Baume-les-Dames,"4, Rue de Provence, 25110 Baume les Dames",03.81.25.43.34,"Secteur ANAP de la commune, le guide ne donne pas de code."
+ch-novillars-guide-partenaires,196,25G07,CMP Maîche,"Maison de santé - 5, rue des Boutons d'Or - 25120 MAICHE",03.81.40.38.00,"Rendez-vous par le CMP Jules Verne. Secteur du CMP FINESS à la même adresse, le guide ne donne pas de code."
+ch-novillars-guide-partenaires,200,25I01,Centre de Guidance Infantile de Baume-les-Dames,"4 Rue de Provence – 25 110 Baume-Les-Dames",03.81.84.10.64,"Secteur ANAP de la commune, le guide ne donne pas de code."
 ch-cannes-cmp,0,06G02,Centre médico-psychologique secteur 2,"12 Rue du Bosquet, 06150 CANNES LA BOCCA",04 93 69 79 45,
 chpl-cartes-adresses-secteurs,5,58G01,CMP/CATTP de Cosne-sur-Loire,"3, Rue Alphonse Baudin, 58200",03 86 28 32 71,
 chpl-cartes-adresses-secteurs,5,58G01,CMP/CATTP de Clamecy,"1, Rue des Promenades, 58500",03 86 26 95 32,
