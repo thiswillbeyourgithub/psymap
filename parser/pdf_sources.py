@@ -516,6 +516,10 @@ being reviewed. Each one is parsed by its own module:
 - "dac33-cmp-sainte-foy-la-grande": transcribed_cmps.py (Gironde, web page, keep_finess).
 - "dac33-cmp-coutras": transcribed_cmps.py (Gironde, web page, keep_finess).
 - "dac33-cmp-libourne": transcribed_cmps.py (Gironde, web page, keep_finess).
+- "dac19-cmp-bort-les-orgues": transcribed_cmps.py (Corrèze, web page, keep_finess).
+- "dac19-cmp-adultes-ussel": transcribed_cmps.py (Corrèze, web page, keep_finess).
+- "dac19-cmp-adultes-merlines": transcribed_cmps.py (Corrèze, web page, keep_finess).
+- "dac19-cmp-enfants-brive": transcribed_cmps.py (Corrèze, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8413,6 +8417,54 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "07c2d97a77db91c969a153b017ee81e9dc48a0d73bec4d7482f00be35b63cd03",
         "file": "dac33-cmp-libourne-2026.html",
+        "keep_finess": True,
+    },
+    # Annuaire of the DAC 19 (Dispositif d'appui à la coordination de la Corrèze),
+    # one card per CMP, archived by Save Page Now. No sector code: each CMP gets
+    # the ANAP sector of its commune (Ussel, Bort-les-Orgues, Merlines 19G03;
+    # Brive child CMP 19I01). FINESS units kept (keep_finess).
+    "dac19-cmp-bort-les-orgues": {
+        "name": "Fiche « CMP de Bort-les-Orgues » de l'annuaire du DAC 19, décembre 2026",
+        "title": "Annuaire DAC 19, CMP de Bort-les-Orgues",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-19.fr/node/22233",
+        "archive": "https://web.archive.org/web/20261221115227id_/https://annuaire.dac-19.fr/node/22233",
+        "pinned": "archive",
+        "sha256": "026f858de1e428c20eb52122f77e643bc3c81a42b41c1d097127ce1023256fe7",
+        "file": "dac19-cmp-bort-les-orgues-2026.html",
+        "keep_finess": True,
+    },
+    "dac19-cmp-adultes-ussel": {
+        "name": "Fiche « CMP adultes d'Ussel » de l'annuaire du DAC 19, décembre 2026",
+        "title": "Annuaire DAC 19, CMP adultes d'Ussel",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-19.fr/node/21677",
+        "archive": "https://web.archive.org/web/20261221115300id_/https://annuaire.dac-19.fr/node/21677",
+        "pinned": "archive",
+        "sha256": "a04ac22475b3a523e0fe3d6a00567dac4ba86e92dace35dce42b98e935cfb8bf",
+        "file": "dac19-cmp-adultes-ussel-2026.html",
+        "keep_finess": True,
+    },
+    "dac19-cmp-adultes-merlines": {
+        "name": "Fiche « CMP adultes de Merlines » de l'annuaire du DAC 19, décembre 2026",
+        "title": "Annuaire DAC 19, CMP adultes de Merlines",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-19.fr/node/21676",
+        "archive": "https://web.archive.org/web/20261221115420id_/https://annuaire.dac-19.fr/node/21676",
+        "pinned": "archive",
+        "sha256": "98112263818076303c92c6007f3fa0ebb0a2663963811ae524d1e3b859bb6376",
+        "file": "dac19-cmp-adultes-merlines-2026.html",
+        "keep_finess": True,
+    },
+    "dac19-cmp-enfants-brive": {
+        "name": "Fiche « CMP enfants et adolescents de Brive » de l'annuaire du DAC 19, décembre 2026",
+        "title": "Annuaire DAC 19, CMP enfants et adolescents de Brive",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-19.fr/node/21681",
+        "archive": "https://web.archive.org/web/20261221115457id_/https://annuaire.dac-19.fr/node/21681",
+        "pinned": "archive",
+        "sha256": "da0f5c473b474cbbb6926c8e3e87191fc333ac3a9a51b1123581b3bbb5a20f42",
+        "file": "dac19-cmp-enfants-brive-2026.html",
         "keep_finess": True,
     },
 }
