@@ -510,6 +510,12 @@ being reviewed. Each one is parsed by its own module:
 - "dac24-cmp-enfants-saint-cyprien": transcribed_cmps.py (Dordogne, web page, keep_finess).
 - "dac24-cmp-adolescents-le-bugue": transcribed_cmps.py (Dordogne, web page, keep_finess).
 - "dac24-cmp-adolescents-thiviers": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac33-cmp-blaye": transcribed_cmps.py (Gironde, web page, keep_finess).
+- "dac33-cmp-saint-andre-de-cubzac": transcribed_cmps.py (Gironde, web page, keep_finess).
+- "dac33-cmp-castillon-la-bataille": transcribed_cmps.py (Gironde, web page, keep_finess).
+- "dac33-cmp-sainte-foy-la-grande": transcribed_cmps.py (Gironde, web page, keep_finess).
+- "dac33-cmp-coutras": transcribed_cmps.py (Gironde, web page, keep_finess).
+- "dac33-cmp-libourne": transcribed_cmps.py (Gironde, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8337,6 +8343,76 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "8f91596a4eb9b3e09d09635343900f8894f9f1dc605a3cd20bdb4156834a5193",
         "file": "dac24-cmp-adolescents-thiviers-2026.html",
+        "keep_finess": True,
+    },
+    # Annuaire of the DAC 33 (Dispositif d'appui à la coordination de la Gironde),
+    # one card per CMP of the CH de Libourne adult psychiatry, archived by Save Page Now.
+    # No sector code: each CMP gets the ANAP sector of its commune (33G16, 33G17);
+    # the Libourne card lists communes of both. FINESS units kept (keep_finess).
+    "dac33-cmp-blaye": {
+        "name": "Fiche « CMP de Blaye » de l'annuaire du DAC 33, décembre 2026",
+        "title": "Annuaire DAC 33, CMP de Blaye",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-33.fr/node/27394",
+        "archive": "https://web.archive.org/web/20261221114743id_/https://annuaire.dac-33.fr/node/27394",
+        "pinned": "archive",
+        "sha256": "01dbe5b455e25b9647f095a7a335c494d7ecfd43270469c4508d3f35b9416161",
+        "file": "dac33-cmp-blaye-2026.html",
+        "keep_finess": True,
+    },
+    "dac33-cmp-saint-andre-de-cubzac": {
+        "name": "Fiche « CMP de Saint-André-de-Cubzac » de l'annuaire du DAC 33, décembre 2026",
+        "title": "Annuaire DAC 33, CMP de Saint-André-de-Cubzac",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-33.fr/node/28362",
+        "archive": "https://web.archive.org/web/20261221114823id_/https://annuaire.dac-33.fr/node/28362",
+        "pinned": "archive",
+        "sha256": "a29373900522182322b56f9874ffb75fc795b86a7b8fd7cfa7a2db0c7254f11f",
+        "file": "dac33-cmp-saint-andre-de-cubzac-2026.html",
+        "keep_finess": True,
+    },
+    "dac33-cmp-castillon-la-bataille": {
+        "name": "Fiche « CMP de Castillon-la-Bataille » de l'annuaire du DAC 33, décembre 2026",
+        "title": "Annuaire DAC 33, CMP de Castillon-la-Bataille",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-33.fr/node/27389",
+        "archive": "https://web.archive.org/web/20261221114903id_/https://annuaire.dac-33.fr/node/27389",
+        "pinned": "archive",
+        "sha256": "a2f128c10272f0fe31c55e5060ac8ec6e35fbdf18aba9cdd1ceefb2868575208",
+        "file": "dac33-cmp-castillon-la-bataille-2026.html",
+        "keep_finess": True,
+    },
+    "dac33-cmp-sainte-foy-la-grande": {
+        "name": "Fiche « CMP de Sainte-Foy-la-Grande » de l'annuaire du DAC 33, décembre 2026",
+        "title": "Annuaire DAC 33, CMP de Sainte-Foy-la-Grande",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-33.fr/node/28446",
+        "archive": "https://web.archive.org/web/20261221114943id_/https://annuaire.dac-33.fr/node/28446",
+        "pinned": "archive",
+        "sha256": "5046515b5993d7dd54107f1c0ddc77a5822edcc63ec1415f76b44385a664fa08",
+        "file": "dac33-cmp-sainte-foy-la-grande-2026.html",
+        "keep_finess": True,
+    },
+    "dac33-cmp-coutras": {
+        "name": "Fiche « CMP de Coutras » de l'annuaire du DAC 33, décembre 2026",
+        "title": "Annuaire DAC 33, CMP de Coutras",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-33.fr/node/28079",
+        "archive": "https://web.archive.org/web/20261221115028id_/https://annuaire.dac-33.fr/node/28079",
+        "pinned": "archive",
+        "sha256": "73d5bfb9e309b9fa22f781c456fc48c8a3f1d72ec8c7c7d629ba4574629e736c",
+        "file": "dac33-cmp-coutras-2026.html",
+        "keep_finess": True,
+    },
+    "dac33-cmp-libourne": {
+        "name": "Fiche « CMP de Libourne » de l'annuaire du DAC 33, décembre 2026",
+        "title": "Annuaire DAC 33, CMP de Libourne",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-33.fr/node/27423",
+        "archive": "https://web.archive.org/web/20261221115109id_/https://annuaire.dac-33.fr/node/27423",
+        "pinned": "archive",
+        "sha256": "07c2d97a77db91c969a153b017ee81e9dc48a0d73bec4d7482f00be35b63cd03",
+        "file": "dac33-cmp-libourne-2026.html",
         "keep_finess": True,
     },
 }
