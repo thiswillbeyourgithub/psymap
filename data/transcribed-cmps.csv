@@ -139,8 +139,8 @@ chr-cmp-1er-secteur-thionville,0,57G16,CMP du 1er secteur de Thionville,"39, bou
 chr-cmp-2e-secteur-thionville,0,57G17,CMP du 2e secteur de Thionville,"8, place de la République, 57100 Thionville",03 82 82 85 85,
 chr-cmp-2e-secteur-thionville,0,57G17,Antenne de Bouzonville du CMP du 2e secteur,"5, cour de l'Abbaye, 57320 Bouzonville",03 82 82 85 85,Ouverte le jeudi après-midi et le vendredi matin.
 epsm-metz-jury-winnicott,1,57I01,CMP Winnicott,"2 rue Paul Langevin, 57070 Metz",03 87 69 02 21,
-ch-macon-psychiatrie,0,71G06,CMP Mâcon Adultes,"Tour Kennedy, 3ème étage, 211 rue Kennedy, 71000 Mâcon",03 85 27 53 49 / 03 85 27 70 85,CMP commun aux secteurs 71G06 et 71G07 (fiche de poste du CH de Mâcon, août 2022).
-ch-macon-psychiatrie,0,71G07,CMP Mâcon Adultes,"Tour Kennedy, 3ème étage, 211 rue Kennedy, 71000 Mâcon",03 85 27 53 49 / 03 85 27 70 85,CMP commun aux secteurs 71G06 et 71G07 (fiche de poste du CH de Mâcon, août 2022).
+ch-macon-psychiatrie,0,71G06,CMP Mâcon Adultes,"Tour Kennedy, 3ème étage, 211 rue Kennedy, 71000 Mâcon",03 85 27 53 49 / 03 85 27 70 85,"CMP commun aux secteurs 71G06 et 71G07 (fiche de poste du CH de Mâcon, août 2022)."
+ch-macon-psychiatrie,0,71G07,CMP Mâcon Adultes,"Tour Kennedy, 3ème étage, 211 rue Kennedy, 71000 Mâcon",03 85 27 53 49 / 03 85 27 70 85,"CMP commun aux secteurs 71G06 et 71G07 (fiche de poste du CH de Mâcon, août 2022)."
 ch-macon-psychiatrie,0,71G08,CMP de Paray-le-Monial,"16 rue du Pré des Angles, 71600 Paray-le-Monial",03 85 27 53 85,
 chartreuse-cmp-coteaux-suzon,1,21G02,CMP Les Coteaux du Suzon,"8 avenue de la Concorde, 21000 Dijon",03 80 78 00 44,Secteur de Dijon Nord.
 chartreuse-cmp-quetigny,1,21G04,CMP de Quetigny,"Parc Tertiaire du Cap Vert, 20 rue du Cap Vert, 21800 Quetigny",03 80 71 01 42,
@@ -211,7 +211,7 @@ ch-montfavet-offre-adulte,0,84G05,CMP Les Ormeaux,"79 Allée des Ormeaux, 84800 
 ch-montfavet-offre-adulte,0,84G06,CMP de Cavaillon,"34 rue du 8 mai 1945, 84300 Cavaillon",04 90 03 89 06,
 ch-montfavet-offre-adulte,0,84G06,CMP d'Apt,"86 avenue Philippe de Girard, 84400 Apt",04 90 03 89 00,
 chu-montpellier-secteurs,0,34G05,CMP Le Champollion,"Le Champollion, 55 rue du Mistral, 34970 Lattes",04 67 20 28 01,Secteur « Montpellier Littoral » du CHU.
-chu-nantes-psychiatrie-secteur-1,0,44G01,CMP Beaumanoir,"CMP Beaumanoir, 16 rue Lamoricière, 44000 NANTES",02 51 84 38 75,Secteur 1 du CHU (Saint-Herblain, Indre, Couëron) ; la carte ANAP met Couëron en 44G02.
+chu-nantes-psychiatrie-secteur-1,0,44G01,CMP Beaumanoir,"CMP Beaumanoir, 16 rue Lamoricière, 44000 NANTES",02 51 84 38 75,"Secteur 1 du CHU (Saint-Herblain, Indre, Couëron) ; la carte ANAP met Couëron en 44G02."
 chu-nantes-cmp-jules-verne,0,44G03,CMP Jules Verne,"169A, Boulevard Jules Verne, 44093 Nantes Cedex 1",02 40 73 18 00,CMP des secteurs 2 et 3 du CHU ; le secteur 2 réunit les communes de 44G03 et 44G04.
 chu-nantes-cmp-jules-verne,0,44G04,CMP Jules Verne,"169A, Boulevard Jules Verne, 44093 Nantes Cedex 1",02 40 73 18 00,CMP des secteurs 2 et 3 du CHU ; le secteur 2 réunit les communes de 44G03 et 44G04.
 ch-perrens-cmp,0,33G02,CMP Biganos,"115 avenue de la côte d'Argent, 33380 Biganos",05 24 18 30 70,
@@ -282,8 +282,8 @@ ghre-cmpea,0,35I01,CMPEA de Dinard,"4, rue de l'Isle-Celée, à Dinard",02 99 21
 chu-dijon-cmp-beauregard,0,21G01,CMP / CATTP Beauregard,"35 Rue de Beauregard 21000 Dijon",03 80 66 94 92,CMP du CHU Dijon (établissement désigné du secteur) ; la page ne cite pas le secteur.
 epsm71-annuaire,0,71G03,CATTP « L'Etoile »,"2 Bis av Saint Exupéry 71300 MONTCEAU",03 85 58 84 52,Unité adultes de l'EPSM 71 à Montceau ; l'annuaire ne donne pas l'adresse du CMP ni le secteur.
 epsm71-annuaire,0,71G03,Hôpital de Jour « Horizon »,"4 av St Exupéry 71300 MONTCEAU",03 85 58 12 32,Unité adultes de l'EPSM 71 à Montceau ; l'annuaire ne cite pas le secteur.
-chlaval-psychiatrie-adulte,0,53G02,CMP Laval Ouest,"80 rue du Bois de l'Huisserie, Laval",02 43 53 66 88,La page ne cite pas le code : secteur Ouest de Laval = 53G02 (Saint-Berthevin, Loiron-Ruillé).
-chlaval-psychiatrie-adulte,0,53G03,CMP Laval Est,"23 place des Pommeraies, Laval",02 43 53 40 92,La page ne cite pas le code : secteur Est de Laval = 53G03 (Évron, Bonchamp-lès-Laval).
+chlaval-psychiatrie-adulte,0,53G02,CMP Laval Ouest,"80 rue du Bois de l'Huisserie, Laval",02 43 53 66 88,"La page ne cite pas le code : secteur Ouest de Laval = 53G02 (Saint-Berthevin, Loiron-Ruillé)."
+chlaval-psychiatrie-adulte,0,53G03,CMP Laval Est,"23 place des Pommeraies, Laval",02 43 53 40 92,"La page ne cite pas le code : secteur Est de Laval = 53G03 (Évron, Bonchamp-lès-Laval)."
 chlaval-psychiatrie-adulte,0,53G03,CMP d'Evron,"8 rue Léon Courcelles, Evron",02 43 01 24 01,
 ch-annecy-psychiatrie-adulte,0,74G03,CMPA / CATTP d'Annecy,"1 bis, boulevard du Fier",04 50 67 72 88,"À Annecy. La page rattache au secteur 74G03 Annecy centre, Cran-Gevrier, Meythet, Metz-Tessy et la rive ouest du lac."
 sante-fr-nimes-cmp-hoche-30g01,0,30G01,CMP adulte de la rue Hoche (CHU de Nîmes),"Rue Hoche, 30000 Nîmes",04 66 68 55 31 / 04 66 59 90 60,
@@ -442,7 +442,7 @@ ch-la-valette-repertoire,11,23G02,"Centre de proximité en santé mentale d'Éva
 ch-la-valette-repertoire,12,23G02,"Centre de proximité « Le Castillon » de Boussac (CMP, CATTP)","16 bis rue de la Gare, 23600 Boussac",05 55 65 19 19,Aussi hôpital de jour.
 ch-la-valette-repertoire,9,23I01,"CPSM enfants et adolescents d'Aubusson (CMP, ATTP)","16 rue Roger Cerclier, 23200 Aubusson",05 55 83 80 30,
 ch-la-valette-repertoire,8,23I01,"Centre de proximité pour enfants « l'Hermitage » (CMP, ATTP)","7 Rue Claude Monet, 23300 La Souterraine",05 55 63 30 99,Aussi hôpital de jour (2 ans et demi à 12 ans).
-ch-la-valette-repertoire,7,23I01,Lokalado (CMP et CATTP adolescents),"5, Avenue Mendès France, Résidence Saint François, 23000 Guéret",05 55 52 91 57,De la 6e à la fin du secondaire ; consultations aussi à Ahun, Boussac, Bourganeuf et Felletin.
+ch-la-valette-repertoire,7,23I01,Lokalado (CMP et CATTP adolescents),"5, Avenue Mendès France, Résidence Saint François, 23000 Guéret",05 55 52 91 57,"De la 6e à la fin du secondaire ; consultations aussi à Ahun, Boussac, Bourganeuf et Felletin."
 ch-niort-cmp-saint-maixent,0,79G03,CMP de Saint-Maixent-l'École,"Place du Centenaire, 79400 Saint-Maixent-l'École",05 49 76 01 11,"La page ne donne ni le secteur ni l'âge : CMP du pôle psychiatrie du CH de Niort, dans une commune de 79G03 selon l'ANAP ; l'annuaire du PTSM 79 donne le 6 rue de la Marne."
 chu-saint-etienne-psy-gier,0,42G08,"Équipe mobile et CATTP de Rive-de-Gier","56 rue des Martyrs de la Résistance, 42800 Rive de Gier",04 77 12 02 29,"Pas de CMP dans le secteur : les consultations du secteur Gier du CHU sont au CMP de Saint-Chamond (28 rue Alsace Lorraine, 04 77 12 02 20), commune de 42G11 selon l'ANAP."
 unafam-herault-sectorisation,0,34G07,CMP et CATTP Laurent Joubert,place de la Fontaine,04 67 60 18 20 / 04 67 59 66 57,"Secteur « Nord-Est » du CHU de Montpellier, à Prades-le-Lez (commune de 34G07, comme Grabels, Montferrier et Clapiers)."

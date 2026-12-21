@@ -67,3 +67,13 @@ def test_source_keys_are_unique() -> None:
     )
     keys = [k.value for k in table.keys]
     assert not [k for k, n in collections.Counter(keys).items() if n > 1]
+
+
+def test_shifted_row_is_rejected(tmp_path: Path) -> None:
+    """An unquoted comma in an address ("24 rue Bintot, Vichy") shifts the
+    phones into the note: the row must fail to load, not pass with "Vichy"
+    as its phone."""
+    path = tmp_path / "rows.csv"
+    path.write_text("source,page,code,name,address,phones,note\na,0,03G04,X,24 rue Bintot, Vichy,04 70 97 13 73,\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="lines \\[2\\]"):
+        read_transcribed_rows(path)

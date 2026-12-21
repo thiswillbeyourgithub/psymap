@@ -48,20 +48,26 @@ def read_transcribed_rows(path: Path = TRANSCRIBED_CMPS_FILE) -> list[tuple[str,
         order.
     """
     with path.open(encoding="utf-8", newline="") as f:
-        return [
-            (
-                row["source"],
-                Cmp(
-                    code=row["code"],
-                    name=row["name"],
-                    address=row["address"],
-                    phones=[p.strip() for p in row["phones"].split(" / ") if p.strip()],
-                    page=int(row["page"]),
-                    note=row["note"],
-                ),
-            )
-            for row in csv.DictReader(f)
-        ]
+        rows = list(csv.DictReader(f))
+    # An unquoted comma in an address shifts every later column: DictReader
+    # files the extra field under None, and a missing one becomes None.
+    bad = [i + 2 for i, row in enumerate(rows) if None in row or None in row.values()]
+    if bad:
+        raise ValueError(f"{path}: wrong number of fields on lines {bad}")
+    return [
+        (
+            row["source"],
+            Cmp(
+                code=row["code"],
+                name=row["name"],
+                address=row["address"],
+                phones=[p.strip() for p in row["phones"].split(" / ") if p.strip()],
+                page=int(row["page"]),
+                note=row["note"],
+            ),
+        )
+        for row in rows
+    ]
 
 
 def read_transcribed_cmps(path: Path = TRANSCRIBED_CMPS_FILE) -> dict[str, list[Cmp]]:
