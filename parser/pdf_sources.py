@@ -401,6 +401,24 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-infanto-juvenile-cantepau-81i01": transcribed_cmps.py (Tarn, web page, keep_finess).
 - "sante-fr-cmp-lurcy-levis-03g07": transcribed_cmps.py (Allier, web page, keep_finess).
 - "ch-perrens-cmpea", "ch-cadillac-cmpea": transcribed_cmps.py (Gironde, web pages, keep_finess).
+- "chai-crolles-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-saint-eynard-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-esclangon-fontaine-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-boris-cyrulnik-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-meylan": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-saint-ismier": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-saint-martin-d-heres": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-fontaine": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-seyssinet-pariset": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-villard-de-lans": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-echirolles": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-vizille": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-la-mure": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-bourg-d-oisans": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-saint-marcellin": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-la-cote-saint-andre": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-saint-egreve": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-cmpea-voiron": transcribed_cmps.py (Isère, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6972,6 +6990,208 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "bf1a03c2126d5ad7754be3d2ca8a6e507e79b8133d39ec8349ba5bfe5a4c2d16",
         "file": "ch-cadillac-cmpea-2026.html",
+        "keep_finess": True,
+    },
+    # Unit pages of the CH Alpes-Isère site (2026): each lists the communes its CMP
+    # serves, so a sector gets the CMP(s) serving most of its communes; Grenoble,
+    # split by streets, is left to FINESS. The other FINESS units of the sector
+    # stay listed (keep_finess).
+    "chai-crolles-adultes": {
+        "name": "Page « CMP / CATTG adultes Crolles » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMP / CATTG adultes Crolles",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-crolles/",
+        "archive": "https://web.archive.org/web/20260719155358id_/https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-crolles/",
+        "pinned": "archive",
+        "sha256": "3d1ad1fac1ebc266a7e95ad48f4374d18b3c821e956c638a30b18233e90188c4",
+        "file": "chai-crolles-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-saint-eynard-adultes": {
+        "name": "Page « CMP adultes Saint-Eynard – La Tronche » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMP adultes Saint-Eynard – La Tronche",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-saint-eynard/",
+        "archive": "https://web.archive.org/web/20260719160114id_/https://ch-alpes-isere.fr/unite-de-soins/cmp-saint-eynard/",
+        "pinned": "archive",
+        "sha256": "7362d0502b967cb3fec9d37b290ab4efd63141ca8aed1f7c6ce9144574790311",
+        "file": "chai-saint-eynard-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-esclangon-fontaine-adultes": {
+        "name": "Page « CMP / CATTG adultes Esclangon Fontaine » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMP / CATTG adultes Esclangon Fontaine",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-esclangon-fontaine/",
+        "archive": "https://web.archive.org/web/20260719160301id_/https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-esclangon-fontaine/",
+        "pinned": "archive",
+        "sha256": "84ab453a8ba5ca67c015ed4129d2e5e8bbd389c97fcdeedb8f076cb2f3143ced",
+        "file": "chai-esclangon-fontaine-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-boris-cyrulnik-adultes": {
+        "name": "Page « CMP/CATTG adultes Boris Cyrulnik – Villard-de-Lans » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMP/CATTG adultes Boris Cyrulnik – Villard-de-Lans",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-boris-cyrulnik/",
+        "archive": "https://web.archive.org/web/20260719151446id_/https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-boris-cyrulnik/",
+        "pinned": "archive",
+        "sha256": "4e4103e34c7e411d8a7d9077faf956abfd80c7ab53a052a218d88c4f3ecce176",
+        "file": "chai-boris-cyrulnik-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-meylan": {
+        "name": "Page « CMPEA Meylan » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Meylan",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-meylan/",
+        "archive": "https://web.archive.org/web/20260719150403id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-meylan/",
+        "pinned": "archive",
+        "sha256": "43e71c35d6926e6b9cc045369c468d043c8c96e5760c73d783085924ee9b4792",
+        "file": "chai-cmpea-meylan-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-saint-ismier": {
+        "name": "Page « CMPEA Espace Victor Saint-Ismier » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Espace Victor Saint-Ismier",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-espace-victor-saint-ismier/",
+        "archive": "https://web.archive.org/web/20260719153343id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-espace-victor-saint-ismier/",
+        "pinned": "archive",
+        "sha256": "9ec75afb54326110f0408ba568784658af031c043617e86688806274a3c92b3a",
+        "file": "chai-cmpea-saint-ismier-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-saint-martin-d-heres": {
+        "name": "Page « CMPEA Saint-Martin-d’Hères » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Saint-Martin-d’Hères",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/8883/",
+        "archive": "https://web.archive.org/web/20260719161708id_/https://ch-alpes-isere.fr/unite-de-soins/8883/",
+        "pinned": "archive",
+        "sha256": "ec72eedc3555c3dddb3b7a8f03464c3988d49fc1c51c80c06caa58d5e7b6a0ed",
+        "file": "chai-cmpea-saint-martin-d-heres-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-fontaine": {
+        "name": "Page « CMPEA Fontaine » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Fontaine",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-fontaine/",
+        "archive": "https://web.archive.org/web/20260719152825id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-fontaine/",
+        "pinned": "archive",
+        "sha256": "20ffd10650c5295c64598f629ef695b0ed3e5ca3be89ef2a44926ed6a671adef",
+        "file": "chai-cmpea-fontaine-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-seyssinet-pariset": {
+        "name": "Page « CMPEA Seyssinet-Pariset » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Seyssinet-Pariset",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-seyssinet-pariset/",
+        "archive": "https://web.archive.org/web/20260719151858id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-seyssinet-pariset/",
+        "pinned": "archive",
+        "sha256": "1c66a0de428297809031a3cc75d58aaa9619c5deab881c4626affd30f37fb1b2",
+        "file": "chai-cmpea-seyssinet-pariset-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-villard-de-lans": {
+        "name": "Page « CMPEA Boris Cyrulnik Villard-de-Lans » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Boris Cyrulnik Villard-de-Lans",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-boris-cyrulnik-villard-de-lans/",
+        "archive": "https://web.archive.org/web/20260719151259id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-boris-cyrulnik-villard-de-lans/",
+        "pinned": "archive",
+        "sha256": "285c2dfcdc57e692f41686a632c4cacdd336aa83fa9c809ab68f2040783321bd",
+        "file": "chai-cmpea-villard-de-lans-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-echirolles": {
+        "name": "Page « CMPEA Échirolles » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Échirolles",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/8870/",
+        "archive": "https://web.archive.org/web/20260719152936id_/https://ch-alpes-isere.fr/unite-de-soins/8870/",
+        "pinned": "archive",
+        "sha256": "aeadd7ccd5f1983cba9525e5c9ce30c672aa5b29408629e2698a98311866e5c9",
+        "file": "chai-cmpea-echirolles-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-vizille": {
+        "name": "Page « CMPEA Vizille » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Vizille",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-vizille/",
+        "archive": "https://web.archive.org/web/20260719150145id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-vizille/",
+        "pinned": "archive",
+        "sha256": "26d7d9ef7d17c0a3c41187edd4761849af1f44f978377b14baccf8c610df9f12",
+        "file": "chai-cmpea-vizille-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-la-mure": {
+        "name": "Page « CMPEA La Mure » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA La Mure",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-la-mure/",
+        "archive": "https://web.archive.org/web/20260719150712id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-la-mure/",
+        "pinned": "archive",
+        "sha256": "894da823983673d820b8d1eb5ca52a245b07806d260f7247f1c2a101ccfc55f9",
+        "file": "chai-cmpea-la-mure-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-bourg-d-oisans": {
+        "name": "Page « CMPEA Le Bourg-d’Oisans » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Le Bourg-d’Oisans",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-bourg-doisans/",
+        "archive": "https://web.archive.org/web/20260719151834id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-bourg-doisans/",
+        "pinned": "archive",
+        "sha256": "578e54e1251572a3e064894d506c1bcdeb56980aa2f87fa5a2a5bf487047824e",
+        "file": "chai-cmpea-bourg-d-oisans-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-saint-marcellin": {
+        "name": "Page « CMPEA Saint-Marcellin » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Saint-Marcellin",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-saint-marcellin/",
+        "archive": "https://web.archive.org/web/20260719160920id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-saint-marcellin/",
+        "pinned": "archive",
+        "sha256": "61906e7ca3aa7ea27483ad56a19c2ea3955f3dd2ccecf1841906fb2efdbd2950",
+        "file": "chai-cmpea-saint-marcellin-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-la-cote-saint-andre": {
+        "name": "Page « CMPEA La Côte-Saint-André » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA La Côte-Saint-André",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/8874/",
+        "archive": "https://web.archive.org/web/20260719160353id_/https://ch-alpes-isere.fr/unite-de-soins/8874/",
+        "pinned": "archive",
+        "sha256": "4674e26a1d9321f5b54e51e3c6351a490f58156dbf9c72af208909d4f09bfdb4",
+        "file": "chai-cmpea-la-cote-saint-andre-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-saint-egreve": {
+        "name": "Page « CMPEA Saint-Égrève » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Saint-Égrève",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/8880/",
+        "archive": "https://web.archive.org/web/20260719151205id_/https://ch-alpes-isere.fr/unite-de-soins/8880/",
+        "pinned": "archive",
+        "sha256": "a15a250f03e5bbc6cc61be6f960bf2dbbdde1400928d461b4a315b2038a899a9",
+        "file": "chai-cmpea-saint-egreve-2026.html",
+        "keep_finess": True,
+    },
+    "chai-cmpea-voiron": {
+        "name": "Page « CMPEA Voiron » (unités de soins), CH Alpes-Isère, juillet 2026",
+        "title": "CH Alpes-Isère, CMPEA Voiron",
+        "edition": "juillet 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmpea-voiron/",
+        "archive": "https://web.archive.org/web/20260719150438id_/https://ch-alpes-isere.fr/unite-de-soins/cmpea-voiron/",
+        "pinned": "archive",
+        "sha256": "8055f7d931578f4a73ada4f641c9661413f5a922713282d5f96e0f3fe0e8fb32",
+        "file": "chai-cmpea-voiron-2026.html",
         "keep_finess": True,
     },
 }
