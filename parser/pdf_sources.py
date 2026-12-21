@@ -349,6 +349,12 @@ being reviewed. Each one is parsed by its own module:
 - "chu-nimes-psychiatrie-enfant": transcribed_cmps.py (Gard, web page).
 - "cigalieres-cmpea-le-bosquet": transcribed_cmps.py (Gard, web page).
 - "ars-pdl-annuaire-acteurs-49": transcribed_cmps.py (Maine-et-Loire, PDF guide).
+- "sante-fr-cmp-adultes-moulins-03g02": transcribed_cmps.py (Allier, web page).
+- "ch-moulins-yzeure-cmp-adulte-moulins": transcribed_cmps.py (Allier, web page).
+- "ch-moulins-yzeure-cmp-adulte-bourbon": transcribed_cmps.py (Allier, web page).
+- "ch-moulins-yzeure-cmp-adulte-saint-pourcain": transcribed_cmps.py (Allier, web page).
+- "ch-vichy-cmp-vichy-ouest": transcribed_cmps.py (Allier, web page).
+- "ch-vichy-cmp-vichy-est": transcribed_cmps.py (Allier, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6290,6 +6296,75 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "9006bafd9d2fa58b71c3b93057e8a998bcb4b29a3cf4debd0d5736bd72e61e0c",
         "file": "ars-pdl-annuaire-acteurs-49-2023.pdf",
+        "keep_finess": True,
+    },
+    # Allier. CMP adultes du CH Moulins-Yzeure (03G02 : fiche Santé.fr codée, pages du CH sans code,
+    # secteur de la commune) et du CH de Vichy (03G03 Vichy-Ouest, 03G04 Vichy-Est : code déduit des
+    # antennes). FINESS gardé à côté. Web pages.
+    "sante-fr-cmp-adultes-moulins-03g02": {
+        "name": "Santé.fr",
+        "title": "CMP adultes Moulins (secteur 03G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/moulins/cmp-adultes-moulins/cmp-adultes-moulins-secteur-03g02",
+        "archive": "https://web.archive.org/web/20261220104955id_/https://www.sante.fr/centre-medico-psychologique-cmp/moulins/cmp-adultes-moulins/cmp-adultes-moulins-secteur-03g02",
+        "pinned": "archive",
+        "sha256": "fb495a7a10a800681c519282b7abfbb9abb56980f2cb0fc30d4a54d43f411993",
+        "file": "sante-fr-cmp-adultes-moulins-03g02-2026.html",
+        "keep_finess": True,
+    },
+    "ch-moulins-yzeure-cmp-adulte-moulins": {
+        "name": "CH Moulins-Yzeure",
+        "title": "CMP Adulte, Moulins",
+        "edition": "septembre 2025",
+        "url": "https://www.ch-moulins-yzeure.fr/specialite/cmp-adulte-moulins/",
+        "archive": "https://web.archive.org/web/20250908003019id_/https://www.ch-moulins-yzeure.fr/specialite/cmp-adulte-moulins/",
+        "pinned": "archive",
+        "sha256": "4b4e6edbb61d19238cf0d7167a023e646280ac860f0fadae95d81641b0040704",
+        "file": "ch-moulins-yzeure-cmp-adulte-moulins-2025.html",
+        "keep_finess": True,
+    },
+    "ch-moulins-yzeure-cmp-adulte-bourbon": {
+        "name": "CH Moulins-Yzeure",
+        "title": "CMP adulte, Bourbon-L'Archambault",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-moulins-yzeure.fr/specialite/cmp-adulte-bourbon-larchambault/",
+        "archive": "https://web.archive.org/web/20260722172446id_/https://www.ch-moulins-yzeure.fr/specialite/cmp-adulte-bourbon-larchambault/",
+        "pinned": "archive",
+        "sha256": "22fcf158301b250fd454dad3018b6d1d95e3e19bb1bce5f1e5e6f3a13c06390b",
+        "file": "ch-moulins-yzeure-cmp-adulte-bourbon-2026.html",
+        "keep_finess": True,
+    },
+    "ch-moulins-yzeure-cmp-adulte-saint-pourcain": {
+        "name": "CH Moulins-Yzeure",
+        "title": "CMP Adulte, Saint-Pourçain-sur-Sioule",
+        "edition": "août 2026",
+        "url": "https://www.ch-moulins-yzeure.fr/specialite/cmp-adulte-saint-pourcain-sur-sioule/",
+        "archive": "https://web.archive.org/web/20260818050816id_/https://www.ch-moulins-yzeure.fr/specialite/cmp-adulte-saint-pourcain-sur-sioule/",
+        "pinned": "archive",
+        "sha256": "8e925e34edb671796ac34b809e3cf52c4eb3377a19789931bf882cce2fb355d5",
+        "file": "ch-moulins-yzeure-cmp-adulte-saint-pourcain-2026.html",
+        "keep_finess": True,
+    },
+    "ch-vichy-cmp-vichy-ouest": {
+        "name": "CH de Vichy",
+        "title": "Centre médico-psychologique (CMP) psychiatrie Vichy Ouest",
+        "edition": "octobre 2025",
+        "url": "https://www.ch-vichy.fr/mdepartment/centre-medico-psychologique-cmp-psychiatrie-vichy-ouest/",
+        "archive": "https://web.archive.org/web/20251003031049id_/https://www.ch-vichy.fr/mdepartment/centre-medico-psychologique-cmp-psychiatrie-vichy-ouest/",
+        "pinned": "archive",
+        "sha256": "1425e38bb78e519580f692ab9ba7d547bcab1ff9bab455708ada1c1ce7fc1e66",
+        "file": "ch-vichy-cmp-vichy-ouest-2025.html",
+        "keep_finess": True,
+    },
+    "ch-vichy-cmp-vichy-est": {
+        "name": "CH de Vichy",
+        "title": "Centre médico-psychologique (CMP) psychiatrie Vichy Est",
+        "edition": "octobre 2025",
+        "url": "https://www.ch-vichy.fr/mdepartment/centre-medico-psychologique-cmp-psychiatrie-vichy-est/",
+        "archive": "https://web.archive.org/web/20251003043414id_/https://www.ch-vichy.fr/mdepartment/centre-medico-psychologique-cmp-psychiatrie-vichy-est/",
+        "pinned": "archive",
+        "sha256": "9e2af6be363ccaf16a1a42c6773bdf33d371cc78f3e4d404e0640497b7c8536b",
+        "file": "ch-vichy-cmp-vichy-est-2025.html",
         "keep_finess": True,
     },
 }
