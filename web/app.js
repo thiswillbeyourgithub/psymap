@@ -14,7 +14,7 @@ import {
   communeCompletions, streetCompletions, searchFields, searchStructures, isCmp, structureId, streetLabel,
 } from "./search.js";
 import {
-  esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, sourcesText, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel,
+  esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel, UNIT_LABELS,
   loadData, LOAD_ERROR, showError, webLink, initPage, adaptiveDebounce, SITE,
   RECENT_KEY, pruneRecent, addRecent, debugMode, formatLogs,
   compareVersions, unseenVersions, takeSeenVersion, changelogHtml, storageGet, storageSet,
@@ -118,9 +118,17 @@ const PRINTER_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
 /** Source link, PDF page or ANAP map (common.js sourceLink bound to the loaded data). */
 // `key` is the source of the record, see common.js src.
 const srcLink = (key, page, what) => sourceLink(idx.data, key, page, what);
-/** Text of a source link: `pdfWhat` ("Fiche secteur") for a PDF page, a
- * neutral one for a source that is a filtered map (no fiche, no index). */
-const srcWhat = (key, pdfWhat) => (idx.data.guides[key].link ? "Vérifier sur la carte" : pdfWhat);
+// Each link text says what psymap read in that source ("Secteurs de la
+// commune : carte ANAP ..."), so the #sources dialog of a card (showSources)
+// is a list of what comes from where.
+const SOURCES_BTN = `<button type="button" class="link srcbtn" data-sources>Sources</button>`;
+/**
+ * A result card, with a "Sources" button when its body has source links.
+ * @param {string} head HTML of the heading
+ * @param {string} body HTML
+ * @returns {string} HTML
+ */
+const card = (head, body) => `<article class="card"><h2>${head}${body.includes('class="src"') ? SOURCES_BTN : ""}</h2>${body}</article>`;
 /** Admonition of the issues of a commune ({insee}) or a sector ({code}), see common.js placeIssues. */
 const issuesAt = (where) => issuesHtml(idx.data, placeIssues(idx.data, where));
 
@@ -155,7 +163,7 @@ function structuresHtml(r) {
   // The sector letter tells adult (G, "général") from child (I, "infanto-juvénile").
   // Typed sector codes are shown whatever the age selector says: the user
   // asked for that sector.
-  const cards = r.sectors.map((code) => sectorHtml(code, sectorKind(code)));
+  const cards = r.sectors.map((code) => sectorHtml(code, sectorKind(code), true));
   // Structures keep only the sectors of the selected ages; one shared by
   // adult and child sectors stays if either is selected.
   const shown = r.structures.map((x) => ({ ...x, hits: x.hits.filter((h) => showHit(h.code)) })).filter((x) => x.hits.length);
@@ -179,7 +187,15 @@ function structuresHtml(r) {
   return wrap([...cards, `<div class="sector"><div class="sh"><b>Structures correspondantes</b></div><ul class="st">${items.join("")}</ul>${more}</div>`]);
 }
 
-function sectorHtml(code, kind) {
+/**
+ * Card of a sector: its structures, units, notes, issues and source.
+ * @param {string} code sector code
+ * @param {"a"|"c"} kind age of the card
+ * @param {boolean} [alone] a result by itself (sector code search), with its
+ *   own "Sources" button; inside a commune or street card, that card's
+ *   button lists its sources
+ */
+function sectorHtml(code, kind, alone = false) {
   const s = idx.data.sectors[code];
   const title = kind === "a" ? "Adulte" : "Enfant / ado";
   if (!s) return `<div class="sector"><div class="sh"><span class="kind">${title}</span> <b>${esc(code || "?")}</b></div><p class="warn">Secteur introuvable dans le guide.</p>${cpoaHtml(idx.data, "Secteur introuvable.")}</div>`;
@@ -199,7 +215,7 @@ function sectorHtml(code, kind) {
   // structures has its own website.
   if (s.w === "" && !s.st.some((x) => x.w)) notes.push("Pas de site web trouvé pour ce secteur.");
   return `<div class="sector">
-    <div class="sh"><span class="kind">${title}</span> <b>${esc(code)}</b></div>
+    <div class="sh"><span class="kind">${title}</span> <b>${esc(code)}</b>${alone ? SOURCES_BTN : ""}</div>
     ${s.att ? `<div class="att">${esc(s.att)}</div>` : ""}
     ${s.w ? `<div class="web">${webLink(s.w, "Site web du secteur")}</div>` : ""}
     <ul class="st">${main.map(st).join("")}</ul>
@@ -207,7 +223,7 @@ function sectorHtml(code, kind) {
     ${unitsHtml(code, kind, s)}
     ${notes.length ? `<p class="note">${notes.join(" ")}</p>` : ""}
     ${issuesAt({ code })}
-    ${srcLink(src(s), s.page, srcWhat(src(s), "Fiche secteur"))}
+    ${srcLink(src(s), s.page, `${s.st.length ? "Structures" : "Établissement désigné"} du secteur ${code}`)}
   </div>`;
 }
 
@@ -241,7 +257,7 @@ function unitsHtml(code, kind, s) {
     if (own.has(id) || seen.has(id) || !unitKinds(u).includes(kind)) continue;
     seen.add(id);
     const gid = rel === "s" ? `s-${u.cat}` : rel;
-    groups.get(gid).push(structureLi(unitCode(j), { i: 0, ...x }, `<span class="note ulabel">${esc(unitLabel(u))}</span>${srcLink(src(u), u.page, "Page du guide")}`));
+    groups.get(gid).push(structureLi(unitCode(j), { i: 0, ...x }, `<span class="note ulabel">${esc(unitLabel(u))}</span>${srcLink(src(u), u.page, `Autres structures (${UNIT_LABELS[u.cat].toLowerCase()})`)}`));
   }
   return GROUPS.filter((g) => groups.get(g.id).length)
     .map((g) => `<details class="units"><summary>${groups.get(g.id).length} ${g.title}</summary><ul class="st">${groups.get(g.id).join("")}</ul></details>`)
@@ -285,7 +301,7 @@ function rowHtml(r, withSectors, head = "") {
   return `<div class="row">
     <div class="rh">${head}<span class="cm">${esc(c.name)}</span>${r.qualifier ? ` <span class="ql">n° ${esc(r.qualifier)}</span>` : ` <span class="ql">toute la voie</span>`}</div>
     ${withSectors ? sectorsHtml(r.adult, r.child) : `<div class="codes">${esc(r.adult)} / ${esc(r.child)}</div>`}
-    ${srcLink(src(c), r.page, "Index des rues")}
+    ${srcLink(src(c), r.page, "Secteurs de la voie (index des rues)")}
   </div>`;
 }
 
@@ -316,7 +332,7 @@ function groupHtml(g) {
   const issues = [...new Set(communes.map((c) => c.insee))].map((insee) => issuesAt({ insee })).join("");
   // The commune or arrondissement next to the street name, as on the commune cards.
   const where = [...new Set(communes.map((c) => c.name))].join(", ");
-  return `<article class="card"><h2>${esc(streetLabel(g.label))} <span class="cp">${esc(where)}</span></h2>${STATUS[g.status]}${area}${issues}${best}${others}${cpoa}</article>`;
+  return card(`${esc(streetLabel(g.label))} <span class="cp">${esc(where)}</span>`, `${STATUS[g.status]}${area}${issues}${best}${others}${cpoa}`);
 }
 
 /**
@@ -333,10 +349,11 @@ function approxHtml(v) {
   const c = idx.communes[v.commune];
   const rows = v.near.map(({ s, m }) => rowHtml(s, true, `à ${m} m : ${esc(streetLabel(s.label))}, `)).join("");
   const several = v.near.length > 1 ? `<p class="warn">Les voies indexées proches relèvent de secteurs différents : la limite passe peut-être par cette voie.</p>` : "";
-  return `<article class="card"><h2>${esc(v.name)} <span class="cp">${esc(c.name)}</span> <span class="tag">approximatif</span></h2>
-    <p class="warn">Voie absente de l'index des rues du guide (créée ou renommée depuis son édition ?). Secteur estimé d'après les voies indexées les plus proches : à confirmer auprès du CMP du secteur.</p>
-    ${several}${issuesAt({ insee: c.insee })}${rows}${srcLink("ban", v.id, "Position de la voie")}${tierHtml(idx.data, c.d)}
-  </article>`;
+  return card(
+    `${esc(v.name)} <span class="cp">${esc(c.name)}</span> <span class="tag">approximatif</span>`,
+    `<p class="warn">Voie absente de l'index des rues du guide (créée ou renommée depuis son édition ?). Secteur estimé d'après les voies indexées les plus proches : à confirmer auprès du CMP du secteur.</p>
+    ${several}${issuesAt({ insee: c.insee })}${rows}${srcLink("ban", v.id, "Position de la voie")}${tierHtml(idx.data, c.d)}`,
+  );
 }
 
 /**
@@ -347,8 +364,8 @@ function approxHtml(v) {
  *   // two links: "Secteur adulte : arrêté ..., page 38 du PDF", "Secteur enfant : ..., page 122 du PDF"
  */
 function partSources(c, p) {
-  if (p.pc === undefined) return srcLink(src(c), p.page, srcWhat(src(c), "Index des communes"));
-  return `${showKind("a") ? srcLink(src(c), p.page, "Secteur adulte") : ""}${showKind("c") ? srcLink(src(c), p.pc, "Secteur enfant") : ""}`;
+  if (p.pc === undefined) return srcLink(src(c), p.page, "Secteurs de la commune");
+  return `${showKind("a") ? srcLink(src(c), p.page, "Secteur adulte de la commune") : ""}${showKind("c") ? srcLink(src(c), p.pc, "Secteur enfant de la commune") : ""}`;
 }
 
 function communeHtml(c) {
@@ -362,17 +379,19 @@ function communeHtml(c) {
     // Paris arrondissements, Saint-Denis and Montreuil streets: the sector
     // depends on the street.
     const sum = communeSectorSummary(idx, c.i);
-    return `<article class="card"><h2>${name}</h2>${issues}
+    return card(
+      name,
+      `${issues}
       <p class="info">Le secteur dépend de la rue : tapez aussi le nom de la rue.</p>
-      <p class="small">Secteurs de cette commune dans l'index : ${sum.map((x) => `${esc(x.adult)} / ${esc(x.child)} (${x.n} voies)`).join(", ")}</p>${tier}
-    </article>`;
+      <p class="small">Secteurs de cette commune dans l'index : ${sum.map((x) => `${esc(x.adult)} / ${esc(x.child)} (${x.n} voies)`).join(", ")}</p>${tier}`,
+    );
   }
   if (!c.parts.length) {
     // Only Psycom guides have maps to fall back on; a commune missing from
     // another source has no guide entry under its department.
     const g = idx.data.guides[src(c)];
     const where = g ? `Commune absente de l'index du guide ${esc(g.title)}. Consultez les cartes du guide.` : "Commune absente des sources.";
-    return `<article class="card"><h2>${name}</h2><p class="warn">${where}</p>${issues}${g ? srcLink(src(c), 1, "Guide") : ""}${cpoaHtml(idx.data, "Secteur introuvable.")}${tier}</article>`;
+    return card(name, `<p class="warn">${where}</p>${issues}${g ? srcLink(src(c), 1, "Cartes des secteurs (guide)") : ""}${cpoaHtml(idx.data, "Secteur introuvable.")}${tier}`);
   }
   const multi = c.parts.length > 1;
   const parts = c.parts
@@ -389,7 +408,7 @@ function communeHtml(c) {
   // but not which quartier goes to which.
   const unknownSplit = idx.data.guides[src(c)].link ? " La source ne dit pas lesquels : renseignez-vous auprès des établissements désignés." : "";
   const split = multi ? `<p class="info">Commune partagée entre plusieurs secteurs : le quartier décide.${unknownSplit}</p>` : "";
-  return `<article class="card"><h2>${name}</h2>${split}${issues}${streetHint}${parts}${tier}</article>`;
+  return card(name, `${split}${issues}${streetHint}${parts}${tier}`);
 }
 
 // Query of the results on screen, so a keystroke that does not change the
@@ -874,12 +893,34 @@ initPage();
 $("#site").textContent = SITE;
 $("#site").href = `https://${SITE}`;
 
-/** Index the data of the current zone and show its sources in the footer. */
+/** Index the data of the current zone and show its date in the footer. */
 function useZone() {
   idx = buildIndex(zoneData(fullData, zone));
   const pending = zone === "fr" && !franceLoaded ? " Chargement des autres départements…" : "";
-  $("#meta").textContent = `Données : ${sourcesText(idx.data, Object.keys(idx.data.guides))}, extraites le ${fullData.generated}.${pending}`;
+  $("#meta").textContent = `Données extraites le ${fullData.generated}.${pending}`;
 }
+
+/**
+ * The #sources dialog of a result: the source links of its card, one per
+ * line, each saying what was read there, without repeats (a street card
+ * shows the same sector twice when several ranges share it). The sectors
+ * and structures of the result come first, then the sources of the
+ * discrepancies, then those of single structures (units).
+ * @param {Element} box the card (.card, or .sector of a sector code search)
+ */
+function showSources(box) {
+  const seen = new Set();
+  const rank = (x) => (x.closest("li.stl") ? 2 : x.closest(".issues") ? 1 : 0);
+  const items = [...box.querySelectorAll(".src")]
+    .filter((x) => !seen.has(x.textContent) && seen.add(x.textContent))
+    .sort((x, y) => rank(x) - rank(y));
+  $("#sources-list").innerHTML = items.map((x) => `<li>${x.innerHTML}</li>`).join("");
+  $("#sources").showModal();
+}
+out.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-sources]");
+  if (b) showSources(b.closest(".card, .sector"));
+});
 
 /** Re-index after a zone or data change, and redraw what is on screen. */
 function refreshZone() {

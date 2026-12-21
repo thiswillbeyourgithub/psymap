@@ -265,6 +265,10 @@ a { color: var(--accent-text); }
   margin: 0 0 0.7rem;
 }
 .card h2 { font-size: 1.05rem; margin: 0 0 0.4rem; }
+/* "Sources" button of a result (app.js card), at the end of its heading. */
+.srcbtn { float: right; padding: 0 0 0 0.5rem; font-weight: normal; }
+#sources-list { padding-left: 1.1rem; }
+#sources-list li { margin: 0.4rem 0; }
 .cp { color: var(--muted); font-weight: normal; font-size: 0.85rem; }
 .row { border-top: 1px solid var(--line); padding-top: 0.5rem; margin-top: 0.5rem; }
 .card > .row:first-of-type { border-top: 0; margin-top: 0; padding-top: 0; }
@@ -535,7 +539,7 @@ button.primary {
   .item { border-color: #999; border-left-color: #000; padding-right: 0.8rem; }
   .cpoa { border-color: #000; }
   /* Guide links are for the clinician, not the patient. */
-  .src { display: none; }
+  .src, .srcbtn { display: none; }
 }
 /* #q has its own clear button: hide the native one of type=search. */
 #q::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
