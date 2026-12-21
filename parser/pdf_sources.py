@@ -1470,6 +1470,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     # and Lormont in 33G11 on the ANAP map. Bordeaux is not split on the
     # ANAP map: Caudéran is in 33G06 through its pôle (UNIVA, with Le
     # Bouscat), Bordeaux Nord 33G08 and Bordeaux Centre 33G09 per retab.fr.
+    # The other sectors keep their FINESS units after the page's CMP at the
+    # same town (keep_finess): the pages give no code, so the sector of those
+    # CMPs is FINESS's (33G01 33G03 33G05 33G07, 33G10 33G12-G15).
     "ch-perrens-cmp": {
         "name": "Page « Centres Médico-Psychologiques (CMP) », site du CH Charles Perrens, juin 2026",
         "title": "CH Charles Perrens, centres médico-psychologiques",
@@ -1479,6 +1482,7 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "1b666bfeb7898f421bd565d288016d57d4448c9bd5836d1efa226bb8d1c11996",
         "file": "ch-perrens-cmp-2026.html",
+        "keep_finess": True,
     },
     "ch-cadillac-cmp-adultes": {
         "name": "Page « Centres médico-psychologiques adultes et personnes âgées », site du CH de Cadillac, décembre 2026",
@@ -1489,6 +1493,7 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "9e7edc5b62ec1a74c057720bdf96adbf540b95f753b210c16905b194021fff00",
         "file": "ch-cadillac-cmp-adultes-2026.html",
+        "keep_finess": True,
     },
     # Ardennes, CH Bélair. One page per CMP, named by sector (Vallée de la
     # Meuse, Rethélois, Sedanais, Vouzinois) without code. The towns tie them:

@@ -298,6 +298,18 @@ ch-mont-de-marsan-secteur-landes-sud,0,40G03,CMP de Mugron,Maison du Pays/ Offic
 ch-perrens-cmp,0,33G06,CMP Caudéran,"19 Boulevard du Président Wilson 33200 Bordeaux",05 56 57 86 76,"Pôle UNIVA (Eysines, Le Bouscat, Caudéran) : la page ne donne pas de code, Bordeaux n'est pas découpée sur l'ANAP."
 ch-perrens-cmp,0,33G08,CMP Bordeaux Nord,"Tour Mozart, 2 rue Jean Artus, 33300 Bordeaux",05 56 11 31 10,"Pôle BSM. Code 33G08 d'après retab.fr, la page ne donne pas de code."
 ch-perrens-cmp,0,33G09,CMP Bordeaux Centre,"rue du Commandant Arnould, 33000 Bordeaux",05 56 33 38 00,"Pôle BSM, au 69 (la page a une coquille dans le numéro). Code 33G09 d'après retab.fr, la page ne donne pas de code."
+ch-perrens-cmp,0,33G01,CMP Castelnau,"Place Aristide Briand, 33480 Castelnau de Médoc",05 56 90 09 39,"Pôle PUMA. Secteur du CMP FINESS de Castelnau (05 57 71 99 39 sur FINESS), la page ne donne pas de code."
+ch-perrens-cmp,0,33G03,CMP Pessac,"Bâtiment du Conseil Général, 10 avenue Pierre Wiehn, 33600 Pessac",05 56 56 35 16,"Pôle PGU. Secteur du CMP FINESS à la même adresse, la page ne donne pas de code."
+ch-perrens-cmp,0,33G05,CMP Eysines,"16 rue du lieutenant Villemeur, 33320 Eysines",05 56 57 86 76,"Pôle UNIVA. Secteur du CMP FINESS à la même adresse, la page ne donne pas de code."
+ch-perrens-cmp,0,33G07,CMP Talence,"36 cours Maréchal Gallieni, 33400 Talence",05 56 56 35 16,"Pôle PGU. Secteur du CMP FINESS de Talence (22 rue Pierre Curie sur FINESS), la page ne donne pas de code."
+ch-cadillac-cmp-adultes,0,33G10,CMP Créon,"40 rue Geynet, 33670 Créon",05 56 23 21 42,"Secteur du CMP FINESS à la même adresse, la page ne donne pas de code."
+ch-cadillac-cmp-adultes,0,33G12,CMP Cenon,"2 bis rue Pauline Kergomard, 33150 Cenon",05 56 86 01 39,"Secteur des CMP FINESS à la même adresse, la page ne donne pas de code."
+ch-cadillac-cmp-adultes,0,33G12,CMP Bègles,"44 rue du Prêche, 33130 Bègles",05 56 49 41 65,
+ch-cadillac-cmp-adultes,0,33G13,CMP Cestas,"Résidence ""Le Pigeonnier"" 2, place du Chamoine Patry, 33610 Cestas",05 56 21 62 10,"Secteur des CMP FINESS à la même adresse, la page ne donne pas de code."
+ch-cadillac-cmp-adultes,0,33G13,CMP Villenave d'Ornon,"570 route de Toulouse, 33140 Villenave d'Ornon",05 56 87 89 66,
+ch-cadillac-cmp-adultes,0,33G14,CMP Langon,"2 cours du XIV juillet, 33210 Langon",05 56 76 82 76,"Secteur du CMP FINESS de Langon (72 rue du XIV Juillet sur FINESS), la page ne donne pas de code."
+ch-cadillac-cmp-adultes,0,33G15,CMP La Réole,"place Saint Michel, 33190 La Réole",05 56 71 20 05,"Secteur des CMP FINESS à la même adresse, la page ne donne pas de code."
+ch-cadillac-cmp-adultes,0,33G15,CMP « Le Pourret » Cadillac-sur-Garonne,"17 rue du Pourret, 33410 Cadillac sur Garonne",05 56 76 76 80,
 arseaa-cmp-31i03,0,31I03,CMP - AED Saint-Léon,"10, rue Saint Léon 31400 Toulouse",05 61 52 48 37,Enfants et adolescents de 3 à 17 ans.
 arseaa-cmp-31i03,0,31I03,CMP - AED de Balma,"60 avenue Gaston Doumergue 31130 Balma",05 61 24 23 95,Enfants et adolescents de 3 à 17 ans.
 arseaa-cmp-31i03,0,31I03,CMP - AED de Castanet Tolosan,"1 rue Pierre Boissin Bâtiment A 31320 Castanet Tolosan",05 61 00 32 17,Enfants et adolescents de 3 à 17 ans.
