@@ -367,6 +367,10 @@ being reviewed. Each one is parsed by its own module:
 - "unafam-corse-lieux-de-soins-jeunes": transcribed_cmps.py (Corse, web page).
 - "sante-fr-cmp-nord-adultes-ajaccio": transcribed_cmps.py (Corse, web page).
 - "sante-fr-cmp-enfants-rundinella-ajaccio": transcribed_cmps.py (Corse, web page).
+- "institut-camille-miret-cmp": transcribed_cmps.py (Occitanie, web page).
+- "institut-camille-miret-psychiatrie-enfant": transcribed_cmps.py (Occitanie, web page).
+- "ght09-cmp-enfants-saint-girons": transcribed_cmps.py (Occitanie, web page).
+- "ch-montauban-pedopsychiatrie-cmp": transcribed_cmps.py (Occitanie, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6517,6 +6521,53 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "8b84954ea7cac478ad3297958fc4ddbf4ba7ad0fccacb374641810c47c89b1af",
         "file": "sante-fr-cmp-enfants-rundinella-ajaccio-2026.html",
+        "keep_finess": True,
+    },
+    # Lot, Ariège, Tarn-et-Garonne. Pages des CMP de l'Institut Camille Miret (46G02, 46I01), du GHT
+    # de l'Ariège (09I01) et du CH de Montauban (82I01), sans code : secteur de la commune (carte ANAP).
+    # FINESS gardé à côté. Web pages.
+    "institut-camille-miret-cmp": {
+        "name": "Institut Camille Miret",
+        "title": "Centres médico-psychologiques (CMP)",
+        "edition": "juillet 2026",
+        "url": "https://www.institut-camille-miret.fr/centres-medico-psychologiques-cmp/",
+        "archive": "https://web.archive.org/web/20260712183558id_/https://www.institut-camille-miret.fr/centres-medico-psychologiques-cmp/",
+        "pinned": "archive",
+        "sha256": "53a30db05e142a7ac6de32bd0c6e1143f0dc433a86e73dd84333f1873b54ef8f",
+        "file": "institut-camille-miret-cmp-2026.html",
+        "keep_finess": True,
+    },
+    "institut-camille-miret-psychiatrie-enfant": {
+        "name": "Institut Camille Miret",
+        "title": "Psychiatrie enfant",
+        "edition": "juillet 2026",
+        "url": "https://www.institut-camille-miret.fr/offre-de-soins/psychiatrie/psychiatrie-enfant/",
+        "archive": "https://web.archive.org/web/20260711044307id_/https://www.institut-camille-miret.fr/offre-de-soins/psychiatrie/psychiatrie-enfant/",
+        "pinned": "archive",
+        "sha256": "03987c3eed9f0729b440481e17b105cb7e8f164d676ce0830bec1c66593d228b",
+        "file": "institut-camille-miret-psychiatrie-enfant-2026.html",
+        "keep_finess": True,
+    },
+    "ght09-cmp-enfants-saint-girons": {
+        "name": "GHT de l'Ariège",
+        "title": "CMP enfants Saint-Girons, CATTP Lorry (CHAC)",
+        "edition": "juillet 2026",
+        "url": "https://www.ght09.fr/cmp-enfants-saint-girons-cattp-lorry-chac/",
+        "archive": "https://web.archive.org/web/20260718180122id_/https://www.ght09.fr/cmp-enfants-saint-girons-cattp-lorry-chac/",
+        "pinned": "archive",
+        "sha256": "b468718c1a75c435a2faed06a60bda67fb3279e1d6141bd73a54941af68b580e",
+        "file": "ght09-cmp-enfants-saint-girons-2026.html",
+        "keep_finess": True,
+    },
+    "ch-montauban-pedopsychiatrie-cmp": {
+        "name": "CH de Montauban",
+        "title": "Psychiatrie enfant adolescent : centres médico-psychologiques",
+        "edition": "avril 2026",
+        "url": "https://www.ch-montauban.fr/pole/pole-psychiatrie-adulte/psychiatrie-enfant-adolescent/page/centres-medicaux-psychologiques/",
+        "archive": "https://web.archive.org/web/20260415132240id_/https://www.ch-montauban.fr/pole/pole-psychiatrie-adulte/psychiatrie-enfant-adolescent/page/centres-medicaux-psychologiques/",
+        "pinned": "archive",
+        "sha256": "ff7e54a269caff09ef53f7c09084d4e9824645528225c5650e5f8ad1b78085b0",
+        "file": "ch-montauban-pedopsychiatrie-cmp-2026.html",
         "keep_finess": True,
     },
 }
