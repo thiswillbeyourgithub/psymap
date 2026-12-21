@@ -18,6 +18,8 @@ import re
 
 import pytest
 
+from pdf_sources import PDF_SOURCES
+
 STREET_LABEL, STREET_COMMUNE, STREET_QUAL, STREET_RANGES, STREET_ADULT, STREET_CHILD, STREET_PAGE = range(7)
 
 # Official communes the guides do not list, checked by hand.
@@ -40,6 +42,9 @@ PSYCOM_DEPTS = {"75", "77", "78", "91", "92", "93", "94", "95"}
 # data["guides"], named by the "g" key of their records).
 HDF_DEPTS = {"60", "02"}
 HDF_SOURCES = {"hdf-arrete", "f2rsm-cmp"}
+# Newer fiches of CMPs listed by an IDF guide, cited by their structures
+# (pdf_sources.py "first").
+FIRST_SOURCES = {key for key, v in PDF_SOURCES.items() if v.get("first")}
 
 
 def source(record: dict) -> str:
@@ -83,7 +88,7 @@ def test_every_department_is_indexed(data: dict) -> None:
     # "anap" and "finess": cited by the mismatch and unlisted issues only
     # (parser/issues.py); "ban": the source of the approximate streets
     # (parser/ban.py).
-    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES | {"anap", "ban", "finess"}
+    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES | FIRST_SOURCES | {"anap", "ban", "finess"}
 
 
 def test_idf_communes_come_first(data: dict) -> None:
@@ -404,3 +409,18 @@ def test_finess_unlisted_are_issues(data: dict) -> None:
     assert not [i for i in unlisted if "Desmoulin" in i["text"]]
     # Not a flood: the sources list most FINESS CMPs.
     assert 30 <= len(unlisted) <= 200
+
+
+def test_first_fiches_replace_only_their_guide_cmp(data: dict) -> None:
+    """A dated Santé.fr fiche of a CMP comes first in its Psycom guide sector
+    and replaces the guide's copy of that CMP only (build_data
+    append_structures, "first"). Regression: "CMP - Rabelais", 5 rue
+    Rabelais, was dropped for the Jacinthe fiche at 5 av. du Dr Fleming (same
+    number and postcode), and the Jean Wier centre and flats at 5 rue
+    Michelet (not named CMP) for the CMP fiche at 4 rue Michelet."""
+    names = lambda code: [st["n"] for st in data["sectors"][code]["st"]]
+    g02, g09, g01 = names("92G02"), names("92G09"), names("92G01")
+    assert g02[0] == "CMP adultes Jacinthe" and "CMP - Rabelais" in g02 and not any("Jacinthes" in n for n in g02)
+    assert g09[0] == "CMP de psychiatrie générale Jean Wier" and "CMP Jean Wier" not in g09
+    assert "Centre Jean Wier" in g09 and any(n.startswith("Appartements Thérapeutiques") for n in g09)
+    assert g01[:2] == ["CMP adultes Jean-Jaurès", "CMP adultes La Croix Rouge"] and "CATTP" in g01

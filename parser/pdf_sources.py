@@ -553,6 +553,12 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-adulte-carbonne-31g02": transcribed_cmps.py (Haute-Garonne, web page, append).
 - "sante-fr-cmp-adulte-nailloux-31g04": transcribed_cmps.py (Haute-Garonne, web page, append).
 - "sante-fr-cmp-adulte-colomiers-31g06": transcribed_cmps.py (Haute-Garonne, web page, append).
+- "sante-fr-cmp-adultes-jean-jaures-92g01": transcribed_cmps.py (Hauts-de-Seine, web page, first).
+- "sante-fr-cmp-adultes-la-croix-rouge-92g01": transcribed_cmps.py (Hauts-de-Seine, web page, first).
+- "sante-fr-cmp-adultes-jacinthe-92g02": transcribed_cmps.py (Hauts-de-Seine, web page, first).
+- "sante-fr-cmp-de-psychiarie-generale-jean-wier-92g09": transcribed_cmps.py (Hauts-de-Seine, web page, first).
+- "sante-fr-cmp-de-psychiatrie-generale-92g20": transcribed_cmps.py (Hauts-de-Seine, web page, first).
+- "sante-fr-cmp-enfants-et-adolesent-chaville-sevres-92i05": transcribed_cmps.py (Hauts-de-Seine, web page, first).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8935,6 +8941,76 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "acce6f04c6544addaac1a3474e61eabdaff78af76d5a5f170e9905a42bb0f722",
         "file": "sante-fr-cmp-adulte-colomiers-31g06-2026.html",
         "append": True,
+    },
+    # Santé.fr (ROR) pages of CMPs of the Hauts-de-Seine, with the sector code in
+    # their URL, archived in 2026: each goes first in its sector of the 2018
+    # Psycom guide and replaces the guide's copy of the same CMP, the other
+    # structures of the guide staying listed (first). First phone of each page.
+    "sante-fr-cmp-adultes-jean-jaures-92g01": {
+        "name": "Fiche « CMP adultes Jean-Jaurès » (92G01), Santé.fr, mai 2026",
+        "title": "Santé.fr, CMP adultes Jean-Jaurès (92G01)",
+        "edition": "mai 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/gennevilliers/cmp-cattp-adultes-jean-jaures-92g01/cmp-adultes-jean-jaures-92g01",
+        "archive": "https://web.archive.org/web/20260521211121id_/https://www.sante.fr/centre-medico-psychologique-cmp/gennevilliers/cmp-cattp-adultes-jean-jaures-92g01/cmp-adultes-jean-jaures-92g01",
+        "pinned": "archive",
+        "sha256": "0b44a03447404c98ced6f35af497b484b51d1f84d5685ea2dc482744c28488f5",
+        "file": "sante-fr-cmp-adultes-jean-jaures-92g01-2026.html",
+        "first": True,
+    },
+    "sante-fr-cmp-adultes-la-croix-rouge-92g01": {
+        "name": "Fiche « CMP adultes La Croix Rouge » (92G01), Santé.fr, mai 2026",
+        "title": "Santé.fr, CMP adultes La Croix Rouge (92G01)",
+        "edition": "mai 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/villeneuve-la-garenne/cmp-adultes-la-croix-rouge-92g01/cmp-adultes-la-croix-rouge-92g01",
+        "archive": "https://web.archive.org/web/20260510060306id_/https://www.sante.fr/centre-medico-psychologique-cmp/villeneuve-la-garenne/cmp-adultes-la-croix-rouge-92g01/cmp-adultes-la-croix-rouge-92g01",
+        "pinned": "archive",
+        "sha256": "981184e4b91b7fb24fd8bc1770a691893518d789d9951c1eed572344f6faa754",
+        "file": "sante-fr-cmp-adultes-la-croix-rouge-92g01-2026.html",
+        "first": True,
+    },
+    "sante-fr-cmp-adultes-jacinthe-92g02": {
+        "name": "Fiche « CMP adultes Jacinthe » (92G02), Santé.fr, mai 2026",
+        "title": "Santé.fr, CMP adultes Jacinthe (92G02)",
+        "edition": "mai 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/asnieres-sur-seine/cmp-adultes-jacinthe-92g02/cmp-adultes-jacinthe-92g02",
+        "archive": "https://web.archive.org/web/20260510173725id_/https://www.sante.fr/centre-medico-psychologique-cmp/asnieres-sur-seine/cmp-adultes-jacinthe-92g02/cmp-adultes-jacinthe-92g02",
+        "pinned": "archive",
+        "sha256": "65f3a01555f94d718695aad6f289412824a131732aea4efe8c09083355397828",
+        "file": "sante-fr-cmp-adultes-jacinthe-92g02-2026.html",
+        "first": True,
+    },
+    "sante-fr-cmp-de-psychiarie-generale-jean-wier-92g09": {
+        "name": "Fiche « CMP de psychiatrie générale Jean Wier » (92G09), Santé.fr, juillet 2026",
+        "title": "Santé.fr, CMP de psychiatrie générale Jean Wier (92G09)",
+        "edition": "juillet 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/suresnes/hdj-cmp-92g09-jean-wier/cmp-de-psychiarie-generale-jean-wier",
+        "archive": "https://web.archive.org/web/20260721074804id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/suresnes/hdj-cmp-92g09-jean-wier/cmp-de-psychiarie-generale-jean-wier",
+        "pinned": "archive",
+        "sha256": "efcc7f27decc85e2383eeb2de59f5f876183573122acc633d6fab34e9074635f",
+        "file": "sante-fr-cmp-de-psychiarie-generale-jean-wier-92g09-2026.html",
+        "first": True,
+    },
+    "sante-fr-cmp-de-psychiatrie-generale-92g20": {
+        "name": "Fiche « CMP de psychiatrie générale 92G20 » (92G20), Santé.fr, juillet 2026",
+        "title": "Santé.fr, CMP de psychiatrie générale 92G20 (92G20)",
+        "edition": "juillet 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/chatenay-malabry/hdj-cmp-cattp-92g20/cmp-de-psychiatrie-generale-92g20",
+        "archive": "https://web.archive.org/web/20260715215737id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/chatenay-malabry/hdj-cmp-cattp-92g20/cmp-de-psychiatrie-generale-92g20",
+        "pinned": "archive",
+        "sha256": "94ef705a52d072bf0ff6c1c084da3e0e1556114d96e53a690af20df9294f1cc7",
+        "file": "sante-fr-cmp-de-psychiatrie-generale-92g20-2026.html",
+        "first": True,
+    },
+    "sante-fr-cmp-enfants-et-adolesent-chaville-sevres-92i05": {
+        "name": "Fiche « CMP enfants et adolescents Chaville-Sèvres » (92I05), Santé.fr, mai 2026",
+        "title": "Santé.fr, CMP enfants et adolescents Chaville-Sèvres (92I05)",
+        "edition": "mai 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/chaville/cmp-92i05-enfants-chavisevres/cmp-enfants-et-adolesent-chaville-sevres",
+        "archive": "https://web.archive.org/web/20260510232017id_/https://www.sante.fr/centre-medico-psychologique-cmp/chaville/cmp-92i05-enfants-chavisevres/cmp-enfants-et-adolesent-chaville-sevres",
+        "pinned": "archive",
+        "sha256": "1e837f496d712fb951ff7f9c2056960678c507aea4c5a805fca633acedf20481",
+        "file": "sante-fr-cmp-enfants-et-adolesent-chaville-sevres-92i05-2026.html",
+        "first": True,
     },
 }
 

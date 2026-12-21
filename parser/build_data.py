@@ -216,7 +216,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.243.0"
+__version__ = "0.244.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1427,9 +1427,10 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
     key : str
         Key in pdf_sources.PDF_SOURCES of their document, "" to cite none.
     first : bool
-        Put the CMPs first and drop the structures they match (the older
-        copy of the same CMP); by default a matched CMP is skipped and the
-        others come last.
+        Put the CMPs first, after those of the sources added before, and
+        drop the structures they match, even at another number of the same
+        street (the older copy of the same CMP);
+        by default a matched CMP is skipped and the others come last.
 
     Examples
     --------
@@ -1448,17 +1449,18 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
     ... ], key="sante-fr-x", first=True)
     >>> [(s["n"], s.get("g")) for s in sectors["92G01"]["st"]]
     [('CMP de Gennevilliers', 'sante-fr-x'), ('CMP de Villeneuve', 'sante-fr-x'), ('HDJ', None)]
+    >>> append_structures(sectors, [Cmp(code="92G01", name="CMP de Clichy", address="2 rue Y, 92110 Clichy", phones=[], page=0)], key="sante-fr-y", first=True)
+    >>> [s["n"] for s in sectors["92G01"]["st"]]
+    ['CMP de Gennevilliers', 'CMP de Villeneuve', 'CMP de Clichy', 'HDJ']
     """
-    added: dict[str, int] = {}
     for cmp in cmps:
         st = sectors[cmp.code]["st"]
-        same = [s for s in st if same_structure(cmp, Cmp(code=cmp.code, name=s["n"], address=s["a"], phones=[], page=0))]
+        same = [s for s in st if same_structure(cmp, Cmp(code=cmp.code, name=s["n"], address=s["a"], phones=[], page=0), moved=first)]
         new = [{**s, **({"g": key} if key else {})} for s in cmp_structures([cmp])]
         if first:
-            i = added.get(cmp.code, 0)
             kept = [s for s in st if s not in same]
+            i = next((n for n, s in enumerate(kept) if "g" not in s), len(kept))
             st[:] = kept[:i] + new + kept[i:]
-            added[cmp.code] = i + 1
         elif not same:
             st += new
 

@@ -204,7 +204,7 @@ def kinds(name: str) -> set[str]:
     return found or {"cmp"}
 
 
-def same_structure(a: Cmp, b: Cmp) -> bool:
+def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     """
     Whether two structures of a sector are the same one: a kind in common (`kinds`),
     same postcode and same house number (or the same street words when
@@ -213,7 +213,11 @@ def same_structure(a: Cmp, b: Cmp) -> bool:
     address of a CMP stays. FINESS often gives a CEDEX postcode (43009 for
     43000 Le Puy-en-Velay): another postcode of the same town also matches,
     but then the street words must match too (35 boulevard Hugues 13012 and
-    35 rue Paradis 13001 are two places of Marseille).
+    35 rue Paradis 13001 are two places of Marseille). With `moved`, for a
+    newer fiche of a CMP against a guide that lists every kind of unit
+    (build_data: sources with "first"), both must be named CMP, and the
+    street words (street types aside) must match while the house numbers
+    may differ (a CMP that moved along its street).
 
     >>> c = lambda n, a: Cmp(code="03G01", name=n, address=a, phones=[], page=0)
     >>> s = c("CMP adultes", "107 Rue Jean de Lingendes, 03290 Dompierre-sur-Besbre")
@@ -231,8 +235,20 @@ def same_structure(a: Cmp, b: Cmp) -> bool:
     >>> m = c("CMP", "35 Boulevard Hugues, 13012 Marseille")
     >>> same_structure(m, c("CMP", "35, rue Paradis, 13001 Marseille")), same_structure(m, c("CMP", "35, rue Paradis, 13012 Marseille"))
     (False, True)
+    >>> j = c("CMP de psychiatrie générale Jean Wier", "4 Rue Michelet, 92150 Suresnes")
+    >>> same_structure(j, c("CMP Jean Wier", "5 rue Michelet, 92150 SURESNES")), same_structure(j, c("CMP Jean Wier", "5 rue Michelet, 92150 SURESNES"), moved=True)
+    (False, True)
+    >>> same_structure(j, c("Appartements Thérapeutiques", "5 rue Michelet, 92150 SURESNES"), moved=True)
+    False
+    >>> f = c("CMP adultes Jacinthe", "5 Avenue du Docteur Fleming, 92600 Asnières-sur-Seine")
+    >>> same_structure(f, c("CMP - Rabelais", "5 rue Rabelais, 92600 ASNIÈRES-SUR-SEINE"), moved=True), same_structure(f, c("CMP - Rabelais", "5 avenue Rabelais, 92600 ASNIÈRES-SUR-SEINE"), moved=True)
+    (False, False)
+    >>> same_structure(c("CMP", "259 Avenue Roger Salengro, 92370 Chaville"), c("Centre Médico-Psychologique", "259 av. Roger Salengro, 92370 CHAVILLE"), moved=True)
+    True
     """
     if not kinds(a.name) & kinds(b.name):
+        return False
+    if moved and not all(re.search(r"\bCMP|\bCENTRE MEDICO.?PSYCHOLOGIQUE", norm(x.name)) for x in (a, b)):
         return False
     place = [re.fullmatch(r"(.*)\b(\d{5})\b(.*)", norm(x.address)) for x in (a, b)]
     if not place[0] or not place[1]:
@@ -241,6 +257,8 @@ def same_structure(a: Cmp, b: Cmp) -> bool:
     words = [set(re.findall(r"[A-Z]{4,}", x)) for x in street]
     if cp[0] != cp[1] and (re.sub(r" ?CEDEX.*", "", town[0]) != re.sub(r" ?CEDEX.*", "", town[1]) or not words[0] & words[1]):
         return False
+    if moved:
+        return bool((words[0] & words[1]) - {w for v in STREET_TYPES.values() for w in norm(v).split()})
     num = [re.match(r"(\d+)\b", x) for x in street]
     if num[0] and num[1]:
         return num[0].group(1) == num[1].group(1)

@@ -114,7 +114,10 @@ def test_every_sector_phone_is_attributed(data: dict) -> None:
     header, and its phone 01 34 23 20 01 was shown nowhere.
 
     Only the pages of sectors with their own block are scanned: a block that
-    continues on the next page is not checked past the page break.
+    continues on the next page is not checked past the page break. Neither
+    are those of sectors whose guide CMP was replaced by a newer fiche
+    (pdf_sources.py "first": a structure citing its own "g"), the guide's
+    phone of that CMP being dropped on purpose.
     """
     known: dict[str, set[str]] = collections.defaultdict(set)
     pages: dict[str, set[int]] = collections.defaultdict(set)
@@ -123,7 +126,7 @@ def test_every_sector_phone_is_attributed(data: dict) -> None:
             continue
         for st in s["st"]:
             known[s["d"]] |= set(st["p"]) | set(st.get("f", []))
-        if s["own"]:
+        if s["own"] and not any("g" in st for st in s["st"]):
             pages[s["d"]].add(s["page"])
     missing_pdfs = [d for d in pages if not guide_path(d).exists()]
     if missing_pdfs:

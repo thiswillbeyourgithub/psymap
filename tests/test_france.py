@@ -18,6 +18,7 @@ import re
 
 from datafile import merge_data
 from departments import DEPT_NAMES
+from pdf_sources import PDF_SOURCES
 from transcribed_cmps import read_transcribed_cmps
 
 PSYCOM_DEPTS = {"75", "77", "78", "91", "92", "93", "94", "95"}
@@ -47,7 +48,10 @@ MARCHANT_SECTORS = {f"31G0{n}" for n in range(1, 9)}
 CMP_SOURCES = {"f2rsm-cmp": CMP_ONLY_DEPTS, "ghr-cmp": {"35"}, "chgm-cmp": {"31"}}
 # The documents of transcribed_cmps.py with the departments of their sectors,
 # e.g. {"epsan-secteurs": {"67"}}. A web page is cited as a whole (page 0).
-TRANSCRIBED_SOURCES = {key: {c.code[:2] for c in cmps} for key, cmps in read_transcribed_cmps().items()}
+# Not the "first" ones, which complete the IDF guides (web/data.jsonl).
+TRANSCRIBED_SOURCES = {
+    key: {c.code[:2] for c in cmps} for key, cmps in read_transcribed_cmps().items() if not PDF_SOURCES[key].get("first")
+}
 
 
 def test_departments(france: dict) -> None:
