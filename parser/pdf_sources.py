@@ -523,6 +523,9 @@ being reviewed. Each one is parsed by its own module:
 - "dac87-centre-proximite-saint-yrieix": transcribed_cmps.py (Haute-Vienne, web page, keep_finess).
 - "dac64-cmpea-bayonne": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
 - "dac64-cmpea-saint-jean-pied-de-port": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
+- "dac86-cmp-enfants-chatellerault": transcribed_cmps.py (Vienne, web page, keep_finess).
+- "dac86-cmpea-martin-luther-king": transcribed_cmps.py (Vienne, web page, keep_finess).
+- "dac86-cmpea-pre-medard": transcribed_cmps.py (Vienne, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8507,6 +8510,43 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "1396c9fcae389099e41def548e6029859fc90da7b05a38647901165d65fc6845",
         "file": "dac64-cmpea-saint-jean-pied-de-port-2026.html",
+        "keep_finess": True,
+    },
+    # Annuaire of the DAC 86 (Dispositif d'appui à la coordination de la Vienne),
+    # CH Henri Laborit child CMP cards, archived by Save Page Now. No sector code:
+    # Châtellerault gets the ANAP sector of its commune (86I01); the two Poitiers
+    # CMPEA list communes of 86I01 and 86I02. FINESS units kept (keep_finess).
+    "dac86-cmp-enfants-chatellerault": {
+        "name": "Fiche « CMP pour enfants de Châtellerault » de l'annuaire du DAC 86, décembre 2026",
+        "title": "Annuaire DAC 86, CMP pour enfants de Châtellerault",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-86.fr/node/12722",
+        "archive": "https://web.archive.org/web/20261221115800id_/https://annuaire.dac-86.fr/node/12722",
+        "pinned": "archive",
+        "sha256": "30aace683dad93b2bc95814e290648ffd606db234cb715cd0c3b79762be5ad72",
+        "file": "dac86-cmp-enfants-chatellerault-2026.html",
+        "keep_finess": True,
+    },
+    "dac86-cmpea-martin-luther-king": {
+        "name": "Fiche « CMPEA Martin Luther King » de l'annuaire du DAC 86, décembre 2026",
+        "title": "Annuaire DAC 86, CMPEA Martin Luther King",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-86.fr/node/12635",
+        "archive": "https://web.archive.org/web/20261221115840id_/https://annuaire.dac-86.fr/node/12635",
+        "pinned": "archive",
+        "sha256": "d30917a5fddc6f5ab3ea49d8a792264057ed73477ea4b70c146d9f3c416a7d15",
+        "file": "dac86-cmpea-martin-luther-king-2026.html",
+        "keep_finess": True,
+    },
+    "dac86-cmpea-pre-medard": {
+        "name": "Fiche « CMPEA Pré Médard » de l'annuaire du DAC 86, décembre 2026",
+        "title": "Annuaire DAC 86, CMPEA Pré Médard",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-86.fr/node/12633",
+        "archive": "https://web.archive.org/web/20261221115921id_/https://annuaire.dac-86.fr/node/12633",
+        "pinned": "archive",
+        "sha256": "c32b9aa60f99a8499f288f49f34bb3bf907a83ac17fd8fb771218d1093e5eed9",
+        "file": "dac86-cmpea-pre-medard-2026.html",
         "keep_finess": True,
     },
 }
