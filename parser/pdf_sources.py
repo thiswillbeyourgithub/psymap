@@ -371,6 +371,10 @@ being reviewed. Each one is parsed by its own module:
 - "institut-camille-miret-psychiatrie-enfant": transcribed_cmps.py (Occitanie, web page).
 - "ght09-cmp-enfants-saint-girons": transcribed_cmps.py (Occitanie, web page).
 - "ch-montauban-pedopsychiatrie-cmp": transcribed_cmps.py (Occitanie, web page).
+- "correze-fr-cmp-tulle": transcribed_cmps.py (Corrèze, Indre, web page).
+- "ch-brive-cmp-adultes": transcribed_cmps.py (Corrèze, Indre, web page).
+- "mdph36-cmp-departemental-pivot-chateauroux": transcribed_cmps.py (Corrèze, Indre, web page).
+- "ch-chateauroux-le-blanc-psychiatrie-infanto-juvenile": transcribed_cmps.py (Corrèze, Indre, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6568,6 +6572,53 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "ff7e54a269caff09ef53f7c09084d4e9824645528225c5650e5f8ad1b78085b0",
         "file": "ch-montauban-pedopsychiatrie-cmp-2026.html",
+        "keep_finess": True,
+    },
+    # Corrèze, Indre. Pages du département de la Corrèze (CMP Tulle), du CH de Brive, de la MDPH de
+    # l'Indre (CMP pivot de Châteauroux) et du service de psychiatrie infanto-juvénile du CH
+    # Châteauroux-Le Blanc, sans code : secteur de la commune (carte ANAP). FINESS gardé à côté. Web pages.
+    "correze-fr-cmp-tulle": {
+        "name": "Département de la Corrèze",
+        "title": "CMP (Centre médico psychologique) Tulle",
+        "edition": "avril 2025",
+        "url": "https://www.correze.fr/cmp-centre-medico-psychologique-tulle",
+        "archive": "https://web.archive.org/web/20250421183233id_/https://www.correze.fr/cmp-centre-medico-psychologique-tulle",
+        "pinned": "archive",
+        "sha256": "9b1d523c21db65ef687f56c93e5225b9c3d569938fdbf768cb260b4faac7e1cb",
+        "file": "correze-fr-cmp-tulle-2025.html",
+        "keep_finess": True,
+    },
+    "ch-brive-cmp-adultes": {
+        "name": "CH de Brive",
+        "title": "Centre médico-psychologique (CMP)",
+        "edition": "mai 2026",
+        "url": "https://ch-brive.fr/service/centre-medico-psychologique-cmp/",
+        "archive": "https://web.archive.org/web/20260512215811id_/https://ch-brive.fr/service/centre-medico-psychologique-cmp/",
+        "pinned": "archive",
+        "sha256": "8b055df2d9889e7bd4ba67cb50cfc84cf977e7fc85cc77d78b936eb01f1f00b8",
+        "file": "ch-brive-cmp-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "mdph36-cmp-departemental-pivot-chateauroux": {
+        "name": "MDPH de l'Indre",
+        "title": "Centre médico-psychologique départemental pivot de Châteauroux (CMPDP)",
+        "edition": "septembre 2025",
+        "url": "https://www.mdph36.fr/partenaire/centre-medico-psychologique-departemental-pivot-de-chateauroux-cmpdp/",
+        "archive": "https://web.archive.org/web/20250914142224id_/https://www.mdph36.fr/partenaire/centre-medico-psychologique-departemental-pivot-de-chateauroux-cmpdp/",
+        "pinned": "archive",
+        "sha256": "aca797c6070ef07b405f5457000161c7725cc75512e7bbb116711d18d7edb4a2",
+        "file": "mdph36-cmp-departemental-pivot-chateauroux-2025.html",
+        "keep_finess": True,
+    },
+    "ch-chateauroux-le-blanc-psychiatrie-infanto-juvenile": {
+        "name": "CH Châteauroux-Le Blanc",
+        "title": "Psychiatrie infanto-juvénile (S.P.I.J)",
+        "edition": "juin 2025",
+        "url": "https://www.ch-chateauroux-leblanc.fr/offresoinsch/16/psychiatrie-infanto-juvenile-s-p-i-j-",
+        "archive": "https://web.archive.org/web/20250621105328id_/https://www.ch-chateauroux-leblanc.fr/offresoinsch/16/psychiatrie-infanto-juvenile-s-p-i-j-",
+        "pinned": "archive",
+        "sha256": "72caabdf7b1c0d757a017606cc24ee5bbad93c277497f1d1a543528a2965a98c",
+        "file": "ch-chateauroux-le-blanc-psychiatrie-infanto-juvenile-2025.html",
         "keep_finess": True,
     },
 }
