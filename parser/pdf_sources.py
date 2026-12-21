@@ -343,6 +343,11 @@ being reviewed. Each one is parsed by its own module:
 - "ch-dax-centre-sante-mentale": transcribed_cmps.py (Landes, web page).
 - "ch-dax-cmp-adultes-tyrosse": transcribed_cmps.py (Landes, web page).
 - "ch-dax-cmpea-tyrosse": transcribed_cmps.py (Landes, web page).
+- "unafam-gard-guide": transcribed_cmps.py (Gard, PDF guide).
+- "sante-fr-cmp-adulte-anduze-30g07": transcribed_cmps.py (Gard, web page).
+- "sante-fr-cmp-adulte-le-vigan": transcribed_cmps.py (Gard, web page).
+- "chu-nimes-psychiatrie-enfant": transcribed_cmps.py (Gard, web page).
+- "cigalieres-cmpea-le-bosquet": transcribed_cmps.py (Gard, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6210,6 +6215,66 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "6791aab0bdafb9cc9302b69294acd0d2e5a737ad21b7bd4363cb09bc555751ac",
         "file": "ch-dax-cmpea-tyrosse-2026.html",
+        "keep_finess": True,
+    },
+    # Gard, CH Le Mas Careiron (30G05-30G07) et psychiatrie de l'enfant (30I03). Le site du Mas
+    # Careiron n'a pas de capture : CMP d'Uzès, Beaucaire, Remoulins, Bagnols et Ganges depuis le
+    # guide UNAFAM 2018 (sans codes, secteur de la commune), Anduze et Le Vigan depuis Santé.fr.
+    # Enfants : CMPEA Unité Sud du CHU de Nîmes (Vauvert, Saint-Gilles) et Le Bosquet (Cigalières).
+    # FINESS est gardé à côté. Guide PDF et web pages.
+    "unafam-gard-guide": {
+        "name": "Guide des services de soins et d'aides à la vie sociale du Gard, UNAFAM, édition 2018",
+        "title": "UNAFAM Gard, guide 2018",
+        "edition": "2018",
+        "url": "https://www.unafam.org/sites/default/files/fichiers-joints/09-2019/Guide%20du%20Gard%202018.pdf",
+        "archive": "https://web.archive.org/web/20240715172717id_/https://www.unafam.org/sites/default/files/fichiers-joints/09-2019/Guide%20du%20Gard%202018.pdf",
+        "pinned": "archive",
+        "sha256": "a1fdb2375e54a5fc55c317726ba09015515ce3d6928944cce7266bcb12d1afdf",
+        "file": "unafam-gard-guide-2018.pdf",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-anduze-30g07": {
+        "name": "Santé.fr",
+        "title": "CMP adulte - Anduze - 30G07 (CH Le Mas Careiron)",
+        "edition": "septembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/anduze/ch-le-mas-careiron-psychiatrie-adulte-cmp-anduze/cmp-adulte-anduze-30g07",
+        "archive": "https://web.archive.org/web/20260906050829id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/anduze/ch-le-mas-careiron-psychiatrie-adulte-cmp-anduze/cmp-adulte-anduze-30g07",
+        "pinned": "archive",
+        "sha256": "633f43a5e29c945c2556bae0fa4260b3d05e6ccb5ef4e6614f903a98745788a3",
+        "file": "sante-fr-cmp-adulte-anduze-30g07-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adulte-le-vigan": {
+        "name": "Santé.fr",
+        "title": "CMP adulte - Le Vigan (CH Le Mas Careiron)",
+        "edition": "juillet 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-vigan/ch-le-mas-careiron-psychiatrie-adulte-cmp-le-vigan",
+        "archive": "https://web.archive.org/web/20260717212508id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-vigan/ch-le-mas-careiron-psychiatrie-adulte-cmp-le-vigan",
+        "pinned": "archive",
+        "sha256": "036e9455d1f7cb269139b7b79ba97b983298515d34e0b2af146f80c50cb754ab",
+        "file": "sante-fr-cmp-adulte-le-vigan-2026.html",
+        "keep_finess": True,
+    },
+    "chu-nimes-psychiatrie-enfant": {
+        "name": "CHU de Nîmes",
+        "title": "Psychiatrie de l'enfant et de l'adolescent",
+        "edition": "mars 2026",
+        "url": "https://www.chu-nimes.fr/poles/pole-psychiatrie/psychiatrie-lenfant-ladolescent",
+        "archive": "https://web.archive.org/web/20260306234257id_/https://www.chu-nimes.fr/poles/pole-psychiatrie/psychiatrie-lenfant-ladolescent",
+        "pinned": "archive",
+        "sha256": "db90abe3d9f4f8dd63247a02650fac924e2bba5455102b0b7064a894cb0e1c58",
+        "file": "chu-nimes-psychiatrie-enfant-2026.html",
+        "keep_finess": True,
+    },
+    "cigalieres-cmpea-le-bosquet": {
+        "name": "Association Cigalières",
+        "title": "C.M.P.E.A. Le Bosquet",
+        "edition": "avril 2025",
+        "url": "https://www.cigalieres.fr/etablissement/c-m-p-e-a-le-bosquet/",
+        "archive": "https://web.archive.org/web/20250420090915id_/https://www.cigalieres.fr/etablissement/c-m-p-e-a-le-bosquet/",
+        "pinned": "archive",
+        "sha256": "cfdfb8fd47f74dd72962e3ee7d36648c2537ec3c89eda4795a73a678cc43facd",
+        "file": "cigalieres-cmpea-le-bosquet-2025.html",
         "keep_finess": True,
     },
 }
