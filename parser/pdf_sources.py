@@ -544,6 +544,8 @@ being reviewed. Each one is parsed by its own module:
 - "fhf-ch-martigues-cmp-port-de-bouc": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "fhf-ch-martigues-cmp-port-saint-louis": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "ghh-cmp-fecamp": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
+- "ght-caux-psychiatrie-adulte": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
+- "ght-caux-psychiatrie-enfant": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8781,6 +8783,33 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "3f9b250b467c55cd1153f2627f4ddfc12d817b3dcc14d4b54bf7dc786dd1bc47",
         "file": "ghh-cmp-fecamp-2026.html",
+        "keep_finess": True,
+    },
+    # Adult and child psychiatry pages of the GHT Caux Maritime (CH de Dieppe), Wayback
+    # captures of June 2026 and October 2025. The adult page names sectors 11 and 12 without
+    # their codes, so each CMP gets the ANAP sector of its commune (Dieppe and
+    # Saint-Valery-en-Caux 76G11, Eu 76G12, all 76I04 for children). The Dieppe adult CMP team
+    # sits at the Pollet day centre. FINESS units kept (keep_finess).
+    "ght-caux-psychiatrie-adulte": {
+        "name": "Page « Psychiatrie adulte », GHT Caux Maritime (CH de Dieppe), juin 2026",
+        "title": "GHT Caux Maritime, psychiatrie adulte",
+        "edition": "juin 2026",
+        "url": "https://ght-caux-maritime.fr/offre-de-soins/sante-mentale/psychiatrie-adulte-secteur-11/",
+        "archive": "https://web.archive.org/web/20260613085049id_/https://ght-caux-maritime.fr/offre-de-soins/sante-mentale/psychiatrie-adulte-secteur-11/",
+        "pinned": "archive",
+        "sha256": "bfab53bb44939625a98f0fe8e1551dafcbc9861eee9af4ef88e4fca137311d31",
+        "file": "ght-caux-psychiatrie-adulte-2026.html",
+        "keep_finess": True,
+    },
+    "ght-caux-psychiatrie-enfant": {
+        "name": "Page « Psychiatrie enfant et adolescent », GHT Caux Maritime (CH de Dieppe), octobre 2025",
+        "title": "GHT Caux Maritime, psychiatrie enfant et adolescent",
+        "edition": "octobre 2025",
+        "url": "https://ght-caux-maritime.fr/offre-de-soins/sante-mentale/psychiatrie-enfant-adolescent/",
+        "archive": "https://web.archive.org/web/20251028032601id_/https://ght-caux-maritime.fr/offre-de-soins/sante-mentale/psychiatrie-enfant-adolescent/",
+        "pinned": "archive",
+        "sha256": "e6b5bf45940b2dcbb8fa612de39e4c21e6158c781e88abf1bd6f69888c5f215b",
+        "file": "ght-caux-psychiatrie-enfant-2025.html",
         "keep_finess": True,
     },
 }
