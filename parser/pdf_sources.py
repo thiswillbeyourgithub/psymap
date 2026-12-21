@@ -332,6 +332,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-caen-annuaire-structures", "epsm-caen-pole-pedopsychiatrie": transcribed_cmps.py (Calvados, web pages).
 - "bon-sauveur-alby-*", "ch-lavaur-*": transcribed_cmps.py (Tarn, web pages, one per CMP).
 - "epsm-loiret-filiere-ambulatoire", "epsm-loiret-pedopsychiatrie", "ch-montargis-services": transcribed_cmps.py (Loiret, web pages).
+- "fbs-manche-cmp-adultes", "fbs-manche-temps-partiel-adultes", "fbs-manche-cmp-enfants", "ch-estran-cmp-adultes-2023": transcribed_cmps.py (Manche, web pages and PDF).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -5980,6 +5981,51 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "c505f488d3d062953b1843a241e8c6c2be12ddf3a0d7916425bff043dec15ef0",
         "file": "ch-montargis-services-2025.html",
+    },
+    # Manche. Fondation Bon Sauveur (pages CMP et temps partiel adultes, CMP
+    # enfants) et CH de l'Estran (plaquette des CMP adultes, avril 2023), sans
+    # secteur : code du secteur de la commune. Carentan, partagée en adultes, n'est
+    # reprise qu'en enfants (50I01) ; la plaquette enfants de l'Estran (2021) est
+    # trop ancienne. Web pages and PDF.
+    "fbs-manche-cmp-adultes": {
+        "name": "Fondation Bon Sauveur de la Manche",
+        "title": "Centres médico-psychologiques (psychiatrie adulte)",
+        "edition": "avril 2026",
+        "url": "https://www.fbs50.fr/psychiatrie-adulte/centres-medico-psychologiques/",
+        "archive": "https://web.archive.org/web/20260411084723id_/https://www.fbs50.fr/psychiatrie-adulte/centres-medico-psychologiques/",
+        "pinned": "archive",
+        "sha256": "01b6f1a77b3b4445ed67f501c9e22284facf94170839d6ae496d18c395a62524",
+        "file": "fbs-manche-cmp-adultes-2026.html",
+    },
+    "fbs-manche-temps-partiel-adultes": {
+        "name": "Fondation Bon Sauveur de la Manche",
+        "title": "Activités et soins à temps partiel (psychiatrie adulte)",
+        "edition": "avril 2026",
+        "url": "https://www.fbs50.fr/psychiatrie-adulte/activites-et-soins-a-temps-partiel/",
+        "archive": "https://web.archive.org/web/20260411083141id_/https://www.fbs50.fr/psychiatrie-adulte/activites-et-soins-a-temps-partiel/",
+        "pinned": "archive",
+        "sha256": "e7b3fdae8b47be4935d9c89984caead86451381bbea248d643254bafbb6ec512",
+        "file": "fbs-manche-temps-partiel-adultes-2026.html",
+    },
+    "fbs-manche-cmp-enfants": {
+        "name": "Fondation Bon Sauveur de la Manche",
+        "title": "Centres médico-psychologiques (pédopsychiatrie)",
+        "edition": "mars 2026",
+        "url": "https://www.fbs50.fr/pedopsychiatrie/centres-medico-psychologiques/",
+        "archive": "https://web.archive.org/web/20260309154739id_/https://www.fbs50.fr/pedopsychiatrie/centres-medico-psychologiques/",
+        "pinned": "archive",
+        "sha256": "fc6a79867d6ed378df8eea2615dcdd04df6b3d0ce70c61575bc6fec6fa24355e",
+        "file": "fbs-manche-cmp-enfants-2026.html",
+    },
+    "ch-estran-cmp-adultes-2023": {
+        "name": "CH de l'Estran",
+        "title": "Les CMP adultes (plaquette)",
+        "edition": "avril 2023",
+        "url": "https://www.ch-estran.fr/wp-content/uploads/2023/05/plaquette-CMP-PSMA-avril-2023-V2-internet.pdf",
+        "archive": "https://web.archive.org/web/20240715034909id_/https://www.ch-estran.fr/wp-content/uploads/2023/05/plaquette-CMP-PSMA-avril-2023-V2-internet.pdf",
+        "pinned": "archive",
+        "sha256": "62b9116d60b8f0b8d0591ddb7ac932b18b5c693a2ab6b9dcf1e7c52b23e73a23",
+        "file": "ch-estran-cmp-adultes-2023.pdf",
     },
 }
 
