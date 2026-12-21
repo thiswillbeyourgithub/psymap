@@ -333,6 +333,7 @@ being reviewed. Each one is parsed by its own module:
 - "bon-sauveur-alby-*", "ch-lavaur-*": transcribed_cmps.py (Tarn, web pages, one per CMP).
 - "epsm-loiret-filiere-ambulatoire", "epsm-loiret-pedopsychiatrie", "ch-montargis-services": transcribed_cmps.py (Loiret, web pages).
 - "fbs-manche-cmp-adultes", "fbs-manche-temps-partiel-adultes", "fbs-manche-cmp-enfants", "ch-estran-cmp-adultes-2023": transcribed_cmps.py (Manche, web pages and PDF).
+- "chu-tours-cmp-psychiatrie-b", "chu-tours-cmp-chinon", "chu-tours-cmp-chic", "chu-tours-cmp-clocheville", "chic-amboise-psychiatrie-adultes": transcribed_cmps.py (Indre-et-Loire, web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6026,6 +6027,65 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "62b9116d60b8f0b8d0591ddb7ac932b18b5c693a2ab6b9dcf1e7c52b23e73a23",
         "file": "ch-estran-cmp-adultes-2023.pdf",
+    },
+    # Indre-et-Loire. Pages CMP du CHRU de Tours (Psychiatrie B, Chinon, CHIC,
+    # Clocheville) et page psychiatrie adultes du CH intercommunal Amboise
+    # Château-Renault. Seule Clocheville nomme son intersecteur (II) ; ailleurs code
+    # du secteur de la commune. Psychiatrie B, Chinon et Clocheville gardent FINESS
+    # (CMP Psychiatrie A de Chambray, antenne de Sainte-Maure, autres CMP enfants).
+    # Web pages.
+    "chu-tours-cmp-psychiatrie-b": {
+        "name": "CHRU de Tours",
+        "title": "Psychiatrie B, CMP, CATTP et hôpital de jour Espace de la Douzillère",
+        "edition": "juillet 2026",
+        "url": "https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/psychiatrie-b-cpts-hospitalisation-de-jour-cattp-cmp-espace-de-la-douzillere/",
+        "archive": "https://web.archive.org/web/20260718053724id_/https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/psychiatrie-b-cpts-hospitalisation-de-jour-cattp-cmp-espace-de-la-douzillere/",
+        "pinned": "archive",
+        "sha256": "91162260f748d0ae9281a35a010295c4576425eb27395467fedd5f2eab895aca",
+        "file": "chu-tours-cmp-psychiatrie-b-2026.html",
+        "keep_finess": True,
+    },
+    "chu-tours-cmp-chinon": {
+        "name": "CHRU de Tours",
+        "title": "Centre médico-psychologique Saint Jean de Chinon",
+        "edition": "juin 2026",
+        "url": "https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-saint-jean-de-chinon/",
+        "archive": "https://web.archive.org/web/20260609053531id_/https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-saint-jean-de-chinon/",
+        "pinned": "archive",
+        "sha256": "43636e59546862bcdea7305beb0cb2ea67d0586570c42d5fb39dc7a9d6703098",
+        "file": "chu-tours-cmp-chinon-2026.html",
+        "keep_finess": True,
+    },
+    "chic-amboise-psychiatrie-adultes": {
+        "name": "CH intercommunal Amboise Château-Renault",
+        "title": "Psychiatrie adultes",
+        "edition": "février 2025",
+        "url": "https://ch-amboise-chateaurenault.fr/psychiatrie/",
+        "archive": "https://web.archive.org/web/20250217131728id_/https://ch-amboise-chateaurenault.fr/psychiatrie/",
+        "pinned": "archive",
+        "sha256": "f14ae677d620dd810053766617ecf714296ca59ed80fe0367f900385503fc2b9",
+        "file": "chic-amboise-psychiatrie-adultes-2025.html",
+    },
+    "chu-tours-cmp-chic": {
+        "name": "CHRU de Tours",
+        "title": "Centre médico-psychologique du CH intercommunal Amboise Château-Renault",
+        "edition": "mai 2026",
+        "url": "https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-centre-hospitalier-intercommunal-amboise-chateau-renault-chic/",
+        "archive": "https://web.archive.org/web/20260519062741id_/https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-centre-hospitalier-intercommunal-amboise-chateau-renault-chic/",
+        "pinned": "archive",
+        "sha256": "9649c787bab257bfc2e1958bfb7001b5c7e7c148d4ea92892d9375785226977d",
+        "file": "chu-tours-cmp-chic-2026.html",
+    },
+    "chu-tours-cmp-clocheville": {
+        "name": "CHRU de Tours",
+        "title": "Centre médico-psychologique pédiatrique Clocheville",
+        "edition": "août 2026",
+        "url": "https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-clocheville/",
+        "archive": "https://web.archive.org/web/20260813151345id_/https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-clocheville/",
+        "pinned": "archive",
+        "sha256": "216319f37ed1dc2efcafb4091123698a6750ee7e860b1a42611587faf22210d9",
+        "file": "chu-tours-cmp-clocheville-2026.html",
+        "keep_finess": True,
     },
 }
 
