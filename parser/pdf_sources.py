@@ -543,6 +543,7 @@ being reviewed. Each one is parsed by its own module:
 - "fhf-ch-martigues-cmp-fos": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "fhf-ch-martigues-cmp-port-de-bouc": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "fhf-ch-martigues-cmp-port-saint-louis": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "ghh-cmp-fecamp": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8766,6 +8767,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "b9d815d5bcd4d5b30d2833906799ddd490c9f2936fe0c628eea1bc192cfb9937",
         "file": "fhf-ch-martigues-cmp-port-saint-louis-2026.html",
+        "keep_finess": True,
+    },
+    # CMP Fécamp page of the Groupe Hospitalier du Havre child psychiatry service (page
+    # updated April 2021, Wayback capture August 2026). It gives no sector code: Fécamp is
+    # in child sector 76I07 at the ANAP. FINESS units kept (keep_finess).
+    "ghh-cmp-fecamp": {
+        "name": "Page « CMP Fécamp », Groupe Hospitalier du Havre, avril 2021",
+        "title": "Groupe Hospitalier du Havre, CMP Fécamp",
+        "edition": "avril 2021",
+        "url": "https://www.ch-havre.fr/notre-offre-de-soins/service/pedopsychiatrie-universitaire/cmp-fecamp/",
+        "archive": "https://web.archive.org/web/20260807211832id_/https://www.ch-havre.fr/notre-offre-de-soins/service/pedopsychiatrie-universitaire/cmp-fecamp/",
+        "pinned": "archive",
+        "sha256": "3f9b250b467c55cd1153f2627f4ddfc12d817b3dcc14d4b54bf7dc786dd1bc47",
+        "file": "ghh-cmp-fecamp-2026.html",
         "keep_finess": True,
     },
 }
