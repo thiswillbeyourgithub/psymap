@@ -547,6 +547,8 @@ being reviewed. Each one is parsed by its own module:
 - "ght-caux-psychiatrie-adulte": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
 - "ght-caux-psychiatrie-enfant": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
 - "epsm-sarthe-cmp-oyon-le-mans", "epsm-sarthe-cmp-james-pradier-le-mans", "epsm-sarthe-cmp-helene-chaigneau-le-mans": transcribed_cmps.py (Sarthe, web pages, keep_finess).
+- "sante-fr-cmp-le-parc-secteur-13g16": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-cmp-infanto-juvenile-fleurance-32i01": transcribed_cmps.py (Gers, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8848,6 +8850,31 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "852b3eb835c8daa3bc97a6da72d8e3c9c4ce68d795c7460f64f87968823969d5",
         "file": "epsm-sarthe-cmp-helene-chaigneau-le-mans-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-le-parc-secteur-13g16": {
+        "name": "Fiche « CMP Le Parc » (13G16), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Le Parc (13G16)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-le-parc-chs-edouard-toulouse/cmp-le-parc-secteur-13g16",
+        "archive": "https://web.archive.org/web/20261220110834id_/https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-le-parc-chs-edouard-toulouse/cmp-le-parc-secteur-13g16",
+        "pinned": "archive",
+        "sha256": "77050ba97fa7ff8b77b55097fb68c1573c3a7d938140f673df774885b15bf7d6",
+        "file": "sante-fr-cmp-le-parc-secteur-13g16-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-infanto-juvenile-fleurance-32i01": {
+        "name": "Fiche « CMP infanto-juvénile de Fleurance » (32I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP infanto-juvénile de Fleurance (32I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/fleurance/ch-gers-psychiatrie-infanto-juvenile-cmp-fleurance/cmp-infanto-juvenile-fleurance-32i01",
+        "archive": "https://web.archive.org/web/20261220112832id_/https://www.sante.fr/centre-medico-psychologique-cmp/fleurance/ch-gers-psychiatrie-infanto-juvenile-cmp-fleurance/cmp-infanto-juvenile-fleurance-32i01",
+        "pinned": "archive",
+        "sha256": "373d0bf5ac7e2b28848689c02e21e1663bd6e56443f1e3b570278885e1cde235",
+        "file": "sante-fr-cmp-infanto-juvenile-fleurance-32i01-2026.html",
         "keep_finess": True,
     },
 }
