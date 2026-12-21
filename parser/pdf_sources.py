@@ -559,6 +559,10 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-de-psychiarie-generale-jean-wier-92g09": transcribed_cmps.py (Hauts-de-Seine, web page, first).
 - "sante-fr-cmp-de-psychiatrie-generale-92g20": transcribed_cmps.py (Hauts-de-Seine, web page, first).
 - "sante-fr-cmp-enfants-et-adolesent-chaville-sevres-92i05": transcribed_cmps.py (Hauts-de-Seine, web page, first).
+- "sante-fr-cmp-61g03-ch-flers-61g03": transcribed_cmps.py (Orne, web page, keep_finess).
+- "sante-fr-cmp-mortagne-61g04-cpo-alencon-61g04": transcribed_cmps.py (Orne, web page, keep_finess).
+- "sante-fr-cmp-61i01-cpo-alencon-61i01": transcribed_cmps.py (Orne, web page, keep_finess).
+- "sante-fr-cmp-argentan-61i02-cpo-alencon-61i02": transcribed_cmps.py (Orne, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9011,6 +9015,53 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "1e837f496d712fb951ff7f9c2056960678c507aea4c5a805fca633acedf20481",
         "file": "sante-fr-cmp-enfants-et-adolesent-chaville-sevres-92i05-2026.html",
         "first": True,
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-61g03-ch-flers-61g03": {
+        "name": "Fiche « CMP de Flers » (61G03), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP de Flers (61G03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/flers/cmp-61g03-ch-flers",
+        "archive": "https://web.archive.org/web/20261221092903id_/https://www.sante.fr/centre-medico-psychologique-cmp/flers/cmp-61g03-ch-flers",
+        "pinned": "archive",
+        "sha256": "e431afa8e3f74ae20a684d8a14ba039ae31eead0dfdd13c37f09fb1e905fcae4",
+        "file": "sante-fr-cmp-61g03-ch-flers-61g03-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-mortagne-61g04-cpo-alencon-61g04": {
+        "name": "Fiche « CMP de Mortagne-au-Perche » (61G04), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP de Mortagne-au-Perche (61G04)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/mortagne-au-perche/cmp-mortagne-61g04-cpo-alencon",
+        "archive": "https://web.archive.org/web/20261221092937id_/https://www.sante.fr/centre-medico-psychologique-cmp/mortagne-au-perche/cmp-mortagne-61g04-cpo-alencon",
+        "pinned": "archive",
+        "sha256": "97e41828126c74ca6bb9c636e27cb08d42a10a6fbcc4ebd6f82e35bf7737c3cc",
+        "file": "sante-fr-cmp-mortagne-61g04-cpo-alencon-61g04-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-61i01-cpo-alencon-61i01": {
+        "name": "Fiche « CMP enfants d'Alençon » (61I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants d'Alençon (61I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/alencon/cmp-61i01-cpo-alencon",
+        "archive": "https://web.archive.org/web/20261221093012id_/https://www.sante.fr/centre-medico-psychologique-cmp/alencon/cmp-61i01-cpo-alencon",
+        "pinned": "archive",
+        "sha256": "c44654cb447444c4d62dec169c825b95a8e4e16d0e770da998a1516f7add7da5",
+        "file": "sante-fr-cmp-61i01-cpo-alencon-61i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-argentan-61i02-cpo-alencon-61i02": {
+        "name": "Fiche « CMP enfants d'Argentan » (61I02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants d'Argentan (61I02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/argentan/cmp-argentan-61i02-cpo-alencon",
+        "archive": "https://web.archive.org/web/20261221093048id_/https://www.sante.fr/centre-medico-psychologique-cmp/argentan/cmp-argentan-61i02-cpo-alencon",
+        "pinned": "archive",
+        "sha256": "1b106885a6fc944277120531db3a98fd0304046b77e41f5e33001c4d5efd6393",
+        "file": "sante-fr-cmp-argentan-61i02-cpo-alencon-61i02-2026.html",
+        "keep_finess": True,
     },
 }
 
