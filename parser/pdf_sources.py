@@ -431,6 +431,17 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-aube-cmp-pasteur-troyes": transcribed_cmps.py (Aube, web page, keep_finess).
 - "epsm-aube-cmp-le-temps-du-devenir": transcribed_cmps.py (Aube, web page, keep_finess).
 - "epsm-aube-cmp-decouverte-du-bebe": transcribed_cmps.py (Aube, web page, keep_finess).
+- "epsm-metz-jury-cmp6": transcribed_cmps.py (Moselle, web page, keep_finess).
+- "lorquin-cmp-accueil-sarrebourg": transcribed_cmps.py (Moselle, web page, keep_finess).
+- "lorquin-cmp-dieuze": transcribed_cmps.py (Moselle, web page, keep_finess).
+- "lorquin-cmp-faulquemont": transcribed_cmps.py (Moselle, web page, keep_finess).
+- "lorquin-cmp-morhange": transcribed_cmps.py (Moselle, web page, keep_finess).
+- "lorquin-cmp-boulay": transcribed_cmps.py (Moselle, web page, keep_finess).
+- "lorquin-cmp-saint-avold": transcribed_cmps.py (Moselle, web page, keep_finess).
+- "lorquin-cmp-creutzwald": transcribed_cmps.py (Moselle, web page, keep_finess).
+- "epsm-metz-jury-pedopsychiatrie": transcribed_cmps.py (Moselle, web page, keep_finess).
+- "lorquin-cmp-enfants-dieuze": transcribed_cmps.py (Moselle, web page, keep_finess).
+- "chr-metz-thionville-cmpi": transcribed_cmps.py (Moselle, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -7346,6 +7357,131 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "ad875b7fe629264c71845cdcda1f8ad4260a3314bd24c0c968fe78f134b422bd",
         "file": "epsm-aube-cmp-decouverte-du-bebe-2025.html",
+        "keep_finess": True,
+    },
+    # Moselle CMP pages of the CH de Lorquin, the EPSM de Metz-Jury and the CHR
+    # Metz-Thionville (2026): no sector code, each CMP takes the sector of the
+    # FINESS CMP at the same address, or else the ANAP sector of its commune.
+    # The other FINESS units of the sector stay listed (keep_finess).
+    "epsm-metz-jury-cmp6": {
+        "name": "Page « CMP 6 de Hayange », EPSM de Metz-Jury, août 2026",
+        "title": "EPSM de Metz-Jury, CMP 6 de Hayange",
+        "edition": "août 2026",
+        "url": "https://www.epsm-metz-jury.fr/centre-medico-psychologique-cmp6/",
+        "archive": "https://web.archive.org/web/20260814095730id_/https://www.epsm-metz-jury.fr/centre-medico-psychologique-cmp6/",
+        "pinned": "archive",
+        "sha256": "fada2870232dba18218d2b09c7858323c0da408158222e6d37556516621ef883",
+        "file": "epsm-metz-jury-cmp6-2026.html",
+        "keep_finess": True,
+    },
+    "lorquin-cmp-accueil-sarrebourg": {
+        "name": "Page « CMP Accueil de Sarrebourg », CH de Lorquin, juillet 2026",
+        "title": "CH de Lorquin, CMP Accueil de Sarrebourg",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-lorquin.fr/cmp-accueil-de-sarrebourg/",
+        "archive": "https://web.archive.org/web/20260715105711id_/https://www.ch-lorquin.fr/cmp-accueil-de-sarrebourg/",
+        "pinned": "archive",
+        "sha256": "14a9186a14718fc50b39250485903b9d5b85292eee4c3556fbbffc868a91bfd0",
+        "file": "lorquin-cmp-accueil-sarrebourg-2026.html",
+        "keep_finess": True,
+    },
+    "lorquin-cmp-dieuze": {
+        "name": "Page « CMP et CATTP de Dieuze », CH de Lorquin, juillet 2026",
+        "title": "CH de Lorquin, CMP et CATTP de Dieuze",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-lorquin.fr/cmp-dieuze/",
+        "archive": "https://web.archive.org/web/20260715095337id_/https://www.ch-lorquin.fr/cmp-dieuze/",
+        "pinned": "archive",
+        "sha256": "74570d12d1c787b9e447d15ee7a8cce68580d3ce37f04a62e2489e934669e2e2",
+        "file": "lorquin-cmp-dieuze-2026.html",
+        "keep_finess": True,
+    },
+    "lorquin-cmp-faulquemont": {
+        "name": "Page « CMP et CATTP de Faulquemont », CH de Lorquin, juillet 2026",
+        "title": "CH de Lorquin, CMP et CATTP de Faulquemont",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-lorquin.fr/cmp-centre-de-sante-de-faulquemont/",
+        "archive": "https://web.archive.org/web/20260715095502id_/https://www.ch-lorquin.fr/cmp-centre-de-sante-de-faulquemont/",
+        "pinned": "archive",
+        "sha256": "b0fa5c1146439e17c2d84466aea6c58fd7147328d113754cf236f7d1beef693b",
+        "file": "lorquin-cmp-faulquemont-2026.html",
+        "keep_finess": True,
+    },
+    "lorquin-cmp-morhange": {
+        "name": "Page « CMP et CATTP de Morhange », CH de Lorquin, juin 2026",
+        "title": "CH de Lorquin, CMP et CATTP de Morhange",
+        "edition": "juin 2026",
+        "url": "https://www.ch-lorquin.fr/cmp-morhange-2/",
+        "archive": "https://web.archive.org/web/20260613125535id_/https://www.ch-lorquin.fr/cmp-morhange-2/",
+        "pinned": "archive",
+        "sha256": "fa5980a73a835a58189197714404e4d544a74b6c385b71ab140f57464cbc2ebd",
+        "file": "lorquin-cmp-morhange-2026.html",
+        "keep_finess": True,
+    },
+    "lorquin-cmp-boulay": {
+        "name": "Page « CMP et CATTP de Boulay-Moselle (Centre Liébault) », CH de Lorquin, juin 2026",
+        "title": "CH de Lorquin, CMP et CATTP de Boulay-Moselle (Centre Liébault)",
+        "edition": "juin 2026",
+        "url": "https://www.ch-lorquin.fr/cmp-centre-liebault-de-boulay/",
+        "archive": "https://web.archive.org/web/20260613115829id_/https://www.ch-lorquin.fr/cmp-centre-liebault-de-boulay/",
+        "pinned": "archive",
+        "sha256": "4634174f88e9bd69c8c4138c5f4e5aecd299ee997aedc3d34d3806d5f531e60d",
+        "file": "lorquin-cmp-boulay-2026.html",
+        "keep_finess": True,
+    },
+    "lorquin-cmp-saint-avold": {
+        "name": "Page « CMP et CATTP de Saint-Avold », CH de Lorquin, août 2026",
+        "title": "CH de Lorquin, CMP et CATTP de Saint-Avold",
+        "edition": "août 2026",
+        "url": "https://www.ch-lorquin.fr/cmp-de-saint-avold/",
+        "archive": "https://web.archive.org/web/20260815041845id_/https://www.ch-lorquin.fr/cmp-de-saint-avold/",
+        "pinned": "archive",
+        "sha256": "cbce6be7cd29af74b0b68a2deef15f18bfe288984b8ed6ed04893b75a7f705ca",
+        "file": "lorquin-cmp-saint-avold-2026.html",
+        "keep_finess": True,
+    },
+    "lorquin-cmp-creutzwald": {
+        "name": "Page « CMP et CATTP de Creutzwald », CH de Lorquin, août 2026",
+        "title": "CH de Lorquin, CMP et CATTP de Creutzwald",
+        "edition": "août 2026",
+        "url": "https://www.ch-lorquin.fr/cmp-de-creutzwald/",
+        "archive": "https://web.archive.org/web/20260815042135id_/https://www.ch-lorquin.fr/cmp-de-creutzwald/",
+        "pinned": "archive",
+        "sha256": "e782d47738fe76879dcbe70746b886b1804cd87456026152705ecd31182af11c",
+        "file": "lorquin-cmp-creutzwald-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-metz-jury-pedopsychiatrie": {
+        "name": "Page « CMP enfants de Hagondange », EPSM de Metz-Jury, décembre 2026",
+        "title": "EPSM de Metz-Jury, CMP enfants de Hagondange",
+        "edition": "décembre 2026",
+        "url": "https://www.epsm-metz-jury.fr/psychiatrie-enfants-et-adolescents/",
+        "archive": "https://web.archive.org/web/20261219045258id_/https://www.epsm-metz-jury.fr/psychiatrie-enfants-et-adolescents/",
+        "pinned": "archive",
+        "sha256": "15ef81bdd60af92c174d1a5ca6a4bb3bb922455131f5a990cb67d8294b30a27a",
+        "file": "epsm-metz-jury-pedopsychiatrie-2026.html",
+        "keep_finess": True,
+    },
+    "lorquin-cmp-enfants-dieuze": {
+        "name": "Page « CMP Enfants et Adolescents de Dieuze », CH de Lorquin, août 2026",
+        "title": "CH de Lorquin, CMP Enfants et Adolescents de Dieuze",
+        "edition": "août 2026",
+        "url": "https://www.ch-lorquin.fr/cmp-de-dieuze/",
+        "archive": "https://web.archive.org/web/20260815043213id_/https://www.ch-lorquin.fr/cmp-de-dieuze/",
+        "pinned": "archive",
+        "sha256": "a29381e3b9591cd47a5b4bacf14be5186bcb661432ad12bd0628e606953c3925",
+        "file": "lorquin-cmp-enfants-dieuze-2026.html",
+        "keep_finess": True,
+    },
+    "chr-metz-thionville-cmpi": {
+        "name": "Page « CMPI de Thionville », CHR Metz-Thionville, mai 2026",
+        "title": "CHR Metz-Thionville, CMPI de Thionville",
+        "edition": "mai 2026",
+        "url": "https://chr-metz-thionville.fr/offre-de-soins/pole-psychiatrie-psychotherapie-sante-mentale/centre-medico-psychologique-et-infantile-de-thionville-cmpi/",
+        "archive": "https://web.archive.org/web/20260517152824id_/https://chr-metz-thionville.fr/offre-de-soins/pole-psychiatrie-psychotherapie-sante-mentale/centre-medico-psychologique-et-infantile-de-thionville-cmpi/",
+        "pinned": "archive",
+        "sha256": "b0cb6ffd103a309330606988d030b059e51277f3c5656b3b204c7cd53d7c1c90",
+        "file": "chr-metz-thionville-cmpi-2026.html",
         "keep_finess": True,
     },
 }
