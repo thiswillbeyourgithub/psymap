@@ -571,7 +571,10 @@ finess_parser.same_structure).
 A web page that completes an older source of its sectors rather than
 replacing it has "append": True: its CMPs come after those of the older
 source, which the sector keeps citing (build_data.append_structures; the
-Santé.fr fiches of the Toulouse CMPs after the 2018 Marchant leaflet).
+Santé.fr fiches of the Toulouse CMPs after the 2018 Marchant leaflet). One
+with "first": True puts its CMP first in a Psycom guide sector and drops
+the guide's copy of it, the other structures of the guide staying listed
+(the 92 and 94 guides of 2018).
 """
 
 from __future__ import annotations

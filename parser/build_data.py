@@ -1407,24 +1407,29 @@ def add_cmps(
     return cmp_gaps(key=key, guides=guides, sectors=sectors, without=without, orphans=orphans)
 
 
-def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "") -> None:
+def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", first: bool = False) -> None:
     """
-    Add CMPs after the structures a sector already has, skipping those that
-    are already listed (finess_parser.same_structure). Used for the FINESS
-    units kept after a one-CMP page ("keep_finess") and for the documents
-    that complete an older source rather than replace it ("append", the
-    Santé.fr fiches of the Toulouse CMPs after the 2018 Marchant leaflet).
-    The sector keeps its "g" and "page"; each added structure cites `key`
-    in its own "g" (web/common.js structure) when given.
+    Add CMPs to the structures a sector already has, matched with
+    finess_parser.same_structure. Used for the FINESS units kept after a
+    one-CMP page ("keep_finess"), for the documents that complete an older
+    source rather than replace it ("append", the Santé.fr fiches of the
+    Toulouse CMPs after the 2018 Marchant leaflet) and for the newer fiches
+    of CMPs listed by an old Psycom guide ("first", the 92 and 94 guides of
+    2018). The sector keeps its "g" and "page"; each added structure cites
+    `key` in its own "g" (web/common.js structure) when given.
 
     Parameters
     ----------
     sectors : dict[str, dict]
         Sector entries, completed in place.
     cmps : list[Cmp]
-        CMPs to add, each to the sector of its code.
+        CMPs to add, each to the sector of its code, in document order.
     key : str
         Key in pdf_sources.PDF_SOURCES of their document, "" to cite none.
+    first : bool
+        Put the CMPs first and drop the structures they match (the older
+        copy of the same CMP); by default a matched CMP is skipped and the
+        others come last.
 
     Examples
     --------
@@ -1435,11 +1440,27 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "") 
     ... ], key="sante-fr-cmp-adulte-muret-31g01")
     >>> [(s["n"], s.get("g")) for s in sectors["31G01"]["st"]]
     [('CMP Villa Albert', None), ('CMP de Muret', 'sante-fr-cmp-adulte-muret-31g01')]
+    >>> sectors = {"92G01": {"st": [{"n": "HDJ", "a": "7 rue Clara Zetkin, 92230 GENNEVILLIERS", "p": []},
+    ...                             {"n": "CMP - Gennevilliers", "a": "29 rue Jean Jaurès, 92230 GENNEVILLIERS", "p": []}]}}
+    >>> append_structures(sectors, [
+    ...     Cmp(code="92G01", name="CMP de Gennevilliers", address="29 rue Jean Jaurès, 92230 Gennevilliers", phones=[], page=0),
+    ...     Cmp(code="92G01", name="CMP de Villeneuve", address="1 rue X, 92390 Villeneuve-la-Garenne", phones=[], page=0),
+    ... ], key="sante-fr-x", first=True)
+    >>> [(s["n"], s.get("g")) for s in sectors["92G01"]["st"]]
+    [('CMP de Gennevilliers', 'sante-fr-x'), ('CMP de Villeneuve', 'sante-fr-x'), ('HDJ', None)]
     """
+    added: dict[str, int] = {}
     for cmp in cmps:
         st = sectors[cmp.code]["st"]
-        if not any(same_structure(cmp, Cmp(code=cmp.code, name=s["n"], address=s["a"], phones=[], page=0)) for s in st):
-            st += [{**s, **({"g": key} if key else {})} for s in cmp_structures([cmp])]
+        same = [s for s in st if same_structure(cmp, Cmp(code=cmp.code, name=s["n"], address=s["a"], phones=[], page=0))]
+        new = [{**s, **({"g": key} if key else {})} for s in cmp_structures([cmp])]
+        if first:
+            i = added.get(cmp.code, 0)
+            kept = [s for s in st if s not in same]
+            st[:] = kept[:i] + new + kept[i:]
+            added[cmp.code] = i + 1
+        elif not same:
+            st += new
 
 
 def record_source(record: dict) -> str:
@@ -1588,8 +1609,14 @@ def build() -> None:
     # document lists are its targets, the others of the department
     # keep FINESS (EPSAN: 67G01-67G08, not the HUS and Erstein sectors).
     # A document marked "append" (pdf_sources.py) completes the structures
-    # of an older source instead: the sector keeps citing that one first.
+    # of an older source instead: the sector keeps citing that one. One
+    # marked "first" puts its CMP ahead of the older copy in a Psycom guide
+    # sector (the 92 and 94 guides of 2018).
     for key, cmps in read_transcribed_cmps().items():
+        if PDF_SOURCES[key].get("first"):
+            guides[key] = guide_entry(key)
+            append_structures(sectors, [c for c in cmps if c.code in sectors and c.code not in france_codes], key, first=True)
+            continue
         listed = {c.code for c in cmps} & france_codes
         if PDF_SOURCES[key].get("append"):
             guides[key] = guide_entry(key)
@@ -1695,6 +1722,7 @@ def build() -> None:
     # nothing: its department may have no guide ("01" in france.jsonl).
     cited = [e for e in table.entries if e["parts"] or e["streets"]]
     local_guides = {record_source(r) for r in [*local_sectors.values(), *units, *cited] if r["d"] in local}
+    local_guides |= {s["g"] for v in local_sectors.values() for s in v["st"] if "g" in s}
     france_sectors = {k: v for k, v in sectors.items() if k in france_codes}
     france_guides = {record_source(r) for r in [*france_sectors.values(), *cited] if r["d"] not in local}
     # Plus the sources of single structures (append_structures).
