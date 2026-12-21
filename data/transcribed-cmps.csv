@@ -965,3 +965,15 @@ ch-montargis-services,0,45G06,CMP adultes Montargis (CMPA),"13 rue du Port Saint
 ch-montargis-services,0,45G06,CATTP adultes Montargis,"13 rue du Port Saint Roch, 45200 Montargis",02 38 95 16 83,"Page du CH de l'agglomération montargoise, sans code ; code du secteur de la commune (carte ANAP)."
 ch-montargis-services,0,45I03,CMP enfants Montargis (CMPE),"13 rue du Port Saint Roch, 45200 Montargis",02 38 95 16 15,« Les deux CMPE représentent le troisième inter-secteur infanto Juvénile » (CH de l'agglomération montargoise) : 45I03.
 ch-montargis-services,0,45I03,CMP enfants Gien (CMPE),"7 rue Louis Blanc, 45500 Gien",02 38 38 16 54,« Les deux CMPE représentent le troisième inter-secteur infanto Juvénile » (CH de l'agglomération montargoise) : 45I03.
+ch-drome-vivarais-consultations,0,26G01,CMP-CATTG Diane de Poitiers,"15 rue Diane de Poitiers 26240 SAINT VALLIER",04 75 68 34 15,"Secteur Nord de la page, sans code : Saint-Vallier est en 26G01."
+ch-drome-vivarais-consultations,0,26G03,Antenne CMP Barcelo,"CH de Die, Maison Administrative 17 rue Léon Archimbaud 26150 DIE",04 75 25 95 39,"Antenne du CMP Barcelo de Crest ; Die est en 26G03 (code d'après la commune)."
+ch-drome-vivarais-consultations,0,26G05,CMP-CATTG-HDJ Barcelo,"Espace Béranger 7 rue du Lieutenant Prunet 26400 CREST",04 75 25 95 39,"Secteur Sud de la page, sans code : Crest est en 26G05."
+ch-drome-vivarais-consultations,0,26G05,CMP-CATTG Bonnafé,"1049, route de Montélimar Quartier les Grands Moulins 26200 DIEULEFIT",04 75 00 88 00,"La page écrit 26200, le code postal de Dieulefit est 26220."
+ch-drome-vivarais-consultations,0,26G06,CMP-CATTG-HDJ Viallat,"Rue Guillaume de Pays ZAC les Laurons 26110 NYONS",04 75 28 18 45,"Nyons est en 26G06 (code d'après la commune)."
+ch-drome-vivarais-consultations,0,26G06,Antenne CMP de Buis-les-Baronnies,"70 rue Renée Cassin 26170 BUIS-LES-BARONNIES",04 75 28 18 45,
+ch-drome-vivarais-consultations,0,26I01,CMP Dolto,"Rue Pierre Valette BP 30 26240 SAINT VALLIER",04 75 23 81 35,"Saint-Vallier et Romans sont en 26I01 (code d'après la commune)."
+ch-drome-vivarais-consultations,0,26I01,CMP-CATTG enfants de Romans,"5 rue Musselon 26100 ROMANS",04 75 73 07 05,
+ch-drome-vivarais-consultations,0,26I02,CMP Prévert,"82b, Boulevard Pierre Tézier 26000 VALENCE",04 75 43 56 47,"Centre de soins psychologiques Prévert ; Valence, Crest et Die sont en 26I02."
+ch-drome-vivarais-consultations,0,26I02,Maison de l'adolescent,"201 Boulevard du Maréchal Juin 26000 VALENCE",04 75 75 00 70,
+ch-drome-vivarais-consultations,0,26I02,CMP-CATTG enfants de Crest,"Espace Béranger 7 rue du Lieutenant Prunet 26400 CREST",04 75 25 21 00,
+ch-drome-vivarais-consultations,0,26I02,Antenne CMP enfants de Die,"CH de Die, Maison Administrative 17 rue Léon Archimbaud 26150 DIE",04 75 25 21 00,

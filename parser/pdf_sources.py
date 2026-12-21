@@ -1946,11 +1946,11 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-montpellier-psy-adulte-34g01-2026.html",
     },
     # Drôme, CH Drôme Vivarais. La page « Venir en consultation » range ses structures
-    # adultes par secteur Nord / Centre / Sud, sans code. Le « secteur Centre Valence » a
-    # un seul CMP adulte (CMP Hugo) : Valence étant partagée entre 26G03 (avec le Diois)
-    # et 26G04 (avec Livron, Loriol, Portes), il est repris pour 26G04 seulement, qui
-    # n'avait aucune structure. Ses CMP ardéchois de Tournon et Guilherand-Granges vont en
-    # 07G02 (adultes) et 07I01 (enfants), comme leurs unités FINESS. Web page.
+    # par secteur Nord / Centre / Sud, sans code : le code vient de la commune de chaque
+    # CMP. Valence étant partagée entre 26G03 (avec le Diois) et 26G04, le CMP Hugo va en
+    # 26G04, qui n'avait rien. 26G02 (Santé.fr) et 26I03 (CMP de Montélimar d'un autre
+    # établissement, gardé par FINESS) ne sont pas repris. Ses CMP ardéchois de Tournon et
+    # Guilherand-Granges vont en 07G02 et 07I01, comme leurs unités FINESS. Web page.
     "ch-drome-vivarais-consultations": {
         "name": "CH Drôme Vivarais",
         "title": "Venir en consultation",
