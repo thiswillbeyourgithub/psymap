@@ -378,6 +378,9 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-intersectoriel-aurillac": transcribed_cmps.py (Cantal, web page).
 - "ch-aurillac-cmp-intersecteur": transcribed_cmps.py (Cantal, web page).
 - "ch-aurillac-psychiatrie-enfant-adolescent": transcribed_cmps.py (Cantal, web page).
+- "sante-fr-cmp-adulte-moulin-vent-perpignan-66g03": transcribed_cmps.py (Pyrénées-Orientales, web page, keep_finess).
+- "sante-fr-cmp-adultes-chambery-champagne-secteur-chambery-73g01": transcribed_cmps.py (Savoie, web page, keep_finess).
+- "sante-fr-cmp-infanto-juvenile-chassieu-69i05": transcribed_cmps.py (Rhône, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6658,6 +6661,42 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "5b4a2585adc15b3b39f56bbcad7f2a46d60230a55e5f8d8160a438ae987e6fe7",
         "file": "ch-aurillac-psychiatrie-enfant-adolescent-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-adulte-moulin-vent-perpignan-66g03": {
+        "name": "Fiche « CMP adultes Moulin à Vent Perpignan (CH de Thuir) » (66G03), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes Moulin à Vent Perpignan (CH de Thuir) (66G03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/perpignan/ch-thuir-psychiatrie-adulte-cmp-perpignan/cmp-adulte-moulin-vent-perpignan-66g03",
+        "archive": "https://web.archive.org/web/20261221093406id_/https://www.sante.fr/centre-medico-psychologique-cmp/perpignan/ch-thuir-psychiatrie-adulte-cmp-perpignan/cmp-adulte-moulin-vent-perpignan-66g03",
+        "pinned": "archive",
+        "sha256": "2aed57f62d09f50c4c01cd223d4f1e785fde4dec2565a06e5e687d92aac235e4",
+        "file": "sante-fr-cmp-adulte-moulin-vent-perpignan-66g03-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adultes-chambery-champagne-secteur-chambery-73g01": {
+        "name": "Fiche « CMP-CATTG adultes Champagne Chambéry (CHS de la Savoie) » (73G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP-CATTG adultes Champagne Chambéry (CHS de la Savoie) (73G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/chambery/cmpcattg-adultes-champagne-chambery/cmp-adultes-chambery-champagne-secteur-chambery-73g01",
+        "archive": "https://web.archive.org/web/20261221093744id_/https://www.sante.fr/centre-medico-psychologique-cmp/chambery/cmpcattg-adultes-champagne-chambery/cmp-adultes-chambery-champagne-secteur-chambery-73g01",
+        "pinned": "archive",
+        "sha256": "9b6221ad49d0686b6f2ee5d7fb48da9ad85988117642843bb5ec7142f6ad6e7e",
+        "file": "sante-fr-cmp-adultes-chambery-champagne-secteur-chambery-73g01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-infanto-juvenile-chassieu-69i05": {
+        "name": "Fiche « CMP infanto-juvénile de Chassieu (CH Le Vinatier) » (69I05), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP infanto-juvénile de Chassieu (CH Le Vinatier) (69I05)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/chassieu/cmp-infanto-juvenile-chassieu/cmp-infanto-juvenile-chassieu-69i05",
+        "archive": "https://web.archive.org/web/20261221093706id_/https://www.sante.fr/centre-medico-psychologique-cmp/chassieu/cmp-infanto-juvenile-chassieu/cmp-infanto-juvenile-chassieu-69i05",
+        "pinned": "archive",
+        "sha256": "642b274548148a5bfba13e6874199bb6135021518decc448e6eaf9a7d23c5246",
+        "file": "sante-fr-cmp-infanto-juvenile-chassieu-69i05-2026.html",
         "keep_finess": True,
     },
 }
