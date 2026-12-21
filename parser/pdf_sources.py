@@ -546,6 +546,7 @@ being reviewed. Each one is parsed by its own module:
 - "ghh-cmp-fecamp": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
 - "ght-caux-psychiatrie-adulte": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
 - "ght-caux-psychiatrie-enfant": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
+- "epsm-sarthe-cmp-oyon-le-mans", "epsm-sarthe-cmp-james-pradier-le-mans", "epsm-sarthe-cmp-helene-chaigneau-le-mans": transcribed_cmps.py (Sarthe, web pages, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8810,6 +8811,43 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "e6b5bf45940b2dcbb8fa612de39e4c21e6158c781e88abf1bd6f69888c5f215b",
         "file": "ght-caux-psychiatrie-enfant-2025.html",
+        "keep_finess": True,
+    },
+    # Sarthe, Le Mans. EPSM de la Sarthe CMP pages for the three adult CMPs of Le
+    # Mans. Oyon and Helene Chaigneau name their sector (Sect.1, Sect.3); Pradier and
+    # the second sector of Oyon (6) come from the 2023 ARS mental health directory of
+    # the Sarthe, which numbers sectors like the ANAP map. Web pages.
+    "epsm-sarthe-cmp-oyon-le-mans": {
+        "name": "EPSM de la Sarthe",
+        "title": "CMP Oyon +de 18 ans . Sect.1 . Le Mans",
+        "edition": "mai 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-oyon-le-mans/",
+        "archive": "https://web.archive.org/web/20260509165520id_/https://epsm-sarthe.fr/structures/cmp-oyon-le-mans/",
+        "pinned": "archive",
+        "sha256": "ddd88d3adfc70294c82f4d39907e20f5fbd094e3b9ac1a0cc297e92ab132b73a",
+        "file": "epsm-sarthe-cmp-oyon-le-mans-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-james-pradier-le-mans": {
+        "name": "EPSM de la Sarthe",
+        "title": "CMP James Pradier +de 18 ans . Le Mans",
+        "edition": "août 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-james-pradier-le-mans/",
+        "archive": "https://web.archive.org/web/20260816072839id_/https://epsm-sarthe.fr/structures/cmp-james-pradier-le-mans/",
+        "pinned": "archive",
+        "sha256": "b97a88597f57c2993889bfa1db3fac42806f385fc0de150b768adc9210ec23c9",
+        "file": "epsm-sarthe-cmp-james-pradier-le-mans-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-sarthe-cmp-helene-chaigneau-le-mans": {
+        "name": "EPSM de la Sarthe",
+        "title": "CMP Hélène Chaigneau +de 18 ans . Sect.3 . Le Mans",
+        "edition": "août 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-helene-chaigneau-le-mans/",
+        "archive": "https://web.archive.org/web/20260816071032id_/https://epsm-sarthe.fr/structures/cmp-helene-chaigneau-le-mans/",
+        "pinned": "archive",
+        "sha256": "852b3eb835c8daa3bc97a6da72d8e3c9c4ce68d795c7460f64f87968823969d5",
+        "file": "epsm-sarthe-cmp-helene-chaigneau-le-mans-2026.html",
         "keep_finess": True,
     },
 }
