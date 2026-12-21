@@ -399,6 +399,7 @@ being reviewed. Each one is parsed by its own module:
 - "chai-cmpea-saint-laurent-du-pont": transcribed_cmps.py (Isère, web page, keep_finess).
 - "sante-fr-cmp-site-annecy-le-vieux-74g01": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
 - "sante-fr-cmp-infanto-juvenile-cantepau-81i01": transcribed_cmps.py (Tarn, web page, keep_finess).
+- "sante-fr-cmp-lurcy-levis-03g07": transcribed_cmps.py (Allier, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6920,6 +6921,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "95299b5d670c58c5d7409e76eb686f813bd11a9c946053c52b6ea46c86b6c352",
         "file": "sante-fr-cmp-infanto-juvenile-cantepau-81i01-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr (ROR) page with the sector code in its title, adding a CMP the
+    # sector's other fiches lack.
+    "sante-fr-cmp-lurcy-levis-03g07": {
+        "name": "Fiche « CMP adultes Lurcy-Lévis » (03G07), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes Lurcy-Lévis (03G07)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lurcy-levis/cmp-adultes-lurcy-levis/cmp-lurcy-levis-03g07",
+        "archive": "https://web.archive.org/web/20261221095239id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lurcy-levis/cmp-adultes-lurcy-levis/cmp-lurcy-levis-03g07",
+        "pinned": "archive",
+        "sha256": "592b8816b22d017d598e2d6ddadb169bbc92039cf64f61c09a2339cc9e39c2de",
+        "file": "sante-fr-cmp-lurcy-levis-03g07-2026.html",
         "keep_finess": True,
     },
 }
