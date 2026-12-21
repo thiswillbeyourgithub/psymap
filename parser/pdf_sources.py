@@ -201,7 +201,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-inters-50g06-07-ch-de-lestran-50g06": transcribed_cmps.py (Manche, web page, keep_finess).
 - "sante-fr-cmp-adulte-lannion-22g01": transcribed_cmps.py (Côtes-d'Armor, web page).
 - "ptsm-doubs-annuaire-2023": transcribed_cmps.py (Doubs, CHU consultation of 25G04, p. 76).
-- "vinatier-offre-de-soins-2023": transcribed_cmps.py (Rhône, CMP Mercières of 69G06, p. 6).
+- "vinatier-offre-de-soins-2023": transcribed_cmps.py (Rhône, adult CMPs of 69G01-G10 and G12, p. 6, keep_finess).
 - "ch-beziers-livret-consultations-2025": transcribed_cmps.py (Hérault, CMP Béziers of 34G12 and 34G14, p. 14).
 - "ptsm21-chrm-adultes": transcribed_cmps.py (Côte-d'Or, main adult CMP of 21G03 in Semur-en-Auxois, web page).
 - "ch-redon-cmp-2021": transcribed_cmps.py (Ille-et-Vilaine, adult CMP of 35G11, web page).
@@ -4275,6 +4275,10 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive": "https://web.archive.org/web/20240602033535id_/https://www.ch-le-vinatier.fr/documents/Nouvelle_offre_de_soins_-_format_numerique_JANVIER_2023.pdf",
         "sha256": "a199320ab2bdf2d357d1b3982d2434f7492b2f0760488a698a4f5cd18c3ab62b",
         "file": "vinatier-offre-de-soins-2023.pdf",
+        # Its adult CMPs are named after the communes or Lyon arrondissements
+        # they serve, each a whole ANAP sector (69G01-G10, G12); the other
+        # FINESS units of those sectors stay listed.
+        "keep_finess": True,
     },
     # Patient booklet of the CH de Béziers (June 2025): its one Béziers CMP serves
     # the CH sectors 10 and 11, the two city sectors 34G12 and 34G14. The site
