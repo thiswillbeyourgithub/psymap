@@ -453,6 +453,14 @@ being reviewed. Each one is parsed by its own module:
 - "rouvray-cmp-saint-saens-enfants": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
 - "rouvray-cmp-neufchatel-enfants": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
 - "rouvray-cmp-plateau-enfants": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
+- "ch-pyrenees-billere": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
+- "ch-pyrenees-mourenx": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
+- "ch-pyrenees-cmpea-garlin": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
+- "ch-pyrenees-cmpea-couronne-ouest": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
+- "ch-pyrenees-cmpea-arudy": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
+- "ch-pyrenees-cmpea-oloron": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
+- "ch-pyrenees-cmpea-orthez": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
+- "ch-pyrenees-cmpea-mauleon": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -7619,6 +7627,98 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "a766abd10dc4755a90709a8c45f64f5bf8301f0ded747897186166a50c54e86d",
         "file": "rouvray-cmp-plateau-enfants-2025.html",
+        "keep_finess": True,
+    },
+    # CH des Pyrénées unit pages, second batch: adult CMPs of Billère and Mourenx,
+    # child CMPs (pôle 4) of Garlin, Pau, Arudy, Oloron, Orthez and Mauléon. The
+    # hospital's own sector numbers differ from the ANAP ones, so the code comes
+    # from the ANAP commune. The other FINESS units stay listed (keep_finess).
+    "ch-pyrenees-billere": {
+        "name": "Page « CMP-CATTP de Billère », site du CH des Pyrénées, avril 2026",
+        "title": "CH des Pyrénées, CMP-CATTP de Billère",
+        "edition": "avril 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-c-a-t-t-p-billere/",
+        "archive": "https://web.archive.org/web/20260418155719id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-c-a-t-t-p-billere/",
+        "pinned": "archive",
+        "sha256": "6ccd8577f278082e635a667bd0acadebbddd7d5c69b78247657283ce88b96539",
+        "file": "ch-pyrenees-billere-2026.html",
+        "keep_finess": True,
+    },
+    "ch-pyrenees-mourenx": {
+        "name": "Page « CMP et HJ de Mourenx », site du CH des Pyrénées, avril 2026",
+        "title": "CH des Pyrénées, CMP et HJ de Mourenx",
+        "edition": "avril 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-h-j-mourenx/",
+        "archive": "https://web.archive.org/web/20260418172631id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-h-j-mourenx/",
+        "pinned": "archive",
+        "sha256": "6f54f374db2eccf5c17bcc861d0323cc946335758b6eaaa15176ad2b33514b99",
+        "file": "ch-pyrenees-mourenx-2026.html",
+        "keep_finess": True,
+    },
+    "ch-pyrenees-cmpea-garlin": {
+        "name": "Page « CMPEA-CATTP de Garlin », site du CH des Pyrénées, août 2026",
+        "title": "CH des Pyrénées, CMPEA-CATTP de Garlin",
+        "edition": "août 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-c-a-t-t-p-garlin/",
+        "archive": "https://web.archive.org/web/20260809100034id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-c-a-t-t-p-garlin/",
+        "pinned": "archive",
+        "sha256": "7ce03cc424be5944301ecfe033ea8c23a543039908f1f3f04fac9e87a75e57a3",
+        "file": "ch-pyrenees-cmpea-garlin-2026.html",
+        "keep_finess": True,
+    },
+    "ch-pyrenees-cmpea-couronne-ouest": {
+        "name": "Page « CMPEA Couronne Ouest (Pau) », site du CH des Pyrénées, juin 2026",
+        "title": "CH des Pyrénées, CMPEA Couronne Ouest (Pau)",
+        "edition": "juin 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-couronne-ouest/",
+        "archive": "https://web.archive.org/web/20260614223502id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-couronne-ouest/",
+        "pinned": "archive",
+        "sha256": "f829a980388c2c559ad7629a88ec41891e6331f9c08d26b6ee42080bb8cfda08",
+        "file": "ch-pyrenees-cmpea-couronne-ouest-2026.html",
+        "keep_finess": True,
+    },
+    "ch-pyrenees-cmpea-arudy": {
+        "name": "Page « CMPEA d'Arudy », site du CH des Pyrénées, juillet 2026",
+        "title": "CH des Pyrénées, CMPEA d'Arudy",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-arudy/",
+        "archive": "https://web.archive.org/web/20260716102810id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-arudy/",
+        "pinned": "archive",
+        "sha256": "88302a0b0ab9bebf63807c142223a3b50a77ceffb0ee9d1ac76eb578c1a9e4bb",
+        "file": "ch-pyrenees-cmpea-arudy-2026.html",
+        "keep_finess": True,
+    },
+    "ch-pyrenees-cmpea-oloron": {
+        "name": "Page « CMPEA-HJ d'Oloron », site du CH des Pyrénées, août 2026",
+        "title": "CH des Pyrénées, CMPEA-HJ d'Oloron",
+        "edition": "août 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-h-j-oloron/",
+        "archive": "https://web.archive.org/web/20260809101940id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-h-j-oloron/",
+        "pinned": "archive",
+        "sha256": "e19e46948b8c220a4c08a3160d481cf596d6d86435209e261c9d2e9cf2f67605",
+        "file": "ch-pyrenees-cmpea-oloron-2026.html",
+        "keep_finess": True,
+    },
+    "ch-pyrenees-cmpea-orthez": {
+        "name": "Page « CMPEA-HJ d'Orthez », site du CH des Pyrénées, août 2026",
+        "title": "CH des Pyrénées, CMPEA-HJ d'Orthez",
+        "edition": "août 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-h-j-orthez/",
+        "archive": "https://web.archive.org/web/20260809104621id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-h-j-orthez/",
+        "pinned": "archive",
+        "sha256": "6ca1e35b2915b8e41a75f25850080bf604355486fbbf179534f35552eab46831",
+        "file": "ch-pyrenees-cmpea-orthez-2026.html",
+        "keep_finess": True,
+    },
+    "ch-pyrenees-cmpea-mauleon": {
+        "name": "Page « CMPEA de Mauléon », site du CH des Pyrénées, juin 2026",
+        "title": "CH des Pyrénées, CMPEA de Mauléon",
+        "edition": "juin 2026",
+        "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-mauleon/",
+        "archive": "https://web.archive.org/web/20260614230349id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-mauleon/",
+        "pinned": "archive",
+        "sha256": "43a57dc95e12df87680c93291d7279ee6f783a623dd25822ef535c9aa1641a49",
+        "file": "ch-pyrenees-cmpea-mauleon-2026.html",
         "keep_finess": True,
     },
 }
