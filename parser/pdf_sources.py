@@ -1780,8 +1780,10 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "3c6f6899cdbf5d7bf63faf741574a2002d715dd85ed44e370f448102ee1c9c68",
         "file": "ahbfc-annuaire-aire-urbaine-2026.html",
     },
-    # Eure-et-Loir: the CMP of Chartres shared by 28G01, 28G02 and 28G06
-    # (pages 13 and 15), only in this 2024 booklet of the CH Henri Ey.
+    # Eure-et-Loir, 2024 booklet of the CH Henri Ey, coded by sector: the CMP of Chartres
+    # shared by 28G01, 28G02 and 28G06 (pages 13 and 15; not given to 28G02, whose FINESS
+    # units in Morancez and Janville it would hide), the 28G03 CMPs (page 17) and the
+    # 28I01 child CMPs (page 22).
     "henri-ey-offre-2024": {
         "name": "« Offre de soins et hébergement 2024 », CH Henri Ey (Bonneval), 2024",
         "title": "CH Henri Ey, offre de soins 2024",
