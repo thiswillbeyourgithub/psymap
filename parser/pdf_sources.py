@@ -492,6 +492,24 @@ being reviewed. Each one is parsed by its own module:
 - "ch-pyrenees-orthez": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
 - "ch-pyrenees-mauleon": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
 - "ch-pyrenees-cmpea-nay": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
+- "dac24-cmp-adultes-montpon": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-mussidan": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-adultes-saint-astier": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-riberac": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-adultes-saint-aulaye": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-adultes-brantome": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-adultes-nontron": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-adultes-thiviers": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-adultes-excideuil": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-terrasson": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-enfants-perigueux": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-adolescents-perigueux": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-enfants-nontron": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-enfants-montignac": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-enfants-excideuil": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-enfants-saint-cyprien": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-adolescents-le-bugue": transcribed_cmps.py (Dordogne, web page, keep_finess).
+- "dac24-cmp-adolescents-thiviers": transcribed_cmps.py (Dordogne, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8117,6 +8135,208 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "52895e1dc3fb5c6f0de2ff53acd13e250116b08584c6c50bbb1737c53d80c61c",
         "file": "ch-pyrenees-cmpea-nay-2026.html",
+        "keep_finess": True,
+    },
+    # Annuaire of the DAC 24 (Dispositif d'appui à la coordination de la Dordogne),
+    # one card per CMP, archived by Save Page Now. No sector code: each CMP gets
+    # the ANAP sector of its commune (CH Vauclaire 24G02, 24G03; CH Périgueux 24G07
+    # and child sector 24I02). FINESS units kept (keep_finess).
+    "dac24-cmp-adultes-montpon": {
+        "name": "Fiche « CMP adultes de Montpon » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP adultes de Montpon",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/19645",
+        "archive": "https://web.archive.org/web/20261221113421id_/https://annuaire.dac-24.fr/node/19645",
+        "pinned": "archive",
+        "sha256": "58170a7f07498c30ee9f2ffb803da12cc1a0bcb1724936bf5314a0ab015e644b",
+        "file": "dac24-cmp-adultes-montpon-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-mussidan": {
+        "name": "Fiche « CMP de Mussidan » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP de Mussidan",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/19646",
+        "archive": "https://web.archive.org/web/20261221113500id_/https://annuaire.dac-24.fr/node/19646",
+        "pinned": "archive",
+        "sha256": "56acdc833f9dd7c01cf70349a1da482b61b074ecc2c1352d4abbbcbd3542dcd7",
+        "file": "dac24-cmp-mussidan-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-adultes-saint-astier": {
+        "name": "Fiche « CMP adultes de Saint-Astier » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP adultes de Saint-Astier",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/21052",
+        "archive": "https://web.archive.org/web/20261221113613id_/https://annuaire.dac-24.fr/node/21052",
+        "pinned": "archive",
+        "sha256": "8ccf0a9c5bd4cc3cc6e1d2cb9deca03005bbedd2faf2c5c39415e7f6b05ad047",
+        "file": "dac24-cmp-adultes-saint-astier-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-riberac": {
+        "name": "Fiche « CMP de Ribérac » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP de Ribérac",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/19648",
+        "archive": "https://web.archive.org/web/20261221113652id_/https://annuaire.dac-24.fr/node/19648",
+        "pinned": "archive",
+        "sha256": "727f74dbc4428aba29faf3c26919f0acb85a98b1f65e716e7e29507b56f7de02",
+        "file": "dac24-cmp-riberac-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-adultes-saint-aulaye": {
+        "name": "Fiche « CMP adultes de Saint-Aulaye » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP adultes de Saint-Aulaye",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/19649",
+        "archive": "https://web.archive.org/web/20261221113727id_/https://annuaire.dac-24.fr/node/19649",
+        "pinned": "archive",
+        "sha256": "f8a25bcf495d709f8cdc2dbd4d82a0ba57b9ff790e8e35ee89ba0f5e21708f13",
+        "file": "dac24-cmp-adultes-saint-aulaye-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-adultes-brantome": {
+        "name": "Fiche « CMP adultes de Brantôme » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP adultes de Brantôme",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/19644",
+        "archive": "https://web.archive.org/web/20261221113802id_/https://annuaire.dac-24.fr/node/19644",
+        "pinned": "archive",
+        "sha256": "9ebe7b602b2dff500f2bb0565aabeeda3ee295b3f8236fd8433a4be380eed85f",
+        "file": "dac24-cmp-adultes-brantome-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-adultes-nontron": {
+        "name": "Fiche « CMP adultes de Nontron » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP adultes de Nontron",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/19647",
+        "archive": "https://web.archive.org/web/20261221113837id_/https://annuaire.dac-24.fr/node/19647",
+        "pinned": "archive",
+        "sha256": "2c28f1e3e1aebb1d45033c0e1ed2b11eb18a563f1f485cc3dea30dfb944699e3",
+        "file": "dac24-cmp-adultes-nontron-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-adultes-thiviers": {
+        "name": "Fiche « CMP adultes de Thiviers » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP adultes de Thiviers",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/21053",
+        "archive": "https://web.archive.org/web/20261221113945id_/https://annuaire.dac-24.fr/node/21053",
+        "pinned": "archive",
+        "sha256": "1ee99c53f0f57c0515ec9163cc56b00f21ed35f2f1fb86df86a6f2a365fcde4a",
+        "file": "dac24-cmp-adultes-thiviers-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-adultes-excideuil": {
+        "name": "Fiche « CMP adultes d'Excideuil » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP adultes d'Excideuil",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/21046",
+        "archive": "https://web.archive.org/web/20261221114022id_/https://annuaire.dac-24.fr/node/21046",
+        "pinned": "archive",
+        "sha256": "a4590ad87fd0d6a926520132b01e23936b7177248c30dc6e8c3c9e2a1206df62",
+        "file": "dac24-cmp-adultes-excideuil-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-terrasson": {
+        "name": "Fiche « CMP de Terrasson » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP de Terrasson",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/19636",
+        "archive": "https://web.archive.org/web/20261221114117id_/https://annuaire.dac-24.fr/node/19636",
+        "pinned": "archive",
+        "sha256": "53bd4a5da901597b3e5e2d7f65b8c3e29fd2d6305162ca687b8a10ba43a8888f",
+        "file": "dac24-cmp-terrasson-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-enfants-perigueux": {
+        "name": "Fiche « CMP enfants et adolescents du CH de Périgueux » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP enfants et adolescents du CH de Périgueux",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/21030",
+        "archive": "https://web.archive.org/web/20261221114214id_/https://annuaire.dac-24.fr/node/21030",
+        "pinned": "archive",
+        "sha256": "d0133d45dab59f003dba754022b268137acca8acf6dcef285f10ca8c49ccfa78",
+        "file": "dac24-cmp-enfants-perigueux-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-adolescents-perigueux": {
+        "name": "Fiche « CMP adolescents 12-18 ans du CH de Périgueux » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP adolescents 12-18 ans du CH de Périgueux",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/21032",
+        "archive": "https://web.archive.org/web/20261221114248id_/https://annuaire.dac-24.fr/node/21032",
+        "pinned": "archive",
+        "sha256": "76cc027520984a7ea8ce1999453df3d0b9af580b3172e730477a5d6fd39211b5",
+        "file": "dac24-cmp-adolescents-perigueux-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-enfants-nontron": {
+        "name": "Fiche « CMP enfants et adolescents de Nontron » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP enfants et adolescents de Nontron",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/21175",
+        "archive": "https://web.archive.org/web/20261221114323id_/https://annuaire.dac-24.fr/node/21175",
+        "pinned": "archive",
+        "sha256": "203ca814b18132c5578a5e3e8a9c7f8363d221674fd2111871700b540632b39d",
+        "file": "dac24-cmp-enfants-nontron-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-enfants-montignac": {
+        "name": "Fiche « CMP enfants et adolescents de Montignac » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP enfants et adolescents de Montignac",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/21177",
+        "archive": "https://web.archive.org/web/20261221114357id_/https://annuaire.dac-24.fr/node/21177",
+        "pinned": "archive",
+        "sha256": "8b9399233e421ad3f1827679e3855ed21e21390d9f47c83165839d7cebfb8ed4",
+        "file": "dac24-cmp-enfants-montignac-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-enfants-excideuil": {
+        "name": "Fiche « CMP enfants et adolescents d'Excideuil » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP enfants et adolescents d'Excideuil",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/21178",
+        "archive": "https://web.archive.org/web/20261221114516id_/https://annuaire.dac-24.fr/node/21178",
+        "pinned": "archive",
+        "sha256": "f6faf70ea514fc218ea08ed8dba7d2f3ee6264beeedad86559d3304c7a3a53d0",
+        "file": "dac24-cmp-enfants-excideuil-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-enfants-saint-cyprien": {
+        "name": "Fiche « CMP enfants et adolescents de Saint-Cyprien » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP enfants et adolescents de Saint-Cyprien",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/21179",
+        "archive": "https://web.archive.org/web/20261221114553id_/https://annuaire.dac-24.fr/node/21179",
+        "pinned": "archive",
+        "sha256": "fe59c511a00cdbef700133b3cdcc88ee593b694e6c37d7828e0503bf0effc967",
+        "file": "dac24-cmp-enfants-saint-cyprien-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-adolescents-le-bugue": {
+        "name": "Fiche « CMP adolescents du Bugue » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP adolescents du Bugue",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/21044",
+        "archive": "https://web.archive.org/web/20261221114628id_/https://annuaire.dac-24.fr/node/21044",
+        "pinned": "archive",
+        "sha256": "d8fb90e3e73cf5e47501e93f43fc8685d0ce8ba0f5c641c47fe8b62e15b85370",
+        "file": "dac24-cmp-adolescents-le-bugue-2026.html",
+        "keep_finess": True,
+    },
+    "dac24-cmp-adolescents-thiviers": {
+        "name": "Fiche « CMP adolescents de Thiviers » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP adolescents de Thiviers",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/21047",
+        "archive": "https://web.archive.org/web/20261221114702id_/https://annuaire.dac-24.fr/node/21047",
+        "pinned": "archive",
+        "sha256": "8f91596a4eb9b3e09d09635343900f8894f9f1dc605a3cd20bdb4156834a5193",
+        "file": "dac24-cmp-adolescents-thiviers-2026.html",
         "keep_finess": True,
     },
 }
