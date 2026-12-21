@@ -363,6 +363,10 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-adultes-blois": transcribed_cmps.py (Loir-et-Cher, web page).
 - "ch-romorantin-cmp-adulte": transcribed_cmps.py (Loir-et-Cher, web page).
 - "ch-romorantin-cmp-adolescent": transcribed_cmps.py (Loir-et-Cher, web page).
+- "unafam-corse-lieux-de-soins-adultes": transcribed_cmps.py (Corse, web page).
+- "unafam-corse-lieux-de-soins-jeunes": transcribed_cmps.py (Corse, web page).
+- "sante-fr-cmp-nord-adultes-ajaccio": transcribed_cmps.py (Corse, web page).
+- "sante-fr-cmp-enfants-rundinella-ajaccio": transcribed_cmps.py (Corse, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6466,6 +6470,53 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "b64436cf3dcaf7a7d933e3f2f07ff9dbfc0017211db02b8eada2ae8f58c90566",
         "file": "ch-romorantin-cmp-adolescent-2024.html",
+        "keep_finess": True,
+    },
+    # Corse. Listes des lieux de soins adultes et jeunes de l'UNAFAM Corse (octobre 2022) et fiches
+    # Santé.fr d'Ajaccio, sans code sauf Toga (G01) : secteur de la commune (carte ANAP), nord et sud
+    # d'Ajaccio d'après le CH de Castelluccio. FINESS gardé à côté. Web pages.
+    "unafam-corse-lieux-de-soins-adultes": {
+        "name": "UNAFAM Corse",
+        "title": "Liste des lieux de soins adultes en Corse",
+        "edition": "octobre 2022",
+        "url": "https://www.unafam.org/corse/liste-des-lieux-de-soins-adultes-en-corse",
+        "archive": "https://web.archive.org/web/20260720214434id_/https://www.unafam.org/corse/liste-des-lieux-de-soins-adultes-en-corse",
+        "pinned": "archive",
+        "sha256": "424b15a9456ac46a7d2be063c333f0fd1dd82b56044a06d47629908fa9fbc8d7",
+        "file": "unafam-corse-lieux-de-soins-adultes-2022.html",
+        "keep_finess": True,
+    },
+    "unafam-corse-lieux-de-soins-jeunes": {
+        "name": "UNAFAM Corse",
+        "title": "Liste des lieux de soins jeunes",
+        "edition": "octobre 2022",
+        "url": "https://www.unafam.org/corse/liste-des-lieux-de-soins-jeunes",
+        "archive": "https://web.archive.org/web/20260307174628id_/https://www.unafam.org/corse/liste-des-lieux-de-soins-jeunes",
+        "pinned": "archive",
+        "sha256": "7d1bae5e62130065ac8930ba743285a87d1147a5f3df194ede1d85d04e5a2e5d",
+        "file": "unafam-corse-lieux-de-soins-jeunes-2022.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-nord-adultes-ajaccio": {
+        "name": "Santé.fr",
+        "title": "Cmp nord adultes, Ajaccio",
+        "edition": "avril 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ajaccio/cmp-nord-adultes/cmp-nord-adultes",
+        "archive": "https://web.archive.org/web/20260412051207id_/https://www.sante.fr/centre-medico-psychologique-cmp/ajaccio/cmp-nord-adultes/cmp-nord-adultes",
+        "pinned": "archive",
+        "sha256": "cc5e55a26c7519d6a6f3b4f6e1ef3b313af455bf3c68057cd92a83b8a6514853",
+        "file": "sante-fr-cmp-nord-adultes-ajaccio-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-enfants-rundinella-ajaccio": {
+        "name": "Santé.fr",
+        "title": "Cmp enfants Rundinella, Ajaccio",
+        "edition": "avril 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ajaccio/cmp-enfants-rundinella/cmp-enfants-rundinella",
+        "archive": "https://web.archive.org/web/20260412070920id_/https://www.sante.fr/centre-medico-psychologique-cmp/ajaccio/cmp-enfants-rundinella/cmp-enfants-rundinella",
+        "pinned": "archive",
+        "sha256": "8b84954ea7cac478ad3297958fc4ddbf4ba7ad0fccacb374641810c47c89b1af",
+        "file": "sante-fr-cmp-enfants-rundinella-ajaccio-2026.html",
         "keep_finess": True,
     },
 }
