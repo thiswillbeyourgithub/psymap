@@ -535,6 +535,8 @@ being reviewed. Each one is parsed by its own module:
 - "fhf-ch-st-nazaire-cmp-enfants-pays-blanc": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
 - "fhf-ch-st-nazaire-cmp-enfants-pays-de-retz": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
 - "fhf-ch-st-nazaire-cmp-enfants-saint-nazaire": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
+- "fhf-ch-valvert-cmp-aubagne": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "fhf-ch-valvert-cmp-enfants-la-ciotat": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8663,6 +8665,31 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "fc3ba06ea564a8ed198de651301acd7e661e3cd2a81303d2baeb859a3bb34c67",
         "file": "fhf-ch-st-nazaire-cmp-enfants-saint-nazaire-2026.html",
+        "keep_finess": True,
+    },
+    # Annuaire des établissements of the Fédération hospitalière de France (fiches updated
+    # July 2026), CH Valvert structures, archived by Save Page Now. ANAP sector of each
+    # structure's commune. FINESS units kept (keep_finess).
+    "fhf-ch-valvert-cmp-aubagne": {
+        "name": "Fiche « CMP adultes d'Aubagne » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP adultes d'Aubagne",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure283-establishment7407",
+        "archive": "https://web.archive.org/web/20261221121400id_/https://etablissements.fhf.fr/annuaire/establishment/structure283-establishment7407",
+        "pinned": "archive",
+        "sha256": "343e7924f924802c27f7791e783149fc651f34eb2afbdfdcfef6c7529ea4eb58",
+        "file": "fhf-ch-valvert-cmp-aubagne-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-valvert-cmp-enfants-la-ciotat": {
+        "name": "Fiche « CMP enfants de La Ciotat » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP enfants de La Ciotat",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure283-establishment7410",
+        "archive": "https://web.archive.org/web/20261221121425id_/https://etablissements.fhf.fr/annuaire/establishment/structure283-establishment7410",
+        "pinned": "archive",
+        "sha256": "7561927d24df3d2d53ceaa76e71876b533961a6baebe579e91db1dbc6095b378",
+        "file": "fhf-ch-valvert-cmp-enfants-la-ciotat-2026.html",
         "keep_finess": True,
     },
 }
