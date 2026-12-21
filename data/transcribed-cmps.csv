@@ -1265,3 +1265,17 @@ ch-pyrenees-cmpea-arudy,0,64I02,CMPEA d'Arudy,"4 rue des Pyrénées – 64260 AR
 ch-pyrenees-cmpea-oloron,0,64I02,CMPEA-HJ d'Oloron,"1B, avenue Flemming, 64400 OLORON",05 59 80 75 10,"Secteur ANAP de la commune, la page ne donne pas de code."
 ch-pyrenees-cmpea-orthez,0,64I02,CMPEA-HJ d'Orthez,"60, rue de la Passerelle – 64300 ORTHEZ",05 59 80 96 15,"Secteur ANAP de la commune, la page ne donne pas de code."
 ch-pyrenees-cmpea-mauleon,0,64I02,CMPEA de Mauléon,"Rue Jeanne de Sibas – 64130 MAULEON",05 59 80 75 36,"Secteur ANAP de la commune, la page ne donne pas de code."
+montperrin-arcade,0,13G17,CMP Arcade de Trets,"Rue félix Pyat, 13530 Trets",04 42 29 26 84,"La page dit « secteur adultes Aix Gardanne Trets », Trets est en 13G17 sur la carte ANAP."
+montperrin-sainte-victoire,0,13G17,CMP Sainte-Victoire de Rousset,"220 avenue Louis Alard, 13790 Rousset",04 90 79 21 83,"La page dit « secteur adultes Aix Gardanne Trets », Rousset est en 13G17 sur la carte ANAP. La page donne aussi « 2 Avenue Manéou à Rousset » comme situation."
+montperrin-rose-des-sables,0,13G20,CMP La Rose des Sables de Miramas,"rue abbé Couture, 13140 Miramas",04 90 50 00 09,Code du secteur de la page (« secteur adultes 13G20 »).
+montperrin-liourat,0,13I07,CMP Le Liourat de Vitrolles,"1 av Jean Estienne Constant, 13127 Vitrolles",04 42 89 02 32,"Secteur ANAP de la commune, la page ne dit que « secteur Pédopsychiatrie Est » ou « Ouest »."
+montperrin-boetie,0,13I07,CMP-CATTP La Boétie de Berre-l'Étang,"54 cité Boétie allée des amandiers, 13130 Berre L'étang",04 42 85 31 60,"Secteur ANAP de la commune, la page ne dit que « secteur Pédopsychiatrie Est » ou « Ouest »."
+montperrin-gauguin,0,13I07,CMP Le Gauguin de Gardanne,"Cité Administrative, 314 Bd Paul Cézanne, 13120 Gardanne",04 42 61 91 83,"Secteur ANAP de la commune, la page ne dit que « secteur Pédopsychiatrie Est » ou « Ouest »."
+montperrin-longarel,0,13I08,CMP-CATTP Longarel de Trets,"391, chemin de Graffine, 13530 Trets",04 42 29 26 85,"Secteur ANAP de la commune, la page ne dit que « secteur Pédopsychiatrie Est » ou « Ouest »."
+montperrin-garance,0,13I08,CMP La Garance de Pertuis,"133 Boulevard Pécout, 84120 Pertuis",04 90 79 98 50,"Secteur ANAP de la commune, la page ne dit que « secteur Pédopsychiatrie Est » ou « Ouest »."
+montperrin-trident,0,13I09,CMP Le Trident (enfants) de Miramas,"Place des Vents provençaux, 13140 Miramas",04 90 58 13 79,"Secteur ANAP de la commune, la page ne dit que « secteur Pédopsychiatrie Est » ou « Ouest »."
+montperrin-canourgues,0,13I09,CMP enfants de Salon-de-Provence (Les Canourgues),"Boulevard des nations unies, 13300 Salon de Provence",04 90 53 58 30,"Secteur ANAP de la commune, la page ne dit que « secteur Pédopsychiatrie Est » ou « Ouest »."
+montperrin-lambesc,0,13I09,CMP enfants de Lambesc,"Hôtel Dieu - 1 avenue de Verdun 13410 LAMBESC",04 42 92 83 03,"Secteur ANAP de la commune, la page ne dit que « secteur Pédopsychiatrie Est » ou « Ouest »."
+ch-arles-i11,0,13I11,CMP-CATTP d'Arles (Hôtel des entreprises),"12 chemin du temple 13200 Arles",04 90 47 86 63,Code du secteur de la page (« secteur 13 I 11 »).
+ch-arles-i11,0,13I11,CMP-CATTP de Tarascon,"15 cours Aristide Briand 13150 Tarascon",04 90 47 86 91,Code du secteur de la page (« secteur 13 I 11 »).
+ch-arles-i11,0,13I11,CMP-CATTP de Saint-Martin-de-Crau,"64 rue de la république 13310 St Martin de Crau",04.90.47.20.84,Code du secteur de la page (« secteur 13 I 11 »).

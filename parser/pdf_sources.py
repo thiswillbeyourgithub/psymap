@@ -461,6 +461,18 @@ being reviewed. Each one is parsed by its own module:
 - "ch-pyrenees-cmpea-oloron": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
 - "ch-pyrenees-cmpea-orthez": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
 - "ch-pyrenees-cmpea-mauleon": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
+- "montperrin-arcade": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "montperrin-sainte-victoire": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "montperrin-rose-des-sables": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "montperrin-longarel": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "montperrin-garance": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "montperrin-trident": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "montperrin-canourgues": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "montperrin-lambesc": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "montperrin-liourat": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "montperrin-boetie": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "montperrin-gauguin": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "ch-arles-i11": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -7719,6 +7731,143 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "43a57dc95e12df87680c93291d7279ee6f783a623dd25822ef535c9aa1641a49",
         "file": "ch-pyrenees-cmpea-mauleon-2026.html",
+        "keep_finess": True,
+    },
+    # CH Montperrin CMP pages (2021-2026 captures) and the CH d'Arles child sector
+    # page (2024). Montperrin's recent pages say « Aix Gardanne Trets » or
+    # « Pédopsychiatrie Est/Ouest » instead of a code, so the code comes from the
+    # ANAP commune; La Rose des Sables and the Arles page give theirs. The other
+    # FINESS units stay listed (keep_finess).
+    "montperrin-arcade": {
+        "name": "Page « CMP Arcade de Trets », site du CH Montperrin, mai 2024",
+        "title": "CH Montperrin, CMP Arcade de Trets",
+        "edition": "mai 2024",
+        "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Arcade.aspx",
+        "archive": "https://web.archive.org/web/20240520190016id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Arcade.aspx",
+        "pinned": "archive",
+        "sha256": "bc0140e1fc27037645283c6a7978b2d0703cb932ad65480c983249b951ea69e4",
+        "file": "montperrin-arcade-2024.html",
+        "keep_finess": True,
+    },
+    "montperrin-sainte-victoire": {
+        "name": "Page « CMP Sainte-Victoire de Rousset », site du CH Montperrin, août 2026",
+        "title": "CH Montperrin, CMP Sainte-Victoire de Rousset",
+        "edition": "août 2026",
+        "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Sainte-Victoire.aspx",
+        "archive": "https://web.archive.org/web/20260817144746id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Sainte-Victoire.aspx",
+        "pinned": "archive",
+        "sha256": "0aa05cdb03858231dbbae07ca16a4bd107a5130fe4d6917c1c3a7a8f48ee20b5",
+        "file": "montperrin-sainte-victoire-2026.html",
+        "keep_finess": True,
+    },
+    "montperrin-rose-des-sables": {
+        "name": "Page « CMP La Rose des Sables de Miramas », site du CH Montperrin, février 2024",
+        "title": "CH Montperrin, CMP La Rose des Sables de Miramas",
+        "edition": "février 2024",
+        "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-La-Rose-des-Sables.aspx",
+        "archive": "https://web.archive.org/web/20240214082637id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-La-Rose-des-Sables.aspx",
+        "pinned": "archive",
+        "sha256": "5933a5e96c7b95e7d8a7db72e8d7753f0c856ebe43be56648ef57e06274a74c5",
+        "file": "montperrin-rose-des-sables-2024.html",
+        "keep_finess": True,
+    },
+    "montperrin-longarel": {
+        "name": "Page « CMP-CATTP Longarel de Trets », site du CH Montperrin, février 2024",
+        "title": "CH Montperrin, CMP-CATTP Longarel de Trets",
+        "edition": "février 2024",
+        "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-La-Fontaine.aspx",
+        "archive": "https://web.archive.org/web/20240214082631id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-La-Fontaine.aspx",
+        "pinned": "archive",
+        "sha256": "8ca56c845d452fb91902da811845a2594cdb97fa71e5465a83c435089ca37c51",
+        "file": "montperrin-longarel-2024.html",
+        "keep_finess": True,
+    },
+    "montperrin-garance": {
+        "name": "Page « CMP La Garance de Pertuis », site du CH Montperrin, février 2021",
+        "title": "CH Montperrin, CMP La Garance de Pertuis",
+        "edition": "février 2021",
+        "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-La-Garance.aspx",
+        "archive": "https://web.archive.org/web/20210227063539id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-La-Garance.aspx",
+        "pinned": "archive",
+        "sha256": "0d767c79c5ea56549d6f39e7cd1c299f358dd9be0e497f7700ba56d923043a7b",
+        "file": "montperrin-garance-2021.html",
+        "keep_finess": True,
+    },
+    "montperrin-trident": {
+        "name": "Page « CMP Le Trident (enfants) de Miramas », site du CH Montperrin, août 2024",
+        "title": "CH Montperrin, CMP Le Trident (enfants) de Miramas",
+        "edition": "août 2024",
+        "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Le-Trident---Miramas.aspx",
+        "archive": "https://web.archive.org/web/20240807181434id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Le-Trident---Miramas.aspx",
+        "pinned": "archive",
+        "sha256": "cf6caafdb338cad5c412ef0771ee3b1b11a44851ba85d25e6e6d8dd71fd81c09",
+        "file": "montperrin-trident-2024.html",
+        "keep_finess": True,
+    },
+    "montperrin-canourgues": {
+        "name": "Page « CMP enfants de Salon-de-Provence (Les Canourgues) », site du CH Montperrin, février 2024",
+        "title": "CH Montperrin, CMP enfants de Salon-de-Provence (Les Canourgues)",
+        "edition": "février 2024",
+        "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Les-Canourgues---Salon-de-Provence.aspx",
+        "archive": "https://web.archive.org/web/20240214082631id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Les-Canourgues---Salon-de-Provence.aspx",
+        "pinned": "archive",
+        "sha256": "bbc3d647f84fb3d780875242e59e879eba793d98e4a8a99a0266babebc12b5ee",
+        "file": "montperrin-canourgues-2024.html",
+        "keep_finess": True,
+    },
+    "montperrin-lambesc": {
+        "name": "Page « CMP enfants de Lambesc », site du CH Montperrin, juin 2024",
+        "title": "CH Montperrin, CMP enfants de Lambesc",
+        "edition": "juin 2024",
+        "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Lambesc.aspx",
+        "archive": "https://web.archive.org/web/20240622081927id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Lambesc.aspx",
+        "pinned": "archive",
+        "sha256": "693ddad436f572ec7245cedf61c4b3304fe58d357cb4be9f8e28a38ed7d4cc51",
+        "file": "montperrin-lambesc-2024.html",
+        "keep_finess": True,
+    },
+    "montperrin-liourat": {
+        "name": "Page « CMP Le Liourat de Vitrolles », site du CH Montperrin, septembre 2024",
+        "title": "CH Montperrin, CMP Le Liourat de Vitrolles",
+        "edition": "septembre 2024",
+        "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Le-Liourat.aspx",
+        "archive": "https://web.archive.org/web/20240912231853id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Le-Liourat.aspx",
+        "pinned": "archive",
+        "sha256": "0bb3fe0a6f0f7f628276ec8ce231b83e65c709efd31058912c62c188bd634cda",
+        "file": "montperrin-liourat-2024.html",
+        "keep_finess": True,
+    },
+    "montperrin-boetie": {
+        "name": "Page « CMP-CATTP La Boétie de Berre-l'Étang », site du CH Montperrin, février 2024",
+        "title": "CH Montperrin, CMP-CATTP La Boétie de Berre-l'Étang",
+        "edition": "février 2024",
+        "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-La-Boetie.aspx",
+        "archive": "https://web.archive.org/web/20240214082632id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-La-Boetie.aspx",
+        "pinned": "archive",
+        "sha256": "8ab934d432b85330bc9d43a7dd012e85d6333060e65aca845645625f15b7884d",
+        "file": "montperrin-boetie-2024.html",
+        "keep_finess": True,
+    },
+    "montperrin-gauguin": {
+        "name": "Page « CMP Le Gauguin de Gardanne », site du CH Montperrin, août 2024",
+        "title": "CH Montperrin, CMP Le Gauguin de Gardanne",
+        "edition": "août 2024",
+        "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Le-Gauguin.aspx",
+        "archive": "https://web.archive.org/web/20240807185118id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Le-Gauguin.aspx",
+        "pinned": "archive",
+        "sha256": "76308b7db65f62846585378c95c917ac723bcb25a515d9e23779950a885d119a",
+        "file": "montperrin-gauguin-2024.html",
+        "keep_finess": True,
+    },
+    "ch-arles-i11": {
+        "name": "Page « Secteur 11 - Psychiatrie infanto-juvénile », site du CH d'Arles, décembre 2024",
+        "title": "CH d'Arles, secteur 11 de psychiatrie infanto-juvénile",
+        "edition": "décembre 2024",
+        "url": "https://www.ch-arles.fr/index.php?option=com_content&view=article&id=68:secteur-11-psychiatrie-infanto-juvenile&catid=42&Itemid=322",
+        "archive": "https://web.archive.org/web/20241214235425id_/https://www.ch-arles.fr/index.php?option=com_content&view=article&id=68:secteur-11-psychiatrie-infanto-juvenile&catid=42&Itemid=322",
+        "pinned": "archive",
+        "sha256": "934d3c46e8b88ab45ca64b93f07da043ccdcc43a2e028021d2297c81632aaf10",
+        "file": "ch-arles-i11-2024.html",
         "keep_finess": True,
     },
 }
