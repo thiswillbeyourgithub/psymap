@@ -1791,6 +1791,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     },
     # Lot-et-Garonne, CHD La Candélie. Its 2024 patient booklet lists the adult
     # CMPs. Nérac is only in 47G02 and Fumel only in 47G05 on the ANAP map.
+    # Its pôle Garonne et Confluent page gives the FINESS CMPs of 47G01
+    # (Tonneins) and 47G03 (Marmande, Casteljaloux, Miramont) at the same
+    # addresses, without code: they take FINESS's sector (keep_finess).
     "ch-candelie-livret-psy": {
         "name": "Livret d'accueil en psychiatrie du CHD La Candélie, mars 2024",
         "title": "CHD La Candélie, livret psychiatrie",
@@ -1799,6 +1802,7 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive": "https://web.archive.org/web/20240519125440id_/https://ch-candelie.fr/images/docs/Livret_Psy_CHD_Candelie_1_compressed.pdf",
         "sha256": "b336305fdd6e3bc9f2913bf3a8bc38c318e3bb6b26a019e3e33aba6c35b271ef",
         "file": "ch-candelie-livret-psy-2024.pdf",
+        "keep_finess": True,
     },
     # Maine-et-Loire, CH de Saumur. Its adult psychiatry page names sector
     # 49G10 and gives its CMP.
