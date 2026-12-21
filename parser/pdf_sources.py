@@ -520,6 +520,7 @@ being reviewed. Each one is parsed by its own module:
 - "dac19-cmp-adultes-ussel": transcribed_cmps.py (Corrèze, web page, keep_finess).
 - "dac19-cmp-adultes-merlines": transcribed_cmps.py (Corrèze, web page, keep_finess).
 - "dac19-cmp-enfants-brive": transcribed_cmps.py (Corrèze, web page, keep_finess).
+- "dac87-centre-proximite-saint-yrieix": transcribed_cmps.py (Haute-Vienne, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8465,6 +8466,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "da0f5c473b474cbbb6926c8e3e87191fc333ac3a9a51b1123581b3bbb5a20f42",
         "file": "dac19-cmp-enfants-brive-2026.html",
+        "keep_finess": True,
+    },
+    # Annuaire of the DAC 87 (Dispositif d'appui à la coordination de la Haute-Vienne),
+    # CH Jacques Boutard CMP card, archived by Save Page Now. No sector code:
+    # the CMP gets the ANAP sector of its commune (87G04). FINESS units kept (keep_finess).
+    "dac87-centre-proximite-saint-yrieix": {
+        "name": "Fiche « Centre de proximité en santé mentale (CMP) de Saint-Yrieix-la-Perche » de l'annuaire du DAC 87, décembre 2026",
+        "title": "Annuaire DAC 87, Centre de proximité en santé mentale (CMP) de Saint-Yrieix-la-Perche",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-87.fr/node/19757",
+        "archive": "https://web.archive.org/web/20261221115534id_/https://annuaire.dac-87.fr/node/19757",
+        "pinned": "archive",
+        "sha256": "e286298457bcf5fb143bd451d5456324688edfbf167db0d77d1e5b000e638972",
+        "file": "dac87-centre-proximite-saint-yrieix-2026.html",
         "keep_finess": True,
     },
 }
