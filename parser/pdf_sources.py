@@ -423,6 +423,14 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-sarthe-cmp-cattg-sable-sur-sarthe": transcribed_cmps.py (Sarthe, web page, keep_finess).
 - "epsm-sarthe-cmp-cattg-francoise-dolto-montval-sur-loir": transcribed_cmps.py (Sarthe, web page, keep_finess).
 - "epsm-sarthe-cmp-enfants-mamers": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-aube-cmp-est-bar-sur-aube": transcribed_cmps.py (Aube, web page, keep_finess).
+- "epsm-aube-cmp-est-brienne-le-chateau": transcribed_cmps.py (Aube, web page, keep_finess).
+- "epsm-aube-cmp-nord-adulte": transcribed_cmps.py (Aube, web page, keep_finess).
+- "epsm-aube-cmp-ouest": transcribed_cmps.py (Aube, web page, keep_finess).
+- "epsm-aube-cmp-la-maison-des-mots": transcribed_cmps.py (Aube, web page, keep_finess).
+- "epsm-aube-cmp-pasteur-troyes": transcribed_cmps.py (Aube, web page, keep_finess).
+- "epsm-aube-cmp-le-temps-du-devenir": transcribed_cmps.py (Aube, web page, keep_finess).
+- "epsm-aube-cmp-decouverte-du-bebe": transcribed_cmps.py (Aube, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -7243,6 +7251,97 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "e46fe000648e9e35c3ba6065202b7fb85ebb51fdf0c3a8e00bd2b43225d17755",
         "file": "epsm-sarthe-cmp-enfants-mamers-2026.html",
+        "keep_finess": True,
+    },
+    # EPSM de l'Aube structure pages (2025-2026): no sector code, each CMP takes the
+    # ANAP sector of its commune (Troyes is a single sector pair, G02 and I12).
+    # The other FINESS units of the sector stay listed (keep_finess).
+    "epsm-aube-cmp-est-bar-sur-aube": {
+        "name": "Page « Centre Médico Psychologique Est Bar sur Aube » de l'EPSM de l'Aube, avril 2025",
+        "title": "EPSM Aube, Centre Médico Psychologique Est Bar sur Aube",
+        "edition": "avril 2025",
+        "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/centre-medico-psychologique-est-bar-sur-aube/",
+        "archive": "https://web.archive.org/web/20250429233124id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/centre-medico-psychologique-est-bar-sur-aube/",
+        "pinned": "archive",
+        "sha256": "0c570b7d7d80d983d36bf0212a02b46c2c876568b23c999e5a14b1880acfe057",
+        "file": "epsm-aube-cmp-est-bar-sur-aube-2025.html",
+        "keep_finess": True,
+    },
+    "epsm-aube-cmp-est-brienne-le-chateau": {
+        "name": "Page « Centre Médico Psychologique Est Brienne le Château » de l'EPSM de l'Aube, mai 2025",
+        "title": "EPSM Aube, Centre Médico Psychologique Est Brienne le Château",
+        "edition": "mai 2025",
+        "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/centre-medico-psychologique-est-brienne-le-chateau/",
+        "archive": "https://web.archive.org/web/20250523012049id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/centre-medico-psychologique-est-brienne-le-chateau/",
+        "pinned": "archive",
+        "sha256": "3b6e0c61cb5715fbb4abffd6d2e0067ccf18065ef1568d05b5199fa004a3047d",
+        "file": "epsm-aube-cmp-est-brienne-le-chateau-2025.html",
+        "keep_finess": True,
+    },
+    "epsm-aube-cmp-nord-adulte": {
+        "name": "Page « Centre Médico Psychologique Adulte Nord » de l'EPSM de l'Aube, octobre 2026",
+        "title": "EPSM Aube, Centre Médico Psychologique Adulte Nord",
+        "edition": "octobre 2026",
+        "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/centre-medico-psychologique-nord-adulte/",
+        "archive": "https://web.archive.org/web/20261002232035id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/centre-medico-psychologique-nord-adulte/",
+        "pinned": "archive",
+        "sha256": "94d132780e1661fafeee549748b7b4da48317000ca33548d1d733fb1526942d0",
+        "file": "epsm-aube-cmp-nord-adulte-2026.html",
+        "keep_finess": True,
+    },
+    "epsm-aube-cmp-ouest": {
+        "name": "Page « Centre Médico Psychologique Ouest » de l'EPSM de l'Aube, avril 2025",
+        "title": "EPSM Aube, Centre Médico Psychologique Ouest",
+        "edition": "avril 2025",
+        "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/centre-medico-psychologique-ouest/",
+        "archive": "https://web.archive.org/web/20250430012214id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/centre-medico-psychologique-ouest/",
+        "pinned": "archive",
+        "sha256": "08fc515dc97efc8b9e24c70651955a009340632685e47e3cb809c984be8efe92",
+        "file": "epsm-aube-cmp-ouest-2025.html",
+        "keep_finess": True,
+    },
+    "epsm-aube-cmp-la-maison-des-mots": {
+        "name": "Page « CMP/CATTP « La maison des mots » » de l'EPSM de l'Aube, mai 2025",
+        "title": "EPSM Aube, CMP/CATTP « La maison des mots »",
+        "edition": "mai 2025",
+        "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/cmpcattp-la-maison-des-mots/",
+        "archive": "https://web.archive.org/web/20250523011828id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/cmpcattp-la-maison-des-mots/",
+        "pinned": "archive",
+        "sha256": "94966bebad1cc4fd6f6e5556983d18c6abfbed38901cef957c33913273fe60d2",
+        "file": "epsm-aube-cmp-la-maison-des-mots-2025.html",
+        "keep_finess": True,
+    },
+    "epsm-aube-cmp-pasteur-troyes": {
+        "name": "Page « CMP/CATTP Pasteur - Troyes » de l'EPSM de l'Aube, avril 2025",
+        "title": "EPSM Aube, CMP/CATTP Pasteur - Troyes",
+        "edition": "avril 2025",
+        "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/cmpcattp-pasteur-troyes/",
+        "archive": "https://web.archive.org/web/20250430010432id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/cmpcattp-pasteur-troyes/",
+        "pinned": "archive",
+        "sha256": "a1a6f30d15c1884b696b9e2df6e7b62e44900220bb976bea060668b8f8953494",
+        "file": "epsm-aube-cmp-pasteur-troyes-2025.html",
+        "keep_finess": True,
+    },
+    "epsm-aube-cmp-le-temps-du-devenir": {
+        "name": "Page « CMP/CATTP « Le temps du devenir » » de l'EPSM de l'Aube, avril 2025",
+        "title": "EPSM Aube, CMP/CATTP « Le temps du devenir »",
+        "edition": "avril 2025",
+        "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/cmpcattp-le-temps-du-devenir/",
+        "archive": "https://web.archive.org/web/20250430002231id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/cmpcattp-le-temps-du-devenir/",
+        "pinned": "archive",
+        "sha256": "397cc35101d8e01b7a003ccd3abf6ea9dc37778c6c0370fb13c8a4fb7b29e429",
+        "file": "epsm-aube-cmp-le-temps-du-devenir-2025.html",
+        "keep_finess": True,
+    },
+    "epsm-aube-cmp-decouverte-du-bebe": {
+        "name": "Page « CMP/CATTP « Découverte du bébé » » de l'EPSM de l'Aube, mars 2025",
+        "title": "EPSM Aube, CMP/CATTP « Découverte du bébé »",
+        "edition": "mars 2025",
+        "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/cmpcattp-decouverte-du-bebe/",
+        "archive": "https://web.archive.org/web/20250323001312id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/cmpcattp-decouverte-du-bebe/",
+        "pinned": "archive",
+        "sha256": "ad875b7fe629264c71845cdcda1f8ad4260a3314bd24c0c968fe78f134b422bd",
+        "file": "epsm-aube-cmp-decouverte-du-bebe-2025.html",
         "keep_finess": True,
     },
 }
