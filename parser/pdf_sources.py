@@ -526,6 +526,7 @@ being reviewed. Each one is parsed by its own module:
 - "dac86-cmp-enfants-chatellerault": transcribed_cmps.py (Vienne, web page, keep_finess).
 - "dac86-cmpea-martin-luther-king": transcribed_cmps.py (Vienne, web page, keep_finess).
 - "dac86-cmpea-pre-medard": transcribed_cmps.py (Vienne, web page, keep_finess).
+- "dac47-cmp-hdj-jardins-de-capel": transcribed_cmps.py (Lot-et-Garonne, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8547,6 +8548,21 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "c32b9aa60f99a8499f288f49f34bb3bf907a83ac17fd8fb771218d1093e5eed9",
         "file": "dac86-cmpea-pre-medard-2026.html",
+        "keep_finess": True,
+    },
+    # Annuaire of the DAC 47 (Dispositif d'appui à la coordination du Lot-et-Garonne),
+    # CHD La Candélie card of the Les Jardins de Capel CMP and day hospital in Bias,
+    # archived by Save Page Now. No sector code: ANAP sector of its commune (47G04).
+    # FINESS units kept (keep_finess).
+    "dac47-cmp-hdj-jardins-de-capel": {
+        "name": "Fiche « CMP hôpital de jour Les Jardins de Capel » de l'annuaire du DAC 47, décembre 2026",
+        "title": "Annuaire DAC 47, CMP hôpital de jour Les Jardins de Capel",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-47.fr/node/19919",
+        "archive": "https://web.archive.org/web/20261221120204id_/https://annuaire.dac-47.fr/node/19919",
+        "pinned": "archive",
+        "sha256": "ba2096c298681e9e6fb1330995d123bd970fb6c3d1d303724c0d9d7b8b09530f",
+        "file": "dac47-cmp-hdj-jardins-de-capel-2026.html",
         "keep_finess": True,
     },
 }
