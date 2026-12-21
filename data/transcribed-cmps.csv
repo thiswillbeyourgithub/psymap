@@ -1019,3 +1019,25 @@ chsm-clermont-ou-consulter,0,63G05,Centre médico-psychologique Riom Nord,5 bis 
 chsm-clermont-ou-consulter,0,63G06,Centre médico-psychologique Issoire Sud,7 boulevard André Malraux 63500 ISSOIRE,04 73 89 21 07,Page sans secteur ; code du secteur de la commune (carte ANAP).
 chsm-clermont-ou-consulter,0,63I02,Centre médico-psychologique Riom – Pédo Psy,2 bis rue Eugène Gilbert 63200 RIOM,04 73 33 16 96,Page sans secteur ; code du secteur de la commune (carte ANAP).
 chsm-clermont-ou-consulter,0,63I02,Centre médico-psychologique St Eloy – Pédo Psy,Centre social 10 Rue Jean Jaurès 63700 Saint-ELOY LES MINES,04 73 43 55 19,"Page sans secteur ; code du secteur de la commune (carte ANAP). Téléphone du SSAD de pédopsychiatrie à la même adresse, la page n'en donne pas pour le CMP."
+ch-mont-de-marsan-secteur-landes-nord,0,40G01,CMP de Biscarrosse,"centre administratif, rue Edouard Branly",05 58 05 20 60,
+ch-mont-de-marsan-secteur-landes-nord,0,40G01,CMP de Castets,"centre social, 364 Avenue Jean Noël Serret",05 58 05 20 60,Consultations infirmières seulement.
+ch-mont-de-marsan-secteur-landes-nord,0,40G01,CMP de Labouheyre,"25, rue des Magnolias",05 58 05 20 60,
+ch-mont-de-marsan-secteur-landes-nord,0,40G01,CMP de Lit-et-Mixe,"mairie, 93 rue Hôtel de Ville",05 58 05 20 60,Consultations infirmières seulement.
+ch-mont-de-marsan-secteur-landes-nord,0,40G01,CMP de Mimizan,1 avenue de la Gare,05 58 05 20 60,Consultations infirmières seulement. FINESS donne 1 place Félix Poussade.
+ch-mont-de-marsan-secteur-landes-nord,0,40G01,CMP de Morcenx,"41, rue Isidore Salles",05 58 05 20 60,
+ch-mont-de-marsan-secteur-landes-nord,0,40G01,CMP de Parentis-en-Born,239 rue Guy Boniface,05 58 05 20 60,Hôpital de jour et CATTP au même endroit. FINESS donne 1 rue Dalis.
+ch-mont-de-marsan-secteur-landes-nord,0,40G01,CMP de Pissos,"mairie, 51 route Daugnague",05 58 05 20 60,Consultations infirmières seulement.
+ch-mont-de-marsan-secteur-landes-nord,0,40G01,CMP de Sanguinet,"centre social, 60 rue du Musée",05 58 05 20 60,Consultations infirmières seulement.
+ch-mont-de-marsan-secteur-landes-nord,0,40G01,CMP de Sore,mairie 339 rue Broustra,05 58 05 20 60,Consultations infirmières seulement.
+ch-mont-de-marsan-secteur-landes-est,0,40G02,CMP d'Aire-sur-l'Adour,929 route du Houga,05 58 05 20 12,Hôpital de jour et CATTP au même endroit ; la fiche du CMP et FINESS donnent 4 rue René Méricam.
+ch-mont-de-marsan-secteur-landes-est,0,40G02,CMP de Gabarret,"maison de retraite, 174 Av. de l’hôpital",05 58 05 20 12,
+ch-mont-de-marsan-secteur-landes-est,0,40G02,CMP de Geaune,"maison de retraite, 5 rue Gourgues",05 58 05 20 12,
+ch-mont-de-marsan-secteur-landes-est,0,40G02,CMP d'Hagetmau,centre Médico-social BP 11 198 Av de la Gare,05 58 05 20 12,
+ch-mont-de-marsan-secteur-landes-est,0,40G02,CMP de Roquefort,Place des Cagots,05 58 05 20 12,FINESS donne 45 avenue des Arènes.
+ch-mont-de-marsan-secteur-landes-est,0,40G02,CMP de Saint-Sever,3 rue de la Guillerie,05 58 05 20 12,CATTP au même endroit. FINESS donne 13 rue du Bellocq.
+ch-mont-de-marsan-secteur-landes-est,0,40G02,CMP de Villeneuve-de-Marsan,"57, Grande rue",05 58 05 20 12,FINESS donne 52 place de la Boiterie.
+ch-mont-de-marsan-cmp-infanto-juvenile,0,40I01,CMP infanto-juvénile de Mont-de-Marsan,avenue de Nonères 40000 Mont-de-Marsan,05 58 05 20 21,Page sans secteur ; code du secteur de la commune (carte ANAP).
+ch-mont-de-marsan-cmp-enfants-parentis,0,40I01,CMP/CATTP Enfants Parentis en Born,239 rue Guy Boniface 40160 Parentis en Born,05 58 05 20 21,Page sans secteur ; code du secteur de la commune (carte ANAP).
+ch-dax-centre-sante-mentale,0,40G04,Centre de Santé Mentale de Dax,1 rue labadie - Dax,05 58 91 48 38 / 05 58 91 46 84,"Page sans secteur ; code du secteur de la commune (carte ANAP). Antenne de consultations à Soustons, sans adresse."
+ch-dax-cmp-adultes-tyrosse,0,40G04,CMP Adultes de Saint-Vincent-de-Tyrosse,65 Allée des camélias - Saint-Vincent-de-Tyrosse,05 58 48 54 62,"Page sans secteur ; code du secteur de la commune (carte ANAP). Antennes à Capbreton, Tarnos, Pouillon et Peyrehorade, sans adresse."
+ch-dax-cmpea-tyrosse,0,40I02,CMPEA de Saint-Vincent-de-Tyrosse,65 Allée des camélias - Saint-Vincent-de-Tyrosse,05 58 77 45 60,Page sans secteur ; code du secteur de la commune (carte ANAP). FINESS donne 49 route de Dax.

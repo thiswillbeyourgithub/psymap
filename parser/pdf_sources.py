@@ -336,6 +336,13 @@ being reviewed. Each one is parsed by its own module:
 - "chu-tours-cmp-psychiatrie-b", "chu-tours-cmp-chinon", "chu-tours-cmp-chic", "chu-tours-cmp-clocheville", "chic-amboise-psychiatrie-adultes": transcribed_cmps.py (Indre-et-Loire, web pages).
 - "ptsm79-parcours-soin", "chnds-pedopsychiatrie": transcribed_cmps.py (Deux-Sèvres, web pages).
 - "chsm-clermont-ou-consulter": transcribed_cmps.py (Puy-de-Dôme, web page).
+- "ch-mont-de-marsan-secteur-landes-nord": transcribed_cmps.py (Landes, web page).
+- "ch-mont-de-marsan-secteur-landes-est": transcribed_cmps.py (Landes, web page).
+- "ch-mont-de-marsan-cmp-infanto-juvenile": transcribed_cmps.py (Landes, web page).
+- "ch-mont-de-marsan-cmp-enfants-parentis": transcribed_cmps.py (Landes, web page).
+- "ch-dax-centre-sante-mentale": transcribed_cmps.py (Landes, web page).
+- "ch-dax-cmp-adultes-tyrosse": transcribed_cmps.py (Landes, web page).
+- "ch-dax-cmpea-tyrosse": transcribed_cmps.py (Landes, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6127,6 +6134,83 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "9ce430159caac6d87ef99e55ef1f9c8531c322507894c999d184cd518fd6daf6",
         "file": "chsm-clermont-ou-consulter-2026.html",
+    },
+    # Landes. CH de Mont-de-Marsan : pages « Secteur Landes Nord » (40G01) et « Secteur Landes Est »
+    # (40G02), comme Landes Sud ; le site a été refait et seules les captures de mai 2024 les gardent.
+    # Tous les lieux marqués CMP sont repris, y compris ceux à consultations infirmières seules.
+    # Pages enfants (40I01, code de la commune) et CH de Dax (40G04, 40I02, code de la commune). Web pages.
+    "ch-mont-de-marsan-secteur-landes-nord": {
+        "name": "CH de Mont-de-Marsan",
+        "title": "Secteur Landes Nord",
+        "edition": "mai 2024 (capture)",
+        "url": "https://www.ch-mt-marsan.fr/psychiatrie-adulte/secteur-landes-nord-460.html",
+        "archive": "https://web.archive.org/web/20240521111620id_/https://www.ch-mt-marsan.fr/psychiatrie-adulte/secteur-landes-nord-460.html",
+        "pinned": "archive",
+        "sha256": "5bbf3e254dbd4aca6982f6eb70c9a102de8ef87699f29ea9911add831f898cbc",
+        "file": "ch-mont-de-marsan-secteur-landes-nord-2024.html",
+    },
+    "ch-mont-de-marsan-secteur-landes-est": {
+        "name": "CH de Mont-de-Marsan",
+        "title": "Secteur Landes Est",
+        "edition": "mai 2024 (capture)",
+        "url": "https://www.ch-mt-marsan.fr/psychiatrie-adulte/secteur-landes-est-462.html",
+        "archive": "https://web.archive.org/web/20240523120732id_/https://www.ch-mt-marsan.fr/psychiatrie-adulte/secteur-landes-est-462.html",
+        "pinned": "archive",
+        "sha256": "2fb4ede1986c363ff23ee5878751bc7f00b746406f3ee5e1bdefb83593268831",
+        "file": "ch-mont-de-marsan-secteur-landes-est-2024.html",
+    },
+    "ch-mont-de-marsan-cmp-infanto-juvenile": {
+        "name": "CH de Mont-de-Marsan",
+        "title": "CMP infanto-juvénile",
+        "edition": "mai 2024 (capture)",
+        "url": "https://www.ch-mt-marsan.fr/annuaire-des-structures/annuaire-des-structures-401/cmp-infanto-juvenile-60.html?cHash=d1247dfe3d9addec0e0113f4ed761b3a",
+        "archive": "https://web.archive.org/web/20240518070145id_/https://www.ch-mt-marsan.fr/annuaire-des-structures/annuaire-des-structures-401/cmp-infanto-juvenile-60.html?cHash=d1247dfe3d9addec0e0113f4ed761b3a",
+        "pinned": "archive",
+        "sha256": "0672ff92c3816bb468f7982e03f109ed7f7ea71ee59d498493e69a8dbfe75219",
+        "file": "ch-mont-de-marsan-cmp-infanto-juvenile-2024.html",
+        "keep_finess": True,
+    },
+    "ch-mont-de-marsan-cmp-enfants-parentis": {
+        "name": "CH de Mont-de-Marsan",
+        "title": "CMP/CATTP Enfants Parentis en Born",
+        "edition": "mai 2024 (capture)",
+        "url": "https://www.ch-mt-marsan.fr/annuaire-des-structures/annuaire-des-structures-401/cmpcattp-enfants-parentis-en-born-27.html?cHash=de6e6cba6db42479b6c1b5f31122782a",
+        "archive": "https://web.archive.org/web/20240518072702id_/https://www.ch-mt-marsan.fr/annuaire-des-structures/annuaire-des-structures-401/cmpcattp-enfants-parentis-en-born-27.html?cHash=de6e6cba6db42479b6c1b5f31122782a",
+        "pinned": "archive",
+        "sha256": "e7e03811167d95e81c84dbf8efdb9da56f5230f88f0d75dd7ee49994cc10dc5b",
+        "file": "ch-mont-de-marsan-cmp-enfants-parentis-2024.html",
+        "keep_finess": True,
+    },
+    "ch-dax-centre-sante-mentale": {
+        "name": "CH de Dax",
+        "title": "Centre de Santé Mentale",
+        "edition": "juin 2026",
+        "url": "https://www.ch-dax.fr/l-offre-de-soins/les-services-de-l-hopital/centre-de-sante-mentale",
+        "archive": "https://web.archive.org/web/20260618141240id_/https://www.ch-dax.fr/l-offre-de-soins/les-services-de-l-hopital/centre-de-sante-mentale",
+        "pinned": "archive",
+        "sha256": "194191b18a8a67427748c72a262ad90230622e967469b6ade99cab6696acdfd8",
+        "file": "ch-dax-centre-sante-mentale-2026.html",
+    },
+    "ch-dax-cmp-adultes-tyrosse": {
+        "name": "CH de Dax",
+        "title": "CMP Adultes - Tyrosse",
+        "edition": "juin 2026",
+        "url": "https://www.ch-dax.fr/l-offre-de-soins/les-consultations/cmp-adultes-tyrosse",
+        "archive": "https://web.archive.org/web/20260618140837id_/https://www.ch-dax.fr/l-offre-de-soins/les-consultations/cmp-adultes-tyrosse",
+        "pinned": "archive",
+        "sha256": "2910af22874c0a5f431dd3da9ed1cb779a9b63fa1acd3386a01d1891df24f8c1",
+        "file": "ch-dax-cmp-adultes-tyrosse-2026.html",
+    },
+    "ch-dax-cmpea-tyrosse": {
+        "name": "CH de Dax",
+        "title": "Centre Médico Psychologique Enfants et Adolescents (CMPEA) - Tyrosse",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-dax.fr/l-offre-de-soins/les-services-de-l-hopital/centre-medico-psychologique-enfants-et-adolescents-cmpea-tyrosse",
+        "archive": "https://web.archive.org/web/20260715225706id_/https://www.ch-dax.fr/l-offre-de-soins/les-services-de-l-hopital/centre-medico-psychologique-enfants-et-adolescents-cmpea-tyrosse",
+        "pinned": "archive",
+        "sha256": "6791aab0bdafb9cc9302b69294acd0d2e5a737ad21b7bd4363cb09bc555751ac",
+        "file": "ch-dax-cmpea-tyrosse-2026.html",
+        "keep_finess": True,
     },
 }
 
