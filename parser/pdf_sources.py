@@ -527,6 +527,14 @@ being reviewed. Each one is parsed by its own module:
 - "dac86-cmpea-martin-luther-king": transcribed_cmps.py (Vienne, web page, keep_finess).
 - "dac86-cmpea-pre-medard": transcribed_cmps.py (Vienne, web page, keep_finess).
 - "dac47-cmp-hdj-jardins-de-capel": transcribed_cmps.py (Lot-et-Garonne, web page, keep_finess).
+- "fhf-ch-st-nazaire-cattp-secteur-1": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
+- "fhf-ch-st-nazaire-cmp-secteur-2": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
+- "fhf-ch-st-nazaire-cattp-secteur-2": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
+- "fhf-ch-st-nazaire-cmp-secteur-3": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
+- "fhf-ch-st-nazaire-cattp-secteur-3": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
+- "fhf-ch-st-nazaire-cmp-enfants-pays-blanc": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
+- "fhf-ch-st-nazaire-cmp-enfants-pays-de-retz": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
+- "fhf-ch-st-nazaire-cmp-enfants-saint-nazaire": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8563,6 +8571,98 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "ba2096c298681e9e6fb1330995d123bd970fb6c3d1d303724c0d9d7b8b09530f",
         "file": "dac47-cmp-hdj-jardins-de-capel-2026.html",
+        "keep_finess": True,
+    },
+    # Annuaire des établissements of the Fédération hospitalière de France (fiches updated
+    # November 2026), CH de Saint-Nazaire structures, archived by Save Page Now. The CH
+    # numbers its adult sectors 1 to 3 (Brière, Presqu'île, Estuaire Côte de Jade):
+    # ANAP sector of each structure's commune. FINESS units kept (keep_finess).
+    "fhf-ch-st-nazaire-cattp-secteur-1": {
+        "name": "Fiche « CATTP adultes Secteur 1 Saint-Nazaire La Brière » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CATTP adultes Secteur 1 Saint-Nazaire La Brière",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment2662",
+        "archive": "https://web.archive.org/web/20261221120800id_/https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment2662",
+        "pinned": "archive",
+        "sha256": "90f2a80c01d8719d9f278e710cb5dc45cdc0cd53ca6845e41d2fcf5dfd7a131a",
+        "file": "fhf-ch-st-nazaire-cattp-secteur-1-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-st-nazaire-cmp-secteur-2": {
+        "name": "Fiche « CMP adultes Secteur 2 Saint-Nazaire Presqu'île » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP adultes Secteur 2 Saint-Nazaire Presqu'île",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment1207",
+        "archive": "https://web.archive.org/web/20261221120824id_/https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment1207",
+        "pinned": "archive",
+        "sha256": "9bac246b230c2ea52f7411e6ef16999c67cac97a664c24d7be9e1458651ca0d9",
+        "file": "fhf-ch-st-nazaire-cmp-secteur-2-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-st-nazaire-cattp-secteur-2": {
+        "name": "Fiche « CATTP adultes Secteur 2 Saint-Nazaire Presqu'île » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CATTP adultes Secteur 2 Saint-Nazaire Presqu'île",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment10840",
+        "archive": "https://web.archive.org/web/20261221120852id_/https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment10840",
+        "pinned": "archive",
+        "sha256": "f1b63149883694c5cf96290a0cc19711e90a5db33bfdc4525692ee0a8417ac9c",
+        "file": "fhf-ch-st-nazaire-cattp-secteur-2-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-st-nazaire-cmp-secteur-3": {
+        "name": "Fiche « CMP adultes Secteur 3 Estuaire Côte de Jade » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP adultes Secteur 3 Estuaire Côte de Jade",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment2661",
+        "archive": "https://web.archive.org/web/20261221120937id_/https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment2661",
+        "pinned": "archive",
+        "sha256": "ef5b6bc79f011b9a8763f84654db94febcd9d62208945107f01ea9441b207ce6",
+        "file": "fhf-ch-st-nazaire-cmp-secteur-3-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-st-nazaire-cattp-secteur-3": {
+        "name": "Fiche « CATTP adultes Secteur 3 Estuaire Côte de Jade » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CATTP adultes Secteur 3 Estuaire Côte de Jade",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment10841",
+        "archive": "https://web.archive.org/web/20261221121007id_/https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment10841",
+        "pinned": "archive",
+        "sha256": "2a5180624ffb3bbc7bd0030d730f8cae2b97ffc457841be22657460766f40759",
+        "file": "fhf-ch-st-nazaire-cattp-secteur-3-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-st-nazaire-cmp-enfants-pays-blanc": {
+        "name": "Fiche « CMP enfants du Pays Blanc » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP enfants du Pays Blanc",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment1208",
+        "archive": "https://web.archive.org/web/20261221121035id_/https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment1208",
+        "pinned": "archive",
+        "sha256": "fd31d29f54a75f94c98400e6ea8ba8e85638730f77f70ea70d3d967bbf0bdb75",
+        "file": "fhf-ch-st-nazaire-cmp-enfants-pays-blanc-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-st-nazaire-cmp-enfants-pays-de-retz": {
+        "name": "Fiche « CMP enfants du Pays de Retz » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP enfants du Pays de Retz",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment10842",
+        "archive": "https://web.archive.org/web/20261221121108id_/https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment10842",
+        "pinned": "archive",
+        "sha256": "b17b950362914ffa37446a2363eac609b8c2738af7ae81f15b517f9c36ae48ea",
+        "file": "fhf-ch-st-nazaire-cmp-enfants-pays-de-retz-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-st-nazaire-cmp-enfants-saint-nazaire": {
+        "name": "Fiche « CMP enfants de Saint-Nazaire » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP enfants de Saint-Nazaire",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment8622",
+        "archive": "https://web.archive.org/web/20261221121146id_/https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment8622",
+        "pinned": "archive",
+        "sha256": "fc3ba06ea564a8ed198de651301acd7e661e3cd2a81303d2baeb859a3bb34c67",
+        "file": "fhf-ch-st-nazaire-cmp-enfants-saint-nazaire-2026.html",
         "keep_finess": True,
     },
 }
