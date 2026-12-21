@@ -521,6 +521,8 @@ being reviewed. Each one is parsed by its own module:
 - "dac19-cmp-adultes-merlines": transcribed_cmps.py (Corrèze, web page, keep_finess).
 - "dac19-cmp-enfants-brive": transcribed_cmps.py (Corrèze, web page, keep_finess).
 - "dac87-centre-proximite-saint-yrieix": transcribed_cmps.py (Haute-Vienne, web page, keep_finess).
+- "dac64-cmpea-bayonne": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
+- "dac64-cmpea-saint-jean-pied-de-port": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -8480,6 +8482,31 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "e286298457bcf5fb143bd451d5456324688edfbf167db0d77d1e5b000e638972",
         "file": "dac87-centre-proximite-saint-yrieix-2026.html",
+        "keep_finess": True,
+    },
+    # Annuaire of the DAC 64 (Dispositif d'appui à la coordination des Pyrénées-Atlantiques),
+    # CH de la Côte Basque child CMP cards, archived by Save Page Now. No sector
+    # code: each CMPEA gets the ANAP sector of its commune (64I03). FINESS units kept (keep_finess).
+    "dac64-cmpea-bayonne": {
+        "name": "Fiche « CMPEA de Bayonne » de l'annuaire du DAC 64, décembre 2026",
+        "title": "Annuaire DAC 64, CMPEA de Bayonne",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-64.fr/node/30675",
+        "archive": "https://web.archive.org/web/20261221115610id_/https://annuaire.dac-64.fr/node/30675",
+        "pinned": "archive",
+        "sha256": "290bf65723992d039b288b044e6a2c0a069349d1a0beda74adeaf6abac8b59e1",
+        "file": "dac64-cmpea-bayonne-2026.html",
+        "keep_finess": True,
+    },
+    "dac64-cmpea-saint-jean-pied-de-port": {
+        "name": "Fiche « CMPEA de Saint-Jean-Pied-de-Port / Garazi » de l'annuaire du DAC 64, décembre 2026",
+        "title": "Annuaire DAC 64, CMPEA de Saint-Jean-Pied-de-Port / Garazi",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-64.fr/node/30674",
+        "archive": "https://web.archive.org/web/20261221115644id_/https://annuaire.dac-64.fr/node/30674",
+        "pinned": "archive",
+        "sha256": "1396c9fcae389099e41def548e6029859fc90da7b05a38647901165d65fc6845",
+        "file": "dac64-cmpea-saint-jean-pied-de-port-2026.html",
         "keep_finess": True,
     },
 }
