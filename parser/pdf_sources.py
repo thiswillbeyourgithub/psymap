@@ -348,6 +348,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-adulte-le-vigan": transcribed_cmps.py (Gard, web page).
 - "chu-nimes-psychiatrie-enfant": transcribed_cmps.py (Gard, web page).
 - "cigalieres-cmpea-le-bosquet": transcribed_cmps.py (Gard, web page).
+- "ars-pdl-annuaire-acteurs-49": transcribed_cmps.py (Maine-et-Loire, PDF guide).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6275,6 +6276,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "cfdfb8fd47f74dd72962e3ee7d36648c2537ec3c89eda4795a73a678cc43facd",
         "file": "cigalieres-cmpea-le-bosquet-2025.html",
+        "keep_finess": True,
+    },
+    # Maine-et-Loire. Annuaire des acteurs ressources ARS 2023 : seule source du CMP Buttes de Pigeon (ancien secteur
+    # Loire E du CESAME = communes du 49G04, sans autre CMP) et des téléphones des CSMP enfants du
+    # CH de Cholet (49I03). Ni adresse ni code national : commune seule, FINESS gardé. PDF.
+    "ars-pdl-annuaire-acteurs-49": {
+        "name": "« Agir ensemble contre le suicide en Pays de la Loire », annuaire des acteurs ressources du Maine-et-Loire, ARS Pays de la Loire, 2023",
+        "title": "ARS Pays de la Loire, annuaire des acteurs ressources, Maine-et-Loire",
+        "edition": "2023",
+        "url": "https://www.pays-de-la-loire.ars.sante.fr/media/13730/download",
+        "archive": "https://web.archive.org/web/20230711111938id_/https://www.pays-de-la-loire.ars.sante.fr/media/13730/download",
+        "pinned": "archive",
+        "sha256": "9006bafd9d2fa58b71c3b93057e8a998bcb4b29a3cf4debd0d5736bd72e61e0c",
+        "file": "ars-pdl-annuaire-acteurs-49-2023.pdf",
         "keep_finess": True,
     },
 }
