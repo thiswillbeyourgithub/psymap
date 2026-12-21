@@ -355,6 +355,11 @@ being reviewed. Each one is parsed by its own module:
 - "ch-moulins-yzeure-cmp-adulte-saint-pourcain": transcribed_cmps.py (Allier, web page).
 - "ch-vichy-cmp-vichy-ouest": transcribed_cmps.py (Allier, web page).
 - "ch-vichy-cmp-vichy-est": transcribed_cmps.py (Allier, web page).
+- "sante-fr-cmp-adultes-camille-claudel-tarbes-65g01": transcribed_cmps.py (Hautes-Pyrénées, web page).
+- "ch-lannemezan-ppa1-tarbes-nord-bagneres-cmp": transcribed_cmps.py (Hautes-Pyrénées, web page).
+- "ch-lannemezan-ppa2-tarbes-sud-lourdes-cmp": transcribed_cmps.py (Hautes-Pyrénées, web page).
+- "ch-lannemezan-ppa3-lannemezan-saint-gaudens-cmp": transcribed_cmps.py (Hautes-Pyrénées, web page).
+- "ch-lannemezan-pedopsychiatrie-unites-exterieures": transcribed_cmps.py (Hautes-Pyrénées, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6365,6 +6370,64 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "9e2af6be363ccaf16a1a42c6773bdf33d371cc78f3e4d404e0640497b7c8536b",
         "file": "ch-vichy-cmp-vichy-est-2025.html",
+        "keep_finess": True,
+    },
+    # Hautes-Pyrénées. CMP des Hôpitaux de Lannemezan : fiche Santé.fr codée 65G01, pages des pôles
+    # adultes A1, A2, A3 et de pédopsychiatrie sans code (secteur de la commune, carte ANAP).
+    # FINESS gardé à côté. Web pages.
+    "sante-fr-cmp-adultes-camille-claudel-tarbes-65g01": {
+        "name": "Santé.fr",
+        "title": "CMP adultes Camille Claudel, Tarbes (secteur 65G01)",
+        "edition": "février 2024",
+        "url": "https://www.sante.fr/centre-postcure-pour-malades-mentaux/tarbes/hopitaux-de-lannemezan-psychiatrie-adulte-ctre-post-cure-camille-claudel-tarbes/cmp-adultes-camille-claudel-tarbes-65g01",
+        "archive": "https://web.archive.org/web/20240201181230id_/https://www.sante.fr/centre-postcure-pour-malades-mentaux/tarbes/hopitaux-de-lannemezan-psychiatrie-adulte-ctre-post-cure-camille-claudel-tarbes/cmp-adultes-camille-claudel-tarbes-65g01",
+        "pinned": "archive",
+        "sha256": "a47f7c931855286b6029f587063838351a6fd65390655bdffe9c336134127fac",
+        "file": "sante-fr-cmp-adultes-camille-claudel-tarbes-65g01-2024.html",
+        "keep_finess": True,
+    },
+    "ch-lannemezan-ppa1-tarbes-nord-bagneres-cmp": {
+        "name": "Hôpitaux de Lannemezan",
+        "title": "PPA1 Tarbes Nord Bagnères : centres médico-psychologiques",
+        "edition": "août 2026",
+        "url": "https://www.ch-lannemezan.fr/offre-de-soins/sante-mentale/pole-psychiatrie-adulte-a1/ppa1-tarbes-nord-bagneres-centres-medico-psychologiques/",
+        "archive": "https://web.archive.org/web/20260819174316id_/https://www.ch-lannemezan.fr/offre-de-soins/sante-mentale/pole-psychiatrie-adulte-a1/ppa1-tarbes-nord-bagneres-centres-medico-psychologiques/",
+        "pinned": "archive",
+        "sha256": "cc1e5529048ecfaaf5a537081f311f0fe603d1a9fac92b714e90cd652a69a5bf",
+        "file": "ch-lannemezan-ppa1-tarbes-nord-bagneres-cmp-2026.html",
+        "keep_finess": True,
+    },
+    "ch-lannemezan-ppa2-tarbes-sud-lourdes-cmp": {
+        "name": "Hôpitaux de Lannemezan",
+        "title": "PPA2 Tarbes Sud Lourdes : centres médico-psychologiques",
+        "edition": "août 2026",
+        "url": "https://www.ch-lannemezan.fr/offre-de-soins/sante-mentale/pole-psychiatrie-adulte-a2/ppa2-tarbes-sud-lourdes-centres-medico-psychologiques/",
+        "archive": "https://web.archive.org/web/20260819184622id_/https://www.ch-lannemezan.fr/offre-de-soins/sante-mentale/pole-psychiatrie-adulte-a2/ppa2-tarbes-sud-lourdes-centres-medico-psychologiques/",
+        "pinned": "archive",
+        "sha256": "cfe5312981551bdfbcfc496eed07994cfe2d51cea5a7b948d3bd653836da8d36",
+        "file": "ch-lannemezan-ppa2-tarbes-sud-lourdes-cmp-2026.html",
+        "keep_finess": True,
+    },
+    "ch-lannemezan-ppa3-lannemezan-saint-gaudens-cmp": {
+        "name": "Hôpitaux de Lannemezan",
+        "title": "PPA3 Lannemezan Saint-Gaudens : centres médico-psychologiques",
+        "edition": "août 2026",
+        "url": "https://www.ch-lannemezan.fr/offre-de-soins/sante-mentale/pole-psychiatrie-adulte-a3/ppa3-lannemezan-saint-gaudens-centres-medico-psychologiques/",
+        "archive": "https://web.archive.org/web/20260819170706id_/https://www.ch-lannemezan.fr/offre-de-soins/sante-mentale/pole-psychiatrie-adulte-a3/ppa3-lannemezan-saint-gaudens-centres-medico-psychologiques/",
+        "pinned": "archive",
+        "sha256": "22f267b34539f8b9bd20a51dfa436340fbf9379e3dc52912fa7a016b8a84818b",
+        "file": "ch-lannemezan-ppa3-lannemezan-saint-gaudens-cmp-2026.html",
+        "keep_finess": True,
+    },
+    "ch-lannemezan-pedopsychiatrie-unites-exterieures": {
+        "name": "Hôpitaux de Lannemezan",
+        "title": "Pédopsychiatrie : unités de soins extérieures au site de Lannemezan",
+        "edition": "août 2026",
+        "url": "https://www.ch-lannemezan.fr/offre-de-soins/sante-mentale/pole-de-pedopsychiatrie/pedopsychiatrie-unites-de-soins-exterieures-au-site-de-lannemezan/",
+        "archive": "https://web.archive.org/web/20260819170037id_/https://www.ch-lannemezan.fr/offre-de-soins/sante-mentale/pole-de-pedopsychiatrie/pedopsychiatrie-unites-de-soins-exterieures-au-site-de-lannemezan/",
+        "pinned": "archive",
+        "sha256": "139f9722ff8d4d5c033d58b4881e2c99312c72298375a069ca53fe568b452407",
+        "file": "ch-lannemezan-pedopsychiatrie-unites-exterieures-2026.html",
         "keep_finess": True,
     },
 }
