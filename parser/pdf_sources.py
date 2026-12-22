@@ -10313,6 +10313,29 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "ptsm53-cmp-adulte-renaze-2026.html",
         "keep_finess": True,
     },
+    # Santé.fr (ROR) pages of the CPO Alençon CMPs, coded 61G05 there for both Alençon
+    # and Argentan, which the ANAP map and FINESS put in 61G01 and 61G02: attached by
+    # commune. The other FINESS units of the sector stay listed (keep_finess).
+    "sante-fr-cmp-alencon-61g01": {
+        "name": "Fiche « CMP adultes d'Alençon » (61G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes d'Alençon (61G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/alencon/cmp-alencon61g05-cpo-alencon/cmp-alencon",
+        "archive_pending": True,
+        "sha256": "e2ab6345c775bb7ff86aae6e3ec118d85f3bc1fbdb20c41d8dae4157f3d76395",
+        "file": "sante-fr-cmp-alencon-61g01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-argentan-61g02": {
+        "name": "Fiche « CMP adultes d'Argentan » (61G02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes d'Argentan (61G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/argentan/cmp-argentan-61g05-cpo-alencon/cmp-argentan",
+        "archive_pending": True,
+        "sha256": "f6bef34fa625f01dd79cefa795e8be0be994166bb42329fc67a23907147f6e6b",
+        "file": "sante-fr-cmp-argentan-61g02-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
