@@ -564,6 +564,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-61i01-cpo-alencon-61i01": transcribed_cmps.py (Orne, web page, keep_finess).
 - "sante-fr-cmp-argentan-61i02-cpo-alencon-61i02": transcribed_cmps.py (Orne, web page, keep_finess).
 - "sante-fr-cmp-regain-secteur-13g18": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "sante-fr-cmp-adultes-la-grave-31g07": transcribed_cmps.py (Haute-Garonne, web page, append).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9077,6 +9078,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "332fd74d8d48dc9aa734d6ed3ff1b1d624b0ace199398a3ca4434de71b6be581",
         "file": "sante-fr-cmp-regain-secteur-13g18-2026.html",
         "keep_finess": True,
+    },
+    # Santé.fr (ROR) page of the CHU Toulouse CMP La Grave, sector code in its title: it confirms the CMP of the 2018 leaflet, which stays listed and now cites the fiche (append).
+    "sante-fr-cmp-adultes-la-grave-31g07": {
+        "name": "Fiche « CMP adultes La Grave » (31G07), Santé.fr, septembre 2026",
+        "title": "Santé.fr, CMP adultes La Grave (31G07)",
+        "edition": "septembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-regional-chr/toulouse/chu-toulouse-hopital-la-grave/cmp-adultes-la-grave-31g07",
+        "archive": "https://web.archive.org/web/20260906000726id_/https://www.sante.fr/centre-hospitalier-regional-chr/toulouse/chu-toulouse-hopital-la-grave/cmp-adultes-la-grave-31g07",
+        "pinned": "archive",
+        "sha256": "ce9113b9a3f9a1719935adaf59bf175847ce39d8168b46c972cad6ea090aa5a7",
+        "file": "sante-fr-cmp-adultes-la-grave-31g07-2026.html",
+        "append": True,
     },
 }
 
