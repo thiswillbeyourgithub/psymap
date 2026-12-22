@@ -10537,6 +10537,41 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-infanto-juvenile-chateau-renault-37i01-2026.html",
         "keep_finess": True,
     },
+    # Pages of the Fondation Bon Sauveur (Bégard) directory for its child and
+    # adolescent CMPs (CMPEA) of Guingamp (in Pabu), Lannion and Paimpol, pôle
+    # infanto-juvénile. The pages give no sector code: each is attached to 22I01, the
+    # child sector of its commune. The FINESS units stay listed after them
+    # (keep_finess).
+    "fbs-cmpea-guingamp-22i01": {
+        "name": "Annuaire des structures, « CMPEA de Guingamp », Fondation Bon Sauveur, décembre 2026",
+        "title": "Fondation Bon Sauveur, CMPEA de Guingamp (22I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.fondationbonsauveur.com/annuaire-des-structures-192/cmpea-de-guingamp-107.html",
+        "archive_pending": True,
+        "sha256": "330669c68a60ca3d40810d1a25bef6447462167a063f80411f687b85f042e93a",
+        "file": "fbs-cmpea-guingamp-22i01-2026.html",
+        "keep_finess": True,
+    },
+    "fbs-cmpea-lannion-22i01": {
+        "name": "Annuaire des structures, « CMPEA de Lannion », Fondation Bon Sauveur, décembre 2026",
+        "title": "Fondation Bon Sauveur, CMPEA de Lannion (22I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.fondationbonsauveur.com/annuaire-des-structures-192/cmpea-de-lannion-63.html",
+        "archive_pending": True,
+        "sha256": "9dfe9fa0f38503d3cdb6b716d2c71b232bcdcccc9eb976b9987af6e1168914a4",
+        "file": "fbs-cmpea-lannion-22i01-2026.html",
+        "keep_finess": True,
+    },
+    "fbs-cmpea-paimpol-22i01": {
+        "name": "Annuaire des structures, « CMPEA de Paimpol », Fondation Bon Sauveur, décembre 2026",
+        "title": "Fondation Bon Sauveur, CMPEA de Paimpol (22I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.fondationbonsauveur.com/annuaire-des-structures-192/cmpea-de-paimpol-113.html",
+        "archive_pending": True,
+        "sha256": "5f64c610fa3447a4981b94f8870ab8bc38b119df7ffb03e8fe76780db6265ba5",
+        "file": "fbs-cmpea-paimpol-22i01-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
