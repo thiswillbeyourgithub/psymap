@@ -872,13 +872,16 @@ STREET_SOURCES: dict[str, dict] = {
         # The tool answers a POST form only: the link is the tool, the row's
         # page its street id.
         "link": "https://www.ghtpsy-npdc.fr/trouver-cmp",
-        "at": "voie n° {} de l'outil",
+        "at": "option n° {} de l'outil",
         "sha256": "e7cfdf60f8831a90b35577c662b1cd312b13fc20733fa94690da87934807c18c",
         "file": LILLE_STREETS_FILE,
         "insee": "59350",
         # Lomme is a town of the tool, without streets: its ANAP part (59G20,
         # 59I04) is the tool's "CMP de l'Hippodrome" (59G20) and "CMP 59I04 Lomme".
         "keep_parts": ("ancienne commune Lomme",),
+        # Hellemmes, a town of the tool without streets, is absent from the
+        # ANAP map: its part comes from the tool (its town options).
+        "town_parts": {"Hellemmes": {"part": "commune associée Hellemmes", "a": "59G21", "c": "59I06", "page": "7663", "pc": "247"}},
         "rows": street_rows(ght_label),
         # The child CMP of the 59G23 streets answers an error (HTTP 500):
         # the ANAP map pairs 59G23 with 59I05.
@@ -1040,7 +1043,9 @@ def add_street_table(*, key: str, rows: list[dict[str, str]], entries: list[dict
         Commune entries (build_data.CommuneTable.entries). The commune's
         entry gets ``"streets": True``, the source as "g" and no parts but
         those of "keep_parts" (former communes the tool leaves out, e.g.
-        "ancienne commune Lomme"), each with its former source as "g".
+        "ancienne commune Lomme"), each with its former source as "g", and
+        those of "town_parts" (towns of the tool absent from the ANAP map,
+        e.g. Hellemmes, also a search alias), from the tool.
     sectors : dict[str, dict]
         Sectors of the build, for a check: every sector must exist.
 
@@ -1086,10 +1091,12 @@ def add_street_table(*, key: str, rows: list[dict[str, str]], entries: list[dict
             continue
         a = src["cmps"][adult]
         out.append([label, idx, qualifier, parse_qualifier(qualifier), a, src["cmps"][child] if child else anap_child(a) if src.get("anap_child") else "", page])
-    absent = sorted({c for r in out for c in r[4:6] if c} - sectors.keys())
+    towns = src.get("town_parts", {})
+    absent = sorted(({c for r in out for c in r[4:6] if c} | {p[k] for p in towns.values() for k in "ac"}) - sectors.keys())
     if absent:
         raise ValueError(f"{key}: sectors absent from the build: {absent}")
     # The former communes the tool leaves out keep their part and its source.
     kept = [p | {"g": entry.get("g", entry["d"])} for p in entry["parts"] if p["part"] in src.get("keep_parts", ())]
-    entry.update(streets=True, parts=kept, g=key)
+    entry.update(streets=True, parts=kept + [p | {"label": f"{entry['name']} ({p['part']})"} for p in towns.values()], g=key)
+    entry["alias"] += [t for t in towns if t not in entry["alias"]]
     return out

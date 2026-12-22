@@ -72,7 +72,7 @@ def test_departments(france: dict) -> None:
 
 def test_every_record_has_an_online_link(france: dict) -> None:
     """Each part and ANAP sector names an INSEE code the link template
-    accepts; each sector with regional CMPs a page of its document, each
+    accepts (a town part of a street tool, its options); each sector with regional CMPs a page of its document, each
     one with FINESS CMPs a FINESS number (test_finess_parser.py). The overseas
     departments (dom_tables.py) cite the pages of their documents instead."""
     g = france["guides"]["anap"]
@@ -81,6 +81,9 @@ def test_every_record_has_an_online_link(france: dict) -> None:
         for p in c["parts"]:
             if c.get("g") in DOM_KEYS:
                 assert isinstance(p["page"], int) and isinstance(p["pc"], int), (c["insee"], p)
+            elif p.get("g", c["g"]) in STREET_SOURCES:
+                # A town of a street tool (Hellemmes): its options of the tool.
+                assert p["page"].isdigit() and p["pc"].isdigit(), (c["insee"], p)
             else:
                 assert INSEE_RE.fullmatch(p["page"]), (c["insee"], p)
     for code, s in france["sectors"].items():
@@ -349,11 +352,14 @@ def test_lille_streets(data: dict, france: dict) -> None:
     of its ANAP parts: adult CMPs 59G22, 59G23, 59G24, child CMP 59I04, the
     child of the 59G23 streets (an error of the tool) the 59I05 the ANAP map
     pairs with it. The former commune of Lomme, absent from the tool, keeps
-    its ANAP part (59G20 / 59I04) with its own source."""
+    its ANAP part (59G20 / 59I04) with its own source; Hellemmes, a town of
+    the tool absent from the ANAP map, gets the tool's part (SMPP Antonin
+    Artaud, 59G21 / CMP 59I06), its town options as pages, and is an alias."""
     merged = merge_data(data, france)
     lille = next(c for c in merged["communes"] if c["insee"] == "59350")
     assert lille["streets"] and lille["g"] == "ght-psy-npdc-lille-rues"
-    assert [(p["part"], p["a"], p["c"], p["g"]) for p in lille["parts"]] == [("ancienne commune Lomme", "59G20", "59I04", "anap")]
+    assert [(p["part"], p["a"], p["c"], p.get("g")) for p in lille["parts"]] == [("ancienne commune Lomme", "59G20", "59I04", "anap"), ("commune associée Hellemmes", "59G21", "59I06", None)]
+    assert (lille["parts"][1]["page"], lille["parts"][1]["pc"]) == ("7663", "247") and "Hellemmes" in lille["alias"]
     rows = [s for s in merged["streets"] if merged["communes"][s[1]] is lille]
     assert {s[4] for s in rows} == {"59G22", "59G23", "59G24"} and {s[5] for s in rows} == {"59I04", "59I05"}
     assert ["Abélard rue", "", [], "59G24", "59I04", 5347] in [[s[0], *s[2:]] for s in rows]
