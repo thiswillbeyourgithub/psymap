@@ -589,6 +589,9 @@ Fiches de l'annuaire des établissements de la FHF (CH de la Haute-Marne, mises 
 - "fhf-epsm-finistere-sud-camp-quimperle": transcribed_cmps.py (Finistère, web page, keep_finess).
 - "fhf-epsm-finistere-sud-consultations-scaer": transcribed_cmps.py (Finistère, web page, keep_finess).
 - "fhf-epsm-finistere-sud-hj-quimperle": transcribed_cmps.py (Finistère, web page, keep_finess).
+- "fhf-epsm-vendee-cmp-cattp-hdj-challans": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "fhf-epsm-vendee-cmp-noirmoutier": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "fhf-epsm-vendee-cmp-ile-d-yeu": transcribed_cmps.py (Vendée, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9420,6 +9423,40 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "61b35a66d316d045cb93331663f09b08e453b6b1429e65184a9dcb05c7d48918",
         "file": "fhf-epsm-finistere-sud-hj-quimperle-2026.html",
+        "keep_finess": True,
+    },
+    # FHF annuaire pages (updated 24/11/2026) of the EPSM de Vendée child units of Challans, Noirmoutier and L'Île-d'Yeu: no sector code, all three are FINESS units of 85I01, which they date. FINESS units stay (keep_finess).
+    "fhf-epsm-vendee-cmp-cattp-hdj-challans": {
+        "name": "Fiche « CMP CATTP Hôpital de jour Challans » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP CATTP Hôpital de jour Challans",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure2351-establishment11537",
+        "archive": "https://web.archive.org/web/20261222125106id_/https://etablissements.fhf.fr/annuaire/establishment/structure2351-establishment11537",
+        "pinned": "archive",
+        "sha256": "103569e447a735469010d450c829ff348159a7020139fbf598b7c437fa7468a2",
+        "file": "fhf-epsm-vendee-cmp-cattp-hdj-challans-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-epsm-vendee-cmp-noirmoutier": {
+        "name": "Fiche « CMP Noirmoutier » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP Noirmoutier",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure2351-establishment11538",
+        "archive": "https://web.archive.org/web/20261222125146id_/https://etablissements.fhf.fr/annuaire/establishment/structure2351-establishment11538",
+        "pinned": "archive",
+        "sha256": "7a268e3cc10b3c3f76428176555be186f2799b17288a8a61cb411d4ed752450b",
+        "file": "fhf-epsm-vendee-cmp-noirmoutier-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-epsm-vendee-cmp-ile-d-yeu": {
+        "name": "Fiche « CMP Île d'Yeu » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP Île d'Yeu",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure2351-establishment11539",
+        "archive": "https://web.archive.org/web/20261222125227id_/https://etablissements.fhf.fr/annuaire/establishment/structure2351-establishment11539",
+        "pinned": "archive",
+        "sha256": "8618a56aa23c5f2bc4f59458dc2fa3a27d9fabefcd35b9413a40b2112a3c8c01",
+        "file": "fhf-epsm-vendee-cmp-ile-d-yeu-2026.html",
         "keep_finess": True,
     },
 }
