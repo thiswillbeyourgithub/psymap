@@ -573,6 +573,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-adulte-toulouse-31g08": transcribed_cmps.py (Haute-Garonne, web page, append).
 Fiche Santé.fr (ROR) du CMP adulte Villa Albert (secteur 31G01, CH Gérard Marchant), capturée en décembre 2026 : elle date le CMP du dépliant 2018.
 Fiche Santé.fr (ROR) du CMP adulte de Bégard (secteur 22G02, CH Bon Sauveur), capturée en septembre 2026 : elle date le CMP de la page 2020 du Bon Sauveur.
+Fiche Santé.fr (ROR) du CMP du secteur 94G12 (Ivry-sur-Seine), capturée en décembre 2026 : elle remplace la copie du guide Psycom 2018 de ce CMP.
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9189,6 +9190,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "71120a74bab5e9715770ebf1e0131b82d83316a9d189c27420233024c4ab1ff0",
         "file": "sante-fr-cmp-adulte-begard-22g02-2026.html",
         "append": True,
+    },
+    # Santé.fr (ROR) page of the CMP of sector 94G12 (Ivry-sur-Seine, Hôpital Paul Brousse), sector code in its URL, archived December 2026: goes first in its sector of the 2018 Psycom guide and replaces the guide's copy of the same CMP, the other structures of the guide staying listed (first).
+    "sante-fr-cmp-94g12": {
+        "name": "Fiche « CMP 94G12 » (Ivry-sur-Seine), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP 94G12 (Ivry-sur-Seine)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ivry-sur-seine/cmp-cattp-94g12/cmp-94g12",
+        "archive": "https://web.archive.org/web/20261222121204id_/https://www.sante.fr/centre-medico-psychologique-cmp/ivry-sur-seine/cmp-cattp-94g12/cmp-94g12",
+        "pinned": "archive",
+        "sha256": "72de987382b32f64ff88a4f746dc09cfe1765cf87452c8063a7f9d8268d7e5d4",
+        "file": "sante-fr-cmp-94g12-2026.html",
+        "first": True,
     },
 }
 
