@@ -207,8 +207,8 @@ def kinds(name: str) -> set[str]:
 def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     """
     Whether two structures of a sector are the same one: a kind in common (`kinds`),
-    same postcode and same house number (or the same street words when
-    either has no number). Drops the FINESS copy of a structure a source
+    same postcode and same house number (one of them for "2 et 4", or the
+    same street words when either has no number). Drops the FINESS copy of a structure a source
     gives (build_data: sources with "keep_finess"), while the CATTP at the
     address of a CMP stays. FINESS often gives a CEDEX postcode (43009 for
     43000 Le Puy-en-Velay): another postcode of the same town also matches,
@@ -245,6 +245,9 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     (False, False)
     >>> same_structure(c("CMP", "259 Avenue Roger Salengro, 92370 Chaville"), c("Centre Médico-Psychologique", "259 av. Roger Salengro, 92370 CHAVILLE"), moved=True)
     True
+    >>> a = c("CMP des Arènes", "2 et 4, rue de Négogousses, 31000 Toulouse")
+    >>> same_structure(a, c("CMP adulte", "4 Rue de Negogousses, 31100 Toulouse")), same_structure(a, c("CMP adulte", "6 Rue de Negogousses, 31100 Toulouse"))
+    (True, False)
     """
     if not kinds(a.name) & kinds(b.name):
         return False
@@ -259,9 +262,9 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
         return False
     if moved:
         return bool((words[0] & words[1]) - {w for v in STREET_TYPES.values() for w in norm(v).split()})
-    num = [re.match(r"(\d+)\b", x) for x in street]
+    num = [set(re.findall(r"\d+", m.group())) if (m := re.match(r"\d+(?:\s*(?:,|ET|-|&)\s*\d+)*\b", x)) else set() for x in street]
     if num[0] and num[1]:
-        return num[0].group(1) == num[1].group(1)
+        return bool(num[0] & num[1])
     return bool(words[0] & words[1])
 
 
