@@ -21,6 +21,8 @@ being reviewed. Each one is parsed by its own module:
 - "ahb-cmp-pontivy", "ahb-cmp-gourin": transcribed_cmps.py (Morbihan, web
   pages).
 - "ars-reunion-prs": reunion_table.py (La Réunion).
+- "epsmr-livret-accueil", "chu-reunion-cmp-adultes", "chu-reunion-cmpea":
+  transcribed_cmps.py (La Réunion, a PDF and web pages).
 - "rouvray-consultations-2", "rouvray-consultations-3",
   "rouvray-consultations-4": transcribed_cmps.py (Seine-Maritime, web pages).
 - "epsm29-*", "chu-brest-cmp", "chu-brest-psychiatrie-adulte",
@@ -10077,6 +10079,39 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "2016-12/PRS_schemas_org_des_soins_24_07.pdf",
         "sha256": "da95de618129d8832d0047e94a2499f19e348b5217b0294f11c862efe39770ea",
         "file": "ars-reunion-prs-2012.pdf",
+    },
+    # EPSM de La Réunion, livret d'accueil 2026, pages 30-31: the CMPs of the North, East
+    # and West sectors (99G01-99G03, 99I01, 99I02, 99I05). Wayback capture pending.
+    "epsmr-livret-accueil": {
+        "name": "Livret d'accueil de l'EPSM de La Réunion, 2026",
+        "title": "EPSM de La Réunion, livret d'accueil",
+        "edition": "2026",
+        "url": "https://www.epsmr.org/media/documents/Livretdaccueil-EPSMR-2026-BD.pdf",
+        "archive_pending": True,
+        "sha256": "d70a5d3afeaad4658646800625c628e6577182104d4b1176bf78e213b4176dcc",
+        "file": "epsmr-livret-accueil-2026.pdf",
+    },
+    # CHU de La Réunion, adult and child CMP pages of its South site (99G04, 99G05, 99I03,
+    # 99I04): no adult CMP is listed for the Saint-Louis area of 99G04.
+    "chu-reunion-cmp-adultes": {
+        "name": "« CMP adultes », site du CHU de La Réunion, juillet 2026",
+        "title": "CHU de La Réunion, CMP adultes",
+        "edition": "juillet 2026",
+        "url": "https://www.chu-reunion.fr/service/cmp-adultes/",
+        "archive": "https://web.archive.org/web/20260712184006id_/https://www.chu-reunion.fr/service/cmp-adultes/",
+        "pinned": "archive",
+        "sha256": "15655b3eb3362840e4bcf84d5ae545c0708f686a7ef794b046d5998630a12781",
+        "file": "chu-reunion-cmp-adultes-2026.html",
+    },
+    "chu-reunion-cmpea": {
+        "name": "« CMPEA », site du CHU de La Réunion, avril 2026",
+        "title": "CHU de La Réunion, CMP enfants et adolescents",
+        "edition": "avril 2026",
+        "url": "https://www.chu-reunion.fr/service/cmpea/",
+        "archive": "https://web.archive.org/web/20260416231649id_/https://www.chu-reunion.fr/service/cmpea/",
+        "pinned": "archive",
+        "sha256": "3ce890615bca9ef3762ea980123e50c75345e39f6a7634858056e6d830af6f20",
+        "file": "chu-reunion-cmpea-2026.html",
     },
 }
 

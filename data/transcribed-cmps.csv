@@ -1517,3 +1517,24 @@ vinatier-structures-enfants-p2,0,69I02,CMP enfants et adolescents de Rillieux-la
 vinatier-structures-enfants-p2,0,69I03,CMP enfants et adolescents Monplaisir,"6 rue des Alouettes 69008 Lyon",04 26 73 86 77,"Communes desservies selon la page : Bron, Lyon 3e, 6e, 8e (69I05, 69I03, 69I02 sur l'ANAP). Secteur ANAP de la commune de l'adresse, la page ne donne pas de code."
 vinatier-structures-enfants-p2,0,69I03,CMP enfants et adolescents Maryse Bastié,"77 rue Maryse Bastié 69008 Lyon",04 26 73 87 30,"Communes desservies selon la page : Bron, Lyon 3e, 6e, 8e (69I05, 69I03, 69I02 sur l'ANAP). Secteur ANAP de la commune de l'adresse, la page ne donne pas de code."
 vinatier-structures-enfants-p2,0,69I04,CMP enfants et adolescents de l'ITTAC (Villeurbanne),"9 rue des Teinturiers 69100 VILLEURBANNE",04 72 75 53 24,"Secteur ANAP de la commune de l'adresse, la page ne donne pas de code."
+epsmr-livret-accueil,30,99G03,"CMP - CATTP Adultes, Moulin Joli (La Possession)","31 chemin Moulin Joli - Centre Eucalyptus, Bat B16, 1er étage",0262 74 36 32,
+epsmr-livret-accueil,30,99G03,"CMP/CATTP Adultes, Portail","5 rue Galabé, Piton Saint-Leu",0262 74 30 50,
+epsmr-livret-accueil,30,99G03,"CMP - CATTP Adultes, Saint-Paul",11 rue de l’Hôpital,0262 74 37 40,
+epsmr-livret-accueil,30,99G01,CMP/CATTP Adultes Saint-Denis,95 rue Labourdonnais,0262 21 34 59,
+epsmr-livret-accueil,30,99G01,"CMP - CATTP Adultes, La Mare (Sainte-Marie)",8 bis rue André Lardy,0262 74 35 68,
+epsmr-livret-accueil,31,99G02,"CMP - CATTP Adultes, Saint-André",210 rue Dumesgnil d’Engente,0262 74 38 00,
+epsmr-livret-accueil,31,99G02,"CMP - CATTP Adultes, Bras-Fusil (Saint-Benoît)",31 rue des Dahlias,0262 74 36 75,
+epsmr-livret-accueil,30,99I05,"CMP - CATTP Enfants et Adolescents, Moulin Joli (La Possession)","31 chemin Moulin Joli - Centre Eucalyptus, Bat B15, RDC",0262 74 32 50,
+epsmr-livret-accueil,30,99I05,"CMP - CATTP Enfants et Adolescents, Portail","5 rue Galabé, Piton Saint-Leu",0262 74 30 60,
+epsmr-livret-accueil,30,99I05,"CMP - CATTP Enfants et Adolescents, Saint-Paul",25 rue Colbert,0262 45 10 20,
+epsmr-livret-accueil,30,99I01,"CMP Enfants et Adolescents, Saint-Denis Lebovici",3 ter allée Avé Maria,0262 74 37 80,
+epsmr-livret-accueil,30,99I01,"CMP - CATTP Enfants et Adolescents, La Mare (Sainte-Marie)",8 bis rue André Lardy,0262 74 32 00,
+epsmr-livret-accueil,31,99I02,"CMP - CATTP Enfants et Adolescents, Saint-André",210 rue Dumesgnil d’Engente,0262 74 38 20,
+epsmr-livret-accueil,31,99I02,"CMP - CATTP Enfants et Adolescents, Bras-Fusil (Saint-Benoît)",35 rue des Dahlias,0262 74 36 95,
+chu-reunion-cmp-adultes,0,99G05,Centre médico-psychologique de Saint-Pierre,"1 rue Ste Rose, Saint-Pierre",02 62 25 81 22,Commune de Saint-Pierre.
+chu-reunion-cmp-adultes,0,99G04,Centre médico-psychologique / Hôpital de Jour du Tampon,"25, rue cité Lassays 97430 LE TAMPON",0262 57 01 69 / 0262 35 94 70,"Commune du Tampon, à partir de 16 ans."
+chu-reunion-cmp-adultes,0,99G05,Centre médico-psychologique de Saint-Joseph,"2 Rue mère Térésa, Saint-Joseph",02 62 56 22 56,"Communes de Petite-Île, Saint-Joseph et Saint-Philippe."
+chu-reunion-cmpea,0,99I03,CMPEA – Saint-Pierre,"9 allée des Poètes, 97410 Terre Sainte",0262-96-00-24,
+chu-reunion-cmpea,0,99I04,CMPEA – Saint-Louis,"3 et 8 rue samuel treuthard",0262 26 71 64 / 0262 35 93 47,
+chu-reunion-cmpea,0,99I03,CMPEA – Saint-Joseph,2 rue Mère Theresa 97480 St Joseph,0262 56 49 59,Communes de Saint-Philippe à Petite-Île.
+chu-reunion-cmpea,0,99I03,CMPEA – Le Tampon,143 rue du Général Ailleret -97430 Le Tampon,02 62 57 29 11,
