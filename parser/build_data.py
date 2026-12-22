@@ -216,7 +216,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.276.0"
+__version__ = "0.276.1"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -224,6 +224,7 @@ __version__ = "0.276.0"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from datafile import merge_data, read_data, write_data  # noqa: E402
+from downloads import BROWSER_UA  # noqa: E402
 from anap_parser import ANAP_SOURCE, SOURCE_KEYS, add_anap, read_moves, read_rows  # noqa: E402
 from departments import DEPT_NAMES  # noqa: E402
 from llm_pages import render_pages  # noqa: E402
@@ -572,11 +573,6 @@ def sha256(path: Path) -> str:
         for chunk in iter(lambda: f.read(1 << 20), b""):
             h.update(chunk)
     return h.hexdigest()
-
-
-# The GHU Paris website answers 403 to the Python user agent, so every PDF
-# is requested as a browser would.
-BROWSER_UA = "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
 
 
 def fetch_bytes(*, url: str, attempts: int = 3) -> bytes:

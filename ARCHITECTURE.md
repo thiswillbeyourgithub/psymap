@@ -93,6 +93,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/llm_pages.py` | Markdown pages for AI assistants (`llms.txt`, `md/`) |
 | `parser/changelog.py` | Parser of the release notes (`docs/changelog/`) |
 | `parser/paths.py` | File locations, defined once |
+| `parser/downloads.py` | Browser user agent and GET helper of the build and the fetch scripts |
 | `web/search.js` | Search engine and autocompletion (pure functions) |
 | `web/common.js` | Data loading, shared rendering, zone filter, umami tag, update check, release notes helpers |
 | `web/app.js`, `web/index.html` | Search page, phone first |

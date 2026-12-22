@@ -63,7 +63,6 @@ import io
 import json
 import sys
 import tempfile
-import urllib.request
 import zipfile
 from pathlib import Path
 
@@ -72,6 +71,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from downloads import get  # noqa: E402
 from paths import ANAP_FILE, ANAP_MOVES_FILE  # noqa: E402
 
 WORKBOOK = "CarteZonesInterventionsPsychiatriquesANAP"
@@ -97,15 +97,6 @@ COLUMNS = [
     "Code Secteur Mineur",
     "Établissement Mineur",
 ]
-# The Tableau server and INSEE refuse some non-browser user agents.
-BROWSER_UA = "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
-
-
-def get(url: str) -> bytes:
-    """Download a URL with a browser user agent."""
-    req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA})
-    with urllib.request.urlopen(req, timeout=120) as resp:
-        return resp.read()
 
 
 def read_hyper(twb: Path) -> list[dict[str, str]]:

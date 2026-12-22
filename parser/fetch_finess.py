@@ -42,13 +42,13 @@ import io
 import json
 import re
 import sys
-import urllib.request
 from pathlib import Path
 
 import click
 from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from downloads import get  # noqa: E402
 from paths import FINESS_FILE  # noqa: E402
 
 DATASET_API = "https://www.data.gouv.fr/api/1/datasets/finess-extraction-du-fichier-des-etablissements/"
@@ -67,12 +67,6 @@ COLUMNS = (
     "nofinesset nofinessej categetab rs rslongue complrs compldistrib numvoie typvoie voie compvoie lieuditbp "
     "departement commune ligneacheminement telephone x y"
 ).split()
-
-
-def get(url: str) -> bytes:
-    """The body of a GET request."""
-    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "psymap"}), timeout=120) as r:
-        return r.read()
 
 
 def latest_resource() -> tuple[str, str]:
