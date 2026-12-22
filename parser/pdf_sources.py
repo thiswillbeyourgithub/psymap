@@ -10185,6 +10185,30 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-adulte-saint-michel-29g12-2026.html",
         "keep_finess": True,
     },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-adultes-bayeux-14g05": {
+        "name": "Fiche « CMP adultes du CH de Bayeux » (14G05), Santé.fr, mai 2026",
+        "title": "Santé.fr, CMP adultes du CH de Bayeux (14G05)",
+        "edition": "mai 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/bayeux/cmp-adultes-14g05-ch-bayeux",
+        "archive": "https://web.archive.org/web/20260510090940id_/https://www.sante.fr/centre-medico-psychologique-cmp/bayeux/cmp-adultes-14g05-ch-bayeux",
+        "pinned": "archive",
+        "sha256": "ee16ad9a44059fad71bb6f075181d59e05dc10435a07508d46ba2d5a95e8972e",
+        "file": "sante-fr-cmp-adultes-bayeux-14g05-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-isigny-sur-mer-14g05": {
+        "name": "Fiche « CMP d'Isigny-sur-Mer du CH de Bayeux » (14G05), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP d'Isigny-sur-Mer du CH de Bayeux (14G05)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/isigny-sur-mer/cmp-isignymer-14g05-ch-bayeux",
+        "archive_pending": True,
+        "sha256": "bb199ed5266ac86bd8656e6d1a01d56cdedcf74c01ecc8c80fbf6303deab9583",
+        "file": "sante-fr-cmp-isigny-sur-mer-14g05-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
