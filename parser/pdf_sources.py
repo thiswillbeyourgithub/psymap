@@ -581,6 +581,8 @@ Fiches de l'annuaire des établissements de la FHF (CH de la Haute-Marne, mises 
 - "fhf-ch-haute-marne-la-recreation": transcribed_cmps.py (Haute-Marne, web page, keep_finess).
 - "fhf-ch-haute-marne-gabriel-pertat": transcribed_cmps.py (Haute-Marne, web page, keep_finess).
 - "fhf-ch-haute-marne-jehanne-madame": transcribed_cmps.py (Haute-Marne, web page, keep_finess).
+- "fhf-ch-bar-le-duc-cmp-cattp-adulte": transcribed_cmps.py (Meuse, web page, keep_finess).
+- "fhf-ch-bar-le-duc-cmp-adulte-saint-mihiel": transcribed_cmps.py (Meuse, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9321,6 +9323,29 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "d8724a36d148f93de8d09fe4e50b18fb65ce629099fd21f6e0e91a9c0bd5a300",
         "file": "fhf-ch-haute-marne-jehanne-madame-2026.html",
+        "keep_finess": True,
+    },
+    # FHF annuaire pages (updated 08/04/2026) of the CH de Bar-le-Duc Fains-Véel adult CMPs: no sector code, sector from the ANAP commune (55G01). Ligny-en-Barrois left out: the page gives 22 place du Tripot where FINESS has 26 rue des Marronniers. FINESS units stay (keep_finess).
+    "fhf-ch-bar-le-duc-cmp-cattp-adulte": {
+        "name": "Fiche « CMP CATTP adulte Bar-le-Duc » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP CATTP adulte Bar-le-Duc",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1410-establishment12228",
+        "archive": "https://web.archive.org/web/20261222125454id_/https://etablissements.fhf.fr/annuaire/establishment/structure1410-establishment12228",
+        "pinned": "archive",
+        "sha256": "555c208ac457fde53073c1cbc5a87677af6e2387930fe669237b2935ef89c11e",
+        "file": "fhf-ch-bar-le-duc-cmp-cattp-adulte-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-bar-le-duc-cmp-adulte-saint-mihiel": {
+        "name": "Fiche « CMP adulte Saint-Mihiel » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP adulte Saint-Mihiel",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1410-establishment12227",
+        "archive": "https://web.archive.org/web/20261222125529id_/https://etablissements.fhf.fr/annuaire/establishment/structure1410-establishment12227",
+        "pinned": "archive",
+        "sha256": "80aa0223cc6eb8e5a76a8f00ea97ec9839824068ebf0a874900421320bf7352a",
+        "file": "fhf-ch-bar-le-duc-cmp-adulte-saint-mihiel-2026.html",
         "keep_finess": True,
     },
 }
