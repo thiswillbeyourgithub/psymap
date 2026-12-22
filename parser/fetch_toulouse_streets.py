@@ -33,8 +33,6 @@ After a new download, update street_tables.STREET_SOURCES["chgm-toulouse-rues"]
 
 from __future__ import annotations
 
-import csv
-import hashlib
 import html
 import re
 import sys
@@ -48,6 +46,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from downloads import get  # noqa: E402
 from paths import TOULOUSE_STREETS_FILE  # noqa: E402
+from street_tables import write_table  # noqa: E402
 
 SEARCH = "https://www.ch-marchant.fr/web/Gerard_Marchant/117-ou-consulter-en-haute-garonne.php?page={page}&search=1&commune=&rue=%25&public={public}"
 PUBLICS = {"adulte": 38, "enfant": 37}
@@ -94,11 +93,7 @@ def fetch(public: int, delay: float) -> set[tuple[str, int, int, int]]:
 def main(delay: float) -> None:
     """Download the Toulouse segments of the CH Gérard Marchant tool into data/streets-toulouse.csv."""
     rows = sorted((name, *seg) for name, public in PUBLICS.items() for seg in fetch(public, delay))
-    with TOULOUSE_STREETS_FILE.open("w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f, lineterminator="\n")
-        w.writerow(["public", "voie", "de", "a", "cmp"])
-        w.writerows(rows)
-    sha = hashlib.sha256(TOULOUSE_STREETS_FILE.read_bytes()).hexdigest()
+    sha = write_table(TOULOUSE_STREETS_FILE, [dict(zip(("public", "voie", "de", "a", "cmp"), r)) for r in rows])
     logger.info(f"wrote {TOULOUSE_STREETS_FILE} ({len(rows)} rows): now update STREET_SOURCES edition and sha256 {sha!r}")
 
 

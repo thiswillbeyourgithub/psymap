@@ -1,8 +1,9 @@
 """
 HTTP helpers shared by the build (build_data.fetch_bytes) and the fetch
-scripts (fetch_anap.py, fetch_finess.py, fetch_tours_streets.py).
+scripts (fetch_anap.py, fetch_finess.py, fetch_*_streets.py).
 """
 
+import gzip
 import urllib.request
 
 # Some servers refuse the Python user agent (GHU Paris answers 403, the
@@ -12,7 +13,13 @@ BROWSER_UA = "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/1
 
 
 def get(url: str, timeout: int = 120) -> bytes:
-    """The body of a GET request, with a browser user agent."""
-    req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA})
+    """
+    The body of a GET request, with a browser user agent.
+
+    The body is asked gzipped (a search page of the EPSM de la Sarthe weighs
+    850 kB, 150 kB gzipped) and returned decompressed.
+    """
+    req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA, "Accept-Encoding": "gzip"})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+        body = resp.read()
+        return gzip.decompress(body) if resp.headers.get("Content-Encoding") == "gzip" else body

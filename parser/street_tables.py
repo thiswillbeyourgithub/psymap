@@ -28,6 +28,8 @@ takes the child sector the ANAP map pairs with the adult one in the commune.
 """
 
 import csv
+import hashlib
+import html
 import re
 import unicodedata
 from collections import defaultdict
@@ -399,6 +401,29 @@ STREET_SOURCES: dict[str, dict] = {
         "cmps": {c: c for c in ("51G04", "51G05", "51G06", "51G10")},
     },
 }
+
+
+def select_options(page: str, select: str) -> list[tuple[str, str]]:
+    """
+    The (value, label) options of the select of a search form whose opening
+    tag contains `select` (its id or name), without the empty option.
+
+    >>> select_options('<select name="rue"><option value="">Toutes</option><option value="1" >11 NOVEMBRE (RUE DU)</option></select>', 'name="rue"')
+    [('1', '11 NOVEMBRE (RUE DU)')]
+    """
+    m = re.search(r"<select[^>]*" + re.escape(select) + r".*?</select>", page, re.S)
+    if m is None:
+        raise ValueError(f"no select {select!r} in the page: it changed")
+    return [(v, html.unescape(label).strip()) for v, label in re.findall(r'<option value="(\d+)"[^>]*>([^<]*)', m.group(0))]
+
+
+def write_table(path: Path, rows: list[dict[str, str]]) -> str:
+    """Write a street table CSV (columns: the keys of the first row) and return its SHA-256."""
+    with path.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def read_table(path: Path) -> list[dict[str, str]]:

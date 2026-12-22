@@ -36,8 +36,6 @@ After a new download, update street_tables.STREET_SOURCES["epsm-marne-reims-rues
 
 from __future__ import annotations
 
-import csv
-import hashlib
 import re
 import sys
 from pathlib import Path
@@ -50,6 +48,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from downloads import get  # noqa: E402
 from paths import REIMS_STREETS_FILE  # noqa: E402
+from street_tables import write_table  # noqa: E402
 
 PDF_URL = "https://web.archive.org/web/20200919142306id_/http://epsm-marne.fr/IMG/pdf/SectorisationpsychiatrieREIMSv2013.pdf"
 CANTON_RE = re.compile(r"\d{1,2}(?:&\d{1,2})*")
@@ -78,11 +77,7 @@ def main() -> None:
     """Download the Reims street list of the EPSM de la Marne into data/streets-reims.csv."""
     doc = fitz.open(stream=get(PDF_URL), filetype="pdf")
     rows = [(n, *s) for n, page in enumerate(doc, 1) for s in streets(page.get_text())]
-    with REIMS_STREETS_FILE.open("w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f, lineterminator="\n")
-        w.writerow(["page", "voie", "canton", "secteur"])
-        w.writerows(rows)
-    sha = hashlib.sha256(REIMS_STREETS_FILE.read_bytes()).hexdigest()
+    sha = write_table(REIMS_STREETS_FILE, [dict(zip(("page", "voie", "canton", "secteur"), r)) for r in rows])
     logger.info(f"wrote {REIMS_STREETS_FILE} ({len(rows)} rows): now update STREET_SOURCES sha256 {sha!r}")
 
 
