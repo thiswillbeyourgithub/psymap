@@ -259,6 +259,21 @@ def test_moved_finess_cmp_with_same_phone_is_dropped(france: dict) -> None:
     assert any(x["n"] == "CMP Ados CH St Nazaire" for x in france["sectors"]["44I04"]["st"])
 
 
+def test_tours_streets(data: dict, france: dict) -> None:
+    """Tours has the street table of the CHRU tool instead of its 2 ANAP
+    parts (37G01, 37G02): the tool also gives 37G03 (Psychiatrie D, whose
+    page names the sector). Each row links the tool's result for the street
+    ("page" is its id), e.g. rue de Belle-Isle, option 9600: Psychiatrie D."""
+    merged = merge_data(data, france)
+    tours = next(c for c in merged["communes"] if c["insee"] == "37261")
+    assert tours["streets"] and tours["parts"] == [] and tours["g"] == "chu-tours-rues"
+    rows = [s for s in merged["streets"] if merged["communes"][s[1]] is tours]
+    assert {s[4] for s in rows} == {"37G01", "37G02", "37G03"} and {s[5] for s in rows} == {"37I02"}
+    assert ["Belle-Isle rue", "", [], "37G03", "37I02", 9600] in [[s[0], *s[2:]] for s in rows]
+    assert all(isinstance(s[6], int) and "(" not in s[0] and ")" not in s[0] for s in rows)
+    assert "{}" in france["guides"]["chu-tours-rues"]["link"]
+
+
 def test_toulouse_streets(data: dict, france: dict) -> None:
     """Toulouse has the street table of the CH Gérard Marchant tool instead
     of its ANAP parts: its 8 adult sectors and 3 child ones, the child

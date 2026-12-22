@@ -564,6 +564,25 @@ def nancy_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, str
 # sector the ANAP map pairs with its adult one if "anap_child", else none;
 # "anap_child": "unique" leaves it blank when the map pairs several.
 STREET_SOURCES: dict[str, dict] = {
+    "chu-tours-rues": {
+        "name": "outil de sectorisation psychiatrique du CHRU de Tours (rues de Tours)",
+        "title": "CHRU de Tours",
+        "edition": "2026-12-22",
+        "url": "https://www.chu-tours.fr/sectorisation-psychiatrie/",
+        # "{}" is the street id of the tool, stored as the row's page.
+        "link": "https://www.chu-tours.fr/sectorisation-psychiatrie/?sect_id={}&sect_type=r&chtours_evol=sectorisation",
+        "at": "voie n° {} de l'outil",
+        "sha256": "3bdd0c5bcee545757a4c1a271bd9cd40e6ca9899590978febc2ca30b5f31e250",
+        "file": TOURS_STREETS_FILE,
+        "insee": "37261",
+        "rows": tours_rows,
+        "anap_child": True,
+        "cmps": {
+            "Psychiatrie A - CMP": "37G01",
+            "Centre Médico Psychologique (CMP) - Clinique Psychiatrique Universitaire (CPU)": "37G02",
+            "Centre Médico Psychologique (CMP) - Psychiatrie D": "37G03",
+        },
+    },
     "chgm-toulouse-rues": {
         "name": "outil « Où consulter ? » du CH Gérard Marchant (rues de Toulouse)",
         "title": "CH Gérard Marchant",
