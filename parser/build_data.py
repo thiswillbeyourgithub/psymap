@@ -216,7 +216,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.275.0"
+__version__ = "0.276.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1438,6 +1438,12 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
         by default the others come last and a matched CMP stays where it
         is, citing `key` and gaining its phones (a newer page confirming
         a CMP of the older source).
+        Without `key` (the FINESS units kept after a source), a FINESS CMP
+        that moved (same_structure `moved`) and shares a phone is the
+        source's CMP too: FINESS keeps the old address of many (CMP Ussel 8
+        rue de Grammont, the CH page 28 avenue Jean Jaurès, same phone),
+        while the CMP ados at 55 rue Michel Ange, Saint-Nazaire, another
+        phone, is not the CMP enfants at 57.
         The CMPs of one call are distinct structures: they only match the
         structures the sector had before it (the FINESS CMP Louis Becker and
         the perinatal CMP LAPS at 136 rue Louis Becker, Villeurbanne, both stay).
@@ -1449,6 +1455,14 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
     ...                             for n in ("CMP Louis Becker", "CMP Laps")])
     >>> [s["n"] for s in sectors["69I04"]["st"]]
     ['CMP ITTAC', 'CMP Louis Becker', 'CMP Laps']
+    >>> sectors = {"19G03": {"st": [{"n": "CMP adultes d'Ussel", "a": "28 Avenue Jean Jaurès 19200 Ussel", "p": ["05 55 72 46 00"]}]}}
+    >>> append_structures(sectors, [Cmp(code="19G03", name="CMP Ussel", address="8, rue de Grammont, 19200 Ussel", phones=["05 55 72 46 00"], page=0)])
+    >>> [s["n"] for s in sectors["19G03"]["st"]]
+    ["CMP adultes d'Ussel"]
+    >>> sectors = {"44I04": {"st": [{"n": "CMP enfants", "a": "57 rue Michel Ange 44606 Saint-Nazaire", "p": ["02 40 90 75 10"]}]}}
+    >>> append_structures(sectors, [Cmp(code="44I04", name="CMP Ados", address="55, rue Michel Ange, 44606 Saint-Nazaire", phones=["02 40 22 05 90"], page=0)])
+    >>> [s["n"] for s in sectors["44I04"]["st"]]
+    ['CMP enfants', 'CMP Ados']
     >>> sectors = {"31G01": {"st": [{"n": "CMP Villa Albert", "a": "236 Route de Seysses, 31100 Toulouse", "p": []}]}}
     >>> append_structures(sectors, [Cmp(code="31G01", name="CMP de Muret", address="95 Rue de Louge, 31600 Muret", phones=[], page=0)],
     ...                   key="sante-fr-cmp-adulte-muret-31g01")
@@ -1478,7 +1492,8 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
     for cmp in cmps:
         st = sectors[cmp.code]["st"]
         same = [s for s in st if not (first and "g" in s) and id(s) not in added
-                and same_structure(cmp, Cmp(code=cmp.code, name=s["n"], address=s["a"], phones=s.get("p", []), page=0), moved=first)]
+                and any(same_structure(cmp, Cmp(code=cmp.code, name=s["n"], address=s["a"], phones=s.get("p", []), page=0), moved=m)
+                        for m in {first, first or not (key or set(cmp.phones).isdisjoint(s.get("p", [])))})]
         new = [{**s, **({"g": key} if key else {})} for s in cmp_structures([cmp])]
         added.update(id(s) for s in new)
         if first:

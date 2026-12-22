@@ -234,3 +234,11 @@ def test_finess_units_at_one_address_stay_after_a_page(france: dict) -> None:
     names = [x["n"] for x in france["sectors"]["69I04"]["st"]]
     assert "Centre Medico-Psychologique Louis Becker" in names
     assert any(n.startswith("CMP Laps") for n in names)
+
+
+def test_moved_finess_cmp_with_same_phone_is_dropped(france: dict) -> None:
+    """A FINESS CMP at its old address, with the phone of the CMP the CH
+    page gives, is that CMP (Ussel: 8 rue de Grammont at FINESS, 28 avenue
+    Jean Jaurès on the page); a neighbour with its own phone stays."""
+    assert not any("Grammont" in x["a"] for x in france["sectors"]["19G03"]["st"])
+    assert any(x["n"] == "CMP Ados CH St Nazaire" for x in france["sectors"]["44I04"]["st"])
