@@ -10349,6 +10349,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-enfants-nerac-47i01-2026.html",
         "keep_finess": True,
     },
+    # Santé.fr (ROR) fiche of the AP-HM child CMP Raphaël, « secteur 2 (enfants) »:
+    # the AP-HM child psychiatry page (Hôpitaux Sud) gives it as the only CMP of the
+    # 8th and 9th arrondissements, the 13I02 communes, so FINESS's CMP Michelet
+    # (adult rehabilitation, 13G05 and 13G06 on Santé.fr) is dropped.
+    "sante-fr-cmp-raphael-13i02": {
+        "name": "Fiche « CMP secteur 2 (enfants) », CMP Raphaël, AP-HM, Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Raphaël, secteur 2 enfants (13I02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-raphael-ap-hm/cmp-secteur-2-enfants-intersecteur-pedopsychiatrie-enfants",
+        "archive_pending": True,
+        "sha256": "b8f38ab7e409219345ebd3e9cedc35d3a30b356b384868ffc63f814eb2fd46fd",
+        "file": "sante-fr-cmp-raphael-13i02-2026.html",
+    },
 }
 
 
