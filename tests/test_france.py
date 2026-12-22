@@ -131,6 +131,16 @@ def test_known_communes(france: dict) -> None:
     assert {(p["a"], p["c"]) for p in by_insee["13201"]["parts"]} == {("13G11", "13I06")}
 
 
+def test_marseille_13g01_13g04_swap(france: dict) -> None:
+    """ANAP swaps 13G01 and 13G04: the AP-HM page gives the 4e to Dr
+    Chabannes, whose CMP Lafon fiche reads "secteur 13g04 4ème", and the
+    10e to Pr Naudin (13G01, as in the 2017 ARS guide)."""
+    by_insee = {c["insee"]: c for c in france["communes"]}
+    assert {p["a"] for p in by_insee["13204"]["parts"]} == {"13G04"}
+    assert {p["a"] for p in by_insee["13210"]["parts"]} == {"13G01"}
+    assert "CMP Lafon service Chabannes (AP-HM)" in [st["n"] for st in france["sectors"]["13G04"]["st"]]
+
+
 def test_multi_etablissement_sector(france: dict) -> None:
     assert france["sectors"]["63I01"]["att"].startswith("Établissements désignés (selon la commune) : ")
 

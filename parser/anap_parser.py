@@ -44,7 +44,8 @@ Quirks of the data, handled here:
   part is then labelled "ancienne commune X";
 - the Ain adult sectors are sometimes written "01G04-Secteur Sud": only the
   code is kept (sector_code), so they merge with the rows written "01G04";
-- a code typo is corrected by CODE_FIXES (Saumur in 44G10 for 49G10).
+- code errors are corrected by CODE_FIXES (Saumur in 44G10 for 49G10,
+  Marseille 4e and 10e with 13G01 and 13G04 swapped).
 """
 
 from __future__ import annotations
@@ -87,8 +88,17 @@ SECTOR_CODE_RE = re.compile(r"^(\d[\dAB][GI]\d\d)\b")
 # Sector codes the map gets wrong, as {(INSEE, code as written): code}.
 # Saumur (49328) is given 44G10, a CH St Nazaire sector everywhere else,
 # with CH Saumur as its établissement, whose sector is 49G10 for the other
-# 34 communes. read_rows fails when a fix no longer matches the source.
-CODE_FIXES: dict[tuple[str, str], str] = {("49328", "44G10"): "49G10"}
+# 34 communes. Marseille 4e (13204) and 10e (13210) have 13G01 and 13G04
+# swapped: the AP-HM secteur centre page gives the 4e to sector 4 (Dr
+# Chabannes) and the 10e to sector 1 (Pr Naudin), the Santé.fr fiche of
+# the CMP Lafon of Dr Chabannes reads "secteur 13g04 4ème arrondissement"
+# and the 2017 ARS guide puts the 10e in 13G01.
+# read_rows fails when a fix no longer matches the source.
+CODE_FIXES: dict[tuple[str, str], str] = {
+    ("49328", "44G10"): "49G10",
+    ("13204", "13G01"): "13G04",
+    ("13210", "13G04"): "13G01",
+}
 
 # Words kept in lower case by clean_name, unless first.
 SMALL_WORDS = {"sur", "sous", "en", "le", "la", "les", "de", "du", "des", "aux", "au", "et", "lès", "lez", "d", "l"}

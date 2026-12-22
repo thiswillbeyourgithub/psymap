@@ -45,11 +45,12 @@ def write_csv(path, rows: list[tuple[str, str, str]]) -> None:
 
 def test_read_rows_fixes_code_typo(tmp_path) -> None:
     # The map gives Saumur (49328) the adult sector 44G10 of CH St Nazaire,
-    # with CH Saumur as its établissement: it is 49G10.
+    # with CH Saumur as its établissement: it is 49G10. Marseille 4e and
+    # 10e have 13G01 and 13G04 swapped.
     p = tmp_path / "anap.csv"
-    write_csv(p, [("49328", "44G10", "49I02"), ("44184", "44G10", "44I04")])
+    write_csv(p, [("49328", "44G10", "49I02"), ("44184", "44G10", "44I04"), ("13204", "13G01", "13I02"), ("13210", "13G04", "13I03")])
     rows = read_rows(p)
-    assert [(r.insee, r.adult) for r in rows] == [("49328", "49G10"), ("44184", "44G10")]
+    assert [(r.insee, r.adult) for r in rows] == [("49328", "49G10"), ("44184", "44G10"), ("13204", "13G04"), ("13210", "13G01")]
 
 
 def test_read_rows_fails_on_stale_code_fix(tmp_path) -> None:

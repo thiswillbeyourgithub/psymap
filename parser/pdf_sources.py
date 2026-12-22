@@ -3185,6 +3185,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "65fb341085da118bd26744bc4cf528a50b1ec1103a9dbc7e0291911d7959def5",
         "file": "sante-fr-marseille-cmp-lafon-13g02-2026.html",
     },
+    "sante-fr-marseille-cmp-lafon-13g04": {
+        "name": "Fiche « Cmp lafon - service chabannes - secteur 13g04 4ème arrondissement » de l'AP-HM, Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Lafon Marseille (13G04)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-regional-chr/marseille-5e-arrondissement/ap-hm-hopital-de-la-conception-marseille/cmp-lafon-service-chabannes-secteur-13g04-4eme-arrondissement",
+        "archive": "https://web.archive.org/web/20261219181400id_/https://www.sante.fr/centre-hospitalier-regional-chr/marseille-5e-arrondissement/ap-hm-hopital-de-la-conception-marseille/cmp-lafon-service-chabannes-secteur-13g04-4eme-arrondissement",
+        "pinned": "archive",
+        "sha256": "b17bae35d5b8d2ab0a1a9bf2bd5f8005ca7eb31b2d5e264215ac8f9d1be74e75",
+        "file": "sante-fr-marseille-cmp-lafon-13g04-2026.html",
+    },
     "sante-fr-marseille-cmp-michelet-13g06": {
         "name": "Fiche « Cmp michelet - secteur 13g06 » de l'AP-HM, Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP Michelet Marseille (13G06)",
