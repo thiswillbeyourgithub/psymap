@@ -172,7 +172,7 @@ export function statusHtml(data) {
   return `<p class="small">Données construites le ${esc(data.generated)}.</p>
     <h2>En chiffres</h2>${gaugesHtml(data, depts)}
     <h2>Fiabilité par département</h2>${tiersHtml(data, depts)}
-    <p class="small">Les départements et régions d'outre-mer ne sont couverts par aucune source (la carte ANAP ne couvre que la métropole).</p>
+    <p class="small">Les départements et régions d'outre-mer autres que La Réunion ne sont couverts par aucune source (la carte ANAP ne couvre que la métropole, La Réunion vient du projet régional de santé de son ARS).</p>
     ${deptTableHtml(data, depts)}
     <h2>Incohérences des sources</h2>
     <p>Chacune est aussi affichée avec les résultats de la recherche, sur la fiche de la commune ou du secteur concerné.</p>

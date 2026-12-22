@@ -9,8 +9,9 @@ list of French departments is stable (the last change is the split of
 Corsica into 2A and 2B, in 1976), which is why it is a constant and not
 fetched like the communes.
 
-Overseas departments are left out: the ANAP map only covers metropolitan
-France.
+The ANAP map only covers metropolitan France. Of the overseas departments,
+only La Réunion is listed, from its regional health plan (reunion_table.py),
+whose sector codes start with "99" (SECTOR_PREFIXES).
 """
 
 from __future__ import annotations
@@ -112,4 +113,20 @@ DEPT_NAMES: dict[str, str] = {
     "93": "Seine-Saint-Denis",
     "94": "Val-de-Marne",
     "95": "Val-d'Oise",
+    # Last: the build numbers the communes in this order (build_data.fetch_official_communes).
+    "974": "La Réunion",
 }
+
+# Sector code prefixes that are not their department code: La Réunion's
+# sectors are 99G01-99G05 and 99I01-99I05.
+SECTOR_PREFIXES: dict[str, str] = {"99": "974"}
+
+
+def sector_dept(code: str) -> str:
+    """
+    The department of a sector code.
+
+    >>> sector_dept("01G02"), sector_dept("2BI01"), sector_dept("99G03")
+    ('01', '2B', '974')
+    """
+    return SECTOR_PREFIXES.get(code[:2], code[:2])

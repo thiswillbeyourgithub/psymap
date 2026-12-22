@@ -17,8 +17,9 @@ Written with Claude Code.
 import re
 
 from datafile import merge_data
-from departments import DEPT_NAMES
+from departments import DEPT_NAMES, sector_dept
 from pdf_sources import PDF_SOURCES
+from reunion_table import KEY as REUNION_KEY
 from street_tables import STREET_SOURCES
 from transcribed_cmps import read_transcribed_cmps
 
@@ -51,7 +52,7 @@ CMP_SOURCES = {"f2rsm-cmp": CMP_ONLY_DEPTS, "ghr-cmp": {"35"}, "chgm-cmp": {"31"
 # e.g. {"epsan-secteurs": {"67"}}. A web page is cited as a whole (page 0).
 # Not the "first" ones, which complete the IDF guides (web/data.jsonl).
 TRANSCRIBED = {key: cmps for key, cmps in read_transcribed_cmps().items() if not PDF_SOURCES[key].get("first")}
-TRANSCRIBED_SOURCES = {key: {c.code[:2] for c in cmps} for key, cmps in TRANSCRIBED.items()}
+TRANSCRIBED_SOURCES = {key: {sector_dept(c.code) for c in cmps} for key, cmps in TRANSCRIBED.items()}
 # The pages of the CMPs grouped under another page (Cmp.source), cited by
 # their structure only, e.g. "sante-fr-cmp-adulte-anduze-30g07".
 GROUPED_SOURCES = {c.source for cmps in TRANSCRIBED.values() for c in cmps if c.source}
@@ -59,7 +60,7 @@ GROUPED_SOURCES = {c.source for cmps in TRANSCRIBED.values() for c in cmps if c.
 
 def test_departments(france: dict) -> None:
     assert {c["d"] for c in france["communes"]} == set(DEPT_NAMES) - PSYCOM_DEPTS - HDF_DEPTS
-    assert set(france["guides"]) == {"anap", "finess", *CMP_SOURCES, *TRANSCRIBED_SOURCES, *GROUPED_SOURCES, *STREET_SOURCES}
+    assert set(france["guides"]) == {"anap", "finess", REUNION_KEY, *CMP_SOURCES, *TRANSCRIBED_SOURCES, *GROUPED_SOURCES, *STREET_SOURCES}
     assert france["units"] == []
     # Only the street tables have street rows (street_tables.py), and their
     # communes no ANAP parts.
@@ -69,22 +70,28 @@ def test_departments(france: dict) -> None:
 def test_every_record_has_an_online_link(france: dict) -> None:
     """Each part and ANAP sector names an INSEE code the link template
     accepts; each sector with regional CMPs a page of its document, each
-    one with FINESS CMPs a FINESS number (test_finess_parser.py)."""
+    one with FINESS CMPs a FINESS number (test_finess_parser.py). La Réunion
+    (reunion_table.py) cites the pages of its plan instead."""
     g = france["guides"]["anap"]
     assert g["link"].startswith("https://") and "{}" in g["link"]
     for c in france["communes"]:
         for p in c["parts"]:
-            assert INSEE_RE.fullmatch(p["page"]), (c["insee"], p)
+            if c.get("g") == REUNION_KEY:
+                assert isinstance(p["page"], int) and isinstance(p["pc"], int), (c["insee"], p)
+            else:
+                assert INSEE_RE.fullmatch(p["page"]), (c["insee"], p)
     for code, s in france["sectors"].items():
         if s["g"] in CMP_SOURCES:
             assert s["d"] in CMP_SOURCES[s["g"]] and isinstance(s["page"], int) and s["page"] > 0 and s["st"], code
         elif s["g"] in TRANSCRIBED_SOURCES:
             assert s["d"] in TRANSCRIBED_SOURCES[s["g"]] and isinstance(s["page"], int) and s["st"], code
+        elif s["g"] == REUNION_KEY:
+            assert s["d"] == "974" and isinstance(s["page"], int), code
         elif s["g"] == "finess":
             assert re.fullmatch(r"\d[\dAB]\d{7}", s["page"]) and s["st"], code
         else:
             assert s["g"] == "anap" and INSEE_RE.fullmatch(s["page"]), code
-        assert SECTOR_RE.fullmatch(code) and code.startswith(s["d"]), code
+        assert SECTOR_RE.fullmatch(code) and sector_dept(code) == s["d"], code
         assert s["att"].startswith("Établissement"), code
 
 

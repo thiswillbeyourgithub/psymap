@@ -38,8 +38,8 @@ each with its CMP, whose structures carry their address and phone. A commune
 of the ANAP map alone is never complete (sectors without CMP), nor one whose
 CMP is only deduced from FINESS.
 
-Overseas departments are not listed: no source covers them and DEPT_NAMES
-leaves them out (the status page says so).
+Overseas departments other than La Réunion are not listed: no source covers
+them and DEPT_NAMES leaves them out (the status page says so).
 
 Written with Claude Code.
 """

@@ -81,6 +81,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/pdf_sources.py` | Regional PDFs downloaded (URL, SHA-256) |
 | `parser/ban.py` | Streets missing from the street indexes: position of the house numbers from the Base Adresse Nationale (`data/ban-voies.csv`), nearest indexed streets |
 | `parser/anap_parser.py` | Rest of France: sectors of each commune from the ANAP map (`data/anap-zones.csv`, `data/anap-insee-moves.csv`) |
+| `parser/reunion_table.py` | La Réunion (974), absent from the ANAP map: sectors of each commune transcribed from the ARS regional health plan 2012-2016 (target column), sector codes `99G..`/`99I..` mapped to 974 by `departments.sector_dept` |
 | `parser/fetch_anap.py` | Extraction of the ANAP map into `data/` (run by hand) |
 | `parser/finess_parser.py` | CMPs of the ANAP sectors without one, deduced from FINESS (`data/finess-cmp.csv`): sector from the name and commune of each CMP |
 | `parser/fetch_finess.py` | Extraction of the FINESS CMPs and CATTPs into `data/` (run by hand) |

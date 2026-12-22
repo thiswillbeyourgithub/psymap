@@ -34978,5 +34978,31 @@
 {"nom": "Vétrigne", "code": "90103", "codesPostaux": ["90300"]},
 {"nom": "Vézelois", "code": "90104", "codesPostaux": ["90400"]},
 {"nom": "Villars-le-Sec", "code": "90105", "codesPostaux": ["90100"]}
+],
+"974": [
+{"nom": "Les Avirons", "code": "97401", "codesPostaux": ["97425"]},
+{"nom": "Bras-Panon", "code": "97402", "codesPostaux": ["97412"]},
+{"nom": "Entre-Deux", "code": "97403", "codesPostaux": ["97414"]},
+{"nom": "L'Étang-Salé", "code": "97404", "codesPostaux": ["97427"]},
+{"nom": "Petite-Île", "code": "97405", "codesPostaux": ["97429"]},
+{"nom": "La Plaine-des-Palmistes", "code": "97406", "codesPostaux": ["97431"]},
+{"nom": "Le Port", "code": "97407", "codesPostaux": ["97420"]},
+{"nom": "La Possession", "code": "97408", "codesPostaux": ["97419"]},
+{"nom": "Saint-André", "code": "97409", "codesPostaux": ["97440"]},
+{"nom": "Saint-Benoît", "code": "97410", "codesPostaux": ["97437", "97470"]},
+{"nom": "Saint-Denis", "code": "97411", "codesPostaux": ["97400", "97417", "97490"]},
+{"nom": "Saint-Joseph", "code": "97412", "codesPostaux": ["97480"]},
+{"nom": "Saint-Leu", "code": "97413", "codesPostaux": ["97416", "97424", "97436"]},
+{"nom": "Saint-Louis", "code": "97414", "codesPostaux": ["97421", "97450"]},
+{"nom": "Saint-Paul", "code": "97415", "codesPostaux": ["97411", "97422", "97423", "97434", "97435", "97460"]},
+{"nom": "Saint-Pierre", "code": "97416", "codesPostaux": ["97410", "97432"]},
+{"nom": "Saint-Philippe", "code": "97417", "codesPostaux": ["97442"]},
+{"nom": "Sainte-Marie", "code": "97418", "codesPostaux": ["97438"]},
+{"nom": "Sainte-Rose", "code": "97419", "codesPostaux": ["97439"]},
+{"nom": "Sainte-Suzanne", "code": "97420", "codesPostaux": ["97441"]},
+{"nom": "Salazie", "code": "97421", "codesPostaux": ["97433"]},
+{"nom": "Le Tampon", "code": "97422", "codesPostaux": ["97418", "97430"]},
+{"nom": "Les Trois-Bassins", "code": "97423", "codesPostaux": ["97426"]},
+{"nom": "Cilaos", "code": "97424", "codesPostaux": ["97413"]}
 ]
 }

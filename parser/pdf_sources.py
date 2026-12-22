@@ -20,6 +20,7 @@ being reviewed. Each one is parsed by its own module:
   web pages).
 - "ahb-cmp-pontivy", "ahb-cmp-gourin": transcribed_cmps.py (Morbihan, web
   pages).
+- "ars-reunion-prs": reunion_table.py (La Réunion).
 - "rouvray-consultations-2", "rouvray-consultations-3",
   "rouvray-consultations-4": transcribed_cmps.py (Seine-Maritime, web pages).
 - "epsm29-*", "chu-brest-cmp", "chu-brest-psychiatrie-adulte",
@@ -10063,6 +10064,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "974b7ffe035ab57fb26e3fd95d538c80a0746d519a985ebe7fe347f988bd7899",
         "file": "vinatier-structures-enfants-p2-2026.html",
         "keep_finess": True,
+    },
+    # ARS La Réunion, PRS 2012-2016, schéma d'organisation des soins: the sector tables of
+    # pages 69-70 (reunion_table.py). Older than the other sources, but the only one giving
+    # the communes of each sector of the island.
+    "ars-reunion-prs": {
+        "name": "Schéma d'organisation des soins du PRS 2012-2016, ARS La Réunion",
+        "title": "PRS La Réunion 2012-2016",
+        "edition": "juillet 2012",
+        "url": "https://www.lareunion.ars.sante.fr/sites/default/files/2016-12/PRS_schemas_org_des_soins_24_07.pdf",
+        "archive": "https://web.archive.org/web/20261030140807id_/https://www.lareunion.ars.sante.fr/sites/default/files/"
+        "2016-12/PRS_schemas_org_des_soins_24_07.pdf",
+        "sha256": "da95de618129d8832d0047e94a2499f19e348b5217b0294f11c862efe39770ea",
+        "file": "ars-reunion-prs-2012.pdf",
     },
 }
 

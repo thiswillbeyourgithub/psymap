@@ -470,11 +470,12 @@ def test_official_communes_order(monkeypatch: pytest.MonkeyPatch) -> None:
     # refer to them by index, data.jsonl must be a prefix of the list for
     # france.jsonl to be appended): IDF first, then Hauts-de-France, then the
     # rest, whatever the API order. Paris, Marseille and Lyon are replaced by
-    # their arrondissements, overseas departments are left out.
+    # their arrondissements, overseas departments are left out except La Réunion
+    # (974, last).
     def c(code: str, nom: str) -> dict:
         return {"nom": nom, "code": code, "codesPostaux": [], "codeDepartement": code[:2]}
 
-    communes = [c("01001", "A"), c("13055", "Marseille"), c("60057", "B"), c("75056", "Paris"), c("77001", "C"), {**c("97101", "D"), "codeDepartement": "971"}]
+    communes = [c("01001", "A"), c("13055", "Marseille"), c("60057", "B"), c("75056", "Paris"), c("77001", "C"), {**c("97101", "D"), "codeDepartement": "971"}, {**c("97411", "E"), "codeDepartement": "974"}]
     arrondissements = [c("13201", "Marseille 1er Arrondissement"), c("75101", "Paris 1er Arrondissement")]
 
     def urlopen(url: str, timeout: int) -> FakeResponse:
@@ -484,6 +485,6 @@ def test_official_communes_order(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(urllib.request, "urlopen", urlopen)
     out = build_data.fetch_official_communes()
     order = [x["code"] for d in out.values() for x in d]
-    assert order == ["75101", "77001", "60057", "01001", "13201"]
+    assert order == ["75101", "77001", "60057", "01001", "13201", "97411"]
     assert list(out)[: len(build_data.GUIDES) + len(build_data.HDF_DEPTS)] == [*build_data.GUIDES, *build_data.HDF_DEPTS]
     assert "971" not in out and all("codeDepartement" not in x for d in out.values() for x in d)

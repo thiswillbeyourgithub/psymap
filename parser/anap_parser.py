@@ -57,6 +57,7 @@ from pathlib import Path
 from loguru import logger
 
 from communes import normalize_name
+from departments import sector_dept
 
 # Source of the ANAP records, as stored in data["guides"]["anap"] (see
 # build_data.py). "edition" is the publication date of the Tableau workbook
@@ -375,7 +376,7 @@ def add_anap(
             continue
         added.add(code)
         sectors[code] = {
-            "d": code[:2],
+            "d": sector_dept(code),
             "g": "anap",
             "page": first[code],
             "att": etab_text(etabs[code]),

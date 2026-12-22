@@ -42,6 +42,7 @@ import unicodedata
 from difflib import SequenceMatcher
 from typing import TYPE_CHECKING
 
+from departments import sector_dept
 from finess_parser import CMP_CATEGORY, SMALL, address, commune_code, nice, norm
 from llm_pages import source_name
 from sector_parser import expand_code
@@ -383,7 +384,7 @@ def cmp_gaps(
         out.append(
             make_issue(
                 kind="nocmp",
-                d=code[:2],
+                d=sector_dept(code),
                 codes=[code],
                 text=(
                     f"Le document {name} ne donne pas de CMP pour le secteur {code} : "
@@ -403,7 +404,7 @@ def cmp_gaps(
         out.append(
             make_issue(
                 kind="orphan",
-                d=code[:2],
+                d=sector_dept(code),
                 codes=[code],
                 text=(
                     f"Le document {name} donne des CMP pour un secteur {code} que la carte ANAP ne connaît pas : "
