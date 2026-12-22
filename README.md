@@ -284,6 +284,7 @@ python parser/build_data.py build            # PDF -> web/data.jsonl (environ 1 
 python parser/build_data.py fetch-communes   # met à jour la copie locale des communes officielles
 python parser/build_data.py fetch-ban        # extrait les voies de Paris, Saint-Denis et Montreuil de la Base Adresse Nationale dans data/ban-voies.csv
 python parser/build_data.py check-sources    # vérifie que chaque PDF est toujours en ligne, à son adresse et dans la Wayback Machine, et que c'est le même fichier
+python parser/build_data.py archive          # capture sur la Wayback Machine les pages web en attente (archive_pending) et les épingle dans parser/pdf_sources.py ; suivi dans pending-archive.local.md, `--watch CLÉ URL` y ajoute une page hors table à capturer
 python parser/build_data.py site-config      # affiche site-config.js (mesure d'audience)
 python parser/build_data.py generate --out D # écrit site-config.js, changelog.json, llms.txt, md/ et, avec umami, les pages avec leur CSP dans D
 uv run parser/fetch_anap.py                  # extrait la carte ANAP dans data/anap-zones.csv (à lancer à chaque mise à jour de la carte)

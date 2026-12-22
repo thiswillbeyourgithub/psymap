@@ -29,7 +29,9 @@ def get(url: str, timeout: int = 120, data: dict[str, str] | None = None) -> byt
         return gzip.decompress(body) if resp.headers.get("Content-Encoding") == "gzip" else body
 
 
-class _NoRedirect(urllib.request.HTTPRedirectHandler):
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Hand a redirect back as an HTTPError instead of following it."""
+
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         return None
 
@@ -42,7 +44,7 @@ def redirect_target(url: str, data: dict[str, str], timeout: int = 60) -> str:
     """
     req = urllib.request.Request(url, urllib.parse.urlencode(data).encode(), headers={"User-Agent": BROWSER_UA})
     try:
-        with urllib.request.build_opener(_NoRedirect).open(req, timeout=timeout) as resp:
+        with urllib.request.build_opener(NoRedirect).open(req, timeout=timeout) as resp:
             raise ValueError(f"{url}: no redirect (status {resp.status})")
     except urllib.error.HTTPError as e:
         if e.code in (301, 302, 303, 307, 308):

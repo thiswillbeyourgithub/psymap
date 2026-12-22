@@ -462,7 +462,8 @@ local file are a direct download of the live page, its rows are checked
 against that file, and the app cites it without archived copy. The live
 page cannot give that file back, so a machine without it builds without it
 (build_data.get_pdf). Once captured, the entry gets its "archive" and
-"pinned", and the capture replaces the file and the hash.
+"pinned", and the capture replaces the file and the hash: `build_data.py
+archive` does both (archive.py).
 """
 
 from __future__ import annotations

@@ -81,6 +81,10 @@ ROUEN_STREETS_FILE : Path
     Versioned table of the streets of Rouen with their child and adult
     sectors in the CH du Rouvray list (written by fetch_rouen_streets.py,
     read by street_tables.py).
+ARCHIVE_LOG_FILE : Path
+    Git-ignored markdown log of the web pages of pdf_sources.py still waiting
+    for their Wayback capture (written by `build_data.py archive`, see
+    archive.py).
 WEB_DIR : Path
     The static web app, served or published as is.
 CHANGELOG_DIR : Path
@@ -116,6 +120,7 @@ MULHOUSE_STREETS_FILE = ROOT / "data" / "streets-mulhouse.csv"
 REIMS_STREETS_FILE = ROOT / "data" / "streets-reims.csv"
 NANCY_STREETS_FILE = ROOT / "data" / "streets-nancy.csv"
 ROUEN_STREETS_FILE = ROOT / "data" / "streets-rouen.csv"
+ARCHIVE_LOG_FILE = ROOT / "pending-archive.local.md"
 WEB_DIR = ROOT / "web"
 CHANGELOG_DIR = ROOT / "docs" / "changelog"
 OUT_FILE = WEB_DIR / "data.jsonl"

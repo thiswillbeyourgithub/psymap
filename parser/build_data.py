@@ -216,7 +216,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.324.0"
+__version__ = "0.325.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -239,7 +239,9 @@ from unit_parser import Unit, parse_units  # noqa: E402
 from identity import assign_identities  # noqa: E402
 from ghu_parser import GHU_GUIDE, ghu_guide_path, match_aliases, parse_ghu_guide  # noqa: E402
 from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS, ArreteRow, Cmp, cmp_structures, parse_annuaire, parse_arrete  # noqa: E402
+import pdf_sources  # noqa: E402
 from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
+from archive import archive_pending, watch  # noqa: E402
 from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier  # noqa: E402
 from dom_tables import TABLES as DOM_TABLES, add_dom  # noqa: E402
 from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant  # noqa: E402
@@ -251,7 +253,7 @@ from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps, finess_unlisted  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
-from paths import ANAP_FILE, ANAP_MOVES_FILE, BAN_FILE, CHANGELOG_DIR, COMMUNES_FILE, FINESS_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR, WEBSITES_FILE  # noqa: E402
+from paths import ANAP_FILE, ANAP_MOVES_FILE, ARCHIVE_LOG_FILE, BAN_FILE, CHANGELOG_DIR, COMMUNES_FILE, FINESS_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR, WEBSITES_FILE  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
 SITE_CONFIG_NAME = "site-config.js"
 CHANGELOG_NAME = "changelog.json"
@@ -978,6 +980,23 @@ def check_sources() -> None:
             logger.warning(f"{label}: {line}")
     if bad:
         raise click.ClickException(f"{bad} source(s) with a problem, see the warnings above")
+
+
+@cli.command("archive")
+@click.option("--hours", default=12.0, show_default=True, help="Stop after this many hours.")
+@click.option("--pause", default=900, show_default=True, help="Seconds between two rounds over the pending pages.")
+@click.option("--watch", "watched", nargs=2, multiple=True, metavar="KEY URL",
+              help="Add a page to capture that is no PDF_SOURCES entry, then run.")
+def archive(hours: float, pause: int, watched: tuple[tuple[str, str], ...]) -> None:
+    """Take the Wayback captures of the archive_pending web pages and pin them (see archive.py)."""
+    for key, url in watched:
+        watch(ARCHIVE_LOG_FILE, key, url)
+    pinned = archive_pending(
+        sources=PDF_SOURCES, sources_file=Path(pdf_sources.__file__), log=ARCHIVE_LOG_FILE,
+        local_path=source_path, hours=hours, pause=pause,
+    )
+    if pinned:
+        logger.info(f"{pinned} page(s) pinned in parser/pdf_sources.py: build, run the tests, commit")
 
 
 @cli.command("fetch-communes")
