@@ -10389,6 +10389,29 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "b2e0368bdc413d7f0d8c183df6fa645dc1074404ba691a365eac7470d8fac7ad",
         "file": "ch-gers-carte-2026.html",
     },
+    # Santé.fr (ROR) fiches of the GHH (Le Havre) adult CMPs in Bolbec and Lillebonne,
+    # both 76G17 communes by the ANAP sector map (the fiches name no sector). The
+    # other FINESS units of the sector stay listed after them (keep_finess).
+    "sante-fr-cmp-adultes-bolbec-76g17": {
+        "name": "Fiche « CMP adultes Bolbec » (76G17), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes Bolbec (76G17)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/bolbec/psychiatrie-adultes-bolbec-ghh/cmp-bolbec-consultations",
+        "archive_pending": True,
+        "sha256": "9f930d16fa0c1f70aa927c1b992e764eb567fd93f93a5eb288d00940d364ba3d",
+        "file": "sante-fr-cmp-adultes-bolbec-76g17-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adultes-lillebonne-76g17": {
+        "name": "Fiche « CMP adultes Lillebonne » (76G17), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes Lillebonne (76G17)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/lillebonne/cmp-adultes-lillebonne-ghh/cmp-lillebonne-consultations",
+        "archive_pending": True,
+        "sha256": "4841894f33eabceb6cbeeef8fc9552f850f89c3ef1ed5f3434be04687daf9071",
+        "file": "sante-fr-cmp-adultes-lillebonne-76g17-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
