@@ -10649,6 +10649,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-enfants-agen-47i01-2026.html",
         "keep_finess": True,
     },
+    # Santé.fr (ROR) page of the adult CMP L'Acampado in Châteaurenard (patients
+    # aged 18 to 65, "secteur PASD" of the CH Montfavet). The page gives no ANAP
+    # code: it is attached to 13G27, the adult sector of Châteaurenard. It confirms
+    # the address and phone FINESS gave.
+    "sante-fr-cmp-acampado-chateaurenard-13g27": {
+        "name": "Fiche « CMP L'Acampado, Châteaurenard, secteur PASD » (13G27), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP L'Acampado, Châteaurenard (13G27)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/chateaurenard/cmp-l-acampado-chateaurenard-secteur-pasd/cmp-l-acampado-chateaurenard-secteur-pasd",
+        "archive_pending": True,
+        "sha256": "a203cc2c78ae6b6c7ccb5b5c343ac55d96a573f166d9e8fac0e712256cf92bf9",
+        "file": "sante-fr-cmp-acampado-chateaurenard-13g27-2026.html",
+    },
 }
 
 
