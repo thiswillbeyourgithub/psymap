@@ -417,6 +417,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-estran-psmea": transcribed_cmps.py (Manche, a leaflet, keep_finess).
 - "ghrmsa-psychiatrie-adulte-extra": transcribed_cmps.py (Haut-Rhin, web page, keep_finess).
 - "ghrmsa-cmp-enfants-3-11": transcribed_cmps.py (Haut-Rhin, web page, keep_finess).
+- "vinatier-structures-enfants-p1", "vinatier-structures-enfants-p2": transcribed_cmps.py (Rhône, web pages, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -10037,6 +10038,30 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "8d9507920e4f0f1e9c706bc207ede7cad460f9c6033a6d3c78d12e16c68158a7",
         "file": "ghrmsa-cmp-enfants-3-11-2026.html",
+        "keep_finess": True,
+    },
+    # CH Le Vinatier directory of child and adolescent structures (publicType=3), list pages
+    # 1 and 2 (December 2026). Each card lists the communes it serves; every CMP gets the ANAP
+    # child sector of its address commune, which is also the sector of all the communes it serves
+    # except Monplaisir and Maryse Bastie (Lyon 8e, serving Bron, Lyon 3e, 6e, 8e). FINESS kept. Wayback capture pending (archive_pending).
+    "vinatier-structures-enfants-p1": {
+        "name": "Annuaire des structures enfants et adolescents du CH Le Vinatier, page 1, décembre 2026",
+        "title": "CH Le Vinatier, structures enfants et adolescents (page 1)",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-le-vinatier.fr/annuaires/structures-539/list/Structure.html?publicType=3&zoneId=&structureType=0&tx_stratishospitalpsycho_structures%5B__widget_0%5D%5BcurrentPage%5D=1&cHash=8882f4d77a32d98642c8ffa53ae30e25",
+        "archive_pending": True,
+        "sha256": "b8c98f221e8d9ce79b2d54bfbcefebb4c6968587a3dea8639f8b70512d543708",
+        "file": "vinatier-structures-enfants-p1-2026.html",
+        "keep_finess": True,
+    },
+    "vinatier-structures-enfants-p2": {
+        "name": "Annuaire des structures enfants et adolescents du CH Le Vinatier, page 2, décembre 2026",
+        "title": "CH Le Vinatier, structures enfants et adolescents (page 2)",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-le-vinatier.fr/annuaires/structures-539/list/Structure.html?publicType=3&zoneId=&structureType=0&tx_stratishospitalpsycho_structures%5B__widget_0%5D%5BcurrentPage%5D=2&cHash=7df30a1de5aa228df013fda94a34907c",
+        "archive_pending": True,
+        "sha256": "974b7ffe035ab57fb26e3fd95d538c80a0746d519a985ebe7fe347f988bd7899",
+        "file": "vinatier-structures-enfants-p2-2026.html",
         "keep_finess": True,
     },
 }
