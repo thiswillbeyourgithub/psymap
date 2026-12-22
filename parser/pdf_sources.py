@@ -595,6 +595,7 @@ Fiches de l'annuaire des établissements de la FHF (CH de la Haute-Marne, mises 
 - "fhf-ch-belair-millepertuis-givet": transcribed_cmps.py (Ardennes, web page, keep_finess).
 - "esmpi-psychiatrie-adulte": transcribed_cmps.py (Isère, web page, keep_finess).
 - "esmpi-enfants-adolescents": transcribed_cmps.py (Isère, web page, keep_finess).
+Fiche Santé.fr (ROR) du CMP du secteur 92I04 (Rueil-Malmaison), capturée en décembre 2026 : elle remplace la copie du guide Psycom 2018 de ce CMP.
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9499,6 +9500,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "752db936397266f03c0b7c65d9ddbeca93107831ac2987ccd738f2415bee8903",
         "file": "esmpi-enfants-adolescents-2026.html",
         "keep_finess": True,
+    },
+    # Santé.fr (ROR) page of the child CMP of sector 92I04 (Rueil-Malmaison), sector code in its URL, archived in December 2026: goes first in its sector of the 2018 Psycom guide and replaces the guide's copy of the same CMP, the other structures of the guide staying listed (first).
+    "sante-fr-cmp-92i04": {
+        "name": "Fiche « CMP de Rueil-Malmaison secteur 92I04 » (Rueil-Malmaison), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP 92I04 (Rueil-Malmaison)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/rueil-malmaison/cmp-de-rueil-malmaison-secteur-92-i-04/cmp-de-rueil-malmaison-secteur-92i04",
+        "archive": "https://web.archive.org/web/20261222133013id_/https://www.sante.fr/centre-medico-psychologique-cmp/rueil-malmaison/cmp-de-rueil-malmaison-secteur-92-i-04/cmp-de-rueil-malmaison-secteur-92i04",
+        "pinned": "archive",
+        "sha256": "0546c48999fcf34585fffbf943752b1f9648dfbe839312df5e548d4b500dc706",
+        "file": "sante-fr-cmp-92i04-2026.html",
+        "first": True,
     },
 }
 
