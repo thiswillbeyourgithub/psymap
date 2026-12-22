@@ -10634,6 +10634,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-enfants-ados-perinat-chartres-28i02-2026.html",
         "keep_finess": True,
     },
+    # Santé.fr (ROR) page of the CHD La Candélie child CMP La Goulfie in Agen (patients
+    # aged 0 to 12). The page gives no sector code: it is attached to 47I01, the
+    # child sector of Agen. The FINESS units stay listed after it (keep_finess).
+    "sante-fr-cmp-enfants-agen-47i01": {
+        "name": "Fiche « CMP enfants Agen La Goulfie » (47I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants Agen La Goulfie (47I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/agen/hdj-hopital-de-jour-les-3-rosiers-cmpe-cattp-chd-la-candelie/cmp-centre-medico-psychologique-la-goulfie-agen",
+        "archive_pending": True,
+        "sha256": "805cf95b65a0a36fceb66547b20aefa4c4c55ca71ccb02eafbdc6c51051d3b4a",
+        "file": "sante-fr-cmp-enfants-agen-47i01-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
