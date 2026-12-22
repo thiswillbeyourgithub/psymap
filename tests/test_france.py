@@ -225,3 +225,12 @@ def test_rows_without_postcode_drop_their_finess_copy(france: dict) -> None:
     assert "Centre Medico Psychologiques Enfants le Blanc" not in names("36I01")
     assert "CMP enfants du Blanc (CH Châteauroux-Le Blanc)" in names("36I01")
     assert "Centre Medico Psychologique Adultes Antenne de Mer" in names("41G02")
+
+
+def test_finess_units_at_one_address_stay_after_a_page(france: dict) -> None:
+    """In a sector led by a page of its own (here the Vinatier directory,
+    "keep_finess"), two FINESS units at one address are two structures:
+    the CMP Louis Becker and the perinatal CMP LAPS, 136 rue Louis Becker."""
+    names = [x["n"] for x in france["sectors"]["69I04"]["st"]]
+    assert "Centre Medico-Psychologique Louis Becker" in names
+    assert any(n.startswith("CMP Laps") for n in names)
