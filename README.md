@@ -292,6 +292,7 @@ uv run parser/fetch_tours_streets.py        # interroge l'outil de sectorisation
 uv run parser/fetch_lemans_streets.py       # interroge l'outil « Où consulter ? » de l'EPSM de la Sarthe, rue par rue (adulte et enfant), dans data/streets-lemans.csv (environ 1 h)
 uv run parser/fetch_orleans_streets.py      # interroge l'outil « Où consulter ? » de l'EPSM du Loiret, rue par rue (adulte et enfant), dans data/streets-orleans.csv (environ 1 h)
 uv run parser/fetch_lille_streets.py        # interroge l'outil « Trouver un CMP » du GHT Psychiatrie Nord - Pas-de-Calais, rue par rue (adulte et enfant), dans data/streets-lille.csv puis data/streets-roubaix.csv (environ 2 h)
+uv run parser/fetch_lille_streets.py --towns  # la même, ville par ville (secteurs adulte et enfant), dans data/towns-ght-npdc.csv que les tests comparent à la carte ANAP (environ 40 min)
 uv run parser/fetch_tarbes_streets.py       # interroge la recherche par rue des Hôpitaux de Lannemezan (pôle de chaque rue de Tarbes) dans data/streets-tarbes.csv (environ 2 min)
 uv run parser/fetch_mulhouse_streets.py     # extrait le service adulte de chaque rue de Mulhouse de la recherche du CH de Rouffach dans data/streets-mulhouse.csv
 uv run parser/fetch_nancy_streets.py        # interroge l'outil « Trouver mon lieu de soin » du Centre Psychothérapique de Nancy, rue par rue, dans data/streets-nancy.csv (environ 8 min)

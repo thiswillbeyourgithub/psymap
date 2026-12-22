@@ -1,0 +1,612 @@
+ville,id_adulte,adulte,secteur_adulte,id_enfant,enfant,secteur_enfant
+Acquin Westbecourt,7864,CMP SAINT OMER,62G06,8317,CMP SAINT-OMER 62I03,62I03
+Affringues,7865,CMP SAINT OMER,62G06,8318,CMP SAINT-OMER 62I03,62I03
+Agnieres,7679,CMP GAUCHIN 62G08,62G08,,,
+Aire Sur La Lys,7908,CMP AIRE SUR LA LYS 62G07,62G07,8319,CMP SAINT-OMER 62I03,62I03
+Allennes les Marais,7596,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Allouagne,7996,CMP BETHUNE 62G10,62G10,8445,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Alquines,7866,CMP SAINT OMER,62G06,8320,CMP SAINT-OMER 62I03,62I03
+Ambrines,7680,CMP GAUCHIN 62G08,62G08,,,
+Ames,7956,CMP LILLERS 62G09,62G09,8321,CMP SAINT-OMER 62I03,62I03
+Amettes,7957,CMP LILLERS 62G09,62G09,8322,CMP SAINT-OMER 62I03,62I03
+Annequin,8034,CMP Louis Pergaud 62G12,62G12,8446,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Annezin,7997,CMP BETHUNE 62G10,62G10,8447,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Annoeullin,7597,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Anstaing,208,CMP 59G11,,228,CMP 59I06 Villeneuve d'Ascq,59I06
+Anvin,7681,CMP GAUCHIN 62G08,62G08,,,
+Armbouts-Cappel,8058,CMP / CATTG L’Arlequin,59G03,8180,CMP Till L'Espiègle,59I01
+Armentières,7586,Centre de Santé Mentale Erasme,59G07,8513,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Arneke,8059,CMP et CATTG d'Hazebrouck,59G05,8181,CMP Les mots bleus,59I02
+Arques,7909,CMP AIRE SUR LA LYS 62G07,62G07,8323,CMP SAINT-OMER 62I03,62I03
+Attiches,7612,Centre Médico Psychologique Boby Lapointe,59G10,229,CMP 59I06 Villeneuve d'Ascq,59I06
+Aubigny En Artois,7682,CMP GAUCHIN 62G08,62G08,,,
+Aubrometz,7683,CMP GAUCHIN 62G08,62G08,,,
+Auchel,7958,CMP LILLERS 62G09,62G09,8324,CMP SAINT-OMER 62I03,62I03
+Auchy Au Bois,7959,CMP LILLERS 62G09,62G09,8325,CMP SAINT-OMER 62I03,62I03
+Auchy Les Hesdin,7684,CMP GAUCHIN 62G08,62G08,,,
+Audincthun,7910,CMP AIRE SUR LA LYS 62G07,62G07,8326,CMP SAINT-OMER 62I03,62I03
+Audrehem,7867,CMP SAINT OMER,62G06,8327,CMP SAINT-OMER 62I03,62I03
+Aumerval,7685,CMP GAUCHIN 62G08,62G08,,,
+Auxi Le Chateau,7686,CMP GAUCHIN 62G08,62G08,,,
+Avelin,7613,Centre Médico Psychologique Boby Lapointe,59G10,230,CMP 59I06 Villeneuve d'Ascq,59I06
+Averdoingt,7687,CMP GAUCHIN 62G08,62G08,,,
+Avesnes Le Comte,7688,CMP GAUCHIN 62G08,62G08,,,
+Avroult,7911,CMP AIRE SUR LA LYS 62G07,62G07,8328,CMP SAINT-OMER 62I03,62I03
+Azincourt,7689,CMP GAUCHIN 62G08,62G08,,,
+Bachy,7614,Centre Médico Psychologique Boby Lapointe,59G10,231,CMP 59I06 Villeneuve d'Ascq,59I06
+Bailleul,8060,CMP/CATTG Camille Claudel,59G06,8182,CMP Les mots bleus,59I02
+Bailleul Aux Cornailles,7690,CMP GAUCHIN 62G08,62G08,,,
+Bailleul Les Pernes,7691,CMP GAUCHIN 62G08,62G08,,,
+Baisieux,207,CMP 59G11,,232,CMP 59I06 Villeneuve d'Ascq,59I06
+Bajus,7692,CMP GAUCHIN 62G08,62G08,,,
+Bambecque,8061,CMP/CATTG Vincent Van Gogh,59G01,8183,CMP Till L'Espiègle,59I01
+Barlin,8016,CMP BRUAY LA BUISSIERE 62G11,62G11,8448,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Barly,7693,CMP GAUCHIN 62G08,62G08,,,
+Bauvin,7598,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Bavinchove,8062,CMP et CATTG d'Hazebrouck,59G05,8184,CMP Les mots bleus,59I02
+Bavincourt,7694,CMP GAUCHIN 62G08,62G08,,,
+Bayenghem Les Eperlecques,7868,CMP SAINT OMER,62G06,8329,CMP SAINT-OMER 62I03,62I03
+Bayenghem Les Seninghem,7869,CMP SAINT OMER,62G06,8330,CMP SAINT-OMER 62I03,62I03
+Bealencourt,7695,CMP GAUCHIN 62G08,62G08,,,
+Beaudricourt,7696,CMP GAUCHIN 62G08,62G08,,,
+Beaufort Blavincourt,7697,CMP GAUCHIN 62G08,62G08,,,
+Beaumetz Les Aire,7912,CMP AIRE SUR LA LYS 62G07,62G07,8331,CMP SAINT-OMER 62I03,62I03
+Beauvoir Wavans,7698,CMP GAUCHIN 62G08,62G08,,,
+Beauvois,7699,CMP GAUCHIN 62G08,62G08,,,
+Bellinghem,,,,8508,CMP SAINT-OMER 62I03,62I03
+Bergueneuse,7700,CMP GAUCHIN 62G08,62G08,,,
+Bergues,8063,CMP/CATTG Monseigneur Marquis 59G02,59G02,8185,CMP Till L'Espiègle,59I01
+Berguette,7960,CMP LILLERS 62G09,62G09,,,
+Berlencourt Le Cauroy,7701,CMP GAUCHIN 62G08,62G08,,,
+Berles Monchel,7702,CMP GAUCHIN 62G08,62G08,,,
+Bermicourt,7703,CMP GAUCHIN 62G08,62G08,,,
+Bersée,7615,Centre Médico Psychologique Boby Lapointe,59G10,233,CMP 59I06 Villeneuve d'Ascq,59I06
+Berthen,8064,CMP/CATTG Camille Claudel,59G06,8186,CMP Les mots bleus,59I02
+Bethonsart,7704,CMP GAUCHIN 62G08,62G08,,,
+Bethune,7998,CMP BETHUNE 62G10,62G10,8449,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Beugin,8017,CMP BRUAY LA BUISSIERE 62G11,62G11,8450,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Beuvry,8035,CMP Louis Pergaud 62G12,62G12,8451,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Bierne,8065,CMP/CATTG Monseigneur Marquis 59G02,59G02,8187,CMP Till L'Espiègle,59I01
+Bissezelle,8066,CMP / CATTG L’Arlequin,59G03,8188,CMP Till L'Espiègle,59I01
+Blangerval Blangermont,7705,CMP GAUCHIN 62G08,62G08,,,
+Blangy Sur Ternoise,7706,CMP GAUCHIN 62G08,62G08,,,
+Blaringhem,8067,CMP et CATTG d'Hazebrouck,59G05,8189,CMP Les mots bleus,59I02
+Blendecques,7913,CMP AIRE SUR LA LYS 62G07,62G07,8332,CMP SAINT-OMER 62I03,62I03
+Blequin,7870,CMP SAINT OMER,62G06,8333,CMP SAINT-OMER 62I03,62I03
+Blessy,7961,CMP LILLERS 62G09,62G09,8334,CMP SAINT-OMER 62I03,62I03
+Blingel,7707,CMP GAUCHIN 62G08,62G08,,,
+Boeschepe,8068,CMP et CATTG d'Hazebrouck,59G05,8190,CMP Les mots bleus,59I02
+Boeseghem,8069,CMP et CATTG d'Hazebrouck,59G05,8191,CMP Les mots bleus,59I02
+Boffles,7708,CMP GAUCHIN 62G08,62G08,,,
+Bois Grenier,7587,Centre de Santé Mentale Erasme,59G07,8523,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Boisdinghem,7871,CMP SAINT OMER,62G06,8335,CMP SAINT-OMER 62I03,62I03
+Bollezelle,8070,CMP/CATTG 59G04 Gravelines,59G04,8192,CMP Till L'Espiègle,59I01
+Bomy,7914,CMP AIRE SUR LA LYS 62G07,62G07,8336,CMP SAINT-OMER 62I03,62I03
+Bondues,7643,Centre de Santé Mentale Trieste,59G18,8534,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Bonnieres,7709,CMP GAUCHIN 62G08,62G08,,,
+Bonningues Les Ardres,7872,CMP SAINT OMER,62G06,8337,CMP SAINT-OMER 62I03,62I03
+Borre,8071,CMP et CATTG d'Hazebrouck,59G05,8193,CMP Les mots bleus,59I02
+Boubers Sur Canche,7710,CMP GAUCHIN 62G08,62G08,,,
+Bourbourg,8072,CMP/CATTG 59G04 Gravelines,59G04,8194,CMP Till L'Espiègle,59I01
+Bourecq,7962,CMP LILLERS 62G09,62G09,8338,CMP SAINT-OMER 62I03,62I03
+Bouret Sur Canche,7711,CMP GAUCHIN 62G08,62G08,,,
+Bourghelles,7616,Centre Médico Psychologique Boby Lapointe,59G10,234,CMP 59I06 Villeneuve d'Ascq,59I06
+Bours,7712,CMP GAUCHIN 62G08,62G08,,,
+Bousbecque,7644,Centre de Santé Mentale Trieste,59G18,8535,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Bouvelinghem,7873,CMP SAINT OMER,62G06,8339,CMP SAINT-OMER 62I03,62I03
+Bouvigny Boyeffles,8036,CMP Louis Pergaud 62G12,62G12,8452,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Bouvines,7617,Centre Médico Psychologique Boby Lapointe,59G10,235,CMP 59I06 Villeneuve d'Ascq,59I06
+Boyaval,7713,CMP GAUCHIN 62G08,62G08,,,
+Bray-Dunes,8073,CMP/CATTG Vincent Van Gogh,59G01,8195,CMP Till L'Espiègle,59I01
+Brias,7714,CMP GAUCHIN 62G08,62G08,,,
+Brouckerque,8074,CMP/CATTG 59G04 Gravelines,59G04,8196,CMP Till L'Espiègle,59I01
+Broxele,8075,CMP/CATTG 59G04 Gravelines,59G04,8197,CMP Till L'Espiègle,59I01
+Bruay La Buissiere,8018,CMP BRUAY LA BUISSIERE 62G11,62G11,8453,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Buire Au Bois,7715,CMP GAUCHIN 62G08,62G08,,,
+Buneville,7716,CMP GAUCHIN 62G08,62G08,,,
+Burbure,7963,CMP LILLERS 62G09,62G09,8340,CMP SAINT-OMER 62I03,62I03
+Busnes,7964,CMP LILLERS 62G09,62G09,8341,CMP SAINT-OMER 62I03,62I03
+Buysscheure,8076,CMP et CATTG d'Hazebrouck,59G05,8198,CMP Les mots bleus,59I02
+Caestre,8077,CMP et CATTG d'Hazebrouck,59G05,8199,CMP Les mots bleus,59I02
+Calonne Ricouart,7965,CMP LILLERS 62G09,62G09,8454,CMP SAINT-OMER 62I03,62I03
+Calonne Sur La Lys,7966,CMP LILLERS 62G09,62G09,8342,CMP SAINT-OMER 62I03,62I03
+Camblain Chatelain,8019,CMP BRUAY LA BUISSIERE 62G11,62G11,8455,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Camblain L Abbe,7717,CMP GAUCHIN 62G08,62G08,,,
+Cambligneul,7718,CMP GAUCHIN 62G08,62G08,,,
+Cambrin,8037,CMP Louis Pergaud 62G12,62G12,8456,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Campagne Les Wardrecques,7915,CMP AIRE SUR LA LYS 62G07,62G07,8343,CMP SAINT-OMER 62I03,62I03
+Camphin en Carembault,7599,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Camphin en Pévèle,7618,Centre Médico Psychologique Boby Lapointe,59G10,236,CMP 59I06 Villeneuve d'Ascq,59I06
+Canettemont,7719,CMP GAUCHIN 62G08,62G08,,,
+Canteleux,7720,CMP GAUCHIN 62G08,62G08,,,
+Capelle Fermont,7721,CMP GAUCHIN 62G08,62G08,,,
+Capinghem,7588,Centre de Santé Mentale Erasme,59G07,8524,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Cappelle en Pévèle,7619,Centre Médico Psychologique Boby Lapointe,59G10,238,CMP 59I06 Villeneuve d'Ascq,59I06
+Cappelle-La-Grande,8079,CMP/CATTG Monseigneur Marquis 59G02,59G02,8201,CMP Till L'Espiègle,59I01
+Cappellebrouck,8078,CMP/CATTG 59G04 Gravelines,59G04,8200,CMP Till L'Espiègle,59I01
+Carnin,7600,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Cassel,8080,CMP et CATTG d'Hazebrouck,59G05,8202,CMP Les mots bleus,59I02
+Cauchy A La Tour,7967,CMP LILLERS 62G09,62G09,8344,CMP SAINT-OMER 62I03,62I03
+Caucourt,8020,CMP BRUAY LA BUISSIERE 62G11,62G11,8457,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Chelers,7722,CMP GAUCHIN 62G08,62G08,,,
+Chemy,7601,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Chocques,7999,CMP BETHUNE 62G10,62G10,8458,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Chéreng,206,CMP 59G11,,237,CMP 59I06 Villeneuve d'Ascq,59I06
+Clairmarais,7874,CMP SAINT OMER,62G06,8345,CMP SAINT-OMER 62I03,62I03
+Clarques,,,,8509,CMP SAINT-OMER 62I03,62I03
+Clety,7916,CMP AIRE SUR LA LYS 62G07,62G07,8346,CMP SAINT-OMER 62I03,62I03
+Cobrieux,7620,Centre Médico Psychologique Boby Lapointe,59G10,,,
+Comines,7645,Centre de Santé Mentale Trieste,59G18,8536,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Conchy Sur Canche,7723,CMP GAUCHIN 62G08,62G08,,,
+Conteville En Ternois,7724,CMP GAUCHIN 62G08,62G08,,,
+Coudekerque Branche,8081,CMP/CATTG Monseigneur Marquis 59G02,59G02,8203,CMP Till L'Espiègle,59I01
+Coudekerque Village,8082,CMP/CATTG Monseigneur Marquis 59G02,59G02,8204,CMP Till L'Espiègle,59I01
+Coullemont,7725,CMP GAUCHIN 62G08,62G08,,,
+Coulomby,7875,CMP SAINT OMER,62G06,8347,CMP SAINT-OMER 62I03,62I03
+Couturelle,7726,CMP GAUCHIN 62G08,62G08,,,
+Coyecques,7917,CMP AIRE SUR LA LYS 62G07,62G07,8348,CMP SAINT-OMER 62I03,62I03
+Craywick,8083,CMP/CATTG 59G04 Gravelines,59G04,8205,CMP Till L'Espiègle,59I01
+Crochte,8084,CMP / CATTG L’Arlequin,59G03,8206,CMP Till L'Espiègle,59I01
+Croisette,7727,CMP GAUCHIN 62G08,62G08,,,
+Croix,210,CMP 59G14 Erasme,59G14,274,CMP 59I07 Roubaix-Ouest,59I07
+Croix Du Bac,8179,CMP/CATTG Camille Claudel,59G06,8301,CMP Les mots bleus,59I02
+Croix En Ternois,7728,CMP GAUCHIN 62G08,62G08,,,
+Cuinchy,8038,CMP Louis Pergaud 62G12,62G12,8459,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Cysoing,7621,Centre Médico Psychologique Boby Lapointe,59G10,240,CMP 59I06 Villeneuve d'Ascq,59I06
+Delettes,7918,CMP AIRE SUR LA LYS 62G07,62G07,8349,CMP SAINT-OMER 62I03,62I03
+Denier,7729,CMP GAUCHIN 62G08,62G08,,,
+Dennebroeucq,7919,CMP AIRE SUR LA LYS 62G07,62G07,8350,CMP SAINT-OMER 62I03,62I03
+Deulemont,7646,Centre de Santé Mentale Trieste,59G18,8525,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Dieval,7730,CMP GAUCHIN 62G08,62G08,,,
+Divion,8021,CMP BRUAY LA BUISSIERE 62G11,62G11,8460,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Dohem,7920,CMP AIRE SUR LA LYS 62G07,62G07,8351,CMP SAINT-OMER 62I03,62I03
+Drincham,8085,CMP/CATTG 59G04 Gravelines,59G04,8207,CMP Till L'Espiègle,59I01
+Drouvin Le Marais,8000,CMP BETHUNE 62G10,62G10,8461,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Dunkerque,8086,CMP/CATTG Vincent Van Gogh,59G01,8208,CMP Till L'Espiègle,59I01
+Eblinghem,8087,CMP et CATTG d'Hazebrouck,59G05,8209,CMP Les mots bleus,59I02
+Eclimeux,7731,CMP GAUCHIN 62G08,62G08,,,
+Ecoivres,7732,CMP GAUCHIN 62G08,62G08,,,
+Ecquedecques,7968,CMP LILLERS 62G09,62G09,8352,CMP SAINT-OMER 62I03,62I03
+Ecques,7921,CMP AIRE SUR LA LYS 62G07,62G07,8353,CMP SAINT-OMER 62I03,62I03
+Eecke,8088,CMP et CATTG d'Hazebrouck,59G05,8210,CMP Les mots bleus,59I02
+Elnes,7876,CMP SAINT OMER,62G06,8354,CMP SAINT-OMER 62I03,62I03
+Ennevelin,7622,Centre Médico Psychologique Boby Lapointe,59G10,241,CMP 59I06 Villeneuve d'Ascq,59I06
+Enquin Lez Guinegatte,7922,CMP AIRE SUR LA LYS 62G07,62G07,8355,CMP SAINT-OMER 62I03,62I03
+Eperlecques,7877,CMP SAINT OMER,62G06,8356,CMP SAINT-OMER 62I03,62I03
+Eps,7733,CMP GAUCHIN 62G08,62G08,,,
+Equirre,7734,CMP GAUCHIN 62G08,62G08,,,
+Erin,7735,CMP GAUCHIN 62G08,62G08,,,
+Eringhem,8089,CMP/CATTG 59G04 Gravelines,59G04,8211,CMP Till L'Espiègle,59I01
+Erny Saint Julien,7923,CMP AIRE SUR LA LYS 62G07,62G07,8357,CMP SAINT-OMER 62I03,62I03
+Erquinghem Lys,7589,Centre de Santé Mentale Erasme,59G07,8526,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Escoeuilles,7878,CMP SAINT OMER,62G06,8358,CMP SAINT-OMER 62I03,62I03
+Esquelbecq,8090,CMP / CATTG L’Arlequin,59G03,8212,CMP Till L'Espiègle,59I01
+Esquerdes,7924,CMP AIRE SUR LA LYS 62G07,62G07,8359,CMP SAINT-OMER 62I03,62I03
+Essars,8001,CMP BETHUNE 62G10,62G10,8462,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Estaires,8091,CMP/CATTG Camille Claudel,59G06,8213,CMP Les mots bleus,59I02
+Estree Blanche,7969,CMP LILLERS 62G09,62G09,8360,CMP SAINT-OMER 62I03,62I03
+Estree Cauchy,8022,CMP BRUAY LA BUISSIERE 62G11,62G11,8463,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Estree Wamin,7736,CMP GAUCHIN 62G08,62G08,,,
+Faches Thumesnil,7662,Centre Médico Psychologique Zelda Fitzgerald,59G21,,,
+Fauquembergues,7925,CMP AIRE SUR LA LYS 62G07,62G07,8361,CMP SAINT-OMER 62I03,62I03
+Febvin Palfart,7926,CMP AIRE SUR LA LYS 62G07,62G07,8362,CMP SAINT-OMER 62I03,62I03
+Ferfay,7970,CMP LILLERS 62G09,62G09,8363,CMP SAINT-OMER 62I03,62I03
+Festubert,8039,CMP Louis Pergaud 62G12,62G12,8464,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Fiefs,7737,CMP GAUCHIN 62G08,62G08,,,
+Fillievres,7738,CMP GAUCHIN 62G08,62G08,,,
+Flechin,7927,CMP AIRE SUR LA LYS 62G07,62G07,8364,CMP SAINT-OMER 62I03,62I03
+Flers,7739,CMP GAUCHIN 62G08,62G08,,,
+Fletre,8092,CMP/CATTG Camille Claudel,59G06,8214,CMP Les mots bleus,59I02
+Fleurbaix,8040,CMP Louis Pergaud 62G12,62G12,8465,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Fleury,7740,CMP GAUCHIN 62G08,62G08,,,
+Floringhem,7741,CMP GAUCHIN 62G08,62G08,,,
+Fontaine L Etalon,7742,CMP GAUCHIN 62G08,62G08,,,
+Fontaine Les Boulans,7743,CMP GAUCHIN 62G08,62G08,,,
+Fontaine Les Hermans,7744,CMP GAUCHIN 62G08,62G08,,,
+Forest,203,CMP 59G11,,,,
+Forest sur Marque,,,,243,CMP 59I06 Villeneuve d'Ascq,59I06
+Fort Mardyck,8093,CMP/CATTG 59G04 Gravelines,59G04,8215,CMP Till L'Espiègle,59I01
+Fortel En Artois,7745,CMP GAUCHIN 62G08,62G08,,,
+Foufflin Ricametz,7746,CMP GAUCHIN 62G08,62G08,,,
+Fouquereuil,8002,CMP BETHUNE 62G10,62G10,8466,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Fouquieres Les Bethune,8003,CMP BETHUNE 62G10,62G10,8467,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Framecourt,7747,CMP GAUCHIN 62G08,62G08,,,
+Frelinghien,7590,Centre de Santé Mentale Erasme,59G07,8527,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Fresnicourt Le Dolmen,8023,CMP BRUAY LA BUISSIERE 62G11,62G11,8468,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Fresnoy,7748,CMP GAUCHIN 62G08,62G08,,,
+Fretin,7623,Centre Médico Psychologique Boby Lapointe,59G10,244,CMP 59I06 Villeneuve d'Ascq,59I06
+Frevent,7749,CMP GAUCHIN 62G08,62G08,,,
+Frevillers,7750,CMP GAUCHIN 62G08,62G08,,,
+Frevin Capelle,7751,CMP GAUCHIN 62G08,62G08,,,
+Fâches Thumesnil,,,,242,CMP 59I06 Villeneuve d'Ascq,59I06
+Galametz,7752,CMP GAUCHIN 62G08,62G08,,,
+Gauchin Legal,8024,CMP BRUAY LA BUISSIERE 62G11,62G11,8469,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Gauchin Verloingt,7753,CMP GAUCHIN 62G08,62G08,,,
+Genech,7624,Centre Médico Psychologique Boby Lapointe,59G10,245,CMP 59I06 Villeneuve d'Ascq,59I06
+Gennes Ivergny,7754,CMP GAUCHIN 62G08,62G08,,,
+Ghyvelde,8094,CMP/CATTG Vincent Van Gogh,59G01,8216,CMP Till L'Espiègle,59I01
+Givenchy Le Noble,7755,CMP GAUCHIN 62G08,62G08,,,
+Givenchy Les La Bassee,8041,CMP Louis Pergaud 62G12,62G12,8470,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Gobrieux,,,,239,CMP 59I06 Villeneuve d'Ascq,59I06
+Godewaersvelde,8095,CMP et CATTG d'Hazebrouck,59G05,8217,CMP Les mots bleus,59I02
+Gondecourt,7602,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Gonnehem,7971,CMP LILLERS 62G09,62G09,8365,CMP SAINT-OMER 62I03,62I03
+Gorgue ( La ),8096,CMP/CATTG Camille Claudel,59G06,8218,CMP Les mots bleus,59I02
+Gosnay,8025,CMP BRUAY LA BUISSIERE 62G11,62G11,8471,CMP SAINT-OMER 62I03,62I03
+Gouy En Ternois,7756,CMP GAUCHIN 62G08,62G08,,,
+Gouy Servins,8042,CMP Louis Pergaud 62G12,62G12,8472,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Grand Rullecourt,7757,CMP GAUCHIN 62G08,62G08,,,
+Grand-Fort-Philippe,8098,CMP/CATTG 59G04 Gravelines,59G04,8220,CMP Till L'Espiègle,59I01
+Grande Synthe,8097,CMP/CATTG 59G04 Gravelines,59G04,8219,CMP Till L'Espiègle,59I01
+Gravelines,8099,CMP/CATTG 59G04 Gravelines,59G04,8221,CMP Till L'Espiègle,59I01
+Grigny,7758,CMP GAUCHIN 62G08,62G08,,,
+Gruson,209,CMP 59G11,,246,CMP 59I06 Villeneuve d'Ascq,59I06
+Guarbecque,7972,CMP LILLERS 62G09,62G09,8366,CMP SAINT-OMER 62I03,62I03
+Guinecourt,7759,CMP GAUCHIN 62G08,62G08,,,
+Haillicourt,8026,CMP BRUAY LA BUISSIERE 62G11,62G11,8473,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Hallines,7928,CMP AIRE SUR LA LYS 62G07,62G07,8367,CMP SAINT-OMER 62I03,62I03
+Halluin,7647,Centre de Santé Mentale Trieste,59G18,8514,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Ham En Artois,7973,CMP LILLERS 62G09,62G09,8368,CMP SAINT-OMER 62I03,62I03
+Haravesnes,7760,CMP GAUCHIN 62G08,62G08,,,
+Hardifort,8100,CMP et CATTG d'Hazebrouck,59G05,8222,CMP Les mots bleus,59I02
+Haut Loquin,7879,CMP SAINT OMER,62G06,8369,CMP SAINT-OMER 62I03,62I03
+Hautecloque,7761,CMP GAUCHIN 62G08,62G08,,,
+Hauteville,7762,CMP GAUCHIN 62G08,62G08,,,
+Haverskerque,8101,CMP/CATTG Camille Claudel,59G06,8223,CMP Les mots bleus,59I02
+Hazebrouck,8102,CMP et CATTG d'Hazebrouck,59G05,8224,CMP Les mots bleus,59I02
+Helfaut,7929,CMP AIRE SUR LA LYS 62G07,62G07,8370,CMP SAINT-OMER 62I03,62I03
+Hellemmes,7663,Centre Médico Psychologique Zelda Fitzgerald,59G21,247,CMP 59I06 Villeneuve d'Ascq,59I06
+Hem,216,CMP 59G13 Camille Claudel,59G13,276,CMP 59I07 Roubaix-Ouest,59I07
+Herbelles,7930,CMP AIRE SUR LA LYS 62G07,62G07,8371,CMP SAINT-OMER 62I03,62I03
+Hericourt,7763,CMP GAUCHIN 62G08,62G08,,,
+Herlin Le Sec,7764,CMP GAUCHIN 62G08,62G08,,,
+Herlincourt,7765,CMP GAUCHIN 62G08,62G08,,,
+Hermaville,7766,CMP GAUCHIN 62G08,62G08,,,
+Hermin,8027,CMP BRUAY LA BUISSIERE 62G11,62G11,8474,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Hernicourt,7767,CMP GAUCHIN 62G08,62G08,,,
+Herrin,7603,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Hersin Coupigny,8043,CMP Louis Pergaud 62G12,62G12,8475,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Herzeele,8103,CMP/CATTG Vincent Van Gogh,59G01,8225,CMP Till L'Espiègle,59I01
+Hesdigneul Les Bethune,8028,CMP BRUAY LA BUISSIERE 62G11,62G11,8476,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Hestrus,7768,CMP GAUCHIN 62G08,62G08,,,
+Heuchin,7769,CMP GAUCHIN 62G08,62G08,,,
+Heuringhem,7931,CMP AIRE SUR LA LYS 62G07,62G07,8372,CMP SAINT-OMER 62I03,62I03
+Hinges,8004,CMP BETHUNE 62G10,62G10,8477,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Holque,8104,CMP/CATTG 59G04 Gravelines,59G04,8226,CMP Till L'Espiègle,59I01
+Hondeghem,8105,CMP et CATTG d'Hazebrouck,59G05,8227,CMP Les mots bleus,59I02
+Hondschoote,8106,CMP/CATTG Vincent Van Gogh,59G01,8228,CMP Till L'Espiègle,59I01
+Houchin,8005,CMP BETHUNE 62G10,62G10,8478,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Houdain,8029,CMP BRUAY LA BUISSIERE 62G11,62G11,8479,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Houlle,7880,CMP SAINT OMER,62G06,8373,CMP SAINT-OMER 62I03,62I03
+Houplin Ancoisne,7604,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Houplines,7591,Centre de Santé Mentale Erasme,59G07,8528,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Houtkerque,8107,CMP et CATTG d'Hazebrouck,59G05,8229,CMP Les mots bleus,59I02
+Houvin Houvigneul,7770,CMP GAUCHIN 62G08,62G08,,,
+Hoymille,8108,CMP/CATTG Monseigneur Marquis 59G02,59G02,8230,CMP Till L'Espiègle,59I01
+Huclier,7771,CMP GAUCHIN 62G08,62G08,,,
+Humeroeuille,7772,CMP GAUCHIN 62G08,62G08,,,
+Humieres,7773,CMP GAUCHIN 62G08,62G08,,,
+Incourt,7774,CMP GAUCHIN 62G08,62G08,,,
+Inghem,7932,CMP AIRE SUR LA LYS 62G07,62G07,8374,CMP SAINT-OMER 62I03,62I03
+Isbergues,7974,CMP LILLERS 62G09,62G09,8375,CMP SAINT-OMER 62I03,62I03
+Ivergny,7775,CMP GAUCHIN 62G08,62G08,,,
+Izel Les Hameaux,7776,CMP GAUCHIN 62G08,62G08,,,
+Journy,7881,CMP SAINT OMER,62G06,8376,CMP SAINT-OMER 62I03,62I03
+Killem,8109,CMP/CATTG Vincent Van Gogh,59G01,8231,CMP Till L'Espiègle,59I01
+La Chapelle d'Armentières,7592,Centre de Santé Mentale Erasme,59G07,8529,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+La Comte,7777,CMP GAUCHIN 62G08,62G08,,,
+La Couture,8006,CMP BETHUNE 62G10,62G10,8480,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+La Madeleine,7653,Les Caps,59G19,248,CMP 59I06 Villeneuve d'Ascq,59I06
+La Neuville,7625,Centre Médico Psychologique Boby Lapointe,59G10,249,CMP 59I06 Villeneuve d'Ascq,59I06
+La Thieuloye,7778,CMP GAUCHIN 62G08,62G08,,,
+Labeuvriere,8007,CMP BETHUNE 62G10,62G10,8481,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Labourse,8044,CMP Louis Pergaud 62G12,62G12,8482,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Laires,7933,CMP AIRE SUR LA LYS 62G07,62G07,8377,CMP SAINT-OMER 62I03,62I03
+Lambersart,7657,CMP de l'Hippodrome,,224,CMP 59I04 Lomme,59I04
+Lambres,7975,CMP LILLERS 62G09,62G09,8378,CMP SAINT-OMER 62I03,62I03
+Lannoy,215,CMP 59G13 Camille Claudel,59G13,277,CMP 59I07 Roubaix-Ouest,59I07
+Lapugnoy,8008,CMP BETHUNE 62G10,62G10,8483,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Lattre Saint Quentin,7779,CMP GAUCHIN 62G08,62G08,,,
+Laventie,8045,CMP Louis Pergaud 62G12,62G12,8484,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Le Doulieu,8110,CMP/CATTG Camille Claudel,59G06,8232,CMP Les mots bleus,59I02
+Le Parcq,7780,CMP GAUCHIN 62G08,62G08,,,
+Le Ponchel,7781,CMP GAUCHIN 62G08,62G08,,,
+Le Quesnoy En Artois,7782,CMP GAUCHIN 62G08,62G08,,,
+Le Souich,7783,CMP GAUCHIN 62G08,62G08,,,
+Lederzeele,8111,CMP/CATTG 59G04 Gravelines,59G04,8233,CMP Till L'Espiègle,59I01
+Ledinghem,7882,CMP SAINT OMER,62G06,8379,CMP SAINT-OMER 62I03,62I03
+Ledringhem,8112,CMP / CATTG L’Arlequin,59G03,8234,CMP Till L'Espiègle,59I01
+Leers,212,CMP 59G15 Séraphine Louis,59G15,278,CMP 59I07 Roubaix-Ouest,59I07
+Leffrinckoucke,8113,CMP/CATTG Vincent Van Gogh,59G01,8235,CMP Till L'Espiègle,59I01
+Lespesses,7976,CMP LILLERS 62G09,62G09,8380,CMP SAINT-OMER 62I03,62I03
+Lesquin,7664,Centre Médico Psychologique Zelda Fitzgerald,59G21,250,CMP 59I06 Villeneuve d'Ascq,59I06
+Lestrem,8009,CMP BETHUNE 62G10,62G10,8485,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Leulinghem,7883,CMP SAINT OMER,62G06,8381,CMP SAINT-OMER 62I03,62I03
+Lezennes,7665,Centre Médico Psychologique Zelda Fitzgerald,59G21,251,CMP 59I06 Villeneuve d'Ascq,59I06
+Liencourt,7784,CMP GAUCHIN 62G08,62G08,,,
+Lieres,7977,CMP LILLERS 62G09,62G09,8382,CMP SAINT-OMER 62I03,62I03
+Liettres,7978,CMP LILLERS 62G09,62G09,8383,CMP SAINT-OMER 62I03,62I03
+Lignereuil,7785,CMP GAUCHIN 62G08,62G08,,,
+Ligny Les Aire,7979,CMP LILLERS 62G09,62G09,8384,CMP SAINT-OMER 62I03,62I03
+Ligny Saint Flochel,7786,CMP GAUCHIN 62G08,62G08,,,
+Ligny Sur Canche,7787,CMP GAUCHIN 62G08,62G08,,,
+Lille,219,,,221,,
+Lillers,7980,CMP LILLERS 62G09,62G09,8385,CMP SAINT-OMER 62I03,62I03
+Linghem,7981,CMP LILLERS 62G09,62G09,8386,CMP SAINT-OMER 62I03,62I03
+Linselles,7648,Centre de Santé Mentale Trieste,59G18,8537,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Linzeux,7788,CMP GAUCHIN 62G08,62G08,,,
+Lisbourg,7789,CMP GAUCHIN 62G08,62G08,,,
+Locon,8010,CMP BETHUNE 62G10,62G10,8486,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Lomme,7658,CMP de l'Hippodrome,,223,CMP 59I04 Lomme,59I04
+Lompret,7659,CMP de l'Hippodrome,,225,CMP 59I04 Lomme,59I04
+Longuenesse,7884,CMP SAINT OMER,62G06,8387,CMP SAINT-OMER 62I03,62I03
+Looberghe,8114,CMP/CATTG 59G04 Gravelines,59G04,8236,CMP Till L'Espiègle,59I01
+Loon Plage,8115,CMP/CATTG 59G04 Gravelines,59G04,8237,CMP Till L'Espiègle,59I01
+Lorgies,8046,CMP Louis Pergaud 62G12,62G12,8487,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Louvil,7626,Centre Médico Psychologique Boby Lapointe,59G10,252,CMP 59I06 Villeneuve d'Ascq,59I06
+Lozinghem,7982,CMP LILLERS 62G09,62G09,8388,CMP SAINT-OMER 62I03,62I03
+Lumbres,7885,CMP SAINT OMER,62G06,8389,CMP SAINT-OMER 62I03,62I03
+Lynde,8116,CMP et CATTG d'Hazebrouck,59G05,8238,CMP Les mots bleus,59I02
+Lys lez Lannoy,214,CMP 59G13 Camille Claudel,59G13,279,CMP 59I07 Roubaix-Ouest,59I07
+Magnicourt En Comte,7790,CMP GAUCHIN 62G08,62G08,,,
+Magnicourt Sur Canche,7791,CMP GAUCHIN 62G08,62G08,,,
+Maisnil,7792,CMP GAUCHIN 62G08,62G08,,,
+Maisnil Les Ruitz,8030,CMP BRUAY LA BUISSIERE 62G11,62G11,8488,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Maisoncelle,7793,CMP GAUCHIN 62G08,62G08,,,
+Maizieres,7794,CMP GAUCHIN 62G08,62G08,,,
+Malo Les Bains,8117,CMP/CATTG Vincent Van Gogh,59G01,8239,CMP Till L'Espiègle,59I01
+Malo Terminus,8118,CMP/CATTG Vincent Van Gogh,59G01,8240,CMP Till L'Espiègle,59I01
+Mametz,7934,CMP AIRE SUR LA LYS 62G07,62G07,8390,CMP SAINT-OMER 62I03,62I03
+Manin,7795,CMP GAUCHIN 62G08,62G08,,,
+Marcq en Baroeul,7654,Les Caps,59G19,253,CMP 59I06 Villeneuve d'Ascq,59I06
+Mardyck,8119,CMP/CATTG 59G04 Gravelines,59G04,8241,CMP Till L'Espiègle,59I01
+Marest,7796,CMP GAUCHIN 62G08,62G08,,,
+Marles Les Mines,8011,CMP BETHUNE 62G10,62G10,8489,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Marquay,7797,CMP GAUCHIN 62G08,62G08,,,
+Marquette lez Lille,7655,Les Caps,59G19,254,CMP 59I06 Villeneuve d'Ascq,59I06
+Mazinghem,7983,CMP LILLERS 62G09,62G09,8391,CMP SAINT-OMER 62I03,62I03
+Mentque Nortbecourt,7886,CMP SAINT OMER,62G06,8392,CMP SAINT-OMER 62I03,62I03
+Merck Saint Lievin,7935,CMP AIRE SUR LA LYS 62G07,62G07,8393,CMP SAINT-OMER 62I03,62I03
+Merckeghem,8120,CMP/CATTG 59G04 Gravelines,59G04,8242,CMP Till L'Espiègle,59I01
+Merris,8121,CMP/CATTG Camille Claudel,59G06,8243,CMP Les mots bleus,59I02
+Merville,8122,CMP/CATTG Camille Claudel,59G06,8244,CMP Les mots bleus,59I02
+Meteren,8123,CMP/CATTG Camille Claudel,59G06,8245,CMP Les mots bleus,59I02
+Millam,8124,CMP/CATTG 59G04 Gravelines,59G04,8246,CMP Till L'Espiègle,59I01
+Mingoval,7798,CMP GAUCHIN 62G08,62G08,,,
+Moeres ( Les ),8125,CMP/CATTG Vincent Van Gogh,59G01,8247,CMP Till L'Espiègle,59I01
+Molinghem,7984,CMP LILLERS 62G09,62G09,,,
+Moncheaux,7628,Centre Médico Psychologique Boby Lapointe,59G10,256,CMP 59I06 Villeneuve d'Ascq,59I06
+Moncheaux Les Frevent,7799,CMP GAUCHIN 62G08,62G08,,,
+Monchel Sur Canche,7800,CMP GAUCHIN 62G08,62G08,,,
+Monchy Breton,7801,CMP GAUCHIN 62G08,62G08,,,
+Monchy Cayeux,7802,CMP GAUCHIN 62G08,62G08,,,
+Mons en Baroeul,7666,Centre Médico Psychologique Zelda Fitzgerald,59G21,257,CMP 59I06 Villeneuve d'Ascq,59I06
+Mons en Pévèle,7629,Centre Médico Psychologique Boby Lapointe,59G10,258,CMP 59I06 Villeneuve d'Ascq,59I06
+Mont Bernanchon,7985,CMP LILLERS 62G09,62G09,8394,CMP SAINT-OMER 62I03,62I03
+Monts En Ternois,7803,CMP GAUCHIN 62G08,62G08,,,
+Morbecque,8126,CMP et CATTG d'Hazebrouck,59G05,8248,CMP Les mots bleus,59I02
+Moringhem,7887,CMP SAINT OMER,62G06,8395,CMP SAINT-OMER 62I03,62I03
+Mouchin,7630,Centre Médico Psychologique Boby Lapointe,59G10,259,CMP 59I06 Villeneuve d'Ascq,59I06
+Moulle,7888,CMP SAINT OMER,62G06,8396,CMP SAINT-OMER 62I03,62I03
+Mouvaux,7640,Dispositif d'Accueil et de Crise (DAC),59G16,8542,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Muncq Nieurlet,7889,CMP SAINT OMER,62G06,8397,CMP SAINT-OMER 62I03,62I03
+Mérignies,7627,Centre Médico Psychologique Boby Lapointe,59G10,255,CMP 59I06 Villeneuve d'Ascq,59I06
+Nedon,7804,CMP GAUCHIN 62G08,62G08,,,
+Nedonchel,7805,CMP GAUCHIN 62G08,62G08,,,
+Neuf-Berquin,8127,CMP/CATTG Camille Claudel,59G06,8249,CMP Les mots bleus,59I02
+Neulette,7806,CMP GAUCHIN 62G08,62G08,,,
+Neuve Chapelle,8047,CMP Louis Pergaud 62G12,62G12,8490,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Neuville Au Cornet,7807,CMP GAUCHIN 62G08,62G08,,,
+Neuville en Ferrain,7641,Dispositif d'Accueil et de Crise (DAC),59G16,8541,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Nielles Les Blequin,7890,CMP SAINT OMER,62G06,8398,CMP SAINT-OMER 62I03,62I03
+Nieppe,7593,Centre de Santé Mentale Erasme,59G07,8530,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Nieurlet,8128,CMP/CATTG 59G04 Gravelines,59G04,8250,CMP Till L'Espiègle,59I01
+Noeux Les Auxi,7808,CMP GAUCHIN 62G08,62G08,,,
+Noeux Les Mines,8048,CMP Louis Pergaud 62G12,62G12,8491,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Noordpeene,8129,CMP et CATTG d'Hazebrouck,59G05,8251,CMP Les mots bleus,59I02
+Nordausques,7891,CMP SAINT OMER,62G06,8399,CMP SAINT-OMER 62I03,62I03
+Norrent Fontes,7986,CMP LILLERS 62G09,62G09,8400,CMP SAINT-OMER 62I03,62I03
+Nort Leulinghem,7892,CMP SAINT OMER,62G06,8401,CMP SAINT-OMER 62I03,62I03
+Noyelle Vion,7809,CMP GAUCHIN 62G08,62G08,,,
+Noyelles Les Humieres,7810,CMP GAUCHIN 62G08,62G08,,,
+Noyelles Les Vermelles,8049,CMP Louis Pergaud 62G12,62G12,8492,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Noyelles lès Seclin,7605,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Noyellette,7811,CMP GAUCHIN 62G08,62G08,,,
+Nuncq Hautecote,7812,CMP GAUCHIN 62G08,62G08,,,
+Oblinghem,8012,CMP BETHUNE 62G10,62G10,8493,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Ochtezeele,8130,CMP et CATTG d'Hazebrouck,59G05,8252,CMP Les mots bleus,59I02
+Oeuf En Ternois,7813,CMP GAUCHIN 62G08,62G08,,,
+Oost-Cappel,8131,CMP/CATTG Vincent Van Gogh,59G01,8253,CMP Till L'Espiègle,59I01
+Ostreville,7814,CMP GAUCHIN 62G08,62G08,,,
+Ostricourt,7631,Centre Médico Psychologique Boby Lapointe,59G10,260,CMP 59I06 Villeneuve d'Ascq,59I06
+Oudezeele,8132,CMP et CATTG d'Hazebrouck,59G05,8254,CMP Les mots bleus,59I02
+Ourton,8031,CMP BRUAY LA BUISSIERE 62G11,62G11,8494,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Ouve Wirquin,7936,CMP AIRE SUR LA LYS 62G07,62G07,8402,CMP SAINT-OMER 62I03,62I03
+Oxelaere,8133,CMP et CATTG d'Hazebrouck,59G05,8255,CMP Les mots bleus,59I02
+Penin,7815,CMP GAUCHIN 62G08,62G08,,,
+Pernes,7816,CMP GAUCHIN 62G08,62G08,,,
+Petit-Fort-Philippe,8135,CMP/CATTG 59G04 Gravelines,59G04,8257,CMP Till L'Espiègle,59I01
+Petite Synthe,8134,CMP/CATTG Monseigneur Marquis 59G02,59G02,8256,CMP Till L'Espiègle,59I01
+Phalempin,7606,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Pierremont,7817,CMP GAUCHIN 62G08,62G08,,,
+Pihem,7937,CMP AIRE SUR LA LYS 62G07,62G07,8403,CMP SAINT-OMER 62I03,62I03
+Pitgam,8136,CMP / CATTG L’Arlequin,59G03,8258,CMP Till L'Espiègle,59I01
+Pont à Marcq,7633,Centre Médico Psychologique Boby Lapointe,59G10,262,CMP 59I06 Villeneuve d'Ascq,59I06
+Pradelles,8137,CMP et CATTG d'Hazebrouck,59G05,8259,CMP Les mots bleus,59I02
+Predefin,7818,CMP GAUCHIN 62G08,62G08,,,
+Premesques,,,,8532,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Pressy,7819,CMP GAUCHIN 62G08,62G08,,,
+Provin,7607,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Prémesques,7595,Centre de Santé Mentale Erasme,59G07,,,
+Pérenchies,7594,Centre de Santé Mentale Erasme,59G07,8531,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Péronne en Mélantois,7632,Centre Médico Psychologique Boby Lapointe,59G10,261,CMP 59I06 Villeneuve d'Ascq,59I06
+Quaedypre,8138,CMP / CATTG L’Arlequin,59G03,8260,CMP Till L'Espiègle,59I01
+Quelmes,7893,CMP SAINT OMER,62G06,8404,CMP SAINT-OMER 62I03,62I03
+Quercamps,7894,CMP SAINT OMER,62G06,8405,CMP SAINT-OMER 62I03,62I03
+Quernes,7987,CMP LILLERS 62G09,62G09,8406,CMP SAINT-OMER 62I03,62I03
+Quesnoy sur Deûle,7649,Centre de Santé Mentale Trieste,59G18,8538,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Quiestede,7938,CMP AIRE SUR LA LYS 62G07,62G07,8407,CMP SAINT-OMER 62I03,62I03
+Quoeux Haut Mainil,7820,CMP GAUCHIN 62G08,62G08,,,
+Racquinghem,7939,CMP AIRE SUR LA LYS 62G07,62G07,8408,CMP SAINT-OMER 62I03,62I03
+Ramecourt,7821,CMP GAUCHIN 62G08,62G08,,,
+Rebecques,,,,8510,CMP SAINT-OMER 62I03,62I03
+Rebergues,7895,CMP SAINT OMER,62G06,8409,CMP SAINT-OMER 62I03,62I03
+Rebreuve Ranchicourt,8032,CMP BRUAY LA BUISSIERE 62G11,62G11,8495,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Rebreuve Sur Canche,7822,CMP GAUCHIN 62G08,62G08,,,
+Rebreuviette,7823,CMP GAUCHIN 62G08,62G08,,,
+Reclinghem,7940,CMP AIRE SUR LA LYS 62G07,62G07,8410,CMP SAINT-OMER 62I03,62I03
+Recques Sur Hem,7896,CMP SAINT OMER,62G06,8411,CMP SAINT-OMER 62I03,62I03
+Rely,7988,CMP LILLERS 62G09,62G09,8412,CMP SAINT-OMER 62I03,62I03
+Remilly Wirquin,7941,CMP AIRE SUR LA LYS 62G07,62G07,8413,CMP SAINT-OMER 62I03,62I03
+Renescure,8139,CMP et CATTG d'Hazebrouck,59G05,8261,CMP Les mots bleus,59I02
+Renty,7942,CMP AIRE SUR LA LYS 62G07,62G07,8414,CMP SAINT-OMER 62I03,62I03
+Rexpoede,8140,CMP/CATTG Vincent Van Gogh,59G01,8262,CMP Till L'Espiègle,59I01
+Richebourg,8050,CMP Louis Pergaud 62G12,62G12,8496,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Robecq,7989,CMP LILLERS 62G09,62G09,8415,CMP SAINT-OMER 62I03,62I03
+Roellecourt,7824,CMP GAUCHIN 62G08,62G08,,,
+Rollancourt,7825,CMP GAUCHIN 62G08,62G08,,,
+Rombly,7990,CMP LILLERS 62G09,62G09,8416,CMP SAINT-OMER 62I03,62I03
+Ronchin,7667,Centre Médico Psychologique Zelda Fitzgerald,59G21,263,CMP 59I06 Villeneuve d'Ascq,59I06
+Roncq,7650,Centre de Santé Mentale Trieste,59G18,8539,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Roquetoire,7943,CMP AIRE SUR LA LYS 62G07,62G07,8417,CMP SAINT-OMER 62I03,62I03
+Rosendael,8141,CMP/CATTG Vincent Van Gogh,59G01,8263,CMP Till L'Espiègle,59I01
+Roubaix,220,,,222,,
+Rougefay,7826,CMP GAUCHIN 62G08,62G08,,,
+Rubrouck,8142,CMP et CATTG d'Hazebrouck,59G05,8264,CMP Les mots bleus,59I02
+Ruitz,8033,CMP BRUAY LA BUISSIERE 62G11,62G11,8497,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Ruminghem,7897,CMP SAINT OMER,62G06,8418,CMP SAINT-OMER 62I03,62I03
+Sachin,7827,CMP GAUCHIN 62G08,62G08,,,
+Sailly Labourse,8051,CMP Louis Pergaud 62G12,62G12,8498,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Sailly Sur La Lys,8052,CMP Louis Pergaud 62G12,62G12,8499,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Sailly lez Lannoy,218,CMP 59G13 Camille Claudel,59G13,280,CMP 59I07 Roubaix-Ouest,59I07
+Sainghin en Mélantois,7634,Centre Médico Psychologique Boby Lapointe,59G10,264,CMP 59I06 Villeneuve d'Ascq,59I06
+Sains En Gohelle,8053,CMP Louis Pergaud 62G12,62G12,8500,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Sains Les Pernes,7828,CMP GAUCHIN 62G08,62G08,,,
+Saint Augustin,7945,CMP AIRE SUR LA LYS 62G07,62G07,,,
+Saint Floris,7991,CMP LILLERS 62G09,62G09,8423,CMP SAINT-OMER 62I03,62I03
+Saint Georges,7836,CMP GAUCHIN 62G08,62G08,,,
+Saint Georges Sur L'Aa,8151,CMP/CATTG 59G04 Gravelines,59G04,8273,CMP Till L'Espiègle,59I01
+Saint Hilaire Cottes,7992,CMP LILLERS 62G09,62G09,8424,CMP SAINT-OMER 62I03,62I03
+Saint Jans Cappel,8143,CMP/CATTG Camille Claudel,59G06,8265,CMP Les mots bleus,59I02
+Saint Martin D Hardinghem,7946,CMP AIRE SUR LA LYS 62G07,62G07,8425,CMP SAINT-OMER 62I03,62I03
+Saint Martin Lez Tatinghem,7901,CMP SAINT OMER,62G06,8426,CMP SAINT-OMER 62I03,62I03
+Saint Michel Sur Ternoise,7837,CMP GAUCHIN 62G08,62G08,,,
+Saint Momelin,8144,CMP/CATTG 59G04 Gravelines,59G04,8266,CMP Till L'Espiègle,59I01
+Saint Omer,7902,CMP SAINT OMER,62G06,8427,CMP SAINT-OMER 62I03,62I03
+Saint Pierrebrouck,8145,CMP/CATTG 59G04 Gravelines,59G04,8267,CMP Till L'Espiègle,59I01
+Saint Pol Sur Ternoise,7838,CMP GAUCHIN 62G08,62G08,,,
+Saint Sylvestre Cappel,8152,CMP et CATTG d'Hazebrouck,59G05,8274,CMP Les mots bleus,59I02
+Saint Venant,7993,CMP LILLERS 62G09,62G09,8428,CMP SAINT-OMER 62I03,62I03
+Saint-André,7660,CMP de l'Hippodrome,,,,
+Saint-André-lez-Lille,,,,227,CMP 59I04 Lomme,59I04
+Saint-Pol-Sur-Mer,8147,CMP / CATTG L’Arlequin,59G03,8269,CMP Till L'Espiègle,59I01
+Sainte Marie Cappel,8146,CMP et CATTG d'Hazebrouck,59G05,8268,CMP Les mots bleus,59I02
+Salperwick,7898,CMP SAINT OMER,62G06,8419,CMP SAINT-OMER 62I03,62I03
+Sars Le Bois,7829,CMP GAUCHIN 62G08,62G08,,,
+Saulty,7830,CMP GAUCHIN 62G08,62G08,,,
+Savy Berlette,7831,CMP GAUCHIN 62G08,62G08,,,
+Sec-Bois,8178,CMP/CATTG Camille Claudel,59G06,8300,CMP Les mots bleus,59I02
+Seclin,7608,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Seninghem,7899,CMP SAINT OMER,62G06,8420,CMP SAINT-OMER 62I03,62I03
+Sercus,8148,CMP et CATTG d'Hazebrouck,59G05,8270,CMP Les mots bleus,59I02
+Sericourt,7832,CMP GAUCHIN 62G08,62G08,,,
+Serques,7900,CMP SAINT OMER,62G06,8421,CMP SAINT-OMER 62I03,62I03
+Servins,8054,CMP Louis Pergaud 62G12,62G12,8501,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Setques,7944,CMP AIRE SUR LA LYS 62G07,62G07,8422,CMP SAINT-OMER 62I03,62I03
+Sibiville,7833,CMP GAUCHIN 62G08,62G08,,,
+Siracourt,7834,CMP GAUCHIN 62G08,62G08,,,
+Socx,8149,CMP / CATTG L’Arlequin,59G03,8271,CMP Till L'Espiègle,59I01
+Sombrin,7835,CMP GAUCHIN 62G08,62G08,,,
+Spycker,8150,CMP / CATTG L’Arlequin,59G03,8272,CMP Till L'Espiègle,59I01
+Staple,8153,CMP et CATTG d'Hazebrouck,59G05,8275,CMP Les mots bleus,59I02
+Steenbecque,8154,CMP et CATTG d'Hazebrouck,59G05,8276,CMP Les mots bleus,59I02
+Steene,8155,CMP / CATTG L’Arlequin,59G03,8277,CMP Till L'Espiègle,59I01
+Steenvoorde,8156,CMP et CATTG d'Hazebrouck,59G05,8278,CMP Les mots bleus,59I02
+Steenwerck,8157,CMP/CATTG Camille Claudel,59G06,8279,CMP Les mots bleus,59I02
+Strazeele,8158,CMP et CATTG d'Hazebrouck,59G05,8280,CMP Les mots bleus,59I02
+Surques,7903,CMP SAINT OMER,62G06,8429,CMP SAINT-OMER 62I03,62I03
+Sus Saint Leger,7839,CMP GAUCHIN 62G08,62G08,,,
+Tangry,7840,CMP GAUCHIN 62G08,62G08,,,
+Templemars,7609,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Templeuve,7635,Centre Médico Psychologique Boby Lapointe,59G10,265,CMP 59I06 Villeneuve d'Ascq,59I06
+Teneur,7841,CMP GAUCHIN 62G08,62G08,,,
+Terdeghem,8159,CMP et CATTG d'Hazebrouck,59G05,8281,CMP Les mots bleus,59I02
+Ternas,7842,CMP GAUCHIN 62G08,62G08,,,
+Teteghem,8160,CMP/CATTG Vincent Van Gogh,59G01,8282,CMP Till L'Espiègle,59I01
+Therouanne,7947,CMP AIRE SUR LA LYS 62G07,62G07,8430,CMP SAINT-OMER 62I03,62I03
+Thiembronne,7948,CMP AIRE SUR LA LYS 62G07,62G07,8431,CMP SAINT-OMER 62I03,62I03
+Thiennes,8161,CMP et CATTG d'Hazebrouck,59G05,8283,CMP Les mots bleus,59I02
+Thumeries,7636,Centre Médico Psychologique Boby Lapointe,59G10,266,CMP 59I06 Villeneuve d'Ascq,59I06
+Tilloy Les Hermaville,7843,CMP GAUCHIN 62G08,62G08,,,
+Tilly Capelle,7844,CMP GAUCHIN 62G08,62G08,,,
+Tilques,7904,CMP SAINT OMER,62G06,8432,CMP SAINT-OMER 62I03,62I03
+Tincques,7845,CMP GAUCHIN 62G08,62G08,,,
+Tollent,7846,CMP GAUCHIN 62G08,62G08,,,
+Toufflers,217,CMP 59G13 Camille Claudel,59G13,281,CMP 59I07 Roubaix-Ouest,59I07
+Tourcoing,7642,Dispositif d'Accueil et de Crise (DAC),59G16,8515,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Tourmignies,7637,Centre Médico Psychologique Boby Lapointe,59G10,267,CMP 59I06 Villeneuve d'Ascq,59I06
+Tournehem Sur La Hem,7905,CMP SAINT OMER,62G06,8433,CMP SAINT-OMER 62I03,62I03
+Tramecourt,7847,CMP GAUCHIN 62G08,62G08,,,
+Tressin,205,CMP 59G11,,268,CMP 59I06 Villeneuve d'Ascq,59I06
+Troisvaux,7848,CMP GAUCHIN 62G08,62G08,,,
+Uxem,8162,CMP/CATTG Vincent Van Gogh,59G01,8284,CMP Till L'Espiègle,59I01
+Vacquerie Le Boucq,7849,CMP GAUCHIN 62G08,62G08,,,
+Vacqueriette Erquieres,7850,CMP GAUCHIN 62G08,62G08,,,
+Valhuon,7851,CMP GAUCHIN 62G08,62G08,,,
+Vaudricourt,8013,CMP BETHUNE 62G10,62G10,8502,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Vaudringhem,7949,CMP AIRE SUR LA LYS 62G07,62G07,8434,CMP SAINT-OMER 62I03,62I03
+Vaulx,7852,CMP GAUCHIN 62G08,62G08,,,
+Vendeville,7610,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Vendin Les Bethune,8014,CMP BETHUNE 62G10,62G10,8503,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Verlinghem,7661,CMP de l'Hippodrome,,226,CMP 59I04 Lomme,59I04
+Verquigneul,8055,CMP Louis Pergaud 62G12,62G12,8504,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Verquin,8056,CMP Louis Pergaud 62G12,62G12,8505,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Vieil Hesdin,7853,CMP GAUCHIN 62G08,62G08,,,
+Vieille Chapelle,8015,CMP BETHUNE 62G10,62G10,8506,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Vieux Berquin,8163,CMP/CATTG Camille Claudel,59G06,8285,CMP Les mots bleus,59I02
+Villeneuve d'Ascq,202,CMP 59G11,,269,CMP 59I06 Villeneuve d'Ascq,59I06
+Villers Brulin,7854,CMP GAUCHIN 62G08,62G08,,,
+Villers Chatel,7855,CMP GAUCHIN 62G08,62G08,,,
+Villers L Hopital,7856,CMP GAUCHIN 62G08,62G08,,,
+Villers Sir Simon,7857,CMP GAUCHIN 62G08,62G08,,,
+Violaines,8057,CMP Louis Pergaud 62G12,62G12,8507,Centre de santé mentale L'Uni-Vers des Possibles - CMP S. Lebovici,62I04
+Volkerinchove,8164,CMP/CATTG 59G04 Gravelines,59G04,8286,CMP Till L'Espiègle,59I01
+Wahagnies,7638,Centre Médico Psychologique Boby Lapointe,59G10,270,CMP 59I06 Villeneuve d'Ascq,59I06
+Wail,7858,CMP GAUCHIN 62G08,62G08,,,
+Wallon Cappel,8165,CMP et CATTG d'Hazebrouck,59G05,8287,CMP Les mots bleus,59I02
+Wambrechies,7656,Les Caps,59G19,271,CMP 59I06 Villeneuve d'Ascq,59I06
+Wamin,7859,CMP GAUCHIN 62G08,62G08,,,
+Wannehain,7639,Centre Médico Psychologique Boby Lapointe,59G10,272,CMP 59I06 Villeneuve d'Ascq,59I06
+Wardrecques,7950,CMP AIRE SUR LA LYS 62G07,62G07,8435,CMP SAINT-OMER 62I03,62I03
+Warhem,8166,CMP/CATTG Vincent Van Gogh,59G01,8288,CMP Till L'Espiègle,59I01
+Warluzel,7860,CMP GAUCHIN 62G08,62G08,,,
+Warneton,7651,Centre de Santé Mentale Trieste,59G18,8533,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Wasquehal,211,CMP 59G14 Erasme,59G14,275,CMP 59I07 Roubaix-Ouest,59I07
+Watten,8167,CMP/CATTG 59G04 Gravelines,59G04,8289,CMP Till L'Espiègle,59I01
+Wattignies,7611,Centre de Santé Mentale et de Psychiatrie et CATTP 59G09,59G09,,,
+Wattrelos,213,CMP 59G15 Séraphine Louis,59G15,282,CMP 59I07 Roubaix-Ouest,59I07
+Wavrans Sur L Aa,7951,CMP AIRE SUR LA LYS 62G07,62G07,8436,CMP SAINT-OMER 62I03,62I03
+Wavrans Sur Ternoise,7861,CMP GAUCHIN 62G08,62G08,,,
+Wemaers Cappel,8168,CMP et CATTG d'Hazebrouck,59G05,8290,CMP Les mots bleus,59I02
+Wervicq Sud,,,,8540,Centre de Santé Mentale Armentières - CMP CATTP 0/16 ans Equipes Mobiles,59I03
+Werwicq Sud,7652,Centre de Santé Mentale Trieste,59G18,,,
+West Cappel,8169,CMP/CATTG Vincent Van Gogh,59G01,8291,CMP Till L'Espiègle,59I01
+Westrehem,7994,CMP LILLERS 62G09,62G09,8437,CMP SAINT-OMER 62I03,62I03
+Willeman,7862,CMP GAUCHIN 62G08,62G08,,,
+Willems,204,CMP 59G11,,273,CMP 59I06 Villeneuve d'Ascq,59I06
+Willencourt,7863,CMP GAUCHIN 62G08,62G08,,,
+Winnezeele,8170,CMP et CATTG d'Hazebrouck,59G05,8292,CMP Les mots bleus,59I02
+Wismes,7952,CMP AIRE SUR LA LYS 62G07,62G07,8438,CMP SAINT-OMER 62I03,62I03
+Wisques,7953,CMP AIRE SUR LA LYS 62G07,62G07,8439,CMP SAINT-OMER 62I03,62I03
+Witternesse,7995,CMP LILLERS 62G09,62G09,8440,CMP SAINT-OMER 62I03,62I03
+Wittes,7954,CMP AIRE SUR LA LYS 62G07,62G07,8441,CMP SAINT-OMER 62I03,62I03
+Wizernes,7955,CMP AIRE SUR LA LYS 62G07,62G07,8442,CMP SAINT-OMER 62I03,62I03
+Wormhout,8171,CMP / CATTG L’Arlequin,59G03,8293,CMP Till L'Espiègle,59I01
+Wulverdinghe,8172,CMP/CATTG 59G04 Gravelines,59G04,8294,CMP Till L'Espiègle,59I01
+Wylder,8173,CMP/CATTG Vincent Van Gogh,59G01,8295,CMP Till L'Espiègle,59I01
+Zeggers Cappel,8174,CMP / CATTG L’Arlequin,59G03,8296,CMP Till L'Espiègle,59I01
+Zermezeele,8175,CMP et CATTG d'Hazebrouck,59G05,8297,CMP Les mots bleus,59I02
+Zouafques,7906,CMP SAINT OMER,62G06,8443,CMP SAINT-OMER 62I03,62I03
+Zudausques,7907,CMP SAINT OMER,62G06,8444,CMP SAINT-OMER 62I03,62I03
+Zuydcoote,8176,CMP/CATTG Vincent Van Gogh,59G01,8298,CMP Till L'Espiègle,59I01
+Zuytpeene,8177,CMP et CATTG d'Hazebrouck,59G05,8299,CMP Les mots bleus,59I02

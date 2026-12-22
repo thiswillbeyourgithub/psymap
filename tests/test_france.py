@@ -14,11 +14,14 @@ adult sectors. They cite its PDF page, like the Oise ones.
 Written with Claude Code.
 """
 
+import csv
 import re
 
+from communes import normalize_name
 from datafile import merge_data
 from departments import DEPT_NAMES, sector_dept
 from dom_tables import TABLES as DOM_TABLES
+from paths import GHT_NPDC_TOWNS_FILE
 from pdf_sources import PDF_SOURCES
 from street_tables import STREET_SOURCES
 from transcribed_cmps import read_transcribed_cmps
@@ -379,6 +382,46 @@ def test_roubaix_streets(data: dict, france: dict) -> None:
     assert next(s for s in rows if s[-1] == 6625)[3:5] == ["59G13", "59I07"]
     assert next(s for s in rows if s[-1] == 6640)[3:5] == ["59G12", ""]
 
+
+# (INSEE, "a" or "c") whose sector in the GHT Psychiatrie NPDC tool differs
+# from the ANAP one: the child sector 59I07 the tool gives east of Roubaix
+# where the ANAP map has 59I13 (the contradiction of test_roubaix_streets),
+# Lesquin 59I06 against 59I05, Mouvaux sent to the crisis unit of 59G16 (not
+# a CMP), Calonne-Ricouart and Gosnay to the CMP of Saint-Omer 62I03, far
+# from the Béthune area of their ANAP sector 62I04.
+GHT_NPDC_TOWN_DIFFS = {
+    ("59299", "c"), ("59332", "c"), ("59339", "c"), ("59367", "c"), ("59522", "c"), ("59598", "c"), ("59650", "c"),
+    ("59343", "c"), ("59421", "a"), ("62194", "c"), ("62377", "c"),
+}
+
+
+def test_ght_npdc_towns_agree_with_anap(france: dict) -> None:
+    """The adult and child sectors of the towns of the GHT Psychiatrie NPDC
+    tool (data/towns-ght-npdc.csv, parser/fetch_lille_streets.py --towns)
+    are those of the ANAP map, or one of them for a town split between
+    several, but for GHT_NPDC_TOWN_DIFFS. The tool also lists hamlets and
+    former communes (Malo-les-Bains, Petite-Synthe), skipped, and leaves a
+    sector blank where its search fails."""
+    communes: dict[str, list[dict]] = {}
+    for c in france["communes"]:
+        if c["d"] in ("59", "62"):
+            for name in {normalize_name(n) for n in [c["name"], *c.get("alias", [])]}:
+                communes.setdefault(name, []).append(c)
+    checked, diffs = 0, set()
+    with GHT_NPDC_TOWNS_FILE.open(encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            match = communes.get(normalize_name(row["ville"]), [])
+            if len(match) != 1:
+                continue
+            c = match[0]
+            for age, k in (("adulte", "a"), ("enfant", "c")):
+                tool = set(row[f"secteur_{age}"].split())
+                anap = {p[k] for p in c["parts"] if p.get(k)} or ({c[k]} if c.get(k) else set())
+                if tool and anap:
+                    checked += 1
+                    if not tool & anap:
+                        diffs.add((c["insee"], k))
+    assert checked > 900 and diffs == GHT_NPDC_TOWN_DIFFS
 
 def test_toulouse_streets(data: dict, france: dict) -> None:
     """Toulouse has the street table of the CH Gérard Marchant tool instead

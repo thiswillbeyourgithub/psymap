@@ -57,6 +57,10 @@ LILLE_STREETS_FILE, ROUBAIX_STREETS_FILE : Path
     and child CMPs the GHT Psychiatrie Nord - Pas-de-Calais search tool
     gives for each (written by fetch_lille_streets.py, read by
     street_tables.py).
+GHT_NPDC_TOWNS_FILE : Path
+    Versioned table of the towns of the GHT Psychiatrie Nord - Pas-de-Calais
+    search tool with their adult and child CMPs (written by
+    fetch_lille_streets.py --towns).
 TARBES_STREETS_FILE : Path
     Versioned table of the streets of Tarbes with the pole the Hôpitaux de
     Lannemezan search field gives for each (written by
@@ -106,6 +110,7 @@ LEMANS_STREETS_FILE = ROOT / "data" / "streets-lemans.csv"
 ORLEANS_STREETS_FILE = ROOT / "data" / "streets-orleans.csv"
 LILLE_STREETS_FILE = ROOT / "data" / "streets-lille.csv"
 ROUBAIX_STREETS_FILE = ROOT / "data" / "streets-roubaix.csv"
+GHT_NPDC_TOWNS_FILE = ROOT / "data" / "towns-ght-npdc.csv"
 TARBES_STREETS_FILE = ROOT / "data" / "streets-tarbes.csv"
 MULHOUSE_STREETS_FILE = ROOT / "data" / "streets-mulhouse.csv"
 REIMS_STREETS_FILE = ROOT / "data" / "streets-reims.csv"
