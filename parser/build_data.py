@@ -1430,17 +1430,22 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
         Put the CMPs first, after those of the sources added before, and
         drop the structures they match, even at another number of the same
         street (the older copy of the same CMP);
-        by default a matched CMP is skipped and the others come last.
+        by default the others come last and a matched CMP stays where it
+        is, citing `key` and gaining its phones (a newer page confirming
+        a CMP of the older source).
 
     Examples
     --------
     >>> sectors = {"31G01": {"st": [{"n": "CMP Villa Albert", "a": "236 Route de Seysses, 31100 Toulouse", "p": []}]}}
-    >>> append_structures(sectors, [
-    ...     Cmp(code="31G01", name="CMP Villa Albert", address="236 Route de Seysses, 31100 Toulouse", phones=[], page=0),
-    ...     Cmp(code="31G01", name="CMP de Muret", address="95 Rue de Louge, 31600 Muret", phones=[], page=0),
-    ... ], key="sante-fr-cmp-adulte-muret-31g01")
+    >>> append_structures(sectors, [Cmp(code="31G01", name="CMP de Muret", address="95 Rue de Louge, 31600 Muret", phones=[], page=0)],
+    ...                   key="sante-fr-cmp-adulte-muret-31g01")
     >>> [(s["n"], s.get("g")) for s in sectors["31G01"]["st"]]
     [('CMP Villa Albert', None), ('CMP de Muret', 'sante-fr-cmp-adulte-muret-31g01')]
+    >>> sectors = {"31G07": {"st": [{"n": "CMP La Grave - CHU", "a": "Place Lange, 31000 Toulouse", "p": ["05 61 77 79 00"]}]}}
+    >>> append_structures(sectors, [Cmp(code="31G07", name="CMP La Grave", address="Pl lange, 31000 Toulouse",
+    ...                                 phones=["05 61 77 79 00", "05 61 77 78 33"], page=0)], key="sante-fr-z")
+    >>> sectors["31G07"]["st"]
+    [{'n': 'CMP La Grave - CHU', 'a': 'Place Lange, 31000 Toulouse', 'p': ['05 61 77 79 00', '05 61 77 78 33'], 'g': 'sante-fr-z'}]
     >>> sectors = {"92G01": {"st": [{"n": "HDJ", "a": "7 rue Clara Zetkin, 92230 GENNEVILLIERS", "p": []},
     ...                             {"n": "CMP - Gennevilliers", "a": "29 rue Jean Jaurès, 92230 GENNEVILLIERS", "p": []}]}}
     >>> append_structures(sectors, [
@@ -1463,6 +1468,10 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
             st[:] = kept[:i] + new + kept[i:]
         elif not same:
             st += new
+        elif key:
+            for s in same:
+                s["g"] = key
+                s["p"] = s["p"] + [p for p in cmp.phones if p not in s["p"]]
 
 
 def record_source(record: dict) -> str:
