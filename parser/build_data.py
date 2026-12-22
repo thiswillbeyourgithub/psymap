@@ -768,6 +768,10 @@ def get_pdf(*, label: str, path: Path, meta: dict[str, str], force: bool = False
     """
     if path.exists() and not force:
         logger.info(f"{label}: {path.name} already there")
+    elif meta.get("archive_pending"):
+        logger.warning(f"{label}: {path.name} missing, and its live page cannot give the pinned file back "
+                       "(pdf_sources archive_pending): kept without its copy until the Wayback capture is pinned")
+        return
     else:
         fetch_pdf(url=meta[pinned_copy(meta)], path=path)
     check_pdf(path=path, expected=meta["sha256"], label=label)
@@ -797,7 +801,7 @@ def ensure_pdfs() -> None:
     `download` fixes everything).
     """
     pdfs = required_pdfs()
-    missing = [label for label, (path, _) in pdfs.items() if not path.exists()]
+    missing = [label for label, (path, meta) in pdfs.items() if not path.exists() and not meta.get("archive_pending")]
     if missing and not env_flag("PSYMAP_DOWNLOAD_PDFS"):
         raise click.ClickException(
             f"missing PDFs for {', '.join(missing)} in {PDF_DIR}: run the `download` command "

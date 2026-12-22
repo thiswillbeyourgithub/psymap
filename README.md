@@ -214,7 +214,7 @@ Toute la base structurée tient en deux fichiers, ceux que lit l'application, mi
 - <https://psymap.olicorne.org/data.jsonl> (environ 1,7 Mio, 220 Kio compressé) : l'Île-de-France, l'Oise et l'Aisne ;
 - <https://psymap.olicorne.org/france.jsonl> (environ 6,4 Mio, 650 Kio compressé) : les autres départements de métropole, d'après la carte ANAP.
 
-Citez les sources : chaque fiche renvoie à une entrée de `guides`. Pour un PDF, c'est le lien `url` et la page dans le champ `page`, avec `archive`, une copie du même fichier sur la Wayback Machine. Pour la carte ANAP, `page` est un code INSEE à mettre à la place de `{}` dans le modèle de lien `link` ; pour la Base Adresse Nationale (`ban`), c'est l'identifiant de la voie.
+Citez les sources : chaque fiche renvoie à une entrée de `guides`. Pour un PDF, c'est le lien `url` et la page dans le champ `page`, avec `archive`, une copie du même fichier sur la Wayback Machine (absente pour une page web dont la capture est encore en attente). Pour la carte ANAP, `page` est un code INSEE à mettre à la place de `{}` dans le modèle de lien `link` ; pour la Base Adresse Nationale (`ban`), c'est l'identifiant de la voie.
 
 <details>
 <summary>Format</summary>

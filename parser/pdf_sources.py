@@ -64,8 +64,8 @@ being reviewed. Each one is parsed by its own module:
 - "epsm71-annuaire": transcribed_cmps.py (Saône-et-Loire, web page).
 - "chlaval-psychiatrie-adulte": transcribed_cmps.py (Mayenne, web page).
 - "ch-annecy-psychiatrie-adulte": transcribed_cmps.py (Haute-Savoie, web page).
-- "sante-fr-nimes-cmp-hoche-30g01": transcribed_cmps.py (Gard, web page).
-- "sante-fr-montpellier-psy-adulte-34g01": transcribed_cmps.py (Hérault, web page).
+- "sante-fr-*": transcribed_cmps.py (Santé.fr fiches of one CMP each, web pages;
+  keep_finess, append or first, see below).
 - "ch-drome-vivarais-consultations": transcribed_cmps.py (Drôme, web page).
 - "ch-mont-de-marsan-secteur-landes-sud": transcribed_cmps.py (Landes, web page, capture of a removed page).
 - "arseaa-cmp-31i03": transcribed_cmps.py (Haute-Garonne, web page).
@@ -78,128 +78,22 @@ being reviewed. Each one is parsed by its own module:
 - "ch-nevers-psychiatrie": transcribed_cmps.py (Nièvre, web page).
 - "ch-esquirol-consultations-mineurs": same (Haute-Vienne, a web page).
 - "ght-coeurgrandest-cmp-enfant": same (Meuse, a web page).
-- "sante-fr-lons-cmp-enfants-39i02", "sante-fr-saint-claude-cmp-enfants-39i02": transcribed_cmps.py (Jura, web pages).
 - "ars-paca-esper-guide-04": guide of the ARS PACA (PDF), adult CMPs of 04G01 and 04G02 and child units of 04I01 (CH de Digne).
 - "ch-ravenel-*": transcribed_cmps.py (Vosges, web pages of epsytera.fr).
 - "ahb-cmpea-*": same (Côtes-d'Armor, web pages).
 - "chsm-le-puy-ou-consulter": same (Haute-Loire, a web page).
-- "sante-fr-marseille-cmp-la-viste-13g15", "sante-fr-cherbourg-cattp-la-glacerie-50g01": transcribed_cmps.py (Bouches-du-Rhône, Manche, web pages).
-- "sante-fr-briancon-cmp-lescale", "sante-fr-briancon-cattp": transcribed_cmps.py (Hautes-Alpes, web pages).
 - "ch-laborit-secteur-4-chatellerault": transcribed_cmps.py (Vienne, web page).
-- "sante-fr-thiers-consultation-psychiatrie": transcribed_cmps.py (Puy-de-Dôme, web page).
-- "sante-fr-lunel-cmp-pagnol-34g03", "sante-fr-montpellier-cmp-pompignane-34g03": transcribed_cmps.py (Hérault, web pages).
-- "sante-fr-rioz-cmpa": transcribed_cmps.py (Haute-Saône, web page).
-- "sante-fr-montceau-cmp-adulte", "sante-fr-montceau-cmp-enfant": transcribed_cmps.py (Saône-et-Loire, web pages).
-- "sante-fr-petit-quevilly-cmp", "sante-fr-grand-quevilly-cattp-arcades": transcribed_cmps.py (Seine-Maritime, web pages).
-- "sante-fr-brioude-cmp-adultes", "sante-fr-brioude-cattp-adultes": transcribed_cmps.py (Haute-Loire, web pages).
-- "sante-fr-belfort-cmp-basquiat": transcribed_cmps.py (Territoire de Belfort, web page).
-- "sante-fr-montbeliard-cmpa": transcribed_cmps.py (Doubs, web page).
 - "ch-la-valette-repertoire": transcribed_cmps.py (Creuse).
 - "ch-niort-cmp-saint-maixent": transcribed_cmps.py (Deux-Sèvres, web page).
 - "chu-saint-etienne-psy-gier": transcribed_cmps.py (Loire, web page).
 - "unafam-herault-sectorisation": transcribed_cmps.py (Hérault, web page).
-- "sante-fr-carcassonne-cmp-adulte-11g03": transcribed_cmps.py (Aude, web page).
-- "sante-fr-carcassonne-cmp-adulte-11g02": transcribed_cmps.py (Aude, web page).
-- "sante-fr-marseille-cmp-lafon-13g02": transcribed_cmps.py (Bouches-du-Rhône, web page).
-- "sante-fr-marseille-cmp-michelet-13g06": transcribed_cmps.py (Bouches-du-Rhône, web page).
-- "sante-fr-vienne-cattp-38g14": transcribed_cmps.py (Isère, web page).
-- "sante-fr-saint-affrique-cmp-adultes-12g05": transcribed_cmps.py (Aveyron, web page, keep_finess).
-- "sante-fr-rodez-cmp-adolescents-12i01": transcribed_cmps.py (Aveyron, web page, keep_finess).
-- "sante-fr-marseille-cmp-pressense-13g11": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-marseille-cmp-marine-blanche-13g14": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-marseille-cmp-hugues-enfants-13i03": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-lodeve-cmp-adulte-34g04": transcribed_cmps.py (Hérault, web page, keep_finess).
-- "sante-fr-mende-cmp-enfants-48i01": transcribed_cmps.py (Lozère, web page, keep_finess).
-- "sante-fr-ceret-cmp-adulte-66g04": transcribed_cmps.py (Pyrénées-Orientales, web page, keep_finess).
-- "sante-fr-graulhet-consultations-adolescent-81i02": transcribed_cmps.py (Tarn, web page, keep_finess).
-- "sante-fr-moissac-cmp-adulte-82g03": transcribed_cmps.py (Tarn-et-Garonne, web page, keep_finess).
 - "epsm-aube-cmp-sud": transcribed_cmps.py (Aube, web page).
 - "epsm-aube-cattg-sud": transcribed_cmps.py (Aube, web page).
 - "dac24-cmp-adulte-perigueux": transcribed_cmps.py (Dordogne, web page).
-- "sante-fr-montbeliard-le-discus-cmp-ado": transcribed_cmps.py (Doubs, web page).
-- "sante-fr-saint-etienne-cattp-dupuytren-42g06": transcribed_cmps.py (Loire, web page).
-- "sante-fr-thiers-consultation-pedopsychiatrie": transcribed_cmps.py (Puy-de-Dôme, web page).
-- "sante-fr-thiers-hopital-de-jour": transcribed_cmps.py (Puy-de-Dôme, web page).
 - "ahb-cmpea-rostrenen": transcribed_cmps.py (Côtes-d'Armor, web page).
-- "sante-fr-montbeliard-cattp-hdj-blum": transcribed_cmps.py (Doubs, web page).
-- "sante-fr-bavilliers-cmp-enfants-90i01": transcribed_cmps.py (Territoire de Belfort, web page).
-- "sante-fr-bavilliers-hdj-enfants-90i01": transcribed_cmps.py (Territoire de Belfort, web page).
-- "sante-fr-montlucon-cmp-est-03g05": transcribed_cmps.py (Allier, web page, keep_finess).
-- "sante-fr-saint-flour-cmp-enfant-15i01": transcribed_cmps.py (Cantal, web page, keep_finess).
-- "sante-fr-boen-cmp-adultes-42g03": transcribed_cmps.py (Loire, web page, keep_finess).
-- "sante-fr-feurs-cmp-adultes-42g04": transcribed_cmps.py (Loire, web page, keep_finess).
-- "sante-fr-veauche-cmp-adultes-42g04": transcribed_cmps.py (Loire, web page, keep_finess).
-- "sante-fr-montauban-cmp-adulte-gambetta-82g01-82g02": transcribed_cmps.py (Tarn-et-Garonne, web page, keep_finess).
-- "sante-fr-caussade-cmp-adulte-82g02": transcribed_cmps.py (Tarn-et-Garonne, web page, keep_finess).
-- "sante-fr-monistrol-cattp-adultes-43g01": transcribed_cmps.py (Haute-Loire, web page, keep_finess).
-- "sante-fr-saint-jean-en-royans-antenne-26g02": transcribed_cmps.py (Drôme, web page, keep_finess).
 - "ch-laborit-secteur-1-poitiers-loudun": transcribed_cmps.py (Vienne, web page, keep_finess).
 - "ch-laborit-secteur-2-poitiers-civray": transcribed_cmps.py (Vienne, web page, keep_finess).
 - "ch-laborit-secteur-3-poitiers-montmorillon": transcribed_cmps.py (Vienne, web page, keep_finess).
-- "sante-fr-brioude-cmp-enfants-43i01": transcribed_cmps.py (Haute-Loire, web page, keep_finess).
-- "sante-fr-brioude-cattp-enfants-43i01": transcribed_cmps.py (Haute-Loire, web page, keep_finess).
-- "sante-fr-le-puy-cmp-enfants-43i01": transcribed_cmps.py (Haute-Loire, web page, keep_finess).
-- "sante-fr-romans-cattg-adulte-zola-26g02": transcribed_cmps.py (Drôme, web page, keep_finess).
-- "sante-fr-cmp-adultes-dompierre-sur-besbre-secteur-03g01": transcribed_cmps.py (Allier, web page, keep_finess).
-- "sante-fr-cmp-enfants-dompierre-sur-besbre-secteur-03i01": transcribed_cmps.py (Allier, web page, keep_finess).
-- "sante-fr-cmp-costanzo-06i05": transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).
-- "sante-fr-cmp-adultes-lavelanet-09g01": transcribed_cmps.py (Ariège, web page, keep_finess).
-- "sante-fr-cmp-foix-adultes-09g02": transcribed_cmps.py (Ariège, web page, keep_finess).
-- "sante-fr-cmp-adulte-limoux-11g01": transcribed_cmps.py (Aude, web page, keep_finess).
-- "sante-fr-cmp-adulte-lezignan-corbieres-11g04": transcribed_cmps.py (Aude, web page, keep_finess).
-- "sante-fr-cmp-infanto-juvenile-carcassonne-11i01": transcribed_cmps.py (Aude, web page, keep_finess).
-- "sante-fr-cmp-adulte-rodez-12g01": transcribed_cmps.py (Aveyron, web page, keep_finess).
-- "sante-fr-cmp-adulte-espalion-12g02": transcribed_cmps.py (Aveyron, web page, keep_finess).
-- "sante-fr-cmp-adulte-requista-12g03": transcribed_cmps.py (Aveyron, web page, keep_finess).
-- "sante-fr-cmp-adulte-capdenac-gare-12g04": transcribed_cmps.py (Aveyron, web page, keep_finess).
-- "sante-fr-cmp-infanto-juvenile-saint-affrique-12i02": transcribed_cmps.py (Aveyron, web page, keep_finess).
-- "sante-fr-cmp-michelet-rehabilitation-psychosociale-secteur-13g05-et-13g06-13g05": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-cmp-saint-marcel-secteur-13g07": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-cmp-saint-barnabe-secteur-13g08": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-consultation-psychiatrie-adulte-la-traversiere-montpellier-nord-est-34g07": transcribed_cmps.py (Hérault, web page).
-- "sante-fr-cmp-ch-ainay-03g07": transcribed_cmps.py (Allier, web page, keep_finess).
-- "sante-fr-cattg-03g07": transcribed_cmps.py (Allier, web page, keep_finess).
-- "sante-fr-cmp-lile-verte-secteur-13g10": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-cmp-belle-de-mai-secteur-13g12": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-cmp-villa-blanche-13g19": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-cmp-villa-melodie-13g21": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-cmp-pigonnet-13g22": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-cmp-trinquetaille-secteur-13g26-adultes-13g26": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-cmp-intersecteur-13i05-saint-louis-13i05": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-cmp-herouville-14g01-chu-caen-14g01": transcribed_cmps.py (Calvados, web page, keep_finess).
-- "sante-fr-caen-sud-14g03-cmp-y-guillou-psychiatrie-consultation-14g03": transcribed_cmps.py (Calvados, web page, keep_finess).
-- "sante-fr-vire-evrecy-14g04-cmp-evrecy-psychiatrie-consultation-14g04": transcribed_cmps.py (Calvados, web page, keep_finess).
-- "sante-fr-cote-fleurie-14g08-cmp-dives-sur-mer-psychiatrie-consultation-14g08": transcribed_cmps.py (Calvados, web page, keep_finess).
-- "sante-fr-caen-plaine-14g09-cmp-chemin-vert-psychiatrie-consultation-14g09": transcribed_cmps.py (Calvados, web page, keep_finess).
-- "sante-fr-cmpea-14i01-ch-bayeux-14i01": transcribed_cmps.py (Calvados, web page, keep_finess).
-- "sante-fr-cmp-adulte-lesneven-29g05": transcribed_cmps.py (Finistère, web page, keep_finess).
-- "sante-fr-cmp-adulte-saint-martin-des-champs-29g06": transcribed_cmps.py (Finistère, web page, keep_finess).
-- "sante-fr-cmp-adulte-huelgoat-29g07": transcribed_cmps.py (Finistère, web page, keep_finess).
-- "sante-fr-cmp-adulte-nimes-les-tilleus-30g02": transcribed_cmps.py (Gard, web page, keep_finess).
-- "sante-fr-cmp-adulte-auch-32g01": transcribed_cmps.py (Gers, web page, keep_finess).
-- "sante-fr-centre-medico-psychologique-cmp-sete-34g08": transcribed_cmps.py (Hérault, web page, keep_finess).
-- "sante-fr-cattp-pezenas-34g09": transcribed_cmps.py (Hérault, web page, keep_finess).
-- "sante-fr-cmp-adulte-saint-pons-de-thomieres-34g11": transcribed_cmps.py (Hérault, web page, keep_finess).
-- "sante-fr-cmp-enfants-lunel-34i01": transcribed_cmps.py (Hérault, web page, keep_finess).
-- "sante-fr-cmp-enfant-et-adolescent-gignac-34i02": transcribed_cmps.py (Hérault, web page, keep_finess).
-- "sante-fr-cattp-adultes-redon-secteur-35g11": transcribed_cmps.py (Ille-et-Vilaine, web page, keep_finess).
-- "sante-fr-cmp-adulte-la-tour-du-pin-pont-de-beauvoisin-passins-secteur-38g11": transcribed_cmps.py (Isère, web page, keep_finess).
-- "sante-fr-cmp-de-bourgoin-secteur-38g12": transcribed_cmps.py (Isère, web page, keep_finess).
-- "sante-fr-cmp-adultes-pont-de-cheruy-secteur-38g13": transcribed_cmps.py (Isère, web page, keep_finess).
-- "sante-fr-cmp-charvieu-secteur-38i06": transcribed_cmps.py (Isère, web page, keep_finess).
-- "sante-fr-cmp-consult-42g05": transcribed_cmps.py (Loire, web page, keep_finess).
-- "sante-fr-cmp-42g07": transcribed_cmps.py (Loire, web page, keep_finess).
-- "sante-fr-centre-medico-psychologique-cmp-les-iris-42i01": transcribed_cmps.py (Loire, web page, keep_finess).
-- "sante-fr-cmp-42i02": transcribed_cmps.py (Loire, web page, keep_finess).
-- "sante-fr-centre-medico-psychologique-du-loroux-bottereau-44i03": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
-- "sante-fr-psychiatrie-enfant-et-adolescent-cmp-chateaubriant-44i05": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
-- "sante-fr-cmp-geronto-psychiatrie-cahors-46g01": transcribed_cmps.py (Lot, web page, keep_finess).
-- "sante-fr-cmp-adulte-la-clairiere-marvejols-48g01": transcribed_cmps.py (Lozère, web page, keep_finess).
-- "sante-fr-le-puy-cattp-enfants-43i01": transcribed_cmps.py (Haute-Loire, web page, keep_finess).
-- "sante-fr-cmp-lessay-50g02-fbs-picauville-50g02": transcribed_cmps.py (Manche, web page, keep_finess).
-- "sante-fr-cmp-l-de-ferjol-50g05-fbs-manche-50g05": transcribed_cmps.py (Manche, web page, keep_finess).
-- "sante-fr-cmp-inters-50g06-07-ch-de-lestran-50g06": transcribed_cmps.py (Manche, web page, keep_finess).
-- "sante-fr-cmp-adulte-lannion-22g01": transcribed_cmps.py (Côtes-d'Armor, web page).
 - "ptsm-doubs-annuaire-2023": transcribed_cmps.py (Doubs, CHU consultation of 25G04, p. 76).
 - "vinatier-offre-de-soins-2023": transcribed_cmps.py (Rhône, adult CMPs of 69G01-G10 and G12, p. 6, keep_finess).
 - "ch-beziers-livret-consultations-2025": transcribed_cmps.py (Hérault, CMP Béziers of 34G12 and 34G14, p. 14).
@@ -229,7 +123,6 @@ being reviewed. Each one is parsed by its own module:
 - "gh-saintesangely-plaquette-secteur-4": transcribed_cmps.py (Charente-Maritime).
 - "gh-saintes-pedopsychiatrie": transcribed_cmps.py (Charente-Maritime).
 - "ch-ales-psychiatrie-adulte-2026", "ch-ales-psychiatrie-enfant-2026" (keep_finess): transcribed_cmps.py (Gard, web pages).
-- "sante-fr-cmp-consultation-hopital-du-petit-paris-06g01": transcribed_cmps.py (Alpes-Maritimes, web page).
 - "ch-cannes-pedopsychiatrie": transcribed_cmps.py (Alpes-Maritimes, web page).
 - "ch-antibes-cmp-antibes-adulte": transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).
 - "ch-antibes-cmp-vence-adulte": transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).
@@ -344,29 +237,22 @@ being reviewed. Each one is parsed by its own module:
 - "ch-dax-cmp-adultes-tyrosse": transcribed_cmps.py (Landes, web page).
 - "ch-dax-cmpea-tyrosse": transcribed_cmps.py (Landes, web page).
 - "unafam-gard-guide": transcribed_cmps.py (Gard, PDF guide).
-- "sante-fr-cmp-adulte-anduze-30g07": transcribed_cmps.py (Gard, web page).
-- "sante-fr-cmp-adulte-le-vigan": transcribed_cmps.py (Gard, web page).
 - "chu-nimes-psychiatrie-enfant": transcribed_cmps.py (Gard, web page).
 - "cigalieres-cmpea-le-bosquet": transcribed_cmps.py (Gard, web page).
 - "ars-pdl-annuaire-acteurs-49": transcribed_cmps.py (Maine-et-Loire, PDF guide).
-- "sante-fr-cmp-adultes-moulins-03g02": transcribed_cmps.py (Allier, web page).
 - "ch-moulins-yzeure-cmp-adulte-moulins": transcribed_cmps.py (Allier, web page).
 - "ch-moulins-yzeure-cmp-adulte-bourbon": transcribed_cmps.py (Allier, web page).
 - "ch-moulins-yzeure-cmp-adulte-saint-pourcain": transcribed_cmps.py (Allier, web page).
 - "ch-vichy-cmp-vichy-ouest": transcribed_cmps.py (Allier, web page).
 - "ch-vichy-cmp-vichy-est": transcribed_cmps.py (Allier, web page).
-- "sante-fr-cmp-adultes-camille-claudel-tarbes-65g01": transcribed_cmps.py (Hautes-Pyrénées, web page).
 - "ch-lannemezan-ppa1-tarbes-nord-bagneres-cmp": transcribed_cmps.py (Hautes-Pyrénées, web page).
 - "ch-lannemezan-ppa2-tarbes-sud-lourdes-cmp": transcribed_cmps.py (Hautes-Pyrénées, web page).
 - "ch-lannemezan-ppa3-lannemezan-saint-gaudens-cmp": transcribed_cmps.py (Hautes-Pyrénées, web page).
 - "ch-lannemezan-pedopsychiatrie-unites-exterieures": transcribed_cmps.py (Hautes-Pyrénées, web page).
-- "sante-fr-cmp-adultes-blois": transcribed_cmps.py (Loir-et-Cher, web page).
 - "ch-romorantin-cmp-adulte": transcribed_cmps.py (Loir-et-Cher, web page).
 - "ch-romorantin-cmp-adolescent": transcribed_cmps.py (Loir-et-Cher, web page).
 - "unafam-corse-lieux-de-soins-adultes": transcribed_cmps.py (Corse, web page).
 - "unafam-corse-lieux-de-soins-jeunes": transcribed_cmps.py (Corse, web page).
-- "sante-fr-cmp-nord-adultes-ajaccio": transcribed_cmps.py (Corse, web page).
-- "sante-fr-cmp-enfants-rundinella-ajaccio": transcribed_cmps.py (Corse, web page).
 - "institut-camille-miret-cmp": transcribed_cmps.py (Occitanie, web page).
 - "institut-camille-miret-psychiatrie-enfant": transcribed_cmps.py (Occitanie, web page).
 - "ght09-cmp-enfants-saint-girons": transcribed_cmps.py (Occitanie, web page).
@@ -375,12 +261,8 @@ being reviewed. Each one is parsed by its own module:
 - "ch-brive-cmp-adultes": transcribed_cmps.py (Corrèze, Indre, web page).
 - "mdph36-cmp-departemental-pivot-chateauroux": transcribed_cmps.py (Corrèze, Indre, web page).
 - "ch-chateauroux-le-blanc-psychiatrie-infanto-juvenile": transcribed_cmps.py (Corrèze, Indre, web page).
-- "sante-fr-cmp-intersectoriel-aurillac": transcribed_cmps.py (Cantal, web page).
 - "ch-aurillac-cmp-intersecteur": transcribed_cmps.py (Cantal, web page).
 - "ch-aurillac-psychiatrie-enfant-adolescent": transcribed_cmps.py (Cantal, web page).
-- "sante-fr-cmp-adulte-moulin-vent-perpignan-66g03": transcribed_cmps.py (Pyrénées-Orientales, web page, keep_finess).
-- "sante-fr-cmp-adultes-chambery-champagne-secteur-chambery-73g01": transcribed_cmps.py (Savoie, web page, keep_finess).
-- "sante-fr-cmp-infanto-juvenile-chassieu-69i05": transcribed_cmps.py (Rhône, web page, keep_finess).
 - "chai-pontcharra-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-dolto-saint-martin-d-heres": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-la-mure-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
@@ -397,9 +279,6 @@ being reviewed. Each one is parsed by its own module:
 - "chai-cmpea-tullins": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-cmpea-rives": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-cmpea-saint-laurent-du-pont": transcribed_cmps.py (Isère, web page, keep_finess).
-- "sante-fr-cmp-site-annecy-le-vieux-74g01": transcribed_cmps.py (Haute-Savoie, web page, keep_finess).
-- "sante-fr-cmp-infanto-juvenile-cantepau-81i01": transcribed_cmps.py (Tarn, web page, keep_finess).
-- "sante-fr-cmp-lurcy-levis-03g07": transcribed_cmps.py (Allier, web page, keep_finess).
 - "ch-perrens-cmpea", "ch-cadillac-cmpea": transcribed_cmps.py (Gironde, web pages, keep_finess).
 - "chai-crolles-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-saint-eynard-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
@@ -527,78 +406,14 @@ being reviewed. Each one is parsed by its own module:
 - "dac86-cmpea-martin-luther-king": transcribed_cmps.py (Vienne, web page, keep_finess).
 - "dac86-cmpea-pre-medard": transcribed_cmps.py (Vienne, web page, keep_finess).
 - "dac47-cmp-hdj-jardins-de-capel": transcribed_cmps.py (Lot-et-Garonne, web page, keep_finess).
-- "fhf-ch-st-nazaire-cattp-secteur-1": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
-- "fhf-ch-st-nazaire-cmp-secteur-2": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
-- "fhf-ch-st-nazaire-cattp-secteur-2": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
-- "fhf-ch-st-nazaire-cmp-secteur-3": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
-- "fhf-ch-st-nazaire-cattp-secteur-3": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
-- "fhf-ch-st-nazaire-cmp-enfants-pays-blanc": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
-- "fhf-ch-st-nazaire-cmp-enfants-pays-de-retz": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
-- "fhf-ch-st-nazaire-cmp-enfants-saint-nazaire": transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).
-- "fhf-ch-valvert-cmp-aubagne": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "fhf-ch-valvert-cmp-enfants-la-ciotat": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "fhf-ch-martigues-cmp-marignane": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "fhf-ch-martigues-cmp-martigues-ziem": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "fhf-ch-martigues-cmp-istres": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "fhf-ch-martigues-cmp-fos": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "fhf-ch-martigues-cmp-port-de-bouc": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "fhf-ch-martigues-cmp-port-saint-louis": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
+- "fhf-*": transcribed_cmps.py (fiches of the FHF annuaire des établissements, web pages, keep_finess).
 - "ghh-cmp-fecamp": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
 - "ght-caux-psychiatrie-adulte": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
 - "ght-caux-psychiatrie-enfant": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
 - "epsm-sarthe-cmp-oyon-le-mans", "epsm-sarthe-cmp-james-pradier-le-mans", "epsm-sarthe-cmp-helene-chaigneau-le-mans": transcribed_cmps.py (Sarthe, web pages, keep_finess).
-- "sante-fr-cmp-le-parc-secteur-13g16": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-cmp-infanto-juvenile-fleurance-32i01": transcribed_cmps.py (Gers, web page, keep_finess).
-- "sante-fr-cmp-adulte-muret-31g01": transcribed_cmps.py (Haute-Garonne, web page, append).
-- "sante-fr-cmp-adulte-carbonne-31g02": transcribed_cmps.py (Haute-Garonne, web page, append).
-- "sante-fr-cmp-adulte-nailloux-31g04": transcribed_cmps.py (Haute-Garonne, web page, append).
-- "sante-fr-cmp-adulte-colomiers-31g06": transcribed_cmps.py (Haute-Garonne, web page, append).
-- "sante-fr-cmp-adultes-jean-jaures-92g01": transcribed_cmps.py (Hauts-de-Seine, web page, first).
-- "sante-fr-cmp-adultes-la-croix-rouge-92g01": transcribed_cmps.py (Hauts-de-Seine, web page, first).
-- "sante-fr-cmp-adultes-jacinthe-92g02": transcribed_cmps.py (Hauts-de-Seine, web page, first).
-- "sante-fr-cmp-de-psychiarie-generale-jean-wier-92g09": transcribed_cmps.py (Hauts-de-Seine, web page, first).
-- "sante-fr-cmp-de-psychiatrie-generale-92g20": transcribed_cmps.py (Hauts-de-Seine, web page, first).
-- "sante-fr-cmp-enfants-et-adolesent-chaville-sevres-92i05": transcribed_cmps.py (Hauts-de-Seine, web page, first).
-- "sante-fr-cmp-61g03-ch-flers-61g03": transcribed_cmps.py (Orne, web page, keep_finess).
-- "sante-fr-cmp-mortagne-61g04-cpo-alencon-61g04": transcribed_cmps.py (Orne, web page, keep_finess).
-- "sante-fr-cmp-61i01-cpo-alencon-61i01": transcribed_cmps.py (Orne, web page, keep_finess).
-- "sante-fr-cmp-argentan-61i02-cpo-alencon-61i02": transcribed_cmps.py (Orne, web page, keep_finess).
-- "sante-fr-cmp-regain-secteur-13g18": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
-- "sante-fr-cmp-adultes-la-grave-31g07": transcribed_cmps.py (Haute-Garonne, web page, append).
-- "sante-fr-cmp-adulte-toulouse-31g02": transcribed_cmps.py (Haute-Garonne, web page, append).
-- "sante-fr-cmp-adulte-toulouse-31g03": transcribed_cmps.py (Haute-Garonne, web page, append).
-- "sante-fr-cmp-adulte-toulouse-31g04": transcribed_cmps.py (Haute-Garonne, web page, append).
-- "sante-fr-cmp-adulte-toulouse-31g05": transcribed_cmps.py (Haute-Garonne, web page, append).
-- "sante-fr-cmp-adulte-toulouse-31g06": transcribed_cmps.py (Haute-Garonne, web page, append).
-- "sante-fr-cmp-adulte-toulouse-31g08": transcribed_cmps.py (Haute-Garonne, web page, append).
-Fiche Santé.fr (ROR) du CMP adulte Villa Albert (secteur 31G01, CH Gérard Marchant), capturée en décembre 2026 : elle date le CMP du dépliant 2018.
-Fiche Santé.fr (ROR) du CMP adulte de Bégard (secteur 22G02, CH Bon Sauveur), capturée en septembre 2026 : elle date le CMP de la page 2020 du Bon Sauveur.
-Fiche Santé.fr (ROR) du CMP du secteur 94G12 (Ivry-sur-Seine), capturée en décembre 2026 : elle remplace la copie du guide Psycom 2018 de ce CMP.
-Fiche Santé.fr (ROR) du CMP adultes Paul Bert (secteur 73G01, CHS de la Savoie), capturée en décembre 2026.
-Fiches de l'annuaire des établissements de la FHF (CH de la Haute-Marne, mises à jour le 8 avril 2026) : CMP de Langres (52G01), Chaumont (52G02) et Saint-Dizier (52G03), secteur déduit de la commune ANAP.
-- "fhf-ch-haute-marne-alexis-juvet": transcribed_cmps.py (Haute-Marne, web page, keep_finess).
-- "fhf-ch-haute-marne-georges-heuyer": transcribed_cmps.py (Haute-Marne, web page, keep_finess).
-- "fhf-ch-haute-marne-la-recreation": transcribed_cmps.py (Haute-Marne, web page, keep_finess).
-- "fhf-ch-haute-marne-gabriel-pertat": transcribed_cmps.py (Haute-Marne, web page, keep_finess).
-- "fhf-ch-haute-marne-jehanne-madame": transcribed_cmps.py (Haute-Marne, web page, keep_finess).
-- "fhf-ch-bar-le-duc-cmp-cattp-adulte": transcribed_cmps.py (Meuse, web page, keep_finess).
-- "fhf-ch-bar-le-duc-cmp-adulte-saint-mihiel": transcribed_cmps.py (Meuse, web page, keep_finess).
-- "fhf-ch-briey-cmp-adultes-jarny": transcribed_cmps.py (Meurthe-et-Moselle, web page, keep_finess).
-- "fhf-ch-briey-cmp-infantile-longwy": transcribed_cmps.py (Meurthe-et-Moselle, web page, keep_finess).
-- "fhf-ch-morlaix-cmpi-29i03": transcribed_cmps.py (Finistère, web page, keep_finess).
-- "fhf-epsm-finistere-sud-camp-quimperle": transcribed_cmps.py (Finistère, web page, keep_finess).
-- "fhf-epsm-finistere-sud-consultations-scaer": transcribed_cmps.py (Finistère, web page, keep_finess).
-- "fhf-epsm-finistere-sud-hj-quimperle": transcribed_cmps.py (Finistère, web page, keep_finess).
-- "fhf-epsm-vendee-cmp-cattp-hdj-challans": transcribed_cmps.py (Vendée, web page, keep_finess).
-- "fhf-epsm-vendee-cmp-noirmoutier": transcribed_cmps.py (Vendée, web page, keep_finess).
-- "fhf-epsm-vendee-cmp-ile-d-yeu": transcribed_cmps.py (Vendée, web page, keep_finess).
-- "fhf-ch-belair-millepertuis-givet": transcribed_cmps.py (Ardennes, web page, keep_finess).
 - "esmpi-psychiatrie-adulte": transcribed_cmps.py (Isère, web page, keep_finess).
 - "esmpi-enfants-adolescents": transcribed_cmps.py (Isère, web page, keep_finess).
-Fiche Santé.fr (ROR) du CMP du secteur 92I04 (Rueil-Malmaison), capturée en décembre 2026 : elle remplace la copie du guide Psycom 2018 de ce CMP.
-- "fhf-chi-hc-cmp-morteau": transcribed_cmps.py (Doubs, web page, keep_finess).
 - "chu-tours-sectorisation-saint-pierre-des-corps": transcribed_cmps.py (Indre-et-Loire, web page).
-Fiches Santé.fr (ROR) de six CMP des secteurs 92G02, 92G03 et 92I01 (Asnières-sur-Seine, Clichy, Gennevilliers), capturées en décembre 2026 : chacune remplace la copie du guide Psycom 2018 de son CMP.
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -621,6 +436,14 @@ Santé.fr fiches of the Toulouse CMPs after the 2018 Marchant leaflet). One
 with "first": True puts its CMP first in a Psycom guide sector and drops
 the guide's copy of it, the other structures of the guide staying listed
 (the 92 and 94 guides of 2018).
+
+A web page Save Page Now could not capture yet (its rate limit, an outage)
+has "archive_pending": True and no "archive" nor "pinned": its "sha256" and
+local file are a direct download of the live page, its rows are checked
+against that file, and the app cites it without archived copy. The live
+page cannot give that file back, so a machine without it builds without it
+(build_data.get_pdf). Once captured, the entry gets its "archive" and
+"pinned", and the capture replaces the file and the hash.
 """
 
 from __future__ import annotations
@@ -9702,6 +9525,7 @@ def guide_entry(key: str) -> dict[str, str]:
     dict[str, str]
         E.g. ``{"name": "annuaire des CMP ...", "title": "...", "edition":
         "février 2025", "url": "https://www.f2rsmpsy.fr/fichs/32486.pdf",
-        "archive": "https://web.archive.org/web/20251226061000id_/https://..."}``.
+        "archive": "https://web.archive.org/web/20251226061000id_/https://..."}``,
+        without "archive" while it is pending ("archive_pending").
     """
-    return {k: PDF_SOURCES[key][k] for k in ("name", "title", "edition", "url", "archive")}
+    return {k: PDF_SOURCES[key][k] for k in ("name", "title", "edition", "url", "archive") if k in PDF_SOURCES[key]}

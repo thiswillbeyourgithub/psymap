@@ -29,9 +29,10 @@ PAGES = sorted({(key, c.page) for key, c in ROWS})
 
 def test_web_pages_are_pinned_to_their_capture() -> None:
     """A web page changes at every load: only its Wayback capture can be
-    checked. A PDF may be pinned to either copy."""
+    checked, or the local download of a page still "archive_pending". A PDF
+    may be pinned to either copy."""
     for key, page in PAGES:
-        assert page > 0 or PDF_SOURCES[key].get("pinned") == "archive", key
+        assert page > 0 or PDF_SOURCES[key].get("pinned") == "archive" or PDF_SOURCES[key].get("archive_pending"), key
 
 
 @pytest.mark.parametrize(("key", "page"), PAGES)

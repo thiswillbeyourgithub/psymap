@@ -414,9 +414,20 @@ def test_every_cited_source_has_an_archive() -> None:
     # pinned file ("id_" form, the raw PDF), in case the publisher removes
     # it. The GHU guide is exempt: its only snapshot is another file (see
     # ghu_parser.GHU_GUIDE).
+    # A page Save Page Now could not capture yet is "archive_pending" and
+    # has no archive (pdf_sources docstring) until its capture is pinned.
     for label, (_, meta) in build_data.required_pdfs().items():
+        if meta.get("archive_pending"):
+            assert "archive" not in meta and "pinned" not in meta, label
+            continue
         assert meta["archive"].startswith("https://web.archive.org/web/"), label
         assert meta["archive"].endswith("id_/" + meta["url"]), label
+
+
+def test_pending_archive_source_without_its_file_is_skipped(tmp_path, monkeypatch) -> None:
+    # Its live page cannot give the pinned file back: no download, no error.
+    monkeypatch.setattr(build_data, "fetch_pdf", lambda **kw: pytest.fail("fetched"))
+    build_data.get_pdf(label="p", path=tmp_path / "p.html", meta={"url": "u", "sha256": "0" * 64, "archive_pending": True})
 
 
 def test_source_status(tmp_path) -> None:
