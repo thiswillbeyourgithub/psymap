@@ -10437,6 +10437,51 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "0c7142af81d14e525b63a004f8e1df1a84a7db5bdbb39b63afffa1d2baae63d7",
         "file": "hcc-psychiatrie-adulte-2024.html",
     },
+    # Santé.fr (ROR) pages of the CHD La Candélie child CMPs (patients aged 0 or 2
+    # to 12) in Marmande, Villeneuve-sur-Lot, Fumel and Miramont-de-Guyenne. The pages
+    # give no sector code: they are attached to 47I02, the child sector of these four
+    # communes. The FINESS units stay listed after them (keep_finess), for the Réséda
+    # teen CMPs. First phone of each page.
+    "sante-fr-cmp-enfants-marmande-47i02": {
+        "name": "Fiche « CMP enfants Marmande Les Oyats » (47I02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants Marmande Les Oyats (47I02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/marmande/hdj-hopital-de-jour-cmpe-cattp-les-oyats-chd-la-candelie/cmp-centre-medico-psychologique-marmande",
+        "archive_pending": True,
+        "sha256": "5fe79efc66bc502d1a87fe12f7cda302d6f935c4701bf7beda3ee6a0f6e553c9",
+        "file": "sante-fr-cmp-enfants-marmande-47i02-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-enfants-villeneuve-sur-lot-47i02": {
+        "name": "Fiche « CMP enfants Villeneuve-sur-Lot L'Araucaria » (47I02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants Villeneuve-sur-Lot L'Araucaria (47I02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/villeneuve-sur-lot/hdj-hopital-de-jour-cmp-cattp-lauraucaria-chd-la-candelie/cmp-centre-medico-psychologiquevilleneuvelot",
+        "archive_pending": True,
+        "sha256": "a4a2e293fb058fa64fff6f577e96b8369936198ee5b37b99b9a6154fca14c435",
+        "file": "sante-fr-cmp-enfants-villeneuve-sur-lot-47i02-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-enfants-fumel-47i02": {
+        "name": "Fiche « CMP enfants Fumel Las Limousines » (47I02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants Fumel Las Limousines (47I02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/fumel/hdj-hopital-de-jour-cmp-cattp-fumel-chd-la-candelie/cmp-centre-medico-psychologique-las-limousines-fumel",
+        "archive_pending": True,
+        "sha256": "8d56c579acb3e9cbc3e06086b5095f4dd8ba77ae37857095b494ceb5e99ffe27",
+        "file": "sante-fr-cmp-enfants-fumel-47i02-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-enfants-miramont-47i02": {
+        "name": "Fiche « CMPI Miramont-de-Guyenne » (47I02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMPI Miramont-de-Guyenne (47I02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/miramont-de-guyenne/cmpe-soussial-chd-la-candelie/cmpi-centre-medico-psychologique-infantile-de-miramont",
+        "archive_pending": True,
+        "sha256": "82a7805f83670fd178bbebc4f1dd28c78f4b9e887bc0e2d608f8ee1ce10af77a",
+        "file": "sante-fr-cmp-enfants-miramont-47i02-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
