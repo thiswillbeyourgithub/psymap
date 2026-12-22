@@ -427,6 +427,7 @@ being reviewed. Each one is parsed by its own module:
 - "ghrmsa-cmp-enfants-3-11": transcribed_cmps.py (Haut-Rhin, web page, keep_finess).
 - "vinatier-structures-enfants-p1", "vinatier-structures-enfants-p2": transcribed_cmps.py (Rhône, web pages, keep_finess).
 - "ch-mayenne-livret-sante-mentale": transcribed_cmps.py (Mayenne, PDF).
+- "ch-haut-anjou-psychiatrie": transcribed_cmps.py (Mayenne, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -10234,6 +10235,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "c97e15c74db8e85645ed725129a9cd2e7f569be3b0f491f38caa4a3982e14386",
         "file": "ch-mayenne-livret-sante-mentale-2024.pdf",
+    },
+    # Mayenne, CH du Haut-Anjou, établissement désigné du 53G04. Sa page psychiatrie
+    # donne l'adresse de l'hôpital Saint-Julien et le téléphone du CMP, sans code ;
+    # Château-Gontier-sur-Mayenne est entière en 53G04 sur l'ANAP. Les autres CMP FINESS
+    # du secteur restent (keep_finess).
+    "ch-haut-anjou-psychiatrie": {
+        "name": "Page « Psychiatrie », site du CH du Haut-Anjou, décembre 2026",
+        "title": "CH du Haut-Anjou, psychiatrie",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-hautanjou.fr/specialite/psychiatrie/",
+        "archive_pending": True,
+        "sha256": "ec4c7d7501047712d4c1ebe4fcf369e847d8e7d172b9a51e9b9ba202b306df1d",
+        "file": "ch-haut-anjou-psychiatrie-2026.html",
+        "keep_finess": True,
     },
 }
 
