@@ -596,6 +596,7 @@ Fiches de l'annuaire des établissements de la FHF (CH de la Haute-Marne, mises 
 - "esmpi-psychiatrie-adulte": transcribed_cmps.py (Isère, web page, keep_finess).
 - "esmpi-enfants-adolescents": transcribed_cmps.py (Isère, web page, keep_finess).
 Fiche Santé.fr (ROR) du CMP du secteur 92I04 (Rueil-Malmaison), capturée en décembre 2026 : elle remplace la copie du guide Psycom 2018 de ce CMP.
+- "fhf-chi-hc-cmp-morteau": transcribed_cmps.py (Doubs, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9512,6 +9513,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "0546c48999fcf34585fffbf943752b1f9648dfbe839312df5e548d4b500dc706",
         "file": "sante-fr-cmp-92i04-2026.html",
         "first": True,
+    },
+    # FHF annuaire page (updated 17/12/2026) of the CHI Haute-Comté adult CMP of Morteau: no sector code, Morteau is in 25G05 at the ANAP; the Santé.fr page of the day hospital at the same address says adults 18 to 65. FINESS units stay (keep_finess).
+    "fhf-chi-hc-cmp-morteau": {
+        "name": "Fiche « CMP Morteau » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP Morteau",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure573-establishment12207",
+        "archive": "https://web.archive.org/web/20261222133606id_/https://etablissements.fhf.fr/annuaire/establishment/structure573-establishment12207",
+        "pinned": "archive",
+        "sha256": "c3fc0937f44254646325155f80597676729cf6cd585a74ab3e98b35e1e3be15a",
+        "file": "fhf-chi-hc-cmp-morteau-2026.html",
+        "keep_finess": True,
     },
 }
 
