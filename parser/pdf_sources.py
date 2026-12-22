@@ -576,6 +576,11 @@ Fiche Santé.fr (ROR) du CMP adulte de Bégard (secteur 22G02, CH Bon Sauveur), 
 Fiche Santé.fr (ROR) du CMP du secteur 94G12 (Ivry-sur-Seine), capturée en décembre 2026 : elle remplace la copie du guide Psycom 2018 de ce CMP.
 Fiche Santé.fr (ROR) du CMP adultes Paul Bert (secteur 73G01, CHS de la Savoie), capturée en décembre 2026.
 Fiches de l'annuaire des établissements de la FHF (CH de la Haute-Marne, mises à jour le 8 avril 2026) : CMP de Langres (52G01), Chaumont (52G02) et Saint-Dizier (52G03), secteur déduit de la commune ANAP.
+- "fhf-ch-haute-marne-alexis-juvet": transcribed_cmps.py (Haute-Marne, web page, keep_finess).
+- "fhf-ch-haute-marne-georges-heuyer": transcribed_cmps.py (Haute-Marne, web page, keep_finess).
+- "fhf-ch-haute-marne-la-recreation": transcribed_cmps.py (Haute-Marne, web page, keep_finess).
+- "fhf-ch-haute-marne-gabriel-pertat": transcribed_cmps.py (Haute-Marne, web page, keep_finess).
+- "fhf-ch-haute-marne-jehanne-madame": transcribed_cmps.py (Haute-Marne, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9260,6 +9265,62 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "7b199b081bb45d5ceebcacd67cfcf785d7aa0cbb33a14963a3dcd86a680eeb55",
         "file": "fhf-ch-haute-marne-point-du-jour-2026.html",
+        "keep_finess": True,
+    },
+    # FHF annuaire pages (updated 08/04/2026) of the CH de la Haute-Marne child psychiatry units: 52I01 is the only child sector. First phone kept (second is the fax). FINESS units stay (keep_finess).
+    "fhf-ch-haute-marne-alexis-juvet": {
+        "name": "Fiche « Alexis Juvet, pédopsychiatrie (CMP, CATTP, HDJ), Chaumont » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, Alexis Juvet, pédopsychiatrie (CMP, CATTP, HDJ), Chaumont",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment1983",
+        "archive": "https://web.archive.org/web/20261222124721id_/https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment1983",
+        "pinned": "archive",
+        "sha256": "27a06a8ad9815758407a1422fad3ece51e3b0183c6abfda0b3173d706f7b093b",
+        "file": "fhf-ch-haute-marne-alexis-juvet-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-haute-marne-georges-heuyer": {
+        "name": "Fiche « Georges Heuyer, pédopsychiatrie (CMP, HDJ, CATTP), Langres » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, Georges Heuyer, pédopsychiatrie (CMP, HDJ, CATTP), Langres",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment1986",
+        "archive": "https://web.archive.org/web/20261222124756id_/https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment1986",
+        "pinned": "archive",
+        "sha256": "214d8ca108943442f673c4c5c80f9613b221043aefc7777050efdaef54130c15",
+        "file": "fhf-ch-haute-marne-georges-heuyer-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-haute-marne-la-recreation": {
+        "name": "Fiche « La Récréation, pédopsychiatrie (CATTP, CMP, HDJ), Saint-Dizier » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, La Récréation, pédopsychiatrie (CATTP, CMP, HDJ), Saint-Dizier",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment7708",
+        "archive": "https://web.archive.org/web/20261222124913id_/https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment7708",
+        "pinned": "archive",
+        "sha256": "3d7fe50539ef2f6b44a082131ebe4092f11e4ccf66e11cfb4b926e2fcce8f464",
+        "file": "fhf-ch-haute-marne-la-recreation-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-haute-marne-gabriel-pertat": {
+        "name": "Fiche « Gabriel Pertat, pédopsychiatrie (CATTP, CMP, HDJ), Joinville » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, Gabriel Pertat, pédopsychiatrie (CATTP, CMP, HDJ), Joinville",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment2003",
+        "archive": "https://web.archive.org/web/20261222124833id_/https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment2003",
+        "pinned": "archive",
+        "sha256": "d48290470ac46975fa32de0286ae4c57a0cc63706a7376232c25bc23b6efa042",
+        "file": "fhf-ch-haute-marne-gabriel-pertat-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-haute-marne-jehanne-madame": {
+        "name": "Fiche « Jehanne Madame, pédopsychiatrie (CATTP, CMP), Wassy » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, Jehanne Madame, pédopsychiatrie (CATTP, CMP), Wassy",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment7710",
+        "archive": "https://web.archive.org/web/20261222124950id_/https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment7710",
+        "pinned": "archive",
+        "sha256": "d8724a36d148f93de8d09fe4e50b18fb65ce629099fd21f6e0e91a9c0bd5a300",
+        "file": "fhf-ch-haute-marne-jehanne-madame-2026.html",
         "keep_finess": True,
     },
 }
