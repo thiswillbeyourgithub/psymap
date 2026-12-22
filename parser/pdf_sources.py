@@ -572,6 +572,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-adulte-toulouse-31g06": transcribed_cmps.py (Haute-Garonne, web page, append).
 - "sante-fr-cmp-adulte-toulouse-31g08": transcribed_cmps.py (Haute-Garonne, web page, append).
 Fiche Santé.fr (ROR) du CMP adulte Villa Albert (secteur 31G01, CH Gérard Marchant), capturée en décembre 2026 : elle date le CMP du dépliant 2018.
+Fiche Santé.fr (ROR) du CMP adulte de Bégard (secteur 22G02, CH Bon Sauveur), capturée en septembre 2026 : elle date le CMP de la page 2020 du Bon Sauveur.
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9175,6 +9176,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "0e6d19e20cdb52f55f38b475125a18bf7815bf1f9d3bf1eb55516de0da3e64f0",
         "file": "sante-fr-cmp-adulte-toulouse-31g01-2026.html",
+        "append": True,
+    },
+    # Santé.fr (ROR) page of CH Bon Sauveur CMP Bégard, sector code 22G02 in title: confirms the 2020 Bon Sauveur page CMP, which stays listed and cites the fiche (append). Second phone (02 96 45 20 10) is the hospital switchboard, left out.
+    "sante-fr-cmp-adulte-begard-22g02": {
+        "name": "Fiche « CMP adulte Bégard » (22G02), Santé.fr, septembre 2026",
+        "title": "Santé.fr, CMP adulte Bégard (22G02)",
+        "edition": "septembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/begard/ch-bon-sauveur-begard/cmp-adulte-begard-22g02",
+        "archive": "https://web.archive.org/web/20260904141037id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/begard/ch-bon-sauveur-begard/cmp-adulte-begard-22g02",
+        "pinned": "archive",
+        "sha256": "71120a74bab5e9715770ebf1e0131b82d83316a9d189c27420233024c4ab1ff0",
+        "file": "sante-fr-cmp-adulte-begard-22g02-2026.html",
         "append": True,
     },
 }
