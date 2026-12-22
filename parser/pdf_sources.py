@@ -10159,6 +10159,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "3ce890615bca9ef3762ea980123e50c75345e39f6a7634858056e6d830af6f20",
         "file": "chu-reunion-cmpea-2026.html",
     },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-montlucon-03i03": {
+        "name": "Fiche « CMP enfants et adolescents de Montluçon » (03I03), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants et adolescents de Montluçon (03I03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/montlucon/cmp-enfants-et-adolescents-montlucon/cmp-montlucon-03i03",
+        "archive_pending": True,
+        "sha256": "2db361b0d782959c2eacafee3ae75ba2b1f6ff84d398fdc6273d829021f1b998",
+        "file": "sante-fr-cmp-montlucon-03i03-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
