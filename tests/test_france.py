@@ -304,6 +304,9 @@ def test_orleans_streets(data: dict, france: dict) -> None:
     assert ["Acadiens", "", [], "45G01", "45I01", 2061] in [[s[0], *s[2:]] for s in rows]
     # Streets the tool has no adult CMP for are left out, e.g. its "NOM DES RUES" heading.
     assert not any(s[6] in (2837, 2908) for s in rows)
+    # The CMPs of the tool give 45G03 and 45G05 their page structures, e.g. Chanzy.
+    assert [st["n"] for st in france["sectors"]["45G03"]["st"]] == ["CMP adultes Orléans Chanzy"]
+    assert [st["n"] for st in france["sectors"]["45G05"]["st"]] == ["CMP adultes Orléans La Source"]
 
 
 def test_tarbes_streets(data: dict, france: dict) -> None:
