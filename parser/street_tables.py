@@ -48,7 +48,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from communes import parse_qualifier
-from paths import MULHOUSE_STREETS_FILE, REIMS_STREETS_FILE, ROUEN_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
+from paths import MULHOUSE_STREETS_FILE, NANCY_STREETS_FILE, REIMS_STREETS_FILE, ROUEN_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
 
 # Street type words of the Tours options, lower case, with their spelling in
 # the labels ("Bd" and "boulevard" both give "boulevard").
@@ -531,11 +531,38 @@ def mulhouse_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, 
     """The rows of data/streets-mulhouse.csv as (label, qualifier, service, "", service page)."""
     return [(*mulhouse_label(r["voie"]), r["service"], "", r["service"].lower()) for r in rows]
 
+
+def nancy_label(raw: str) -> tuple[str, str]:
+    """
+    The label and qualifier of a street of the Nancy tool, which reads
+    "Type article name", then " - " and its house numbers if the street is cut.
+
+    >>> nancy_label("Rue de l'Abbé Didelot"), nancy_label("Place Stanislas"), nancy_label("Grande Rue")
+    (('Abbé Didelot rue', ''), ('Stanislas place', ''), ('Grande Rue', ''))
+    >>> nancy_label("Avenue de Boufflers - N° impairs du N°53 à 271"), nancy_label("Rue Sellier - N°2 à 14")
+    (('Boufflers avenue', 'Impairs 53 > 271'), ('Sellier rue', '2 > 14'))
+    >>> nancy_label("Cardinal Mathieu - n°27 (impasse)")
+    ('Cardinal Mathieu', '27 > 27')
+    """
+    name, _, numbers = " ".join(raw.split()).partition(" - ")
+    qualifier = mulhouse_qualifier(re.sub(r"\bdu\b", "", numbers)) if numbers else ""
+    kind, given = _kind(name)
+    if not kind or not given:
+        return name, qualifier
+    given = ARTICLE_RE.sub("", given, count=1)
+    return f"{given[:1].upper()}{given[1:]} {kind}", qualifier
+
+
+def nancy_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, str]]:
+    """The rows of data/streets-nancy.csv as (label, qualifier, CMP page, "", CMP page)."""
+    return [(*nancy_label(r["voie"]), r["cmp"], "", r["cmp"]) for r in rows]
+
 # Street tables, by source key (its key in the data file's "guides"). The
 # hash pins the CSV like the PDFs (build_data.check_pdf): a new download is
 # reviewed before use. "rows" reads the CSV rows, "cmps" maps the CMPs of
 # the tool to their sectors. A street without child CMP takes the child
-# sector the ANAP map pairs with its adult one if "anap_child", else none.
+# sector the ANAP map pairs with its adult one if "anap_child", else none;
+# "anap_child": "unique" leaves it blank when the map pairs several.
 STREET_SOURCES: dict[str, dict] = {
     "chgm-toulouse-rues": {
         "name": "outil « Où consulter ? » du CH Gérard Marchant (rues de Toulouse)",
@@ -602,6 +629,27 @@ STREET_SOURCES: dict[str, dict] = {
         "anap_child": True,
         # The list gives the sector codes themselves.
         "cmps": {c: c for c in ("51G04", "51G05", "51G06", "51G10")},
+    },
+    "cpn-nancy-rues": {
+        "name": "outil « Trouver mon lieu de soin » du Centre Psychothérapique de Nancy (rues de Nancy)",
+        "title": "Centre Psychothérapique de Nancy",
+        "edition": "2026-12-22",
+        "url": "https://epsytera.fr/cpn/trouver-mon-lieu-de-soin-en-psychiatrie-au-cpn/",
+        # "{}" is the page of the CMP the street goes to, stored as the row's page.
+        "link": "https://epsytera.fr/cpn/{}/",
+        "at": "page {} du CPN",
+        "sha256": "b0de50c5f9a6566f1b227986704666da2efc665f8132f5e73d33a6039ab97ab5",
+        "file": NANCY_STREETS_FILE,
+        "insee": "54395",
+        "rows": nancy_rows,
+        # The tool has no child answer: 54G04 takes 54I04, the only child
+        # sector the ANAP map pairs with it in Nancy; 54G05 (54I02 or 54I04)
+        # none.
+        "anap_child": "unique",
+        # The two CMPs of the pole of the Grand Nancy, the CMPs of the sectors
+        # 54G04 and 54G05 on its pages. The ANAP map also gives 54G01 in
+        # Nancy, a sector without CMP of its own there.
+        "cmps": {"cmp-jacquard": "54G04", "cmp-des-pres-adultes-centre-medico-psychologique": "54G05"},
     },
     "rouvray-rouen-rues": {
         "name": "liste des rues de Rouen du CH du Rouvray (secteurs de psychiatrie)",
@@ -698,7 +746,7 @@ def add_street_table(*, key: str, rows: list[dict[str, str]], entries: list[dict
         For a CMP missing from "cmps", a sector missing from `sectors`, or
         a street without child CMP whose adult sector the ANAP map pairs
         with several child sectors in the commune (the child sector would be
-        a guess).
+        a guess) unless its "anap_child" is "unique".
     """
     src = STREET_SOURCES[key]
     idx = next(i for i, e in enumerate(entries) if e["insee"] == src["insee"])
@@ -712,6 +760,8 @@ def add_street_table(*, key: str, rows: list[dict[str, str]], entries: list[dict
         # The child sectors paired with the adult one, else all those of the commune.
         children = {p["c"] for p in entry["parts"] if p["a"] == adult} or {p["c"] for p in entry["parts"]}
         if len(children) != 1:
+            if src["anap_child"] == "unique":
+                return ""
             raise ValueError(f"{key}: {entry['name']} pairs {adult} with child sectors {sorted(children)}, expected one")
         return children.pop()
 

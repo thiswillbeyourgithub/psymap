@@ -289,6 +289,7 @@ python parser/build_data.py generate --out D # écrit site-config.js, changelog.
 uv run parser/fetch_anap.py                  # extrait la carte ANAP dans data/anap-zones.csv (à lancer à chaque mise à jour de la carte)
 uv run parser/fetch_finess.py                # extrait les CMP et CATTP du répertoire FINESS dans data/finess-cmp.csv (à chaque nouvelle extraction)
 uv run parser/fetch_mulhouse_streets.py     # extrait le service adulte de chaque rue de Mulhouse de la recherche du CH de Rouffach dans data/streets-mulhouse.csv
+uv run parser/fetch_nancy_streets.py        # interroge l'outil « Trouver mon lieu de soin » du Centre Psychothérapique de Nancy, rue par rue, dans data/streets-nancy.csv (environ 8 min)
 uv run parser/fetch_reims_streets.py        # extrait la liste des voies de Reims de l'EPSM de la Marne (PDF de 2013, copie Wayback) dans data/streets-reims.csv
 uv run parser/fetch_rouen_streets.py        # extrait la liste des rues de Rouen du CH du Rouvray (PDF de 2019) dans data/streets-rouen.csv
 uv run parser/fetch_toulouse_streets.py     # interroge l'outil « Où consulter ? » du CH Gérard Marchant, tronçons adultes et enfants de Toulouse, dans data/streets-toulouse.csv (environ 8 min)

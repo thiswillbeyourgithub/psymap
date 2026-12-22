@@ -1,0 +1,850 @@
+id,voie,cmp
+2738,Rue de l'Abbé Didelot,cmp-des-pres-adultes-centre-medico-psychologique
+2739,Rue de l'Abbé Gridel,cmp-jacquard
+2740,Rue de l'Abbé Grégoire,cmp-des-pres-adultes-centre-medico-psychologique
+2741,Rue de l'Abbé Lemire,cmp-des-pres-adultes-centre-medico-psychologique
+2742,Boulevard des Aiguillettes,cmp-jacquard
+2743,Place Aimé Morot,cmp-jacquard
+2744,Place Alain Fournier,cmp-jacquard
+2745,Boulevard Albert 1er,cmp-jacquard
+2746,Rue Albert Lebrun,cmp-des-pres-adultes-centre-medico-psychologique
+2747,Rue Albin Haller,cmp-jacquard
+2748,Place Alexandre 1er,cmp-des-pres-adultes-centre-medico-psychologique
+2749,Rue Alfred Mézières,cmp-des-pres-adultes-centre-medico-psychologique
+2750,Ruelle Alfred Mézières,cmp-des-pres-adultes-centre-medico-psychologique
+2751,Ruelle Alfred Mézières 24,cmp-des-pres-adultes-centre-medico-psychologique
+2752,Rue Alfred-Krug,cmp-des-pres-adultes-centre-medico-psychologique
+2753,Rue d'Algérie,cmp-des-pres-adultes-centre-medico-psychologique
+2754,Rue Alix Leclerc,cmp-jacquard
+2755,Place d'Alliance,cmp-des-pres-adultes-centre-medico-psychologique
+2756,Rue d'Amance,cmp-jacquard
+2757,Clinique Ambroise Paré,cmp-jacquard
+2758,Rue Ambroise Paré,cmp-jacquard
+2759,Rue Ambroise Thomas,cmp-jacquard
+2760,Sentier Ambroise Thomas,cmp-des-pres-adultes-centre-medico-psychologique
+2761,Boulevard de l'American Légion,cmp-jacquard
+2762,Rue d'Amerval,cmp-des-pres-adultes-centre-medico-psychologique
+2763,Rue Amiral Guépratte,cmp-jacquard
+2764,Avenue Anatole France,cmp-jacquard
+2765,Esplanade Anciens Combattants,cmp-jacquard
+2766,Quai Andrieu de Bilistein,cmp-des-pres-adultes-centre-medico-psychologique
+2767,Place André Cajelot,cmp-des-pres-adultes-centre-medico-psychologique
+2768,Place André Maginot,cmp-des-pres-adultes-centre-medico-psychologique
+2769,Terrasse André Messager,cmp-jacquard
+2770,Rue André Schock,cmp-jacquard
+2771,Rue André Theuriet,cmp-jacquard
+2772,Rond-point Anne Feriet,cmp-jacquard
+2773,Rue Anne Feriet,cmp-jacquard
+2774,Rue Antonin Daum,cmp-des-pres-adultes-centre-medico-psychologique
+2775,Chemin d'Arbois,cmp-jacquard
+2776,Rue Aristide Briand,cmp-jacquard
+2778,Place de l'Arsenal,cmp-des-pres-adultes-centre-medico-psychologique
+2779,Cours des Arts,cmp-des-pres-adultes-centre-medico-psychologique
+2781,Rue Augustin Hacquard - N° impairs du N°1 à 49,cmp-jacquard
+2782,Rue Augustin Hacquard - N° pairs du N°2 à 26,cmp-jacquard
+2783,Boulevard d'Austrasie,cmp-des-pres-adultes-centre-medico-psychologique
+2784,Rue d'Auxonne,cmp-jacquard
+2785,Sentier d'Auxonne,cmp-jacquard
+2786,Lotissement 91 rue de Badonviller,cmp-jacquard
+2787,Rue de Badonviller,cmp-jacquard
+2788,Rue Bailly,cmp-des-pres-adultes-centre-medico-psychologique
+2789,Rue du Baron Buquet,cmp-des-pres-adultes-centre-medico-psychologique
+2790,Rue Baron Louis,cmp-des-pres-adultes-centre-medico-psychologique
+2791,Rue Bassompierre,cmp-jacquard
+2792,Rue Bastien Lepage,cmp-des-pres-adultes-centre-medico-psychologique
+2793,Passage de la Bataille,cmp-des-pres-adultes-centre-medico-psychologique
+2794,Quai de la Bataille,cmp-jacquard
+2795,Allée de Beauregard,cmp-jacquard
+2796,Impasse de Beauregard,cmp-jacquard
+2797,Rue de Beauregard,cmp-jacquard
+2798,Rue de Beauvau,cmp-jacquard
+2799,Rue Bel Air,cmp-jacquard
+2800,Rue de Belfort,cmp-jacquard
+2801,Chemin de Bellevue - N° impairs du N°1 à 21,cmp-jacquard
+2802,Chemin de Bellevue - N° pairs du N°2 à 16,cmp-jacquard
+2803,Rue de la Bergamote,cmp-jacquard
+2804,Rue Bergnier,cmp-des-pres-adultes-centre-medico-psychologique
+2805,Passage Berlet,cmp-des-pres-adultes-centre-medico-psychologique
+2806,Sentier Berlet,cmp-des-pres-adultes-centre-medico-psychologique
+2807,Rue de Bitche,cmp-des-pres-adultes-centre-medico-psychologique
+2808,Impasse Blandan,cmp-jacquard
+2809,Passage Bleu,cmp-des-pres-adultes-centre-medico-psychologique
+2810,Rue des Blondlot,cmp-des-pres-adultes-centre-medico-psychologique
+2811,Avenue Boffrand,cmp-jacquard
+2813,Impasse du Bon Pays,cmp-des-pres-adultes-centre-medico-psychologique
+2814,Parc Bonnet,cmp-jacquard
+2815,Rue de Bonsecours,cmp-des-pres-adultes-centre-medico-psychologique
+2816,Ruelle de Bonsecours,cmp-des-pres-adultes-centre-medico-psychologique
+2817,Promotoire Bord de Meurthe,cmp-des-pres-adultes-centre-medico-psychologique
+2818,Square Boris Vian,cmp-jacquard
+2820,Rue de Boudonville,cmp-jacquard
+2821,Avenue de Boufflers - N° impairs du N°1 à 51,cmp-jacquard
+2822,Avenue de Boufflers - N° impairs du N°53 à 271,cmp-jacquard
+2823,Avenue de Boufflers - N° pairs du N°6 à 40,cmp-jacquard
+2824,Avenue de Boufflers - N° pairs du N°74 à 338,cmp-jacquard
+2825,Parc de Boufflers,cmp-jacquard
+2826,Square Boufflers,cmp-jacquard
+2827,Rue Boulay-de-la-Meurthe,cmp-des-pres-adultes-centre-medico-psychologique
+2828,Terrasse des Bourgets,cmp-des-pres-adultes-centre-medico-psychologique
+2829,Avenue de Brabois,cmp-jacquard
+2830,Rue Braconnot,cmp-des-pres-adultes-centre-medico-psychologique
+2831,Rue des Brice,cmp-jacquard
+2832,Sentier de Brichambeau,cmp-des-pres-adultes-centre-medico-psychologique
+2834,Rond-point Buthégnemont,cmp-jacquard
+2835,Rue de Buthégnemont,cmp-jacquard
+2836,Rue des Bégonias,cmp-jacquard
+2839,Impasse des Cadières,cmp-des-pres-adultes-centre-medico-psychologique
+2840,Sentier Cadières,cmp-des-pres-adultes-centre-medico-psychologique
+2841,Rue Callot,cmp-des-pres-adultes-centre-medico-psychologique
+2842,Place Camille Cavalier,cmp-jacquard
+2843,Square Camille Cavallier,cmp-jacquard
+2844,Rue Camille Claudel,cmp-des-pres-adultes-centre-medico-psychologique
+2845,Rue Camille Mathis,cmp-jacquard
+2846,Impasse du Canal,cmp-des-pres-adultes-centre-medico-psychologique
+2847,Promotoire des Canaux,cmp-des-pres-adultes-centre-medico-psychologique
+2848,Rue Canrobert,cmp-des-pres-adultes-centre-medico-psychologique
+2849,Esplanade Capitaine Dreyfus,cmp-des-pres-adultes-centre-medico-psychologique
+2850,Rue du Capitaine Guynemer,cmp-jacquard
+2851,Clos du Cardinal Mathieu,cmp-jacquard
+2852,Rue du Cardinal Mathieu,cmp-jacquard
+2853,Cardinal Mathieu - n°27 (impasse),cmp-jacquard
+2854,Rue du Cardinal Tisserant,cmp-des-pres-adultes-centre-medico-psychologique
+2855,Avenue du Carmel,cmp-jacquard
+2856,Rue des Carmes,cmp-des-pres-adultes-centre-medico-psychologique
+2857,Place Carnot,cmp-des-pres-adultes-centre-medico-psychologique
+2858,Place Carrière,cmp-des-pres-adultes-centre-medico-psychologique
+2859,Parc de Carriéres,cmp-jacquard
+2860,Passage Casino,cmp-des-pres-adultes-centre-medico-psychologique
+2861,Impasse du Caveau,cmp-des-pres-adultes-centre-medico-psychologique
+2862,Rue des Chaligny,cmp-des-pres-adultes-centre-medico-psychologique
+2863,Rue de Champenoux,cmp-jacquard
+2864,Ruelle des Champs Ceintrey,cmp-des-pres-adultes-centre-medico-psychologique
+2865,Rue du Chanoine Blaise,cmp-jacquard
+2866,Allée du Chanoine Drioton,cmp-des-pres-adultes-centre-medico-psychologique
+2867,Rue du Chanoine Jacob,cmp-des-pres-adultes-centre-medico-psychologique
+2868,Rue des Chanoines,cmp-des-pres-adultes-centre-medico-psychologique
+2869,Rue Chanzy,cmp-des-pres-adultes-centre-medico-psychologique
+2871,Boulevard Charlemagne,cmp-jacquard
+2872,Rue Charles Dusaulx,cmp-des-pres-adultes-centre-medico-psychologique
+2873,Rue Charles Guérin,cmp-des-pres-adultes-centre-medico-psychologique
+2874,Rue Charles III,cmp-des-pres-adultes-centre-medico-psychologique
+2875,Rue Charles Keller,cmp-des-pres-adultes-centre-medico-psychologique
+2876,Rue Charles Martel,cmp-jacquard
+2877,Rue Charles Nicole,cmp-des-pres-adultes-centre-medico-psychologique
+2878,Rue Charles Sadoul,cmp-jacquard
+2879,Boulevard Charles V,cmp-des-pres-adultes-centre-medico-psychologique
+2880,Rue Charles Welche,cmp-des-pres-adultes-centre-medico-psychologique
+2881,Rue Charles de Foucauld,cmp-des-pres-adultes-centre-medico-psychologique
+2882,Hémicycle Charles de Gaulle,cmp-des-pres-adultes-centre-medico-psychologique
+2883,Rue Charles-Étienne Collignon,cmp-des-pres-adultes-centre-medico-psychologique
+2884,Chemin du Charmois,cmp-jacquard
+2885,Rue du Charmois,cmp-jacquard
+2886,Rue du Chemin Blanc - N° impairs du N°1 à 75,cmp-jacquard
+2887,Rue du Chemin Blanc - N° pairs du N°2 à 54,cmp-jacquard
+2888,Rue du Cheval Blanc,cmp-des-pres-adultes-centre-medico-psychologique
+2889,Quai Choiseul,cmp-des-pres-adultes-centre-medico-psychologique
+2890,Rue Christian Moench,cmp-jacquard
+2891,Rue Christian Pfister,cmp-jacquard
+2892,Rue de Château-Salins,cmp-des-pres-adultes-centre-medico-psychologique
+2893,Chemin des Cinq Piquets,cmp-des-pres-adultes-centre-medico-psychologique
+2894,Rue de la Citadelle - N° impairs du N°9 à 23,cmp-des-pres-adultes-centre-medico-psychologique
+2895,Rue de la Citadelle - N° pairs du N°2 à 2,cmp-des-pres-adultes-centre-medico-psychologique
+2896,Rue de la Citadelle - N° pairs du N°4 à 6,cmp-des-pres-adultes-centre-medico-psychologique
+2897,Rue Claude Charles,cmp-des-pres-adultes-centre-medico-psychologique
+2898,Rue Claude Debussy,cmp-jacquard
+2899,Rue Claude Deruet,cmp-des-pres-adultes-centre-medico-psychologique
+2900,Allée Claude Monet,cmp-des-pres-adultes-centre-medico-psychologique
+2901,Quai Claude le Lorrain - N° pairs du N°2 à 70,cmp-des-pres-adultes-centre-medico-psychologique
+2902,Quai Claude le Lorrain - N° pairs du N°76 à 122,cmp-des-pres-adultes-centre-medico-psychologique
+2903,Rue Claude Érignac,cmp-des-pres-adultes-centre-medico-psychologique
+2904,Rue Claudot,cmp-des-pres-adultes-centre-medico-psychologique
+2905,VDA Clinique de Traumatologie,cmp-jacquard
+2906,Rue Clodion,cmp-des-pres-adultes-centre-medico-psychologique
+2907,Sentier du Clos Chatton,cmp-jacquard
+2908,Lotissement Clos Saint Jacques,cmp-jacquard
+2909,Rue du Clos de Chèvre,cmp-jacquard
+2911,Impasse Clérin,cmp-jacquard
+2912,Ruelle Coenot,cmp-jacquard
+2913,Rue du Col. Courtot-de-Cissey,cmp-jacquard
+2914,Rue Colette,cmp-jacquard
+2915,VDA 9 Colline,cmp-jacquard
+2916,Impasse de la Colline,cmp-jacquard
+2917,Rue de la Colline - N° impairs du N°1 à 207,cmp-jacquard
+2918,Rue de la Colline - N° pairs du N°2 à 190,cmp-jacquard
+2919,Place du Colonel Charles Clerc,cmp-des-pres-adultes-centre-medico-psychologique
+2920,Place du Colonel Driant,cmp-des-pres-adultes-centre-medico-psychologique
+2921,Place du Colonel Fabien,cmp-des-pres-adultes-centre-medico-psychologique
+2922,Rue du Colonel Grandval,cmp-jacquard
+2923,Rue du Colonel Paul Daum,cmp-des-pres-adultes-centre-medico-psychologique
+2924,Rue du Colonel Renard,cmp-jacquard
+2925,Impasse du Commandant Igier,cmp-jacquard
+2926,Esplanade du Commandant Tulasne,cmp-des-pres-adultes-centre-medico-psychologique
+2927,Place de la Commanderie - N° impairs du N°1 à 5,cmp-jacquard
+2928,Place de la Commanderie - N° impairs du N°11 à 35,cmp-jacquard
+2929,Place de la Commanderie - N° pairs du N°6 à 8,cmp-jacquard
+2930,Rue de la Commanderie - N° impairs du N°1 à 73,cmp-jacquard
+2931,Rue de la Commanderie - N° pairs du N°2 à 62,cmp-jacquard
+2932,Allée des Coquelicots,cmp-jacquard
+2933,Rue des Cordeliers,cmp-des-pres-adultes-centre-medico-psychologique
+2934,Rue Coriolis,cmp-jacquard
+2935,Sentier de Courbesseaux,cmp-des-pres-adultes-centre-medico-psychologique
+2936,Rue Courbet,cmp-jacquard
+2937,Rue de la Craffe - N° impairs du N°7 à 13,cmp-des-pres-adultes-centre-medico-psychologique
+2938,Rue de la Craffe - N° pairs du N°2 à 10,cmp-des-pres-adultes-centre-medico-psychologique
+2939,Rue Crampel,cmp-des-pres-adultes-centre-medico-psychologique
+2940,Rue Crevaux,cmp-des-pres-adultes-centre-medico-psychologique
+2941,Rue des Cristalleries,cmp-des-pres-adultes-centre-medico-psychologique
+2942,Rue de la Croix Gagnée - N° impairs du N°3 à 63,cmp-jacquard
+2943,Rue de la Croix Gagnée - N° pairs du N°2 à 8,cmp-jacquard
+2944,Rue de la Croix Gagnée - N° pairs du N°8 à 22,cmp-jacquard
+2945,Rue de la Croix Saint-Claude,cmp-jacquard
+2946,Rue de la Croix d'Auyot,cmp-jacquard
+2947,Passage Croix de Bourgogne,cmp-jacquard
+2948,Place de la Croix de Bourgogne,cmp-jacquard
+2949,Rue de Cronstadt,cmp-jacquard
+2950,Rue du Crosne,cmp-des-pres-adultes-centre-medico-psychologique
+2951,Rue de la Cure d'Air,cmp-jacquard
+2952,Résidence de la Cure d'Air,cmp-jacquard
+2953,Sentier de la Cure d'Air,cmp-jacquard
+2954,Rue Cyfflé,cmp-des-pres-adultes-centre-medico-psychologique
+2955,Parking du Cédre Bleu,cmp-jacquard
+2957,Rue de la Côte,cmp-jacquard
+2958,Ruelle de la Côte,cmp-jacquard
+2959,Sentier de la Côte des Chèvres,cmp-jacquard
+2960,Clos D.,cmp-des-pres-adultes-centre-medico-psychologique
+2961,Rue des Dames,cmp-des-pres-adultes-centre-medico-psychologique
+2962,Rue Daniel Paul Cavallier,cmp-jacquard
+2963,Place Darius Milhaud,cmp-jacquard
+2964,Rue Dauphine,cmp-des-pres-adultes-centre-medico-psychologique
+2965,Rue Desilles - N° impairs du N°1 à 15,cmp-des-pres-adultes-centre-medico-psychologique
+2966,Rue Desilles - N° pairs du N°2 à 28,cmp-des-pres-adultes-centre-medico-psychologique
+2967,Ruelle Deuxième du Grand Verger,cmp-jacquard
+2968,Rue Didion,cmp-des-pres-adultes-centre-medico-psychologique
+2969,Rue de Dieuze,cmp-des-pres-adultes-centre-medico-psychologique
+2970,Passage Digot,cmp-des-pres-adultes-centre-medico-psychologique
+2971,Rue de la Digue,cmp-des-pres-adultes-centre-medico-psychologique
+2972,Place de la Division de Fer,cmp-des-pres-adultes-centre-medico-psychologique
+2973,Rue du Docteur Achille Lévy,cmp-des-pres-adultes-centre-medico-psychologique
+2974,Rue du Docteur Bernheim,cmp-jacquard
+2975,Rue du Docteur Bleicher,cmp-jacquard
+2976,Rond point du Docteur Friot,cmp-jacquard
+2977,Rue du Docteur Friot,cmp-jacquard
+2978,Rue du Docteur Grandjean,cmp-des-pres-adultes-centre-medico-psychologique
+2979,Rue du Docteur Heydenreich,cmp-des-pres-adultes-centre-medico-psychologique
+2980,Rue du Docteur Liebault,cmp-des-pres-adultes-centre-medico-psychologique
+2981,Place du Docteur Lionel Pellerin,cmp-jacquard
+2982,Rue du Docteur Louis Michel,cmp-des-pres-adultes-centre-medico-psychologique
+2983,Rue du Docteur Schmitt,cmp-des-pres-adultes-centre-medico-psychologique
+2984,Rue Dom Calmet,cmp-des-pres-adultes-centre-medico-psychologique
+2985,Place Dombasle,cmp-des-pres-adultes-centre-medico-psychologique
+2986,Passage des Dominicains,cmp-des-pres-adultes-centre-medico-psychologique
+2987,Rue des Dominicains,cmp-des-pres-adultes-centre-medico-psychologique
+2988,Rue Dominique Louis,cmp-jacquard
+2989,Rue de Domrémy,cmp-jacquard
+2990,Square Domrémy,cmp-jacquard
+2991,Rue de la Douane,cmp-des-pres-adultes-centre-medico-psychologique
+2992,Rue du Doyen Joseph Laurent,cmp-jacquard
+2993,Place Doyen Marcel Roubault,cmp-des-pres-adultes-centre-medico-psychologique
+2994,Rue Drouin,cmp-des-pres-adultes-centre-medico-psychologique
+2995,Rue du Duc Antoine,cmp-des-pres-adultes-centre-medico-psychologique
+2996,Rue du Duc Raoul,cmp-des-pres-adultes-centre-medico-psychologique
+2997,Place des Ducs de Bar,cmp-jacquard
+2998,Rue Dupont des Loges - N° impairs du N°1 à 29,cmp-jacquard
+2999,Rue Dupont des Loges - N° impairs du N°31 à 31,cmp-jacquard
+3000,Rue Dupont des Loges - N° pairs du N°2 à 30,cmp-jacquard
+3001,Rue Dupont des Loges - N° pairs du N°32 à 32,cmp-jacquard
+3002,Rue Durival,cmp-jacquard
+3003,VDA E.N.A.C.T. / R.U.,cmp-des-pres-adultes-centre-medico-psychologique
+3004,Rue des Ecuries,cmp-des-pres-adultes-centre-medico-psychologique
+3005,Rue Edmond About,cmp-jacquard
+3006,Rue Edouard Pierson,cmp-des-pres-adultes-centre-medico-psychologique
+3007,Rue Emile Bertin - N° impairs du N°1 à 71,cmp-jacquard
+3008,Rue Emile Bertin - N° pairs du N°2 à 40,cmp-jacquard
+3009,Rue Emile Coué,cmp-jacquard
+3010,Rue Emile Friant,cmp-jacquard
+3011,Rue Emile Gallé,cmp-jacquard
+3012,Rue Emile Gebhart,cmp-jacquard
+3013,Rue Emile Moselly,cmp-jacquard
+3014,Sentier Emile Moselly,cmp-jacquard
+3015,Promotoire Emile du Chatelet,cmp-des-pres-adultes-centre-medico-psychologique
+3018,Rue Ernest Bichat,cmp-jacquard
+3019,Square Ernest Bichat,cmp-des-pres-adultes-centre-medico-psychologique
+3020,Rond-point Ernest Bussière,cmp-jacquard
+3021,Rue Ernest Bussière,cmp-jacquard
+3022,Ruelle de l'Esprit - N° impairs du N°7 à 11,cmp-des-pres-adultes-centre-medico-psychologique
+3023,Ruelle de l'Esprit - N° pairs du N°2 à 10,cmp-des-pres-adultes-centre-medico-psychologique
+3024,Place Etang Saint Jean,cmp-jacquard
+3025,Rue des Etats,cmp-des-pres-adultes-centre-medico-psychologique
+3026,Rue Etienne Cournault,cmp-des-pres-adultes-centre-medico-psychologique
+3027,Rue Eugène Christen,cmp-des-pres-adultes-centre-medico-psychologique
+3028,Rue Eugène Corbin,cmp-jacquard
+3029,Rue Eugène Hugo,cmp-jacquard
+3030,Rue Eugène Vallin,cmp-des-pres-adultes-centre-medico-psychologique
+3031,Rue Fabert - N° impairs du N°3 à 25,cmp-jacquard
+3032,Rue des Fabriques - N° impairs du N°1 à 61,cmp-des-pres-adultes-centre-medico-psychologique
+3033,Rue des Fabriques - N° pairs du N°2 à 22,cmp-des-pres-adultes-centre-medico-psychologique
+3034,Rue des Fabriques - N° pairs du N°28 à 74,cmp-des-pres-adultes-centre-medico-psychologique
+3035,Rue de la Faiencerie,cmp-des-pres-adultes-centre-medico-psychologique
+3036,Chemin Faisant,cmp-jacquard
+3037,Rond-point des Familles,cmp-jacquard
+3038,Rue du Ferry III,cmp-jacquard
+3039,Rue des Feyen,cmp-des-pres-adultes-centre-medico-psychologique
+3040,Rue Florent Schmitt,cmp-jacquard
+3041,Avenue Foch - N° impairs  du N°13 à 17,cmp-jacquard
+3042,Avenue Foch - N° impairs du N°1 à 5,cmp-des-pres-adultes-centre-medico-psychologique
+3043,Avenue Foch - N° impairs du N°19 à 71,cmp-jacquard
+3044,Avenue Foch - N° pairs  du N°18 à 86,cmp-jacquard
+3045,Avenue Foch - N° pairs  du N°2 à 16,cmp-des-pres-adultes-centre-medico-psychologique
+3046,Rue Foller,cmp-des-pres-adultes-centre-medico-psychologique
+3047,Rue de Fontenoy,cmp-des-pres-adultes-centre-medico-psychologique
+3048,Cour du Fossé aux chevaux,cmp-des-pres-adultes-centre-medico-psychologique
+3049,Rue de la Foucotte - N° impairs du N°1 à 23,cmp-jacquard
+3050,Rue de la Foucotte - N° impairs du N°27 à 31,cmp-jacquard
+3051,Rue de la Foucotte - N° pairs du N°2 à 48,cmp-jacquard
+3052,Rue du Four,cmp-des-pres-adultes-centre-medico-psychologique
+3053,Rue Francis Blanche,cmp-jacquard
+3054,Rue Francis Poulenc,cmp-jacquard
+3055,Passerelle Francois Jacob,cmp-jacquard
+3056,Rue Français,cmp-jacquard
+3057,Rue François Couperin,cmp-jacquard
+3058,Rue François Guinet,cmp-des-pres-adultes-centre-medico-psychologique
+3059,Rue François de Neufchâteau,cmp-jacquard
+3060,Rue des Frères Daum,cmp-des-pres-adultes-centre-medico-psychologique
+3061,Rue des Frères Henry,cmp-des-pres-adultes-centre-medico-psychologique
+3062,Rue des Frères Lurcat,cmp-des-pres-adultes-centre-medico-psychologique
+3063,Rue des Frères Nicolas,cmp-des-pres-adultes-centre-medico-psychologique
+3064,Carrefour des Frères Noël,cmp-des-pres-adultes-centre-medico-psychologique
+3065,Ruelle des Frères Simonin,cmp-des-pres-adultes-centre-medico-psychologique
+3066,Rue des Frères Voirin,cmp-jacquard
+3067,Rue Frédéric Chopin,cmp-jacquard
+3068,Square Frédéric Schertzer,cmp-des-pres-adultes-centre-medico-psychologique
+3069,Rue Félix Faure,cmp-jacquard
+3070,Sentier G. Piame,cmp-jacquard
+3071,Rue Gabriel Mouilleron,cmp-jacquard
+3072,Rue Gabriel Pierné,cmp-jacquard
+3073,Rue Gambetta,cmp-des-pres-adultes-centre-medico-psychologique
+3074,Allée de la Garenne,cmp-jacquard
+3075,Avenue de la Garenne - N° impairs du N°1 à 55,cmp-jacquard
+3076,Avenue de la Garenne - N° pairs du N°2 à 46,cmp-jacquard
+3077,Allée Gauguin,cmp-des-pres-adultes-centre-medico-psychologique
+3078,Rue George Chepfer,cmp-des-pres-adultes-centre-medico-psychologique
+3079,Square Georges Brassens,cmp-jacquard
+3080,Boulevard Georges Clemenceau,cmp-jacquard
+3081,Rue Georges de la Tour,cmp-des-pres-adultes-centre-medico-psychologique
+3083,Rue Gilbert,cmp-des-pres-adultes-centre-medico-psychologique
+3085,Rue Girardet,cmp-des-pres-adultes-centre-medico-psychologique
+3086,Rue des Glacis,cmp-des-pres-adultes-centre-medico-psychologique
+3087,Place Godefroy de Bouillon - N° impairs du N°1 à 3,cmp-jacquard
+3088,Place Godefroy de Bouillon - N° pairs du N°2 à 8,cmp-jacquard
+3089,Rue Godron,cmp-des-pres-adultes-centre-medico-psychologique
+3090,Rue des Goncourt,cmp-jacquard
+3091,Rue de Graffigny,cmp-jacquard
+3092,Rue du Grand Rabbin Haguenauer,cmp-des-pres-adultes-centre-medico-psychologique
+3093,Rue et ruelle Grand Verger,cmp-jacquard
+3094,Grande Rue,cmp-des-pres-adultes-centre-medico-psychologique
+3095,Rue Grandville - N° impairs du N°1 à 1,cmp-des-pres-adultes-centre-medico-psychologique
+3096,Rue Grandville - N° impairs du N°3 à 31,cmp-des-pres-adultes-centre-medico-psychologique
+3097,Rue Grandville - N° pairs du N°2 à 40,cmp-des-pres-adultes-centre-medico-psychologique
+3098,Rue Guerrier de Dumast,cmp-des-pres-adultes-centre-medico-psychologique
+3100,Rue Guilbert de Pixérécourt,cmp-des-pres-adultes-centre-medico-psychologique
+3101,Rue de Guise,cmp-des-pres-adultes-centre-medico-psychologique
+3102,Rue Gustave Charpentier,cmp-jacquard
+3103,Rue Gustave Eiffel,cmp-jacquard
+3104,Rue Gustave Petit,cmp-des-pres-adultes-centre-medico-psychologique
+3105,Rue Gustave Simon,cmp-des-pres-adultes-centre-medico-psychologique
+3106,Allée Guy Ropartz,cmp-jacquard
+3107,Rue Guy Ropartz,cmp-jacquard
+3108,Rue du Général Balfourier,cmp-jacquard
+3109,Rue du Général Chevert,cmp-jacquard
+3110,Rue du Général Clinchant,cmp-jacquard
+3111,Rue du Général Custine,cmp-jacquard
+3112,Rue du Général Drouot,cmp-des-pres-adultes-centre-medico-psychologique
+3113,Rue du Général Duroc,cmp-jacquard
+3114,Rue du Général Fabvier - N° impairs du N°1 à 67,cmp-jacquard
+3115,Rue du Général Fabvier - N° pairs du N°2 à 30,cmp-jacquard
+3116,Rue du Général Frère,cmp-jacquard
+3117,Place du Général Giraud,cmp-des-pres-adultes-centre-medico-psychologique
+3118,Rue du Général Gouraud,cmp-jacquard
+3119,Rue du Général Haxo,cmp-jacquard
+3120,Rue du Général Hoche,cmp-jacquard
+3121,Rue du Général Hulot,cmp-jacquard
+3122,Avenue du Général Leclerc - N° impairs du N°1 à 27,cmp-des-pres-adultes-centre-medico-psychologique
+3123,Avenue du Général Leclerc - N° impairs du N°103 à 249,cmp-jacquard
+3124,Avenue du Général Leclerc - N° impairs du N°33 à 101,cmp-jacquard
+3125,Avenue du Général Leclerc - N° pairs du N°174 à 320,cmp-jacquard
+3126,Avenue du Général Leclerc - N° pairs du N°2 à 20,cmp-des-pres-adultes-centre-medico-psychologique
+3127,Avenue du Général Leclerc - N° pairs du N°46 à 60,cmp-des-pres-adultes-centre-medico-psychologique
+3128,Avenue du Général Leclerc - N° pairs du N°62 à 72,cmp-jacquard
+3129,Avenue du Général Leclerc - N° pairs du N°76 à 172,cmp-jacquard
+3130,Avenue du Général Mangin,cmp-jacquard
+3131,Rue du Général Marguerite,cmp-jacquard
+3132,Place Général de Castelnau,cmp-des-pres-adultes-centre-medico-psychologique
+3133,Place du Général de Gaulle,cmp-des-pres-adultes-centre-medico-psychologique
+3134,Rue du Général de Landremont,cmp-jacquard
+3135,Rue de la Hache,cmp-des-pres-adultes-centre-medico-psychologique
+3136,Passage de Haldat,cmp-des-pres-adultes-centre-medico-psychologique
+3137,Rue des Halles,cmp-des-pres-adultes-centre-medico-psychologique
+3138,Boulevard d'Haussonville,cmp-jacquard
+3139,Rue du Haut de Chèvre - N° impairs du N°1 à 63,cmp-jacquard
+3140,Rue du Haut de Chèvre - N° impairs du N°67 à 119,cmp-jacquard
+3141,Rue du Haut de Chèvre - N° pairs du N°2 à 120,cmp-jacquard
+3142,Sentier du Haut du Lièvre,cmp-jacquard
+3143,Rue du Haut-Bourgeois,cmp-des-pres-adultes-centre-medico-psychologique
+3144,Rue Henner,cmp-jacquard
+3145,Rue Henri Bazin - N° impairs du N°1 à 11,cmp-des-pres-adultes-centre-medico-psychologique
+3146,Rue Henri Bazin - N° impairs du N°13 à 61,cmp-des-pres-adultes-centre-medico-psychologique
+3147,Rue Henri Bazin - N° pairs du N°16 à 30,cmp-des-pres-adultes-centre-medico-psychologique
+3148,Sentier Henri Bazin,cmp-des-pres-adultes-centre-medico-psychologique
+3149,Rue Henri Déglin,cmp-des-pres-adultes-centre-medico-psychologique
+3150,Rue Henri Lepage,cmp-des-pres-adultes-centre-medico-psychologique
+3151,Place Henri Loritz,cmp-des-pres-adultes-centre-medico-psychologique
+3152,Impasse Henri Lévy,cmp-jacquard
+3153,Allée Nord Henri Mengin,cmp-des-pres-adultes-centre-medico-psychologique
+3154,Allée Sud Henri Mengin,cmp-des-pres-adultes-centre-medico-psychologique
+3155,Place Henri Mengin,cmp-des-pres-adultes-centre-medico-psychologique
+3156,Rue Henri Poincaré,cmp-des-pres-adultes-centre-medico-psychologique
+3157,Rue Henry Brun,cmp-jacquard
+3158,Rue Hermite - N° impairs du N°1 à 41,cmp-des-pres-adultes-centre-medico-psychologique
+3159,Rue Hermite - N° impairs du N°43 à 63,cmp-des-pres-adultes-centre-medico-psychologique
+3160,Rue Hermite - N° pairs du N°2 à 40,cmp-des-pres-adultes-centre-medico-psychologique
+3161,Rue Hermite - N° pairs du N°44 à 74,cmp-des-pres-adultes-centre-medico-psychologique
+3162,Clos Hinzelin,cmp-des-pres-adultes-centre-medico-psychologique
+3163,Impasse Hippolyte Gleize,cmp-des-pres-adultes-centre-medico-psychologique
+3164,Avenue Hippolyte Maringer,cmp-jacquard
+3166,Rue Hélène Boucher,cmp-jacquard
+3167,Rue Héré,cmp-des-pres-adultes-centre-medico-psychologique
+3169,Boulevard de l'Insurrection du Ghetto de Varsovie,cmp-des-pres-adultes-centre-medico-psychologique
+3170,Rue Isabey - N° impairs du N°1 à 35,cmp-jacquard
+3171,Rue Isabey - N° impairs du N°37 à 133,cmp-jacquard
+3172,Rue Isabey - N° pairs du N°2 à 102,cmp-jacquard
+3173,Isabey - n°55 (ruelles),cmp-jacquard
+3175,Rue J.-B. Thierry-Solet,cmp-jacquard
+3176,Rue Jacquard,cmp-des-pres-adultes-centre-medico-psychologique
+3177,Esplanade Jacques Baudot,cmp-des-pres-adultes-centre-medico-psychologique
+3178,Rue Jacques Bellange,cmp-jacquard
+3179,Rue Jacques Delivre,cmp-des-pres-adultes-centre-medico-psychologique
+3180,Rue Jacques Gruber,cmp-jacquard
+3181,Rue Jacques Villermaux,cmp-des-pres-adultes-centre-medico-psychologique
+3182,Rue Jacquinot,cmp-jacquard
+3183,Rue Jacquot,cmp-des-pres-adultes-centre-medico-psychologique
+3185,Rue des Jardiniers,cmp-des-pres-adultes-centre-medico-psychologique
+3186,Allée des Jardins Fleuris,cmp-jacquard
+3187,Allée Jean Bosco,cmp-des-pres-adultes-centre-medico-psychologique
+3188,Rue Jean Lamour,cmp-des-pres-adultes-centre-medico-psychologique
+3189,Rue Jean Mermoz,cmp-jacquard
+3190,Rue Jean Mihé,cmp-jacquard
+3191,Rue Jean Monnet,cmp-jacquard
+3192,Boulevard Jean Moulin,cmp-des-pres-adultes-centre-medico-psychologique
+3193,Rue Jean Prouvé,cmp-jacquard
+3194,Rue Jean Scherbeck,cmp-des-pres-adultes-centre-medico-psychologique
+3195,Square Jean Varcolier,cmp-des-pres-adultes-centre-medico-psychologique
+3196,Rue Jean-Baptiste Lulli,cmp-jacquard
+3197,Boulevard Jean-Jaurés - N° impairs du N°1 à 47,cmp-jacquard
+3198,Boulevard Jean-Jaurés - N° impairs du N°85 à 109,cmp-jacquard
+3199,Boulevard Jean-Jaurés - N° pairs du N°2 à 66,cmp-jacquard
+3200,Boulevard Jean-Jaurés - N° pairs du N°70 à 112,cmp-jacquard
+3201,Rue Jeanne d'Arc - N° impairs du N°1 à 53,cmp-jacquard
+3202,Rue Jeanne d'Arc - N° impairs du N°177 à 299,cmp-jacquard
+3203,Rue Jeanne d'Arc - N° impairs du N°55 à 175,cmp-jacquard
+3204,Rue Jeanne d'Arc - N° pairs du N°184 à 302,cmp-jacquard
+3205,Rue Jeanne d'Arc - N° pairs du N°2 à 44,cmp-jacquard
+3206,Rue Jeanne d'Arc - N° pairs du N°46 à 182,cmp-jacquard
+3207,Square Jeanne d'Arc,cmp-des-pres-adultes-centre-medico-psychologique
+3208,Rue Jeannot,cmp-des-pres-adultes-centre-medico-psychologique
+3209,Rue Jennesson,cmp-jacquard
+3210,Boulevard Joffre,cmp-des-pres-adultes-centre-medico-psychologique
+3211,Liaison Joffre-Grand Rabbin,cmp-des-pres-adultes-centre-medico-psychologique
+3212,Viaduc John Fitgerald Kennedy,cmp-jacquard
+3213,Viaduc John-F. Kennedy,cmp-jacquard
+3215,Quai Joseph Cugnot,cmp-des-pres-adultes-centre-medico-psychologique
+3216,Rue Joseph Cugnot,cmp-des-pres-adultes-centre-medico-psychologique
+3217,Rue Joseph Florentin,cmp-des-pres-adultes-centre-medico-psychologique
+3218,Rue Joseph Laurent,cmp-jacquard
+3219,Place Joseph Malval,cmp-des-pres-adultes-centre-medico-psychologique
+3220,Rue Joseph Mougin - N° impairs  du N°3 à 17,cmp-jacquard
+3221,Rue Joseph Mougin - N° impairs du N°21 à 53,cmp-jacquard
+3222,Rue Joseph Mougin - N° pairs du N°4 à 78,cmp-jacquard
+3223,Rue Jules Dorget,cmp-jacquard
+3224,Rue Jules Ferry,cmp-jacquard
+3225,Impasse Jules Larcher,cmp-jacquard
+3226,Rue Jules Saulnier,cmp-jacquard
+3227,Place Jules Verne,cmp-jacquard
+3228,Rue Julie Victoire Daubie,cmp-jacquard
+3229,Promenade de Kanazawa,cmp-des-pres-adultes-centre-medico-psychologique
+3230,Place de Karlsruhe,cmp-jacquard
+3234,Rue Lacordaire,cmp-des-pres-adultes-centre-medico-psychologique
+3235,Rue Lacretelle,cmp-jacquard
+3236,Ruelle Lagarde,cmp-jacquard
+3237,Rue Laurent Bonnevay,cmp-jacquard
+3238,Rue Lavigerie,cmp-jacquard
+3240,Rue de Laxou,cmp-jacquard
+3241,Rue Laxou Clos de Médreville,cmp-jacquard
+3242,Rue Lazare Carnot,cmp-jacquard
+3243,Rue Lecreulx,cmp-des-pres-adultes-centre-medico-psychologique
+3244,Rond-point Lepois,cmp-des-pres-adultes-centre-medico-psychologique
+3245,Rue Lepois,cmp-des-pres-adultes-centre-medico-psychologique
+3247,Immeuble Les Tamaris HDL,cmp-jacquard
+3248,Avenue de la Libération - N° impairs du N°213 à 499,cmp-jacquard
+3249,Avenue de la Libération - N° impairs du N°57 à 87,cmp-jacquard
+3250,Avenue de la Libération - N° impairs du N°91 à 209,cmp-jacquard
+3251,Avenue de la Libération - N° pairs du N°410 à 432,cmp-jacquard
+3252,Avenue de la Libération - N° pairs du N°44 à 400,cmp-jacquard
+3253,Rue du Lieutenant Henri Crépin,cmp-jacquard
+3254,Quai Ligier Richier,cmp-jacquard
+3255,Rue Lionnois,cmp-des-pres-adultes-centre-medico-psychologique
+3256,Passage de Liège,cmp-jacquard
+3257,Rue de Liège,cmp-jacquard
+3258,Boulevard Lobau - N° impairs du N°1 à 65,cmp-des-pres-adultes-centre-medico-psychologique
+3259,Boulevard Lobau - N° pairs du N°2 à 58,cmp-des-pres-adultes-centre-medico-psychologique
+3260,Boulevard Lobau - N° pairs du N°60 à 138,cmp-des-pres-adultes-centre-medico-psychologique
+3261,Bretelle voie rapide Lobau,cmp-des-pres-adultes-centre-medico-psychologique
+3262,Liaison Lobau-Faure,cmp-des-pres-adultes-centre-medico-psychologique
+3263,Liaison Lobau-Voie rapide,cmp-des-pres-adultes-centre-medico-psychologique
+3264,Rue de Lorraine,cmp-jacquard
+3265,Rue Lothaire II,cmp-jacquard
+3266,Rue Louis Braille,cmp-jacquard
+3267,Rue Louis Camille Maillard,cmp-jacquard
+3268,Rue Louis Ganne,cmp-des-pres-adultes-centre-medico-psychologique
+3269,Rue Louis Guingot,cmp-jacquard
+3270,Rue Louis Majorelle,cmp-jacquard
+3271,Viaduc Louis Marin,cmp-des-pres-adultes-centre-medico-psychologique
+3272,Rue des Loups,cmp-des-pres-adultes-centre-medico-psychologique
+3273,Esplanade Lucien Cuenot,cmp-des-pres-adultes-centre-medico-psychologique
+3274,Allée Lucile Malaise,cmp-jacquard
+3275,Rue Ludovic Beauchet,cmp-jacquard
+3280,Rue Lyautey,cmp-des-pres-adultes-centre-medico-psychologique
+3281,Rue du Lycée,cmp-des-pres-adultes-centre-medico-psychologique
+3282,Allée du Lys Rouge,cmp-jacquard
+3283,Rue de la Légion Etrangère,cmp-jacquard
+3284,Rue Léon Tonnelier,cmp-jacquard
+3285,Rue Léonard Bourcier,cmp-jacquard
+3286,Cours Léopold,cmp-des-pres-adultes-centre-medico-psychologique
+3287,Rue Léopold Lallement,cmp-des-pres-adultes-centre-medico-psychologique
+3288,VDA MC DO/LA POSTE,cmp-des-pres-adultes-centre-medico-psychologique
+3289,Rue Mably,cmp-des-pres-adultes-centre-medico-psychologique
+3290,Rue Mac Mahon,cmp-des-pres-adultes-centre-medico-psychologique
+3291,Rue Madame de Vannoz,cmp-jacquard
+3292,Rue de la Madeleine,cmp-des-pres-adultes-centre-medico-psychologique
+3293,Rue Mademoiselle,cmp-des-pres-adultes-centre-medico-psychologique
+3294,Rue de Malzéville - N° impairs du N°1 à 63,cmp-des-pres-adultes-centre-medico-psychologique
+3295,Rue de Malzéville - N° pairs du N°2 à 38,cmp-des-pres-adultes-centre-medico-psychologique
+3296,Rue de Malzéville - N° pairs du N°42 à 50,cmp-des-pres-adultes-centre-medico-psychologique
+3297,Sentier de Malzéville,cmp-des-pres-adultes-centre-medico-psychologique
+3298,Rue Mansuy Gauvain,cmp-des-pres-adultes-centre-medico-psychologique
+3300,Passage Marceau,cmp-jacquard
+3301,Impasse Marcel Brot,cmp-des-pres-adultes-centre-medico-psychologique
+3302,Rond point Marcel Brot,cmp-des-pres-adultes-centre-medico-psychologique
+3303,Rue Marcel Brot,cmp-des-pres-adultes-centre-medico-psychologique
+3304,Place Marcel Dautremer,cmp-jacquard
+3305,Rond-point Marcel Simon,cmp-des-pres-adultes-centre-medico-psychologique
+3306,Rue Marcelle Dorr,cmp-jacquard
+3307,Immeuble Marché couvert,cmp-des-pres-adultes-centre-medico-psychologique
+3308,Rond point Marguerite de Lorraine,cmp-jacquard
+3309,Allée Marie Curie,cmp-jacquard
+3310,Rue Marie Lescszinska,cmp-des-pres-adultes-centre-medico-psychologique
+3311,Rue Marie Marvingt,cmp-jacquard
+3312,Rue Marie Odile,cmp-jacquard
+3313,Quai Marne,cmp-des-pres-adultes-centre-medico-psychologique
+3314,Rue Marquette,cmp-jacquard
+3315,Terrasse du Marronnier Rouge,cmp-jacquard
+3316,Rue de Mars La Tour,cmp-jacquard
+3317,Rue de Marsal,cmp-jacquard
+3318,Rue de Martimprey,cmp-des-pres-adultes-centre-medico-psychologique
+3319,Rue Martin Munier,cmp-des-pres-adultes-centre-medico-psychologique
+3320,Rue Maryse Hilsz,cmp-jacquard
+3321,Rue du Maréchal Exelmans,cmp-jacquard
+3322,Rue du Maréchal Franchet d'Esperey,cmp-jacquard
+3323,Rue du Maréchal Galliéni,cmp-jacquard
+3324,Rue du Maréchal Gérard,cmp-jacquard
+3325,Avenue du Maréchal Juin - N° impairs du N°1 à 21,cmp-jacquard
+3326,Avenue du Maréchal Juin - N° impairs du N°23 à 59,cmp-jacquard
+3327,Avenue du Maréchal Juin - N° pairs du N°2 à 38,cmp-jacquard
+3328,Avenue du Maréchal Juin - N° pairs du N°40 à 64,cmp-jacquard
+3329,Rue du Maréchal Koenig,cmp-jacquard
+3330,Rue du Maréchal Oudinot - N° impairs du N°1 à 91,cmp-jacquard
+3331,Rue du Maréchal Oudinot - N° impairs du N°93 à 241,cmp-jacquard
+3332,Rue du Maréchal Oudinot - N° pairs du N°2 à 82,cmp-jacquard
+3333,Rue du Maréchal Oudinot - N° pairs du N°84 à 200,cmp-jacquard
+3334,Av. Maréchal de Lattre de Tassigny,cmp-des-pres-adultes-centre-medico-psychologique
+3335,Rue des Maréchaux,cmp-des-pres-adultes-centre-medico-psychologique
+3336,Rue Mathias Schiff,cmp-des-pres-adultes-centre-medico-psychologique
+3337,Résidence C Mathis Parc Ste Marie,cmp-jacquard
+3338,Rue du Maure qui Trompe,cmp-des-pres-adultes-centre-medico-psychologique
+3339,Rue Maurice Barrès,cmp-des-pres-adultes-centre-medico-psychologique
+3340,Place Maurice Ravel,cmp-jacquard
+3341,Sentier de Maxéville,cmp-jacquard
+3342,Rue Mazagran,cmp-des-pres-adultes-centre-medico-psychologique
+3343,Ruelle des Meix Outon,cmp-des-pres-adultes-centre-medico-psychologique
+3344,Sentier des Mensiaux,cmp-jacquard
+3345,Rue du Merlon,cmp-jacquard
+3346,Rue Messier,cmp-jacquard
+3347,Rue de Metz,cmp-des-pres-adultes-centre-medico-psychologique
+3348,Barrage sur la Meurthe,cmp-des-pres-adultes-centre-medico-psychologique
+3349,Rue de la Meurthe,cmp-des-pres-adultes-centre-medico-psychologique
+3350,Rue Michel Ney,cmp-des-pres-adultes-centre-medico-psychologique
+3351,Rue Michelet,cmp-des-pres-adultes-centre-medico-psychologique
+3352,Rue des Michottes,cmp-des-pres-adultes-centre-medico-psychologique
+3353,Pont du Millénaire,cmp-des-pres-adultes-centre-medico-psychologique
+3354,Avenue Milton,cmp-jacquard
+3355,Route de Mirecourt,cmp-des-pres-adultes-centre-medico-psychologique
+3356,Rue Molitor - N° impairs du N°1 à 27,cmp-des-pres-adultes-centre-medico-psychologique
+3357,Rue Molitor - N° pairs du N°28 à 50,cmp-des-pres-adultes-centre-medico-psychologique
+3358,Rue Mollevaut,cmp-des-pres-adultes-centre-medico-psychologique
+3360,Rue de la Monnaie,cmp-des-pres-adultes-centre-medico-psychologique
+3361,Square Monseigneur Petit,cmp-des-pres-adultes-centre-medico-psychologique
+3362,Place Monseigneur Ruch,cmp-des-pres-adultes-centre-medico-psychologique
+3363,Rue Monseigneur Thouvenin,cmp-des-pres-adultes-centre-medico-psychologique
+3364,Rue Montesquieu,cmp-des-pres-adultes-centre-medico-psychologique
+3365,Impasse Montreville,cmp-jacquard
+3366,Passage de Montreville,cmp-jacquard
+3367,Rue de Montreville,cmp-jacquard
+3368,Rue Morey,cmp-des-pres-adultes-centre-medico-psychologique
+3369,Boulevard de la Mothe,cmp-des-pres-adultes-centre-medico-psychologique
+3370,Rue du Moulin,cmp-des-pres-adultes-centre-medico-psychologique
+3370,Rue du Moulin,cmp-jacquard
+3371,Rue du Moulin de Boudonville,cmp-des-pres-adultes-centre-medico-psychologique
+3371,Rue du Moulin de Boudonville,cmp-jacquard
+3372,Rue de Mousson,cmp-jacquard
+3373,Rue de Mulhouse,cmp-jacquard
+3374,Rue de Médreville,cmp-jacquard
+3379,Place de la Neuvième Division d'Infanterie Coloniale,cmp-jacquard
+3691,Rue Nicolas Appert,cmp-jacquard
+3381,Rond-point Nomeny,cmp-jacquard
+3382,Rue de Nomeny,cmp-jacquard
+3383,VDA Nordon,cmp-des-pres-adultes-centre-medico-psychologique
+3384,Rue Notre-Dame,cmp-des-pres-adultes-centre-medico-psychologique
+3384,Rue Notre-Dame,cmp-jacquard
+3385,Rue Notre-Dame de Lourdes - N° impairs du N°1 à 55,cmp-jacquard
+3386,Rue Notre-Dame de Lourdes - N° pairs du N°6 à 58,cmp-jacquard
+3387,Rue Notre-Dame des Anges,cmp-des-pres-adultes-centre-medico-psychologique
+3387,Rue Notre-Dame des Anges,cmp-jacquard
+3388,Rue Nungesser et Coli,cmp-jacquard
+3389,Clos -D- 12 rue Oberlin,cmp-des-pres-adultes-centre-medico-psychologique
+3390,Rue Oberlin,cmp-des-pres-adultes-centre-medico-psychologique
+3391,Allée de l'Obélisque,cmp-des-pres-adultes-centre-medico-psychologique
+3393,Ruelle Odenat,cmp-jacquard
+3395,Rue des Orphelines,cmp-des-pres-adultes-centre-medico-psychologique
+3396,Place de Padoue,cmp-jacquard
+3397,Rue de la Paix,cmp-jacquard
+3398,Rue Palissot,cmp-jacquard
+3399,Allée du Parc,cmp-jacquard
+3400,Rue de Paris,cmp-jacquard
+3401,ACC Parking Centre d'Affaires,cmp-jacquard
+3402,Passerelle,cmp-jacquard
+3403,Rue Pasteur - N° impairs du N°1 à 87,cmp-jacquard
+3404,Rue Pasteur - N° pairs du N°2 à 74,cmp-jacquard
+3405,Rue Paul Colin,cmp-des-pres-adultes-centre-medico-psychologique
+3406,Avenue Paul Doumer,cmp-jacquard
+3407,Place Paul Painlevé - N° impairs du N°9 à 9,cmp-jacquard
+3408,Place Paul Painlevé - N° pairs du N°2 à 16,cmp-jacquard
+3409,Rue du Petit Arbois,cmp-jacquard
+3410,Rue du Petit Bourgeois,cmp-des-pres-adultes-centre-medico-psychologique
+3412,Rue Philippe de Gueldres,cmp-des-pres-adultes-centre-medico-psychologique
+3413,Rue Pichon,cmp-des-pres-adultes-centre-medico-psychologique
+3414,Rue Pierre Chalnot,cmp-jacquard
+3415,Impasse Pierre Crevisier,cmp-jacquard
+3416,Rue Pierre Dac,cmp-jacquard
+3417,Rue Pierre Fourier,cmp-des-pres-adultes-centre-medico-psychologique
+3418,Rue Pierre Gringoire,cmp-des-pres-adultes-centre-medico-psychologique
+3419,Rue Pierre Schaeffer,cmp-jacquard
+3420,Rue Pierre Sémard,cmp-des-pres-adultes-centre-medico-psychologique
+3421,Rue Pierre Villard,cmp-jacquard
+3422,Rue Pierre de Blarru,cmp-jacquard
+3423,Rue Pierre de Sivry,cmp-jacquard
+3424,Rue Piroux,cmp-des-pres-adultes-centre-medico-psychologique
+3425,VDA Piscine de Gentilly,cmp-jacquard
+3426,Rue du Placieux,cmp-jacquard
+3427,Passage du Pont de la Croix,cmp-des-pres-adultes-centre-medico-psychologique
+3428,Rue du Pont de la Croix,cmp-des-pres-adultes-centre-medico-psychologique
+3429,Rue du Pont-Cézard,cmp-des-pres-adultes-centre-medico-psychologique
+3430,Rue du Pont-Mouja,cmp-des-pres-adultes-centre-medico-psychologique
+3431,Rue des Ponts,cmp-des-pres-adultes-centre-medico-psychologique
+3432,Rue du Port aux Planches,cmp-des-pres-adultes-centre-medico-psychologique
+3433,Chemin de la Poudrerie,cmp-des-pres-adultes-centre-medico-psychologique
+3434,Allée de la Prairie,cmp-des-pres-adultes-centre-medico-psychologique
+3435,Rue de la Prairie,cmp-des-pres-adultes-centre-medico-psychologique
+3436,Ruelle Première du Grand Verger,cmp-jacquard
+3437,Rue de la Primatiale,cmp-des-pres-adultes-centre-medico-psychologique
+3438,Rue Professeur Ernest Bussière,cmp-des-pres-adultes-centre-medico-psychologique
+3442,Chemin de Prébois,cmp-jacquard
+3444,Rue du Président Robert Schuman,cmp-jacquard
+3445,Impasse Prétoria,cmp-jacquard
+3447,Place Père Brandicourt,cmp-jacquard
+3448,Terrasse de la Pépinière,cmp-des-pres-adultes-centre-medico-psychologique
+3449,Accès Pôle d'Eau,cmp-des-pres-adultes-centre-medico-psychologique
+3453,Passage de la Rame,cmp-jacquard
+3454,Rue Raugraff,cmp-des-pres-adultes-centre-medico-psychologique
+3455,Passage de la Ravinelle,cmp-des-pres-adultes-centre-medico-psychologique
+3456,Rue de la Ravinelle - N° impairs du N°1 à 57,cmp-des-pres-adultes-centre-medico-psychologique
+3457,Rue de la Ravinelle - N° impairs du N°63 à 75,cmp-des-pres-adultes-centre-medico-psychologique
+3458,Rue de la Ravinelle - N° pairs du N°4 à 40,cmp-des-pres-adultes-centre-medico-psychologique
+3459,Rue de la Ravinelle - N° pairs du N°48 à 48,cmp-des-pres-adultes-centre-medico-psychologique
+3460,Avenue Raymond Pinchard,cmp-jacquard
+3461,Rue Raymond Poincaré - N° impairs du N°15 à 89,cmp-jacquard
+3462,Rue Raymond Poincaré - N° impairs du N°5 à 13,cmp-des-pres-adultes-centre-medico-psychologique
+3463,Rue Raymond Poincaré - N° pairs du N°18 à 88,cmp-jacquard
+3464,Rue Raymond Poincaré - N° pairs du N°2 à 16,cmp-des-pres-adultes-centre-medico-psychologique
+3465,Rue Raymond Vanier,cmp-jacquard
+3466,Place Recteur Jean Capelle,cmp-des-pres-adultes-centre-medico-psychologique
+3467,Rue du Recteur Louis Bruntz,cmp-des-pres-adultes-centre-medico-psychologique
+3468,Boulevard du Recteur Senn,cmp-des-pres-adultes-centre-medico-psychologique
+3470,Rue de Remenauville,cmp-des-pres-adultes-centre-medico-psychologique
+3471,Chemin de la Renaudine,cmp-jacquard
+3472,Rue René Cassin,cmp-des-pres-adultes-centre-medico-psychologique
+3473,Rue René Fonk,cmp-des-pres-adultes-centre-medico-psychologique
+3474,Quai René II,cmp-des-pres-adultes-centre-medico-psychologique
+3475,Rue René d'Anjou,cmp-des-pres-adultes-centre-medico-psychologique
+3476,Avenue du Rhin,cmp-jacquard
+3477,Rue de Rigny - N° impairs du N°1 à 25,cmp-jacquard
+3478,Rue de Rigny - N° pairs du N°2 à 36,cmp-jacquard
+3479,Place Robert Laverny,cmp-jacquard
+3480,Allée des Roches,cmp-jacquard
+3481,Allée Roger Marx,cmp-des-pres-adultes-centre-medico-psychologique
+3482,Rue Roland Claude,cmp-des-pres-adultes-centre-medico-psychologique
+3483,Rue de Rome,cmp-jacquard
+3484,Rue de la Rotonde,cmp-jacquard
+3485,Rue de Roubaix,cmp-jacquard
+3486,Rue du Ruisseau de la Villette,cmp-des-pres-adultes-centre-medico-psychologique
+3487,Place de la République,cmp-des-pres-adultes-centre-medico-psychologique
+3488,Rue de la République,cmp-jacquard
+3489,VDA Résidence Gamma,cmp-jacquard
+3490,Rue des Sables,cmp-des-pres-adultes-centre-medico-psychologique
+3491,Ruelle des Sablons,cmp-des-pres-adultes-centre-medico-psychologique
+3492,Place Saint Epvre,cmp-des-pres-adultes-centre-medico-psychologique
+3493,PPTE Saint Sébastien,cmp-des-pres-adultes-centre-medico-psychologique
+3494,Centre commercial Saint Sébastien,cmp-des-pres-adultes-centre-medico-psychologique
+3495,Impasse Saint-Antoine,cmp-des-pres-adultes-centre-medico-psychologique
+3496,Ruelle Saint-Antoine,cmp-des-pres-adultes-centre-medico-psychologique
+3497,Rue Saint-Bodon,cmp-jacquard
+3498,Rue Saint-Dizier - N° impairs du N°1 à 163,cmp-des-pres-adultes-centre-medico-psychologique
+3499,Rue Saint-Dizier - N° pairs du N°146 à 160,cmp-des-pres-adultes-centre-medico-psychologique
+3500,Rue Saint-Dizier - N° pairs du N°2 à 142,cmp-des-pres-adultes-centre-medico-psychologique
+3501,Place Saint-Epvre,cmp-des-pres-adultes-centre-medico-psychologique
+3502,Rue Saint-Epvre,cmp-des-pres-adultes-centre-medico-psychologique
+3503,Terre-plein Saint-Epvre,cmp-des-pres-adultes-centre-medico-psychologique
+3504,Rue de Saint-Exupéry,cmp-jacquard
+3505,Rue Saint-Fiacre,cmp-des-pres-adultes-centre-medico-psychologique
+3506,Porte Saint-Georges,cmp-des-pres-adultes-centre-medico-psychologique
+3507,Quai Saint-Georges,cmp-des-pres-adultes-centre-medico-psychologique
+3508,Rue Saint-Georges,cmp-des-pres-adultes-centre-medico-psychologique
+3510,Rue Saint-Julien,cmp-des-pres-adultes-centre-medico-psychologique
+3511,Impasse de Saint-Lambert,cmp-jacquard
+3512,Rue Saint-Lambert,cmp-jacquard
+3513,Rue Saint-Léon,cmp-jacquard
+3514,Parc Saint-Mansuy,cmp-jacquard
+3515,Passage Saint-Mansuy,cmp-jacquard
+3516,Rue Saint-Mansuy,cmp-jacquard
+3517,Rue Saint-Michel,cmp-des-pres-adultes-centre-medico-psychologique
+3518,Rue Saint-Nicolas,cmp-des-pres-adultes-centre-medico-psychologique
+3521,Allée Saint-Vincent,cmp-des-pres-adultes-centre-medico-psychologique
+3522,Impasse Saint-Vincent-de-Paul,cmp-des-pres-adultes-centre-medico-psychologique
+3523,Rue Saint-Vincent-de-Paul,cmp-des-pres-adultes-centre-medico-psychologique
+3524,Rue Sainte Colette,cmp-jacquard
+3525,Rue Sainte-Anne,cmp-des-pres-adultes-centre-medico-psychologique
+3526,Parc Sainte-Catherine,cmp-jacquard
+3527,Quai Sainte-Catherine,cmp-des-pres-adultes-centre-medico-psychologique
+3528,Rue Sainte-Catherine - N° impairs du N°1 à 51,cmp-des-pres-adultes-centre-medico-psychologique
+3529,Rue Sainte-Catherine - N° pairs du N°2 à 42,cmp-des-pres-adultes-centre-medico-psychologique
+3530,Rue Sainte-Cécile,cmp-jacquard
+3531,Parc Sainte-Marie,cmp-jacquard
+3532,Rue de la Salle - N° impairs du N°1 à 35,cmp-des-pres-adultes-centre-medico-psychologique
+3533,Rue de la Salle - N° pairs du N°2 à 34,cmp-des-pres-adultes-centre-medico-psychologique
+3534,Salle des fêtes polyvalente,cmp-jacquard
+3537,Rue de Santifontaine,cmp-jacquard
+3538,Sentier du Sapin,cmp-jacquard
+3539,Impasse de la Sapiniére,cmp-jacquard
+3540,Allée de Saurupt,cmp-jacquard
+3541,Rue de Saurupt,cmp-jacquard
+3542,Rue de Saverne,cmp-des-pres-adultes-centre-medico-psychologique
+3543,Boulevard de Scarpone,cmp-jacquard
+3544,VDA Sellier,cmp-des-pres-adultes-centre-medico-psychologique
+3545,Rue Sellier - N°1 à 71,cmp-des-pres-adultes-centre-medico-psychologique
+3546,Rue Sellier - N°16 à 70,cmp-des-pres-adultes-centre-medico-psychologique
+3547,Rue Sellier - N°2 à 14,cmp-des-pres-adultes-centre-medico-psychologique
+3548,Rue du Sergent Blandan - N° impairs du N°1 à 19,cmp-jacquard
+3549,Rue du Sergent Blandan - N° impairs du N°21 à 175,cmp-jacquard
+3550,Rue du Sergent Blandan - N° pairs du N°2 à 82,cmp-jacquard
+3551,Rue du Sergent Bobillot,cmp-jacquard
+3552,Rue de Serre,cmp-des-pres-adultes-centre-medico-psychologique
+3553,Rue Sidney Bechet,cmp-jacquard
+3554,Chemin des Sifflets,cmp-jacquard
+3555,Rue des Sifflets,cmp-jacquard
+3556,Rue Sigisbert Adam,cmp-des-pres-adultes-centre-medico-psychologique
+3557,Rue de Solignac,cmp-des-pres-adultes-centre-medico-psychologique
+3558,Rue de Sonnini,cmp-des-pres-adultes-centre-medico-psychologique
+3559,Rue de la Source,cmp-des-pres-adultes-centre-medico-psychologique
+3560,Esplanade du Souvenir Français,cmp-des-pres-adultes-centre-medico-psychologique
+3561,Place Stanislas - N° impairs du N°1 à 9,cmp-des-pres-adultes-centre-medico-psychologique
+3562,Place Stanislas - N° pairs du N°2 à 14,cmp-des-pres-adultes-centre-medico-psychologique
+3563,Rue Stanislas - N° impairs du N°1 à 61,cmp-des-pres-adultes-centre-medico-psychologique
+3564,Rue Stanislas - N° pairs du N°2 à 108,cmp-des-pres-adultes-centre-medico-psychologique
+3565,Avenue de Strasbourg,cmp-des-pres-adultes-centre-medico-psychologique
+3566,Rue Suzanne Regnault-Gousset,cmp-des-pres-adultes-centre-medico-psychologique
+3567,Passage Sébastien Bottin,cmp-des-pres-adultes-centre-medico-psychologique
+3568,Rue Sébastien Bottin,cmp-des-pres-adultes-centre-medico-psychologique
+3569,Rue Sébastien Leclerc,cmp-des-pres-adultes-centre-medico-psychologique
+3570,Rue des Sœurs Macaron,cmp-des-pres-adultes-centre-medico-psychologique
+3571,Sentier Talboux,cmp-jacquard
+3572,Rue des Tanneries,cmp-des-pres-adultes-centre-medico-psychologique
+3573,Sentier des Tanneries,cmp-des-pres-adultes-centre-medico-psychologique
+3574,Rue du Tapis vert,cmp-des-pres-adultes-centre-medico-psychologique
+3576,Rue Thierry Alix,cmp-des-pres-adultes-centre-medico-psychologique
+3578,Rue de Thionville,cmp-jacquard
+3580,Rue des Tiercelins - N° impairs du N°1 à 55,cmp-des-pres-adultes-centre-medico-psychologique
+3581,Rue des Tiercelins - N° pairs du N°2 à 84,cmp-des-pres-adultes-centre-medico-psychologique
+3582,Rue des Tiercelins - N° pairs du N°98 à 98,cmp-des-pres-adultes-centre-medico-psychologique
+3585,Rue Tourtel,cmp-des-pres-adultes-centre-medico-psychologique
+3588,Rue Trouillet,cmp-des-pres-adultes-centre-medico-psychologique
+3589,Rue de la Tuilerie,cmp-jacquard
+3591,Impasse Turinaz,cmp-jacquard
+3592,Rue Turinaz,cmp-jacquard
+3593,Rue de Turique,cmp-jacquard
+3595,Allée Utrillo,cmp-des-pres-adultes-centre-medico-psychologique
+3596,Allée Van Gogh,cmp-des-pres-adultes-centre-medico-psychologique
+3597,Rue de la Vanne,cmp-des-pres-adultes-centre-medico-psychologique
+3599,Rue Vauban,cmp-jacquard
+3600,Rue de Vaucouleurs - N° impairs du N°71 à 75,cmp-jacquard
+3601,Rue de Vaucouleurs - N° pairs du N°74 à 90,cmp-jacquard
+3603,Rue Vayringe,cmp-des-pres-adultes-centre-medico-psychologique
+3604,Rue de Verdun,cmp-jacquard
+3605,Rue Verlaine,cmp-jacquard
+3607,Rue de Vic,cmp-des-pres-adultes-centre-medico-psychologique
+3608,Rue Victor,cmp-des-pres-adultes-centre-medico-psychologique
+3608,Rue Victor,cmp-jacquard
+3609,Square Victor Basch,cmp-des-pres-adultes-centre-medico-psychologique
+3610,Allée Victor Huel,cmp-jacquard
+3611,Rue Victor Hugo,cmp-des-pres-adultes-centre-medico-psychologique
+3611,Rue Victor Hugo,cmp-jacquard
+3612,Ruelle Victor Hugo,cmp-jacquard
+3613,Impasse Victor Lemoine,cmp-jacquard
+3614,Rue Victor Lemoine,cmp-des-pres-adultes-centre-medico-psychologique
+3614,Rue Victor Lemoine,cmp-jacquard
+3615,Rue Victor Poirel,cmp-des-pres-adultes-centre-medico-psychologique
+3616,Rue Victor Prouvé,cmp-des-pres-adultes-centre-medico-psychologique
+3616,Rue Victor Prouvé,cmp-jacquard
+3618,Sentier des Vignes,cmp-jacquard
+3619,Rue Villa Verdier,cmp-des-pres-adultes-centre-medico-psychologique
+3620,Place du Village,cmp-des-pres-adultes-centre-medico-psychologique
+3621,Village Lobau,cmp-des-pres-adultes-centre-medico-psychologique
+3622,Place du Village Lobau,cmp-des-pres-adultes-centre-medico-psychologique
+3623,Rue Villebois Mareuil,cmp-jacquard
+3624,Rue de Villers - N° impairs du N°11 à 45,cmp-jacquard
+3625,Rue de Villers - N° pairs du N°12 à 56,cmp-jacquard
+3626,VDA Vinaigriers,cmp-des-pres-adultes-centre-medico-psychologique
+3627,Sentier des Vinaigriers,cmp-des-pres-adultes-centre-medico-psychologique
+3628,Boulevard du Vingt et unième Régiment d'Aviation,cmp-des-pres-adultes-centre-medico-psychologique
+3629,Rue du Vingt-sixième Régiment d'Infanterie,cmp-des-pres-adultes-centre-medico-psychologique
+3630,Avenue du Vingtième Corps - N° impairs du N°1 à 37,cmp-des-pres-adultes-centre-medico-psychologique
+3631,Avenue du Vingtième Corps - N° impairs du N°37 à 143,cmp-des-pres-adultes-centre-medico-psychologique
+3632,Avenue du Vingtième Corps - N° pairs du N°2 à 42,cmp-des-pres-adultes-centre-medico-psychologique
+3633,Avenue du Vingtième Corps - N° pairs du N°48 à 88,cmp-des-pres-adultes-centre-medico-psychologique
+3634,Rond-point Viray,cmp-jacquard
+3635,Rue de Viray,cmp-jacquard
+3636,Rue Virginie Mauvais,cmp-des-pres-adultes-centre-medico-psychologique
+3637,Rue de la Visitation,cmp-des-pres-adultes-centre-medico-psychologique
+3638,Ruelle de Vitrimont,cmp-des-pres-adultes-centre-medico-psychologique
+3639,Rue de Vittel,cmp-jacquard
+3640,Place des Vosges,cmp-des-pres-adultes-centre-medico-psychologique
+3641,Terrasse des Vosges,cmp-jacquard
+3642,Rue Winston Churchill,cmp-jacquard
+3643,Square Yser,cmp-jacquard

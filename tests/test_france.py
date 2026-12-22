@@ -290,6 +290,22 @@ def test_mulhouse_streets(data: dict, france: dict) -> None:
     assert all(s[3] is not None and "N°" not in s[0] for s in rows)
 
 
+def test_nancy_streets(data: dict, france: dict) -> None:
+    """Nancy has the street table of the CPN tool instead of its 5 ANAP
+    parts: the CMP Jacquard (54G04, child 54I04, the only one the ANAP map
+    pairs with it) or the CMP des Prés (54G05, which the map pairs with 54I02
+    and 54I04: no child sector). Streets cut between CMPs carry their house
+    numbers, e.g. "Avenue de Boufflers - N° impairs du N°53 à 271": 54G04.
+    Each row links the page of its CMP."""
+    merged = merge_data(data, france)
+    nancy = next(c for c in merged["communes"] if c["insee"] == "54395")
+    assert nancy["streets"] and nancy["parts"] == [] and nancy["g"] == "cpn-nancy-rues"
+    rows = [s for s in merged["streets"] if merged["communes"][s[1]] is nancy]
+    assert {(s[4], s[5]) for s in rows} == {("54G04", "54I04"), ("54G05", "")}
+    assert ["Boufflers avenue", "Impairs 53 > 271", [[1, 53, 271]], "54G04", "54I04", "cmp-jacquard"] in [[s[0], *s[2:]] for s in rows]
+    assert all(s[3] is not None and "N°" not in s[0] and " - " not in s[0] for s in rows)
+
+
 def test_reims_streets(data: dict, france: dict) -> None:
     """Reims has the street list of the EPSM de la Marne (2013) instead of
     its 4 ANAP parts, the child sector being the only one the ANAP map gives
