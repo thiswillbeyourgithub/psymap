@@ -10336,6 +10336,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-argentan-61g02-2026.html",
         "keep_finess": True,
     },
+    # Santé.fr (ROR) fiche of the CHD La Candélie child CMP in Nérac, a 47I01 commune
+    # by the ANAP sector map (the fiche names no sector). The other FINESS units of
+    # the sector stay listed after it (keep_finess).
+    "sante-fr-cmp-enfants-nerac-47i01": {
+        "name": "Fiche « CMP enfants Nérac » (47I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants Nérac (47I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/nerac/hdj-hopital-de-jour-cattp-cmp-de-lalbret-chd-la-candelie/cmp-enfants-centre-medico-psychologique-nerac",
+        "archive_pending": True,
+        "sha256": "d75d0de4e9a4e7b180154b6e25f036db029d90badf1f7bef605adfe2fe9a30da",
+        "file": "sante-fr-cmp-enfants-nerac-47i01-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
