@@ -593,6 +593,8 @@ Fiches de l'annuaire des établissements de la FHF (CH de la Haute-Marne, mises 
 - "fhf-epsm-vendee-cmp-noirmoutier": transcribed_cmps.py (Vendée, web page, keep_finess).
 - "fhf-epsm-vendee-cmp-ile-d-yeu": transcribed_cmps.py (Vendée, web page, keep_finess).
 - "fhf-ch-belair-millepertuis-givet": transcribed_cmps.py (Ardennes, web page, keep_finess).
+- "esmpi-psychiatrie-adulte": transcribed_cmps.py (Isère, web page, keep_finess).
+- "esmpi-enfants-adolescents": transcribed_cmps.py (Isère, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9470,6 +9472,32 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "dc6016ef595a791b063403a3520917b501b8578d99da9c485d8fac3c7cac6b72",
         "file": "fhf-ch-belair-millepertuis-givet-2026.html",
+        "keep_finess": True,
+    },
+    # Adult and child pages of the ESM Portes de l'Isère (Fondation Georges Boissel), updated
+    # October 2026, archived by Save Page Now. Each unit card gives its sector code. Only the
+    # Isère rhodanienne sectors (38G14, 38G15, 38I07) are taken, the Nord-Isère ones already
+    # have Santé.fr pages. FINESS units kept (keep_finess).
+    "esmpi-psychiatrie-adulte": {
+        "name": "Page « Psychiatrie adulte », ESM Portes de l'Isère (Fondation Georges Boissel), octobre 2026",
+        "title": "ESM Portes de l'Isère, psychiatrie adulte",
+        "edition": "octobre 2026",
+        "url": "https://esm.fondation-boissel.fr/psychiatrie-adulte/",
+        "archive": "https://web.archive.org/web/20261222131137id_/https://esm.fondation-boissel.fr/psychiatrie-adulte/",
+        "pinned": "archive",
+        "sha256": "294a10c495702a38aa3bd68dcac911cfeb506cf4c7c5a643030cb338d05029b3",
+        "file": "esmpi-psychiatrie-adulte-2026.html",
+        "keep_finess": True,
+    },
+    "esmpi-enfants-adolescents": {
+        "name": "Page « Périnatalité, enfants et adolescents », ESM Portes de l'Isère (Fondation Georges Boissel), octobre 2026",
+        "title": "ESM Portes de l'Isère, périnatalité, enfants et adolescents",
+        "edition": "octobre 2026",
+        "url": "https://esm.fondation-boissel.fr/perinatalite-enfants-adolescents/",
+        "archive": "https://web.archive.org/web/20261222131213id_/https://esm.fondation-boissel.fr/perinatalite-enfants-adolescents/",
+        "pinned": "archive",
+        "sha256": "752db936397266f03c0b7c65d9ddbeca93107831ac2987ccd738f2415bee8903",
+        "file": "esmpi-enfants-adolescents-2026.html",
         "keep_finess": True,
     },
 }

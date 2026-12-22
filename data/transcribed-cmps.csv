@@ -1431,3 +1431,9 @@ fhf-epsm-vendee-cmp-cattp-hdj-challans,0,85I01,CMP CATTP Hôpital de jour Challa
 fhf-epsm-vendee-cmp-noirmoutier,0,85I01,CMP Noirmoutier,"Espace Grain de Sel, 18 rue de la Poste, 85330 Noirmoutier-en-l'Île",02 51 35 44 08,
 fhf-epsm-vendee-cmp-ile-d-yeu,0,85I01,CMP Île d'Yeu,"34 rue du Puits Neuf, 85350 L'Île-d'Yeu",02 51 35 44 08,
 fhf-ch-belair-millepertuis-givet,0,08G01,Centre médico-psychologique Millepertuis,"29 rue Thiers, 08600 Givet",03 24 42 73 07,FINESS donne le 03 24 42 73 73.
+esmpi-psychiatrie-adulte,0,38G14,CMP de Vienne,"Rue des Frères Lumière, ZA du Château Malissol, 38200 Vienne",04 74 19 42 00,Code de secteur donné par la page.
+esmpi-psychiatrie-adulte,0,38G15,CMP adultes de Péage-de-Roussillon,"1 ter rue de la République, 38550 Péage-de-Roussillon",04 74 11 12 30,Code de secteur donné par la page.
+esmpi-psychiatrie-adulte,0,38G15,CMP et CATTG adultes de Beaurepaire,"34 avenue Jean Jaurès, 38270 Beaurepaire",04 74 79 00 59,Code de secteur donné par la page.
+esmpi-enfants-adolescents,0,38I07,CMP et CATTG enfants de Péage-de-Roussillon,"1 ter rue de la République, 38550 Le Péage-de-Roussillon",04 74 86 19 36,Code de secteur donné par la page.
+esmpi-enfants-adolescents,0,38I07,CMP et CATTG enfants de Vienne,"1 place des Allobroges, 38200 Vienne",04 74 85 72 76,Code de secteur donné par la page.
+esmpi-enfants-adolescents,0,38I07,CMP et CATTG adolescents de Vienne,"Boulevard Michel Servet, 38200 Vienne",04 37 05 35 33,Code de secteur donné par la page.
