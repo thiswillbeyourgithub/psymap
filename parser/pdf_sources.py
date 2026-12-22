@@ -10362,6 +10362,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "b8f38ab7e409219345ebd3e9cedc35d3a30b356b384868ffc63f814eb2fd46fd",
         "file": "sante-fr-cmp-raphael-13i02-2026.html",
     },
+    # Santé.fr (ROR) fiche of the EPSAN child CMP in Saverne, coded I02 in its title,
+    # confirming the only 67I02 structure FINESS gave (the EPSAN site, with its
+    # sector brochures, did not answer).
+    "sante-fr-cmp-saverne-67i02": {
+        "name": "Fiche « CMP Saverne (I02) », EPSAN, Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Saverne (67I02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saverne/cmp-saverne-i02",
+        "archive_pending": True,
+        "sha256": "85cd5b7b80234d5e712f67973dfa170e5e2abe977f4d50ba1c6e8dbbd8b1653b",
+        "file": "sante-fr-cmp-saverne-67i02-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
