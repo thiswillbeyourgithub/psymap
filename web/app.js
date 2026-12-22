@@ -17,7 +17,7 @@ import {
   esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel, UNIT_LABELS,
   loadData, LOAD_ERROR, showError, webLink, initPage, adaptiveDebounce, SITE,
   RECENT_KEY, pruneRecent, addRecent, debugMode, formatLogs,
-  compareVersions, unseenVersions, takeSeenVersion, changelogHtml, storageGet, storageSet,
+  compareVersions, unseenVersions, takeSeenVersion, changelogHtml, storageGet, storageSet, inseeDept,
 } from "./common.js";
 
 const GEOCODER = "https://data.geopf.fr/geocodage/search";
@@ -695,7 +695,8 @@ async function geocode() {
     const json = await resp.json();
     // Only addresses of the departments searched (those of the zone).
     const depts = new Set(idx.communes.map((c) => c.d));
-    const feats = (json.features || []).filter((f) => depts.has((f.properties.postcode || "").slice(0, 2)));
+    // By INSEE code, not postcode: Corsican postcodes start with "20".
+    const feats = (json.features || []).filter((f) => depts.has(inseeDept(f.properties.citycode || "")));
     box.innerHTML = feats.length
       ? `<div class="sugg">Adresses officielles : ${feats
           .map((f) => {

@@ -9,7 +9,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import {
   esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, showError, LOAD_ERROR, parseConfigVersion, isNewDeploy, watchForUpdates, UPDATE_CHECK_MS, debugMode, formatLogs, REDACTED, adaptiveDebounce,
   holder, unitCode, sectorKind, unitKinds, unitLabel, src, sourceLink, placeIssues, issuesHtml, issueText, tierBadge, tierHtml, mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
-  parseVersion, compareVersions, unseenVersions, takeSeenVersion, changelogHtml, CHANGELOG_SEEN_KEY, storageGet, storageSet,
+  parseVersion, compareVersions, unseenVersions, takeSeenVersion, changelogHtml, CHANGELOG_SEEN_KEY, storageGet, storageSet, inseeDept,
 } from "../web/common.js";
 import { statusHtml } from "../web/status.js";
 import "../web/logger.js";
@@ -639,4 +639,13 @@ test("changelogHtml escapes every text", () => {
   const html = changelogHtml([{ version: "0.21.0", date: "2026-12-14", sections: [{ title: "Nouveautés", items: ["<b>x</b> & y"] }] }]);
   assert.equal(html, '<section class="release"><h3>Version 0.21.0 <span class="small">(14/12/2026)</span></h3><h4>Nouveautés</h4><ul><li>&lt;b&gt;x&lt;/b&gt; &amp; y</li></ul></section>');
   assert.equal(changelogHtml([]), "");
+});
+
+test("inseeDept: Corsica by INSEE code, overseas on three characters", () => {
+  // The BAN filter of app.js compared the postcode ("20000") with the
+  // department ("2A") and dropped every Corsican address.
+  assert.equal(inseeDept("2A004"), "2A");
+  assert.equal(inseeDept("75056"), "75");
+  assert.equal(inseeDept("97411"), "974");
+  assert.ok(data.communes.every((c) => c.d === inseeDept(c.insee)));
 });

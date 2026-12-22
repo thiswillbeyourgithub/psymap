@@ -639,6 +639,20 @@ export function sourcesText(data, keys) {
   return out.join(" ; ");
 }
 
+/**
+ * Department of a commune from its INSEE code: two characters ("2A004" is
+ * in "2A", where the postcode starts with "20"), three overseas ("97411"
+ * is in "974").
+ * @param {string} insee commune code, e.g. the BAN "citycode"
+ * @returns {string} department code
+ * @example inseeDept("75056") // "75"
+ * @example inseeDept("2B033") // "2B"
+ * @example inseeDept("97411") // "974"
+ */
+export function inseeDept(insee) {
+  return insee.slice(0, insee.startsWith("97") ? 3 : 2);
+}
+
 /*
  * Zones of the zone selector (index.html, app.js). "idf" is the historical
  * coverage, from the Psycom guides; "fr" adds the departments read from
