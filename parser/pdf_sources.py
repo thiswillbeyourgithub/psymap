@@ -10172,6 +10172,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-montlucon-03i03-2026.html",
         "keep_finess": True,
     },
+    "sante-fr-cmp-adulte-saint-michel-29g12": {
+        "name": "Fiche « CMP adultes Saint-Michel de Quimperlé » (29G12), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes Saint-Michel de Quimperlé (29G12)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/quimperle/ghbs-cmp-cattp-st-michel/cmp-adulte-saint-michel-29g12",
+        "archive_pending": True,
+        "sha256": "66a0276ce2348540eb95d614825821efc530874e7fff4a41e2590eb29d84cdbf",
+        "file": "sante-fr-cmp-adulte-saint-michel-29g12-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
