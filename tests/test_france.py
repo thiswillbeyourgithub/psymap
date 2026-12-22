@@ -214,3 +214,14 @@ def test_transcribed_page_keeps_all_cmps(france: dict) -> None:
     antennas, which FINESS had, besides Saint-Malo."""
     names = {s["n"] for s in france["sectors"]["35I01"]["st"]}
     assert {"CMPEA de Saint-Malo", "CMPEA de Baguer-Pican", "CMPEA de Dinard"} <= names
+
+
+def test_rows_without_postcode_drop_their_finess_copy(france: dict) -> None:
+    """A source row without postcode (the CH Châteauroux-Le Blanc page gives
+    "9 bis Bd Chanzy" under the heading of its town) drops the FINESS copy at
+    the same address, while a FINESS unit sharing only the central phone of
+    another site stays (the Mer antenna of 41G02, phone of the Blois CMP)."""
+    names = lambda code: [x["n"] for x in france["sectors"][code]["st"]]  # noqa: E731
+    assert "Centre Medico Psychologiques Enfants le Blanc" not in names("36I01")
+    assert "CMP enfants du Blanc (CH Châteauroux-Le Blanc)" in names("36I01")
+    assert "Centre Medico Psychologique Adultes Antenne de Mer" in names("41G02")

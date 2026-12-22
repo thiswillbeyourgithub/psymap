@@ -1501,3 +1501,8 @@ sante-fr-cmp-adulte-st-hippolyte-du-fort-30g07,0,30G07,CMP adulte de Saint-Hippo
 sante-fr-cmp-adulte-quintin-22g02,0,22G02,CMP adulte de Quintin,"8 Rue de la Corderie, 22800 Quintin",02 96 74 93 94,
 sante-fr-cmp-adulte-callac-22g02,0,22G02,CMP adulte de Callac,"14 Rue Charles le Goffic, 22160 Callac",02 96 45 53 29,
 sante-fr-cmp-adulte-bessieres-31g08,0,31G08,CMP adulte de Bessières,"68 Chemin Lassalle, 31660 Bessières",05 61 43 45 90,
+ch-estran-psmea,1,50I03,CMP enfants d'Avranches,22 rue du Docteur Eugène Béchet,02 33 79 41 41,"À Avranches. Secteur ANAP de la commune, la plaquette ne donne pas de code."
+ch-estran-psmea,1,50I03,CMP enfants de Granville,12 boulevard d’Hauteserve,02 33 50 25 39,"À Granville. Secteur ANAP de la commune, la plaquette ne donne pas de code."
+ch-estran-psmea,1,50I03,CMP enfants de Saint-Hilaire-du-Harcouët,Place de Bretagne,02 33 49 42 26,"À Saint-Hilaire-du-Harcouët. Secteur ANAP de la commune, la plaquette ne donne pas de code."
+ch-estran-psmea,1,50I03,CMP enfants de Pontorson,62 rue de Caugé,02 33 60 20 30,"À Pontorson. Secteur ANAP de la commune, la plaquette ne donne pas de code."
+ch-estran-psmea,1,50I03,CMP enfants annexe de Saint-James,Hôpital de Saint James,02 33 60 20 30,"À Saint-James. Secteur ANAP de la commune, la plaquette ne donne pas de code."

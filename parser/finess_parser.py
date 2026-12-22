@@ -220,6 +220,11 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     street words (street types aside) must match while the house numbers
     may differ (a CMP that moved along its street), or, in the same
     postcode, they share a phone (a CMP that moved to another street).
+    An address without postcode (a leaflet giving the town as a heading,
+    transcribed_cmps note "À Avranches.") matches on its street words or a
+    shared phone, the sector standing for the town (words like Saint or
+    Hôpital aside), unless the house numbers
+    (anywhere in the street: "Hôpital Clocheville 49 Bd Béranger") differ.
 
     >>> c = lambda n, a: Cmp(code="03G01", name=n, address=a, phones=[], page=0)
     >>> s = c("CMP adultes", "107 Rue Jean de Lingendes, 03290 Dompierre-sur-Besbre")
@@ -255,6 +260,20 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     (True, False)
     >>> same_structure(c("CMP enfants", "Avenue de saint louis, 13015 Marseille"), c("CMP le Parc", "50, avenue Andre Roussin, 13016 Marseille 16e"))
     False
+    >>> e = Cmp(code="50I03", name="CMP enfants de Granville", address="12 boulevard d'Hauteserve", phones=["02 33 50 25 39"], page=1)
+    >>> same_structure(e, Cmp(code="50I03", name="CMP de Granville", address="12, bd d'Hauteserve, 50400 Granville", phones=[], page=0))
+    True
+    >>> same_structure(e, Cmp(code="50I03", name="CMP de Granville", address="29, rue Saint Paul, 50400 Granville", phones=["02 33 50 25 39"], page=0))
+    False
+    >>> same_structure(c("CMP enfants", "22 rue du Docteur Eugène Béchet"), c("CMP d'Avranches", "22, boulevard du Dr Eugene Bechet, 50300 Avranches")), same_structure(e, c("CMP", "4 rue du Champ de Course"))
+    (True, False)
+    >>> same_structure(c("CMP", "Hôpital Clocheville 49 Bd Béranger"), c("CMP Oreste", "66, boulevard Beranger, 37000 Tours"))
+    False
+    >>> same_structure(c("CMP annexe", "Hôpital de Saint James"), c("CMP de Granville", "29, rue Saint Paul, 50400 Granville"))
+    False
+    >>> same_structure(Cmp(code="41G02", name="CMP adultes de Blois", address="50 Rue Florimond Robertet", phones=["02 54 74 05 21"], page=0),
+    ...                Cmp(code="41G02", name="CMP Antenne de Mer", address="7, impasse Saint Hilaire, 41500 Mer", phones=["02 54 74 05 21"], page=0))
+    False
     >>> a = c("CMP des Arènes", "2 et 4, rue de Négogousses, 31000 Toulouse")
     >>> same_structure(a, c("CMP adulte", "4 Rue de Negogousses, 31100 Toulouse")), same_structure(a, c("CMP adulte", "6 Rue de Negogousses, 31100 Toulouse"))
     (True, False)
@@ -264,17 +283,22 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     if moved and not all(re.search(r"\bCMP|\bCENTRE MEDICO.?PSYCHOLOGIQUE", norm(x.name)) for x in (a, b)):
         return False
     place = [re.fullmatch(r"(.*)\b(\d{5})\b(.*)", norm(x.address)) for x in (a, b)]
-    if not place[0] or not place[1]:
+    if not any(place):
         return False
-    street, cp, town = zip(*(p.groups() for p in place))
+    street, cp, town = zip(*(p.groups() if p else (norm(x.address), "", "") for p, x in zip(place, (a, b))))
     words = [set(re.findall(r"[A-Z]{4,}", x)) for x in street]
     named = (words[0] & words[1]) - {w for v in STREET_TYPES.values() for w in norm(v).split()}
+    if not all(place):
+        num = [set(re.findall(r"\d+", m.group())) if (m := re.search(r"\b\d+(?:\s*(?:,|ET|-|&)\s*\d+)*\b", x)) else set() for x in street]
+        if num[0] and num[1] and not num[0] & num[1]:
+            return False
+        return bool(named - {"SAINT", "SAINTE", "HOPITAL", "CENTRE", "MAISON", "ESPACE"}) or bool(set(a.phones) & set(b.phones))
+    num = [set(re.findall(r"\d+", m.group())) if (m := re.match(r"\d+(?:\s*(?:,|ET|-|&)\s*\d+)*\b", x)) else set() for x in street]
     towns = sorted(re.sub(r" ?CEDEX.*", "", t).strip() for t in town)
     if cp[0] != cp[1] and (not (towns[1] + " ").startswith(towns[0] + " ") or not named):
         return False
     if moved:
         return bool(named) or (cp[0] == cp[1] and bool(set(a.phones) & set(b.phones)))
-    num = [set(re.findall(r"\d+", m.group())) if (m := re.match(r"\d+(?:\s*(?:,|ET|-|&)\s*\d+)*\b", x)) else set() for x in street]
     if num[0] and num[1]:
         return bool(num[0] & num[1])
     return bool(words[0] & words[1])

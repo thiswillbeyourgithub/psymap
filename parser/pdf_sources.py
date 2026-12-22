@@ -414,6 +414,7 @@ being reviewed. Each one is parsed by its own module:
 - "esmpi-psychiatrie-adulte": transcribed_cmps.py (Isère, web page, keep_finess).
 - "esmpi-enfants-adolescents": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chu-tours-sectorisation-saint-pierre-des-corps": transcribed_cmps.py (Indre-et-Loire, web page).
+- "ch-estran-psmea": transcribed_cmps.py (Manche, a leaflet, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9995,6 +9996,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "bd298206582cb69ba6b98351f67cd29af58be9dfe764bed7d799980194841528",
         "file": "sante-fr-cmp-adulte-bessieres-31g08-2026.html",
         "append": True,
+    },
+    # Leaflet of the child and adolescent mental health pole (PSMEA) of the CH de l'Estran,
+    # July 2026 (Wayback capture pending). It gives no sector code: the CH de l'Estran runs the
+    # single child sector 50I03, which the ANAP gives to all these communes. FINESS units kept
+    # (keep_finess), FINESS also lists the CATTPs.
+    "ch-estran-psmea": {
+        "name": "Plaquette « Pôle santé mentale enfants et adolescents », CH de l'Estran, juillet 2026",
+        "title": "CH de l'Estran, pôle santé mentale enfants et adolescents",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-estran.fr/wp-content/uploads/2026/09/plaquette-pole-psmea-juillet-2026-VF.pdf",
+        "archive_pending": True,
+        "sha256": "ce3b98467df233404044802f9351d6f096baeb6860a97224192a5b96afa16339",
+        "file": "ch-estran-psmea-2026.pdf",
+        "keep_finess": True,
     },
 }
 
