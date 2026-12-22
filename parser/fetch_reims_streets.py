@@ -48,35 +48,18 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from downloads import get  # noqa: E402
 from paths import REIMS_STREETS_FILE  # noqa: E402
-from street_tables import write_table  # noqa: E402
+from street_tables import line_triples, write_table  # noqa: E402
 
 PDF_URL = "https://web.archive.org/web/20200919142306id_/http://epsm-marne.fr/IMG/pdf/SectorisationpsychiatrieREIMSv2013.pdf"
 CANTON_RE = re.compile(r"\d{1,2}(?:&\d{1,2})*")
 SECTOR_RE = re.compile(r"51G\d\d")
 
 
-def streets(text: str) -> list[tuple[str, str, str]]:
-    """
-    The (street, canton, sector) of the text of a page.
-
-    Examples
-    --------
-    >>> streets("NOM de VOIE\\nA\\nAbbé Miroy (rue)\\n4\\n51G06\\nDanemark (place du)\\n8&10\\n51G06\\njuin 2013\\n")
-    [('Abbé Miroy (rue)', '4', '51G06'), ('Danemark (place du)', '8&10', '51G06')]
-    """
-    lines = [line.strip() for line in text.splitlines() if line.strip()]
-    return [
-        (lines[i], lines[i + 1], lines[i + 2])
-        for i in range(len(lines) - 2)
-        if CANTON_RE.fullmatch(lines[i + 1]) and SECTOR_RE.fullmatch(lines[i + 2])
-    ]
-
-
 @click.command()
 def main() -> None:
     """Download the Reims street list of the EPSM de la Marne into data/streets-reims.csv."""
     doc = fitz.open(stream=get(PDF_URL), filetype="pdf")
-    rows = [(n, *s) for n, page in enumerate(doc, 1) for s in streets(page.get_text())]
+    rows = [(n, *s) for n, page in enumerate(doc, 1) for s in line_triples(page.get_text(), CANTON_RE, SECTOR_RE)]
     sha = write_table(REIMS_STREETS_FILE, [dict(zip(("page", "voie", "canton", "secteur"), r)) for r in rows])
     logger.info(f"wrote {REIMS_STREETS_FILE} ({len(rows)} rows): now update STREET_SOURCES sha256 {sha!r}")
 

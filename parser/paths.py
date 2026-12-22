@@ -52,6 +52,10 @@ REIMS_STREETS_FILE : Path
     Versioned table of the streets of Reims with their canton and adult
     sector in the EPSM de la Marne list (written by fetch_reims_streets.py,
     read by street_tables.py).
+ROUEN_STREETS_FILE : Path
+    Versioned table of the streets of Rouen with their child and adult
+    sectors in the CH du Rouvray list (written by fetch_rouen_streets.py,
+    read by street_tables.py).
 WEB_DIR : Path
     The static web app, served or published as is.
 CHANGELOG_DIR : Path
@@ -79,6 +83,7 @@ TOURS_STREETS_FILE = ROOT / "data" / "streets-tours.csv"
 TOULOUSE_STREETS_FILE = ROOT / "data" / "streets-toulouse.csv"
 MULHOUSE_STREETS_FILE = ROOT / "data" / "streets-mulhouse.csv"
 REIMS_STREETS_FILE = ROOT / "data" / "streets-reims.csv"
+ROUEN_STREETS_FILE = ROOT / "data" / "streets-rouen.csv"
 WEB_DIR = ROOT / "web"
 CHANGELOG_DIR = ROOT / "docs" / "changelog"
 OUT_FILE = WEB_DIR / "data.jsonl"

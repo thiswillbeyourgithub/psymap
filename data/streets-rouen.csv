@@ -1,0 +1,982 @@
+page,voie,enfant,adulte
+1,11 Novembre 1918 (rue du),I03,5
+1,Ambroise Fleury (rue),I02,3
+1,19 Avril 1944 (place du),I02,3
+1,Amédée Dormoy (rue),I03,5
+1,39e Régiment d’Infanterie (place du),I02,3
+1,Amédée Mereaux (rue),I03,5
+1,74e Régiment d’Infanterie (rue du),I01,9
+1,Amédée Porraz (rue),I03,5
+1,8 Mai 1945 (rue du),I02,3
+1,Amiens (rue d’),I02,3
+1,Abbé Bazire (rue),I03,5
+1,Amiral Cécille (rue),I01,9
+1,Abbé Cochet (rue),I02,3
+1,Anatole France (rue),I02,3
+1,"Abbé Colas (impasse, rue)",I03,5
+1,Ancien Hôtel de Ville (pass. de l'),I02,3
+1,Abbé de l’Epée (rue),I02,3
+1,Ancienne Prison (rue de l’),I02,3
+1,Abbé Lemire (rue),I01,9
+1,Anciens Moulins (pass. des),I02,3
+1,Abbé Vacandard (rue de l'),I03,5
+1,André Deroque (Dr),I03,5
+1,Abreuvoir (rue de l’),I03,5
+1,"André Raimbourg dit ""Bourvil"" (rue)",I03,5
+1,Acacias (rue des),I01,9
+1,André Gide (rue),I02,3
+1,Accard (rue),I02,3
+1,André Maurois (square),I02,3
+1,Achille Flaubert (rue),I03,5
+1,Anglais (rue aux),I01,9
+1,Achille Fournier (rue),I03,5
+1,Annie de Pène (rue),I03,5
+1,Adolphe Chéruel (rue),I02,3
+1,Antheaume (rue),I03,5
+1,Adrien Auzout (impasse),I02,3
+1,Antilles (quai des),I03,5
+1,Adrien Pasquier (rue),I02,3
+1,Antoine de St Exupéry (rue),I03,5
+1,Afrique (quai d’),I03,5
+1,"Anvers (rue, impasse)",I03,5
+1,Agasse (rue),I03,5
+1,Argovie (allée d’),I03,5
+1,Agate (rue de l’),I03,5
+1,Aristide Briand (av.),I03,5
+1,Aître St Maclou (pl. de l’),I02,3
+1,Armand Carrel (rue),I02,3
+1,Aître St Nicaise (rue de l’),I02,3
+1,Arnaud (rue),I03,5
+1,Alain (place),I02,3
+1,Arpents (rue des),I02,3
+1,Alain Blanchard (rue),I02,3
+1,Arquebusiers (impasse des),I03,5
+1,Albane (cour d’),I02,3
+1,Arromanches (allée d’),I03,5
+1,Albert 1er (rue),I01,9
+1,Arsins (rue des),I02,3
+1,Albert Camus (rue),I03,5
+1,Arsins (rue des) 1 à 5,I02,3
+1,Albert Dupuis (rue),I03,5
+1,Arthur Lecaplain (rue),I03,5
+1,Albert Glatigny (rue),I01,9
+1,Arts (place des),I02,3
+1,Albert Lebourg (rue),I03,5
+1,Arts réunis (rue des),I01,9
+1,Albert Maillard (allée),I01,9
+1,Auguste Guéroult (rue),I03,5
+1,Albert Roussel (rue),I03,5
+1,Auguste Houzeau (rue),I02,3
+1,Albert Sorel (rue),I01,9
+1,Auguste Leblond (rue),I03,5
+1,Alexandre Barrabé (rue),I01,9
+1,Auguste Ridel (rue),I03,5
+1,Alexandre Ribot (rue),I03,5
+1,Augustins (rue des),I02,3
+1,Alfred de Musset (place),I03,5
+1,Avalasse (rue de l’),I03,5
+1,Alger (rue d’),I03,5
+1,Bac (rue du),I02,3
+1,Algérie (quai),I01,9
+1,Bailliage (rue du),I02,3
+1,Alphonse Daudet (rue),I01,9
+1,Bammeville (rue),I01,9
+1,Alsace Lorraine,I02,3
+1,Bapeaume (rue de),I03,5
+2,Barcelone,I01,9
+2,Barbay d'aurevilly,I01,9
+2,Barthélémy (place),I02,3
+2,Boucheries Saint Ouen (rue des),I02,3
+2,Basnage (rue des),I02,3
+2,Boulet (impasse),I03,5
+2,Basse (rue),I03,5
+2,Boulingrin (place du),I03,5
+2,Basse Vieille Tour (place de la),I02,3
+2,Bouquet (rue),I03,5
+2,Bayeux (allée de),I03,5
+2,Bourbaki (rue),I01,9
+2,Beaulieu (impasse),I03,5
+2,Bourg l’Abbé (rue),I02,3
+2,Beaulieu (rue),I03,5
+2,"Bourgogne (rue de, imp. de)",I03,5
+2,Beauvoisine (place),I03,5
+2,Bourse (quai de la),I02,3
+2,Beauvoisine (rampe) 2 à 54,I03,5
+2,Bouvreuil (rampe),I03,5
+2,Beauvoisine (rue) 1 à 67 et 2 à 68,I03,5
+2,Bouvreuil (rue),I02,3
+2,Beauvoisine (rue) 70 et suivants,I02,3
+2,Bovary (résidence),I03,5
+2,Bec (rue du),I02,3
+2,Braquehais Verdrel (rue),I03,5
+2,Beffroy (rue),I02,3
+2,Bras de Fer (rue),I03,5
+2,Begin (passage),I03,5
+2,Brazza (rue de),I03,5
+2,Beguines (rue des),I02,3
+2,Brémontier (rue),I01,9
+2,Bel Air (rue du),I03,5
+2,Bretagne (av. de),I01,9
+2,Belges (bd des),I03,5
+2,Brisout de Barneville (rue),I01,9
+2,Belle Épine (chemin de la),I03,5
+2,Broches (rue des),I03,5
+2,Bellevue (rue),I03,5
+2,Brutus,I02,3
+2,Bernard Bicheray (av.),I03,5
+2,Buffon (rue de),I03,5
+2,Bernard Bicheray (place),I03,5
+2,Cabaret (cour),I03,5
+2,Bernard Tissot (place),I03,5
+2,Caen (avenue de),I01,9
+2,Berne (rue de),I03,5
+2,Cage (rue de la),I02,3
+2,Bertrand (rue),I03,5
+2,Calende (place de la),I02,3
+2,Bihorel (rue de),I03,5
+2,Camélias (allée des),I01,9
+2,Binet (rue),I03,5
+2,Camille Pissaro (rue),I03,5
+2,Bizet (rue),I03,5
+2,"Camille Saint Saëns (rue, trémie)",I02,3
+2,Blainville (rue de),I03,5
+2,Campulley (rue de),I03,5
+2,Blaise Pascal (rue),I01,9
+2,Canada (place du),I03,5
+2,Bocquet (rue),I01,9
+2,Canadiens (avenue des),I01,9
+2,Boeufs (sente aux),I03,5
+2,Cantelles (rue des),I02,3
+2,Bois Chenu (rue du),I03,5
+2,Capucins (rue des),I02,3
+2,"Boisguilbert (bd de, quai de)",I03,5
+2,Carmélites (rue des),I02,3
+2,Bon Pasteur (passage du),I02,3
+2,Carmes (place des),I02,3
+2,Bon Air (impasse),I03,5
+2,Carmes (rue des),I02,3
+2,Bonnefoi (rue),I03,5
+2,Carnot (place),I01,9
+2,Bonne Nouvelle (place),I01,9
+2,"Caron (impasse, rue)",I02,3
+2,Bonnetiers (rue des),I02,3
+2,Carrefour (rue du),I03,5
+2,Bonsecours (route de),I03,5
+2,Carue (rue de la),I03,5
+2,Bons Enfants (rue des),I02,3
+2,Carville (impasse de),I03,5
+2,Boucher de Perthes (rue),I01,9
+2,Carville (rue de),I03,5
+3,Cathédrale (place de la),I02,3
+3,Cat Rouge (rue du),I03,5
+3,Cauchoise (place),I03,5
+3,Cherbourg (allée de),I03,5
+3,Cauchoise (rampe),I03,5
+3,Choisnard (rue),I03,5
+3,Cauchoise (rue),I02,3
+3,Chouquet (rue du),I03,5
+3,Cauville (rue de),I01,9
+3,Cideville (rue de),I02,3
+3,Cavelier de la Salle (quai),I01,9
+3,Cigogne (rue de la),I02,3
+3,Célestins (rue des),I02,3
+3,Cigogne du Mont (rue de la),I02,3
+3,Cercle (rue du),I02,3
+3,Cité Jardin (rue de la),I01,9
+3,Césaire Levillain (rue),I01,9
+3,Claude Debussy (rue),I03,5
+3,César Franck (rue),I03,5
+3,Claude Delvincourt (rue),I03,5
+3,Chaîne (rue de la),I02,3
+3,Claude Groulard (rue),I03,5
+3,Champ de Foire aux Boissons (rue du),I03,5
+3,Claude Monet (rue),I03,5
+3,Champ de Mars (rue du),I03,5
+3,Clémenceau (cours),I01,9
+3,"Champ de Mars (rue du, esplanade du)",I03,5
+3,Clément Ader (allée),I03,5
+3,Champ des Oiseaux (rue du),I03,5
+3,Clos des Marqueurs,I02,3
+3,Champ des Oiseaux ( impasse du),I03,5
+3,Clos Thirel (rue du),I03,5
+3,Champ du Pardon (rue du),I03,5
+3,Cognacq Jay (rue),I03,5
+3,Champlain (avenue),I01,9
+3,Coignebert (rue),I02,3
+3,Champmeslé (rue de la),I02,3
+3,Colette Yver (rue),I03,5
+3,Champs Maillets (rue des),I02,3
+3,Colombier (rue du),I03,5
+3,Champs St Gervais,I03,5
+3,Colonel Trupel (rue du),I02,3
+3,Change (rue du),I02,3
+3,Colonies ( quai),I01,9
+3,Chanoine Maubec (rue du),I03,5
+3,Commandant Charcot (rue du),I01,9
+3,Chanoines (rue des),I02,3
+3,Commandant Lherminier (rue du ),I01,9
+3,Chantereine (rue),I02,3
+3,Constantine (passage de),I03,5
+3,Chanzy (rue de),I01,9
+3,Constantine (rue de),I03,5
+3,Charles Angrand (rue),I03,5
+3,Contrat Social (rue du),I03,5
+3,Charles Baudelaire (rue),I01,9
+3,Corderie (rue de la),I03,5
+3,Charles Besselièvre (rue),I03,5
+3,Cordier (rue du),I02,3
+3,Charles Cros (allée),I03,5
+3,Corniche (route de la),I03,5
+3,Charles de Beaurepaire (rue),I03,5
+3,Côteau (rue du),I03,5
+3,Charles Dullin (rue),I03,5
+3,Côteaux de Repainville (les),I03,5
+3,Charles Gounod (rue),I03,5
+3,"Côte Blanche (rue de la, sente)",I03,5
+3,Charles Lenepveu (rue),I02,3
+3,Côte Ste Catherine (chemin de la),I03,5
+3,Charles Muller (rue),I03,5
+3,Cotonniers (place des),I01,9
+3,Charrettes (rue des),I02,3
+3,Coulon (rue),I03,5
+3,Chartreux (place des),I01,9
+3,Coupe (rue de la),I01,9
+3,"Chasse (imp. de la, rue de la)",I03,5
+3,Cours (rue du),I01,9
+3,Chasselièvre (rue),I03,5
+3,Cours la Reine (quai du),I01,9
+3,Châtelet (place du),I03,5
+3,Cousin (rue),I03,5
+3,Chemin Neuf (rue du),I03,5
+3,Couture (rue),I01,9
+3,Chemin des Dames (rue du),I01,9
+3,Crevier (rue),I03,5
+4,Croisset (chemin de),I03,5
+4,Croisset (Bvd),I03,5
+4,Croix d’Yonville (rue),I03,5
+4,Dohet (impasse),I03,5
+4,Croix de Fer (rue),I02,3
+4,Domrémy (rue),I03,5
+4,Croix de l’Épine (sente de la),I03,5
+4,Donjon (rue du),I02,3
+4,Croix de Pierre (place de la),I02,3
+4,Dorival et Chambellan (rue),I03,5
+4,Croix Verte (rue),I02,3
+4,Duboc (rue),I03,5
+4,Crosne (rue de),I02,3
+4,Ducastel (rue),I03,5
+4,Daliphard (rue),I02,3
+4,Duchamp Villon (passage),I01,9
+4,Dambourney (rue),I01,9
+4,Duclos (rue),I03,5
+4,Damiette (rue),I02,3
+4,"Dufay (rue, impasse)",I01,9
+4,Daniel Lavallée (rue),I02,3
+4,Duguay Trouin (rue),I03,5
+4,Dargent (rue),I03,5
+4,Dulong (rue),I02,3
+4,Darnétal (rte de),I03,5
+4,Dumont d’Urville (rue),I03,5
+4,David Ferrand (rue),I01,9
+4,Dupont Delporte (rue),I03,5
+4,Defrance (rue),I02,3
+4,Duval (rue),I01,9
+4,Delaforge (cité),I03,5
+4,Eau de Robec (rue),I02,3
+4,Démarest (rue),I01,9
+4,École (rue de l’),I02,3
+4,Descamps (rue),I03,5
+4,École Jules Ferry (chemin de l'),I03,5
+4,Descroizilles (rue),I03,5
+4,Écosse (rue d’),I02,3
+4,Desevaux (impasse),I03,5
+4,Écureuil (rue de l’),I02,3
+4,Deshays (rue),I02,3
+4,Écuyère (rue),I02,3
+4,Désiré Martin (rue),I03,5
+4,Edmond Flamand (rue),I01,9
+4,Desmousseaux (rue),I01,9
+4,Edouard Adam (rue),I02,3
+4,Desseaux (rue),I01,9
+4,Edouard Branly (rue),I03,5
+4,Deux Anges (rue des),I02,3
+4,Edouard Delamare Deboutteville (rue),I01,9
+4,Dieppe (allée de),I03,5
+4,Edouard Fortier (rue),I03,5
+4,Dieutre (rue),I03,5
+4,Église (impasse de l’),I01,9
+4,Dinanderie (rue),I02,3
+4,Église Saint Hilaire (parvis),I03,5
+4,Docks (rue des),I01,9
+4,Église Saint Gervais (place de l'),I03,5
+4,Docteur Alfred Cerné (place du),I02,3
+4,Église Saint Sever (place de l'),I01,9
+4,Docteur André Cauchois,I03,5
+4,Elbeuf (quai d’),I01,9
+4,Docteur André Derocque (rue du),I03,5
+4,Elbeuf (rue d’),I01,9
+4,Docteur Blanche (rue du),I02,3
+4,Élie (presqu’île),I01,9
+4,Docteur Dévé (rue du),I01,9
+4,Émendreville (rue d’),I01,9
+4,Docteur Gallouen (rue du),I03,5
+4,Émile Duchemin (bd),I03,5
+4,Docteur Léonard (rue du),I03,5
+4,Émile Duchemin (quai),I03,5
+4,Docteur Louis Duménil (rue du),I03,5
+4,Émile Duployé (rue),I03,5
+4,Docteur Merry Delabost (rue du),I01,9
+4,Émile Leudet (rue),I03,5
+4,Docteur Paul Hélot (rue du),I03,5
+4,Émile Masqueray (rue),I01,9
+4,Docteur Payenneville (rue du),I03,5
+4,Émile Thomas (rue),I03,5
+4,Docteur Rambert (rue du),I02,3
+4,Émile Verhaeren (rue),I02,3
+4,Docteur Seguin (rue du),I03,5
+4,Emmanuel Bondeville (rue),I01,9
+5,Emmurées (place des),I01,9
+5,Emmanuel Chabrier (rue),I03,5
+5,Emmurées (rue des),I01,9
+5,Fontenay (rue de),I02,3
+5,Enfer (rue d’),I02,3
+5,Fontenelle (rue de),I02,3
+5,Enfer d’) Impasse,I02,3
+5,Forfait (rue),I01,9
+5,Enseigne Renaud (rue de l’),I03,5
+5,Forgettes (rue des),I03,5
+5,Épargne (rue de l’),I03,5
+5,Fort Sainte Catherine (rue du),I01,9
+5,Épicerie (rue de l’),I02,3
+5,Fossés Louis VIII (rue des),I02,3
+5,Épine (rue de l’),I01,9
+5,Foulerie (rue de la),I02,3
+5,Érik Satie (rue),I03,5
+5,Four (rue du),I01,9
+5,Ernemont (rue d’),I03,5
+5,Framboisier (rue du),I03,5
+5,Ernest Esclangon (rue),I03,5
+5,"Franc Alleu (impasse du, rue du)",I03,5
+5,Ernest Laruelle (allée),I01,9
+5,Franc Alleu prolongée,I03,5
+5,Étameur (place de l’),I02,3
+5,France (quai de),I01,9
+5,Étienne Delarue (rue),I01,9
+5,France Libre (rue de la),I01,9
+5,Étoupée (rue),I02,3
+5,Francis Yard (rue),I03,5
+5,Eugène Boudin (rue),I02,3
+5,Franc Manoir (rue),I03,5
+5,Eugène Delacroix (allée),I02,3
+5,François Arago (rue),I01,9
+5,Eugène Dutuit (rue),I02,3
+5,François Couperin (rue),I03,5
+5,Eugène Noël (rue),I01,9
+5,François de Civille (rue),I02,3
+5,Europe (bd de l’),I01,9
+5,François Lamy (rue),I03,5
+5,Eustache de la Quérière (rue),I01,9
+5,Franz Liszt (rue),I03,5
+5,Évreux (allée d’),I02,3
+5,Fraternité (place de la),I01,9
+5,Faïenciers (place des),I01,9
+5,Fréchon (rue),I03,5
+5,Fardeau (rue du),I02,3
+5,Frédéric Bérat (pl. et rue),I03,5
+5,Farin (rue),I03,5
+5,Frédéric Chopin (rue),I03,5
+5,Faubourg Martainville (rue du),I03,5
+5,Frédéric Deschamps (rue),I03,5
+5,Faucon (rue),I02,3
+5,Frédéric Mistral (rue),I01,9
+5,Faulx (rue des),I02,3
+5,Frères Nicolle (rue des),I03,5
+5,Ferdinand de Lesseps (bd),I03,5
+5,Frères Pautremat (rue des),I01,9
+5,Ferdinand de Lesseps (quai),I03,5
+5,Frères Séhy (rue des),I01,9
+5,Ferdinand Marrou (rue),I03,5
+5,Fribourg (allée de),I03,5
+5,Ferme (rue de la),I01,9
+5,Gaillardbois (place du),I02,3
+5,Fernand Forest (allée),I03,5
+5,Gaillard Loiselet (parc),I01,9
+5,Figuier,I02,3
+5,Galiéni (résidence),I01,9
+5,Flahaut (rue),I02,3
+5,Galilée (rue),I03,5
+5,Flandre (impasse de),I02,3
+5,Gambetta (bd),I03,5
+5,Fleury (passage),I01,9
+5,Ganterie (rue) Impairs,I02,3
+5,Floquet (rue),I02,3
+5,Ganterie (rue) Pairs,I02,3
+5,Florence (rue de),I02,3
+5,Garde Monsieur (rue),I02,3
+5,Folie (rue de la),I01,9
+5,Gaston Boulet (quai),I03,5
+5,Fond de la Jatte (rue du),I03,5
+5,Gaston Contremoulins (rue),I01,9
+5,Fonderie (rue de la),I01,9
+5,Gaston Veyssière (rue),I03,5
+6,Général de Gaulle (place du),I02,3
+6,Gauguin (impasse),I03,5
+6,Général Giraud (rue du),I02,3
+6,"Guillaume Apollinaire (place, rue)",I03,5
+6,Général Leclerc (rue),I02,3
+6,Guillaume le Conquérant (rue),I02,3
+6,Général Sarrail (rue),I02,3
+6,Guillaume le Tailleur (rue),I03,5
+6,Genève (rue de),I03,5
+6,Guillaume Lion (porte),I02,3
+6,George Sand (rue),I01,9
+6,Guillibaud (rue),I03,5
+6,Georges Bouctot (rue),I03,5
+6,Gustave Flaubert (av.),I02,3
+6,Georges Cuvier (rue),I01,9
+6,Gustave Louvet (rue),I03,5
+6,Georges d’Amboise (rue),I03,5
+6,Gustave Robert (place),I03,5
+6,Georges Feydeau (rue),I01,9
+6,Guy de Maupassant (rue),I03,5
+6,Georges Guynemer (rue),I01,9
+6,Halage (chemin de),I01,9
+6,Georges Lanfry (rue),I02,3
+6,Hallettes (rue des),I02,3
+6,Georges Métayer (av.),I03,5
+6,Hallettes (sente des),I02,3
+6,Gérard de Nerval (rue),I01,9
+6,Hameau Saint Sever (allée du),I01,9
+6,Géricault (rue),I02,3
+6,Hameau des Brouettes (rue du),I01,9
+6,Germont (rue de),I02,3
+6,Harcourt (rue d’),I02,3
+6,Gessard (rue de),I01,9
+6,Haute Vieille Tour (place de la),I02,3
+6,Geuffroy (rue),I01,9
+6,Haut Mariage (impasse des),I03,5
+6,Gibert (rue),I03,5
+6,Havre (quai du),I02,3
+6,Giffard (impasse),I03,5
+6,Havre (route du),I03,5
+6,Giuseppe Verdi (rue),I03,5
+6,Hector Berlioz (rue),I03,5
+6,Glacière (rue de la),I02,3
+6,Hector Malot (rue),I03,5
+6,Gloria (impasse),I03,5
+6,Henri IV (place),I02,3
+6,Godalier (passage),I01,9
+6,Henri Barbusse (rue),I03,5
+6,Gord (chemin du),I01,9
+6,Henri de la Pommeraye (rue),I03,5
+6,"Grammont (av. de, pass.)",I01,9
+6,Henri Dunant (rue),I03,5
+6,Grammont (enclave de),I01,9
+6,Henri Farman (rue),I03,5
+6,Grand’Mare (chemin de la),I03,5
+6,"Henri Gadeau de Kerville (place, rue)",I01,9
+6,Grand’Mare (av. de la),I03,5
+6,Henri II de Plantagenêt (rue),I01,9
+6,Grand Cours (avenue du),I01,9
+6,Henri Lafosse (rue),I03,5
+6,"Grande Mesure (passage et rue de la,)",I02,3
+6,Henri Martin (rue),I01,9
+6,Grand Feu (rue du),I01,9
+6,Henri Rivière (rue),I03,5
+6,Grand Pont (rue),I02,3
+6,Henri Saint Pierre (rue),I03,5
+6,Granville (allée de),I03,5
+6,"Henri Vermont (rue, passage)",I03,5
+6,Gravier (passage du),I02,3
+6,Henri Wallon (rue),I03,5
+6,Grenouillette (rue de la),I01,9
+6,Henry Barbet (rue),I03,5
+6,Grieu (impasse),I03,5
+6,Herbière (rue),I02,3
+6,Grieu (rue),I03,5
+6,Herbouville (rue d’),I03,5
+6,Grivesnes (rue),I01,9
+6,Hêtraie (rue de la),I03,5
+6,Gros Horloge (rue du),I02,3
+6,Hoche (allée),I03,5
+6,Gruber (passage),I03,5
+6,Holker (rue),I01,9
+6,Guillaume d’Estouteville (rue),I03,5
+6,Hôpital (rue de l’),I02,3
+7,Hortensias (allée des),I01,9
+7,Horace Koechlin (rue),I01,9
+7,Hyacinthe Langlois (rue),I03,5
+7,Jean Philippe Rameau (rue),I03,5
+7,Impératrice Mathilde (rue),I01,9
+7,Jean Revel (rue),I03,5
+7,Industrie (rue de l’),I01,9
+7,Jean Rondeaux (av.),I01,9
+7,Industriel (boulevard),I01,9
+7,Jean Rondeaux (place),I01,9
+7,Isidore Rapp (rue),I03,5
+7,Jean Texcier (rue),I03,5
+7,Isigny (allée d’),I03,5
+7,Joffre (place),I01,9
+7,Jacquard (rue),I01,9
+7,John Holker (square),I01,9
+7,Jacques Anquetil (espace),I01,9
+7,Joris Karl Huysmans (rue),I03,5
+7,Jacques Anquetil (quai),I01,9
+7,José Maria de Hérédia (rue),I03,5
+7,Jacques Cartier (avenue),I01,9
+7,Joseph Court (rue),I03,5
+7,Jacques Chastellain (av.),I01,9
+7,Joseph Delattre (rue),I03,5
+7,Jacques Daviel (rue),I01,9
+7,Jouvenet (passage),I03,5
+7,Jacques Fouray (rue),I01,9
+7,Jouvenet (rue),I03,5
+7,"Jacques Lelieur (pl., trémie)",I02,3
+7,Joyeuse (rue de),I02,3
+7,Jacques Lelieur (rue),I02,3
+7,Juifs (rue aux),I02,3
+7,Jacques Villon (rue),I02,3
+7,Jules Adeline (rue),I01,9
+7,Jaddoule (rue),I03,5
+7,Jules Leveillé (cité),I03,5
+7,Jardin du Bellay (rue du),I03,5
+7,Jules Marie (rue),I03,5
+7,Jardin de l’Aurore (rue du),I03,5
+7,Jules Massenet (rue,I03,5
+7,Jardiniers (rue des),I03,5
+7,Jules Siegfried (rue),I01,9
+7,Jardins (rue des),I03,5
+7,Jumièges (allée de),I03,5
+7,Jardins fleuris (rue des),I03,5
+7,Jussieu (rue de),I01,9
+7,Jardin Thierry (rue du),I03,5
+7,Juste Dumanoir (rue),I03,5
+7,Jean Ango (rue),I03,5
+7,Kléber (allée),I03,5
+7,Jean Baptiste de la Salle (place),I03,5
+7,La Rochefoucauld,I03,5
+7,Jean Baptiste Lulli (rue),I03,5
+7,Lafayette (rue),I01,9
+7,Jean de Béthencourt (bd),I01,9
+7,Lair (rue ),I01,9
+7,Jean de Béthencourt (quai),I01,9
+7,Lamartine (passage),I03,5
+7,Jean de la Varende (rue),I01,9
+7,Lamartine (rue),I03,5
+7,Jean Giraudoux (rue),I03,5
+7,Lamauve (rue),I02,3
+7,Jean Jaurès (avenue),I03,5
+7,Laumonier (rue),I03,5
+7,Jean Jaurès (bd),I03,5
+7,Laurent (rue),I01,9
+7,Jean Lecanuet (rue),I02,3
+7,Lausanne (rue de),I03,5
+7,Jean Marie Leclair (rue),I03,5
+7,Lebrument (rue),I03,5
+7,Jean Mermoz (rue),I03,5
+7,Lecarpentier (rue),I03,5
+7,Jean Moulin (quai),I01,9
+7,Lecat (rue de),I03,5
+7,Jean Mullot (rue),I01,9
+7,Lécuyer (rue),I01,9
+7,"Jeanne d’Arc (cité, place)",I03,5
+7,Ledru Rollin (rue),I01,9
+7,Jeanne d’Arc (rue) 1 à 35 2 à 60,I02,3
+7,Legendre (rue),I03,5
+7,"Jeanne d’Arc (rue) 101, 106 et suiv",I03,5
+7,Legouy (rue),I02,3
+7,Jean Perrin (rue),I03,5
+7,Legris (rue),I03,5
+8,Le Moyne d’Iberville (place),I03,5
+8,Lémery (rue de),I02,3
+8,Le Nostre (rue de),I03,5
+8,Madeleine (place de la),I03,5
+8,Léonard Bordes (rue),I03,5
+8,Mail (rue du Mail Pélissier),I01,9
+8,Léon Maletra (rue),I01,9
+8,Maillots Sarrazin (rue des),I02,3
+8,Lepecq de la Clôture (rue),I03,5
+8,Maladrerie (rue),I03,5
+8,Leroy (rue),I03,5
+8,"Malatiré (rue, impasse)",I03,5
+8,Lessard (rue de),I01,9
+8,Malherbe (rue de),I01,9
+8,Lethuillier Pinel (rue),I01,9
+8,Malherne (rue),I03,5
+8,Le Turquié de Longchamp,I01,9
+8,Malouet (rue),I01,9
+8,Le Verrier (rue),I03,5
+8,Malpalu (rue),I02,3
+8,Lezurier de la Martel (rue),I03,5
+8,Manchon Frères (rue),I03,5
+8,Libération (avenue de la),I01,9
+8,Manoir Queval (rue du),I01,9
+8,Lieu de Santé (rue du),I03,5
+8,Maraîchers (chemin des),I03,5
+8,Lieutenant Aubert (place du),I02,3
+8,Maraîchers (sente),I03,5
+8,Lieutenant de Vaisseau Widmer (rue du),I01,9
+8,Marceau (allée),I03,5
+8,"Lille (impasse de, rue de)",I03,5
+8,Marcel Couchaux (impasse),I03,5
+8,Lillebonne (rue de),I03,5
+8,Marcel Dupré (allée),I01,9
+8,Limites (rue des),I01,9
+8,Marcel Halbout (square),I02,3
+8,Lindet (rue),I03,5
+8,Marc Seguin (rue),I01,9
+8,Linné (rue),I01,9
+8,Mare aux Planches (rue de la),I01,9
+8,Lisbonne (rue de),I03,5
+8,Maréchal de Lattre de Tassigny (place,I03,5
+8,Lombardie (côte de),I03,5
+8,Maréchal Foch (place),I02,3
+8,Lombardie (Centre commercial),I03,5
+8,Maréchal Galliéni (rue du),I01,9
+8,Louette (rue),I03,5
+8,Mare du Parc (rue de la),I01,9
+8,Louis Auber (rue),I03,5
+8,Marie Aroux (rue),I03,5
+8,Louis Blanc (impasse),I01,9
+8,"Marie de Beaumont (rue, impasse)",I03,5
+8,Louis Blanc (rue),I01,9
+8,Marie Duboccage (rue),I01,9
+8,Louis Boisbunel (impasse),I01,9
+8,Marin le Pigny (rue),I02,3
+8,Louis Bouilhet (rue),I03,5
+8,Marne (boulevard de la),I03,5
+8,Louis Braille (rue),I03,5
+8,Marquis (rue),I01,9
+8,Louis Brune (rue),I02,3
+8,Marronniers (rue des),I03,5
+8,Louis Dubreuil (rue),I03,5
+8,Martainville (rue),I02,3
+8,Louise (rue),I03,5
+8,Martin Frères (rue),I03,5
+8,Louise Givon (rue),I03,5
+8,Martin Luther King (place pasteur),I02,3
+8,Louis Malliot (rue),I03,5
+8,Martin Morin (rue),I03,5
+8,Louis Poterat (rue),I01,9
+8,Martyrs de la Résistance (av. des),I01,9
+8,Louis Ricard (rue),I02,3
+8,Martyrs de la Résistance (place des),I01,9
+8,Louis Thubeuf (rue),I03,5
+8,Massacre (rue),I02,3
+8,Loup (rue du),I03,5
+8,Massard (impasse),I01,9
+8,Lourdines (rue de),I01,9
+8,Masséot Abaquesne (rue),I01,9
+8,Lucet (impasse),I03,5
+8,Maulévrier (rue du),I02,3
+8,Lucien Valin (rue),I01,9
+8,Maurice Havet (rue),I03,5
+9,Luciline (passage de la),I02,3
+9,Maurice Leblanc (rue),I03,5
+9,Luigi Cherubini (rue),I03,5
+9,Maurice Lelieuvre (rue),I03,5
+9,Lyons (impasse de),I03,5
+9,Maurice Lenfant (passage),I02,3
+9,Lyons la Forêt (route de),I03,5
+9,Maussion (rue de),I03,5
+9,Lyons la Forêt (rue de),I03,5
+9,Max Duret (rue),I01,9
+9,Macé (rue),I02,3
+9,Méridienne (rue),I01,9
+9,Madagascar (rue de),I01,9
+9,Merisier (rue du),I03,5
+9,Michel Corrette (rue),I01,9
+9,Mesnil Grémichon (rue du),I03,5
+9,Michel Richard Delalande (rue),I03,5
+9,Ours (rue aux),I02,3
+9,Midi (boulevard du),I03,5
+9,Paix (rue de la),I03,5
+9,Minimes (rue des),I02,3
+9,Panneret (rue),I02,3
+9,Mirafiori (rue),I03,5
+9,Pannevert (rue de la),I03,5
+9,Mogador (rue),I03,5
+9,Ouest (passage de l’),I03,5
+9,Moineau (rue du),I03,5
+9,Paris (quai de) 1 à 16,I02,3
+9,Moïse (rue),I03,5
+9,Paris (quai de) 17 et suivants,I03,5
+9,Molière (rue),I02,3
+9,Parmentier (rue),I01,9
+9,Mollien (rue),I02,3
+9,Pas de Gaud (rue du),I02,3
+9,Mont (rue du),I02,3
+9,Pasteur (avenue),I03,5
+9,Montagne (sente de la),I03,5
+9,Pâtis (sente des),I03,5
+9,Montbret (rue de),I02,3
+9,Paul Paray (rue),I02,3
+9,Mont Gargan (rue du),I03,5
+9,Paul Baudouin (rue),I03,5
+9,Montreux (rue de),I03,5
+9,Paul Bureau (rue),I03,5
+9,Mont Riboudet (avenue du),I03,5
+9,Paul Lucas (rue),I03,5
+9,Morand (rue),I02,3
+9,Pavée (rue),I01,9
+9,Morel Fatio (rue),I03,5
+9,Pélissier (mail),I01,9
+9,Morin (cité),I03,5
+9,Pénitents (rue des),I02,3
+9,Motte (rue de la),I01,9
+9,"Pépinières (allée des, rue des)",I01,9
+9,Moulin de la Pannevert (passage du),I03,5
+9,Percière (rue),I02,3
+9,Moulinet (rue du),I02,3
+9,Père Adam (rue du),I02,3
+9,Moulin Saint Amand (rue du),I03,5
+9,Périaux (rue),I01,9
+9,Mozart (allée),I01,9
+9,Pérou (rue du),I02,3
+9,Murs Saint Yon (rue des),I01,9
+9,Petit de Julleville (rue),I02,3
+9,Mustel (rue),I03,5
+9,Petite Rue Préfontaine,I03,5
+9,Nansen (rue),I03,5
+9,Petite Chartreuse (rue de la),I03,5
+9,Nétien (rue),I03,5
+9,Petite Porte (rue de la),I03,5
+9,Neufchâtel (impasse de),I03,5
+9,Petite Rue Camille Saint Saens,I02,3
+9,Neufchâtel (route de),I03,5
+9,Petite Rue de la Rampe,I03,5
+9,Neuvilette (rue de),I03,5
+9,Petite Rue des Carmélites,I02,3
+9,Newton (rue),I03,5
+9,Petite Rue du Père Adam,I02,3
+9,Nicéphore Niepce (rue),I03,5
+9,Petites Eaux du Robec (rue des),I02,3
+9,Nicolas Legrand (cité),I03,5
+9,Petit Gay (chaussée du),I03,5
+9,Nicolas Mesnager (rue),I03,5
+9,Petit Mouton (rue du),I02,3
+10,Nicole Oresme (rue),I02,3
+10,Petit Pont (rue du),I03,5
+10,Nid de Chien (chemin du),I03,5
+10,Petit Porche (rue du),I02,3
+10,Noces (rue des),I03,5
+10,Petit Quevilly (rue du),I01,9
+10,Nord (rue du),I03,5
+10,Petit Salut (rue du),I02,3
+10,Normare (rue de),I03,5
+10,Peupliers (rue des),I03,5
+10,Norwich (allée),I03,5
+10,Philippe Auguste (rue),I02,3
+10,Nouveau Monde (rue du),I01,9
+10,Pie (rue de la),I02,3
+10,Noyers (chemin des),I03,5
+10,Pie aux Anglais (rue de la),I01,9
+10,Octave Crutel (rue),I01,9
+10,Pierre Blanchard (rue),I01,9
+10,Olivier de Serres (avenue),I03,5
+10,Pierre Chirol (rue),I01,9
+10,Orbe (rue),I02,3
+10,Pierre Corneille (quai),I02,3
+10,Orléans (bd d’),I01,9
+10,Pierre Curie (rue),I01,9
+10,Ornay (rue d’),I03,5
+10,Pierre de Coubertin (allée),I03,5
+10,Ouest (bd de l’),I03,5
+10,Pierre Fontaine (rue),I01,9
+10,Pierre Renaudel (rue),I01,9
+10,Pierre Mac Orlan (rue),I01,9
+10,Pilavoine (place),I02,3
+10,Repainville (rue de),I03,5
+10,Pillore (rue),I03,5
+10,République (place de la),I02,3
+10,Pitry (rue),I02,3
+10,Réservoir (rue du),I03,5
+10,Platanes (rue des),I01,9
+10,Restout (place),I02,3
+10,Pleins Champs (rue des),I03,5
+10,Ricardière (rue de la),I02,3
+10,Poitron (rue),I02,3
+10,Ricarville (rue de),I03,5
+10,Pomme d’Or (pl. de la),I02,3
+10,Richard Lallemant (rue),I02,3
+10,Pommiers (rue des),I01,9
+10,Richard Lenoir (rue),I03,5
+10,Pont à Dame Renaude (rue),I02,3
+10,"Richard Waddington (bd, quai)",I03,5
+10,Pont Codrille (rue du),I02,3
+10,Richard Wagner (rue),I03,5
+10,Pont de l’Arquet (rue du),I02,3
+10,Robert Schuman (rue),I02,3
+10,Poret de Blosseville (rue),I01,9
+10,Roche (rue de la),I02,3
+10,Porte aux Rats (rue),I02,3
+10,Rochefoucauld (rue de la),I03,5
+10,"Porte des Champs (avenue,",I03,5
+10,Roi (rue du),I03,5
+10,Poterne (rue de la),I02,3
+10,Rollet (presqu’île),I01,9
+10,Pouchet (rue),I03,5
+10,Rollon (rue),I02,3
+10,Poudrière (impasse de la),I01,9
+10,Romain Rolland (rue),I03,5
+10,Poussin (rue),I02,3
+10,Romulus (rue),I02,3
+10,Pré (rue du),I01,9
+10,Rose (rue de la),I02,3
+10,Pré aux Loups (quai du),I03,5
+10,Rosier (rue du),I02,3
+10,Pré de la Bataille (rue du),I03,5
+10,Rouen Quevilly (quai de),I01,9
+10,Prévoyance (rue de la),I03,5
+10,Rougemare (place de la),I02,3
+10,Professeur Stewart (rue du),I03,5
+10,Roulland Leroux (rue),I03,5
+10,Progrès (rue du),I03,5
+10,Ruissel (rue du),I02,3
+10,Prosper Guernet (rue),I03,5
+10,Sablée (rue),I01,9
+10,Prosper Mérimée (rue),I01,9
+10,Sablonnières (rue des),I01,9
+10,Prosper Soyer (rue),I03,5
+10,Sacre (rue du),I02,3
+11,Prunier (impasse),I03,5
+11,"Saint Amand (passage, place, rue)",I02,3
+11,Pucelle d’Orléans (place de la),I02,3
+11,Saint André (rue),I03,5
+11,Puits (rue du),I03,5
+11,"Saint André (square, tour)",I02,3
+11,Quai du Débarquement (rue du),I01,9
+11,Saint Clément (place),I01,9
+11,Quatre Cantons (av. des),I03,5
+11,Saint Denis (rue),I02,3
+11,Québec (rue de),I02,3
+11,Sainte Adélaïde (rue),I01,9
+11,Quesney (rue),I03,5
+11,Sainte Amélie (rue),I01,9
+11,Raboteuse (sente),I03,5
+11,Sainte Catherine (rue),I03,5
+11,Racine (rue),I02,3
+11,Sainte Claire (rue),I02,3
+11,Raffetot (rue),I03,5
+11,Sainte Croix des Pelletiers (rue),I02,3
+11,Rampe (passage de la),I03,5
+11,Sainte Geneviève (impasse),I03,5
+11,Raoul Fortin (rue),I03,5
+11,Sainte Geneviève du Mont (rue),I02,3
+11,Raquette (rue de la),I02,3
+11,Saint Éloi (rue),I02,3
+11,Reims (rue de),I03,5
+11,Sainte Marguerite (rue),I03,5
+11,Rempart Bouvreuil (rue du),I02,3
+11,Sainte Marie (impasse),I02,3
+11,Rempart Martainville (rue du),I02,3
+11,Sainte Marie (rampe),I02,3
+11,Renard (impasse du),I03,5
+11,Saint Étienne des Tonneliers (rue),I02,3
+11,Renard (rue du),I03,5
+11,Saint Filleul (impasse),I03,5
+11,René Dragon (rue),I03,5
+11,Saint Filleul (rue),I03,5
+11,République (rue de la),I02,3
+11,Saint Georges (rue),I01,9
+11,Requis (rue des),I02,3
+11,Saint Gervais (cavée),I03,5
+11,Saint Godard (place),I02,3
+11,Saint Gervais (rampe),I03,5
+11,Saint Hilaire (place),I03,5
+11,Saint Gervais (rue),I03,5
+11,Saint Hilaire (rampe),I03,5
+11,Saint Gilles (rue),I03,5
+11,Saint Hilaire (rue),I02,3
+11,Tilleuls (rue des),I03,5
+11,Saint Jacques (rue),I02,3
+11,Tivoli (rue de),I03,5
+11,Saint Julien (rue),I01,9
+11,Tour (rue du),I03,5
+11,Saint Lô (rue),I02,3
+11,Tour d’Argent (impasse de la),I02,3
+11,Saint Marc (place),I02,3
+11,Tour de Beurre (rue de la),I02,3
+11,Saint Maur (impasse),I03,5
+11,Traversière (rue),I03,5
+11,Saint Maur (rue),I03,5
+11,Trianon (rue de),I01,9
+11,Saint Michel (rue),I03,5
+11,Trois Cuisines (rue des),I03,5
+11,Saint Nicaise (rue),I02,3
+11,Trois Journées (rue des),I01,9
+11,Saint Nicolas (rue),I02,3
+11,Tunis (rue de),I03,5
+11,Saint Ouen de Pierrecourt (rue),I01,9
+11,Ursulines (passage des),I03,5
+11,Saint Patrice (rue),I02,3
+11,Ursulines (rue des),I03,5
+11,Saint Paul (place),I03,5
+11,Val d’Eauplet (rue du),I01,9
+11,Saint Romain (rue),I02,3
+11,Valais (allée du),I03,5
+11,Saint Sever (rue),I01,9
+11,Valéry (passage),I03,5
+11,Saint Vivien (place),I02,3
+11,Val Fleury (rue du),I03,5
+11,Saint Vivien (rue),I02,3
+11,Vallon (rue du),I03,5
+11,Salomon de Caus (rue),I01,9
+11,Vallon St Hilaire (résidence du),I03,5
+12,Samuel Bochard (rue),I02,3
+12,Valmont de Bomare (rue),I01,9
+12,Samuel Lecoeur (rue),I03,5
+12,Varin (rue),I01,9
+12,Sapins (impasse des),I03,5
+12,Vaucouleurs (rue de),I03,5
+12,Sapins (rue des),I03,5
+12,Verdi (Guiseppe) (rue),I03,5
+12,Sapins (triège),I03,5
+12,Verdière (impasse),I03,5
+12,Savonnerie (rue de la),I02,3
+12,Verdière (rue),I03,5
+12,Seille (rue de la),I02,3
+12,Verdrel (square),I02,3
+12,Seine (rue de),I01,9
+12,Verdun (boulevard de),I03,5
+12,Seine prolongée (rue de),I01,9
+12,Verger (cité),I03,5
+12,Sénard (rue),I03,5
+12,Vergetiers (rue des),I02,3
+12,Sergent Jouis (rue du),I03,5
+12,Verrerie (place de la),I01,9
+12,Socrate (rue),I02,3
+12,Vert Buisson (rue du),I02,3
+12,Sœur Marie Ernestine (rue),I03,5
+12,Verte (rue),I03,5
+12,Soleure (allée de),I03,5
+12,Verte de la Motte (rue),I01,9
+12,Sotteville (rue de),I01,9
+12,Vicomté (rue de la),I02,3
+12,Sporck Leprince (rue),I03,5
+12,Victor Boucher (rue),I03,5
+12,Stanislas Girardin (rue),I03,5
+12,Victor Hugo (rue),I02,3
+12,Stendhal (rue),I01,9
+12,Vieux Château (rue du),I01,9
+12,"Tabouret (impasse, rue)",I03,5
+12,Vieux Marché (place du),I02,3
+12,Tambour (rue du),I02,3
+12,Vieux Palais (rue du),I02,3
+12,Tanger (rue de),I03,5
+12,Vigné (rue),I03,5
+12,Tannery (rue),I03,5
+12,Vignes (chemin des),I03,5
+12,Terrain (rue du),I01,9
+12,Vincent d’Indy (rue),I03,5
+12,Théophile Meunier (rue),I01,9
+12,Voûtes (rue des),I03,5
+12,Thomas Corneille (rue),I02,3
+12,Walter (rue),I03,5
+12,Thomas Dubosc (rue),I03,5
+12,Weser (cité),I03,5
+12,Thouret (rue),I02,3
+12,Yser (bd de l’),I03,5
+12,"Tilleuls (imp., sente, rue des)",I03,5
+12,Zacharie (rue),I03,5
+12,Zurich (rue de),I03,5

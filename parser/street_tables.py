@@ -27,6 +27,12 @@ data/streets-mulhouse.csv, ``voie,service``, the street of the search field
 
     RUE DE THANN - N° impairs 1 à 17,CH-MULHOUSE-7
 
+Rouen (CH du Rouvray, parser/fetch_rouen_streets.py): data/streets-rouen.csv,
+``page,voie,enfant,adulte``, a street of the 2019 PDF list with its child
+sector and adult sector number::
+
+    2,Beauvoisine (rue) 1 à 67 et 2 à 68,I03,5
+
 The tools give the CMP, not the sector: "cmps" of STREET_SOURCES maps each
 CMP to the sector its own page names (sources "chu-tours-cmp-cpu", ...,
 "sante-fr-cmp-adulte-toulouse-31g01", ...). A table without a child CMP
@@ -42,7 +48,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from communes import parse_qualifier
-from paths import MULHOUSE_STREETS_FILE, REIMS_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
+from paths import MULHOUSE_STREETS_FILE, REIMS_STREETS_FILE, ROUEN_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
 
 # Street type words of the Tours options, lower case, with their spelling in
 # the labels ("Bd" and "boulevard" both give "boulevard").
@@ -54,6 +60,12 @@ TYPES = {
     "carrefour": "carrefour", "jardin": "jardin", "galerie": "galerie", "pont": "pont",
     "esplanade": "esplanade", "carroi": "carroi", "caroi": "carroi", "chaussée": "chaussée",
     "groupe": "groupe", "ruelle": "ruelle", "parvis": "parvis", "galeries": "galeries",
+    # Those of the Rouen list, and its abbreviations.
+    "rampe": "rampe", "résidence": "résidence", "sente": "sente", "cité": "cité", "cavée": "cavée",
+    "presqu’île": "presqu’île", "triège": "triège", "trémie": "trémie", "tour": "tour", "porte": "porte",
+    "parc": "parc", "espace": "espace", "enclave": "enclave", "côte": "côte",
+    "centre commercial": "centre commercial", "av.": "avenue", "pl.": "place", "imp.": "impasse",
+    "pass.": "passage", "bvd": "boulevard", "rte": "route",
 }
 
 # Street type abbreviations of the Toulouse segments (those of the FANTOIR
@@ -73,7 +85,7 @@ TOULOUSE_TYPES = {
 
 # Articles dropped in front of a name, as in the Psycom indexes ("Abeilles
 # rue" for "rue des Abeilles"). Longest first.
-ARTICLE_RE = re.compile(r"^(?:de la|de l[’'‘]|des|du|de|d[’'‘]|l[’'‘]|la|le|les)(?:\s+|$|(?<=[’'‘]))", re.IGNORECASE)
+ARTICLE_RE = re.compile(r"^(?:de la|de l[’'‘]|des|du|de|d[’'‘]|l[’'‘]|la|le|les|aux|au)(?:\s+|$|(?<=[’'‘]))", re.IGNORECASE)
 # The same in the Toulouse segments, where the apostrophe is lost ("DE L  YSER").
 TOULOUSE_ARTICLE_RE = re.compile(r"^(?:DE LA|DE L|DES|DU|DE|D|L|LA|LE|LES)(?: |$)")
 
@@ -98,6 +110,20 @@ def _title(name: str) -> str:
         t if not t.isupper() else t.lower() if i and t.lower() in SMALL_WORDS else t[:1] + t[1:].lower()
         for i, t in enumerate(tokens)
     )
+
+
+def _kind(inner: str) -> tuple[str | None, str]:
+    """
+    The street type starting the parenthesis of a street (None if none) and
+    the rest of it.
+
+    >>> _kind("rue Clément"), _kind("av. de"), _kind("Général")
+    (('rue', 'Clément'), ('avenue', 'de'), (None, 'Général'))
+    """
+    for word in sorted(TYPES, key=len, reverse=True):
+        if inner.lower() == word or inner.lower().startswith(word + " "):
+            return TYPES[word], inner[len(word):].strip()
+    return None, inner
 
 
 def tours_label(raw: str) -> tuple[str, str]:
@@ -143,11 +169,7 @@ def tours_label(raw: str) -> tuple[str, str]:
         name, _, rest = raw.partition("(")
         inner, _, tail = rest.partition(")")
     name, inner, tail = name.strip(), inner.strip(), tail.strip()
-    kind = None
-    for word in sorted(TYPES, key=len, reverse=True):
-        if inner.lower() == word or inner.lower().startswith(word + " "):
-            kind, inner = TYPES[word], inner[len(word):].strip()
-            break
+    kind, inner = _kind(inner)
     given = ARTICLE_RE.sub("", inner, count=1)
     # "rue du docteur": "Docteur Bosc rue", but "rue et voie": "et voie Narvik rue".
     if given.split(" ")[0] not in SMALL_WORDS:
@@ -162,6 +184,80 @@ def tours_label(raw: str) -> tuple[str, str]:
 def tours_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, int]]:
     """The rows of data/streets-tours.csv as (label, qualifier, adult CMP, child CMP, page)."""
     return [(*tours_label(r["voie"]), r["cmp"], "", int(r["id"])) for r in rows]
+
+
+# Rouen streets misread by rouen_label as written.
+ROUEN_FIXES = {"Enfer d’) Impasse": "Enfer (impasse d’)", "Verdi (Guiseppe) (rue)": "Verdi (rue Guiseppe)"}
+# The separator of the street types of a Rouen street ("Abbé Colas (impasse, rue)").
+ROUEN_TYPES_RE = re.compile(r",\s*|\s+et\s+")
+
+
+def rouen_qualifier(tail: str) -> str:
+    """
+    The Montreuil-style qualifier of the house numbers after a Rouen street.
+
+    A range alone covers both sides; ranges together have the parity of
+    their first number, the side they give. "et suivants" is up to the end.
+
+    >>> rouen_qualifier(""), rouen_qualifier("Impairs"), rouen_qualifier("1 à 5"), rouen_qualifier("70 et suivants")
+    ('', 'IMPAIRS', '1 > 5', '70 > Fin')
+    >>> rouen_qualifier("1 à 67 et 2 à 68"), rouen_qualifier("1 à 35 2 à 60")
+    ('Impairs 1 > 67 - Pairs 2 > 68', 'Impairs 1 > 35 - Pairs 2 > 60')
+    >>> rouen_qualifier("101, 106 et suiv")
+    'Impairs 101 > Fin - Pairs 106 > Fin'
+    """
+    t = " ".join(tail.lower().split())
+    if t in ("pairs", "impairs"):
+        return t.upper()
+    ranges, end = [], ""
+    # Read backwards: "101, 106 et suiv" is 101 to the end too.
+    for first, last in reversed(re.findall(r"(\d+)(?: ?à ?(\d+|fin))?", re.sub(r" et suiv\w*", " à fin", t))):
+        end = last or end or first
+        ranges.insert(0, (first, end.capitalize()))
+    if len(ranges) == 1:
+        return f"{ranges[0][0]} > {ranges[0][1]}"
+    return " - ".join(f"{'Impairs' if int(a) % 2 else 'Pairs'} {a} > {b}" for a, b in ranges)
+
+
+def rouen_label(raw: str) -> list[tuple[str, str]]:
+    """
+    The (label, qualifier) of a street of the Rouen list, one per street type.
+
+    The streets read "Name (type article)" then the house numbers when cut,
+    like the Tours options; a parenthesis naming several types gives a
+    label for each.
+
+    >>> rouen_label("Abbé Colas (impasse, rue)")
+    [('Abbé Colas impasse', ''), ('Abbé Colas rue', '')]
+    >>> rouen_label("Tilleuls (imp., sente, rue des)"), rouen_label("Grande Mesure (passage et rue de la,)")
+    ([('Tilleuls impasse', ''), ('Tilleuls sente', ''), ('Tilleuls rue', '')], [('Grande Mesure passage', ''), ('Grande Mesure rue', '')])
+    >>> rouen_label("Beauvoisine (rue) 1 à 67 et 2 à 68"), rouen_label("Alsace Lorraine")
+    ([('Beauvoisine rue', 'Impairs 1 > 67 - Pairs 2 > 68')], [('Alsace Lorraine', '')])
+    >>> rouen_label("Enfer d’) Impasse"), rouen_label("Jules Massenet (rue"), rouen_label("Aître St Maclou (pl. de l’)")
+    ([('Enfer impasse', '')], [('Jules Massenet rue', '')], [('Aître St Maclou place', '')])
+    >>> rouen_label("Porte des Champs (avenue,"), rouen_label("Ours (rue aux)")
+    ([('Porte des Champs avenue', '')], [('Ours rue', '')])
+    """
+    name, _, rest = ROUEN_FIXES.get(raw, raw).partition("(")
+    inner, _, tail = rest.partition(")")
+    inner = inner.strip(" ,")
+    parts = [p for p in ROUEN_TYPES_RE.split(inner) if p]
+    if len(parts) < 2 or not all(_kind(p)[0] for p in parts):
+        parts = [inner]
+    numbers = rouen_qualifier(tail)
+    return [(tours_label(f"{name}({p})" if rest else name)[0], numbers) for p in parts]
+
+
+def rouen_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, int]]:
+    """
+    The rows of data/streets-rouen.csv as (label, qualifier, adult sector,
+    child sector, page), without the repeats of a street ("Tilleuls (rue
+    des)" and "Tilleuls (imp., sente, rue des)" both give "Tilleuls rue").
+    """
+    streets = {
+        (*street, r["adulte"], r["enfant"]): int(r["page"]) for r in reversed(rows) for street in rouen_label(r["voie"])
+    }
+    return [(*street, page) for street, page in reversed(streets.items())]
 
 
 def toulouse_label(raw: str) -> str:
@@ -507,6 +603,23 @@ STREET_SOURCES: dict[str, dict] = {
         # The list gives the sector codes themselves.
         "cmps": {c: c for c in ("51G04", "51G05", "51G06", "51G10")},
     },
+    "rouvray-rouen-rues": {
+        "name": "liste des rues de Rouen du CH du Rouvray (secteurs de psychiatrie)",
+        "title": "CH du Rouvray",
+        "edition": "juin 2019",
+        # Unlinked from the current pages but still online, and kept by the
+        # Wayback Machine since 2019.
+        "url": "https://www.ch-lerouvray.fr/sites/default/files/files/pages/2019-06/SECTEURS_rues.pdf",
+        # "{}" is the page of the PDF, stored as the row's page.
+        "link": "https://www.ch-lerouvray.fr/sites/default/files/files/pages/2019-06/SECTEURS_rues.pdf#page={}",
+        "at": "page {} de la liste",
+        "sha256": "be4874e08190a2de859034f23b76afbffb509f8afc601f66c7bd027e4783e3c7",
+        "file": ROUEN_STREETS_FILE,
+        "insee": "76540",
+        "rows": rouen_rows,
+        # The list gives the adult sector numbers and the child sector codes.
+        "cmps": {"3": "76G03", "5": "76G05", "9": "76G09", "I01": "76I01", "I02": "76I02", "I03": "76I03"},
+    },
 }
 
 
@@ -522,6 +635,23 @@ def select_options(page: str, select: str) -> list[tuple[str, str]]:
     if m is None:
         raise ValueError(f"no select {select!r} in the page: it changed")
     return [(v, html.unescape(label).strip()) for v, label in re.findall(r'<option value="(\d+)"[^>]*>([^<]*)', m.group(0))]
+
+
+def line_triples(text: str, second: re.Pattern, third: re.Pattern) -> list[tuple[str, str, str]]:
+    """
+    The (line, next line, line after) of a PDF page text whose two next lines
+    match `second` and `third`, the layout of the street lists (a street,
+    then its codes, each on its own line).
+
+    >>> line_triples("NOM\\nAbbé Miroy (rue)\\n4\\n51G06\\njuin 2013\\n", re.compile(r"\\d+"), re.compile(r"51G\\d\\d"))
+    [('Abbé Miroy (rue)', '4', '51G06')]
+    """
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    return [
+        (lines[i], lines[i + 1], lines[i + 2])
+        for i in range(len(lines) - 2)
+        if second.fullmatch(lines[i + 1]) and third.fullmatch(lines[i + 2])
+    ]
 
 
 def write_table(path: Path, rows: list[dict[str, str]]) -> str:

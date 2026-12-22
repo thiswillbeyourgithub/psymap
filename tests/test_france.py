@@ -296,3 +296,20 @@ def test_reims_streets(data: dict, france: dict) -> None:
     assert {s[4] for s in rows} == {"51G04", "51G05", "51G06", "51G10"} and {s[5] for s in rows} == {"51I03"}
     assert ["Louvois rue", "Pairs 62 > 98 - Pairs 146 > 152", [[0, 62, 98], [0, 146, 152]], "51G10", "51I03", 28] in [[s[0], *s[2:]] for s in rows]
     assert all(isinstance(s[6], int) and s[3] is not None and "(" not in s[0] for s in rows)
+
+
+def test_rouen_streets(data: dict, france: dict) -> None:
+    """Rouen has the street list of the CH du Rouvray (2019) instead of its
+    3 ANAP parts, each street with its adult sector number and child sector,
+    e.g. "Beauvoisine (rue) 1 à 67 et 2 à 68", page 2: 76G05 and 76I03. A
+    street of several types gives a row for each ("Abbé Colas (impasse,
+    rue)"). Each row links its page of the PDF."""
+    merged = merge_data(data, france)
+    rouen = next(c for c in merged["communes"] if c["insee"] == "76540")
+    assert rouen["streets"] and rouen["parts"] == [] and rouen["g"] == "rouvray-rouen-rues"
+    rows = [s for s in merged["streets"] if merged["communes"][s[1]] is rouen]
+    assert {(s[4], s[5]) for s in rows} == {("76G03", "76I02"), ("76G05", "76I03"), ("76G09", "76I01")}
+    labels = [[s[0], *s[2:]] for s in rows]
+    assert ["Beauvoisine rue", "Impairs 1 > 67 - Pairs 2 > 68", [[1, 1, 67], [0, 2, 68]], "76G05", "76I03", 2] in labels
+    assert {"Abbé Colas impasse", "Abbé Colas rue"} <= {s[0] for s in rows}
+    assert all(isinstance(s[6], int) and s[3] is not None and "(" not in s[0] for s in rows)
