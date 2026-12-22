@@ -585,6 +585,10 @@ Fiches de l'annuaire des établissements de la FHF (CH de la Haute-Marne, mises 
 - "fhf-ch-bar-le-duc-cmp-adulte-saint-mihiel": transcribed_cmps.py (Meuse, web page, keep_finess).
 - "fhf-ch-briey-cmp-adultes-jarny": transcribed_cmps.py (Meurthe-et-Moselle, web page, keep_finess).
 - "fhf-ch-briey-cmp-infantile-longwy": transcribed_cmps.py (Meurthe-et-Moselle, web page, keep_finess).
+- "fhf-ch-morlaix-cmpi-29i03": transcribed_cmps.py (Finistère, web page, keep_finess).
+- "fhf-epsm-finistere-sud-camp-quimperle": transcribed_cmps.py (Finistère, web page, keep_finess).
+- "fhf-epsm-finistere-sud-consultations-scaer": transcribed_cmps.py (Finistère, web page, keep_finess).
+- "fhf-epsm-finistere-sud-hj-quimperle": transcribed_cmps.py (Finistère, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9371,6 +9375,51 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "aa4f90757fc283e45c6053a1ef1ff23d6fa6ce489e8c500effea98663f47c4f7",
         "file": "fhf-ch-briey-cmp-infantile-longwy-2026.html",
+        "keep_finess": True,
+    },
+    # FHF annuaire pages (updated October-November 2026) with the sector code in the unit name: CH des Pays de Morlaix CMPI of Le Folgoët (29I03), EPSM Finistère Sud child units of Quimperlé and Scaër (29I05). FINESS units stay (keep_finess).
+    "fhf-ch-morlaix-cmpi-29i03": {
+        "name": "Fiche « Centre médico-psychologique infantile, secteur 29I03, Le Folgoët » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, Centre médico-psychologique infantile, secteur 29I03, Le Folgoët",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure667-establishment10986",
+        "archive": "https://web.archive.org/web/20261222125030id_/https://etablissements.fhf.fr/annuaire/establishment/structure667-establishment10986",
+        "pinned": "archive",
+        "sha256": "f68905333c6c417e6a1d23c21626e295493cdf20ee1234d1116638e4911534b6",
+        "file": "fhf-ch-morlaix-cmpi-29i03-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-epsm-finistere-sud-camp-quimperle": {
+        "name": "Fiche « CAMP Quimperlé (pôle de psychiatrie de l'enfant et de l'adolescent, secteur 29I05) » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CAMP Quimperlé (pôle de psychiatrie de l'enfant et de l'adolescent, secteur 29I05)",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure657-establishment2050",
+        "archive": "https://web.archive.org/web/20261222125829id_/https://etablissements.fhf.fr/annuaire/establishment/structure657-establishment2050",
+        "pinned": "archive",
+        "sha256": "9297ebe42782d7af14d31fa0d61b4dcdfe6967011f98646ca3272ae6fac16afb",
+        "file": "fhf-epsm-finistere-sud-camp-quimperle-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-epsm-finistere-sud-consultations-scaer": {
+        "name": "Fiche « Centre de consultations de Scaër (pôle PEA, secteur 29I05) » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, Centre de consultations de Scaër (pôle PEA, secteur 29I05)",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure657-establishment7427",
+        "archive": "https://web.archive.org/web/20261222125904id_/https://etablissements.fhf.fr/annuaire/establishment/structure657-establishment7427",
+        "pinned": "archive",
+        "sha256": "e005abe800846d59ae855a5d24826e1ffd370bd697428a91568096ebb729ba33",
+        "file": "fhf-epsm-finistere-sud-consultations-scaer-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-epsm-finistere-sud-hj-quimperle": {
+        "name": "Fiche « Hôpital de jour Tamm-Ha-Tamm Quimperlé (secteur 29I05) » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, Hôpital de jour Tamm-Ha-Tamm Quimperlé (secteur 29I05)",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure657-establishment2058",
+        "archive": "https://web.archive.org/web/20261222125939id_/https://etablissements.fhf.fr/annuaire/establishment/structure657-establishment2058",
+        "pinned": "archive",
+        "sha256": "61b35a66d316d045cb93331663f09b08e453b6b1429e65184a9dcb05c7d48918",
+        "file": "fhf-epsm-finistere-sud-hj-quimperle-2026.html",
         "keep_finess": True,
     },
 }
