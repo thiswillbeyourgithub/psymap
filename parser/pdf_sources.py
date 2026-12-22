@@ -565,6 +565,12 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-argentan-61i02-cpo-alencon-61i02": transcribed_cmps.py (Orne, web page, keep_finess).
 - "sante-fr-cmp-regain-secteur-13g18": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 - "sante-fr-cmp-adultes-la-grave-31g07": transcribed_cmps.py (Haute-Garonne, web page, append).
+- "sante-fr-cmp-adulte-toulouse-31g02": transcribed_cmps.py (Haute-Garonne, web page, append).
+- "sante-fr-cmp-adulte-toulouse-31g03": transcribed_cmps.py (Haute-Garonne, web page, append).
+- "sante-fr-cmp-adulte-toulouse-31g04": transcribed_cmps.py (Haute-Garonne, web page, append).
+- "sante-fr-cmp-adulte-toulouse-31g05": transcribed_cmps.py (Haute-Garonne, web page, append).
+- "sante-fr-cmp-adulte-toulouse-31g06": transcribed_cmps.py (Haute-Garonne, web page, append).
+- "sante-fr-cmp-adulte-toulouse-31g08": transcribed_cmps.py (Haute-Garonne, web page, append).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9089,6 +9095,73 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "ce9113b9a3f9a1719935adaf59bf175847ce39d8168b46c972cad6ea090aa5a7",
         "file": "sante-fr-cmp-adultes-la-grave-31g07-2026.html",
+        "append": True,
+    },
+    # Santé.fr (ROR) pages of the CH Gérard Marchant CMPs in Toulouse, sector code in their title: each confirms the CMP the 2018 leaflet gives its sector, which stays listed, cites the fiche and gains its phone (append). First phone of each page (the second is the switchboard).
+    "sante-fr-cmp-adulte-toulouse-31g02": {
+        "name": "Fiche « CMP adulte Arènes (secteur 2) » (31G02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte Arènes (secteur 2) (31G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/toulouse/ch-marchant-psychiatrie-adulte-cmp-s2-arenes-toulouse/cmp-adulte-toulouse-31g02",
+        "archive": "https://web.archive.org/web/20261221100109id_/https://www.sante.fr/centre-medico-psychologique-cmp/toulouse/ch-marchant-psychiatrie-adulte-cmp-s2-arenes-toulouse/cmp-adulte-toulouse-31g02",
+        "pinned": "archive",
+        "sha256": "4e851480c5573f3a3af5348250458d722412d8c8ce3d2d8694b3b3d70239bf6e",
+        "file": "sante-fr-cmp-adulte-toulouse-31g02-2026.html",
+        "append": True,
+    },
+    "sante-fr-cmp-adulte-toulouse-31g03": {
+        "name": "Fiche « CMP adulte Pont des Minimes » (31G03), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte Pont des Minimes (31G03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/toulouse/ch-marchant-psychiatrie-adulte-cmp-cattp-pont-minimes-toulouse/cmp-adulte-toulouse-31g03",
+        "archive": "https://web.archive.org/web/20261221095915id_/https://www.sante.fr/centre-medico-psychologique-cmp/toulouse/ch-marchant-psychiatrie-adulte-cmp-cattp-pont-minimes-toulouse/cmp-adulte-toulouse-31g03",
+        "pinned": "archive",
+        "sha256": "51492ab4497a3d867eccb5e4b5e8b10ae801a62bcd5f04f7f1e13020901e8f87",
+        "file": "sante-fr-cmp-adulte-toulouse-31g03-2026.html",
+        "append": True,
+    },
+    "sante-fr-cmp-adulte-toulouse-31g04": {
+        "name": "Fiche « CMP adulte Port Saint-Sauveur » (31G04), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte Port Saint-Sauveur (31G04)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/toulouse/ch-marchant-psychiatrie-adulte-cmp-cattp-equipe-mobile-port-saint-sauveur-toulouse/cmp-adulte-toulouse-31g04",
+        "archive": "https://web.archive.org/web/20261221095757id_/https://www.sante.fr/centre-medico-psychologique-cmp/toulouse/ch-marchant-psychiatrie-adulte-cmp-cattp-equipe-mobile-port-saint-sauveur-toulouse/cmp-adulte-toulouse-31g04",
+        "pinned": "archive",
+        "sha256": "560c6c683fa3ac232874b82be1024c34fdfd847aded9e96151b46bf2cfb3bf38",
+        "file": "sante-fr-cmp-adulte-toulouse-31g04-2026.html",
+        "append": True,
+    },
+    "sante-fr-cmp-adulte-toulouse-31g05": {
+        "name": "Fiche « CMP adulte Saint-Michel » (31G05), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte Saint-Michel (31G05)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/toulouse/ch-marchant-psychiatrie-adulte-cmp-cattp-st-michel-toulouse/cmp-adulte-toulouse-31g05",
+        "archive": "https://web.archive.org/web/20261221100031id_/https://www.sante.fr/centre-medico-psychologique-cmp/toulouse/ch-marchant-psychiatrie-adulte-cmp-cattp-st-michel-toulouse/cmp-adulte-toulouse-31g05",
+        "pinned": "archive",
+        "sha256": "3eb4528621e08beb0a6a811e6536b80371fb09810ebfea11cbacebc2841db124",
+        "file": "sante-fr-cmp-adulte-toulouse-31g05-2026.html",
+        "append": True,
+    },
+    "sante-fr-cmp-adulte-toulouse-31g06": {
+        "name": "Fiche « CMP adulte Arènes (secteur 6) » (31G06), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte Arènes (secteur 6) (31G06)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/toulouse/ch-marchant-psychiatrie-adulte-cmp-cattp-s6-arenes-toulouse/cmp-adulte-toulouse-31g06",
+        "archive": "https://web.archive.org/web/20261221095953id_/https://www.sante.fr/centre-medico-psychologique-cmp/toulouse/ch-marchant-psychiatrie-adulte-cmp-cattp-s6-arenes-toulouse/cmp-adulte-toulouse-31g06",
+        "pinned": "archive",
+        "sha256": "45cb1c483659703652f9174488887e4b358c0b35a1202480c0444fabce0d1034",
+        "file": "sante-fr-cmp-adulte-toulouse-31g06-2026.html",
+        "append": True,
+    },
+    "sante-fr-cmp-adulte-toulouse-31g08": {
+        "name": "Fiche « CMP adulte Marengo » (31G08), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte Marengo (31G08)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/toulouse/ch-marchant-psychiatrie-adulte-cmp-cattp-marengo-toulouse/cmp-adulte-toulouse-31g08",
+        "archive": "https://web.archive.org/web/20261221095837id_/https://www.sante.fr/centre-medico-psychologique-cmp/toulouse/ch-marchant-psychiatrie-adulte-cmp-cattp-marengo-toulouse/cmp-adulte-toulouse-31g08",
+        "pinned": "archive",
+        "sha256": "d6d525c5df7cd7d0482fe185ed511f4521a63240550d2a5ba68f99faf5058004",
+        "file": "sante-fr-cmp-adulte-toulouse-31g08-2026.html",
         "append": True,
     },
 }

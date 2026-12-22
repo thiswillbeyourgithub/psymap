@@ -153,13 +153,15 @@ def test_marchant_cmps(france: dict) -> None:
     in the PDF (page 2): the CMP des Arènes serves sectors 2 and 6, each
     with its own quartiers; sector 7 is the CHU one. The Santé.fr fiche of
     the CMP outside Toulouse ("append") comes after it, without taking the
-    sector's citation (Colomiers for 31G06)."""
+    sector's citation (Colomiers for 31G06); the fiche of a leaflet CMP
+    dates it, adding its own line (Arènes: 23 83 for sector 6)."""
     for code, s in france["sectors"].items():
         assert (s["g"] == "chgm-cmp") == (code in MARCHANT_SECTORS), code
     arenes = france["sectors"]["31G06"]["st"]
     assert len(arenes) == 2 and france["sectors"]["31G06"]["page"] == 2
     assert {k: arenes[1][k] for k in "nap"} == {"n": "CMP adulte de Colomiers", "a": "45 Rue du Prat, 31770 Colomiers", "p": ["05 61 43 45 20"]}
-    assert {k: arenes[0][k] for k in "nap"} == {"n": "CMP des Arènes", "a": "2 et 4, rue de Négogousses, 31000 Toulouse", "p": ["05 62 74 23 70"]}
+    assert {k: arenes[0][k] for k in "napg"} == {"n": "CMP des Arènes", "a": "2 et 4, rue de Négogousses, 31000 Toulouse",
+                                                 "p": ["05 62 74 23 70", "05 62 74 23 83"], "g": "sante-fr-cmp-adulte-toulouse-31g06"}
     assert arenes[0]["note"].startswith("Quartiers de Toulouse : Casselardit, Purpan, Lardenne, Barigoude,")
     assert "Le Mirail" in france["sectors"]["31G02"]["st"][0]["note"]
     assert france["sectors"]["31G07"]["st"][0]["n"] == "CMP La Grave - CHU"
