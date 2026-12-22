@@ -592,6 +592,7 @@ Fiches de l'annuaire des établissements de la FHF (CH de la Haute-Marne, mises 
 - "fhf-epsm-vendee-cmp-cattp-hdj-challans": transcribed_cmps.py (Vendée, web page, keep_finess).
 - "fhf-epsm-vendee-cmp-noirmoutier": transcribed_cmps.py (Vendée, web page, keep_finess).
 - "fhf-epsm-vendee-cmp-ile-d-yeu": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "fhf-ch-belair-millepertuis-givet": transcribed_cmps.py (Ardennes, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9457,6 +9458,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "8618a56aa23c5f2bc4f59458dc2fa3a27d9fabefcd35b9413a40b2112a3c8c01",
         "file": "fhf-epsm-vendee-cmp-ile-d-yeu-2026.html",
+        "keep_finess": True,
+    },
+    # FHF annuaire page (updated 17/09/2026) of the CH Bélair CMP Millepertuis in Givet: no sector code, Givet is in 08G01 at the ANAP. First phone kept (second is the fax); it differs from the FINESS one. FINESS units stay (keep_finess).
+    "fhf-ch-belair-millepertuis-givet": {
+        "name": "Fiche « Centre médico-psychologique Millepertuis » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, Centre médico-psychologique Millepertuis",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure189-establishment247",
+        "archive": "https://web.archive.org/web/20261222125303id_/https://etablissements.fhf.fr/annuaire/establishment/structure189-establishment247",
+        "pinned": "archive",
+        "sha256": "dc6016ef595a791b063403a3520917b501b8578d99da9c485d8fac3c7cac6b72",
+        "file": "fhf-ch-belair-millepertuis-givet-2026.html",
         "keep_finess": True,
     },
 }
