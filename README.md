@@ -288,6 +288,7 @@ python parser/build_data.py site-config      # affiche site-config.js (mesure d'
 python parser/build_data.py generate --out D # écrit site-config.js, changelog.json, llms.txt, md/ et, avec umami, les pages avec leur CSP dans D
 uv run parser/fetch_anap.py                  # extrait la carte ANAP dans data/anap-zones.csv (à lancer à chaque mise à jour de la carte)
 uv run parser/fetch_finess.py                # extrait les CMP et CATTP du répertoire FINESS dans data/finess-cmp.csv (à chaque nouvelle extraction)
+uv run parser/fetch_toulouse_streets.py     # interroge l'outil « Où consulter ? » du CH Gérard Marchant, tronçons adultes et enfants de Toulouse, dans data/streets-toulouse.csv (environ 8 min)
 ```
 
 Options de `serve` : `--host` (par exemple `0.0.0.0` pour le réseau local), `--port`, `--rebuild` pour reconstruire les données même si elles existent.

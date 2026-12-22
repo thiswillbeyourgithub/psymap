@@ -198,6 +198,8 @@ function structuresHtml(r) {
 function sectorHtml(code, kind, alone = false) {
   const s = idx.data.sectors[code];
   const title = kind === "a" ? "Adulte" : "Enfant / ado";
+  // A street table can leave the child sector of some numbers blank (Toulouse).
+  if (!code) return `<div class="sector"><div class="sh"><span class="kind">${title}</span> <b>?</b></div><p class="warn">Secteur non précisé par la source pour ces numéros : renseignez-vous auprès de celle-ci.</p></div>`;
   if (!s) return `<div class="sector"><div class="sh"><span class="kind">${title}</span> <b>${esc(code || "?")}</b></div><p class="warn">Secteur introuvable dans le guide.</p>${cpoaHtml(idx.data, "Secteur introuvable.")}</div>`;
   // CMP first (already sorted at build time), the others behind a toggle.
   const all = s.st.map((_, i) => ({ i, ...structure(s, i) }));

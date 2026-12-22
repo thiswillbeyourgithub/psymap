@@ -19,6 +19,7 @@ import re
 from datafile import merge_data
 from departments import DEPT_NAMES
 from pdf_sources import PDF_SOURCES
+from street_tables import STREET_SOURCES
 from transcribed_cmps import read_transcribed_cmps
 
 PSYCOM_DEPTS = {"75", "77", "78", "91", "92", "93", "94", "95"}
@@ -58,8 +59,11 @@ GROUPED_SOURCES = {c.source for cmps in TRANSCRIBED.values() for c in cmps if c.
 
 def test_departments(france: dict) -> None:
     assert {c["d"] for c in france["communes"]} == set(DEPT_NAMES) - PSYCOM_DEPTS - HDF_DEPTS
-    assert set(france["guides"]) == {"anap", "finess", *CMP_SOURCES, *TRANSCRIBED_SOURCES, *GROUPED_SOURCES}
-    assert france["units"] == [] and france["streets"] == []
+    assert set(france["guides"]) == {"anap", "finess", *CMP_SOURCES, *TRANSCRIBED_SOURCES, *GROUPED_SOURCES, *STREET_SOURCES}
+    assert france["units"] == []
+    # Only the street tables have street rows (street_tables.py), and their
+    # communes no ANAP parts.
+    assert {c["insee"] for c in france["communes"] if c["streets"]} == {s["insee"] for s in STREET_SOURCES.values()}
 
 
 def test_every_record_has_an_online_link(france: dict) -> None:
@@ -95,13 +99,14 @@ def test_parts_point_to_known_sectors(data: dict, france: dict) -> None:
 
 
 def test_few_communes_without_sector(france: dict) -> None:
-    missing = [c["insee"] for c in france["communes"] if not c["parts"]]
+    missing = [c["insee"] for c in france["communes"] if not c["parts"] and not c["streets"]]
     assert len(missing) <= MAX_WITHOUT_SECTOR, missing
-    assert all("g" not in c for c in france["communes"] if not c["parts"])
+    assert all("g" not in c for c in france["communes"] if c["insee"] in missing)
 
 
 def test_every_sector_is_used(france: dict) -> None:
     used = {x for c in france["communes"] for p in c["parts"] for x in (p["a"], p["c"])}
+    used |= {x for s in france["streets"] for x in s[4:6]}
     assert set(france["sectors"]) - used == set()
 
 
@@ -242,3 +247,22 @@ def test_moved_finess_cmp_with_same_phone_is_dropped(france: dict) -> None:
     Jean Jaurès on the page); a neighbour with its own phone stays."""
     assert not any("Grammont" in x["a"] for x in france["sectors"]["19G03"]["st"])
     assert any(x["n"] == "CMP Ados CH St Nazaire" for x in france["sectors"]["44I04"]["st"])
+
+
+def test_toulouse_streets(data: dict, france: dict) -> None:
+    """Toulouse has the street table of the CH Gérard Marchant tool instead
+    of its ANAP parts: its 8 adult sectors and 3 child ones, the child
+    segments cutting the adult ones (street_tables.toulouse_rows), the
+    numbers without child segment with an empty child sector. Each row
+    links the tool's search for the street name ("page"), e.g. allée de
+    Brienne 1 à 43: CMP 45 (La Grave, 31G07), child CMP 39 (CHU, 31I01)."""
+    merged = merge_data(data, france)
+    toulouse = next(c for c in merged["communes"] if c["insee"] == "31555")
+    assert toulouse["streets"] and toulouse["parts"] == [] and toulouse["g"] == "chgm-toulouse-rues"
+    rows = [s for s in merged["streets"] if merged["communes"][s[1]] is toulouse]
+    assert {s[4] for s in rows} == MARCHANT_SECTORS and {s[5] for s in rows} == {"31I01", "31I02", "31I03", ""}
+    # Few blanks (224 of 4330 in 2026-12): streets missing from the child
+    # segments, numbers between two segments of different child CMPs.
+    assert sum(not s[5] for s in rows) < len(rows) / 10
+    assert ["Brienne allée", "1 > 43", [[None, 1, 43]], "31G07", "31I01", "BRIENNE"] in [[s[0], *s[2:]] for s in rows]
+    assert all(isinstance(s[6], str) and s[6] and s[3] for s in rows)

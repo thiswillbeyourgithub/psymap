@@ -216,7 +216,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.276.1"
+__version__ = "0.277.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -225,6 +225,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from datafile import merge_data, read_data, write_data  # noqa: E402
 from downloads import BROWSER_UA  # noqa: E402
+from street_tables import STREET_SOURCES, add_street_table, read_table  # noqa: E402
 from anap_parser import ANAP_SOURCE, SOURCE_KEYS, add_anap, read_moves, read_rows  # noqa: E402
 from departments import DEPT_NAMES  # noqa: E402
 from llm_pages import render_pages  # noqa: E402
@@ -1616,6 +1617,15 @@ def build() -> None:
         rows=anap_rows,
         moves=anap_moves,
     )
+    # The cities of these departments whose sector depends on the street,
+    # from the tools of their hospitals (street_tables.py): street rows of
+    # france.jsonl in place of the ANAP parts of the commune.
+    france_streets = []
+    for key, src in STREET_SOURCES.items():
+        check_pdf(path=src["file"], expected=src["sha256"], label=key)
+        france_streets += add_street_table(key=key, rows=read_table(src["file"]), entries=table.entries, sectors=sectors)
+        guides[key] = {k: src[k] for k in SOURCE_KEYS}
+    logger.info(f"street tables: {len(france_streets)} streets of {len(STREET_SOURCES)} cities")
     # The CMPs of some ANAP sectors, from regional documents (add_cmps),
     # whose gaps with the map are the first issues: discrepancies shown with
     # the results and on the status page (issues.py).
@@ -1698,6 +1708,15 @@ def build() -> None:
     issues += anap_mismatches(
         entries=table.entries, streets=streets, rows=anap_rows, moves=anap_moves, depts=local, guides=guides
     )
+    # And the street tables: a sector the map gives that the tool never does.
+    issues += anap_mismatches(
+        entries=table.entries,
+        streets=france_streets,
+        rows=anap_rows,
+        moves=anap_moves,
+        depts={table.entries[s[1]]["d"] for s in france_streets},
+        guides=guides,
+    )
     # The CMPs FINESS lists in these departments at an address their source
     # lacks (opened or moved since an old guide, in the 92 and 94 above all).
     issues += finess_unlisted(
@@ -1742,7 +1761,7 @@ def build() -> None:
 
     # Reliability tier of each department, for the app and the status page.
     coverage = dept_coverage(
-        entries=table.entries, streets=streets, sectors=sectors, guides=guides,
+        entries=table.entries, streets=streets + france_streets, sectors=sectors, guides=guides,
         names=DEPT_NAMES,
         today=dt.date.today(),
         mismatched={i["d"] for i in issues if i["kind"] == "mismatch"},
@@ -1803,7 +1822,7 @@ def build() -> None:
             "sectors": france_sectors,
             "units": [],
             "communes": table.entries[n_local:],
-            "streets": [],
+            "streets": france_streets,
             "voies": [],
             "issues": france_issues,
             "coverage": {d: c for d, c in coverage.items() if d not in local},

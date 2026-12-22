@@ -84,6 +84,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/fetch_anap.py` | Extraction of the ANAP map into `data/` (run by hand) |
 | `parser/finess_parser.py` | CMPs of the ANAP sectors without one, deduced from FINESS (`data/finess-cmp.csv`): sector from the name and commune of each CMP |
 | `parser/fetch_finess.py` | Extraction of the FINESS CMPs and CATTPs into `data/` (run by hand) |
+| `parser/fetch_toulouse_streets.py` | Extraction of the adult and child CMP of each street segment of the CH Gérard Marchant tool (Toulouse) into `data/` (run by hand) |
 | `parser/departments.py` | Names of the metropolitan departments |
 | `parser/identity.py` | Copies of one structure printed several times (the CPOA in every guide), shown once |
 | `parser/communes.py` | Matching with the official communes (`data/geo-api-communes.json`), house number ranges |
@@ -93,6 +94,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/llm_pages.py` | Markdown pages for AI assistants (`llms.txt`, `md/`) |
 | `parser/changelog.py` | Parser of the release notes (`docs/changelog/`) |
 | `parser/paths.py` | File locations, defined once |
+| `parser/street_tables.py` | City street tables (CMP by street or house-number range) of `france.jsonl`, replacing the ANAP sectors of their commune |
 | `parser/downloads.py` | Browser user agent and GET helper of the build and the fetch scripts |
 | `web/search.js` | Search engine and autocompletion (pure functions) |
 | `web/common.js` | Data loading, shared rendering, zone filter, umami tag, update check, release notes helpers |

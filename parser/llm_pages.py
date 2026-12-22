@@ -98,6 +98,16 @@ def source_name(guide: dict) -> str:
     return guide.get("name") or f"guide {guide['title']} {guide['edition']}"
 
 
+def link_url(guide: dict, page: int | str) -> str:
+    """
+    The "link" template of a source filled with a record's "page".
+
+    >>> link_url({"link": "https://x.fr/?sect_id={}"}, 9600)
+    'https://x.fr/?sect_id=9600'
+    """
+    return guide["link"].replace("{}", quote(str(page)))
+
+
 def source_link(data: dict, key: str, page: int | str, what: str = "source") -> str:
     """
     Markdown link to the place of a source a record comes from.
@@ -132,7 +142,7 @@ def source_link(data: dict, key: str, page: int | str, what: str = "source") -> 
     """
     g = data["guides"][key]
     if "link" in g:
-        return f"[{what} : {source_name(g)}, {g['at'].replace('{}', str(page))}]({g['link'].replace('{}', quote(str(page)))})"
+        return f"[{what} : {source_name(g)}, {g['at'].replace('{}', str(page))}]({link_url(g, page)})"
     # The Wayback Machine copy of the same PDF (see build_data.GUIDES), in
     # case the publisher removes it. A web page (page 0, see
     # pdf_sources.PDF_SOURCES) is linked as a whole.
@@ -447,11 +457,17 @@ def render_commune(c: dict, streets: list[list], data: dict) -> str:
         ]
         guide = data["guides"][src_key(c)]
         for label, _, qual, _, adult, child, page in streets:
+            # A street table (street_tables.py) links each street's result
+            # in the hospital's tool, a Psycom index its PDF page.
+            url = link_url(guide, page) if "link" in guide else f"{guide['url']}#page={page}"
+            # The child sector of some Toulouse numbers is blank in the source.
+            child_cell = f"[{child}]({sector_href(child)})" if child else "non précisé"
             lines.append(
-                f"| {esc_cell(label)} | {esc_cell(qual)} | [{adult}]({sector_href(adult)}) | [{child}]({sector_href(child)}) "
-                f"| [{page}]({guide['url']}#page={page}) |"
+                f"| {esc_cell(label)} | {esc_cell(qual)} | [{adult}]({sector_href(adult)}) | {child_cell} "
+                f"| [{page}]({url}) |"
             )
-        lines += ["", f"Pages : index des rues du {source_name(guide)}.", ""]
+        where = "résultat de chaque voie dans l'" if "link" in guide else "index des rues du "
+        lines += ["", f"Pages : {where}{source_name(guide)}.", ""]
     if not c["parts"] and not streets:
         lines += ["Commune absente des sources : aucun secteur connu.", ""]
     return "\n".join(lines)
