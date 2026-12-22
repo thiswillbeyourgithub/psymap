@@ -571,6 +571,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-adulte-toulouse-31g05": transcribed_cmps.py (Haute-Garonne, web page, append).
 - "sante-fr-cmp-adulte-toulouse-31g06": transcribed_cmps.py (Haute-Garonne, web page, append).
 - "sante-fr-cmp-adulte-toulouse-31g08": transcribed_cmps.py (Haute-Garonne, web page, append).
+Fiche Santé.fr (ROR) du CMP adulte Villa Albert (secteur 31G01, CH Gérard Marchant), capturée en décembre 2026 : elle date le CMP du dépliant 2018.
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9162,6 +9163,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "d6d525c5df7cd7d0482fe185ed511f4521a63240550d2a5ba68f99faf5058004",
         "file": "sante-fr-cmp-adulte-toulouse-31g08-2026.html",
+        "append": True,
+    },
+    # Santé.fr (ROR) page of CH Gérard Marchant CMP Villa Albert, sector code 31G01 in title: confirms the 2018 leaflet CMP, which stays listed and cites the fiche (append). Second phone on the page (05 61 43 77 77) is the Marchant switchboard, left out.
+    "sante-fr-cmp-adulte-toulouse-31g01": {
+        "name": "Fiche « CMP adulte Villa Albert » (31G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adulte Villa Albert (31G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/toulouse/ch-marchant-psychiatrie-adulte-cmp-cattp-villa-albert-toulouse/cmp-adulte-toulouse-31g01",
+        "archive": "https://web.archive.org/web/20261221092400id_/https://www.sante.fr/centre-medico-psychologique-cmp/toulouse/ch-marchant-psychiatrie-adulte-cmp-cattp-villa-albert-toulouse/cmp-adulte-toulouse-31g01",
+        "pinned": "archive",
+        "sha256": "0e6d19e20cdb52f55f38b475125a18bf7815bf1f9d3bf1eb55516de0da3e64f0",
+        "file": "sante-fr-cmp-adulte-toulouse-31g01-2026.html",
         "append": True,
     },
 }
