@@ -21,6 +21,7 @@ being reviewed. Each one is parsed by its own module:
 - "ahb-cmp-pontivy", "ahb-cmp-gourin": transcribed_cmps.py (Morbihan, web
   pages).
 - "ars-reunion-prs", "crc-epsm-guadeloupe": dom_tables.py (La Réunion, Guadeloupe).
+- "epsm-guadeloupe-adulte", "epsm-guadeloupe-infanto": transcribed_cmps.py (Guadeloupe, web pages).
 - "epsmr-livret-accueil", "chu-reunion-cmp-adultes", "chu-reunion-cmpea":
   transcribed_cmps.py (La Réunion, a PDF and web pages).
 - "rouvray-consultations-2", "rouvray-consultations-3",
@@ -10091,6 +10092,29 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "9b690befd75ada8d802c1cff16226fd56fba0e399b61056c2a0b3fdc76b2a760",
         "file": "crc-epsm-guadeloupe-2026.pdf",
+    },
+    # EPSM de Guadeloupe, adult and child care pages: the CMPs of its six adult sectors
+    # (96G01-96G06) and two child ones (96I01, 96I02). The Port-Louis health centre and the
+    # Désirade dispensary of 96G06 are not CMPs.
+    "epsm-guadeloupe-adulte": {
+        "name": "« L'offre de soins en psychiatrie adulte », site de l'EPSM de Guadeloupe, décembre 2026",
+        "title": "EPSM de Guadeloupe, psychiatrie adulte",
+        "edition": "décembre 2026",
+        "url": "https://epsm-guadeloupe.fr/loffre-de-soins-en-psychiatrie-adulte/",
+        "archive": "https://web.archive.org/web/20261205174618id_/https://epsm-guadeloupe.fr/loffre-de-soins-en-psychiatrie-adulte/",
+        "pinned": "archive",
+        "sha256": "7303cacd0715d2667cb53cb51471663571b82e72906aaef3c5fb9c78e1dd2e2a",
+        "file": "epsm-guadeloupe-adulte-2026.html",
+    },
+    "epsm-guadeloupe-infanto": {
+        "name": "« L'offre de soins en psychiatrie infanto-juvénile », site de l'EPSM de Guadeloupe, novembre 2026",
+        "title": "EPSM de Guadeloupe, psychiatrie infanto-juvénile",
+        "edition": "novembre 2026",
+        "url": "https://epsm-guadeloupe.fr/loffre-de-soins-en-psychiatrie-infanto-juvenile/",
+        "archive": "https://web.archive.org/web/20261130150713id_/https://epsm-guadeloupe.fr/loffre-de-soins-en-psychiatrie-infanto-juvenile/",
+        "pinned": "archive",
+        "sha256": "45e8b4c2e67fbd28caea3a19d01d35773015cc56dfd47ba39bc2a767c0e8df97",
+        "file": "epsm-guadeloupe-infanto-2026.html",
     },
     # EPSM de La Réunion, livret d'accueil 2026, pages 30-31: the CMPs of the North, East
     # and West sectors (99G01-99G03, 99I01, 99I02, 99I05). Wayback capture pending.
