@@ -10572,6 +10572,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "fbs-cmpea-paimpol-22i01-2026.html",
         "keep_finess": True,
     },
+    # Santé.fr (ROR) page of the CH Vichy child CMP (patients aged 3 to 16). The
+    # page gives no sector code: it is attached to 03I02, the child sector of Vichy.
+    # The other FINESS units of the sector stay listed after it (keep_finess). First
+    # phone of the page.
+    "sante-fr-cmp-enfants-vichy-03i02": {
+        "name": "Fiche « CMP enfants Vichy » (03I02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants Vichy (03I02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/vichy/cmp-enfants-vichy/cmp-enfants-vichy",
+        "archive_pending": True,
+        "sha256": "daf1dd07afd57d2a5b4985034cb0e70aae8c67a9fba775191a62b4dc38f031c2",
+        "file": "sante-fr-cmp-enfants-vichy-03i02-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
