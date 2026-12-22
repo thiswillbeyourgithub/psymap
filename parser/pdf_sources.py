@@ -426,6 +426,7 @@ being reviewed. Each one is parsed by its own module:
 - "ghrmsa-psychiatrie-adulte-extra": transcribed_cmps.py (Haut-Rhin, web page, keep_finess).
 - "ghrmsa-cmp-enfants-3-11": transcribed_cmps.py (Haut-Rhin, web page, keep_finess).
 - "vinatier-structures-enfants-p1", "vinatier-structures-enfants-p2": transcribed_cmps.py (Rhône, web pages, keep_finess).
+- "ch-mayenne-livret-sante-mentale": transcribed_cmps.py (Mayenne, PDF).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -10220,6 +10221,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "49c1afa259568998473b2dcd8c2ceb0295871c5d3ed9da20cbbabb8c7fc8bf0e",
         "file": "chs-jura-cmp-enfants-dole-2026.html",
         "keep_finess": True,
+    },
+    # Mayenne, CH du Nord-Mayenne. Livret d'accueil santé mentale : le pôle assure le
+    # secteur « Nord-Mayenne (53 G 01) » (p.2) ; p.4 donne ses trois CMP adultes avec
+    # adresse et téléphone (p.5 les répète avec deux numéros erronés). Ils remplacent
+    # les unités FINESS du secteur, aux adresses périmées. PDF.
+    "ch-mayenne-livret-sante-mentale": {
+        "name": "CH du Nord-Mayenne, livret d'accueil santé mentale",
+        "title": "Votre livret d'accueil santé mentale, site La Plaine",
+        "edition": "novembre 2024",
+        "url": "https://www.ch-mayenne.fr/document/livret-daccueil-sante-mentale.pdf",
+        "archive_pending": True,
+        "sha256": "c97e15c74db8e85645ed725129a9cd2e7f569be3b0f491f38caa4a3982e14386",
+        "file": "ch-mayenne-livret-sante-mentale-2024.pdf",
     },
 }
 
