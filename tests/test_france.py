@@ -289,6 +289,21 @@ def test_lemans_streets(data: dict, france: dict) -> None:
     assert {s[0] for s in rows} >= {"Luxembourg allée", "Luxembourg place", "Luxembourg rue"}
 
 
+def test_tarbes_streets(data: dict, france: dict) -> None:
+    """Tarbes has the street table of the Hôpitaux de Lannemezan search
+    instead of its 3 ANAP parts: pole Tarbes Nord (65G01) or Tarbes Sud
+    (65G02), child 65I01 (the only one the ANAP map gives there). Its two
+    ranges without parity are the two sides, e.g. "Duparc (Henri)du 1 au 19
+    et du 2 au 14"."""
+    merged = merge_data(data, france)
+    tarbes = next(c for c in merged["communes"] if c["insee"] == "65440")
+    assert tarbes["streets"] and tarbes["parts"] == [] and tarbes["g"] == "ch-lannemezan-tarbes-rues"
+    rows = [s for s in merged["streets"] if merged["communes"][s[1]] is tarbes]
+    assert {s[4] for s in rows} == {"65G01", "65G02"} and {s[5] for s in rows} == {"65I01"}
+    assert ["Nansouty", "", [], "65G02", "65I01", "Nansouty (de)"] in [[s[0], *s[2:]] for s in rows]
+    assert ["Henri Duparc", "Impairs 1 > 19 - Pairs 2 > 14"] in [s[0:1] + s[2:3] for s in rows]
+
+
 def test_toulouse_streets(data: dict, france: dict) -> None:
     """Toulouse has the street table of the CH Gérard Marchant tool instead
     of its ANAP parts: its 8 adult sectors and 3 child ones, the child

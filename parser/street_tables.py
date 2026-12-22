@@ -45,10 +45,11 @@ import html
 import re
 import unicodedata
 from collections import defaultdict
+from collections.abc import Callable
 from pathlib import Path
 
 from communes import parse_qualifier
-from paths import LEMANS_STREETS_FILE, MULHOUSE_STREETS_FILE, NANCY_STREETS_FILE, REIMS_STREETS_FILE, ROUEN_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
+from paths import LEMANS_STREETS_FILE, MULHOUSE_STREETS_FILE, NANCY_STREETS_FILE, REIMS_STREETS_FILE, ROUEN_STREETS_FILE, TARBES_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
 
 # Street type words of the Tours options, lower case, with their spelling in
 # the labels ("Bd" and "boulevard" both give "boulevard").
@@ -68,6 +69,11 @@ TYPES = {
     "pass.": "passage", "bvd": "boulevard", "rte": "route",
     # Those of the Le Mans tool, in capitals without accents.
     "allee": "allée", "cite": "cité", "lieu-dit": "lieu-dit", "escalier": "escalier", "passerelle": "passerelle",
+    # Those of the Orléans tool, and its abbreviations.
+    "venelle": "venelle", "sentier": "sentier", "ven": "venelle", "imp": "impasse", "pl": "place",
+    "pass": "passage", "r": "rue", "all": "allée", "av": "avenue", "cloître": "cloître", "clos": "clos",
+    # Those of the Tarbes list.
+    "ch.": "chemin", "chem.": "chemin", "q.": "quai", "résid.": "résidence",
 }
 
 # Street type abbreviations of the Toulouse segments (those of the FANTOIR
@@ -237,6 +243,8 @@ def rouen_label(raw: str) -> list[tuple[str, str]]:
     ([('Beauvoisine rue', 'Impairs 1 > 67 - Pairs 2 > 68')], [('Alsace Lorraine', '')])
     >>> rouen_label("Enfer d’) Impasse"), rouen_label("Jules Massenet (rue"), rouen_label("Aître St Maclou (pl. de l’)")
     ([('Enfer impasse', '')], [('Jules Massenet rue', '')], [('Aître St Maclou place', '')])
+    >>> rouen_label("Bataille (Allée et place Georges)")
+    [('Georges Bataille allée', ''), ('Georges Bataille place', '')]
     >>> rouen_label("Porte des Champs (avenue,"), rouen_label("Ours (rue aux)")
     ([('Porte des Champs avenue', '')], [('Ours rue', '')])
     """
@@ -246,6 +254,10 @@ def rouen_label(raw: str) -> list[tuple[str, str]]:
     parts = [p for p in ROUEN_TYPES_RE.split(inner) if p]
     if len(parts) < 2 or not all(_kind(p)[0] for p in parts):
         parts = [inner]
+    else:
+        # The first name after the last type is that of all ("Allée et place Georges").
+        given = _kind(parts[-1])[1]
+        parts = [p if _kind(p)[1] else f"{p} {given}" for p in parts]
     numbers = rouen_qualifier(tail)
     return [(tours_label(f"{name}({p})" if rest else name)[0], numbers) for p in parts]
 
@@ -582,9 +594,106 @@ def lemans_label(raw: str) -> list[tuple[str, str]]:
     return rouen_label(LEMANS_ROAD_RE.sub("", LEMANS_FIXES.get(raw, raw)))
 
 
-def lemans_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, int]]:
-    """The rows of data/streets-lemans.csv as (label, qualifier, adult CMP, child CMP, page)."""
-    return [(label, q, r["adulte"], r["enfant"], int(r["id"])) for r in rows for label, q in lemans_label(r["voie"])]
+# Orléans options misread by orleans_label as written: two sides in one.
+ORLEANS_FIXES = {
+    "FIL SOIE (du) à partir des n° 145 et 124": "FIL SOIE (du) IMPAIR à partir du n° 145 PAIR à partir du n° 124",
+    "FIL SOIE (du) jusqu’aux n° 143 et 122": "FIL SOIE (du) IMPAIR jusqu’au n° 143 PAIR jusqu’au n° 122",
+    "MARNE (Av, de la Marne)": "MARNE (Av de la)",
+    "BERAULT (All, Nicole)": "BERAULT (All Nicole)",
+    "BEREGOVOY (All, Pierre)": "BEREGOVOY (All Pierre)",
+    "MASSE (et Cité, et Venelle)": "MASSE (rue, Cité et Venelle)",
+    "MESSE (rue de la, et sentier de la)": "MESSE (rue et sentier de la)",
+}
+# The numbers of an Orléans option, rewritten for mulhouse_qualifier.
+ORLEANS_NUMBERS = (
+    (re.compile(r"\bn° ?0*", re.IGNORECASE), ""),
+    (re.compile(r"à partir d(?:u|es) (\d+)"), r"\1 à fin"),
+    (re.compile(r"jusqu[’']aux? (\d+)"), r"début à \1"),
+    (re.compile(r"du (\d+) au (\d+)"), r"\1 à \2"),
+)
+
+
+def orleans_label(raw: str) -> list[tuple[str, str]]:
+    """
+    The (label, qualifier) of a street option of the Orléans tool, one per
+    street type.
+
+    The options read "NAME (type article first name) numbers" like the Tours
+    ones, several types sharing a name like the Rouen ones (rouen_label);
+    "(et place)" is the street and the place. A tail without numbers nor
+    parity (the side of a towpath, "Sur Orléans") is kept as written.
+
+    >>> orleans_label("ZAY (Avenue Jean) PAIR du n° 8 au 20"), orleans_label("BIGNON (du)PAIR")
+    ([('Jean Zay avenue', 'Pairs 8 > 20')], [('Bignon', 'PAIRS')])
+    >>> orleans_label("AMBERT (d’) IMPAIR à partir du n° 69"), orleans_label("BELLEBAT (de) PAIR du n°02 au n°26")
+    ([('Ambert', 'Impairs 69 > Fin')], [('Bellebat', 'Pairs 2 > 26')])
+    >>> orleans_label("BARRIERE SAINT MARC (de la) PAIR jusqu’aux n°46")
+    [('Barriere Saint Marc', 'Pairs 1 > 46')]
+    >>> orleans_label("FIL SOIE (du) à partir des n° 145 et 124")
+    [('Fil Soie', 'Impairs 145 > Fin - Pairs 124 > Fin')]
+    >>> orleans_label("ALBANAIS (et passage, des)"), orleans_label("CHAMP SAINT MARC (pl et ven, du)")
+    ([('Albanais rue', ''), ('Albanais passage', '')], [('Champ Saint Marc place', ''), ('Champ Saint Marc venelle', '')])
+    >>> orleans_label("CHATEAU GAILLARD (et imp, du) à partir du N°20"), orleans_label("HALAGE (Chemin de) Sur Orléans")
+    ([('Chateau Gaillard rue', '20 > Fin'), ('Chateau Gaillard impasse', '20 > Fin')], [('Halage chemin', 'Sur Orléans')])
+    >>> orleans_label("TROYAT (rue Henri)"), orleans_label("NOTRE DAME"), orleans_label("CURIE (Pierre et Marie)")
+    ([('Henri Troyat rue', '')], [('Notre Dame', '')], [('Pierre et Marie Curie', '')])
+    """
+    name, _, rest = ORLEANS_FIXES.get(raw, raw).partition("(")
+    inner, _, tail = rest.partition(")")
+    # "(et passage, des)": "rue, passage des".
+    inner = re.sub(r",\s*(?=(?:de la|de l’|des|du|de|d’)\s*$)", " ", re.sub(r"^\s*et\b", "rue,", inner))
+    numbers = tail.strip()
+    if re.search(r"\d|pair", numbers, re.IGNORECASE):
+        for pattern, repl in ORLEANS_NUMBERS:
+            numbers = pattern.sub(repl, numbers)
+        numbers = mulhouse_qualifier(numbers)
+    return [(label, numbers) for label, _ in rouen_label(f"{name}({inner})" if rest else name)]
+
+
+# Options of the Tarbes list orleans_label misreads: types glued to the
+# article, numbers without parenthesis or without parity whose two ranges
+# are the two sides.
+TARBES_FIXES = {
+    "12è-Régiment-d'inf.(pl.du)": "12è-Régiment-d'Infanterie (place du)",
+    "Carnot du 2 au 30": "Carnot (de) du 2 au 30",
+    "Droits-de-l'Homme (pl.des)": "Droits-de-l'Homme (place des)",
+    "Duparc (Henri)du 1 au 19 et du 2 au 14": "Duparc (Henri) IMPAIR du 1 au 19 PAIR du 2 au 14",
+    "Fauré (av. Gabriel) du 23 au 31 et du 30 au 38": "Fauré (av. Gabriel) IMPAIR du 23 au 31 PAIR du 30 au 38",
+    "Graves (des) rue et chemin": "Graves (rue et chemin des)",
+    "Hôpital (petite-de-l')": "Petite rue de l'Hôpital",
+    "Lacome d'Estalenx (impasse privée)": "Lacome d'Estalenx (impasse)",
+    "Lattre-de-Tassigny (bd Maréchal de) du 1 au 15bis et du 2 au 18": "Lattre-de-Tassigny (bd Maréchal de) IMPAIR du 1 au 15 PAIR du 2 au 18",
+    "Pradeau (promenade, résidence et porte rue du)": "Pradeau (promenade, résidence, porte et rue du)",
+    "Régiment de Bigorre (avenue du)  Impair + Pair  du 20 au 146": "Régiment de Bigorre (avenue du) du 20 au 146",
+}
+
+
+def tarbes_label(raw: str) -> list[tuple[str, str]]:
+    """
+    The (label, qualifier) of a street of the Tarbes list of the Hôpitaux de
+    Lannemezan, one per street type: it reads like the Orléans options
+    (orleans_label), with its own abbreviations ("ch.", "q.", "résid.").
+
+    >>> tarbes_label("Adour (et q. de l')"), tarbes_label("Aiglon (résid. L')")
+    ([('Adour rue', ''), ('Adour quai', '')], [('Aiglon résidence', '')])
+    >>> tarbes_label("Duparc (Henri)du 1 au 19 et du 2 au 14"), tarbes_label("Carnot du 2 au 30")
+    ([('Henri Duparc', 'Impairs 1 > 19 - Pairs 2 > 14')], [('Carnot', '2 > 30')])
+    """
+    return orleans_label(TARBES_FIXES.get(raw, raw))
+
+
+def tarbes_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, str]]:
+    """The rows of data/streets-tarbes.csv as (label, qualifier, pole, "", street as listed)."""
+    return [(lab, q, r["secteur"], "", r["voie"]) for r in rows for lab, q in tarbes_label(r["voie"])]
+
+
+def street_rows(label: Callable[[str], list[tuple[str, str]]]) -> Callable[[list[dict[str, str]]], list[tuple[str, str, str, str, int]]]:
+    """
+    The "rows" of a table with columns id, voie, adulte and enfant (the CMPs
+    of the tool), as (label, qualifier, adult CMP, child CMP, page), a row
+    per label of `label(voie)`.
+    """
+    return lambda rows: [(lab, q, r["adulte"], r["enfant"], int(r["id"])) for r in rows for lab, q in label(r["voie"])]
 
 
 def nancy_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, str]]:
@@ -660,7 +769,7 @@ STREET_SOURCES: dict[str, dict] = {
         "sha256": "67c13914a5b7b167a7a6e705f9bc4d0e48b22e9e1a6cefd814d190f31e93ad35",
         "file": LEMANS_STREETS_FILE,
         "insee": "72181",
-        "rows": lemans_rows,
+        "rows": street_rows(lemans_label),
         # "Sect.N" is 72G0N; Pradier is 72G04 and Frantz Fanon (Allonnes)
         # 72G05 in the ARS directory. No source ties the child CMPs to
         # 72I01-72I03 (the ARS directory says "Nord" and "Sud"): blank.
@@ -674,6 +783,25 @@ STREET_SOURCES: dict[str, dict] = {
             "CMP DW Winnicott -de 12 ans . Le Mans": "",
             "CMP Joan Miró -de 12 ans . Le Mans": "",
         },
+    },
+    "ch-lannemezan-tarbes-rues": {
+        "name": "recherche par rue des Hôpitaux de Lannemezan (rues de Tarbes)",
+        "title": "Hôpitaux de Lannemezan",
+        "edition": "2026-12-22",
+        "url": "https://www.ch-lannemezan.fr/offre-de-soins/sante-mentale/secteur-de-rattachement/",
+        "link": "https://www.ch-lannemezan.fr/offre-de-soins/sante-mentale/secteur-de-rattachement/",
+        "at": "rue « {} » de la recherche",
+        "sha256": "d70de88c6c4f1f6f1023eb05c3158ace233e0b8dbd72b62145e2d721a6e74eaf",
+        "file": TARBES_STREETS_FILE,
+        "insee": "65440",
+        "rows": tarbes_rows,
+        # The search names the pole; the ANAP map pairs both with 65I01.
+        "anap_child": True,
+        # Pole A1 (Tarbes Nord, Bagnères), whose CMP Camille Claudel has the
+        # code 65G01 on Santé.fr, and pole A2 (Tarbes Sud, Lourdes), 65G02 by
+        # its antennas. The ANAP map also gives 65G03 in Tarbes, a sector the
+        # search never names.
+        "cmps": {"Secteur de Tarbes Nord - Bagnères": "65G01", "Secteur de Tarbes Sud - Lourdes": "65G02"},
     },
     "ch-rouffach-mulhouse-rues": {
         "name": "recherche par rue du CH de Rouffach (rues de Mulhouse)",

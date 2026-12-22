@@ -48,6 +48,10 @@ LEMANS_STREETS_FILE : Path
     Versioned table of the streets of Le Mans with the adult and child CMPs
     the EPSM de la Sarthe search tool gives for each (written by
     fetch_lemans_streets.py, read by street_tables.py).
+TARBES_STREETS_FILE : Path
+    Versioned table of the streets of Tarbes with the pole the Hôpitaux de
+    Lannemezan search field gives for each (written by
+    fetch_tarbes_streets.py, read by street_tables.py).
 MULHOUSE_STREETS_FILE : Path
     Versioned table of the streets of Mulhouse with the adult service the
     CH de Rouffach search field sends each to (written by
@@ -90,6 +94,7 @@ WEBSITES_FILE = ROOT / "data" / "websites.csv"
 TOURS_STREETS_FILE = ROOT / "data" / "streets-tours.csv"
 TOULOUSE_STREETS_FILE = ROOT / "data" / "streets-toulouse.csv"
 LEMANS_STREETS_FILE = ROOT / "data" / "streets-lemans.csv"
+TARBES_STREETS_FILE = ROOT / "data" / "streets-tarbes.csv"
 MULHOUSE_STREETS_FILE = ROOT / "data" / "streets-mulhouse.csv"
 REIMS_STREETS_FILE = ROOT / "data" / "streets-reims.csv"
 NANCY_STREETS_FILE = ROOT / "data" / "streets-nancy.csv"
