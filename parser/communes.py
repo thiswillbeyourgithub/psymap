@@ -31,6 +31,7 @@ PART_PAREN_RE = re.compile(r"^(.*?)\s*\(([^)]*)\)\s*$")
 # "saint remy la vanne" vs "saint remy de la vanne" is 0.93, while two distinct
 # communes of the same department rarely exceed 0.8.
 FUZZY_CUTOFF = 0.8
+LIGATURES = str.maketrans({"œ": "oe", "Œ": "Oe", "æ": "ae", "Æ": "Ae"})
 
 
 def normalize_name(name: str) -> str:
@@ -46,6 +47,8 @@ def normalize_name(name: str) -> str:
     'l ile saint denis'
     >>> normalize_name("St-Ouen")
     'saint ouen'
+    >>> normalize_name("Marcq-en-Barœul")
+    'marcq en baroeul'
 
     Parameters
     ----------
@@ -60,6 +63,8 @@ def normalize_name(name: str) -> str:
     # Apostrophes first: "L’Île" must become "l ile", not "lile" (the
     # typographic apostrophe has no ASCII decomposition and would vanish).
     name = re.sub(r"[’'`´]", " ", name)
+    # Ligatures have no ASCII decomposition either: "Barœul" would become "barul".
+    name = name.translate(LIGATURES)
     name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
     name = re.sub(r"[^a-z0-9]+", " ", name).strip()
     name = re.sub(r"\bst\b", "saint", name)
