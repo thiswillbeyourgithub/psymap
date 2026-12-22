@@ -10589,6 +10589,51 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-enfants-vichy-03i02-2026.html",
         "keep_finess": True,
     },
+    # Santé.fr (ROR) pages of child and teen CMPs in Blois (41I01), Dreux (28I03) and
+    # Chartres (28I02). The pages give no sector code: each is attached to the child
+    # sector of its commune. The other FINESS units of the sector stay listed after
+    # it (keep_finess). First phone of each page (the hospital switchboard for
+    # Chartres).
+    "sante-fr-cmp-enfant-blois-41i01": {
+        "name": "Fiche « CMP enfants Blois » (41I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants Blois (41I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/blois/cmp-enfants-blois/cmp-enfant-blois",
+        "archive_pending": True,
+        "sha256": "31fe48d97df3c9867a712c615c864be88e3a0cec01f0beafbf4763a0a91b0890",
+        "file": "sante-fr-cmp-enfant-blois-41i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adolescents-blois-41i01": {
+        "name": "Fiche « CMP adolescents Blois » (41I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adolescents Blois (41I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/blois/cmp-adolescents-blois",
+        "archive_pending": True,
+        "sha256": "9855cb749228ff74467b11304ddaa0ae57454decb06b8509e77dc536b11151d7",
+        "file": "sante-fr-cmp-adolescents-blois-41i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-enfants-ados-perinat-dreux-28i03": {
+        "name": "Fiche « CMP enfants et adolescents Dreux » (28I03), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants et adolescents Dreux (28I03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/dreux/cmp-enfants-ados-perinat-dreux",
+        "archive_pending": True,
+        "sha256": "b818e2aa8cb05f790418d4b3356362291a2e1a60606f8e729d1910e236e20b85",
+        "file": "sante-fr-cmp-enfants-ados-perinat-dreux-28i03-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-enfants-ados-perinat-chartres-28i02": {
+        "name": "Fiche « CMP enfants et adolescents Chartres » (28I02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants et adolescents Chartres (28I02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/chartres/cmp-enfants-ados-perinat-chartres",
+        "archive_pending": True,
+        "sha256": "328cea7a83c32ef17b3fa91f22f898da8bf604b5b1bb87f2f8c6fcb111eb6e0b",
+        "file": "sante-fr-cmp-enfants-ados-perinat-chartres-28i02-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
