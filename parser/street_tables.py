@@ -48,8 +48,10 @@ from collections import defaultdict
 from collections.abc import Callable
 from pathlib import Path
 
+from loguru import logger
+
 from communes import parse_qualifier
-from paths import LEMANS_STREETS_FILE, MULHOUSE_STREETS_FILE, NANCY_STREETS_FILE, REIMS_STREETS_FILE, ROUEN_STREETS_FILE, TARBES_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
+from paths import LEMANS_STREETS_FILE, MULHOUSE_STREETS_FILE, NANCY_STREETS_FILE, ORLEANS_STREETS_FILE, REIMS_STREETS_FILE, ROUEN_STREETS_FILE, TARBES_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
 
 # Street type words of the Tours options, lower case, with their spelling in
 # the labels ("Bd" and "boulevard" both give "boulevard").
@@ -784,6 +786,37 @@ STREET_SOURCES: dict[str, dict] = {
             "CMP Joan Miró -de 12 ans . Le Mans": "",
         },
     },
+    "epsm-loiret-orleans-rues": {
+        "name": "outil « Où consulter ? » de l'EPSM du Loiret (rues d'Orléans)",
+        "title": "EPSM du Loiret",
+        "edition": "2026-12-22",
+        "url": "https://www.epsm-loiret.fr/ou-consulter/",
+        # The tool answers a POST form only: the link is the tool, the row's
+        # page its street id.
+        "link": "https://www.epsm-loiret.fr/ou-consulter/",
+        "at": "voie n° {} de l'outil",
+        "sha256": "b6b0780804c2de80b8d5c408382677c28ba7bb53113f0781e9c63a024ca99837",
+        "file": ORLEANS_STREETS_FILE,
+        "insee": "45234",
+        "rows": street_rows(orleans_label),
+        # The sector of a CMP is the ANAP one of the towns the tool sends to
+        # it (e.g. Olivet: Frantz Fanon, 45G02; Ardon: La Source, 45G05, a
+        # sector the ANAP map does not give Orléans). Nord-Est serves no
+        # other town: 45G01, the Orléans sector left once Chanzy (45G03) and
+        # Frantz Fanon (45G02) are placed, the one of Fleury, where the tool
+        # sends "certaines rues" of the canton of Saint-Marc/Argonne.
+        "anap_child": "unique",
+        "cmps": {
+            "CMP Orléans Chanzy": "45G03",
+            "CMP Orléans Frantz Fanon": "45G02",
+            "CMP Orléans La Source": "45G05",
+            "CMP Orléans Nord-Est": "45G01",
+            "CMP Fleury Pablo Picasso": "45G01",
+            "CMP Saint Jean de Braye": "45G04",
+            "CMP Orléans La Bascule": "45I01",
+            "CMP Orléans Bourgogne": "45I02",
+        },
+    },
     "ch-lannemezan-tarbes-rues": {
         "name": "recherche par rue des Hôpitaux de Lannemezan (rues de Tarbes)",
         "title": "Hôpitaux de Lannemezan",
@@ -947,6 +980,8 @@ def add_street_table(*, key: str, rows: list[dict[str, str]], entries: list[dict
         Street rows [label, commune index, qualifier, parsed qualifier,
         adult, child, page], e.g. ``["Belle-Isle rue", 2104, "", [],
         "37G03", "37I02", 9600]``.
+        Streets without adult CMP (in Orléans "MARTROI (Place du)", for
+        which the tool has no result) are left out.
 
     Raises
     ------
@@ -975,6 +1010,10 @@ def add_street_table(*, key: str, rows: list[dict[str, str]], entries: list[dict
 
     out = []
     for label, qualifier, adult, child, page in parsed:
+        if not adult:
+            # A street the tool has no adult CMP for: no sector to show.
+            logger.warning(f"{key}: no adult CMP for {label!r} ({page}), left out")
+            continue
         a = src["cmps"][adult]
         out.append([label, idx, qualifier, parse_qualifier(qualifier), a, src["cmps"][child] if child else anap_child(a) if src.get("anap_child") else "", page])
     absent = sorted({c for r in out for c in r[4:6] if c} - sectors.keys())

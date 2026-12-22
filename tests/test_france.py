@@ -289,6 +289,23 @@ def test_lemans_streets(data: dict, france: dict) -> None:
     assert {s[0] for s in rows} >= {"Luxembourg allée", "Luxembourg place", "Luxembourg rue"}
 
 
+def test_orleans_streets(data: dict, france: dict) -> None:
+    """Orléans has the street table of the EPSM du Loiret tool instead of its
+    4 ANAP parts: CMP Chanzy (45G03), Frantz Fanon (45G02), La Source (45G05),
+    Nord-Est (45G01, deduced), a few streets to the CMPs of Fleury (45G01) or
+    Saint-Jean-de-Braye (45G04); child CMP La Bascule (45I01) or Bourgogne
+    (45I02). Each row links the tool, its page being the street id."""
+    merged = merge_data(data, france)
+    orleans = next(c for c in merged["communes"] if c["insee"] == "45234")
+    assert orleans["streets"] and orleans["parts"] == [] and orleans["g"] == "epsm-loiret-orleans-rues"
+    rows = [s for s in merged["streets"] if merged["communes"][s[1]] is orleans]
+    assert {s[4] for s in rows} >= {"45G01", "45G02", "45G03", "45G04", "45G05"} and {s[5] for s in rows} >= {"45I01", "45I02"}
+    assert ["Acacias place", "", [], "45G03", "45I02", 2060] in [[s[0], *s[2:]] for s in rows]
+    assert ["Acadiens", "", [], "45G01", "45I01", 2061] in [[s[0], *s[2:]] for s in rows]
+    # Streets the tool has no adult CMP for are left out, e.g. its "NOM DES RUES" heading.
+    assert not any(s[6] in (2837, 2908) for s in rows)
+
+
 def test_tarbes_streets(data: dict, france: dict) -> None:
     """Tarbes has the street table of the Hôpitaux de Lannemezan search
     instead of its 3 ANAP parts: pole Tarbes Nord (65G01) or Tarbes Sud
