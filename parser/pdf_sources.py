@@ -429,6 +429,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-mayenne-livret-sante-mentale": transcribed_cmps.py (Mayenne, PDF).
 - "ch-haut-anjou-psychiatrie": transcribed_cmps.py (Mayenne, web page, keep_finess).
 - "ptsm53-*": transcribed_cmps.py (Mayenne, web pages, keep_finess for the adult ones).
+- "ch-gers-carte": transcribed_cmps.py (Gers).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -10374,6 +10375,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "85cd5b7b80234d5e712f67973dfa170e5e2abe977f4d50ba1c6e8dbbd8b1653b",
         "file": "sante-fr-cmp-saverne-67i02-2026.html",
         "keep_finess": True,
+    },
+    # Gers, CH du Gers. Its site map lists every CMP of the department without sector
+    # codes: the adult ones are attached by their commune, each in a single adult
+    # sector on the ANAP map (Auch, split, is left to its Santé.fr fiche); the
+    # child ones all go to 32I01, the only child sector.
+    "ch-gers-carte": {
+        "name": "Page « Carte des sites dans le Gers », site du CH du Gers, décembre 2026",
+        "title": "CH du Gers, carte des sites",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-gers.fr/carte",
+        "archive_pending": True,
+        "sha256": "b2e0368bdc413d7f0d8c183df6fa645dc1074404ba691a365eac7470d8fac7ad",
+        "file": "ch-gers-carte-2026.html",
     },
 }
 
