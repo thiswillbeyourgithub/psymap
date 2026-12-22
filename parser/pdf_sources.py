@@ -597,6 +597,7 @@ Fiches de l'annuaire des établissements de la FHF (CH de la Haute-Marne, mises 
 - "esmpi-enfants-adolescents": transcribed_cmps.py (Isère, web page, keep_finess).
 Fiche Santé.fr (ROR) du CMP du secteur 92I04 (Rueil-Malmaison), capturée en décembre 2026 : elle remplace la copie du guide Psycom 2018 de ce CMP.
 - "fhf-chi-hc-cmp-morteau": transcribed_cmps.py (Doubs, web page, keep_finess).
+- "chu-tours-sectorisation-saint-pierre-des-corps": transcribed_cmps.py (Indre-et-Loire, web page).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9525,6 +9526,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "c3fc0937f44254646325155f80597676729cf6cd585a74ab3e98b35e1e3be15a",
         "file": "fhf-chi-hc-cmp-morteau-2026.html",
         "keep_finess": True,
+    },
+    # Indre-et-Loire. Result of the CHRU de Tours psychiatric sectorisation lookup
+    # for the commune of Saint-Pierre-des-Corps (a commune of 37G01 only in the ANAP
+    # map): Psychiatrie A, CMP in Chambray-les-Tours. Saint-Avertin and Montlouis give
+    # the same answer; Chambray and Joue go to Psychiatrie B (37G04). Web page.
+    "chu-tours-sectorisation-saint-pierre-des-corps": {
+        "name": "Sectorisation psychiatrie du CHRU de Tours, résultat pour Saint-Pierre-des-Corps, décembre 2026",
+        "title": "CHRU de Tours, sectorisation psychiatrie (Saint-Pierre-des-Corps)",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-tours.fr/sectorisation-psychiatrie/?sect_id=8599&sect_type=c&chtours_evol=sectorisation",
+        "archive": "https://web.archive.org/web/20261222133425id_/https://www.chu-tours.fr/sectorisation-psychiatrie/?sect_id=8599&sect_type=c&chtours_evol=sectorisation",
+        "pinned": "archive",
+        "sha256": "0ae553047f67a0b185f0d48a92db0cccfd4825d4a448a3e7fb64884e7585d0ed",
+        "file": "chu-tours-sectorisation-saint-pierre-des-corps-2026.html",
     },
 }
 
