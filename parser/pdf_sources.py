@@ -9654,6 +9654,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-enfants-villeneuve-92i01-2026.html",
         "first": True,
     },
+    # Santé.fr (ROR) pages of CMPs of the Hauts-de-Seine and Val-de-Marne, sector code in their URL, archived in December 2026: each goes first in its sector of the 2018 Psycom guide and replaces the guide's copy of the same CMP, the other structures of the guide staying listed (first). First phone of each page.
+    "sante-fr-cmp-adolesent-meudon": {
+        "name": "Fiche « CMP adolescents de Meudon » (92I05), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adolesent meudon (92I05)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/meudon/cmp-92i05-adolescents/cmp-adolesent-meudon",
+        "archive": "https://web.archive.org/web/20261222134715id_/https://www.sante.fr/centre-medico-psychologique-cmp/meudon/cmp-92i05-adolescents/cmp-adolesent-meudon",
+        "pinned": "archive",
+        "sha256": "a0e9dabe44bc282b993ae2be513a95e60e61cb534dc88ab72e759e274ac26d0b",
+        "file": "sante-fr-cmp-adolesent-meudon-2026.html",
+        "first": True,
+    },
 }
 
 
