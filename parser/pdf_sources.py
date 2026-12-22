@@ -598,6 +598,7 @@ Fiches de l'annuaire des établissements de la FHF (CH de la Haute-Marne, mises 
 Fiche Santé.fr (ROR) du CMP du secteur 92I04 (Rueil-Malmaison), capturée en décembre 2026 : elle remplace la copie du guide Psycom 2018 de ce CMP.
 - "fhf-chi-hc-cmp-morteau": transcribed_cmps.py (Doubs, web page, keep_finess).
 - "chu-tours-sectorisation-saint-pierre-des-corps": transcribed_cmps.py (Indre-et-Loire, web page).
+Fiches Santé.fr (ROR) de six CMP des secteurs 92G02, 92G03 et 92I01 (Asnières-sur-Seine, Clichy, Gennevilliers), capturées en décembre 2026 : chacune remplace la copie du guide Psycom 2018 de son CMP.
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9540,6 +9541,73 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "0ae553047f67a0b185f0d48a92db0cccfd4825d4a448a3e7fb64884e7585d0ed",
         "file": "chu-tours-sectorisation-saint-pierre-des-corps-2026.html",
+    },
+    # Santé.fr (ROR) pages of six CMPs of sectors 92G02, 92G03 and 92I01 (Asnières, Clichy, Gennevilliers), sector code in their URL, archived in December 2026: each goes first in its sector of the 2018 Psycom guide and replaces the guide's copy of the same CMP, the other structures of the guide staying listed (first). First phone of each page.
+    "sante-fr-cmp-adultes-la-chaise-bleue-92g03": {
+        "name": "Fiche « CMP adultes La Chaise Bleue » (92G03, Clichy), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes La Chaise Bleue (92G03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/clichy/cmp-adultes-92g03/cmp-adultes-la-chaise-bleue-92g03",
+        "archive": "https://web.archive.org/web/20261222134025id_/https://www.sante.fr/centre-medico-psychologique-cmp/clichy/cmp-adultes-92g03/cmp-adultes-la-chaise-bleue-92g03",
+        "pinned": "archive",
+        "sha256": "428873f4ac4243e02705b3abec18176c8e06e9bac98ecb099d3806714508c18c",
+        "file": "sante-fr-cmp-adultes-la-chaise-bleue-92g03-2026.html",
+        "first": True,
+    },
+    "sante-fr-cmp-adultes-rabelais-92g02": {
+        "name": "Fiche « CMP adultes Rabelais » (92G02, Asnières-sur-Seine), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes Rabelais (92G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/asnieres-sur-seine/cmp-adultes-rabelais-92g02/cmp-adultes-rabelais-92g02",
+        "archive": "https://web.archive.org/web/20261222133759id_/https://www.sante.fr/centre-medico-psychologique-cmp/asnieres-sur-seine/cmp-adultes-rabelais-92g02/cmp-adultes-rabelais-92g02",
+        "pinned": "archive",
+        "sha256": "3134462a5e65e052ba7e31ac1cbe87f2f8aeb5738c6fabf33f6f1ed842bafefa",
+        "file": "sante-fr-cmp-adultes-rabelais-92g02-2026.html",
+        "first": True,
+    },
+    "sante-fr-cmp-enfants-centre-maurice-pariente-asnieres-92i01": {
+        "name": "Fiche « CMP enfants Centre Maurice Pariente » (92I01, Asnières-sur-Seine), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants Centre Maurice Pariente (92I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/asnieres-sur-seine/cmp-enfants-centre-maurice-pariente-asnieres-92i01/cmp-enfants-centre-maurice-pariente-asnieres-92i01",
+        "archive": "https://web.archive.org/web/20261222133521id_/https://www.sante.fr/centre-medico-psychologique-cmp/asnieres-sur-seine/cmp-enfants-centre-maurice-pariente-asnieres-92i01/cmp-enfants-centre-maurice-pariente-asnieres-92i01",
+        "pinned": "archive",
+        "sha256": "096199db2441dd74ead5a449e3df6d720577d4751f53d2b1e0b0f758c9aad9c8",
+        "file": "sante-fr-cmp-enfants-centre-maurice-pariente-asnieres-92i01-2026.html",
+        "first": True,
+    },
+    "sante-fr-cmp-enfants-clichy-92i01": {
+        "name": "Fiche « CMP enfants de Clichy » (92I01, Clichy), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants de Clichy (92I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/clichy/cmp-enfants-clichy-92i01/cmp-enfants-clichy-92i01",
+        "archive": "https://web.archive.org/web/20261222133851id_/https://www.sante.fr/centre-medico-psychologique-cmp/clichy/cmp-enfants-clichy-92i01/cmp-enfants-clichy-92i01",
+        "pinned": "archive",
+        "sha256": "0281db26a1e3ba1f8e0ff90681874599e428366f95cf7da805cf7a49862aa208",
+        "file": "sante-fr-cmp-enfants-clichy-92i01-2026.html",
+        "first": True,
+    },
+    "sante-fr-cmp-enfants-danton-92i01": {
+        "name": "Fiche « CMP enfants Danton » (92I01, Gennevilliers), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants Danton (92I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/gennevilliers/cmp-et-cattp-enfants-danton-92i01/cmp-enfants-danton-92i01",
+        "archive": "https://web.archive.org/web/20261222133559id_/https://www.sante.fr/centre-medico-psychologique-cmp/gennevilliers/cmp-et-cattp-enfants-danton-92i01/cmp-enfants-danton-92i01",
+        "pinned": "archive",
+        "sha256": "896cb92a56d4f441adfe8b84e85b0d8bef9e93a296e6823f526c05b58a2c4f0b",
+        "file": "sante-fr-cmp-enfants-danton-92i01-2026.html",
+        "first": True,
+    },
+    "sante-fr-cmp-unite-du-tout-petit-danton-92i01": {
+        "name": "Fiche « CMP Unité du tout-petit Danton » (92I01, Gennevilliers), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Unité du tout-petit Danton (92I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/gennevilliers/cmp-et-cattp-enfants-danton-92i01/cmp-unite-du-tout-petit-danton-92i01",
+        "archive": "https://web.archive.org/web/20261222133948id_/https://www.sante.fr/centre-medico-psychologique-cmp/gennevilliers/cmp-et-cattp-enfants-danton-92i01/cmp-unite-du-tout-petit-danton-92i01",
+        "pinned": "archive",
+        "sha256": "4647aa8982222818c3d4604eb43fcd9f595a46d48830ae69fb478b8424b88b20",
+        "file": "sante-fr-cmp-unite-du-tout-petit-danton-92i01-2026.html",
+        "first": True,
     },
 }
 

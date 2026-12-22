@@ -1440,3 +1440,9 @@ esmpi-enfants-adolescents,0,38I07,CMP et CATTG adolescents de Vienne,"Boulevard 
 sante-fr-cmp-92i04,0,92I04,CMP de Rueil-Malmaison secteur 92I04,"34 Avenue Albert 1er, 92500 Rueil-Malmaison",01 47 52 00 32,
 fhf-chi-hc-cmp-morteau,0,25G05,CMP Morteau,"8 rue du collège, 25500 Morteau",03 81 67 97 00,
 chu-tours-sectorisation-saint-pierre-des-corps,0,37G01,CMP Psychiatrie A (CHRU de Tours),"11, rue Jacques Monod - 37170 Chambray-lès-Tours",02 34 37 89 74,"La recherche par commune du CHRU envoie Saint-Pierre-des-Corps (commune du seul 37G01 sur la carte ANAP) vers la Psychiatrie A ; le CMP est à Chambray-lès-Tours, commune du 37G04."
+sante-fr-cmp-adultes-la-chaise-bleue-92g03,0,92G03,CMP adultes La Chaise Bleue,"12 Rue Fanny, 92110 Clichy",01 41 06 63 70,
+sante-fr-cmp-adultes-rabelais-92g02,0,92G02,CMP adultes Rabelais,"5 Rue Rabelais, 92600 Asnières-sur-Seine",01 41 32 24 20,
+sante-fr-cmp-enfants-centre-maurice-pariente-asnieres-92i01,0,92I01,CMP enfants Centre Maurice Pariente,"12 Grande Rue Charles de Gaulle, 92600 Asnières-sur-Seine",01 41 32 24 10,
+sante-fr-cmp-enfants-clichy-92i01,0,92I01,CMP enfants de Clichy,"27 Rue Pierre Bérégovoy, 92110 Clichy",01 41 06 63 50,
+sante-fr-cmp-enfants-danton-92i01,0,92I01,CMP enfants Danton,"2 Rue Danton, 92230 Gennevilliers",01 41 32 25 50,
+sante-fr-cmp-unite-du-tout-petit-danton-92i01,0,92I01,CMP Unité du tout-petit Danton,"2 Rue Danton, 92230 Gennevilliers",01 41 32 25 50,

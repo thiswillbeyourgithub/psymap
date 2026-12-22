@@ -211,8 +211,9 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     same street words when either has no number). Drops the FINESS copy of a structure a source
     gives (build_data: sources with "keep_finess"), while the CATTP at the
     address of a CMP stays. FINESS often gives a CEDEX postcode (43009 for
-    43000 Le Puy-en-Velay): another postcode of the same town also matches,
-    but then the street words must match too (35 boulevard Hugues 13012 and
+    43000 Le Puy-en-Velay), and guides mistype some (92230 Asnières): another
+    postcode of the same town (or a town named by its first words) also matches,
+    but then the street words (street types aside) must match too (35 boulevard Hugues 13012 and
     35 rue Paradis 13001 are two places of Marseille). With `moved`, for a
     newer fiche of a CMP against a guide that lists every kind of unit
     (build_data: sources with "first"), both must be named CMP, and the
@@ -245,6 +246,11 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     (False, False)
     >>> same_structure(c("CMP", "259 Avenue Roger Salengro, 92370 Chaville"), c("Centre Médico-Psychologique", "259 av. Roger Salengro, 92370 CHAVILLE"), moved=True)
     True
+    >>> g = c("CMP enfants", "12 Grande Rue Charles de Gaulle, 92600 Asnières-sur-Seine")
+    >>> same_structure(g, c("CMP", "12 bis Grande rue Charles de Gaulle, 92230 ASNIÈRES"), moved=True), same_structure(g, c("CMP", "12 rue Charles de Gaulle, 92230 ASNI"), moved=True)
+    (True, False)
+    >>> same_structure(c("CMP enfants", "Avenue de saint louis, 13015 Marseille"), c("CMP le Parc", "50, avenue Andre Roussin, 13016 Marseille 16e"))
+    False
     >>> a = c("CMP des Arènes", "2 et 4, rue de Négogousses, 31000 Toulouse")
     >>> same_structure(a, c("CMP adulte", "4 Rue de Negogousses, 31100 Toulouse")), same_structure(a, c("CMP adulte", "6 Rue de Negogousses, 31100 Toulouse"))
     (True, False)
@@ -258,10 +264,12 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
         return False
     street, cp, town = zip(*(p.groups() for p in place))
     words = [set(re.findall(r"[A-Z]{4,}", x)) for x in street]
-    if cp[0] != cp[1] and (re.sub(r" ?CEDEX.*", "", town[0]) != re.sub(r" ?CEDEX.*", "", town[1]) or not words[0] & words[1]):
+    named = (words[0] & words[1]) - {w for v in STREET_TYPES.values() for w in norm(v).split()}
+    towns = sorted(re.sub(r" ?CEDEX.*", "", t).strip() for t in town)
+    if cp[0] != cp[1] and (not (towns[1] + " ").startswith(towns[0] + " ") or not named):
         return False
     if moved:
-        return bool((words[0] & words[1]) - {w for v in STREET_TYPES.values() for w in norm(v).split()})
+        return bool(named)
     num = [set(re.findall(r"\d+", m.group())) if (m := re.match(r"\d+(?:\s*(?:,|ET|-|&)\s*\d+)*\b", x)) else set() for x in street]
     if num[0] and num[1]:
         return bool(num[0] & num[1])

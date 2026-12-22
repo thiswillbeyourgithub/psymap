@@ -417,10 +417,11 @@ def test_first_fiches_replace_only_their_guide_cmp(data: dict) -> None:
     append_structures, "first"). Regression: "CMP - Rabelais", 5 rue
     Rabelais, was dropped for the Jacinthe fiche at 5 av. du Dr Fleming (same
     number and postcode), and the Jean Wier centre and flats at 5 rue
-    Michelet (not named CMP) for the CMP fiche at 4 rue Michelet."""
+    Michelet (not named CMP) for the CMP fiche at 4 rue Michelet. The guide's
+    Rabelais copy now gives way to the Rabelais fiche only."""
     names = lambda code: [st["n"] for st in data["sectors"][code]["st"]]
     g02, g09, g01 = names("92G02"), names("92G09"), names("92G01")
-    assert g02[0] == "CMP adultes Jacinthe" and "CMP - Rabelais" in g02 and not any("Jacinthes" in n for n in g02)
+    assert g02[:2] == ["CMP adultes Jacinthe", "CMP adultes Rabelais"] and "CMP - Rabelais" not in g02 and not any("Jacinthes" in n for n in g02)
     assert g09[0] == "CMP de psychiatrie générale Jean Wier" and "CMP Jean Wier" not in g09
     assert "Centre Jean Wier" in g09 and any(n.startswith("Appartements Thérapeutiques") for n in g09)
     assert g01[:2] == ["CMP adultes Jean-Jaurès", "CMP adultes La Croix Rouge"] and "CATTP" in g01
