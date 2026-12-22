@@ -563,6 +563,7 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-mortagne-61g04-cpo-alencon-61g04": transcribed_cmps.py (Orne, web page, keep_finess).
 - "sante-fr-cmp-61i01-cpo-alencon-61i01": transcribed_cmps.py (Orne, web page, keep_finess).
 - "sante-fr-cmp-argentan-61i02-cpo-alencon-61i02": transcribed_cmps.py (Orne, web page, keep_finess).
+- "sante-fr-cmp-regain-secteur-13g18": transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9061,6 +9062,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "1b106885a6fc944277120531db3a98fd0304046b77e41f5e33001c4d5efd6393",
         "file": "sante-fr-cmp-argentan-61i02-cpo-alencon-61i02-2026.html",
+        "keep_finess": True,
+    },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-regain-secteur-13g18": {
+        "name": "Fiche « CMP Regain » (13G18), Santé.fr, avril 2026",
+        "title": "Santé.fr, CMP Regain (13G18)",
+        "edition": "avril 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/aix-en-provence/chs-montperrin-aix-en-pce/cmp-regain-secteur-13g18",
+        "archive": "https://web.archive.org/web/20260410151400id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/aix-en-provence/chs-montperrin-aix-en-pce/cmp-regain-secteur-13g18",
+        "pinned": "archive",
+        "sha256": "332fd74d8d48dc9aa734d6ed3ff1b1d624b0ace199398a3ca4434de71b6be581",
+        "file": "sante-fr-cmp-regain-secteur-13g18-2026.html",
         "keep_finess": True,
     },
 }
