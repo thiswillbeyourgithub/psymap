@@ -10209,6 +10209,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-isigny-sur-mer-14g05-2026.html",
         "keep_finess": True,
     },
+    # Jura, CHS Saint-Ylie Jura, child CMP of Dole: no sector code on the page,
+    # FINESS puts it in 39I01 (with Poligny, which has no page and stays listed).
+    "chs-jura-cmp-enfants-dole": {
+        "name": "Page « Centre Médico-Psychologique - CMP Enfants » (Dole), site du CHS du Jura, décembre 2026",
+        "title": "CHS du Jura, CMP enfants Dole",
+        "edition": "décembre 2026",
+        "url": "https://www.chsjura.fr/offre-de-soins/poles-et-structures/poles-enfants-et-adolescents/structures/centre-medico-psychologique-cmp-enfants-dole/",
+        "archive_pending": True,
+        "sha256": "49c1afa259568998473b2dcd8c2ceb0295871c5d3ed9da20cbbabb8c7fc8bf0e",
+        "file": "chs-jura-cmp-enfants-dole-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
