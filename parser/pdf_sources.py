@@ -304,6 +304,7 @@ being reviewed. Each one is parsed by its own module:
 - "chai-cmpea-la-cote-saint-andre": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-cmpea-saint-egreve": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-cmpea-voiron": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-bourg-d-oisans-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
 - "epsm-sarthe-cmp-cattg-francoise-dolto-la-fleche": transcribed_cmps.py (Sarthe, web page, keep_finess).
 - "epsm-sarthe-cmp-cattg-sable-sur-sarthe": transcribed_cmps.py (Sarthe, web page, keep_finess).
 - "epsm-sarthe-cmp-cattg-francoise-dolto-montval-sur-loir": transcribed_cmps.py (Sarthe, web page, keep_finess).
@@ -7219,6 +7220,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "8055f7d931578f4a73ada4f641c9661413f5a922713282d5f96e0f3fe0e8fb32",
         "file": "chai-cmpea-voiron-2026.html",
+        "keep_finess": True,
+    },
+    "chai-bourg-d-oisans-adultes": {
+        "name": "Page « CMP / CATTG adultes Bourg-d’Oisans » (unités de soins), CH Alpes-Isère, décembre 2026",
+        "title": "CH Alpes-Isère, CMP / CATTG adultes Bourg-d’Oisans",
+        "edition": "décembre 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-cattg-bourg-doisans/",
+        "archive_pending": True,
+        "sha256": "b208cc4c5c761e819bb79a09b43df7efc3eff5f36a6170a87b073e815120b076",
+        "file": "chai-bourg-d-oisans-adultes-2026.html",
         "keep_finess": True,
     },
     # EPSM de la Sarthe child CMP pages (2026): no sector code, so each CMP takes the
