@@ -45,14 +45,15 @@ Quirks of the data, handled here:
 - the Ain adult sectors are sometimes written "01G04-Secteur Sud": only the
   code is kept (sector_code), so they merge with the rows written "01G04";
 - code errors are corrected by CODE_FIXES (Saumur in 44G10 for 49G10,
-  Marseille 4e and 10e with 13G01 and 13G04 swapped).
+  Marseille 4e and 10e with 13G01 and 13G04 swapped) and SECTOR_SWAPS
+  (Allier child sectors 03I02 and 03I03 swapped on all their communes).
 """
 
 from __future__ import annotations
 
 import csv
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 from loguru import logger
@@ -99,6 +100,15 @@ CODE_FIXES: dict[tuple[str, str], str] = {
     ("13204", "13G01"): "13G04",
     ("13210", "13G04"): "13G01",
 }
+
+# Sector codes the map swaps on every commune, as {code as written: code}.
+# The établissement column pairs each code with the right hospital (03I02
+# CH de Vichy, 03I03 CH de Montluçon) but the communes around Montluçon get
+# 03I02 and those around Vichy 03I03, while the seven Santé.fr fiches of the
+# CH de Montluçon child units (CMP Montluçon, Commentry, Cosne-d'Allier...)
+# all read 03i03. read_rows swaps the code and gives the row the
+# établissement the map pairs with the new code.
+SECTOR_SWAPS: dict[str, str] = {"03I02": "03I03", "03I03": "03I02"}
 
 # Words kept in lower case by clean_name, unless first.
 SMALL_WORDS = {"sur", "sous", "en", "le", "la", "les", "de", "du", "des", "aux", "au", "et", "lès", "lez", "d", "l"}
@@ -180,16 +190,34 @@ def clean_name(raw: str) -> str:
     return "".join(out)
 
 
+def swap_sectors(row: AnapRow, etabs: dict[str, str]) -> AnapRow:
+    """
+    Apply SECTOR_SWAPS to row, the établissement following the code.
+
+    >>> r = AnapRow("03185", "MONTLUCON", "03G05", "03I02", "CH de Montlucon", "CH de Vichy")
+    >>> swap_sectors(r, {"03I03": "CH de Montlucon"}).child_etab
+    'CH de Montlucon'
+    """
+
+    def swap(code: str, etab: str) -> tuple[str, str]:
+        return (SECTOR_SWAPS[code], etabs[SECTOR_SWAPS[code]]) if code in SECTOR_SWAPS else (code, etab)
+
+    (adult, adult_etab), (child, child_etab) = swap(row.adult, row.adult_etab), swap(row.child, row.child_etab)
+    return replace(row, adult=adult, child=child, adult_etab=adult_etab, child_etab=child_etab)
+
+
 def read_rows(path: Path) -> list[AnapRow]:
     """
     Read data/anap-zones.csv.
 
     Rows whose sector cell is not a single code are dropped with a warning
     (only Paris has such groups, and Paris comes from its Psycom guide).
-    CODE_FIXES are applied; one matching no row raises ValueError.
+    CODE_FIXES are applied; one matching no row raises ValueError. Then
+    SECTOR_SWAPS, with the établissement of the new code.
     """
     out: list[AnapRow] = []
     unused = set(CODE_FIXES)
+    etabs: dict[str, str] = {}  # établissement the map pairs with each code
     with path.open(encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f):
             adult, child = sector_code(r["Code Secteur Adulte"]), sector_code(r["Code Secteur Mineur"])
@@ -203,6 +231,8 @@ def read_rows(path: Path) -> list[AnapRow]:
                 unused.discard(key)
                 fixed.append(CODE_FIXES.get(key, code))
             adult, child = fixed
+            etabs.setdefault(adult, r["Établissement Adulte"].strip())
+            etabs.setdefault(child, r["Établissement Mineur"].strip())
             out.append(
                 AnapRow(
                     insee=r["Code INSEE"],
@@ -215,7 +245,7 @@ def read_rows(path: Path) -> list[AnapRow]:
             )
     if unused:
         raise ValueError(f"ANAP: CODE_FIXES matching no row of {path}: {sorted(unused)}")
-    return out
+    return [swap_sectors(r, etabs) for r in out]
 
 
 def read_moves(path: Path) -> dict[str, list[tuple[str, str]]]:

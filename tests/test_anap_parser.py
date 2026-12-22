@@ -53,6 +53,17 @@ def test_read_rows_fixes_code_typo(tmp_path) -> None:
     assert [(r.insee, r.adult) for r in rows] == [("49328", "49G10"), ("44184", "44G10"), ("13204", "13G04"), ("13210", "13G01")]
 
 
+def test_read_rows_swaps_allier_child_sectors(tmp_path) -> None:
+    # The map gives the Montluçon communes 03I02 (paired with CH de Vichy)
+    # and the Vichy ones 03I03 (paired with CH de Montluçon): swapped.
+    p = tmp_path / "anap.csv"
+    head = "Code INSEE,Libellé Commune,Département,Région,Code Secteur Adulte,Établissement Adulte,Code Secteur Mineur,Établissement Mineur\n"
+    rows = [(i, "X", "D", "R", a, "CH X", c, e) for i, a, c, e in [*((i, code, code[:2] + "I01", "CH X") for i, code in CODE_FIXES), ("03185", "03G05", "03I02", "CH de Vichy"), ("03310", "03G03", "03I03", "CH de Montlucon")]]
+    p.write_text(head + "".join(",".join(r) + "\n" for r in rows), encoding="utf-8")
+    out = {r.insee: (r.child, r.child_etab) for r in read_rows(p)}
+    assert out["03185"] == ("03I03", "CH de Montlucon") and out["03310"] == ("03I02", "CH de Vichy")
+
+
 def test_read_rows_fails_on_stale_code_fix(tmp_path) -> None:
     # A new extraction without the typo must fail, so the fix gets removed.
     assert ("49328", "44G10") in CODE_FIXES

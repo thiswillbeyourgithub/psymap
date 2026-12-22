@@ -141,6 +141,16 @@ def test_marseille_13g01_13g04_swap(france: dict) -> None:
     assert "CMP Lafon service Chabannes (AP-HM)" in [st["n"] for st in france["sectors"]["13G04"]["st"]]
 
 
+def test_allier_child_swap(france: dict) -> None:
+    """ANAP swaps 03I02 and 03I03 on their communes: Montluçon is in 03I03,
+    the child sector of the CH de Montluçon (its Santé.fr fiches), Vichy in
+    03I02, paired with the CH de Vichy."""
+    by_insee = {c["insee"]: c for c in france["communes"]}
+    assert {p["c"] for p in by_insee["03185"]["parts"]} == {"03I03"}
+    assert {p["c"] for p in by_insee["03310"]["parts"]} == {"03I02"}
+    assert "Montlucon" in france["sectors"]["03I03"]["att"]
+
+
 def test_multi_etablissement_sector(france: dict) -> None:
     assert france["sectors"]["63I01"]["att"].startswith("Établissements désignés (selon la commune) : ")
 
