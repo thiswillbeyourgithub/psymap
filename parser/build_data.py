@@ -216,7 +216,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.249.0"
+__version__ = "0.250.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1641,6 +1641,8 @@ def build() -> None:
             depts={sectors[c]["d"] for c in listed},
             cmps=cmps,
         )
+        # The CMPs of other pages grouped under this one cite their own.
+        guides |= {c.source: guide_entry(c.source) for c in cmps if c.source}
     # Last, the CMPs FINESS gives the ANAP sectors still without one: a
     # deduction (finess_parser.py), below every document above. The
     # extract is checked like the ANAP one.

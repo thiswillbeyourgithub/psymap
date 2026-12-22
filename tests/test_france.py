@@ -49,14 +49,16 @@ CMP_SOURCES = {"f2rsm-cmp": CMP_ONLY_DEPTS, "ghr-cmp": {"35"}, "chgm-cmp": {"31"
 # The documents of transcribed_cmps.py with the departments of their sectors,
 # e.g. {"epsan-secteurs": {"67"}}. A web page is cited as a whole (page 0).
 # Not the "first" ones, which complete the IDF guides (web/data.jsonl).
-TRANSCRIBED_SOURCES = {
-    key: {c.code[:2] for c in cmps} for key, cmps in read_transcribed_cmps().items() if not PDF_SOURCES[key].get("first")
-}
+TRANSCRIBED = {key: cmps for key, cmps in read_transcribed_cmps().items() if not PDF_SOURCES[key].get("first")}
+TRANSCRIBED_SOURCES = {key: {c.code[:2] for c in cmps} for key, cmps in TRANSCRIBED.items()}
+# The pages of the CMPs grouped under another page (Cmp.source), cited by
+# their structure only, e.g. "sante-fr-cmp-adulte-anduze-30g07".
+GROUPED_SOURCES = {c.source for cmps in TRANSCRIBED.values() for c in cmps if c.source}
 
 
 def test_departments(france: dict) -> None:
     assert {c["d"] for c in france["communes"]} == set(DEPT_NAMES) - PSYCOM_DEPTS - HDF_DEPTS
-    assert set(france["guides"]) == {"anap", "finess", *CMP_SOURCES, *TRANSCRIBED_SOURCES}
+    assert set(france["guides"]) == {"anap", "finess", *CMP_SOURCES, *TRANSCRIBED_SOURCES, *GROUPED_SOURCES}
     assert france["units"] == [] and france["streets"] == []
 
 
@@ -165,6 +167,19 @@ def test_marchant_cmps(france: dict) -> None:
     assert arenes[0]["note"].startswith("Quartiers de Toulouse : Casselardit, Purpan, Lardenne, Barigoude,")
     assert "Le Mirail" in france["sectors"]["31G02"]["st"][0]["note"]
     assert france["sectors"]["31G07"]["st"][0]["n"] == "CMP La Grave - CHU"
+
+
+def test_grouped_cmps_cite_their_own_page(france: dict) -> None:
+    """A sector cites the page of its first CMP; a CMP transcribed from
+    another page cites that one ("g"), so the app links each CMP to its
+    own source: in 30G07 the Ganges CMP comes from the 2018 Unafam guide,
+    the Anduze one from its September 2026 Santé.fr fiche."""
+    s = france["sectors"]["30G07"]
+    assert s["g"] == "unafam-gard-guide"
+    by_name = {x["n"]: x.get("g") for x in s["st"]}
+    assert by_name["CMP adulte de Ganges (CH Le Mas Careiron)"] is None
+    assert by_name["CMP adulte d'Anduze (CH Le Mas Careiron)"] == "sante-fr-cmp-adulte-anduze-30g07"
+    assert {x["g"] for v in france["sectors"].values() for x in v["st"] if "g" in x} <= set(france["guides"])
 
 
 def test_toulouse_overlaps_are_issues(france: dict) -> None:

@@ -162,6 +162,12 @@ class Cmp:
         "Marengo-Jolimont", ...] for the CMP Marengo of Toulouse
         (marchant_parser.py), so issues.area_overlaps can find a quartier
         given to two sectors. Empty for the F2RSM.
+    source : str
+        PDF_SOURCES key of the page the CMP comes from when its sector cites
+        another one, e.g. "sante-fr-cmp-adulte-anduze-30g07" for the Anduze
+        CMP of 30G07, a sector citing the 2018 Unafam guide of its first CMP
+        (transcribed_cmps.read_transcribed_cmps). Written as the structure's
+        "g" (cmp_structures). Empty when the CMP comes from the cited source.
     """
 
     code: str
@@ -171,6 +177,7 @@ class Cmp:
     page: int = 0
     note: str = ""
     areas: list[str] = field(default_factory=list)
+    source: str = ""
 
 
 def cmp_structures(cmps: list[Cmp]) -> list[dict]:
@@ -191,10 +198,14 @@ def cmp_structures(cmps: list[Cmp]) -> list[dict]:
     list[dict]
         E.g. ``[{"n": "CMP adultes Séraphine", "a": "34, rue Pierre Budin,
         60240 Chaumont-en-Vexin", "p": ["03 44 49 01 82"]}]``, plus a
-        "note" key for the CMPs that have one (written only then, like
-        build_data.structure_entry, to keep the data file small).
+        "note" key for the CMPs that have one and a "g" one for those from
+        another source than their sector's (Cmp.source), each written only
+        then, like build_data.structure_entry, to keep the data file small.
     """
-    return [{"n": c.name, "a": c.address, "p": c.phones, **({"note": c.note} if c.note else {})} for c in cmps]
+    return [
+        {"n": c.name, "a": c.address, "p": c.phones, **({"note": c.note} if c.note else {}), **({"g": c.source} if c.source else {})}
+        for c in cmps
+    ]
 
 
 def postcode_comma(address: str) -> str:

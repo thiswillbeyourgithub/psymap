@@ -76,20 +76,22 @@ def read_transcribed_cmps(path: Path = TRANSCRIBED_CMPS_FILE, own: set[str] | No
     The transcribed CMPs grouped by the page their sector cites: the page of
     its first row. A sector cites one source, but its CMPs can come from two
     documents (67G11, between two pôles of the CH d'Erstein); each row is still
-    checked against its own page (tests/test_transcribed_cmps.py). The rows of
-    a source that completes its sectors instead of being cited by them
-    ("append" or "first" in pdf_sources.py) keep their own key: each of
-    their structures cites its page (build_data.append_structures).
+    checked against its own page (tests/test_transcribed_cmps.py), and a CMP
+    grouped under another page than its own cites it (Cmp.source: Z below,
+    shown with a "Fiche de la structure" link). The rows of a source that
+    completes its sectors instead of being cited by them ("append" or "first"
+    in pdf_sources.py) keep their own key: each of their structures cites its
+    page (build_data.append_structures).
 
     >>> import tempfile
     >>> csv_text = "source,page,code,name,address,phones,note\\n" \\
     ...     "a,0,67G11,X,1 rue A,01,\\nb,0,67G10,Y,2 rue B,02,\\nb,0,67G11,Z,3 rue C,03,\\n"
     >>> with tempfile.NamedTemporaryFile("w", suffix=".csv", delete=False) as f:
     ...     _ = f.write(csv_text)
-    >>> {k: [c.name for c in v] for k, v in read_transcribed_cmps(Path(f.name), own=set()).items()}
-    {'a': ['X', 'Z'], 'b': ['Y']}
-    >>> {k: [c.name for c in v] for k, v in read_transcribed_cmps(Path(f.name), own={"b"}).items()}
-    {'a': ['X'], 'b': ['Y', 'Z']}
+    >>> {k: [(c.name, c.source) for c in v] for k, v in read_transcribed_cmps(Path(f.name), own=set()).items()}
+    {'a': [('X', ''), ('Z', 'b')], 'b': [('Y', '')]}
+    >>> {k: [(c.name, c.source) for c in v] for k, v in read_transcribed_cmps(Path(f.name), own={"b"}).items()}
+    {'a': [('X', '')], 'b': [('Y', ''), ('Z', '')]}
 
     Parameters
     ----------
@@ -113,7 +115,10 @@ def read_transcribed_cmps(path: Path = TRANSCRIBED_CMPS_FILE, own: set[str] | No
             first.setdefault(c.code, key)
     out: dict[str, list[Cmp]] = {}
     for key, c in rows:
-        out.setdefault(key if key in own else first[c.code], []).append(c)
+        group = key if key in own else first[c.code]
+        if group != key:
+            c.source = key
+        out.setdefault(group, []).append(c)
     return out
 
 
