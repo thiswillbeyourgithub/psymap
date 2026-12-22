@@ -1884,8 +1884,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     },
     # Haute-Saône, AHBFC (CHS de Saint-Rémy). The directory of its mental health
     # coordination platform lists its CMPs. Lure and Luxeuil-les-Bains are only
-    # in 70G03, Vesoul only in 70G04 on the ANAP map; the child CMPs are named
-    # 70I01 by the page itself.
+    # in 70G03, Vesoul only in 70G04, Arc-lès-Gray and Jussey only in 70G01 on
+    # the ANAP map; the child CMPs are named 70I01 by the page itself.
     "ahbfc-annuaire-sante-mentale": {
         "name": "Annuaire de la plateforme de coordination en santé mentale de l'AHBFC, décembre 2026",
         "title": "AHBFC, annuaire santé mentale",
