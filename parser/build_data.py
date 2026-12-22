@@ -216,7 +216,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.267.0"
+__version__ = "0.268.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1469,7 +1469,7 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
     for cmp in cmps:
         st = sectors[cmp.code]["st"]
         same = [s for s in st if not (first and "g" in s)
-                and same_structure(cmp, Cmp(code=cmp.code, name=s["n"], address=s["a"], phones=[], page=0), moved=first)]
+                and same_structure(cmp, Cmp(code=cmp.code, name=s["n"], address=s["a"], phones=s.get("p", []), page=0), moved=first)]
         new = [{**s, **({"g": key} if key else {})} for s in cmp_structures([cmp])]
         if first:
             kept = [s for s in st if s not in same]

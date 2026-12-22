@@ -218,7 +218,8 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     newer fiche of a CMP against a guide that lists every kind of unit
     (build_data: sources with "first"), both must be named CMP, and the
     street words (street types aside) must match while the house numbers
-    may differ (a CMP that moved along its street).
+    may differ (a CMP that moved along its street), or, in the same
+    postcode, they share a phone (a CMP that moved to another street).
 
     >>> c = lambda n, a: Cmp(code="03G01", name=n, address=a, phones=[], page=0)
     >>> s = c("CMP adultes", "107 Rue Jean de Lingendes, 03290 Dompierre-sur-Besbre")
@@ -246,6 +247,9 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     (False, False)
     >>> same_structure(c("CMP", "259 Avenue Roger Salengro, 92370 Chaville"), c("Centre Médico-Psychologique", "259 av. Roger Salengro, 92370 CHAVILLE"), moved=True)
     True
+    >>> v = Cmp(code="92I06", name="CMP enfants de Vanves", address="1 Rue Aristide Briand, 92170 Vanves", phones=["01 46 44 10 53"], page=0)
+    >>> same_structure(v, Cmp(code="92I06", name="CMP Vanves", address="36 rue Jean Bleuzen, 92170 VANVES", phones=["01 46 44 10 53"], page=0), moved=True)
+    True
     >>> g = c("CMP enfants", "12 Grande Rue Charles de Gaulle, 92600 Asnières-sur-Seine")
     >>> same_structure(g, c("CMP", "12 bis Grande rue Charles de Gaulle, 92230 ASNIÈRES"), moved=True), same_structure(g, c("CMP", "12 rue Charles de Gaulle, 92230 ASNI"), moved=True)
     (True, False)
@@ -269,7 +273,7 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     if cp[0] != cp[1] and (not (towns[1] + " ").startswith(towns[0] + " ") or not named):
         return False
     if moved:
-        return bool(named)
+        return bool(named) or (cp[0] == cp[1] and bool(set(a.phones) & set(b.phones)))
     num = [set(re.findall(r"\d+", m.group())) if (m := re.match(r"\d+(?:\s*(?:,|ET|-|&)\s*\d+)*\b", x)) else set() for x in street]
     if num[0] and num[1]:
         return bool(num[0] & num[1])
