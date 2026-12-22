@@ -435,7 +435,10 @@ links it without page number (its records have page 0).
 A web page giving only one structure of a sector its FINESS units list too
 (a Santé.fr page of one CMP) has "keep_finess": True: the build keeps the
 other FINESS units of the sector after it (build_data.py,
-finess_parser.same_structure).
+finess_parser.same_structure). Santé.fr fiches with the sector code in their
+title or URL use this mode unless their comment says otherwise, and the
+first phone of each fiche (a second one is usually the hospital
+switchboard).
 
 A web page that completes an older source of its sectors rather than
 replacing it has "append": True: its CMPs come after those of the older
@@ -3630,9 +3633,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-romans-cattg-adulte-zola-26g02-2026.html",
         "keep_finess": True,
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-cmp-adultes-dompierre-sur-besbre-secteur-03g01": {
         "name": "Fiche « CMP adultes de Dompierre-sur-Besbre » (03G01), Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP adultes de Dompierre-sur-Besbre (03G01)",
@@ -3776,9 +3776,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-infanto-juvenile-saint-affrique-12i02-2026.html",
         "keep_finess": True,
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-cmp-michelet-rehabilitation-psychosociale-secteur-13g05-et-13g06-13g05": {
         "name": "Fiche « CMP Michelet (AP-HM) » (13G05), Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP Michelet (AP-HM) (13G05)",
@@ -3824,9 +3821,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "3bd3c06dff1444e647a8945cd62fddb9fe4c14dff00b6300ebe6d5b16ff48c64",
         "file": "sante-fr-consultation-psychiatrie-adulte-la-traversiere-montpellier-nord-est-34g07-2026.html",
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-cmp-ch-ainay-03g07": {
         "name": "Fiche « CMP adultes d'Ainay-le-Château » (03G07), Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP adultes d'Ainay-le-Château (03G07)",
@@ -3849,9 +3843,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cattg-03g07-2026.html",
         "keep_finess": True,
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-cmp-lile-verte-secteur-13g10": {
         "name": "Fiche « CMP L'Île Verte de La Ciotat » (13G10), Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP L'Île Verte de La Ciotat (13G10)",
@@ -3896,9 +3887,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-villa-melodie-13g21-2026.html",
         "keep_finess": True,
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-cmp-pigonnet-13g22": {
         "name": "Fiche « CMP Le Pigonnet d'Aix-en-Provence » (13G22), Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP Le Pigonnet d'Aix-en-Provence (13G22)",
@@ -3943,9 +3931,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-herouville-14g01-chu-caen-14g01-2026.html",
         "keep_finess": True,
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-caen-sud-14g03-cmp-y-guillou-psychiatrie-consultation-14g03": {
         "name": "Fiche « CMP Caen Sud Yves Guillou » (14G03), Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP Caen Sud Yves Guillou (14G03)",
@@ -4133,9 +4118,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-adulte-la-tour-du-pin-pont-de-beauvoisin-passins-secteur-38g11-2026.html",
         "keep_finess": True,
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-cmp-de-bourgoin-secteur-38g12": {
         "name": "Fiche « CMP adultes de Bourgoin-Jallieu » (38G12), Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP adultes de Bourgoin-Jallieu (38G12)",
@@ -4270,9 +4252,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-le-puy-cattp-enfants-43i01-2026.html",
         "keep_finess": True,
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-cmp-lessay-50g02-fbs-picauville-50g02": {
         "name": "Fiche « CMP de Lessay (Fondation Bon Sauveur de Picauville) » (50G02), Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP de Lessay (Fondation Bon Sauveur de Picauville) (50G02)",
@@ -6748,9 +6727,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "ch-aurillac-psychiatrie-enfant-adolescent-2026.html",
         "keep_finess": True,
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-cmp-adulte-moulin-vent-perpignan-66g03": {
         "name": "Fiche « CMP adultes Moulin à Vent Perpignan (CH de Thuir) » (66G03), Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP adultes Moulin à Vent Perpignan (CH de Thuir) (66G03)",
@@ -6964,9 +6940,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "chai-cmpea-saint-laurent-du-pont-2026.html",
         "keep_finess": True,
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-cmp-site-annecy-le-vieux-74g01": {
         "name": "Fiche « CMP/CATTP adultes Annecy-le-Vieux » (74G01), Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP/CATTP adultes Annecy-le-Vieux (74G01)",
@@ -8751,9 +8724,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "epsm-sarthe-cmp-helene-chaigneau-le-mans-2026.html",
         "keep_finess": True,
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-cmp-le-parc-secteur-13g16": {
         "name": "Fiche « CMP Le Parc » (13G16), Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP Le Parc (13G16)",
@@ -8893,9 +8863,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-enfants-et-adolesent-chaville-sevres-92i05-2026.html",
         "first": True,
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-cmp-61g03-ch-flers-61g03": {
         "name": "Fiche « CMP de Flers » (61G03), Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP de Flers (61G03)",
@@ -8940,9 +8907,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-argentan-61i02-cpo-alencon-61i02-2026.html",
         "keep_finess": True,
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-cmp-regain-secteur-13g18": {
         "name": "Fiche « CMP Regain » (13G18), Santé.fr, avril 2026",
         "title": "Santé.fr, CMP Regain (13G18)",
@@ -9879,9 +9843,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-ctre-medico-psychologique-secteur-94g04-villiers-2026.html",
         "first": True,
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-cmp-montlucon-ouest-03g06": {
         "name": "Fiche « CMP adultes Lakanal de Montluçon » (03G06), Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP adultes Lakanal de Montluçon (03G06)",
@@ -10159,9 +10120,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "3ce890615bca9ef3762ea980123e50c75345e39f6a7634858056e6d830af6f20",
         "file": "chu-reunion-cmpea-2026.html",
     },
-    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
-    # structure of a sector FINESS alone gave so far: the other FINESS units of
-    # the sector stay listed after it (keep_finess). First phone of each page.
     "sante-fr-cmp-montlucon-03i03": {
         "name": "Fiche « CMP enfants et adolescents de Montluçon » (03I03), Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP enfants et adolescents de Montluçon (03I03)",
