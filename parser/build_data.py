@@ -216,7 +216,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.310.0"
+__version__ = "0.311.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1391,8 +1391,8 @@ def add_cmps(
         if found:
             sectors[code].update(g=key, page=found[0].page, st=cmp_structures(found))
     # Expected (tests/test_france.py): the F2RSM annuaire of February 2025
-    # has 62I08, whose communes ANAP gives to 62I02, and no CMP for 59G17,
-    # 62G01, 62G19 and 80G08; the Régnier leaflet has the adolescent
+    # has 62I08, whose communes ANAP gives to 62I02, and no CMP for 59G17
+    # and 80G08; the Régnier leaflet has the adolescent
     # intersector I09 and none of the sectors of the Saint-Malo and Redon
     # hospitals (35G01, 35G02, 35G11, 35I01); the Marchant leaflet only has
     # the adult sectors (31I01-31I03 stay without CMP).

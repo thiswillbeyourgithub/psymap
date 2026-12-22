@@ -343,7 +343,8 @@ def parse_annuaire(doc: fitz.Document, depts: set[str] | None = None) -> list[Cm
     """
     Read the CMP blocks of the F2RSM annuaire.
 
-    A block runs from its "§" line to its "Secteur" line. In between, phone
+    A block runs from its "§" line to its "Secteur" line (one per sector
+    when the CMP is shared, the CMP is then listed in each). In between, phone
     lines are phones and the other lines are the address (the name never
     wraps in the 2025 edition; a block whose address has no postcode is an
     error, which would catch a wrapped name).
@@ -384,16 +385,24 @@ def parse_annuaire(doc: fitz.Document, depts: set[str] | None = None) -> list[Cm
             j += 1
         if j >= len(lines) or BLOCK_RE.match(lines[j][0]):
             continue
-        code = ANNUAIRE_SECTOR_RE.match(lines[j][0]).group(1)
         if "...." in lines[j][0]:
             # Index entry "Secteur 60G01 ....... 18" of the last pages.
             continue
+        # A CMP shared by several sectors has one "Secteur" line each
+        # (Arras: 62G18 then 62G19).
+        codes = []
+        while j < len(lines) and (m := ANNUAIRE_SECTOR_RE.match(lines[j][0])):
+            codes.append(m.group(1))
+            j += 1
         phones = [m.group(1) for m in (PHONE_RE.match(b) for b in body) if m]
         address = " ".join(b for b in body if not PHONE_RE.match(b))
         if not POSTCODE_RE.search(address):
             raise ValueError(f"annuaire page {page}: no postcode in the address of {start.group(1)!r}: {body}")
-        if depts is None or code[:2] in depts:
-            cmps.append(Cmp(code=code, name=start.group(1).strip(), address=postcode_comma(address), phones=phones, page=page))
+        cmps += [
+            Cmp(code=code, name=start.group(1).strip(), address=postcode_comma(address), phones=phones, page=page)
+            for code in codes
+            if depts is None or code[:2] in depts
+        ]
     return cmps
 
 

@@ -41,10 +41,13 @@ SECTOR_RE = re.compile(r"\d[\dAB][GI]\d\d")
 # geo.api.gouv.fr.
 MAX_WITHOUT_SECTOR = 60
 # Departments whose ANAP sectors take their CMPs from the F2RSM annuaire
-# (hdf_parser.CMP_ONLY_DEPTS), and the ones it has no CMP for (February 2025
-# edition, checked by hand: none of these codes is in the PDF).
+# (hdf_parser.CMP_ONLY_DEPTS), the ones it has no CMP for (February 2025
+# edition, checked by hand: none of these codes is in the PDF), and the ones
+# a hospital page takes over (62G01: its CMP, shared with 62G02 in the
+# annuaire, comes from the CH Calais page).
 CMP_ONLY_DEPTS = {"59", "62", "80"}
-NO_F2RSM_CMP = {"59G17", "62G01", "62G19", "80G08"}
+NO_F2RSM_CMP = {"59G17", "80G08"}
+F2RSM_OVERRIDDEN = {"62G01": "ch-calais-cmp-adultes"}
 # Same for the CH Guillaume Régnier leaflet (regnier_parser.py, June 2025):
 # the 35 sectors it runs, the others belong to the Saint-Malo and Redon
 # hospitals.
@@ -168,6 +171,9 @@ def test_f2rsm_cmps(france: dict) -> None:
     phone. 62I08 (Berck in the arrêté) is not a sector: ANAP gives its
     communes to 62I02, so its CMPs (Berck, Étaples) are not shown."""
     for code, s in france["sectors"].items():
+        if code in F2RSM_OVERRIDDEN:
+            assert s["g"] == F2RSM_OVERRIDDEN[code], code
+            continue
         expected = s["d"] in CMP_ONLY_DEPTS and code not in NO_F2RSM_CMP
         assert (s["g"] == "f2rsm-cmp") == expected, code
     s = france["sectors"]["59I13"]

@@ -58,6 +58,14 @@ def test_annuaire_dash_glued_to_street(annuaire: list) -> None:
     assert any(c.address == "Site CH Dechy Route de Cambrai, 59580 Aniche" for c in annuaire)
 
 
+def test_annuaire_block_with_two_sectors(annuaire: list) -> None:
+    # A CMP shared by two sectors has two "Secteur" lines: each sector gets it.
+    arras = {c.code for c in annuaire if c.address.startswith("36, rue d'Achicourt")}
+    assert {"62G18", "62G19"} <= arras
+    calais = {c.code for c in annuaire if c.code in ("62G01", "62G02") and "Calais" in c.address}
+    assert calais == {"62G01", "62G02"}
+
+
 def test_arrete_row_counts(arrete: list) -> None:
     # Rows per department, both kinds: a dropped or doubled row changes them.
     per_dept = collections.Counter(r.code[:2] for r in arrete)
