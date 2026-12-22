@@ -216,7 +216,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.283.0"
+__version__ = "0.284.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -241,7 +241,7 @@ from ghu_parser import GHU_GUIDE, ghu_guide_path, match_aliases, parse_ghu_guide
 from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS, ArreteRow, Cmp, cmp_structures, parse_annuaire, parse_arrete  # noqa: E402
 from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
 from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier  # noqa: E402
-from reunion_table import KEY as REUNION_KEY, add_reunion  # noqa: E402
+from dom_tables import TABLES as DOM_TABLES, add_dom  # noqa: E402
 from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant  # noqa: E402
 from finess_parser import FINESS_SOURCE, read_finess, same_structure  # noqa: E402
 from finess_parser import attach as attach_finess  # noqa: E402
@@ -843,7 +843,7 @@ def fetch_official_communes() -> dict[str, list[dict]]:
     out: dict[str, list[dict]] = {d: [] for d in [*GUIDES, *HDF_DEPTS, *DEPT_NAMES]}
     for c in communes:
         dept = c.pop("codeDepartement")
-        # Overseas departments other than La Réunion are not covered: not in DEPT_NAMES.
+        # Overseas departments not in dom_tables.py are not covered: not in DEPT_NAMES.
         if dept not in out:
             continue
         if c["code"] in SPLIT_COMMUNES:
@@ -1618,10 +1618,12 @@ def build() -> None:
         rows=anap_rows,
         moves=anap_moves,
     )
-    # La Réunion, absent from the map: the sectors of its regional health
-    # plan, then handled like the ANAP ones (CMPs of documents, FINESS).
-    guides[REUNION_KEY] = guide_entry(REUNION_KEY)
-    france_codes |= add_reunion(entries=table.entries, sectors=sectors)
+    # The overseas departments, absent from the map: the sectors of their
+    # documents (dom_tables.py), then handled like the ANAP ones (CMPs of
+    # documents, FINESS).
+    for dom in DOM_TABLES:
+        guides[dom.key] = guide_entry(dom.key)
+    france_codes |= add_dom(entries=table.entries, sectors=sectors)
     # The cities of these departments whose sector depends on the street,
     # from the tools of their hospitals (street_tables.py): street rows of
     # france.jsonl in place of the ANAP parts of the commune.

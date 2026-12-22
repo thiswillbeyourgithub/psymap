@@ -20,7 +20,7 @@ being reviewed. Each one is parsed by its own module:
   web pages).
 - "ahb-cmp-pontivy", "ahb-cmp-gourin": transcribed_cmps.py (Morbihan, web
   pages).
-- "ars-reunion-prs": reunion_table.py (La Réunion).
+- "ars-reunion-prs", "crc-epsm-guadeloupe": dom_tables.py (La Réunion, Guadeloupe).
 - "epsmr-livret-accueil", "chu-reunion-cmp-adultes", "chu-reunion-cmpea":
   transcribed_cmps.py (La Réunion, a PDF and web pages).
 - "rouvray-consultations-2", "rouvray-consultations-3",
@@ -10068,7 +10068,7 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "keep_finess": True,
     },
     # ARS La Réunion, PRS 2012-2016, schéma d'organisation des soins: the sector tables of
-    # pages 69-70 (reunion_table.py). Older than the other sources, but the only one giving
+    # pages 69-70 (dom_tables.py). Older than the other sources, but the only one giving
     # the communes of each sector of the island.
     "ars-reunion-prs": {
         "name": "Schéma d'organisation des soins du PRS 2012-2016, ARS La Réunion",
@@ -10079,6 +10079,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "2016-12/PRS_schemas_org_des_soins_24_07.pdf",
         "sha256": "da95de618129d8832d0047e94a2499f19e348b5217b0294f11c862efe39770ea",
         "file": "ars-reunion-prs-2012.pdf",
+    },
+    # Chambre régionale des comptes, report on the EPSM de Guadeloupe: the communes of each
+    # adult sector (graph 3, page 31) and the child sectors (page 15, map page 106).
+    # Wayback capture pending.
+    "crc-epsm-guadeloupe": {
+        "name": "Rapport d'observations définitives de la Chambre régionale des comptes sur l'EPSM de Guadeloupe",
+        "title": "CRC Guadeloupe, EPSM de Guadeloupe",
+        "edition": "délibéré le 17 octobre 2025, publié en mars 2026",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/RAN2026-0006.pdf",
+        "archive_pending": True,
+        "sha256": "9b690befd75ada8d802c1cff16226fd56fba0e399b61056c2a0b3fdc76b2a760",
+        "file": "crc-epsm-guadeloupe-2026.pdf",
     },
     # EPSM de La Réunion, livret d'accueil 2026, pages 30-31: the CMPs of the North, East
     # and West sectors (99G01-99G03, 99I01, 99I02, 99I05). Wayback capture pending.

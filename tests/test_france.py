@@ -18,10 +18,13 @@ import re
 
 from datafile import merge_data
 from departments import DEPT_NAMES, sector_dept
+from dom_tables import TABLES as DOM_TABLES
 from pdf_sources import PDF_SOURCES
-from reunion_table import KEY as REUNION_KEY
 from street_tables import STREET_SOURCES
 from transcribed_cmps import read_transcribed_cmps
+
+# {document key: department} of the overseas tables.
+DOM_KEYS = {t.key: t.dept for t in DOM_TABLES}
 
 PSYCOM_DEPTS = {"75", "77", "78", "91", "92", "93", "94", "95"}
 HDF_DEPTS = {"60", "02"}
@@ -60,7 +63,7 @@ GROUPED_SOURCES = {c.source for cmps in TRANSCRIBED.values() for c in cmps if c.
 
 def test_departments(france: dict) -> None:
     assert {c["d"] for c in france["communes"]} == set(DEPT_NAMES) - PSYCOM_DEPTS - HDF_DEPTS
-    assert set(france["guides"]) == {"anap", "finess", REUNION_KEY, *CMP_SOURCES, *TRANSCRIBED_SOURCES, *GROUPED_SOURCES, *STREET_SOURCES}
+    assert set(france["guides"]) == {"anap", "finess", *DOM_KEYS, *CMP_SOURCES, *TRANSCRIBED_SOURCES, *GROUPED_SOURCES, *STREET_SOURCES}
     assert france["units"] == []
     # Only the street tables have street rows (street_tables.py), and their
     # communes no ANAP parts.
@@ -70,13 +73,13 @@ def test_departments(france: dict) -> None:
 def test_every_record_has_an_online_link(france: dict) -> None:
     """Each part and ANAP sector names an INSEE code the link template
     accepts; each sector with regional CMPs a page of its document, each
-    one with FINESS CMPs a FINESS number (test_finess_parser.py). La Réunion
-    (reunion_table.py) cites the pages of its plan instead."""
+    one with FINESS CMPs a FINESS number (test_finess_parser.py). The overseas
+    departments (dom_tables.py) cite the pages of their documents instead."""
     g = france["guides"]["anap"]
     assert g["link"].startswith("https://") and "{}" in g["link"]
     for c in france["communes"]:
         for p in c["parts"]:
-            if c.get("g") == REUNION_KEY:
+            if c.get("g") in DOM_KEYS:
                 assert isinstance(p["page"], int) and isinstance(p["pc"], int), (c["insee"], p)
             else:
                 assert INSEE_RE.fullmatch(p["page"]), (c["insee"], p)
@@ -85,8 +88,8 @@ def test_every_record_has_an_online_link(france: dict) -> None:
             assert s["d"] in CMP_SOURCES[s["g"]] and isinstance(s["page"], int) and s["page"] > 0 and s["st"], code
         elif s["g"] in TRANSCRIBED_SOURCES:
             assert s["d"] in TRANSCRIBED_SOURCES[s["g"]] and isinstance(s["page"], int) and s["st"], code
-        elif s["g"] == REUNION_KEY:
-            assert s["d"] == "974" and isinstance(s["page"], int), code
+        elif s["g"] in DOM_KEYS:
+            assert s["d"] == DOM_KEYS[s["g"]] and isinstance(s["page"], int), code
         elif s["g"] == "finess":
             assert re.fullmatch(r"\d[\dAB]\d{7}", s["page"]) and s["st"], code
         else:
