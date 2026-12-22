@@ -266,3 +266,18 @@ def test_toulouse_streets(data: dict, france: dict) -> None:
     assert sum(not s[5] for s in rows) < len(rows) / 10
     assert ["Brienne allée", "1 > 43", [[None, 1, 43]], "31G07", "31I01", "BRIENNE"] in [[s[0], *s[2:]] for s in rows]
     assert all(isinstance(s[6], str) and s[6] and s[3] for s in rows)
+
+
+def test_reims_streets(data: dict, france: dict) -> None:
+    """Reims has the street list of the EPSM de la Marne (2013) instead of
+    its 4 ANAP parts, the child sector being the only one the ANAP map gives
+    there (51I03). Ranges are parities between the name and the type, e.g.
+    "Louvois  pair(62-98)&(146-152) (rue de)", page 28: 51G10. Each row
+    links its page of the PDF."""
+    merged = merge_data(data, france)
+    reims = next(c for c in merged["communes"] if c["insee"] == "51454")
+    assert reims["streets"] and reims["parts"] == [] and reims["g"] == "epsm-marne-reims-rues"
+    rows = [s for s in merged["streets"] if merged["communes"][s[1]] is reims]
+    assert {s[4] for s in rows} == {"51G04", "51G05", "51G06", "51G10"} and {s[5] for s in rows} == {"51I03"}
+    assert ["Louvois rue", "Pairs 62 > 98 - Pairs 146 > 152", [[0, 62, 98], [0, 146, 152]], "51G10", "51I03", 28] in [[s[0], *s[2:]] for s in rows]
+    assert all(isinstance(s[6], int) and s[3] is not None and "(" not in s[0] for s in rows)

@@ -44,6 +44,10 @@ TOULOUSE_STREETS_FILE : Path
     Versioned table of the street segments of Toulouse, adult and child,
     with their CMP id in the CH Gérard Marchant tool (written by
     fetch_toulouse_streets.py, read by street_tables.py).
+REIMS_STREETS_FILE : Path
+    Versioned table of the streets of Reims with their canton and adult
+    sector in the EPSM de la Marne list (written by fetch_reims_streets.py,
+    read by street_tables.py).
 WEB_DIR : Path
     The static web app, served or published as is.
 CHANGELOG_DIR : Path
@@ -69,6 +73,7 @@ TRANSCRIBED_CMPS_FILE = ROOT / "data" / "transcribed-cmps.csv"
 WEBSITES_FILE = ROOT / "data" / "websites.csv"
 TOURS_STREETS_FILE = ROOT / "data" / "streets-tours.csv"
 TOULOUSE_STREETS_FILE = ROOT / "data" / "streets-toulouse.csv"
+REIMS_STREETS_FILE = ROOT / "data" / "streets-reims.csv"
 WEB_DIR = ROOT / "web"
 CHANGELOG_DIR = ROOT / "docs" / "changelog"
 OUT_FILE = WEB_DIR / "data.jsonl"
