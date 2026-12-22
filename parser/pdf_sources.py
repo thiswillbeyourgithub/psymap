@@ -188,6 +188,8 @@ being reviewed. Each one is parsed by its own module:
 - "chs-yonne-enf-joigny": transcribed_cmps.py (Yonne, web page).
 - "chs-yonne-enf-stflorentin": transcribed_cmps.py (Yonne, web page).
 - "chs-yonne-enf-avallon": transcribed_cmps.py (Yonne, web page).
+- "chs-yonne-enf-toucy": transcribed_cmps.py (Yonne, web page).
+- "chs-yonne-enf-tonnerre": transcribed_cmps.py (Yonne, web page).
 - "ch-george-sand-vierzon": transcribed_cmps.py (Cher, web page, keep_finess).
 - "ch-george-sand-issoudun": transcribed_cmps.py (Cher, web page, keep_finess).
 - "ch-george-sand-vierzon-enf": transcribed_cmps.py (Cher, web page, keep_finess).
@@ -5333,6 +5335,24 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "7465347a346e8ebf0d08af05b4dd67a9bb94562cd859e422fe7c53bc26c0948b",
         "file": "chs-yonne-enf-avallon-2026.html",
+    },
+    "chs-yonne-enf-toucy": {
+        "name": "Centre hospitalier spécialisé de l'Yonne",
+        "title": "CMP enfants de Toucy",
+        "edition": "décembre 2026",
+        "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/toucy/",
+        "archive_pending": True,
+        "sha256": "ab8da65a1e4213289f5018db23a9204b8296056713e95a22f772620766093a3d",
+        "file": "chs-yonne-enf-toucy-2026.html",
+    },
+    "chs-yonne-enf-tonnerre": {
+        "name": "Centre hospitalier spécialisé de l'Yonne",
+        "title": "CMP enfants de Tonnerre",
+        "edition": "décembre 2026",
+        "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/tonnerre/",
+        "archive_pending": True,
+        "sha256": "9b78d56290437dc68938ff02ac964f8189f2900a9edc913036090da534048cb4",
+        "file": "chs-yonne-enf-tonnerre-2026.html",
     },
     # Cher. Le CH George Sand publie une fiche par service (adresse, téléphone) sans code de
     # secteur ; le code vient de l'unité FINESS à la même adresse, et les autres unités FINESS
