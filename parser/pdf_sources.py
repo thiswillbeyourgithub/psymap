@@ -574,6 +574,7 @@ being reviewed. Each one is parsed by its own module:
 Fiche Santé.fr (ROR) du CMP adulte Villa Albert (secteur 31G01, CH Gérard Marchant), capturée en décembre 2026 : elle date le CMP du dépliant 2018.
 Fiche Santé.fr (ROR) du CMP adulte de Bégard (secteur 22G02, CH Bon Sauveur), capturée en septembre 2026 : elle date le CMP de la page 2020 du Bon Sauveur.
 Fiche Santé.fr (ROR) du CMP du secteur 94G12 (Ivry-sur-Seine), capturée en décembre 2026 : elle remplace la copie du guide Psycom 2018 de ce CMP.
+Fiche Santé.fr (ROR) du CMP adultes Paul Bert (secteur 73G01, CHS de la Savoie), capturée en décembre 2026.
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9202,6 +9203,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "72de987382b32f64ff88a4f746dc09cfe1765cf87452c8063a7f9d8268d7e5d4",
         "file": "sante-fr-cmp-94g12-2026.html",
         "first": True,
+    },
+    # Santé.fr (ROR) page of the CHS de la Savoie CMP adultes Paul Bert, sector code 73G01 in title: adds the second Chambéry CMP of the sector next to Champagne.
+    "sante-fr-cmp-adultes-chambery-paul-bert-secteur-chambery-73g01": {
+        "name": "Fiche « CMP adultes Chambéry Paul Bert » (73G01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes Chambéry Paul Bert (73G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/chambery/cmp-adultes-paul-bert-chambery/cmp-adultes-chambery-paul-bert-secteur-chambery-73g01",
+        "archive": "https://web.archive.org/web/20261222124121id_/https://www.sante.fr/centre-medico-psychologique-cmp/chambery/cmp-adultes-paul-bert-chambery/cmp-adultes-chambery-paul-bert-secteur-chambery-73g01",
+        "pinned": "archive",
+        "sha256": "bddd72df08a84291f2bcaa2d180602f8dbb7d212ae2bef3eb8139379de0e57c5",
+        "file": "sante-fr-cmp-adultes-chambery-paul-bert-secteur-chambery-73g01-2026.html",
+        "keep_finess": True,
     },
 }
 
