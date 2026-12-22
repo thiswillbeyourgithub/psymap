@@ -428,6 +428,7 @@ being reviewed. Each one is parsed by its own module:
 - "vinatier-structures-enfants-p1", "vinatier-structures-enfants-p2": transcribed_cmps.py (Rhône, web pages, keep_finess).
 - "ch-mayenne-livret-sante-mentale": transcribed_cmps.py (Mayenne, PDF).
 - "ch-haut-anjou-psychiatrie": transcribed_cmps.py (Mayenne, web page, keep_finess).
+- "ptsm53-*": transcribed_cmps.py (Mayenne, web pages, keep_finess for the adult ones).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -10248,6 +10249,68 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "ec4c7d7501047712d4c1ebe4fcf369e847d8e7d172b9a51e9b9ba202b306df1d",
         "file": "ch-haut-anjou-psychiatrie-2026.html",
+        "keep_finess": True,
+    },
+    # Mayenne, annuaire du Projet territorial de santé mentale (ptsm53.fr), fiches
+    # mises à jour en avril 2026 : une page par CMP, sans code de secteur, rattachée
+    # par sa commune (carte ANAP). Laval, partagée entre 53I01 et 53I02, n'est pas
+    # reprise. Les fiches enfants remplacent les unités FINESS, aux adresses périmées
+    # (et qui mettent en 53I02 les CMP adultes du Haut-Anjou) ; en 53G04 les autres
+    # CMP FINESS restent (keep_finess).
+    "ptsm53-cmp-infanto-juvenile-mayenne": {
+        "name": "Fiche « CMP infanto-juvénile de Mayenne », annuaire du PTSM 53, avril 2026",
+        "title": "PTSM 53, CMP infanto-juvénile de Mayenne",
+        "edition": "avril 2026",
+        "url": "https://ptsm53.fr/annuaire/centre-hospitalier-nord-mayenne-mayenne/cmp-infanto-juvenile-mayenne/",
+        "archive_pending": True,
+        "sha256": "66ba44cf21038d8811a9ef469c1c2742d1b82dd8fdc23c80d701fc98bef1ca25",
+        "file": "ptsm53-cmp-infanto-juvenile-mayenne-2026.html",
+    },
+    "ptsm53-cmp-infanto-juvenile-ernee": {
+        "name": "Fiche « CMP infanto-juvénile d'Ernée », annuaire du PTSM 53, avril 2026",
+        "title": "PTSM 53, CMP infanto-juvénile d'Ernée",
+        "edition": "avril 2026",
+        "url": "https://ptsm53.fr/annuaire/centre-hospitalier-de-laval/cmp-infanto-juvenile-ernee/",
+        "archive_pending": True,
+        "sha256": "ecb737a0f0bcf92fddb4dcc9fb1e54c941289d7407a66e3ce95d7b26113abea6",
+        "file": "ptsm53-cmp-infanto-juvenile-ernee-2026.html",
+    },
+    "ptsm53-cmp-infanto-juvenile-evron": {
+        "name": "Fiche « CMP infanto-juvénile d'Évron », annuaire du PTSM 53, avril 2026",
+        "title": "PTSM 53, CMP infanto-juvénile d'Évron",
+        "edition": "avril 2026",
+        "url": "https://ptsm53.fr/annuaire/centre-hospitalier-de-laval/cmp-infanto-juvenile-evron/",
+        "archive_pending": True,
+        "sha256": "aca608a8b493d3c471ce173460833ea781151b4821d6d8af75958df5c3643ea6",
+        "file": "ptsm53-cmp-infanto-juvenile-evron-2026.html",
+    },
+    "ptsm53-cmp-chateau-gontier-sur-mayenne": {
+        "name": "Fiche « CMP infanto-juvénile de Château-Gontier », annuaire du PTSM 53, avril 2026",
+        "title": "PTSM 53, CMP infanto-juvénile de Château-Gontier",
+        "edition": "avril 2026",
+        "url": "https://ptsm53.fr/annuaire/centre-hospitalier-du-haut-anjou-chateau-gontier-sur-mayenne/cmp-chateau-gontier-sur-mayenne/",
+        "archive_pending": True,
+        "sha256": "74ca4a24b5b20b2eda8bbed94ad82809f1672e0e7b20f848e0974cf08b848799",
+        "file": "ptsm53-cmp-chateau-gontier-sur-mayenne-2026.html",
+    },
+    "ptsm53-cmp-adultes-cosse-le-vivien": {
+        "name": "Fiche « CMP adultes de Cossé-le-Vivien », annuaire du PTSM 53, avril 2026",
+        "title": "PTSM 53, CMP adultes de Cossé-le-Vivien",
+        "edition": "avril 2026",
+        "url": "https://ptsm53.fr/annuaire/centre-hospitalier-du-haut-anjou-chateau-gontier-sur-mayenne/cmp-adultes-cosse-le-vivien/",
+        "archive_pending": True,
+        "sha256": "1fa6c887fe069dca60b4e45e6ee3b5438718595a3e6703ab3002f72496c3451f",
+        "file": "ptsm53-cmp-adultes-cosse-le-vivien-2026.html",
+        "keep_finess": True,
+    },
+    "ptsm53-cmp-adulte-renaze": {
+        "name": "Fiche « CMP adultes de Renazé », annuaire du PTSM 53, avril 2026",
+        "title": "PTSM 53, CMP adultes de Renazé",
+        "edition": "avril 2026",
+        "url": "https://ptsm53.fr/annuaire/centre-hospitalier-du-haut-anjou-chateau-gontier-sur-mayenne/cmp-adulte-renaze/",
+        "archive_pending": True,
+        "sha256": "4790b56479b9e3ed14cf0e6444b121b06836e9e4c449b99ef77e49140874d050",
+        "file": "ptsm53-cmp-adulte-renaze-2026.html",
         "keep_finess": True,
     },
 }

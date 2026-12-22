@@ -1578,3 +1578,9 @@ ch-mayenne-livret-sante-mentale,4,53G01,CMP adultes de Mayenne,"146, rue Charles
 ch-mayenne-livret-sante-mentale,4,53G01,CMP adultes d'Ernée,"20, avenue de Paris",02 43 05 83 85,"À Ernée (53500) ; FINESS garde l'ancienne adresse, 3 rue Alain Colas."
 ch-mayenne-livret-sante-mentale,4,53G01,CMP adultes de Villaines-la-Juhel,"27, rue du Dr Antoine",02 43 03 75 44,"À Villaines-la-Juhel (53700) ; FINESS garde l'ancienne adresse, 21 rue St Georges."
 ch-haut-anjou-psychiatrie,0,53G04,CMP adultes de Château-Gontier,"1, quai du Docteur Georges Lefèvre 53200 CHÂTEAU-GONTIER SUR MAYENNE",02 43 70 73 10,"Hôpital Saint-Julien. 53G04 d'après la commune (carte ANAP)."
+ptsm53-cmp-infanto-juvenile-mayenne,0,53I01,CMP infanto-juvénile de Mayenne,"165 Bd Paul Lintier, 53100 Mayenne",02 43 00 17 31,CH du Nord-Mayenne. 53I01 d'après la commune (carte ANAP).
+ptsm53-cmp-infanto-juvenile-ernee,0,53I01,CMP infanto-juvénile d'Ernée,"18 Bd du Collège, 53500 Ernée",02 43 66 39 80,"CH de Laval. 53I01 d'après la commune (carte ANAP) ; FINESS donne encore le 5 place de l'Hôtel de Ville, 02 43 05 78 42."
+ptsm53-cmp-infanto-juvenile-evron,0,53I02,CMP infanto-juvénile d'Évron,"9 Bd du Maréchal Leclerc, 53600 Évron",02 43 66 67 00,"CH de Laval. 53I02 d'après la commune (carte ANAP) ; FINESS donne encore le 15 rue Montaigu, 02 43 01 32 47."
+ptsm53-cmp-chateau-gontier-sur-mayenne,0,53I02,CMP infanto-juvénile de Château-Gontier,2 rue Martyrs Bazouges 53200 Château Gontier,02 43 70 73 56,CH du Haut-Anjou. 53I02 d'après la commune (carte ANAP).
+ptsm53-cmp-adultes-cosse-le-vivien,0,53G04,CMP adultes de Cossé-le-Vivien,"130 Rue Jacques Prévert, 53230 Cossé-le-Vivien",02 43 70 73 10,CH du Haut-Anjou ; numéro commun des CMP du secteur. 53G04 d'après la commune (carte ANAP).
+ptsm53-cmp-adulte-renaze,0,53G04,CMP adultes de Renazé,"26 Rue Daudier, 53800 Renazé",02 43 70 73 10,CH du Haut-Anjou ; numéro commun des CMP du secteur. 53G04 d'après la commune (carte ANAP).
