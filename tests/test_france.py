@@ -172,12 +172,13 @@ def test_marchant_cmps(france: dict) -> None:
 def test_grouped_cmps_cite_their_own_page(france: dict) -> None:
     """A sector cites the page of its first CMP; a CMP transcribed from
     another page cites that one ("g"), so the app links each CMP to its
-    own source: in 30G07 the Ganges CMP comes from the 2018 Unafam guide,
-    the Anduze one from its September 2026 Santé.fr fiche."""
+    own source: 30G07 cites the 2018 Unafam guide, its Ganges CMP the
+    December 2026 Santé.fr fiche confirming it, the Anduze one its
+    September 2026 fiche."""
     s = france["sectors"]["30G07"]
     assert s["g"] == "unafam-gard-guide"
     by_name = {x["n"]: x.get("g") for x in s["st"]}
-    assert by_name["CMP adulte de Ganges (CH Le Mas Careiron)"] is None
+    assert by_name["CMP adulte de Ganges (CH Le Mas Careiron)"] == "sante-fr-cmp-adultes-ganges-30g07"
     assert by_name["CMP adulte d'Anduze (CH Le Mas Careiron)"] == "sante-fr-cmp-adulte-anduze-30g07"
     assert {x["g"] for v in france["sectors"].values() for x in v["st"] if "g" in x} <= set(france["guides"])
 
