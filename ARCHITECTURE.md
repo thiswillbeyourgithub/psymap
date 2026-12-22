@@ -86,6 +86,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/finess_parser.py` | CMPs of the ANAP sectors without one, deduced from FINESS (`data/finess-cmp.csv`): sector from the name and commune of each CMP |
 | `parser/fetch_finess.py` | Extraction of the FINESS CMPs and CATTPs into `data/` (run by hand) |
 | `parser/fetch_tours_streets.py` | Extraction of the CMP of each street of the CHRU de Tours tool into `data/` (run by hand) |
+| `parser/fetch_lemans_streets.py` | Extraction of the adult and child CMPs of each street of the EPSM de la Sarthe tool (Le Mans) into `data/` (run by hand) |
 | `parser/fetch_mulhouse_streets.py` | Extraction of the adult service of each street of the CH de Rouffach search field (Mulhouse) into `data/` (run by hand) |
 | `parser/fetch_nancy_streets.py` | Extraction of the adult CMP of each street of the Centre Psychothérapique de Nancy tool into `data/` (run by hand) |
 | `parser/fetch_reims_streets.py` | Extraction of the canton and adult sector of each street of the EPSM de la Marne list (Reims, 2013 PDF from the Wayback Machine) into `data/` (run by hand) |

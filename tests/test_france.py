@@ -274,6 +274,21 @@ def test_tours_streets(data: dict, france: dict) -> None:
     assert "{}" in france["guides"]["chu-tours-rues"]["link"]
 
 
+def test_lemans_streets(data: dict, france: dict) -> None:
+    """Le Mans has the street table of the EPSM de la Sarthe tool instead of
+    its 3 ANAP parts (72G04, 72G06, 72G07): the tool also gives 72G01, 72G03
+    and 72G05 (Frantz Fanon, Allonnes), and no child sector (its child CMPs
+    have no code). A parenthesis naming several types gives a row for each,
+    e.g. "LUXEMBOURG (ALLEE, PLACE et RUE DU)"."""
+    merged = merge_data(data, france)
+    lemans = next(c for c in merged["communes"] if c["insee"] == "72181")
+    assert lemans["streets"] and lemans["parts"] == [] and lemans["g"] == "epsm-sarthe-le-mans-rues"
+    rows = [s for s in merged["streets"] if merged["communes"][s[1]] is lemans]
+    assert {s[4] for s in rows} == {f"72G0{n}" for n in (1, 3, 4, 5, 6, 7)} and {s[5] for s in rows} == {""}
+    assert ["11 Novembre rue", "", [], "72G06", "", 1] in [[s[0], *s[2:]] for s in rows]
+    assert {s[0] for s in rows} >= {"Luxembourg allée", "Luxembourg place", "Luxembourg rue"}
+
+
 def test_toulouse_streets(data: dict, france: dict) -> None:
     """Toulouse has the street table of the CH Gérard Marchant tool instead
     of its ANAP parts: its 8 adult sectors and 3 child ones, the child

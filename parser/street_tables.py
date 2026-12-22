@@ -48,7 +48,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from communes import parse_qualifier
-from paths import MULHOUSE_STREETS_FILE, NANCY_STREETS_FILE, REIMS_STREETS_FILE, ROUEN_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
+from paths import LEMANS_STREETS_FILE, MULHOUSE_STREETS_FILE, NANCY_STREETS_FILE, REIMS_STREETS_FILE, ROUEN_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
 
 # Street type words of the Tours options, lower case, with their spelling in
 # the labels ("Bd" and "boulevard" both give "boulevard").
@@ -66,6 +66,8 @@ TYPES = {
     "parc": "parc", "espace": "espace", "enclave": "enclave", "côte": "côte",
     "centre commercial": "centre commercial", "av.": "avenue", "pl.": "place", "imp.": "impasse",
     "pass.": "passage", "bvd": "boulevard", "rte": "route",
+    # Those of the Le Mans tool, in capitals without accents.
+    "allee": "allée", "cite": "cité", "lieu-dit": "lieu-dit", "escalier": "escalier", "passerelle": "passerelle",
 }
 
 # Street type abbreviations of the Toulouse segments (those of the FANTOIR
@@ -553,6 +555,38 @@ def nancy_label(raw: str) -> tuple[str, str]:
     return f"{given[:1].upper()}{given[1:]} {kind}", qualifier
 
 
+# Le Mans streets misread by lemans_label as written.
+LEMANS_FIXES = {"COCHEREAUX (IMPASSE et DES)": "COCHEREAUX (IMPASSE DES)"}
+# The road number some Le Mans streets end with ("TOURS (ROUTE DE) (D338)").
+LEMANS_ROAD_RE = re.compile(r"\s*\([A-Z]+\d+\w*\)$")
+
+
+def lemans_label(raw: str) -> list[tuple[str, str]]:
+    """
+    The (label, qualifier) of a street option of the Le Mans tool, one per
+    street type.
+
+    The options read "NAME (TYPE ARTICLE)" in capitals, like the Rouen list
+    (rouen_label), several types sharing a name, some followed by their
+    road number.
+
+    >>> lemans_label("11 NOVEMBRE (RUE DU)"), lemans_label("ARGONNE (RUE DE L')")
+    ([('11 Novembre rue', '')], [('Argonne rue', '')])
+    >>> lemans_label("TOURS (ROUTE DE) (D338)"), lemans_label("FANIERE (ROUTE DE  LA)")
+    ([('Tours route', '')], [('Faniere route', '')])
+    >>> lemans_label("LUXEMBOURG (ALLEE, PLACE et RUE DU)")
+    [('Luxembourg allée', ''), ('Luxembourg place', ''), ('Luxembourg rue', '')]
+    >>> lemans_label("COCHEREAUX (IMPASSE et DES)"), lemans_label("FRANCOIS DE MALHERBE (RUE)")
+    ([('Cochereaux impasse', '')], [('Francois de Malherbe rue', '')])
+    """
+    return rouen_label(LEMANS_ROAD_RE.sub("", LEMANS_FIXES.get(raw, raw)))
+
+
+def lemans_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, int]]:
+    """The rows of data/streets-lemans.csv as (label, qualifier, adult CMP, child CMP, page)."""
+    return [(label, q, r["adulte"], r["enfant"], int(r["id"])) for r in rows for label, q in lemans_label(r["voie"])]
+
+
 def nancy_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, str]]:
     """The rows of data/streets-nancy.csv as (label, qualifier, CMP page, "", CMP page)."""
     return [(*nancy_label(r["voie"]), r["cmp"], "", r["cmp"]) for r in rows]
@@ -612,6 +646,33 @@ STREET_SOURCES: dict[str, dict] = {
             # which the ANAP map pairs with 31G01 and 31G02 in Toulouse.
             "40": "31I02",
             "41": "31I03", "44": "31I03",  # guidance infantile ARSEAA
+        },
+    },
+    "epsm-sarthe-le-mans-rues": {
+        "name": "outil « Où consulter ? » de l'EPSM de la Sarthe (rues du Mans)",
+        "title": "EPSM de la Sarthe",
+        "edition": "2026-12-22",
+        "url": "https://epsm-sarthe.fr/professionnels-et-partenaires/consultations-ambulatoires/",
+        # "{}" is the street id of the tool, stored as the row's page; the
+        # link shows the adult CMP (patient=23 for the child one).
+        "link": "https://epsm-sarthe.fr/professionnels-et-partenaires/consultations-ambulatoires/?patient=26&ville=1&rue={}&s_favorites=1",
+        "at": "voie n° {} de l'outil",
+        "sha256": "67c13914a5b7b167a7a6e705f9bc4d0e48b22e9e1a6cefd814d190f31e93ad35",
+        "file": LEMANS_STREETS_FILE,
+        "insee": "72181",
+        "rows": lemans_rows,
+        # "Sect.N" is 72G0N; Pradier is 72G04 and Frantz Fanon (Allonnes)
+        # 72G05 in the ARS directory. No source ties the child CMPs to
+        # 72I01-72I03 (the ARS directory says "Nord" and "Sud"): blank.
+        "cmps": {
+            "CMP Oyon +de 18 ans . Sect.1 . Le Mans": "72G01",
+            "CMP Hélène Chaigneau +de 18 ans . Sect.3 . Le Mans": "72G03",
+            "CMP James Pradier +de 18 ans . Le Mans": "72G04",
+            "CMP Frantz Fanon +de 18 ans . Allonnes": "72G05",
+            "CMP Oyon +de 18 ans . Sect.6 . Le Mans": "72G06",
+            "CMP Hélène Chaigneau +de 18 ans . Sect.7 . Le Mans": "72G07",
+            "CMP DW Winnicott -de 12 ans . Le Mans": "",
+            "CMP Joan Miró -de 12 ans . Le Mans": "",
         },
     },
     "ch-rouffach-mulhouse-rues": {

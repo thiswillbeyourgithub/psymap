@@ -44,6 +44,10 @@ TOULOUSE_STREETS_FILE : Path
     Versioned table of the street segments of Toulouse, adult and child,
     with their CMP id in the CH Gérard Marchant tool (written by
     fetch_toulouse_streets.py, read by street_tables.py).
+LEMANS_STREETS_FILE : Path
+    Versioned table of the streets of Le Mans with the adult and child CMPs
+    the EPSM de la Sarthe search tool gives for each (written by
+    fetch_lemans_streets.py, read by street_tables.py).
 MULHOUSE_STREETS_FILE : Path
     Versioned table of the streets of Mulhouse with the adult service the
     CH de Rouffach search field sends each to (written by
@@ -85,6 +89,7 @@ TRANSCRIBED_CMPS_FILE = ROOT / "data" / "transcribed-cmps.csv"
 WEBSITES_FILE = ROOT / "data" / "websites.csv"
 TOURS_STREETS_FILE = ROOT / "data" / "streets-tours.csv"
 TOULOUSE_STREETS_FILE = ROOT / "data" / "streets-toulouse.csv"
+LEMANS_STREETS_FILE = ROOT / "data" / "streets-lemans.csv"
 MULHOUSE_STREETS_FILE = ROOT / "data" / "streets-mulhouse.csv"
 REIMS_STREETS_FILE = ROOT / "data" / "streets-reims.csv"
 NANCY_STREETS_FILE = ROOT / "data" / "streets-nancy.csv"
