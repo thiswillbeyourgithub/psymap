@@ -51,7 +51,7 @@ from pathlib import Path
 from loguru import logger
 
 from communes import parse_qualifier
-from paths import LEMANS_STREETS_FILE, LILLE_STREETS_FILE, MULHOUSE_STREETS_FILE, NANCY_STREETS_FILE, ORLEANS_STREETS_FILE, REIMS_STREETS_FILE, ROUEN_STREETS_FILE, TARBES_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
+from paths import LEMANS_STREETS_FILE, LILLE_STREETS_FILE, MULHOUSE_STREETS_FILE, NANCY_STREETS_FILE, ORLEANS_STREETS_FILE, REIMS_STREETS_FILE, ROUBAIX_STREETS_FILE, ROUEN_STREETS_FILE, TARBES_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
 
 # Street type words of the Tours options, lower case, with their spelling in
 # the labels ("Bd" and "boulevard" both give "boulevard").
@@ -887,6 +887,24 @@ STREET_SOURCES: dict[str, dict] = {
         # the ANAP map pairs 59G23 with 59I05.
         "anap_child": True,
         "cmps": {"CMP et CATTP 59G22": "59G22", "CMP 59G23": "59G23", "CMP et CATTP 59G24 Franco Basaglia": "59G24", "CMP 59I04 Lomme": "59I04"},
+    },
+    "ght-psy-npdc-roubaix-rues": {
+        "name": "outil « Trouver un CMP » du GHT Psychiatrie Nord - Pas-de-Calais (rues de Roubaix)",
+        "title": "GHT Psychiatrie Nord - Pas-de-Calais",
+        "edition": "2026-12-22",
+        "url": "https://www.ghtpsy-npdc.fr/trouver-cmp",
+        "link": "https://www.ghtpsy-npdc.fr/trouver-cmp",
+        "at": "option n° {} de l'outil",
+        "sha256": "5b5235bf8b102baa4419a2a4d15b2f5b73c8d20b13ddab9beb32466c313a8138",
+        "file": ROUBAIX_STREETS_FILE,
+        "insee": "59512",
+        "rows": street_rows(ght_label),
+        # The child CMP of 132 streets (of all three adult sectors) answers an
+        # error (HTTP 500): left blank, since the ANAP pairs 59G13 with 59I13
+        # while the tool gives 59I07 to most 59G13 streets.
+        # "CMP et CATTP Philippe Paumelle" is 59G12 (its page in the tool:
+        # "Secteur 59G12", mail 59g12-cmp@epsm-al.fr).
+        "cmps": {"CMP et CATTP Philippe Paumelle": "59G12", "CMP 59G13 Camille Claudel": "59G13", "CMP 59G14 Erasme": "59G14", "CMP 59I07 Roubaix-Centre": "59I07"},
     },
     "ch-lannemezan-tarbes-rues": {
         "name": "recherche par rue des Hôpitaux de Lannemezan (rues de Tarbes)",

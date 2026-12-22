@@ -366,6 +366,20 @@ def test_lille_streets(data: dict, france: dict) -> None:
     assert ["Adonides rue", "", [], "59G23", "59I05", 5351] in [[s[0], *s[2:]] for s in rows]
 
 
+def test_roubaix_streets(data: dict, france: dict) -> None:
+    """Roubaix has the street table of the GHT Psychiatrie NPDC tool instead
+    of its ANAP parts: adult CMPs 59G12 (Philippe Paumelle), 59G13, 59G14,
+    child CMP 59I07, the child of the streets where the tool errs left
+    blank (the ANAP pairing 59G13 / 59I13 contradicts the tool)."""
+    merged = merge_data(data, france)
+    roubaix = next(c for c in merged["communes"] if c["insee"] == "59512")
+    assert roubaix["streets"] and roubaix["parts"] == [] and roubaix["g"] == "ght-psy-npdc-roubaix-rues"
+    rows = [[s[0], *s[2:]] for s in merged["streets"] if merged["communes"][s[1]] is roubaix]
+    assert {s[3] for s in rows} == {"59G12", "59G13", "59G14"} and {s[4] for s in rows} == {"59I07", ""}
+    assert next(s for s in rows if s[-1] == 6625)[3:5] == ["59G13", "59I07"]
+    assert next(s for s in rows if s[-1] == 6640)[3:5] == ["59G12", ""]
+
+
 def test_toulouse_streets(data: dict, france: dict) -> None:
     """Toulouse has the street table of the CH Gérard Marchant tool instead
     of its ANAP parts: its 8 adult sectors and 3 child ones, the child

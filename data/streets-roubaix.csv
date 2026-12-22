@@ -1,0 +1,974 @@
+id,voie,adulte,enfant
+6613,8 mai 1945 (square de l'armistice du ),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6614,Abreuvoir (place de l'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6615,Acacias (square des),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6616,Achille Scrépel (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6617,Albert Calmette (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6618,Albert Camus (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6619,Albert Samain (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6620,Albert Schweitzer (rue du Docteur),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6621,Albert Thomas (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6622,Alexander Fleming (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6623,Alexandre Dumas (impasse),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6625,Alfred Motte (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6624,Alfred de Musset (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6626,Alger (rue d'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6627,Allart Léon (chemin),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6628,Alma (rue de l'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6629,Alma Gare (place de l'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6630,Alouette (rue de l'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6631,Alsace (rue d'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6633,Amiens (place d'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6634,Amiral Courbet (rue de l'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6635,Amiral Duquesne (rue de l'),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6636,Ampère (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6637,Amsterdam (rue d'),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6632,Amédée Prouvost (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6638,Anatole France (avenue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6639,André Chenier (avenue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6640,André Diligent (avenue),CMP et CATTP Philippe Paumelle,
+6641,André Huys (rue),CMP et CATTP Philippe Paumelle,
+6642,Ange Michel (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6643,Anges (rue des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6644,Anseele Edouard (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6645,Antoine Watteau (allée),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6646,Antoing (rue d'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6647,Anvers (quai d'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6648,Anzin (rue d'),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6649,Arc (rue de l'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6650,Archimède (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6651,Arcole (rue d'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6652,Armand Meeschaert (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6653,Armenonville (résidence),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6654,Armentières (boulevard d'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6655,Armistice du 8 mai 1945 (square de l'),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6656,Arnaud Marcel (rue),CMP 59G13 Camille Claudel,
+6657,Arras (impasse d'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6658,Artois (rue d'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6659,Arts (rue des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6660,Aubert (rue du capitaine ),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6661,Audenaerde (place d'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6662,Auguste Blanqui (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6663,Auriol Vincent (rue du Président),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6664,Austerlitz (rue d'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6665,Avelghem (rue d'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6666,Avenir (rue de l'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6667,Avocat (rue de l'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6668,Babylone (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6669,Baillon Lecomte (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6670,Balzac (impasse),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6671,Balzac Honoré de (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6672,Banque (rue de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6673,Barbe d'Or (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6674,Barbieux (parc),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6675,Barbieux (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6676,Bart Jean (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6677,Bartholdi (square),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6678,Bas Voisinage (rue du),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6679,Basse (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6680,Basse Masure (rue de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6681,Bavai (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6682,Bayard (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6683,Beau Chêne (passage du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6684,Beaucourt (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6685,Beaufort (impasse),CMP et CATTP Philippe Paumelle,
+6686,Beaumarchais (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6687,Beaumont (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6688,Beaurepaire (boulevard de) jusqu'au n° 210,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6689,Beaurepaire (boulevard de) à partir du n° 211,CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6690,Beaurewaert (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6691,Beele (cour),CMP et CATTP Philippe Paumelle,
+6692,Beguinage Marlot (impasse),CMP 59G13 Camille Claudel,
+6694,Belfort (Boulevard de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6693,Belfort (allée de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6695,Bell (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6696,Bellevue (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6698,Bernard Palissy (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6699,Bert Paul (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6700,Berthelot Marcellin (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6701,Berthollet (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6703,Bettremieux Louis (rue du sergent ),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6704,Biskra (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6705,Blanchemaille (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6706,Blanqui Auguste (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6707,Blida (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6708,Blum Léon (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6709,Bodart Timal (place),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6710,Boileau (avenue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6711,Boileau (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6712,Bois (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6713,Bois le Duc (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6714,Bon Rasoir (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6715,Bon Repos (square du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6717,Bonheur Rosa (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6718,Bonnard Pierre (allée),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6719,Bordeaux (quai de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6720,Bossuet (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6721,Bossut Henri (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6723,Boucher Hélène (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6722,Boucher de Perthes (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6724,Boucicaut (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6725,Bouleaux (allée des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6726,Boulevard (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6727,Boulogne (quai de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6728,Bourdaloue (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6729,Bourgelat (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6730,Bourgogne (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6731,Bourles (place des),CMP et CATTP Philippe Paumelle,
+6732,Bourleux (rue des),CMP 59G13 Camille Claudel,
+6733,Bousquet Francis (square),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6734,Boussemart (cour),CMP 59G13 Camille Claudel,
+6735,Bouvines (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6736,Brabant (cour),CMP et CATTP Philippe Paumelle,
+6737,Braille Louis (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6738,Brame (allée),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6739,Brame (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6740,Branly Edouard (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6741,Brasserie (rue de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6742,Brasserie (sentier de la),CMP 59G14 Erasme,
+6743,Brest (quai de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6744,Brezin (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6745,Briet Henri (avenue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6746,Brondeloire (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6747,Brossolette Pierre (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6748,Brunbrouck Paul (rond-point du Lieutenant),CMP 59G13 Camille Claudel,
+6749,Buffon (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6750,Buisine Marie (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6751,Bully Grenay (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6697,Béranger (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6702,Béthune (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6716,Bône (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6752,Cabaret (cour),CMP et CATTP Philippe Paumelle,
+6753,Cadeau (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6754,Caire (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6755,Calais (quai de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6756,Calmette Albert (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6757,Cambrai (boulevard de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6758,Camille Claudel (square),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6759,Camus Albert (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6760,Capitaine Aubert (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6761,Carette Henri (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6762,Carihem (rue de),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6763,Carnot (place),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6764,Carpeaux (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6765,Cartigny (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6766,Casimir Perier (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6767,Cassel (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6768,Castelain (rue du lieutenant),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6769,Cateau (boulevard du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6770,Catrice Louis (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6771,Catteau Pierre (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6772,Catteau Pierre (square),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6773,Cazier (cour),CMP et CATTP Philippe Paumelle,
+6775,Chalons (rue de),CMP 59G14 Erasme,
+6776,Champier Louise et Victor (allée),CMP 59G14 Erasme,
+6777,Champs (rue des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6778,Chantilly (résidence),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6779,Chanzy (rue du général ),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6780,Chaplin Charlie (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6781,Chaptal (place),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6782,Chardin Jean Baptiste (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6783,Charlemagne (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6784,Charleroi (rue de),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6785,Charles Fourier (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6786,Charles Gounod (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6787,Charles Louis Spriet (place),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6788,Charles Pranard (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6789,Charles Quint (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6790,Charlie Chaplin (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6791,Charmes (allée des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6792,Charpentiers (rue des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6793,Chat Botté (rond-point du),CMP et CATTP Philippe Paumelle,
+6795,Chaussée (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6797,Chemin Neuf (cité du),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6798,Chemin Neuf (rue du),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6799,Chemin Vert (rue du),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6796,Chemin de fer (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6801,Chenier André (avenue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6802,Cherbourg (quai de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6803,Chevalier Roland (rue du),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6804,Chistophe Colomb (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6805,Choiseul (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6806,Churchill Winston (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6794,Château (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6800,Chênes (allée des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6807,Cimetiere (allée du),CMP et CATTP Philippe Paumelle,
+6808,Clarisses (allée des),CMP 59G14 Erasme,
+6809,Claude Lorrain (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6810,Claudel Paul (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6811,Clef (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6812,Clément Jean Baptiste (place),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6813,Cocteau Jean (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6814,Cogghe Rémy (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6815,Cohem (rue de),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6816,Colbert (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6817,Coligny (chemin),CMP et CATTP Philippe Paumelle,
+6818,Coligny (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6819,Collège (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6820,Colmar (boulevard de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6821,Colomb Chistophe (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6822,Comines Philippe de (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6823,Communauté Urbaine (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6824,Concorde (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6826,Condorcet (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6825,Condé (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6827,Conférence (rue de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6828,Congo (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6829,Constantine (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6830,Copernic (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6831,Coq Français (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6832,Cordonnier (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6833,Corneille (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6835,Corot Jean Baptiste (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6834,Corot Jean Baptiste (square),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6836,Cottages (avenue des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6838,Coty (avenue du président ),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6839,Coubertin Pierre de (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6840,Courbet (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6841,Courcelles (rue de),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6842,Courtrai (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6837,Coutteau Willems (cours),CMP et CATTP Philippe Paumelle,
+6843,Couvent (impasse du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6844,Croix (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6845,Crouy (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6846,Cugnot (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6848,Curie Pierre et Marie (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6849,Curoir (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6847,Curé (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6850,Cuvelle (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6851,Cuvier (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6774,Cèdres (allée des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6856,D'Angers David (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6852,Daguesseau (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6853,Dammartin (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6854,Dampierre (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6855,Danemark (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6857,Darbo (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6858,Daubenton (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6859,David d'Angers (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6860,Davoust (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6861,De Comines Philippe (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6862,De Coubertin Pierre (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6863,De Gaulle (boulevard du Général ) côté impair,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6864,De Gaulle (boulevard du Général ) côté pair,CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6865,De Girard Philippe (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6867,De Lattre de Tassigny (rue du maréchal ),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6868,De Lisle Rouget (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6869,De Musset Alfred (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6870,De Roubaix Pierre (allée),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6871,De Roubaix Pierre (rue) du n° 2 au n° 298 et du n° 1 au n° 255,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6872,De Roubaix Pierre (rue) du n° 300 au n° 434 et du n° 257 au n° 305,CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6873,De Vinci Léonard (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6866,De la Résistance (place des martyrs ),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6874,Deboosere (cour),CMP et CATTP Philippe Paumelle,
+6875,Debouvries (cour),CMP et CATTP Philippe Paumelle,
+6876,Decottignies Louis (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6877,Decrême (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6878,Degas Edgar (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6879,Degrieck (chemin),CMP et CATTP Philippe Paumelle,
+6880,Dekien (cour),CMP et CATTP Philippe Paumelle,
+6881,Delannoy Victor (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6882,Delattre (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6883,Delespaul (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6884,Delezenne (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6885,Delorme Philibert (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6886,Delory Gustave (avenue) du n° 1 à 107 - côté pair de 2 à 250,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6887,Delory Gustave (avenue) du n° 109 à 319 - côté pair de 252 et +,CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6888,Delplanque (cour),CMP 59G13 Camille Claudel,
+6889,Delvarre Henri (rue),CMP 59G13 Camille Claudel,
+6890,Demeester (cour),CMP et CATTP Philippe Paumelle,
+6891,Demulder Paul (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6892,Denain (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6893,Deregnaucourt Jules (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6894,Desaix (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6895,Desbonnet (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6896,Descartes (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6897,Deschamps (cour),CMP et CATTP Philippe Paumelle,
+6898,Desjardins (cour),CMP et CATTP Philippe Paumelle,
+6899,Desmulliers (square),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6900,Desplechin (chemin),CMP et CATTP Philippe Paumelle,
+6901,Destombes Pierre (square),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6902,Diderot (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6903,Digue (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6904,Diligent André (avenue),CMP et CATTP Philippe Paumelle,
+6905,Dillies Piat (chemin),CMP et CATTP Philippe Paumelle,
+6906,Distillerie (rue de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6907,Docteur Albert Schweitzer (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6908,Dombasle (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6909,Douai (boulevard de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6910,Driessens (chemin),CMP 59G14 Erasme,
+6911,Drouot (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6912,Du Guesclin (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6913,Du Nord (cour),CMP 59G14 Erasme,
+6914,Dubar Joseph (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6915,Dubar et Dekien (cour),CMP et CATTP Philippe Paumelle,
+6916,Duc (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6917,Duflot (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6918,Dufy Raoul (allée),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6919,Dujardin Pierre (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6920,Dumas Alexandre (impasse),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6921,Dunant Henri (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6922,Dunkerque (quai de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6923,Dupire Louis (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6924,Dupleix (allée),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6925,Dupleix (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6926,Dupuy de Lôme (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6927,Duquenière (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6928,Duquesne (impasse),CMP 59G13 Camille Claudel,
+6929,Duquesne (rue de l'amiral ),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6930,Duyck (cité),CMP et CATTP Philippe Paumelle,
+6931,Ecole de Natation (rue de l'),CMP et CATTP Philippe Paumelle,
+6932,Ecoles (rue des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6933,Edgar Degas (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6934,Edgar Quinet (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6935,Edison (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6936,Edouard Anseele (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6937,Edouard Branly (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6938,Edouard Roussel (place),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6940,Edouard Vaillant (rue) côté impair,CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6939,Edouard Vaillant (rue) côté pair,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6941,Edourad Roussel (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6942,Eiffel Gustave (clos),CMP et CATTP Philippe Paumelle,
+6943,Emile Moreau (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6944,Emile Zola (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6945,Epeule (rue de l'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6946,Epinal (rue d'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6947,Epinoy (rue d'),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6948,Erables (allée des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6949,Erables (rue des),CMP et CATTP Philippe Paumelle,
+6950,Ermitage (rue de l'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6951,Ernest Renan (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6952,Espagne (rue d'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6954,Espierre (rue de l'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6953,Espérance (rue de l'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6955,Estaing (rue d'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6956,Eugène Dodeigne (rue),,CMP 59I07 Roubaix-Centre
+6957,Eugène Motte (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6958,Europe (rond-point de l'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6959,Fabert (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6960,Fabre (rue Jean Henri),CMP et CATTP Philippe Paumelle,
+6961,Fabricants (rue des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6962,Faidherbe (place du général),CMP et CATTP Philippe Paumelle,
+6963,Faidherbe (rue du général ),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6964,Farvacque (rangée),CMP 59G13 Camille Claudel,
+6965,Fauvarque (cour),CMP 59G14 Erasme,
+6966,Favreuil (rue du),CMP 59G14 Erasme,
+6968,Fer à Cheval (contour du),CMP 59G14 Erasme,
+6969,Ferret (cour),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6970,Fil d'Art (allée du),CMP et CATTP Philippe Paumelle,
+6971,Flandre (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6973,Fleming Alexander (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6974,Flipo (cité),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6975,Florence (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6972,Fléchier (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6976,Foch (rue du maréchal),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6977,Fondeurs (rue des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6978,Fontenoy (place du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6979,Fontenoy (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6980,Fontier (cour),CMP et CATTP Philippe Paumelle,
+6981,Fort (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6983,Fosse aux Chênes (avenue de la) côté impair,CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6982,Fosse aux Chênes (avenue de la) côté pair,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6984,Fosse aux Chênes (place de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6985,Fossés (rue des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6986,Foucault (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6987,Fourcroy (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6988,Fourier Charles (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6989,Fourmies (boulevard de),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6990,Fragonard Jean Honoré (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+6991,France (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6992,France Anatole (avenue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6993,Francis Bousquet (square),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6995,Franklin (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+6994,François Villon (passage),CMP 59G14 Erasme,
+6996,Frasez (avenue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6997,Fraternité (place de la),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7001,Fresnoy (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7002,Fromé (rue),CMP et CATTP Philippe Paumelle,
+6998,Frémaux (rangée),CMP 59G13 Camille Claudel,
+6999,Frémaux Hilarion (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7000,Frênes (allée des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7003,Fulton (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+6967,Fénelon (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7004,Galilée (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7005,Galon d'Eau (cité du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7006,Galvani (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7007,Gambetta (boulevard),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7008,Gand (quai de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7009,Gare (place de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7010,Gay Lussac (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7019,Georges Verriest (rue),CMP 59G13 Camille Claudel,
+7020,Germain Pilon (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7021,Girard Philippe de (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7022,Giverny (résidence),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7023,Glorieux Jean Baptiste (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7024,Goujon Jean (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7025,Gounod Charles (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7026,Grand Chemin (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7027,Grand Mère (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7028,Grande Place (place de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7029,Grande Rue,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7030,Grapperie (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7031,Gravelines (quai de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7033,Greuze Jean Baptiste (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7034,Grimonpont (quai de),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7032,Grétry (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7035,Guesde Jules (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7036,Guillaume Lefebvre (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7037,Guinguette (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7038,Guizot (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7039,Gustave Delory (avenue) du n° 1 au n° 107 et du n° 2 au n° 250,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7040,Gustave Delory (avenue) à partir du n° 252 et à partir du n° 109,CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7041,Gustave Eiffel (clos),CMP et CATTP Philippe Paumelle,
+7042,Guynemer (square),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7011,Général Chanzy (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7014,Général Faidherbe (place du),CMP et CATTP Philippe Paumelle,
+7015,Général Faidherbe (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7016,Général Leclerc (boulevard du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7017,Général Sarrail (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7012,Général de Gaulle (boulevard du) côté impair,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7013,Général de Gaulle (boulevard du) côté pair,CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7018,Gênes (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7043,Halle (rue de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7044,Halluin (cour d'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7045,Havre (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7046,Heilmann (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7048,Hem (rue d'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7049,Henri Bossut (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7050,Henri Briet (avenue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7051,Henri Carette (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7052,Henri Delvarre (rue),CMP 59G13 Camille Claudel,
+7053,Henri Dunant (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7054,Henri Lefebvre (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7055,Henri Martin (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7056,Henri Matisse (allée),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7057,Henri Régnault (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7058,Henri Sellier (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7060,Heuls (cour),CMP 59G14 Erasme,
+7061,Hilarion Frémaux (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7062,Hoche (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7063,Hommelet (rue de l'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7064,Honoré de Balzac (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7065,Horace Vernet (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7066,Hospice (rue de l'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7068,Hugo Victor (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7069,Hutin (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7070,Huys André (rue),CMP et CATTP Philippe Paumelle,
+7047,Hélène Boucher (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7059,Hêtres (avenue des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7067,Hôtel de Ville (rue de l'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7072,Industrie (rue de l'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7073,Ingres (rue d') du n° 1 à 99 et du n° 2 au n° 120,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7074,Ingres (rue) à partir du n° 101 et à partir du n° 122,CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7075,Inkermann (rue d'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7076,Isabeau de Roubaix (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7077,Isly (rue d'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7078,Italie (rue d'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7071,Iéna (rue d'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7079,Jacob Miribel (impasse),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7080,Jacob Pierre (cité veuve),CMP et CATTP Philippe Paumelle,
+7081,Jacquard (rue) du n° 1 au n° 53 et du n° 2 au n° 50,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7082,Jacquard (rue) à partir du n° 52 et à partir du n° 55,CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7083,Jacques Prévert (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7084,Jardins (rue des),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7085,Jardins de France (résidence),CMP et CATTP Philippe Paumelle,
+7086,Jaurès Jean (avenue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7087,Jean Baptiste Chardin (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7088,Jean Baptiste Clément (place),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7089,Jean Baptiste Corot (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7090,Jean Baptiste Corot (square),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7091,Jean Baptiste Glorieux (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7092,Jean Baptiste Greuze (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7093,Jean Baptiste Lebas (avenue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7094,Jean Baptiste Notte (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7095,Jean Baptiste Vercoutere (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7096,Jean Bart (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7097,Jean Cocteau (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7098,Jean Goujon (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7099,Jean Henri Fabre (rue),CMP et CATTP Philippe Paumelle,
+7100,Jean Honoré Fragonard (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7101,Jean Jacques Rousseau (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7102,Jean Jaurès (avenue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7103,Jean Joseph Weerts (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7104,Jean Macé (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7105,Jean Monnet (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7106,Jean Moulin (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7107,Jemmapes (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7108,Jenart (cour),CMP et CATTP Philippe Paumelle,
+7109,Joseph Dubar (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7110,Jouffroy (rue de) jusqu'au n° 187,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7111,Jouffroy (rue de) partir du n° 188,CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7112,Jouhaux Léon (square),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7113,Jules Deregnaucourt (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7114,Jules Guesde (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7115,Jules Michelet (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7116,Jules Verne (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7117,Jules Watteeuw (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7118,Jules Wemmeersche (allée),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7119,Julien Lagache (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7120,Jussieu (avenue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7121,Kellerman (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7122,Kennedy (avenue du président),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7123,Kléber (impasse),CMP et CATTP Philippe Paumelle,
+7124,Kléber (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7125,La Bruyère (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7126,La Fontaine (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7127,La Lainière (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7128,La Rochefoucauld (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7129,Lacordaire (boulevard),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7130,Lacroix (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7131,Lafargue Paul (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7132,Lafayette (rue),CMP et CATTP Philippe Paumelle,
+7133,Lagache Julien (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7134,Lagrange Léo (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7135,Lagrange Léo (square),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7136,Laine (boulevard de la),CMP et CATTP Philippe Paumelle,
+7137,Lalande (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7138,Lamarotte (impasse),CMP et CATTP Philippe Paumelle,
+7139,Lamartine (impasse),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7140,Lamartine (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7141,Lannes (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7142,Lannoy (rue de) du n° 2 au n° 336 et du n° 1 au n° 277,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7143,Lannoy (rue de) à partir du n° 338 et à partir du n° 279,CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7144,Latine (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7145,Lavoisier (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7146,Le Nôtre (avenue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7147,Lebas Jean Baptiste (avenue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7148,Lebon Philippe (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7150,Leclerc (boulevard du général),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7149,Leclercq (cour),CMP et CATTP Philippe Paumelle,
+7151,Lecomte Baillon (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7152,Leers (rue de),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7153,Lefebvre Guillaume (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7154,Lefebvre Henri (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7155,Leman (cour),CMP 59G14 Erasme,
+7156,Lenoir Richard (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7157,Lens (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7166,Lepers (cour),CMP 59G14 Erasme,
+7167,Lescrenier (cour),CMP et CATTP Philippe Paumelle,
+7168,Lesueur (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7169,Leuze (impasse),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7170,Leuze (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7171,Leverrier (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7172,Leveugie (cour),CMP et CATTP Philippe Paumelle,
+7173,Liberté (place de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7174,Liege (rue de),CMP 59G13 Camille Claudel,
+7175,Lieutenant Castelain (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7176,Lieutenant Paul Brunbrouck (rond-point du),CMP 59G13 Camille Claudel,
+7177,Lignes (rue des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7178,Lilas (allée des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7179,Lille (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7180,Limite (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7181,Linné (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7182,Lorient (quai de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7183,Lorrain Claude (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7184,Lorraine (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7185,Loucheur Louis (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7186,Louis Bettremieux (rue du sergent ),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7187,Louis Braille (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7188,Louis Catrice (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7189,Louis Decottignies (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7190,Louis Dupire (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7191,Louis Loucheur (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7192,Louis Pluquet (avenue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7193,Louise et Victor Champier (allée),CMP 59G14 Erasme,
+7194,Loups (rue des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7195,Lunéville (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7196,Luxembourg (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7197,Lyon (boulevard de) jusqu'au n° 49,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7198,Lyon (boulevard de) à partir du n° 50,CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7199,Lys (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7158,Léo Lagrange (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7159,Léo Lagrange (square),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7160,Léon Allart (chemin),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7161,Léon Blum (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7162,Léon Jouhaux (square),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7163,Léon Marlot (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7164,Léonard de Vinci (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7165,Léonie Vanhoutte (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7200,Ma Campagne (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7202,Mackellerie (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7201,Macé Jean (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7203,Maertens Maurice (allée),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7204,Maisons Anonymes (impasse des),CMP 59G14 Erasme,
+7205,Malesherbes (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7206,Malplaquet (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7207,Marc Sangnier (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7208,Marceau (cour),CMP et CATTP Philippe Paumelle,
+7209,Marceau (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7210,Marcel Arnaud (rue),CMP 59G13 Camille Claudel,
+7211,Marcelin Berthelot (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7214,Marengo (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7215,Marie Buisine (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7216,Marlot Léon (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7217,Marly (résidence),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7218,Maroc (rue du),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7219,Maronniers (allée des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7220,Marquisat (rue du ),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7221,Marseille (quai de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7222,Martin Henri (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7223,Martyrs de la Résistance (place des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7213,Maréchal Foch (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7212,Maréchal de Lattre de Tassigny (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7224,Mascara (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7227,Massillon (impasse),CMP et CATTP Philippe Paumelle,
+7228,Massillon (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7226,Masséna (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7225,Masure (cour),CMP et CATTP Philippe Paumelle,
+7229,Matisse Henri (allée),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7230,Maubeuge (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7231,Maufait (rue de),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7232,Maurice Maertens (allée),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7233,Maxence Van Der Meersch (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7234,Mazagran (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7235,Meeschaert Armand (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7236,Meissonnier (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7237,Menin (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7240,Metz (boulevard de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7241,Meyerbeer (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7242,Michel Ange (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7243,Michelet Jules (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7244,Midi (impasse du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7245,Mignard (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7246,Milan (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7247,Miln (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7248,Milton (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7249,Mimerel (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7250,Mirabeau (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7251,Miribel Jacob (impasse),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7252,Mischkind (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7253,Molière (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7254,Monge (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7255,Monnet Jean (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7256,Mons (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7257,Montaigne (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7258,Montesquieu (boulevard),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7259,Montgolfier (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7260,Moreau Emile (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7261,Morse (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7262,Motte Alfred (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7263,Motte Eugène (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7265,Motte Grimonprez (cité),CMP 59G13 Camille Claudel,
+7264,Motte Pierre (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7266,Moulin Jean (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7267,Mouvaux (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7268,Mozart (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7269,Mozart (impasse),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7271,Mulhouse (boulevard de) côté impair,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7270,Mulhouse (boulevard de) côté pair,CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7272,Mulliés (square),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7273,Musset Alfred de (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7238,Mésanges (Allée des),CMP 59G14 Erasme,
+7239,Métissages (rue des),CMP 59G14 Erasme,
+7274,Nabuchodonosor (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7275,Nadaud (place),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7276,Nadaud (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7277,Nain (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7278,Nancy (rue de),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7279,Nantes (quai de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7280,Naples (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7281,Natation (rue de l'école de),CMP et CATTP Philippe Paumelle,
+7282,Nation (place de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7283,Nationale (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7284,Nations Unies (avenue des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7285,Neuve (rue),CMP 59G14 Erasme,
+7286,Neuve Racine (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7287,Newcommen (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7288,Newton (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7289,Nicolas Poussin (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7290,Nollaert (passage),CMP et CATTP Philippe Paumelle,
+7291,Nord (cour du),CMP 59G13 Camille Claudel,
+7292,Nord (impasse du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7293,Nord (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7294,Notre Dame (place),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7295,Notre Dame (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7296,Notre Dame des Victoires (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7297,Notte Jean Baptiste (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7298,Nouveau Monde (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7299,Nyckes (pont),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7300,Nys (impasse),CMP et CATTP Philippe Paumelle,
+7301,Ogiers (rue des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7302,Olivier de Serres (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7303,Onze Novembre (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7304,Oran (rue d'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7305,Orange (cour d'),CMP et CATTP Philippe Paumelle,
+7306,Orange (impasse de l'),CMP et CATTP Philippe Paumelle,
+7307,Orchies (rue d'),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7308,Ormes (allée des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7309,Ormes (square des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7310,Oste de Roubaix (impasse),CMP et CATTP Philippe Paumelle,
+7311,Ostende (rue d'),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7312,Ouest (rue de l'),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7313,Paix (rue de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7314,Palissy Bernard (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7315,Papin (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7316,Paraboles (avenue des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7317,Parc (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7318,Parc des Sports (avenue du),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7319,Parmentier (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7320,Parvenus (rue des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7321,Pascal (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7322,Pasteur (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7323,Patrie (place de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7324,Paul Bert (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7325,Paul Brunbrouck (rond-point du Lieutenant),CMP 59G13 Camille Claudel,
+7326,Paul Claudel (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7327,Paul Demulder (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7328,Paul Lafargue (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7329,Paul Wante (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7330,Pauvrée (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7331,Payen (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7332,Pays (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7333,Pellart (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7334,Pennel (cour),CMP et CATTP Philippe Paumelle,
+7335,Perche (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7336,Perier Casimir (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7337,Perrot (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7338,Petit Roubaix (impasse du),CMP 59G14 Erasme,
+7340,Petite vitesse (cour de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7339,Petites Haies (contour des),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7341,Peuple Belge (avenue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7342,Peupliers (allée des),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7343,Philibert Delorme (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7344,Philippe Auguste (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7347,Philippe Lebon (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7345,Philippe de Comines (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7346,Philippe de Girard (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7348,Philippeville (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7349,Piat Dillies (chemin),CMP et CATTP Philippe Paumelle,
+7350,Picardie (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7351,Pierre Auguste Renoir (allée),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7352,Pierre Bonnard (allée),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7353,Pierre Brossolette (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7354,Pierre Catteau (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7355,Pierre Catteau (square),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7360,Pierre Destombes (square),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7361,Pierre Dujardin (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7369,Pierre Jacob (cité veuve),CMP et CATTP Philippe Paumelle,
+7363,Pierre Motte (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7356,Pierre de Coubertin (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7357,Pierre de Roubaix (allée),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7358,Pierre de Roubaix (rue) du n° 2 au n° 298 et du n° 1 au n° 255,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7359,Pierre de Roubaix (rue) du n° 300 au n° 434 et du n° 257 au n° 305,CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7362,Pierre et Marie Curie (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7364,Pigalle (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7365,Pigouche (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7366,Pile (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7367,Pilon Germain (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7368,Pins (allée des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7370,Planckaert (cour),CMP et CATTP Philippe Paumelle,
+7371,Planquart (impasse),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7372,Platanes (cité des),CMP et CATTP Philippe Paumelle,
+7373,Platanes (square des),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7374,Pluquet Louis (avenue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7375,Plutarque (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7376,Pont Rouge (rue du),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7377,Poste (rue de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7378,Potennerie (groupe de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7379,Potennerie (parc de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7380,Potennerie (rue de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7381,Pranard Charles (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7387,Progrès (place du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7388,Progrès (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7389,Prouvost Amédée (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7390,Providence (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7391,Prudence (rue de la),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7382,Prés (square des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7383,Président Coty (avenue du),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7384,Président Kennedy (avenue du),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7385,Président Vincent Auriol (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7386,Prévert Jacques (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7392,Puget (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7393,Pyramides (rue des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7394,Quinet Edgar (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7395,Quint Charles (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7396,Racine (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7397,Raoul Dufy (allée),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7398,Raphaël (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7403,Reims (boulevard de) côté impair,CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7402,Reims (boulevard de) côté pair,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7404,Rembrandt (allée),CMP 59G13 Camille Claudel,
+7405,Remery (cour),CMP et CATTP Philippe Paumelle,
+7406,Remiremont (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7407,Remy Cogghe (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7408,Renan Ernest (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7409,Renoir Pierre Auguste (allée),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7410,Renouveau (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7412,Retrouvailles (rue des),CMP 59G14 Erasme,
+7413,Richard Lenoir (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7414,Richelieu (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7415,Robert Schuman (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7416,Rocroi (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7417,Roger Salengro (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7418,Roger Six (passage),CMP et CATTP Philippe Paumelle,
+7419,Rohan (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7420,Roland (rue du chevalier ),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7421,Rolland Romain (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7422,Rollin (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7423,Romain Rolland (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7424,Romance Viviane (place),CMP 59G14 Erasme,
+7425,Rome (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7426,Rondelle (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7427,Ronsard (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7428,Rosa Bonheur (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7429,Roseraie (résidence la),CMP 59G13 Camille Claudel,
+7430,Rosiers (allée des),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7431,Rossini (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7432,Roubaix Pierre de (allée),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7433,Roubaix Pierre de (rue) du n° 2 au n° 298 et du n° 1 au n° 255,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7434,Roubaix Pierre de (rue) du n° 300 au n° 434 et du n° 257 au n° 305,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7435,Rouen (quai de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7436,Rouget de Lisle (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7437,Rousseau Jean Jacques (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7438,Roussel Edouard (place),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7439,Roussel Edourad (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7440,Rubens (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7399,Réaumur (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7400,Récollets (rue des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7401,Régnault Henri (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7411,République (boulevard de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7441,Sagesse (rue de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7442,Saint Amand (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7443,Saint Antoine (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7444,Saint Charles (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7445,Saint Eleuthère (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7446,Saint Etienne (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7447,Saint Exupéry (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7448,Saint Hubert (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7449,Saint Jean (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7450,Saint Jean Baptiste (parvis),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7451,Saint Joseph (cour),CMP et CATTP Philippe Paumelle,
+7452,Saint Joseph (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7453,Saint Laurent (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7454,Saint Louis (cité),CMP 59G14 Erasme,
+7455,Saint Louis (impasse),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7456,Saint Louis (quai),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7457,Saint Louis (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7458,Saint Martin (rue du contour),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7459,Saint Maurice (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7461,Saint Omer (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7460,Saint Pierre (cour),CMP 59G14 Erasme,
+7462,Saint Quentin (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7464,Saint Roch (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7463,Saint Rédempteur (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7465,Saint Simon (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7466,Sainte Elisabeth (place),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7467,Sainte Elisabeth (rue),CMP et CATTP Philippe Paumelle,
+7468,Sainte Thérèse (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7469,Salengro Roger (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7470,Salomon de Caus (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7471,Samain Albert (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7473,Sanglan (cour),CMP 59G14 Erasme,
+7472,Sangnier Marc (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7474,Santos Dumont (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7475,Sarrail (rue du général),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7476,Sartel (quai du ),CMP et CATTP Philippe Paumelle,
+7477,Saules (allée des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7478,Savonnerie Victor Vaissier (square de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7479,Schuman Robert (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7480,Scrépel Achille (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7482,Sellier Henri (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7483,Sentier (rue du),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7484,Sept Ponts (rue des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7485,Sergent Louis Bettremieux (rue du),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7488,Six (cour),CMP 59G14 Erasme,
+7487,Six (passage Roger),CMP et CATTP Philippe Paumelle,
+7489,Solférino (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7490,Sonneville (cour),CMP et CATTP Philippe Paumelle,
+7491,Soubise (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7492,Soult (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7493,Spriet (cité),CMP et CATTP Philippe Paumelle,
+7494,Spriet Charles Louis (place),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7495,Stand de tir (rue du),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7497,Strasbourg (boulevard de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7496,Stéphenson (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7498,Sud (impasse du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7499,Sully (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7481,Sébastopol (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7486,Sévigné (rue de),CMP 59G13 Camille Claudel,
+7500,Templiers (allée des),CMP 59G13 Camille Claudel,
+7501,Ternaux (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7503,Thesse (cour),CMP et CATTP Philippe Paumelle,
+7504,Thiers (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7505,Thomas Albert (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7506,Thuyas (allée des),CMP et CATTP Philippe Paumelle,
+7502,Thècle (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7507,Tiberghien (cour),CMP 59G14 Erasme,
+7508,Tilleuls (allée des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7509,Timal Bodart (place),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7510,Tisserands (rue des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7511,Tortue (rue de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7512,Toulon (quai de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7513,Toulouse (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7514,Tour (rue de la),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7516,Tourcoing (rue de) côté impair,CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7515,Tourcoing (rue de) côté pair,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7517,Tourelles (rond-point des),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7518,Tournai (rue de),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7519,Travail (place du) du n° 1 au n° 19 et à partir du n° 30,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7520,Travail (place du) du n° 2 au n° 28 et à partir du n° 21,CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7521,Trente (rue des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7522,Trichon (place du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7523,Trichon (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7524,Triez du Carihem (rue du),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7525,Trois ponts (place des),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7526,Tuilerie (rue de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7527,Tunis (cours),CMP et CATTP Philippe Paumelle,
+7528,Tunis (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7529,Turenne (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7530,Turgot (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7531,Turin (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7532,Union (avenue de l'),CMP 59G14 Erasme,
+7534,Vaillant Edouard (rue) côté impair,CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7533,Vaillant Edouard (rue) côté pair,CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7535,Valenciennes (rue de),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7536,Vallon (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7537,Valmy (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7538,Van Der Meersch Maxence (avenue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7539,Van Dyck (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7540,Van Gogh (allée),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7541,Vandamme (cité),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7542,Vandermeiren Victor (place),CMP 59G14 Erasme,
+7543,Vanhoutte Léonie (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7544,Vauban (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7546,Vercoutère Jean Baptiste (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7547,Verdun (avenue de),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7548,Verfaillie (cour),CMP et CATTP Philippe Paumelle,
+7549,Verne Jules (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7550,Vernet Horace (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7551,Verriest Georges (rue),CMP 59G13 Camille Claudel,
+7552,Verte (place),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7553,Vertes (allées),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7545,Veuve Pierre Jacob (cité),CMP et CATTP Philippe Paumelle,
+7554,Victor Delannoy (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7555,Victor Hugo (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7556,Victor Vandermeiren (place),CMP 59G14 Erasme,
+7557,Vieil Abreuvoir (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7558,Vigne (rue de la),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7559,Villars (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7560,Villas (allée des),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7561,Villas (impasse des),CMP 59G13 Camille Claudel,
+7562,Villon François (passage),CMP 59G14 Erasme,
+7563,Vincent Auriol (rue du Président),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7564,Viviane Romance (place),CMP 59G14 Erasme,
+7565,Vivier (rue du),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7567,Volta (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7568,Voltaire (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7566,Voreux (cour),CMP 59G14 Erasme,
+7570,Vormant (cour),CMP et CATTP Philippe Paumelle,
+7569,Vosges (rue des),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7571,Wagram (rue de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7572,Wante Paul (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7573,Wasquehal (rue de),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7574,Watt (rue),CMP 59G14 Erasme,CMP 59I07 Roubaix-Centre
+7575,Watteau Antoine (allée),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7576,Watteeuw Jules (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7577,Wattine (cour),CMP 59G13 Camille Claudel,
+7578,Wattrelos (quai de),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7579,Weerts Jean Joseph (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7580,Wemmeersche Jules (allée),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7581,Willems Couteau (cours),CMP et CATTP Philippe Paumelle,
+7582,Winston Churchill (rue),CMP et CATTP Philippe Paumelle,CMP 59I07 Roubaix-Centre
+7583,Yolande (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7584,Ypres (rue d'),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
+7585,Zola Emile (rue),CMP 59G13 Camille Claudel,CMP 59I07 Roubaix-Centre
