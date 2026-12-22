@@ -575,6 +575,7 @@ Fiche Santé.fr (ROR) du CMP adulte Villa Albert (secteur 31G01, CH Gérard Marc
 Fiche Santé.fr (ROR) du CMP adulte de Bégard (secteur 22G02, CH Bon Sauveur), capturée en septembre 2026 : elle date le CMP de la page 2020 du Bon Sauveur.
 Fiche Santé.fr (ROR) du CMP du secteur 94G12 (Ivry-sur-Seine), capturée en décembre 2026 : elle remplace la copie du guide Psycom 2018 de ce CMP.
 Fiche Santé.fr (ROR) du CMP adultes Paul Bert (secteur 73G01, CHS de la Savoie), capturée en décembre 2026.
+Fiches de l'annuaire des établissements de la FHF (CH de la Haute-Marne, mises à jour le 8 avril 2026) : CMP de Langres (52G01), Chaumont (52G02) et Saint-Dizier (52G03), secteur déduit de la commune ANAP.
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9214,6 +9215,51 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "bddd72df08a84291f2bcaa2d180602f8dbb7d212ae2bef3eb8139379de0e57c5",
         "file": "sante-fr-cmp-adultes-chambery-paul-bert-secteur-chambery-73g01-2026.html",
+        "keep_finess": True,
+    },
+    # FHF annuaire pages (updated 08/04/2026) of the CH de la Haute-Marne psychiatry units: no sector code, sector from the ANAP commune. First phone kept (second is the fax).
+    "fhf-ch-haute-marne-jeanne-mance": {
+        "name": "Fiche « Centre médical Jeanne Mance » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, Centre médical Jeanne Mance (CH de la Haute-Marne)",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment1985",
+        "archive": "https://web.archive.org/web/20261221122356id_/https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment1985",
+        "pinned": "archive",
+        "sha256": "f361bf41bb31e8256bcb2e406c23c2d65fe4e07ff115f22f69576175e9fbfb82",
+        "file": "fhf-ch-haute-marne-jeanne-mance-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-haute-marne-maine-de-biran": {
+        "name": "Fiche « Centre médical Maine de Biran » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, Centre médical Maine de Biran (CH de la Haute-Marne)",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment1982",
+        "archive": "https://web.archive.org/web/20261221122420id_/https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment1982",
+        "pinned": "archive",
+        "sha256": "8244594b8f5b7e80f2033a5f249a7060b53ccf9a732d31211be5038cd11960ab",
+        "file": "fhf-ch-haute-marne-maine-de-biran-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-haute-marne-abbes-durand": {
+        "name": "Fiche « Les Abbés Durand » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, Les Abbés Durand (CH de la Haute-Marne)",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment8748",
+        "archive": "https://web.archive.org/web/20261221122510id_/https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment8748",
+        "pinned": "archive",
+        "sha256": "fd9c329a5075fc0a99dc7836d4991ba562f37f16dbbcc21221acb6a821138286",
+        "file": "fhf-ch-haute-marne-abbes-durand-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-haute-marne-point-du-jour": {
+        "name": "Fiche « CMP Point du jour » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, CMP Point du jour (CH de la Haute-Marne)",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment7705",
+        "archive": "https://web.archive.org/web/20261222124645id_/https://etablissements.fhf.fr/annuaire/establishment/structure1327-establishment7705",
+        "pinned": "archive",
+        "sha256": "7b199b081bb45d5ceebcacd67cfcf785d7aa0cbb33a14963a3dcd86a680eeb55",
+        "file": "fhf-ch-haute-marne-point-du-jour-2026.html",
         "keep_finess": True,
     },
 }

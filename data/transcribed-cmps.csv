@@ -1410,3 +1410,7 @@ sante-fr-cmp-adulte-toulouse-31g01,0,31G01,CMP adulte Villa Albert,"236 Route de
 sante-fr-cmp-adulte-begard-22g02,0,22G02,CMP adulte Bégard,"1 Rue du Bon Sauveur, 22140 Bégard",02 96 45 37 48,
 sante-fr-cmp-94g12,0,94G12,CMP 94G12 Ivry-sur-Seine,"9 Promenee Venise Gosnat, 94200 Ivry-sur-Seine",01 46 72 21 64,
 sante-fr-cmp-adultes-chambery-paul-bert-secteur-chambery-73g01,0,73G01,CMP adultes Paul Bert Chambéry (CHS de la Savoie),"140 Rue Paul Bert, 73000 Chambéry",04 79 60 32 09,
+fhf-ch-haute-marne-jeanne-mance,0,52G01,"Centre médical Jeanne Mance, psychiatrie générale (HDJ, CATTP, AFT, CMP), Langres","route de Nancy, 52200 Langres",03 25 87 49 00,
+fhf-ch-haute-marne-maine-de-biran,0,52G02,"Centre médical Maine de Biran, psychiatrie générale (HC, HDJ, HDN, CMP, AFT), Chaumont","1 rue Marc Chagall, 52000 Chaumont",03 25 02 60 00,
+fhf-ch-haute-marne-abbes-durand,0,52G02,"Les Abbés Durand, psychiatrie générale (HDJ, CATTP), Chaumont","16 rue des Abbés Durand, 52000 Chaumont",03 25 03 81 87,
+fhf-ch-haute-marne-point-du-jour,0,52G03,"CMP Point du jour, psychiatrie générale, Saint-Dizier","16 rue des Lachats, 52100 Saint-Dizier",03 25 56 93 27,"Saint-Dizier est partagée entre 52G03 et 52G04 à l'ANAP ; seul CMP adulte de la ville (52G04 a celui de Joinville). La fiche ne donne pas de code."
