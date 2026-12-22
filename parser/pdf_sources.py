@@ -10424,6 +10424,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "c546d2b66d92dffbb557098a5ae48cce49293cd984bfe4cd0217680de14d382d",
         "file": "sante-fr-cmp-adultes-sainte-menehould-51g02-2026.html",
     },
+    # Adult psychiatry page of the Hôpitaux Civils de Colmar, which names its sector
+    # 68G01 and places its CMPs avenue de Rome in Colmar and rue Wilson in
+    # Sainte-Marie-aux-Mines, without street numbers. Its only phone is the
+    # hospital switchboard.
+    "hcc-psychiatrie-adulte": {
+        "name": "Page « Présentation du service de psychiatrie adulte », Hôpitaux Civils de Colmar, mai 2024",
+        "title": "Hôpitaux Civils de Colmar, psychiatrie adulte (68G01)",
+        "edition": "mai 2024",
+        "url": "https://ch-colmar.fr/pole/psychiatrie-adulte/psychiatrie-adulte/",
+        "archive_pending": True,
+        "sha256": "0c7142af81d14e525b63a004f8e1df1a84a7db5bdbb39b63afffa1d2baae63d7",
+        "file": "hcc-psychiatrie-adulte-2024.html",
+    },
 }
 
 
