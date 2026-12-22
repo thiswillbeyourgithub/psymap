@@ -21,6 +21,12 @@ segments cut differently (toulouse_rows matches them)::
     adulte,ALL DE  BRIENNE,1,43,45
     enfant,RUE DE ZURICH ZURICH,1,9,39
 
+Mulhouse (CH de Rouffach, parser/fetch_mulhouse_streets.py):
+data/streets-mulhouse.csv, ``voie,service``, the street of the search field
+(house numbers after "N°" when cut) and the page of its adult service::
+
+    RUE DE THANN - N° impairs 1 à 17,CH-MULHOUSE-7
+
 The tools give the CMP, not the sector: "cmps" of STREET_SOURCES maps each
 CMP to the sector its own page names (sources "chu-tours-cmp-cpu", ...,
 "sante-fr-cmp-adulte-toulouse-31g01", ...). A table without a child CMP
@@ -36,7 +42,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from communes import parse_qualifier
-from paths import REIMS_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
+from paths import MULHOUSE_STREETS_FILE, REIMS_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
 
 # Street type words of the Tours options, lower case, with their spelling in
 # the labels ("Bd" and "boulevard" both give "boulevard").
@@ -345,6 +351,90 @@ def reims_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, int
     return list(out.values())
 
 
+
+# Street type words of the Mulhouse list in front of the name, beyond those
+# of the Toulouse segments; other first words ("PORTE HAUTE") are names.
+MULHOUSE_TYPES = {
+    **TOULOUSE_TYPES, "SQUARE": "square", "SENTIER": "sentier", "BLD": "boulevard", "PASS.": "passage",
+    "PASSAGES": "passage", "ROND POINT": "rond-point", "RONT POINT": "rond-point",
+}
+# Where the house numbers start in a street of the Mulhouse list, often
+# glued to the name ("RUE DU NORDFELDN° 1 à 87").
+MULHOUSE_NUMBERS_RE = re.compile(r"\s*(?:-\s*)?\(?\s*n°", re.IGNORECASE)
+# A street of the list cut short by the source, in full.
+MULHOUSE_FIXES = {" KENNEDYN° PAIRS 2 à 78": "AVENUE DU PDT KENNEDYN° PAIRS 2 à 78"}
+
+
+def mulhouse_qualifier(numbers: str) -> str:
+    """
+    The Montreuil-style qualifier of the house numbers of a Mulhouse street.
+
+    A parity followed by no number is a whole side ("PAIRS"), written as a
+    range when other ranges follow or precede it (a lone parity word at the
+    end is ambiguous to parse_qualifier).
+
+    >>> mulhouse_qualifier(" IMPAIRS 1 À 19 - + N° PAIRS"), mulhouse_qualifier(" PAIRS")
+    ('Impairs 1 > 19 - Pairs 2 > Fin', 'PAIRS')
+    >>> mulhouse_qualifier(" impairs 3 à 73 et 119 à 143N° pairs 10 à la fin")
+    'Impairs 3 > 73 - Impairs 119 > 143 - Pairs 10 > Fin'
+    >>> mulhouse_qualifier("impairs début à 27 -  N° pairs 4 à 18"), mulhouse_qualifier(" 45"), mulhouse_qualifier("9 à 47)")
+    ('Impairs 1 > 27 - Pairs 4 > 18', '45 > 45', '9 > 47')
+    >>> mulhouse_qualifier(" pairs et impairs jusqu'au N° 65"), mulhouse_qualifier(" pairs et impairs à compter du  N° 65")
+    ('1 > 65', '65 > Fin')
+    """
+    s = re.sub(r"\s+", " ", numbers.lower().replace("n°", " ").replace(".", " ").replace(")", " "))
+    s = s.replace("pairs et impairs", "").replace("à la fin", "à fin")
+    s = re.sub(r"jusqu'au (\d+)", r"1 à \1", s)
+    s = re.sub(r"à compter du (\d+)", r"\1 à fin", s)
+    parts, parity = [], ""
+    for m in re.finditer(r"(impairs?|pairs?)|(\d+|début)(?: ?à ?(\d+|fin))?", s):
+        if m.group(1):
+            parity = "Impairs" if m.group(1).startswith("i") else "Pairs"
+            if not re.match(r" ?(?:\d|début)", s[m.end():]):
+                parts.append(parity)
+                parity = ""
+            continue
+        first = "1" if m.group(2) == "début" else m.group(2)
+        parts.append(f"{parity} {first} > {(m.group(3) or first).capitalize()}".lstrip())
+    if len(parts) == 1 and parts[0] in ("Pairs", "Impairs"):
+        return parts[0].upper()
+    return " - ".join({"Pairs": "Pairs 2 > Fin", "Impairs": "Impairs 1 > Fin"}.get(p, p) for p in parts)
+
+
+def mulhouse_label(raw: str) -> tuple[str, str]:
+    """
+    The label and qualifier of a street of the Mulhouse list.
+
+    The streets read "TYPE ARTICLE NAME", in capitals, then their house
+    numbers if the street is cut; the label puts the type last, without the
+    article, like the Psycom indexes.
+
+    >>> mulhouse_label("RUE DE L' ARSENAL - N° IMPAIRS 1 À 19 - + N° PAIRS")
+    ('Arsenal rue', 'Impairs 1 > 19 - Pairs 2 > Fin')
+    >>> mulhouse_label("RUE D' ADOLSHEIM"), mulhouse_label("ROND POINT M. ET K. KRAFFT")
+    (('Adolsheim rue', ''), ('M. et K. Krafft rond-point', ''))
+    >>> mulhouse_label("PORTE HAUTE"), mulhouse_label("RUE DU NORDFELDN° 1 à 87")
+    (('Porte Haute', ''), ('Nordfeld rue', '1 > 87'))
+    >>> mulhouse_label(" KENNEDYN° PAIRS 2 à 78"), mulhouse_label("QUAI DE L'ALMA ALMA")
+    (('Pdt Kennedy avenue', 'Pairs 2 > 78'), ('Alma quai', ''))
+    """
+    name, _, numbers = MULHOUSE_NUMBERS_RE.sub("\0", MULHOUSE_FIXES.get(raw, raw), count=1).partition("\0")
+    # The tool repeats the searched word of a few streets ("SCHAEFFER SCHAEFFER").
+    name = re.sub(r"\b(\w+) \1$", r"\1", " ".join(name.replace("' ", "'").split()).rstrip(" -"))
+    words, kind = name.split(" "), ""
+    for n in (2, 1):
+        if " ".join(words[:n]) in MULHOUSE_TYPES and len(words) > n:
+            kind, words = MULHOUSE_TYPES[" ".join(words[:n])], words[n:]
+            break
+    given = _title(ARTICLE_RE.sub("", " ".join(words), count=1) if kind else " ".join(words))
+    given = given[:1].upper() + given[1:]
+    return (f"{given} {kind}" if kind else given), mulhouse_qualifier(numbers)
+
+
+def mulhouse_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, str]]:
+    """The rows of data/streets-mulhouse.csv as (label, qualifier, service, "", service page)."""
+    return [(*mulhouse_label(r["voie"]), r["service"], "", r["service"].lower()) for r in rows]
+
 # Street tables, by source key (its key in the data file's "guides"). The
 # hash pins the CSV like the PDFs (build_data.check_pdf): a new download is
 # reviewed before use. "rows" reads the CSV rows, "cmps" maps the CMPs of
@@ -381,6 +471,23 @@ STREET_SOURCES: dict[str, dict] = {
             "40": "31I02",
             "41": "31I03", "44": "31I03",  # guidance infantile ARSEAA
         },
+    },
+    "ch-rouffach-mulhouse-rues": {
+        "name": "recherche par rue du CH de Rouffach (rues de Mulhouse)",
+        "title": "CH de Rouffach",
+        "edition": "2026-12-22",
+        "url": "https://www.ch-rouffach.fr/mulhouse/",
+        # "{}" is the page of the service the street goes to, stored as the row's page.
+        "link": "https://www.ch-rouffach.fr/{}",
+        "at": "page {} du CH",
+        "sha256": "638eda449eb3d37b522187eb2d882fc34235370279d03f82b47e927c8efe8f1f",
+        "file": MULHOUSE_STREETS_FILE,
+        "insee": "68224",
+        "rows": mulhouse_rows,
+        "anap_child": True,
+        # Each service page names its adult and child sectors (child 68I02
+        # or 68I03, as the ANAP map pairs them).
+        "cmps": {"CH-MULHOUSE-6": "68G06", "CH-MULHOUSE-7": "68G07", "CH-ROUFFACH-8": "68G08", "CH-ROUFFACH-09": "68G09"},
     },
     "epsm-marne-reims-rues": {
         "name": "liste alphabétique des voies de Reims de l'EPSM de la Marne (sectorisation psychiatrique)",

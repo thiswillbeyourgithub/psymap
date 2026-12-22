@@ -268,6 +268,21 @@ def test_toulouse_streets(data: dict, france: dict) -> None:
     assert all(isinstance(s[6], str) and s[6] and s[3] for s in rows)
 
 
+def test_mulhouse_streets(data: dict, france: dict) -> None:
+    """Mulhouse has the street list of the CH de Rouffach search field
+    instead of its 4 ANAP parts, the child sector being the one the ANAP map
+    pairs with the adult one (68G08: 68I02, the others 68I03). Streets cut
+    between services carry their house numbers, e.g. "RUE DE THANN - N°
+    impairs 1 à 17": 68G07. Each row links the page of its service."""
+    merged = merge_data(data, france)
+    mulhouse = next(c for c in merged["communes"] if c["insee"] == "68224")
+    assert mulhouse["streets"] and mulhouse["parts"] == [] and mulhouse["g"] == "ch-rouffach-mulhouse-rues"
+    rows = [s for s in merged["streets"] if merged["communes"][s[1]] is mulhouse]
+    assert {(s[4], s[5]) for s in rows} == {("68G06", "68I03"), ("68G07", "68I03"), ("68G08", "68I02"), ("68G09", "68I03")}
+    assert ["Thann rue", "Impairs 1 > 17", [[1, 1, 17]], "68G07", "68I03", "ch-mulhouse-7"] in [[s[0], *s[2:]] for s in rows]
+    assert all(s[3] is not None and "N°" not in s[0] for s in rows)
+
+
 def test_reims_streets(data: dict, france: dict) -> None:
     """Reims has the street list of the EPSM de la Marne (2013) instead of
     its 4 ANAP parts, the child sector being the only one the ANAP map gives
