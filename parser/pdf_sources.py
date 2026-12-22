@@ -9861,6 +9861,49 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-ctre-medico-psychologique-secteur-94g04-villiers-2026.html",
         "first": True,
     },
+    # Santé.fr (ROR) pages with the sector code in their title, each confirming one
+    # structure of a sector FINESS alone gave so far: the other FINESS units of
+    # the sector stay listed after it (keep_finess). First phone of each page.
+    "sante-fr-cmp-montlucon-ouest-03g06": {
+        "name": "Fiche « CMP adultes Lakanal de Montluçon » (03G06), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes Lakanal de Montluçon (03G06)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/montlucon/cmp-adultes-lakanal-montlucon-ouest/cmp-montlucon-ouest-03g06",
+        "archive_pending": True,
+        "sha256": "84a8ff9e0495e3257c5058f31a529c0c62e9a7306a27c58c298d3214d2720821",
+        "file": "sante-fr-cmp-montlucon-ouest-03g06-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-sainte-agnes-secteur-13g13": {
+        "name": "Fiche « CMP Sainte-Agnès » (13G13), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Sainte-Agnès (13G13)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-sainte-agnes-chs-edouard-toulouse/cmp-sainte-agnes-secteur-13g13",
+        "archive_pending": True,
+        "sha256": "e237086879abcee79bef6ce2ec0bb3a32d3873af6effb2752f4f544aaceabc47",
+        "file": "sante-fr-cmp-sainte-agnes-secteur-13g13-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-enfant-plougastel-29i01": {
+        "name": "Fiche « CMP enfants de Plougastel-Daoulas » (29I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants de Plougastel-Daoulas (29I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-regional-chr/plougastel-daoulas/chu-brest-cmp-enfants-plougastel-daoulas/cmp-enfant-plougastel-29i01",
+        "archive_pending": True,
+        "sha256": "c69c1f4316295e20c3590f1773fd0dcc9a0921b5679937ac78ca2fe175d360ff",
+        "file": "sante-fr-cmp-enfant-plougastel-29i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-enfant-concarneau-29i05": {
+        "name": "Fiche « CMP enfants de Concarneau » (29I05), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants de Concarneau (29I05)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/concarneau/epsm-finistere-sud-site-porzou-concarneau/cmp-enfant-concarneau-29i05",
+        "archive_pending": True,
+        "sha256": "7c897e5633f4a1ec1664a18f25195e20b9c1d815c44a80e53bb26488b39856e2",
+        "file": "sante-fr-cmp-enfant-concarneau-29i05-2026.html",
+        "append": True,
+    },
 }
 
 
