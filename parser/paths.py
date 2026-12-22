@@ -52,6 +52,11 @@ ORLEANS_STREETS_FILE : Path
     Versioned table of the streets of Orléans with the adult and child CMPs
     the EPSM du Loiret search tool gives for each (written by
     fetch_orleans_streets.py, read by street_tables.py).
+LILLE_STREETS_FILE, ROUBAIX_STREETS_FILE : Path
+    Versioned tables of the streets of Lille and of Roubaix with the adult
+    and child CMPs the GHT Psychiatrie Nord - Pas-de-Calais search tool
+    gives for each (written by fetch_lille_streets.py, read by
+    street_tables.py).
 TARBES_STREETS_FILE : Path
     Versioned table of the streets of Tarbes with the pole the Hôpitaux de
     Lannemezan search field gives for each (written by
@@ -99,6 +104,8 @@ TOURS_STREETS_FILE = ROOT / "data" / "streets-tours.csv"
 TOULOUSE_STREETS_FILE = ROOT / "data" / "streets-toulouse.csv"
 LEMANS_STREETS_FILE = ROOT / "data" / "streets-lemans.csv"
 ORLEANS_STREETS_FILE = ROOT / "data" / "streets-orleans.csv"
+LILLE_STREETS_FILE = ROOT / "data" / "streets-lille.csv"
+ROUBAIX_STREETS_FILE = ROOT / "data" / "streets-roubaix.csv"
 TARBES_STREETS_FILE = ROOT / "data" / "streets-tarbes.csv"
 MULHOUSE_STREETS_FILE = ROOT / "data" / "streets-mulhouse.csv"
 REIMS_STREETS_FILE = ROOT / "data" / "streets-reims.csv"

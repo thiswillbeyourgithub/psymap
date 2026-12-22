@@ -344,6 +344,22 @@ def test_tarbes_streets(data: dict, france: dict) -> None:
     assert ["Henri Duparc", "Impairs 1 > 19 - Pairs 2 > 14"] in [s[0:1] + s[2:3] for s in rows]
 
 
+def test_lille_streets(data: dict, france: dict) -> None:
+    """Lille has the street table of the GHT Psychiatrie NPDC tool instead
+    of its ANAP parts: adult CMPs 59G22, 59G23, 59G24, child CMP 59I04, the
+    child of the 59G23 streets (an error of the tool) the 59I05 the ANAP map
+    pairs with it. The former commune of Lomme, absent from the tool, keeps
+    its ANAP part (59G20 / 59I04) with its own source."""
+    merged = merge_data(data, france)
+    lille = next(c for c in merged["communes"] if c["insee"] == "59350")
+    assert lille["streets"] and lille["g"] == "ght-psy-npdc-lille-rues"
+    assert [(p["part"], p["a"], p["c"], p["g"]) for p in lille["parts"]] == [("ancienne commune Lomme", "59G20", "59I04", "anap")]
+    rows = [s for s in merged["streets"] if merged["communes"][s[1]] is lille]
+    assert {s[4] for s in rows} == {"59G22", "59G23", "59G24"} and {s[5] for s in rows} == {"59I04", "59I05"}
+    assert ["Abélard rue", "", [], "59G24", "59I04", 5347] in [[s[0], *s[2:]] for s in rows]
+    assert ["Adonides rue", "", [], "59G23", "59I05", 5351] in [[s[0], *s[2:]] for s in rows]
+
+
 def test_toulouse_streets(data: dict, france: dict) -> None:
     """Toulouse has the street table of the CH Gérard Marchant tool instead
     of its ANAP parts: its 8 adult sectors and 3 child ones, the child

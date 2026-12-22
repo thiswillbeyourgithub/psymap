@@ -366,8 +366,24 @@ function approxHtml(v) {
  *   // two links: "Secteur adulte : arrêté ..., page 38 du PDF", "Secteur enfant : ..., page 122 du PDF"
  */
 function partSources(c, p) {
-  if (p.pc === undefined) return srcLink(src(c), p.page, "Secteurs de la commune");
-  return `${showKind("a") ? srcLink(src(c), p.page, "Secteur adulte de la commune") : ""}${showKind("c") ? srcLink(src(c), p.pc, "Secteur enfant de la commune") : ""}`;
+  // A former commune kept next to a street table (Lomme in Lille) has its own source.
+  const s = p.g ?? src(c);
+  if (p.pc === undefined) return srcLink(s, p.page, "Secteurs de la commune");
+  return `${showKind("a") ? srcLink(s, p.page, "Secteur adulte de la commune") : ""}${showKind("c") ? srcLink(s, p.pc, "Secteur enfant de la commune") : ""}`;
+}
+
+/** The rows of the parts of commune `c`, e.g. one per sector pair of a split city. */
+function partsHtml(c) {
+  const multi = c.parts.length > 1;
+  return c.parts
+    .map(
+      (p) => `<div class="row">
+      ${multi || p.part ? `<div class="rh"><span class="cm">${esc(p.label)}</span></div>` : ""}
+      ${sectorsHtml(p.a, p.c)}
+      ${partSources(c, p)}
+    </div>`,
+    )
+    .join("");
 }
 
 function communeHtml(c) {
@@ -377,15 +393,16 @@ function communeHtml(c) {
   const issues = issuesAt({ insee: c.insee });
   // Reliability of the department's sources, last on the card.
   const tier = tierHtml(idx.data, c.d);
-  if (c.streets && !c.parts.length) {
+  if (c.streets && c.parts.every((p) => p.part)) {
     // Paris arrondissements, Saint-Denis and Montreuil streets: the sector
-    // depends on the street.
+    // depends on the street. A former commune the street table leaves out
+    // (Lomme in Lille) keeps its own part.
     const sum = communeSectorSummary(idx, c.i);
     return card(
       name,
       `${issues}
       <p class="info">Le secteur dépend de la rue : tapez aussi le nom de la rue.</p>
-      <p class="small">Secteurs de cette commune dans l'index : ${sum.map((x) => `${esc(x.adult)} / ${esc(x.child)} (${x.n} voies)`).join(", ")}</p>${tier}`,
+      <p class="small">Secteurs de cette commune dans l'index : ${sum.map((x) => `${esc(x.adult)} / ${esc(x.child)} (${x.n} voies)`).join(", ")}</p>${partsHtml(c)}${tier}`,
     );
   }
   if (!c.parts.length) {
@@ -396,15 +413,7 @@ function communeHtml(c) {
     return card(name, `<p class="warn">${where}</p>${issues}${g ? srcLink(src(c), 1, "Cartes des secteurs (guide)") : ""}${cpoaHtml(idx.data, "Secteur introuvable.")}${tier}`);
   }
   const multi = c.parts.length > 1;
-  const parts = c.parts
-    .map(
-      (p) => `<div class="row">
-      ${multi || p.part ? `<div class="rh"><span class="cm">${esc(p.label)}</span></div>` : ""}
-      ${sectorsHtml(p.a, p.c)}
-      ${partSources(c, p)}
-    </div>`,
-    )
-    .join("");
+  const parts = partsHtml(c);
   const streetHint = c.streets ? `<p class="info">Pour cette commune le guide a aussi un index des rues : tapez la rue pour être sûr.</p>` : "";
   // The ANAP map gives the sectors of a split city (Nice: 6 adult sectors)
   // but not which quartier goes to which.
