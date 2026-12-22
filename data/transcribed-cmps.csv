@@ -247,6 +247,7 @@ chpl-cartes-adresses-secteurs,5,58G01,CMP/CATTP de Clamecy,"1, Rue des Promenade
 chpl-cartes-adresses-secteurs,5,58G01,CMP/Antenne de Varzy,"7, Rue Nicolas Colbert, 58210",03 86 29 73 77,
 chpl-cartes-adresses-secteurs,5,58G01,CMP/CATTP de Corbigny,"1, Rue du Tacot, 58800",03 86 20 29 09,
 chpl-cartes-adresses-secteurs,5,58G01,CMP de La Charité-sur-Loire,"Rue du Collège - 58400",03 86 70 34 57,
+chpl-cartes-adresses-secteurs,6,58G02,CMP et équipe mobile de Nevers,"12, Rue Vauban - 58000",03 86 71 80 30,"The page 6 map draws the secteur Nevers over Nevers and the surrounding communes along the Loire, those of 58G02 on the ANAP map (Varennes-Vauzelles, Fourchambault, Marzy, Challuy...); same CMP as 58G04."
 chpl-cartes-adresses-secteurs,6,58G04,CMP et équipe mobile de Nevers,"12, Rue Vauban - 58000",03 86 71 80 30,"The page names the secteur Nevers; 58G04 is the commune of Nevers alone on the ANAP map, which splits Nevers with 58G01."
 chpl-cartes-adresses-secteurs,7,58G03,CMP/CATTP de Guérigny,"31, avenue Arnault de Lange - 58130",03 86 90 09 50,
 chpl-cartes-adresses-secteurs,7,58G03,CMP/CATTP de Châtillon-en-Bazois,"87, rue Champ Lauron - 58110",03 86 84 09 20,

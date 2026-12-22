@@ -1765,6 +1765,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     # which the CMP names give. Nevers is split between 58G01 and 58G04.
     # Page 6, the "secteur Nevers", gives the CMP of Nevers, tied to 58G04,
     # the ANAP sector made of the commune of Nevers alone.
+    # Its map draws that sector over the Nevers suburbs too, the communes of
+    # 58G02 on the ANAP map, so the same CMP serves 58G02.
     # Page 7, the "secteur Sud", gives the CMPs and antennas of Guérigny,
     # Châtillon-en-Bazois, Château-Chinon, Imphy, Luzy, Saint-Pierre-le-Moûtier
     # and Decize, all towns of 58G03 on the ANAP map.
