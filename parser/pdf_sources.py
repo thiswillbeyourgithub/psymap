@@ -583,6 +583,8 @@ Fiches de l'annuaire des établissements de la FHF (CH de la Haute-Marne, mises 
 - "fhf-ch-haute-marne-jehanne-madame": transcribed_cmps.py (Haute-Marne, web page, keep_finess).
 - "fhf-ch-bar-le-duc-cmp-cattp-adulte": transcribed_cmps.py (Meuse, web page, keep_finess).
 - "fhf-ch-bar-le-duc-cmp-adulte-saint-mihiel": transcribed_cmps.py (Meuse, web page, keep_finess).
+- "fhf-ch-briey-cmp-adultes-jarny": transcribed_cmps.py (Meurthe-et-Moselle, web page, keep_finess).
+- "fhf-ch-briey-cmp-infantile-longwy": transcribed_cmps.py (Meurthe-et-Moselle, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -9346,6 +9348,29 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "80aa0223cc6eb8e5a76a8f00ea97ec9839824068ebf0a874900421320bf7352a",
         "file": "fhf-ch-bar-le-duc-cmp-adulte-saint-mihiel-2026.html",
+        "keep_finess": True,
+    },
+    # FHF annuaire pages (updated 10/06/2026) of the CH de Briey CMPs: no sector code, sector from the ANAP commune (Jarny 54G08, Longwy 54I03). First phone kept (second is the fax). FINESS units stay (keep_finess).
+    "fhf-ch-briey-cmp-adultes-jarny": {
+        "name": "Fiche « Centre médico-psychologique pour adultes de Jarny » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, Centre médico-psychologique pour adultes de Jarny",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1387-establishment2522",
+        "archive": "https://web.archive.org/web/20261222125641id_/https://etablissements.fhf.fr/annuaire/establishment/structure1387-establishment2522",
+        "pinned": "archive",
+        "sha256": "4dbd635d250c8dae1b57a0d398560d60d95e98a9d5424fd82b38c16d2353a25f",
+        "file": "fhf-ch-briey-cmp-adultes-jarny-2026.html",
+        "keep_finess": True,
+    },
+    "fhf-ch-briey-cmp-infantile-longwy": {
+        "name": "Fiche « Centre médico-psychologique infantile de Longwy » de l'annuaire des établissements de la FHF, décembre 2026",
+        "title": "Annuaire FHF, Centre médico-psychologique infantile de Longwy",
+        "edition": "décembre 2026",
+        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1387-establishment3487",
+        "archive": "https://web.archive.org/web/20261222125716id_/https://etablissements.fhf.fr/annuaire/establishment/structure1387-establishment3487",
+        "pinned": "archive",
+        "sha256": "aa4f90757fc283e45c6053a1ef1ff23d6fa6ce489e8c500effea98663f47c4f7",
+        "file": "fhf-ch-briey-cmp-infantile-longwy-2026.html",
         "keep_finess": True,
     },
 }
