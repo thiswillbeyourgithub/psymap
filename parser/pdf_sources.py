@@ -10412,6 +10412,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-adultes-lillebonne-76g17-2026.html",
         "keep_finess": True,
     },
+    # Santé.fr (ROR) fiche of the EPSM de la Marne adult CMP in Sainte-Menehould, a
+    # 51G02 commune by the ANAP sector map, listed after the Châlons CMP of the
+    # service page (the fiche names no sector).
+    "sante-fr-cmp-adultes-sainte-menehould-51g02": {
+        "name": "Fiche « CMP adultes Sainte-Menehould » (51G02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes Sainte-Menehould (51G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/sainte-menehould/cmp-adultes-sainte-menehould-epsm-marne",
+        "archive_pending": True,
+        "sha256": "c546d2b66d92dffbb557098a5ae48cce49293cd984bfe4cd0217680de14d382d",
+        "file": "sante-fr-cmp-adultes-sainte-menehould-51g02-2026.html",
+    },
 }
 
 
