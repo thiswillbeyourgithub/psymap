@@ -415,6 +415,8 @@ being reviewed. Each one is parsed by its own module:
 - "esmpi-enfants-adolescents": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chu-tours-sectorisation-saint-pierre-des-corps": transcribed_cmps.py (Indre-et-Loire, web page).
 - "ch-estran-psmea": transcribed_cmps.py (Manche, a leaflet, keep_finess).
+- "ghrmsa-psychiatrie-adulte-extra": transcribed_cmps.py (Haut-Rhin, web page, keep_finess).
+- "ghrmsa-cmp-enfants-3-11": transcribed_cmps.py (Haut-Rhin, web page, keep_finess).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -10009,6 +10011,32 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "ce3b98467df233404044802f9351d6f096baeb6860a97224192a5b96afa16339",
         "file": "ch-estran-psmea-2026.pdf",
+        "keep_finess": True,
+    },
+    # GHRMSA service page « Psychiatrie adulte - Prise en charge extra hospitalière »
+    # (December 2026). The Saint-Louis CMP/CATTP moved to 8 rue Saint-Damien (hospital site),
+    # the page says it serves sector 6 (68G06, also the ANAP sector of Saint-Louis). The Sierentz
+    # CATTP hosts CMP consultations, sector from the ANAP commune (68G07). FINESS units kept.
+    # The child CMP/CATTP 3-11 of the Hasenrain hospital page goes to 68I03, the ANAP child
+    # sector of the CH de Mulhouse (68I02 is the CH de Rouffach). Wayback capture pending (archive_pending).
+    "ghrmsa-psychiatrie-adulte-extra": {
+        "name": "Page « Psychiatrie adulte, prise en charge extra hospitalière », GHR Mulhouse Sud Alsace, décembre 2026",
+        "title": "GHRMSA, psychiatrie adulte extra hospitalière",
+        "edition": "décembre 2026",
+        "url": "https://www.ghrmsa.fr/fonctionnel/annuaire-des-services/detail-des-services-483.html?tx_stratishospital_services%5Bservice%5D=126&tx_stratishospital_services%5Baction%5D=show&tx_stratishospital_services%5Bcontroller%5D=Service&cHash=f3699c8948911b1e375397d1f45bf172",
+        "archive_pending": True,
+        "sha256": "8fc4fb02e8a7e16103733860c3d8920bef7105e539857a45c756a1a09469e1e8",
+        "file": "ghrmsa-psychiatrie-adulte-extra-2026.html",
+        "keep_finess": True,
+    },
+    "ghrmsa-cmp-enfants-3-11": {
+        "name": "Page « CMP - CATTP 3/11 ans », GHR Mulhouse Sud Alsace, décembre 2026",
+        "title": "GHRMSA, CMP-CATTP enfants 3/11 ans",
+        "edition": "décembre 2026",
+        "url": "https://www.ghrmsa.fr/fonctionnel/annuaire-des-services/detail-des-services-483.html?tx_stratishospital_services%5Bservice%5D=168&tx_stratishospital_services%5Baction%5D=show&tx_stratishospital_services%5Bcontroller%5D=Service&cHash=ae5db618c1f684a1b3e37f899c90c27a",
+        "archive_pending": True,
+        "sha256": "8d9507920e4f0f1e9c706bc207ede7cad460f9c6033a6d3c78d12e16c68158a7",
+        "file": "ghrmsa-cmp-enfants-3-11-2026.html",
         "keep_finess": True,
     },
 }

@@ -1506,3 +1506,6 @@ ch-estran-psmea,1,50I03,CMP enfants de Granville,12 boulevard d’Hauteserve,02 
 ch-estran-psmea,1,50I03,CMP enfants de Saint-Hilaire-du-Harcouët,Place de Bretagne,02 33 49 42 26,"À Saint-Hilaire-du-Harcouët. Secteur ANAP de la commune, la plaquette ne donne pas de code."
 ch-estran-psmea,1,50I03,CMP enfants de Pontorson,62 rue de Caugé,02 33 60 20 30,"À Pontorson. Secteur ANAP de la commune, la plaquette ne donne pas de code."
 ch-estran-psmea,1,50I03,CMP enfants annexe de Saint-James,Hôpital de Saint James,02 33 60 20 30,"À Saint-James. Secteur ANAP de la commune, la plaquette ne donne pas de code."
+ghrmsa-psychiatrie-adulte-extra,0,68G06,CMP et CATTP de l'Espace Existe (Saint-Louis),8 rue Saint-Damien - Bât. C - 68300 Saint-Louis,03 89 64 74 93,"La page rattache le CATTP au CMP et le dit du secteur 6."
+ghrmsa-psychiatrie-adulte-extra,0,68G07,CATTP et consultations CMP de Sierentz,35 rue Rogg-Haas 68510 Sierentz,03 89 26 61 33,"Secteur ANAP de la commune, la page ne donne pas de code."
+ghrmsa-cmp-enfants-3-11,0,68I03,CMP et CATTP enfants 3-11 ans du Hasenrain (Mulhouse),87 avenue d’Altkirch Hôpital du Hasenrain (Mulhouse),03 89 64 75 36,"Secteur infanto-juvénile du GHRMSA (CH de Mulhouse) selon l'ANAP, la page ne donne pas de code."
