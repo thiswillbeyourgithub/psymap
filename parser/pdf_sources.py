@@ -158,6 +158,7 @@ being reviewed. Each one is parsed by its own module:
 - "arhm-sjd-centre-medico-psychologique-5": transcribed_cmps.py (Rhône, web page).
 - "sante-mentale-ain-nous-orienter": transcribed_cmps.py (Ain, web page, keep_finess).
 - "chsm-privas-ou-consulter": transcribed_cmps.py (Ardèche, web page).
+- "chsm-privas-cmp-enfants-montelimar": transcribed_cmps.py (Drôme, PDF, keep_finess).
 - "ch-camille-claudel-cmp-adultes": transcribed_cmps.py (Charente, web page).
 - "ch-camille-claudel-cmp-enfants": transcribed_cmps.py (Charente, web page).
 - "ch-sarlat-cmp": transcribed_cmps.py (Dordogne, web page, keep_finess).
@@ -5000,6 +5001,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "83267d6324d6481a2d5468b01aac78c6840cc179e9db6068ec173c4b65fad216",
         "file": "chsm-privas-ou-consulter-2026.html",
+    },
+    # Drôme, CHSM Sainte-Marie de Privas : plaquette du CMP et de l'hôpital de jour pour
+    # enfants de Montélimar (« intersecteur de pédopsychiatrie Sud », sans code). Montélimar
+    # est entière en 26I03 sur l'ANAP ; les autres CMP FINESS du secteur restent (keep_finess). PDF.
+    "chsm-privas-cmp-enfants-montelimar": {
+        "name": "CHSM Sainte-Marie de Privas",
+        "title": "Centre médico-psychologique et hôpital de jour pour enfants et adolescents, Montélimar",
+        "edition": "juin 2024",
+        "url": "https://www.chsmprivas.ahsm.fr/app/uploads/sites/7/2024/06/CMPHDJIJMONTELIMAR.pub_.pdf",
+        "archive_pending": True,
+        "sha256": "f78bc46f190b83a947fb61dccebcc72c2a3f254e756a78a5976fe8f222de3027",
+        "file": "chsm-privas-cmp-enfants-montelimar-2024.pdf",
+        "keep_finess": True,
     },
     # Charente, CH Camille Claudel. Ses pages listent les CMP adultes et enfants sans code ;
     # ses six secteurs internes (Cognac, Angoulême, Soyaux, Barbezieux, La Rochefoucauld,
