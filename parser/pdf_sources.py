@@ -10482,6 +10482,61 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-enfants-miramont-47i02-2026.html",
         "keep_finess": True,
     },
+    # Santé.fr (ROR) pages of CMPs in the Cher (Aubigny-sur-Nère, Orval), the Indre
+    # (La Châtre) and the Indre-et-Loire (CHIC Amboise-Château-Renault child CMPs).
+    # The pages give no sector code: each is attached to the sector of its commune.
+    # The other FINESS units of the sector stay listed after it (keep_finess). First
+    # phone of each page (the CHIC switchboard for the two child CMPs).
+    "sante-fr-cmp-aubigny-18g02": {
+        "name": "Fiche « CMP adultes Aubigny-sur-Nère » (18G02), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes Aubigny-sur-Nère (18G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/aubigny-sur-nere/cmp-adultes-aubigny/cmp-aubigny",
+        "archive_pending": True,
+        "sha256": "a51d655754598a4f58199d637e17b6ee72408f13f410377eb355d03bb403129f",
+        "file": "sante-fr-cmp-aubigny-18g02-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-orval-18g05": {
+        "name": "Fiche « CMP adultes Orval » (18G05), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes Orval (18G05)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/orval/cmp-adultes-orval/cmp-orval",
+        "archive_pending": True,
+        "sha256": "6fb5b2252f185238b669185f8ccbbd739326198dac03db738c81c75f9f4c4499",
+        "file": "sante-fr-cmp-orval-18g05-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-la-chatre-36g03": {
+        "name": "Fiche « CMP adultes La Châtre » (36G03), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes La Châtre (36G03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/la-chatre/ch-chateauroux-site-de-la-chatre/cmp-la-chatre",
+        "archive_pending": True,
+        "sha256": "feac5c6eedd9e8dba6b3ca302e74a91efe061b12b0e0ae638d97dd9d4600e1ef",
+        "file": "sante-fr-cmp-la-chatre-36g03-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-infanto-juvenile-amboise-37i01": {
+        "name": "Fiche « CMP infanto-juvénile Amboise » (37I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP infanto-juvénile Amboise (37I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/amboise/chic-amboise-hopital-robert-debre/cmp-infanto-juvenile-amboise",
+        "archive_pending": True,
+        "sha256": "1e34269980f1a4161a0529d003ca6ca1cf55d9ee1a0b297b9abb2d6e1901479e",
+        "file": "sante-fr-cmp-infanto-juvenile-amboise-37i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-infanto-juvenile-chateau-renault-37i01": {
+        "name": "Fiche « CMP infanto-juvénile Château-Renault » (37I01), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP infanto-juvénile Château-Renault (37I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/chateau-renault/chic-chateau-renault-hop-dr-j-delaneau/cmp-infanto-juvenile-chateau-renault",
+        "archive_pending": True,
+        "sha256": "d6b3114ce30aa92c902e2918975219c58fce811e8f9ae3e7e06d13303a81b8fe",
+        "file": "sante-fr-cmp-infanto-juvenile-chateau-renault-37i01-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
