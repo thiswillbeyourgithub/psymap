@@ -11329,6 +11329,27 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmpea-sete-34i03-2026.html",
         "keep_finess": True,
     },
+    # Santé.fr (ROR) pages of CMPs listed by FINESS alone that give no phone: Sancerre (18G01) and Valençay (36G02); each takes the phone of the FINESS unit at its address (build_data.FINESS_PHONE_NOTE). Wayback captures pending.
+    "sante-fr-cmp-adultes-sancerre-18g01": {
+        "name": "Fiche « CMP adultes de Sancerre », Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes de Sancerre (18G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/sancerre/cmp-adultes-sancerre/cmp-sancerre",
+        "archive_pending": True,
+        "sha256": "4b6168bf3e1ea59c31cfee4ddebe49f23b83d8d02bb9a98a061aa9fa6a749785",
+        "file": "sante-fr-cmp-adultes-sancerre-18g01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-adultes-valencay-36g02": {
+        "name": "Fiche « CMP adultes de Valençay », Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes de Valençay (36G02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/valencay/cmp-adultes-valencay/cmp",
+        "archive_pending": True,
+        "sha256": "1c3785a88b1a8e91dedf72c8e06e03f255ad0f0875be600793d597d17e383229",
+        "file": "sante-fr-cmp-adultes-valencay-36g02-2026.html",
+        "keep_finess": True,
+    },
 }
 
 

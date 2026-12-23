@@ -14,6 +14,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
+from build_data import FINESS_PHONE_NOTE  # noqa: E402
 from finess_parser import norm  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
 from transcribed_cmps import page_text, read_transcribed_rows  # noqa: E402
@@ -50,7 +51,20 @@ def test_rows_are_on_their_page(key: str, page: int) -> None:
     rows = [c for k, c in ROWS if (k, c.page) == (key, page)]
     missing = [(c.code, what) for c in rows for what in [c.address, *c.phones] if f" {norm(what)} " not in text]
     assert not missing
-    assert all(c.phones for c in rows)
+    # Without a phone only when the FINESS unit at its address lends one
+    # (test_phoneless_rows_take_the_finess_phone).
+    assert all(c.phones for c in rows) or PDF_SOURCES[key].get("keep_finess")
+
+
+def test_phoneless_rows_take_the_finess_phone(france: dict) -> None:
+    """A row without a phone (a Santé.fr fiche that gives none, Sancerre
+    18G01) gets the phones of the FINESS unit at its address, and its note
+    says so: a CMP the app shows without any phone is useless."""
+    phoneless = [c for _, c in ROWS if not c.phones]
+    assert phoneless
+    for c in phoneless:
+        st = [s for s in france["sectors"][c.code]["st"] if (s["n"], s["a"]) == (c.name, c.address)]
+        assert st and all(s["p"] and FINESS_PHONE_NOTE in s["note"] for s in st), c
 
 
 def test_source_keys_are_unique() -> None:

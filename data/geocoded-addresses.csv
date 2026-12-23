@@ -452,6 +452,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 18,"38, rue de la Croix Blanche, 18600 Sancoins",46.82933,2.91797,0.96,housenumber,Rue de la Croix Blanche,18600,Sancoins,,18242
 18,"43, avenue de la Republique, 18200 Saint-Amand-Montrond",46.72953,2.50939,0.97,housenumber,Avenue de la République,18200,Saint-Amand-Montrond,,18197
 18,"5, avenue Gabriel Dordain, 18400 Saint-Florent-sur-Cher",46.99410,2.24894,0.93,street,Avenue Gabriel Dordain,18400,Saint-Florent-sur-Cher,,18207
+18,"7 Route d’Amigny, 18300 Sancerre",47.32864,2.82837,0.95,housenumber,Route d'Amigny,18300,Sancerre,,18241
 18,"7, route d Amigny, 18300 Sancerre",47.32864,2.82837,0.95,housenumber,Route d'Amigny,18300,Sancerre,,18241
 18,"7, rue du General Gustave Ferrie, 18000 Bourges",47.09237,2.39237,0.80,housenumber,Rue du Général Ferrié,18000,Bourges,,18033
 18,"77, rue Louis Mallet, 18000 Bourges",47.07987,2.38105,0.98,housenumber,Rue Louis Mallet,18000,Bourges,,18033
@@ -923,6 +924,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 36,"15, rue Spilimbergo, 36400 La Châtre",46.58195,1.98682,0.67,housenumber,Passage de Spilimbergo,36400,La Châtre,,36046
 36,"19, boulevard Chanzy, 36300 Le Blanc",46.63504,1.05834,0.96,housenumber,Boulevard Chanzy,36300,Le Blanc,,36018
 36,"19, boulevard de Chanzy, 36300 Le Blanc",46.63504,1.05834,0.88,housenumber,Boulevard Chanzy,36300,Le Blanc,,36018
+36,"2 Rue Jean Giraudoux, 36600 Valençay",47.16363,1.56198,0.95,housenumber,Rue Jean Giraudoux,36600,Valençay,,36228
 36,"2, rue Jean Giraudoux, 36600 Valençay",47.16363,1.56198,0.95,housenumber,Rue Jean Giraudoux,36600,Valençay,,36228
 36,"25, route des Hervaux, 36500 Buzançais",46.88678,1.41622,0.82,housenumber,Rue des Hervaux,36500,Buzançais,,36031
 36,"27 rue Marmouse, Issoudun",46.94901,1.99311,0.96,housenumber,Rue Marmouse,36100,Issoudun,,36088

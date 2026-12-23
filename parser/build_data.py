@@ -218,7 +218,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.365.0"
+__version__ = "0.366.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1410,6 +1410,11 @@ def add_cmps(
     return cmp_gaps(key=key, guides=guides, sectors=sectors, without=without, orphans=orphans)
 
 
+# Note of a CMP whose source gives no phone, given the one of the FINESS
+# unit at its address (append_structures).
+FINESS_PHONE_NOTE = "Téléphone du répertoire FINESS, la source n’en donnant pas."
+
+
 def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", first: bool = False) -> None:
     """
     Add CMPs to the structures a sector already has, matched with
@@ -1445,6 +1450,9 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
         rue de Grammont, the CH page 28 avenue Jean Jaurès, same phone),
         while the CMP ados at 55 rue Michel Ange, Saint-Nazaire, another
         phone, is not the CMP enfants at 57.
+        A source's CMP without a phone (a Santé.fr fiche that gives none)
+        takes the phones of the FINESS unit at its address, said in its
+        note (FINESS_PHONE_NOTE).
         The CMPs of one call are distinct structures: they only match the
         structures the sector had before it (the FINESS CMP Louis Becker and
         the perinatal CMP LAPS at 136 rue Louis Becker, Villeurbanne, both stay).
@@ -1460,6 +1468,10 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
     >>> append_structures(sectors, [Cmp(code="19G03", name="CMP Ussel", address="8, rue de Grammont, 19200 Ussel", phones=["05 55 72 46 00"], page=0)])
     >>> [s["n"] for s in sectors["19G03"]["st"]]
     ["CMP adultes d'Ussel"]
+    >>> sectors = {"18G01": {"st": [{"n": "CMP adultes", "a": "7 route d'Amigny, 18300 Sancerre", "p": []}]}}
+    >>> append_structures(sectors, [Cmp(code="18G01", name="CMP Sancerre", address="7, route d'Amigny, 18300 Sancerre", phones=["02 48 00 00 00"], page=0)])
+    >>> sectors["18G01"]["st"]
+    [{'n': 'CMP adultes', 'a': "7 route d'Amigny, 18300 Sancerre", 'p': ['02 48 00 00 00'], 'note': 'Téléphone du répertoire FINESS, la source n’en donnant pas.'}]
     >>> sectors = {"44I04": {"st": [{"n": "CMP enfants", "a": "57 rue Michel Ange 44606 Saint-Nazaire", "p": ["02 40 90 75 10"]}]}}
     >>> append_structures(sectors, [Cmp(code="44I04", name="CMP Ados", address="55, rue Michel Ange, 44606 Saint-Nazaire", phones=["02 40 22 05 90"], page=0)])
     >>> [s["n"] for s in sectors["44I04"]["st"]]
@@ -1514,6 +1526,11 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
             for s in same:
                 s["g"] = key
                 s["p"] = s["p"] + [p for p in cmp.phones if p not in s["p"]]
+        else:
+            for s in same:
+                if not s["p"] and cmp.phones:
+                    s["p"] = cmp.phones
+                    s["note"] = " ".join(filter(None, [s.get("note"), FINESS_PHONE_NOTE]))
 
 
 def record_source(record: dict) -> str:
