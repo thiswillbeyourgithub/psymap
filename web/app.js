@@ -15,7 +15,7 @@ import {
 } from "./search.js";
 import {
   esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel, UNIT_LABELS,
-  loadData, LOAD_ERROR, showError, webLink, initPage, adaptiveDebounce, SITE,
+  loadData, LOAD_ERROR, showError, sectorWebHtml, initPage, adaptiveDebounce, SITE,
   RECENT_KEY, pruneRecent, addRecent, debugMode, formatLogs,
   compareVersions, unseenVersions, takeSeenVersion, changelogHtml, storageGet, storageSet, inseeDept,
 } from "./common.js";
@@ -219,7 +219,7 @@ function sectorHtml(code, kind, alone = false) {
   return `<div class="sector">
     <div class="sh"><span class="kind">${title}</span> <b>${esc(code)}</b>${alone ? SOURCES_BTN : ""}</div>
     ${s.att ? `<div class="att">${esc(s.att)}</div>` : ""}
-    ${s.w ? `<div class="web">${webLink(s.w, "Site web du secteur")}</div>` : ""}
+    ${sectorWebHtml(s.w)}
     <ul class="st">${main.map(st).join("")}</ul>
     ${rest.length ? `<details><summary>${rest.length} autre(s) structure(s)</summary><ul class="st">${rest.map(st).join("")}</ul></details>` : ""}
     ${unitsHtml(code, kind, s)}

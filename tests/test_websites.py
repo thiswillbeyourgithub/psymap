@@ -33,7 +33,9 @@ def test_read_websites(tmp_path: Path) -> None:
         ("29G10,,ftp://a.fr/,\n", "not an http"),
         ("29G10,,javascript:alert(1),\n", "not an http"),
         ("29G10,CMP A,,\n", "needs a URL"),
-        ("29G10,,https://a.fr/,\n29G10,,https://b.fr/,\n", "listed twice"),
+        ("29G10,,https://a.fr/,\n29G10,,https://a.fr/,\n", "listed twice"),
+        ("29G10,CMP A,https://a.fr/,\n29G10,CMP A,https://b.fr/,\n", "listed twice"),
+        ("29G10,,https://a.fr/,\n29G10,,,\n", "empty sector row"),
     ],
 )
 def test_read_websites_refuses(tmp_path: Path, body: str, error: str) -> None:
@@ -70,6 +72,17 @@ def test_a_structure_url_beats_an_empty_sector_row() -> None:
     s = sectors()
     add_websites(s, [Website("29G10", "", "", ""), Website("29G10", "CMP B", "https://b.fr/", "")])
     assert website_counts(s) == {"found": 1, "none": 0, "unsearched": 2}
+
+
+def test_a_sector_of_several_etablissements_has_one_url_each(tmp_path: Path) -> None:
+    """11G05 (CH de Limoux or CH de Narbonne, depending on the commune):
+    one sector row per établissement, a list of URLs on the sector."""
+    rows = read_websites(write(tmp_path, "29G10,,https://a.fr/,\n29G10,,https://b.fr/,\n29G10,,https://c.fr/,\n29G11,,https://d.fr/,\n"))
+    s = sectors()
+    assert add_websites(s, rows) == []
+    assert s["29G10"]["w"] == ["https://a.fr/", "https://b.fr/", "https://c.fr/"]
+    assert s["29G11"]["w"] == "https://d.fr/"
+    assert website_counts(s) == {"found": 2, "none": 0, "unsearched": 1}
 
 
 def test_add_websites_reports_rows_matching_nothing() -> None:

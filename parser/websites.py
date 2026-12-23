@@ -10,6 +10,9 @@ One row per website, with the columns code, structure, url and note:
   ("st" key "n"), for the page of that structure only.
 - url: the live page (http or https). Empty on a sector row: its website
   was searched and none was found, which the app says.
+  A sector split between several établissements désignés (11G05: CH de
+  Limoux and CH de Narbonne, depending on the commune) has one sector row
+  per établissement, each with its URL.
 - note: where the URL was found or why there is none, for the maintainers
   only.
 
@@ -18,13 +21,15 @@ patient may open (its live URL), not a pinned copy, and it may be the page
 the CMPs were transcribed from.
 
 ``add_websites`` puts the URLs on the sector records: key "w" on the
-sector (an empty string for "searched, none found") and on each structure
-of that name. ``website_counts`` sums up the coverage the build logs, every
+sector (its URL, a list of URLs for a sector with several sector rows, an
+empty string for "searched, none found") and on each structure of that
+name. ``website_counts`` sums up the coverage the build logs, every
 sector having to end up either found or searched.
 """
 
 from __future__ import annotations
 
+import collections
 import csv
 from dataclasses import dataclass
 from pathlib import Path
@@ -60,8 +65,9 @@ def read_websites(path: Path = WEBSITES_FILE) -> list[Website]:
     ------
     ValueError
         On a URL that is not http(s), an empty URL on a structure row (a
-        structure without website just has no row), or a (code, structure)
-        listed twice.
+        structure without website just has no row), a structure listed
+        twice, a sector URL listed twice, or an empty sector row next to
+        other sector rows of its code (searched without result, yet found).
     """
     with path.open(encoding="utf-8", newline="") as f:
         rows = [Website(r["code"], r["structure"], r["url"], r["note"]) for r in csv.DictReader(f)]
@@ -72,9 +78,15 @@ def read_websites(path: Path = WEBSITES_FILE) -> list[Website]:
             raise ValueError(f"{where}: not an http(s) URL: {r.url!r}")
         if not r.url and r.structure:
             raise ValueError(f"{where}: a structure row needs a URL")
-        if (r.code, r.structure) in seen:
+        # A sector row is told apart by its URL, a structure row by its name.
+        key = (r.code, r.structure or r.url)
+        if key in seen:
             raise ValueError(f"{where}: listed twice")
-        seen.add((r.code, r.structure))
+        seen.add(key)
+    sector_rows = collections.Counter(r.code for r in rows if not r.structure)
+    for r in rows:
+        if not r.structure and not r.url and sector_rows[r.code] > 1:
+            raise ValueError(f"{path.name}: {r.code}: an empty sector row next to other sector rows")
     return rows
 
 
@@ -103,7 +115,10 @@ def add_websites(sectors: dict[str, dict], rows: list[Website]) -> list[str]:
         if sector is None:
             errors.append(f"{r.code}: no such sector")
         elif not r.structure:
-            sector["w"] = r.url
+            # The second sector row of a code (one per établissement) turns
+            # its URL into a list (read_websites: never next to an empty row).
+            w = sector.get("w")
+            sector["w"] = [*([w] if isinstance(w, str) else w), r.url] if w else r.url
         else:
             hits = [x for x in sector["st"] if x["n"] == r.structure]
             if not hits:

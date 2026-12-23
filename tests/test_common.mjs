@@ -7,7 +7,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import {
-  esc, structure, extrasHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, showError, LOAD_ERROR, parseConfigVersion, isNewDeploy, watchForUpdates, UPDATE_CHECK_MS, debugMode, formatLogs, REDACTED, adaptiveDebounce,
+  esc, structure, extrasHtml, sectorWebHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, showError, LOAD_ERROR, parseConfigVersion, isNewDeploy, watchForUpdates, UPDATE_CHECK_MS, debugMode, formatLogs, REDACTED, adaptiveDebounce,
   holder, unitCode, sectorKind, unitKinds, unitLabel, src, sourceLink, placeIssues, issuesHtml, issueText, tierBadge, tierHtml, mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
   parseVersion, compareVersions, unseenVersions, takeSeenVersion, changelogHtml, CHANGELOG_SEEN_KEY, storageGet, storageSet, inseeDept,
 } from "../web/common.js";
@@ -87,6 +87,16 @@ test("extrasHtml: the website as an escaped link opening a new tab", () => {
   assert.equal(x.web, "https://e.fr/?a=1&b");
   assert.match(extrasHtml(x), /<span class="web"><a href="https:\/\/e.fr\/\?a=1&amp;b" target="_blank" rel="noopener">Site web<\/a><\/span>/);
   assert.equal(structure({ st: [{ n: "CMP", a: "", p: [] }] }, 0).web, "");
+});
+
+test("sectorWebHtml: one link, or one per établissement named after its site", () => {
+  assert.equal(sectorWebHtml(undefined), "");
+  assert.equal(sectorWebHtml(""), "");
+  assert.match(sectorWebHtml("https://a.fr/?x=1&y"), /^<div class="web"><a href="https:\/\/a.fr\/\?x=1&amp;y" [^>]*>Site web du secteur<\/a><\/div>$/);
+  const two = sectorWebHtml(["https://www.ch-limoux.fr/psy", "https://ch-narbonne.fr/"]);
+  assert.equal(two.match(/<div class="web">/g).length, 2);
+  assert.match(two, />Site web du secteur \(ch-limoux.fr\)</);
+  assert.match(two, />Site web du secteur \(ch-narbonne.fr\)</);
 });
 
 test("extrasHtml: the GHU Paris aliases come first, escaped", () => {

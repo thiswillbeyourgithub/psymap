@@ -781,6 +781,21 @@ export function structure(sector, i) {
 export const webLink = (url, text) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 
 /**
+ * Website links of a sector (its "w": one URL, or one per établissement
+ * désigné for a sector they share, data/websites.csv), each named after its
+ * site when there are several.
+ * @param {string|string[]|undefined} w
+ * @returns {string} HTML, "" without URL
+ * @example sectorWebHtml(["https://www.ch-limoux.fr/psy", "https://ch-narbonne.fr/"])
+ *   // '<div class="web"><a ...>Site web du secteur (ch-limoux.fr)</a></div><div class="web"><a ...>Site web du secteur (ch-narbonne.fr)</a></div>'
+ */
+export function sectorWebHtml(w) {
+  const urls = [].concat(w || []);
+  const text = (u) => (urls.length > 1 ? `Site web du secteur (${new URL(u).hostname.replace(/^www\./, "")})` : "Site web du secteur");
+  return urls.map((u) => `<div class="web">${webLink(u, text(u))}</div>`).join("");
+}
+
+/**
  * Other names, fax numbers, emails, note and website of a structure (see
  * `structure`), as HTML paragraphs shared by the search cards and the print
  * page. Fax numbers are plain text: a tel: link would make a phone call a
