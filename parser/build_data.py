@@ -218,7 +218,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.351.0"
+__version__ = "0.352.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -251,7 +251,7 @@ from finess_parser import FINESS_SOURCE, read_finess, same_structure  # noqa: E4
 from finess_parser import attach as attach_finess  # noqa: E402
 from transcribed_cmps import read_transcribed_cmps  # noqa: E402
 from websites import add_websites, read_websites, website_counts  # noqa: E402
-from geocode import accept, add_positions, geocode, read_positions, structure_records, write_positions  # noqa: E402
+from geocode import accept, add_positions, geocode, geocoded_addresses, read_positions, read_towns, write_positions  # noqa: E402
 from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps, finess_unlisted  # noqa: E402
@@ -994,7 +994,7 @@ def fetch_geocode(everything: bool) -> None:
     if FRANCE_FILE.exists():
         data = merge_data(data, read_data(FRANCE_FILE))
     known = read_positions()
-    wanted = {(d, s["a"]) for d, s in structure_records(data) if s.get("a")}
+    wanted = {key for key, _ in geocoded_addresses(data, read_towns())}
     # Addresses no longer printed are dropped, so the extract follows the data.
     known = {k: p for k, p in known.items() if k in wanted}
     todo = sorted(k for k in wanted if everything or k not in known)
@@ -1773,7 +1773,8 @@ def build() -> None:
     logger.info(f"websites: {website_counts(sectors)} sectors")
 
     # GPS positions of the structures, from the geocoded addresses (geocode.py).
-    placed = add_positions({"sectors": sectors, "units": units}, read_positions())
+    # read_towns reads the communes that load_communes just saved.
+    placed = add_positions({"sectors": sectors, "units": units}, read_positions(), read_towns())
     logger.info(f"positions of the structures with an address: {placed}")
     if placed["missing"]:
         logger.warning(f"{placed['missing']} addresses missing from {GEOCODE_FILE.name}: run fetch-geocode, then build")

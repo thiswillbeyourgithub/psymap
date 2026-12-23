@@ -4,7 +4,9 @@ address, with the geocoder of the Base Adresse Nationale (BAN).
 
 The build stays offline and reproducible: the geocoder answers live in a
 versioned extract, paths.GEOCODE_FILE, one row per (department, address)
-as printed in the data file:
+as printed in the data file, or followed by the commune named by the
+structure when it prints no town (`located_address`: "mairie 339 rue
+Broustra, Sore" for the "CMP de Sore"):
 
     d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
     94,"1, allée Mozart, 94470 Boissy Saint Léger",48.75435,2.50444,0.96,housenumber,Allee Mozart,94470,Boissy-Saint-Léger,,94004
@@ -57,6 +59,7 @@ from __future__ import annotations
 import csv
 import difflib
 import io
+import json
 import re
 import unicodedata
 import urllib.request
@@ -65,7 +68,7 @@ from dataclasses import astuple, dataclass, fields
 from pathlib import Path
 from typing import Iterable
 
-from paths import GEOCODE_FILE
+from paths import COMMUNES_FILE, GEOCODE_FILE
 
 GEOCODE_URL = "https://data.geopf.fr/geocodage/search/csv"
 GEOCODE_BATCH = 1000
@@ -363,6 +366,95 @@ def accept(p: Position) -> bool:
     return same_town(p.a, p) and same_street(p.a, p.street)
 
 
+def read_towns(path: Path = COMMUNES_FILE) -> dict[str, list[str]]:
+    """
+    Names of the communes of each department, from the local copy of the
+    official list (build_data.load_communes keeps it fresh).
+    """
+    return {d: [c["nom"] for c in communes] for d, communes in json.loads(path.read_text(encoding="utf-8")).items()}
+
+
+def town_hint(texts: Iterable[str], towns: Iterable[str]) -> str:
+    """
+    The one commune named by the first text that names exactly one (a
+    shorter name inside a longer one, "Saint-André" in "Saint-André-de-Cubzac",
+    does not count; nor do names of less than 4 letters).
+
+    Examples
+    --------
+    >>> towns = ["Lourdes", "Lannemezan", "Bagnères-de-Bigorre", "Bourg", "Bourg-de-Bigorre", "Ger"]
+    >>> town_hint(["CMP Sweet Home, Lourdes", "CMP Sweet Home, Lourdes (Hôpitaux de Lannemezan)"], towns)
+    'Lourdes'
+    >>> town_hint(["CMP Gambetta, Bagnères-de-Bigorre", "Pour Bourg-de-Bigorre et Lannemezan"], towns)
+    'Bagnères-de-Bigorre'
+    >>> town_hint(["CMP Les Tilleuls", "Pour Bourg-de-Bigorre et Lannemezan", "À Lourdes"], towns)
+    'Lourdes'
+    >>> town_hint(["CMP de Ger"], towns)
+    ''
+    """
+    names = [(tuple(words(t)), t) for t in towns if len(compact(t)) >= 4]
+    for text in texts:
+        w = tuple(words(text))
+        spans = [
+            (i, i + len(n), t) for n, t in names for i in range(len(w) - len(n) + 1) if w[i : i + len(n)] == n
+        ]
+        # Keep a match only if no longer one covers it.
+        found = {t for i, j, t in spans if not any(a <= i and j <= b and b - a > j - i for a, b, _ in spans)}
+        if len(found) == 1:
+            return found.pop()
+    return ""
+
+
+def located_address(s: dict, towns: Iterable[str]) -> str:
+    """
+    Address of a structure as sent to the geocoder: with the commune named
+    by its name, or by an "À ..." of its note, when it prints a street but
+    no town ("CMP de Sore", "mairie 339 rue Broustra"); otherwise the
+    geocoder places the street in any town of France. A bare place
+    ("Beaupréau", "Mairie") gets no hint: "Beaupréau, Cholet" would be
+    placed on the avenue de Beaupréau of Cholet.
+
+    Examples
+    --------
+    >>> located_address({"n": "CMP de Sore", "a": "mairie 339 rue Broustra"}, ["Sore", "Pissos"])
+    'mairie 339 rue Broustra, Sore'
+    >>> located_address({"n": "CMP de Sore", "a": "339 rue Broustra, 40430 Sore"}, ["Sore"])
+    '339 rue Broustra, 40430 Sore'
+    >>> located_address({"n": "CMP", "a": "200 avenue de la Gare", "note": "Au Bourg-d'Oisans (38520) ; "
+    ...                  "la page imprime 38250, celui de Villard-de-Lans."}, ["Le Bourg-d'Oisans", "Villard-de-Lans"])
+    "200 avenue de la Gare, Le Bourg-d'Oisans"
+    >>> located_address({"n": "CATTP", "a": "1881 avenue du Père Soulas", "note": "Son CMP est à Mèze."}, ["Mèze"])
+    '1881 avenue du Père Soulas'
+    >>> located_address({"n": "CSMP de Beaupréau (CH de Cholet)", "a": "Beaupréau"}, ["Cholet"])
+    'Beaupréau'
+    >>> located_address({"n": "CSM de Dax", "a": "1 rue labadie - Dax", "note": "Antenne à Soustons."},
+    ...                 ["Dax", "Soustons"])
+    '1 rue labadie - Dax'
+    """
+    a = s["a"]
+    if any(printed_town(a)) or not (re.search(r"\d", a) or set(words(a)) & GENERIC):
+        return a
+    printed = tuple(words(a))
+    if any(_contains(printed, tuple(words(t))) for t in towns):
+        return a
+    # "À Mayenne (53100)", "Au Bourg-d'Oisans", opening a sentence of the
+    # note: where the structure is, not the other towns the note names
+    # ("son CMP du Clos du Moulin est à Mèze").
+    places = [
+        {"Au": "le ", "Aux": "les "}.get(article, "") + place
+        for article, place in re.findall(r"(?:^|[.;]\s+)(À|Au|Aux)\s+([^;,.()]+)", s.get("note") or "")
+    ]
+    # Name without its brackets first: "CPEA (Hennebont)" is a fallback,
+    # "CMP Sweet Home, Lourdes (Hôpitaux de Lannemezan)" is not ambiguous.
+    town = town_hint([re.sub(r"\(.*?\)", "", s["n"]), s["n"], *places], towns)
+    return f"{a}, {town}" if town else a
+
+
+def _contains(text: tuple[str, ...], part: tuple[str, ...]) -> bool:
+    """Whether a sequence of words is inside another."""
+    return any(text[i : i + len(part)] == part for i in range(len(text) - len(part) + 1)) if part else False
+
+
 def read_positions(path: Path = GEOCODE_FILE) -> dict[tuple[str, str], Position]:
     """
     Read the versioned extract.
@@ -495,7 +587,17 @@ def structure_records(data: dict) -> Iterable[tuple[str, dict]]:
             yield unit["d"], s
 
 
-def add_positions(data: dict, positions: dict[tuple[str, str], Position]) -> dict[str, int]:
+def geocoded_addresses(data: dict, towns: dict[str, list[str]]) -> Iterable[tuple[tuple[str, str], dict]]:
+    """
+    Yield ((department, located_address), structure) for every structure
+    of a data dict with an address: the keys of the extract.
+    """
+    for d, s in structure_records(data):
+        if s.get("a"):
+            yield (d, located_address(s, towns.get(d, []))), s
+
+
+def add_positions(data: dict, positions: dict[tuple[str, str], Position], towns: dict[str, list[str]]) -> dict[str, int]:
     """
     Give each structure with a known position its "ll" key, [lat, lon].
 
@@ -505,6 +607,8 @@ def add_positions(data: dict, positions: dict[tuple[str, str], Position]) -> dic
         Data dict with "sectors" and "units"; modified in place.
     positions : dict[tuple[str, str], Position]
         The extract (read_positions).
+    towns : dict[str, list[str]]
+        Communes of each department (read_towns), for `located_address`.
 
     Returns
     -------
@@ -514,10 +618,8 @@ def add_positions(data: dict, positions: dict[tuple[str, str], Position]) -> dic
         `fetch-geocode`).
     """
     counts = {"placed": 0, "refused": 0, "missing": 0}
-    for d, s in structure_records(data):
-        if not s.get("a"):
-            continue
-        p = positions.get((d, s["a"]))
+    for key, s in geocoded_addresses(data, towns):
+        p = positions.get(key)
         if p is None:
             counts["missing"] += 1
         elif not accept(p):

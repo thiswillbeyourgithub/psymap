@@ -13,7 +13,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
 import geocode  # noqa: E402
-from geocode import Position, accept, add_positions, read_positions, write_positions  # noqa: E402
+from geocode import Position, accept, add_positions, read_positions, read_towns, write_positions  # noqa: E402
 
 MOZART = Position(
     d="94", a="1, allée Mozart, 94470 Boissy Saint Léger", lat=48.75435, lon=2.50444, score=0.96,
@@ -78,17 +78,27 @@ def test_add_positions() -> None:
         "units": [{"d": "94", "st": [{"n": "HDJ", "a": MOZART.a}]}],
     }
     positions = {("94", MOZART.a): MOZART}
-    assert add_positions(data, positions) == {"placed": 2, "refused": 0, "missing": 1}
+    assert add_positions(data, positions, {}) == {"placed": 2, "refused": 0, "missing": 1}
     assert data["sectors"]["94G08"]["st"][0]["ll"] == [48.75435, 2.50444]
     assert "ll" not in data["sectors"]["94G08"]["st"][1]
+
+
+def test_add_positions_names_the_town_of_a_bare_street() -> None:
+    """An address without town is looked up with the commune of the CMP's
+    name, the key the extract keeps for it."""
+    sore = replace(MOZART, d="40", a="mairie 339 rue Broustra, Sore", city="Sore", postcode="40430",
+                   street="Rue Broustra", citycode="40304")
+    data = {"sectors": {"40G01": {"d": "40", "st": [{"n": "CMP de Sore", "a": "mairie 339 rue Broustra"}]}}, "units": []}
+    assert add_positions(data, {("40", sore.a): sore}, {"40": ["Sore", "Pissos"]})["placed"] == 1
 
 
 def test_extract_covers_the_data(data: dict, france: dict) -> None:
     """Every address of the built data is in the extract (else run
     `build_data.py fetch-geocode`), and almost all of them are placed."""
     counts = {"placed": 0, "refused": 0, "missing": 0}
+    towns = read_towns()
     for d in (data, france):
-        for k, v in add_positions(d, read_positions()).items():
+        for k, v in add_positions(d, read_positions(), towns).items():
             counts[k] += v
     assert counts["missing"] == 0
     assert counts["placed"] > 0.9 * sum(counts.values())
