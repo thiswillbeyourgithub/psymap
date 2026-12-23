@@ -498,6 +498,15 @@ def test_sante_fr_fiches_date_the_2018_guide_sectors(data: dict) -> None:
         assert first["g"] in data["guides"] and sec["d"] == code[:2], code
 
 
+def test_sante_fr_fiche_confirms_the_paimpol_leaflet(france: dict) -> None:
+    """The appended Santé.fr fiche of 22G03 matches the CMP of the 2020 Bon
+    Sauveur leaflet, which stays single and cites it, while Saint-Quay keeps
+    its own leaflet."""
+    st = france["sectors"]["22G03"]["st"]
+    assert [(s["n"], s.get("g")) for s in st] == [("CMP de Paimpol", "sante-fr-ch-bon-sauveur-cmp-adultes-paimpol-22g03"),
+                                                 ("CMP de Saint-Quay-Portrieux", "bon-sauveur-cmp-saint-quay")]
+
+
 def test_replace_contacts_page_drops_old_guide_address(data: dict) -> None:
     """The psy-mondor contacts page (psy-mondor-contacts-2024, "replace") gives
     the 94G08 CMP at 1 allée Mozart with its phone, which the 2018 guide only

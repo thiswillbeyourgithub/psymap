@@ -10727,6 +10727,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-adultes-lucie-raymond-aubrac-94g09-2026.html",
         "first": True,
     },
+    # Santé.fr (ROR) fiche of the Paimpol site of 22G03: it confirms the CMP of the 2020 Fondation Bon Sauveur leaflet,
+    # which then cites it (its own sub-fiche, titled 22G03, gives the Bégard address). The Saint-Quay fiche is not
+    # used: titled 22G01 (Lannion) while the ANAP puts Saint-Quay-Portrieux in 22G03, and it would leave the Saint-Quay
+    # leaflet uncited. Wayback capture pending.
+    "sante-fr-ch-bon-sauveur-cmp-adultes-paimpol-22g03": {
+        "name": "Fiche « CH Bon Sauveur HJ CMP CATTG adultes Paimpol » (22G03, Paimpol), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CH Bon Sauveur HJ CMP CATTG adultes Paimpol (22G03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/paimpol/ch-bon-sauveur-hj-cmp-cattg-adultes-paimpol",
+        "archive_pending": True,
+        "sha256": "946a93fe8798f43918aeeb25da45ad2b04a6ff8c0e8e706ac92c45cc10ecd585",
+        "file": "sante-fr-ch-bon-sauveur-cmp-adultes-paimpol-22g03-2026.html",
+        "append": True,
+    },
 }
 
 
