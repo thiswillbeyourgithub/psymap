@@ -11000,8 +11000,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     # Paris, GHU Paris « Guide des structures » (janvier 2024, 44 pages), also the source of the search aliases
     # (ghu_parser.GHU_GUIDE is this entry). It lists the same CMPs as the 2021 Psycom guide, so its CMPs come first in
     # place of the guide's ones (a newer dated source for the same data). Left out: the sectors whose CMP has a Santé.fr
-    # fiche (75G18: the guide's 29 rue Saint-Didier phone 01 45 65 61 23 differs from the fiche's 01 47 55 63 48),
-    # and 75G27 (GHU and FINESS 3-5 rue Lespagnol, guide 35). The CMPs of 75G14-G16 keep the guide's site « CMP Centre
+    # fiche (75G18: the guide's 29 rue Saint-Didier phone 01 45 65 61 23 differs from the fiche's 01 47 55 63 48).
+    # 75G27: 3-5 rue Lespagnol like FINESS, where the 2021 guide says 35 (same phone). The CMPs of 75G14-G16 keep the guide's site « CMP Centre
     # Eugène Millon » (build_data.append_structures). The GHU website answers 403 to non-browser user agents
     # (fetch_pdf sends a Firefox one) and sometimes cuts the response short (http.client.IncompleteRead after ~4 MB out
     # of 4320720 bytes): retry, and compare the hash. Its only Wayback snapshot (20261214113241) is another, smaller file

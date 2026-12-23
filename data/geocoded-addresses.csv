@@ -2184,6 +2184,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"3-5 rue Lespagnol, 75020 Paris",48.85857,2.39251,0.90,housenumber,Rue Lespagnol,75020,Paris,,75120
 75,"3-5 rue Ridder, 75014 Paris",48.83123,2.31166,0.81,housenumber,Rue de Ridder,75014,Paris,,75114
 75,"3-5, rue Eugène Millon, 75015 Paris",48.83808,2.29362,0.92,housenumber,Rue Eugène Millon,75015,Paris,,75115
+75,"3-5, rue Lespagnol, 75020 Paris",48.85857,2.39251,0.90,housenumber,Rue Lespagnol,75020,Paris,,75120
 75,"30, rue Mogador, 75009 Paris",48.87568,2.33133,0.87,housenumber,Rue de Mogador,75009,Paris,,75109
 75,"30, rue Pascal, 75005 Paris",48.83734,2.34900,0.97,housenumber,Rue Pascal,75005,Paris,,75105
 75,"31, rue de Liège, 75008 Paris",48.87939,2.32599,0.97,housenumber,Rue de Liège,75008,Paris,,75108
@@ -2198,7 +2199,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"33, rue Lafayette, 75009 Paris",48.87434,2.33769,0.88,housenumber,Rue la Fayette,75009,Paris,,75109
 75,"34, rue Stephenson, 75018 Paris",48.88723,2.35646,0.98,housenumber,Rue Stephenson,75018,Paris,,75118
 75,"35, rue Compans, 75019 Paris",48.87776,2.39342,0.98,housenumber,Rue Compans,75019,Paris,,75119
-75,"35, rue Lespagnol, 75020 Paris",48.85839,2.39216,0.87,street,Rue Lespagnol,75020,Paris,,75120
 75,"35, rue des Cévennes, 75015 Paris",48.84336,2.27888,0.98,housenumber,Rue des Cévennes,75015,Paris,,75115
 75,"35, rue des Tourelles, 75020 Paris",48.87530,2.40679,0.98,housenumber,Rue des Tourelles,75020,Paris,,75120
 75,"35, rue du Plateau, 75019 Paris",48.87821,2.38250,0.98,housenumber,Rue du Plateau,75019,Paris,,75119
