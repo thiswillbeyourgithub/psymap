@@ -432,6 +432,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-gers-carte": transcribed_cmps.py (Gers).
 - "eps-roger-prevot-cmp-*": transcribed_cmps.py (Hauts-de-Seine, web pages, first).
 - "ghu-paris-guide-2024": transcribed_cmps.py (Paris, PDF, first) and ghu_parser.py (search aliases).
+- "imm-psychiatrie-75i02": transcribed_cmps.py (Paris, web page, first).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11015,6 +11016,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "0f9aed27a0e221f6ec2b2a4da7ea9f9392029f0360909f680de2478a5d19c0b8",
         "file": "Guide des structures GHU_2024.pdf",
+        "first": True,
+    },
+    # Paris 75I02: psychiatry page of the Institut Mutualiste Montsouris (modified 2026-02-27, JSON-LD dateModified), the
+    # CMP de la Harpe of the 5e and 6e arrondissements (the sector the IMM is designated for), in place of the 2021
+    # Psycom guide's copy. Local copy: the Wayback capture.
+    "imm-psychiatrie-75i02": {
+        "name": "Page « Psychiatrie » de l'Institut Mutualiste Montsouris, mise à jour du 27 février 2026",
+        "title": "Institut Mutualiste Montsouris, psychiatrie",
+        "edition": "27 février 2026",
+        "url": "https://imm.fr/nos-specialites/psychiatrie/",
+        "archive": "https://web.archive.org/web/20260711084907id_/https://imm.fr/nos-specialites/psychiatrie/",
+        "pinned": "archive",
+        "sha256": "7f629fbdfc771f3bbc7eae0f4b8fe9778e6b8a1c3f799656374c3f5b4b67d2af",
+        "file": "imm-psychiatrie-2026.html",
         "first": True,
     },
 }
