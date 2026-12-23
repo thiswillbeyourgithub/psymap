@@ -433,6 +433,7 @@ being reviewed. Each one is parsed by its own module:
 - "eps-roger-prevot-cmp-*": transcribed_cmps.py (Hauts-de-Seine, web pages, first).
 - "ghu-paris-guide-2024": transcribed_cmps.py (Paris, PDF, first) and ghu_parser.py (search aliases).
 - "imm-psychiatrie-75i02": transcribed_cmps.py (Paris, web page, first).
+- "asm13-cmp-paumelle-75g12": transcribed_cmps.py (Paris, web page, first).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11030,6 +11031,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "7f629fbdfc771f3bbc7eae0f4b8fe9778e6b8a1c3f799656374c3f5b4b67d2af",
         "file": "imm-psychiatrie-2026.html",
+        "first": True,
+    },
+    # Paris 75G12: page of the Centre Philippe Paumelle on the ASM 13 site (undated, consulted December 2026), « le Centre
+    # Médico Psychologique du 13e arrondissement », in place of the 2021 Psycom guide's copy. The site answers 403 to
+    # curl's default user agent (a Firefox one works). The Alfred Binet page (75I05) gives neither address nor
+    # switchboard phone, not used.
+    "asm13-cmp-paumelle-75g12": {
+        "name": "Page « Le Centre Philippe Paumelle : CMP pour adultes », site de l'ASM 13, consultée en décembre 2026",
+        "title": "ASM 13, Centre Philippe Paumelle",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.asm13.org/fr/le-centre-philippe-paumelle-cmp-pour-adultes",
+        "archive_pending": True,
+        "sha256": "52d5371666b9a29877c8872ac26661932b0e7b3d1be64d82fad1b4540d107ec2",
+        "file": "asm13-cmp-paumelle-2026.html",
         "first": True,
     },
 }
