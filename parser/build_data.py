@@ -216,7 +216,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.325.0"
+__version__ = "0.326.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1688,13 +1688,15 @@ def build() -> None:
     # A document marked "append" (pdf_sources.py) completes the structures
     # of an older source instead: the sector keeps citing that one. One
     # marked "first" puts its CMP ahead of the older copy in a Psycom guide
-    # sector (the 92 and 94 guides of 2018).
+    # sector (the 92 and 94 guides of 2018). One marked "replace" is the
+    # sector's source even in Île-de-France: the sector pages of the GHT Psy
+    # Sud Paris (2025-2026) supersede the 2018 guides and Santé.fr fiches.
     for key, cmps in read_transcribed_cmps().items():
         if PDF_SOURCES[key].get("first"):
             guides[key] = guide_entry(key)
             append_structures(sectors, [c for c in cmps if c.code in sectors and c.code not in france_codes], key, first=True)
             continue
-        listed = {c.code for c in cmps} & france_codes
+        listed = {c.code for c in cmps} & (set(sectors) if PDF_SOURCES[key].get("replace") else france_codes)
         if PDF_SOURCES[key].get("append"):
             guides[key] = guide_entry(key)
             append_structures(sectors, [c for c in cmps if c.code in listed], key)

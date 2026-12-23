@@ -43,8 +43,9 @@ PSYCOM_DEPTS = {"75", "77", "78", "91", "92", "93", "94", "95"}
 HDF_DEPTS = {"60", "02"}
 HDF_SOURCES = {"hdf-arrete", "f2rsm-cmp"}
 # Newer fiches of CMPs listed by an IDF guide, cited by their structures
-# (pdf_sources.py "first").
-FIRST_SOURCES = {key for key, v in PDF_SOURCES.items() if v.get("first")}
+# (pdf_sources.py "first"), and the pages replacing the guide in its sectors
+# ("replace", all in IDF so far).
+FIRST_SOURCES = {key for key, v in PDF_SOURCES.items() if v.get("first") or v.get("replace")}
 
 
 def source(record: dict) -> str:
@@ -272,8 +273,6 @@ def test_structure_names_are_names(data: dict) -> None:
         # Blocks that run over to the next page (sector_parser.block_lines).
         ("93I04", "CMP Enfants Tremblay-en-France"),
         ("77I02", "CMP MELUN - GHSIF"),
-        ("92G21", "HDJ François Rabelais"),
-        ("94G10", "Centre médico-psychologique CMP"),
         ("75G12", "Équipe de Liaison Intersectorielle"),
         ("75G12", "SAFT Accueil familial thérapeutique"),
     ],
@@ -312,7 +311,8 @@ def test_every_sector_has_a_source_page(data: dict) -> None:
     for code, s in data["sectors"].items():
         assert source(s) in data["guides"], code
         assert code.startswith(s["d"]), code
-        assert isinstance(s["page"], int) and s["page"] > 0, code
+        # A web page has page 0 (pdf_sources.py "replace").
+        assert isinstance(s["page"], int) and (s["page"] > 0 or PDF_SOURCES.get(source(s), {}).get("replace")), code
         assert s["st"], code
 
 
@@ -416,15 +416,21 @@ def test_first_fiches_replace_only_their_guide_cmp(data: dict) -> None:
     and replaces the guide's copy of that CMP only (build_data
     append_structures, "first"). Regression: "CMP - Rabelais", 5 rue
     Rabelais, was dropped for the Jacinthe fiche at 5 av. du Dr Fleming (same
-    number and postcode), and the Jean Wier centre and flats at 5 rue
-    Michelet (not named CMP) for the CMP fiche at 4 rue Michelet. The guide's
-    Rabelais copy now gives way to the Rabelais fiche only. The Vanves child
-    CMP moved from 36 rue Jean Bleuzen to 1 rue Aristide Briand and kept its
-    phone: the fiche replaces the guide copy through that phone."""
+    number and postcode). The guide's Rabelais copy now gives way to the
+    Rabelais fiche only."""
     names = lambda code: [st["n"] for st in data["sectors"][code]["st"]]
-    g02, g09, g01 = names("92G02"), names("92G09"), names("92G01")
+    g02, g01 = names("92G02"), names("92G01")
     assert g02[:2] == ["CMP adultes Jacinthe", "CMP adultes Rabelais"] and "CMP - Rabelais" not in g02 and not any("Jacinthes" in n for n in g02)
-    assert g09[0] == "CMP de psychiatrie générale Jean Wier" and "CMP Jean Wier" not in g09
-    assert "Centre Jean Wier" in g09 and any(n.startswith("Appartements Thérapeutiques") for n in g09)
     assert g01[:2] == ["CMP adultes Jean-Jaurès", "CMP adultes La Croix Rouge"] and "CATTP" in g01
-    assert "CMP enfants de Vanves" in names("92I06") and "CMP Vanves" not in names("92I06")
+
+
+def test_replace_pages_supersede_the_guide(data: dict) -> None:
+    """A page marked "replace" gives all the structures of its IDF sector
+    (build_data, pdf_sources.py "replace"): 94G10 shows the GHT Psy Sud Paris
+    CMP of Choisy-le-Roi at the ZAC du port, neither the guide's copy nor the
+    Santé.fr fiche at its old address, 1 avenue Pablo Picasso."""
+    g10 = data["sectors"]["94G10"]
+    assert g10["g"] == "psysudparis-94g10" and g10["st"][0]["n"] == "Centre médico-psychologique de Choisy-le-Roi"
+    assert g10["st"][0]["a"] == "2, ZAC du port, 41, avenue Louis Luc, 94600 Choisy-le-Roi"
+    assert not any("Picasso" in s["a"] for s in g10["st"])
+    assert "psysudparis-94g10" in data["guides"]

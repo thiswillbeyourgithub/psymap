@@ -59,8 +59,9 @@ MARCHANT_SECTORS = {f"31G0{n}" for n in range(1, 9)}
 CMP_SOURCES = {"f2rsm-cmp": CMP_ONLY_DEPTS, "ghr-cmp": {"35"}, "chgm-cmp": {"31"}}
 # The documents of transcribed_cmps.py with the departments of their sectors,
 # e.g. {"epsan-secteurs": {"67"}}. A web page is cited as a whole (page 0).
-# Not the "first" ones, which complete the IDF guides (web/data.jsonl).
-TRANSCRIBED = {key: cmps for key, cmps in read_transcribed_cmps().items() if not PDF_SOURCES[key].get("first")}
+# Not the "first" ones, which complete the IDF guides (web/data.jsonl), nor
+# the "replace" ones of IDF sectors (the GHT Psy Sud Paris pages).
+TRANSCRIBED = {key: cmps for key, cmps in read_transcribed_cmps().items() if not PDF_SOURCES[key].get("first") and not PDF_SOURCES[key].get("replace")}
 TRANSCRIBED_SOURCES = {key: {sector_dept(c.code) for c in cmps} for key, cmps in TRANSCRIBED.items()}
 # The pages of the CMPs grouped under another page (Cmp.source), cited by
 # their structure only, e.g. "sante-fr-cmp-adulte-anduze-30g07".
