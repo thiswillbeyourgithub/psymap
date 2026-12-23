@@ -1810,6 +1810,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 68,"51 rue Théodore Deck, 68500 Guebwiller",47.90336,7.21360,0.97,housenumber,Rue Théodore Deck,68500,Guebwiller,,68112
 68,"6, rue de Bruxelles, 68260 Kingersheim",47.79044,7.34079,0.96,housenumber,Rue de Bruxelles,68260,Kingersheim,,68166
 68,"6-7, quai d'Isly, 68100 Mulhouse",47.74162,7.33924,0.91,housenumber,Quai d'Isly,68100,Mulhouse,,68224
+68,"7 place du capitaine Dreyfus, 68000 Colmar cedex",48.07548,7.34363,0.97,housenumber,Place du Capitaine Dreyfus,68000,Colmar,,68066
 68,8 rue Saint-Damien - Bât. C - 68300 Saint-Louis,47.58259,7.55159,0.82,housenumber,Rue Saint Damien,68300,Saint-Louis,,68297
 68,87 avenue d’Altkirch Hôpital du Hasenrain (Mulhouse),47.73585,7.33207,0.59,housenumber,Avenue d'Altkirch,68100,Mulhouse,,68224
 68,"Hôpital Loewel, 6 rue du moulin, 68140 Munster",48.04346,7.13139,0.95,housenumber,Rue du Moulin,68140,Munster,,68226

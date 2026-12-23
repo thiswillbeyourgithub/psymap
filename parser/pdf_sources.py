@@ -435,6 +435,7 @@ being reviewed. Each one is parsed by its own module:
 - "imm-psychiatrie-75i02": transcribed_cmps.py (Paris, web page, first).
 - "asm13-cmp-paumelle-75g12": transcribed_cmps.py (Paris, web page, first).
 - "ahsm-cmp-secteur-63g04", "ahsm-cmp-secteur-63g07": transcribed_cmps.py (Puy-de-Dôme, 2021 web pages).
+- "cra-alsace-diagnostic-enfant": transcribed_cmps.py (Haut-Rhin, child sector services by sector code).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11371,6 +11372,17 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "fd52bf5155c1dde836c95879122789e8a0a67feb218abc12766c1e15efac9582",
         "file": "ahsm-cmp-secteur-63g07-2021.html",
+    },
+    # CRA Alsace, page « Diagnostic d'un enfant ou adolescent en Alsace »: for each child psychiatry sector it gives the service and its address. 68I01 (Colmar) is the child psychiatry of the Hôpitaux Civils de Colmar.
+    "cra-alsace-diagnostic-enfant": {
+        "name": "Page « Diagnostic d'un enfant / adolescent en Alsace », Centre Ressources Autisme Alsace, 2026",
+        "title": "CRA Alsace, diagnostic d'un enfant ou adolescent en Alsace",
+        "edition": "2026",
+        "url": "https://cra-alsace.fr/diagnostic-dun-enfant-adolescent-en-alsace/",
+        "archive": "https://web.archive.org/web/20260312143218id_/https://cra-alsace.fr/diagnostic-dun-enfant-adolescent-en-alsace/",
+        "pinned": "archive",
+        "sha256": "11c70ded76ae2176b833355efe580bcf60e14e7e10b6b83d4ac4c3fe216babd7",
+        "file": "cra-alsace-diagnostic-enfant-2026.html",
     },
 }
 
