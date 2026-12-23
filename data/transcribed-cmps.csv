@@ -1731,3 +1731,11 @@ chtr-plaquette-2026,4,92I04,CMP de Rueil,"34 avenue Albert 1er, 92500 Rueil-Malm
 chtr-plaquette-2026,4,92I04,CMP de Saint-Cloud,"3/5 rue Tahère, 92210 Saint-Cloud",01 46 02 32 49,enfants et adolescents (0-17 ans)
 chtr-plaquette-2026,4,92I04,Hôpital de jour « Le Petit Hans »,"24 rue de la Paix, 92500 Rueil-Malmaison",01 47 14 07 67,enfants (4-11 ans)
 chtr-plaquette-2026,4,92I04,Hôpital de jour de Saint-Cloud,"3/5 rue Tahère, 92210 Saint-Cloud",01 46 02 80 15,adolescents (11-17 ans)
+chic-pedopsy-secteur-1,0,94I01,CMP de Champigny-sur-Marne,"39 avenue Carnot, 94500 Champigny-sur-Marne",01 47 06 41 43,"géré par l'UDSM ; reçoit aussi Ormesson-sur-Marne, La Queue-en-Brie, Noiseau et Chennevières-sur-Marne pendant le déménagement du CMP du Plessis-Trévise"
+chic-pedopsy-secteur-1,0,94I01,CMP de Nogent-sur-Marne,"77 avenue Théodore Honoré, 94130 Nogent-sur-Marne",01 48 73 76 82,"géré par l'UDSM ; communes : Bry-sur-Marne, Le Perreux-sur-Marne, Nogent-sur-Marne"
+chic-pedopsy-secteur-1,0,94I01,CMP de Villiers-sur-Marne,"10 Route de Bry, 94350 Villiers-sur-Marne",01 49 30 11 29,géré par l'UDSM ; reçoit aussi Le Plessis-Trévise et Noiseau pendant le déménagement du CMP du Plessis-Trévise
+chic-pedopsy-secteur-1,0,94I01,Consultation Accueil pour les adolescents,"32 rue du Lieutenant André Ohresser, 94500 Champigny-sur-Marne",01 57 02 24 03,adolescents à partir de 15 ans ; fermé le jeudi
+chic-pedopsy-secteur-1,0,94I01,Hôpital de jour pour enfants,"49 bis avenue Ledru Rollin, 94170 le Perreux-Sur-Marne",01 43 24 56 58,
+chic-pedopsy-secteur-1,0,94I01,CATTP pour les jeunes enfants,"41 Avenue Carnot, 94500 Champigny-sur-Marne",01 47 06 49 25,même adresse : consultations parents-bébés et thérapie familiale
+chic-pedopsy-secteur-5,0,94I05,Centre Médico-Psychologique de Créteil (CMP),23 avenue Sainte-Marie à Créteil (94000),01 57 02 22 33,Maison de l'Enfant et de la Famille
+chic-pedopsy-secteur-5,0,94I05,Centre Médico-Psychologique pour adolescents ESCAPAD,17 avenue de Verdun à Créteil (94000),01 57 02 20 31,

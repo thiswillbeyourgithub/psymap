@@ -10526,6 +10526,32 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "chtr-plaquette-2026.pdf",
         "replace": True,
     },
+    # Child psychiatry pages of the CHI de Créteil (WordPress, modified March and November 2026).
+    # 94I01 (secteur 94/01, CMP run by the UDSM) lists all the sector's structures: it replaces the 2018
+    # Psycom guide (replace); the Plessis-Trévise CMP is moving and its communes go to Villiers and
+    # Champigny. The 94I05 page describes the university service, not all its CMP: its Créteil CMP
+    # (moved to the Maison de l'Enfant et de la Famille) and ESCAPAD go first, the other CMP of the
+    # guide staying listed (first).
+    "chic-pedopsy-secteur-1": {
+        "name": "Page « Psychiatrie de l’Enfant et de l’Adolescent / Secteur 1 », Centre hospitalier intercommunal de Créteil, mars 2026",
+        "title": "CHI de Créteil, pédopsychiatrie secteur 1",
+        "edition": "mars 2026",
+        "url": "https://www.chicreteil.fr/offre-de-soin/pedopsychiatrie-secteur-1/",
+        "archive_pending": True,
+        "sha256": "a1b6a5e596795cc67c5358a1aaf145db8cf23cc5b6d7ae68f2a3afcfebe56b48",
+        "file": "chic-pedopsy-secteur-1-2026.html",
+        "replace": True,
+    },
+    "chic-pedopsy-secteur-5": {
+        "name": "Page « Psychiatrie de l’Enfant et de l’Adolescent / 5ème intersecteur », Centre hospitalier intercommunal de Créteil, novembre 2026",
+        "title": "CHI de Créteil, pédopsychiatrie 5ème intersecteur",
+        "edition": "novembre 2026",
+        "url": "https://www.chicreteil.fr/offre-de-soin/pedopsychiatrie-secteur-5/",
+        "archive_pending": True,
+        "sha256": "637374aa0786e21c02ffaa6666c1957d2592b72ef7fc1ca9c95482fe1ceff613",
+        "file": "chic-pedopsy-secteur-5-2026.html",
+        "first": True,
+    },
 }
 
 

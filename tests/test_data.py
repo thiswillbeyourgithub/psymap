@@ -456,3 +456,14 @@ def test_replace_leaflet_moves_moved_structures(data: dict) -> None:
     assert i04["g"] == "chtr-plaquette-2026"
     assert any("Tahère" in s["a"] for s in i04["st"] if s["n"] == "CMP de Saint-Cloud")
     assert not any("Gounod" in s["a"] for s in i04["st"])
+
+
+def test_first_page_goes_ahead_of_the_guide(data: dict) -> None:
+    """The CHI de Créteil page of 94I05 (chic-pedopsy-secteur-5, "first") gives
+    the Créteil child CMP at 23 avenue Sainte-Marie: it goes first, while the
+    guide's Boissy CMP, absent from the page, stays listed. In 94I01 ("replace")
+    the moving Plessis-Trévise CMP of the guide is gone."""
+    i05 = data["sectors"]["94I05"]["st"]
+    assert "Sainte-Marie" in i05[0]["a"]
+    assert any("Boissy" in s["a"] for s in i05)
+    assert not any("Ambalais" in s["a"] for s in data["sectors"]["94I01"]["st"])
