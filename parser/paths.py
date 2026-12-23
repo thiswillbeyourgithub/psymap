@@ -26,6 +26,10 @@ BAN_FILE : Path
     the communes with a street index, for the approximate sectors of the
     streets missing from the index (ban.py, written by `build_data.py
     fetch-ban`).
+GEOCODE_FILE : Path
+    Versioned table of the addresses of the structures with their GPS
+    position from the BAN geocoder (geocode.py, written by `build_data.py
+    fetch-geocode`).
 FINESS_FILE : Path
     Versioned extract of the FINESS directory: its CMPs and CATTPs with
     address and phone (written by fetch_finess.py, read by finess_parser.py).
@@ -105,6 +109,7 @@ COMMUNES_FILE = ROOT / "data" / "geo-api-communes.json"
 ANAP_FILE = ROOT / "data" / "anap-zones.csv"
 ANAP_MOVES_FILE = ROOT / "data" / "anap-insee-moves.csv"
 BAN_FILE = ROOT / "data" / "ban-voies.csv"
+GEOCODE_FILE = ROOT / "data" / "geocoded-addresses.csv"
 FINESS_FILE = ROOT / "data" / "finess-cmp.csv"
 TRANSCRIBED_CMPS_FILE = ROOT / "data" / "transcribed-cmps.csv"
 WEBSITES_FILE = ROOT / "data" / "websites.csv"

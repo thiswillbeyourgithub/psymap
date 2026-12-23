@@ -26,6 +26,7 @@ Commands::
     uv run parser/build_data.py download          # fetch the PDFs (Psycom, HdF, GHU)
     uv run parser/build_data.py fetch-communes    # refresh the local communes fallback
     uv run parser/build_data.py fetch-ban         # refresh the BAN extract (ban.py)
+    uv run parser/build_data.py fetch-geocode     # geocode the new addresses of the last build (geocode.py)
     uv run parser/build_data.py check-sources     # every PDF still online (url and archive), same file
     uv run parser/build_data.py site-config       # print site-config.js (analytics)
     uv run parser/build_data.py generate --out D  # write site-config.js, changelog.json, llms.txt, md/ (and pages, see CSP) into D
@@ -119,6 +120,8 @@ stay small because the whole file is loaded by the browser:
             # names from the GHU Paris guide (["CMP Amsterdam"], see
             # ghu_parser.py), Paris sectors only
             # "w" website of the structure (websites.py)
+            # "ll" [lat, lon] from the address, when the BAN geocoder
+            # placed it precisely in the right department (geocode.py)
             # "k" group number shared by the copies of a structure printed
             # several times, in sectors and units alike (the CPOA of every
             # guide), which the app shows once (see identity.py)
@@ -216,7 +219,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.330.0"
+__version__ = "0.331.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -249,11 +252,12 @@ from finess_parser import FINESS_SOURCE, read_finess, same_structure  # noqa: E4
 from finess_parser import attach as attach_finess  # noqa: E402
 from transcribed_cmps import read_transcribed_cmps  # noqa: E402
 from websites import add_websites, read_websites, website_counts  # noqa: E402
+from geocode import accept, add_positions, geocode, read_positions, structure_records, write_positions  # noqa: E402
 from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps, finess_unlisted  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
-from paths import ANAP_FILE, ANAP_MOVES_FILE, ARCHIVE_LOG_FILE, BAN_FILE, CHANGELOG_DIR, COMMUNES_FILE, FINESS_FILE, FRANCE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR, WEBSITES_FILE  # noqa: E402
+from paths import ANAP_FILE, ANAP_MOVES_FILE, ARCHIVE_LOG_FILE, BAN_FILE, CHANGELOG_DIR, COMMUNES_FILE, FINESS_FILE, FRANCE_FILE, GEOCODE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR, WEBSITES_FILE  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
 SITE_CONFIG_NAME = "site-config.js"
 CHANGELOG_NAME = "changelog.json"
@@ -1024,6 +1028,28 @@ def fetch_ban() -> None:
     )
 
 
+@cli.command("fetch-geocode")
+@click.option("--all", "everything", is_flag=True, help="Send every address again (after a change of geocode.query_text).")
+def fetch_geocode(everything: bool) -> None:
+    """Geocode the addresses of the last build missing from data/geocoded-addresses.csv (see geocode.py)."""
+    if not OUT_FILE.exists():
+        raise click.ClickException(f"{OUT_FILE} missing: run `build` first")
+    data = read_data(OUT_FILE)
+    if FRANCE_FILE.exists():
+        data = merge_data(data, read_data(FRANCE_FILE))
+    known = read_positions()
+    wanted = {(d, s["a"]) for d, s in structure_records(data) if s.get("a")}
+    # Addresses no longer printed are dropped, so the extract follows the data.
+    known = {k: p for k, p in known.items() if k in wanted}
+    todo = sorted(k for k in wanted if everything or k not in known)
+    logger.info(f"{len(wanted)} addresses, {len(todo)} to geocode")
+    for p in geocode(todo):
+        known[(p.d, p.a)] = p
+    write_positions(known.values())
+    placed = sum(accept(p) for p in known.values())
+    logger.info(f"wrote {GEOCODE_FILE} ({placed} accepted of {len(known)}): review the diff, then build")
+
+
 def structure_entry(s: Structure) -> dict:
     """
     Serialize a parsed structure for the data file.
@@ -1782,6 +1808,12 @@ def build() -> None:
     if wrong:
         raise click.ClickException(f"rows of {WEBSITES_FILE.name} matching nothing: {wrong}")
     logger.info(f"websites: {website_counts(sectors)} sectors")
+
+    # GPS positions of the structures, from the geocoded addresses (geocode.py).
+    placed = add_positions({"sectors": sectors, "units": units}, read_positions())
+    logger.info(f"positions of the structures with an address: {placed}")
+    if placed["missing"]:
+        logger.warning(f"{placed['missing']} addresses missing from {GEOCODE_FILE.name}: run fetch-geocode, then build")
 
     uncovered = [f"{e['name']} ({e['insee']})" for e in table.entries if not e["parts"] and not e["streets"]]
     if uncovered:

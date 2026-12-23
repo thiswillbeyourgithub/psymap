@@ -1,0 +1,99 @@
+"""
+The GPS positions of the structures (data/geocoded-addresses.csv,
+geocode.py): the acceptance rules on real geocoder mistakes, the round trip
+of the extract, and the "ll" keys of the built data.
+"""
+
+import sys
+from dataclasses import replace
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
+
+from geocode import Position, accept, add_positions, read_positions, write_positions  # noqa: E402
+
+MOZART = Position(
+    d="94", a="1, allée Mozart, 94470 Boissy Saint Léger", lat=48.75435, lon=2.50444, score=0.96,
+    type="housenumber", street="Allee Mozart", postcode="94470", city="Boissy-Saint-Léger", oldcity="",
+    citycode="94004",
+)
+
+
+@pytest.mark.parametrize(
+    ("change", "why"),
+    [
+        ({"type": "municipality"}, "only the centre of the commune"),
+        ({"score": 0.4}, "score too low"),
+        ({"lat": None, "lon": None}, "nothing found"),
+        # Answers the geocoder gave for addresses of the data file.
+        ({"a": "146, rue Charles de Gaulle", "d": "53", "postcode": "91440", "citycode": "91122",
+          "city": "Bures-sur-Yvette", "street": "Rue Charles de Gaulle"}, "other department"),
+        ({"a": "1049, route de Montélimar, 26200 DIEULEFIT", "d": "26", "postcode": "26200",
+          "city": "Montélimar", "street": "Route de Dieulefit"}, "other commune"),
+        ({"a": "3, rue Henri Dunant, 91700 Fleury-Mérogis", "d": "91", "postcode": "91700",
+          "city": "Fleury-Mérogis", "street": "Rue Hannah Arendt"}, "other street"),
+        ({"a": "64 rue verte, à Calais", "d": "62", "postcode": "62136", "city": "La Couture",
+          "street": "La Verte Rue", "score": 0.55, "type": "street"}, "other commune, no postcode"),
+    ],
+)
+def test_accept_refuses(change: dict, why: str) -> None:
+    assert accept(MOZART)
+    assert not accept(replace(MOZART, **change)), why
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        # Cedex postcode, former commune, typo in the street, postcode alone.
+        {"a": "Hôpital Albert Chenevier, 40, rue de Mesly, 94010 Créteil Cedex", "postcode": "94000",
+         "city": "Créteil", "street": "Rue de Mesly"},
+        {"a": "80, rue des Maçons, Equeurdreville-Hainneville, 50110 Cherbourg-en-Cotentin", "d": "50",
+         "postcode": "50110", "city": "Cherbourg-en-Cotentin", "oldcity": "Équeurdreville-Hainneville",
+         "street": "Rue des Maçons (Équeurdreville-Hainneville)"},
+        {"a": "1B, avenue Flemming, 64400 OLORON", "d": "64", "postcode": "64400",
+         "city": "Oloron-Sainte-Marie", "street": "Avenue Alexander Fleming", "type": "street"},
+        {"a": "7, Rue Nicolas Colbert, 58210", "d": "58", "postcode": "58210", "city": "Varzy",
+         "street": "Rue Nicolas Colbert"},
+        {"a": "Mairie - 11 place de la Mairie 16310 MONTEMBOEUF", "d": "16", "postcode": "16310",
+         "city": "Montembœuf", "street": "Place de la Mairie"},
+    ],
+)
+def test_accept_keeps(change: dict) -> None:
+    assert accept(replace(MOZART, **change))
+
+
+def test_extract_round_trip(tmp_path: Path) -> None:
+    path = tmp_path / "geocoded.csv"
+    refused = replace(MOZART, a="Viriat", d="01", lat=None, lon=None, type="municipality")
+    write_positions([MOZART, refused], path)
+    assert read_positions(path) == {("01", "Viriat"): refused, ("94", MOZART.a): MOZART}
+
+
+def test_add_positions() -> None:
+    data = {
+        "sectors": {"94G08": {"d": "94", "st": [{"n": "CMP", "a": MOZART.a}, {"n": "CATTP", "a": "x"}, {"n": "y", "a": ""}]}},
+        "units": [{"d": "94", "st": [{"n": "HDJ", "a": MOZART.a}]}],
+    }
+    positions = {("94", MOZART.a): MOZART}
+    assert add_positions(data, positions) == {"placed": 2, "refused": 0, "missing": 1}
+    assert data["sectors"]["94G08"]["st"][0]["ll"] == [48.75435, 2.50444]
+    assert "ll" not in data["sectors"]["94G08"]["st"][1]
+
+
+def test_extract_covers_the_data(data: dict, france: dict) -> None:
+    """Every address of the built data is in the extract (else run
+    `build_data.py fetch-geocode`), and almost all of them are placed."""
+    counts = {"placed": 0, "refused": 0, "missing": 0}
+    for d in (data, france):
+        for k, v in add_positions(d, read_positions()).items():
+            counts[k] += v
+    assert counts["missing"] == 0
+    assert counts["placed"] > 0.9 * sum(counts.values())
+
+
+def test_built_structure_has_position(data: dict) -> None:
+    cmp = next(s for s in data["sectors"]["94G08"]["st"] if "allée Mozart" in s["a"])
+    lat, lon = cmp["ll"]
+    assert abs(lat - 48.7543) < 0.001 and abs(lon - 2.5044) < 0.001

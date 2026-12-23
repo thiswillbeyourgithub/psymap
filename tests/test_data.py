@@ -125,7 +125,8 @@ def test_known_hdf_communes(data: dict) -> None:
     # Aisne: Pargny-et-Filain is printed "Pargny-Filain" (pages 10 and 95),
     # next to the obsolete Filain row (see hdf_parser.ARRETE_OBSOLETE).
     assert {k: by_insee["02589"]["parts"][0][k] for k in ("a", "c", "page", "pc")} == {"a": "02G02", "c": "02I02", "page": 10, "pc": 95}
-    assert data["sectors"]["60G01"]["st"][0] == {"n": "CMP adultes", "a": "26, rue du Pont Arcole, 60000 Beauvais", "p": ["03 44 02 53 85"]}
+    # ">=": the structure also has its position ("ll", geocode.py).
+    assert data["sectors"]["60G01"]["st"][0].items() >= {"n": "CMP adultes", "a": "26, rue du Pont Arcole, 60000 Beauvais", "p": ["03 44 02 53 85"]}.items()
 
 
 @pytest.mark.parametrize("dept", sorted(MIN_STREET_ROWS))

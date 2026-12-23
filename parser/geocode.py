@@ -1,0 +1,484 @@
+"""
+GPS position of the structures (CMP, CATTP, hospital...), from their
+address, with the geocoder of the Base Adresse Nationale (BAN).
+
+The build stays offline and reproducible: the geocoder answers live in a
+versioned extract, paths.GEOCODE_FILE, one row per (department, address)
+as printed in the data file:
+
+    d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
+    94,"1, allée Mozart, 94470 Boissy Saint Léger",48.75435,2.50444,0.96,housenumber,Allee Mozart,94470,Boissy-Saint-Léger,,94004
+
+`build_data.py fetch-geocode` (run after a build) sends the addresses of the
+data files that are not in the extract yet to the batch endpoint of the
+geocoder (GEOCODE_URL, one CSV upload per GEOCODE_BATCH addresses) and
+appends their rows (`--all` sends every address again). The build then
+gives each structure whose answer passes `accept` an "ll" key, `[lat, lon]`.
+
+The extract keeps every answer, even refused ones, so that tuning `accept`
+needs no new fetch, only a build. A wrong position is worse than none (it
+would send a patient to the wrong street or town), so an answer is kept
+only when:
+
+- it is a house number, a street or a locality (never the mere centre of a
+  commune, the geocoder's answer to an address it does not know), with a
+  score of at least MIN_SCORE;
+- it is in the right department: that of the postcode of the address, or,
+  for an address printed without postcode ("146, rue Charles de Gaulle"),
+  that of the sector (the geocoder puts this one in Bures-sur-Yvette, 91);
+- it is in the right commune: the town printed with the postcode is the
+  commune of the answer or its former commune ("Equeurdreville-Hainneville,
+  50110 Cherbourg-en-Cotentin"), which drops "1049, route de Montélimar,
+  26200 DIEULEFIT", placed on the route de Dieulefit of Montélimar. A
+  postcode printed alone must be that of the answer; an address with
+  neither ("54 Allée Daret") must name the commune or get an exact house
+  number (score 0.8 or more);
+- it is on the right street: at least half of the distinctive words of the
+  street of the answer (not "rue", "de", "saint"...) are in the address,
+  give or take a typo. This drops "3, rue Henri Dunant, 91700
+  Fleury-Mérogis", answered "Rue Hannah Arendt" because the geocoder does
+  not know the street.
+
+Before sending, `query_text` drops what the geocoder cannot read: postal
+boxes ("BP 65714", "Cedex 1") and the names of buildings or hospitals
+printed before the street ("Hôpital Albert Chenevier, Pavillon Rist, 40, rue
+de Mesly, 94010 Créteil Cedex" is sent as "40, rue de Mesly, 94010 Créteil").
+
+Written with Claude Code.
+"""
+
+from __future__ import annotations
+
+import csv
+import difflib
+import io
+import re
+import unicodedata
+import urllib.request
+import uuid
+from dataclasses import astuple, dataclass, fields
+from pathlib import Path
+from typing import Iterable
+
+from paths import GEOCODE_FILE
+
+GEOCODE_URL = "https://data.geopf.fr/geocodage/search/csv"
+GEOCODE_BATCH = 1000
+MIN_SCORE = 0.5
+PRECISE_TYPES = {"housenumber", "street", "locality"}
+# The geocoder refuses longer queries.
+MAX_QUERY = 200
+
+POSTCODE_RE = re.compile(r"\b(\d{5})\b")
+BOX_RE = re.compile(r"\b(?:cedex(?:\s*\d+)?|(?:BP|CS|TSA)\s*\d+)\b", re.IGNORECASE)
+# Words of a street name that do not tell streets apart.
+GENERIC = set(
+    "rue avenue boulevard place chemin route impasse allee quai cours square residence cite lotissement "
+    "quartier zone zac za lieu dit hameau voie passage faubourg sentier parvis rond point esplanade "
+    "promenade traverse montee le la les de du des d l et a au aux en sur sous "
+    "saint sainte docteur general marechal president professeur".split()
+)
+ABBREVIATIONS = {
+    "r": "rue", "av": "avenue", "bd": "boulevard", "pl": "place", "res": "residence", "lot": "lotissement",
+    "dr": "docteur", "st": "saint", "ste": "sainte", "gal": "general", "gen": "general",
+    "mal": "marechal", "pdt": "president", "pr": "professeur",
+}
+
+
+@dataclass
+class Position:
+    """
+    Geocoder answer for one address of the data file (a row of the extract).
+
+    Parameters
+    ----------
+    d : str
+        Department of the record the address is printed in ("94").
+    a : str
+        Address as printed in the data file.
+    lat, lon : float | None
+        Position of the answer, None when the geocoder found nothing.
+    score : float
+        Geocoder score, 0 to 1.
+    type : str
+        Geocoder result type ("housenumber", "street", "municipality"...).
+    street : str
+        Street of the answer ("Rue Docteur Charcot (Équeurdreville-Hainneville)").
+    postcode, city, oldcity, citycode : str
+        Postcode, commune, former commune ("" if none) and INSEE code of
+        the answer.
+    """
+
+    d: str
+    a: str
+    lat: float | None
+    lon: float | None
+    score: float
+    type: str
+    street: str
+    postcode: str
+    city: str
+    oldcity: str
+    citycode: str
+
+
+FIELDS = [f.name for f in fields(Position)]
+
+
+def words(text: str) -> list[str]:
+    """
+    Lowercase words of a text, without accents, abbreviations expanded.
+
+    Examples
+    --------
+    >>> words("56, rue du Dr V. Leplat, 59150 Wattrelos")
+    ['56', 'rue', 'du', 'docteur', 'v', 'leplat', '59150', 'wattrelos']
+    """
+    # Apostrophes split words ("Boutons d’Or"), whatever their glyph.
+    text = re.sub(r"['’]", " ", text.lower()).replace("œ", "oe").replace("æ", "ae")
+    ascii_text = unicodedata.normalize("NFD", text).encode("ascii", "ignore").decode()
+    return [ABBREVIATIONS.get(w, w) for w in re.findall(r"[a-z0-9]+", ascii_text)]
+
+
+def compact(text: str) -> str:
+    """
+    Letters of a text, for comparing town names written differently.
+
+    Examples
+    --------
+    >>> compact("Marseille 13e"), compact("L'Île-Rousse")
+    ('marseille', 'lilerousse')
+    """
+    return "".join(w for w in words(text) if not re.search(r"\d", w))
+
+
+def query_text(address: str) -> str:
+    """
+    Text to send to the geocoder for an address of the data file.
+
+    Parameters
+    ----------
+    address : str
+        Address as printed.
+
+    Returns
+    -------
+    str
+        The address without postal boxes and without the leading segments
+        that hold no number (building, hospital names), cut to MAX_QUERY.
+
+    Examples
+    --------
+    >>> query_text("Hôpital Albert Chenevier, Pavillon Rist, 40, rue de Mesly, 94010 Créteil Cedex")
+    '40, rue de Mesly, 94010 Créteil'
+    >>> query_text("134, route d'Espagne, BP 65714 - 31057 Toulouse Cedex 1")
+    "134, route d'Espagne, 31057 Toulouse"
+    >>> query_text("Place Charles de Gaulle, 88150 Thaon-les-Vosges")
+    'Place Charles de Gaulle, 88150 Thaon-les-Vosges'
+    >>> query_text("30, rue Ampère, MANOSQUE, 04100")
+    '30, rue Ampère, 04100 MANOSQUE'
+    """
+    text = BOX_RE.sub("", address)
+    parts = [p.strip() for p in re.split(r",|\s[-–]\s", text)]
+    parts = [p for p in parts if p]
+    # A postcode printed after its town: put it back in front.
+    if len(parts) > 1 and POSTCODE_RE.fullmatch(parts[-1]):
+        parts[-2:] = [f"{parts[-1]} {parts[-2]}"]
+    # The first segment with a digit is the street number or the postcode:
+    # what comes before is a name, unless it is the street itself ("Place
+    # Charles de Gaulle" followed by the postcode).
+    first = next((i for i, p in enumerate(parts) if re.search(r"\d", p)), 0)
+    if first and not POSTCODE_RE.fullmatch(parts[first].split()[0]):
+        parts = parts[first:]
+    return ", ".join(parts)[:MAX_QUERY]
+
+
+def printed_town(address: str) -> tuple[str, str]:
+    """
+    Last postcode of an address and the town printed with it.
+
+    Examples
+    --------
+    >>> printed_town("1049, route de Montélimar, 26200 DIEULEFIT Cedex")
+    ('26200', 'DIEULEFIT')
+    >>> printed_town("30, rue Ampère, MANOSQUE, 04100")
+    ('04100', 'MANOSQUE')
+    >>> printed_town("7, Rue Nicolas Colbert, 58210")
+    ('58210', '')
+    >>> printed_town("146, rue Charles de Gaulle")
+    ('', '')
+    """
+    text = BOX_RE.sub("", address)
+    found = list(POSTCODE_RE.finditer(text))
+    if not found:
+        return "", ""
+    m = found[-1]
+    after = re.split(r"[,(]|\s[-–]\s", text[m.end() :])[0].strip()
+    if not after:
+        # "MANOSQUE, 04100", not "7, Rue Nicolas Colbert, 58210".
+        before = [p.strip() for p in re.split(r",|\s[-–]\s", text[: m.start()]) if p.strip()]
+        after = before[-1] if before and not re.search(r"\d", before[-1]) else ""
+        after = "" if set(words(after)) & GENERIC else after
+    return m.group(1), after
+
+
+def same_street(address: str, street: str) -> bool:
+    """
+    Whether at least half of the distinctive words of the street of an
+    answer are in the address, give or take a typo.
+
+    Examples
+    --------
+    >>> same_street("3, rue Henri Dunant, 91700 Fleury-Mérogis", "Rue Hannah Arendt")
+    False
+    >>> same_street("1B, avenue Flemming, 64400 OLORON", "Avenue Alexander Fleming")
+    True
+    >>> same_street("73, avenue Saint Marcel, 13011 Marseille 11e", "Avenue de saint menet")
+    False
+    >>> same_street("80, rue des Maçons", "Rue Docteur Charcot (Équeurdreville-Hainneville)")
+    False
+    """
+    distinctive = [w for w in words(re.sub(r"\(.*?\)", "", street)) if w not in GENERIC]
+    printed = words(address)
+
+    def found(word: str) -> bool:
+        return any(
+            w == word or (len(word) >= 5 and difflib.SequenceMatcher(None, w, word).ratio() >= 0.8) for w in printed
+        )
+
+    return 2 * sum(map(found, distinctive)) >= len(distinctive)
+
+
+def same_town(address: str, p: Position) -> bool:
+    """
+    Whether the answer is in the town of the address (or its former one).
+
+    Examples
+    --------
+    >>> p = Position(d="26", a="", lat=0, lon=0, score=0.5, type="street", street="Route de Dieulefit",
+    ...              postcode="26200", city="Montélimar", oldcity="", citycode="26198")
+    >>> same_town("1049, route de Montélimar, 26200 DIEULEFIT", p)
+    False
+    >>> same_town("Quartier Beausseret, 26200 Montélimar Cedex", p)
+    True
+    >>> same_town("64 rue verte, à Calais", p)
+    False
+    >>> same_town("12, rue Pierre Julien, 26200", p)
+    True
+    """
+    towns = [compact(t) for t in (p.city, p.oldcity) if t]
+    postcode, town = printed_town(address)
+    if town:
+        town = compact(town)
+        return any(t in town or town in t for t in towns)
+    if postcode:
+        # "7, Rue Nicolas Colbert, 58210": the postcode names the commune.
+        return postcode == p.postcode
+    printed = compact(address)
+    # "54 Allée Daret", in a sector of the Landes: no town to check, only
+    # an exact house number is trusted (the department is checked apart).
+    return any(t in printed for t in towns) or (p.type == "housenumber" and p.score >= 0.8)
+
+
+def accept(p: Position) -> bool:
+    """
+    Whether a geocoder answer is precise and in the right place (see the
+    module docstring).
+
+    Parameters
+    ----------
+    p : Position
+        Answer for one address.
+
+    Returns
+    -------
+    bool
+        True when the position can be shown.
+
+    Examples
+    --------
+    >>> p = Position(d="53", a="146, rue Charles de Gaulle", lat=48.7, lon=2.2, score=0.97,
+    ...              type="housenumber", street="Rue Charles de Gaulle", postcode="91440",
+    ...              city="Bures-sur-Yvette", oldcity="", citycode="91122")
+    >>> accept(p)
+    False
+    >>> from dataclasses import replace
+    >>> accept(replace(p, d="91"))  # no town printed: the department is checked
+    True
+    >>> accept(replace(p, a="146, rue Charles de Gaulle, 91440 Bures-sur-Yvette"))
+    True
+    """
+    if p.lat is None or p.type not in PRECISE_TYPES or p.score < MIN_SCORE:
+        return False
+    postcode, _ = printed_town(p.a)
+    if postcode:
+        # Cedex postcodes (94010 for 94000) share the department digits, 3
+        # of them overseas (97411 Saint-Pierre de La Réunion).
+        n = 3 if postcode.startswith("97") else 2
+        if postcode[:n] != p.postcode[:n]:
+            return False
+    elif not p.citycode.startswith(p.d):
+        return False
+    return same_town(p.a, p) and same_street(p.a, p.street)
+
+
+def read_positions(path: Path = GEOCODE_FILE) -> dict[tuple[str, str], Position]:
+    """
+    Read the versioned extract.
+
+    Parameters
+    ----------
+    path : Path
+        CSV file (FIELDS columns).
+
+    Returns
+    -------
+    dict[tuple[str, str], Position]
+        Rows by (department, address); empty when the file does not exist.
+    """
+    if not path.exists():
+        return {}
+    out = {}
+    with path.open(encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f):
+            row["lat"] = float(row["lat"]) if row["lat"] else None
+            row["lon"] = float(row["lon"]) if row["lon"] else None
+            row["score"] = float(row["score"] or 0)
+            out[(row["d"], row["a"])] = Position(**row)
+    return out
+
+
+def write_positions(positions: Iterable[Position], path: Path = GEOCODE_FILE) -> None:
+    """
+    Write the extract, sorted by department and address so a refresh is a
+    readable diff.
+
+    Parameters
+    ----------
+    positions : Iterable[Position]
+        Rows to write.
+    path : Path
+        CSV file.
+    """
+    rows = sorted(positions, key=lambda p: (p.d, p.a))
+    with path.open("w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(FIELDS)
+        for p in rows:
+            coords = ["", ""] if p.lat is None else [f"{p.lat:.5f}", f"{p.lon:.5f}"]
+            w.writerow([p.d, p.a, *coords, f"{p.score:.2f}", *astuple(p)[5:]])
+
+
+def _multipart(fields: list[tuple[str, str]], file_name: str, content: bytes) -> tuple[bytes, str]:
+    """Body and Content-Type of a multipart/form-data upload of one CSV file."""
+    boundary = uuid.uuid4().hex
+    out = io.BytesIO()
+    for name, value in fields:
+        out.write(f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"\r\n\r\n{value}\r\n'.encode())
+    out.write(
+        f'--{boundary}\r\nContent-Disposition: form-data; name="data"; filename="{file_name}"\r\n'
+        "Content-Type: text/csv\r\n\r\n".encode()
+    )
+    out.write(content)
+    out.write(f"\r\n--{boundary}--\r\n".encode())
+    return out.getvalue(), f"multipart/form-data; boundary={boundary}"
+
+
+def geocode(addresses: list[tuple[str, str]], url: str = GEOCODE_URL) -> list[Position]:
+    """
+    Geocode addresses with the BAN batch endpoint, one upload per
+    GEOCODE_BATCH addresses.
+
+    Parameters
+    ----------
+    addresses : list[tuple[str, str]]
+        (department, address as printed) pairs.
+    url : str
+        Batch endpoint.
+
+    Returns
+    -------
+    list[Position]
+        One per address, accepted or not (see `accept`).
+    """
+    out = []
+    for start in range(0, len(addresses), GEOCODE_BATCH):
+        batch = addresses[start : start + GEOCODE_BATCH]
+        buf = io.StringIO()
+        w = csv.writer(buf, lineterminator="\n")
+        w.writerow(["i", "q"])
+        for i, (_, a) in enumerate(batch):
+            w.writerow([i, query_text(a)])
+        body, ctype = _multipart([("columns", "q")], "addresses.csv", buf.getvalue().encode("utf-8"))
+        req = urllib.request.Request(url, data=body, headers={"Content-Type": ctype}, method="POST")
+        with urllib.request.urlopen(req, timeout=300) as resp:
+            answer = resp.read().decode("utf-8-sig")
+        for row in csv.DictReader(io.StringIO(answer)):
+            d, a = batch[int(row["i"])]
+            out.append(
+                Position(
+                    d=d,
+                    a=a,
+                    lat=float(row["latitude"]) if row["latitude"] else None,
+                    lon=float(row["longitude"]) if row["longitude"] else None,
+                    score=float(row["result_score"] or 0),
+                    type=row["result_type"],
+                    street=row["result_street"],
+                    postcode=row["result_postcode"],
+                    city=row["result_city"],
+                    oldcity=row["result_oldcity"],
+                    citycode=row["result_citycode"],
+                )
+            )
+    return out
+
+
+def structure_records(data: dict) -> Iterable[tuple[str, dict]]:
+    """
+    Yield (department, structure) for every structure of a data dict, in the
+    sectors and in the units.
+
+    Parameters
+    ----------
+    data : dict
+        Data dict, or any dict with "sectors" and "units".
+    """
+    for sector in data["sectors"].values():
+        for s in sector["st"]:
+            yield sector["d"], s
+    for unit in data["units"]:
+        for s in unit["st"]:
+            yield unit["d"], s
+
+
+def add_positions(data: dict, positions: dict[tuple[str, str], Position]) -> dict[str, int]:
+    """
+    Give each structure with a known position its "ll" key, [lat, lon].
+
+    Parameters
+    ----------
+    data : dict
+        Data dict with "sectors" and "units"; modified in place.
+    positions : dict[tuple[str, str], Position]
+        The extract (read_positions).
+
+    Returns
+    -------
+    dict[str, int]
+        Structures with an address: "placed", "refused" (answer refused by
+        `accept`), "missing" (address not in the extract yet: run
+        `fetch-geocode`).
+    """
+    counts = {"placed": 0, "refused": 0, "missing": 0}
+    for d, s in structure_records(data):
+        if not s.get("a"):
+            continue
+        p = positions.get((d, s["a"]))
+        if p is None:
+            counts["missing"] += 1
+        elif not accept(p):
+            counts["refused"] += 1
+        else:
+            s["ll"] = [p.lat, p.lon]
+            counts["placed"] += 1
+    return counts

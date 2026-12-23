@@ -179,7 +179,9 @@ def test_f2rsm_cmps(france: dict) -> None:
         assert (s["g"] == "f2rsm-cmp") == expected, code
     s = france["sectors"]["59I13"]
     assert s["page"] == 38
-    assert {"n": "CMP infanto-juvénile", "a": "304, avenue Alfred Motte, 59100 Roubaix", "p": ["03 20 75 09 81"]} in s["st"]
+    # ">=": the structures also have their position ("ll", geocode.py).
+    roubaix = {"n": "CMP infanto-juvénile", "a": "304, avenue Alfred Motte, 59100 Roubaix", "p": ["03 20 75 09 81"]}
+    assert any(st.items() >= roubaix.items() for st in s["st"])
     assert "62I08" not in france["sectors"]
 
 
@@ -192,7 +194,7 @@ def test_regnier_cmps(france: dict) -> None:
         assert (s["g"] == "ghr-cmp") == (code in REGNIER_SECTORS), code
     s = france["sectors"]["35G03"]
     assert s["page"] == 4
-    assert s["st"][0] == {"n": "Centre Médico-Psychologique - St Exupéry", "a": "5 square Saint-Exupéry, 35000 RENNES", "p": ["02 99 63 54 55"]}
+    assert s["st"][0].items() >= {"n": "Centre Médico-Psychologique - St Exupéry", "a": "5 square Saint-Exupéry, 35000 RENNES", "p": ["02 99 63 54 55"]}.items()
     assert [st["n"] for st in france["sectors"]["35G05"]["st"]] == ["Centre Thérapeutique de Jour - Les Colombes"]
     assert "35G12" not in france["sectors"] and "35I09" not in france["sectors"]
 

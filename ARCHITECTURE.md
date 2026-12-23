@@ -8,7 +8,7 @@ A static site with no JavaScript build step and no package manager. One Python c
 
 ```
 data/psycom-guides-sante-mentale/*.pdf  (downloaded, not versioned, checked by SHA-256)
-data/anap-zones.csv, data/ban-voies.csv, data/geo-api-communes.json  (versioned extracts)
+data/anap-zones.csv, data/ban-voies.csv, data/geocoded-addresses.csv, data/geo-api-communes.json  (versioned extracts)
         |
         v
 parser/build_data.py build ──> web/data.jsonl (Île-de-France), web/france.jsonl (rest of France)   (gitignored)
@@ -80,6 +80,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/marchant_parser.py` | Haute-Garonne: CMPs of the Toulouse adult sectors (CH Gérard Marchant leaflet), with the districts of each |
 | `parser/pdf_sources.py` | Regional PDFs downloaded (URL, SHA-256) |
 | `parser/ban.py` | Streets missing from the street indexes: position of the house numbers from the Base Adresse Nationale (`data/ban-voies.csv`), nearest indexed streets |
+| `parser/geocode.py` | GPS position (`ll`) of the structures: BAN geocoder answers kept in `data/geocoded-addresses.csv` (`fetch-geocode`), accepted only in the right department, commune and street |
 | `parser/anap_parser.py` | Rest of France: sectors of each commune from the ANAP map (`data/anap-zones.csv`, `data/anap-insee-moves.csv`) |
 | `parser/dom_tables.py` | Overseas departments, absent from the ANAP map, one `DomTable` each: La Réunion (974) from the ARS regional health plan 2012-2016 (target column), Guadeloupe (971) from the 2026 CRC report on its EPSM; sector codes `99G..`/`96G..` mapped to their department by `departments.sector_dept` |
 | `parser/fetch_anap.py` | Extraction of the ANAP map into `data/` (run by hand) |
@@ -116,7 +117,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `web/sw.js`, `web/manifest.webmanifest` | Installable and offline app |
 | `web/icons/` | Icon: `icon.svg` is the source, the PNGs come from `rsvg-convert -w 192 -h 192 icon.svg -o icon-192.png` (same for 512, and 180 for `apple-touch-icon.png`) |
 | `web/vendor/` | Third-party files served same-origin: eruda (debug console) and the Atkinson Hyperlegible Next font, each with its license |
-| `data/*.csv`, `data/geo-api-communes.json` | Versioned extracts of the ANAP map, the BAN and the official communes, checked by SHA-256 |
+| `data/*.csv`, `data/geo-api-communes.json` | Versioned extracts of the ANAP map, the BAN and the official communes, checked by SHA-256 (except `geocoded-addresses.csv`, which grows with each new source) |
 | `docs/changelog/` | Release notes, one `fr.md` per version |
 | `docker/` | `docker-compose.yml`, `Dockerfile`, `Caddyfile` (security headers, rules for AI agents, Markdown 404): the container that serves the published site |
 | `docs/screenshot.webp` | README screenshot |
