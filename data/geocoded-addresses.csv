@@ -1633,7 +1633,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 62,"46, route de La Bassée, 62300 Lens",50.43710,2.82156,0.98,housenumber,Route de la Bassée,62300,Lens,,62498
 62,"522, rue Louis Dussart, 62700 Bruay-la-Buissière",50.47862,2.55644,0.97,housenumber,Rue Louis Dussart,62700,Bruay-la-Buissière,Bruay-en-Artois,62178
 62,"6, rue de l'ancien rivage, 62500 Saint-Omer",50.75172,2.26593,0.96,housenumber,Rue de l’Ancien Rivage,62500,Saint-Omer,,62765
-62,"6, voie Bossuet, résidence Saint-Pol, 62000 Arras ) 03 21 24 40 40 ou 03 21 24 40 42",50.29999,2.74497,0.35,housenumber,Voie Bossuet,62000,Arras,,62041
+62,"6, voie Bossuet, résidence Saint-Pol, 62000 Arras",50.29999,2.74497,0.56,housenumber,Voie Bossuet,62000,Arras,,62041
 62,"64 rue verte, à Calais",50.58797,2.67408,0.55,street,La Verte Rue,62136,La Couture,,62252
 62,"64, rue verte, 62100 Calais",50.94605,1.86268,0.97,housenumber,Rue Verte,62100,Calais,,62193
 62,"9, rue Léon Blum, 62800 Liévin",50.42383,2.79328,0.96,housenumber,Rue Léon Blum,62800,Liévin,,62510

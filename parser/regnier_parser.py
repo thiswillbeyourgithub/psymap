@@ -50,7 +50,7 @@ import re
 import click
 import fitz
 
-from hdf_parser import PHONE_RE, Cmp, postcode_comma
+from hdf_parser import PHONE_RE, Cmp, line_phones, postcode_comma
 from pdf_sources import source_path
 
 # Department covered, the sector codes of the leaflet lack it ("G04").
@@ -138,7 +138,7 @@ def parse_page(lines: list[str], page: int) -> Cmp | None:
         A structure page without exactly one "Secteur" line, or without
         a name above its address: the layout changed.
     """
-    phones = [m.group(1) for line in lines if (m := PHONE_RE.match(line))]
+    phones = [n for line in lines for n in line_phones(line)]
     if not phones:
         return None
     labels = [m.group(1) for line in lines if (m := SECTOR_RE.match(line))]

@@ -58,6 +58,16 @@ def test_annuaire_dash_glued_to_street(annuaire: list) -> None:
     assert any(c.address == "Site CH Dechy Route de Cambrai, 59580 Aniche" for c in annuaire)
 
 
+def test_annuaire_line_with_two_phones(annuaire: list) -> None:
+    # ") 03 21 24 40 40 ou 03 21 24 40 42": both are phones, not the end of
+    # the address.
+    arras = next(c for c in annuaire if c.code == "62I07" and "Bossuet" in c.address)
+    assert (arras.address, arras.phones) == (
+        "6, voie Bossuet, résidence Saint-Pol, 62000 Arras",
+        ["03 21 24 40 40", "03 21 24 40 42"],
+    )
+
+
 def test_annuaire_block_with_two_sectors(annuaire: list) -> None:
     # A CMP shared by two sectors has two "Secteur" lines: each sector gets it.
     arras = {c.code for c in annuaire if c.address.startswith("36, rue d'Achicourt")}

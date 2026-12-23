@@ -101,8 +101,10 @@ MAX_NAME_LINES = 2
 # F2RSM annuaire: block start, sector line, phone line, address line.
 BLOCK_RE = re.compile(r"^§\s*(.+)$")
 ANNUAIRE_SECTOR_RE = re.compile(r"^Secteur\s+(\d\d[GI]\d\d)\b")
-# ")" is the phone pictogram of the PDF, extracted as a glyph.
-PHONE_RE = re.compile(r"^\)?\s*(0\d(?: \d\d){4})$")
+# ")" is the phone pictogram of the PDF, extracted as a glyph. A line can
+# give two numbers (") 03 21 24 40 40 ou 03 21 24 40 42", Arras 62I07).
+PHONE_NUMBER = r"0\d(?: \d\d){4}"
+PHONE_RE = re.compile(rf"^\)?\s*{PHONE_NUMBER}(?:\s+ou\s+{PHONE_NUMBER})*$")
 POSTCODE_RE = re.compile(r"\b\d{5}\b")
 # Lines repeated on every page of the annuaire (running title and banner).
 ANNUAIRE_NOISE_RE = re.compile(r"^(CENTRES MEDICO-PSYCHOLOGIQUES POUR|Annuaire des CMP \|)")
@@ -339,6 +341,18 @@ def annuaire_lines(doc: fitz.Document) -> list[tuple[str, int]]:
     return out
 
 
+def line_phones(line: str) -> list[str]:
+    """
+    Phones of a phone line of the annuaire, none for another line.
+
+    Examples
+    --------
+    >>> line_phones(") 03 21 24 40 40 ou 03 21 24 40 42"), line_phones("62000 Arras")
+    (['03 21 24 40 40', '03 21 24 40 42'], [])
+    """
+    return re.findall(PHONE_NUMBER, line) if PHONE_RE.match(line) else []
+
+
 def parse_annuaire(doc: fitz.Document, depts: set[str] | None = None) -> list[Cmp]:
     """
     Read the CMP blocks of the F2RSM annuaire.
@@ -394,7 +408,7 @@ def parse_annuaire(doc: fitz.Document, depts: set[str] | None = None) -> list[Cm
         while j < len(lines) and (m := ANNUAIRE_SECTOR_RE.match(lines[j][0])):
             codes.append(m.group(1))
             j += 1
-        phones = [m.group(1) for m in (PHONE_RE.match(b) for b in body) if m]
+        phones = [n for b in body for n in line_phones(b)]
         address = " ".join(b for b in body if not PHONE_RE.match(b))
         if not POSTCODE_RE.search(address):
             raise ValueError(f"annuaire page {page}: no postcode in the address of {start.group(1)!r}: {body}")
