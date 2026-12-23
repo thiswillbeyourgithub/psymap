@@ -295,12 +295,20 @@ def same_town(address: str, p: Position) -> bool:
     False
     >>> same_town("12, rue Pierre Julien, 26200", p)
     True
+    >>> same_town("4 rue Pierre Julien, 26200 Montélirma", p)
+    True
+    >>> same_town("4 rue Pierre Julien, 26300 Montélirma", p)
+    False
     """
     towns = [compact(t) for t in (p.city, p.oldcity) if t]
     postcode, town = printed_town(address)
     if town:
         town = compact(town)
-        return any(t in town or town in t for t in towns)
+        # "57340 MOHRANGE" for Morhange: a typo is forgiven when the
+        # postcode agrees, which keeps "76120 Le grand quevilly" away
+        # from Le Petit-Quevilly (76140).
+        typo = postcode == p.postcode and any(difflib.SequenceMatcher(None, t, town).ratio() >= 0.8 for t in towns)
+        return typo or any(t in town or town in t for t in towns)
     if postcode:
         # "7, Rue Nicolas Colbert, 58210": the postcode names the commune.
         return postcode == p.postcode
