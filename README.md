@@ -133,6 +133,8 @@ L'icône d'impression d'une structure ouvre une page avec ses coordonnées. Tout
 - ajouter un message (« Vous avez rendez-vous le 12/01 à 14 h dans ce CMP sectorisé. ») ;
 - corriger un horaire ou rayer une ligne.
 
+Le curseur arrive dans le message pour le patient : la flèche droite y insère le texte proposé (« Veuillez prendre rendez-vous dès que possible dans ce CMP, si possible en venant avec vos comptes rendus. »). La case des urgences psychiatriques (CPOA) garde le choix de la fois précédente.
+
 « Rétablir le texte d'origine » annule les modifications. « Imprimer » ouvre la fenêtre d'impression, en noir sur blanc.
 
 Pour plusieurs structures sur la même fiche : cochez leurs cases (ou Maj+clic sur la ligne), puis « Imprimer » dans la barre du bas. Le texte modifié n'est jamais enregistré ni envoyé.
