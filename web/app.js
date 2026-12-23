@@ -974,6 +974,8 @@ loadData()
     input.disabled = false;
     input.placeholder = "ex. 12 rue Lecourbe 75015, Étampes, rue Hoche Montreuil";
     render();
+    // Ready to type, unless the user already went elsewhere during the load.
+    if (document.activeElement === document.body) input.focus();
     ensureFrance();
   })
   .catch((err) => {
