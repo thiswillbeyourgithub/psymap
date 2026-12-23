@@ -350,6 +350,15 @@ test("searchStructures ignores addresses", () => {
   assert.equal(names("12 rue de la paix").length, 0);
 });
 
+test("searchStructures: address words count once a word is in the name", () => {
+  // CMP Policlinique Ney, 124, boulevard Ney, 75018 Paris.
+  for (const q of ["cmp boulevard ney", "cmp bd ney", "cmp ney 75018", "cmp ney paris"]) assert.equal(names(q)[0], "CMP Policlinique Ney", q);
+  // A postcode lists the structures of that arrondissement.
+  assert.ok(names("cmp 75015").includes("CMP Javel"));
+  // The name still ranks first: "ney" alone lists the Ney structures.
+  assert.ok(names("ney").every((n) => n.includes("Ney")));
+});
+
 test("zone fr: Oise communes are found, by name or postcode; zone idf ignores them", () => {
   const names = (ix, q) => search(ix, q).communes.map((c) => c.name);
   assert.ok(names(idxFr, "beauvais").includes("Beauvais"));

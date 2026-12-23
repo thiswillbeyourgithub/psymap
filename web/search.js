@@ -283,6 +283,7 @@ export function buildIndex(data) {
       words: structureWords(`${x.name} ${x.site || ""} ${x.aliases.join(" ")}`),
       cmp: isCmp(x.name),
       sub: sub ? structureWords(sub) : null,
+      addr: addressWords(x.addr),
     });
   };
   for (const [code, sector] of Object.entries(data.sectors)) sector.st.forEach((_, i) => add(code, sector, i));
@@ -899,6 +900,16 @@ export function structureWords(text) {
 }
 
 /**
+ * Searchable words of an address, street types in their canonical form, so
+ * "cmp bd ney" finds "124, boulevard Ney, 75018 Paris".
+ * @param {string} addr address of a structure
+ * @returns {Set<string>} e.g. "124, bd Ney, 75018 Paris" -> {124, boulevard, ney, 75018, paris}
+ */
+function addressWords(addr) {
+  return new Set(norm(addr || "").split(" ").filter((w) => w && !STOPWORDS.has(w)).map((w) => STREET_TYPES[w] || w));
+}
+
+/**
  * Identity of a structure across holders: the same CMP printed in the
  * blocks of sectors 75G20 and 75G21, in a sector block and in the
  * intersector list, or the CPOA of Sainte-Anne printed in every guide. Used
@@ -977,7 +988,10 @@ function sectorQuery(data, m) {
 
 /**
  * Sectors whose code is typed, and structures whose name, site or acronyms
- * hold every typed word.
+ * hold every typed word, words of the address counting too once one word is
+ * in the name: "cmp ney 75018" or "cmp boulevard ney" find the CMP
+ * Policlinique Ney (124, boulevard Ney, 75018 Paris), "12 rue lecourbe"
+ * alone finds no structure (it is an address search).
  *
  * A structure printed in several sector blocks (a site shared by sectors
  * 75G20 and 75G21) is one result listing all its sectors. Units (intersector,
@@ -1002,18 +1016,23 @@ export function searchStructures(idx, raw, limit = 8) {
   const found = new Map();
   for (const st of idx.structures) {
     let exact = 0;
+    let named = false;
     const ok = toks.every((t) => {
-      if (st.words.has(t)) return ++exact;
+      if (st.words.has(t)) return (named = true) && ++exact;
       // A word of the heading of a unit list counts half: for "urgences
       // psychiatriques pontoise", "URGENCES PSYCHIATRIQUES - HÔPITAL NOVO"
       // ranks before "Hôpital NOVO - Site de Pontoise" listed under
       // "Structures répondant aux urgences psychiatriques".
-      if (st.sub?.has(t)) return (exact += 0.5);
+      if (st.sub?.has(t)) return (named = true) && (exact += 0.5);
       // Prefixes from 2 letters ("hop" for hopital), not single letters.
       const pre = (w) => w.startsWith(t);
-      return t.length > 1 && ([...st.words].some(pre) || (st.sub !== null && [...st.sub].some(pre)));
+      if (t.length > 1 && ([...st.words].some(pre) || (st.sub !== null && [...st.sub].some(pre)))) return (named = true);
+      // A word of the address counts a quarter, so a word of the name
+      // still ranks first; prefixes from 3 letters ("cmp lecou").
+      if (st.addr.has(STREET_TYPES[t] || t)) return (exact += 0.25);
+      return t.length > 2 && [...st.addr].some(pre);
     });
-    if (!ok) continue;
+    if (!ok || !named) continue;
     const prev = found.get(st.key);
     if (prev) prev.hits.push({ code: st.code, i: st.i });
     else found.set(st.key, { name: st.name, cmp: st.cmp, exact, hits: [{ code: st.code, i: st.i }] });
