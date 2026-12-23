@@ -1646,7 +1646,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 62,"Rue Claude, 62240 Desvres",50.66760,1.84022,0.95,street,Rue Claude,62240,Desvres,,62268
 62,"Rue Florent Évrard, 62220 Carvin",50.48555,2.94704,0.97,street,Rue Florent Evrard,62220,Carvin,,62215
 62,"Rue Émile Zola, 62440 Harnes",50.44196,2.89906,0.97,street,Rue Emile Zola,62440,Harnes,,62413
-62,"Service Lebovici - CH Lens - 99, route de la Bassée (Entrée rue Auguste Lefebvre), 62307 Lens cedex",50.44135,2.81267,0.48,street,Rue Auguste Lefebvre,62300,Lens,,62498
+62,"Service Lebovici - CH Lens - 99, route de la Bassée (Entrée rue Auguste Lefebvre), 62307 Lens cedex",,,0.00,,,,,,
 62,"rue d'Hesdin, 62130 Gauchin-Verloingt",50.37825,2.32306,0.94,street,Rue d'Hesdin,62130,Gauchin-Verloingt,,62367
 63,"14 Avenue Georges Clémenceau, 63600 Ambert",45.55271,3.74093,0.96,housenumber,Avenue Georges Clémenceau,63600,Ambert,,63003
 63,2 bis rue Eugène Gilbert 63200 RIOM,45.88920,3.11000,0.88,housenumber,Rue Eugène Gilbert,63200,Riom,,63300
@@ -2429,6 +2429,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,"Avenue du Président Kennedy, Le Grand Quevilly (76120)",49.40981,1.04385,0.95,municipality,,76120,Le Grand-Quevilly,,76322
 76,"Hôpital local de Gournay-en-Bray, 30 avenue 1ère armée française, Gournay en Bray (76220)",49.47833,1.72401,0.78,housenumber,Av de la 1ere Armee Francaise,76220,Gournay-en-Bray,,76312
 76,"Rue Danton, 76140 Le Petit-Quevilly",49.42080,1.05632,0.96,street,Rue Danton,76140,Le Petit-Quevilly,,76498
+76,"Rue des Pres, 76400 Fécamp",49.75926,0.37080,0.97,street,Rue des Pres,76400,Fécamp,,76259
 76,"avenue Pasteur, Bp 219, 76202 Dieppe",49.92062,1.07850,0.83,street,Avenue Pasteur,76200,Dieppe,,76217
 76,"place Emile Blondel, 76130 Mont-Saint-Aignan",49.45798,1.07058,0.95,street,Place Émile Blondel,76130,Mont-Saint-Aignan,,76451
 76,"place des Marronniers, 76330 Port-Jérôme-sur-Seine",49.49515,0.56919,0.95,street,Place des Marronniers,76330,Port-Jérôme-sur-Seine,Notre-Dame-de-Gravenchon,76476
@@ -4194,7 +4195,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 971,22 rue Théodore Gisors 97190 GOSIER,16.20943,-61.49641,0.82,street,Rue Theodore Gisors,97190,Le Gosier,,97113
 971,"26, Lot les Flamboyants, 97130 CAPESTERRE-BELLE-EAU",16.05359,-61.56348,0.55,street,Rue des Filaos,97130,Capesterre-Belle-Eau,,97107
 971,"33, rue Martin Luther King, 97100 BASSE-TERRE",15.99206,-61.72571,0.96,housenumber,Rue Martin Luther King,97100,Basse-Terre,,97105
-971,"41 Route du Raizet, Immeuble CARIBEX 2e étage porte de droite 97139 LES ABYMES",16.24220,-61.53085,0.34,street,Immeuble Liber Plocoste Sud,97139,Les Abymes,,97101
+971,"41 Route du Raizet, Immeuble CARIBEX 2e étage porte de droite 97139 LES ABYMES",16.25277,-61.49347,0.40,street,Route de Caraque,97139,Les Abymes,,97101
 971,"77 lotissement Desvarieux, Voie des colibris Bosredon 97111 MORNE-À-L’EAU",16.31233,-61.48812,0.39,locality,,97111,Morne-à-l'Eau,,97116
 971,93 rue les Poiriers 97139 ABYMES,16.28914,-61.49240,0.78,street,Rue des Poiriers,97139,Les Abymes,,97101
 971,A155 rue Léthière 97180 SAINTE-ANNE,16.22487,-61.38291,0.84,street,Rue Lethière,97180,Sainte-Anne,,97128

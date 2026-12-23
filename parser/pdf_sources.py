@@ -11061,6 +11061,17 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-enfants-robert-debre-75i12-2026.html",
         "first": True,
     },
+    # Santé.fr (ROR) fiche of the GHH adult CMP in Fécamp, a 76G10 commune by the ANAP sector map (the fiche names no sector), same phone as the FINESS CMP at 18 rue des Prés. The other FINESS units of the sector stay listed after it (keep_finess). Wayback capture pending.
+    "sante-fr-cmp-adultes-fecamp-76g10": {
+        "name": "Fiche « CMP (Fécamp), accueil de jour » (76G10), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP adultes Fécamp (76G10)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/fecamp/psychiatrie-adultes-fecamp-ghh/cmp-fecamp-accueil-de-jour",
+        "archive_pending": True,
+        "sha256": "6c218cfdcaedbc08d2b630845803e7dfeec7f67b0fbc70a8901f323309d1e743",
+        "file": "sante-fr-cmp-adultes-fecamp-76g10-2026.html",
+        "keep_finess": True,
+    },
 }
 
 

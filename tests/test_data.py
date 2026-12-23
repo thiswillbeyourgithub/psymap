@@ -558,3 +558,13 @@ def test_nantes_cmp_beaumanoir_covers_44g02(france: dict) -> None:
     st = france["sectors"]["44G02"]["st"]
     assert st and st[0]["n"] == "CMP Beaumanoir"
     assert "16 rue Lamoricière" in st[0]["a"] and "02 51 84 38 75" in st[0]["p"]
+
+
+def test_sante_fr_fiche_heads_the_fecamp_sector(france: dict) -> None:
+    """76G10 was FINESS alone: the Fécamp CMP fiche (same phone as FINESS)
+    comes first and is placed on its street."""
+    sec = france["sectors"]["76G10"]
+    st = sec["st"]
+    assert sec["g"] == "sante-fr-cmp-adultes-fecamp-76g10" and "g" not in st[0]
+    assert st[0]["p"] == ["02 35 28 64 40"]
+    assert st[0]["ll"]
