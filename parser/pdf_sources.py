@@ -9333,18 +9333,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "esmpi-enfants-adolescents-2026.html",
         "keep_finess": True,
     },
-    # Santé.fr (ROR) page of the child CMP of sector 92I04 (Rueil-Malmaison), sector code in its URL, archived in December 2026: goes first in its sector of the 2018 Psycom guide and replaces the guide's copy of the same CMP, the other structures of the guide staying listed (first).
-    "sante-fr-cmp-92i04": {
-        "name": "Fiche « CMP de Rueil-Malmaison secteur 92I04 » (Rueil-Malmaison), Santé.fr, décembre 2026",
-        "title": "Santé.fr, CMP 92I04 (Rueil-Malmaison)",
-        "edition": "décembre 2026",
-        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/rueil-malmaison/cmp-de-rueil-malmaison-secteur-92-i-04/cmp-de-rueil-malmaison-secteur-92i04",
-        "archive": "https://web.archive.org/web/20261222133013id_/https://www.sante.fr/centre-medico-psychologique-cmp/rueil-malmaison/cmp-de-rueil-malmaison-secteur-92-i-04/cmp-de-rueil-malmaison-secteur-92i04",
-        "pinned": "archive",
-        "sha256": "0546c48999fcf34585fffbf943752b1f9648dfbe839312df5e548d4b500dc706",
-        "file": "sante-fr-cmp-92i04-2026.html",
-        "first": True,
-    },
     # FHF annuaire page (updated 17/12/2026) of the CHI Haute-Comté adult CMP of Morteau: no sector code, Morteau is in 25G05 at the ANAP; the Santé.fr page of the day hospital at the same address says adults 18 to 65. FINESS units stay (keep_finess).
     "fhf-chi-hc-cmp-morteau": {
         "name": "Fiche « CMP Morteau » de l'annuaire des établissements de la FHF, décembre 2026",
@@ -10521,6 +10509,21 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "183e7856972e59982aa785ebfe2b7d9f2229846381b30929b2fea24e010531e7",
         "file": "hpevm-94i0304-2024.pdf",
+        "replace": True,
+    },
+    # Leaflet of the CH Théophile Roussel (Montesson), the hospital of the child sectors 92I02-I04
+    # (and 78I03, already covered by the 2026 Psycom guide of the 78), May 2026: communes and structures
+    # of each sector, sector code in the headings. It replaces the 2018 Psycom guide of the 92 and the
+    # Santé.fr fiche of 92I04 (replace). Rows: CMP, CATTG, CMPP, day hospitals and the Galileo
+    # adolescent centre; not the Montesson wards and mobile teams.
+    "chtr-plaquette-2026": {
+        "name": "Plaquette de présentation du CH Théophile Roussel, pôle de psychiatrie de l'enfant et de l'adolescent, mai 2026",
+        "title": "CH Théophile Roussel, plaquette de présentation 2026",
+        "edition": "mai 2026",
+        "url": "https://www.th-roussel.fr/wp-content/uploads/2026/05/Plaquette_presentation_CHTR_2026.pdf",
+        "archive_pending": True,
+        "sha256": "96e9a03462cbdf76eeeac92518cf7cad257bc1e53822db43242302d343c0cb1f",
+        "file": "chtr-plaquette-2026.pdf",
         "replace": True,
     },
 }

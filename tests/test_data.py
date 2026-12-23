@@ -446,3 +446,13 @@ def test_replace_leaflet_splits_its_sectors(data: dict) -> None:
     assert "CMP adolescents CAMPA" in [s["n"] for s in i04["st"]]
     assert not any("Picasso" in s["a"] or "Alfortville" in s["a"] for s in i04["st"])
     assert any("Alfortville" in s["a"] for s in i03["st"])
+
+
+def test_replace_leaflet_moves_moved_structures(data: dict) -> None:
+    """The 2026 leaflet of the CH Théophile Roussel (chtr-plaquette-2026,
+    "replace") gives the Saint-Cloud child CMP at 3/5 rue Tahère: the 2018
+    guide's 18 rue Gounod no longer shows up in 92I04."""
+    i04 = data["sectors"]["92I04"]
+    assert i04["g"] == "chtr-plaquette-2026"
+    assert any("Tahère" in s["a"] for s in i04["st"] if s["n"] == "CMP de Saint-Cloud")
+    assert not any("Gounod" in s["a"] for s in i04["st"])
