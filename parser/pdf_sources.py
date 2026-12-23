@@ -11047,6 +11047,17 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "asm13-cmp-paumelle-2026.html",
         "first": True,
     },
+    # Santé.fr (ROR) fiche of the Robert Debré child CMP (75I12), first ahead of the 2021 Psycom guide's CMP at 13 square des Cardeurs (01 43 79 73 45): the fiche and FINESS both give 15 square des Cardeurs, 01 43 79 63 55. Wayback capture pending.
+    "sante-fr-cmp-enfants-robert-debre-75i12": {
+        "name": "Fiche « CMP enfants AP-HP Robert Debré » (75I12, Paris), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants AP-HP Robert Debré (75I12)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/paris/cmp-enfants-aphp-robert-debre/centre-medico-psychologique-de-lenfant-et-de-ladolescent-pedopsychiatrie-cmp",
+        "archive_pending": True,
+        "sha256": "62c8575d26ee68355e51189feb2b3e394687412fbfe6e88b8733c4f4406a762a",
+        "file": "sante-fr-cmp-enfants-robert-debre-75i12-2026.html",
+        "first": True,
+    },
 }
 
 

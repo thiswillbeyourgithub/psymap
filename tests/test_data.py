@@ -507,6 +507,15 @@ def test_sante_fr_fiches_date_the_2021_paris_guide(data: dict) -> None:
     # the Rébeval fiche reuses the guide's Goubet phone, so it is left out and Goubet stays listed
     assert any("Goubet" in s["a"] for s in sec["75I11"]["st"])
     assert not any(s.get("g", "").startswith("sante-fr-") for s in sec["75I10"]["st"] + sec["75I11"]["st"])
+    # the Robert Debré fiche's 15 square des Cardeurs (like FINESS) replaces the guide's 13
+    assert sec["75I12"]["st"][0]["g"] == "sante-fr-cmp-enfants-robert-debre-75i12"
+    assert not any("13, square des Cardeurs" in s["a"] for s in sec["75I12"]["st"])
+
+
+def test_establishment_pages_date_the_2021_paris_guide(data: dict) -> None:
+    sec = data["sectors"]
+    assert sec["75I02"]["st"][0]["g"] == "imm-psychiatrie-75i02"
+    assert sec["75G12"]["st"][0]["g"] == "asm13-cmp-paumelle-75g12"
 
 
 def test_sante_fr_fiches_date_the_2018_guide_sectors(data: dict) -> None:

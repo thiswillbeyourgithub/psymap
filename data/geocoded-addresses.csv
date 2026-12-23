@@ -2030,7 +2030,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"13, rue de la Grange-Batelière, 75009 Paris",48.87305,2.34182,0.97,housenumber,Rue de la Grange Batelière,75009,Paris,,75109
 75,"13, rue du Banquier, 75013 Paris",48.83576,2.35684,0.98,housenumber,Rue du Banquier,75013,Paris,,75113
 75,"13, rue du Sahel, 75012 Paris",48.84111,2.40283,0.98,housenumber,Rue du Sahel,75012,Paris,,75112
-75,"13, square des Cardeurs, 75020 Paris",48.85879,2.40759,0.97,housenumber,Square des Cardeurs,75020,Paris,,75120
 75,"131, rue de Bagnolet, 75020 Paris",48.86161,2.40543,0.98,housenumber,Rue de Bagnolet,75020,Paris,,75120
 75,"134-140, rue d’Aubervilliers, 75019 Paris",48.89270,2.36969,0.89,housenumber,Rue d'Aubervilliers,75019,Paris,,75119
 75,"135, rue de Saussure, 75017 Paris",48.88914,2.30737,0.98,housenumber,Rue de Saussure,75017,Paris,,75117
@@ -2050,6 +2049,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"148, rue des Poissonniers, 75018 Paris",48.89730,2.35286,0.98,housenumber,Rue des Poissonniers,75018,Paris,,75118
 75,"149-161, rue de Sèvres, 75015 Paris",48.84542,2.31238,0.86,housenumber,Rue de Sèvres,75015,Paris,,75115
 75,"15 Rue Pierre Demours, 75017 Paris",48.88060,2.29301,0.98,housenumber,Rue Pierre Demours,75017,Paris,,75117
+75,"15 Square des Cardeurs, 75020 Paris",48.85884,2.40765,0.97,housenumber,Square des Cardeurs,75020,Paris,,75120
 75,"15, avenue de la Porte de Choisy, 75013 Paris",48.81864,2.36558,0.97,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
 75,"15, rue Castagnary, 75015 Paris",48.83522,2.30989,0.98,housenumber,Rue Castagnary,75015,Paris,,75115
 75,"15, rue de l’École de médecine, Escalier G, 3e étage, 75006 Paris",48.85077,2.34118,0.66,housenumber,Rue de l'École de Médecine,75006,Paris,,75106
