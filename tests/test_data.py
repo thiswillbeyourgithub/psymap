@@ -550,3 +550,11 @@ def test_replace_contacts_page_drops_old_guide_address(data: dict) -> None:
     assert g08["g"] == "psy-mondor-contacts-2024"
     assert any("allée Mozart" in s["a"] and "01 49 81 38 70" in s["p"] for s in g08["st"])
     assert not any("Charles de Gaulle" in s["a"] for s in g08["st"])
+
+
+def test_nantes_cmp_beaumanoir_covers_44g02(france: dict) -> None:
+    """The CHU's CMP Jules Verne page sends Orvault and Couëron, the 44G02 towns
+    outside Nantes, to CMP Beaumanoir, whose address is on the sector 1 page."""
+    st = france["sectors"]["44G02"]["st"]
+    assert st and st[0]["n"] == "CMP Beaumanoir"
+    assert "16 rue Lamoricière" in st[0]["a"] and "02 51 84 38 75" in st[0]["p"]

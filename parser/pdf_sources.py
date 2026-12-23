@@ -1501,7 +1501,10 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     # Loire-Atlantique, CHU de Nantes. Its sectors are numbered 1 to 5, not
     # coded: sector 1 (Saint-Herblain, Indre, Couëron) is 44G01 on the ANAP
     # map (which puts Couëron in 44G02), and the towns of sector 2 are those
-    # of 44G03 and 44G04 together. Sectors 3 to 5 are parts of Nantes, left out.
+    # of 44G03 and 44G04 together. The CMP Jules Verne page sends sectors 1, 4
+    # and 5 (with Orvault and Couëron) to CMP Beaumanoir, so 44G02 (Orvault,
+    # Couëron, part of Nantes) gets it too. 44G05 and 44G06 (Nantes only) are
+    # left out: nothing says which of sectors 3 to 5 each one is.
     "chu-nantes-psychiatrie-secteur-1": {
         "name": "Page « Psychiatrie adulte - Secteur 1 », site du CHU de Nantes, décembre 2026",
         "title": "CHU de Nantes, psychiatrie secteur 1",

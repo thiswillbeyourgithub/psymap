@@ -212,6 +212,7 @@ ch-montfavet-offre-adulte,0,84G06,CMP de Cavaillon,"34 rue du 8 mai 1945, 84300 
 ch-montfavet-offre-adulte,0,84G06,CMP d'Apt,"86 avenue Philippe de Girard, 84400 Apt",04 90 03 89 00,
 chu-montpellier-secteurs,0,34G05,CMP Le Champollion,"Le Champollion, 55 rue du Mistral, 34970 Lattes",04 67 20 28 01,Secteur « Montpellier Littoral » du CHU.
 chu-nantes-psychiatrie-secteur-1,0,44G01,CMP Beaumanoir,"CMP Beaumanoir, 16 rue Lamoricière, 44000 NANTES",02 51 84 38 75,"Secteur 1 du CHU (Saint-Herblain, Indre, Couëron) ; la carte ANAP met Couëron en 44G02."
+chu-nantes-psychiatrie-secteur-1,0,44G02,CMP Beaumanoir,"CMP Beaumanoir, 16 rue Lamoricière, 44000 NANTES",02 51 84 38 75,"Orvault et Couëron, les communes de 44G02 hors Nantes, sont aux secteurs 1, 4 et 5 du CHU, que la page du CMP Jules Verne envoie au CMP Beaumanoir."
 chu-nantes-cmp-jules-verne,0,44G03,CMP Jules Verne,"169A, Boulevard Jules Verne, 44093 Nantes Cedex 1",02 40 73 18 00,CMP des secteurs 2 et 3 du CHU ; le secteur 2 réunit les communes de 44G03 et 44G04.
 chu-nantes-cmp-jules-verne,0,44G04,CMP Jules Verne,"169A, Boulevard Jules Verne, 44093 Nantes Cedex 1",02 40 73 18 00,CMP des secteurs 2 et 3 du CHU ; le secteur 2 réunit les communes de 44G03 et 44G04.
 ch-perrens-cmp,0,33G02,CMP Biganos,"115 avenue de la côte d'Argent, 33380 Biganos",05 24 18 30 70,
