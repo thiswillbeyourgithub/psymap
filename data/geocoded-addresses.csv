@@ -1677,6 +1677,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 63,"14 Avenue Georges Clémenceau, 63600 Ambert",45.55271,3.74093,0.96,housenumber,Avenue Georges Clémenceau,63600,Ambert,,63003
 63,2 bis rue Eugène Gilbert 63200 RIOM,45.88920,3.11000,0.88,housenumber,Rue Eugène Gilbert,63200,Riom,,63300
 63,"3 rue Émile Zola, 63360 Gerzat",45.82446,3.14634,0.96,housenumber,rue Emile Zola,63360,Gerzat,,63164
+63,"33 rue Gabriel Péri, CS 9912, 63037 Clermont-Ferrand Cedex 1",45.77988,3.07737,0.85,housenumber,rue Gabriel Péri,63000,Clermont-Ferrand,,63113
 63,"35 rue du Commerce, 63800 Cournon d'Auvergne",45.73993,3.20129,0.97,housenumber,rue du Commerce,63800,Cournon-d'Auvergne,,63124
 63,5 bis avenue Antoine Caux 63200 RIOM,45.88871,3.11011,0.80,street,Avenue Antoine Caux,63200,Riom,,63300
 63,"58 Rue Montalembert, 63000 Clermont-Ferrand",45.75691,3.09437,0.97,housenumber,rue Montalembert,63000,Clermont-Ferrand,,63113

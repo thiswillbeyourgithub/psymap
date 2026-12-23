@@ -434,6 +434,7 @@ being reviewed. Each one is parsed by its own module:
 - "ghu-paris-guide-2024": transcribed_cmps.py (Paris, PDF, first) and ghu_parser.py (search aliases).
 - "imm-psychiatrie-75i02": transcribed_cmps.py (Paris, web page, first).
 - "asm13-cmp-paumelle-75g12": transcribed_cmps.py (Paris, web page, first).
+- "ahsm-cmp-secteur-63g04", "ahsm-cmp-secteur-63g07": transcribed_cmps.py (Puy-de-Dôme, 2021 web pages).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11349,6 +11350,27 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "1c3785a88b1a8e91dedf72c8e06e03f255ad0f0875be600793d597d17e383229",
         "file": "sante-fr-cmp-adultes-valencay-36g02-2026.html",
         "keep_finess": True,
+    },
+    # CH Sainte-Marie Clermont-Ferrand (AHSM): the 2021 pages of the sector CMPs 63G04 and 63G07 (Wayback captures; the site was rebuilt without sector codes). Both CMPs sit at the hospital, 33 rue Gabriel Péri.
+    "ahsm-cmp-secteur-63g04": {
+        "name": "Page « Centre Médico-Psychologique du Secteur 63G04 », Association hospitalière Sainte-Marie, 2021",
+        "title": "AHSM, CMP du secteur 63G04 (2021)",
+        "edition": "2021",
+        "url": "https://www.ahsm.eu/implantations/centre-medico-psychologique-du-secteur-63g04",
+        "archive": "https://web.archive.org/web/20211019151011id_/https://www.ahsm.eu/implantations/centre-medico-psychologique-du-secteur-63g04",
+        "pinned": "archive",
+        "sha256": "0b42f072fbffb0696342d6920f63e8d1654b499cee65c0d6c172f2855f1f650b",
+        "file": "ahsm-cmp-secteur-63g04-2021.html",
+    },
+    "ahsm-cmp-secteur-63g07": {
+        "name": "Page « Centre Médico-Psychologique du Secteur 63G07 », Association hospitalière Sainte-Marie, 2021",
+        "title": "AHSM, CMP du secteur 63G07 (2021)",
+        "edition": "2021",
+        "url": "https://www.ahsm.eu/implantations/centre-medico-psychologique-du-secteur-63g07",
+        "archive": "https://web.archive.org/web/20211019154502id_/https://www.ahsm.eu/implantations/centre-medico-psychologique-du-secteur-63g07",
+        "pinned": "archive",
+        "sha256": "fd52bf5155c1dde836c95879122789e8a0a67feb218abc12766c1e15efac9582",
+        "file": "ahsm-cmp-secteur-63g07-2021.html",
     },
 }
 
