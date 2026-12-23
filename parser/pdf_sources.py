@@ -11186,6 +11186,27 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-les-promenades-fismes-51i03-2026.html",
         "keep_finess": True,
     },
+    # Santé.fr (ROR) pages without sector code, in the sector of their commune on the ANAP map: the adult CMP of the CH de Vendôme (41G01, missing from FINESS) and the child CMP-CATTP of Romilly-sur-Seine (10I02). Wayback captures pending.
+    "sante-fr-cmp-ch-vendome-41g01": {
+        "name": "Fiche « CMP du CH de Vendôme », Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP du CH de Vendôme (41G01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/vendome/service-psychiatrie-annexe-ch-vendome/centre-medico-psychologique",
+        "archive_pending": True,
+        "sha256": "ea6dad1cbd766b8d5615319ddd90b201941852583cda8589f3732a4709cc7152",
+        "file": "sante-fr-cmp-ch-vendome-41g01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-cattp-enfants-romilly-10i02": {
+        "name": "Fiche « CMP-CATTP enfants de Romilly-sur-Seine », Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP-CATTP enfants de Romilly-sur-Seine (10I02)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/romilly-sur-seine/cmp-cattp-enfants-romilly-ouest/cattp-enfants-romilly-ouest",
+        "archive_pending": True,
+        "sha256": "4c7dc31667a4951cef0f2443aa257ddd7af3d084cba9f515a4ff1360d7ae1ddc",
+        "file": "sante-fr-cmp-cattp-enfants-romilly-10i02-2026.html",
+        "keep_finess": True,
+    },
 }
 
 

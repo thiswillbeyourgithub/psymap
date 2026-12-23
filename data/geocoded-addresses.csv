@@ -200,8 +200,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 10,"5 rue Fort Chevreuse (Entrée par le 19/21 avenue Pasteur), 10000 Troyes",,,0.00,,,,,,
 10,"77 rue de Preize, 10000 Troyes",48.30482,4.07079,0.98,housenumber,Rue de Preize,10000,Troyes,,10387
 10,"90 Avenue Pasteur, 10000 Troyes",48.30227,4.06347,0.98,housenumber,Avenue Pasteur,10000,Troyes,,10387
-10,"rue Arago, 10100 Romilly-sur-Seine",48.51923,3.72437,0.96,street,Rue Arago,10100,Romilly-sur-Seine,,10323
 10,"rue Gaston Checq, 10200 Bar-sur-Aube",48.23222,4.71555,0.88,street,Rue Gaston Cheq,10200,Bar-sur-Aube,,10033
+10,"Église Saint-Martin, rue Arago, 10100 Romilly-sur-Seine",48.51923,3.72437,0.61,street,Rue Arago,10100,Romilly-sur-Seine,,10323
 11,"1 Boulevard Marcou, 11000 Carcassonne",43.21049,2.34677,0.97,housenumber,Boulevard Marcou,11000,Carcassonne,,11069
 11,1 rue Simon Castan à Narbonne,43.18524,2.99683,0.91,housenumber,Rue Simon Castan,11100,Narbonne,,11262
 11,"12, rue Henri Dunant à Narbonne",43.17980,2.99803,0.81,street,Rue Henri Dunant,11100,Narbonne,,11262
@@ -1090,6 +1090,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 41,"103, H   Rue Jean Moulin, 41100 Vendôme",47.80456,1.04761,0.74,housenumber,Avenue Jean Moulin,41100,Vendôme,,41269
 41,"103, H  Rue Jean Moulin, 41100 Vendôme",47.80456,1.04761,0.74,housenumber,Avenue Jean Moulin,41100,Vendôme,,41269
 41,"14, avenue de l Europe, 41600 Lamotte-Beuvron",47.58743,2.01615,0.95,housenumber,Avenue de l'Europe,41600,Lamotte-Beuvron,,41106
+41,"149 bd Roosevelt, 41100 Vendôme",47.80179,1.05662,0.57,housenumber,Boulevard du Président Roosevelt,41100,Vendôme,,41269
 41,"2, place du Mail, 41170 Mondoubleau",47.98231,0.89684,0.94,housenumber,Place du Mail,41170,Mondoubleau,,41143
 41,"20, rue Theo Bertin, 41700 Le Controis-en-Sologne",47.41734,1.43119,0.91,housenumber,Rue Théo Berthin,41700,Le Controis-en-Sologne,Contres,41059
 41,"22, avenue des Plantes, 41400 Montrichard Val de Cher",47.34038,1.17395,0.87,housenumber,Avenue des Platanes,41400,Montrichard Val de Cher,Montrichard,41151
