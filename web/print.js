@@ -10,18 +10,38 @@
  * The whole sheet (#doc) is contenteditable, so the clinician adapts any
  * line to the patient before printing. Edits stay in the page only: they
  * may contain the patient's name, so they are never stored nor put in the
- * URL. To keep them, the sheet is rendered once (load, or a fragment edited
+ * URL (only the CPOA checkbox is remembered, see CPOA_KEY). To keep them, the sheet is rendered once (load, or a fragment edited
  * by hand); removing a structure or toggling the CPOA only touches its own
  * element, and "Rétablir le texte d'origine" renders it again.
  */
 
 import {
   esc, tel, sourceLink, cpoaHtml, src, sourcesText, IDF_DEPTS, structure, extrasHtml, parseKeys, holder, sectorKind, unitLabel,
-  loadData, LOAD_ERROR, showError, initPage, SITE,
+  loadData, LOAD_ERROR, showError, initPage, SITE, storageGet, storageSet,
 } from "./common.js";
 
 const $ = (sel) => document.querySelector(sel);
 let data = null;
+
+// The note proposed by its placeholder, inserted by the right arrow key in
+// the empty note: the usual message in one key press.
+const NOTE_TEXT = "Veuillez prendre rendez-vous dès que possible dans ce CMP, si possible en venant avec vos comptes rendus.";
+// Whether the last sheet had the CPOA, so a clinician who never prints it
+// does not untick it on every sheet. Only this choice is stored, never the
+// text of the sheet.
+const CPOA_KEY = "psymap.print-cpoa";
+
+/** Put the caret at the end of an element of the editable sheet (#doc):
+ * the note is not focusable by itself, only its editing host is. */
+function caretAtEnd(el) {
+  $("#doc").focus();
+  const r = document.createRange();
+  r.selectNodeContents(el);
+  r.collapse(false);
+  const sel = getSelection();
+  sel.removeAllRanges();
+  sel.addRange(r);
+}
 
 /** Keys of the URL fragment. */
 const hashKeys = () => {
@@ -78,7 +98,18 @@ $("#doc").addEventListener("input", () => {
   const n = $("#note");
   if (!n.textContent.trim() && n.innerHTML) n.innerHTML = "";
 });
-$("#with-cpoa").addEventListener("change", renderCpoa);
+$("#doc").addEventListener("keydown", (e) => {
+  const n = $("#note");
+  if (e.key !== "ArrowRight" || n.textContent.trim() || !n.contains(getSelection().anchorNode)) return;
+  e.preventDefault();
+  n.textContent = NOTE_TEXT;
+  caretAtEnd(n);
+});
+$("#with-cpoa").checked = storageGet("localStorage", CPOA_KEY) !== "0";
+$("#with-cpoa").addEventListener("change", () => {
+  storageSet("localStorage", CPOA_KEY, $("#with-cpoa").checked ? null : "0");
+  renderCpoa();
+});
 $("#print").addEventListener("click", () => window.print());
 $("#reset").addEventListener("click", render);
 // Removing a structure drops its block only, so the other edits stay, and
@@ -101,7 +132,7 @@ loadData()
   .then((d) => {
     data = d;
     render();
-    $("#note").focus();
+    caretAtEnd($("#note"));
   })
   .catch((err) => {
     console.error(err);
