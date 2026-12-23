@@ -437,6 +437,7 @@ being reviewed. Each one is parsed by its own module:
 - "ahsm-cmp-secteur-63g04", "ahsm-cmp-secteur-63g07": transcribed_cmps.py (Puy-de-Dôme, 2021 web pages).
 - "cra-alsace-diagnostic-enfant": transcribed_cmps.py (Haut-Rhin, child sector services by sector code).
 - "csm-nfc-annuaire": transcribed_cmps.py (Territoire de Belfort, the CPG Belfort of sector 90G03).
+- "ch-dreux-sites": transcribed_cmps.py (Eure-et-Loir, the adult CMP of the CH de Dreux).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11395,6 +11396,17 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "3c6f6899cdbf5d7bf63faf741574a2002d715dd85ed44e370f448102ee1c9c68",
         "file": "csm-nfc-annuaire-2026.html",
+    },
+    # CH de Dreux, page « Les différents sites hospitaliers »: the adult CMP (with the day hospital and the CATTP) is listed among the equipment of the main site, hôpital Victor-Jousselin, without an address of its own. The CH de Dreux is the designated établissement of both adult sectors 28G04 and 28G05 and has a single adult CMP, so both get it.
+    "ch-dreux-sites": {
+        "name": "Page « Les différents sites hospitaliers », Centre hospitalier de Dreux, 2025",
+        "title": "CH de Dreux, les différents sites hospitaliers",
+        "edition": "2025",
+        "url": "https://www.ch-dreux.fr/Structures/2/2",
+        "archive": "https://web.archive.org/web/20250719090634id_/https://www.ch-dreux.fr/Structures/2/2",
+        "pinned": "archive",
+        "sha256": "3ea99d671435981d340372809d4f40849f2c91ad77c045a97260b97f7bfbcf79",
+        "file": "ch-dreux-sites-2025.html",
     },
 }
 

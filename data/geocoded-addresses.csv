@@ -632,6 +632,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 28,"34 Rue du Docteur Maunoury, 28000 Chartres",48.44085,1.48246,0.97,housenumber,Rue du Docteur Maunoury,28000,Chartres,,28085
 28,"34, rue du Dr Maunoury, 28000 Chartres",48.44085,1.48246,0.81,housenumber,Rue du Docteur Maunoury,28000,Chartres,,28085
 28,36 rue de Belfort – 28200 CHATEAUDUN,48.07001,1.33056,0.97,housenumber,Rue de Belfort,28200,Châteaudun,,28088
+28,"44, avenue du président Kennedy BP 69 - 28102 Dreux cedex",48.72744,1.38616,0.46,housenumber,Av du Pdt J Fitzgerald Kennedy,28100,Dreux,,28134
 28,"55 Avenue du Général Leclerc, 28100 Dreux",48.74027,1.37855,0.97,housenumber,Avenue du Général Leclerc,28100,Dreux,,28134
 28,"55, avenue du General Leclerc, 28100 Dreux",48.74027,1.37855,0.97,housenumber,Avenue du Général Leclerc,28100,Dreux,,28134
 28,6 rue Mauté Lelasseux - 28400 NOGENT LE ROTROU,48.31669,0.81810,0.96,housenumber,Rue Mauté-lelasseux,28400,Nogent-le-Rotrou,,28280
