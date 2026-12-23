@@ -385,11 +385,12 @@ test("tierBadge shows the label of a tier, its legend as tooltip", () => {
 });
 
 test("tierHtml says why a department is not ok, links its status row", () => {
-  // Hauts-de-Seine: 2018 guide, more than 5 years old.
-  const h = tierHtml(data, "92");
+  // Nord: ANAP map, its communes not cross-checked.
+  const france = parseDataJsonl(readFileSync(new URL("../web/france.jsonl", import.meta.url), "utf8"));
+  const h = tierHtml(france, "59");
   assert.match(h, /tier-fragile/);
-  assert.match(h, /2018/);
-  assert.match(h, /href="status\/#d-92"/);
+  assert.match(h, /ANAP/);
+  assert.match(h, /href="status\/#d-59"/);
   // Paris is ok: no explanation, just the badge and the link.
   assert.doesNotMatch(tierHtml(data, "75"), /Psycom/);
   assert.match(tierHtml(data, "75", "../status/"), /href="..\/status\/#d-75"/);

@@ -3457,6 +3457,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"37 rue Alphonse Pluchet, 92220 BAGNEUX",48.79858,2.29942,0.97,housenumber,Rue Alphonse Pluchet,92220,Bagneux,,92007
 92,"37 rue Deslandes, 92230 GENNEVILLIERS",48.92986,2.29737,0.89,street,Rue Deslandes,92230,Gennevilliers,,92036
 92,"39 rue Volant, 92000 Nanterre",48.89243,2.19736,0.98,housenumber,Rue Volant,92000,Nanterre,,92050
+92,"4 Parvis Corentin Celton, 92130 Issy-les-Moulineaux",48.82820,2.27942,0.96,housenumber,Parvis Corentin Celton,92130,Issy-les-Moulineaux,,92040
 92,"4 allée Mozart, 92400 COURBEVOIE",48.89115,2.25373,0.96,housenumber,Allée Mozart,92400,Courbevoie,,92026
 92,"4 impasse du chemin de Fer, (par la rue Maurice Thorez), 92000 NANTERRE",48.89075,2.19512,0.53,housenumber,Rue Maurice Thorez,92000,Nanterre,,92050
 92,"4 parvis Corentin Celton, 92130 ISSY-LES-MOULINEAUX",48.82820,2.27942,0.96,housenumber,Parvis Corentin Celton,92130,Issy-les-Moulineaux,,92040

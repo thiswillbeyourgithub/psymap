@@ -11072,6 +11072,17 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "sante-fr-cmp-adultes-fecamp-76g10-2026.html",
         "keep_finess": True,
     },
+    # AP-HP page of the psychiatry and addictology department of the Hôpital Corentin-Celton (sector 92G12, Issy-les-Moulineaux and Vanves): its unité de soins externes (USE) is the sector's ambulatory unit, the CMP of the sector, at the hospital, with the hospital switchboard as only phone. It comes first in the 2018 guide sector, whose EMPSA and alcohol consultation stay listed. Wayback capture pending.
+    "aphp-corentin-celton-psychiatrie": {
+        "name": "Service de psychiatrie et d’addictologie, Hôpital Corentin-Celton (AP-HP), décembre 2026",
+        "title": "AP-HP, psychiatrie de Corentin-Celton (92G12)",
+        "edition": "décembre 2026",
+        "url": "https://hopital-corentincelton.aphp.fr/corentin-celton/service-de-psychiatrie-addictologie",
+        "archive_pending": True,
+        "sha256": "3a3c83fc23a29af704b8a96d1d558a519ea2e925ebc9446e5a1f043b647f2783",
+        "file": "aphp-corentin-celton-psychiatrie-2026.html",
+        "first": True,
+    },
 }
 
 

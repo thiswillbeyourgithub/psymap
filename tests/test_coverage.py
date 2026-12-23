@@ -140,9 +140,9 @@ def test_built_tiers(data: dict, france: dict) -> None:
     assert set(cov) == set(DEPT_NAMES)
     tiers = {d: c["tier"] for d, c in cov.items()}
     assert tiers["75"] == tiers["60"] == "ok"
-    # 2018 guides, the CMPs of every 94 sector found again in newer sources, not 92G12's
-    assert (tiers["92"], tiers["94"]) == ("fragile", "ok")
-    assert "(reste : 92G12)" in cov["92"]["why"]
+    # 2018 guides, the CMPs of every sector found again in newer sources
+    # (92G12: the AP-HP page of Corentin-Celton)
+    assert tiers["92"] == tiers["94"] == "ok"
     assert tiers["59"] == tiers["35"] == "fragile"  # ANAP map plus a CMP document
     assert tiers["2B"] == "fragile"  # ANAP map plus the UNAFAM Corse list
     # The Orne was the last department whose CMPs came from FINESS alone,
