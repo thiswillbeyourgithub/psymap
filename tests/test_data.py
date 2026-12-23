@@ -483,6 +483,21 @@ def test_roger_prevot_pages_date_the_guide_cmps(data: dict) -> None:
         assert any(other in s["n"] for s in st) and data["sectors"][code]["d"] == "92", code
         assert key in data["guides"]
 
+def test_sante_fr_fiches_date_the_2018_guide_sectors(data: dict) -> None:
+    """The Santé.fr fiches ("first", December 2026) lead the 92 and 94 sectors
+    that only had the 2018 Psycom guide: Colombes keeps one CMP with the
+    fiche's new phone, Rueil lists the MGEN CMP at the Hôpital Stell, and the
+    sector still cites its guide."""
+    for code, addr, phone in (("92G06", "17 Rue Moslard", "01 47 81 60 61"), ("92G07", "1 Avenue Jeanne", "01 47 90 60 99"),
+                              ("92G08", "40 Rue du Pont", "01 83 75 75 50"), ("92G10", "1 Rue du Vieux-Pont", "01 47 21 40 00"),
+                              ("92G11", "18 Boulevard de l’Hôpital Stell", "01 85 01 64 00"),
+                              ("94G09", "18 Place Pierre Semard", "01 43 89 26 93")):
+        sec = data["sectors"][code]
+        first = sec["st"][0]
+        assert first["g"].startswith("sante-fr-") and first["a"].startswith(addr) and phone in first["p"], code
+        assert first["g"] in data["guides"] and sec["d"] == code[:2], code
+
+
 def test_replace_contacts_page_drops_old_guide_address(data: dict) -> None:
     """The psy-mondor contacts page (psy-mondor-contacts-2024, "replace") gives
     the 94G08 CMP at 1 allée Mozart with its phone, which the 2018 guide only

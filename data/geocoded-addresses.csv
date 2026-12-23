@@ -3217,11 +3217,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 91,"ZAC Maison-Neuve, 91220 Brétigny-sur-Orge",48.58762,2.30393,0.69,street,Avenue de la Maison Neuve,91220,Brétigny-sur-Orge,,91103
 92,(4 places) et studio,,,0.00,,,,,,
 92,"(gérés par Le CHS - 2 places), 3 rue des Acacias, 92360 MEUDON-LA-FORÊT",48.78961,2.22720,0.62,housenumber,Rue des Acacias,92360,Meudon,,92048
+92,"1 Avenue Jeanne, 92600 Asnières-sur-Seine",48.90787,2.27241,0.97,housenumber,Avenue Jeanne,92600,Asnières-sur-Seine,,92004
+92,"1 Rue du Vieux-Pont, 92000 Nanterre",48.89209,2.18943,0.98,housenumber,Rue du Vieux-Pont,92000,Nanterre,,92050
 92,"1 allée Jacques Brel, 92240 MALAKOFF",48.81415,2.28094,0.96,housenumber,Allée Jacques Brel,92240,Malakoff,,92046
 92,"1 allée du Guézon, 92290 CHÂTENAY-MALABRY",48.77295,2.25869,0.96,housenumber,Allée du Guezon,92290,Châtenay-Malabry,,92019
 92,"1 av. Jeanne, 92600 ASNIÈRES-SUR-SEINE",48.90787,2.27241,0.83,housenumber,Avenue Jeanne,92600,Asnières-sur-Seine,,92004
 92,"1 av. d’Estournelles de Constant, 92150 SURESNES",48.86228,2.20308,0.85,housenumber,Avenue d'Estournelles de Constant,92150,Suresnes,,92073
-92,"1 avenue Jeanne, 92600 ASNIÈRES-SUR-SEINE",48.90787,2.27241,0.97,housenumber,Avenue Jeanne,92600,Asnières-sur-Seine,,92004
 92,"1 boulevard Charles De Gaulle, 92700 COLOMBES",48.90901,2.23609,0.98,housenumber,Boulevard Charles de Gaulle,92700,Colombes,,92025
 92,1 place du 14 Juillet 92240 MALAKOFF,48.81978,2.30123,0.96,housenumber,Place du 14 Juillet,92240,Malakoff,,92046
 92,"1 rue Jules Gautier, 92000 NANTERRE",48.88872,2.19861,0.97,housenumber,Rue Jules Gautier,92000,Nanterre,,92050
@@ -3306,6 +3307,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"16 Grande Rue, 92310 SÈVRES",48.82643,2.21868,0.97,housenumber,Grande Rue,92310,Sèvres,,92072
 92,16 place des Victoires 92600 ASNIERES,48.91036,2.29174,0.77,housenumber,Place des Victoires,92600,Asnières-sur-Seine,,92004
 92,"16 place des Victoires, 92600 ASNIÈRES-SUR-SEINE",48.91036,2.29174,0.97,housenumber,Place des Victoires,92600,Asnières-sur-Seine,,92004
+92,"17 Rue Moslard, 92700 Colombes",48.91631,2.23796,0.98,housenumber,Rue Moslard,92700,Colombes,,92025
 92,"17 av. de Verdun, 92330 SCEAUX",48.78016,2.29672,0.79,housenumber,Avenue de Verdun,92330,Sceaux,,92071
 92,17 rue Moslard 92700 COLOMBES,48.91631,2.23796,0.98,housenumber,Rue Moslard,92700,Colombes,,92025
 92,"17 rue Moslard, 92700 COLOMBES",48.91631,2.23796,0.98,housenumber,Rue Moslard,92700,Colombes,,92025
@@ -3314,6 +3316,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"171 av. Georges Clemenceau, 92000 NANTERRE",48.88651,2.21349,0.86,housenumber,Avenue Georges Clemenceau,92000,Nanterre,,92050
 92,"1713, avenue Roger Salengro, 92370 Chaville",48.80761,2.18659,0.97,housenumber,Avenue Roger Salengro,92370,Chaville,,92022
 92,"178 rue des Renouillers, 92700 COLOMBES",48.92345,2.23602,0.98,housenumber,Rue des Renouillers,92700,Colombes,,92025
+92,"18 Boulevard de l’Hôpital Stell, 92500 Rueil-Malmaison",48.87981,2.18531,0.97,housenumber,Boulevard de l'Hôpital Stell,92500,Rueil-Malmaison,,92063
 92,"18 Rue des Petites Murailles, 92230 Gennevilliers",48.93187,2.29716,0.97,housenumber,Rue des Petites Murailles,92230,Gennevilliers,,92036
 92,"18 rue Camille Pelletan, 92120 MONTROUGE",48.81678,2.30952,0.97,housenumber,Rue Camille Pelletan,92120,Montrouge,,92049
 92,"18 rue Gounod, 92210 SAINT-CLOUD",48.84291,2.21239,0.97,housenumber,Rue Gounod,92210,Saint-Cloud,,92064
@@ -3443,6 +3446,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"4 place du Village,, Parc des Barbanniers, 92230 GENNEVILLIERS",48.93570,2.30415,0.88,housenumber,Place du Village des Barbanniers,92230,Gennevilliers,,92036
 92,"4 rue Pablo Neruda, 92220 BAGNEUX",48.79376,2.30351,0.96,housenumber,Rue Pablo Néruda,92220,Bagneux,,92007
 92,"4 rue Pierre Dupont, 92150 SURESNES",48.86751,2.22519,0.97,housenumber,Rue Pierre Dupont,92150,Suresnes,,92073
+92,"40 Rue du Pont, 92200 Neuilly-sur-Seine",48.88797,2.25811,0.97,housenumber,Rue du Pont,92200,Neuilly-sur-Seine,,92051
 92,"40 rue Henri de la Touche, 92290 CHÂTENAY-MALABRY",48.76952,2.25175,0.91,housenumber,Rue Henri de Latouche,92290,Châtenay-Malabry,,92019
 92,"40 rue d'Estienne d'Orves, 92260 FONTENAY-AUX-ROSES",48.78750,2.28380,0.97,housenumber,Rue d'Estienne d'Orves,92260,Fontenay-aux-Roses,,92032
 92,40 rue du Pont 92200 NEUILLY-SUR-SEINE,48.88797,2.25811,0.97,housenumber,Rue du Pont,92200,Neuilly-sur-Seine,,92051
@@ -3813,9 +3817,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 94,17 avenue de Verdun à Créteil (94000),48.79514,2.46234,0.87,housenumber,Avenue de Verdun,94000,Créteil,,94028
 94,"17, avenue Anatole France, 94000 Créteil",48.79680,2.46118,0.81,housenumber,Rue Anatole France,94000,Créteil,,94028
 94,"17, rue Baüyn de Perreuse, 94130 Nogent-sur-Marne",48.83493,2.48295,0.97,housenumber,Rue Baüyn de Perreuse,94130,Nogent-sur-Marne,,94052
+94,"18 Place Pierre Semard, 94190 Villeneuve-Saint-Georges",48.72984,2.44704,0.97,housenumber,Place Pierre Semard,94190,Villeneuve-Saint-Georges,,94078
 94,"18, avenue Aubry, 94420 Le Plessis-Trévise",48.80213,2.59002,0.97,housenumber,avenue aubry,94420,Le Plessis-Trévise,,94059
 94,"18, avenue Joyeuse, 94340 Joinville-le-Pont",48.81874,2.47653,0.96,housenumber,Avenue Joyeuse,94340,Joinville-le-Pont,,94042
-94,"18, place Pierre Sémard, 94190 Villeneuve-Saint-Georges",48.72984,2.44704,0.97,housenumber,Place Pierre Semard,94190,Villeneuve-Saint-Georges,,94078
 94,"18, rue Félix Faure, 94400 Vitry-sur-Seine",48.80078,2.39697,0.97,housenumber,Rue Félix Faure,94400,Vitry-sur-Seine,,94081
 94,"18, rue Juliette Savar, 94000 Créteil",48.78671,2.46229,0.98,housenumber,Rue Juliette Savar,94000,Créteil,,94028
 94,"18, rue du Docteur Roux, 94600 Choisy-le-Roi",48.77136,2.40559,0.97,housenumber,Rue du Docteur Roux,94600,Choisy-le-Roi,,94022
