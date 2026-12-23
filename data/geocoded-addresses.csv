@@ -133,6 +133,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 06,"35 Avenue de la Gare, 06800 Cagnes-sur-Mer",43.65767,7.14740,0.97,housenumber,Avenue de la Gare,06800,Cagnes-sur-Mer,,06027
 06,"35 boulevard de La Madeleine, 06200 Nice",43.69293,7.24180,0.58,street,Boulevard de Magnan,06200,Nice,,06088
 06,"35, avenue de la Gare, 06800 Cagnes-sur-Mer",43.65767,7.14740,0.97,housenumber,Avenue de la Gare,06800,Cagnes-sur-Mer,,06027
+06,"4 Avenue du Château, 06340 La Trinité",43.73975,7.31104,0.96,housenumber,Avenue du Château,06340,La Trinité,,06149
 06,"4, avenue du Chateau, 06340 La Trinité",43.73975,7.31104,0.96,housenumber,Avenue du Château,06340,La Trinité,,06149
 06,"40, rue Partouneau, 06500 Menton",43.77470,7.50077,0.88,housenumber,Rue Partouneaux,06500,Menton,,06083
 06,"44, avenue Foch Resid les Cariatides, 06140 Vence",43.72332,7.10618,0.55,housenumber,Avenue Foch,06140,Vence,,06157
@@ -852,13 +853,16 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 34,"11, rue des Peupliers, 34200 Sète",43.41055,3.66870,0.96,housenumber,Rue des Peupliers,34200,Sète,,34301
 34,"12, rue d'Assas, 34300 Agde",43.31385,3.47600,0.97,housenumber,Rue d’Assas,34300,Agde,,34003
 34,"13, route de Montpellier, 34150 Gignac",43.64939,3.55678,0.96,housenumber,Route de Montpellier,34150,Gignac,,34114
+34,"17 Rue Condorcet, 34110 Frontignan",43.44760,3.74648,0.97,housenumber,Rue Condorcet,34110,Frontignan,,34108
 34,"17, rue Condorcet, 34110 Frontignan",43.44760,3.74648,0.97,housenumber,Rue Condorcet,34110,Frontignan,,34108
 34,1881 avenue du Père Soulas,43.62634,3.84878,0.98,housenumber,Avenue du Père Soulas,34090,Montpellier,,34172
 34,"23 rue de l'Artisanat, 34400 Lunel",43.67833,4.11983,0.97,housenumber,Rue de l’Artisanat,34400,Lunel,,34145
 34,"3, rue du Pont Sicard, 34600 Bédarieux",43.61344,3.15942,0.95,housenumber,Rue du Pont Sicard,34600,Bédarieux,,34028
+34,"30 Rue Jean Moulin, 34200 Sète",43.41023,3.68801,0.97,housenumber,Rue Jean Moulin,34200,Sète,,34301
 34,"30, rue Jean Moulin, 34200 Sète",43.41023,3.68801,0.97,housenumber,Rue Jean Moulin,34200,Sète,,34301
 34,"308 Avenue de la Republique, 34700 Lodève",43.73494,3.32168,0.96,housenumber,Avenue de la Republique,34700,Lodève,,34142
 34,"39 Avenue Charles Flahault, 34090 Montpellier",43.62781,3.85813,0.98,housenumber,Avenue Charles Flahault,34090,Montpellier,,34172
+34,"4 Rue Guy Soulet, 34140 Mèze",43.42982,3.60620,0.95,housenumber,Rue Guy Soulet,34140,Mèze,,34157
 34,"4, rue Guy Soule, 34140 Mèze",43.42982,3.60620,0.85,housenumber,Rue Guy Soulet,34140,Mèze,,34157
 34,"5 Boulevard Voltaire, 34120 Pézenas",43.46281,3.42223,0.96,housenumber,Boulevard Voltaire,34120,Pézenas,,34199
 34,"502 rue Louise Michel, 34000 Montpellier",43.62053,3.90330,0.98,housenumber,Rue Louise Michel,34000,Montpellier,,34172
@@ -1118,7 +1122,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 42,"25 Boulevard de la Préfecture, 42600 Montbrison",45.60914,4.06149,0.97,housenumber,Boulevard de la Préfecture,42600,Montbrison,,42147
 42,"25, boulevard de la Prefecture, 42600 Montbrison",45.60914,4.06149,0.97,housenumber,Boulevard de la Préfecture,42600,Montbrison,,42147
 42,"26, rue Camille Pariat, 42110 Feurs",45.74572,4.22120,0.96,housenumber,Rue Camille Pariat,42110,Feurs,,42094
-42,"28, avenue Alsace Lorraine, 42400 Saint-Chamond",45.47512,4.50710,0.83,housenumber,Rue Alsace Lorraine,42400,Saint-Chamond,,42207
+42,"28 Rue Alsace Lorraine, 42400 Saint-Chamond",45.47512,4.50710,0.97,housenumber,Rue Alsace Lorraine,42400,Saint-Chamond,,42207
 42,"28, rue Alsace Lorraine, 42400 Saint-Chamond",45.47512,4.50710,0.97,housenumber,Rue Alsace Lorraine,42400,Saint-Chamond,,42207
 42,"2bis Rue de l’Alcazar, 42700 Firminy",45.39547,4.29200,0.96,housenumber,Rue de l'Alcazar,42700,Firminy,,42095
 42,"4, rue Andre Farinet, 42190 Charlieu",46.15833,4.17340,0.96,housenumber,Rue André Farinet,42190,Charlieu,,42052
