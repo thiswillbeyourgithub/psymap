@@ -249,7 +249,9 @@ def printed_town(address: str) -> tuple[str, str]:
 def same_street(address: str, street: str) -> bool:
     """
     Whether at least half of the distinctive words of the street of an
-    answer are in the address, give or take a typo.
+    answer are in the address, give or take a typo, or its last one: the
+    name of a street named after someone, whose first names the address
+    often leaves out.
 
     Examples
     --------
@@ -261,6 +263,10 @@ def same_street(address: str, street: str) -> bool:
     False
     >>> same_street("80, rue des Maçons", "Rue Docteur Charcot (Équeurdreville-Hainneville)")
     False
+    >>> same_street("173, rue Montaudié – 46000 CAHORS", "Rue Jean Baptiste de Montaudié")
+    True
+    >>> same_street("49 Rue Henri Groues Dit Abbe Pierre", "Rue Henri Amédée Bellivier")
+    False
     """
     distinctive = [w for w in words(re.sub(r"\(.*?\)", "", street)) if w not in GENERIC]
     printed = words(address)
@@ -270,7 +276,7 @@ def same_street(address: str, street: str) -> bool:
             w == word or (len(word) >= 5 and difflib.SequenceMatcher(None, w, word).ratio() >= 0.8) for w in printed
         )
 
-    return 2 * sum(map(found, distinctive)) >= len(distinctive)
+    return 2 * sum(map(found, distinctive)) >= len(distinctive) or bool(distinctive) and found(distinctive[-1])
 
 
 def same_town(address: str, p: Position) -> bool:
