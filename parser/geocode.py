@@ -24,7 +24,10 @@ only when:
 
 - it is a house number, a street or a locality (never the mere centre of a
   commune, the geocoder's answer to an address it does not know), with a
-  score of at least MIN_SCORE;
+  score of at least MIN_SCORE, or MIN_NAMED_SCORE when the address prints
+  the street of the answer and its commune word for word
+  (`named_street`: "30, rue Ampère Zone Industrielle St Joseph, MANOSQUE,
+  04100", 0.44);
 - it is in the right department: that of the postcode of the address, or,
   for an address printed without postcode ("146, rue Charles de Gaulle"),
   that of the sector (the geocoder puts this one in Bures-sur-Yvette, 91);
@@ -73,6 +76,10 @@ from paths import COMMUNES_FILE, GEOCODE_FILE
 GEOCODE_URL = "https://data.geopf.fr/geocodage/search/csv"
 GEOCODE_BATCH = 1000
 MIN_SCORE = 0.5
+# Floor for an answer whose street and commune are both printed word for
+# word in the address (named_street): its score is low only because of the other words
+# ("Espace Georges Canguilhem, Impasse Victoria, Vichy", 0.46).
+MIN_NAMED_SCORE = 0.35
 PRECISE_TYPES = {"housenumber", "street", "locality"}
 # The geocoder refuses longer queries.
 MAX_QUERY = 200
@@ -274,7 +281,7 @@ def same_street(address: str, street: str) -> bool:
     >>> same_street("49 Rue Henri Groues Dit Abbe Pierre", "Rue Henri Amédée Bellivier")
     False
     """
-    distinctive = [w for w in words(re.sub(r"\(.*?\)", "", street)) if w not in GENERIC]
+    distinctive = distinctive_words(street)
     printed = words(address)
 
     def found(word: str) -> bool:
@@ -283,6 +290,47 @@ def same_street(address: str, street: str) -> bool:
         )
 
     return 2 * sum(map(found, distinctive)) >= len(distinctive) or bool(distinctive) and found(distinctive[-1])
+
+
+def distinctive_words(street: str) -> list[str]:
+    """
+    Words of a street name that tell streets apart.
+
+    Examples
+    --------
+    >>> distinctive_words("Rue Docteur Charcot (Équeurdreville-Hainneville)")
+    ['charcot']
+    """
+    return [w for w in words(re.sub(r"\(.*?\)", "", street)) if w not in GENERIC]
+
+
+def named_street(p: Position) -> bool:
+    """
+    Whether the address prints, word for word, the street of the answer (one
+    with a distinctive word, not "Place de l'Église") and its commune.
+
+    Examples
+    --------
+    >>> p = Position(d="03", a="Espace Georges Canguilhem, Impasse Victoria, Vichy", lat=46.1, lon=3.4,
+    ...              score=0.46, type="street", street="Impasse Victoria", postcode="03200", city="Vichy",
+    ...              oldcity="", citycode="03310")
+    >>> named_street(p)
+    True
+    >>> from dataclasses import replace
+    >>> named_street(replace(p, a="Hôpital de Vichy", street="Rue de l'Hôpital"))
+    False
+    >>> named_street(replace(p, a="Centre La Cordelière, Vichy", street="Place des Cordeliers"))
+    False
+    >>> named_street(replace(p, a="Impasse Victoria"))
+    False
+    """
+    distinctive = distinctive_words(p.street)
+    printed = tuple(words(p.a))
+    return (
+        bool(distinctive)
+        and _contains(printed, tuple(words(p.street)))
+        and _contains(printed, tuple(words(p.city)))
+    )
 
 
 def same_town(address: str, p: Position) -> bool:
@@ -352,7 +400,9 @@ def accept(p: Position) -> bool:
     >>> accept(replace(p, a="146, rue Charles de Gaulle, 91440 Bures-sur-Yvette"))
     True
     """
-    if p.lat is None or p.type not in PRECISE_TYPES or p.score < MIN_SCORE:
+    if p.lat is None or p.type not in PRECISE_TYPES:
+        return False
+    if p.score < MIN_SCORE and not (p.score >= MIN_NAMED_SCORE and named_street(p)):
         return False
     postcode, _ = printed_town(p.a)
     if postcode:

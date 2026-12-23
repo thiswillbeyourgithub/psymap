@@ -26,7 +26,8 @@ MOZART = Position(
     ("change", "why"),
     [
         ({"type": "municipality"}, "only the centre of the commune"),
-        ({"score": 0.4}, "score too low"),
+        ({"score": 0.3}, "score too low"),
+        ({"score": 0.4, "a": "1, Mozart, 94470 Boissy Saint Léger"}, "score too low for a street not printed as is"),
         ({"lat": None, "lon": None}, "nothing found"),
         # Answers the geocoder gave for addresses of the data file.
         ({"a": "146, rue Charles de Gaulle", "d": "53", "postcode": "91440", "citycode": "91122",
@@ -59,6 +60,9 @@ def test_accept_refuses(change: dict, why: str) -> None:
          "street": "Rue Nicolas Colbert"},
         {"a": "Mairie - 11 place de la Mairie 16310 MONTEMBOEUF", "d": "16", "postcode": "16310",
          "city": "Montembœuf", "street": "Place de la Mairie"},
+        # Low score, but the street and the commune are printed word for word.
+        {"a": "Centre de soins Parc Gentilly, Rue de la Coquille, 84700 Sorgues", "d": "84", "score": 0.41,
+         "postcode": "84700", "city": "Sorgues", "street": "Rue de la Coquille", "citycode": "84129"},
     ],
 )
 def test_accept_keeps(change: dict) -> None:
