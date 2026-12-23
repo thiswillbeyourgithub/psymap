@@ -613,7 +613,7 @@ export function tierBadge(data, tier) {
  * @returns {string} HTML, "" for a data file without "coverage" (old cache)
  * @example tierHtml(data, "92")
  *   // '<p class="small">Fiabilité des données (Hauts-de-Seine) : <span class="tier tier-fragile" ...>Fragile</span>
- *   //  guide Hauts-de-Seine 2018 : édition de plus de 5 ans ... <a href="status/#d-92">État des sources</a></p>'
+ *   //  guide Hauts-de-Seine 2018 : édition de plus de 10 ans ... <a href="status/#d-92">État des sources</a></p>'
  */
 export function tierHtml(data, d, status = "status/") {
   const c = data.coverage?.[d];

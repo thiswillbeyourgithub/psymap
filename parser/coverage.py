@@ -10,8 +10,9 @@ The rules use what the records cite (build_data.record_source):
   most OLD_YEARS old: a Psycom guide (Paris, Yvelines...) or the ARS
   Hauts-de-France arrêté (Oise, Aisne). The sector of each commune, often
   of each street, and the CMPs of each sector.
-- "fragile" (Fragile): a primary source older than OLD_YEARS (Psycom guides
-  of 2018 for the Hauts-de-Seine and the Val-de-Marne), unless the ANAP map
+- "fragile" (Fragile): a primary source older than OLD_YEARS (none today:
+  the oldest, the 2018 Psycom guides of the Hauts-de-Seine and the
+  Val-de-Marne, pass that age in 2029), unless the ANAP map
   confirms its communes and every sector has a structure from a recent
   source (reverified), or the ANAP map
   completed by a regional CMP document (Nord, Pas-de-Calais, Somme,
@@ -24,10 +25,10 @@ The rules use what the records cite (build_data.record_source):
   établissement désigné for each commune, no CMP, nothing cross-checked.
 - "absent" (Absent): no commune of the department in any source.
 
-An entry, e.g. for the Hauts-de-Seine::
+An entry, e.g. for the Hauts-de-Seine once its guide is too old (2029)::
 
     "92": {"name": "Hauts-de-Seine", "tier": "fragile",
-           "why": "guide Hauts-de-Seine 2018 : édition de plus de 5 ans, ...",
+           "why": "guide Hauts-de-Seine 2018 : édition de plus de 10 ans, ...",
            "src": ["92"], "communes": 36, "missing": [],
            "sectors": 23, "cmp": 23, "complete": 36}
 
@@ -55,7 +56,7 @@ from llm_pages import source_name
 
 # A primary source older than this (in years, from its edition to the
 # build) may describe a sector map that changed since then.
-OLD_YEARS = 5
+OLD_YEARS = 10
 
 # Tier key -> (label, explanation), in order from best to worst. Written to
 # the meta record ("tiers") for the status page legend.

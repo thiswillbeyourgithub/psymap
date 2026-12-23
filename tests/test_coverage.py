@@ -14,7 +14,7 @@ from datafile import merge_data, read_data, write_data
 from departments import DEPT_NAMES
 
 GUIDES = {
-    "92": {"title": "Hauts-de-Seine", "edition": "2018", "url": "u"},
+    "92": {"title": "Hauts-de-Seine", "edition": "2014", "url": "u"},
     "fiche-92": {"name": "fiche Santé.fr", "edition": "décembre 2026", "url": "u"},
     "75": {"title": "Paris", "edition": "2021", "url": "u"},
     "anap": {"name": "carte ANAP", "url": "u"},
@@ -66,7 +66,7 @@ def coverage(
 
 
 def test_tier_rules() -> None:
-    """Paris 2021 ok, Hauts-de-Seine 2018 fragile (too old), Nord fragile
+    """Paris 2021 ok, Hauts-de-Seine 2014 fragile (too old), Nord fragile
     (ANAP map plus CMP annuaire), Gironde probable (ANAP map plus CMPs
     deduced from FINESS), Ain unchecked (ANAP alone), Aisne absent (no
     commune at all)."""
@@ -82,7 +82,7 @@ def test_tier_rules() -> None:
     # Same order as the names, every tier is a known one.
     assert list(cov) == list(NAMES)
     assert {c["tier"] for c in cov.values()} <= set(TIERS)
-    assert "Hauts-de-Seine 2018" in cov["92"]["why"]
+    assert "Hauts-de-Seine 2014" in cov["92"]["why"]
     # No ANAP mismatch in the 92: its communes are confirmed, not its CMPs.
     assert "confirmé par la carte ANAP" in cov["92"]["why"]
     assert "a pu changer" in coverage(mismatched=frozenset({"92"}))["92"]["why"]
@@ -115,9 +115,10 @@ def test_missing_communes() -> None:
 
 
 def test_editions_age() -> None:
-    """The age rule follows the build date: Paris 2021 turns fragile in
-    2027."""
-    assert coverage(today=dt.date(2027, 1, 1))["75"]["tier"] == "fragile"
+    """The age rule follows the build date: Paris 2021 stays ok in 2031
+    and turns fragile in 2032 (OLD_YEARS)."""
+    assert coverage(today=dt.date(2031, 12, 31))["75"]["tier"] == "ok"
+    assert coverage(today=dt.date(2032, 1, 1))["75"]["tier"] == "fragile"
 
 
 def test_coverage_round_trip(tmp_path: Path) -> None:
@@ -140,8 +141,8 @@ def test_built_tiers(data: dict, france: dict) -> None:
     assert set(cov) == set(DEPT_NAMES)
     tiers = {d: c["tier"] for d, c in cov.items()}
     assert tiers["75"] == tiers["60"] == "ok"
-    # 2018 guides, the CMPs of every sector found again in newer sources
-    # (92G12: the AP-HP page of Corentin-Celton)
+    # 2018 guides, younger than OLD_YEARS (their CMPs were also found again
+    # in newer sources, which keeps them ok once the guides are too old)
     assert tiers["92"] == tiers["94"] == "ok"
     assert tiers["59"] == tiers["35"] == "fragile"  # ANAP map plus a CMP document
     assert tiers["2B"] == "fragile"  # ANAP map plus the UNAFAM Corse list
