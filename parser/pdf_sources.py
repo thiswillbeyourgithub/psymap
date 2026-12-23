@@ -11094,6 +11094,37 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "asm13-alfred-binet-2026.html",
         "first": True,
     },
+    # Santé.fr (ROR) pages of the three child CMPs of the CH Le Mas Careiron (Uzès, Bagnols-sur-Cèze, Beaucaire). The pages say 30i03, the hospital's own numbering (the FHF directory too): the ANAP map names the Mas Careiron child sector 30I01 and puts these three towns in it, so the rows go to 30I01. Same addresses as FINESS, new phones (04 66 74 ...). Wayback captures pending.
+    "sante-fr-mas-careiron-cmpea-uzes-30i01": {
+        "name": "Fiche « Centre infanto-juvénile Uzès 30i03 » (CH Le Mas Careiron), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMPEA Uzès du Mas Careiron (30I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/uzes/ch-le-mas-careiron-psychiatrie-enfant-adolescent-cmpea-uzes/centre-infanto-juvenile-uzes-30i03",
+        "archive_pending": True,
+        "sha256": "0a47e32af69496fc86c17d09b1fa351a259e6783989fb1a1bbb5f9b022fa1186",
+        "file": "sante-fr-mas-careiron-cmpea-uzes-30i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-mas-careiron-cmpea-bagnols-sur-ceze-30i01": {
+        "name": "Fiche « Centre infanto-juvénile Bagnols-sur-Cèze 30i03 » (CH Le Mas Careiron), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMPEA Bagnols-sur-Cèze du Mas Careiron (30I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/bagnols-sur-ceze/ch-le-mas-careiron-psychiatrie-enfant-adolescent-cmpea-bagnols-sur-ceze/centre-infanto-juvenile-bagnols-sur-ceze-30i03",
+        "archive_pending": True,
+        "sha256": "44e00d1656b7e86b984402bbeeb43576f5a101661768656db9278b637d3cd27f",
+        "file": "sante-fr-mas-careiron-cmpea-bagnols-sur-ceze-30i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-mas-careiron-cmpea-beaucaire-30i01": {
+        "name": "Fiche « Centre infanto-juvénile Beaucaire 30i03 » (CH Le Mas Careiron), Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMPEA Beaucaire du Mas Careiron (30I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/beaucaire/ch-le-mas-careiron-psychiatrie-enfant-adolescent-cmpea-beaucaire/centre-infanto-juvenile-beaucaire-30i03",
+        "archive_pending": True,
+        "sha256": "3bd258d7d853039178a77ce8af622cd24945ba5128ed0c6d31b1d25004133b56",
+        "file": "sante-fr-mas-careiron-cmpea-beaucaire-30i01-2026.html",
+        "keep_finess": True,
+    },
 }
 
 
