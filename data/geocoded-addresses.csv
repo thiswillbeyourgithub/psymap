@@ -438,6 +438,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 17,rue de Cariñena 17310 Saint-Pierre-d’Oléron,45.94265,-1.30501,0.96,street,Rue de Carinena,17310,Saint-Pierre-d'Oléron,,17385
 17,rue du Dr Roux 17320 Marennes,45.82363,-1.09781,0.77,street,Rue du Docteur Roux,17320,Marennes-Hiers-Brouage,Marennes,17219
 18,1 bis rue du Mouton 18100 VIERZON,47.23114,2.08224,0.89,housenumber,Rue du Mouton,18100,Vierzon,,18279
+18,"1 bis, rue du Mouton, 18100 Vierzon",47.23114,2.08224,0.89,housenumber,Rue du Mouton,18100,Vierzon,,18279
 18,1 rue Carolus 18000 BOURGES,47.07824,2.40326,0.97,housenumber,Rue Carolus,18000,Bourges,,18033
 18,"11, rue Meniau, 18300 Saint-Satur",47.33738,2.84882,0.87,housenumber,Rue de Meniau,18300,Saint-Satur,,18233
 18,"12 Route de Culan, 18200 Orval",46.72507,2.48696,0.96,housenumber,Route de Culan,18200,Orval,,18172
@@ -626,8 +627,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 28,"129, rue de Chartres, 28630 Morancez",48.41044,1.48935,0.96,housenumber,Rue de Chartres,28630,Morancez,,28269
 28,"14, avenue Justin Clichy, 28310 Janville-en-Beauce",48.20309,1.88002,0.90,street,Avenue Justin Clichy,28310,Janville-en-Beauce,Janville,28199
 28,"34 Rue du Docteur Maunoury, 28000 Chartres",48.44085,1.48246,0.97,housenumber,Rue du Docteur Maunoury,28000,Chartres,,28085
+28,"34, rue du Dr Maunoury, 28000 Chartres",48.44085,1.48246,0.81,housenumber,Rue du Docteur Maunoury,28000,Chartres,,28085
 28,36 rue de Belfort – 28200 CHATEAUDUN,48.07001,1.33056,0.97,housenumber,Rue de Belfort,28200,Châteaudun,,28088
 28,"55 Avenue du Général Leclerc, 28100 Dreux",48.74027,1.37855,0.97,housenumber,Avenue du Général Leclerc,28100,Dreux,,28134
+28,"55, avenue du General Leclerc, 28100 Dreux",48.74027,1.37855,0.97,housenumber,Avenue du Général Leclerc,28100,Dreux,,28134
 28,6 rue Mauté Lelasseux - 28400 NOGENT LE ROTROU,48.31669,0.81810,0.96,housenumber,Rue Mauté-lelasseux,28400,Nogent-le-Rotrou,,28280
 28,66 rue St Laurent - 28400 NOGENT-LE-ROTROU,48.31608,0.81776,0.86,housenumber,Rue Saint-laurent,28400,Nogent-le-Rotrou,,28280
 28,7 rue de Vilsain - 28200 CHÂTEAUDUN,48.07248,1.35335,0.77,street,Zc de Vilsain,28200,Châteaudun,,28088
@@ -910,6 +913,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 35,"Espace Triskell - 14 rue de Chasné, 35250 SAINT AUBIN D’AUBIGNE",48.26171,-1.60444,0.96,housenumber,Rue de Chasné,35250,Saint-Aubin-d'Aubigné,,35251
 35,"Rue Docteur Hericault, 35470 BAIN DE BRETAGNE",47.83844,-1.68412,0.81,street,rue du Docteur Haicault,35470,Bain-de-Bretagne,,35012
 36,"1 chemin de la Vigne aux chèvres, Argenton-sur-Creuse",46.58182,1.51882,0.96,housenumber,Chemin de la Vigne aux Chevres,36200,Argenton-sur-Creuse,,36006
+36,"1, chemin de la Vigne aux Chevre, 36200 Argenton-sur-Creuse",46.58182,1.51882,0.91,housenumber,Chemin de la Vigne aux Chevres,36200,Argenton-sur-Creuse,,36006
 36,"1, chemin de la Vigne aux Chevres, 36200 Argenton-sur-Creuse",46.58182,1.51882,0.96,housenumber,Chemin de la Vigne aux Chevres,36200,Argenton-sur-Creuse,,36006
 36,"15, rue Spilimbergo, 36400 La Châtre",46.58195,1.98682,0.67,housenumber,Passage de Spilimbergo,36400,La Châtre,,36046
 36,"19, boulevard Chanzy, 36300 Le Blanc",46.63504,1.05834,0.96,housenumber,Boulevard Chanzy,36300,Le Blanc,,36018
@@ -917,12 +921,17 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 36,"2, rue Jean Giraudoux, 36600 Valençay",47.16363,1.56198,0.95,housenumber,Rue Jean Giraudoux,36600,Valençay,,36228
 36,"25, route des Hervaux, 36500 Buzançais",46.88678,1.41622,0.82,housenumber,Rue des Hervaux,36500,Buzançais,,36031
 36,"27 rue Marmouse, Issoudun",46.94901,1.99311,0.96,housenumber,Rue Marmouse,36100,Issoudun,,36088
+36,"27, rue Marmouse, 36100 Issoudun",46.94901,1.99311,0.96,housenumber,Rue Marmouse,36100,Issoudun,,36088
 36,"28 route des Hervaux, Buzançais",46.88700,1.41477,0.79,housenumber,Rue des Hervaux,36500,Buzançais,,36031
 36,"32 D Espace Voltaire, Châteauroux",46.81106,1.69949,0.73,housenumber,Place Voltaire,36000,Châteauroux,,36044
+36,"32, d   Espace Voltaire, 36000 Châteauroux",46.81106,1.69949,0.76,housenumber,Place Voltaire,36000,Châteauroux,,36044
 36,"37, rue Aristide Briand, 36500 Buzançais",46.89080,1.42206,0.88,street,Rue Aristide Briand,36500,Buzançais,,36031
 36,"4, rue des Frenes, 36200 Le Pêchereau",46.57775,1.53320,0.95,housenumber,Rue des Frenes,36200,Le Pêchereau,,36154
 36,"40 Rue des Oiseaux, 36400 La Châtre",46.56904,1.98511,0.96,housenumber,Rue des Oiseaux,36400,La Châtre,,36046
+36,"40, rue des Oiseaux, 36400 La Châtre",46.56904,1.98511,0.96,housenumber,Rue des Oiseaux,36400,La Châtre,,36046
+36,"44, boulevard de la Valla, 36000 Châteauroux",46.81056,1.67546,0.97,housenumber,Boulevard de la Valla,36000,Châteauroux,,36044
 36,9 bis Bd Chanzy,43.19739,5.80413,0.49,housenumber,Boulevard Chanzy,83330,Le Beausset,,83016
+36,"9 bis, boulevard Chanzy, 36300 Le Blanc",46.63468,1.05749,0.89,housenumber,Boulevard Chanzy,36300,Le Blanc,,36018
 36,"Hôtel Chevallier d'Ars, La Châtre",46.58173,1.98670,0.34,street,Place de l’Hotel de Ville,36400,La Châtre,,36046
 36,"Pôle de Psychiatrie 44 boulevard de la Valla, Châteauroux",46.81056,1.67546,0.64,housenumber,Boulevard de la Valla,36000,Châteauroux,,36044
 37,"11, rue Jacques Monod - 37170 Chambray-lès-Tours",47.34797,0.70731,0.96,housenumber,Rue Jacques Monod,37170,Chambray-lès-Tours,,37050
@@ -930,6 +939,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 37,"13 rue Paul Louis Courier, Bléré",47.32750,0.98964,0.96,housenumber,Rue Paul Louis Courier,37150,Bléré,,37027
 37,"13, rue Jacques Monod, 37170 Chambray-lès-Tours",47.34819,0.70732,0.96,housenumber,Rue Jacques Monod,37170,Chambray-lès-Tours,,37050
 37,17 rue Saint Jean - 37500 Chinon,47.17227,0.24782,0.96,housenumber,Rue Saint Jean,37500,Chinon,,37072
+37,"17, rue Saint Jean, 37500 Chinon",47.17227,0.24782,0.96,housenumber,Rue Saint Jean,37500,Chinon,,37072
 37,"18 rue des écoles – Bât « Val des fleurs », Vouvray",47.41180,0.80287,0.96,housenumber,Rue des Ecoles,37210,Vouvray,,37281
 37,"2 route de Descartes, 37240 Ligueil",47.03918,0.81154,0.95,housenumber,Route de Descartes,37240,Ligueil,,37130
 37,"2 rue de la Charpraie, 37170 Chambray-lès-Tours",47.33383,0.73739,0.96,housenumber,Rue de la Charpraie,37170,Chambray-lès-Tours,,37050
@@ -1089,9 +1099,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 41,"43, rue Nationale, 41140 Noyers-sur-Cher",47.27612,1.40068,0.96,housenumber,Rue Nationale,41140,Noyers-sur-Cher,,41164
 41,"5, rue Condorcet, 41100 Saint-Ouen",47.80922,1.08230,0.96,housenumber,Rue Condorcet,41100,Saint-Ouen,,41226
 41,"50 Rue Florimond Robertet, Blois",47.58092,1.32339,0.97,housenumber,Rue Florimond Robertet,41000,Blois,,41018
+41,"51, rue des Capucins, 41200 Romorantin-Lanthenay",47.35765,1.73395,0.97,housenumber,Rue des Capucins,41200,Romorantin-Lanthenay,,41194
 41,"7, impasse Saint Hilaire, 41500 Mer",47.70024,1.50729,0.62,street,Impasse de la Fontaine Saint Hilaire,41500,Mer,,41136
 41,"84 avenue de Paris, Romorantin-Lanthenay",47.38030,1.73698,0.97,housenumber,Avenue de Paris,41200,Romorantin-Lanthenay,,41194
+41,"84, avenue de Paris, 41200 Romorantin-Lanthenay",47.38030,1.73698,0.97,housenumber,Avenue de Paris,41200,Romorantin-Lanthenay,,41194
 41,"85 Rue du Foix, 41000 Blois",47.58005,1.32438,0.97,housenumber,Rue du Foix,41000,Blois,,41018
+41,"85, Ter  Rue du Foix, 41000 Blois",47.57964,1.32367,0.88,housenumber,Rue du Foix,41000,Blois,,41018
 41,Espace Henri Hennet – 51 rue des Capucins 41200 Romorantin-Lanthenay,47.35765,1.73395,0.97,housenumber,Rue des Capucins,41200,Romorantin-Lanthenay,,41194
 41,"rue Marescot, 41800 Montoire-sur-le-Loir",47.75133,0.86247,0.95,street,Rue Marescot,41800,Montoire-sur-le-Loir,,41149
 42,"10 Grande Rue de Randan, 42110 Feurs",45.74190,4.21851,0.96,housenumber,Grande Rue de Randan,42110,Feurs,,42094

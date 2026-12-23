@@ -190,17 +190,30 @@ def explicit_code(name: str, dept: str) -> str:
 
 def kinds(name: str) -> set[str]:
     """
-    Kinds of a structure from its name: "cattp" (CATTP, CATTG), "hj" (day
-    hospital), "cmp" (named CMP or CMPEA, or anything else), for same_structure. A
-    FINESS "CMP CATTG" unit is both a CMP and a CATTG.
+    Kinds of a structure from its name: "cattp" (CATTP, CATTG, or spelled
+    out as FINESS often does), "hj" (day hospital), "cmp" (named CMP or
+    CMPEA, or anything else), for same_structure. A FINESS "CMP CATTG" unit
+    is both a CMP and a CATTG.
 
     >>> kinds("CATTG Adult Castelnaudary"), kinds("Hôpital de jour Les Arceaux"), kinds("CMP adultes Pagnol")
     ({'cattp'}, {'hj'}, {'cmp'})
     >>> sorted(kinds("CMP CATTG Adult-Ssc Lavelanet")), sorted(kinds("Hj Pij CMPEA Gignac"))
     (['cattp', 'cmp'], ['cmp', 'hj'])
+    >>> kinds("Centre Activites Therapeutiques et Temps en Groupe"), kinds("Centre d'Accueil Therapeutique a Temps Partiel Lafon")
+    ({'cattp'}, {'cattp'})
+    >>> sorted(kinds("Ctre Medico-Psychologique/Ctre d'Accueil Therapeutique")), sorted(kinds("Centre Medico Psycho Centre Accueil Therapeutique Tps Partie"))
+    (['cattp', 'cmp'], ['cattp', 'cmp'])
     """
     n = norm(name)
-    found = {k for k, r in (("cattp", r"\bCATT"), ("hj", r"\b(HJ|HDJ|HOPITAL DE JOUR)\b"), ("cmp", r"\bCMP(EA|E|IJ|I)?\b")) if re.search(r, n)}
+    found = {
+        k
+        for k, r in (
+            ("cattp", r"\bCATT|\bACCUEIL THERAPEUTIQUE|\bACTIVITES THERAPEUTIQUES ET TEMPS"),
+            ("hj", r"\b(HJ|HDJ|HOPITAL DE JOUR)\b"),
+            ("cmp", r"\bCMP(EA|E|IJ|I)?\b|\bMEDICO PSYCHO"),
+        )
+        if re.search(r, n)
+    }
     return found or {"cmp"}
 
 
