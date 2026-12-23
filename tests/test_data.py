@@ -470,6 +470,19 @@ def test_first_page_goes_ahead_of_the_guide(data: dict) -> None:
     assert not any("Ambalais" in s["a"] for s in data["sectors"]["94I01"]["st"])
 
 
+def test_roger_prevot_pages_date_the_guide_cmps(data: dict) -> None:
+    """The EPS Roger Prévot CMP pages of 92G04 and 92G05 ("first", consulted
+    December 2026) replace the 2018 guide's copy of the same CMP, while the
+    guide's other structures (CATTP Le Pas Sage, Restau-Psy) stay listed and
+    the sector keeps citing the guide."""
+    for code, key, addr, other in (("92G04", "eps-roger-prevot-cmp-92g04-levallois-perret", "86 rue du Président Wilson", "CATTP Le Pas Sage"),
+                                   ("92G05", "eps-roger-prevot-cmp-92g05-la-garenne-colombes", "3 bis rue de l'Aigle", "Restau-Psy")):
+        st = data["sectors"][code]["st"]
+        assert st[0]["g"] == key and st[0]["a"].startswith(addr), code
+        assert sum(s["a"].lower().startswith(addr.lower()) and s["n"].startswith(("CMP", "Centre M")) for s in st) == 1, code
+        assert any(other in s["n"] for s in st) and data["sectors"][code]["d"] == "92", code
+        assert key in data["guides"]
+
 def test_replace_contacts_page_drops_old_guide_address(data: dict) -> None:
     """The psy-mondor contacts page (psy-mondor-contacts-2024, "replace") gives
     the 94G08 CMP at 1 allée Mozart with its phone, which the 2018 guide only

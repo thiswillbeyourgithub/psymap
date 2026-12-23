@@ -3399,6 +3399,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"3 av. de l’Europe, 92300 LEVALLOIS-PERRET",48.89680,2.28335,0.84,housenumber,Avenue de l'Europe,92300,Levallois-Perret,,92044
 92,"3 bis rue Chevreul, 92150 Suresnes",48.86660,2.22369,0.88,housenumber,Rue Chevreul,92150,Suresnes,,92073
 92,"3 bis rue de l'Aigle, 92250 LA GARENNE-COLOMBES",48.91064,2.25396,0.91,housenumber,Rue de l'Aigle,92250,La Garenne-Colombes,,92035
+92,"3 bis rue de l'Aigle, 92250 La Garenne-Colombes",48.91064,2.25396,0.91,housenumber,Rue de l'Aigle,92250,La Garenne-Colombes,,92035
 92,"3 bis rue de l’Aigle, 92250 LA GARENNE-COLOMBES",48.91064,2.25396,0.91,housenumber,Rue de l'Aigle,92250,La Garenne-Colombes,,92035
 92,"3 place Silly, 92211 SAINT-CLOUD CEDEX",48.84385,2.21816,0.78,housenumber,Place de Silly,92210,Saint-Cloud,,92064
 92,"3 rue Gambetta, 92320 CHÂTILLON",48.80034,2.28693,0.97,housenumber,Rue Gambetta,92320,Châtillon,,92020
@@ -3538,6 +3539,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"85 bis av. Albert 1er, 92500 RUEIL-MALMAISON",48.88411,2.17401,0.80,housenumber,Avenue Albert 1er,92500,Rueil-Malmaison,,92063
 92,"86 rue du President Wilson, 92300 LEVALLOIS-PERRET",48.89486,2.28798,0.98,housenumber,Rue du President Wilson,92300,Levallois-Perret,,92044
 92,"86 rue du Président Wilson, 92300 LEVALLOIS-PERRET",48.89486,2.28798,0.98,housenumber,Rue du President Wilson,92300,Levallois-Perret,,92044
+92,"86 rue du Président Wilson, 92300 Levallois-Perret",48.89486,2.28798,0.86,housenumber,Rue du President Wilson,92300,Levallois-Perret,,92044
 92,"87 rue Jules Guesde, 92300 LEVALLOIS-PERRET",48.89567,2.29042,0.98,housenumber,Rue Jules Guesde,92300,Levallois-Perret,,92044
 92,"89 rue Veuve Lacroix, 92000 NANTERRE",48.90300,2.23010,0.97,housenumber,Rue Veuve Lacroix,92000,Nanterre,,92050
 92,"9 av. Beauséjour, 92500 RUEIL-MALMAISON",48.88471,2.17001,0.83,housenumber,Avenue Beauséjour,92500,Rueil-Malmaison,,92063

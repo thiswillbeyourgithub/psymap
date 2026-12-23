@@ -430,6 +430,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-haut-anjou-psychiatrie": transcribed_cmps.py (Mayenne, web page, keep_finess).
 - "ptsm53-*": transcribed_cmps.py (Mayenne, web pages, keep_finess for the adult ones).
 - "ch-gers-carte": transcribed_cmps.py (Gers).
+- "eps-roger-prevot-cmp-*": transcribed_cmps.py (Hauts-de-Seine, web pages, first).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -10639,6 +10640,29 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "4bd98aeaa766f68e2ee3857dd982b6590817f651cc2eef12c5fa12f386c1fc68",
         "file": "psy-mondor-contacts-2024.html",
         "replace": True,
+    },
+    # Pages of the CMPs of the EPS Roger Prévot for 92G04 (Levallois-Perret) and 92G05 (La Garenne-Colombes),
+    # the two north Hauts-de-Seine sectors without Santé.fr fiche: undated, consulted in December 2026, first in
+    # their sector before the 2018 Psycom guide, which stays cited with its own date. Wayback capture pending.
+    "eps-roger-prevot-cmp-92g04-levallois-perret": {
+        "name": "Page « CMP adultes de Levallois-Perret » (92G04), site de l'EPS Roger Prévot, consultée en décembre 2026",
+        "title": "EPS Roger Prévot, CMP adultes de Levallois-Perret (92G04)",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.eps-rogerprevot.fr/0/9/6/21",
+        "archive_pending": True,
+        "sha256": "cc0ab20677e1033b3b8eae43fef5154f8bc62cccd2dfc1ce50547fe25124253f",
+        "file": "eps-roger-prevot-cmp-92g04-levallois-perret-2026.html",
+        "first": True,
+    },
+    "eps-roger-prevot-cmp-92g05-la-garenne-colombes": {
+        "name": "Page « CMP adultes de La Garenne-Colombes » (92G05), site de l'EPS Roger Prévot, consultée en décembre 2026",
+        "title": "EPS Roger Prévot, CMP adultes de La Garenne-Colombes (92G05)",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.eps-rogerprevot.fr/92G05-CMP/9/6/25",
+        "archive_pending": True,
+        "sha256": "6a1b5ff55dc46c3d3a26f10792a2ac5b9a25ff7ea1cd383cb03c7fdac1905c9b",
+        "file": "eps-roger-prevot-cmp-92g05-la-garenne-colombes-2026.html",
+        "first": True,
     },
 }
 
