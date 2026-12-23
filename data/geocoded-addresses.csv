@@ -1696,6 +1696,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 64,Rue Jeanne Sibas – 64130 MAULEON,43.22320,-0.88743,0.69,street,Rue Jeanne de Sibas,64130,Mauléon-Licharre,,64371
 64,Rue Jeanne de Sibas – 64130 MAULEON,43.22320,-0.88743,0.76,street,Rue Jeanne de Sibas,64130,Mauléon-Licharre,,64371
 64,"avenue d'Espagne, 64250 Cambo-les-Bains",43.35796,-1.40762,0.96,street,Avenue d'Espagne,64250,Cambo-les-Bains,,64160
+65,"1 avenue de Saint-Plancard, 31800 Saint-Gaudens",43.17115,0.57518,0.65,housenumber,Route de Saint Gaudens,31580,Saint-Plancard,,31513
 65,"1 rue de l'Assomption, Lourdes",43.10137,-0.05573,0.96,housenumber,Rue de l'Assomption,65100,Lourdes,,65286
 65,"1, rue St Orens, 65400 Argelès-Gazost",43.00381,-0.10317,0.83,housenumber,Rue Saint-Orens,65400,Argelès-Gazost,,65025
 65,"1, rue Th. Gautier, 65000 Tarbes",43.23386,0.07559,0.74,housenumber,Rue Théophile Gautier,65000,Tarbes,,65440
