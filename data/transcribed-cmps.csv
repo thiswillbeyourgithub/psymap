@@ -1466,17 +1466,6 @@ sante-fr-cmp-unite-du-tout-petit-danton-92i01,0,92I01,CMP Unité du tout-petit D
 sante-fr-cmp-enfants-gennevilliers-92i01,0,92I01,CMP enfants des Petites Murailles,"18 Rue des Petites Murailles, 92230 Gennevilliers",01 41 47 94 80,
 sante-fr-cmp-enfants-levallois-92i01,0,92I01,CMP enfants de Levallois,"7 Rue Camille Desmoulins, 92300 Levallois-Perret",01 41 34 07 20,
 sante-fr-cmp-enfants-villeneuve-92i01,0,92I01,CMP enfants de Villeneuve,"36 Quai d’Asnières, 92390 Villeneuve-la-Garenne",01 41 47 90 80,
-sante-fr-cmp-94g01-fontenay-ch-les-murets,0,94G01,CMP de Fontenay-sous-Bois,"24 Rue Mot, 94120 Fontenay-sous-Bois",01 48 76 47 45,
-sante-fr-cmp-94g16-rue-du-cadran,0,94G16,CMP de Charenton-le-Pont,"Rue du Cadran, 94220 Charenton-le-Pont",01 49 77 00 43,
-sante-fr-cmp-94g16-rue-du-g-leclerc,0,94G16,CMP d'Alfortville,"9 Avenue du Général Leclerc, 94140 Alfortville",01 41 79 18 22,
-sante-fr-cmp-adolescents-le-campa-de-choisy-94i04-tour-pablo-picasso,0,94I04,CMP adolescents Le CAMPA de Choisy-le-Roi,"3 Avenue Pablo Picasso, 94600 Choisy-le-Roi",01 48 84 23 05,
-sante-fr-cmp-adolescents-vincennes-94i02-rue-dohis,0,94I02,CMP adolescents de Vincennes,"6 Rue Dohis, 94300 Vincennes",01 43 28 25 85,
-sante-fr-cmp-cattp-adultes-perreux-sur-marne-pole-94g02,0,94G02,CMP CATTP adultes du Perreux-sur-Marne,"2 Rue Louis Gourlet, 94170 Le Perreux-sur-Marne",01 43 24 22 71,
-sante-fr-cmp-la-varenne-94g05-ch-les-murets,0,94G05,CMP de La Varenne,"8 Boulevard de Champigny, 94210 Saint-Maur-des-Fossés",01 41 81 45 45,
-sante-fr-cmp-nogent-sur-marne-94g02,0,94G02,CMP de Nogent-sur-Marne,"66 Rue de Coulmiers, 94130 Nogent-sur-Marne",01 48 71 02 07,
-sante-fr-cmp-unite-mobile-rehabilitation-autonomie-vincennes-94g01,0,94G01,CMP unité mobile réhabilitation autonomie de Vincennes,"70 Rue de Fontenay, 94300 Vincennes",01 43 28 96 18,
-sante-fr-cmp-villeneuve-le-roi-et-son-antenne-94i04,0,94I04,CMP enfants de Villeneuve-le-Roi,"65 Avenue de la République, 94290 Villeneuve-le-Roi",01 45 97 73 18,
-sante-fr-ctre-medico-psychologique-secteur-94g04-villiers,0,94G04,CMP de Villiers-sur-Marne,"12 Rue de Chennevières, 94350 Villiers-sur-Marne",01 49 41 93 93,
 sante-fr-cmp-montlucon-ouest-03g06,0,03G06,CMP adultes Lakanal de Montluçon,"10 Rue Lakanal, 03100 Montluçon",04 70 02 81 10,
 sante-fr-cmp-sainte-agnes-secteur-13g13,0,13G13,CMP Sainte-Agnès,"1 Rue Sainte-Agnès, 13004 Marseille",04 91 70 90 72,
 sante-fr-cmp-enfant-plougastel-29i01,0,29I01,CMP enfants de Plougastel-Daoulas,"Maison de l’enfance, 29470 Plougastel-Daoulas",02 98 01 50 47,
@@ -1679,3 +1668,52 @@ psysudparis-94i06,0,94I06,Centre médico-psychologique de Villejuif,"3 passage d
 psysudparis-94i06,0,94I06,Centre d'activités thérapeutiques de Cachan,"4, avenue Carnot, 94230 Cachan",01 42 11 79 28,
 psysudparis-94i06,0,94I06,Centre de jour Misès,"7, rue Benserade, 94250 Gentilly",01 42 11 27 95,
 psysudparis-94i06,0,94I06,Hôpital de jour Astronef,"7, rue Benserade, 94250 Gentilly",01 42 11 27 80,
+hpevm-94g01,2,94G01,CMP de Fontenay,"24, rue Mot, 94120 Fontenay-sous-Bois",01 48 76 47 45,
+hpevm-94g01,2,94G01,CATTP de Fontenay,"24, rue Mot, 94120 Fontenay-sous-Bois",01 48 76 47 47,
+hpevm-94g01,2,94G01,CMP Artemisia,"70, rue de Fontenay, 94300 Vincennes",01 43 28 96 18,
+hpevm-94g01,2,94G01,Hôpital de jour,"8, rue Anatole France, 94120 Fontenay-sous-Bois",01 48 75 21 63,
+hpevm-94g02,2,94G02,CMP de Nogent,"66, rue de Coulmiers, 94130 Nogent-sur-Marne",01 48 71 02 07,
+hpevm-94g02,2,94G02,CMP du Perreux,"2, rue Louis Gourlet, 94170 Le Perreux-sur-Marne",01 43 24 22 71,
+hpevm-94g02,2,94G02,Hôpital de Jour Daumezon,"3, rue Gustave Lebègue, 94130 Nogent-sur-Marne",01 48 73 41 82,
+hpevm-94g02,2,94G02,CATTP,"2, rue Louis Gourlet, 94170 Le Perreux-sur-Marne",01 43 24 22 71,même adresse que le CMP du Perreux
+hpevm-94g03,2,94G03,CMP La Tourelle,"4-6bis, rue des Chrysanthèmes, 94500 Champigny-sur-Marne",01 53 88 10 10,
+hpevm-94g03,2,94G03,Centre d'accueil Amado,"4-6bis, rue des Chrysanthèmes, 94500 Champigny-sur-Marne",01 53 88 10 18,
+hpevm-94g03,2,94G03,Hôpital de jour Modigliani,"8, rue des Chrysanthèmes, 94500 Champigny-sur-Marne",01 48 80 91 18,
+hpevm-94g03,2,94G03,Centre d'accueil thérapeutique à temps partiel,"4-6bis, rue des Chrysanthèmes, 94500 Champigny-sur-Marne",01 48 80 91 18,
+hpevm-94g04,2,94G04,Centre médico-psychologique (CMP),"12bis, rue de Chennevières, 94350 Villiers-sur-Marne",01 49 41 93 93,
+hpevm-94g04,2,94G04,Hôpital de jour,"12, rue de Chennevières, 94350 Villiers-sur-Marne",01 49 30 74 78,
+hpevm-94g04,2,94G04,Centre d'accueil thérapeutique à temps partiel (CATTP) Espace « Henriette Zéphir »,"28, Clos des Perroquets, 94500 Champigny-sur-Marne",01 55 98 10 56,
+hpevm-94g05,2,94G05,Centre médico-psychologique Jean Moulin à Saint-Maur (CMP),"8, boulevard de Champigny, 94100 Saint-Maur-des-Fossés",01 41 81 45 45,ou 01 41 81 45 50
+hpevm-94g05,2,94G05,Centre de consultations de Joinville-le-Pont,"18, avenue Joyeuse, 94340 Joinville-le-Pont",01 48 89 63 00,ou 01 48 89 63 86; consultations médicales et psychologiques seulement
+hpevm-94g05,2,94G05,Hôpital de jour,"8, boulevard de Champigny, 94100 Saint-Maur-des-Fossés",01 41 81 45 45,ou 01 41 81 45 50
+hpevm-94g05,2,94G05,Centre d'accueil thérapeutique à temps partiel (CATTP),"8, boulevard de Champigny, 94100 Saint-Maur-des-Fossés",01 41 81 45 45,ou 01 41 81 45 50
+hpevm-94g16,2,94G16,CMP Mary Barnes,"1, rue de l'Abreuvoir, 94220 Charenton-le-Pont",01 49 77 00 43,
+hpevm-94g16,2,94G16,Accueil de crise,"1, rue de l'Abreuvoir, 94220 Charenton-le-Pont",01 49 77 00 43,au CMP Mary Barnes
+hpevm-94g16,2,94G16,CATTP,"1, rue de l'Abreuvoir, 94220 Charenton-le-Pont",01 49 77 00 43,au CMP Mary Barnes
+hpevm-94g16,2,94G16,CMP Les Lilas,"9, rue du Général Leclerc, 94140 Alfortville",01 41 79 18 22,
+hpevm-94g16,2,94G16,Hôpital de jour,"9, rue du Général Leclerc, 94140 Alfortville",01 41 79 18 22,au CMP Les Lilas
+hpevm-94g16,2,94G16,CATTP,"9, rue du Général Leclerc, 94140 Alfortville",01 41 79 18 22,au CMP Les Lilas
+hpevm-94i02,2,94I02,CMP de Vincennes,"7, rue Monmory, 94300 Vincennes",01 43 28 26 83,
+hpevm-94i02,2,94I02,CMP de Fontenay,"24, rue Emile Roux, 94120 Fontenay-sous-Bois",01 48 75 19 00,
+hpevm-94i02,2,94I02,CMP de Joinville-le-Pont,"18, avenue Joyeuse, 94340 Joinville-le-Pont",01 42 83 53 84,
+hpevm-94i02,2,94I02,CMP de Saint-Maur,"42, avenue Victor Hugo, 94100 Saint-Maur-des-Fossés",01 48 86 03 88,
+hpevm-94i02,2,94I02,CATTP Entr'autres,"42, avenue Victor Hugo, 94100 Saint-Maur-des-Fossés",01 48 86 03 88,
+hpevm-94i02,2,94I02,CMP pour Adolescents,"6, rue Dohis, 94300 Vincennes",01 43 28 25 85,
+hpevm-94i02,2,94I02,CATTP Ado,"112, rue de Lagny, 93100 Montreuil",01 41 72 06 66,en Seine-Saint-Denis
+hpevm-94i02,2,94I02,CATTP La Marelle,"7, rue Monmory, 94300 Vincennes",01 43 28 77 78,
+hpevm-94i02,2,94I02,Hôpital de Jour Le 124,"8-10, rue de Neuilly, 94120 Fontenay-sous-Bois",01 43 98 10 24,
+hpevm-94i02,2,94I02,CCASA (centre communautaire d'accueil et de soins pour adolescents),"112, rue de Lagny, 93100 Montreuil",01 41 72 06 60 / 01 41 72 06 61,en Seine-Saint-Denis
+hpevm-94i0304,2,94I03,CMP Charenton et unité périnatalité La Maisonnée,"33, avenue Anatole France, 94220 Charenton-le-Pont",01 48 93 29 29,
+hpevm-94i0304,2,94I03,CMP Alfortville,"52, rue Jules Guesde, 94140 Alfortville",01 45 21 04 80,
+hpevm-94i0304,2,94I04,CMP Choisy Gambetta et unité de périnatalité,"16, avenue Gambetta, 94600 Choisy-le-Roi",01 48 52 44 44,
+hpevm-94i0304,2,94I04,CMP Les Moussaillons,"43, avenue Louis Luc, 94600 Choisy-le-Roi",01 48 53 45 69,
+hpevm-94i0304,2,94I03,CMP Maisons-Alfort APSI,"9, rue Victor Hugo, 94700 Maisons-Alfort",01 43 76 90 30,géré par l'APSI
+hpevm-94i0304,2,94I03,CMP adolescents Georges Pérec,"31, rue Marcel Bourdarias, 94140 Alfortville",01 41 79 29 18,
+hpevm-94i0304,2,94I04,CMP adolescents CAMPA,"43, avenue Louis Luc, 94600 Choisy-le-Roi",01 48 84 23 05,
+hpevm-94i0304,2,94I03,CATTP Jacques Prévert,"52, rue Jules Guesde, 94140 Alfortville",01 45 18 78 60,
+hpevm-94i0304,2,94I04,CATTP La clairière,"16, avenue Gambetta, 94600 Choisy-le-Roi",01 48 52 44 44,
+hpevm-94i0304,2,94I04,CATTP Les petits bateaux,"43, avenue Louis Luc, 94600 Choisy-le-Roi",01 45 97 73 18,
+hpevm-94i0304,2,94I03,Hôpital de jour François Truffaut,"54/56, rue Édouard Vaillant, 94140 Alfortville",01 45 18 26 85,
+hpevm-94i0304,2,94I04,Hôpital de jour Un jour bleu,"19, rue Pasteur, 94600 Choisy-le-Roi",01 58 42 00 49,
+hpevm-94i0304,2,94I03,CATTP adolescents Passages,"31, rue M. Bourdarias, 94140 Alfortville",01 41 79 29 18,
+hpevm-94i0304,2,94I04,CATTP adolescents La Traversée,"43, avenue Louis Luc, 94600 Choisy-le-Roi",01 48 84 23 05,

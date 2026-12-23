@@ -295,9 +295,9 @@ test("searchStructures by sector code without department", () => {
 test("searchStructures by name, acronym and meaning", () => {
   assert.equal(names("cmp javel")[0], "CMP Javel");
   assert.equal(names("CATTP rochefort")[0], "CATTP Rochefort");
-  const marcoPolo = "Centre médico-psychologique CMP Marco Polo";
-  assert.equal(names("cmp marco polo")[0], marcoPolo);
-  assert.equal(names("centre medico psychologique marco polo")[0], marcoPolo);
+  const aristote = "Centre médico-psychologique CMP Aristote";
+  assert.equal(names("cmp aristote")[0], aristote);
+  assert.equal(names("centre medico psychologique aristote")[0], aristote);
 });
 
 test("searchStructures groups a structure shared by sectors", () => {

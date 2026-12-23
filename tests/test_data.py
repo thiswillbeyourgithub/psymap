@@ -434,3 +434,15 @@ def test_replace_pages_supersede_the_guide(data: dict) -> None:
     assert g10["st"][0]["a"] == "2, ZAC du port, 41, avenue Louis Luc, 94600 Choisy-le-Roi"
     assert not any("Picasso" in s["a"] for s in g10["st"])
     assert "psysudparis-94g10" in data["guides"]
+
+
+def test_replace_leaflet_splits_its_sectors(data: dict) -> None:
+    """The leaflet of the 94I03/04 pole (hpevm-94i0304, "replace") feeds two
+    sectors by commune: the adolescent CMP of Choisy-le-Roi (CAMPA) is in
+    94I04 at avenue Louis Luc, no longer at 3 avenue Pablo Picasso (Santé.fr
+    fiche), and none of 94I03's Alfortville structures leaks into it."""
+    i03, i04 = data["sectors"]["94I03"], data["sectors"]["94I04"]
+    assert i03["g"] == i04["g"] == "hpevm-94i0304"
+    assert "CMP adolescents CAMPA" in [s["n"] for s in i04["st"]]
+    assert not any("Picasso" in s["a"] or "Alfortville" in s["a"] for s in i04["st"])
+    assert any("Alfortville" in s["a"] for s in i03["st"])
