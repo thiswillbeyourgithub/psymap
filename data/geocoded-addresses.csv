@@ -790,7 +790,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 33,"16, rue des Treytins, 33320 Eysines",44.88056,-0.63289,0.88,street,Rue des Treytins,33320,Eysines,,33162
 33,"17 rue du Pourret, 33410 Cadillac sur Garonne",44.63466,-0.31847,0.89,street,Rue du Pourret,33410,Cadillac-sur-Garonne,,33081
 33,"17, rue du Pourret, 33410 Cadillac-sur-Garonne",44.63466,-0.31847,0.89,street,Rue du Pourret,33410,Cadillac-sur-Garonne,,33081
-33,"189, avenue Marechal Foch, 33500 Libourne",44.92814,-0.24043,0.91,housenumber,Avenue du Maréchal Foch,33500,Libourne,,33243
+33,"189 avenue du Maréchal Foch, 33500 Libourne",44.92814,-0.24043,0.97,housenumber,Avenue du Maréchal Foch,33500,Libourne,,33243
 33,19 Boulevard du Président Wilson 33200 Bordeaux,44.83770,-0.59922,0.91,housenumber,Boulevard du Président Wilson,33000,Bordeaux,,33063
 33,"19, rue Adrien de Chauve, 33250 Pauillac",45.20077,-0.74940,0.89,housenumber,Rue Adrien de Chauvet,33250,Pauillac,,33314
 33,"2 bis rue Pauline Kergomard, 33150 Cenon",44.84875,-0.50765,0.82,street,Rue Pauline Kergomard,33150,Cenon,,33119
@@ -818,7 +818,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 33,"36 cours Maréchal Gallieni, 33400 Talence",44.82442,-0.59080,0.98,housenumber,Cours Maréchal Gallieni,33400,Talence,,33522
 33,4 Chemin de Peyrissol 33390 Blaye,45.13936,-0.65368,0.89,street,Chemin de Peyrissol,33390,Blaye,,33058
 33,"4 place Saint Michel, 33190 La Réole",44.58452,-0.03940,0.95,housenumber,Place Saint-Michel,33190,La Réole,,33352
-33,"4, rue Chanzy, 33220 Sainte-Foy-la-Grande",44.84043,0.21438,0.96,housenumber,Rue Chanzy,33220,Sainte-Foy-la-Grande,,33402
+33,"4 rue Chanzy, 33220 Sainte-Foy-la-Grande",44.84043,0.21438,0.96,housenumber,Rue Chanzy,33220,Sainte-Foy-la-Grande,,33402
 33,"40 rue Geynet, 33670 Créon",44.77381,-0.34984,0.96,housenumber,Rue Geynet,33670,Créon,,33140
 33,"40, rue Geynet, 33670 Créon",44.77381,-0.34984,0.96,housenumber,Rue Geynet,33670,Créon,,33140
 33,"44 rue du Prêche, 33130 Bègles",44.81002,-0.54294,0.97,housenumber,Rue du Preche,33130,Bègles,,33039
@@ -827,7 +827,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 33,49 Rue Henri Groues Dit Abbe Pierre 33240 Saint-André-de-Cubzac,44.99108,-0.45882,0.55,street,Rue Henri Amédée Bellivier,33240,Saint-André-de-Cubzac,,33366
 33,"5 bis lotissement ""Les Jardins des Baries"", 33410 Cadillac sur Garonne",44.64266,-0.31490,0.55,street,Impasse des Jardins,33410,Cadillac-sur-Garonne,,33081
 33,"5, avenue de la Resistance, 33310 Lormont",44.87969,-0.51725,0.96,housenumber,Avenue de la Résistance,33310,Lormont,,33249
-33,"57, rue du Stade, 33710 Pugnac",45.08490,-0.48868,0.95,housenumber,Rue du Stade,33710,Pugnac,,33341
+33,"57 rue du Stade, 33710 Pugnac",45.08490,-0.48868,0.95,housenumber,Rue du Stade,33710,Pugnac,,33341
 33,"570 route de Toulouse, 33140 Villenave d'Ornon",44.78164,-0.56581,0.98,housenumber,Route de Toulouse,33140,Villenave-d'Ornon,,33550
 33,"570, route de Toulouse, 33140 Villenave-d'Ornon",44.78164,-0.56581,0.98,housenumber,Route de Toulouse,33140,Villenave-d'Ornon,,33550
 33,"6, rue de Tivoli, 33480 Castelnau-de-Médoc",45.02794,-0.79918,0.95,housenumber,Rue de Tivoli,33480,Castelnau-de-Médoc,,33104
@@ -931,7 +931,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 37,"13, rue Jacques Monod, 37170 Chambray-lès-Tours",47.34819,0.70732,0.96,housenumber,Rue Jacques Monod,37170,Chambray-lès-Tours,,37050
 37,17 rue Saint Jean - 37500 Chinon,47.17227,0.24782,0.96,housenumber,Rue Saint Jean,37500,Chinon,,37072
 37,"18 rue des écoles – Bât « Val des fleurs », Vouvray",47.41180,0.80287,0.96,housenumber,Rue des Ecoles,37210,Vouvray,,37281
-37,"2, rue de la Charpraie, 37170 Chambray-lès-Tours",47.33383,0.73739,0.96,housenumber,Rue de la Charpraie,37170,Chambray-lès-Tours,,37050
+37,"2 route de Descartes, 37240 Ligueil",47.03918,0.81154,0.95,housenumber,Route de Descartes,37240,Ligueil,,37130
+37,"2 rue de la Charpraie, 37170 Chambray-lès-Tours",47.33383,0.73739,0.96,housenumber,Rue de la Charpraie,37170,Chambray-lès-Tours,,37050
 37,"25, rue de la Douzillère - Joué-Lès-Tours",47.34414,0.65542,0.97,housenumber,Rue de la Douzillère,37300,Joué-lès-Tours,,37122
 37,"27 rue A.Thiphaine – Salle Baric, Monnaie",47.50161,0.78439,0.54,housenumber,Rue Alfred Tiphaine,37380,Monnaie,,37153
 37,"31, rue de la Petite Gare, 37800 Sainte-Maure-de-Touraine",47.10807,0.61184,0.96,housenumber,Rue de la Petite Gare,37800,Sainte-Maure-de-Touraine,,37226
@@ -947,7 +948,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 37,"Rue de la Foulerie, Château-Renault",47.58950,0.90998,0.95,street,Rue de la Foulerie,37110,Château-Renault,,37063
 37,"Rue des Ursulines, 37400 Amboise",47.40595,0.98105,0.96,street,Rue des Ursulines,37400,Amboise,,37003
 37,"Rue des Ursulines, Amboise",47.40595,0.98105,0.96,street,Rue des Ursulines,37400,Amboise,,37003
-37,"route de Descartes, 37240 Ligueil",47.03835,0.80883,0.95,street,Route de Descartes,37240,Ligueil,,37130
 38,"1 allée du Docteur Calmette, 38130 Échirolles",45.14107,5.71757,0.90,housenumber,Allée Docteur Calmette,38130,Échirolles,,38151
 38,"1 bis rue de la Gare, 38120 Saint-Égrève",45.23467,5.67584,0.89,housenumber,rue de la gare,38120,Saint-Égrève,,38382
 38,"1 bis, rue des Thenevaux, 38350 La Mure",44.90498,5.79380,0.89,housenumber,Rue des Thenevaux,38350,La Mure,,38269
@@ -1316,7 +1316,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 50,"place de Bretagne, 50600 Saint-Hilaire-du-Harcouët",48.57061,-1.09581,0.95,street,Place de Bretagne,50600,Saint-Hilaire-du-Harcouët,Saint-Hilaire-du-Harcouët,50484
 50,"rue de la Barberie, 50400 Granville",48.83529,-1.58153,0.96,street,Rue de la Barberie,50400,Granville,,50218
 51,"1, rue Brûlé-Barbey, 51170 Fismes",49.30877,3.68069,0.96,housenumber,Rue Brule Barbey,51170,Fismes,,51250
-51,"11, rue des Ecoles, 51170 Fismes",49.30854,3.68217,0.95,housenumber,Rue des Ecoles,51170,Fismes,,51250
+51,"11 rue des Écoles, 51170 Fismes",49.30854,3.68217,0.95,housenumber,Rue des Ecoles,51170,Fismes,,51250
 51,"14, quai Notre Dame, 51000 Châlons-en-Champagne",48.95851,4.36215,0.96,housenumber,Quai Notre-Dame,51000,Châlons-en-Champagne,,51108
 51,"2 Impasse de l’Isle, 51800 Sainte-Menehould",49.08992,4.89194,0.95,housenumber,Impasse de l’Isle,51800,Sainte-Menehould,,51507
 51,"3 rue Saint-Joseph, 51000 Châlons-en-Champagne",48.96065,4.36505,0.97,housenumber,Rue Saint-Joseph,51000,Châlons-en-Champagne,,51108
