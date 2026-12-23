@@ -3014,6 +3014,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 89,"rue Louise et Léon Vernis, 89100 Sens",48.20570,3.29254,0.96,street,Rue Louise et Léon Vernis,89100,Sens,,89387
 90,"2 Avenue des Usines, 90000 Belfort",47.64144,6.84883,0.96,housenumber,Avenue des Usines,90000,Belfort,,90010
 90,"5 Rue de Froideval, 90800 Bavilliers",47.61622,6.84072,0.95,housenumber,Rue de Froideval,90800,Bavilliers,,90008
+90,"53 boulevard Renaud de Bourgogne, 90 000 Belfort",47.63162,6.84804,0.91,housenumber,Boulevard Renaud de Bourgogne,90000,Belfort,,90010
 91,"1 ter, clos Nollet, 91200 Athis-Mons",48.71421,2.39479,0.80,street,Clos Nollet,91200,Athis-Mons,,91027
 91,"1, allée Louis Blériot, 91270 Vigneux-sur-Seine",48.70178,2.42460,0.96,housenumber,Allee Louis Bleriot,91270,Vigneux-sur-Seine,,91657
 91,"1, allée Molière, 91460 Marcoussis",48.64211,2.22096,0.95,housenumber,Allée Molière,91460,Marcoussis,,91363

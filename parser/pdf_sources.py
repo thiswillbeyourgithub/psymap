@@ -436,6 +436,7 @@ being reviewed. Each one is parsed by its own module:
 - "asm13-cmp-paumelle-75g12": transcribed_cmps.py (Paris, web page, first).
 - "ahsm-cmp-secteur-63g04", "ahsm-cmp-secteur-63g07": transcribed_cmps.py (Puy-de-Dôme, 2021 web pages).
 - "cra-alsace-diagnostic-enfant": transcribed_cmps.py (Haut-Rhin, child sector services by sector code).
+- "csm-nfc-annuaire": transcribed_cmps.py (Territoire de Belfort, the CPG Belfort of sector 90G03).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11383,6 +11384,17 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "11c70ded76ae2176b833355efe580bcf60e14e7e10b6b83d4ac4c3fe216babd7",
         "file": "cra-alsace-diagnostic-enfant-2026.html",
+    },
+    # Annuaire de la Coordination santé mentale Nord Franche-Comté: the fiche of the CPG Belfort (AHBFC) says it takes care of the adult sector 90G03 outside the hospital. 90G03 is the current code of the Belfort adult psychiatry (the PTSM 2019-2023 merges 90G01 and 90G02), the ANAP list still has 90G01 and 90G02, so both get this CMP.
+    "csm-nfc-annuaire": {
+        "name": "Annuaire de la Coordination santé mentale Nord Franche-Comté, 2026",
+        "title": "Coordination santé mentale Nord Franche-Comté, annuaire",
+        "edition": "2026",
+        "url": "https://coordination-sante-mentale.fr/annuaire--1643810185.html",
+        "archive": "https://web.archive.org/web/20261219073624id_/https://coordination-sante-mentale.fr/annuaire--1643810185.html",
+        "pinned": "archive",
+        "sha256": "3c6f6899cdbf5d7bf63faf741574a2002d715dd85ed44e370f448102ee1c9c68",
+        "file": "csm-nfc-annuaire-2026.html",
     },
 }
 
