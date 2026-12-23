@@ -349,7 +349,7 @@ Le guide Psycom de Paris nomme la plupart des structures par leur seul type (« 
 
 `parser/ghu_parser.py` rapproche les deux guides par adresse et type. Le nom GHU devient un alias : cherchable et affiché sous la structure, sans remplacer le nom Psycom.
 
-Ce guide est aussi la source datée (janvier 2024) des CMP de 8 secteurs parisiens que seul le guide Psycom 2021 listait : il est donc obligatoire, téléchargé et vérifié (SHA-256) comme les autres. Un téléchargement coupé par le serveur est retenté.
+Ce guide est aussi la source datée (janvier 2024) des CMP de 11 secteurs parisiens que seul le guide Psycom 2021 listait : il est donc obligatoire, téléchargé et vérifié (SHA-256) comme les autres. Un téléchargement coupé par le serveur est retenté.
 
 </details>
 

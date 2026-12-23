@@ -486,13 +486,15 @@ def test_roger_prevot_pages_date_the_guide_cmps(data: dict) -> None:
 def test_ghu_guide_dates_the_2021_paris_guide(data: dict) -> None:
     sec = data["sectors"]
     ghu = "ghu-paris-guide-2024"
-    for code in ("75G04", "75G13", "75G17", "75G22", "75I03", "75I06", "75I08", "75I11"):
+    for code in ("75G04", "75G13", "75G14", "75G15", "75G16", "75G17", "75G22", "75I03", "75I06", "75I08", "75I11"):
         assert sec[code]["st"][0]["g"] == ghu, code
     # the 2021 guide's CMP gave way to the same one, not listed twice
     assert sum(s["n"] == "CMP" and "Varenne" in s["a"] for s in sec["75G04"]["st"]) == 1
     assert any(s["n"] == "CMP Ridder Adolescents" for s in sec["75I06"]["st"])
-    # left out: a Santé.fr fiche (75G18), a different street number (75G27), a site unit (75G16)
-    assert not any(s.get("g") == ghu for s in sec["75G18"]["st"] + sec["75G27"]["st"] + sec["75G16"]["st"])
+    # the CMP keeps the site the 2021 guide groups it under
+    assert sec["75G16"]["st"][0]["site"] == "CMP Centre Eugène Millon"
+    # left out: a Santé.fr fiche (75G18), a different street number (75G27)
+    assert not any(s.get("g") == ghu for s in sec["75G18"]["st"] + sec["75G27"]["st"])
 
 
 def test_sante_fr_fiches_date_the_2021_paris_guide(data: dict) -> None:

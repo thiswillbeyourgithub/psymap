@@ -23,7 +23,8 @@ test("esc", () => {
 
 test("structure of a site unit keeps the site name and address", () => {
   // 15e: "CMP Centre Eugène Millon / 3-5, rue Eugène Millon" heads "CMP
-  // Vaugirard", "CMP Grenelle" and "CMP Javel", one phone per sector.
+  // Vaugirard", "CMP Grenelle" and "CMP Javel", one phone per sector; the
+  // GHU guide dates the CMP and the site stays.
   const s = data.sectors["75G16"];
   const i = s.st.findIndex((x) => x.n === "CMP Javel");
   assert.ok(i >= 0);
@@ -38,7 +39,7 @@ test("structure of a site unit keeps the site name and address", () => {
     aliases: [],
     group: null,
     web: "",
-    src: "",
+    src: "ghu-paris-guide-2024",
   });
 });
 
