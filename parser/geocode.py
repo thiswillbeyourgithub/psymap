@@ -42,7 +42,9 @@ only when:
 Before sending, `query_text` drops what the geocoder cannot read: postal
 boxes ("BP 65714", "Cedex 1") and the names of buildings or hospitals
 printed before the street ("Hôpital Albert Chenevier, Pavillon Rist, 40, rue
-de Mesly, 94010 Créteil Cedex" is sent as "40, rue de Mesly, 94010 Créteil").
+de Mesly, 94010 Créteil Cedex" is sent as "40, rue de Mesly, 94010 Créteil"),
+buildings, floors and doors ("Bâtiment P", "2e étage", "Porte P23") and what
+follows the town.
 
 Written with Claude Code.
 """
@@ -71,6 +73,13 @@ MAX_QUERY = 200
 
 POSTCODE_RE = re.compile(r"\b(\d{5})\b")
 BOX_RE = re.compile(r"\b(?:cedex(?:\s*\d+)?|(?:BP|CS|TSA)\s*\d+)\b", re.IGNORECASE)
+# Segments naming a building, a floor or a door ("Bâtiment P", "2ème étage",
+# "Porte P23"): never part of a street, they only blur the answer.
+NOISE_RE = re.compile(
+    r"(?:b[aâ]t(?:iment)?\b|porte\s+(?:n°\s*)?[a-z]?\d|entr[ée]e\b|[ée]tage\b|niveau\b|immeuble\b|pavillon\b|unit[ée]\b"
+    r"|\d+\s*(?:er|e|[eè]me)\s+[ée]tage\b)",
+    re.IGNORECASE,
+)
 # Words of a street name that do not tell streets apart.
 GENERIC = set(
     "rue avenue boulevard place chemin route impasse allee quai cours square residence cite lotissement "
@@ -177,6 +186,14 @@ def query_text(address: str) -> str:
     'Place Charles de Gaulle, 88150 Thaon-les-Vosges'
     >>> query_text("30, rue Ampère, MANOSQUE, 04100")
     '30, rue Ampère, 04100 MANOSQUE'
+    >>> query_text("12, rue du Val d’Osne, Bâtiment P, 94410 Saint-Maurice, Unité Louise Michel, Porte P23")
+    '12, rue du Val d’Osne, 94410 Saint-Maurice'
+    >>> query_text("45, porte de la ville 73330 PONT DE BEAUVOISIN")
+    '45, porte de la ville 73330 PONT DE BEAUVOISIN'
+    >>> query_text("21, rue Thiers, 88000, Epinal, Porte 2")
+    '21, rue Thiers, 88000, Epinal'
+    >>> query_text("Muzillac (56190), 3 rue du Stade")
+    'Muzillac (56190), 3 rue du Stade'
     """
     text = BOX_RE.sub("", address)
     parts = [p.strip() for p in re.split(r",|\s[-–]\s", text)]
@@ -190,6 +207,13 @@ def query_text(address: str) -> str:
     first = next((i for i, p in enumerate(parts) if re.search(r"\d", p)), 0)
     if first and not POSTCODE_RE.fullmatch(parts[first].split()[0]):
         parts = parts[first:]
+    parts = [p for p in parts if POSTCODE_RE.search(p) or not NOISE_RE.match(p)] or parts
+    # What follows the town is a building or a door too, unless the town
+    # comes first ("Muzillac (56190), 3 rue du Stade") or the postcode stands
+    # alone before it ("21, rue Thiers, 88000, Epinal").
+    town = max((i for i, p in enumerate(parts) if POSTCODE_RE.search(p)), default=0)
+    if town:
+        parts = parts[: town + 1 + bool(POSTCODE_RE.fullmatch(parts[town]))]
     return ", ".join(parts)[:MAX_QUERY]
 
 

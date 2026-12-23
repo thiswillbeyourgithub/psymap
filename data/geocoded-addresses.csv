@@ -97,7 +97,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 04,"EHPAD SRR Korian le Verdon, route de Riez, GRÉOUX-LES-BAINS, 04800",,,0.00,,,,,,
 04,"Hôpital local, 8, rue Maurin, BARCELONNETTE, 04400",44.38750,6.64954,0.95,housenumber,Rue Maurin,04400,Barcelonnette,,04019
 04,"Rue de l'Ancienne Maternité, Site Romieu, DIGNE-LES-BAINS, 04000",,,0.00,,,,,,
-04,"Rue de l'Eden, Le Manuesca, 3e étage, MANOSQUE, 04100",43.82654,5.79024,0.58,municipality,,04100,Manosque,,04112
+04,"Rue de l'Eden, Le Manuesca, 3e étage, MANOSQUE, 04100",43.82654,5.79024,0.95,municipality,,04100,Manosque,,04112
 04,"Site Romieu, rue de l'Ancienne Maternité, DIGNE-LES-BAINS, 04000",,,0.00,,,,,,
 04,"Vallée de la Blanche, SEYNE-LES-ALPES, 04140",45.01146,6.12484,0.59,street,Rue de la Vallée-blanche,38860,Les Deux Alpes,Mont-de-Lans,38253
 04,"Zone commerciale Nord, 3, allée des Érables, SISTERON, 04200",44.23804,5.90880,0.96,housenumber,Allée des Érables,04200,Sisteron,,04209
@@ -686,7 +686,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 2A,Rue Vincentello d'Istria 20137 Porto-Vecchio,41.60016,9.27147,0.67,street,Carrughju Vincetellu D'Istria,20137,Porto-Vecchio,,2A247
 2A,Résidence les Mimosas Bât B 20118 Sagone,,,0.00,,,,,,
 2A,"avenue Jean Pandolfi, Imm Marina, 20110 Propriano",41.67457,8.90112,0.59,street,Rue Jean Paul Pandolfi,20110,Propriano,,2A249
-2A,"chemin de Trabacchina, Batiment B, 20090 Ajaccio",41.93651,8.74745,0.47,street,Chemin de Candia,20090,Ajaccio,,2A004
+2A,"chemin de Trabacchina, Batiment B, 20090 Ajaccio",41.94465,8.75122,0.86,street,Chemin de Trabacchino,20090,Ajaccio,,2A004
 2A,"les Jardins de Bodiccione Bat C, 20090 Ajaccio",41.94315,8.74303,0.53,street,Résidence les Jardins d’Ajaccio,20090,Ajaccio,,2A004
 2A,"route d'Arca, Res. Sampiero, 20137 Porto-Vecchio",41.57147,9.22505,0.56,street,Traversa d'Arca,20137,Porto-Vecchio,,2A247
 2A,"route de Bonifacio, Quartier Mazzetta, 20137 Porto-Vecchio",41.57904,9.27519,0.47,street,Strada di Mazzetta,20137,Porto-Vecchio,,2A247
@@ -761,7 +761,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 31,"8, Port St Sauveur, 31400 Toulouse",43.59530,1.45676,0.76,housenumber,Port Saint Sauveur,31000,Toulouse,,31555
 31,"95 Rue de Louge, 31600 Muret",43.46084,1.32916,0.97,housenumber,Rue de Louge,31600,Muret,,31395
 31,"975 avenue de Villaudric, 31620 Fronton",43.83517,1.40076,0.96,housenumber,Avenue de Villaudric,31620,Fronton,,31202
-31,"Hôpital La Grave, pavillon Jean de Veyer",44.48313,1.54009,0.37,street,Chemin de la Grave,46330,Saint Géry-Vers,Vers,46268
+31,"Hôpital La Grave, pavillon Jean de Veyer",48.65722,-3.63415,0.37,street,Rue de l'Hôpital,22310,Plestin-les-Grèves,,22194
 31,Pavillon Laporte,50.63100,3.10674,0.54,street,Pavillon Lamartine,59260,Lille,Hellemmes,59350
 31,"Place Lange, 31000 Toulouse",43.60083,1.43409,0.84,street,Place Lange,31300,Toulouse,,31555
 32,"10 cité Sainte Claire, 32100 CONDOM",43.95357,0.37794,0.96,housenumber,Cite Sainte Claire,32100,Condom,,32107
@@ -774,7 +774,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 32,"35 bis route de Toulouse, 32600 L'Isle Jourdain",43.61046,1.09886,0.91,housenumber,Route de Toulouse,32600,L'Isle-Jourdain,,32160
 32,"44, avenue de Verdun, 32600 L'Isle Jourdain",43.61502,1.08654,0.97,housenumber,Avenue de Verdun,32600,L'Isle-Jourdain,,32160
 32,"49 rue du Marcadieu, 32130 SAMATAN",43.49117,0.93195,0.96,housenumber,Rue du Marcadieu,32130,Samatan,,32410
-32,"8, avenue de Chanzy - bât. Germaine Morteau - 2ème étage, 32300",43.51093,0.40355,0.40,housenumber,Avenue Chanzy,32300,Mirande,,32256
+32,"8, avenue de Chanzy - bât. Germaine Morteau - 2ème étage, 32300",43.51093,0.40355,0.58,housenumber,Avenue Chanzy,32300,Mirande,,32256
 32,"Avenue de Chanzy, 32300 Mirande",43.51044,0.40309,0.86,street,Avenue Chanzy,32300,Mirande,,32256
 32,"Le Garri, 6, cours Gambetta, 32700 Lectoure",43.93342,0.62676,0.95,housenumber,Cours Gambetta,32700,Lectoure,,32208
 32,Mairie d'Eauze - Place de la République -BP 20 - 32800 EAUZE,,,0.00,,,,,,
@@ -927,7 +927,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 37,13 rue Paul Louis Courier,43.18239,3.00912,0.97,housenumber,Rue Paul Louis Courier,11100,Narbonne,,11262
 37,"13, rue Jacques Monod, 37170 Chambray-lès-Tours",47.34819,0.70732,0.96,housenumber,Rue Jacques Monod,37170,Chambray-lès-Tours,,37050
 37,17 rue Saint Jean - 37500 Chinon,47.17227,0.24782,0.96,housenumber,Rue Saint Jean,37500,Chinon,,37072
-37,18 rue des écoles – Bât « Val des fleurs »,48.75205,-0.56039,0.58,housenumber,Rue des Ecoles,61100,Flers,,61169
+37,18 rue des écoles – Bât « Val des fleurs »,-21.04934,55.26995,0.98,housenumber,Rue des Écoles,97460,Saint-Paul,,97415
 37,"2, rue de la Charpraie, 37170 Chambray-lès-Tours",47.33383,0.73739,0.96,housenumber,Rue de la Charpraie,37170,Chambray-lès-Tours,,37050
 37,"25, rue de la Douzillère - Joué-Lès-Tours",47.34414,0.65542,0.97,housenumber,Rue de la Douzillère,37300,Joué-lès-Tours,,37122
 37,27 rue A.Thiphaine – Salle Baric,,,0.00,,,,,,
@@ -1112,7 +1112,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 42,"81, boulevard Jean-Baptiste Clement, 42300 Roanne",46.04355,4.08248,0.97,housenumber,Boulevard Jean-Baptiste Clément,42300,Roanne,,42187
 42,"Impasse Albert Camus, 42160 Andrézieux-Bouthéon",45.52637,4.27251,0.96,street,Impasse Albert Camus,42160,Andrézieux-Bouthéon,,42005
 42,"Place Émile Mandrillon, 42130 Boën-sur-Lignon",45.74494,4.00431,0.95,street,Place Émile Mandrillon,42130,Boën-sur-Lignon,,42019
-42,entrée 81 - 83 rue de Charlieu,46.04429,4.07878,0.64,housenumber,Rue de Charlieu,42300,Roanne,,42187
+42,entrée 81 - 83 rue de Charlieu,46.04429,4.07878,0.97,housenumber,Rue de Charlieu,42300,Roanne,,42187
 42,"impasse Albert Camus, 42160 Andrézieux-Bouthéon",45.52637,4.27251,0.96,street,Impasse Albert Camus,42160,Andrézieux-Bouthéon,,42005
 42,"rue Camille Pariat, 42110 Feurs",45.74523,4.22156,0.96,street,Rue Camille Pariat,42110,Feurs,,42094
 43,"17 Chemin de Chabannes, 43120 Monistrol-sur-Loire",45.28920,4.17000,0.96,housenumber,Chemin de Chabannes,43120,Monistrol-sur-Loire,,43137
@@ -1972,7 +1972,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 74,"87, route d'Annecy, Pole Medico Social, 74350 Cruseilles",46.03218,6.10662,0.62,housenumber,Route d'Annecy,74350,Cruseilles,,74096
 74,9 route de Châtillon 74300 Cluses,46.06816,6.58148,0.70,housenumber,Avenue de Châtillon,74300,Cluses,,74081
 74,"9, avenue de Chatillon, 74300 Cluses",46.06816,6.58148,0.96,housenumber,Avenue de Châtillon,74300,Cluses,,74081
-74,Immeuble Le Périclès – Entrée A / 2ème étage – 74370 EPAGNY METZ TESSY,45.93996,6.10679,0.48,street,Chemin de la Couchette,74370,Epagny Metz-Tessy,Metz-Tessy,74112
+74,Immeuble Le Périclès – Entrée A / 2ème étage – 74370 EPAGNY METZ TESSY,45.94230,6.09427,0.79,municipality,,74330,Epagny Metz-Tessy,,74112
 74,Impasse Henri Becquerel 74100 Vétraz-Monthoux,46.18082,6.24747,0.96,street,Impasse Henri Becquerel,74100,Vétraz-Monthoux,,74298
 74,"impasse Henri Becquerel, 74100 Vétraz-Monthoux",46.18082,6.24747,0.96,street,Impasse Henri Becquerel,74100,Vétraz-Monthoux,,74298
 74,"rue Jean Jacques Rousseau, 74230 Thônes",45.88232,6.32652,0.96,street,Rue Jean-Jacques Rousseau,74230,Thônes,,74280
@@ -2080,7 +2080,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"18, rue de Varize, 75016 Paris",48.84221,2.25732,0.97,housenumber,Rue de Varize,75016,Paris,,75116
 75,"18, rue de la Convention, 75015 Paris",48.84511,2.27882,0.99,housenumber,Rue de la Convention,75015,Paris,,75115
 75,"18-20 rue de la Tour d’Auvergne, 4e et 5e étages, 75009 Paris",48.87910,2.34402,0.62,housenumber,Rue Louise-Émilie de La Tour d'Auvergne,75009,Paris,,75109
-75,"18-20, rue d’Auvergne, 4e étage, 75009 Paris",48.87910,2.34402,0.52,housenumber,Rue Louise-Émilie de La Tour d'Auvergne,75009,Paris,,75109
+75,"18-20, rue d’Auvergne, 4e étage, 75009 Paris",48.87839,2.33553,0.63,housenumber,Rue d'Aumale,75009,Paris,,75109
 75,"18-26, rue Goubet, 75019 Paris",48.88588,2.39004,0.87,housenumber,Rue Goubet,75019,Paris,,75119
 75,"180, rue du Faubourg Saint-Antoine, 75012 Paris",48.85019,2.38265,0.98,housenumber,Rue du Faubourg Saint-Antoine,75012,Paris,,75112
 75,"181, avenue Daumesnil, 75012 Paris",48.84049,2.39251,0.98,housenumber,Avenue Daumesnil,75012,Paris,,75112
@@ -2376,7 +2376,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"Site Sainte-Anne, 1, rue Cabanis, Bâtiment Jean Delay, 75014 Paris",48.83023,2.34045,0.56,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, 1, rue Cabanis, Bâtiment Levy Valensi, 75014 Paris",48.83023,2.34045,0.54,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, 1, rue Cabanis, Bâtiment Lévy-Valensi, 75014 Paris",48.83023,2.34045,0.54,housenumber,Rue Cabanis,75014,Paris,,75114
-75,"Site Sainte-Anne, 1, rue Cabanis, Pavillon Benjamin Ball, 2e étage, 75014 Paris",48.83023,2.34045,0.45,housenumber,Rue Cabanis,75014,Paris,,75114
+75,"Site Sainte-Anne, 1, rue Cabanis, Pavillon Benjamin Ball, 2e étage, 75014 Paris",48.83023,2.34045,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, 1, rue Cabanis, Pavillon E, 75014 Paris",48.83023,2.34045,0.69,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, 1, rue Cabanis, Pavillon F, 75014 Paris",48.83023,2.34045,0.69,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, 1, rue Cabanis, Pavillon H, 75014 Paris",48.83023,2.34045,0.69,housenumber,Rue Cabanis,75014,Paris,,75114
@@ -2387,7 +2387,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"Site Sainte-Anne, Pavillon Benjamin Ball, 2e étage, 1, rue Cabanis, 75014 Paris",48.83023,2.34045,0.73,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site des Hôpitaux de Saint-Maurice, 12, rue du Val d’Osne, 94410 Saint-Maurice",48.82023,2.42344,0.97,housenumber,Rue du Val d'Osne,94410,Saint-Maurice,,94069
 75,"Site des Hôpitaux de Saint-Maurice, 12, rue du Val d’Osne, Bâtiment P - Porte 5, 94410 Saint-Maurice",48.82023,2.42344,0.67,housenumber,Rue du Val d'Osne,94410,Saint-Maurice,,94069
-75,"Site des Hôpitaux de Saint-Maurice, 12, rue du Val d’Osne, Bâtiment P, 94410 Saint-Maurice, Unité d’hospitalisation Louise Michel, Porte P23",48.82023,2.42344,0.42,housenumber,Rue du Val d'Osne,94410,Saint-Maurice,,94069
+75,"Site des Hôpitaux de Saint-Maurice, 12, rue du Val d’Osne, Bâtiment P, 94410 Saint-Maurice, Unité d’hospitalisation Louise Michel, Porte P23",48.82023,2.42344,0.97,housenumber,Rue du Val d'Osne,94410,Saint-Maurice,,94069
 76,"1 Rue Auguste Desgenetais, 76170 Lillebonne",49.52219,0.53030,0.96,housenumber,Rue Auguste Desgenetais,76170,Lillebonne,,76384
 76,"1 Rue Denis Papin, Le Petit Quevilly (76140)",49.42114,1.06603,0.92,housenumber,Rue Denis Papin,76140,Le Petit-Quevilly,,76498
 76,"1 Rue Jules Deconihout, MONTVILLE (76710)",49.54210,1.07060,0.91,housenumber,Rue Jules-Deconihout,76710,Montville,,76452
@@ -2861,7 +2861,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 83,"CH George Sand, pavillon Arthur Rimbaud, avenue Jules Renard, 83500 La Seyne-sur-Mer",43.11057,5.87067,0.52,street,avenue jules renard,83500,La Seyne-sur-Mer,,83126
 83,"Centre la Magdeleine, 452 rue du Général Brosset, Fréjus",43.43459,6.74839,0.97,housenumber,Rue du General BROSSET,83600,Fréjus,,83061
 83,"Chemin Saint Pierre, 83170 Brignoles",43.40057,6.06527,0.89,street,Chemin de Saint Pierre,83170,Brignoles,,83023
-83,"Hôpital George Sand, pavillon Toussaint Merle, avenue Jules Renard, 83500 La Seyne-sur-Mer",,,0.00,,,,,,
+83,"Hôpital George Sand, pavillon Toussaint Merle, avenue Jules Renard, 83500 La Seyne-sur-Mer",43.11057,5.87067,0.66,street,avenue jules renard,83500,La Seyne-sur-Mer,,83126
 83,"Rue Blaise Pascal, 83310 Cogolin",43.25569,6.52180,0.96,street,Rue Blaise Pascal,83310,Cogolin,,83042
 83,"Résidence « Le Calamondin », chemin de la Villette, 83400 Hyères",43.10729,6.12471,0.57,street,Chemin de la Vilette,83400,Hyères,,83069
 83,"« L'Aigue-Marine », 169 boulevard Bernard Long, ZA Les Conzacs, 83170 Brignoles",43.40595,6.05404,0.72,housenumber,Boulevard Bernard Long,83170,Brignoles,,83023
@@ -4002,7 +4002,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 94,"CMP du Cadran, 24, rue du Cadran, 94220 Charenton-le-Pont",48.82066,2.41274,0.96,housenumber,Rue du Cadran,94220,Charenton-le-Pont,,94018
 94,"CMP les Lilas, 9, rue du Général Leclerc, 94140 Alfortville",48.80023,2.41983,0.83,housenumber,Avenue du Général Leclerc,94140,Alfortville,,94002
 94,"Centre hospitalier Fondation Vallée, 7, rue Benserade, 94250 Gentilly",48.81049,2.34785,0.96,housenumber,Rue Bensérade,94250,Gentilly,,94037
-94,"Centre hospitalier Intercommunal de Villeneuve Saint Georges, 40, allée de la Source, 94195 Villeneuve-Saint-Georges Cedex, Rez-de-Chaussée porte n°6",48.89921,1.47209,0.30,street,La Vallée de Rez,28260,La Chaussée-d'Ivry,,28096
+94,"Centre hospitalier Intercommunal de Villeneuve Saint Georges, 40, allée de la Source, 94195 Villeneuve-Saint-Georges Cedex, Rez-de-Chaussée porte n°6",48.72317,2.45026,0.90,housenumber,Allée de la Source,94190,Villeneuve-Saint-Georges,,94078
 94,"Centre hospitalier Intercommunal de Villeneuve-Saint-Georges, 40, allée de la Source, 94195 Villeneuve-Saint-Georges",48.72317,2.45026,0.90,housenumber,Allée de la Source,94190,Villeneuve-Saint-Georges,,94078
 94,"Centre hospitalier intercommunal de Créteil, 40, avenue de Verdun, 94000 Créteil",48.79770,2.46454,0.97,housenumber,Avenue de Verdun,94000,Créteil,,94028
 94,"Centre hospitalier les Murets, 17, rue du Général Leclerc, 94510 La Queue-en-Brie",48.78583,2.58047,0.96,housenumber,Rue du Général Leclerc,94510,La Queue-en-Brie,,94060
@@ -4202,7 +4202,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 971,Allée Poinsettias - Bellevue 97170 PETIT-BOURG,16.19817,-61.59347,0.96,street,Bellevue,97170,Petit-Bourg,,97118
 971,"Allée des Cocotiers, Zone de Marquisat 97130 CAPESTERRE BELLE EAU",16.04257,-61.60327,0.75,street,Route de Petit Marquisat,97130,Capesterre-Belle-Eau,,97107
 971,Angle des rues Jean Jaurès 97122 BAIE-MAHAULT,16.26657,-61.58543,0.74,street,Rue jean jaurès,97122,Baie-Mahault,,97103
-971,"Hôpital Joseph RICOU, (Site du CHU de la Guadeloupe), Bâtiment 0 - 1er étage, 97159 POINTE-À-PITRE",16.22770,-61.53105,0.48,street,Carénage,97110,Pointe-à-Pitre,,97120
+971,"Hôpital Joseph RICOU, (Site du CHU de la Guadeloupe), Bâtiment 0 - 1er étage, 97159 POINTE-À-PITRE",16.23619,-61.53776,0.70,municipality,,97110,Pointe-à-Pitre,,97120
 971,Maison ANICETTE - Section Richeval 97111 MORNE-A-L’EAU,16.34078,-61.45708,0.74,locality,,97111,Morne-à-l'Eau,,97116
 971,Route de Bambara Lotissement Peter Toussaint - 97112 GRAND-BOURG,15.88698,-61.30948,0.54,street,Route de Bambara,97112,Grand-Bourg,,97112
 971,Rue Léon Gontrand Damas 97112 GRAND-BOURG,15.88546,-61.31884,0.95,street,Rue Leon Gontrand Damas,97112,Grand-Bourg,,97112
@@ -4221,7 +4221,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 974,3 et 8 rue samuel treuthard,-21.28557,55.41046,0.80,housenumber,Rue Samuel Treuthard,97450,Saint-Louis,,97414
 974,3 ter allée Avé Maria,-20.89171,55.45410,0.70,housenumber,Allée de l'Avé Maria,97400,Saint-Denis,,97411
 974,"31 chemin Moulin Joli - Centre Eucalyptus, Bat B15, RDC",,,0.00,,,,,,
-974,"31 chemin Moulin Joli - Centre Eucalyptus, Bat B16, 1er étage",,,0.00,,,,,,
+974,"31 chemin Moulin Joli - Centre Eucalyptus, Bat B16, 1er étage",-20.92559,55.47124,0.48,housenumber,Chemin des Eucalyptus,97400,Saint-Denis,,97411
 974,31 rue des Dahlias,47.22655,-1.58818,0.98,housenumber,Rue des Dahlias,44100,Nantes,,44109
 974,35 rue des Dahlias,47.22654,-1.58835,0.98,housenumber,Rue des Dahlias,44100,Nantes,,44109
 974,"5 rue Galabé, Piton Saint-Leu",-21.21525,55.29706,0.76,housenumber,Rue Galabe,97424,Saint-Leu,,97413
