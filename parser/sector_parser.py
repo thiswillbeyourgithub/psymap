@@ -1016,14 +1016,17 @@ def is_address(line: str) -> bool:
     -------
     bool
         True for "31-33, rue Henri Rochefort" or "75017 Paris", False for an
-        age range like "2 - 18 ans" or opening hours like "24 heures sur 24".
+        age range like "2 - 18 ans", opening hours like "24 heures sur 24"
+        or a phone line ("01 41 32 24 20" starts with a number too).
 
     Examples
     --------
     >>> is_address("13, rue du Sahel"), is_address("24 heures sur 24, 7 jours sur 7")
     (True, False)
+    >>> is_address("01 41 32 24 20")
+    False
     """
-    if AGE_RE.search(line) or HOURS_RE.match(line):
+    if AGE_RE.search(line) or HOURS_RE.match(line) or PHONE_RE.match(line):
         return False
     return bool(POSTCODE_RE.search(line)) or bool(ADDRESS_START_RE.match(line))
 

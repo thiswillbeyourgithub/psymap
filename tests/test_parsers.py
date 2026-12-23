@@ -613,6 +613,25 @@ def test_parse_block_skips_repeated_name_line() -> None:
     assert [s.name for s in st] == ["Unité de pédopsychiatrie périnatale EPS Ville-Évrard"]
 
 
+def test_parse_block_description_before_phone_is_not_an_address() -> None:
+    """92 guide p21 prints no address for the AJA apartments: the phone
+    line used to count as an address, so the description line before it
+    became one ("(4 places) et studio")."""
+    lines = styled(
+        [
+            ("name", "Appartements à visée"),
+            ("name", "thérapeutique (AJA)"),
+            ("body", "appartement communautaire"),
+            ("body", "(4 places) et studio"),
+            ("body", "01 41 32 24 20"),
+        ]
+    )
+    _, st = parse_block(lines)
+    assert [(s.address, s.note, s.phones) for s in st] == [
+        ("", "appartement communautaire (4 places) et studio", ["01 41 32 24 20"])
+    ]
+
+
 def test_parse_block_drops_wrapped_websites() -> None:
     """93 guide p34, p118 and p133: websites are dropped, and so must be
     their wrapped tails. Regression: "et-jacques-prevert/" and
