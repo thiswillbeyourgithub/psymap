@@ -483,6 +483,16 @@ def test_roger_prevot_pages_date_the_guide_cmps(data: dict) -> None:
         assert any(other in s["n"] for s in st) and data["sectors"][code]["d"] == "92", code
         assert key in data["guides"]
 
+def test_sante_fr_fiches_date_the_2021_paris_guide(data: dict) -> None:
+    sec = data["sectors"]
+    first = sec["75G03"]["st"][0]
+    assert first["g"] == "sante-fr-cmp-cattp-adultes-saint-jacques-75g03" and "01 44 41 41 20" in first["p"]
+    assert {"sante-fr-cmp-armaille-75g20-21", "sante-fr-cmp-salneuve-75g20-21"} <= {s.get("g") for s in sec["75G20-21"]["st"]}
+    # the Rébeval fiche reuses the guide's Goubet phone, so it is left out and Goubet stays listed
+    assert any("Goubet" in s["a"] for s in sec["75I11"]["st"])
+    assert not any(s.get("g", "").startswith("sante-fr-") for s in sec["75I10"]["st"] + sec["75I11"]["st"])
+
+
 def test_sante_fr_fiches_date_the_2018_guide_sectors(data: dict) -> None:
     """The Santé.fr fiches ("first", December 2026) lead the 92 and 94 sectors
     that only had the 2018 Psycom guide: Colombes keeps one CMP with the

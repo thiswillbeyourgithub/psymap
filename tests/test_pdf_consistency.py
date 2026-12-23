@@ -117,17 +117,23 @@ def test_every_sector_phone_is_attributed(data: dict) -> None:
     continues on the next page is not checked past the page break. Neither
     are those of sectors whose guide CMP was replaced by a newer fiche
     (pdf_sources.py "first": a structure citing its own "g"), the guide's
-    phone of that CMP being dropped on purpose.
+    phone of that CMP being dropped on purpose, nor the pages they share with
+    another sector (Paris page 165: 75G17 and 75G18, whose guide CMP gave way
+    to the Saint-Didier fiche).
     """
     known: dict[str, set[str]] = collections.defaultdict(set)
     pages: dict[str, set[int]] = collections.defaultdict(set)
+    replaced: dict[str, set[int]] = collections.defaultdict(set)
     for s in data["sectors"].values():
         if "g" in s:
             continue
         for st in s["st"]:
             known[s["d"]] |= set(st["p"]) | set(st.get("f", []))
-        if s["own"] and not any("g" in st for st in s["st"]):
+        if any("g" in st for st in s["st"]):
+            replaced[s["d"]].add(s["page"])
+        elif s["own"]:
             pages[s["d"]].add(s["page"])
+    pages = {d: p - replaced[d] for d, p in pages.items()}
     missing_pdfs = [d for d in pages if not guide_path(d).exists()]
     if missing_pdfs:
         pytest.skip(f"PDFs not downloaded for {sorted(missing_pdfs)}")
