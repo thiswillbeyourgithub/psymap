@@ -12,6 +12,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
+import geocode  # noqa: E402
 from geocode import Position, accept, add_positions, read_positions, write_positions  # noqa: E402
 
 MOZART = Position(
@@ -97,3 +98,28 @@ def test_built_structure_has_position(data: dict) -> None:
     cmp = next(s for s in data["sectors"]["94G08"]["st"] if "allée Mozart" in s["a"])
     lat, lon = cmp["ll"]
     assert abs(lat - 48.7543) < 0.001 and abs(lon - 2.5044) < 0.001
+
+
+def test_geocode_upload_starts_with_a_byte_order_mark(monkeypatch: pytest.MonkeyPatch) -> None:
+    """The batch endpoint reads a small upload without BOM as Latin-1."""
+    sent = []
+
+    class Answer:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *exc):
+            return False
+
+        def read(self) -> bytes:
+            return b"i,q,latitude,longitude,result_score,result_type,result_street,result_postcode,result_city,result_oldcity,result_citycode\n"
+
+    def urlopen(req, timeout):
+        sent.append(req.data)
+        return Answer()
+
+    monkeypatch.setattr(geocode.urllib.request, "urlopen", urlopen)
+    geocode.geocode([("76", "Rue des Pres, 76400 Fécamp")])
+    csv_part = sent[0].split(b"Content-Type: text/csv\r\n\r\n", 1)[1]
+    assert csv_part.startswith(b"\xef\xbb\xbfi,q\n")
+    assert "Fécamp".encode() in csv_part

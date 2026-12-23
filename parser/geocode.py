@@ -409,7 +409,10 @@ def geocode(addresses: list[tuple[str, str]], url: str = GEOCODE_URL) -> list[Po
         w.writerow(["i", "q"])
         for i, (_, a) in enumerate(batch):
             w.writerow([i, query_text(a)])
-        body, ctype = _multipart([("columns", "q")], "addresses.csv", buf.getvalue().encode("utf-8"))
+        # Without a byte order mark the endpoint guesses the encoding, and
+        # reads a small batch as Latin-1: "Rue des Pres, 76400 Fécamp" became
+        # "FÃ©camp", answered "Chemin des Hauts Camps 76400 Saint-Léonard".
+        body, ctype = _multipart([("columns", "q")], "addresses.csv", buf.getvalue().encode("utf-8-sig"))
         req = urllib.request.Request(url, data=body, headers={"Content-Type": ctype}, method="POST")
         with urllib.request.urlopen(req, timeout=300) as resp:
             answer = resp.read().decode("utf-8-sig")
