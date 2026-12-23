@@ -29,13 +29,16 @@ only when:
 - it is in the right commune: the town printed with the postcode is the
   commune of the answer or its former commune ("Equeurdreville-Hainneville,
   50110 Cherbourg-en-Cotentin"), which drops "1049, route de Montélimar,
-  26200 DIEULEFIT", placed on the route de Dieulefit of Montélimar. A
+  26200 DIEULEFIT", placed on the route de Dieulefit of Montélimar (a typo
+  in the town, "57340 MOHRANGE", is forgiven when the postcode agrees). A
   postcode printed alone must be that of the answer; an address with
   neither ("54 Allée Daret") must name the commune or get an exact house
   number (score 0.8 or more);
 - it is on the right street: at least half of the distinctive words of the
   street of the answer (not "rue", "de", "saint"...) are in the address,
-  give or take a typo. This drops "3, rue Henri Dunant, 91700
+  give or take a typo, or its last one, the surname of a street named
+  after someone ("rue Montaudié" for "Rue Jean Baptiste de Montaudié").
+  This drops "3, rue Henri Dunant, 91700
   Fleury-Mérogis", answered "Rue Hannah Arendt" because the geocoder does
   not know the street.
 
