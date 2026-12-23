@@ -2081,7 +2081,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"18, rue de la Convention, 75015 Paris",48.84511,2.27882,0.99,housenumber,Rue de la Convention,75015,Paris,,75115
 75,"18-20 rue de la Tour d’Auvergne, 4e et 5e étages, 75009 Paris",48.87910,2.34402,0.62,housenumber,Rue Louise-Émilie de La Tour d'Auvergne,75009,Paris,,75109
 75,"18-20, rue d’Auvergne, 4e étage, 75009 Paris",48.87910,2.34402,0.52,housenumber,Rue Louise-Émilie de La Tour d'Auvergne,75009,Paris,,75109
-75,"18-26, rue Goubet, Immeuble Évolution, 75019 Paris",48.88588,2.39004,0.54,housenumber,Rue Goubet,75019,Paris,,75119
+75,"18-26, rue Goubet, 75019 Paris",48.88588,2.39004,0.87,housenumber,Rue Goubet,75019,Paris,,75119
 75,"180, rue du Faubourg Saint-Antoine, 75012 Paris",48.85019,2.38265,0.98,housenumber,Rue du Faubourg Saint-Antoine,75012,Paris,,75112
 75,"181, avenue Daumesnil, 75012 Paris",48.84049,2.39251,0.98,housenumber,Avenue Daumesnil,75012,Paris,,75112
 75,"181, rue du Faubourg Saint-Antoine, 75011 Paris",48.85054,2.38118,0.98,housenumber,Rue du Faubourg Saint-Antoine,75011,Paris,,75111
@@ -2314,7 +2314,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"8 bis, rue Caillaux, 75013 Paris",48.82278,2.36137,0.79,housenumber,Rue Caillaux,75013,Paris,,75113
 75,"8, avenue de la Porte du, Pré Saint-Gervais, 75019 Paris",48.87946,2.40182,0.97,housenumber,Avenue de la Porte du Pré-Saint-Gervais,75019,Paris,,75119
 75,"8, rue Gît-le-Cœur, 75006 Paris",48.85377,2.34260,0.97,housenumber,Rue Gît-Le-Coeur,75006,Paris,,75106
-75,"8, rue Jean Dolfus, 75018 Paris",48.89669,2.33348,0.94,housenumber,Rue Jean Dollfus,75018,Paris,,75118
+75,"8, rue Jean Dollfus, 75018 Paris",48.89669,2.33348,0.97,housenumber,Rue Jean Dollfus,75018,Paris,,75118
 75,"8, rue Pali Kao, 75020 Paris",48.86979,2.38070,0.88,housenumber,Rue de Pali-Kao,75020,Paris,,75120
 75,"8, rue de Lanneau, 75005 Paris",48.84836,2.34662,0.97,housenumber,Rue de Lanneau,75005,Paris,,75105
 75,"8, rue de Santeuil, 75005 Paris",48.83986,2.35461,0.87,housenumber,Rue Santeuil,75005,Paris,,75105
@@ -2356,6 +2356,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"Hôpital de la Pitié-Salpêtrière, 47-83, boulevard de l’Hôpital, 75013 Paris",48.83861,2.36117,0.91,housenumber,Boulevard de l'Hôpital,75013,Paris,,75113
 75,"Hôpital européen Georges Pompidou, 20, rue Leblanc, 75015 Paris",48.83964,2.27376,0.98,housenumber,Rue Leblanc,75015,Paris,,75115
 75,"Impasse Druinot, 75012 Paris",48.84986,2.38062,0.97,street,Impasse Druinot,75012,Paris,,75112
+75,"Institut Paris Brune, 26 boulevard Brune, 3ème étage, 75014 Paris",48.82697,2.30777,0.73,housenumber,Boulevard Brune,75014,Paris,,75114
 75,"Institut Paris Brune, 26, boulevard Brune, 5 et 6es étages, 75014 Paris",48.82697,2.30777,0.66,housenumber,Boulevard Brune,75014,Paris,,75114
 75,"Maison de la Place des Fêtes, 75019 Paris",48.87743,2.39305,0.67,street,Place des Fêtes,75019,Paris,,75119
 75,"Pont d’Arcole, 75004 Paris",48.85427,2.34974,0.73,street,Rue d'Arcole,75004,Paris,,75104

@@ -431,6 +431,7 @@ being reviewed. Each one is parsed by its own module:
 - "ptsm53-*": transcribed_cmps.py (Mayenne, web pages, keep_finess for the adult ones).
 - "ch-gers-carte": transcribed_cmps.py (Gers).
 - "eps-roger-prevot-cmp-*": transcribed_cmps.py (Hauts-de-Seine, web pages, first).
+- "ghu-paris-guide-2024": transcribed_cmps.py (Paris, PDF, first) and ghu_parser.py (search aliases).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -10994,6 +10995,26 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "fd999bb9bf4745d7f0eecc5385dae1da78d0928f30fadb221f0e531383d84193",
         "file": "sante-fr-cmp-chomel-75i09-sud-2026.html",
+        "first": True,
+    },
+    # Paris, GHU Paris « Guide des structures » (janvier 2024, 44 pages), also the source of the search aliases
+    # (ghu_parser.GHU_GUIDE is this entry). It lists the same CMPs as the 2021 Psycom guide, so its CMPs come first in
+    # place of the guide's ones (a newer dated source for the same data). Left out: the sectors whose CMP has a Santé.fr
+    # fiche (75G18: the guide's 29 rue Saint-Didier phone 01 45 65 61 23 differs from the fiche's 01 47 55 63 48),
+    # 75G27 (GHU and FINESS 3-5 rue Lespagnol, guide 35) and 75G14-G16 (same CMPs, but the guide's keep their site
+    # « CMP Centre Eugène Millon », which transcribed rows cannot carry). The GHU website answers 403 to non-browser user agents
+    # (fetch_pdf sends a Firefox one) and sometimes cuts the response short (http.client.IncompleteRead after ~4 MB out
+    # of 4320720 bytes): retry, and compare the hash. Its only Wayback snapshot (20261214113241) is another, smaller file
+    # (3.9 MB, probably cut short the same way), so the archive is pending.
+    # TODO: save it again on web.archive.org and pin it once its hash matches.
+    "ghu-paris-guide-2024": {
+        "name": "« Guide des structures », GHU Paris psychiatrie et neurosciences, janvier 2024",
+        "title": "GHU Paris, guide des structures",
+        "edition": "janvier 2024",
+        "url": "https://www.ghu-paris.fr/sites/default/files/media/downloads/Guide%20des%20structures%20GHU_2024.pdf",
+        "archive_pending": True,
+        "sha256": "0f9aed27a0e221f6ec2b2a4da7ea9f9392029f0360909f680de2478a5d19c0b8",
+        "file": "Guide des structures GHU_2024.pdf",
         "first": True,
     },
 }

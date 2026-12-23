@@ -281,7 +281,7 @@ Chaque page HTML porte sa politique de sécurité du contenu (CSP) dans une bali
 
 ```sh
 python parser/build_data.py serve            # construit si besoin et lance le site
-python parser/build_data.py download         # télécharge les 8 guides Psycom et le guide GHU Paris
+python parser/build_data.py download         # télécharge les guides Psycom, le guide GHU Paris et les documents régionaux
 python parser/build_data.py build            # PDF -> web/data.jsonl (environ 1 min)
 python parser/build_data.py fetch-communes   # met à jour la copie locale des communes officielles
 python parser/build_data.py fetch-ban        # extrait les voies de Paris, Saint-Denis et Montreuil de la Base Adresse Nationale dans data/ban-voies.csv
@@ -316,7 +316,7 @@ Toutes sont désactivées par défaut, sauf `PSYMAP_UMAMI_DNT`. Activer avec `1`
 
 | Variable | Effet |
 |---|---|
-| `PSYMAP_DOWNLOAD_PDFS` | `build` et `serve` téléchargent les PDF manquants. Sinon la construction s'arrête et liste les guides Psycom manquants (le guide GHU Paris, facultatif, donne seulement un avertissement). |
+| `PSYMAP_DOWNLOAD_PDFS` | `build` et `serve` téléchargent les PDF manquants. Sinon la construction s'arrête et liste les PDF manquants. |
 | `PSYMAP_ALLOW_PDF_HASH_MISMATCH` | Accepte un PDF dont le SHA-256 diffère de celui attendu, avec un avertissement. |
 | `PSYMAP_ALLOW_LOCAL_COMMUNES` | Utilise `data/geo-api-communes.json` si geo.api.gouv.fr est injoignable. |
 | `PSYMAP_UMAMI_URL` | Adresse du script umami (par exemple `https://u.example.org/script.js`). Avec `PSYMAP_UMAMI_WEBSITE_ID`, active la mesure d'audience. |
@@ -349,7 +349,7 @@ Le guide Psycom de Paris nomme la plupart des structures par leur seul type (« 
 
 `parser/ghu_parser.py` rapproche les deux guides par adresse et type. Le nom GHU devient un alias : cherchable et affiché sous la structure, sans remplacer le nom Psycom.
 
-Ce guide est facultatif. Il est téléchargé et vérifié (SHA-256) comme les autres. S'il manque ou si le site du GHU est injoignable, la construction continue sans alias, avec un avertissement. Un téléchargement coupé par le serveur est retenté.
+Ce guide est aussi la source datée (janvier 2024) des CMP de 8 secteurs parisiens que seul le guide Psycom 2021 listait : il est donc obligatoire, téléchargé et vérifié (SHA-256) comme les autres. Un téléchargement coupé par le serveur est retenté.
 
 </details>
 
@@ -414,7 +414,7 @@ git config core.hooksPath .githooks
 | `test_pdf_consistency.py` | Sur chaque page d'index, le nombre de lignes extraites vaut la moitié du nombre de codes secteur imprimés. |
 | `test_ghu_parser.py` | Lecture du guide GHU Paris et rapprochement des noms. |
 | `test_identity.py` | Regroupement des copies d'une structure (CPOA écrit de cinq façons) sans fusionner deux services d'un même standard (urgences pédiatriques et psychiatriques). |
-| `test_build_env.py` | SHA-256, téléchargement (reprise, guide GHU facultatif), repli sur les communes locales, réglages umami, serveur local. |
+| `test_build_env.py` | SHA-256, téléchargement (reprise), repli sur les communes locales, réglages umami, serveur local. |
 | `test_pwa.py` | Application installable : chaque fichier de la liste de `sw.js` existe et chaque fichier chargé par les pages y figure, icônes du manifeste. |
 | `test_search.mjs`, `test_common.mjs` | Moteur de recherche, autocomplétion et fonctions partagées (`node --test tests/*.mjs`, aussi lancé par pytest si `node` est installé). Retrouve une rue sur quatre de l'index à partir d'une saisie naturelle. |
 

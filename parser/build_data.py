@@ -52,9 +52,8 @@ Environment variables (a flag is on when set to 1, true, yes or on):
 PSYMAP_DOWNLOAD_PDFS
     `build` and `serve` download the missing PDFs from the hardcoded URLs
     of GUIDES and pdf_sources.PDF_SOURCES. Off by default: the build then stops and says which PDF is
-    missing. The GHU Paris guide (ghu_parser.GHU_GUIDE, source of the
-    search aliases "al" of the Paris structures) is downloaded the same way,
-    but it is optional: without it the build only warns and writes no alias.
+    missing. The GHU Paris guide (also the source of the
+    search aliases "al" of the Paris structures) is one of them.
 PSYMAP_ALLOW_PDF_HASH_MISMATCH
     Accept PDFs whose SHA-256 differs from GUIDES or PDF_SOURCES, or an
     ANAP extract differing from anap_parser.ANAP_SOURCE (a new edition uploaded at
@@ -219,7 +218,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.338.0"
+__version__ = "0.339.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -240,7 +239,7 @@ from pdf_layout import footer_page_offset  # noqa: E402
 from sector_parser import SectorInfo, Structure, codes_overlap, parse_sector, scan_headings  # noqa: E402
 from unit_parser import Unit, parse_units  # noqa: E402
 from identity import assign_identities  # noqa: E402
-from ghu_parser import GHU_GUIDE, ghu_guide_path, match_aliases, parse_ghu_guide  # noqa: E402
+from ghu_parser import ghu_guide_path, match_aliases, parse_ghu_guide  # noqa: E402
 from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS, ArreteRow, Cmp, cmp_structures, parse_annuaire, parse_arrete  # noqa: E402
 import pdf_sources  # noqa: E402
 from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
@@ -664,7 +663,7 @@ def check_pdf(*, path: Path, expected: str, label: str) -> None:
     expected : str
         Hex SHA-256 of the file the parsers were written against.
     label : str
-        What the PDF is, for the messages ("75", "GHU Paris").
+        What the PDF is, for the messages ("75", "hdf-arrete").
 
     Raises
     ------
@@ -680,34 +679,6 @@ def check_pdf(*, path: Path, expected: str, label: str) -> None:
         logger.warning(msg + ": used anyway (PSYMAP_ALLOW_PDF_HASH_MISMATCH), run the tests")
         return
     raise click.ClickException(msg + ". Set PSYMAP_ALLOW_PDF_HASH_MISMATCH=1 to use it anyway.")
-
-
-def ensure_ghu_guide() -> Path | None:
-    """
-    The GHU Paris guide, downloaded when missing and PSYMAP_DOWNLOAD_PDFS is
-    set, checked like the Psycom guides.
-
-    It only gives search aliases, so it is optional: when it is missing (not
-    downloaded, or the GHU website is down) the build goes on without
-    aliases, with a warning.
-
-    Returns
-    -------
-    Path | None
-        The checked PDF, None when it is not available.
-    """
-    path = ghu_guide_path()
-    if not path.exists() and env_flag("PSYMAP_DOWNLOAD_PDFS"):
-        try:
-            fetch_pdf(url=GHU_GUIDE["url"], path=path)
-        except OSError as e:
-            logger.warning(f"GHU Paris guide: {e}: no search aliases")
-            return None
-    if not path.exists():
-        logger.warning(f"GHU Paris guide missing ({path}): no search aliases. Run `download` or set PSYMAP_DOWNLOAD_PDFS=1")
-        return None
-    check_pdf(path=path, expected=GHU_GUIDE["sha256"], label="GHU Paris")
-    return path
 
 
 def add_aliases(sectors: dict[str, dict], pdf: Path) -> int:
@@ -739,9 +710,8 @@ def required_pdfs() -> dict[str, tuple[Path, dict[str, str]]]:
     regional documents (pdf_sources.PDF_SOURCES).
 
     Both tables share the "url" and "sha256" keys, so one download and check
-    path serves them all (ensure_pdfs, `download`). The optional GHU Paris
-    guide is not listed: a failure on it only costs search aliases (see
-    ensure_ghu_guide).
+    path serves them all (ensure_pdfs, `download`). The GHU Paris guide,
+    source of the search aliases, is the "ghu-paris-guide-2024" entry.
 
     Returns
     -------
@@ -762,7 +732,7 @@ def get_pdf(*, label: str, path: Path, meta: dict[str, str], force: bool = False
     Parameters
     ----------
     label : str
-        What the PDF is, for the messages ("75", "hdf-arrete", "GHU Paris").
+        What the PDF is, for the messages ("75", "hdf-arrete").
     path : Path
         Local path.
     meta : dict[str, str]
@@ -900,23 +870,9 @@ def load_communes() -> dict[str, list[dict]]:
 @cli.command()
 @click.option("--force", is_flag=True, help="Download again even if the file exists.")
 def download(force: bool) -> None:
-    """Download the required PDFs (Psycom guides, Hauts-de-France documents) and the GHU Paris guide into data/psycom-guides-sante-mentale."""
-    for label, (path, meta) in all_pdfs().items():
+    """Download the required PDFs (Psycom guides, GHU Paris guide, regional documents) into data/psycom-guides-sante-mentale."""
+    for label, (path, meta) in required_pdfs().items():
         get_pdf(label=label, path=path, meta=meta, force=force)
-
-
-def all_pdfs() -> dict[str, tuple[Path, dict[str, str]]]:
-    """
-    Every PDF the project relies on: required_pdfs plus the optional GHU
-    Paris guide, for the commands that treat them all alike (`download`,
-    `check-sources`).
-
-    Returns
-    -------
-    dict[str, tuple[Path, dict[str, str]]]
-        Same shape as required_pdfs, with a "GHU Paris" entry at the end.
-    """
-    return required_pdfs() | {"GHU Paris": (ghu_guide_path(), GHU_GUIDE)}
 
 
 def source_status(*, meta: dict[str, str], path: Path, fetch=fetch_bytes) -> dict[str, str]:
@@ -974,7 +930,7 @@ def source_status(*, meta: dict[str, str], path: Path, fetch=fetch_bytes) -> dic
 def check_sources() -> None:
     """Check that every source PDF is still online, at its URL and in the Wayback Machine, and is the pinned file."""
     bad = 0
-    for label, (path, meta) in all_pdfs().items():
+    for label, (path, meta) in required_pdfs().items():
         status = source_status(meta=meta, path=path)
         line = ", ".join(f"{k} {v}" for k, v in status.items())
         if all(v == "ok" for v in status.values()):
@@ -1793,9 +1749,7 @@ def build() -> None:
     guides["ban"] = {k: BAN_SOURCE[k] for k in SOURCE_KEYS}
     logger.info(f"BAN: {len(voies)} streets absent from the indexes, with their nearest indexed streets")
 
-    ghu = ensure_ghu_guide()
-    if ghu is not None:
-        logger.info(f"GHU Paris: aliases for {add_aliases(sectors, ghu)} Paris structures")
+    logger.info(f"GHU Paris: aliases for {add_aliases(sectors, ghu_guide_path())} Paris structures")
 
     # After the aliases, which do not count, and on the sorted sectors so the
     # group numbers follow the order of the data file.

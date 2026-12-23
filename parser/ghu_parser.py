@@ -74,25 +74,15 @@ from communes import normalize_name  # noqa: E402
 from hdf_parser import postcode_comma  # noqa: E402
 from paths import OUT_FILE, PDF_DIR  # noqa: E402
 from pdf_fonts import open_pdf  # noqa: E402
+from pdf_sources import PDF_SOURCES  # noqa: E402
 from sector_parser import extract_phones, split_fax  # noqa: E402
 
 # Phone numbers are normalized by sector_parser.normalize_phone through
 # extract_phones, so they are comparable with the ones of the data file.
 
-# The sha256 is the one of the file downloaded on 2026-12-08. The GHU website
-# answers 403 to non-browser user agents: send a Firefox User-Agent. Even
-# then the server sometimes cuts the response short (http.client.
-# IncompleteRead after ~4 MB out of 4320720 bytes): retry, and compare the
-# hash.
-# No "archive" (Wayback Machine copy, see build_data.GUIDES): the only
-# snapshot (20261214113241) is another, smaller file (3.9 MB, probably cut
-# short by the same server), so `check-sources` reports it as missing.
-# TODO: save it again on web.archive.org and add it once its hash matches.
-GHU_GUIDE = {
-    "url": "https://www.ghu-paris.fr/sites/default/files/media/downloads/Guide%20des%20structures%20GHU_2024.pdf",
-    "sha256": "0f9aed27a0e221f6ec2b2a4da7ea9f9392029f0360909f680de2478a5d19c0b8",
-    "edition": "janvier 2024",
-}
+# The guide is also a source of CMPs, so its metadata (url, sha256, edition,
+# download quirks, pending archive) lives in pdf_sources.PDF_SOURCES.
+GHU_GUIDE = PDF_SOURCES["ghu-paris-guide-2024"]
 
 
 # Colors of structure titles (see module docstring) and their font size. The
@@ -192,7 +182,7 @@ def ghu_guide_path() -> Path:
         Path in the (git-ignored) data directory; it may not exist, download
         it from `GHU_GUIDE["url"]` with a browser User-Agent.
     """
-    return PDF_DIR / "Guide des structures GHU_2024.pdf"
+    return PDF_DIR / GHU_GUIDE["file"]
 
 
 # ---------------------------------------------------------------------------

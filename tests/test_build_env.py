@@ -154,39 +154,6 @@ def test_fetch_pdf_gives_up(tmp_path, monkeypatch: pytest.MonkeyPatch) -> None:
 
 
 @pytest.fixture
-def fake_ghu(tmp_path, monkeypatch: pytest.MonkeyPatch):
-    """A missing GHU guide whose expected hash is the one of b"ghu"."""
-    path = tmp_path / "ghu.pdf"
-    monkeypatch.setattr(build_data, "ghu_guide_path", lambda: path)
-    monkeypatch.setattr(build_data, "GHU_GUIDE", {"url": "http://example.invalid/ghu.pdf", "sha256": hashlib.sha256(b"ghu").hexdigest()})
-    monkeypatch.delenv("PSYMAP_DOWNLOAD_PDFS", raising=False)
-    return path
-
-
-def test_ghu_guide_is_optional(fake_ghu, monkeypatch: pytest.MonkeyPatch) -> None:
-    # Missing and downloads off: no aliases, but no failure either.
-    assert build_data.ensure_ghu_guide() is None
-    # Downloads on but the server is down: same.
-    monkeypatch.setenv("PSYMAP_DOWNLOAD_PDFS", "1")
-
-    def fetch_pdf(*, url, path):
-        raise OSError("down")
-
-    monkeypatch.setattr(build_data, "fetch_pdf", fetch_pdf)
-    assert build_data.ensure_ghu_guide() is None
-
-
-def test_ghu_guide_downloaded_and_checked(fake_ghu, monkeypatch: pytest.MonkeyPatch) -> None:
-    monkeypatch.setenv("PSYMAP_DOWNLOAD_PDFS", "1")
-    monkeypatch.setattr(build_data, "fetch_pdf", lambda *, url, path: path.write_bytes(b"ghu"))
-    assert build_data.ensure_ghu_guide() == fake_ghu
-    # A changed edition is refused like a changed Psycom guide.
-    fake_ghu.write_bytes(b"other")
-    with pytest.raises(click.ClickException):
-        build_data.ensure_ghu_guide()
-
-
-@pytest.fixture
 def local_communes(tmp_path, monkeypatch: pytest.MonkeyPatch):
     """Point COMMUNES_FILE to a temporary copy holding one commune."""
     path = tmp_path / "communes.json"
@@ -412,8 +379,6 @@ def test_required_pdfs_cover_every_source() -> None:
 def test_every_cited_source_has_an_archive() -> None:
     # Every document cited by the app must have a Wayback Machine copy of the
     # pinned file ("id_" form, the raw PDF), in case the publisher removes
-    # it. The GHU guide is exempt: its only snapshot is another file (see
-    # ghu_parser.GHU_GUIDE).
     # A page Save Page Now could not capture yet is "archive_pending" and
     # has no archive (pdf_sources docstring) until its capture is pinned.
     for label, (_, meta) in build_data.required_pdfs().items():
