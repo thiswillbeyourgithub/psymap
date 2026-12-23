@@ -11,7 +11,9 @@ The rules use what the records cite (build_data.record_source):
   Hauts-de-France arrêté (Oise, Aisne). The sector of each commune, often
   of each street, and the CMPs of each sector.
 - "fragile" (Fragile): a primary source older than OLD_YEARS (Psycom guides
-  of 2018 for the Hauts-de-Seine and the Val-de-Marne), or the ANAP map
+  of 2018 for the Hauts-de-Seine and the Val-de-Marne), unless the ANAP map
+  confirms its communes and every sector has a structure from a recent
+  source (reverified), or the ANAP map
   completed by a regional CMP document (Nord, Pas-de-Calais, Somme,
   Ille-et-Vilaine, Haute-Garonne): the communes are unchecked but the
   sectors have CMPs.
@@ -127,6 +129,26 @@ def is_complete(pairs: list[tuple[str, str]], sectors: dict[str, dict]) -> bool:
     )
 
 
+def reverified(sector: dict, guides: dict[str, dict], today: dt.date) -> bool:
+    """
+    Whether the sector or one of its structures cites a source at most
+    OLD_YEARS old ("g" of the sector, e.g. a hospital page replacing the
+    2018 Psycom guide, or of a structure, e.g. a Santé.fr fiche in front of
+    the guide's CMPs).
+
+    Examples
+    --------
+    >>> guides = {"92": {"edition": "2018"}, "fiche": {"edition": "décembre 2026"}}
+    >>> day = dt.date(2026, 12, 14)
+    >>> reverified({"st": [{"n": "CMP", "g": "fiche"}, {"n": "HJ"}]}, guides, day), reverified({"st": [{"n": "CMP"}]}, guides, day)
+    (True, False)
+    >>> reverified({"g": "fiche", "st": [{"n": "CMP"}]}, guides, day)
+    True
+    """
+    keys = {sector.get("g")} | {st.get("g") for st in sector["st"]}
+    return any(k and (y := edition_year(guides[k])) and y >= today.year - OLD_YEARS for k in keys)
+
+
 def names_text(guides: dict[str, dict], keys: list[str]) -> str:
     """The names of some sources, joined by " ; " (source_name)."""
     return " ; ".join(source_name(guides[k]) for k in keys)
@@ -232,10 +254,15 @@ def dept_coverage(
                 if d in mismatched or "anap" not in guides:
                     why += ", le découpage a pu changer depuis."
                 else:
-                    why += (
-                        f". Secteur de chaque commune confirmé par la {names_text(guides, ['anap'])}, "
-                        "mais les CMP n'ont pas été revérifiés."
-                    )
+                    why += f". Secteur de chaque commune confirmé par la {names_text(guides, ['anap'])}"
+                    stale = [c for c, s in sectors.items() if s["d"] == d and not reverified(s, guides, today)]
+                    if not stale:
+                        tier = "ok"
+                        why += ", CMP de chaque secteur revérifiés dans des sources plus récentes."
+                    elif len(stale) < len(secs):
+                        why += f", CMP revérifiés dans {len(secs) - len(stale)} secteurs sur {len(secs)} (reste : {', '.join(stale)})."
+                    else:
+                        why += ", mais les CMP n'ont pas été revérifiés."
             else:
                 tier = "ok"
                 why = f"{names_text(guides, src)} : secteur de chaque commune, CMP de chaque secteur."

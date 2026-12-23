@@ -15,6 +15,7 @@ from departments import DEPT_NAMES
 
 GUIDES = {
     "92": {"title": "Hauts-de-Seine", "edition": "2018", "url": "u"},
+    "fiche-92": {"name": "fiche Santé.fr", "edition": "décembre 2026", "url": "u"},
     "75": {"title": "Paris", "edition": "2021", "url": "u"},
     "anap": {"name": "carte ANAP", "url": "u"},
     "f2rsm-cmp": {"name": "annuaire F2RSM", "edition": "février 2025", "url": "u"},
@@ -32,7 +33,9 @@ def entry(insee: str, g: str | None = None, covered: bool = True, streets: bool 
     return e | ({"g": g} if g else {})
 
 
-def coverage(today: dt.date = dt.date(2026, 12, 14), mismatched: frozenset[str] = frozenset()) -> dict[str, dict]:
+def coverage(
+    today: dt.date = dt.date(2026, 12, 14), mismatched: frozenset[str] = frozenset(), fiches: tuple[str, ...] = ()
+) -> dict[str, dict]:
     """dept_coverage on one department of each case."""
     entries = [
         entry("75101", streets=True),
@@ -54,6 +57,9 @@ def coverage(today: dt.date = dt.date(2026, 12, 14), mismatched: frozenset[str] 
         "33I01": {"d": "33", "g": "finess", "st": [{"n": "CMP"}]},
         "01G01": {"d": "01", "g": "anap", "st": []},
     }
+    # A recent source in front of the old guide's CMPs (`fiches`).
+    for code in fiches:
+        sectors[code]["st"].insert(0, {"n": "CMP", "g": "fiche-92"})
     # Paris (rank 0) has its sectors on its street rows only.
     streets = [["A rue", 0, "", [], "75G01", "75I01", 3]]
     return dept_coverage(entries=entries, streets=streets, sectors=sectors, guides=GUIDES, names=NAMES, today=today, mismatched=set(mismatched))
@@ -80,6 +86,12 @@ def test_tier_rules() -> None:
     # No ANAP mismatch in the 92: its communes are confirmed, not its CMPs.
     assert "confirmé par la carte ANAP" in cov["92"]["why"]
     assert "a pu changer" in coverage(mismatched=frozenset({"92"}))["92"]["why"]
+    assert "pas été revérifiés" in cov["92"]["why"]
+    # Its CMPs reverified by newer sources: sector by sector, then all of them.
+    part = coverage(fiches=("92G01",))["92"]
+    assert part["tier"] == "fragile" and "revérifiés dans 1 secteurs sur 2 (reste : 92I01)" in part["why"]
+    assert coverage(fiches=("92G01", "92I01"))["92"]["tier"] == "ok"
+    assert coverage(fiches=("92G01", "92I01"), mismatched=frozenset({"92"}))["92"]["tier"] == "fragile"
     assert "CMP de 1 secteurs sur 3" in cov["59"]["why"]
     assert cov["59"]["src"] == ["anap", "f2rsm-cmp"]
     assert (cov["59"]["sectors"], cov["59"]["cmp"]) == (3, 1)
@@ -128,7 +140,9 @@ def test_built_tiers(data: dict, france: dict) -> None:
     assert set(cov) == set(DEPT_NAMES)
     tiers = {d: c["tier"] for d, c in cov.items()}
     assert tiers["75"] == tiers["60"] == "ok"
-    assert tiers["92"] == tiers["94"] == "fragile"  # 2018 guides
+    # 2018 guides, the CMPs of every 94 sector found again in newer sources, not 92G12's
+    assert (tiers["92"], tiers["94"]) == ("fragile", "ok")
+    assert "(reste : 92G12)" in cov["92"]["why"]
     assert tiers["59"] == tiers["35"] == "fragile"  # ANAP map plus a CMP document
     assert tiers["2B"] == "fragile"  # ANAP map plus the UNAFAM Corse list
     # The Orne was the last department whose CMPs came from FINESS alone,
