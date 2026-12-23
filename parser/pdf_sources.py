@@ -11083,6 +11083,17 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "aphp-corentin-celton-psychiatrie-2026.html",
         "first": True,
     },
+    # ASM 13 map popup of the Centre Alfred Binet (sector 75I05, child psychiatry of the 13th arrondissement), loaded by the CMP page https://www.asm13.org/fr/les-soins-au-cmp-centre-alfred-binet, whose sector map is the image secteurs-dpea-novembre-2026.png (hence the edition): it prints the address and switchboard of the 2021 Paris guide. The page itself gives only team phones and the association address. Wayback capture pending.
+    "asm13-alfred-binet": {
+        "name": "Centre Alfred Binet, ASM 13 (carte des lieux de soins), novembre 2026",
+        "title": "ASM 13, Centre Alfred Binet (75I05)",
+        "edition": "novembre 2026",
+        "url": "https://www.asm13.org/fr/stratis-map/get-popup?node-ids=474",
+        "archive_pending": True,
+        "sha256": "c2c88fcbd2e3e47d0a8a4a79b40895957d1e2a687135f2fd84bbe76db70e0206",
+        "file": "asm13-alfred-binet-2026.html",
+        "first": True,
+    },
 }
 
 

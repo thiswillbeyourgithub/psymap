@@ -2308,6 +2308,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"74 bis, avenue Edison, 75013 Paris",48.83019,2.35849,0.79,housenumber,Avenue Edison,75013,Paris,,75113
 75,"74, rue Dunois, 75013 Paris",48.83338,2.36596,0.98,housenumber,Rue Dunois,75013,Paris,,75113
 75,"74-76, rue Championnet, 75018 Paris",48.89588,2.34441,0.90,housenumber,Rue Championnet,75018,Paris,,75118
+75,"76 Avenue Edison, 75013 Paris",48.83022,2.35842,0.98,housenumber,Avenue Edison,75013,Paris,,75113
 75,"76 avenue Edison, 75013 Paris",48.83022,2.35842,0.98,housenumber,Avenue Edison,75013,Paris,,75113
 75,"76, avenue Edison, 75013 Paris",48.83022,2.35842,0.98,housenumber,Avenue Edison,75013,Paris,,75113
 75,"76, rue Philippe Girard, 75018 Paris",48.88844,2.36077,0.90,housenumber,Rue Philippe de Girard,75018,Paris,,75118
@@ -3233,7 +3234,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 91,"Voie Alfred Kastler, 91440 Bures-sur-Yvette",48.69774,2.16596,0.95,street,Voie Alfred Kastler,91440,Bures-sur-Yvette,,91122
 91,"Voie Kastler, 91440 Bures-sur-Yvette",48.69774,2.16596,0.79,street,Voie Alfred Kastler,91440,Bures-sur-Yvette,,91122
 91,"ZAC Maison-Neuve, 91220 Brétigny-sur-Orge",48.58762,2.30393,0.69,street,Avenue de la Maison Neuve,91220,Brétigny-sur-Orge,,91103
-92,(4 places) et studio,,,0.00,,,,,,
 92,"(gérés par Le CHS - 2 places), 3 rue des Acacias, 92360 MEUDON-LA-FORÊT",48.78961,2.22720,0.62,housenumber,Rue des Acacias,92360,Meudon,,92048
 92,"1 Avenue Jeanne, 92600 Asnières-sur-Seine",48.90787,2.27241,0.97,housenumber,Avenue Jeanne,92600,Asnières-sur-Seine,,92004
 92,"1 Rue du Vieux-Pont, 92000 Nanterre",48.89209,2.18943,0.98,housenumber,Rue du Vieux-Pont,92000,Nanterre,,92050
