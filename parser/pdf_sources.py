@@ -10552,6 +10552,22 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "chic-pedopsy-secteur-5-2026.html",
         "first": True,
     },
+    # Contacts page of the psychiatry service of the Hôpitaux universitaires Henri Mondor (psy-mondor.fr,
+    # updated 21 November 2024), the hospital of 94G06-G08: its two CMP and the shared-care consultation
+    # (DSP) at Albert-Chenevier. No sector codes: as in the 2018 Psycom guide (and the 2019 CMP Aristote
+    # leaflet of the AP-HP), Aristote serves 94G06 (Maisons-Alfort) and 94G07 (Créteil), Mozart 94G08
+    # (Boissy-Saint-Léger). It replaces the guide (replace), whose 94G08 CMP still had its pre-2019
+    # address; not the wards and therapeutic flats.
+    "psy-mondor-contacts-2024": {
+        "name": "Page « Adresses et contacts téléphoniques », psychiatrie des hôpitaux universitaires Henri Mondor, novembre 2024",
+        "title": "Psychiatrie Henri Mondor, adresses et contacts",
+        "edition": "novembre 2024",
+        "url": "https://www.psy-mondor.fr/_md_psy.php?id=contacts",
+        "archive_pending": True,
+        "sha256": "492168a4be60b3e19b6aec0c04918c9f32e9747150addee56ee38c57e633cf06",
+        "file": "psy-mondor-contacts-2024.html",
+        "replace": True,
+    },
 }
 
 

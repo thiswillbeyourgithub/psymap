@@ -467,3 +467,13 @@ def test_first_page_goes_ahead_of_the_guide(data: dict) -> None:
     assert "Sainte-Marie" in i05[0]["a"]
     assert any("Boissy" in s["a"] for s in i05)
     assert not any("Ambalais" in s["a"] for s in data["sectors"]["94I01"]["st"])
+
+
+def test_replace_contacts_page_drops_old_guide_address(data: dict) -> None:
+    """The psy-mondor contacts page (psy-mondor-contacts-2024, "replace") gives
+    the 94G08 CMP at 1 allée Mozart with its phone, which the 2018 guide only
+    mentioned as a 2019 move: the old avenue Charles de Gaulle CMP is gone."""
+    g08 = data["sectors"]["94G08"]
+    assert g08["g"] == "psy-mondor-contacts-2024"
+    assert any("allée Mozart" in s["a"] and "01 49 81 38 70" in s["p"] for s in g08["st"])
+    assert not any("Charles de Gaulle" in s["a"] for s in g08["st"])

@@ -295,7 +295,7 @@ test("searchStructures by sector code without department", () => {
 test("searchStructures by name, acronym and meaning", () => {
   assert.equal(names("cmp javel")[0], "CMP Javel");
   assert.equal(names("CATTP rochefort")[0], "CATTP Rochefort");
-  const aristote = "Centre médico-psychologique CMP Aristote";
+  const aristote = "CMP Aristote";
   assert.equal(names("cmp aristote")[0], aristote);
   assert.equal(names("centre medico psychologique aristote")[0], aristote);
 });
