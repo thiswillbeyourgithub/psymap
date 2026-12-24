@@ -1148,3 +1148,21 @@ code,structure,url,note
 95I03,,https://www.hopital-de-gonesse.fr/service-de-soins/psychiatrie-infanto-juvenile,Page de la psychiatrie infanto-juvénile du CH de Gonesse.
 95I04,,https://www.hopital-simoneveil.fr/services/psychiatrie-infanto-juvenile/,Page de la psychiatrie infanto-juvénile du CH Simone Veil.
 95I05,,https://www.hopital-novo.fr/services/pedopsychiatrie,Page de la pédopsychiatrie de l'hôpital NOVO.
+78G01,,https://www.ctsm78nord.fr/structure/cmp-78g01/,Page du CMP du secteur sur le site de la CTSM Yvelines Nord (le site du CH de Mantes ne répondait pas).
+78G02,,https://www.ctsm78nord.fr/offre-de-soins/filieres/adultes/,"Filière adultes de la CTSM Yvelines Nord, qui cite 78G01 et 78G02 (CH de Mantes, dont le site ne répondait pas)."
+78G03,,https://www.ctsm78nord.fr/offre-de-soins/filieres/adultes/,"Filière adultes de la CTSM Yvelines Nord, qui cite 78G03 et 78G10 (CHI de Meulan-Les Mureaux, dont le site ne répondait pas)."
+78G10,,https://www.ctsm78nord.fr/offre-de-soins/filieres/adultes/,"Filière adultes de la CTSM Yvelines Nord, qui cite 78G03 et 78G10 (CHI de Meulan-Les Mureaux, dont le site ne répondait pas)."
+78G04,,https://www.ctsm78nord.fr/offre-de-soins/filieres/adultes/,"Filière adultes de la CTSM Yvelines Nord, qui cite 78G04 à 78G06 (CHI de Poissy-Saint-Germain, dont le site refuse les robots)."
+78G05,,https://www.ctsm78nord.fr/offre-de-soins/filieres/adultes/,"Filière adultes de la CTSM Yvelines Nord, qui cite 78G04 à 78G06 (CHI de Poissy-Saint-Germain, dont le site refuse les robots)."
+78G06,,https://www.ctsm78nord.fr/offre-de-soins/filieres/adultes/,"Filière adultes de la CTSM Yvelines Nord, qui cite 78G04 à 78G06 (CHI de Poissy-Saint-Germain, dont le site refuse les robots)."
+78G17,,https://www.ch-versailles.fr/Psychiatrie-adultes/5/5/29,Page de la psychiatrie adulte du CH de Versailles.
+78I01,,https://www.ctsm78nord.fr/offre-de-soins/filieres/enfance/,Filière enfance de la CTSM Yvelines Nord (CMPI du CH de Mantes pour 78I01).
+78I02,,https://www.ctsm78nord.fr/offre-de-soins/filieres/enfance/,Filière enfance de la CTSM Yvelines Nord (CMPI du CHI de Poissy-Saint-Germain pour 78I02).
+78I07,,https://www.ctsm78nord.fr/offre-de-soins/filieres/enfance/,Filière enfance de la CTSM Yvelines Nord (CMPI du CHI de Meulan-Les Mureaux pour 78I07).
+75I10,,https://www.aphp.fr/bichat-claude-bernard/service-de-pedopsychiatrie,"Service de pédopsychiatrie de Bichat-Claude-Bernard (AP-HP) ; la page ne cite pas le secteur, rattaché au 75I10 par les guides Psycom."
+91I03,,https://www.chsf.fr/nos-service/psychiatrie/psychiatrie-infanto-juvenile/,Page de la psychiatrie infanto-juvénile du CH Sud Francilien.
+91I04,,https://www.gh-nord-essonne.fr/service/psychiatrie-enfants-0-17-ans/,Page de la psychiatrie des enfants (0-17 ans) du GH Nord-Essonne.
+95I01,,https://www.ch-argenteuil.fr/service/,Liste des services du CH d'Argenteuil (la page de pédopsychiatrie est en 404).
+44G10,,,"CH de Saint-Nazaire : le site refait n'a plus de page de psychiatrie, aucune trouvée."
+99I03,,https://www.chu-reunion.fr/service/cmpea/,"Page du CMPEA du CHU de La Réunion site Sud, auquel la FHF rattache les secteurs infanto-juvéniles 03 et 04 ; la page ne cite pas les codes."
+99I04,,https://www.chu-reunion.fr/service/cmpea/,"Page du CMPEA du CHU de La Réunion site Sud, auquel la FHF rattache les secteurs infanto-juvéniles 03 et 04 ; la page ne cite pas les codes."
