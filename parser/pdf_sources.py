@@ -11425,6 +11425,32 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "eps-roger-prevot-cmp-92g01-gennevilliers-2026.html",
         "first": True,
     },
+    # Groupe Hospitalier du Havre (GHH). The adult consultations page (Wayback June 2026) gives the CMP Est and
+    # CMP Ouest at Hôpital Pierre Janet, without sector codes; the GHH medical directory (« version révisée de
+    # juin 2019 », a GHH document hosted by the local news site Le Stétho, no Wayback capture) ties them:
+    # « Service Ouest : secteurs 76G13 et 76G15 », « Service Est : secteurs 76G14 et 76G16 ». The directory
+    # also gives the child CMP of Lillebonne for 76I06 (keep_finess on both: FINESS rows stay).
+    "ghh-consultations-psychiatriques-adulte": {
+        "name": "Page « Consultations psychiatriques adulte », Groupe Hospitalier du Havre, juin 2026",
+        "title": "Groupe Hospitalier du Havre, consultations psychiatriques adulte",
+        "edition": "juin 2026",
+        "url": "https://www.ch-havre.fr/notre-offre-de-soins/service/psychiatrie-adulte/consultations-psychiatriques-adulte/",
+        "archive": "https://web.archive.org/web/20260617074914id_/https://www.ch-havre.fr/notre-offre-de-soins/service/psychiatrie-adulte/consultations-psychiatriques-adulte/",
+        "pinned": "archive",
+        "sha256": "fea79a5c329f20de649f9599eeb132039321812fe2aeaf0815f559ad1d661b77",
+        "file": "ghh-consultations-psychiatriques-adulte-2026.html",
+        "keep_finess": True,
+    },
+    "ghh-annuaire-medical-2019": {
+        "name": "Annuaire médical du Groupe Hospitalier du Havre, version révisée de juin 2019",
+        "title": "Groupe Hospitalier du Havre, annuaire médical",
+        "edition": "juin 2019",
+        "url": "https://lestetho.fr/wp-content/uploads/2019/07/ANNUAIRE-MEDECINS-INTRANET-MAJ-2019-VERSION-V1-du-12-juin-19.pdf",
+        "archive_pending": True,
+        "sha256": "8b3f508b90c52a97b44e29dd35c3b15a11bdb1c6cdf6ef248debcfaf861b78c0",
+        "file": "ghh-annuaire-medical-2019.pdf",
+        "keep_finess": True,
+    },
 }
 
 

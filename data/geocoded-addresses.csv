@@ -2461,7 +2461,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,9 rue de Verdun 76260 EU,50.04804,1.42118,0.96,housenumber,Rue de Verdun,76260,Eu,,76255
 76,"Av du président kennedy, 76120 Le grand quevilly",49.43185,1.05949,0.64,street,Rue du President Kennedy,76140,Le Petit-Quevilly,,76498
 76,"Avenue du Président Kennedy, Le Grand Quevilly (76120)",49.40981,1.04385,0.95,municipality,,76120,Le Grand-Quevilly,,76322
+76,"Hôpital Pierre Janet, 47 rue de Tourneville 76600 Le Havre",49.50049,0.12232,0.98,housenumber,Rue de Tourneville,76600,Le Havre,,76351
 76,"Hôpital local de Gournay-en-Bray, 30 avenue 1ère armée française, Gournay en Bray (76220)",49.47833,1.72401,0.78,housenumber,Av de la 1ere Armee Francaise,76220,Gournay-en-Bray,,76312
+76,Immeuble Futura rue Degenestais - 76170 Lillebonne,49.51959,0.53493,0.95,municipality,,76170,Lillebonne,,76384
 76,"Rue Danton, 76140 Le Petit-Quevilly",49.42080,1.05632,0.96,street,Rue Danton,76140,Le Petit-Quevilly,,76498
 76,"Rue des Pres, 76400 Fécamp",49.75926,0.37080,0.97,street,Rue des Pres,76400,Fécamp,,76259
 76,"avenue Pasteur, Bp 219, 76202 Dieppe",49.92062,1.07850,0.83,street,Avenue Pasteur,76200,Dieppe,,76217
