@@ -394,13 +394,16 @@ def test_anap_mismatches_are_issues(data: dict) -> None:
     """The communes of the Psycom departments whose guide and ANAP row
     disagree carry a "mismatch" issue citing both (Trappes: 78I05 in the
     Yvelines guide, 78I04 on the map), and data.jsonl then lists the ANAP
-    source so the app can link it."""
+    source so the app can link it. The other mismatches oppose a commune
+    cross-check document to the guide (parser/commune_checks.py: Les
+    Alluets-le-Roi, 78G03 in the CTSM 78 Nord table, 78G10 in the guide)."""
     mismatches = {i["insee"][0]: i for i in data["issues"] if i["kind"] == "mismatch"}
-    assert mismatches["78621"]["codes"] == ["78I04", "78I05"]
-    assert all(i["src"][1][0] == "anap" for i in mismatches.values())
+    anap = {k: i for k, i in mismatches.items() if i["src"][1][0] == "anap"}
+    assert anap["78621"]["codes"] == ["78I04", "78I05"]
+    assert all(i["src"][0][0] in CHECK_SOURCES and i["src"][1][0] == i["d"] for k, i in mismatches.items() if k not in anap)
     assert "anap" in data["guides"]
     # Few: dozens would mean a broken comparison (codes, merged communes).
-    assert 5 <= len(mismatches) <= 40
+    assert 5 <= len(anap) <= 40
 
 
 def test_finess_unlisted_are_issues(data: dict) -> None:

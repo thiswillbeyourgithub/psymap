@@ -12962,6 +12962,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "6470e8ad6f4cc7f133149d628703a852163f51c49d62074046be3c83cd5673e0",
         "file": "eps-erasme-cmp-antony-92i07-2023.pdf",
     },
+    # Table of the communes of the Yvelines Nord (CTSM 78 Nord: CH François
+    # Quesnay, CHI Poissy-Saint-Germain, CH Théophile Roussel...) with their
+    # adult and child sector, one row per commune (PDF exported from Excel on
+    # 30 March 2022). Merged communes (Jeufosse, Port-Villez, Fourqueux) are
+    # left out of data/commune-checks.csv.
+    "ctsm78nord-communes-par-secteurs-2022": {
+        "name": "« Communes Yvelines Nord par secteurs », CTSM 78 Nord, Mars 2022",
+        "title": "CTSM 78 Nord, communes par secteurs",
+        "edition": "Mars 2022",
+        "url": "https://www.ctsm78nord.fr/app/uploads/2022/03/Communes-YN-par-secteurs.pdf",
+        "archive_pending": True,
+        "sha256": "11f44fc213083bccad3dc083ceff8b721cb33c3b5755593eb6d12849c84befaa",
+        "file": "ctsm78nord-communes-par-secteurs-2022.pdf",
+    },
 }
 
 
