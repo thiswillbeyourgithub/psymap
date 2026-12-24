@@ -137,7 +137,7 @@ Le curseur arrive dans le message pour le patient : la flèche droite y insère 
 
 « Rétablir le texte d'origine » annule les modifications. « Imprimer » ouvre la fenêtre d'impression, en noir sur blanc.
 
-Pour plusieurs structures sur la même fiche : cochez leurs cases (ou Maj+clic sur la ligne), puis « Imprimer » dans la barre du bas. La touche `c` vide la sélection, `f` ou `/` ramène le curseur dans la recherche. Le texte modifié n'est jamais enregistré ni envoyé.
+Pour plusieurs structures sur la même fiche : cochez leurs cases (ou Maj+clic sur la ligne), puis « Imprimer » dans la barre du bas. Au clavier : `Tab` depuis la recherche va aux résultats (directement aux structures s'il n'y en a qu'un), les flèches haut et bas s'y déplacent, droite et gauche passent d'un résultat à ses structures, `Espace` coche la structure, `p` imprime, `c` vide la sélection, `f` ou `/` ramène le curseur dans la recherche et `?` affiche la liste des raccourcis. Le texte modifié n'est jamais enregistré ni envoyé.
 
 </details>
 

@@ -172,6 +172,9 @@ dialog {
 dialog::backdrop { background: rgba(0, 0, 0, 0.5); }
 dialog h2 { margin-top: 0; font-size: 1.15rem; }
 dialog .close { float: right; }
+.keys { display: grid; grid-template-columns: auto 1fr; gap: 0.35rem 0.9rem; margin: 0; }
+.keys dd { margin: 0; }
+kbd { font: inherit; font-size: 0.9em; padding: 0 0.3em; border: 1px solid currentColor; border-radius: 0.25rem; opacity: 0.85; }
 /* "Nouveautés" window: one block per release, newest first. */
 .release h3 { font-size: 1rem; margin: 1rem 0 0.3rem; }
 .release h4 { font-size: 0.9rem; margin: 0.5rem 0 0.2rem; color: var(--muted); }

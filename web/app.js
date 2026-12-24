@@ -17,7 +17,7 @@ import {
   esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel, UNIT_LABELS,
   loadData, LOAD_ERROR, showError, sectorWebHtml, initPage, adaptiveDebounce, SITE,
   RECENT_KEY, pruneRecent, addRecent, debugMode, formatLogs,
-  compareVersions, unseenVersions, takeSeenVersion, changelogHtml, storageGet, storageSet, inseeDept,
+  compareVersions, unseenVersions, takeSeenVersion, changelogHtml, storageGet, storageSet, inseeDept, navMove,
 } from "./common.js";
 
 const GEOCODER = "https://data.geopf.fr/geocodage/search";
@@ -793,21 +793,66 @@ $("#sel-print").addEventListener("click", () => openPrint([...selected]));
 $("#sel-clear").addEventListener("click", () => {
   for (const key of [...selected]) toggleSelected(key, false);
 });
-// Keyboard shortcuts, outside the text fields and without modifier keys:
-// "f" or "/" focuses the search field (the commune field in advanced
-// search), "c" empties the print selection, like its "Vider" button.
+/* Keyboard navigation of the results (common.js navMove): Tab from the last
+ * search field goes to the result cards (straight to the structures of a
+ * single card), up and down move, right and left switch between a card and
+ * its structures. Structures folded in a closed "N autre(s) structure(s)"
+ * are skipped. Cards and structures get tabindex -1 when focused, so the
+ * templates need no change and Tab still walks through their links. */
+const navGroups = () => [...out.querySelectorAll(".card, .cards > .sector")];
+const navUnits = (group) => [...group.querySelectorAll("li.stl")].filter((li) => !li.closest("details:not([open])"));
+const navSizes = (groups) => groups.map((x) => navUnits(x).length);
+function navFocus(groups, { g, u }) {
+  const el = u < 0 ? groups[g] : navUnits(groups[g])[u];
+  el.tabIndex = -1;
+  el.focus();
+}
 document.addEventListener("keydown", (e) => {
-  if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest("input, textarea, select, [contenteditable]")) return;
+  const last = adv.on ? (fStreet.disabled ? fCommune : fNumber) : input;
+  if (e.key !== "Tab" || e.shiftKey || e.target !== last) return;
+  // Tab right after typing: the results of what is typed now.
+  if (adv.on) {
+    communeTyped.flush();
+    advTyped.flush();
+  } else typed.flush();
+  const groups = navGroups();
+  const pos = navMove(null, "Tab", navSizes(groups));
+  if (!pos) return;
+  e.preventDefault();
+  navFocus(groups, pos);
+});
+// Keyboard shortcuts, outside the text fields and the dialogs, without
+// Ctrl, Alt or Cmd (listed in the #keys dialog): "f" or "/" focuses the
+// search field (the commune field in advanced search), arrows navigate the
+// results, space ticks the focused structure, "p" opens the print page, "c"
+// empties the print selection, "?" shows the shortcuts.
+document.addEventListener("keydown", (e) => {
+  if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest("input, textarea, select, [contenteditable]") || $("dialog[open]")) return;
+  const li = e.target.closest("li[data-key]");
   if (e.key === "f" || e.key === "/") {
-    const field = adv.on ? $("#f-commune") : input;
+    const field = adv.on ? fCommune : input;
     if (field.disabled) return;
-    e.preventDefault();
     field.focus();
     field.select();
+  } else if (e.key.startsWith("Arrow")) {
+    const groups = navGroups();
+    const g = groups.findIndex((x) => x.contains(e.target));
+    const u = li ? navUnits(groups[g]).indexOf(li) : -1;
+    // Only from a card or a structure itself, not from a link inside them.
+    if (g < 0 || (li ? li !== e.target || u < 0 : groups[g] !== e.target)) return;
+    const pos = navMove({ g, u }, e.key, navSizes(groups));
+    if (!pos) return;
+    navFocus(groups, pos);
+  } else if (e.key === " " && li === e.target) {
+    toggleSelected(li.dataset.key);
+  } else if (e.key === "p" && (selected.size || li)) {
+    openPrint(selected.size ? [...selected] : [li.dataset.key]);
   } else if (e.key === "c" && selected.size) {
-    e.preventDefault();
     $("#sel-clear").click();
-  }
+  } else if (e.key === "?") {
+    $("#keys").showModal();
+  } else return;
+  e.preventDefault();
 });
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-fill]");
@@ -858,6 +903,10 @@ document.addEventListener("change", (e) => {
 });
 $("#geo").addEventListener("click", geocode);
 $("#about-btn").addEventListener("click", () => $("#about").showModal());
+$("#keys-btn").addEventListener("click", () => {
+  $("#about").close();
+  $("#keys").showModal();
+});
 // "Nouveautés" (common.js, changelog.json): opened once after an update
 // with the releases this browser has not run yet, and from About with every
 // release. changelog.json is fetched only then, not on every visit.

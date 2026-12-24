@@ -9,7 +9,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import {
   esc, structure, extrasHtml, sectorWebHtml, structureKey, parseKeys, parseDataJsonl, injectAnalytics, showVersion, showError, LOAD_ERROR, parseConfigVersion, isNewDeploy, watchForUpdates, UPDATE_CHECK_MS, debugMode, formatLogs, REDACTED, adaptiveDebounce,
   holder, unitCode, sectorKind, unitKinds, unitLabel, src, sourceLink, placeIssues, issuesHtml, issueText, tierBadge, tierHtml, mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent,
-  parseVersion, compareVersions, unseenVersions, takeSeenVersion, changelogHtml, CHANGELOG_SEEN_KEY, storageGet, storageSet, inseeDept,
+  parseVersion, compareVersions, unseenVersions, takeSeenVersion, changelogHtml, CHANGELOG_SEEN_KEY, storageGet, storageSet, inseeDept, navMove,
 } from "../web/common.js";
 import { statusHtml } from "../web/status.js";
 import "../web/logger.js";
@@ -670,4 +670,24 @@ test("inseeDept: Corsica by INSEE code, overseas on three characters", () => {
   assert.equal(inseeDept("75056"), "75");
   assert.equal(inseeDept("97411"), "974");
   assert.ok(data.communes.every((c) => c.d === inseeDept(c.insee)));
+});
+
+test("navMove: cards then their structures, one card goes straight to its structures", () => {
+  const sizes = [2, 0, 3];
+  assert.deepEqual(navMove(null, "Tab", sizes), { g: 0, u: -1 });
+  assert.equal(navMove(null, "ArrowDown", sizes), null);
+  assert.deepEqual(navMove({ g: 0, u: -1 }, "ArrowDown", sizes), { g: 1, u: -1 });
+  assert.deepEqual(navMove({ g: 2, u: -1 }, "ArrowDown", sizes), { g: 2, u: -1 }); // last card: stays
+  assert.deepEqual(navMove({ g: 0, u: -1 }, "ArrowUp", sizes), { g: 0, u: -1 });
+  assert.deepEqual(navMove({ g: 2, u: -1 }, "ArrowRight", sizes), { g: 2, u: 0 });
+  assert.equal(navMove({ g: 1, u: -1 }, "ArrowRight", sizes), null); // no structure
+  assert.deepEqual(navMove({ g: 2, u: 0 }, "ArrowDown", sizes), { g: 2, u: 1 });
+  assert.deepEqual(navMove({ g: 2, u: 2 }, "ArrowDown", sizes), { g: 2, u: 2 }); // stays in its card
+  assert.deepEqual(navMove({ g: 2, u: 1 }, "ArrowLeft", sizes), { g: 2, u: -1 });
+  assert.equal(navMove({ g: 2, u: -1 }, "ArrowLeft", sizes), null);
+  // A single card: no card level.
+  assert.deepEqual(navMove(null, "Tab", [3]), { g: 0, u: 0 });
+  assert.equal(navMove({ g: 0, u: 1 }, "ArrowLeft", [3]), null);
+  assert.deepEqual(navMove(null, "Tab", [0]), { g: 0, u: -1 });
+  assert.equal(navMove(null, "Tab", []), null); // no result: the browser moves on
 });

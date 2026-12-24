@@ -1027,3 +1027,35 @@ export function addRecent(list, q, now) {
   const others = kept.filter((e) => !k.startsWith(key(e.q)) && !key(e.q).startsWith(k));
   return pruneRecent([{ q: q.trim(), t: now }, ...others], now);
 }
+
+/**
+ * Keyboard navigation of the search results (app.js). A position is a result
+ * card `g` (a commune, a street, a sector) and either the card itself
+ * (`u` = -1) or its structure `u`. Up and down move within the current
+ * level, stopping at both ends; right enters the structures of the card,
+ * left goes back to the cards. With a single card there is no card level:
+ * Tab lands on its first structure and left stays there.
+ * @param {{g: number, u: number} | null} pos current position, null when the
+ *   key comes from the search field
+ * @param {string} key "Tab", "ArrowUp", "ArrowDown", "ArrowLeft" or "ArrowRight"
+ * @param {number[]} sizes number of structures of each card
+ * @returns {{g: number, u: number} | null} new position, null when the key
+ *   does nothing here (left to the browser)
+ * @example
+ *   navMove(null, "Tab", [2, 3]);                 // {g: 0, u: -1}, the first card
+ *   navMove({ g: 0, u: -1 }, "ArrowDown", [2, 3]); // {g: 1, u: -1}
+ *   navMove({ g: 1, u: -1 }, "ArrowRight", [2, 3]); // {g: 1, u: 0}
+ *   navMove(null, "Tab", [3]);                    // {g: 0, u: 0}, one card: its first structure
+ */
+export function navMove(pos, key, sizes) {
+  if (!sizes.length) return null;
+  const single = sizes.length === 1;
+  if (!pos) return key === "Tab" ? { g: 0, u: single && sizes[0] ? 0 : -1 } : null;
+  const { g, u } = pos;
+  const clamp = (k, n) => Math.min(Math.max(k, 0), n - 1);
+  const step = { ArrowDown: 1, ArrowUp: -1 }[key];
+  if (step) return u < 0 ? { g: clamp(g + step, sizes.length), u } : { g, u: clamp(u + step, sizes[g]) };
+  if (key === "ArrowRight" && u < 0 && sizes[g]) return { g, u: 0 };
+  if (key === "ArrowLeft" && u >= 0 && !single) return { g, u: -1 };
+  return null;
+}
