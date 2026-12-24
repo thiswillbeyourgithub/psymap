@@ -80,6 +80,14 @@ def test_source_keys_are_unique() -> None:
     assert not [k for k, n in collections.Counter(keys).items() if n > 1]
 
 
+def test_source_files_are_unique() -> None:
+    """Two sources sharing a local file overwrite each other's copy (the
+    CESAME adult page "cesame-cmp-segre" and the child one): the hash check of
+    the first then fails, or worse, both read the same document."""
+    files = [s["file"] for s in PDF_SOURCES.values() if "file" in s]
+    assert not [f for f, n in collections.Counter(files).items() if n > 1]
+
+
 def test_shifted_row_is_rejected(tmp_path: Path) -> None:
     """An unquoted comma in an address ("24 rue Bintot, Vichy") shifts the
     phones into the note: the row must fail to load, not pass with "Vichy"

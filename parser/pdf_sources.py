@@ -451,6 +451,7 @@ being reviewed. Each one is parsed by its own module:
 - "clsm-saint-malo-livret-2025": commune_checks.py (Ille-et-Vilaine, data/commune-checks.csv).
 - "chu-toulouse-cmp-la-grave-2026": commune_checks.py (Haute-Garonne, data/commune-checks.csv).
 - "epsm-morbihan-cmps-*", "epsm-quimper-unite-la-ramende-2025": commune_checks.py (Morbihan, Finistère, data/commune-checks.csv).
+- "cesame-*": commune_checks.py (Maine-et-Loire, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12134,6 +12135,73 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "3530034b674b0b3a4e144b36e087c8e54dd631b6cfb511507ea51dd5f5394f92",
         "file": "epsm-quimper-unite-la-ramende-2025.html",
+    },
+    # Commune lists of the CH CESAME Angers CMP pages (undated, edition from the
+    # page modified_time meta). Codes by CMP match with the sector records; Chagall
+    # and Trelaze print the same "Secteur Est" as Picasso (49I01), Tosquelles the
+    # same "Secteur Ouest" as the Segre and Saint-Georges child CMPs (49I04).
+    "cesame-cmp-buttes-de-pigeon-2026": {
+        "name": "« Buttes de Pigeon », CH CESAME Angers, page mise à jour en juillet 2026",
+        "title": "CH CESAME Angers, CMP Buttes de Pigeon",
+        "edition": "page mise à jour en juillet 2026",
+        "url": "https://www.ch-cesame-angers.fr/buttes-de-pigeon",
+        "archive_pending": True,
+        "sha256": "09cdb307eb9cf78c41afe07318eca70cd72d3f983bdbe73ba65900fa6a7df048",
+        "file": "cesame-cmp-buttes-de-pigeon-2026.html",
+    },
+    "cesame-cmp-picasso-2026": {
+        "name": "« Picasso », CH CESAME Angers, page mise à jour en novembre 2026",
+        "title": "CH CESAME Angers, CMP infanto-juvénile Picasso",
+        "edition": "page mise à jour en novembre 2026",
+        "url": "https://www.ch-cesame-angers.fr/picasso",
+        "archive_pending": True,
+        "sha256": "eb90299e5f227db5c374803789437fa9fd934999ecad983a42884d83086f1f8d",
+        "file": "cesame-cmp-picasso-2026.html",
+    },
+    "cesame-cmp-chagall-2026": {
+        "name": "« Chagall », CH CESAME Angers, page mise à jour en novembre 2026",
+        "title": "CH CESAME Angers, CMP Chagall",
+        "edition": "page mise à jour en novembre 2026",
+        "url": "https://www.ch-cesame-angers.fr/chagall",
+        "archive_pending": True,
+        "sha256": "6addbc831cf2c752264db322f6f697a605f58bf277a7a246226271840d986c04",
+        "file": "cesame-cmp-chagall-2026.html",
+    },
+    "cesame-cmp-trelaze-2026": {
+        "name": "« Trélazé », CH CESAME Angers, page mise à jour en novembre 2026",
+        "title": "CH CESAME Angers, CMP Trélazé",
+        "edition": "page mise à jour en novembre 2026",
+        "url": "https://www.ch-cesame-angers.fr/trelaze",
+        "archive_pending": True,
+        "sha256": "dc3be0dff50956548f48b1e9fc0d8de0e58e936771fbcc3ac4d2e0e01a246b72",
+        "file": "cesame-cmp-trelaze-2026.html",
+    },
+    "cesame-cmp-enfants-segre-2026": {
+        "name": "« Segré », CH CESAME Angers, page mise à jour en juillet 2026",
+        "title": "CH CESAME Angers, CMP enfants Segré",
+        "edition": "page mise à jour en juillet 2026",
+        "url": "https://www.ch-cesame-angers.fr/segre-0",
+        "archive_pending": True,
+        "sha256": "774bf91d3ed20aa2a7c3c231d4e336f6725eacbad3b8947cd079b533c6d09b7e",
+        "file": "cesame-cmp-enfants-segre-2026.html",
+    },
+    "cesame-cmp-enfants-saint-georges-sur-loire-2026": {
+        "name": "« Saint-Georges-sur-Loire », CH CESAME Angers, page mise à jour en novembre 2026",
+        "title": "CH CESAME Angers, CMP enfants Saint-Georges-sur-Loire",
+        "edition": "page mise à jour en novembre 2026",
+        "url": "https://www.ch-cesame-angers.fr/saint-georges-sur-loire-0",
+        "archive_pending": True,
+        "sha256": "88c0a65b6dcdb1c941829288888ad6b541435317791910d771de258be412610f",
+        "file": "cesame-cmp-enfants-saint-georges-sur-loire-2026.html",
+    },
+    "cesame-cmp-tosquelles-2026": {
+        "name": "« Tosquelles », CH CESAME Angers, page mise à jour en juillet 2026",
+        "title": "CH CESAME Angers, CMP Tosquelles",
+        "edition": "page mise à jour en juillet 2026",
+        "url": "https://www.ch-cesame-angers.fr/tosquelles",
+        "archive_pending": True,
+        "sha256": "66802a599ce48322d1ca7db4bb095e1e135b9d4fd792d192e20f796885ccc2dc",
+        "file": "cesame-cmp-tosquelles-2026.html",
     },
 }
 
