@@ -456,6 +456,7 @@ being reviewed. Each one is parsed by its own module:
 - Plaquettes CMP adultes et enfants du CH Henri Guérin (Pierrefeu-du-Var), 2018 à 2023 : 83G06, 83G07, 83G08, 83I03.
 - Plaquette CMP de Dinan, Fondation Saint-Jean-de-Dieu, mars 2026 : 22G06.
 - Dépliants CMP du CH des Pays de Morlaix (29G05-G07, 2018 à 2025) et plaquette CMP Quimperlé et Scaër du GHBS (29G12, 2021).
+- Dépliants CMP du CH Camille Claudel (16G01-G04, 16I01, 16I02, 2025), plaquette CMP Montceau de l'EPSM 71 (2022), plaquette CMP Briec de l'EPSM du Finistère Sud (2021).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12436,6 +12437,95 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "b7752695bba47403cd76961a9064e0d9d8fa805dcf95e75542041378f6e98cf1",
         "file": "ghbs-cmp-quimperle-scaer-2021.pdf",
+    },
+    # CMP leaflets found through the WordPress media API: CH Camille Claudel
+    # (Angouleme) 2025 sector leaflets, each with a "Communes desservies" list; EPSM
+    # 71 Montceau-les-Mines (May 2022); EPSM du Finistere Sud Briec (uploaded
+    # November 2021). No code is printed: each CMP is listed under a single sector
+    # in france.jsonl. The Angouleme, Cognac child, Ruffec child, Louhans, Le
+    # Creusot, Crolles and Pontcharra leaflets are left out: their CMP is under
+    # several sectors or none. Communes merged since the leaflet was printed are
+    # left out.
+    "ch-claudel-cmp-cognac-2025": {
+        "name": "Dépliant « CMP adultes de Cognac », CH Camille Claudel (Angoulême), mars 2025",
+        "title": "CH Camille Claudel (Angoulême), CMP Cognac",
+        "edition": "mars 2025",
+        "url": "https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-cognac.pdf",
+        "archive_pending": True,
+        "sha256": "bf1b4072feda7a9304c9d3632a6a93a99df94b4c00e696c4f84f5bddbab492f2",
+        "file": "ch-claudel-cmp-cognac-2025.pdf",
+    },
+    "ch-claudel-cmp-soyaux-2025": {
+        "name": "Dépliant « CMP adultes de Soyaux », CH Camille Claudel (Angoulême), mars 2025",
+        "title": "CH Camille Claudel (Angoulême), CMP Soyaux",
+        "edition": "mars 2025",
+        "url": "https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-soyaux.pdf",
+        "archive_pending": True,
+        "sha256": "69eaba50f56ffc78f9d96a42e8bc82c6e4196e2d8123549929b53844e7fa084c",
+        "file": "ch-claudel-cmp-soyaux-2025.pdf",
+    },
+    "ch-claudel-cmp-larochefoucauld-2025": {
+        "name": "Dépliant « CMP adultes de La Rochefoucauld », CH Camille Claudel (Angoulême), mars 2025",
+        "title": "CH Camille Claudel (Angoulême), CMP La Rochefoucauld",
+        "edition": "mars 2025",
+        "url": "https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-larochefoucauld.pdf",
+        "archive_pending": True,
+        "sha256": "d0defe714c9918d9eaf46ebbf8b20ad8d4aa8a54f10719ec7448d008312699b2",
+        "file": "ch-claudel-cmp-larochefoucauld-2025.pdf",
+    },
+    "ch-claudel-cmp-barbezieux-2025": {
+        "name": "Dépliant « CMP adultes de Barbezieux », CH Camille Claudel (Angoulême), mars 2025",
+        "title": "CH Camille Claudel (Angoulême), CMP Barbezieux",
+        "edition": "mars 2025",
+        "url": "https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-barbezieux.pdf",
+        "archive_pending": True,
+        "sha256": "928039592aa822a87a60e05ac8e91e9cf633942ff4d206133c29436b26ab27df",
+        "file": "ch-claudel-cmp-barbezieux-2025.pdf",
+    },
+    "ch-claudel-cmp-ruffec-2025": {
+        "name": "Dépliant « CMP adultes de Ruffec », CH Camille Claudel (Angoulême), novembre 2025",
+        "title": "CH Camille Claudel (Angoulême), CMP Ruffec",
+        "edition": "novembre 2025",
+        "url": "https://ch-claudel.fr/wp-content/uploads/2025/11/depliant-cmp-secteur-ruffec-1-2.pdf",
+        "archive_pending": True,
+        "sha256": "860e003b332ab43e9692ff09c94ada8b0350a18b21db03b470563e9fe35142be",
+        "file": "ch-claudel-cmp-ruffec-2025.pdf",
+    },
+    "ch-claudel-cmpea-barbezieux-2025": {
+        "name": "Dépliant « CMP et hôpital de jour 3-8 ans Les Passeroses, Barbezieux », CH Camille Claudel (Angoulême), mars 2025",
+        "title": "CH Camille Claudel (Angoulême), CMP enfants 3-8 ans Les Passeroses (Barbezieux)",
+        "edition": "mars 2025",
+        "url": "https://ch-claudel.fr/wp-content/uploads/2025/11/depliant-cmp-secteur-barbezieux.pdf",
+        "archive_pending": True,
+        "sha256": "05cb07655332fb5430ee243e71a5fc0deb4ac3bb16c1755fbed3c11ca6393af8",
+        "file": "ch-claudel-cmpea-barbezieux-2025.pdf",
+    },
+    "ch-claudel-cmpea-chasseneuil-2025": {
+        "name": "Dépliant « CMP et hôpital de jour 3-8 ans Les Orpins, Chasseneuil », CH Camille Claudel (Angoulême), mars 2025",
+        "title": "CH Camille Claudel (Angoulême), CMP enfants 3-8 ans Les Orpins (Chasseneuil)",
+        "edition": "mars 2025",
+        "url": "https://ch-claudel.fr/wp-content/uploads/2025/11/depliant-cmp-secteur-chasseneuil.pdf",
+        "archive_pending": True,
+        "sha256": "9259f56d6e5e6982c2531e7d6c7c10933099765310677ebba3edac997046abec",
+        "file": "ch-claudel-cmpea-chasseneuil-2025.pdf",
+    },
+    "epsm71-cmp-montceau-2022": {
+        "name": "Plaquette « CMP et CATTP de Montceau-les-Mines », EPSM de Saône-et-Loire, mai 2022",
+        "title": "EPSM de Saône-et-Loire, CMP Adulte Montceau-les-Mines",
+        "edition": "mai 2022",
+        "url": "https://www.epsm71.fr/wp-content/uploads/2022/06/Montceau-CMP-CATTP.pdf",
+        "archive_pending": True,
+        "sha256": "c12ed94e4be1b7fb928fb58a46157de12030eac84a6a49a7e1939da3afaa25d2",
+        "file": "epsm71-cmp-montceau-2022.pdf",
+    },
+    "epsm-quimper-cmp-briec-2021": {
+        "name": "Plaquette 2021 « CMP de Briec », EPSM du Finistère Sud, novembre 2021",
+        "title": "EPSM du Finistère Sud, CAMP/CMP de Briec-Châteaulin",
+        "edition": "novembre 2021",
+        "url": "https://www.epsm-quimper.fr/wp-content/uploads/sites/3/2021/11/plaquette-2021-cmp-briec-v28-01-21.pdf",
+        "archive_pending": True,
+        "sha256": "9263e2c1d7fe4fc441bcd62442cee2320912ddab42c00b4449320b1d11ddd31b",
+        "file": "epsm-quimper-cmp-briec-2021.pdf",
     },
 }
 
