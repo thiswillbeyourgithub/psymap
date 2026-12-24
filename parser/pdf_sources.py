@@ -450,6 +450,7 @@ being reviewed. Each one is parsed by its own module:
 - "chsf-psy-*": commune_checks.py (Essonne, data/commune-checks.csv).
 - "simone-veil-pedopsy-eml-95i04": commune_checks.py (Val-d'Oise, data/commune-checks.csv).
 - "chiv-cmp-94g09", "hpevm-rapport-activite-2022": commune_checks.py (Val-de-Marne, data/commune-checks.csv).
+- "ghu-cmp-*": transcribed_cmps.py (Paris, CMP pages of the GHU web directory).
 - "eps-ville-evrard-*": commune_checks.py (Seine-Saint-Denis, data/commune-checks.csv).
 - "fbs-cmp-*": commune_checks.py (Côtes-d'Armor, data/commune-checks.csv).
 - "ch-laborit-communes-2017": commune_checks.py (Vienne, data/commune-checks.csv).
@@ -13183,6 +13184,69 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "5658f07af1a34c3042f1e6583682377135df0e98500a1801fff3859eede7510f",
         "file": "hpevm-rapport-activite-2022.pdf",
+    },
+    # CMP pages of the GHU Paris web directory: no date on the page, the edition is the lastmod of
+    # https://www.ghu-paris.fr/sitemap.xml. Kept next to the older Santé.fr fiche or guide copy (another phone
+    # or address), each citing its own date. The site answers 403 to non-browser user agents.
+    "ghu-cmp-fosses-saint-jacques-75g03": {
+        "name": "Page « CMP des Fossés Saint-Jacques » (75G03, Paris), annuaire du GHU Paris psychiatrie et neurosciences, juillet 2025",
+        "title": "GHU Paris, CMP des Fossés Saint-Jacques (75G03)",
+        "edition": "juillet 2025",
+        "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/centre-medico-psychologique-des-fosses-saint-jacques",
+        "archive_pending": True,
+        "sha256": "ab69262475c462e083ae0bdcd7c31da97beedd182fee70b76760cecc45a260eb",
+        "file": "ghu-cmp-fosses-saint-jacques-75g03-2025.html",
+        "first": True,
+    },
+    "ghu-cmp-intermede-75g24": {
+        "name": "Page « CMP L'intermède » (75G24, Paris), annuaire du GHU Paris psychiatrie et neurosciences, mai 2025",
+        "title": "GHU Paris, CMP L'intermède (75G24)",
+        "edition": "mai 2025",
+        "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/centre-medico-psychologique-lintermede-secteur-75g24-18e",
+        "archive_pending": True,
+        "sha256": "347e877db0368d487f29df78589698fcc8328b24e3573bb895ff71386fe21847",
+        "file": "ghu-cmp-intermede-75g24-2025.html",
+        "first": True,
+    },
+    "ghu-cmp-rosa-parks-75g25": {
+        "name": "Page « CMP Rosa Parks » (75G25, Paris), annuaire du GHU Paris psychiatrie et neurosciences, novembre 2024",
+        "title": "GHU Paris, CMP Rosa Parks (75G25)",
+        "edition": "novembre 2024",
+        "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/centre-medico-psychologique-rosa-parks-pole-75g25-19e",
+        "archive_pending": True,
+        "sha256": "65f73e17e950f86b01331b149e69787d188a7ef5ba6a289b93139e81122ca1c9",
+        "file": "ghu-cmp-rosa-parks-75g25-2024.html",
+        "first": True,
+    },
+    "ghu-cmp-vitruve-75g28": {
+        "name": "Page « CMP Vitruve » (75G28, Paris), annuaire du GHU Paris psychiatrie et neurosciences, novembre 2025",
+        "title": "GHU Paris, CMP Vitruve (75G28)",
+        "edition": "novembre 2025",
+        "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/centre-medico-psychologique-vitruve-secteur-75g28-20e",
+        "archive_pending": True,
+        "sha256": "0c4974926f23ee3006433e122f7f160b9cc09f94051d33f45ec0b7e69063d2e7",
+        "file": "ghu-cmp-vitruve-75g28-2025.html",
+        "first": True,
+    },
+    "ghu-cmp-compoint-75i09": {
+        "name": "Page « CMP Compoint » (75I09, Paris), annuaire du GHU Paris psychiatrie et neurosciences, avril 2026",
+        "title": "GHU Paris, CMP Compoint (75I09)",
+        "edition": "avril 2026",
+        "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/centre-medico-psychologique-compoint-psychiatrie-de-lenfant-et-de",
+        "archive_pending": True,
+        "sha256": "7eac498444650a78a56143e9908f654da255d79a9d5720bf4469f0d50c37925f",
+        "file": "ghu-cmp-compoint-75i09-2026.html",
+        "first": True,
+    },
+    "ghu-cmp-goubet-75i11": {
+        "name": "Page « CMP Goubet » (75I11, Paris), annuaire du GHU Paris psychiatrie et neurosciences, juillet 2026",
+        "title": "GHU Paris, CMP Goubet (75I11)",
+        "edition": "juillet 2026",
+        "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/centre-medico-psychologique-goubet-cmp-secteur-psychiatrie-de",
+        "archive_pending": True,
+        "sha256": "9beb49b9bb99dfeadf7febe394fc39af0e653cda0951dae005629a23842f6202",
+        "file": "ghu-cmp-goubet-75i11-2026.html",
+        "first": True,
     },
 }
 
