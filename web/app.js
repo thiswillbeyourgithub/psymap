@@ -793,6 +793,22 @@ $("#sel-print").addEventListener("click", () => openPrint([...selected]));
 $("#sel-clear").addEventListener("click", () => {
   for (const key of [...selected]) toggleSelected(key, false);
 });
+// Keyboard shortcuts, outside the text fields and without modifier keys:
+// "f" or "/" focuses the search field (the commune field in advanced
+// search), "c" empties the print selection, like its "Vider" button.
+document.addEventListener("keydown", (e) => {
+  if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest("input, textarea, select, [contenteditable]")) return;
+  if (e.key === "f" || e.key === "/") {
+    const field = adv.on ? $("#f-commune") : input;
+    if (field.disabled) return;
+    e.preventDefault();
+    field.focus();
+    field.select();
+  } else if (e.key === "c" && selected.size) {
+    e.preventDefault();
+    $("#sel-clear").click();
+  }
+});
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-fill]");
   if (!b) return;
