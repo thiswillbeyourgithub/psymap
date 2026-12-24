@@ -29,7 +29,9 @@ def test_names_are_on_their_page(key: str, page: int) -> None:
     if not source_path(key).exists():
         pytest.skip(f"{key} not downloaded")
     raw = source_page_text(key, page)
-    # A name cut at a line end ("Tré-" then "dion") is read both ways.
-    text = f" {normalize_name(raw)} {normalize_name(raw.replace(chr(173), '').replace('-' + chr(10), ''))} "
+    # A name cut at a line end ("Tré-" then "dion") is read both ways, and so
+    # is the "tt" ligature some fonts extract as "Ʃ" ("SoƩeville").
+    joined = raw.replace(chr(173), '').replace('-' + chr(10), '').replace('\u01a9', 'tt')
+    text = f" {normalize_name(raw)} {normalize_name(joined)} "
     missing = [(r.code, n) for r in ROWS if (r.source, r.page) == (key, page) for n in r.communes if f" {normalize_name(n.partition('=')[0])} " not in text]
     assert not missing

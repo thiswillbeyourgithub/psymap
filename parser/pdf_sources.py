@@ -439,6 +439,7 @@ being reviewed. Each one is parsed by its own module:
 - "csm-nfc-annuaire": transcribed_cmps.py (Territoire de Belfort, the CPG Belfort of sector 90G03).
 - "ch-dreux-sites": transcribed_cmps.py (Eure-et-Loir, the adult CMP of the CH de Dreux).
 - "chs-savoie-cmp-*" (22 CMP leaflets): commune_checks.py (Savoie, data/commune-checks.csv).
+- "ch-rouvray-cmp-*": commune_checks.py (Seine-Maritime, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11685,6 +11686,45 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "7f249126765227124688da5509eca45057e0fa40db1159310118be2cc87cd4f0",
         "file": "chs-savoie-cmp-enfants-bourg-saint-maurice-2026.pdf",
+    },
+    # CMP leaflets printing the communes they serve, cross-checking the ANAP communes
+    # (data/commune-checks.csv). CH du Rouvray (date from the upload path). Codes: the CMP's
+    # sector in the structures already sourced. PDFs.
+    "ch-rouvray-cmp-canteleu-2025": {
+        "name": "« Centre Médico-Psychologique de CANTELEU », CH du Rouvray, mars 2025",
+        "title": "CH du Rouvray, CMP de Canteleu",
+        "edition": "mars 2025",
+        "url": "https://www.ch-lerouvray.fr/sites/default/files/2025-03/Plaquette%20CMP%20CANTELEU.pdf",
+        "archive_pending": True,
+        "sha256": "d05b5e125699d9cea81ad956142771cc1fea91b5d0648f3a4fa969b4350d9154",
+        "file": "ch-rouvray-cmp-canteleu-2025.pdf",
+    },
+    "ch-rouvray-cmp-carnot-2023": {
+        "name": "« CENTRE MEDICO-PSYCHOLOGIQUE DE CARNOT », CH du Rouvray, octobre 2023",
+        "title": "CH du Rouvray, CMP Carnot (Elbeuf)",
+        "edition": "octobre 2023",
+        "url": "https://www.ch-lerouvray.fr/sites/default/files/2023-10/CMP%20Carnot.pdf",
+        "archive_pending": True,
+        "sha256": "d51ee02c7cbb6ca3d4ed2e7829982b1fc2de37cdefd5df0a76f6e3a9df99501c",
+        "file": "ch-rouvray-cmp-carnot-2023.pdf",
+    },
+    "ch-rouvray-cmp-feugrais-2023": {
+        "name": "« CENTRE MEDICO-PSYCHOLOGIQUE DES FEUGRAIS », CH du Rouvray, octobre 2023",
+        "title": "CH du Rouvray, CMP des Feugrais (Saint-Aubin-lès-Elbeuf)",
+        "edition": "octobre 2023",
+        "url": "https://www.ch-lerouvray.fr/sites/default/files/2023-10/CMP%20des%20feugrais.pdf",
+        "archive_pending": True,
+        "sha256": "400cb1ce211abfc24974f93855c5a78cf0ac14c5a53702b0036fce2f9ae7e46f",
+        "file": "ch-rouvray-cmp-feugrais-2023.pdf",
+    },
+    "ch-rouvray-cmp-oissel-2022": {
+        "name": "« CMP Enfants Adolescents OISSEL », CH du Rouvray, octobre 2022",
+        "title": "CH du Rouvray, CMP Enfants et Adolescents Oissel",
+        "edition": "octobre 2022",
+        "url": "https://www.ch-lerouvray.fr/sites/default/files/2022-10/B%20DDS%20111%20A%20Plaquette%20CMP%20Oissel.pdf",
+        "archive_pending": True,
+        "sha256": "9a3f6bcffdc0e205d50182713dbfe69e050caac5cf693696b7343d8215491176",
+        "file": "ch-rouvray-cmp-oissel-2022.pdf",
     },
 }
 
