@@ -106,3 +106,14 @@ def test_issues_section() -> None:
     commune = {"d": "31", "name": "Toulouse", "insee": "31555", "cp": ["31000"], "parts": [], "streets": False}
     assert "- Quartier X. [Quartiers : dépliant, page 2](https://x/d.pdf#page=2)" in render_commune(commune, [], data)
     assert "Quartier X." not in render_secteur("31G04", data, [], [])
+
+
+def test_commune_cites_its_cross_check(france: dict) -> None:
+    """An ANAP commune confirmed by the HdF arrêté (commune_checks.py "chk")
+    links the arrêté pages next to the map: Amiens."""
+    from llm_pages import render_commune
+
+    amiens = next(c for c in france["communes"] if c["insee"] == "80021")
+    text = render_commune(amiens, [], france)
+    (line,) = [x for x in text.splitlines() if x.startswith("- Recoupement : ")]
+    assert "[secteur adulte confirmé par : arrêté ARS Hauts-de-France" in line and "[secteur enfant confirmé par : " in line

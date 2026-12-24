@@ -55,6 +55,10 @@ UNIT_LABELS: dict[str, str] = {
     "urg": "Urgences",
 }
 AGE_LABELS: dict[str, str] = {"a": "adultes", "c": "enfants et adolescents", "y": "12-25 ans"}
+# Kind of a commune's sector (the keys of a part) -> French adjective, e.g.
+# "Secteur adulte confirmé par ..." (commune_checks.py and the app's
+# checkSources say the same).
+KIND_LABELS: dict[str, str] = {"a": "adulte", "c": "enfant"}
 
 
 def esc_cell(text: str) -> str:
@@ -445,6 +449,10 @@ def render_commune(c: dict, streets: list[list], data: dict) -> str:
                 lines.append(f"  {source_link(data, src_key(c), p['page'], 'adulte')} ; {source_link(data, src_key(c), p['pc'], 'enfant')}")
             else:
                 lines.append(f"  {source_link(data, src_key(c), p['page'])}")
+        # An official document confirming the map's sectors (commune_checks.py).
+        if c.get("chk"):
+            links = [source_link(data, key, page, f"secteur {KIND_LABELS[kind]} confirmé par") for kind, key, page in c["chk"]]
+            lines.append(f"- Recoupement : {' ; '.join(links)}")
         lines.append("")
     if streets:
         lines += [

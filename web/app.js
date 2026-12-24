@@ -372,6 +372,19 @@ function partSources(c, p) {
   return `${showKind("a") ? srcLink(s, p.page, "Secteur adulte de la commune") : ""}${showKind("c") ? srcLink(s, p.pc, "Secteur enfant de la commune") : ""}`;
 }
 
+/**
+ * Links to the official documents confirming the sectors of an ANAP commune
+ * (`chk`, parser/commune_checks.py), for the ages shown.
+ * @example checkSources({chk: [["a", "hdf-arrete", 25], ["c", "hdf-arrete", 61]]})
+ *   // two links: "Secteur adulte confirmé par : arrêté ..., page 25 du PDF", "Secteur enfant confirmé par : ..."
+ */
+function checkSources(c) {
+  return (c.chk ?? [])
+    .filter(([kind]) => showKind(kind))
+    .map(([kind, key, page]) => srcLink(key, page, `Secteur ${kind === "a" ? "adulte" : "enfant"} confirmé par`))
+    .join("");
+}
+
 /** The rows of the parts of commune `c`, e.g. one per sector pair of a split city. */
 function partsHtml(c) {
   const multi = c.parts.length > 1;
@@ -383,7 +396,8 @@ function partsHtml(c) {
       ${partSources(c, p)}
     </div>`,
     )
-    .join("");
+    .join("")
+    .concat(checkSources(c));
 }
 
 function communeHtml(c) {

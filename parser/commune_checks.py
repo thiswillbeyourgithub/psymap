@@ -31,9 +31,8 @@ from __future__ import annotations
 from loguru import logger
 
 from issues import base_codes, make_issue, mismatch_text
+from llm_pages import KIND_LABELS
 
-# Kind of sector -> its French adjective and the key of a commune part.
-LABELS = {"a": "adulte", "c": "enfant"}
 
 # How many commune names a grouped issue spells out before "et N autres".
 SHOWN = 5
@@ -127,7 +126,7 @@ def cross_check(
             continue
         checked += 1
         chk = []
-        for kind in LABELS:
+        for kind in KIND_LABELS:
             if not rows.get(kind):
                 continue
             doc_codes = base_codes([code for code, _ in rows[kind]])
@@ -139,7 +138,7 @@ def cross_check(
                 groups.setdefault((e["d"], kind, tuple(sorted(doc_codes)), tuple(sorted(map_codes))), []).append((e, page))
         if chk:
             e["chk"] = chk
-            confirmed += len(chk) == len(LABELS)
+            confirmed += len(chk) == len(KIND_LABELS)
     logger.info(f"{key}: {confirmed} of {checked} ANAP communes confirmed, {len(groups)} disagreements")
     out = []
     for (d, kind, doc_codes, map_codes), found in groups.items():
@@ -152,8 +151,8 @@ def cross_check(
                 d=d,
                 insee=[e["insee"] for e, _ in found],
                 codes=sorted({*doc_codes, *map_codes}),
-                text=mismatch_text(who=who, label=LABELS[kind], mine=set(doc_codes), source=guides[key], theirs=set(map_codes)),
-                src=[[key, page, f"Secteur {LABELS[kind]}"], ["anap", first["parts"][0]["page"], "Carte ANAP"]],
+                text=mismatch_text(who=who, label=KIND_LABELS[kind], mine=set(doc_codes), source=guides[key], theirs=set(map_codes)),
+                src=[[key, page, f"Secteur {KIND_LABELS[kind]}"], ["anap", first["parts"][0]["page"], "Carte ANAP"]],
             )
         )
     return out
