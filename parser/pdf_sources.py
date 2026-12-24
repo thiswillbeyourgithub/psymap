@@ -458,6 +458,7 @@ being reviewed. Each one is parsed by its own module:
 - Dépliants CMP du CH des Pays de Morlaix (29G05-G07, 2018 à 2025) et plaquette CMP Quimperlé et Scaër du GHBS (29G12, 2021).
 - Dépliants CMP du CH Camille Claudel (16G01-G04, 16I01, 16I02, 2025), plaquette CMP Montceau de l'EPSM 71 (2022), plaquette CMP Briec de l'EPSM du Finistère Sud (2021).
 - Annuaire CMP des Hôpitaux La Rochelle Ré Aunis (17G01-G03, janvier 2024).
+- Page du secteur 6 de psychiatrie adulte du CH de la Côte Basque (64G06, octobre 2025).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11757,7 +11758,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CHS de la Savoie, plaquette CMP/CATTG enfants et adolescents Challes-les-Eaux",
         "edition": "mars 2026",
         "url": "https://www.chs-savoie.fr/wp-content/uploads/2018/04/3-plaquette-CHALLES-.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261224053724id_/https://www.chs-savoie.fr/wp-content/uploads/2018/04/3-plaquette-CHALLES-.pdf",
+        "pinned": "archive",
         "sha256": "7e89b8d41cbb8c1a440307c8804669d4a22217ec6bb50b2635727d82d16d5f5d",
         "file": "chs-savoie-cmp-enfants-challes-les-eaux-2026.pdf",
     },
@@ -11766,7 +11768,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CHS de la Savoie, plaquette CMP/CATTG adolescents Albertville",
         "edition": "avril 2026",
         "url": "https://www.chs-savoie.fr/wp-content/uploads/2019/02/3-plaquette-CMP_-ADO.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261224053748id_/https://www.chs-savoie.fr/wp-content/uploads/2019/02/3-plaquette-CMP_-ADO.pdf",
+        "pinned": "archive",
         "sha256": "4591231190938b5eedce7bed39ae53e69bbc4caf02f88cfe3fd87f31808b6498",
         "file": "chs-savoie-cmp-ados-albertville-2026.pdf",
     },
@@ -11775,7 +11778,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CHS de la Savoie, plaquette CMP/CATTG enfants et adolescents Moûtiers",
         "edition": "janvier 2026",
         "url": "https://www.chs-savoie.fr/wp-content/uploads/2018/04/3-plaquette-CMP_MOUTIERS-2026.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261224053813id_/https://www.chs-savoie.fr/wp-content/uploads/2018/04/3-plaquette-CMP_MOUTIERS-2026.pdf",
+        "pinned": "archive",
         "sha256": "9d2715b94de51f83498b6e53affe76d8e17d7f554f73f208283ccc4b2d7ee1a8",
         "file": "chs-savoie-cmp-enfants-moutiers-2026.pdf",
     },
@@ -11784,7 +11788,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CHS de la Savoie, plaquette CMP/CATTG enfants et adolescents Bourg-Saint-Maurice",
         "edition": "décembre 2026",
         "url": "https://www.chs-savoie.fr/wp-content/uploads/2018/04/3-plaquette-BOURG-.pdf-1.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261224053837id_/https://www.chs-savoie.fr/wp-content/uploads/2018/04/3-plaquette-BOURG-.pdf-1.pdf",
+        "pinned": "archive",
         "sha256": "7f249126765227124688da5509eca45057e0fa40db1159310118be2cc87cd4f0",
         "file": "chs-savoie-cmp-enfants-bourg-saint-maurice-2026.pdf",
     },
@@ -11796,7 +11801,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CH du Rouvray, CMP de Canteleu",
         "edition": "mars 2025",
         "url": "https://www.ch-lerouvray.fr/sites/default/files/2025-03/Plaquette%20CMP%20CANTELEU.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261224053902id_/https://www.ch-lerouvray.fr/sites/default/files/2025-03/Plaquette%20CMP%20CANTELEU.pdf",
+        "pinned": "archive",
         "sha256": "d05b5e125699d9cea81ad956142771cc1fea91b5d0648f3a4fa969b4350d9154",
         "file": "ch-rouvray-cmp-canteleu-2025.pdf",
     },
@@ -11805,7 +11811,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CH du Rouvray, CMP Carnot (Elbeuf)",
         "edition": "octobre 2023",
         "url": "https://www.ch-lerouvray.fr/sites/default/files/2023-10/CMP%20Carnot.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261224053927id_/https://www.ch-lerouvray.fr/sites/default/files/2023-10/CMP%20Carnot.pdf",
+        "pinned": "archive",
         "sha256": "d51ee02c7cbb6ca3d4ed2e7829982b1fc2de37cdefd5df0a76f6e3a9df99501c",
         "file": "ch-rouvray-cmp-carnot-2023.pdf",
     },
@@ -11814,7 +11821,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CH du Rouvray, CMP des Feugrais (Saint-Aubin-lès-Elbeuf)",
         "edition": "octobre 2023",
         "url": "https://www.ch-lerouvray.fr/sites/default/files/2023-10/CMP%20des%20feugrais.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261224053955id_/https://www.ch-lerouvray.fr/sites/default/files/2023-10/CMP%20des%20feugrais.pdf",
+        "pinned": "archive",
         "sha256": "400cb1ce211abfc24974f93855c5a78cf0ac14c5a53702b0036fce2f9ae7e46f",
         "file": "ch-rouvray-cmp-feugrais-2023.pdf",
     },
@@ -12629,6 +12637,21 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "cbb31664ac3481fbb0617f7ada4c6723cdb9e963ef7e24d9ba5d11b631775105",
         "file": "ch-larochelle-annuaire-cmp-2024.html",
+    },
+    # Pyrénées-Atlantiques, CH de la Côte Basque: the "Secteur 6" page of the adult
+    # psychiatry lists the communes of the sector (sitemap lastmod October 2025, no
+    # date printed), printed code 6 = 64G06 (CMP Cambo, Saint-Jean-Pied-de-Port,
+    # Saint-Jean-de-Luz, Hendaye). The Saint-Jean-Pied-de-Port area is given as a
+    # range ("de Bidarray à Mendive") and left out. The sector 7 and 8 pages give
+    # cantons, not communes.
+    "chcb-secteur-6-2025": {
+        "name": "« Secteur 6 », CH de la Côte Basque, octobre 2025",
+        "title": "CH de la Côte Basque, psychiatrie adulte secteur 6",
+        "edition": "octobre 2025",
+        "url": "https://www.ch-cote-basque.fr/offre-de-soins/psychiatrie/les-unites-sectorielle/secteur-6/",
+        "archive_pending": True,
+        "sha256": "ad2596f5802f9e72618de318299f34720906dd77dcd7bfef3a398a03d4deca17",
+        "file": "chcb-secteur-6-2025.html",
     },
 }
 
