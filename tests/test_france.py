@@ -367,6 +367,23 @@ def test_orleans_streets(data: dict, france: dict) -> None:
     assert [st["n"] for st in france["sectors"]["45G05"]["st"]] == ["CMP adultes Orléans La Source"]
 
 
+def test_dijon_streets(data: dict, france: dict) -> None:
+    """Dijon has the streets of the CMP pages of the PTSM 21 site instead of
+    its 2 ANAP parts: CMP Carnot (21G05) or Les Coteaux du Suzon (21G02);
+    child CMP Is-sur-Tille (21I01) or Petits Pas (21I02), none for the
+    streets the child pages spell or cut differently. Each row links the
+    page of its street on the site."""
+    merged = merge_data(data, france)
+    dijon = next(c for c in merged["communes"] if c["insee"] == "21231")
+    assert dijon["streets"] and dijon["parts"] == [] and dijon["g"] == "ptsm21-dijon-rues"
+    rows = [[s[0], *s[2:]] for s in merged["streets"] if merged["communes"][s[1]] is dijon]
+    assert {s[3] for s in rows} == {"21G02", "21G05"} and {s[4] for s in rows} == {"21I01", "21I02", ""}
+    assert ["Brosses boulevard", "Impairs 7 > Fin", [[1, 7, None]], "21G02", "21I01", "boulevard-de-brosses-impairs-7-a-fin"] in rows
+    # "AVENUE JEANJAURES" of the adult page is "AVENUE JEAN JAURES" on the child ones.
+    assert ["Jeanjaures avenue", "", [], "21G05", "21I01", "avenue-jeanjaures"] in rows
+    assert sum(not s[4] for s in rows) < 0.1 * len(rows)
+
+
 def test_tarbes_streets(data: dict, france: dict) -> None:
     """Tarbes has the street table of the Hôpitaux de Lannemezan search
     instead of its 3 ANAP parts: pole Tarbes Nord (65G01) or Tarbes Sud

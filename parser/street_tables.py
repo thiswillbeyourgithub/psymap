@@ -51,7 +51,7 @@ from pathlib import Path
 from loguru import logger
 
 from communes import parse_qualifier
-from paths import LEMANS_STREETS_FILE, LILLE_STREETS_FILE, MULHOUSE_STREETS_FILE, NANCY_STREETS_FILE, ORLEANS_STREETS_FILE, REIMS_STREETS_FILE, ROUBAIX_STREETS_FILE, ROUEN_STREETS_FILE, TARBES_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
+from paths import DIJON_STREETS_FILE, LEMANS_STREETS_FILE, LILLE_STREETS_FILE, MULHOUSE_STREETS_FILE, NANCY_STREETS_FILE, ORLEANS_STREETS_FILE, REIMS_STREETS_FILE, ROUBAIX_STREETS_FILE, ROUEN_STREETS_FILE, TARBES_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
 
 # Street type words of the Tours options, lower case, with their spelling in
 # the labels ("Bd" and "boulevard" both give "boulevard").
@@ -513,13 +513,14 @@ def mulhouse_qualifier(numbers: str) -> str:
     return " - ".join({"Pairs": "Pairs 2 > Fin", "Impairs": "Impairs 1 > Fin"}.get(p, p) for p in parts)
 
 
-def mulhouse_label(raw: str) -> tuple[str, str]:
+def mulhouse_label(raw: str, types: dict[str, str] = MULHOUSE_TYPES) -> tuple[str, str]:
     """
     The label and qualifier of a street of the Mulhouse list.
 
     The streets read "TYPE ARTICLE NAME", in capitals, then their house
     numbers if the street is cut; the label puts the type last, without the
-    article, like the Psycom indexes.
+    article, like the Psycom indexes. `types` maps the type words to their
+    spelling in the label.
 
     >>> mulhouse_label("RUE DE L' ARSENAL - N° IMPAIRS 1 À 19 - + N° PAIRS")
     ('Arsenal rue', 'Impairs 1 > 19 - Pairs 2 > Fin')
@@ -535,8 +536,8 @@ def mulhouse_label(raw: str) -> tuple[str, str]:
     name = re.sub(r"\b(\w+) \1$", r"\1", " ".join(name.replace("' ", "'").split()).rstrip(" -"))
     words, kind = name.split(" "), ""
     for n in (2, 1):
-        if " ".join(words[:n]) in MULHOUSE_TYPES and len(words) > n:
-            kind, words = MULHOUSE_TYPES[" ".join(words[:n])], words[n:]
+        if " ".join(words[:n]) in types and len(words) > n:
+            kind, words = types[" ".join(words[:n])], words[n:]
             break
     given = _title(ARTICLE_RE.sub("", " ".join(words), count=1) if kind else " ".join(words))
     given = given[:1].upper() + given[1:]
@@ -546,6 +547,58 @@ def mulhouse_label(raw: str) -> tuple[str, str]:
 def mulhouse_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, str]]:
     """The rows of data/streets-mulhouse.csv as (label, qualifier, service, "", service page)."""
     return [(*mulhouse_label(r["voie"]), r["service"], "", r["service"].lower()) for r in rows]
+
+
+# House numbers at the end of a street of the PTSM 21 site ("Pairs 44 à
+# fin", "Impairs", "16 à 30", a lone "16"), but in the names ending in a
+# number.
+DIJON_NUMBERS_RE = re.compile(r" ((?:[Ii]mpairs|[Pp]airs)(?: \d+(?: à (?:\d+|fin))?)?|\d+(?: à (?:\d+|fin))?)$")
+DIJON_NUMBERED_NAMES = ("MAI 1945", "DEPARTEMENTALE 905")
+# Abbreviated and glued type words of the site ("R. ", "RUEMOREL RETZ",
+# "PLACETRENTE OCTOBRE"), spelled out.
+DIJON_FIXES = (
+    (r"^R\. ", "RUE "), (r"^IMP\. ?", "IMPASSE "), (r"^(AVENUE|IMPASSE)\.", r"\1 "), (r"^RUE(?!LLE)(?=\S)", "RUE "),
+    (r"^PLACE(?=TRENTE)", "PLACE "), (r"^ROND-POINT(?=\S)", "ROND-POINT "), (r"\bCARD\.", "CARDINAL "),
+)
+DIJON_TYPES = {
+    **MULHOUSE_TYPES, "ROND-POINT": "rond-point", "PETITE RUE": "petite rue", "PROMENADE": "promenade", "COURS": "cours",
+    "RUELLE": "ruelle", "ESPLANADE": "esplanade", "REMPART": "rempart", "MONTEE": "montée", "ECHANGEUR": "échangeur",
+    "ESPACE": "espace",
+}
+
+
+def dijon_split(raw: str) -> tuple[str, str]:
+    """
+    The name and house numbers of a street of the PTSM 21 site, the name
+    with its type spelled out and without the words the site repeats
+    ("RUE LA LA FONTAINE").
+
+    >>> dijon_split("RUE DES PERRIERES Pairs 44 à fin"), dijon_split("RUE LA LA FONTAINE")
+    (('RUE DES PERRIERES', 'Pairs 44 à fin'), ('RUE LA FONTAINE', ''))
+    >>> dijon_split("ROND-POINT DU HUIT MAI 1945"), dijon_split("RUEVANNERIE Pairs 2 à 78")
+    (('ROND-POINT DU HUIT MAI 1945', ''), ('RUE VANNERIE', 'Pairs 2 à 78'))
+    >>> dijon_split("IMPASSE.CARD.PETIT DE PETIT DE JULLEVILLE"), dijon_split("RUE DU PONT DES PONT DES TANNERIES")
+    (('IMPASSE CARDINAL PETIT DE JULLEVILLE', ''), ('RUE DU PONT DES TANNERIES', ''))
+    """
+    m = None if raw.endswith(DIJON_NUMBERED_NAMES) else DIJON_NUMBERS_RE.search(raw)
+    name, numbers = (raw[:m.start()], m.group(1)) if m else (raw, "")
+    for pattern, spelled in DIJON_FIXES:
+        name = re.sub(pattern, spelled, name)
+    return re.sub(r"\b(.+) \1\b", r"\1", " ".join(name.split())), numbers
+
+
+def dijon_label(raw: str) -> list[tuple[str, str]]:
+    """
+    The label and qualifier of a street of the PTSM 21 site (Dijon), in a
+    list for street_rows.
+
+    >>> dijon_label("RUE DES PERRIERES Pairs 44 à fin"), dijon_label("BOULEVARD DES CLOMIERS Impairs")
+    ([('Perrieres rue', 'Pairs 44 > Fin')], [('Clomiers boulevard', 'IMPAIRS')])
+    >>> dijon_label("RUE CHARLES OURSEL 16 à 30"), dijon_label("PETITE RUE DE LA MONNAIE")
+    ([('Charles Oursel rue', '16 > 30')], [('Monnaie petite rue', '')])
+    """
+    name, numbers = dijon_split(raw)
+    return [(mulhouse_label(name, DIJON_TYPES)[0], mulhouse_qualifier(f" {numbers}") if numbers else "")]
 
 
 def nancy_label(raw: str) -> tuple[str, str]:
@@ -736,13 +789,13 @@ def tarbes_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, st
     return [(lab, q, r["secteur"], "", r["voie"]) for r in rows for lab, q in tarbes_label(r["voie"])]
 
 
-def street_rows(label: Callable[[str], list[tuple[str, str]]]) -> Callable[[list[dict[str, str]]], list[tuple[str, str, str, str, int]]]:
+def street_rows(label: Callable[[str], list[tuple[str, str]]], page: Callable[[str], int | str] = int) -> Callable[[list[dict[str, str]]], list[tuple[str, str, str, str, int | str]]]:
     """
     The "rows" of a table with columns id, voie, adulte and enfant (the CMPs
     of the tool), as (label, qualifier, adult CMP, child CMP, page), a row
-    per label of `label(voie)`.
+    per label of `label(voie)`, the page being `page(id)`.
     """
-    return lambda rows: [(lab, q, r["adulte"], r["enfant"], int(r["id"])) for r in rows for lab, q in label(r["voie"])]
+    return lambda rows: [(lab, q, r["adulte"], r["enfant"], page(r["id"])) for r in rows for lab, q in label(r["voie"])]
 
 
 def nancy_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, str]]:
@@ -997,6 +1050,33 @@ STREET_SOURCES: dict[str, dict] = {
         "rows": rouen_rows,
         # The list gives the adult sector numbers and the child sector codes.
         "cmps": {"3": "76G03", "5": "76G05", "9": "76G09", "I01": "76I01", "I02": "76I02", "I03": "76I03"},
+    },
+    "ptsm21-dijon-rues": {
+        "name": "pages des CMP du site « Ma santé mentale en Côte-d'Or » du PTSM 21 (rues de Dijon)",
+        "title": "PTSM 21",
+        # The CMP pages were last updated in December 2022 (child) and
+        # January 2024 (adult).
+        "edition": "2026-12-24",
+        "url": "https://www.ptsm21.fr/a-qui-s-adresser/vous-souhaitez-un-rdv/",
+        # "{}" is the slug of the street's page on the site, listing its
+        # CMPs, stored as the row's page.
+        "link": "https://www.ptsm21.fr/rues/{}/",
+        "at": "page « {} » du site",
+        "sha256": "065f43516e0cc1cc9d96f58a70bdf23867c070b73d246d02e07dae264ac62122",
+        "file": DIJON_STREETS_FILE,
+        "insee": "21231",
+        "rows": street_rows(dijon_label, str),
+        # The CMPs of the sectors on the pages of the CH La Chartreuse and of
+        # the CHU (sources "ptsm21-*" of pdf_sources.py). The 120 adult
+        # streets spelled or cut differently on the child pages have no
+        # child CMP: the ANAP map pairs each adult sector of Dijon with both
+        # child ones (373 and 163 streets for Carnot).
+        "cmps": {
+            "CMP CATTP HDJ CARNOT – CHLC": "21G05",
+            "CMP CATTP LES COTEAUX DU SUZON -CHLC": "21G02",
+            "CMP – CATTP Is-Sur-Tille – CHU DIJON": "21I01",
+            "CMP CATTP HDJ Unité de Soins Petits Pas (de la naissance à 6 ans) – CHLC": "21I02",
+        },
     },
 }
 

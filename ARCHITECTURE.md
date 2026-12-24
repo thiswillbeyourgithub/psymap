@@ -94,6 +94,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/fetch_mulhouse_streets.py` | Extraction of the adult service of each street of the CH de Rouffach search field (Mulhouse) into `data/` (run by hand) |
 | `parser/fetch_nancy_streets.py` | Extraction of the adult CMP of each street of the Centre Psychothérapique de Nancy tool into `data/` (run by hand) |
 | `parser/fetch_reims_streets.py` | Extraction of the canton and adult sector of each street of the EPSM de la Marne list (Reims, 2013 PDF from the Wayback Machine) into `data/` (run by hand) |
+| `parser/fetch_dijon_streets.py` | Extraction of the adult and child CMPs of each street of Dijon from the CMP pages of the PTSM 21 site into `data/` (run by hand) |
 | `parser/fetch_rouen_streets.py` | Extraction of the child and adult sectors of each street of the CH du Rouvray list (Rouen, 2019 PDF) into `data/` (run by hand) |
 | `parser/fetch_toulouse_streets.py` | Extraction of the adult and child CMP of each street segment of the CH Gérard Marchant tool (Toulouse) into `data/` (run by hand) |
 | `parser/departments.py` | Names of the metropolitan departments |
