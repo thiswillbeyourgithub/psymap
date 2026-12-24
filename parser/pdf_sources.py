@@ -441,6 +441,7 @@ being reviewed. Each one is parsed by its own module:
 - "chs-savoie-cmp-*" (22 CMP leaflets): commune_checks.py (Savoie, data/commune-checks.csv).
 - "ch-rouvray-cmp-*": commune_checks.py (Seine-Maritime, data/commune-checks.csv).
 - "ch-pyrenees-cmp-*" (6 CMP leaflets): commune_checks.py (Pyrénées-Atlantiques, data/commune-checks.csv).
+- "sjd-cmp-*", "sjd-csa-*", "chai-cmp-echirolles-oreades-2026": commune_checks.py (Rhône, Isère, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11784,6 +11785,79 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "6fc90ae9ece006e32f9d1d29f55a31006f9f4f69d6348ebfb05af0f297671e38",
         "file": "ch-pyrenees-cmp-mauleon-2023.pdf",
+    },
+    # CH Saint Jean de Dieu (Lyon) CMP and CSA leaflets and the CHAI CMP Les Oréades page, printing the communes they serve, cross-checking the ANAP communes (data/commune-checks.csv). The leaflets print internal pôle codes (69 G26, i011); the codes used are those of the CMP in the structures already sourced. Merged communes printed under their old name are mapped to the new one; partial communes ("quartier ... uniquement") are left out.
+    "sjd-cmp-condrieu-2025": {
+        "name": "« CMP de Condrieu (plaquette) », Centre hospitalier Saint Jean de Dieu (Fondation ARHM), avril 2025",
+        "title": "Centre hospitalier Saint Jean de Dieu (Fondation ARHM), CMP de Condrieu (adultes)",
+        "edition": "avril 2025",
+        "url": "https://sjd.fondationarhm.fr/wp-content/uploads/sites/2/2025/11/Plaquette-CMP-Condrieu_Avril-2025.pdf",
+        "archive_pending": True,
+        "sha256": "16ffa8fd25caf9c7640a5e7e1336e7ac711d8fd20e6fe36813334ff6f0ca011c",
+        "file": "sjd-cmp-condrieu-2025.pdf",
+    },
+    "sjd-cmp-givors-2025": {
+        "name": "« CMP de Givors, Les bords du Gier (plaquette) », Centre hospitalier Saint Jean de Dieu (Fondation ARHM), avril 2025",
+        "title": "Centre hospitalier Saint Jean de Dieu (Fondation ARHM), CMP Les bords du Gier, Givors (adultes)",
+        "edition": "avril 2025",
+        "url": "https://sjd.fondationarhm.fr/wp-content/uploads/sites/2/2025/11/Plaquette-CMP-Bord-du-Gier-Givors_Avril-2025.pdf",
+        "archive_pending": True,
+        "sha256": "37d53c996cb3d2f81bff2aa9752541cd9d8d9b626488e001ecc2f0f998fb0d31",
+        "file": "sjd-cmp-givors-2025.pdf",
+    },
+    "sjd-cmp-saint-symphorien-dozon-2020": {
+        "name": "« CMP de Saint Symphorien d'Ozon (plaquette) », Centre hospitalier Saint Jean de Dieu (Fondation ARHM), février 2020",
+        "title": "Centre hospitalier Saint Jean de Dieu (Fondation ARHM), CMP/CSA Saint-Symphorien-d'Ozon (adultes)",
+        "edition": "février 2020",
+        "url": "https://sjd.fondationarhm.fr/wp-content/uploads/sites/2/2025/11/Plaquette-CMP-Saint-Symphorien-dOzon_17_02_2020-v2.pdf",
+        "archive_pending": True,
+        "sha256": "b3ab4135b28c3faa33378f6797eee27318cf6acfa927b86cae415146ce506a12",
+        "file": "sjd-cmp-saint-symphorien-dozon-2020.pdf",
+    },
+    "sjd-csa-thurins-2025": {
+        "name": "« Centre de soins ambulatoires de Thurins (plaquette) », Centre hospitalier Saint Jean de Dieu (Fondation ARHM), janvier 2025",
+        "title": "Centre hospitalier Saint Jean de Dieu (Fondation ARHM), CSA de Thurins (adultes)",
+        "edition": "janvier 2025",
+        "url": "https://sjd.fondationarhm.fr/wp-content/uploads/sites/2/2025/11/Plaquette-CSA-Thurins_janvier_2025.pdf",
+        "archive_pending": True,
+        "sha256": "6a55081552429b69a6496885558fef5fd034fe50d13c599e969cf1a8b0110dce",
+        "file": "sjd-csa-thurins-2025.pdf",
+    },
+    "sjd-csa-yvours-2025": {
+        "name": "« Centre de soins ambulatoires d'Yvours (plaquette) », Centre hospitalier Saint Jean de Dieu (Fondation ARHM), janvier 2025",
+        "title": "Centre hospitalier Saint Jean de Dieu (Fondation ARHM), CSA d'Yvours, Irigny (adultes)",
+        "edition": "janvier 2025",
+        "url": "https://sjd.fondationarhm.fr/wp-content/uploads/sites/2/2025/11/Plaquette-CSA-Yvours_janvier_2025.pdf",
+        "archive_pending": True,
+        "sha256": "c23bf0e2f43e6887f7e39a5c03e6a95c285c4cb9ee7c308c8ec29fa4d8523cd9",
+        "file": "sjd-csa-yvours-2025.pdf",
+    },
+    "sjd-cmp-francheville-2026": {
+        "name": "« CMP de Francheville (plaquette) », Centre hospitalier Saint Jean de Dieu (Fondation ARHM), avril 2026",
+        "title": "Centre hospitalier Saint Jean de Dieu (Fondation ARHM), CMP de Francheville (infanto-juvénile)",
+        "edition": "avril 2026",
+        "url": "https://sjd.fondationarhm.fr/wp-content/uploads/sites/2/2026/04/Plaquette-CMP-Francheville-04-2026.pdf",
+        "archive_pending": True,
+        "sha256": "07a6d1880c40e6a78e62c2f236574224e0cdb51f80be63fd3878695a2f8352ad",
+        "file": "sjd-cmp-francheville-2026.pdf",
+    },
+    "sjd-cmp-pierre-benite-2026": {
+        "name": "« CMP Pierre Bénite (plaquette) », Centre hospitalier Saint Jean de Dieu (Fondation ARHM), avril 2026",
+        "title": "Centre hospitalier Saint Jean de Dieu (Fondation ARHM), CMP Pierre-Bénite (infanto-juvénile)",
+        "edition": "avril 2026",
+        "url": "https://sjd.fondationarhm.fr/wp-content/uploads/sites/2/2026/04/Plaquette-CMP-Pierre-Benite-04-2026.pdf",
+        "archive_pending": True,
+        "sha256": "aa82ba88bfa40be141aa675ae7bbefd6d459515f65a651211d8be39c65929241",
+        "file": "sjd-cmp-pierre-benite-2026.pdf",
+    },
+    "chai-cmp-echirolles-oreades-2026": {
+        "name": "« CMP adultes Les Oréades – Échirolles », Centre Hospitalier Alpes-Isère, décembre 2026",
+        "title": "Centre Hospitalier Alpes-Isère, CMP adultes Les Oréades, Échirolles",
+        "edition": "décembre 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/8896/",
+        "archive_pending": True,
+        "sha256": "f8b7a7b88be01403c7c1ef5878ea95db34008ce75e0ef1f3135291c8d1711640",
+        "file": "chai-cmp-echirolles-oreades-2026.html",
     },
 }
 
