@@ -449,6 +449,7 @@ being reviewed. Each one is parsed by its own module:
 - "psy-mondor-cmp-*": commune_checks.py (Val-de-Marne, data/commune-checks.csv).
 - "chsf-psy-*": commune_checks.py (Essonne, data/commune-checks.csv).
 - "simone-veil-pedopsy-eml-95i04": commune_checks.py (Val-d'Oise, data/commune-checks.csv).
+- "chiv-cmp-94g09", "hpevm-rapport-activite-2022": commune_checks.py (Val-de-Marne, data/commune-checks.csv).
 - "eps-ville-evrard-*": commune_checks.py (Seine-Saint-Denis, data/commune-checks.csv).
 - "fbs-cmp-*": commune_checks.py (Côtes-d'Armor, data/commune-checks.csv).
 - "ch-laborit-communes-2017": commune_checks.py (Vienne, data/commune-checks.csv).
@@ -13161,6 +13162,28 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "692386a223e1139bc178b81007c77aef2d0c6dd01ead7e44d21be862df0cb195",
         "file": "simone-veil-pedopsy-eml-95i04-2027.pdf",
+    },
+    # Page of the CMP of the CHIV (Villeneuve-Saint-Georges): the six communes
+    # of 94G09; edition from the lastmod of the site's wp-sitemap.
+    "chiv-cmp-94g09": {
+        "name": "Page « Centre médico-psychologique », Centre hospitalier intercommunal de Villeneuve-Saint-Georges, novembre 2026",
+        "title": "CHI de Villeneuve-Saint-Georges, centre médico-psychologique (secteur 94G09)",
+        "edition": "novembre 2026",
+        "url": "https://chiv.fr/structures/centre-medico-psychologique/",
+        "archive_pending": True,
+        "sha256": "55cdb6b64e8b73dd7d478311ea57b23efbe16a55b4b23e8f685aa2f2a5749681",
+        "file": "chiv-cmp-94g09-2026.html",
+    },
+    # 2022 activity report of the Hôpitaux de Saint-Maurice (now HPEVM): page 12
+    # lists the five communes of the child sector 94I02.
+    "hpevm-rapport-activite-2022": {
+        "name": "Rapport d'activité 2022, Hôpitaux de Saint-Maurice",
+        "title": "Hôpitaux de Saint-Maurice, rapport d'activité 2022",
+        "edition": "2022",
+        "url": "https://www.hpevm.fr/Ressources/FCK/RA_2022_SM.pdf",
+        "archive_pending": True,
+        "sha256": "5658f07af1a34c3042f1e6583682377135df0e98500a1801fff3859eede7510f",
+        "file": "hpevm-rapport-activite-2022.pdf",
     },
 }
 
