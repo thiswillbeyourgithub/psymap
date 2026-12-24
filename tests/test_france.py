@@ -66,11 +66,13 @@ TRANSCRIBED_SOURCES = {key: {sector_dept(c.code) for c in cmps} for key, cmps in
 # The pages of the CMPs grouped under another page (Cmp.source), cited by
 # their structure only, e.g. "sante-fr-cmp-adulte-anduze-30g07".
 GROUPED_SOURCES = {c.source for cmps in TRANSCRIBED.values() for c in cmps if c.source}
+# The documents cross-checking the ANAP communes (commune_checks.py).
+CHECK_SOURCES = {"hdf-arrete"}
 
 
 def test_departments(france: dict) -> None:
     assert {c["d"] for c in france["communes"]} == set(DEPT_NAMES) - PSYCOM_DEPTS - HDF_DEPTS
-    assert set(france["guides"]) == {"anap", "finess", *DOM_KEYS, *CMP_SOURCES, *TRANSCRIBED_SOURCES, *GROUPED_SOURCES, *STREET_SOURCES}
+    assert set(france["guides"]) == {"anap", "finess", *DOM_KEYS, *CMP_SOURCES, *TRANSCRIBED_SOURCES, *GROUPED_SOURCES, *STREET_SOURCES, *CHECK_SOURCES}
     assert france["units"] == []
     # Only the street tables have street rows (street_tables.py), and their
     # communes no ANAP parts.
@@ -256,6 +258,25 @@ def test_cmp_gaps_are_issues(france: dict) -> None:
     assert orphans == {"62I08", "35I09"}
     # A nocmp issue names a sector of the file, so the app shows it.
     assert nocmp <= set(france["sectors"])
+
+
+def test_hdf_arrete_cross_check(france: dict) -> None:
+    """The ANAP communes of the Nord, Pas-de-Calais and Somme are checked
+    against the HdF arrêté (commune_checks.py): Amiens is confirmed for both
+    kinds, the Pas-de-Calais child renumbering (62I08 in the arrêté, 62I02
+    on the map) is one issue for all its communes, Berck among them, and
+    Cambrai, split by the map but not by the arrêté, is neither for the
+    adult sector."""
+    by_insee = {c["insee"]: c for c in france["communes"]}
+    assert by_insee["80021"]["chk"] == [["a", "hdf-arrete", by_insee["80021"]["chk"][0][2]], ["c", "hdf-arrete", by_insee["80021"]["chk"][1][2]]]
+    assert [k for k, *_ in by_insee["59122"]["chk"]] == ["c"]
+    checks = [i for i in france["issues"] if i["src"][0][0] == "hdf-arrete"]
+    assert not [i for i in checks if "59122" in i["insee"]]
+    (berck,) = [i for i in checks if "62108" in i["insee"]]
+    assert berck["kind"] == "mismatch" and berck["codes"] == ["62I02", "62I08"] and len(berck["insee"]) > 250
+    # Nearly all of the Somme is confirmed for both kinds.
+    somme = [c for c in france["communes"] if c["d"] == "80"]
+    assert sum(len(c.get("chk", [])) == 2 for c in somme) > 0.95 * len(somme)
 
 
 def test_transcribed_page_keeps_all_cmps(france: dict) -> None:

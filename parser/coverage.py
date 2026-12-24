@@ -16,8 +16,10 @@ The rules use what the records cite (build_data.record_source):
   confirms its communes and every sector has a structure from a recent
   source (reverified), or the ANAP map
   completed by a regional CMP document (Nord, Pas-de-Calais, Somme,
-  Ille-et-Vilaine, Haute-Garonne): the communes are unchecked but the
-  sectors have CMPs.
+  Ille-et-Vilaine, Haute-Garonne): the communes are unchecked, or partly
+  confirmed by an official document (commune_checks.py, "chk"), but the
+  sectors have CMPs. Once every commune is confirmed by a recent document
+  and every sector has a CMP, the department is "ok".
 - "probable" (Probable): the ANAP map whose sectors only got CMPs from
   FINESS (finess_parser.py): each CMP's sector is deduced from its name
   and commune, not read in a document.
@@ -219,7 +221,9 @@ def dept_coverage(
         # Same key as the app's `src`: "g", else the department (Psycom).
         commune_src = {e.get("g") or d for e in covered}
         sector_src = {s.get("g") or d for s in secs}
-        src = sorted(commune_src | sector_src)
+        # The documents confirming the communes of the map (commune_checks).
+        chk_src = {k for e in covered for _, k, _ in e.get("chk", [])}
+        src = sorted(commune_src | sector_src | chk_src)
         with_cmp = sum(1 for s in secs if has_cmp(s))
         complete = sum(
             1
@@ -232,16 +236,25 @@ def dept_coverage(
             tier, why = "absent", "Aucune commune de ce département dans les sources."
         elif "anap" in commune_src:
             docs = sorted(sector_src - {"anap"})
+            confirmed = sum(1 for e in covered if len({k for k, *_ in e.get("chk", [])}) == 2)
+            checked = (
+                f"recoupés pour {confirmed} communes sur {len(covered)} (adulte et enfant) avec : {names_text(guides, sorted(chk_src))}"
+                if chk_src
+                else "non recoupés"
+            )
+            recent = not [k for k in [*docs, *chk_src] if (y := edition_year(guides[k])) and y < today.year - OLD_YEARS]
             if docs == ["finess"]:
                 tier = "probable"
                 why = (
-                    f"Communes et secteurs de la carte ANAP, non recoupés ; CMP de {with_cmp} secteurs sur {len(secs)} "
+                    f"Communes et secteurs de la carte ANAP, {checked} ; CMP de {with_cmp} secteurs sur {len(secs)} "
                     f"rattachés par déduction : {names_text(guides, docs)}."
                 )
             elif docs:
-                tier = "fragile"
+                # Every commune confirmed by a recent document and every
+                # sector with a CMP from one: as good as a primary source.
+                tier = "ok" if confirmed == len(covered) and with_cmp == len(secs) and recent else "fragile"
                 why = (
-                    f"Communes et secteurs de la carte ANAP, non recoupés ; CMP de {with_cmp} secteurs sur {len(secs)} "
+                    f"Communes et secteurs de la carte ANAP, {checked} ; CMP de {with_cmp} secteurs sur {len(secs)} "
                     f"d'après : {names_text(guides, docs)}."
                 )
             else:

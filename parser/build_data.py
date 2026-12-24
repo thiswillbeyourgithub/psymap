@@ -219,7 +219,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.380.0"
+__version__ = "0.381.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -253,6 +253,7 @@ from finess_parser import attach as attach_finess  # noqa: E402
 from transcribed_cmps import read_transcribed_cmps  # noqa: E402
 from websites import add_websites, read_websites, website_counts  # noqa: E402
 from geocode import accept, add_positions, geocode, geocoded_addresses, read_positions, read_towns, write_positions  # noqa: E402
+from commune_checks import arrete_doc, cross_check  # noqa: E402
 from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps, finess_unlisted  # noqa: E402
@@ -1762,6 +1763,14 @@ def build() -> None:
         guides=guides,
         finess=FINESS_SOURCE,
     )
+    # The ANAP communes of the Nord, Pas-de-Calais and Somme, cross-checked
+    # with the arrêté their communes do not come from (commune_checks.py).
+    issues += cross_check(
+        entries=table.entries,
+        key="hdf-arrete",
+        doc=arrete_doc(parse_arrete(open_pdf(source_path("hdf-arrete")), set(CMP_ONLY_DEPTS)), ARRETE_INSEE),
+        guides=guides,
+    )
     counts = {k: sum(1 for i in issues if i["kind"] == k) for k in sorted({i["kind"] for i in issues})}
     logger.info(f"{len(issues)} issues: {counts}")
 
@@ -1840,6 +1849,10 @@ def build() -> None:
     if voies:
         local_guides.add("ban")
     france_guides |= {key for i in france_issues for key, *_ in i["src"]}
+    # And the documents confirming communes of the map (commune_checks.py).
+    for e in cited:
+        for _, key, _ in e.get("chk", []):
+            (local_guides if e["d"] in local else france_guides).add(key)
     files = {
         OUT_FILE: {
             "generated": today,

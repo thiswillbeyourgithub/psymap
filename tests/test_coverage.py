@@ -97,6 +97,27 @@ def test_tier_rules() -> None:
     assert (cov["59"]["sectors"], cov["59"]["cmp"]) == (3, 1)
 
 
+def test_checked_communes() -> None:
+    """ANAP communes confirmed by a document (commune_checks.py "chk"):
+    counted in the text, and the department is "ok" once every commune is
+    confirmed for both kinds by a recent document and every sector has a
+    CMP; an old document or one unconfirmed kind keeps it fragile."""
+    guides = GUIDES | {"hdf-arrete": {"name": "arrêté ARS", "edition": "2023", "url": "u"}}
+
+    def nord(chk: list[list], edition: str = "2023") -> dict:
+        sectors = {c: {"d": "59", "g": "f2rsm-cmp", "st": [{"n": "CMP"}]} for c in ("59G01", "59I01")}
+        entries = [entry("59001", g="anap") | {"chk": chk}, entry("59002", g="anap") | {"chk": [["a", "hdf-arrete", 3], ["c", "hdf-arrete", 9]]}]
+        g = guides | {"hdf-arrete": guides["hdf-arrete"] | {"edition": edition}}
+        return dept_coverage(entries=entries, streets=[], sectors=sectors, guides=g, names={"59": "Nord"}, today=dt.date(2026, 12, 14), mismatched=set())["59"]
+
+    both = [["a", "hdf-arrete", 3], ["c", "hdf-arrete", 9]]
+    assert nord(both)["tier"] == "ok"
+    assert nord(both)["src"] == ["anap", "f2rsm-cmp", "hdf-arrete"]
+    half = nord(both[:1])
+    assert half["tier"] == "fragile" and "recoupés pour 1 communes sur 2 (adulte et enfant) avec : arrêté ARS" in half["why"]
+    assert nord(both, edition="2014")["tier"] == "fragile"
+
+
 def test_complete_communes() -> None:
     """A commune is complete when its adult and child sectors (from its
     parts, or its street rows for Paris) all have a CMP: Paris and the

@@ -249,6 +249,42 @@ def base_codes(codes: list[str]) -> set[str]:
     return {c[:5] for code in codes for c in expand_code(code)}
 
 
+def mismatch_text(*, who: str, label: str, mine: set[str], source: dict, theirs: set[str]) -> str:
+    """
+    Text of a "mismatch" issue: a source and the ANAP map disagree.
+
+    Examples
+    --------
+    >>> mismatch_text(who="Trappes", label="enfant", mine={"78I05"}, source={"name": "guide"}, theirs={"78I04"})[:110]
+    'Pour Trappes, les sources ne donnent pas le même secteur enfant : 78I05 selon « guide », 78I04 selon la carte '
+
+    Parameters
+    ----------
+    who : str
+        The commune, or a list of them ("Berck, Rang et 3 autres").
+    label : str
+        "adulte" or "enfant".
+    mine : set[str]
+        Sectors of the source.
+    source : dict
+        Its entry of "guides".
+    theirs : set[str]
+        Sectors of the map.
+
+    Returns
+    -------
+    str
+        The French text, with the advice to call the CMP.
+    """
+    return (
+        f"Pour {who}, les sources ne donnent pas le même secteur {label} : "
+        f"{', '.join(sorted(mine))} selon {quoted(source_name(source))}, "
+        f"{', '.join(sorted(theirs))} selon la carte ANAP. "
+        "Le découpage a pu changer entre leurs éditions, ou l'une d'elles se tromper : "
+        "en cas de doute, appelez le CMP indiqué, il vous orientera."
+    )
+
+
 def anap_mismatches(
     *,
     entries: list[dict],
@@ -333,13 +369,7 @@ def anap_mismatches(
                     d=e["d"],
                     insee=[e["insee"]],
                     codes=sorted(mine | theirs),
-                    text=(
-                        f"Pour {e['name']}, les sources ne donnent pas le même secteur {label} : "
-                        f"{', '.join(sorted(mine))} selon {quoted(source_name(guides[key]))}, "
-                        f"{', '.join(sorted(theirs))} selon la carte ANAP. "
-                        "Le découpage a pu changer entre leurs éditions, ou l'une d'elles se tromper : "
-                        "en cas de doute, appelez le CMP indiqué, il vous orientera."
-                    ),
+                    text=mismatch_text(who=e["name"], label=label, mine=mine, source=guides[key], theirs=theirs),
                     src=[[key, page, f"Secteur {label}"], ["anap", theirs_rows[0].insee, "Carte ANAP"]],
                 )
             )
