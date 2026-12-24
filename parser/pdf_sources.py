@@ -444,6 +444,7 @@ being reviewed. Each one is parsed by its own module:
 - "sjd-cmp-*", "sjd-csa-*", "chai-cmp-echirolles-oreades-2026": commune_checks.py (Rhône, Isère, data/commune-checks.csv).
 - "hem-cmp-*", "epsm-marne-reims-10": commune_checks.py (Moselle, Marne, data/commune-checks.csv).
 - "ch-novillars-guide-2025": commune_checks.py (Doubs, data/commune-checks.csv).
+- "fbs-cmp-*": commune_checks.py (Côtes-d'Armor, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11905,6 +11906,41 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "7b3e592a3ee4e41262808a4bdeeb5af86cf2a9fcc4c0d8e3c7280c743d441147",
         "file": "ch-novillars-guide-2025.pdf",
+    },
+    # Fondation Bon Sauveur (Bégard) adult CMP leaflets, "MàJ Janvier 2020", whose
+    # map names the communes each CMP serves, cross-checking the ANAP communes
+    # (data/commune-checks.csv). Codes: the CMP's sector in the structures already
+    # sourced (Lannion 22G01, Callac and Quintin 22G02). The live site blocks
+    # scripts, the Wayback copies are pinned.
+    "fbs-cmp-lannion-2020": {
+        "name": "« Lannion CMP Plaquette », Fondation Bon Sauveur, janvier 2020",
+        "title": "Fondation Bon Sauveur, CMP adultes de Lannion",
+        "edition": "janvier 2020",
+        "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Lannion_CMP_Plaquette.pdf",
+        "archive": "https://web.archive.org/web/20230609104419id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Lannion_CMP_Plaquette.pdf",
+        "pinned": "archive",
+        "sha256": "d2b2dda1008c02155d03a8814e6021a53c111346e9d2720c758c34f2da24c0a9",
+        "file": "fbs-cmp-lannion-2020.pdf",
+    },
+    "fbs-cmp-callac-2020": {
+        "name": "« Callac CMP Plaquette », Fondation Bon Sauveur, janvier 2020",
+        "title": "Fondation Bon Sauveur, CMP adultes de Callac",
+        "edition": "janvier 2020",
+        "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Callac_CMP_Plaquette.pdf",
+        "archive": "https://web.archive.org/web/20230609185948id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Callac_CMP_Plaquette.pdf",
+        "pinned": "archive",
+        "sha256": "44042300e346773ab0ab3e6419db596ac6bf8bbac44e12dcbd0036ba4cf2ebb9",
+        "file": "fbs-cmp-callac-2020.pdf",
+    },
+    "fbs-cmp-quintin-2020": {
+        "name": "« Quintin CMP Plaquette », Fondation Bon Sauveur, janvier 2020",
+        "title": "Fondation Bon Sauveur, CMP adultes de Quintin",
+        "edition": "janvier 2020",
+        "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Quintin_CMP_Plaquette.pdf",
+        "archive": "https://web.archive.org/web/20230609104548id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Quintin_CMP_Plaquette.pdf",
+        "pinned": "archive",
+        "sha256": "2462a383393de0a7f2a9be03ac0b74a54052179f49a3893d9e8774e79b5415df",
+        "file": "fbs-cmp-quintin-2020.pdf",
     },
 }
 
