@@ -2200,6 +2200,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"29, boulevard Bessières, 75017 Paris",48.89736,2.32534,0.98,housenumber,Boulevard Bessières,75017,Paris,,75117
 75,"29, rue Félicien David, 75016 Paris",48.84866,2.27363,0.98,housenumber,Rue Félicien David,75016,Paris,,75116
 75,"29, rue Navarin, 75009 Paris",48.87984,2.33781,0.87,housenumber,Rue de Navarin,75009,Paris,,75109
+75,"29, rue Saint-Didier, 75016 Paris",48.85666,2.27603,0.65,housenumber,Rue Singer,75016,Paris,,75116
 75,"29, rue du Faubourg Saint-Antoine, 75011 Paris",48.85262,2.37168,0.98,housenumber,Rue du Faubourg Saint-Antoine,75011,Paris,,75111
 75,"3, Cité Angoulême, 75011 Paris",48.86669,2.37473,0.91,housenumber,Cité d'Angoulême,75011,Paris,,75111
 75,"3, avenue Jean Jaurès, 93330 Neuilly-sur-Marne",48.86286,2.54563,0.97,housenumber,Avenue Jean Jaures,93330,Neuilly-sur-Marne,,93050

@@ -495,8 +495,10 @@ def test_ghu_guide_dates_the_2021_paris_guide(data: dict) -> None:
     assert sec["75G16"]["st"][0]["site"] == "CMP Centre Eugène Millon"
     # the 2021 guide's 35 rue Lespagnol is the GHU's 3-5
     assert [s["a"] for s in sec["75G27"]["st"] if s["n"] == "CMP"] == ["3-5, rue Lespagnol, 75020 Paris"]
-    # left out: a Santé.fr fiche (75G18)
-    assert not any(s.get("g") == ghu for s in sec["75G18"]["st"])
+    # 75G18 keeps its Santé.fr fiche first, and the guide's other phone for the same address follows
+    st = sec["75G18"]["st"]
+    assert st[0]["g"] == "sante-fr-cmp-saint-didier-75g18"
+    assert [s["p"] for s in st if s.get("g") == ghu] == [["01 45 65 61 23"]]
 
 
 def test_sante_fr_fiches_date_the_2021_paris_guide(data: dict) -> None:
