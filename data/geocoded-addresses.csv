@@ -2019,6 +2019,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"1, rue Cabanis, Pavillon G - RDC, 75014 Paris",48.83023,2.34045,0.62,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"1-3, passage des Taillandiers, 75011 Paris",48.85395,2.37494,0.92,housenumber,Passage des Taillandiers,75011,Paris,,75111
 75,"10 -18, rue des Terres au curé, 75013 Paris",48.82432,2.37219,0.91,housenumber,Rue des Terres au Curé,75013,Paris,,75113
+75,"10 rue Riquet, 75019 Paris",48.88836,2.37599,0.98,housenumber,Rue Riquet,75019,Paris,,75119
 75,"10, boulevard Berthier, 75017 Paris",48.89407,2.31214,0.98,housenumber,Boulevard Berthier,75017,Paris,,75117
 75,"10, rue Pali Kao, 75020 Paris",48.86984,2.38082,0.88,housenumber,Rue de Pali-Kao,75020,Paris,,75120
 75,"10, rue Wurtz, 75013 Paris",48.82734,2.34496,0.98,housenumber,Rue Wurtz,75013,Paris,,75113
@@ -2113,6 +2114,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"178, rue de Vaugirard, 75015 Paris",48.84226,2.31016,0.99,housenumber,Rue de Vaugirard,75015,Paris,,75115
 75,"18 Rue Salneuve, 75017 Paris",48.88548,2.31438,0.97,housenumber,Rue Salneuve,75017,Paris,,75117
 75,"18 rue Goubet, 75019 Paris",48.88553,2.39014,0.97,housenumber,Rue Goubet,75019,Paris,,75119
+75,"18 rue Rémy de Gourmont, 75018 Paris",48.87748,2.37672,0.87,housenumber,Rue Rémy de Gourmont,75019,Paris,,75119
 75,"18, rue Cadet, 75009 Paris",48.87509,2.34321,0.97,housenumber,Rue Cadet,75009,Paris,,75109
 75,"18, rue Georges Thill, 75019 Paris, 59, rue Riquet, 75019 Paris",48.88705,2.38895,0.56,housenumber,Rue Georges Thill,75019,Paris,,75119
 75,"18, rue Rémy de Gourmont, 75018 Paris",48.87748,2.37672,0.87,housenumber,Rue Rémy de Gourmont,75019,Paris,,75119
@@ -2368,6 +2370,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"89, rue du Commerce, 75015 Paris",48.84422,2.29358,0.98,housenumber,Rue du Commerce,75015,Paris,,75115
 75,"89, rue d’Assas, 75006 Paris",48.84180,2.33549,0.97,housenumber,Rue d'Assas,75006,Paris,,75106
 75,"9 bis, rue Abel Hovelacque, 75013 Paris",48.83264,2.35331,0.82,housenumber,Rue Abel Hovelacque,75013,Paris,,75113
+75,"9 rue du Télégraphe, 75020 Paris",48.87182,2.39972,0.98,housenumber,Rue du Télégraphe,75020,Paris,,75120
 75,"9, avenue Charles de Gaulle, 92104 Boulogne",48.84903,2.23728,0.73,housenumber,Avenue Charles De Gaulle,92100,Boulogne-Billancourt,,92012
 75,"9, cour des petites Écuries, 75010 Paris",48.87272,2.35218,0.97,housenumber,Cour des Petites Écuries,75010,Paris,,75110
 75,"9, rue Saint-Germain l’Auxerrois, 75001 Paris",48.85819,2.34509,0.96,housenumber,Rue Saint-Germain l'Auxerrois,75001,Paris,,75101

@@ -450,7 +450,7 @@ being reviewed. Each one is parsed by its own module:
 - "chsf-psy-*": commune_checks.py (Essonne, data/commune-checks.csv).
 - "simone-veil-pedopsy-eml-95i04": commune_checks.py (Val-d'Oise, data/commune-checks.csv).
 - "chiv-cmp-94g09", "hpevm-rapport-activite-2022": commune_checks.py (Val-de-Marne, data/commune-checks.csv).
-- "ghu-cmp-*": transcribed_cmps.py (Paris, CMP pages of the GHU web directory).
+- "ghu-cmp-*", "ghu-cattg-*", "ghu-cespa-*", "ghu-hdj-*": transcribed_cmps.py (Paris, CMP, CATTG and day hospital pages of the GHU web directory).
 - "eps-ville-evrard-*": commune_checks.py (Seine-Saint-Denis, data/commune-checks.csv).
 - "fbs-cmp-*": commune_checks.py (Côtes-d'Armor, data/commune-checks.csv).
 - "ch-laborit-communes-2017": commune_checks.py (Vienne, data/commune-checks.csv).
@@ -13246,6 +13246,46 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "9beb49b9bb99dfeadf7febe394fc39af0e653cda0951dae005629a23842f6202",
         "file": "ghu-cmp-goubet-75i11-2026.html",
+        "first": True,
+    },
+    "ghu-cattg-cote-court-75g24": {
+        "name": "Page « CATTG Côté Court » (75G24, Paris), annuaire du GHU Paris psychiatrie et neurosciences, avril 2026",
+        "title": "GHU Paris, CATTG Côté Court (75G24)",
+        "edition": "avril 2026",
+        "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/centre-dactivites-therapeutiques-et-de-temps-de-groupe-cattg-cote",
+        "archive_pending": True,
+        "sha256": "1403e67a72012300f238ce6ed099eb6778d53d71e9314d6727c71e2927b23d12",
+        "file": "ghu-cattg-cote-court-75g24-2026.html",
+        "first": True,
+    },
+    "ghu-cespa-club-18-75g23": {
+        "name": "Page « CeSPA et CATTG Club 18 » (75G23, Paris), annuaire du GHU Paris psychiatrie et neurosciences, avril 2026",
+        "title": "GHU Paris, CeSPA et CATTG Club 18 (75G23)",
+        "edition": "avril 2026",
+        "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/cespa-centre-de-soins-post-aigus-et-centre-dactivites",
+        "archive_pending": True,
+        "sha256": "9b8e24e683c6fe163d7720ec08c1851c82e08da54156c19c842a5465ab35c64b",
+        "file": "ghu-cespa-club-18-75g23-2026.html",
+        "first": True,
+    },
+    "ghu-hdj-frida-kahlo-75g27": {
+        "name": "Page « Hôpital de jour Frida Kahlo » (75G27, 75G28, Paris), annuaire du GHU Paris psychiatrie et neurosciences, mars 2026",
+        "title": "GHU Paris, Hôpital de jour Frida Kahlo (75G27, 75G28)",
+        "edition": "mars 2026",
+        "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/hopital-de-jour-frida-kahlo-intersectoriels-poles-20-g27-g28",
+        "archive_pending": True,
+        "sha256": "f5f6ee21b4d6006dd64c4d24c3c240aeee13a1d33350b8cfad740e99fe3c720d",
+        "file": "ghu-hdj-frida-kahlo-75g27-2026.html",
+        "first": True,
+    },
+    "ghu-hdj-olivier-75i11": {
+        "name": "Page « Hôpital de jour l'Olivier » (75I11, Paris), annuaire du GHU Paris psychiatrie et neurosciences, août 2025",
+        "title": "GHU Paris, Hôpital de jour l'Olivier (75I11)",
+        "edition": "août 2025",
+        "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/hopital-de-jour-lolivier-secteur-psychiatrie-de-lenfant-et-de",
+        "archive_pending": True,
+        "sha256": "de61e091594e4ba4fcbcf243a480642e01d3f98a4abf0667f40bd5828bab2678",
+        "file": "ghu-hdj-olivier-75i11-2025.html",
         "first": True,
     },
 }
