@@ -68,8 +68,9 @@ TRANSCRIBED_SOURCES = {key: {sector_dept(c.code) for c in cmps} for key, cmps in
 # their structure only, e.g. "sante-fr-cmp-adulte-anduze-30g07".
 GROUPED_SOURCES = {c.source for cmps in TRANSCRIBED.values() for c in cmps if c.source}
 # The documents cross-checking the ANAP communes (commune_checks.py): the
-# HdF arrêté and the hand-transcribed lists of data/commune-checks.csv.
-CHECK_SOURCES = {"hdf-arrete", *(r.source for r in read_check_rows())}
+# HdF arrêté and the hand-transcribed lists of data/commune-checks.csv,
+# except those of Île-de-France communes (data.jsonl, see test_data.py).
+CHECK_SOURCES = {"hdf-arrete", *(r.source for r in read_check_rows() if sector_dept(r.code) not in PSYCOM_DEPTS)}
 
 
 def test_departments(france: dict) -> None:

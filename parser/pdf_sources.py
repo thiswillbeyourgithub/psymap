@@ -462,6 +462,7 @@ being reviewed. Each one is parsed by its own module:
 - Pages des équipes mobiles enfants Nord et Sud du CH Henri Guérin (83I03, 2025-2026).
 - Pages CMP du site PTSM 21 « Ma santé mentale en Côte-d’Or » (21G01, G03, G04, G06, G07, 21I01-I03, 2022-2025).
 - Pages de psychiatrie adulte des CH de Douai (59G27, 59G28, août 2025), Denain (59G33, 59G34, juillet 2026) et Saint-Amand-les-Eaux (59G29, octobre 2026).
+- "eps-ville-evrard-rapport-activite-2024", "th-roussel-*", "eps-erasme-cmp-antony-92i07-2023": commune_checks.py (Seine-Saint-Denis, Yvelines, Hauts-de-Seine, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12905,6 +12906,61 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "5728c83aeb7dbe0f6f7d76136a24f00f581b9370e563239d72f5b79650af6e4d",
         "file": "chsaintamand-psychiatrie-2026.html",
+    },
+    # Commune lists of the EPS Ville-Evrard 2024 activity report (pole pages, 'Communes desservies'), the CH Theophile Roussel unit list and CMP leaflets, and the EPS Erasme 92I07 Antony leaflet, cross-checked with the Psycom guides of their departments (commune_checks.py). Montreuil is printed under both 93G10 and 93G11, so it is skipped; the Antony leaflet lists part of 92I07 only.
+    "eps-ville-evrard-rapport-activite-2024": {
+        "name": "« Rapport d'activité 2024, page du pôle (encadré Communes desservies) », EPS Ville-Evrard, Mai 2025",
+        "title": "EPS Ville-Evrard, rapport d'activité 2024",
+        "edition": "Mai 2025",
+        "url": "https://www.eps-ville-evrard.fr/fileadmin/user_upload/Fichiers/DCOM/EPSVE_RapportActivite2024.pdf",
+        "archive_pending": True,
+        "sha256": "5fa0caf194a9a6ae19ca1520ea55a27ce747ba1b619d8fa3ec8bc21c257db0f2",
+        "file": "eps-ville-evrard-rapport-activite-2024.pdf",
+    },
+    "th-roussel-nos-unites-2026": {
+        "name": "« Nos unités Yvelines et Hauts-de-Seine », CH Théophile Roussel, Mai 2026",
+        "title": "CH Théophile Roussel, liste des unités",
+        "edition": "Mai 2026",
+        "url": "https://www.th-roussel.fr/wp-content/uploads/2026/05/Liste-unite_CHTR_060526.pdf",
+        "archive_pending": True,
+        "sha256": "8cfe14e047703f129e743e80625f7d8378125e3de3763da18eda49d2544ac881",
+        "file": "th-roussel-nos-unites-2026.pdf",
+    },
+    "th-roussel-cmp-vesinet-78i03-2026": {
+        "name": "« Secteur 78I03 », CH Théophile Roussel, Juillet 2026",
+        "title": "CH Théophile Roussel, secteur 78I03",
+        "edition": "Juillet 2026",
+        "url": "https://www.th-roussel.fr/wp-content/uploads/2026/07/plaquetteCMP-CATTG_LeVesinet.pdf",
+        "archive_pending": True,
+        "sha256": "aa52352050356b543ae0c2702a16b03d63e12cc72aef649e1c9e947714a81589",
+        "file": "th-roussel-cmp-vesinet-78i03-2026.pdf",
+    },
+    "th-roussel-cmp-marly-le-roi-2023": {
+        "name": "« Plaquette CMP Marly-le-Roi », CH Théophile Roussel, Mai 2023",
+        "title": "CH Théophile Roussel, CMP Marly-le-Roi",
+        "edition": "Mai 2023",
+        "url": "https://www.th-roussel.fr/wp-content/uploads/2017/11/Plaquette_CMP_MarlyLeRoi-mai-2023.pdf",
+        "archive_pending": True,
+        "sha256": "20289175199ba30fc734aadb15476feeca4401504b58673715e3085bafb968d0",
+        "file": "th-roussel-cmp-marly-le-roi-2023.pdf",
+    },
+    "th-roussel-cmp-maisons-laffitte-2023": {
+        "name": "« Plaquette CMP Maisons-Laffitte », CH Théophile Roussel, Mars 2023",
+        "title": "CH Théophile Roussel, CMP Maisons-Laffitte",
+        "edition": "Mars 2023",
+        "url": "https://www.th-roussel.fr/wp-content/uploads/2017/11/Plaquette_CMP_MaisonsLaffitte-1.pdf",
+        "archive_pending": True,
+        "sha256": "63310be2b16392f1e904d5ad3a5539ee2eb7e83ab8e1527320d9ff0a13e9cb15",
+        "file": "th-roussel-cmp-maisons-laffitte-2023.pdf",
+    },
+    "eps-erasme-cmp-antony-92i07-2023": {
+        "name": "« Plaquette secteur 92I07 CMP Antony », EPS Erasme, Juin 2023",
+        "title": "EPS Erasme, CMP enfants Antony",
+        "edition": "Juin 2023",
+        "url": "https://www.eps-erasme.fr/Ressources/FCK/2023_06_I07_CMP_Antony.pdf",
+        "archive_pending": True,
+        "sha256": "6470e8ad6f4cc7f133149d628703a852163f51c49d62074046be3c83cd5673e0",
+        "file": "eps-erasme-cmp-antony-92i07-2023.pdf",
     },
 }
 

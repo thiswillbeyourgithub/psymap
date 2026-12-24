@@ -18,6 +18,8 @@ import re
 
 import pytest
 
+from commune_checks import read_check_rows
+from departments import sector_dept
 from pdf_sources import PDF_SOURCES
 
 STREET_LABEL, STREET_COMMUNE, STREET_QUAL, STREET_RANGES, STREET_ADULT, STREET_CHILD, STREET_PAGE = range(7)
@@ -46,6 +48,9 @@ HDF_SOURCES = {"hdf-arrete", "f2rsm-cmp"}
 # (pdf_sources.py "first"), and the pages replacing the guide in its sectors
 # ("replace", all in IDF so far).
 FIRST_SOURCES = {key for key, v in PDF_SOURCES.items() if v.get("first") or v.get("replace")}
+# The documents cross-checking the communes of the Psycom guides
+# (commune_checks.py, data/commune-checks.csv).
+CHECK_SOURCES = {r.source for r in read_check_rows() if sector_dept(r.code) in PSYCOM_DEPTS}
 
 
 def source(record: dict) -> str:
@@ -89,7 +94,7 @@ def test_every_department_is_indexed(data: dict) -> None:
     # "anap" and "finess": cited by the mismatch and unlisted issues only
     # (parser/issues.py); "ban": the source of the approximate streets
     # (parser/ban.py).
-    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES | FIRST_SOURCES | {"anap", "ban", "finess"}
+    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES | FIRST_SOURCES | CHECK_SOURCES | {"anap", "ban", "finess"}
 
 
 def test_idf_communes_come_first(data: dict) -> None:
