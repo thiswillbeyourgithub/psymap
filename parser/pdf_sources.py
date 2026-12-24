@@ -447,6 +447,7 @@ being reviewed. Each one is parsed by its own module:
 - "fbs-cmp-*": commune_checks.py (Côtes-d'Armor, data/commune-checks.csv).
 - "ch-laborit-communes-2017": commune_checks.py (Vienne, data/commune-checks.csv).
 - "epsm71-cmp-tournus-2026": commune_checks.py (Saône-et-Loire, data/commune-checks.csv).
+- "valvert-cmp-secteur-7-g07", "valvert-cmp-secteur-8-g08", "valvert-cmp-secteur-9-g09", "valvert-cmp-secteur-10-g10", "valvert-cmp-secteur-3-i03", "valvert-cmp-secteur-4-i04", "lenval-cmp-est-menton-i05": commune_checks.py (Bouches-du-Rhône, Alpes-Maritimes, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11972,6 +11973,74 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "a4d985d705aaaf848091c29415f40e65cefdfc5ad7e4d379e3698783b2e579f9",
         "file": "epsm71-cmp-tournus-2026.pdf",
+    },
+    # CH Valvert sector pages (13G07 to 13G10, 13I03, 13I04) and the Fondation
+    # Lenval page of the child secteur Est (06I05), undated pages consulted in
+    # December 2026, list the communes each sector serves. 13I04 and 06I05 are not
+    # printed: they come from the CMP of the page (La Ciotat, Costanzo/Ariane).
+    # Valvert puts Marseille 11e in 13I03 where ANAP says 13I04.
+    "valvert-cmp-secteur-7-g07": {
+        "name": "« Secteur 7 - Centre Hospitalier Valvert », CH Valvert, page non datée consultée en décembre 2026",
+        "title": "CH Valvert, Secteur 7 adultes (CH Valvert)",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-valvert.fr/offre-de-soins/psychiatrie-generale/secteur-7",
+        "archive_pending": True,
+        "sha256": "e2b5af6f4a8044de9d223aa3de0d31b2e39ea33920bfe93eb780c0d8db53ed9e",
+        "file": "valvert-cmp-secteur-7-g07.html",
+    },
+    "valvert-cmp-secteur-8-g08": {
+        "name": "« Secteur 8 - Centre Hospitalier Valvert », CH Valvert, page non datée consultée en décembre 2026",
+        "title": "CH Valvert, CMP/CATTG Allauch/Plan de Cuques",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-valvert.fr/offre-de-soins/psychiatrie-generale/secteur-8",
+        "archive_pending": True,
+        "sha256": "e09031ae8a6e5a53982d8466c7498b1d87ddc3f7ee77ccf12fbde98847ddc393",
+        "file": "valvert-cmp-secteur-8-g08.html",
+    },
+    "valvert-cmp-secteur-9-g09": {
+        "name": "« Secteur 9 - Centre Hospitalier Valvert », CH Valvert, page non datée consultée en décembre 2026",
+        "title": "CH Valvert, CMP-CATTG Aubagne",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-valvert.fr/offre-de-soins/psychiatrie-generale/secteur-9",
+        "archive_pending": True,
+        "sha256": "e3d598b2238ffded5f2d01d1c0ab19a0c00242197780b0a4de205153ad9731cc",
+        "file": "valvert-cmp-secteur-9-g09.html",
+    },
+    "valvert-cmp-secteur-10-g10": {
+        "name": "« Secteur 10 - Centre Hospitalier Valvert », CH Valvert, page non datée consultée en décembre 2026",
+        "title": "CH Valvert, Secteur 10 La Ciotat",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-valvert.fr/offre-de-soins/psychiatrie-generale/secteur-10",
+        "archive_pending": True,
+        "sha256": "e28db69676b4cd8d9ca4478faf2eccdfb6fc599462d14d43eaca6749acfd449a",
+        "file": "valvert-cmp-secteur-10-g10.html",
+    },
+    "valvert-cmp-secteur-3-i03": {
+        "name": "« Secteur 3 - Centre Hospitalier Valvert », CH Valvert, page non datée consultée en décembre 2026",
+        "title": "CH Valvert, Secteur infanto-juvenile 3 (CMP La Biscotterie, CMP Allauch)",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-valvert.fr/offre-de-soins/psychiatrie-infanto-juvenile/secteur-3",
+        "archive_pending": True,
+        "sha256": "00195a1e70217ece8daafdb2b826c66a3db47d523af4db52413239c965a7b9d6",
+        "file": "valvert-cmp-secteur-3-i03.html",
+    },
+    "valvert-cmp-secteur-4-i04": {
+        "name": "« Secteur 4 - Centre Hospitalier Valvert », CH Valvert, page non datée consultée en décembre 2026",
+        "title": "CH Valvert, CMP Aubagne + CMP enfants et adolescents La Ciotat",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-valvert.fr/offre-de-soins/psychiatrie-infanto-juvenile/secteur-4",
+        "archive_pending": True,
+        "sha256": "382dd38cdecb764fdda007e3cfa4d214f660a25cfba690f9115eebcecf657e3e",
+        "file": "valvert-cmp-secteur-4-i04.html",
+    },
+    "lenval-cmp-est-menton-i05": {
+        "name": "« Consultations Nice Est > Menton | Pédopsychiatrie Lenval », Fondation Lenval, page non datée consultée en décembre 2026",
+        "title": "Fondation Lenval, CMP Costanzo, Ariane, Carret (Nice), Menton, La Trinité",
+        "edition": "consultée en décembre 2026",
+        "url": "https://lenval.org/pedopsychiatrie/consultations_nice_est_menton/",
+        "archive_pending": True,
+        "sha256": "dc9f95c426151aa7e7c2804aa3a5307e52b54a1d17980403e91059da071a9fba",
+        "file": "lenval-cmp-est-menton-i05.html",
     },
 }
 
