@@ -442,6 +442,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-rouvray-cmp-*": commune_checks.py (Seine-Maritime, data/commune-checks.csv).
 - "ch-pyrenees-cmp-*" (6 CMP leaflets): commune_checks.py (Pyrénées-Atlantiques, data/commune-checks.csv).
 - "sjd-cmp-*", "sjd-csa-*", "chai-cmp-echirolles-oreades-2026": commune_checks.py (Rhône, Isère, data/commune-checks.csv).
+- "hem-cmp-*", "epsm-marne-reims-10": commune_checks.py (Moselle, Marne, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11858,6 +11859,38 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "f8b7a7b88be01403c7c1ef5878ea95db34008ce75e0ef1f3135291c8d1711640",
         "file": "chai-cmp-echirolles-oreades-2026.html",
+    },
+    # Hôpitaux de l'Est Mosellan adult CMP leaflets (date printed) and the EPSM de la
+    # Marne service Reims 10 page (consulted, like the other service pages), printing
+    # the communes they serve, cross-checking the ANAP communes (data/commune-
+    # checks.csv). Codes: the CMP's sector in the structures already sourced (service
+    # Reims N = 51G0N/51GN, as the EPSM service e-mails).
+    "hem-cmp-forbach-2024": {
+        "name": "« CMP FORBACH (plaquette CATTP La Mosaïque / CMP / HDJ La Source / L'Eau Vive) », CHS de Sarreguemines (Hôpitaux de l'Est Mosellan), février 2024",
+        "title": "CHS de Sarreguemines (Hôpitaux de l'Est Mosellan), CMP de Forbach",
+        "edition": "février 2024",
+        "url": "https://hopitaux-est-mosellan.fr/wp-content/uploads/2026/03/plaquette-CMP-FORBACH-fev-24.pdf",
+        "archive_pending": True,
+        "sha256": "004a435ddc02b8bc80ea7b228f415b0a4c71ff8e6a638b8341d5d1334a5bc696",
+        "file": "hem-cmp-forbach-2024.pdf",
+    },
+    "hem-cmp-sarreguemines-2023": {
+        "name": "« SARREGUEMINES (plaquette CMP adultes, CATTP Arc-en-ciel, HDJ La Majolique) », CHS de Sarreguemines (Hôpitaux de l'Est Mosellan), novembre 2023",
+        "title": "CHS de Sarreguemines (Hôpitaux de l'Est Mosellan), CMP Adultes de Sarreguemines",
+        "edition": "novembre 2023",
+        "url": "https://hopitaux-est-mosellan.fr/wp-content/uploads/2026/03/PLAQUETTE-CMP-adulte-sgmines-2023.pdf",
+        "archive_pending": True,
+        "sha256": "4018572904cb6cdb8d181d87949086be75b02c235c5e321b9502c6bf1df17ddb",
+        "file": "hem-cmp-sarreguemines-2023.pdf",
+    },
+    "epsm-marne-reims-10": {
+        "name": "« Service Reims 10 », EPSM de la Marne, décembre 2026",
+        "title": "EPSM de la Marne, service Reims 10",
+        "edition": "décembre 2026",
+        "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/service-reims-10",
+        "archive_pending": True,
+        "sha256": "ba6c47f96b8d7e3bd2b98b6cd7e2aa4057863fc3a0d08f251cb11673671b54ee",
+        "file": "epsm-marne-reims-10.html",
     },
 }
 
