@@ -446,6 +446,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-novillars-guide-2025": commune_checks.py (Doubs, data/commune-checks.csv).
 - "ghne-psy-adulte-*": commune_checks.py (Essonne, data/commune-checks.csv).
 - "cd77-guide-handicap-psychique-2021": commune_checks.py (Seine-et-Marne, data/commune-checks.csv).
+- "psy-mondor-cmp-*": commune_checks.py (Val-de-Marne, data/commune-checks.csv).
 - "eps-ville-evrard-*": commune_checks.py (Seine-Saint-Denis, data/commune-checks.csv).
 - "fbs-cmp-*": commune_checks.py (Côtes-d'Armor, data/commune-checks.csv).
 - "ch-laborit-communes-2017": commune_checks.py (Vienne, data/commune-checks.csv).
@@ -13080,6 +13081,26 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "8e9a630925f5111d492a198f1d25f44977970a628c14a39e0a40523434237464",
         "file": "cd77-guide-handicap-psychique-2021.pdf",
+    },
+    # DMU Impact (Henri-Mondor, AP-HP): the CMP pages name the sector and its
+    # communes ("Actualisé le 21 Novembre 2024").
+    "psy-mondor-cmp-mozart-94g08": {
+        "name": "« CMP Mozart », DMU Impact, hôpital Henri-Mondor (AP-HP), novembre 2024",
+        "title": "DMU Impact (Henri-Mondor), CMP Mozart, secteur 94G08",
+        "edition": "novembre 2024",
+        "url": "https://www.psy-mondor.fr/_md_psy.php?id=mozart&ll=FR",
+        "archive_pending": True,
+        "sha256": "2400d07fd82ed0a81c9ff61d935c79ddce284fbe95fdc93d71f9c749e0ba9627",
+        "file": "psy-mondor-cmp-mozart-94g08-2024.html",
+    },
+    "psy-mondor-cmp-aristote-94g06-g07": {
+        "name": "« CMP Aristote », DMU Impact, hôpital Henri-Mondor (AP-HP), novembre 2024",
+        "title": "DMU Impact (Henri-Mondor), CMP Aristote, secteurs 94G06 et 94G07",
+        "edition": "novembre 2024",
+        "url": "https://www.psy-mondor.fr/_md_psy.php?id=aristote&ll=FR",
+        "archive_pending": True,
+        "sha256": "7564591e693b7e1be597f9d1d133f02c6bcee7db2060430413d7f33f48a492ea",
+        "file": "psy-mondor-cmp-aristote-94g06-g07-2024.html",
     },
 }
 
