@@ -11452,6 +11452,22 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "ghh-annuaire-medical-2019.pdf",
         "keep_finess": True,
     },
+    # Marseille 13G01 (10e arrondissement, AP-HM): the 2017 guide of the working group of the CH Valvert, the CH Édouard
+    # Toulouse and the AP-HM psychiatry (charter on homeless patients, ARS logo, PDF of 10 February 2017), hosted by the
+    # ASSAB association. Its sector page gives « SECTEUR 13G01 / CMP SAINTE-BAUME / AP-HM ». No current AP-HM page names
+    # the CMP; the Santé.fr fiche « CMP de la Capelette » (69 bd Delessert, 10e) gives no operator nor code, so it is left
+    # out. keep_finess.
+    "marseille-orienter-cmp-2017": {
+        "name": "« Orienter vers les services de soins ambulatoires en psychiatrie » à Marseille, CH Valvert, CH Édouard Toulouse et AP-HM, février 2017",
+        "title": "Orienter vers les services de soins ambulatoires en psychiatrie, Marseille",
+        "edition": "février 2017",
+        "url": "https://projetassab.org/wp-content/uploads/2019/05/guide-orienter-services-soins-ambulatoires-psychiatrie-marseille-2017.pdf",
+        "archive": "https://web.archive.org/web/20240623220015id_/https://projetassab.org/wp-content/uploads/2019/05/guide-orienter-services-soins-ambulatoires-psychiatrie-marseille-2017.pdf",
+        "pinned": "archive",
+        "sha256": "b65077a38c6d482afc35fd66c9f1252361f6ef613105daba671f377270dc6db1",
+        "file": "marseille-orienter-cmp-2017.pdf",
+        "keep_finess": True,
+    },
 }
 
 

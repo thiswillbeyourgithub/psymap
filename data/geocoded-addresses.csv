@@ -294,6 +294,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,4 chemin Manouchian 13400 AUBAGNE,43.28630,5.54851,0.63,street,Avenue Manouchian,13400,Aubagne,,13005
 13,"4, avenue Manouchian, 13400 Aubagne",43.28630,5.54851,0.91,street,Avenue Manouchian,13400,Aubagne,,13005
 13,"4, cours Esquiros, 13530 Trets",43.44713,5.68554,0.96,housenumber,Cours Esquiros,13530,Trets,,13110
+13,"40 rue Sainte-Baume, 13010 Marseille",43.28681,5.40095,0.97,housenumber,Rue sainte baume,13010,Marseille,,13210
 13,"42 Avenue Camille Pelletan, 13127 Vitrolles",43.45783,5.24933,0.97,housenumber,Avenue Camille Pelletan,13127,Vitrolles,,13117
 13,"42, avenue Camille Pelletan, 13127 Vitrolles",43.45783,5.24933,0.97,housenumber,Avenue Camille Pelletan,13127,Vitrolles,,13117
 13,"43 avenue de la Viste, 13015 Marseille",43.35577,5.35722,0.98,housenumber,Avenue de la viste,13015,Marseille,,13215
