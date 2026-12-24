@@ -11084,9 +11084,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     # 75G27: 3-5 rue Lespagnol like FINESS, where the 2021 guide says 35 (same phone). The CMPs of 75G14-G16 keep the guide's site « CMP Centre
     # Eugène Millon » (build_data.append_structures). The GHU website answers 403 to non-browser user agents
     # (fetch_pdf sends a Firefox one) and sometimes cuts the response short (http.client.IncompleteRead after ~4 MB out
-    # of 4320720 bytes): retry, and compare the hash. Its only Wayback snapshot (20261214113241) is another, smaller file
-    # (3.9 MB, probably cut short the same way), so the archive is pending.
-    # TODO: save it again on web.archive.org and pin it once its hash matches.
+    # of 4320720 bytes): retry, and compare the hash. An older Wayback snapshot (20261214113241) is such a cut file
+    # (3.9 MB); the pinned one has the full hash.
     "ghu-paris-guide-2024": {
         "name": "« Guide des structures », GHU Paris psychiatrie et neurosciences, janvier 2024",
         "title": "GHU Paris, guide des structures",
