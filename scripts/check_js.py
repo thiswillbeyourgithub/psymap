@@ -70,7 +70,7 @@ Uint8ClampedArray URIError URL URLSearchParams WeakMap WeakRef WeakSet WebAssemb
 WebSocket Window Worker XMLHttpRequest KeyboardEvent MouseEvent WheelEvent
 alert atob btoa caches cancelAnimationFrame clearInterval clearTimeout clients close
 confirm console crypto decodeURI decodeURIComponent devicePixelRatio document
-encodeURI encodeURIComponent eval fetch getComputedStyle globalThis history
+encodeURI encodeURIComponent eval fetch getComputedStyle getSelection globalThis history
 indexedDB innerHeight innerWidth isFinite isNaN localStorage location matchMedia
 navigator open parseFloat parseInt performance postMessage prompt queueMicrotask
 registration requestAnimationFrame requestIdleCallback screen scrollTo self
