@@ -444,6 +444,7 @@ being reviewed. Each one is parsed by its own module:
 - "sjd-cmp-*", "sjd-csa-*", "chai-cmp-echirolles-oreades-2026", "chai-*-adultes", "chai-cmpea-*": commune_checks.py (Rhône, Isère, data/commune-checks.csv).
 - "hem-cmp-*", "epsm-marne-reims-10": commune_checks.py (Moselle, Marne, data/commune-checks.csv).
 - "ch-novillars-guide-2025": commune_checks.py (Doubs, data/commune-checks.csv).
+- "ghne-psy-adulte-*": commune_checks.py (Essonne, data/commune-checks.csv).
 - "fbs-cmp-*": commune_checks.py (Côtes-d'Armor, data/commune-checks.csv).
 - "ch-laborit-communes-2017": commune_checks.py (Vienne, data/commune-checks.csv).
 - "epsm71-cmp-tournus-2026": commune_checks.py (Saône-et-Loire, data/commune-checks.csv).
@@ -12975,6 +12976,36 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "11f44fc213083bccad3dc083ceff8b721cb33c3b5755593eb6d12849c84befaa",
         "file": "ctsm78nord-communes-par-secteurs-2022.pdf",
+    },
+    # GH Nord-Essonne adult sector pages (pôle de Bures-sur-Yvette): each lists its
+    # « Communes de rattachement » with the sector code; edition = WordPress modified
+    # date. Hamlets (Fretay, Val d'Albian) are left out of data/commune-checks.csv.
+    "ghne-psy-adulte-91g14": {
+        "name": "« Psychiatrie Adulte, secteur Orsay », GH Nord-Essonne, octobre 2026",
+        "title": "GH Nord-Essonne, psychiatrie adulte, secteur Orsay",
+        "edition": "octobre 2026",
+        "url": "https://www.gh-nord-essonne.fr/service/psychiatrie-adulte/",
+        "archive_pending": True,
+        "sha256": "16bbccf7f8091fbad04e65cf2988d81903309e224c50458b6f322c0419c161c1",
+        "file": "ghne-psy-adulte-orsay-91g14-2026.html",
+    },
+    "ghne-psy-adulte-91g15": {
+        "name": "« Psychiatrie Adulte, secteur Massy », GH Nord-Essonne, juillet 2026",
+        "title": "GH Nord-Essonne, psychiatrie adulte, secteur Massy",
+        "edition": "juillet 2026",
+        "url": "https://www.gh-nord-essonne.fr/service/psychiatrie-adulte-massy-2/",
+        "archive_pending": True,
+        "sha256": "f04ecbaabfce38cd2dcc9e3af015da4d6a38d181177de0329ead700cddeebad5",
+        "file": "ghne-psy-adulte-massy-91g15-2026.html",
+    },
+    "ghne-psy-adulte-91g16": {
+        "name": "« Psychiatrie Adulte, secteur Palaiseau », GH Nord-Essonne, juillet 2026",
+        "title": "GH Nord-Essonne, psychiatrie adulte, secteur Palaiseau",
+        "edition": "juillet 2026",
+        "url": "https://www.gh-nord-essonne.fr/service/secteur-de-psychiatrie-adulte-91-g16-2/",
+        "archive_pending": True,
+        "sha256": "5d3dc93d1348b272700e32f6066726c2ffbef2ca1c146590d0d5939cb7e853fa",
+        "file": "ghne-psy-adulte-palaiseau-91g16-2026.html",
     },
 }
 
