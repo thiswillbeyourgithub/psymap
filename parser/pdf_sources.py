@@ -11486,7 +11486,7 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "keep_finess": True,
     },
     # Savoie, CHS de la Savoie: one leaflet per CMP with its "Communes desservies" on
-    # page 0. The code is the CMP's in chs-savoie-structures-2026 (from the FINESS units), so
+    # page 1. The code is the CMP's in chs-savoie-structures-2026 (from the FINESS units), so
     # the lists check the ANAP communes of that sector (data/commune-checks.csv). PDFs.
     "chs-savoie-cmp-aix-les-bains-2026": {
         "name": "« Plaquette CMP/CATTG adultes Aix-les-Bains », CHS de la Savoie, avril 2026",
