@@ -440,6 +440,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-dreux-sites": transcribed_cmps.py (Eure-et-Loir, the adult CMP of the CH de Dreux).
 - "chs-savoie-cmp-*" (22 CMP leaflets): commune_checks.py (Savoie, data/commune-checks.csv).
 - "ch-rouvray-cmp-*": commune_checks.py (Seine-Maritime, data/commune-checks.csv).
+- "ch-pyrenees-cmp-*" (6 CMP leaflets): commune_checks.py (Pyrénées-Atlantiques, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11725,6 +11726,64 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "9a3f6bcffdc0e205d50182713dbfe69e050caac5cf693696b7343d8215491176",
         "file": "ch-rouvray-cmp-oissel-2022.pdf",
+    },
+    # CH des Pyrénées CMP leaflets printing the communes they serve (date printed),
+    # cross-checking the ANAP communes (data/commune-checks.csv). Codes: the CMP's
+    # sector in the structures already sourced; Orthez and Billère share 64G01, Arudy
+    # and Nay 64G03, so each list is partial. PDFs.
+    "ch-pyrenees-cmp-orthez-2023": {
+        "name": "« CMP Orthez (plaquette) », Centre hospitalier des Pyrénées, avril 2023",
+        "title": "Centre hospitalier des Pyrénées, CMP Orthez",
+        "edition": "avril 2023",
+        "url": "https://www.ch-pyrenees.fr/wp-content/uploads/2023/12/Plaquette-C.M.P.-Orthez-V112023.pdf",
+        "archive_pending": True,
+        "sha256": "d2c83ed3ec00e47b4d1c0b7ce1e6f48b443a193a81de2c084f7acf8963af465d",
+        "file": "ch-pyrenees-cmp-orthez-2023.pdf",
+    },
+    "ch-pyrenees-cmp-arudy-2022": {
+        "name": "« Plaquette CMP Arudy », Centre hospitalier des Pyrénées, décembre 2022",
+        "title": "Centre hospitalier des Pyrénées, CMP Arudy",
+        "edition": "décembre 2022",
+        "url": "https://www.ch-pyrenees.fr/wp-content/uploads/2023/12/Plaquette-CMP-Arudy-V122022-VALIDE.pdf",
+        "archive_pending": True,
+        "sha256": "516b52d042b1df13e72704381384bcb364a5e42eda74e38118193b8270fc0b5a",
+        "file": "ch-pyrenees-cmp-arudy-2022.pdf",
+    },
+    "ch-pyrenees-cmp-billere-2023": {
+        "name": "« Plaquette CMP Billère », Centre hospitalier des Pyrénées, avril 2023",
+        "title": "Centre hospitalier des Pyrénées, CMP-CATTP Billère",
+        "edition": "avril 2023",
+        "url": "https://www.ch-pyrenees.fr/wp-content/uploads/2023/12/Plaquette-CMP-Billere-V112023-1.pdf",
+        "archive_pending": True,
+        "sha256": "4e9d5afc889e9cce25e45ec9e71a4c68c2335a5ecf4a9fad28fb2184b6e04302",
+        "file": "ch-pyrenees-cmp-billere-2023.pdf",
+    },
+    "ch-pyrenees-cmp-nay-2023": {
+        "name": "« Plaquette CMP Nay », Centre hospitalier des Pyrénées, novembre 2023",
+        "title": "Centre hospitalier des Pyrénées, CMP Nay-Pontacq",
+        "edition": "novembre 2023",
+        "url": "https://www.ch-pyrenees.fr/wp-content/uploads/2023/12/Plaquette-C.M.P.-Nay-V112023.pdf",
+        "archive_pending": True,
+        "sha256": "4e3789e0d0004d87a9dd17264f3df0facf79e79620758a09b43e92721ca1e4a0",
+        "file": "ch-pyrenees-cmp-nay-2023.pdf",
+    },
+    "ch-pyrenees-cmp-oloron-2023": {
+        "name": "« Plaquette CMP CATTP Oloron », Centre hospitalier des Pyrénées, juin 2023",
+        "title": "Centre hospitalier des Pyrénées, CMP Oloron-Sainte-Marie",
+        "edition": "juin 2023",
+        "url": "https://www.ch-pyrenees.fr/wp-content/uploads/2023/12/Plaquette-C.M.P.-C.A.T.T.P.-Oloron-V112023-1.pdf",
+        "archive_pending": True,
+        "sha256": "e1a53cfda65d2ae4d5465a3d82006b1eaa9c14a48c995cb6560a1f2a1192c587",
+        "file": "ch-pyrenees-cmp-oloron-2023.pdf",
+    },
+    "ch-pyrenees-cmp-mauleon-2023": {
+        "name": "« Plaquette CMP Mauléon », Centre hospitalier des Pyrénées, juin 2023",
+        "title": "Centre hospitalier des Pyrénées, CMP Mauléon",
+        "edition": "juin 2023",
+        "url": "https://www.ch-pyrenees.fr/wp-content/uploads/2023/12/Plaquette-C.M.P.-Mauleon-V112023-1.pdf",
+        "archive_pending": True,
+        "sha256": "6fc90ae9ece006e32f9d1d29f55a31006f9f4f69d6348ebfb05af0f297671e38",
+        "file": "ch-pyrenees-cmp-mauleon-2023.pdf",
     },
 }
 
