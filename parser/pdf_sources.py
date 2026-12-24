@@ -452,6 +452,7 @@ being reviewed. Each one is parsed by its own module:
 - "chu-toulouse-cmp-la-grave-2026": commune_checks.py (Haute-Garonne, data/commune-checks.csv).
 - "epsm-morbihan-cmps-*", "epsm-quimper-unite-la-ramende-2025": commune_checks.py (Morbihan, Finistère, data/commune-checks.csv).
 - "cesame-*": commune_checks.py (Maine-et-Loire, data/commune-checks.csv).
+- "cpa01-secteur-*": commune_checks.py (Ain, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12202,6 +12203,66 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "66802a599ce48322d1ca7db4bb095e1e135b9d4fd792d192e20f796885ccc2dc",
         "file": "cesame-cmp-tosquelles-2026.html",
+    },
+    # Communes of the four adult sectors of the Centre psychotherapique de l'Ain,
+    # from the WordPress API of cpa01.fr (communes-thematic terms of the
+    # "consultations" posts Secteur Centre, Ouest, Est, Sud; 100 per page). Edition
+    # from the post modified date. Codes by CMP match (Bourg 01G01; Montrevel,
+    # Chatillon 01G02; Oyonnax, Ferney 01G03; Amberieu, Belley, Montluel 01G04).
+    # Condeissiat, Confort and Servignat, listed under two sectors, are skipped.
+    "cpa01-secteur-centre-communes-p1": {
+        "name": "« Secteur Centre », communes (page 1), Centre psychothérapique de l’Ain, secteur mis à jour en septembre 2023",
+        "title": "CPA de l’Ain, secteur Centre (01G01), communes",
+        "edition": "secteur mis à jour en septembre 2023",
+        "url": "https://www.cpa01.fr/wp-json/wp/v2/communes-thematic?post=1396&per_page=100&page=1",
+        "archive_pending": True,
+        "sha256": "4815da99660c171ff43c44cb3f913997debadb0ed99585915f560f58a834103e",
+        "file": "cpa01-secteur-centre-communes-p1.json",
+    },
+    "cpa01-secteur-est-communes-p1": {
+        "name": "« Secteur Est », communes (page 1), Centre psychothérapique de l’Ain, secteur mis à jour en septembre 2023",
+        "title": "CPA de l’Ain, secteur Est (01G03), communes",
+        "edition": "secteur mis à jour en septembre 2023",
+        "url": "https://www.cpa01.fr/wp-json/wp/v2/communes-thematic?post=1378&per_page=100&page=1",
+        "archive_pending": True,
+        "sha256": "89ca147bc2a8f94c8c12b7a826c1e9f35e05e5d0b2c90aa16e99773fe06d0541",
+        "file": "cpa01-secteur-est-communes-p1.json",
+    },
+    "cpa01-secteur-ouest-communes-p1": {
+        "name": "« Secteur Ouest », communes (page 1), Centre psychothérapique de l’Ain, secteur mis à jour en février 2026",
+        "title": "CPA de l’Ain, secteur Ouest (01G02), communes",
+        "edition": "secteur mis à jour en février 2026",
+        "url": "https://www.cpa01.fr/wp-json/wp/v2/communes-thematic?post=1372&per_page=100&page=1",
+        "archive_pending": True,
+        "sha256": "3a780e36395fadab8334f99a1218392a328658a40f2dc2ed1b628fd5fdd9baa8",
+        "file": "cpa01-secteur-ouest-communes-p1.json",
+    },
+    "cpa01-secteur-ouest-communes-p2": {
+        "name": "« Secteur Ouest », communes (page 2), Centre psychothérapique de l’Ain, secteur mis à jour en février 2026",
+        "title": "CPA de l’Ain, secteur Ouest (01G02), communes",
+        "edition": "secteur mis à jour en février 2026",
+        "url": "https://www.cpa01.fr/wp-json/wp/v2/communes-thematic?post=1372&per_page=100&page=2",
+        "archive_pending": True,
+        "sha256": "24e86a940f555c869b40ff6f7d3aa547c7fa65e7254066e7d4cc66ea3675f829",
+        "file": "cpa01-secteur-ouest-communes-p2.json",
+    },
+    "cpa01-secteur-sud-communes-p1": {
+        "name": "« Secteur Sud », communes (page 1), Centre psychothérapique de l’Ain, secteur mis à jour en septembre 2023",
+        "title": "CPA de l’Ain, secteur Sud (01G04), communes",
+        "edition": "secteur mis à jour en septembre 2023",
+        "url": "https://www.cpa01.fr/wp-json/wp/v2/communes-thematic?post=1370&per_page=100&page=1",
+        "archive_pending": True,
+        "sha256": "81ef9e633e6e8ecfcf115f710b401b4e11eeec3588301aaaeaccba9677376a54",
+        "file": "cpa01-secteur-sud-communes-p1.json",
+    },
+    "cpa01-secteur-sud-communes-p2": {
+        "name": "« Secteur Sud », communes (page 2), Centre psychothérapique de l’Ain, secteur mis à jour en septembre 2023",
+        "title": "CPA de l’Ain, secteur Sud (01G04), communes",
+        "edition": "secteur mis à jour en septembre 2023",
+        "url": "https://www.cpa01.fr/wp-json/wp/v2/communes-thematic?post=1370&per_page=100&page=2",
+        "archive_pending": True,
+        "sha256": "d9b9d733313d3f2233f050104519ec0e6661aa3a40798710a356f31bc1fa886e",
+        "file": "cpa01-secteur-sud-communes-p2.json",
     },
 }
 

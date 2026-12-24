@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import csv
 import html.parser
+import json
 import re
 from pathlib import Path
 
@@ -171,7 +172,12 @@ def source_page_text(key: str, page: int) -> str:
         return fitz.open(path)[page - 1].get_text()
     # errors="replace": some sites cut a character in half in their truncated
     # news titles (ch-mazurelle.fr); the CMP text itself is intact.
-    return page_text(path.read_text(encoding="utf-8", errors="replace"))
+    text = path.read_text(encoding="utf-8", errors="replace")
+    if path.suffix == ".json":
+        # A JSON document (the WordPress API of cpa01.fr) escapes its
+        # accents, "Ambl\u00e9on": decoded, one value per line.
+        return json.dumps(json.loads(text), ensure_ascii=False, indent=0)
+    return page_text(text)
 
 
 def page_text(html_text: str) -> str:
