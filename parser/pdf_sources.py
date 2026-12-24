@@ -454,6 +454,7 @@ being reviewed. Each one is parsed by its own module:
 - "cesame-*": commune_checks.py (Maine-et-Loire, data/commune-checks.csv).
 - "cpa01-secteur-*": commune_checks.py (Ain, data/commune-checks.csv).
 - Plaquettes CMP adultes et enfants du CH Henri Guérin (Pierrefeu-du-Var), 2018 à 2023 : 83G06, 83G07, 83G08, 83I03.
+- Plaquette CMP de Dinan, Fondation Saint-Jean-de-Dieu, mars 2026 : 22G06.
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12332,6 +12333,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "a2cec8028b6b5aff5cd6f9ecb27373a019e0897656f323e7b55bdba443f8faf7",
         "file": "ch-pierrefeu-cmpea-brignoles-2018.pdf",
+    },
+    # CMP leaflet of the Fondation Saint-Jean-de-Dieu in Dinan, no printed code:
+    # 22G06 is the sector of the CMP Dinan and Plancoet. Pluduno is left out
+    # (missing from the commune table), "Tramain Trebedan" is two communes. The CH
+    # du Rouvray Pavilly leaflet (2025) is left out: no printed code, and 19 of its
+    # 27 communes are in 76G05 on the ANAP map.
+    "fsjd-cmp-dinan-2026": {
+        "name": "« Centre Médico-Psychologique Dinan (plaquette) », Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, mars 2026",
+        "title": "Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, CMP Dinan",
+        "edition": "mars 2026",
+        "url": "https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2026/06/CMP-DINAN_QUAL-DREF-406.008_MAJ-2026.pdf",
+        "archive_pending": True,
+        "sha256": "bf2e12dd12119f81e9c97833676e8656d4f3423c5175c9fe18ded3a7b61d4466",
+        "file": "fsjd-cmp-dinan-2026.pdf",
     },
 }
 
