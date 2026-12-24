@@ -7894,8 +7894,11 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     },
     # CHS Sainte-Marie Nice (AHSM) "Où consulter ?" page: lists the AHSM CMPs
     # without sector codes. Cagnes-sur-Mer and Menton are single-sector communes,
-    # so their CMPs give 06G06 and 06G13 from the ANAP commune; the Nice CMPs
-    # (city split over six sectors) are left out. FINESS units kept (keep_finess).
+    # so their CMPs give 06G06 and 06G13 from the ANAP commune. 06G08-06G12 get
+    # theirs from the poles of the projet d'établissement 2024-2028 (pp. 30-31,
+    # sector -> pole -> CMPs, see the row notes):
+    # https://www.chsmnice.ahsm.fr/app/uploads/sites/8/2024/05/Projet_etablissement_2024-2028_Sainte-Marie_Nice.pdf
+    # (Wayback 20240619225712). FINESS units kept (keep_finess).
     "chsm-nice-ou-consulter": {
         "name": "Page « Où consulter ? », site du CH Sainte-Marie Nice (AHSM), janvier 2026",
         "title": "CH Sainte-Marie Nice, CMP Cagnes-sur-Mer",

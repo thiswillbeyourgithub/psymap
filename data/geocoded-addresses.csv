@@ -122,11 +122,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 06,"124, Av Michel Jourdan 06150 Cannes La Bocca",43.55669,6.96934,0.69,housenumber,Avenue Michel Jourdan,06150,Cannes,,06029
 06,"15, avenue des Broussailles – CS 50008 – 06414 Cannes",43.56282,7.00529,0.84,housenumber,Avenue des Broussailles,06400,Cannes,,06029
 06,16 rue Prato 06500 MENTON,43.77465,7.49860,0.96,housenumber,Rue Prato,06500,Menton,,06083
+06,18 avenue Cyrille Besset 06100 NICE,43.71582,7.25952,0.98,housenumber,Avenue Cyrille Besset,06100,Nice,,06088
 06,"18 bis Avenue Gay, 06000 Nice",43.70317,7.25445,0.88,housenumber,Avenue Gay,06000,Nice,,06088
 06,"19 avenue Pasteur, Salle Langevin, 06670 St-Martin-du-Var",43.82214,7.18926,0.70,housenumber,Avenue Pasteur,06670,Saint-Martin-du-Var,,06126
 06,2067 Chemin de Saint-Claude 06600 ANTIBES,43.60105,7.09444,0.98,housenumber,Chemin de Saint Claude,06600,Antibes,,06004
 06,"2067, chemin de Saint Claude, 06600 Antibes",43.60105,7.09444,0.98,housenumber,Chemin de Saint Claude,06600,Antibes,,06004
 06,"212, route de Nice, 06600 Antibes",43.60185,7.12256,0.98,housenumber,Route de Nice,06600,Antibes,,06004
+06,26 Avenue Notre Dame 06000 NICE,43.70385,7.26735,0.98,housenumber,Avenue Notre-Dame,06000,Nice,,06088
 06,"27 Boulevard Paul Montel, Leader Bâtiment Apollo, 06200 Nice",43.67271,7.20894,0.61,housenumber,Boulevard Paul Montel,06200,Nice,,06088
 06,"3 rue des abeilles, 06510 Carros",43.77164,7.19316,0.95,housenumber,Rue des Abeilles,06510,Carros,,06033
 06,"341, avenue du Gal Leclerc, 06700 Saint-Laurent-du-Var",43.67475,7.18905,0.87,housenumber,Avenue du Général Leclerc,06700,Saint-Laurent-du-Var,,06123
@@ -138,6 +140,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 06,"40, rue Partouneau, 06500 Menton",43.77470,7.50077,0.88,housenumber,Rue Partouneaux,06500,Menton,,06083
 06,"44, avenue Foch Resid les Cariatides, 06140 Vence",43.72332,7.10618,0.55,housenumber,Avenue Foch,06140,Vence,,06157
 06,"5, avenue de Vilaine, 06240 Beausoleil",43.74058,7.42065,0.94,housenumber,Avenue de Villaine,06240,Beausoleil,,06012
+06,56 boulevard du général Delfino 06300 NICE,43.70393,7.28918,0.81,housenumber,Boulevard Général Louis Delfino,06300,Nice,,06088
 06,"57 Avenue de Californie, 06200 Nice",43.68940,7.24123,0.91,housenumber,Avenue de la Californie,06200,Nice,,06088
 06,65 avenue de la Gare 06800 CAGNES-SUR-MER,43.66120,7.14867,0.97,housenumber,Avenue de la Gare,06800,Cagnes-sur-Mer,,06027
 06,"78 bd victor hugo,  06135 Grasse",43.64976,6.91754,0.67,housenumber,Boulevard Victor Hugo,06130,Grasse,,06069
