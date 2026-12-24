@@ -19,7 +19,8 @@ The rules use what the records cite (build_data.record_source):
   Ille-et-Vilaine, Haute-Garonne): the communes are unchecked, or partly
   confirmed by an official document (commune_checks.py, "chk"), but the
   sectors have CMPs. Once every commune is confirmed by a recent document
-  and every sector has a CMP, the department is "ok".
+  (or has a recent street table giving both sectors of each street) and
+  every sector has a CMP, the department is "ok".
 - "probable" (Probable): the ANAP map whose sectors only got CMPs from
   FINESS (finess_parser.py): each CMP's sector is deduced from its name
   and commune, not read in a document.
@@ -221,8 +222,12 @@ def dept_coverage(
         # Same key as the app's `src`: "g", else the department (Psycom).
         commune_src = {e.get("g") or d for e in covered}
         sector_src = {s.get("g") or d for s in secs}
-        # The documents confirming the communes of the map (commune_checks).
-        chk_src = {k for e in covered for _, k, _ in e.get("chk", [])}
+        # The documents confirming the communes of the map (commune_checks),
+        # and the street tables (Lille, Dijon...): a document giving the
+        # sectors of each street, i.e. confirming its commune once every
+        # street has both sectors.
+        street_src = {e["g"] for e in covered if e["streets"] and e.get("g", "anap") != "anap"}
+        chk_src = {k for e in covered for _, k, _ in e.get("chk", [])} | street_src
         src = sorted(commune_src | sector_src | chk_src)
         with_cmp = sum(1 for s in secs if has_cmp(s))
         complete = sum(
@@ -236,7 +241,16 @@ def dept_coverage(
             tier, why = "absent", "Aucune commune de ce département dans les sources."
         elif "anap" in commune_src:
             docs = sorted(sector_src - {"anap"})
-            confirmed = sum(1 for e in covered if len({k for k, *_ in e.get("chk", [])}) == 2)
+            confirmed = sum(
+                1
+                for e in covered
+                if len({k for k, *_ in e.get("chk", [])}) == 2
+                or (
+                    e.get("g") in street_src
+                    and (pairs := street_pairs.get(rank[id(e)]))
+                    and all(a and c for a, c in pairs)
+                )
+            )
             checked = (
                 f"recoupés pour {confirmed} communes sur {len(covered)} (adulte et enfant) avec : {names_text(guides, sorted(chk_src))}"
                 if chk_src

@@ -118,6 +118,32 @@ def test_checked_communes() -> None:
     assert nord(both, edition="2014")["tier"] == "fragile"
 
 
+
+def test_street_table_confirms() -> None:
+    """A commune split by a recent street table (Lille, Dijon...) counts as
+    confirmed once every street has both sectors: the table is the document
+    giving them. A street without its child sector, or an old table, keeps
+    the department fragile."""
+    guides = GUIDES | {
+        "hdf-arrete": {"name": "arrêté ARS", "edition": "2023", "url": "u"},
+        "lille-rues": {"name": "outil des rues", "edition": "2025", "url": "u"},
+    }
+
+    def nord(child: str = "59I01", edition: str = "2025") -> dict:
+        sectors = {c: {"d": "59", "g": "f2rsm-cmp", "st": [{"n": "CMP"}]} for c in ("59G01", "59I01")}
+        entries = [
+            entry("59001", g="anap") | {"chk": [["a", "hdf-arrete", 3], ["c", "hdf-arrete", 9]]},
+            entry("59350", g="lille-rues", streets=True),
+        ]
+        streets = [["A rue", 1, "", [], "59G01", "59I01", 1], ["B rue", 1, "", [], "59G01", child, 2]]
+        g = guides | {"lille-rues": guides["lille-rues"] | {"edition": edition}}
+        return dept_coverage(entries=entries, streets=streets, sectors=sectors, guides=g, names={"59": "Nord"}, today=dt.date(2026, 12, 14), mismatched=set())["59"]
+
+    assert nord()["tier"] == "ok" and nord()["src"] == ["anap", "f2rsm-cmp", "hdf-arrete", "lille-rues"]
+    assert nord(child="")["tier"] == "fragile" and "recoupés pour 1 communes sur 2" in nord(child="")["why"]
+    assert nord(edition="2014")["tier"] == "fragile"
+
+
 def test_complete_communes() -> None:
     """A commune is complete when its adult and child sectors (from its
     parts, or its street rows for Paris) all have a CMP: Paris and the
