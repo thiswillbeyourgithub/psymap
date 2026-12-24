@@ -445,6 +445,7 @@ being reviewed. Each one is parsed by its own module:
 - "hem-cmp-*", "epsm-marne-reims-10": commune_checks.py (Moselle, Marne, data/commune-checks.csv).
 - "ch-novillars-guide-2025": commune_checks.py (Doubs, data/commune-checks.csv).
 - "ghne-psy-adulte-*": commune_checks.py (Essonne, data/commune-checks.csv).
+- "cd77-guide-handicap-psychique-2021": commune_checks.py (Seine-et-Marne, data/commune-checks.csv).
 - "eps-ville-evrard-*": commune_checks.py (Seine-Saint-Denis, data/commune-checks.csv).
 - "fbs-cmp-*": commune_checks.py (Côtes-d'Armor, data/commune-checks.csv).
 - "ch-laborit-communes-2017": commune_checks.py (Vienne, data/commune-checks.csv).
@@ -13065,6 +13066,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "ac7323077b006dd98381bb12a72c40621dd1bcc65d9bcdf96bd21924cf04a133",
         "file": "eps-ville-evrard-93i04-2026.html",
+    },
+    # Département de Seine-et-Marne: the table « Liste des communes par
+    # sectorisation » (printed p. 119 ff.) names the hospital of the adult and
+    # child sector of every commune. The child hospitals are one sector each
+    # (77I01 to 77I05, codes from the guide's own CMP directory) and so is CH
+    # de Provins (77G08); the other adult hospitals group several sectors.
+    "cd77-guide-handicap-psychique-2021": {
+        "name": "Guide du handicap psychique, Département de Seine-et-Marne, août 2021",
+        "title": "Département de Seine-et-Marne, guide du handicap psychique",
+        "edition": "août 2021",
+        "url": "https://seine-et-marne.fr/sites/default/files/media/downloads/da-21-brochure-guide-handicap-psychique-vf.pdf",
+        "archive_pending": True,
+        "sha256": "8e9a630925f5111d492a198f1d25f44977970a628c14a39e0a40523434237464",
+        "file": "cd77-guide-handicap-psychique-2021.pdf",
     },
 }
 
