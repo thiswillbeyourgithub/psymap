@@ -447,6 +447,8 @@ being reviewed. Each one is parsed by its own module:
 - "ghne-psy-adulte-*": commune_checks.py (Essonne, data/commune-checks.csv).
 - "cd77-guide-handicap-psychique-2021": commune_checks.py (Seine-et-Marne, data/commune-checks.csv).
 - "psy-mondor-cmp-*": commune_checks.py (Val-de-Marne, data/commune-checks.csv).
+- "chsf-psy-*": commune_checks.py (Essonne, data/commune-checks.csv).
+- "simone-veil-pedopsy-eml-95i04": commune_checks.py (Val-d'Oise, data/commune-checks.csv).
 - "eps-ville-evrard-*": commune_checks.py (Seine-Saint-Denis, data/commune-checks.csv).
 - "fbs-cmp-*": commune_checks.py (Côtes-d'Armor, data/commune-checks.csv).
 - "ch-laborit-communes-2017": commune_checks.py (Vienne, data/commune-checks.csv).
@@ -13101,6 +13103,64 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "7564591e693b7e1be597f9d1d133f02c6bcee7db2060430413d7f33f48a492ea",
         "file": "psy-mondor-cmp-aristote-94g06-g07-2024.html",
+    },
+    # CH Sud Francilien: each adult sector page and the child psychiatry page
+    # name the towns of the sector (WordPress modified date 13 May 2024).
+    "chsf-psy-secteur-91g10": {
+        "name": "« Secteur 91G10 Vigneux-sur-Seine », CH Sud Francilien, mai 2024",
+        "title": "CH Sud Francilien, psychiatrie, secteur 91G10",
+        "edition": "mai 2024",
+        "url": "https://www.chsf.fr/nos-service/psychiatrie/secteur-91g10-vigneux-sur-seine/",
+        "archive_pending": True,
+        "sha256": "3afb126d0493698aeaa2b96e8b4df1f693882bb82e9a73f6b3f2892eed0b756f",
+        "file": "chsf-psy-secteur-91g10-2024.html",
+    },
+    "chsf-psy-secteur-91g11": {
+        "name": "« Secteur 91G11 Yerres », CH Sud Francilien, mai 2024",
+        "title": "CH Sud Francilien, psychiatrie, secteur 91G11",
+        "edition": "mai 2024",
+        "url": "https://www.chsf.fr/nos-service/psychiatrie/secteur-91g11-yerres/",
+        "archive_pending": True,
+        "sha256": "6ef717c384f950aab8169f7e8a2863b41e4e6081b00afe76d6c9ba727fce03b1",
+        "file": "chsf-psy-secteur-91g11-2024.html",
+    },
+    "chsf-psy-secteur-91g12": {
+        "name": "« Secteur 91G12 Corbeil-Essonnes », CH Sud Francilien, mai 2024",
+        "title": "CH Sud Francilien, psychiatrie, secteur 91G12",
+        "edition": "mai 2024",
+        "url": "https://www.chsf.fr/nos-service/psychiatrie/secteur-91g12-corbeil-essonnes/",
+        "archive_pending": True,
+        "sha256": "808c2ee5f126bd2f5c85e6bf4620cf1e86e4a6baa99487a0554c6c6b3820261a",
+        "file": "chsf-psy-secteur-91g12-2024.html",
+    },
+    "chsf-psy-secteur-91g13": {
+        "name": "« Secteur 91G13 Evry », CH Sud Francilien, mai 2024",
+        "title": "CH Sud Francilien, psychiatrie, secteur 91G13",
+        "edition": "mai 2024",
+        "url": "https://www.chsf.fr/nos-service/psychiatrie/secteur-91g13-evry/",
+        "archive_pending": True,
+        "sha256": "567f8d66e395c5fb9e7526ac57b2c5864bd4222960592bfd4d7c24bc8c73f0d1",
+        "file": "chsf-psy-secteur-91g13-2024.html",
+    },
+    "chsf-psy-infanto-juvenile-91i03": {
+        "name": "« Psychiatrie infanto-juvénile », CH Sud Francilien, mai 2024",
+        "title": "CH Sud Francilien, psychiatrie infanto-juvénile, secteur 91I03",
+        "edition": "mai 2024",
+        "url": "https://www.chsf.fr/nos-service/psychiatrie/psychiatrie-infanto-juvenile/",
+        "archive_pending": True,
+        "sha256": "61640c5c8f06f467b3b060f2fbcc7e702ce03ed7ee618487b2c192277278d8ad",
+        "file": "chsf-psy-infanto-juvenile-91i03-2024.html",
+    },
+    # Hôpital Simone Veil (Eaubonne-Montmorency): the leaflet of the child
+    # psychiatry liaison team lists the towns of sector 95I04 ("95-1-04").
+    "simone-veil-pedopsy-eml-95i04": {
+        "name": "Plaquette « L'Équipe Mobile de Liaison (EML) », pédopsychiatrie, hôpital Simone Veil, janvier 2027",
+        "title": "Hôpital Simone Veil, pédopsychiatrie, équipe mobile de liaison (secteur 95I04)",
+        "edition": "janvier 2027",
+        "url": "https://www.hopital-simoneveil.fr/fileadmin/Webmestre-fichiers/Download_PDF/Pedopsy/Plaquette_EML_CPT_janvier_2027.pdf",
+        "archive_pending": True,
+        "sha256": "692386a223e1139bc178b81007c77aef2d0c6dd01ead7e44d21be862df0cb195",
+        "file": "simone-veil-pedopsy-eml-95i04-2027.pdf",
     },
 }
 
