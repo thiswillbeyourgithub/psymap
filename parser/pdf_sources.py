@@ -450,6 +450,7 @@ being reviewed. Each one is parsed by its own module:
 - "valvert-cmp-secteur-7-g07", "valvert-cmp-secteur-8-g08", "valvert-cmp-secteur-9-g09", "valvert-cmp-secteur-10-g10", "valvert-cmp-secteur-3-i03", "valvert-cmp-secteur-4-i04", "lenval-cmp-est-menton-i05": commune_checks.py (Bouches-du-Rhône, Alpes-Maritimes, data/commune-checks.csv).
 - "clsm-saint-malo-livret-2025": commune_checks.py (Ille-et-Vilaine, data/commune-checks.csv).
 - "chu-toulouse-cmp-la-grave-2026": commune_checks.py (Haute-Garonne, data/commune-checks.csv).
+- "epsm-morbihan-cmps-*", "epsm-quimper-unite-la-ramende-2025": commune_checks.py (Morbihan, Finistère, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12076,6 +12077,63 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "f71ff219f5b72bda3732ad23fc59a776b01b4901df14c672fc1fa41c8f9a7c9c",
         "file": "chu-toulouse-cmp-la-grave-2026.html",
+    },
+    # Commune lists of EPSM Morbihan CMPS leaflets and of the EPSM Finistere Sud La
+    # Ramende page. The Saint-Ave leaflet prints the obsolete code "G10", mapped to
+    # 56G06 by CMP match; La Ramende prints "G11" (29G11).
+    "epsm-morbihan-cmps-auray-2024": {
+        "name": "« Plaquette CMPS Auray », EPSM Morbihan, Septembre 2024",
+        "title": "EPSM Morbihan, CMPS Auray",
+        "edition": "Septembre 2024",
+        "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2023-06%20-%20Plaquette%20CMPS%20AURAY.pdf",
+        "archive_pending": True,
+        "sha256": "5bb6f78b64cc871f2ca3abe1dca490e89f46e35789d28e57c671acceba508d8b",
+        "file": "epsm-morbihan-cmps-auray-2024.pdf",
+    },
+    "epsm-morbihan-cmps-locmine-2025": {
+        "name": "« Plaquette CMPS Locminé », EPSM Morbihan, Avril 2025",
+        "title": "EPSM Morbihan, CMPS Locminé",
+        "edition": "Avril 2025",
+        "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2023-06%20-%20Plaquette%20CMPS%20Locmin%C3%A9-V2.pdf",
+        "archive_pending": True,
+        "sha256": "e1a6259acb3931ef19bc7e51ce1c70e0404143821cd2ab958545d1d76589a63d",
+        "file": "epsm-morbihan-cmps-locmine-2025.pdf",
+    },
+    "epsm-morbihan-cmps-ploermel-2025": {
+        "name": "« Plaquette CMPS Ploërmel », EPSM Morbihan, Novembre 2025",
+        "title": "EPSM Morbihan, CMPS Ploërmel",
+        "edition": "Novembre 2025",
+        "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2025%20Plaquette%20CMPS%20Ploermel_compressed.pdf",
+        "archive_pending": True,
+        "sha256": "f26f165cdceaa44897b3ac521052e24ae361ede87e355fe14da520e2884413bc",
+        "file": "epsm-morbihan-cmps-ploermel-2025.pdf",
+    },
+    "epsm-morbihan-cmps-saint-ave-2024": {
+        "name": "« Plaquette CMPS Saint-Avé », EPSM Morbihan, Juillet 2024",
+        "title": "EPSM Morbihan, CMPS Saint-Avé",
+        "edition": "Juillet 2024",
+        "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2023-06%20-%20Plaquette%20CMPS%20Saint-Av%C3%A9.pdf",
+        "archive_pending": True,
+        "sha256": "974d1acd833387e9d8203c693d6605f47ca3e24a2a5fd1d115b0ba48ccfabda5",
+        "file": "epsm-morbihan-cmps-saint-ave-2024.pdf",
+    },
+    "epsm-morbihan-cmps-muzillac-2024": {
+        "name": "« Plaquette CMPS Muzillac », EPSM Morbihan, Septembre 2024",
+        "title": "EPSM Morbihan, CMPS Muzillac",
+        "edition": "Septembre 2024",
+        "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2023-06%20-%20Plaquette%20CMPS%20Muzillac.pdf",
+        "archive_pending": True,
+        "sha256": "a1ba511170bdfe5fc19aecd82bdc5f2a40841991c71fad34be6b350707fe1aa8",
+        "file": "epsm-morbihan-cmps-muzillac-2024.pdf",
+    },
+    "epsm-quimper-unite-la-ramende-2025": {
+        "name": "« Unité d'admission La Ramende », EPSM Finistère Sud, Juin 2025",
+        "title": "EPSM Finistère Sud, unité La Ramende",
+        "edition": "Juin 2025",
+        "url": "https://www.epsm-quimper.fr/etablissement/unite-dadmission-la-ramende/",
+        "archive_pending": True,
+        "sha256": "3530034b674b0b3a4e144b36e087c8e54dd631b6cfb511507ea51dd5f5394f92",
+        "file": "epsm-quimper-unite-la-ramende-2025.html",
     },
 }
 
