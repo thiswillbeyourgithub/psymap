@@ -11,7 +11,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
-from commune_checks import SHOWN, read_check_rows, spell_names  # noqa: E402
+from commune_checks import SHOWN, cross_check, read_check_rows, spell_names  # noqa: E402
 from communes import normalize_name  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
 from transcribed_cmps import source_page_text  # noqa: E402
@@ -43,3 +43,17 @@ def test_spell_names() -> None:
     assert spell_names(names[:3]) == "C0, C1 et C2"
     assert spell_names(names[:SHOWN + 1]).endswith(f" et C{SHOWN}")
     assert spell_names(names).endswith(" et 2 autres")
+
+
+def test_guide_communes_are_checked() -> None:
+    """An Île-de-France commune (parts of its Psycom guide, no "g") is checked
+    against the guide, not skipped, and its disagreement names the guide."""
+    guides = {"doc": {"name": "page du CH"}, "78": {"title": "Yvelines", "edition": "2026"}}
+    part = {"label": "Ablis", "part": "", "a": "78G16", "c": "78I05", "page": 103, "pc": 140}
+    entries = [{"insee": "78003", "name": "Ablis", "d": "78", "parts": [part]}]
+    doc = {"78003": {"a": [("78G16", 2)], "c": [("78I04", 2)]}}
+    issues = cross_check(entries=entries, key="doc", doc=doc, guides=guides, partial=True)
+    assert entries[0]["chk"] == [["a", "doc", 2]]
+    assert len(issues) == 1
+    assert "78I05 selon « guide Yvelines 2026 »" in issues[0]["text"]
+    assert issues[0]["src"][1] == ["78", 140, "Secteur enfant"]

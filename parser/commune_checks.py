@@ -1,8 +1,10 @@
 """
-Cross-check of the ANAP communes against official documents ("chk").
+Cross-check of the ANAP and Psycom guide communes against official documents
+("chk").
 
 The communes of most departments come from the ANAP map alone (anap_parser),
-an export nobody else checks. Some official documents list the sector of
+an export nobody else checks; those of Île-de-France from the Psycom guide
+of their department, a few years old. Some official documents list the sector of
 each commune too, without being complete or recent enough to replace the map
 (the Hauts-de-France arrêté in the Nord, Pas-de-Calais and Somme, see
 hdf_parser.CMP_ONLY_DEPTS; the hospital leaflets and pages whose lists are
@@ -24,7 +26,9 @@ kind (adult "a", child "c"), and never overrides it:
   ones of Cambrai, which the arrêté lists under one): more precise, neither
   confirmed nor in disagreement, as in issues.anap_mismatches.
 
-A commune with a part from another source than the map (the Lille streets)
+The reference of a commune (the "map" above) is the ANAP map or the Psycom
+guide of its department ("78" for Ablis), whatever its parts cite. A commune
+with a part from another source (the Lille streets, the arrêté of the Aisne)
 is skipped: that source is already better than the map.
 
 Written with Claude Code.
@@ -40,8 +44,8 @@ from loguru import logger
 
 from communes import normalize_name
 from departments import sector_dept
-from issues import base_codes, make_issue, mismatch_text
-from llm_pages import KIND_LABELS
+from issues import base_codes, make_issue, mismatch_text, quoted
+from llm_pages import KIND_LABELS, source_name
 from paths import COMMUNE_CHECKS_FILE
 # How many commune names a grouped issue spells out before "et N autres".
 SHOWN = 5
@@ -175,6 +179,35 @@ def arrete_doc(rows: list, renamed: dict[str, str]) -> dict[str, dict[str, list[
     return out
 
 
+def reference(entry: dict) -> str | None:
+    """
+    Key in "guides" of the source a commune entry is checked against: the
+    ANAP map, or the Psycom guide of its department (parts without "g").
+
+    Examples
+    --------
+    >>> reference({"d": "62", "g": "anap", "parts": [{"a": "62G01"}]})
+    'anap'
+    >>> reference({"d": "78", "parts": [{"a": "78G16", "page": 103}]})
+    '78'
+    >>> reference({"d": "02", "parts": [{"a": "02G01", "g": "hdf-arrete"}]}) is None
+    True
+
+    Parameters
+    ----------
+    entry : dict
+        Commune entry, see cross_check.
+
+    Returns
+    -------
+    str | None
+        "anap", the department, or None when a part cites another source
+        (or the entry has no part): the commune is not checked.
+    """
+    refs = {p.get("g") or entry.get("g") or entry["d"] for p in entry["parts"]}
+    return next(iter(refs)) if len(refs) == 1 and refs <= {"anap", entry["d"]} else None
+
+
 def cross_check(
     *,
     entries: list[dict],
@@ -184,7 +217,7 @@ def cross_check(
     partial: bool = False,
 ) -> list[dict]:
     """
-    Confirm the ANAP communes a document agrees with, report the others.
+    Confirm the communes a document agrees with, report the others.
 
     The confirmations go to the entries ("chk", see the module docstring).
 
@@ -207,7 +240,8 @@ def cross_check(
     ----------
     entries : list[dict]
         Commune entries (build_data.CommuneTable.entries); only those of the
-        ANAP map, in the document's departments, are checked.
+        ANAP map or of a Psycom guide (reference), in the document's
+        departments, are checked.
     key : str
         Key of the document in `guides`, e.g. "hdf-arrete".
     doc : dict[str, dict[str, list[tuple[str, int]]]]
@@ -228,7 +262,7 @@ def cross_check(
     groups: dict[tuple, list[tuple[dict, int]]] = {}
     checked = confirmed = 0
     for e in entries:
-        if e["d"] not in depts or not e["parts"] or any((p.get("g") or e.get("g")) != "anap" for p in e["parts"]):
+        if e["d"] not in depts or reference(e) is None:
             continue
         rows = doc.get(e["insee"])
         if rows is None:
@@ -250,19 +284,28 @@ def cross_check(
         if chk:
             e.setdefault("chk", []).extend(chk)
             confirmed += len(chk) == sum(1 for kind in KIND_LABELS if rows.get(kind))
-    logger.info(f"{key}: {confirmed} of {checked} ANAP communes confirmed, {len(groups)} disagreements")
+    logger.info(f"{key}: {confirmed} of {checked} communes confirmed, {len(groups)} disagreements")
     out = []
     for (d, kind, doc_codes, map_codes), found in groups.items():
         who = spell_names([e["name"] for e, _ in found])
         first, page = found[0]
+        ref = reference(first)
+        if ref == "anap":
+            ref_name, ref_src = "la carte ANAP", ["anap", first["parts"][0]["page"], "Carte ANAP"]
+        else:
+            part = first["parts"][0]
+            ref_name = quoted(source_name(guides[ref]))
+            ref_src = [ref, part["page"] if kind == "a" else part.get("pc", part["page"]), f"Secteur {KIND_LABELS[kind]}"]
         out.append(
             make_issue(
                 kind="mismatch",
                 d=d,
                 insee=[e["insee"] for e, _ in found],
                 codes=sorted({*doc_codes, *map_codes}),
-                text=mismatch_text(who=who, label=KIND_LABELS[kind], mine=set(doc_codes), source=guides[key], theirs=set(map_codes)),
-                src=[[key, page, f"Secteur {KIND_LABELS[kind]}"], ["anap", first["parts"][0]["page"], "Carte ANAP"]],
+                text=mismatch_text(
+                    who=who, label=KIND_LABELS[kind], mine=set(doc_codes), source=guides[key], theirs=set(map_codes), theirs_name=ref_name
+                ),
+                src=[[key, page, f"Secteur {KIND_LABELS[kind]}"], ref_src],
             )
         )
     return out

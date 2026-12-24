@@ -249,9 +249,10 @@ def base_codes(codes: list[str]) -> set[str]:
     return {c[:5] for code in codes for c in expand_code(code)}
 
 
-def mismatch_text(*, who: str, label: str, mine: set[str], source: dict, theirs: set[str]) -> str:
+def mismatch_text(*, who: str, label: str, mine: set[str], source: dict, theirs: set[str], theirs_name: str = "la carte ANAP") -> str:
     """
-    Text of a "mismatch" issue: a source and the ANAP map disagree.
+    Text of a "mismatch" issue: a source and its reference (the ANAP map, or
+    the Psycom guide of an Île-de-France commune) disagree.
 
     Examples
     --------
@@ -269,7 +270,9 @@ def mismatch_text(*, who: str, label: str, mine: set[str], source: dict, theirs:
     source : dict
         Its entry of "guides".
     theirs : set[str]
-        Sectors of the map.
+        Sectors of the reference.
+    theirs_name : str
+        Name of the reference, e.g. '« guide Yvelines 2026 »'.
 
     Returns
     -------
@@ -279,7 +282,7 @@ def mismatch_text(*, who: str, label: str, mine: set[str], source: dict, theirs:
     return (
         f"Pour {who}, les sources ne donnent pas le même secteur {label} : "
         f"{', '.join(sorted(mine))} selon {quoted(source_name(source))}, "
-        f"{', '.join(sorted(theirs))} selon la carte ANAP. "
+        f"{', '.join(sorted(theirs))} selon {theirs_name}. "
         "Le découpage a pu changer entre leurs éditions, ou l'une d'elles se tromper : "
         "en cas de doute, appelez le CMP indiqué, il vous orientera."
     )
