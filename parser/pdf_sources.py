@@ -446,6 +446,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-novillars-guide-2025": commune_checks.py (Doubs, data/commune-checks.csv).
 - "fbs-cmp-*": commune_checks.py (Côtes-d'Armor, data/commune-checks.csv).
 - "ch-laborit-communes-2017": commune_checks.py (Vienne, data/commune-checks.csv).
+- "epsm71-cmp-tournus-2026": commune_checks.py (Saône-et-Loire, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11957,6 +11958,20 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "81544b0a7d376e8c250b1f15ab7e7b639aa4162c0d887e377d0910bcbd9729f5",
         "file": "ch-laborit-communes-2017.json",
+    },
+    # EPSM de Saône-et-Loire CMP leaflet (date printed), whose list of the communes
+    # it serves cross-checks the ANAP communes (data/commune-checks.csv). No printed
+    # code: 71G04, the ANAP sector of 26 of its 28 communes. The Le Creusot leaflet
+    # (February 2024) is not used: its communes spread over 71G01-G03 and 71G05 and
+    # no sourced CMP ties it to one code.
+    "epsm71-cmp-tournus-2026": {
+        "name": "« Plaquette CMP Tournus », EPSM de Saône-et-Loire, janvier 2026",
+        "title": "EPSM de Saône-et-Loire, CMP de Tournus",
+        "edition": "janvier 2026",
+        "url": "https://www.epsm71.fr/wp-content/uploads/2026/03/EPSM-71-Plaquette-CMP-Tournus-Janvier-2026.pdf",
+        "archive_pending": True,
+        "sha256": "a4d985d705aaaf848091c29415f40e65cefdfc5ad7e4d379e3698783b2e579f9",
+        "file": "epsm71-cmp-tournus-2026.pdf",
     },
 }
 
