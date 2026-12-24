@@ -445,6 +445,7 @@ being reviewed. Each one is parsed by its own module:
 - "hem-cmp-*", "epsm-marne-reims-10": commune_checks.py (Moselle, Marne, data/commune-checks.csv).
 - "ch-novillars-guide-2025": commune_checks.py (Doubs, data/commune-checks.csv).
 - "fbs-cmp-*": commune_checks.py (Côtes-d'Armor, data/commune-checks.csv).
+- "ch-laborit-communes-2017": commune_checks.py (Vienne, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11941,6 +11942,21 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "2462a383393de0a7f2a9be03ac0b74a54052179f49a3893d9e8774e79b5415df",
         "file": "fbs-cmp-quintin-2020.pdf",
+    },
+    # CH Henri Laborit, the commune list behind the commune search of its page "La
+    # sectorisation des soins adultes en psychiatrie" (a JSON file, Last-Modified
+    # September 2017), cross-checking the ANAP communes (data/commune-checks.csv).
+    # Secteur N is 86G0N, as on the sector pages already sourced. Poitiers (split
+    # between sectors 1 to 3), Buxeuil (Indre-et-Loire) and the communes merged
+    # since 2017 are not checked.
+    "ch-laborit-communes-2017": {
+        "name": "Liste des communes de la recherche « La sectorisation des soins adultes en psychiatrie », CH Henri Laborit, septembre 2017",
+        "title": "CH Henri Laborit, communes des secteurs adultes",
+        "edition": "septembre 2017",
+        "url": "https://ch-laborit.fr/wp-content/plugins/communes/json/communes.json",
+        "archive_pending": True,
+        "sha256": "81544b0a7d376e8c250b1f15ab7e7b639aa4162c0d887e377d0910bcbd9729f5",
+        "file": "ch-laborit-communes-2017.json",
     },
 }
 
