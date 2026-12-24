@@ -453,6 +453,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-morbihan-cmps-*", "epsm-quimper-unite-la-ramende-2025": commune_checks.py (Morbihan, Finistère, data/commune-checks.csv).
 - "cesame-*": commune_checks.py (Maine-et-Loire, data/commune-checks.csv).
 - "cpa01-secteur-*": commune_checks.py (Ain, data/commune-checks.csv).
+- Plaquettes CMP adultes et enfants du CH Henri Guérin (Pierrefeu-du-Var), 2018 à 2023 : 83G06, 83G07, 83G08, 83I03.
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12263,6 +12264,74 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "d9b9d733313d3f2233f050104519ec0e6661aa3a40798710a356f31bc1fa886e",
         "file": "cpa01-secteur-sud-communes-p2.json",
+    },
+    # Leaflets of the CMPs of CH Henri Guerin (Pierrefeu-du-Var), listed by the
+    # WordPress media API of ch-pierrefeu.fr: the three adult ones repeat the
+    # Passerelles 83 lists in a newer edition, the four child ones are the CMPEA of
+    # 83I03. The Cuers adult leaflet is left out: it prints no code and Passerelles
+    # 83 lists that CMP under 83G06, 83G08 and 83G09.
+    "ch-pierrefeu-cmp-hyeres-adultes-2021": {
+        "name": "« Flyer CMP adultes Hyères (PEC/ADM/DOC-004_V5) », CH Henri Guérin (Pierrefeu-du-Var), novembre 2021",
+        "title": "CH Henri Guérin (Pierrefeu-du-Var), CMP adultes Hyères",
+        "edition": "novembre 2021",
+        "url": "https://www.ch-pierrefeu.fr/wp-content/uploads/2025/10/PEC-ADM-DOC-004_V5_Flyer-CMP-ADULTES-HYERES-Pole-Sud-compresse.pdf",
+        "archive_pending": True,
+        "sha256": "0b9dc35c441cc7a7100a281501508f83134a55ba972a4b67fc903642f3e51921",
+        "file": "ch-pierrefeu-cmp-hyeres-adultes-2021.pdf",
+    },
+    "ch-pierrefeu-cmp-la-garde-adultes-2023": {
+        "name": "« Flyer CMP adultes La Garde (PEC/ADM/DOC-006_V5) », CH Henri Guérin (Pierrefeu-du-Var), juillet 2023",
+        "title": "CH Henri Guérin (Pierrefeu-du-Var), CMP Les Forsythias, La Garde",
+        "edition": "juillet 2023",
+        "url": "https://www.ch-pierrefeu.fr/wp-content/uploads/2025/10/PEC-ADM-DOC-006_V5_Flyer-CMP-ADULTES-LA-GARDE-Pole-Centre-compresse.pdf",
+        "archive_pending": True,
+        "sha256": "56d899f758415e98131525b8aa1500f8003ce4d5325f663d452f3224150da66f",
+        "file": "ch-pierrefeu-cmp-la-garde-adultes-2023.pdf",
+    },
+    "ch-pierrefeu-cmp-brignoles-adultes-2023": {
+        "name": "« Plaquette CMP adultes Brignoles », CH Henri Guérin (Pierrefeu-du-Var), novembre 2023",
+        "title": "CH Henri Guérin (Pierrefeu-du-Var), CMP L'Escale, Brignoles",
+        "edition": "novembre 2023",
+        "url": "https://www.ch-pierrefeu.fr/wp-content/uploads/2023/12/w_plaquette-cmp-adultes-brignoles.pdf",
+        "archive_pending": True,
+        "sha256": "afd9540d2dac6d83acfbbf2e3db382b54d5572080bb529bd520865573430b432",
+        "file": "ch-pierrefeu-cmp-brignoles-adultes-2023.pdf",
+    },
+    "ch-pierrefeu-cmpea-cuers-2022": {
+        "name": "« Flyer CMPEA Cuers (PEC/ADM/DOC-029_V2) », CH Henri Guérin (Pierrefeu-du-Var), mars 2022",
+        "title": "CH Henri Guérin (Pierrefeu-du-Var), CMPEA Cuers",
+        "edition": "mars 2022",
+        "url": "https://www.ch-pierrefeu.fr/wp-content/uploads/2025/10/PEC-ADM-DOC-029_V2_Flyer-CMPEA-CUERS-Pedopsychiatrie.pdf",
+        "archive_pending": True,
+        "sha256": "835812fb916d265a85c934fed33f702eb3cfe510a45a011b6a8bb70a5302252e",
+        "file": "ch-pierrefeu-cmpea-cuers-2022.pdf",
+    },
+    "ch-pierrefeu-cmpea-hyeres-2022": {
+        "name": "« Flyer CMP enfants Hyères (PEC/ADM/DOC-010_V2) », CH Henri Guérin (Pierrefeu-du-Var), mai 2022",
+        "title": "CH Henri Guérin (Pierrefeu-du-Var), CMPEA Hyères",
+        "edition": "mai 2022",
+        "url": "https://www.ch-pierrefeu.fr/wp-content/uploads/2025/10/PEC-ADM-DOC-010_V2_Flyer-CMP-ENFANTS-HYERES-Pole-Pedo-compresse.pdf",
+        "archive_pending": True,
+        "sha256": "1f1ea047ef4a9fee125c92869121bf3967240bc4efd96b3979123a619835d58c",
+        "file": "ch-pierrefeu-cmpea-hyeres-2022.pdf",
+    },
+    "ch-pierrefeu-cmpea-saint-maximin-2022": {
+        "name": "« Flyer CMPEA Saint-Maximin (PEC/ADM/DOC-033_V1) », CH Henri Guérin (Pierrefeu-du-Var), mars 2022",
+        "title": "CH Henri Guérin (Pierrefeu-du-Var), CMPEA Saint-Maximin",
+        "edition": "mars 2022",
+        "url": "https://www.ch-pierrefeu.fr/wp-content/uploads/2025/10/PEC-ADM-DOC-033_V1_flyer-CMPEA-St-Maximin-Pole-Pedopsy-compresse.pdf",
+        "archive_pending": True,
+        "sha256": "09176ad0fcf2c0b7064930ea794bef3564772a1e9c187160ebec61c820a3b3ec",
+        "file": "ch-pierrefeu-cmpea-saint-maximin-2022.pdf",
+    },
+    "ch-pierrefeu-cmpea-brignoles-2018": {
+        "name": "« Plaquette CMP enfants Brignoles (PEC/ADM/DOC-010_V1) », CH Henri Guérin (Pierrefeu-du-Var), décembre 2018",
+        "title": "CH Henri Guérin (Pierrefeu-du-Var), CMPEA Brignoles",
+        "edition": "décembre 2018",
+        "url": "https://www.ch-pierrefeu.fr/wp-content/uploads/2018/12/w_plaquette-cmp-enfants-brignoles.pdf",
+        "archive_pending": True,
+        "sha256": "a2cec8028b6b5aff5cd6f9ecb27373a019e0897656f323e7b55bdba443f8faf7",
+        "file": "ch-pierrefeu-cmpea-brignoles-2018.pdf",
     },
 }
 
