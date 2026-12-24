@@ -11468,6 +11468,22 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "marseille-orienter-cmp-2017.pdf",
         "keep_finess": True,
     },
+    # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
+    # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
+    # https://www.chu-st-etienne.fr/Offre_De_Soins/Psy_Plaine/Presentation) lists « St Priest-en-Jarez, Villars, Sorbier,
+    # La Talaudière, Andrézieux, St Jean Bonnefonds, St Just St Rambert »: the ANAP communes of 42G07 (Andrézieux,
+    # Villars, Saint-Just-Saint-Rambert) and 42G10 (Saint-Priest-en-Jarez, Sorbiers, La Talaudière, Saint-Jean-Bonnefonds),
+    # so its CMP, on this June 2024 leaflet, serves 42G10 too. keep_finess.
+    "chu-saint-etienne-cmp-andrezieux-2024": {
+        "name": "Plaquette « Centre médico-psychologique Andrézieux-Bouthéon », pôle psychiatrie secteur Plaine, CHU de Saint-Étienne, juin 2024",
+        "title": "CHU de Saint-Étienne, CMP Andrézieux-Bouthéon",
+        "edition": "juin 2024",
+        "url": "https://www.chu-st-etienne.fr/Offre_de_Soins/Psychiatrie/Plaquette%20cmp%20andrezieux%20boutheon.pdf",
+        "archive_pending": True,
+        "sha256": "91207423a73243be96473d0d06ff02e8f6d14c309cf7c54b05cae3aad178f281",
+        "file": "chu-saint-etienne-cmp-andrezieux-2024.pdf",
+        "keep_finess": True,
+    },
 }
 
 

@@ -1120,6 +1120,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 41,"85, Ter  Rue du Foix, 41000 Blois",47.57964,1.32367,0.88,housenumber,Rue du Foix,41000,Blois,,41018
 41,Espace Henri Hennet – 51 rue des Capucins 41200 Romorantin-Lanthenay,47.35765,1.73395,0.97,housenumber,Rue des Capucins,41200,Romorantin-Lanthenay,,41194
 41,"rue Marescot, 41800 Montoire-sur-le-Loir",47.75133,0.86247,0.95,street,Rue Marescot,41800,Montoire-sur-le-Loir,,41149
+42,"1, Impasse Albert Camus 42160 Andrézieux-Bouthéon",45.52680,4.27252,0.96,housenumber,Impasse Albert Camus,42160,Andrézieux-Bouthéon,,42005
 42,"10 Grande Rue de Randan, 42110 Feurs",45.74190,4.21851,0.96,housenumber,Grande Rue de Randan,42110,Feurs,,42094
 42,"10, place Mandrillon, 42130 Boën-sur-Lignon",45.74491,4.00468,0.83,housenumber,Place Émile Mandrillon,42130,Boën-sur-Lignon,,42019
 42,"2 Rue Dupuytren, 42100 Saint-Étienne",45.41365,4.39138,0.97,housenumber,Rue Dupuytren,42100,Saint-Étienne,,42218
