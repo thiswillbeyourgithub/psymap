@@ -455,6 +455,7 @@ being reviewed. Each one is parsed by its own module:
 - "cpa01-secteur-*": commune_checks.py (Ain, data/commune-checks.csv).
 - Plaquettes CMP adultes et enfants du CH Henri Guérin (Pierrefeu-du-Var), 2018 à 2023 : 83G06, 83G07, 83G08, 83I03.
 - Plaquette CMP de Dinan, Fondation Saint-Jean-de-Dieu, mars 2026 : 22G06.
+- Dépliants CMP du CH des Pays de Morlaix (29G05-G07, 2018 à 2025) et plaquette CMP Quimperlé et Scaër du GHBS (29G12, 2021).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12347,6 +12348,94 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "bf2e12dd12119f81e9c97833676e8656d4f3423c5175c9fe18ded3a7b61d4466",
         "file": "fsjd-cmp-dinan-2026.pdf",
+    },
+    # CMP leaflets of the CH des Pays de Morlaix, one per sub-sector, printing
+    # "Secteur 29 G 0x" (2018 ones uploaded in March 2018, made in late 2017), and
+    # the GHBS Quimperle and Scaer leaflet (December 2021, no code; its CMP page
+    # prints 29G12 and both CMPs are only in 29G12). Morlaix is in 29G05 on the 2018
+    # leaflet and in 29G07 on the 2024 one, as split by the ANAP map. Merged
+    # communes left out: Brignogan-Plage, Plouneour-Trez, Saint-Thegonnec,
+    # Loc-Eguiner. The undated sector pages of ch-morlaix.fr are not used.
+    "ch-morlaix-cmp-landivisiau-2018": {
+        "name": "« CMP sous-secteur de Landivisiau (flyer) », Centre Hospitalier des Pays de Morlaix, mars 2018",
+        "title": "Centre Hospitalier des Pays de Morlaix, CMP de Landivisiau (sous-secteur)",
+        "edition": "mars 2018",
+        "url": "https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20LANDIVISIAU%20S5%20VD.pdf",
+        "archive_pending": True,
+        "sha256": "866b6cacf46d64416836280c9cd51a32e7fbe8b8f5f0d985b6f646fcba88e9da",
+        "file": "ch-morlaix-cmp-landivisiau-2018.pdf",
+    },
+    "ch-morlaix-cmp-lesneven-2018": {
+        "name": "« CMP sous-secteur de Lesneven (flyer) », Centre Hospitalier des Pays de Morlaix, mars 2018",
+        "title": "Centre Hospitalier des Pays de Morlaix, CMP de Lesneven (sous-secteur)",
+        "edition": "mars 2018",
+        "url": "https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20LESNEVEN%20S5%20VD.pdf",
+        "archive_pending": True,
+        "sha256": "3e7bea50c71ec21e5b1d64c580c3653f2b8e42ccefcec81fd7445bf7e5e17b47",
+        "file": "ch-morlaix-cmp-lesneven-2018.pdf",
+    },
+    "ch-morlaix-cmp-morlaix-s5-2018": {
+        "name": "« CMP sous-secteur de Morlaix (flyer, secteur 29 G 05) », Centre Hospitalier des Pays de Morlaix, mars 2018",
+        "title": "Centre Hospitalier des Pays de Morlaix, CMP de Morlaix (sous-secteur, ancienne version)",
+        "edition": "mars 2018",
+        "url": "https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20MORLAIX%20S5%20VD.pdf",
+        "archive_pending": True,
+        "sha256": "77c65643b3ba07c08aba48828c617572541a3068b84379077e0d5dbc95afbc76",
+        "file": "ch-morlaix-cmp-morlaix-s5-2018.pdf",
+    },
+    "ch-morlaix-cmp-st-pol-2018": {
+        "name": "« CMP sous-secteur de St Pol de Léon (flyer) », Centre Hospitalier des Pays de Morlaix, mars 2018",
+        "title": "Centre Hospitalier des Pays de Morlaix, CMP de St-Pol-de-Léon (sous-secteur)",
+        "edition": "mars 2018",
+        "url": "https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20ST%20POL%20VD.pdf",
+        "archive_pending": True,
+        "sha256": "ab70a34e32b4bfd9aa2693135be419058f1bf4fd494606a6853e0fb62a820ecc",
+        "file": "ch-morlaix-cmp-st-pol-2018.pdf",
+    },
+    "ch-morlaix-cmp-st-martin-2023": {
+        "name": "« CMP sous-secteur de St Martin-des-Champs (flyer) », Centre Hospitalier des Pays de Morlaix, mars 2023",
+        "title": "Centre Hospitalier des Pays de Morlaix, CMP de St-Martin-des-Champs (sous-secteur)",
+        "edition": "mars 2023",
+        "url": "https://www.ch-morlaix.fr/sites/default/files/2023-03/flyer%20CMP%20ST%20MARTIN%20DES%20CHAMPS.pdf",
+        "archive_pending": True,
+        "sha256": "baa98fb426788db149cd0c367fa369583f38d0504786f349b8e7031589dd94cd",
+        "file": "ch-morlaix-cmp-st-martin-2023.pdf",
+    },
+    "ch-morlaix-cmp-huelgoat-2018": {
+        "name": "« CMP sous-secteur de Huelgoat (flyer) », Centre Hospitalier des Pays de Morlaix, mars 2018",
+        "title": "Centre Hospitalier des Pays de Morlaix, CMP de Huelgoat (sous-secteur)",
+        "edition": "mars 2018",
+        "url": "https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20HUELGOAT%20VD%20S7.pdf",
+        "archive_pending": True,
+        "sha256": "dcd6256db0c7601dc739cb3dc539a80ff466258b02c7361151f7f78d2e1cc7a7",
+        "file": "ch-morlaix-cmp-huelgoat-2018.pdf",
+    },
+    "ch-morlaix-cmp-morlaix-2024": {
+        "name": "« CMP sous-secteur de Morlaix (flyer, secteur 29 G 07) », Centre Hospitalier des Pays de Morlaix, novembre 2024",
+        "title": "Centre Hospitalier des Pays de Morlaix, CMP de Morlaix (sous-secteur)",
+        "edition": "novembre 2024",
+        "url": "https://www.ch-morlaix.fr/sites/default/files/2024-11/Flyer%20CMP%20Morlaix%20V1.pdf",
+        "archive_pending": True,
+        "sha256": "972449534d3a3816fc640f40387c11069b1be85e78a8c7eee924158e35638c28",
+        "file": "ch-morlaix-cmp-morlaix-2024.pdf",
+    },
+    "ch-morlaix-cmp-carhaix-2025": {
+        "name": "« CMP sous-secteur de Carhaix (flyer) », Centre Hospitalier des Pays de Morlaix, septembre 2025",
+        "title": "Centre Hospitalier des Pays de Morlaix, CMP de Carhaix (sous-secteur)",
+        "edition": "septembre 2025",
+        "url": "https://www.ch-morlaix.fr/sites/default/files/2025-09/Flyer%20CMP%20Carhaix%20V1.pdf",
+        "archive_pending": True,
+        "sha256": "7ab9d30f5023025bc59cc4209481bfa50bbe3a9667165431f0f17e0e013ee566",
+        "file": "ch-morlaix-cmp-carhaix-2025.pdf",
+    },
+    "ghbs-cmp-quimperle-scaer-2021": {
+        "name": "« CMP Centres Médico-Psychologiques (plaquette Quimperlé & Scaër) », GH Bretagne Sud, décembre 2021",
+        "title": "GH Bretagne Sud, CMP Quimperlé (Saint-Michel) et CMP Scaër",
+        "edition": "décembre 2021",
+        "url": "https://www.ghbs.bzh/fileadmin/medias/Publications/2021-12-20_centre_medico_psychologique_quimperle_plaquetteV4.pdf",
+        "archive_pending": True,
+        "sha256": "b7752695bba47403cd76961a9064e0d9d8fa805dcf95e75542041378f6e98cf1",
+        "file": "ghbs-cmp-quimperle-scaer-2021.pdf",
     },
 }
 
