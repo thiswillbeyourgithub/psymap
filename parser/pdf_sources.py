@@ -441,7 +441,7 @@ being reviewed. Each one is parsed by its own module:
 - "chs-savoie-cmp-*" (22 CMP leaflets): commune_checks.py (Savoie, data/commune-checks.csv).
 - "ch-rouvray-cmp-*": commune_checks.py (Seine-Maritime, data/commune-checks.csv).
 - "ch-pyrenees-cmp-*" (6 CMP leaflets): commune_checks.py (Pyrénées-Atlantiques, data/commune-checks.csv).
-- "sjd-cmp-*", "sjd-csa-*", "chai-cmp-echirolles-oreades-2026": commune_checks.py (Rhône, Isère, data/commune-checks.csv).
+- "sjd-cmp-*", "sjd-csa-*", "chai-cmp-echirolles-oreades-2026", "chai-*-adultes", "chai-cmpea-*": commune_checks.py (Rhône, Isère, data/commune-checks.csv).
 - "hem-cmp-*", "epsm-marne-reims-10": commune_checks.py (Moselle, Marne, data/commune-checks.csv).
 - "ch-novillars-guide-2025": commune_checks.py (Doubs, data/commune-checks.csv).
 - "fbs-cmp-*": commune_checks.py (Côtes-d'Armor, data/commune-checks.csv).
