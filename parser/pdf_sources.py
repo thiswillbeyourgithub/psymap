@@ -461,6 +461,7 @@ being reviewed. Each one is parsed by its own module:
 - Page du secteur 6 de psychiatrie adulte du CH de la Côte Basque (64G06, octobre 2025).
 - Pages des équipes mobiles enfants Nord et Sud du CH Henri Guérin (83I03, 2025-2026).
 - Pages CMP du site PTSM 21 « Ma santé mentale en Côte-d’Or » (21G01, G03, G04, G06, G07, 21I01-I03, 2022-2025).
+- Pages de psychiatrie adulte des CH de Douai (59G27, 59G28, août 2025), Denain (59G33, 59G34, juillet 2026) et Saint-Amand-les-Eaux (59G29, octobre 2026).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12876,6 +12877,34 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "16c6a851489d3252206b68b700219d373a177665d606aa529d595f6ece51635b",
         "file": "ptsm21-is-sur-tille-p2.json",
+    },
+    # Nord, three hospital pages found by the sitemap probe that print the sector codes with their communes (no date printed, the sitemap lastmod is the edition). CH Douai CMP-CATTP page (August 2025): perimeter of Douai = 59G28, perimeter of Roost-Warendin = 59G27 (Douai is listed only under G28). CH Denain adult psychiatry page (July 2026): 59G33 Denain-Wallers and 59G34 Denain-Bouchain, Denain shared between both. CH Saint-Amand-les-Eaux psychiatry page (October 2026): 59G29, 17 communes named although the page says 18.
+    "chdouai-cmp-cattp-2025": {
+        "name": "« CMP - CATTP », CH de Douai, août 2025",
+        "title": "CH de Douai, CMP et CATTP de psychiatrie adulte",
+        "edition": "août 2025",
+        "url": "https://www.ch-douai.fr/service/cmp-cattp/",
+        "archive_pending": True,
+        "sha256": "e63d5614b27dec790ad12d6be8a215c816b04bc555293c582df87c1921eee0f5",
+        "file": "chdouai-cmp-cattp-2025.html",
+    },
+    "chdenain-psychiatrie-adultes-2026": {
+        "name": "« Psychiatrie adultes », CH de Denain, juillet 2026",
+        "title": "CH de Denain, psychiatrie adultes",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-denain.fr/specialite/psychiatrie-adultes/",
+        "archive_pending": True,
+        "sha256": "a6883637d3cacc26f398f156b69c0128e4aeb9b7d3790c04b8da0f1e0efb78df",
+        "file": "chdenain-psychiatrie-adultes-2026.html",
+    },
+    "chsaintamand-psychiatrie-2026": {
+        "name": "« Psychiatrie », CH de Saint-Amand-les-Eaux, octobre 2026",
+        "title": "CH de Saint-Amand-les-Eaux, psychiatrie",
+        "edition": "octobre 2026",
+        "url": "https://www.ch-saint-amand-les-eaux.fr/services/psychiatrie/",
+        "archive_pending": True,
+        "sha256": "5728c83aeb7dbe0f6f7d76136a24f00f581b9370e563239d72f5b79650af6e4d",
+        "file": "chsaintamand-psychiatrie-2026.html",
     },
 }
 
