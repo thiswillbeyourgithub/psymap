@@ -947,6 +947,18 @@ export function isCmp(name) {
 }
 
 /**
+ * Whether a structure is an inpatient unit: full-time or weekly
+ * hospitalization, not day hospital or home hospitalization (HAD).
+ * @example isHospitalUnit("Unité d’hospitalisation Rosa Parks") // true
+ * @example isHospitalUnit("UHTP La Nacelle") // true
+ * @example isHospitalUnit("HAD - Hospitalisation à Domicile") // false
+ */
+export function isHospitalUnit(name) {
+  const words = structureWords(name);
+  return words.has("hospitalisation") && !words.has("had") && !` ${norm(name)} `.includes(" hospitalisation de jour ");
+}
+
+/**
  * Codes a sector code stands for, lower case: "75G01-02" -> ["75g01-02",
  * "75g01", "75g02"], so typing "75G02" finds the joint sector. Other suffixes
  * ("95G05-A", "75I09-Sud") are part of the code.

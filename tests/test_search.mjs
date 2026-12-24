@@ -11,7 +11,7 @@ import { readFileSync } from "node:fs";
 import { mergeData, parseDataJsonl, structure, zoneData } from "../web/common.js";
 import {
   buildIndex, search, norm, numberStatus, communeSectorSummary,
-  communeCompletions, streetCompletions, searchFields, ALL_PARIS, searchStructures, structureWords, unitIndex, isCmp, structureId, streetLabel,
+  communeCompletions, streetCompletions, searchFields, ALL_PARIS, searchStructures, structureWords, unitIndex, isCmp, isHospitalUnit, structureId, streetLabel,
 } from "../web/search.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
@@ -454,4 +454,14 @@ test("no approximation for the former commune of Pierrefitte inside Saint-Denis"
   // must not get the sector of the nearest Saint-Denis streets.
   assert.ok(!idx.voies.some((v) => v.name === "Rue Gaëtan Bruyère"));
   assert.deepEqual(search(idx, "rue gaetan bruyere saint-denis").approx, []);
+});
+
+test("isHospitalUnit: inpatient units, not day or home hospitalization", () => {
+  assert.equal(isHospitalUnit("Unité d’hospitalisation Rosa Parks"), true);
+  assert.equal(isHospitalUnit("UNITÉ D'HOSPITALISATION 1 - CHSF"), true);
+  assert.equal(isHospitalUnit("UHTP La Nacelle"), true);
+  assert.equal(isHospitalUnit("HAD - Hospitalisation à Domicile"), false);
+  assert.equal(isHospitalUnit("Hospitalisation à domicile Coulommiers"), false);
+  assert.equal(isHospitalUnit("Hospitalisation de jour Les Lilas"), false);
+  assert.equal(isHospitalUnit("CMP Javel"), false);
 });

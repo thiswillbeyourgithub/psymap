@@ -11,7 +11,7 @@
 
 import {
   buildIndex, search, communeSectorSummary, norm,
-  communeCompletions, streetCompletions, searchFields, searchStructures, isCmp, structureId, streetLabel,
+  communeCompletions, streetCompletions, searchFields, searchStructures, isCmp, isHospitalUnit, structureId, streetLabel,
 } from "./search.js";
 import {
   esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel, UNIT_LABELS,
@@ -201,10 +201,12 @@ function sectorHtml(code, kind, alone = false) {
   // A street table can leave the child sector of some numbers blank (Toulouse).
   if (!code) return `<div class="sector"><div class="sh"><span class="kind">${title}</span> <b>?</b></div><p class="warn">Secteur non précisé par la source pour ces numéros : renseignez-vous auprès de celle-ci.</p></div>`;
   if (!s) return `<div class="sector"><div class="sh"><span class="kind">${title}</span> <b>${esc(code || "?")}</b></div><p class="warn">Secteur introuvable dans le guide.</p>${cpoaHtml(idx.data, "Secteur introuvable.")}</div>`;
-  // CMP first (already sorted at build time), the others behind a toggle.
+  // CMP first (already sorted at build time), then the hospitalization
+  // units, the others behind a toggle.
   const all = s.st.map((_, i) => ({ i, ...structure(s, i) }));
   const cmp = all.filter((x) => isCmp(x.name));
-  const main = cmp.length ? cmp : all.slice(0, 1);
+  const first = cmp.length ? cmp : all.slice(0, 1);
+  const main = [...first, ...all.filter((x) => !first.includes(x) && isHospitalUnit(x.name))];
   const rest = all.filter((x) => !main.includes(x));
   const st = (x) => structureLi(code, x);
   const notes = [];

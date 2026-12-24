@@ -114,7 +114,7 @@ Le champ voie n'est actif que pour les communes dont le guide donne un index des
 
 Les guides listent aussi des structures par zone de proximité et les services d'urgences. Elles sont cherchables par nom (« sau necker », « emapsy ») et par titre de liste (« urgences pédiatriques »).
 
-Sur la fiche d'un secteur, elles apparaissent dans des groupes repliés :
+La fiche d'un secteur montre d'abord ses CMP et ses unités d'hospitalisation (temps plein, pas l'hôpital de jour ni l'hospitalisation à domicile), ses autres structures étant repliées. Les structures intersectorielles apparaissent dans des groupes repliés :
 
 - celles qui **desservent ce secteur** (le guide cite le secteur) ;
 - les autres de la **zone de proximité** ;
