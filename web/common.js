@@ -674,8 +674,9 @@ export const ZONES = ["idf", "fr"];
  * Hauts-de-France ones, communes[0..1284] are kept as is. Units ("U<j>", indices in
  * data.units) all come from the Psycom guides, so they are kept whole and
  * their codes stay the same in both zones. The Île-de-France issues
- * (placeIssues) are kept with every source they cite, which may be a
- * source of another region (the ANAP map, when it disagrees with a guide).
+ * (placeIssues) are kept, and every source the kept records cite, which
+ * may be a source of another region (the ANAP map, when it disagrees with
+ * a guide).
  * @param {object} data parsed data (left untouched)
  * @param {"idf"|"fr"} zone
  * @returns {object} a shallow copy with `zone` set
@@ -687,12 +688,20 @@ export function zoneData(data, zone) {
   if (communes.some((c, i) => data.communes[i] !== c)) throw new Error("data.jsonl: Île-de-France communes must come first");
   const keep = (obj, ok) => Object.fromEntries(Object.entries(obj).filter(([k, v]) => ok(k, v)));
   const issues = data.issues.filter((i) => IDF_DEPTS.has(i.d));
-  const cited = new Set(issues.flatMap((i) => i.src.map(([key]) => key)));
+  const sectors = keep(data.sectors, (_, s) => IDF_DEPTS.has(s.d));
+  // Every source a kept record cites besides its department guide: those of
+  // the issues, of sectors and structures (Santé.fr fiches, hospital
+  // pages, "psysudparis-92g09") and of the commune cross-checks (chk).
+  const cited = new Set([
+    ...issues.flatMap((i) => i.src.map(([key]) => key)),
+    ...[...Object.values(sectors), ...data.units].flatMap((s) => [s.g, ...(s.st ?? []).map((x) => x.g)]),
+    ...communes.flatMap((c) => [c.g, ...c.parts.map((p) => p.g), ...(c.chk ?? []).map(([, key]) => key)]),
+  ]);
   return {
     ...data,
     zone,
     communes,
-    sectors: keep(data.sectors, (_, s) => IDF_DEPTS.has(s.d)),
+    sectors,
     // "ban" (Base Adresse Nationale) is the source of the approximate
     // streets (data.voies), all in Paris, Saint-Denis and Montreuil.
     guides: keep(data.guides, (k) => IDF_DEPTS.has(k) || cited.has(k) || k === "ban"),

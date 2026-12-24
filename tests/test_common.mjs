@@ -307,11 +307,21 @@ test("zoneData idf keeps the Île-de-France records, streets still point at thei
   assert.ok(idf.communes.length < data.communes.length);
   assert.ok(idf.communes.every((c) => IDF_DEPTS.has(c.d)));
   assert.ok(Object.values(idf.sectors).every((s) => IDF_DEPTS.has(s.d)));
-  // The Psycom guides, plus the ANAP map and the FINESS repertory that the
+  // The Psycom guides, the ANAP map and the FINESS repertory that the
   // mismatch and unlisted issues of Île-de-France communes cite
-  // (parser/issues.py) and the Base Adresse Nationale of the approximate
-  // streets (parser/ban.py).
-  assert.deepEqual(Object.keys(idf.guides).sort(), [...IDF_DEPTS, "anap", "ban", "finess"].sort());
+  // (parser/issues.py), the Base Adresse Nationale of the approximate
+  // streets (parser/ban.py), and every source of a kept sector, structure
+  // or commune cross-check: a card citing a dropped source used to crash
+  // (sourceLink of an undefined guide, e.g. the Santé.fr fiche of a Paris CMP).
+  for (const k of [...IDF_DEPTS, "anap", "ban", "finess"]) assert.ok(idf.guides[k], k);
+  const cited = [
+    ...[...Object.values(idf.sectors), ...idf.units].flatMap((s) => [s.g, ...(s.st ?? []).map((x) => x.g)]),
+    ...idf.communes.flatMap((c) => [c.g, ...c.parts.map((p) => p.g), ...(c.chk ?? []).map(([, key]) => key)]),
+  ].filter(Boolean);
+  assert.ok(cited.length > 100);
+  assert.deepEqual(cited.filter((k) => !idf.guides[k]), []);
+  // Sources of the other regions only stay out.
+  assert.ok(!idf.guides["hdf-arrete"] && data.guides["hdf-arrete"]);
   // Every street commune index is still an Île-de-France commune.
   assert.ok(idf.streets.every((r) => idf.communes[r[1]] === data.communes[r[1]]));
   assert.equal(idf.units, data.units);
