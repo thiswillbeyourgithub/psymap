@@ -448,6 +448,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-laborit-communes-2017": commune_checks.py (Vienne, data/commune-checks.csv).
 - "epsm71-cmp-tournus-2026": commune_checks.py (Saône-et-Loire, data/commune-checks.csv).
 - "valvert-cmp-secteur-7-g07", "valvert-cmp-secteur-8-g08", "valvert-cmp-secteur-9-g09", "valvert-cmp-secteur-10-g10", "valvert-cmp-secteur-3-i03", "valvert-cmp-secteur-4-i04", "lenval-cmp-est-menton-i05": commune_checks.py (Bouches-du-Rhône, Alpes-Maritimes, data/commune-checks.csv).
+- "clsm-saint-malo-livret-2025": commune_checks.py (Ille-et-Vilaine, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12041,6 +12042,26 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "dc9f95c426151aa7e7c2804aa3a5307e52b54a1d17980403e91059da071a9fba",
         "file": "lenval-cmp-est-menton-i05.html",
+    },
+    # Livret santé mentale of the Conseil local de santé mentale of the Pays de
+    # Saint-Malo (CCAS de Saint-Malo, September 2025): its page 6 table gives the
+    # communes of each CMP with its printed sector (G01, G02, G07, G08), which
+    # cross-check the ANAP communes (data/commune-checks.csv). Left out: the
+    # Côtes-d'Armor communes of the Dinard CMP (Lancieux, Langrolay-sur-Rance,
+    # Pleslin-Trigavou, Saint-Jacut-de-la-Mer, Tréméreuc), and the communes merged
+    # since (Ploubalay, Plessix-Balisson, Trégon, Lanhélin,
+    # Saint-Pierre-de-Plesguen, Tressé, Hédé). The G08 column lists only its three
+    # Pays de Saint-Malo communes. Its G01 and G02 are swapped against ANAP for
+    # every commune (Saint-Malo and Dol in G01, Dinard and Combourg in G02), which
+    # the mismatch issues show; G07 and G08 agree.
+    "clsm-saint-malo-livret-2025": {
+        "name": "« La santé mentale nous concerne tous », Conseil local de santé mentale du Pays de Saint-Malo, septembre 2025",
+        "title": "CLSM du Pays de Saint-Malo, livret santé mentale",
+        "edition": "septembre 2025",
+        "url": "https://santementale35.fr/app/uploads/2025/09/livret-sante-mentale-m6pqnh-compressed.pdf",
+        "archive_pending": True,
+        "sha256": "1e92064647004da35bc00275e5a29ab43271a40ab8125e2d120996ea59fe9fe5",
+        "file": "clsm-saint-malo-livret-2025.pdf",
     },
 }
 
