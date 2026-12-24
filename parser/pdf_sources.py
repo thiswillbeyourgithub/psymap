@@ -449,6 +449,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm71-cmp-tournus-2026": commune_checks.py (Saône-et-Loire, data/commune-checks.csv).
 - "valvert-cmp-secteur-7-g07", "valvert-cmp-secteur-8-g08", "valvert-cmp-secteur-9-g09", "valvert-cmp-secteur-10-g10", "valvert-cmp-secteur-3-i03", "valvert-cmp-secteur-4-i04", "lenval-cmp-est-menton-i05": commune_checks.py (Bouches-du-Rhône, Alpes-Maritimes, data/commune-checks.csv).
 - "clsm-saint-malo-livret-2025": commune_checks.py (Ille-et-Vilaine, data/commune-checks.csv).
+- "chu-toulouse-cmp-la-grave-2026": commune_checks.py (Haute-Garonne, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12062,6 +12063,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "1e92064647004da35bc00275e5a29ab43271a40ab8125e2d120996ea59fe9fe5",
         "file": "clsm-saint-malo-livret-2025.pdf",
+    },
+    # CHU de Toulouse page of the La Grave adult CMP (updated 14 October 2026): it
+    # prints the code 31G07 and names Grenade, Cadours and Blagnac besides the
+    # "secteur hyper-centre de Toulouse" (a split city, left out), so only those
+    # three communes are cross-checked.
+    "chu-toulouse-cmp-la-grave-2026": {
+        "name": "« Soins psychiatriques ambulatoires (CMP adultes) », CHU de Toulouse, octobre 2026",
+        "title": "CHU de Toulouse, CMP adultes La Grave",
+        "edition": "octobre 2026",
+        "url": "https://www.chu-toulouse.fr/soins-psychiatriques-ambulatoires-cmp-adultes",
+        "archive_pending": True,
+        "sha256": "f71ff219f5b72bda3732ad23fc59a776b01b4901df14c672fc1fa41c8f9a7c9c",
+        "file": "chu-toulouse-cmp-la-grave-2026.html",
     },
 }
 
