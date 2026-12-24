@@ -9,7 +9,6 @@ import re
 import sys
 from pathlib import Path
 
-import fitz
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
@@ -17,7 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 from build_data import FINESS_PHONE_NOTE  # noqa: E402
 from finess_parser import norm  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
-from transcribed_cmps import page_text, read_transcribed_rows  # noqa: E402
+from transcribed_cmps import read_transcribed_rows, source_page_text  # noqa: E402
 
 ROWS = read_transcribed_rows()
 # "+33 (0)5 61 77 78 46" normalizes to "33 0 5 61 77 78 46": read it as the
@@ -41,10 +40,7 @@ def test_rows_are_on_their_page(key: str, page: int) -> None:
     path = source_path(key)
     if not path.exists():
         pytest.skip(f"{key} not downloaded: {path}")
-    # errors="replace": some sites cut a character in half in their truncated
-    # news titles (ch-mazurelle.fr); the CMP text itself is intact.
-    html = None if page else path.read_text(encoding="utf-8", errors="replace")
-    raw = fitz.open(path)[page - 1].get_text() if page else page_text(html)
+    raw = source_page_text(key, page)
     # Padded with spaces so a match is always whole words ("1, rue" must
     # not match "11, rue").
     text = _COMPACT.sub(r"\1 \2 \3 \4 \5", _INTERNATIONAL.sub(r"0\1", f" {norm(raw)} "))

@@ -5,7 +5,11 @@ The communes of most departments come from the ANAP map alone (anap_parser),
 an export nobody else checks. Some official documents list the sector of
 each commune too, without being complete or recent enough to replace the map
 (the Hauts-de-France arrêté in the Nord, Pas-de-Calais and Somme, see
-hdf_parser.CMP_ONLY_DEPTS). This module compares them with the map, kind by
+hdf_parser.CMP_ONLY_DEPTS; the hospital leaflets and pages whose lists are
+copied by hand into data/commune-checks.csv, each covering a few sectors
+only). A document that numbers its sectors its own way (CH Daumézon's
+"44G06" for the map's 44G07, EPSM Finistère Sud's "G89") is left out of
+the CSV: every commune would disagree. This module compares them with the map, kind by
 kind (adult "a", child "c"), and never overrides it:
 
 - same sectors: the commune entry gets a confirmation, ``"chk": [["a",
@@ -28,14 +32,103 @@ Written with Claude Code.
 
 from __future__ import annotations
 
+import csv
+from dataclasses import dataclass
+from pathlib import Path
+
 from loguru import logger
 
+from communes import normalize_name
+from departments import sector_dept
 from issues import base_codes, make_issue, mismatch_text
 from llm_pages import KIND_LABELS
-
-
+from paths import COMMUNE_CHECKS_FILE
 # How many commune names a grouped issue spells out before "et N autres".
 SHOWN = 5
+
+
+@dataclass
+class CheckRow:
+    """
+    One row of data/commune-checks.csv: the communes a document lists for a
+    sector on one of its pages.
+
+    Attributes
+    ----------
+    source : str
+        PDF_SOURCES key, e.g. "epsm56-pole-saint-ave".
+    page : int
+        Physical page of the PDF (1-based), 0 for a web page.
+    code : str
+        Sector code as the document gives it, e.g. "56G04".
+    communes : list[str]
+        Names as printed, e.g. ["Elven", "Saint-Avé"]. A name the
+        department no longer has (a former commune, a misprint) is followed
+        by the commune it stands for: "Theix=Theix-Noyalo".
+    """
+
+    source: str
+    page: int
+    code: str
+    communes: list[str]
+
+
+def read_check_rows(path: Path = COMMUNE_CHECKS_FILE) -> list[CheckRow]:
+    """
+    The rows of data/commune-checks.csv (columns source, page, code and
+    communes, the names separated by "; ", page 0 for a web page).
+    """
+    with path.open(encoding="utf-8", newline="") as f:
+        return [CheckRow(r["source"], int(r["page"]), r["code"], r["communes"].split("; ")) for r in csv.DictReader(f)]
+
+
+def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dict[str, dict[str, list[tuple[str, int]]]]]:
+    """
+    The rows of each document, as the `doc` of cross_check.
+
+    A name is looked up among the communes of the sector's department, by
+    its normalized name or an alias (a former commune of a commune
+    nouvelle, which the documents often still print).
+
+    Examples
+    --------
+    >>> entries = [{"insee": "56206", "name": "Saint-Avé", "d": "56", "alias": []},
+    ...            {"insee": "56053", "name": "Elven", "d": "56", "alias": []}]
+    >>> transcribed_docs([CheckRow("k", 3, "56G04", ["St Avé", "Elvin=Elven"]),
+    ...                   CheckRow("k", 4, "56I02", ["Elven"])], entries)
+    {'k': {'56206': {'a': [('56G04', 3)]}, '56053': {'a': [('56G04', 3)], 'c': [('56I02', 4)]}}}
+
+    Parameters
+    ----------
+    rows : list[CheckRow]
+        read_check_rows.
+    entries : list[dict]
+        Commune entries (build_data.CommuneTable.entries).
+
+    Returns
+    -------
+    dict[str, dict[str, dict[str, list[tuple[str, int]]]]]
+        PDF_SOURCES key -> INSEE -> kind -> [(sector code, page)].
+
+    Raises
+    ------
+    ValueError
+        A name matching no commune, or several, of the department.
+    """
+    index: dict[tuple[str, str], set[str]] = {}
+    for e in entries:
+        for name in [e["name"], *e.get("alias", [])]:
+            index.setdefault((e["d"], normalize_name(name)), set()).add(e["insee"])
+    out: dict[str, dict[str, dict[str, list[tuple[str, int]]]]] = {}
+    for r in rows:
+        d = sector_dept(r.code)
+        kind = "a" if r.code[-3] == "G" else "c"
+        for name in r.communes:
+            found = index.get((d, normalize_name(name.rpartition("=")[2])), set())
+            if len(found) != 1:
+                raise ValueError(f"{r.source} p.{r.page} {r.code}: {name!r} matches {sorted(found) or 'no commune'} in {d}")
+            out.setdefault(r.source, {}).setdefault(next(iter(found)), {}).setdefault(kind, []).append((r.code, r.page))
+    return out
 
 
 def arrete_doc(rows: list, renamed: dict[str, str]) -> dict[str, dict[str, list[tuple[str, int]]]]:
@@ -74,7 +167,12 @@ def arrete_doc(rows: list, renamed: dict[str, str]) -> dict[str, dict[str, list[
 
 
 def cross_check(
-    *, entries: list[dict], key: str, doc: dict[str, dict[str, list[tuple[str, int]]]], guides: dict[str, dict]
+    *,
+    entries: list[dict],
+    key: str,
+    doc: dict[str, dict[str, list[tuple[str, int]]]],
+    guides: dict[str, dict],
+    partial: bool = False,
 ) -> list[dict]:
     """
     Confirm the ANAP communes a document agrees with, report the others.
@@ -107,6 +205,9 @@ def cross_check(
         INSEE -> kind -> [(sector code, page)], e.g. arrete_doc.
     guides : dict[str, dict]
         Sources of the data file, for the names in the texts.
+    partial : bool
+        The document lists some sectors of its departments only (a hospital
+        leaflet): the communes it leaves out are not worth a warning.
 
     Returns
     -------
@@ -122,7 +223,8 @@ def cross_check(
             continue
         rows = doc.get(e["insee"])
         if rows is None:
-            logger.warning(f"{key}: no row for {e['name']} ({e['insee']})")
+            if not partial:
+                logger.warning(f"{key}: no row for {e['name']} ({e['insee']})")
             continue
         checked += 1
         chk = []
@@ -137,8 +239,8 @@ def cross_check(
             elif not (map_codes <= doc_codes or doc_codes <= map_codes):
                 groups.setdefault((e["d"], kind, tuple(sorted(doc_codes)), tuple(sorted(map_codes))), []).append((e, page))
         if chk:
-            e["chk"] = chk
-            confirmed += len(chk) == len(KIND_LABELS)
+            e.setdefault("chk", []).extend(chk)
+            confirmed += len(chk) == sum(1 for kind in KIND_LABELS if rows.get(kind))
     logger.info(f"{key}: {confirmed} of {checked} ANAP communes confirmed, {len(groups)} disagreements")
     out = []
     for (d, kind, doc_codes, map_codes), found in groups.items():

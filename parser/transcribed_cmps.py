@@ -24,7 +24,7 @@ from pathlib import Path
 
 from hdf_parser import Cmp
 from paths import TRANSCRIBED_CMPS_FILE
-from pdf_sources import PDF_SOURCES
+from pdf_sources import PDF_SOURCES, source_path
 
 
 def read_transcribed_rows(path: Path = TRANSCRIBED_CMPS_FILE) -> list[tuple[str, Cmp]]:
@@ -144,6 +144,34 @@ class _Text(html.parser.HTMLParser):
 # A chunk that is only a form label ("Adresse : ", "C.P. : "), dropped so the
 # fields it introduces read as one contiguous address.
 _LABEL = re.compile(r"\s*[^\W\d][\w. ]{0,20}:\s*")
+
+
+def source_page_text(key: str, page: int) -> str:
+    """
+    The text of a page of a pinned document of PDF_SOURCES, as the tests
+    check transcribed rows against it: the page of a PDF, or the visible
+    text of a web page (page 0).
+
+    Parameters
+    ----------
+    key : str
+        PDF_SOURCES key, e.g. "epsan-secteurs".
+    page : int
+        Physical page of the PDF (1-based), 0 for a web page.
+
+    Returns
+    -------
+    str
+        Raw text, line breaks kept.
+    """
+    path = source_path(key)
+    if page:
+        import fitz  # Only the PDFs need pymupdf.
+
+        return fitz.open(path)[page - 1].get_text()
+    # errors="replace": some sites cut a character in half in their truncated
+    # news titles (ch-mazurelle.fr); the CMP text itself is intact.
+    return page_text(path.read_text(encoding="utf-8", errors="replace"))
 
 
 def page_text(html_text: str) -> str:
