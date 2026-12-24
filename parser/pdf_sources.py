@@ -443,6 +443,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-pyrenees-cmp-*" (6 CMP leaflets): commune_checks.py (Pyrénées-Atlantiques, data/commune-checks.csv).
 - "sjd-cmp-*", "sjd-csa-*", "chai-cmp-echirolles-oreades-2026": commune_checks.py (Rhône, Isère, data/commune-checks.csv).
 - "hem-cmp-*", "epsm-marne-reims-10": commune_checks.py (Moselle, Marne, data/commune-checks.csv).
+- "ch-novillars-guide-2025": commune_checks.py (Doubs, data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11891,6 +11892,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "ba6c47f96b8d7e3bd2b98b6cd7e2aa4057863fc3a0d08f251cb11673671b54ee",
         "file": "epsm-marne-reims-10.html",
+    },
+    # CH de Novillars, partners guide 2025-2026: its annex "Commune / POLE" (pages
+    # 241-252) republishes the 2023 PTSM annuaire annex unchanged, so it replaces it
+    # for the Doubs commune cross-check (data/commune-checks.csv), same pôle to code
+    # mapping. The Wayback copy is truncated (5 MB), hence pending.
+    "ch-novillars-guide-2025": {
+        "name": "« Guide des partenaires en santé mentale du Doubs 2025-2026 », CH de Novillars, septembre 2025",
+        "title": "CH de Novillars, guide des partenaires en santé mentale 2025-2026",
+        "edition": "septembre 2025",
+        "url": "https://www.ch-novillars.fr/wp-content/uploads/2025/09/Guide-des-partenaires-en-sante-mentale-sept-2025-2026.pdf",
+        "archive_pending": True,
+        "sha256": "7b3e592a3ee4e41262808a4bdeeb5af86cf2a9fcc4c0d8e3c7280c743d441147",
+        "file": "ch-novillars-guide-2025.pdf",
     },
 }
 
