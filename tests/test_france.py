@@ -17,6 +17,7 @@ Written with Claude Code.
 import csv
 import re
 
+from commune_checks import read_check_rows
 from communes import normalize_name
 from datafile import merge_data
 from departments import DEPT_NAMES, sector_dept
@@ -66,8 +67,9 @@ TRANSCRIBED_SOURCES = {key: {sector_dept(c.code) for c in cmps} for key, cmps in
 # The pages of the CMPs grouped under another page (Cmp.source), cited by
 # their structure only, e.g. "sante-fr-cmp-adulte-anduze-30g07".
 GROUPED_SOURCES = {c.source for cmps in TRANSCRIBED.values() for c in cmps if c.source}
-# The documents cross-checking the ANAP communes (commune_checks.py).
-CHECK_SOURCES = {"hdf-arrete"}
+# The documents cross-checking the ANAP communes (commune_checks.py): the
+# HdF arrêté and the hand-transcribed lists of data/commune-checks.csv.
+CHECK_SOURCES = {"hdf-arrete", *(r.source for r in read_check_rows())}
 
 
 def test_departments(france: dict) -> None:
