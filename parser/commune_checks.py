@@ -47,6 +47,15 @@ from paths import COMMUNE_CHECKS_FILE
 SHOWN = 5
 
 
+def spell_names(names: list[str]) -> str:
+    """The communes of a grouped issue: the first SHOWN names, then "et N
+    autres"; a single leftover name is spelled out rather than "et 1 autres":
+    "A, B et C"."""
+    if len(names) <= SHOWN + 1:
+        return " et ".join(filter(None, [", ".join(names[:-1]), names[-1]]))
+    return ", ".join(names[:SHOWN]) + f" et {len(names) - SHOWN} autres"
+
+
 @dataclass
 class CheckRow:
     """
@@ -244,8 +253,7 @@ def cross_check(
     logger.info(f"{key}: {confirmed} of {checked} ANAP communes confirmed, {len(groups)} disagreements")
     out = []
     for (d, kind, doc_codes, map_codes), found in groups.items():
-        names = [e["name"] for e, _ in found]
-        who = ", ".join(names[:SHOWN]) + (f" et {len(names) - SHOWN} autres" if len(names) > SHOWN else "")
+        who = spell_names([e["name"] for e, _ in found])
         first, page = found[0]
         out.append(
             make_issue(

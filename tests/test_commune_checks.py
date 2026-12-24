@@ -11,7 +11,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
-from commune_checks import read_check_rows  # noqa: E402
+from commune_checks import SHOWN, read_check_rows, spell_names  # noqa: E402
 from communes import normalize_name  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
 from transcribed_cmps import source_page_text  # noqa: E402
@@ -35,3 +35,11 @@ def test_names_are_on_their_page(key: str, page: int) -> None:
     text = f" {normalize_name(raw)} {normalize_name(joined)} "
     missing = [(r.code, n) for r in ROWS if (r.source, r.page) == (key, page) for n in r.communes if f" {normalize_name(n.partition('=')[0])} " not in text]
     assert not missing
+
+
+def test_spell_names() -> None:
+    names = [f"C{i}" for i in range(SHOWN + 2)]
+    assert spell_names(names[:1]) == "C0"
+    assert spell_names(names[:3]) == "C0, C1 et C2"
+    assert spell_names(names[:SHOWN + 1]).endswith(f" et C{SHOWN}")
+    assert spell_names(names).endswith(" et 2 autres")
