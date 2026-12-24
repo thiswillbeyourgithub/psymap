@@ -2055,8 +2055,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "chlaval-psychiatrie-adulte-2026.html",
     },
     # Page « Psychiatrie adulte » du CH Annecy Genevois : secteurs 74G01-74G03 avec
-    # leurs communes, CMPA avec adresse et téléphone. Utilisée pour 74G03 seulement
-    # (74G01, 74G02 ont leurs CMP FINESS, que la page ne liste pas tous). Web page.
+    # leurs communes, CMPA avec adresse et téléphone. Utilisée pour 74G01 et 74G03, et
+    # pour ranger en 74G02 le CMP d'Annecy-le-Vieux, que sa fiche Santé.fr code 74G01
+    # (74G02 garde ses antennes FINESS, que la page ne liste pas). Web page.
     "ch-annecy-psychiatrie-adulte": {
         "name": "CH Annecy Genevois",
         "title": "Psychiatrie adulte",
