@@ -445,6 +445,7 @@ being reviewed. Each one is parsed by its own module:
 - "hem-cmp-*", "epsm-marne-reims-10": commune_checks.py (Moselle, Marne, data/commune-checks.csv).
 - "ch-novillars-guide-2025": commune_checks.py (Doubs, data/commune-checks.csv).
 - "ghne-psy-adulte-*": commune_checks.py (Essonne, data/commune-checks.csv).
+- "eps-ville-evrard-*": commune_checks.py (Seine-Saint-Denis, data/commune-checks.csv).
 - "fbs-cmp-*": commune_checks.py (Côtes-d'Armor, data/commune-checks.csv).
 - "ch-laborit-communes-2017": commune_checks.py (Vienne, data/commune-checks.csv).
 - "epsm71-cmp-tournus-2026": commune_checks.py (Saône-et-Loire, data/commune-checks.csv).
@@ -13006,6 +13007,64 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "5d3dc93d1348b272700e32f6066726c2ffbef2ca1c146590d0d5939cb7e853fa",
         "file": "ghne-psy-adulte-palaiseau-91g16-2026.html",
+    },
+    # EPS de Ville-Evrard: the « Équipes de secteurs » page names the towns of 18
+    # of its sectors; the 5 others (G07, G08, G17, I01, I04) only on their own
+    # sector page. Edition = the page's « mise à jour » date. Saint-Denis and
+    # Montreuil are split between two adult sectors (street lists on the site).
+    "eps-ville-evrard-equipes-de-secteurs": {
+        "name": "« Équipes de secteurs », EPS de Ville-Evrard, septembre 2026",
+        "title": "EPS de Ville-Evrard, équipes de secteurs",
+        "edition": "septembre 2026",
+        "url": "https://www.eps-ville-evrard.fr/offre-de-soins/equipes-de-secteurs",
+        "archive_pending": True,
+        "sha256": "a497f3ceb674a5e78a456b31181744cd1b4b19252f5d61de84cf6ad8a4832529",
+        "file": "eps-ville-evrard-equipes-de-secteurs-2026.html",
+    },
+    "eps-ville-evrard-93g07": {
+        "name": "« Secteur 93G07 », EPS de Ville-Evrard, janvier 2026",
+        "title": "EPS de Ville-Evrard, secteur adultes 93G07",
+        "edition": "janvier 2026",
+        "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g07",
+        "archive_pending": True,
+        "sha256": "eb442b609e2f0f9b53748690db75d305805d45792cf987c5123aada0c64fec58",
+        "file": "eps-ville-evrard-93g07-2026.html",
+    },
+    "eps-ville-evrard-93g08": {
+        "name": "« Secteur 93G08 », EPS de Ville-Evrard, janvier 2026",
+        "title": "EPS de Ville-Evrard, secteur adultes 93G08",
+        "edition": "janvier 2026",
+        "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g08",
+        "archive_pending": True,
+        "sha256": "79e6cff5e97e8d5519e3d589a9357265a1e2860bbda212c7cd602d280773b86c",
+        "file": "eps-ville-evrard-93g08-2026.html",
+    },
+    "eps-ville-evrard-93g17": {
+        "name": "« Secteur 93G17 », EPS de Ville-Evrard, janvier 2026",
+        "title": "EPS de Ville-Evrard, secteur adultes 93G17",
+        "edition": "janvier 2026",
+        "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g17",
+        "archive_pending": True,
+        "sha256": "784d31ac6453f96a6c43af3a0f85410fa39fca76d635b156ed947d99a75f49e3",
+        "file": "eps-ville-evrard-93g17-2026.html",
+    },
+    "eps-ville-evrard-93i01": {
+        "name": "« Secteur 93I01 », EPS de Ville-Evrard, janvier 2026",
+        "title": "EPS de Ville-Evrard, secteur infanto-juvénile 93I01",
+        "edition": "janvier 2026",
+        "url": "https://www.eps-ville-evrard.fr/secteurs/infanto-juvenile/i01",
+        "archive_pending": True,
+        "sha256": "5007d070f91e8d94cfb20bd31d4ad4ad3469c97d6e7d16794258cb84d37ae106",
+        "file": "eps-ville-evrard-93i01-2026.html",
+    },
+    "eps-ville-evrard-93i04": {
+        "name": "« Secteur 93I04 », EPS de Ville-Evrard, janvier 2026",
+        "title": "EPS de Ville-Evrard, secteur infanto-juvénile 93I04",
+        "edition": "janvier 2026",
+        "url": "https://www.eps-ville-evrard.fr/secteurs/infanto-juvenile/i04",
+        "archive_pending": True,
+        "sha256": "ac7323077b006dd98381bb12a72c40621dd1bcc65d9bcdf96bd21924cf04a133",
+        "file": "eps-ville-evrard-93i04-2026.html",
     },
 }
 
