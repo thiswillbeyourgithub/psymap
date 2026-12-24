@@ -459,6 +459,7 @@ being reviewed. Each one is parsed by its own module:
 - Dépliants CMP du CH Camille Claudel (16G01-G04, 16I01, 16I02, 2025), plaquette CMP Montceau de l'EPSM 71 (2022), plaquette CMP Briec de l'EPSM du Finistère Sud (2021).
 - Annuaire CMP des Hôpitaux La Rochelle Ré Aunis (17G01-G03, janvier 2024).
 - Page du secteur 6 de psychiatrie adulte du CH de la Côte Basque (64G06, octobre 2025).
+- Pages des équipes mobiles enfants Nord et Sud du CH Henri Guérin (83I03, 2025-2026).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11831,7 +11832,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CH du Rouvray, CMP Enfants et Adolescents Oissel",
         "edition": "octobre 2022",
         "url": "https://www.ch-lerouvray.fr/sites/default/files/2022-10/B%20DDS%20111%20A%20Plaquette%20CMP%20Oissel.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261224054045id_/https://www.ch-lerouvray.fr/sites/default/files/2022-10/B%20DDS%20111%20A%20Plaquette%20CMP%20Oissel.pdf",
+        "pinned": "archive",
         "sha256": "9a3f6bcffdc0e205d50182713dbfe69e050caac5cf693696b7343d8215491176",
         "file": "ch-rouvray-cmp-oissel-2022.pdf",
     },
@@ -11844,7 +11846,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Centre hospitalier des Pyrénées, CMP Orthez",
         "edition": "avril 2023",
         "url": "https://www.ch-pyrenees.fr/wp-content/uploads/2023/12/Plaquette-C.M.P.-Orthez-V112023.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261224054125id_/https://www.ch-pyrenees.fr/wp-content/uploads/2023/12/Plaquette-C.M.P.-Orthez-V112023.pdf",
+        "pinned": "archive",
         "sha256": "d2c83ed3ec00e47b4d1c0b7ce1e6f48b443a193a81de2c084f7acf8963af465d",
         "file": "ch-pyrenees-cmp-orthez-2023.pdf",
     },
@@ -11853,7 +11856,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Centre hospitalier des Pyrénées, CMP Arudy",
         "edition": "décembre 2022",
         "url": "https://www.ch-pyrenees.fr/wp-content/uploads/2023/12/Plaquette-CMP-Arudy-V122022-VALIDE.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261224054153id_/https://www.ch-pyrenees.fr/wp-content/uploads/2023/12/Plaquette-CMP-Arudy-V122022-VALIDE.pdf",
+        "pinned": "archive",
         "sha256": "516b52d042b1df13e72704381384bcb364a5e42eda74e38118193b8270fc0b5a",
         "file": "ch-pyrenees-cmp-arudy-2022.pdf",
     },
@@ -11862,7 +11866,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Centre hospitalier des Pyrénées, CMP-CATTP Billère",
         "edition": "avril 2023",
         "url": "https://www.ch-pyrenees.fr/wp-content/uploads/2023/12/Plaquette-CMP-Billere-V112023-1.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261224054220id_/https://www.ch-pyrenees.fr/wp-content/uploads/2023/12/Plaquette-CMP-Billere-V112023-1.pdf",
+        "pinned": "archive",
         "sha256": "4e9d5afc889e9cce25e45ec9e71a4c68c2335a5ecf4a9fad28fb2184b6e04302",
         "file": "ch-pyrenees-cmp-billere-2023.pdf",
     },
@@ -12652,6 +12657,31 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "ad2596f5802f9e72618de318299f34720906dd77dcd7bfef3a398a03d4deca17",
         "file": "chcb-secteur-6-2025.html",
+    },
+    # Var, CH Henri Guérin (Pierrefeu-du-Var): the pages of the child mobile teams
+    # EMEA Nord (Saint-Maximin, sitemap lastmod December 2025) and EMEA Sud
+    # (Pierrefeu, January 2026) list the communes of the child intersector, 83I03:
+    # the hospital runs no other child sector (its CMPEA Hyères, Cuers, Brignoles
+    # and Saint-Maximin are all under 83I03). The "Brignoles :" and
+    # "Saint-Maximin-la-Sainte-Baume :" group labels are left out. The perinatal
+    # team pages (EMP) are left out.
+    "ch-pierrefeu-emea-nord-2026": {
+        "name": "« Équipe mobile enfants adolescents Nord », CH Henri Guérin (Pierrefeu-du-Var), décembre 2025",
+        "title": "CH Henri Guérin, EMEA Nord",
+        "edition": "décembre 2025",
+        "url": "https://www.ch-pierrefeu.fr/ou-consulter/enfants-adolescents/emea-nord/",
+        "archive_pending": True,
+        "sha256": "8b5300f67dafcda10358df89e3dc4fce480c6a2f58ccfe5921ad27910030b2d8",
+        "file": "ch-pierrefeu-emea-nord-2026.html",
+    },
+    "ch-pierrefeu-emea-sud-2026": {
+        "name": "« Équipe mobile enfants adolescents Sud », CH Henri Guérin (Pierrefeu-du-Var), janvier 2026",
+        "title": "CH Henri Guérin, EMEA Sud",
+        "edition": "janvier 2026",
+        "url": "https://www.ch-pierrefeu.fr/ou-consulter/enfants-adolescents/emea-sud/",
+        "archive_pending": True,
+        "sha256": "82c37412e5598d6faae87e7e3887a8fff7a4b811ece9cf4ad0267c1decffc174",
+        "file": "ch-pierrefeu-emea-sud-2026.html",
     },
 }
 
