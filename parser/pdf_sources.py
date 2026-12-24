@@ -11409,6 +11409,19 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "3ea99d671435981d340372809d4f40849f2c91ad77c045a97260b97f7bfbcf79",
         "file": "ch-dreux-sites-2025.html",
     },
+    # Page of the CMP of Gennevilliers of the EPS Roger Prévot for 92G01: undated, consulted in December 2026, put before
+    # the 2018 guide's structures (after the Santé.fr fiches, in source order). The Santé.fr fiche and the 2018 Psycom guide, which still give 29 rue Jean-Jaurès with the same phone,
+    # stay cited with their own date. Wayback capture pending.
+    "eps-roger-prevot-cmp-92g01-gennevilliers": {
+        "name": "Page « CMP de Gennevilliers » (92G01), site de l'EPS Roger Prévot, consultée en décembre 2026",
+        "title": "EPS Roger Prévot, CMP de Gennevilliers (92G01)",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.eps-rogerprevot.fr/92G01-CMP/9/6/5",
+        "archive_pending": True,
+        "sha256": "2968960e4ba4aff8509123502a7e45506a30b5a8edfdc88a9535ea3d7163370d",
+        "file": "eps-roger-prevot-cmp-92g01-gennevilliers-2026.html",
+        "first": True,
+    },
 }
 
 
