@@ -76,6 +76,7 @@ being reviewed. Each one is parsed by its own module:
 - "chgm-livret-enfants": transcribed_cmps.py (Haute-Garonne, PDF).
 - "chu-toulouse-cmp-enfants": transcribed_cmps.py (Haute-Garonne, web page).
 - "epsan-plaquette-i01": transcribed_cmps.py (Bas-Rhin).
+- "epsan-page-i01": commune_checks.py (Bas-Rhin, web page, data/commune-checks.csv).
 - "ch-rouffach-enfants": transcribed_cmps.py (Haut-Rhin, web page).
 - "chu-dijon-pedopsy", "chu-dijon-cmp-is-sur-tille": transcribed_cmps.py (Côte-d'Or, web pages).
 - "ptsm21-chrm-*": transcribed_cmps.py (Côte-d'Or, web pages of the PTSM21 directory).
@@ -2368,6 +2369,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "718d267eb5ba7e951360688b9237d1edd083092a48a987d6b105b378f932a6fa",
         "file": "ch-rouffach-enfants-2026.html",
+    },
+    # Child sector 67I01: the EPSAN pole page dates itself only in its
+    # article:modified_time metadata (22 October 2025).
+    "epsan-page-i01": {
+        "name": "EPSAN",
+        "title": "Pôle de psychiatrie de l'enfant et de l'adolescent 67I01",
+        "edition": "octobre 2025",
+        "url": "https://www.ch-epsan.fr/i-01.html",
+        "archive": "https://web.archive.org/web/20260906090939id_/https://www.ch-epsan.fr/i-01.html",
+        "pinned": "archive",
+        "sha256": "2a941a7aff712d8462cfb734479bbfff05b5b3b18d0b0ee5aa952525c121dd6f",
+        "file": "epsan-page-i01-2025.html",
     },
     # Child sector 21I02: the units of the child and adolescent pole of the
     # CH La Chartreuse, the only one of its designated establishments with
