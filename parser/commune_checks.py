@@ -1970,6 +1970,12 @@ def cross_check(
     >>> [e.get("chk") for e in entries]
     [[['a', 'hdf-arrete', 3]], [['a', 'hdf-arrete', 3]], [['a', 'hdf-arrete', 3], ['c', 'hdf-arrete', 9]]]
 
+    An overseas department has a three-digit code:
+
+    >>> reunion = [{"insee": "97411", "name": "Saint-Denis", "d": "974", "g": "anap", "parts": [part("99G01", "99I01")]}]
+    >>> cross_check(entries=reunion, key="hdf-arrete", doc={"97411": {"a": [("99G01", 67)]}}, guides=guides), reunion[0]["chk"]
+    ([], [['a', 'hdf-arrete', 67]])
+
     Parameters
     ----------
     entries : list[dict]
@@ -1992,7 +1998,8 @@ def cross_check(
         "mismatch" issues, one per (department, kind, document sectors, map
         sectors), communes in entry order.
     """
-    depts = {i[:2] for i in doc}
+    # By the entries, not the INSEE prefix: "97411" is of the "974".
+    depts = {e["d"] for e in entries if e["insee"] in doc}
     groups: dict[tuple, list[tuple[dict, int]]] = {}
     checked = confirmed = 0
     for e in entries:
