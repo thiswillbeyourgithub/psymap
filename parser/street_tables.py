@@ -1175,7 +1175,8 @@ STREET_SOURCES: dict[str, dict] = {
     "ch-rouffach-mulhouse-rues": {
         "name": "recherche par rue du CH de Rouffach (rues de Mulhouse)",
         "title": "CH de Rouffach",
-        "edition": "2026-12-22",
+        # The page's WordPress "modified" date.
+        "edition": "2024-05-31",
         "url": "https://www.ch-rouffach.fr/mulhouse/",
         # "{}" is the page of the service the street goes to, stored as the row's page.
         "link": "https://www.ch-rouffach.fr/{}",
@@ -1192,7 +1193,6 @@ STREET_SOURCES: dict[str, dict] = {
     "ch-rouffach-strasbourg-rues": {
         "name": "recherche par rue du CH de Rouffach (rues de Strasbourg)",
         "title": "CH de Rouffach",
-        # The page's WordPress "modified" date.
         "edition": "2024-05-31",
         "url": "https://www.ch-rouffach.fr/strasbourg/",
         # "{}" is the page of the service the street goes to, stored as the
