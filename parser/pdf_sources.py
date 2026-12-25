@@ -289,6 +289,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-perrens-cmpea", "ch-cadillac-cmpea": transcribed_cmps.py (Gironde, web pages, keep_finess).
 - "chai-crolles-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-saint-eynard-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
+- "chai-lanteri-laura-grenoble-adultes", "chai-bonnafe-grenoble-adultes", "chai-marronniers-grenoble-adultes": transcribed_cmps.py (Isère, web pages, sector from the RéHPsy directory, keep_finess).
 - "chai-esclangon-fontaine-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-boris-cyrulnik-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-cmpea-meylan": transcribed_cmps.py (Isère, web page, keep_finess).
@@ -6938,8 +6939,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     },
     # Unit pages of the CH Alpes-Isère site (2026): each lists the communes its CMP
     # serves, so a sector gets the CMP(s) serving most of its communes; Grenoble,
-    # split by streets, is left to FINESS. The other FINESS units of the sector
-    # stay listed (keep_finess).
+    # split by streets, takes its CMPs from the street list (street_tables.py,
+    # "chai-grenoble-rues"). The other FINESS units of the sector stay listed
+    # (keep_finess).
     "chai-pontcharra-adultes": {
         "name": "Page « CMP / CATTG adultes Pontcharra » (unités de soins), CH Alpes-Isère, août 2026",
         "title": "CH Alpes-Isère, CMP / CATTG adultes Pontcharra",
@@ -7177,8 +7179,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     },
     # Unit pages of the CH Alpes-Isère site (2026): each lists the communes its CMP
     # serves, so a sector gets the CMP(s) serving most of its communes; Grenoble,
-    # split by streets, is left to FINESS. The other FINESS units of the sector
-    # stay listed (keep_finess).
+    # split by streets, takes its CMPs from the street list (street_tables.py,
+    # "chai-grenoble-rues"). The other FINESS units of the sector stay listed
+    # (keep_finess).
     "chai-crolles-adultes": {
         "name": "Page « CMP / CATTG adultes Crolles » (unités de soins), CH Alpes-Isère, juillet 2026",
         "title": "CH Alpes-Isère, CMP / CATTG adultes Crolles",
@@ -13546,6 +13549,40 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "664e213f8edca0d086d025c78ae76c68aea79f2671b5a3fb28a61e3fb94dcb3c",
         "file": "ch-cannes-psychiatrie-2026.html",
+    },
+    # The unit pages of the three CMPs of Grenoble besides Saint-Eynard (CH
+    # Alpes-Isère, 2026), linking the street list of street_tables.py
+    # ("chai-grenoble-rues"). The pages give no sector: that of the RéHPsy
+    # directory, pages 10 and 11 ("repsy-repertoire-isere-2020").
+    "chai-lanteri-laura-grenoble-adultes": {
+        "name": "Page « CMP adultes Lantéri-Laura Grenoble » (unités de soins), CH Alpes-Isère, décembre 2026",
+        "title": "CH Alpes-Isère, CMP adultes Lantéri-Laura Grenoble",
+        "edition": "décembre 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-lanteri-laura-grenoble/",
+        "archive_pending": True,
+        "sha256": "4deebd7b9bfbf074276e62939dbf09e6d92a8063ff1a5f890e598360281cad64",
+        "file": "chai-lanteri-laura-grenoble-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-bonnafe-grenoble-adultes": {
+        "name": "Page « CMP adultes Bonnafé Grenoble » (unités de soins), CH Alpes-Isère, décembre 2026",
+        "title": "CH Alpes-Isère, CMP adultes Bonnafé Grenoble",
+        "edition": "décembre 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/8889/",
+        "archive_pending": True,
+        "sha256": "aa555ec09d73d6cfaaefd6f37cfeed4af0d3ae0042e22029744efd120dd4bc2f",
+        "file": "chai-bonnafe-grenoble-adultes-2026.html",
+        "keep_finess": True,
+    },
+    "chai-marronniers-grenoble-adultes": {
+        "name": "Page « CMP adultes Les Marronniers Grenoble » (unités de soins), CH Alpes-Isère, décembre 2026",
+        "title": "CH Alpes-Isère, CMP adultes Les Marronniers Grenoble",
+        "edition": "décembre 2026",
+        "url": "https://ch-alpes-isere.fr/unite-de-soins/cmp-les-marronniers-grenoble/",
+        "archive_pending": True,
+        "sha256": "2650cda5cb20e29f63ec73c0993f5c3ff8e086a7d1e67e997f1b99b7dbae8bd2",
+        "file": "chai-marronniers-grenoble-adultes-2026.html",
+        "keep_finess": True,
     },
 }
 

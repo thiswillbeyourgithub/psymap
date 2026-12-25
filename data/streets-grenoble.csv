@@ -1,0 +1,945 @@
+page,voie,cmp
+2,Avenue du 11 Novembre,CMP les Marronniers
+2,Impasse 115 Libération,CMP les Marronniers
+2,Impasse 123 Libération,CMP les Marronniers
+2,Rue du 140ème R.I.A.,CMP Lanteri-Laura
+2,Impasse 157 Libération,CMP les Marronniers
+2,Rue Du 19 mars 1962,CMP Lanteri-Laura
+2,Impasse 2 ter Rue des Eaux Claires,CMP les Marronniers
+2,Des 3 Epis,CMP Lanteri-Laura
+2,Chemin des 3 Maisons,CMP St Eynard
+2,Rue des 3 Quartiers,CMP Lanteri-Laura
+2,Rue du 4 Septembre,CMP Lucien Bonnafé
+2,Traverse des 400 Couverts,CMP Lucien Bonnafé
+3,Rue des 400 Couverts,CMP Lucien Bonnafé
+3,Rue du 4ème Régiment du Génie,CMP St Eynard
+3,Rue du 8 Mai 1945,CMP Lanteri-Laura
+3,Impasse de l'Abbaye,CMP Lanteri-Laura
+3,Rue Abbé Barral,CMP Lucien Bonnafé
+3,Rue Abbé de La Salle,CMP St Eynard
+3,Rue Abbé Grégoire,CMP Lucien Bonnafé
+3,Rue Abel Servien,CMP St Eynard
+3,Rue de l'Abreuvoir,CMP St Eynard
+3,Rue Adèle Treboute,CMP Lucien Bonnafé
+3,Boulevard des Adieux,CMP St Eynard
+3,Rue Adrien Ricard,CMP Lucien Bonnafé
+3,Place d'Agier,CMP St Eynard
+4,Rue d'Agier,CMP St Eynard
+4,Boulevard Agutte Sembat,CMP St Eynard
+4,Rue de l'Aigle,CMP Lucien Bonnafé
+4,Rue Aimé Berey,CMP Lucien Bonnafé
+4,Rue Aimé Césaire,CMP les Marronniers
+4,Rue Aimé Pupin,CMP les Marronniers
+4,Rue Aimé Requet,CMP Lanteri-Laura
+4,Rue Aimon de Chissé,CMP St Eynard
+4,Esplanade Alain Le Ray,CMP Lucien Bonnafé
+4,Avenue ALBERT 1E DE BELGIQUE,CMP Lanteri-Laura
+4,Rue Albert Ravanat,CMP Lanteri-Laura
+4,Rue Albert Recoura,CMP Lanteri-Laura
+4,Rue Albert Reynier,CMP les Marronniers
+5,Rue Albert Thomas,CMP les Marronniers
+5,Passage d'Alembert,CMP Lucien Bonnafé
+5,Rue d'Alembert,CMP Lucien Bonnafé
+5,Rue Alexandre 1er de Yougoslavie,CMP St Eynard
+5,Rue Alexandre Dumas,CMP les Marronniers
+5,Rue Alfred de Musset,CMP les Marronniers
+5,Rue Alfred de Vigny,CMP les Marronniers
+5,Rue Alfred Fredet,CMP les Marronniers
+5,Chemin des Alisiers,CMP Lanteri-Laura
+5,Rue des Alliés,CMP les Marronniers
+5,Quai des Allobroges,CMP St Eynard
+5,Cour de l'Alma,CMP St Eynard
+5,Allée Aloyzi Kospicki,CMP Lucien Bonnafé
+6,Stade des Alpes,CMP Lanteri-Laura
+6,Rue Alphand,CMP St Eynard
+6,Rue Alphonse Daudet,CMP les Marronniers
+6,Rue Alphonse Terray,CMP Lucien Bonnafé
+6,Chemin des Alpins,CMP les Marronniers
+6,Rue d'Alsace,CMP St Eynard
+6,Avenue d'Alsace Lorraine du 37 et plus côté impair ; 28 et plus côté pair,CMP Lucien Bonnafé
+6,Avenue d'Alsace Lorraine du 1 au 35 côté impair ; du 1 au 26 côté pair,CMP St Eynard
+6,Rue Amable Matussière,CMP les Marronniers
+6,Rue Amédée Morel,CMP Lucien Bonnafé
+6,Rue Amiral Courbet,CMP Lucien Bonnafé
+6,Place de l'Amitié,CMP Lanteri-Laura
+6,Cour des Amoureux,CMP St Eynard
+7,Rue Ampère,CMP les Marronniers
+7,Rue Anatole France,CMP les Marronniers
+7,Allée de l'Ancien Bastion,CMP Lanteri-Laura
+7,Rue de l'Ancien Champ de Mars,CMP St Eynard
+7,Rue André Abry,CMP les Marronniers
+7,Rue André Argouges,CMP Lanteri-Laura
+7,Place André Charpin,CMP Lanteri-Laura
+7,Rue André Chevalier,CMP St Eynard
+7,Rue André Maginot,CMP Lucien Bonnafé
+7,Place André Malraux,CMP St Eynard
+7,Rue Andre Real,CMP Lucien Bonnafé
+7,Rue André Rivoire,CMP les Marronniers
+7,Rue André Sibellas,CMP les Marronniers
+8,Allée Andrée Saab Chedid,CMP les Marronniers
+8,Esplace Andry Farcy,CMP Lucien Bonnafé
+8,Esplanade Andry-Farcy,CMP Lucien Bonnafé
+8,Rue Anne Quatre-Sous,CMP St Eynard
+8,Rue Annie Ferrey Martin,CMP Lanteri-Laura
+8,Place Annie Londonderry,CMP Lucien Bonnafé
+8,Passage Anthoard,CMP Lucien Bonnafé
+8,Passage Anthoard,CMP Lucien Bonnafé
+8,Rue Antoine Chollier,CMP Lanteri-Laura
+8,Rue Antoine Polotti,CMP Lucien Bonnafé
+8,Rue Antoine Renavent,CMP les Marronniers
+8,Place d'Apvril,CMP St Eynard
+8,Rue Arago,CMP Lucien Bonnafé
+9,Stade Argouges,CMP Lanteri-Laura
+9,Rue Aristide Bergès,CMP Lucien Bonnafé
+9,Place Aristide Briand,CMP St Eynard
+9,Galerie de l'Arlequin 1 à 90,CMP les Marronniers
+9,Rue de l'Arlequin 1 à 90,CMP les Marronniers
+9,Galerie de l'Arlequin 91 et plus,CMP Lanteri-Laura
+9,Rue de l'Arlequin 91 et plus,CMP Lanteri-Laura
+9,Rue D'Arménie,CMP Lucien Bonnafé
+9,Rue d'Arsonval,CMP Lucien Bonnafé
+9,Rue des Artilleurs de Montagne,CMP les Marronniers
+9,Chemin des Arts,CMP Lanteri-Laura
+9,Rue des Arts et Métiers,CMP Lucien Bonnafé
+9,Espace d'Athènes,CMP Lucien Bonnafé
+10,Rue Aubert Dubayet,CMP Lucien Bonnafé
+10,Rue Augereau,CMP Lucien Bonnafé
+10,Impasse Auguste Davin,CMP Lanteri-Laura
+10,Rue Auguste Gaché,CMP St Eynard
+10,Rue Auguste Genin,CMP Lucien Bonnafé
+10,Rue Auguste Prudhomme,CMP St Eynard
+10,Rue Auguste Ravier,CMP Lanteri-Laura
+10,Rue Augustin Blanc,CMP Lucien Bonnafé
+10,Rue des Augustins,CMP St Eynard
+10,Avenue Aymond Chanas,CMP Lanteri-Laura
+10,Stade Bachelard,CMP les Marronniers
+10,Rue des Bains,CMP Lucien Bonnafé
+10,Rue de la Bajatière,CMP Lanteri-Laura
+11,Galerie des Baladins,CMP Lanteri-Laura
+11,Allée des Balcons,CMP Lanteri-Laura
+11,Rue Barbillon,CMP Lucien Bonnafé
+11,Rue Barginet,CMP Lucien Bonnafé
+11,Rue Barnave,CMP St Eynard
+11,Chemin Barral,CMP Lanteri-Laura
+11,Rue Barral de Montferrat,CMP les Marronniers
+11,Allée Du Bassin,CMP Lanteri-Laura
+11,Chemin de la Bastille,CMP St Eynard
+11,Rue Bayard,CMP St Eynard
+11,Rue Beaublache,CMP Lucien Bonnafé
+11,Avenue Beaumarchais,CMP les Marronniers
+11,Rue de Beauregard,CMP Lucien Bonnafé
+12,Chemin Beauséjour,CMP les Marronniers
+12,Avenue de Beauvert,CMP les Marronniers
+12,Rue des Beaux Tailleurs,CMP St Eynard
+12,Rue Beccaria,CMP St Eynard
+12,Rue Beethoven,CMP Lucien Bonnafé
+12,Rue de Belgrade,CMP St Eynard
+12,Rue de Belin,CMP Lucien Bonnafé
+12,Rue de Belledonne,CMP les Marronniers
+12,Rue Béranger,CMP St Eynard
+12,Rue des Bergeronnettes,CMP les Marronniers
+12,Rue des Bergers,CMP Lucien Bonnafé
+12,Rue des Berges,CMP Lanteri-Laura
+12,Rue Bergonié,CMP Lanteri-Laura
+13,Cours Berriat,CMP Lucien Bonnafé
+13,Rue Berthe de Boissieux,CMP Lucien Bonnafé
+13,Place de Bérulle,CMP St Eynard
+13,Rue Bévière,CMP Lucien Bonnafé
+13,Rue Beyle Stendhal,CMP St Eynard
+13,Rue Billerey,CMP St Eynard
+13,Place Bir Hakeim,CMP St Eynard
+13,Rue Bizanet,CMP St Eynard
+13,Rue Blanc Fontaine,CMP St Eynard
+13,Rue Blanche Monier,CMP St Eynard
+13,Chemin de la Blanchisserie,CMP Lanteri-Laura
+13,Rue Blériot,CMP les Marronniers
+13,Chemin du Bois d'Artas,CMP Lucien Bonnafé
+14,Rue Boisset,CMP Lucien Bonnafé
+14,Rue de Bonne,CMP St Eynard
+14,Rue des Bons Enfants,CMP St Eynard
+14,Avenue Bossuet,CMP Lanteri-Laura
+14,Cour des Bossus,CMP St Eynard
+14,Rue de Boston,CMP Lucien Bonnafé
+14,Rue Boucher de Perthes,CMP Lucien Bonnafé
+14,Chemin Bourgelat,CMP Lanteri-Laura
+14,Rue de Bourgogne,CMP Lucien Bonnafé
+14,Rue Bressieux,CMP St Eynard
+14,Impasse Brocherie,CMP St Eynard
+14,Rue Brocherie,CMP St Eynard
+14,Rue Buffon,CMP Lucien Bonnafé
+15,Chemin de la Cabrière,CMP Lanteri-Laura
+15,Rue Camille Desmoulins,CMP Lucien Bonnafé
+15,Rue Capitaine Belmont,CMP les Marronniers
+15,Rue Capitaine Camine,CMP les Marronniers
+15,Rue Capitaine Lanvin-Lespiau,CMP Lanteri-Laura
+15,Rue Capitaine Poitau,CMP les Marronniers
+15,Rue Capitaine Veyron La Croix,CMP Lucien Bonnafé
+15,Chemin de la Capuche,CMP Lanteri-Laura
+15,Rue Cardinal Le Camus,CMP Lanteri-Laura
+15,Rue Caroline Rémy dite Séverine,CMP les Marronniers
+15,Allée de La Casamaures,CMP St Eynard
+15,Rue Casimir Brenier,CMP Lucien Bonnafé
+15,Rue Casimir Périer,CMP St Eynard
+16,Montée de Chalemont,CMP St Eynard
+16,Place Championnet,CMP Lucien Bonnafé
+16,Rue des Champs Elysées,CMP les Marronniers
+16,Rue de Chamrousse,CMP les Marronniers
+16,Espace Chantal Mauduit,CMP Lanteri-Laura
+16,Chemin du Chapitre,CMP Lanteri-Laura
+16,Rue Charcot,CMP les Marronniers
+16,Rue des Chardonnerets,CMP les Marronniers
+16,Rue Charles Baudelaire,CMP les Marronniers
+16,Rue Charles Bertier,CMP Lanteri-Laura
+16,Place Charles Dullin,CMP Lanteri-Laura
+16,Rue Charles Gounod,CMP les Marronniers
+16,Rue Charles Lory,CMP les Marronniers
+17,Square Charles Michel,CMP Lucien Bonnafé
+17,Rue Charles Millat,CMP les Marronniers
+17,Rue Charles Péguy,CMP les Marronniers
+17,Allée Charles Pranard,CMP Lanteri-Laura
+17,Rue Charles Rivail,CMP Lanteri-Laura
+17,Rue Charles Tartari,CMP St Eynard
+17,Rue Charles Testoud,CMP Lucien Bonnafé
+17,Rue des Charmilles,CMP Lanteri-Laura
+17,Rue Charreton,CMP St Eynard
+17,Rue Chateaubriand,CMP les Marronniers
+17,Cour de Chaulnes,CMP St Eynard
+17,Rue Chenoise,CMP St Eynard
+17,Rue Christophe Turc,CMP Lanteri-Laura
+18,Place de Cimaise,CMP St Eynard
+18,Pont de Citadelle,CMP St Eynard
+18,Impasse Claire Lacombe,CMP Lanteri-Laura
+18,Quai Claude Bernard,CMP St Eynard
+18,Quai Claude Brosse,CMP St Eynard
+18,Placette Claude Debussy,CMP les Marronniers
+18,Rue Claude Genin,CMP Lanteri-Laura
+18,Rue Claude Kogan,CMP les Marronniers
+18,Rue Claude Lorrain,CMP les Marronniers
+18,Place Claveyson,CMP St Eynard
+18,Boulevard Clémenceau,CMP Lanteri-Laura
+18,Route de Clémencières,CMP St Eynard
+18,Rue Clément,CMP Lucien Bonnafé
+19,Impasse Clément Ader,CMP Lanteri-Laura
+19,Rue des Clercs,CMP St Eynard
+19,Rue Clot Bey,CMP St Eynard
+19,Rue Colbert,CMP Lucien Bonnafé
+19,Rue des Colibris,CMP les Marronniers
+19,Chemin du Collège,CMP Lanteri-Laura
+19,Allée de la Colline,CMP Lanteri-Laura
+19,Rue Colombine,CMP les Marronniers
+19,Rue Colonel Bougault,CMP Lanteri-Laura
+19,Rue Colonel Denfert Rochereau,CMP Lucien Bonnafé
+19,Rue Colonel Driant,CMP Lanteri-Laura
+19,Rue Colonel Dumont,CMP Lucien Bonnafé
+19,Rue Colonel Lanoyerie,CMP Lucien Bonnafé
+20,Rue Colonel Tanant,CMP Lucien Bonnafé
+20,Allée des Combattants d'Afrique du Nord,CMP St Eynard
+20,Rue Commandant Bulle,CMP les Marronniers
+20,Rue du Commandant de Reynies,CMP les Marronniers
+20,Rue Commandant Debelle,CMP Lucien Bonnafé
+20,Rue Commandant Gilot,CMP Lucien Bonnafé
+20,Rue Commandant L'Herminier,CMP St Eynard
+20,Rue Commandant Nal,CMP les Marronniers
+20,Rue Commandant Perreau,CMP Lanteri-Laura
+20,Rue Commandant Rozan,CMP Lucien Bonnafé
+20,Chemin du Commerce,CMP Lanteri-Laura
+20,Place de la Commune de 1871,CMP Lanteri-Laura
+20,Esplanade des Communes Compagnon de la Libération,CMP Lanteri-Laura
+21,Rue Condé,CMP Lanteri-Laura
+21,Rue Condillac,CMP St Eynard
+21,Rue Condorcet,CMP Lucien Bonnafé
+21,Place Condorcet,CMP Lucien Bonnafé
+21,Passage du Conservatoire,CMP Lanteri-Laura
+21,Avenue de Constantine,CMP Lanteri-Laura
+21,Voie de Corato,CMP St Eynard
+21,Rue Corneille,CMP St Eynard
+21,Rue Cornélie Gémond,CMP St Eynard
+21,Rue Corot,CMP les Marronniers
+21,Chemin du Couvent,CMP les Marronniers
+21,Rue Crépu,CMP Lucien Bonnafé
+21,Quai Créqui,CMP St Eynard
+22,De La Croix du Sud,CMP Lanteri-Laura
+22,Rue Cujas,CMP St Eynard
+22,Montée de Cularo,CMP St Eynard
+22,De Cure Bourse,CMP Lanteri-Laura
+22,Rue Cuvier,CMP Lucien Bonnafé
+22,Place de la Cymaise,CMP St Eynard
+22,Rue Daguerre et Niepce,CMP Lucien Bonnafé
+22,Rue Danton,CMP Lucien Bonnafé
+22,Rue Danton,CMP Lucien Bonnafé
+22,Rue du Dauphiné,CMP Lucien Bonnafé
+22,Passage des Dauphins,CMP St Eynard
+22,Rue Denis Papin,CMP Lucien Bonnafé
+22,De La Dent de Crolles,CMP les Marronniers
+23,Rue des Déportés du 11 Novembre 1943,CMP Lanteri-Laura
+23,Rue Desaix,CMP Lucien Bonnafé
+23,Rue des Destinées,CMP les Marronniers
+23,Allée des Deux Mondes,CMP les Marronniers
+23,Boulevard des Diables Bleus,CMP Lanteri-Laura
+23,Allée Diane Fossey,CMP les Marronniers
+23,Rue Diderot,CMP Lucien Bonnafé
+23,Rue Diodore Rahoult,CMP St Eynard
+23,Rue Docteur Bally,CMP St Eynard
+23,Rue Docteur Bordier,CMP Lanteri-Laura
+23,Rue Docteur Calmette,CMP les Marronniers
+23,Place Docteur Gallimard,CMP Lanteri-Laura
+23,Place Docteur Girard,CMP St Eynard
+24,Rue Docteur Greffier,CMP Lucien Bonnafé
+24,Rue Docteur Hermite,CMP Lucien Bonnafé
+24,Docteur Lamaze,CMP Lanteri-Laura
+24,Place Docteur Léon Martin,CMP St Eynard
+24,Rue Docteur Mazet,CMP St Eynard
+24,Rue Docteur Prosper Payerne,CMP Lucien Bonnafé
+24,Rue Docteur Roux,CMP les Marronniers
+24,Rue Docteur Schweitzer,CMP les Marronniers
+24,Rue Docteur Vaillant,CMP les Marronniers
+24,Rue Dolomieu,CMP St Eynard
+24,Rue Dominique Villars,CMP St Eynard
+24,Rue Doudart de Lagrée,CMP Lucien Bonnafé
+24,Place Doyen Gosse,CMP Lucien Bonnafé
+25,Avenue Doyen Louis Weil,CMP Lucien Bonnafé
+25,Rue du Drac,CMP Lucien Bonnafé
+25,Pont du Drac,CMP Lucien Bonnafé
+25,Espace des Droits de l'Enfant,CMP Lanteri-Laura
+25,Parvis des Droits de l'Homme,CMP St Eynard
+25,Rue Drouot,CMP les Marronniers
+25,Rue Dubois Fontanelle,CMP Lanteri-Laura
+25,Rue Duguesclin,CMP Lanteri-Laura
+25,Rue de Dunkerque,CMP les Marronniers
+25,Rue Dupleix,CMP Lanteri-Laura
+25,Rue Duployé,CMP les Marronniers
+25,Rue Duport Lavilette,CMP St Eynard
+25,Rue Durand-Savoyat,CMP Lanteri-Laura
+26,Rue des Eaux Claires,CMP les Marronniers
+26,Impasse des Eaux Claires,CMP les Marronniers
+26,Rue de l'Échaillon,CMP les Marronniers
+26,Rue Echangeur du Sychotron,CMP Lucien Bonnafé
+26,Rue de l'École,CMP Lucien Bonnafé
+26,Allée de l'École Vaucanson,CMP les Marronniers
+26,Chemin des Écoliers,CMP Lanteri-Laura
+26,Rue Edgar Quinet,CMP Lucien Bonnafé
+26,Rue Edison,CMP Lanteri-Laura
+26,Rue Edmond About,CMP Lanteri-Laura
+26,Place Edmond Arnaud,CMP St Eynard
+26,Avenue Edmond Esmonin du 1 à 49,CMP les Marronniers
+26,Avenue Edmond Esmonin du 50 et plus,CMP Lanteri-Laura
+27,Rue Edmond Rostand,CMP les Marronniers
+27,Rue Édouard Branly,CMP Lucien Bonnafé
+27,Boulevard Édouard Rey,CMP St Eynard
+27,Rue Édouard Vaillant,CMP Lanteri-Laura
+27,Chemin de l'Église,CMP Lanteri-Laura
+27,Rue Élie Cartan,CMP Lanteri-Laura
+27,Rue Élie Vernet,CMP Lanteri-Laura
+27,Rue Élise Grappe,CMP les Marronniers
+27,Rue Élisée Chatin,CMP les Marronniers
+27,Rue Élisée Reclus,CMP Lanteri-Laura
+27,Rue Elsa Triolet,CMP les Marronniers
+27,Place Émé de Marcieu,CMP St Eynard
+27,Rue Émile Augier,CMP St Eynard
+28,Rue Émile Ducros,CMP St Eynard
+28,Rue Émile Gueymard,CMP Lucien Bonnafé
+28,Rue Émile Romanet,CMP Lanteri-Laura
+28,Rue Émile Zola,CMP Lanteri-Laura
+28,Place Emilienne Moreau-Evrard,CMP Lanteri-Laura
+28,Impasse des Érables,CMP Lanteri-Laura
+28,Rue Ernest Calvat,CMP St Eynard
+28,Rue Ernest Hareux,CMP Lanteri-Laura
+28,Rue Ernest Renan,CMP Lanteri-Laura
+28,Esclangon,CMP Lucien Bonnafé
+28,Boulevard de l'Esplanade,CMP St Eynard
+28,Chemin des Essarts,CMP les Marronniers
+28,Allée d'Essen,CMP Lanteri-Laura
+29,Voie Est Ouest,CMP Lanteri-Laura
+29,Rue de l'Estoc,CMP Lucien Bonnafé
+29,Avenue des États Généraux,CMP les Marronniers
+29,Rue Etienne Forest,CMP Lucien Bonnafé
+29,Rue Étienne Marcel,CMP Lucien Bonnafé
+29,Place de l'Étoile,CMP St Eynard
+29,Rue Eugène Boussant,CMP Lucien Bonnafé
+29,Quai Eugène Charpenay,CMP St Eynard
+29,Rue Eugène Delacroix,CMP St Eynard
+29,Rue Eugène Duprey,CMP St Eynard
+29,Rue Eugène Faure,CMP St Eynard
+29,Rue Eugène Sue,CMP Lanteri-Laura
+29,Rue Eugène Varlin,CMP les Marronniers
+30,Avenue de l'Europe,CMP Lanteri-Laura
+30,Rue Expilly,CMP St Eynard
+30,Impasse Eymard,CMP Lucien Bonnafé
+30,Rue Fantin Latour,CMP St Eynard
+30,Rue Farconet,CMP St Eynard
+30,Rue Federico Garcia Lorca,CMP Lanteri-Laura
+30,Félix Esclangon,CMP Lucien Bonnafé
+30,Rue Félix Poulat,CMP St Eynard
+30,Avenue Félix Viallet à partir du 25,CMP St Eynard
+30,Avenue Félix Viallet du 1 au 24,CMP St Eynard
+30,Avenue Fénelon,CMP Lanteri-Laura
+30,Rue du Fer à cheval,CMP St Eynard
+30,Rue Fernand Pelloutier,CMP Lanteri-Laura
+31,Rue Fernand Rouvière,CMP Lanteri-Laura
+31,Allée Fifi Brindacier,CMP Lanteri-Laura
+31,Place Firmin Gautier,CMP Lucien Bonnafé
+31,Rue Flandin,CMP St Eynard
+31,Rue des Fleurs,CMP St Eynard
+31,Rue Florian,CMP Lanteri-Laura
+31,Impasse de la Fontaine,CMP Lanteri-Laura
+31,Impasse du Four,CMP St Eynard
+31,Rue Fourier,CMP St Eynard
+31,Porte de France,CMP St Eynard
+31,Rue Francis Jammes,CMP les Marronniers
+31,Rue François Coppée,CMP Lanteri-Laura
+31,Esplanade François Mitterrand,CMP St Eynard
+32,Rue François Raoult,CMP St Eynard
+32,Rue Franklin,CMP les Marronniers
+32,Square Frédéric Lafleur,CMP les Marronniers
+32,Rue Frédéric Taulier,CMP St Eynard
+32,Allée des Frênes,CMP Lanteri-Laura
+32,Rue de la Frise,CMP Lucien Bonnafé
+32,Square Des Fusillés,CMP Lucien Bonnafé
+32,Rue Gabriel Péri,CMP Lucien Bonnafé
+32,"Avenue Gabrielle ""Ariel"" Giffard",CMP Lucien Bonnafé
+32,Rue Galilée,CMP Lucien Bonnafé
+32,Rue Gallice,CMP les Marronniers
+32,Boulevard Gambetta,CMP St Eynard
+32,Impasse Ganganelli,CMP Lanteri-Laura
+33,Place de la Gare,CMP Lucien Bonnafé
+33,Rue Gaston Letonnelier,CMP Lanteri-Laura
+33,Rue Gay Lussac,CMP Lanteri-Laura
+33,Place des Géants,CMP Lanteri-Laura
+33,Avenue Général Champon,CMP Lanteri-Laura
+33,Rue Général de Beylié,CMP St Eynard
+33,Avenue Général De Gaulle,CMP Lanteri-Laura
+33,Rue Général Durand,CMP Lanteri-Laura
+33,Rue Général Ferrié,CMP les Marronniers
+33,Avenue Général Ferrié,CMP les Marronniers
+33,Boulevard Général Gallieni,CMP Lanteri-Laura
+33,Rue Général Garibaldi,CMP les Marronniers
+33,Rue Général Janssen,CMP les Marronniers
+34,Rue Général Mangin,CMP les Marronniers
+34,Rue Général Marchand,CMP St Eynard
+34,Rue Général Rambaud,CMP Lucien Bonnafé
+34,Allée des Genêts,CMP Lanteri-Laura
+34,Rue Génissieu,CMP Lucien Bonnafé
+34,Rue Gentil Bernard,CMP St Eynard
+34,Rue George Sand,CMP Lanteri-Laura
+34,Rue Georges Bizet,CMP Lucien Bonnafé
+34,Rue Georges de Manteyer,CMP Lanteri-Laura
+34,Rue Georges Jacquet,CMP Lucien Bonnafé
+34,Rue Georges Lafourcade,CMP Lanteri-Laura
+34,Rue Gerard Philipe,CMP Lanteri-Laura
+34,Rue Gerin,CMP Lucien Bonnafé
+35,Passage Gerin Dormoy,CMP Lucien Bonnafé
+35,Rue Germain,CMP Lanteri-Laura
+35,Rue Giusto Gervasutti,CMP Lanteri-Laura
+35,Chemin de Gordes,CMP Lanteri-Laura
+35,Rue des Gourmets,CMP Lanteri-Laura
+35,Quai de la Graille,CMP Lucien Bonnafé
+35,Avenue du Grand Châtelet,CMP Lanteri-Laura
+35,Avenue du Grand Serre,CMP les Marronniers
+35,Avenue de la Grande Chartreuse,CMP les Marronniers
+35,Grande Rue,CMP St Eynard
+35,Place Grenette,CMP St Eynard
+35,Place du Grésivaudan,CMP St Eynard
+35,Rue Greuze,CMP les Marronniers
+36,Rue Guétal,CMP St Eynard
+36,Chemin Guilbaud,CMP Lanteri-Laura
+36,Rue Gustave Eiffel,CMP Lucien Bonnafé
+36,Rue Gustave et Renée Estadès,CMP Lanteri-Laura
+36,Rue Gustave Flaubert,CMP Lanteri-Laura
+36,Place Gustave Rivet,CMP Lanteri-Laura
+36,Rue Guy Allard,CMP Lucien Bonnafé
+36,Rue Guy de Maupassant,CMP les Marronniers
+36,Rue Guy Môquet,CMP les Marronniers
+36,Rue Guy Pape,CMP St Eynard
+36,Rue Guynemer,CMP les Marronniers
+36,Chemin de Halage,CMP Lanteri-Laura
+36,Rue Hauquelin,CMP St Eynard
+37,Rue Haxo,CMP Lanteri-Laura
+37,Rue Hébert,CMP St Eynard
+37,Rue Hector Berlioz,CMP St Eynard
+37,Rue Henri Barbusse,CMP Lanteri-Laura
+37,Rue Henri Bergson,CMP les Marronniers
+37,Rue Henri Dagallier,CMP les Marronniers
+37,Rue Henri Debraye,CMP Lucien Bonnafé
+37,Rue Henri Ding,CMP St Eynard
+37,Rue Henri Duffourd,CMP Lucien Bonnafé
+37,Rue Henri Duhamel,CMP les Marronniers
+37,Rue Henri Dunant,CMP les Marronniers
+37,Allée Henri Frenay,CMP Lucien Bonnafé
+37,Henri Le Châtelier,CMP Lucien Bonnafé
+38,Rue Henri Moissan,CMP les Marronniers
+38,Rue Henri Poincaré,CMP Lanteri-Laura
+38,Rue Henri Tarze,CMP Lucien Bonnafé
+38,Rue Henriette Deloras,CMP les Marronniers
+38,Allée Henriette Gröll,CMP les Marronniers
+38,Rue Henry Duffourd,CMP Lanteri-Laura
+38,Rue Henry Duhamel,CMP les Marronniers
+38,Rue Henry Le Chatelier,CMP Lucien Bonnafé
+38,Place aux Herbes,CMP St Eynard
+38,Rue Hilaire de Chardonnet,CMP les Marronniers
+38,Rue Hippolyte Bouvier,CMP Lucien Bonnafé
+38,Rue Hippolyte Muller,CMP les Marronniers
+38,Rue Hippolyte Taine,CMP les Marronniers
+39,Jardin Hoche,CMP St Eynard
+39,Rue Hoche,CMP St Eynard
+39,Espace Honoré Bonnet,CMP Lanteri-Laura
+39,Rue Honoré de Balzac,CMP les Marronniers
+39,Rue de la Houille Blanche,CMP les Marronniers
+39,Place Hubert Dubedout,CMP St Eynard
+39,Rue Humbert II,CMP Lucien Bonnafé
+39,De l'Île de Sein,CMP Lucien Bonnafé
+39,De,CMP St Eynard
+39,Traverse de Iles,CMP Lucien Bonnafé
+39,Avenue d'Innsbruck,CMP Lanteri-Laura
+39,Rue Irvoy,CMP Lucien Bonnafé
+39,Rue de l'Isère,CMP Lucien Bonnafé
+40,Chemin d'Isly,CMP Lanteri-Laura
+40,Rue Jacquard,CMP les Marronniers
+40,Place Jacqueline Marval,CMP Lucien Bonnafé
+40,Rue Jacques Thibaud,CMP Lanteri-Laura
+40,Passage du Jardin de Ville,CMP St Eynard
+40,Allée du Jardin Hoche,CMP St Eynard
+40,Rue Jay,CMP St Eynard
+40,Place Jean Achard,CMP St Eynard
+40,Rue Jean Baptiste Pradel,CMP Lucien Bonnafé
+40,Rue Jean Bart,CMP Lanteri-Laura
+40,Rue Jean Bistesi,CMP St Eynard
+40,Rue Jean Bocq,CMP St Eynard
+40,Rue Jean Francois Hache,CMP St Eynard
+41,Rue Jean Giono,CMP les Marronniers
+41,Rue Jean Jacques Rousseau,CMP St Eynard
+41,"Cours Jean Jaurès du 46 et plus côté pair, 29 et plus côté impair",CMP Lucien Bonnafé
+41,Cours Jean Jaurès du 1 au 44 côté pair et du 1 au 27 côté impair,CMP St Eynard
+41,Rue Jean Macé,CMP Lucien Bonnafé
+41,Place Jean Moulin,CMP St Eynard
+41,Boulevard Jean Pain,CMP Lanteri-Laura
+41,Rue Jean Perrin,CMP les Marronniers
+41,Avenue Jean Perrot,CMP Lanteri-Laura
+41,Rue Jean Prevost,CMP Lucien Bonnafé
+41,Place Jean Racine,CMP Lanteri-Laura
+41,Rue Jean Vaujany,CMP les Marronniers
+41,Rue Jean Veyrat,CMP Lucien Bonnafé
+42,Rue Jean-Baptiste Pradel,CMP Lucien Bonnafé
+42,Rue Jean-François Hache,CMP St Eynard
+42,Rue Jean-Jacques Rousseau,CMP St Eynard
+42,Avenue Jeanne d'Arc,CMP Lanteri-Laura
+42,Chemin Jésus,CMP Lucien Bonnafé
+42,Avenue des Jeux Olympiques,CMP Lanteri-Laura
+42,Rue John Kennedy,CMP les Marronniers
+42,Quai Jongkind,CMP St Eynard
+42,Rue Joseph Bouchayer,CMP les Marronniers
+42,Chemin Joseph Brun,CMP Lanteri-Laura
+42,Rue Joseph Chanrion,CMP Lanteri-Laura
+42,Rue Joseph Fourier,CMP St Eynard
+42,Ruee Joseph François Girot,CMP St Eynard
+43,Rue Joseph Lyonnaz,CMP Lanteri-Laura
+43,Rue Joseph Rey,CMP Lucien Bonnafé
+43,Place Joseph Riboud,CMP Lanteri-Laura
+43,Boulevard Joseph Vallier (numéros pairs),CMP Lucien Bonnafé
+43,Boulevard Joseph Vallier ((numéros impairs),CMP les Marronniers
+43,Rue Joseph-François Girot,CMP St Eynard
+43,Rue Joya,CMP Lucien Bonnafé
+43,Rue Jules Ferry,CMP Lanteri-Laura
+43,Rue Jules Flandrin,CMP Lanteri-Laura
+43,Rue Jules Horowitz,CMP Lanteri-Laura
+43,Rue Jules Lemaître,CMP Lanteri-Laura
+43,Avenue Jules Vallès,CMP Lanteri-Laura
+43,Rue Jules Violle,CMP St Eynard
+44,Allée des Justes,CMP Lanteri-Laura
+44,Rue de Kaunas,CMP Lanteri-Laura
+44,Rue Kléber,CMP Lucien Bonnafé
+44,Rue Kruger,CMP Lanteri-Laura
+44,Avenue La Bruyère du 1 à 65,CMP Lanteri-Laura
+44,Avenue La Bruyère 66 et plus,CMP les Marronniers
+44,Rue Lachmann,CMP St Eynard
+44,Rue Lafayette,CMP St Eynard
+44,Cours La Fontaine,CMP St Eynard
+44,Rue Lakanal,CMP Lucien Bonnafé
+44,Rue Lamartine,CMP St Eynard
+44,Place Laure Diebold,CMP les Marronniers
+44,Place Laurent Bonnevay,CMP Lanteri-Laura
+45,Rue Laurenzaccio,CMP les Marronniers
+45,Place de Lavalette,CMP St Eynard
+45,Rue Lavoisier,CMP Lanteri-Laura
+45,Rue Lazare Carnot,CMP Lucien Bonnafé
+45,Rue Le Brix,CMP les Marronniers
+45,Rue Le Nôtre,CMP Lanteri-Laura
+45,Rue Léa Blain,CMP les Marronniers
+45,Rue Leconte de Lisle,CMP les Marronniers
+45,Rue Léo Lagrange,CMP les Marronniers
+45,Avenue Léon Blum,CMP les Marronniers
+45,Rue Léon Bourjade,CMP les Marronniers
+45,Rue Léon Drivier,CMP les Marronniers
+45,Rue Léon Jouhaux,CMP Lanteri-Laura
+46,Rue Léon Sestier,CMP Lucien Bonnafé
+46,Allée Léopold Sédar Senghor,CMP les Marronniers
+46,Rue Leroy,CMP Lanteri-Laura
+46,Rue Lesdiguières,CMP St Eynard
+46,Place Lessia Oukraïnka,CMP Lanteri-Laura
+46,Cours de la Libération et du Général de Gaulle,CMP les Marronniers
+46,Rue de la Liberté,CMP St Eynard
+46,Rue Lieutenant Chabal,CMP les Marronniers
+46,Rue Lieutenant Chanaron,CMP Lucien Bonnafé
+46,Rue Lieutenant Colonel Trocard,CMP Lucien Bonnafé
+46,Rue Lieutenant de Quinsonas,CMP Lucien Bonnafé
+46,Rue Lindbergh,CMP Lucien Bonnafé
+46,Rue Linné,CMP St Eynard
+47,Place Lionel Terray,CMP Lanteri-Laura
+47,Rue de Lionne,CMP St Eynard
+47,Impasse Des Lits Militaires,CMP St Eynard
+47,Avenue Littré,CMP Lanteri-Laura
+47,Rue de Londres,CMP Lucien Bonnafé
+47,Rue Lorenzaccio,CMP les Marronniers
+47,Rue de Lorraine,CMP St Eynard
+47,Rue Louis Aragon,CMP les Marronniers
+47,Rue Louis et Auguste Lumière,CMP Lanteri-Laura
+47,Rue Louis Jacquemet,CMP Lanteri-Laura
+47,Place Louis Jouvet,CMP Lanteri-Laura
+47,Rue Louis Lachenal,CMP les Marronniers
+47,Rue Louis Le Cardonnel,CMP les Marronniers
+48,Parvis Louis Néel,CMP Lucien Bonnafé
+48,Impasse Louis Vallier,CMP Lucien Bonnafé
+48,Rue Louis Vidal,CMP Lanteri-Laura
+48,Square Louise Colet,CMP les Marronniers
+48,Rue Louise Collomb,CMP Lucien Bonnafé
+48,Rue Louise Drevet,CMP Lucien Bonnafé
+48,Rue Louise Michel,CMP les Marronniers
+48,Rue Louise Sagnier,CMP les Marronniers
+48,Rue Louis-Joseph Jay,CMP St Eynard
+48,Impasse Louvois,CMP les Marronniers
+48,Rue Louvois,CMP les Marronniers
+48,Rue Lucien Andrieux,CMP les Marronniers
+48,Passage du Lycée,CMP St Eynard
+49,Ancienne route de Lyon,CMP St Eynard
+49,Allée du Lys Rouge,CMP les Marronniers
+49,Rue Mably,CMP St Eynard
+49,Chemin de la Madeleine,CMP Lanteri-Laura
+49,Allée Madeleine (Noor Inayat Khan),CMP Lanteri-Laura
+49,Parvis Madeleine Pauliac - Escadron Bleu,CMP Lucien Bonnafé
+49,Espace de Madrid,CMP Lucien Bonnafé
+49,Avenue Marcel Cachiin,CMP Lanteri-Laura
+49,Rue de la Magnanerie,CMP St Eynard
+49,Rue Malakoff,CMP Lanteri-Laura
+49,Avenue Malherbe,CMP les Marronniers
+49,Rue Mallifaud,CMP Lanteri-Laura
+49,Rue du Manège,CMP St Eynard
+50,Rue Mansart,CMP Lanteri-Laura
+50,Rue des Maquis de l'Oisans,CMP les Marronniers
+50,Chemin du Marais,CMP Lanteri-Laura
+50,Rue Marbeuf,CMP les Marronniers
+50,Rue Marceau,CMP Lucien Bonnafé
+50,Chemin Marceau,CMP Lanteri-Laura
+50,Rue Marcel Benoit,CMP St Eynard
+50,Rue Marcel Bourette,CMP Lanteri-Laura
+50,Rue Marcel Deprez,CMP St Eynard
+50,Rue Marcel Peretto,CMP Lanteri-Laura
+50,Rue Marcel Porte,CMP Lanteri-Laura
+50,Cour Marcel Reymond,CMP St Eynard
+50,Avenue Marcelin Berthelot,CMP Lanteri-Laura
+51,Rue Marceline Desbordes-Valmore,CMP Lanteri-Laura
+51,Rue Marcelle Boninn,CMP Lanteri-Laura
+51,Place Marcelle Henry,CMP Lanteri-Laura
+51,Passage du Marché,CMP Lanteri-Laura
+51,Place du Marché,CMP Lucien Bonnafé
+51,Rue Maréchal Dode,CMP St Eynard
+51,Boulevard Maréchal Foch côté impair 1 à 25,CMP Lanteri-Laura
+51,Boulevard Maréchal Foch côté impair à partir du 26,CMP les Marronniers
+51,Boulevard Maréchal Foch coté pair,CMP Lucien Bonnafé
+51,Boulevard Maréchal Joffre,CMP Lanteri-Laura
+51,Boulevard Maréchal Joffre,CMP St Eynard
+51,Boulevard Maréchal Leclerc,CMP St Eynard
+51,Boulevard Maréchal Lyautey,CMP St Eynard
+52,Avenue Maréchal Randon,CMP St Eynard
+52,Rue Marguerite Gonnet,CMP Lucien Bonnafé
+52,Chemin de Marianne,CMP les Marronniers
+52,Rue Marie Chamoux,CMP Lanteri-Laura
+52,Place Marie Hackin,CMP Lucien Bonnafé
+52,Place Marie Marvingt,CMP les Marronniers
+52,Chemin Marie Paradis,CMP les Marronniers
+52,Avenue Marie Reynoard du 1 à 16 Jusqu'au 16 et le 19,CMP les Marronniers
+52,Avenue Marie Reynoard du Marie Reynoard du 17 et plus (sauf le 19),CMP Lanteri-Laura
+52,Allée Marielle Franco,CMP les Marronniers
+52,Rue Marius Blanchet,CMP Lanteri-Laura
+52,Rue Marius Gontard,CMP St Eynard
+52,Pont Marius Gontard,CMP St Eynard
+53,Rue Marius Riollet,CMP Lanteri-Laura
+53,Rue Marquian,CMP les Marronniers
+53,Chemin des Marronniers,CMP les Marronniers
+53,Rue Martin Luther King,CMP les Marronniers
+53,Avenue des Martyrs,CMP Lanteri-Laura
+53,Rue Marx Dormoy,CMP Lucien Bonnafé
+53,Rue Massena,CMP St Eynard
+53,Rue Massenet,CMP les Marronniers
+53,Rue Maurice Barrès,CMP Lanteri-Laura
+53,Rue Maurice Dodero,CMP Lanteri-Laura
+53,Rue Maurice Gignoux,CMP St Eynard
+53,Place Maurice Novarina,CMP les Marronniers
+53,Rue Mayen,CMP Lucien Bonnafé
+54,Rue de la Mégisserie,CMP Lucien Bonnafé
+54,Rue Mélinée et Missak Manouchian,CMP Lanteri-Laura
+54,Chemin Meney,CMP les Marronniers
+54,Rue Menon,CMP St Eynard
+54,Rue de Mens,CMP Lanteri-Laura
+54,Place de Metz,CMP St Eynard
+54,Stade Michel Stijovic,CMP Lanteri-Laura
+54,Rue Michelet,CMP Lucien Bonnafé
+54,Cour du Mikado,CMP St Eynard
+54,Rue Millet,CMP St Eynard
+54,Rue des Minimes,CMP St Eynard
+54,Rue Mirabeau,CMP Lucien Bonnafé
+54,Rue de Miribel,CMP St Eynard
+55,Avenue de la Mogne,CMP Lanteri-Laura
+55,Rue Moidieu,CMP St Eynard
+55,Rue Molière,CMP St Eynard
+55,Cour des Mômes,CMP St Eynard
+55,Rue Monge,CMP Lanteri-Laura
+55,Rue Monique Rolland,CMP Lanteri-Laura
+55,Rue du Mont Aiguille,CMP les Marronniers
+55,Rue du Mont Froid,CMP Lanteri-Laura
+55,Rue des Montagnes Russes,CMP Lucien Bonnafé
+55,Rue Montaigne,CMP Lanteri-Laura
+55,Rue Montesquieu,CMP Lanteri-Laura
+55,Rue Montorge,CMP St Eynard
+55,Chemin Montrigaud,CMP Lucien Bonnafé
+56,Rue de Mortillet,CMP St Eynard
+56,Place des Mosaïques,CMP les Marronniers
+56,Rue de la Moselle,CMP Lanteri-Laura
+56,Rue du Moulin de Canel,CMP Lucien Bonnafé
+56,Quai Mounier,CMP St Eynard
+56,Rue Moyrand,CMP Lanteri-Laura
+56,Rue Moyrand,CMP Lanteri-Laura
+56,Rue Mozart,CMP Lucien Bonnafé
+56,Rue de la Mure,CMP Lucien Bonnafé
+56,Allée du Nanomètre,CMP Lanteri-Laura
+56,Rue de Nantes,CMP Lanteri-Laura
+56,Rue de Narvik,CMP St Eynard
+56,Place Nelson Mandela,CMP Lucien Bonnafé
+57,Rue Nestor Cornier,CMP Lanteri-Laura
+57,Rue de la Néva,CMP Lanteri-Laura
+57,Rue de New York,CMP Lucien Bonnafé
+57,Place Nibia Sabalsagaray Curutchet,CMP Lanteri-Laura
+57,Rue Nicolas Boileau,CMP Lanteri-Laura
+57,Rue Nicolas Chorier,CMP Lucien Bonnafé
+57,Rue Nicolet,CMP Lanteri-Laura
+57,Rue Ninon Vallin,CMP Lanteri-Laura
+57,Place Notre Dame,CMP St Eynard
+57,Rue de la Nursery,CMP Lucien Bonnafé
+57,Rue de l'Obiou,CMP les Marronniers
+57,Chemin des Oliviers,CMP Lanteri-Laura
+57,Montée de l'Orme,CMP St Eynard
+58,Pont d'Oxford,CMP Lucien Bonnafé
+58,Rue de la Paix,CMP St Eynard
+58,Rue du Palais,CMP St Eynard
+58,Passage du Palais de Justice,CMP St Eynard
+58,Rue de Palanka,CMP St Eynard
+58,Rue Papet,CMP Lucien Bonnafé
+58,Allée du Parc Georges Pompidou,CMP les Marronniers
+58,Rue de Paris,CMP Lucien Bonnafé
+58,Rue Parmentier,CMP Lucien Bonnafé
+58,Rue Pascal,CMP Lanteri-Laura
+58,Place Pasteur,CMP Lanteri-Laura
+58,Rue Paul Bert,CMP St Eynard
+58,Rue Paul Billat,CMP Lucien Bonnafé
+59,Rue Paul Bourget,CMP Lanteri-Laura
+59,Rue Paul Claudel,CMP les Marronniers
+59,Avenue Paul Cocat,CMP Lanteri-Laura
+59,Rue Paul Dijon,CMP St Eynard
+59,Rue Paul Doumer,CMP Lanteri-Laura
+59,Rue Paul et Germaine Veyret,CMP les Marronniers
+59,Allée Paul Helbronner,CMP Lanteri-Laura
+59,Place Paul Huillier,CMP Lanteri-Laura
+59,Rue Paul Janet,CMP Lanteri-Laura
+59,Rue Paul Janet,CMP Lanteri-Laura
+59,Quai Paul Louis Merlin,CMP Lanteri-Laura
+59,Place Paul Mistral,CMP Lanteri-Laura
+59,Rue Paul Painlevé,CMP les Marronniers
+60,Rue Paul Strauss,CMP les Marronniers
+60,Rue Paul Valéry,CMP Lanteri-Laura
+60,Place Paul Vallier (Paul Gariboldy),CMP St Eynard
+60,Avenue Paul Verlaine,CMP les Marronniers
+60,Rue Pauline Léon,CMP Lucien Bonnafé
+60,Rue Pégoud,CMP Lanteri-Laura
+60,Allée de la Pelouse,CMP Lanteri-Laura
+60,Rue Père Marion,CMP St Eynard
+60,Quai Perrière,CMP St Eynard
+60,Chemin du Petit Nice,CMP les Marronniers
+60,Rue des Peupliers,CMP les Marronniers
+60,Rue du Phalanstère,CMP Lucien Bonnafé
+60,Place de Philippeville,CMP St Eynard
+61,Rue Philis de la Charce,CMP St Eynard
+61,Allée de Picardie,CMP Lanteri-Laura
+61,Rue Pierre Arthaud,CMP Lucien Bonnafé
+61,Rue Pierre Bonnard,CMP Lanteri-Laura
+61,Rue Pierre Curie,CMP Lanteri-Laura
+61,Rue Pierre de Coubertin,CMP les Marronniers
+61,Rue Pierre Duclot,CMP St Eynard
+61,Rue Pierre Dupont,CMP Lucien Bonnafé
+61,Rue Pierre et Marie Curie,CMP Lanteri-Laura
+61,Esplanade Pierre Fugain,CMP St Eynard
+61,Place Pierre Gaspard,CMP Lanteri-Laura
+61,Place Pierre Lory,CMP Lanteri-Laura
+61,Rue Pierre Loti,CMP Lanteri-Laura
+62,Allée Pierre Ruibet,CMP Lucien Bonnafé
+62,Rue Pierre Sémard,CMP Lucien Bonnafé
+62,Rue Pierre Termier,CMP les Marronniers
+62,Chemin Pinal,CMP Lucien Bonnafé
+62,Rue des Pins,CMP Lanteri-Laura
+62,Chemin de la Piscine,CMP Lanteri-Laura
+62,Jardins des Plantes,CMP St Eynard
+62,Rue des Poilus,CMP St Eynard
+62,Rue Ponsard,CMP Lanteri-Laura
+62,Rue du Pont Carpin,CMP Lanteri-Laura
+62,Rue du Pont Saint Jaime,CMP St Eynard
+62,Pont de Porte de France,CMP St Eynard
+62,Rue de la Poste,CMP St Eynard
+63,Chemin de la Poterne,CMP Lanteri-Laura
+63,Placette Prémol,CMP Lanteri-Laura
+63,Rue Président Carnot,CMP St Eynard
+63,Allée des Présidents de la République,CMP Lanteri-Laura
+63,Rue Prosper Merimée,CMP Lanteri-Laura
+63,Chemin de la Rampe,CMP Lanteri-Laura
+63,Rue Raoul Blanchard,CMP St Eynard
+63,Rue Raspail,CMP Lucien Bonnafé
+63,Rue Ravier Piquet,CMP St Eynard
+63,Rue Raymond Bank,CMP Lucien Bonnafé
+63,Stade Raymond Espagnac,CMP Lanteri-Laura
+63,Place Raymond Perinetti,CMP St Eynard
+63,Rue Raymond Pitet,CMP les Marronniers
+64,Passage du Rempart,CMP St Eynard
+64,Rue Renauldon,CMP St Eynard
+64,Rue René Cassin,CMP Lanteri-Laura
+64,Rue René Descartes,CMP Lanteri-Laura
+64,Rue René Fernandat,CMP Lanteri-Laura
+64,Place René Frappat,CMP les Marronniers
+64,Rue René Lesage,CMP les Marronniers
+64,Rue René Maus,CMP Lucien Bonnafé
+64,Rue René Thomas,CMP Lucien Bonnafé
+64,Rue René Vulliez,CMP les Marronniers
+64,Rue du Repos,CMP Lanteri-Laura
+64,Passage de la République,CMP St Eynard
+64,Place de la Résistance,CMP Lucien Bonnafé
+65,Rue Revol,CMP Lucien Bonnafé
+65,Chemin du Rhin,CMP Lanteri-Laura
+65,Avenue Rhin et Danube,CMP les Marronniers
+65,Route RN 481,CMP St Eynard
+65,Rue Robert Dubarle,CMP Lucien Bonnafé
+65,Place Robert Schuman,CMP Lucien Bonnafé
+65,Chemin Robespierre,CMP Lanteri-Laura
+65,Avenue Rochambeau,CMP les Marronniers
+65,Chemin de la Rochette,CMP St Eynard
+65,Rue Roger François,CMP les Marronniers
+65,Rue Roger Guigue,CMP Lanteri-Laura
+65,Rue Roger Josserand,CMP Lucien Bonnafé
+65,Rue Roger Louis Lachat,CMP Lanteri-Laura
+66,Rue Roger Ronserail,CMP les Marronniers
+66,Boulevard Roger Salengro,CMP les Marronniers
+66,Rue Roland Garros,CMP Lanteri-Laura
+66,Allée des Romantiques,CMP les Marronniers
+66,Chemin de Ronde,CMP St Eynard
+66,Avenue Ronsard,CMP les Marronniers
+66,Allée Rosa Parks,CMP les Marronniers
+66,Rue Rose Garret,CMP Lucien Bonnafé
+66,Allée Rose Valland,CMP Lucien Bonnafé
+66,Impasse Rulfo,CMP les Marronniers
+66,Du Pont du Sablon,CMP St Eynard
+66,Place du Saint Eynard,CMP St Eynard
+66,Place Saint Bruno,CMP Lucien Bonnafé
+67,Rue Saint Exupéry,CMP les Marronniers
+67,Rue Saint Ferjus,CMP St Eynard
+67,Rue Saint François,CMP St Eynard
+67,Rue Saint Hugues,CMP St Eynard
+67,Rue Saint François de Sales,CMP Lanteri-Laura
+67,Rue Saint Jacques,CMP St Eynard
+67,Chemin Saint Jean,CMP St Eynard
+67,Rue Saint Joseph,CMP St Eynard
+67,Place Saint Laurent,CMP St Eynard
+67,Rue Saint Nicolas,CMP St Eynard
+67,Avenue Saint Roch,CMP St Eynard
+67,Place Saint-André,CMP St Eynard
+67,Passage Sainte Claire,CMP St Eynard
+68,Rue Sainte Ursule,CMP St Eynard
+68,Avenue Salvador Allende,CMP Lanteri-Laura
+68,Rue Sappey,CMP St Eynard
+68,Place des Saules,CMP Lanteri-Laura
+68,Rue de Sault,CMP St Eynard
+68,Rue de la Scierie,CMP Lucien Bonnafé
+68,Rue Sergent Bobillot,CMP Lucien Bonnafé
+68,Rue Servan,CMP St Eynard
+68,Rue de Sevan,CMP Lanteri-Laura
+68,Place de Sfax,CMP Lucien Bonnafé
+68,Rue Sidi-Brahim,CMP les Marronniers
+68,Rue Sidonie Jacolin,CMP Lanteri-Laura
+68,Impasse Simard,CMP Lanteri-Laura
+69,Rue Simon Nora,CMP Lucien Bonnafé
+69,Place Simone Michel-Lévy,CMP les Marronniers
+69,Parvis Soeur Emmanuelle,CMP St Eynard
+69,Rue de la Solidarité,CMP les Marronniers
+69,Rue du Souvenir,CMP St Eynard
+69,Rue de Stalingrad du 1 au 69,CMP Lanteri-Laura
+69,Rue de Stalingrad 70 et plus,CMP les Marronniers
+69,Rue de la Station Ponsard,CMP Lanteri-Laura
+69,Rue Stendhal,CMP Lanteri-Laura
+69,Quai Stéphane Jay,CMP St Eynard
+69,Rue Stéphane Mallarmé,CMP les Marronniers
+69,Rue de Strasbourg,CMP St Eynard
+69,Passage Sud - Route de Lyon,CMP St Eynard
+70,Avenue de Suède,CMP Lucien Bonnafé
+70,Rue Sully,CMP Lucien Bonnafé
+70,Rue Suzanne Buisson,CMP Lanteri-Laura
+70,Rue Suzanne Ferrandini,CMP Lucien Bonnafé
+70,Allée Suzanne Lenglen,CMP Lanteri-Laura
+70,Impasse Suzanne Roussi-Césaire,CMP les Marronniers
+70,Allée de la Sylphide,CMP les Marronniers
+70,Échangeur du Synchrotron,CMP Lucien Bonnafé
+70,Rue Tarillon,CMP St Eynard
+70,Avenue Teisseire,CMP Lanteri-Laura
+70,Place du Temple,CMP St Eynard
+70,Chemin Thiers,CMP Lanteri-Laura
+70,Chemin des Tilleuls,CMP Lanteri-Laura
+71,Place Tiznit,CMP Lucien Bonnafé
+71,Rue des Tournelles,CMP Lucien Bonnafé
+71,Rue Tourville,CMP Lanteri-Laura
+71,Chemin du Tramway,CMP Lanteri-Laura
+71,Rue Treboutte,CMP Lucien Bonnafé
+71,Chemin Tremblay,CMP les Marronniers
+71,Rue des Trembles,CMP les Marronniers
+71,Rue Très-Cloîtres,CMP St Eynard
+71,Rue du Trident,CMP Lanteri-Laura
+71,Rue du Trocadéro,CMP Lucien Bonnafé
+71,Rue des Trois Épis,CMP Lanteri-Laura
+71,Chemin des Trois Maisons,CMP Lucien Bonnafé
+71,Rue des Trois Quartiers,CMP Lanteri-Laura
+72,Rue de Turennne,CMP Lucien Bonnafé
+72,Rue Turgot,CMP Lanteri-Laura
+72,Rue du Valbonnais,CMP St Eynard
+72,Place Valentin Hauy,CMP St Eynard
+72,Avenue de Valmy,CMP Lanteri-Laura
+72,Rue de Vassieux en Vercors,CMP Lucien Bonnafé
+72,Rue Vauban,CMP St Eynard
+72,Place Vaucanson,CMP St Eynard
+72,Rue Vendre,CMP St Eynard
+72,Place Vercingétorix,CMP Lanteri-Laura
+72,Rue du Vercors,CMP Lucien Bonnafé
+72,Pont du Vercors,CMP Lucien Bonnafé
+72,Allée du Verderet,CMP Lanteri-Laura
+73,Place de Verdun,CMP St Eynard
+73,Rue Vergniaud,CMP Lucien Bonnafé
+73,Coulée Verte,CMP Lucien Bonnafé
+73,Rue Vicat,CMP St Eynard
+73,Place Victor Hugo,CMP St Eynard
+73,Rue Victor Lastella,CMP Lucien Bonnafé
+73,Chemin Vieux dit Perrin,CMP Lanteri-Laura
+73,Rue du Vieux Temple,CMP St Eynard
+73,Rue du Village,CMP les Marronniers
+73,Rue du Villard de Lans,CMP Lucien Bonnafé
+73,Chemin Villebois,CMP Lanteri-Laura
+73,Rue des Violettes,CMP les Marronniers
+73,Avenue de Vizille,CMP Lucien Bonnafé
+74,Rue Volta,CMP Lucien Bonnafé
+74,Rue Voltaire,CMP St Eynard
+74,Chemin Vulcain,CMP Lucien Bonnafé
+74,Rue Waldeck Rousseau,CMP Lucien Bonnafé
+74,Avenue Washington,CMP Lanteri-Laura
+74,Rue Wilfrid et Conrad Kilian,CMP les Marronniers
+74,Rue Winston Churchill,CMP Lucien Bonnafé
+74,Place Xavier Jouvin,CMP St Eynard
+74,Rue Yves Farge,CMP les Marronniers

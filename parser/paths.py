@@ -93,6 +93,10 @@ DIJON_STREETS_FILE : Path
     Versioned table of the streets of Dijon with the adult and child CMPs
     whose pages on the PTSM 21 site list them (written by
     fetch_dijon_streets.py, read by street_tables.py).
+GRENOBLE_STREETS_FILE : Path
+    Versioned table of the streets of Grenoble with their adult CMP in the
+    CH Alpes-Isère list (written by fetch_grenoble_streets.py, read by
+    street_tables.py).
 ARCHIVE_LOG_FILE : Path
     Git-ignored markdown log of the web pages of pdf_sources.py still waiting
     for their Wayback capture (written by `build_data.py archive`, see
@@ -135,6 +139,7 @@ REIMS_STREETS_FILE = ROOT / "data" / "streets-reims.csv"
 NANCY_STREETS_FILE = ROOT / "data" / "streets-nancy.csv"
 DIJON_STREETS_FILE = ROOT / "data" / "streets-dijon.csv"
 ROUEN_STREETS_FILE = ROOT / "data" / "streets-rouen.csv"
+GRENOBLE_STREETS_FILE = ROOT / "data" / "streets-grenoble.csv"
 ARCHIVE_LOG_FILE = ROOT / "pending-archive.local.md"
 WEB_DIR = ROOT / "web"
 CHANGELOG_DIR = ROOT / "docs" / "changelog"

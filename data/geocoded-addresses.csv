@@ -976,6 +976,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"1 place Gambetta, 38210 Tullins",45.29903,5.48265,0.95,housenumber,Place Gambetta,38210,Tullins,,38517
 38,"1 place des Allobroges, 38200 Vienne",45.52076,4.87070,0.96,housenumber,Place des Allobroges,38200,Vienne,,38544
 38,"1 rue Charles Berty, 38380 Saint Laurent du Pont",45.38811,5.72990,0.96,housenumber,rue Charles Berty,38380,Saint-Laurent-du-Pont,,38412
+38,"1 rue Dubois Fontanelle, 38100 Grenoble",45.17165,5.74094,0.97,housenumber,Rue Dubois Fontanelle,38100,Grenoble,,38185
 38,"1 ter rue de la République, 38550 Le Péage-de-Roussillon",45.37628,4.79805,0.92,housenumber,Rue de la République,38550,Le Péage-de-Roussillon,,38298
 38,"1 ter rue de la République, 38550 Péage-de-Roussillon",45.37628,4.79805,0.87,housenumber,Rue de la République,38550,Le Péage-de-Roussillon,,38298
 38,"1 ter, rue de la Republique, 38550 Le Péage-de-Roussillon",45.37628,4.79805,0.92,housenumber,Rue de la République,38550,Le Péage-de-Roussillon,,38298
@@ -1018,6 +1019,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"35 Boulevard Gambetta, 38110 La Tour-du-Pin",45.56569,5.44632,0.96,housenumber,Boulevard Gambetta,38110,La Tour-du-Pin,,38509
 38,"35 rue Sermorens, 38200 Voiron",45.36904,5.58830,0.85,housenumber,Rue Sermorens,38500,Voiron,,38563
 38,"35, boulevard Gambetta, 38110 La Tour-du-Pin",45.56569,5.44632,0.96,housenumber,Boulevard Gambetta,38110,La Tour-du-Pin,,38509
+38,"37 rue de Turenne, 38000 Grenoble",45.18337,5.71962,0.98,housenumber,Rue de Turenne,38000,Grenoble,,38185
 38,"37, rue Montgolfier, 38090 Villefontaine",45.61756,5.14227,0.96,housenumber,Rue Montgolfier,38090,Villefontaine,,38553
 38,38220 Vizille,45.07142,5.77187,0.94,municipality,,38220,Vizille,,38562
 38,38330 Saint-Ismier,45.24941,5.83455,0.94,municipality,,38330,Saint-Ismier,,38397
@@ -1033,6 +1035,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"55, rue de Cartale, Bp 101, 38170 Seyssinet-Pariset",45.16890,5.68730,0.96,housenumber,Rue de Cartale,38170,Seyssinet-Pariset,,38485
 38,"58 boulevard Becquart Castelbon, 38500 Voiron",45.36257,5.59057,0.70,housenumber,Cours Becquart Castelbon,38500,Voiron,,38563
 38,"7 allée Charles Baudelaire, 38120 Fontanil Cornillon",45.25520,5.66190,0.95,housenumber,Allée Charles Baudelaire,38120,Fontanil-Cornillon,,38170
+38,"7 rue des Colibris, 38100 Grenoble",45.16709,5.73006,0.97,housenumber,Rue des Colibris,38100,Grenoble,,38185
 38,"7, allée Charles Baudelaire, 38120 Fontanil-Cornillon",45.25520,5.66190,0.95,housenumber,Allée Charles Baudelaire,38120,Fontanil-Cornillon,,38170
 38,"70 rue Henry Gérard, 38260 La Côte-Saint-André",45.38745,5.25816,0.95,housenumber,Rue Henry Gerard,38260,La Côte-Saint-André,,38130
 38,"70, allée de la Batie, 38330 Saint-Ismier",45.23882,5.84991,0.96,housenumber,Allée de la Batie,38330,Saint-Ismier,,38397

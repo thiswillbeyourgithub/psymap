@@ -33,6 +33,12 @@ sector and adult sector number::
 
     2,Beauvoisine (rue) 1 à 67 et 2 à 68,I03,5
 
+Grenoble (CH Alpes-Isère, parser/fetch_grenoble_streets.py):
+data/streets-grenoble.csv, ``page,voie,cmp``, a street of the 2025 PDF list
+with its adult CMP::
+
+    3,Rue du 8 Mai 1945,CMP Lanteri-Laura
+
 The tools give the CMP, not the sector: "cmps" of STREET_SOURCES maps each
 CMP to the sector its own page names (sources "chu-tours-cmp-cpu", ...,
 "sante-fr-cmp-adulte-toulouse-31g01", ...). A table without a child CMP
@@ -51,7 +57,7 @@ from pathlib import Path
 from loguru import logger
 
 from communes import parse_qualifier
-from paths import DIJON_STREETS_FILE, LEMANS_STREETS_FILE, LILLE_STREETS_FILE, MULHOUSE_STREETS_FILE, NANCY_STREETS_FILE, ORLEANS_STREETS_FILE, REIMS_STREETS_FILE, ROUBAIX_STREETS_FILE, ROUEN_STREETS_FILE, TARBES_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
+from paths import DIJON_STREETS_FILE, GRENOBLE_STREETS_FILE, LEMANS_STREETS_FILE, LILLE_STREETS_FILE, MULHOUSE_STREETS_FILE, NANCY_STREETS_FILE, ORLEANS_STREETS_FILE, REIMS_STREETS_FILE, ROUBAIX_STREETS_FILE, ROUEN_STREETS_FILE, TARBES_STREETS_FILE, TOULOUSE_STREETS_FILE, TOURS_STREETS_FILE
 
 # Street type words of the Tours options, lower case, with their spelling in
 # the labels ("Bd" and "boulevard" both give "boulevard").
@@ -76,6 +82,9 @@ TYPES = {
     "pass": "passage", "r": "rue", "all": "allée", "av": "avenue", "cloître": "cloître", "clos": "clos",
     # Those of the Tarbes list.
     "ch.": "chemin", "chem.": "chemin", "q.": "quai", "résid.": "résidence",
+    # Those of the Grenoble list.
+    "stade": "stade", "montée": "montée", "traverse": "traverse", "placette": "placette", "voie": "voie",
+    "échangeur": "échangeur", "jardins": "jardins",
 }
 
 # Street type abbreviations of the Toulouse segments (those of the FANTOIR
@@ -448,19 +457,25 @@ def reims_label(raw: str) -> tuple[str, str]:
     return label, " - ".join(parts)
 
 
-def reims_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, int]]:
+def unique_rows(label: Callable[[str], list[tuple[str, str]]], adult: str) -> Callable[[list[dict[str, str]]], list[tuple[str, str, str, str, int]]]:
     """
-    The rows of data/streets-reims.csv as (label, qualifier, adult sector, "", PDF page).
+    The "rows" of a PDF list with columns page, voie and `adult` (the adult
+    sector or CMP of the street), as (label, qualifier, adult, "", page), a
+    row per label of `label(voie)`.
 
-    The list repeats some streets ("André Gide (rue)" twice, "Gerbert
-    impair(1-7)" and "impair(1 7)"): a repeated label, qualifier and sector
-    is kept once.
+    The lists repeat some streets (Reims: "André Gide (rue)" twice, "Gerbert
+    impair(1-7)" and "impair(1 7)"): a repeated label, qualifier and adult
+    is kept once, at its first page.
     """
-    out = {}
-    for r in rows:
-        label, qualifier = reims_label(r["voie"])
-        out.setdefault((label, qualifier, r["secteur"]), (label, qualifier, r["secteur"], "", int(r["page"])))
-    return list(out.values())
+
+    def rows_of(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, int]]:
+        out = {}
+        for r in rows:
+            for lab, q in label(r["voie"]):
+                out.setdefault((lab, q, r[adult]), (lab, q, r[adult], "", int(r["page"])))
+        return list(out.values())
+
+    return rows_of
 
 
 
@@ -615,11 +630,23 @@ def nancy_label(raw: str) -> tuple[str, str]:
     """
     name, _, numbers = " ".join(raw.split()).partition(" - ")
     qualifier = mulhouse_qualifier(re.sub(r"\bdu\b", "", numbers)) if numbers else ""
+    return type_last(name) or name, qualifier
+
+
+def type_last(name: str) -> str | None:
+    """
+    The label of a street reading "Type article name", the type put last
+    without the article like the Psycom indexes; None if no type word starts
+    it or nothing follows the type.
+
+    >>> type_last("Rue de l'Abbé Didelot"), type_last("Grande Rue"), type_last("Place")
+    ('Abbé Didelot rue', None, None)
+    """
     kind, given = _kind(name)
     if not kind or not given:
-        return name, qualifier
+        return None
     given = ARTICLE_RE.sub("", given, count=1)
-    return f"{given[:1].upper()}{given[1:]} {kind}", qualifier
+    return f"{given[:1].upper()}{given[1:]} {kind}"
 
 
 # Le Mans streets misread by lemans_label as written.
@@ -801,6 +828,68 @@ def street_rows(label: Callable[[str], list[tuple[str, str]]], page: Callable[[s
 def nancy_rows(rows: list[dict[str, str]]) -> list[tuple[str, str, str, str, str]]:
     """The rows of data/streets-nancy.csv as (label, qualifier, CMP page, "", CMP page)."""
     return [(*nancy_label(r["voie"]), r["cmp"], "", r["cmp"]) for r in rows]
+
+
+# Grenoble streets grenoble_label misreads as written: typos, a name in
+# capitals, and the house numbers it cannot rewrite, given after " N° ".
+GRENOBLE_FIXES = {
+    "Esplace Andry Farcy": "Esplanade Andry Farcy",
+    "Ruee Joseph François Girot": "Rue Joseph François Girot",
+    "Avenue ALBERT 1E DE BELGIQUE": "Avenue Albert 1er de Belgique",
+    "Avenue d'Alsace Lorraine du 37 et plus côté impair ; 28 et plus côté pair": "Avenue d'Alsace Lorraine N° impairs 37 à fin pairs 28 à fin",
+    "Avenue d'Alsace Lorraine du 1 au 35 côté impair ; du 1 au 26 côté pair": "Avenue d'Alsace Lorraine N° impairs 1 à 35 pairs 2 à 26",
+    "Cours Jean Jaurès du 46 et plus côté pair, 29 et plus côté impair": "Cours Jean Jaurès N° pairs 46 à fin impairs 29 à fin",
+    "Cours Jean Jaurès du 1 au 44 côté pair et du 1 au 27 côté impair": "Cours Jean Jaurès N° pairs 2 à 44 impairs 1 à 27",
+    "Boulevard Joseph Vallier (numéros pairs)": "Boulevard Joseph Vallier N° pairs",
+    "Boulevard Joseph Vallier ((numéros impairs)": "Boulevard Joseph Vallier N° impairs",
+    "Boulevard Maréchal Foch côté impair 1 à 25": "Boulevard Maréchal Foch N° impairs 1 à 25",
+    "Boulevard Maréchal Foch côté impair à partir du 26": "Boulevard Maréchal Foch N° impairs 26 à fin",
+    "Boulevard Maréchal Foch coté pair": "Boulevard Maréchal Foch N° pairs",
+    "Avenue Marie Reynoard du 1 à 16 Jusqu'au 16 et le 19": "Avenue Marie Reynoard N° 1 à 16 19",
+    "Avenue Marie Reynoard du Marie Reynoard du 17 et plus (sauf le 19)": "Avenue Marie Reynoard N° 17 à 18 20 à fin",
+}
+# The house numbers ending the other Grenoble streets ("du 1 à 49", "66 et
+# plus", "à partir du 25"), rewritten for mulhouse_qualifier.
+GRENOBLE_NUMBERS = (
+    (re.compile(r" (?:du )?(\d+) (?:à|au) (\d+)$"), r" N° \1 à \2"),
+    (re.compile(r" (?:du |à partir du )(\d+)$| (?:du )?(\d+) et plus$"), r" N° \1\2 à fin"),
+)
+
+
+def grenoble_label(raw: str) -> list[tuple[str, str]]:
+    """
+    The (label, qualifier) of a street of the Grenoble list, in a list for
+    unique_rows.
+
+    The streets read "Type article name" like the Nancy ones (nancy_label),
+    then their house numbers when cut. A name in parenthesis is another name
+    of the street: it gives a second label. A street without type loses its
+    article ("Du Pont du Sablon"); the list cuts one short to "De", which
+    gives none.
+
+    >>> grenoble_label("Rue de l'Arlequin 1 à 90"), grenoble_label("Avenue La Bruyère 66 et plus")
+    ([('Arlequin rue', '1 > 90')], [('Bruyère avenue', '66 > Fin')])
+    >>> grenoble_label("Avenue Félix Viallet à partir du 25"), grenoble_label("Avenue Edmond Esmonin du 1 à 49")
+    ([('Félix Viallet avenue', '25 > Fin')], [('Edmond Esmonin avenue', '1 > 49')])
+    >>> grenoble_label("Avenue d'Alsace Lorraine du 37 et plus côté impair ; 28 et plus côté pair")
+    [('Alsace Lorraine avenue', 'Impairs 37 > Fin - Pairs 28 > Fin')]
+    >>> grenoble_label("Avenue Marie Reynoard du 1 à 16 Jusqu'au 16 et le 19")
+    [('Marie Reynoard avenue', '1 > 16 - 19 > 19')]
+    >>> grenoble_label("Rue du 8 Mai 1945"), grenoble_label("Du Pont du Sablon"), grenoble_label("De")
+    ([('8 Mai 1945 rue', '')], [('Pont du Sablon', '')], [])
+    >>> grenoble_label("Place Paul Vallier (Paul Gariboldy)")
+    [('Paul Vallier place', ''), ('Paul Gariboldy place', '')]
+    """
+    raw = GRENOBLE_FIXES.get(raw, raw)
+    for pattern, repl in GRENOBLE_NUMBERS:
+        raw = pattern.sub(repl, raw)
+    name, _, numbers = raw.partition(" N° ")
+    qualifier = mulhouse_qualifier(numbers) if numbers else ""
+    name, _, other = name.partition(" (")
+    kind, _ = _kind(name)
+    names = [name, f"{kind} {other.rstrip(')')}"] if other else [name]
+    labels = [type_last(n) or ARTICLE_RE.sub("", n, count=1) for n in names]
+    return [(label[:1].upper() + label[1:], qualifier) for label in labels if label]
 
 # Street tables, by source key (its key in the data file's "guides"). The
 # hash pins the CSV like the PDFs (build_data.check_pdf): a new download is
@@ -1008,7 +1097,7 @@ STREET_SOURCES: dict[str, dict] = {
         "sha256": "4516e99e2da17155d7395844ca9e0f57172c9e5643c7ba1154d030b63a8eb280",
         "file": REIMS_STREETS_FILE,
         "insee": "51454",
-        "rows": reims_rows,
+        "rows": unique_rows(lambda voie: [reims_label(voie)], "secteur"),
         "anap_child": True,
         # The list gives the sector codes themselves.
         "cmps": {c: c for c in ("51G04", "51G05", "51G06", "51G10")},
@@ -1050,6 +1139,28 @@ STREET_SOURCES: dict[str, dict] = {
         "rows": rouen_rows,
         # The list gives the adult sector numbers and the child sector codes.
         "cmps": {"3": "76G03", "5": "76G05", "9": "76G09", "I01": "76I01", "I02": "76I02", "I03": "76I03"},
+    },
+    "chai-grenoble-rues": {
+        "name": "liste des rues de Grenoble du CH Alpes-Isère (sectorisation du pôle adultes)",
+        "title": "CH Alpes-Isère",
+        # "VOIES DE GRENOBLE MAJ 18/12/25", put online in May 2026.
+        "edition": "décembre 2025",
+        "url": "https://ch-alpes-isere.fr/wp-content/uploads/2026/05/GRENOBLE-Sectorisation-Pole-Adultes-Janvier-2026-Plan-et-liste-des-rues-de-Grenoble.pdf",
+        # "{}" is the page of the PDF, stored as the row's page.
+        "link": "https://ch-alpes-isere.fr/wp-content/uploads/2026/05/GRENOBLE-Sectorisation-Pole-Adultes-Janvier-2026-Plan-et-liste-des-rues-de-Grenoble.pdf#page={}",
+        "at": "page {} de la liste",
+        "sha256": "25e00f03ae54f8ff626150d34c7cd81387401eda5a173f4566f0d009e3c9c6cf",
+        "file": GRENOBLE_STREETS_FILE,
+        "insee": "38185",
+        "rows": unique_rows(grenoble_label, "cmp"),
+        # The list has no child CMP: each adult sector takes the only child
+        # sector the ANAP map pairs with it in Grenoble (38G01 and 38G03:
+        # 38I01, 38G08: 38I02).
+        "anap_child": True,
+        # The sectors of the four CMPs in the RéHPsy directory (source
+        # "repsy-repertoire-isere-2020", pages 10 and 11). The ANAP map also
+        # gives 38G04 in Grenoble, a sector without CMP there.
+        "cmps": {"CMP St Eynard": "38G01", "CMP Lanteri-Laura": "38G03", "CMP les Marronniers": "38G08", "CMP Lucien Bonnafé": "38G08"},
     },
     "ptsm21-dijon-rues": {
         "name": "pages des CMP du site « Ma santé mentale en Côte-d'Or » du PTSM 21 (rues de Dijon)",

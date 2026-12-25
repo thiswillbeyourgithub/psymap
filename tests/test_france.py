@@ -556,3 +556,23 @@ def test_rouen_streets(data: dict, france: dict) -> None:
     assert ["Beauvoisine rue", "Impairs 1 > 67 - Pairs 2 > 68", [[1, 1, 67], [0, 2, 68]], "76G05", "76I03", 2] in labels
     assert {"Abbé Colas impasse", "Abbé Colas rue"} <= {s[0] for s in rows}
     assert all(isinstance(s[6], int) and s[3] is not None and "(" not in s[0] for s in rows)
+
+
+def test_grenoble_streets(data: dict, france: dict) -> None:
+    """Grenoble has the street list of the CH Alpes-Isère (2025) instead of
+    its 4 ANAP parts, each street with its adult CMP's sector and the only
+    child sector the ANAP map pairs with it, e.g. "Avenue d'Alsace Lorraine
+    du 37 et plus côté impair ; 28 et plus côté pair", page 6: CMP Lucien
+    Bonnafé, 38G08 and 38I02. A second name in parenthesis gives a second
+    row. Each row links its page of the PDF, and the sectors list the
+    Grenoble CMPs of their unit pages."""
+    merged = merge_data(data, france)
+    grenoble = next(c for c in merged["communes"] if c["insee"] == "38185")
+    assert grenoble["streets"] and grenoble["parts"] == [] and grenoble["g"] == "chai-grenoble-rues"
+    rows = [s for s in merged["streets"] if merged["communes"][s[1]] is grenoble]
+    assert {(s[4], s[5]) for s in rows} == {("38G01", "38I01"), ("38G03", "38I01"), ("38G08", "38I02")}
+    labels = [[s[0], *s[2:]] for s in rows]
+    assert ["Alsace Lorraine avenue", "Impairs 37 > Fin - Pairs 28 > Fin", [[1, 37, None], [0, 28, None]], "38G08", "38I02", 6] in labels
+    assert {"Paul Vallier place", "Paul Gariboldy place"} <= {s[0] for s in rows}
+    assert all(isinstance(s[6], int) and s[3] is not None and "(" not in s[0] for s in rows)
+    assert "37 rue de Turenne, 38000 Grenoble" in {s["a"] for s in france["sectors"]["38G08"]["st"]}
