@@ -1,0 +1,431 @@
+id,commune,age,cmp
+40001,Aire-sur-l'Adour,a,Secteur extra hospitalier Adultes Landes Est
+40001,Aire-sur-l'Adour,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40002,Amou,a,Secteur extra hospitalier adultes Landes Sud
+40005,Arboucave,a,Secteur extra hospitalier Adultes Landes Est
+40005,Arboucave,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40006,Arengosse,a,Secteur extra hospitalier Adultes Landes Nord
+40006,Arengosse,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40007,Argelos,a,Secteur extra hospitalier adultes Landes Sud
+40008,Argelouse,a,Secteur extra hospitalier Adultes Landes Nord
+40008,Argelouse,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40011,Arsague,a,Secteur extra hospitalier adultes Landes Sud
+40012,Artassenx,a,Secteur extra hospitalier Adultes Landes Est
+40012,Artassenx,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40013,Arthez-d'Armagnac,a,Secteur extra hospitalier Adultes Landes Est
+40013,Arthez-d'Armagnac,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40014,Arue,a,Secteur extra hospitalier Adultes Landes Est
+40014,Arue,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40015,Arx,a,Secteur extra hospitalier Adultes Landes Est
+40015,Arx,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40016,Aubagnan,a,Secteur extra hospitalier Adultes Landes Est
+40016,Aubagnan,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40017,Audignon,a,Secteur extra hospitalier Adultes Landes Est
+40017,Audignon,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40018,Audon,a,Secteur extra hospitalier adultes Landes Sud
+40019,Aureilhan,a,Secteur extra hospitalier Adultes Landes Nord
+40019,Aureilhan,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40020,Aurice,a,Secteur extra hospitalier Adultes Landes Est
+40020,Aurice,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40022,Bahus-Soubiran,a,Secteur extra hospitalier Adultes Landes Est
+40022,Bahus-Soubiran,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40023,Baigts,a,Secteur extra hospitalier adultes Landes Sud
+40024,Banos,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40026,Bas-Mauco,a,Secteur extra hospitalier Adultes Landes Est
+40026,Bas-Mauco,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40025,Bascons,a,Secteur extra hospitalier Adultes Landes Est
+40025,Bascons,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40027,Bassercles,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40028,Bastennes,a,Secteur extra hospitalier adultes Landes Sud
+40029,Bats,a,Secteur extra hospitalier Adultes Landes Est
+40029,Bats,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40030,Baudignan,a,Secteur extra hospitalier Adultes Landes Est
+40030,Baudignan,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40032,Belhade,a,Secteur extra hospitalier Adultes Landes Nord
+40032,Belhade,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40037,Benquet,a,Secteur extra hospitalier adultes Landes Sud
+40037,Benquet,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40038,Bergouey,a,Secteur extra hospitalier adultes Landes Sud
+40039,Betbezer-d'Armagnac,a,Secteur extra hospitalier Adultes Landes Est
+40039,Betbezer-d'Armagnac,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40040,Beylongue,a,Secteur extra hospitalier adultes Landes Sud
+40041,Beyries,a,Secteur extra hospitalier adultes Landes Sud
+40043,Bias,a,Secteur extra hospitalier Adultes Landes Nord
+40043,Bias,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40046,Biscarrosse,a,Secteur extra hospitalier Adultes Landes Nord
+40046,Biscarrosse,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40047,Bonnegarde,a,Secteur extra hospitalier adultes Landes Sud
+40049,Bordères-et-Lamensans,a,Secteur extra hospitalier Adultes Landes Est
+40049,Bordères-et-Lamensans,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40050,Bostens,a,Secteur extra hospitalier Adultes Landes Nord
+40050,Bostens,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40051,Bougue,a,Secteur extra hospitalier Adultes Landes Est
+40051,Bougue,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40052,Bourdalat,a,Secteur extra hospitalier Adultes Landes Est
+40052,Bourdalat,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40053,Bourriot-Bergonce,a,Secteur extra hospitalier Adultes Landes Est
+40053,Bourriot-Bergonce,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40054,Brassempouy,a,Secteur extra hospitalier adultes Landes Sud
+40055,Bretagne-de-Marsan,a,Secteur extra hospitalier adultes Landes Sud
+40055,Bretagne-de-Marsan,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40056,Brocas,a,Secteur extra hospitalier Adultes Landes Nord
+40056,Brocas,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40057,Buanes,a,Secteur extra hospitalier Adultes Landes Est
+40057,Buanes,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40031,Bégaar,a,Secteur extra hospitalier adultes Landes Sud
+40033,Bélis,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40034,Bélus,a,Secteur extra hospitalier adultes Landes Sud
+40058,Cachen,a,Secteur extra hospitalier Adultes Landes Est
+40058,Cachen,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40059,Cagnotte,a,Secteur extra hospitalier adultes Landes Sud
+40060,Callen,a,Secteur extra hospitalier Adultes Landes Nord
+40060,Callen,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40061,Campagne,a,Secteur extra hospitalier adultes Landes Sud
+40061,Campagne,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40062,Campet-et-Lamolère,a,Secteur extra hospitalier Adultes Landes Nord
+40062,Campet-et-Lamolère,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40064,Canenx-et-Réaut,a,Secteur extra hospitalier Adultes Landes Nord
+40064,Canenx-et-Réaut,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40066,Carcarès-Sainte-Croix,a,Secteur extra hospitalier adultes Landes Sud
+40067,Carcen-Ponson,a,Secteur extra hospitalier adultes Landes Sud
+40068,Cassen,a,Secteur extra hospitalier adultes Landes Sud
+40069,Castaignos-Souslens,a,Secteur extra hospitalier adultes Landes Sud
+40070,Castandet,a,Secteur extra hospitalier Adultes Landes Est
+40070,Castandet,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40074,Castel-Sarrazin,a,Secteur extra hospitalier adultes Landes Sud
+40071,Castelnau-Chalosse,a,Secteur extra hospitalier adultes Landes Sud
+40072,Castelnau-Tursan,a,Secteur extra hospitalier Adultes Landes Est
+40072,Castelnau-Tursan,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40073,Castelner,a,Secteur extra hospitalier Adultes Landes Est
+40073,Castelner,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40075,Castets,a,Secteur extra hospitalier Adultes Landes Nord
+40077,Cauneille,a,Secteur extra hospitalier adultes Landes Sud
+40078,Caupenne,a,Secteur extra hospitalier adultes Landes Sud
+40079,Cazalis,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40080,Cazères-sur-l'Adour,a,Secteur extra hospitalier Adultes Landes Est
+40080,Cazères-sur-l'Adour,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40082,Classun,a,Secteur extra hospitalier Adultes Landes Est
+40082,Classun,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40084,Clermont,a,Secteur extra hospitalier adultes Landes Sud
+40083,Clèdes,a,Secteur extra hospitalier Adultes Landes Est
+40083,Clèdes,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40085,Commensacq,a,Secteur extra hospitalier Adultes Landes Nord
+40085,Commensacq,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40086,Coudures,a,Secteur extra hospitalier Adultes Landes Est
+40086,Coudures,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40087,Créon-d'Armagnac,a,Secteur extra hospitalier Adultes Landes Est
+40087,Créon-d'Armagnac,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40081,Cère,a,Secteur extra hospitalier Adultes Landes Nord
+40081,Cère,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40090,Donzacq,a,Secteur extra hospitalier adultes Landes Sud
+40091,Duhort-Bachen,a,Secteur extra hospitalier Adultes Landes Est
+40091,Duhort-Bachen,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40092,Dumes,a,Secteur extra hospitalier Adultes Landes Est
+40092,Dumes,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40093,Escalans,a,Secteur extra hospitalier Adultes Landes Est
+40093,Escalans,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40094,Escource,a,Secteur extra hospitalier Adultes Landes Nord
+40094,Escource,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40095,Estibeaux,a,Secteur extra hospitalier adultes Landes Sud
+40096,Estigarde,a,Secteur extra hospitalier Adultes Landes Est
+40096,Estigarde,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40097,Eugénie-les-Bains,a,Secteur extra hospitalier Adultes Landes Est
+40097,Eugénie-les-Bains,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40098,Eyres-Moncube,a,Secteur extra hospitalier Adultes Landes Est
+40098,Eyres-Moncube,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40099,Fargues,a,Secteur extra hospitalier Adultes Landes Est
+40099,Fargues,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40101,Gaas,a,Secteur extra hospitalier adultes Landes Sud
+40102,Gabarret,a,Secteur extra hospitalier Adultes Landes Est
+40102,Gabarret,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40103,Gaillères,a,Secteur extra hospitalier Adultes Landes Nord
+40103,Gaillères,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40104,Gamarde-les-Bains,a,Secteur extra hospitalier adultes Landes Sud
+40105,Garein,a,Secteur extra hospitalier Adultes Landes Nord
+40105,Garein,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40106,Garrey,a,Secteur extra hospitalier adultes Landes Sud
+40108,Gastes,a,Secteur extra hospitalier Adultes Landes Nord
+40108,Gastes,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40109,Gaujacq,a,Secteur extra hospitalier adultes Landes Sud
+40110,Geaune,a,Secteur extra hospitalier Adultes Landes Est
+40110,Geaune,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40111,Geloux,a,Secteur extra hospitalier Adultes Landes Nord
+40111,Geloux,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40112,Gibret,a,Secteur extra hospitalier adultes Landes Sud
+40113,Goos,a,Secteur extra hospitalier adultes Landes Sud
+40115,Gousse,a,Secteur extra hospitalier adultes Landes Sud
+40116,Gouts,a,Secteur extra hospitalier adultes Landes Sud
+40117,Grenade-sur-l'Adour,a,Secteur extra hospitalier Adultes Landes Est
+40117,Grenade-sur-l'Adour,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40118,Habas,a,Secteur extra hospitalier adultes Landes Sud
+40119,Hagetmau,a,Secteur extra hospitalier Adultes Landes Est
+40119,Hagetmau,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40120,Hastingues,a,Secteur extra hospitalier adultes Landes Sud
+40122,Haut-Mauco,a,Secteur extra hospitalier adultes Landes Sud
+40122,Haut-Mauco,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40124,Herré,a,Secteur extra hospitalier Adultes Landes Est
+40124,Herré,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40127,Hontanx,a,Secteur extra hospitalier Adultes Landes Est
+40127,Hontanx,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40128,Horsarrieu,a,Secteur extra hospitalier Adultes Landes Est
+40128,Horsarrieu,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40130,Labastide-Chalosse,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40131,Labastide-d'Armagnac,a,Secteur extra hospitalier Adultes Landes Est
+40131,Labastide-d'Armagnac,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40132,Labatut,a,Secteur extra hospitalier adultes Landes Sud
+40134,Labouheyre,a,Secteur extra hospitalier Adultes Landes Nord
+40134,Labouheyre,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40135,Labrit,a,Secteur extra hospitalier Adultes Landes Nord
+40135,Labrit,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40136,Lacajunte,a,Secteur extra hospitalier Adultes Landes Est
+40136,Lacajunte,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40137,Lacquy,a,Secteur extra hospitalier Adultes Landes Est
+40137,Lacquy,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40138,Lacrabe,a,Secteur extra hospitalier Adultes Landes Est
+40138,Lacrabe,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40139,Laglorieuse,a,Secteur extra hospitalier Adultes Landes Est
+40139,Laglorieuse,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40140,Lagrange,a,Secteur extra hospitalier Adultes Landes Est
+40140,Lagrange,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40141,Lahosse,a,Secteur extra hospitalier adultes Landes Sud
+40142,Laluque,a,Secteur extra hospitalier adultes Landes Sud
+40143,Lamothe,a,Secteur extra hospitalier adultes Landes Sud
+40144,Larbey,a,Secteur extra hospitalier adultes Landes Sud
+40145,Larrivière-Saint-Savin,a,Secteur extra hospitalier Adultes Landes Est
+40145,Larrivière-Saint-Savin,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40146,Latrille,a,Secteur extra hospitalier Adultes Landes Est
+40146,Latrille,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40148,Lauret,a,Secteur extra hospitalier Adultes Landes Est
+40148,Lauret,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40147,Laurède,a,Secteur extra hospitalier adultes Landes Sud
+40100,Le Frêche,a,Secteur extra hospitalier Adultes Landes Est
+40100,Le Frêche,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40153,Le Leuy,a,Secteur extra hospitalier adultes Landes Sud
+40297,Le Sen,a,Secteur extra hospitalier Adultes Landes Nord
+40297,Le Sen,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40329,Le Vignau,a,Secteur extra hospitalier Adultes Landes Est
+40329,Le Vignau,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40149,Lencouacq,a,Secteur extra hospitalier Adultes Landes Est
+40149,Lencouacq,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40151,Lesgor,a,Secteur extra hospitalier adultes Landes Sud
+40152,Lesperon,a,Secteur extra hospitalier Adultes Landes Nord
+40152,Lesperon,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40155,Linxe,a,Secteur extra hospitalier Adultes Landes Nord
+40156,Liposthey,a,Secteur extra hospitalier Adultes Landes Nord
+40156,Liposthey,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40157,Lit-et-Mixe,a,Secteur extra hospitalier Adultes Landes Nord
+40158,Losse,a,Secteur extra hospitalier Adultes Landes Est
+40158,Losse,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40159,Louer,a,Secteur extra hospitalier adultes Landes Sud
+40160,Lourquen,a,Secteur extra hospitalier adultes Landes Sud
+40161,Lubbon,a,Secteur extra hospitalier Adultes Landes Est
+40161,Lubbon,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40162,Lucbardez-et-Bargues,a,Secteur extra hospitalier Adultes Landes Nord
+40162,Lucbardez-et-Bargues,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40165,Luglon,a,Secteur extra hospitalier Adultes Landes Nord
+40165,Luglon,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40166,Lussagnet,a,Secteur extra hospitalier Adultes Landes Est
+40166,Lussagnet,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40167,Luxey,a,Secteur extra hospitalier Adultes Landes Nord
+40167,Luxey,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40154,Lévignacq,a,Secteur extra hospitalier Adultes Landes Nord
+40163,Lüe,a,Secteur extra hospitalier Adultes Landes Nord
+40163,Lüe,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40169,Maillas,a,Secteur extra hospitalier Adultes Landes Est
+40169,Maillas,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40170,Maillères,a,Secteur extra hospitalier Adultes Landes Nord
+40170,Maillères,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40171,Mano,a,Secteur extra hospitalier Adultes Landes Nord
+40171,Mano,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40172,Mant,a,Secteur extra hospitalier Adultes Landes Est
+40172,Mant,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40173,Marpaps,a,Secteur extra hospitalier adultes Landes Sud
+40174,Mauries,a,Secteur extra hospitalier Adultes Landes Est
+40174,Mauries,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40175,Maurrin,a,Secteur extra hospitalier Adultes Landes Est
+40175,Maurrin,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40176,Mauvezin-d'Armagnac,a,Secteur extra hospitalier Adultes Landes Est
+40176,Mauvezin-d'Armagnac,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40178,Mazerolles,a,Secteur extra hospitalier Adultes Landes Est
+40178,Mazerolles,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40180,Meilhan,a,Secteur extra hospitalier adultes Landes Sud
+40183,Mimbaste,a,Secteur extra hospitalier adultes Landes Sud
+40184,Mimizan,a,Secteur extra hospitalier Adultes Landes Nord
+40184,Mimizan,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40185,Miramont-Sensacq,a,Secteur extra hospitalier Adultes Landes Est
+40185,Miramont-Sensacq,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40186,Misson,a,Secteur extra hospitalier adultes Landes Sud
+40188,Momuy,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40189,Monget,a,Secteur extra hospitalier Adultes Landes Est
+40189,Monget,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40190,Monségur,a,Secteur extra hospitalier Adultes Landes Est
+40190,Monségur,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40192,Mont-de-Marsan,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40191,Montaut,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40194,Montfort-en-Chalosse,a,Secteur extra hospitalier adultes Landes Sud
+40195,Montgaillard,a,Secteur extra hospitalier Adultes Landes Est
+40195,Montgaillard,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40196,Montsoué,a,Secteur extra hospitalier Adultes Landes Est
+40196,Montsoué,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40193,Montégut,a,Secteur extra hospitalier Adultes Landes Est
+40197,Morcenx-la-Nouvelle,a,Secteur extra hospitalier Adultes Landes Nord
+40197,Morcenx-la-Nouvelle,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40198,Morganx,a,Secteur extra hospitalier Adultes Landes Est
+40198,Morganx,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40199,Mouscardès,a,Secteur extra hospitalier adultes Landes Sud
+40200,Moustey,a,Secteur extra hospitalier Adultes Landes Nord
+40200,Moustey,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40201,Mugron,a,Secteur extra hospitalier adultes Landes Sud
+40182,Mézos,a,Secteur extra hospitalier Adultes Landes Nord
+40182,Mézos,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40203,Nassiet,a,Secteur extra hospitalier adultes Landes Sud
+40204,Nerbis,a,Secteur extra hospitalier adultes Landes Sud
+40205,Nousse,a,Secteur extra hospitalier adultes Landes Sud
+40206,Oeyregave,a,Secteur extra hospitalier adultes Landes Sud
+40208,Onard,a,Secteur extra hospitalier adultes Landes Sud
+40210,Onesse-Laharie,a,Secteur extra hospitalier Adultes Landes Nord
+40210,Onesse-Laharie,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40211,Orist,a,Secteur extra hospitalier adultes Landes Sud
+40212,Orthevielle,a,Secteur extra hospitalier adultes Landes Sud
+40214,Ossages,a,Secteur extra hospitalier adultes Landes Sud
+40215,Ousse-Suzan,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40216,Ozourt,a,Secteur extra hospitalier adultes Landes Sud
+40217,Parentis-en-Born,a,Secteur extra hospitalier Adultes Landes Nord
+40217,Parentis-en-Born,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40218,Parleboscq,a,Secteur extra hospitalier Adultes Landes Est
+40218,Parleboscq,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40219,Payros-Cazautets,a,Secteur extra hospitalier Adultes Landes Est
+40219,Payros-Cazautets,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40221,Perquie,a,Secteur extra hospitalier Adultes Landes Est
+40221,Perquie,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40222,Pey,a,Secteur extra hospitalier adultes Landes Sud
+40223,Peyre,a,Secteur extra hospitalier Adultes Landes Est
+40223,Peyre,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40224,Peyrehorade,a,Secteur extra hospitalier adultes Landes Sud
+40225,Philondenx,a,Secteur extra hospitalier Adultes Landes Est
+40225,Philondenx,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40226,Pimbo,a,Secteur extra hospitalier Adultes Landes Est
+40226,Pimbo,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40227,Pissos,a,Secteur extra hospitalier Adultes Landes Nord
+40227,Pissos,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40228,Pomarez,a,Secteur extra hospitalier adultes Landes Sud
+40229,Pontenx-les-Forges,a,Secteur extra hospitalier Adultes Landes Nord
+40229,Pontenx-les-Forges,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40230,Pontonx-sur-l'Adour,a,Secteur extra hospitalier adultes Landes Sud
+40231,Port-de-Lanne,a,Secteur extra hospitalier adultes Landes Sud
+40232,Poudenx,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40233,Pouillon,a,Secteur extra hospitalier adultes Landes Sud
+40234,Pouydesseaux,a,Secteur extra hospitalier Adultes Landes Est
+40234,Pouydesseaux,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40235,Poyanne,a,Secteur extra hospitalier adultes Landes Sud
+40236,Poyartin,a,Secteur extra hospitalier adultes Landes Sud
+40237,Préchacq-les-Bains,a,Secteur extra hospitalier adultes Landes Sud
+40238,Pujo-le-Plan,a,Secteur extra hospitalier Adultes Landes Est
+40238,Pujo-le-Plan,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40239,Puyol-Cazalet,a,Secteur extra hospitalier Adultes Landes Est
+40239,Puyol-Cazalet,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40220,Pécorade,a,Secteur extra hospitalier Adultes Landes Est
+40220,Pécorade,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40240,Renung,a,Secteur extra hospitalier Adultes Landes Est
+40240,Renung,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40164,Retjons,a,Secteur extra hospitalier Adultes Landes Est
+40164,Retjons,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40242,Rimbez-et-Baudiets,a,Secteur extra hospitalier Adultes Landes Est
+40242,Rimbez-et-Baudiets,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40243,Rion-des-Landes,a,Secteur extra hospitalier adultes Landes Sud
+40245,Roquefort,a,Secteur extra hospitalier Adultes Landes Est
+40245,Roquefort,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40246,Sabres,a,Secteur extra hospitalier Adultes Landes Nord
+40246,Sabres,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40247,Saint-Agnet,a,Secteur extra hospitalier Adultes Landes Est
+40247,Saint-Agnet,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40249,Saint-Aubin,a,Secteur extra hospitalier adultes Landes Sud
+40250,Saint-Avit,a,Secteur extra hospitalier Adultes Landes Nord
+40250,Saint-Avit,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40253,Saint-Cricq-Chalosse,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40255,Saint-Cricq-Villeneuve,a,Secteur extra hospitalier Adultes Landes Est
+40255,Saint-Cricq-Villeneuve,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40254,Saint-Cricq-du-Gave,a,Secteur extra hospitalier adultes Landes Sud
+40259,Saint-Gein,a,Secteur extra hospitalier Adultes Landes Est
+40259,Saint-Gein,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40260,Saint-Geours-d'Auribat,a,Secteur extra hospitalier adultes Landes Sud
+40262,Saint-Gor,a,Secteur extra hospitalier Adultes Landes Est
+40262,Saint-Gor,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40263,Saint-Jean-de-Lier,a,Secteur extra hospitalier adultes Landes Sud
+40265,Saint-Julien-d'Armagnac,a,Secteur extra hospitalier Adultes Landes Est
+40265,Saint-Julien-d'Armagnac,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40266,Saint-Julien-en-Born,a,Secteur extra hospitalier Adultes Landes Nord
+40267,Saint-Justin,a,Secteur extra hospitalier Adultes Landes Est
+40267,Saint-Justin,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40269,Saint-Lon-les-Mines,a,Secteur extra hospitalier adultes Landes Sud
+40270,Saint-Loubouer,a,Secteur extra hospitalier Adultes Landes Est
+40270,Saint-Loubouer,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40274,Saint-Martin-d'Oney,a,Secteur extra hospitalier Adultes Landes Nord
+40274,Saint-Martin-d'Oney,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40275,Saint-Maurice-sur-Adour,a,Secteur extra hospitalier Adultes Landes Est
+40275,Saint-Maurice-sur-Adour,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40276,Saint-Michel-Escalus,a,Secteur extra hospitalier Adultes Landes Nord
+40278,Saint-Paul-en-Born,a,Secteur extra hospitalier Adultes Landes Nord
+40278,Saint-Paul-en-Born,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40280,Saint-Perdon,a,Secteur extra hospitalier adultes Landes Sud
+40280,Saint-Perdon,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40281,Saint-Pierre-du-Mont,a,Secteur extra hospitalier adultes Landes Sud
+40281,Saint-Pierre-du-Mont,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40282,Saint-Sever,a,Secteur extra hospitalier Adultes Landes Est
+40282,Saint-Sever,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40285,Saint-Yaguen,a,Secteur extra hospitalier adultes Landes Sud
+40252,Sainte-Colombe,a,Secteur extra hospitalier Adultes Landes Est
+40252,Sainte-Colombe,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40257,Sainte-Eulalie-en-Born,a,Secteur extra hospitalier Adultes Landes Nord
+40257,Sainte-Eulalie-en-Born,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40258,Sainte-Foy,a,Secteur extra hospitalier Adultes Landes Est
+40258,Sainte-Foy,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40286,Samadet,a,Secteur extra hospitalier Adultes Landes Est
+40286,Samadet,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40287,Sanguinet,a,Secteur extra hospitalier Adultes Landes Nord
+40288,Sarbazan,a,Secteur extra hospitalier Adultes Landes Est
+40288,Sarbazan,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40289,Sarraziet,a,Secteur extra hospitalier Adultes Landes Est
+40289,Sarraziet,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40290,Sarron,a,Secteur extra hospitalier Adultes Landes Est
+40290,Sarron,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40295,Saugnac-et-Muret,a,Secteur extra hospitalier Adultes Landes Nord
+40295,Saugnac-et-Muret,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40298,Serres-Gaston,a,Secteur extra hospitalier Adultes Landes Est
+40298,Serres-Gaston,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40299,Serreslous-et-Arribans,a,Secteur extra hospitalier Adultes Landes Est
+40299,Serreslous-et-Arribans,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40303,Solférino,a,Secteur extra hospitalier Adultes Landes Nord
+40303,Solférino,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40305,Sorbets,a,Secteur extra hospitalier Adultes Landes Est
+40305,Sorbets,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40306,Sorde-l'Abbaye,a,Secteur extra hospitalier adultes Landes Sud
+40307,Sore,a,Secteur extra hospitalier Adultes Landes Nord
+40307,Sore,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40308,Sort-en-Chalosse,a,Secteur extra hospitalier adultes Landes Sud
+40309,Souprosse,a,Secteur extra hospitalier adultes Landes Sud
+40311,Taller,a,Secteur extra hospitalier Adultes Landes Nord
+40313,Tartas,a,Secteur extra hospitalier adultes Landes Sud
+40316,Tilh,a,Secteur extra hospitalier adultes Landes Sud
+40319,Trensacq,a,Secteur extra hospitalier Adultes Landes Nord
+40319,Trensacq,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40320,Uchacq-et-Parentis,a,Secteur extra hospitalier Adultes Landes Nord
+40320,Uchacq-et-Parentis,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40321,Urgons,a,Secteur extra hospitalier Adultes Landes Est
+40321,Urgons,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40322,Uza,a,Secteur extra hospitalier Adultes Landes Nord
+40323,Vert,a,Secteur extra hospitalier Adultes Landes Nord
+40323,Vert,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40324,Vicq-d'Auribat,a,Secteur extra hospitalier adultes Landes Sud
+40326,Vielle-Saint-Girons,a,Secteur extra hospitalier Adultes Landes Nord
+40327,Vielle-Soubiran,a,Secteur extra hospitalier Adultes Landes Est
+40327,Vielle-Soubiran,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40325,Vielle-Tursan,a,Secteur extra hospitalier Adultes Landes Est
+40325,Vielle-Tursan,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40330,Villenave,a,Secteur extra hospitalier adultes Landes Sud
+40331,Villeneuve-de-Marsan,a,Secteur extra hospitalier Adultes Landes Est
+40331,Villeneuve-de-Marsan,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40332,Ychoux,a,Secteur extra hospitalier Adultes Landes Nord
+40332,Ychoux,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan
+40333,Ygos-Saint-Saturnin,a,Secteur extra hospitalier Adultes Landes Nord
+40333,Ygos-Saint-Saturnin,c,Secteur psychiatrique infanto-juvénile de Mont de Marsan

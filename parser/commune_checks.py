@@ -1178,6 +1178,35 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie": "14I04",
         },
     },
+    "montdemarsan-communes": {
+        "name": "cartes des secteurs de psychiatrie du CHI de Mont-de-Marsan",
+        "title": "CHI de Mont-de-Marsan et du Pays des Sources",
+        # wp-json "modified" 2025-01-17 of the page embedding the two Google My
+        # Maps (their KML carries no date).
+        "edition": "janvier 2025",
+        "url": "https://www.ch-mt-marsan.fr/psychiatrie-qui-contacter/",
+        "link": "https://www.ch-mt-marsan.fr/psychiatrie-qui-contacter/",
+        # "{}" is the INSEE code of the commune, stored as the check's page.
+        "at": "commune {} des cartes",
+        "sha256": "8ddf99b4188820380ed2b420703e8788cae1d0c42fdee71009d70c3c6e03812e",
+        "file": commune_tool_file("montdemarsan"),
+        "depts": ["40"],
+        # The CH de Dax serves the west of the Landes.
+        "partial": True,
+        # The communes are those of geo.api.gouv.fr: no rename.
+        "renames": {},
+        # The polygons of the maps, named by their descriptions: ANAP has no
+        # structure of these names, each is the sector of 95 % or more of its
+        # communes (Nord 57 of 60, Sud 87 of 90, the child one 172 of 173; the
+        # others are communes next to Mont-de-Marsan, in 40G02 for the ANAP
+        # map, and Bassercles, in 40I02).
+        "cmps": {
+            "Secteur extra hospitalier Adultes Landes Est": "40G02",
+            "Secteur extra hospitalier Adultes Landes Nord": "40G01",
+            "Secteur extra hospitalier adultes Landes Sud": "40G03",
+            "Secteur psychiatrique infanto-juvénile de Mont de Marsan": "40I01",
+        },
+    },
 }
 
 
