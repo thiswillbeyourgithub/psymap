@@ -490,7 +490,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-lozere-presentation": commune_checks.py (Lozère, data/commune-checks.csv, whole department).
 - "chl-pedopsychiatrie-mayenne": commune_checks.py (Mayenne, data/commune-checks.csv, whole department, hospital level).
 - "ght09-repartition-lits-places", "ch-claudel-presentation", "icm-ch-falret", "epsm-aube-livret-2025", "ch-belair-projet-2023", "chd-candelie-projet-2022", "chs-jura-projet-2023", "cglpl-ch-gers-2019": commune_checks.py (Ariège, Charente, Lot, Aube, Ardennes, Lot-et-Garonne, Jura, Gers, data/commune-checks.csv, whole department, hospital level).
-- "cglpl-ahbfc-2024", "pe-chpl58-2026", "ptsm58-2019": commune_checks.py (Territoire de Belfort, Nièvre, data/commune-checks.csv, whole department, hospital level).
+- "cglpl-ahbfc-2024", "pe-chpl58-2026", "ptsm58-2019": commune_checks.py (Territoire de Belfort, Haute-Saône adults, Nièvre, data/commune-checks.csv, whole department, hospital level).
 - "chbd-cmp-communes-2020": commune_checks.py (Hautes-Alpes, data/commune-checks.csv, 05G01 CMP commune list).
 - "epsm-al-*": commune_checks.py (Nord, data/commune-checks.csv, EPSM-AL CMP leaflets for 59I04, 59I06, 59I07, 59G11).
 
