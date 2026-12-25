@@ -13,7 +13,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
-from commune_checks import COMMUNE_TOOLS, SHOWN, CheckRow, cross_check, read_check_rows, spell_names, transcribed_docs  # noqa: E402
+from commune_checks import COMMUNE_TOOLS, EXCLUDED, SHOWN, CheckRow, cross_check, read_check_rows, spell_names, transcribed_docs  # noqa: E402
 from communes import normalize_name  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
 from transcribed_cmps import source_page_text  # noqa: E402
@@ -46,7 +46,10 @@ def test_names_are_on_their_page(key: str, page: int) -> None:
         norm = normalize_name(name.partition("=")[0])
         return f" {norm} " in text or norm.replace(" ", "") in squashed
 
-    missing = [(r.code, n) for r in ROWS if (r.source, r.page) == (key, page) for n in r.communes if not on_page(n)]
+    # An excluded commune ("!Ansouis") comes from the exception the phrase
+    # states, not from the page.
+    rows = [r for r in ROWS if (r.source, r.page) == (key, page)]
+    missing = [(r.code, n) for r in rows for n in r.communes if not n.startswith(EXCLUDED) and not on_page(n)]
     assert not missing
 
 
@@ -64,6 +67,12 @@ def test_whole_department() -> None:
     assert doc == {"k": {"15014": {"c": [("15I01", 0)]}, "15120": {"c": [("15I01", 0)]}, "2A004": {"a": [("2AG01", 2)]}}}
     with pytest.raises(ValueError, match="only item"):
         transcribed_docs([CheckRow("k", 0, "15I01", ["tout le Cantal=*", "Aurillac"])], entries)
+    # An exception of the phrase ("sauf Mauriac") leaves its communes out,
+    # and only a whole department row has one.
+    left = transcribed_docs([CheckRow("k", 0, "15I01", ["tout le Cantal sauf Mauriac=*", "!Mauriac"])], entries)
+    assert left == {"k": {"15014": {"c": [("15I01", 0)]}}}
+    with pytest.raises(ValueError, match="only follow"):
+        transcribed_docs([CheckRow("k", 0, "15I01", ["Aurillac", "!Mauriac"])], entries)
     part = lambda c: {"label": "X", "part": "", "a": "15G01", "c": c, "page": "x"}  # noqa: E731
     anap = [{**e, "g": "anap", "parts": [part(c)]} for e, c in zip(entries[:2], ["15I01", "15I02"], strict=True)]
     issues = cross_check(entries=anap, key="k", doc=doc["k"], guides={"k": {"name": "page"}, "anap": {}}, partial=True)

@@ -497,6 +497,7 @@ being reviewed. Each one is parsed by its own module:
 - "dac17-*", "dac79-*", "dac86-*", "dac87-*": commune_checks.py (Charente-Maritime, Deux-Sèvres, Vienne, Haute-Vienne, data/commune-checks.csv, DAC/PTA directory CMP pages, code from the communes).
 - "dac64-cmp-*", "dac64-cmpea-garlin", "dac64-cmpea-orthez", "dac64-cmpea-oloron", "dac64-cmpea-mauleon", "dac64-cmpea-arudy", "dac64-cmpea-saint-palais", "dac64-cmpea-nay", "dac33-cmp-creon", "dac33-cmp-villenave-dornon", "dac17-cmp-enfants-marennes": commune_checks.py (Pyrénées-Atlantiques, Gironde, Charente-Maritime, data/commune-checks.csv, DAC directory CMP pages, code from the communes).
 - "cglpl-chhm-2024", "ch-thuir-pea-2024", "cglpl-epsm-sarthe-2024", "ch-laborit-pedopsy-2026", "cglpl-esquirol-2022", "cglpl-ravenel-2019", "ch-ravenel-poles-2026", "ptsm82-2021", "ch-montauban-presentation": commune_checks.py (Haute-Marne adults, Pyrénées-Orientales children, Sarthe, Vienne, Haute-Vienne, Vosges, Tarn-et-Garonne, data/commune-checks.csv, whole department, hospital level).
+- "vaucluse-livret-sism-2024", "chs-savoie-presentation-2026", "cglpl-cpa-ain-2019", "cglpl-epsm-vendee-2022": commune_checks.py (Vaucluse without the canton de Pertuis, INSEE COG 2026, Savoie, Ain, Vendée children, data/commune-checks.csv, whole department, hospital level).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12500,6 +12501,42 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "011d379d8e0ab916cf9737682be479bbc95ddb9fa6142eea6c16af8c0a263482",
         "file": "ch-montauban-presentation.html",
+    },
+    "vaucluse-livret-sism-2024": {
+        "name": "Livret adultes « SISM 2024 » du Conseil départemental de Vaucluse, avril 2024",
+        "title": "Conseil départemental de Vaucluse, livret adultes SISM 2024",
+        "edition": "avril 2024",
+        "url": "https://www.vaucluse.fr/fileadmin/Documents_PDF/Nos_services/Solidarites/MDPH_2024/Livrets/2_-_SISM_24_Livret_Adultes_HD.pdf",
+        "archive_pending": True,
+        "sha256": "bc9ff3e82b33f04071563235f79baa142adfbfd8eaa140f748728232cb885213",
+        "file": "vaucluse-livret-sism-2024.pdf",
+    },
+    "chs-savoie-presentation-2026": {
+        "name": "Page « Présentation du CHS de la Savoie », octobre 2026",
+        "title": "CHS de la Savoie, présentation",
+        "edition": "octobre 2026",
+        "url": "https://www.chs-savoie.fr/presentation-du-chs-de-la-savoie/",
+        "archive_pending": True,
+        "sha256": "5c10225122c215dff4222ed0b08b5e001c7b1f59ecf979f2a59554a1a358c7f1",
+        "file": "chs-savoie-presentation-2026.html",
+    },
+    "cglpl-cpa-ain-2019": {
+        "name": "Rapport de deuxième visite du Centre psychothérapique de l'Ain (Bourg-en-Bresse) par le CGLPL, visite de juin 2019",
+        "title": "CGLPL, deuxième visite du CPA de Bourg-en-Bresse",
+        "edition": "juin 2019",
+        "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-la-deuxieme-visite-du-centre-psychotherapique-de-lain-a-bourg-en-bresse-ain.pdf",
+        "archive_pending": True,
+        "sha256": "d4b94b73945f710cb26683f4bc34994410f2bdd710221668f55ac001929b4349",
+        "file": "cglpl-cpa-ain-2019.pdf",
+    },
+    "cglpl-epsm-vendee-2022": {
+        "name": "Rapport de deuxième visite de l'EPSM de Vendée (La Roche-sur-Yon) par le CGLPL, visite de juin-juillet 2022",
+        "title": "CGLPL, deuxième visite de l'EPSM de Vendée",
+        "edition": "juillet 2022",
+        "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-deuxieme-visite-de-letablissement-public-de-sante-mentale-de-la-roche-sur-yon-vendee.pdf",
+        "archive_pending": True,
+        "sha256": "4d07ef2406bfcd565dbe337a0d86a60a71c82242568d017f00bc055244b57b43",
+        "file": "cglpl-epsm-vendee-2022.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of

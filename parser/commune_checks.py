@@ -31,7 +31,8 @@ A row of data/commune-checks.csv lists the communes as printed ("St Avé"),
 label is the one on the page). A document giving a sector to its whole
 department lists no commune: the row's communes are the single item
 "<phrase of the page>=*" ("sur tout le département du Cantal=*" for
-15I01), standing for every commune of the code's department. A document
+15I01), standing for every commune of the code's department, but those
+of an exception the phrase states, listed as "!<name>" items. A document
 listing the communes of a hospital, not of its sectors, gives them all in
 the code: "34G01+34G02+...+34G07" (HOSPITAL_SEP). A commune whose map
 sector is one of them gets a weaker check, ``["a", key, page, "h"]``
@@ -70,6 +71,10 @@ SHOWN = 5
 # The commune of a data/commune-checks.csv item "<phrase>=*": every commune
 # of the code's department.
 WHOLE_DEPT = "*"
+# Prefix of a commune a whole department row leaves out, the page saying
+# "sauf le canton de Pertuis": "!Ansouis". Derived from the exception, not
+# printed, it only withdraws checks, never adds one.
+EXCLUDED = "!"
 # Separator of the sectors of a data/commune-checks.csv row listing the
 # communes of a hospital, not of one of its sectors: "34G01+34G02+34G03".
 HOSPITAL_SEP = "+"
@@ -1908,7 +1913,8 @@ class CheckRow:
         by the commune it stands for: "Theix=Theix-Noyalo". A single item
         "<phrase>=*" (WHOLE_DEPT) stands for every commune of the code's
         department, the phrase of the page saying so: "sur tout le
-        département du Cantal=*".
+        département du Cantal=*". Items "!<name>" after it leave out the
+        communes of an exception the phrase states ("!Ansouis").
     """
 
     source: str
@@ -1931,7 +1937,8 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
     The rows of each document, as the `doc` of cross_check.
 
     A name is looked up among the communes of the sector's department
-    (commune_finder), "<phrase>=*" stands for all of them.
+    (commune_finder), "<phrase>=*" stands for all of them but the "!<name>"
+    items.
 
     Examples
     --------
@@ -1942,6 +1949,8 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
     {'k': {'56206': {'a': [('56G04', 3)]}, '56053': {'a': [('56G04', 3)], 'c': [('56I02', 4)]}}}
     >>> transcribed_docs([CheckRow("k", 0, "56I01", ["tout le Morbihan=*"])], entries)
     {'k': {'56206': {'c': [('56I01', 0)]}, '56053': {'c': [('56I01', 0)]}}}
+    >>> transcribed_docs([CheckRow("k", 0, "56I01", ["tout le Morbihan sauf Elven=*", "!Elven"])], entries)
+    {'k': {'56206': {'c': [('56I01', 0)]}}}
     >>> transcribed_docs([CheckRow("k", 5, "56G01+56G02", ["Elven"])], entries)
     {'k': {'56053': {'a': [('56G01+56G02', 5)]}}}
 
@@ -1961,7 +1970,8 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
     ------
     ValueError
         A name matching no commune, or several, of the department, a whole
-        department item next to other names, or hospital sectors of
+        department item next to other names, an excluded name outside a
+        whole department row, or hospital sectors of
         different departments or kinds.
     """
     find = commune_finder(entries)
@@ -1975,15 +1985,22 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
         d = sector_dept(r.code)
         if len({(sector_dept(c), c[-3]) for c in sectors}) > 1:
             raise ValueError(f"{r.source} p.{r.page} {r.code}: sectors of different departments or kinds")
-        targets = [name.rpartition("=")[2] for name in r.communes]
+        targets = [name.rpartition("=")[2] for name in r.communes if not name.startswith(EXCLUDED)]
         if WHOLE_DEPT in targets and len(targets) > 1:
             raise ValueError(f"{r.source} p.{r.page} {r.code}: '=*' must be the only item of its row")
+        left_out = [name[len(EXCLUDED):] for name in r.communes if name.startswith(EXCLUDED)]
+        if left_out and targets != [WHOLE_DEPT]:
+            raise ValueError(f"{r.source} p.{r.page} {r.code}: '{EXCLUDED}' items only follow '=*'")
+        try:
+            excluded = {find(d, name) for name in left_out}
+        except ValueError as e:
+            raise ValueError(f"{r.source} p.{r.page} {r.code}: {e}") from None
         for target in targets:
             try:
                 insees = by_dept.get(d, []) if target == WHOLE_DEPT else [find(d, target)]
             except ValueError as e:
                 raise ValueError(f"{r.source} p.{r.page} {r.code}: {e}") from None
-            for insee in insees:
+            for insee in (i for i in insees if i not in excluded):
                 out.setdefault(r.source, {}).setdefault(insee, {}).setdefault(kind, []).append((r.code, r.page))
     return out
 
