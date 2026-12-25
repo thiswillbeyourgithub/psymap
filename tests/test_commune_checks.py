@@ -62,6 +62,12 @@ def test_guide_communes_are_checked() -> None:
 @pytest.mark.parametrize("key", sorted(COMMUNE_TOOLS))
 def test_tool_cmps_are_sectors_of_their_department(key: str, france: dict) -> None:
     """Every sector a CMP of a commune search tool stands for exists, in the
-    tool's department."""
+    tool's department or given by the map to communes of it (the CH de
+    Lannemezan's 65G04 to the Comminges, in the Haute-Garonne)."""
     tool = COMMUNE_TOOLS[key]
-    assert not {n: c for n, c in tool["cmps"].items() if c is not None and (c not in france["sectors"] or france["sectors"][c]["d"] not in tool["depts"])}
+    near = {p[k] for e in france["communes"] if e["d"] in tool["depts"] for p in e["parts"] for k in "ac" if p.get(k)}
+    assert not {
+        n: c
+        for n, c in tool["cmps"].items()
+        if c is not None and (c not in france["sectors"] or (france["sectors"][c]["d"] not in tool["depts"] and c not in near))
+    }
