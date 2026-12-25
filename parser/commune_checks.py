@@ -1831,6 +1831,49 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "CMPI SCAER": "29I05",
         },
     },
+    "epsylan-communes": {
+        "name": "recherche « Où consulter » de l'EPSYLAN",
+        "title": "EPSYLAN",
+        # dateModified of the page (JSON-LD, also its page-sitemap lastmod).
+        "edition": "mars 2026",
+        "url": "https://www.ch-epsylan.fr/ou-consulter/",
+        # "{}" is the commune slug of the search, stored as the check's page.
+        "link": "https://www.ch-epsylan.fr/ou-consulter/?ville={}",
+        "at": "commune « {} » de la recherche",
+        "sha256": "fee3b018ca81c60f4961dcd7fd0f25f8574176c0df8c05ca2a59db422c32dd42",
+        "file": commune_tool_file("epsylan"),
+        "depts": ["44"],
+        "partial": True,
+        "renames": {
+            "Chaumes-en-Retz-Arthon-en-Retz": "Chaumes-en-Retz",
+            "Chaumes-en-Retz-Chéméré": "Chaumes-en-Retz",
+            "Divatte-sur-Loire-Barbechat": "Divatte-sur-Loire",
+            "Divatte-sur-Loire-La-Chapelle-Basse-Mer": "Divatte-sur-Loire",
+            "Saint-Aignan-de-Grandlieu": "Saint-Aignan-Grandlieu",
+        },
+        # The page names one CMP per commune and age. Its CMPs of the other
+        # hospitals (CHU, Daumézon, Saint-Nazaire) serve both ages and several
+        # sectors, so only EPSYLAN's own CMPs (and Redon's single sector) are
+        # checked; the Héric, Nort-sur-Erdre and Savenay adult CMPs straddle
+        # sectors too.
+        "cmps": {
+            "CH Georges Daumézon, Bouguenais": None,
+            "CH de Saint Nazaire - Site d’Heinlex, Saint-Nazaire": None,
+            "CHU de Nantes – Hôpital Saint Jacques, Nantes": None,
+            "CHI Redon-Carentoir, Redon": "35G11",
+            "Centre Médico-Psychologique (CMP) pour adolescents (13 - 17 ans), Nantes": "44I05",
+            "Centre Médico-Psychologique (CMP) pour enfants (0 - 5 ans), Nantes": "44I05",
+            "Centre Médico-Psychologique (CMP) pour enfants et adolescents (6 - 12 ans), Nantes": "44I05",
+            "Centre Médico-Psychologique (CMP) pour enfants et adolescents, Blain": "44I05",
+            "Centre Médico-Psychologique (CMP) pour enfants et adolescents, Châteaubriant": "44I05",
+            "Centre Médico-Psychologique (CMP) pour adultes, Châteaubriant": "44G12",
+            "Centre médico-psychologique (CMP) pour adultes, Ancenis - Saint-Géréon": "44G13",
+            "Centre médico-psychologique (CMP) pour adultes, Héric": None,
+            "Centre médico-psychologique (CMP) pour adultes, Nort-sur-Erdre": None,
+            "Centre médico-psychologique (CMP) pour adultes, Pontchâteau": "44G14",
+            "Centre médico-psychologique (CMP) pour adultes, Savenay": None,
+        },
+    },
 }
 
 
