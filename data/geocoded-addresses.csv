@@ -1651,11 +1651,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 62,"145, rue Salengro, 62110 Hénin-Beaumont",50.41818,2.95103,0.84,housenumber,Rue Roger Salengro,62110,Hénin-Beaumont,,62427
 62,"147, rue Buridan, 62400 Béthune",50.52847,2.63223,0.83,housenumber,Rue Jean Buridan,62400,Béthune,,62119
 62,"163, rue du chemin vert, 62200 Boulogne-sur-Mer",50.73529,1.60805,0.98,housenumber,Rue du Chemin Vert,62200,Boulogne-sur-Mer,,62160
+62,"17, rue Gabriel Péri, 62600 Berck",50.40661,1.56817,0.96,housenumber,Rue Gabriel Péri,62600,Berck,,62108
 62,"18, rue Maquétra, 62280 Saint-Martin-Boulogne",50.72695,1.62198,0.91,housenumber,Rue de Maquetra,62280,Saint-Martin-Boulogne,,62758
 62,"195, boulevard Basly, 62400 Béthune",50.53987,2.62879,0.57,housenumber,Rue Emile Basly,62400,Béthune,,62119
 62,"2, rue Pasteur, 62260 Auchel",50.50513,2.46986,0.96,housenumber,Rue Pasteur,62260,Auchel,,62048
 62,"2, rue des remparts, 62190 Lillers",50.56317,2.48004,0.90,street,Rue des Remparts,62190,Lillers,,62516
 62,"20 rue de Sailly, 62290 Nœux-les-Mines",50.48190,2.66739,0.89,street,Rue de Sailly,62290,Nœux-les-Mines,,62617
+62,"25B, rue du 19 mars 1962, 62770 Auchy-les-Hesdin",50.40283,2.09816,0.87,housenumber,Rue du 19 Mars 1962,62770,Auchy-lès-Hesdin,,62050
 62,"3, place Navarin, 62200 Boulogne-sur-Mer",50.72720,1.60682,0.92,street,Place Navarin,62200,Boulogne-sur-Mer,,62160
 62,"3, rue de l'Arsenal, 62500 Saint-Omer",50.75167,2.26664,0.96,housenumber,Rue de l’Arsenal,62500,Saint-Omer,,62765
 62,"3, rue des déportés, 62210 Avion",50.42310,2.83682,0.95,housenumber,Rue des Deportes,62210,Avion,,62065
@@ -1663,6 +1665,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 62,"303, chemin de Jérusalem, 62110 Hénin-Beaumont",50.43945,2.95852,0.89,street,Chemin de Jérusalem,62110,Hénin-Beaumont,,62427
 62,"36, rue d'Achicourt, 62000 Arras",50.28380,2.77154,0.97,housenumber,Rue d'Achicourt,62000,Arras,,62041
 62,"39, rue Edmond Hédouin, 62200 Boulogne-sur-Mer",50.72020,1.61174,0.97,housenumber,Rue Edmond Hedouin,62200,Boulogne-sur-Mer,,62160
+62,"40, rue du Mont Levin, 62630 Étaples",50.52018,1.64333,0.80,street,Ruelle du Mont Levin,62630,Étaples,,62318
 62,"42, boulevard Foch, 62120 Aire-sur-la-Lys",50.63690,2.39687,0.97,housenumber,Boulevard Foch,62120,Aire-sur-la-Lys,,62014
 62,"44 bis, rue de la République, 62450 Bapaume",50.10332,2.85587,0.80,street,Rue de la République,62450,Bapaume,,62080
 62,"46, route de La Bassée, 62300 Lens",50.43710,2.82156,0.98,housenumber,Route de la Bassée,62300,Lens,,62498

@@ -19,8 +19,8 @@ kind (adult "a", child "c"), and never overrides it:
   page), shown by the app next to the map link and counted by coverage.py;
 - the map gives a sector the document does not: a "mismatch" issue
   (issues.py), one per department, kind and pair of sector sets, e.g. one
-  issue for the 257 communes of the Pas-de-Calais in 62I08 for the arrêté
-  and 62I02 for the map;
+  issue for Dechy, Roucourt, Sin-le-Noble and Waziers, in 59G27 for one
+  source and 59G28 for the other;
 - one of them splits the commune into more sectors than the other gives
   (the arrêté for the child sectors of Valenciennes, the map for the adult
   ones of Cambrai, which the arrêté lists under one): more precise, neither
@@ -58,6 +58,7 @@ from pathlib import Path
 
 from loguru import logger
 
+from anap_parser import RENUMBERED
 from communes import normalize_name
 from departments import sector_dept
 from issues import base_codes, make_issue, mismatch_text, quoted
@@ -1997,6 +1998,80 @@ def arrete_doc(rows: list, renamed: dict[str, str]) -> dict[str, dict[str, list[
     for official, printed in renamed.items():
         if printed in out:
             out[official] = out[printed]
+    return out
+
+
+def renumber_issues(
+    *, moved: list, doc: dict[str, dict[str, list[tuple[str, int]]]], keys: list[str], sectors: dict[str, dict], guides: dict[str, dict], names: dict[str, str],
+    moves: dict[str, list[tuple[str, str]]],
+) -> list[dict]:
+    """
+    One "mismatch" issue per child sector of anap_parser.RENUMBERED: the
+    communes the official documents move out of the map's sector.
+
+    Examples
+    --------
+    >>> from anap_parser import AnapRow
+    >>> guides = {"arr": {"name": "Arrêté"}, "ann": {"name": "Annuaire"}}
+    >>> [i] = renumber_issues(moved=[AnapRow("62108", "BERCK", "62G01", "62I02", "x", "y")],
+    ...     doc={"62108": {"c": [("62I08", 133)]}}, keys=["arr", "ann"], sectors={"62I08": {"page": 43}}, guides=guides,
+    ...     names={"62108": "Berck"}, moves={})
+    >>> i["codes"], i["src"][:2], i["text"][:62]
+    (['62I02', '62I08'], [['arr', 133, 'Secteur enfant'], ['ann', 43, 'Secteur enfant']], 'Pour Berck, la carte ANAP donne le secteur enfant 62I02, mais ')
+
+    Parameters
+    ----------
+    moved : list[anap_parser.AnapRow]
+        The rows anap_parser.renumber_rows moved, before the move.
+    doc : dict[str, dict[str, list[tuple[str, int]]]]
+        arrete_doc of the official document that moved them.
+    keys : list[str]
+        Keys in "guides" of that document, then of the one with the CMPs of
+        the new sector, e.g. ["hdf-arrete", "f2rsm-cmp"].
+    sectors : dict[str, dict]
+        Sector entries, for the page of the new sector in the second one.
+    guides : dict[str, dict]
+        Sources of the data file.
+    names : dict[str, str]
+        INSEE -> official commune name, e.g. {"62318": "Étaples"}.
+    moves : dict[str, list[tuple[str, str]]]
+        anap_parser.read_moves: the rows of merged communes count for the
+        current one (Huby-Saint-Leu, 62461, for Hesdin-la-Forêt, 62447).
+
+    Returns
+    -------
+    list[dict]
+        The issues, e.g. for 257 communes of the Pas-de-Calais coast.
+    """
+    by_move: dict[tuple[str, str], list] = {}
+    for r in moved:
+        new = RENUMBERED[r.child][0]
+        by_move.setdefault((r.child, new), []).append(r)
+    current = {old: new for new, olds in moves.items() for old, _ in olds}
+    out = []
+    for (old, new), rows in sorted(by_move.items()):
+        first = rows[0]
+        insee = list(dict.fromkeys(current.get(r.insee, r.insee) for r in rows))
+        who = spell_names([names[i] for i in insee])
+        sources = " et ".join(quoted(source_name(guides[k])) for k in keys)
+        out.append(
+            make_issue(
+                kind="mismatch",
+                d=sector_dept(new),
+                insee=insee,
+                codes=[old, new],
+                text=(
+                    f"Pour {who}, la carte ANAP donne le secteur enfant {old}, mais {sources} donnent {new}, "
+                    "secteur absent de la carte : c'est celui retenu ici, avec ses CMP. "
+                    "En cas de doute, appelez le CMP indiqué, il vous orientera."
+                ),
+                src=[
+                    [keys[0], doc[first.insee]["c"][0][1], "Secteur enfant"],
+                    [keys[1], sectors[new]["page"], "Secteur enfant"],
+                    ["anap", first.insee, "Carte ANAP"],
+                ],
+            )
+        )
     return out
 
 

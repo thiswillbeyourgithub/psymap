@@ -219,7 +219,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.464.0"
+__version__ = "0.465.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -229,7 +229,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import merge_data, read_data, write_data  # noqa: E402
 from downloads import BROWSER_UA  # noqa: E402
 from street_tables import STREET_SOURCES, add_street_table, read_table  # noqa: E402
-from anap_parser import ANAP_SOURCE, SOURCE_KEYS, add_anap, read_moves, read_rows  # noqa: E402
+from anap_parser import ANAP_SOURCE, SOURCE_KEYS, add_anap, read_moves, read_rows, renumber_rows  # noqa: E402
 from departments import DEPT_NAMES, sector_dept  # noqa: E402
 from llm_pages import render_pages  # noqa: E402
 from changelog import load_changelog  # noqa: E402
@@ -253,7 +253,7 @@ from finess_parser import attach as attach_finess  # noqa: E402
 from transcribed_cmps import read_transcribed_cmps  # noqa: E402
 from websites import add_websites, read_websites, website_counts  # noqa: E402
 from geocode import accept, add_positions, geocode, geocoded_addresses, read_positions, read_towns, write_positions  # noqa: E402
-from commune_checks import COMMUNE_TOOLS, arrete_doc, cross_check, read_check_rows, tool_doc, transcribed_docs  # noqa: E402
+from commune_checks import COMMUNE_TOOLS, arrete_doc, cross_check, read_check_rows, renumber_issues, tool_doc, transcribed_docs  # noqa: E402
 from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps, finess_unlisted  # noqa: E402
@@ -1394,7 +1394,7 @@ def add_cmps(
         if found:
             sectors[code].update(g=key, page=found[0].page, st=cmp_structures(found))
     # Expected (tests/test_france.py): the F2RSM annuaire of February 2025
-    # has 62I08, whose communes ANAP gives to 62I02, and no CMP for 59G17
+    # has no CMP for 59G17
     # and 80G08; the Régnier leaflet has the adolescent
     # intersector I09 and none of the sectors of the Saint-Malo and Redon
     # hospitals (35G01, 35G02, 35G11, 35I01); the Marchant leaflet only has
@@ -1637,7 +1637,11 @@ def build() -> None:
     # reviewed before use.
     check_pdf(path=ANAP_FILE, expected=ANAP_SOURCE["sha256"], label="ANAP")
     local = {*GUIDES, *HDF_DEPTS}
-    anap_rows = read_rows(ANAP_FILE)
+    # The arrêté of the Nord, Pas-de-Calais and Somme, whose communes come
+    # from the map: it moves the communes of a sector absent from the map
+    # (anap_parser.RENUMBERED), and checks all the others (cross_check).
+    hdf_doc = arrete_doc(parse_arrete(open_pdf(source_path("hdf-arrete")), set(CMP_ONLY_DEPTS)), ARRETE_INSEE)
+    anap_rows, renumbered = renumber_rows(read_rows(ANAP_FILE), hdf_doc)
     anap_moves = read_moves(ANAP_MOVES_FILE)
     france_codes = add_anap(
         entries=table.entries,
@@ -1672,6 +1676,15 @@ def build() -> None:
         key="f2rsm-cmp",
         depts=set(CMP_ONLY_DEPTS),
         cmps=parse_annuaire(open_pdf(source_path("f2rsm-cmp")), set(CMP_ONLY_DEPTS)),
+    )
+    issues += renumber_issues(
+        moved=renumbered,
+        doc=hdf_doc,
+        keys=["hdf-arrete", "f2rsm-cmp"],
+        sectors=sectors,
+        guides=guides,
+        names={e["insee"]: e["name"] for e in table.entries},
+        moves=anap_moves,
     )
     issues += add_cmps(
         sectors=sectors,
@@ -1768,7 +1781,7 @@ def build() -> None:
     issues += cross_check(
         entries=table.entries,
         key="hdf-arrete",
-        doc=arrete_doc(parse_arrete(open_pdf(source_path("hdf-arrete")), set(CMP_ONLY_DEPTS)), ARRETE_INSEE),
+        doc=hdf_doc,
         guides=guides,
     )
     for key, doc in transcribed_docs(read_check_rows(), table.entries).items():

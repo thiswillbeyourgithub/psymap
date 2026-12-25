@@ -177,8 +177,10 @@ def test_f2rsm_cmps(france: dict) -> None:
     """Every ANAP sector of the 59, 62 and 80 has its F2RSM CMPs, except the
     known gaps, and nowhere else. Checked by hand in the annuaire (page 38):
     59I13, the child sector of Wattrelos, has a CMP at Roubaix, with its
-    phone. 62I08 (Berck in the arrêté) is not a sector: ANAP gives its
-    communes to 62I02, so its CMPs (Berck, Étaples) are not shown."""
+    phone. 62I08, absent from the map, is the sector of Berck (62108) for
+    the arrêté and the annuaire (anap_parser.RENUMBERED): it has their CMPs
+    at Auchy-lès-Hesdin, Berck and Étaples (pages 43, 46), and the EPSM de
+    Camiers."""
     for code, s in france["sectors"].items():
         if code in F2RSM_OVERRIDDEN:
             assert s["g"] == F2RSM_OVERRIDDEN[code], code
@@ -190,7 +192,11 @@ def test_f2rsm_cmps(france: dict) -> None:
     # ">=": the structures also have their position ("ll", geocode.py).
     roubaix = {"n": "CMP infanto-juvénile", "a": "304, avenue Alfred Motte, 59100 Roubaix", "p": ["03 20 75 09 81"]}
     assert any(st.items() >= roubaix.items() for st in s["st"])
-    assert "62I08" not in france["sectors"]
+    s = france["sectors"]["62I08"]
+    assert s["g"] == "f2rsm-cmp" and s["att"] == "Établissement désigné : EPSM IDAC de Camiers"
+    assert {st["a"].rsplit(" ", 1)[-1] for st in s["st"]} == {"Auchy-les-Hesdin", "Berck", "Étaples"}
+    berck = next(c for c in france["communes"] if c["insee"] == "62108")
+    assert {p["c"] for p in berck["parts"]} == {"62I08"}
 
 
 def test_regnier_cmps(france: dict) -> None:
@@ -255,13 +261,13 @@ def test_toulouse_overlaps_are_issues(france: dict) -> None:
 def test_cmp_gaps_are_issues(france: dict) -> None:
     """The sectors a regional CMP document has no CMP for carry a "nocmp"
     issue (shown on their card), and the CMPs of the sectors the map does
-    not know (62I08 of the F2RSM annuaire, the adolescent intersector 35I09
-    of the Régnier leaflet) an "orphan" one (status page)."""
+    not know (the adolescent intersector 35I09 of the Régnier leaflet) an
+    "orphan" one (status page)."""
     nocmp = {c for i in france["issues"] if i["kind"] == "nocmp" for c in i["codes"]}
     assert NO_F2RSM_CMP <= nocmp
     assert {"31I01", "31I02", "31I03"} <= nocmp
     orphans = {c for i in france["issues"] if i["kind"] == "orphan" for c in i["codes"]}
-    assert orphans == {"62I08", "35I09"}
+    assert orphans == {"35I09"}
     # A nocmp issue names a sector of the file, so the app shows it.
     assert nocmp <= set(france["sectors"])
 
@@ -272,14 +278,18 @@ def test_hdf_arrete_cross_check(france: dict) -> None:
     kinds, the Pas-de-Calais child renumbering (62I08 in the arrêté, 62I02
     on the map) is one issue for all its communes, Berck among them, and
     Cambrai, split by the map but not by the arrêté, is neither for the
-    adult sector."""
+    adult sector. Berck is confirmed for both kinds, its child sector being
+    renumbered (anap_parser.RENUMBERED), and the renumbering is one issue
+    citing the arrêté, the annuaire and the map."""
     by_insee = {c["insee"]: c for c in france["communes"]}
     assert by_insee["80021"]["chk"] == [["a", "hdf-arrete", by_insee["80021"]["chk"][0][2]], ["c", "hdf-arrete", by_insee["80021"]["chk"][1][2]]]
     assert [k for k, *_ in by_insee["59122"]["chk"]] == ["c"]
     checks = [i for i in france["issues"] if i["src"][0][0] == "hdf-arrete"]
     assert not [i for i in checks if "59122" in i["insee"]]
+    assert [k for k, *_ in by_insee["62108"]["chk"]] == ["a", "c"]
     (berck,) = [i for i in checks if "62108" in i["insee"]]
     assert berck["kind"] == "mismatch" and berck["codes"] == ["62I02", "62I08"] and len(berck["insee"]) > 250
+    assert [k for k, *_ in berck["src"]] == ["hdf-arrete", "f2rsm-cmp", "anap"]
     # Nearly all of the Somme is confirmed for both kinds.
     somme = [c for c in france["communes"] if c["d"] == "80"]
     assert sum(len(c.get("chk", [])) == 2 for c in somme) > 0.95 * len(somme)

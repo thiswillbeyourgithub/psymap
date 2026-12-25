@@ -27,7 +27,7 @@ Kinds found (KINDS):
   guide, ARS arrêté) and the ANAP map give different sectors, e.g. Trappes
   (78) in 78I05 for the Psycom guide and 78I04 for ANAP.
 - "nocmp" and "orphan" (cmp_gaps): an ANAP sector the regional CMP document
-  has no CMP for (59G17), or a CMP of a sector the map does not know (62I08).
+  has no CMP for (59G17), or a CMP of a sector the map does not know (35I09).
 - "unlisted" (finess_unlisted): a CMP of the FINESS repertory whose address
   no structure of the primary source has, e.g. the CMP of Maisons-Alfort at
   72 avenue Gambetta, absent from the 2018 guide of the Val-de-Marne: an
@@ -405,7 +405,7 @@ def cmp_gaps(
     without : list[str]
         ANAP sectors the document has no CMP for, e.g. ["59G17"].
     orphans : list[Cmp]
-        CMPs of sectors the map does not know, e.g. the 62I08 ones.
+        CMPs of sectors the map does not know, e.g. the 35I09 ones.
 
     Returns
     -------
@@ -438,7 +438,7 @@ def cmp_gaps(
     for c in orphans:
         by_code.setdefault(c.code, []).append(c)
     for code, cmps in sorted(by_code.items()):
-        # "CMP infanto-juvénile (pages 43, 46)": the 62I08 CMPs share a name.
+        # "CMP infanto-juvénile (pages 43, 46)": the CMPs of a sector can share a name.
         names = ", ".join(dict.fromkeys(c.name for c in cmps))
         pages = sorted({c.page for c in cmps})
         listed = f"{names} (page{'s' if len(pages) > 1 else ''} {', '.join(map(str, pages))})"

@@ -5,6 +5,7 @@ pinned copy of its document (unless scanned), and resolve to one commune of
 its department.
 """
 
+import doctest
 import sys
 from pathlib import Path
 
@@ -134,3 +135,11 @@ def test_tool_cmps_are_sectors_of_their_department(key: str, france: dict) -> No
         for n, c in tool["cmps"].items()
         if c is not None and (c not in france["sectors"] or (france["sectors"][c]["d"] not in tool["depts"] and c not in near))
     }
+
+
+def test_doctests() -> None:
+    """The examples of commune_checks.py hold (anap_parser.renumber_rows,
+    commune_checks.renumber_issues...)."""
+    import commune_checks
+
+    assert doctest.testmod(commune_checks).failed == 0

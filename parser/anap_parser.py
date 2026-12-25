@@ -110,6 +110,16 @@ CODE_FIXES: dict[tuple[str, str], str] = {
 # établissement the map pairs with the new code.
 SECTOR_SWAPS: dict[str, str] = {"03I02": "03I03", "03I03": "03I02"}
 
+# Child sectors the map gives to communes that the newer official documents
+# give to a sector absent from the map, as {map code: (official code,
+# établissement)}. The Pas-de-Calais coast (Berck, Étaples, Montreuil): the
+# map has 62I02 (Boulogne), while the ARS arrêté (December 2023) and the
+# F2RSM CMP annuaire (February 2025) both have 62I08, with its CMPs at Berck
+# and Étaples, all of the EPSM de Camiers. renumber_rows moves the rows the
+# arrêté gives to the new code; the établissement is named as on the map
+# (7 of the rows name CH Arras or EPSM St Venant, the arrêté IDAC de Camiers).
+RENUMBERED: dict[str, tuple[str, str]] = {"62I02": ("62I08", "EPSM IDAC de Camiers")}
+
 # Words kept in lower case by clean_name, unless first.
 SMALL_WORDS = {"sur", "sous", "en", "le", "la", "les", "de", "du", "des", "aux", "au", "et", "lès", "lez", "d", "l"}
 
@@ -204,6 +214,38 @@ def swap_sectors(row: AnapRow, etabs: dict[str, str]) -> AnapRow:
 
     (adult, adult_etab), (child, child_etab) = swap(row.adult, row.adult_etab), swap(row.child, row.child_etab)
     return replace(row, adult=adult, child=child, adult_etab=adult_etab, child_etab=child_etab)
+
+
+def renumber_rows(rows: list[AnapRow], official: dict[str, dict[str, list[tuple[str, int]]]]) -> tuple[list[AnapRow], list[AnapRow]]:
+    """
+    Apply RENUMBERED: the child code of a row becomes the official one when
+    the official document gives it to that commune.
+
+    >>> rows = [AnapRow("62108", "BERCK", "62G01", "62I02", "x", "CH Arras"), AnapRow("62160", "BOULOGNE", "62G02", "62I02", "x", "y")]
+    >>> out, moved = renumber_rows(rows, {"62108": {"c": [("62I08", 133)]}, "62160": {"c": [("62I02", 134)]}})
+    >>> [(r.child, r.child_etab) for r in out], [r.name for r in moved]
+    ([('62I08', 'EPSM IDAC de Camiers'), ('62I02', 'y')], ['BERCK'])
+
+    Parameters
+    ----------
+    rows : list[AnapRow]
+        read_rows(ANAP_FILE).
+    official : dict[str, dict[str, list[tuple[str, int]]]]
+        INSEE -> kind -> [(sector code, page)], commune_checks.arrete_doc.
+
+    Returns
+    -------
+    tuple[list[AnapRow], list[AnapRow]]
+        The rows, renumbered, and the original rows that were.
+    """
+    out, moved = [], []
+    for r in rows:
+        new = RENUMBERED.get(r.child)
+        if new and new[0] in {code for code, _ in official.get(r.insee, {}).get("c", [])}:
+            moved.append(r)
+            r = replace(r, child=new[0], child_etab=new[1])
+        out.append(r)
+    return out, moved
 
 
 def read_rows(path: Path) -> list[AnapRow]:

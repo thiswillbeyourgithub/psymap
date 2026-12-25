@@ -6,6 +6,8 @@ The real-data invariants of the ANAP records are in tests/test_france.py.
 Written with Claude Code.
 """
 
+import doctest
+
 import pytest
 
 from anap_parser import CODE_FIXES, ANAP_SOURCE, SOURCE_KEYS, AnapRow, add_anap, clean_name, commune_parts, read_rows, sector_code
@@ -148,3 +150,11 @@ def test_source_link_template() -> None:
     assert ANAP_SOURCE["link"].count("{}") == 1 and ANAP_SOURCE["at"].count("{}") == 1
     assert ANAP_SOURCE["link"].format("01001").startswith("https://public.tableau.com/")
     assert "Code%20INSEE=01001" in ANAP_SOURCE["link"].format("01001")
+
+
+def test_doctests() -> None:
+    """The examples of anap_parser.py hold (anap_parser.renumber_rows,
+    commune_checks.renumber_issues...)."""
+    import anap_parser
+
+    assert doctest.testmod(anap_parser).failed == 0

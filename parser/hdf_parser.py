@@ -68,11 +68,11 @@ HDF_DEPTS: dict[str, str] = {d: DEPT_NAMES[d] for d in ("60", "02")}
 
 # Departments whose communes come from the ANAP map (france.jsonl, see
 # anap_parser.py) but whose sectors get their CMPs from the F2RSM annuaire.
-# The arrêté is not used there: besides its unhandled city splits, it is
-# older than the ANAP map and disagrees with it on 267 commune rows of these
-# departments (258 of them child sectors of the 62, e.g. Berck, 62108: 62I08
-# in the arrêté, 62I02 for ANAP), while the 2025 annuaire agrees with ANAP
-# where the arrêté is outdated (59I13, Wattrelos, absent from the arrêté).
+# The arrêté is not their source, because of its unhandled city splits: it
+# only checks the map (commune_checks.cross_check), and moves the child
+# communes of the Pas-de-Calais coast to 62I08, absent from the map but in
+# the 2025 annuaire (anap_parser.RENUMBERED). Elsewhere the annuaire agrees
+# with ANAP where the arrêté is outdated (59I13, Wattrelos, absent from it).
 CMP_ONLY_DEPTS: dict[str, str] = {d: DEPT_NAMES[d] for d in ("59", "62", "80")}
 
 # Official communes (geo.api.gouv.fr) whose INSEE code is not the one of
