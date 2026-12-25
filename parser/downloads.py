@@ -4,9 +4,12 @@ scripts (fetch_anap.py, fetch_finess.py, fetch_*_streets.py).
 """
 
 import gzip
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
+
+from loguru import logger
 
 # Some servers refuse the Python user agent (GHU Paris answers 403, the
 # Tableau server and INSEE refuse some non-browser ones): every request
@@ -14,16 +17,31 @@ import urllib.request
 BROWSER_UA = "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
 
 
-def get(url: str, timeout: int = 120, data: dict[str, str] | None = None) -> bytes:
+def get(url: str, timeout: int = 120, data: dict[str, str] | None = None, headers: dict[str, str] | None = None, tries: int = 1) -> bytes:
     """
     The body of a GET request, or of a POST of the form `data` if given,
-    with a browser user agent.
+    with a browser user agent and the extra `headers` (the Drupal AJAX
+    forms of fetch_pp33_communes.py answer an empty result without
+    "X-Requested-With").
 
     The body is asked gzipped (a search page of the EPSM de la Sarthe weighs
-    850 kB, 150 kB gzipped) and returned decompressed.
+    850 kB, 150 kB gzipped) and returned decompressed. A request failing
+    (a server timing out once every few hundred requests) is sent again
+    after a pause, up to `tries` times in all.
     """
+    for attempt in range(1, tries):
+        try:
+            return get_once(url, timeout, data, headers)
+        except OSError as e:
+            logger.warning(f"{url}: {e}, try {attempt + 1} of {tries} in {30 * attempt} s")
+            time.sleep(30 * attempt)
+    return get_once(url, timeout, data, headers)
+
+
+def get_once(url: str, timeout: int, data: dict[str, str] | None, headers: dict[str, str] | None) -> bytes:
+    """One try of get."""
     body = urllib.parse.urlencode(data).encode() if data is not None else None
-    req = urllib.request.Request(url, body, headers={"User-Agent": BROWSER_UA, "Accept-Encoding": "gzip"})
+    req = urllib.request.Request(url, body, headers={"User-Agent": BROWSER_UA, "Accept-Encoding": "gzip", **(headers or {})})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         body = resp.read()
         return gzip.decompress(body) if resp.headers.get("Content-Encoding") == "gzip" else body
