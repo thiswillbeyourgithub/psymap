@@ -1068,6 +1068,58 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "CMPE Oléron": "17I03",
         },
     },
+    "cpa01-communes": {
+        "name": "annuaire cartographique du Centre Psychothérapique de l'Ain",
+        "title": "Centre Psychothérapique de l'Ain",
+        # article:modified_time 2023-09-07 of the search page.
+        "edition": "septembre 2023",
+        "url": "https://www.cpa01.fr/consultations/?cartographie",
+        "link": "https://www.cpa01.fr/consultations/?cartographie",
+        # "{}" is the commune id of the search, stored as the check's page.
+        "at": "commune « {} » de la recherche",
+        "sha256": "e1b2015dcb0a25710d3ca971383c8418b1611d949954c656d992f6f13a8fb39a",
+        "file": commune_tool_file("cpa01"),
+        "depts": ["01"],
+        "partial": False,
+        # Former communes merged since (the communes nouvelles take their
+        # name), and two typos.
+        "renames": {
+            "Arbigneu": "Arboys en Bugey",
+            "Bellegarde sur Valserine": "Valserhône",
+            "Belmont-Luthézieu": "Valromey-sur-Séran",
+            "Bâgé-la-Ville": "Bâgé-Dommartin",
+            "Chavannes-sur-Suran": "Nivigne et Suran",
+            "Cormoranche en Bugey": "Plateau d'Hauteville",
+            "Cras-sur-Reyssouze": "Bresse Vallons",
+            "Culoz": "Culoz-Béon",
+            "Hautevlle-Lompnès": "Plateau d'Hauteville",
+            "Hotonnes": "Haut Valromey",
+            "Treffort": "Val-Revermont",
+            "Virieu-le-Petit": "Arvière-en-Valromey",
+        },
+        # The ANAP sector of the CMP, the one of all its communes; the child
+        # CMPs are all of 01I01.
+        "cmps": {
+            "CMP Ambérieu-en-Bugey": "01G04",
+            "CMP Bellegarde-sur-Valserine": "01G03",
+            "CMP Belley": "01G04",
+            "CMP Bourg-en-Bresse": "01G01",
+            "CMP Châtillon-sur-Chalaronne": "01G02",
+            "CMP Ferney-Voltaire": "01G03",
+            "CMP Montluel": "01G04",
+            "CMP Montrevel-en-Bresse": "01G02",
+            "CMP Oyonnax": "01G03",
+            "CMPIJ Ambérieu-en-Bugey": "01I01",
+            "CMPIJ Bellegarde-sur-Valserine": "01I01",
+            "CMPIJ Belley": "01I01",
+            "CMPIJ Bourg-en-Bresse": "01I01",
+            "CMPIJ Châtillon-sur-Chalaronne": "01I01",
+            "CMPIJ Ferney-Voltaire": "01I01",
+            "CMPIJ Oyonnax": "01I01",
+            "CMPIJ Saint-Maurice-de-Beynost": "01I01",
+            "CMPIJ Trévoux": "01I01",
+        },
+    },
 }
 
 
