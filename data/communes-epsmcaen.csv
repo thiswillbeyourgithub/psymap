@@ -1,0 +1,878 @@
+id,commune,age,cmp
+14600 Ablon,Ablon 14600,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14600 Ablon,Ablon 14600,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14220 Acqueville,Acqueville 14220,a,CMP Yves Guillou (Caen) / CMP Falaise
+14220 Acqueville,Acqueville 14220,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14210 Amaye-sur-Orne,Amaye-sur-Orne 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Amaye-sur-Orne,Amaye-sur-Orne 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14310 Amaye-sur-Seulles,Amaye-sur-Seulles 14310,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14860 Amfreville,Amfreville 14860,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14860 Amfreville,Amfreville 14860,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14430 Angerville,Angerville 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Angerville,Angerville 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14220 Angoville,Angoville 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Angoville,Angoville 14220,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14610 Anisy,Anisy 14610,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14430 Annebault,Annebault 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Annebault,Annebault 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Arganchy,Arganchy 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14370 Argences,Argences 14370,a,CMP Carmélites
+14370 Argences,Argences 14370,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14117 Arromanches-les-Bains,Arromanches-les-Bains 14117,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14960 Asnelles,Asnelles 14960,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14710 Asnieres-en-Bessin,Asnieres-en-Bessin 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14640 Auberville,Auberville 14640,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14640 Auberville,Auberville 14640,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14700 Aubigny,Aubigny 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Aubigny,Aubigny 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14250 Audrieu,Audrieu 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14520 Aure sur mer,Aure sur mer 14520,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14240 Aurseulles,Aurseulles 14240,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14280 Authie,Authie 14280,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14340 Auvillars,Auvillars 14340,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14340 Auvillars,Auvillars 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14210 Avenay,Avenay 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Avenay,Avenay 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14490 Balleroy-sur-Drôme,Balleroy-sur-Drôme 14490,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14940 Banneville-la-Campagne,Banneville-la-Campagne 14940,a,CMP Carmélites
+14940 Banneville-la-Campagne,Banneville-la-Campagne 14940,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14480 Banville,Banville 14480,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14220 Barbery,Barbery 14220,a,CMP Yves Guillou (Caen) / CMP Falaise
+14220 Barbery,Barbery 14220,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14400 Barbeville,Barbeville 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14600 Barneville-la-Bertran,Barneville-la-Bertran 14600,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14600 Barneville-la-Bertran,Barneville-la-Bertran 14600,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14210 Baron-sur-Odon,Baron-sur-Odon 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Baron-sur-Odon,Baron-sur-Odon 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14620 Barou-en-Auge,Barou-en-Auge 14620,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14620 Barou-en-Auge,Barou-en-Auge 14620,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14610 Basly,Basly 14610,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14670 Basseneville,Basseneville 14670,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14670 Basseneville,Basseneville 14670,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14860 Bavent,Bavent 14860,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14860 Bavent,Bavent 14860,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Bayeux,Bayeux 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14480 Bazenville,Bazenville 14480,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14340 Beaufour-Druval,Beaufour-Druval 14340,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14340 Beaufour-Druval,Beaufour-Druval 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14620 Beaumais,Beaumais 14620,a,CMP Yves Guillou (Caen) / CMP Falaise
+14620 Beaumais,Beaumais 14620,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14380 Beaumesnil,Beaumesnil 14380,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14380 Beaumesnil,Beaumesnil 14380,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14950 Beaumont-en-Auge,Beaumont-en-Auge 14950,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14950 Beaumont-en-Auge,Beaumont-en-Auge 14950,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14270 Belle vie en auge,Belle vie en auge 14270,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14270 Belle vie en auge,Belle vie en auge 14270,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14370 Bellengreville,Bellengreville 14370,a,CMP Carmélites
+14370 Bellengreville,Bellengreville 14370,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14910 Benerville-sur-Mer,Benerville-sur-Mer 14910,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14910 Benerville-sur-Mer,Benerville-sur-Mer 14910,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14970 Benouville,Benouville 14970,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14440 Beny-sur-Mer,Beny-sur-Mer 14440,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14710 Bernesq,Bernesq 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14170 Bernieres-d’Ailly,Bernieres-d’Ailly 14170,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14170 Bernieres-d’Ailly,Bernieres-d’Ailly 14170,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14990 Bernieres-sur-Mer,Bernieres-sur-Mer 14990,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14100 Beuvillers,Beuvillers 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Beuvillers,Beuvillers 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14430 Beuvron-en-Auge,Beuvron-en-Auge 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Beuvron-en-Auge,Beuvron-en-Auge 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14112 Bieville-Beuville,Bieville-Beuville 14112,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14550 Blainville-sur-Orne,Blainville-sur-Orne 14550,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14130 Blangy-le-Château,Blangy-le-Château 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Blangy-le-Château,Blangy-le-Château 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Blay,Blay 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14910 Blonville-sur-Mer,Blonville-sur-Mer 14910,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14910 Blonville-sur-Mer,Blonville-sur-Mer 14910,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14340 Bonnebosq,Bonnebosq 14340,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14340 Bonnebosq,Bonnebosq 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14130 Bonneville-la-Louvet,Bonneville-la-Louvet 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Bonneville-la-Louvet,Bonneville-la-Louvet 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14800 Bonneville-sur-Touques,Bonneville-sur-Touques 14800,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14800 Bonneville-sur-Touques,Bonneville-sur-Touques 14800,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14700 Bonnoeil,Bonnoeil 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14420 Bons-Tassilly,Bons-Tassilly 14420,a,CMP Yves Guillou (Caen) / CMP Falaise
+14420 Bons-Tassilly,Bons-Tassilly 14420,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14210 Bougy,Bougy 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Bougy,Bougy 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14220 Boulon,Boulon 14220,a,CMP Yves Guillou (Caen) / CMP Falaise
+14220 Boulon,Boulon 14220,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14430 Bourgeauville,Bourgeauville 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Bourgeauville,Bourgeauville 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14540 Bourguebus,Bourguebus 14540,a,CMP Yves Guillou (Caen) / CMP Falaise
+14540 Bourguebus,Bourguebus 14540,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14430 Branville,Branville 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Branville,Branville 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14260 Bremoy,Bremoy 14260,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14190 Bretteville-le-Rabet,Bretteville-le-Rabet 14190,a,CMP Yves Guillou (Caen) / CMP Falaise
+14190 Bretteville-le-Rabet,Bretteville-le-Rabet 14190,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14680 Bretteville-sur-Laize,Bretteville-sur-Laize 14680,a,CMP Yves Guillou (Caen) / CMP Falaise
+14680 Bretteville-sur-Laize,Bretteville-sur-Laize 14680,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14760 Bretteville-sur-Odon,Bretteville-sur-Odon 14760,a,CMP Yves Guillou (Caen) / CMP Falaise
+14760 Bretteville-sur-Odon,Bretteville-sur-Odon 14760,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14860 Breville-les-Monts,Breville-les-Monts 14860,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14860 Breville-les-Monts,Breville-les-Monts 14860,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14710 Bricqueville,Bricqueville 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14160 Brucourt,Brucourt 14160,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14160 Brucourt,Brucourt 14160,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14250 Buceels,Buceels 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14390 Cabourg,Cabourg 14390,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14390 Cabourg,Cabourg 14390,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14630 Cagny,Cagny 14630,a,Centre Médico-Psychologique Folie Couvrechef / Centre Médico-Psychologique du Calvaire Saint-Pierre
+14630 Cagny,Cagny 14630,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14240 Cahagnes,Cahagnes 14240,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14490 Cahagnolles,Cahagnolles 14490,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14610 Cairon,Cairon 14610,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14610 Cambes-en-Plaine,Cambes-en-Plaine 14610,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14340 Cambremer,Cambremer 14340,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14340 Cambremer,Cambremer 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14500 Campagnolles,Campagnolles 14500,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14500 Campagnolles,Campagnolles 14500,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14490 Campigny,Campigny 14490,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14800 Canapville,Canapville 14800,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14800 Canapville,Canapville 14800,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14230 Canchy,Canchy 14230,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14370 Canteloup,Canteloup 14370,a,CMP Carmélites
+14370 Canteloup,Canteloup 14370,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14740 Carcagny,Carcagny 14740,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14230 Cardonville,Cardonville 14230,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14650 Carpiquet,Carpiquet 14650,a,CMP Yves Guillou (Caen) / CMP Falaise
+14650 Carpiquet,Carpiquet 14650,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14330 Cartigny-l’epinay,Cartigny-l’epinay 14330,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14490 Castillon,Castillon 14490,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14140 Castillon-en-Auge,Castillon-en-Auge 14140,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14140 Castillon-en-Auge,Castillon-en-Auge 14140,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14240 Caumont-sur-Aure,Caumont-sur-Aure 14240,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14190 Cauvicourt,Cauvicourt 14190,a,CMP Yves Guillou (Caen) / CMP Falaise
+14190 Cauvicourt,Cauvicourt 14190,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14770 Cauville,Cauville 14770,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14770 Cauville,Cauville 14770,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14290 Cernay,Cernay 14290,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14290 Cernay,Cernay 14290,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14220 Cesny-Bois-Halbout,Cesny-Bois-Halbout 14220,a,CMP Yves Guillou (Caen) / CMP Falaise
+14220 Cesny-Bois-Halbout,Cesny-Bois-Halbout 14220,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14270 Cesny-aux-Vignes,Cesny-aux-Vignes 14270,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14270 Cesny-aux-Vignes,Cesny-aux-Vignes 14270,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14250 Chouain,Chouain 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14680 Cintheaux,Cintheaux 14680,a,CMP Yves Guillou (Caen) / CMP Falaise
+14680 Cintheaux,Cintheaux 14680,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14130 Clarbec,Clarbec 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Clarbec,Clarbec 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14570 Clecy,Clecy 14570,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14570 Clecy,Clecy 14570,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14370 Cleville,Cleville 14370,a,CMP Carmélites
+14370 Cleville,Cleville 14370,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14880 Colleville-Montgomery,Colleville-Montgomery 14880,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14710 Colleville-sur-Mer,Colleville-sur-Mer 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14460 Colombelles,Colombelles 14460,a,CMP Carmélites
+14460 Colombelles,Colombelles 14460,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14710 Colombieres,Colombieres 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14480 Colombiers-sur-Seulles,Colombiers-sur-Seulles 14480,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14610 Colomby-Anguerny,Colomby-Anguerny 14610,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14220 Combray,Combray 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Combray,Combray 14220,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14520 Commes,Commes 14520,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14110 Conde-en-Normandie,Conde-en-Normandie 14110,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14110 Conde-en-Normandie,Conde-en-Normandie 14110,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14270 Conde-sur-Ifs,Conde-sur-Ifs 14270,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14270 Conde-sur-Ifs,Conde-sur-Ifs 14270,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Conde-sur-Seulles,Conde-sur-Seulles 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14130 Coquainvilliers,Coquainvilliers 14130,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14130 Coquainvilliers,Coquainvilliers 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14100 Cordebugle,Cordebugle 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Cordebugle,Cordebugle 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14700 Cordey,Cordey 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Cordey,Cordey 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14123 Cormelles-le-Royal,Cormelles-le-Royal 14123,a,Centre Médico-Psychologique Folie Couvrechef / Centre Médico-Psychologique du Calvaire Saint-Pierre
+14123 Cormelles-le-Royal,Cormelles-le-Royal 14123,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14240 Cormolain,Cormolain 14240,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14690 Cossesseville,Cossesseville 14690,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14690 Cossesseville,Cossesseville 14690,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14400 Cottun,Cottun 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14170 Courcy,Courcy 14170,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14170 Courcy,Courcy 14170,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14100 Courtonne-la-Meurdrac,Courtonne-la-Meurdrac 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Courtonne-la-Meurdrac,Courtonne-la-Meurdrac 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14290 Courtonne-les-Deux-eglises,Courtonne-les-Deux-eglises 14290,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14290 Courtonne-les-Deux-eglises,Courtonne-les-Deux-eglises 14290,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14430 Cresseveuille,Cresseveuille 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Cresseveuille,Cresseveuille 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14480 Creully sur seulles,Creully sur seulles 14480,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14113 Cricqueboeuf,Cricqueboeuf 14113,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14113 Cricqueboeuf,Cricqueboeuf 14113,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14430 Cricqueville-en-Auge,Cricqueville-en-Auge 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Cricqueville-en-Auge,Cricqueville-en-Auge 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14450 Cricqueville-en-Bessin,Cricqueville-en-Bessin 14450,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14250 Cristot,Cristot 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14620 Crocy,Crocy 14620,a,CMP Yves Guillou (Caen) / CMP Falaise
+14620 Crocy,Crocy 14620,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14220 Croisilles,Croisilles 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Croisilles,Croisilles 14220,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14400 Crouay,Crouay 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14220 Culey-le-Patry,Culey-le-Patry 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Culey-le-Patry,Culey-le-Patry 14220,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14400 Cussy,Cussy 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14840 Cuverville,Cuverville 14840,a,CMP Carmélites
+14840 Cuverville,Cuverville 14840,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14620 Damblainville,Damblainville 14620,a,CMP Yves Guillou (Caen) / CMP Falaise
+14620 Damblainville,Damblainville 14620,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14430 Danestal,Danestal 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Danestal,Danestal 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14800 Deauville,Deauville 14800,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14800 Deauville,Deauville 14800,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14840 Demouville,Demouville 14840,a,CMP Carmélites
+14840 Demouville,Demouville 14840,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14230 Deux-Jumeaux,Deux-Jumeaux 14230,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14260 Dialan sur Chaîne,Dialan sur Chaîne 14260,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14160 Dives-sur-Mer,Dives-sur-Mer 14160,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14160 Dives-sur-Mer,Dives-sur-Mer 14160,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14220 Donnay,Donnay 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Donnay,Donnay 14220,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14430 Douville-en-Auge,Douville-en-Auge 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Douville-en-Auge,Douville-en-Auge 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14440 Douvres-la-Delivrande,Douvres-la-Delivrande 14440,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14430 Dozule,Dozule 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Dozule,Dozule 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14130 Drubec,Drubec 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Drubec,Drubec 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14250 Ducy-Sainte-Marguerite,Ducy-Sainte-Marguerite 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14250 Ellon,Ellon 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14630 Emieville,Emieville 14630,a,CMP Carmélites
+14630 Emieville,Emieville 14630,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14800 Englesqueville-en-Auge,Englesqueville-en-Auge 14800,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14800 Englesqueville-en-Auge,Englesqueville-en-Auge 14800,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14710 Englesqueville-la-Percee,Englesqueville-la-Percee 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14170 Epaney,Epaney 14170,a,CMP Yves Guillou (Caen) / CMP Falaise
+14170 Epaney,Epaney 14170,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14310 Epinay-sur-Odon,Epinay-sur-Odon 14310,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14610 Epron,Epron 14610,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14600 Equemauville,Equemauville 14600,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14700 Eraines,Eraines 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Eraines,Eraines 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14270 Ernes,Ernes 14270,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14270 Ernes,Ernes 14270,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14850 Escoville,Escoville 14850,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14850 Escoville,Escoville 14850,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14220 Espins,Espins 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Espins,Espins 14220,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14210 Esquay-Notre-Dame,Esquay-Notre-Dame 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Esquay-Notre-Dame,Esquay-Notre-Dame 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14400 Esquay-sur-Seulles,Esquay-sur-Seulles 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14220 Esson,Esson 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Esson,Esson 14220,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14190 Estrees-la-Campagne,Estrees-la-Campagne 14190,a,CMP Yves Guillou (Caen) / CMP Falaise
+14190 Estrees-la-Campagne,Estrees-la-Campagne 14190,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14930 Eterville,Eterville 14930,a,CMP Yves Guillou (Caen) / CMP Falaise
+14930 Eterville,Eterville 14930,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14400 Etreham,Etreham 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14210 Evrecy,Evrecy 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Evrecy,Evrecy 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14700 Falaise,Falaise 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Falaise,Falaise 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14100 Fauguernon,Fauguernon 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Fauguernon,Fauguernon 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14320 Feuguerolles-Bully,Feuguerolles-Bully 14320,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14320 Feuguerolles-Bully,Feuguerolles-Bully 14320,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14130 Fierville-les-Parcs,Fierville-les-Parcs 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Fierville-les-Parcs,Fierville-les-Parcs 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14100 Firfol,Firfol 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Firfol,Firfol 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14123 Fleury-sur-Orne,Fleury-sur-Orne 14123,a,CMP Yves Guillou (Caen) / CMP Falaise
+14123 Fleury-sur-Orne,Fleury-sur-Orne 14123,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14610 Fontaine-Henry,Fontaine-Henry 14610,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14790 Fontaine-etoupefour,Fontaine-etoupefour 14790,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14790 Fontaine-etoupefour,Fontaine-etoupefour 14790,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14190 Fontaine-le-Pin,Fontaine-le-Pin 14190,a,CMP Yves Guillou (Caen) / CMP Falaise
+14190 Fontaine-le-Pin,Fontaine-le-Pin 14190,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14320 Fontenay-le-Marmion,Fontenay-le-Marmion 14320,a,CMP Yves Guillou (Caen) / CMP Falaise
+14320 Fontenay-le-Marmion,Fontenay-le-Marmion 14320,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14250 Fontenay-le-Pesnel,Fontenay-le-Pesnel 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14340 Formentin,Formentin 14340,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14340 Formentin,Formentin 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14710 Formigny la bataille,Formigny la bataille 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14240 Foulognes,Foulognes 14240,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14620 Fourches,Fourches 14620,a,CMP Yves Guillou (Caen) / CMP Falaise
+14620 Fourches,Fourches 14620,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14700 Fourneaux-le-Val,Fourneaux-le-Val 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Fourneaux-le-Val,Fourneaux-le-Val 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14600 Fourneville,Fourneville 14600,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14600 Fourneville,Fourneville 14600,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14630 Frenouville,Frenouville 14630,a,Centre Médico-Psychologique Folie Couvrechef / Centre Médico-Psychologique du Calvaire Saint-Pierre
+14630 Frenouville,Frenouville 14630,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14700 Fresne-la-Mere,Fresne-la-Mere 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Fresne-la-Mere,Fresne-la-Mere 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14680 Fresney-le-Puceux,Fresney-le-Puceux 14680,a,CMP Yves Guillou (Caen) / CMP Falaise
+14680 Fresney-le-Puceux,Fresney-le-Puceux 14680,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14220 Fresney-le-Vieux,Fresney-le-Vieux 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Fresney-le-Vieux,Fresney-le-Vieux 14220,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14590 Fumichon,Fumichon 14590,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14590 Fumichon,Fumichon 14590,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14540 Garcelles-Secqueville,Garcelles-Secqueville 14540,a,CMP Yves Guillou (Caen) / CMP Falaise
+14540 Garcelles-Secqueville,Garcelles-Secqueville 14540,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14210 Gavrus,Gavrus 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Gavrus,Gavrus 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14230 Gefosse-Fontenay,Gefosse-Fontenay 14230,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14600 Genneville,Genneville 14600,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14600 Genneville,Genneville 14600,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14430 Gerrots,Gerrots 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Gerrots,Gerrots 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14730 Giberville,Giberville 14730,a,CMP Carmélites
+14730 Giberville,Giberville 14730,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14950 Glanville,Glanville 14950,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14950 Glanville,Glanville 14950,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14100 Glos,Glos 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Glos,Glos 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14810 Gonneville-en-Auge,Gonneville-en-Auge 14810,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14810 Gonneville-en-Auge,Gonneville-en-Auge 14810,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14600 Gonneville-sur-Honfleur,Gonneville-sur-Honfleur 14600,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14600 Gonneville-sur-Honfleur,Gonneville-sur-Honfleur 14600,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14510 Gonneville-sur-Mer,Gonneville-sur-Mer 14510,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14510 Gonneville-sur-Mer,Gonneville-sur-Mer 14510,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14210 Goupillieres,Goupillieres 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Goupillieres,Goupillieres 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14430 Goustranville,Goustranville 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Goustranville,Goustranville 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14680 Gouvix,Gouvix 14680,a,CMP Yves Guillou (Caen) / CMP Falaise
+14680 Gouvix,Gouvix 14680,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14190 Grainville-Langannerie,Grainville-Langannerie 14190,a,CMP Yves Guillou (Caen) / CMP Falaise
+14190 Grainville-Langannerie,Grainville-Langannerie 14190,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14210 Grainville-sur-Odon,Grainville-sur-Odon 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Grainville-sur-Odon,Grainville-sur-Odon 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14450 Grandcamp-Maisy,Grandcamp-Maisy 14450,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14160 Grangues,Grangues 14160,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14160 Grangues,Grangues 14160,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14470 Graye-sur-Mer,Graye-sur-Mer 14470,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14540 Grentheville,Grentheville 14540,a,Centre Médico-Psychologique Folie Couvrechef / Centre Médico-Psychologique du Calvaire Saint-Pierre
+14540 Grentheville,Grentheville 14540,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14220 Grimbosq,Grimbosq 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Grimbosq,Grimbosq 14220,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14400 Gueron,Gueron 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14880 Hermanville-sur-Mer,Hermanville-sur-Mer 14880,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14100 Hermival-les-Vaux,Hermival-les-Vaux 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Hermival-les-Vaux,Hermival-les-Vaux 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14200 Herouville-Saint-Clair,Herouville-Saint-Clair 14200,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14850 Herouvillette,Herouvillette 14850,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14850 Herouvillette,Herouvillette 14850,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14430 Heuland,Heuland 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Heuland,Heuland 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14600 Honfleur,Honfleur 14600,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14600 Honfleur,Honfleur 14600,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14430 Hotot-en-Auge,Hotot-en-Auge 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Hotot-en-Auge,Hotot-en-Auge 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14250 Hottot-les-Bagues,Hottot-les-Bagues 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14510 Houlgate,Houlgate 14510,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14510 Houlgate,Houlgate 14510,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14540 Hubert-Folie,Hubert-Folie 14540,a,CMP Yves Guillou (Caen) / CMP Falaise
+14540 Hubert-Folie,Hubert-Folie 14540,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14123 Ifs,Ifs 14123,a,CMP Yves Guillou (Caen) / CMP Falaise
+14123 Ifs,Ifs 14123,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14230 Isigny-sur-Mer,Isigny-sur-Mer 14230,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14670 Janville,Janville 14670,a,CMP Carmélites
+14670 Janville,Janville 14670,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14170 Jort,Jort 14170,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14170 Jort,Jort 14170,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14250 Juaye-Mondaye,Juaye-Mondaye 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14250 Juvigny-sur-Seulles,Juvigny-sur-Seulles 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14490 La Bazoque,La Bazoque 14490,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14340 La Boissiere,La Boissiere 14340,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14340 La Boissiere,La Boissiere 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14210 La Caine,La Caine 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 La Caine,La Caine 14210,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14230 La Cambe,La Cambe 14230,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14710 La Folie,La Folie 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14290 La Folletiere-Abenon,La Folletiere-Abenon 14290,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14290 La Folletiere-Abenon,La Folletiere-Abenon 14290,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14700 La Hoguette,La Hoguette 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 La Hoguette,La Hoguette 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14340 La Houblonniere,La Houblonniere 14340,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14340 La Houblonniere,La Houblonniere 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14690 La Pommeraye,La Pommeraye 14690,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14690 La Pommeraye,La Pommeraye 14690,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14600 La Riviere-Saint-Sauveur,La Riviere-Saint-Sauveur 14600,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14600 La Riviere-Saint-Sauveur,La Riviere-Saint-Sauveur 14600,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14340 La Roque-Baignard,La Roque-Baignard 14340,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14340 La Roque-Baignard,La Roque-Baignard 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14290 La Vespiere-Friardel,La Vespiere-Friardel 14290,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14290 La Vespiere-Friardel,La Vespiere-Friardel 14290,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14570 La Villette,La Villette 14570,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14570 La Villette,La Villette 14570,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14320 Laize-Clinchamps,Laize-Clinchamps 14320,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14320 Laize-Clinchamps,Laize-Clinchamps 14320,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14380 Landelles-et-Coupigny,Landelles-et-Coupigny 14380,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14380 Landelles-et-Coupigny,Landelles-et-Coupigny 14380,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14310 Landes-sur-Ajon,Landes-sur-Ajon 14310,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14830 Langrune-sur-Mer,Langrune-sur-Mer 14830,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14130 Le Breuil-en-Auge,Le Breuil-en-Auge 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Le Breuil-en-Auge,Le Breuil-en-Auge 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14330 Le Breuil-en-Bessin,Le Breuil-en-Bessin 14330,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14130 Le Brevedent,Le Brevedent 14130,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14130 Le Brevedent,Le Brevedent 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14690 Le Bô,Le Bô 14690,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14690 Le Bô,Le Bô 14690,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14190 Le Bû-sur-Rouvres,Le Bû-sur-Rouvres 14190,a,CMP Carmélites
+14190 Le Bû-sur-Rouvres,Le Bû-sur-Rouvres 14190,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14690 Le Detroit,Le Detroit 14690,a,CMP Yves Guillou (Caen) / CMP Falaise
+14690 Le Detroit,Le Detroit 14690,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14130 Le Faulq,Le Faulq 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Le Faulq,Le Faulq 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14340 Le Fournet,Le Fournet 14340,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14340 Le Fournet,Le Fournet 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14480 Le Fresne-Camilly,Le Fresne-Camilly 14480,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14220 Le Hom,Le Hom 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Le Hom,Le Hom 14220,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14400 Le Manoir,Le Manoir 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14620 Le Marais-la-Chapelle,Le Marais-la-Chapelle 14620,a,CMP Yves Guillou (Caen) / CMP Falaise
+14620 Le Marais-la-Chapelle,Le Marais-la-Chapelle 14620,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14100 Le Mesnil-Eudes,Le Mesnil-Eudes 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Le Mesnil-Eudes,Le Mesnil-Eudes 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14100 Le Mesnil-Guillaume,Le Mesnil-Guillaume 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Le Mesnil-Guillaume,Le Mesnil-Guillaume 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14380 Le Mesnil-Robert,Le Mesnil-Robert 14380,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14380 Le Mesnil-Robert,Le Mesnil-Robert 14380,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14140 Le Mesnil-Simon,Le Mesnil-Simon 14140,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14140 Le Mesnil-Simon,Le Mesnil-Simon 14140,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14690 Le Mesnil-Villement,Le Mesnil-Villement 14690,a,CMP Yves Guillou (Caen) / CMP Falaise
+14690 Le Mesnil-Villement,Le Mesnil-Villement 14690,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14260 Le Mesnil-au-Grain,Le Mesnil-au-Grain 14260,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14130 Le Mesnil-sur-Blangy,Le Mesnil-sur-Blangy 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Le Mesnil-sur-Blangy,Le Mesnil-sur-Blangy 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14330 Le Molay-Littry,Le Molay-Littry 14330,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14590 Le Pin,Le Pin 14590,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14590 Le Pin,Le Pin 14590,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14340 Le Pre-d’Auge,Le Pre-d’Auge 14340,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14340 Le Pre-d’Auge,Le Pre-d’Auge 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14130 Le Theil-en-Auge,Le Theil-en-Auge 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Le Theil-en-Auge,Le Theil-en-Auge 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14130 Le Torquesne,Le Torquesne 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Le Torquesne,Le Torquesne 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14490 Le Tronquay,Le Tronquay 14490,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14570 Le Vey,Le Vey 14570,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14570 Le Vey,Le Vey 14570,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14340 Leaupartie,Leaupartie 14340,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14340 Leaupartie,Leaupartie 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14700 Leffard,Leffard 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Leffard,Leffard 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14130 Les Authieux-sur-Calonne,Les Authieux-sur-Calonne 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Les Authieux-sur-Calonne,Les Authieux-sur-Calonne 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14690 Les Isles-Bardel,Les Isles-Bardel 14690,a,CMP Yves Guillou (Caen) / CMP Falaise
+14690 Les Isles-Bardel,Les Isles-Bardel 14690,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14240 Les Loges,Les Loges 14240,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14700 Les Loges-Saulces,Les Loges-Saulces 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Les Loges-Saulces,Les Loges-Saulces 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14100 Les Monceaux,Les Monceaux 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Les Monceaux,Les Monceaux 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14620 Les Moutiers-en-Auge,Les Moutiers-en-Auge 14620,a,CMP Yves Guillou (Caen) / CMP Falaise
+14620 Les Moutiers-en-Auge,Les Moutiers-en-Auge 14620,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14220 Les Moutiers-en-Cinglais,Les Moutiers-en-Cinglais 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Les Moutiers-en-Cinglais,Les Moutiers-en-Cinglais 14220,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14260 Les monts d’Aunay,Les monts d’Aunay 14260,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14140 Lessard-et-le-Chêne,Lessard-et-le-Chêne 14140,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14140 Lessard-et-le-Chêne,Lessard-et-le-Chêne 14140,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14250 Lingevres,Lingevres 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14780 Lion-sur-Mer,Lion-sur-Mer 14780,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14100 Lisieux,Lisieux 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Lisieux,Lisieux 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14330 Lison,Lison 14330,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14140 Lisores,Lisores 14140,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14140 Lisores,Lisores 14140,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14490 Litteau,Litteau 14490,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14140 Livarot-Pays-d’Auge,Livarot-Pays-d’Auge 14140,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14140 Livarot-Pays-d’Auge,Livarot-Pays-d’Auge 14140,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Longues-sur-Mer,Longues-sur-Mer 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14230 Longueville,Longueville 14230,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14310 Longvillers,Longvillers 14310,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14250 Loucelles,Loucelles 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14170 Louvagny,Louvagny 14170,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14170 Louvagny,Louvagny 14170,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14111 Louvigny,Louvigny 14111,a,CMP Yves Guillou (Caen) / CMP Falaise
+14111 Louvigny,Louvigny 14111,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14530 Luc-sur-Mer,Luc-sur-Mer 14530,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14100 L’Hôtellerie,L’Hôtellerie 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 L’Hôtellerie,L’Hôtellerie 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Magny-en-Bessin,Magny-en-Bessin 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14310 Maisoncelles-Pelvey,Maisoncelles-Pelvey 14310,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14210 Maisoncelles-sur-Ajon,Maisoncelles-sur-Ajon 14210,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14400 Maisons,Maisons 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14210 Maizet,Maizet 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Maizet,Maizet 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14190 Maizieres,Maizieres 14190,a,CMP Yves Guillou (Caen) / CMP Falaise
+14190 Maizieres,Maizieres 14190,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14260 Malherbe-sur-Ajon,Malherbe-sur-Ajon 14260,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14930 Maltot,Maltot 14930,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14930 Maltot,Maltot 14930,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14710 Mandeville-en-Bessin,Mandeville-en-Bessin 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14340 Manerbe,Manerbe 14340,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14340 Manerbe,Manerbe 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14130 Manneville-la-Pipard,Manneville-la-Pipard 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Manneville-la-Pipard,Manneville-la-Pipard 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14117 Manvieux,Manvieux 14117,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14100 Marolles,Marolles 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Marolles,Marolles 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14220 Martainville,Martainville 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Martainville,Martainville 14220,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14700 Martigny-sur-l’Ante,Martigny-sur-l’Ante 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Martigny-sur-l’Ante,Martigny-sur-l’Ante 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14920 Mathieu,Mathieu 14920,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14320 May-sur-Orne,May-sur-Orne 14320,a,CMP Yves Guillou (Caen) / CMP Falaise
+14320 May-sur-Orne,May-sur-Orne 14320,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14810 Merville-Franceville-Plage,Merville-Franceville-Plage 14810,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14810 Merville-Franceville-Plage,Merville-Franceville-Plage 14810,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14370 Mery-Bissieres-en-Auge,Mery-Bissieres-en-Auge 14370,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14370 Mery-Bissieres-en-Auge,Mery-Bissieres-en-Auge 14370,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14220 Meslay,Meslay 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Meslay,Meslay 14220,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14960 Meuvaines,Meuvaines 14960,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14270 Mezidon vallee d’Auge,Mezidon vallee d’Auge 14270,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14270 Mezidon vallee d’Auge,Mezidon vallee d’Auge 14270,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Monceaux-en-Bessin,Monceaux-en-Bessin 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14120 Mondeville,Mondeville 14120,a,Centre Médico-Psychologique Folie Couvrechef / Centre Médico-Psychologique du Calvaire Saint-Pierre
+14120 Mondeville,Mondeville 14120,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14210 Mondrainville,Mondrainville 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Mondrainville,Mondrainville 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14230 Monfreville,Monfreville 14230,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14490 Montfiquet,Montfiquet 14490,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14210 Montigny,Montigny 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Montigny,Montigny 14210,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14340 Montreuil-en-Auge,Montreuil-en-Auge 14340,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14340 Montreuil-en-Auge,Montreuil-en-Auge 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14310 Monts-en-Bessin,Monts-en-Bessin 14310,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14620 Morteaux-Couliboeuf,Morteaux-Couliboeuf 14620,a,CMP Yves Guillou (Caen) / CMP Falaise
+14620 Morteaux-Couliboeuf,Morteaux-Couliboeuf 14620,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Mosles,Mosles 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14790 Mouen,Mouen 14790,a,CMP Yves Guillou (Caen) / CMP Falaise
+14790 Mouen,Mouen 14790,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14220 Moulines,Moulines 14220,a,CMP Yves Guillou (Caen) / CMP Falaise
+14220 Moulines,Moulines 14220,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14740 Moulins en bessin,Moulins en bessin 14740,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14370 Moult-Chicheboville,Moult-Chicheboville 14370,a,CMP Carmélites
+14370 Moult-Chicheboville,Moult-Chicheboville 14370,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14590 Moyaux,Moyaux 14590,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14590 Moyaux,Moyaux 14590,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14220 Mutrecy,Mutrecy 14220,a,CMP Yves Guillou (Caen) / CMP Falaise
+14220 Mutrecy,Mutrecy 14220,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14400 Nonant,Nonant 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14100 Norolles,Norolles 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Norolles,Norolles 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14490 Noron-la-Poterie,Noron-la-Poterie 14490,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14700 Noron-l’Abbaye,Noron-l’Abbaye 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Noron-l’Abbaye,Noron-l’Abbaye 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14620 Norrey-en-Auge,Norrey-en-Auge 14620,a,CMP Yves Guillou (Caen) / CMP Falaise
+14620 Norrey-en-Auge,Norrey-en-Auge 14620,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14340 Notre-Dame-de-Livaye,Notre-Dame-de-Livaye 14340,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14340 Notre-Dame-de-Livaye,Notre-Dame-de-Livaye 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14340 Notre-Dame-d’Estrees-Corbon,Notre-Dame-d’Estrees-Corbon 14340,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14340 Notre-Dame-d’Estrees-Corbon,Notre-Dame-d’Estrees-Corbon 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14380 Noues de Sienne,Noues de Sienne 14380,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14380 Noues de Sienne,Noues de Sienne 14380,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14170 Olendon,Olendon 14170,a,CMP Yves Guillou (Caen) / CMP Falaise
+14170 Olendon,Olendon 14170,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14290 Orbec,Orbec 14290,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14290 Orbec,Orbec 14290,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14230 Osmanville,Osmanville 14230,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14270 Ouezy,Ouezy 14270,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14270 Ouezy,Ouezy 14270,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14220 Ouffieres,Ouffieres 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Ouffieres,Ouffieres 14220,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14590 Ouilly-du-Houley,Ouilly-du-Houley 14590,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14590 Ouilly-du-Houley,Ouilly-du-Houley 14590,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14190 Ouilly-le-Tesson,Ouilly-le-Tesson 14190,a,CMP Yves Guillou (Caen) / CMP Falaise
+14190 Ouilly-le-Tesson,Ouilly-le-Tesson 14190,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14100 Ouilly-le-Vicomte,Ouilly-le-Vicomte 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Ouilly-le-Vicomte,Ouilly-le-Vicomte 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14150 Ouistreham,Ouistreham 14150,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14310 Parfouru-sur-Odon,Parfouru-sur-Odon 14310,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14600 Pennedepie,Pennedepie 14600,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14600 Pennedepie,Pennedepie 14600,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14270 Percy-en-Auge,Percy-en-Auge 14270,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14270 Percy-en-Auge,Percy-en-Auge 14270,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14112 Periers-sur-le-Dan,Periers-sur-le-Dan 14112,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14770 Perigny,Perigny 14770,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14770 Perigny,Perigny 14770,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14170 Perrieres,Perrieres 14170,a,CMP Yves Guillou (Caen) / CMP Falaise
+14170 Perrieres,Perrieres 14170,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14700 Pertheville-Ners,Pertheville-Ners 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Pertheville-Ners,Pertheville-Ners 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14390 Petiville,Petiville 14390,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14390 Petiville,Petiville 14390,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14130 Pierrefitte-en-Auge,Pierrefitte-en-Auge 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Pierrefitte-en-Auge,Pierrefitte-en-Auge 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14690 Pierrefitte-en-Cinglais,Pierrefitte-en-Cinglais 14690,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14690 Pierrefitte-en-Cinglais,Pierrefitte-en-Cinglais 14690,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14690 Pierrepont,Pierrepont 14690,a,CMP Yves Guillou (Caen) / CMP Falaise
+14690 Pierrepont,Pierrepont 14690,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14220 Placy,Placy 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Placy,Placy 14220,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14490 Planquery,Planquery 14490,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14440 Plumetot,Plumetot 14440,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14380 Pont-Bellanger,Pont-Bellanger 14380,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14380 Pont-Bellanger,Pont-Bellanger 14380,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14690 Pont-d’Ouilly,Pont-d’Ouilly 14690,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14690 Pont-d’Ouilly,Pont-d’Ouilly 14690,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14130 Pont-l’evêque,Pont-l’evêque 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Pont-l’evêque,Pont-l’evêque 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14110 Pontecoulant,Pontecoulant 14110,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14110 Pontecoulant,Pontecoulant 14110,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14480 Ponts sur Seulles,Ponts sur Seulles 14480,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14520 Port-en-Bessin-Huppain,Port-en-Bessin-Huppain 14520,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14420 Potigny,Potigny 14420,a,CMP Yves Guillou (Caen) / CMP Falaise
+14420 Potigny,Potigny 14420,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14210 Preaux-Bocage,Preaux-Bocage 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Preaux-Bocage,Preaux-Bocage 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14140 Prêtreville,Prêtreville 14140,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14140 Prêtreville,Prêtreville 14140,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14430 Putot-en-Auge,Putot-en-Auge 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Putot-en-Auge,Putot-en-Auge 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14130 Quetteville,Quetteville 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Quetteville,Quetteville 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Ranchy,Ranchy 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14860 Ranville,Ranville 14860,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14860 Ranville,Ranville 14860,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14690 Rapilly,Rapilly 14690,a,CMP Yves Guillou (Caen) / CMP Falaise
+14690 Rapilly,Rapilly 14690,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14340 Repentigny,Repentigny 14340,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14340 Repentigny,Repentigny 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14130 Reux,Reux 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Reux,Reux 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14470 Reviers,Reviers 14470,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14540 Rocquancourt,Rocquancourt 14540,a,CMP Yves Guillou (Caen) / CMP Falaise
+14540 Rocquancourt,Rocquancourt 14540,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14100 Rocques,Rocques 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Rocques,Rocques 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14740 Rosel,Rosel 14740,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14740 Rots,Rots 14740,a,CMP Yves Guillou (Caen) / CMP Falaise
+14740 Rots,Rots 14740,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14190 Rouvres,Rouvres 14190,a,CMP Yves Guillou (Caen) / CMP Falaise
+14190 Rouvres,Rouvres 14190,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14710 Rubercy,Rubercy 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14340 Rumesnil,Rumesnil 14340,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14340 Rumesnil,Rumesnil 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Ryes,Ryes 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14540 Saint-Aignan-de-Cramesnil,Saint-Aignan-de-Cramesnil 14540,a,CMP Yves Guillou (Caen) / CMP Falaise
+14540 Saint-Aignan-de-Cramesnil,Saint-Aignan-de-Cramesnil 14540,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14130 Saint-Andre-d’Hebertot,Saint-Andre-d’Hebertot 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Saint-Andre-d’Hebertot,Saint-Andre-d’Hebertot 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14320 Saint-Andre-sur-Orne,Saint-Andre-sur-Orne 14320,a,CMP Yves Guillou (Caen) / CMP Falaise
+14320 Saint-Andre-sur-Orne,Saint-Andre-sur-Orne 14320,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14800 Saint-Arnoult,Saint-Arnoult 14800,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14800 Saint-Arnoult,Saint-Arnoult 14800,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14380 Saint-Aubin-des-Bois,Saint-Aubin-des-Bois 14380,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14380 Saint-Aubin-des-Bois,Saint-Aubin-des-Bois 14380,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14970 Saint-Aubin-d’Arquenay,Saint-Aubin-d’Arquenay 14970,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14750 Saint-Aubin-sur-Mer,Saint-Aubin-sur-Mer 14750,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14130 Saint-Benoît-d’Hebertot,Saint-Benoît-d’Hebertot 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Saint-Benoît-d’Hebertot,Saint-Benoît-d’Hebertot 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14280 Saint-Contest,Saint-Contest 14280,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14960 Saint-Côme-de-Fresne,Saint-Côme-de-Fresne 14960,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14100 Saint-Denis-de-Mailloc,Saint-Denis-de-Mailloc 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Saint-Denis-de-Mailloc,Saint-Denis-de-Mailloc 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14110 Saint-Denis-de-Mere,Saint-Denis-de-Mere 14110,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14110 Saint-Denis-de-Mere,Saint-Denis-de-Mere 14110,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14100 Saint-Desir,Saint-Desir 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Saint-Desir,Saint-Desir 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14130 Saint-Gatien-des-Bois,Saint-Gatien-des-Bois 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Saint-Gatien-des-Bois,Saint-Gatien-des-Bois 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14700 Saint-Germain-Langot,Saint-Germain-Langot 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Saint-Germain-Langot,Saint-Germain-Langot 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14100 Saint-Germain-de-Livet,Saint-Germain-de-Livet 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Saint-Germain-de-Livet,Saint-Germain-de-Livet 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14230 Saint-Germain-du-Pert,Saint-Germain-du-Pert 14230,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14280 Saint-Germain-la-Blanche-Herbe,Saint-Germain-la-Blanche-Herbe 14280,a,CMP Yves Guillou (Caen) / CMP Falaise
+14280 Saint-Germain-la-Blanche-Herbe,Saint-Germain-la-Blanche-Herbe 14280,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14190 Saint-Germain-le-Vasson,Saint-Germain-le-Vasson 14190,a,CMP Yves Guillou (Caen) / CMP Falaise
+14190 Saint-Germain-le-Vasson,Saint-Germain-le-Vasson 14190,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14130 Saint-Hymer,Saint-Hymer 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Saint-Hymer,Saint-Hymer 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14100 Saint-Jean-de-Livet,Saint-Jean-de-Livet 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Saint-Jean-de-Livet,Saint-Jean-de-Livet 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14430 Saint-Jouin,Saint-Jouin 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Saint-Jouin,Saint-Jouin 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14130 Saint-Julien-sur-Calonne,Saint-Julien-sur-Calonne 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Saint-Julien-sur-Calonne,Saint-Julien-sur-Calonne 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14570 Saint-Lambert,Saint-Lambert 14570,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14570 Saint-Lambert,Saint-Lambert 14570,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14220 Saint-Laurent-de-Condel,Saint-Laurent-de-Condel 14220,a,CMP Yves Guillou (Caen) / CMP Falaise
+14220 Saint-Laurent-de-Condel,Saint-Laurent-de-Condel 14220,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14710 Saint-Laurent-sur-Mer,Saint-Laurent-sur-Mer 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14430 Saint-Leger-Dubosq,Saint-Leger-Dubosq 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Saint-Leger-Dubosq,Saint-Leger-Dubosq 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14310 Saint-Louet-sur-Seulles,Saint-Louet-sur-Seulles 14310,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14400 Saint-Loup-Hors,Saint-Loup-Hors 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14740 Saint-Manvieu-Norrey,Saint-Manvieu-Norrey 14740,a,CMP Yves Guillou (Caen) / CMP Falaise
+14740 Saint-Manvieu-Norrey,Saint-Manvieu-Norrey 14740,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14330 Saint-Marcouf,Saint-Marcouf 14330,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14130 Saint-Martin-aux-Chartrains,Saint-Martin-aux-Chartrains 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Saint-Martin-aux-Chartrains,Saint-Martin-aux-Chartrains 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14290 Saint-Martin-de-Bienfaite-la-Cressonniere,Saint-Martin-de-Bienfaite-la-Cressonniere 14290,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14290 Saint-Martin-de-Bienfaite-la-Cressonniere,Saint-Martin-de-Bienfaite-la-Cressonniere 14290,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14710 Saint-Martin-de-Blagny,Saint-Martin-de-Blagny 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14320 Saint-Martin-de-Fontenay,Saint-Martin-de-Fontenay 14320,a,CMP Yves Guillou (Caen) / CMP Falaise
+14320 Saint-Martin-de-Fontenay,Saint-Martin-de-Fontenay 14320,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14100 Saint-Martin-de-Mailloc,Saint-Martin-de-Mailloc 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Saint-Martin-de-Mailloc,Saint-Martin-de-Mailloc 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14700 Saint-Martin-de-Mieux,Saint-Martin-de-Mieux 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Saint-Martin-de-Mieux,Saint-Martin-de-Mieux 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14100 Saint-Martin-de-la-Lieue,Saint-Martin-de-la-Lieue 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Saint-Martin-de-la-Lieue,Saint-Martin-de-la-Lieue 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Saint-Martin-des-Entrees,Saint-Martin-des-Entrees 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14220 Saint-Omer,Saint-Omer 14220,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14220 Saint-Omer,Saint-Omer 14220,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14670 Saint-Ouen-du-Mesnil-Oger,Saint-Ouen-du-Mesnil-Oger 14670,a,CMP Carmélites
+14670 Saint-Ouen-du-Mesnil-Oger,Saint-Ouen-du-Mesnil-Oger 14670,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14340 Saint-Ouen-le-Pin,Saint-Ouen-le-Pin 14340,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14340 Saint-Ouen-le-Pin,Saint-Ouen-le-Pin 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14670 Saint-Pair,Saint-Pair 14670,a,CMP Carmélites
+14670 Saint-Pair,Saint-Pair 14670,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14490 Saint-Paul-du-Vernay,Saint-Paul-du-Vernay 14490,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14130 Saint-Philbert-des-Champs,Saint-Philbert-des-Champs 14130,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14130 Saint-Philbert-des-Champs,Saint-Philbert-des-Champs 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14950 Saint-Pierre-Azif,Saint-Pierre-Azif 14950,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14950 Saint-Pierre-Azif,Saint-Pierre-Azif 14950,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14700 Saint-Pierre-Canivet,Saint-Pierre-Canivet 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Saint-Pierre-Canivet,Saint-Pierre-Canivet 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14100 Saint-Pierre-des-Ifs,Saint-Pierre-des-Ifs 14100,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14100 Saint-Pierre-des-Ifs,Saint-Pierre-des-Ifs 14100,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14700 Saint-Pierre-du-Bû,Saint-Pierre-du-Bû 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Saint-Pierre-du-Bû,Saint-Pierre-du-Bû 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14260 Saint-Pierre-du-Fresne,Saint-Pierre-du-Fresne 14260,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14670 Saint-Pierre-du-Jonquet,Saint-Pierre-du-Jonquet 14670,a,CMP Carmélites
+14670 Saint-Pierre-du-Jonquet,Saint-Pierre-du-Jonquet 14670,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14450 Saint-Pierre-du-Mont,Saint-Pierre-du-Mont 14450,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14170 Saint-Pierre-en-Auge,Saint-Pierre-en-Auge 14170,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14170 Saint-Pierre-en-Auge,Saint-Pierre-en-Auge 14170,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14570 Saint-Remy,Saint-Remy 14570,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14670 Saint-Samson,Saint-Samson 14670,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14670 Saint-Samson,Saint-Samson 14670,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14190 Saint-Sylvain,Saint-Sylvain 14190,a,CMP Yves Guillou (Caen) / CMP Falaise
+14190 Saint-Sylvain,Saint-Sylvain 14190,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14640 Saint-Vaast-en-Auge,Saint-Vaast-en-Auge 14640,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14640 Saint-Vaast-en-Auge,Saint-Vaast-en-Auge 14640,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14250 Saint-Vaast-sur-Seulles,Saint-Vaast-sur-Seulles 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14400 Saint-Vigor-le-Grand,Saint-Vigor-le-Grand 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14950 Saint-etienne-la-Thillaye,Saint-etienne-la-Thillaye 14950,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14950 Saint-etienne-la-Thillaye,Saint-etienne-la-Thillaye 14950,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14480 Sainte-Croix-sur-Mer,Sainte-Croix-sur-Mer 14480,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14240 Sainte-Honorine-de-Ducy,Sainte-Honorine-de-Ducy 14240,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14210 Sainte-Honorine-du-Fay,Sainte-Honorine-du-Fay 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Sainte-Honorine-du-Fay,Sainte-Honorine-du-Fay 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14330 Sainte-Marguerite-d’Elle,Sainte-Marguerite-d’Elle 14330,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14380 Sainte-Marie-Outre-l’Eau,Sainte-Marie-Outre-l’Eau 14380,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14380 Sainte-Marie-Outre-l’Eau,Sainte-Marie-Outre-l’Eau 14380,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14670 Saline,Saline 14670,a,CMP Carmélites
+14670 Saline,Saline 14670,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14240 Sallen,Sallen 14240,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14121 Sallenelles,Sallenelles 14121,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14121 Sallenelles,Sallenelles 14121,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14330 Saon,Saon 14330,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14330 Saonnet,Saonnet 14330,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14170 Sassy,Sassy 14170,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14170 Sassy,Sassy 14170,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14260 Seulline,Seulline 14260,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14190 Soignolles,Soignolles 14190,a,CMP Yves Guillou (Caen) / CMP Falaise
+14190 Soignolles,Soignolles 14190,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14540 Soliers,Soliers 14540,a,Centre Médico-Psychologique Folie Couvrechef / Centre Médico-Psychologique du Calvaire Saint-Pierre
+14540 Soliers,Soliers 14540,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14400 Sommervieu,Sommervieu 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14700 Soulangy,Soulangy 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Soulangy,Soulangy 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14350 Souleuvre en Bocage,Souleuvre en Bocage 14350,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14350 Souleuvre en Bocage,Souleuvre en Bocage 14350,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14420 Soumont-Saint-Quentin,Soumont-Saint-Quentin 14420,a,CMP Yves Guillou (Caen) / CMP Falaise
+14420 Soumont-Saint-Quentin,Soumont-Saint-Quentin 14420,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14400 Subles,Subles 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14400 Sully,Sully 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14710 Surrain,Surrain 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14130 Surville,Surville 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Surville,Surville 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14770 Terres de Druance,Terres de Druance 14770,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14770 Terres de Druance,Terres de Druance 14770,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14250 Tessel,Tessel 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14610 Thaon,Thaon 14610,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14740 Thue et Mue,Thue et Mue 14740,a,CMP Yves Guillou (Caen) / CMP Falaise
+14740 Thue et Mue,Thue et Mue 14740,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14540 Tilly-la-Campagne,Tilly-la-Campagne 14540,a,CMP Yves Guillou (Caen) / CMP Falaise
+14540 Tilly-la-Campagne,Tilly-la-Campagne 14540,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14250 Tilly-sur-Seulles,Tilly-sur-Seulles 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14940 Touffreville,Touffreville 14940,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14940 Touffreville,Touffreville 14940,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14800 Touques,Touques 14800,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14800 Touques,Touques 14800,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Tour-en-Bessin,Tour-en-Bessin 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14800 Tourgeville,Tourgeville 14800,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14800 Tourgeville,Tourgeville 14800,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14220 Tournebu,Tournebu 14220,a,CMP Yves Guillou (Caen) / CMP Falaise
+14220 Tournebu,Tournebu 14220,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14330 Tournieres,Tournieres 14330,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14130 Tourville-en-Auge,Tourville-en-Auge 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Tourville-en-Auge,Tourville-en-Auge 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14210 Tourville-sur-Odon,Tourville-sur-Odon 14210,a,CMP Yves Guillou (Caen) / CMP Falaise
+14210 Tourville-sur-Odon,Tourville-sur-Odon 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14310 Tracy-Bocage,Tracy-Bocage 14310,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14117 Tracy-sur-Mer,Tracy-sur-Mer 14117,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14690 Treprel,Treprel 14690,a,CMP Yves Guillou (Caen) / CMP Falaise
+14690 Treprel,Treprel 14690,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14710 Trevieres,Trevieres 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14210 Trois-Monts,Trois-Monts 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Trois-Monts,Trois-Monts 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14360 Trouville-sur-Mer,Trouville-sur-Mer 14360,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14360 Trouville-sur-Mer,Trouville-sur-Mer 14360,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14490 Trungy,Trungy 14490,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14190 Urville,Urville 14190,a,CMP Yves Guillou (Caen) / CMP Falaise
+14190 Urville,Urville 14190,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14420 Ussy,Ussy 14420,a,CMP Yves Guillou (Caen) / CMP Falaise
+14420 Ussy,Ussy 14420,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14210 Vacognes-Neuilly,Vacognes-Neuilly 14210,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14210 Vacognes-Neuilly,Vacognes-Neuilly 14210,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14240 Val de Drôme,Val de Drôme 14240,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14210 Val d’Arry,Val d’Arry 14210,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14140 Val-de-Vie,Val-de-Vie 14140,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14140 Val-de-Vie,Val-de-Vie 14140,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14370 Valambray,Valambray 14370,a,CMP Carmélites
+14370 Valambray,Valambray 14370,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14350 Valdalliere,Valdalliere 14350,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14350 Valdalliere,Valdalliere 14350,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie
+14290 Valorbiquet,Valorbiquet 14290,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14290 Valorbiquet,Valorbiquet 14290,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14340 Valseme,Valseme 14340,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14340 Valseme,Valseme 14340,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14390 Varaville,Varaville 14390,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14390 Varaville,Varaville 14390,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Vaucelles,Vaucelles 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14800 Vauville,Vauville 14800,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14800 Vauville,Vauville 14800,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Vaux-sur-Aure,Vaux-sur-Aure 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14400 Vaux-sur-Seulles,Vaux-sur-Seulles 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14250 Vendes,Vendes 14250,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14170 Vendeuvre,Vendeuvre 14170,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14170 Vendeuvre,Vendeuvre 14170,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14114 Ver-sur-Mer,Ver-sur-Mer 14114,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14700 Versainville,Versainville 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Versainville,Versainville 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14790 Verson,Verson 14790,a,CMP Yves Guillou (Caen) / CMP Falaise
+14790 Verson,Verson 14790,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14170 Vicques,Vicques 14170,a,Centre de Santé Mentale de Lisieux / CMP Saint Pierre-en-Auge (Antenne CMP Lisieux) / CMP Mézidon Vallée d’Auge (antenne CMP Lisieux) / CMP Lisieux – Centre de Santé Mentale
+14170 Vicques,Vicques 14170,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14430 Victot-Pontfol,Victot-Pontfol 14430,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14430 Victot-Pontfol,Victot-Pontfol 14430,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14400 Vienne-en-Bessin,Vienne-en-Bessin 14400,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14710 Vierville-sur-Mer,Vierville-sur-Mer 14710,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14930 Vieux,Vieux 14930,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14930 Vieux,Vieux 14930,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14130 Vieux-Bourg,Vieux-Bourg 14130,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14130 Vieux-Bourg,Vieux-Bourg 14130,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14700 Vignats,Vignats 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Vignats,Vignats 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14310 Villers-Bocage,Villers-Bocage 14310,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14420 Villers-Canivet,Villers-Canivet 14420,a,CMP Yves Guillou (Caen) / CMP Falaise
+14420 Villers-Canivet,Villers-Canivet 14420,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14640 Villers-sur-Mer,Villers-sur-Mer 14640,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14640 Villers-sur-Mer,Villers-sur-Mer 14640,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14113 Villerville,Villerville 14113,a,Centre Médico Psychologique (Dives sur Mer) / CMP Équemauville
+14113 Villerville,Villerville 14113,c,CMPEA Dives-sur-Mer / CMPEA Lisieux / CMPEA Saint Pierre-en-Auge
+14610 Villons-les-Buissons,Villons-les-Buissons 14610,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14310 Villy-Bocage,Villy-Bocage 14310,c,CMPEA Aunay-sur-Odon / CMPEA Hérouville-St-Clair / CMPEA Bayeux
+14700 Villy-lez-Falaise,Villy-lez-Falaise 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
+14700 Villy-lez-Falaise,Villy-lez-Falaise 14700,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14370 Vimont,Vimont 14370,a,CMP Carmélites
+14370 Vimont,Vimont 14370,c,Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen / CMPE Colombelles / CMPEA Falaise
+14500 Vire Normandie,Vire Normandie 14500,a,CMP Condé-en-Normandie / CMP Évrecy / CMP Vire Normandie
+14500 Vire Normandie,Vire Normandie 14500,c,CMPEA Vire Normandie / Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie

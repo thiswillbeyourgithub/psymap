@@ -1120,6 +1120,64 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "CMPIJ Trévoux": "01I01",
         },
     },
+    "epsmcaen-communes": {
+        "name": "recherche « Trouver une consultation dans le Calvados » de l'EPSM Caen",
+        "title": "EPSM Caen",
+        # The WordPress modified date of the page (2025-06-20).
+        "edition": "juin 2025",
+        "url": "https://epsm-caen.fr/trouver-une-consultation-dans-le-calvados/",
+        # A form posted: no link to a commune's answer.
+        "link": "https://epsm-caen.fr/trouver-une-consultation-dans-le-calvados/",
+        "at": "commune « {} » de la recherche",
+        "sha256": "00167e4c386317c588a2e3255de4860deb35dc1074458aff06886c8754120c10",
+        "file": commune_tool_file("epsmcaen"),
+        "depts": ["14"],
+        # The CHU Caen and the CH of Aunay-Bayeux serve other sectors.
+        "partial": True,
+        # Former communes of communes nouvelles; Saline, the commune of Troarn
+        # and Sannerville the courts undid, is read as Troarn (its postcode).
+        "renames": {
+            "Cesny-Bois-Halbout": "Cesny-les-Sources",
+            "Le Hom": "Thury-Harcourt-le-Hom",
+            "May-sur-Orne": "Saint-Martin-de-May",
+            "Rocquancourt": "Castine-en-Plaine",
+            "Saint-Aignan-de-Cramesnil": "Le Castelet",
+            "Saline": "Troarn",
+            "Trois-Monts": "Montillières-sur-Orne",
+            "Victot-Pontfol": "Victot-en-Auge",
+        },
+        # ANAP structures of the sector. "CMPEA Aunay-sur-Odon" is an ANAP
+        # structure of 14I04, but the tool answers it with those of Bayeux and
+        # Hérouville for 153 communes of 14I01: read as 14I01. Folie Couvrechef and Calvaire Saint-Pierre are in no
+        # ANAP structure and their communes split between 14G09 and 14G02.
+        "cmps": {
+            "CMP Yves Guillou (Caen)": "14G03",
+            "CMP Falaise": "14G03",
+            "CMP Carmélites": "14G02",
+            "CMP Condé-en-Normandie": "14G04",
+            "CMP Évrecy": "14G04",
+            "CMP Vire Normandie": "14G04",
+            "Centre de Santé Mentale de Lisieux": "14G07",
+            "CMP Lisieux – Centre de Santé Mentale": "14G07",
+            "CMP Saint Pierre-en-Auge (Antenne CMP Lisieux)": "14G07",
+            "CMP Mézidon Vallée d’Auge (antenne CMP Lisieux)": "14G07",
+            "Centre Médico Psychologique (Dives sur Mer)": "14G08",
+            "CMP Équemauville": "14G08",
+            "Centre Médico-Psychologique Folie Couvrechef": None,
+            "Centre Médico-Psychologique du Calvaire Saint-Pierre": None,
+            "CMPEA Hérouville-St-Clair": "14I01",
+            "CMPEA Bayeux": "14I01",
+            "Centre Médico-Psychologique/Centre de Consultation Thérapeutique de l’Enfant et de la Famille (CCTEF) – Caen": "14I02",
+            "CMPE Colombelles": "14I02",
+            "CMPEA Falaise": "14I02",
+            "CMPEA Dives-sur-Mer": "14I03",
+            "CMPEA Lisieux": "14I03",
+            "CMPEA Saint Pierre-en-Auge": "14I03",
+            "CMPEA Aunay-sur-Odon": "14I01",
+            "CMPEA Vire Normandie": "14I04",
+            "Centre Médico-Psychologique Enfants et Adolescents – Condé en Normandie": "14I04",
+        },
+    },
 }
 
 
