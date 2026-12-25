@@ -485,6 +485,10 @@ being reviewed. Each one is parsed by its own module:
 - "ght04-pedopsychiatrie", "ght04-psychiatrie-adulte", "chbd-psychiatrie-infanto-juvenile", "ch-castelluccio-psychiatrie-enfant", "cglpl-castelluccio-2017", "cglpl-san-ornello-2020": commune_checks.py (Alpes-de-Haute-Provence, Hautes-Alpes, Corse, data/commune-checks.csv, whole department).
 - "cglpl-chs-george-sand-2019", "cglpl-ch-chateauroux-2022", "creai-occitanie-*-2020", "ptsm-limousin-diagnostic-2020": commune_checks.py (Cher, Indre, Gers, Hautes-Pyrénées, Lot, Ariège, Corrèze, data/commune-checks.csv, whole department).
 - "ptsm89-2019": commune_checks.py (Yonne, data/commune-checks.csv, whole department, hospital level).
+- "ghre-cmpea-communes-2021": commune_checks.py (Ille-et-Vilaine, data/commune-checks.csv, CMPEA commune lists of 35I01).
+- "pmp-ght-21-52-2020": commune_checks.py (Haute-Marne, data/commune-checks.csv, whole department).
+- "epsm-lozere-presentation": commune_checks.py (Lozère, data/commune-checks.csv, whole department).
+- "chl-pedopsychiatrie-mayenne": commune_checks.py (Mayenne, data/commune-checks.csv, whole department, hospital level).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11956,6 +11960,45 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "bee4c1e272ad0f5f173b581faa8773fb74a949e3939767bbf819c35e0293bcde",
         "file": "ptsm89-2019.pdf",
+    },
+    "ghre-cmpea-communes-2021": {
+        "name": "Page « Psychiatrie de l'enfant et de l'adolescent », GHT Rance Émeraude, 2021",
+        "title": "GHT Rance Émeraude, psychiatrie de l'enfant et de l'adolescent",
+        "edition": "septembre 2021",
+        "url": "https://www.cht-ranceemeraude.fr/sante-mentale/psychiatrie-de-lenfant-et-de-ladolescent.html",
+        "archive": "https://web.archive.org/web/20210916104904id_/https://www.cht-ranceemeraude.fr/sante-mentale/psychiatrie-de-lenfant-et-de-ladolescent.html",
+        "pinned": "archive",
+        "sha256": "1074bb0d0c1c27a0fcf35c93190b3e863116bddec625ea1d10f9181be2ca6acb",
+        "file": "ghre-cmpea-communes-2021.html",
+    },
+    "pmp-ght-21-52-2020": {
+        "name": "Projet médical partagé du GHT 21-52, volet psychiatrie et santé mentale, janvier 2020",
+        "title": "GHT 21-52, projet médical partagé, psychiatrie",
+        "edition": "janvier 2020",
+        "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2020/01/PMP.pdf",
+        "archive_pending": True,
+        "sha256": "ea02ec702d91e8708135427a9eb50a2185ee690360f383e145ae40be8875d8a2",
+        "file": "pmp-ght-21-52-2020.pdf",
+    },
+    "epsm-lozere-presentation": {
+        "name": "Page « Présentation de l'EPSM », EPSM de la Lozère, septembre 2023",
+        "title": "EPSM de la Lozère, présentation",
+        "edition": "septembre 2023",
+        "url": "https://www.epsm-lozere.fr/l-epsm/presentation-de-l-epsm/",
+        "archive": "https://web.archive.org/web/20260610023922id_/https://www.epsm-lozere.fr/l-epsm/presentation-de-l-epsm/",
+        "pinned": "archive",
+        "sha256": "8cd1165f9322d7fabc1d3c7ee0b8677b34fd525a0b14d6a323409891955c8a1b",
+        "file": "epsm-lozere-presentation-2023.html",
+    },
+    "chl-pedopsychiatrie-mayenne": {
+        "name": "Page « Pédopsychiatrie », CH de Laval, février 2026",
+        "title": "CH de Laval, pédopsychiatrie",
+        "edition": "février 2026",
+        "url": "https://www.chlaval.fr/services/pedopsychiatrie/",
+        "archive": "https://web.archive.org/web/20260510115455id_/https://www.chlaval.fr/services/pedopsychiatrie/",
+        "pinned": "archive",
+        "sha256": "0ea6b183f9e5fe52e9202a7c9d728a2b1a2366bbcea7e5d964df6e32047d4ffb",
+        "file": "chl-pedopsychiatrie-mayenne-2026.html",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
