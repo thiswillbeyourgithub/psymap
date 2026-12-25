@@ -458,6 +458,35 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "CM-ROGGENBERG-ALTKIRCH-10": "68G10",
         },
     },
+    "fsjd22-communes": {
+        "name": "recherche « Où m'adresser » du CH Dinan / Saint-Brieuc",
+        "title": "CH Dinan / Saint-Brieuc (Fondation Saint-Jean-de-Dieu)",
+        # WordPress modified date of the page.
+        "edition": "mai 2024",
+        "url": "https://chdinansaintbrieuc-fsjd.fr/nous-connaitre/ou-m-adresser/",
+        # A form posted: no link to a commune's answer.
+        "link": "https://chdinansaintbrieuc-fsjd.fr/nous-connaitre/ou-m-adresser/",
+        "at": "commune « {} » de la recherche",
+        "sha256": "458f32fd9337a3089a2ecc6d4cd4d905fd44e9e7b85932f52f3ef999d9f112d6",
+        "file": commune_tool_file("fsjd22"),
+        "depts": ["22"],
+        # Other hospitals (Bégard, Plouguernével) share the department.
+        "partial": True,
+        # Pluduno became Val-d'Arguenon.
+        "renames": {"Pluduno": "Val-d'Arguenon"},
+        # ANAP structures of the sector. "CMP Saint-Brieuc" is listed in both
+        # 22G04 and 22G05: 22G04, the sector of the communes answering it alone
+        # (those of 22G05 also answer "CMP Lamballe"). The child CMPs are all of
+        # the 22I02 sector.
+        "cmps": {
+            "CMP Dinan": "22G06",
+            "CMP Lamballe": "22G05",
+            "CMP Saint-Brieuc": "22G04",
+            "CMPEA Dinan": "22I02",
+            "CMPEA Lamballe": "22I02",
+            "CMPEA Saint-Brieuc": "22I02",
+        },
+    },
 }
 
 
