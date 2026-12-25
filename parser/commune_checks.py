@@ -99,10 +99,14 @@ def code_sectors(code: str) -> list[str]:
 # "renames" the labels naming no commune of today (keyed with the postcode
 # when the bare name is a commune elsewhere), "depts" the departments
 # of its communes and "partial" whether it covers only part of them. The
-# edition is the date of the tool's page. A "coded" tool (an AtlaSanté
-# layer, fetch_atlasante_communes.py, whose "layer" names the INSEE, name
+# edition is the date of the tool's page. A "coded" tool (an ARS GIS
+# layer, fetch_ars_communes.py, whose "layer" names the INSEE, name
 # and sector fields and "age" its age) gives sector codes as its CMPs, so
-# "cmps" holds only the codes to merge.
+# "cmps" holds only the codes to merge or renumber.
+# The communes of the ARS Occitanie layer under a name of before a merger or
+# a rename, keyed with their INSEE code since several are communes elsewhere
+# in the region (Le Vigan, Quissac).
+OCCITANIE_RENAMES = {"Caychax (09088)": "Caychax-et-Senconac", "Saint-Amans (09255)": "Bézac", "Senconac (09287)": "Caychax-et-Senconac", "Cransac (12083)": "Cransac-les-Thermes", "Corbès (30094)": "Thoiras-Corbès", "Peyrolles (30195)": "Peyrolles-en-Cévennes", "Thoiras (30329)": "Thoiras-Corbès", "Salerm (31522)": "Salherm", "Cabas-Loumassès (32067)": "Cap d'Astarac", "Monbardon (32260)": "Cap d'Astarac", "Montpézat (32289)": "Montpezat", "Saint-Blancard (32365)": "Cap d'Astarac", "Sarcos (32413)": "Cap d'Astarac", "Villefranche (32465)": "Villefranche-d'Astarac", "Dio-et-Valquières (34093)": "Lunas-les-Châteaux", "Lunas (34144)": "Lunas-les-Châteaux", "Castelnau Montratier-Sainte Alauzie (46063)": "Castelnau-Montratier", "Lhospitalet (46172)": "Pern-Lhospitalet", "Pern (46217)": "Pern-Lhospitalet", "Quissac (46233)": "Quissac-en-Quercy", "Le Vigan (46334)": "Le Vigan-en-Quercy", "Escroux (81085)": "Lacapelle-Escroux"}
 COMMUNE_TOOLS: dict[str, dict] = {
     "pp33-secteurs": {
         "name": "recherche de secteur du GCS Psychiatrie Publique 33",
@@ -1927,6 +1931,51 @@ COMMUNE_TOOLS: dict[str, dict] = {
         # « 86I03 » merges 86I01 and 86I02: hospital level. Bordeaux, which
         # ANAP splits between four sectors, is « 33I08 », a code of no sector.
         "cmps": {"47I01": "47I01+47I02", "47I02": "47I01+47I02", "86I03": "86I01+86I02", "33I08": None},
+    },
+    "ars-occitanie-adultes": {
+        "name": "sectorisation psychiatrique adulte par IRIS de l'ARS Occitanie",
+        "title": "ARS Occitanie (ArcGIS)",
+        # Last edit of the layer's data (dataLastEditDate, 2024-02-20).
+        "edition": "février 2024",
+        "url": "https://services6.arcgis.com/GchPt65iKnkhPRYZ/arcgis/rest/services/Sectorisation_PSY_Occitanie/FeatureServer/0/query?where=1%3D1&outFields=INSEE_COM,NOM_COM,Secteur_ad,Secteur_In&returnGeometry=false&orderByFields=FID&f=json",
+        "link": "https://www.arcgis.com/home/item.html?id=f739c5ceb74b4087a3f0c43e3eb310b0",
+        # "{}" is the commune's INSEE code, stored as the check's page.
+        "at": "commune {} de la couche",
+        "sha256": "8121c014b2c3c967b4c49567d120ad4d3b36d2603450b1457d4adce375ef2989",
+        "file": commune_tool_file("ars-occitanie-adultes"),
+        "depts": ["09", "11", "12", "30", "31", "32", "34", "46", "48", "65", "66", "81", "82"],
+        "partial": False,
+        "renames": OCCITANIE_RENAMES,
+        "coded": True,
+        "layer": {"insee": "INSEE_COM", "name": "NOM_COM", "code": "Secteur_ad"},
+        "age": "a",
+        # The layer numbers the CH de Béziers' sectors 34G09 to 34G11 and the
+        # CHS de Thuir's 66G01, 66G03 and 66G05, ANAP 34G09 to 34G14 and
+        # 66G01 to 66G05 with other limits: hospital level.
+        "cmps": {c: "34G09+34G10+34G11+34G12+34G14" for c in ["34G09", "34G10", "34G11"]} | {c: "66G01+66G02+66G03+66G04+66G05" for c in ["66G01", "66G03", "66G05"]},
+    },
+    "ars-occitanie-ij": {
+        "name": "sectorisation psychiatrique infanto-juvénile par IRIS de l'ARS Occitanie",
+        "title": "ARS Occitanie (ArcGIS)",
+        # Last edit of the layer's data (dataLastEditDate, 2024-02-20).
+        "edition": "février 2024",
+        "url": "https://services6.arcgis.com/GchPt65iKnkhPRYZ/arcgis/rest/services/Sectorisation_PSY_Occitanie/FeatureServer/0/query?where=1%3D1&outFields=INSEE_COM,NOM_COM,Secteur_ad,Secteur_In&returnGeometry=false&orderByFields=FID&f=json",
+        "link": "https://www.arcgis.com/home/item.html?id=f739c5ceb74b4087a3f0c43e3eb310b0",
+        # "{}" is the commune's INSEE code, stored as the check's page.
+        "at": "commune {} de la couche",
+        "sha256": "44aa011a974623a86439583ec057b82b77a3f667b5dffe5d26f3f49feb798b9b",
+        "file": commune_tool_file("ars-occitanie-ij"),
+        "depts": ["09", "11", "12", "30", "31", "32", "34", "46", "48", "65", "66", "81", "82"],
+        "partial": False,
+        "renames": OCCITANIE_RENAMES,
+        "coded": True,
+        "layer": {"insee": "INSEE_COM", "name": "NOM_COM", "code": "Secteur_In"},
+        "age": "c",
+        # The layer swaps the numbers of the single child sectors of the CHU
+        # de Nîmes and the CHS du Mas Careiron (30I01, 30I03), and of the CH
+        # de Béziers and the Hôpitaux du Bassin de Thau (34I03, 34I04): mapped
+        # by hospital, as a hospital-level check.
+        "cmps": {"30I01": "30I03+", "30I03": "30I01+", "34I03": "34I04+", "34I04": "34I03+"},
     },
 }
 
