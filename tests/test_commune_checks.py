@@ -112,6 +112,15 @@ def test_hospital_rows() -> None:
     assert anap[0]["chk"] == [["a", "k", 3, "h"]]
 
 
+
+def test_cross_check_reduces_map_sub_sectors() -> None:
+    """A guide's sub-sector (Argenteuil in 95G05-A) agrees with a document
+    giving its sector, 95G05."""
+    part = {"label": "X", "part": "", "a": "95G05-A", "c": "", "page": "x"}
+    entries = [{"insee": "95018", "name": "Argenteuil", "d": "95", "g": "anap", "parts": [part]}]
+    issues = cross_check(entries=entries, key="k", doc={"95018": {"a": [("95G05", 0)]}}, guides={"k": {"name": "couche"}, "anap": {}})
+    assert issues == [] and entries[0]["chk"] == [["a", "k", 0]]
+
 def test_spell_names() -> None:
     names = [f"C{i}" for i in range(SHOWN + 2)]
     assert spell_names(names[:1]) == "C0"

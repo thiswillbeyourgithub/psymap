@@ -2675,7 +2675,7 @@ def cross_check(
             used = [(c, pg) for c, pg in rows[kind] if HOSPITAL_SEP not in c] or rows[kind]
             hospital = HOSPITAL_SEP in used[0][0]
             doc_codes = base_codes([c for code, _ in used for c in code_sectors(code)])
-            map_codes = {p[kind] for p in e["parts"] if p[kind]}
+            map_codes = base_codes([p[kind] for p in e["parts"] if p[kind]])
             page = used[0][1]
             if hospital:
                 agree, disagree = bool(map_codes) and map_codes <= doc_codes, bool(map_codes) and not map_codes & doc_codes
