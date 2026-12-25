@@ -491,6 +491,7 @@ being reviewed. Each one is parsed by its own module:
 - "chl-pedopsychiatrie-mayenne": commune_checks.py (Mayenne, data/commune-checks.csv, whole department, hospital level).
 - "ght09-repartition-lits-places", "ch-claudel-presentation", "icm-ch-falret", "epsm-aube-livret-2025", "ch-belair-projet-2023", "chd-candelie-projet-2022", "chs-jura-projet-2023", "cglpl-ch-gers-2019": commune_checks.py (Ariège, Charente, Lot, Aube, Ardennes, Lot-et-Garonne, Jura, Gers, data/commune-checks.csv, whole department, hospital level).
 - "cglpl-ahbfc-2024", "pe-chpl58-2026", "ptsm58-2019": commune_checks.py (Territoire de Belfort, Haute-Saône adults, Nièvre, data/commune-checks.csv, whole department, hospital level).
+- "cglpl-ch-sainte-marie-le-puy-2018": commune_checks.py (Haute-Loire adults, data/commune-checks.csv, whole department, hospital level).
 - "chbd-cmp-communes-2020": commune_checks.py (Hautes-Alpes, data/commune-checks.csv, 05G01 CMP commune list).
 - "epsm-al-*": commune_checks.py (Nord, data/commune-checks.csv, EPSM-AL CMP leaflets for 59I04, 59I06, 59I07, 59G11).
 - "dac17-*", "dac79-*", "dac86-*", "dac87-*": commune_checks.py (Charente-Maritime, Deux-Sèvres, Vienne, Haute-Vienne, data/commune-checks.csv, DAC/PTA directory CMP pages, code from the communes).
@@ -11893,6 +11894,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "d5803aa0c85e31c784f2c1196381e2de603a25a2c34b3f52c6b8b03b8d9c3216",
         "file": "cglpl-san-ornello-2020.pdf",
+    },
+    "cglpl-ch-sainte-marie-le-puy-2018": {
+        "name": "Rapport de visite du CGLPL, centre hospitalier spécialisé Sainte-Marie au Puy-en-Velay, visite de décembre 2016, publié en novembre 2018",
+        "title": "CGLPL, CH Sainte-Marie Le Puy 2016",
+        "edition": "novembre 2018",
+        "url": "https://www.cglpl.fr/wp-content/uploads/2018/11/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-Sainte-Marie-au-Puy-en-Velay-Haute-Loire.pdf",
+        "archive": "https://web.archive.org/web/20240701193527id_/https://www.cglpl.fr/wp-content/uploads/2018/11/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-Sainte-Marie-au-Puy-en-Velay-Haute-Loire.pdf",
+        "pinned": "archive",
+        "sha256": "8fe11fdbdbe5899dc6fea81d1723069b4a240a45971747da57b0578259f9b8d1",
+        "file": "cglpl-ch-sainte-marie-le-puy-2018.pdf",
     },
     "cglpl-chs-george-sand-2019": {
         "name": "« Rapport de visite du centre hospitalier George Sand à Bourges (Cher) », CGLPL, avril 2021 (visite de décembre 2019)",
