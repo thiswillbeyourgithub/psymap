@@ -26,6 +26,13 @@ kind (adult "a", child "c"), and never overrides it:
   ones of Cambrai, which the arrêté lists under one): more precise, neither
   confirmed nor in disagreement, as in issues.anap_mismatches.
 
+A row of data/commune-checks.csv lists the communes as printed ("St Avé"),
+"Theix=Theix-Noyalo" for a name the department no longer has (the left
+label is the one on the page). A document giving a sector to its whole
+department lists no commune: the row's communes are the single item
+"<phrase of the page>=*" ("sur tout le département du Cantal=*" for
+15I01), standing for every commune of the code's department.
+
 The reference of a commune (the "map" above) is the ANAP map or the Psycom
 guide of its department ("78" for Ablis), whatever its parts cite. A commune
 with a part from another source (the Lille streets, the arrêté of the Aisne)
@@ -52,6 +59,9 @@ from paths import COMMUNE_CHECKS_FILE, commune_tool_file
 from street_tables import write_table
 # How many commune names a grouped issue spells out before "et N autres".
 SHOWN = 5
+# The commune of a data/commune-checks.csv item "<phrase>=*": every commune
+# of the code's department.
+WHOLE_DEPT = "*"
 
 # The commune search tools of hospitals, each downloaded by its fetch script
 # into a table of the answers (columns id, commune, age, cmp: the tool's
@@ -1704,7 +1714,10 @@ class CheckRow:
     communes : list[str]
         Names as printed, e.g. ["Elven", "Saint-Avé"]. A name the
         department no longer has (a former commune, a misprint) is followed
-        by the commune it stands for: "Theix=Theix-Noyalo".
+        by the commune it stands for: "Theix=Theix-Noyalo". A single item
+        "<phrase>=*" (WHOLE_DEPT) stands for every commune of the code's
+        department, the phrase of the page saying so: "sur tout le
+        département du Cantal=*".
     """
 
     source: str
@@ -1727,7 +1740,7 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
     The rows of each document, as the `doc` of cross_check.
 
     A name is looked up among the communes of the sector's department
-    (commune_finder).
+    (commune_finder), "<phrase>=*" stands for all of them.
 
     Examples
     --------
@@ -1736,6 +1749,8 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
     >>> transcribed_docs([CheckRow("k", 3, "56G04", ["St Avé", "Elvin=Elven"]),
     ...                   CheckRow("k", 4, "56I02", ["Elven"])], entries)
     {'k': {'56206': {'a': [('56G04', 3)]}, '56053': {'a': [('56G04', 3)], 'c': [('56I02', 4)]}}}
+    >>> transcribed_docs([CheckRow("k", 0, "56I01", ["tout le Morbihan=*"])], entries)
+    {'k': {'56206': {'c': [('56I01', 0)]}, '56053': {'c': [('56I01', 0)]}}}
 
     Parameters
     ----------
@@ -1752,18 +1767,27 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
     Raises
     ------
     ValueError
-        A name matching no commune, or several, of the department.
+        A name matching no commune, or several, of the department, or a
+        whole department item next to other names.
     """
     find = commune_finder(entries)
+    by_dept: dict[str, list[str]] = {}
+    for e in entries:
+        by_dept.setdefault(e["d"], []).append(e["insee"])
     out: dict[str, dict[str, dict[str, list[tuple[str, int]]]]] = {}
     for r in rows:
         kind = "a" if r.code[-3] == "G" else "c"
-        for name in r.communes:
+        d = sector_dept(r.code)
+        targets = [name.rpartition("=")[2] for name in r.communes]
+        if WHOLE_DEPT in targets and len(targets) > 1:
+            raise ValueError(f"{r.source} p.{r.page} {r.code}: '=*' must be the only item of its row")
+        for target in targets:
             try:
-                insee = find(sector_dept(r.code), name.rpartition("=")[2])
+                insees = by_dept.get(d, []) if target == WHOLE_DEPT else [find(d, target)]
             except ValueError as e:
                 raise ValueError(f"{r.source} p.{r.page} {r.code}: {e}") from None
-            out.setdefault(r.source, {}).setdefault(insee, {}).setdefault(kind, []).append((r.code, r.page))
+            for insee in insees:
+                out.setdefault(r.source, {}).setdefault(insee, {}).setdefault(kind, []).append((r.code, r.page))
     return out
 
 

@@ -269,7 +269,7 @@ being reviewed. Each one is parsed by its own module:
 - "mdph36-cmp-departemental-pivot-chateauroux": transcribed_cmps.py (Corrèze, Indre, web page).
 - "ch-chateauroux-le-blanc-psychiatrie-infanto-juvenile": transcribed_cmps.py (Corrèze, Indre, web page).
 - "ch-aurillac-cmp-intersecteur": transcribed_cmps.py (Cantal, web page).
-- "ch-aurillac-psychiatrie-enfant-adolescent": transcribed_cmps.py (Cantal, web page).
+- "ch-aurillac-psychiatrie-enfant-adolescent": transcribed_cmps.py, and commune_checks.py for 15I01 over the whole department (Cantal, web page, data/commune-checks.csv).
 - "chai-pontcharra-adultes": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-dolto-saint-martin-d-heres": transcribed_cmps.py (Isère, web page, keep_finess).
 - "chai-la-mure-adultes": transcribed_cmps.py (Isère, web page, keep_finess).

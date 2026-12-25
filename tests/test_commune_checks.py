@@ -11,7 +11,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
-from commune_checks import COMMUNE_TOOLS, SHOWN, cross_check, read_check_rows, spell_names  # noqa: E402
+from commune_checks import COMMUNE_TOOLS, SHOWN, CheckRow, cross_check, read_check_rows, spell_names, transcribed_docs  # noqa: E402
 from communes import normalize_name  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
 from transcribed_cmps import source_page_text  # noqa: E402
@@ -38,11 +38,34 @@ def test_names_are_on_their_page(key: str, page: int) -> None:
     squashed = text.replace(" ", "")
 
     def on_page(name: str) -> bool:
+        # The label of a commune, or the phrase of a whole department row
+        # ("sur tout le département du Cantal=*").
         norm = normalize_name(name.partition("=")[0])
         return f" {norm} " in text or norm.replace(" ", "") in squashed
 
     missing = [(r.code, n) for r in ROWS if (r.source, r.page) == (key, page) for n in r.communes if not on_page(n)]
     assert not missing
+
+
+def test_whole_department() -> None:
+    """A "<phrase>=*" row stands for every commune of the code's department
+    (Corsica's "2A" included), each then checked like a listed commune; it
+    cannot be mixed with names."""
+    entries = [
+        {"insee": "15014", "name": "Aurillac", "d": "15", "alias": []},
+        {"insee": "15120", "name": "Mauriac", "d": "15", "alias": []},
+        {"insee": "2A004", "name": "Ajaccio", "d": "2A", "alias": []},
+        {"insee": "19031", "name": "Brive-la-Gaillarde", "d": "19", "alias": []},
+    ]
+    doc = transcribed_docs([CheckRow("k", 0, "15I01", ["tout le Cantal=*"]), CheckRow("k", 2, "2AG01", ["la Corse-du-Sud=*"])], entries)
+    assert doc == {"k": {"15014": {"c": [("15I01", 0)]}, "15120": {"c": [("15I01", 0)]}, "2A004": {"a": [("2AG01", 2)]}}}
+    with pytest.raises(ValueError, match="only item"):
+        transcribed_docs([CheckRow("k", 0, "15I01", ["tout le Cantal=*", "Aurillac"])], entries)
+    part = lambda c: {"label": "X", "part": "", "a": "15G01", "c": c, "page": "x"}  # noqa: E731
+    anap = [{**e, "g": "anap", "parts": [part(c)]} for e, c in zip(entries[:2], ["15I01", "15I02"], strict=True)]
+    issues = cross_check(entries=anap, key="k", doc=doc["k"], guides={"k": {"name": "page"}, "anap": {}}, partial=True)
+    assert anap[0]["chk"] == [["c", "k", 0]] and "chk" not in anap[1]
+    assert [i["insee"] for i in issues] == [["15120"]]
 
 
 def test_spell_names() -> None:
