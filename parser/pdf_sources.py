@@ -462,6 +462,7 @@ being reviewed. Each one is parsed by its own module:
 - "cesame-*": commune_checks.py (Maine-et-Loire, data/commune-checks.csv).
 - "dtsm34-annexes-2021", "cglpl-sete-2021", "chu-montpellier-cattp-lunel-2025", "guide-sante-mentale-nantes-metropole-2026", "chu-nantes-pedopsychiatrie-1", "chu-nantes-pedopsychiatrie-2", "epsm-morbihan-cpea-locmine-2021": commune_checks.py (Hérault, Loire-Atlantique, Morbihan, data/commune-checks.csv).
 - "ch-rouvray-secteurs-communes-2019", "dac24-cmp-enfants-velines": commune_checks.py (Seine-Maritime, Dordogne, data/commune-checks.csv).
+- "chgr-flyer-cmp-vitre-2024", "repsy-repertoire-isere-2020", "marseille-orienter-cmp-2017": commune_checks.py (Ille-et-Vilaine, Isère, Bouches-du-Rhône, data/commune-checks.csv).
 - "cpa01-secteur-*": commune_checks.py (Ain, data/commune-checks.csv).
 - Plaquettes CMP adultes et enfants du CH Henri Guérin (Pierrefeu-du-Var), 2018 à 2023 : 83G06, 83G07, 83G08, 83I03.
 - Plaquette CMP de Dinan, Fondation Saint-Jean-de-Dieu, mars 2026 : 22G06.
@@ -551,6 +552,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive": "https://web.archive.org/web/20260306113453id_/https://www.ch-guillaumeregnier.fr/data/Les_soins_ambulatoire_en_psychiatrie.pdf",
         "sha256": "10c3480e0bd830fd3b4212821e97c00a031d000e15f5370076d68f91b351edde",
         "file": "ch-guillaume-regnier-soins-ambulatoires-2025.pdf",
+    },
+    "chgr-flyer-cmp-vitre-2024": {
+        "name": "« CMP Vitré, secteur G06 », dépliant du CH Guillaume Régnier, mai 2024",
+        "title": "CH Guillaume Régnier, CMP Vitré",
+        "edition": "mai 2024",
+        "url": "https://landavran.fr/wp-content/uploads/sites/311/2018/01/Flyer-CMP-Vitre.pdf",
+        "archive_pending": True,
+        "sha256": "8e3dff493425701cb5699ef41777703f1557c3ff52ddeba61dec67882b197d58",
+        "file": "chgr-flyer-cmp-vitre-2024.pdf",
     },
     # Undated leaflet: "2018" is its PDF creation date (2018-08-28), the
     # date of the sector maps published with it.
@@ -12071,6 +12081,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "f8b7a7b88be01403c7c1ef5878ea95db34008ce75e0ef1f3135291c8d1711640",
         "file": "chai-cmp-echirolles-oreades-2026.html",
     },
+    "repsy-repertoire-isere-2020": {
+        "name": "« Santé mentale, handicap psychique : répertoire », RéHPsy (Isère), mise à jour juillet 2020",
+        "title": "RéHPsy, répertoire santé mentale de l'Isère",
+        "edition": "juillet 2020",
+        "url": "https://www.repsy.fr/app/uploads/2021/12/rehpsy_repertoire_v17_07.pdf",
+        "archive_pending": True,
+        "sha256": "2f80d8fbae44f1099bc9434f2f21fc6ff481d00a6567751966c70b804c1ee14d",
+        "file": "rehpsy-repertoire-isere-2020.pdf",
+    },
     # Hôpitaux de l'Est Mosellan adult CMP leaflets (date printed) and the EPSM de la
     # Marne service Reims 10 page (consulted, like the other service pages), printing
     # the communes they serve, cross-checking the ANAP communes (data/commune-
@@ -13369,8 +13388,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CHI de Villeneuve-Saint-Georges, centre médico-psychologique (secteur 94G09)",
         "edition": "novembre 2026",
         "url": "https://chiv.fr/structures/centre-medico-psychologique/",
-        "archive_pending": True,
-        "sha256": "55cdb6b64e8b73dd7d478311ea57b23efbe16a55b4b23e8f685aa2f2a5749681",
+        "archive": "https://web.archive.org/web/20261225074817id_/https://chiv.fr/structures/centre-medico-psychologique/",
+        "pinned": "archive",
+        "sha256": "62a0a6bceac14c1b13a454dbddb87dc31872934c6d67319351092e269bda4409",
         "file": "chiv-cmp-94g09-2026.html",
     },
     # 2022 activity report of the Hôpitaux de Saint-Maurice (now HPEVM): page 12

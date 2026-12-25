@@ -33,7 +33,15 @@ def test_names_are_on_their_page(key: str, page: int) -> None:
     # is the "tt" ligature some fonts extract as "Ʃ" ("SoƩeville").
     joined = raw.replace(chr(173), '').replace('-' + chr(10), '').replace('\u01a9', 'tt')
     text = f" {normalize_name(raw)} {normalize_name(joined)} "
-    missing = [(r.code, n) for r in ROWS if (r.source, r.page) == (key, page) for n in r.communes if f" {normalize_name(n.partition('=')[0])} " not in text]
+    # Some text layers break words with stray spaces ("Chiss ey en Morv an"):
+    # a name is also found when its letters follow each other, spaces ignored.
+    squashed = text.replace(" ", "")
+
+    def on_page(name: str) -> bool:
+        norm = normalize_name(name.partition("=")[0])
+        return f" {norm} " in text or norm.replace(" ", "") in squashed
+
+    missing = [(r.code, n) for r in ROWS if (r.source, r.page) == (key, page) for n in r.communes if not on_page(n)]
     assert not missing
 
 
