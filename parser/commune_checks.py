@@ -544,6 +544,69 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "CMP de Sainte Foy – i11": "69I09",
         },
     },
+    "pyrenees-communes": {
+        "name": "recherche « Où consulter » du CH des Pyrénées",
+        "title": "CH des Pyrénées (Pau)",
+        # Latest wp-json "modified" of the structures (Orthez, 2026-12-22).
+        "edition": "décembre 2026",
+        # wp-json types "secteurs" and "secteurs_communes" behind the form.
+        "url": "https://www.ch-pyrenees.fr/ou-consulter/",
+        "link": "https://www.ch-pyrenees.fr/ou-consulter/",
+        # "{}" is the commune slug of the search.
+        "at": "commune « {} » de la recherche",
+        "sha256": "73d368fe3c484441e9613ce695b45c20f2b9767113a42ab1e4d09e6361181ada",
+        "file": commune_tool_file("pyrenees"),
+        "depts": ["64"],
+        # The CH de la Côte Basque serves the Basque coast (64G06 to 64G08, 64I03).
+        "partial": True,
+        # Spellings and short names of the tool -> commune of today ("Soubiron" is
+        # half of "Louvie-Soubiron", split in two terms on the children's side).
+        "renames": {
+            "Arien": "Arrien",
+            "Arras-Larrebieu": "Arrast-Larrebieu",
+            "Arzacq": "Arzacq-Arraziguet",
+            "Castillon de Lembeye": "Castillon (Canton de Lembeye)",
+            "Caubios": "Caubios-Loos",
+            "Estialesq": "Estialescq",
+            "Féas": "Ance Féas",
+            "Labastide-Villefrance": "Labastide-Villefranche",
+            "Labatut": "Labatut-Figuières",
+            "Laguingue-Restoue": "Laguinge-Restoue",
+            "Moissens-Lanusse": "Miossens-Lanusse",
+            "Méritien": "Méritein",
+            "Odiarp": "Ordiarp",
+            "Ouse": "Ousse",
+            "Ozenx-Montestruc": "Ozenx-Montestrucq",
+            "Préchacq-Navarrex": "Préchacq-Navarrenx",
+            "Salles-Mongisard": "Salles-Mongiscard",
+            "Soubiron": "Louvie-Soubiron",
+            "Vialet": "Vialer",
+            "Viodos-Abenses-de-Bas": "Viodos-Abense-de-Bas",
+        },
+        # Sector of each CMP: the one whose ANAP structures include it. None for
+        # Arudy, Billère and the children's Nay, whose communes split between
+        # sectors (Arudy: 18 in 64G03, 14 in 64G04). Henri Duchêne (Pau)
+        # is in no ANAP sector: that of its communes outside Pau, 64G03. The
+        # "Centre de jour Nord Est Béarn" is the CMP de Morlaàs.
+        "cmps": {
+            "C.M.P. Arudy": None,
+            "C.M.P. Henri Duchêne": "64G03",
+            "C.M.P. Mauléon": "64G05",
+            "C.M.P. de Garlin": "64G02",
+            "C.M.P.-C.A.T.T.P.- Billère": None,
+            "C.M.P.-C.A.T.T.P.-H.J. Oloron": "64G04",
+            "C.M.P.-CA.T.T.P.-H.J. Nay": "64G03",
+            "C.M.P./C.A.T.T.P./H.J. Adultes Orthez": "64G01",
+            "C.M.P./H.J. Mourenx": "64G05",
+            "Centre de jour Nord Est Béarn": "64G02",
+            "C.M.P.E.A. Arudy": "64I02",
+            "C.M.P.E.A. Couronne Ouest": "64I01",
+            "C.M.P.E.A. Mauléon": "64I02",
+            "C.M.P.E.A.-H.J. Nay": None,
+            "C.M.P.E.A.-H.J. Oloron": "64I02",
+            "C.M.P.E.A./H.J. Orthez (enfants & adolescents)": "64I02",
+        },
+    },
 }
 
 
