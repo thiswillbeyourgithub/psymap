@@ -1,0 +1,131 @@
+id,commune,age,cmp
+2,Alleins 13980,c,CMP de Lambec
+15,Alleins 13980,a,CMP Villa Blanche
+57,Ansouis 84240,c,CMP La garance
+60,Ansouis 84240,a,CMP REGAIN
+3,Aurons 13121,c,CMP de Lambec
+17,Aurons 13121,a,CMP Villa Blanche
+58,Beaumont-de-Pertuis 84120,c,CMP La garance
+61,Beaumont-de-Pertuis 84120,a,CMP REGAIN
+36,Beaurecueil 13100,a,CMP Sainte Victoire
+44,Beaurecueil 13100,c,CMP Longarel
+12,Berre 13130,a,CMP Les tournesols
+12,Berre 13130,c,CMP La Boetie
+43,Bivers 13120,a,CMP Gardanne
+38,Bouc-Bel-Air 13320,c,CMP de l'Arc
+44,Bouc-Bel-Air 13320,a,CMP Gardanne
+60,Cabrières-d'Aigues 84240,c,CMP La garance
+62,Cabrières-d'Aigues 84240,a,CMP REGAIN
+45,Cabriès / Calas 13480,a,CMP Gardanne
+39,Cabriès 13480,c,CMP de l'Arc
+2,Charleval 13350,a,CMP Carabelli
+4,Charleval 13350,c,CMP de Lambec
+37,Châteauneuf-le-Rouge 13790,a,CMP Sainte Victoire
+45,Châteauneuf-le-Rouge 13790,c,CMP Longarel
+17,Cornillon-Confoux 13250,c,CMP le Trident
+25,Cornillon-Confoux 13250,a,CMP La rose des sables
+3,Coudoux 13111,a,CMP Carabelli
+13,Coudoux 13111,c,CMP de Lambec
+4,Eguilles 13510,a,CMP Carabelli
+21,Eyguières 13430,c,CMP le Trident
+38,Fuveau 13710,a,CMP Sainte Victoire
+46,Fuveau 13710,c,CMP Longarel
+42,Gardanne 13120,a,CMP Gardanne
+52,Gardanne 13120,c,CMP Le Gauguin
+61,Grambois 84240,c,CMP La garance
+63,Grambois 84240,a,CMP REGAIN
+18,Grans 13450,a,CMP Villa Blanche
+18,Grans 13450,c,CMP le Trident
+33,Jouques 13490,c,CMP Cézanne / CMP Adolescents
+49,Jouques 13490,a,CMP Méjanes
+6,La Barben 13330,c,CMP de Lambec
+19,La Barben 13330,a,CMP Villa Blanche
+30,La Barque 13710,a,CMP Sainte Victoire
+62,La Bastide-des-Jourdans 84240,c,CMP La garance
+64,La Bastide-des-Jourdans 84240,a,CMP REGAIN
+63,La Bastidonne 84120,c,CMP La garance
+14,La Fare-les-Oliviers 13580,c,CMP La Boetie
+64,La Motte-d'Aigues 84240,c,CMP La garance
+65,La Motte-d'Aigues 84240,a,CMP REGAIN
+7,La Roque-d'Anthéron 13640,a,CMP Carabelli
+7,La Roque-d'Anthéron 13640,c,CMP de Lambec
+59,La Tour-d'Aigues 84240,a,CMP REGAIN
+65,La Tour-d'Aigues 84240,c,CMP La garance
+5,La-Fare-les-Oliviers 13580,a,CMP Carabelli
+20,Lamanon 13113,a,CMP Villa Blanche
+24,Lamanon 13113,c,CMP Le Tallagard
+5,Lambesc 13410,c,CMP de Lambec
+6,Lambesc 13410,a,CMP Carabelli
+25,Lançon 13680,c,CMP Le Tallagard
+26,Lançon 13680,a,CMP La rose des sables
+53,Le Canet de Meyreuil 13590,c,CMP Le Gauguin
+50,Le Puy-Sainte-Réparade 13610,a,CMP Méjanes
+66,Le Puy-Sainte-Réparade 13610,c,CMP La garance
+29,Le Tholonet 13100,a,CMP Jean Sutter
+35,Le Tholonet 13100,c,CMP Cézanne / CMP Adolescents
+8,Mallemort 13370,c,CMP de Lambec
+21,Mallemort 13370,a,CMP Villa Blanche
+31,Meyrargues 13650,c,CMP Cézanne / CMP Adolescents
+51,Meyrargues 13650,a,CMP Méjanes
+46,Meyreuil 13590,a,CMP Gardanne
+54,Meyreuil 13590,c,CMP Le Gauguin
+47,Mimet 13105,a,CMP Gardanne
+55,Mimet 13105,c,CMP Le Gauguin
+66,Mirabeau 84120,a,CMP REGAIN
+67,Mirabeau 84120,c,CMP La garance
+20,Miramas 13140,c,CMP le Trident
+27,Miramas 13140,a,CMP La rose des sables
+22,Pelissane 13330,a,CMP Villa Blanche
+58,Pertuis 84120,a,CMP REGAIN
+68,Pertuis 84120,c,CMP La garance
+39,Peynier 13790,a,CMP Sainte Victoire
+47,Peynier 13790,c,CMP Longarel
+67,Peypin-d'Aigues 84240,a,CMP REGAIN
+69,Peypin-d'Aigues 84240,c,CMP La garance
+32,Peyrolles 13860,c,CMP Cézanne / CMP Adolescents
+52,Peyrolles 13860,a,CMP Méjanes
+40,Puyloubier 13114,a,CMP Sainte Victoire
+48,Puyloubier 13114,c,CMP Longarel
+26,Pélissanne 13330,c,CMP Le Tallagard
+13,Rognac 13340,a,CMP Les tournesols
+15,Rognac 13340,c,CMP La Boetie
+9,Rognes 13840,c,CMP de Lambec
+53,Rognes 13840,a,CMP Méjanes
+41,Rousset 13790,a,CMP Sainte Victoire
+49,Rousset 13790,c,CMP Longarel
+31,Saint-Antonin 13100,a,CMP Jean Sutter
+50,Saint-Antonin 13100,c,CMP Longarel
+9,Saint-Cannat 13760,a,CMP Carabelli
+10,Saint-Cannat 13760,c,CMP de Lambec
+19,Saint-Chamas 13250,c,CMP le Trident
+28,Saint-Chamas 13250,a,CMP La rose des sables
+54,Saint-Estève-Janson 13610,a,CMP Méjanes
+70,Saint-Estève-Janson 13610,c,CMP La garance
+32,Saint-Marc-Jaumegarde 13100,a,CMP Jean Sutter
+34,Saint-Marc-Jaumegarde 13100,c,CMP Cézanne / CMP Adolescents
+68,Saint-Martin-de-la-Brasque 84760,a,CMP REGAIN
+71,Saint-Martin-de-la-Brasque 84760,c,CMP La garance
+55,Saint-Paul-lès-Durance 13115,a,CMP Méjanes
+72,Saint-Paul-lès-Durance 13115,c,CMP La garance
+23,Salon 13300,a,CMP Villa Blanche
+27,Salon-de-Provence 13300,c,CMP Le Tallagard
+69,Sannes 84240,a,CMP REGAIN
+73,Sannes 84240,c,CMP La garance
+48,Simiane-Collongue 13109,a,CMP Gardanne
+56,Simiane-Collongue 13109,c,CMP Le Gauguin
+35,Trets 13530,a,CMP Sainte Victoire
+51,Trets 13530,c,CMP Longarel
+33,Vauvenargues 13126,a,CMP Jean Sutter
+36,Vauvenargues 13126,c,CMP Cézanne / CMP Adolescents
+10,Velaux 13880,a,CMP Carabelli
+16,Velaux 13880,c,CMP La Boetie
+30,Venelles 13770,c,CMP Cézanne / CMP Adolescents
+34,Venelles 13770,a,CMP Jean Sutter
+11,Ventabren 13122,a,CMP Carabelli
+43,Ventabren 13122,c,CMP de l'Arc
+24,Vernegues 13116,a,CMP Villa Blanche
+11,Vernègues 13116,c,CMP de Lambec
+14,Vitrolles 13127,a,CMP La Villa Mélodie
+23,Vitrolles 13127,c,CMP Le Liourat
+70,Vitrolles-en-Lubéron 84240,a,CMP REGAIN
+40,Éguilles 13510,c,CMP de l'Arc

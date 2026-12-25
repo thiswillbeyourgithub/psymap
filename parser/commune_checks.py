@@ -760,6 +760,65 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "Prise en charge Guidance Infantile": "31I03",
         },
     },
+    "montperrin-communes": {
+        "name": "recherche de secteur du CH Montperrin",
+        "title": "CH Montperrin",
+        # Last-Modified of the static files of the search, 24/12/2026.
+        "edition": "décembre 2026",
+        "url": "https://www.ch-montperrin.fr/",
+        # A block of the home page, without a link per commune.
+        "link": "https://www.ch-montperrin.fr/",
+        # "{}" is the commune id of the search, stored as the check's page.
+        "at": "commune n° {} de la recherche",
+        "sha256": "550ddc2277b3ddad9ad51b1ed9c15a81fe63603da64c1c592d90359fdbd2aa23",
+        "file": commune_tool_file("montperrin"),
+        "depts": ["13", "84"],
+        # Aix-en-Provence, split by quarter, is left out. Valvert, Édouard Toulouse, AP-HM and Montfavet share these departments.
+        "partial": True,
+        # Villages and short names of the tool -> commune of today.
+        "renames": {
+            "Berre": "Berre-l'Étang",
+            "Bivers": "Gardanne",
+            "Cabriès / Calas": "Cabriès",
+            "La Barque": "Fuveau",
+            "La-Fare-les-Oliviers": "La Fare-les-Oliviers",
+            "Lançon": "Lançon-Provence",
+            "Le Canet de Meyreuil": "Meyreuil",
+            "Pelissane": "Pélissanne",
+            "Peyrolles": "Peyrolles-en-Provence",
+            "Saint-Antonin": "Saint-Antonin-sur-Bayon",
+            "Salon": "Salon-de-Provence",
+        },
+        # Sector of each CMP: the ANAP structures of the sector, else the sector
+        # of all its communes (Jean Sutter, Méjanes, Cézanne, Adolescents,
+        # Tallagard); None when the communes split between two sectors and no
+        # structure tells (Carabelli: 13G20 for 6, 13G19 for 3; CMP de l'Arc:
+        # 13I07 and 13I09, 2 each). La Boétie is a structure of 13I07, though the
+        # map gives 13I09 to 2 of its 4 communes.
+        "cmps": {
+            "CMP Carabelli": None,
+            "CMP Gardanne": "13G22",
+            "CMP Jean Sutter": "13G17",
+            "CMP La Villa Mélodie": "13G21",
+            "CMP La rose des sables": "13G20",
+            "CMP Les tournesols": "13G21",
+            "CMP Méjanes": "13G18",
+            "CMP REGAIN": "13G18",
+            "CMP Sainte Victoire": "13G17",
+            "CMP Villa Blanche": "13G19",
+            "CMP Adolescents": "13I08",
+            "CMP Cézanne": "13I08",
+            "CMP La Boetie": "13I07",
+            "CMP La garance": "13I08",
+            "CMP Le Gauguin": "13I07",
+            "CMP Le Liourat": "13I07",
+            "CMP Le Tallagard": "13I09",
+            "CMP Longarel": "13I08",
+            "CMP de Lambec": "13I09",
+            "CMP de l'Arc": None,
+            "CMP le Trident": "13I09",
+        },
+    },
 }
 
 
