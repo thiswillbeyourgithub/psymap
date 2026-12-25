@@ -482,6 +482,7 @@ being reviewed. Each one is parsed by its own module:
 - Pages CMP du site PTSM 21 « Ma santé mentale en Côte-d’Or » (21G01, G03, G04, G06, G07, 21I01-I03, 2022-2025).
 - Pages de psychiatrie adulte des CH de Douai (59G27, 59G28, août 2025), Denain (59G33, 59G34, juillet 2026) et Saint-Amand-les-Eaux (59G29, octobre 2026).
 - "eps-ville-evrard-rapport-activite-2024", "th-roussel-*", "eps-erasme-cmp-antony-92i07-2023": commune_checks.py (Seine-Saint-Denis, Yvelines, Hauts-de-Seine, data/commune-checks.csv).
+- "ght04-pedopsychiatrie", "ght04-psychiatrie-adulte", "chbd-psychiatrie-infanto-juvenile", "ch-castelluccio-psychiatrie-enfant", "cglpl-castelluccio-2017", "cglpl-san-ornello-2020": commune_checks.py (Alpes-de-Haute-Provence, Hautes-Alpes, Corse, data/commune-checks.csv, whole department).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11825,6 +11826,62 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "5d73405ecadbffec7954e2d5b7cc8790c8aa47e27d8f93877660c9a8e571923a",
         "file": "mazurelle-secteurs-enfant-2026.pdf",
+    },
+    "ght04-pedopsychiatrie": {
+        "name": "Page « Pédopsychiatrie » (offre de soins), GHT des Alpes-de-Haute-Provence, décembre 2026",
+        "title": "GHT 04, pédopsychiatrie",
+        "edition": "décembre 2026",
+        "url": "https://www.ght04.fr/offre-de-soins/pedopsychiatrie/",
+        "archive_pending": True,
+        "sha256": "61f3f44af59aecee4e1b6d3d832a864ea00ded5239b7ff3ef10e4e9f8dcae662",
+        "file": "ght04-pedopsychiatrie-2026.html",
+    },
+    "ght04-psychiatrie-adulte": {
+        "name": "Page « Psychiatrie adulte » (offre de soins), GHT des Alpes-de-Haute-Provence, décembre 2026",
+        "title": "GHT 04, psychiatrie adulte",
+        "edition": "décembre 2026",
+        "url": "https://www.ght04.fr/offre-de-soins/psychiatrie-adulte/",
+        "archive_pending": True,
+        "sha256": "50065c1786918db7d36cbf96f8b4cd83411b6dc3d1a1f9988d4a1c8399d94291",
+        "file": "ght04-psychiatrie-adulte-2026.html",
+    },
+    "chbd-psychiatrie-infanto-juvenile": {
+        "name": "Page « Psychiatrie infanto-juvénile », CH Buëch-Durance, juin 2023",
+        "title": "CH Buëch-Durance, psychiatrie infanto-juvénile",
+        "edition": "juin 2023",
+        "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-infanto-juvenile",
+        "archive": "https://web.archive.org/web/20230606062926id_/https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-infanto-juvenile",
+        "pinned": "archive",
+        "sha256": "910ffc99e405ecb35197ba4bdd33af892908aff265889fdcccc01a8398852adf",
+        "file": "chbd-psychiatrie-infanto-juvenile-2023.html",
+    },
+    "ch-castelluccio-psychiatrie-enfant": {
+        "name": "Page « Psychiatrie enfant », CH de Castelluccio (Ajaccio), juillet 2026",
+        "title": "CH de Castelluccio, psychiatrie enfant",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-castelluccio.fr/services/psychiatrie-enfant",
+        "archive": "https://web.archive.org/web/20260710105446id_/https://www.ch-castelluccio.fr/services/psychiatrie-enfant",
+        "pinned": "archive",
+        "sha256": "9564532800c118da7242c20afda39be5ddecc66fd5725f05891634699cf5a483",
+        "file": "ch-castelluccio-psychiatrie-enfant-2026.html",
+    },
+    "cglpl-castelluccio-2017": {
+        "name": "« Rapport de visite du centre hospitalier spécialisé de Castelluccio (Corse-du-Sud) », CGLPL, décembre 2018 (visite d'avril 2017)",
+        "title": "CGLPL, CHS de Castelluccio (Ajaccio)",
+        "edition": "décembre 2018",
+        "url": "https://www.cglpl.fr/app/uploads/2018/12/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-de-Castelluccio-Corse-du-Sud.pdf",
+        "archive_pending": True,
+        "sha256": "48e203b8794dd8e4e9e76d92e2e994f1b7eb51f6e87be771dc2af5df0e3883ca",
+        "file": "cglpl-castelluccio-2017.pdf",
+    },
+    "cglpl-san-ornello-2020": {
+        "name": "« Rapport de visite de la clinique San Ornello à Borgo (Haute-Corse) », CGLPL, juin 2021 (visite de juin 2020)",
+        "title": "CGLPL, clinique San Ornello (Borgo)",
+        "edition": "juin 2021",
+        "url": "https://www.cglpl.fr/app/uploads/2021/06/Rapport-de-visite-de-la-clinique-San-Ornello-%C3%A0-Borgo-Haute-Corse.pdf",
+        "archive_pending": True,
+        "sha256": "d5803aa0c85e31c784f2c1196381e2de603a25a2c34b3f52c6b8b03b8d9c3216",
+        "file": "cglpl-san-ornello-2020.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
