@@ -834,12 +834,12 @@ COMMUNE_TOOLS: dict[str, dict] = {
         },
         # Sector of each CMP: the ANAP structures of the sector, else the sector
         # of all its communes (Jean Sutter, Méjanes, Cézanne, Adolescents,
-        # Tallagard); None when the communes split between two sectors and no
-        # structure tells (Carabelli: 13G20 for 6, 13G19 for 3; CMP de l'Arc:
-        # 13I07 and 13I09, 2 each). La Boétie is a structure of 13I07, though the
+        # Tallagard); both sectors (checked at hospital level) when the
+        # communes split between two and no structure tells (Carabelli: 13G20
+        # for 6, 13G19 for 3; CMP de l'Arc: 13I07 and 13I09, 2 each). La Boétie is a structure of 13I07, though the
         # map gives 13I09 to 2 of its 4 communes.
         "cmps": {
-            "CMP Carabelli": None,
+            "CMP Carabelli": "13G19+13G20",
             "CMP Gardanne": "13G22",
             "CMP Jean Sutter": "13G17",
             "CMP La Villa Mélodie": "13G21",
@@ -858,7 +858,7 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "CMP Le Tallagard": "13I09",
             "CMP Longarel": "13I08",
             "CMP de Lambec": "13I09",
-            "CMP de l'Arc": None,
+            "CMP de l'Arc": "13I07+13I09",
             "CMP le Trident": "13I09",
         },
     },
