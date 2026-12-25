@@ -483,6 +483,7 @@ being reviewed. Each one is parsed by its own module:
 - Pages de psychiatrie adulte des CH de Douai (59G27, 59G28, août 2025), Denain (59G33, 59G34, juillet 2026) et Saint-Amand-les-Eaux (59G29, octobre 2026).
 - "eps-ville-evrard-rapport-activite-2024", "th-roussel-*", "eps-erasme-cmp-antony-92i07-2023": commune_checks.py (Seine-Saint-Denis, Yvelines, Hauts-de-Seine, data/commune-checks.csv).
 - "ght04-pedopsychiatrie", "ght04-psychiatrie-adulte", "chbd-psychiatrie-infanto-juvenile", "ch-castelluccio-psychiatrie-enfant", "cglpl-castelluccio-2017", "cglpl-san-ornello-2020": commune_checks.py (Alpes-de-Haute-Provence, Hautes-Alpes, Corse, data/commune-checks.csv, whole department).
+- "cglpl-chs-george-sand-2019", "cglpl-ch-chateauroux-2022", "creai-occitanie-*-2020", "ptsm-limousin-diagnostic-2020": commune_checks.py (Cher, Indre, Gers, Hautes-Pyrénées, Lot, Ariège, Corrèze, data/commune-checks.csv, whole department).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11882,6 +11883,69 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "d5803aa0c85e31c784f2c1196381e2de603a25a2c34b3f52c6b8b03b8d9c3216",
         "file": "cglpl-san-ornello-2020.pdf",
+    },
+    "cglpl-chs-george-sand-2019": {
+        "name": "« Rapport de visite du centre hospitalier George Sand à Bourges (Cher) », CGLPL, avril 2021 (visite de décembre 2019)",
+        "title": "CGLPL, CH George Sand (Bourges)",
+        "edition": "avril 2021",
+        "url": "https://www.cglpl.fr/app/uploads/2021/04/Rapport-de-visite-du-centre-hospitalier-Georges-Sand-%C3%A0-Bourges-Cher-1.pdf",
+        "archive_pending": True,
+        "sha256": "2f560faeae47f2cb62d244b06d67fc46174f3c2891606bb2043c2162d0cd6a73",
+        "file": "cglpl-chs-george-sand-2019.pdf",
+    },
+    "cglpl-ch-chateauroux-2022": {
+        "name": "« Rapport de visite du centre hospitalier de Châteauroux-Le Blanc (Indre) », CGLPL, octobre 2024 (visite de janvier 2022)",
+        "title": "CGLPL, CH de Châteauroux-Le Blanc",
+        "edition": "octobre 2024",
+        "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-hospitalier-de-chateauroux-le-blanc-indre.pdf",
+        "archive_pending": True,
+        "sha256": "c9fdc31c3614eedc9d0cf5f441901bee418771ffb053065c9ba3a72bbd19f4a6",
+        "file": "cglpl-ch-chateauroux-2022.pdf",
+    },
+    "creai-occitanie-gers-2020": {
+        "name": "« Repérage et prise en charge précoce : CAMSP, CMP, CMPP » (Gers), CREAI-ORS Occitanie pour l'ARS Occitanie, septembre 2020",
+        "title": "CREAI-ORS Occitanie, CAMSP CMP CMPP du Gers",
+        "edition": "septembre 2020",
+        "url": "https://creaiors-occitanie.fr/wp-content/uploads/2022/03/32-2019-Rapport-CAMSP-CMP-CMPP-VF.pdf",
+        "archive_pending": True,
+        "sha256": "e424bbb5f2868c116aad0a1be145e14828fd2abfee1ac5b1958ee5698035345f",
+        "file": "creai-occitanie-gers-2020.pdf",
+    },
+    "creai-occitanie-hautes-pyrenees-2020": {
+        "name": "« Repérage et prise en charge précoce : CAMSP, CMP, CMPP » (Hautes-Pyrénées), CREAI-ORS Occitanie pour l'ARS Occitanie, juillet 2020",
+        "title": "CREAI-ORS Occitanie, CAMSP CMP CMPP des Hautes-Pyrénées",
+        "edition": "juillet 2020",
+        "url": "https://creaiors-occitanie.fr/wp-content/uploads/2022/03/65-2019-Rapport-CAMSP-CMP-CMPP-VF.pdf",
+        "archive_pending": True,
+        "sha256": "bfdd94538553e06f2f6bb4297f49f04ed634af374ede7695aadb70b7b669ca7e",
+        "file": "creai-occitanie-hautes-pyrenees-2020.pdf",
+    },
+    "creai-occitanie-lot-2020": {
+        "name": "« Repérage et prise en charge précoce : CAMSP, CMP, CMPP » (Lot), CREAI-ORS Occitanie pour l'ARS Occitanie, juillet 2020",
+        "title": "CREAI-ORS Occitanie, CAMSP CMP CMPP du Lot",
+        "edition": "juillet 2020",
+        "url": "https://creaiors-occitanie.fr/wp-content/uploads/2022/03/46-2019-Rapport-CAMSP-CMP-CMPP-VF.pdf",
+        "archive_pending": True,
+        "sha256": "d18031cbbd43cf043fa969b0242978e17bba7257a7f727be4a31c1d708a4f827",
+        "file": "creai-occitanie-lot-2020.pdf",
+    },
+    "creai-occitanie-ariege-2020": {
+        "name": "« Repérage et prise en charge précoce : CAMSP, CMP, CMPP » (Ariège), CREAI-ORS Occitanie pour l'ARS Occitanie, septembre 2020",
+        "title": "CREAI-ORS Occitanie, CAMSP CMP CMPP de l'Ariège",
+        "edition": "septembre 2020",
+        "url": "https://creaiors-occitanie.fr/wp-content/uploads/2022/03/09-2019-Rapport-CAMSP-CMP-CMPP-VF.pdf",
+        "archive_pending": True,
+        "sha256": "3d07c8c494ced2a33f990c835998fe2ecc282d51472585238e8c2e8a20b0314d",
+        "file": "creai-occitanie-ariege-2020.pdf",
+    },
+    "ptsm-limousin-diagnostic-2020": {
+        "name": "« PTSM du Limousin, diagnostic », ARS Nouvelle-Aquitaine, janvier 2020 (V5)",
+        "title": "PTSM du Limousin, diagnostic",
+        "edition": "janvier 2020",
+        "url": "https://www.nouvelle-aquitaine.ars.sante.fr/system/files/2020-08/PTSM_Limousin_Diagnostic_2020.pdf",
+        "archive_pending": True,
+        "sha256": "19764646f4b51fb3b72a29aa5cd3a0341ff75ee6628a6c8f6dc82d89d7c426c0",
+        "file": "ptsm-limousin-diagnostic-2020.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
