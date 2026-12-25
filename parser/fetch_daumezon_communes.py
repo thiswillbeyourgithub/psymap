@@ -47,6 +47,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
+from street_tables import options  # noqa: E402
 
 SOURCE = COMMUNE_TOOLS["daumezon-communes"]
 AGES = {"a": "20", "c": "10"}
@@ -64,7 +65,7 @@ def communes(page: str) -> list[tuple[str, str]]:
     if m is None:
         raise ValueError("no FWP_JSON in the page: it changed")
     facet = json.loads(m.group(1))["preload_data"]["facets"]["communes"]
-    return [(v, html.unescape(label).strip()) for v, label in re.findall(r'value="([^"]+)"[^>]*>([^<]*)', facet)]
+    return options(facet, r'[^"]+')
 
 
 def page_cmps(page: str) -> list[str]:

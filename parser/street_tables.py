@@ -1096,9 +1096,21 @@ def select_options(page: str, select: str, value: str = r"\d+") -> list[tuple[st
     m = re.search(r"<select[^>]*" + re.escape(select) + r".*?</select>", page, re.S)
     if m is None:
         raise ValueError(f"no select {select!r} in the page: it changed")
+    return options(m.group(0), value)
+
+
+def options(markup: str, value: str = r"\d+") -> list[tuple[str, str]]:
+    """
+    The (value, label) of the `<option>` tags of `markup` whose value matches
+    the pattern `value`, unescaped: the body of select_options, also used on
+    option lists that come without their select (FacetWP facets).
+
+    >>> options('<option value="bouaye">BOUAYE (44340)</option><option value="">-</option>', r'[^"]+')
+    [('bouaye', 'BOUAYE (44340)')]
+    """
     return [
         (html.unescape(v), html.unescape(label).strip())
-        for v, label in re.findall(r'<option value="(' + value + r')"[^>]*>([^<]*)', m.group(0))
+        for v, label in re.findall(r'<option value="(' + value + r')"[^>]*>([^<]*)', markup)
     ]
 
 
