@@ -460,6 +460,7 @@ being reviewed. Each one is parsed by its own module:
 - "chu-toulouse-cmp-la-grave-2026": commune_checks.py (Haute-Garonne, data/commune-checks.csv).
 - "epsm-morbihan-cmps-*", "epsm-quimper-unite-la-ramende-2025": commune_checks.py (Morbihan, Finistère, data/commune-checks.csv).
 - "cesame-*": commune_checks.py (Maine-et-Loire, data/commune-checks.csv).
+- "dtsm34-annexes-2021", "cglpl-sete-2021", "chu-montpellier-cattp-lunel-2025", "guide-sante-mentale-nantes-metropole-2026", "chu-nantes-pedopsychiatrie-1", "chu-nantes-pedopsychiatrie-2", "epsm-morbihan-cpea-locmine-2021": commune_checks.py (Hérault, Loire-Atlantique, Morbihan, data/commune-checks.csv).
 - "cpa01-secteur-*": commune_checks.py (Ain, data/commune-checks.csv).
 - Plaquettes CMP adultes et enfants du CH Henri Guérin (Pierrefeu-du-Var), 2018 à 2023 : 83G06, 83G07, 83G08, 83I03.
 - Plaquette CMP de Dinan, Fondation Saint-Jean-de-Dieu, mars 2026 : 22G06.
@@ -1535,6 +1536,33 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "664f88b876268f3cca39bf3188bf8c9ef719b9cdb1af6652ab8549eb40493497",
         "file": "chu-montpellier-secteurs-2026.html",
     },
+    "dtsm34-annexes-2021": {
+        "name": "« Diagnostic territorial de santé mentale de l'Hérault, annexes 1 et 2 », PTSM de l'Hérault, décembre 2021",
+        "title": "DTSM de l'Hérault, annexes",
+        "edition": "décembre 2021",
+        "url": "https://sante.gouv.fr/IMG/pdf/dtsm_34-_annexes_1-2.pdf",
+        "archive_pending": True,
+        "sha256": "99caa21b0b129004ffba532acf5566755d16a07ee66018606b32e606a85bfdc8",
+        "file": "dtsm34-annexes-2021.pdf",
+    },
+    "cglpl-sete-2021": {
+        "name": "« Rapport de visite du pôle de santé mentale des hôpitaux du Bassin de Thau (Sète) », CGLPL, mars 2021",
+        "title": "CGLPL, pôle de santé mentale du Bassin de Thau",
+        "edition": "mars 2021",
+        "url": "https://www.cglpl.fr/app/uploads/2022/02/Rapport-de-visite-du-p%C3%B4le-de-sant%C3%A9-mentale-des-h%C3%B4pitaux-du-Bassin-de-Thau-%C3%A0-S%C3%A8te-H%C3%A9rault.pdf",
+        "archive_pending": True,
+        "sha256": "8cbad1411d37c68227cc71a51ca67365b2a6cd247bad041622b49413651ff1f9",
+        "file": "cglpl-sete-2021.pdf",
+    },
+    "chu-montpellier-cattp-lunel-2025": {
+        "name": "« CATTP de Lunel », dépliant du CHU de Montpellier, février 2025",
+        "title": "CHU de Montpellier, CATTP de Lunel",
+        "edition": "février 2025",
+        "url": "https://www.chu-montpellier.fr/fileadmin/medias/Publications/CATTP-lunel-depliant.pdf",
+        "archive_pending": True,
+        "sha256": "6aa2fce76822518cd1737a3a7029121323c8bc5ba0d6095c0694a55aa3789f46",
+        "file": "chu-montpellier-cattp-lunel-2025.pdf",
+    },
     # Loire-Atlantique, CHU de Nantes. Its sectors are numbered 1 to 5, not
     # coded: sector 1 (Saint-Herblain, Indre, Couëron) is 44G01 on the ANAP
     # map (which puts Couëron in 44G02), and the towns of sector 2 are those
@@ -1561,6 +1589,33 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "b5031138329d04106358838b74601b15a749dbef4189f939e493dfc359d08131",
         "file": "chu-nantes-cmp-jules-verne-2026.html",
+    },
+    "guide-sante-mentale-nantes-metropole-2026": {
+        "name": "« Le guide santé mentale », Nantes Métropole, mars 2026",
+        "title": "Nantes Métropole, guide santé mentale",
+        "edition": "mars 2026",
+        "url": "https://medias-metropole.nantes.fr/s3fs-public/documents/2025-10/LeGuideSanteMentale_NM.pdf",
+        "archive_pending": True,
+        "sha256": "c9a5199c5e6129b057c4c214b16a6f83a6458dcf371d2718231df3d01b7de9fb",
+        "file": "guide-sante-mentale-nantes-metropole-2026.pdf",
+    },
+    "chu-nantes-pedopsychiatrie-1": {
+        "name": "Page « Psychiatrie de l'enfant et de l'adolescent (PEA 1) », site du CHU de Nantes, avril 2026",
+        "title": "CHU de Nantes, pédopsychiatrie PEA 1",
+        "edition": "avril 2026",
+        "url": "https://www.chu-nantes.fr/pedopsychiatrie-1",
+        "archive_pending": True,
+        "sha256": "1a42ac12786347358e78f3d838b6ae0743e0ab17f2e3e04a4fc04311a652ccb1",
+        "file": "chu-nantes-pedopsychiatrie-1-2026.html",
+    },
+    "chu-nantes-pedopsychiatrie-2": {
+        "name": "Page « Psychiatrie de l'enfant et de l'adolescent (PEA 2) », site du CHU de Nantes, janvier 2026",
+        "title": "CHU de Nantes, pédopsychiatrie PEA 2",
+        "edition": "janvier 2026",
+        "url": "https://www.chu-nantes.fr/pedopsychiatrie-2",
+        "archive_pending": True,
+        "sha256": "ed828c9fbca89600ba92aaaee18142607bafa400f089815f0d1dac4f13b87579",
+        "file": "chu-nantes-pedopsychiatrie-2-2026.html",
     },
     # Gironde, CH Charles Perrens and CH de Cadillac. Both pages list the
     # CMPs by pôle, without sector: Biganos is in 33G02, Mérignac in 33G04
@@ -12239,6 +12294,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "e1a6259acb3931ef19bc7e51ce1c70e0404143821cd2ab958545d1d76589a63d",
         "file": "epsm-morbihan-cmps-locmine-2025.pdf",
+    },
+    "epsm-morbihan-cpea-locmine-2021": {
+        "name": "« Plaquette CPEA Locminé », EPSM Morbihan, Octobre 2021",
+        "title": "EPSM Morbihan, CPEA Locminé",
+        "edition": "Octobre 2021",
+        "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2021-10%20-%20Plaquette%20CPEA%20Locmin%C3%A9.pdf",
+        "archive_pending": True,
+        "sha256": "0e0799fb3b415d96de83470c668a9d299cac47c0194e7a2289cd5d0cbc90d058",
+        "file": "epsm-morbihan-cpea-locmine-2021.pdf",
     },
     "epsm-morbihan-cmps-ploermel-2025": {
         "name": "« Plaquette CMPS Ploërmel », EPSM Morbihan, Novembre 2025",
