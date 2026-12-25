@@ -12698,16 +12698,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     # d'Aix has no CMP; the child CMP only come from a POST request, left out.
     # Communes merged since (Marennes, Saint-Germain-de-Marencennes, Vandré) are
     # left out.
-    "ch-larochelle-annuaire-cmp-2024": {
-        "name": "« Annuaire CMP », Hôpitaux La Rochelle Ré Aunis, janvier 2024",
-        "title": "Hôpitaux La Rochelle Ré Aunis, annuaire CMP",
-        "edition": "janvier 2024",
-        "url": "https://www.ch-larochelle.fr/annuaire-cmp-2/",
-        "archive": "https://web.archive.org/web/20261225004613id_/https://www.ch-larochelle.fr/annuaire-cmp-2/",
-        "pinned": "archive",
-        "sha256": "7866dd9d743f472fd767a37cfec76157476889e20f7cf995a7be0c2416fcc456",
-        "file": "ch-larochelle-annuaire-cmp-2024.html",
-    },
     # Pyrénées-Atlantiques, CH de la Côte Basque: the "Secteur 6" page of the adult
     # psychiatry lists the communes of the sector (sitemap lastmod October 2025, no
     # date printed), printed code 6 = 64G06 (CMP Cambo, Saint-Jean-Pied-de-Port,

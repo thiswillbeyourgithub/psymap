@@ -1027,6 +1027,47 @@ COMMUNE_TOOLS: dict[str, dict] = {
             'Psychiatrie B - CPTS - Hospitalisation de jour CATTP - CMP "Espace de la Douzillère"': "37G04",
         },
     },
+    "larochelle-communes": {
+        "name": "Hôpitaux La Rochelle Ré Aunis",
+        "title": "Annuaire CMP des Hôpitaux La Rochelle Ré Aunis",
+        # og:updated_time of the page.
+        "edition": "janvier 2024",
+        "url": "https://www.ch-larochelle.fr/service/les-services-de-soins/psychiatrie/annuaire-cmp/",
+        "link": "https://www.ch-larochelle.fr/service/les-services-de-soins/psychiatrie/annuaire-cmp/",
+        # The select's option value.
+        "at": "commune n° {} de la recherche",
+        "sha256": "3048c1e2c7addefe294a8961a80997e0f5075269c608cc3fd508433ce7f883d1",
+        "file": commune_tool_file("larochelle"),
+        "depts": ["17"],
+        # Sectors 1 to 3 only: Saint-Jean-d'Angely, Saintes, Royan and Jonzac
+        # belong to other hospitals or are not in the select.
+        "partial": True,
+        # Former communes merged into a commune nouvelle, spelling variants.
+        "renames": {
+            "Cramchaban": "Cram-Chaban",
+            "Marennes": "Marennes-Hiers-Brouage",
+            "St. Germain de Marencennes": "Saint-Pierre-La-Noue",
+            "Vandré": "La Devise",
+        },
+        # Sector of each CMP: ANAP structures of the sector, which all the
+        # communes of the CMP confirm. La Rochelle's streets are split between
+        # the Sémaphore (17G01) and the Caravelle (17G02).
+        "cmps": {
+            "Antenne CMP-CATTP Marans": "17G01",
+            "Antenne CMP-CATTP St-Martin-de-Ré": "17G01",
+            "Antenne CMP-CATTP Surgères": "17G01",
+            "CMP Le Sémaphore": "17G01",
+            "CMP - CATTP Le Belem": "17G02",
+            "CMP La Caravelle": "17G02",
+            "CMP L'Estran": "17G03",
+            "CMP Le Cap": "17G03",
+            "CMP Le Pavois": "17G03",
+            "CMPE LA ROCHELLE": "17I01",
+            "CMP-E Rochefort": "17I01",
+            "CMPE MARENNES": "17I03",
+            "CMPE Oléron": "17I03",
+        },
+    },
 }
 
 

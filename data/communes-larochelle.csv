@@ -1,0 +1,243 @@
+id,commune,age,cmp
+20532,Aigrefeuille d'Aunis,a,CMP - CATTP Le Belem
+20532,Aigrefeuille d'Aunis,c,CMPE LA ROCHELLE
+20533,Anais,a,CMP - CATTP Le Belem
+20533,Anais,c,CMPE LA ROCHELLE
+20534,Andilly,a,Antenne CMP-CATTP Marans
+20534,Andilly,c,CMPE LA ROCHELLE
+20535,Angliers,a,Antenne CMP-CATTP Marans
+20535,Angliers,c,CMPE LA ROCHELLE
+20536,Angoulins,a,CMP - CATTP Le Belem
+20536,Angoulins,c,CMPE LA ROCHELLE
+20537,Ardillières,a,CMP - CATTP Le Belem
+20537,Ardillières,c,CMP-E Rochefort
+20538,Ars en Ré,a,Antenne CMP-CATTP St-Martin-de-Ré
+20538,Ars en Ré,c,CMPE LA ROCHELLE
+20539,Aytre,a,CMP - CATTP Le Belem
+20539,Aytre,c,CMPE LA ROCHELLE
+20540,Ballon,a,CMP - CATTP Le Belem
+20540,Ballon,c,CMP-E Rochefort
+20541,Beaugeay,a,CMP Le Cap
+20541,Beaugeay,c,CMP-E Rochefort
+20542,Benon,a,Antenne CMP-CATTP Surgères
+20542,Benon,c,CMPE LA ROCHELLE
+20545,Bouhet,a,CMP - CATTP Le Belem
+20545,Bouhet,c,CMPE LA ROCHELLE
+20546,Bourcefranc le Chapus,a,CMP Le Cap
+20546,Bourcefranc le Chapus,c,CMPE MARENNES
+20547,Bourgneuf,a,CMP - CATTP Le Belem
+20547,Bourgneuf,c,CMPE LA ROCHELLE
+20550,Breuil Magné,a,CMP Le Pavois
+20550,Breuil Magné,c,CMP-E Rochefort
+20549,Breuil la Réorte,a,Antenne CMP-CATTP Surgères
+20549,Breuil la Réorte,c,CMP-E Rochefort
+20551,Cabariot,a,CMP Le Pavois
+20551,Cabariot,c,CMP-E Rochefort
+20552,Chambon,a,CMP - CATTP Le Belem
+20552,Chambon,c,CMPE LA ROCHELLE
+20553,Champagne,a,CMP Le Cap
+20553,Champagne,c,CMP-E Rochefort
+20554,Charron,a,Antenne CMP-CATTP Marans
+20554,Charron,c,CMPE LA ROCHELLE
+20556,Châtelaillon Plage,a,CMP - CATTP Le Belem
+20556,Châtelaillon Plage,c,CMPE LA ROCHELLE
+20557,Cire d'Aunis,a,CMP - CATTP Le Belem
+20557,Cire d'Aunis,c,CMP-E Rochefort
+20558,Clavette,a,CMP - CATTP Le Belem
+20558,Clavette,c,CMPE LA ROCHELLE
+20560,Courçon,a,Antenne CMP-CATTP Marans
+20560,Courçon,c,CMPE LA ROCHELLE
+20561,Cramchaban,a,Antenne CMP-CATTP Surgères
+20561,Cramchaban,c,CMPE LA ROCHELLE
+20562,Croix Chapeau,a,CMP - CATTP Le Belem
+20562,Croix Chapeau,c,CMPE LA ROCHELLE
+20563,Dolus d'Oléron,a,CMP L'Estran
+20563,Dolus d'Oléron,c,CMPE Oléron
+20564,Dompierre sur Mer,a,CMP Le Sémaphore
+20564,Dompierre sur Mer,c,CMPE LA ROCHELLE
+20565,Echillais,a,CMP Le Pavois
+20565,Echillais,c,CMP-E Rochefort
+20566,Esnandes,a,CMP Le Sémaphore
+20566,Esnandes,c,CMPE LA ROCHELLE
+20567,Ferrières,a,Antenne CMP-CATTP Marans
+20567,Ferrières,c,CMPE LA ROCHELLE
+20570,Forges,a,CMP - CATTP Le Belem
+20570,Forges,c,CMPE LA ROCHELLE
+20571,Fouras,a,CMP Le Pavois
+20571,Fouras,c,CMP-E Rochefort
+20572,Genouillé,a,CMP Le Pavois
+20572,Genouillé,c,CMP-E Rochefort
+20578,Hiers-Brouage,a,CMP Le Cap
+20578,Hiers-Brouage,c,CMPE MARENNES
+20579,L'Houmeau,a,CMP Le Sémaphore
+20579,L'Houmeau,c,CMPE LA ROCHELLE
+20548,La Brée les Bains,a,CMP L'Estran
+20548,La Brée les Bains,c,CMPE Oléron
+20559,La Couarde sur Mer,a,Antenne CMP-CATTP St-Martin-de-Ré
+20559,La Couarde sur Mer,c,CMPE LA ROCHELLE
+20568,La Flotte,a,Antenne CMP-CATTP St-Martin-de-Ré
+20568,La Flotte,c,CMPE LA ROCHELLE
+20575,La Gripperie-St. Symphorien,a,CMP Le Cap
+20575,La Gripperie-St. Symphorien,c,CMP-E Rochefort
+20574,La Grève sur Mignon,a,Antenne CMP-CATTP Surgères
+20574,La Grève sur Mignon,c,CMPE LA ROCHELLE
+20581,La Jarne,a,CMP - CATTP Le Belem
+20581,La Jarne,c,CMPE LA ROCHELLE
+20582,La Jarrie,a,CMP - CATTP Le Belem
+20582,La Jarrie,c,CMPE LA ROCHELLE
+20584,La Laigne,a,Antenne CMP-CATTP Surgères
+20584,La Laigne,c,CMPE LA ROCHELLE
+20609,La Rochelle,a,CMP Le Sémaphore / CMP La Caravelle
+20609,La Rochelle,c,CMPE LA ROCHELLE
+20610,La Ronde,a,Antenne CMP-CATTP Marans
+20610,La Ronde,c,CMPE LA ROCHELLE
+20583,Lagord,a,CMP Le Sémaphore
+20583,Lagord,c,CMPE LA ROCHELLE
+20585,Landrais,a,CMP - CATTP Le Belem
+20585,Landrais,c,CMP-E Rochefort
+20543,Le Bois Plage en Ré,a,Antenne CMP-CATTP St-Martin-de-Ré
+20543,Le Bois Plage en Ré,c,CMPE LA ROCHELLE
+20555,Le Château d'Oléron,a,CMP Le Cap
+20555,Le Château d'Oléron,c,CMPE Oléron
+20573,Le Grand Village Plage,a,CMP L'Estran
+20573,Le Grand Village Plage,c,CMPE Oléron
+20576,Le Gua,a,CMP Le Cap
+20576,Le Gua,c,CMPE MARENNES
+20577,Le Gué d'Alleré,a,Antenne CMP-CATTP Surgères
+20577,Le Gué d'Alleré,c,CMPE LA ROCHELLE
+20647,Le Thou,a,CMP - CATTP Le Belem
+20647,Le Thou,c,CMPE LA ROCHELLE
+20604,Les Portes en Ré,a,Antenne CMP-CATTP St-Martin-de-Ré
+20604,Les Portes en Ré,c,CMPE LA ROCHELLE
+20586,Loire les Marais,a,CMP Le Pavois
+20586,Loire les Marais,c,CMP-E Rochefort
+20587,Loix,a,Antenne CMP-CATTP St-Martin-de-Ré
+20587,Loix,c,CMPE LA ROCHELLE
+20588,Longèves,a,Antenne CMP-CATTP Marans
+20588,Longèves,c,CMPE LA ROCHELLE
+20589,Lussant,a,CMP Le Pavois
+20589,Lussant,c,CMP-E Rochefort
+20590,Marans,a,Antenne CMP-CATTP Marans
+20590,Marans,c,CMPE LA ROCHELLE
+20591,Marennes,a,CMP Le Cap
+20591,Marennes,c,CMPE MARENNES
+20592,Marsais,a,Antenne CMP-CATTP Surgères
+20592,Marsais,c,CMP-E Rochefort
+20593,Marsilly,a,CMP Le Sémaphore
+20593,Marsilly,c,CMPE LA ROCHELLE
+20595,Montroy,a,CMP - CATTP Le Belem
+20595,Montroy,c,CMPE LA ROCHELLE
+20596,Moragne,a,CMP Le Pavois
+20596,Moragne,c,CMP-E Rochefort
+20594,Moëze,a,CMP Le Pavois
+20594,Moëze,c,CMP-E Rochefort
+20597,Muron,a,CMP Le Pavois
+20597,Muron,c,CMP-E Rochefort
+20598,Nieul sur Mer,a,CMP Le Sémaphore
+20598,Nieul sur Mer,c,CMPE LA ROCHELLE
+20599,Nieulle sur Seudre,a,CMP Le Cap
+20599,Nieulle sur Seudre,c,CMPE MARENNES
+20600,Nuaillé d'Aunis,a,Antenne CMP-CATTP Marans
+20600,Nuaillé d'Aunis,c,CMPE LA ROCHELLE
+20603,Port des Barques,a,CMP Le Pavois
+20603,Port des Barques,c,CMP-E Rochefort
+20605,Puilboreau,a,CMP Le Sémaphore
+20605,Puilboreau,c,CMPE LA ROCHELLE
+20606,Puyravault,a,Antenne CMP-CATTP Surgères
+20606,Puyravault,c,CMPE LA ROCHELLE
+20602,Périgny,a,CMP - CATTP Le Belem
+20602,Périgny,c,CMPE LA ROCHELLE
+20601,Péré,a,Antenne CMP-CATTP Surgères
+20601,Péré,c,CMP-E Rochefort
+20607,Rivedoux Plage,a,Antenne CMP-CATTP St-Martin-de-Ré
+20607,Rivedoux Plage,c,CMPE LA ROCHELLE
+20608,Rochefort,a,CMP Le Pavois
+20608,Rochefort,c,CMP-E Rochefort
+20611,Salles sur Mer,a,CMP - CATTP Le Belem
+20611,Salles sur Mer,c,CMPE LA ROCHELLE
+20612,Soubise,a,CMP Le Pavois
+20612,Soubise,c,CMP-E Rochefort
+20613,St. Agnant,a,CMP Le Cap
+20613,St. Agnant,c,CMP-E Rochefort
+20614,St. Christophe,a,CMP - CATTP Le Belem
+20614,St. Christophe,c,CMPE LA ROCHELLE
+20615,St. Clément des Baleines,a,Antenne CMP-CATTP St-Martin-de-Ré
+20615,St. Clément des Baleines,c,CMPE LA ROCHELLE
+20616,St. Coutant le Grand,a,CMP Le Pavois
+20616,St. Coutant le Grand,c,CMP-E Rochefort
+20617,St. Cyr du Doret,a,Antenne CMP-CATTP Marans
+20617,St. Cyr du Doret,c,CMPE LA ROCHELLE
+20618,St. Denis d'Oléron,a,CMP L'Estran
+20618,St. Denis d'Oléron,c,CMPE Oléron
+20619,St. Froult,a,CMP Le Pavois
+20619,St. Froult,c,CMP-E Rochefort
+20620,St. Georges d'Oléron,a,CMP L'Estran
+20620,St. Georges d'Oléron,c,CMPE Oléron
+20621,St. Georges du Bois,a,Antenne CMP-CATTP Surgères
+20621,St. Georges du Bois,c,CMPE LA ROCHELLE
+20622,St. Germain de Marencennes,a,Antenne CMP-CATTP Surgères
+20622,St. Germain de Marencennes,c,CMP-E Rochefort
+20623,St. Hippolyte,a,CMP Le Pavois
+20623,St. Hippolyte,c,CMP-E Rochefort
+20624,St. Jean d'Angle,a,CMP Le Cap
+20624,St. Jean d'Angle,c,CMP-E Rochefort
+20625,St. Jean de Liversay,a,Antenne CMP-CATTP Marans
+20625,St. Jean de Liversay,c,CMPE LA ROCHELLE
+20626,St. Just Luzac,a,CMP Le Cap
+20626,St. Just Luzac,c,CMPE MARENNES
+20627,St. Laurent de la Prée,a,CMP Le Pavois
+20627,St. Laurent de la Prée,c,CMP-E Rochefort
+20628,St. Mard,a,Antenne CMP-CATTP Surgères
+20628,St. Mard,c,CMP-E Rochefort
+20629,St. Martin de Ré,a,Antenne CMP-CATTP St-Martin-de-Ré
+20629,St. Martin de Ré,c,CMPE LA ROCHELLE
+20630,St. Médard d'Aunis,a,CMP - CATTP Le Belem
+20630,St. Médard d'Aunis,c,CMPE LA ROCHELLE
+20631,St. Nazaire sur Charente,a,CMP Le Pavois
+20631,St. Nazaire sur Charente,c,CMP-E Rochefort
+20632,St. Ouen d'Aunis,a,Antenne CMP-CATTP Marans
+20632,St. Ouen d'Aunis,c,CMPE LA ROCHELLE
+20633,St. Pierre d'Amilly,a,Antenne CMP-CATTP Surgères
+20633,St. Pierre d'Amilly,c,CMPE LA ROCHELLE
+20634,St. Pierre d'Oléron,a,CMP L'Estran
+20634,St. Pierre d'Oléron,c,CMPE Oléron
+20635,St. Rogatien,a,CMP - CATTP Le Belem
+20635,St. Rogatien,c,CMPE LA ROCHELLE
+20636,St. Saturnin du Bois,a,Antenne CMP-CATTP Surgères
+20636,St. Saturnin du Bois,c,CMP-E Rochefort
+20637,St. Sauveur d'Aunis,a,Antenne CMP-CATTP Marans
+20637,St. Sauveur d'Aunis,c,CMPE LA ROCHELLE
+20638,St. Sornin,a,CMP Le Cap
+20638,St. Sornin,c,CMPE MARENNES
+20639,St. Trojan les Bains,a,CMP Le Cap
+20639,St. Trojan les Bains,c,CMPE MARENNES
+20640,St. Vivien,a,CMP - CATTP Le Belem
+20640,St. Vivien,c,CMPE LA ROCHELLE
+20641,St. Xandre,a,CMP Le Sémaphore
+20641,St. Xandre,c,CMPE LA ROCHELLE
+20642,Ste. Marie de Ré,a,Antenne CMP-CATTP St-Martin-de-Ré
+20642,Ste. Marie de Ré,c,CMPE LA ROCHELLE
+20643,Ste. Soulle,a,CMP - CATTP Le Belem
+20643,Ste. Soulle,c,CMPE LA ROCHELLE
+20644,Surgères,a,Antenne CMP-CATTP Surgères
+20644,Surgères,c,CMP-E Rochefort
+20645,Taugon,a,Antenne CMP-CATTP Marans
+20645,Taugon,c,CMPE LA ROCHELLE
+20646,Thairé,a,CMP - CATTP Le Belem
+20646,Thairé,c,CMPE LA ROCHELLE
+20648,Tonnay Charente,a,CMP Le Pavois
+20648,Tonnay Charente,c,CMP-E Rochefort
+20649,Vandré,a,Antenne CMP-CATTP Surgères
+20649,Vandré,c,CMP-E Rochefort
+20650,Vergeroux,a,CMP Le Pavois
+20650,Vergeroux,c,CMP-E Rochefort
+20652,Villedoux,a,CMP Le Sémaphore
+20652,Villedoux,c,CMPE LA ROCHELLE
+20653,Virson,a,CMP - CATTP Le Belem
+20653,Virson,c,CMPE LA ROCHELLE
+20654,Vouhé,a,Antenne CMP-CATTP Surgères
+20654,Vouhé,c,CMPE LA ROCHELLE
+20651,Vérines,a,CMP - CATTP Le Belem
+20651,Vérines,c,CMPE LA ROCHELLE
+20655,Yves,a,CMP Le Pavois
+20655,Yves,c,CMP-E Rochefort
