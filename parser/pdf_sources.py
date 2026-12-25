@@ -464,7 +464,7 @@ being reviewed. Each one is parsed by its own module:
 - "cesame-*": commune_checks.py (Maine-et-Loire, data/commune-checks.csv).
 - "dtsm34-annexes-2021", "cglpl-sete-2021", "chu-montpellier-cattp-lunel-2025", "guide-sante-mentale-nantes-metropole-2026", "chu-nantes-pedopsychiatrie-1", "chu-nantes-pedopsychiatrie-2", "epsm-morbihan-cpea-locmine-2021": commune_checks.py (Hérault, Loire-Atlantique, Morbihan, data/commune-checks.csv).
 - "ch-rouvray-secteurs-communes-2019", "dac24-cmp-enfants-velines": commune_checks.py (Seine-Maritime, Dordogne, data/commune-checks.csv).
-- "chgr-flyer-cmp-vitre-2024", "repsy-repertoire-isere-2020", "marseille-orienter-cmp-2017", "cglpl-edouard-toulouse-2018": commune_checks.py (Ille-et-Vilaine, Isère, Bouches-du-Rhône, data/commune-checks.csv).
+- "chgr-flyer-cmp-vitre-2024", "repsy-repertoire-isere-2020", "marseille-orienter-cmp-2017", "cglpl-edouard-toulouse-2018", "fbs-cmpea-zones-2017", "mazurelle-secteurs-adulte-2026", "mazurelle-secteurs-enfant-2026": commune_checks.py (Ille-et-Vilaine, Isère, Bouches-du-Rhône, Côtes-d'Armor, Vendée, data/commune-checks.csv).
 - "lorquin-presentation-structures": commune_checks.py (Moselle, data/commune-checks.csv).
 - "dac34-fiches-sdre-2025": commune_checks.py (Hérault, data/commune-checks.csv, hospital level).
 - "ars-normandie-zones-2019": commune_checks.py (Calvados, Manche, Orne, data/commune-checks.csv, hospital level, scanned).
@@ -11784,6 +11784,34 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "dab51ea71b2ce88afa389655240f0af6468f5d244329e0a328a2e65ee5a6b85b",
         "file": "cglpl-edouard-toulouse-2018.pdf",
+    },
+    "fbs-cmpea-zones-2017": {
+        "name": "Carte « Zones d'intervention des C.M.P.E.A. », Fondation Bon Sauveur (Bégard), pôle infanto-juvénile, janvier 2017",
+        "title": "Fondation Bon Sauveur, zones d'intervention des CMPEA",
+        "edition": "janvier 2017",
+        "url": "https://www.fondationbonsauveur.com/fileadmin/user_upload/Zones_d_intervention_des_CMPEA_2017.pdf",
+        "archive": "https://web.archive.org/web/20230609105805id_/https://www.fondationbonsauveur.com/fileadmin/user_upload/Zones_d_intervention_des_CMPEA_2017.pdf",
+        "pinned": "archive",
+        "sha256": "a29a878d84d213e007aeaa04089c271014cc19997ed031398bed6ffd26144da6",
+        "file": "fbs-cmpea-zones-2017.pdf",
+    },
+    "mazurelle-secteurs-adulte-2026": {
+        "name": "Carte « Pôles et secteurs de psychiatrie de l'adulte », EPSM Georges Mazurelle (La Roche-sur-Yon), janvier 2026",
+        "title": "EPSM Mazurelle, carte des secteurs adulte",
+        "edition": "janvier 2026",
+        "url": "https://www.ch-mazurelle.fr/wp-content/uploads/2026/02/2026-EPSM-Mazurelle-Poles-de-psychiatrie-de-ladulteUnites.pdf",
+        "archive_pending": True,
+        "sha256": "7dd60f788d54b5c85d13ae2de144c9c0897ac2f9bb9762213203748051bb0432",
+        "file": "mazurelle-secteurs-adulte-2026.pdf",
+    },
+    "mazurelle-secteurs-enfant-2026": {
+        "name": "Carte « Pôles et secteurs de psychiatrie de l'enfant et de l'adolescent », EPSM Georges Mazurelle (La Roche-sur-Yon), janvier 2026",
+        "title": "EPSM Mazurelle, carte des secteurs enfant",
+        "edition": "janvier 2026",
+        "url": "https://www.ch-mazurelle.fr/wp-content/uploads/2026/02/2026-EPSM-Mazurelle-Poles-de-psychiatrie-de-lenfant-et-de-ladolescentUnites.pdf",
+        "archive_pending": True,
+        "sha256": "5d73405ecadbffec7954e2d5b7cc8790c8aa47e27d8f93877660c9a8e571923a",
+        "file": "mazurelle-secteurs-enfant-2026.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
