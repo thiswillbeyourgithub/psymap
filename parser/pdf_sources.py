@@ -445,6 +445,7 @@ being reviewed. Each one is parsed by its own module:
 - "sjd-cmp-*", "sjd-csa-*", "chai-cmp-echirolles-oreades-2026", "chai-*-adultes", "chai-cmpea-*": commune_checks.py (Rhône, Isère, data/commune-checks.csv).
 - "hem-cmp-*", "epsm-marne-reims-10": commune_checks.py (Moselle, Marne, data/commune-checks.csv).
 - "ch-novillars-guide-2025": commune_checks.py (Doubs, data/commune-checks.csv).
+- "charcot-embase-2026": commune_checks.py (Morbihan, data/commune-checks.csv).
 - "ghne-psy-adulte-*": commune_checks.py (Essonne, data/commune-checks.csv).
 - "cd77-guide-handicap-psychique-2021": commune_checks.py (Seine-et-Marne, data/commune-checks.csv).
 - "psy-mondor-cmp-*": commune_checks.py (Val-de-Marne, data/commune-checks.csv).
@@ -743,6 +744,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "17399b3a334c31f77c79a3a3d92bdbd82779d0d0066ceaef2fb299233564a4fd",
         "file": "ch-charcot-enfant-2026.html",
+    },
+    "charcot-embase-2026": {
+        "name": "« EMBASE », dépliant du CH Charcot (EPSM Sud Bretagne), mai 2026",
+        "title": "CH Charcot, EMBASE (secteur 56I01)",
+        "edition": "mai 2026",
+        "url": "https://www.ch-charcot56.fr/wp-content/uploads/sites/12/2026/06/flyer_embase_mai_2026.pdf",
+        "archive_pending": True,
+        "sha256": "5b09d2b2d2ef3e435146e41efe2c83e1c2af6312f7d5b30f29061f50e90c3554",
+        "file": "ch-charcot-embase-2026.pdf",
     },
     "ahb-cmp-pontivy": {
         "name": "« Centre médico-psychologique Pontivy », site de l'Association hospitalière de Bretagne, avril 2024",
