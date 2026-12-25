@@ -503,6 +503,7 @@ being reviewed. Each one is parsed by its own module:
 - "ars-hdf-sectorisation-62", "ars-hdf-sectorisation-59", "epsm-lm-plaquette-59g21-2024": commune_checks.py (Calaisis, Boulonnais, Douaisis, 59G20 and 59G21 adults; data/commune-checks.csv, by sector, Calais shared by 62G01 and 62G02).
 - "ch-jury-pole3": commune_checks.py (CH de Jury child Pôle 3 page, Wayback December 2023: the 14 named communes, besides cantons and Metz districts, at hospital level 57I01+57I02; data/commune-checks.csv).
 - "cesame-livret-accueil-adulte-2026": commune_checks.py (CESAME adult welcome booklet 2026, p. 8 sector map with a text layer, map dated February 2024: 123 communes at hospital level 49G01 to 49G07; data/commune-checks.csv).
+- "ch-arles-secteur-26", "ch-antibes-psychiatrie-adulte": commune_checks.py (CH d'Arles page of adult sector 26, updated July 2021, Wayback copy since the page is gone: 13G26; CH d'Antibes adult psychiatry page, undated, lists sectors 4 and 5: 06G04, 06G05; data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12627,6 +12628,25 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "07f7fb07f6605e012488bde5478ed48826a36b7fc35c19fbad9b0858d13a8d13",
         "file": "cesame-livret-accueil-adulte-2026.pdf",
+    },
+    "ch-arles-secteur-26": {
+        "name": "CH d'Arles",
+        "title": "CH d'Arles, secteur 26 de psychiatrie générale adulte",
+        "edition": "juillet 2021",
+        # Gone from the site since 2025: the Wayback copy.
+        "url": "https://www.ch-arles.fr/index.php?option=com_content&view=article&id=69:secteur-26-psychiatrie-generale-adulte&catid=43&Itemid=325",
+        "archive": "https://web.archive.org/web/20241214235457id_/https://www.ch-arles.fr/index.php?option=com_content&view=article&id=69:secteur-26-psychiatrie-generale-adulte&catid=43&Itemid=325",
+        "sha256": "eecfb8669c14077da9639ac0c1b503f8d686eebc5fdee5623a980629c3ea91d3",
+        "file": "ch-arles-secteur-26-2021.html",
+    },
+    "ch-antibes-psychiatrie-adulte": {
+        "name": "CH d'Antibes",
+        "title": "CH d'Antibes, psychiatrie adulte (secteurs 4 et 5)",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-antibes.fr/fr/Psychiatrie-adulte/5/7/37",
+        "archive_pending": True,
+        "sha256": "6825cdbaf385c46c729634b5106933e078177cb5c6abeffb1a7fb2a307a23fce",
+        "file": "ch-antibes-psychiatrie-adulte-2026.html",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
