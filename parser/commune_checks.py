@@ -1641,6 +1641,40 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "CMP Joan Miró -de 12 ans . Le Mans": None,
         },
     },
+    "aube-communes": {
+        "name": "recherche « Votre structure de soins » de l'EPSM de l'Aube",
+        "title": "EPSM de l'Aube",
+        # The page shows no date: the month of the download.
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.epsm-aube.fr/patients-famille/psychiatrie-pour-adulte/soins-ambulatoires/votre-structure-de-soins/",
+        "link": "https://www.epsm-aube.fr/patients-famille/psychiatrie-pour-adulte/soins-ambulatoires/votre-structure-de-soins/",
+        "at": "commune INSEE {} de la recherche",
+        "sha256": "1376969eeeac008df9c122f1f52fa0cfc09a62951267f4af543e4e9dd922132d",
+        "file": commune_tool_file("aube"),
+        "depts": ["10"],
+        # The EPSM serves the whole department; Troyes (split by street) is not
+        # in the table.
+        "partial": False,
+        "renames": {},
+        # Sector of each CMP: the ANAP structures of the sector at its address,
+        # else the sector of its communes.
+        "cmps": {
+            "Centre Médico Psychologique Est Bar sur Aube": "10G01",
+            "Centre Médico Psychologique Est Brienne le Château": "10G01",
+            # Not an ANAP structure: all its communes of a known sector are 10G01.
+            "Centre Médico Psychologique Est Bar sur Seine": "10G01",
+            "Centre Médico Psychologique Adulte Nord": "10G02",
+            "Centre Médico Psychologique Ouest Adulte": "10G03",
+            "Centre Médico Psychologique Sud": "10G04",
+            # Brienne-la-Vieille, 183 of its 193 communes of a known sector.
+            'CMP/CATTG "La maison des mots"': "10I01",
+            'CMP/CATTG/HDJ "Prémices"': "10I02",
+            # 90 avenue Pasteur, Troyes, 66 of its 77 communes.
+            'CMP/CATTG Pasteur Enfant - Troyes': "10I12",
+            # Bar-sur-Seine only, with no sector in ANAP: nothing tells.
+            'CMP/CATTG "Préludes"': None,
+        },
+    },
 }
 
 
