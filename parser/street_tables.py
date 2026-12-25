@@ -1081,18 +1081,25 @@ STREET_SOURCES: dict[str, dict] = {
 }
 
 
-def select_options(page: str, select: str) -> list[tuple[str, str]]:
+def select_options(page: str, select: str, value: str = r"\d+") -> list[tuple[str, str]]:
     """
     The (value, label) options of the select of a search form whose opening
-    tag contains `select` (its id or name), without the empty option.
+    tag contains `select` (its id or name), without the empty option. `value`
+    is the pattern of the option values (numeric ids by default; r'[^"]+' for
+    forms whose values are slugs or names).
 
     >>> select_options('<select name="rue"><option value="">Toutes</option><option value="1" >11 NOVEMBRE (RUE DU)</option></select>', 'name="rue"')
     [('1', '11 NOVEMBRE (RUE DU)')]
+    >>> select_options('<select id="communes" data-choices><option value="">-</option><option value="l-abergement"\\n >L&#039;Abergement</option></select>', 'id="communes"', r'[^"]+')
+    [('l-abergement', "L'Abergement")]
     """
     m = re.search(r"<select[^>]*" + re.escape(select) + r".*?</select>", page, re.S)
     if m is None:
         raise ValueError(f"no select {select!r} in the page: it changed")
-    return [(v, html.unescape(label).strip()) for v, label in re.findall(r'<option value="(\d+)"[^>]*>([^<]*)', m.group(0))]
+    return [
+        (html.unescape(v), html.unescape(label).strip())
+        for v, label in re.findall(r'<option value="(' + value + r')"[^>]*>([^<]*)', m.group(0))
+    ]
 
 
 def line_triples(text: str, second: re.Pattern, third: re.Pattern) -> list[tuple[str, str, str]]:
