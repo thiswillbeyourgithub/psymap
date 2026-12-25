@@ -463,6 +463,7 @@ being reviewed. Each one is parsed by its own module:
 - "dtsm34-annexes-2021", "cglpl-sete-2021", "chu-montpellier-cattp-lunel-2025", "guide-sante-mentale-nantes-metropole-2026", "chu-nantes-pedopsychiatrie-1", "chu-nantes-pedopsychiatrie-2", "epsm-morbihan-cpea-locmine-2021": commune_checks.py (Hérault, Loire-Atlantique, Morbihan, data/commune-checks.csv).
 - "ch-rouvray-secteurs-communes-2019", "dac24-cmp-enfants-velines": commune_checks.py (Seine-Maritime, Dordogne, data/commune-checks.csv).
 - "chgr-flyer-cmp-vitre-2024", "repsy-repertoire-isere-2020", "marseille-orienter-cmp-2017": commune_checks.py (Ille-et-Vilaine, Isère, Bouches-du-Rhône, data/commune-checks.csv).
+- "lorquin-presentation-structures": commune_checks.py (Moselle, data/commune-checks.csv).
 - "cpa01-secteur-*": commune_checks.py (Ain, data/commune-checks.csv).
 - Plaquettes CMP adultes et enfants du CH Henri Guérin (Pierrefeu-du-Var), 2018 à 2023 : 83G06, 83G07, 83G08, 83I03.
 - Plaquette CMP de Dinan, Fondation Saint-Jean-de-Dieu, mars 2026 : 22G06.
@@ -1034,6 +1035,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "e90c098780daf4ae9794b90d2188bac3d32906a9421df7543de226f095b18fd9",
         "file": "hem-cmpi-forbach-freyming-2026.html",
+    },
+    "lorquin-presentation-structures": {
+        "name": "« Présentation des structures », CH de Lorquin, 2025",
+        "title": "CH de Lorquin, présentation des structures",
+        "edition": "mai 2025",
+        "url": "https://www.ch-lorquin.fr/wp-content/uploads/2025/05/liste_et_presentation_des_structures_compressed-1.pdf",
+        "archive_pending": True,
+        "sha256": "5decb960f23e5e4bf4b509ed760fa321cb4afb8902ac50061c8be26cd06f437c",
+        "file": "ch-lorquin-presentation-structures-2025.pdf",
     },
     # Its commune list (Thionville, Terville, Audun-le-Tiche...) is ANAP 57G16.
     "chr-cmp-1er-secteur-thionville": {
