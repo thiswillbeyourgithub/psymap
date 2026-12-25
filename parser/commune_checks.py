@@ -968,6 +968,65 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "Tosquelles (enfants)": "49I04",
         },
     },
+    "tours-communes": {
+        "name": "recherche de sectorisation psychiatrie du CHRU de Tours",
+        "title": "CHRU de Tours",
+        # WordPress modified date of the page.
+        "edition": "janvier 2025",
+        "url": "https://www.chu-tours.fr/sectorisation-psychiatrie/",
+        # "{}" is the commune id of the search, stored as the check's page.
+        "link": "https://www.chu-tours.fr/sectorisation-psychiatrie/?sect_id={}&action=sectorisation&sect_type=c",
+        "at": "commune n° {} de la recherche",
+        "sha256": "e8b50df153322c145b0a15632ce28ca3cf52fc89b4e9086a775441a1537bcd27",
+        "file": commune_tool_file("tours"),
+        "depts": ["37"],
+        # The search answers every commune of the department but Tours (split by
+        # streets), those of the Amboise, Chinon and Loches hospitals too.
+        "partial": False,
+        # "Name (article)" labels, misspellings and the two former communes of
+        # Tauxigny-Saint-Bauld.
+        "renames": {
+            "Boulay (le)": "Le Boulay",
+            "Celle-Guenand (la)": "La Celle-Guenand",
+            "Celle-Saint-Avant (la)": "La Celle-Saint-Avant",
+            "Chapelle-Blanche-Saint-Martin (la)": "La Chapelle-Blanche-Saint-Martin",
+            "Chapelle-aux-Naux (la)": "La Chapelle-aux-Naux",
+            "Chapelle-sur-Loire": "La Chapelle-sur-Loire",
+            "Civray-sur-Evres": "Civray-sur-Esves",
+            "Croix-en-Touraine (la)": "La Croix-en-Touraine",
+            "Côteau-sur-Loire": "Coteaux-sur-Loire",
+            "Ferrière (la)": "La Ferrière",
+            "Fondetttes": "Fondettes",
+            "Grand-Pressigny (le)": "Le Grand-Pressigny",
+            "Guerche (la)": "La Guerche",
+            "Hermites (les)": "Les Hermites",
+            "Ile-Bouchard (l’)": "L'Île-Bouchard",
+            "Liège (le)": "Le Liège",
+            "Louroux (le)": "Le Louroux",
+            "Marcé-sur-Esvres": "Marcé-sur-Esves",
+            "Membrolle-sur-Choisille (la)": "La Membrolle-sur-Choisille",
+            "Perrrusson": "Perrusson",
+            "Petit-Pressigny (le)": "Le Petit-Pressigny",
+            "Riche (la)": "La Riche",
+            "Roche-Clermault (la)": "La Roche-Clermault",
+            "Saint-Bauld": "Tauxigny-Saint-Bauld",
+            "Tauxigny": "Tauxigny-Saint-Bauld",
+            "Tour-Saint-Gelin (la)": "La Tour-Saint-Gelin",
+            "Ville-aux-Dames (la)": "La Ville-aux-Dames",
+        },
+        # The ANAP structures of each sector, else the sector of its communes
+        # (Amboise, Loches, all of them). Psychiatrie D: its structure is the
+        # 37G03 one, though a few communes of 37G02 and 37G05 are answered too.
+        "cmps": {
+            "Centre Médico Psychologique (CMP) - Centre Hospitalier Intercommunal Amboise - Château-Renault (CHIC)": "37G07",
+            "Centre Médico Psychologique (CMP) - Clinique Psychiatrique Universitaire (CPU)": "37G02",
+            "Centre Médico Psychologique (CMP) - Psychiatrie D": "37G03",
+            "Centre Médico Psychologique (CMP) de Loches": "37G06",
+            "Centre Médico Psychologique Saint Jean de Chinon (CMP Centre Saint Jean)": "37G05",
+            "Psychiatrie A - CMP": "37G01",
+            'Psychiatrie B - CPTS - Hospitalisation de jour CATTP - CMP "Espace de la Douzillère"': "37G04",
+        },
+    },
 }
 
 
