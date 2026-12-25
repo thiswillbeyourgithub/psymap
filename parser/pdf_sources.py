@@ -492,6 +492,7 @@ being reviewed. Each one is parsed by its own module:
 - "ght09-repartition-lits-places", "ch-claudel-presentation", "icm-ch-falret", "epsm-aube-livret-2025", "ch-belair-projet-2023", "chd-candelie-projet-2022", "chs-jura-projet-2023", "cglpl-ch-gers-2019": commune_checks.py (Ariège, Charente, Lot, Aube, Ardennes, Lot-et-Garonne, Jura, Gers, data/commune-checks.csv, whole department, hospital level).
 - "cglpl-ahbfc-2024", "pe-chpl58-2026", "ptsm58-2019": commune_checks.py (Territoire de Belfort, Nièvre, data/commune-checks.csv, whole department, hospital level).
 - "chbd-cmp-communes-2020": commune_checks.py (Hautes-Alpes, data/commune-checks.csv, 05G01 CMP commune list).
+- "epsm-al-*": commune_checks.py (Nord, data/commune-checks.csv, EPSM-AL CMP leaflets for 59I04, 59I06, 59I07, 59G11).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12114,6 +12115,69 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "eecbdb0668646cacb01b95a15eda71c0ff214ab38fb4b00bb2cf536d1347182b",
         "file": "chbd-cmp-communes-2020.pdf",
+    },
+    "epsm-al-59i04-2020": {
+        "name": "EPSM de l'agglomération lilloise, plaquette de l'hôpital de jour Le Regain (secteur 59I04), janvier 2020",
+        "title": "EPSM-AL, hôpital de jour Le Regain",
+        "edition": "janvier 2020",
+        "url": "https://www.epsm-al.fr/sites/default/files/2020-01/plaquette-hopital-de-jour-Le-Regain_EPSMal.pdf",
+        "archive_pending": True,
+        "sha256": "76cb230f456b5d1570b130e6b8d5386bd16d75312704bb864b68326909abaa6b",
+        "file": "epsm-al-59i04-2020.pdf",
+    },
+    "epsm-al-59i06-vda-2020": {
+        "name": "EPSM de l'agglomération lilloise, plaquette du CMP de Villeneuve-d'Ascq (secteur 59I06), mars 2020",
+        "title": "EPSM-AL, CMP enfants Villeneuve-d'Ascq",
+        "edition": "mars 2020",
+        "url": "https://www.epsm-al.fr/sites/default/files/2020-03/plaquette-i06-villeneuve-dascq-epsmal.pdf",
+        "archive_pending": True,
+        "sha256": "c6bcf2d4cc5a90eead60349a2bbe37e92636c35adb5a88388a789bae1aad52e4",
+        "file": "epsm-al-59i06-vda-2020.pdf",
+    },
+    "epsm-al-59i06-mons-2020": {
+        "name": "EPSM de l'agglomération lilloise, plaquette du CMP de Mons-en-Barœul (secteur 59I06), mars 2020",
+        "title": "EPSM-AL, CMP enfants Mons-en-Barœul",
+        "edition": "mars 2020",
+        "url": "https://www.epsm-al.fr/sites/default/files/2020-03/plaquette-i06-cmp-mons-EPSMal.pdf",
+        "archive_pending": True,
+        "sha256": "027a8aaa58ab65995641b4033ba13ca507e1da992f557804d2f4441073405a38",
+        "file": "epsm-al-59i06-mons-2020.pdf",
+    },
+    "epsm-al-59i06-madeleine-2020": {
+        "name": "EPSM de l'agglomération lilloise, plaquette du CMP de La Madeleine (secteur 59I06), mars 2020",
+        "title": "EPSM-AL, CMP enfants La Madeleine",
+        "edition": "mars 2020",
+        "url": "https://www.epsm-al.fr/sites/default/files/2020-03/Plaquette-i06-la-madeleine-epsmal.pdf",
+        "archive_pending": True,
+        "sha256": "88c58f99c4df492d1ab4b9bb9ab5eda751864733288117131333f8767606d7b9",
+        "file": "epsm-al-59i06-madeleine-2020.pdf",
+    },
+    "epsm-al-59i06-pam-2020": {
+        "name": "EPSM de l'agglomération lilloise, plaquette du CMP de Pont-à-Marcq (secteur 59I06), mars 2020",
+        "title": "EPSM-AL, CMP enfants Pont-à-Marcq",
+        "edition": "mars 2020",
+        "url": "https://www.epsm-al.fr/sites/default/files/2020-03/plaquette-i06-pont-a-marcq-epsmal.pdf",
+        "archive_pending": True,
+        "sha256": "52e55b8b6898dcdfcf824248364f6c2d15989c12ff32bd7806bdfedd0f9e6ea4",
+        "file": "epsm-al-59i06-pam-2020.pdf",
+    },
+    "epsm-al-59g11-2025": {
+        "name": "EPSM de l'agglomération lilloise, plaquette du secteur 59G11 (CMP Adrienne Bolland), novembre 2025",
+        "title": "EPSM-AL, secteur 59G11",
+        "edition": "novembre 2025",
+        "url": "https://www.epsm-al.fr/sites/default/files/2026-03/20251113-Plaquette-secteur-59G11%20%281%29%20%281%29.pdf",
+        "archive_pending": True,
+        "sha256": "f22f66518ad4b0da4befc7f05711d1e9b8581cb5cff96b72d07097b88475f7e8",
+        "file": "epsm-al-59g11-2025.pdf",
+    },
+    "epsm-al-59i07-2020": {
+        "name": "EPSM de l'agglomération lilloise, plaquette du CMP Pellart de Roubaix (secteur 59I07), mars 2020",
+        "title": "EPSM-AL, CMP enfants Roubaix Pellart",
+        "edition": "mars 2020",
+        "url": "https://www.epsm-al.fr/sites/default/files/2020-03/plaquette-i07-cmp-roubaix-pellart-epsmal.pdf",
+        "archive_pending": True,
+        "sha256": "076744bcff2b85d77b5cfe421faab4bdb2a5a29a8ea3d020a592b56c1a1fa8b2",
+        "file": "epsm-al-59i07-2020.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
