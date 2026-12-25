@@ -54,49 +54,82 @@ from paths import COMMUNES_FILE  # noqa: E402
 
 SOURCE = COMMUNE_TOOLS["aube-communes"]
 SEARCH = "https://www.epsm-aube.fr/recherche/structures"
-# The "personne" and "age" of the search.
-PUBLICS = {"a": ("6", "All"), "c": ("7", "3")}
+# The "personne" and "age" of the search, by age.
+PUBLICS = {"a": {"personne": "6", "age": "All"}, "c": {"personne": "7", "age": "3"}}
 TROYES = "10387"
+# The result titles kept as CMPs.
+CMP_PREFIXES = ("CMP", "Centre Médico Psychologique")
 
 
-def page_cmps(page: str) -> list[str]:
+def page_cmps(page: str, prefixes: tuple[str, ...] | None = CMP_PREFIXES) -> list[str]:
     """
     The CMPs a result page lists: the titles of its results (after
     "ajax_search", the map markers before it listing every structure)
-    starting with "CMP" or "Centre Médico Psychologique", spaces normalized,
-    without repeats.
+    starting with one of prefixes (all of them for None), spaces
+    normalized, without repeats.
 
-    >>> page_cmps('<div data-title="CMP hors résultats"></div><div class="ajax_search">'
-    ...           '<div data-title=" CMP/CATTG &quot;Préludes&quot;"></div><div data-title="HDJ"></div></div>')
-    ['CMP/CATTG "Préludes"']
+    >>> page = ('<div data-title="CMP hors résultats"></div><div class="ajax_search">'
+    ...         '<div data-title=" CMP/CATTG &quot;Préludes&quot;"></div><div data-title="HDJ"></div></div>')
+    >>> page_cmps(page), page_cmps(page, None)
+    (['CMP/CATTG "Préludes"'], ['CMP/CATTG "Préludes"', 'HDJ'])
     """
     start = page.find('class="ajax_search"')
     if start < 0:
         raise ValueError("no ajax_search in the page: it changed")
     titles = [" ".join(html.unescape(t).split()) for t in re.findall(r'data-title="([^"]*)"', page[start:])]
-    return list(dict.fromkeys(t for t in titles if t.startswith(("CMP", "Centre Médico Psychologique"))))
+    return list(dict.fromkeys(t for t in titles if prefixes is None or t.startswith(prefixes)))
+
+
+def fetch_search(source: dict, search: str, publics: dict[str, dict[str, str]], skip: set[str], delay: float, prefixes: tuple[str, ...] | None = CMP_PREFIXES) -> None:
+    """
+    Ask an EPSM structure search (the Drupal search of the EPSM de l'Aube and
+    of the EPSM de la Marne) the CMPs of every commune of the tool's
+    departments with each of its postcodes and each age, and write them into
+    the tool's file. Shared by fetch_aube_communes.py and
+    fetch_marne_communes.py.
+
+    Parameters
+    ----------
+    source : dict
+        The COMMUNE_TOOLS entry.
+    search : str
+        URL of the search.
+    publics : dict[str, dict[str, str]]
+        Age ("a" or "c") -> its query parameters ("personne", "age"...).
+    skip : set[str]
+        INSEE codes not asked (the communes the search splits by street).
+    delay : float
+        Seconds between two requests.
+    prefixes : tuple[str, ...] | None
+        The result titles kept as CMPs (page_cmps).
+    """
+    communes = [(d, c) for d in source["depts"] for c in json.loads(COMMUNES_FILE.read_text())[d] if c["code"] not in skip]
+    logger.info(f"{len(communes)} communes")
+    rows = []
+    for n, (dept, commune) in enumerate(communes, 1):
+        for cp in commune["codesPostaux"]:
+            # A postcode of another department (Saint-Eulien, 51, has 52100)
+            # would place the commune there for commune_checks.label_place:
+            # the label gives its INSEE code instead, as fetch_ars_communes.
+            place = cp if cp.startswith(dept) else commune["code"]
+            for age, params in publics.items():
+                time.sleep(delay)
+                query = urlencode({**params, "cp": cp, "ville": commune["nom"], "rue": ""})
+                cmps = page_cmps(get(f"{search}?{query}", timeout=60, tries=4).decode("utf-8"), prefixes)
+                if not cmps:
+                    logger.warning(f"{age} {commune['nom']} ({cp}): no CMP, skipped")
+                    continue
+                rows.append({"id": commune["code"], "commune": f"{commune['nom']} ({place})", "age": age, "cmp": " / ".join(cmps)})
+        if n % 50 == 0:
+            logger.info(f"{n}/{len(communes)}")
+    write_tool_table(source, rows)
 
 
 @click.command()
 @click.option("--delay", default=1.0, show_default=True, help="Seconds between two requests.")
 def main(delay: float) -> None:
     """Download the commune table of the EPSM de l'Aube search into data/communes-aube.csv."""
-    communes = [c for d in SOURCE["depts"] for c in json.loads(COMMUNES_FILE.read_text())[d] if c["code"] != TROYES]
-    logger.info(f"{len(communes)} communes")
-    rows = []
-    for n, commune in enumerate(communes, 1):
-        for cp in commune["codesPostaux"]:
-            for age, (public, years) in PUBLICS.items():
-                time.sleep(delay)
-                query = urlencode({"personne": public, "age": years, "cp": cp, "ville": commune["nom"], "rue": ""})
-                cmps = page_cmps(get(f"{SEARCH}?{query}", timeout=60, tries=4).decode("utf-8"))
-                if not cmps:
-                    logger.warning(f"{age} {commune['nom']} ({cp}): no CMP, skipped")
-                    continue
-                rows.append({"id": commune["code"], "commune": f"{commune['nom']} ({cp})", "age": age, "cmp": " / ".join(cmps)})
-        if n % 50 == 0:
-            logger.info(f"{n}/{len(communes)}")
-    write_tool_table(SOURCE, rows)
+    fetch_search(SOURCE, SEARCH, PUBLICS, {TROYES}, delay)
 
 
 if __name__ == "__main__":

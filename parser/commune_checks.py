@@ -1730,6 +1730,37 @@ COMMUNE_TOOLS: dict[str, dict] = {
             'CMP/CATTG "Préludes"': None,
         },
     },
+    "marne-communes": {
+        "name": "recherche « L'EPSM vous accompagne » de l'EPSM de la Marne",
+        "title": "EPSM de la Marne",
+        # The page shows no date: the month of the download.
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.epsm-marne.fr/letablissement-public-sante-mentale-la-marne-vous-accompagne",
+        "link": "https://www.epsm-marne.fr/letablissement-public-sante-mentale-la-marne-vous-accompagne",
+        "at": "commune INSEE {} de la recherche",
+        "sha256": "f2c780238151b8115ef4ec87c7614f078c1ebc1cdd1e394896a70b52cb5542fb",
+        "file": commune_tool_file("marne"),
+        "depts": ["51"],
+        # The EPSM serves the whole department; Reims (split by street) is not
+        # in the table.
+        "partial": False,
+        "renames": {},
+        # Sector of each adult structure: its e-mail (g03, G04, G09, g10), its
+        # service (Reims 5, Reims 6, Chalonnais ZCH) or the ANAP sectors of
+        # its communes.
+        "cmps": {
+            "Centre Médico-Psychologique (CMP) Bayen": "51G01+51G02",
+            "Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch": "51G03",
+            "Centre de jour Antonin Artaud": "51G04",
+            "Le Centre Camille Claudel - Fismes": "51G04",
+            "Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé": "51G05",
+            "Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh": "51G06",
+            # Service 51ZVI / ZSE (Vitry and Sézanne), no sector of its own.
+            "Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François": "51G08+51G09",
+            "Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne": "51G09",
+            "Centre Médico-Psychologique (CMP) Maupassant": "51G10",
+        },
+    },
     "chu-montpellier-mpea": {
         "name": "recherche de secteur de la MPEA du CHU de Montpellier",
         "title": "CHU de Montpellier, MPEA",

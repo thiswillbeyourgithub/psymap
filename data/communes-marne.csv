@@ -1,0 +1,610 @@
+id,commune,age,cmp
+51001,Ablancourt (51240),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51003,Aigny (51150),a,Centre Médico-Psychologique (CMP) Bayen
+51004,Allemanche-Launay-et-Soyer (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51005,Allemant (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51006,Alliancelles (51250),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51007,Ambonnay (51150),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51008,Ambrières (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51009,Anglure (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51010,Angluzelles-et-Courcelles (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51012,Anthenay (51700),a,Centre de jour Antonin Artaud
+51013,Aougny (51170),a,Centre de jour Antonin Artaud
+51014,Arcis-le-Ponsart (51170),a,Le Centre Camille Claudel - Fismes
+51015,Argers (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51016,Arrigny (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51017,Arzillières-Neuville (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51018,Athis (51150),a,Centre Médico-Psychologique (CMP) Bayen
+51020,Aubilly (51170),a,Centre de jour Antonin Artaud
+51019,Aubérive (51600),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51022,Aulnay-l'Aître (51240),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51023,Aulnay-sur-Marne (51150),a,Centre Médico-Psychologique (CMP) Bayen
+51025,Auménancourt (51110),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51027,Auve (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51028,Avenay-Val-d'Or (51160),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51029,Avize (51190),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51030,Aÿ-Champagne (51150),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51030,Aÿ-Champagne (51160),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51031,Baconnes (51400),a,Centre Médico-Psychologique (CMP) Maupassant
+51032,Bagneux (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51034,Bannay (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51035,Bannes (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51036,Barbonne-Fayel (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51037,Baslieux-lès-Fismes (51170),a,Le Centre Camille Claudel - Fismes
+51038,Baslieux-sous-Châtillon (51700),a,Centre de jour Antonin Artaud
+51039,Bassu (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51040,Bassuet (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51041,Baudement (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51042,Baye (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51043,Bazancourt (51110),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51044,Beaumont-sur-Vesle (51360),a,Centre Médico-Psychologique (CMP) Maupassant
+51045,Beaunay (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51046,Beine-Nauroy (51490),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51047,Belval-en-Argonne (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51048,Belval-sous-Châtillon (51480),a,Centre de jour Antonin Artaud
+51049,Bergères-lès-Vertus (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51050,Bergères-sous-Montmirail (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51051,Berméricourt (51220),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51052,Berru (51420),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51053,Berzieux (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51056,Bethon (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51057,Bettancourt-la-Longue (51330),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51058,Bezannes (51430),a,Centre de jour Antonin Artaud
+51059,Bignicourt-sur-Marne (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51060,Bignicourt-sur-Saulx (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51061,Billy-le-Grand (51400),a,Centre Médico-Psychologique (CMP) Bayen
+51062,Binarville (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51065,Blacy (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51066,Blaise-sous-Arzillières (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51612,Blancs-Coteaux (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51612,Blancs-Coteaux (51190),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51068,Blesme (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51069,Bligny (51170),a,Centre de jour Antonin Artaud
+51070,Boissy-le-Repos (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51071,Bouchy-Saint-Genest (51310),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51072,Bouilly (51390),a,Centre de jour Antonin Artaud
+51073,Bouleuse (51170),a,Centre de jour Antonin Artaud
+51074,Boult-sur-Suippe (51110),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51075,Bourgogne-Fresne (51110),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51076,Boursault (51480),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51077,Bouvancourt (51140),a,Le Centre Camille Claudel - Fismes
+51078,Bouy (51400),a,Centre Médico-Psychologique (CMP) Bayen
+51079,Bouzy (51150),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51080,Brandonvillers (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51081,Branscourt (51140),a,Centre de jour Antonin Artaud
+51083,Braux-Saint-Remy (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51082,Braux-Sainte-Cohière (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51086,Breuil-sur-Vesle (51140),a,Le Centre Camille Claudel - Fismes
+51087,Breuvery-sur-Coole (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51088,Brimont (51220),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51089,Brouillet (51170),a,Centre de jour Antonin Artaud
+51090,Broussy-le-Grand (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51091,Broussy-le-Petit (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51092,Broyes (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51093,Brugny-Vaudancourt (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51094,Brusson (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51084,Bréban (51320),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51099,Bussy-Lettrée (51320),a,Centre Médico-Psychologique (CMP) Bayen
+51097,Bussy-le-Château (51600),a,Centre Médico-Psychologique (CMP) Bayen
+51098,Bussy-le-Repos (51330),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51054,Bétheniville (51490),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51055,Bétheny (51450),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51101,Caurel (51110),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51102,Cauroy-lès-Hermonville (51220),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51104,Cernay-en-Dormois (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51105,Cernay-lès-Reims (51420),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51106,Cernon (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51107,Chaintrix-Bierges (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51110,Chaltrait (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51111,Chambrecy (51170),a,Centre de jour Antonin Artaud
+51112,Chamery (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51113,Champaubert (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51115,Champfleury (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51116,Champguyon (51310),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51117,Champigneul-Champagne (51150),a,Centre Médico-Psychologique (CMP) Bayen
+51118,Champigny (51370),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51119,Champillon (51160),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51120,Champlat-et-Boujacourt (51480),a,Centre de jour Antonin Artaud
+51121,Champvoisy (51700),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51122,Changy (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51124,Chantemerle (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51125,Chapelaine (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51129,Charleville (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51130,Charmont (51330),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51139,Chaudefontaine (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51140,Chaumuzy (51170),a,Centre de jour Antonin Artaud
+51142,Chavot-Courcourt (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51144,Cheminon (51250),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51145,Chenay (51140),a,Le Centre Camille Claudel - Fismes
+51146,Cheniers (51510),a,Centre Médico-Psychologique (CMP) Bayen
+51148,Cheppes-la-Prairie (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51149,Chepy (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51150,Cherville (51150),a,Centre Médico-Psychologique (CMP) Bayen
+51151,Chichey (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51152,Chigny-les-Roses (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51153,Chouilly (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51108,Châlons-en-Champagne (51000),a,Centre Médico-Psychologique (CMP) Bayen
+51109,Châlons-sur-Vesle (51140),a,Le Centre Camille Claudel - Fismes
+51134,Châtelraould-Saint-Louvent (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51135,Châtillon-sur-Broué (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51136,Châtillon-sur-Marne (51700),a,Centre de jour Antonin Artaud
+51137,Châtillon-sur-Morin (51310),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51138,Châtrices (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51154,Clamanges (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51155,Clesles (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51156,Cloyes-sur-Marne (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51157,Coizard-Joches (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51160,Compertrix (51510),a,Centre Médico-Psychologique (CMP) Bayen
+51161,Condé-sur-Marne (51150),a,Centre Médico-Psychologique (CMP) Bayen
+51162,Conflans-sur-Seine (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51163,Congy (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51164,Connantray-Vaurefroy (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51165,Connantre (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51166,Contault (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51167,Coole (51320),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51168,Coolus (51510),a,Centre Médico-Psychologique (CMP) Bayen
+51169,Corbeil (51320),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51170,Corfélix (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51171,Cormicy (51220),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51172,Cormontreuil (51350),a,Centre Médico-Psychologique (CMP) Maupassant
+51173,Cormoyeux (51480),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51174,Corribert (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51175,Corrobert (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51176,Corroy (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51177,Coulommes-la-Montagne (51390),a,Centre de jour Antonin Artaud
+51178,Coupetz (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51179,Coupéville (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51181,Courcelles-Sapicourt (51140),a,Centre de jour Antonin Artaud
+51182,Courcemain (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51183,Courcy (51220),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51184,Courdemanges (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51185,Courgivaux (51310),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51186,Courjeonnet (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51187,Courlandon (51170),a,Le Centre Camille Claudel - Fismes
+51188,Courmas (51390),a,Centre de jour Antonin Artaud
+51190,Courtagnon (51480),a,Centre de jour Antonin Artaud
+51192,Courthiézy (51700),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51193,Courtisols (51460),a,Centre Médico-Psychologique (CMP) Bayen
+51191,Courtémont (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51194,Courville (51170),a,Le Centre Camille Claudel - Fismes
+51195,Couvrot (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51196,Cramant (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51198,Crugny (51170),a,Le Centre Camille Claudel - Fismes
+51199,Cuchery (51480),a,Centre de jour Antonin Artaud
+51200,Cuis (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51201,Cuisles (51700),a,Centre de jour Antonin Artaud
+51202,Cumières (51480),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51203,Cuperly (51400),a,Centre Médico-Psychologique (CMP) Bayen
+51204,Damery (51480),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51206,Dampierre-le-Château (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51208,Dampierre-sur-Moivre (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51210,Dizy (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51211,Dommartin-Dampierre (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51212,Dommartin-Lettrée (51320),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51214,Dommartin-Varimont (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51213,Dommartin-sous-Hans (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51215,Dompremy (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51216,Dontrien (51490),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51217,Dormans (51700),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51219,Drosnay (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51220,Drouilly (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51233,Escardes (51310),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51234,Esclavolles-Lurey (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51237,Esternay (51310),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51241,Euvy (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51242,Fagnières (51510),a,Centre Médico-Psychologique (CMP) Bayen
+51243,Faux-Fresnay (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51244,Faux-Vésigneul (51320),a,Centre Médico-Psychologique (CMP) Bayen
+51245,Faverolles-et-Coëmy (51170),a,Centre de jour Antonin Artaud
+51246,Favresse (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51249,Festigny (51700),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51250,Fismes (51170),a,Le Centre Camille Claudel - Fismes
+51251,Flavigny (51190),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51252,Fleury-la-Rivière (51480),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51253,Florent-en-Argonne (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51254,Fontaine-Denis-Nuisy (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51255,Fontaine-en-Dormois (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51256,Fontaine-sur-Ay (51160),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51259,Francheville (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51262,Frignicourt (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51263,Fromentières (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51248,Fère-Champenoise (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51247,Fèrebrianges (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51265,Gaye (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51266,Germaine (51160),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51267,Germigny (51390),a,Centre de jour Antonin Artaud
+51268,Germinon (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51269,Giffaumont-Champaubert (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51270,Gigny-Bussy (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51272,Givry-en-Argonne (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51273,Givry-lès-Loisy (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51274,Gizaucourt (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51275,Glannes (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51276,Gourgançon (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51279,Granges-sur-Aube (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51280,Gratreuil (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51281,Grauves (51190),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51282,Gueux (51390),a,Centre de jour Antonin Artaud
+51283,Hans (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51284,Haussignémont (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51285,Haussimont (51320),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51286,Hauteville (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51287,Hautvillers (51160),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51290,Heiltz-l'Évêque (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51288,Heiltz-le-Hutier (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51289,Heiltz-le-Maurupt (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51291,Hermonville (51220),a,Le Centre Camille Claudel - Fismes
+51292,Herpont (51460),a,Centre Médico-Psychologique (CMP) Bayen
+51293,Heutrégiville (51110),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51294,Hourges (51140),a,Le Centre Camille Claudel - Fismes
+51295,Huiron (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51296,Humbauville (51320),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51298,Igny-Comblizy (51700),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51300,Isle-sur-Marne (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51299,Isles-sur-Suippe (51110),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51301,Isse (51150),a,Centre Médico-Psychologique (CMP) Bayen
+51304,Janvilliers (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51305,Janvry (51390),a,Centre de jour Antonin Artaud
+51306,Joiselle (51310),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51307,Jonchery-sur-Suippe (51600),a,Centre Médico-Psychologique (CMP) Bayen
+51308,Jonchery-sur-Vesle (51140),a,Le Centre Camille Claudel - Fismes
+51309,Jonquery (51700),a,Centre de jour Antonin Artaud
+51310,Jouy-lès-Reims (51390),a,Centre de jour Antonin Artaud
+51311,Jussecourt-Minecourt (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51312,Juvigny (51150),a,Centre Médico-Psychologique (CMP) Bayen
+51303,Jâlons (51150),a,Centre Médico-Psychologique (CMP) Bayen
+51231,L'Épine (51460),a,Centre Médico-Psychologique (CMP) Bayen
+51100,La Caure (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51103,La Celle-sous-Chantemerle (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51126,La Chapelle-Felcourt (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51127,La Chapelle-Lasson (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51128,La Chapelle-sous-Orbais (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51141,La Chaussée-sur-Marne (51240),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51147,La Cheppe (51600),a,Centre Médico-Psychologique (CMP) Bayen
+51197,La Croix-en-Champagne (51600),a,Centre Médico-Psychologique (CMP) Bayen
+51258,La Forestière (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51399,La Neuville-au-Pont (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51397,La Neuville-aux-Bois (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51398,La Neuville-aux-Larris (51480),a,Centre de jour Antonin Artaud
+51407,La Noue (51310),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51617,La Veuve (51520),a,Centre Médico-Psychologique (CMP) Bayen
+51639,La Ville-sous-Orbais (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51626,La Villeneuve-lès-Charleville (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51313,Lachy (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51314,Lagery (51170),a,Centre de jour Antonin Artaud
+51315,Landricourt (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51316,Larzicourt (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51317,Laval-sur-Tourbe (51600),a,Centre Médico-Psychologique (CMP) Bayen
+51318,Lavannes (51110),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51033,Le Baizil (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51085,Le Breuil (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51095,Le Buisson (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51143,Le Chemin (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51133,Le Châtelier (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51260,Le Fresne (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51264,Le Gault-Soigny (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51360,Le Meix-Saint-Epoing (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51361,Le Meix-Tiercelin (51320),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51367,Le Mesnil-sur-Oger (51190),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51570,Le Thoult-Trosnay (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51619,Le Vieil-Dampierre (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51618,Le Vézier (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51319,Lenharrée (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51132,Les Charmontois (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51236,Les Essarts-le-Vicomte (51310),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51235,Les Essarts-lès-Sézanne (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51278,Les Grandes-Loges (51400),a,Centre Médico-Psychologique (CMP) Bayen
+51302,Les Istres-et-Bury (51190),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51365,Les Mesneux (51370),a,Centre de jour Antonin Artaud
+51428,Les Petites-Loges (51400),a,Centre Médico-Psychologique (CMP) Maupassant
+51463,Les Rivières-Henruel (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51320,Leuvrigny (51700),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51321,Lhéry (51170),a,Centre de jour Antonin Artaud
+51322,Lignon (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51323,Linthelles (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51324,Linthes (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51325,Lisse-en-Champagne (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51326,Livry-Louvercy (51400),a,Centre Médico-Psychologique (CMP) Bayen
+51327,Loisy-en-Brie (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51328,Loisy-sur-Marne (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51329,Loivre (51220),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51333,Ludes (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51334,Luxémont-et-Villotte (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51336,Maffrécourt (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51663,Magenta (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51337,Magneux (51170),a,Le Centre Camille Claudel - Fismes
+51338,Mailly-Champagne (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51339,Mairy-sur-Marne (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51340,Maisons-en-Champagne (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51341,Malmy (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51342,Mancy (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51343,Marcilly-sur-Seine (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51344,Mardeuil (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51345,Mareuil-en-Brie (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51346,Mareuil-le-Port (51700),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51348,Marfaux (51170),a,Centre de jour Antonin Artaud
+51349,Margerie-Hancourt (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51350,Margny (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51351,Marigny (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51352,Marolles (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51353,Marsangis (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51354,Marson (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51355,Massiges (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51356,Matignicourt-Goncourt (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51357,Matougues (51510),a,Centre Médico-Psychologique (CMP) Bayen
+51358,Maurupt-le-Montois (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51362,Merfy (51220),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51363,Merlaut (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51368,Minaucourt-le-Mesnil-lès-Hurlus (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51370,Moiremont (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51371,Moivre (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51372,Moncetz-Longevas (51470),a,Centre Médico-Psychologique (CMP) Bayen
+51373,Moncetz-l'Abbaye (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51374,Mondement-Montgivroux (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51382,Mont-sur-Courville (51170),a,Le Centre Camille Claudel - Fismes
+51375,Montbré (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51376,Montgenost (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51378,Monthelon (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51379,Montigny-sur-Vesle (51140),a,Le Centre Camille Claudel - Fismes
+51380,Montmirail (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51381,Montmort-Lucy (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51377,Montépreux (51320),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51384,Morangis (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51386,Morsains (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51387,Moslins (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51388,Mourmelon-le-Grand (51400),a,Centre Médico-Psychologique (CMP) Bayen
+51389,Mourmelon-le-Petit (51400),a,Centre Médico-Psychologique (CMP) Bayen
+51390,Moussy (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51391,Muizon (51140),a,Centre de jour Antonin Artaud
+51392,Mutigny (51160),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51359,Mécringes (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51364,Méry-Prémecy (51390),a,Centre de jour Antonin Artaud
+51369,Mœurs-Verdey (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51393,Nanteuil-la-Forêt (51480),a,Centre de jour Antonin Artaud
+51395,Nesle-la-Reposte (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51396,Nesle-le-Repons (51700),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51402,Neuvy (51310),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51403,Nogent-l'Abbesse (51420),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51404,Noirlieu (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51406,Norrois (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51409,Nuisement-sur-Coole (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51412,Ognes (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51413,Oiry (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51414,Olizy (51700),a,Centre de jour Antonin Artaud
+51415,Omey (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51416,Orbais-l'Abbaye (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51417,Orconte (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51418,Ormes (51370),a,Centre de jour Antonin Artaud
+51419,Outines (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51420,Outrepont (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51421,Oyes (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51422,Pargny-lès-Reims (51390),a,Centre de jour Antonin Artaud
+51423,Pargny-sur-Saulx (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51424,Passavant-en-Argonne (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51425,Passy-Grigny (51700),a,Centre de jour Antonin Artaud
+51430,Pierre-Morains (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51431,Pierry (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51432,Pleurs (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51433,Plichancourt (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51434,Plivot (51150),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51435,Pocancy (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51436,Pogny (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51437,Poilly (51170),a,Centre de jour Antonin Artaud
+51438,Poix (51460),a,Centre Médico-Psychologique (CMP) Bayen
+51439,Pomacle (51110),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51440,Pontfaverger-Moronvilliers (51490),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51441,Ponthion (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51442,Possesse (51330),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51443,Potangis (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51444,Pouillon (51220),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51445,Pourcy (51480),a,Centre de jour Antonin Artaud
+51446,Pringy (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51447,Prosnes (51400),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51448,Prouilly (51140),a,Le Centre Camille Claudel - Fismes
+51449,Prunay (51360),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51450,Puisieulx (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51426,Péas (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51429,Pévy (51140),a,Le Centre Camille Claudel - Fismes
+51451,Queudes (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51452,Rapsécourt (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51453,Recy (51520),a,Centre Médico-Psychologique (CMP) Bayen
+51455,Reims-la-Brûlée (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51456,Remicourt (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51458,Reuves (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51460,Rieux (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51461,Rilly-la-Montagne (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51464,Romain (51140),a,Le Centre Camille Claudel - Fismes
+51465,Romery (51480),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51466,Romigny (51170),a,Centre de jour Antonin Artaud
+51468,Rosnay (51390),a,Centre de jour Antonin Artaud
+51469,Rouffy (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51470,Rouvroy-Ripont (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51459,Réveillon (51310),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51471,Sacy (51500),a,Centre de jour Antonin Artaud
+51472,Saint-Amand-sur-Fion (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51473,Saint-Bon (51310),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51474,Saint-Brice-Courcelles (51370),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51475,Saint-Chéron (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51478,Saint-Eulien (51478),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51479,Saint-Euphraise-et-Clairizet (51390),a,Centre de jour Antonin Artaud
+51482,Saint-Germain-la-Ville (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51483,Saint-Gibrien (51510),a,Centre Médico-Psychologique (CMP) Bayen
+51484,Saint-Gilles (51170),a,Le Centre Camille Claudel - Fismes
+51486,Saint-Hilaire-le-Grand (51600),a,Centre Médico-Psychologique (CMP) Bayen
+51487,Saint-Hilaire-le-Petit (51490),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51488,Saint-Imoges (51160),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51489,Saint-Jean-devant-Possesse (51330),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51490,Saint-Jean-sur-Moivre (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51491,Saint-Jean-sur-Tourbe (51600),a,Centre Médico-Psychologique (CMP) Bayen
+51492,Saint-Just-Sauvage (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51495,Saint-Loup (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51496,Saint-Lumier-en-Champagne (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51497,Saint-Lumier-la-Populeuse (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51493,Saint-Léonard (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51499,Saint-Mard-lès-Rouffy (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51498,Saint-Mard-sur-Auve (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51500,Saint-Mard-sur-le-Mont (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51502,Saint-Martin-aux-Champs (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51002,Saint-Martin-d'Ablois (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51503,Saint-Martin-l'Heureux (51490),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51504,Saint-Martin-sur-le-Pré (51520),a,Centre Médico-Psychologique (CMP) Bayen
+51505,Saint-Masmes (51490),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51506,Saint-Memmie (51470),a,Centre Médico-Psychologique (CMP) Bayen
+51508,Saint-Ouen-Domprot (51320),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51509,Saint-Pierre (51510),a,Centre Médico-Psychologique (CMP) Bayen
+51511,Saint-Quentin-le-Verger (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51510,Saint-Quentin-les-Marais (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51512,Saint-Quentin-sur-Coole (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51513,Saint-Remy-en-Bouzemont-Saint-Genest-et-Isson (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51514,Saint-Remy-sous-Broyes (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51515,Saint-Remy-sur-Bussy (51600),a,Centre Médico-Psychologique (CMP) Bayen
+51516,Saint-Saturnin (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51517,Saint-Souplet-sur-Py (51600),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51518,Saint-Thierry (51220),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51519,Saint-Thomas-en-Argonne (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51520,Saint-Utin (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51521,Saint-Vrain (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51476,Saint-Étienne-au-Temple (51460),a,Centre Médico-Psychologique (CMP) Bayen
+51477,Saint-Étienne-sur-Suippe (51110),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51480,Sainte-Gemme (51700),a,Centre de jour Antonin Artaud
+51277,Sainte-Marie-du-Lac-Nuisement (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51501,Sainte-Marie-à-Py (51600),a,Centre Médico-Psychologique (CMP) Bayen
+51507,Sainte-Menehould (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51522,Sapignicourt (51522),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51523,Sarcy (51170),a,Centre de jour Antonin Artaud
+51524,Saron-sur-Aube (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51525,Sarry (51520),a,Centre Médico-Psychologique (CMP) Bayen
+51526,Saudoy (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51527,Savigny-sur-Ardres (51170),a,Centre de jour Antonin Artaud
+51528,Scrupt (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51529,Selles (51490),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51530,Sept-Saulx (51400),a,Centre Médico-Psychologique (CMP) Maupassant
+51531,Sermaize-les-Bains (51250),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51532,Sermiers (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51533,Servon-Melzicourt (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51534,Serzy-et-Prin (51170),a,Centre de jour Antonin Artaud
+51536,Sillery (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51537,Sivry-Ante (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51538,Sogny-aux-Moulins (51520),a,Centre Médico-Psychologique (CMP) Bayen
+51539,Sogny-en-l'Angle (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51542,Soizy-aux-Bois (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51543,Somme-Bionne (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51546,Somme-Suippe (51600),a,Centre Médico-Psychologique (CMP) Bayen
+51547,Somme-Tourbe (51600),a,Centre Médico-Psychologique (CMP) Bayen
+51548,Somme-Vesle (51460),a,Centre Médico-Psychologique (CMP) Bayen
+51549,Somme-Yèvre (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51544,Sommepy-Tahure (51600),a,Centre Médico-Psychologique (CMP) Bayen
+51545,Sommesous (51320),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51550,Sompuis (51320),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51551,Somsois (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51552,Songy (51240),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51553,Souain-Perthes-lès-Hurlus (51600),a,Centre Médico-Psychologique (CMP) Bayen
+51556,Soudron (51320),a,Centre Médico-Psychologique (CMP) Bayen
+51555,Soudé (51320),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51557,Soulanges (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51558,Soulières (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51559,Suippes (51600),a,Centre Médico-Psychologique (CMP) Bayen
+51560,Suizy-le-Franc (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51535,Sézanne (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51562,Taissy (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51563,Talus-Saint-Prix (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51565,Thaas (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51566,Thibie (51510),a,Centre Médico-Psychologique (CMP) Bayen
+51568,Thil (51220),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51569,Thillois (51370),a,Centre de jour Antonin Artaud
+51567,Thiéblemont-Farémont (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51572,Tilloy-et-Bellay (51460),a,Centre Médico-Psychologique (CMP) Bayen
+51573,Tinqueux (51430),a,Centre de jour Antonin Artaud
+51574,Togny-aux-Bœufs (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51576,Tours-sur-Marne (51150),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51577,Tramery (51170),a,Centre de jour Antonin Artaud
+51581,Treslon (51140),a,Centre de jour Antonin Artaud
+51582,Trigny (51140),a,Le Centre Camille Claudel - Fismes
+51583,Trois-Fontaines-l'Abbaye (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51584,Trois-Puits (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51585,Troissy (51700),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51578,Trécon (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51579,Tréfols (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51580,Trépail (51380),a,Centre Médico-Psychologique (CMP) Maupassant
+51586,Unchair (51170),a,Le Centre Camille Claudel - Fismes
+51587,Vadenay (51400),a,Centre Médico-Psychologique (CMP) Bayen
+51564,Val de Livre (51150),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51571,Val-de-Vesle (51360),a,Centre Médico-Psychologique (CMP) Maupassant
+51218,Val-de-Vière (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51158,Val-des-Marais (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51588,Valmy (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51589,Vanault-le-Châtel (51330),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51590,Vanault-les-Dames (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51591,Vandeuil (51140),a,Le Centre Camille Claudel - Fismes
+51592,Vandières (51700),a,Centre de jour Antonin Artaud
+51594,Vassimont-et-Chapelaine (51320),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51595,Vatry (51320),a,Centre Médico-Psychologique (CMP) Bayen
+51596,Vauchamps (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51597,Vauciennes (51480),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51598,Vauclerc (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51599,Vaudemange (51380),a,Centre Médico-Psychologique (CMP) Bayen
+51600,Vaudesincourt (51600),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51601,Vavray-le-Grand (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51602,Vavray-le-Petit (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51604,Ventelay (51140),a,Le Centre Camille Claudel - Fismes
+51605,Venteuil (51480),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51607,Verdon (51210),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51608,Vernancourt (51330),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51609,Verneuil (51700),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51610,Verrières (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51611,Vert-Toulon (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51613,Verzenay (51360),a,Centre Médico-Psychologique (CMP) Maupassant
+51614,Verzy (51380),a,Centre Médico-Psychologique (CMP) Maupassant
+51620,Vienne-la-Ville (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51621,Vienne-le-Château (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51622,Ville-Dommange (51390),a,Centre de jour Antonin Artaud
+51623,Ville-en-Selve (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51624,Ville-en-Tardenois (51170),a,Centre de jour Antonin Artaud
+51640,Ville-sur-Tourbe (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51627,Villeneuve-Renneville-Chevigny (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51628,Villeneuve-Saint-Vistre-et-Villevotte (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51625,Villeneuve-la-Lionne (51310),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51629,Villers-Allerand (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51633,Villers-Franqueux (51220),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51636,Villers-Marmery (51380),a,Centre Médico-Psychologique (CMP) Maupassant
+51630,Villers-aux-Bois (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51631,Villers-aux-Nœuds (51500),a,Centre Médico-Psychologique (CMP) Maupassant
+51632,Villers-en-Argonne (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51634,Villers-le-Château (51510),a,Centre Médico-Psychologique (CMP) Bayen
+51635,Villers-le-Sec (51250),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51638,Villeseneux (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51641,Villevenard (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51642,Villiers-aux-Corneilles (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51643,Vinay (51530),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51644,Vincelles (51700),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51645,Vindey (51120),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51646,Virginy (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51647,Vitry-en-Perthois (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51648,Vitry-la-Ville (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51649,Vitry-le-François (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51650,Voilemont (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51652,Vouarces (51260),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51654,Vouillers (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51655,Vouzy (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51656,Vraux (51150),a,Centre Médico-Psychologique (CMP) Bayen
+51657,Vrigny (51390),a,Centre de jour Antonin Artaud
+51658,Vroil (51330),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51603,Vélye (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51616,Vésigneul-sur-Marne (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51659,Wargemoulin-Hurlus (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51660,Warmeriville (51110),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51662,Witry-lès-Reims (51420),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Vincent Van Gogh
+51222,Éclaires (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51223,Écollemont (51290),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51224,Écriennes (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51225,Écueil (51500),a,Centre de jour Antonin Artaud
+51226,Écury-le-Repos (51230),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51227,Écury-sur-Coole (51240),a,Centre Médico-Psychologique (CMP) Bayen
+51228,Élise-Daucourt (51800),a,Centre Médico-Psychologique (CMP) Bayen
+51229,Épense (51330),a,Centre Médico-Psychologique (CMP) Bayen
+51230,Épernay (51200),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
+51232,Époye (51490),a,Centre Médico-Psychologique (CMP) et Centre d’Accueil Thérapeutique à Temps Partiel (CATTP) Lucien Bonnafé
+51238,Étoges (51270),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51240,Étrepy (51340),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
+51239,Étréchy (51130),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne
+51410,Œuilly (51480),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch
