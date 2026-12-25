@@ -487,6 +487,63 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "CMPEA Saint-Brieuc": "22I02",
         },
     },
+    "sjd-communes": {
+        "name": "recherche de structure du CH Saint-Jean-de-Dieu (Fondation ARHM)",
+        "title": "CH Saint-Jean-de-Dieu",
+        # WordPress modified date of the page.
+        "edition": "novembre 2025",
+        "url": "https://sjd.fondationarhm.fr/nos-structures/",
+        # "{}" is the commune slug of the search, stored as the check's page.
+        "link": "https://sjd.fondationarhm.fr/?s=&commune={}&priseencharge=consultation",
+        "at": "commune « {} » de la recherche",
+        "sha256": "25a1feea8fbe0326525d9c3e73683a2a30ed44076ca89177dadd6020ae90be75",
+        "file": commune_tool_file("sjd"),
+        "depts": ["69"],
+        # The hospital's own sectors only, the south and west of the Rhône.
+        "partial": True,
+        # Former communes (Beauvallon and Chabanière merged theirs), districts
+        # listed apart and short names.
+        "renames": {
+            "Bel Air (Francheville)": "Francheville",
+            "Grigny": "Grigny-sur-Rhône",
+            "La Mulatière (le Bas)": "La Mulatière",
+            "La Mulatière (le Haut)": "La Mulatière",
+            "Lyon 07": "Lyon 7e",
+            "Oullins": "Oullins-Pierre-Bénite",
+            "St Andéol le Château": "Beauvallon",
+            "St Maurice sur Dargoire": "Chabanière",
+            "Tassin (le Bourg)": "Tassin-la-Demi-Lune",
+        },
+        # The "G25" to "G27" and "i11", "i12" of the names are the hospital's own
+        # numbers: each CMP takes the sector of the ANAP structures listing it
+        # (else of its communes). The crisis centre and the CMP « Simone de
+        # Beauvoir » serve the whole "G27", which the map splits into 69G13 and
+        # 69G16.
+        "cmps": {
+            "CAPC – G27": None,
+            "CMP « Simone de Beauvoir »": None,
+            "CSA Saint Priest – G27": "69G13",
+            "CSA Saint Symphorien d’Ozon – G27": "69G13",
+            "CSA de Vénissieux Saint Fons – G27": "69G16",
+            "CSA de Thurins | CMP/CATTP – G26": "69G14",
+            "CSA de Tassin la Demi Lune – G25": "69G14",
+            "CMP Condrieu – G26": "69G15",
+            "CMP « Les bords du Gier » – G26": "69G15",
+            "CSA Lyon 7 | CMP/CATTP – G25": "69G17",
+            "Centre de soins ambulatoires Oullins – G25": "69G18",
+            "CSA d’Yvours | CMP/CATTP – G26": "69G19",
+            "CMP – Centre de soins Esther Bick – I12": "69I07",
+            "CMP de Saint Fons – i12": "69I07",
+            "CMP Winnicott – Vénissieux – i12": "69I07",
+            "CMP Les Bords du Gier – Givors – i12": "69I08",
+            "CMP de Mions – i12": "69I08",
+            "CSA Monts du Lyonnais | CMP/CATTP – i11": "69I08",
+            "CMP Oullins – i11": "69I09",
+            "CMP Pierre Bénite – i11": "69I09",
+            "CMP de Francheville – i11": "69I09",
+            "CMP de Sainte Foy – i11": "69I09",
+        },
+    },
 }
 
 
