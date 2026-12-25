@@ -1,0 +1,64 @@
+id,commune,age,cmp
+8,Bron,a,CMP/CADEO Bron
+8,Bron,c,CMP - Enfants et Adolescents - Maryse Bastié / CMP - Enfants et Adolescents - Monplaisir
+21,Cailloux -sur-Fontaines,a,CADEO Rillieux-La-Pape / CMP - Adultes - Rillieux-La-Pape
+21,Cailloux -sur-Fontaines,c,Antenne de pédopsychiatrie - Neuville / CMP - Enfants et Adolescents - Les Verchères / CMP - Enfants et Adolescents - Rillieux-la-Pape
+9,Caluire-et-Cuire,a,CADEO Rillieux-La-Pape / CMP - Adultes - Rillieux-La-Pape
+9,Caluire-et-Cuire,c,Antenne de pédopsychiatrie - Neuville / CMP - Enfants et Adolescents - Caluire / CMP - Enfants et Adolescents - Les Verchères / CMP - Enfants et Adolescents - Rillieux-la-Pape
+29,Chassieu,a,CMP/CADEO Décines
+29,Chassieu,c,CMP - Enfants et Adolescents - Chassieu / CMP - Enfants et Adolescents - Meyzieu / CMP - Enfants et Adolescents - Vaulx-en-Velin
+38,Colombier Saugnieu,a,CMP/CADEO Décines
+38,Colombier Saugnieu,c,CMP - Enfants et Adolescents - Meyzieu / CMP - Enfants et Adolescents - Vaulx-en-Velin
+10,Décines-Charpieu,a,CMP/CADEO Décines
+10,Décines-Charpieu,c,CMP - Enfants et Adolescents - Meyzieu / CMP - Enfants et Adolescents - Vaulx-en-Velin
+17,Fleurieu-sur-Saône,a,CADEO Rillieux-La-Pape / CMP - Adultes - Rillieux-La-Pape
+17,Fleurieu-sur-Saône,c,Antenne de pédopsychiatrie - Neuville / CMP - Enfants et Adolescents - Les Verchères / CMP - Enfants et Adolescents - Rillieux-la-Pape
+18,Fontaines-Saint-Martin,a,CADEO Rillieux-La-Pape / CMP - Adultes - Rillieux-La-Pape
+18,Fontaines-Saint-Martin,c,Antenne de pédopsychiatrie - Neuville / CMP - Enfants et Adolescents - Les Verchères / CMP - Enfants et Adolescents - Rillieux-la-Pape
+19,Fontaines-sur-Saône,a,CADEO Rillieux-La-Pape
+19,Fontaines-sur-Saône,c,Antenne de pédopsychiatrie - Neuville / CMP - Enfants et Adolescents - Les Verchères / CMP - Enfants et Adolescents - Rillieux-la-Pape
+30,Genas,a,CMP/CADEO Décines
+30,Genas,c,Antenne de pédopsychiatrie - Neuville / CMP - Enfants et Adolescents - Chassieu / CMP - Enfants et Adolescents - Meyzieu / CMP - Enfants et Adolescents - Vaulx-en-Velin
+20,Genay,a,CADEO Rillieux-La-Pape / CMP - Adultes - Rillieux-La-Pape
+20,Genay,c,CMP - Enfants et Adolescents - Les Verchères / CMP - Enfants et Adolescents - Rillieux-la-Pape
+26,Jonage,a,CMP/CADEO Décines
+26,Jonage,c,CMP - Enfants et Adolescents - Meyzieu / CMP - Enfants et Adolescents - Vaulx-en-Velin
+27,Jons,a,CMP/CADEO Décines
+27,Jons,c,Antenne de pédopsychiatrie - Neuville / CMP - Enfants et Adolescents - Meyzieu / CMP - Enfants et Adolescents - Vaulx-en-Velin
+1,Lyon 1er,a,CADEO Perrache / CMP - Adulte - Perrache
+1,Lyon 1er,c,CMP - Enfants et Adolescents - Croix Rousse / CMP - Enfants et Adolescents - Perrache
+2,Lyon 2ième,a,CADEO Perrache / CMP - Adulte - Perrache
+2,Lyon 2ième,c,CMP - Enfants et Adolescents - Croix Rousse / CMP - Enfants et Adolescents - Perrache
+3,Lyon 3ième,a,CADEO Pôle Centre Rive Gauche / CMP - Adultes - Le Quadrille / CMP - Adultes - Villette
+3,Lyon 3ième,c,CMP - Enfants et Adolescents - Maryse Bastié / CMP - Enfants et Adolescents - Monplaisir
+4,Lyon 4ième,a,CADEO Perrache / CMP - Adulte - Perrache
+4,Lyon 4ième,c,CMP - Enfants et Adolescents - Croix Rousse / CMP - Enfants et Adolescents - Perrache
+5,Lyon 5ième,a,CADEO Perrache / CMP - Adulte - Perrache
+5,Lyon 5ième,c,CMP - Enfants et Adolescents - Croix Rousse / CMP - Enfants et Adolescents - Perrache
+6,Lyon 6ième,a,CADEO Pôle Centre Rive Gauche / CMP - Adultes - Le Quadrille / CMP - Adultes - Villette
+6,Lyon 6ième,c,CMP - Enfants et Adolescents - Maryse Bastié / CMP - Enfants et Adolescents - Monplaisir
+7,Lyon 8ième,a,CADEO Pôle Centre Rive Gauche / CMP - Adultes - Le Quadrille / CMP - Adultes - Villette
+7,Lyon 8ième,c,CMP - Enfants et Adolescents - Maryse Bastié / CMP - Enfants et Adolescents - Monplaisir
+11,Meyzieu,c,CMP - Enfants et Adolescents - Meyzieu / CMP - Enfants et Adolescents - Vaulx-en-Velin
+22,Montanay,a,CADEO Rillieux-La-Pape / CMP - Adultes - Rillieux-La-Pape
+22,Montanay,c,Antenne de pédopsychiatrie - Neuville / CMP - Enfants et Adolescents - Les Verchères / CMP - Enfants et Adolescents - Rillieux-la-Pape
+12,Neuville-sur-Saône,a,CADEO Rillieux-La-Pape / CMP - Adultes - Rillieux-La-Pape
+12,Neuville-sur-Saône,c,Antenne de pédopsychiatrie - Neuville / CMP - Enfants et Adolescents - Les Verchères / CMP - Enfants et Adolescents - Rillieux-la-Pape
+28,Pusignan,a,CMP/CADEO Décines
+28,Pusignan,c,CMP - Enfants et Adolescents - Meyzieu / CMP - Enfants et Adolescents - Vaulx-en-Velin
+13,Rillieux-la-Pape,a,CADEO Rillieux-La-Pape / CMP - Adultes - Rillieux-La-Pape
+13,Rillieux-la-Pape,c,Antenne de pédopsychiatrie - Neuville / CMP - Enfants et Adolescents - Les Verchères / CMP - Enfants et Adolescents - Rillieux-la-Pape
+23,Rochetaillée-sur-Saône,a,CADEO Rillieux-La-Pape / CMP - Adultes - Rillieux-La-Pape
+23,Rochetaillée-sur-Saône,c,Antenne de pédopsychiatrie - Neuville / CMP - Enfants et Adolescents - Les Verchères / CMP - Enfants et Adolescents - Rillieux-la-Pape
+24,Sathonay-Camp,a,CADEO Rillieux-La-Pape / CMP - Adultes - Rillieux-La-Pape
+24,Sathonay-Camp,c,Antenne de pédopsychiatrie - Neuville / CMP - Enfants et Adolescents - Les Verchères / CMP - Enfants et Adolescents - Rillieux-la-Pape
+25,Sathonay-Village,a,CADEO Rillieux-La-Pape / CMP - Adultes - Rillieux-La-Pape
+25,Sathonay-Village,c,Antenne de pédopsychiatrie - Neuville / CMP - Enfants et Adolescents - Les Verchères / CMP - Enfants et Adolescents - Rillieux-la-Pape
+31,St Bonnet de Mûre,a,CMP/CADEO Décines
+31,St Bonnet de Mûre,c,CMP - Enfants et Adolescents - Chassieu / CMP - Enfants et Adolescents - Meyzieu / CMP - Enfants et Adolescents - Vaulx-en-Velin
+32,St Laurent de Mûre,a,CMP/CADEO Décines
+32,St Laurent de Mûre,c,CMP - Enfants et Adolescents - Chassieu / CMP - Enfants et Adolescents - Meyzieu / CMP - Enfants et Adolescents - Vaulx-en-Velin
+14,Vaulx-en-Velin,a,CADEO Vaulx-en-Velin / CMP - Adultes - Vaulx-en-Velin
+14,Vaulx-en-Velin,c,CMP - Enfants et Adolescents - Meyzieu / CMP - Enfants et Adolescents - Vaulx-en-Velin
+15,Villeurbanne,a,CMP - Adultes - Persoz / CMP/CADEO Villeurbanne
+15,Villeurbanne,c,ITTAC – CMP Enfants de Villeurbanne / Périnatalité - Petite Enfance - Seconde Enfance - Adolescents - Moyen et Grands Autistes - Villeurbanne

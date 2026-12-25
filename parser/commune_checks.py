@@ -250,6 +250,129 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel Thuir ( secteur Sud )": "66I02",
         },
     },
+    "stcyr-communes": {
+        "name": "recherche « Consultation / hospitalisation » du CH de Saint-Cyr-au-Mont-d'Or",
+        "title": "CH de Saint-Cyr-au-Mont-d'Or",
+        # Sitemap lastmod of the page and Last-Modified of its data file.
+        "edition": "décembre 2026",
+        "url": "https://www.ch-st-cyr69.fr/consultation-hospitalisation/",
+        # Filtered in the browser: no link to a commune's answer.
+        "link": "https://www.ch-st-cyr69.fr/consultation-hospitalisation/",
+        "at": "commune « {} » de la recherche",
+        "sha256": "de2f95f9a21da0376b5ab90d49028e15c2f22184031711f42409ef86c7679209",
+        "file": commune_tool_file("stcyr"),
+        "depts": ["69"],
+        # The Rhône is shared with Le Vinatier and Saint-Jean-de-Dieu.
+        "partial": True,
+        "renames": {
+            "ARDILLATS (Les)": "Les Ardillats",
+            "TOUR DE SALVAGNY (LA)": "La Tour-de-Salvagny",
+            "Albiny-sur-Saône": "Albigny-sur-Saône",
+            "Belleville": "Belleville-en-Beaujolais",
+            "Châtillon-d'Azergues": "Châtillon",
+            "Corcelle-en-Beaujolais": "Corcelles-en-Beaujolais",
+            "Cours-la-Ville": "Cours",
+            "DEUX GRONES": "Deux-Grosnes",
+            "EMERINGUES": "Émeringes",
+            "Le Bois-d'Oingt": "Val d'Oingt",
+            "Liergues": "Porte des Pierres Dorées",
+            "Monsols": "Deux-Grosnes",
+            "PROPRIERES": "Propières",
+            "Pontcharra-sur-Turdine": "Vindry-sur-Turdine",
+            "Pouilly-le-Monial": "Porte des Pierres Dorées",
+            "ST BONNET LES BRUYERES": "Saint-Bonnet-des-Bruyères",
+            "Saint-George-de-Reneins": "Saint-Georges-de-Reneins",
+            "Saint-Jacques-des-Arrêtes": "Deux-Grosnes",
+            "Saint-Julien-Bibost": "Saint-Julien-sur-Bibost",
+            # Quarters of the 9th arrondissement of Lyon.
+            **{q: "Lyon 9e" for q in ("La Duchère", "Saint-Rambert", "Vaise")},
+        },
+        # Sector of each CMP: the ANAP sector whose structures include it (the
+        # poles G34, G35 and I14 of the names are not sector codes).
+        "cmps": {
+            # Adults. The Gleizé CMP also serves Belleville and its neighbours, which
+            # the map gives 69G20.
+            'CMP - Pôle G34, 691 Rue des Echarmeaux, Beaujeu': '69G20',
+            "CMP - Pôle G35, Centre Hospitalier Gériatrique des Monts D'or - Pavillon Les violettes, Albigny": '69G21',
+            'CMP - Pôle G35, 49/51 Rue des Docks, Lyon': '69G21',
+            'CMP - CATTP - Pôle G35, Centre Didier Anzieu, Lyon': '69G21',
+            "CMP - Centre Thérapeutique de jour - Pôle G35, 1 Avenue de Montlouis, Champagne Au Mont d'Or": '69G22',
+            'CMP - Pôle G34, Hôpital local, Thizy': '69G23',
+            'CMP CATTP - Pôle : G34, 46 rue Gaston Salet, Tarare': '69G23',
+            "CMP CATTP - Pôle : G35, rue Louis Foucre, L'Arbresle": '69G23',
+            "CMP - CATJ - Pôle G34, 278 rue de l'Ancienne Distillerie, Gleize": '69G24',
+            'CMP CATTP - Pôle G34, Hôpital Local, Grandris': '69G24',
+            "CMP CATTP - Pôle G34, Mairie, Bois D'Oingt": '69G24',
+            # Children. The CATTP of the CH Nord Ouest, the Lyon 9e addresses on Rue
+            # Diebold and Centre Didier Anzieu: sector of their communes.
+            'CATTP - Pôle I14, CH Nord Ouest, Gleizé': '69I06',
+            "CMP - CATTP - Pôle I14, 278 rue de l'Ancienne Distillerie, Gleizé": '69I06',
+            'CMP - CATTP - Pôle I14, 278 Rue de la Distellerie, Gleizé': '69I06',
+            'CMP - CATTP - Pôle I14, Belleville': '69I06',
+            'CMP - CATTP - Pôle I14, 31 Rue Diebold, Lyon': '69I06',
+            'CMP - Pôle I14 - Petite enfance (0-3 ans), 2 quai du Commerce, Lyon': '69I06',
+            'CMP CATTP - Pôle : I14, Centre Didier Anzieu, Lyon': '69I06',
+            "CMP - CATTP - Pôle I14 val de Saône, CH - Bat Perce Neige, St Cyr Au Mont d'Or": '69I10',
+            'CMP - CATTP - Pôle I14, 5 Avenue Edouard Payen, Ecully': '69I10',
+            "CMP - CATTP - Pôle I14, rue Louis Foucre, L'Arbresle": '69I10',
+            "CMP - CATTP - Pôle I14, Mairie, Le Bois D'Oingt": '69I10',
+            'CMP - CATTP - Pôle I14, 46 rue Gaston Salet, Tarare': '69I10',
+            'CMP - CATTP - Pôle I14, 41 rue Etienne Dolet, Tarare': '69I10',
+        },
+    },
+    "vinatier-communes": {
+        "name": "recherche « Où consulter » du CH Le Vinatier",
+        "title": "CH Le Vinatier",
+        # The page shows no date: the latest edit of a structure of its JSON
+        # ("tstamp", 20/10/2026).
+        "edition": "octobre 2026",
+        "url": "https://www.ch-le-vinatier.fr/offre-de-soins/ou-consulter-162.html",
+        "link": "https://www.ch-le-vinatier.fr/offre-de-soins/ou-consulter-162.html",
+        "at": "commune n° {} de la recherche",
+        "sha256": "70af5ab7e685d073d52e0f79930ab1e4c19f6c84372ec957a57e222f886a31b2",
+        "file": commune_tool_file("vinatier"),
+        "depts": ["69"],
+        # Saint-Jean-de-Dieu, Saint-Cyr and others share the Rhône.
+        "partial": True,
+        # The tool writes "2ième" for the map's "2e".
+        "renames": {f"Lyon {n}ième": f"Lyon {n}e" for n in (2, 3, 4, 5, 6, 8)},
+        # Sector of each CMP: the ANAP structures of the sector, else the sector
+        # of its communes. The sector codes of the JSON are not the map's (69G37
+        # for Bron and Décines, 69G31 and 69G36 for Lyon 3/6/8, 69I01 for Maryse
+        # Bastié). None for the CMPs of several adult sectors: Perrache (69G01,
+        # 69G02), Quadrille and Villette (69G03 to 69G05), Rillieux (69G06,
+        # 69G07).
+        "cmps": {
+            "CADEO Perrache": None,
+            "CADEO Pôle Centre Rive Gauche": None,
+            "CADEO Rillieux-La-Pape": None,
+            "CADEO Vaulx-en-Velin": "69G12",
+            "CMP - Adulte - Perrache": None,
+            "CMP - Adultes - Le Quadrille": None,
+            "CMP - Adultes - Persoz": "69G08",
+            "CMP - Adultes - Rillieux-La-Pape": None,
+            "CMP - Adultes - Vaulx-en-Velin": "69G12",
+            "CMP - Adultes - Villette": None,
+            "CMP/CADEO Bron": "69G09",
+            "CMP/CADEO Décines": "69G10",
+            "CMP/CADEO Villeurbanne": "69G08",
+            # "CMP Enfant Prost" of Neuville; the tool also lists Genas and Jons
+            # (69I05) for it.
+            "Antenne de pédopsychiatrie - Neuville": "69I02",
+            "CMP - Enfants et Adolescents - Caluire": "69I02",
+            "CMP - Enfants et Adolescents - Chassieu": "69I05",
+            "CMP - Enfants et Adolescents - Croix Rousse": "69I01",
+            "CMP - Enfants et Adolescents - Les Verchères": "69I02",
+            "CMP - Enfants et Adolescents - Maryse Bastié": "69I03",
+            "CMP - Enfants et Adolescents - Meyzieu": "69I05",
+            "CMP - Enfants et Adolescents - Monplaisir": "69I03",
+            "CMP - Enfants et Adolescents - Perrache": "69I01",
+            "CMP - Enfants et Adolescents - Rillieux-la-Pape": "69I02",
+            "CMP - Enfants et Adolescents - Vaulx-en-Velin": "69I05",
+            "ITTAC – CMP Enfants de Villeurbanne": "69I04",
+            "Périnatalité - Petite Enfance - Seconde Enfance - Adolescents - Moyen et Grands Autistes - Villeurbanne": "69I04",
+        },
+    },
 }
 
 
