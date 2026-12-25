@@ -496,6 +496,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-al-*": commune_checks.py (Nord, data/commune-checks.csv, EPSM-AL CMP leaflets for 59I04, 59I06, 59I07, 59G11).
 - "dac17-*", "dac79-*", "dac86-*", "dac87-*": commune_checks.py (Charente-Maritime, Deux-Sèvres, Vienne, Haute-Vienne, data/commune-checks.csv, DAC/PTA directory CMP pages, code from the communes).
 - "dac64-cmp-*", "dac64-cmpea-garlin", "dac64-cmpea-orthez", "dac64-cmpea-oloron", "dac64-cmpea-mauleon", "dac64-cmpea-arudy", "dac64-cmpea-saint-palais", "dac64-cmpea-nay", "dac33-cmp-creon", "dac33-cmp-villenave-dornon", "dac17-cmp-enfants-marennes": commune_checks.py (Pyrénées-Atlantiques, Gironde, Charente-Maritime, data/commune-checks.csv, DAC directory CMP pages, code from the communes).
+- "cglpl-chhm-2024", "ch-thuir-pea-2024", "cglpl-epsm-sarthe-2024", "ch-laborit-pedopsy-2026", "cglpl-esquirol-2022", "cglpl-ravenel-2019", "ch-ravenel-poles-2026", "ptsm82-2021", "ch-montauban-presentation": commune_checks.py (Haute-Marne adults, Pyrénées-Orientales children, Sarthe, Vienne, Haute-Vienne, Vosges, Tarn-et-Garonne, data/commune-checks.csv, whole department, hospital level).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12416,6 +12417,89 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "54e7aa01dd5f2860e5da79ddd1a3db02b1a5912f064b4dad39a8d77c1e888d32",
         "file": "dac17-cmp-enfants-marennes-2026.html",
+    },
+    "cglpl-chhm-2024": {
+        "name": "Rapport de deuxième visite du CGLPL, centre hospitalier de la Haute-Marne (Saint-Dizier et Chaumont), visite de février 2024",
+        "title": "CGLPL, CH de la Haute-Marne 2024",
+        "edition": "octobre 2024",
+        "url": "https://www.cglpl.fr/app/uploads/2024/10/Rapport-de-deuxi%C3%A8me-visite-du-centre-hospitalier-de-la-Haute-Marne-%C3%A0-Saint-Dizier-et-Chaumont-Haute-Marne.pdf",
+        "archive": "https://web.archive.org/web/20250723234505id_/https://www.cglpl.fr/app/uploads/2024/10/Rapport-de-deuxi%C3%A8me-visite-du-centre-hospitalier-de-la-Haute-Marne-%C3%A0-Saint-Dizier-et-Chaumont-Haute-Marne.pdf",
+        "pinned": "archive",
+        "sha256": "b5f12ab4115aed4a41e5aa27185e485687525ccbb6a271d95c957851e2204688",
+        "file": "cglpl-chhm-2024.pdf",
+    },
+    "ch-thuir-pea-2024": {
+        "name": "Page « Pôle enfants et adolescents » du CHS de Thuir, juin 2024",
+        "title": "CHS de Thuir, pôle enfants et adolescents",
+        "edition": "juin 2024",
+        "url": "https://www.ch-thuir.fr/poles/enfants-adolescents/",
+        "archive_pending": True,
+        "sha256": "fd45efd36e0d139a8a82c6c4cce162a52ed1654825dbfece53a7cc9763712e2d",
+        "file": "ch-thuir-pea-2024.html",
+    },
+    "cglpl-epsm-sarthe-2024": {
+        "name": "Rapport de deuxième visite du CGLPL, EPSM de la Sarthe (Allonnes), visite de décembre 2023, publié en septembre 2024",
+        "title": "CGLPL, EPSM de la Sarthe 2024",
+        "edition": "septembre 2024",
+        "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-deuxieme-visite-de-letablissement-public-de-sante-mentale-de-la-sarthe-allonnes-sarthe.pdf",
+        "archive_pending": True,
+        "sha256": "078a20a85fcd3234c134df3e6f36d2cea0ba35dd44d55dafecba53c67405931e",
+        "file": "cglpl-epsm-sarthe-2024.pdf",
+    },
+    "ch-laborit-pedopsy-2026": {
+        "name": "Page « Pédopsychiatrie » du CH Henri Laborit, octobre 2026",
+        "title": "CH Henri Laborit, pédopsychiatrie",
+        "edition": "octobre 2026",
+        "url": "https://ch-laborit.fr/services-de-soins/pedopsychiatrie/",
+        "archive_pending": True,
+        "sha256": "7591cbae07e98a87f405039d1b5ffc443a01f4e1889e53db44569cde16379850",
+        "file": "ch-laborit-pedopsy-2026.html",
+    },
+    "cglpl-esquirol-2022": {
+        "name": "Rapport de deuxième visite du CGLPL, centre hospitalier Esquirol de Limoges, visite d'octobre 2022",
+        "title": "CGLPL, CH Esquirol Limoges 2022",
+        "edition": "octobre 2022",
+        "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-deuxieme-visite-du-centre-hospitalier-esquirol-de-limoges-haute-vienne.pdf",
+        "archive_pending": True,
+        "sha256": "707601dcc398876c6a53240c3488965570b6a0718df9b2230bfe030cbb9f8497",
+        "file": "cglpl-esquirol-2022.pdf",
+    },
+    "cglpl-ravenel-2019": {
+        "name": "Rapport de visite du CGLPL, centre hospitalier Ravenel à Mirecourt, visite d'avril 2018, publié en juin 2019",
+        "title": "CGLPL, CH Ravenel 2019",
+        "edition": "juin 2019",
+        "url": "https://www.cglpl.fr/app/uploads/2019/06/Rapport-de-visite-du-centre-hospitalier-Ravenel-%C3%A0-Mirecourt-Vosges.pdf",
+        "archive_pending": True,
+        "sha256": "8c34a134571dc0339a1056659a22e0a402d855c339bd3218fd73aefb534f5cb5",
+        "file": "cglpl-ravenel-2019.pdf",
+    },
+    "ch-ravenel-poles-2026": {
+        "name": "Page « Les pôles du CHR » du CH Ravenel (Epsytera), février 2026",
+        "title": "CH Ravenel, les pôles",
+        "edition": "février 2026",
+        "url": "https://epsytera.fr/ch-ravenel/les-poles-du-chr/",
+        "archive_pending": True,
+        "sha256": "807704df803d2abadd747a21d0378a640d4da9cda5741b8ef661db902e98ef33",
+        "file": "ch-ravenel-poles-2026.html",
+    },
+    "ptsm82-2021": {
+        "name": "Diagnostic du projet territorial de santé mentale de Tarn-et-Garonne, mars 2021",
+        "title": "PTSM 82, diagnostic",
+        "edition": "mars 2021",
+        "url": "https://sante.gouv.fr/IMG/pdf/ptsm82.pdf",
+        "archive": "https://web.archive.org/web/20230119203745id_/https://sante.gouv.fr/IMG/pdf/ptsm82.pdf",
+        "pinned": "archive",
+        "sha256": "8e109ced56d52335b1a261ffa0811217366313baab1b33d50bd6222c84374ddb",
+        "file": "ptsm82-2021.pdf",
+    },
+    "ch-montauban-presentation": {
+        "name": "Page « Présentation » du CH de Montauban, décembre 2026",
+        "title": "CH de Montauban, présentation",
+        "edition": "décembre 2026",
+        "url": "https://www.ch-montauban.fr/service/nous-connaitre/page/presentation/",
+        "archive_pending": True,
+        "sha256": "011d379d8e0ab916cf9737682be479bbc95ddb9fa6142eea6c16af8c0a263482",
+        "file": "ch-montauban-presentation.html",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of

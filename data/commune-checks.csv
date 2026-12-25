@@ -920,3 +920,15 @@ dac64-cmpea-nay,0,64I02,Arros-De-Nay; Arthez-D'Asson; Asson; Baliros; Bosdarros;
 dac33-cmp-creon,0,33G10,Baurech; Bonnetan; Camarsac; Cambes; Camblanes-Et-Meynac; Carignan-De-Bordeaux; Cénac; Créon; Croignon; Cursan; Fargues-Saint-Hilaire; Latresne; Lignan-De-Bordeaux; Loupes; Madirac; Quinsac; Sadirac; Saint-Caprais-De-Bordeaux; Saint-Genès-De-Lombaud; Sallebœuf; Tresses; Blésignac; Haux; Saint-Léon; Tabanac
 dac33-cmp-villenave-dornon,0,33G14,Belin-Béliet; Lugos; Saint-Magne; Salles
 dac17-cmp-enfants-marennes,0,17I03,Bourcefranc-Le-Chapus; Le-Gua; Marennes-Hiers-Brouage; Nieulle-Sur-Seudre; Saint-Just-Luzac; Saint-Sornin
+cglpl-chhm-2024,15,52G01+52G02+52G03+52G04,"est le seul établissement psychiatrique, public comme privé, sur le département de la Haute-Marne=*"
+ch-thuir-pea-2024,0,66I01+66I02,secteur Nord et le secteur Sud qui couvrent l’ensemble du département des Pyrénées-Orientales=*
+cglpl-epsm-sarthe-2024,2,72G01+72G02+72G03+72G04+72G05+72G06+72G07,"L’EPSM est le seul établissement public de santé, autorisé en psychiatrie adulte et infanto=*"
+cglpl-epsm-sarthe-2024,2,72I01+72I02+72I03,"L’EPSM est le seul établissement public de santé, autorisé en psychiatrie adulte et infanto=*"
+ch-laborit-pedopsy-2026,0,86G01+86G02+86G03+86G04,"Il répond aux besoins des adultes, enfants, adolescents, mères-enfants et personnes âgées de tout le département=*"
+ch-laborit-pedopsy-2026,0,86I01+86I02,"Il répond aux besoins des adultes, enfants, adolescents, mères-enfants et personnes âgées de tout le département=*"
+cglpl-esquirol-2022,13,87G01+87G02+87G03+87G04+87G05,parcours de l’usager sur l’ensemble du département de la Haute-Vienne et offre toutes les spécialités adulte et enfant en santé mentale=*
+cglpl-esquirol-2022,13,87I01+87I02,parcours de l’usager sur l’ensemble du département de la Haute-Vienne et offre toutes les spécialités adulte et enfant en santé mentale=*
+cglpl-ravenel-2019,13,88G01+88G02+88G03+88G04+88G05,couvrent les quatre secteurs de psychiatrie du département des Vosges=*
+ch-ravenel-poles-2026,0,88I01+88I02,Le Pôle de Psychiatrie de l’Enfant et de l’Adolescent des Vosges est un pôle à vocation départementale=*
+ptsm82-2021,28,82I01,"La psychiatrie infanto-juvénile est organisée en 1 secteur, sous la responsabilité du CH de Montauban=*"
+ch-montauban-presentation,0,82G01+82G02+82G03,Des structures ambulatoires extrahospitalières en psychiatrie adulte et pédopsychiatrie complètent cette offre de soins sur l’ensemble du département=*
