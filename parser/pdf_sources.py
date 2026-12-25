@@ -498,6 +498,7 @@ being reviewed. Each one is parsed by its own module:
 - "dac64-cmp-*", "dac64-cmpea-garlin", "dac64-cmpea-orthez", "dac64-cmpea-oloron", "dac64-cmpea-mauleon", "dac64-cmpea-arudy", "dac64-cmpea-saint-palais", "dac64-cmpea-nay", "dac33-cmp-creon", "dac33-cmp-villenave-dornon", "dac17-cmp-enfants-marennes": commune_checks.py (Pyrénées-Atlantiques, Gironde, Charente-Maritime, data/commune-checks.csv, DAC directory CMP pages, code from the communes).
 - "cglpl-chhm-2024", "ch-thuir-pea-2024", "cglpl-epsm-sarthe-2024", "ch-laborit-pedopsy-2026", "cglpl-esquirol-2022", "cglpl-ravenel-2019", "ch-ravenel-poles-2026", "ptsm82-2021", "ch-montauban-presentation": commune_checks.py (Haute-Marne adults, Pyrénées-Orientales children, Sarthe, Vienne, Haute-Vienne, Vosges, Tarn-et-Garonne, data/commune-checks.csv, whole department, hospital level).
 - "vaucluse-livret-sism-2024", "chs-savoie-presentation-2026", "cglpl-cpa-ain-2019", "cglpl-epsm-vendee-2022": commune_checks.py (Vaucluse without the canton de Pertuis, INSEE COG 2026, Savoie, Ain, Vendée children, data/commune-checks.csv, whole department, hospital level).
+- "epsm-morbihan-premier-contact", "nhn-chiffres-cles-2025", "cglpl-ch-macon-2024": commune_checks.py (Morbihan adults and children by CMP, Eure children, Saône-et-Loire children; data/commune-checks.csv, hospital level except the Morbihan adult CMPs of one sector).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12537,6 +12538,34 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "4d07ef2406bfcd565dbe337a0d86a60a71c82242568d017f00bc055244b57b43",
         "file": "cglpl-epsm-vendee-2022.pdf",
+    },
+    "epsm-morbihan-premier-contact": {
+        "name": "Page « Premier contact avec un CMP / CPEA » de l'EPSM Morbihan (communes de chaque CMP et CPEA), consultée en décembre 2026",
+        "title": "EPSM Morbihan, premier contact avec un CMP / CPEA",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.epsm-morbihan.fr/premier-contact-avec-un-cmp-cpea",
+        "archive_pending": True,
+        "sha256": "112cc6fd6e138511c87c5fc00aed2d7ac3e02cd6c90e872a0042329da9e1a5ee",
+        "file": "epsm-morbihan-premier-contact-2026.html",
+    },
+    "nhn-chiffres-cles-2025": {
+        "name": "Plaquette « Chiffres clés 2025 » du Nouvel Hôpital de Navarre, mise à jour en juin 2026",
+        "title": "Nouvel Hôpital de Navarre, chiffres clés 2025",
+        "edition": "juin 2026",
+        "url": "https://www.nh-navarre.fr/wp-content/uploads/2026/09/Plaquette-Chiffres-cles-2025-NHN-.pdf",
+        "archive_pending": True,
+        "sha256": "54aa4dde92183f4b18d85b86b36e4faf4965ad358e68d265518ef56124032631",
+        "file": "nhn-chiffres-cles-2025.pdf",
+    },
+    "cglpl-ch-macon-2024": {
+        "name": "Rapport de visite du pôle de psychiatrie du centre hospitalier de Mâcon (hôpital des Chanaux) par le CGLPL, visite de novembre 2024",
+        "title": "CGLPL, visite du pôle de psychiatrie du CH de Mâcon",
+        "edition": "novembre 2024",
+        "url": "https://www.cglpl.fr/app/uploads/2025/09/rapport-de-visite-de-lhopital-des-chanaux-pole-de-psychiatrie-du-centre-hospitalier-de-macon-saone-et-loire.pdf",
+        "archive": "https://web.archive.org/web/20250930183005id_/https://www.cglpl.fr/app/uploads/2025/09/rapport-de-visite-de-lhopital-des-chanaux-pole-de-psychiatrie-du-centre-hospitalier-de-macon-saone-et-loire.pdf",
+        "pinned": "archive",
+        "sha256": "717dfbabfce2f8847ba75cdf930f734da93a3a612c7aab201425d1cba77e6eb5",
+        "file": "cglpl-ch-macon-2024.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
