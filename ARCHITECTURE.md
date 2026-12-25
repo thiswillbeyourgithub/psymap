@@ -102,7 +102,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/identity.py` | Copies of one structure printed several times (the CPOA in every guide), shown once |
 | `parser/communes.py` | Matching with the official communes (`data/geo-api-communes.json`), house number ranges |
 | `parser/issues.py` | Inconsistencies between sources, shown with the results |
-| `parser/commune_checks.py` | Cross-check of the ANAP communes against official documents (HdF arrêté, hand-transcribed lists of `data/commune-checks.csv`, commune search tools of hospitals in `COMMUNE_TOOLS`, such as the GCS Psychiatrie Publique 33 for the Gironde): `chk` confirmations, `mismatch` issues |
+| `parser/commune_checks.py` | Cross-check of the ANAP communes against official documents (HdF arrêté, hand-transcribed lists of `data/commune-checks.csv`, commune search tools of hospitals in `COMMUNE_TOOLS`, such as the GCS Psychiatrie Publique 33 for the Gironde): `chk` confirmations (a 4th element `"h"` when a `34G01+34G02` row only gives the hospital, never counted as a sector confirmation), `mismatch` issues |
 | `parser/coverage.py` | Reliability tier of each department (`ok`, `fragile`, `unchecked`, `absent`) |
 | `parser/datafile.py` | Reading, writing and merging `web/data.jsonl` and `web/france.jsonl` |
 | `parser/llm_pages.py` | Markdown pages for AI assistants (`llms.txt`, `md/`) |

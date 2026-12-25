@@ -376,14 +376,21 @@ function partSources(c, p) {
 
 /**
  * Links to the official documents confirming the sectors of an ANAP commune
- * (`chk`, parser/commune_checks.py), for the ages shown.
- * @example checkSources({chk: [["a", "hdf-arrete", 25], ["c", "hdf-arrete", 61]]})
- *   // two links: "Secteur adulte confirmé par : arrêté ..., page 25 du PDF", "Secteur enfant confirmé par : ..."
+ * (`chk`, parser/commune_checks.py), for the ages shown. A fourth item "h"
+ * (llm_pages.HOSPITAL_CHECK): the document lists the communes of a hospital,
+ * so only the hospital of the sector is confirmed; shown after the sector
+ * confirmations.
+ * @example checkSources({chk: [["a", "hdf-arrete", 25], ["c", "hdf-arrete", 61], ["a", "dac34", 37, "h"]]})
+ *   // three links: "Secteur adulte confirmé par : arrêté ..., page 25 du PDF", "Secteur enfant confirmé par : ...",
+ *   // "Établissement du secteur adulte confirmé par : DAC 34 ..."
  */
 function checkSources(c) {
-  return (c.chk ?? [])
-    .filter(([kind]) => showKind(kind))
-    .map(([kind, key, page]) => srcLink(key, page, `Secteur ${kind === "a" ? "adulte" : "enfant"} confirmé par`))
+  const shown = (c.chk ?? []).filter(([kind]) => showKind(kind));
+  return [...shown.filter((x) => x[3] !== "h"), ...shown.filter((x) => x[3] === "h")]
+    .map(([kind, key, page, tier]) => {
+      const what = `${kind === "a" ? "adulte" : "enfant"} confirmé par`;
+      return srcLink(key, page, tier === "h" ? `Établissement du secteur ${what}` : `Secteur ${what}`);
+    })
     .join("");
 }
 

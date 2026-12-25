@@ -55,7 +55,7 @@ from __future__ import annotations
 import datetime as dt
 import re
 
-from llm_pages import source_name
+from llm_pages import is_sector_check, source_name
 
 # A primary source older than this (in years, from its edition to the
 # build) may describe a sector map that changed since then.
@@ -225,10 +225,14 @@ def dept_coverage(
         # The documents confirming the communes of the map (commune_checks),
         # and the street tables (Lille, Dijon...): a document giving the
         # sectors of each street, i.e. confirming its commune once every
-        # street has both sectors.
+        # street has both sectors. A document listing the communes of a
+        # hospital (commune_checks.HOSPITAL_SEP) confirms none: cited, and
+        # counted apart.
         street_src = {e["g"] for e in covered if e["streets"] and e.get("g", "anap") != "anap"}
-        chk_src = {k for e in covered for _, k, _ in e.get("chk", [])} | street_src
-        src = sorted(commune_src | sector_src | chk_src)
+        chk_src = {x[1] for e in covered for x in e.get("chk", []) if is_sector_check(x)} | street_src
+        hospital_level = [e for e in covered if not all(map(is_sector_check, e.get("chk", [])))]
+        hospital_src = {x[1] for e in hospital_level for x in e["chk"] if not is_sector_check(x)}
+        src = sorted(commune_src | sector_src | chk_src | hospital_src)
         with_cmp = sum(1 for s in secs if has_cmp(s))
         complete = sum(
             1
@@ -244,7 +248,7 @@ def dept_coverage(
             confirmed = sum(
                 1
                 for e in covered
-                if len({k for k, *_ in e.get("chk", [])}) == 2
+                if len({x[0] for x in e.get("chk", []) if is_sector_check(x)}) == 2
                 or (
                     e.get("g") in street_src
                     and (pairs := street_pairs.get(rank[id(e)]))
@@ -256,6 +260,8 @@ def dept_coverage(
                 if chk_src
                 else "non recoupés"
             )
+            if hospital_level:
+                checked += f", établissement confirmé (sans le secteur) pour {len(hospital_level)} communes avec : {names_text(guides, sorted(hospital_src))}"
             recent = not [k for k in [*docs, *chk_src] if (y := edition_year(guides[k])) and y < today.year - OLD_YEARS]
             if docs == ["finess"]:
                 tier = "probable"

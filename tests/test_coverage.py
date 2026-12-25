@@ -116,6 +116,10 @@ def test_checked_communes() -> None:
     half = nord(both[:1])
     assert half["tier"] == "fragile" and "recoupés pour 1 communes sur 2 (adulte et enfant) avec : arrêté ARS" in half["why"]
     assert nord(both, edition="2014")["tier"] == "fragile"
+    # A hospital-level check (commune_checks.HOSPITAL_SEP) confirms no sector.
+    hospital = nord([both[0], ["c", "hdf-arrete", 9, "h"]])
+    assert hospital["tier"] == "fragile" and "recoupés pour 1 communes sur 2" in hospital["why"]
+    assert "établissement confirmé (sans le secteur) pour 1 communes avec : arrêté ARS" in hospital["why"]
 
 
 

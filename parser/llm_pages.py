@@ -59,6 +59,34 @@ AGE_LABELS: dict[str, str] = {"a": "adultes", "c": "enfants et adolescents", "y"
 # "Secteur adulte confirmé par ..." (commune_checks.py and the app's
 # checkSources say the same).
 KIND_LABELS: dict[str, str] = {"a": "adulte", "c": "enfant"}
+# Fourth item of a "chk" entry, ["a", key, page, "h"], when the document lists
+# the communes of a hospital, not of a sector (commune_checks.py): the
+# commune's sector is one of the hospital's, never a sector confirmation
+# (coverage.py counts it apart, the app says "Établissement du secteur
+# adulte confirmé par ...").
+HOSPITAL_CHECK = "h"
+
+
+def is_sector_check(entry: list) -> bool:
+    """
+    Whether a "chk" entry confirms the sector itself, not only the
+    hospital it belongs to (HOSPITAL_CHECK).
+
+    >>> is_sector_check(["a", "hdf-arrete", 25]), is_sector_check(["a", "dac34-fiches-sdre-2025", 37, "h"])
+    (True, False)
+    """
+    return HOSPITAL_CHECK not in entry[3:]
+
+
+def check_label(entry: list) -> str:
+    """
+    What a "chk" entry confirms, before the source's name.
+
+    >>> check_label(["a", "hdf-arrete", 25]), check_label(["c", "k", 3, "h"])
+    ('secteur adulte confirmé par', 'établissement du secteur enfant confirmé par')
+    """
+    what = f"secteur {KIND_LABELS[entry[0]]} confirmé par"
+    return what if is_sector_check(entry) else f"établissement du {what}"
 
 
 def esc_cell(text: str) -> str:
@@ -451,7 +479,8 @@ def render_commune(c: dict, streets: list[list], data: dict) -> str:
                 lines.append(f"  {source_link(data, src_key(c), p['page'])}")
         # An official document confirming the map's sectors (commune_checks.py).
         if c.get("chk"):
-            links = [source_link(data, key, page, f"secteur {KIND_LABELS[kind]} confirmé par") for kind, key, page in c["chk"]]
+            # The sector confirmations first, then those of the hospital only.
+            links = [source_link(data, x[1], x[2], check_label(x)) for x in sorted(c["chk"], key=lambda x: not is_sector_check(x))]
             lines.append(f"- Recoupement : {' ; '.join(links)}")
         lines.append("")
     if streets:

@@ -68,6 +68,29 @@ def test_whole_department() -> None:
     assert [i["insee"] for i in issues] == [["15120"]]
 
 
+def test_hospital_rows() -> None:
+    """A "34G01+34G02" row lists the communes of a hospital: a commune of
+    one of its sectors gets an "h" check, one of another sector a mismatch
+    saying so, one split between a sector of it and another neither; its
+    sectors must share a department and a kind."""
+    entries = [
+        {"insee": "34172", "name": "Montpellier", "d": "34", "alias": []},
+        {"insee": "34301", "name": "Sète", "d": "34", "alias": []},
+        {"insee": "34157", "name": "Mèze", "d": "34", "alias": []},
+    ]
+    doc = transcribed_docs([CheckRow("k", 37, "34G01+34G02", ["Montpellier", "Sète", "Mèze"])], entries)
+    assert doc["k"]["34301"] == {"a": [("34G01+34G02", 37)]}
+    with pytest.raises(ValueError):
+        transcribed_docs([CheckRow("k", 37, "34G01+34I01", ["Sète"])], entries)
+    part = lambda a: {"label": "X", "part": "", "a": a, "c": "", "page": "x"}  # noqa: E731
+    sectors = [["34G02"], ["34G08"], ["34G02", "34G08"]]
+    anap = [{**e, "g": "anap", "parts": [part(a) for a in s]} for e, s in zip(entries, sectors, strict=True)]
+    issues = cross_check(entries=anap, key="k", doc=doc["k"], guides={"k": {"name": "fiches"}, "anap": {}}, partial=True)
+    assert anap[0]["chk"] == [["a", "k", 37, "h"]] and "chk" not in anap[1] and "chk" not in anap[2]
+    assert [i["insee"] for i in issues] == [["34301"]]
+    assert "un des secteurs de l'établissement (34G01, 34G02)" in issues[0]["text"]
+
+
 def test_spell_names() -> None:
     names = [f"C{i}" for i in range(SHOWN + 2)]
     assert spell_names(names[:1]) == "C0"

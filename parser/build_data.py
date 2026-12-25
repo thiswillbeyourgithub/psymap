@@ -219,7 +219,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.460.0"
+__version__ = "0.461.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1860,7 +1860,7 @@ def build() -> None:
     france_guides |= {key for i in france_issues for key, *_ in i["src"]}
     # And the documents confirming communes of the map (commune_checks.py).
     for e in cited:
-        for _, key, _ in e.get("chk", []):
+        for _, key, *_ in e.get("chk", []):
             (local_guides if e["d"] in local else france_guides).add(key)
     files = {
         OUT_FILE: {

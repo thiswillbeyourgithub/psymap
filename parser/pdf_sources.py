@@ -466,6 +466,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-rouvray-secteurs-communes-2019", "dac24-cmp-enfants-velines": commune_checks.py (Seine-Maritime, Dordogne, data/commune-checks.csv).
 - "chgr-flyer-cmp-vitre-2024", "repsy-repertoire-isere-2020", "marseille-orienter-cmp-2017", "cglpl-edouard-toulouse-2018": commune_checks.py (Ille-et-Vilaine, Isère, Bouches-du-Rhône, data/commune-checks.csv).
 - "lorquin-presentation-structures": commune_checks.py (Moselle, data/commune-checks.csv).
+- "dac34-fiches-sdre-2025": commune_checks.py (Hérault, data/commune-checks.csv, hospital level).
 - "cpa01-secteur-*": commune_checks.py (Ain, data/commune-checks.csv).
 - Plaquettes CMP adultes et enfants du CH Henri Guérin (Pierrefeu-du-Var), 2018 à 2023 : 83G06, 83G07, 83G08, 83I03.
 - Plaquette CMP de Dinan, Fondation Saint-Jean-de-Dieu, mars 2026 : 22G06.
@@ -1576,6 +1577,18 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "99caa21b0b129004ffba532acf5566755d16a07ee66018606b32e606a85bfdc8",
         "file": "dtsm34-annexes-2021.pdf",
+    },
+    # Hérault. Pages 37 and 38 list the communes of the CHU de Montpellier
+    # (34G01-G07) and of the CH de Béziers (34G09-G14) without their sector:
+    # hospital-level checks (commune_checks.py).
+    "dac34-fiches-sdre-2025": {
+        "name": "« Soins psychiatriques sans consentement, fiches pratiques », DAC 34 / CODES 34 pour l'ARS Hérault, décembre 2025",
+        "title": "DAC 34, fiches SDRE (CHU Montpellier et CH Béziers)",
+        "edition": "décembre 2025",
+        "url": "https://www.dac34.com/sites/dac34/files/ressources/fiches-sdre-vdef.pdf",
+        "archive_pending": True,
+        "sha256": "5e496eae216aa3a0a36e86bbab86423b9fff85de6678077979e86fbba5b19df8",
+        "file": "dac34-fiches-sdre-2025.pdf",
     },
     "cglpl-sete-2021": {
         "name": "« Rapport de visite du pôle de santé mentale des hôpitaux du Bassin de Thau (Sète) », CGLPL, mars 2021",

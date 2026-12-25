@@ -31,7 +31,12 @@ A row of data/commune-checks.csv lists the communes as printed ("St Avé"),
 label is the one on the page). A document giving a sector to its whole
 department lists no commune: the row's communes are the single item
 "<phrase of the page>=*" ("sur tout le département du Cantal=*" for
-15I01), standing for every commune of the code's department.
+15I01), standing for every commune of the code's department. A document
+listing the communes of a hospital, not of its sectors, gives them all in
+the code: "34G01+34G02+...+34G07" (HOSPITAL_SEP). A commune whose map
+sector is one of them gets a weaker check, ``["a", key, page, "h"]``
+(llm_pages.HOSPITAL_CHECK), never counted as a confirmation; one whose map
+sector is none of them is a mismatch.
 
 The reference of a commune (the "map" above) is the ANAP map or the Psycom
 guide of its department ("78" for Ablis), whatever its parts cite. A commune
@@ -54,7 +59,7 @@ from loguru import logger
 from communes import normalize_name
 from departments import sector_dept
 from issues import base_codes, make_issue, mismatch_text, quoted
-from llm_pages import KIND_LABELS, source_name
+from llm_pages import HOSPITAL_CHECK, KIND_LABELS, is_sector_check, source_name
 from paths import COMMUNE_CHECKS_FILE, commune_tool_file
 from street_tables import write_table
 # How many commune names a grouped issue spells out before "et N autres".
@@ -62,6 +67,9 @@ SHOWN = 5
 # The commune of a data/commune-checks.csv item "<phrase>=*": every commune
 # of the code's department.
 WHOLE_DEPT = "*"
+# Separator of the sectors of a data/commune-checks.csv row listing the
+# communes of a hospital, not of one of its sectors: "34G01+34G02+34G03".
+HOSPITAL_SEP = "+"
 
 # The commune search tools of hospitals, each downloaded by its fetch script
 # into a table of the answers (columns id, commune, age, cmp: the tool's
@@ -1710,7 +1718,8 @@ class CheckRow:
     page : int
         Physical page of the PDF (1-based), 0 for a web page.
     code : str
-        Sector code as the document gives it, e.g. "56G04".
+        Sector code as the document gives it, e.g. "56G04", or the sectors
+        of a hospital joined by HOSPITAL_SEP, "34G09+34G10".
     communes : list[str]
         Names as printed, e.g. ["Elven", "Saint-Avé"]. A name the
         department no longer has (a former commune, a misprint) is followed
@@ -1751,6 +1760,8 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
     {'k': {'56206': {'a': [('56G04', 3)]}, '56053': {'a': [('56G04', 3)], 'c': [('56I02', 4)]}}}
     >>> transcribed_docs([CheckRow("k", 0, "56I01", ["tout le Morbihan=*"])], entries)
     {'k': {'56206': {'c': [('56I01', 0)]}, '56053': {'c': [('56I01', 0)]}}}
+    >>> transcribed_docs([CheckRow("k", 5, "56G01+56G02", ["Elven"])], entries)
+    {'k': {'56053': {'a': [('56G01+56G02', 5)]}}}
 
     Parameters
     ----------
@@ -1767,8 +1778,9 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
     Raises
     ------
     ValueError
-        A name matching no commune, or several, of the department, or a
-        whole department item next to other names.
+        A name matching no commune, or several, of the department, a whole
+        department item next to other names, or hospital sectors of
+        different departments or kinds.
     """
     find = commune_finder(entries)
     by_dept: dict[str, list[str]] = {}
@@ -1778,6 +1790,8 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
     for r in rows:
         kind = "a" if r.code[-3] == "G" else "c"
         d = sector_dept(r.code)
+        if len({(sector_dept(c), c[-3]) for c in r.code.split(HOSPITAL_SEP)}) > 1:
+            raise ValueError(f"{r.source} p.{r.page} {r.code}: sectors of different departments or kinds")
         targets = [name.rpartition("=")[2] for name in r.communes]
         if WHOLE_DEPT in targets and len(targets) > 1:
             raise ValueError(f"{r.source} p.{r.page} {r.code}: '=*' must be the only item of its row")
@@ -2028,6 +2042,15 @@ def cross_check(
     >>> [e.get("chk") for e in entries]
     [[['a', 'hdf-arrete', 3]], [['a', 'hdf-arrete', 3]], [['a', 'hdf-arrete', 3], ['c', 'hdf-arrete', 9]]]
 
+    A hospital-level row (HOSPITAL_SEP) checks the commune weakly when the
+    map's sector is one of the hospital's, and disagrees when it is none:
+
+    >>> hosp = {"62001": {"a": [("62G01+62G03", 4)]}, "62003": {"a": [("62G01+62G03", 4)]}}
+    >>> [i["text"][:113] for i in cross_check(entries=entries[::2], key="hdf-arrete", doc=hosp, guides=guides)]
+    ["Pour Arras, les sources ne donnent pas le même secteur adulte : un des secteurs de l'établissement (62G01, 62G03)"]
+    >>> entries[0]["chk"]
+    [['a', 'hdf-arrete', 3], ['a', 'hdf-arrete', 4, 'h']]
+
     An overseas department has a three-digit code:
 
     >>> reunion = [{"insee": "97411", "name": "Saint-Denis", "d": "974", "g": "anap", "parts": [part("99G01", "99I01")]}]
@@ -2043,7 +2066,9 @@ def cross_check(
     key : str
         Key of the document in `guides`, e.g. "hdf-arrete".
     doc : dict[str, dict[str, list[tuple[str, int]]]]
-        INSEE -> kind -> [(sector code, page)], e.g. arrete_doc.
+        INSEE -> kind -> [(sector code, page)], e.g. arrete_doc; a code of
+        several sectors joined by HOSPITAL_SEP is a hospital-level row,
+        used when the kind has no sector-level one.
     guides : dict[str, dict]
         Sources of the data file, for the names in the texts.
     partial : bool
@@ -2059,7 +2084,7 @@ def cross_check(
     # By the entries, not the INSEE prefix: "97411" is of the "974".
     depts = {e["d"] for e in entries if e["insee"] in doc}
     groups: dict[tuple, list[tuple[dict, int]]] = {}
-    checked = confirmed = 0
+    checked = confirmed = hospital_level = 0
     for e in entries:
         if e["d"] not in depts or reference(e) is None:
             continue
@@ -2073,19 +2098,30 @@ def cross_check(
         for kind in KIND_LABELS:
             if not rows.get(kind):
                 continue
-            doc_codes = base_codes([code for code, _ in rows[kind]])
+            # The sector-level rows, else those of the hospital (one of its
+            # sectors only is known): a map sector among them is a weaker
+            # check, a commune split with another hospital's sector (an
+            # overlap) neither.
+            used = [(c, pg) for c, pg in rows[kind] if HOSPITAL_SEP not in c] or rows[kind]
+            hospital = HOSPITAL_SEP in used[0][0]
+            doc_codes = base_codes([c for code, _ in used for c in code.split(HOSPITAL_SEP)])
             map_codes = {p[kind] for p in e["parts"] if p[kind]}
-            page = rows[kind][0][1]
-            if map_codes == doc_codes:
-                chk.append([kind, key, page])
-            elif not (map_codes <= doc_codes or doc_codes <= map_codes):
-                groups.setdefault((e["d"], kind, tuple(sorted(doc_codes)), tuple(sorted(map_codes))), []).append((e, page))
+            page = used[0][1]
+            if hospital:
+                agree, disagree = bool(map_codes) and map_codes <= doc_codes, bool(map_codes) and not map_codes & doc_codes
+            else:
+                agree, disagree = map_codes == doc_codes, not (map_codes <= doc_codes or doc_codes <= map_codes)
+            if agree:
+                chk.append([kind, key, page, HOSPITAL_CHECK] if hospital else [kind, key, page])
+            elif disagree:
+                groups.setdefault((e["d"], kind, tuple(sorted(doc_codes)), tuple(sorted(map_codes)), hospital), []).append((e, page))
         if chk:
             e.setdefault("chk", []).extend(chk)
-            confirmed += len(chk) == sum(1 for kind in KIND_LABELS if rows.get(kind))
-    logger.info(f"{key}: {confirmed} of {checked} communes confirmed, {len(groups)} disagreements")
+            confirmed += sum(map(is_sector_check, chk)) == sum(1 for kind in KIND_LABELS if rows.get(kind))
+            hospital_level += not all(map(is_sector_check, chk))
+    logger.info(f"{key}: {confirmed} of {checked} communes confirmed, {hospital_level} at hospital level, {len(groups)} disagreements")
     out = []
-    for (d, kind, doc_codes, map_codes), found in groups.items():
+    for (d, kind, doc_codes, map_codes, hospital), found in groups.items():
         who = spell_names([e["name"] for e, _ in found])
         first, page = found[0]
         ref = reference(first)
@@ -2102,7 +2138,13 @@ def cross_check(
                 insee=[e["insee"] for e, _ in found],
                 codes=sorted({*doc_codes, *map_codes}),
                 text=mismatch_text(
-                    who=who, label=KIND_LABELS[kind], mine=set(doc_codes), source=guides[key], theirs=set(map_codes), theirs_name=ref_name
+                    who=who,
+                    label=KIND_LABELS[kind],
+                    mine=set(doc_codes),
+                    source=guides[key],
+                    theirs=set(map_codes),
+                    theirs_name=ref_name,
+                    hospital=hospital,
                 ),
                 src=[[key, page, f"Secteur {KIND_LABELS[kind]}"], ref_src],
             )
