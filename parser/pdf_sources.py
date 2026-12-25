@@ -461,6 +461,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-morbihan-cmps-*", "epsm-quimper-unite-la-ramende-2025": commune_checks.py (Morbihan, Finistère, data/commune-checks.csv).
 - "cesame-*": commune_checks.py (Maine-et-Loire, data/commune-checks.csv).
 - "dtsm34-annexes-2021", "cglpl-sete-2021", "chu-montpellier-cattp-lunel-2025", "guide-sante-mentale-nantes-metropole-2026", "chu-nantes-pedopsychiatrie-1", "chu-nantes-pedopsychiatrie-2", "epsm-morbihan-cpea-locmine-2021": commune_checks.py (Hérault, Loire-Atlantique, Morbihan, data/commune-checks.csv).
+- "ch-rouvray-secteurs-communes-2019", "dac24-cmp-enfants-velines": commune_checks.py (Seine-Maritime, Dordogne, data/commune-checks.csv).
 - "cpa01-secteur-*": commune_checks.py (Ain, data/commune-checks.csv).
 - Plaquettes CMP adultes et enfants du CH Henri Guérin (Pierrefeu-du-Var), 2018 à 2023 : 83G06, 83G07, 83G08, 83I03.
 - Plaquette CMP de Dinan, Fondation Saint-Jean-de-Dieu, mars 2026 : 22G06.
@@ -7668,6 +7669,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "rouvray-cmp-maromme-2024.html",
         "keep_finess": True,
     },
+    "ch-rouvray-secteurs-communes-2019": {
+        "name": "« Communes de compétence du CH du Rouvray, des différents secteurs Adultes et Enfants », CH du Rouvray, juin 2019",
+        "title": "CH du Rouvray, communes des secteurs",
+        "edition": "juin 2019",
+        "url": "https://www.ch-lerouvray.fr/sites/default/files/files/pages/2019-06/SECTEURS_communes%20(2).pdf",
+        "archive_pending": True,
+        "sha256": "9f6afb999c656e538ad013140d98ce1830c5ba9d37a1196c979c9c08571445f0",
+        "file": "ch-rouvray-secteurs-communes-2019.pdf",
+    },
     "rouvray-cmp-elbeuf-enfants": {
         "name": "Page « CMP et CATTP d'Elbeuf (enfants et adolescents) », CH du Rouvray, décembre 2025",
         "title": "CH du Rouvray, CMP et CATTP d'Elbeuf (enfants et adolescents)",
@@ -8242,6 +8252,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "56acdc833f9dd7c01cf70349a1da482b61b074ecc2c1352d4abbbcbd3542dcd7",
         "file": "dac24-cmp-mussidan-2026.html",
         "keep_finess": True,
+    },
+    "dac24-cmp-enfants-velines": {
+        "name": "Fiche « CMP enfant/adolescent Vélines » de l'annuaire du DAC 24, décembre 2026",
+        "title": "Annuaire DAC 24, CMP enfants de Vélines",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-24.fr/node/19652",
+        "archive_pending": True,
+        "sha256": "801b8cfc5f2c9095a4dbec461a26799db70a51748c3e557e4dfbd176de89d8d0",
+        "file": "dac24-cmp-enfants-velines-2026.html",
     },
     "dac24-cmp-adultes-saint-astier": {
         "name": "Fiche « CMP adultes de Saint-Astier » de l'annuaire du DAC 24, décembre 2026",

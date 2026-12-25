@@ -486,3 +486,44 @@ chu-nantes-pedopsychiatrie-1,0,44I01,Nantes; Sainte-Luce=Sainte-Luce-sur-Loire; 
 chu-nantes-pedopsychiatrie-2,0,44I02,Saint-Herblain; Couëron; Savenay; La Chapelle-Launay; Pontchâteau; Plessé
 epsm-morbihan-cpea-locmine-2021,2,56I02,Locminé; Bignan; Billio; Brandivy; Buléon; Camors; Colpo; Évellys; Guéhenno; La Chapelle-Neuve; Moréac; Moustoir-Ac; Plaudren; Plumelec; Plumelin; Plumergat; Pluvigner; Saint-Allouestre; Saint-Jean-Brévelay
 chu-brest-psychiatrie-adulte,0,29G03,Brest; Brélès; Guissény; Lampaul-Ploudalmézeau; Landunvez; Landéda; Lanilidut=Lanildut; Lannilis; Ploudalmézeau; Plouguerneau; Plouguin; Plourin; Porspoder; Saint-Pabu; Tréglonou; Tréourgat=Tréouergat
+ch-rouvray-secteurs-communes-2019,2,76G01,CAUDEBEC LES ELBEUF; CLEON; ELBEUF
+ch-rouvray-secteurs-communes-2019,3,76G01,FRENEUSE
+ch-rouvray-secteurs-communes-2019,4,76G01,LA LONDE
+ch-rouvray-secteurs-communes-2019,5,76G01,OISSEL=Oissel-sur-Seine; ORIVAL
+ch-rouvray-secteurs-communes-2019,6,76G01,SAINT AUBIN LES ELBEUF
+ch-rouvray-secteurs-communes-2019,7,76G01,SAINT PIERRE LES ELBEUF; SOTTEVILLE SOUS LE VAL; TOURVILLE LA RIVIERE
+ch-rouvray-secteurs-communes-2019,1,76G02,AMFREVILLE LA MI VOIE; BELBEUF; BONSECOURS; BOOS
+ch-rouvray-secteurs-communes-2019,3,76G02,FRANQUEVILLE SAINT PIERRE; FRESNE LE PLAN; GOUY; GRAND COURONNE
+ch-rouvray-secteurs-communes-2019,4,76G02,LA BOUILLE; LA NEUVILLE CHANT D OISEL; LE MESNIL ESNARD; LES AUTHIEUX SUR LE PORT SAINT OUEN; LES ESSARTS=Grand-Couronne
+ch-rouvray-secteurs-communes-2019,5,76G02,MESNIL RAOUL; MONTMAIN; MOULINEAUX; PETIT COURONNE
+ch-rouvray-secteurs-communes-2019,6,76G02,QUEVREVILLE LA POTERIE; SAINT AUBIN CELLOVILLE; SAINT ETIENNE DU ROUVRAY
+ch-rouvray-secteurs-communes-2019,7,76G02,YMARE
+ch-rouvray-secteurs-communes-2019,4,76G04,LE GRAND QUEVILLY
+ch-rouvray-secteurs-communes-2019,7,76G04,SOTTEVILLE LES ROUEN
+ch-rouvray-secteurs-communes-2019,1,76G05,BOSC GUERARD SAINT ADRIEN
+ch-rouvray-secteurs-communes-2019,2,76G05,CLAVILLE MOTTEVILLE
+ch-rouvray-secteurs-communes-2019,3,76G05,FONTAINE LE BOURG
+ch-rouvray-secteurs-communes-2019,5,76G05,MONT CAUVAIRE
+ch-rouvray-secteurs-communes-2019,6,76G05,QUINCAMPOIX; Rouen; SAINT GEORGES SUR FONTAINE; SAINT GERMAIN SOUS CAILLY
+ch-rouvray-secteurs-communes-2019,2,76G08,DEVILLE LES ROUEN
+ch-rouvray-secteurs-communes-2019,3,76G08,ESLETTES
+ch-rouvray-secteurs-communes-2019,4,76G08,HOUPPEVILLE; LA VAUPALIERE; LE HOULME
+ch-rouvray-secteurs-communes-2019,5,76G08,MALAUNAY; MAROMME; MONT SAINT AIGNAN; MONTIGNY; MONTVILLE; NOTRE DAME DE BONDEVILLE
+ch-rouvray-secteurs-communes-2019,6,76G08,PISSY POVILLE; ROUMARE; SAINT JEAN DU CARDONNAY
+ch-rouvray-secteurs-communes-2019,4,76G09,LE PETIT QUEVILLY
+ch-rouvray-secteurs-communes-2019,6,76G09,Rouen
+ch-rouvray-secteurs-communes-2019,1,76I02,AMFREVILLE LA MI VOIE; ARGUEIL; AUMALE; AUZOUVILLE SUR RY; AVESNES EN BRAY; BEAUBEC LA ROSIERE; BEAUSSAULT; BEAUVOIR EN LYONS; BELBEUF; BEZANCOURT; BOIS D' ENNEBOURG; BOIS L' EVEQUE; BOISSAY; BONSECOURS; BOOS; BOSC HYONS
+ch-rouvray-secteurs-communes-2019,2,76I02,BREMONTIER MERVAL; CAUDEBEC LES ELBEUF; CLEON; COMPAINVILLE; CONTEVILLE; CRIQUIERS; CROISY SUR ANDELLE; CUY SAINT FIACRE; DAMPIERRE EN BRAY; DOUDEAUVILLE; ELBEUF; ELBEUF EN BRAY; ELBEUF SUR ANDELLE; ELLECOURT
+ch-rouvray-secteurs-communes-2019,3,76I02,ERNEMONT LA VILLETTE; FERRIERES EN BRAY; FORGES LES EAUX; FRANQUEVILLE SAINT PIERRE; FRENEUSE; FRESNE LE PLAN; FRY; GAILLEFONTAINE; GANCOURT SAINT ETIENNE; GOURNAY EN BRAY; GOUY; GRAINVILLE SUR RY; GRAND COURONNE; GRUMESNIL; HAUCOURT; HAUDRICOURT; HAUSSEZ
+ch-rouvray-secteurs-communes-2019,4,76I02,HODENG HODENGER; ILLOIS; LA BELLIERE; LA BOUILLE; LA CHAPELLE SAINT OUEN; LA FERTE SAINT SAMSON; LA FEUILLIE; LA HALLOTIERE; LA HAYE; LA LONDE; LA NEUVILLE CHANT D OISEL; LE FOSSE; LE HERON; LE MESNIL ESNARD; LE MESNIL LIEUBRAY; LE THIL RIBERPRE; LES AUTHIEUX SUR LE PORT SAINT OUEN; LES ESSARTS=Grand-Couronne; LONGMESNIL
+ch-rouvray-secteurs-communes-2019,5,76I02,MARQUES; MARTAINVILLE EPREVILLE; MAUQUENCHY; MENERVAL; MESANGUEVILLE; MESNIL MAUGER; MESNIL RAOUL; MOLAGNIES; MONTMAIN; MONTROTY; MORIENNE; MORVILLE SUR ANDELLE=Morville-le-Héron; MOULINEAUX; NEUF MARCHE; NOLLEVAL; NULLEMONT; OISSEL=Oissel-sur-Seine; ORIVAL; PETIT COURONNE
+ch-rouvray-secteurs-communes-2019,6,76I02,POMMEREUX; QUEVREVILLE LA POTERIE; REBETS; RONCHEROLLES EN BRAY; RONCHOIS; Rouen; ROUVRAY CATILLON; RY; SAINT AIGNAN SUR RY; SAINT AUBIN CELLOVILLE; SAINT AUBIN EPINAY; SAINT AUBIN LES ELBEUF; SAINT DENIS LE THIBOULT; SAINT ETIENNE DU ROUVRAY; SAINT LUCIEN
+ch-rouvray-secteurs-communes-2019,7,76I02,SAINT MICHEL D HALESCOURT; SAINT PIERRE LES ELBEUF; SAUMONT LA POTERIE; SERQUEUX; SERVAVILLE SALMONVILLE; SIGY EN BRAY; SOTTEVILLE SOUS LE VAL; TOURVILLE LA RIVIERE; VIEUX ROUEN SUR BRESLE; YMARE
+ch-rouvray-secteurs-communes-2019,1,76I03,ANCEAUMEVILLE; AUTHIEUX RATIEVILLE; BEAUMONG LE HARENG=Beaumont-le-Hareng; BELLENCOMBRE; BIERVILLE; BIHOREL; BOIS GUILBERT; BOIS GUILLAUME; BOIS HEROULT; BOSC BERENGER; BOSC BORDEL; BOSC EDELINE; BOSC GUERARD SAINT ADRIEN
+ch-rouvray-secteurs-communes-2019,2,76I03,BOSC LE HARD; BOSC MESNIL; BOSC ROGER SUR BUCHY; BOUELLES; BRACQUETUIT; BRADIANCOURT; BUCHY; BULLY; CAILLY; CATENAY; CLAVILLE MOTTEVILLE; CLERES; COTTEVRARD; CRITOT; DARNETAL; DEVILLE LES ROUEN
+ch-rouvray-secteurs-communes-2019,3,76I03,ERNEMONT SUR BUCHY; ESAINTEVILLE=Esteville; ESAINTOUTEVILLE ECALLES=Estouteville-Écalles; ESCLAVELLES; ESLETTES; ETAIMPUIS; FLAMETS FRETILS; FONTAINE EN BRAY; FONTAINE LE BOURG; FONTAINE SOUS PREAUX; FRESLES; FRESQUIENNE=Fresquiennes; FRICHEMESNIL; GOUPILLIERES; GRAVAL; GRIGNEUSEVILLE; GRUGNY
+ch-rouvray-secteurs-communes-2019,4,76I03,HERONCHELLES; HOUPPEVILLE; ISNEAUVILLE; LA CRIQUE; LA HOUSSAYE BERANGER; LA RUE SAINT PIERRE; LA VAUPALIERE; LA VIEUX RUE; LE BOCASSE; LE HOULME; LONGUERUE; LUCY
+ch-rouvray-secteurs-communes-2019,5,76I03,MALAUNAY; MAROMME; MASSY; MATHONVILLE; MAUCOMBLE; MENONVAL; MESNIERES EN BRAY; MONT CAUVAIRE; MONT SAINT AIGNAN; MONTEROLIER; MONTIGNY; MONTVILLE; MORGNY LA POMMERAYE; MORTEMER; NESLE HODENG; NEUFBOSC; NEUFCHATEL EN BRAY; NEUVILLE FERRIERES; NOTRE DAME DE BONDEVILLE; PAVILLY
+ch-rouvray-secteurs-communes-2019,6,76I03,PIERREVAL; PISSY POVILLE; PREAUX; QUIEVRECOURT; QUINCAMPOIX; ROCQUEMONT; RONCHEROLLES SUR LE VIVIER; ROSAY; Rouen; ROUMARE; SAINT ANDRE SUR CAILLY; SAINT GEORGES SUR FONTAINE; SAINT GERMAIN DES ESSOURTS; SAINT GERMAIN SOUS CAILLY; SAINT GERMAIN SUR EAULNE; SAINT JACQUES SUR DARNETAL; SAINT JEAN DU CARDONNAY; SAINT LEGER DU BOURG DENIS; SAINT MARTIN DU VIVIER; SAINT MARTIN L HORTIER
+ch-rouvray-secteurs-communes-2019,7,76I03,SAINT MARTIN OSMONVILLE; SAINT SAENS; SAINT SAIRE; SAINTE BEUVE EN RIVIERE; SAINTE CROIX SUR BUCHY; SAINTE GENEVIEVE; SIERVILLE; SOMMERY; VENTES SAINT REMY; VIEUX MANOIR; YQUEBEUF
+dac24-cmp-enfants-velines,0,24I01,Alles-sur-Dordogne; Badefols-sur-Dordogne; Baneuil; Bardou; Bayac; Beauregard-et-Bassac; Beleymas; Bergerac; Biron; Boisse; Bonneville-et-Saint-Avit-de-Fumadières; Bosset; Bouillac; Bouniagues; Bourniquel; Calès; Campsegret; Capdrot; Carsac-de-Gurson; Cause-de-Clérans; Clermont-de-Beauregard; Colombier; Conne-de-Labarde; Cours-de-Pile; Couze-et-Saint-Front; Creysse; Cunèges; Douville; Eymet; Faurilles; Fonroque; Fougueyrolles; Fraisse; Gageac-et-Rouillac; Gardonne; Gaugeac; Ginestet; Issac; Issigeac; Lalinde; Lamonzie-Montastruc; Lamonzie-Saint-Martin; Lamothe-Montravel; Lanquais; Lavalade; Lembras; Limeuil; Liorac-sur-Louyre; Lolme; Lunas; Marsalès; Mauzac-et-Grand-Castang; Mescoules; Minzac; Molières; Monbazillac; Monestier; Monfaucon; Monmadalès; Monmarvès; Monpazier; Monsac; Monsaguel; Montagnac-la-Crempse; Montaut; Montazeau; Montcaret; Montferrand-du-Périgord; Montpeyroux; Mouleydier; Moulin-Neuf; Nastringues; Naussannes; Paunat; Pezuls; Plaisance; Pomport; Pontours; Port-Sainte-Foy-et-Ponchapt; Pressignac-Vicq; Prigonrieux; Queyssac; Rampieux; Razac-de-Saussignac; Ribagnac; Rouffignac-de-Sigoulès; Sadillac; Saint-Agne; Saint-Antoine-de-Breuilh; Saint-Aubin-de-Cadelech; Saint-Aubin-de-Lanquais; Saint-Avit-Rivière; Saint-Avit-Sénieur; Saint-Capraise-de-Lalinde; Saint-Cassien; Saint-Cernin-de-Labarde; Saint-Félix-de-Villadeix; Saint-Georges-Blancaneix; Saint-Georges-de-Montclard; Saint-Germain-et-Mons; Saint-Géraud-de-Corps; Saint-Géry; Saint-Laurent-des-Vignes; Saint-Marcel-du-Périgord; Saint-Marcory; Saint-Martin-de-Gurson; Saint-Martin-des-Combes; Saint-Michel-de-Montaigne; Saint-Méard-de-Gurçon; Saint-Nexans; Saint-Perdoux; Saint-Romain-de-Monpazier; Saint-Rémy; Saint-Sauveur; Saint-Seurin-de-Prats; Saint-Vivien; Sainte-Croix; Sainte-Foy-de-Longas; Sainte-Radegonde; Saussignac; Serres-et-Montguyard; Singleyrac; Soulaures; Thénac; Trémolat; Urval; Varennes; Verdon; Vergt-de-Biron; Villamblard; Villefranche-de-Lonchat; Vélines
