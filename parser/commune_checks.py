@@ -58,7 +58,7 @@ from pathlib import Path
 
 from loguru import logger
 
-from anap_parser import RENUMBERED
+from anap_parser import RENUMBERED, current_insee
 from communes import normalize_name
 from departments import sector_dept
 from issues import base_codes, make_issue, mismatch_text, quoted
@@ -2047,7 +2047,7 @@ def renumber_issues(
     for r in moved:
         new = RENUMBERED[r.child][0]
         by_move.setdefault((r.child, new), []).append(r)
-    current = {old: new for new, olds in moves.items() for old, _ in olds}
+    current = current_insee(moves)
     out = []
     for (old, new), rows in sorted(by_move.items()):
         first = rows[0]
@@ -2066,9 +2066,9 @@ def renumber_issues(
                     "En cas de doute, appelez le CMP indiqué, il vous orientera."
                 ),
                 src=[
-                    [keys[0], doc[first.insee]["c"][0][1], "Secteur enfant"],
+                    [keys[0], (doc.get(first.insee) or doc[insee[0]])["c"][0][1], "Secteur enfant"],
                     [keys[1], sectors[new]["page"], "Secteur enfant"],
-                    ["anap", first.insee, "Carte ANAP"],
+                    ["anap", insee[0], "Carte ANAP"],
                 ],
             )
         )

@@ -42,6 +42,7 @@ import unicodedata
 from difflib import SequenceMatcher
 from typing import TYPE_CHECKING
 
+from anap_parser import current_insee
 from departments import sector_dept
 from finess_parser import CMP_CATEGORY, SMALL, address, commune_code, nice, norm
 from llm_pages import source_name
@@ -349,7 +350,7 @@ def anap_mismatches(
         A commune absent from the map (Paris, whose rows are groups of
         arrondissements) or from its source is skipped.
     """
-    old2new = {old: new for new, olds in moves.items() for old, _ in olds}
+    old2new = current_insee(moves)
     anap: dict[str, list[AnapRow]] = {}
     for r in rows:
         anap.setdefault(old2new.get(r.insee, r.insee), []).append(r)

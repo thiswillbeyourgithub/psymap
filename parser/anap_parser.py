@@ -216,13 +216,16 @@ def swap_sectors(row: AnapRow, etabs: dict[str, str]) -> AnapRow:
     return replace(row, adult=adult, child=child, adult_etab=adult_etab, child_etab=child_etab)
 
 
-def renumber_rows(rows: list[AnapRow], official: dict[str, dict[str, list[tuple[str, int]]]]) -> tuple[list[AnapRow], list[AnapRow]]:
+def renumber_rows(
+    rows: list[AnapRow], official: dict[str, dict[str, list[tuple[str, int]]]], moves: dict[str, list[tuple[str, str]]]
+) -> tuple[list[AnapRow], list[AnapRow]]:
     """
     Apply RENUMBERED: the child code of a row becomes the official one when
-    the official document gives it to that commune.
+    the official document gives it to that commune, or to the commune it
+    merged into (Canteleux, 62210, follows Bonnières, 62154).
 
     >>> rows = [AnapRow("62108", "BERCK", "62G01", "62I02", "x", "CH Arras"), AnapRow("62160", "BOULOGNE", "62G02", "62I02", "x", "y")]
-    >>> out, moved = renumber_rows(rows, {"62108": {"c": [("62I08", 133)]}, "62160": {"c": [("62I02", 134)]}})
+    >>> out, moved = renumber_rows(rows, {"62108": {"c": [("62I08", 133)]}, "62160": {"c": [("62I02", 134)]}}, {})
     >>> [(r.child, r.child_etab) for r in out], [r.name for r in moved]
     ([('62I08', 'EPSM IDAC de Camiers'), ('62I02', 'y')], ['BERCK'])
 
@@ -232,16 +235,20 @@ def renumber_rows(rows: list[AnapRow], official: dict[str, dict[str, list[tuple[
         read_rows(ANAP_FILE).
     official : dict[str, dict[str, list[tuple[str, int]]]]
         INSEE -> kind -> [(sector code, page)], commune_checks.arrete_doc.
+    moves : dict[str, list[tuple[str, str]]]
+        read_moves(ANAP_MOVES_FILE).
 
     Returns
     -------
     tuple[list[AnapRow], list[AnapRow]]
         The rows, renumbered, and the original rows that were.
     """
+    current = current_insee(moves)
     out, moved = [], []
     for r in rows:
         new = RENUMBERED.get(r.child)
-        if new and new[0] in {code for code, _ in official.get(r.insee, {}).get("c", [])}:
+        given = official.get(r.insee) or official.get(current.get(r.insee, ""), {})
+        if new and new[0] in {code for code, _ in given.get("c", [])}:
             moved.append(r)
             r = replace(r, child=new[0], child_etab=new[1])
         out.append(r)
@@ -304,6 +311,16 @@ def read_moves(path: Path) -> dict[str, list[tuple[str, str]]]:
         for r in csv.DictReader(f):
             out.setdefault(r["new"], []).append((r["old"], r["name"]))
     return out
+
+
+def current_insee(moves: dict[str, list[tuple[str, str]]]) -> dict[str, str]:
+    """
+    Invert read_moves: {old INSEE: current INSEE}.
+
+    >>> current_insee({"01138": [("01039", "Béon")]})
+    {'01039': '01138'}
+    """
+    return {old: new for new, olds in moves.items() for old, _ in olds}
 
 
 def same_name(a: str, b: str) -> bool:

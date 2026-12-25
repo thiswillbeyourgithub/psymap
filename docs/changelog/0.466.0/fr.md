@@ -1,0 +1,1 @@
+Bonnières suit aussi en entier le secteur enfant 62I08 de l'arrêté HdF et de la F2RSM : la partie « ancienne commune Canteleux » de la carte ANAP restait en 62I02, parce que l'arrêté ne liste que les communes actuelles.

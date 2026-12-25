@@ -10,7 +10,7 @@ import doctest
 
 import pytest
 
-from anap_parser import CODE_FIXES, ANAP_SOURCE, SOURCE_KEYS, AnapRow, add_anap, clean_name, commune_parts, read_rows, sector_code
+from anap_parser import CODE_FIXES, ANAP_SOURCE, SOURCE_KEYS, AnapRow, add_anap, clean_name, commune_parts, read_rows, renumber_rows, sector_code
 
 
 def row(insee: str, name: str, adult: str, child: str, etab: str = "CH X") -> AnapRow:
@@ -158,3 +158,12 @@ def test_doctests() -> None:
     import anap_parser
 
     assert doctest.testmod(anap_parser).failed == 0
+
+
+def test_renumber_follows_merged_commune() -> None:
+    """The row of a former commune follows the arrêté row of the commune it
+    merged into: Canteleux (62210, merged into Bonnières, 62154) was left in
+    62I02 when the arrêté gave Bonnières 62I08."""
+    rows = [AnapRow("62154", "BONNIERES", "62G08", "62I02", "x", "y"), AnapRow("62210", "CANTELEUX", "62G08", "62I02", "x", "y")]
+    out, moved = renumber_rows(rows, {"62154": {"c": [("62I08", 136)]}}, {"62154": [("62210", "Canteleux")]})
+    assert [r.child for r in out] == ["62I08", "62I08"] and len(moved) == 2

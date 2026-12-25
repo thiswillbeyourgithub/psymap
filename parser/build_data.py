@@ -219,7 +219,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.465.0"
+__version__ = "0.466.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1641,8 +1641,8 @@ def build() -> None:
     # from the map: it moves the communes of a sector absent from the map
     # (anap_parser.RENUMBERED), and checks all the others (cross_check).
     hdf_doc = arrete_doc(parse_arrete(open_pdf(source_path("hdf-arrete")), set(CMP_ONLY_DEPTS)), ARRETE_INSEE)
-    anap_rows, renumbered = renumber_rows(read_rows(ANAP_FILE), hdf_doc)
     anap_moves = read_moves(ANAP_MOVES_FILE)
+    anap_rows, renumbered = renumber_rows(read_rows(ANAP_FILE), hdf_doc, anap_moves)
     france_codes = add_anap(
         entries=table.entries,
         sectors=sectors,
