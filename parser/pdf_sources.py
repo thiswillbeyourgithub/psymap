@@ -501,6 +501,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-morbihan-premier-contact", "nhn-chiffres-cles-2025", "cglpl-ch-macon-2024": commune_checks.py (Morbihan adults and children by CMP, Eure children, Saône-et-Loire children; data/commune-checks.csv, hospital level except the Morbihan adult CMPs of one sector).
 - "ars-bretagne-zones-2019": commune_checks.py (Côtes-d'Armor, Finistère, Ille-et-Vilaine and Morbihan children, Redon adults; data/commune-checks.csv, hospital level, scanned).
 - "ars-hdf-sectorisation-62", "ars-hdf-sectorisation-59", "epsm-lm-plaquette-59g21-2024": commune_checks.py (Calaisis, Boulonnais, Douaisis, 59G20 and 59G21 adults; data/commune-checks.csv, by sector, Calais shared by 62G01 and 62G02).
+- "ch-jury-pole3": commune_checks.py (CH de Jury child Pôle 3 page, Wayback December 2023: the 14 named communes, besides cantons and Metz districts, at hospital level 57I01+57I02; data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12606,6 +12607,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "61008bfbc15643d332b407b60a0879a310c77638a55df62e065df917140e13a0",
         "file": "epsm-lm-plaquette-59g21-2024.pdf",
+    },
+    "ch-jury-pole3": {
+        "name": "CH de Jury",
+        "title": "CH de Jury, pôle 3 de psychiatrie infanto-juvénile",
+        "edition": "décembre 2023",
+        "url": "http://www.ch-jury.fr/index.php/le-centre-hospitalier/psychiatrie-enfant-et-adolescents/pole-3",
+        "archive": "https://web.archive.org/web/20231201184756id_/http://www.ch-jury.fr/index.php/le-centre-hospitalier/psychiatrie-enfant-et-adolescents/pole-3",
+        "pinned": "archive",
+        "sha256": "af8773c66415938f8b707c4a5f818602729633098f1b752aa0c58487afa45265",
+        "file": "ch-jury-pole3-2023.html",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
