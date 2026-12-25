@@ -132,7 +132,8 @@ def test_tool_cmps_are_sectors_of_their_department(key: str, france: dict) -> No
     near = {p[k] for e in france["communes"] if e["d"] in tool["depts"] for p in e["parts"] for k in "ac" if p.get(k)}
     assert not {
         n: c
-        for n, c in tool["cmps"].items()
+        for n, v in tool["cmps"].items()
+        for c in (v.values() if isinstance(v, dict) else [v])
         if c is not None and (c not in france["sectors"] or (france["sectors"][c]["d"] not in tool["depts"] and c not in near))
     }
 

@@ -89,7 +89,8 @@ def code_sectors(code: str) -> list[str]:
 # The commune search tools of hospitals, each downloaded by its fetch script
 # into a table of the answers (columns id, commune, age, cmp: the tool's
 # commune id and label, "a" or "c", its CMPs separated by " / "), "cmps"
-# giving the sector of each CMP (None for a CMP of several sectors),
+# giving the sector of each CMP (None for a CMP of several sectors, a dict
+# by age for a hospital named as the CMP of both ages),
 # "renames" the labels naming no commune of today (keyed with the postcode
 # when the bare name is a commune elsewhere), "depts" the departments
 # of its communes and "partial" whether it covers only part of them. The
@@ -1851,14 +1852,14 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "Divatte-sur-Loire-La-Chapelle-Basse-Mer": "Divatte-sur-Loire",
             "Saint-Aignan-de-Grandlieu": "Saint-Aignan-Grandlieu",
         },
-        # The page names one CMP per commune and age. Its CMPs of the other
-        # hospitals (CHU, Daumézon, Saint-Nazaire) serve both ages and several
-        # sectors, so only EPSYLAN's own CMPs (and Redon's single sector) are
-        # checked; the Héric, Nort-sur-Erdre and Savenay adult CMPs straddle
-        # sectors too.
+        # The page names one CMP per commune and age. The other hospitals
+        # (CHU, Daumézon, Saint-Nazaire) are named for both ages: their adult
+        # communes span several sectors, so only Daumézon's and
+        # Saint-Nazaire's children are checked; the Héric, Nort-sur-Erdre and
+        # Savenay adult CMPs straddle sectors too.
         "cmps": {
-            "CH Georges Daumézon, Bouguenais": None,
-            "CH de Saint Nazaire - Site d’Heinlex, Saint-Nazaire": None,
+            "CH Georges Daumézon, Bouguenais": {"a": None, "c": "44I03"},
+            "CH de Saint Nazaire - Site d’Heinlex, Saint-Nazaire": {"a": None, "c": "44I04"},
             "CHU de Nantes – Hôpital Saint Jacques, Nantes": None,
             "CHI Redon-Carentoir, Redon": "35G11",
             "Centre Médico-Psychologique (CMP) pour adolescents (13 - 17 ans), Nantes": "44I05",
@@ -2061,6 +2062,16 @@ def label_place(label: str, depts: list[str]) -> tuple[str, str]:
     return found.pop(), name
 
 
+def age_code(code: str | dict | None, age: str) -> str | None:
+    """
+    The sector of a COMMUNE_TOOLS "cmps" value for an age ("a" or "c").
+
+    >>> age_code("33G17", "a"), age_code({"a": None, "c": "44I04"}, "c"), age_code({"c": "44I04"}, "a")
+    ('33G17', '44I04', None)
+    """
+    return code.get(age) if isinstance(code, dict) else code
+
+
 def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dict[str, dict[str, list[tuple[str, str]]]]:
     """
     The sectors of each commune of a search tool, as the `doc` of
@@ -2068,7 +2079,8 @@ def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dic
 
     A commune of several ids (Bordeaux, one per postcode) gets the sectors
     of all; a CMP serving several sectors (None in "cmps", e.g. "CMP
-    Libourne" for 33G16 and 33G17) leaves the age of its communes out.
+    Libourne" for 33G16 and 33G17) leaves the age of its communes out. A
+    CMP named for both ages (a hospital) maps each age through a dict.
 
     Examples
     --------
@@ -2080,6 +2092,9 @@ def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dic
     >>> cmps = {"CMP Coutras": "33G17", "CMPEA X": "33I07", "CMP Libourne": None, "CMP Bordeaux centre": "33G09", "CMP Bordeaux nord": "33G08"}
     >>> tool_doc(rows, entries, {"depts": ["33"], "cmps": cmps, "renames": {}})
     {'33001': {'a': [('33G17', '896')]}, '33063': {'a': [('33G09', '2569'), ('33G08', '2247')]}}
+    >>> cmps["CMP Libourne"] = {"a": None, "c": "33I08"}
+    >>> tool_doc(rows[1:2], entries, {"depts": ["33"], "cmps": cmps, "renames": {}})
+    {'33001': {'c': [('33I07', '896'), ('33I08', '896')]}}
 
     A rename keyed by the whole label applies to that postcode only, for a
     former commune whose name is a commune elsewhere (Chazelles 63260, now
@@ -2121,7 +2136,7 @@ def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dic
         unknown = [n for n in names if n not in tool["cmps"]]
         if unknown:
             raise ValueError(f"{where}: CMP {unknown} missing from its COMMUNE_TOOLS cmps")
-        codes = [tool["cmps"][n] for n in names]
+        codes = [age_code(tool["cmps"][n], r["age"]) for n in names]
         if None in codes:
             continue
         if any((c[2] == "G") != (r["age"] == "a") for c in codes):
