@@ -219,7 +219,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.467.0"
+__version__ = "0.468.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -229,7 +229,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datafile import merge_data, read_data, write_data  # noqa: E402
 from downloads import BROWSER_UA  # noqa: E402
 from street_tables import STREET_SOURCES, add_street_table, read_table  # noqa: E402
-from anap_parser import ANAP_SOURCE, SOURCE_KEYS, add_anap, read_moves, read_rows, renumber_rows  # noqa: E402
+from anap_parser import ANAP_SOURCE, SOURCE_KEYS, add_anap, read_moves, read_restored, read_rows, renumber_rows  # noqa: E402
 from departments import DEPT_NAMES, sector_dept  # noqa: E402
 from llm_pages import render_pages  # noqa: E402
 from changelog import load_changelog  # noqa: E402
@@ -258,7 +258,7 @@ from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps, finess_unlisted  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
-from paths import ANAP_FILE, ANAP_MOVES_FILE, ARCHIVE_LOG_FILE, BAN_FILE, CHANGELOG_DIR, COMMUNES_FILE, FINESS_FILE, FRANCE_FILE, GEOCODE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR, WEBSITES_FILE  # noqa: E402
+from paths import ANAP_FILE, ANAP_MOVES_FILE, ANAP_RESTORED_FILE, ARCHIVE_LOG_FILE, BAN_FILE, CHANGELOG_DIR, COMMUNES_FILE, FINESS_FILE, FRANCE_FILE, GEOCODE_FILE, OUT_FILE, PDF_DIR, ROOT, WEB_DIR, WEBSITES_FILE  # noqa: E402
 # Served next to the pages (see site_config_js), never written to WEB_DIR.
 SITE_CONFIG_NAME = "site-config.js"
 CHANGELOG_NAME = "changelog.json"
@@ -1650,6 +1650,7 @@ def build() -> None:
         skip=local,
         rows=anap_rows,
         moves=anap_moves,
+        restored=read_restored(ANAP_RESTORED_FILE),
     )
     # The overseas departments, absent from the map: the sectors of their
     # documents (dom_tables.py), then handled like the ANAP ones (CMPs of

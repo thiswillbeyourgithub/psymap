@@ -21,6 +21,9 @@ ANAP_FILE : Path
 ANAP_MOVES_FILE : Path
     Versioned table of the INSEE codes of ANAP_FILE that are no longer
     communes, with the current commune(s) they became part of (fetch_anap.py).
+ANAP_RESTORED_FILE : Path
+    Versioned table of the current communes absent from ANAP_FILE because
+    they were split back out of a commune the map still lists (fetch_anap.py).
 BAN_FILE : Path
     Versioned extract of the Base Adresse Nationale: the house numbers of
     the communes with a street index, for the approximate sectors of the
@@ -120,6 +123,7 @@ PDF_DIR = ROOT / "data" / "psycom-guides-sante-mentale"
 COMMUNES_FILE = ROOT / "data" / "geo-api-communes.json"
 ANAP_FILE = ROOT / "data" / "anap-zones.csv"
 ANAP_MOVES_FILE = ROOT / "data" / "anap-insee-moves.csv"
+ANAP_RESTORED_FILE = ROOT / "data" / "anap-insee-restored.csv"
 BAN_FILE = ROOT / "data" / "ban-voies.csv"
 GEOCODE_FILE = ROOT / "data" / "geocoded-addresses.csv"
 FINESS_FILE = ROOT / "data" / "finess-cmp.csv"

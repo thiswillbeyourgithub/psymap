@@ -34,14 +34,14 @@ PSYCOM_DEPTS = {"75", "77", "78", "91", "92", "93", "94", "95"}
 HDF_DEPTS = {"60", "02"}
 INSEE_RE = re.compile(r"\d[\dAB]\d{3}")
 SECTOR_RE = re.compile(r"\d[\dAB][GI]\d\d")
-# Official communes with no ANAP row, neither under their code nor under a
-# former one, that no official document gives both sectors of
-# (commune_checks.fill_absent): about thirty, scattered over twenty
-# departments, some of them towns (Vitry-le-François 51649 and Bar-sur-Seine
-# 10034 are simply absent from data/anap-zones.csv). The app says the commune
-# is missing from the source. Far more would mean a broken merge between
-# ANAP and geo.api.gouv.fr.
-MAX_WITHOUT_SECTOR = 60
+# Official communes with no ANAP row, neither under their code, nor under a
+# former one, nor under the one they were split out of
+# (data/anap-insee-restored.csv), that no official document gives both
+# sectors of (commune_checks.fill_absent): under ten, some of them towns
+# (Vitry-le-François 51649 and Bar-sur-Seine 10034 are simply absent from
+# data/anap-zones.csv). The app says the commune is missing from the source.
+# More would mean a broken merge between ANAP and geo.api.gouv.fr.
+MAX_WITHOUT_SECTOR = 15
 # Departments whose ANAP sectors take their CMPs from the F2RSM annuaire
 # (hdf_parser.CMP_ONLY_DEPTS), the ones it has no CMP for (February 2025
 # edition, checked by hand: none of these codes is in the PDF), and the ones

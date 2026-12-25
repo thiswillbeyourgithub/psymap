@@ -21,7 +21,7 @@ Usage::
     uv run parser/fetch_anap.py              # download the workbook and extract
     uv run parser/fetch_anap.py --twb F.twb  # extract a workbook downloaded by hand
 
-It writes two versioned files (paths.ANAP_FILE, paths.ANAP_MOVES_FILE):
+It writes three versioned files (paths.ANAP_FILE, ANAP_MOVES_FILE, ANAP_RESTORED_FILE):
 
 data/anap-zones.csv
     The table of the map as is (same columns, same text, including the
@@ -49,6 +49,17 @@ data/anap-insee-moves.csv
     A former commune split between two new ones maps to both (one row each).
     Each row can be checked on https://www.insee.fr/fr/metadonnees/cog/commune/COM<old>.
 
+data/anap-insee-restored.csv
+    The current communes absent from the map because they were split back
+    out of a commune that the map still lists alone ("rétablissement", about
+    twenty, 2000 to 2017): their territory is in the parent's row.
+
+        restored,parent,name
+        31300,31483,Saint-Gaudens
+
+    From the same INSEE file (MOD 21 rows); each can be checked on
+    https://www.insee.fr/fr/metadonnees/cog/commune/COM<restored>.
+
 After a new extraction, update anap_parser.ANAP_SOURCE (edition, and the
 sha256 the build checks) and run the tests: the parser was written for this
 layout.
@@ -72,7 +83,7 @@ from loguru import logger
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from downloads import get  # noqa: E402
-from paths import ANAP_FILE, ANAP_MOVES_FILE  # noqa: E402
+from paths import ANAP_FILE, ANAP_MOVES_FILE, ANAP_RESTORED_FILE  # noqa: E402
 
 WORKBOOK = "CarteZonesInterventionsPsychiatriquesANAP"
 TWB_URL = f"https://public.tableau.com/workbooks/{WORKBOOK}.twb"
@@ -190,10 +201,42 @@ def stale_moves(codes: set[str], current: set[str], moves_csv: str) -> list[tupl
     return out
 
 
+def restorations(codes: set[str], current: set[str], moves_csv: str) -> list[tuple[str, str, str]]:
+    """
+    Current communes absent from the map, split back out of a map commune.
+
+    Parameters
+    ----------
+    codes, current, moves_csv
+        As in stale_moves.
+
+    Returns
+    -------
+    list[tuple[str, str, str]]
+        Sorted (restored code, parent code, parent name) rows: a commune
+        restored (MOD 21) from a commune of the map, absent from the map
+        itself, so the parent's row covers its territory.
+
+    Examples
+    --------
+    >>> moves = "MOD,DATE_EFF,TYPECOM_AV,COM_AV,LIBELLE_AV,TYPECOM_AP,COM_AP\\n"
+    >>> moves += "21,2008-02-13,COMA,31300,Lieoux,COM,31300\\n"
+    >>> moves += "21,2008-02-13,COM,31483,Saint-Gaudens,COM,31300\\n"
+    >>> restorations({"31483"}, {"31483", "31300"}, moves)
+    [('31300', '31483', 'Saint-Gaudens')]
+    """
+    out = set()
+    for r in csv.DictReader(io.StringIO(moves_csv)):
+        new, old = r["COM_AP"], r["COM_AV"]
+        if r["MOD"] == "21" and r["TYPECOM_AV"] == "COM" and old != new and old in codes and new in current - codes:
+            out.add((new, old, r["LIBELLE_AV"]))
+    return sorted(out)
+
+
 @click.command()
 @click.option("--twb", type=click.Path(exists=True, dir_okay=False, path_type=Path), help="Workbook already downloaded (by a browser, if the Tableau server blocks scripts).")
 def main(twb: Path | None) -> None:
-    """Extract the ANAP map into data/anap-zones.csv and data/anap-insee-moves.csv."""
+    """Extract the ANAP map into data/anap-zones.csv, anap-insee-moves.csv and anap-insee-restored.csv."""
     try:
         info = json.loads(get(INFO_URL))
         published = dt.datetime.fromtimestamp(info["lastUpdateDate"] / 1000, dt.timezone.utc).date()
@@ -216,12 +259,17 @@ def main(twb: Path | None) -> None:
 
     current = {c["code"] for c in json.loads(get(GEO_COMMUNES_URL))}
     current |= {c["code"] for c in json.loads(get(GEO_ARRONDISSEMENTS_URL))}
-    moves = stale_moves({r["Code INSEE"] for r in rows}, current, get(INSEE_MOVES_URL).decode("utf-8"))
-    with ANAP_MOVES_FILE.open("w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f, lineterminator="\n")
-        w.writerow(["old", "new", "name"])
-        w.writerows(moves)
-    logger.info(f"wrote {ANAP_MOVES_FILE} ({len(moves)} rows)")
+    codes = {r["Code INSEE"] for r in rows}
+    changes = get(INSEE_MOVES_URL).decode("utf-8")
+    for path, header, table in (
+        (ANAP_MOVES_FILE, ["old", "new", "name"], stale_moves(codes, current, changes)),
+        (ANAP_RESTORED_FILE, ["restored", "parent", "name"], restorations(codes, current, changes)),
+    ):
+        with path.open("w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f, lineterminator="\n")
+            w.writerow(header)
+            w.writerows(table)
+        logger.info(f"wrote {path} ({len(table)} rows)")
     sha = hashlib.sha256(ANAP_FILE.read_bytes()).hexdigest()
     logger.info(f"now update anap_parser.ANAP_SOURCE: edition (publication date above) and sha256 {sha!r}")
 

@@ -313,6 +313,19 @@ def read_moves(path: Path) -> dict[str, list[tuple[str, str]]]:
     return out
 
 
+def read_restored(path: Path) -> dict[str, tuple[str, str]]:
+    """
+    Read data/anap-insee-restored.csv as {restored INSEE: (parent INSEE, parent name)}.
+
+    Examples
+    --------
+    The row "31300,31483,Saint-Gaudens" (Lieoux, split back out of
+    Saint-Gaudens in 2008) gives ``{"31300": ("31483", "Saint-Gaudens"), ...}``.
+    """
+    with path.open(encoding="utf-8", newline="") as f:
+        return {r["restored"]: (r["parent"], r["name"]) for r in csv.DictReader(f)}
+
+
 def current_insee(moves: dict[str, list[tuple[str, str]]]) -> dict[str, str]:
     """
     Invert read_moves: {old INSEE: current INSEE}.
@@ -420,6 +433,7 @@ def add_anap(
     skip: set[str],
     rows: list[AnapRow],
     moves: dict[str, list[tuple[str, str]]],
+    restored: dict[str, tuple[str, str]],
 ) -> set[str]:
     """
     Add the ANAP sectors and commune parts of the departments not in `skip`.
@@ -445,6 +459,11 @@ def add_anap(
         read_rows(ANAP_FILE).
     moves : dict[str, list[tuple[str, str]]]
         read_moves(ANAP_MOVES_FILE).
+    restored : dict[str, tuple[str, str]]
+        read_restored(ANAP_RESTORED_FILE): a commune absent from the map
+        takes the sectors of the commune it was split out of, when all the
+        rows of that one agree (Lieoux those of Saint-Gaudens), its part
+        linking to the parent's row.
 
     Returns
     -------
@@ -496,6 +515,14 @@ def add_anap(
             if not same_name(name, entry["name"]) and name not in entry["alias"]:
                 entry["alias"].append(name)
         parts = commune_parts(entry, own, former)
+        parent, parent_name = restored.get(entry["insee"], ("", ""))
+        if not parts and parent in by_insee:
+            pairs = {(r.adult, r.child) for r in by_insee[parent]}
+            if len(pairs) == 1:
+                (a, c), = pairs
+                parts = [{"label": entry["name"], "part": "", "a": a, "c": c, "page": parent}]
+            else:
+                logger.info(f"ANAP: {entry['name']} {entry['insee']} absent, its parent {parent_name} {parent} is split: {sorted(pairs)}")
         if parts:
             # Only with parts: the app reads "g" of a commune without parts
             # as "absent from the index of that guide".

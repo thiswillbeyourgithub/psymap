@@ -132,7 +132,7 @@ def test_add_anap() -> None:
         row("01002", "X", "01G03", "01I01", "CH B"),
         row("60057", "BEAUVAIS", "60G01", "60I02"),
     ]
-    add_anap(entries=entries, sectors=sectors, guides=guides, skip={"60"}, rows=rows, moves={"01138": [("01039", "Béon")]})
+    add_anap(entries=entries, sectors=sectors, guides=guides, skip={"60"}, rows=rows, moves={"01138": [("01039", "Béon")]}, restored={})
     assert guides["anap"] == {k: ANAP_SOURCE[k] for k in SOURCE_KEYS}
     assert sectors["60G01"] == {"g": "f2rsm-cmp"} and "60I02" not in sectors
     assert sectors["84I02"]["d"] == "84" and sectors["84I02"]["page"] == "13004"
@@ -142,6 +142,23 @@ def test_add_anap() -> None:
     assert culoz["g"] == "anap" and culoz["alias"] == ["Béon"] and culoz["parts"][0]["page"] == "01039"
     assert "g" not in entries[2] and entries[2]["parts"] == []
     assert "g" not in entries[3]
+
+
+def test_restored_commune_takes_parent_rows() -> None:
+    """A commune split back out of one the map still lists alone (Lieoux out
+    of Saint-Gaudens in 2008) takes the parent's sectors, linking to its
+    row; not when the parent's rows disagree (which part would it be?)."""
+    entries = [entry("31300", "Lieoux"), entry("47227", "Ruffiac")]
+    rows = [
+        row("31483", "SAINT-GAUDENS", "31G08", "31I04"),
+        row("47010", "ANTAGNAC", "47G01", "47I01"),
+        row("47010", "ANTAGNAC", "47G02", "47I01"),
+    ]
+    restored = {"31300": ("31483", "Saint-Gaudens"), "47227": ("47010", "Antagnac")}
+    add_anap(entries=entries, sectors={}, guides={}, skip=set(), rows=rows, moves={}, restored=restored)
+    assert entries[0]["g"] == "anap"
+    assert entries[0]["parts"] == [{"label": "Lieoux", "part": "", "a": "31G08", "c": "31I04", "page": "31483"}]
+    assert "g" not in entries[1] and entries[1]["parts"] == []
 
 
 def test_source_link_template() -> None:
@@ -154,10 +171,13 @@ def test_source_link_template() -> None:
 
 def test_doctests() -> None:
     """The examples of anap_parser.py hold (anap_parser.renumber_rows,
-    commune_checks.renumber_issues...)."""
+    commune_checks.renumber_issues...), and those of fetch_anap.py
+    (fetch_anap.restorations)."""
     import anap_parser
+    import fetch_anap
 
     assert doctest.testmod(anap_parser).failed == 0
+    assert doctest.testmod(fetch_anap).failed == 0
 
 
 def test_renumber_follows_merged_commune() -> None:
