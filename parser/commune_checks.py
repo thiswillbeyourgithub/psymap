@@ -2240,3 +2240,73 @@ def cross_check(
             )
         )
     return out
+
+
+def fill_absent(*, entries: list[dict], docs: dict[str, dict[str, dict[str, list[tuple[str, int]]]]], codes: set[str]) -> list[str]:
+    """
+    Give the communes absent from the map and the guides (no part, no
+    street) the sectors of the official documents, when they all agree.
+
+    About forty communes have no ANAP row (data/anap-zones.csv), e.g.
+    Verquigneul (62847), which the Hauts-de-France arrêté puts in 62G12
+    (page 65) and 62I04 (page 142). The part cites the first document giving
+    both ages ("g", like an Oise commune of the arrêté); a commune whose
+    documents give one age only, or two sectors of an age, stays without
+    parts.
+
+    Examples
+    --------
+    >>> entries = [{"insee": "62847", "name": "Verquigneul", "d": "62", "parts": [], "streets": False},
+    ...            {"insee": "62848", "name": "Verquin", "d": "62", "parts": [], "streets": False}]
+    >>> docs = {"tool": {"62848": {"a": [("62G12", "7")]}},
+    ...         "hdf-arrete": {"62847": {"a": [("62G12", 65)], "c": [("62I04", 142)]}, "62848": {"c": [("62I04", 142)]}}}
+    >>> fill_absent(entries=entries, docs=docs, codes={"62G12", "62I04"})
+    ['62847']
+    >>> entries[0]["g"], entries[0]["parts"], entries[1]["parts"]
+    ('hdf-arrete', [{'label': 'Verquigneul', 'part': '', 'a': '62G12', 'c': '62I04', 'page': 65, 'pc': 142}], [])
+
+    Parameters
+    ----------
+    entries : list[dict]
+        Commune entries, completed in place.
+    docs : dict[str, dict[str, dict[str, list[tuple[str, int]]]]]
+        Key of the document in "guides" -> its cross_check `doc`.
+    codes : set[str]
+        Sectors of the data file: a code of another one is not used.
+
+    Returns
+    -------
+    list[str]
+        INSEE codes of the communes given sectors.
+    """
+    filled = []
+    for e in entries:
+        if e["parts"] or e["streets"]:
+            continue
+        # The sectors of all the documents, hospital-level rows left out.
+        found: dict[str, set[str]] = {"a": set(), "c": set()}
+        for doc in docs.values():
+            for kind, rows in doc.get(e["insee"], {}).items():
+                found[kind] |= {code for code, _ in rows if HOSPITAL_SEP not in code}
+        if any(len(found[k]) != 1 or not found[k] <= codes for k in found):
+            if any(found.values()):
+                logger.info(f"no sectors for {e['name']} ({e['insee']}), absent from the map: documents give {found}")
+            continue
+        sector = {k: next(iter(v)) for k, v in found.items()}
+        # The first document giving both ages, for one source link per part.
+        pages = [
+            (key, {kind: [p for code, p in rows if code == sector[kind]] for kind, rows in doc[e["insee"]].items()})
+            for key, doc in docs.items()
+            if e["insee"] in doc
+        ]
+        both = [(key, by_kind) for key, by_kind in pages if by_kind.get("a") and by_kind.get("c")]
+        if not both:
+            logger.info(f"no sectors for {e['name']} ({e['insee']}): {sector} come from different documents")
+            continue
+        key, by_kind = both[0]
+        e["g"] = key
+        part = {"label": e["name"], "part": "", **sector, "page": by_kind["a"][0]}
+        # "pc" only for two pages (an arrêté), else the app shows one link.
+        e["parts"].append(part | ({"pc": by_kind["c"][0]} if by_kind["c"][0] != part["page"] else {}))
+        filled.append(e["insee"])
+    return filled

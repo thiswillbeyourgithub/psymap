@@ -35,11 +35,12 @@ HDF_DEPTS = {"60", "02"}
 INSEE_RE = re.compile(r"\d[\dAB]\d{3}")
 SECTOR_RE = re.compile(r"\d[\dAB][GI]\d\d")
 # Official communes with no ANAP row, neither under their code nor under a
-# former one: 37 in the 2026-12 build, scattered over 22 departments, some
-# of them towns (Vitry-le-François 51649 and Bar-sur-Seine 10034 are simply
-# absent from data/anap-zones.csv). The app says the commune is missing from
-# the source. Far more would mean a broken merge between ANAP and
-# geo.api.gouv.fr.
+# former one, that no official document gives both sectors of
+# (commune_checks.fill_absent): about thirty, scattered over twenty
+# departments, some of them towns (Vitry-le-François 51649 and Bar-sur-Seine
+# 10034 are simply absent from data/anap-zones.csv). The app says the commune
+# is missing from the source. Far more would mean a broken merge between
+# ANAP and geo.api.gouv.fr.
 MAX_WITHOUT_SECTOR = 60
 # Departments whose ANAP sectors take their CMPs from the F2RSM annuaire
 # (hdf_parser.CMP_ONLY_DEPTS), the ones it has no CMP for (February 2025
@@ -99,6 +100,10 @@ def test_every_record_has_an_online_link(france: dict) -> None:
             elif p.get("g", c["g"]) in STREET_SOURCES:
                 # A town of a street tool (Hellemmes): its options of the tool.
                 assert p["page"].isdigit() and p["pc"].isdigit(), (c["insee"], p)
+            elif c["g"] in CHECK_SOURCES | TOOL_SOURCES:
+                # A commune absent from the map (commune_checks.fill_absent):
+                # the page, row or name of the document giving its sectors.
+                assert p["page"], (c["insee"], p)
             else:
                 assert INSEE_RE.fullmatch(p["page"]), (c["insee"], p)
     for code, s in france["sectors"].items():
@@ -130,6 +135,16 @@ def test_few_communes_without_sector(france: dict) -> None:
     missing = [c["insee"] for c in france["communes"] if not c["parts"] and not c["streets"]]
     assert len(missing) <= MAX_WITHOUT_SECTOR, missing
     assert all("g" not in c for c in france["communes"] if c["insee"] in missing)
+
+
+def test_absent_communes_take_official_sectors(france: dict) -> None:
+    # Verquigneul (62847) has no ANAP row; the HdF arrêté gives both ages
+    # on two pages, the CPA de l'Ain commune tool both on one.
+    by_insee = {c["insee"]: c for c in france["communes"]}
+    assert by_insee["62847"]["g"] == "hdf-arrete"
+    assert by_insee["62847"]["parts"] == [{"label": "Verquigneul", "part": "", "a": "62G12", "c": "62I04", "page": 65, "pc": 142}]
+    assert by_insee["01096"]["parts"][0]["page"] == "chaveyriat"
+    assert "pc" not in by_insee["01096"]["parts"][0]
 
 
 def test_every_sector_is_used(france: dict) -> None:

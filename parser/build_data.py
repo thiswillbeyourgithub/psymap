@@ -219,7 +219,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.466.0"
+__version__ = "0.467.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -253,7 +253,7 @@ from finess_parser import attach as attach_finess  # noqa: E402
 from transcribed_cmps import read_transcribed_cmps  # noqa: E402
 from websites import add_websites, read_websites, website_counts  # noqa: E402
 from geocode import accept, add_positions, geocode, geocoded_addresses, read_positions, read_towns, write_positions  # noqa: E402
-from commune_checks import COMMUNE_TOOLS, arrete_doc, cross_check, read_check_rows, renumber_issues, tool_doc, transcribed_docs  # noqa: E402
+from commune_checks import COMMUNE_TOOLS, arrete_doc, cross_check, fill_absent, read_check_rows, renumber_issues, tool_doc, transcribed_docs  # noqa: E402
 from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from issues import KINDS, anap_mismatches, area_overlaps, cmp_gaps, finess_unlisted  # noqa: E402
@@ -1784,15 +1784,21 @@ def build() -> None:
         doc=hdf_doc,
         guides=guides,
     )
+    docs = {"hdf-arrete": hdf_doc}
     for key, doc in transcribed_docs(read_check_rows(), table.entries).items():
         guides.setdefault(key, guide_entry(key))
         issues += cross_check(entries=table.entries, key=key, doc=doc, guides=guides, partial=True)
+        docs[key] = doc
     # And those of the commune search tools (COMMUNE_TOOLS).
     for key, tool in COMMUNE_TOOLS.items():
         check_pdf(path=tool["file"], expected=tool["sha256"], label=key)
         guides[key] = {k: tool[k] for k in SOURCE_KEYS}
         doc = tool_doc(read_table(tool["file"]), table.entries, tool)
         issues += cross_check(entries=table.entries, key=key, doc=doc, guides=guides, partial=tool["partial"])
+        docs[key] = doc
+    # The communes absent from the map, from these documents when they agree.
+    filled = fill_absent(entries=table.entries, docs=docs, codes=set(sectors))
+    logger.info(f"{len(filled)} communes absent from the map given the sectors of official documents: {filled}")
     counts = {k: sum(1 for i in issues if i["kind"] == k) for k in sorted({i["kind"] for i in issues})}
     logger.info(f"{len(issues)} issues: {counts}")
 
