@@ -491,6 +491,7 @@ being reviewed. Each one is parsed by its own module:
 - "chl-pedopsychiatrie-mayenne": commune_checks.py (Mayenne, data/commune-checks.csv, whole department, hospital level).
 - "ght09-repartition-lits-places", "ch-claudel-presentation", "icm-ch-falret", "epsm-aube-livret-2025", "ch-belair-projet-2023", "chd-candelie-projet-2022", "chs-jura-projet-2023", "cglpl-ch-gers-2019": commune_checks.py (Ariège, Charente, Lot, Aube, Ardennes, Lot-et-Garonne, Jura, Gers, data/commune-checks.csv, whole department, hospital level).
 - "cglpl-ahbfc-2024", "pe-chpl58-2026", "ptsm58-2019": commune_checks.py (Territoire de Belfort, Nièvre, data/commune-checks.csv, whole department, hospital level).
+- "chbd-cmp-communes-2020": commune_checks.py (Hautes-Alpes, data/commune-checks.csv, 05G01 CMP commune list).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12103,6 +12104,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "6f1a234074172ddb75478717e31776ccffe210564b63cd80bbb74d1965064d0a",
         "file": "ptsm58-2019.pdf",
+    },
+    "chbd-cmp-communes-2020": {
+        "name": "CH Buëch Durance, « Les communes du 05 et les CMP de rattachement », octobre 2020",
+        "title": "CH Buëch Durance, communes et CMP",
+        "edition": "octobre 2020",
+        "url": "https://www.chbd-laragne.fr/sites/default/files/chbd_laragne_fr/files/2020/2020-10/les_communes_du_05_et_les_cmp_de_rattachement.pdf",
+        "archive": "https://web.archive.org/web/20240518093039id_/https://www.chbd-laragne.fr/sites/default/files/chbd_laragne_fr/files/2020/2020-10/les_communes_du_05_et_les_cmp_de_rattachement.pdf",
+        "pinned": "archive",
+        "sha256": "eecbdb0668646cacb01b95a15eda71c0ff214ab38fb4b00bb2cf536d1347182b",
+        "file": "chbd-cmp-communes-2020.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
