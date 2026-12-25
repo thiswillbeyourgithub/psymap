@@ -13,9 +13,10 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
-from commune_checks import COMMUNE_TOOLS, EXCLUDED, SHOWN, CheckRow, cross_check, read_check_rows, spell_names, transcribed_docs  # noqa: E402
+from commune_checks import COMMUNE_TOOLS, EXCLUDED, SHOWN, CheckRow, code_sectors, cross_check, read_check_rows, spell_names, transcribed_docs  # noqa: E402
 from communes import normalize_name  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
+from street_tables import read_table  # noqa: E402
 from transcribed_cmps import source_page_text  # noqa: E402
 
 ROWS = read_check_rows()
@@ -136,14 +137,20 @@ def test_guide_communes_are_checked() -> None:
 def test_tool_cmps_are_sectors_of_their_department(key: str, france: dict) -> None:
     """Every sector a CMP of a commune search tool stands for exists, in the
     tool's department or given by the map to communes of it (the CH de
-    Lannemezan's 65G04 to the Comminges, in the Haute-Garonne)."""
+    Lannemezan's 65G04 to the Comminges, in the Haute-Garonne). A "coded"
+    tool's file names sectors itself: those not mapped by "cmps" count too."""
     tool = COMMUNE_TOOLS[key]
     near = {p[k] for e in france["communes"] if e["d"] in tool["depts"] for p in e["parts"] for k in "ac" if p.get(k)}
+    cmps = dict(tool["cmps"])
+    if tool.get("coded"):
+        cmps = {r["cmp"]: r["cmp"] for r in read_table(tool["file"])} | cmps
     assert not {
         n: c
-        for n, v in tool["cmps"].items()
-        for c in (v.values() if isinstance(v, dict) else [v])
-        if c is not None and (c not in france["sectors"] or (france["sectors"][c]["d"] not in tool["depts"] and c not in near))
+        for n, v in cmps.items()
+        for code in (v.values() if isinstance(v, dict) else [v])
+        if code is not None
+        for c in code_sectors(code)
+        if c not in france["sectors"] or (france["sectors"][c]["d"] not in tool["depts"] and c not in near)
     }
 
 

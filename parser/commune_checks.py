@@ -99,7 +99,10 @@ def code_sectors(code: str) -> list[str]:
 # "renames" the labels naming no commune of today (keyed with the postcode
 # when the bare name is a commune elsewhere), "depts" the departments
 # of its communes and "partial" whether it covers only part of them. The
-# edition is the date of the tool's page.
+# edition is the date of the tool's page. A "coded" tool (an AtlaSanté
+# layer, fetch_atlasante_communes.py, whose "layer" names the INSEE, name
+# and sector fields and "age" its age) gives sector codes as its CMPs, so
+# "cmps" holds only the codes to merge.
 COMMUNE_TOOLS: dict[str, dict] = {
     "pp33-secteurs": {
         "name": "recherche de secteur du GCS Psychiatrie Publique 33",
@@ -1880,6 +1883,51 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "Centre médico-psychologique (CMP) pour adultes, Savenay": None,
         },
     },
+    "ars-naq-adultes": {
+        "name": "sectorisation communale psychiatrique adulte de l'ARS Nouvelle-Aquitaine",
+        "title": "ARS Nouvelle-Aquitaine (AtlaSanté)",
+        # Catalogue record dates (2024-08-06 to 2024-08-20), « COG au 1er
+        # janvier 2024 ».
+        "edition": "août 2024",
+        "url": "https://catalogue.atlasante.fr/api/data/3556668a-11cf-4c6b-9cf0-7b51c66ec7e9?srs=EPSG:4326",
+        "link": "https://catalogue.atlasante.fr/geonetwork/srv/api/records/3556668a-11cf-4c6b-9cf0-7b51c66ec7e9",
+        # "{}" is the commune's INSEE code, stored as the check's page.
+        "at": "commune {} de la couche",
+        "sha256": "0d5357b420922100e84dea4f15ed238ce949fde33ce4e0bf2810f44ff92647fa",
+        "file": commune_tool_file("ars-naq-adultes"),
+        "depts": ["16", "17", "19", "23", "24", "33", "40", "47", "64", "79", "86", "87"],
+        "partial": False,
+        "renames": {"Saint-Philippe-d'Aiguille": "Saint-Philippe-d'Aiguilhe"},
+        "coded": True,
+        "layer": {"insee": "c_insee_com", "name": "c_nom", "code": "t1_code_psy_gen"},
+        "age": "a",
+        # The layer gives La Candelie's adult communes 47G02 to 47G04 only,
+        # ANAP 47G01 to 47G05 (a reorganisation): hospital level.
+        "cmps": {c: "47G01+47G02+47G03+47G04+47G05" for c in ["47G01", "47G02", "47G03", "47G04", "47G05"]},
+    },
+    "ars-naq-ij": {
+        "name": "sectorisation communale psychiatrique infanto-juvénile de l'ARS Nouvelle-Aquitaine",
+        "title": "ARS Nouvelle-Aquitaine (AtlaSanté)",
+        # Catalogue record dates (2024-08-06 to 2024-08-20), « COG au 1er
+        # janvier 2024 ».
+        "edition": "août 2024",
+        "url": "https://catalogue.atlasante.fr/api/data/374a0158-875b-43f9-9033-1a878386c14c?srs=EPSG:4326",
+        "link": "https://catalogue.atlasante.fr/geonetwork/srv/api/records/374a0158-875b-43f9-9033-1a878386c14c",
+        # "{}" is the commune's INSEE code, stored as the check's page.
+        "at": "commune {} de la couche",
+        "sha256": "35d180b1dbef70c5bf185bd554e5f0addfcadf43de1272615992dc71db8b3dbb",
+        "file": commune_tool_file("ars-naq-ij"),
+        "depts": ["16", "17", "19", "23", "24", "33", "40", "47", "64", "79", "86", "87"],
+        "partial": False,
+        "renames": {"Saint-Philippe-d'Aiguille": "Saint-Philippe-d'Aiguilhe"},
+        "coded": True,
+        "layer": {"insee": "c_insee_com", "name": "c_nom", "code": "t1_code_psy_infanto"},
+        "age": "c",
+        # La Candelie's children are 47I01 where ANAP has 47I02, and ARS
+        # « 86I03 » merges 86I01 and 86I02: hospital level. Bordeaux, which
+        # ANAP splits between four sectors, is « 33I08 », a code of no sector.
+        "cmps": {"47I01": "47I01+47I02", "47I02": "47I01+47I02", "86I03": "86I01+86I02", "33I08": None},
+    },
 }
 
 
@@ -2122,6 +2170,16 @@ def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dic
     >>> tool_doc(rows, entries, {"depts": ["63"], "cmps": {"CMP Riom": "63I02"}, "renames": {"CHAZELLES 63260": "Aubiat"}})
     {'63014': {'c': [('63I02', '18144')]}}
 
+    A "coded" tool names sectors, not CMPs: "cmps" then maps only the codes
+    to merge (sectors the hospital no longer splits by commune):
+
+    >>> entries = [{"insee": "47132", "name": "Lalandusse", "d": "47"}]
+    >>> rows = [{"id": "47132", "commune": "Lalandusse (47132)", "age": "a", "cmp": "47G04"}]
+    >>> tool_doc(rows, entries, {"depts": ["47"], "cmps": {}, "renames": {}, "coded": True})
+    {'47132': {'a': [('47G04', '47132')]}}
+    >>> tool_doc(rows, entries, {"depts": ["47"], "cmps": {"47G04": "47G01+47G04"}, "renames": {}, "coded": True})
+    {'47132': {'a': [('47G01+47G04', '47132')]}}
+
     Parameters
     ----------
     rows : list[dict[str, str]]
@@ -2150,10 +2208,11 @@ def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dic
     for r in rows:
         where = f"commune {r['id']} {r['commune']!r}"
         names = r["cmp"].split(" / ")
-        unknown = [n for n in names if n not in tool["cmps"]]
+        cmps = {n: n for n in names} | tool["cmps"] if tool.get("coded") else tool["cmps"]
+        unknown = [n for n in names if n not in cmps]
         if unknown:
             raise ValueError(f"{where}: CMP {unknown} missing from its COMMUNE_TOOLS cmps")
-        codes = [age_code(tool["cmps"][n], r["age"]) for n in names]
+        codes = [age_code(cmps[n], r["age"]) for n in names]
         if None in codes:
             continue
         if any((c[2] == "G") != (r["age"] == "a") for c in codes):
