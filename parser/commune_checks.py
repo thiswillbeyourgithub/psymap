@@ -1708,6 +1708,129 @@ COMMUNE_TOOLS: dict[str, dict] = {
             'CMP/CATTG "Préludes"': None,
         },
     },
+    "chu-montpellier-mpea": {
+        "name": "recherche de secteur de la MPEA du CHU de Montpellier",
+        "title": "CHU de Montpellier, MPEA",
+        # The page prints no date and sends no Last-Modified; its arrays are
+        # byte-identical in the Wayback Machine since 27/03/2023. A live tool
+        # without a date is cited with its consultation month.
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.chu-montpellier.fr/fr/mpea-217",
+        # A script of the page: the link opens the search.
+        "link": "https://www.chu-montpellier.fr/fr/mpea-217",
+        # "{}" is the commune label of the search, stored as the check's page.
+        "at": "commune {} de la recherche",
+        "sha256": "d3e4bd39880d201e74b548b7231669a02c380b65f2bd8ea2e00fc74143ba9fa4",
+        "file": commune_tool_file("montpellier"),
+        "depts": ["34", "30"],
+        # The child sectors of the CHU, Béziers, Sète (CH du Bassin de Thau) and
+        # Le Vigan (Mas Cavaillac) in the Hérault, and only the Gard communes of
+        # Le Vigan's block; Montpellier, split by quarter, is left out.
+        "partial": True,
+        # "Name (article)" labels, misspellings, villages and former communes ->
+        # commune of today (Carnon is a village of Mauguio, La Peyrade of
+        # Frontignan, Boirargues of Lattes; Saint-Christol and Vérargues form
+        # Entre-Vignes, Dio-et-Valquières is part of Lunas-les-Châteaux).
+        "renames": {
+            "AIRES (LES)": "Les Aires",
+            "BOISSIERE (LA)": "La Boissière",
+            "BOSC (LE)": "Le Bosc",
+            "BOUSQUET D`ORB (LE)": "Le Bousquet-d'Orb",
+            "CARNON": "Mauguio",
+            "CAUNETTE (LA)": "La Caunette",
+            "CAYLAR (LE)": "Le Caylar",
+            "CROS (LE)": "Le Cros",
+            "DIO ET VALQUIERES": "Lunas-les-Châteaux",
+            "FRONTIGNAN LA PEYRADE": "Frontignan",
+            "GALLARGUES": "Galargues",
+            "LA PEYRADE": "Frontignan",
+            "LA VACQUERIE": "La Vacquerie-et-Saint-Martin-de-Castries",
+            "LATTES BOIRARGUES": "Lattes",
+            "LE BOUSQUET DORB": "Le Bousquet-d'Orb",
+            "LIVINIERE (LA)": "La Livinière",
+            "LUNAS": "Lunas-les-Châteaux",
+            "MATELLES (LES)": "Les Matelles",
+            "NEFLIES": "Neffiès",
+            "NISSAN LES ENSERUNE": "Nissan-lez-Enserune",
+            "PLANS (LES)": "Les Plans",
+            "POUGET (LE)": "Le Pouget",
+            "POUJOL SUR ORB (LE)": "Le Poujol-sur-Orb",
+            "PRADAL (LE)": "Le Pradal",
+            "PUECH (LE)": "Le Puech",
+            "RIVES (LES)": "Les Rives",
+            "SAINT CHRISTOL": "Entre-Vignes",
+            "SAINT HYPPOLITE DU FORT": "Saint-Hippolyte-du-Fort",
+            "SAINT SATURNIN": "Saint-Saturnin-de-Lucian",
+            "TRIADOU (LE)": "Le Triadou",
+            "VACQUERIE ET ST MARTIN DE CASTRIES (LA)": "La Vacquerie-et-Saint-Martin-de-Castries",
+            "VERARGUES": "Entre-Vignes",
+        },
+        # Sector of each block of the page (the cmp column keeps its id), the
+        # sector of all its communes. The two "secteur1" blocks are MPEA 1
+        # (Saint Eloi / Lunel), "secteur2mtp" (MPEA 2, Peyre Plantade) and the
+        # CMPEA of Gignac share 34I02, the three "secteur3" ones are the CMPEA of
+        # Sète, Frontignan and Mèze. "secteur4beziers" reads "CH Bassin de Thau"
+        # but its phones are those of Béziers. Two communes of the Gignac block
+        # disagree with the map: Fos (34I04) and Saint-Bauzille-de-Putois (30I02).
+        "cmps": {
+            "secteur1mtp": "34I01",
+            "secteur1mtplunel": "34I01",
+            "secteur2mtp": "34I02",
+            "secteur3sete": "34I03",
+            "secteur3setefrontignan": "34I03",
+            "secteur3setemeze": "34I03",
+            "secteur4beziers": "34I04",
+            "secteurgignac": "34I02",
+            "secteurlevigan": "30I02",
+        },
+    },
+    "epsm-quimper-communes": {
+        "name": "recherche de CMP de l'EPSM Finistère Sud",
+        "title": "EPSM Finistère Sud (Quimper)",
+        # WordPress date of the two CSV files of the search (13/04/2026), also
+        # in their names.
+        "edition": "avril 2026",
+        "url": "https://www.epsm-quimper.fr/",
+        # A search block of the home page, without a link per commune.
+        "link": "https://www.epsm-quimper.fr/",
+        # "{}" is the commune label of the search, stored as the check's page.
+        "at": "commune {} de la recherche",
+        "sha256": "79c46c0c4a1ae4e1d4bb465ef3011a4b72aee232b4577826ec00f165dbb80d82",
+        "file": commune_tool_file("epsm-quimper"),
+        "depts": ["29"],
+        # The south of the Finistère only; Brest, Morlaix, Landerneau and
+        # Quimperlé's adult sector are other hospitals'. Quimper, split by
+        # street, is left out.
+        "partial": True,
+        # Former communes merged into their neighbour.
+        "renames": {"Rosporden- Kernevel": "Rosporden", "Treffiagat Léchiagat": "Treffiagat"},
+        # Sector of each CMP: the one whose ANAP structures include it, else that
+        # of its communes. CMP Hippodrome is a structure of 29G08 and 29G09 (the
+        # EPSM's "G89"): None. CMP Antonin Artaud is a 29G10 structure, though
+        # it also serves Guengat and Plogonnec (29G09 in the map). The child ties follow the leaflet of the child pole:
+        # CMPI Quimper 1 (whose ANAP structure "CMPI Quimper" is the 29I45 of
+        # Quimper city alone) and Quimper 2 serve 29I04 communes, Quimper 3
+        # 29I05 ones but Plomelin and Tourch (29I04 in the map). CMPI Châteaulin
+        # also serves Saint-Ségal (29I01 in the map).
+        "cmps": {
+            "CMP Antonin Artaud": "29G10",
+            "CMP Briec": "29G08",
+            "CMP Douarnenez": "29G09",
+            "CMP Hippodrome": None,
+            "CMP Kerarthur": "29G10",
+            "CMP Lidaps": "29G11",
+            "CMP Roger Gentis": "29G11",
+            "CMPI AUDIERNE": "29I04",
+            "CMPI Chateaulin": "29I04",
+            "CMPI Concarneau": "29I05",
+            "CMPI DOUARNENEZ": "29I04",
+            "CMPI QUIMPERLE": "29I05",
+            "CMPI Quimper 1": "29I04",
+            "CMPI Quimper 2": "29I04",
+            "CMPI Quimper 3": "29I05",
+            "CMPI SCAER": "29I05",
+        },
+    },
 }
 
 
