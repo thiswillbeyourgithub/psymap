@@ -819,6 +819,64 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "CMP le Trident": "13I09",
         },
     },
+    "loiret-communes": {
+        "name": "recherche « Où consulter ? » de l’EPSM du Loiret Georges Daumézon",
+        "title": "EPSM du Loiret Georges Daumézon",
+        # wp-json modified of the page: 2018-07-13.
+        "edition": "juillet 2018",
+        "url": "https://www.epsm-loiret.fr/ou-consulter/",
+        # A POST form: the link opens the search.
+        "link": "https://www.epsm-loiret.fr/ou-consulter/",
+        "at": "commune n° {} de la recherche",
+        "sha256": "b4b2bf85703a2dcb277500d62bc30ad8fc219e3545452a0611e344af660a7ddc",
+        "file": commune_tool_file("loiret"),
+        "depts": ["45"],
+        # The Montargois (45G06, 45I03) and the children of the Giennois are not
+        # answered, and Orléans is split by street (left out).
+        "partial": True,
+        # Former communes and misspellings of the tool -> commune of today.
+        "renames": {
+            "Boiscommun-Chemault": "Boiscommun",
+            "Bougy-Lez-Neuvile": "Bougy-lez-Neuville",
+            "Bray-en-Val": "Bray-Saint-Aignan",
+            "Courcelles": "Courcelles-le-Roi",
+            "Crottes-en-Pithiveraies": "Crottes-en-Pithiverais",
+            "Malesherbes": "Le Malesherbois",
+            "Neuville-sur-Essonne-(la)": "La Neuville-sur-Essonne",
+            "Ouvrouer-des-Champs": "Ouvrouer-les-Champs",
+            "Pouily-les-Gien": "Poilly-lez-Gien",
+            "Rechebien": "Rebréchien",
+            "Saint-Florent": "Saint-Florent-le-Jeune",
+        },
+        # Sector of each CMP: the ANAP structures of the sector, which all its
+        # communes follow for the adults. The child search names "(enfants)" are
+        # ours. None: the communes of the CMP split between 45I01 and 45I02 (Saran
+        # and Châteauneuf are ANAP structures of 45I02, but the search also sends
+        # them the west of 45I01 and the south bank of the Loire; Saint-Jean-de-la-
+        # Ruelle is no ANAP structure). Fleury Emile Zola: 8 of its 9 communes.
+        "cmps": {
+            "CMP Saran Chêne Maillard": "45G01",
+            "CMP Fleury Pablo Picasso": "45G01",
+            "CMP Meung sur Loire": "45G02",
+            "CMP Orléans Frantz Fanon": "45G02",
+            "CMP Orléans Chanzy": "45G03",
+            "CMP Châteauneuf sur Loire": "45G04",
+            "CMP Saint Jean de Braye": "45G04",
+            "CMP Orléans La Source": "45G05",
+            "CMP Gien": "45G07",
+            "CMP Sully sur Loire": "45G07",
+            "CMP Pithiviers": "45G08",
+            "CMP Meung Sur Loire (enfants)": "45I01",
+            "CMP Orléans La Bascule (enfants)": "45I01",
+            "CATTG Orléans Bourgogne (enfants)": "45I02",
+            "CMP Fleury Emile Zola (enfants)": "45I02",
+            "CMP Orléans Bourgogne (enfants)": "45I02",
+            "CMP Pithiviers (enfants)": "45I02",
+            "CMP Châteauneuf sur Loire (enfants)": None,
+            "CMP Saint Jean de la Ruelle (enfants)": None,
+            "CMP Saran (enfants)": None,
+        },
+    },
 }
 
 

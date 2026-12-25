@@ -1,0 +1,442 @@
+id,commune,age,cmp
+1228,Adon,a,CMP Gien
+1229,Aillant-sur-Milleron,a,CMP Gien
+1230,Andonville,a,CMP Pithiviers
+1230,Andonville,c,CMP Pithiviers (enfants)
+3456,Ardon,a,CMP Orléans La Source
+3456,Ardon,c,CMP Orléans La Bascule (enfants)
+1231,Artenay,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1231,Artenay,c,CMP Saran (enfants)
+1232,Aschères-le-Marché,a,CMP Pithiviers
+1232,Aschères-le-Marché,c,CMP Pithiviers (enfants)
+1233,Ascoux,a,CMP Pithiviers
+1233,Ascoux,c,CMP Pithiviers (enfants)
+1234,Attray,a,CMP Pithiviers
+1234,Attray,c,CMP Pithiviers (enfants)
+1235,Audeville,a,CMP Pithiviers
+1235,Audeville,c,CMP Pithiviers (enfants)
+1236,Augerville-la-Rivière,a,CMP Pithiviers
+1236,Augerville-la-Rivière,c,CMP Pithiviers (enfants)
+1237,Aulnay-la-Riviere,a,CMP Pithiviers
+1237,Aulnay-la-Riviere,c,CMP Pithiviers (enfants)
+1238,Autruy-sur-Juine,a,CMP Pithiviers
+1238,Autruy-sur-Juine,c,CMP Pithiviers (enfants)
+1239,Autry-le-Châtel,a,CMP Gien
+1240,Auxy,a,CMP Pithiviers
+1240,Auxy,c,CMP Pithiviers (enfants)
+1241,Baccon,a,CMP Meung sur Loire
+1241,Baccon,c,CMP Meung Sur Loire (enfants)
+1242,Barville-en-Gâtinais,a,CMP Pithiviers
+1242,Barville-en-Gâtinais,c,CMP Pithiviers (enfants)
+1243,Batilly-en-Gâtinais,a,CMP Pithiviers
+1243,Batilly-en-Gâtinais,c,CMP Pithiviers (enfants)
+1244,Batilly-en-Puisaye,a,CMP Gien
+1245,Baule,a,CMP Meung sur Loire
+1245,Baule,c,CMP Meung Sur Loire (enfants)
+1246,Bazoches-les-Gallerandes,a,CMP Pithiviers
+1246,Bazoches-les-Gallerandes,c,CMP Pithiviers (enfants)
+1247,Beaugency,a,CMP Meung sur Loire
+1247,Beaugency,c,CMP Meung Sur Loire (enfants)
+1248,Beaulieu-sur-Loire,a,CMP Gien
+1249,Beaune-la-Rolande,a,CMP Pithiviers
+1249,Beaune-la-Rolande,c,CMP Pithiviers (enfants)
+1251,Boigny-sur-Bionne,a,CMP Saint Jean de Braye
+1251,Boigny-sur-Bionne,c,CATTG Orléans Bourgogne (enfants)
+1252,Boiscommun-Chemault,a,CMP Pithiviers
+1252,Boiscommun-Chemault,c,CMP Pithiviers (enfants)
+1253,Boismorand,a,CMP Gien
+1254,Boisseaux,a,CMP Pithiviers
+1254,Boisseaux,c,CMP Pithiviers (enfants)
+1255,Bondaroy,a,CMP Pithiviers
+1255,Bondaroy,c,CMP Pithiviers (enfants)
+1257,Bonny-sur-Loire,a,CMP Gien
+1256,Bonnée,a,CMP Sully sur Loire
+1258,Bordeaux-en-Gâtinais,a,CMP Pithiviers
+1258,Bordeaux-en-Gâtinais,c,CMP Pithiviers (enfants)
+1259,Bou,a,CMP Saint Jean de Braye
+1259,Bou,c,CATTG Orléans Bourgogne (enfants)
+1260,Bougy-Lez-Neuvile,a,CMP Fleury Pablo Picasso
+1260,Bougy-Lez-Neuvile,c,CMP Pithiviers (enfants) / CMP Fleury Emile Zola (enfants)
+1261,Bouilly-en-Gâtinais,a,CMP Pithiviers
+1261,Bouilly-en-Gâtinais,c,CMP Pithiviers (enfants)
+1262,Boulay-Les-Barres,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1262,Boulay-Les-Barres,c,CMP Saint Jean de la Ruelle (enfants) / CMP Saran (enfants)
+1263,Bouzonville-aux-Bois,a,CMP Pithiviers
+1263,Bouzonville-aux-Bois,c,CMP Pithiviers (enfants)
+1264,Bouzy-La-Forêt,a,CMP Châteauneuf sur Loire
+1264,Bouzy-La-Forêt,c,CMP Châteauneuf sur Loire (enfants)
+1265,Boynes,a,CMP Pithiviers
+1265,Boynes,c,CMP Pithiviers (enfants)
+1250,Boësses,a,CMP Pithiviers
+1250,Boësses,c,CMP Pithiviers (enfants)
+1266,Bray-en-Val,a,CMP Sully sur Loire
+1267,Breteau,a,CMP Gien
+1268,Briare,a,CMP Gien
+1269,Briarres-sur-Essonne,a,CMP Pithiviers
+1269,Briarres-sur-Essonne,c,CMP Pithiviers (enfants)
+1270,Bricy,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1270,Bricy,c,CMP Saint Jean de la Ruelle (enfants) / CMP Saran (enfants)
+1271,Bromeilles,a,CMP Pithiviers
+1271,Bromeilles,c,CMP Pithiviers (enfants)
+1272,Bucy-Le-Roi,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1272,Bucy-Le-Roi,c,CMP Saran (enfants)
+1273,Bucy-Saint-Liphard,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1273,Bucy-Saint-Liphard,c,CMP Meung Sur Loire (enfants) / CMP Saran (enfants)
+1281,Cercottes,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1281,Cercottes,c,CMP Saran (enfants)
+1282,Cerdon,a,CMP Sully sur Loire
+1283,Cernoy-en-Berry,a,CMP Gien
+1286,Chailly-en-Gatinais,a,CMP Sully sur Loire
+1287,Chaingy,a,CMP Meung sur Loire
+1287,Chaingy,c,CMP Meung Sur Loire (enfants)
+1288,Chambon-la-Forêt,a,CMP Pithiviers
+1288,Chambon-la-Forêt,c,CMP Pithiviers (enfants)
+1289,Champoulet,a,CMP Gien
+1290,Chanteau,a,CMP Fleury Pablo Picasso
+1290,Chanteau,c,CMP Fleury Emile Zola (enfants) / CMP Saran (enfants)
+1291,Charmont-en-Beauce,a,CMP Pithiviers
+1291,Charmont-en-Beauce,c,CMP Pithiviers (enfants)
+1292,Charsonville,a,CMP Meung sur Loire
+1292,Charsonville,c,CMP Meung Sur Loire (enfants)
+1295,Chatenoy,a,CMP Châteauneuf sur Loire
+1297,Chatillon-le-Roi,a,CMP Pithiviers
+1297,Chatillon-le-Roi,c,CMP Pithiviers (enfants)
+1300,Chaussy,a,CMP Pithiviers
+1300,Chaussy,c,CMP Pithiviers (enfants)
+1302,Chevilly,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1302,Chevilly,c,CMP Saran (enfants)
+1303,Chilleurs-aux-Bois,a,CMP Pithiviers
+1303,Chilleurs-aux-Bois,c,CMP Pithiviers (enfants) / CMP Fleury Emile Zola (enfants)
+1294,Châteauneuf-sur-loire,a,CMP Châteauneuf sur Loire
+1294,Châteauneuf-sur-loire,c,CMP Châteauneuf sur Loire (enfants)
+1296,Châtillon-Coligny,a,CMP Gien
+1299,Châtillon-sur-Loire,a,CMP Gien
+1301,Chécy,a,CMP Saint Jean de Braye
+1301,Chécy,c,CATTG Orléans Bourgogne (enfants)
+1304,Cléry-Saint-André,a,CMP Meung sur Loire
+1304,Cléry-Saint-André,c,CMP Meung Sur Loire (enfants)
+1305,Coinces,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1305,Coinces,c,CMP Saran (enfants)
+1306,Combleux,a,CMP Saint Jean de Braye
+1306,Combleux,c,CMP Orléans Bourgogne (enfants)
+1307,Combreux,a,CMP Châteauneuf sur Loire
+1308,Cortrat,a,CMP Gien
+1309,Coudray,a,CMP Pithiviers
+1310,Coudroy,a,CMP Sully sur Loire
+1311,Coullons,a,CMP Gien
+1312,Coulmiers,a,CMP Meung sur Loire
+1312,Coulmiers,c,CMP Meung Sur Loire (enfants)
+1313,Courcelles,a,CMP Pithiviers
+1313,Courcelles,c,CMP Pithiviers (enfants)
+1314,Courcy-aux-Loges,a,CMP Pithiviers
+1314,Courcy-aux-Loges,c,CMP Pithiviers (enfants)
+1315,Cravant,a,CMP Meung sur Loire
+1315,Cravant,c,CMP Meung Sur Loire (enfants)
+1316,Crottes-en-Pithiveraies,a,CMP Pithiviers
+1316,Crottes-en-Pithiveraies,c,CMP Pithiviers (enfants)
+1285,Césarville-Dossainville,a,CMP Pithiviers
+1285,Césarville-Dossainville,c,CMP Pithiviers (enfants)
+1317,Dadonville,a,CMP Pithiviers
+1317,Dadonville,c,CMP Pithiviers (enfants)
+1318,Dammarie-en-Puisaye,a,CMP Gien
+1319,Dammarie-sur-Loing,a,CMP Gien
+1320,Dampierre-en-Burly,a,CMP Sully sur Loire
+1321,Darvoy,c,CMP Châteauneuf sur Loire (enfants)
+1322,Desmonts,a,CMP Pithiviers
+1322,Desmonts,c,CMP Pithiviers (enfants)
+1323,Dimancheville,a,CMP Pithiviers
+1323,Dimancheville,c,CMP Pithiviers (enfants)
+1324,Donnery,a,CMP Saint Jean de Braye
+1324,Donnery,c,CATTG Orléans Bourgogne (enfants)
+1325,Dry,a,CMP Meung sur Loire
+1325,Dry,c,CMP Meung Sur Loire (enfants)
+1328,Engenville,a,CMP Pithiviers
+1328,Engenville,c,CMP Pithiviers (enfants)
+1330,Erceville,a,CMP Pithiviers
+1330,Erceville,c,CMP Pithiviers (enfants)
+1331,Escrennes,a,CMP Pithiviers
+1331,Escrennes,c,CMP Pithiviers (enfants)
+1332,Escrignelles,a,CMP Gien
+1333,Estouy,a,CMP Pithiviers
+1333,Estouy,c,CMP Pithiviers (enfants)
+1334,Faverelles,a,CMP Gien
+1335,Fay-aux-Loges,a,CMP Châteauneuf sur Loire
+1335,Fay-aux-Loges,c,CATTG Orléans Bourgogne (enfants)
+1336,Feins-en-Gâtinais,a,CMP Gien
+3457,Ferolles,a,CMP Orléans La Source
+3457,Ferolles,c,CMP Châteauneuf sur Loire (enfants)
+1337,Fleury-Les-aubrais,a,CMP Fleury Pablo Picasso
+1337,Fleury-Les-aubrais,c,CMP Fleury Emile Zola (enfants) / CMP Saran (enfants)
+1338,Gaubertin,a,CMP Pithiviers
+1338,Gaubertin,c,CMP Pithiviers (enfants)
+1340,Germigny-Des-Près,a,CMP Châteauneuf sur Loire
+1341,Gidy,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1341,Gidy,c,CMP Saran (enfants)
+1342,Gien,a,CMP Gien
+1343,Givraines,a,CMP Pithiviers
+1343,Givraines,c,CMP Pithiviers (enfants)
+1344,Grangermont,a,CMP Pithiviers
+1344,Grangermont,c,CMP Pithiviers (enfants)
+1345,Greneville-en-Beauce,a,CMP Pithiviers
+1345,Greneville-en-Beauce,c,CMP Pithiviers (enfants)
+1346,Guigneville,a,CMP Pithiviers
+1346,Guigneville,c,CMP Pithiviers (enfants)
+1347,Guilly,a,CMP Sully sur Loire
+1339,Gémigny,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1339,Gémigny,c,CMP Meung Sur Loire (enfants) / CMP Saran (enfants)
+1349,Huisseau-sur-Mauves,a,CMP Meung sur Loire
+1349,Huisseau-sur-Mauves,c,CMP Meung Sur Loire (enfants)
+1348,Huêtre,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1348,Huêtre,c,CMP Saran (enfants)
+1350,Ingrannes,a,CMP Fleury Pablo Picasso
+1350,Ingrannes,c,CMP Châteauneuf sur Loire (enfants)
+1351,Ingré,a,CMP Saran Chêne Maillard
+1351,Ingré,c,CMP Saint Jean de la Ruelle (enfants) / CMP Saran (enfants)
+1352,Intville-la-Guétard,a,CMP Pithiviers
+1352,Intville-la-Guétard,c,CMP Pithiviers (enfants)
+1353,Isdes,a,CMP Sully sur Loire
+1354,Jargeau,a,CMP Orléans La Source
+1354,Jargeau,c,CMP Châteauneuf sur Loire (enfants) / CMP Orléans La Bascule (enfants)
+1355,Jouy-en-Pithiverais,a,CMP Pithiviers
+1355,Jouy-en-Pithiverais,c,CMP Pithiviers (enfants)
+1356,Jouy-le-Potier,a,CMP Meung sur Loire / CMP Orléans La Source
+1356,Jouy-le-Potier,c,CMP Meung Sur Loire (enfants)
+1357,Juranville,a,CMP Pithiviers
+1357,Juranville,c,CMP Pithiviers (enfants)
+1358,La-Bussière,a,CMP Gien
+1360,La-Chapelle-Onzerain,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1360,La-Chapelle-Onzerain,c,CMP Saran (enfants)
+1361,La-Chapelle-Saint-Mesmin,a,CMP Fleury Pablo Picasso
+1361,La-Chapelle-Saint-Mesmin,c,CMP Meung Sur Loire (enfants)
+1362,La-Chapelle-sur-Aveyron,a,CMP Gien
+1363,La-Cour-Marigny,a,CMP Sully sur Loire
+3458,La-Ferté-Saint-Aubin,a,CMP Orléans La Source
+3458,La-Ferté-Saint-Aubin,c,CMP Orléans La Bascule (enfants)
+1364,La-Neuville-sur-Essonne,c,CMP Pithiviers (enfants)
+1365,Laas,a,CMP Pithiviers
+1365,Laas,c,CMP Pithiviers (enfants)
+1366,Labrosse,a,CMP Pithiviers
+1367,Lailly-en-Val,a,CMP Meung sur Loire
+1367,Lailly-en-Val,c,CMP Meung Sur Loire (enfants)
+1368,Langesse,a,CMP Gien
+1369,Le-Bardon,a,CMP Meung sur Loire
+1369,Le-Bardon,c,CMP Meung Sur Loire (enfants)
+1371,Le-Malesherbois,c,CMP Pithiviers (enfants)
+1372,Le-Moulinet-sur-Solin,a,CMP Gien
+1370,Le-charme,a,CMP Gien
+1374,Les-Bordes,a,CMP Sully sur Loire
+1375,Les-Choux,a,CMP Gien
+1376,Ligny-le-Ribault-,a,CMP Orléans La Source
+1376,Ligny-le-Ribault-,c,CMP Meung Sur Loire (enfants)
+1377,Lion-en-Beauce,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1377,Lion-en-Beauce,c,CMP Saran (enfants)
+1378,Lion-en-Sullias,a,CMP Sully sur Loire
+1379,Lorcy,a,CMP Pithiviers
+1379,Lorcy,c,CMP Pithiviers (enfants)
+1380,Lorris,a,CMP Sully sur Loire
+1381,Loury,a,CMP Fleury Pablo Picasso
+1381,Loury,c,CMP Orléans Bourgogne (enfants)
+1373,Léouville,a,CMP Pithiviers
+1373,Léouville,c,CMP Pithiviers (enfants)
+1382,Mainvilliers,a,CMP Pithiviers
+1383,Malesherbes,a,CMP Pithiviers
+1384,Manchecourt,a,CMP Pithiviers
+3459,Marcilly-en-Villette,a,CMP Orléans La Source
+3459,Marcilly-en-Villette,c,CMP Orléans La Bascule (enfants)
+1385,Mardié,a,CMP Saint Jean de Braye
+1385,Mardié,c,CMP Orléans Bourgogne (enfants)
+1386,Mareau-aux-Bois,a,CMP Pithiviers
+1386,Mareau-aux-Bois,c,CMP Pithiviers (enfants)
+1387,Mareau-aux-Prés,a,CMP Meung sur Loire
+1387,Mareau-aux-Prés,c,CMP Meung Sur Loire (enfants)
+1388,Marigny-les-usages,a,CMP Saint Jean de Braye
+1388,Marigny-les-usages,c,CATTG Orléans Bourgogne (enfants)
+1389,Marsainvilliers,a,CMP Pithiviers
+1389,Marsainvilliers,c,CMP Pithiviers (enfants)
+3460,Menestreau-en-Villette,a,CMP Orléans La Source
+3460,Menestreau-en-Villette,c,CMP Orléans La Bascule (enfants)
+1390,Messas,a,CMP Meung sur Loire
+1390,Messas,c,CMP Meung Sur Loire (enfants)
+1391,Meung-sur-Loire,a,CMP Meung sur Loire
+1391,Meung-sur-Loire,c,CMP Meung Sur Loire (enfants)
+1393,Montbarrois,a,CMP Pithiviers
+1393,Montbarrois,c,CMP Pithiviers (enfants)
+1394,Montbouy,a,CMP Gien
+1395,Montcresson,a,CMP Gien
+1396,Montereau,a,CMP Sully sur Loire
+1397,Montigny,a,CMP Pithiviers
+1397,Montigny,c,CMP Pithiviers (enfants)
+1398,Montliard,a,CMP Pithiviers
+1398,Montliard,c,CMP Pithiviers (enfants)
+1399,Morville-en-Beauce,a,CMP Pithiviers
+1399,Morville-en-Beauce,c,CMP Pithiviers (enfants)
+1392,Mézières-lez-Cléry,a,CMP Meung sur Loire
+1392,Mézières-lez-Cléry,c,CMP Meung Sur Loire (enfants)
+1400,Nancray-sur-Rimarde,a,CMP Pithiviers
+1400,Nancray-sur-Rimarde,c,CMP Pithiviers (enfants)
+1401,Nangeville,a,CMP Pithiviers
+1402,Neuville-aux-Bois,a,CMP Fleury Pablo Picasso
+1402,Neuville-aux-Bois,c,CMP Fleury Emile Zola (enfants) / CMP Saran (enfants)
+1403,Neuville-sur-Essonne-(la),a,CMP Pithiviers
+3463,Neuvy-en-Sullias,c,CMP Châteauneuf sur Loire (enfants)
+1404,Nevoy,a,CMP Gien
+1405,Nibelle,a,CMP Pithiviers
+1405,Nibelle,c,CMP Pithiviers (enfants)
+1406,Nogent-sur-Vernisson,a,CMP Gien
+1407,Noyers,a,CMP Sully sur Loire
+1408,Oison,a,CMP Pithiviers
+1408,Oison,c,CMP Pithiviers (enfants)
+3482,Olivet,a,CMP Orléans Frantz Fanon
+3482,Olivet,c,CMP Orléans La Bascule (enfants)
+1409,Ondreville-sur-Essonne,a,CMP Pithiviers
+1409,Ondreville-sur-Essonne,c,CMP Pithiviers (enfants)
+1411,Ormes,a,CMP Saran Chêne Maillard
+1411,Ormes,c,CMP Saint Jean de la Ruelle (enfants) / CMP Saran (enfants)
+1412,Orveau-Bellesauve,a,CMP Pithiviers
+1413,Orville,a,CMP Pithiviers
+1413,Orville,c,CMP Pithiviers (enfants)
+1414,Ousson-sur-Loire,a,CMP Gien
+1415,Oussoy-en-Gatinais,a,CMP Sully sur Loire
+1416,Outarville,a,CMP Pithiviers
+1416,Outarville,c,CMP Pithiviers (enfants)
+3479,Ouvrouer-des-Champs,a,CMP Orléans La Source
+1417,Ouzouer-des-Champs,a,CMP Sully sur Loire
+1418,Ouzouer-sur-Loire,a,CMP Sully sur Loire
+1419,Ouzouer-sur-Trézée,a,CMP Gien
+1420,Pannecières,a,CMP Pithiviers
+1420,Pannecières,c,CMP Pithiviers (enfants)
+1421,Patay,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1421,Patay,c,CMP Fleury Emile Zola (enfants) / CMP Saran (enfants)
+1422,Pierrefitte-ès-Bois,a,CMP Gien
+1423,Pithiviers,a,CMP Pithiviers
+1423,Pithiviers,c,CMP Pithiviers (enfants)
+1424,Pithiviers-le-vieil,a,CMP Pithiviers
+1424,Pithiviers-le-vieil,c,CMP Pithiviers (enfants)
+1425,Pouily-les-Gien,a,CMP Gien
+1426,Presnoy,a,CMP Sully sur Loire
+1427,Pressigny-les-Pins,a,CMP Gien
+1428,Puiseaux,a,CMP Pithiviers
+1428,Puiseaux,c,CMP Pithiviers (enfants)
+1429,Ramoulu,a,CMP Pithiviers
+1429,Ramoulu,c,CMP Pithiviers (enfants)
+1430,Rebrechien,c,CMP Orléans Bourgogne (enfants)
+1431,Rechebien,a,CMP Fleury Pablo Picasso
+1432,Rouvray-Sainte-Croix,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1432,Rouvray-Sainte-Croix,c,CMP Saran (enfants)
+1433,Rouvres-Saint-Jean,a,CMP Pithiviers
+1433,Rouvres-Saint-Jean,c,CMP Pithiviers (enfants)
+1434,Rozières-en-Beauce,a,CMP Meung sur Loire
+1434,Rozières-en-Beauce,c,CMP Meung Sur Loire (enfants)
+1435,Ruan,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1435,Ruan,c,CMP Saran (enfants)
+1436,Saint-Aignan-Des-guès,a,CMP Châteauneuf sur Loire
+1437,Saint-Aignan-le-Jaillard,a,CMP Sully sur Loire
+1438,Saint-Ay,a,CMP Meung sur Loire
+1438,Saint-Ay,c,CMP Meung Sur Loire (enfants)
+1439,Saint-Benoit-sur-Loire,a,CMP Sully sur Loire
+1440,Saint-Brisson-sur-Loire,a,CMP Gien
+3468,Saint-Cyr-en-Val,a,CMP Orléans La Source
+3468,Saint-Cyr-en-Val,c,CMP Orléans La Bascule (enfants)
+1441,Saint-Denis-de-L’Hôtel,a,CMP Châteauneuf sur Loire
+1441,Saint-Denis-de-L’Hôtel,c,CMP Châteauneuf sur Loire (enfants)
+3469,Saint-Denis-en-Val,a,CMP Orléans La Source
+3469,Saint-Denis-en-Val,c,CMP Orléans La Bascule (enfants)
+1442,Saint-Firmin-sur-Loire,a,CMP Gien
+1443,Saint-Florent,a,CMP Sully sur Loire
+1444,Saint-Gondon,a,CMP Gien
+3470,Saint-Hilaire-Saint-Mesmin,a,CMP Orléans Frantz Fanon
+3470,Saint-Hilaire-Saint-Mesmin,c,CMP Orléans La Bascule (enfants)
+1445,Saint-Hilaire-sur-Puiseaux,a,CMP Sully sur Loire
+1446,Saint-Jean-de-Braye,a,CMP Saint Jean de Braye
+1446,Saint-Jean-de-Braye,c,CMP Orléans Bourgogne (enfants)
+1447,Saint-Jean-de-la-Ruelle,a,CMP Orléans Chanzy
+1447,Saint-Jean-de-la-Ruelle,c,CMP Saint Jean de la Ruelle (enfants) / CMP Saran (enfants)
+3486,Saint-Jean-le-Blanc,a,CMP Orléans La Source
+3486,Saint-Jean-le-Blanc,c,CMP Orléans La Bascule (enfants)
+1448,Saint-Loup-des-Vignes,a,CMP Pithiviers
+1448,Saint-Loup-des-Vignes,c,CMP Pithiviers (enfants)
+1449,Saint-Lyé-la-Forêt,a,CMP Fleury Pablo Picasso
+1449,Saint-Lyé-la-Forêt,c,CMP Fleury Emile Zola (enfants) / CMP Saran (enfants)
+1450,Saint-Martin-d’Abbat,a,CMP Châteauneuf sur Loire
+1450,Saint-Martin-d’Abbat,c,CMP Châteauneuf sur Loire (enfants)
+1451,Saint-Martin-sur-Ocre,a,CMP Gien
+1452,Saint-Maurice-sur-Aveyron,a,CMP Gien
+1453,Saint-Michel,a,CMP Pithiviers
+1453,Saint-Michel,c,CMP Pithiviers (enfants)
+3471,Saint-Pryve-Saint-Mesmin,a,CMP Orléans Frantz Fanon
+3471,Saint-Pryve-Saint-Mesmin,c,CMP Orléans La Bascule (enfants)
+1455,Saint-Père-sur-Loire,a,CMP Sully sur Loire
+1454,Saint-Péravy-la-Colombe,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1454,Saint-Péravy-la-Colombe,c,CMP Saran (enfants)
+1456,Saint-Sigismond,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1456,Saint-Sigismond,c,CMP Saran (enfants)
+1457,Sainte-Geneviève-des-Bois,a,CMP Gien
+3461,Sandillon,a,CMP Orléans La Source
+3461,Sandillon,c,CMP Orléans La Bascule (enfants)
+1458,Santeau,a,CMP Pithiviers
+1458,Santeau,c,CMP Pithiviers (enfants)
+1459,Saran,a,CMP Saran Chêne Maillard
+1459,Saran,c,CMP Fleury Emile Zola (enfants) / CMP Saran (enfants)
+1460,Seichebrières,a,CMP Châteauneuf sur Loire
+1460,Seichebrières,c,CMP Châteauneuf sur Loire (enfants)
+1461,Semoy,a,CMP Saint Jean de Braye
+1461,Semoy,c,CMP Châteauneuf sur Loire (enfants) / CMP Fleury Emile Zola (enfants) / CMP Saran (enfants)
+3462,Sennely,a,CMP Orléans La Source
+3462,Sennely,c,CMP Orléans La Bascule (enfants)
+1462,Sermaises,a,CMP Pithiviers
+1462,Sermaises,c,CMP Pithiviers (enfants)
+3472,Sigloy,a,CMP Orléans La Source
+3472,Sigloy,c,CMP Châteauneuf sur Loire (enfants) / CMP Orléans La Bascule (enfants)
+1463,Sougy,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1463,Sougy,c,CMP Saran (enfants)
+1464,Sully-La-Chapelle,a,CMP Fleury Pablo Picasso
+1464,Sully-La-Chapelle,c,CMP Châteauneuf sur Loire (enfants)
+1465,Sully-sur-Loire,a,CMP Sully sur Loire
+1466,Sury-aux-Bois,a,CMP Châteauneuf sur Loire
+1466,Sury-aux-Bois,c,CMP Châteauneuf sur Loire (enfants)
+1467,Tavers,a,CMP Meung sur Loire
+1467,Tavers,c,CMP Meung Sur Loire (enfants)
+1468,Thignonville,a,CMP Pithiviers
+1468,Thignonville,c,CMP Pithiviers (enfants)
+1469,Thimory,a,CMP Sully sur Loire
+1470,Thou,a,CMP Gien
+3473,Tigy,a,CMP Orléans La Source
+3473,Tigy,c,CMP Châteauneuf sur Loire (enfants)
+1471,Tivernon,a,CMP Pithiviers
+1471,Tivernon,c,CMP Pithiviers (enfants)
+1472,Tournoisis,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1472,Tournoisis,c,CMP Saran (enfants)
+1473,Trainou,a,CMP Fleury Pablo Picasso
+1473,Trainou,c,CATTG Orléans Bourgogne (enfants)
+1474,Trinay,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1474,Trinay,c,CMP Saran (enfants)
+3480,Vannes-sur-Cosson,a,CMP Orléans La Source
+3480,Vannes-sur-Cosson,c,CMP Châteauneuf sur Loire (enfants)
+1475,Varennes-Changy,a,CMP Sully sur Loire
+1476,Vennecy,a,CMP Fleury Pablo Picasso
+1476,Vennecy,c,CATTG Orléans Bourgogne (enfants)
+1477,Vieilles-Maisons-sur-Joudry,a,CMP Sully sur Loire
+3474,Vienne-en-Val,a,CMP Orléans La Source
+3474,Vienne-en-Val,c,CMP Châteauneuf sur Loire (enfants)
+1478,Viglain,a,CMP Sully sur Loire
+1479,Villamblain,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1479,Villamblain,c,CMP Saran (enfants)
+1480,Villemurlin,a,CMP Sully sur Loire
+1481,Villeneuve-sur-Conie,a,CMP Saran Chêne Maillard / CMP Meung sur Loire
+1481,Villeneuve-sur-Conie,c,CMP Saran (enfants)
+1482,Villereau,a,CMP Fleury Pablo Picasso
+1482,Villereau,c,CMP Fleury Emile Zola (enfants) / CMP Saran (enfants)
+1483,Villorceau,a,CMP Meung sur Loire
+1483,Villorceau,c,CMP Meung Sur Loire (enfants)
+1484,Vitry-aux-Loges,a,CMP Châteauneuf sur Loire
+1484,Vitry-aux-Loges,c,CMP Châteauneuf sur Loire (enfants)
+1485,Vrigny,a,CMP Pithiviers
+1485,Vrigny,c,CMP Pithiviers (enfants)
+1486,Yèvre-la-Ville,a,CMP Pithiviers
+1486,Yèvre-la-Ville,c,CMP Pithiviers (enfants)
+1326,Échilleuses,a,CMP Pithiviers
+1326,Échilleuses,c,CMP Pithiviers (enfants)
+1327,Égry,a,CMP Pithiviers
+1327,Égry,c,CMP Pithiviers (enfants)
+1329,Épieds-en-Beauce,a,CMP Meung sur Loire
+1329,Épieds-en-Beauce,c,CMP Meung Sur Loire (enfants)
