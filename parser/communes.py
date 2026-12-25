@@ -72,6 +72,16 @@ def normalize_name(name: str) -> str:
     return name
 
 
+def postcodes(communes: dict[str, list[dict]]) -> dict[tuple[str, str], str]:
+    """
+    (department, normalized commune name) -> first postcode of the commune.
+
+    >>> postcodes({"67": [{"nom": "Val-de-Moder", "codesPostaux": ["67350", "67590"]}]})
+    {('67', 'val de moder'): '67350'}
+    """
+    return {(d, normalize_name(c["nom"])): c["codesPostaux"][0] for d, found in communes.items() for c in found}
+
+
 def split_part(label: str) -> tuple[str, str]:
     """
     Split a guide commune label into the commune and the part of it.

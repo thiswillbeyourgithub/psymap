@@ -47,7 +47,7 @@ from loguru import logger
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
-from communes import normalize_name  # noqa: E402
+from communes import normalize_name, postcodes  # noqa: E402
 from downloads import get  # noqa: E402
 from fetch_mulhouse_streets import redirects  # noqa: E402
 from paths import COMMUNES_FILE  # noqa: E402
@@ -72,16 +72,6 @@ def page_dept(page: str) -> str | None:
     ('67', '68', None)
     """
     return next((d for start, d in PAGE_DEPTS.items() if page.startswith(start)), None)
-
-
-def postcodes(communes: dict[str, list[dict]]) -> dict[tuple[str, str], str]:
-    """
-    (department, normalized commune name) -> first postcode of the commune.
-
-    >>> postcodes({"67": [{"nom": "Val-de-Moder", "codesPostaux": ["67350", "67590"]}]})
-    {('67', 'val de moder'): '67350'}
-    """
-    return {(d, normalize_name(c["nom"])): c["codesPostaux"][0] for d, found in communes.items() for c in found}
 
 
 @click.command()
