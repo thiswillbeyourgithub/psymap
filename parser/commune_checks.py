@@ -607,6 +607,72 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "C.M.P.E.A./H.J. Orthez (enfants & adolescents)": "64I02",
         },
     },
+    "jury-communes": {
+        "name": "recherche « Où consulter ? » de l'EPSM de Metz-Jury",
+        "title": "EPSM de Metz-Jury",
+        # WordPress modified date of the home page, which holds the form.
+        "edition": "août 2026",
+        "url": "https://www.epsm-metz-jury.fr/",
+        # A POST form: the link opens the search.
+        "link": "https://www.epsm-metz-jury.fr/",
+        # "{}" is the commune name of the search, stored as the check's page.
+        "at": "commune « {} » de la recherche",
+        "sha256": "05a7ae76cc681b904f7367ae5b24a0ef557c93b49bba0da0346bf9ec9e36c0eb",
+        "file": commune_tool_file("jury"),
+        "depts": ["57"],
+        # CHR Metz-Thionville, Sarreguemines and Lorquin share the Moselle.
+        "partial": True,
+        # The search lists villages and former communes, and misspells Charly and
+        # Pournoy.
+        "renames": {
+            "ALEMONT": "Vigny",
+            "ANCY-SUR-MOSELLE": "Ancy-Dornot",
+            "AVANCY": "Sainte-Barbe",
+            "BERLIZE": "Bazoncourt",
+            "BUDANGE-SOUS-JUSTEMONT": "Fameck",
+            "CHARLY-OURADOUR": "Charly-Oradour",
+            "CHEVILLON": "Maizeroy",
+            "COLLIGNY": "Colligny-Maizery",
+            "DAIN-EN-SAULNOIS": "Rémilly",
+            "DOMANGEVILLE": "Pange",
+            "FRECOURT": "Servigny-lès-Raville",
+            "FROIDCUL": "Moyeuvre-Grande",
+            "FRONTIGNY": "Mécleuves",
+            "GONDREVILLE": "Vry",
+            "JUSTEMONT": "Vitry-sur-Orne",
+            "LA LOBE": "Arry",
+            "LANDONVILLERS": "Courcelles-Chaussy",
+            "LANDREMONT": "Silly-sur-Nied",
+            "LE KONACKER": "Hayange",
+            "MALANCOURT-LA-MONTAGNE": "Amnéville",
+            "MARSPICH": "Hayange",
+            "MECHY": "Sanry-lès-Vigy",
+            "MONTOY-FLANVILLE": "Ogy-Montoy-Flanville",
+            "MORLANGE": "Fameck",
+            "OLGY": "Argancy",
+            "POURNOY-LA-GRACE": "Pournoy-la-Grasse",
+            "REZONVILLE": "Rezonville-Vionville",
+            "RUGY": "Argancy",
+            "SAINT-AGNAN-SUR-MOSELLE": "Ogy-Montoy-Flanville",
+            "SAINT-NICOLAS-EN-FORET": "Hayange",
+            "SAINT-REMY": "Woippy",
+            "VALLEE DE MONTVAUX": "Châtel-Saint-Germain",
+            "VAUCREMONT": "Bazoncourt",
+            "VEZON": "Marieulles",
+            "VREMY": "Failly",
+        },
+        # The ANAP structures of each sector carry the CMP's number or address
+        # (CMP5: Clouange, rue des Roses). CMP2 also answers communes the map
+        # gives to 57G05.
+        "cmps": {
+            "CMP1": "57G01",
+            "CMP2": "57G02",
+            "CMP3": "57G03",
+            "CMP4": "57G04",
+            "CMP5": "57G05",
+            "CMP6": "57G06",
+        },
+    },
 }
 
 
