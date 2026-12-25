@@ -12585,9 +12585,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     # (Angouleme) 2025 sector leaflets, each with a "Communes desservies" list; EPSM
     # 71 Montceau-les-Mines (May 2022); EPSM du Finistere Sud Briec (uploaded
     # November 2021). No code is printed: each CMP is listed under a single sector
-    # in france.jsonl. The Angouleme, Cognac child, Ruffec child, Louhans, Le
-    # Creusot, Crolles and Pontcharra leaflets are left out: their CMP is under
-    # several sectors or none. Communes merged since the leaflet was printed are
+    # in france.jsonl. The Angouleme, Cognac child, Louhans, Le Creusot,
+    # Crolles and Pontcharra leaflets are left out: their CMP is under several
+    # sectors or none. Communes merged since the leaflet was printed are
     # left out.
     "ch-claudel-cmp-cognac-2025": {
         "name": "Dépliant « CMP adultes de Cognac », CH Camille Claudel (Angoulême), mars 2025",
@@ -12659,6 +12659,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "9259f56d6e5e6982c2531e7d6c7c10933099765310677ebba3edac997046abec",
         "file": "ch-claudel-cmpea-chasseneuil-2025.pdf",
     },
+    "ch-claudel-cmpea-ruffec-2025": {
+        "name": "Dépliant « CMP et hôpital de jour 3-8 ans Le Lien, Ruffec », CH Camille Claudel (Angoulême), mars 2025",
+        "title": "CH Camille Claudel (Angoulême), CMP enfants 3-8 ans Le Lien (Ruffec)",
+        "edition": "mars 2025",
+        "url": "https://ch-claudel.fr/wp-content/uploads/2025/11/depliant-cmp-secteur-ruffec.pdf",
+        "archive_pending": True,
+        "sha256": "c5a8369521f4c7dde8f9562da893fdf7f7a9e3330152eb46f6ac3c704122959c",
+        "file": "ch-claudel-cmpea-ruffec-2025.pdf",
+    },
     "epsm71-cmp-montceau-2022": {
         "name": "Plaquette « CMP et CATTP de Montceau-les-Mines », EPSM de Saône-et-Loire, mai 2022",
         "title": "EPSM de Saône-et-Loire, CMP Adulte Montceau-les-Mines",
@@ -12727,7 +12736,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CH Henri Guérin, EMEA Nord",
         "edition": "décembre 2025",
         "url": "https://www.ch-pierrefeu.fr/ou-consulter/enfants-adolescents/emea-nord/",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261225004751id_/https://www.ch-pierrefeu.fr/ou-consulter/enfants-adolescents/emea-nord/",
+        "pinned": "archive",
         "sha256": "8b5300f67dafcda10358df89e3dc4fce480c6a2f58ccfe5921ad27910030b2d8",
         "file": "ch-pierrefeu-emea-nord-2026.html",
     },
@@ -13331,6 +13341,25 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "de61e091594e4ba4fcbcf243a480642e01d3f98a4abf0667f40bd5828bab2678",
         "file": "ghu-hdj-olivier-75i11-2025.html",
         "first": True,
+    },
+    "chs-mazurelle-communes-adultes-2020": {
+        "name": "Tableau « Répartition des communes » par secteur de psychiatrie adulte, CHS Georges Mazurelle (La Roche-sur-Yon), octobre 2020",
+        "title": "CHS Georges Mazurelle, répartition des communes par secteur adulte",
+        "edition": "octobre 2020",
+        "url": "https://www.ch-mazurelle.fr/wp-content/uploads/2021/05/Nouveau-decoupage-au-0510-Repartition-des-communes.pdf",
+        "archive": "https://web.archive.org/web/20230717031929id_/https://www.ch-mazurelle.fr/wp-content/uploads/2021/05/Nouveau-decoupage-au-0510-Repartition-des-communes.pdf",
+        "pinned": "archive",
+        "sha256": "65d02a74dfa63c7d5b33909895c0258c57ed98db88a1f8fbbbecf92d0816fc77",
+        "file": "chs-mazurelle-communes-adultes-2020.pdf",
+    },
+    "ch-cannes-psychiatrie": {
+        "name": "Page « Psychiatrie », site du CH de Cannes Simone Veil, juillet 2026",
+        "title": "CH de Cannes, secteurs de psychiatrie adulte",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-cannes.fr/offre-de-soin/psychiatrie/",
+        "archive_pending": True,
+        "sha256": "664e213f8edca0d086d025c78ae76c68aea79f2671b5a3fb28a61e3fb94dcb3c",
+        "file": "ch-cannes-psychiatrie-2026.html",
     },
 }
 
