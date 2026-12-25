@@ -484,6 +484,7 @@ being reviewed. Each one is parsed by its own module:
 - "eps-ville-evrard-rapport-activite-2024", "th-roussel-*", "eps-erasme-cmp-antony-92i07-2023": commune_checks.py (Seine-Saint-Denis, Yvelines, Hauts-de-Seine, data/commune-checks.csv).
 - "ght04-pedopsychiatrie", "ght04-psychiatrie-adulte", "chbd-psychiatrie-infanto-juvenile", "ch-castelluccio-psychiatrie-enfant", "cglpl-castelluccio-2017", "cglpl-san-ornello-2020": commune_checks.py (Alpes-de-Haute-Provence, Hautes-Alpes, Corse, data/commune-checks.csv, whole department).
 - "cglpl-chs-george-sand-2019", "cglpl-ch-chateauroux-2022", "creai-occitanie-*-2020", "ptsm-limousin-diagnostic-2020": commune_checks.py (Cher, Indre, Gers, Hautes-Pyrénées, Lot, Ariège, Corrèze, data/commune-checks.csv, whole department).
+- "ptsm89-2019": commune_checks.py (Yonne, data/commune-checks.csv, whole department, hospital level).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11946,6 +11947,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "19764646f4b51fb3b72a29aa5cd3a0341ff75ee6628a6c8f6dc82d89d7c426c0",
         "file": "ptsm-limousin-diagnostic-2020.pdf",
+    },
+    "ptsm89-2019": {
+        "name": "« Projet territorial de santé mentale 89 », diagnostic, ARS Bourgogne-Franche-Comté, septembre 2019",
+        "title": "PTSM de l'Yonne",
+        "edition": "septembre 2019",
+        "url": "https://www.bourgogne-franche-comte.ars.sante.fr/system/files/2019-09/PTSM89_Septembre2019.pdf",
+        "archive_pending": True,
+        "sha256": "bee4c1e272ad0f5f173b581faa8773fb74a949e3939767bbf819c35e0293bcde",
+        "file": "ptsm89-2019.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
