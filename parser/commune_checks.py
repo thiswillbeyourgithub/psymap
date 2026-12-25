@@ -57,7 +57,8 @@ SHOWN = 5
 # into a table of the answers (columns id, commune, age, cmp: the tool's
 # commune id and label, "a" or "c", its CMPs separated by " / "), "cmps"
 # giving the sector of each CMP (None for a CMP of several sectors),
-# "renames" the labels naming no commune of today, "depts" the departments
+# "renames" the labels naming no commune of today (keyed with the postcode
+# when the bare name is a commune elsewhere), "depts" the departments
 # of its communes and "partial" whether it covers only part of them. The
 # edition is the date of the tool's page.
 COMMUNE_TOOLS: dict[str, dict] = {
@@ -1389,6 +1390,195 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "Centre Médico-Psychologique (CMP) Enfants et Adolescents Saint-Dié-des-Vosges": "88I02",
         },
     },
+    "ahsm-communes": {
+        "name": "recherche « Où consulter ? » de l'Association Hospitalière Sainte-Marie",
+        "title": "CH Sainte-Marie (AHSM)",
+        # Modified date of the page.
+        "edition": "décembre 2025",
+        "url": "https://www.chsmrodez.ahsm.fr/ou-consulter/",
+        # The answers come from an AJAX form: no link to a commune's answer.
+        "link": "https://www.chsmrodez.ahsm.fr/ou-consulter/",
+        "at": "commune n° {} de la recherche",
+        "sha256": "41e38952ddf43380a0b168f8cf56f3c0494e5421184cf705dd9950611a346bdf",
+        "file": commune_tool_file("ahsm"),
+        # The association's hospitals: Nice and Privas serve part of the
+        # Alpes-Maritimes and of the Drôme.
+        "depts": ["06", "07", "12", "26", "43", "63"],
+        "partial": True,
+        # Spellings, merged communes (Conques-en-Rouergue, Belsentes, Argences
+        # en Aubrac...), villages, ski resorts and districts (Auron, Super
+        # Besse, Le Gua, Clermont-Ferrand Nord) -> commune of today; with the
+        # postcode when the name is a commune of another department (Chazelles
+        # 43, Saint-Hippolyte 12).
+        "renames": {
+            "CHAZELLES 63260": "Aubiat",
+            "SAINT HIPPOLYTE 63140": "Châtel-Guyon",
+            # Alpes-Maritimes
+            "AURON": "Saint-Étienne-de-Tinée",
+            "ROQUESTÉRON-GRASSE": "La Roque-en-Provence",
+            # Ardèche
+            "ANTRAIGUES SUR VOLANE": "Vallées-d'Antraigues-Asperjoc",
+            "INTRES": "Saint-Julien-d'Intres",
+            "NONIERES": "Belsentes",
+            "SAINT GINEIS EN COIRON": "Saint-Gineys-en-Coiron",
+            "SAINT LAURENT LES BAINS": "Saint-Laurent-les-Bains-Laval-d'Aurelle",
+            # Aveyron
+            "AMPIAC": "Druelle Balsac",
+            "AUBRAC": "Saint-Chély-d'Aubrac",
+            "BANHARS": "Campouriez",
+            "CEIGNAC": "Calmont",
+            "COMBES": "Aubin",
+            "CONQUES": "Conques-en-Rouergue",
+            "CRANSAC": "Cransac-les-Thermes",
+            "DRUELLE": "Druelle Balsac",
+            "ENGUIALES": "Le Fel",
+            "GAGES": "Montrozier",
+            "GELLE": "Causse-et-Diège",
+            "LA BASTIDE L’EVEQUE": "Le Bas Ségala",
+            # Lieux-dits of Quins and of Cabanès, both 12G03.
+            "LA MOTHE": "Quins",
+            "LA PRIMAUBE": "Luc-la-Primaube",
+            "LAISSAC": "Laissac-Sévérac l'Église",
+            "LE GUA": "Aubin",
+            "LUC": "Luc-la-Primaube",
+            "NUCES": "Valady",
+            "PALMAS": "Palmas d'Aveyron",
+            "PONS": "Saint-Hippolyte",
+            "SAINT CYPRIEN SUR DOURDOU": "Conques-en-Rouergue",
+            "SAINT GENIEZ D'OLT": "Saint Geniez d'Olt et d'Aubrac",
+            "SAINT GERVAIS": "Saint-Symphorien-de-Thénières",
+            "SAINT SYMPHORIEN DE THENIERE": "Saint-Symphorien-de-Thénières",
+            "SAINTE GENEVIEVE SUR ARGENCE": "Argences en Aubrac",
+            "VORS": "Baraqueville",
+            # Haute-Loire
+            "ARVANT": "Bournoncle-Saint-Pierre",
+            "ESPLANTAS": "Esplantas-Vazeilles",
+            "JAVAUGES": "Javaugues",
+            "LA SAUVETAT": "Landos",
+            "MAZEYRAT AUROUZE": "Mazerat-Aurouze",
+            "REILHAC": "Mazeyrat-d'Allier",
+            "SAINT CHRISTOPHE SUR DOLAISON": "Saint-Christophe-sur-Dolaizon",
+            "SAINT ELBE": "Mazeyrat-d'Allier",
+            "SAINT FERREOL D AURORE": "Saint-Ferréol-d'Auroure",
+            "SAINT JULIEN MOLHEASABATE": "Saint-Julien-Molhesabate",
+            "SAINT MARGUERITE": "Sainte-Marguerite",
+            "SAINT PRIVAS D ALLIER": "Saint-Privat-d'Allier",
+            "SAINTE MARIE DES CHAZES": "Siaugues-Sainte-Marie",
+            "SANT VENERAND": "Saint-Vénérand",
+            "VOREY SUR ARZON": "Vorey",
+            # Puy-de-Dôme
+            "AUZAT SUR ALLIER": "Auzat-la-Combelle",
+            "CHARBONNIERES LES VARENNE": "Charbonnières-les-Varennes",
+            "CHARBONNIERES LES VIEILLE": "Charbonnières-les-Vieilles",
+            "CHATELGUYON": "Châtel-Guyon",
+            "CHIDRAC": "Les Deux-Rives",
+            "CLERMONT-FERRAND CENTRE": "Clermont-Ferrand",
+            "CLERMONT-FERRAND NORD": "Clermont-Ferrand",
+            "CLERMONT-FERRAND SUD": "Clermont-Ferrand",
+            "CONDAT EN COMBRAILLES": "Condat-en-Combraille",
+            "EGLISENEUVE D ENTRAIGUE": "Égliseneuve-d'Entraigues",
+            "FLAT": "Aulhat-Flat",
+            "JOSERAND": "Jozerand",
+            "LA COMBELLE": "Auzat-la-Combelle",
+            "LA MAYRAND": "Roche-Charles-la-Mayrand",
+            "LA MOUTADE": "Chambaron sur Morge",
+            "LE CHEIX": "Le Cheix-sur-Morge",
+            "MONTAIGUT": "Montaigut-en-Combraille",
+            "MONTJOIE": "Youx",
+            "NONETTE": "Nonette-Orsonnette",
+            "OPME": "Romagnat",
+            "PAUGNAT": "Charbonnières-les-Varennes",
+            "SAINT ANASTAISE": "Besse-et-Saint-Anastaise",
+            "SAINT AVIT": "Saint-Avit-d'Auvergne",
+            "SAINT QUENTIN SUR SAUXILLANG": "Saint-Quentin-sur-Sauxillanges",
+            "SAULZET LE CHAUD": "Romagnat",
+            "SUPER BESSE": "Besse-et-Saint-Anastaise",
+            "VERNET LA VARENNE": "Le Vernet-Chaméane",
+            "VILLOSANGES": "Villossanges",
+        },
+        # The CMP of the ANAP sector at its address. None: a CMP whose communes
+        # are of several sectors (Bellagio: 06G08 and 06G10; Lamastre: 07G01 and
+        # 07G02; Le Rembrandt and Les Carmes, two sectors in ANAP), the
+        # Montélimar CMPs (none of the association in ANAP) and the
+        # department-wide services of the Puy-de-Dôme (addictology, PASS,
+        # CRIAVS...), listed for every commune: its adult answers are left out.
+        "cmps": {
+            # Alpes-Maritimes
+            "Centre médico-psychologique Bellagio": None,
+            "Centre médico-psychologique Cagnes-sur-Mer": "06G06",
+            "Centre médico-psychologique Le Rembrandt": None,
+            "Centre médico-psychologique Notre-Dame": "06G09",
+            "Centre médico-psychologique Saint-Michel": "06G13",
+            # Ardèche and Drôme
+            "Centre médico-psychologique Adultes Bourg-Saint-Andéol": "07G05",
+            "Centre médico-psychologique Montélimar": None,
+            "Centre médico-psychologique de Lamastre": None,
+            "Centre médico-psychologique de Largentière": "07G05",
+            "Centre médico-psychologique de Privas": "07G03",
+            "Centre médico-psychologique du Cheylard": "07G03",
+            "Centre médico-psychologique d’Annonay": "07G01",
+            "Centre médico-psychologique d’Aubenas": "07G04",
+            "Centre médico-psychologique Infanto-Juvénile de Bourg-Saint-Andéol": "07I02",
+            "Centre médico-psychologique Infanto-Juvénile de La Voulte": "07I01",
+            "Centre médico-psychologique Infanto-Juvénile de Lamastre": "07I01",
+            "Centre médico-psychologique Infanto-Juvénile de Montélimar": None,
+            "Centre médico-psychologique Infanto-Juvénile de Privas": "07I02",
+            "Centre médico-psychologique Infanto-Juvénile du Cheylard": "07I01",
+            "Centre médico-psychologique Infanto-Juvénile d’Annonay": "07I01",
+            "Centre médico-psychologique Infanto-Juvénile d’Aubenas": "07I02",
+            "Centre médico-psychologique Infanto-Juvénile de Pierrelatte": "26I03",
+            # Aveyron
+            "Centre médico-psychologique Capdenac": "12G04",
+            "Centre médico-psychologique Decazeville": "12G04",
+            "Centre médico-psychologique Espalion": "12G02",
+            "Centre médico-psychologique Naucelle": "12G03",
+            "Centre médico-psychologique Rodez": "12G01",
+            "Centre médico-psychologique Réquista": "12G03",
+            "Centre médico-psychologique Saint-Geniez-d’Olt": "12G02",
+            "Centre médico-psychologique Villefranche-de-Rouergue": "12G03",
+            # Haute-Loire: the adult CMPs answer for communes of several
+            # ANAP sectors (Brioude 85 of 43G04, 28 of 43G03, 13 others;
+            # Monistrol 37 of 43G01, 10 others).
+            "Centre médico-psychologique de Brioude": None,
+            "Centre médico-psychologique de Monistrol-sur-Loire": None,
+            "Centre médico-psychologique « Les Carmes » Adultes": None,
+            "Centre médico-psychologique Enfants et Adolescents de Brioude": "43I01",
+            "Centre médico-psychologique Enfants et Adolescents de Monistrol-sur-Loire": "43I01",
+            "Centre médico-psychologique Enfants et Adolescents « Les Chenilles »": "43I01",
+            # Puy-de-Dôme
+            "Centre médico-psychologique Addictologie": None,
+            "Centre médico-psychologique Addictologie – Equipe Liaison": None,
+            "Centre médico-psychologique CRIAVS 63": None,
+            "Centre médico-psychologique Clermont-Ferrand Centre": None,
+            "Centre médico-psychologique Clermont-Ferrand Nord": None,
+            "Centre médico-psychologique Clermont-Ferrand Sud": None,
+            "Centre médico-psychologique Consultations Intersectorielles": None,
+            "Centre médico-psychologique Consultations spécialisées": None,
+            "Centre médico-psychologique Croix de Neyrat": None,
+            "Centre médico-psychologique ETP & Aide au logement": None,
+            "Centre médico-psychologique Equipe Intervention Précoce": None,
+            "Centre médico-psychologique Equipe Mobile de Précarité": None,
+            "Centre médico-psychologique Issoire Sud": "63G06",
+            "Centre médico-psychologique PASS": None,
+            "Centre médico-psychologique PFrAICS – Plateforme Référentiel Auteur Infraction à Caractère Sexuel": None,
+            "Centre médico-psychologique Riom Nord": "63G05",
+            "Centre médico-psychologique Réhabilitation": None,
+            "Centre médico-psychologique SSAD Centre": None,
+            "Centre médico-psychologique SSAD Clermont-Ferrand Nord": None,
+            "Centre médico-psychologique SSAD Clermont-Ferrand Sud": None,
+            "Centre médico-psychologique SSAD Issoire Sud": None,
+            "Centre médico-psychologique SSAD Riom Nord": None,
+            "Centre médico-psychologique SSAD Réhabilitation": None,
+            "Centre médico-psychologique SSAD Youx nord": None,
+            "Centre médico-psychologique Unité Sanitaire CS Pénitentiaires": None,
+            "Centre médico-psychologique Youx Nord": "63G03",
+            "Centre médico-psychologique « Rétablis Toit »": None,
+            "Centre médico-psychologique Clermont-Ferrand – Pédo Psy": None,
+            "Centre médico-psychologique Riom – Pédo Psy": "63I02",
+            "Centre médico-psychologique SSAD – Pédo Psy": "63I02",
+            "Centre médico-psychologique St Eloy – Pédo Psy": "63I02",
+        },
+    },
 }
 
 
@@ -1575,6 +1765,15 @@ def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dic
     >>> tool_doc(rows, entries, {"depts": ["33"], "cmps": cmps, "renames": {}})
     {'33001': {'a': [('33G17', '896')]}, '33063': {'a': [('33G09', '2569'), ('33G08', '2247')]}}
 
+    A rename keyed by the whole label applies to that postcode only, for a
+    former commune whose name is a commune elsewhere (Chazelles 63260, now
+    Aubiat, besides Chazelles 43300):
+
+    >>> entries = [{"insee": "63014", "name": "Aubiat", "d": "63"}]
+    >>> rows = [{"id": "18144", "commune": "CHAZELLES 63260", "age": "c", "cmp": "CMP Riom"}]
+    >>> tool_doc(rows, entries, {"depts": ["63"], "cmps": {"CMP Riom": "63I02"}, "renames": {"CHAZELLES 63260": "Aubiat"}})
+    {'63014': {'c': [('63I02', '18144')]}}
+
     Parameters
     ----------
     rows : list[dict[str, str]]
@@ -1582,8 +1781,9 @@ def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dic
     entries : list[dict]
         Commune entries (build_data.CommuneTable.entries).
     tool : dict
-        A COMMUNE_TOOLS value ("depts", "cmps", "renames": label without
-        its postcode -> commune name, for labels naming no commune of today).
+        A COMMUNE_TOOLS value ("depts", "cmps", "renames": label, with or
+        without its postcode, -> commune name, for labels naming no commune
+        of today).
 
     Returns
     -------
@@ -1611,7 +1811,7 @@ def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dic
         if any((c[2] == "G") != (r["age"] == "a") for c in codes):
             raise ValueError(f"{where}: {codes} are not of age {r['age']!r}")
         dept, label = label_place(r["commune"], tool["depts"])
-        insee = find(dept, tool["renames"].get(label, label))
+        insee = find(dept, tool["renames"].get(r["commune"], tool["renames"].get(label, label)))
         out.setdefault(insee, {}).setdefault(r["age"], []).extend((c, r["id"]) for c in codes)
     return out
 
