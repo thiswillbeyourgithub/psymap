@@ -17,7 +17,7 @@ Written with Claude Code.
 import csv
 import re
 
-from commune_checks import read_check_rows
+from commune_checks import COMMUNE_TOOLS, read_check_rows
 from communes import normalize_name
 from datafile import merge_data
 from departments import DEPT_NAMES, sector_dept
@@ -71,11 +71,14 @@ GROUPED_SOURCES = {c.source for cmps in TRANSCRIBED.values() for c in cmps if c.
 # HdF arrêté and the hand-transcribed lists of data/commune-checks.csv,
 # except those of Île-de-France communes (data.jsonl, see test_data.py).
 CHECK_SOURCES = {"hdf-arrete", *(r.source for r in read_check_rows() if sector_dept(r.code) not in PSYCOM_DEPTS)}
+# The commune search tools (COMMUNE_TOOLS), e.g. "pp33-communes", all outside
+# Île-de-France.
+TOOL_SOURCES = {key for key, tool in COMMUNE_TOOLS.items() if not set(tool["depts"]) <= PSYCOM_DEPTS}
 
 
 def test_departments(france: dict) -> None:
     assert {c["d"] for c in france["communes"]} == set(DEPT_NAMES) - PSYCOM_DEPTS - HDF_DEPTS
-    assert set(france["guides"]) == {"anap", "finess", *DOM_KEYS, *CMP_SOURCES, *TRANSCRIBED_SOURCES, *GROUPED_SOURCES, *STREET_SOURCES, *CHECK_SOURCES}
+    assert set(france["guides"]) == {"anap", "finess", *DOM_KEYS, *CMP_SOURCES, *TRANSCRIBED_SOURCES, *GROUPED_SOURCES, *STREET_SOURCES, *CHECK_SOURCES, *TOOL_SOURCES}
     assert france["units"] == []
     # Only the street tables have street rows (street_tables.py), and their
     # communes no ANAP parts.
