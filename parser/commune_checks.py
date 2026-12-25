@@ -56,7 +56,7 @@ SHOWN = 5
 # The commune search tools of hospitals, each downloaded by its fetch script
 # into a table of the answers (columns id, commune, age, cmp: the tool's
 # commune id and label, "a" or "c", its CMPs separated by " / "), "cmps"
-# giving the sector of each CMP (None for a CMP of several sectors, {"a": .., "c": ..} for a label of both ages),
+# giving the sector of each CMP (None for a CMP of several sectors),
 # "renames" the labels naming no commune of today, "depts" the departments
 # of its communes and "partial" whether it covers only part of them. The
 # edition is the date of the tool's page.
@@ -1380,9 +1380,7 @@ def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dic
 
     A commune of several ids (Bordeaux, one per postcode) gets the sectors
     of all; a CMP serving several sectors (None in "cmps", e.g. "CMP
-    Libourne" for 33G16 and 33G17) leaves the age of its communes out. A
-    label naming one place for both ages maps each age to its sector, e.g.
-    {"a": "73G02", "c": "73I02"} for the "1425, boulevard LEPIC" of Aix.
+    Libourne" for 33G16 and 33G17) leaves the age of its communes out.
 
     Examples
     --------
@@ -1394,8 +1392,6 @@ def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dic
     >>> cmps = {"CMP Coutras": "33G17", "CMPEA X": "33I07", "CMP Libourne": None, "CMP Bordeaux centre": "33G09", "CMP Bordeaux nord": "33G08"}
     >>> tool_doc(rows, entries, {"depts": ["33"], "cmps": cmps, "renames": {}})
     {'33001': {'a': [('33G17', '896')]}, '33063': {'a': [('33G09', '2569'), ('33G08', '2247')]}}
-    >>> tool_doc(rows[1:2], entries, {"depts": ["33"], "cmps": {"CMPEA X": {"a": "33G01", "c": "33I07"}, "CMP Libourne": "33I08"}, "renames": {}})
-    {'33001': {'c': [('33I07', '896'), ('33I08', '896')]}}
 
     Parameters
     ----------
@@ -1427,7 +1423,7 @@ def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dic
         unknown = [n for n in names if n not in tool["cmps"]]
         if unknown:
             raise ValueError(f"{where}: CMP {unknown} missing from its COMMUNE_TOOLS cmps")
-        codes = [c[r["age"]] if isinstance(c, dict) else c for c in (tool["cmps"][n] for n in names)]
+        codes = [tool["cmps"][n] for n in names]
         if None in codes:
             continue
         if any((c[2] == "G") != (r["age"] == "a") for c in codes):
