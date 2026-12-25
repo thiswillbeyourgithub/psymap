@@ -38,6 +38,7 @@ import json
 import re
 import sys
 import time
+from collections.abc import Callable
 from pathlib import Path
 
 import click
@@ -55,6 +56,26 @@ AJAX_URL = "https://epsytera.fr/wp-admin/admin-ajax.php"
 BAN_URL = "https://plateforme.adresse.data.gouv.fr/lookup/54395"
 # The search answers at most this many streets.
 SEARCH_CAP = 20
+
+
+def asker(page: str, delay: float, **base: str) -> Callable[..., list]:
+    """
+    The request function of an Epsytera search page: ask(action, **fields)
+    posts "epsytera_structures_<action>" with the nonce of the page and the
+    `base` fields, after `delay` seconds. An error answer (expired nonce...)
+    is a dict, never to be read as "nothing found": it raises.
+    """
+    nonce = re.search(r'"nonce":"(\w+)"', get(page, tries=4).decode("utf-8")).group(1)
+
+    def ask(action: str, **fields: str) -> list:
+        time.sleep(delay)
+        data = {"action": f"epsytera_structures_{action}", "nonce": nonce, **base, **fields}
+        answer = json.loads(get(AJAX_URL, timeout=60, data=data, headers={"X-Requested-With": "XMLHttpRequest"}, tries=4))
+        if not isinstance(answer, list):
+            raise TypeError(f"{action} {fields}: unexpected answer {answer}")
+        return answer
+
+    return ask
 
 
 def words(name: str) -> set[str]:
@@ -105,11 +126,7 @@ def cmp_slugs(structures: list[dict]) -> list[str]:
 @click.option("--delay", default=0.3, help="Seconds between two requests.")
 def main(delay: float) -> None:
     """Fetch the adult CMP of each street of Nancy into data/streets-nancy.csv."""
-    nonce = re.search(r'"nonce":"(\w+)"', get(TOOL_URL).decode()).group(1)
-
-    def ask(action: str, **fields: str) -> list[dict]:
-        time.sleep(delay)
-        return json.loads(get(AJAX_URL, data={"action": action, "nonce": nonce, **fields}))
+    ask = asker(TOOL_URL, delay)
 
     streets: dict[int, dict] = {}
     ban = json.loads(get(BAN_URL))["voies"]
@@ -117,7 +134,7 @@ def main(delay: float) -> None:
     while todo:
         q = todo.pop()
         done.add(q)
-        found = ask("epsytera_structures_search_rues", search=q)
+        found = ask("search_rues", search=q)
         if len(found) >= SEARCH_CAP:
             capped.append(q)
         for s in found:
@@ -128,7 +145,7 @@ def main(delay: float) -> None:
     rows = []
     for n, s in enumerate(sorted(streets.values(), key=lambda s: s["name"]), 1):
         filters = {"type_public": "adulte", "code_postal": "54000", "ville": "NANCY", "adresse": s["display"]}
-        for cmp in cmp_slugs(ask("epsytera_structures_get_structures", filters=json.dumps(filters), establishment="cpn")):
+        for cmp in cmp_slugs(ask("get_structures", filters=json.dumps(filters), establishment="cpn")):
             rows.append({"id": s["id"], "voie": s["display"], "cmp": cmp})
         if n % 100 == 0:
             logger.info(f"{n}/{len(streets)}")

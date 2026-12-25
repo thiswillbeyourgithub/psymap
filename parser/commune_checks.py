@@ -1318,6 +1318,77 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "CMP enfants Albertville": "73I03",
         },
     },
+    "epsytera-communes": {
+        "name": "recherche « Trouver mon lieu de soin » du CPN et du CH Ravenel (Epsytera)",
+        "title": "epsytera",
+        # WordPress modified date of both search pages (2026-01-01).
+        "edition": "janvier 2026",
+        # One search page per hospital: the link opens the site of both.
+        "url": "https://epsytera.fr/",
+        "link": "https://epsytera.fr/",
+        "at": "commune {} de la recherche",
+        "sha256": "8e6c487587273de0d5b4be3682fb49b9c20e5c035927f9d697b97950fccd726b",
+        "file": commune_tool_file("epsytera"),
+        "depts": ["54", "88"],
+        # The CHU of Nancy, the CH of Briey and of Épinal share the departments.
+        "partial": True,
+        "renames": {"SAINT DIE": "Saint-Dié-des-Vosges"},
+        # Sector of each CMP: the one whose ANAP structures include it, else that
+        # of its communes (antennas, CMPs of la Madeleine and Maxéville). The
+        # antenna of Bayon is listed with Lunéville (22 communes, 54G03) or Toul
+        # (11, 54G06): None. The CMP for adolescents of Nancy serves only the city.
+        # The adult CMP of Charmes and of Épinal take the sector of their ANAP
+        # structures, though some of their communes are of another (12 of 47 and
+        # 11 of 56).
+        "cmps": {
+            "CMP pour adolescents Nancy": None,
+            "CMP – antenne de Bayon": None,
+            "CMP – CATTG Riolles Pont-à-Mousson": "54G02",
+            "CMP – CATTG – AFT Pompey": "54G02",
+            "CMP adultes de Lunéville": "54G03",
+            "CMP Jacquard adultes": "54G04",
+            "CMP – CATTG des Prés adultes": "54G05",
+            "CMP – CATTG de Toul et Equipe Mobile d’Intervention Psychiatrie Précarité (EMIPP)": "54G06",
+            "La maison Antigone – CMP, CATTG et équipe de réhabilitation": "54G07",
+            "La passerelle – CMP, CATTG et équipe de réhabilitation de Neuves-Maisons": "54G07",
+            "CMP enfants et adolescents Essey-lès-Nancy": "54I01",
+            "CMP enfants et adolescents Pont-à-Mousson": "54I01",
+            "CMP enfants et adolescents Vandoeuvre-les-Nancy": "54I01",
+            "CMP et hôpital de jour enfants adolescents Lunéville": "54I02",
+            "CMP – CATTG enfants et adolescents Saint-Nicolas-de-Port": "54I02",
+            "CMP – CATTG – Hôpital de jour enfants et adolescents La Madeleine Nancy": "54I02",
+            "CMP – antenne de Blamont": "54I02",
+            "CMP enfants et adolescents Neuves-Maisons": "54I04",
+            "CMP enfants et adolescents Plateau de Haye Nancy": "54I04",
+            "CMP – CATTG – Hôpital de jour enfants et adolescents de Toul": "54I04",
+            "CMP – antenne de Champigneulles": "54I04",
+            "CMP – antenne de Pompey": "54I04",
+            "CMP – antenne de Vézelise": "54I04",
+            "CMP, hôpital de jour et unité de soins des interactions précoces (USIP) de Maxéville": "54I04",
+            "Antenne Centre Médico-Psychologique (CMP) Darney": "88G01",
+            "Antenne Centre Médico-Psychologique (CMP) Neufchâteau": "88G01",
+            "Antenne Centre Médico-Psychologique (CMP) Vittel": "88G01",
+            "Antenne Centre Médico Psychologique (CMP) Gérardmer": "88G02",
+            "Centre Médico-Psychologique (CMP) Remiremont": "88G02",
+            "Antenne Centre Médico-Psychologique (CMP) CE.SA.ME à Bruyères": "88G03",
+            "Antenne Centre Médico-Psychologique (CMP) Charmes": "88G03",
+            "Antenne Centre Médico-Psychologique HORIZONS (CMP) Rambervillers": "88G03",
+            "Centre Médico-Psychologique (CMP) La Source Mirecourt": "88G03",
+            "Antenne Centre Médico-Psychologique Xertigny": "88G04",
+            "Centre Médico-Psychologique (CMP) Epinal": "88G04",
+            "Centre Médico-Psychologique Adolescent Epinal": "88I01",
+            "Centre Médico-Psychologique (CMP) et le Centre Médico-Psychologique pour Personnes Âgées (CMPPA) Saint-Dié-des-Vosges": "88G05",
+            "Antenne Centre Médico-Psychologique (CMP) Enfants et Adolescents Charmes": "88I01",
+            "Antenne Centre Médico-Psychologique pour Enfants et Adolescents (CMP) Mirecourt": "88I01",
+            "Centre Médico-Psychologique (CMP) Enfant Epinal": "88I01",
+            "Centre Médico-Psychologique (CMP) Enfants et Adolescents Neufchâteau": "88I01",
+            "Centre Médico-Psychologique (CMP) Enfants et Adolescents Rambervillers": "88I01",
+            "Centre Médico-Psychologique (CMP) Enfants et Adolescents Vittel": "88I01",
+            "Antenne Centre Médico-Psychologique Enfants et adolescents (CMP) Gérardmer": "88I02",
+            "Centre Médico-Psychologique (CMP) Enfants et Adolescents Remiremont": "88I02",
+            "Centre Médico-Psychologique (CMP) Enfants et Adolescents Saint-Dié-des-Vosges": "88I02",
+        },
+    },
 }
 
 
