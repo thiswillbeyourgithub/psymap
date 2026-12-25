@@ -462,7 +462,7 @@ being reviewed. Each one is parsed by its own module:
 - "cesame-*": commune_checks.py (Maine-et-Loire, data/commune-checks.csv).
 - "dtsm34-annexes-2021", "cglpl-sete-2021", "chu-montpellier-cattp-lunel-2025", "guide-sante-mentale-nantes-metropole-2026", "chu-nantes-pedopsychiatrie-1", "chu-nantes-pedopsychiatrie-2", "epsm-morbihan-cpea-locmine-2021": commune_checks.py (Hérault, Loire-Atlantique, Morbihan, data/commune-checks.csv).
 - "ch-rouvray-secteurs-communes-2019", "dac24-cmp-enfants-velines": commune_checks.py (Seine-Maritime, Dordogne, data/commune-checks.csv).
-- "chgr-flyer-cmp-vitre-2024", "repsy-repertoire-isere-2020", "marseille-orienter-cmp-2017": commune_checks.py (Ille-et-Vilaine, Isère, Bouches-du-Rhône, data/commune-checks.csv).
+- "chgr-flyer-cmp-vitre-2024", "repsy-repertoire-isere-2020", "marseille-orienter-cmp-2017", "cglpl-edouard-toulouse-2018": commune_checks.py (Ille-et-Vilaine, Isère, Bouches-du-Rhône, data/commune-checks.csv).
 - "lorquin-presentation-structures": commune_checks.py (Moselle, data/commune-checks.csv).
 - "cpa01-secteur-*": commune_checks.py (Ain, data/commune-checks.csv).
 - Plaquettes CMP adultes et enfants du CH Henri Guérin (Pierrefeu-du-Var), 2018 à 2023 : 83G06, 83G07, 83G08, 83I03.
@@ -11663,6 +11663,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "b65077a38c6d482afc35fd66c9f1252361f6ef613105daba671f377270dc6db1",
         "file": "marseille-orienter-cmp-2017.pdf",
         "keep_finess": True,
+    },
+    "cglpl-edouard-toulouse-2018": {
+        "name": "« Rapport de visite du centre hospitalier spécialisé Édouard Toulouse à Marseille », CGLPL, novembre 2018 (visite d'octobre 2016)",
+        "title": "CGLPL, CH Édouard Toulouse (Marseille)",
+        "edition": "novembre 2018",
+        "url": "https://www.cglpl.fr/wp-content/uploads/2018/11/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-Edouard-Toulouse-%C3%A0-Marseille-Bouches-du-Rh%C3%B4ne.pdf",
+        "archive": "https://web.archive.org/web/20240629025708id_/https://www.cglpl.fr/wp-content/uploads/2018/11/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-Edouard-Toulouse-%C3%A0-Marseille-Bouches-du-Rh%C3%B4ne.pdf",
+        "pinned": "archive",
+        "sha256": "dab51ea71b2ce88afa389655240f0af6468f5d244329e0a328a2e65ee5a6b85b",
+        "file": "cglpl-edouard-toulouse-2018.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
