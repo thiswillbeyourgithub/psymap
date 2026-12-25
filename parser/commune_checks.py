@@ -877,6 +877,97 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "CMP Saran (enfants)": None,
         },
     },
+    "cesame-communes": {
+        "name": "recherche de sectorisation du CESAME (Angers)",
+        "title": "CESAME Angers",
+        # "Modifié le 10/03/2026".
+        "edition": "mars 2026",
+        "url": "https://www.ch-cesame-angers.fr/patiente-et-proches/sectorisation",
+        # An AJAX form: no link to a commune's answer.
+        "link": "https://www.ch-cesame-angers.fr/patiente-et-proches/sectorisation",
+        "at": "commune n° {} de la recherche",
+        "sha256": "946af45c0d23416f60853fb8228c8ddf2569047dbf212e4928d3b96147cb82c1",
+        "file": commune_tool_file("cesame"),
+        "depts": ["49"],
+        # The hospitals of Cholet and Saumur share the department.
+        "partial": True,
+        # A former commune of a commune nouvelle is printed "Commune (Former)",
+        # with « é » for other accented letters ("Préviére") and a few typos.
+        "renames": {
+            **{
+                f"{printed} ({former})": commune
+                for printed, (commune, formers) in {
+                    "Baugé-en-Anjou": ("Baugé-en-Anjou", ["Baugé", "Bocé", "Chartrené", "Cheviré-le-Rouge", "Clefs", "Cuon", "Fougeré", "Le Guédéniau", "Le Viel-Baugé", "Montpollin", "Pontigné", "Saint-Martin-d'Arcé", "Saint-Quentin-lés-Beaurepaire", "Vaulandry", "échemiré"]),
+                    "Beaufort-en-Anjou": ("Beaufort-en-Anjou", ["Beaufort-en-Vallée", "Gée"]),
+                    "Bellevigne-en-Layon": ("Bellevigne-en-Layon", ["Champ-sur-Layon", "Faveraye-Méchelles", "Faye-d'Anjou", "Rablay-sur-Layon", "Thouarcé"]),
+                    "Blaison-Saint-Sulpice": ("Blaison-Saint-Sulpice", ["Blaison-Gohier", "Saint-Sulpice"]),
+                    "Brissac-Loire-Aubance": ("Brissac Loire Aubance", ["Brissac-Quincé", "Charcé-Saint-Ellier-sur-Aubance", "Chemellier", "Coutures", "Les Alleuds", "Luigné", "Saint-Rémy-la-Varenne", "Saint-Saturnin-sur-Loire", "Saulgé-l'Hépital", "Vauchrétien"]),
+                    "Chemillé-en-Anjou": ("Chemillé-en-Anjou", ["Chanzeaux", "La Salle-de-Vihiers", "Valanjou"]),
+                    "Doué-en-Anjou": ("Doué-en-Anjou", ["Brigné", "Concourson-sur-Layon", "Doué-en-Anjou", "Doué-la-Fontaine", "Forges", "Les Verchers-sur-Layon", "Meigne", "Montfort", "Saint-Georges-sur-Layon"]),
+                    "Erdre-en-Anjou": ("Erdre-en-Anjou", ["Brain-sur-Longuenée", "Erdre-en-Anjou", "Gené", "La Pouéze", "Vern-d'Anjou"]),
+                    "Gennes-Val-de-Loire": ("Gennes-Val-de-Loire", ["Chénehutte-Tréves-Cunault", "Gennes", "Grézillé", "Le Thoureil", "Saint-Georges-des-Sept-Voies"]),
+                    "Huillé-Lézigné": ("Huillé-Lézigné", ["Huillé", "Lézigné"]),
+                    "Ingrandes-le-Fresne-sur-Loire": ("Ingrandes-le-Fresne-sur-Loire", ["Ingrandes", "Le Fresne-sur-Loire"]),
+                    "Jarzé Villages": ("Jarzé Villages", ["Beauvau", "Chaumont-d'Anjou", "Jarzé", "Lué-en-Baugeois"]),
+                    "Le Lion-d'Angers": ("Le Lion-d'Angers", ["Andigné"]),
+                    "Le Plessis-Grammoire": ("Le Plessis-Grammoire", ["49124 "]),
+                    "Les Bois-d'Anjou": ("Les Bois d'Anjou", ["Brion", "Fontaine-Guérin", "Saint-Georges-du-Bois"]),
+                    "Les Garennes-sur-Loire": ("Les Garennes sur Loire", ["Juigné-sur-Loire", "Saint-Jean-des-Mauvrets"]),
+                    "Les Hauts-d'Anjou": ("Les Hauts-d'Anjou", ["Brissarthe", "Champigné", "Cherré", "Chéteauneuf-sur-Sarthe", "Contigné", "Marigné", "Querré", "Séurdres"]),
+                    "Loire-Authion": ("Loire-Authion", ["Andard", "Bauné", "Brain-sur-l'Authion", "Corné", "La Bohalle", "La Dagueniére", "Saint Mathurin-sur-Loire"]),
+                    "Longuenée-en-Anjou": ("Longuenée-en-Anjou", ["La Meignanne", "La Membrolle-sur-Longuenée", "Le Plessis-Macé", "Pruillé"]),
+                    "Lys-Haut-Layon": ("Lys-Haut-Layon", ["La Fosse-de-Tigné", "Les Cerqueux-sous-Passavant", "Nueil-sur-Layon", "Tancoigne", "Tigné", "Trémont", "Vihiers"]),
+                    "Mauges-sur-Loire": ("Mauges-sur-Loire", ["Beausse", "Botz-en-Mauges", "Bourgneuf-en-Mauges", "La Chapelle-Saint-Florent", "La Pommeraye", "Le Marillais", "Le Mesnil-en-Vallée", "Montjean-sur-Loire", "Saint-Florent-le-Vieil", "Saint-Laurent-de-la-Plaine", "Saint-Laurent-du-Mottay"]),
+                    "Mazé-Milon": ("Mazé-Milon", ["Fontaine-Milon", "Mazé"]),
+                    "Morannes-sur-Sarthe-Daumeray": ("Morannes sur Sarthe-Daumeray", ["Chemiré-sur-Sarthe", "Daumeray", "Morannes"]),
+                    "Noyant-Villages": ("Noyant-Villages", ["Auverse", "Breil", "Broc", "Chavaignes", "Chigné", "Dénezé-sous-le-Lude", "Genneteil", "Lasse", "Liniéres-Bouton", "Meigné-le-Vicomte", "Méon", "Noyant", "Paréay-les-Pins"]),
+                    "Ombrée d'Anjou": ("Ombrée d'Anjou", ["Chazé-Henry", "Combrée", "Grugé-l'HépitAL", "La Chapelle-Hullin", "La Préviére", "Le Tremblay", "Noéllet", "Pouancé", "Saint-Michel-et-Chanveaux", "Vergonnes"]),
+                    "Rives-du-Loir-en Anjou": ("Rives-du-Loir-en-Anjou", ["Soucelles", "Villevéque"]),
+                    "Saint-Léger-de-Liniéres": ("Saint-Léger-de-Linières", ["Saint-Jean-de-Liniéres", "Saint-Léger-des-Bois"]),
+                    "Segré-en-Anjou-Bleau": ("Segré-en-Anjou Bleu", ["Marans"]),
+                    "Segré-en-Anjou-Bleu": ("Segré-en-Anjou Bleu", ["Aviré", "Chatelais", "L'Hétellerie-de-Flée", "La Chapelle-sur-Oudon", "La Ferriére-de-Flée", "Le Bourg-d'Iré", "Louvaines", "Montguillon", "Noyant-la-Gravoyére", "Nyoiseau", "Saint-Martin-du-Bois", "Saint-Sauveur-de-Flée", "Sainte-Gemmes-d'Andigné", "Segré"]),
+                    "Terranjou": ("Terranjou", ["Chavagnes", "Martigné-Briand", "Notre-Dame-d'Alenéon"]),
+                    "Tuffalun": ("Tuffalun", ["Ambillou-Chéteau", "Louerre", "Noyant-la-Plaine"]),
+                    "Val-d'Erdre-Auxence": ("Val d'Erdre-Auxence", ["La Cornuaille", "Le Louroux-Beconnais", "Villemoisan"]),
+                    "Val-du-Layon": ("Val-du-Layon", ["Saint-Aubin-de-Luigné", "Saint-Lambert-du-Lattay"]),
+                    "Verriéres-en-Anjou": ("Verrières-en-Anjou", ["Pellouailles-les-Vignes", "Saint-Sylvain-d'Anjou"]),
+                }.items()
+                for former in formers
+            },
+            "Brissac-Loire-Aubance Charcé-Saint-Ellier-sur-Aubance)": "Brissac Loire Aubance",
+            "Chenillé-Champteuse": "Chenillé-Champteussé",
+            "Chenillé-Champteuse (Champteuse-sur-Baconne)": "Chenillé-Champteussé",
+            "Chenillé-Champteuse (Chenillé-Changé)": "Chenillé-Champteussé",
+            "Le Plessis-Grammoire (49124 )": "Le Plessis-Grammoire",
+            "Noyant-Villages (Chalonnes-sous-le-Lude)-": "Noyant-Villages",
+            "Vernoil": "Vernoil-le-Fourrier",
+        },
+        # The answers name a sector (after its CMP): the ANAP sector whose
+        # structures include that CMP. The pole charts of September 2026 group
+        # them differently (Loire 1 to 3, Maine A and B).
+        "cmps": {
+            "Buttes de Pigeon": "49G04",
+            "Roi René": "49G01",
+            "Orgemont": "49G02",
+            "Doué-en-Anjou": "49G07",
+            "Baugé": "49G06",
+            "Saint-Georges-sur-Loire": "49G03",
+            # The CMPs of Segré and Avrillé are both in 49G05.
+            "Segré": "49G05",
+            "Avrillé": "49G05",
+            # No ANAP structure; its only commune (Bouchemaine) is of 49G03, and
+            # the pole Maine chart puts it with Saint-Georges-sur-Loire.
+            "Quémard Blandin": "49G03",
+            # No ANAP structure, its communes split between 49G04, 49G06 and 49G03.
+            "Daviers": None,
+            "Segré (enfants)": "49I04",
+            "Saint-Georges-sur-Loire (enfants)": "49I04",
+            "Picasso (enfants)": "49I01",
+            "Trélazé (enfants)": "49I01",
+            "Chagall (enfants)": "49I01",
+            "Tosquelles (enfants)": "49I04",
+        },
+    },
 }
 
 
