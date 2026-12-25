@@ -151,7 +151,7 @@ def source_page_text(key: str, page: int) -> str:
     """
     The text of a page of a pinned document of PDF_SOURCES, as the tests
     check transcribed rows against it: the page of a PDF, or the visible
-    text of a web page (page 0).
+    text of a web page (page 0), or the cells of a spreadsheet (page 0).
 
     Parameters
     ----------
@@ -166,6 +166,12 @@ def source_page_text(key: str, page: int) -> str:
         Raw text, line breaks kept.
     """
     path = source_path(key)
+    if path.suffix == ".xls":
+        # A spreadsheet (the ARS Bretagne list of communes): one cell per line.
+        import xlrd  # Only the spreadsheets need xlrd.
+
+        book = xlrd.open_workbook(path)
+        return "\n".join(str(v) for sheet in book.sheets() for r in range(sheet.nrows) for v in sheet.row_values(r) if v != "")
     if page:
         import fitz  # Only the PDFs need pymupdf.
 

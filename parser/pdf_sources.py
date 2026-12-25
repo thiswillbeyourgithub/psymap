@@ -468,6 +468,7 @@ being reviewed. Each one is parsed by its own module:
 - "lorquin-presentation-structures": commune_checks.py (Moselle, data/commune-checks.csv).
 - "dac34-fiches-sdre-2025": commune_checks.py (Hérault, data/commune-checks.csv, hospital level).
 - "ars-normandie-zones-2019": commune_checks.py (Calvados, Manche, Orne, data/commune-checks.csv, hospital level, scanned).
+- "ars-bretagne-etablissements-2026": commune_checks.py (Côtes-d'Armor, Finistère, Ille-et-Vilaine, Morbihan, data/commune-checks.csv, hospital level, spreadsheet).
 - "cpa01-secteur-*": commune_checks.py (Ain, data/commune-checks.csv).
 - Plaquettes CMP adultes et enfants du CH Henri Guérin (Pierrefeu-du-Var), 2018 à 2023 : 83G06, 83G07, 83G08, 83I03.
 - Plaquette CMP de Dinan, Fondation Saint-Jean-de-Dieu, mars 2026 : 22G06.
@@ -1605,6 +1606,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "scanned": True,
         "sha256": "8275fd9b581c11677e691ea3566444568359a2ec0b13ba028c1f29b718b117df",
         "file": "ars-normandie-zones-2019.pdf",
+    },
+    "ars-bretagne-etablissements-2026": {
+        "name": "« Liste des communes et établissements habilités à recevoir des personnes hospitalisées sans leur consentement », ARS Bretagne, août 2026",
+        "title": "ARS Bretagne, communes et établissements habilités (soins sans consentement)",
+        "edition": "août 2026",
+        "url": "https://www.bretagne.ars.sante.fr/media/1994/download?inline",
+        "archive_pending": True,
+        "sha256": "07a23e8648a0638c62a1561afe0c6aad0d5f6616274ae0bdced899b6ade5ceab",
+        "file": "ars-bretagne-etablissements-2026.xls",
     },
     "cglpl-sete-2021": {
         "name": "« Rapport de visite du pôle de santé mentale des hôpitaux du Bassin de Thau (Sète) », CGLPL, mars 2021",

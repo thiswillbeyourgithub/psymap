@@ -3,3 +3,4 @@ fonttools
 click
 loguru
 pytest
+xlrd
