@@ -76,10 +76,10 @@ TARBES_STREETS_FILE : Path
     Versioned table of the streets of Tarbes with the pole the Hôpitaux de
     Lannemezan search field gives for each (written by
     fetch_tarbes_streets.py, read by street_tables.py).
-MULHOUSE_STREETS_FILE : Path
-    Versioned table of the streets of Mulhouse with the adult service the
-    CH de Rouffach search field sends each to (written by
-    fetch_mulhouse_streets.py, read by street_tables.py).
+MULHOUSE_STREETS_FILE, STRASBOURG_STREETS_FILE, COLMAR_STREETS_FILE : Path
+    Versioned tables of the streets of Mulhouse, Strasbourg and Colmar with
+    the adult service the CH de Rouffach search fields send each to
+    (written by fetch_rouffach_streets.py, read by street_tables.py).
 REIMS_STREETS_FILE : Path
     Versioned table of the streets of Reims with their canton and adult
     sector in the EPSM de la Marne list (written by fetch_reims_streets.py,
@@ -139,6 +139,8 @@ ROUBAIX_STREETS_FILE = ROOT / "data" / "streets-roubaix.csv"
 GHT_NPDC_TOWNS_FILE = ROOT / "data" / "towns-ght-npdc.csv"
 TARBES_STREETS_FILE = ROOT / "data" / "streets-tarbes.csv"
 MULHOUSE_STREETS_FILE = ROOT / "data" / "streets-mulhouse.csv"
+STRASBOURG_STREETS_FILE = ROOT / "data" / "streets-strasbourg.csv"
+COLMAR_STREETS_FILE = ROOT / "data" / "streets-colmar.csv"
 REIMS_STREETS_FILE = ROOT / "data" / "streets-reims.csv"
 NANCY_STREETS_FILE = ROOT / "data" / "streets-nancy.csv"
 DIJON_STREETS_FILE = ROOT / "data" / "streets-dijon.csv"

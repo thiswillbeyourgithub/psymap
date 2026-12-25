@@ -91,7 +91,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/fetch_orleans_streets.py` | Extraction of the adult and child CMPs of each street of the EPSM du Loiret tool (Orléans) into `data/` (run by hand) |
 | `parser/fetch_lille_streets.py` | Extraction of the adult and child CMPs of each street of the GHT Psychiatrie NPDC tool (Lille, Roubaix), and with `--towns` of each other town (cross-check of the ANAP sectors in tests/test_france.py), into `data/` (run by hand) |
 | `parser/fetch_tarbes_streets.py` | Extraction of the adult pole of each street of the Hôpitaux de Lannemezan search (Tarbes) into `data/` (run by hand) |
-| `parser/fetch_mulhouse_streets.py` | Extraction of the adult service of each street of the CH de Rouffach search field (Mulhouse) into `data/` (run by hand) |
+| `parser/fetch_rouffach_streets.py` | Extraction of the adult service of each street of the CH de Rouffach search pages (Mulhouse, Strasbourg, Colmar) into `data/` (run by hand) |
 | `parser/fetch_nancy_streets.py` | Extraction of the adult CMP of each street of the Centre Psychothérapique de Nancy tool into `data/` (run by hand) |
 | `parser/fetch_reims_streets.py` | Extraction of the canton and adult sector of each street of the EPSM de la Marne list (Reims, 2013 PDF from the Wayback Machine) into `data/` (run by hand) |
 | `parser/fetch_dijon_streets.py` | Extraction of the adult and child CMPs of each street of Dijon from the CMP pages of the PTSM 21 site into `data/` (run by hand) |

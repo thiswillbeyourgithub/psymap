@@ -17,6 +17,8 @@ Written with Claude Code.
 import csv
 import re
 
+import pytest
+
 from commune_checks import COMMUNE_TOOLS, read_check_rows
 from communes import normalize_name
 from datafile import merge_data
@@ -520,19 +522,46 @@ def test_toulouse_streets(data: dict, france: dict) -> None:
     assert all(isinstance(s[6], str) and s[6] and s[3] for s in rows)
 
 
-def test_mulhouse_streets(data: dict, france: dict) -> None:
-    """Mulhouse has the street list of the CH de Rouffach search field
-    instead of its 4 ANAP parts, the child sector being the one the ANAP map
-    pairs with the adult one (68G08: 68I02, the others 68I03). Streets cut
-    between services carry their house numbers, e.g. "RUE DE THANN - N°
-    impairs 1 à 17": 68G07. Each row links the page of its service."""
+@pytest.mark.parametrize(
+    ("insee", "pairs", "row"),
+    [
+        # Mulhouse: "RUE DE THANN - N° impairs 1 à 17", CH-MULHOUSE-7.
+        (
+            "68224",
+            {("68G06", "68I03"), ("68G07", "68I03"), ("68G08", "68I02"), ("68G09", "68I03")},
+            ["Thann rue", "Impairs 1 > 17", [[1, 1, 17]], "68G07", "68I03", "ch-mulhouse-7"],
+        ),
+        # Strasbourg: "BD DU PRESIDENT WILSON (numéros impairs 1 à 3 et
+        # numéros pairs 2 à 26 )", EPSAN-BRUMATH-8. The ANAP map pairs 67G04
+        # with 67I01 and 67I03: its streets get no child sector.
+        (
+            "67482",
+            {("67G04", ""), ("67G08", "67I03"), ("67G09", "67I03"), ("67G10", "67I03")},
+            ["President Wilson boulevard", "Impairs 1 > 3 - Pairs 2 > 26", [[1, 1, 3], [0, 2, 26]], "67G08", "67I03", "epsan-brumath-8"],
+        ),
+        # Colmar: "RUE SCHWENDI coté impair +Numéros pairs 2 à 12", CH-ROUFFACH-3.
+        (
+            "68066",
+            {("68G01", "68I01"), ("68G02", "68I01"), ("68G03", "68I01")},
+            ["Schwendi rue", "Impairs 1 > Fin - Pairs 2 > 12", [[1, 1, None], [0, 2, 12]], "68G03", "68I01", "ch-rouffach-3"],
+        ),
+    ],
+)
+def test_rouffach_streets(data: dict, france: dict, insee: str, pairs: set, row: list) -> None:
+    """Mulhouse, Strasbourg and Colmar have the street lists of the CH de
+    Rouffach search pages instead of their ANAP parts, the child sector being
+    the one the ANAP map pairs with the adult one. Streets cut between
+    services carry their house numbers, parsed whatever their spelling ("N°",
+    "numéros", "coté impair"), none left in the labels. Each row links the
+    page of its service."""
     merged = merge_data(data, france)
-    mulhouse = next(c for c in merged["communes"] if c["insee"] == "68224")
-    assert mulhouse["streets"] and mulhouse["parts"] == [] and mulhouse["g"] == "ch-rouffach-mulhouse-rues"
-    rows = [s for s in merged["streets"] if merged["communes"][s[1]] is mulhouse]
-    assert {(s[4], s[5]) for s in rows} == {("68G06", "68I03"), ("68G07", "68I03"), ("68G08", "68I02"), ("68G09", "68I03")}
-    assert ["Thann rue", "Impairs 1 > 17", [[1, 1, 17]], "68G07", "68I03", "ch-mulhouse-7"] in [[s[0], *s[2:]] for s in rows]
-    assert all(s[3] is not None and "N°" not in s[0] for s in rows)
+    commune = next(c for c in merged["communes"] if c["insee"] == insee)
+    key = next(k for k, src in STREET_SOURCES.items() if src["insee"] == insee)
+    assert key.startswith("ch-rouffach-") and commune["streets"] and commune["parts"] == [] and commune["g"] == key
+    rows = [s for s in merged["streets"] if merged["communes"][s[1]] is commune]
+    assert {(s[4], s[5]) for s in rows} == pairs
+    assert row in [[s[0], *s[2:]] for s in rows]
+    assert all(s[3] is not None and not re.search(r"N°|num[ée]ros|[()]", s[0], re.IGNORECASE) for s in rows)
 
 
 def test_nancy_streets(data: dict, france: dict) -> None:

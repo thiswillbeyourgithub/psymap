@@ -298,7 +298,7 @@ uv run parser/fetch_orleans_streets.py      # interroge l'outil « Où consulter
 uv run parser/fetch_lille_streets.py        # interroge l'outil « Trouver un CMP » du GHT Psychiatrie Nord - Pas-de-Calais, rue par rue (adulte et enfant), dans data/streets-lille.csv puis data/streets-roubaix.csv (environ 2 h)
 uv run parser/fetch_lille_streets.py --towns  # la même, ville par ville (secteurs adulte et enfant), dans data/towns-ght-npdc.csv que les tests comparent à la carte ANAP (environ 40 min)
 uv run parser/fetch_tarbes_streets.py       # interroge la recherche par rue des Hôpitaux de Lannemezan (pôle de chaque rue de Tarbes) dans data/streets-tarbes.csv (environ 2 min)
-uv run parser/fetch_mulhouse_streets.py     # extrait le service adulte de chaque rue de Mulhouse de la recherche du CH de Rouffach dans data/streets-mulhouse.csv
+uv run parser/fetch_rouffach_streets.py     # extrait le service adulte de chaque rue de Mulhouse, Strasbourg et Colmar des recherches du CH de Rouffach dans data/streets-{mulhouse,strasbourg,colmar}.csv
 uv run parser/fetch_nancy_streets.py        # interroge l'outil « Trouver mon lieu de soin » du Centre Psychothérapique de Nancy, rue par rue, dans data/streets-nancy.csv (environ 8 min)
 uv run parser/fetch_reims_streets.py        # extrait la liste des voies de Reims de l'EPSM de la Marne (PDF de 2013, copie Wayback) dans data/streets-reims.csv
 uv run parser/fetch_dijon_streets.py        # extrait les rues de Dijon des pages CMP (adulte et enfant) du site du PTSM 21 « Ma santé mentale en Côte-d'Or » dans data/streets-dijon.csv (quelques secondes)

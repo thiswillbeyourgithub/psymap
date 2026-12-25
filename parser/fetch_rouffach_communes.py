@@ -49,7 +49,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from communes import normalize_name, postcodes  # noqa: E402
 from downloads import get  # noqa: E402
-from fetch_mulhouse_streets import redirects  # noqa: E402
+from fetch_rouffach_streets import redirects  # noqa: E402
 from paths import COMMUNES_FILE  # noqa: E402
 
 SOURCE = COMMUNE_TOOLS["rouffach-communes"]
