@@ -11,7 +11,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
-from commune_checks import SHOWN, cross_check, read_check_rows, spell_names  # noqa: E402
+from commune_checks import COMMUNE_TOOLS, SHOWN, cross_check, read_check_rows, spell_names  # noqa: E402
 from communes import normalize_name  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
 from transcribed_cmps import source_page_text  # noqa: E402
@@ -57,3 +57,11 @@ def test_guide_communes_are_checked() -> None:
     assert len(issues) == 1
     assert "78I05 selon « guide Yvelines 2026 »" in issues[0]["text"]
     assert issues[0]["src"][1] == ["78", 140, "Secteur enfant"]
+
+
+@pytest.mark.parametrize("key", sorted(COMMUNE_TOOLS))
+def test_tool_cmps_are_sectors_of_their_department(key: str, france: dict) -> None:
+    """Every sector a CMP of a commune search tool stands for exists, in the
+    tool's department."""
+    tool = COMMUNE_TOOLS[key]
+    assert not {n: c for n, c in tool["cmps"].items() if c is not None and (c not in france["sectors"] or france["sectors"][c]["d"] not in tool["depts"])}

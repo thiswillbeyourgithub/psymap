@@ -37,6 +37,8 @@ Written with Claude Code.
 from __future__ import annotations
 
 import csv
+import re
+from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -46,9 +48,209 @@ from communes import normalize_name
 from departments import sector_dept
 from issues import base_codes, make_issue, mismatch_text, quoted
 from llm_pages import KIND_LABELS, source_name
-from paths import COMMUNE_CHECKS_FILE
+from paths import COMMUNE_CHECKS_FILE, commune_tool_file
+from street_tables import write_table
 # How many commune names a grouped issue spells out before "et N autres".
 SHOWN = 5
+
+# The commune search tools of hospitals, each downloaded by its fetch script
+# into a table of the answers (columns id, commune, age, cmp: the tool's
+# commune id and label, "a" or "c", its CMPs separated by " / "), "cmps"
+# giving the sector of each CMP (None for a CMP of several sectors),
+# "renames" the labels naming no commune of today, "depts" the departments
+# of its communes and "partial" whether it covers only part of them. The
+# edition is the date of the tool's page.
+COMMUNE_TOOLS: dict[str, dict] = {
+    "pp33-secteurs": {
+        "name": "recherche de secteur du GCS Psychiatrie Publique 33",
+        "title": "GCS Psychiatrie Publique 33",
+        # "Modifié le 18/09/2024".
+        "edition": "septembre 2024",
+        "url": "https://www.psychiatriepublique33.fr/nos-secteurs",
+        # A POST form: the link opens the search.
+        "link": "https://www.psychiatriepublique33.fr/nos-secteurs",
+        # "{}" is the commune id of the search, stored as the check's page.
+        "at": "commune n° {} de la recherche",
+        "sha256": "414119ddb8550f07534a0d90ae74a1d853ebd97f2a703e0b5887048dbb622cad",
+        "file": commune_tool_file("pp33"),
+        "depts": ["33"],
+        # The GCS gathers the public psychiatry of the whole department.
+        "partial": False,
+        # Former communes, villages and spellings of the tool -> commune of
+        # today (Lavagnac, Monbadon, Parsac... are villages of their commune).
+        "renames": {
+            "Aubie-Espessas": "Val de Virvée",
+            "Bourg-sur-Gironde": "Bourg",
+            "Cadillac": "Cadillac-sur-Garonne",
+            "Camps": "Camps-sur-l'Isle",
+            "Castets-en-Dorthe": "Castets et Castillon",
+            "Gardegan": "Gardegan-et-Tourtirac",
+            "L'Ile-du-Carnay": "Lugon-et-l'Île-du-Carnay",
+            "L'île-du-Carnay": "Lugon-et-l'Île-du-Carnay",
+            "Lugon": "Lugon-et-l'Île-du-Carnay",
+            "Lalande-de-Fronsac": "La Lande-de-Fronsac",
+            "Lavagnac": "Sainte-Terre",
+            "Les Eglisottes": "Les Églisottes-et-Chalaures",
+            "Marcillac": "Val-de-Livenne",
+            "Monbadon": "Puisseguin",
+            "Parsac": "Montagne",
+            "Petit-Palais": "Petit-Palais-et-Cornemps",
+            "Porte-de-Benauge (Arbis-et-Cantois)": "Porte-de-Benauge",
+            "Saint-Antoine": "Saint-Antoine-sur-l'Isle",
+            "Saint-Caprais-de-Blaye": "Val-de-Livenne",
+            "Saint-Genis-du-Bois": "Porte-de-Benauge",
+            "Saint-Georges-de-Montagne": "Montagne",
+            "Saint-Germain-la-Riviere": "Saint-Germain-de-la-Rivière",
+            "Saint-Palais-de-Blaye": "Saint-Palais",
+            "Saint-Pardon-de-Vayres": "Vayres",
+            "Saint-Paul-de-Blaye": "Saint-Paul",
+            "Saint-Philippe-d'Aiguille": "Saint-Philippe-d'Aiguilhe",
+            "Salleboeuf": "Sallebœuf",
+            "Tizac-Lapouyade": "Tizac-de-Lapouyade",
+        },
+        # Sector of each CMP: the ANAP structures of the sector, else the sector
+        # of most (85 %) of its communes (Bazas); None when the CMP's communes
+        # split between two sectors (Libourne, Cadillac, Langon, Cestas,
+        # Coutras, Bordeaux children) or none is known (Bastide, gare,
+        # Entretemps).
+        "cmps": {
+            "CMP Bazas": "33G15",
+            "CMP Biganos": "33G02",
+            "CMP Blaye": "33G16",
+            "CMP Bordeaux bastide": None,
+            "CMP Bordeaux centre": "33G09",
+            "CMP Bordeaux gare": None,
+            "CMP Bordeaux nord": "33G08",
+            "CMP Bègles": "33G12",
+            "CMP Cadillac": None,
+            "CMP Castelnau": "33G01",
+            "CMP Castillon": "33G17",
+            "CMP Cenon": "33G12",
+            "CMP Cestas": None,
+            "CMP Coutras": None,
+            "CMP Créon": "33G10",
+            "CMP Entretemps": None,
+            "CMP La Réole": "33G15",
+            "CMP Langon": None,
+            "CMP Lesparre": "33G01",
+            "CMP Libourne": None,
+            "CMP Lormont": "33G11",
+            "CMP Mérignac": "33G04",
+            "CMP Pessac": "33G03",
+            "CMP Saint-André-de-Cubzac": "33G16",
+            "CMP Sainte-Foy-la-Grande": "33G17",
+            "CMP Talence": "33G07",
+            "CMP Villemeur": "33G05",
+            "CMP Villenave d'Ornon": "33G13",
+            "CMP Wilson - Cauderan": "33G06",
+            "CMPEA Ambarès": "33I06",
+            "CMPEA Andernos": "33I03",
+            "CMPEA Bazas": "33I05",
+            "CMPEA Belin Beliet": "33I05",
+            "CMPEA Biganos": "33I03",
+            "CMPEA Blanquefort": "33I01",
+            "CMPEA Bordeaux": None,
+            "CMPEA Bordeaux gare": None,
+            "CMPEA Bordeaux Bastide": None,
+            "CMPEA Bordeaux nord": None,
+            "CMPEA Bègles": "33I05",
+            "CMPEA Cadillac": "33I06",
+            "CMPEA Cenon": "33I06",
+            "CMPEA Cestas": "33I05",
+            "CMPEA Créon": "33I06",
+            "CMPEA Eysines - St Médard en Jalles": "33I01",
+            "CMPEA La Réole": "33I06",
+            "CMPEA Langon": "33I05",
+            "CMPEA Libourne Villa Garderose": "33I07",
+            "CMPEA Lormont - consultation Enfants ou Adolescents": "33I06",
+            "CMPEA Mérignac": "33I02",
+            "CMPEA Pessac": "33I02",
+            "CMPEA Pugnac": "33I07",
+            "CMPEA Pôle Medoc": "33I01",
+            "CMPEA Talence": "33I04",
+            "CMPEA Villenave d'Ornon": "33I05",
+        },
+    },
+    "daumezon-communes": {
+        "name": "recherche « Où consulter ? » du CH Georges Daumézon",
+        "title": "CH Georges Daumézon",
+        # WordPress modified date of the page.
+        "edition": "novembre 2026",
+        "url": "https://www.ch-gdaumezon.fr/ou-consulter/",
+        # "{}" is the commune slug of the search, stored as the check's page.
+        "link": "https://www.ch-gdaumezon.fr/ou-consulter/?_communes={}",
+        "at": "commune « {} » de la recherche",
+        "sha256": "726ddf5e264249c438038bf629d31ea23fd6d6f0c3a96a8006b2295472278ddb",
+        "file": commune_tool_file("daumezon"),
+        "depts": ["44"],
+        # The hospital's own sectors only, the south of the department.
+        "partial": True,
+        # Labels naming no commune of today: former communes (Saint-Cyr is a
+        # village of Bourgneuf) and a misspelling.
+        "renames": {
+            "BOURGNEUF-EN-RETZ": "Villeneuve-en-Retz",
+            "SAINT-CYR-EN-RETZ": "Villeneuve-en-Retz",
+            "SAINT-AIGNAN-DE-GRAND-LIEU": "Saint-Aignan-Grandlieu",
+            "SAINT-AIGNAN-DE-GRANDLIEU": "Saint-Aignan-Grandlieu",
+        },
+        # The adult CMPs of the hospital's three sectors (Rezé, Vertou) and
+        # its child CMPs, all of the 44I03 sector.
+        "cmps": {
+            "Centre Médico-Psychologique et Hôpital de jour « Le Bois Marinier »": "44G07",
+            "Centre Médico-Psychologique et Hôpital de jour « Les Pibales »": "44G07",
+            "Centre Médico-Psychologique et Hôpital de jour « Marie de Rais »": "44G07",
+            "Centre Médico-Psychologique et Hôpital de jour « Le Bas Landreau »": "44G08",
+            "Centre Médico-Psychologique « Le Champ Libre »": "44G08",
+            "Centre Médico-Psychologique et Hôpital de jour « La Noë de l’Epinette »": "44G09",
+            "Centre Médico-Psychologique « La Nouaison »": "44G09",
+            "Centre Médico-Psychologique et Hôpital de jour « Frida Kahlo »": "44I03",
+            "Centre Médico-Psychologique et Hôpital de jour « Joséphine Baker »": "44I03",
+            "Centre Médico-Psychologique et Hôpital de jour « La Roche Blanche »": "44I03",
+            "Centre Médico-Psychologique et Hôpital de jour « La Tannerie »": "44I03",
+        },
+    },
+    "thuir-communes": {
+        "name": "recherche « Prendre un 1er contact » du CH de Thuir",
+        "title": "CH de Thuir",
+        # WordPress modified date of the page.
+        "edition": "mars 2022",
+        "url": "https://www.ch-thuir.fr/patient-es-et-aidant-es/pour-une-premiere-consultation/prendre-un-1er-contact/",
+        # A form posted: no link to a commune's answer.
+        "link": "https://www.ch-thuir.fr/patient-es-et-aidant-es/pour-une-premiere-consultation/prendre-un-1er-contact/",
+        "at": "commune n° {} de la recherche",
+        "sha256": "73aad751392a031dbd202ed7de6deb174c1b60170a190a3c2afa4944def676e7",
+        "file": commune_tool_file("thuir"),
+        "depts": ["66"],
+        "partial": False,
+        # The children search splits Perpignan into districts, Nyls is a
+        # village of Ponteilla.
+        "renames": {
+            "FELLUNS": "Feilluns",
+            "NYLS": "Ponteilla",
+            "TARGASSONNE": "Targasonne",
+            **{f"PERPIGNAN {q}": "Perpignan" for q in ("PORTE D’ESPAGNE", "SAINT-CHARLES", "SAINT-GAUDERIQUE", "SAINT-JEAN", "SAINT-MARTIN", "SAINT-MATHIEU")},
+        },
+        # Sector of each CMP: ANAP structures of the sector, the child ones
+        # by « secteur Nord » (66I01) or « Sud » (66I02).
+        "cmps": {
+            "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel « Sol I Ven »": "66G01",
+            "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel « Conflent-Ribéral »": "66G02",
+            "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel « La Vanera »": "66G02",
+            "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel Thuir": "66G03",
+            "Centre médico-psychologique Argelès": "66G04",
+            "Centre médico-psychologique Céret": "66G04",
+            "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel Canet": "66G05",
+            "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel Elne": "66G05",
+            "Centre médico-psychologique enfants et adolescents Osséja ( secteur Nord )": "66I01",
+            "Centre médico-psychologique enfants et adolescents Prades ( secteur Nord)": "66I01",
+            "Centre médico-psychologique Saint-Paul-de-Fenouillet (Antenne du CMP Perpignan - secteur Nord)": "66I01",
+            "Centre médico-psychologique Cabestany": "66I02",
+            "Centre médico-psychologique Port-Vendres (Antenne du CMP de Céret - secteur Sud )": "66I02",
+            "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel Céret ( secteur Sud )": "66I02",
+            "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel Thuir ( secteur Sud )": "66I02",
+        },
+    },
+}
 
 
 def spell_names(names: list[str]) -> str:
@@ -99,9 +301,8 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
     """
     The rows of each document, as the `doc` of cross_check.
 
-    A name is looked up among the communes of the sector's department, by
-    its normalized name or an alias (a former commune of a commune
-    nouvelle, which the documents often still print).
+    A name is looked up among the communes of the sector's department
+    (commune_finder).
 
     Examples
     --------
@@ -128,19 +329,151 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
     ValueError
         A name matching no commune, or several, of the department.
     """
+    find = commune_finder(entries)
+    out: dict[str, dict[str, dict[str, list[tuple[str, int]]]]] = {}
+    for r in rows:
+        kind = "a" if r.code[-3] == "G" else "c"
+        for name in r.communes:
+            try:
+                insee = find(sector_dept(r.code), name.rpartition("=")[2])
+            except ValueError as e:
+                raise ValueError(f"{r.source} p.{r.page} {r.code}: {e}") from None
+            out.setdefault(r.source, {}).setdefault(insee, {}).setdefault(kind, []).append((r.code, r.page))
+    return out
+
+
+def write_tool_table(tool: dict, rows: list[dict[str, str]]) -> None:
+    """
+    Write the answers of a commune search tool (rows id, commune, age, cmp)
+    into its file, sorted, and log the sha256 to put in its COMMUNE_TOOLS
+    entry. Shared by the fetch_*_communes.py scripts.
+    """
+    rows = sorted(rows, key=lambda r: (r["commune"], len(r["id"]), r["id"], r["age"]))
+    sha = write_table(tool["file"], rows)
+    logger.info(f"wrote {tool['file']} ({len(rows)} rows): now update its COMMUNE_TOOLS edition and sha256 {sha!r}")
+
+
+def commune_finder(entries: list[dict]) -> Callable[[str, str], str]:
+    """
+    A function giving the INSEE code of a commune name in a department, by
+    its normalized name or an alias (a former commune of a commune nouvelle,
+    which the documents often still print).
+
+    Examples
+    --------
+    >>> find = commune_finder([{"insee": "56206", "name": "Saint-Avé", "d": "56", "alias": ["Ancien"]}])
+    >>> find("56", "St Avé"), find("56", "ancien")
+    ('56206', '56206')
+    >>> find("29", "St Avé")
+    Traceback (most recent call last):
+    ValueError: 'St Avé' matches no commune in 29
+
+    Parameters
+    ----------
+    entries : list[dict]
+        Commune entries (build_data.CommuneTable.entries).
+
+    Returns
+    -------
+    Callable[[str, str], str]
+        (department, name) -> INSEE, raising ValueError for a name matching
+        no commune of the department, or several.
+    """
     index: dict[tuple[str, str], set[str]] = {}
     for e in entries:
         for name in [e["name"], *e.get("alias", [])]:
             index.setdefault((e["d"], normalize_name(name)), set()).add(e["insee"])
-    out: dict[str, dict[str, dict[str, list[tuple[str, int]]]]] = {}
+
+    def find(d: str, name: str) -> str:
+        found = index.get((d, normalize_name(name)), set())
+        if len(found) != 1:
+            raise ValueError(f"{name!r} matches {sorted(found) or 'no commune'} in {d}")
+        return next(iter(found))
+
+    return find
+
+
+def label_place(label: str, depts: list[str]) -> tuple[str, str]:
+    """
+    The department and name of a commune label of a search tool, the
+    department given by its postcodes ("NANTES (44200) (44120)": a commune
+    served for some postcodes, "RODEZ 12000") or, without any, the only one
+    of the tool.
+
+    >>> label_place("NANTES (44200) (44120)", ["44"]), label_place("RODEZ 12000", ["07", "12"]), label_place("BAHO", ["66"])
+    (('44', 'NANTES'), ('12', 'RODEZ'), ('66', 'BAHO'))
+    >>> label_place("LYON 69001", ["07", "12"])
+    Traceback (most recent call last):
+    ValueError: 'LYON 69001' is not of the departments ['07', '12']
+    """
+    m = re.search(r"(\s*\(?\d{5}\)?)+$", label)
+    if m:
+        found, name = {c[:2] for c in re.findall(r"\d{5}", m.group(0))}, label[: m.start()]
+    else:
+        found, name = set(depts) if len(depts) == 1 else set(), label
+    if len(found) != 1 or not found <= set(depts):
+        raise ValueError(f"{label!r} is not of the departments {depts}")
+    return found.pop(), name
+
+
+def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dict[str, dict[str, list[tuple[str, str]]]]:
+    """
+    The sectors of each commune of a search tool, as the `doc` of
+    cross_check.
+
+    A commune of several ids (Bordeaux, one per postcode) gets the sectors
+    of all; a CMP serving several sectors (None in "cmps", e.g. "CMP
+    Libourne" for 33G16 and 33G17) leaves the age of its communes out.
+
+    Examples
+    --------
+    >>> entries = [{"insee": "33001", "name": "Abzac", "d": "33"}, {"insee": "33063", "name": "Bordeaux", "d": "33"}]
+    >>> rows = [{"id": "896", "commune": "Abzac (33230)", "age": "a", "cmp": "CMP Coutras"},
+    ...         {"id": "896", "commune": "Abzac (33230)", "age": "c", "cmp": "CMPEA X / CMP Libourne"},
+    ...         {"id": "2569", "commune": "Bordeaux (33000)", "age": "a", "cmp": "CMP Bordeaux centre"},
+    ...         {"id": "2247", "commune": "Bordeaux (33300)", "age": "a", "cmp": "CMP Bordeaux nord"}]
+    >>> cmps = {"CMP Coutras": "33G17", "CMPEA X": "33I07", "CMP Libourne": None, "CMP Bordeaux centre": "33G09", "CMP Bordeaux nord": "33G08"}
+    >>> tool_doc(rows, entries, {"depts": ["33"], "cmps": cmps, "renames": {}})
+    {'33001': {'a': [('33G17', '896')]}, '33063': {'a': [('33G09', '2569'), ('33G08', '2247')]}}
+
+    Parameters
+    ----------
+    rows : list[dict[str, str]]
+        street_tables.read_table of the tool's file.
+    entries : list[dict]
+        Commune entries (build_data.CommuneTable.entries).
+    tool : dict
+        A COMMUNE_TOOLS value ("depts", "cmps", "renames": label without
+        its postcode -> commune name, for labels naming no commune of today).
+
+    Returns
+    -------
+    dict[str, dict[str, list[tuple[str, str]]]]
+        INSEE -> kind -> [(sector code, commune id of the tool)].
+
+    Raises
+    ------
+    ValueError
+        A CMP missing from "cmps" (a new download to review) or whose sector
+        is not of the row's age, or a commune label matching no commune of
+        the department, or several.
+    """
+    find = commune_finder(entries)
+    out: dict[str, dict[str, list[tuple[str, str]]]] = {}
     for r in rows:
-        d = sector_dept(r.code)
-        kind = "a" if r.code[-3] == "G" else "c"
-        for name in r.communes:
-            found = index.get((d, normalize_name(name.rpartition("=")[2])), set())
-            if len(found) != 1:
-                raise ValueError(f"{r.source} p.{r.page} {r.code}: {name!r} matches {sorted(found) or 'no commune'} in {d}")
-            out.setdefault(r.source, {}).setdefault(next(iter(found)), {}).setdefault(kind, []).append((r.code, r.page))
+        where = f"commune {r['id']} {r['commune']!r}"
+        names = r["cmp"].split(" / ")
+        unknown = [n for n in names if n not in tool["cmps"]]
+        if unknown:
+            raise ValueError(f"{where}: CMP {unknown} missing from its COMMUNE_TOOLS cmps")
+        codes = [tool["cmps"][n] for n in names]
+        if None in codes:
+            continue
+        if any((c[2] == "G") != (r["age"] == "a") for c in codes):
+            raise ValueError(f"{where}: {codes} are not of age {r['age']!r}")
+        dept, label = label_place(r["commune"], tool["depts"])
+        insee = find(dept, tool["renames"].get(label, label))
+        out.setdefault(insee, {}).setdefault(r["age"], []).extend((c, r["id"]) for c in codes)
     return out
 
 

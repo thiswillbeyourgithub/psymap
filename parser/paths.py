@@ -140,3 +140,15 @@ WEB_DIR = ROOT / "web"
 CHANGELOG_DIR = ROOT / "docs" / "changelog"
 OUT_FILE = WEB_DIR / "data.jsonl"
 FRANCE_FILE = WEB_DIR / "france.jsonl"
+
+
+def commune_tool_file(name: str) -> Path:
+    """
+    Versioned table data/communes-<name>.csv of the communes with the CMPs a
+    hospital search tool gives for each age, written by
+    parser/fetch_<name>_communes.py and read through commune_checks.COMMUNE_TOOLS.
+
+    >>> commune_tool_file("pp33").relative_to(ROOT).as_posix()
+    'data/communes-pp33.csv'
+    """
+    return ROOT / "data" / f"communes-{name}.csv"

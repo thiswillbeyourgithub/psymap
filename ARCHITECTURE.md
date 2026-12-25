@@ -95,13 +95,16 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/fetch_nancy_streets.py` | Extraction of the adult CMP of each street of the Centre Psychothérapique de Nancy tool into `data/` (run by hand) |
 | `parser/fetch_reims_streets.py` | Extraction of the canton and adult sector of each street of the EPSM de la Marne list (Reims, 2013 PDF from the Wayback Machine) into `data/` (run by hand) |
 | `parser/fetch_dijon_streets.py` | Extraction of the adult and child CMPs of each street of Dijon from the CMP pages of the PTSM 21 site into `data/` (run by hand) |
+| `parser/fetch_pp33_communes.py` | Extraction of the adult and child CMPs of each commune of the Gironde from the GCS Psychiatrie Publique 33 search into `data/communes-pp33.csv` (run by hand), cross-checked with the ANAP map by `commune_checks.py` |
+| `parser/fetch_daumezon_communes.py` | Extraction of the adult and child CMPs of each commune of the CH Georges Daumézon search (south of the Loire-Atlantique) into `data/communes-daumezon.csv` (run by hand), cross-checked like the PP33 table |
+| `parser/fetch_thuir_communes.py` | Extraction of the adult and child CMPs of each commune of the CH de Thuir search (Pyrénées-Orientales) into `data/communes-thuir.csv` (run by hand), cross-checked like the PP33 table |
 | `parser/fetch_rouen_streets.py` | Extraction of the child and adult sectors of each street of the CH du Rouvray list (Rouen, 2019 PDF) into `data/` (run by hand) |
 | `parser/fetch_toulouse_streets.py` | Extraction of the adult and child CMP of each street segment of the CH Gérard Marchant tool (Toulouse) into `data/` (run by hand) |
 | `parser/departments.py` | Names of the metropolitan departments |
 | `parser/identity.py` | Copies of one structure printed several times (the CPOA in every guide), shown once |
 | `parser/communes.py` | Matching with the official communes (`data/geo-api-communes.json`), house number ranges |
 | `parser/issues.py` | Inconsistencies between sources, shown with the results |
-| `parser/commune_checks.py` | Cross-check of the ANAP communes against official documents (HdF arrêté, hand-transcribed lists of `data/commune-checks.csv`): `chk` confirmations, `mismatch` issues |
+| `parser/commune_checks.py` | Cross-check of the ANAP communes against official documents (HdF arrêté, hand-transcribed lists of `data/commune-checks.csv`, commune search tools of `COMMUNE_TOOLS`: GCS Psychiatrie Publique 33 for the Gironde, CH Daumézon for the south of the Loire-Atlantique, CH de Thuir for the Pyrénées-Orientales): `chk` confirmations, `mismatch` issues |
 | `parser/coverage.py` | Reliability tier of each department (`ok`, `fragile`, `unchecked`, `absent`) |
 | `parser/datafile.py` | Reading, writing and merging `web/data.jsonl` and `web/france.jsonl` |
 | `parser/llm_pages.py` | Markdown pages for AI assistants (`llms.txt`, `md/`) |
