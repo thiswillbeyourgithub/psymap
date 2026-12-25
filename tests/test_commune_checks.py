@@ -1,7 +1,8 @@
 """
 The commune lists transcribed by hand (data/commune-checks.csv,
 commune_checks.read_check_rows): every name must be found on its page of the
-pinned copy of its document, and resolve to one commune of its department.
+pinned copy of its document (unless scanned), and resolve to one commune of
+its department.
 """
 
 import sys
@@ -17,7 +18,8 @@ from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
 from transcribed_cmps import source_page_text  # noqa: E402
 
 ROWS = read_check_rows()
-PAGES = sorted({(r.source, r.page) for r in ROWS})
+# A scan has no text to search (pdf_sources.py, "scanned").
+PAGES = sorted({(r.source, r.page) for r in ROWS if not PDF_SOURCES[r.source].get("scanned")})
 
 
 def test_sources_are_known() -> None:
@@ -89,6 +91,13 @@ def test_hospital_rows() -> None:
     assert anap[0]["chk"] == [["a", "k", 37, "h"]] and "chk" not in anap[1] and "chk" not in anap[2]
     assert [i["insee"] for i in issues] == [["34301"]]
     assert "un des secteurs de l'établissement (34G01, 34G02)" in issues[0]["text"]
+    # A hospital of a single sector ("61G03+") stays at hospital level.
+    single = transcribed_docs([CheckRow("k", 3, "34G02+", ["Montpellier"])], entries)
+    assert single == {"k": {"34172": {"a": [("34G02+", 3)]}}}
+    anap = anap[:1]
+    del anap[0]["chk"]
+    cross_check(entries=anap, key="k", doc=single["k"], guides={"k": {"name": "arrêté"}, "anap": {}}, partial=True)
+    assert anap[0]["chk"] == [["a", "k", 3, "h"]]
 
 
 def test_spell_names() -> None:

@@ -36,7 +36,9 @@ listing the communes of a hospital, not of its sectors, gives them all in
 the code: "34G01+34G02+...+34G07" (HOSPITAL_SEP). A commune whose map
 sector is one of them gets a weaker check, ``["a", key, page, "h"]``
 (llm_pages.HOSPITAL_CHECK), never counted as a confirmation; one whose map
-sector is none of them is a mismatch.
+sector is none of them is a mismatch. A hospital of a single sector ends
+with the separator, "61G03+": a document giving no code proves the
+hospital, not the sector.
 
 The reference of a commune (the "map" above) is the ANAP map or the Psycom
 guide of its department ("78" for Ablis), whatever its parts cite. A commune
@@ -70,6 +72,18 @@ WHOLE_DEPT = "*"
 # Separator of the sectors of a data/commune-checks.csv row listing the
 # communes of a hospital, not of one of its sectors: "34G01+34G02+34G03".
 HOSPITAL_SEP = "+"
+
+
+def code_sectors(code: str) -> list[str]:
+    """
+    The sectors of a data/commune-checks.csv code: one, or those of a
+    hospital (HOSPITAL_SEP), a trailing separator marking a hospital of a
+    single sector.
+
+    >>> code_sectors("56G04"), code_sectors("34G09+34G10"), code_sectors("61G03+")
+    (['56G04'], ['34G09', '34G10'], ['61G03'])
+    """
+    return [c for c in code.split(HOSPITAL_SEP) if c]
 
 # The commune search tools of hospitals, each downloaded by its fetch script
 # into a table of the answers (columns id, commune, age, cmp: the tool's
@@ -1788,9 +1802,10 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
         by_dept.setdefault(e["d"], []).append(e["insee"])
     out: dict[str, dict[str, dict[str, list[tuple[str, int]]]]] = {}
     for r in rows:
-        kind = "a" if r.code[-3] == "G" else "c"
+        sectors = code_sectors(r.code)
+        kind = "a" if sectors[0][-3] == "G" else "c"
         d = sector_dept(r.code)
-        if len({(sector_dept(c), c[-3]) for c in r.code.split(HOSPITAL_SEP)}) > 1:
+        if len({(sector_dept(c), c[-3]) for c in sectors}) > 1:
             raise ValueError(f"{r.source} p.{r.page} {r.code}: sectors of different departments or kinds")
         targets = [name.rpartition("=")[2] for name in r.communes]
         if WHOLE_DEPT in targets and len(targets) > 1:
@@ -2104,7 +2119,7 @@ def cross_check(
             # overlap) neither.
             used = [(c, pg) for c, pg in rows[kind] if HOSPITAL_SEP not in c] or rows[kind]
             hospital = HOSPITAL_SEP in used[0][0]
-            doc_codes = base_codes([c for code, _ in used for c in code.split(HOSPITAL_SEP)])
+            doc_codes = base_codes([c for code, _ in used for c in code_sectors(code)])
             map_codes = {p[kind] for p in e["parts"] if p[kind]}
             page = used[0][1]
             if hospital:

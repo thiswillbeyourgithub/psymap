@@ -467,6 +467,7 @@ being reviewed. Each one is parsed by its own module:
 - "chgr-flyer-cmp-vitre-2024", "repsy-repertoire-isere-2020", "marseille-orienter-cmp-2017", "cglpl-edouard-toulouse-2018": commune_checks.py (Ille-et-Vilaine, Isère, Bouches-du-Rhône, data/commune-checks.csv).
 - "lorquin-presentation-structures": commune_checks.py (Moselle, data/commune-checks.csv).
 - "dac34-fiches-sdre-2025": commune_checks.py (Hérault, data/commune-checks.csv, hospital level).
+- "ars-normandie-zones-2019": commune_checks.py (Calvados, Manche, Orne, data/commune-checks.csv, hospital level, scanned).
 - "cpa01-secteur-*": commune_checks.py (Ain, data/commune-checks.csv).
 - Plaquettes CMP adultes et enfants du CH Henri Guérin (Pierrefeu-du-Var), 2018 à 2023 : 83G06, 83G07, 83G08, 83I03.
 - Plaquette CMP de Dinan, Fondation Saint-Jean-de-Dieu, mars 2026 : 22G06.
@@ -514,6 +515,11 @@ page cannot give that file back, so a machine without it builds without it
 (build_data.get_pdf). Once captured, the entry gets its "archive" and
 "pinned", and the capture replaces the file and the hash: `build_data.py
 archive` does both (archive.py).
+
+A scan with no text layer has "scanned": True: the names of its
+commune-checks.csv rows cannot be found on the page by the tests, so they
+were checked once when transcribed, each against the INSEE code the scan
+prints next to it (the Normandie arrêté of 2019).
 """
 
 from __future__ import annotations
@@ -1589,6 +1595,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "5e496eae216aa3a0a36e86bbab86423b9fff85de6678077979e86fbba5b19df8",
         "file": "dac34-fiches-sdre-2025.pdf",
+    },
+    "ars-normandie-zones-2019": {
+        "name": "« Arrêté du 8 avril 2019 relatif à la définition des nouvelles zones d'intervention en psychiatrie générale et infanto-juvénile (Calvados, Manche, Orne) », ARS Normandie, avril 2019",
+        "title": "ARS Normandie, zones d'intervention en psychiatrie 2019 (14, 50, 61)",
+        "edition": "avril 2019",
+        "url": "https://www.normandie.ars.sante.fr/media/16010/download?inline",
+        "archive_pending": True,
+        "scanned": True,
+        "sha256": "8275fd9b581c11677e691ea3566444568359a2ec0b13ba028c1f29b718b117df",
+        "file": "ars-normandie-zones-2019.pdf",
     },
     "cglpl-sete-2021": {
         "name": "« Rapport de visite du pôle de santé mentale des hôpitaux du Bassin de Thau (Sète) », CGLPL, mars 2021",
