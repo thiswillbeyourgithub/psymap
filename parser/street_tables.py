@@ -1102,6 +1102,22 @@ def select_options(page: str, select: str, value: str = r"\d+") -> list[tuple[st
     ]
 
 
+def form_build_id(page: str, form: str = "") -> str:
+    """
+    The "form_build_id" of a Drupal form, which the next post of the form
+    sends: the first of the page, or of the first form whose opening tag
+    contains `form` (a page can hold several forms).
+
+    >>> form_build_id('<input type="hidden" name="form_build_id" value="form-x1" />')
+    'form-x1'
+    >>> form_build_id('<form id="a"><input name="form_build_id" value="form-a" /></form><form class="b"><input name="form_build_id" value="form-b" />', 'class="b"')
+    'form-b'
+    """
+    m = re.search("<form[^>]*" + re.escape(form) + '.*?name="form_build_id" value="([^"]+)"' if form else 'name="form_build_id" value="([^"]+)"', page, re.DOTALL)
+    if m is None:
+        raise ValueError("no form_build_id in the page: it changed")
+    return m.group(1)
+
 def line_triples(text: str, second: re.Pattern, third: re.Pattern) -> list[tuple[str, str, str]]:
     """
     The (line, next line, line after) of a PDF page text whose two next lines

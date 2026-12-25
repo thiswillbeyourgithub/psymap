@@ -61,7 +61,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from downloads import get, redirect_target  # noqa: E402
 from paths import GHT_NPDC_TOWNS_FILE  # noqa: E402
-from street_tables import STREET_SOURCES, select_options, write_table  # noqa: E402
+from street_tables import STREET_SOURCES, form_build_id, select_options, write_table  # noqa: E402
 
 URL = STREET_SOURCES["ght-psy-npdc-lille-rues"]["url"]
 # Per source: its town option per age (adult form "villes0", child "villes1") and its street select.
@@ -103,7 +103,7 @@ def searcher(page: str, delay: float) -> Callable[[str, str, tuple[str, str] | N
     (select, option) or None) to the title of the CMP and its sector codes
     (sector_codes), ("", "") when it has none.
     """
-    build_id = re.search(r'name="form_build_id" value="([^"]+)"', page).group(1)
+    build_id = form_build_id(page)
     titles: dict[str, tuple[str, str]] = {}
 
     def cmp(age: str, town: str, street: tuple[str, str] | None) -> tuple[str, str]:
