@@ -963,3 +963,88 @@ ars-bretagne-zones-2019,38,35I02+35I03+35I04,Acigné; Amanlis; Andouillé-Neuvil
 ars-bretagne-zones-2019,38,35I04+,56:Allaire; 56:Béganne; 56:Carentoir; 56:Cournon; 56:Les Fougerêts; 56:La Gacilly; 56:Peillac; 56:Rieux; 56:Saint-Gorgon; 56:Saint-Jacut-les-Pins; 56:Saint-Jean-la-Poterie; 56:Saint-Martin-sur-Oust; 56:Saint-Perreux; 56:Saint-Vincent-sur-Oust; 56:Tréal
 ars-bretagne-zones-2019,39,56I02+56I03,Ambon; Arradon; Arzal; Arzon; Augan; Auray; Baden; Bangor; Beignon; Belz; Berric; Bignan; Billiers; Billio; Bohal; Brandivy; Brech; Brignac; Buléon; Caden; Camoël; Camors; Campénéac; Carnac; Caro; La Chapelle-Neuve; Colpo; Concoret; Le Cours; Crach; La Croix-Helléan; Cruguel; Damgan; Elven; Erdeven; Étel; Évriguet; Férel; Gourhel; Grand-Champ; La Grée-Saint-Laurent; Guégon; Guéhenno; Guer; Le Guerno; Guillac; Guilliers; Helléan; Le Hézo; Hœdic; Île-d'Houat; Île-aux-Moines; Île-d'Arz; Josselin; Landaul; Landévant; Forges de Lanouée; Larmor-Baden; Larré; Lauzach; Limerzel; Lizio; Locmaria; Locmaria-Grand-Champ; Locmariaquer; Locminé; Locoal-Mendon; Locqueltas; Loyat; Malansac; Malestroit; Marzan; Mauron; Ménéac; Meucon; Missiriac; Mohon; Molac; Monteneuf; Monterblanc; Montertelot; Moréac; Moustoir-Ac; Muzillac; Évellys; Néant-sur-Yvel; Nivillac; Noyal-Muzillac; Le Palais; Péaule; Pénestin; Plaudren; Plescop; Pleucadeuc; Ploemel; Ploeren; Ploërmel; Plougoumelen; Plouharnel; Pluherlin; Plumelec; Plumelin; Plumergat; Pluneret; Pluvigner; Porcaro; Questembert; Quiberon; Réminiac; La Roche-Bernard; Rochefort-en-Terre; Val d'Oust; Ruffiac; Saint-Abraham; Saint-Allouestre; Saint-Armel; Saint-Avé; Saint-Brieuc-de-Mauron; Saint-Congard; Saint-Dolay; Saint-Gildas-de-Rhuys; Saint-Gravé; Saint-Guyomard; Saint-Jean-Brévelay; Saint-Laurent-sur-Oust; Saint-Léry; Saint-Malo-de-Beignon; Saint-Malo-des-Trois-Fontaines; Saint-Marcel; Saint-Nicolas-du-Tertre; Saint-Nolff; Saint-Philibert; Saint-Pierre-Quiberon; Saint-Servant; Sarzeau; Sauzon; Séné; Sérent; Sulniac; Surzur; Taupont; Théhillac; Theix-Noyalo; Le Tour-du-Parc; Trédion; Treffléan; Tréhorenteuc; La Trinité-Porhoët; La Trinité-sur-Mer; La Trinité-Surzur; Vannes; La Vraie-Croix; Le Bono; Sainte-Anne-d'Auray
 ars-bretagne-zones-2019,40,56I01+,Berné; Brandérion; Bubry; Calan; Caudan; Cléguer; Le Faouët; Gâvres; Gestel; Groix; Guidel; Guiscriff; Hennebont; Inguiniel; Inzinzac-Lochrist; Kervignac; Lanester; Languidic; Lanvaudan; Lanvénégen; Larmor-Plage; Locmiquélic; Lorient; Merlevenez; Meslan; Nostang; Ploemeur; Plouay; Plouhinec; Pont-Scorff; Port-Louis; Priziac; Quéven; Quistinic; Riantec; Sainte-Hélène
+ars-hdf-sectorisation-62,2,62G01,Ardres
+ars-hdf-sectorisation-62,3,62G01,Audruicq; Autingues; Balinghem
+ars-hdf-sectorisation-62,5,62G01,Brêmes
+ars-hdf-sectorisation-62,7,62G01,Clerques
+ars-hdf-sectorisation-62,10,62G01,Guemps
+ars-hdf-sectorisation-62,13,62G01,Landrethun-lès-Ardres; Les Attaques
+ars-hdf-sectorisation-62,14,62G01,Louches; Marck
+ars-hdf-sectorisation-62,15,62G01,Nielles-lès-Ardres
+ars-hdf-sectorisation-62,16,62G01,Nortkerque; Nouvelle-Église; Offekerque; Oye-Plage; Polincove
+ars-hdf-sectorisation-62,17,62G01,Rodelinghem
+ars-hdf-sectorisation-62,18,62G01,Sainte-Marie-Kerque; Saint-Folquin
+ars-hdf-sectorisation-62,19,62G01,Saint-Omer-Capelle
+ars-hdf-sectorisation-62,20,62G01,Vieille-Église
+ars-hdf-sectorisation-62,21,62G01,Zutkerque
+ars-hdf-sectorisation-62,2,62G02,Alembon; Andres
+ars-hdf-sectorisation-62,5,62G02,Bonningues-lès-Calais; Bouquehault; Boursin
+ars-hdf-sectorisation-62,6,62G02,Caffiers; Campagne-lès-Guines
+ars-hdf-sectorisation-62,7,62G02,Coquelles; Coulogne
+ars-hdf-sectorisation-62,8,62G02,Escalles
+ars-hdf-sectorisation-62,9,62G02,Fiennes
+ars-hdf-sectorisation-62,10,62G02,Fréthun; Guînes
+ars-hdf-sectorisation-62,11,62G02,Hames-Boucres; Hardinghen; Herbinghen; Hermelinghen; Hervelinghen
+ars-hdf-sectorisation-62,12,62G02,Hocquinghen; Landrethun-le-Nord
+ars-hdf-sectorisation-62,13,62G02,Licques
+ars-hdf-sectorisation-62,15,62G02,Nielles-lès-Calais
+ars-hdf-sectorisation-62,16,62G02,Peuplingues; Pihen-lès-Guînes
+ars-hdf-sectorisation-62,18,62G02,Saint-Inglevert
+ars-hdf-sectorisation-62,19,62G02,Saint-Tricat; Sangatte; Sanghen
+ars-hdf-sectorisation-62,21,62G02,Wissant
+ars-hdf-sectorisation-62,3,62G03,Baincthun
+ars-hdf-sectorisation-62,5,62G03,Bournonville
+ars-hdf-sectorisation-62,6,62G03,Brunembert; Camiers; Carly
+ars-hdf-sectorisation-62,7,62G03,Condette; Courset; Crémarest; Dannes
+ars-hdf-sectorisation-62,8,62G03,Desvres; Doudeauville; Echinghen; Équihen-Plage
+ars-hdf-sectorisation-62,9,62G03,Frencq
+ars-hdf-sectorisation-62,11,62G03,Halinghen; Hesdigneul-lès-Boulogne; Hesdin-l'Abbé
+ars-hdf-sectorisation-62,12,62G03,Hubersent; Isques; Lacres
+ars-hdf-sectorisation-62,13,62G03,Le Portel; Lefaux
+ars-hdf-sectorisation-62,14,62G03,Longfossé; Lottinghen; Menneville
+ars-hdf-sectorisation-62,15,62G03,Nesles; Neufchâtel-Hardelot
+ars-hdf-sectorisation-62,16,62G03,Outreau
+ars-hdf-sectorisation-62,17,62G03,Quesques; Questrecques
+ars-hdf-sectorisation-62,18,62G03,Saint-Étienne-au-Mont; Saint-Léonard; Saint-Martin-Choquel
+ars-hdf-sectorisation-62,19,62G03,Samer; Selles; Senlecques
+ars-hdf-sectorisation-62,20,62G03,Tingry; Verlincthun; Vieil-Moutier
+ars-hdf-sectorisation-62,21,62G03,Widehem; Wierre-au-Bois; Wirwignes
+ars-hdf-sectorisation-62,2,62G04,Alincthun; Ambleteuse
+ars-hdf-sectorisation-62,3,62G04,Audembert; Audinghen; Audresselles; Bainghen
+ars-hdf-sectorisation-62,4,62G04,Bazinghen; Bellebrune; Belle-et-Houllefort; Beuvrequen
+ars-hdf-sectorisation-62,5,62G04,Boulogne-sur-Mer
+ars-hdf-sectorisation-62,7,62G04,Colembert; Conteville-lès-Boulogne
+ars-hdf-sectorisation-62,9,62G04,Ferques
+ars-hdf-sectorisation-62,11,62G04,Henneveux
+ars-hdf-sectorisation-62,12,62G04,La Capelle-lès-Boulogne
+ars-hdf-sectorisation-62,13,62G04,Le Wast; Leubringhen; Leulinghen-Bernes
+ars-hdf-sectorisation-62,14,62G04,Longueville; Maninghen-Henne; Marquise
+ars-hdf-sectorisation-62,15,62G04,Nabringhen
+ars-hdf-sectorisation-62,16,62G04,Offrethun; Pernes-lès-Boulogne; Pittefaux
+ars-hdf-sectorisation-62,17,62G04,Rety; Rinxent
+ars-hdf-sectorisation-62,18,62G04,Saint-Martin-Boulogne
+ars-hdf-sectorisation-62,19,62G04,Tardinghen
+ars-hdf-sectorisation-62,21,62G04,Wacquinghen; Wierre-Effroy; Wimereux; Wimille
+ars-hdf-sectorisation-59,9,59G20,Lambersart
+ars-hdf-sectorisation-59,10,59G20,Lompret
+ars-hdf-sectorisation-59,13,59G20,Saint-André-lez-Lille
+ars-hdf-sectorisation-59,15,59G20,Verlinghem
+ars-hdf-sectorisation-59,2,59G27,Anhiers; Auby
+ars-hdf-sectorisation-59,5,59G27,Dechy; Douai
+ars-hdf-sectorisation-59,6,59G27,Faumont; Flers-en-Escrebieux
+ars-hdf-sectorisation-59,7,59G27,Flines-lez-Raches
+ars-hdf-sectorisation-59,9,59G27,Lallaing; Lauwin-Planque
+ars-hdf-sectorisation-59,12,59G27,Râches; Raimbeaucourt
+ars-hdf-sectorisation-59,13,59G27,Roost-Warendin; Roucourt
+ars-hdf-sectorisation-59,14,59G27,Sin-le-Noble
+ars-hdf-sectorisation-59,16,59G27,Waziers
+ars-hdf-sectorisation-59,2,59G28,Arleux; Aubigny-au-Bac
+ars-hdf-sectorisation-59,4,59G28,Brunémont; Bugnicourt; Cantin
+ars-hdf-sectorisation-59,5,59G28,Courchelettes; Cuincy
+ars-hdf-sectorisation-59,6,59G28,Erchin; Esquerchin; Estrées; Féchain; Férin
+ars-hdf-sectorisation-59,7,59G28,Fressain; Gœulzin; Guesnain; Hamel
+ars-hdf-sectorisation-59,9,59G28,Lambres-lez-Douai; Lécluse
+ars-hdf-sectorisation-59,10,59G28,Marcq-en-Ostrevent
+ars-hdf-sectorisation-59,15,59G28,Villers-au-Tertre
+epsm-lm-plaquette-59g21-2024,1,59G21,Faches-Thumesnil; Lesquin; Lezennes; Mons-en-Barœul; Ronchin
+ars-hdf-sectorisation-62,6,62G01+62G02,Calais

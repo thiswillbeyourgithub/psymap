@@ -500,6 +500,7 @@ being reviewed. Each one is parsed by its own module:
 - "vaucluse-livret-sism-2024", "chs-savoie-presentation-2026", "cglpl-cpa-ain-2019", "cglpl-epsm-vendee-2022": commune_checks.py (Vaucluse without the canton de Pertuis, INSEE COG 2026, Savoie, Ain, Vendée children, data/commune-checks.csv, whole department, hospital level).
 - "epsm-morbihan-premier-contact", "nhn-chiffres-cles-2025", "cglpl-ch-macon-2024": commune_checks.py (Morbihan adults and children by CMP, Eure children, Saône-et-Loire children; data/commune-checks.csv, hospital level except the Morbihan adult CMPs of one sector).
 - "ars-bretagne-zones-2019": commune_checks.py (Côtes-d'Armor, Finistère, Ille-et-Vilaine and Morbihan children, Redon adults; data/commune-checks.csv, hospital level, scanned).
+- "ars-hdf-sectorisation-62", "ars-hdf-sectorisation-59", "epsm-lm-plaquette-59g21-2024": commune_checks.py (Calaisis, Boulonnais, Douaisis, 59G20 and 59G21 adults; data/commune-checks.csv, by sector, Calais shared by 62G01 and 62G02).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12578,6 +12579,33 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "scanned": True,
         "sha256": "cbf34c8ca798e531888b483787ca5a749a965ea3c806ebbfd82bd7de644afa4d",
         "file": "ars-bretagne-zones-2019.pdf",
+    },
+    "ars-hdf-sectorisation-62": {
+        "name": "« Secteurs et établissement de santé de rattachement du Pas-de-Calais », ARS Hauts-de-France, publié en novembre 2023 (annexe 6 du guide des soins psychiatriques sans consentement)",
+        "title": "ARS Hauts-de-France, secteurs de psychiatrie du Pas-de-Calais",
+        "edition": "novembre 2023",
+        "url": "https://www.hauts-de-france.ars.sante.fr/system/files/2023-11/Secteurs%20et%20%C3%A9tablissement%20de%20sant%C3%A9%20de%20rattachement%20du%20Pas-de-Calais.pdf",
+        "archive_pending": True,
+        "sha256": "90f4a7224660da6250509eda7e7a83b2d736f1440944f43a28c4cdd85fd14952",
+        "file": "ars-hdf-sectorisation-62-2023.pdf",
+    },
+    "ars-hdf-sectorisation-59": {
+        "name": "« Secteurs et établissement de santé de rattachement du Nord », ARS Hauts-de-France, publié en novembre 2023 (annexe 6 du guide des soins psychiatriques sans consentement)",
+        "title": "ARS Hauts-de-France, secteurs de psychiatrie du Nord",
+        "edition": "novembre 2023",
+        "url": "https://www.hauts-de-france.ars.sante.fr/system/files/2023-11/Secteurs%20et%20%C3%A9tablissement%20de%20sant%C3%A9%20de%20rattachement%20du%20Nord.pdf",
+        "archive_pending": True,
+        "sha256": "dd8e1d3012f3faee504cbf597ee2b6d91b3e6dd903d24857e31d97f83b505b89",
+        "file": "ars-hdf-sectorisation-59-2023.pdf",
+    },
+    "epsm-lm-plaquette-59g21-2024": {
+        "name": "Plaquette du secteur G21 de l'EPSM Lille-Métropole, décembre 2024",
+        "title": "EPSM Lille-Métropole, plaquette du secteur 59G21",
+        "edition": "décembre 2024",
+        "url": "https://www.epsm-lille-metropole.fr/sites/default/files/2025-01/20241219_LM-G21_Plaquette-secteur.pdf",
+        "archive_pending": True,
+        "sha256": "61008bfbc15643d332b407b60a0879a310c77638a55df62e065df917140e13a0",
+        "file": "epsm-lm-plaquette-59g21-2024.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
