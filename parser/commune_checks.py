@@ -75,6 +75,9 @@ WHOLE_DEPT = "*"
 # "sauf le canton de Pertuis": "!Ansouis". Derived from the exception, not
 # printed, it only withdraws checks, never adds one.
 EXCLUDED = "!"
+# Separator of the department of a commune outside the code's department,
+# a sector serving communes over the border: "56:Allaire" for 35G11.
+DEPT_SEP = ":"
 # Separator of the sectors of a data/commune-checks.csv row listing the
 # communes of a hospital, not of one of its sectors: "34G01+34G02+34G03".
 HOSPITAL_SEP = "+"
@@ -2011,7 +2014,9 @@ class CheckRow:
         "<phrase>=*" (WHOLE_DEPT) stands for every commune of the code's
         department, the phrase of the page saying so: "sur tout le
         département du Cantal=*". Items "!<name>" after it leave out the
-        communes of an exception the phrase states ("!Ansouis").
+        communes of an exception the phrase states ("!Ansouis"). A commune
+        of another department than the code's is prefixed with its own
+        (DEPT_SEP): "56:Allaire" for 35G11, "56:Elvin=Elven".
     """
 
     source: str
@@ -2027,6 +2032,18 @@ def read_check_rows(path: Path = COMMUNE_CHECKS_FILE) -> list[CheckRow]:
     """
     with path.open(encoding="utf-8", newline="") as f:
         return [CheckRow(r["source"], int(r["page"]), r["code"], r["communes"].split("; ")) for r in csv.DictReader(f)]
+
+
+def place(d: str, name: str) -> tuple[str, str]:
+    """
+    The department and name of a commune item of a row whose code is of
+    department `d`, another department prefixing it (DEPT_SEP).
+
+    >>> place("35", "Redon"), place("35", "56:Allaire")
+    (('35', 'Redon'), ('56', 'Allaire'))
+    """
+    dept, sep, rest = name.partition(DEPT_SEP)
+    return (dept, rest) if sep else (d, name)
 
 
 def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dict[str, dict[str, list[tuple[str, int]]]]]:
@@ -2050,6 +2067,8 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
     {'k': {'56206': {'c': [('56I01', 0)]}}}
     >>> transcribed_docs([CheckRow("k", 5, "56G01+56G02", ["Elven"])], entries)
     {'k': {'56053': {'a': [('56G01+56G02', 5)]}}}
+    >>> transcribed_docs([CheckRow("k", 6, "35G11+", ["56:Elvin=Elven"])], entries)
+    {'k': {'56053': {'a': [('35G11+', 6)]}}}
 
     Parameters
     ----------
@@ -2082,19 +2101,19 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
         d = sector_dept(r.code)
         if len({(sector_dept(c), c[-3]) for c in sectors}) > 1:
             raise ValueError(f"{r.source} p.{r.page} {r.code}: sectors of different departments or kinds")
-        targets = [name.rpartition("=")[2] for name in r.communes if not name.startswith(EXCLUDED)]
-        if WHOLE_DEPT in targets and len(targets) > 1:
+        targets = [(dept, name.rpartition("=")[2]) for dept, name in (place(d, n) for n in r.communes if not n.startswith(EXCLUDED))]
+        if (d, WHOLE_DEPT) in targets and len(targets) > 1:
             raise ValueError(f"{r.source} p.{r.page} {r.code}: '=*' must be the only item of its row")
         left_out = [name[len(EXCLUDED):] for name in r.communes if name.startswith(EXCLUDED)]
-        if left_out and targets != [WHOLE_DEPT]:
+        if left_out and targets != [(d, WHOLE_DEPT)]:
             raise ValueError(f"{r.source} p.{r.page} {r.code}: '{EXCLUDED}' items only follow '=*'")
         try:
-            excluded = {find(d, name) for name in left_out}
+            excluded = {find(*place(d, name)) for name in left_out}
         except ValueError as e:
             raise ValueError(f"{r.source} p.{r.page} {r.code}: {e}") from None
-        for target in targets:
+        for dept, target in targets:
             try:
-                insees = by_dept.get(d, []) if target == WHOLE_DEPT else [find(d, target)]
+                insees = by_dept.get(d, []) if target == WHOLE_DEPT else [find(dept, target)]
             except ValueError as e:
                 raise ValueError(f"{r.source} p.{r.page} {r.code}: {e}") from None
             for insee in (i for i in insees if i not in excluded):

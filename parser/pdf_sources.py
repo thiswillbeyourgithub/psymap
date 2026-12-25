@@ -499,6 +499,7 @@ being reviewed. Each one is parsed by its own module:
 - "cglpl-chhm-2024", "ch-thuir-pea-2024", "cglpl-epsm-sarthe-2024", "ch-laborit-pedopsy-2026", "cglpl-esquirol-2022", "cglpl-ravenel-2019", "ch-ravenel-poles-2026", "ptsm82-2021", "ch-montauban-presentation": commune_checks.py (Haute-Marne adults, Pyrénées-Orientales children, Sarthe, Vienne, Haute-Vienne, Vosges, Tarn-et-Garonne, data/commune-checks.csv, whole department, hospital level).
 - "vaucluse-livret-sism-2024", "chs-savoie-presentation-2026", "cglpl-cpa-ain-2019", "cglpl-epsm-vendee-2022": commune_checks.py (Vaucluse without the canton de Pertuis, INSEE COG 2026, Savoie, Ain, Vendée children, data/commune-checks.csv, whole department, hospital level).
 - "epsm-morbihan-premier-contact", "nhn-chiffres-cles-2025", "cglpl-ch-macon-2024": commune_checks.py (Morbihan adults and children by CMP, Eure children, Saône-et-Loire children; data/commune-checks.csv, hospital level except the Morbihan adult CMPs of one sector).
+- "ars-bretagne-zones-2019": commune_checks.py (Côtes-d'Armor, Finistère, Ille-et-Vilaine and Morbihan children, Redon adults; data/commune-checks.csv, hospital level, scanned).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -539,7 +540,7 @@ archive` does both (archive.py).
 A scan with no text layer has "scanned": True: the names of its
 commune-checks.csv rows cannot be found on the page by the tests, so they
 were checked once when transcribed, each against the INSEE code the scan
-prints next to it (the Normandie arrêté of 2019).
+prints next to it (the Normandie and Bretagne arrêtés of 2019).
 """
 
 from __future__ import annotations
@@ -12566,6 +12567,17 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "717dfbabfce2f8847ba75cdf930f734da93a3a612c7aab201425d1cba77e6eb5",
         "file": "cglpl-ch-macon-2024.pdf",
+    },
+    "ars-bretagne-zones-2019": {
+        "name": "« Arrêté du 1er avril 2019 portant désignation des zones d'intervention des missions de psychiatrie de secteur », ARS Bretagne, recueil des actes administratifs R53-2019-032, avril 2019",
+        "title": "ARS Bretagne, zones d'intervention en psychiatrie 2019",
+        "edition": "avril 2019",
+        "url": "https://www.prefectures-regions.gouv.fr/bretagne/irecontenu/telechargement/57436/377779/file/recueil-r53-2019-032-recueil-des-actes-administratifs.pdf",
+        "archive": "https://web.archive.org/web/20251120024551id_/https://www.prefectures-regions.gouv.fr/bretagne/irecontenu/telechargement/57436/377779/file/recueil-r53-2019-032-recueil-des-actes-administratifs.pdf",
+        "pinned": "archive",
+        "scanned": True,
+        "sha256": "cbf34c8ca798e531888b483787ca5a749a965ea3c806ebbfd82bd7de644afa4d",
+        "file": "ars-bretagne-zones-2019.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of

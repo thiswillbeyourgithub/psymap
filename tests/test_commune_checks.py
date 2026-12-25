@@ -13,7 +13,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
-from commune_checks import COMMUNE_TOOLS, EXCLUDED, SHOWN, CheckRow, code_sectors, cross_check, read_check_rows, spell_names, transcribed_docs  # noqa: E402
+from commune_checks import COMMUNE_TOOLS, EXCLUDED, SHOWN, CheckRow, code_sectors, cross_check, place, read_check_rows, spell_names, transcribed_docs  # noqa: E402
 from communes import normalize_name  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
 from street_tables import read_table  # noqa: E402
@@ -43,8 +43,9 @@ def test_names_are_on_their_page(key: str, page: int) -> None:
 
     def on_page(name: str) -> bool:
         # The label of a commune, or the phrase of a whole department row
-        # ("sur tout le département du Cantal=*").
-        norm = normalize_name(name.partition("=")[0])
+        # ("sur tout le département du Cantal=*"), without the department
+        # of a commune over the border ("56:Allaire").
+        norm = normalize_name(place("", name)[1].partition("=")[0])
         return f" {norm} " in text or norm.replace(" ", "") in squashed
 
     # An excluded commune ("!Ansouis") comes from the exception the phrase
