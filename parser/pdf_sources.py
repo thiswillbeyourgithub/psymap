@@ -12613,7 +12613,7 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "name": "CH de Jury",
         "title": "CH de Jury, pôle 3 de psychiatrie infanto-juvénile",
         "edition": "décembre 2023",
-        "url": "http://www.ch-jury.fr/index.php/le-centre-hospitalier/psychiatrie-enfant-et-adolescents/pole-3",
+        "url": "https://www.ch-jury.fr/index.php/le-centre-hospitalier/psychiatrie-enfant-et-adolescents/pole-3",
         "archive": "https://web.archive.org/web/20231201184756id_/http://www.ch-jury.fr/index.php/le-centre-hospitalier/psychiatrie-enfant-et-adolescents/pole-3",
         "pinned": "archive",
         "sha256": "af8773c66415938f8b707c4a5f818602729633098f1b752aa0c58487afa45265",
