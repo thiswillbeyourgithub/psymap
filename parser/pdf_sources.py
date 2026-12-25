@@ -493,6 +493,7 @@ being reviewed. Each one is parsed by its own module:
 - "cglpl-ahbfc-2024", "pe-chpl58-2026", "ptsm58-2019": commune_checks.py (Territoire de Belfort, Haute-Saône adults, Nièvre, data/commune-checks.csv, whole department, hospital level).
 - "chbd-cmp-communes-2020": commune_checks.py (Hautes-Alpes, data/commune-checks.csv, 05G01 CMP commune list).
 - "epsm-al-*": commune_checks.py (Nord, data/commune-checks.csv, EPSM-AL CMP leaflets for 59I04, 59I06, 59I07, 59G11).
+- "dac17-*", "dac79-*", "dac86-*", "dac87-*": commune_checks.py (Charente-Maritime, Deux-Sèvres, Vienne, Haute-Vienne, data/commune-checks.csv, DAC/PTA directory CMP pages, code from the communes).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12178,6 +12179,105 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "076744bcff2b85d77b5cfe421faab4bdb2a5a29a8ea3d020a592b56c1a1fa8b2",
         "file": "epsm-al-59i07-2020.pdf",
+    },
+    "dac17-cmp-jonzac-passerelle": {
+        "name": "Fiche « Centre Ambulatoire de Soins La Passerelle, CH Jonzac » de l'annuaire du DAC 17, décembre 2026",
+        "title": "Annuaire DAC 17, Centre Ambulatoire de Soins La Passerelle, CH Jonzac",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.pta17.fr/node/23106",
+        "archive_pending": True,
+        "sha256": "85b3dc8fbc48407f66448533d07c53941db2267485551db9b64f3b6039c1f49e",
+        "file": "dac17-cmp-jonzac-passerelle-2026.html",
+    },
+    "dac17-campe-saint-jean-dangely": {
+        "name": "Fiche « CAMPE Saint-Jean-d'Angély » de l'annuaire du DAC 17, décembre 2026",
+        "title": "Annuaire DAC 17, CAMPE Saint-Jean-d'Angély",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.pta17.fr/node/23196",
+        "archive_pending": True,
+        "sha256": "4154ef9463604e38f37d4427fd0cd8a47a0f32250ddefff12101b9e427c392d2",
+        "file": "dac17-campe-saint-jean-dangely-2026.html",
+    },
+    "dac17-cmp-adultes-royan": {
+        "name": "Fiche « CMP adultes de Royan » de l'annuaire du DAC 17, décembre 2026",
+        "title": "Annuaire DAC 17, CMP adultes de Royan",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.pta17.fr/node/23201",
+        "archive_pending": True,
+        "sha256": "59c88a7bb4d13a43832f7a4197769c09427f0701fad8262312cf51f22c5aa491",
+        "file": "dac17-cmp-adultes-royan-2026.html",
+    },
+    "dac79-cmp-thouars": {
+        "name": "Fiche « CMP de Thouars, CH Nord Deux-Sèvres » de l'annuaire du DAC 79, décembre 2026",
+        "title": "Annuaire DAC 79, CMP de Thouars, CH Nord Deux-Sèvres",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-79.fr/node/19526",
+        "archive_pending": True,
+        "sha256": "8753f2a957bde5ce316a302580fad2aa1a5d288063be241d3a49ff31a94ee5ef",
+        "file": "dac79-cmp-thouars-2026.html",
+    },
+    "dac79-cmp-bressuire": {
+        "name": "Fiche « CMP de Bressuire, CH Nord Deux-Sèvres » de l'annuaire du DAC 79, décembre 2026",
+        "title": "Annuaire DAC 79, CMP de Bressuire, CH Nord Deux-Sèvres",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-79.fr/node/19527",
+        "archive_pending": True,
+        "sha256": "8743d610e2c0d50214756514ac46995dea5ae342ccbd35c26d3da91fec383c68",
+        "file": "dac79-cmp-bressuire-2026.html",
+    },
+    "dac79-cmp-niortais": {
+        "name": "Fiche « CMP Niortais, CH Niort » de l'annuaire du DAC 79, décembre 2026",
+        "title": "Annuaire DAC 79, CMP Niortais, CH Niort",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-79.fr/node/19513",
+        "archive_pending": True,
+        "sha256": "e414e095fc7464dd598e961d67c1cfe1bc2307fd75140eba7aecd4fd2831561a",
+        "file": "dac79-cmp-niortais-2026.html",
+    },
+    "dac79-cmp-saint-maixent": {
+        "name": "Fiche « CMP-CATTP Saint-Maixent, CH Niort » de l'annuaire du DAC 79, décembre 2026",
+        "title": "Annuaire DAC 79, CMP-CATTP Saint-Maixent, CH Niort",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-79.fr/node/19515",
+        "archive_pending": True,
+        "sha256": "14482698e5cea13a7decc989d1e0e249a744e6c205e3efda7dca60472a9838d2",
+        "file": "dac79-cmp-saint-maixent-2026.html",
+    },
+    "dac86-cmp-francoise-dolto": {
+        "name": "Fiche « CMP 0-18 ans Françoise Dolto, CH Laborit » de l'annuaire du DAC 86, décembre 2026",
+        "title": "Annuaire DAC 86, CMP 0-18 ans Françoise Dolto, CH Laborit",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-86.fr/node/12632",
+        "archive_pending": True,
+        "sha256": "24400fa1544204e5bdf66b69aba6f47129075ba722bff3a092a2ee360b5003cd",
+        "file": "dac86-cmp-francoise-dolto-2026.html",
+    },
+    "dac86-cmp-sud-vienne": {
+        "name": "Fiche « CMP 0-18 ans Sud Vienne, CH Laborit » de l'annuaire du DAC 86, décembre 2026",
+        "title": "Annuaire DAC 86, CMP 0-18 ans Sud Vienne, CH Laborit",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.dac-86.fr/node/12634",
+        "archive_pending": True,
+        "sha256": "a7bdc3737392b2e9e7ad6acb5fcbabe060bc83a2ba4b5ce096e86f6785d3d3c3",
+        "file": "dac86-cmp-sud-vienne-2026.html",
+    },
+    "dac87-cmp-saint-junien": {
+        "name": "Fiche « CMP Saint-Junien, CH Esquirol » de l'annuaire du DAC 87, décembre 2026",
+        "title": "Annuaire DAC 87, CMP Saint-Junien, CH Esquirol",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.pta87.fr/node/20039",
+        "archive_pending": True,
+        "sha256": "d19269f0697ac606ae02113ee5e019e08669acf56bc92664a1599da0a2e15547",
+        "file": "dac87-cmp-saint-junien-2026.html",
+    },
+    "dac87-cmp-saint-leonard": {
+        "name": "Fiche « CMP Monts et Barrages Saint-Léonard, CH Esquirol » de l'annuaire du DAC 87, décembre 2026",
+        "title": "Annuaire DAC 87, CMP Monts et Barrages Saint-Léonard, CH Esquirol",
+        "edition": "décembre 2026",
+        "url": "https://annuaire.pta87.fr/node/20041",
+        "archive_pending": True,
+        "sha256": "30f6def6d1d1997ed0bf92f6701fab9e5616de97841d4e619f0d5d45f51f021f",
+        "file": "dac87-cmp-saint-leonard-2026.html",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
