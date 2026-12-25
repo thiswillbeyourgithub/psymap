@@ -105,11 +105,17 @@ def code_sectors(code: str) -> list[str]:
 # edition is the date of the tool's page. A "coded" tool (an ARS GIS
 # layer, fetch_ars_communes.py, whose "layer" names the INSEE, name
 # and sector fields and "age" its age) gives sector codes as its CMPs, so
-# "cmps" holds only the codes to merge or renumber.
+# "cmps" holds only the codes to merge or renumber. A layer of sector
+# polygons ("polygons") names only its sector field, each commune taking the
+# zone holding most of its area; "by_dept" suffixes the zone with the
+# commune's department ("AIN (01)"), for zones crossing a border.
 # The communes of the ARS Occitanie layer under a name of before a merger or
 # a rename, keyed with their INSEE code since several are communes elsewhere
 # in the region (Le Vigan, Quissac).
 OCCITANIE_RENAMES = {"Caychax (09088)": "Caychax-et-Senconac", "Saint-Amans (09255)": "Bézac", "Senconac (09287)": "Caychax-et-Senconac", "Cransac (12083)": "Cransac-les-Thermes", "Corbès (30094)": "Thoiras-Corbès", "Peyrolles (30195)": "Peyrolles-en-Cévennes", "Thoiras (30329)": "Thoiras-Corbès", "Salerm (31522)": "Salherm", "Cabas-Loumassès (32067)": "Cap d'Astarac", "Monbardon (32260)": "Cap d'Astarac", "Montpézat (32289)": "Montpezat", "Saint-Blancard (32365)": "Cap d'Astarac", "Sarcos (32413)": "Cap d'Astarac", "Villefranche (32465)": "Villefranche-d'Astarac", "Dio-et-Valquières (34093)": "Lunas-les-Châteaux", "Lunas (34144)": "Lunas-les-Châteaux", "Castelnau Montratier-Sainte Alauzie (46063)": "Castelnau-Montratier", "Lhospitalet (46172)": "Pern-Lhospitalet", "Pern (46217)": "Pern-Lhospitalet", "Quissac (46233)": "Quissac-en-Quercy", "Le Vigan (46334)": "Le Vigan-en-Quercy", "Escroux (81085)": "Lacapelle-Escroux"}
+# The zones of the ARS Auvergne-Rhône-Alpes layers in a department where their
+# hospital holds no sector, for both ages (see "ars-aura-adultes").
+AURA_DROPPED = {"AIN (74)": None, "ARDECHE-DROME PRIVAS (26)": None, "ARDECHE-DROME PRIVAS (42)": None, "DROME-VIVARAIS (07)": None, "HTE LOIRE (15)": None, "LOIRE ROANNE (03)": None}
 COMMUNE_TOOLS: dict[str, dict] = {
     "pp33-secteurs": {
         "name": "recherche de secteur du GCS Psychiatrie Publique 33",
@@ -1979,6 +1985,155 @@ COMMUNE_TOOLS: dict[str, dict] = {
         # de Béziers and the Hôpitaux du Bassin de Thau (34I03, 34I04): mapped
         # by hospital, as a hospital-level check.
         "cmps": {"30I01": "30I03+", "30I03": "30I01+", "34I03": "34I04+", "34I04": "34I03+"},
+    },
+    "ars-idf-adultes": {
+        "name": "sectorisation psychiatrique adulte de l'ARS Île-de-France",
+        "title": "ARS Île-de-France (Santégraphie)",
+        # « Source : ARS-IDF 2024 » (abstract of the layers in the WFS
+        # GetCapabilities and attribution of the viewer).
+        "edition": "2024",
+        "url": "https://santegraphie.fr/geoserver/ars/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ars:es_secteurspsy_adulte&outputFormat=application/json&srsName=EPSG:4326",
+        "link": "https://santegraphie.fr/mviewer/?config=apps/sectorisations_psy.xml",
+        # "{}" is the commune's INSEE code, stored as the check's page.
+        "at": "commune {} de la couche",
+        "sha256": "9d6f466ed44579a1f6ae544dd02b25feba8bd3c44815472742fc7caa0b35de23",
+        "file": commune_tool_file("ars-idf-adultes"),
+        "depts": ["75", "77", "78", "91", "92", "93", "94", "95"],
+        "partial": False,
+        "renames": {},
+        "coded": True,
+        "layer": {"code": "SCT_ADULTE", "polygons": True},
+        "age": "a",
+        # « 93G10-A » is 93G10. No Paris code (« 75G01-02 », the paired sectors
+        # of data.jsonl) reaches the file: Paris is one commune, split between
+        # all of them.
+        "cmps": {"93G10-A": "93G10"},
+    },
+    "ars-idf-ij": {
+        "name": "sectorisation psychiatrique infanto-juvénile de l'ARS Île-de-France",
+        "title": "ARS Île-de-France (Santégraphie)",
+        # « Source : ARS-IDF 2024 » (abstract of the layers in the WFS
+        # GetCapabilities and attribution of the viewer).
+        "edition": "2024",
+        "url": "https://santegraphie.fr/geoserver/ars/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ars:es_secteurspsy_enfant&outputFormat=application/json&srsName=EPSG:4326",
+        "link": "https://santegraphie.fr/mviewer/?config=apps/sectorisations_psy.xml",
+        # "{}" is the commune's INSEE code, stored as the check's page.
+        "at": "commune {} de la couche",
+        "sha256": "b425eb41febc408bc939b79da95ca6ce3b336d10e68c2f4e5ba556554989d9e1",
+        "file": commune_tool_file("ars-idf-ij"),
+        "depts": ["75", "77", "78", "91", "92", "93", "94", "95"],
+        "partial": False,
+        "renames": {},
+        "coded": True,
+        "layer": {"code": "SCT_ENF", "polygons": True},
+        "age": "c",
+        # The layer's codes are those of the guides.
+        "cmps": {},
+    },
+    "ars-aura-adultes": {
+        "name": "secteurs psychiatriques adultes de l'ARS Auvergne-Rhône-Alpes",
+        "title": "ARS Auvergne-Rhône-Alpes (AtlaSanté)",
+        # Date of the catalogue record (2026-01-06).
+        "edition": "janvier 2026",
+        "url": "https://datacarto.atlasante.fr/wfs/f26c73b6-2ed2-4fc3-9053-07fc8c66e0d9?service=WFS&version=1.0.0&request=GetFeature&typeName=ars_r84_psy_sect_adulte_z&outputFormat=application/json",
+        "link": "https://catalogue.atlasante.fr/geonetwork/srv/46e76d17-b299-4b1f-90c3-94e8a32cc582",
+        # "{}" is the commune's INSEE code, stored as the check's page.
+        "at": "commune {} de la couche",
+        "sha256": "c6e05f763ced9f46442a725d0729fa50b9cd1d01f38af66238ef400c2311e205",
+        "file": commune_tool_file("ars-aura-adultes"),
+        "depts": ["01", "03", "07", "15", "26", "38", "42", "43", "63", "69", "73", "74"],
+        # The zones "cmps" drops (None) leave hundreds of communes unchecked:
+        # no warning for each.
+        "partial": True,
+        "renames": {},
+        "coded": True,
+        "layer": {"code": "psya", "polygons": True, "by_dept": True},
+        "age": "a",
+        # One zone per hospital territory, coded by department: all the
+        # hospital's sectors there (hospital level). None for a department
+        # where the hospital holds no sector (the AHSM de Privas and the CH
+        # Drôme Vivarais exchange communes across the Ardèche and the Drôme;
+        # « 42G06 » in the Loire is the CHU de Saint-Étienne's). « HTE SAVOIE
+        # EPSM » joins the EPSM de La Roche-sur-Foron (74G04 to 74G06) and
+        # the Hôpitaux du Léman (74G07).
+        "cmps": AURA_DROPPED | {
+            "AIN (01)": "01G01+01G02+01G03+01G04+01G05+01G06",
+            "ALLIER AINAY (03)": "03G07+",
+            "ALLIER MONTLUCON (03)": "03G05+03G06",
+            "ALLIER MOULINS (03)": "03G01+03G02",
+            "ALLIER VICHY (03)": "03G03+03G04",
+            "ARDECHE-DROME PRIVAS (07)": "07G01+07G02+07G03+07G04+07G05",
+            "CANTAL AURILLAC (15)": "15G01+15G02",
+            "CANTAL STFLOUR (15)": "15G03+",
+            "DROME-VIVARAIS (26)": "26G01+26G02+26G03+26G04+26G05+26G06",
+            "HTE LOIRE (43)": "43G01+43G02+43G03+43G04",
+            "HTE SAVOIE ANNECY (74)": "74G01+74G02+74G03",
+            "HTE SAVOIE EPSM (74)": "74G04+74G05+74G06+74G07",
+            "ISERE CHAI (38)": "38G01+38G02+38G03+38G04+38G05+38G06+38G07+38G08+38G09+38G10",
+            "ISERE ESMPI (38)": "38G11+38G12+38G13+38G14+38G15",
+            "LOIRE FOREZ (42)": "42G03+42G04",
+            "LOIRE ROANNE (42)": "42G01+42G02",
+            "LOIRE ST ETIENNE (42)": "42G05+42G06+42G07+42G08+42G10+42G11",
+            "PUY DOME AMBERT (63)": "63G02+",
+            "PUY DOME CHS (63)": "63G03+63G04+63G05+63G06+63G07",
+            "PUY DOME CHU (63)": "63G08+63G09",
+            "PUY DOME THIERS (63)": "63G01+",
+            "RHONE STCYR (69)": "69G20+69G21+69G22+69G23+69G24",
+            "RHONE STJEANDIEU (69)": "69G13+69G14+69G15+69G16+69G17+69G18+69G19",
+            "RHONE VINATIER (69)": "69G01+69G02+69G03+69G04+69G05+69G06+69G07+69G08+69G09+69G10+69G12",
+            "SAVOIE (73)": "73G01+73G02+73G03+73G04+73G05+73G06",
+        },
+    },
+    "ars-aura-ij": {
+        "name": "secteurs psychiatriques infanto-juvéniles de l'ARS Auvergne-Rhône-Alpes",
+        "title": "ARS Auvergne-Rhône-Alpes (AtlaSanté)",
+        # Date of the catalogue record (2026-02-17).
+        "edition": "février 2026",
+        "url": "https://datacarto.atlasante.fr/wfs/1aaacc26-80fe-4f49-a57d-ca520e4b8290?service=WFS&version=1.0.0&request=GetFeature&typeName=ars_r84_psy_sect_ij_z&outputFormat=application/json",
+        "link": "https://catalogue.atlasante.fr/geonetwork/srv/749375c3-fde9-4d27-bbe6-bf26dbab8ef4",
+        # "{}" is the commune's INSEE code, stored as the check's page.
+        "at": "commune {} de la couche",
+        "sha256": "510c67d3ef2aa5846a6f319ba9f2e94fd38e0ca34d9788403f73f59e6609d91b",
+        "file": commune_tool_file("ars-aura-ij"),
+        "depts": ["01", "03", "07", "15", "26", "38", "42", "43", "63", "69", "73", "74"],
+        # The zones "cmps" drops (None) leave hundreds of communes unchecked:
+        # no warning for each.
+        "partial": True,
+        "renames": {},
+        "coded": True,
+        "layer": {"code": "psy_secteu", "polygons": True, "by_dept": True},
+        "age": "c",
+        # As for the adults (« HTE SAVOIE EPSM »: EPSM de La Roche-sur-Foron
+        # 74I02 and 74I04, CH de Thonon 74I03; the Allier's 03I02 and 03I03
+        # as swapped by anap_parser.SECTOR_SWAPS). Dropped: « ISERE ESMPI »,
+        # which copies the adult territory (117 of its 192 communes are the
+        # CHAI's 38I04 to 38I06 for the map, 75 the ESMPI's 38I07), and the
+        # CHU de Clermont-Ferrand and « THIERS-AMBERT » zones, the map giving
+        # 63I01 to the CHU, the CH de Thiers and the CH d'Ambert alike.
+        "cmps": AURA_DROPPED | {
+            "AIN (01)": "01I01+",
+            "ALLIER MONTLUCON (03)": "03I03+",
+            "ALLIER MOULINS (03)": "03I01+",
+            "ALLIER VICHY (03)": "03I02+",
+            "ARDECHE-DROME PRIVAS (07)": "07I01+07I02",
+            "CANTAL AURILLAC (15)": "15I01+",
+            "DROME-VIVARAIS (26)": "26I01+26I02+26I03",
+            "HTE LOIRE (43)": "43I01+",
+            "HTE SAVOIE ANNECY (74)": "74I01+",
+            "HTE SAVOIE EPSM (74)": "74I02+74I03+74I04",
+            "ISERE CHAI (38)": "38I01+38I02+38I03+38I04+38I05+38I06",
+            "LOIRE FOREZ (42)": "42I02+",
+            "LOIRE ROANNE (42)": "42I01+",
+            "LOIRE ST ETIENNE (42)": "42I03+42I04",
+            "PUY DOME CHS (63)": "63I02+",
+            "RHONE STCYR (69)": "69I06+69I10",
+            "RHONE STJEANDIEU (69)": "69I07+69I08+69I09",
+            "RHONE VINATIER (69)": "69I01+69I02+69I03+69I04+69I05",
+            "SAVOIE (73)": "73I01+73I02+73I03",
+            "ISERE ESMPI (38)": None,
+            "PUY DOME CHU (63)": None,
+            "PUY DOME THIERS-AMBERT (63)": None,
+        },
     },
 }
 

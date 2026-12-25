@@ -135,13 +135,16 @@ def test_guide_communes_are_checked() -> None:
 
 
 @pytest.mark.parametrize("key", sorted(COMMUNE_TOOLS))
-def test_tool_cmps_are_sectors_of_their_department(key: str, france: dict) -> None:
+def test_tool_cmps_are_sectors_of_their_department(key: str, france: dict, data: dict) -> None:
     """Every sector a CMP of a commune search tool stands for exists, in the
     tool's department or given by the map to communes of it (the CH de
     Lannemezan's 65G04 to the Comminges, in the Haute-Garonne). A "coded"
-    tool's file names sectors itself: those not mapped by "cmps" count too."""
+    tool's file names sectors itself: those not mapped by "cmps" count too.
+    The sectors and communes of Île-de-France are those of data.jsonl (the
+    ARS Île-de-France layers)."""
     tool = COMMUNE_TOOLS[key]
-    near = {p[k] for e in france["communes"] if e["d"] in tool["depts"] for p in e["parts"] for k in "ac" if p.get(k)}
+    sectors = france["sectors"] | data["sectors"]
+    near = {p[k] for e in [*france["communes"], *data["communes"]] if e["d"] in tool["depts"] for p in e["parts"] for k in "ac" if p.get(k)}
     cmps = dict(tool["cmps"])
     if tool.get("coded"):
         cmps = {r["cmp"]: r["cmp"] for r in read_table(tool["file"])} | cmps
@@ -151,7 +154,7 @@ def test_tool_cmps_are_sectors_of_their_department(key: str, france: dict) -> No
         for code in (v.values() if isinstance(v, dict) else [v])
         if code is not None
         for c in code_sectors(code)
-        if c not in france["sectors"] or (france["sectors"][c]["d"] not in tool["depts"] and c not in near)
+        if c not in sectors or (sectors[c]["d"] not in tool["depts"] and c not in near)
     }
 
 
@@ -161,3 +164,31 @@ def test_doctests() -> None:
     import commune_checks
 
     assert doctest.testmod(commune_checks).failed == 0
+
+
+def test_polygon_features() -> None:
+    """A commune of a "polygons" layer gets the zone holding at least
+    LEAST_SHARE of its area (zones of one code merged), none when split, and
+    its department with "by_dept". Squares of 0.1 degree near Lyon, the
+    zones in Lambert 93 like the AtlaSanté WFS, the communes in EPSG:4326
+    like geo.api.gouv.fr."""
+    pytest.importorskip("shapely")
+    pyproj = pytest.importorskip("pyproj")
+    from fetch_ars_communes import CRS, GEOMETRY, polygon_features
+
+    def square(x0: float, x1: float, crs: str = "EPSG:4326") -> dict:
+        ring = [(x0, 45.7), (x1, 45.7), (x1, 45.8), (x0, 45.8), (x0, 45.7)]
+        if crs != "EPSG:4326":
+            to = pyproj.Transformer.from_crs("EPSG:4326", crs, always_xy=True).transform
+            ring = [to(x, y) for x, y in ring]
+        return {GEOMETRY: {"type": "Polygon", "coordinates": [ring]}, CRS: crs}
+
+    lambert = "urn:ogc:def:crs:EPSG::2154"
+    zones = [{"psya": "A"} | square(4.0, 4.5, lambert), {"psya": "B "} | square(4.5, 4.7, lambert), {"psya": "B"} | square(4.7, 5.0, lambert)]
+    communes = {"69": [{"code": "69001", "nom": "Inside"} | square(4.1, 4.2), {"code": "69002", "nom": "Split"} | square(4.4, 4.6)],
+                "01": [{"code": "01001", "nom": "Across"} | square(4.6, 4.8)]}
+    assert polygon_features(zones=zones, field="psya", communes=communes, by_dept=True) == [
+        {"insee": "69001", "name": "Inside", "code": "A (69)"},
+        {"insee": "69002", "name": "Split", "code": None},
+        {"insee": "01001", "name": "Across", "code": "B (01)"},
+    ]

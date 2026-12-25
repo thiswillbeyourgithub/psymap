@@ -18,7 +18,7 @@ import re
 
 import pytest
 
-from commune_checks import read_check_rows
+from commune_checks import COMMUNE_TOOLS, read_check_rows
 from departments import sector_dept
 from pdf_sources import PDF_SOURCES
 
@@ -49,8 +49,11 @@ HDF_SOURCES = {"hdf-arrete", "f2rsm-cmp"}
 # ("replace", all in IDF so far).
 FIRST_SOURCES = {key for key, v in PDF_SOURCES.items() if v.get("first") or v.get("replace")}
 # The documents cross-checking the communes of the Psycom guides
-# (commune_checks.py, data/commune-checks.csv).
-CHECK_SOURCES = {r.source for r in read_check_rows() if sector_dept(r.code) in PSYCOM_DEPTS}
+# (commune_checks.py, data/commune-checks.csv, and the commune tools that
+# cover only these departments, the ARS Île-de-France layers).
+CHECK_SOURCES = {r.source for r in read_check_rows() if sector_dept(r.code) in PSYCOM_DEPTS} | {
+    key for key, tool in COMMUNE_TOOLS.items() if set(tool["depts"]) <= PSYCOM_DEPTS
+}
 
 
 def source(record: dict) -> str:
