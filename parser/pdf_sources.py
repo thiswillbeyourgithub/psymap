@@ -490,6 +490,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-lozere-presentation": commune_checks.py (Lozère, data/commune-checks.csv, whole department).
 - "chl-pedopsychiatrie-mayenne": commune_checks.py (Mayenne, data/commune-checks.csv, whole department, hospital level).
 - "ght09-repartition-lits-places", "ch-claudel-presentation", "icm-ch-falret", "epsm-aube-livret-2025", "ch-belair-projet-2023", "chd-candelie-projet-2022", "chs-jura-projet-2023", "cglpl-ch-gers-2019": commune_checks.py (Ariège, Charente, Lot, Aube, Ardennes, Lot-et-Garonne, Jura, Gers, data/commune-checks.csv, whole department, hospital level).
+- "cglpl-ahbfc-2024", "pe-chpl58-2026", "ptsm58-2019": commune_checks.py (Territoire de Belfort, Nièvre, data/commune-checks.csv, whole department, hospital level).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12075,6 +12076,33 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "cc55a7be6663f1af00d6b79c71ff3d503ccee513edd76c82177c391ca8d4ac77",
         "file": "cglpl-ch-gers-2019.pdf",
+    },
+    "cglpl-ahbfc-2024": {
+        "name": "Rapport de visite du CGLPL, CHS de Saint-Rémy et Nord Franche-Comté (AHBFC), visite de juillet-août 2024",
+        "title": "CGLPL, AHBFC 2024",
+        "edition": "août 2024",
+        "url": "https://www.cglpl.fr/app/uploads/2025/05/rapport-de-visite-du-centre-hospitalier-specialise-de-saint-remy-et-nord-franche-comte-haute-saone.pdf",
+        "archive_pending": True,
+        "sha256": "adb451a116583beef451b815ba0ff8d0bbfe919a75aad8a94402c96f20d3d5e8",
+        "file": "cglpl-ahbfc-2024.pdf",
+    },
+    "pe-chpl58-2026": {
+        "name": "Projet d'établissement 2026-2030 du CH Pierre Lôo (Nièvre)",
+        "title": "CH Pierre Lôo, projet d'établissement 2026-2030",
+        "edition": "décembre 2025",
+        "url": "https://www.ch-nevers.fr/sites/default/files/media/2025-12/pe_2026-2030_-_016_l.pdf",
+        "archive_pending": True,
+        "sha256": "e255ef5cad7413a4fa3fc468f3f1b760854e321e37b64caa46e5f96c77572958",
+        "file": "pe-chpl58-2026.pdf",
+    },
+    "ptsm58-2019": {
+        "name": "Projet territorial de santé mentale de la Nièvre, novembre 2019",
+        "title": "PTSM 58",
+        "edition": "novembre 2019",
+        "url": "https://www.bourgogne-franche-comte.ars.sante.fr/system/files/2019-11/PTSM58_nov2019.pdf",
+        "archive_pending": True,
+        "sha256": "6f1a234074172ddb75478717e31776ccffe210564b63cd80bbb74d1965064d0a",
+        "file": "ptsm58-2019.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
