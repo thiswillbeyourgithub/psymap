@@ -502,6 +502,7 @@ being reviewed. Each one is parsed by its own module:
 - "ars-bretagne-zones-2019": commune_checks.py (Côtes-d'Armor, Finistère, Ille-et-Vilaine and Morbihan children, Redon adults; data/commune-checks.csv, hospital level, scanned).
 - "ars-hdf-sectorisation-62", "ars-hdf-sectorisation-59", "epsm-lm-plaquette-59g21-2024": commune_checks.py (Calaisis, Boulonnais, Douaisis, 59G20 and 59G21 adults; data/commune-checks.csv, by sector, Calais shared by 62G01 and 62G02).
 - "ch-jury-pole3": commune_checks.py (CH de Jury child Pôle 3 page, Wayback December 2023: the 14 named communes, besides cantons and Metz districts, at hospital level 57I01+57I02; data/commune-checks.csv).
+- "cesame-livret-accueil-adulte-2026": commune_checks.py (CESAME adult welcome booklet 2026, p. 8 sector map with a text layer, map dated February 2024: 123 communes at hospital level 49G01 to 49G07; data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12617,6 +12618,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "af8773c66415938f8b707c4a5f818602729633098f1b752aa0c58487afa45265",
         "file": "ch-jury-pole3-2023.html",
+    },
+    "cesame-livret-accueil-adulte-2026": {
+        "name": "CESAME Angers",
+        "title": "CESAME, livret d'accueil patient 2026 (sectorisation psychiatrie adulte)",
+        "edition": "février 2026",
+        "url": "https://www.ch-cesame-angers.fr/sites/ch-cesame.fr/files/2026-02/Livret%20d%27accueil%20patient%20-%202026.pdf",
+        "archive_pending": True,
+        "sha256": "07f7fb07f6605e012488bde5478ed48826a36b7fc35c19fbad9b0858d13a8d13",
+        "file": "cesame-livret-accueil-adulte-2026.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
