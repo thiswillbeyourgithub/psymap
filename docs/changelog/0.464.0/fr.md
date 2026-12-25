@@ -1,0 +1,5 @@
+# 0.464.0 (2026-12-25)
+
+## Nouveautés
+- Dix-neuf documents (2021 à 2026) confirment l'établissement de secteur de leurs communes quand elles ne donnent pas un secteur précis : CMP d'EPSYLAN (Nort-sur-Erdre, Ancenis, Savenay), page du secteur 2 du CHU de Nantes, CMP et CMPEA de la Fondation Saint-Jean-de-Dieu à Saint-Brieuc et Dinan, CMP de Cuers (CH Henri Guérin), de Pavilly et de Saint-Gervais (CH du Rouvray), du Creusot (EPSM de Saône-et-Loire), d'Angoulême (CH Camille Claudel), CLEPSYDRE (EPSM de Vendée), et les listes déjà présentes du guide Passerelles 83 (Dracénie), du guide handicap psychique de Seine-et-Marne (colonne adulte) et des CMP de Crolles, Pontcharra et Saint-Martin-d'Hères (CHAI).
+- Écarts signalés : Chamrousse (CMP Dolto, secteur 38G05 sur la carte ANAP), Saint-Léger-sur-Dheune (CMP du Creusot, 71G01), Dompierre-sur-Yon (CLEPSYDRE, 85G03), et cinq communes autour de Tournan-en-Brie que le guide de Seine-et-Marne rattache à Jossigny mais la carte ANAP au secteur 77G10.

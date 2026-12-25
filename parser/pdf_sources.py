@@ -469,6 +469,7 @@ being reviewed. Each one is parsed by its own module:
 - "dac34-fiches-sdre-2025": commune_checks.py (Hérault, data/commune-checks.csv, hospital level).
 - "ars-normandie-zones-2019": commune_checks.py (Calvados, Manche, Orne, data/commune-checks.csv, hospital level, scanned).
 - "ars-bretagne-etablissements-2026": commune_checks.py (Côtes-d'Armor, Finistère, Ille-et-Vilaine, Morbihan, data/commune-checks.csv, hospital level, spreadsheet).
+- "chu-nantes-psychiatrie-secteur-2", "epsylan-cmp-*", "fsjd-cmp-saint-brieuc-2026", "fsjd-cmpea-*", "ch-pierrefeu-cmp-cuers-adultes-2021", "epsm71-cmp-le-creusot-2024", "ch-claudel-cmp-angouleme-2025", "mazurelle-clepsydre-2026": commune_checks.py (Loire-Atlantique, Côtes-d'Armor, Var, Seine-Maritime, Saône-et-Loire, Charente, Vendée, data/commune-checks.csv, hospital level).
 - "cpa01-secteur-*": commune_checks.py (Ain, data/commune-checks.csv).
 - Plaquettes CMP adultes et enfants du CH Henri Guérin (Pierrefeu-du-Var), 2018 à 2023 : 83G06, 83G07, 83G08, 83I03.
 - Plaquette CMP de Dinan, Fondation Saint-Jean-de-Dieu, mars 2026 : 22G06.
@@ -1652,6 +1653,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "b069071999364fff0889db824ae4fd1442423619e51e046069df92798bae62ae",
         "file": "chu-nantes-psychiatrie-secteur-1-2026.html",
+    },
+    "chu-nantes-psychiatrie-secteur-2": {
+        "name": "Page « Psychiatrie adulte - Secteur 2 », site du CHU de Nantes, décembre 2026",
+        "title": "CHU de Nantes, psychiatrie secteur 2",
+        "edition": "décembre 2026",
+        "url": "https://www.chu-nantes.fr/psychiatrie-secteur-2",
+        "archive_pending": True,
+        "sha256": "1b452335e1297a07bb0a19192db027803ae597de6b2a24dc56b5b0409ac6b32a",
+        "file": "chu-nantes-psychiatrie-secteur-2-2026.html",
     },
     "chu-nantes-cmp-jules-verne": {
         "name": "Page « Centre médico-psychologique Jules Verne (CMP) », site du CHU de Nantes, décembre 2026",
@@ -4657,6 +4667,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "mazurelle-cmp-cattg-camille-claudel.html",
         "keep_finess": True,
     },
+    "mazurelle-clepsydre-2026": {
+        "name": "Plaquette « CLEPSYDRE », EPSM de Vendée Georges Mazurelle, janvier 2026",
+        "title": "EPSM de Vendée Georges Mazurelle, CLEPSYDRE",
+        "edition": "janvier 2026",
+        "url": "https://www.ch-mazurelle.fr/wp-content/uploads/2026/05/CLEPSYDRE-PlaquettePresentation-A4-V5.pdf",
+        "archive_pending": True,
+        "sha256": "85ec81284f8f3bec4a1db0209610593de9cf8282123335353b8e0f223e692a13",
+        "file": "mazurelle-clepsydre-2026.pdf",
+    },
     "mazurelle-cmp-adultes-melusine-la-chataigneraie": {
         "name": "EPSM de Vendée Georges Mazurelle",
         "title": "CMP adultes Mélusine La Chataigneraie",
@@ -5861,6 +5880,46 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "27be02fefbe8b41187193e0e1b87c938168deaef4cbcbc7865567a900e1863de",
         "file": "epsylan-ou-consulter-2025.html",
         "keep_finess": True,
+    },
+    "epsylan-cmp-nort-2024": {
+        "name": "« Plaquette CMP Nort-sur-Erdre, pôle Est (PLA 036) », EPSYLAN, avril 2024",
+        "title": "EPSYLAN, CMP adultes de Nort-sur-Erdre",
+        "edition": "avril 2024",
+        "url": "https://www.ch-epsylan.fr/wp-content/uploads/2020/10/epsylan-plaquette-cmp-nort-sur-erdre-pole-est-04.2024.pdf.pdf.pdf",
+        "archive": "https://web.archive.org/web/20251016031532id_/https://www.ch-epsylan.fr/wp-content/uploads/2020/10/epsylan-plaquette-cmp-nort-sur-erdre-pole-est-04.2024.pdf.pdf.pdf",
+        "pinned": "archive",
+        "sha256": "c91fada0a00152861e97eda5a2bbc2ebeb0d80d4fc3a23de69ee8fe220915a35",
+        "file": "epsylan-cmp-nort-2024.pdf",
+    },
+    "epsylan-cmp-gerontopsy-nort-2024": {
+        "name": "« Plaquette CMP de gérontopsychiatrie du pôle Est », EPSYLAN, janvier 2024",
+        "title": "EPSYLAN, CMP de gérontopsychiatrie de Nort-sur-Erdre",
+        "edition": "janvier 2024",
+        "url": "https://www.ch-epsylan.fr/wp-content/uploads/2020/10/epsylan-plaquette-CMPgerontopsychiatrie-Nort-sur-Erdre-01.2024.pdf",
+        "archive": "https://web.archive.org/web/20251016031543id_/https://www.ch-epsylan.fr/wp-content/uploads/2020/10/epsylan-plaquette-CMPgerontopsychiatrie-Nort-sur-Erdre-01.2024.pdf",
+        "pinned": "archive",
+        "sha256": "ddcfef936c052b48dc37240e0b4b79f1c5f3db37fae0433fe88b321068981f2e",
+        "file": "epsylan-cmp-gerontopsy-nort-2024.pdf",
+    },
+    "epsylan-cmp-ancenis-2024": {
+        "name": "« Plaquette CMP Ancenis / Saint-Géréon, pôle Est (PLA 226) », EPSYLAN, juin 2024",
+        "title": "EPSYLAN, CMP adultes d'Ancenis",
+        "edition": "juin 2024",
+        "url": "https://www.ch-epsylan.fr/wp-content/uploads/2024/06/epsylan-plaquette-cmp-ancenis-pole-est-06.2024.pdf.pdf",
+        "archive": "https://web.archive.org/web/20251016031552id_/https://www.ch-epsylan.fr/wp-content/uploads/2024/06/epsylan-plaquette-cmp-ancenis-pole-est-06.2024.pdf.pdf",
+        "pinned": "archive",
+        "sha256": "1fa4fa92e407d3fd538bfc2dc184beec42d5a5a74555439dd0dd1fa108c09f6d",
+        "file": "epsylan-cmp-ancenis-2024.pdf",
+    },
+    "epsylan-cmp-savenay-2024": {
+        "name": "« Plaquette CMP Savenay, pôle Ouest (PLA 148) », EPSYLAN, juillet 2024",
+        "title": "EPSYLAN, CMP adultes de Savenay",
+        "edition": "juillet 2024",
+        "url": "https://www.ch-epsylan.fr/wp-content/uploads/2020/10/epsylan-plaquette-cmp-savenay-pole-ouest-07.2024.pdf.pdf",
+        "archive": "https://web.archive.org/web/20251016031549id_/https://www.ch-epsylan.fr/wp-content/uploads/2020/10/epsylan-plaquette-cmp-savenay-pole-ouest-07.2024.pdf.pdf",
+        "pinned": "archive",
+        "sha256": "d6aabc0ed45d00a72c0e70c8444e1038c7af29f7eb1b92896d07e53b5eda4a44",
+        "file": "epsylan-cmp-savenay-2024.pdf",
     },
     # Pyrénées-Orientales. Le CH de Thuir liste ses structures par pôle, sans code de secteur ;
     # adultes : code de la commune, enfants : mention « secteur Nord/Sud ». CMP du pôle Perpignan
@@ -12009,6 +12068,25 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "9a3f6bcffdc0e205d50182713dbfe69e050caac5cf693696b7343d8215491176",
         "file": "ch-rouvray-cmp-oissel-2022.pdf",
     },
+    "ch-rouvray-cmp-pavilly-2025": {
+        "name": "« Plaquette CMP Pavilly », CH du Rouvray, mars 2025",
+        "title": "CH du Rouvray, CMP adultes Pavilly",
+        "edition": "mars 2025",
+        "url": "https://www.ch-lerouvray.fr/sites/default/files/2025-03/Plaquette%20CMP%20Pavilly%20.pdf",
+        "archive": "https://web.archive.org/web/20251114173231id_/https://www.ch-lerouvray.fr/sites/default/files/2025-03/Plaquette%20CMP%20Pavilly%20.pdf",
+        "pinned": "archive",
+        "sha256": "d170790ed5b7c7347d0932d41ebf3955dd2cce6b28f39aab1603fcb80eb2f153",
+        "file": "ch-rouvray-cmp-pavilly-2025.pdf",
+    },
+    "ch-rouvray-cmp-saint-gervais-2026": {
+        "name": "« CMP St Gervais », CH du Rouvray, mars 2026",
+        "title": "CH du Rouvray, CMP adultes Saint-Gervais",
+        "edition": "mars 2026",
+        "url": "https://www.ch-lerouvray.fr/sites/default/files/files/consultations/2026-03/CMP%20St%20Gervais.pdf",
+        "archive_pending": True,
+        "sha256": "4599a53c2942a40737e1c36d1c09626ee292c49dc22be34a93efbc9c863b5fdb",
+        "file": "ch-rouvray-cmp-saint-gervais-2026.pdf",
+    },
     # CH des Pyrénées CMP leaflets printing the communes they serve (date printed),
     # cross-checking the ANAP communes (data/commune-checks.csv). Codes: the CMP's
     # sector in the structures already sourced; Orthez and Billère share 64G01, Arudy
@@ -12265,8 +12343,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     # EPSM de Saône-et-Loire CMP leaflet (date printed), whose list of the communes
     # it serves cross-checks the ANAP communes (data/commune-checks.csv). No printed
     # code: 71G04, the ANAP sector of 26 of its 28 communes. The Le Creusot leaflet
-    # (February 2024) is not used: its communes spread over 71G01-G03 and 71G05 and
-    # no sourced CMP ties it to one code.
+    # (February 2024) prints no single code: its communes spread over 71G01-G03 and
+    # 71G05, so it only confirms the hospital (hospital-level rows).
     "epsm71-cmp-tournus-2026": {
         "name": "« Plaquette CMP Tournus », EPSM de Saône-et-Loire, janvier 2026",
         "title": "EPSM de Saône-et-Loire, CMP de Tournus",
@@ -12276,6 +12354,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "a4d985d705aaaf848091c29415f40e65cefdfc5ad7e4d379e3698783b2e579f9",
         "file": "epsm71-cmp-tournus-2026.pdf",
+    },
+    "epsm71-cmp-le-creusot-2024": {
+        "name": "« Plaquette CMP Le Creusot », EPSM de Saône-et-Loire, février 2024",
+        "title": "EPSM de Saône-et-Loire, CMP du Creusot",
+        "edition": "février 2024",
+        "url": "https://www.epsm71.fr/wp-content/uploads/2019/09/Plaquette-CMP-Creusot_Fevrier2024.pdf",
+        "archive_pending": True,
+        "sha256": "e2c66b04ea59ca85ed13e2ffe6d631fd3ebb93d22e6048c52dd39223ebcadc3d",
+        "file": "epsm71-cmp-le-creusot-2024.pdf",
     },
     # CH Valvert sector pages (13G07 to 13G10, 13I03, 13I04) and the Fondation
     # Lenval page of the child secteur Est (06I05), undated pages consulted in
@@ -12639,6 +12726,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "835812fb916d265a85c934fed33f702eb3cfe510a45a011b6a8bb70a5302252e",
         "file": "ch-pierrefeu-cmpea-cuers-2022.pdf",
     },
+    "ch-pierrefeu-cmp-cuers-adultes-2021": {
+        "name": "« Plaquette CMP adultes Cuers (DOC-008_V2) », CH Henri Guérin (Pierrefeu-du-Var), avril 2021",
+        "title": "CH Henri Guérin (Pierrefeu-du-Var), CMP adultes Cuers",
+        "edition": "avril 2021",
+        "url": "https://www.ch-pierrefeu.fr/wp-content/uploads/2021/05/w_plaquette-cmp-adultes-cuers.pdf",
+        "archive": "https://web.archive.org/web/20240630214446id_/https://www.ch-pierrefeu.fr/wp-content/uploads/2021/05/w_plaquette-cmp-adultes-cuers.pdf",
+        "pinned": "archive",
+        "sha256": "2a779abc7bee2e1f59620019577ee2370ffee702e0acd6186db279e977b7c0c2",
+        "file": "ch-pierrefeu-cmp-cuers-adultes-2021.pdf",
+    },
     "ch-pierrefeu-cmpea-hyeres-2022": {
         "name": "« Flyer CMP enfants Hyères (PEC/ADM/DOC-010_V2) », CH Henri Guérin (Pierrefeu-du-Var), mai 2022",
         "title": "CH Henri Guérin (Pierrefeu-du-Var), CMPEA Hyères",
@@ -12671,9 +12768,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     },
     # CMP leaflet of the Fondation Saint-Jean-de-Dieu in Dinan, no printed code:
     # 22G06 is the sector of the CMP Dinan and Plancoet. Pluduno is left out
-    # (missing from the commune table), "Tramain Trebedan" is two communes. The CH
-    # du Rouvray Pavilly leaflet (2025) is left out: no printed code, and 19 of its
-    # 27 communes are in 76G05 on the ANAP map.
+    # (missing from the commune table), "Tramain Trebedan" is two communes. The
+    # Saint-Brieuc CMP and CMPEA leaflets list communes of two sectors or of the
+    # child sector, so they only confirm the hospital (hospital-level rows).
     "fsjd-cmp-dinan-2026": {
         "name": "« Centre Médico-Psychologique Dinan (plaquette) », Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, mars 2026",
         "title": "Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, CMP Dinan",
@@ -12683,6 +12780,33 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "bf2e12dd12119f81e9c97833676e8656d4f3423c5175c9fe18ded3a7b61d4466",
         "file": "fsjd-cmp-dinan-2026.pdf",
+    },
+    "fsjd-cmp-saint-brieuc-2026": {
+        "name": "« Centre Médico-Psychologique Saint-Brieuc (plaquette) », Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, mars 2026",
+        "title": "Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, CMP Saint-Brieuc",
+        "edition": "mars 2026",
+        "url": "https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2026/06/QUAL-DREF-523-000-CMP-Saint-Brieuc-2026.pdf",
+        "archive_pending": True,
+        "sha256": "3e1946f2d850ceaeb0628c858e753dbfdffe30485c07df63426de83cb61c25ea",
+        "file": "fsjd-cmp-saint-brieuc-2026.pdf",
+    },
+    "fsjd-cmpea-saint-brieuc-2026": {
+        "name": "« CMPEA Saint-Brieuc (plaquette) », Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, mars 2026",
+        "title": "Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, CMPEA Saint-Brieuc",
+        "edition": "mars 2026",
+        "url": "https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2026/06/QUAL-DREF-420-005_CMPEA-ST-BRIEUC_2026.pdf",
+        "archive_pending": True,
+        "sha256": "960bf2989c5b2857e2be52c0aa7b600881ae4bde0d9e8672610a786761843834",
+        "file": "fsjd-cmpea-saint-brieuc-2026.pdf",
+    },
+    "fsjd-cmpea-dinan-2026": {
+        "name": "« CMPEA Dinan (plaquette) », Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, mars 2026",
+        "title": "Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, CMPEA Dinan",
+        "edition": "mars 2026",
+        "url": "https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2026/06/QUAL-DREF-407-005_CMPEA_Dinan-2026.pdf",
+        "archive_pending": True,
+        "sha256": "0f87d467e87c24ff360446bfba3b79756d7b3613bb6c4eee342fdb19793f7bbe",
+        "file": "fsjd-cmpea-dinan-2026.pdf",
     },
     # CMP leaflets of the CH des Pays de Morlaix, one per sub-sector, printing
     # "Secteur 29 G 0x" (2018 ones uploaded in March 2018, made in late 2017), and
@@ -12784,9 +12908,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     # (Angouleme) 2025 sector leaflets, each with a "Communes desservies" list; EPSM
     # 71 Montceau-les-Mines (May 2022); EPSM du Finistere Sud Briec (uploaded
     # November 2021). No code is printed: each CMP is listed under a single sector
-    # in france.jsonl. The Angouleme, Cognac child, Louhans, Le Creusot,
-    # Crolles and Pontcharra leaflets are left out: their CMP is under several
-    # sectors or none. Communes merged since the leaflet was printed are
+    # in france.jsonl. The Cognac child and Louhans leaflets are left out: their
+    # CMP is under several sectors or none; the Angouleme one only confirms the
+    # hospital (hospital-level rows). Communes merged since the leaflet was printed are
     # left out.
     "ch-claudel-cmp-cognac-2025": {
         "name": "Dépliant « CMP adultes de Cognac », CH Camille Claudel (Angoulême), mars 2025",
@@ -12807,6 +12931,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "69eaba50f56ffc78f9d96a42e8bc82c6e4196e2d8123549929b53844e7fa084c",
         "file": "ch-claudel-cmp-soyaux-2025.pdf",
+    },
+    "ch-claudel-cmp-angouleme-2025": {
+        "name": "Dépliant « CMP adultes, secteur Angoulême », CH Camille Claudel (Angoulême), mars 2025",
+        "title": "CH Camille Claudel (Angoulême), CMP Angoulême",
+        "edition": "mars 2025",
+        "url": "https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-angouleme.pdf",
+        "archive_pending": True,
+        "sha256": "a116ab8d2c6ffafb6c1ac0d4931dfa1782b3aa322a62687f5c71a7c17f2146df",
+        "file": "ch-claudel-cmp-angouleme-2025.pdf",
     },
     "ch-claudel-cmp-larochefoucauld-2025": {
         "name": "Dépliant « CMP adultes de La Rochefoucauld », CH Camille Claudel (Angoulême), mars 2025",
