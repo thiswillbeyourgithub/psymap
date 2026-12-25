@@ -489,6 +489,7 @@ being reviewed. Each one is parsed by its own module:
 - "pmp-ght-21-52-2020": commune_checks.py (Haute-Marne, data/commune-checks.csv, whole department).
 - "epsm-lozere-presentation": commune_checks.py (Lozère, data/commune-checks.csv, whole department).
 - "chl-pedopsychiatrie-mayenne": commune_checks.py (Mayenne, data/commune-checks.csv, whole department, hospital level).
+- "ght09-repartition-lits-places", "ch-claudel-presentation", "icm-ch-falret", "epsm-aube-livret-2025", "ch-belair-projet-2023", "chd-candelie-projet-2022", "chs-jura-projet-2023", "cglpl-ch-gers-2019": commune_checks.py (Ariège, Charente, Lot, Aube, Ardennes, Lot-et-Garonne, Jura, Gers, data/commune-checks.csv, whole department, hospital level).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -11999,6 +12000,81 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "0ea6b183f9e5fe52e9202a7c9d728a2b1a2366bbcea7e5d964df6e32047d4ffb",
         "file": "chl-pedopsychiatrie-mayenne-2026.html",
+    },
+    "ght09-repartition-lits-places": {
+        "name": "Page « La répartition des lits et des places au CHAC », GHT de l'Ariège, juillet 2026",
+        "title": "GHT 09, lits et places du CHAC",
+        "edition": "juillet 2026",
+        "url": "https://www.ght09.fr/la-repartition-des-lits-et-des-places-au-chac/",
+        "archive": "https://web.archive.org/web/20260808220407id_/https://www.ght09.fr/la-repartition-des-lits-et-des-places-au-chac/",
+        "pinned": "archive",
+        "sha256": "92246f2f24ba005e8059ff3ab84ec133f24cdd3a593410a3bacd047b6f6684e0",
+        "file": "ght09-repartition-lits-places-2026.html",
+    },
+    "ch-claudel-presentation": {
+        "name": "Page « Présentation de l'hôpital Camille Claudel », CH Camille Claudel, décembre 2025",
+        "title": "CH Camille Claudel, présentation",
+        "edition": "décembre 2025",
+        "url": "https://ch-claudel.fr/etablissement/presentation-hopital-camille-claudel/",
+        "archive": "https://web.archive.org/web/20260810043914id_/https://ch-claudel.fr/etablissement/presentation-hopital-camille-claudel/",
+        "pinned": "archive",
+        "sha256": "b7e51cf0cc4f87b1bb356539e6384d3685fabb1c24643af786d6951087e91ebf",
+        "file": "ch-claudel-presentation-2025.html",
+    },
+    "icm-ch-falret": {
+        "name": "Page « CH Jean-Pierre Falret », Institut Camille Miret, mai 2026",
+        "title": "Institut Camille Miret, CH Jean-Pierre Falret",
+        "edition": "mai 2026",
+        "url": "https://www.institut-camille-miret.fr/ch-jean-pierre-falret/",
+        "archive": "https://web.archive.org/web/20260712183644id_/https://www.institut-camille-miret.fr/ch-jean-pierre-falret/",
+        "pinned": "archive",
+        "sha256": "0f711c87a1186841f3b5028d222b959644ca6a60ffd6391469d96e6fe63cc2dd",
+        "file": "icm-ch-falret-2026.html",
+    },
+    "epsm-aube-livret-2025": {
+        "name": "Livret d'accueil sanitaire de l'EPSM de l'Aube, 2025",
+        "title": "EPSM de l'Aube, livret d'accueil sanitaire",
+        "edition": "février 2025",
+        "url": "https://www.epsm-aube.fr/sites/epsma/files/Livret%20d%27accueil%20sanitaire%20EPSMA%20-%202025.pdf",
+        "archive_pending": True,
+        "sha256": "093cedec1d1b5091163868ebacb5e77a302eb4c02569257fe5682292a3db668e",
+        "file": "epsm-aube-livret-2025.pdf",
+    },
+    "ch-belair-projet-2023": {
+        "name": "Projet d'établissement 2023-2027 du CH Bélair",
+        "title": "CH Bélair, projet d'établissement 2023-2027",
+        "edition": "novembre 2023",
+        "url": "https://www.ch-belair.fr/wp-content/uploads/2023/11/Projet-dEtablissement-2023_2027_COMPLET.pdf",
+        "archive_pending": True,
+        "sha256": "31c1f39d471f3777a176e5e9cd94bbfd95d801f7f01b667e90d030c5cae21b0d",
+        "file": "ch-belair-projet-2023.pdf",
+    },
+    "chd-candelie-projet-2022": {
+        "name": "Projet d'établissement 2022-2027 du CHD La Candélie",
+        "title": "CHD La Candélie, projet d'établissement 2022-2027",
+        "edition": "2022",
+        "url": "https://ch-candelie.fr/images/docs/PROJET%20ETABLISSEMENT%202022%202027%20_%20CHD%20CANDELIE%20_%20BIS.pdf",
+        "archive_pending": True,
+        "sha256": "c6fb7bcafc4d1abe5e64406136bf5658c48d6805e7987872167d5f5dd85423b5",
+        "file": "chd-candelie-projet-2022.pdf",
+    },
+    "chs-jura-projet-2023": {
+        "name": "Projet d'établissement 2023-2027 du CHS Saint-Ylie Jura",
+        "title": "CHS Saint-Ylie Jura, projet d'établissement 2023-2027",
+        "edition": "juillet 2023",
+        "url": "https://www.chsjura.fr/wp-content/uploads/2023/07/PE-2023-2027.pdf",
+        "archive_pending": True,
+        "sha256": "f8d00871e0d9059a4bc1b569fdacd311ab479b0da58f69de9b203a17b81d2634",
+        "file": "chs-jura-projet-2023.pdf",
+    },
+    "cglpl-ch-gers-2019": {
+        "name": "Rapport de visite du CGLPL, CH spécialisé du Gers (Auch), visite de mars 2019, juillet 2020",
+        "title": "CGLPL, CH du Gers 2019",
+        "edition": "juillet 2020",
+        "url": "https://www.cglpl.fr/app/uploads/2020/07/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-du-Gers-%C3%A0-Auch-Gers.pdf",
+        "archive_pending": True,
+        "sha256": "cc55a7be6663f1af00d6b79c71ff3d503ccee513edd76c82177c391ca8d4ac77",
+        "file": "cglpl-ch-gers-2019.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
