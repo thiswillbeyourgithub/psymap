@@ -516,6 +516,7 @@ being reviewed. Each one is parsed by its own module:
 - "vitrolles-plsp-2021": commune_checks.py (Plan local de santé publique 2021-2024 of the Ville de Vitrolles, p61: the CMP enfants-adolescents du Liourat of CH Montperrin takes the children « résidants à Vitrolles », a hospital-level row over Montperrin's child sectors).
 - "ch-plaisir-carte-secteurs-2025", "ars92-annuaire-2026", "novo-emep-2026", "hpevm-rapport-activite-2023": commune_checks.py (CH de Plaisir adult sector map, September 2025, p1: the sector of each commune read from the colour under its label; ARS Île-de-France « Annuaire santé 92 », July 2026, p12 adults and p13 children with codes printed; Hôpital NOVO leaflet of the EMEP, April 2026, p1: « communes des secteurs G01, G02 et G12 », a hospital-level row; Hôpitaux de Saint-Maurice activity report 2023, p4: 94G01, 94G05 and the joint 94I03 and 94I04).
 - "ars-pdl-annuaire-acteurs-44", "ars-pdl-annuaire-acteurs-53": commune_checks.py (same ARS Pays de la Loire suicide-prevention directories as the 49 one, Loire-Atlantique November 2021 and Mayenne 2022, pinned to Wayback since the live URLs now serve 2025 editions without lists; 44 p4 adult Daumézon « 44G06/07/08 » = ANAP 44G07/08/09 by communes, p6 EPSYLAN hospital level, p10-13 child: single-code hospitals as CODE+, CHU « Pédopsychiatrie 1/2 » = 44I01/44I02 by communes; 53 p3 CH Laval « Secteur Est/Ouest » = 53G03/53G02 by communes).
+- "clsm-issoire-etude-2021": commune_checks.py (Agglo Pays d'Issoire CLSM feasibility study, September 2021, p12 section 5.2.1: adults of Plauzat and Parent at CHU Clermont, Sugères at CH Ambert, children of the Agglo at CHU Clermont; hospital-level rows; the other Agglo communes are named on other pages only, so not used).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12886,6 +12887,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "75548ac17820fee8032dbbfc77782da6b3f4a79798138ce84285ce7766059f90",
         "file": "ars-pdl-annuaire-acteurs-53-2022.pdf",
+    },
+    "clsm-issoire-etude-2021": {
+        "name": "Agglo Pays d'Issoire",
+        "title": "Étude d'opportunité de la mise en œuvre d'un CLSM à l'échelle d'Agglo Pays d'Issoire",
+        "edition": "septembre 2021",
+        "url": "https://ressources-clsm.org/sites/default/files/2025-04/%C3%89tude%20d'opportunit%C3%A9%20de%20la%20mise%20en%20%C5%93uvre%20d'un%20CLSM%20%C3%A0%20l'%C3%A9chelle%20d'Agglo%20Pays%20d'Issoire%20-%20CLSM%20Agglo%20Pays%20d'Issoire.pdf",
+        "archive_pending": True,
+        "sha256": "aae76873403f2885709df3d24398ceb69e30b0d1e9fa3faff461fed5812118f3",
+        "file": "clsm-issoire-etude-2021.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
