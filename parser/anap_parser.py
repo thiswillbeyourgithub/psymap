@@ -75,12 +75,18 @@ ANAP_SOURCE: dict[str, str] = {
     "link": "https://public.tableau.com/views/CarteZonesInterventionsPsychiatriquesANAP/Zonesintervention"
     "?Code%20INSEE={}&:showVizHome=no",
     "at": "carte filtrée sur la commune {}",
+    # Wayback Machine copy of the unfiltered map ("archive" watch row of
+    # pending-archive.local.md), linked whole: a filter cannot be applied to it.
+    "archive": "https://web.archive.org/web/20261223015841/https://public.tableau.com/views/"
+    "CarteZonesInterventionsPsychiatriquesANAP/Zonesintervention?:showVizHome=no",
     # SHA-256 of data/anap-zones.csv, checked by the build like the PDFs (a
     # new extraction must be reviewed: fetch_anap.py prints the new value).
     "sha256": "d5bc0ee0ae5cab5553a797d7500005a8436aa8cf492545f6d63d33c59e3f5517",
 }
 
 # Keys of ANAP_SOURCE copied into the data file (the hash is build-only).
+# The other sources with a link template (FINESS, BAN, street and commune
+# tools) share them; "archive" is the ANAP map's own.
 SOURCE_KEYS = ("name", "title", "edition", "url", "link", "at")
 
 # "01G04", "2AI01", also at the start of "01G04-Secteur Sud".
@@ -472,7 +478,7 @@ def add_anap(
         sectors of france.jsonl. Not the ones whose "g" is "anap", since
         build_data.add_cmps changes it for those with a CMP.
     """
-    guides["anap"] = {k: ANAP_SOURCE[k] for k in SOURCE_KEYS}
+    guides["anap"] = {k: ANAP_SOURCE[k] for k in (*SOURCE_KEYS, "archive")}
     rows = [r for r in rows if r.insee[:2] not in skip]
     by_insee: dict[str, list[AnapRow]] = {}
     for r in rows:

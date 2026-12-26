@@ -283,6 +283,13 @@ test("sourceLink adds the same page of the archived copy of a PDF", () => {
   }
 });
 
+test("sourceLink links the archived ANAP map whole, the live one filtered", () => {
+  const html = sourceLink(data, "anap", "01001", "Index des communes");
+  assert.ok(html.includes("Code%20INSEE=01001"), html);
+  assert.ok(html.includes(`href="${data.guides.anap.archive}"`), html);
+  assert.match(html, /carte filtrée sur la commune 01001<\/a> \(<a [^>]+>copie archivée<\/a>\)<\/span>$/);
+});
+
 test("sourceLink links a web page (page 0) as a whole, archive included", () => {
   const web = { guides: { page: { name: "page « Les secteurs » de l'EPSAN", url: "https://a.fr/s.html", archive: "https://web.archive.org/web/1id_/https://a.fr/s.html" } } };
   const html = sourceLink(web, "page", 0, "Fiche secteur");

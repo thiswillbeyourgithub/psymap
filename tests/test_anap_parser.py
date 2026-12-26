@@ -133,7 +133,8 @@ def test_add_anap() -> None:
         row("60057", "BEAUVAIS", "60G01", "60I02"),
     ]
     add_anap(entries=entries, sectors=sectors, guides=guides, skip={"60"}, rows=rows, moves={"01138": [("01039", "Béon")]}, restored={})
-    assert guides["anap"] == {k: ANAP_SOURCE[k] for k in SOURCE_KEYS}
+    assert guides["anap"] == {k: ANAP_SOURCE[k] for k in (*SOURCE_KEYS, "archive")}
+    assert guides["anap"]["archive"].startswith("https://web.archive.org/web/2026")
     assert sectors["60G01"] == {"g": "f2rsm-cmp"} and "60I02" not in sectors
     assert sectors["84I02"]["d"] == "84" and sectors["84I02"]["page"] == "13004"
     assert sectors["01G03"]["att"] == "Établissements désignés (selon la commune) : CH A, CH B"

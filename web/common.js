@@ -539,15 +539,19 @@ const sourceName = (g) => g.name ?? `guide ${g.title} ${g.edition}`;
  *   //   (<a ...web.archive.org/...#page=12>copie archivée</a>)</span>
  * @example sourceLink(data, "anap", "01001", "Index des communes")
  *   // <span class="src"><a href="https://public.tableau.com/...?Code%20INSEE=01001&...">Index des communes :
- *   //   carte ANAP ..., carte filtrée sur la commune 01001</a></span>
+ *   //   carte ANAP ..., carte filtrée sur la commune 01001</a> (<a ...web.archive.org/...>copie archivée</a>)</span>
  */
 export function sourceLink(data, key, page, what) {
   const g = data.guides[key];
   const a = (href, text) => `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
-  if (g.link) return `<span class="src">${a(g.link.replace("{}", encodeURIComponent(page)), `${what} : ${sourceName(g)}, ${g.at.replace("{}", page)}`)}</span>`;
-  const [at, text] = page ? [`#page=${page}`, `, page ${page} du PDF`] : ["", ""];
+  // A link template filters a live tool (the ANAP map); its archived copy cannot be filtered, so it is linked whole.
+  const [href, text, at] = g.link
+    ? [g.link.replace("{}", encodeURIComponent(page)), `, ${g.at.replace("{}", page)}`, ""]
+    : page
+      ? [`${g.url}#page=${page}`, `, page ${page} du PDF`, `#page=${page}`]
+      : [g.url, "", ""];
   const archived = g.archive ? ` (${a(`${g.archive}${at}`, "copie archivée")})` : "";
-  return `<span class="src">${a(`${g.url}${at}`, `${what} : ${sourceName(g)}${text}`)}${archived}</span>`;
+  return `<span class="src">${a(href, `${what} : ${sourceName(g)}${text}`)}${archived}</span>`;
 }
 
 /**
