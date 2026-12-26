@@ -533,6 +533,7 @@ being reviewed. Each one is parsed by its own module:
 - "ars-pdl-annuaire-acteurs-85": commune_checks.py (same ARS Pays de la Loire suicide-prevention series, Vendée edition, copy on the MSA site, file dated January 2021; p3-5 adult sectors of the CHS Mazurelle and the CH Loire Vendée Océan, p7-8 child sectors; sector labels such as « Nord-Est » matched to ANAP codes by communes; La Roche-sur-Yon left out, split across sectors).
 - "cls-montelimar-2026": commune_checks.py (CLS 2026-2030 of Montélimar Agglomération hosted by ARS Auvergne-Rhône-Alpes, diagnostic of May 2025: p11 « 5 communes dépendent du secteur de psychiatrie du CHDV » and names them; hospital-level adult and child rows; the other 22 communes, said to depend on CH Sainte-Marie Privas, are not named in a sentence, so not used).
 - "ch-dieppe-empp-2023": commune_checks.py (CH de Dieppe leaflet of the Equipe mobile psychiatrie précarité, « date de diffusion février 2023 », p1 « carte des secteurs » 11 and 12, which p2 names 76G11 and 76G12; the map is an image on a pre-2016 commune base, so the source is marked scanned: each current commune's centroid was projected on the map by an affine fit on 58 OCR-read labels and given the colour around it, communes with mixed colour or at the edge left out; data/commune-checks.csv).
+- "ght-caux-rapport-activite-2023": commune_checks.py (GHT Caux Maritime 2023 activity report, p20: the child sector of the CH de Dieppe, which holds only 76I04, « s'étendant autour de Dieppe, de Eu à Saint Valéry et jusque Auffay »; those 4 places at hospital level; data/commune-checks.csv).
 - "ptsm83-cmp-la-seyne-2023", "ptsm83-cmp-brignoles-2023", "ptsm83-cmp-hyeres-2023", "ptsm83-cmp-cuers-2023": commune_checks.py (CMP pages of the PTSM du Var directory run by the CoDES 83, modified October 2023: La Seyne prints « G 04 » and « G 05 » with their communes, Aigue-Marine « G06 », Hyères « G 07 »; the Cuers CMP of CH Pierrefeu prints no code, a hospital-level row over 83G06 to 83G09; data/commune-checks.csv).
 - "ars-guadeloupe-carte-2018": commune_checks.py (« La sectorisation psychiatrique en Guadeloupe », DIM of the EPSM de la Guadeloupe, July 2018, published by ARS Guadeloupe, p1 with a text layer: each block « EPSM-G: Secteur 96G0n » then its communes, « Les Saintes » and « Marie-Galante » read as their communes; 96G06 lacks Morne-à-l'Eau, named only by its CMP; data/commune-checks.csv).
 - "ch-cadillac-cmp-*", "ch-cadillac-cmpea-*", "ch-cadillac-cmppe-*", "dac33-cmp-lesparre", "dac33-cmp-castelnau", "dac33-cmp-biganos", "dac33-cmp-langon", "dac33-cmp-merignac", "dac33-cmp-pessac", "dac33-cmp-talence", "dac33-cmp-eysines": commune_checks.py (CH de Cadillac CMP, CMPEA and CMPPE leaflets of 2024 to 2026, dated by their file names, and DAC 33 directory CMP cards, « Liste des communes »: no sector printed, code from the communes like the other DAC rows, all CH de Cadillac codes of the age when no code holds 85% of them; data/commune-checks.csv).
@@ -13362,6 +13363,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "c209338caa89fe335bcc54341901e954c2dabd181434fd88c1871b259da0ecde",
         "file": "ch-dieppe-empp-2023.pdf",
         "scanned": True,
+    },
+    "ght-caux-rapport-activite-2023": {
+        "name": "« Rapport d'activité 2023 », GHT Caux Maritime, août 2024",
+        "title": "GHT Caux Maritime, rapport d'activité 2023",
+        "edition": "août 2024",
+        "url": "https://ght-caux-maritime.fr/app/uploads/2024/08/Rapport-Activite-GHT-valide-DG-le-020824.pdf",
+        "archive": "https://web.archive.org/web/20251107003239id_/https://ght-caux-maritime.fr/app/uploads/2024/08/Rapport-Activite-GHT-valide-DG-le-020824.pdf",
+        "pinned": "archive",
+        "sha256": "1f8c43fff8c941c42bf9e25f95db0c729df3f59c041df2a9de7e5103731ad31c",
+        "file": "ght-caux-rapport-activite-2023.pdf",
     },
     "ptsm83-cmp-la-seyne-2023": {
         "name": "Projet territorial de santé mentale du Var (CoDES 83)",
