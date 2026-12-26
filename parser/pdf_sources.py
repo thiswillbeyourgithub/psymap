@@ -507,11 +507,13 @@ being reviewed. Each one is parsed by its own module:
 - "cesame-livret-accueil-adulte-2026": commune_checks.py (CESAME adult welcome booklet 2026, p. 8 sector map with a text layer, map dated February 2024: 123 communes at hospital level 49G01 to 49G07; data/commune-checks.csv).
 - "ch-arles-secteur-26", "ch-antibes-psychiatrie-adulte": commune_checks.py (CH d'Arles page of adult sector 26, updated July 2021, Wayback copy since the page is gone: 13G26; CH d'Antibes adult psychiatry page, undated, lists sectors 4 and 5: 06G04, 06G05; data/commune-checks.csv).
 - "epsmr-ra2023", "chu-reunion-corail": commune_checks.py (EPSM Réunion 2023 activity report: the communes of its three pôles, each the adult and child sectors with the same PRS list (99G01/99I01, 99G03/99I05, 99G02/99I02); CHU Réunion Corail unit page: « des Avirons à Saint Philippe », hospital level; also the CHU Sud CMP pages listed above; data/commune-checks.csv).
+- "epsmr-ra2025": commune_checks.py (EPSM de La Réunion 2025 activity report, published October 2026, pages 14 and 15: same pôle commune lists as the 2023 one; data/commune-checks.csv).
 - "ars-paca-dracenie-2022", "ars-occitanie-home-2025", "cglpl-annecy-2018": commune_checks.py (ARS PACA decision 2022DECPSYSECT07-010 of 13 October 2022, RAA R93-2022-190, scanned: CH de la Dracénie 83G12+83G13; ARS Occitanie arrêté 2025-4449 (HOME experiment), RAA R76-2025-221 p76: a sector code per commune around Toulouse; CGLPL visit of CH Annecy Genevois, May 2018: 74G01 to 74G03; data/commune-checks.csv).
 - "esmpi-pedopsychiatrie", "ch-antibes-cmp-antibes-enfant", "ch-antibes-cmp-vence-enfant": commune_checks.py (ESMPI child psychiatry page, updated October 2026: CMP towns labelled 38i06 or 38i07; CH d'Antibes child CMP pages (also Vallauris and Valbonne, listed above), undated, the CATTP page saying they serve « toutes les communes du secteur 06I02 »; data/commune-checks.csv).
 - "cglpl-ch-cannes-2023", "epsm-al-psychiatrie-roubaix-2018", "istres-annuaire-handicap-2023": commune_checks.py (CGLPL visit of CH Simone Veil de Cannes, May 2023, report published April 2024, p13: the communes of 06G02 and 06G03, Cannes split between both; EPSM Lille-Métropole Roubaix leaflet « Version Avril 2018 », p2: sectors read visually from the map colours; Ville d'Istres disability directory, November 2023, p14: the Istres CMP of « secteur 25 » of CH Martigues; data/commune-checks.csv). The Nantes Métropole guide rows (p10 and p12) reuse "guide-sante-mentale-nantes-metropole-2026".
 - "cls-esterel-diag-2024", "cls-pays-martigues-2022": commune_checks.py (local health contract documents hosted by ARS PACA, hospital level: Estérel Côte d'Azur Agglomération diagnostic, sent to the préfecture on 17 December 2024, p4 lists its five communes and p58 says psychiatry is sectorised and CH Fréjus/Saint-Raphaël covers them, Les Adrets-de-l'Estérel left out of the adult row because the Dracénie decision puts it there; Pays de Martigues CLS 2022-2027, p24 lists its three communes and p35 says CH de Martigues holds a « monopole » in psychiatry there; data/commune-checks.csv).
 - "epsm-guadeloupe-adulte": commune_checks.py too (the « Communes desservies » of 96G01 to 96G05, « les Saintes » and « Marie-Galante » read as their communes; data/commune-checks.csv).
+- "epsm-guadeloupe-livret-2025": commune_checks.py (EPSM de la Guadeloupe welcome booklet, June 2025, « Secteur 96G0x ... communes desservies » pages 15 to 22, the only source naming Morne-à-l'Eau in 96G06; data/commune-checks.csv).
 - "cls-vallee-bruche-2021": commune_checks.py (CLS 2021-2026 of the Communauté de communes de la Vallée de la Bruche, signed 20 December 2021: p10 says the CcVB « relève du pôle de psychiatrie général 67G06 » of EPSAN and of CH d'Erstein for children; its 26 communes are printed only on the p9 map, so the source is marked scanned: they were read on the map and checked against the EPCI's members on geo.api.gouv.fr; data/commune-checks.csv).
 - "chsm-nice-pe-2024", "chsm-nice-pe-2018": commune_checks.py (projets d'établissement of the Hôpital Sainte-Marie de Nice: the 2024-2028 one, p16, gives the communes of « secteurs 11 et 12 », « secteur 13 » and « la partie du secteur 6 et le secteur 8 »; the 2018-2022 one, p46, gives its infra-territoires without sector numbers, a hospital-level row over its seven adult sectors).
 - "ghtpsy-poste-59g20-2025": commune_checks.py (job profile of the GHT de psychiatrie Nord-Pas-de-Calais, August 2025: « Le Secteur 59G20 regroupe les populations des communes de ... »; Lomme, an associated commune of Lille, is left out).
@@ -10033,6 +10035,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "7303cacd0715d2667cb53cb51471663571b82e72906aaef3c5fb9c78e1dd2e2a",
         "file": "epsm-guadeloupe-adulte-2026.html",
     },
+    "epsm-guadeloupe-livret-2025": {
+        "name": "« Livret d'accueil », EPSM de la Guadeloupe, juin 2025",
+        "title": "EPSM de la Guadeloupe, livret d'accueil",
+        "edition": "juin 2025",
+        "url": "https://epsm-guadeloupe.fr/wp-content/uploads/2025/07/Livret-daccueil-EPSMG.pdf",
+        "archive_pending": True,
+        "sha256": "7e815e7043ecb0ddc5e74318e05ef6452567a6e1a5157831de0c5660312dbbb6",
+        "file": "epsm-guadeloupe-livret-2025.pdf",
+    },
     "epsm-guadeloupe-infanto": {
         "name": "« L'offre de soins en psychiatrie infanto-juvénile », site de l'EPSM de Guadeloupe, novembre 2026",
         "title": "EPSM de Guadeloupe, psychiatrie infanto-juvénile",
@@ -12759,13 +12770,23 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "fb68bd1f26979643c75ad62f3a741769251389b2956e06a4e3415be74d5b4624",
         "file": "epsmr-ra2023-2025.pdf",
     },
+    "epsmr-ra2025": {
+        "name": "EPSM de La Réunion",
+        "title": "EPSM de La Réunion, rapport d'activité 2025",
+        "edition": "octobre 2026",
+        "url": "https://epsmr.org/media/uploads/2026/10/26/livraison_epsmr_ra_2025_a4_260826-modif-magasin-dil.pdf",
+        "archive_pending": True,
+        "sha256": "b90a5c2d2bf7e591f90be7c9834e50133d6de66773c6d6432b34fdefbae53e64",
+        "file": "epsmr-ra2025-2026.pdf",
+    },
     "chu-reunion-corail": {
         "name": "CHU de La Réunion",
         "title": "CHU de La Réunion, psychiatrie adultes, unité Corail",
         "edition": "avril 2024",
         "url": "https://www.chu-reunion.fr/service/psychiatrie-adultes-unite-corail/",
-        "archive_pending": True,
-        "sha256": "f9d600d6c4d95dee95fc1a7dbb4c37311289a560c9e65ae1272dc23617a41867",
+        "archive": "https://web.archive.org/web/20261226134034id_/https://www.chu-reunion.fr/service/psychiatrie-adultes-unite-corail/",
+        "pinned": "archive",
+        "sha256": "4e7588153f1b3461a7d3f7956a8b682faac9ea24023ba39b9cce3920e89bdf1c",
         "file": "chu-reunion-corail-2024.html",
     },
     "esmpi-pedopsychiatrie": {
@@ -12773,8 +12794,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "ESMPI (Fondation Boissel), périnatalité, enfants et adolescents",
         "edition": "octobre 2026",
         "url": "https://esm.fondation-boissel.fr/perinatalite-enfants-adolescents/",
-        "archive_pending": True,
-        "sha256": "6395a9b2e79520ba1aeaa215db2771625265d2e1bb665d1ccbcd9986d80da0f3",
+        "archive": "https://web.archive.org/web/20261226134119id_/https://esm.fondation-boissel.fr/perinatalite-enfants-adolescents/",
+        "pinned": "archive",
+        "sha256": "887f79e3813dfac24e8b7ff6791f3a6c7e346a1b92eca3c488e3102475b3adbd",
         "file": "esmpi-pedopsychiatrie-2026.html",
     },
     "ch-antibes-cmp-antibes-enfant": {
@@ -12851,7 +12873,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Contrat local de santé 2021-2026 de la Communauté de communes de la Vallée de la Bruche",
         "edition": "décembre 2021",
         "url": "https://www.grand-est.ars.sante.fr/media/126694/download?inline",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261226134537id_/https://www.grand-est.ars.sante.fr/media/126694/download?inline",
+        "pinned": "archive",
         "sha256": "6e67ea0c4f69660850d90497204e997b1913681bff8d99367b3dacba1e0fe28e",
         "file": "cls-vallee-bruche-2021.pdf",
         "scanned": True,
@@ -12880,7 +12903,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Profil de poste cadre de santé USIV EMSIAD EMRIC, pôle 59G20",
         "edition": "août 2025",
         "url": "https://www.ghtpsy-npdc.fr/sites/default/files/2025-09/Profil%20de%20poste%20CS%20USIV%20EMSIAD%20EMRIC%20p%C3%B4le%2059G20%20ao%C3%BBt%202025.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261226134711id_/https://www.ghtpsy-npdc.fr/sites/default/files/2025-09/Profil%20de%20poste%20CS%20USIV%20EMSIAD%20EMRIC%20p%C3%B4le%2059G20%20ao%C3%BBt%202025.pdf",
+        "pinned": "archive",
         "sha256": "f1ff3732eeedfc30f6d81d0f72657bcb88c27d2514a2bed9d8626bb581374da0",
         "file": "ghtpsy-poste-59g20-2025.pdf",
     },
@@ -12889,7 +12913,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Plan local de santé publique 2021-2024",
         "edition": "novembre 2021",
         "url": "https://www.vitrolles13.fr/app/uploads/2024/11/Plan-Local-de-Sante-Publique-2021-2024-1.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261226134737id_/https://www.vitrolles13.fr/app/uploads/2024/11/Plan-Local-de-Sante-Publique-2021-2024-1.pdf",
+        "pinned": "archive",
         "sha256": "da183d97eb2bf9fab3ca41a92f657ae75f72c1989f967e8cd5051ae4f7aad7b3",
         "file": "vitrolles-plsp-2021.pdf",
     },
@@ -12898,7 +12923,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Carte des secteurs de psychiatrie adulte",
         "edition": "septembre 2025",
         "url": "https://ch-plaisir.fr/Ressources/FCK/Carte%20secteurs%20psychiatrique%20pour%20adulte%20-%20pdf.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261226134810id_/https://ch-plaisir.fr/Ressources/FCK/Carte%20secteurs%20psychiatrique%20pour%20adulte%20-%20pdf.pdf",
+        "pinned": "archive",
         "sha256": "1177ed02e1eceeeb260fa0d9a9c5cd2ab844ede02340d18a2aa5fbef327414a9",
         "file": "ch-plaisir-carte-secteurs-2025.pdf",
     },
@@ -12907,7 +12933,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Annuaire santé 92",
         "edition": "juillet 2026",
         "url": "https://www.iledefrance.ars.sante.fr/system/files/2026-07/ANNUAIRE%20SANTE%2092%20MAJ%202026.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261226134843id_/https://www.iledefrance.ars.sante.fr/system/files/2026-07/ANNUAIRE%20SANTE%2092%20MAJ%202026.pdf",
+        "pinned": "archive",
         "sha256": "87821483089cac9310a6a6717bd3f2d0a0f125cc641df0335dcea5cfd31aa6a4",
         "file": "ars92-annuaire-2026.pdf",
     },

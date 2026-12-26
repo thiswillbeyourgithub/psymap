@@ -1246,3 +1246,15 @@ repsy-fiche-cmp-voiron,0,38G01+38G02+38G03+38G04+38G05+38G06+38G07+38G08+38G09+3
 repsy-fiche-cmp-dolto,0,38G01+38G02+38G03+38G04+38G05+38G06+38G07+38G08+38G09+38G10,Domène; Gières; Murianette; Revel; Saint-Martin-d'Hères; Saint-Martin-d'Uriage; Venon; Chamrousse
 repsy-fiche-cmp-les-oreades,0,38G01+38G02+38G03+38G04+38G05+38G06+38G07+38G08+38G09+38G10,Bresson; Claix; Échirolles; Eybens; Herbeys; Poisat; Le Pont-de-Claix
 repsy-fiche-cmp-villard-de-lans,0,38G07,Engins; Lans-en-Vercors; Autrans-Méaudre en Vercors; Saint-Nizier-du-Moucherotte; Villard-de-Lans
+epsm-guadeloupe-livret-2025,15,96G01,Gourbeyre; Saint-Claude; Basse-Terre; Baillif; Vieux-Habitants; Bouillante; Pointe-Noire
+epsm-guadeloupe-livret-2025,16,96G02,Petit-Bourg; Goyave; Capesterre Belle-Eau=Capesterre-Belle-Eau; Trois-Rivières; les Saintes=Terre-de-Haut; les Saintes=Terre-de-Bas; Vieux-Fort
+epsm-guadeloupe-livret-2025,17,96G03,Baie-Mahault; Lamentin; Sainte-Rose; Deshaies
+epsm-guadeloupe-livret-2025,20,96G04,Abymes=Les Abymes; Marie-Galante=Grand-Bourg; Marie-Galante=Capesterre-de-Marie-Galante; Marie-Galante=Saint-Louis
+epsm-guadeloupe-livret-2025,21,96G05,Pointe-à-Pitre; Gosier=Le Gosier; Sainte-Anne
+epsm-guadeloupe-livret-2025,22,96G06,Morne-à-l'Eau; Le Moule; La Désirade; Saint-François; Anse-Bertrand; Port-Louis; Petit-Canal
+epsmr-ra2025,14,99G01,Saint-Denis; Sainte-Marie
+epsmr-ra2025,14,99I01,Saint-Denis; Sainte-Marie
+epsmr-ra2025,15,99G03,Saint-Paul; Port=Le Port; La Possession; Saint-Leu; Trois Bassins=Les Trois-Bassins
+epsmr-ra2025,15,99I05,Saint-Paul; Port=Le Port; La Possession; Saint-Leu; Trois Bassins=Les Trois-Bassins
+epsmr-ra2025,15,99G02,Sainte-Suzanne; Saint-André; Salazie; Bras-Panon; Saint-Benoît; Piton Sainte Rose=Sainte-Rose; la Plaine des Palmistes=La Plaine-des-Palmistes
+epsmr-ra2025,15,99I02,Sainte-Suzanne; Saint-André; Salazie; Bras-Panon; Saint-Benoît; Piton Sainte Rose=Sainte-Rose; la Plaine des Palmistes=La Plaine-des-Palmistes
