@@ -6,6 +6,7 @@ FINESS (fetch_finess.py, paths.FINESS_FILE) lists every CMP and CATTP of
 France with its address and phone, but not the sector it serves. This
 module attaches each one to a sector, in this order:
 
+0. a document gives its sector (SECTORS): that sector;
 1. its name carries the sector code ("CATTP NORD ENFANTS 80I01", "SECTEUR
    54G09", "68 G03"), or the code without its department ("CMP ADULTES
    LUNEVILLE (CPN-G03)", "CMP G17 TOURCOING"): that sector;
@@ -51,6 +52,16 @@ FINESS_SOURCE: dict[str, str] = {
     # prints the new value).
     "sha256": "4041bb772499e16df5bae1041a437711a85d6b32816a95efacbd2a4d51339ed7",
 }
+
+# FINESS units whose sector a document gives, where name and commune would
+# mislead. The "CMP ADULTES PSY A" of the CHRU de Tours, in Chambray-lès-Tours
+# (ANAP 37G04), is the CMP Psychiatrie A that the CHRU street tool gives to
+# 37G01 (data/communes-tours.csv, street_tables.py). The "CMP SAINT YRIEIX LA
+# PERCHE", without an age, is the adult CPSM of the Bassin Arédien (87G04): the
+# 2026 guide de l'offre de soins of the CH Esquirol puts 4 rue Paul Bert and
+# 05 55 43 11 20 under its adult pole (PIPA) and lists no child CMP outside
+# Limoges, so it is not a CMP of 87I02.
+SECTORS: dict[str, str] = {"370017410": "37G01", "870016649": "87G04"}
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
 
@@ -363,7 +374,7 @@ def attach(rows: list[dict[str, str]], entries: list[dict], codes: set[str]) -> 
         if PRISON.search(norm(name)):
             continue
         commune = by_insee.get(commune_code(row))
-        if code := explicit_code(name, row["departement"]):
+        if code := SECTORS.get(row["nofinesset"]) or explicit_code(name, row["departement"]):
             targets, note = [code], ""
         elif commune:
             kinds = [age(name)] if age(name) else ["G", "I"]

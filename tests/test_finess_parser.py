@@ -46,6 +46,19 @@ def test_explicit_code_wins() -> None:
     assert codes("CMP SECTEUR 01G05") == []
 
 
+def test_sector_given_by_a_document() -> None:
+    # finess_parser.SECTORS beats the commune: the CMP Psy A of the CHRU de
+    # Tours, in Chambray-lès-Tours (ANAP 37G04), goes to 37G01, so a sector
+    # of 37G04 never lists it; Saint-Yrieix (no age) is the adult CPSM only.
+    chambray = [{"insee": "37050", "name": "Chambray-lès-Tours", "parts": [{"a": "37G04", "c": "37I03"}]}]
+    psy_a = {**row("CMP ADULTES PSY A", dept="37", commune="050", cp="37170 CHAMBRAY LES TOURS"), "nofinesset": "370017410"}
+    assert [c.code for c in attach([psy_a], chambray, {"37G01", "37G04"})] == ["37G01"]
+    assert [c.code for c in attach([psy_a], chambray, {"37G04"})] == []
+    yrieix = [{"insee": "87187", "name": "Saint-Yrieix-la-Perche", "parts": [{"a": "87G04", "c": "87I02"}]}]
+    cpsm = {**row("CMP SAINT YRIEIX LA PERCHE", dept="87", commune="187", cp="87500 ST YRIEIX LA PERCHE"), "nofinesset": "870016649"}
+    assert [c.code for c in attach([cpsm], yrieix, {"87G04", "87I02"})] == ["87G04"]
+
+
 def test_split_city() -> None:
     # Nantes has two adult sectors: an adult CMP is not attached, a child
     # one is (one child sector), an unknown one only to the child sector.
