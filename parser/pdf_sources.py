@@ -125,6 +125,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-jonzac-passerelle": transcribed_cmps.py (Charente-Maritime, web page).
 - "ch-jonzac-umpe-royan": transcribed_cmps.py (Charente-Maritime, web page).
 - "ch-jonzac-umpe-jonzac": transcribed_cmps.py (Charente-Maritime, web page).
+- "ch-jonzac-umpa-royan", "ch-jonzac-umpa-jonzac", "sante-fr-cmp-mirambeau-17g07", "sante-fr-cmp-orignolles-17g07", "ch-haut-anjou-flyer-cmp": transcribed_cmps.py (Charente-Maritime and Mayenne, web pages and a leaflet).
 - "gh-saintes-cmp-secteur-5": transcribed_cmps.py (Charente-Maritime).
 - "gh-saintesangely-plaquette-secteur-4": transcribed_cmps.py (Charente-Maritime).
 - "gh-saintes-pedopsychiatrie": transcribed_cmps.py (Charente-Maritime).
@@ -264,6 +265,7 @@ being reviewed. Each one is parsed by its own module:
 - "unafam-corse-lieux-de-soins-jeunes": transcribed_cmps.py (Corse, web page).
 - "institut-camille-miret-cmp": transcribed_cmps.py (Occitanie, web page).
 - "institut-camille-miret-psychiatrie-enfant": transcribed_cmps.py (Occitanie, web page).
+- "sante-fr-cmp-enfants-pamiers-09i01", "sante-fr-cmp-enfants-lavelanet-09i01", "icm-cmp-adultes-cahors", "icm-cmp-adultes-gourdon", "icm-cmp-adultes-prayssac", "ch-bastia-cmp-fango", "sante-fr-cmp-commentry-03i03": transcribed_cmps.py (Ariège, Lot, Haute-Corse, Allier, web pages).
 - "ght09-cmp-enfants-saint-girons": transcribed_cmps.py (Occitanie, web page).
 - "ch-montauban-pedopsychiatrie-cmp": transcribed_cmps.py (Occitanie, web page).
 - "correze-fr-cmp-tulle": transcribed_cmps.py (Corrèze, Indre, web page).
@@ -4877,6 +4879,56 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "b08a415b38bed39f4fe143ff45d9654f017bd9019a7b8c9dcf292843815355f0",
         "file": "ch-jonzac-umpe-jonzac.html",
     },
+    "ch-jonzac-umpa-royan": {
+        "name": "CH de Jonzac",
+        "title": "UMPA Royan (pédopsychiatrie)",
+        "edition": "mars 2026",
+        "url": "https://www.ch-jonzac.fr/pedopsychiatrie/umpa-royan",
+        "archive_pending": True,
+        "sha256": "76999d1e3c0961250dc680355163c4e27691b76e7cc06db7cf8811b22a32c6e7",
+        "file": "ch-jonzac-umpa-royan-2026.html",
+        "keep_finess": True,
+    },
+    "ch-jonzac-umpa-jonzac": {
+        "name": "CH de Jonzac",
+        "title": "UMPA Jonzac (pédopsychiatrie)",
+        "edition": "juillet 2026",
+        "url": "https://www.ch-jonzac.fr/pedopsychiatrie/umpa-jonzac",
+        "archive_pending": True,
+        "sha256": "2f3cb9adc1ba78b73b7c9a416e48d99bb5637dd585eb2f372da0ef4c830e3872",
+        "file": "ch-jonzac-umpa-jonzac-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-mirambeau-17g07": {
+        "name": "Fiche « CMP Mirambeau », Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Mirambeau (17G07)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/mirambeau/cmp-mirambeau-ch-de-jonzac",
+        "archive_pending": True,
+        "sha256": "cc388d83dd65f3c357c890f28fa983eda8b5e9f9c68a544362437d3482b1cc2e",
+        "file": "sante-fr-cmp-mirambeau-17g07-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-orignolles-17g07": {
+        "name": "Fiche « CMP Orignolles », Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Orignolles (17G07)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/orignolles/cmp-orignolles-ch-de-jonzac/cmp-centre-medico-psychologique-orignolles",
+        "archive_pending": True,
+        "sha256": "5d4fb41540775ace2a2d9f28fb18bdce0b0ae1b815ff440a9936103ba20958ce",
+        "file": "sante-fr-cmp-orignolles-17g07-2026.html",
+        "keep_finess": True,
+    },
+    "ch-haut-anjou-flyer-cmp": {
+        "name": "CH du Haut Anjou",
+        "title": "Dépliant CMP et UMP",
+        "edition": "avril 2024",
+        "url": "https://www.ch-hautanjou.fr/wp-content/uploads/2022/11/flyer-cmp_ump.pdf",
+        "archive_pending": True,
+        "sha256": "2a1eb1e7c27a6bfec0c89bd6d99c2730c74f74d4cad86221d028ea1d57914778",
+        "file": "ch-haut-anjou-flyer-cmp-2024.pdf",
+        "keep_finess": True,
+    },
     # Charente-Maritime, GH Saintes / Saint-Jean-d'Angély: its adult sector 4 brochure
     # (Saint-Jean-d'Angély, 17G04), the CMP page of its sector 5 (Saintes, 17G05) and its child
     # psychiatry page (17I03). The secteur 4 web page has no capture, hence the brochure.
@@ -6972,6 +7024,76 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "institut-camille-miret-psychiatrie-enfant-2026.html",
         "keep_finess": True,
     },
+    "sante-fr-cmp-enfants-pamiers-09i01": {
+        "name": "Fiche « CMP enfants Pamiers », Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants de Pamiers (09I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/pamiers/ch-ariege-couserans-psychiatrie-adulte-cmp-pamiers/cmp-enfants-pamiers-09i01",
+        "archive_pending": True,
+        "sha256": "2dafadebc66e467ee5387c7d1789acdc05bc7f7bb25970a2d9cd731876fbd70b",
+        "file": "sante-fr-cmp-enfants-pamiers-09i01-2026.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-enfants-lavelanet-09i01": {
+        "name": "Fiche « CMP enfants Lavelanet », Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants de Lavelanet (09I01)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lavelanet/ch-ariege-couserans-psychiatrie-cmp-lavelanet/cmp-enfants-lavenalet-09i01",
+        "archive_pending": True,
+        "sha256": "68705f7ebbfa4fc4349f23eae5080fdf6d1e83ae405a97cb5af004ff46951e27",
+        "file": "sante-fr-cmp-enfants-lavelanet-09i01-2026.html",
+        "keep_finess": True,
+    },
+    "icm-cmp-adultes-cahors": {
+        "name": "Institut Camille Miret",
+        "title": "CMP adultes de Cahors",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.institut-camille-miret.fr/unite/cmp-adultes-cahors/",
+        "archive_pending": True,
+        "sha256": "887fce38069047b82d7acd91188e1cade5b6a0d3ce684711a7ed3f1a9c4a9af3",
+        "file": "icm-cmp-adultes-cahors-2026.html",
+        "keep_finess": True,
+    },
+    "icm-cmp-adultes-gourdon": {
+        "name": "Institut Camille Miret",
+        "title": "CMP adultes de Gourdon",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.institut-camille-miret.fr/unite/centre-medico-psychologique-cmp-adultes-de-gourdon/",
+        "archive_pending": True,
+        "sha256": "1db4bd9b21369040d28493e55dd94436a88a56916652a8a1820eddd4ef52342a",
+        "file": "icm-cmp-adultes-gourdon-2026.html",
+        "keep_finess": True,
+    },
+    "icm-cmp-adultes-prayssac": {
+        "name": "Institut Camille Miret",
+        "title": "CMP adultes de Prayssac",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.institut-camille-miret.fr/unite/cmp-adultes-prayssac/",
+        "archive_pending": True,
+        "sha256": "4210b56781ad6d56ff9b69b635173c035420c9d797fa64aea9629db5a86979b4",
+        "file": "icm-cmp-adultes-prayssac-2026.html",
+        "keep_finess": True,
+    },
+    "ch-bastia-cmp-fango": {
+        "name": "CH de Bastia",
+        "title": "Centre médico-psychologique du Fango",
+        "edition": "octobre 2021",
+        "url": "https://www.ch-bastia.fr/2021/10/25/centre-medico-psychologique-du-fango/",
+        "archive_pending": True,
+        "sha256": "36fd96316f8eba2543235fc445405ec18b3d9785770476810e6c2355c068fe06",
+        "file": "ch-bastia-cmp-fango-2021.html",
+        "keep_finess": True,
+    },
+    "sante-fr-cmp-commentry-03i03": {
+        "name": "Fiche « CMP Commentry », Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP enfants et adolescents de Commentry (03I03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-medico-psychologique-cmp/commentry/cmp-enfants-et-adolescents-commentry/cmp-commentry-03i03",
+        "archive_pending": True,
+        "sha256": "b6859c73cf9ffff4cc2464f69dcee366e5a16e4dbd330c4a468b80a626151afb",
+        "file": "sante-fr-cmp-commentry-03i03-2026.html",
+        "keep_finess": True,
+    },
     "ght09-cmp-enfants-saint-girons": {
         "name": "GHT de l'Ariège",
         "title": "CMP enfants Saint-Girons, CATTP Lorry (CHAC)",
@@ -8935,31 +9057,6 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "fc3ba06ea564a8ed198de651301acd7e661e3cd2a81303d2baeb859a3bb34c67",
         "file": "fhf-ch-st-nazaire-cmp-enfants-saint-nazaire-2026.html",
-        "keep_finess": True,
-    },
-    # Annuaire des établissements of the Fédération hospitalière de France (fiches updated
-    # July 2026), CH Valvert structures, archived by Save Page Now. ANAP sector of each
-    # structure's commune. FINESS units kept (keep_finess).
-    "fhf-ch-valvert-cmp-aubagne": {
-        "name": "Fiche « CMP adultes d'Aubagne » de l'annuaire des établissements de la FHF, décembre 2026",
-        "title": "Annuaire FHF, CMP adultes d'Aubagne",
-        "edition": "décembre 2026",
-        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure283-establishment7407",
-        "archive": "https://web.archive.org/web/20261221121400id_/https://etablissements.fhf.fr/annuaire/establishment/structure283-establishment7407",
-        "pinned": "archive",
-        "sha256": "343e7924f924802c27f7791e783149fc651f34eb2afbdfdcfef6c7529ea4eb58",
-        "file": "fhf-ch-valvert-cmp-aubagne-2026.html",
-        "keep_finess": True,
-    },
-    "fhf-ch-valvert-cmp-enfants-la-ciotat": {
-        "name": "Fiche « CMP enfants de La Ciotat » de l'annuaire des établissements de la FHF, décembre 2026",
-        "title": "Annuaire FHF, CMP enfants de La Ciotat",
-        "edition": "décembre 2026",
-        "url": "https://etablissements.fhf.fr/annuaire/establishment/structure283-establishment7410",
-        "archive": "https://web.archive.org/web/20261221121425id_/https://etablissements.fhf.fr/annuaire/establishment/structure283-establishment7410",
-        "pinned": "archive",
-        "sha256": "7561927d24df3d2d53ceaa76e71876b533961a6baebe579e91db1dbc6095b378",
-        "file": "fhf-ch-valvert-cmp-enfants-la-ciotat-2026.html",
         "keep_finess": True,
     },
     # Annuaire des établissements of the Fédération hospitalière de France (fiches updated
@@ -14060,6 +14157,7 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "e3d598b2238ffded5f2d01d1c0ab19a0c00242197780b0a4de205153ad9731cc",
         "file": "valvert-cmp-secteur-9-g09.html",
+        "keep_finess": True,
     },
     "valvert-cmp-secteur-10-g10": {
         "name": "« Secteur 10 - Centre Hospitalier Valvert », CH Valvert, page non datée consultée en décembre 2026",
@@ -14090,6 +14188,7 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "382dd38cdecb764fdda007e3cfa4d214f660a25cfba690f9115eebcecf657e3e",
         "file": "valvert-cmp-secteur-4-i04.html",
+        "keep_finess": True,
     },
     "lenval-cmp-est-menton-i05": {
         "name": "« Consultations Nice Est > Menton | Pédopsychiatrie Lenval », Fondation Lenval, page non datée consultée en décembre 2026",

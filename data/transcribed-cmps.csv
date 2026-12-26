@@ -1382,8 +1382,6 @@ fhf-ch-st-nazaire-cattp-secteur-3,0,44G15,CATTP adultes Secteur 3 Estuaire Côte
 fhf-ch-st-nazaire-cmp-enfants-pays-blanc,0,44I04,CMP enfants du Pays Blanc,"41 avenue de la Brière - 1er étage 44350 Guérande",02 40 24 82 63,"Secteur ANAP de la commune, la fiche ne donne pas de code."
 fhf-ch-st-nazaire-cmp-enfants-pays-de-retz,0,44I04,CMP enfants du Pays de Retz,"4 rue Marin-Marie 44210 Pornic",02 40 00 10 49,"Secteur ANAP de la commune, la fiche ne donne pas de code."
 fhf-ch-st-nazaire-cmp-enfants-saint-nazaire,0,44I04,CMP enfants de Saint-Nazaire,"57 rue Michel Ange 44606 Saint-Nazaire",02 40 90 75 10,"Secteur ANAP de la commune, la fiche ne donne pas de code."
-fhf-ch-valvert-cmp-aubagne,0,13G09,CMP adultes d'Aubagne,"4 chemin Manouchian 13400 AUBAGNE",04 13 94 43 70,"Secteur ANAP de la commune, la fiche ne donne pas de code."
-fhf-ch-valvert-cmp-enfants-la-ciotat,0,13I04,CMP enfants de La Ciotat,"Avenue Kennedy 13600 LA CIOTAT",04 42 08 13 31,"Secteur ANAP de la commune, la fiche ne donne pas de code."
 fhf-ch-martigues-cmp-marignane,0,13G23,CMP de Marignane,"rue du Stade 13700 Marignane",04 42 77 84 01,"Secteur ANAP de la commune. La fiche ne donne pas de code et ne dit pas si le CMP reçoit les adultes, les enfants ou les deux : placé dans le secteur adultes de la commune et dans 13I10, comme FINESS."
 fhf-ch-martigues-cmp-martigues-ziem,0,13G24,CMP Ziem de Martigues,"Avenue Felix Ziem - Quartier de Jonquieres Traverse Charles Marville 13500 Martigues",04 42 13 03 50,"Secteur ANAP de la commune. La fiche ne donne pas de code et ne dit pas si le CMP reçoit les adultes, les enfants ou les deux : placé dans le secteur adultes de la commune et dans 13I10, comme FINESS."
 fhf-ch-martigues-cmp-istres,0,13G25,CMP Les Heures Claires d'Istres,"Quartier Les Heures Claires BP 70 13800 Istres",04 42 43 20 29,"Secteur ANAP de la commune. La fiche ne donne pas de code et ne dit pas si le CMP reçoit les adultes, les enfants ou les deux : placé dans le secteur adultes de la commune et dans 13I10, comme FINESS."
@@ -1867,3 +1865,22 @@ ghu-cespa-club-18-75g23,0,75G23,CeSPA (soins post-aigus) et CATTG Club 18,"18 ru
 ghu-hdj-frida-kahlo-75g27,0,75G27,Hôpital de jour Frida Kahlo (intersectoriel G27-G28),"9 rue du Télégraphe, 75020 Paris",01 80 52 91 50,
 ghu-hdj-frida-kahlo-75g27,0,75G28,Hôpital de jour Frida Kahlo (intersectoriel G27-G28),"9 rue du Télégraphe, 75020 Paris",01 80 52 91 50,
 ghu-hdj-olivier-75i11,0,75I11,Hôpital de jour l'Olivier,"10 rue Riquet, 75019 Paris",01 80 52 70 64,
+ch-jonzac-umpa-royan,0,17I02,UMPA Royan,"66, avenue Daniel Hedde 17200 ROYAN",05 46 39 61 70 / 05 46 39 61 71,Pédopsychiatrie du CH Jonzac (17I02).
+ch-jonzac-umpa-jonzac,0,17I02,UMPA Jonzac,"11, avenue des poilus 17500 JONZAC",05 46 48 75 08 / 05 46 48 77 16,Pédopsychiatrie du CH Jonzac (17I02). Même adresse que l'UMPE.
+sante-fr-cmp-mirambeau-17g07,0,17G07,CMP Mirambeau,"2 Rue des Récollets, 17150 Mirambeau",05 46 04 04 50,CH Jonzac ; 17G07 d'après la commune (carte ANAP). La fiche n'indique pas l'âge des patients.
+sante-fr-cmp-orignolles-17g07,0,17G07,CMP Orignolles,"R de l’eglise - presbytere, 17210 Orignolles",05 46 04 04 50,CMP adultes (18 à 65 ans) du CH Jonzac ; 17G07 d'après la commune (carte ANAP).
+cpts-viveval-parcours-sante-mentale,0,24G06,CMP adultes de Lalinde,24150 Lalinde,05 53 27 42 46,CH Vauclaire ; 24G06 d'après la commune (carte ANAP). La liste adultes de la page ne donne pas d'adresse.
+ch-haut-anjou-flyer-cmp,1,53G04,CMP adultes de Craon,Pôle de Santé de Craon,02 43 70 73 10,Sur rendez-vous ; secteur adulte unique du CH du Haut Anjou.
+ch-haut-anjou-flyer-cmp,1,53G04,CMP adultes de Grez-en-Bouère,Grez-en-Bouère,02 43 70 73 10,Sur rendez-vous ; secteur adulte unique du CH du Haut Anjou.
+sante-fr-cmp-enfants-pamiers-09i01,0,09I01,CMP enfants de Pamiers,"4 Chemin de Cailloup, 09100 Pamiers",05 61 96 28 60,Code 09I01 dans l'URL et le titre de la fiche.
+sante-fr-cmp-enfants-lavelanet-09i01,0,09I01,CMP enfants de Lavelanet,"14 r des hirondelles, 09300 Lavelanet",05 61 65 21 00,Code 09I01 dans l'URL et le titre de la fiche.
+valvert-cmp-secteur-4-i04,0,13I04,CMP enfants et adolescents La Ciotat,74 Avenue du Président Kennedy - 13600 La Ciotat,04 42 08 05 82,Secteur 4 = 13I04 (CH Valvert).
+valvert-cmp-secteur-4-i04,0,13I04,CMP-CATTG La Tour Maline et Antenne Destrousse,4 Avenue Manouchian - 13400 Aubagne,04 13 94 68 70,Secteur 4 = 13I04 (CH Valvert).
+valvert-cmp-secteur-4-i04,0,13I04,Hôpital de jour Les Colibris,Allée Robert Govi - 13400 Aubagne,04 42 18 90 51,Secteur 4 = 13I04 (CH Valvert).
+valvert-cmp-secteur-9-g09,0,13G09,CMP-CATTG Aubagne,4 chemin Manouchian - 13400 AUBAGNE,04 13 94 43 70,Page « secteur 13G09 ».
+valvert-cmp-secteur-9-g09,0,13G09,Hôpital de jour Aubignane,"6, rue Roger Salengro - 13400 AUBAGNE",04 42 03 64 64,Page « secteur 13G09 ».
+icm-cmp-adultes-cahors,0,46G01,CMP adultes de Cahors,173 rue Montaudié – 46000 Cahors,05 65 20 82 50,"Code non écrit : commune en 46G01 (ANAP), CMP adultes du CH J-P Falret."
+icm-cmp-adultes-gourdon,0,46G01,CMP adultes de Gourdon,11 Rue Barairon – 46300 Gourdon,05 65 41 00 07,"Code non écrit : commune en 46G01 (ANAP), CMP adultes du CH J-P Falret."
+icm-cmp-adultes-prayssac,0,46G01,CMP adultes de Prayssac,2 bis rue Toulouse Lautrec – 46220 Prayssac,05 65 36 45 87,"Code non écrit : commune en 46G01 (ANAP), CMP adultes du CH J-P Falret."
+ch-bastia-cmp-fango,0,2BI01,CMP Adolescents du Fango (ex Ondina),"15 Avenue Jean Zuccarelli, 20200 BASTIA",04 95 59 14 30,Actualité du 25 octobre 2021 ; 2BI01 seul intersecteur du CH de Bastia.
+sante-fr-cmp-commentry-03i03,0,03I03,CMP enfants et adolescents de Commentry,"5 Place Martenot, 03600 Commentry",04 70 02 17 60 / 04 70 02 30 30,Code 03I03 dans l'URL et le titre ; l'ANAP met Commentry en 03I02.
