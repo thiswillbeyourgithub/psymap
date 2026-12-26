@@ -504,6 +504,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-jury-pole3": commune_checks.py (CH de Jury child Pôle 3 page, Wayback December 2023: the 14 named communes, besides cantons and Metz districts, at hospital level 57I01+57I02; data/commune-checks.csv).
 - "cesame-livret-accueil-adulte-2026": commune_checks.py (CESAME adult welcome booklet 2026, p. 8 sector map with a text layer, map dated February 2024: 123 communes at hospital level 49G01 to 49G07; data/commune-checks.csv).
 - "ch-arles-secteur-26", "ch-antibes-psychiatrie-adulte": commune_checks.py (CH d'Arles page of adult sector 26, updated July 2021, Wayback copy since the page is gone: 13G26; CH d'Antibes adult psychiatry page, undated, lists sectors 4 and 5: 06G04, 06G05; data/commune-checks.csv).
+- "epsmr-ra2023", "chu-reunion-corail": commune_checks.py (EPSM Réunion 2023 activity report: the communes of its three pôles, each the adult and child sectors with the same PRS list (99G01/99I01, 99G03/99I05, 99G02/99I02); CHU Réunion Corail unit page: « des Avirons à Saint Philippe », hospital level; also the CHU Sud CMP pages listed above; data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12647,6 +12648,24 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "6825cdbaf385c46c729634b5106933e078177cb5c6abeffb1a7fb2a307a23fce",
         "file": "ch-antibes-psychiatrie-adulte-2026.html",
+    },
+    "epsmr-ra2023": {
+        "name": "EPSM de La Réunion",
+        "title": "EPSM de La Réunion, rapport d'activité 2023",
+        "edition": "mars 2025",
+        "url": "https://epsmr.org/media/uploads/2025/03/17/rapport_dactivite_epsmr_vf_bd_hxbdp1m.pdf",
+        "archive_pending": True,
+        "sha256": "fb68bd1f26979643c75ad62f3a741769251389b2956e06a4e3415be74d5b4624",
+        "file": "epsmr-ra2023-2025.pdf",
+    },
+    "chu-reunion-corail": {
+        "name": "CHU de La Réunion",
+        "title": "CHU de La Réunion, psychiatrie adultes, unité Corail",
+        "edition": "avril 2024",
+        "url": "https://www.chu-reunion.fr/service/psychiatrie-adultes-unite-corail/",
+        "archive_pending": True,
+        "sha256": "f9d600d6c4d95dee95fc1a7dbb4c37311289a560c9e65ae1272dc23617a41867",
+        "file": "chu-reunion-corail-2024.html",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of

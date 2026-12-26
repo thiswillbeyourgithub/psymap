@@ -62,6 +62,7 @@ from loguru import logger
 from anap_parser import RENUMBERED, current_insee
 from communes import normalize_name
 from departments import sector_dept
+from dom_tables import TABLES as DOM_TABLES
 from issues import base_codes, make_issue, mismatch_text, quoted
 from llm_pages import HOSPITAL_CHECK, KIND_LABELS, is_sector_check, source_name
 from paths import COMMUNE_CHECKS_FILE, commune_tool_file
@@ -2589,7 +2590,8 @@ def renumber_issues(
 def reference(entry: dict) -> str | None:
     """
     Key in "guides" of the source a commune entry is checked against: the
-    ANAP map, or the Psycom guide of its department (parts without "g").
+    ANAP map, the Psycom guide of its department (parts without "g"), or
+    the document of an overseas department (dom_tables.py).
 
     Examples
     --------
@@ -2599,6 +2601,8 @@ def reference(entry: dict) -> str | None:
     '78'
     >>> reference({"d": "02", "parts": [{"a": "02G01", "g": "hdf-arrete"}]}) is None
     True
+    >>> reference({"d": "974", "g": "ars-reunion-prs", "parts": [{"a": "99G04"}]})
+    'ars-reunion-prs'
 
     Parameters
     ----------
@@ -2608,11 +2612,12 @@ def reference(entry: dict) -> str | None:
     Returns
     -------
     str | None
-        "anap", the department, or None when a part cites another source
+        "anap", the department, the overseas document, or None when a part cites another source
         (or the entry has no part): the commune is not checked.
     """
     refs = {p.get("g") or entry.get("g") or entry["d"] for p in entry["parts"]}
-    return next(iter(refs)) if len(refs) == 1 and refs <= {"anap", entry["d"]} else None
+    own = {"anap", entry["d"], *(t.key for t in DOM_TABLES if t.dept == entry["d"])}
+    return next(iter(refs)) if len(refs) == 1 and refs <= own else None
 
 
 def cross_check(
