@@ -7,3 +7,5 @@ data/psycom-guides-sante-mentale/
 deploy.sh
 # Local settings (umami analytics, see env.example): never committed.
 .env
+# Drafts of the CRPA document requests to the ARS (personal, sent by hand).
+CADA/
