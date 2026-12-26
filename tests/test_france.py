@@ -299,17 +299,22 @@ def test_hdf_arrete_cross_check(france: dict) -> None:
     renumbered (anap_parser.RENUMBERED), and the renumbering is one issue
     citing the arrêté, the annuaire and the map."""
     by_insee = {c["insee"]: c for c in france["communes"]}
-    assert by_insee["80021"]["chk"] == [["a", "hdf-arrete", by_insee["80021"]["chk"][0][2]], ["c", "hdf-arrete", by_insee["80021"]["chk"][1][2]]]
-    assert [k for k, *_ in by_insee["59122"]["chk"]] == ["c"]
+
+    def hdf(insee: str) -> list[str]:
+        # Kinds the arrêté confirms; F2RSM checks the same communes too.
+        return [k for k, src, *_ in by_insee[insee].get("chk", []) if src == "hdf-arrete"]
+
+    assert hdf("80021") == ["a", "c"]
+    assert hdf("59122") == ["c"]
     checks = [i for i in france["issues"] if i["src"][0][0] == "hdf-arrete"]
     assert not [i for i in checks if "59122" in i["insee"]]
-    assert [k for k, *_ in by_insee["62108"]["chk"]] == ["a", "c"]
+    assert hdf("62108") == ["a", "c"]
     (berck,) = [i for i in checks if "62108" in i["insee"]]
     assert berck["kind"] == "mismatch" and berck["codes"] == ["62I02", "62I08"] and len(berck["insee"]) > 250
     assert [k for k, *_ in berck["src"]] == ["hdf-arrete", "f2rsm-cmp", "anap"]
     # Nearly all of the Somme is confirmed for both kinds.
     somme = [c for c in france["communes"] if c["d"] == "80"]
-    assert sum(len(c.get("chk", [])) == 2 for c in somme) > 0.95 * len(somme)
+    assert sum(len(hdf(c["insee"])) == 2 for c in somme) > 0.95 * len(somme)
 
 
 def test_transcribed_page_keeps_all_cmps(france: dict) -> None:
