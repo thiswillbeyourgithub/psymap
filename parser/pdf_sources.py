@@ -476,6 +476,7 @@ being reviewed. Each one is parsed by its own module:
 - "lorquin-presentation-structures": commune_checks.py (Moselle, data/commune-checks.csv).
 - "dac34-fiches-sdre-2025": commune_checks.py (Hérault, data/commune-checks.csv, hospital level).
 - "ars-normandie-zones-2019": commune_checks.py (Calvados, Manche, Orne, data/commune-checks.csv, hospital level, scanned).
+- "epsm-caen-sectorisation-2019", "epsm-caen-vire-evrecy-2019", "epsm-caen-cmp-falaise-2021": commune_checks.py (Calvados adult sectors after the April 2019 redrawing: EPSM Caen commune table, 522 communes, Caen and Ifs split by street, Cesny-les-Sources split, Périers-en-Auge left out because the table merges it into Mézidon Vallée d'Auge; Vire-Évrecy and Falaise leaflets agree with it; data/commune-checks.csv).
 - "ars-bretagne-etablissements-2026": commune_checks.py (Côtes-d'Armor, Finistère, Ille-et-Vilaine, Morbihan, data/commune-checks.csv, hospital level, spreadsheet).
 - "chu-nantes-psychiatrie-secteur-2", "epsylan-cmp-*", "fsjd-cmp-saint-brieuc-2026", "fsjd-cmpea-*", "ch-pierrefeu-cmp-cuers-adultes-2021", "epsm71-cmp-le-creusot-2024", "ch-claudel-cmp-angouleme-2025", "mazurelle-clepsydre-2026": commune_checks.py (Loire-Atlantique, Côtes-d'Armor, Var, Seine-Maritime, Saône-et-Loire, Charente, Vendée, data/commune-checks.csv, hospital level).
 - "cpa01-secteur-*": commune_checks.py (Ain, data/commune-checks.csv).
@@ -1666,6 +1667,36 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "scanned": True,
         "sha256": "8275fd9b581c11677e691ea3566444568359a2ec0b13ba028c1f29b718b117df",
         "file": "ars-normandie-zones-2019.pdf",
+    },
+    "epsm-caen-sectorisation-2019": {
+        "name": "« Sectorisation de la psychiatrie adulte sur le département du Calvados » (nouveaux secteurs au 24/04/2019), EPSM Caen, mars 2019",
+        "title": "EPSM Caen, sectorisation adulte du Calvados (avril 2019)",
+        "edition": "mars 2019",
+        "url": "https://www.epsm-caen.fr/Ressources/2019-03-20%20Nouvelle%20sectorisation%20finalis%E9e%20des%20communes%20du%20calvados.pdf",
+        "archive": "https://web.archive.org/web/20240914135654id_/http://www.epsm-caen.fr/Ressources/2019-03-20%20Nouvelle%20sectorisation%20finalis%E9e%20des%20communes%20du%20calvados.pdf",
+        "pinned": "archive",
+        "sha256": "5a4ed982ee66ade7ce6eb6a453b64bf822ad16163318f0bd3105c35e234d5cc2",
+        "file": "epsm-caen-sectorisation-2019.pdf",
+    },
+    "epsm-caen-vire-evrecy-2019": {
+        "name": "« Pôle Vire Évrecy », fiche de présentation, EPSM Caen, décembre 2019",
+        "title": "EPSM Caen, pôle Vire Évrecy (secteur 14G04)",
+        "edition": "décembre 2019",
+        "url": "https://www.epsm-caen.fr/Ressources/2020-02%20%20fiche%20pr%C3%A9sentation%20pole%20Vire%20Evrecy.pdf",
+        "archive": "https://web.archive.org/web/20250723140029id_/http://www.epsm-caen.fr/Ressources/2020-02%20%20fiche%20pr%C3%A9sentation%20pole%20Vire%20Evrecy.pdf",
+        "pinned": "archive",
+        "sha256": "28a413c57635c912eef1244b319c20663241fc6ceb3cc57cd17578b8492989ab",
+        "file": "epsm-caen-vire-evrecy-2019.pdf",
+    },
+    "epsm-caen-cmp-falaise-2021": {
+        "name": "« CMP de Falaise », plaquette du pôle Caen Sud, EPSM Caen, mai 2021",
+        "title": "EPSM Caen, CMP de Falaise (secteur 14G03)",
+        "edition": "mai 2021",
+        "url": "https://www.epsm-caen.fr/Ressources/2021-05%20-%20plaquette%20CMP%20de%20Falaise.pdf",
+        "archive": "https://web.archive.org/web/20230130013707id_/http://www.epsm-caen.fr/Ressources/2021-05%20-%20plaquette%20CMP%20de%20Falaise.pdf",
+        "pinned": "archive",
+        "sha256": "409dc11536908f781bd0726c63f3edb0d152e63704e353177d7698c981fc2523",
+        "file": "epsm-caen-cmp-falaise-2021.pdf",
     },
     "ars-bretagne-etablissements-2026": {
         "name": "« Liste des communes et établissements habilités à recevoir des personnes hospitalisées sans leur consentement », ARS Bretagne, août 2026",
