@@ -506,6 +506,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-arles-secteur-26", "ch-antibes-psychiatrie-adulte": commune_checks.py (CH d'Arles page of adult sector 26, updated July 2021, Wayback copy since the page is gone: 13G26; CH d'Antibes adult psychiatry page, undated, lists sectors 4 and 5: 06G04, 06G05; data/commune-checks.csv).
 - "epsmr-ra2023", "chu-reunion-corail": commune_checks.py (EPSM Réunion 2023 activity report: the communes of its three pôles, each the adult and child sectors with the same PRS list (99G01/99I01, 99G03/99I05, 99G02/99I02); CHU Réunion Corail unit page: « des Avirons à Saint Philippe », hospital level; also the CHU Sud CMP pages listed above; data/commune-checks.csv).
 - "ars-paca-dracenie-2022", "ars-occitanie-home-2025", "cglpl-annecy-2018": commune_checks.py (ARS PACA decision 2022DECPSYSECT07-010 of 13 October 2022, RAA R93-2022-190, scanned: CH de la Dracénie 83G12+83G13; ARS Occitanie arrêté 2025-4449 (HOME experiment), RAA R76-2025-221 p76: a sector code per commune around Toulouse; CGLPL visit of CH Annecy Genevois, May 2018: 74G01 to 74G03; data/commune-checks.csv).
+- "esmpi-pedopsychiatrie", "ch-antibes-cmp-antibes-enfant", "ch-antibes-cmp-vence-enfant": commune_checks.py (ESMPI child psychiatry page, updated October 2026: CMP towns labelled 38i06 or 38i07; CH d'Antibes child CMP pages (also Vallauris and Valbonne, listed above), undated, the CATTP page saying they serve « toutes les communes du secteur 06I02 »; data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12698,6 +12699,34 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "f9d600d6c4d95dee95fc1a7dbb4c37311289a560c9e65ae1272dc23617a41867",
         "file": "chu-reunion-corail-2024.html",
+    },
+    "esmpi-pedopsychiatrie": {
+        "name": "ESMPI",
+        "title": "ESMPI (Fondation Boissel), périnatalité, enfants et adolescents",
+        "edition": "octobre 2026",
+        "url": "https://esm.fondation-boissel.fr/perinatalite-enfants-adolescents/",
+        "archive_pending": True,
+        "sha256": "6395a9b2e79520ba1aeaa215db2771625265d2e1bb665d1ccbcd9986d80da0f3",
+        "file": "esmpi-pedopsychiatrie-2026.html",
+    },
+    "ch-antibes-cmp-antibes-enfant": {
+        "name": "CH d'Antibes",
+        "title": "CH d'Antibes, CMP Antibes enfant",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-antibes.fr/fr/cmp-antibes-enfant/5/7/40",
+        "archive": "https://web.archive.org/web/20260510235127id_/https://www.ch-antibes.fr/fr/cmp-antibes-enfant/5/7/40",
+        "pinned": "archive",
+        "sha256": "a70d04233f8a4cdea5b60629007655e880b59162d01bf7fa13ab9ce7ad4fa2e9",
+        "file": "ch-antibes-cmp-antibes-enfant-2026.html",
+    },
+    "ch-antibes-cmp-vence-enfant": {
+        "name": "CH d'Antibes",
+        "title": "CH d'Antibes, CMP Vence enfant",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-antibes.fr/fr/cmp-vence-enfant/5/7/42",
+        "archive_pending": True,
+        "sha256": "d56fc7aa1ced5f84e4bcb5696d1a8fbcef736c89dfcb6d978c197b5fe10d7118",
+        "file": "ch-antibes-cmp-vence-enfant-2026.html",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
