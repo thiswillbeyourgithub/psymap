@@ -513,6 +513,7 @@ being reviewed. Each one is parsed by its own module:
 - "cls-vallee-bruche-2021": commune_checks.py (CLS 2021-2026 of the Communauté de communes de la Vallée de la Bruche, signed 20 December 2021: p10 says the CcVB « relève du pôle de psychiatrie général 67G06 » of EPSAN and of CH d'Erstein for children; its 26 communes are printed only on the p9 map, so the source is marked scanned: they were read on the map and checked against the EPCI's members on geo.api.gouv.fr; data/commune-checks.csv).
 - "chsm-nice-pe-2024", "chsm-nice-pe-2018": commune_checks.py (projets d'établissement of the Hôpital Sainte-Marie de Nice: the 2024-2028 one, p16, gives the communes of « secteurs 11 et 12 », « secteur 13 » and « la partie du secteur 6 et le secteur 8 »; the 2018-2022 one, p46, gives its infra-territoires without sector numbers, a hospital-level row over its seven adult sectors).
 - "ghtpsy-poste-59g20-2025": commune_checks.py (job profile of the GHT de psychiatrie Nord-Pas-de-Calais, August 2025: « Le Secteur 59G20 regroupe les populations des communes de ... »; Lomme, an associated commune of Lille, is left out).
+- "vitrolles-plsp-2021": commune_checks.py (Plan local de santé publique 2021-2024 of the Ville de Vitrolles, p61: the CMP enfants-adolescents du Liourat of CH Montperrin takes the children « résidants à Vitrolles », a hospital-level row over Montperrin's child sectors).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12819,6 +12820,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "f1ff3732eeedfc30f6d81d0f72657bcb88c27d2514a2bed9d8626bb581374da0",
         "file": "ghtpsy-poste-59g20-2025.pdf",
     },
+    "vitrolles-plsp-2021": {
+        "name": "Ville de Vitrolles",
+        "title": "Plan local de santé publique 2021-2024",
+        "edition": "novembre 2021",
+        "url": "https://www.vitrolles13.fr/app/uploads/2024/11/Plan-Local-de-Sante-Publique-2021-2024-1.pdf",
+        "archive_pending": True,
+        "sha256": "da183d97eb2bf9fab3ca41a92f657ae75f72c1989f967e8cd5051ae4f7aad7b3",
+        "file": "vitrolles-plsp-2021.pdf",
+    },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
     # https://www.chu-st-etienne.fr/Offre_De_Soins/Psy_Plaine/Presentation) lists « St Priest-en-Jarez, Villars, Sorbier,
@@ -13925,7 +13935,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Centre Hospitalier des Pays de Morlaix, CMP de Carhaix (sous-secteur)",
         "edition": "septembre 2025",
         "url": "https://www.ch-morlaix.fr/sites/default/files/2025-09/Flyer%20CMP%20Carhaix%20V1.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261226004209id_/https://www.ch-morlaix.fr/sites/default/files/2025-09/Flyer%20CMP%20Carhaix%20V1.pdf",
+        "pinned": "archive",
         "sha256": "7ab9d30f5023025bc59cc4209481bfa50bbe3a9667165431f0f17e0e013ee566",
         "file": "ch-morlaix-cmp-carhaix-2025.pdf",
     },
