@@ -40,6 +40,8 @@ import json
 import re
 import sys
 import time
+import unicodedata
+from collections.abc import Callable
 from pathlib import Path
 from urllib.parse import urlencode
 
@@ -65,22 +67,39 @@ def page_cmps(page: str, prefixes: tuple[str, ...] | None = CMP_PREFIXES) -> lis
     """
     The CMPs a result page lists: the titles of its results (after
     "ajax_search", the map markers before it listing every structure)
-    starting with one of prefixes (all of them for None), spaces
-    normalized, without repeats.
+    starting with one of prefixes (all of them for None), spaces normalized,
+    composed to NFC (the Marne writes "Médico" of the CMPE d'Épernay with a
+    combining accent), without repeats.
 
     >>> page = ('<div data-title="CMP hors résultats"></div><div class="ajax_search">'
     ...         '<div data-title=" CMP/CATTG &quot;Préludes&quot;"></div><div data-title="HDJ"></div></div>')
     >>> page_cmps(page), page_cmps(page, None)
     (['CMP/CATTG "Préludes"'], ['CMP/CATTG "Préludes"', 'HDJ'])
+    >>> page_cmps('<div class="ajax_search"><div data-title="CMPE Me\\u0301dico"></div></div>') == ["CMPE Médico"]
+    True
     """
     start = page.find('class="ajax_search"')
     if start < 0:
         raise ValueError("no ajax_search in the page: it changed")
-    titles = [" ".join(html.unescape(t).split()) for t in re.findall(r'data-title="([^"]*)"', page[start:])]
+    titles = [unicodedata.normalize("NFC", " ".join(html.unescape(t).split())) for t in re.findall(r'data-title="([^"]*)"', page[start:])]
     return list(dict.fromkeys(t for t in titles if prefixes is None or t.startswith(prefixes)))
 
 
-def fetch_search(source: dict, search: str, publics: dict[str, dict[str, str]], skip: set[str], delay: float, prefixes: tuple[str, ...] | None = CMP_PREFIXES) -> None:
+def poste_name(name: str) -> str:
+    """
+    A commune name spelt as in the La Poste tables: upper case, without
+    accents, "oe" for "œ", spaces for hyphens and apostrophes, "ST" and "STE"
+    for "Saint" and "Sainte".
+
+    >>> poste_name("Sainte-Gemme"), poste_name("Cœur-de-la-Vallée"), poste_name("Saint-Martin-d’Ablois")
+    ('STE GEMME', 'COEUR DE LA VALLEE', 'ST MARTIN D ABLOIS')
+    """
+    name = re.sub(r"[-'’]", " ", name.replace("œ", "oe").replace("Œ", "Oe"))
+    name = " ".join(unicodedata.normalize("NFD", name).encode("ascii", "ignore").decode().upper().split())
+    return re.sub(r"\bSAINT(E?)\b", r"ST\1", name)
+
+
+def fetch_search(source: dict, search: str, publics: dict[str, dict[str, str]], skip: dict[str, set[str]], delay: float, prefixes: tuple[str, ...] | None = CMP_PREFIXES, spellings: dict[str, Callable[[dict], list[str]]] | None = None) -> None:
     """
     Ask an EPSM structure search (the Drupal search of the EPSM de l'Aube and
     of the EPSM de la Marne) the CMPs of every commune of the tool's
@@ -96,14 +115,19 @@ def fetch_search(source: dict, search: str, publics: dict[str, dict[str, str]], 
         URL of the search.
     publics : dict[str, dict[str, str]]
         Age ("a" or "c") -> its query parameters ("personne", "age"...).
-    skip : set[str]
-        INSEE codes not asked (the communes the search splits by street).
+    skip : dict[str, set[str]]
+        Age -> the INSEE codes not asked (the communes the search splits by
+        street).
     delay : float
         Seconds between two requests.
     prefixes : tuple[str, ...] | None
         The result titles kept as CMPs (page_cmps).
+    spellings : dict[str, Callable[[dict], list[str]]] | None
+        Age -> the names to type for a commune of data/geo-api-communes.json,
+        tried in turn until one answers, for a search that knows other
+        spellings (poste_name); its name alone for an age not given.
     """
-    communes = [(d, c) for d in source["depts"] for c in json.loads(COMMUNES_FILE.read_text())[d] if c["code"] not in skip]
+    communes = [(d, c) for d in source["depts"] for c in json.loads(COMMUNES_FILE.read_text())[d]]
     logger.info(f"{len(communes)} communes")
     rows = []
     for n, (dept, commune) in enumerate(communes, 1):
@@ -113,11 +137,17 @@ def fetch_search(source: dict, search: str, publics: dict[str, dict[str, str]], 
             # the label gives its INSEE code instead, as fetch_ars_communes.
             place = cp if cp.startswith(dept) else commune["code"]
             for age, params in publics.items():
-                time.sleep(delay)
-                query = urlencode({**params, "cp": cp, "ville": commune["nom"], "rue": ""})
-                cmps = page_cmps(get(f"{search}?{query}", timeout=60, tries=4).decode("utf-8"), prefixes)
-                if not cmps:
-                    logger.warning(f"{age} {commune['nom']} ({cp}): no CMP, skipped")
+                if commune["code"] in skip.get(age, ()):
+                    continue
+                villes = list(dict.fromkeys((spellings or {}).get(age, lambda c: [c["nom"]])(commune)))
+                for ville in villes:
+                    time.sleep(delay)
+                    query = urlencode({**params, "cp": cp, "ville": ville, "rue": ""})
+                    cmps = page_cmps(get(f"{search}?{query}", timeout=60, tries=4).decode("utf-8"), prefixes)
+                    if cmps:
+                        break
+                else:
+                    logger.warning(f"{age} {commune['nom']} ({cp}, asked as {' / '.join(villes)}): no CMP, skipped")
                     continue
                 rows.append({"id": commune["code"], "commune": f"{commune['nom']} ({place})", "age": age, "cmp": " / ".join(cmps)})
         if n % 50 == 0:
@@ -129,7 +159,7 @@ def fetch_search(source: dict, search: str, publics: dict[str, dict[str, str]], 
 @click.option("--delay", default=1.0, show_default=True, help="Seconds between two requests.")
 def main(delay: float) -> None:
     """Download the commune table of the EPSM de l'Aube search into data/communes-aube.csv."""
-    fetch_search(SOURCE, SEARCH, PUBLICS, {TROYES}, delay)
+    fetch_search(SOURCE, SEARCH, PUBLICS, {age: {TROYES} for age in PUBLICS}, delay)
 
 
 if __name__ == "__main__":

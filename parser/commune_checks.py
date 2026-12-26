@@ -1739,16 +1739,19 @@ COMMUNE_TOOLS: dict[str, dict] = {
         "url": "https://www.epsm-marne.fr/letablissement-public-sante-mentale-la-marne-vous-accompagne",
         "link": "https://www.epsm-marne.fr/letablissement-public-sante-mentale-la-marne-vous-accompagne",
         "at": "commune INSEE {} de la recherche",
-        "sha256": "f2c780238151b8115ef4ec87c7614f078c1ebc1cdd1e394896a70b52cb5542fb",
+        "sha256": "e51555368b50fa9334e409b76e7819b507fe22de5969b53449b830138c523ea6",
         "file": commune_tool_file("marne"),
         "depts": ["51"],
-        # The EPSM serves the whole department; Reims (split by street) is not
-        # in the table.
+        # The EPSM serves the whole department; Reims (split by street for the
+        # adults) is in the table for the children only.
         "partial": False,
         "renames": {},
         # Sector of each adult structure: its e-mail (g03, G04, G09, g10), its
         # service (Reims 5, Reims 6, Chalonnais ZCH) or the ANAP sectors of
-        # its communes.
+        # its communes. Of each child structure: the EPSM's child page
+        # « Lieux de consultation » (pdf_sources
+        # "epsm-marne-lieux-consultation-enfants"), and for the CHU de Reims
+        # its only child sector.
         "cmps": {
             "Centre Médico-Psychologique (CMP) Bayen": "51G01+51G02",
             "Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Foch": "51G03",
@@ -1760,6 +1763,12 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François": "51G08+51G09",
             "Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Sézanne": "51G09",
             "Centre Médico-Psychologique (CMP) Maupassant": "51G10",
+            "Centre Médico Psychologique pour Enfants et Adolescent(e)s (CMPE) - Epernay": "51I01",
+            "Centre Médico-Psychologique pour Enfants et Adolescent(e)s (CMPE) - Sézanne": "51I01",
+            "Centre Médico Psychologique pour Enfants (CMPE) - Châlons-en-Champagne": "51I02",
+            'Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) Adolescents "CAP’ADO" (Espace Dolto)': "51I02",
+            "Centre Médico Psychologique pour Enfants et Adolescent(e)s (CMPE) - Vitry-le-François": "51I02",
+            "Service de psychiatrie de l'enfant et de l'adolescent(e) Reims": "51I03",
         },
     },
     "chu-montpellier-mpea": {
