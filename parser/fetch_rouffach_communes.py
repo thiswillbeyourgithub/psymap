@@ -14,7 +14,8 @@ sectors of the Bas-Rhin and Haut-Rhin, of all their hospitals), e.g.::
     "ACHENHEIM":"EPSAN-BRUMATH-G-05"
 
 for the sector 67G05. The answer is a sector, not a CMP: the cmp column keeps
-the page of the sector. Colmar, Mulhouse and Strasbourg, split by street,
+the page of the sector. A Haut-Rhin sector page also names the child
+intersector of its communes: their row is written for both ages. Colmar, Mulhouse and Strasbourg, split by street,
 lead to a page of their own and are left out. The page prints no postcode:
 the fetcher adds the one of the commune (data/geo-api-communes.json), in the
 department of its sector, to tell the Bas-Rhin from the Haut-Rhin.
@@ -90,7 +91,9 @@ def main() -> None:
         if code is None:
             logger.warning(f"{name!r} ({page}): no commune {commune!r} in {dept}, add it to renames; skipped")
             continue
-        rows.append({"id": name, "commune": f"{name} {code}", "age": "a", "cmp": page})
+        # A page printing the child intersector too maps to a dict by age.
+        ages = list(SOURCE["cmps"][page]) if isinstance(SOURCE["cmps"].get(page), dict) else ["a"]
+        rows.extend({"id": name, "commune": f"{name} {code}", "age": age, "cmp": page} for age in ages)
     write_tool_table(SOURCE, rows)
 
 

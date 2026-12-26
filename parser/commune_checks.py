@@ -443,7 +443,7 @@ COMMUNE_TOOLS: dict[str, dict] = {
         # A script of the page redirects: the link opens the search.
         "link": "https://www.ch-rouffach.fr/offre-de-soins/sectorisation/",
         "at": "commune {} de la recherche",
-        "sha256": "459d4ad960832c25ad621a21c1c26bdae6233d4742534155458cf25f0d2d90d5",
+        "sha256": "8b003545a534ed237f27ae363c2e3640e329f3b40215202329b9e260a88f5a2f",
         "file": commune_tool_file("rouffach"),
         "depts": ["67", "68"],
         # The search gives the sectors of all the hospitals of Alsace; only
@@ -495,7 +495,9 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "ZOEBERSDORF": "Geiswiller-Zœbersdorf",
         },
         # The answer is the page of a sector, named after its hospital and number
-        # ("CH-ROUFFACH-N" is the sector 68G0N).
+        # ("CH-ROUFFACH-N" is the sector 68G0N). A Haut-Rhin page also prints the
+        # child intersector of its communes (« Si vous êtes un enfant ou un
+        # adolescent : Vous relevez de l'intersecteur I0x »), hence a dict by age.
         "cmps": {
             "CH-ERSTEIN-G-10": "67G10",
             "CH-ERSTEIN-G-11": "67G11",
@@ -507,16 +509,16 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "EPSAN-BRUMATH-G-05": "67G05",
             "EPSAN-BRUMATH-G-06": "67G06",
             "EPSAN-BRUMATH-G-07": "67G07",
-            "CH-ROUFFACH-1": "68G01",
-            "CH-ROUFFACH-2": "68G02",
-            "CH-ROUFFACH-3": "68G03",
-            "CH-ROUFFACH-4": "68G04",
-            "CH-ROUFFACH-5": "68G05",
-            "CH-ROUFFACH-8": "68G08",
-            "CH-ROUFFACH-9": "68G09",
-            "CH-MULHOUSE-6": "68G06",
-            "CH-MULHOUSE-7": "68G07",
-            "CM-ROGGENBERG-ALTKIRCH-10": "68G10",
+            "CH-ROUFFACH-1": {"a": "68G01", "c": "68I01"},
+            "CH-ROUFFACH-2": {"a": "68G02", "c": "68I01"},
+            "CH-ROUFFACH-3": {"a": "68G03", "c": "68I01"},
+            "CH-ROUFFACH-4": {"a": "68G04", "c": "68I02"},
+            "CH-ROUFFACH-5": {"a": "68G05", "c": "68I02"},
+            "CH-ROUFFACH-8": {"a": "68G08", "c": "68I02"},
+            "CH-ROUFFACH-9": {"a": "68G09", "c": "68I02"},
+            "CH-MULHOUSE-6": {"a": "68G06", "c": "68I03"},
+            "CH-MULHOUSE-7": {"a": "68G07", "c": "68I03"},
+            "CM-ROGGENBERG-ALTKIRCH-10": {"a": "68G10", "c": "68I03"},
         },
     },
     "erstein-communes": {
