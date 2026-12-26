@@ -514,6 +514,7 @@ being reviewed. Each one is parsed by its own module:
 - "chsm-nice-pe-2024", "chsm-nice-pe-2018": commune_checks.py (projets d'établissement of the Hôpital Sainte-Marie de Nice: the 2024-2028 one, p16, gives the communes of « secteurs 11 et 12 », « secteur 13 » and « la partie du secteur 6 et le secteur 8 »; the 2018-2022 one, p46, gives its infra-territoires without sector numbers, a hospital-level row over its seven adult sectors).
 - "ghtpsy-poste-59g20-2025": commune_checks.py (job profile of the GHT de psychiatrie Nord-Pas-de-Calais, August 2025: « Le Secteur 59G20 regroupe les populations des communes de ... »; Lomme, an associated commune of Lille, is left out).
 - "vitrolles-plsp-2021": commune_checks.py (Plan local de santé publique 2021-2024 of the Ville de Vitrolles, p61: the CMP enfants-adolescents du Liourat of CH Montperrin takes the children « résidants à Vitrolles », a hospital-level row over Montperrin's child sectors).
+- "ch-plaisir-carte-secteurs-2025", "ars92-annuaire-2026", "novo-emep-2026", "hpevm-rapport-activite-2023": commune_checks.py (CH de Plaisir adult sector map, September 2025, p1: the sector of each commune read from the colour under its label; ARS Île-de-France « Annuaire santé 92 », July 2026, p12 adults and p13 children with codes printed; Hôpital NOVO leaflet of the EMEP, April 2026, p1: « communes des secteurs G01, G02 et G12 », a hospital-level row; Hôpitaux de Saint-Maurice activity report 2023, p4: 94G01, 94G05 and the joint 94I03 and 94I04).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12828,6 +12829,42 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "da183d97eb2bf9fab3ca41a92f657ae75f72c1989f967e8cd5051ae4f7aad7b3",
         "file": "vitrolles-plsp-2021.pdf",
+    },
+    "ch-plaisir-carte-secteurs-2025": {
+        "name": "CH de Plaisir",
+        "title": "Carte des secteurs de psychiatrie adulte",
+        "edition": "septembre 2025",
+        "url": "https://ch-plaisir.fr/Ressources/FCK/Carte%20secteurs%20psychiatrique%20pour%20adulte%20-%20pdf.pdf",
+        "archive_pending": True,
+        "sha256": "1177ed02e1eceeeb260fa0d9a9c5cd2ab844ede02340d18a2aa5fbef327414a9",
+        "file": "ch-plaisir-carte-secteurs-2025.pdf",
+    },
+    "ars92-annuaire-2026": {
+        "name": "ARS Île-de-France, délégation des Hauts-de-Seine",
+        "title": "Annuaire santé 92",
+        "edition": "juillet 2026",
+        "url": "https://www.iledefrance.ars.sante.fr/system/files/2026-07/ANNUAIRE%20SANTE%2092%20MAJ%202026.pdf",
+        "archive_pending": True,
+        "sha256": "87821483089cac9310a6a6717bd3f2d0a0f125cc641df0335dcea5cfd31aa6a4",
+        "file": "ars92-annuaire-2026.pdf",
+    },
+    "novo-emep-2026": {
+        "name": "Hôpital NOVO",
+        "title": "Équipe mobile d'évaluation psychiatrique (EMEP), dépliant",
+        "edition": "avril 2026",
+        "url": "https://www.hopital-novo.fr/sites/default/files/media/2026-05/d10143-triptyque-emep-hd.pdf",
+        "archive_pending": True,
+        "sha256": "08553af7753b193221f5ff6f741a7d382c2fa0d7a4b1f7cbff7154f636e652c4",
+        "file": "novo-emep-2026.pdf",
+    },
+    "hpevm-rapport-activite-2023": {
+        "name": "Hôpitaux Paris Est Val de Marne",
+        "title": "Rapport d'activité 2023",
+        "edition": "rapport d'activité 2023",
+        "url": "https://hpevm.fr/Ressources/FCK/RA_2023_HSMCHM.pdf",
+        "archive_pending": True,
+        "sha256": "d665dc19be3dbeb93f9c3c7faddcbd70e5e8fd14e85568ae957346d5db3a2a76",
+        "file": "hpevm-rapport-activite-2023.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
