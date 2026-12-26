@@ -80,6 +80,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-rouffach-enfants": transcribed_cmps.py (Haut-Rhin, web page).
 - "chu-dijon-pedopsy", "chu-dijon-cmp-is-sur-tille": transcribed_cmps.py (Côte-d'Or, web pages).
 - "ptsm21-chrm-*": transcribed_cmps.py (Côte-d'Or, web pages of the PTSM21 directory).
+- "ptsm21-upsilon-p*": commune_checks.py (Côte-d'Or, communes of the CMP CATTP Upsilon, CH La Chartreuse unit for 11 to 18 year olds, the only child code it holds in the department being 21I02; wp-json pages of the PTSM21 directory, only the communes missing from the other child pages are listed).
 - "ch-nevers-psychiatrie": transcribed_cmps.py (Nièvre, web page).
 - "ch-esquirol-consultations-mineurs": same (Haute-Vienne, a web page).
 - "ght-coeurgrandest-cmp-enfant": same (Meuse, a web page).
@@ -12496,7 +12497,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CHS de Thuir, pôle enfants et adolescents",
         "edition": "juin 2024",
         "url": "https://www.ch-thuir.fr/poles/enfants-adolescents/",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261226131241id_/https://www.ch-thuir.fr/poles/enfants-adolescents/",
+        "pinned": "archive",
         "sha256": "fd45efd36e0d139a8a82c6c4cce162a52ed1654825dbfece53a7cc9763712e2d",
         "file": "ch-thuir-pea-2024.html",
     },
@@ -12505,7 +12507,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CGLPL, EPSM de la Sarthe 2024",
         "edition": "septembre 2024",
         "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-deuxieme-visite-de-letablissement-public-de-sante-mentale-de-la-sarthe-allonnes-sarthe.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261226131325id_/https://www.cglpl.fr/app/uploads/2024/10/rapport-de-deuxieme-visite-de-letablissement-public-de-sante-mentale-de-la-sarthe-allonnes-sarthe.pdf",
+        "pinned": "archive",
         "sha256": "078a20a85fcd3234c134df3e6f36d2cea0ba35dd44d55dafecba53c67405931e",
         "file": "cglpl-epsm-sarthe-2024.pdf",
     },
@@ -12514,8 +12517,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CH Henri Laborit, pédopsychiatrie",
         "edition": "octobre 2026",
         "url": "https://ch-laborit.fr/services-de-soins/pedopsychiatrie/",
-        "archive_pending": True,
-        "sha256": "7591cbae07e98a87f405039d1b5ffc443a01f4e1889e53db44569cde16379850",
+        "archive": "https://web.archive.org/web/20261226131414id_/https://ch-laborit.fr/services-de-soins/pedopsychiatrie/",
+        "pinned": "archive",
+        "sha256": "65ca83c9daa0c225a9a68366140bde32bf9c6eff724abcbbe438a944286d5595",
         "file": "ch-laborit-pedopsy-2026.html",
     },
     "cglpl-esquirol-2022": {
@@ -14601,10 +14605,12 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     # the sector pages already sourced (21G01 Beauregard, 21G03 CH Robert Morlevat,
     # 21G04 Quetigny, 21G06 Beaune Madeleine, 21G07 Seurre, Auxonne and Marco
     # Cavallo; 21I01 Is-sur-Tille, 21I02 CH La Chartreuse child units, 21I03 CH
-    # Robert Morlevat). Dijon (split by streets, 21G02 and 21G05), merged communes
-    # (Beaune Nord and Sud, Arcey, Crimolois...) and ambiguous names (Sainte
-    # Colombe, Rochefort) are not checked. Edition: the modified date of the CMP
-    # page.
+    # Robert Morlevat). Dijon (split by streets, 21G02 and 21G05) and merged
+    # communes whose former halves go to two CMPs (Neuilly-lès-Dijon and
+    # Crimolois) are not checked; Beaune Nord and Sud, both on the Beaune page,
+    # check Beaune, Sainte Colombe (listed beside Sainte Colombe sur Seine) is
+    # Sainte-Colombe-en-Auxois and Rochefort the only one of the department.
+    # Edition: the modified date of the CMP page.
     "ptsm21-quetigny-p1": {
         "name": "« CMP Quetigny, CH La Chartreuse », communes (page 1), Ma santé mentale en Côte-d’Or (PTSM 21), fiche mise à jour en décembre 2022",
         "title": "PTSM 21, CMP Quetigny, CH La Chartreuse (21G04), communes",
@@ -14804,6 +14810,42 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "16c6a851489d3252206b68b700219d373a177665d606aa529d595f6ece51635b",
         "file": "ptsm21-is-sur-tille-p2.json",
+    },
+    "ptsm21-upsilon-p1": {
+        "name": "« CMP CATTP Upsilon (11-18 ans), CH La Chartreuse », communes (page 1), Ma santé mentale en Côte-d’Or (PTSM 21), fiche mise à jour en décembre 2022",
+        "title": "PTSM 21, CMP CATTP Upsilon, CH La Chartreuse (21I02), communes",
+        "edition": "fiche mise à jour en décembre 2022",
+        "url": "https://www.ptsm21.fr/wp-json/wp/v2/commune?post=5689&per_page=100&page=1",
+        "archive_pending": True,
+        "sha256": "b749d8dbd110a689cd71d2aa75cd0ba76922b0624a709f022ef58f18712e22d7",
+        "file": "ptsm21-upsilon-p1.json",
+    },
+    "ptsm21-upsilon-p2": {
+        "name": "« CMP CATTP Upsilon (11-18 ans), CH La Chartreuse », communes (page 2), Ma santé mentale en Côte-d’Or (PTSM 21), fiche mise à jour en décembre 2022",
+        "title": "PTSM 21, CMP CATTP Upsilon, CH La Chartreuse (21I02), communes",
+        "edition": "fiche mise à jour en décembre 2022",
+        "url": "https://www.ptsm21.fr/wp-json/wp/v2/commune?post=5689&per_page=100&page=2",
+        "archive_pending": True,
+        "sha256": "d6f42abd28ad4302df990d9a4975a57f01624b401bcaccbf28bec17636c3cfc7",
+        "file": "ptsm21-upsilon-p2.json",
+    },
+    "ptsm21-upsilon-p3": {
+        "name": "« CMP CATTP Upsilon (11-18 ans), CH La Chartreuse », communes (page 3), Ma santé mentale en Côte-d’Or (PTSM 21), fiche mise à jour en décembre 2022",
+        "title": "PTSM 21, CMP CATTP Upsilon, CH La Chartreuse (21I02), communes",
+        "edition": "fiche mise à jour en décembre 2022",
+        "url": "https://www.ptsm21.fr/wp-json/wp/v2/commune?post=5689&per_page=100&page=3",
+        "archive_pending": True,
+        "sha256": "8f99aea96af30059f6fb0dbf414c4ba9d14542d55e506efd2e67dc1078922649",
+        "file": "ptsm21-upsilon-p3.json",
+    },
+    "ptsm21-upsilon-p4": {
+        "name": "« CMP CATTP Upsilon (11-18 ans), CH La Chartreuse », communes (page 4), Ma santé mentale en Côte-d’Or (PTSM 21), fiche mise à jour en décembre 2022",
+        "title": "PTSM 21, CMP CATTP Upsilon, CH La Chartreuse (21I02), communes",
+        "edition": "fiche mise à jour en décembre 2022",
+        "url": "https://www.ptsm21.fr/wp-json/wp/v2/commune?post=5689&per_page=100&page=4",
+        "archive_pending": True,
+        "sha256": "f9bb9db28785f4bf7505d5cd13127dbc72099ab6ff39a411572081c4204f5c91",
+        "file": "ptsm21-upsilon-p4.json",
     },
     # Nord, three hospital pages found by the sitemap probe that print the sector codes with their communes (no date printed, the sitemap lastmod is the edition). CH Douai CMP-CATTP page (August 2025): perimeter of Douai = 59G28, perimeter of Roost-Warendin = 59G27 (Douai is listed only under G28). CH Denain adult psychiatry page (July 2026): 59G33 Denain-Wallers and 59G34 Denain-Bouchain, Denain shared between both. CH Saint-Amand-les-Eaux psychiatry page (October 2026): 59G29, 17 communes named although the page says 18.
     "chdouai-cmp-cattp-2025": {
