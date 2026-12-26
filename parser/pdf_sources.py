@@ -518,6 +518,8 @@ being reviewed. Each one is parsed by its own module:
 - "ars-pdl-annuaire-acteurs-44", "ars-pdl-annuaire-acteurs-53": commune_checks.py (same ARS Pays de la Loire suicide-prevention directories as the 49 one, Loire-Atlantique November 2021 and Mayenne 2022, pinned to Wayback since the live URLs now serve 2025 editions without lists; 44 p4 adult Daumézon « 44G06/07/08 » = ANAP 44G07/08/09 by communes, p6 EPSYLAN hospital level, p10-13 child: single-code hospitals as CODE+, CHU « Pédopsychiatrie 1/2 » = 44I01/44I02 by communes; 53 p3 CH Laval « Secteur Est/Ouest » = 53G03/53G02 by communes).
 - "clsm-issoire-etude-2021": commune_checks.py (Agglo Pays d'Issoire CLSM feasibility study, September 2021, p12 section 5.2.1: adults of Plauzat and Parent at CHU Clermont, Sugères at CH Ambert, children of the Agglo at CHU Clermont; hospital-level rows; the other Agglo communes are named on other pages only, so not used).
 - "ptsm31-diagnostic-2019", "chu-montpellier-mpea": commune_checks.py (PTSM 31 diagnostic, December 2019: p31 communes of the CH Lannemezan adult sector in Haute-Garonne, p30 31G07, p32-33 child sectors 1 and 2; CHU Montpellier MPEA page: children living in Montpellier go to the CHU units). The Montpellier row on chu-montpellier-secteurs is hospital level (split city).
+- "ch-perigueux-psychiatrie-adulte-2018", "cholet-communes-csmpe-2018": commune_checks.py (CH Périgueux adult psychiatry page captured May 2018: « Le secteur 24G04 ... accueille les patients domiciliés à ... »; CH Cholet list of the communes of the Cholet and Beaupréau child sector, October 2018, linked from the « secteur 49I03 » page; both pinned to Wayback).
+- "ars-pdl-annuaire-acteurs-85": commune_checks.py (same ARS Pays de la Loire suicide-prevention series, Vendée edition, copy on the MSA site, file dated January 2021; p3-5 adult sectors of the CHS Mazurelle and the CH Loire Vendée Océan, p7-8 child sectors; sector labels such as « Nord-Est » matched to ANAP codes by communes; La Roche-sur-Yon left out, split across sectors).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12915,6 +12917,35 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "833b20e194a3e50a906ed199a8915f92128a01e15387cb62fe9465defc3d04b7",
         "file": "chu-montpellier-mpea-2026.html",
+    },
+    "ch-perigueux-psychiatrie-adulte-2018": {
+        "name": "Centre hospitalier de Périgueux",
+        "title": "Psychiatrie adulte",
+        "edition": "capture de mai 2018",
+        "url": "https://www.ch-perigueux.fr/poles-et-services/rechercher-un-service-226/psychiatrie-adulte-18.html?cHash=2cafe1b4beba2118757e3016a868b17c",
+        "archive": "https://web.archive.org/web/20180527000538id_/http://www.ch-perigueux.fr:80/poles-et-services/rechercher-un-service-226/psychiatrie-adulte-18.html?cHash=2cafe1b4beba2118757e3016a868b17c",
+        "pinned": "archive",
+        "sha256": "0480379d66243159fa8ffd704d13546e5d38e09c35270444c53d1bea4d90afa8",
+        "file": "ch-perigueux-psychiatrie-adulte-2018.html",
+    },
+    "cholet-communes-csmpe-2018": {
+        "name": "Centre hospitalier de Cholet",
+        "title": "Liste des communes du secteur Cholet et Beaupréau (psychiatrie infanto-juvénile)",
+        "edition": "octobre 2018",
+        "url": "https://www.ch-cholet.fr/wp-content/uploads/2018/10/Liste-des-communes-du-secteur-Cholet-et-Beaupreau.pdf",
+        "archive": "https://web.archive.org/web/20210512091625id_/https://www.ch-cholet.fr/wp-content/uploads/2018/10/Liste-des-communes-du-secteur-Cholet-et-Beaupreau.pdf",
+        "pinned": "archive",
+        "sha256": "c3f57cb8f38bab4180ca47233426b62139127d24959594045c20bc90bf0ff92a",
+        "file": "cholet-communes-csmpe-2018.pdf",
+    },
+    "ars-pdl-annuaire-acteurs-85": {
+        "name": "« Agir ensemble contre le suicide en Pays de la Loire », annuaire des acteurs ressources de la Vendée, ARS Pays de la Loire et ARCMSA, 2021",
+        "title": "ARS Pays de la Loire, annuaire des acteurs ressources, Vendée",
+        "edition": "janvier 2021 (date du fichier)",
+        "url": "https://www.msa.fr/lfp/documents/98935/11374939/Annuaire+des+acteurs+ressources+Vend%C3%A9e.pdf/77327e68-0813-321c-6145-630eeeae4f6b?t=1715935593179",
+        "archive_pending": True,
+        "sha256": "2179d4557479ecd7ee96feabf9c37fe35c28cca54f0fbc7ce24edb8d9190b79c",
+        "file": "ars-pdl-annuaire-acteurs-85-2021.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
