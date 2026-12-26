@@ -507,6 +507,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsmr-ra2023", "chu-reunion-corail": commune_checks.py (EPSM Réunion 2023 activity report: the communes of its three pôles, each the adult and child sectors with the same PRS list (99G01/99I01, 99G03/99I05, 99G02/99I02); CHU Réunion Corail unit page: « des Avirons à Saint Philippe », hospital level; also the CHU Sud CMP pages listed above; data/commune-checks.csv).
 - "ars-paca-dracenie-2022", "ars-occitanie-home-2025", "cglpl-annecy-2018": commune_checks.py (ARS PACA decision 2022DECPSYSECT07-010 of 13 October 2022, RAA R93-2022-190, scanned: CH de la Dracénie 83G12+83G13; ARS Occitanie arrêté 2025-4449 (HOME experiment), RAA R76-2025-221 p76: a sector code per commune around Toulouse; CGLPL visit of CH Annecy Genevois, May 2018: 74G01 to 74G03; data/commune-checks.csv).
 - "esmpi-pedopsychiatrie", "ch-antibes-cmp-antibes-enfant", "ch-antibes-cmp-vence-enfant": commune_checks.py (ESMPI child psychiatry page, updated October 2026: CMP towns labelled 38i06 or 38i07; CH d'Antibes child CMP pages (also Vallauris and Valbonne, listed above), undated, the CATTP page saying they serve « toutes les communes du secteur 06I02 »; data/commune-checks.csv).
+- "cglpl-ch-cannes-2023", "epsm-al-psychiatrie-roubaix-2018", "istres-annuaire-handicap-2023": commune_checks.py (CGLPL visit of CH Simone Veil de Cannes, May 2023, report published April 2024, p13: the communes of 06G02 and 06G03, Cannes split between both; EPSM Lille-Métropole Roubaix leaflet « Version Avril 2018 », p2: sectors read visually from the map colours; Ville d'Istres disability directory, November 2023, p14: the Istres CMP of « secteur 25 » of CH Martigues; data/commune-checks.csv). The Nantes Métropole guide rows (p10 and p12) reuse "guide-sante-mentale-nantes-metropole-2026".
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12727,6 +12728,35 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "d56fc7aa1ced5f84e4bcb5696d1a8fbcef736c89dfcb6d978c197b5fe10d7118",
         "file": "ch-antibes-cmp-vence-enfant-2026.html",
+    },
+    "cglpl-ch-cannes-2023": {
+        "name": "CGLPL",
+        "title": "CGLPL, rapport de visite du centre hospitalier Simone Veil de Cannes (mai 2023)",
+        "edition": "avril 2024",
+        "url": "https://www.cglpl.fr/app/uploads/2024/04/Rapport-de-visite-du-centre-hospitalier-Simone-Veil-de-Cannes-Alpes-Maritimes.pdf",
+        "archive_pending": True,
+        "sha256": "f7da72ae8cd668e134651cd7926c2bd8200ebe52f248685e446d932c3d01689b",
+        "file": "cglpl-ch-cannes-2023-2024.pdf",
+    },
+    "epsm-al-psychiatrie-roubaix-2018": {
+        "name": "EPSM Lille-Métropole",
+        "title": "EPSM Lille-Métropole, plaquette des secteurs de psychiatrie de Roubaix",
+        "edition": "avril 2018",
+        "url": "https://www.epsm-al.fr/sites/default/files/2018-07/Plaquette%20secteur%20psy%20Roubaix%202018-epsmal.pdf",
+        "archive": "https://web.archive.org/web/20211017213805id_/https://www.epsm-al.fr/sites/default/files/2018-07/Plaquette%20secteur%20psy%20Roubaix%202018-epsmal.pdf",
+        "pinned": "archive",
+        "sha256": "e38f4cd8806c221f3b1c587910854f5c472dac579bc994fea85df177ea143fd2",
+        "file": "epsm-al-psychiatrie-roubaix-2018.pdf",
+    },
+    "istres-annuaire-handicap-2023": {
+        "name": "Ville d'Istres",
+        "title": "Ville d'Istres, annuaire du handicap 2023",
+        "edition": "novembre 2023",
+        "url": "https://www.istres.fr/fileadmin/user_upload/MA_VILLE/social/handicap/docs/ANNUAIRE_HANDICAP_2023.pdf",
+        "archive": "https://web.archive.org/web/20260313144014id_/https://www.istres.fr/fileadmin/user_upload/MA_VILLE/social/handicap/docs/ANNUAIRE_HANDICAP_2023.pdf",
+        "pinned": "archive",
+        "sha256": "47249050210c591ff415107f97ac5c68bf1c37626b865004559e1ba79fdaf961",
+        "file": "istres-annuaire-handicap-2023.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
