@@ -515,6 +515,7 @@ being reviewed. Each one is parsed by its own module:
 - "ghtpsy-poste-59g20-2025": commune_checks.py (job profile of the GHT de psychiatrie Nord-Pas-de-Calais, August 2025: « Le Secteur 59G20 regroupe les populations des communes de ... »; Lomme, an associated commune of Lille, is left out).
 - "vitrolles-plsp-2021": commune_checks.py (Plan local de santé publique 2021-2024 of the Ville de Vitrolles, p61: the CMP enfants-adolescents du Liourat of CH Montperrin takes the children « résidants à Vitrolles », a hospital-level row over Montperrin's child sectors).
 - "ch-plaisir-carte-secteurs-2025", "ars92-annuaire-2026", "novo-emep-2026", "hpevm-rapport-activite-2023": commune_checks.py (CH de Plaisir adult sector map, September 2025, p1: the sector of each commune read from the colour under its label; ARS Île-de-France « Annuaire santé 92 », July 2026, p12 adults and p13 children with codes printed; Hôpital NOVO leaflet of the EMEP, April 2026, p1: « communes des secteurs G01, G02 et G12 », a hospital-level row; Hôpitaux de Saint-Maurice activity report 2023, p4: 94G01, 94G05 and the joint 94I03 and 94I04).
+- "ars-pdl-annuaire-acteurs-44", "ars-pdl-annuaire-acteurs-53": commune_checks.py (same ARS Pays de la Loire suicide-prevention directories as the 49 one, Loire-Atlantique November 2021 and Mayenne 2022, pinned to Wayback since the live URLs now serve 2025 editions without lists; 44 p4 adult Daumézon « 44G06/07/08 » = ANAP 44G07/08/09 by communes, p6 EPSYLAN hospital level, p10-13 child: single-code hospitals as CODE+, CHU « Pédopsychiatrie 1/2 » = 44I01/44I02 by communes; 53 p3 CH Laval « Secteur Est/Ouest » = 53G03/53G02 by communes).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12865,6 +12866,26 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "d665dc19be3dbeb93f9c3c7faddcbd70e5e8fd14e85568ae957346d5db3a2a76",
         "file": "hpevm-rapport-activite-2023.pdf",
+    },
+    "ars-pdl-annuaire-acteurs-44": {
+        "name": "« Agir ensemble contre le suicide en Pays de la Loire », annuaire des acteurs ressources de Loire-Atlantique, ARS Pays de la Loire, novembre 2021",
+        "title": "ARS Pays de la Loire, annuaire des acteurs ressources, Loire-Atlantique",
+        "edition": "novembre 2021",
+        "url": "https://www.pays-de-la-loire.ars.sante.fr/media/13728/download",
+        "archive": "https://web.archive.org/web/20230711112022id_/https://www.pays-de-la-loire.ars.sante.fr/media/13728/download",
+        "pinned": "archive",
+        "sha256": "dcca9f799261946eee938976a877494a70d1905101aa271c5a89b861559ba012",
+        "file": "ars-pdl-annuaire-acteurs-44-2021.pdf",
+    },
+    "ars-pdl-annuaire-acteurs-53": {
+        "name": "« Agir ensemble contre le suicide en Pays de la Loire », annuaire des acteurs ressources de la Mayenne, ARS Pays de la Loire, 2022",
+        "title": "ARS Pays de la Loire, annuaire des acteurs ressources, Mayenne",
+        "edition": "2022",
+        "url": "https://www.pays-de-la-loire.ars.sante.fr/media/13732/download",
+        "archive": "https://web.archive.org/web/20230711111938id_/https://www.pays-de-la-loire.ars.sante.fr/media/13732/download",
+        "pinned": "archive",
+        "sha256": "75548ac17820fee8032dbbfc77782da6b3f4a79798138ce84285ce7766059f90",
+        "file": "ars-pdl-annuaire-acteurs-53-2022.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
