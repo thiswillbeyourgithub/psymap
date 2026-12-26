@@ -85,6 +85,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-esquirol-consultations-mineurs": same (Haute-Vienne, a web page).
 - "ght-coeurgrandest-cmp-enfant": same (Meuse, a web page).
 - "ars-paca-esper-guide-04": guide of the ARS PACA (PDF), adult CMPs of 04G01 and 04G02 and child units of 04I01 (CH de Digne).
+- "ars-paca-inventaire-13-2017": transcribed_cmps.py (Bouches-du-Rhône, inventory of the psychiatric structures of the ARS PACA, 23/11/2017, keep_finess: child CMPs of 13I01 and 13I06 in arrondissements only these sectors serve).
 - "ch-ravenel-*": transcribed_cmps.py (Vosges, web pages of epsytera.fr).
 - "ahb-cmpea-*": same (Côtes-d'Armor, web pages).
 - "chsm-le-puy-ou-consulter": same (Haute-Loire, a web page).
@@ -2810,6 +2811,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "f3a4b8cafa9429bdb31c0ca02b91f0fedff409d166ca9140291e01964030f357",
         "file": "ars-paca-esper-guide-04-2025.pdf",
     },
+    "ars-paca-inventaire-13-2017": {
+        "name": "Inventaire des structures de psychiatrie des Bouches-du-Rhône, ARS PACA, 23 novembre 2017",
+        "title": "ARS PACA, inventaire psychiatrie des Bouches-du-Rhône",
+        "edition": "novembre 2017",
+        "url": "https://www.paca.ars.sante.fr/system/files/2017-12/Dpt13_inventaire_2017.pdf",
+        "archive_pending": True,
+        "sha256": "c7a63e5ab59008da5bd194b7a8baa65b432b6577d5c2122aee0b6305519c32be",
+        "file": "ars-paca-inventaire-13-2017.pdf",
+        "keep_finess": True,
+    },
     # Vosges (88): adult CMPs of sector 88G03 of the CH Ravenel, one page each on epsytera.fr.
     "ch-ravenel-cmp-la-source-mirecourt": {
         "name": "Page « CMP « La Source » Mirecourt », site Epsytera du CH Ravenel, décembre 2026",
@@ -3459,6 +3470,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "65fb341085da118bd26744bc4cf528a50b1ec1103a9dbc7e0291911d7959def5",
         "file": "sante-fr-marseille-cmp-lafon-13g02-2026.html",
+    },
+    "sante-fr-marseille-cmp-lafon-13g03": {
+        "name": "Fiche « Cmp lafon - service zendjidjian - secteur 13g03 » de l'AP-HM, Santé.fr, décembre 2026",
+        "title": "Santé.fr, CMP Lafon Marseille (13G03)",
+        "edition": "décembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-regional-chr/marseille-5e-arrondissement/ap-hm-hopital-de-la-conception-marseille/cmp-lafon-service-zendjidjian-secteur-13g03",
+        "archive_pending": True,
+        "sha256": "09d0ee3d7563a95d54e7b472a379a05f17ec86bd72d8464cb50425e3acd8040a",
+        "file": "sante-fr-marseille-cmp-lafon-13g03-2026.html",
+        "keep_finess": True,
     },
     "sante-fr-marseille-cmp-lafon-13g04": {
         "name": "Fiche « Cmp lafon - service chabannes - secteur 13g04 4ème arrondissement » de l'AP-HM, Santé.fr, décembre 2026",

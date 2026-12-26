@@ -271,6 +271,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"133 Boulevard Pécout, 84120 Pertuis",43.69133,5.50232,0.70,housenumber,Boulevard Jean-Baptiste Pecout,84120,Pertuis,,84089
 13,"133, boulevard Pecout, 84120 Pertuis",43.69133,5.50232,0.70,housenumber,Boulevard Jean-Baptiste Pecout,84120,Pertuis,,84089
 13,"147 boulevard baille, 13005 Marseille",43.28878,5.39458,0.87,street,Boulevard baille,13005,Marseille,,13205
+13,"15 boulevard Salvator, 13006 Marseille",43.29124,5.38209,0.84,housenumber,Boulevard louis salvator,13006,Marseille,,13206
 13,15 cours Aristide Briand 13150 Tarascon,43.80313,4.65745,0.96,housenumber,Cours Aristide Briand,13150,Tarascon,,13108
 13,"150 Rue de crimee, 13003 Marseille",43.30985,5.37767,0.97,housenumber,Rue de crimee,13003,Marseille,,13203
 13,"150, rue Crimee, 13003 Marseille 3e",43.30985,5.37767,0.87,housenumber,Rue de crimee,13003,Marseille,,13203
@@ -311,6 +312,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"50, avenue Andre Roussin, 13016 Marseille 16e",43.35646,5.33827,0.80,street,Avenue andre roussin,13016,Marseille,,13216
 13,"54 cité Boétie allée des amandiers, 13130 Berre L'étang",43.48227,5.17500,0.51,locality,,13130,Berre-l'Étang,,13014
 13,"54, allée des Amandiers Cite Boetie, 13130 Berre-l'Étang",43.48227,5.17500,0.51,locality,,13130,Berre-l'Étang,,13014
+13,"6 rue Pythéas, 13001 Marseille",43.29441,5.37529,0.96,housenumber,Rue pytheas,13001,Marseille,,13201
 13,"6, rue Pytheas, 13001 Marseille 1er",43.29441,5.37529,0.85,housenumber,Rue pytheas,13001,Marseille,,13201
 13,"6, rue Roger Salengro - 13400 AUBAGNE",43.29617,5.56871,0.80,housenumber,Avenue Roger Salengro,13400,Aubagne,,13005
 13,64 rue de la république 13310 St Martin de Crau,43.63748,4.80661,0.77,housenumber,Avenue de la République,13310,Saint-Martin-de-Crau,,13097
@@ -339,6 +341,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"Rue francis de pressense, 13001 Marseille",43.30082,5.37669,0.97,street,Rue francis de pressense,13001,Marseille,,13201
 13,"Rue félix Pyat, 13530 Trets",43.44698,5.68543,0.96,street,Rue Felix Pyat,13530,Trets,,13110
 13,"Traverse notre dame, 13011 Marseille",43.28766,5.46374,0.96,locality,,13011,Marseille,,13211
+13,"ZAC Sainte Barbe, 13002 Marseille",43.30020,5.37420,0.80,street,Rue sainte barbe,13002,Marseille,,13202
 13,"ZAC de Sainte Barbe, 13002 Marseille 2e",43.30020,5.37420,0.73,street,Rue sainte barbe,13002,Marseille,,13202
 13,"avenue des Soeurs Gastine, 13400 Aubagne",43.29111,5.56435,0.97,street,Avenue des Soeurs Gastine,13400,Aubagne,,13005
 13,"boulevard Lamartine, 13600 La Ciotat",43.17954,5.60775,0.97,street,Boulevard Lamartine,13600,La Ciotat,,13028
@@ -1128,7 +1131,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 41,"50 Rue Florimond Robertet, Blois",47.58092,1.32339,0.97,housenumber,Rue Florimond Robertet,41000,Blois,,41018
 41,"51, rue des Capucins, 41200 Romorantin-Lanthenay",47.35765,1.73395,0.97,housenumber,Rue des Capucins,41200,Romorantin-Lanthenay,,41194
 41,"7, impasse Saint Hilaire, 41500 Mer",47.70024,1.50729,0.62,street,Impasse de la Fontaine Saint Hilaire,41500,Mer,,41136
-41,8 rue Roger Salengro 41100 St Ouen,47.81846,1.07816,0.83,housenumber,Rue Roger Salengro,41100,Saint-Ouen,,41226
 41,"84 avenue de Paris, Romorantin-Lanthenay",47.38030,1.73698,0.97,housenumber,Avenue de Paris,41200,Romorantin-Lanthenay,,41194
 41,"84, avenue de Paris, 41200 Romorantin-Lanthenay",47.38030,1.73698,0.97,housenumber,Avenue de Paris,41200,Romorantin-Lanthenay,,41194
 41,"85 Rue du Foix, 41000 Blois",47.58005,1.32438,0.97,housenumber,Rue du Foix,41000,Blois,,41018
@@ -1412,7 +1414,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 53,Pôle de Santé de Craon,43.71783,4.78375,0.42,locality,,13520,Paradou,,13068
 54,"1 Bd de Riolle, 54700 Pont-à-Mousson",48.90090,6.05204,0.72,housenumber,Boulevard de Riolles,54700,Pont-à-Mousson,,54431
 54,"13 Rue de la Charrue, 54210 Saint-Nicolas-de-Port",48.63324,6.30218,0.96,housenumber,Rue de la Charrue,54210,Saint-Nicolas-de-Port,,54483
-54,"14 Rue René Dorme, 54150 Val de Briey",49.24612,5.93702,0.96,housenumber,Rue René Dorme,54150,Val de Briey,Briey,54099
 54,"16-18 Rue de Lasalle, 54340 Pompey",48.76411,6.11999,0.87,housenumber,Rue de Lasalle,54340,Pompey,,54430
 54,"17, rue de Sete, 54260 Longuyon",49.44726,5.59916,0.96,housenumber,Rue de Sète,54260,Longuyon,,54322
 54,"18, rue de Deauville, 54260 Longuyon",49.44705,5.60025,0.96,housenumber,Rue de Deauville,54260,Longuyon,,54322
