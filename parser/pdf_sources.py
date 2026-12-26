@@ -510,6 +510,7 @@ being reviewed. Each one is parsed by its own module:
 - "cglpl-ch-cannes-2023", "epsm-al-psychiatrie-roubaix-2018", "istres-annuaire-handicap-2023": commune_checks.py (CGLPL visit of CH Simone Veil de Cannes, May 2023, report published April 2024, p13: the communes of 06G02 and 06G03, Cannes split between both; EPSM Lille-Métropole Roubaix leaflet « Version Avril 2018 », p2: sectors read visually from the map colours; Ville d'Istres disability directory, November 2023, p14: the Istres CMP of « secteur 25 » of CH Martigues; data/commune-checks.csv). The Nantes Métropole guide rows (p10 and p12) reuse "guide-sante-mentale-nantes-metropole-2026".
 - "cls-esterel-diag-2024", "cls-pays-martigues-2022": commune_checks.py (local health contract documents hosted by ARS PACA, hospital level: Estérel Côte d'Azur Agglomération diagnostic, sent to the préfecture on 17 December 2024, p4 lists its five communes and p58 says psychiatry is sectorised and CH Fréjus/Saint-Raphaël covers them, Les Adrets-de-l'Estérel left out of the adult row because the Dracénie decision puts it there; Pays de Martigues CLS 2022-2027, p24 lists its three communes and p35 says CH de Martigues holds a « monopole » in psychiatry there; data/commune-checks.csv).
 - "epsm-guadeloupe-adulte": commune_checks.py too (the « Communes desservies » of 96G01 to 96G05, « les Saintes » and « Marie-Galante » read as their communes; data/commune-checks.csv).
+- "cls-vallee-bruche-2021": commune_checks.py (CLS 2021-2026 of the Communauté de communes de la Vallée de la Bruche, signed 20 December 2021: p10 says the CcVB « relève du pôle de psychiatrie général 67G06 » of EPSAN and of CH d'Erstein for children; its 26 communes are printed only on the p9 map, so the source is marked scanned: they were read on the map and checked against the EPCI's members on geo.api.gouv.fr; data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12777,6 +12778,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "bdeabfa5ce8b6cd600dcb9cb1e8682dec17f1ebf37fcea724f0b9d0a36a093ed",
         "file": "cls-pays-martigues-2022.pdf",
+    },
+    "cls-vallee-bruche-2021": {
+        "name": "Communauté de communes de la Vallée de la Bruche",
+        "title": "Contrat local de santé 2021-2026 de la Communauté de communes de la Vallée de la Bruche",
+        "edition": "décembre 2021",
+        "url": "https://www.grand-est.ars.sante.fr/media/126694/download?inline",
+        "archive_pending": True,
+        "sha256": "6e67ea0c4f69660850d90497204e997b1913681bff8d99367b3dacba1e0fe28e",
+        "file": "cls-vallee-bruche-2021.pdf",
+        "scanned": True,
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
