@@ -515,6 +515,51 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "CM-ROGGENBERG-ALTKIRCH-10": "68G10",
         },
     },
+    "erstein-communes": {
+        "name": "recherche de secteur enfants et adolescents du CH d'Erstein",
+        "title": "CH d'Erstein",
+        # The page shows no date: the month of the download.
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-erstein.fr/je-suis-un-patient-un-resident/enfants-adolescents-16-ans/consultation/",
+        # A POST form: the link opens the search.
+        "link": "https://www.ch-erstein.fr/je-suis-un-patient-un-resident/enfants-adolescents-16-ans/consultation/",
+        "at": "commune n° {} de la recherche",
+        "sha256": "5bbc7201b75c7aa46be106cc055ef6d56ddaf5dff66e8e71017b9926f3d324fa",
+        "file": commune_tool_file("erstein"),
+        "depts": ["67"],
+        # Children only, and Strasbourg (the HUS's 67I03) answers nothing.
+        "partial": True,
+        # Former communes of communes nouvelles -> commune of today.
+        "renames": {
+            "Allenwiller": "Sommerau",
+            "Auenheim": "Rountzenheim-Auenheim",
+            "Birkenwald": "Sommerau",
+            "Geiswiller": "Geiswiller-Zœbersdorf",
+            "Gingsheim": "Wingersheim les Quatre Bans",
+            "Hohatzenheim": "Wingersheim les Quatre Bans",
+            "La Walck": "Val-de-Moder",
+            "Mittelhausen": "Wingersheim les Quatre Bans",
+            "Pfaffenhoffen": "Val-de-Moder",
+            "Pfettisheim": "Truchtersheim",
+            "Ringeldorf": "Val-de-Moder",
+            "Rountzenheim": "Rountzenheim-Auenheim",
+            "Salenthal": "Sommerau",
+            "Schaffhouse-sur-Zorn": "Hochfelden",
+            "Singrist": "Sommerau",
+            "Uberach": "Val-de-Moder",
+            "Wingersheim": "Wingersheim les Quatre Bans",
+            "Zoebersdorf": "Geiswiller-Zœbersdorf",
+        },
+        # The EPSAN's poles print their code; the centres de jour are the CH
+        # d'Erstein's, whose only child sector is 67I04.
+        "cmps": {
+            "Pôle de psychiatrie infanto-juvénile 67I01": "67I01",
+            "Pôle de psychiatrie infanto-juvénile 67I02": "67I02",
+            "Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim": "67I04",
+            "Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat": "67I04",
+            "Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein": "67I04",
+        },
+    },
     "fsjd22-communes": {
         "name": "recherche « Où m'adresser » du CH Dinan / Saint-Brieuc",
         "title": "CH Dinan / Saint-Brieuc (Fondation Saint-Jean-de-Dieu)",

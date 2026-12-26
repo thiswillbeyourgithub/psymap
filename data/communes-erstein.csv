@@ -1,0 +1,526 @@
+id,commune,age,cmp
+1,Albé,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+2,Allenwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+3,Alteckendorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+4,Altenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+5,Altorf,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+6,Altwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+7,Andlau,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+8,Artolsheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+9,Aschbach,c,Pôle de psychiatrie infanto-juvénile 67I02
+10,Asswiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+11,Auenheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+12,Avolsheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+13,Baerendorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+14,Balbronn,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+15,Baldenheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+16,Barembach,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+17,Barr,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+18,Bassemberg,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+19,Batzendorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+20,Beinheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+21,Bellefosse,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+22,Belmont,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+23,Benfeld,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+24,Berg,c,Pôle de psychiatrie infanto-juvénile 67I02
+25,Bergbieten,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+26,Bernardswiller,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+27,Bernardvillé,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+28,Bernolsheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+29,Berstett,c,Pôle de psychiatrie infanto-juvénile 67I02
+30,Berstheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+31,Betschdorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+32,Bettwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+33,Biblisheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+34,Bietlenheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+35,Bilwisheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+36,Bindernheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+37,Birkenwald,c,Pôle de psychiatrie infanto-juvénile 67I02
+38,Bischheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+39,Bischholtz,c,Pôle de psychiatrie infanto-juvénile 67I02
+40,Bischoffsheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+41,Bischwiller,c,Pôle de psychiatrie infanto-juvénile 67I01
+42,Bissert,c,Pôle de psychiatrie infanto-juvénile 67I02
+43,Bitschhoffen,c,Pôle de psychiatrie infanto-juvénile 67I02
+44,Blaesheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+45,Blancherupt,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+46,Blienschwiller,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+47,Boersch,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+48,Boesenbiesen,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+49,Bolsenheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+50,Boofzheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+51,Bootzheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+52,Bosselshausen,c,Pôle de psychiatrie infanto-juvénile 67I02
+53,Bossendorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+54,Bourg-Bruche,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+55,Bourgheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+56,Bouxwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+57,Breitenau,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+58,Breitenbach,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+59,Breuschwickersheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+60,Brumath,c,Pôle de psychiatrie infanto-juvénile 67I02
+61,Buhl,c,Pôle de psychiatrie infanto-juvénile 67I01
+62,Burbach,c,Pôle de psychiatrie infanto-juvénile 67I02
+63,Bust,c,Pôle de psychiatrie infanto-juvénile 67I02
+64,Buswiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+65,Butten,c,Pôle de psychiatrie infanto-juvénile 67I02
+66,Châtenois,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+67,Cleebourg,c,Pôle de psychiatrie infanto-juvénile 67I01
+68,Climbach,c,Pôle de psychiatrie infanto-juvénile 67I01
+69,Colroy-la-Roche,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+70,Cosswiller,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+71,Crastatt,c,Pôle de psychiatrie infanto-juvénile 67I02
+72,Croettwiller,c,Pôle de psychiatrie infanto-juvénile 67I01
+73,Dachstein,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+74,Dahlenheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+75,Dalhunden,c,Pôle de psychiatrie infanto-juvénile 67I01
+76,Dambach,c,Pôle de psychiatrie infanto-juvénile 67I02
+77,Dambach-la-Ville,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+78,Dangolsheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+79,Daubensand,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+80,Dauendorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+81,Dehlingen,c,Pôle de psychiatrie infanto-juvénile 67I02
+82,Dettwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+83,Diebolsheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+84,Diedendorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+85,Dieffenbach-au-Val,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+86,Dieffenbach-lès-Woerth,c,Pôle de psychiatrie infanto-juvénile 67I02
+87,Dieffenthal,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+88,Diemeringen,c,Pôle de psychiatrie infanto-juvénile 67I02
+89,Dimbsthal,c,Pôle de psychiatrie infanto-juvénile 67I02
+90,Dingsheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+91,Dinsheim-sur-Bruche,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+92,Domfessel,c,Pôle de psychiatrie infanto-juvénile 67I02
+93,Donnenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+94,Dorlisheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+95,Dossenheim-Kochersberg,c,Pôle de psychiatrie infanto-juvénile 67I02
+96,Dossenheim-sur-Zinsel,c,Pôle de psychiatrie infanto-juvénile 67I02
+97,Drachenbronn-Birlenbach,c,Pôle de psychiatrie infanto-juvénile 67I01
+98,Drulingen,c,Pôle de psychiatrie infanto-juvénile 67I02
+99,Drusenheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+100,Duntzenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+101,Duppigheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+102,Durningen,c,Pôle de psychiatrie infanto-juvénile 67I02
+103,Durrenbach,c,Pôle de psychiatrie infanto-juvénile 67I02
+104,Durstel,c,Pôle de psychiatrie infanto-juvénile 67I02
+105,Duttlenheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+106,Eberbach-Seltz,c,Pôle de psychiatrie infanto-juvénile 67I01
+107,Ebersheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+108,Ebersmunster,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+109,Eckartswiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+110,Eckbolsheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+111,Eckwersheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+112,Eichhoffen,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+113,Elsenheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+114,Engwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+115,Entzheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+116,Epfig,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+117,Erckartswiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+118,Ergersheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+119,Ernolsheim-Bruche,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+120,Ernolsheim-lès-Saverne,c,Pôle de psychiatrie infanto-juvénile 67I02
+121,Erstein,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+122,Eschau,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+123,Eschbach,c,Pôle de psychiatrie infanto-juvénile 67I02
+124,Eschbourg,c,Pôle de psychiatrie infanto-juvénile 67I02
+125,Eschwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+126,Ettendorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+127,Eywiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+128,Fegersheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+129,Fessenheim-le-Bas,c,Pôle de psychiatrie infanto-juvénile 67I02
+130,Flexbourg,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+131,Forstfeld,c,Pôle de psychiatrie infanto-juvénile 67I01
+132,Forstheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+133,Fort-Louis,c,Pôle de psychiatrie infanto-juvénile 67I01
+134,Fouchy,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+135,Fouday,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+136,Friedolsheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+137,Friesenheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+138,Froeschwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+139,Frohmuhl,c,Pôle de psychiatrie infanto-juvénile 67I02
+140,Furchhausen,c,Pôle de psychiatrie infanto-juvénile 67I02
+141,Furdenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+142,Gambsheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+143,Geispolsheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+144,Geiswiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+145,Gerstheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+146,Gertwiller,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+147,Geudertheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+148,Gingsheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+149,Goerlingen,c,Pôle de psychiatrie infanto-juvénile 67I02
+150,Goersdorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+151,Gottenhouse,c,Pôle de psychiatrie infanto-juvénile 67I02
+152,Gottesheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+153,Gougenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+154,Goxwiller,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+155,Grandfontaine,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+156,Grassendorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+157,Grendelbruch,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+158,Gresswiller,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+159,Gries,c,Pôle de psychiatrie infanto-juvénile 67I01
+160,Griesheim-près-Molsheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+161,Griesheim-sur-Souffel,c,Pôle de psychiatrie infanto-juvénile 67I02
+162,Gumbrechtshoffen,c,Pôle de psychiatrie infanto-juvénile 67I02
+163,Gundershoffen,c,Pôle de psychiatrie infanto-juvénile 67I02
+164,Gungwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+165,Gunstett,c,Pôle de psychiatrie infanto-juvénile 67I02
+166,Haegen,c,Pôle de psychiatrie infanto-juvénile 67I02
+167,Haguenau,c,Pôle de psychiatrie infanto-juvénile 67I02
+168,Handschuheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+169,Hangenbieten,c,Pôle de psychiatrie infanto-juvénile 67I02
+170,Harskirchen,c,Pôle de psychiatrie infanto-juvénile 67I02
+171,Hatten,c,Pôle de psychiatrie infanto-juvénile 67I02
+172,Hattmatt,c,Pôle de psychiatrie infanto-juvénile 67I02
+173,Hegeney,c,Pôle de psychiatrie infanto-juvénile 67I02
+174,Heidolsheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+175,Heiligenberg,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+176,Heiligenstein,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+177,Hengwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+178,Herbitzheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+179,Herbsheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+180,Herrlisheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+181,Hessenheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+182,Hilsenheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+183,Hindisheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+184,Hinsbourg,c,Pôle de psychiatrie infanto-juvénile 67I02
+185,Hinsingen,c,Pôle de psychiatrie infanto-juvénile 67I02
+186,Hipsheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+187,Hirschland,c,Pôle de psychiatrie infanto-juvénile 67I02
+188,Hochfelden,c,Pôle de psychiatrie infanto-juvénile 67I02
+189,Hochstett,c,Pôle de psychiatrie infanto-juvénile 67I02
+190,Hoenheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+191,Hoerdt,c,Pôle de psychiatrie infanto-juvénile 67I01
+192,Hoffen,c,Pôle de psychiatrie infanto-juvénile 67I01
+193,Hohatzenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+194,Hohengoeft,c,Pôle de psychiatrie infanto-juvénile 67I02
+195,Hohfrankenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+196,Holtzheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+197,Hunspach,c,Pôle de psychiatrie infanto-juvénile 67I01
+198,Hurtigheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+199,Huttendorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+200,Huttenheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+201,Ichtratzheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+202,Illkirch-Graffenstaden,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+203,Ingenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+204,Ingolsheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+205,Ingwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+206,Innenheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+207,Issenhausen,c,Pôle de psychiatrie infanto-juvénile 67I02
+208,Ittenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+209,Itterswiller,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+210,Jetterswiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+211,Kaltenhouse,c,Pôle de psychiatrie infanto-juvénile 67I02
+212,Kauffenheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+213,Keffenach,c,Pôle de psychiatrie infanto-juvénile 67I01
+214,Kertzfeld,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+215,Keskastel,c,Pôle de psychiatrie infanto-juvénile 67I02
+216,Kesseldorf,c,Pôle de psychiatrie infanto-juvénile 67I01
+217,Kienheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+218,Kilstett,c,Pôle de psychiatrie infanto-juvénile 67I02
+219,Kindwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+220,Kintzheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+221,Kirchheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+222,Kirrberg,c,Pôle de psychiatrie infanto-juvénile 67I02
+223,Kirrwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+224,Kleingoeft,c,Pôle de psychiatrie infanto-juvénile 67I02
+225,Knoersheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+226,Kogenheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+227,Kolbsheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+228,Krautergersheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+229,Krautwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+230,Kriegsheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+231,Kurtzenhouse,c,Pôle de psychiatrie infanto-juvénile 67I01
+232,Kuttolsheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+233,Kutzenhausen,c,Pôle de psychiatrie infanto-juvénile 67I02
+234,La Broque,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+235,La Petite-Pierre,c,Pôle de psychiatrie infanto-juvénile 67I02
+236,La Vancelle,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+237,La Walck,c,Pôle de psychiatrie infanto-juvénile 67I02
+238,La Wantzenau,c,Pôle de psychiatrie infanto-juvénile 67I01
+239,Lalaye,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+240,Lampertheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+241,Lampertsloch,c,Pôle de psychiatrie infanto-juvénile 67I02
+242,Landersheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+243,Langensoultzbach,c,Pôle de psychiatrie infanto-juvénile 67I02
+244,Laubach,c,Pôle de psychiatrie infanto-juvénile 67I02
+245,Lauterbourg,c,Pôle de psychiatrie infanto-juvénile 67I01
+246,Le Hohwald,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+247,Lembach,c,Pôle de psychiatrie infanto-juvénile 67I01
+248,Leutenheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+249,Lichtenberg,c,Pôle de psychiatrie infanto-juvénile 67I02
+250,Limersheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+251,Lingolsheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+252,Lipsheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+253,Littenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+254,Lixhausen,c,Pôle de psychiatrie infanto-juvénile 67I02
+255,Lobsann,c,Pôle de psychiatrie infanto-juvénile 67I01
+256,Lochwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+257,Lohr,c,Pôle de psychiatrie infanto-juvénile 67I02
+258,Lorentzen,c,Pôle de psychiatrie infanto-juvénile 67I02
+259,Lupstein,c,Pôle de psychiatrie infanto-juvénile 67I02
+260,Lutzelhouse,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+261,Mackenheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+262,Mackwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+263,Maennolsheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+264,Maisonsgoutte,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+265,Marckolsheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+266,Marlenheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+267,Marmoutier,c,Pôle de psychiatrie infanto-juvénile 67I02
+268,Matzenheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+269,Meistratzheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+270,Melsheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+271,Memmelshoffen,c,Pôle de psychiatrie infanto-juvénile 67I01
+272,Menchhoffen,c,Pôle de psychiatrie infanto-juvénile 67I02
+273,Merkwiller-Pechelbronn,c,Pôle de psychiatrie infanto-juvénile 67I02
+274,Mertzwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+275,Mietesheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+276,Minversheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+277,Mittelbergheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+278,Mittelhausbergen,c,Pôle de psychiatrie infanto-juvénile 67I01
+279,Mittelhausen,c,Pôle de psychiatrie infanto-juvénile 67I02
+280,Mittelschaeffolsheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+281,Mollkirch,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+282,Molsheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+283,Mommenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+284,Monswiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+285,Morsbronn-les-Bains,c,Pôle de psychiatrie infanto-juvénile 67I02
+286,Morschwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+287,Mothern,c,Pôle de psychiatrie infanto-juvénile 67I01
+288,Muhlbach-sur-Bruche,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+289,Mulhausen,c,Pôle de psychiatrie infanto-juvénile 67I02
+290,Munchhausen,c,Pôle de psychiatrie infanto-juvénile 67I01
+291,Mundolsheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+292,Mussig,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+293,Muttersholtz,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+294,Mutzenhouse,c,Pôle de psychiatrie infanto-juvénile 67I02
+295,Mutzig,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+296,Natzwiller,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+297,Neewiller-près-Lauterbourg,c,Pôle de psychiatrie infanto-juvénile 67I01
+298,Neubois,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+299,Neugartheim-Ittlenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+300,Neuhaeusel,c,Pôle de psychiatrie infanto-juvénile 67I01
+301,Neuve-Église,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+302,Neuviller-la-Roche,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+303,Neuwiller-lès-Saverne,c,Pôle de psychiatrie infanto-juvénile 67I02
+304,Niederbronn-les-Bains,c,Pôle de psychiatrie infanto-juvénile 67I02
+305,Niederhaslach,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+306,Niederhausbergen,c,Pôle de psychiatrie infanto-juvénile 67I01
+307,Niederlauterbach,c,Pôle de psychiatrie infanto-juvénile 67I01
+308,Niedermodern,c,Pôle de psychiatrie infanto-juvénile 67I02
+309,Niedernai,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+310,Niederroedern,c,Pôle de psychiatrie infanto-juvénile 67I01
+311,Niederschaeffolsheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+312,Niedersoultzbach,c,Pôle de psychiatrie infanto-juvénile 67I02
+313,Niedersteinbach,c,Pôle de psychiatrie infanto-juvénile 67I01
+314,Nordheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+315,Nordhouse,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+316,Nothalten,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+317,Obenheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+318,Oberbronn,c,Pôle de psychiatrie infanto-juvénile 67I02
+319,Oberdorf-Spachbach,c,Pôle de psychiatrie infanto-juvénile 67I02
+320,Oberhaslach,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+321,Oberhausbergen,c,Pôle de psychiatrie infanto-juvénile 67I01
+322,Oberhoffen-lès-Wissembourg,c,Pôle de psychiatrie infanto-juvénile 67I01
+323,Oberhoffen-sur-Moder,c,Pôle de psychiatrie infanto-juvénile 67I01
+324,Oberlauterbach,c,Pôle de psychiatrie infanto-juvénile 67I01
+325,Obermodern-Zutzendorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+326,Obernai,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+327,Oberroedern,c,Pôle de psychiatrie infanto-juvénile 67I02
+328,Oberschaeffolsheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+329,Obersoultzbach,c,Pôle de psychiatrie infanto-juvénile 67I02
+330,Obersteinbach,c,Pôle de psychiatrie infanto-juvénile 67I01
+331,Odratzheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+332,Oermingen,c,Pôle de psychiatrie infanto-juvénile 67I02
+333,Offendorf,c,Pôle de psychiatrie infanto-juvénile 67I01
+334,Offwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+335,Ohlungen,c,Pôle de psychiatrie infanto-juvénile 67I02
+336,Ohnenheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+337,Olwisheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+338,Orschwiller,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+339,Osthoffen,c,Pôle de psychiatrie infanto-juvénile 67I02
+340,Osthouse,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+341,Ostwald,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+342,Ottersthal,c,Pôle de psychiatrie infanto-juvénile 67I02
+343,Otterswiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+344,Ottrott,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+345,Ottwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+346,Petersbach,c,Pôle de psychiatrie infanto-juvénile 67I02
+347,Pfaffenhoffen,c,Pôle de psychiatrie infanto-juvénile 67I02
+348,Pfalzweyer,c,Pôle de psychiatrie infanto-juvénile 67I02
+349,Pfettisheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+350,Pfulgriesheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+351,Plaine,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+352,Plobsheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+353,Preuschdorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+354,Printzheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+355,Puberg,c,Pôle de psychiatrie infanto-juvénile 67I02
+356,Quatzenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+357,Rangen,c,Pôle de psychiatrie infanto-juvénile 67I02
+358,Ranrupt,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+359,Ratzwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+360,Rauwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+361,Reichsfeld,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+362,Reichshoffen,c,Pôle de psychiatrie infanto-juvénile 67I02
+363,Reichstett,c,Pôle de psychiatrie infanto-juvénile 67I01
+364,Reinhardsmunster,c,Pôle de psychiatrie infanto-juvénile 67I02
+365,Reipertswiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+366,Retschwiller,c,Pôle de psychiatrie infanto-juvénile 67I01
+367,Reutenbourg,c,Pôle de psychiatrie infanto-juvénile 67I02
+368,Rexingen,c,Pôle de psychiatrie infanto-juvénile 67I02
+369,Rhinau,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+370,Richtolsheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+371,Riedseltz,c,Pôle de psychiatrie infanto-juvénile 67I01
+372,Rimsdorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+373,Ringeldorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+374,Ringendorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+375,Rittershoffen,c,Pôle de psychiatrie infanto-juvénile 67I02
+376,Roeschwoog,c,Pôle de psychiatrie infanto-juvénile 67I01
+377,Rohr,c,Pôle de psychiatrie infanto-juvénile 67I02
+378,Rohrwiller,c,Pôle de psychiatrie infanto-juvénile 67I01
+379,Romanswiller,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+380,Roppenheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+381,Rosenwiller,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+382,Rosheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+383,Rossfeld,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+384,Rosteig,c,Pôle de psychiatrie infanto-juvénile 67I02
+385,Rothau,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+386,Rothbach,c,Pôle de psychiatrie infanto-juvénile 67I02
+387,Rott,c,Pôle de psychiatrie infanto-juvénile 67I01
+388,Rottelsheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+389,Rountzenheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+390,Russ,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+391,Saales,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+392,Saasenheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+393,Saessolsheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+394,Saint-Blaise-la-Roche,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+395,Saint-Jean-Saverne,c,Pôle de psychiatrie infanto-juvénile 67I02
+396,Saint-Martin,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+397,Saint-Maurice,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+398,Saint-Nabor,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+399,Saint-Pierre,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+400,Saint-Pierre-Bois,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+401,Salenthal,c,Pôle de psychiatrie infanto-juvénile 67I02
+402,Salmbach,c,Pôle de psychiatrie infanto-juvénile 67I01
+403,Sand,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+404,Sarre-Union,c,Pôle de psychiatrie infanto-juvénile 67I02
+405,Sarrewerden,c,Pôle de psychiatrie infanto-juvénile 67I02
+406,Saulxures,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+407,Saverne,c,Pôle de psychiatrie infanto-juvénile 67I02
+408,Schaeffersheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+409,Schaffhouse-près-Seltz,c,Pôle de psychiatrie infanto-juvénile 67I01
+410,Schaffhouse-sur-Zorn,c,Pôle de psychiatrie infanto-juvénile 67I02
+411,Schalkendorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+412,Scharrachbergheim-Irmstett,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+413,Scheibenhard,c,Pôle de psychiatrie infanto-juvénile 67I01
+414,Scherlenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+415,Scherwiller,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+416,Schillersdorf,c,Pôle de psychiatrie infanto-juvénile 67I02
+417,Schiltigheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+418,Schirmeck,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+419,Schirrhein,c,Pôle de psychiatrie infanto-juvénile 67I02
+420,Schirrhoffen,c,Pôle de psychiatrie infanto-juvénile 67I02
+421,Schleithal,c,Pôle de psychiatrie infanto-juvénile 67I01
+422,Schnersheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+423,Schoenau,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+424,Schoenbourg,c,Pôle de psychiatrie infanto-juvénile 67I02
+425,Schoenenbourg,c,Pôle de psychiatrie infanto-juvénile 67I01
+426,Schopperten,c,Pôle de psychiatrie infanto-juvénile 67I02
+427,Schweighouse-sur-Moder,c,Pôle de psychiatrie infanto-juvénile 67I02
+428,Schwenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+429,Schwindratzheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+430,Schwobsheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+431,Seebach,c,Pôle de psychiatrie infanto-juvénile 67I01
+433,Seltz,c,Pôle de psychiatrie infanto-juvénile 67I01
+434,Sermersheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+435,Sessenheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+436,Siegen,c,Pôle de psychiatrie infanto-juvénile 67I01
+437,Siewiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+438,Siltzheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+439,Singrist,c,Pôle de psychiatrie infanto-juvénile 67I02
+440,Solbach,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+441,Souffelweyersheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+442,Soufflenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+443,Soultz-les-Bains,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+444,Soultz-sous-Forêts,c,Pôle de psychiatrie infanto-juvénile 67I02
+445,Sparsbach,c,Pôle de psychiatrie infanto-juvénile 67I02
+446,Stattmatten,c,Pôle de psychiatrie infanto-juvénile 67I01
+447,Steige,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+448,Steinbourg,c,Pôle de psychiatrie infanto-juvénile 67I02
+449,Steinseltz,c,Pôle de psychiatrie infanto-juvénile 67I01
+450,Still,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+451,Stotzheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+452,Struth,c,Pôle de psychiatrie infanto-juvénile 67I02
+453,Stundwiller,c,Pôle de psychiatrie infanto-juvénile 67I01
+454,Stutzheim-Offenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+455,Sundhouse,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+456,Surbourg,c,Pôle de psychiatrie infanto-juvénile 67I02
+432,Sélestat,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+457,Thal-Drulingen,c,Pôle de psychiatrie infanto-juvénile 67I02
+458,Thal-Marmoutier,c,Pôle de psychiatrie infanto-juvénile 67I02
+459,Thanvillé,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+460,Tieffenbach,c,Pôle de psychiatrie infanto-juvénile 67I02
+461,Traenheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+462,Triembach-au-Val,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+463,Trimbach,c,Pôle de psychiatrie infanto-juvénile 67I01
+464,Truchtersheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+465,Uberach,c,Pôle de psychiatrie infanto-juvénile 67I02
+466,Uhlwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+467,Uhrwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+468,Urbeis,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+469,Urmatt,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+470,Uttenheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+471,Uttenhoffen,c,Pôle de psychiatrie infanto-juvénile 67I02
+472,Uttwiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+473,Valff,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+474,Vendenheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+475,Villé,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+476,Voellerdingen,c,Pôle de psychiatrie infanto-juvénile 67I02
+477,Volksberg,c,Pôle de psychiatrie infanto-juvénile 67I02
+478,Wahlenheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+479,Walbourg,c,Pôle de psychiatrie infanto-juvénile 67I02
+480,Waldersbach,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+481,Waldhambach,c,Pôle de psychiatrie infanto-juvénile 67I02
+482,Waldolwisheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+483,Waltenheim-sur-Zorn,c,Pôle de psychiatrie infanto-juvénile 67I02
+484,Wangen,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+485,Wangenbourg-Engenthal,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+486,Wasselonne,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+487,Weinbourg,c,Pôle de psychiatrie infanto-juvénile 67I02
+488,Weislingen,c,Pôle de psychiatrie infanto-juvénile 67I02
+489,Weitbruch,c,Pôle de psychiatrie infanto-juvénile 67I02
+490,Weiterswiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+491,Westhoffen,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+492,Westhouse,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+493,Westhouse-Marmoutier,c,Pôle de psychiatrie infanto-juvénile 67I02
+494,Weyer,c,Pôle de psychiatrie infanto-juvénile 67I02
+495,Weyersheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+496,Wickersheim-Wilshausen,c,Pôle de psychiatrie infanto-juvénile 67I02
+497,Wildersbach,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+498,Willgottheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+499,Wilwisheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+500,Wimmenau,c,Pôle de psychiatrie infanto-juvénile 67I02
+501,Windstein,c,Pôle de psychiatrie infanto-juvénile 67I02
+502,Wingen,c,Pôle de psychiatrie infanto-juvénile 67I01
+503,Wingen-sur-Moder,c,Pôle de psychiatrie infanto-juvénile 67I02
+504,Wingersheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+505,Wintershouse,c,Pôle de psychiatrie infanto-juvénile 67I02
+506,Wintzenbach,c,Pôle de psychiatrie infanto-juvénile 67I01
+507,Wintzenheim-Kochersberg,c,Pôle de psychiatrie infanto-juvénile 67I02
+508,Wisches,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+509,Wissembourg,c,Pôle de psychiatrie infanto-juvénile 67I01
+510,Wissembourg,c,Pôle de psychiatrie infanto-juvénile 67I01
+511,Witternheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein"
+512,Wittersheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+513,Wittisheim,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+514,Wiwersheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+515,Woerth,c,Pôle de psychiatrie infanto-juvénile 67I02
+516,Wolfisheim,c,Pôle de psychiatrie infanto-juvénile 67I01
+517,Wolfskirchen,c,Pôle de psychiatrie infanto-juvénile 67I02
+518,Wolschheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+519,Wolxheim,c,"Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim"
+520,Zehnacker,c,Pôle de psychiatrie infanto-juvénile 67I02
+521,Zeinheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+522,Zellwiller,c,"Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat"
+523,Zinswiller,c,Pôle de psychiatrie infanto-juvénile 67I02
+524,Zittersheim,c,Pôle de psychiatrie infanto-juvénile 67I02
+525,Zoebersdorf,c,Pôle de psychiatrie infanto-juvénile 67I02
