@@ -2380,7 +2380,16 @@ COMMUNE_TOOLS: dict[str, dict] = {
             # In the Marne since 2017.
             "Gernicourt (02344)": None,
         },
-        "cmps": {},
+        "cmps": {
+            # The F2RSM swaps the Boulonnais adult sectors: its 62G03 communes
+            # (Alincthun, Wimille...) are 62G04 for the ARS (novembre 2023) and
+            # ANAP, its 62G04 ones (Baincthun, Desvres...) 62G03.
+            "62G03": "62G04",
+            "62G04": "62G03",
+            # One code for the EPSM de la Somme's three adult sectors around
+            # Amiens: its 80G01 communes are exactly ANAP's 80G01, 80G02 and 80G08.
+            "80G01": "80G01+80G02+80G08",
+        },
     },
 }
 
