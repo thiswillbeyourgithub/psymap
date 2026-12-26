@@ -231,6 +231,7 @@ being reviewed. Each one is parsed by its own module:
 - "cesame-cmp-doue-en-anjou": transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).
 - "ch-cholet-sante-mentale-adulte": transcribed_cmps.py (Maine-et-Loire, web page).
 - "ch-saumur-pedopsychiatrie": transcribed_cmps.py (Maine-et-Loire, web page).
+- "ch-daumezon-communes-par-secteur", "ch-saumur-communes-secteurs": commune_checks.py (Loire-Atlantique 44G07 to 44G09 and 44I03, the PDF prints G06 to G08 and I03; Maine-et-Loire adults 49G06, 49G07, 49G10; data/commune-checks.csv).
 - "ch-gdaumezon-pole-44g06", "-44g07", "-44g08": transcribed_cmps.py (Loire-Atlantique, web pages).
 - "epsm-caen-annuaire-structures", "epsm-caen-pole-pedopsychiatrie": transcribed_cmps.py (Calvados, web pages).
 - "bon-sauveur-alby-*", "ch-lavaur-*": transcribed_cmps.py (Tarn, web pages, one per CMP).
@@ -532,6 +533,7 @@ being reviewed. Each one is parsed by its own module:
 - "ptsm83-cmp-la-seyne-2023", "ptsm83-cmp-brignoles-2023", "ptsm83-cmp-hyeres-2023", "ptsm83-cmp-cuers-2023": commune_checks.py (CMP pages of the PTSM du Var directory run by the CoDES 83, modified October 2023: La Seyne prints « G 04 » and « G 05 » with their communes, Aigue-Marine « G06 », Hyères « G 07 »; the Cuers CMP of CH Pierrefeu prints no code, a hospital-level row over 83G06 to 83G09; data/commune-checks.csv).
 - "ars-guadeloupe-carte-2018": commune_checks.py (« La sectorisation psychiatrique en Guadeloupe », DIM of the EPSM de la Guadeloupe, July 2018, published by ARS Guadeloupe, p1 with a text layer: each block « EPSM-G: Secteur 96G0n » then its communes, « Les Saintes » and « Marie-Galante » read as their communes; 96G06 lacks Morne-à-l'Eau, named only by its CMP; data/commune-checks.csv).
 - "ch-cadillac-cmp-*", "ch-cadillac-cmpea-*", "ch-cadillac-cmppe-*", "dac33-cmp-lesparre", "dac33-cmp-castelnau", "dac33-cmp-biganos", "dac33-cmp-langon", "dac33-cmp-merignac", "dac33-cmp-pessac", "dac33-cmp-talence", "dac33-cmp-eysines": commune_checks.py (CH de Cadillac CMP, CMPEA and CMPPE leaflets of 2024 to 2026, dated by their file names, and DAC 33 directory CMP cards, « Liste des communes »: no sector printed, code from the communes like the other DAC rows, all CH de Cadillac codes of the age when no code holds 85% of them; data/commune-checks.csv).
+- "ch-perrens-guide-elus-gironde-2023": commune_checks.py (Gironde adults, guide for elected officials of CH Charles Perrens, November 2023, p12: map whose commune names are text and whose fill colour gives the hospital (Perrens, Cadillac, Libourne), read visually, hospital-level rows; Bordeaux left out, split; data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -6153,6 +6155,25 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "c84d72b0f38be31baf1dff26e2530d9f90d10640c12ce9b0b53fcc2a76ce3b5c",
         "file": "ch-saumur-pedopsychiatrie-2026.html",
+    },
+    "ch-daumezon-communes-par-secteur": {
+        "name": "« Communes desservies par l'établissement », liste des communes par secteur, CH Georges Daumézon, mise à jour du 19 novembre 2020",
+        "title": "CH Daumézon, communes par secteur 2020",
+        "edition": "novembre 2020",
+        "url": "https://ch-gdaumezon.fr/documents/Sectorisation_Liste_Communes_Par_Secteur.pdf",
+        "archive": "https://web.archive.org/web/20210803040319id_/http://ch-gdaumezon.fr/documents/Sectorisation_Liste_Communes_Par_Secteur.pdf",
+        "pinned": "archive",
+        "sha256": "1f28e152a92be460b287274b177157e81bf3a0adb27e9509de2d901809d15183",
+        "file": "ch-daumezon-communes-par-secteur-2020.pdf",
+    },
+    "ch-saumur-communes-secteurs": {
+        "name": "« Communes relevant du secteur VI / VII / X », CH de Saumur, psychiatrie adulte",
+        "title": "CH de Saumur, communes des secteurs adultes",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-saumur.fr/sites/default/files/media/2025-12/secteur-de-rattachement.pdf",
+        "archive_pending": True,
+        "sha256": "34e4d34676ca5820b01fffbf76f5a9e66f6646a63fa1bb2639b6d202fea96701",
+        "file": "ch-saumur-communes-secteurs-2026.pdf",
     },
     # Loire-Atlantique. Pages des pôles du CH Georges Daumézon : chacune nomme un
     # « pôle 44 G 0N » dont la liste de communes est celle du 44G0(N+1) de l'ANAP ;
@@ -13514,6 +13535,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "f25ac7e87f6a9e798bb2012f8b9e2ec7927ca246fa34c86a4638d6a895a8847f",
         "file": "ch-cadillac-cmppe-cenon-2025.pdf",
+    },
+    "ch-perrens-guide-elus-gironde-2023": {
+        "name": "« La santé mentale. Guide pratique à l'attention des élus de Gironde », CH Charles Perrens, version de novembre 2023",
+        "title": "CH Charles Perrens, guide santé mentale des élus de Gironde 2023",
+        "edition": "novembre 2023",
+        "url": "https://www.ch-perrens.fr/sites/ch-perrens.fr/files/2024-04/guide-sante-mentale-elus-gironde-nov-2023_compressed%20%281%29.pdf",
+        "archive_pending": True,
+        "sha256": "1a49b108881084288cb19628b86fdf278c865e2614294b40e9406ac42bedb79d",
+        "file": "ch-perrens-guide-elus-gironde-2023.pdf",
     },
     "ch-cadillac-cmpea-cadillac": {
         "name": "Centre hospitalier de Cadillac",
