@@ -518,6 +518,7 @@ being reviewed. Each one is parsed by its own module:
 - "cls-esterel-diag-2024", "cls-pays-martigues-2022": commune_checks.py (local health contract documents hosted by ARS PACA, hospital level: Estérel Côte d'Azur Agglomération diagnostic, sent to the préfecture on 17 December 2024, p4 lists its five communes and p58 says psychiatry is sectorised and CH Fréjus/Saint-Raphaël covers them, Les Adrets-de-l'Estérel left out of the adult row because the Dracénie decision puts it there; Pays de Martigues CLS 2022-2027, p24 lists its three communes and p35 says CH de Martigues holds a « monopole » in psychiatry there; data/commune-checks.csv).
 - "epsm-guadeloupe-adulte": commune_checks.py too (the « Communes desservies » of 96G01 to 96G05, « les Saintes » and « Marie-Galante » read as their communes; data/commune-checks.csv).
 - "epsm-guadeloupe-livret-2025": commune_checks.py (EPSM de la Guadeloupe welcome booklet, June 2025, « Secteur 96G0x ... communes desservies » pages 15 to 22, the only source naming Morne-à-l'Eau in 96G06; data/commune-checks.csv).
+- "onisep-guadeloupe-ebep-2018": commune_checks.py (Onisep guide « Scolariser les élèves à besoins éducatifs particuliers » of the académie de Guadeloupe, December 2018, p47: communes per child CMP, tied to 96I01 and 96I02 through the CMPs of epsm-guadeloupe-infanto; « Les Saintes » and « Marie-Galante » read as their communes, « Dehaies » is Deshaies; data/commune-checks.csv).
 - "cls-vallee-bruche-2021": commune_checks.py (CLS 2021-2026 of the Communauté de communes de la Vallée de la Bruche, signed 20 December 2021: p10 says the CcVB « relève du pôle de psychiatrie général 67G06 » of EPSAN and of CH d'Erstein for children; its 26 communes are printed only on the p9 map, so the source is marked scanned: they were read on the map and checked against the EPCI's members on geo.api.gouv.fr; data/commune-checks.csv).
 - "chsm-nice-pe-2024", "chsm-nice-pe-2018": commune_checks.py (projets d'établissement of the Hôpital Sainte-Marie de Nice: the 2024-2028 one, p16, gives the communes of « secteurs 11 et 12 », « secteur 13 » and « la partie du secteur 6 et le secteur 8 »; the 2018-2022 one, p46, gives its infra-territoires without sector numbers, a hospital-level row over its seven adult sectors).
 - "ghtpsy-poste-59g20-2025": commune_checks.py (job profile of the GHT de psychiatrie Nord-Pas-de-Calais, August 2025: « Le Secteur 59G20 regroupe les populations des communes de ... »; Lomme, an associated commune of Lille, is left out).
@@ -10265,6 +10266,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "7e815e7043ecb0ddc5e74318e05ef6452567a6e1a5157831de0c5660312dbbb6",
         "file": "epsm-guadeloupe-livret-2025.pdf",
+    },
+    "onisep-guadeloupe-ebep-2018": {
+        "name": "guide Onisep « Scolariser les élèves à besoins éducatifs particuliers » en Guadeloupe, académie de Guadeloupe, décembre 2018",
+        "title": "Guide EBEP Onisep Guadeloupe",
+        "edition": "décembre 2018",
+        "url": "https://www.ac-guadeloupe.fr/sites/default/files/documents/www_guideebepmodif.pdf",
+        "archive_pending": True,
+        "sha256": "bd51f70c21ef945588ffca1a48fc5a52756db95c04a177d2fae7d5b86f3d5e5d",
+        "file": "onisep-guadeloupe-ebep-2018.pdf",
     },
     "epsm-guadeloupe-infanto": {
         "name": "« L'offre de soins en psychiatrie infanto-juvénile », site de l'EPSM de Guadeloupe, novembre 2026",
