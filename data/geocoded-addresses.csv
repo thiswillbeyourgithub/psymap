@@ -2,7 +2,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 01,01440 Viriat,46.24853,5.22711,0.94,municipality,,01440,Viriat,,01451
 01,"1, rue Tony Ferret, 01000 Bourg-en-Bresse",46.19560,5.23034,0.97,housenumber,rue tony ferret,01000,Bourg-en-Bresse,,01053
 01,"1, rue du 23eme Ri, 01000 Bourg-en-Bresse",46.19743,5.27336,0.66,housenumber,rue du berry,01000,Bourg-en-Bresse,,01053
+01,"10 Bis, Avenue Georges Clémenceau, 01100 Oyonnax",46.25636,5.65157,0.90,housenumber,Avenue Georges Clemenceau,01100,Oyonnax,,01283
 01,"10 bis, avenue G. Clemenceau, 01100 Oyonnax",46.25636,5.65157,0.75,housenumber,Avenue Georges Clemenceau,01100,Oyonnax,,01283
+01,"11, Rue de Genève, 01210 Ferney-Voltaire",46.25503,6.11155,0.96,housenumber,Rue de Genève,01210,Ferney-Voltaire,,01160
 01,"11, rue de Geneve, 01210 Ferney-Voltaire",46.25503,6.11155,0.96,housenumber,Rue de Genève,01210,Ferney-Voltaire,,01160
 01,121 rue Owen Denis Johnson 01400 Châtillon sur Chalaronne,46.11970,4.95383,0.95,housenumber,Rue Owen Denis Johnson,01400,Châtillon-sur-Chalaronne,,01093
 01,"13, chemin du Levant, 01210 Ferney-Voltaire",46.25984,6.11500,0.89,street,Chemin du Levant,01210,Ferney-Voltaire,,01160
@@ -10,7 +12,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 01,"14, rue de l'Ecole, 01000 Bourg-en-Bresse",46.20819,5.22679,0.96,housenumber,rue de l'école,01000,Bourg-en-Bresse,,01053
 01,18 rue du 23ème Régiment d'Infanterie 01000 Bourg-en-Bresse,48.12103,-1.68887,0.62,housenumber,Rue du 410ème Régiment d'Infanterie,35000,Rennes,,35238
 01,2 rue Honoré de Balzac 01700 Saint Maurice-de-Beynost,45.82877,4.98135,0.95,housenumber,Rue Honoré de Balzac,01700,Saint-Maurice-de-Beynost,,01376
-01,"2, avenue Saint-Exupery, 01200 Valserhône",46.10880,5.81761,0.97,housenumber,Avenue Saint-Exupéry,01200,Valserhône,Bellegarde-sur-Valserine,01033
+01,"2, Avenue St Exupéry, 01200 Valserhône",46.10880,5.81761,0.85,housenumber,Avenue Saint-Exupéry,01200,Valserhône,Bellegarde-sur-Valserine,01033
 01,284 avenue de la Gare 01120 Montluel,45.84932,5.05747,0.96,housenumber,Avenue de la Gare,01120,Montluel,,01262
 01,"284, avenue de la Gare, 01120 Montluel",45.84932,5.05747,0.96,housenumber,Avenue de la Gare,01120,Montluel,,01262
 01,289 A avenue Dubanchet 01400 Châtillon sur Chalaronne,46.12326,4.95379,0.91,housenumber,Avenue Dubanchet,01400,Châtillon-sur-Chalaronne,,01093
@@ -203,6 +205,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 10,"32 rue Alexandre Hugot, 10500 Brienne-la-Vieille",48.37221,4.53019,0.95,housenumber,Rue Alexandre Hugot,10500,Brienne-la-Vieille,,10063
 10,"34 rue de la paix, 10000 Troyes",48.30177,4.06942,0.98,housenumber,Rue de la Paix,10000,Troyes,,10387
 10,"36 avenue Pasteur, 10000 Troyes",48.29965,4.06564,0.98,housenumber,Avenue Pasteur,10000,Troyes,,10387
+10,"4 rue du Stade, 10110 Bar-sur-Seine",48.11972,4.37461,0.96,housenumber,Rue Du Stade,10110,Bar-sur-Seine,,10034
 10,"5 rue Fort Chevreuse (Entrée par le 19/21 avenue Pasteur), 10000 Troyes",,,0.00,,,,,,
 10,"77 rue de Preize, 10000 Troyes",48.30482,4.07079,0.98,housenumber,Rue de Preize,10000,Troyes,,10387
 10,"90 Avenue Pasteur, 10000 Troyes",48.30227,4.06347,0.98,housenumber,Avenue Pasteur,10000,Troyes,,10387
@@ -670,7 +673,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 29,"51, rue Louis Pasteur, 29390 Scaër",48.02496,-3.69461,0.96,housenumber,Rue Louis Pasteur,29390,Scaër,,29274
 29,"52 rue du Couëdic, 29130 Quimperlé",47.87630,-3.55145,0.86,housenumber,Rue du Couédic,29300,Quimperlé,,29233
 29,"55 rue Jules Guesde, 29200 Brest",48.39387,-4.47115,0.98,housenumber,Rue Jules Guesde,29200,Brest,,29019
-29,"55, rue Jules Guesde, 29200 Brest",48.39387,-4.47115,0.98,housenumber,Rue Jules Guesde,29200,Brest,,29019
 29,"56 rue de Saint-Mathieu, 29290 Saint-Renan",48.43034,-4.62337,0.90,housenumber,Rue Saint Mathieu,29290,Saint-Renan,,29260
 29,"6 ter rue Émile Zola, 29390 Scaër",48.02677,-3.70263,0.87,housenumber,Rue Emile Zola,29390,Scaër,,29274
 29,"6, quai Anatole France, 29770 Audierne",48.02376,-4.53775,0.96,housenumber,Quai Anatole France,29770,Audierne,Audierne,29003
@@ -689,6 +691,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 29,"Rue des Cieux, 29690 Huelgoat",48.36161,-3.74694,0.96,street,Rue des Cieux,29690,Huelgoat,,29081
 29,"allée de Kerdéoser, 29600 Saint-Martin-des-Champs",48.57963,-3.85028,0.88,street,Allée de Kerdéozer,29600,Saint-Martin-des-Champs,,29254
 29,"rue des Cieux, 29690 Huelgoat",48.36161,-3.74694,0.96,street,Rue des Cieux,29690,Huelgoat,,29081
+29,"rue des Myosotis, 29280 Plouzané",48.37376,-4.58446,0.96,street,Rue des Myosotis,29280,Plouzané,,29212
 2A,"1 rue de la Marina, Quai l'Herminier 20110 Propriano",41.67627,8.89780,0.65,housenumber,Quai l'Herminier,20110,Propriano,,2A249
 2A,"1, rue de la Marine, Quai l Herminier, 20110 Propriano",41.67627,8.89780,0.65,housenumber,Quai l'Herminier,20110,Propriano,,2A249
 2A,11 Boulevard Fred Scaramoni 20000 Ajaccio,41.91518,8.72759,0.89,housenumber,Boulevard Fred Scamaroni,20000,Ajaccio,,2A004
@@ -1111,8 +1114,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 40,"maison de retraite, 174 Av. de l’hôpital, Gabarret",43.98555,0.00303,0.77,housenumber,Avenue de l'Hôpital,40310,Gabarret,,40102
 40,"maison de retraite, 5 rue Gourgues, Geaune",43.64076,-0.37707,0.95,housenumber,Rue Gourgues,40320,Geaune,,40110
 41,"10, rue des Charmes, 41300 Salbris",47.42468,2.05997,0.96,housenumber,Rue des Charmes,41300,Salbris,,41232
-41,"103, H   Rue Jean Moulin, 41100 Vendôme",47.80456,1.04761,0.74,housenumber,Avenue Jean Moulin,41100,Vendôme,,41269
-41,"103, H  Rue Jean Moulin, 41100 Vendôme",47.80456,1.04761,0.74,housenumber,Avenue Jean Moulin,41100,Vendôme,,41269
+41,103 avenue Jean Moulin 41100 Vendôme,47.80475,1.04763,0.97,housenumber,Avenue Jean Moulin,41100,Vendôme,,41269
 41,"14, avenue de l Europe, 41600 Lamotte-Beuvron",47.58743,2.01615,0.95,housenumber,Avenue de l'Europe,41600,Lamotte-Beuvron,,41106
 41,"149 bd Roosevelt, 41100 Vendôme",47.80179,1.05662,0.57,housenumber,Boulevard du Président Roosevelt,41100,Vendôme,,41269
 41,"2, place du Mail, 41170 Mondoubleau",47.98231,0.89684,0.94,housenumber,Place du Mail,41170,Mondoubleau,,41143
@@ -1126,6 +1128,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 41,"50 Rue Florimond Robertet, Blois",47.58092,1.32339,0.97,housenumber,Rue Florimond Robertet,41000,Blois,,41018
 41,"51, rue des Capucins, 41200 Romorantin-Lanthenay",47.35765,1.73395,0.97,housenumber,Rue des Capucins,41200,Romorantin-Lanthenay,,41194
 41,"7, impasse Saint Hilaire, 41500 Mer",47.70024,1.50729,0.62,street,Impasse de la Fontaine Saint Hilaire,41500,Mer,,41136
+41,8 rue Roger Salengro 41100 St Ouen,47.81846,1.07816,0.83,housenumber,Rue Roger Salengro,41100,Saint-Ouen,,41226
 41,"84 avenue de Paris, Romorantin-Lanthenay",47.38030,1.73698,0.97,housenumber,Avenue de Paris,41200,Romorantin-Lanthenay,,41194
 41,"84, avenue de Paris, 41200 Romorantin-Lanthenay",47.38030,1.73698,0.97,housenumber,Avenue de Paris,41200,Romorantin-Lanthenay,,41194
 41,"85 Rue du Foix, 41000 Blois",47.58005,1.32438,0.97,housenumber,Rue du Foix,41000,Blois,,41018
@@ -1358,6 +1361,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 50,"Rue Elisabeth de Surville, 50000 SAINT-LÔ",49.11216,-1.09520,0.96,street,Rue Élisabeth de Surville,50000,Saint-Lô,,50502
 50,"place de Bretagne, 50600 Saint-Hilaire-du-Harcouët",48.57061,-1.09581,0.95,street,Place de Bretagne,50600,Saint-Hilaire-du-Harcouët,Saint-Hilaire-du-Harcouët,50484
 50,"rue de la Barberie, 50400 Granville",48.83529,-1.58153,0.96,street,Rue de la Barberie,50400,Granville,,50218
+51,"1 Rue de l’Université, 51100 Reims",49.25321,4.03642,0.97,housenumber,Rue de l'Université,51100,Reims,,51454
 51,"1, rue Brûlé-Barbey, 51170 Fismes",49.30877,3.68069,0.96,housenumber,Rue Brule Barbey,51170,Fismes,,51250
 51,"11 rue des Écoles, 51170 Fismes",49.30854,3.68217,0.95,housenumber,Rue des Ecoles,51170,Fismes,,51250
 51,"14, quai Notre Dame, 51000 Châlons-en-Champagne",48.95851,4.36215,0.96,housenumber,Quai Notre-Dame,51000,Châlons-en-Champagne,,51108
@@ -1369,6 +1373,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 51,"394, bd d'Holbeach, 51120 Sézanne",48.72334,3.73424,0.75,housenumber,Boulevard d’Holbeach,51120,Sézanne,,51535
 51,"40, rue Talleyrand, 51100 Reims",49.25607,4.02876,0.89,housenumber,Rue de Talleyrand,51100,Reims,,51454
 51,"41, rue Pierre Bayen, 51000 Châlons-en-Champagne",48.96134,4.36383,0.97,housenumber,Rue Pierre Bayen,51000,Châlons-en-Champagne,,51108
+51,"44 Boulevard Charles Arnould, 51100 Reims",49.26880,4.01928,0.98,housenumber,Boulevard Charles Arnould,51100,Reims,,51454
 51,"72 rue Aristide Briand, 51120 Sézanne",48.72644,3.72615,0.56,housenumber,Rue de Broyes,51120,Sézanne,,51535
 51,"Centre Clairmarais, 10, rue Gaston Boyer, 51100 Reims",49.26155,4.02059,0.97,housenumber,Rue Gaston Boyer,51100,Reims,,51454
 51,"Centre de Jour, 11 bis, Rue de la Pépinière, 51300 Vitry-le-François",48.71678,4.58580,0.91,housenumber,Rue de la Pépinière,51300,Vitry-le-François,,51649
@@ -1407,6 +1412,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 53,Pôle de Santé de Craon,43.71783,4.78375,0.42,locality,,13520,Paradou,,13068
 54,"1 Bd de Riolle, 54700 Pont-à-Mousson",48.90090,6.05204,0.72,housenumber,Boulevard de Riolles,54700,Pont-à-Mousson,,54431
 54,"13 Rue de la Charrue, 54210 Saint-Nicolas-de-Port",48.63324,6.30218,0.96,housenumber,Rue de la Charrue,54210,Saint-Nicolas-de-Port,,54483
+54,"14 Rue René Dorme, 54150 Val de Briey",49.24612,5.93702,0.96,housenumber,Rue René Dorme,54150,Val de Briey,Briey,54099
 54,"16-18 Rue de Lasalle, 54340 Pompey",48.76411,6.11999,0.87,housenumber,Rue de Lasalle,54340,Pompey,,54430
 54,"17, rue de Sete, 54260 Longuyon",49.44726,5.59916,0.96,housenumber,Rue de Sète,54260,Longuyon,,54322
 54,"18, rue de Deauville, 54260 Longuyon",49.44705,5.60025,0.96,housenumber,Rue de Deauville,54260,Longuyon,,54322
@@ -1467,6 +1473,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 56,"Sarzeau (56370), Domaine de Rhuys, 1A rue Adrien Régent",47.52779,-2.76353,0.59,housenumber,Rue Adrien Régent,56370,Sarzeau,,56240
 56,"Vannes (56000), Beaupré-Lalande, 3 rue Blaise Pascal",47.65642,-2.73724,0.60,housenumber,Rue Blaise Pascal,56000,Vannes,,56260
 56,"Vannes (56000), Laroiseau, 11 rue Anita Conti",47.67155,-2.78577,0.67,housenumber,Rue Anita Conti,56000,Vannes,,56260
+57,"1 rue Nicolas Jung, 57050 Metz",49.13318,6.15451,0.97,housenumber,Rue Nicolas Jung,57050,Metz,,57463
 57,"1, rue de l'Hotel de Ville, 57380 Faulquemont",49.04855,6.59470,0.95,housenumber,Rue de l'Hôtel de Ville,57380,Faulquemont,,57209
 57,"1, rue de la Poterne, 57100 THIONVILLE",49.35665,6.16581,0.96,housenumber,Rue de la Poterne,57100,Thionville,,57672
 57,"100 route de Thionville, 57050 Metz",49.13849,6.16719,0.72,housenumber,Avenue de Thionville,57050,Metz,,57463
