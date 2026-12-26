@@ -117,6 +117,10 @@ OCCITANIE_RENAMES = {"Caychax (09088)": "Caychax-et-Senconac", "Saint-Amans (092
 # The zones of the ARS Auvergne-Rhône-Alpes layers in a department where their
 # hospital holds no sector, for both ages (see "ars-aura-adultes").
 AURA_DROPPED = {"AIN (74)": None, "ARDECHE-DROME PRIVAS (26)": None, "ARDECHE-DROME PRIVAS (42)": None, "DROME-VIVARAIS (07)": None, "HTE LOIRE (15)": None, "LOIRE ROANNE (03)": None}
+# The sectors of the CH de Montfavet, all in the Vaucluse, for its pôles of
+# several sectors.
+MONTFAVET_ADULTS = "84G01+84G02+84G03+84G04+84G05+84G06+84G07"
+MONTFAVET_CHILDREN = "84I01+84I02"
 COMMUNE_TOOLS: dict[str, dict] = {
     "pp33-secteurs": {
         "name": "recherche de secteur du GCS Psychiatrie Publique 33",
@@ -919,6 +923,45 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "CMP de Lambec": "13I09",
             "CMP de l'Arc": "13I07+13I09",
             "CMP le Trident": "13I09",
+        },
+    },
+    "montfavet-communes": {
+        "name": "recherche « Comment et où consulter ? » du CH de Montfavet",
+        "title": "CH de Montfavet",
+        # dateModified of the page (JSON-LD): 2026-11-09.
+        "edition": "novembre 2026",
+        "url": "https://www.ch-montfavet.fr/votre-parcours/comment-et-ou-consulter/",
+        # A POST form: the link opens the search.
+        "link": "https://www.ch-montfavet.fr/votre-parcours/comment-et-ou-consulter/",
+        # "{}" is the commune name of the search, stored as the check's page.
+        "at": "commune « {} » de la recherche",
+        "sha256": "5f3c595f4dab15d17cb6fd2405c49a9fd2e505c13ce7dfef762fb0d2ba08258f",
+        "file": commune_tool_file("montfavet"),
+        "depts": ["13", "84"],
+        # The Bouches-du-Rhône is mostly other hospitals', Pertuis is not
+        # listed and a few communes answer no pôle (Lapalud, Althen-des-Paluds).
+        "partial": True,
+        # Former names of the tool -> commune of today.
+        "renames": {
+            "Althen-les-Paluds": "Althen-des-Paluds",
+            "Castellet": "Castellet-en-Luberon",
+        },
+        # The answer is a pôle, with all its structures, the child one for the
+        # whole hospital. In the Bouches-du-Rhône, the adult communes of the
+        # Grand Avignon Alpilles pôle are those of the CMP L'Acampado
+        # (Châteaurenard) and the CMP of Saint-Rémy, the 13G27 of the map (see
+        # the Santé.fr page of L'Acampado in pdf_sources.py); those of the
+        # Luberon-Val de Durance pôle (Orgon, Plan-d'Orgon, Sénas, its CMPs in
+        # the Vaucluse) are left out. The other pôles span several sectors of
+        # the hospital: hospital level.
+        "cmps": {
+            "Pôle Grand Avignon Alpilles (13)": "13G27",
+            "Pôle Luberon-Val de Durance (13)": None,
+            "Pôle Grand Avignon Alpilles (84)": MONTFAVET_ADULTS,
+            "Pôle Luberon-Val de Durance (84)": MONTFAVET_ADULTS,
+            "Pôle des Aigues et du Ventoux (84)": MONTFAVET_ADULTS,
+            "Pôle de psychiatrie de l’enfant et de l’adolescent (13)": MONTFAVET_CHILDREN,
+            "Pôle de psychiatrie de l’enfant et de l’adolescent (84)": MONTFAVET_CHILDREN,
         },
     },
     "loiret-communes": {

@@ -82,6 +82,19 @@ def postcodes(communes: dict[str, list[dict]]) -> dict[tuple[str, str], str]:
     return {(d, normalize_name(c["nom"])): c["codesPostaux"][0] for d, found in communes.items() for c in found}
 
 
+def label_postcode(name: str, postcode: dict[tuple[str, str], str], depts: list[str]) -> str | None:
+    """
+    The postcode of a commune name in the only one of `depts` having it,
+    None if none or several do.
+
+    >>> codes = {("34", "ganges"): "34190", ("30", "sauve"): "30610", ("34", "fos"): "34320", ("30", "fos"): "30000"}
+    >>> [label_postcode(n, codes, ["34", "30"]) for n in ("GANGES", "SAUVE", "FOS", "NULLE PART")]
+    ['34190', '30610', None, None]
+    """
+    found = [postcode[d, normalize_name(name)] for d in depts if (d, normalize_name(name)) in postcode]
+    return found[0] if len(found) == 1 else None
+
+
 def split_part(label: str) -> tuple[str, str]:
     """
     Split a guide commune label into the commune and the part of it.

@@ -51,7 +51,7 @@ from loguru import logger
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
-from communes import normalize_name, postcodes  # noqa: E402
+from communes import label_postcode, postcodes  # noqa: E402
 from downloads import get  # noqa: E402
 from paths import COMMUNES_FILE  # noqa: E402
 
@@ -113,9 +113,9 @@ def main(delay: float) -> None:
                 logger.info(f"{age} {label!r}: left out")
                 continue
             name = SOURCE["renames"].get(label, label)
-            codes = [postcode[d, normalize_name(name)] for d in SOURCE["depts"] if (d, normalize_name(name)) in postcode]
-            if len(codes) != 1:
-                logger.warning(f"{age} {label!r}: {len(codes)} communes {name!r}, add it to renames; skipped")
+            code = label_postcode(name, postcode, SOURCE["depts"])
+            if code is None:
+                logger.warning(f"{age} {label!r}: no single commune {name!r}, add it to renames; skipped")
                 continue
             time.sleep(delay)
             answer = payload(get(file_url("GetSectorisationInformation", f"{{type:{number}, idSecteur:{entry['Id']}}}"), tries=4))
@@ -123,7 +123,7 @@ def main(delay: float) -> None:
             if not cmps:
                 logger.warning(f"{age} {label!r}: no CMP, skipped")
                 continue
-            rows.append({"id": str(entry["Id"]), "commune": f"{label} {codes[0]}", "age": age, "cmp": " / ".join(cmps)})
+            rows.append({"id": str(entry["Id"]), "commune": f"{label} {code}", "age": age, "cmp": " / ".join(cmps)})
     write_tool_table(SOURCE, rows)
 
 
