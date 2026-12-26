@@ -148,7 +148,8 @@ def test_tool_cmps_are_sectors_of_their_department(key: str, france: dict, data:
     """Every sector a CMP of a commune search tool stands for exists, in the
     tool's department or given by the map to communes of it (the CH de
     Lannemezan's 65G04 to the Comminges, in the Haute-Garonne). A "coded"
-    tool's file names sectors itself: those not mapped by "cmps" count too.
+    tool's file names sectors itself ("62G03 / 62G04" for a CMP of two):
+    those not mapped by "cmps" count too.
     The sectors and communes of Île-de-France are those of data.jsonl (the
     ARS Île-de-France layers)."""
     tool = COMMUNE_TOOLS[key]
@@ -156,7 +157,7 @@ def test_tool_cmps_are_sectors_of_their_department(key: str, france: dict, data:
     near = {p[k] for e in [*france["communes"], *data["communes"]] if e["d"] in tool["depts"] for p in e["parts"] for k in "ac" if p.get(k)}
     cmps = dict(tool["cmps"])
     if tool.get("coded"):
-        cmps = {r["cmp"]: r["cmp"] for r in read_table(tool["file"])} | cmps
+        cmps = {n: n for r in read_table(tool["file"]) for n in r["cmp"].split(" / ")} | cmps
     assert not {
         n: c
         for n, v in cmps.items()

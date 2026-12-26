@@ -101,7 +101,8 @@ def code_sectors(code: str) -> list[str]:
 # giving the sector of each CMP (None for a CMP of several sectors, a dict
 # by age for a hospital named as the CMP of both ages),
 # "renames" the labels naming no commune of today (keyed with the postcode
-# when the bare name is a commune elsewhere), "depts" the departments
+# when the bare name is a commune elsewhere, None for one that left the
+# departments), "depts" the departments
 # of its communes and "partial" whether it covers only part of them. The
 # edition is the date of the tool's page. A "coded" tool (an ARS GIS
 # layer, fetch_ars_communes.py, whose "layer" names the INSEE, name
@@ -2266,6 +2267,121 @@ COMMUNE_TOOLS: dict[str, dict] = {
             "PUY DOME THIERS-AMBERT (63)": None,
         },
     },
+    "f2rsm-communes": {
+        "name": "« L'annuaire des CMP » de la F2RSM Psy",
+        "title": "F2RSM Psy Hauts-de-France",
+        # The page shows no date and sends no Last-Modified, the sitemap no
+        # lastmod: the month of the download.
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.f2rsmpsy.fr/annuaire-des-CMP",
+        # A POST form: the link opens the search.
+        "link": "https://www.f2rsmpsy.fr/annuaire-des-CMP",
+        "at": "commune INSEE {} de la recherche",
+        "sha256": "f947fc1778e040ad0539ca893c2b2cfb37b4ca61a6220b7cd0f215be15fac25f",
+        "file": commune_tool_file("f2rsm"),
+        "depts": ["02", "59", "60", "62", "80"],
+        # The regional federation lists the CMPs of every public hospital of the
+        # five departments, but fetch_f2rsm_communes.py leaves out the sectors
+        # last validated before December 2016.
+        "partial": True,
+        # The table's "cmp" is the sector code itself.
+        "coded": True,
+        "renames": {
+            # Communes merged or renamed since F2RSM listed them, by INSEE code.
+            "Aix (59004)": "Aix-en-Pévèle",
+            "Anizy-le-Château (02018)": "Anizy-le-Grand",
+            "Anserville (60018)": "Bornel",
+            "Artonges (02026)": "Dhuys et Morin-en-Brie",
+            "Bachivillers (60038)": "Montchevreuil",
+            "Barisis (02049)": "Barisis-aux-Bois",
+            "Barly-Ponthieu (80055)": "Barly",
+            "Baulne-en-Brie (02053)": "Vallées en Champagne",
+            "Bazoches-sur-Vesles (02054)": "Bazoches-et-Saint-Thibaut",
+            "Berzy-le-Sec (02077)": "Bernoy-le-Château",
+            "Boissy-le-Bois (60080)": "La Corne-en-Vexin",
+            "Boutavent (60096)": "Formerie",
+            "Braisnes (60099)": "Braisnes-sur-Aronde",
+            "Bussus-Bussuel (80155)": "Bussus-lès-Yaucourt",
+            "Canteleux (62210)": "Bonnières",
+            "Carnoy (80175)": "Carnoy-Mametz",
+            "Cessières (02153)": "Cessières-Suzy",
+            "Clarques (62226)": "Saint-Augustin",
+            "Contoire (80209)": "Trois-Rivières",
+            "Enguinegatte (62294)": "Enquin-lez-Guinegatte",
+            "Enquin-les-Mines (62295)": "Enquin-lez-Guinegatte",
+            "Faucoucourt (02301)": "Anizy-le-Grand",
+            "Filain (02311)": "Pargny-et-Filain",
+            "Fontenelle-en-Brie (02325)": "Dhuys et Morin-en-Brie",
+            "Fosseuse (60246)": "Bornel",
+            "Fresneaux-Montchevreuil (60256)": "Montchevreuil",
+            "Fresnes (02333)": "Fresnes-sous-Coucy",
+            "Glennes (02348)": "Les Septvallons",
+            "Grécourt (80389)": "Hombleux",
+            "Guignicourt (02360)": "Villeneuve-sur-Aisne",
+            "Hardivillers-en-Vexin (60300)": "La Corne-en-Vexin",
+            "Hargicourt (80419)": "Trois-Rivières",
+            "Herbelles (62431)": "Bellinghem",
+            "Hesdin (62447)": "Hesdin-la-Forêt",
+            "Huby-Saint-Leu (62461)": "Hesdin-la-Forêt",
+            "Hyencourt-le-Grand (80447)": "Hypercourt",
+            "Inghem (62471)": "Bellinghem",
+            "Izel-les-Hameaux (62477)": "Izel-lès-Hameau",
+            "La Celle-sous-Montmirail (02147)": "Dhuys et Morin-en-Brie",
+            "La Chapelle-Monthodon (02161)": "Vallées en Champagne",
+            "La Neuville-Garnier (60455)": "Beaumont-les-Nonains",
+            "La Neuville-d'Aumont (60453)": "La Drenne",
+            "Lambres (62486)": "Lambres-lez-Aire",
+            "Le Déluge (60196)": "La Drenne",
+            "Lizy (02434)": "Anizy-le-Grand",
+            "Loeuilly (80485)": "Ô-de-Selle",
+            "Longueval-Barbonval (02439)": "Les Septvallons",
+            "Mametz (80505)": "Carnoy-Mametz",
+            "Marchais-en-Brie (02458)": "Dhuys et Morin-en-Brie",
+            "Marchélepot (80509)": "Marchélepot-Misery",
+            "Marconne (62549)": "Hesdin-la-Forêt",
+            "Menneville (02475)": "Villeneuve-sur-Aisne",
+            "Merval (02479)": "Les Septvallons",
+            "Misery (80551)": "Marchélepot-Misery",
+            "Montherlant (60417)": "Saint-Crépin-Ibouvillers",
+            "Montreuil (62588)": "Montreuil-sur-Mer",
+            "Muncq-Nieurlet30 (62598)": "Muncq-Nieurlet",
+            "Méricourt-sur-Somme (80532)": "Étinehem-Méricourt",
+            "Neuville-lès-Loeuilly (80594)": "Ô-de-Selle",
+            "Noyant-et-Aconin (02564)": "Bernoy-le-Château",
+            "Ognon (60475)": "Villers-Saint-Frambourg-Ognon",
+            "Omiécourt (80608)": "Hypercourt",
+            "Pargny-Filain (02589)": "Pargny-et-Filain",
+            "Perles (02597)": "Les Septvallons",
+            "Pertain (80621)": "Hypercourt",
+            "Pierrepont-sur-Avre (80625)": "Trois-Rivières",
+            "Pronville (62671)": "Pronville-en-Artois",
+            "Rebecques (62691)": "Saint-Augustin",
+            "Ressons-l'Abbaye (60532)": "La Drenne",
+            "Révillon (02646)": "Les Septvallons",
+            "Saint-Agnan (02669)": "Vallées en Champagne",
+            "Saint-Martin-au-Laërt (62757)": "Saint-Martin-lez-Tatinghem",
+            "Saint-Pol-sur-Mer (59540)": "Dunkerque",
+            "Saint-Thibaut (02695)": "Bazoches-et-Saint-Thibaut",
+            "Sainte-Austreberthe (62743)": "Hesdin-la-Forêt",
+            "Suzy (02733)": "Cessières-Suzy",
+            "Tatinghem (62807)": "Saint-Martin-lez-Tatinghem",
+            "Templeuve (59586)": "Templeuve-en-Pévèle",
+            "Tilloy-lès-Conty (80761)": "Ô-de-Selle",
+            "Troussures (60649)": "Auneuil",
+            "Vauxcéré (02771)": "Les Septvallons",
+            "Vers-sur-Selles (80791)": "Vers-sur-Selle",
+            "Villers-Saint-Frambourg (60682)": "Villers-Saint-Frambourg-Ognon",
+            "Villers-en-Prayères (02811)": "Les Septvallons",
+            "Villers-sur-Trie (60690)": "Trie-Château",
+            "Villotran (60694)": "Les Hauts-Talican",
+            "Yaucourt-Bussus (80830)": "Bussus-lès-Yaucourt",
+            "Énencourt-le-Sec (60209)": "La Corne-en-Vexin",
+            "Étinehem (80295)": "Étinehem-Méricourt",
+            # In the Marne since 2017.
+            "Gernicourt (02344)": None,
+        },
+        "cmps": {},
+    },
 }
 
 
@@ -2524,6 +2640,12 @@ def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dic
     >>> tool_doc(rows, entries, {"depts": ["63"], "cmps": {"CMP Riom": "63I02"}, "renames": {"CHAZELLES 63260": "Aubiat"}})
     {'63014': {'c': [('63I02', '18144')]}}
 
+    A rename to None drops a former commune that left the departments
+    (Gernicourt 02344, in the Marne since 2017):
+
+    >>> tool_doc(rows, entries, {"depts": ["63"], "cmps": {"CMP Riom": "63I02"}, "renames": {"CHAZELLES": None}})
+    {}
+
     A "coded" tool names sectors, not CMPs: "cmps" then maps only the codes
     to merge (sectors the hospital no longer splits by commune):
 
@@ -2572,7 +2694,10 @@ def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dic
         if any((c[2] == "G") != (r["age"] == "a") for c in codes):
             raise ValueError(f"{where}: {codes} are not of age {r['age']!r}")
         dept, label = label_place(r["commune"], tool["depts"])
-        insee = find(dept, tool["renames"].get(r["commune"], tool["renames"].get(label, label)))
+        place = tool["renames"].get(r["commune"], tool["renames"].get(label, label))
+        if place is None:
+            continue
+        insee = find(dept, place)
         out.setdefault(insee, {}).setdefault(r["age"], []).extend((c, r["id"]) for c in codes)
     return out
 
