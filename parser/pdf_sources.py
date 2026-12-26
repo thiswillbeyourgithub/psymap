@@ -517,6 +517,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-plaisir-carte-secteurs-2025", "ars92-annuaire-2026", "novo-emep-2026", "hpevm-rapport-activite-2023": commune_checks.py (CH de Plaisir adult sector map, September 2025, p1: the sector of each commune read from the colour under its label; ARS Île-de-France « Annuaire santé 92 », July 2026, p12 adults and p13 children with codes printed; Hôpital NOVO leaflet of the EMEP, April 2026, p1: « communes des secteurs G01, G02 et G12 », a hospital-level row; Hôpitaux de Saint-Maurice activity report 2023, p4: 94G01, 94G05 and the joint 94I03 and 94I04).
 - "ars-pdl-annuaire-acteurs-44", "ars-pdl-annuaire-acteurs-53": commune_checks.py (same ARS Pays de la Loire suicide-prevention directories as the 49 one, Loire-Atlantique November 2021 and Mayenne 2022, pinned to Wayback since the live URLs now serve 2025 editions without lists; 44 p4 adult Daumézon « 44G06/07/08 » = ANAP 44G07/08/09 by communes, p6 EPSYLAN hospital level, p10-13 child: single-code hospitals as CODE+, CHU « Pédopsychiatrie 1/2 » = 44I01/44I02 by communes; 53 p3 CH Laval « Secteur Est/Ouest » = 53G03/53G02 by communes).
 - "clsm-issoire-etude-2021": commune_checks.py (Agglo Pays d'Issoire CLSM feasibility study, September 2021, p12 section 5.2.1: adults of Plauzat and Parent at CHU Clermont, Sugères at CH Ambert, children of the Agglo at CHU Clermont; hospital-level rows; the other Agglo communes are named on other pages only, so not used).
+- "ptsm31-diagnostic-2019", "chu-montpellier-mpea": commune_checks.py (PTSM 31 diagnostic, December 2019: p31 communes of the CH Lannemezan adult sector in Haute-Garonne, p30 31G07, p32-33 child sectors 1 and 2; CHU Montpellier MPEA page: children living in Montpellier go to the CHU units). The Montpellier row on chu-montpellier-secteurs is hospital level (split city).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12896,6 +12897,24 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "aae76873403f2885709df3d24398ceb69e30b0d1e9fa3faff461fed5812118f3",
         "file": "clsm-issoire-etude-2021.pdf",
+    },
+    "ptsm31-diagnostic-2019": {
+        "name": "PTSM de la Haute-Garonne",
+        "title": "Diagnostic territorial partagé en santé mentale de la Haute-Garonne",
+        "edition": "décembre 2019",
+        "url": "https://www.ptsm31.org/wp-content/uploads/2019/12/PTMS31-Diagnostic-Haute-Garonne-VF.pdf",
+        "archive_pending": True,
+        "sha256": "29a29028e2c918f59540d7f0e62c57c8ac709f232c456acce34f08b17b977322",
+        "file": "ptsm31-diagnostic-2019.pdf",
+    },
+    "chu-montpellier-mpea": {
+        "name": "CHU de Montpellier",
+        "title": "Médecine psychologique de l'enfant et de l'adolescent (MPEA)",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.chu-montpellier.fr/fr/mpea-217",
+        "archive_pending": True,
+        "sha256": "833b20e194a3e50a906ed199a8915f92128a01e15387cb62fe9465defc3d04b7",
+        "file": "chu-montpellier-mpea-2026.html",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
