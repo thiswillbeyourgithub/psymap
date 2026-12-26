@@ -520,6 +520,7 @@ being reviewed. Each one is parsed by its own module:
 - "ptsm31-diagnostic-2019", "chu-montpellier-mpea": commune_checks.py (PTSM 31 diagnostic, December 2019: p31 communes of the CH Lannemezan adult sector in Haute-Garonne, p30 31G07, p32-33 child sectors 1 and 2; CHU Montpellier MPEA page: children living in Montpellier go to the CHU units). The Montpellier row on chu-montpellier-secteurs is hospital level (split city).
 - "ch-perigueux-psychiatrie-adulte-2018", "cholet-communes-csmpe-2018": commune_checks.py (CH Périgueux adult psychiatry page captured May 2018: « Le secteur 24G04 ... accueille les patients domiciliés à ... »; CH Cholet list of the communes of the Cholet and Beaupréau child sector, October 2018, linked from the « secteur 49I03 » page; both pinned to Wayback).
 - "ars-pdl-annuaire-acteurs-85": commune_checks.py (same ARS Pays de la Loire suicide-prevention series, Vendée edition, copy on the MSA site, file dated January 2021; p3-5 adult sectors of the CHS Mazurelle and the CH Loire Vendée Océan, p7-8 child sectors; sector labels such as « Nord-Est » matched to ANAP codes by communes; La Roche-sur-Yon left out, split across sectors).
+- "cls-montelimar-2026": commune_checks.py (CLS 2026-2030 of Montélimar Agglomération hosted by ARS Auvergne-Rhône-Alpes, diagnostic of May 2025: p11 « 5 communes dépendent du secteur de psychiatrie du CHDV » and names them; hospital-level adult and child rows; the other 22 communes, said to depend on CH Sainte-Marie Privas, are not named in a sentence, so not used).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12946,6 +12947,15 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "2179d4557479ecd7ee96feabf9c37fe35c28cca54f0fbc7ce24edb8d9190b79c",
         "file": "ars-pdl-annuaire-acteurs-85-2021.pdf",
+    },
+    "cls-montelimar-2026": {
+        "name": "Contrat local de santé 2026-2030 de Montélimar Agglomération",
+        "title": "CLS Montélimar Agglomération 2026-2030",
+        "edition": "2026 (diagnostic de mai 2025)",
+        "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/media/157938/download?inline",
+        "archive_pending": True,
+        "sha256": "412594fab21f08195d9c6788868f0128b2ca87246646e814a08b9c751def1f37",
+        "file": "cls-montelimar-2026.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
