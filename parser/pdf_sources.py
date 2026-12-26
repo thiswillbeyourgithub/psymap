@@ -505,6 +505,7 @@ being reviewed. Each one is parsed by its own module:
 - "cesame-livret-accueil-adulte-2026": commune_checks.py (CESAME adult welcome booklet 2026, p. 8 sector map with a text layer, map dated February 2024: 123 communes at hospital level 49G01 to 49G07; data/commune-checks.csv).
 - "ch-arles-secteur-26", "ch-antibes-psychiatrie-adulte": commune_checks.py (CH d'Arles page of adult sector 26, updated July 2021, Wayback copy since the page is gone: 13G26; CH d'Antibes adult psychiatry page, undated, lists sectors 4 and 5: 06G04, 06G05; data/commune-checks.csv).
 - "epsmr-ra2023", "chu-reunion-corail": commune_checks.py (EPSM Réunion 2023 activity report: the communes of its three pôles, each the adult and child sectors with the same PRS list (99G01/99I01, 99G03/99I05, 99G02/99I02); CHU Réunion Corail unit page: « des Avirons à Saint Philippe », hospital level; also the CHU Sud CMP pages listed above; data/commune-checks.csv).
+- "ars-paca-dracenie-2022", "ars-occitanie-home-2025", "cglpl-annecy-2018": commune_checks.py (ARS PACA decision 2022DECPSYSECT07-010 of 13 October 2022, RAA R93-2022-190, scanned: CH de la Dracénie 83G12+83G13; ARS Occitanie arrêté 2025-4449 (HOME experiment), RAA R76-2025-221 p76: a sector code per commune around Toulouse; CGLPL visit of CH Annecy Genevois, May 2018: 74G01 to 74G03; data/commune-checks.csv).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12648,6 +12649,37 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "archive_pending": True,
         "sha256": "6825cdbaf385c46c729634b5106933e078177cb5c6abeffb1a7fb2a307a23fce",
         "file": "ch-antibes-psychiatrie-adulte-2026.html",
+    },
+    "ars-paca-dracenie-2022": {
+        "name": "ARS Provence-Alpes-Côte d'Azur",
+        "title": "ARS PACA, décision 2022DECPSYSECT07-010 (CH de la Dracénie), RAA R93-2022-190",
+        "edition": "octobre 2022",
+        "url": "https://www.prefectures-regions.gouv.fr/provence-alpes-cote-dazur/irecontenu/telechargement/99486/633991/file/Recueil-r93-2022-190_20%20octobre%202022.pdf",
+        "archive": "https://web.archive.org/web/20240420192931id_/https://www.prefectures-regions.gouv.fr/provence-alpes-cote-dazur/irecontenu/telechargement/99486/633991/file/Recueil-r93-2022-190_20%20octobre%202022.pdf",
+        "pinned": "archive",
+        "sha256": "73d90dd2a514342181905e2c6eebcd410014e6a16b1de4f8d7bf25f593b4fcc1",
+        "file": "ars-paca-dracenie-2022.pdf",
+        "scanned": True,
+    },
+    "ars-occitanie-home-2025": {
+        "name": "ARS Occitanie",
+        "title": "ARS Occitanie, arrêté 2025-4449 (expérimentation HOME, CH Gérard Marchant), RAA R76-2025-221",
+        "edition": "juillet 2025",
+        "url": "https://www.prefectures-regions.gouv.fr/occitanie/irecontenu/telechargement/129578/954045/file/recueil-r76-2025-221-recueil-des-actes-administratifs.pdf",
+        "archive": "https://web.archive.org/web/20260215061412id_/https://www.prefectures-regions.gouv.fr/occitanie/irecontenu/telechargement/129578/954045/file/recueil-r76-2025-221-recueil-des-actes-administratifs.pdf",
+        "pinned": "archive",
+        "sha256": "cb7176e73d5c1ba1731fe14cf20dcbcc8025e754441d5f0184fe8d8a85659b3f",
+        "file": "ars-occitanie-home-2025.pdf",
+    },
+    "cglpl-annecy-2018": {
+        "name": "CGLPL",
+        "title": "CGLPL, rapport de visite du pôle santé mentale du CH Annecy Genevois (mai 2018)",
+        "edition": "2018",
+        "url": "https://www.cglpl.fr/wp-content/uploads/2019/07/Rapport-de-visite-du-p%C3%B4le-sant%C3%A9-mentale-du-centre-hospitalier-Annecy-Genevois-Haute-Savoie.pdf",
+        "archive": "https://web.archive.org/web/20240716025512id_/https://www.cglpl.fr/wp-content/uploads/2019/07/Rapport-de-visite-du-p%C3%B4le-sant%C3%A9-mentale-du-centre-hospitalier-Annecy-Genevois-Haute-Savoie.pdf",
+        "pinned": "archive",
+        "sha256": "09853adfe418769b67c8062a0ae8bea425bfcd363a76fad263b0df543eb0f18c",
+        "file": "cglpl-annecy-2018.pdf",
     },
     "epsmr-ra2023": {
         "name": "EPSM de La Réunion",
