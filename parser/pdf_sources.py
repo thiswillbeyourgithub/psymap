@@ -511,6 +511,8 @@ being reviewed. Each one is parsed by its own module:
 - "cls-esterel-diag-2024", "cls-pays-martigues-2022": commune_checks.py (local health contract documents hosted by ARS PACA, hospital level: Estérel Côte d'Azur Agglomération diagnostic, sent to the préfecture on 17 December 2024, p4 lists its five communes and p58 says psychiatry is sectorised and CH Fréjus/Saint-Raphaël covers them, Les Adrets-de-l'Estérel left out of the adult row because the Dracénie decision puts it there; Pays de Martigues CLS 2022-2027, p24 lists its three communes and p35 says CH de Martigues holds a « monopole » in psychiatry there; data/commune-checks.csv).
 - "epsm-guadeloupe-adulte": commune_checks.py too (the « Communes desservies » of 96G01 to 96G05, « les Saintes » and « Marie-Galante » read as their communes; data/commune-checks.csv).
 - "cls-vallee-bruche-2021": commune_checks.py (CLS 2021-2026 of the Communauté de communes de la Vallée de la Bruche, signed 20 December 2021: p10 says the CcVB « relève du pôle de psychiatrie général 67G06 » of EPSAN and of CH d'Erstein for children; its 26 communes are printed only on the p9 map, so the source is marked scanned: they were read on the map and checked against the EPCI's members on geo.api.gouv.fr; data/commune-checks.csv).
+- "chsm-nice-pe-2024", "chsm-nice-pe-2018": commune_checks.py (projets d'établissement of the Hôpital Sainte-Marie de Nice: the 2024-2028 one, p16, gives the communes of « secteurs 11 et 12 », « secteur 13 » and « la partie du secteur 6 et le secteur 8 »; the 2018-2022 one, p46, gives its infra-territoires without sector numbers, a hospital-level row over its seven adult sectors).
+- "ghtpsy-poste-59g20-2025": commune_checks.py (job profile of the GHT de psychiatrie Nord-Pas-de-Calais, August 2025: « Le Secteur 59G20 regroupe les populations des communes de ... »; Lomme, an associated commune of Lille, is left out).
 
 Keeping them in one table, apart from their parsers, lets the build, the
 `download` command and the tests treat every PDF the same way.
@@ -12788,6 +12790,34 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "6e67ea0c4f69660850d90497204e997b1913681bff8d99367b3dacba1e0fe28e",
         "file": "cls-vallee-bruche-2021.pdf",
         "scanned": True,
+    },
+    "chsm-nice-pe-2024": {
+        "name": "Hôpital Sainte-Marie de Nice",
+        "title": "Projet d'établissement 2024-2028 de l'Hôpital Sainte-Marie de Nice",
+        "edition": "mai 2024",
+        "url": "https://www.chsmnice.ahsm.fr/app/uploads/sites/8/2024/05/Projet_etablissement_2024-2028_Sainte-Marie_Nice.pdf",
+        "archive": "https://web.archive.org/web/20240619225712id_/https://www.chsmnice.ahsm.fr/app/uploads/sites/8/2024/05/Projet_etablissement_2024-2028_Sainte-Marie_Nice.pdf",
+        "pinned": "archive",
+        "sha256": "3ab722b6e37481e6949e3342efb12e8c4a921a2f28b5553fe13092e1dd7ce55d",
+        "file": "chsm-nice-pe-2024.pdf",
+    },
+    "chsm-nice-pe-2018": {
+        "name": "Hôpital Sainte-Marie de Nice",
+        "title": "Projet d'établissement 2018-2022 de l'Hôpital Sainte-Marie de Nice",
+        "edition": "février 2018",
+        "url": "https://www.chsmnice.ahsm.fr/app/uploads/sites/8/2021/09/1-Projet-etablissement-2018-2022_compressed.pdf",
+        "archive_pending": True,
+        "sha256": "7903bae0596150da841af4d4c2405dbcefb1e40c97c8615cb9b9612af2090bd4",
+        "file": "chsm-nice-pe-2018.pdf",
+    },
+    "ghtpsy-poste-59g20-2025": {
+        "name": "GHT de psychiatrie Nord-Pas-de-Calais",
+        "title": "Profil de poste cadre de santé USIV EMSIAD EMRIC, pôle 59G20",
+        "edition": "août 2025",
+        "url": "https://www.ghtpsy-npdc.fr/sites/default/files/2025-09/Profil%20de%20poste%20CS%20USIV%20EMSIAD%20EMRIC%20p%C3%B4le%2059G20%20ao%C3%BBt%202025.pdf",
+        "archive_pending": True,
+        "sha256": "f1ff3732eeedfc30f6d81d0f72657bcb88c27d2514a2bed9d8626bb581374da0",
+        "file": "ghtpsy-poste-59g20-2025.pdf",
     },
     # Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page
     # « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of
