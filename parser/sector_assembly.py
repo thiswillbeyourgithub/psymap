@@ -321,6 +321,35 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
                     s["note"] = " ".join(filter(None, [s.get("note"), FINESS_PHONE_NOTE]))
 
 
+def placed_elsewhere(sectors: dict[str, dict], cmps: list[Cmp]) -> list[Cmp]:
+    """
+    The FINESS CMPs (attach_finess) a document does not already list in
+    another sector of the same department and age: the document's sector
+    beats the one psymap deduces from the commune of the unit, which is the
+    ANAP sector before the documents followed over the map
+    (commune_checks.follow). The CH de Novillars guides put the CMP of
+    Maîche in its Pôle B (25G02), while the ANAP map gives the commune
+    to 25G07: FINESS must not list it again in 25G07.
+
+    Examples
+    --------
+    >>> sectors = {"25G02": {"d": "25", "st": [{"n": "CMP Maîche", "a": "5, rue des Boutons d'Or - 25120 MAICHE", "p": []}]},
+    ...            "25G07": {"d": "25", "st": []}, "25I01": {"d": "25", "st": []}}
+    >>> unit = lambda code: Cmp(code=code, name="CMP Adultes Maiche", address="5, rue des Boutons d'Or, 25120 Maîche", phones=[], page=0)
+    >>> [c.code for c in placed_elsewhere(sectors, [unit("25G07"), unit("25I01")])]
+    ['25I01']
+    """
+    def listed(cmp: Cmp) -> bool:
+        return any(
+            same_structure(cmp, Cmp(code=code, name=s["n"], address=s["a"], phones=s.get("p", []), page=0))
+            for code, sector in sectors.items()
+            if code != cmp.code and code[2] == cmp.code[2] and sector["d"] == sectors[cmp.code]["d"]
+            for s in sector["st"]
+        )
+
+    return [c for c in cmps if not listed(c)]
+
+
 def add_sector_cmps(
     *, sectors: dict[str, dict], codes: set[str], guides: dict[str, dict], entries: list[dict], renumbered: list, doc: dict, moves: dict
 ) -> tuple[list[dict], list]:
@@ -434,12 +463,12 @@ def add_sector_cmps(
         guides=guides,
         key="finess",
         depts={sectors[c]["d"] for c in open_codes},
-        cmps=attach_finess(finess_rows, entries, open_codes),
+        cmps=placed_elsewhere(sectors, attach_finess(finess_rows, entries, open_codes)),
         guide={k: FINESS_SOURCE[k] for k in SOURCE_KEYS},
         gaps=False,
     )
     # The sectors whose source gives one structure only ("keep_finess", a
     # Santé.fr page of one CMP) keep their other FINESS units after it.
     kept = {c for c in codes if PDF_SOURCES.get(sectors[c]["g"], {}).get("keep_finess")}
-    append_structures(sectors, attach_finess(finess_rows, entries, kept))
+    append_structures(sectors, placed_elsewhere(sectors, attach_finess(finess_rows, entries, kept)))
     return issues, finess_rows

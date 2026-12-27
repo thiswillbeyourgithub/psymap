@@ -8,6 +8,7 @@ Written with Claude Code.
 import doctest
 
 import finess_parser
+import sector_assembly
 from finess_parser import attach, same_structure
 from hdf_parser import Cmp
 from pdf_sources import PDF_SOURCES
@@ -113,6 +114,23 @@ def test_built_keep_finess(france: dict) -> None:
     assert not any(t["a"] == "5, rue Nouvelle, 42340 Veauche" and t["n"].startswith("CMP") for t in kept["42G04"]["st"])
     assert [t["a"] for t in kept["12G05"]["st"]].count("69 Boulevard de Verdun, 12400 Saint-Affrique") == 1
     assert not any("69, boulevard de Verdun" in t["a"] for t in kept["12G05"]["st"])
+
+
+def test_doctests_sector_assembly() -> None:
+    assert doctest.testmod(sector_assembly).failed == 0
+
+
+def test_built_finess_placed_elsewhere(france: dict) -> None:
+    """A FINESS CMP a document lists in another sector is not deduced again
+    (sector_assembly.placed_elsewhere): the CMP of Maîche is in the Pôle B
+    (25G02) of the CH de Novillars guides, not in the ANAP sector 25G07 of
+    the commune, and the Montluçon Ouest CMP of 10 rue Lakanal is in 03G06 (its CATTP
+    stays in 03G05: another kind of structure)."""
+    sectors = france["sectors"]
+    assert "CMP Maîche" in [t["n"] for t in sectors["25G02"]["st"]]
+    assert not any("Maîche" in t["a"] for t in sectors["25G07"]["st"])
+    assert not any("Lakanal" in t["a"] and t["n"].startswith("CMP") for t in sectors["03G05"]["st"])
+    assert any("Lakanal" in t["a"] for t in sectors["03G06"]["st"])
 
 
 def test_no_c1_characters() -> None:
