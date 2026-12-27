@@ -59,14 +59,15 @@
     "file": "ch-lannemezan-pedopsychiatrie-unites-exterieures-2026.html",
     "keep_finess": true
   },
-  "creai-occitanie-hautes-pyrenees-2020": {
-    "name": "« Repérage et prise en charge précoce : CAMSP, CMP, CMPP » (Hautes-Pyrénées), CREAI-ORS Occitanie pour l'ARS Occitanie, juillet 2020",
-    "title": "CREAI-ORS Occitanie, CAMSP CMP CMPP des Hautes-Pyrénées",
-    "edition": "juillet 2020",
-    "url": "https://creaiors-occitanie.fr/wp-content/uploads/2022/03/65-2019-Rapport-CAMSP-CMP-CMPP-VF.pdf",
-    "archive": "https://web.archive.org/web/20261226031856id_/https://creaiors-occitanie.fr/wp-content/uploads/2022/03/65-2019-Rapport-CAMSP-CMP-CMPP-VF.pdf",
+  "ch-lannemezan-sante-mentale": {
+    "doc": "ch-lannemezan-sante-mentale: commune_checks.py (Hautes-Pyrénées, web page: the child psychiatry « couvre l'ensemble du département », 65I01; data/commune-checks.csv).",
+    "name": "Hôpitaux de Lannemezan",
+    "title": "Santé mentale : psychiatrie adulte et pédopsychiatrie",
+    "edition": "juin 2026",
+    "url": "https://www.ch-lannemezan.fr/offre-de-soins/sante-mentale/",
+    "archive": "https://web.archive.org/web/20260608234706id_/https://www.ch-lannemezan.fr/offre-de-soins/sante-mentale/",
     "pinned": "archive",
-    "sha256": "bfdd94538553e06f2f6bb4297f49f04ed634af374ede7695aadb70b7b669ca7e",
-    "file": "creai-occitanie-hautes-pyrenees-2020.pdf"
+    "sha256": "0545394342051a7335b8f10e33253ddf94a747d07b64c4383c4c507638889b61",
+    "file": "ch-lannemezan-sante-mentale-2026.html"
   }
 }
