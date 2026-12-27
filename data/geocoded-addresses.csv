@@ -191,8 +191,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 08,10 rue du Colonel Vaulet – 08500 REVIN,49.93609,4.63146,0.96,housenumber,Rue du Colonel Vaulet,08500,Revin,,08363
 08,"2 rue de la fonderie, 08000 CHARLEVILLE-MEZIERES",49.75682,4.71943,0.96,housenumber,Rue de la Fonderie,08000,Charleville-Mézières,,08105
 08,20 avenue des martyrs de la résistance – 08000 CHARLEVILLE-MEZIERES,49.75845,4.72269,0.89,housenumber,Av des Martyrs de la Resistance,08000,Charleville-Mézières,,08105
-08,"29 rue Thiers, 08600 Givet",50.13825,4.82643,0.96,housenumber,Rue Thiers,08600,Givet,,08190
-08,"330, allée du 8 Mai 45, 08500 Revin",49.93554,4.63399,0.86,housenumber,Allée du 8 Mai 1945,08500,Revin,,08363
+08,4 avenue Pasteur – 08600 GIVET,50.13845,4.82077,0.96,housenumber,Avenue Pasteur,08600,Givet,,08190
 08,"4 boulevard Fabert, 08200 SEDAN",49.70358,4.93827,0.96,housenumber,Boulevard Fabert,08200,Sedan,,08409
 08,4 rue Berthelot – 08200 SEDAN,49.69716,4.94522,0.96,housenumber,Rue Berthelot,08200,Sedan,,08409
 08,"8 rue Edouard Vaillant, 08700 NOUZONVILLE",49.81554,4.74275,0.96,housenumber,Rue Edouard Vaillant,08700,Nouzonville,Nouzonville,08328

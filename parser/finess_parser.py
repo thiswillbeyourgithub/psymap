@@ -153,6 +153,10 @@ FINESS_SOURCE: dict[str, str] = {
 # The CH Sainte-Marie list of its sites (December 2025) puts the Saint-Geniez-
 # d'Olt adult CMP at Lotissement Vidal, avenue d'Espalion: "" drops the "CMP
 # ADULTES ST GENIEZ OLT CH MARIE" (12G02, 19 rue de la Tuilière).
+# The CH Bélair pages of the Vallée de la Meuse CMPs (November 2026) put Givet
+# at 4 avenue Pasteur and Revin at 10 rue du Colonel Vaulet: "" drops the "CMP
+# ADULTES DE GIVET" (29 rue Thiers) and "CMP ADULTES DE REVIN" (330 allée du
+# 8 Mai 45), both 08G01.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -195,6 +199,8 @@ SECTORS: dict[str, str] = {
     "110003308": "",
     "030008262": "",
     "120005764": "",
+    "080001803": "",
+    "080001795": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

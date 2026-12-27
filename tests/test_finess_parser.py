@@ -200,6 +200,13 @@ def test_sector_given_by_a_document() -> None:
     geniez = [{"insee": "12224", "name": "Saint-Geniez-d'Olt-et-d'Aubrac", "parts": [{"a": "12G02", "c": "12I01"}]}]
     tuiliere = {**row("CMP ADULTES ST GENIEZ OLT CH MARIE", dept="12", commune="224", cp="12130 ST GENIEZ D OLT ET D AUBRA"), "nofinesset": "120005764"}
     assert attach([tuiliere], geniez, {"12G02"}) == []
+    # The Givet and Revin adult CMPs take their CH Bélair pages (2026).
+    givet = [{"insee": "08190", "name": "Givet", "parts": [{"a": "08G01", "c": "08I01"}]}]
+    thiers = {**row("CMP ADULTES DE GIVET", dept="08", commune="190", cp="08600 GIVET"), "nofinesset": "080001803"}
+    assert attach([thiers], givet, {"08G01"}) == []
+    revin = [{"insee": "08363", "name": "Revin", "parts": [{"a": "08G01", "c": "08I01"}]}]
+    mai = {**row("CMP ADULTES DE REVIN", dept="08", commune="363", cp="08500 REVIN"), "nofinesset": "080001795"}
+    assert attach([mai], revin, {"08G01"}) == []
 
 
 def test_split_city() -> None:
