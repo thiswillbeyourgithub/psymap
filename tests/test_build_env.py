@@ -21,6 +21,7 @@ import pytest
 
 pytest.importorskip("fitz")  # build_data imports pymupdf at module level
 import build_data  # noqa: E402
+import downloads  # noqa: E402
 import guides  # noqa: E402
 import official_communes  # noqa: E402
 import site_files  # noqa: E402
@@ -29,8 +30,8 @@ import source_files  # noqa: E402
 
 @pytest.fixture(autouse=True)
 def no_retry_pause(monkeypatch: pytest.MonkeyPatch) -> None:
-    """Skip the pause of fetch_bytes between attempts, so retries cost no test time."""
-    monkeypatch.setattr(source_files.time, "sleep", lambda seconds: None)
+    """Skip the pause of downloads.get between attempts, so retries cost no test time."""
+    monkeypatch.setattr(downloads.time, "sleep", lambda seconds: None)
 
 
 @pytest.mark.parametrize(
@@ -126,7 +127,7 @@ def test_fetch_pdf_retries_a_cut_download(tmp_path, monkeypatch: pytest.MonkeyPa
     path = tmp_path / "sub" / "g.pdf"
     source_files.fetch_pdf(url="http://example.invalid/g.pdf", path=path)
     assert path.read_bytes() == b"full"
-    assert calls == [source_files.BROWSER_UA] * 2
+    assert calls == [downloads.BROWSER_UA] * 2
 
 
 def test_fetch_bytes_retries_a_silently_short_body(monkeypatch: pytest.MonkeyPatch) -> None:

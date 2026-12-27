@@ -5,21 +5,17 @@ and the check of their URLs and Wayback copies (`check-sources`).
 
 from __future__ import annotations
 
-import gzip
 import hashlib
 import http.client
 import os
-import time
-import urllib.request
 from pathlib import Path
 
 import click
-from loguru import logger
-
-from downloads import BROWSER_UA
-from pdf_sources import PDF_SOURCES, source_path
-from paths import PDF_DIR
+from downloads import get
 from guides import GUIDES, guide_path
+from loguru import logger
+from paths import PDF_DIR
+from pdf_sources import PDF_SOURCES, source_path
 
 
 def env_flag(name: str) -> bool:
@@ -84,22 +80,10 @@ def fetch_bytes(*, url: str, attempts: int = 3) -> bytes:
         every attempt failed.
     """
     logger.info(f"downloading {url}")
-    for attempt in range(1, attempts + 1):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA})
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                body = resp.read()
-                expected = resp.headers.get("Content-Length")
-                encoding = resp.headers.get("Content-Encoding")
-            if expected is not None and len(body) != int(expected):
-                raise http.client.IncompleteRead(partial=body, expected=int(expected) - len(body))
-            return gzip.decompress(body) if encoding == "gzip" else body
-        except (OSError, http.client.HTTPException) as e:
-            logger.warning(f"{url}: attempt {attempt}/{attempts} failed ({e!r})")
-            if attempt == attempts:
-                raise OSError(f"{url}: download failed: {e!r}") from e
-            time.sleep(2 * attempt)
-    raise AssertionError("unreachable: the last attempt returns or raises")
+    try:
+        return get(url, timeout=60, tries=attempts, pause=2)
+    except (OSError, http.client.HTTPException) as e:
+        raise OSError(f"{url}: download failed: {e!r}") from e
 
 
 def fetch_pdf(*, url: str, path: Path, attempts: int = 3) -> None:
