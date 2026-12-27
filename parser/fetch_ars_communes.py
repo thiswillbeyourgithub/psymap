@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru"]
+# dependencies = ["click", "loguru", "pymupdf", "pyproj", "shapely"]
 # ///
 """
 Download a layer of an ARS GIS portal giving the psychiatric sector of each
@@ -24,12 +24,12 @@ commune of the tool's departments, its contour downloaded from
 geo.api.gouv.fr, the zone holding at least LEAST_SHARE of its area, both
 projected in Lambert 93 (EPSG:2154) to compare areas; a city split between
 zones (Paris, Lyon) gets none and is left out. That step needs shapely and
-pyproj, not in requirements.txt as no other step does.
+pyproj, imported only there.
 
 Usage::
 
-    uv run -q --with-requirements requirements.txt parser/fetch_ars_communes.py ars-naq-adultes
-    uv run -q --with-requirements requirements.txt --with shapely --with pyproj parser/fetch_ars_communes.py ars-aura-adultes
+    uv run parser/fetch_ars_communes.py ars-naq-adultes
+    uv run parser/fetch_ars_communes.py ars-aura-adultes
 
 It writes the tool's file (paths.commune_tool_file), in the format of the
 commune tools (commune_checks.COMMUNE_TOOLS), the sector code standing as

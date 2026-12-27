@@ -188,13 +188,11 @@ def test_source_link_template() -> None:
 
 def test_doctests() -> None:
     """The examples of anap_parser.py hold (anap_parser.renumber_rows,
-    commune_checks.renumber_issues...), and those of fetch_anap.py
-    (fetch_anap.restorations)."""
+    commune_checks.renumber_issues...); those of fetch_anap.py run with the
+    other fetch scripts (tests/test_fetch_scripts.py)."""
     import anap_parser
-    import fetch_anap
 
     assert doctest.testmod(anap_parser).failed == 0
-    assert doctest.testmod(fetch_anap).failed == 0
 
 
 def test_renumber_follows_merged_commune() -> None:

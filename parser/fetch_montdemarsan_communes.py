@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "shapely"]
+# dependencies = ["click", "loguru", "pymupdf", "shapely"]
 # ///
 """
 Download the commune table of the sector maps of the CHI de Mont-de-Marsan

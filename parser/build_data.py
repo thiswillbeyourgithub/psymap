@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["pymupdf", "fonttools", "click", "loguru"]
+# dependencies = ["click", "fonttools", "loguru", "pymupdf", "xlrd"]
 # ///
 """
 Build the data files of the psymap web app from the Psycom guides
@@ -210,7 +210,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.560.0"
+__version__ = "0.561.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the

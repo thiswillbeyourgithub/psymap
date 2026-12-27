@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru"]
+# dependencies = ["click", "loguru", "pymupdf"]
 # ///
 """
 Download the commune table of the search « Où consulter ? » of the Centre
@@ -22,7 +22,7 @@ it answers nothing for.
 
 Usage::
 
-    uv run --with-requirements requirements.txt python parser/fetch_cpo_communes.py   # about 10 min
+    uv run parser/fetch_cpo_communes.py   # about 10 min
 
 It writes data/communes-cpo.csv (paths.commune_tool_file), in the format of
 the commune tools (commune_checks.COMMUNE_TOOLS), the id being the INSEE

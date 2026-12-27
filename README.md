@@ -307,6 +307,8 @@ uv run parser/fetch_pp33_communes.py        # et chaque parser/fetch_<nom>_commu
 uv run parser/fetch_toulouse_streets.py     # interroge l'outil « Où consulter ? » du CH Gérard Marchant, tronçons adultes et enfants de Toulouse, dans data/streets-toulouse.csv (environ 8 min)
 ```
 
+Chaque script `parser/fetch_*.py` déclare dans son en-tête PEP 723 les paquets qu'il importe, y compris ceux des modules de `parser/` qu'il utilise : `uv run parser/fetch_<nom>.py` suffit, sans `--with-requirements`.
+
 Options de `serve` : `--host` (par exemple `0.0.0.0` pour le réseau local), `--port`, `--rebuild` pour reconstruire les données même si elles existent.
 
 </details>
@@ -415,6 +417,7 @@ git config core.hooksPath .githooks
 | `test_marchant_parser.py` | Lecture de la plaquette du CH Gérard Marchant : un CMP par secteur adulte de Toulouse, CMP des Arènes partagé entre les secteurs 2 et 6 avec leurs propres quartiers, césures de fin de ligne retirées (« Bari- / goude »). |
 | `test_pdf_consistency.py` | Sur chaque page d'index, le nombre de lignes extraites vaut la moitié du nombre de codes secteur imprimés. |
 | `test_ghu_parser.py` | Lecture du guide GHU Paris et rapprochement des noms. |
+| `test_fetch_scripts.py` | En-têtes PEP 723 de `build_data.py` et des scripts `fetch_*.py` (chacun déclare exactement les paquets que ses imports demandent) et exemples (doctests) des scripts `fetch_*.py`, sans réseau. |
 | `test_identity.py` | Regroupement des copies d'une structure (CPOA écrit de cinq façons) sans fusionner deux services d'un même standard (urgences pédiatriques et psychiatriques). |
 | `test_build_env.py` | SHA-256, téléchargement (reprise), repli sur les communes locales, réglages umami, serveur local. |
 | `test_pwa.py` | Application installable : chaque fichier de la liste de `sw.js` existe et chaque fichier chargé par les pages y figure, icônes du manifeste. |

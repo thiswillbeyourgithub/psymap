@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru"]
+# dependencies = ["click", "loguru", "pymupdf"]
 # ///
 """
 Download the commune table of the CMP search of the Hôpitaux La Rochelle Ré

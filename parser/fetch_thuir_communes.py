@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru"]
+# dependencies = ["click", "loguru", "pymupdf"]
 # ///
 """
 Download the commune table of the CH de Thuir search ("Prendre un 1er

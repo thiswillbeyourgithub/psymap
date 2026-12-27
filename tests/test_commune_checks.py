@@ -230,8 +230,7 @@ def test_polygon_features() -> None:
     its department with "by_dept". Squares of 0.1 degree near Lyon, the
     zones in Lambert 93 like the AtlaSanté WFS, the communes in EPSG:4326
     like geo.api.gouv.fr."""
-    pytest.importorskip("shapely")
-    pyproj = pytest.importorskip("pyproj")
+    import pyproj
     from fetch_ars_communes import CRS, GEOMETRY, polygon_features
 
     def square(x0: float, x1: float, crs: str = "EPSG:4326") -> dict:

@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru", "pymupdf", "xlrd"]
 # ///
 """
 Download the street table of the EPSM du Loiret search tool into the
