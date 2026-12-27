@@ -41,6 +41,8 @@ MOZART = Position(
         ({"a": "Place de l'Ancienne Gare Routière, 85210 Sainte-Hermine", "d": "85", "postcode": "85210",
           "city": "Saint-Jean-d'Hermine", "oldcity": "St Jean de Beugné", "citycode": "85223",
           "street": "Rue de l'ancienne école", "score": 0.5, "type": "street"}, "other street, same 'ancienne'"),
+        ({"a": "1, rue Sainte-Anne, 30000 Nîmes", "d": "30", "postcode": "30000", "city": "Nîmes",
+          "citycode": "30189", "street": "Rue Jeanne d'Arc", "score": 0.59}, "other street, 'Anne' in 'Jeanne'"),
     ],
 )
 def test_accept_refuses(change: dict, why: str) -> None:

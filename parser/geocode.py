@@ -281,13 +281,19 @@ def same_street(address: str, street: str) -> bool:
     True
     >>> same_street("49 Rue Henri Groues Dit Abbe Pierre", "Rue Henri Amédée Bellivier")
     False
+
+    A typo needs two words of five letters or more: "Anne" is not a typo
+    of "Jeanne" (the geocoder does not know the rue Sainte-Anne of Nîmes).
+
+    >>> same_street("1, rue Sainte-Anne, 30000 Nîmes", "Rue Jeanne d'Arc")
+    False
     """
     distinctive = distinctive_words(street)
     printed = words(address)
 
     def found(word: str) -> bool:
         return any(
-            w == word or (len(word) >= 5 and difflib.SequenceMatcher(None, w, word).ratio() >= 0.8) for w in printed
+            w == word or (min(len(w), len(word)) >= 5 and difflib.SequenceMatcher(None, w, word).ratio() >= 0.8) for w in printed
         )
 
     return 2 * sum(map(found, distinctive)) >= len(distinctive) or bool(distinctive) and found(distinctive[-1])
