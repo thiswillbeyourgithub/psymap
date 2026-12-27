@@ -301,5 +301,16 @@
     "pinned": "archive",
     "sha256": "4018572904cb6cdb8d181d87949086be75b02c235c5e321b9502c6bf1df17ddb",
     "file": "hem-cmp-sarreguemines-2023.pdf"
+  },
+  "hem-decoupage-sectoriel-2018": {
+    "doc": "hem-decoupage-sectoriel-2018: commune_checks.py (Moselle, data/commune-checks.csv, hospital level).",
+    "note": "A map of the two zones of the Hôpitaux de l'Est Mosellan (\"Secteur 1\" Sarreguemines-Bitche, \"Secteur 2\" Forbach-Freyming), PDF created on 2018-10-03, uploaded in March 2026, with commune names but no sector code and no age. Its two zones carry no code, so no adult row; their union is the area of the HEM, whose single child intersector is 57I04 (its 3 child CMPs, see hem-cmp-sarreguemines): one hospital-level row 57I04+. The map prints \"Folking\" for Folkling, and \"Rémering\" between Puttelange and Hilsprich is Rémering-lès-Puttelange (57G14, 57I04), not Rémering near Boulay (57I03). It leaves out Nelling, ANAP 57I04.",
+    "name": "Carte « Nouveau découpage sectoriel », Hôpitaux de l'Est Mosellan, octobre 2018",
+    "title": "Hôpitaux de l'Est Mosellan, nouveau découpage sectoriel",
+    "edition": "octobre 2018",
+    "url": "https://hopitaux-est-mosellan.fr/wp-content/uploads/2026/03/NOUVEAU-DECOUPAGE-SECTORIEL.pdf",
+    "archive_pending": true,
+    "sha256": "620b76fb99e732dba69c938e0c44afcb412115d2b24bc2e796c2a6c9a4c021c0",
+    "file": "hem-decoupage-sectoriel-2018.pdf"
   }
 }
