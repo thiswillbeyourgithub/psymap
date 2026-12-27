@@ -1198,7 +1198,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 42,"impasse Albert Camus, 42160 Andrézieux-Bouthéon",45.52637,4.27251,0.96,street,Impasse Albert Camus,42160,Andrézieux-Bouthéon,,42005
 42,"rue Camille Pariat, 42110 Feurs",45.74523,4.22156,0.96,street,Rue Camille Pariat,42110,Feurs,,42094
 43,"17 Chemin de Chabannes, 43120 Monistrol-sur-Loire",45.28920,4.17000,0.96,housenumber,Chemin de Chabannes,43120,Monistrol-sur-Loire,,43137
-43,"17, chemin de Chabannes, 43120 Monistrol-sur-Loire",45.28920,4.17000,0.96,housenumber,Chemin de Chabannes,43120,Monistrol-sur-Loire,,43137
+43,17 chemin des Chabannes 43120 MONISTROL-SUR-LOIRE,45.28920,4.17000,0.90,housenumber,Chemin de Chabannes,43120,Monistrol-sur-Loire,,43137
+43,20 avenue du Général de Gaulle 43120 MONISTROL-SUR-LOIRE,45.29235,4.17781,0.69,housenumber,Avenue Charles de Gaulle,43120,Monistrol-sur-Loire,,43137
 43,"20, avenue du General de Gaulle, 43120 Monistrol-sur-Loire",45.29235,4.17781,0.69,housenumber,Avenue Charles de Gaulle,43120,Monistrol-sur-Loire,,43137
 43,"4 rue des Carmes, 43000 Le Puy-en-Velay",45.04213,3.88789,0.91,street,Rue des Carmes,43000,Le Puy-en-Velay,,43157
 43,"50 Route de Montredon, 43000 Le Puy-en-Velay",45.05175,3.90166,0.96,housenumber,Route de Montredon,43000,Le Puy-en-Velay,,43157
