@@ -29,6 +29,16 @@
     "sha256": "cc1d9164d58276b8dfa6884a94a5e7609ab49a5f3509f114bcbb87241aa8db97",
     "file": "ahb-plaquette-cmp-2022.pdf"
   },
+  "ahb-cmp-rostrenen": {
+    "doc": "ahb-cmp-rostrenen: transcribed_cmps.py (Côtes-d'Armor, web page).",
+    "name": "« Centre Médico-psychologique Rostrenen », AHB, consultée en décembre 2026",
+    "title": "AHB, CMP Rostrenen",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-adultes/centre-medico-psychologique-rostrenen/",
+    "archive_pending": true,
+    "sha256": "b921e071aff05add73b136ab0adf6babd6808cf64d140cd2b57420e3485ce54d",
+    "file": "ahb-cmp-rostrenen-2026.html"
+  },
   "bon-sauveur-cmp-begard": {
     "note": "Côtes-d'Armor, Fondation Bon Sauveur (Bégard). The leaflets (still online, byte-identical to their 2023 Wayback copies) name no sector; Bégard is in 22G02, Paimpol and Saint-Quay-Portrieux in 22G03 on the ANAP map. The newer CMP page (fbs-cmp-2026) gives the other adult CMPs.",
     "name": "Plaquette « Centre médico-psychologique de Bégard », Fondation Bon Sauveur, janvier 2020",
