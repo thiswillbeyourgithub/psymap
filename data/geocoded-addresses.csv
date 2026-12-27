@@ -370,7 +370,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,rue du Stade 13700 Marignane,43.41955,5.21272,0.96,street,Rue du Stade,13700,Marignane,,13054
 13,"résidence la Tuilerie Bat B2, 13112 La Destrousse",43.38532,5.59724,0.58,street,Chemin de la Tuiliere,13112,La Destrousse,,13031
 14,"1 boulevard du 11 Novembre, 14110 Condé en Normandie",48.84839,-0.55268,0.96,housenumber,Boulevard du 11 Novembre,14110,Condé-en-Normandie,Condé-sur-Noireau,14174
-14,"10 Rue Molière, 14000 Caen",49.19329,-0.39327,0.97,housenumber,Rue Molière,14000,Caen,,14118
 14,"13 Route de Vaux-sur-Aure, 14400 Bayeux",49.28685,-0.70399,0.96,housenumber,Route de Vaux-sur-Aure,14400,Bayeux,,14047
 14,"15, rue Saint Ouen, Cs 45373, 14053 Caen",49.17720,-0.37777,0.79,housenumber,Rue Saint-Ouen,14000,Caen,,14118
 14,"16 Rue de la Cabottière, 14210 Évrecy",49.10176,-0.50504,0.95,housenumber,Rue de la Cabottière,14210,Évrecy,,14257
@@ -381,10 +380,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 14,"18 rue du Général Leclerc, 14170 Saint-Pierre-en-Auge",49.02091,-0.03317,0.96,housenumber,Rue du Général Leclerc,14170,Saint-Pierre-en-Auge,Saint-Pierre-sur-Dives,14654
 14,"18, rue Saint Gerbold, 14000 Caen",49.17112,-0.39402,0.97,housenumber,Rue Saint-Gerbold,14000,Caen,,14118
 14,"18, rue du General Leclerc, 14170 Saint-Pierre-en-Auge",49.02091,-0.03317,0.96,housenumber,Rue du Général Leclerc,14170,Saint-Pierre-en-Auge,Saint-Pierre-sur-Dives,14654
-14,"2, rue Molière, 14110 Condé-en-Normandie",48.84276,-0.55838,0.96,housenumber,Rue Molière,14110,Condé-en-Normandie,Condé-sur-Noireau,14174
 14,"270 rue des Acres, 14500 Vire Normandie",48.84133,-0.89611,0.97,housenumber,Rue des Acres,14500,Vire Normandie,Vire,14762
 14,"270, rue des Acres, 14500 Vire Normandie",48.84133,-0.89611,0.97,housenumber,Rue des Acres,14500,Vire Normandie,Vire,14762
-14,"3, rue de Blon, 14500 Vire Normandie",48.83677,-0.87903,0.83,street,Ruelle de Blon,14500,Vire Normandie,Vaudry,14762
+14,"3 rue Molière, appartement 41, 14110 Condé en Normandie",48.84281,-0.55863,0.70,housenumber,Rue Molière,14110,Condé-en-Normandie,Condé-sur-Noireau,14174
 14,"31, rue Montfiquet, 14400 Bayeux",49.28105,-0.70818,0.96,housenumber,Rue Montfiquet,14400,Bayeux,,14047
 14,"35, route de Trouville, 14000 Caen",49.17579,-0.33425,0.88,street,Route de Trouville,14000,Caen,,14118
 14,"4 C chemin de Rocques, 14 100 Lisieux",49.15275,0.23002,0.89,housenumber,Chemin de Rocques,14100,Lisieux,,14366
@@ -397,10 +395,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 14,"7 avenue de Cambridge, CITIS, 14200 Hérouville-Saint-Clair",49.21426,-0.35709,0.86,housenumber,Avenue de Cambridge,14200,Hérouville-Saint-Clair,,14327
 14,"72 Boulevard Yves Guillou, 14000 Caen",49.17194,-0.38751,0.97,housenumber,Boulevard Yves Guillou,14000,Caen,,14118
 14,"8 Rue de Cherbourg, 14230 Isigny-sur-Mer",49.31681,-1.10319,0.96,housenumber,Rue de Cherbourg,14230,Isigny-sur-Mer,Isigny-sur-Mer,14342
+14,"8-10 rue Bailey, 14000 Caen",49.20202,-0.39104,0.90,housenumber,Rue Bailey,14000,Caen,,14118
 14,"80 boulevard Dunois, 14000 Caen",49.18518,-0.38592,0.97,housenumber,Boulevard Dunois,14000,Caen,,14118
 14,"875 route de Caen, 14123 Ifs",49.16033,-0.34753,0.77,housenumber,Rue de Caen,14123,Ifs,,14341
 14,"875, route de Caen, 14123 Ifs",49.16033,-0.34753,0.77,housenumber,Rue de Caen,14123,Ifs,,14341
 14,"9, place de la Mare, 14000 Caen",49.18764,-0.36696,0.97,housenumber,Place de la Mare,14000,Caen,,14118
+14,"93 rue Trainerie, 14500 Vire Normandie",48.83665,-0.88036,0.97,housenumber,Rue Trainerie,14500,Vire Normandie,Vire,14762
 14,"9D rue Jules Ferry, 14270 Mézidon Vallée d'Auge",49.07166,-0.07499,0.96,housenumber,Rue Jules Ferry,14270,Mézidon Vallée d'Auge,Mézidon-Canon,14431
 14,"Boulevard Bercagnes, 14700 Falaise",48.89155,-0.20494,0.85,street,Boulevard des Bercagnes,14700,Falaise,,14258
 14,"Centre hospitalier, 6 boulevard des Bercagnes, 14700 Falaise",48.89155,-0.20494,0.90,street,Boulevard des Bercagnes,14700,Falaise,,14258

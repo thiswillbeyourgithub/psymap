@@ -101,6 +101,10 @@ FINESS_SOURCE: dict[str, str] = {
 # The CH Alès-Cévennes adult page (December 2026) puts the Saint-Ambroix CMP
 # at 241 route d'Alès: "" drops the "CMP ADULT-SSC ST AMBROIX" (30G04), its
 # former 7 lotissement Fabiargues.
+# The EPSM Caen pages (2026) put the adult CMP of Vire at 93 rue Trainerie,
+# the one of Condé-en-Normandie at 3 rue Molière and the Chemin Vert CMP of
+# Caen at 8-10 rue Bailey (moved on 31 August 2026): "" drops their FINESS
+# copies (14G04, 3 rue de Blon and 2 rue Molière; 14G09, 10 rue Molière).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -119,6 +123,9 @@ SECTORS: dict[str, str] = {
     "420012486": "",
     "420012494": "",
     "300016979": "",
+    "140033648": "",
+    "140018870": "",
+    "140033705": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

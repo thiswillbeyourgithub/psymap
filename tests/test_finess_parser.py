@@ -120,6 +120,17 @@ def test_sector_given_by_a_document() -> None:
     ambroix = [{"insee": "30227", "name": "Saint-Ambroix", "parts": [{"a": "30G04", "c": "30I02"}]}]
     lot = {**row("CMP ADULT-SSC ST AMBROIX", dept="30", commune="227", cp="30500 ST AMBROIX"), "nofinesset": "300016979"}
     assert attach([lot], ambroix, {"30G04"}) == []
+    # The EPSM Caen pages (2026) give new addresses to the Vire, Condé and
+    # Chemin Vert CMP.
+    vire = [{"insee": "14762", "name": "Vire Normandie", "parts": [{"a": "14G04", "c": "14I04"}]}]
+    blon = {**row("CMP VIRE (14G04) - EPSM CAEN", dept="14", commune="762", cp="14500 VIRE NORMANDIE"), "nofinesset": "140033648"}
+    assert attach([blon], vire, {"14G04"}) == []
+    conde = [{"insee": "14174", "name": "Condé-en-Normandie", "parts": [{"a": "14G04", "c": "14I04"}]}]
+    moliere = {**row("CMP CONDÉ EN NORMANDIE (14G04)", dept="14", commune="174", cp="14110 CONDE EN NORMANDIE"), "nofinesset": "140018870"}
+    assert attach([moliere], conde, {"14G04"}) == []
+    caen = [{"insee": "14118", "name": "Caen", "parts": [{"a": "14G09", "c": "14I02"}]}]
+    tour = {**row("CMP CAEN PLAINE - CHEMIN VERT (14G09)", dept="14", commune="118", cp="14000 CAEN"), "nofinesset": "140033705"}
+    assert attach([tour], caen, {"14G09"}) == []
 
 
 def test_split_city() -> None:
