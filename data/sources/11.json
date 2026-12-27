@@ -54,6 +54,28 @@
     "file": "sante-fr-cmp-infanto-juvenile-carcassonne-11i01-2026.html",
     "keep_finess": true
   },
+  "ussap-ipij-limoux": {
+    "doc": "ussap-ipij-limoux, ussap-ipij-castelnaudary: transcribed_cmps.py (Aude, web pages).",
+    "note": "Aude, USSAP pages of the child CMPs (IPIJ) of Limoux and Castelnaudary, no sector named: both communes are in 11I01 alone on the ANAP map. FINESS gives the Limoux CMP at 25 chemin de Ronde (the USSAP head office) without phone, and a CATTG at 2 allée des Lilas in Castelnaudary. The Carcassonne IPIJ page gives the address and phone of its Santé.fr row, kept. Web pages.",
+    "name": "Page « CMP et Hôpital de Jour enfant IPIJ Limoux », site de l'USSAP, septembre 2026",
+    "title": "USSAP, CMP et hôpital de jour enfant IPIJ de Limoux",
+    "edition": "septembre 2026",
+    "url": "https://www.ussap.fr/etablissements/cmp-et-hopital-de-jour-enfant-ipij-limoux/",
+    "archive": "https://web.archive.org/web/20260904224918id_/https://www.ussap.fr/etablissements/cmp-et-hopital-de-jour-enfant-ipij-limoux/",
+    "pinned": "archive",
+    "sha256": "809920f478b5f86f5c6bc609108e8f41810feeffadcdc5c723716ed6fc067993",
+    "file": "ussap-ipij-limoux-2026.html"
+  },
+  "ussap-ipij-castelnaudary": {
+    "name": "Page « CMP/CATTP IPIJ Enfant » (Castelnaudary), site de l'USSAP, juillet 2026",
+    "title": "USSAP, CMP/CATTP IPIJ enfant de Castelnaudary",
+    "edition": "juillet 2026",
+    "url": "https://www.ussap.fr/etablissements/cmp-cattp-ipij-enfant/",
+    "archive": "https://web.archive.org/web/20260722231628id_/https://www.ussap.fr/etablissements/cmp-cattp-ipij-enfant/",
+    "pinned": "archive",
+    "sha256": "f267d94b945efea5c6da7be12cca2d15e23c1b377ffb560e969a9a7bee70371e",
+    "file": "ussap-ipij-castelnaudary-2026.html"
+  },
   "ch-narbonne-cmp-adultes": {
     "doc": "ch-narbonne-cmp-adultes: transcribed_cmps.py (Aude, web page, keep_finess).",
     "note": "CH de Narbonne CMP pages. The adult page is titled \"secteur V\" (11G05: Narbonne CMP and Port-la-Nouvelle). The child and adolescent pages give no code: Narbonne and Lézignan-Corbières are both in 11I02 on the ANAP map. FINESS units kept (keep_finess).",

@@ -229,6 +229,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 11,150 rue Frédéric de Girard à Port-la-Nouvelle,43.00684,3.04410,0.92,housenumber,Rue Frédéric de Girard,11210,Port-la-Nouvelle,,11266
 11,"2, allée des Lilas, 11400 Castelnaudary",43.31658,1.96193,0.95,housenumber,Allee des Lilas,11400,Castelnaudary,,11076
 11,"2, boulevard du Docteur Lacroix, 11100 Narbonne",43.18025,3.00109,0.97,housenumber,Boulevard du Docteur Lacroix,11100,Narbonne,,11262
+11,"21 chemin de Ronde, 11300 Limoux",43.05547,2.22246,0.96,housenumber,Chemin de Ronde,11300,Limoux,,11206
 11,"25, chemin de Ronde, 11300 Limoux",43.05304,2.22281,0.87,street,Chemin de Ronde,11300,Limoux,,11206
 11,"3, cité Jean Moulin, 11200 Lézignan-Corbières",43.19912,2.76361,0.96,housenumber,Cité Jean Moulin,11200,Lézignan-Corbières,,11203
 11,"44 Boulevard Gabriel Péri, 11200 Lézignan-Corbières",43.20184,2.76001,0.96,housenumber,Boulevard Gabriel Péri,11200,Lézignan-Corbières,,11203
@@ -239,6 +240,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 11,"6, avenue du 1er Mai, 11300 Limoux",43.05576,2.22340,0.96,housenumber,Avenue du 1er Mai,11300,Limoux,,11206
 11,7 rue Pierre Brossolette à Narbonne,43.18236,2.98953,0.91,housenumber,Rue Pierre Brossolette,11100,Narbonne,,11262
 11,Antenne de Lézignan 3 Cité Jean Moulin,43.19912,2.76361,0.55,housenumber,Cité Jean Moulin,11200,Lézignan-Corbières,,11203
+11,"Pôle santé, 1 allée des Lilas, 11400 Castelnaudary",43.31677,1.96170,0.95,housenumber,Allee des Lilas,11400,Castelnaudary,,11076
 11,"route St Polycarpe, 11300 Limoux",43.04468,2.24172,0.76,street,Route de Saint-Polycarpe,11300,Limoux,,11206
 11,"rue Dr Roueylou, 11500 Quillan",42.88120,2.18424,0.71,street,Rue du Docteur Roueylou,11500,Quillan,Quillan,11304
 12,"1, impasse des Peyrieres, 12510 Olemps",44.34482,2.55585,0.95,housenumber,Impasse des Peyrières,12510,Olemps,,12174
