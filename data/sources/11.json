@@ -32,6 +32,15 @@
     "file": "sante-fr-cmp-adulte-limoux-11g01-2026.html",
     "keep_finess": true
   },
+  "sante-fr-cmp-adulte-castelnaudary-11g01": {
+    "name": "Fiche « Cmp adulte - castelnaudary - 11g01 » de l'USSAP, Santé.fr, novembre 2026",
+    "title": "Santé.fr, CMP adulte Castelnaudary (11G01)",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/castelnaudary/ussap-chs-psychiatrie-adulte-cmp-castelnaudary/cmp-adulte-castelnaudary-11g01",
+    "archive_pending": true,
+    "sha256": "a18e984c392a8eb940f541b2acc37eefbefea1145c5912a3aa46f928127056ca",
+    "file": "sante-fr-cmp-adulte-castelnaudary-11g01-2026-12.html"
+  },
   "sante-fr-cmp-adulte-lezignan-corbieres-11g04": {
     "name": "Fiche « CMP adulte de Lézignan-Corbières » (11G04), Santé.fr, décembre 2026",
     "title": "Santé.fr, CMP adulte de Lézignan-Corbières (11G04)",

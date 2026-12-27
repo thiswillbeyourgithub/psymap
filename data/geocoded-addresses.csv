@@ -224,7 +224,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 11,"1 Boulevard Marcou, 11000 Carcassonne",43.21049,2.34677,0.97,housenumber,Boulevard Marcou,11000,Carcassonne,,11069
 11,1 rue Simon Castan à Narbonne,43.18524,2.99683,0.91,housenumber,Rue Simon Castan,11100,Narbonne,,11262
 11,"12, rue Henri Dunant à Narbonne",43.17980,2.99803,0.81,street,Rue Henri Dunant,11100,Narbonne,,11262
-11,"129, rue de la Mairie, 11210 Port-la-Nouvelle",43.02175,3.04307,0.96,housenumber,Rue de la Mairie,11210,Port-la-Nouvelle,,11266
 11,150 rue Frédéric de Girard à Port-la-Nouvelle,43.00684,3.04410,0.92,housenumber,Rue Frédéric de Girard,11210,Port-la-Nouvelle,,11266
 11,"2, allée des Lilas, 11400 Castelnaudary",43.31658,1.96193,0.95,housenumber,Allee des Lilas,11400,Castelnaudary,,11076
 11,"2, boulevard du Docteur Lacroix, 11100 Narbonne",43.18025,3.00109,0.97,housenumber,Boulevard du Docteur Lacroix,11100,Narbonne,,11262
@@ -238,6 +237,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 11,"6 Avenue du 1er Mai, 11300 Limoux",43.05576,2.22340,0.96,housenumber,Avenue du 1er Mai,11300,Limoux,,11206
 11,"6 avenue du 1er mai, 11300 Limoux",43.05576,2.22340,0.96,housenumber,Avenue du 1er Mai,11300,Limoux,,11206
 11,7 rue Pierre Brossolette à Narbonne,43.18236,2.98953,0.91,housenumber,Rue Pierre Brossolette,11100,Narbonne,,11262
+11,"Allée des Lilas, 11400 Castelnaudary",43.31681,1.96175,0.95,street,Allee des Lilas,11400,Castelnaudary,,11076
 11,"Antenne de Lézignan 3 Cité Jean Moulin, Lézignan-Corbières",43.19912,2.76361,0.64,housenumber,Cité Jean Moulin,11200,Lézignan-Corbières,,11203
 11,"Pôle santé, 1 allée des Lilas, 11400 Castelnaudary",43.31677,1.96170,0.95,housenumber,Allee des Lilas,11400,Castelnaudary,,11076
 11,"Route de saint-polycarpe, 11300 Limoux",43.04468,2.24172,0.96,street,Route de Saint-Polycarpe,11300,Limoux,,11206

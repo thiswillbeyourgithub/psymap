@@ -188,6 +188,10 @@ def test_sector_given_by_a_document() -> None:
     lavaur = [{"insee": "81140", "name": "Lavaur", "parts": [{"a": "81G04", "c": "81I02"}]}]
     gaulle = {**row("CMP EA GAULLE LAVAUR", dept="81", commune="140", cp="81500 LAVAUR"), "nofinesset": "810012401"}
     assert attach([gaulle], lavaur, {"81I02"}) == []
+    # The Port-la-Nouvelle CMP has moved (CH de Narbonne page, 2026).
+    port = [{"insee": "11266", "name": "Port-la-Nouvelle", "parts": [{"a": "11G05", "c": "11I02"}]}]
+    mairie = {**row("CMP ADULT-SSC PORT LA NOUVELLE", dept="11", commune="266", cp="11210 PORT LA NOUVELLE"), "nofinesset": "110003308"}
+    assert attach([mairie], port, {"11G05"}) == []
 
 
 def test_split_city() -> None:

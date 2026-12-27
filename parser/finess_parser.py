@@ -144,6 +144,9 @@ FINESS_SOURCE: dict[str, str] = {
 # The CH de Lavaur page of L'Antenne, its adolescent consultations (May 2026),
 # puts it at 16 place du Vieux Marché, same phone: "" drops the "CMP EA GAULLE
 # LAVAUR" (81I02, 64 avenue Charles de Gaulle).
+# The CH de Narbonne adult CMP page (2026) puts the Port-la-Nouvelle CMP at
+# 150 rue Frédéric de Girard: "" drops the "CMP ADULT-SSC PORT LA NOUVELLE"
+# (11G05), its former 129 rue de la Mairie.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -183,6 +186,7 @@ SECTORS: dict[str, str] = {
     "400013470": "",
     "400013116": "",
     "810012401": "",
+    "110003308": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
