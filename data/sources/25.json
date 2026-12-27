@@ -11,6 +11,45 @@
     "file": "ch-novillars-guide-partenaires-2024.pdf",
     "keep_finess": true
   },
+  "ch-novillars-cgi-pontarlier": {
+    "doc": "ch-novillars-cgi-*: transcribed_cmps.py (Doubs, web pages).",
+    "note": "Doubs, CH de Novillars pages of its child guidance centres (centres de guidance infantile, CMP for 0 to 18 years), no sector named: Pontarlier, Morteau and Besançon are in 25I01 alone on the ANAP map. Pontarlier, Morteau and rue des Jardins have no Wayback capture yet; the Planoise capture of August 2022 gives the address and phones of the December 2026 page.",
+    "name": "Page « Centre de guidance de Pontarlier », site du Centre hospitalier de Novillars, décembre 2026",
+    "title": "CH de Novillars, centre de guidance de Pontarlier",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-novillars.fr/offre-de-soins/s-37/centre-de-guidance-de-pontarlier",
+    "archive_pending": true,
+    "sha256": "76b9e35c503d9d602a8a726fe5e8cec9f9cde68dcd79c9931b5e2c6697693bde",
+    "file": "ch-novillars-cgi-pontarlier-2026.html"
+  },
+  "ch-novillars-cgi-morteau": {
+    "name": "Page « Centre de guidance Morteau », site du Centre hospitalier de Novillars, décembre 2026",
+    "title": "CH de Novillars, centre de guidance Morteau",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-novillars.fr/offre-de-soins/s-39/centre-de-guidance-morteau",
+    "archive_pending": true,
+    "sha256": "d4683a1e2ee49a7a109d4b2ca27705cb9da0f3148a0903dc2387b4aa25f0f67b",
+    "file": "ch-novillars-cgi-morteau-2026.html"
+  },
+  "ch-novillars-cgi-jardins": {
+    "name": "Page « Centre de guidance rue des Jardins », site du Centre hospitalier de Novillars, décembre 2026",
+    "title": "CH de Novillars, centre de guidance rue des Jardins",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-novillars.fr/offre-de-soins/s-32/centre-de-guidance-rue-des-jardins",
+    "archive_pending": true,
+    "sha256": "ec3137d4d314b8e20a246d1f1c92b07ba11049be500007f8648ef7dd3b2deb71",
+    "file": "ch-novillars-cgi-jardins-2026.html"
+  },
+  "ch-novillars-cgi-planoise": {
+    "name": "Page « Centre de guidance Planoise », site du Centre hospitalier de Novillars, août 2022",
+    "title": "CH de Novillars, centre de guidance Planoise",
+    "edition": "août 2022",
+    "url": "https://www.ch-novillars.fr/offre-de-soins/s-34/centre-de-guidance-planoise/",
+    "archive": "https://web.archive.org/web/20220823154247id_/https://www.ch-novillars.fr/offre-de-soins/s-34/centre-de-guidance-planoise/",
+    "pinned": "archive",
+    "sha256": "4896ebba060f2c721d0eab678a321f16fd31c2303f63bcfc3b5a87abcc518cc1",
+    "file": "ch-novillars-cgi-planoise-2022.html"
+  },
   "sante-fr-montbeliard-cmpa": {
     "note": "Santé.fr (ROR) page of the adult CMP of Montbéliard (AHBFC), sector 25G06.",
     "name": "Fiche « Cmpa montbeliard », Santé.fr, juillet 2026",
@@ -63,6 +102,19 @@
     "pinned": "archive",
     "sha256": "c3fc0937f44254646325155f80597676729cf6cd585a74ab3e98b35e1e3be15a",
     "file": "fhf-chi-hc-cmp-morteau-2026.html",
+    "keep_finess": true
+  },
+  "chi-hc-cmp-pontarlier": {
+    "doc": "chi-hc-cmp-pontarlier: transcribed_cmps.py (Doubs, web page, keep_finess).",
+    "note": "Doubs, CHI de Haute-Comté page of its adult CMP of Pontarlier (pôle psychiatrie), no sector named: Pontarlier is in 25G05 alone on the ANAP map. The page gives the CMP secretariat phone and, as the address, that of the hospital head office (2 faubourg Saint-Étienne), where FINESS (CMP Adulte Pontarlier CH, switchboard phone) and the FHF annuaire place the CMP. FINESS units stay (keep_finess).",
+    "name": "Page « CMP - Pontarlier » de l'annuaire des services, site du Centre hospitalier intercommunal de Haute-Comté, avril 2026",
+    "title": "CHI de Haute-Comté, CMP de Pontarlier",
+    "edition": "avril 2026",
+    "url": "https://chi-hautecomte.fr/cmp-pontarlier.html",
+    "archive": "https://web.archive.org/web/20260416053436id_/https://chi-hautecomte.fr/cmp-pontarlier.html",
+    "pinned": "archive",
+    "sha256": "e499f77e039298262f5c790477115df92c7ecc86d6fd1fa0554238fbff336f5c",
+    "file": "chi-hc-cmp-pontarlier-2026.html",
     "keep_finess": true
   },
   "ch-novillars-guide-2025": {

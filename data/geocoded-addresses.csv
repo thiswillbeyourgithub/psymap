@@ -611,12 +611,16 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 24,"rue de la Boetie, 24260 Le Bugue",44.92028,0.92562,0.95,street,Rue de La Boétie,24260,Le Bugue,,24067
 24,"rue du 4 Septembre, 24290 Montignac-Lascaux",45.06474,1.16370,0.79,street,Rue du Quatre Septembre,24290,Montignac-Lascaux,,24291
 25,"1 Rue Robert Cuisenier, 25200 Montbéliard",47.52434,6.78719,0.95,housenumber,Rue Robert Cuisenier,25200,Montbéliard,,25388
-25,"2, faubourg Saint Etienne, Bp 329, 25304 Pontarlier",46.90105,6.36001,0.88,housenumber,Faubourg Saint Etienne,25300,Pontarlier,,25462
+25,"13 rue des Jardins, 25000 Besançon",47.25032,6.03704,0.97,housenumber,Rue des Jardins,25000,Besançon,,25056
+25,"17, rue de Morteau, 25300 Pontarlier",46.90959,6.35767,0.97,housenumber,Rue de Morteau,25300,Pontarlier,,25462
+25,"2, faubourg Saint Etienne, CS 10329, 25304 Pontarlier",46.90105,6.36001,0.88,housenumber,Faubourg Saint Etienne,25300,Pontarlier,,25462
 25,"2, rue de Provence, 25110 Baume-les-Dames",47.35185,6.35858,0.95,housenumber,Rue de Provence,25110,Baume-les-Dames,,25047
 25,"3 bis place St Martin, 25440 QUINGEY",47.10370,5.88283,0.76,housenumber,Place Saint Martin,25440,Quingey,,25475
 25,4 Rue de Provence – 25 110 Baume-Les-Dames,47.34257,6.37628,0.63,housenumber,Rue de Gonde,25110,Baume-les-Dames,,25047
 25,"4, Rue de Provence, 25110 Baume les Dames",47.35199,6.35851,0.95,housenumber,Rue de Provence,25110,Baume-les-Dames,,25047
+25,"5 rue Blaise Pascal, 25 000 Besançon",47.21647,5.97893,0.89,housenumber,Rue Blaise Pascal,25000,Besançon,,25056
 25,"5, Place du Général de Gaulle, 25800 VALDAHON",47.14809,6.34436,0.95,housenumber,Place du Général de Gaulle,25800,Valdahon,,25578
+25,"8 avenue Charles de Gaulle, 25500 Morteau",47.05815,6.60953,0.91,street,Avenue Charles de Gaulle,25500,Morteau,,25411
 25,"8 rue du collège, 25500 Morteau",47.05820,6.60619,0.96,housenumber,Rue du Collège,25500,Morteau,,25411
 25,"Avenue Léon Blum, 25200 Montbéliard",47.49782,6.80218,0.96,street,Avenue Léon Blum,25200,Montbéliard,,25388
 25,"Maison de santé - 5, rue des Boutons d'Or - 25120 MAICHE",47.25550,6.79739,0.95,housenumber,Rue des Boutons d’Or,25120,Maîche,,25356
