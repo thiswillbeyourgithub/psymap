@@ -45,8 +45,10 @@ Quirks of the data, handled here:
 - the Ain adult sectors are sometimes written "01G04-Secteur Sud": only the
   code is kept (sector_code), so they merge with the rows written "01G04";
 - code errors are corrected by CODE_FIXES (Saumur in 44G10 for 49G10,
-  Marseille 4e and 10e with 13G01 and 13G04 swapped) and SECTOR_SWAPS
-  (Allier child sectors 03I02 and 03I03 swapped on all their communes).
+  Marseille 4e and 10e with 13G01 and 13G04 swapped, Saint-Ségal) and
+  SECTOR_SWAPS (Allier child sectors 03I02 and 03I03 swapped on all their
+  communes); RESTORED_FIXES corrects the sectors a restored commune takes
+  from its parent (Sendets).
 """
 
 from __future__ import annotations
@@ -100,12 +102,27 @@ SECTOR_CODE_RE = re.compile(r"^(\d[\dAB][GI]\d\d)\b")
 # Chabannes) and the 10e to sector 1 (Pr Naudin), the Santé.fr fiche of
 # the CMP Lafon of Dr Chabannes reads "secteur 13g04 4ème arrondissement"
 # and the 2017 ARS guide puts the 10e in 13G01.
-# read_rows fails when a fix no longer matches the source.
+# Saint-Ségal (29263) has the child sector 29I01 of CHU Brest, while the
+# EPSM Quimper leaflet of its child pole (December 2022, p. 4) maps it to
+# the CMPI of Châteaulin, sector 29I04 (FHF directory), as do the EPSM
+# commune search tool and the ARS Bretagne arrêté of April 2019 (EPSM
+# sectors only). read_rows fails when a fix no longer matches the source.
 CODE_FIXES: dict[tuple[str, str], str] = {
     ("49328", "44G10"): "49G10",
     ("13204", "13G01"): "13G04",
     ("13210", "13G04"): "13G01",
+    ("29263", "29I01"): "29I04",
 }
+
+# Sector codes a restored commune (data/anap-insee-restored.csv) takes from
+# its parent's rows that are wrong for it, as {(INSEE, parent code): code}.
+# Sendets (64518) was part of Idron-Ousse-Sendets (64269, 64G03 on the
+# map), but the DAC 64 page of the CMP of Garlin, the commune search tool
+# of the CH des Pyrénées and the ARS Nouvelle-Aquitaine layer all give it
+# 64G02, and the CH des Pyrénées page of the CMP Henri Duchêne lists Idron
+# and Ousse without Sendets. add_anap fails when the parent's code of a
+# restored commune no longer matches its fix.
+RESTORED_FIXES: dict[tuple[str, str], str] = {("64518", "64G03"): "64G02"}
 
 # Sector codes the map swaps on every commune, as {code as written: code}.
 # The établissement column pairs each code with the right hospital (03I02
@@ -510,6 +527,7 @@ def add_anap(
         }
 
     used: set[str] = set()
+    unused_fixes = {k for k in RESTORED_FIXES if k[0] in restored and k[0][:2] not in skip}
     for entry in entries:
         if entry["d"] in skip:
             continue
@@ -525,7 +543,9 @@ def add_anap(
         if not parts and parent in by_insee:
             pairs = {(r.adult, r.child) for r in by_insee[parent]}
             if len(pairs) == 1:
-                (a, c), = pairs
+                (pair,) = pairs
+                a, c = (RESTORED_FIXES.get((entry["insee"], code), code) for code in pair)
+                unused_fixes -= {(entry["insee"], code) for code in pair}
                 parts = [{"label": entry["name"], "part": "", "a": a, "c": c, "page": parent}]
             else:
                 logger.info(f"ANAP: {entry['name']} {entry['insee']} absent, its parent {parent_name} {parent} is split: {sorted(pairs)}")
@@ -534,6 +554,8 @@ def add_anap(
             # as "absent from the index of that guide".
             entry["g"] = "anap"
             entry["parts"] = parts
+    if unused_fixes:
+        raise ValueError(f"ANAP: RESTORED_FIXES matching no restored part: {sorted(unused_fixes)}")
     unused = sorted(set(by_insee) - used)
     if unused:
         logger.warning(f"ANAP: {len(unused)} INSEE codes match no official commune: {unused[:20]}")

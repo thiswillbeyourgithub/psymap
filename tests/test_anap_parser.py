@@ -50,9 +50,11 @@ def test_read_rows_fixes_code_typo(tmp_path) -> None:
     # with CH Saumur as its établissement: it is 49G10. Marseille 4e and
     # 10e have 13G01 and 13G04 swapped.
     p = tmp_path / "anap.csv"
-    write_csv(p, [("49328", "44G10", "49I02"), ("44184", "44G10", "44I04"), ("13204", "13G01", "13I02"), ("13210", "13G04", "13I03")])
+    write_csv(p, [("49328", "44G10", "49I02"), ("44184", "44G10", "44I04"), ("13204", "13G01", "13I02"), ("13210", "13G04", "13I03"), ("29263", "29G08", "29I01")])
     rows = read_rows(p)
-    assert [(r.insee, r.adult) for r in rows] == [("49328", "49G10"), ("44184", "44G10"), ("13204", "13G04"), ("13210", "13G01")]
+    assert [(r.insee, r.adult) for r in rows] == [("49328", "49G10"), ("44184", "44G10"), ("13204", "13G04"), ("13210", "13G01"), ("29263", "29G08")]
+    # Saint-Ségal's child sector, 29I04 for the EPSM Quimper documents.
+    assert rows[-1].child == "29I04"
 
 
 def test_read_rows_swaps_allier_child_sectors(tmp_path) -> None:
@@ -160,6 +162,20 @@ def test_restored_commune_takes_parent_rows() -> None:
     assert entries[0]["g"] == "anap"
     assert entries[0]["parts"] == [{"label": "Lieoux", "part": "", "a": "31G08", "c": "31I04", "page": "31483"}]
     assert "g" not in entries[1] and entries[1]["parts"] == []
+
+
+def test_restored_commune_fix() -> None:
+    """Sendets, split out of Idron-Ousse-Sendets (64G03 on the map), is in
+    64G02 for three recent documents (RESTORED_FIXES); a fix the parent's
+    rows no longer match fails."""
+    restored = {"64518": ("64269", "Idron-Ousse-Sendets")}
+    entries = [entry("64518", "Sendets")]
+    rows = [row("64269", "IDRON-OUSSE-SENDETS", "64G03", "64I02")]
+    add_anap(entries=entries, sectors={}, guides={}, skip=set(), rows=rows, moves={}, restored=restored)
+    assert entries[0]["parts"] == [{"label": "Sendets", "part": "", "a": "64G02", "c": "64I02", "page": "64269"}]
+    with pytest.raises(ValueError, match="64518"):
+        rows = [row("64269", "IDRON-OUSSE-SENDETS", "64G02", "64I02")]
+        add_anap(entries=[entry("64518", "Sendets")], sectors={}, guides={}, skip=set(), rows=rows, moves={}, restored=restored)
 
 
 def test_source_link_template() -> None:

@@ -385,5 +385,15 @@
     "pinned": "archive",
     "sha256": "9263e2c1d7fe4fc441bcd62442cee2320912ddab42c00b4449320b1d11ddd31b",
     "file": "epsm-quimper-cmp-briec-2021.pdf"
+  },
+  "epsm-quimper-plaquette-pea-2022": {
+    "doc": "epsm-quimper-plaquette-pea-2022: commune_checks.py (Saint-Ségal sur la carte p. 4, zone du CMPI de Châteaulin, 29I04 selon l'annuaire FHF).",
+    "name": "Plaquette du pôle de psychiatrie de l'enfant et de l'adolescent, EPSM du Finistère Sud, décembre 2022",
+    "title": "EPSM du Finistère Sud, pôle PEA Finistère Sud",
+    "edition": "décembre 2022",
+    "url": "https://www.epsm-quimper.fr/wp-content/uploads/sites/3/2023/02/plaquette-pole-pea-finistere-sud.pdf",
+    "archive_pending": true,
+    "sha256": "af94ae9a1f5a3225bfa393a5f2ef5dc5b369f1a08222992dd2215c38c2350abd",
+    "file": "epsm-quimper-plaquette-pea-2022.pdf"
   }
 }
