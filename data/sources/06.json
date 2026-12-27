@@ -82,14 +82,27 @@
   },
   "ch-antibes-cmp-valbonne-enfant": {
     "doc": "ch-antibes-cmp-valbonne-enfant: transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).",
+    "note": "Live copy: the page now gives the new number of the CMP, its May 2026 Wayback capture the former one (04 97 24 75 62).",
     "name": "CH d'Antibes Juan-les-Pins",
     "title": "CMP Valbonne - Enfant",
-    "edition": "mai 2026",
+    "edition": "consultée en décembre 2026",
     "url": "https://www.ch-antibes.fr/fr/cmp-valbonne-enfant/5/7/65",
-    "archive": "https://web.archive.org/web/20260519001131id_/https://www.ch-antibes.fr/fr/cmp-valbonne-enfant/5/7/65",
+    "archive_pending": true,
+    "sha256": "ddb3c9db64d43bdb5749513dc53dcd44bd6a944d73f10721ab6fd64a4238708b",
+    "file": "ch-antibes-cmp-valbonne-enfant-2026-12.html",
+    "keep_finess": true
+  },
+  "ch-antibes-cmp-vallauris-adulte": {
+    "doc": "ch-antibes-cmp-vallauris-adulte: transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).",
+    "note": "Vallauris is in 06G04 by the ANAP sector map, the page names no sector.",
+    "name": "CH d'Antibes Juan-les-Pins",
+    "title": "CMP Vallauris - Adulte",
+    "edition": "mai 2026",
+    "url": "https://www.ch-antibes.fr/fr/cmp-vallauris-adulte/5/7/47",
+    "archive": "https://web.archive.org/web/20260510234444id_/https://www.ch-antibes.fr/fr/cmp-vallauris-adulte/5/7/47",
     "pinned": "archive",
-    "sha256": "9a18aa9e4eab6080c3bde4c6faa590ed11b97d72097c97d4253a6c24062fcc08",
-    "file": "ch-antibes-cmp-valbonne-enfant.html",
+    "sha256": "3ffddbb2e659ab834e9914b862b0cd5ed4d00c3b067ffbee224d70da2b6c07f4",
+    "file": "ch-antibes-cmp-vallauris-adulte.html",
     "keep_finess": true
   },
   "ch-antibes-cmp-vallauris-enfant": {

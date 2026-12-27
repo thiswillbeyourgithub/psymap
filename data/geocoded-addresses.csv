@@ -161,6 +161,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 06,"9, rue Henry Barbara - Garbejaire 06560 VALBONNE",43.62219,7.04592,0.66,housenumber,Rue Henri Barbara,06560,Valbonne,,06152
 06,"9, rue Henry Barbara, 06560 Valbonne",43.62219,7.04592,0.85,housenumber,Rue Henri Barbara,06560,Valbonne,,06152
 06,"9, rue de l'Argilac, 06510 Carros",43.77495,7.19130,0.96,housenumber,Rue de l'Argilac,06510,Carros,,06033
+06,"Boulevard des 2 Vallons, 06220 Vallauris",43.57807,7.05200,0.97,street,Boulevard des 2 Vallons,06220,Vallauris,,06155
 06,Centre social polyvalent Avenue du Stade 06220 VALLAURIS,43.57617,7.05460,0.55,street,Avenue du Stade,06220,Vallauris,,06155
 06,"Grasse 2000 Quartier La Paoute 229, route de Cannes 06130 Grasse",43.63651,6.95705,0.50,street,Route de la Paoute,06130,Grasse,,06069
 06,Résidence le Saint Germain Bât B Niveau 2 43 rue Mérimée 06110 Le Cannet,43.56694,7.01765,0.43,housenumber,Rue Merimée,06110,Le Cannet,,06030
