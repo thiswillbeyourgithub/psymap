@@ -115,16 +115,16 @@
     "sha256": "65ca83c9daa0c225a9a68366140bde32bf9c6eff724abcbbe438a944286d5595",
     "file": "ch-laborit-pedopsy-2026.html"
   },
-  "ch-laborit-communes-2017": {
-    "doc": "ch-laborit-communes-2017: commune_checks.py (Vienne, data/commune-checks.csv).",
-    "note": "CH Henri Laborit, the commune list behind the commune search of its page \"La sectorisation des soins adultes en psychiatrie\" (a JSON file, Last-Modified September 2017), cross-checking the ANAP communes (data/commune-checks.csv). Secteur N is 86G0N, as on the sector pages already sourced. Poitiers (split between sectors 1 to 3), Buxeuil (Indre-et-Loire) and the communes merged since 2017 are not checked.",
-    "name": "Liste des communes de la recherche « La sectorisation des soins adultes en psychiatrie », CH Henri Laborit, septembre 2017",
+  "ch-laborit-communes-2026": {
+    "doc": "ch-laborit-communes-2026: commune_checks.py (Vienne, data/commune-checks.csv).",
+    "note": "CH Henri Laborit, the commune list behind the commune search of its page \"La sectorisation des soins adultes en psychiatrie\" (a JSON file, Last-Modified September 2017, still served by the page in December 2026), cross-checking the ANAP communes (data/commune-checks.csv). Secteur N is 86G0N, as on the sector pages already sourced. Poitiers (split between sectors 1 to 3), Buxeuil (Indre-et-Loire) and the communes merged since 2017 are not checked.",
+    "name": "Liste des communes de la recherche « La sectorisation des soins adultes en psychiatrie », CH Henri Laborit, consultée en décembre 2026",
     "title": "CH Henri Laborit, communes des secteurs adultes",
-    "edition": "septembre 2017",
+    "edition": "consultée en décembre 2026",
     "url": "https://ch-laborit.fr/wp-content/plugins/communes/json/communes.json",
     "archive": "https://web.archive.org/web/20261225021407id_/https://ch-laborit.fr/wp-content/plugins/communes/json/communes.json",
     "pinned": "archive",
     "sha256": "81544b0a7d376e8c250b1f15ab7e7b639aa4162c0d887e377d0910bcbd9729f5",
-    "file": "ch-laborit-communes-2017.json"
+    "file": "ch-laborit-communes-2026.json"
   }
 }
