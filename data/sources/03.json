@@ -171,6 +171,16 @@
     "file": "sante-fr-cmp-montlucon-03i03-2026.html",
     "keep_finess": true
   },
+  "sante-fr-cmp-enfants-cosne-dallier": {
+    "note": "Santé.fr (ROR) page of the child CMP of Cosne-d'Allier (CH de Montluçon), without sector code (03I03 in FINESS). Its only phone is the switchboard of the CH de Montluçon.",
+    "name": "Fiche « Cmp enfants et adolescents- cosne d'allier » (Cosne-d'Allier), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants et adolescents de Cosne-d'Allier",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/cosne-dallier/cmp-enfants-et-adolescents-cosne-dallier",
+    "archive_pending": true,
+    "sha256": "fadffc7c3c8c4899b346d3aff704a66a38a776bfd5ad35f960914f9f9bbad6a9",
+    "file": "sante-fr-cmp-enfants-cosne-dallier-2026-12.html"
+  },
   "sante-fr-cmp-enfants-vichy-03i02": {
     "note": "Santé.fr (ROR) page of the CH Vichy child CMP (patients aged 3 to 16). The page gives no sector code: it is attached to 03I02, the child sector of Vichy. The other FINESS units of the sector stay listed after it (keep_finess). First phone of the page.",
     "name": "Fiche « CMP enfants Vichy » (03I02), Santé.fr, décembre 2026",

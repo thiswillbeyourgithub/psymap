@@ -147,6 +147,9 @@ FINESS_SOURCE: dict[str, str] = {
 # The CH de Narbonne adult CMP page (2026) puts the Port-la-Nouvelle CMP at
 # 150 rue Frédéric de Girard: "" drops the "CMP ADULT-SSC PORT LA NOUVELLE"
 # (11G05), its former 129 rue de la Mairie.
+# The Santé.fr card of the child CMP of Cosne-d'Allier (December 2026) puts it
+# at 4 place du Coq Chantant: "" drops the "CMP ENFANTS COSNE D'ALLIER"
+# (03I03), "cht du Petit Bois".
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -187,6 +190,7 @@ SECTORS: dict[str, str] = {
     "400013116": "",
     "810012401": "",
     "110003308": "",
+    "030008262": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

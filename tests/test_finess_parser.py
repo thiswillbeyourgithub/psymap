@@ -192,6 +192,10 @@ def test_sector_given_by_a_document() -> None:
     port = [{"insee": "11266", "name": "Port-la-Nouvelle", "parts": [{"a": "11G05", "c": "11I02"}]}]
     mairie = {**row("CMP ADULT-SSC PORT LA NOUVELLE", dept="11", commune="266", cp="11210 PORT LA NOUVELLE"), "nofinesset": "110003308"}
     assert attach([mairie], port, {"11G05"}) == []
+    # The Cosne-d'Allier child CMP takes its Santé.fr card (2026).
+    cosne = [{"insee": "03084", "name": "Cosne-d'Allier", "parts": [{"a": "03G06", "c": "03I03"}]}]
+    bois = {**row("CMP ENFANTS COSNE D'ALLIER", dept="03", commune="084", cp="03430 COSNE D ALLIER"), "nofinesset": "030008262"}
+    assert attach([bois], cosne, {"03I03"}) == []
 
 
 def test_split_city() -> None:

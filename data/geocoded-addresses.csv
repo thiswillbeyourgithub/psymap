@@ -63,6 +63,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 03,"32 rue Champ Feuillet, 03500 Saint-Pourçain-sur-Sioule",46.30441,3.28216,0.91,housenumber,Rue du Champ Feuillet,03500,Saint-Pourçain-sur-Sioule,,03254
 03,"32, cours Tracy, 03300 Cusset",46.13471,3.45549,0.96,housenumber,Cours Tracy,03300,Cusset,,03095
 03,"34 Rue des Forges, 03100 Montluçon",46.33709,2.60828,0.97,housenumber,Rue des Forges,03100,Montluçon,,03185
+03,"4 Place du Coq Chantant, 03430 Cosne-d’Allier",46.47582,2.83558,0.95,housenumber,Place du Coq Chantant,03430,Cosne-d'Allier,,03084
 03,"48 Rue des Tanneries, 03000 Moulins",46.56617,3.33762,0.97,housenumber,Rue des Tanneries,03000,Moulins,,03190
 03,"5 Place Martenot, 03600 Commentry",46.28738,2.74430,0.95,housenumber,Place Martenot,03600,Commentry,,03082
 03,"6 Rue du Pavé, 03360 Ainay-le-Château",46.70910,2.69085,0.95,housenumber,Rue du Pavé,03360,Ainay-le-Château,,03003
@@ -78,7 +79,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 03,"Route de Vichy, 03290 Dompierre-sur-Besbre",46.51332,3.67567,0.96,street,Route de Vichy,03290,Dompierre-sur-Besbre,,03102
 03,"Rue Roger Dégoulange, 03250 Le Mayet-de-Montagne",46.07129,3.66434,0.95,street,Rue Roger Dégoulange,03250,Le Mayet-de-Montagne,,03165
 03,"Rue de la Gendarmerie, 03150 Varennes-sur-Allier",46.31545,3.39760,0.95,street,Rue de la Gendarmerie,03150,Varennes-sur-Allier,,03298
-03,"cht du Petit Bois, 03430 Cosne-d'Allier",46.47473,2.83920,0.65,street,Résidence de Petit Bois,03430,Cosne-d'Allier,,03084
 03,"route de Gennetines, Bp 23, 03401 Yzeure",46.57544,3.34729,0.86,street,Route de Gennetines,03400,Yzeure,,03321
 03,"rue Bintot, 03200 Vichy",46.12853,3.42175,0.97,street,Rue Bintot,03200,Vichy,,03310
 03,"rue Denis Papin, 03000 Moulins",46.56512,3.34140,0.96,street,Rue Denis Papin,03000,Moulins,,03190
