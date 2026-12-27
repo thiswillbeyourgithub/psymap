@@ -137,16 +137,16 @@
     "file": "sante-fr-cmp-commentry-03i03-2026.html",
     "keep_finess": true
   },
-  "sante-fr-cmp-lurcy-levis-03g07": {
-    "note": "Santé.fr (ROR) page with the sector code in its title, adding a CMP the sector's other fiches lack.",
-    "name": "Fiche « CMP adultes Lurcy-Lévis » (03G07), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP adultes Lurcy-Lévis (03G07)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lurcy-levis/cmp-adultes-lurcy-levis/cmp-lurcy-levis-03g07",
-    "archive": "https://web.archive.org/web/20261221095239id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lurcy-levis/cmp-adultes-lurcy-levis/cmp-lurcy-levis-03g07",
-    "pinned": "archive",
-    "sha256": "592b8816b22d017d598e2d6ddadb169bbc92039cf64f61c09a2339cc9e39c2de",
-    "file": "sante-fr-cmp-lurcy-levis-03g07-2026.html",
+  "ch-ainay-secteur": {
+    "doc": "ch-ainay-secteur: transcribed_cmps.py (Allier, web page).",
+    "note": "Allier, sector 03G07: the CH page of its CMPs, giving the Maison Médicale of Lurcy-Lévis where the Santé.fr fiche of December 2026 gives the place Charles de Gaulle. It also lists CMPs at Cérilly and Cosne-d'Allier, not transcribed.",
+    "name": "Page « Secteur », CH d'Ainay-le-Château, consultée en décembre 2026",
+    "title": "CH d'Ainay-le-Château, secteur",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-ainay.fr/index.php?page=secteur",
+    "archive_pending": true,
+    "sha256": "53cfa186636f94f6f60823747d3ab21ead35ae247a3dfc70f38d3ae3c9217be0",
+    "file": "ch-ainay-secteur-2026.html",
     "keep_finess": true
   },
   "sante-fr-cmp-montlucon-ouest-03g06": {

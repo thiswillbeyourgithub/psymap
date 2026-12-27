@@ -76,8 +76,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 03,"8 Impasse du Chateau d’Eau, 03200 Vichy",46.12139,3.42508,0.96,housenumber,Impasse du Chateau d'Eau,03200,Vichy,,03310
 03,"8, rue du Chateau, 03200 Vichy",46.12577,3.43364,0.77,housenumber,Rue de Chateaudun,03200,Vichy,,03310
 03,"Espace Georges Canguilhem, Impasse Victoria, Vichy",46.12792,3.42212,0.46,street,Impasse Victoria,03200,Vichy,,03310
+03,"Maison Médicale, 4bis avenue du Stade, Lurcy-Lévis",46.73451,2.94389,0.80,street,Avenue du Stade,03320,Lurcy-Lévis,,03155
 03,"Maison de Santé Pluridisciplinaire, 91 Boulevard Jean Bignon, 03160 Bourbon-L'Archambault",46.58286,3.04923,0.90,street,Boulevard Jean Bignon,03160,Bourbon-l'Archambault,,03036
-03,"Place charles de gaulle, 03320 Lurcy levis",46.73127,2.93526,0.63,street,Place de la Gare,03320,Lurcy-Lévis,,03155
 03,"Route de Vichy, 03290 Dompierre-sur-Besbre",46.51332,3.67567,0.96,street,Route de Vichy,03290,Dompierre-sur-Besbre,,03102
 03,"cht du Petit Bois, 03430 Cosne-d'Allier",46.47473,2.83920,0.65,street,Résidence de Petit Bois,03430,Cosne-d'Allier,,03084
 03,"route de Gennetines, Bp 23, 03401 Yzeure",46.57544,3.34729,0.86,street,Route de Gennetines,03400,Yzeure,,03321
