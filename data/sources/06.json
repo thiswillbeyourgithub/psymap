@@ -229,5 +229,15 @@
     "pinned": "archive",
     "sha256": "664e213f8edca0d086d025c78ae76c68aea79f2671b5a3fb28a61e3fb94dcb3c",
     "file": "ch-cannes-psychiatrie-2026.html"
+  },
+  "cpts-baous-annuaire-tnd-2026": {
+    "doc": "cpts-baous-annuaire-tnd-2026: commune_checks.py (Alpes-Maritimes children, TND directory of the CPTS des Baous, p. 12: « Pour les communes de Vence, Tourrettes sur Loup et Coursegoules », CMP infanto-juvénile de Vence of CH d'Antibes, whose only child sector is 06I02; data/commune-checks.csv).",
+    "name": "« Annuaire des professionnels spécialisés dans les T.N.D », CPTS des Baous, mise à jour de juillet 2026",
+    "title": "CPTS des Baous, annuaire TND 2026",
+    "edition": "juillet 2026",
+    "url": "https://cptsdesbaous.fr/wp-content/uploads/2026/09/Annuaires-Annuaire-de-ressources-des-professionnels-de-sante-specialises-dans-les-TND-2026-MAJ-2026-08.pdf",
+    "archive_pending": true,
+    "sha256": "84d312f0dbbf6eb6d374047428a5e702b0318136bf012b3dc0216d4c83211ea4",
+    "file": "cpts-baous-annuaire-tnd-2026.pdf"
   }
 }

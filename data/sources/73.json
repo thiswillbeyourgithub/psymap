@@ -265,5 +265,15 @@
     "pinned": "archive",
     "sha256": "7f249126765227124688da5509eca45057e0fa40db1159310118be2cc87cd4f0",
     "file": "chs-savoie-cmp-enfants-bourg-saint-maurice-2026.pdf"
+  },
+  "chs-savoie-plaquette-chambery-le-haut-adultes-2026": {
+    "doc": "chs-savoie-plaquette-chambery-le-haut-adultes-2026: commune_checks.py (Savoie adults, leaflet of the CMP/CATTG 183 rue de Champagne, « Secteur CHAMBERY », 73G01: of the « Commune et quartiers desservis » only Sonnaz is a commune, the others are quarters of Chambéry; data/commune-checks.csv).",
+    "name": "Plaquette « Centre Médico-Psychologique, Centre d'Activité Thérapeutique et de Temps de Groupe » (Chambéry-le-Haut, adultes), CHS de la Savoie, janvier 2026",
+    "title": "CHS de la Savoie, plaquette CMP Chambéry-le-Haut adultes",
+    "edition": "janvier 2026",
+    "url": "https://www.chs-savoie.fr/wp-content/uploads/2018/04/plaquette-CHY-LE-HAUT-Janvier-2026.pdf",
+    "archive_pending": true,
+    "sha256": "aa7c29a8381eaac51c8a2edbea60358537170dcd15832cb4163c69584e84732c",
+    "file": "chs-savoie-plaquette-chambery-le-haut-adultes-2026.pdf"
   }
 }

@@ -231,5 +231,15 @@
     "pinned": "archive",
     "sha256": "82c37412e5598d6faae87e7e3887a8fff7a4b811ece9cf4ad0267c1decffc174",
     "file": "ch-pierrefeu-emea-sud-2026.html"
+  },
+  "ch-pierrefeu-umap-adultes-2026": {
+    "doc": "ch-pierrefeu-umap-adultes-2026: commune_checks.py (Var adults, uMap « Secteurs Adultes CH Henri Guérin Pierrefeu-du-Var » embedded in the hospital's page https://www.ch-pierrefeu.fr/ou-consulter/adultes/, whose sector layers list « Villes concernées » for 83G06 to 83G09; the uMap backup JSON of the map is the local copy, page 0; typos of the map read as the commune they name; data/commune-checks.csv).",
+    "name": "Carte uMap « Secteurs Adultes CH Henri Guérin Pierrefeu-du-Var », intégrée à la page « Adultes » du CH Henri Guérin, modifiée en avril 2026",
+    "title": "CH Henri Guérin, carte des secteurs adultes",
+    "edition": "carte modifiée en avril 2026",
+    "url": "https://umap.openstreetmap.fr/map/649864/download/",
+    "archive_pending": true,
+    "sha256": "b224c33a6a05ecd5f9d95a662cca3c98e91d6dc7b0b558cf21ce386a0ceaa02c",
+    "file": "ch-pierrefeu-umap-adultes-2026.json"
   }
 }

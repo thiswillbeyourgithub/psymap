@@ -42,5 +42,26 @@
     "pinned": "archive",
     "sha256": "fd45efd36e0d139a8a82c6c4cce162a52ed1654825dbfece53a7cc9763712e2d",
     "file": "ch-thuir-pea-2024.html"
+  },
+  "ch-thuir-carte-extra-muros-adultes-2021": {
+    "doc": "ch-thuir-carte-extra-muros-adultes-2021, ch-thuir-carte-extra-muros-enfants-2021: commune_checks.py (Pyrénées-Orientales, maps « Structures Extra-muros » of CH Thuir, adults and children, whose coloured zones give the sector of each commune, lecture visuelle checked against the commune outlines; zone Nord 66G01, Ouest 66G02, children Nord 66I01 as in data/transcribed-cmps/66.csv; the zone « Canet Elne Thuir », mixing 66G03 and 66G05, is left out; images without text, so scanned; data/commune-checks.csv).",
+    "name": "Carte « Structures Extra-muros - Adultes », CH de Thuir, novembre 2021",
+    "title": "CH de Thuir, carte des structures extra-muros adultes",
+    "edition": "novembre 2021",
+    "url": "https://www.ch-thuir.fr/wp-content/uploads/2021/11/Secteur-adultes.pdf",
+    "archive_pending": true,
+    "scanned": true,
+    "sha256": "1b5f0f94a4f4287360ceb57ee5ab55f8e489333e1c68b3b5087838a0dae872f1",
+    "file": "ch-thuir-carte-extra-muros-adultes-2021.pdf"
+  },
+  "ch-thuir-carte-extra-muros-enfants-2021": {
+    "name": "Carte « Structures Extra-muros Enfants », CH de Thuir, novembre 2021",
+    "title": "CH de Thuir, carte des structures extra-muros enfants",
+    "edition": "novembre 2021",
+    "url": "https://www.ch-thuir.fr/wp-content/uploads/2021/11/Secteur-enfants-1.pdf",
+    "archive_pending": true,
+    "scanned": true,
+    "sha256": "036dbb0648a053f1a99fe44e921c03723732caad6a51ec03678623febe898d04",
+    "file": "ch-thuir-carte-extra-muros-enfants-2021.pdf"
   }
 }
