@@ -69,14 +69,14 @@
     "sha256": "c03a5a497a3c0e838a6604a96846e8263b521a65b16783dba7b48114649ef474",
     "file": "dac87-cmp-saint-leonard-2026.html"
   },
-  "cglpl-esquirol-2022": {
-    "name": "Rapport de deuxième visite du CGLPL, centre hospitalier Esquirol de Limoges, visite d'octobre 2022",
-    "title": "CGLPL, CH Esquirol Limoges 2022",
-    "edition": "octobre 2022",
-    "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-deuxieme-visite-du-centre-hospitalier-esquirol-de-limoges-haute-vienne.pdf",
-    "archive": "https://web.archive.org/web/20261226131458id_/https://www.cglpl.fr/app/uploads/2024/10/rapport-de-deuxieme-visite-du-centre-hospitalier-esquirol-de-limoges-haute-vienne.pdf",
-    "pinned": "archive",
-    "sha256": "707601dcc398876c6a53240c3488965570b6a0718df9b2230bfe030cbb9f8497",
-    "file": "cglpl-esquirol-2022.pdf"
+  "ch-esquirol-livret-2025": {
+    "note": "Welcome booklet of CH Esquirol (PDF of February 2025), whose adult and child poles it presents: p. 5, « Son activité couvre le département de la Haute-Vienne et le territoire régional pour certaines filières de soins ». It replaces the CGLPL report of the October 2022 visit (https://www.cglpl.fr/app/uploads/2024/10/rapport-de-deuxieme-visite-du-centre-hospitalier-esquirol-de-limoges-haute-vienne.pdf, p. 13), which said the same of adult and child care.",
+    "name": "Livret d'accueil du Centre hospitalier Esquirol de Limoges, février 2025",
+    "title": "CH Esquirol Limoges, livret d'accueil 2025",
+    "edition": "février 2025",
+    "url": "https://www.ch-esquirol-limoges.fr/wp-content/uploads/2023/08/livret-daccueil-ch-esquirol-2025.pdf",
+    "archive_pending": true,
+    "sha256": "6542ae75befaf1413c2db64eaa3e96b1753c3984410cd397d215334267b8c27c",
+    "file": "ch-esquirol-livret-2025.pdf"
   }
 }
