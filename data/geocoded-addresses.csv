@@ -614,7 +614,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 25,3 boulevard Alexandre Fleming 25000 Besançon,47.22651,5.96392,0.96,housenumber,Boulevard Alexandre Fleming,25000,Besançon,,25056
 25,4 Rue de Provence – 25 110 Baume-Les-Dames,47.35199,6.35851,0.95,housenumber,Rue de Provence,25110,Baume-les-Dames,,25047
 25,"4, Rue de Provence, 25110 Baume les Dames",47.35199,6.35851,0.95,housenumber,Rue de Provence,25110,Baume-les-Dames,,25047
-25,"5 rue Blaise Pascal, 25 000 Besançon",47.21647,5.97893,0.97,housenumber,Rue Blaise Pascal,25000,Besançon,,25056
+25,"5 rue Blaise Pascal, 25000 Besançon",47.21647,5.97893,0.97,housenumber,Rue Blaise Pascal,25000,Besançon,,25056
 25,"5, Place du Général de Gaulle, 25800 VALDAHON",47.14809,6.34436,0.95,housenumber,Place du Général de Gaulle,25800,Valdahon,,25578
 25,"8 avenue Charles de Gaulle, 25500 Morteau",47.05815,6.60953,0.91,street,Avenue Charles de Gaulle,25500,Morteau,,25411
 25,"8 rue du collège, 25500 Morteau",47.05820,6.60619,0.96,housenumber,Rue du Collège,25500,Morteau,,25411

@@ -13,7 +13,7 @@
   },
   "ch-novillars-cgi-pontarlier": {
     "doc": "ch-novillars-cgi-*: transcribed_cmps.py (Doubs, web pages).",
-    "note": "Doubs, CH de Novillars pages of its child guidance centres (centres de guidance infantile, CMP for 0 to 18 years), no sector named: Pontarlier, Morteau and Besançon are in 25I01 alone on the ANAP map. Pontarlier, Morteau and rue des Jardins have no Wayback capture yet; the Planoise capture of August 2022 gives the address and phones of the December 2026 page.",
+    "note": "Doubs, CH de Novillars pages of its child guidance centres (centres de guidance infantile, CMP for 0 to 18 years), no sector named: Pontarlier, Morteau and Besançon are in 25I01 alone on the ANAP map. Pontarlier, Morteau and rue des Jardins have no Wayback capture yet. The Planoise centre comes from ch-novillars-guide-2025 (p. 54).",
     "name": "Page « Centre de guidance de Pontarlier », site du Centre hospitalier de Novillars, décembre 2026",
     "title": "CH de Novillars, centre de guidance de Pontarlier",
     "edition": "décembre 2026",
@@ -42,16 +42,6 @@
     "pinned": "archive",
     "sha256": "cb6102ca4de96a582fe4911c34d66bca722a615be8ac669493832c0db96286cf",
     "file": "ch-novillars-cgi-jardins-2026.html"
-  },
-  "ch-novillars-cgi-planoise": {
-    "name": "Page « Centre de guidance Planoise », site du Centre hospitalier de Novillars, août 2022",
-    "title": "CH de Novillars, centre de guidance Planoise",
-    "edition": "août 2022",
-    "url": "https://www.ch-novillars.fr/offre-de-soins/s-34/centre-de-guidance-planoise/",
-    "archive": "https://web.archive.org/web/20220823154247id_/https://www.ch-novillars.fr/offre-de-soins/s-34/centre-de-guidance-planoise/",
-    "pinned": "archive",
-    "sha256": "4896ebba060f2c721d0eab678a321f16fd31c2303f63bcfc3b5a87abcc518cc1",
-    "file": "ch-novillars-cgi-planoise-2022.html"
   },
   "sante-fr-montbeliard-cmpa": {
     "note": "Santé.fr (ROR) page of the adult CMP of Montbéliard (AHBFC), sector 25G06.",
@@ -121,7 +111,7 @@
     "keep_finess": true
   },
   "ch-novillars-guide-2025": {
-    "doc": "ch-novillars-guide-2025: commune_checks.py (Doubs, data/commune-checks.csv).",
+    "doc": "ch-novillars-guide-2025: commune_checks.py (Doubs, data/commune-checks.csv) and transcribed_cmps.py (Planoise child guidance centre, 25I01, p. 54).",
     "note": "CH de Novillars, partners guide 2025-2026: its annex \"Commune / POLE\" (pages 241-252) republishes the 2023 PTSM annuaire annex unchanged, so it replaces it for the Doubs commune cross-check (data/commune-checks.csv), same pôle to code mapping. The Wayback copy is truncated (5 MB), hence pending.",
     "name": "« Guide des partenaires en santé mentale du Doubs 2025-2026 », CH de Novillars, septembre 2025",
     "title": "CH de Novillars, guide des partenaires en santé mentale 2025-2026",
