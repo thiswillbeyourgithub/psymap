@@ -26,12 +26,11 @@
     "note": "Charente-Maritime, CH Jonzac: the ambulatory pages of its adult sectors of Royan and Jonzac (secteurs 6 and 7 of the pôle page, 17G06 and 17G07 in FINESS) with their antennas, and the child UMPE pages of Royan and Jonzac (17I02). Web pages.",
     "name": "CH de Jonzac",
     "title": "ESPAS / ESPRIT (secteur de Royan)",
-    "edition": "juin 2026",
+    "edition": "consultée en décembre 2026",
     "url": "https://www.ch-jonzac.fr/psychiatrie-adulte/secteur-de-royan/equipe-de-secteur-psychiatrique-daide-et-de-soins-espas-equipe",
-    "archive": "https://web.archive.org/web/20260618074620id_/https://www.ch-jonzac.fr/psychiatrie-adulte/secteur-de-royan/equipe-de-secteur-psychiatrique-daide-et-de-soins-espas-equipe",
-    "pinned": "archive",
-    "sha256": "e4d6134114ecc2f13a2aa8a9cea717a99cdc1da8723d3a0d58f766bb9fe3b8b3",
-    "file": "ch-jonzac-espas.html"
+    "sha256": "ece4ef328aaaf776babae2a61f2ce1043bb3a3c8c6753ec82398f888b96157e2",
+    "file": "ch-jonzac-espas-2026-12.html",
+    "archive_pending": true
   },
   "ch-jonzac-passerelle": {
     "doc": "ch-jonzac-passerelle: transcribed_cmps.py (Charente-Maritime, web page).",
