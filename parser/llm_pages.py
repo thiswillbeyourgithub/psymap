@@ -472,12 +472,16 @@ def render_commune(c: dict, streets: list[list], data: dict) -> str:
         for p in c["parts"]:
             label = p["label"] if p.get("part") else c["name"]
             lines.append(f"- **{label}** : adulte {sector_link(p['a'], data)}, enfant {sector_link(p['c'], data)}")
+            # A part with its own source (Lomme, an ANAP part of Lille whose
+            # commune cites the street tool) cites it, as partSources of
+            # web/app.js does.
+            key = p.get("g") or src_key(c)
             if "pc" in p:
                 # Arrêté of an ARS: adult and child tables on different pages,
                 # or two documents, the child one in "gc" (commune_checks.fill_absent).
-                lines.append(f"  {source_link(data, src_key(c), p['page'], 'adulte')} ; {source_link(data, p.get('gc', src_key(c)), p['pc'], 'enfant')}")
+                lines.append(f"  {source_link(data, key, p['page'], 'adulte')} ; {source_link(data, p.get('gc', key), p['pc'], 'enfant')}")
             else:
-                lines.append(f"  {source_link(data, src_key(c), p['page'])}")
+                lines.append(f"  {source_link(data, key, p['page'])}")
         # An official document confirming the map's sectors (commune_checks.py).
         if c.get("chk"):
             # The sector confirmations first, then those of the hospital only.

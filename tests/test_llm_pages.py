@@ -117,3 +117,25 @@ def test_commune_cites_its_cross_check(france: dict) -> None:
     text = render_commune(amiens, [], france)
     (line,) = [x for x in text.splitlines() if x.startswith("- Recoupement : ")]
     assert "[secteur adulte confirmé par : arrêté ARS Hauts-de-France" in line and "[secteur enfant confirmé par : " in line
+
+
+def test_part_cites_its_own_source() -> None:
+    """A part with its own "g" cites that source, not the commune's, as
+    partSources of web/app.js does: Lomme, an ANAP part of Lille, whose
+    commune cites the street tool (street_tables)."""
+    from llm_pages import render_commune
+
+    data = {
+        "guides": {
+            "anap": {"name": "carte ANAP", "link": "https://anap.test/?c={}", "at": "commune {}"},
+            "rues": {"name": "outil rues", "link": "https://rues.test/?r={}", "at": "rue {}"},
+        },
+        "sectors": {},
+    }
+    lille = {
+        "d": "59", "name": "Lille", "insee": "59350", "cp": ["59000"], "streets": True, "g": "rues",
+        "parts": [{"label": "Lille (ancienne commune Lomme)", "part": "ancienne commune Lomme", "a": "59G20", "c": "59I04", "page": "59355", "g": "anap"}],
+    }
+    text = render_commune(lille, [], data)
+    assert "[source : carte ANAP, commune 59355](https://anap.test/?c=59355)" in text
+    assert "rues.test" not in text
