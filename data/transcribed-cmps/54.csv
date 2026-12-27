@@ -1,0 +1,23 @@
+source,page,code,name,address,phones,note
+cpn-cmp-pompey,0,54G02,CMP – CATTG – AFT Pompey,"16-18 Rue de Lasalle, 54340 Pompey",03 83 91 64 80,
+cpn-cmp-riolles,0,54G02,CMP – CATTG Riolles,"1 Bd de Riolle, 54700 Pont-à-Mousson",03 83 81 38 39,
+cpn-cmp-toul,0,54G06,CMP – CATTG de Toul,"24 Rue Joly, 54200 Toul",03 83 64 64 33,
+cpn-cmp-luneville,0,54G03,CMP adultes de Lunéville,"7 Rue de l'Abbé Renard, 54300 Lunéville",03 83 92 67 00,
+cpn-cmp-passerelle,0,54G07,CMP La Passerelle,"21 bis avenue Aristide Briand, 54230 Neuves-Maisons",03 83 50 22 24,
+cpn-cmp-antigone,0,54G07,CMP adultes « La Maison Antigone »,"13 Rue de la Charrue, 54210 Saint-Nicolas-de-Port",03 57 80 60 00,
+cpn-cmp-jacquard,0,54G04,CMP Jacquard adultes,"7 Rue Jacquard, 54500 Vandœuvre-lès-Nancy",03 83 92 69 63,
+cpn-cmp-des-pres,0,54G05,CMP des Prés adultes,"29 Rue des Prés, 54270 Essey-lès-Nancy",03 83 90 87 90,
+msm-psychiatrie,0,54G09,CMP de Mont-Saint-Martin,"Rue de la Bannie, 54350 Mont-Saint-Martin",03 82 44 70 99,
+msm-psychiatrie,0,54G09,CMP de Longuyon,"18, rue de Deauville, 54260 Longuyon",03 82 39 29 27,
+msm-psychiatrie,0,54G09,CMP – CATTP de Villerupt,"4, rue Joseph Ferry, 54190 Villerupt",03 82 89 90 50,
+cpn-cmp-enfants-saint-nicolas-de-port,0,54I02,CMP – CATTG enfants et adolescents Saint-Nicolas-de-Port,"2 bis Rle Brudchoux, 54210 Saint-Nicolas-de-Port",03 83 48 82 82,
+cpn-cmp-enfants-vandoeuvre,0,54I01,CMP enfants et adolescents Vandoeuvre-les-Nancy,"7 Rue Jacquard, 54500 Vandœuvre-lès-Nancy",03 83 92 84 01,
+cpn-cmp-enfants-essey,0,54I01,CMP enfants et adolescents Essey-lès-Nancy,"29 Rue des Prés, 54270 Essey-lès-Nancy",03 83 92 51 84,
+cpn-cmp-enfants-neuves-maisons,0,54I04,CMP enfants et adolescents Neuves-Maisons,"21bis Rue Aristide Briand, 54230 Neuves-Maisons",03 83 50 22 23,
+cpn-cmp-enfants-plateau-haye,0,54I04,CMP enfants et adolescents Plateau de Haye Nancy,"4 Pl. Robert Laverny, 54100 Nancy",03 83 92 84 10,Haut-du-Lièvre (FINESS : CPN-I04).
+cpn-cmp-enfants-pont-a-mousson,0,54I01,CMP enfants et adolescents Pont-à-Mousson,"29 Rue Clemenceau, 54700 Pont-à-Mousson",03 83 80 43 10,
+cpn-cmp-enfants-toul,0,54I04,CMP – CATTG – Hôpital de jour enfants et adolescents de Toul,"6 Rue des Lombards, 54200 Toul",03 83 91 64 30,
+cpn-cmp-enfants-luneville,0,54I02,CMP et hôpital de jour enfants adolescents Lunéville,"6 bis rue Girardet, 54300 Lunéville",03 83 91 64 50,
+fhf-ch-briey-cmp-adultes-jarny,0,54G08,Centre médico-psychologique pour adultes de Jarny,"40 rue Jean Jaurès, 54800 Jarny",03 82 20 84 63,
+fhf-ch-briey-cmp-infantile-longwy,0,54I03,Centre médico-psychologique infantile de Longwy,"2 rue Hyppolite d'Huart, 54400 Longwy",03 82 25 39 20,
+sante-fr-cmp-enfants-briey,0,54I03,Cmp enf et ado / hj enf du ch briey,"Quartier des vignottes, 54150 Briey",03 82 47 18 10,Briey (Val de Briey) n'est couverte que par 54I03. 0 à 16 ans.

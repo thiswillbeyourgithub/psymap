@@ -1,0 +1,6 @@
+source,page,code,name,address,phones,note
+sante-fr-belfort-cmp-basquiat,0,90I01,CMP adolescent Basquiat (12 à 16 ans),"2 Avenue des Usines, 90000 Belfort",03 84 68 25 00,"La fiche ne donne pas le secteur, Belfort n'a qu'un secteur infanto-juvénile (90I01) selon l'ANAP ; le numéro est le seul donné par la fiche, probablement un standard de l'AHBFC."
+sante-fr-bavilliers-cmp-enfants-90i01,0,90I01,CMP enfants Aire urbaine (Centre Pierre Engel),"5 Rue de Froideval, 90800 Bavilliers",03 84 68 25 00,Numéro du standard de l'AHBFC.
+sante-fr-bavilliers-hdj-enfants-90i01,0,90I01,Hôpital de jour enfants Aire urbaine (Centre Pierre Engel),"5 Rue de Froideval, 90800 Bavilliers",03 84 68 25 00,Numéro du standard de l'AHBFC.
+csm-nfc-annuaire,0,90G01,"AHBFC - CPG Belfort (CMP, HDJ, CATTP, ELSA)","53 boulevard Renaud de Bourgogne, 90 000 Belfort",03 84 57 45 37,"Adultes. L'annuaire rattache ce CMP au secteur 90G03, le code actuel de la psychiatrie adulte de Belfort (fusion de 90G01 et 90G02)."
+csm-nfc-annuaire,0,90G02,"AHBFC - CPG Belfort (CMP, HDJ, CATTP, ELSA)","53 boulevard Renaud de Bourgogne, 90 000 Belfort",03 84 57 45 37,"Adultes. L'annuaire rattache ce CMP au secteur 90G03, le code actuel de la psychiatrie adulte de Belfort (fusion de 90G01 et 90G02)."

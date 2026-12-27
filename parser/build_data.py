@@ -219,7 +219,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.542.0"
+__version__ = "0.543.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1884,7 +1884,8 @@ def build() -> None:
     files = {
         OUT_FILE: {
             "generated": today,
-            "guides": {k: v for k, v in guides.items() if k in local_guides},
+            # Sorted, so the files do not depend on the order the sources are read in.
+            "guides": {k: guides[k] for k in sorted(local_guides)},
             "cpoa": CPOA,
             "sectors": local_sectors,
             "units": units,

@@ -39,10 +39,10 @@ FINESS_FILE : Path
 SOURCES_DIR : Path
     Versioned directory of the downloaded documents other than the Psycom
     guides, one JSON file per department (read by pdf_sources.py).
-TRANSCRIBED_CMPS_FILE : Path
-    Versioned table of the CMPs transcribed by hand from hospital web pages
-    and small PDFs (read by transcribed_cmps.py, each row checked against its
-    page by the tests).
+TRANSCRIBED_CMPS_DIR : Path
+    Versioned tables of the CMPs transcribed by hand from hospital web pages
+    and small PDFs, one CSV per department of the sector codes (read by
+    transcribed_cmps.py, each row checked against its page by the tests).
 COMMUNE_CHECKS_FILE : Path
     Versioned table of the communes of a sector transcribed by hand from
     official documents, to cross-check the ANAP map (commune_checks.py, each
@@ -131,7 +131,7 @@ BAN_FILE = ROOT / "data" / "ban-voies.csv"
 GEOCODE_FILE = ROOT / "data" / "geocoded-addresses.csv"
 FINESS_FILE = ROOT / "data" / "finess-cmp.csv"
 SOURCES_DIR = ROOT / "data" / "sources"
-TRANSCRIBED_CMPS_FILE = ROOT / "data" / "transcribed-cmps.csv"
+TRANSCRIBED_CMPS_DIR = ROOT / "data" / "transcribed-cmps"
 COMMUNE_CHECKS_FILE = ROOT / "data" / "commune-checks.csv"
 WEBSITES_FILE = ROOT / "data" / "websites.csv"
 TOURS_STREETS_FILE = ROOT / "data" / "streets-tours.csv"

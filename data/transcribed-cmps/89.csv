@@ -1,0 +1,18 @@
+source,page,code,name,address,phones,note
+chs-yonne-sens,0,89G01,CMP de Sens,"1 rue sainte béate, 89 100 Sens",03 86 83 78 80,"La page donne l'adresse électronique secteur1@chs-yonne.fr, soit le secteur 89G01."
+chs-yonne-joigny,0,89G02,CMP de Joigny,"12 avenue d’Amélia, Les champs Blancs, 89300 Joigny",03 86 92 18 95,"La page donne l'adresse électronique secteur2@chs-yonne.fr, soit le secteur 89G02."
+chs-yonne-st-florentin,0,89G02,CMP de Saint-Florentin,"5 rue Just Meisonnasse, 89 600 Saint-Florentin",03 86 43 76 75,"La page donne l'adresse électronique secteur2@chs-yonne.fr, soit le secteur 89G02."
+chs-yonne-toucy,0,89G03,CMP de Toucy,"14 bis rue des Montagnes, 89130 Toucy",03 86 44 80 02,"La page donne l'adresse électronique secteur3@chs-yonne.fr, soit le secteur 89G03."
+chs-yonne-avallon,0,89G04,CMP d'Avallon,"4 rue de la Fontaine neuve, 89200 Avallon",03 86 34 86 00,"La page donne l'adresse électronique secteur4@chs-yonne.fr, soit le secteur 89G04."
+chs-yonne-tonnerre,0,89G04,CMP de Tonnerre,"21 rue des Fontenilles, 89700 Tonnerre",03 86 54 80 70,"La page donne l'adresse électronique secteur4@chs-yonne.fr, soit le secteur 89G04."
+chs-yonne-enf-sens,0,89I01,CMP enfants de Sens,"rue Louise et Léon Vernis, 89100 Sens",03 86 83 78 85,Code de l'intersecteur infanto-juvénile déduit de la commune.
+chs-yonne-enf-joigny,0,89I02,CMP enfants de Joigny,"12 avenue d’Amélia, Les Champs Blancs, 89300 Joigny",03 86 92 18 95,Code de l'intersecteur infanto-juvénile déduit de la commune.
+chs-yonne-enf-stflorentin,0,89I02,CMP enfants de Saint-Florentin,"5 rue Just Meisonnasse, 89600 St-Florentin",03 86 43 76 75,Code de l'intersecteur infanto-juvénile déduit de la commune.
+chs-yonne-enf-avallon,0,89I02,CMP enfants d'Avallon,"4 rue de la fontaine neuve, 89200 Avallon",03 86 34 86 00,Code de l'intersecteur infanto-juvénile déduit de la commune.
+chs-yonne-enf-toucy,0,89I01,CMP enfants de Toucy,"14 bis rue des Montagnes, 89130 Toucy",03 86 44 80 00,Code de l'intersecteur infanto-juvénile déduit de la commune.
+chs-yonne-enf-tonnerre,0,89I02,CMP enfants de Tonnerre,"21 rue de Fontenilles, 89700 Tonnerre",03 86 54 80 70,Code de l'intersecteur infanto-juvénile déduit de la commune.
+chs-yonne-auxerre,0,89G02,C.M.P/C.A.T.T.P d’Auxerre,21 avenue Denfert Rochereau 89 000 Auxerre,03 86 72 12 45,"Structure intersectorielle selon la page du pôle de psychiatrie adultes ; le secteur 2 (89G02) couvre une partie d'Auxerre (les Conches et la Z.A.C.)."
+chs-yonne-auxerre,0,89G03,C.M.P/C.A.T.T.P d’Auxerre,21 avenue Denfert Rochereau 89 000 Auxerre,03 86 72 12 45,"La page donne l'adresse électronique secteur3@chs-yonne.fr (89G03) ; structure intersectorielle selon la page du pôle de psychiatrie adultes."
+chs-yonne-auxerre,0,89G04,C.M.P/C.A.T.T.P d’Auxerre,21 avenue Denfert Rochereau 89 000 Auxerre,03 86 72 12 45,"Structure intersectorielle selon la page du pôle de psychiatrie adultes ; le secteur 4 (89G04) couvre le sud-est d'Auxerre."
+chs-yonne-auxerre-enfants,0,89I01,C.M.P. / C.A.T.T.P. enfants d’Auxerre,37 boulevard Vauban 89 000 Auxerre,03 86 72 13 32,"CMP enfants d'Auxerre, ville partagée entre 89I01 et 89I02 ; la page ne donne pas de code."
+chs-yonne-auxerre-enfants,0,89I02,C.M.P. / C.A.T.T.P. enfants d’Auxerre,37 boulevard Vauban 89 000 Auxerre,03 86 72 13 32,"CMP enfants d'Auxerre, ville partagée entre 89I01 et 89I02 ; la page ne donne pas de code."

@@ -1,0 +1,62 @@
+source,page,code,name,address,phones,note
+sante-fr-cmp-paris-centre-turbigo-75g01-02,0,75G01-02,CMP Paris Centre Turbigo,"36 Rue de Turbigo, 75003 Paris",01 42 72 39 10,
+sante-fr-cmp-cattp-adultes-saint-jacques-75g03,0,75G03,CMP CATTP adultes Saint-Jacques,"24 Rue des Fossés Saint-Jacques, 75005 Paris",01 44 41 41 20,
+sante-fr-cmp-tour-d-auvergne-75g05-06,0,75G05-06,CMP Tour d'Auvergne,"20 Rue Louise-Emilie de la Tour d’Auvergne, 75009 Paris",01 42 81 27 22 / 01 45 65 80 00,
+sante-fr-cmp-sampaix-secteur-saint-martin-75g07,0,75G07,CMP Sampaix (secteur Saint-Martin),"23 Rue Lucien Sampaix, 75010 Paris",01 56 41 80 80 / 01 45 65 80 00,
+sante-fr-cmp-republique-75g08-09,0,75G08-09,CMP République,"39 Avenue de la République, 75011 Paris",01 43 57 52 64,
+sante-fr-cmp-rue-servan-75g08-09,0,75G08-09,CMP rue Servan,"25 Rue Servan, 75011 Paris",01 43 79 81 44,
+sante-fr-cmp-eugenie-eboue-saint-eloi-75g10-11,0,75G10-11,CMP Eugénie Éboué (Saint-Éloi),"16 Rue Eugénie Eboué, 75012 Paris",01 43 46 50 36,
+sante-fr-cmp-saint-didier-75g18,0,75G18,CMP Saint-Didier,"29 Rue Saint-Didier, 75016 Paris",01 47 55 63 48,
+sante-fr-cmp-rochefort-75g19,0,75G19,CMP Rochefort,"33 Rue Henri Rochefort, 75017 Paris",01 47 66 04 50,
+sante-fr-cmp-armaille-75g20-21,0,75G20-21,CMP Armaillé,"17 Rue d’Armaillé, 75017 Paris",01 45 74 00 04,
+sante-fr-cmp-salneuve-75g20-21,0,75G20-21,CMP Salneuve,"18 Rue Salneuve, 75017 Paris",01 47 66 25 19,
+sante-fr-cmp-montmartre-75g23,0,75G23,CMP Montmartre,"40 Rue Ordener, 75018 Paris",01 42 59 83 40,
+sante-fr-cmp-l-intermede-75g24,0,75G24,CMP L'Intermède,"28 Rue de la Chapelle, 75018 Paris",01 55 26 11 60,
+sante-fr-cmp-crimee-75g25,0,75G25,CMP Crimée,"99 Rue de Crimée, 75019 Paris",01 42 49 21 50,
+sante-fr-cmp-belleville-75g26,0,75G26,CMP Belleville,"213 Rue de Belleville, 75019 Paris",01 42 08 57 92,
+sante-fr-cmp-telegraphe-75g28,0,75G28,CMP Télégraphe,"11 Rue du Télégraphe, 75020 Paris",01 40 30 55 19,
+sante-fr-cmp-secteur-75g29,0,75G29,CMP secteur 75G29,"13 Square des Cardeurs, 75020 Paris",01 43 79 63 55,
+sante-fr-cmp-brantome-75i01,0,75I01,CMP Brantôme,"14 Rue Brantôme, 75003 Paris",01 42 77 15 80,
+sante-fr-cmp-ado-enfant-roquette-75i01,0,75I01,CMP ado enfant Roquette,"63 Rue de la Roquette, 75011 Paris",01 47 00 50 63,
+sante-fr-cmp-figuier-75i01,0,75I01,CMP Figuier,"2 Rue du Figuier, 75004 Paris",01 48 87 81 93,
+sante-fr-cmp-eugenie-eboue-75i04,0,75I04,CMP Eugénie Éboué,"14 Rue Eugénie Eboué, 75012 Paris",01 43 46 53 18,
+sante-fr-cmp-enfants-tiphaine-75i07,0,75I07,CMP enfants Tiphaine,"23 Rue Tiphaine, 75015 Paris",01 45 75 47 02,
+sante-fr-cmp-demours-75i09,0,75I09,CMP Demours,"15 Rue Pierre Demours, 75017 Paris",01 45 74 46 96,
+sante-fr-cmp-compoint-75i09,0,75I09,CMP Compoint,"20 Villa Compoint, 75017 Paris",01 42 29 45 45,
+sante-fr-cmp-chomel-75i09-sud,0,75I09-Sud,CMP Chomel,"12 Rue Chomel, 75007 Paris",01 42 22 70 70,
+ghu-paris-guide-2024,22,75G04,CMP,"39, rue de Varenne, 75007 Paris",01 45 65 64 00,
+ghu-paris-guide-2024,26,75G13,Centre Médico-Psychologique (CMP),"145 bis, rue d’Alésia, 75014 Paris",01 45 65 61 01,
+ghu-paris-guide-2024,27,75G14,CMP Vaugirard,"3-5, rue Eugène Millon, 75015 Paris",01 45 65 61 19,
+ghu-paris-guide-2024,27,75G15,CMP Grenelle,"3-5, rue Eugène Millon, 75015 Paris",01 45 65 61 21,
+ghu-paris-guide-2024,27,75G16,CMP Javel,"3-5, rue Eugène Millon, 75015 Paris",01 45 65 61 11,
+ghu-paris-guide-2024,28,75G17,CMP,"2 bis, square Lamartine, 75016 Paris",01 45 65 61 06,
+ghu-paris-guide-2024,30,75G22,CMP,"8, rue Jean Dollfus, 75018 Paris",01 42 28 83 63,
+ghu-paris-guide-2024,32,75G27,CMP,"3-5, rue Lespagnol, 75020 Paris",01 43 58 18 65,
+ghu-paris-guide-2024,35,75I03,Guidance infantile - CMP,"20, rue de la Tour d’Auvergne, 75009 Paris",01 42 81 25 50,
+ghu-paris-guide-2024,35,75I03,CMP Périnatalité et Petite Enfance,"20, rue de la Tour d’Auvergne, 75009 Paris",01 42 81 05 41,
+ghu-paris-guide-2024,35,75I03,Guidance infantile - CMP,"120, quai de Jemmapes, 75010 Paris",01 42 00 05 05,
+ghu-paris-guide-2024,35,75I03,CMP,"3, rue de Lisbonne, 75008 Paris",01 44 90 76 85,
+ghu-paris-guide-2024,36,75I06,CMP Unité Petite et Jeune Enfance (UPJE),"Institut Paris Brune, 26 boulevard Brune, 3ème étage, 75014 Paris",01 45 65 81 25,
+ghu-paris-guide-2024,36,75I06,CMP Corentin Grande Enfance,"Institut Paris Brune, 26 boulevard Brune, 3ème étage, 75014 Paris",01 45 65 61 15,
+ghu-paris-guide-2024,36,75I06,CMP Ridder Adolescents,"Institut Paris Brune, 26 boulevard Brune, 3ème étage, 75014 Paris",01 45 65 61 09,13-18 ans
+ghu-paris-guide-2024,37,75I08,CMP,"6, rue Picot, 75016 Paris",01 45 65 61 05,
+ghu-paris-guide-2024,37,75I08,CMP,"11, rue du Général Niox, 75016 Paris",01 45 65 61 24,
+ghu-paris-guide-2024,39,75I11,CMP,"45, rue Rébéval, 75019 Paris",01 42 49 06 07,
+ghu-paris-guide-2024,39,75I11,CMP,"18-26, rue Goubet, 75019 Paris",01 42 00 30 26,
+ghu-paris-guide-2024,39,75I11,CMP,"114, avenue de Flandre, 75019 Paris",01 40 05 62 80,
+imm-psychiatrie-75i02,0,75I02,CMP de la Harpe,"45, rue de la Harpe, 75005 Paris",01 44 41 10 01,5e et 6e arrondissements
+asm13-cmp-paumelle-75g12,0,75G12,CMP Centre Philippe Paumelle,"11, rue Albert Bayet, 75013 Paris",01 40 77 44 00,
+sante-fr-cmp-enfants-robert-debre-75i12,0,75I12,CMP enfants Robert Debré,"15 Square des Cardeurs, 75020 Paris",01 43 79 63 55,
+asm13-alfred-binet,0,75I05,CMP Centre Alfred Binet,"76 Avenue Edison, 75013 Paris",01 40 77 43 40,"0-15 ans ; accueil 2e étage 01 40 77 43 64, 3e étage 01 40 77 43 82."
+ghu-paris-guide-2024,28,75G18,CMP,"29, rue Saint-Didier, 75016 Paris",01 45 65 61 23,"Secrétariat et accueil, selon le guide du GHU (janvier 2024) ; la fiche Santé.fr du CMP Saint-Didier (même adresse) donne le 01 47 55 63 48."
+ghu-cmp-fosses-saint-jacques-75g03,0,75G03,CMP des Fossés Saint-Jacques,"24A rue des Fossés Saint-Jacques, 75005 Paris",01 45 65 61 03 / 01 45 65 63 81,La fiche Santé.fr du CMP CATTP adultes Saint-Jacques (décembre 2026) donne le 01 44 41 41 20.
+ghu-cmp-intermede-75g24,0,75G24,CMP L'intermède,"152 boulevard Mac Donald, 75019 Paris",01 80 52 70 51,La fiche Santé.fr du CMP L'Intermède (décembre 2026) le situe 28 rue de la Chapelle (01 55 26 11 60).
+ghu-cmp-rosa-parks-75g25,0,75G25,CMP Rosa Parks,"130 boulevard Macdonald, 75019 Paris",01 80 52 70 60,"La fiche Santé.fr (décembre 2026) donne pour le secteur le CMP Crimée, 99 rue de Crimée (01 42 49 21 50)."
+ghu-cmp-vitruve-75g28,0,75G28,CMP Vitruve,"13 square des Cardeurs, 75020 Paris",01 87 89 78 78,"La fiche Santé.fr (décembre 2026) donne pour le secteur le CMP Télégraphe, 11 rue du Télégraphe (01 40 30 55 19)."
+ghu-cmp-compoint-75i09,0,75I09,CMP Compoint,"20 villa Compoint, 75017 Paris",01 80 52 93 00,La fiche Santé.fr du CMP Compoint (décembre 2026) donne le 01 42 29 45 45.
+ghu-cmp-goubet-75i11,0,75I11,CMP Goubet,"18 rue Goubet, 75019 Paris",01 80 52 92 50,Le guide du GHU (janvier 2024) donne le 01 42 00 30 26.
+ghu-cattg-cote-court-75g24,0,75G24,CATTG Côté Court,"152 boulevard Mac Donald, 75019 Paris",01 80 52 70 54,
+ghu-cespa-club-18-75g23,0,75G23,CeSPA (soins post-aigus) et CATTG Club 18,"18 rue Rémy de Gourmont, 75018 Paris",01 80 52 91 10,
+ghu-hdj-frida-kahlo-75g27,0,75G27,Hôpital de jour Frida Kahlo (intersectoriel G27-G28),"9 rue du Télégraphe, 75020 Paris",01 80 52 91 50,
+ghu-hdj-frida-kahlo-75g27,0,75G28,Hôpital de jour Frida Kahlo (intersectoriel G27-G28),"9 rue du Télégraphe, 75020 Paris",01 80 52 91 50,
+ghu-hdj-olivier-75i11,0,75I11,Hôpital de jour l'Olivier,"10 rue Riquet, 75019 Paris",01 80 52 70 64,

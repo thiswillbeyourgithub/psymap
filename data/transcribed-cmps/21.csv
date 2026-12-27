@@ -1,0 +1,25 @@
+source,page,code,name,address,phones,note
+chartreuse-cmp-coteaux-suzon,1,21G02,CMP Les Coteaux du Suzon,"8 avenue de la Concorde, 21000 Dijon",03 80 78 00 44,Secteur de Dijon Nord.
+chartreuse-cmp-quetigny,1,21G04,CMP de Quetigny,"Parc Tertiaire du Cap Vert, 20 rue du Cap Vert, 21800 Quetigny",03 80 71 01 42,
+chartreuse-cmp-chenove,1,21G04,Centre de santé mentale de Chenôve,"60 avenue du 14 juillet, Bâtiment K, 21300 Chenôve",03 80 58 77 16,
+chartreuse-cmp-carnot,1,21G05,CMP Carnot,"9 Boulevard Carnot, Dijon",03 80 68 23 71,Secteur de Dijon Sud.
+chartreuse-cmp-beaune,1,21G06,CMP Beaune Madeleine,"60 rue du Faubourg Madeleine, 21200 Beaune",03 80 25 94 15,
+chartreuse-cmp-auxonne,1,21G07,CMP d'Auxonne,"Château Prost, Place du Château, 21130 Auxonne",03 80 77 11 45,
+chartreuse-cmp-seurre,1,21G07,CMP de Seurre,"28 rue du 8 mai 1945, 21250 Seurre",03 80 20 30 03,
+chartreuse-cmp-longvic,1,21G07,CMP Marco Cavallo,"2 bis route de Dijon, 21600 Longvic",03 80 66 73 65,
+chu-dijon-cmp-beauregard,0,21G01,CMP / CATTP Beauregard,"35 Rue de Beauregard 21000 Dijon",03 80 66 94 92,CMP du CHU Dijon (établissement désigné du secteur) ; la page ne cite pas le secteur.
+chartreuse-cmp-arpege,1,21I02,CMP/CATTG/HDJ Arpège,1 boulevard Chanoine Kir - 21000 DIJON,03 80 42 54 27,Troubles du spectre autistique.
+chartreuse-cmp-ombrelle,1,21I02,Centre de Guidance Infantile L'Ombrelle (CMP/CATTG/HDJ),6 rue Jean Belin - 21200 BEAUNE,03 80 24 45 31,De la naissance à 6 ans.
+chartreuse-cmp-arlequin,1,21I02,Équipe Enfance Arlequin (CMP/CATTG/HDJ),2 rue Henri Dunant - 21200 BEAUNE,03 80 25 02 85,De 6 à 11 ans.
+chartreuse-cmp-esper-ado,1,21I02,Esper'Ado (CMP/CATTG/HDJ),2 rue Henri Dunant - BEAUNE,03 80 25 02 90,Adolescents de 11 à 18 ans du sud de la Côte-d'Or.
+chartreuse-cmp-rondeaux,1,21I02,CMP/CATTG/HDJ Les Rondeaux,9 rue Jean Giono - 21000 DIJON,03 80 28 06 10,De 6 à 12 ans.
+chartreuse-cmp-uspp,1,21I02,Unité de Soins Petits Pas (CMP/CATTG/HDJ),1 Boulevard Chanoine Kir - 21000 DIJON,03 80 68 08 78,De la naissance à 6 ans. Accès piétons par la rue du Faubourg Raines.
+chartreuse-cmp-upsilon,1,21I02,CMP/CATTG Upsilon,31 Rue Sambin,03 80 28 07 98,Dijon. Adolescents de 11 à 18 ans.
+chartreuse-cmp-upmb,1,21I02,Unité Père-Mère-Bébé (CMP/CATTG/HDJ),"1 Bd Chanoine Kir, Dijon",03 80 42 52 83,Futurs parents et bébés de moins de 18 mois.
+chartreuse-cmp-simone-veil,1,21I02,Centre de jour Simone Veil (CMP/CATTG/HDJ),30 avenue Général de Gaulle - 21110 GENLIS,03 80 47 97 70,De la naissance à 18 ans.
+chu-dijon-pedopsy,0,21I01,Consultations de pédopsychiatrie du CHU Dijon,Hôpital d'enfants,03 80 29 34 60,"Rez-de-chaussée de l'Hôpital d'enfants du CHU, Dijon. Consultations selon la carte de sectorisation."
+chu-dijon-cmp-is-sur-tille,0,21I01,CMP/CATTP d'Is-sur-Tille,"10 Rue de Pins, 21120 IS SUR TILLE",03 80 95 32 31,"Enfants et adolescents de 3 à 18 ans, équipe mobile. Secrétariat fermé le mercredi."
+ptsm21-chrm-enfants,0,21I03,CMP CATTP HDJ Psychiatrie de l'enfant du CH Robert Morlevat,"3, avenue Pasteur 21140 SEMUR EN AUXOIS",03 80 89 64 78,"Semur-en-Auxois. Fiche PTSM21 (0-16 ans)."
+ptsm21-chrm-adultes,0,21G03,CMP Adulte du CH Robert Morlevat,"3, avenue Pasteur 21140 SEMUR EN AUXOIS",03 80 89 64 72,"Semur-en-Auxois. Fiche PTSM21, CMP principal des antennes de Saulieu et Montbard."
+ptsm21-chrm-saulieu,0,21G03,Antenne du CMP délocalisée à Saulieu,"2, rue Courtépée 21210 SAULIEU",03 80 89 64 72,"CH Robert Morlevat, adultes, antenne du CMP de Semur."
+ptsm21-chrm-montbard,0,21G03,Antenne du CMP délocalisée à Montbard,"24, rue Auguste Carré 21500 MONTBARD",03 80 89 64 72,"CH Robert Morlevat, adultes, antenne du CMP de Semur."

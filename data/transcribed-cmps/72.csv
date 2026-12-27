@@ -1,0 +1,22 @@
+source,page,code,name,address,phones,note
+epsm-sarthe-cmp-saint-calais,0,72G01,CMP adultes Saint-Calais,"2 bis rue de la Perrine, 72120 SAINT CALAIS",02 43 16 15 44,Code du secteur de la commune (FINESS).
+epsm-sarthe-cmp-conlie,0,72G02,CMP adultes Conlie,"38 rue du Mans, 72240 CONLIE",02 43 50 21 60,Code du secteur de la commune (FINESS).
+epsm-sarthe-cmp-fresnay-sur-sarthe,0,72G02,CMP adultes Fresnay-sur-Sarthe,"2 rue Abbé Lelièvre, 72130 FRESNAY SUR SARTHE",02 43 50 21 60,Code du secteur de la commune (FINESS).
+epsm-sarthe-cmp-mamers,0,72G03,CMP adultes Mamers,"Route de Mesles sur Sarthe, 72600 MAMERS",02 43 50 21 60,Code du secteur de la commune (FINESS).
+epsm-sarthe-cmp-la-fleche,0,72G04,CMP adultes La Flèche,"12 rue du Petit Renard, 72200 LA FLÈCHE",02 43 94 50 61,Code du secteur de la commune (FINESS).
+epsm-sarthe-cmp-sable-sur-sarthe,0,72G05,CMP adultes Sablé-sur-Sarthe,"3 rue de la Martinière, 72300 SABLÉ SUR SARTHE",02 72 88 42 95,Code du secteur de la commune (FINESS).
+epsm-sarthe-cmp-frantz-fanon-allonnes,0,72G05,CMP Frantz Fanon Allonnes,"22 av. du 19 mars 1962, 72700 ALLONNES",02 43 43 52 88,Code du secteur de la commune (FINESS).
+epsm-sarthe-cmp-montval-sur-loir,0,72G06,CMP adultes Montval-sur-Loir,"5 Allée Saint-Martin, 72500 Montval-sur-Loir",02 43 78 57 05,Code du secteur de la commune (FINESS).
+epsm-sarthe-cmp-la-ferte-bernard,0,72G07,CMP adultes La Ferté-Bernard,"56 av. Pierre Brûlé, 72400 LA FERTÉ BERNARD",02 43 78 85 31,Code du secteur de la commune (FINESS).
+epsm-sarthe-cmp-marolles-les-braults,0,72G07,CMP adultes Marolles-les-Braults,"3 rue des Pommes d’amour, 72260 Marolles-les-Braults",02 43 50 34 50,Code du secteur de la commune (FINESS).
+epsm-sarthe-cmp-cattg-beaumont-sur-sarthe,0,72I03,CMP / CATTG enfants Beaumont-sur-Sarthe,"22 rue Maximilien Gaisneau, 72170 Beaumont-sur-Sarthe",02 43 78 85 75,Code du secteur de la commune (FINESS).
+epsm-sarthe-cmp-cattg-francoise-dolto-la-fleche,0,72I01,CMP / CATTG enfants Françoise Dolto La Flèche,"Maison de santé du Pays Fléchois, 12 rue du Petit Renard, 72200 LA FLÈCHE",02 43 24 16 00,"Secteur du CMP FINESS à la même adresse, la page ne donne pas de code."
+epsm-sarthe-cmp-cattg-sable-sur-sarthe,0,72I01,CMP / CATTG enfants Sablé-sur-Sarthe,"La Martinière, 3 rue de la Martinière, 72300 SABLÉ SUR SARTHE",02 43 24 16 00,"Secteur du CMP FINESS à la même adresse, la page ne donne pas de code."
+epsm-sarthe-cmp-cattg-francoise-dolto-montval-sur-loir,0,72I02,CMP / CATTG enfants Françoise Dolto Montval-sur-Loir,"28, place Saint Martin, 72500 MONTVAL SUR LOIR",02 43 24 16 00,"Secteur des unités FINESS enfants de la commune (seul secteur enfants présent), la page ne donne pas de code."
+epsm-sarthe-cmp-enfants-mamers,0,72I03,CMP enfants Mamers,"Maison du département, 1 place de la République, 72600 MAMERS",02 43 78 85 75,"Secteur des unités FINESS enfants de la commune (seul secteur enfants présent), la page ne donne pas de code."
+epsm-sarthe-cmp-oyon-le-mans,0,72G01,CMP Oyon (Le Mans),4 ter Bv Marie et Alexandre Oyon 72100 LE MANS,02 43 16 15 44,"La page dit « Sect.1 »."
+epsm-sarthe-cmp-oyon-le-mans,0,72G06,CMP Oyon (Le Mans),4 ter Bv Marie et Alexandre Oyon 72100 LE MANS,02 43 16 15 44,"La page dit « Sect.1 » ; l'annuaire santé mentale ARS de la Sarthe (2023) donne aussi ce CMP (boulevard Oyon, même téléphone) pour le secteur 6, qui couvre une partie du Mans."
+epsm-sarthe-cmp-james-pradier-le-mans,0,72G04,CMP James Pradier (Le Mans),35 bis rue James Pradier 72100 LE MANS,02 43 50 06 71,"Page sans secteur ; l'annuaire santé mentale ARS de la Sarthe (2023) met le CMP rue Pradier (même téléphone) au secteur 4, avec La Flèche."
+epsm-sarthe-cmp-helene-chaigneau-le-mans,0,72G03,CMP Hélène Chaigneau (Le Mans),14 rue Monthéard 72100 LE MANS,02 43 50 21 60,"La page dit « Sect.3 »."
+epsm-sarthe-cmp-enfants-sille-2026,0,72I03,CMP/CATTG -de 16 ans . Sillé le Guillaume,"30 rue du Dr Touchard, 72140 Sillé le Guillaume",02 43 78 85 75,Sillé-le-Guillaume n'est couverte que par 72I03.
+epsm-sarthe-cmp-enfants-la-ferte-bernard-2026,0,72I02,CMP/CATTG -de 16 ans . La Ferté Bernard,"20, place Saint Julien, 72400 La Ferté-Bernard",02 43 60 15 40,La Ferté-Bernard n'est couverte que par 72I02.

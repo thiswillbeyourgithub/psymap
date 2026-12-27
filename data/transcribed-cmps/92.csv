@@ -1,0 +1,88 @@
+source,page,code,name,address,phones,note
+sante-fr-cmp-adultes-jean-jaures-92g01,0,92G01,CMP adultes Jean-Jaurès,"29 Rue Jean Jaurès, 92230 Gennevilliers",01 41 47 94 65,
+sante-fr-cmp-adultes-la-croix-rouge-92g01,0,92G01,CMP adultes La Croix Rouge,"196 Boulevard Galliéni, 92390 Villeneuve-la-Garenne",01 41 21 41 36,
+sante-fr-cmp-adultes-jacinthe-92g02,0,92G02,CMP adultes Jacinthe,"5 Avenue du Docteur Fleming, 92600 Asnières-sur-Seine",01 41 47 94 50,
+sante-fr-cmp-adultes-la-chaise-bleue-92g03,0,92G03,CMP adultes La Chaise Bleue,"12 Rue Fanny, 92110 Clichy",01 41 06 63 70,
+sante-fr-cmp-adultes-rabelais-92g02,0,92G02,CMP adultes Rabelais,"5 Rue Rabelais, 92600 Asnières-sur-Seine",01 41 32 24 20,
+sante-fr-cmp-enfants-centre-maurice-pariente-asnieres-92i01,0,92I01,CMP enfants Centre Maurice Pariente,"12 Grande Rue Charles de Gaulle, 92600 Asnières-sur-Seine",01 41 32 24 10,
+sante-fr-cmp-enfants-clichy-92i01,0,92I01,CMP enfants de Clichy,"27 Rue Pierre Bérégovoy, 92110 Clichy",01 41 06 63 50,
+sante-fr-cmp-enfants-danton-92i01,0,92I01,CMP enfants Danton,"2 Rue Danton, 92230 Gennevilliers",01 41 32 25 50,
+sante-fr-cmp-unite-du-tout-petit-danton-92i01,0,92I01,CMP Unité du tout-petit Danton,"2 Rue Danton, 92230 Gennevilliers",01 41 32 25 50,
+sante-fr-cmp-enfants-gennevilliers-92i01,0,92I01,CMP enfants des Petites Murailles,"18 Rue des Petites Murailles, 92230 Gennevilliers",01 41 47 94 80,
+sante-fr-cmp-enfants-levallois-92i01,0,92I01,CMP enfants de Levallois,"7 Rue Camille Desmoulins, 92300 Levallois-Perret",01 41 34 07 20,
+sante-fr-cmp-enfants-villeneuve-92i01,0,92I01,CMP enfants de Villeneuve,"36 Quai d’Asnières, 92390 Villeneuve-la-Garenne",01 41 47 90 80,
+psysudparis-92g09,0,92G09,Centre médico-psychologique de Suresnes - Centre Jean Wier,"5 rue Michelet, 92150 Suresnes",01 42 11 78 60,
+psysudparis-92g09,0,92G09,Centre d'activités thérapeutiques de Suresnes,"14 avenue du Général Charles de Gaulle, 92150 Suresnes",01 42 11 78 80,
+psysudparis-92g09,0,92G09,Hôpital de jour Suresnes - Centre Jean Wier,"5, rue Michelet, 92150 Suresnes",01 42 11 78 63,
+psysudparis-92g13,0,92G13,Centre médico-psychologique Montaigne (Garches),"21 Rue des Croissants, 92380 Garches",01 42 11 76 25,
+psysudparis-92g13,0,92G13,Centre d'activités thérapeutiques de Garches,"21 rue des croissants, 92380 Garches",01 42 11 76 25,
+psysudparis-92g13,0,92G13,"Hôpital de Jour ""Les Catalpas""","21, rue du calvaire, 92210 Saint-Cloud",01 42 11 28 68,
+psysudparis-92g16,0,92G16,Centre médico-psychologique de Chaville,"22, rue de la Fontaine Henri IV, 92370 Chaville",01 42 11 75 84,
+psysudparis-92g16,0,92G16,Centre médico-psychologique de Meudon,"Bâtiment G, 1 rue du Petit Clamart, 78140 Vélizy-Villacoublay",01 42 11 76 12,
+psysudparis-92g16,0,92G16,Centre d'activités thérapeutiques de Clamart,"33, avenue du Président Roosevelt, 92140 Clamart",01 42 11 28 62 / 06 30 92 97 25,
+psysudparis-92g16,0,92G16,Centre d'activités thérapeutiques de Clamart,"8, rue de Bretagne, 92140 Clamart",01 42 11 28 64 / 07 86 04 79 47,
+psysudparis-92g16,0,92G16,Hôpital de Jour Clamart,"Bâtiment G, RDC, 1, rue du Petit Clamart, 78140 Vélizy-Villacoublay",01 42 11 76 15,
+psysudparis-92g17,0,92G17,Centre médico-psychologique de Clamart,"Bâtiment G, 1 rue du Petit Clamart, 78140 Vélizy-Villacoublay",01 42 11 76 14,
+psysudparis-92g17,0,92G17,Centre d'activités thérapeutiques de Clamart,"33, avenue du Président Roosevelt, 92140 Clamart",01 42 11 28 62 / 06 30 92 97 25,
+psysudparis-92g17,0,92G17,Centre d'activités thérapeutiques de Clamart,"8, rue de Bretagne, 92140 Clamart",01 42 11 28 64 / 07 86 04 79 47,
+psysudparis-92g17,0,92G17,Hôpital de Jour Clamart,"Bâtiment G, RDC, 1, rue du Petit Clamart, 78140 Vélizy-Villacoublay",01 42 11 76 15,
+psysudparis-92g18,0,92G18,Centre médico-psychologique de Malakoff,"1, place du 14 juillet, 92240 Malakoff",01 42 11 75 86,
+psysudparis-92g18,0,92G18,Centre médico-psychologique de Montrouge,"7, rue Amaury Duval, 92120 Montrouge",01 42 11 75 58,
+psysudparis-92g18,0,92G18,Centre d'activités thérapeutiques de Montrouge,"44, rue Carvès, 92120 Montrouge",01 42 11 68 43,
+psysudparis-92g18,0,92G18,Hôpital de jour - Les Ateliers 18,"19, rue Béranger, 92240 Malakoff",01 42 11 68 35,
+psysudparis-92g19,0,92G19,"""Le 64"" Centre médico-psychologique adultes Châtillon - Bagneux","64 rue des Meuniers, 92220 Bagneux",01 42 11 68 54,
+psysudparis-92g19,0,92G19,Centre d'activités thérapeutiques de Bagneux,"64 rue des Meuniers, 92220 Bagneux",01 42 11 68 55,
+psysudparis-92g20,0,92G20,Centre médico-psychologique de Châtenay-Malabry,"11, rue des vallées, 92290 Châtenay-Malabry",01 42 11 78 45,
+psysudparis-92g20,0,92G20,Centre d'activités thérapeutiques de Châtenay-Malabry,"11 rue des vallées, 92290 Châtenay-Malabry",01 42 11 78 45,
+psysudparis-92g20,0,92G20,Plateforme Léonard de Vinci - Hôpital de Jour de réhabilitation psychosociale - Antony,"145, avenue Armand Guillebaud, 92160 Antony",01 40 96 24 22,
+psysudparis-92g20,0,92G20,Hôpital de jour Châtenay-Malabry,"11, rue des Vallées, 92290 Châtenay-Malabry",01 42 11 78 45,
+psysudparis-92g21,0,92G21,Centre médico-psychologique d'Antony,"79, rue Prosper Legouté, 92160 Antony",01 42 11 78 70,
+psysudparis-92g21,0,92G21,Centre d'activités thérapeutiques d'Antony,"79 rue Prosper Legouté, 92160 Antony",01 42 11 78 69,
+psysudparis-92g21,0,92G21,Hôpital de jour François Rabelais - Antony,"79, rue Prosper Legouté, 92160 Antony",01 42 11 78 75,
+psysudparis-92g29,0,92G29,Centre Médico Psychologique Boulogne-Billancourt,"50-52 rue Reinhardt, 92100 Boulogne-Billancourt",01 42 11 68 90,
+psysudparis-92g29,0,92G29,Hôpital de jour Léonard de Vinci,"50, rue des Abondances, 92100 Boulogne-Billancourt",01 42 11 75 81,
+psysudparis-92i05,0,92I05,Centre médico-psychologique de Boulogne,"41, rue Saint-Denis, 92100 Boulogne",01 46 03 04 24,
+psysudparis-92i05,0,92I05,Centre médico-psychologique de Chaville,"259, avenue Roger Salengro, 92370 Chaville",01 42 11 78 00,
+psysudparis-92i05,0,92I05,CASA Meudon - 1er point de contact,"11, rue de la République, 92190 Meudon",01 42 11 78 95,
+psysudparis-92i05,0,92I05,Centre d'activités thérapeutiques de Chaville,"1713, avenue Roger Salengro, 92370 Chaville",01 42 11 79 05,
+psysudparis-92i05,0,92I05,Centre d'activités thérapeutiques de Meudon,"11, rue de la République, 92190 Meudon",01 42 11 78 95,
+psysudparis-92i05,0,92I05,Centre de jour transitionnel pour adolescents - Antony,"143, avenue armand guillebaud, 92160 Antony",01 40 96 24 90,
+psysudparis-92i06,0,92I06,Centre médico-psychologique d'Issy-les-Moulineaux,"198, avenue de Verdun, 92130 Issy-les-Moulineaux",01 42 11 76 85,
+psysudparis-92i06,0,92I06,Centre médico-psychologique de Clamart,"24, avenue du Docteur Calmette, 92140 Clamart",01 42 11 78 05,
+psysudparis-92i06,0,92I06,Centre médico-psychologique de Malakoff,"5, rue Avaulée, 92240 Malakoff",01 42 11 78 25,
+psysudparis-92i06,0,92I06,Centre médico-psychologique de Montrouge,"18, rue Camille Pelletan, 92120 Montrouge",01 42 11 78 86,
+psysudparis-92i06,0,92I06,Centre médico-psychologique de Vanves,"36, rue Jean Bleuzen, 92170 Vanves",01 42 11 78 20,
+psysudparis-92i06,0,92I06,Centre médico-psychologique du Petit Clamart,"18, rue de l'Île-de-France, 92140 Clamart",01 42 11 78 05,
+psysudparis-92i06,0,92I06,Centre médico-psychologique du Plessis-Robinson,"27, avenue Léon Blum, 92350 Le Plessis-Robinson",01 42 11 78 25,
+psysudparis-92i06,0,92I06,CASA l'Olivier Issy-les-Moulineaux - 1er point de contact,"60, rue du Général Leclerc, 92130 Issy-les-Moulineaux",01 41 23 89 89,
+psysudparis-92i06,0,92I06,Centre de jour Joan Riviere Montrouge,"18, rue Camille Pelletan, 92120 Montrouge",01 42 11 78 90,
+psysudparis-92i07,0,92I07,Centre médico-psychologique d'Antony,"80, rue Pierre Vermeir, 92160 Antony",01 42 11 78 30,
+psysudparis-92i07,0,92I07,Centre médico-psychologique de Bagneux,"12, rue des Monceaux, 92220 Bagneux",01 42 11 79 00,
+psysudparis-92i07,0,92I07,CMP l'Aubier - centre de soins en psychopathologie périnatale,"121 bis, avenue du Général Leclerc, 92340 Bourg-la-Reine",01 42 11 78 35,
+psysudparis-92i07,0,92I07,CASA L'Odyssée Sceaux - 1er point de contact,"17, avenue de Verdun, 92330 Sceaux",01 42 11 78 55,
+psysudparis-92i07,0,92I07,Centre d'activités thérapeutiques de Châtenay-Malabry,"138, avenue Division-Leclerc, 92290 Châtenay-Malabry",01 42 11 78 40,
+psysudparis-92i07,0,92I07,Hôpital de jour l'Ombelle - Bourg-la-Reine,"121 bis, avenue Général-Leclerc, 92340 Bourg-la-reine",01 42 11 78 36,
+chtr-plaquette-2026,4,92I02,CMP « Jacques Prévert » et CATTG petite enfance,"2 rue du Passage J. Prévert, 92700 Colombes",01 47 82 37 34,enfants et adolescents (0-17 ans) ; CATTG 3-6 ans
+chtr-plaquette-2026,4,92I02,CMP-CMPP « Janine Simon » et CATTG enfance,"15 avenue Augustine, 92250 La Garenne-Colombes",01 47 82 34 75,enfants et adolescents (0-20 ans) ; CATTG 6-12 ans ; CMPP non sectorisé
+chtr-plaquette-2026,4,92I02,Hôpital de jour de Courbevoie,"41 rue Kilford, 92400 Courbevoie",01 47 68 51 15,enfants (6-12 ans)
+chtr-plaquette-2026,4,92I02,CMPP « Youri Gagarine » (non sectorisé),"95 rue Youri Gagarine, 92700 Colombes",01 47 81 81 72,enfants (2-20 ans) ; consultation Maison des ados ; Centre Naissance (périnatalité 0-2 ans)
+chtr-plaquette-2026,4,92I03,CMP « Jean Wier » et CATTG adolescents,"10 villa des Marronniers, 92000 Nanterre",01 41 38 02 73,enfants et adolescents (0-17 ans) ; consultation Maison des ados ; CATTG 12-18 ans
+chtr-plaquette-2026,4,92I03,CMP « Wladimir Granoff » et CATTG « Donald Winnicott »,"78 rue Henri Barbusse, 92000 Nanterre",01 47 21 36 74,CMP 5-17 ans ; CATTG 4-12 ans
+chtr-plaquette-2026,4,92I03,CMP-CATTG « La Coursive des Loupiots »,"144 rue Salvador Allende, 92000 Nanterre",01 49 00 07 88,enfants (0-6 ans)
+chtr-plaquette-2026,4,92I03,Hôpital de jour « Le Parc »,"39 rue Volant, 92000 Nanterre",01 47 21 07 42,enfants (5-12 ans)
+chtr-plaquette-2026,4,92I03,Hôpital de jour « La Cabane »,"3 bis rue Chevreul, 92150 Suresnes",01 45 06 15 10,enfants (5-12 ans)
+chtr-plaquette-2026,4,92I03,Hôpital de jour « Ados »,"5 boulevard du Sud-Est, 92000 Nanterre",01 41 37 39 94,adolescents (12-18 ans)
+chtr-plaquette-2026,4,92I03,Centre d’Accueil et de Soins « Galileo »,"47 avenue Jean Jaurès, 92150 Suresnes",01 42 04 27 49,adolescents (13-20 ans)
+chtr-plaquette-2026,4,92I04,CMP de Rueil,"34 avenue Albert 1er, 92500 Rueil-Malmaison",01 47 52 00 32,enfants et adolescents (0-17 ans) ; dispositif « la Parenthèse » ; consultation Maison des ados
+chtr-plaquette-2026,4,92I04,CMP de Saint-Cloud,"3/5 rue Tahère, 92210 Saint-Cloud",01 46 02 32 49,enfants et adolescents (0-17 ans)
+chtr-plaquette-2026,4,92I04,Hôpital de jour « Le Petit Hans »,"24 rue de la Paix, 92500 Rueil-Malmaison",01 47 14 07 67,enfants (4-11 ans)
+chtr-plaquette-2026,4,92I04,Hôpital de jour de Saint-Cloud,"3/5 rue Tahère, 92210 Saint-Cloud",01 46 02 80 15,adolescents (11-17 ans)
+eps-roger-prevot-cmp-92g04-levallois-perret,0,92G04,CMP adultes de Levallois-Perret,"86 rue du Président Wilson, 92300 Levallois-Perret",01 55 46 90 50,
+eps-roger-prevot-cmp-92g05-la-garenne-colombes,0,92G05,CMP adultes de La Garenne-Colombes,"3 bis rue de l'Aigle, 92250 La Garenne-Colombes",01 46 49 16 40,
+sante-fr-cmp-adultes-guy-de-maupassant-92g06,0,92G06,CMP adultes Guy de Maupassant,"17 Rue Moslard, 92700 Colombes",01 47 81 60 61,
+sante-fr-cmp-adultes-avenue-jeanne-asnieres-92g07,0,92G07,CMP adultes avenue Jeanne,"1 Avenue Jeanne, 92600 Asnières-sur-Seine",01 47 90 60 99,
+sante-fr-cmp-mgen-neuilly-92g08,0,92G08,CMP MGEN de Neuilly-sur-Seine,"40 Rue du Pont, 92200 Neuilly-sur-Seine",01 83 75 75 50,
+sante-fr-cmp-vieux-pont-nanterre-92g10,0,92G10,CMP Vieux Pont,"1 Rue du Vieux-Pont, 92000 Nanterre",01 47 21 40 00,
+sante-fr-cmp-cattp-mgen-rueil-malmaison-92g11,0,92G11,CMP CATTP MGEN de Rueil-Malmaison,"18 Boulevard de l’Hôpital Stell, 92500 Rueil-Malmaison",01 85 01 64 00,
+aphp-corentin-celton-psychiatrie,0,92G12,"Unité de soins externes (USE), psychiatrie de l’Hôpital Corentin-Celton","4 Parvis Corentin Celton, 92130 Issy-les-Moulineaux",01 58 00 40 00,Suivi ambulatoire et visites à domicile des habitants d’Issy-les-Moulineaux et de Vanves ; standard de l’hôpital.
+eps-roger-prevot-cmp-92g01-gennevilliers,0,92G01,CMP adultes de Gennevilliers,7 rue Clara Zetkin 92230 Gennevilliers,01 41 47 94 65,"Adresse de la page de l'EPS Roger Prévot consultée en décembre 2026. La fiche Santé.fr et le guide Psycom 2018 donnent encore 29 rue Jean-Jaurès, avec le même téléphone."

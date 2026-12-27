@@ -1,0 +1,89 @@
+source,page,code,name,address,phones,note
+sante-fr-cmp-94g12,0,94G12,CMP 94G12 Ivry-sur-Seine,"9 Promenee Venise Gosnat, 94200 Ivry-sur-Seine",01 46 72 21 64,
+psysudparis-94g10,0,94G10,Centre médico-psychologique de Choisy-le-Roi,"2, ZAC du port, 41, avenue Louis Luc, 94600 Choisy-le-Roi",01 42 11 75 62,
+psysudparis-94g10,0,94G10,Centre d'activités thérapeutiques de Choisy-le-Roi,"2, ZAC du port, 41 Avenue Louis Luc, 94600 Choisy-le-Roi",01 42 11 75 67,
+psysudparis-94g10,0,94G10,Hôpital de Jour - Centre de Traitement Actif,"2, ZAC du port, 41, avenue Louis Luc, 94600 Choisy-le-Roi",01 42 11 75 70,
+psysudparis-94g11,0,94G11,Centre médico-psychologique de Vitry-sur-Seine,"20, allée du Petit Tonneau, 94000 Vitry-sur-Seine",01 42 11 68 40,
+psysudparis-94g11,0,94G11,Centre d'activités thérapeutiques de Vitry-sur-Seine,"28, rue Arago, 94400 Vitry-sur-Seine",01 42 11 28 70,
+psysudparis-94g11,0,94G11,Hôpital de Jour Vitry-sur-Seine,"1, rue Audigeois",01 42 11 68 44,"Accès patient, 94400 Vitry-sur-Seine (adresse postale : 1-3, avenue Maximilien Robespierre)."
+psysudparis-94g13,0,94G13,Centre médico-psychologique de Villejuif,"15 rue René Hamon, 94800 Villejuif",01 42 11 71 09,
+psysudparis-94g13,0,94G13,Centre d'activités thérapeutiques de Villejuif,54 avenue de la République 94800 Villejuif,01 42 11 71 09,
+psysudparis-94g15,0,94G15,Centre médico-psychologique de Cachan,"43 avenue Carnot, 94230 Cachan",01 42 11 75 95,
+psysudparis-94g15,0,94G15,Centre médico-psychologique du Kremlin-Bicêtre,"5 place Victor Hugo, 94270 Le Kremlin-Bicêtre",01 42 11 75 90,
+psysudparis-94g15,0,94G15,Centre d'activités thérapeutiques de Cachan,"7, rue du Parc, 94230 Cachan",01 42 11 75 80,
+psysudparis-94g17,0,94G17,Centre médico-psychologique de Fresnes,"13, Square du 19 mars 1962, 94260 Fresnes",01 42 11 75 75,
+psysudparis-94g17,0,94G17,Centre médico-psychologique de Thiais,"7-7 bis, avenue du Général De Gaulle, 94320 Thiais",01 42 11 76 28,
+psysudparis-94g17,0,94G17,Centre d'activités thérapeutiques de Fresnes,"13, Square du 19 mars 1962, 94260 Fresnes",01 42 11 75 75,
+psysudparis-94g17,0,94G17,Centre d'activités thérapeutiques de Thiais,"7-7 bis, avenue du Général De Gaulle, 94320 Thiais",01 42 11 76 28,
+psysudparis-94g17,0,94G17,Hôpital de Jour Intersectoriel pour Jeunes Adultes (HDJIJA),"40/42, avenue de la République, 94550 Chevilly-Larue",01 42 11 76 20,
+psysudparis-94i06,0,94I06,Centre médico-psychologique de Cachan,"4 avenue Carnot, 94230 Cachan",01 42 11 79 25,
+psysudparis-94i06,0,94I06,Centre médico-psychologique de Chevilly-Larue,"5, voie des meuniers, Chevilly-Larue 94550",01 42 11 78 78,
+psysudparis-94i06,0,94I06,Centre médico-psychologique de Gentilly,"73, avenue Raspail, 94250 Gentilly",01 42 11 79 20,
+psysudparis-94i06,0,94I06,Centre médico-psychologique de Villejuif,"3 passage du Moutier, 94800 Villejuif",01 42 11 79 15,
+psysudparis-94i06,0,94I06,Centre d'activités thérapeutiques de Cachan,"4, avenue Carnot, 94230 Cachan",01 42 11 79 28,
+psysudparis-94i06,0,94I06,Centre de jour Misès,"7, rue Benserade, 94250 Gentilly",01 42 11 27 95,
+psysudparis-94i06,0,94I06,Hôpital de jour Astronef,"7, rue Benserade, 94250 Gentilly",01 42 11 27 80,
+hpevm-94g01,2,94G01,CMP de Fontenay,"24, rue Mot, 94120 Fontenay-sous-Bois",01 48 76 47 45,
+hpevm-94g01,2,94G01,CATTP de Fontenay,"24, rue Mot, 94120 Fontenay-sous-Bois",01 48 76 47 47,
+hpevm-94g01,2,94G01,CMP Artemisia,"70, rue de Fontenay, 94300 Vincennes",01 43 28 96 18,
+hpevm-94g01,2,94G01,Hôpital de jour,"8, rue Anatole France, 94120 Fontenay-sous-Bois",01 48 75 21 63,
+hpevm-94g02,2,94G02,CMP de Nogent,"66, rue de Coulmiers, 94130 Nogent-sur-Marne",01 48 71 02 07,
+hpevm-94g02,2,94G02,CMP du Perreux,"2, rue Louis Gourlet, 94170 Le Perreux-sur-Marne",01 43 24 22 71,
+hpevm-94g02,2,94G02,Hôpital de Jour Daumezon,"3, rue Gustave Lebègue, 94130 Nogent-sur-Marne",01 48 73 41 82,
+hpevm-94g02,2,94G02,CATTP,"2, rue Louis Gourlet, 94170 Le Perreux-sur-Marne",01 43 24 22 71,même adresse que le CMP du Perreux
+hpevm-94g03,2,94G03,CMP La Tourelle,"4-6bis, rue des Chrysanthèmes, 94500 Champigny-sur-Marne",01 53 88 10 10,
+hpevm-94g03,2,94G03,Centre d'accueil Amado,"4-6bis, rue des Chrysanthèmes, 94500 Champigny-sur-Marne",01 53 88 10 18,
+hpevm-94g03,2,94G03,Hôpital de jour Modigliani,"8, rue des Chrysanthèmes, 94500 Champigny-sur-Marne",01 48 80 91 18,
+hpevm-94g03,2,94G03,Centre d'accueil thérapeutique à temps partiel,"4-6bis, rue des Chrysanthèmes, 94500 Champigny-sur-Marne",01 48 80 91 18,
+hpevm-94g04,2,94G04,Centre médico-psychologique (CMP),"12bis, rue de Chennevières, 94350 Villiers-sur-Marne",01 49 41 93 93,
+hpevm-94g04,2,94G04,Hôpital de jour,"12, rue de Chennevières, 94350 Villiers-sur-Marne",01 49 30 74 78,
+hpevm-94g04,2,94G04,Centre d'accueil thérapeutique à temps partiel (CATTP) Espace « Henriette Zéphir »,"28, Clos des Perroquets, 94500 Champigny-sur-Marne",01 55 98 10 56,
+hpevm-94g05,2,94G05,Centre médico-psychologique Jean Moulin à Saint-Maur (CMP),"8, boulevard de Champigny, 94100 Saint-Maur-des-Fossés",01 41 81 45 45,ou 01 41 81 45 50
+hpevm-94g05,2,94G05,Centre de consultations de Joinville-le-Pont,"18, avenue Joyeuse, 94340 Joinville-le-Pont",01 48 89 63 00,ou 01 48 89 63 86; consultations médicales et psychologiques seulement
+hpevm-94g05,2,94G05,Hôpital de jour,"8, boulevard de Champigny, 94100 Saint-Maur-des-Fossés",01 41 81 45 45,ou 01 41 81 45 50
+hpevm-94g05,2,94G05,Centre d'accueil thérapeutique à temps partiel (CATTP),"8, boulevard de Champigny, 94100 Saint-Maur-des-Fossés",01 41 81 45 45,ou 01 41 81 45 50
+hpevm-94g16,2,94G16,CMP Mary Barnes,"1, rue de l'Abreuvoir, 94220 Charenton-le-Pont",01 49 77 00 43,
+hpevm-94g16,2,94G16,Accueil de crise,"1, rue de l'Abreuvoir, 94220 Charenton-le-Pont",01 49 77 00 43,au CMP Mary Barnes
+hpevm-94g16,2,94G16,CATTP,"1, rue de l'Abreuvoir, 94220 Charenton-le-Pont",01 49 77 00 43,au CMP Mary Barnes
+hpevm-94g16,2,94G16,CMP Les Lilas,"9, rue du Général Leclerc, 94140 Alfortville",01 41 79 18 22,
+hpevm-94g16,2,94G16,Hôpital de jour,"9, rue du Général Leclerc, 94140 Alfortville",01 41 79 18 22,au CMP Les Lilas
+hpevm-94g16,2,94G16,CATTP,"9, rue du Général Leclerc, 94140 Alfortville",01 41 79 18 22,au CMP Les Lilas
+hpevm-94i02,2,94I02,CMP de Vincennes,"7, rue Monmory, 94300 Vincennes",01 43 28 26 83,
+hpevm-94i02,2,94I02,CMP de Fontenay,"24, rue Emile Roux, 94120 Fontenay-sous-Bois",01 48 75 19 00,
+hpevm-94i02,2,94I02,CMP de Joinville-le-Pont,"18, avenue Joyeuse, 94340 Joinville-le-Pont",01 42 83 53 84,
+hpevm-94i02,2,94I02,CMP de Saint-Maur,"42, avenue Victor Hugo, 94100 Saint-Maur-des-Fossés",01 48 86 03 88,
+hpevm-94i02,2,94I02,CATTP Entr'autres,"42, avenue Victor Hugo, 94100 Saint-Maur-des-Fossés",01 48 86 03 88,
+hpevm-94i02,2,94I02,CMP pour Adolescents,"6, rue Dohis, 94300 Vincennes",01 43 28 25 85,
+hpevm-94i02,2,94I02,CATTP Ado,"112, rue de Lagny, 93100 Montreuil",01 41 72 06 66,en Seine-Saint-Denis
+hpevm-94i02,2,94I02,CATTP La Marelle,"7, rue Monmory, 94300 Vincennes",01 43 28 77 78,
+hpevm-94i02,2,94I02,Hôpital de Jour Le 124,"8-10, rue de Neuilly, 94120 Fontenay-sous-Bois",01 43 98 10 24,
+hpevm-94i02,2,94I02,CCASA (centre communautaire d'accueil et de soins pour adolescents),"112, rue de Lagny, 93100 Montreuil",01 41 72 06 60 / 01 41 72 06 61,en Seine-Saint-Denis
+hpevm-94i0304,2,94I03,CMP Charenton et unité périnatalité La Maisonnée,"33, avenue Anatole France, 94220 Charenton-le-Pont",01 48 93 29 29,
+hpevm-94i0304,2,94I03,CMP Alfortville,"52, rue Jules Guesde, 94140 Alfortville",01 45 21 04 80,
+hpevm-94i0304,2,94I04,CMP Choisy Gambetta et unité de périnatalité,"16, avenue Gambetta, 94600 Choisy-le-Roi",01 48 52 44 44,
+hpevm-94i0304,2,94I04,CMP Les Moussaillons,"43, avenue Louis Luc, 94600 Choisy-le-Roi",01 48 53 45 69,
+hpevm-94i0304,2,94I03,CMP Maisons-Alfort APSI,"9, rue Victor Hugo, 94700 Maisons-Alfort",01 43 76 90 30,géré par l'APSI
+hpevm-94i0304,2,94I03,CMP adolescents Georges Pérec,"31, rue Marcel Bourdarias, 94140 Alfortville",01 41 79 29 18,
+hpevm-94i0304,2,94I04,CMP adolescents CAMPA,"43, avenue Louis Luc, 94600 Choisy-le-Roi",01 48 84 23 05,
+hpevm-94i0304,2,94I03,CATTP Jacques Prévert,"52, rue Jules Guesde, 94140 Alfortville",01 45 18 78 60,
+hpevm-94i0304,2,94I04,CATTP La clairière,"16, avenue Gambetta, 94600 Choisy-le-Roi",01 48 52 44 44,
+hpevm-94i0304,2,94I04,CATTP Les petits bateaux,"43, avenue Louis Luc, 94600 Choisy-le-Roi",01 45 97 73 18,
+hpevm-94i0304,2,94I03,Hôpital de jour François Truffaut,"54/56, rue Édouard Vaillant, 94140 Alfortville",01 45 18 26 85,
+hpevm-94i0304,2,94I04,Hôpital de jour Un jour bleu,"19, rue Pasteur, 94600 Choisy-le-Roi",01 58 42 00 49,
+hpevm-94i0304,2,94I03,CATTP adolescents Passages,"31, rue M. Bourdarias, 94140 Alfortville",01 41 79 29 18,
+hpevm-94i0304,2,94I04,CATTP adolescents La Traversée,"43, avenue Louis Luc, 94600 Choisy-le-Roi",01 48 84 23 05,
+chic-pedopsy-secteur-1,0,94I01,CMP de Champigny-sur-Marne,"39 avenue Carnot, 94500 Champigny-sur-Marne",01 47 06 41 43,"géré par l'UDSM ; reçoit aussi Ormesson-sur-Marne, La Queue-en-Brie, Noiseau et Chennevières-sur-Marne pendant le déménagement du CMP du Plessis-Trévise"
+chic-pedopsy-secteur-1,0,94I01,CMP de Nogent-sur-Marne,"77 avenue Théodore Honoré, 94130 Nogent-sur-Marne",01 48 73 76 82,"géré par l'UDSM ; communes : Bry-sur-Marne, Le Perreux-sur-Marne, Nogent-sur-Marne"
+chic-pedopsy-secteur-1,0,94I01,CMP de Villiers-sur-Marne,"10 Route de Bry, 94350 Villiers-sur-Marne",01 49 30 11 29,géré par l'UDSM ; reçoit aussi Le Plessis-Trévise et Noiseau pendant le déménagement du CMP du Plessis-Trévise
+chic-pedopsy-secteur-1,0,94I01,Consultation Accueil pour les adolescents,"32 rue du Lieutenant André Ohresser, 94500 Champigny-sur-Marne",01 57 02 24 03,adolescents à partir de 15 ans ; fermé le jeudi
+chic-pedopsy-secteur-1,0,94I01,Hôpital de jour pour enfants,"49 bis avenue Ledru Rollin, 94170 le Perreux-Sur-Marne",01 43 24 56 58,
+chic-pedopsy-secteur-1,0,94I01,CATTP pour les jeunes enfants,"41 Avenue Carnot, 94500 Champigny-sur-Marne",01 47 06 49 25,même adresse : consultations parents-bébés et thérapie familiale
+chic-pedopsy-secteur-5,0,94I05,Centre Médico-Psychologique de Créteil (CMP),23 avenue Sainte-Marie à Créteil (94000),01 57 02 22 33,Maison de l'Enfant et de la Famille
+chic-pedopsy-secteur-5,0,94I05,Centre Médico-Psychologique pour adolescents ESCAPAD,17 avenue de Verdun à Créteil (94000),01 57 02 20 31,
+psy-mondor-contacts-2024,0,94G06,CMP Aristote,"21, rue Olof Palme, 94000 Créteil",01 78 68 23 71,
+psy-mondor-contacts-2024,0,94G06,"Dispositif de Soins Partagé (DSP), consultations","40 rue de Mesly, Créteil",06 88 12 33 99 / 01 49 81 34 71,Hôpital Albert-Chenevier
+psy-mondor-contacts-2024,0,94G07,CMP Aristote,"21, rue Olof Palme, 94000 Créteil",01 78 68 23 71,
+psy-mondor-contacts-2024,0,94G07,"Dispositif de Soins Partagé (DSP), consultations","40 rue de Mesly, Créteil",06 88 12 33 99 / 01 49 81 34 71,Hôpital Albert-Chenevier
+psy-mondor-contacts-2024,0,94G08,CMP Mozart,"1, allée Mozart, 94470 Boissy Saint Léger",01 49 81 38 70,
+psy-mondor-contacts-2024,0,94G08,"Dispositif de Soins Partagé (DSP), consultations","40 rue de Mesly, Créteil",06 88 12 33 99 / 01 49 81 34 71,Hôpital Albert-Chenevier
+sante-fr-cmp-adultes-lucie-raymond-aubrac-94g09,0,94G09,CMP adultes Lucie et Raymond Aubrac,"18 Place Pierre Semard, 94190 Villeneuve-Saint-Georges",01 43 89 26 93,

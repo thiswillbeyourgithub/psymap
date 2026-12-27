@@ -1,5 +1,5 @@
 """
-The CMPs transcribed by hand (data/transcribed-cmps.csv, transcribed_cmps.py):
+The CMPs transcribed by hand (data/transcribed-cmps/<dept>.csv, transcribed_cmps.py):
 each row must be found on its page of the pinned copy of its document, so a
 typo, a row of another page or a copy replaced without review fails here.
 """
@@ -14,7 +14,9 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
 from build_data import FINESS_PHONE_NOTE  # noqa: E402
+from departments import sector_dept  # noqa: E402
 from finess_parser import norm  # noqa: E402
+from paths import TRANSCRIBED_CMPS_DIR  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
 from transcribed_cmps import read_transcribed_rows, source_page_text  # noqa: E402
 
@@ -79,3 +81,21 @@ def test_shifted_row_is_rejected(tmp_path: Path) -> None:
     path.write_text("source,page,code,name,address,phones,note\na,0,03G04,X,24 rue Bintot, Vichy,04 70 97 13 73,\n", encoding="utf-8")
     with pytest.raises(ValueError, match="lines \\[2\\]"):
         read_transcribed_rows(path)
+
+
+def test_rows_are_filed_by_department() -> None:
+    """Each file holds the rows of its department (971.csv for 96G01) under
+    the same header, so a row is found where its sector code says."""
+    files = sorted(TRANSCRIBED_CMPS_DIR.glob("*.csv"))
+    assert files
+    for path in files:
+        header = path.read_text(encoding="utf-8").splitlines()[0]
+        assert header == "source,page,code,name,address,phones,note", path
+        assert {sector_dept(c.code) for _, c in read_transcribed_rows(path)} == {path.stem}, path
+
+
+def test_files_are_read_in_name_order(tmp_path: Path) -> None:
+    header = "source,page,code,name,address,phones,note\n"
+    (tmp_path / "75.csv").write_text(header + "b,0,75G01,Y,2 rue B,02,\n", encoding="utf-8")
+    (tmp_path / "2A.csv").write_text(header + "a,0,2AG01,X,1 rue A,01,\n", encoding="utf-8")
+    assert [c.name for _, c in read_transcribed_rows(tmp_path)] == ["X", "Y"]

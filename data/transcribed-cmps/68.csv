@@ -1,0 +1,23 @@
+source,page,code,name,address,phones,note
+ch-rouffach-pole-2-3,2,68G02,CMP de Colmar « Les blés »,"1 boulevard du Général Leclerc, 68000 Colmar",03 89 78 78 60,CMP commun aux secteurs 68G02 et 68G03.
+ch-rouffach-pole-2-3,2,68G03,CMP de Colmar « Les blés »,"1 boulevard du Général Leclerc, 68000 Colmar",03 89 78 78 60,CMP commun aux secteurs 68G02 et 68G03.
+ch-rouffach-pole-2-3,2,68G02,CMP de Munster,"Hôpital Loewel, 6 rue du moulin, 68140 Munster",03 89 78 79 52,
+ch-rouffach-pole-2-3,2,68G02,CMP du Pavillon 16 (Centre hospitalier de Rouffach),"27 rue du 4ème RSM, 68250 Rouffach",03 89 78 70 12 / 03 89 78 70 13,
+ch-rouffach-pole-2-3,2,68G03,CMP d'Ensisheim « Maison Mosmann »,"1, rue Xavier Mosmann, 68190 Ensisheim",03 89 78 79 68,
+ch-rouffach-pole-4-5,2,68G04,CMP de Guebwiller (centre « La Lauch »),"51 rue Théodore Deck, 68500 Guebwiller",03 89 78 79 45,Le CMP du pôle consulte au centre psychothérapeutique de jour.
+ch-rouffach-pole-4-5,2,68G04,CMP de Pfastatt (centre « Les Rives »),"1 rue Henry Haeffely, 68120 Pfastatt",03 89 78 78 78,Le CMP du pôle consulte au centre psychothérapeutique de jour.
+ch-rouffach-pole-4-5,2,68G05,CMP de Thann (centre « La Thur »),"Hôpital de Thann, 1, rue Saint Jacques, 68800 Thann",03 89 78 79 63,"Bâtiment B, 1er étage. Le CMP du pôle consulte au centre psychothérapeutique de jour."
+ch-rouffach-pole-4-5,2,68G05,CMP de Masevaux (centre « La Doller »),"Hôpital local, 25 route du Maréchal Joffre, 68290 Masevaux",03 89 78 79 63,"Sur rendez-vous, mardi et jeudi. Le CMP du pôle consulte au centre psychothérapeutique de jour."
+ch-rouffach-pole-8-9,2,68G08,CMP « Les Terrasses du Miroir »,"2, rue de la Sinne, 68100 Mulhouse",03 89 78 79 48,
+ch-rouffach-pole-8-9,2,68G09,Centre psychothérapeutique de jour de Mulhouse (CMP),"6-7, quai d'Isly, 68100 Mulhouse",03 89 78 78 30,
+ch-rouffach-pole-8-9,2,68G09,CMP de Kingersheim « Le Tival »,"6, rue de Bruxelles, 68260 Kingersheim",03 89 78 79 61,
+ch-rouffach-secteur-g10,0,68G10,Centre médical le Roggenberg,"12 rue brûlée, BP 1001, 68134 Altkirch Cedex",03 89 07 51 00,Secrétariat médical du secteur G10.
+ch-rouffach-enfants,0,68I02,Centre psychothérapeutique de jour de Rouffach,27 rue du 4ème RSM,03 89 78 70 10,"Pavillon 2 du CH de Rouffach. Consultations, accueil à temps partiel, hôpital de jour. Téléphone du pôle."
+ch-rouffach-enfants,0,68I02,Centre psychothérapeutique de jour de Cernay (La Maison bleue),3 faubourg de Colmar,03 89 78 79 54,"Cernay. Consultations, accueil à temps partiel, hôpital de jour."
+ch-rouffach-enfants,0,68I02,Centre psychothérapeutique de jour de Mulhouse,13 rue du Rhône,03 89 78 78 20,"Mulhouse. Consultations, accueil à temps partiel, hôpital de jour."
+ghrmsa-psychiatrie-adulte-extra,0,68G06,CMP et CATTP de l'Espace Existe (Saint-Louis),8 rue Saint-Damien - Bât. C - 68300 Saint-Louis,03 89 64 74 93,"La page rattache le CATTP au CMP et le dit du secteur 6."
+ghrmsa-psychiatrie-adulte-extra,0,68G07,CATTP et consultations CMP de Sierentz,35 rue Rogg-Haas 68510 Sierentz,03 89 26 61 33,"Secteur ANAP de la commune, la page ne donne pas de code."
+ghrmsa-cmp-enfants-3-11,0,68I03,CMP et CATTP enfants 3-11 ans du Hasenrain (Mulhouse),87 avenue d’Altkirch Hôpital du Hasenrain (Mulhouse),03 89 64 75 36,"Secteur infanto-juvénile du GHRMSA (CH de Mulhouse) selon l'ANAP, la page ne donne pas de code."
+hcc-psychiatrie-adulte,0,68G01,CMP Colmar,avenue de Rome à Colmar,03 89 12 40 00,
+hcc-psychiatrie-adulte,0,68G01,CMP Sainte-Marie-aux-Mines,rue Wilson à Sainte-Marie-aux-Mines,03 89 12 40 00,
+cra-alsace-diagnostic-enfant,0,68I01,Psychiatrie infanto-juvénile des Hôpitaux Civils de Colmar,"7 place du capitaine Dreyfus, 68000 Colmar cedex",03 89 12 59 66,"Enfants et adolescents. La page du CRA Alsace donne le service, pas le détail des CMP du secteur."

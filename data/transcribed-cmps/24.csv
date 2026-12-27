@@ -1,0 +1,27 @@
+source,page,code,name,address,phones,note
+dac24-cmp-adulte-perigueux,0,24G04,CMP adulte du CH de Périgueux,"80 Avenue Georges Pompidou, 24000 Périgueux",05 53 45 29 05,
+ch-sarlat-cmp,0,24G05,CMP de Sarlat,2 rue Lucien Dubois 24200 Sarlat,05 53 31 76 56,"La page cite le secteur 24G05 et ses antennes du Bugue, de Belvès et de Montignac, sans adresse."
+cpts-viveval-parcours-sante-mentale,0,24G01,CMP Bergerac,32 avenue du Professeur Albert Calmette – Villa Renée,05 53 27 42 46,Bergerac ; secteur de la commune.
+cpts-viveval-parcours-sante-mentale,0,24I01,CMPEA Bergerac,63 rue Rodolphe Bruzac 24100 Bergerac,05 53 27 42 44,Code du secteur déduit de l'unité FINESS de la même commune.
+cpts-viveval-parcours-sante-mentale,0,24I01,CMPEA Lalinde,12 avenue Jean Moulin 24150 Lalinde,05 53 27 45 43,Code du secteur déduit de l'unité FINESS de la même commune.
+cpts-viveval-parcours-sante-mentale,0,24I01,CMPEA Montpon,35 avenue Pasteur 24700 Montpon,05 53 80 39 43,Code du secteur déduit de l'unité FINESS de la même commune.
+cpts-viveval-parcours-sante-mentale,0,24I01,CMPEA Mussidan,4 rue Aristide Briand 24400 Mussidan,05 53 82 00 55,Code du secteur déduit de l'unité FINESS de la même commune.
+dac24-cmp-adultes-montpon,0,24G02,CMP adultes de Montpon,"8 Rue du 19 Mars 1962 24700 Montpon-Ménestérol",05 53 82 00 55,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-mussidan,0,24G02,CMP de Mussidan,"4 Rue Aristide Briand 24400 Mussidan",05 53 82 00 55,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-adultes-saint-astier,0,24G02,CMP adultes de Saint-Astier,"29 Avenue Jean Jaurès 24110 Saint-Astier",05 53 81 88 65,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-riberac,0,24G02,CMP de Ribérac,"Avenue Guy de Larigaudie 24600 Ribérac",05 53 82 00 55,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-adultes-saint-aulaye,0,24G02,CMP adultes de Saint-Aulaye,"6 Rue du Docteur Georges Ladouch 24410 Saint Aulaye-Puymangou",05 53 82 00 55,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-adultes-brantome,0,24G03,CMP adultes de Brantôme,"146 Rue d'Hippocrate 24310 Brantôme en Périgord",05 53 82 89 90,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-adultes-nontron,0,24G03,CMP adultes de Nontron,"1 Rue du 19 Mars 1962 24300 Nontron",05 53 82 89 90,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-adultes-thiviers,0,24G03,CMP adultes de Thiviers,"6 Avenue de Verdun 24800 Thiviers",05 53 82 70 98,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-adultes-excideuil,0,24G07,CMP adultes d'Excideuil,"10 Avenue du Docteur Tocheport 24160 Excideuil",05 53 45 29 05,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-terrasson,0,24G07,CMP de Terrasson,"Place du Foirail 24120 Terrasson-Lavilledieu",05 53 45 29 05,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-enfants-perigueux,0,24I02,CMP enfants et adolescents du CH de Périgueux,"14 Rue Victoria 24000 Périgueux",05 53 45 29 14,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-adolescents-perigueux,0,24I02,CMP adolescents 12-18 ans du CH de Périgueux,"23 Rue de la Boétie 24000 Périgueux",05 53 09 02 99,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-enfants-nontron,0,24I02,CMP enfants et adolescents de Nontron,"Place des Droits de l'Homme 24300 Nontron",05 53 56 23 25,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-enfants-montignac,0,24I02,CMP enfants et adolescents de Montignac,"Rue du Quatre Septembre 24290 Montignac-Lascaux",05 53 51 97 38,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-enfants-excideuil,0,24I02,CMP enfants et adolescents d'Excideuil,"10 Avenue du Docteur Tocheport 24160 Excideuil",05 53 62 98 33,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-enfants-saint-cyprien,0,24I02,CMP enfants et adolescents de Saint-Cyprien,"Rue du Priolat 24220 Saint-Cyprien",05 53 51 97 38,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-adolescents-le-bugue,0,24I02,CMP adolescents du Bugue,"Rue du Jardin Public 24260 Le Bugue",05 53 54 93 37,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+dac24-cmp-adolescents-thiviers,0,24I02,CMP adolescents de Thiviers,"1 Espace Pierre Beylot 24800 Thiviers",05 53 82 89 90,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+cpts-viveval-parcours-sante-mentale,0,24G06,CMP adultes de Lalinde,24150 Lalinde,05 53 27 42 46,CH Vauclaire ; 24G06 d'après la commune (carte ANAP). La liste adultes de la page ne donne pas d'adresse.

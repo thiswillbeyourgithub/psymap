@@ -581,3 +581,11 @@ def test_sante_fr_fiche_heads_the_fecamp_sector(france: dict) -> None:
     assert sec["g"] == "sante-fr-cmp-adultes-fecamp-76g10" and "g" not in st[0]
     assert st[0]["p"] == ["02 35 28 64 40"]
     assert st[0]["ll"]
+
+
+def test_guides_are_sorted(data: dict, france: dict) -> None:
+    """The sources are written sorted by key: the files must not change with
+    the order the source tables (data/sources/, data/transcribed-cmps/) are
+    read in."""
+    for d in (data, france):
+        assert list(d["guides"]) == sorted(d["guides"])

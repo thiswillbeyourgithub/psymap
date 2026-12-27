@@ -1,0 +1,30 @@
+source,page,code,name,address,phones,note
+fsjd-cmp-saint-brieuc,1,22G04,CMP de Saint-Brieuc,"Centre Maria Estrella, Bâtiment A, 19 rue des Gallois, 22000 Saint-Brieuc",02 96 77 27 17,CMP commun aux secteurs 22G04 et 22G05.
+fsjd-cmp-saint-brieuc,1,22G05,CMP de Saint-Brieuc,"Centre Maria Estrella, Bâtiment A, 19 rue des Gallois, 22000 Saint-Brieuc",02 96 77 27 17,CMP commun aux secteurs 22G04 et 22G05.
+fsjd-trouver-une-unite,0,22G05,CMP Lamballe,"Pôle de Santé, 20 place du Champ de Foire, 3ème étage, 22400 Lamballe",02.96.31.20.64,
+fsjd-trouver-une-unite,0,22G06,CMP Dinan,"117 rue de Brest, 22100 Dinan",02.96.39.93.81,
+fsjd-trouver-une-unite,0,22G06,CMP Plancoët,"Place du Tramway, 22130 Plancoët",02.96.84.25.21,
+ahb-plaquette-cmp,2,22G07,CMP-CMPS de Rostrenen,"35 rue Ollivier Perrin, 22110 Rostrenen",02 96 57 40 65,
+ahb-plaquette-cmp,2,22G07,CMP-CMPS de Loudéac,"38 rue de Moncontour, 22600 Loudéac",02 96 25 36 80,
+bon-sauveur-cmp-begard,1,22G02,CMP de Bégard,"1 rue du Bon Sauveur, 22140 Bégard",02 96 45 37 91 / 02 96 45 37 48,
+bon-sauveur-cmp-guingamp,1,22G02,CMP de Guingamp,"17 bis rue d'Armor, 22200 Guingamp",02 96 44 10 12,"Adresse donnée en 2026 par le site de la Fondation : 17 bis rue Armor, 22205 Pabu."
+bon-sauveur-cmp-paimpol,1,22G03,CMP de Paimpol,"11 rue du 18 juin, 22500 Paimpol",02 96 55 37 40,
+bon-sauveur-cmp-saint-quay,1,22G03,CMP de Saint-Quay-Portrieux,"35 boulevard Maréchal Foch, 22410 Saint-Quay Portrieux",02 96 70 31 68,
+fsjd-trouver-une-unite,0,22I02,"CMPEA Saint-Brieuc","19 rue des Gallois, 22000 Saint-Brieuc",02.96.68.24.24,"Unité enfants du CH Dinan / Saint-Brieuc ; la page ne donne pas le secteur, Saint-Brieuc est en 22I02 selon l'ANAP."
+fsjd-trouver-une-unite,0,22I02,"CMPEA Lamballe","Pôle de Santé, 20 place du Champs de Foire, 2ème étage, 22400 Lamballe",02.96.34.71.33,"Unité enfants du CH Dinan / Saint-Brieuc ; la page ne donne pas le secteur, Lamballe-Armor est en 22I02 selon l'ANAP."
+fsjd-trouver-une-unite,0,22I02,"CMPEA Dinan","9 rue de la Préjentais, 22100 Dinan",02.96.87.11.87,"Unité enfants du CH Dinan / Saint-Brieuc ; la page ne donne pas le secteur, Dinan est en 22I02 selon l'ANAP."
+fsjd-trouver-une-unite,0,22I02,"CMPEA Plancoët","Place du Tramway, 22130 Plancoët",02.96.84.19.79,"Unité enfants du CH Dinan / Saint-Brieuc ; la page ne donne pas le secteur, Plancoët est en 22I02 selon l'ANAP."
+fsjd-trouver-une-unite,0,22I02,"CMPEA Broons","11 bis, rue de la Gare, 22250 Broons",02.96.84.65.67,"Unité enfants du CH Dinan / Saint-Brieuc ; la page ne donne pas le secteur, Broons est en 22I02 selon l'ANAP."
+fsjd-trouver-une-unite,0,22I02,"CATTG Ploufragan (2 à 8 ans)","Avenue de Bretagne, 22440 Ploufragan",02.96.68.24.20,"Unité enfants du CH Dinan / Saint-Brieuc ; la page ne donne pas le secteur, Ploufragan est en 22I02 selon l'ANAP. Numéro 2 de l'avenue selon la page (collé au texte qui le précède dans le HTML)."
+fsjd-trouver-une-unite,0,22I02,"CATTG Lamballe (2 à 8 ans)","Rond Point de la Ville-es-Lan 6 rue de la Dehanne, 22400 Lamballe",02.96.31.86.28,"Unité enfants du CH Dinan / Saint-Brieuc ; la page ne donne pas le secteur, Lamballe-Armor est en 22I02 selon l'ANAP."
+fsjd-trouver-une-unite,0,22I02,"CATTG Lamballe (12 à 16 ans)","10 rue de la Garde, 22400 Lamballe",02.96.30.46.00,"Unité enfants du CH Dinan / Saint-Brieuc ; la page ne donne pas le secteur, Lamballe-Armor est en 22I02 selon l'ANAP."
+ahb-cmpea-loudeac,0,22I03,CMPEA Loudéac,"11 rue de la Chesnaie, 22600 Loudéac",02 96 28 39 65,
+ahb-cmpea-rostrenen,0,22I03,CMPEA Rostrenen,"3 rue Châteaubriand, 22110 Rostrenen",02 96 29 28 77,
+sante-fr-cmp-adulte-lannion-22g01,0,22G01,CMP adultes de Lannion (Fondation Bon Sauveur de Bégard),"7 Rue de Kerampont, 22300 Lannion",02 96 37 47 08 / 02 96 37 84 95,Seul le titre de la fiche donne le secteur.
+sante-fr-cmp-adulte-begard-22g02,0,22G02,CMP adulte Bégard,"1 Rue du Bon Sauveur, 22140 Bégard",02 96 45 37 48,
+sante-fr-cmp-adulte-quintin-22g02,0,22G02,CMP adulte de Quintin,"8 Rue de la Corderie, 22800 Quintin",02 96 74 93 94,
+sante-fr-cmp-adulte-callac-22g02,0,22G02,CMP adulte de Callac,"14 Rue Charles le Goffic, 22160 Callac",02 96 45 53 29,
+fbs-cmpea-guingamp-22i01,0,22I01,CMPEA de Guingamp,13 Chemin des Capucins - Park Marvailh 22200 Pabu,02 96 12 12 25,
+fbs-cmpea-lannion-22i01,0,22I01,CMPEA de Lannion (Centre Françoise Dolto),3 rue Charles Gerhardt 22300 Lannion,02 96 14 19 14,
+fbs-cmpea-paimpol-22i01,0,22I01,CMPEA de Paimpol,"39, rue du Général Leclerc 22500 Paimpol",02 96 20 07 61,
+sante-fr-ch-bon-sauveur-cmp-adultes-paimpol-22g03,0,22G03,CMP adultes de Paimpol (Fondation Bon Sauveur de Bégard),"11 Rue du 18 Juin, 22500 Paimpol",02 96 55 37 40,"Fiche du site de Paimpol, sans secteur ; la fiche du CMP, titrée « 22G03 », donne l'adresse de Bégard."

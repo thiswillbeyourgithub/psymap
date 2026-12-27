@@ -1,0 +1,31 @@
+source,page,code,name,address,phones,note
+epsm-metz-jury-adulte,0,57G01,CMP1 de Metz,"20 rue Gambetta, 57000 Metz",03 87 65 34 26,
+epsm-metz-jury-adulte,0,57G02,CMP2 de Metz,"100 route de Thionville, 57050 Metz",03 87 31 20 43,
+epsm-metz-jury-adulte,0,57G03,CMP3 de Montigny-lès-Metz,"26 rue Guynemer, 57950 Montigny-lès-Metz",03 87 66 40 46,
+epsm-metz-jury-adulte,0,57G04,CMP4 de Metz,"2 rue Paul Langevin, 57070 Metz",03 87 65 62 15,
+epsm-metz-jury-adulte,0,57G05,CMP de Fameck,"Cité Sociale, 17 Rue du Général Henry, 57290 Fameck",03 82 52 75 42,
+epsm-metz-jury-adulte,0,57G05,CMP de Clouange,"4 Rue des Roses, 57185 Clouange",03 87 56 27 44,
+hem-cmp-sarreguemines,0,57G13,CMP de Sarreguemines,"7 avenue de la Blies, 57200 Sarreguemines",03 87 27 21 20,
+hem-cmp-bitche,0,57G10,CMP de Bitche,"Saint-Joseph, 1 rue de Lebach, 57230 Bitche",03 87 96 23 01,
+hem-cmp-forbach,0,57G12,CMP de Forbach,"2 rue de la Cartonnerie Adt, 57600 Forbach",03 87 27 70 36,
+hem-cmp-freyming,0,57G11,CMP de Freyming,"16 rue Houillère, 57800 Freyming-Merlebach",03 87 29 83 75,
+hem-cmpi-sarreguemines,0,57I04,CMP enfants et ados de Sarreguemines (La Canopée),"2A rue René François Jolly, 57200 Sarreguemines",03 87 06 65 52,
+hem-cmpi-bitche,0,57I04,CMP enfants et ados de Bitche,"69 rue des Augustins, 57230 Bitche",03 87 96 16 90,
+hem-cmpi-forbach-freyming,0,57I04,CMP enfants et ados de Forbach et Freyming,"28 avenue de Spicheren, 57600 Forbach",03 87 00 17 48,
+chr-cmp-1er-secteur-thionville,0,57G16,CMP du 1er secteur de Thionville,"39, boulevard Jeanne d'Arc, 57100 Thionville",03 82 85 85 65,
+chr-cmp-2e-secteur-thionville,0,57G17,CMP du 2e secteur de Thionville,"8, place de la République, 57100 Thionville",03 82 82 85 85,
+chr-cmp-2e-secteur-thionville,0,57G17,Antenne de Bouzonville du CMP du 2e secteur,"5, cour de l'Abbaye, 57320 Bouzonville",03 82 82 85 85,Ouverte le jeudi après-midi et le vendredi matin.
+epsm-metz-jury-winnicott,1,57I01,CMP Winnicott,"2 rue Paul Langevin, 57070 Metz",03 87 69 02 21,
+epsm-metz-jury-cmp6,0,57G06,CMP 6 de Hayange,"5 Esplanade de la liberté, 57700 HAYANGE",03 82 85 06 20,"Secteur du CMP FINESS à la même adresse, la page ne donne pas de code."
+lorquin-cmp-accueil-sarrebourg,0,57G07,CMP Accueil de Sarrebourg,"7, rue Erckmann-Chatrian, 57400 SARREBOURG",03.87.03.03.25,"Secteur du CMP FINESS à la même adresse, la page ne donne pas de code."
+lorquin-cmp-dieuze,0,57G08,CMP et CATTP de Dieuze,"181, route de Loudrefing, 57260 DIEUZE",03.87.05.98.80,"Secteur du CMP FINESS à la même adresse, la page ne donne pas de code."
+lorquin-cmp-faulquemont,0,57G08,CMP et CATTP de Faulquemont,"36 rue de la Gare, 57380 FAULQUEMONT",03.87.29.29.60,"Secteur du CMP FINESS de la commune (même téléphone), la page ne donne pas de code."
+lorquin-cmp-morhange,0,57G08,CMP et CATTP de Morhange,"24 Rue de la Prte de France, 57340 MOHRANGE",03.87.05.01.40,"Secteur du CMP FINESS à la même adresse, la page ne donne pas de code."
+lorquin-cmp-boulay,0,57G08,CMP et CATTP de Boulay-Moselle (Centre Liébault),"6, Rue des Imprimeurs, 57220 BOULAY MOSELLE",03.87.79.35.09,"Secteur du CMP FINESS à la même adresse, la page ne donne pas de code."
+lorquin-cmp-saint-avold,0,57G09,CMP et CATTP de Saint-Avold,"21, rue des Américains, 57500 SAINT-AVOLD",03.87.93.91.65,"Secteur du CMP FINESS à la même adresse, la page ne donne pas de code."
+lorquin-cmp-creutzwald,0,57G09,CMP et CATTP de Creutzwald,"Résidence les Cytises, 4, Place des Verriers, 57150 CREUTZWALD",03.87.29.36.44,"Secteur du CMP FINESS à la même adresse, la page ne donne pas de code."
+epsm-metz-jury-pedopsychiatrie,0,57I02,CMP enfants de Hagondange,"49 rue de la Gare, 57300 Hagondange",03 87 72 14 25,"Secteur du CMP FINESS à la même adresse, la page ne donne pas de code."
+lorquin-cmp-enfants-dieuze,0,57I03,CMP Enfants et Adolescents de Dieuze,"490, Chemin Royal, 57260 DIEUZE",03.87.05.00.95,"Secteur ANAP de la commune, la page ne donne pas de code."
+chr-metz-thionville-cmpi,0,57I05,CMPI de Thionville,"1, rue de la Poterne, 57100 THIONVILLE",03.82.53.86.52,"Secteur du CMP FINESS de la même rue, la page ne donne pas de code."
+epsm-metz-jury-cmp-devant-les-ponts,1,57I02,CMP pour enfants et adolescents de Devant-lès-Ponts,"1 rue Nicolas Jung, 57050 Metz",03 87 15 79 06,"Code déduit : le guide du CLSM messin (juin 2019, p. 122) dit que ce CMP dessert Maizières-lès-Metz et Rombas, communes de 57I02 (carte ANAP)."
+hem-cmp-sarreguemines-2023,1,57G14,C.M.P. pour Adultes de Sarreguemines,"7, avenue de la Blies 57200 SARREGUEMINES",03 87 27 21 20,"La plaquette compte parmi les localités desservies 15 des 26 communes du 57G14, dont Sarralbe et Puttelange aux lacs."

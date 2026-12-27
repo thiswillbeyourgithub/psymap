@@ -1,0 +1,23 @@
+source,page,code,name,address,phones,note
+sante-fr-cherbourg-cattp-la-glacerie-50g01,0,50G01,CATTP La Glacerie (centre Pierre Male),"La Banque a Genets, 50470 Cherbourg-en-Cotentin",02 33 88 70 46,
+sante-fr-cmp-lessay-50g02-fbs-picauville-50g02,0,50G02,CMP de Lessay (Fondation Bon Sauveur de Picauville),"159 parc d’activité gaslonde, 50430 Lessay",02 33 76 51 80,
+sante-fr-cmp-l-de-ferjol-50g05-fbs-manche-50g05,0,50G05,CMP Lasthénie de Ferjol de Coutances (Fondation Bon Sauveur de la Manche),"Rue Albert 1er, 50200 Coutances",02 33 19 08 08,
+sante-fr-cmp-inters-50g06-07-ch-de-lestran-50g06,0,50G06,CMP intersectoriel de Pontorson (CH de l'Estran),"42 Rue de la Libération, 50170 Pontorson",02 33 58 21 35,La fiche est commune aux secteurs 50G06 et 50G07.
+fbs-manche-cmp-adultes,0,50G03,CMP le Gavendest,"18 rue des Résistants, 50700 Valognes",02 33 21 66 00,"Page de la Fondation Bon Sauveur de la Manche, sans secteur ; code du secteur de la commune (carte ANAP)."
+fbs-manche-cmp-adultes,0,50G04,CMP Philippe Pinel,"32 Rue de Baltimore, 50000 Saint-Lô",02 33 77 12 60,"Page de la Fondation Bon Sauveur de la Manche, sans secteur ; code du secteur de la commune (carte ANAP)."
+fbs-manche-temps-partiel-adultes,0,50G03,CATTP et hôpital de jour de Valognes « L'Estran »,"4 rue du Pavillon, 50700 VALOGNES",02 33 21 68 09,"Page de la Fondation Bon Sauveur de la Manche, sans secteur ; code du secteur de la commune (carte ANAP)."
+fbs-manche-temps-partiel-adultes,0,50G04,Hôpital de jour « Le Buot »,"65 rue de Baltimore, 50000 SAINT-LÔ",02 33 77 21 31,"Page de la Fondation Bon Sauveur de la Manche, sans secteur ; code du secteur de la commune (carte ANAP)."
+fbs-manche-cmp-enfants,0,50I01,CMPEA de Valognes « Barbey d'Aurevilly »,"2 rue des Bergeronnettes, 50700 VALOGNES",02 33 08 20 90,"Page de la Fondation Bon Sauveur de la Manche, sans secteur ; code du secteur de la commune (carte ANAP)."
+fbs-manche-cmp-enfants,0,50I01,CMPEA de Carentan « Le Grand Vey »,"2 rue de l'Ancien canal, 50500 CARENTAN",02 33 71 67 80,"Page de la Fondation Bon Sauveur de la Manche, sans secteur ; code du secteur de la commune (carte ANAP)."
+fbs-manche-cmp-enfants,0,50I01,"CMP enfants, Pôle Ressources Enfance","76 bld Mendès-France, 50100 CHERBOURG-EN-COTENTIN",02 33 10 14 40,"Page de la Fondation Bon Sauveur de la Manche, sans secteur ; code du secteur de la commune (carte ANAP)."
+fbs-manche-cmp-enfants,0,50I01,CMP adolescents CSPPA,"102-104 Avenue de Normandie, 50130 CHERBOURG-EN-COTENTIN",02 33 10 12 60,"Page de la Fondation Bon Sauveur de la Manche, sans secteur ; code du secteur de la commune (carte ANAP)."
+fbs-manche-cmp-enfants,0,50I02,CMPEA de Coutances,"4 boulevard Encoignard, 50200 COUTANCES",02 33 19 08 00,"Page de la Fondation Bon Sauveur de la Manche, sans secteur ; code du secteur de la commune (carte ANAP)."
+fbs-manche-cmp-enfants,0,50I02,CMPEA de Saint-Lô,"Rue Elisabeth de Surville, 50000 SAINT-LÔ",02 33 77 77 58,"Page de la Fondation Bon Sauveur de la Manche, sans secteur ; code du secteur de la commune (carte ANAP)."
+ch-estran-cmp-adultes-2023,1,50G07,CMP adultes d'Avranches,22 rue du Docteur Eugène Béchet,02 33 58 58 43,"Plaquette des CMP adultes du CH de l'Estran (avril 2023), sans secteur ; code du secteur de la commune (carte ANAP)."
+ch-estran-cmp-adultes-2023,1,50G07,CMP adultes de Granville,"112, impasse des trémailleurs",02 33 50 63 29,"Plaquette des CMP adultes du CH de l'Estran (avril 2023), sans secteur ; code du secteur de la commune (carte ANAP)."
+ch-estran-cmp-adultes-2023,1,50G07,CMP adultes de Pontorson,42 rue de la libération,02 33 58 21 35,"Plaquette des CMP adultes du CH de l'Estran (avril 2023), sans secteur ; code du secteur de la commune (carte ANAP). Pontorson est partagée entre 50G06 et 50G07 ; CMP intersectoriel 50G06-07 sur Santé.fr."
+ch-estran-psmea,1,50I03,CMP enfants d'Avranches,22 rue du Docteur Eugène Béchet,02 33 79 41 41,"À Avranches. Secteur ANAP de la commune, la plaquette ne donne pas de code."
+ch-estran-psmea,1,50I03,CMP enfants de Granville,12 boulevard d’Hauteserve,02 33 50 25 39,"À Granville. Secteur ANAP de la commune, la plaquette ne donne pas de code."
+ch-estran-psmea,1,50I03,CMP enfants de Saint-Hilaire-du-Harcouët,Place de Bretagne,02 33 49 42 26,"À Saint-Hilaire-du-Harcouët. Secteur ANAP de la commune, la plaquette ne donne pas de code."
+ch-estran-psmea,1,50I03,CMP enfants de Pontorson,62 rue de Caugé,02 33 60 20 30,"À Pontorson. Secteur ANAP de la commune, la plaquette ne donne pas de code."
+ch-estran-psmea,1,50I03,CMP enfants annexe de Saint-James,Hôpital de Saint James,02 33 60 20 30,"À Saint-James. Secteur ANAP de la commune, la plaquette ne donne pas de code."

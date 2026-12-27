@@ -1,0 +1,22 @@
+source,page,code,name,address,phones,note
+ch-roanne-psychiatrie-adulte,0,42G01,Centre médico-psychologique de Roanne,"entrée 81 - 83 rue de Charlieu",04 77 44 32 81,"One CMP for both sectors, at the CH de Roanne (Roanne). The page names its sectors 1 and 2, the two adult sectors of the hospital on the ANAP map."
+ch-roanne-psychiatrie-adulte,0,42G02,Centre médico-psychologique de Roanne,"entrée 81 - 83 rue de Charlieu",04 77 44 32 80,"One CMP for both sectors, at the CH de Roanne (Roanne). The page names its sectors 1 and 2, the two adult sectors of the hospital on the ANAP map."
+chu-saint-etienne-psy-gier,0,42G08,"Équipe mobile et CATTP de Rive-de-Gier","56 rue des Martyrs de la Résistance, 42800 Rive de Gier",04 77 12 02 29,"Pas de CMP dans le secteur : les consultations du secteur Gier du CHU sont au CMP de Saint-Chamond (28 rue Alsace Lorraine, 04 77 12 02 20), commune de 42G11 selon l'ANAP."
+sante-fr-saint-etienne-cattp-dupuytren-42g06,0,42G06,CATTP Dupuytren,"2 Rue Dupuytren, 42100 Saint-Étienne",04 77 57 57 31,
+sante-fr-boen-cmp-adultes-42g03,0,42G03,CMP adultes de Boën-sur-Lignon (CH Forez),"Place Émile Mandrillon, 42130 Boën-sur-Lignon",04 77 96 93 21,
+sante-fr-feurs-cmp-adultes-42g04,0,42G04,CMP adultes de Feurs (CH Forez),"10 Grande Rue de Randan, 42110 Feurs",04 77 27 53 06,FINESS donne encore le 26 rue Camille Pariat.
+sante-fr-veauche-cmp-adultes-42g04,0,42G04,CMP adultes de Veauche (CH Forez),"5 Rue Nouvelle, 42340 Veauche",04 77 89 46 49,
+sante-fr-cmp-consult-42g05,0,42G05,CMP adultes de Firminy,"2bis Rue de l’Alcazar, 42700 Firminy",04 77 12 02 35,
+sante-fr-cmp-42g07,0,42G07,CMP d'Andrézieux-Bouthéon,"Impasse Albert Camus, 42160 Andrézieux-Bouthéon",04 77 12 02 63,
+sante-fr-centre-medico-psychologique-cmp-les-iris-42i01,0,42I01,CMP enfants et adolescents Les Iris (Roanne),"79 Boulevard Jean-Baptiste Clément, 42300 Roanne",04 77 44 31 70,
+sante-fr-cmp-42i02,0,42I02,CMP-CATTP infanto-juvénile de Montbrison,"25 Boulevard de la Préfecture, 42600 Montbrison",04 77 96 75 05,
+sante-fr-secteur-pedo-psy-andrezieux-42i03,0,42I03,CMP de pédopsychiatrie d'Andrézieux-Bouthéon (CHU de Saint-Étienne),"Impasse Albert Camus, 42160 Andrézieux-Bouthéon",04 77 12 73 45,"Fiche « Secteur pédo psy BV », sans âges ; elle donne aussi le standard du CHU (04 77 82 80 00). Même adresse que l'unité FINESS, qui n'a pas de téléphone. Fiche sans code de secteur : secteur enfants de la commune (carte ANAP)."
+sante-fr-cmp-cattp-infanto-juvenile-saint-chamond-42i04,0,42I04,CMP-CATTP infanto-juvénile de Saint-Chamond (CHU de Saint-Étienne),"23 rue du Pont Fournas, 42400 Saint-Chamond",04 77 82 88 48,"3-11 ans. Fiche codée 42i03, numérotation du CHU : Saint-Chamond est en 42I04 sur la carte ANAP (comme dans le Gard, où les codes I01 et I03 du CH et de l'ANAP sont échangés). Même adresse que l'unité FINESS, qui n'a pas de téléphone."
+sante-fr-cmp-adultes-saint-chamond-42g11,0,42G11,CMP adultes de Saint-Chamond (CHU de Saint-Étienne),"28 Rue Alsace Lorraine, 42400 Saint-Chamond",04 77 12 02 22,"16-75 ans. Fiche codée 42g08, numérotation du CHU ; FINESS (« CMP 42g11 St Chamond », même adresse, autre téléphone : 04 77 31 17 50) et la carte ANAP mettent Saint-Chamond en 42G11."
+chu-saint-etienne-cmp-andrezieux-2024,1,42G10,CMP Andrézieux-Bouthéon,"1, Impasse Albert Camus 42160 Andrézieux-Bouthéon",04 77 12 02 61,"Pôle psychiatrie secteur Plaine. La plaquette ne donne pas de code : la page « Psychiatrie secteur La Plaine » du CHU (novembre 2024) y met Saint-Priest-en-Jarez, Sorbiers, La Talaudière et Saint-Jean-Bonnefonds, communes de 42G10, avec celles de 42G07."
+ch-forez-pedopsychiatrie,0,42I02,CMP et CATTG enfants de Feurs,10 rue de Randan,04 77 27 55 49,
+ch-forez-pedopsychiatrie,0,42I02,Hôpital de jour enfants (6-12 ans) de Montbrison,25 Boulevard de la Préfecture,04 77 96 72 40,
+ch-forez-pedopsychiatrie,0,42I02,CMP et CATTG adolescents (12-17 ans) de Montbrison,25 Boulevard de la Préfecture,04 77 96 75 04,
+ch-roanne-pedopsychiatrie,0,42I01,CATTP La Maisonnée - Le Patio,75-81 boulevard Jean-Baptiste Clément,04 77 44 31 70 / 04 77 44 31 71,À Roanne.
+ch-roanne-pedopsychiatrie,0,42I01,Hôpital de jour La Petite Maison,66 rue de Charlieu,04 77 44 33 86,À Roanne.
+ch-roanne-pedopsychiatrie,0,42I01,Hôpital de jour La Véranda,11 boulevard des Côtes,04 77 44 38 39,À Roanne.

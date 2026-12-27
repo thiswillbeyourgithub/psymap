@@ -5,8 +5,9 @@ pdf_sources.PDF_SOURCES["epsan-secteurs"]) or a few pages of a PDF (the
 Passerelles 83 repertoire of the Var adult sectors).
 
 Each document has its own layout, so the CMPs are transcribed by hand into
-data/transcribed-cmps.csv, one row per structure, with the PDF_SOURCES key
-of the document and its page. The tests (tests/test_transcribed_cmps.py)
+data/transcribed-cmps/<dept>.csv (the department of the sector code, e.g.
+971.csv for 96G01), one row per structure, with the PDF_SOURCES key of the
+document and its page. The tests (tests/test_transcribed_cmps.py)
 check every address and phone against the text of that page of the pinned
 copy, so a typo or a row from another page fails.
 
@@ -24,18 +25,19 @@ import re
 from pathlib import Path
 
 from hdf_parser import Cmp
-from paths import TRANSCRIBED_CMPS_FILE
+from paths import TRANSCRIBED_CMPS_DIR
 from pdf_sources import PDF_SOURCES, source_path
 
 
-def read_transcribed_rows(path: Path = TRANSCRIBED_CMPS_FILE) -> list[tuple[str, Cmp]]:
+def read_transcribed_rows(path: Path = TRANSCRIBED_CMPS_DIR) -> list[tuple[str, Cmp]]:
     """
     The transcribed CMPs, each with the page it comes from.
 
     Parameters
     ----------
     path : Path
-        CSV with the columns source (a PDF_SOURCES key), page (physical
+        A directory of CSVs, read in file name order, or a single CSV, with
+        the columns source (a PDF_SOURCES key), page (physical
         page of a PDF, 0 for a web page), code, name, address, phones (separated by " / ") and note. The note may give
         the communes a structure serves when the page lists several for a
         sector without saying which (CH d'Erstein: from the commune search
@@ -49,13 +51,16 @@ def read_transcribed_rows(path: Path = TRANSCRIBED_CMPS_FILE) -> list[tuple[str,
         Wissembourg", phones=["03 88 64 45 36"], page=0)), ...]``, in file
         order.
     """
-    with path.open(encoding="utf-8", newline="") as f:
-        rows = list(csv.DictReader(f))
-    # An unquoted comma in an address shifts every later column: DictReader
-    # files the extra field under None, and a missing one becomes None.
-    bad = [i + 2 for i, row in enumerate(rows) if None in row or None in row.values()]
-    if bad:
-        raise ValueError(f"{path}: wrong number of fields on lines {bad}")
+    rows = []
+    for file in sorted(path.glob("*.csv")) if path.is_dir() else [path]:
+        with file.open(encoding="utf-8", newline="") as f:
+            file_rows = list(csv.DictReader(f))
+        # An unquoted comma in an address shifts every later column: DictReader
+        # files the extra field under None, and a missing one becomes None.
+        bad = [i + 2 for i, row in enumerate(file_rows) if None in row or None in row.values()]
+        if bad:
+            raise ValueError(f"{file}: wrong number of fields on lines {bad}")
+        rows += file_rows
     return [
         (
             row["source"],
@@ -72,7 +77,7 @@ def read_transcribed_rows(path: Path = TRANSCRIBED_CMPS_FILE) -> list[tuple[str,
     ]
 
 
-def read_transcribed_cmps(path: Path = TRANSCRIBED_CMPS_FILE, own: set[str] | None = None) -> dict[str, list[Cmp]]:
+def read_transcribed_cmps(path: Path = TRANSCRIBED_CMPS_DIR, own: set[str] | None = None) -> dict[str, list[Cmp]]:
     """
     The transcribed CMPs grouped by the page their sector cites: the page of
     its first row. A sector cites one source, but its CMPs can come from two

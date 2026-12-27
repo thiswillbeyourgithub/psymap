@@ -1,0 +1,14 @@
+source,page,code,name,address,phones,note
+sante-fr-cmp-geronto-psychiatrie-cahors-46g01,0,46G01,CMP de gérontopsychiatrie de Cahors,"173 r montaudie, 46000 Cahors",05 65 20 82 50,
+institut-camille-miret-cmp,0,46G02,CMP adultes de Saint-Céré (Institut Camille Miret),366 avenue Robert Destic - 46400 Saint-Céré,05 65 10 87 65,Page sans code de secteur ; secteur de la commune (carte ANAP).
+institut-camille-miret-cmp,0,46G02,CMP adultes de Figeac (Institut Camille Miret),Rue de l’Abbé Debons - 46100 Figeac,05 65 50 11 40,"Page sans code de secteur ; secteur de la commune (carte ANAP). FINESS donne le standard, 05 65 10 20 30."
+institut-camille-miret-cmp,0,46G02,Antenne CMP adultes de Souillac (Institut Camille Miret),Route de Martel 46200 Souillac,05 65 27 08 21,Page sans code de secteur ; secteur de la commune (carte ANAP). La page la rattache au CMP de Gourdon (46G01).
+institut-camille-miret-cmp,0,46I01,CMP adolescents de Cahors (Institut Camille Miret),173 rue Montaudié – 46000 Cahors,05 65 20 82 60,Page sans code : secteur infanto-juvénile unique du département.
+institut-camille-miret-psychiatrie-enfant,0,46I01,CMP enfants de Souillac (Institut Camille Miret),rue Edmond Michelet – 46200 Souillac,05 65 32 70 90,Page sans code : secteur infanto-juvénile unique du département.
+institut-camille-miret-psychiatrie-enfant,0,46I01,CMP enfants de Saint-Céré (Institut Camille Miret),"366, avenue Robert Destic – 46400 Saint Céré",05 65 10 86 63,Page sans code : secteur infanto-juvénile unique du département.
+institut-camille-miret-psychiatrie-enfant,0,46I01,Antenne CMP enfants de Gramat (Institut Camille Miret),Rue Faubourg St Pierre – 46500 Gramat,05 65 33 45 99 / 05 65 10 86 63,Page sans code : secteur infanto-juvénile unique du département. Antenne du CMP de Saint-Céré ; FINESS donne le 18 faubourg Saint-Pierre.
+institut-camille-miret-psychiatrie-enfant,0,46I01,CMP enfants de Figeac (Institut Camille Miret),"14, Boulevard Pasteur – 46100 Figeac",05 65 14 10 30,Page sans code : secteur infanto-juvénile unique du département.
+institut-camille-miret-psychiatrie-enfant,0,46I01,CMP enfants de Cahors (Institut Camille Miret),"173, rue Montaudié – 46000 CAHORS",05 65 20 82 60,"Page sans code : secteur infanto-juvénile unique du département. FINESS donne le standard, 05 65 10 20 30."
+icm-cmp-adultes-cahors,0,46G01,CMP adultes de Cahors,173 rue Montaudié – 46000 Cahors,05 65 20 82 50,"Code non écrit : commune en 46G01 (ANAP), CMP adultes du CH J-P Falret."
+icm-cmp-adultes-gourdon,0,46G01,CMP adultes de Gourdon,11 Rue Barairon – 46300 Gourdon,05 65 41 00 07,"Code non écrit : commune en 46G01 (ANAP), CMP adultes du CH J-P Falret."
+icm-cmp-adultes-prayssac,0,46G01,CMP adultes de Prayssac,2 bis rue Toulouse Lautrec – 46220 Prayssac,05 65 36 45 87,"Code non écrit : commune en 46G01 (ANAP), CMP adultes du CH J-P Falret."

@@ -1,0 +1,16 @@
+source,page,code,name,address,phones,note
+chlaval-psychiatrie-adulte,0,53G02,CMP Laval Ouest,"80 rue du Bois de l'Huisserie, Laval",02 43 53 66 88,"La page ne cite pas le code : secteur Ouest de Laval = 53G02 (Saint-Berthevin, Loiron-Ruillé)."
+chlaval-psychiatrie-adulte,0,53G03,CMP Laval Est,"23 place des Pommeraies, Laval",02 43 53 40 92,"La page ne cite pas le code : secteur Est de Laval = 53G03 (Évron, Bonchamp-lès-Laval)."
+chlaval-psychiatrie-adulte,0,53G03,CMP d'Evron,"8 rue Léon Courcelles, Evron",02 43 01 24 01,
+ch-mayenne-livret-sante-mentale,4,53G01,CMP adultes de Mayenne,"146, rue Charles de Gaulle",02 43 30 48 98,"À Mayenne (53100) ; FINESS garde l'ancienne adresse, 1 rue Roullois."
+ch-mayenne-livret-sante-mentale,4,53G01,CMP adultes d'Ernée,"20, avenue de Paris",02 43 05 83 85,"À Ernée (53500) ; FINESS garde l'ancienne adresse, 3 rue Alain Colas."
+ch-mayenne-livret-sante-mentale,4,53G01,CMP adultes de Villaines-la-Juhel,"27, rue du Dr Antoine",02 43 03 75 44,"À Villaines-la-Juhel (53700) ; FINESS garde l'ancienne adresse, 21 rue St Georges."
+ch-haut-anjou-psychiatrie,0,53G04,CMP adultes de Château-Gontier,"1, quai du Docteur Georges Lefèvre 53200 CHÂTEAU-GONTIER SUR MAYENNE",02 43 70 73 10,"Hôpital Saint-Julien. 53G04 d'après la commune (carte ANAP)."
+ptsm53-cmp-infanto-juvenile-mayenne,0,53I01,CMP infanto-juvénile de Mayenne,"165 Bd Paul Lintier, 53100 Mayenne",02 43 00 17 31,CH du Nord-Mayenne. 53I01 d'après la commune (carte ANAP).
+ptsm53-cmp-infanto-juvenile-ernee,0,53I01,CMP infanto-juvénile d'Ernée,"18 Bd du Collège, 53500 Ernée",02 43 66 39 80,"CH de Laval. 53I01 d'après la commune (carte ANAP) ; FINESS donne encore le 5 place de l'Hôtel de Ville, 02 43 05 78 42."
+ptsm53-cmp-infanto-juvenile-evron,0,53I02,CMP infanto-juvénile d'Évron,"9 Bd du Maréchal Leclerc, 53600 Évron",02 43 66 67 00,"CH de Laval. 53I02 d'après la commune (carte ANAP) ; FINESS donne encore le 15 rue Montaigu, 02 43 01 32 47."
+ptsm53-cmp-chateau-gontier-sur-mayenne,0,53I02,CMP infanto-juvénile de Château-Gontier,2 rue Martyrs Bazouges 53200 Château Gontier,02 43 70 73 56,CH du Haut-Anjou. 53I02 d'après la commune (carte ANAP).
+ptsm53-cmp-adultes-cosse-le-vivien,0,53G04,CMP adultes de Cossé-le-Vivien,"130 Rue Jacques Prévert, 53230 Cossé-le-Vivien",02 43 70 73 10,CH du Haut-Anjou ; numéro commun des CMP du secteur. 53G04 d'après la commune (carte ANAP).
+ptsm53-cmp-adulte-renaze,0,53G04,CMP adultes de Renazé,"26 Rue Daudier, 53800 Renazé",02 43 70 73 10,CH du Haut-Anjou ; numéro commun des CMP du secteur. 53G04 d'après la commune (carte ANAP).
+ch-haut-anjou-flyer-cmp,1,53G04,CMP adultes de Craon,Pôle de Santé de Craon,02 43 70 73 10,Sur rendez-vous ; secteur adulte unique du CH du Haut Anjou.
+ch-haut-anjou-flyer-cmp,1,53G04,CMP adultes de Grez-en-Bouère,Grez-en-Bouère,02 43 70 73 10,Sur rendez-vous ; secteur adulte unique du CH du Haut Anjou.

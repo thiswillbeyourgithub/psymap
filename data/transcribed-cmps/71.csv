@@ -1,0 +1,20 @@
+source,page,code,name,address,phones,note
+ch-macon-psychiatrie,0,71G06,CMP Mâcon Adultes,"Tour Kennedy, 3ème étage, 211 rue Kennedy, 71000 Mâcon",03 85 27 53 49 / 03 85 27 70 85,"CMP commun aux secteurs 71G06 et 71G07 (fiche de poste du CH de Mâcon, août 2022)."
+ch-macon-psychiatrie,0,71G07,CMP Mâcon Adultes,"Tour Kennedy, 3ème étage, 211 rue Kennedy, 71000 Mâcon",03 85 27 53 49 / 03 85 27 70 85,"CMP commun aux secteurs 71G06 et 71G07 (fiche de poste du CH de Mâcon, août 2022)."
+ch-macon-psychiatrie,0,71G08,CMP de Paray-le-Monial,"16 rue du Pré des Angles, 71600 Paray-le-Monial",03 85 27 53 85,
+epsm71-cmp-autun,1,71G05,CMP Adultes d'Autun,"16 Rue Bernard Renault, 71400 Autun",03-85-52-43-79,Entrée par la rue des Cités.
+epsm71-cmp-louhans,1,71G04,CMP de Louhans,"20 rue des bordes, 71500 Louhans",03-85-75-43-00,
+epsm71-cmp-louhans,1,71G01,CMP de Louhans,"20 rue des bordes, 71500 Louhans",03-85-75-43-00,"Pour les communes bressanes du secteur (Pierre-de-Bresse, Saint-Germain-du-Bois, Mervans...)."
+grand-chalon-guide-sante-mentale,50,71G01,CMP du Chalonnais,"37 bis, rempart Saint-Vincent, 71100 Chalon-sur-Saône",03 85 48 35 23,CMP commun aux secteurs 71G01 et 71G02.
+grand-chalon-guide-sante-mentale,50,71G02,CMP du Chalonnais,"37 bis, rempart Saint-Vincent, 71100 Chalon-sur-Saône",03 85 48 35 23,CMP commun aux secteurs 71G01 et 71G02.
+grand-chalon-guide-sante-mentale,60,71G02,Antenne de Saint-Gengoux-le-National du CMP de Chalon,"Pôle Santé, 6, route de Joncy, 71460 Saint-Gengoux-le-National",03 85 48 35 23,Ouverte le mardi.
+epsm71-annuaire,0,71G03,CATTP « L'Etoile »,"2 Bis av Saint Exupéry 71300 MONTCEAU",03 85 58 84 52,Unité adultes de l'EPSM 71 à Montceau ; l'annuaire ne donne pas l'adresse du CMP ni le secteur.
+epsm71-annuaire,0,71G03,Hôpital de Jour « Horizon »,"4 av St Exupéry 71300 MONTCEAU",03 85 58 12 32,Unité adultes de l'EPSM 71 à Montceau ; l'annuaire ne cite pas le secteur.
+epsm71-annuaire,0,71I01,CMP « L'Aquarelle »,"20 rue des Bordes (Entrée Place de la Charité) 71500 LOUHANS",03 85 75 07 15,"Unité enfants de l'EPSM 71 ; l'annuaire ne donne pas le secteur, Louhans est en 71I01 selon l'ANAP."
+epsm71-annuaire,0,71I01,Hôpital de Jour « L'Eau-Vive »,"55 rue Auguste Champion 71331 SEVREY",03 85 92 82 07,"Unité enfants de l'EPSM 71 ; l'annuaire ne donne pas le secteur, Sevrey est en 71I01 selon l'ANAP."
+epsm71-annuaire,0,71I01,Atelier thérapeutique « Club Ado »,"4 rue du Capitaine DRILLIEN 71100 CHALON SUR SAONE",03 85 43 56 46,"Unité enfants de l'EPSM 71 ; l'annuaire ne donne pas le secteur, Chalon-sur-Saône est en 71I01 selon l'ANAP."
+epsm71-annuaire,0,71I02,Hôpital de Jour « Les Étançons »,"4 av St Exupéry 71300 MONTCEAU",03 85 58 38 71,"Unité enfants de l'EPSM 71 ; l'annuaire ne donne pas le secteur, Montceau-les-Mines est en 71I02 selon l'ANAP."
+epsm71-annuaire,0,71I03,Centre de psychiatrie infanto-juvénile du Mâconnais,"1271 boulevard Victor Schoelcher 71000 MÂCON",03 85 92 84 00,"Hôpital de jour enfants de l'EPSM 71 (ex-Hurigny) ; l'annuaire ne donne pas le secteur, Mâcon est en 71I03 selon l'ANAP (établissement désigné : CH de Mâcon)."
+sante-fr-montceau-cmp-adulte,0,71G03,CMP adulte de Montceau-les-Mines,"4 Avenue Saint-exupéry, 71300 Montceau-les-Mines",03 85 58 72 32,"La fiche ne donne pas le secteur, Montceau-les-Mines est en 71G03 selon l'ANAP."
+sante-fr-montceau-cmp-enfant,0,71I02,CMP enfant de Montceau-les-Mines,"4 Avenue Saint-exupéry, 71300 Montceau-les-Mines",03 85 58 72 32,"La fiche ne donne pas le secteur, Montceau-les-Mines est en 71I02 selon l'ANAP ; même numéro que le CMP adulte."
+sante-fr-cmp-enfants-macon,0,71I03,Cmp enfants et adolescents macon,"86 Rue Rambuteau, 71000 Mâcon",03 85 27 53 45,Mâcon n'est couverte que par 71I03. 2 à 16 ans.
