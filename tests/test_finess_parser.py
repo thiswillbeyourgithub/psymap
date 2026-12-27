@@ -6,6 +6,7 @@ Written with Claude Code.
 """
 
 import doctest
+from dataclasses import replace
 
 import finess_parser
 import sector_assembly
@@ -132,6 +133,18 @@ def test_built_keep_finess(france: dict) -> None:
     assert not any(t["a"] == "5, rue Nouvelle, 42340 Veauche" and t["n"].startswith("CMP") for t in kept["42G04"]["st"])
     assert [t["a"] for t in kept["12G05"]["st"]].count("69 Boulevard de Verdun, 12400 Saint-Affrique") == 1
     assert not any("69, boulevard de Verdun" in t["a"] for t in kept["12G05"]["st"])
+
+
+def test_newer_cmp_cattp_keeps_the_guide_cattp_with_its_own_phone() -> None:
+    """A newer CMP-CATTP fiche ("first") does not drop the guide's CATTP at
+    its address when they share no phone: the GHU lists the CATTG Saint
+    Jacques of 75G03 (01 45 65 62 79) apart from its CMP-CATTP. With the
+    phone of the fiche, it is the fiche's copy."""
+    fiche = Cmp(code="75G03", name="CMP CATTP adultes Saint-Jacques", address="24 Rue des Fossés Saint-Jacques, 75005 Paris",
+                phones=["01 44 41 41 20"], page=0)  # fmt: skip
+    guide = Cmp(code="75G03", name="CATTP", address="24 A rue des Fossés Saint-Jacques, 75005 Paris", phones=["01 45 65 62 79"], page=0)
+    assert not same_structure(fiche, guide, moved=True)
+    assert same_structure(fiche, replace(guide, phones=["01 44 41 41 20"]), moved=True)
 
 
 def test_doctests_sector_assembly() -> None:

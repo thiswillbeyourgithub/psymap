@@ -2227,6 +2227,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"23, rue de la Rochefoucauld, 75009 Paris",48.87868,2.33445,0.78,housenumber,Rue Catherine de la Rochefoucauld,75009,Paris,,75109
 75,"23, rue du docteur Potain, 75019 Paris",48.87712,2.39782,0.98,housenumber,Rue du Docteur Potain,75019,Paris,,75119
 75,"232, rue de Charenton, 75012 Paris",48.83962,2.38861,0.98,housenumber,Rue de Charenton,75012,Paris,,75112
+75,"24 A rue des Fossés Saint-Jacques, 75005 Paris",48.84488,2.34454,0.91,housenumber,Rue des Fossés Saint-Jacques,75005,Paris,,75105
 75,"24 A, rue des Fossés Saint-Jacques, 75005 Paris",48.84488,2.34454,0.91,housenumber,Rue des Fossés Saint-Jacques,75005,Paris,,75105
 75,"24 Rue des Fossés Saint-Jacques, 75005 Paris",48.84508,2.34473,0.97,housenumber,Rue des Fossés Saint-Jacques,75005,Paris,,75105
 75,"24, rue Max Dormoy, 75018 Paris",48.88618,2.35966,0.89,housenumber,Rue Marx Dormoy,75018,Paris,,75118

@@ -348,6 +348,16 @@
     "file": "ghu-cmp-fosses-saint-jacques-75g03-2025.html",
     "first": true
   },
+  "ghu-cattg-saint-jacques-75g03": {
+    "name": "Page « Centre d'Activités Thérapeutiques et de Temps de Groupe (CATTG) Saint Jacques » (75G03, Paris), annuaire du GHU Paris psychiatrie et neurosciences, avril 2026",
+    "title": "GHU Paris, CATTG Saint Jacques (75G03)",
+    "edition": "avril 2026",
+    "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/centre-dactivites-therapeutiques-et-de-temps-de-groupe-cattg-1",
+    "archive_pending": true,
+    "sha256": "1053d57ffbd6aca6cc8b71d91f38ce2e4fc12bc828c5a6a972020fec081603a9",
+    "file": "ghu-cattg-saint-jacques-75g03-2026.html",
+    "first": true
+  },
   "ghu-cmp-intermede-75g24": {
     "name": "Page « CMP L'intermède » (75G24, Paris), annuaire du GHU Paris psychiatrie et neurosciences, mai 2025",
     "title": "GHU Paris, CMP L'intermède (75G24)",

@@ -269,7 +269,9 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     35 rue Paradis 13001 are two places of Marseille). With `moved`, for a
     newer fiche of a CMP against a guide that lists every kind of unit
     (build_data: sources with "first"), both must be named CMP (or both a
-    CATTP, or both a day hospital), and the
+    CATTP, or both a day hospital; a CMP-CATTP is the CATTP of the other
+    only when they share a phone, if both have one: the CATTG Saint Jacques
+    of 75G03 has its own line beside the CMP-CATTP fiche), and the
     street words (street types aside) must match while the house numbers
     may differ (a CMP that moved along its street), or, in the same
     postcode, they share a phone (a CMP that moved to another street).
@@ -343,6 +345,8 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     if not shared:
         return False
     if moved and shared == {"cmp"} and not all(re.search(r"\bCMP|\bCENTRE MEDICO.?PSYCHOLOGIQUE", norm(x.name)) for x in (a, b)):
+        return False
+    if moved and "cmp" not in shared and kinds(a.name) != kinds(b.name) and a.phones and b.phones and set(a.phones).isdisjoint(b.phones):
         return False
     place = [re.fullmatch(r"(.*)\b(\d{5})\b(.*)", norm(x.address)) for x in (a, b)]
     if not any(place):
