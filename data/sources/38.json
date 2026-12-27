@@ -42,17 +42,6 @@
     "file": "sante-fr-cmp-adultes-pont-de-cheruy-secteur-38g13-2026.html",
     "keep_finess": true
   },
-  "sante-fr-cmp-charvieu-secteur-38i06": {
-    "name": "Fiche « CMP enfants de Charvieu » (38I06), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP enfants de Charvieu (38I06)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/charvieu-chavagneux/cmp-infanto-juvenile-charvieu/cmp-charvieu-secteur-38i06",
-    "archive": "https://web.archive.org/web/20261220113734id_/https://www.sante.fr/centre-medico-psychologique-cmp/charvieu-chavagneux/cmp-infanto-juvenile-charvieu/cmp-charvieu-secteur-38i06",
-    "pinned": "archive",
-    "sha256": "168e052db193cea747aad6ec878b88a8934ecfb679c4cf643c448964ab85176f",
-    "file": "sante-fr-cmp-charvieu-secteur-38i06-2026.html",
-    "keep_finess": true
-  },
   "chai-pontcharra-adultes": {
     "doc": "chai-pontcharra-adultes: transcribed_cmps.py (Isère, web page, keep_finess).",
     "note": "Unit pages of the CH Alpes-Isère site (2026): each lists the communes its CMP serves, so a sector gets the CMP(s) serving most of its communes; Grenoble, split by streets, takes its CMPs from the street list (street_tables.py, \"chai-grenoble-rues\"). The other FINESS units of the sector stay listed (keep_finess).",
@@ -488,7 +477,7 @@
   },
   "esmpi-psychiatrie-adulte": {
     "doc": "esmpi-psychiatrie-adulte: transcribed_cmps.py (Isère, web page, keep_finess).",
-    "note": "Adult and child pages of the ESM Portes de l'Isère (Fondation Georges Boissel), updated October 2026, archived by Save Page Now. Each unit card gives its sector code. Only the Isère rhodanienne sectors (38G14, 38G15, 38I07) are taken, the Nord-Isère ones already have Santé.fr pages. FINESS units kept (keep_finess).",
+    "note": "Adult and child pages of the ESM Portes de l'Isère (Fondation Georges Boissel), updated October 2026, archived by Save Page Now. Each unit card gives its sector code. Taken: the Isère rhodanienne sectors (38G14, 38G15, 38I07), the Villefontaine adult CMP of 38G13 and all the 38I06 child CMPs; the other Nord-Isère adult CMPs keep their matching Santé.fr pages. FINESS units kept (keep_finess).",
     "name": "Page « Psychiatrie adulte », ESM Portes de l'Isère (Fondation Georges Boissel), octobre 2026",
     "title": "ESM Portes de l'Isère, psychiatrie adulte",
     "edition": "octobre 2026",

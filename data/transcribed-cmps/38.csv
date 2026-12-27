@@ -3,7 +3,13 @@ sante-fr-vienne-cattp-38g14,0,38G14,CATTP adultes de Vienne,"Rue des Frères Lum
 sante-fr-cmp-adulte-la-tour-du-pin-pont-de-beauvoisin-passins-secteur-38g11,0,38G11,CMP adultes de La Tour-du-Pin,"35 Boulevard Gambetta, 38110 La Tour-du-Pin",04 74 83 73 80,
 sante-fr-cmp-de-bourgoin-secteur-38g12,0,38G12,CMP adultes de Bourgoin-Jallieu,"10 Avenue du Grand Tissage, 38300 Bourgoin-Jallieu",04 74 93 65 22,
 sante-fr-cmp-adultes-pont-de-cheruy-secteur-38g13,0,38G13,CMP adultes de Pont-de-Chéruy,"19 Rue Centrale, 38230 Pont-de-Chéruy",04 74 83 69 90,
-sante-fr-cmp-charvieu-secteur-38i06,0,38I06,CMP enfants de Charvieu,"10 Rue des Allobroges, 38230 Charvieu-Chavagneux",04 78 32 14 74,
+esmpi-psychiatrie-adulte,0,38G13,CMP adultes de Villefontaine,"78 avenue de la République, 38090 Villefontaine",04 74 83 74 00,Code de secteur donné par la page.
+esmpi-enfants-adolescents,0,38I06,CMP enfants et adolescents de Bourgoin-Jallieu,"2 rue Théophile Diéderichs, 38300 Bourgoin-Jallieu",04 74 93 21 44,Code de secteur donné par la page.
+esmpi-enfants-adolescents,0,38I06,CMP enfants et adolescents de Charvieu-Chavagneux,"6 rue des Allobroges, 38230 Charvieu-Chavagneux",04 78 32 14 74,"Code de secteur donné par la page. La fiche Santé.fr de décembre 2026 donnait le 10 rue des Allobroges, avec le même téléphone."
+esmpi-enfants-adolescents,0,38I06,CMP enfants et adolescents de Crémieu,"3 rue du Marché Vieux, 38460 Crémieu",04 74 90 94 11,Code de secteur donné par la page.
+esmpi-enfants-adolescents,0,38I06,CMP enfants et adolescents de Pont-de-Beauvoisin,"3 avenue Charles-Gabriel Pravaz, 38480 Pont-de-Beauvoisin",04 76 37 33 33,Code de secteur donné par la page.
+esmpi-enfants-adolescents,0,38I06,CMP enfants et adolescents de La Tour-du-Pin,"9 rue Claude Contamin, 38110 La Tour-du-Pin",04 74 83 24 75,Code de secteur donné par la page.
+esmpi-enfants-adolescents,0,38I06,CMP enfants et adolescents de Villefontaine,"8 impasse Ambroise Croizat, 38090 Villefontaine",04 74 96 43 94,Code de secteur donné par la page.
 chai-pontcharra-adultes,0,38G01,CMP / CATTG adultes Pontcharra,"440 avenue de la Gare, 38530 Pontcharra",04 56 58 89 00,
 chai-pontcharra-adultes,0,38G02,CMP / CATTG adultes Pontcharra,"440 avenue de la Gare, 38530 Pontcharra",04 56 58 89 00,
 chai-dolto-saint-martin-d-heres,0,38G02,CMP adultes Dolto Saint-Martin-d’Hères,"19 rue Jacques Anquetil, 38400 Saint-Martin-d'Hères",04 56 58 84 70,
