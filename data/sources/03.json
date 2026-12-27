@@ -191,5 +191,104 @@
     "archive_pending": true,
     "sha256": "1d73c7d25d0c262071c2726d4751d56f55a116731023e78eee7f25309d2bc5f5",
     "file": "sante-fr-cmp-ado-cusset-2026.html"
+  },
+  "sante-fr-cmp-adultes-gannat": {
+    "note": "Santé.fr (ROR) page of the adult CMP of Gannat, without sector code (03G03 in FINESS). Gives the phone the FINESS unit lacks.",
+    "name": "Fiche « Cmp adultes gannat » (Gannat), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Cmp adultes gannat (Gannat)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/gannat/cmp-adultes-gannat-0",
+    "archive_pending": true,
+    "sha256": "5c981b7ecc023420be6eb4257bb183b46c0735e74eb4cdeb227026783df59e0b",
+    "file": "sante-fr-cmp-adultes-gannat-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-lapalisse": {
+    "note": "Santé.fr (ROR) page of the adult CMP of Lapalisse, without sector code (03G04 in FINESS). Gives the phone the FINESS unit lacks.",
+    "name": "Fiche « Cmp adultes lapalisse » (Lapalisse), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Cmp adultes lapalisse (Lapalisse)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lapalisse/cmp-adultes-lapalisse-0",
+    "archive_pending": true,
+    "sha256": "5928f7b05f35a51bb14bbb24fe14947227e45ad76de9f58574d81de5de667ec3",
+    "file": "sante-fr-cmp-adultes-lapalisse-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-le-mayet-de-montagne": {
+    "note": "Santé.fr (ROR) page of the adult CMP of Le Mayet-de-Montagne, without sector code (03G04 in FINESS). Gives the phone the FINESS unit lacks.",
+    "name": "Fiche « Cmp adultes le mayet de montagne » (Le Mayet-de-Montagne), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Cmp adultes le mayet de montagne (Le Mayet-de-Montagne)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/le-mayet-de-montagne/cmp-adultes-le-mayet-de-montagne-0",
+    "archive_pending": true,
+    "sha256": "4df527615fc985cf6141e8467a57fa71fa7b470ad7bca4a8f1c6aa677635bd2e",
+    "file": "sante-fr-cmp-adultes-le-mayet-de-montagne-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-varennes-sur-allier": {
+    "note": "Santé.fr (ROR) page of the adult CMP of Varennes-sur-Allier, without sector code (03G04 in FINESS). Gives the phone the FINESS unit lacks.",
+    "name": "Fiche « Cmp adultes varennes sur allier » (Varennes-sur-Allier), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Cmp adultes varennes sur allier (Varennes-sur-Allier)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/varennes-sur-allier/cmp-adultes-varennes-sur-allier-0",
+    "archive_pending": true,
+    "sha256": "8aeef635b8577659a3fb6557dd5cf5a965a81bee1e03834b945ae09850c2a6fa",
+    "file": "sante-fr-cmp-adultes-varennes-sur-allier-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-commentry": {
+    "note": "Santé.fr (ROR) page of the adult CMP of Commentry, without sector code (03G06 in FINESS). Its only phone is the switchboard of the CH de Montluçon.",
+    "name": "Fiche « Cmp adultes - commentry » (Commentry), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Cmp adultes - commentry (Commentry)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/commentry/cmp-adultes-commentry-0",
+    "archive_pending": true,
+    "sha256": "cec492d954b80d3c3ba7b7d9e5441aa612a558c1996670968a0865a9c3a28bb8",
+    "file": "sante-fr-cmp-adultes-commentry-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-gannat": {
+    "note": "Santé.fr (ROR) page of the child CMP of Gannat, without sector code (03I02 in FINESS). Gives the phone the FINESS unit lacks.",
+    "name": "Fiche « Cmp infanto gannat » (Gannat), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Cmp infanto gannat (Gannat)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/gannat/cmp-infanto-gannat",
+    "archive_pending": true,
+    "sha256": "26c691dec04a1e4d93c191df40b8f54a1ba806e37da1c9dcfd45c78624dc8869",
+    "file": "sante-fr-cmp-enfants-gannat-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-lapalisse": {
+    "note": "Santé.fr (ROR) page of the child CMP of Lapalisse, without sector code (03I02 in FINESS). Its only phone is the switchboard of the CH de Vichy.",
+    "name": "Fiche « Cmp infanto lapalisse » (Lapalisse), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Cmp infanto lapalisse (Lapalisse)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lapalisse/cmp-enfants-lapalisse-0",
+    "archive_pending": true,
+    "sha256": "cc52258d5c21ec7a71b9002ee55e09e5685635b470db0b2eb515442fe010d365",
+    "file": "sante-fr-cmp-enfants-lapalisse-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-maison-des-adolescents-montlucon": {
+    "note": "Santé.fr (ROR) page of the Maison des adolescents of Montluçon, without sector code (03I03 in FINESS). Gives the phone the FINESS unit lacks (the second one is the CH switchboard).",
+    "name": "Fiche « Cmp - maison des adolescents » (Montluçon), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Cmp - maison des adolescents (Montluçon)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/montlucon/maison-des-adolescents-montlucon/cmp-maison-des-adolescents",
+    "archive_pending": true,
+    "sha256": "55a49ee38167339368c83d8ac62bdbab0ed1c0d329478daa07513ede130fe780",
+    "file": "sante-fr-maison-des-adolescents-montlucon-2026.html",
+    "keep_finess": true
+  },
+  "ch-montlucon-livret-accueil": {
+    "note": "Allier, sectors 03G05 and 03I03: the CH welcome booklet, whose site table gives the phones of the CMP-VAD-CATTP of the adult sectors (34 rue des Forges, 10 rue Lakanal) and of the child psychiatry site (6 rue Jean Billaud), for the FINESS CATTP units without phone. Its 2022 Wayback capture is cut at 1 MB.",
+    "name": "Livret d’accueil 2021, Centre Hospitalier Montluçon - Néris les Bains",
+    "title": "CH de Montluçon, livret d’accueil",
+    "edition": "2021",
+    "url": "https://www.ch-montlucon.fr/wp-content/uploads/livret%20d'accueil%202021LJP%20avec%20couverture.pdf",
+    "archive_pending": true,
+    "sha256": "497e2afcc2ff1fa75a4b8711f4e6e5f21cc9fe7eba89314c8571424659b86e5b",
+    "file": "ch-montlucon-livret-accueil-2021.pdf",
+    "keep_finess": true
   }
 }

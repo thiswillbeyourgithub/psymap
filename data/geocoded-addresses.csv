@@ -50,41 +50,39 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 02,"76, Grande Rue, 02400 Château-Thierry",49.04591,3.39983,0.97,housenumber,Grande Rue,02400,Château-Thierry,,02168
 02,"8, rue de Lyon, 02100 Saint-Quentin",49.84654,3.28960,0.97,housenumber,Rue de Lyon,02100,Saint-Quentin,,02691
 02,"CHG. 93, rue des anciens combattants AFN TOM, 02300 Chauny",49.62473,3.23210,0.78,street,Rue Anciens Combattants Afn Tom,02300,Chauny,,02173
-03,"1, rue du Stade, 03800 Gannat",46.10339,3.19678,0.96,housenumber,Rue du Stade,03800,Gannat,,03118
+03,"1 Rue du Stade, 03800 Gannat",46.10339,3.19678,0.96,housenumber,Rue du Stade,03800,Gannat,,03118
 03,"10 Rue Lakanal, 03100 Montluçon",46.33983,2.59707,0.97,housenumber,Rue Lakanal,03100,Montluçon,,03185
-03,"10, rue Lakanal, 03100 Montluçon",46.33983,2.59707,0.97,housenumber,Rue Lakanal,03100,Montluçon,,03185
 03,"107 Rue Jean de Lingendes, 03290 Dompierre-sur-Besbre",46.51855,3.67790,0.96,housenumber,Rue Jean de Lingendes,03290,Dompierre-sur-Besbre,,03102
+03,"18 Avenue du 8 Mai 1945, 03100 Montluçon",46.34262,2.60824,0.97,housenumber,Avenue du 8 Mai 1945,03100,Montluçon,,03185
 03,"18 rue des Tanneries, 03000 Moulins",46.56526,3.33576,0.97,housenumber,Rue des Tanneries,03000,Moulins,,03190
-03,"18, avenue du Huit Mai 1945, 03100 Montluçon",46.34262,2.60824,0.82,housenumber,Avenue du 8 Mai 1945,03100,Montluçon,,03185
 03,"2, avenue de l'Europe, 03200 Vichy",46.14194,3.41119,0.64,street,Pont de l'Europe,03200,Vichy,,03310
 03,"24 rue Bintot, Vichy",46.12841,3.42252,0.97,housenumber,Rue Bintot,03200,Vichy,,03310
 03,"29, rue Pierre et Marie Curie, 03500 Saint-Pourçain-sur-Sioule",46.30997,3.30171,0.96,housenumber,Rue Pierre et Marie Curie,03500,Saint-Pourçain-sur-Sioule,,03254
 03,"3 Rue Jean Billaud, 03100 Montluçon",46.34219,2.58826,0.97,housenumber,Rue Jean Billaud,03100,Montluçon,,03185
-03,"3, rue de la Gendarmerie, 03150 Varennes-sur-Allier",46.31545,3.39760,0.91,street,Rue de la Gendarmerie,03150,Varennes-sur-Allier,,03298
 03,"32 Cours Tracy, 03300 Cusset",46.13471,3.45549,0.96,housenumber,Cours Tracy,03300,Cusset,,03095
 03,"32 rue Champ Feuillet, 03500 Saint-Pourçain-sur-Sioule",46.30441,3.28216,0.91,housenumber,Rue du Champ Feuillet,03500,Saint-Pourçain-sur-Sioule,,03254
 03,"32, cours Tracy, 03300 Cusset",46.13471,3.45549,0.96,housenumber,Cours Tracy,03300,Cusset,,03095
 03,"34 Rue des Forges, 03100 Montluçon",46.33709,2.60828,0.97,housenumber,Rue des Forges,03100,Montluçon,,03185
-03,"34, rue des Forges, 03100 Montluçon",46.33709,2.60828,0.97,housenumber,Rue des Forges,03100,Montluçon,,03185
 03,"48 Rue des Tanneries, 03000 Moulins",46.56617,3.33762,0.97,housenumber,Rue des Tanneries,03000,Moulins,,03190
 03,"5 Place Martenot, 03600 Commentry",46.28738,2.74430,0.95,housenumber,Place Martenot,03600,Commentry,,03082
-03,"5, place Martenot, 03600 Commentry",46.28738,2.74430,0.95,housenumber,Place Martenot,03600,Commentry,,03082
 03,"6 Rue du Pavé, 03360 Ainay-le-Château",46.70910,2.69085,0.95,housenumber,Rue du Pavé,03360,Ainay-le-Château,,03003
 03,"6 bis, rue du Pave, 03, 03360 Ainay-le-Château",46.70882,2.69097,0.82,housenumber,Rue du Pavé,03360,Ainay-le-Château,,03003
-03,"6, rue Jean Billaud, 03100 Montluçon",46.34217,2.58837,0.97,housenumber,Rue Jean Billaud,03100,Montluçon,,03185
+03,"6, Rue Jean Billaud, 03100 Montluçon",46.34217,2.58837,0.97,housenumber,Rue Jean Billaud,03100,Montluçon,,03185
 03,"7, parc le Plessis, 03130 Le Donjon",46.35359,3.79517,0.89,street,Parc le Plessis,03130,Le Donjon,,03103
 03,"8 Impasse du Chateau d’Eau, 03200 Vichy",46.12139,3.42508,0.96,housenumber,Impasse du Chateau d'Eau,03200,Vichy,,03310
 03,"8, rue du Chateau, 03200 Vichy",46.12577,3.43364,0.77,housenumber,Rue de Chateaudun,03200,Vichy,,03310
+03,"Boulevard de l’Hotel de Ville, 03120 Lapalisse",46.25005,3.63877,0.95,street,Boulevard de l’Hotel de Ville,03120,Lapalisse,,03138
 03,"Espace Georges Canguilhem, Impasse Victoria, Vichy",46.12792,3.42212,0.46,street,Impasse Victoria,03200,Vichy,,03310
 03,"Maison Médicale, 4bis avenue du Stade, Lurcy-Lévis",46.73451,2.94389,0.80,street,Avenue du Stade,03320,Lurcy-Lévis,,03155
 03,"Maison de Santé Pluridisciplinaire, 91 Boulevard Jean Bignon, 03160 Bourbon-L'Archambault",46.58286,3.04923,0.90,street,Boulevard Jean Bignon,03160,Bourbon-l'Archambault,,03036
 03,"Route de Vichy, 03290 Dompierre-sur-Besbre",46.51332,3.67567,0.96,street,Route de Vichy,03290,Dompierre-sur-Besbre,,03102
+03,"Rue Roger Dégoulange, 03250 Le Mayet-de-Montagne",46.07129,3.66434,0.95,street,Rue Roger Dégoulange,03250,Le Mayet-de-Montagne,,03165
+03,"Rue de la Gendarmerie, 03150 Varennes-sur-Allier",46.31545,3.39760,0.95,street,Rue de la Gendarmerie,03150,Varennes-sur-Allier,,03298
 03,"cht du Petit Bois, 03430 Cosne-d'Allier",46.47473,2.83920,0.65,street,Résidence de Petit Bois,03430,Cosne-d'Allier,,03084
 03,"route de Gennetines, Bp 23, 03401 Yzeure",46.57544,3.34729,0.86,street,Route de Gennetines,03400,Yzeure,,03321
 03,"rue Bintot, 03200 Vichy",46.12853,3.42175,0.97,street,Rue Bintot,03200,Vichy,,03310
 03,"rue Denis Papin, 03000 Moulins",46.56512,3.34140,0.96,street,Rue Denis Papin,03000,Moulins,,03190
 03,"rue Roger Degoulange, 03250 Le Mayet-de-Montagne",46.07129,3.66434,0.95,street,Rue Roger Dégoulange,03250,Le Mayet-de-Montagne,,03165
-03,"rue de l'Hotel de Ville, 03120 Lapalisse",46.25005,3.63877,0.72,street,Boulevard de l’Hotel de Ville,03120,Lapalisse,,03138
 04,"118, rue des Plantiers, MANOSQUE 04100",43.82298,5.78418,0.91,housenumber,Rue des Plantiers,04100,Manosque,,04112
 04,"15, rue Alphonse Richard, DIGNE-LES-BAINS, 04000",44.09479,6.23390,0.90,street,Rue Alphonse Richard,04000,Digne-les-Bains,,04070
 04,"28, Cours Pechiney, SAINT-AUBAN, 04600",44.07176,5.99400,0.68,housenumber,Cours Péchiney,04600,Château-Arnoux-Saint-Auban,,04049

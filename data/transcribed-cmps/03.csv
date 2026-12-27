@@ -16,3 +16,14 @@ sante-fr-cmp-montlucon-03i03,0,03I03,CMP enfants et adolescents de Montluçon,"3
 sante-fr-cmp-enfants-vichy-03i02,0,03I02,CMP enfants Vichy,"8 Impasse du Chateau d’Eau, 03200 Vichy",04 70 97 13 73,
 sante-fr-cmp-ado-cusset,0,03I02,CMP adolescents de Cusset,"32 Cours Tracy, 03300 Cusset",04 70 97 15 90,Cusset est en 03I02 (SECTOR_SWAPS). Donne le téléphone de l'unité FINESS « CMP Adolescents Cusset ».
 sante-fr-cmp-commentry-03i03,0,03I03,CMP enfants et adolescents de Commentry,"5 Place Martenot, 03600 Commentry",04 70 02 17 60 / 04 70 02 30 30,Code 03I03 dans l'URL et le titre ; l'ANAP met Commentry en 03I02.
+sante-fr-cmp-adultes-gannat,0,03G03,CMP adultes de Gannat,"1 Rue du Stade, 03800 Gannat",04 70 90 81 84,
+sante-fr-cmp-adultes-lapalisse,0,03G04,CMP adultes de Lapalisse,"Boulevard de l’Hotel de Ville, 03120 Lapalisse",04 70 99 03 20,
+sante-fr-cmp-adultes-le-mayet-de-montagne,0,03G04,CMP adultes du Mayet-de-Montagne,"Rue Roger Dégoulange, 03250 Le Mayet-de-Montagne",04 70 59 71 42,
+sante-fr-cmp-adultes-varennes-sur-allier,0,03G04,CMP adultes de Varennes-sur-Allier,"Rue de la Gendarmerie, 03150 Varennes-sur-Allier",04 70 37 88 39,
+sante-fr-cmp-adultes-commentry,0,03G06,CMP adultes de Commentry,"5 Place Martenot, 03600 Commentry",04 70 02 30 30,Standard du CH de Montluçon : la fiche ne donne pas de numéro direct.
+sante-fr-cmp-enfants-gannat,0,03I02,CMP enfants de Gannat,"1 Rue du Stade, 03800 Gannat",04 70 35 77 77,
+sante-fr-cmp-enfants-lapalisse,0,03I02,CMP enfants de Lapalisse,"Boulevard de l’Hotel de Ville, 03120 Lapalisse",04 70 97 33 33,Standard du CH de Vichy : la fiche ne donne pas de numéro direct.
+sante-fr-maison-des-adolescents-montlucon,0,03I03,Maison des adolescents de Montluçon,"18 Avenue du 8 Mai 1945, 03100 Montluçon",04 70 02 41 93,
+ch-montlucon-livret-accueil,4,03G05,CATTP adultes du secteur Est (site des Forges),"34 Rue des Forges, 03100 Montluçon",04 70 02 17 90,
+ch-montlucon-livret-accueil,4,03G05,CATTP adultes du secteur Ouest (site Lakanal),"10 Rue Lakanal, 03100 Montluçon",04 70 02 81 10,"FINESS met ce CATTP du secteur Ouest en 03G05."
+ch-montlucon-livret-accueil,4,03I03,CATTP enfants et adolescents (site Jean Billaud),"6, Rue Jean Billaud, 03100 Montluçon",04 70 02 17 60,"CMPEA, hôpital de jour, AFT, CATTP et UDSTED du site."
