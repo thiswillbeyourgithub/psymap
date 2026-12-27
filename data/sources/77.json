@@ -10,5 +10,45 @@
     "pinned": "archive",
     "sha256": "8e9a630925f5111d492a198f1d25f44977970a628c14a39e0a40523434237464",
     "file": "cd77-guide-handicap-psychique-2021.pdf"
+  },
+  "ghef-pedopsychiatrie-2026-10": {
+    "note": "GHEF leaflet « Structures extra-hospitalières de pédopsychiatrie » (DIRCOM, October 2026), one table row per structure with its address and phone: newer than the 2025 Psycom guide 77, it moves CMP Noisiel to 4 allée Jean-Paul Sartre, CMP Pontault and CMP Roissy to 6 rue Antoine Lavoisier (Roissy-en-Brie), CATTG Le Fil de soi to the Pavillon Maxime Vernois (Lagny), CMP Fontenay-Trésigny to 20 square du 8 Mai 1945 and CATTG La Farandole to 28 avenue Victor Hugo (Coulommiers), merges CMP and CATTG Provins under one phone, and gives CMP Dammartin-en-Goële its own address where the guide swapped the Dammartin, Crèche and Pierre Collinet rows of 77I05. The phone column sits between the street and the postcode of each row (tests/test_transcribed_cmps.py).",
+    "name": "« Structures extra-hospitalières de pédopsychiatrie », GHEF, octobre 2026",
+    "title": "GHEF, structures extra-hospitalières de pédopsychiatrie",
+    "edition": "octobre 2026",
+    "url": "https://www.ghef.fr/sites/default/files/service/document/2026-10/Structures%20extrahospitalie%CC%80re%20de%20Pe%CC%81dopsychiatrie.pdf",
+    "archive_pending": true,
+    "sha256": "440891834eabccceb19dab0309a6d1a804662b00aee4ac483b242524caf23968",
+    "file": "ghef-pedopsychiatrie-2026-10.pdf",
+    "first": true,
+    "drops": {
+      "77I01": [
+        "CMP PONTAULT-COMBAULT - GHEF",
+        "CMP ROISSY-EN-BRIE - GHEF",
+        "CATTG LE FIL DE SOI - GHEF"
+      ],
+      "77I04": [
+        "CATTG PROVINS - GHEF"
+      ]
+    }
+  },
+  "ghef-psychiatrie-adulte-2026-10": {
+    "note": "GHEF leaflet « Structures extra-hospitalières de psychiatrie adulte » (DIRCOM, October 2026): newer than the 2025 Psycom guide 77, it gives the CMP and HDJ of Pontault-Combault (77G17) at 3 rue de l'Avenir under one phone, CMP Fontenay-Trésigny at place Pierre de Coubertin, 22 avenue du Général Leclerc, and the HAD and Le Sextant of Coulommiers at 4 rue des Moulins. Its CATTG Coulommiers phone (01 64 75 38 74) differs from the GHEF web page (01 64 65 38 74): not used. Listed after the child leaflet so that Le Sextant comes after the 77I04 CMPs.",
+    "name": "« Structures extra-hospitalières de psychiatrie adulte », GHEF, octobre 2026",
+    "title": "GHEF, structures extra-hospitalières de psychiatrie adulte",
+    "edition": "octobre 2026",
+    "url": "https://www.ghef.fr/sites/default/files/service/document/2026-10/Structures%20extrahospitalie%CC%80re%20de%20Psychiatrie%20Adulte_0.pdf",
+    "archive_pending": true,
+    "sha256": "d548e408ce66713bcf5e5c462d68b5da5b4ffba79b9c3367b3fbf7cc701aedb0",
+    "file": "ghef-psychiatrie-adulte-2026-10.pdf",
+    "first": true,
+    "drops": {
+      "77G09": [
+        "HOSPITALISATION À DOMICILE COULOMMIERS - GHEF"
+      ],
+      "77I04": [
+        "LE SEXTANT CENTRE D'ACCUEIL POUR ADOLESCENTS - GHEF"
+      ]
+    }
   }
 }

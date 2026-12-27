@@ -440,6 +440,8 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     (False, True)
     >>> same_structure(j, c("Appartements Thérapeutiques", "5 rue Michelet, 92150 SURESNES"), moved=True)
     False
+    >>> same_structure(c("CMP Meaux Pierre Collinet", "30, avenue de la Marne, La Pierre Collinet, 77100 Meaux"), c("CMP Meaux Beauval", "4, square Pierre et Marie Curie, 77100 Meaux"), moved=True)
+    False
     >>> t = c("Cattp adultes courbevoie", "11 Rue Du Commandant Lamy, 92400 Courbevoie")
     >>> same_structure(t, c("CATTP Adultes", "11 rue du Commandant Lamy, 92400 COURBEVOIE"), moved=True), same_structure(t, c("CMP", "11 rue du Commandant Lamy, 92400 COURBEVOIE"), moved=True)
     (True, False)
@@ -489,7 +491,8 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
         return False
     street, cp, town = zip(*(p.groups() if p else (norm(x.address), "", "") for p, x in zip(place, (a, b))))
     words = [set(re.findall(r"[A-Z]{4,}", x)) for x in street]
-    named = (words[0] & words[1]) - {w for v in STREET_TYPES.values() for w in norm(v).split()}
+    types = {w for v in STREET_TYPES.values() for w in norm(v).split()}
+    named = (words[0] & words[1]) - types
     proper = named - GENERIC_WORDS
     if not all(place):
         num = [set(re.findall(r"\d+", m.group())) if (m := re.search(NUMBERS, x)) else set() for x in street]
@@ -501,7 +504,12 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     if cp[0] != cp[1] and (not (towns[1] + " ").startswith(towns[0] + " ") or not proper):
         return False
     if moved:
-        return bool(named) or (cp[0] == cp[1] and bool(set(a.phones) & set(b.phones)))
+        # The street words of one address all in the other ("rue du Docteur
+        # Nicole Mangin", "rue Nicole Mangin"): a single shared word is no
+        # street ("30 avenue de la Marne, La Pierre Collinet" and "4 square
+        # Pierre et Marie Curie", two CMPs of Meaux).
+        street_kept = bool(named) and any(named == w - types for w in words)
+        return street_kept or (cp[0] == cp[1] and bool(set(a.phones) & set(b.phones)))
     if num[0] and num[1]:
         return bool(num[0] & num[1])
     return bool(words[0] & words[1])

@@ -26,6 +26,9 @@ ROWS = read_transcribed_rows()
 _INTERNATIONAL = re.compile(r"(?<= )33 (?:0 )?([1-9])(?=(?: \d\d){4} )")
 # "0563368909" (bonsauveuralby.fr) likewise reads as "05 63 36 89 09".
 _COMPACT = re.compile(r"(?<= )(0[1-9])(\d\d)(\d\d)(\d\d)(\d\d)(?= )")
+# A phone and its extensions ("01 60 54 30 81 / 31 06"), before normalization
+# (which would make "/ 31 06" look like a street number).
+_PHONE = re.compile(r"\b0[1-9](?:[ .]?\d\d){4}(?: */ *\d\d(?: ?\d\d)*)?")
 PAGES = sorted({(key, c.page) for key, c in ROWS})
 
 
@@ -46,8 +49,14 @@ def test_rows_are_on_their_page(key: str, page: int) -> None:
     # Padded with spaces so a match is always whole words ("1, rue" must
     # not match "11, rue").
     text = _COMPACT.sub(r"\1 \2 \3 \4 \5", _INTERNATIONAL.sub(r"0\1", f" {norm(raw)} "))
+    # A table may print its phone column between the street and the postcode
+    # of a row (the GHEF leaflets of October 2026: "4 allée Jean-Paul SARTRE",
+    # "01 60 05 65 65", "77186 Noisiel"): an address may also be found with
+    # the phones of the page taken out.
+    text_without_phones = f" {norm(_PHONE.sub('', raw))} "
     rows = [c for k, c in ROWS if (k, c.page) == (key, page)]
-    missing = [(c.code, what) for c in rows for what in [c.address, *c.phones] if f" {norm(what)} " not in text]
+    missing = [(c.code, c.address) for c in rows if f" {norm(c.address)} " not in text and f" {norm(c.address)} " not in text_without_phones]
+    missing += [(c.code, phone) for c in rows for phone in c.phones if f" {norm(phone)} " not in text]
     assert not missing
     # Without a phone only when the FINESS unit at its address lends one
     # (test_phoneless_rows_take_the_finess_phone).
