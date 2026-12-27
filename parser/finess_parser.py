@@ -121,6 +121,9 @@ FINESS_SOURCE: dict[str, str] = {
 # (written question n° 2294, JO of 26 November 2024,
 # https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE2294.pdf)
 # and are missing from that directory: "" drops them (84I02).
+# The Fondation Bon Sauveur de la Manche page of the CATTG Charcot (October
+# 2026) puts it at 3 rue d'Alsace in Cherbourg-en-Cotentin: "" drops the
+# "CATTP CHARCOT (50G02)- FBS PICAUVILLE" (50G02), its former 80 rue des Maçons.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -148,6 +151,7 @@ SECTORS: dict[str, str] = {
     "840011621": "",
     "130042823": "",
     "840013213": "",
+    "500017249": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

@@ -153,6 +153,10 @@ def test_sector_given_by_a_document() -> None:
     isle = [{"insee": "84054", "name": "L'Isle-sur-la-Sorgue", "parts": [{"a": "84G05", "c": "84I02"}]}]
     cmpea = {**row("CMPEA ISLE SUR LA SORGUE", dept="84", commune="054", cp="84800 L ISLE SUR LA SORGUE"), "nofinesset": "840013213"}
     assert attach([cmpea], isle, {"84I02"}) == []
+    # The CATTG Charcot moved to 3 rue d'Alsace (Bon Sauveur page, 2026).
+    cherbourg = [{"insee": "50129", "name": "Cherbourg-en-Cotentin", "parts": [{"a": "50G02", "c": "50I01"}]}]
+    macons = {**row("CATTP CHARCOT (50G02)- FBS PICAUVILLE", dept="50", commune="129", cp="50110 CHERBOURG EN COTENTIN"), "nofinesset": "500017249"}
+    assert attach([macons], cherbourg, {"50G02"}) == []
 
 
 def test_split_city() -> None:

@@ -108,5 +108,49 @@
     "sha256": "ce3b98467df233404044802f9351d6f096baeb6860a97224192a5b96afa16339",
     "file": "ch-estran-psmea-2026.pdf",
     "keep_finess": true
+  },
+  "fbs50-cmp-des-caps": {
+    "doc": "fbs50-cmp-des-caps: transcribed_cmps.py (Manche, web page).",
+    "note": "Page of the Fondation Bon Sauveur adult CMP des Caps in Les Pieux, without sector code: sector of its FINESS copy (500017108, 50G02).",
+    "name": "« Centre Médico-Psychologique des Caps », Fondation Bon Sauveur de la Manche, page mise à jour en octobre 2026",
+    "title": "Fondation Bon Sauveur de la Manche, CMP des Caps",
+    "edition": "page mise à jour en octobre 2026",
+    "url": "https://www.fbs50.fr/service/cmp-des-caps/",
+    "archive_pending": true,
+    "sha256": "0d8ec5659187679d8d50df202657a6d1e13f800024fdf1f84186ae3ee63d3511",
+    "file": "fbs50-cmp-des-caps-2026-12.html"
+  },
+  "fbs50-cattg-charcot": {
+    "doc": "fbs50-cattg-charcot: transcribed_cmps.py (Manche, web page).",
+    "note": "Page of the Fondation Bon Sauveur CATTG (formerly CATTP) Charcot in Cherbourg-en-Cotentin, without sector code: sector of its FINESS copy « CATTP Charcot (50g02) » (500017249), which it moves from 80 rue des Maçons to 3 rue d'Alsace.",
+    "name": "« Centre d'activités thérapeutiques et de temps de groupe (CATTG) Charcot », Fondation Bon Sauveur de la Manche, page mise à jour en octobre 2026",
+    "title": "Fondation Bon Sauveur de la Manche, Centre d'activités thérapeutiques et de temps de groupe (CATTG) Charcot",
+    "edition": "page mise à jour en octobre 2026",
+    "url": "https://www.fbs50.fr/service/cattp-charcot/",
+    "archive_pending": true,
+    "sha256": "004ef51f04c9496a2ddaf964c3d6bf109fda271a2dae8d16e6b843f201a94908",
+    "file": "fbs50-cattg-charcot-2026-12.html"
+  },
+  "fbs50-hdj-le-buot": {
+    "doc": "fbs50-hdj-le-buot: transcribed_cmps.py (Manche, web page).",
+    "note": "Page of the Fondation Bon Sauveur day hospital Le Buot in Saint-Lô, without sector code: sector of the commune (ANAP map).",
+    "name": "« Hôpital de jour Le Buot », Fondation Bon Sauveur de la Manche, page mise à jour en octobre 2026",
+    "title": "Fondation Bon Sauveur de la Manche, Hôpital de jour Le Buot",
+    "edition": "page mise à jour en octobre 2026",
+    "url": "https://www.fbs50.fr/service/hopital-de-jour-le-buot/",
+    "archive_pending": true,
+    "sha256": "094c45b95eaac562822f719f83b983d815fdfae3f054140cbc3c3b2809ab99e9",
+    "file": "fbs50-hdj-le-buot-2026-12.html"
+  },
+  "fbs50-cmp-cerisy": {
+    "doc": "fbs50-cmp-cerisy: transcribed_cmps.py (Manche, web page).",
+    "note": "Page of the Fondation Bon Sauveur adult CMP of Cerisy-la-Salle, without sector code: sector of its FINESS copy « CMP Cerisy (50g05) » (500017371).",
+    "name": "« Centre Médico-Psychologique Cerisy-la-Salle », Fondation Bon Sauveur de la Manche, page mise à jour en octobre 2026",
+    "title": "Fondation Bon Sauveur de la Manche, CMP Cerisy-la-Salle",
+    "edition": "page mise à jour en octobre 2026",
+    "url": "https://www.fbs50.fr/service/cmp-cerisy-la-salle/",
+    "archive_pending": true,
+    "sha256": "c81f5d7f3e446b93fcb2b12ac25f9efbaaa0f45d5ef2457681fab762d70aa877",
+    "file": "fbs50-cmp-cerisy-2026-12.html"
   }
 }
