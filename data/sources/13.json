@@ -291,18 +291,6 @@
     "file": "montperrin-lambesc-2024.html",
     "keep_finess": true
   },
-  "montperrin-liourat": {
-    "doc": "montperrin-liourat: transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).",
-    "name": "Page « CMP Le Liourat de Vitrolles », site du CH Montperrin, septembre 2024",
-    "title": "CH Montperrin, CMP Le Liourat de Vitrolles",
-    "edition": "septembre 2024",
-    "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Le-Liourat.aspx",
-    "archive": "https://web.archive.org/web/20240912231853id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Le-Liourat.aspx",
-    "pinned": "archive",
-    "sha256": "0bb3fe0a6f0f7f628276ec8ce231b83e65c709efd31058912c62c188bd634cda",
-    "file": "montperrin-liourat-2024.html",
-    "keep_finess": true
-  },
   "montperrin-boetie": {
     "doc": "montperrin-boetie: transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).",
     "name": "Page « CMP-CATTP La Boétie de Berre-l'Étang », site du CH Montperrin, février 2024",
@@ -635,5 +623,51 @@
     "pinned": "archive",
     "sha256": "a5e06e1decab03227e0b38a5759be55e44cb8a4560576d5e2b83887af0037f58",
     "file": "ch-valvert-livret-accueil-2025.pdf"
+  },
+  "montperrin-liourat-2026": {
+    "doc": "montperrin-liourat-2026: transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).",
+    "name": "Page « CMP Le Liourat de Vitrolles », site du CH Montperrin, consultée en décembre 2026",
+    "title": "CH Montperrin, CMP Le Liourat de Vitrolles",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Le-Liourat.aspx",
+    "archive_pending": true,
+    "sha256": "2e66bb67005cb0e1336065b63213c8f8e51941484ac527255c01575bb9f37100",
+    "file": "montperrin-liourat-2026.html",
+    "keep_finess": true
+  },
+  "montperrin-acanthe-2026": {
+    "doc": "montperrin-acanthe-2026: transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).",
+    "name": "Page « CMP Acanthe », site du CH Montperrin, consultée en décembre 2026",
+    "title": "CH Montperrin, CMP Acanthe de Gardanne",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Acanthe.aspx",
+    "archive_pending": true,
+    "sha256": "38da94437858ace1a3145261504afaa83503c0dcda73d010b63924acf043665b",
+    "file": "montperrin-acanthe-2026.html",
+    "keep_finess": true
+  },
+  "montperrin-cattp-acanthe": {
+    "doc": "montperrin-cattp-acanthe: transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).",
+    "name": "Page « CATTP Acanthe », site du CH Montperrin, avril 2024",
+    "title": "CH Montperrin, CATTP Acanthe de Gardanne",
+    "edition": "avril 2024",
+    "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CATTP-Acanthe.aspx",
+    "archive": "https://web.archive.org/web/20240422145242id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CATTP-Acanthe.aspx",
+    "pinned": "archive",
+    "sha256": "38419ad2a33f447944925c8db511ce91f37e0a8a838d199f54674acf9cf613ce",
+    "file": "montperrin-cattp-acanthe-2024.html",
+    "keep_finess": true
+  },
+  "montperrin-cattp-melodie": {
+    "doc": "montperrin-cattp-melodie: transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).",
+    "name": "Page « CATTP Mélodie », site du CH Montperrin, mai 2025",
+    "title": "CH Montperrin, CATTP Villa Mélodie de Vitrolles",
+    "edition": "mai 2025",
+    "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CATTP-Melodie.aspx",
+    "archive": "https://web.archive.org/web/20250520085602id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CATTP-Melodie.aspx",
+    "pinned": "archive",
+    "sha256": "87de528125a508ac09fe330ad1f67a396f74fb75cace192ad3465c7ad8b9e03d",
+    "file": "montperrin-cattp-melodie-2025.html",
+    "keep_finess": true
   }
 }
