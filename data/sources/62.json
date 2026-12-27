@@ -21,5 +21,26 @@
     "pinned": "archive",
     "sha256": "90f4a7224660da6250509eda7e7a83b2d736f1440944f43a28c4cdd85fd14952",
     "file": "ars-hdf-sectorisation-62-2023.pdf"
+  },
+  "ghtpsy-cmp-saint-omer-62i03-2026": {
+    "doc": "ghtpsy-cmp-saint-omer-62i03-2026, ghtpsy-cmp-dolto-62i04-2025: transcribed_cmps.py (Pas-de-Calais, EPSM Val de Lys - Artois child CMPs that moved since the February 2025 F2RSM annuaire).",
+    "name": "« CMP Saint-Omer 62I03 » (EPSM Val de Lys - Artois), site du GHT de psychiatrie du Nord - Pas-de-Calais, janvier 2026",
+    "title": "GHT de psychiatrie du Nord - Pas-de-Calais, CMP Saint-Omer 62I03",
+    "edition": "janvier 2026",
+    "url": "https://ghtpsy-npdc.fr/structure/epsm-sv/cmp-saint-omer-62i03",
+    "archive": "https://web.archive.org/web/20260122154253id_/https://ghtpsy-npdc.fr/structure/epsm-sv/cmp-saint-omer-62i03",
+    "pinned": "archive",
+    "sha256": "2f93232519a457ebf1cb61b46b5935a5ef6df6a12d44188b0d581a871dc7a04e",
+    "file": "ghtpsy-cmp-saint-omer-62i03-2026.html"
+  },
+  "ghtpsy-cmp-dolto-62i04-2025": {
+    "name": "« CMP Françoise Dolto » (secteur 62I04, EPSM Val de Lys - Artois), site du GHT de psychiatrie du Nord - Pas-de-Calais, août 2025",
+    "title": "GHT de psychiatrie du Nord - Pas-de-Calais, CMP Françoise Dolto",
+    "edition": "août 2025",
+    "url": "https://www.ghtpsy-npdc.fr/structure/epsm-sv/cmp-francoise-dolto",
+    "archive": "https://web.archive.org/web/20260904204738id_/https://www.ghtpsy-npdc.fr/structure/epsm-sv/cmp-francoise-dolto",
+    "pinned": "archive",
+    "sha256": "1422f4446c5bd08893695d071302a91d02f08594a538b35fdd47fa3fe226f2ea",
+    "file": "ghtpsy-cmp-dolto-62i04-2025.html"
   }
 }
