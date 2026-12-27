@@ -6,7 +6,6 @@ the format `build_data.py archive` writes back.
 Written with Claude Code.
 """
 
-import json
 import re
 
 import pytest
