@@ -97,19 +97,9 @@
     "sha256": "9ce430159caac6d87ef99e55ef1f9c8531c322507894c999d184cd518fd6daf6",
     "file": "chsm-clermont-ou-consulter-2026.html"
   },
-  "ahsm-cmp-secteur-63g04": {
-    "doc": "ahsm-cmp-secteur-63g04, ahsm-cmp-secteur-63g07: transcribed_cmps.py (Puy-de-Dôme, 2021 web pages).",
-    "note": "CH Sainte-Marie Clermont-Ferrand (AHSM): the 2021 pages of the sector CMPs 63G04 and 63G07 (Wayback captures; the site was rebuilt without sector codes). Both CMPs sit at the hospital, 33 rue Gabriel Péri.",
-    "name": "Page « Centre Médico-Psychologique du Secteur 63G04 », Association hospitalière Sainte-Marie, 2021",
-    "title": "AHSM, CMP du secteur 63G04 (2021)",
-    "edition": "2021",
-    "url": "https://www.ahsm.eu/implantations/centre-medico-psychologique-du-secteur-63g04",
-    "archive": "https://web.archive.org/web/20211019151011id_/https://www.ahsm.eu/implantations/centre-medico-psychologique-du-secteur-63g04",
-    "pinned": "archive",
-    "sha256": "0b42f072fbffb0696342d6920f63e8d1654b499cee65c0d6c172f2855f1f650b",
-    "file": "ahsm-cmp-secteur-63g04-2021.html"
-  },
   "ahsm-cmp-secteur-63g07": {
+    "doc": "ahsm-cmp-secteur-63g07: transcribed_cmps.py (Puy-de-Dôme, 2021 web page).",
+    "note": "CH Sainte-Marie Clermont-Ferrand (AHSM): the 2021 page of the sector CMP 63G07 (Wayback capture; the site was rebuilt without sector codes), at the hospital, 33 rue Gabriel Péri.",
     "name": "Page « Centre Médico-Psychologique du Secteur 63G07 », Association hospitalière Sainte-Marie, 2021",
     "title": "AHSM, CMP du secteur 63G07 (2021)",
     "edition": "2021",
