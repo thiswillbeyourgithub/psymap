@@ -44,5 +44,16 @@
     "pinned": "archive",
     "sha256": "3696a9855c46058c893b84bca25197c50d5f01b30b198730f9a64984e0e67b83",
     "file": "ch-dreux-psychiatrie-adulte-2026.html"
+  },
+  "sante-fr-cattp-janville": {
+    "note": "Santé.fr (ROR) page of the CATTP of Janville-en-Beauce, without sector code (28G02 in FINESS). Its only phone is the switchboard of the CH Henri Ey in Bonneval (« Standard - Accueil » in the henri-ey-offre-2024 booklet). keep_finess: 28G02 had FINESS alone, its other units stay.",
+    "name": "Fiche « Centre accueil therapeutique t.p janville », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CATTP de Janville-en-Beauce",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/janville-en-beauce/centre-accueil-therapeutique-tp-janville",
+    "archive_pending": true,
+    "sha256": "2835b6cf08c157affed134919111b87356fe357af3919cb4b4bf4fbfc90f1c11",
+    "file": "sante-fr-cattp-janville-2026.html",
+    "keep_finess": true
   }
 }

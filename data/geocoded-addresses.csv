@@ -666,7 +666,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 28,"1 rue Gabriel Lelong, 28000 Chartres",48.44138,1.48266,0.97,housenumber,Rue Gabriel Lelong,28000,Chartres,,28085
 28,12 cité des vallées - 28800 BONNEVAL,48.18146,1.39413,0.95,housenumber,Cité des Vallées,28800,Bonneval,,28051
 28,"129, rue de Chartres, 28630 Morancez",48.41044,1.48935,0.96,housenumber,Rue de Chartres,28630,Morancez,,28269
-28,"14, avenue Justin Clichy, 28310 Janville-en-Beauce",48.20309,1.88002,0.90,street,Avenue Justin Clichy,28310,Janville-en-Beauce,Janville,28199
 28,"34 Rue du Docteur Maunoury, 28000 Chartres",48.44085,1.48246,0.97,housenumber,Rue du Docteur Maunoury,28000,Chartres,,28085
 28,"34, rue du Dr Maunoury, 28000 Chartres",48.44085,1.48246,0.81,housenumber,Rue du Docteur Maunoury,28000,Chartres,,28085
 28,36 rue de Belfort – 28200 CHATEAUDUN,48.07001,1.33056,0.97,housenumber,Rue de Belfort,28200,Châteaudun,,28088
@@ -676,6 +675,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 28,6 rue Mauté Lelasseux - 28400 NOGENT LE ROTROU,48.31669,0.81810,0.96,housenumber,Rue Mauté-lelasseux,28400,Nogent-le-Rotrou,,28280
 28,66 rue St Laurent - 28400 NOGENT-LE-ROTROU,48.31608,0.81776,0.86,housenumber,Rue Saint-laurent,28400,Nogent-le-Rotrou,,28280
 28,7 rue de Vilsain - 28200 CHÂTEAUDUN,48.07248,1.35335,0.77,street,Zc de Vilsain,28200,Châteaudun,,28088
+28,"Avenue Justin Clichy, 28310 Janville-en-Beauce",48.20309,1.88002,0.95,street,Avenue Justin Clichy,28310,Janville-en-Beauce,Janville,28199
 28,"Villa du Parc II, 1c rue de la République, 28110 Lucé",48.44063,1.47145,0.97,housenumber,Rue de la République,28110,Lucé,,28218
 29,"11 rue de Keridreuff, 29770 Audierne",48.02142,-4.53903,0.96,housenumber,Rue de Keridreuff,29770,Audierne,Audierne,29003
 29,"14 ter, rue du Dr Menguy, 29270 Carhaix-Plouguer",48.27422,-3.57917,0.78,housenumber,Rue du Docteur Menguy,29270,Carhaix-Plouguer,,29024
