@@ -211,15 +211,15 @@
     "sha256": "09176ad0fcf2c0b7064930ea794bef3564772a1e9c187160ebec61c820a3b3ec",
     "file": "ch-pierrefeu-cmpea-saint-maximin-2022.pdf"
   },
-  "ch-pierrefeu-cmpea-brignoles-2018": {
-    "name": "« Plaquette CMP enfants Brignoles (PEC/ADM/DOC-010_V1) », CH Henri Guérin (Pierrefeu-du-Var), décembre 2018",
+  "ch-pierrefeu-cmpea-brignoles-2020": {
+    "name": "« Plaquette CMP enfants Brignoles (PEC/ADM/DOC-016_V2) », CH Henri Guérin (Pierrefeu-du-Var), janvier 2020",
     "title": "CH Henri Guérin (Pierrefeu-du-Var), CMPEA Brignoles",
-    "edition": "décembre 2018",
-    "url": "https://www.ch-pierrefeu.fr/wp-content/uploads/2018/12/w_plaquette-cmp-enfants-brignoles.pdf",
-    "archive": "https://web.archive.org/web/20261225003527id_/https://www.ch-pierrefeu.fr/wp-content/uploads/2018/12/w_plaquette-cmp-enfants-brignoles.pdf",
+    "edition": "janvier 2020",
+    "url": "https://www.ch-pierrefeu.fr/wp-content/uploads/2020/02/w_plaquette-cmp-enfants-brignoles.pdf",
+    "archive": "https://web.archive.org/web/20260414032027id_/https://www.ch-pierrefeu.fr/wp-content/uploads/2020/02/w_plaquette-cmp-enfants-brignoles.pdf",
     "pinned": "archive",
-    "sha256": "a2cec8028b6b5aff5cd6f9ecb27373a019e0897656f323e7b55bdba443f8faf7",
-    "file": "ch-pierrefeu-cmpea-brignoles-2018.pdf"
+    "sha256": "4a1cdfb2b365fdbcab7c3679cffa8012550aaa8747b816beb36b06839ad3573a",
+    "file": "ch-pierrefeu-cmpea-brignoles-2020.pdf"
   },
   "ch-pierrefeu-emea-nord-2026": {
     "doc": "Pages des équipes mobiles enfants Nord et Sud du CH Henri Guérin (83I03, 2025-2026).",
