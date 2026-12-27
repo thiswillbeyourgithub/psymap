@@ -339,6 +339,42 @@
     "file": "montperrin-gauguin-2024.html",
     "keep_finess": true
   },
+  "montperrin-arc": {
+    "doc": "montperrin-arc: transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).",
+    "name": "Page « CMP-CATTP de l'Arc », site du CH Montperrin, mars 2026",
+    "title": "CH Montperrin, CMP-CATTP de l'Arc (Aix-en-Provence)",
+    "edition": "mars 2026",
+    "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Les-Prairies.aspx",
+    "archive": "https://web.archive.org/web/20260306120307id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Les-Prairies.aspx",
+    "pinned": "archive",
+    "sha256": "af83a1d5035736f4ede3a17c070cacf4991e0c0b0790d88b465523c3b331698c",
+    "file": "montperrin-arc-2026.html",
+    "keep_finess": true
+  },
+  "montperrin-paul-cezanne": {
+    "doc": "montperrin-paul-cezanne: transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).",
+    "name": "Page « CMP Paul Cézanne », site du CH Montperrin, août 2026",
+    "title": "CH Montperrin, CMP Paul Cézanne (Aix-en-Provence)",
+    "edition": "août 2026",
+    "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Paul-Cezanne.aspx",
+    "archive": "https://web.archive.org/web/20260817130550id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Paul-Cezanne.aspx",
+    "pinned": "archive",
+    "sha256": "aa66a767ecebed972675afeb1ec0253ed2da6e39775008c2fa83e19a1f5569ba",
+    "file": "montperrin-paul-cezanne-2026.html",
+    "keep_finess": true
+  },
+  "montperrin-cmp-ados": {
+    "doc": "montperrin-cmp-ados: transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).",
+    "name": "Page « CMP pour Adolescents », site du CH Montperrin, mars 2026",
+    "title": "CH Montperrin, CMP pour adolescents (Aix-en-Provence)",
+    "edition": "mars 2026",
+    "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-pour-Adolescents.aspx",
+    "archive": "https://web.archive.org/web/20260306111301id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-pour-Adolescents.aspx",
+    "pinned": "archive",
+    "sha256": "85e7666d8a5dcdfba6e295a222855645c25831e149fa47e3106a3ff31438d534",
+    "file": "montperrin-cmp-ados-2026.html",
+    "keep_finess": true
+  },
   "ch-arles-i11": {
     "doc": "ch-arles-i11: transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).",
     "name": "Page « Secteur 11 - Psychiatrie infanto-juvénile », site du CH d'Arles, décembre 2024",

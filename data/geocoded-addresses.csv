@@ -299,6 +299,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"3 Avenue de la viste, 13015 Marseille",43.35474,5.35714,0.98,housenumber,Avenue de la viste,13015,Marseille,,13215
 13,"3, chemin de St Joseph a Ste Marthe, 13014 Marseille 14e",43.34086,5.38657,0.76,housenumber,Chemin de saint joseph a sainte marthe,13014,Marseille,,13214
 13,"3, rue des Salicornes, 13129 Arles",43.41306,4.73280,0.96,housenumber,Rue des Salicornes,13129,Arles,,13004
+13,"325 avenue du petit barthélémy, 13090 Aix-en-Provence",43.52063,5.43731,0.97,housenumber,Avenue du Petit Barthélémy,13090,Aix-en-Provence,,13001
 13,"35 Avenue Jacques Trouillet, 13160 Châteaurenard",43.88619,4.84728,0.97,housenumber,Avenue Jacques Trouillet,13160,Châteaurenard,,13027
 13,"35 Boulevard hugues, 13012 Marseille",43.30145,5.41918,0.97,housenumber,Boulevard hugues,13012,Marseille,,13212
 13,"372 Avenue Guillaume Dulac, 13600 La Ciotat",43.18900,5.60901,0.97,housenumber,Avenue Guillaume Dulac,13600,La Ciotat,,13028
@@ -317,6 +318,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"5 bis, rue Neuve, 13150 Tarascon",43.80343,4.65884,0.77,housenumber,Rue Neuve,13150,Tarascon,,13108
 13,"5, avenue Ambroise Croisat, 13130 Berre-l'Étang",43.48159,5.17066,0.89,housenumber,Avenue Ambroise Croizat,13130,Berre-l'Étang,,13014
 13,"50, avenue Andre Roussin, 13016 Marseille 16e",43.35646,5.33827,0.80,street,Avenue andre roussin,13016,Marseille,,13216
+13,"53 Boulevard Carnot, Aix-en-Provence",43.52821,5.45482,0.98,housenumber,Boulevard  Carnot,13100,Aix-en-Provence,,13001
 13,"54 cité Boétie allée des amandiers, 13130 Berre L'étang",43.48227,5.17500,0.51,locality,,13130,Berre-l'Étang,,13014
 13,"54, allée des Amandiers Cite Boetie, 13130 Berre-l'Étang",43.48227,5.17500,0.51,locality,,13130,Berre-l'Étang,,13014
 13,"6 rue Pythéas, 13001 Marseille",43.29441,5.37529,0.96,housenumber,Rue pytheas,13001,Marseille,,13201
@@ -343,6 +345,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,Esplanade de la Paix 13230 Port Saint Louis du Rhône,43.39218,4.80294,0.96,street,Esplanade de la Paix,13230,Port-Saint-Louis-du-Rhône,,13078
 13,"HLM le Clos la Rose Bat 28, 13013 Marseille 13e",43.32716,5.42306,0.51,street,Avenue de la rose,13013,Marseille,,13213
 13,Hôtel Dieu - 1 avenue de Verdun 13410 LAMBESC,43.65334,5.26480,0.96,housenumber,Avenue de Verdun,13410,Lambesc,,13050
+13,"Le Bel Ormeau, Bât H, 373 Av. Jean Paul Coste, 13100 Aix en Provence",43.51384,5.45913,0.86,housenumber,Avenue  Jean-Paul Coste,13100,Aix-en-Provence,,13001
 13,"Place des Vents provençaux, 13140 Miramas",43.59254,5.00889,0.96,street,Place des Vents Provencaux,13140,Miramas,,13063
 13,Place du Marché 13270 Fos-sur-Mer,43.43978,4.94481,0.95,street,Place du Marche,13270,Fos-sur-Mer,,13039
 13,Quartier Les Heures Claires BP 70 13800 Istres,43.49465,4.99892,0.75,street,les Heures Claires,13800,Istres,,13047
@@ -1148,6 +1151,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 41,Espace Henri Hennet – 51 rue des Capucins 41200 Romorantin-Lanthenay,47.35765,1.73395,0.97,housenumber,Rue des Capucins,41200,Romorantin-Lanthenay,,41194
 41,"rue Marescot, 41800 Montoire-sur-le-Loir",47.75133,0.86247,0.95,street,Rue Marescot,41800,Montoire-sur-le-Loir,,41149
 42,"1, Impasse Albert Camus 42160 Andrézieux-Bouthéon",45.52680,4.27252,0.96,housenumber,Impasse Albert Camus,42160,Andrézieux-Bouthéon,,42005
+42,"10 Avenue des Monts du Soir, Montbrison",45.61269,4.04897,0.96,housenumber,Avenue des Monts du Soir,42600,Montbrison,,42147
 42,"10 Grande Rue de Randan, 42110 Feurs",45.74190,4.21851,0.96,housenumber,Grande Rue de Randan,42110,Feurs,,42094
 42,"10 rue de Randan, Feurs",45.74190,4.21851,0.74,housenumber,Grande Rue de Randan,42110,Feurs,,42094
 42,"10, place Mandrillon, 42130 Boën-sur-Lignon",45.74491,4.00468,0.83,housenumber,Place Émile Mandrillon,42130,Boën-sur-Lignon,,42019
@@ -1341,12 +1345,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 49,"72, Rue Lardin de Musset, 49100 Angers",47.47436,-0.53890,0.98,housenumber,Rue Lardin de Musset,49100,Angers,,49007
 49,"8 chemin de Rancan, 49150 Baugé-en-Anjou",47.53641,-0.10401,0.96,housenumber,Chemin de Rancan,49150,Baugé-en-Anjou,Baugé,49018
 49,"94 place René Nicolas, 49700 Doué-en-Anjou",47.19350,-0.27245,0.96,housenumber,Place rené nicolas,49700,Doué-en-Anjou,Doué-la-Fontaine,49125
-49,Angers,47.46747,-0.56161,0.96,municipality,,49000,Angers,,49007
 49,"Avenue des Cordeliers, 49300 Cholet",47.05828,-0.88419,0.96,street,Avenue des Cordeliers,49300,Cholet,Cholet,49099
-49,Beaupréau,46.31593,-0.97104,0.95,street,Beaupréau,17230,Marans,,17218
 49,"Carré d’Orgemont, 5 rue Papiau de la Verrie, Bâtiment Mayenne, 49000 Angers",47.44459,-0.54513,0.65,street,Rue Papiau de la Verrie,49000,Angers,,49007
 49,Centre Ambulatoire Psychiatrique – 34 rue Nationale – 49300 CHOLET,47.06182,-0.87519,0.98,housenumber,Rue Nationale,49300,Cholet,Cholet,49099
-49,Cholet,47.03641,-0.87540,0.95,municipality,,49300,Cholet,,49099
 49,"Espace Winnicott - 106 rue du Mouton, 49400 Saumur",47.25193,-0.07848,0.96,housenumber,Rue du Mouton,49400,Saumur,Saumur,49328
 49,"Maison de santé pluridisciplinaire - 8 boulevard du Maréchal Foch, 49150 Baugé-en-Anjou",47.53815,-0.10533,0.96,housenumber,Boulevard du Maréchal Foch,49150,Baugé-en-Anjou,Baugé,49018
 49,"avenue des Cordeliers, 49300 Cholet",47.05828,-0.88419,0.96,street,Avenue des Cordeliers,49300,Cholet,Cholet,49099
@@ -1793,7 +1794,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 65,"13 Rue Nansouty, 65000 Tarbes",43.22448,0.07382,0.96,housenumber,Rue Nansouty,65000,Tarbes,,65440
 65,13 rue Nansouty 65000 Tarbes,43.22448,0.07382,0.96,housenumber,Rue Nansouty,65000,Tarbes,,65440
 65,"13, rue Nansouty, Tarbes",43.22448,0.07382,0.96,housenumber,Rue Nansouty,65000,Tarbes,,65440
-65,"2, rue d'Ossun, 65120 Luz-Saint-Sauveur",42.87226,-0.00377,0.95,housenumber,Rue D 'Ossun,65120,Luz-Saint-Sauveur,,65295
 65,"22, rue des Pyrenees, 65200 Bagnères-de-Bigorre",43.06173,0.15102,0.96,housenumber,Rue des Pyrénées,65200,Bagnères-de-Bigorre,,65059
 65,"22, rue des Pyrénées, 65200 Bagnères de Bigorre",43.06173,0.15102,0.96,housenumber,Rue des Pyrénées,65200,Bagnères-de-Bigorre,,65059
 65,"26 bis rue Geruzet, Bagnères-de-Bigorre",43.06822,0.14949,0.78,street,Rue Géruzet,65200,Bagnères-de-Bigorre,,65059
@@ -2952,7 +2952,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 82,8 Boulevard de Torsiac 82400 VALENCE D'AGEN,44.10818,0.89360,0.80,housenumber,Boulevard de Torsiac,82400,Valence,,82186
 82,8 boulevard de TORSIAC 82400 Valence d’Agen,44.10818,0.89360,0.80,housenumber,Boulevard de Torsiac,82400,Valence,,82186
 82,"83, rue de la Mouline, Castelsarrasin",44.03513,1.11260,0.96,housenumber,Rue de la Mouline,82100,Castelsarrasin,,82033
-82,"84, rue de la Mouline, 82100 Castelsarrasin",44.03304,1.11042,0.89,street,Rue de la Mouline,82100,Castelsarrasin,,82033
 82,99 avenue de Courbieu 82100 CASTELSARRASIN,44.04760,1.09701,0.97,housenumber,Avenue de Courbieu,82100,Castelsarrasin,,82033
 82,"99, avenue de Courbieu, 82100 Castelsarrasin",44.04760,1.09701,0.97,housenumber,Avenue de Courbieu,82100,Castelsarrasin,,82033
 83,"105 chemin du Chevalier, 83470 Saint-Maximin",43.45235,5.87757,0.71,housenumber,Chemin du Chevalier,83470,Saint-Maximin-la-Sainte-Baume,,83116
@@ -2962,6 +2961,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 83,"16 place Tomasini, 83130 La Garde",43.13247,6.02022,0.77,housenumber,Place Antoine Tomasini,83130,La Garde,,83062
 83,"185-227 Boulevard Joseph Collomp, 83300 Draguignan",43.54355,6.46631,0.89,housenumber,Boulevard Joseph Collomp,83300,Draguignan,,83050
 83,"4 rue d'Antrechaus, 83000 Toulon",43.12551,5.93394,0.91,street,Rue d'Antrechaus,83000,Toulon,,83137
+83,"42 avenue Jean Jaurès, 83700 Saint-Raphaël",43.42380,6.77032,0.96,housenumber,Avenue Jean Jaures,83700,Saint-Raphaël,,83118
 83,"42 avenue St-Exupéry, Sainte-Maxime",43.30698,6.63226,0.84,housenumber,Avenue Saint Exupéry,83120,Sainte-Maxime,,83115
 83,"7 rue Jean Jaurès, 83340 Le Luc",43.39441,6.31522,0.97,housenumber,Rue Jean Jaurès,83340,Le Luc,,83073
 83,"9 avenue Riondet, 83400 Hyères",43.12087,6.12107,0.97,housenumber,Avenue Riondet,83400,Hyères,,83069
@@ -2979,6 +2979,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 84,"11, avenue de la Liberation, 84800 L'Isle-sur-la-Sorgue",43.91776,5.05017,0.91,street,Avenue de la Libération,84800,L'Isle-sur-la-Sorgue,,84054
 84,"12 ter, avenue Gabriel Peri, 13160 Châteaurenard",43.88327,4.85195,0.91,housenumber,Avenue Gabriel Péri,13160,Châteaurenard,,13027
 84,"18 rue Ernest Renan, 84110 Vaison-la-Romaine",44.24018,5.07405,0.96,housenumber,Rue Ernest Renan,84110,Vaison-la-Romaine,,84137
+84,"181, rue Françoise Benoit, 84000 Avignon",43.92879,4.82796,0.96,housenumber,Rue Françoise Benoit,84000,Avignon,,84007
 84,"2 rue Saint Augustin, 84600 Valréas",44.38350,4.99123,0.71,housenumber,Rue Saint Augustins La Ville,84600,Valréas,,84138
 84,"287 avenue du Mont Ventoux, 84200 Carpentras",44.05622,5.05567,0.98,housenumber,Avenue du Mont Ventoux,84200,Carpentras,,84031
 84,"301 avenue Philippe De Girard, 84400 Apt",43.87636,5.38902,0.87,street,Avenue Philippe de Girard,84400,Apt,,84003
