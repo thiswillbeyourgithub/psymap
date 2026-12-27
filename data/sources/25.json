@@ -1,6 +1,6 @@
 {
   "ch-novillars-guide-partenaires": {
-    "doc": "ch-novillars-guide-partenaires: transcribed_cmps.py (Doubs).",
+    "doc": "ch-novillars-guide-partenaires: transcribed_cmps.py (Doubs) and commune_checks.py (its sectorisation annex, pp. 215-238: pôle of each commune for adults, CGI for children, same pôle code mapping as ch-novillars-guide-2025; data/commune-checks.csv).",
     "note": "Doubs, CH de Novillars. Its 2024 guide gives the CMPs per pôle (A, B, C), not per sector. Valdahon is only in 25G02 on the ANAP map (page 94). The Besançon CMPs are left out: the city is split between sectors. keep_finess: The guide gives no sector code: each CMP takes the sector of the FINESS CMP at its address or of its commune (ANAP), and the other FINESS units of the sector stay listed.",
     "name": "« Guide des partenaires en santé mentale du Doubs », CH de Novillars, 2024",
     "title": "Guide des partenaires en santé mentale du Doubs",

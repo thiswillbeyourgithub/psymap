@@ -125,5 +125,15 @@
     "pinned": "archive",
     "sha256": "ba6c47f96b8d7e3bd2b98b6cd7e2aa4057863fc3a0d08f251cb11673671b54ee",
     "file": "epsm-marne-reims-10.html"
+  },
+  "epsm-marne-reims-4": {
+    "doc": "epsm-marne-reims-4: commune_checks.py (Marne adults, « Territoire sectoriel : Croix-Rouge à Reims, Tinqueux et les cantons de Fismes, de Châtillon-sur-Marne et de Ville-en-Tardenois », coded 51G04 by the service e-mails G04.*@epsm-marne.fr; only Tinqueux is a named commune; data/commune-checks.csv).",
+    "name": "Page « Service Reims 4 », site de l'EPSM de la Marne, consultée en décembre 2026",
+    "title": "EPSM de la Marne, service Reims 4",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/service-reims-4",
+    "archive_pending": true,
+    "sha256": "92c7e8b80a8f0186631affd7e3b2fdef1a3119a86d07cc484f3e4d17ba8d7e8f",
+    "file": "epsm-marne-reims-4-2026.html"
   }
 }

@@ -207,5 +207,24 @@
     "pinned": "archive",
     "sha256": "e94c6200263a32837dfbce03b087703b4e09804fd4e7f302b7f8ca8aa5ce8337",
     "file": "sante-fr-cmp-enfants-briey-2026.html"
+  },
+  "cpn-chiffres-cles-2025": {
+    "doc": "cpn-chiffres-cles-2025, cpn-livret-internes-2026: commune_checks.py (Meurthe-et-Moselle adults, « Secteur 54 G01 : Nancy quartier Ouest, Malzéville, Maxéville », p. 19 of the key figures and p. 16 of the interns' booklet; data/commune-checks.csv).",
+    "name": "« Chiffres clés 2025 », Centre Psychothérapique de Nancy, juin 2026",
+    "title": "CPN, chiffres clés 2025",
+    "edition": "juin 2026",
+    "url": "https://epsytera.fr/wp-content/uploads/2026/07/Chiffres-cles-2025-CPN-BD.pdf",
+    "archive_pending": true,
+    "sha256": "1bb0c07059fcf3e640d5cec3af4bff409bada292b6c4975f3df951f9ba89224e",
+    "file": "cpn-chiffres-cles-2025.pdf"
+  },
+  "cpn-livret-internes-2026": {
+    "name": "« Livret des internes », Centre Psychothérapique de Nancy, octobre 2026",
+    "title": "CPN, livret des internes",
+    "edition": "octobre 2026",
+    "url": "https://epsytera.fr/wp-content/uploads/2026/10/Livret-des-internes_10.26.pdf",
+    "archive_pending": true,
+    "sha256": "d9f8137e3a17e3542af2fa3c2d4f456cf89feea90c56e698091f89178b229722",
+    "file": "cpn-livret-internes-2026.pdf"
   }
 }
