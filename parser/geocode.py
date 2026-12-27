@@ -93,11 +93,12 @@ NOISE_RE = re.compile(
     r"|\d+\s*(?:er|e|[eè]me)\s+[ée]tage\b)",
     re.IGNORECASE,
 )
-# Words of a street name that do not tell streets apart.
+# Words of a street name that do not tell streets apart ("Place de
+# l'Ancienne Gare Routière" is not the "Rue de l'ancienne école").
 GENERIC = set(
     "rue avenue boulevard place chemin route impasse allee quai cours square residence cite lotissement "
     "quartier zone zac za lieu dit hameau voie passage faubourg sentier parvis rond point esplanade "
-    "promenade traverse montee le la les de du des d l et a au aux en sur sous "
+    "promenade traverse montee le la les de du des d l et a au aux en sur sous ancien ancienne "
     "saint sainte docteur general marechal president professeur".split()
 )
 ABBREVIATIONS = {

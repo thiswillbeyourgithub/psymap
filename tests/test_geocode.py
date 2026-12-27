@@ -38,6 +38,9 @@ MOZART = Position(
           "city": "Fleury-Mérogis", "street": "Rue Hannah Arendt"}, "other street"),
         ({"a": "64 rue verte, à Calais", "d": "62", "postcode": "62136", "city": "La Couture",
           "street": "La Verte Rue", "score": 0.55, "type": "street"}, "other commune, no postcode"),
+        ({"a": "Place de l'Ancienne Gare Routière, 85210 Sainte-Hermine", "d": "85", "postcode": "85210",
+          "city": "Saint-Jean-d'Hermine", "oldcity": "St Jean de Beugné", "citycode": "85223",
+          "street": "Rue de l'ancienne école", "score": 0.5, "type": "street"}, "other street, same 'ancienne'"),
     ],
 )
 def test_accept_refuses(change: dict, why: str) -> None:
