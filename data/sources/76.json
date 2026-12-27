@@ -1,7 +1,17 @@
 {
-  "rouvray-consultations-2": {
-    "doc": "rouvray-consultations-2, rouvray-consultations-3, rouvray-consultations-4: transcribed_cmps.py (Seine-Maritime, web pages).",
+  "rouvray-consultations-1": {
+    "doc": "rouvray-consultations-1, rouvray-consultations-2, rouvray-consultations-3, rouvray-consultations-4: transcribed_cmps.py (Seine-Maritime, web pages).",
     "note": "The CH du Rouvray lists its CMPs over 5 pages (?page=0 to 4, shown as pages 1 to 5); each CMP's own page names its sector, but splits its address in fields, so the rows cite the list. Its sectors mostly follow the ANAP numbering, with other boundaries: Gournay-en-Bray is G06 for the CH, 76G03 on the ANAP map, so rows go by the commune of the CMP.",
+    "name": "« Consultations de proximité » (page 1 sur 5), site du Centre hospitalier du Rouvray, août 2026",
+    "title": "CH du Rouvray, consultations de proximité (page 1)",
+    "edition": "août 2026",
+    "url": "https://www.ch-lerouvray.fr/usagers-familles/consultations-de-proximite?page=0",
+    "archive": "https://web.archive.org/web/20260814181554id_/https://www.ch-lerouvray.fr/usagers-familles/consultations-de-proximite?page=0",
+    "pinned": "archive",
+    "sha256": "c94a6fb900f06509bfb98dda0d6d93dec5523338d9820dce7a61682a60651f97",
+    "file": "rouvray-consultations-1-2026.html"
+  },
+  "rouvray-consultations-2": {
     "name": "« Consultations de proximité » (page 2 sur 5), site du Centre hospitalier du Rouvray, décembre 2026",
     "title": "CH du Rouvray, consultations de proximité (page 2)",
     "edition": "décembre 2026",
@@ -194,6 +204,18 @@
     "pinned": "archive",
     "sha256": "a766abd10dc4755a90709a8c45f64f5bf8301f0ded747897186166a50c54e86d",
     "file": "rouvray-cmp-plateau-enfants-2025.html",
+    "keep_finess": true
+  },
+  "rouvray-cmp-forges-enfants-2019": {
+    "doc": "rouvray-cmp-forges-enfants-2019: transcribed_cmps.py (Seine-Maritime, PDF leaflet printing « Service I02 », keep_finess).",
+    "name": "« CMP Enfants et Adolescents des Sources, Service I02 » (Forges-les-Eaux), CH du Rouvray, février 2019",
+    "title": "CH du Rouvray, CMP enfants et adolescents des Sources (Forges-les-Eaux)",
+    "edition": "février 2019",
+    "url": "https://www.ch-lerouvray.fr/sites/default/files/2019-02/CMP%20de%20Forges%20l%C3%A8s%20Eaux%20pour%20enfants.pdf",
+    "archive": "https://web.archive.org/web/20251114174438id_/https://www.ch-lerouvray.fr/sites/default/files/2019-02/CMP%20de%20Forges%20l%C3%A8s%20Eaux%20pour%20enfants.pdf",
+    "pinned": "archive",
+    "sha256": "8ed185c0b7272f41d405e30b725cb5312a79cb7d1252f17cd41584871e5bd724",
+    "file": "rouvray-cmp-forges-enfants-2019.pdf",
     "keep_finess": true
   },
   "ghh-cmp-fecamp": {

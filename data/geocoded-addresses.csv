@@ -2500,6 +2500,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,"1 Rue Auguste Desgenetais, 76170 Lillebonne",49.52219,0.53030,0.96,housenumber,Rue Auguste Desgenetais,76170,Lillebonne,,76384
 76,"1 Rue Denis Papin, Le Petit Quevilly (76140)",49.42114,1.06603,0.92,housenumber,Rue Denis Papin,76140,Le Petit-Quevilly,,76498
 76,"1 Rue Jules Deconihout, MONTVILLE (76710)",49.54210,1.07060,0.91,housenumber,Rue Jules-Deconihout,76710,Montville,,76452
+76,"1 bis Rue Haëmers, YVETOT (76190)",49.61972,0.75306,0.69,housenumber,Rue Jules Haemers,76190,Yvetot,,76758
+76,"1 bis avenue des Sources, 76440 Forges-Les-Eaux",49.61123,1.54315,0.91,housenumber,Avenue des Sources,76440,Forges-les-Eaux,Forges-les-Eaux,76276
 76,"1 bis avenue des Sources, Forges les Eaux (76440)",49.61123,1.54315,0.87,housenumber,Avenue des Sources,76440,Forges-les-Eaux,Forges-les-Eaux,76276
 76,"1 boulevard Gustave Eiffel, NEUFCHATEL EN BRAY (76270)",49.26934,4.07086,0.52,housenumber,Boulevard Gustave Eiffel,51100,Reims,,51454
 76,"1, rue Jean Deconihout, 76710 Montville",49.54210,1.07060,0.76,housenumber,Rue Jules-Deconihout,76710,Montville,,76452
@@ -2510,7 +2512,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,"18, rue des Pres, 76400 Fécamp",49.75866,0.37368,0.97,housenumber,Rue des Pres,76400,Fécamp,,76259
 76,"19, avenue du President Coty, 76170 Lillebonne",49.51912,0.54400,0.68,housenumber,Avenue Rene Coty,76170,Lillebonne,,76384
 76,"19A Rue des cordelières 2ème étage - Appt 10, NEUFCHATEL EN BRAY (76270)",49.73176,1.44416,0.70,housenumber,Rue des Cordelières,76270,Neufchâtel-en-Bray,,76462
+76,"21 Rue Pasteur Apt. 17 - Résidence Foyer Soleil, Grand-Couronne",49.36173,1.00975,0.50,housenumber,Rue Pasteur,76530,Grand-Couronne,,76319
+76,"22 rue Edmond Labbé, YVETOT (76190)",49.61825,0.75065,0.91,housenumber,Rue Edmond Labbé,76190,Yvetot,,76758
 76,23 avenue Gambetta 76400 FECAMP,49.75902,0.37369,0.96,housenumber,Avenue Gambetta,76400,Fécamp,,76259
+76,"267 Rue aux Juifs, BUCHY (76750)",49.58372,1.35619,0.89,housenumber,Rue aux Juifs,76750,Buchy,Buchy,76146
 76,"26A cours Carnot, ELBEUF (76500)",49.28708,1.01289,0.91,housenumber,Cours Carnot,76500,Elbeuf,,76231
 76,"29, rue Pierre Mendes France, 76290 Montivilliers",49.52766,0.18388,0.83,housenumber,Avenue Pierre Mendès France,76290,Montivilliers,,76447
 76,"2B Rue Jean Dominique Ingres, Pavilly (76570)",49.56995,0.94149,0.92,housenumber,Rue Jean Dominique Ingres,76570,Pavilly,,76495
