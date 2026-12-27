@@ -111,6 +111,9 @@ FINESS_SOURCE: dict[str, str] = {
 # The CH du Chinonais page (December 2026) gives the Sainte-Maure-de-Touraine
 # antenna of the Chinon CMP its secretariat, 02 47 93 75 53: "" drops the
 # "CMP ADULTES ANTENNE STE MAURE" (37G05) and its 02 47 65 42 25.
+# The EPSM de la Sarthe page of the Mamers CMP (over 16, December 2026)
+# gives it 02 43 78 57 59 / 02 43 31 31 58: "" drops the "CMP CATTP EPSM
+# MAMERS" (72I03) and its 02 43 50 21 60.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -134,6 +137,7 @@ SECTORS: dict[str, str] = {
     "140033705": "",
     "640021226": "",
     "370017444": "",
+    "720007749": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

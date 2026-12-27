@@ -139,6 +139,10 @@ def test_sector_given_by_a_document() -> None:
     sainte_maure = [{"insee": "37226", "name": "Sainte-Maure-de-Touraine", "parts": [{"a": "37G05", "c": "37I03"}]}]
     antenne = {**row("CMP ADULTES ANTENNE STE MAURE", dept="37", commune="226", cp="37800 STE MAURE DE TOURAINE"), "nofinesset": "370017444"}
     assert attach([antenne], sainte_maure, {"37G05"}) == []
+    # The Mamers adult CMP takes the EPSM de la Sarthe phones (2026).
+    mamers = [{"insee": "72180", "name": "Mamers", "parts": [{"a": "72G03", "c": "72I03"}]}]
+    epsm = {**row("CMP CATTP EPSM MAMERS", dept="72", commune="180", cp="72600 MAMERS"), "nofinesset": "720007749"}
+    assert attach([epsm], mamers, {"72G03", "72I03"}) == []
 
 
 def test_split_city() -> None:
