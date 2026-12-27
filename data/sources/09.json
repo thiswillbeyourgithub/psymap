@@ -38,8 +38,9 @@
     "title": "Santé.fr, CMP enfants de Lavelanet (09I01)",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lavelanet/ch-ariege-couserans-psychiatrie-cmp-lavelanet/cmp-enfants-lavenalet-09i01",
-    "archive_pending": true,
-    "sha256": "68705f7ebbfa4fc4349f23eae5080fdf6d1e83ae405a97cb5af004ff46951e27",
+    "archive": "https://web.archive.org/web/20261227042310id_/https://www.sante.fr/centre-medico-psychologique-cmp/lavelanet/ch-ariege-couserans-psychiatrie-cmp-lavelanet/cmp-enfants-lavenalet-09i01",
+    "pinned": "archive",
+    "sha256": "1dd6dfc46c074070485e7621051cf7abcede9fa2307fea7ca754f52eb93199d9",
     "file": "sante-fr-cmp-enfants-lavelanet-09i01-2026.html",
     "keep_finess": true
   },
