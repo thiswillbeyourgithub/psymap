@@ -1,6 +1,6 @@
 {
   "epsm-somme-cmp-vivier": {
-    "doc": "epsm-somme-cmp-vivier: transcribed_cmps.py (Somme, web page).",
+    "doc": "epsm-somme-cmp-vivier, epsm-somme-cmp-capa-2026: transcribed_cmps.py (Somme, web page and leaflet).",
     "note": "Somme: the CMP Vivier (CAPA), the only adult CMP of the EPSM de la Somme in Amiens, for 80G08 (west of Amiens, no other CMP); the page names no sector, web page.",
     "name": "« Centre Médico-Psychologique Vivier », site de l'EPSM de la Somme, décembre 2026",
     "title": "EPSM de la Somme, CMP Vivier",
@@ -10,5 +10,15 @@
     "pinned": "archive",
     "sha256": "9d668aca1cd206c181a2397597e2f0e0a67182c992122041620810ca3cf089c4",
     "file": "epsm-somme-cmp-vivier-2026.html"
+  },
+  "epsm-somme-cmp-capa-2026": {
+    "note": "Leaflet of the adult CMP CAPA of the EPSM de la Somme (pôle de psychiatrie générale), page 6: its five consultation sites, among them the Corbie CMP at the Centre Hospitalier de Corbie, 33 rue Gambetta, for 80G02 (the sector of Corbie on the ANAP map; the leaflet names no sector). The CMP page of the EPSM site (December 2026) gives the same address and phone; the F2RSM annuaire (February 2025) still had 6, rue du Quai.",
+    "name": "Dépliant « Centre Médico-Psychologique CAPA », EPSM de la Somme, juin 2026",
+    "title": "EPSM de la Somme, dépliant CMP CAPA",
+    "edition": "juin 2026",
+    "url": "https://www.epsm-somme.fr/app/uploads/2026/06/epsm.somme-dep.cmp-capa-26.06.2026.pdf",
+    "archive_pending": true,
+    "sha256": "e37092e447923b4c4901a387a50c7c29a235ba40bd74ac7b42f2bf0357e636fa",
+    "file": "epsm-somme-cmp-capa-2026.pdf"
   }
 }

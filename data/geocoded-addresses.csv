@@ -2946,6 +2946,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 80,"7, rue du chemin vert, 80500 Montdidier",49.65019,2.57186,0.96,housenumber,Rue du Chemin Vert,80500,Montdidier,,80561
 80,"CCAS. Rue Ambroise Croizat, 80420 Flixecourt",50.01027,2.08086,0.51,street,Rue Croquoison,80420,Flixecourt,,80318
 80,"CH, route de Routequeue, 80600 Doullens",50.15146,2.35229,0.81,street,Rue de Routequeue,80600,Doullens,,80253
+80,"Centre Hospitalier de Corbie, 33 rue Gambetta, 80800 Corbie",49.91399,2.51473,0.96,housenumber,Rue Gambetta,80800,Corbie,,80212
 80,"Route de Saint-Pol, 80600 Doullens",50.16186,2.33589,0.96,street,Route de Saint-Pol,80600,Doullens,,80253
 80,"Rue Tien-Tsin, 80300 Albert",50.00113,2.65328,0.96,street,Rue Tien Tsin,80300,Albert,,80016
 81,"1 Avenue Général Hoche, Albi",43.94434,2.15688,0.98,housenumber,Avenue Général Hoche,81000,Albi,,81004
