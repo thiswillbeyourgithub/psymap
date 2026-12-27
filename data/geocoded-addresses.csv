@@ -263,7 +263,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 12,"avenue de l Hopital, 12000 Rodez",44.35999,2.55542,0.96,street,Avenue de l’Hopital,12000,Rodez,,12202
 13,"1 Rue Sainte-Agnès, 13004 Marseille",43.31415,5.40810,0.91,street,Rue sainte agnes,13004,Marseille,,13204
 13,"1 av Jean Estienne Constant, 13127 Vitrolles",43.43948,5.25623,0.79,housenumber,Avenue Jean Etienne Constant,13127,Vitrolles,,13117
-13,"1 bis, rue Sainte Agnes, 13004 Marseille 4e",43.31410,5.40837,0.76,housenumber,Rue sainte agnes,13004,Marseille,,13204
 13,"1, avenue Jean Estienne Constant, 13127 Vitrolles",43.43948,5.25623,0.91,housenumber,Avenue Jean Etienne Constant,13127,Vitrolles,,13117
 13,"1, rue Saint Agnes, 13004 Marseille 4e",43.31415,5.40810,0.81,street,Rue sainte agnes,13004,Marseille,,13204
 13,"10, avenue de Sainte Anne l'Esculape, 13700 Marignane",43.41180,5.21699,0.71,housenumber,Avenue Sainte-anne,13700,Marignane,,13054
@@ -3088,7 +3087,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 89,37 boulevard Vauban 89 000 Auxerre,47.79988,3.56652,0.89,housenumber,Boulevard Vauban,89000,Auxerre,,89024
 89,"4 rue de la Fontaine neuve, 89200 Avallon",47.48936,3.90441,0.96,housenumber,Rue de la Fontaine Neuve,89200,Avallon,,89025
 89,"4 rue de la fontaine neuve, 89200 Avallon",47.48936,3.90441,0.96,housenumber,Rue de la Fontaine Neuve,89200,Avallon,,89025
-89,"45, Rue Lamothe, 89120 Charny Orée de Puisaye",47.88867,3.09483,0.79,street,Rue de la Mothe,89120,Charny Orée de Puisaye,Charny,89086
 89,"5 rue Just Meisonnasse, 89 600 Saint-Florentin",47.99607,3.71835,0.89,housenumber,Rue Just Meisonnasse,89600,Saint-Florentin,,89345
 89,"5 rue Just Meisonnasse, 89600 St-Florentin",47.99607,3.71835,0.85,housenumber,Rue Just Meisonnasse,89600,Saint-Florentin,,89345
 89,"rue Louise et Léon Vernis, 89100 Sens",48.20570,3.29254,0.96,street,Rue Louise et Léon Vernis,89100,Sens,,89387

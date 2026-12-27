@@ -77,6 +77,16 @@ def test_sector_given_by_a_document() -> None:
     castel = [{"insee": "82033", "name": "Castelsarrasin", "parts": [{"a": "82G03", "c": "82I01"}]}]
     mouline = {**row("CMP CATTP ADULTES CH MONTAUBAN", dept="82", commune="033", cp="82100 CASTELSARRASIN"), "nofinesset": "820009181"}
     assert attach([mouline], castel, {"82G03"}) == []
+    # The CMP Sainte Agnès (no age) is the adult CMP of 13G13 (ARS PACA 2017
+    # inventory, Santé.fr), not a CMP of 13I01; the CMP of Charny closed
+    # (Sirene, 2005).
+    marseille_4 = [{"insee": "13204", "name": "Marseille 4e Arrondissement", "parts": [{"a": "13G13", "c": "13I01"}]}]
+    agnes = {**row("CMP SAINTE AGNES", dept="13", commune="204", cp="13004 MARSEILLE"), "nofinesset": "130010358"}
+    assert [c.code for c in attach([agnes], marseille_4, {"13G13", "13I01"})] == ["13G13"]
+    assert attach([agnes], marseille_4, {"13I01"}) == []
+    charny = [{"insee": "89086", "name": "Charny Orée de Puisaye", "parts": [{"a": "89G03", "c": "89I01"}]}]
+    closed = {**row("CENTRE MEDICO-PSYCHOLOGIQUE CHARNY", dept="89", commune="086", cp="89120 CHARNY OREE DE PUISAYE"), "nofinesset": "890007800"}
+    assert attach([closed], charny, {"89G03", "89I01"}) == []
 
 
 def test_split_city() -> None:

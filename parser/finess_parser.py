@@ -72,7 +72,15 @@ FINESS_SOURCE: dict[str, str] = {
 # Luz-Saint-Sauveur antenna at the Maison de la Vallée (65G02) and the CH de
 # Montauban page the Castelsarrasin CMP at 83 rue de la Mouline (82G03): ""
 # drops their FINESS copies (2 rue d'Ossun, 84 rue de la Mouline), which no
-# address rule can merge.
+# address rule can merge. The "CMP SAINTE AGNES" (Marseille 4e), without an
+# age, is the adult CMP of 13G13, not one of 13I01: the 2017 ARS PACA
+# inventory (ars-paca-inventaire-83-2017, p. 28) lists 1A rue Sainte Agnès,
+# 04 91 70 90 72, under « Psychiatrie générale », and the Santé.fr fiche of
+# the CMP Sainte-Agnès gives 13G13. The "CENTRE MEDICO-PSYCHOLOGIQUE
+# CHARNY" (89G03) closed: Sirene gives its site, SIRET 26890002400145, 45
+# rue Lamothe, closed since 2005-12-25
+# (https://recherche-entreprises.api.gouv.fr/search?q=chs+yonne&code_commune=89086),
+# so "" drops it.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -80,6 +88,8 @@ SECTORS: dict[str, str] = {
     "850033002": "",
     "650007776": "",
     "820009181": "",
+    "130010358": "13G13",
+    "890007800": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
