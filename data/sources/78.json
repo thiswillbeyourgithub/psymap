@@ -33,6 +33,7 @@
     "file": "ch-plaisir-cmpe-guyancourt-2026.html"
   },
   "ch-plaisir-cmpea-st-cyr": {
+    "note": "Its CMP row (first) keeps the guide's CMP Saint-Cyr-l'École apart from the Guyancourt CMP, now on the same site (ch-plaisir-cmpe-guyancourt-2026-12).",
     "name": "« CMPEA de Saint-Cyr-l'École », site du CH de Plaisir, page non datée consultée en décembre 2026",
     "title": "CH de Plaisir, CMPEA Saint-Cyr-l'École (78I04)",
     "edition": "consultée en décembre 2026",
@@ -40,7 +41,8 @@
     "archive": "https://web.archive.org/web/20260517055842id_/https://www.ch-plaisir.fr/cmpea-st-cyr-lecole/5/10/34",
     "pinned": "archive",
     "sha256": "cd307d6feb05cd230fa9f5f10bfa7285e199f26635bab379d0205f32a4cff833",
-    "file": "ch-plaisir-cmpea-st-cyr-2026.html"
+    "file": "ch-plaisir-cmpea-st-cyr-2026.html",
+    "first": true
   },
   "th-roussel-cmp-vesinet-78i03-2026": {
     "name": "« Secteur 78I03 », CH Théophile Roussel, Juillet 2026",
@@ -82,5 +84,103 @@
     "pinned": "archive",
     "sha256": "11f44fc213083bccad3dc083ceff8b721cb33c3b5755593eb6d12849c84befaa",
     "file": "ctsm78nord-communes-par-secteurs-2022.pdf"
+  },
+  "ght-yn-psychiatrie-adulte-meulan-78g03": {
+    "note": "GHT Yvelines Nord page of the CHI Meulan - Les Mureaux adult psychiatry (dateModified 8 July 2026): the Meulan CMP of 78G03 is at 16 place des Pénitents, building B, same line, in place of the May 2026 guide's 1 quai Albert 1er.",
+    "name": "Page « Psychiatrie de l'adulte, CHI Meulan - Les Mureaux », GHT Yvelines Nord, juillet 2026",
+    "title": "GHT Yvelines Nord, psychiatrie de l'adulte, CHI Meulan - Les Mureaux",
+    "edition": "juillet 2026",
+    "url": "https://www.ghtyvelinesnord.fr/services/psychiatrie-de-l-adulte/chi-meulan-les-mureaux/",
+    "archive_pending": true,
+    "sha256": "13f91465df957da66a6c08625f5e75f450c33f2be6af9ee713b30b38e9fa3a96",
+    "file": "ght-yn-psychiatrie-adulte-meulan-78g03-2026.html",
+    "first": true
+  },
+  "ght-yn-psychiatrie-adulte-poissy-78g05": {
+    "note": "GHT Yvelines Nord page of the CHI Poissy - Saint-Germain-en-Laye adult psychiatry (dateModified 7 December 2026): the Poissy CMP of 78G05 answers on 01 39 27 59 89 (also the CTSM 78 Nord CMP page, October 2025), in place of the May 2026 guide's 01 39 27 50 89.",
+    "name": "Page « Psychiatrie de l'adulte, CHI Poissy - Saint-Germain-en-Laye », GHT Yvelines Nord, décembre 2026",
+    "title": "GHT Yvelines Nord, psychiatrie de l'adulte, CHI Poissy - Saint-Germain-en-Laye",
+    "edition": "décembre 2026",
+    "url": "https://www.ghtyvelinesnord.fr/services/psychiatrie-de-l-adulte/chi-poissy-saint-germain-en-laye/",
+    "archive_pending": true,
+    "sha256": "8afd3f96a9b7b398a6b5c2e43efd05b5b45d007d782e5347cf601086d2ca24c0",
+    "file": "ght-yn-psychiatrie-adulte-poissy-78g05-2026.html",
+    "first": true
+  },
+  "ght-yn-pedopsychiatrie-mantes-78i01": {
+    "note": "GHT Yvelines Nord page of the CH de Mantes-la-Jolie child psychiatry (dateModified 21 July 2026): the Mantes-la-Jolie CMP of 78I01 answers on 01 34 97 63 40 and 63 44, in place of the May 2026 guide's 01 34 97 92 50.",
+    "name": "Page « Psychiatrie de l'enfant et de l'adolescent, CH de Mantes-la-Jolie », GHT Yvelines Nord, juillet 2026",
+    "title": "GHT Yvelines Nord, psychiatrie de l'enfant et de l'adolescent, CH de Mantes-la-Jolie",
+    "edition": "juillet 2026",
+    "url": "https://www.ghtyvelinesnord.fr/services/psychiatrie-de-l-enfant-et-de-l-adolescent/ch-mantes-la-jolie/",
+    "archive_pending": true,
+    "sha256": "a289638b6bd141da50921b7caa7d390a85f10a6414d9119381dd2cd5cb64c823",
+    "file": "ght-yn-pedopsychiatrie-mantes-78i01-2026.html",
+    "first": true
+  },
+  "ght-yn-pedopsychiatrie-poissy-78i02": {
+    "note": "GHT Yvelines Nord page of the CHI Poissy - Saint-Germain-en-Laye child psychiatry (dateModified 7 December 2026): the Conflans-Sainte-Honorine CMP of 78I02 is at 1 rue de Pologne, same line, in place of the May 2026 guide's 1-3 rue Charles Bourseul.",
+    "name": "Page « Psychiatrie de l'enfant et de l'adolescent, CHI Poissy - Saint-Germain-en-Laye », GHT Yvelines Nord, décembre 2026",
+    "title": "GHT Yvelines Nord, psychiatrie de l'enfant et de l'adolescent, CHI Poissy - Saint-Germain-en-Laye",
+    "edition": "décembre 2026",
+    "url": "https://www.ghtyvelinesnord.fr/services/psychiatrie-de-l-enfant-et-de-l-adolescent/chi-poissy-saint-germain-en-laye/",
+    "archive_pending": true,
+    "sha256": "f6f2bb6bd86158914bc7761df5eb98f4b6b8b2b958e37d97914445207aa61bec",
+    "file": "ght-yn-pedopsychiatrie-poissy-78i02-2026.html",
+    "first": true
+  },
+  "ch-plaisir-cmp-adulte-plaisir-78g12": {
+    "note": "CH de Plaisir page of the 78G12 adult CMP (undated, consulted December 2026): confirms the guide's CMP La Pommeraie, listed first so that the sector opens on its CMP before the day hospital of the next entry.",
+    "name": "« Centre médico psychologique adulte Plaisir », site du CH de Plaisir, page non datée consultée en décembre 2026",
+    "title": "CH de Plaisir, CMP adulte Plaisir (78G12)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-plaisir.fr/cmp-adulte-plaisir/5/10/52",
+    "archive_pending": true,
+    "sha256": "ee31f847fc513ad19f85d2e31b34ca44a69411e598354cc16c733f2582af4f91",
+    "file": "ch-plaisir-cmp-adulte-plaisir-78g12-2026.html",
+    "first": true
+  },
+  "ch-plaisir-hdj-pommeraie-78g12": {
+    "note": "CH de Plaisir page of the 78G12 adult day hospital La Pommeraie (undated, consulted December 2026): 01 30 81 88 06, in place of the May 2026 guide's 01 30 81 88 07.",
+    "name": "« Hôpital de jour adulte Plaisir \"La Pommeraie\" », site du CH de Plaisir, page non datée consultée en décembre 2026",
+    "title": "CH de Plaisir, hôpital de jour adulte La Pommeraie (78G12)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-plaisir.fr/hdi-adulte-plaisir/5/10/53",
+    "archive_pending": true,
+    "sha256": "4b17a0196305c5103ba78280895f53aba64ba6b823fe2b2f9c1ef44ae35c9c63",
+    "file": "ch-plaisir-hdj-pommeraie-78g12-2026.html",
+    "first": true
+  },
+  "ch-plaisir-cmpe-guyancourt-2026-12": {
+    "note": "Live CH de Plaisir page of the Guyancourt child CMP (undated, consulted December 2026): the CMP now sits at 1 rue de l'Abbaye, door 7 bis, building « es Saules » (sic), Saint-Cyr-l'École, same line, while its May 2026 capture (ch-plaisir-cmpe-guyancourt, kept for the communes) and the May 2026 guide still give 9 allée du Commerce, Guyancourt.",
+    "name": "« CMPE Guyancourt », site du CH de Plaisir, page non datée consultée en décembre 2026 (nouvelle adresse)",
+    "title": "CH de Plaisir, CMPE Guyancourt (78I04), décembre 2026",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-plaisir.fr/cmpe-guyancourt/5/10/30",
+    "archive_pending": true,
+    "sha256": "70b9f8368f2c72a40ced29a526beb69d55661e104b05d3c40172e50b0f25c876",
+    "file": "ch-plaisir-cmpe-guyancourt-2026-12.html",
+    "first": true,
+    "drops": {
+      "78I04": [
+        "CMP ENFANTS GUYANCOURT - CENTRE HOSPITALIER DE PLAISIR"
+      ]
+    }
+  },
+  "ch-versailles-psychiatrie-adultes-78g17": {
+    "note": "CH de Versailles page of its adult psychiatry (undated, consulted December 2026): the CMP Eugen Bleuler keeps 01 39 63 90 11 and the Eugen Bleuler day centre, same floor of the Maison Despagne, answers on 01 39 63 90 10, in place of the May 2026 guide's 90 11 for both.",
+    "name": "« Psychologie - psychiatrie adultes », site du CH de Versailles, page non datée consultée en décembre 2026",
+    "title": "CH de Versailles, psychiatrie adultes (78G17)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-versailles.fr/Psychologie-psychiatrie-adultes/5/5/29",
+    "archive_pending": true,
+    "sha256": "5c9b12ecc41410a6dd243bd743865c3ab8d8bb0d0c394e2ee601383eae23fb0e",
+    "file": "ch-versailles-psychiatrie-adultes-78g17-2026.html",
+    "first": true,
+    "drops": {
+      "78G17": [
+        "CENTRE DE JOUR EUGEN BLEULER - CENTRE HOSPITALIER DE VERSAILLES"
+      ]
+    }
   }
 }

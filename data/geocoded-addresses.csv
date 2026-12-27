@@ -2703,11 +2703,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 77,"Site de Nemours, Urgences psychiatriques, 15, rue des Chaudins - 77140 Nemours",48.26199,2.70412,0.96,housenumber,Rue des Chaudins,77140,Nemours,,77333
 77,"Urgences, Route de Chalautre - BP 212 - 77160 Provins",48.55259,3.30316,0.97,street,Route de Chalautre,77160,Provins,,77379
 78,"1 bis, rue de Limoges, 78000 Versailles",48.79998,2.13225,0.90,housenumber,Rue de Limoges,78000,Versailles,,78646
+78,"1 rue de Pologne, 78700 Conflans-Sainte-Honorine",48.99922,2.10573,0.97,housenumber,Rue de Pologne,78700,Conflans-Sainte-Honorine,,78172
+78,"1 rue de l'Abbaye, Porte 7 bis - Bâtiment es Saules, 78210 Saint-Cyr-l'École",48.80497,2.06279,0.95,housenumber,Rue de l’Abbaye,78210,Saint-Cyr-l'École,,78545
+78,"1 rue de l’Abbaye, 78210 Saint-Cyr-l'Ecole",48.80497,2.06279,0.95,housenumber,Rue de l’Abbaye,78210,Saint-Cyr-l'École,,78545
 78,"1, allée André Chénier, 78260 Achères",48.95699,2.06242,0.96,housenumber,Allée André Chénier,78260,Achères,,78005
 78,"1, place Albert Uderzo, 78420 Carrières-sur-Seine",48.91403,2.17259,0.96,housenumber,Place Albert Uderzo,78420,Carrières-sur-Seine,,78124
 78,"1, place Charles de Gaulle, 78180 Montigny-le-Bretonneux",48.78671,2.04512,0.96,housenumber,Place Charles de Gaulle,78180,Montigny-le-Bretonneux,,78423
 78,"1, place du Théâtre, 78450 Villepreux",48.83193,2.00684,0.95,housenumber,Place du Théâtre,78450,Villepreux,,78674
-78,"1, quai Albert 1er, 78250 Meulan-en-Yvelines",49.00309,1.90974,0.95,housenumber,Quai Albert 1er,78250,Meulan-en-Yvelines,,78401
 78,"1, rue Baptiste Marcet, 78130 Les Mureaux",48.98720,1.92989,0.96,housenumber,Rue Baptiste Marcet,78130,Les Mureaux,,78440
 78,"1, rue Cabanis - 75014 Paris",48.83023,2.34045,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
 78,"1, rue Frédéric Chopin, 78200 Mantes-la-Jolie",48.99740,1.68155,0.96,housenumber,Rue Frédéric Chopin,78200,Mantes-la-Jolie,,78361
@@ -2751,6 +2753,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 78,"15, rue Henri Dunant, 78110 Le Vésinet",48.89445,2.13743,0.96,housenumber,Rue Henri Dunant,78110,Le Vésinet,,78650
 78,"15, rue des Tamaris, 78480 Verneuil-sur-Seine",48.98334,1.97076,0.80,housenumber,Allée des Tamaris,78480,Verneuil-sur-Seine,,78642
 78,"158, boulevard du Maréchal Juin, 78200 Mantes-la-Jolie",48.99330,1.70002,0.98,housenumber,Boulevard du Maréchal Juin,78200,Mantes-la-Jolie,,78361
+78,"16, place des Pénitents - Bâtiment B, 78250 Meulan-en-Yvelines",49.00549,1.91074,0.96,housenumber,Place des Pénitents,78250,Meulan-en-Yvelines,,78401
 78,"17 ter, chemin de l’Abreuvoir, 78590 Noisy-le-Roi",48.84466,2.06020,0.82,street,Chemin de l'Abreuvoir,78590,Noisy-le-Roi,,78455
 78,"17, route de Bû, 78550 Houdan",48.78914,1.57833,0.96,housenumber,Route de Bu,78550,Houdan,,78310
 78,"17, rue Ernest Gouin, 78290 Croissy-sur-Seine",48.87687,2.12683,0.96,housenumber,Rue Ernest Gouin,78290,Croissy-sur-Seine,,78190
@@ -2836,6 +2839,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 78,"5, place de la République, 78300 Poissy",48.92791,2.04437,0.96,housenumber,Place de la République,78300,Poissy,,78498
 78,"5-7, rue Hippolyte Mége-Mouriès, 78120 Rambouillet",48.62134,1.82821,0.92,housenumber,Rue Hippolyte Mege Mouriès,78120,Rambouillet,,78517
 78,"5-7, rue Pierre et Marie Curie, 78120 Rambouillet",48.65216,1.82743,0.88,street,Rue Pierre et Marie Curie,78120,Rambouillet,,78517
+78,"50 rue Berthier, 78000 Versailles",48.81085,2.13374,0.97,housenumber,Rue Berthier,78000,Versailles,,78646
 78,"50, rue Berthier, 78000 Versailles",48.81085,2.13374,0.97,housenumber,Rue Berthier,78000,Versailles,,78646
 78,"53, rue de l’Église, 78570 Andrésy",48.98203,2.06000,0.97,housenumber,Rue de l'Eglise,78570,Andrésy,,78015
 78,"54, rue d’Angiviller, 78120 Rambouillet",48.64401,1.82590,0.97,housenumber,Rue d'Angiviller,78120,Rambouillet,,78517
@@ -2878,7 +2882,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 78,"84 bis, avenue du Général Leclerc, 78220 Viroflay",48.80414,2.17413,0.92,housenumber,Avenue du Général Leclerc,78220,Viroflay,,78686
 78,"86, route de Mantes, 78200 Buchelay",48.97868,1.68253,0.96,housenumber,Route de Mantes,78200,Buchelay,,78118
 78,"88, rue de la Bonne Aventure, 78000 Versailles",48.80666,2.15371,0.98,housenumber,Rue de la Bonne Aventure,78000,Versailles,,78646
-78,"9, allée du Commerce, 78280 Guyancourt",48.77470,2.07363,0.96,housenumber,Allée du Commerce,78280,Guyancourt,,78297
 78,"9, boulevard de la Montcient, 78250 Meulan-en-Yvelines",49.00465,1.90527,0.95,housenumber,Boulevard de la Montcient,78250,Meulan-en-Yvelines,,78401
 78,"9, place des Pénitents, 78250 Meulan-en-Yvelines",49.00550,1.91016,0.96,housenumber,Place des Pénitents,78250,Meulan-en-Yvelines,,78401
 78,"9, rue Henri Dunant, 78130 Les Mureaux",48.99378,1.91274,0.96,housenumber,Rue Henri Dunant,78130,Les Mureaux,,78440
@@ -2893,6 +2896,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 78,"Avenue de la Mauldre, 78680 Épône",48.96010,1.81615,0.96,street,Avenue de la Mauldre,78680,Épône,,78217
 78,"Avenue des Bouleaux, 78190 Trappes",48.77015,2.01071,0.96,street,Avenue des Bouleaux,78190,Trappes,,78621
 78,"Carrefour du 8 Mai 1945, 78370 Plaisir",48.82535,1.94485,0.80,locality,,78370,Plaisir,,78490
+78,"Carrefour du 8 mai 1945, 78370 Plaisir",48.82535,1.94485,0.80,locality,,78370,Plaisir,,78490
 78,"Chemin de Poissy, 78580 Maule",48.91293,1.87044,0.96,street,Chemin de Poissy,78580,Maule,,78380
 78,"Cité du Grand Cormier, 78100 Saint-Germain-en-Laye",48.95494,2.08622,0.69,locality,,78100,Saint-Germain-en-Laye,Saint-Germain-en-Laye,78551
 78,"Place de la Libération, 78130 Les Mureaux",48.99324,1.90981,0.96,street,Place de la Libération,78130,Les Mureaux,,78440
@@ -3845,7 +3849,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"4, avenue des Chèvrefeuilles, 93220 Gagny",48.88929,2.54544,0.97,housenumber,Avenue des Chèvrefeuilles,93220,Gagny,,93032
 93,"4, cours de la République, 93140 Bondy",48.90248,2.48030,0.97,housenumber,Cours de la République,93140,Bondy,,93010
 93,"4, rue Franklin 93200 Saint-Denis",48.93518,2.35549,0.97,housenumber,Rue Franklin,93200,Saint-Denis,Saint-Denis,93066
-93,"4, rue Franklin, 93200 Saint-Denis",48.93518,2.35549,0.97,housenumber,Rue Franklin,93200,Saint-Denis,Saint-Denis,93066
 93,"4, rue de la Pochette, 93000 Bobigny",48.91241,2.44441,0.97,housenumber,Rue de la Pochette,93000,Bobigny,,93008
 93,"4, rue du Général Donzelot, 93330 Neuilly-sur-Marne",48.85837,2.54262,0.97,housenumber,Rue du General Donzelot,93330,Neuilly-sur-Marne,,93050
 93,"41 rue Delizy, Immeuble Le Diamant - 2ème étage, 93500 Pantin",48.89729,2.40773,0.97,housenumber,Rue Delizy,93500,Pantin,,93055
