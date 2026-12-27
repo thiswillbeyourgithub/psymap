@@ -141,6 +141,9 @@ FINESS_SOURCE: dict[str, str] = {
 # (April 2026) at 65 allée des Camélias: "" drops the FINESS copies "CMP
 # ADULTES & ADOLESCENTS - PARENTIS" (40I01, 1 rue Dalis) and "CMPEA -
 # ST-VINCENT-DE-TYROSSE" (40I02, 49 route de Dax).
+# The CH de Lavaur page of L'Antenne, its adolescent consultations (May 2026),
+# puts it at 16 place du Vieux Marché, same phone: "" drops the "CMP EA GAULLE
+# LAVAUR" (81I02, 64 avenue Charles de Gaulle).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -179,6 +182,7 @@ SECTORS: dict[str, str] = {
     "860785856": "",
     "400013470": "",
     "400013116": "",
+    "810012401": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

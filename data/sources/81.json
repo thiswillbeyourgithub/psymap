@@ -175,12 +175,11 @@
   "ch-lavaur-cmp-adultes-lavaur": {
     "name": "CH de Lavaur",
     "title": "CMP adultes Lavaur",
-    "edition": "novembre 2024",
+    "edition": "décembre 2026",
     "url": "https://ch-lavaur.fr/psychiatrie/cmp-adultes-lavaur",
-    "archive": "https://web.archive.org/web/20241108071949id_/https://ch-lavaur.fr/psychiatrie/cmp-adultes-lavaur",
-    "pinned": "archive",
-    "sha256": "17c286bff33fd0eb92f0d598c6273ae61d875b967764d115e07735edeb191530",
-    "file": "ch-lavaur-cmp-adultes-lavaur-2024.html"
+    "sha256": "c4599c1e388aa9aebd203c2c354ccb8eae7e5d7736b18b0f7453f87fd50a7106",
+    "file": "ch-lavaur-cmp-adultes-lavaur-2026-12.html",
+    "archive_pending": true
   },
   "ch-lavaur-cmp-adultes-saint-sulpice": {
     "name": "CH de Lavaur",
@@ -221,6 +220,15 @@
     "pinned": "archive",
     "sha256": "ab92338caed3c65fd061f69c62c58cf85788f2ff9d039691f15252820b9a04a4",
     "file": "ch-lavaur-cmp-enfants-lavaur-2024.html"
+  },
+  "ch-lavaur-antenne-adolescents-lavaur": {
+    "name": "CH de Lavaur",
+    "title": "Consultations adolescents Lavaur, L'Antenne",
+    "edition": "mai 2026",
+    "url": "https://ch-lavaur.fr/psychiatrie/consultations-adolescents-lavaur-antenne",
+    "archive_pending": true,
+    "sha256": "58a11d6cfb8ebecb067d87f6c0c33e9cb99cc8a304d948792185315d0074fcc7",
+    "file": "ch-lavaur-antenne-adolescents-lavaur-2026-12.html"
   },
   "ch-lavaur-cmp-enfants-graulhet": {
     "name": "CH de Lavaur",

@@ -184,6 +184,10 @@ def test_sector_given_by_a_document() -> None:
     tyrosse = [{"insee": "40284", "name": "Saint-Vincent-de-Tyrosse", "parts": [{"a": "40G04", "c": "40I02"}]}]
     dax = {**row("CMPEA - ST-VINCENT-DE-TYROSSE", dept="40", commune="284", cp="40230 ST VINCENT DE TYROSSE"), "nofinesset": "400013116"}
     assert attach([dax], tyrosse, {"40I02"}) == []
+    # L'Antenne of Lavaur has moved (CH de Lavaur page, 2026).
+    lavaur = [{"insee": "81140", "name": "Lavaur", "parts": [{"a": "81G04", "c": "81I02"}]}]
+    gaulle = {**row("CMP EA GAULLE LAVAUR", dept="81", commune="140", cp="81500 LAVAUR"), "nofinesset": "810012401"}
+    assert attach([gaulle], lavaur, {"81I02"}) == []
 
 
 def test_split_city() -> None:

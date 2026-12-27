@@ -2954,9 +2954,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 81,"11 Rue Jean Fos de Laborde, Gaillac",43.90490,1.91232,0.96,housenumber,Rue Jean Fos de Laborde,81600,Gaillac,,81099
 81,"12 Rue du Moulin, 81400 Carmaux",44.05430,2.15503,0.96,housenumber,Rue du Moulin,81400,Carmaux,,81060
 81,"14 rue Nouvela, 81200 Mazamet",43.49674,2.37092,0.87,housenumber,Rue du Nouvela,81200,Mazamet,,81163
+81,"16 Place du vieux marché, 81500 Lavaur",43.69808,1.81817,0.96,housenumber,Place du Vieux Marché,81500,Lavaur,,81140
 81,"17 rue Pierre Eugène Guiraud, 81200 Mazamet",43.49699,2.37148,0.95,housenumber,Rue Pierre Eugène Guiraud,81200,Mazamet,,81163
 81,"2 Rue Bosquet, Graulhet",43.76523,1.98486,0.96,housenumber,Rue Bosquet,81300,Graulhet,,81105
 81,"20 Avenue de la Liberté, Lacaune",43.70728,2.68986,0.95,housenumber,Avenue de la Liberté,81230,Lacaune,,81124
+81,"22 route de Bel Air, 81500 Lavaur",43.70775,1.81386,0.96,housenumber,Route de Bel-Air,81500,Lavaur,,81140
 81,"27 Rue Flandres Dunkerque -40, Alban",43.88479,2.46609,0.95,housenumber,Rue Flandres Dunkerque-40,81250,Alban,,81003
 81,"3 passage Jean Rostand, 81300 Graulhet",43.77083,1.98823,0.96,housenumber,Passage Jean Rostand,81300,Graulhet,,81105
 81,"38 Avenue de la Grésigne, Cordes-sur-Ciel",44.06216,1.96001,0.59,street,Avenue de la République,81170,Cordes-sur-Ciel,,81069
@@ -2965,12 +2967,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 81,"45 Av. Pierre Souyris, Valence-d'Albigeois",44.01747,2.39836,0.77,street,Avenue Pierre Souyris,81340,Valence-d'Albigeois,,81308
 81,"6 Faubourg de la Planquette, 81370 Saint-Sulpice",43.77226,1.68328,0.80,housenumber,Faubourg de la Planquette,81370,Saint-Sulpice-la-Pointe,,81271
 81,"6 Place du Languedoc, 81300 Graulhet",43.76272,1.99248,0.95,housenumber,Place du Languedoc,81300,Graulhet,,81105
-81,"64, avenue Charles de Gaulle, 81500 Lavaur",43.69892,1.81177,0.97,housenumber,Avenue Charles de Gaulle,81500,Lavaur,,81140
 81,"8 Square Bonaparte, 81000 Albi",43.94289,2.15599,0.97,housenumber,Square Bonaparte,81000,Albi,,81004
 81,"82 Rue de Lavazière, Albi",43.91807,2.14798,0.97,housenumber,Rue de Lavazière,81000,Albi,,81004
 81,"Chemin de la Duchesse, 81500 Lavaur",43.69590,1.80487,0.97,street,Chemin de la Duchesse,81500,Lavaur,,81140
 81,"Place Henry Dunant, Réalmont",43.77357,2.18594,0.95,street,Place Henry Dunant,81120,Réalmont,,81222
-81,"Rue de la Sérène, 81500 Lavaur",43.69697,1.80464,0.96,street,Rue de la Sérène,81500,Lavaur,,81140
 82,"100, rue Leon Cladel, 82000 Montauban",44.02218,1.35279,0.98,housenumber,rue léon cladel,82000,Montauban,,82121
 82,"11, rue Jouhaux 82000 MONTAUBAN",44.01466,1.37409,0.83,housenumber,rue léon jouhaux,82000,Montauban,,82121
 82,"13 Rue du Général Gras, 82200 Moissac",44.10459,1.08870,0.96,housenumber,Rue du Général Gras,82200,Moissac,,82112
