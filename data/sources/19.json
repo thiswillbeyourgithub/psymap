@@ -80,8 +80,9 @@
     "title": "Ville d'Égletons, CMP pour enfants",
     "edition": "page mise à jour en avril 2026",
     "url": "https://www.egletons.fr/contacts/centre-medico-psychologique/",
-    "archive_pending": true,
-    "sha256": "98f6d8487d7a15b2f1fe633d37fac67823cefab3272e2ba6a8bd4dac80d83c16",
+    "archive": "https://web.archive.org/web/20261227084404id_/https://www.egletons.fr/contacts/centre-medico-psychologique/",
+    "pinned": "archive",
+    "sha256": "7a5be0b265d63b30587e4a8da9e3e399803bf88d515a47aa71f71c0950aacfc2",
     "file": "egletons-fr-cmp-enfants-2026.html"
   },
   "ptsm-limousin-diagnostic-2020": {

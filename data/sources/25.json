@@ -18,8 +18,9 @@
     "title": "CH de Novillars, centre de guidance de Pontarlier",
     "edition": "décembre 2026",
     "url": "https://www.ch-novillars.fr/offre-de-soins/s-37/centre-de-guidance-de-pontarlier",
-    "archive_pending": true,
-    "sha256": "76b9e35c503d9d602a8a726fe5e8cec9f9cde68dcd79c9931b5e2c6697693bde",
+    "archive": "https://web.archive.org/web/20261227084735id_/https://www.ch-novillars.fr/offre-de-soins/s-37/centre-de-guidance-de-pontarlier",
+    "pinned": "archive",
+    "sha256": "ff206e8072fb4677242fff4293390ce08e2d8d7fbde8607807d8b5321191bdd6",
     "file": "ch-novillars-cgi-pontarlier-2026.html"
   },
   "ch-novillars-cgi-morteau": {
@@ -27,8 +28,9 @@
     "title": "CH de Novillars, centre de guidance Morteau",
     "edition": "décembre 2026",
     "url": "https://www.ch-novillars.fr/offre-de-soins/s-39/centre-de-guidance-morteau",
-    "archive_pending": true,
-    "sha256": "d4683a1e2ee49a7a109d4b2ca27705cb9da0f3148a0903dc2387b4aa25f0f67b",
+    "archive": "https://web.archive.org/web/20261227084824id_/https://www.ch-novillars.fr/offre-de-soins/s-39/centre-de-guidance-morteau",
+    "pinned": "archive",
+    "sha256": "46c6f62350a62a1c8f02a77690abee685f46ca273da956dfe2dc11bcd55e1339",
     "file": "ch-novillars-cgi-morteau-2026.html"
   },
   "ch-novillars-cgi-jardins": {
@@ -36,8 +38,9 @@
     "title": "CH de Novillars, centre de guidance rue des Jardins",
     "edition": "décembre 2026",
     "url": "https://www.ch-novillars.fr/offre-de-soins/s-32/centre-de-guidance-rue-des-jardins",
-    "archive_pending": true,
-    "sha256": "ec3137d4d314b8e20a246d1f1c92b07ba11049be500007f8648ef7dd3b2deb71",
+    "archive": "https://web.archive.org/web/20261227084927id_/https://www.ch-novillars.fr/offre-de-soins/s-32/centre-de-guidance-rue-des-jardins",
+    "pinned": "archive",
+    "sha256": "cb6102ca4de96a582fe4911c34d66bca722a615be8ac669493832c0db96286cf",
     "file": "ch-novillars-cgi-jardins-2026.html"
   },
   "ch-novillars-cgi-planoise": {

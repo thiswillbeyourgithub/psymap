@@ -53,8 +53,9 @@
     "title": "Santé.fr, hôpital de jour du CMP de Saint-Flour",
     "edition": "page mise à jour en décembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-flour/cmp-de-saint-flour/hopital-de-jour",
-    "archive_pending": true,
-    "sha256": "deb20c06c79df2859b8de1f05c6596f61dcbf0bdc8b7ff9e1ec2b84985be6f62",
+    "archive": "https://web.archive.org/web/20261227084306id_/https://www.sante.fr/centre-medico-psychologique-cmp/saint-flour/cmp-de-saint-flour/hopital-de-jour",
+    "pinned": "archive",
+    "sha256": "401134d4a6a52104c985ff63bbb152a327ee46711c29ef47c702b14e8cd7f70f",
     "file": "sante-fr-hdj-saint-flour-2026.html",
     "keep_finess": true
   }

@@ -98,8 +98,9 @@
     "title": "AHB, CMPEA Gourin",
     "edition": "page mise à jour en mars 2023",
     "url": "https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-enfants-adolescents/centre-medico-psychologique-enfants-adolescents-gourin/",
-    "archive_pending": true,
-    "sha256": "859a341eca63118de4673b3e18d561347ed5b614d10c25b721e392e7734e3eb8",
+    "archive": "https://web.archive.org/web/20261227084556id_/https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-enfants-adolescents/centre-medico-psychologique-enfants-adolescents-gourin/",
+    "pinned": "archive",
+    "sha256": "1d5c102bbc9077ce6aa7217e6c8c48ff4861b980a3d7be26749cd21393f8a77f",
     "file": "ahb-cmpea-gourin-2023.html"
   },
   "ahb-cmpea-pontivy": {
@@ -107,8 +108,9 @@
     "title": "AHB, CMPEA Pontivy",
     "edition": "page mise à jour en novembre 2025",
     "url": "https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-enfants-adolescents/centre-medico-psychologique-enfants-adolescents-pontivy/",
-    "archive_pending": true,
-    "sha256": "db9984adbc3f8bd9db79c56ff07643916c74b204df766db2956a377acf85d8b3",
+    "archive": "https://web.archive.org/web/20261227084645id_/https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-enfants-adolescents/centre-medico-psychologique-enfants-adolescents-pontivy/",
+    "pinned": "archive",
+    "sha256": "27d182097571b78fab8ab188b8c32f057f40ff2a0ab03bcdf16aa89cb5561577",
     "file": "ahb-cmpea-pontivy-2025.html"
   },
   "sante-fr-cmp-adulte-begard-22g02": {

@@ -126,8 +126,9 @@
     "title": "CH Aunay-Bayeux, CMPEA d'Hérouville-Saint-Clair",
     "edition": "décembre 2026",
     "url": "https://www.ch-ab.fr/offre-de-soins/psychiatrie-de-lenfant-et-de-ladolescent/herouville/",
-    "archive_pending": true,
-    "sha256": "db83623293e2e9887234c9fe887b56750bb39d824e6c9de2a91e95cba594c31a",
+    "archive": "https://web.archive.org/web/20261227084218id_/https://www.ch-ab.fr/offre-de-soins/psychiatrie-de-lenfant-et-de-ladolescent/herouville/",
+    "pinned": "archive",
+    "sha256": "eb8cbd1c527003f776d79dc29c3dfbdc8f056a6dc1a1d121b6ce4e00dc17016f",
     "file": "ch-ab-cmpea-herouville-2026.html",
     "keep_finess": true
   },
