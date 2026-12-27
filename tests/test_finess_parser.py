@@ -58,6 +58,16 @@ def test_sector_given_by_a_document() -> None:
     yrieix = [{"insee": "87187", "name": "Saint-Yrieix-la-Perche", "parts": [{"a": "87G04", "c": "87I02"}]}]
     cpsm = {**row("CMP SAINT YRIEIX LA PERCHE", dept="87", commune="187", cp="87500 ST YRIEIX LA PERCHE"), "nofinesset": "870016649"}
     assert [c.code for c in attach([cpsm], yrieix, {"87G04", "87I02"})] == ["87G04"]
+    # The CMP of La Ferté-Bernard (no age) is the adult one (EPSM de la
+    # Sarthe page, over 16), not a CMP of 72I02; the CATTG Paul Verlaine that
+    # FINESS puts in Luçon (85G02) is the one of La Roche-sur-Yon, which the
+    # EPSM de Vendée page lists in 85G03: dropped, not moved with Luçon.
+    ferte = [{"insee": "72132", "name": "La Ferté-Bernard", "parts": [{"a": "72G07", "c": "72I02"}]}]
+    unit = {**row("CMP LA FERTE BERNARD", dept="72", commune="132", cp="72400 LA FERTE BERNARD"), "nofinesset": "720014604"}
+    assert [c.code for c in attach([unit], ferte, {"72G07", "72I02"})] == ["72G07"]
+    lucon = [{"insee": "85128", "name": "Luçon", "parts": [{"a": "85G02", "c": "85I02"}]}]
+    cattg = {**row("CATTG PAUL VERLAINE - ADULTES", dept="85", commune="128", cp="85400 LUCON"), "categetab": "425", "nofinesset": "850033002"}
+    assert attach([cattg], lucon, {"85G02", "85G03"}) == []
 
 
 def test_split_city() -> None:

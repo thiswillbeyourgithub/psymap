@@ -6,7 +6,8 @@ FINESS (fetch_finess.py, paths.FINESS_FILE) lists every CMP and CATTP of
 France with its address and phone, but not the sector it serves. This
 module attaches each one to a sector, in this order:
 
-0. a document gives its sector (SECTORS): that sector;
+0. a document gives its sector (SECTORS): that sector, or none when the
+   document already lists the unit at its right address ("");
 1. its name carries the sector code ("CATTP NORD ENFANTS 80I01", "SECTEUR
    54G09", "68 G03"), or the code without its department ("CMP ADULTES
    LUNEVILLE (CPN-G03)", "CMP G17 TOURCOING"): that sector;
@@ -60,8 +61,15 @@ FINESS_SOURCE: dict[str, str] = {
 # PERCHE", without an age, is the adult CPSM of the Bassin Arédien (87G04): the
 # 2026 guide de l'offre de soins of the CH Esquirol puts 4 rue Paul Bert and
 # 05 55 43 11 20 under its adult pole (PIPA) and lists no child CMP outside
-# Limoges, so it is not a CMP of 87I02.
-SECTORS: dict[str, str] = {"370017410": "37G01", "870016649": "87G04"}
+# Limoges, so it is not a CMP of 87I02. The "CMP LA FERTE BERNARD", without an
+# age, is the adult CMP of 72G07: the EPSM de la Sarthe page of 56 avenue Pierre
+# Brûlé says it receives patients over 16, the children going to 20 place
+# Saint-Julien (72I02). The "CATTG PAUL VERLAINE - ADULTES", that FINESS puts
+# in Luçon (85G02) with another phone, is the CMP-CATTG Paul Verlaine of La
+# Roche-sur-Yon that the EPSM de Vendée page lists in its sector Vendée Bocage
+# 1 (85G03): "" drops it, as no FINESS address of that sector would match
+# the page's one (finess_parser.same_structure).
+SECTORS: dict[str, str] = {"370017410": "37G01", "870016649": "87G04", "720014604": "72G07", "850033002": ""}
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
 
@@ -391,10 +399,11 @@ def attach(rows: list[dict[str, str]], entries: list[dict], codes: set[str]) -> 
     out: list[Cmp] = []
     for row in sorted(rows, key=lambda r: (r["categetab"] != CMP_CATEGORY, r["nofinesset"])):
         name = row["rslongue"] or row["rs"]
-        if PRISON.search(norm(name)):
+        given = SECTORS.get(row["nofinesset"])
+        if PRISON.search(norm(name)) or given == "":
             continue
         commune = by_insee.get(commune_code(row))
-        if code := SECTORS.get(row["nofinesset"]) or explicit_code(name, row["departement"]):
+        if code := given or explicit_code(name, row["departement"]):
             targets, note = [code], ""
         elif commune:
             kinds = [age(name)] if age(name) else ["G", "I"]

@@ -10,17 +10,6 @@
     "file": "sante-fr-cmp-adulte-auch-32g01-2026.html",
     "keep_finess": true
   },
-  "sante-fr-cmp-infanto-juvenile-fleurance-32i01": {
-    "name": "Fiche « CMP infanto-juvénile de Fleurance » (32I01), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP infanto-juvénile de Fleurance (32I01)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/fleurance/ch-gers-psychiatrie-infanto-juvenile-cmp-fleurance/cmp-infanto-juvenile-fleurance-32i01",
-    "archive": "https://web.archive.org/web/20261220112832id_/https://www.sante.fr/centre-medico-psychologique-cmp/fleurance/ch-gers-psychiatrie-infanto-juvenile-cmp-fleurance/cmp-infanto-juvenile-fleurance-32i01",
-    "pinned": "archive",
-    "sha256": "373d0bf5ac7e2b28848689c02e21e1663bd6e56443f1e3b570278885e1cde235",
-    "file": "sante-fr-cmp-infanto-juvenile-fleurance-32i01-2026.html",
-    "keep_finess": true
-  },
   "ch-gers-carte": {
     "doc": "ch-gers-carte: transcribed_cmps.py (Gers).",
     "note": "Gers, CH du Gers. Its site map lists every CMP of the department without sector codes: the adult ones are attached by their commune, each in a single adult sector on the ANAP map (Auch, split, is left to its Santé.fr fiche); the child ones all go to 32I01, the only child sector.",

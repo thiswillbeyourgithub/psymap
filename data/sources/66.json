@@ -1,14 +1,12 @@
 {
-  "sante-fr-ceret-cmp-adulte-66g04": {
-    "name": "Fiche « CMP adulte de Céret (CH Thuir) » (66G04), Santé.fr, juin 2026",
-    "title": "Santé.fr, CMP adulte de Céret (CH Thuir) (66G04)",
-    "edition": "juin 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ceret/ch-thuir-psychiatrie-adulte-cmp-ceret/cmp-adulte-ceret-66g04",
-    "archive": "https://web.archive.org/web/20260605215658id_/https://www.sante.fr/centre-medico-psychologique-cmp/ceret/ch-thuir-psychiatrie-adulte-cmp-ceret/cmp-adulte-ceret-66g04",
-    "pinned": "archive",
-    "sha256": "7ed22b9e7fd843bc9c10ad5f62b2ced9729e655a6ac30aacc1c20db26b20102e",
-    "file": "sante-fr-ceret-cmp-adulte-66g04-2026.html",
-    "keep_finess": true
+  "ch-thuir-pole-sud": {
+    "name": "Page « Pôle Sud » du CH de Thuir",
+    "title": "CH de Thuir, pôle Sud",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-thuir.fr/poles/pole-sud/",
+    "archive_pending": true,
+    "sha256": "64d8d86fed0a1c4792daa5750c5d297baf1e59346da0ff11b78a250d4c20155e",
+    "file": "ch-thuir-pole-sud-2026.html"
   },
   "ch-thuir-annuaire-structures": {
     "doc": "ch-thuir-annuaire-structures: transcribed_cmps.py (Pyrénées-Orientales, web page).",
