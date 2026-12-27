@@ -88,6 +88,9 @@ MAX_QUERY = 200
 
 POSTCODE_RE = re.compile(r"\b(\d{5})\b")
 BOX_RE = re.compile(r"\b(?:cedex(?:\s*\d+)?|(?:BP|CS|TSA)\s*\d+)\b", re.IGNORECASE)
+# A postcode printed in two pieces ("25 110 Baume-Les-Dames"), not a house
+# number ("12 100 rue ...").
+SPACED_POSTCODE_RE = re.compile(r"(?<![\w.])(\d{2}) (\d{3})(?=\s+(?!(?:rue|av|avenue|bd|boulevard|bis|ter|place|chemin|route|all[ée]e|impasse|quai)\b)[^\W\d])", re.IGNORECASE)
 # Segments naming a building, a floor or a door ("Bâtiment P", "2ème étage",
 # "Porte P23"): never part of a street, they only blur the answer.
 NOISE_RE = re.compile(
@@ -222,7 +225,7 @@ def query_text(address: str) -> str:
     >>> query_text("Service Lebovici - CH Lens - 99, route de la Bassée (Entrée rue Auguste Lefebvre), 62307 Lens")
     '99, route de la Bassée, 62307 Lens'
     """
-    text = without_asides(BOX_RE.sub("", address))
+    text = without_asides(bare(address))
     # "-BP 20 - 32800 EAUZE" leaves "- 32800 EAUZE".
     parts = [p.strip(" -–") for p in re.split(r",|\s[-–]\s", text)]
     parts = [p for p in parts if p]
@@ -309,6 +312,20 @@ def without_asides(address: str) -> str:
     return re.sub(r"\s*\(([^()]*)\)", aside, address)
 
 
+def bare(address: str) -> str:
+    """
+    Address without its post box nor Cedex, its postcode in one piece.
+
+    Examples
+    --------
+    >>> bare("4 Rue de Provence – 25 110 Baume-Les-Dames")
+    '4 Rue de Provence – 25110 Baume-Les-Dames'
+    >>> bare("Bâtiment 12 100 rue de Paris, BP 11 69 000 Lyon cedex 03")
+    'Bâtiment 12 100 rue de Paris,  69000 Lyon '
+    """
+    return SPACED_POSTCODE_RE.sub(r"\1\2", BOX_RE.sub("", address))
+
+
 def printed_town(address: str) -> tuple[str, str]:
     """
     Last postcode of an address and the town printed with it.
@@ -328,7 +345,7 @@ def printed_town(address: str) -> tuple[str, str]:
     >>> printed_town("146, rue Charles de Gaulle")
     ('', '')
     """
-    text = BOX_RE.sub("", address)
+    text = bare(address)
     found = list(POSTCODE_RE.finditer(text))
     if not found:
         return "", ""

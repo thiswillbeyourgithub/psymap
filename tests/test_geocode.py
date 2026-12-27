@@ -117,6 +117,8 @@ def test_accept_keeps(change: dict) -> None:
         ("Château Prost, Place du Château, 21130 Auxonne", "Place du Château, 21130 Auxonne"),
         # The town first, its postcode in brackets: the geocoder went to Illzach.
         ("Muzillac (56190), 32 rue du Hinly, centre Les Bruyères", "32 rue du Hinly, centre Les Bruyères, 56190 Muzillac"),
+        # A postcode in two pieces: the geocoder answered the rue de Gonde.
+        ("4 Rue de Provence – 25 110 Baume-Les-Dames", "4 Rue de Provence, 25110 Baume-Les-Dames"),
     ],
 )
 def test_query_text(address: str, query: str) -> None:
