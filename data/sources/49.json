@@ -238,6 +238,18 @@
     "sha256": "5354ecf8fe2e404141c0212e94513ba9a4870d0d236fbb7a83c7ab421db91d19",
     "file": "cesame-cmp-trelaze-2026.html"
   },
+  "cesame-cmp-cattp-trelaze": {
+    "doc": "cesame-cmp-cattp-trelaze: transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).",
+    "note": "Maine-et-Loire, CMP / CATTP enfants de Trélazé (49I01). La page « Trélazé » déjà citée a une adresse mal encodée.",
+    "name": "Page « CMP / CATTP Trélazé », annuaire du CH CESAME Angers, consultée en décembre 2026",
+    "title": "CH CESAME Angers, CMP / CATTP Trélazé (annuaire)",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-cesame-angers.fr/structures/cmp-cattp-trelaze",
+    "archive_pending": true,
+    "sha256": "41a2e10c5d51e94f04cf165bd01b1fe0201155942572ae6746cde7a45949558b",
+    "file": "cesame-cmp-cattp-trelaze-2026.html",
+    "keep_finess": true
+  },
   "cesame-hdj-lardin-de-musset-2026": {
     "doc": "cesame-hdj-lardin-de-musset-2026: transcribed_cmps.py (Maine-et-Loire, web page).",
     "note": "Maine-et-Loire, adult day hospital of the \"Secteur Loire 1\" (49G04), like Buttes de Pigeon.",

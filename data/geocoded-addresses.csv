@@ -1343,8 +1343,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 49,"1 chemin du Stade, 49500 Segré-en-Anjou Bleu",47.68807,-0.86806,0.96,housenumber,Chemin du Stade,49500,Segré-en-Anjou Bleu,Segré,49331
 49,"1, chemin du Stade, 49500 Segré-en-Anjou Bleu",47.68807,-0.86806,0.96,housenumber,Chemin du Stade,49500,Segré-en-Anjou Bleu,Segré,49331
 49,"13, rue Saint Gilles, 49120 Chemillé",47.20840,-0.72459,0.96,housenumber,Rue Saint-Gilles,49120,Chemillé-en-Anjou,Chemillé,49092
+49,"24 rue Mont de Vie, 49600 Beaupréau",47.20500,-0.98758,0.97,housenumber,Rue Mont de Vie,49600,Beaupréau-en-Mauges,Beaupréau,49023
 49,"24, rue de Mont de Vie, 49600 Beaupréau",47.20500,-0.98758,0.89,housenumber,Rue Mont de Vie,49600,Beaupréau-en-Mauges,Beaupréau,49023
-49,"24, rue de Mont de Vie, 49600 Beaupréau-en-Mauges",47.20500,-0.98758,0.91,housenumber,Rue Mont de Vie,49600,Beaupréau-en-Mauges,Beaupréau,49023
 49,"27, route de Bouchemaine, 49130 Sainte-Gemmes-sur-Loire",47.42240,-0.56463,0.96,housenumber,Route de Bouchemaine,49130,Sainte-Gemmes-sur-Loire,,49278
 49,"3 impasse Maryse Bastié, 49240 Avrillé",47.50337,-0.58337,0.96,housenumber,Impasse Maryse Bastié,49240,Avrillé,,49015
 49,"3 rue Adrien Meslier, 49170 Saint-Georges-sur-Loire",47.39807,-0.75358,0.95,housenumber,Rue Adrien Meslier,49170,Saint-Georges-sur-Loire,,49283
@@ -1355,6 +1355,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 49,"4 bis, rue de l’Aumônerie – 49 600 BEAUPREAU",47.20197,-0.97983,0.90,housenumber,Rue de l'Aumonerie,49600,Beaupréau-en-Mauges,Beaupréau,49023
 49,"4 rue Seigneur, 49400 Saumur",47.25570,-0.07834,0.97,housenumber,Rue Seigneur,49400,Saumur,Saumur,49328
 49,"4, rue de l'Aumonerie, 49600 Beaupréau-en-Mauges",47.20189,-0.97915,0.96,housenumber,Rue de l'Aumonerie,49600,Beaupréau-en-Mauges,Beaupréau,49023
+49,"51 avenue Mendès France, 49800 Trélazé",47.45025,-0.50416,0.82,housenumber,Avenue Pierre Mendès France,49800,Trélazé,,49353
 49,"51 avenue Pierre Mendès France, 49800 Trélazé",47.45025,-0.50416,0.97,housenumber,Avenue Pierre Mendès France,49800,Trélazé,,49353
 49,"51, avenue Mendes France, 49800 Trélazé",47.45025,-0.50416,0.82,housenumber,Avenue Pierre Mendès France,49800,Trélazé,,49353
 49,"64 bis rue Jeanne Quémard, 49000 Angers",47.47764,-0.59494,0.81,street,Rue Jeanne Quémard,49000,Angers,,49007
@@ -1369,7 +1370,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 49,Centre Ambulatoire Psychiatrique – 34 rue Nationale – 49300 CHOLET,47.06182,-0.87519,0.98,housenumber,Rue Nationale,49300,Cholet,Cholet,49099
 49,"Espace Winnicott - 106 rue du Mouton, 49400 Saumur",47.25193,-0.07848,0.96,housenumber,Rue du Mouton,49400,Saumur,Saumur,49328
 49,"Maison de santé pluridisciplinaire - 8 boulevard du Maréchal Foch, 49150 Baugé-en-Anjou",47.53815,-0.10533,0.96,housenumber,Boulevard du Maréchal Foch,49150,Baugé-en-Anjou,Baugé,49018
-49,"avenue des Cordeliers, 49300 Cholet",47.05828,-0.88419,0.96,street,Avenue des Cordeliers,49300,Cholet,Cholet,49099
 50,"102-104 Avenue de Normandie, 50130 CHERBOURG-EN-COTENTIN",49.62858,-1.62379,0.90,housenumber,Avenue de Normandie,50130,Cherbourg-en-Cotentin,Cherbourg-Octeville,50129
 50,"11, rue Pierre Paris, 50800 Villedieu-les-Poêles-Rouffigny",48.83590,-1.22173,0.96,housenumber,Rue Pierre Paris,50800,Villedieu-les-Poêles-Rouffigny,Villedieu-les-Poêles,50639
 50,"112, impasse des Trémailleurs, 50400 Granville",48.83316,-1.55172,0.95,housenumber,Impasse des Tremailleurs,50400,Granville,,50218
