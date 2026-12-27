@@ -446,5 +446,16 @@
     "sha256": "d5dff57a80609056c772c875d3cecfdf5d1238b39d0b05cdcaa9d8038f517438",
     "file": "ghh-emcp-2026.html",
     "keep_finess": true
+  },
+  "sante-fr-psychiatrie-liaison-fecamp-76g10": {
+    "note": "Santé.fr (ROR) fiche of the GHH adult liaison psychiatry team at the Fécamp hospital (76G10 by the ANAP sector map, the fiche names no sector). It gives the team's own phone where FINESS gives the hospital switchboard. No Wayback capture yet, hence the live copy.",
+    "name": "Fiche « Psychiatrie de liaison » (Fécamp, 76G10), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, psychiatrie de liaison adultes, Fécamp (76G10)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/fecamp/adultes-psychiatrie-de-liaison/psychiatrie-de-liaison",
+    "archive_pending": true,
+    "sha256": "d9bdb04175403ec09312cf1efa52ffa97bce598d16f67b1c4b5fde20f5d62a74",
+    "file": "sante-fr-psychiatrie-liaison-fecamp-76g10-2026.html",
+    "keep_finess": true
   }
 }

@@ -2528,7 +2528,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,"1 bis avenue des Sources, Forges les Eaux (76440)",49.61123,1.54315,0.87,housenumber,Avenue des Sources,76440,Forges-les-Eaux,Forges-les-Eaux,76276
 76,"1 boulevard Gustave Eiffel, NEUFCHATEL EN BRAY (76270)",49.26934,4.07086,0.52,housenumber,Boulevard Gustave Eiffel,51100,Reims,,51454
 76,"1, rue Jean Deconihout, 76710 Montville",49.54210,1.07060,0.76,housenumber,Rue Jules-Deconihout,76710,Montville,,76452
-76,"100, avenue du President Mitterrand, 76400 Fécamp",49.74539,0.38701,0.65,housenumber,Avenue du Pdt Francois Mitterrand,76400,Fécamp,,76259
+76,"100 av du président Mitterrand, 76400 Fécamp",49.74539,0.38701,0.59,housenumber,Avenue du Pdt Francois Mitterrand,76400,Fécamp,,76259
 76,"13 Rue Boucher de Perthes, ELBEUF (76500)",49.28974,0.99927,0.91,housenumber,Rue Boucher de Perthes,76500,Elbeuf,,76231
 76,"14, avenue Marechal Foch, 76190 Yvetot",49.61831,0.74665,0.82,street,Avenue du Marechal Foch,76190,Yvetot,,76758
 76,"16 bis Rue Bouquet, ROUEN (76000)",49.44844,1.09175,0.83,housenumber,Rue Bouquet,76000,Rouen,,76540
