@@ -188,37 +188,15 @@
     "file": "ch-beziers-cmp-bedarieux-2026.html",
     "keep_finess": true
   },
-  "sante-fr-cmpea-frontignan-34i03": {
-    "name": "Fiche « CMP de l'enfant et de l'adolescent de Frontignan (Hôpitaux du Bassin de Thau) », Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP de l'enfant et de l'adolescent de Frontignan (Hôpitaux du Bassin de Thau) (34I03)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/frontignan/ch-hopitaux-bassin-de-thau-psychiatrie-infanto-juvenile-cmpea-frontignan/centre-medico-psychologique-de-lenfant-et-de-ladolescent-pedopsychiatrie-cmp-frontignan-34i04",
-    "archive": "https://web.archive.org/web/20261224052117id_/https://www.sante.fr/centre-medico-psychologique-cmp/frontignan/ch-hopitaux-bassin-de-thau-psychiatrie-infanto-juvenile-cmpea-frontignan/centre-medico-psychologique-de-lenfant-et-de-ladolescent-pedopsychiatrie-cmp-frontignan-34i04",
-    "pinned": "archive",
-    "sha256": "b18708586071f71f5d5a3a19133fb059dcea37080aa14ffc7f41b803def489b0",
-    "file": "sante-fr-cmpea-frontignan-34i03-2026.html",
-    "keep_finess": true
-  },
-  "sante-fr-cmpea-meze-34i03": {
-    "name": "Fiche « CMP de l'enfant et de l'adolescent de Mèze (Hôpitaux du Bassin de Thau) », Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP de l'enfant et de l'adolescent de Mèze (Hôpitaux du Bassin de Thau) (34I03)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/meze/ch-hopitaux-bassin-de-thau-psychiatrie-infanto-juvenile-cmpea-meze/centre-medico-psychologique-de-lenfant-et-de-ladolescent-pedopsychiatrie-cmp-meze-34i04",
-    "archive": "https://web.archive.org/web/20261224052153id_/https://www.sante.fr/centre-medico-psychologique-cmp/meze/ch-hopitaux-bassin-de-thau-psychiatrie-infanto-juvenile-cmpea-meze/centre-medico-psychologique-de-lenfant-et-de-ladolescent-pedopsychiatrie-cmp-meze-34i04",
-    "pinned": "archive",
-    "sha256": "1d4e32b0b18148d044d088d0b40c8966268a2e7cd439512e41e875381aeaf77d",
-    "file": "sante-fr-cmpea-meze-34i03-2026.html",
-    "keep_finess": true
-  },
-  "sante-fr-cmpea-sete-34i03": {
-    "name": "Fiche « CMP de l'enfant et de l'adolescent de Sète (Hôpitaux du Bassin de Thau) », Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP de l'enfant et de l'adolescent de Sète (Hôpitaux du Bassin de Thau) (34I03)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/sete/ch-hopitaux-bassin-de-thau-psychiatrie-infanto-juvenile-cmpea-sete/centre-medico-psychologique-de-lenfant-et-de-ladolescent-pedopsychiatrie-cmp-sete-34i04",
-    "archive": "https://web.archive.org/web/20261224052233id_/https://www.sante.fr/centre-medico-psychologique-cmp/sete/ch-hopitaux-bassin-de-thau-psychiatrie-infanto-juvenile-cmpea-sete/centre-medico-psychologique-de-lenfant-et-de-ladolescent-pedopsychiatrie-cmp-sete-34i04",
-    "pinned": "archive",
-    "sha256": "0e0c5c2056960d1800241eb3ea1b1aa0eb76fb5f7c2534622de1f798c3dca6f9",
-    "file": "sante-fr-cmpea-sete-34i03-2026.html",
+  "ch-bassin-thau-pedopsychiatrie": {
+    "doc": "ch-bassin-thau-pedopsychiatrie: transcribed_cmps.py (Hérault, web page, keep_finess).",
+    "name": "Page « Pédopsychiatrie » des Hôpitaux du Bassin de Thau, consultée en décembre 2026",
+    "title": "Hôpitaux du Bassin de Thau, pédopsychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-bassindethau.fr/structures/pedopsychiatrie/",
+    "archive_pending": true,
+    "sha256": "cd5581aad2de349dc9e996d104c7fc568c35c9b7a8f5c6df0317bf33bf8980b6",
+    "file": "ch-bassin-thau-pedopsychiatrie-2026.html",
     "keep_finess": true
   },
   "chu-montpellier-mpea": {

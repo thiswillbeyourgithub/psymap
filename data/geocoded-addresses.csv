@@ -907,12 +907,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 34,"23 rue de l'Artisanat, 34400 Lunel",43.67833,4.11983,0.97,housenumber,Rue de l’Artisanat,34400,Lunel,,34145
 34,231 avenue du Mas Salat 34150 Gignac,43.65839,3.54223,0.96,housenumber,Avenue du Mas Salat,34150,Gignac,,34114
 34,"3, rue du Pont Sicard, 34600 Bédarieux",43.61344,3.15942,0.95,housenumber,Rue du Pont Sicard,34600,Bédarieux,,34028
-34,"30 Rue Jean Moulin, 34200 Sète",43.41023,3.68801,0.97,housenumber,Rue Jean Moulin,34200,Sète,,34301
+34,"30 rue Jean Moulin, 34200 Sète",43.41023,3.68801,0.97,housenumber,Rue Jean Moulin,34200,Sète,,34301
 34,"30, rue Jean Moulin, 34200 Sète",43.41023,3.68801,0.97,housenumber,Rue Jean Moulin,34200,Sète,,34301
 34,"308 Avenue de la Republique, 34700 Lodève",43.73494,3.32168,0.96,housenumber,Avenue de la Republique,34700,Lodève,,34142
 34,"39 Avenue Charles Flahault, 34090 Montpellier",43.62781,3.85813,0.98,housenumber,Avenue Charles Flahault,34090,Montpellier,,34172
 34,39 avenue Charles Flahault 34090 Montpellier,43.62781,3.85813,0.98,housenumber,Avenue Charles Flahault,34090,Montpellier,,34172
-34,"4 Rue Guy Soulet, 34140 Mèze",43.42982,3.60620,0.95,housenumber,Rue Guy Soulet,34140,Mèze,,34157
+34,"4 Rue Guy Soulé, 34140 Mèze",43.42982,3.60620,0.85,housenumber,Rue Guy Soulet,34140,Mèze,,34157
 34,"4, rue Guy Soule, 34140 Mèze",43.42982,3.60620,0.85,housenumber,Rue Guy Soulet,34140,Mèze,,34157
 34,450 rue des Abrivados 34400 LUNEL,43.66925,4.12836,0.80,housenumber,Avenue des Abrivados,34400,Lunel,,34145
 34,"5 Boulevard Voltaire, 34120 Pézenas",43.46281,3.42223,0.96,housenumber,Boulevard Voltaire,34120,Pézenas,,34199
