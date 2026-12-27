@@ -203,8 +203,9 @@
     "title": "Santé.fr, CMP enfants et adolescents du CH de Briey",
     "edition": "page mise à jour en novembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-ch/briey/cmp-enf-et-ado-hj-enf-du-ch-briey-briey/cmp-enf",
-    "archive_pending": true,
-    "sha256": "508f94638111b1e6ea31210d4610b5406ab813d68a841010646ed7c86f7af14b",
+    "archive": "https://web.archive.org/web/20261227005830id_/https://www.sante.fr/centre-hospitalier-ch/briey/cmp-enf-et-ado-hj-enf-du-ch-briey-briey/cmp-enf",
+    "pinned": "archive",
+    "sha256": "e94c6200263a32837dfbce03b087703b4e09804fd4e7f302b7f8ca8aa5ce8337",
     "file": "sante-fr-cmp-enfants-briey-2026.html"
   }
 }

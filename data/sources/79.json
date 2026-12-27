@@ -40,7 +40,8 @@
     "title": "CH de Niort, CMP niortais",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-niort.fr/patients-residents-et-accompagnants/nos-services/centre-medico-psychologique-niortais",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261227010329id_/https://www.ch-niort.fr/patients-residents-et-accompagnants/nos-services/centre-medico-psychologique-niortais",
+    "pinned": "archive",
     "sha256": "633390b04b514a38244c3e578a0591d646b80ba4435c22b696c3a958f2259c63",
     "file": "ch-niort-cmp-niortais-2026.html"
   },

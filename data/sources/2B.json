@@ -17,8 +17,9 @@
     "title": "CH de Bastia, centres médico-psychologiques adultes",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-bastia.fr/pole/geriatrie/centres-medico-psychologiques-pour-adultes/",
-    "archive_pending": true,
-    "sha256": "d55f70b8fe273782df4fec35caf9f2d34aee1fd9918b446c4e9a276e48fa562e",
+    "archive": "https://web.archive.org/web/20261227005202id_/https://www.ch-bastia.fr/pole/geriatrie/centres-medico-psychologiques-pour-adultes/",
+    "pinned": "archive",
+    "sha256": "13ad7d3e231e77b32d2561786a3614cadb96fad049ba60e1915a05dab22fb14f",
     "file": "ch-bastia-cmp-adultes-2026.html",
     "keep_finess": true
   },

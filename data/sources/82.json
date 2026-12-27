@@ -51,8 +51,9 @@
     "title": "CH de Montauban, centres médico-psychologiques de psychiatrie adulte",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-montauban.fr/pole/pole-psychiatrie-adulte/psychiatrie-adulte/page/les-centre-medicaux-psychologiques/",
-    "archive_pending": true,
-    "sha256": "34ee3a6fd20abbbcb9d6ecd7089bf3dbeede6a351bff0a719be5ac4e72e82d8f",
+    "archive": "https://web.archive.org/web/20261227010459id_/https://www.ch-montauban.fr/pole/pole-psychiatrie-adulte/psychiatrie-adulte/page/les-centre-medicaux-psychologiques/",
+    "pinned": "archive",
+    "sha256": "d4200e0ee2ab664995a39434671cb31142f2ab17c9459cbe3f47ae834421dab0",
     "file": "ch-montauban-psychiatrie-adulte-cmp-2026.html",
     "keep_finess": true
   },

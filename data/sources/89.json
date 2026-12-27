@@ -74,8 +74,9 @@
     "title": "Centre hospitalier spécialisé de l'Yonne, CMP/CATTP d'Auxerre",
     "edition": "consultée en décembre 2026",
     "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/les-3-poles-de-psychiatrie-pour-adultes/",
-    "archive_pending": true,
-    "sha256": "8f354a76fea3325646238b1f30ba2537620472c8e2f42b43b78cb82d5ce8286e",
+    "archive": "https://web.archive.org/web/20261227011340id_/https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/les-3-poles-de-psychiatrie-pour-adultes/",
+    "pinned": "archive",
+    "sha256": "519305461e20bdb3f942249b84b1c6c7fc41e38f7c73af64a573b41a75312abb",
     "file": "chs-yonne-auxerre-2026.html"
   },
   "chs-yonne-enf-sens": {
@@ -151,8 +152,9 @@
     "title": "Centre hospitalier spécialisé de l'Yonne, CMP/CATTP enfants d'Auxerre",
     "edition": "consultée en décembre 2026",
     "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/pole-psychiatrie-infento-juvenile-auxerre/",
-    "archive_pending": true,
-    "sha256": "932837db26852ea0a66a2f1f29a66292f57d7db95731a7fb299a6906e6accf89",
+    "archive": "https://web.archive.org/web/20261227011417id_/https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/pole-psychiatrie-infento-juvenile-auxerre/",
+    "pinned": "archive",
+    "sha256": "fa2e6d973d4ba54937b6ef74d2c1033201aebf3bcd5fe6423cbd25565a9719f8",
     "file": "chs-yonne-auxerre-enfants-2026.html"
   },
   "ptsm89-2019": {

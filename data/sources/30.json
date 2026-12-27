@@ -98,7 +98,8 @@
     "title": "CHU de Nîmes, CMP adultes de Sommières",
     "edition": "page mise à jour en juillet 2025",
     "url": "https://www.chu-nimes.fr/poles/pole-psychiatrie/centre-medico-psychologique-pour-adultes-sommieres",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261227005343id_/https://www.chu-nimes.fr/poles/pole-psychiatrie/centre-medico-psychologique-pour-adultes-sommieres",
+    "pinned": "archive",
     "sha256": "858e4fdaf11d53e0f8670e0826d259262dee0f9011d8f7b52d22dfcc5c691f0c",
     "file": "chu-nimes-cmp-sommieres-2025.html",
     "keep_finess": true

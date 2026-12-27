@@ -62,8 +62,9 @@
     "title": "Santé.fr, CMP enfants et adolescents de Mâcon",
     "edition": "page mise à jour en novembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/macon/centre-medico-psychologique-enfants/cmp-enfants-et-adolescents-macon",
-    "archive_pending": true,
-    "sha256": "f068ba4236e6ced339089963bf38b152742793471b5846a72111dd219873d9c5",
+    "archive": "https://web.archive.org/web/20261227005912id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/macon/centre-medico-psychologique-enfants/cmp-enfants-et-adolescents-macon",
+    "pinned": "archive",
+    "sha256": "d4b1392df0b41a256c5cb86a71484f08d4de177462aecc1983e8b801822b6829",
     "file": "sante-fr-cmp-enfants-macon-2026.html"
   },
   "sante-fr-montceau-cmp-adulte": {
