@@ -1988,6 +1988,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 71,"Tour Kennedy, 3ème étage, 211 rue Kennedy, 71000 Mâcon",46.31882,4.83524,0.52,housenumber,rue du Président Kennedy,71000,Mâcon,,71270
 72,"12 rue du Petit Renard, 72200 LA FLÈCHE",47.70275,-0.06573,0.96,housenumber,Rue du Petit Renard,72200,La Flèche,,72154
 72,14 rue Monthéard 72100 LE MANS,47.99505,0.21629,0.79,housenumber,Rue de Monthéard,72000,Le Mans,,72181
+72,2 bis Bv Marie et Alexandre Oyon 72100 LE MANS,47.99493,0.18676,0.72,housenumber,Boulevard Marie et Alexandre Oyon,72100,Le Mans,,72181
 72,"2 bis rue de la Perrine, 72120 SAINT CALAIS",47.91673,0.74154,0.83,street,Rue de la Perrine,72120,Saint-Calais,,72269
 72,"2 bis, rue de la Perrine, 72120 Saint-Calais",47.91673,0.74154,0.83,street,Rue de la Perrine,72120,Saint-Calais,,72269
 72,"2 rue Abbé Lelièvre, 72130 FRESNAY SUR SARTHE",48.28448,0.02404,0.86,housenumber,Rue de L Abbe Lelievre,72130,Fresnay-sur-Sarthe,Fresnay-sur-Sarthe,72138
