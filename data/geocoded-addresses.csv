@@ -724,13 +724,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 2A,30 rue du Colonel Colonna d'Ornano 20090 Ajaccio,41.92921,8.73163,0.84,housenumber,Rue Colonel Colonna d’Ornano,20000,Ajaccio,,2A004
 2A,Immeuble Marina 1 avenue Jean Pandolfi 20110 Propriano,41.67491,8.90337,0.53,housenumber,Rue Jean Paul Pandolfi,20110,Propriano,,2A249
 2A,Les jardins de Bodiccione bât C bd Louis Campi 20090 Ajaccio,41.94226,8.74990,0.48,street,Boulevard Louis Campi,20090,Ajaccio,,2A004
-2A,Quatier Salines 20090 Ajaccio,41.93532,8.79063,0.45,street,Lucien,20090,Ajaccio,,2A004
 2A,"Res les Mimosas Bat B, Sagone, 20118 Coggia",42.12062,8.76027,0.34,locality,,20118,Coggia,,2A090
 2A,"Res les jardins de bodiccione batc c, 20090 Ajaccio",41.94315,8.74303,0.56,street,Résidence les Jardins d’Ajaccio,20090,Ajaccio,,2A004
 2A,Rue Vincentello d'Istria 20137 Porto-Vecchio,41.60016,9.27147,0.67,street,Carrughju Vincetellu D'Istria,20137,Porto-Vecchio,,2A247
 2A,Résidence les Mimosas Bât B 20118 Sagone,,,0.00,,,,,,
 2A,Strada di Mazzetta 20137 Porto-Vecchio,41.57904,9.27519,0.96,street,Strada di Mazzetta,20137,Porto-Vecchio,,2A247
 2A,"avenue Jean Pandolfi, Imm Marina, 20110 Propriano",41.67457,8.90112,0.59,street,Rue Jean Paul Pandolfi,20110,Propriano,,2A249
+2A,chemin de Trabacchina 20090 Ajaccio,41.94465,8.75122,0.86,street,Chemin de Trabacchino,20090,Ajaccio,,2A004
 2A,"chemin de Trabacchina, Batiment B, 20090 Ajaccio",41.94465,8.75122,0.86,street,Chemin de Trabacchino,20090,Ajaccio,,2A004
 2A,"les Jardins de Bodiccione Bat C, 20090 Ajaccio",41.94315,8.74303,0.53,street,Résidence les Jardins d’Ajaccio,20090,Ajaccio,,2A004
 2A,"route d'Arca, Res. Sampiero, 20137 Porto-Vecchio",41.57147,9.22505,0.56,street,Traversa d'Arca,20137,Porto-Vecchio,,2A247
