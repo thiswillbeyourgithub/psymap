@@ -76,5 +76,27 @@
     "pinned": "archive",
     "sha256": "92246f2f24ba005e8059ff3ab84ec133f24cdd3a593410a3bacd047b6f6684e0",
     "file": "ght09-repartition-lits-places-2026.html"
+  },
+  "sante-fr-cmp-adultes-saint-girons": {
+    "note": "Santé.fr (ROR) page of the adult CMP of Saint-Girons, without sector code (09G02 in FINESS). Its only phone is the switchboard of the CH Ariège Couserans.",
+    "name": "Fiche « Ch ariege couserans - psychiatrie adulte - cmp - st girons », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CMP adultes de Saint-Girons",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-girons/ch-ariege-couserans-psychiatrie-adulte-cmp-st-girons",
+    "archive_pending": true,
+    "sha256": "9314a4eb2ed83836adf0dda46c8902b2fe383bff222906cdb917741523b62a7d",
+    "file": "sante-fr-cmp-adultes-saint-girons-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cattp-orry-enfants-09i01": {
+    "note": "Santé.fr (ROR) page of the child CATTP Orry of Saint-Girons, code 09I01 in its URL and title; FINESS lists the unit in 09G02 too. First phone kept (the second one is the CH switchboard).",
+    "name": "Fiche « Cattp orry enfants 09i01 » (Saint-Girons), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CATTP enfants Orry (Saint-Girons)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/saint-girons/ch-ariege-couserans-psychiatrie-infanto-juvenile-cattp-st-girons/cattp-orry-enfants-09i01",
+    "archive_pending": true,
+    "sha256": "28c769da6e07d723ec6a88fddb6ac8646ebde418a300544459bd987b06b7a647",
+    "file": "sante-fr-cattp-orry-enfants-09i01-2026.html",
+    "keep_finess": true
   }
 }

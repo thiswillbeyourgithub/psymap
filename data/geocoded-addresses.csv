@@ -199,10 +199,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 08,"place du Baty, 08170 Fumay",49.99165,4.70981,0.96,street,Place du Baty,08170,Fumay,,08185
 09,"14 r des hirondelles, 09300 Lavelanet",42.93252,1.84293,0.63,street,Rue de l'Hirondelle,09300,Lavelanet,,09160
 09,"18 Allées de Villote, 09000 Foix",42.96349,1.60610,0.96,housenumber,Allées de Villote,09000,Foix,,09122
-09,"3, avenue Paul Laffont, 09200 Saint-Girons",42.98529,1.14771,0.96,housenumber,Avenue Paul Laffont,09200,Saint-Girons,,09261
+09,"3 Avenue Paul Laffont, 09200 Saint-Girons",42.98529,1.14771,0.96,housenumber,Avenue Paul Laffont,09200,Saint-Girons,,09261
 09,"4 Chemin de Cailloup, 09100 Pamiers",43.11064,1.60839,0.96,housenumber,Chemin de Cailloup,09100,Pamiers,,09225
 09,"4, chemin de Cailloup, 09100 Pamiers",43.11064,1.60839,0.96,housenumber,Chemin de Cailloup,09100,Pamiers,,09225
-09,"49, rue Joseph Pujol, 09200 Saint-Girons",42.98295,1.14417,0.96,housenumber,Rue Joseph Pujol,09200,Saint-Girons,,09261
+09,"49 Rue Joseph Pujol, 09200 Saint-Girons",42.98295,1.14417,0.96,housenumber,Rue Joseph Pujol,09200,Saint-Girons,,09261
 09,Rue André et Eugène Regagnon 09200 Saint Girons,42.98362,1.14598,0.78,street,Rue Eugene Regagnon,09200,Saint-Girons,,09261
 09,"rue Regagnon, 09200 Saint-Girons",42.98362,1.14598,0.79,street,Rue Eugene Regagnon,09200,Saint-Girons,,09261
 10,"1, Place Bonvalot, 10500 Brienne-le-Château",48.39148,4.52851,0.90,street,Place Bonvalot,10500,Brienne-le-Château,,10064
