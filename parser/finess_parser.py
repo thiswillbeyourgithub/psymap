@@ -162,6 +162,11 @@ FINESS_SOURCE: dict[str, str] = {
 # 1 rue du Docteur Rouyer: "" drops the "CATTP LA FERTE MACE 61G02- CPO
 # ALENCON" (20 rue d'Alençon) and the "CMP L'AIGLE (61I01) - CPO ALENCON" (11
 # rue Porte Rabel).
+# The Lannemezan child psychiatry page lists the CMP Les Tilleuls (34 boulevard
+# des Tilleuls, 05 31 04 00 14) and the CMP/CATTP La Marelle (05 31 04 00 18),
+# transcribed under 65I01: "" drops their FINESS copies deduced as 65G03, "CMP
+# LES TILLEULS PIJ LANNEMEZAN" and "CENTRE LA MARELLE CMP CATTP PIJ BAGNERES"
+# (05 62 91 01 02).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -208,6 +213,8 @@ SECTORS: dict[str, str] = {
     "080001795": "",
     "610790545": "",
     "610789901": "",
+    "650005374": "",
+    "650788391": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

@@ -214,6 +214,13 @@ def test_sector_given_by_a_document() -> None:
     aigle = [{"insee": "61214", "name": "L'Aigle", "parts": [{"a": "61G04", "c": "61I01"}]}]
     rabel = {**row("CMP L'AIGLE (61I01) - CPO ALENCON", dept="61", commune="214", cp="61300 L AIGLE"), "nofinesset": "610789901"}
     assert attach([rabel], aigle, {"61I01"}) == []
+    # The Lannemezan child units Les Tilleuls and La Marelle take the CH page (2025).
+    lannemezan = [{"insee": "65258", "name": "Lannemezan", "parts": [{"a": "65G03", "c": "65I01"}]}]
+    tilleuls = {**row("CMP LES TILLEULS PIJ LANNEMEZAN", dept="65", commune="258", cp="65300 LANNEMEZAN"), "nofinesset": "650005374"}
+    assert attach([tilleuls], lannemezan, {"65G03"}) == []
+    bagneres = [{"insee": "65059", "name": "Bagnères-de-Bigorre", "parts": [{"a": "65G03", "c": "65I01"}]}]
+    marelle = {**row("CENTRE MARELLE CMP CATTP PIJ BAGNERES", dept="65", commune="059", cp="65200 BAGNERES DE BIGORRE"), "nofinesset": "650788391"}
+    assert attach([marelle], bagneres, {"65G03"}) == []
 
 
 def test_split_city() -> None:
