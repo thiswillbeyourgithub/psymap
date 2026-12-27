@@ -1158,10 +1158,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 41,"43, rue Nationale 41140 Noyers-sur-Cher",47.27612,1.40068,0.96,housenumber,Rue Nationale,41140,Noyers-sur-Cher,,41164
 41,"5, rue Condorcet, 41100 Saint-Ouen",47.80922,1.08230,0.96,housenumber,Rue Condorcet,41100,Saint-Ouen,,41226
 41,"50 Rue Florimond Robertet, Blois",47.58092,1.32339,0.97,housenumber,Rue Florimond Robertet,41000,Blois,,41018
-41,"51, rue des Capucins, 41200 Romorantin-Lanthenay",47.35765,1.73395,0.97,housenumber,Rue des Capucins,41200,Romorantin-Lanthenay,,41194
 41,"7, impasse Saint Hilaire, 41500 Mer",47.70024,1.50729,0.62,street,Impasse de la Fontaine Saint Hilaire,41500,Mer,,41136
+41,84 avenue de Paris 41200 Romorantin-Lanthenay,47.38030,1.73698,0.97,housenumber,Avenue de Paris,41200,Romorantin-Lanthenay,,41194
 41,"84 avenue de Paris, Romorantin-Lanthenay",47.38030,1.73698,0.97,housenumber,Avenue de Paris,41200,Romorantin-Lanthenay,,41194
-41,"84, avenue de Paris, 41200 Romorantin-Lanthenay",47.38030,1.73698,0.97,housenumber,Avenue de Paris,41200,Romorantin-Lanthenay,,41194
 41,"85 Rue du Foix, 41000 Blois",47.58005,1.32438,0.97,housenumber,Rue du Foix,41000,Blois,,41018
 41,"85, Ter  Rue du Foix, 41000 Blois",47.57964,1.32367,0.88,housenumber,Rue du Foix,41000,Blois,,41018
 41,Espace Henri Hennet – 51 rue des Capucins 41200 Romorantin-Lanthenay,47.35765,1.73395,0.97,housenumber,Rue des Capucins,41200,Romorantin-Lanthenay,,41194

@@ -23,6 +23,17 @@
     "file": "ch-romorantin-cmp-adulte-2024.html",
     "keep_finess": true
   },
+  "ch-romorantin-cattp-adulte": {
+    "note": "Adult CATTP page of the CH Romorantin-Lanthenay (modified August 2026): Centre Georges Gendre, 84 avenue de Paris, contact 02.54.88.33.00 (the CH switchboard). keep_finess.",
+    "name": "CH Romorantin-Lanthenay",
+    "title": "Le Centre d'Accueil Thérapeutique à Temps Partiel - Adulte",
+    "edition": "août 2026",
+    "url": "https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-adulte/le-centre-daccueil-therapeutique-a-temps-partiel-adulte/",
+    "archive_pending": true,
+    "sha256": "16055f433f6f511f812a3a408d5dd818f476f5fb6b29f3fd68992b09fac0e53c",
+    "file": "ch-romorantin-cattp-adulte-2026-12.html",
+    "keep_finess": true
+  },
   "ch-romorantin-cmp-adolescent": {
     "doc": "ch-romorantin-cmp-adolescent: transcribed_cmps.py (Loir-et-Cher, web page).",
     "name": "CH Romorantin-Lanthenay",
@@ -37,15 +48,14 @@
   },
   "ch-romorantin-cattp-enfant": {
     "doc": "ch-romorantin-cattp-enfant: transcribed_cmps.py (Loir-et-Cher, web page, keep_finess).",
-    "note": "Child and adolescent CATTP page of the CH Romorantin-Lanthenay: four antennas (Contres, Lamotte-Beuvron, Noyers-sur-Cher, Salbris) and one contact line, 02.54.88.36.01 (the call link of the page dials 02 54 88 31 13, the CMP line). keep_finess.",
+    "note": "Child and adolescent CATTP page of the CH Romorantin-Lanthenay (modified December 2026): main site Espace Henri Hennet, 51 rue des Capucins, four antennas (Contres, Lamotte-Beuvron, Noyers-sur-Cher, Salbris) and one contact line, 02.54.88.36.01 (the call link of the page dials 02 54 88 31 13, the CMP line). keep_finess.",
     "name": "CH Romorantin-Lanthenay",
     "title": "Le Centre d'Accueil Thérapeutique à Temps Partiel - Enfant & Adolescent",
-    "edition": "juillet 2024",
+    "edition": "décembre 2026",
     "url": "https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-enfant-adolescent/le-centre-daccueil-therapeutique-a-temps-partiel-enfant-adolescent/",
-    "archive": "https://web.archive.org/web/20240714144950id_/https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-enfant-adolescent/le-centre-daccueil-therapeutique-a-temps-partiel-enfant-adolescent/",
-    "pinned": "archive",
-    "sha256": "557d9efef2abed7d0584ab9c28c14a4d4ec9011b7eb0b367132b7083ac686aa5",
-    "file": "ch-romorantin-cattp-enfant-2024.html",
+    "archive_pending": true,
+    "sha256": "27ee663224e1be178dd28d214cf1d62e1490cc0a005f5f9562e0e53462c58c6e",
+    "file": "ch-romorantin-cattp-enfant-2026-12.html",
     "keep_finess": true
   },
   "ch-blois-pedopsychiatrie": {
