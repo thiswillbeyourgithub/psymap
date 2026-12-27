@@ -702,6 +702,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 29,"56 rue de Saint-Mathieu, 29290 Saint-Renan",48.43034,-4.62337,0.90,housenumber,Rue Saint Mathieu,29290,Saint-Renan,,29260
 29,"6 ter rue Émile Zola, 29390 Scaër",48.02677,-3.70263,0.87,housenumber,Rue Emile Zola,29390,Scaër,,29274
 29,"6, quai Anatole France, 29770 Audierne",48.02376,-4.53775,0.96,housenumber,Quai Anatole France,29770,Audierne,Audierne,29003
+29,"6, rue Duguesclin, 29270 Carhaix",48.27321,-3.58473,0.68,housenumber,Rue Dugueclin,29270,Carhaix-Plouguer,,29024
 29,"61 Rue de Trégunc, 29900 Concarneau",47.86618,-3.90232,0.97,housenumber,Rue de Trégunc,29900,Concarneau,,29039
 29,"7 rue Henri Moissan, 29200 Brest",48.38308,-4.50439,0.97,housenumber,Rue Henri Moissan,29200,Brest,,29019
 29,"7 rue Madeleine Lagadec, 29150 Briec de l'Odet",48.10273,-4.00299,0.64,housenumber,Rue Madeleine Lagadec,29510,Briec,,29020
