@@ -98,7 +98,7 @@
     "keep_finess": true
   },
   "epsm-caen-annuaire-structures": {
-    "doc": "epsm-caen-annuaire-structures, epsm-caen-pole-pedopsychiatrie: transcribed_cmps.py (Calvados, web pages).",
+    "doc": "epsm-caen-annuaire-structures, epsm-caen-pole-pedopsychiatrie, epsm-caen-pole-adulte-2026: transcribed_cmps.py (Calvados, web pages).",
     "note": "Calvados. EPSM Caen : annuaire des structures (adultes, sans code ; secteurs nommés par la page du pôle adulte) et page du pôle de pédopsychiatrie (services sans code, code par commune ; keep_finess garde les CATTP). Web pages.",
     "name": "EPSM Caen",
     "title": "Annuaire des structures",
@@ -119,6 +119,15 @@
     "sha256": "a8c82481bf56cd9cd6bbff1c339738a14602383eba19b9ff2b27f80994b0ccb3",
     "file": "epsm-caen-pole-pedopsychiatrie-2026.html",
     "keep_finess": true
+  },
+  "epsm-caen-pole-adulte-2026": {
+    "name": "EPSM Caen",
+    "title": "Pôle de psychiatrie adulte",
+    "edition": "décembre 2026",
+    "url": "https://epsm-caen.fr/lepsm-caen/les-poles-dactivites/pole-caen-secteurs-caen-et-caen-plaine/",
+    "archive_pending": true,
+    "sha256": "fd50c21958e581ad423a19eaee3c054f1945da9f6746e84f07323992abf216ad",
+    "file": "epsm-caen-pole-adulte-2026.html"
   },
   "ch-ab-cmpea-herouville": {
     "doc": "ch-ab-cmpea-herouville, ch-ab-cmpea-aunay: transcribed_cmps.py (Calvados, web pages, keep_finess).",

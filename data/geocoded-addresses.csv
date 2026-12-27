@@ -378,7 +378,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 14,"18 rue des Carmélites, 14000 Caen",49.18063,-0.35953,0.97,housenumber,Rue des Carmélites,14000,Caen,,14118
 14,"18 rue du Général Leclerc, 14170 Saint-Pierre-en-Auge",49.02091,-0.03317,0.96,housenumber,Rue du Général Leclerc,14170,Saint-Pierre-en-Auge,Saint-Pierre-sur-Dives,14654
 14,"18, rue Saint Gerbold, 14000 Caen",49.17112,-0.39402,0.97,housenumber,Rue Saint-Gerbold,14000,Caen,,14118
-14,"18, rue Thouret, 14130 Pont-l'Évêque",49.28751,0.18690,0.96,housenumber,Rue Thouret,14130,Pont-l'Évêque,Pont-l'Evêque,14514
 14,"18, rue du General Leclerc, 14170 Saint-Pierre-en-Auge",49.02091,-0.03317,0.96,housenumber,Rue du Général Leclerc,14170,Saint-Pierre-en-Auge,Saint-Pierre-sur-Dives,14654
 14,"2, rue Molière, 14110 Condé-en-Normandie",48.84276,-0.55838,0.96,housenumber,Rue Molière,14110,Condé-en-Normandie,Condé-sur-Noireau,14174
 14,"270 rue des Acres, 14500 Vire Normandie",48.84133,-0.89611,0.97,housenumber,Rue des Acres,14500,Vire Normandie,Vire,14762
@@ -404,6 +403,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 14,"Boulevard Bercagnes, 14700 Falaise",48.89155,-0.20494,0.85,street,Boulevard des Bercagnes,14700,Falaise,,14258
 14,"Centre hospitalier, 6 boulevard des Bercagnes, 14700 Falaise",48.89155,-0.20494,0.90,street,Boulevard des Bercagnes,14700,Falaise,,14258
 14,"La Haute Folie, 14200 Hérouville-Saint-Clair",49.19939,-0.34103,0.96,street,La Haute Folie,14200,Hérouville-Saint-Clair,,14327
+14,"Le Pré 2, 2 place Maréchal Foch, 14130 Pont-l'Évêque",49.28607,0.18763,0.74,housenumber,Place du Maréchal Foch,14130,Pont-l'Évêque,Pont-l'Evêque,14514
 14,"Maison des services, 31 rue de Vire, 14260 Aunay-sur-Odon",49.01680,-0.63727,0.96,housenumber,Rue de Vire,14260,Les Monts d'Aunay,Aunay-sur-Odon,14027
 14,chemin de la Plane 14130 Saint-Gatien-des-Bois,49.38289,0.20226,0.94,street,Chemin de la Plane,14130,Saint-Gatien-des-Bois,,14578
 14,"chemin du Gros Hetre, 14100 Lisieux",49.15276,0.24777,0.97,street,Chemin du Gros Hêtre,14100,Lisieux,,14366
