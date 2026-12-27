@@ -270,6 +270,29 @@
     "file": "fhf-ch-st-nazaire-cmp-enfants-saint-nazaire-2026.html",
     "keep_finess": true
   },
+  "chsn-pole-e-psychiatrie-2019": {
+    "doc": "chsn-*: commune_checks.py (Pôle E page) and transcribed_cmps.py (sector page, keep_finess).",
+    "note": "CH de Saint-Nazaire pages of its adult psychiatry pole, 2019 Wayback captures (the current site no longer has them). The CH numbers its adult sectors 1 to 3 (FHF fiches: 1 Brière, 2 Presqu'île, 3 Estuaire Côte de Jade), no code: sector 3 is 44G15, the ANAP sector of its CMP L'Horizon (Saint-Michel-Chef-Chef), so the Pôle E page puts Trignac and Montoir-de-Bretagne in 44G15. Its other areas (Brière, Presqu'île Guérandaise, Côte de Jade) are zones, not lists: left out. The sector 1 page gives the intersectoral CMP Le Sémaphore (sectors 1 to 3), absent from the FHF fiches.",
+    "name": "Page « Pôle E » (psychiatrie adulte), CH de Saint-Nazaire, juin 2019",
+    "title": "CH de Saint-Nazaire, Pôle E",
+    "edition": "juin 2019",
+    "url": "https://www.hopital-saintnazaire.fr/activites-medicales/pole-e-psychiatrie.html",
+    "archive": "https://web.archive.org/web/20190629124832id_/https://www.hopital-saintnazaire.fr/activites-medicales/pole-e-psychiatrie.html",
+    "pinned": "archive",
+    "sha256": "29c58031c9611743c160cec203c484e7ce35ecdebb538b2648760b4568527c5c",
+    "file": "chsn-pole-e-psychiatrie-2019.html"
+  },
+  "chsn-psychiatrie-secteur-1-2019": {
+    "name": "Page « Secteur 1 : Saint-Nazaire Centre et Brière » (Pôle E), CH de Saint-Nazaire, décembre 2019",
+    "title": "CH de Saint-Nazaire, Secteur 1 : Saint-Nazaire Centre et Brière",
+    "edition": "décembre 2019",
+    "url": "https://www.hopital-saintnazaire.fr/activites-medicales/pole-de-psychiatrie-adultes/secteur-1-saint-nazaire-centre-et-briere.317.html",
+    "archive": "https://web.archive.org/web/20191201102654id_/https://www.hopital-saintnazaire.fr/activites-medicales/pole-de-psychiatrie-adultes/secteur-1-saint-nazaire-centre-et-briere.317.html",
+    "pinned": "archive",
+    "sha256": "fc74aa167283924ff6eb946dd56b1768c95fcc7c5524325a9b0490c27b7ed032",
+    "file": "chsn-psychiatrie-secteur-1-2019.html",
+    "keep_finess": true
+  },
   "sante-fr-cmpea-ancenis-apsyades-44i01": {
     "name": "Fiche « CMPEA d'Ancenis-Saint-Géréon (Les Apsyades) », Santé.fr, décembre 2026",
     "title": "Santé.fr, CMPEA d'Ancenis-Saint-Géréon (Les Apsyades) (44I01)",

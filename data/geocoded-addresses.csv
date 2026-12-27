@@ -1220,6 +1220,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 44,"16 Rue d’anjou, 44430 Le Loroux-Bottereau",47.23711,-1.34359,0.96,housenumber,Rue d’anjou,44430,Le Loroux-Bottereau,,44084
 44,"16, rue d'Anjou, 44430 Le Loroux-Bottereau",47.23711,-1.34359,0.96,housenumber,Rue d’anjou,44430,Le Loroux-Bottereau,,44084
 44,"169A, Boulevard Jules Verne, 44093 Nantes Cedex 1",47.24065,-1.52977,0.72,street,Boulevard Jules Verne,44300,Nantes,,44109
+44,17 rue Calmette - Saint-Nazaire,42.66765,2.99253,0.85,street,Rue Calmette,66570,Saint-Nazaire,,66186
 44,17 rue Calmette 44600 Saint-Nazaire,47.27542,-2.23909,0.66,housenumber,Rue du Docteur Albert Calmette,44600,Saint-Nazaire,,44184
 44,"17, rue Calmettes, 44600 Saint-Nazaire",47.27542,-2.23909,0.62,housenumber,Rue du Docteur Albert Calmette,44600,Saint-Nazaire,,44184
 44,"17, rue du Dr Albert Calmette, 44600 Saint-Nazaire",47.27542,-2.23909,0.85,housenumber,Rue du Docteur Albert Calmette,44600,Saint-Nazaire,,44184
