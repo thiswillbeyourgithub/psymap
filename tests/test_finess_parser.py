@@ -196,6 +196,10 @@ def test_sector_given_by_a_document() -> None:
     cosne = [{"insee": "03084", "name": "Cosne-d'Allier", "parts": [{"a": "03G06", "c": "03I03"}]}]
     bois = {**row("CMP ENFANTS COSNE D'ALLIER", dept="03", commune="084", cp="03430 COSNE D ALLIER"), "nofinesset": "030008262"}
     assert attach([bois], cosne, {"03I03"}) == []
+    # The Saint-Geniez-d'Olt adult CMP takes the CH Sainte-Marie list (2025).
+    geniez = [{"insee": "12224", "name": "Saint-Geniez-d'Olt-et-d'Aubrac", "parts": [{"a": "12G02", "c": "12I01"}]}]
+    tuiliere = {**row("CMP ADULTES ST GENIEZ OLT CH MARIE", dept="12", commune="224", cp="12130 ST GENIEZ D OLT ET D AUBRA"), "nofinesset": "120005764"}
+    assert attach([tuiliere], geniez, {"12G02"}) == []
 
 
 def test_split_city() -> None:

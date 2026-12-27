@@ -150,6 +150,9 @@ FINESS_SOURCE: dict[str, str] = {
 # The Santé.fr card of the child CMP of Cosne-d'Allier (December 2026) puts it
 # at 4 place du Coq Chantant: "" drops the "CMP ENFANTS COSNE D'ALLIER"
 # (03I03), "cht du Petit Bois".
+# The CH Sainte-Marie list of its sites (December 2025) puts the Saint-Geniez-
+# d'Olt adult CMP at Lotissement Vidal, avenue d'Espalion: "" drops the "CMP
+# ADULTES ST GENIEZ OLT CH MARIE" (12G02, 19 rue de la Tuilière).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -191,6 +194,7 @@ SECTORS: dict[str, str] = {
     "810012401": "",
     "110003308": "",
     "030008262": "",
+    "120005764": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

@@ -99,6 +99,28 @@
     "file": "sante-fr-cattp-adultes-clinique-sainte-marie-rodez-2026.html",
     "keep_finess": true
   },
+  "chsm-rodez-ou-consulter": {
+    "note": "List of the consultation sites of the CH Sainte-Marie and the other Association Hospitalière Sainte-Marie hospitals (modified December 2025), without sector code: the code comes from the FINESS unit at the same place (keep_finess).",
+    "name": "Page « Où consulter ? », Service public de psychiatrie de l'Aveyron (CH Sainte-Marie de Rodez), décembre 2025",
+    "title": "CH Sainte-Marie de Rodez, Où consulter ?",
+    "edition": "décembre 2025",
+    "url": "https://www.chsmrodez.ahsm.fr/ou-consulter/",
+    "archive_pending": true,
+    "sha256": "a6223d726003c7b1d9d79999abf8224d2d32022458339d1b561e2d439f01840c",
+    "file": "chsm-rodez-ou-consulter-2026-12.html",
+    "keep_finess": true
+  },
+  "sante-fr-cattp-adultes-naucelle": {
+    "note": "Santé.fr (ROR) page of the adult CATTP of the CH Sainte-Marie in Naucelle (modified November 2026), without sector code (12G03 in FINESS).",
+    "name": "Fiche « Ch ste marie - psychiatrie adulte - cattp - naucelle », Santé.fr, novembre 2026",
+    "title": "Santé.fr, CATTP adultes de Naucelle (CH Sainte-Marie)",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/naucelle/ch-ste-marie-psychiatrie-adulte-cattp-naucelle",
+    "archive_pending": true,
+    "sha256": "d40f7116022345503cd2950fccfe98baea3d098c843fc15de81af5f913b13372",
+    "file": "sante-fr-cattp-adultes-naucelle-2026-12.html",
+    "keep_finess": true
+  },
   "ch-millau-les-sites": {
     "note": "CH Millau list of its sites, without sector code (12G05 in FINESS). Gives the phone of the adult CMP, rue du Printemps, that the FINESS unit lacks.",
     "name": "Page « Les sites » du Centre hospitalier de Millau, août 2026",

@@ -248,14 +248,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 12,"15, boulevard de l'Ayrolle, 12100 Millau",44.09902,3.07754,0.97,housenumber,Boulevard de l'Ayrolle,12100,Millau,,12145
 12,"16 Avenue de la Vallée du Tarn, 12170 Réquista",44.03102,2.53542,0.95,housenumber,Avenue de la Vallée du Tarn,12170,Réquista,,12197
 12,"16 av st pierre, 12500 Espalion",44.52068,2.75817,0.65,housenumber,Avenue de Saint-Pierre,12500,Espalion,,12096
-12,"19, rue de la Tuiliere, 12130 Saint Geniez d'Olt et d'Aubrac",44.46393,2.97374,0.96,housenumber,Rue de la Tuilière,12130,Saint Geniez d'Olt et d'Aubrac,Saint-Geniez-d'Olt,12224
 12,"2 Rue de Lisbonne, 12000 Rodez",44.35986,2.55961,0.96,housenumber,Rue de Lisbonne,12000,Rodez,,12202
 12,"24 Rue Émile Maruéjouls, 12700 Capdenac-Gare",44.57315,2.08045,0.96,housenumber,Rue Émile Maruéjouls,12700,Capdenac-Gare,,12052
-12,"3, rue du Champ Prieur, 12100 Millau",44.09819,3.08274,0.89,housenumber,Rue du Champ du Prieur,12100,Millau,,12145
+12,32 avenue Caylet 12200 VILLEFRANCHE-DE-ROUERGUE,44.34065,2.03222,0.85,housenumber,Avenue Joseph Caylet,12200,Villefranche-de-Rouergue,,12300
 12,"32, avenue Caylet, 12200 Villefranche-de-Rouergue",44.34065,2.03222,0.85,housenumber,Avenue Joseph Caylet,12200,Villefranche-de-Rouergue,,12300
 12,"4, rue Georges Buchens, 12500 Espalion",44.51871,2.75949,0.95,housenumber,Rue Georges Buchens,12500,Espalion,,12096
-12,"5 bis, avenue de l'Etang, 12800 Naucelle",44.19366,2.34282,0.81,street,Avenue de l’Etang,12800,Naucelle,,12169
-12,"5 bis, route de l'Etang, 12800 Naucelle",44.19366,2.34282,0.62,street,Avenue de l’Etang,12800,Naucelle,,12169
+12,5 bis avenue de l’Etang 12800 NAUCELLE,44.19366,2.34282,0.81,street,Avenue de l’Etang,12800,Naucelle,,12169
+12,"5 bis rte de l’etang, 12800 Naucelle",44.19366,2.34282,0.65,street,Avenue de l’Etang,12800,Naucelle,,12169
 12,"53, avenue Caylet, 12200 Villefranche-de-Rouergue",44.33830,2.03288,0.85,housenumber,Avenue Joseph Caylet,12200,Villefranche-de-Rouergue,,12300
 12,"6, rue Seguret Saincric, 12000 Rodez",44.35223,2.57100,0.89,housenumber,Rue de Séguret Saincric,12000,Rodez,,12202
 12,"69 Boulevard de Verdun, 12400 Saint-Affrique",43.95821,2.88376,0.96,housenumber,Boulevard de Verdun,12400,Saint-Affrique,,12208
@@ -264,6 +263,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 12,"9 Rue Abbe Bessou, 12000 Rodez",44.35023,2.57168,0.96,housenumber,Rue Abbe Bessou,12000,Rodez,,12202
 12,"9, rue Maurice Bompard, 12027 Rodez",44.34995,2.57922,0.72,housenumber,Rue Maurice Bompart,12000,Rodez,,12202
 12,"Avenue de l’Hopital, 12000 Rodez",44.35999,2.55542,0.96,street,Avenue de l’Hopital,12000,Rodez,,12202
+12,"Lotissement Vidal, Avenue d'Espalion, 12130 SAINT-GENIEZ D'OLT",44.46141,2.96808,0.68,street,Avenue d'Espalion,12130,Saint Geniez d'Olt et d'Aubrac,Saint-Geniez-d'Olt,12224
+12,Rue du champ du Prieur à Millau,44.09839,3.08448,0.91,street,Rue du Champ du Prieur,12100,Millau,,12145
 12,"avenue de l Hopital, 12000 Rodez",44.35999,2.55542,0.96,street,Avenue de l’Hopital,12000,Rodez,,12202
 13,"1 Rue Sainte-Agnès, 13004 Marseille",43.31415,5.40810,0.91,street,Rue sainte agnes,13004,Marseille,,13204
 13,"1, avenue Jean Estienne Constant, 13127 Vitrolles",43.43948,5.25623,0.91,housenumber,Avenue Jean Etienne Constant,13127,Vitrolles,,13117
@@ -478,16 +479,16 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 18,"12 Route de Culan, 18200 Orval",46.72507,2.48696,0.96,housenumber,Route de Culan,18200,Orval,,18172
 18,"12, impasse Route de Culan, 18200 Orval",46.72558,2.48661,0.87,street,Impasse Route de Culan,18200,Orval,,18172
 18,"14, rue du Champ de Foire, 18800 Baugy",47.08258,2.73150,0.95,housenumber,Rue du Champ de Foire,18800,Baugy,Baugy,18023
-18,"2, rue de la Fonderie, 18160 Lignières",46.75267,2.17505,0.95,housenumber,Rue de la Fonderie,18160,Lignières,,18127
 18,2 rue de la fonderie 18160 LIGNIERES,46.75267,2.17505,0.95,housenumber,Rue de la Fonderie,18160,Lignières,,18127
+18,"2, rue de la Fonderie, 18160 Lignières",46.75267,2.17505,0.95,housenumber,Rue de la Fonderie,18160,Lignières,,18127
 18,"23 Rue Sainte Anne, 18700 Aubigny-sur-Nère",47.48575,2.44123,0.96,housenumber,Rue Sainte Anne,18700,Aubigny-sur-Nère,,18015
 18,"34, rue Louise Michel, 18000 Bourges",47.10742,2.40716,0.97,housenumber,Rue Louise Michel,18000,Bourges,,18033
 18,38 rue de la Croix Blanche - 18600 Sancoins,46.82933,2.91797,0.96,housenumber,Rue de la Croix Blanche,18600,Sancoins,,18242
 18,38 rue de la croix blanche 18600 SANCOINS,46.82933,2.91797,0.96,housenumber,Rue de la Croix Blanche,18600,Sancoins,,18242
 18,"43, avenue de la Republique, 18200 Saint-Amand-Montrond",46.72953,2.50939,0.97,housenumber,Avenue de la République,18200,Saint-Amand-Montrond,,18197
 18,"5, avenue Gabriel Dordain, 18400 Saint-Florent-sur-Cher",46.99410,2.24894,0.93,street,Avenue Gabriel Dordain,18400,Saint-Florent-sur-Cher,,18207
-18,"7 Route d’Amigny, 18300 Sancerre",47.32864,2.82837,0.95,housenumber,Route d'Amigny,18300,Sancerre,,18241
 18,"5, rue Gabriel Dordain 18400 SAINT FLORENT",46.99410,2.24894,0.69,street,Avenue Gabriel Dordain,18400,Saint-Florent-sur-Cher,,18207
+18,"7 Route d’Amigny, 18300 Sancerre",47.32864,2.82837,0.95,housenumber,Route d'Amigny,18300,Sancerre,,18241
 18,"7, route d Amigny, 18300 Sancerre",47.32864,2.82837,0.95,housenumber,Route d'Amigny,18300,Sancerre,,18241
 18,"7, rue du General Gustave Ferrie, 18000 Bourges",47.09237,2.39237,0.80,housenumber,Rue du Général Ferrié,18000,Bourges,,18033
 18,"77, rue Louis Mallet, 18000 Bourges",47.07987,2.38105,0.98,housenumber,Rue Louis Mallet,18000,Bourges,,18033

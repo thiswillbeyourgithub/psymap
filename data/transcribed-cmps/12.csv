@@ -8,4 +8,9 @@ sante-fr-cmp-adulte-capdenac-gare-12g04,0,12G04,CMP adulte de Capdenac-Gare,"24 
 sante-fr-cmp-infanto-juvenile-saint-affrique-12i02,0,12I02,CMP infanto-juvénile de Saint-Affrique,"69 pl du general leclerc, 12400 Saint-affrique",05 65 60 61 06,
 sante-fr-cattp-adultes-rodez,0,12G01,CATTP adultes de Rodez (CH Sainte-Marie),"9 Rue Abbe Bessou, 12000 Rodez",05 65 73 37 50,
 sante-fr-cattp-adultes-clinique-sainte-marie-rodez,0,12G01,CATTP adultes rue de Lisbonne (clinique Sainte-Marie),"2 Rue de Lisbonne, 12000 Rodez",05 65 73 86 11,FINESS l'enregistre comme CATTG.
+chsm-rodez-ou-consulter,0,12G02,CMP adultes de Saint-Geniez-d'Olt (CH Sainte-Marie),"Lotissement Vidal, Avenue d'Espalion, 12130 SAINT-GENIEZ D'OLT",05 65 70 24 60,"FINESS le place encore au 19 rue de la Tuilière, même numéro."
+chsm-rodez-ou-consulter,0,12G03,CMP adultes de Naucelle (CH Sainte-Marie),5 bis avenue de l’Etang 12800 NAUCELLE,05 65 71 29 31,FINESS donne le 05 65 71 29 11.
+chsm-rodez-ou-consulter,0,12G03,CMP adultes de Villefranche-de-Rouergue (CH Sainte-Marie),32 avenue Caylet 12200 VILLEFRANCHE-DE-ROUERGUE,05 65 65 15 15,FINESS donne le 05 65 81 16 90.
+sante-fr-cattp-adultes-naucelle,0,12G03,CATTP adultes de Naucelle (CH Sainte-Marie),"5 bis rte de l’etang, 12800 Naucelle",05 65 71 29 31,"Même numéro que le CMP voisin, FINESS donne le 05 65 71 10 90."
 ch-millau-les-sites,0,12G05,Centre médico-psychologique adulte de Millau,148 rue du printemps à Millau,05 65 59 53 82,Numéro du secrétariat.
+ch-millau-les-sites,0,12G05,CATTP adultes de Millau (CH Millau),Rue du champ du Prieur à Millau,05 65 59 54 56,"FINESS l'enregistre comme CATTG au 3 rue du Champ Prieur, avec le 05 65 60 54 56."
