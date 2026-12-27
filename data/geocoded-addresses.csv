@@ -1917,10 +1917,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 69,"136, rue Louis Becker, 69100 Villeurbanne",45.76525,4.87742,0.98,housenumber,Rue Louis Becker,69100,Villeurbanne,,69266
 69,162 Grande Rue 69600 Oullins,45.71340,4.80500,0.98,housenumber,Grande Rue,69600,Oullins-Pierre-Bénite,Oullins,69149
 69,"19 Route de Genas, 69680 Chassieu",45.73735,4.97257,0.97,housenumber,Route de Genas,69680,Chassieu,,69271
-69,"19, rue Jacqueline Auriol, 69008 Lyon 8e",45.73415,4.87530,0.89,housenumber,Rue Jacqueline Auriol,69008,Lyon,,69388
+69,19 rue Jacqueline Auriol 69008 Lyon,45.73415,4.87530,0.97,housenumber,Rue Jacqueline Auriol,69008,Lyon,,69388
 69,2 Quai du Commerce 69009 Lyon,45.78509,4.81268,0.97,housenumber,Quai du Commerce,69009,Lyon,,69389
+69,2 avenue Marie-Thérèse Prost 69250 Neuville sur Saône,45.87713,4.84187,0.95,housenumber,Avenue Marie-Thérèse Prost,69250,Neuville-sur-Saône,,69143
 69,2 bis avenue Marcel Cachin 69200 Vénissieux,45.69331,4.87590,0.91,housenumber,Avenue Marcel Cachin,69200,Vénissieux,,69259
-69,"2, avenue Marie-Therese Prost, 69250 Neuville-sur-Saône",45.87713,4.84187,0.95,housenumber,Avenue Marie-Thérèse Prost,69250,Neuville-sur-Saône,,69143
 69,"20, boulevard des Droits de l'Homme, 69120 Vaulx-en-Velin",45.76304,4.93309,0.97,housenumber,Boulevard des Droits de l'Homme,69120,Vaulx-en-Velin,,69256
 69,21 rue Jules Ferry 69200 Vénissieux,45.69893,4.88620,0.97,housenumber,Rue Jules Ferry,69200,Vénissieux,,69259
 69,"215, route de Vienne, 69008 Lyon 8e",45.73088,4.85373,0.89,housenumber,Route de Vienne,69008,Lyon,,69388
@@ -1930,15 +1930,16 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 69,26 rue des Fayettes 69400  Villefranche s/s,45.98975,4.71894,0.82,housenumber,Rue des Fayettes,69400,Villefranche-sur-Saône,,69264
 69,278 rue de l’Ancienne Distillerie 69400 Gleizé,45.99734,4.70149,0.96,housenumber,Rue de l’Ancienne Distillerie,69400,Gleizé,,69092
 69,3 rue de Selins 69360 Saint-Symphorien-d'Ozon,45.62998,4.85467,0.96,housenumber,Rue de Selins,69360,Saint-Symphorien-d'Ozon,,69291
-69,"30, rue Edouard Nieuport, 69008 Lyon 8e",45.73380,4.87623,0.89,housenumber,Rue Edouard Nieuport,69008,Lyon,,69388
+69,30 rue Edouard Nieuport 69008 Lyon,45.73380,4.87623,0.97,housenumber,Rue Edouard Nieuport,69008,Lyon,,69388
 69,33 rue d'Yvours 69540 Irigny,45.68836,4.82668,0.86,street,Rue d'Yvours,69540,Irigny,,69100
-69,"35, rue Jean Broquin, 69100 Villeurbanne",45.76834,4.86521,0.97,housenumber,Rue Jean Broquin,69100,Villeurbanne,,69266
+69,35 rue Jean Broquin 69100 Villeurbanne,45.76834,4.86521,0.97,housenumber,Rue Jean Broquin,69100,Villeurbanne,,69266
 69,37 rue de la Madeleine 69007 Lyon,45.74701,4.84811,0.97,housenumber,Rue de la Madeleine,69007,Lyon,,69387
+69,4 6 et 6 bis rue Jean Sarrazin 69008 Lyon,45.73417,4.86912,0.75,housenumber,Rue Jean Sarrazin,69008,Lyon,,69388
 69,"4 rue E. Quinet, 69500 Bron",45.73590,4.90969,0.78,housenumber,Rue Edgar Quinet,69500,Bron,,69029
 69,"4, rue Jean Sarrazin, 69008 Lyon 8e",45.73461,4.86912,0.89,housenumber,Rue Jean Sarrazin,69008,Lyon,,69388
-69,"42, avenue Georges Pompidou, 69003 Lyon 3e",45.75920,4.86744,0.90,housenumber,Avenue Georges Pompidou,69003,Lyon,,69383
+69,"40,42 avenue Georges Pompidou 69003 Lyon",45.75920,4.86744,0.90,housenumber,Avenue Georges Pompidou,69003,Lyon,,69383
+69,"44 Rue Feuillat, 69003 Lyon",45.74947,4.87554,0.98,housenumber,Rue Feuillat,69003,Lyon,,69383
 69,44 rue Roger Salengro 69700 Givors,45.58440,4.77143,0.97,housenumber,Rue Roger Salengro,69700,Givors,,69091
-69,"44, rue Feuillat, 69003 Lyon 3e",45.74947,4.87554,0.88,housenumber,Rue Feuillat,69003,Lyon,,69383
 69,46 rue Gaston Salet 69170 Tarare,45.89718,4.43064,0.96,housenumber,Rue GASTON SALET,69170,Tarare,,69243
 69,47 rue Etienne Dolet 69170 Tarare,45.89431,4.43860,0.96,housenumber,Rue ETIENNE DOLET,69170,Tarare,,69243
 69,49/51 Rue des Docks 69009 Lyon,45.78887,4.81343,0.88,housenumber,Rue des Docks,69009,Lyon,,69389
@@ -1947,8 +1948,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 69,5 rue Antoine Gravallon 69190 Saint Fons,45.70508,4.86208,0.82,housenumber,Avenue Antoine Gravallon,69190,Saint-Fons,,69199
 69,5 rue Edith Piaf 69009 Lyon,45.78747,4.79413,0.96,housenumber,Rue Edith Piaf,69009,Lyon,,69389
 69,5 rue Jean Bajard 69310 Pierre-Bénite,45.69927,4.81688,0.96,housenumber,Rue Jean Bajard,69310,Oullins-Pierre-Bénite,Pierre-Bénite,69149
+69,5 rue Mélina Mercouri 69330 Meyzieu,45.76640,5.01166,0.96,housenumber,Rue Mélina Mercouri,69330,Meyzieu,,69282
 69,"5, rue Edith Piaf 69009 Lyon",45.78747,4.79413,0.96,housenumber,Rue Edith Piaf,69009,Lyon,,69389
-69,"5, rue Melina Mercouri, 69330 Meyzieu",45.76640,5.01166,0.96,housenumber,Rue Mélina Mercouri,69330,Meyzieu,,69282
 69,"5, rue Pizay, 69001 Lyon 1er",45.76692,4.83514,0.82,housenumber,Rue Pizay,69001,Lyon,,69381
 69,50 rue de Marseille 69007 Lyon,45.75144,4.83964,0.98,housenumber,Rue de Marseille,69007,Lyon,,69387
 69,52 chemin de l'hôpital 69930 Saint-Laurent-de-Chamousset,45.73932,4.46626,0.95,housenumber,chemin de l'hôpital,69930,Saint-Laurent-de-Chamousset,,69220
@@ -1958,13 +1959,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 69,6 place du 8 mai 69420 Condrieu,45.46406,4.76839,0.82,housenumber,Place du 8 Mai 1945,69420,Condrieu,,69064
 69,6 rue Hospice 69240 Thizy-les-Bourgs,46.02900,4.31277,0.84,housenumber,rue de l hospice,69240,Thizy-les-Bourgs,Thizy,69248
 69,6 rue des Alouettes 69008 Lyon,45.74153,4.87017,0.97,housenumber,Rue des Alouettes,69008,Lyon,,69388
-69,"6, rue Jean Sarrazin, 69008 Lyon 8e",45.73447,4.86951,0.89,housenumber,Rue Jean Sarrazin,69008,Lyon,,69388
+69,6 rue des Pierres Plantées 69001 Lyon,45.77381,4.83209,0.96,housenumber,Rue des Pierres Plantées,69001,Lyon,,69381
 69,"6, rue des Alouettes, 69008 Lyon 8e",45.74153,4.87017,0.89,housenumber,Rue des Alouettes,69008,Lyon,,69388
-69,"6, rue des Pierres Plantees, 69001 Lyon 1er",45.77381,4.83209,0.87,housenumber,Rue des Pierres Plantées,69001,Lyon,,69381
 69,62 avenue de l'Europe 69140 Rillieux-la-Pape,45.81806,4.90373,0.97,housenumber,Avenue de l'Europe,69140,Rillieux-la-Pape,,69286
 69,691 Rue des Echarmeaux  69430 Beaujeu,46.16059,4.57673,0.96,housenumber,Rue des Écharmeaux,69430,Beaujeu,,69018
 69,7 rue des Anciennes Tanneries 69600 Oullins,45.71503,4.81825,0.91,street,Rue des Anciennes Tanneries,69600,Oullins-Pierre-Bénite,Oullins,69149
-69,"70, rue Etienne Richerand, 69003 Lyon 3e",45.75851,4.86584,0.90,housenumber,Rue Etienne Richerand,69003,Lyon,,69383
+69,70 rue Etienne Richerand 69003 Lyon,45.75851,4.86584,0.97,housenumber,Rue Etienne Richerand,69003,Lyon,,69383
 69,71 rue François Peissel 69300 Caluire,45.79610,4.84152,0.79,housenumber,Rue François Peissel,69300,Caluire-et-Cuire,,69034
 69,72 route de Vienne 69320 Feyzin,45.67111,4.86001,0.97,housenumber,Route de Vienne,69320,Feyzin,,69276
 69,77 rue Maryse Bastié 69008 Lyon,45.73282,4.87405,0.98,housenumber,Rue Maryse Bastié,69008,Lyon,,69388

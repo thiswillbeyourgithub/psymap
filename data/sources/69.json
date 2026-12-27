@@ -370,5 +370,61 @@
     "pinned": "archive",
     "sha256": "aa82ba88bfa40be141aa675ae7bbefd6d459515f65a651211d8be39c65929241",
     "file": "sjd-cmp-pierre-benite-2026.pdf"
+  },
+  "vinatier-annuaire-lyon-1": {
+    "doc": "vinatier-annuaire-*, sante-fr-cattg-esm-lacassagne-lyon: transcribed_cmps.py (Rhône, web pages, keep_finess).",
+    "note": "Rhône, unités du pôle personnes âgées de Pierres Plantées (69G01).",
+    "name": "Annuaire des structures du CH Le Vinatier, commune « Lyon 1er », consultée en décembre 2026",
+    "title": "CH Le Vinatier, annuaire des structures (Lyon 1er)",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-le-vinatier.fr/annuaires/structures-539/list/Structure.html?publicType=0&zoneId=1&structureType=0&no_cache=1",
+    "archive_pending": true,
+    "sha256": "12ad0412e3a93e7a15d46a331965f44600d01bcedea106e85ab5cf3f774f38f6",
+    "file": "vinatier-annuaire-lyon-1-2026.html",
+    "keep_finess": true
+  },
+  "vinatier-annuaire-lyon-6-p1": {
+    "note": "Rhône, unités adultes et personnes âgées des 69G03 et 69G05.",
+    "name": "Annuaire des structures du CH Le Vinatier, commune « Lyon 6e » (page 1), consultée en décembre 2026",
+    "title": "CH Le Vinatier, annuaire des structures (Lyon 6e, page 1)",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-le-vinatier.fr/annuaires/structures-539/list/Structure.html?publicType=0&zoneId=6&structureType=0&no_cache=1",
+    "archive_pending": true,
+    "sha256": "99e5592359cf842290c51a0319c1ed2a1c89885725335496c2926d2ceee81054",
+    "file": "vinatier-annuaire-lyon-6-p1-2026.html",
+    "keep_finess": true
+  },
+  "vinatier-annuaire-lyon-6-p2": {
+    "note": "Rhône, SOREHA rue Jean Sarrazin (69G05).",
+    "name": "Annuaire des structures du CH Le Vinatier, commune « Lyon 6e » (page 2), consultée en décembre 2026",
+    "title": "CH Le Vinatier, annuaire des structures (Lyon 6e, page 2)",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-le-vinatier.fr/annuaires/structures-539/list/Structure.html?publicType=0&zoneId=6&structureType=0&no_cache=1&tx_stratishospitalpsycho_structures%5B__widget_0%5D%5BcurrentPage%5D=2&cHash=e5625e192351789c9f4f61816128ebc8",
+    "archive_pending": true,
+    "sha256": "d41a4a64597b6a9c0a8534c4dd6ecc5a16283a8b91cb622866b8cfd897cb6c98",
+    "file": "vinatier-annuaire-lyon-6-p2-2026.html",
+    "keep_finess": true
+  },
+  "vinatier-annuaire-bron": {
+    "note": "Rhône, unité Denver rue Jean Broquin, Villeurbanne (69I04).",
+    "name": "Annuaire des structures du CH Le Vinatier, commune « Bron », consultée en décembre 2026",
+    "title": "CH Le Vinatier, annuaire des structures (Bron)",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-le-vinatier.fr/annuaires/structures-539/list/Structure.html?publicType=0&zoneId=8&structureType=0&no_cache=1",
+    "archive_pending": true,
+    "sha256": "b4de38ad9446611eb9aea12b6e71e6b7186973a16d2712fc11a7ddaeda2b14dc",
+    "file": "vinatier-annuaire-bron-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cattg-esm-lacassagne-lyon": {
+    "note": "Rhône, CATTP MGEN (groupe VYV) adultes et adolescents, 69G03 et 69I03.",
+    "name": "Fiche « CATTG établissement de santé mentale Lyon Lacassagne, groupe VYV », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CATTG ESM Lyon Lacassagne (VYV)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/lyon/cattp-mgen-adultes-et-adolescents-lyon-3",
+    "archive_pending": true,
+    "sha256": "478084d0105b853412f8bfd0e7659682fa8ab34478cc39370cb54e4075517e1e",
+    "file": "sante-fr-cattg-esm-lacassagne-lyon-2026.html",
+    "keep_finess": true
   }
 }
