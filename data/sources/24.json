@@ -272,5 +272,27 @@
     "pinned": "archive",
     "sha256": "0480379d66243159fa8ffd704d13546e5d38e09c35270444c53d1bea4d90afa8",
     "file": "ch-perigueux-psychiatrie-adulte-2018.html"
+  },
+  "sante-fr-cmp-adultes-le-bugue": {
+    "doc": "sante-fr-cmp-adultes-le-bugue: transcribed_cmps.py (Dordogne, web page).",
+    "note": "Santé.fr (ROR) page of the CH de Sarlat adult CMP of Le Bugue (24G05), October 2026. Its only phone is the CH switchboard; the FINESS phone, 05 53 54 93 37, is the one of the CMP adolescents du Bugue (dac24-cmp-adolescents-le-bugue).",
+    "name": "Fiche « Cmp adultes le bugue », Santé.fr, octobre 2026",
+    "title": "Santé.fr, CMP adultes du Bugue",
+    "edition": "octobre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/le-bugue/cmp-adultes-le-bugue-0",
+    "archive_pending": true,
+    "sha256": "9d7d6ed8f5c3849a86ec893f4edfd62e8e51945832a5136a91c57282def72603",
+    "file": "sante-fr-cmp-adultes-le-bugue-2026-12.html"
+  },
+  "sante-fr-cmp-beaumont-enfants": {
+    "doc": "sante-fr-cmp-beaumont-enfants: transcribed_cmps.py (Dordogne, web page).",
+    "note": "Santé.fr (ROR) page of the child CMP of Beaumont (24I01), October 2026: same address as FINESS, which only gave the switchboard 05 53 82 82 82.",
+    "name": "Fiche « Cmp beaumont enfants », Santé.fr, octobre 2026",
+    "title": "Santé.fr, CMP enfants de Beaumont",
+    "edition": "octobre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/beaumontois-en-perigord/cmp-beaumont-enfants-0",
+    "archive_pending": true,
+    "sha256": "a35d192e11ea5b7ef2bf67b70eb9470734d99fb7bad73acd144bd5196ed0074d",
+    "file": "sante-fr-cmp-beaumont-enfants-2026-12.html"
   }
 }

@@ -585,7 +585,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 24,35 avenue Pasteur 24700 Montpon,45.00575,0.15195,0.62,housenumber,Rue Pasteur,24700,Montpon-Ménestérol,,24294
 24,4 Rue Aristide Briand 24400 Mussidan,45.03477,0.36390,0.96,housenumber,Rue Aristide Briand,24400,Mussidan,,24299
 24,4 rue Aristide Briand 24400 Mussidan,45.03477,0.36390,0.96,housenumber,Rue Aristide Briand,24400,Mussidan,,24299
-24,"5, avenue Rhinau, 24440 Beaumontois en Périgord",44.77064,0.76692,0.90,housenumber,Avenue de Rhinau,24440,Beaumontois en Périgord,Beaumont-du-Périgord,24028
+24,"5 Avenue de Rhinau, 24440 Beaumontois en Périgord",44.77064,0.76692,0.95,housenumber,Avenue de Rhinau,24440,Beaumontois en Périgord,Beaumont-du-Périgord,24028
 24,"5, rue Thiers, 24000 Périgueux",45.18588,0.71406,0.97,housenumber,Rue Thiers,24000,Périgueux,,24322
 24,6 Avenue de Verdun 24800 Thiviers,45.41922,0.92380,0.96,housenumber,Avenue de Verdun,24800,Thiviers,,24551
 24,6 Rue du Docteur Georges Ladouch 24410 Saint Aulaye-Puymangou,45.20067,0.13291,0.95,housenumber,Rue du Docteur Georges Ladouch,24410,Saint Aulaye-Puymangou,Saint-Aulaye,24376
@@ -598,6 +598,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 24,Place des Droits de l'Homme 24300 Nontron,45.52328,0.66007,0.95,street,Place des Droits de l'Homme,24300,Nontron,,24311
 24,Place du Foirail 24120 Terrasson-Lavilledieu,45.12690,1.30339,0.95,street,Place du Foirail,24120,Terrasson-Lavilledieu,,24547
 24,Route de Périgueux 24600 Ribérac,45.25212,0.35258,0.96,street,Route de Périgueux,24600,Ribérac,,24352
+24,"Rue de La Boétie, 24260 Le Bugue",44.92028,0.92562,0.95,street,Rue de La Boétie,24260,Le Bugue,,24067
 24,Rue du Jardin Public 24260 Le Bugue,44.91846,0.92604,0.95,street,Rue du Jardin Public,24260,Le Bugue,,24067
 24,Rue du Priolat 24220 Saint-Cyprien,44.86774,1.04392,0.95,street,Rue du Priolat,24220,Saint-Cyprien,,24396
 24,Rue du Quatre Septembre 24290 Montignac-Lascaux,45.06474,1.16370,0.96,street,Rue du Quatre Septembre,24290,Montignac-Lascaux,,24291
@@ -605,7 +606,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 24,"place de la Mairie, 24230 Vélines",44.85911,0.10748,0.95,street,Place de la Mairie,24230,Vélines,,24568
 24,"place du 14 Juillet, 24110 Saint-Astier",45.14672,0.52939,0.96,street,Place du 14 Juillet,24110,Saint-Astier,,24372
 24,"place du Foirail, 24120 Terrasson-Lavilledieu",45.12690,1.30339,0.95,street,Place du Foirail,24120,Terrasson-Lavilledieu,,24547
-24,"rue de la Boetie, 24260 Le Bugue",44.92028,0.92562,0.95,street,Rue de La Boétie,24260,Le Bugue,,24067
 24,"rue du 4 Septembre, 24290 Montignac-Lascaux",45.06474,1.16370,0.79,street,Rue du Quatre Septembre,24290,Montignac-Lascaux,,24291
 25,"1 Rue Robert Cuisenier, 25200 Montbéliard",47.52434,6.78719,0.95,housenumber,Rue Robert Cuisenier,25200,Montbéliard,,25388
 25,"13 rue des Jardins, 25000 Besançon",47.25032,6.03704,0.97,housenumber,Rue des Jardins,25000,Besançon,,25056

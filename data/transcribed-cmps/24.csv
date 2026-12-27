@@ -1,11 +1,13 @@
 source,page,code,name,address,phones,note
 dac24-cmp-adulte-perigueux,0,24G04,CMP adulte du CH de Périgueux,"80 Avenue Georges Pompidou, 24000 Périgueux",05 53 45 29 05,
 ch-sarlat-cmp,0,24G05,CMP de Sarlat,2 rue Lucien Dubois 24200 Sarlat,05 53 31 76 56,"La page cite le secteur 24G05 et ses antennes du Bugue, de Belvès et de Montignac, sans adresse."
+sante-fr-cmp-adultes-le-bugue,0,24G05,CMP adultes du Bugue,"Rue de La Boétie, 24260 Le Bugue",05 53 31 75 75,"Standard du CH de Sarlat, la fiche ne donne pas de numéro direct. FINESS donnait le 05 53 54 93 37, celui du CMP adolescents du Bugue."
 cpts-viveval-parcours-sante-mentale,0,24G01,CMP Bergerac,32 avenue du Professeur Albert Calmette – Villa Renée,05 53 27 42 46,Bergerac ; secteur de la commune.
 cpts-viveval-parcours-sante-mentale,0,24I01,CMPEA Bergerac,63 rue Rodolphe Bruzac 24100 Bergerac,05 53 27 42 44,Code du secteur déduit de l'unité FINESS de la même commune.
 cpts-viveval-parcours-sante-mentale,0,24I01,CMPEA Lalinde,12 avenue Jean Moulin 24150 Lalinde,05 53 27 45 43,Code du secteur déduit de l'unité FINESS de la même commune.
 cpts-viveval-parcours-sante-mentale,0,24I01,CMPEA Montpon,35 avenue Pasteur 24700 Montpon,05 53 80 39 43,Code du secteur déduit de l'unité FINESS de la même commune.
 cpts-viveval-parcours-sante-mentale,0,24I01,CMPEA Mussidan,4 rue Aristide Briand 24400 Mussidan,05 53 82 00 55,Code du secteur déduit de l'unité FINESS de la même commune.
+sante-fr-cmp-beaumont-enfants,0,24I01,CMP Beaumont Enfants,"5 Avenue de Rhinau, 24440 Beaumontois en Périgord",05 53 27 45 43,"Code du secteur de l'unité FINESS, la fiche ne donne pas de code. FINESS donnait le standard 05 53 82 82 82."
 dac24-cmp-adultes-montpon,0,24G02,CMP adultes de Montpon,"8 Rue du 19 Mars 1962 24700 Montpon-Ménestérol",05 53 82 00 55,"Secteur ANAP de la commune, la fiche ne donne pas de code."
 dac24-cmp-mussidan,0,24G02,CMP de Mussidan,"4 Rue Aristide Briand 24400 Mussidan",05 53 82 00 55,"Secteur ANAP de la commune, la fiche ne donne pas de code."
 dac24-cmp-adultes-saint-astier,0,24G02,CMP adultes de Saint-Astier,"29 Avenue Jean Jaurès 24110 Saint-Astier",05 53 81 88 65,"Secteur ANAP de la commune, la fiche ne donne pas de code."
