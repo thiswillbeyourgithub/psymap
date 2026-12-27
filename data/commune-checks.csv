@@ -78,6 +78,10 @@ epsan-secteurs,0,67G06,Altorf; Avolsheim; Balbronn; Barembach; Bellefosse; Belmo
 epsan-secteurs,0,67G04,Vendenheim; Reichstett; La Wantzenau
 epsan-secteurs,0,67G08,Eckbolsheim
 epsan-plaquette-i01,10,67I01,Eckwersheim; Vendenheim; Lampertheim; Mundolsheim; Souffelweyersheim; Niederhausbergen; Mittelhausbergen; Oberhausbergen; Oberschaeffolsheim; Eckbolsheim; Wolfisheim
+epsan-plaquette-g76,12,67G06,Altorf; Avolsheim; Balbronn; Barembach; Bellefosse; Belmont; Bergbieten; Blancherupt; Bourg-Bruche; Colroy-la-Roche; Cosswiller; Dachstein; Dahlenheim; Dangolsheim; Dinsheim-sur-Bruche; Dorlisheim; Duttlenheim; Ergersheim; Ernolsheim-Bruche; Flexbourg; Fouday; Grandfontaine; Grendelbruch; Gresswiller; Griesheim-près-Molsheim; Heiligenberg; Kirchheim; La Broque; Lutzelhouse; Marlenheim; Mollkirch; Molsheim; Muhlbach-sur-Bruche; Mutzig; Natzwiller; Neuviller-la-Roche; Niederhaslach; Nordheim; Oberhaslach; Odratzheim; Plaine; Ranrupt; Romanswiller; Rosenwiller; Rosheim; Rothau; Russ; Saales; Saint-Blaise-la-Roche; Saulxures; Scharrachbergheim-Irmstett; Schirmeck; Solbach; Soultz-les-Bains; Still; Traenheim; Urmatt; Waldersbach; Wangen; Wangenbourg-Engenthal; Wasselonne; Westhoffen; Wildersbach; Wisches; Wolxheim
+epsan-plaquette-g76,12,67G07,Bischheim; Eckwersheim; Hoenheim; Lampertheim; Mittelhausbergen; Mundolsheim; Niederhausbergen; Oberhausbergen; Oberschaeffolsheim; Schiltigheim; Souffelweyersheim; Wolfisheim
+epsan-plaquette-g48,5,67G04,Vendenheim; Reichstett; La Wantzenau
+epsan-plaquette-g48,4,67G08,Eckbolsheim
 ch-arles-i11,0,13I11,Aureille; Baux de Provence=Les Baux-de-Provence; Fontvieille; Maussane les Alpilles; Mouriès; Paradou; St Etienne du Grès; St Martin de Crau; Stes Maries de la Mer=Saintes-Maries-de-la-Mer; Tarascon
 ch-annecy-psychiatrie-adulte,0,74G01,Rumilly
 ch-annecy-psychiatrie-adulte,0,74G02,Faverges=Faverges-Seythenex; Thônes; Cruseilles

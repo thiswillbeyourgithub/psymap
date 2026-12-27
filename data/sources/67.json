@@ -73,6 +73,30 @@
     "sha256": "e0ffb1a9ac56d49c65c3185a97d12f5d815495fc52e78a4a86cfb4655e26dcd4",
     "file": "epsan-plaquette-i01-2025.pdf"
   },
+  "epsan-plaquette-g76": {
+    "doc": "epsan-plaquette-g76: commune_checks.py (Bas-Rhin, p12 lists the communes of 67G06 and 67G07, data/commune-checks.csv).",
+    "note": "Adult sectors 67G06 and 67G07: a second EPSAN document beside the secteurs page, giving Eckwersheim, Lampertheim, Oberschaeffolsheim and Wolfisheim to 67G07 where the ANAP map has 67G05. The brochure dates itself only in its PDF metadata (13 July 2022). The CH de Rouffach commune tool gives the map's sector, so commune_follow keeps it and a mismatch issue remains.",
+    "name": "EPSAN",
+    "title": "Plaquette du pôle de psychiatrie générale 67G7-6",
+    "edition": "juillet 2022",
+    "url": "https://www.ch-epsan.fr/media/websites/epsan/plaquettes-de-secteur/plaquette-G76---2022.pdf",
+    "archive": "https://web.archive.org/web/20240715053653id_/https://www.ch-epsan.fr/media/websites/epsan/plaquettes-de-secteur/plaquette-G76---2022.pdf",
+    "pinned": "archive",
+    "sha256": "a19dab4aa8ab5986507071c7251566e26b2bec14adc8e2b8bad1abbd25df4ca4",
+    "file": "epsan-plaquette-g76-2022.pdf"
+  },
+  "epsan-plaquette-g48": {
+    "doc": "epsan-plaquette-g48: commune_checks.py (Bas-Rhin, the communes outside Strasbourg of 67G04 p5 and 67G08 p4; the Strasbourg quarters are not commune lists and are skipped; data/commune-checks.csv).",
+    "note": "Adult sectors 67G04 and 67G08: a second EPSAN document beside the secteurs page, giving Vendenheim and Reichstett to 67G04 and Eckbolsheim to 67G08 where the ANAP map has 67G05, 67G07 and 67G05. The brochure dates itself only in its PDF metadata (16 June 2023). The CH de Rouffach commune tool gives the map's sector, so commune_follow keeps it and a mismatch issue remains.",
+    "name": "EPSAN",
+    "title": "Plaquette du pôle de psychiatrie générale 67G4-8",
+    "edition": "juin 2023",
+    "url": "https://www.ch-epsan.fr/media/websites/epsan/plaquettes-de-secteur/plaquette-G48.pdf",
+    "archive": "https://web.archive.org/web/20250901154337id_/https://www.ch-epsan.fr/media/websites/epsan/plaquettes-de-secteur/plaquette-G48.pdf",
+    "pinned": "archive",
+    "sha256": "bf5268ff53b1ac9a9babea1902cd7abe5c3eed2bb8948e26efd836fd2b0abf11",
+    "file": "epsan-plaquette-g48-2023.pdf"
+  },
   "epsan-page-i01": {
     "doc": "epsan-page-i01: commune_checks.py (Bas-Rhin, web page, data/commune-checks.csv).",
     "note": "Child sector 67I01: the EPSAN pole page dates itself only in its article:modified_time metadata (22 October 2025).",
