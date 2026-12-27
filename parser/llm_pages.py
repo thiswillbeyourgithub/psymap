@@ -494,7 +494,7 @@ def render_commune(c: dict, streets: list[list], data: dict) -> str:
         ]
         guide = data["guides"][src_key(c)]
         for label, _, qual, _, adult, child, page in streets:
-            # A street table (street_tables.py) links each street's result
+            # A street table (street_tables) links each street's result
             # in the hospital's tool, a Psycom index its PDF page.
             url = link_url(guide, page) if "link" in guide else f"{guide['url']}#page={page}"
             # The child sector of some Toulouse numbers is blank in the source.

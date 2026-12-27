@@ -108,7 +108,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/llm_pages.py` | Markdown pages for AI assistants (`llms.txt`, `md/`) |
 | `parser/changelog.py` | Parser of the release notes (`docs/changelog/`) |
 | `parser/paths.py` | File locations, defined once |
-| `parser/street_tables.py` | City street tables (CMP by street or house-number range) of `france.jsonl`, replacing the ANAP sectors of their commune |
+| `parser/street_tables/` | City street tables (CMP by street or house-number range) of `france.jsonl`, replacing the ANAP sectors of their commune: a module per city, shared helpers in `common.py`, `STREET_SOURCES` and `add_street_table` in `sources.py` |
 | `parser/downloads.py` | Browser user agent and GET helper of the build and the fetch scripts |
 | `web/search.js` | Search engine and autocompletion (pure functions) |
 | `web/common.js` | Data loading, shared rendering, zone filter, umami tag, update check, release notes helpers |

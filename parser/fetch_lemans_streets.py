@@ -21,7 +21,7 @@ Usage::
     uv run parser/fetch_lemans_streets.py   # about 1 h: two requests per street
 
 It writes data/streets-lemans.csv (paths.LEMANS_STREETS_FILE), sorted by
-street, read by the build (street_tables.py)::
+street, read by the build (street_tables)::
 
     id,voie,adulte,enfant
     1,11 NOVEMBRE (RUE DU),CMP Oyon +de 18 ans . Sect.6 . Le Mans,CMP DW Winnicott -de 12 ans . Le Mans

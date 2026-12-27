@@ -24,7 +24,7 @@ Usage::
     uv run parser/fetch_tarbes_streets.py
 
 It writes data/streets-tarbes.csv (paths.TARBES_STREETS_FILE), sorted by
-street, read by the build (street_tables.py)::
+street, read by the build (street_tables)::
 
     voie,secteur
     Nansouty (de),Secteur de Tarbes Sud - Lourdes

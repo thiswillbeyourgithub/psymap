@@ -23,7 +23,7 @@ Usage::
 
 It writes data/streets-lille.csv and data/streets-roubaix.csv
 (paths.LILLE_STREETS_FILE, paths.ROUBAIX_STREETS_FILE), sorted by street,
-read by the build (street_tables.py)::
+read by the build (street_tables)::
 
     id,voie,adulte,enfant
     5347,Abélard (rue),CMP et CATTP 59G24 Franco Basaglia,CMP 59I04 Nouveau Siècle

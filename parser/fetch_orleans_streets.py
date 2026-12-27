@@ -18,7 +18,7 @@ Usage::
     uv run parser/fetch_orleans_streets.py   # about 1 h: two requests per street
 
 It writes data/streets-orleans.csv (paths.ORLEANS_STREETS_FILE), sorted by
-street, read by the build (street_tables.py)::
+street, read by the build (street_tables)::
 
     id,voie,adulte,enfant
     2060,ACACIAS (place des),CMP Orléans Chanzy,CMP Orléans Bourgogne

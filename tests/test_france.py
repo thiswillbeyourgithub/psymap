@@ -15,6 +15,9 @@ Written with Claude Code.
 """
 
 import csv
+import doctest
+import importlib
+import pkgutil
 import re
 
 import pytest
@@ -26,6 +29,7 @@ from departments import DEPT_NAMES, sector_dept
 from dom_tables import TABLES as DOM_TABLES
 from paths import GHT_NPDC_TOWNS_FILE
 from pdf_sources import PDF_SOURCES
+import street_tables
 from street_tables import STREET_SOURCES
 from transcribed_cmps import read_transcribed_cmps
 
@@ -83,7 +87,7 @@ def test_departments(france: dict) -> None:
     assert {c["d"] for c in france["communes"]} == set(DEPT_NAMES) - PSYCOM_DEPTS - HDF_DEPTS
     assert set(france["guides"]) == {"anap", "finess", *DOM_KEYS, *CMP_SOURCES, *TRANSCRIBED_SOURCES, *GROUPED_SOURCES, *STREET_SOURCES, *CHECK_SOURCES, *TOOL_SOURCES}
     assert france["units"] == []
-    # Only the street tables have street rows (street_tables.py), and their
+    # Only the street tables have street rows (street_tables), and their
     # communes no ANAP parts.
     assert {c["insee"] for c in france["communes"] if c["streets"]} == {s["insee"] for s in STREET_SOURCES.values()}
 
@@ -635,3 +639,9 @@ def test_grenoble_streets(data: dict, france: dict) -> None:
     assert {"Paul Vallier place", "Paul Gariboldy place"} <= {s[0] for s in rows}
     assert all(isinstance(s[6], int) and s[3] is not None and "(" not in s[0] for s in rows)
     assert "37 rue de Turenne, 38000 Grenoble" in {s["a"] for s in france["sectors"]["38G08"]["st"]}
+
+
+@pytest.mark.parametrize("module", [m.name for m in pkgutil.iter_modules(street_tables.__path__)])
+def test_street_tables_doctests(module: str) -> None:
+    """The label parsers of each city module of street_tables, e.g. tours_label("BELLE-ISLE (rue de)")."""
+    assert doctest.testmod(importlib.import_module(f"street_tables.{module}")).failed == 0

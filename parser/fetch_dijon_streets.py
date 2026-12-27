@@ -24,7 +24,7 @@ Usage::
     uv run parser/fetch_dijon_streets.py   # a few seconds
 
 It writes data/streets-dijon.csv (paths.DIJON_STREETS_FILE), the adult
-streets sorted by name, read by the build (street_tables.py), "id" being the
+streets sorted by name, read by the build (street_tables), "id" being the
 slug of the street's page on the site::
 
     id,voie,adulte,enfant

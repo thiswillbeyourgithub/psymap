@@ -219,7 +219,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.548.0"
+__version__ = "0.549.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1658,7 +1658,7 @@ def build() -> None:
         guides[dom.key] = guide_entry(dom.key)
     france_codes |= add_dom(entries=table.entries, sectors=sectors)
     # The cities of these departments whose sector depends on the street,
-    # from the tools of their hospitals (street_tables.py): street rows of
+    # from the tools of their hospitals (street_tables): street rows of
     # france.jsonl in place of the ANAP parts of the commune.
     france_streets = []
     for key, src in STREET_SOURCES.items():

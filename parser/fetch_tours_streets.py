@@ -18,7 +18,7 @@ Usage::
     uv run parser/fetch_tours_streets.py   # about 2 h: one request every few seconds
 
 It writes data/streets-tours.csv (paths.TOURS_STREETS_FILE), sorted by
-street, read by the build (street_tables.py)::
+street, read by the build (street_tables)::
 
     id,voie,cmp
     9600,BELLE-ISLE (rue de),Centre Médico Psychologique (CMP) - Psychiatrie D

@@ -56,7 +56,7 @@ FINESS_SOURCE: dict[str, str] = {
 # FINESS units whose sector a document gives, where name and commune would
 # mislead. The "CMP ADULTES PSY A" of the CHRU de Tours, in Chambray-lès-Tours
 # (ANAP 37G04), is the CMP Psychiatrie A that the CHRU street tool gives to
-# 37G01 (data/communes-tours.csv, street_tables.py). The "CMP SAINT YRIEIX LA
+# 37G01 (data/communes-tours.csv, street_tables). The "CMP SAINT YRIEIX LA
 # PERCHE", without an age, is the adult CPSM of the Bassin Arédien (87G04): the
 # 2026 guide de l'offre de soins of the CH Esquirol puts 4 rue Paul Bert and
 # 05 55 43 11 20 under its adult pole (PIPA) and lists no child CMP outside

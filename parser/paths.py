@@ -60,24 +60,24 @@ WEBSITES_FILE : Path
 TOURS_STREETS_FILE : Path
     Versioned table of the streets of Tours with the CMP the CHRU sectorization
     tool gives for each (written by fetch_tours_streets.py, read by
-    street_tables.py).
+    street_tables).
 TOULOUSE_STREETS_FILE : Path
     Versioned table of the street segments of Toulouse, adult and child,
     with their CMP id in the CH Gérard Marchant tool (written by
-    fetch_toulouse_streets.py, read by street_tables.py).
+    fetch_toulouse_streets.py, read by street_tables).
 LEMANS_STREETS_FILE : Path
     Versioned table of the streets of Le Mans with the adult and child CMPs
     the EPSM de la Sarthe search tool gives for each (written by
-    fetch_lemans_streets.py, read by street_tables.py).
+    fetch_lemans_streets.py, read by street_tables).
 ORLEANS_STREETS_FILE : Path
     Versioned table of the streets of Orléans with the adult and child CMPs
     the EPSM du Loiret search tool gives for each (written by
-    fetch_orleans_streets.py, read by street_tables.py).
+    fetch_orleans_streets.py, read by street_tables).
 LILLE_STREETS_FILE, ROUBAIX_STREETS_FILE : Path
     Versioned tables of the streets of Lille and of Roubaix with the adult
     and child CMPs the GHT Psychiatrie Nord - Pas-de-Calais search tool
     gives for each (written by fetch_lille_streets.py, read by
-    street_tables.py).
+    street_tables).
 GHT_NPDC_TOWNS_FILE : Path
     Versioned table of the towns of the GHT Psychiatrie Nord - Pas-de-Calais
     search tool with their adult and child CMPs (written by
@@ -85,31 +85,31 @@ GHT_NPDC_TOWNS_FILE : Path
 TARBES_STREETS_FILE : Path
     Versioned table of the streets of Tarbes with the pole the Hôpitaux de
     Lannemezan search field gives for each (written by
-    fetch_tarbes_streets.py, read by street_tables.py).
+    fetch_tarbes_streets.py, read by street_tables).
 MULHOUSE_STREETS_FILE, STRASBOURG_STREETS_FILE, COLMAR_STREETS_FILE : Path
     Versioned tables of the streets of Mulhouse, Strasbourg and Colmar with
     the adult service the CH de Rouffach search fields send each to
-    (written by fetch_rouffach_streets.py, read by street_tables.py).
+    (written by fetch_rouffach_streets.py, read by street_tables).
 REIMS_STREETS_FILE : Path
     Versioned table of the streets of Reims with their canton and adult
     sector in the EPSM de la Marne list (written by fetch_reims_streets.py,
-    read by street_tables.py).
+    read by street_tables).
 NANCY_STREETS_FILE : Path
     Versioned table of the streets of Nancy with the adult CMP the CPN
     search tool gives for each (written by fetch_nancy_streets.py, read by
-    street_tables.py).
+    street_tables).
 ROUEN_STREETS_FILE : Path
     Versioned table of the streets of Rouen with their child and adult
     sectors in the CH du Rouvray list (written by fetch_rouen_streets.py,
-    read by street_tables.py).
+    read by street_tables).
 DIJON_STREETS_FILE : Path
     Versioned table of the streets of Dijon with the adult and child CMPs
     whose pages on the PTSM 21 site list them (written by
-    fetch_dijon_streets.py, read by street_tables.py).
+    fetch_dijon_streets.py, read by street_tables).
 GRENOBLE_STREETS_FILE : Path
     Versioned table of the streets of Grenoble with their adult CMP in the
     CH Alpes-Isère list (written by fetch_grenoble_streets.py, read by
-    street_tables.py).
+    street_tables).
 ARCHIVE_LOG_FILE : Path
     Git-ignored markdown log of the web pages of SOURCES_DIR still waiting
     for their Wayback capture (written by `build_data.py archive`, see
