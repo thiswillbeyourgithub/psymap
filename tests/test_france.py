@@ -73,6 +73,7 @@ F2RSM_OVERRIDDEN = {
     "62I03": "ghtpsy-cmp-saint-omer-62i03-2026",
     "62I04": "ghtpsy-cmp-dolto-62i04-2025",
     "62I05": "ch-lens-pedopsychiatrie-2026",
+    "62I06": "ch-henin-psychiatrie-infanto-juvenile-2026",
     "80G02": "epsm-somme-cmp-capa-2026",
 }
 # Same for the CH Guillaume Régnier leaflet (regnier_parser.py, June 2025):

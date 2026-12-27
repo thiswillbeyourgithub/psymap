@@ -53,5 +53,16 @@
     "pinned": "archive",
     "sha256": "88b74fcf781e7f70d266df3123f8b8b7b3809770ff16fa985f1bf4c3a3766e75",
     "file": "ch-lens-pedopsychiatrie-2026.html"
+  },
+  "ch-henin-psychiatrie-infanto-juvenile-2026": {
+    "doc": "ch-henin-psychiatrie-infanto-juvenile-2026: transcribed_cmps.py (Pas-de-Calais, the four child CMPs of the CH d'Hénin-Beaumont, 62I06).",
+    "note": "The Harnes CMP moved after the June 2026 Wayback capture of the page (rue Émile Zola, 03 21 76 88 00), hence the live copy.",
+    "name": "Page « Psychiatrie infanto-juvénile (pédopsychiatrie) », site du CH d'Hénin-Beaumont, consultée en décembre 2026",
+    "title": "CH d'Hénin-Beaumont, psychiatrie infanto-juvénile",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-henin.fr/offre-de-soins/trouver-un-service/psychiatrie-infanto-juvenile/",
+    "archive_pending": true,
+    "sha256": "8d4cfa540ccb261956d89dbd4601e85da958145d3ee834199f1aad6894c9a59d",
+    "file": "ch-henin-psychiatrie-infanto-juvenile-2026.html"
   }
 }
