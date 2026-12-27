@@ -89,6 +89,26 @@
     "sha256": "9b549f60fd662af3c65eb52ffe452b4439f088663286fc1d2cf858d3611b75e5",
     "file": "ahb-cmpea-rostrenen-2026.html"
   },
+  "ahb-cmpea-gourin": {
+    "doc": "ahb-cmpea-gourin, ahb-cmpea-pontivy: transcribed_cmps.py (Morbihan communes of 22I03, web pages).",
+    "note": "AHB pages of the child CMPs of Gourin and Pontivy (Morbihan), without sector code: ANAP puts both communes in the child sector 22I03 of the AHB. Web pages.",
+    "name": "« Centre Médico-psychologique Enfants & Adolescents Gourin », AHB, page mise à jour en mars 2023",
+    "title": "AHB, CMPEA Gourin",
+    "edition": "page mise à jour en mars 2023",
+    "url": "https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-enfants-adolescents/centre-medico-psychologique-enfants-adolescents-gourin/",
+    "archive_pending": true,
+    "sha256": "859a341eca63118de4673b3e18d561347ed5b614d10c25b721e392e7734e3eb8",
+    "file": "ahb-cmpea-gourin-2023.html"
+  },
+  "ahb-cmpea-pontivy": {
+    "name": "« Centre Médico-psychologique Enfants & Adolescents Pontivy », AHB, page mise à jour en novembre 2025",
+    "title": "AHB, CMPEA Pontivy",
+    "edition": "page mise à jour en novembre 2025",
+    "url": "https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-enfants-adolescents/centre-medico-psychologique-enfants-adolescents-pontivy/",
+    "archive_pending": true,
+    "sha256": "db9984adbc3f8bd9db79c56ff07643916c74b204df766db2956a377acf85d8b3",
+    "file": "ahb-cmpea-pontivy-2025.html"
+  },
   "sante-fr-cmp-adulte-lannion-22g01": {
     "note": "Sources for three sectors with no structure so far: a Santé.fr page with the sector code in its title (22G01), the Doubs PTSM directory (25G04) and the Vinatier care offer (69G06). The PDFs are existing Wayback captures, byte-identical to the live files.",
     "name": "Fiche « CMP adultes de Lannion (Fondation Bon Sauveur de Bégard) » (22G01), Santé.fr, septembre 2026",

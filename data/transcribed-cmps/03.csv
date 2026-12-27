@@ -14,4 +14,5 @@ sante-fr-cmp-lurcy-levis-03g07,0,03G07,CMP adultes Lurcy-Lévis,"Place charles d
 sante-fr-cmp-montlucon-ouest-03g06,0,03G06,CMP adultes Lakanal de Montluçon,"10 Rue Lakanal, 03100 Montluçon",04 70 02 81 10,
 sante-fr-cmp-montlucon-03i03,0,03I03,CMP enfants et adolescents de Montluçon,"3 Rue Jean Billaud, 03100 Montluçon",04 70 02 17 60,
 sante-fr-cmp-enfants-vichy-03i02,0,03I02,CMP enfants Vichy,"8 Impasse du Chateau d’Eau, 03200 Vichy",04 70 97 13 73,
+sante-fr-cmp-ado-cusset,0,03I02,CMP adolescents de Cusset,"32 Cours Tracy, 03300 Cusset",04 70 97 15 90,Cusset est en 03I02 (SECTOR_SWAPS). Donne le téléphone de l'unité FINESS « CMP Adolescents Cusset ».
 sante-fr-cmp-commentry-03i03,0,03I03,CMP enfants et adolescents de Commentry,"5 Place Martenot, 03600 Commentry",04 70 02 17 60 / 04 70 02 30 30,Code 03I03 dans l'URL et le titre ; l'ANAP met Commentry en 03I02.

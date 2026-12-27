@@ -215,18 +215,6 @@
     "file": "mazurelle-cmp-et-cattg-le-centre-des-milles-lieux-2026.html",
     "keep_finess": true
   },
-  "mazurelle-cmp-de-sainte-hermine": {
-    "note": "Vendée, adult CMP of Sainte-Hermine (Saint-Jean-d'Hermine), a commune only 85G06 covers.",
-    "name": "« CMP de Sainte-Hermine », EPSM de Vendée Georges Mazurelle, page mise à jour en juin 2017",
-    "title": "EPSM de Vendée Georges Mazurelle, CMP de Sainte-Hermine",
-    "edition": "page mise à jour en juin 2017",
-    "url": "https://www.ch-mazurelle.fr/cmp-de-sainte-hermine/",
-    "archive": "https://web.archive.org/web/20261227011119id_/https://www.ch-mazurelle.fr/cmp-de-sainte-hermine/",
-    "pinned": "archive",
-    "sha256": "2a8419dbf38e425a1fc27b617c3c9fef0050a47dd09ac2b99f07b93766f27379",
-    "file": "mazurelle-cmp-de-sainte-hermine-2017.html",
-    "keep_finess": true
-  },
   "ch-lvo-sante-mentale-2025": {
     "doc": "ch-lvo-sante-mentale-2025: transcribed_cmps.py (Vendée, 85G05, web page).",
     "note": "Vendée, CH Loire Vendée Océan, page \"Santé Mentale\": its three adult CMPs with address and phone; the CH is the only establishment of 85G05. Web page.",
@@ -322,5 +310,15 @@
     "pinned": "archive",
     "sha256": "65d02a74dfa63c7d5b33909895c0258c57ed98db88a1f8fbbbecf92d0816fc77",
     "file": "chs-mazurelle-communes-adultes-2020.pdf"
+  },
+  "sante-fr-cmp-adultes-sainte-hermine": {
+    "note": "Santé.fr (ROR) page of the adult CMP of Sainte-Hermine (Saint-Jean-d'Hermine), a commune only 85G06 covers. Replaces the 2017 page of the EPSM Georges Mazurelle (1, place de la Gare): same phone, the FINESS address.",
+    "name": "Fiche « Centre médico-psychologique de psychiatrie adultes Littoral 2 Sainte-Hermine », Santé.fr, page mise à jour en novembre 2026",
+    "title": "Santé.fr, CMP adultes Littoral 2 Sainte-Hermine",
+    "edition": "page mise à jour en novembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/sainte-hermine/ch-g-mazurelle-cmp-adultes-littoral-2-sainte-hermine/centre-medico-psychologique-de-psychiatrie-adultes-littoral-2-sainte-hermine",
+    "archive_pending": true,
+    "sha256": "dd9b271999b852f179b761d38c791fe1c747f510a0de2cd56fe8e21e1401b5f3",
+    "file": "sante-fr-cmp-adultes-sainte-hermine-2026.html"
   }
 }

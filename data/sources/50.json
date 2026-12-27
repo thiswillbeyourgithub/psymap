@@ -9,6 +9,17 @@
     "sha256": "91f1f65e4998c72456663e390427262f6d6e83ba8baf40501dc2e7be56747bdf",
     "file": "sante-fr-cherbourg-cattp-la-glacerie-50g01-2026.html"
   },
+  "fbs50-cmp-insertion": {
+    "doc": "fbs50-cmp-insertion: transcribed_cmps.py (Manche, web page).",
+    "note": "Page of the Fondation Bon Sauveur adult CMP « Insertion » in Cherbourg-en-Cotentin (Amont Quentin), a specialised CMP without sector code: attached to 50G01, the sector of the main part of Cherbourg-en-Cotentin.",
+    "name": "« Centre Médico-Psychologique Insertion », Fondation Bon Sauveur de la Manche, page mise à jour en octobre 2026",
+    "title": "Fondation Bon Sauveur de la Manche, CMP Insertion",
+    "edition": "page mise à jour en octobre 2026",
+    "url": "https://www.fbs50.fr/service/cmp-insertion/",
+    "archive_pending": true,
+    "sha256": "1f66b66b7f2a31908c7a1c62de8b0aed7e1a99848ac4aa1cda39f5504c900f03",
+    "file": "fbs50-cmp-insertion-2026.html"
+  },
   "sante-fr-cmp-lessay-50g02-fbs-picauville-50g02": {
     "name": "Fiche « CMP de Lessay (Fondation Bon Sauveur de Picauville) » (50G02), Santé.fr, décembre 2026",
     "title": "Santé.fr, CMP de Lessay (Fondation Bon Sauveur de Picauville) (50G02)",

@@ -33,16 +33,15 @@
     "file": "sante-fr-cmp-enfants-ados-perinat-chartres-28i02-2026.html",
     "keep_finess": true
   },
-  "ch-dreux-sites": {
-    "doc": "ch-dreux-sites: transcribed_cmps.py (Eure-et-Loir, the adult CMP of the CH de Dreux).",
-    "note": "CH de Dreux, page « Les différents sites hospitaliers »: the adult CMP (with the day hospital and the CATTP) is listed among the equipment of the main site, hôpital Victor-Jousselin, without an address of its own. The CH de Dreux is the designated établissement of both adult sectors 28G04 and 28G05 and has a single adult CMP, so both get it.",
-    "name": "Page « Les différents sites hospitaliers », Centre hospitalier de Dreux, 2025",
-    "title": "CH de Dreux, les différents sites hospitaliers",
-    "edition": "2025",
-    "url": "https://www.ch-dreux.fr/Structures/2/2",
-    "archive": "https://web.archive.org/web/20250719090634id_/https://www.ch-dreux.fr/Structures/2/2",
-    "pinned": "archive",
-    "sha256": "3ea99d671435981d340372809d4f40849f2c91ad77c045a97260b97f7bfbcf79",
-    "file": "ch-dreux-sites-2025.html"
+  "ch-dreux-psychiatrie-adulte": {
+    "doc": "ch-dreux-psychiatrie-adulte: transcribed_cmps.py (Eure-et-Loir, the adult CMP of the CH de Dreux).",
+    "note": "Adult psychiatry page of the CH de Dreux: one CMP for « les secteurs de Dreux et ses environs », in the Centre Ambulatoire de Psychiatrie, appointments 02 37 51 53 48, at the hospital address 44, avenue du Président Kennedy. The CH de Dreux holds both adult sectors 28G04 and 28G05, so both get it. Replaces the 2025 page « Les différents sites hospitaliers » and its 02 37 51 52 86, absent from this page.",
+    "name": "Page « Psychiatrie adulte », Centre hospitalier de Dreux, consultée en décembre 2026",
+    "title": "CH de Dreux, psychiatrie adulte",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-dreux.fr/Psychiatrie-adulte/5/13/38",
+    "archive_pending": true,
+    "sha256": "3696a9855c46058c893b84bca25197c50d5f01b30b198730f9a64984e0e67b83",
+    "file": "ch-dreux-psychiatrie-adulte-2026.html"
   }
 }

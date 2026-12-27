@@ -13,7 +13,7 @@
   },
   "cesame-cmp-roi-rene": {
     "doc": "cesame-cmp-roi-rene: transcribed_cmps.py (Maine-et-Loire, web page, keep_finess). cesame-*: commune_checks.py (Maine-et-Loire, data/commune-checks.csv).",
-    "note": "Maine-et-Loire. Pages du CESAME (une par structure), du CH de Cholet et du CH de Saumur, sans code de secteur : code de la commune, ou de l'annuaire ARS 2023 pour Angers et Cholet. CMP d'Angers des anciens secteurs Maine A/B (Daviers, Quémard Blandin) et CMP enfants d'Angers omis. keep_finess sur les pages CESAME (garde Trélazé). Web pages.",
+    "note": "Maine-et-Loire. Pages du CESAME (une par structure), du CH de Cholet et du CH de Saumur, sans code de secteur : code de la commune, ou de l'annuaire ARS 2023 pour Angers et Cholet. CMP Daviers (ancien secteur Maine B) et CMP enfants d'Angers omis ; Quémard Blandin (Maine A) en 49G03 par sa propre page (cesame-cmp-quemard-blandin). keep_finess sur les pages CESAME (garde Trélazé). Web pages.",
     "name": "CESAME",
     "title": "CMP / VAD / HDJ Roi René",
     "edition": "décembre 2026",
@@ -59,6 +59,17 @@
     "sha256": "3b2f52d31fe16e79bf7e6da27085e522a9b2b36a5e8e7172a9c9504d3c101173",
     "file": "cesame-cmp-saint-georges-sur-loire-2026.html",
     "keep_finess": true
+  },
+  "cesame-cmp-quemard-blandin": {
+    "doc": "cesame-cmp-quemard-blandin: transcribed_cmps.py (Maine-et-Loire, web page).",
+    "note": "Page of the CESAME CMP/CATTP of Belle-Beille (Angers, former Maine A sector), without sector code. Annexe 3 of the CESAME (« Nouvelle organisation du CESAME », January 2024, https://web.archive.org/web/20240714205045id_/https://www.ch-cesame-angers.fr/data/2023_12_13_annexe_3_organisation_secteurs.pdf) gives the same phone for the CMP/CATTP/HDJ Belle Beille and Bouchemaine as the only commune attached to Maine A; ANAP puts Bouchemaine in 49G03. Web page.",
+    "name": "« CMP / CATTP Quémard Blandin », CESAME, page mise à jour en décembre 2026",
+    "title": "CESAME, CMP / CATTP Quémard Blandin",
+    "edition": "page mise à jour en décembre 2026",
+    "url": "https://www.ch-cesame-angers.fr/structures/cmp-cattp-quemard-blandin",
+    "archive_pending": true,
+    "sha256": "b5ee58b6903b0a81fd70e81c9dbadc2db25de70b668e066a4737ae99efdaa902",
+    "file": "cesame-cmp-quemard-blandin-2026.html"
   },
   "cesame-cmp-segre": {
     "doc": "cesame-cmp-segre: transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).",

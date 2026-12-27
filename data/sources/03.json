@@ -181,5 +181,15 @@
     "sha256": "daf1dd07afd57d2a5b4985034cb0e70aae8c67a9fba775191a62b4dc38f031c2",
     "file": "sante-fr-cmp-enfants-vichy-03i02-2026.html",
     "keep_finess": true
+  },
+  "sante-fr-cmp-ado-cusset": {
+    "note": "Santé.fr (ROR) page of the adolescent CMP of Cusset, without sector code: Cusset is in 03I02 (SECTOR_SWAPS in parser/anap_parser.py). Gives the phone the FINESS unit lacks.",
+    "name": "Fiche « Cmp ado » (Cusset), Santé.fr, page mise à jour en décembre 2026",
+    "title": "Santé.fr, CMP adolescents de Cusset",
+    "edition": "page mise à jour en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/cusset/cmp-adolescents-cusset-0",
+    "archive_pending": true,
+    "sha256": "1d73c7d25d0c262071c2726d4751d56f55a116731023e78eee7f25309d2bc5f5",
+    "file": "sante-fr-cmp-ado-cusset-2026.html"
   }
 }

@@ -73,6 +73,17 @@
     "file": "dac19-cmp-enfants-brive-2026.html",
     "keep_finess": true
   },
+  "egletons-fr-cmp-enfants": {
+    "doc": "egletons-fr-cmp-enfants: transcribed_cmps.py (Corrèze, web page).",
+    "note": "Égletons town page of the child CMP of the CH de Brive (same phone on ch-brive.fr). 19I01 is the only child sector of Corrèze. Web page.",
+    "name": "« Centre Médico Psychologique pour enfants », site de la ville d'Égletons, page mise à jour en avril 2026",
+    "title": "Ville d'Égletons, CMP pour enfants",
+    "edition": "page mise à jour en avril 2026",
+    "url": "https://www.egletons.fr/contacts/centre-medico-psychologique/",
+    "archive_pending": true,
+    "sha256": "98f6d8487d7a15b2f1fe633d37fac67823cefab3272e2ba6a8bd4dac80d83c16",
+    "file": "egletons-fr-cmp-enfants-2026.html"
+  },
   "ptsm-limousin-diagnostic-2020": {
     "name": "« PTSM du Limousin, diagnostic », ARS Nouvelle-Aquitaine, janvier 2020 (V5)",
     "title": "PTSM du Limousin, diagnostic",

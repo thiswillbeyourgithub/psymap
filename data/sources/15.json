@@ -45,5 +45,17 @@
     "sha256": "5b4a2585adc15b3b39f56bbcad7f2a46d60230a55e5f8d8160a438ae987e6fe7",
     "file": "ch-aurillac-psychiatrie-enfant-adolescent-2026.html",
     "keep_finess": true
+  },
+  "sante-fr-hdj-saint-flour": {
+    "doc": "sante-fr-hdj-saint-flour: transcribed_cmps.py (Cantal, web page, keep_finess).",
+    "note": "Santé.fr (ROR) page of the adult day hospital of the CMP de Saint-Flour (16 and over). Saint-Flour is only in 15G03. keep_finess keeps the FINESS CMP and CATTP of the sector.",
+    "name": "Fiche « Hôpital de jour », CMP de Saint-Flour, Santé.fr, page mise à jour en décembre 2026",
+    "title": "Santé.fr, hôpital de jour du CMP de Saint-Flour",
+    "edition": "page mise à jour en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-flour/cmp-de-saint-flour/hopital-de-jour",
+    "archive_pending": true,
+    "sha256": "deb20c06c79df2859b8de1f05c6596f61dcbf0bdc8b7ff9e1ec2b84985be6f62",
+    "file": "sante-fr-hdj-saint-flour-2026.html",
+    "keep_finess": true
   }
 }

@@ -61,6 +61,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 03,"29, rue Pierre et Marie Curie, 03500 Saint-Pourçain-sur-Sioule",46.30997,3.30171,0.96,housenumber,Rue Pierre et Marie Curie,03500,Saint-Pourçain-sur-Sioule,,03254
 03,"3 Rue Jean Billaud, 03100 Montluçon",46.34219,2.58826,0.97,housenumber,Rue Jean Billaud,03100,Montluçon,,03185
 03,"3, rue de la Gendarmerie, 03150 Varennes-sur-Allier",46.31545,3.39760,0.91,street,Rue de la Gendarmerie,03150,Varennes-sur-Allier,,03298
+03,"32 Cours Tracy, 03300 Cusset",46.13471,3.45549,0.96,housenumber,Cours Tracy,03300,Cusset,,03095
 03,"32 rue Champ Feuillet, 03500 Saint-Pourçain-sur-Sioule",46.30441,3.28216,0.91,housenumber,Rue du Champ Feuillet,03500,Saint-Pourçain-sur-Sioule,,03254
 03,"32, cours Tracy, 03300 Cusset",46.13471,3.45549,0.96,housenumber,Cours Tracy,03300,Cusset,,03095
 03,"34 Rue des Forges, 03100 Montluçon",46.33709,2.60828,0.97,housenumber,Rue des Forges,03100,Montluçon,,03185
@@ -486,6 +487,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 19,2 rue de la chapelle 19340 Merlines,45.64693,2.45893,0.95,housenumber,Rue de la Chapelle,19340,Merlines,,19134
 19,"24, rue du Docteur Roux, 19100 Brive-la-Gaillarde",45.16001,1.53862,0.79,housenumber,Rue Doc Roux,19100,Brive-la-Gaillarde,,19031
 19,28 Avenue Jean Jaurès 19200 Ussel,45.55686,2.31729,0.96,housenumber,Avenue Jean Jaurès,19200,Ussel,,19275
+19,"3 rue du Docteur Sikora, 19300 Égletons",45.40541,2.04570,0.95,housenumber,Rue du Docteur Sikora,19300,Égletons,,19073
 19,32 Rue Jeanne d'Arc 19110 Bort-les-Orgues,45.40002,2.49576,0.95,housenumber,Rue Jeanne d'Arc,19110,Bort-les-Orgues,,19028
 19,"32, rue Jeanne d'Arc, 19110 Bort-les-Orgues",45.40002,2.49576,0.95,housenumber,Rue Jeanne d'Arc,19110,Bort-les-Orgues,,19028
 19,"8, rue de Grammont, 19200 Ussel",45.55385,2.31609,0.96,housenumber,Rue de Grammont,19200,Ussel,,19275
@@ -537,6 +539,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 22,"35 rue Ollivier Perrin, 22110 Rostrenen",48.23640,-3.31373,0.96,housenumber,Rue Ollivier Perrin,22110,Rostrenen,,22266
 22,"38 rue de Moncontour, 22600 Loudéac",48.17904,-2.75643,0.96,housenumber,Rue de Moncontour,22600,Loudéac,,22136
 22,"39, rue du Général Leclerc 22500 Paimpol",48.77826,-3.04071,0.96,housenumber,Rue du Général Leclerc,22500,Paimpol,,22162
+22,"4 rue Alice Pasco, 56300 Pontivy",48.05964,-2.96168,0.95,housenumber,Rue Alice Pasco,56300,Pontivy,,56178
+22,"44 bis rue Jean-Louis Kergaravat, 56110 Gourin",48.13663,-3.61076,0.90,housenumber,Rue Jean Louis Kergaravat,56110,Gourin,,56066
 22,"7 Rue de Kerampont, 22300 Lannion",48.73000,-3.46119,0.97,housenumber,Rue de Kerampont,22300,Lannion,,22113
 22,"8 Rue de la Corderie, 22800 Quintin",48.40727,-2.91682,0.95,housenumber,Rue de la Corderie,22800,Quintin,,22262
 22,"9 rue de la Préjentais, 22100 Dinan",48.45586,-2.05209,0.96,housenumber,Rue de la Préjentais,22100,Dinan,Dinan,22050
@@ -656,7 +660,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 28,"34 Rue du Docteur Maunoury, 28000 Chartres",48.44085,1.48246,0.97,housenumber,Rue du Docteur Maunoury,28000,Chartres,,28085
 28,"34, rue du Dr Maunoury, 28000 Chartres",48.44085,1.48246,0.81,housenumber,Rue du Docteur Maunoury,28000,Chartres,,28085
 28,36 rue de Belfort – 28200 CHATEAUDUN,48.07001,1.33056,0.97,housenumber,Rue de Belfort,28200,Châteaudun,,28088
-28,"44, avenue du président Kennedy BP 69 - 28102 Dreux cedex",48.72744,1.38616,0.46,housenumber,Av du Pdt J Fitzgerald Kennedy,28100,Dreux,,28134
+28,"44, avenue du Président Kennedy, Dreux",46.10865,-0.07404,0.72,street,Avenue du Président Kennedy,79110,Chef-Boutonne,Chef-Boutonne,79083
 28,"55 Avenue du Général Leclerc, 28100 Dreux",48.74027,1.37855,0.97,housenumber,Avenue du Général Leclerc,28100,Dreux,,28134
 28,"55, avenue du General Leclerc, 28100 Dreux",48.74027,1.37855,0.97,housenumber,Avenue du Général Leclerc,28100,Dreux,,28134
 28,6 rue Mauté Lelasseux - 28400 NOGENT LE ROTROU,48.31669,0.81810,0.96,housenumber,Rue Mauté-lelasseux,28400,Nogent-le-Rotrou,,28280
@@ -1327,6 +1331,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 49,"4, rue de l'Aumonerie, 49600 Beaupréau-en-Mauges",47.20189,-0.97915,0.96,housenumber,Rue de l'Aumonerie,49600,Beaupréau-en-Mauges,Beaupréau,49023
 49,"51 avenue Pierre Mendès France, 49800 Trélazé",47.45025,-0.50416,0.97,housenumber,Avenue Pierre Mendès France,49800,Trélazé,,49353
 49,"51, avenue Mendes France, 49800 Trélazé",47.45025,-0.50416,0.82,housenumber,Avenue Pierre Mendès France,49800,Trélazé,,49353
+49,"64 bis rue Jeanne Quémard, 49000 Angers",47.47764,-0.59494,0.81,street,Rue Jeanne Quémard,49000,Angers,,49007
 49,"66 Place René Nicolas, 49700 Doué-en-Anjou",47.19332,-0.27290,0.96,housenumber,Place rené nicolas,49700,Doué-en-Anjou,Doué-la-Fontaine,49125
 49,"7 boulevard du Roi René, 49000 Angers",47.46850,-0.55789,0.88,housenumber,Boulevard du Roi René,49100,Angers,,49007
 49,"7, Rue Buttes de Pigeon, 49100 Angers",47.47418,-0.53953,0.88,housenumber,Rue des Buttes de Pigeon,49100,Angers,,49007
@@ -1375,6 +1380,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 50,"76 bld Mendès-France, 50100 CHERBOURG-EN-COTENTIN",49.63445,-1.62624,0.73,housenumber,boulevard pierre mendès france,50100,Cherbourg-en-Cotentin,Cherbourg-Octeville,50129
 50,"80, rue des Maçons, Equeurdreville-Hainneville, 50110 Cherbourg-en-Cotentin",49.64783,-1.62298,0.69,street,Rue Docteur Charcot (Équeurdreville-Hainneville),50110,Cherbourg-en-Cotentin,Équeurdreville-Hainneville,50129
 50,"9, rue des Aubepines, 50250 La Haye",49.29422,-1.54030,0.70,housenumber,Chemin des Aubépines,50250,La Haye,La Haye-du-Puits,50236
+50,"Fil de l'eau, 1 rue de Strasbourg, Espace d'Activités de l'Amont Quentin, 50100 Cherbourg-en-Cotentin",49.63131,-1.62257,0.52,housenumber,Chemin de l'Amont Quentin,50100,Cherbourg-en-Cotentin,Cherbourg-Octeville,50129
 50,Hôpital de Saint James,47.67459,-0.88453,0.41,street,Rue de l’Hôpital,49500,Segré-en-Anjou Bleu,Sainte-Gemmes-d'Andigné,49331
 50,"La Banque a Genets, 50470 Cherbourg-en-Cotentin",49.60697,-1.61181,0.80,street,Avenue de la Banque a Genets,50470,Cherbourg-en-Cotentin,La Glacerie,50129
 50,"Place de Bretagne, Saint-Hilaire-du-Harcouët",48.57061,-1.09581,0.95,street,Place de Bretagne,50600,Saint-Hilaire-du-Harcouët,Saint-Hilaire-du-Harcouët,50484
@@ -2988,7 +2994,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 84,"Chemin de Queyradel, 84100 Orange",44.13457,4.79616,0.96,street,Chemin de Queyradel,84100,Orange,,84087
 84,"Pôle de santé 980 rue Alphonse Daudet, 84500 Bollène",44.28461,4.75346,0.71,housenumber,Rue Alphonse Daudet,84500,Bollène,,84019
 84,"allée du 26 Aout 1944, 84110 Vaison-la-Romaine",44.23970,5.08061,0.96,street,Allée du 26 Août 1944,84110,Vaison-la-Romaine,,84137
-85,"1, place de la Gare, 85210 Sainte-Hermine",46.55673,-1.06151,0.83,housenumber,Place de la Gare,85210,Saint-Jean-d'Hermine,Ste Hermine,85223
 85,"1, rue Edouard MANET 85600 Montaigu-Vendée",46.97223,-1.30536,0.96,housenumber,Rue Edouard Manet,85600,Montaigu-Vendée,Montaigu,85146
 85,"100, rue des Carrieres, 85400 Luçon",46.46319,-1.17726,0.97,housenumber,Rue des carrières,85400,Luçon,,85128
 85,"100, rue des Carrières, 85400 Luçon",46.46319,-1.17726,0.97,housenumber,Rue des carrières,85400,Luçon,,85128
@@ -3017,6 +3022,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 85,"Espace Grain de Sel, 18 rue de la Poste, 85330 Noirmoutier-en-l'Île",47.00393,-2.24656,0.95,housenumber,Rue de la Poste,85330,Noirmoutier-en-l'Île,,85163
 85,"Espace Madeleine Brès, 1, impasse Ambroise Paré, 85190 Aizenay",46.74153,-1.61232,0.96,housenumber,Impasse Ambroise Paré,85190,Aizenay,,85003
 85,Les Tamaris-1er étage 6 Boulevard Laplace 85100 LES SABLES D’ OLONNE,46.49329,-1.76857,0.67,housenumber,Boulevard Laplace,85100,Les Sables-d'Olonne,Les Sables d'olonne,85194
+85,"Place de l'Ancienne Gare Routière, 85210 Sainte-Hermine",46.52607,-1.12130,0.50,street,Rue de l'ancienne école,85210,Saint-Jean-d'Hermine,St Jean de Beugné,85223
 85,rue Jules Ferry 85800 SAINT GILLES CROIX DE VIE,46.69656,-1.92840,0.95,street,Rue jules ferry,85800,Saint-Gilles-Croix-de-Vie,,85222
 85,"rue de Friedland, 85400 Luçon",46.45789,-1.16003,0.57,street,Rue de paris,85400,Luçon,,85128
 86,"1, cité de la Roche, 86160 Gençay",46.36995,0.40342,0.95,housenumber,Cité de la Roche,86160,Gençay,,86103
