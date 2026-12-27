@@ -1809,8 +1809,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 64,Rue Jeanne de Sibas – 64130 MAULEON,43.22320,-0.88743,0.76,street,Rue Jeanne de Sibas,64130,Mauléon-Licharre,,64371
 64,"avenue d'Espagne, 64250 Cambo-les-Bains",43.35796,-1.40762,0.96,street,Avenue d'Espagne,64250,Cambo-les-Bains,,64160
 65,"1 avenue de Saint-Plancard, 31800 Saint-Gaudens",43.17115,0.57518,0.65,housenumber,Route de Saint Gaudens,31580,Saint-Plancard,,31513
+65,"1 rue Saint Orens, 65400 Argeles Gazost",43.00381,-0.10317,0.95,housenumber,Rue Saint-Orens,65400,Argelès-Gazost,,65025
 65,"1 rue de l'Assomption, Lourdes",43.10137,-0.05573,0.96,housenumber,Rue de l'Assomption,65100,Lourdes,,65286
-65,"1, rue St Orens, 65400 Argelès-Gazost",43.00381,-0.10317,0.83,housenumber,Rue Saint-Orens,65400,Argelès-Gazost,,65025
 65,"1, rue Th. Gautier, 65000 Tarbes",43.23386,0.07559,0.74,housenumber,Rue Théophile Gautier,65000,Tarbes,,65440
 65,"13 Rue Nansouty, 65000 Tarbes",43.22448,0.07382,0.96,housenumber,Rue Nansouty,65000,Tarbes,,65440
 65,13 rue Nansouty 65000 Tarbes,43.22448,0.07382,0.96,housenumber,Rue Nansouty,65000,Tarbes,,65440
@@ -1825,6 +1825,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 65,"4, avenue Alexandre Dumas, 31110 Bagnères-de-Luchon",42.79114,0.59728,0.95,housenumber,Avenue Alexandre Dumas,31110,Bagnères-de-Luchon,,31042
 65,"5 Passage du Parc, 65400 Argelès Gazost",43.00566,-0.09914,0.95,housenumber,Passage du Parc,65400,Argelès-Gazost,,65025
 65,"6, rue du 4 septembre, Lannemezan",43.12780,0.39066,0.90,street,Rue du 4 Septembre,65300,Lannemezan,,65258
+65,"644 Route de Toulouse, 65300 Lannemezan",43.11902,0.41212,0.96,housenumber,Route de Toulouse,65300,Lannemezan,,65258
 65,"644, route de Toulouse, 65300 Lannemezan",43.11902,0.41212,0.96,housenumber,Route de Toulouse,65300,Lannemezan,,65258
 65,"Rue Pierre Trouillé, 65500 Vic-en-Bigorre",43.38747,0.05277,0.95,street,Rue Pierre Trouille,65500,Vic-en-Bigorre,,65460
 66,10 -12 rue Ibn Sinaï dit Avicenne – 66330 Cabestany,42.69076,2.93769,0.90,housenumber,Rue Ibn Sinai Dit Avicenne,66330,Cabestany,,66028

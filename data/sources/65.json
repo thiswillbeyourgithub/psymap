@@ -69,5 +69,27 @@
     "pinned": "archive",
     "sha256": "0545394342051a7335b8f10e33253ddf94a747d07b64c4383c4c507638889b61",
     "file": "ch-lannemezan-sante-mentale-2026.html"
+  },
+  "ch-lannemezan-annuaire-sante-mentale": {
+    "note": "Hautes-Pyrénées, antenne de consultations d'Argelès-Gazost du pôle A2 (65G02).",
+    "name": "Page « Annuaire, santé mentale », site des Hôpitaux de Lannemezan, consultée en décembre 2026",
+    "title": "Hôpitaux de Lannemezan, annuaire santé mentale",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-lannemezan.fr/annuaire/sante-mentale/",
+    "archive_pending": true,
+    "sha256": "c8864b19658ede6293d4aef7d0da02225376bb76160109d85817e3df7072a492",
+    "file": "ch-lannemezan-annuaire-sante-mentale-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cattp-maison-bleue-lannemezan": {
+    "note": "Hautes-Pyrénées, CATTP enfants La Maison Bleue (65I01).",
+    "name": "Fiche « CATTP enfants La Maison Bleue - Lannemezan », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CATTP enfants La Maison Bleue (Lannemezan)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/lannemezan/hopitaux-de-lannemezan-psychiatrie-infanto-juvenile-cattp-la-maison-bleue/cattp-enfants-la-maison-bleue-lannemezan",
+    "archive_pending": true,
+    "sha256": "18d620c1063f415c9c9273a57570b520a850324fa258d3279ba6f4ec07794a30",
+    "file": "sante-fr-cattp-maison-bleue-lannemezan-2026.html",
+    "keep_finess": true
   }
 }
