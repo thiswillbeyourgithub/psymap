@@ -82,5 +82,58 @@
     "pinned": "archive",
     "sha256": "8c77a0ac265201c9129532e1c6891aca4e2600ce12b118a1f36acfd482b58e78",
     "file": "chsf-psy-infanto-juvenile-91i03-2024.html"
+  },
+  "eps-bd-cmp-91i01": {
+    "note": "List of the 91I01 child CMPs of the EPS Barthélemy Durand (undated, consulted December 2026, same text as the August 2026 capture). It confirms the six CMPs of the 2026 Essonne guide and keeps them ahead of the day hospitals its sister page corrects.",
+    "name": "Page « Mineur - Liste des Centres Médico Psychologique (CMP) » (91I01), EPS Barthélemy Durand, consultée en décembre 2026",
+    "title": "EPS Barthélemy Durand, CMP du secteur 91I01",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-barthelemy-durand.fr/cmp-i01",
+    "archive": "https://web.archive.org/web/20260810113340id_/https://www.eps-barthelemy-durand.fr/cmp-i01",
+    "pinned": "archive",
+    "sha256": "4d792e19b642659907df1f74220e032f93d79146a25a21cc368ef93f97096cc9",
+    "file": "eps-bd-cmp-91i01-2026.html",
+    "first": true
+  },
+  "eps-bd-dispositifs-91i01": {
+    "note": "List of the other 91I01 child units of the EPS Barthélemy Durand (undated, consulted December 2026, same text as the May 2026 capture): the day hospitals La Traversière (01 69 16 11 20) and Imre Herman (01 64 49 62 05) have their own lines, where the 2026 Essonne guide gives 01 69 16 11 21 and the Longpont CMP's 01 64 49 02 42. The guide copy of La Traversière is dropped by name: its street (« rue Van Loo ») has no word long enough for the automatic match.",
+    "name": "Page « Mineur - Liste des dispositifs spécifiques » (91I01), EPS Barthélemy Durand, consultée en décembre 2026",
+    "title": "EPS Barthélemy Durand, dispositifs du secteur 91I01",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-barthelemy-durand.fr/copy-2-of-cmp-i01-1",
+    "archive": "https://web.archive.org/web/20260521082814id_/https://www.eps-barthelemy-durand.fr/copy-2-of-cmp-i01-1",
+    "pinned": "archive",
+    "sha256": "456c28c47df689882779d8c0f58feb33bc81daacb76ddefa396c5863db4fcfff",
+    "file": "eps-bd-dispositifs-91i01-2026.html",
+    "first": true,
+    "drops": {
+      "91I01": [
+        "HÔPITAL DE JOUR LA TRAVERSIÈRE - EPS BARTHÉLEMY DURAND"
+      ]
+    }
+  },
+  "eps-bd-cmp-91i05": {
+    "note": "List of the 91I05 child CMPs of the EPS Barthélemy Durand (undated, consulted December 2026, same text as the August 2026 capture). It confirms the three CMPs of the 2026 Essonne guide and keeps them ahead of the CATTP its sister page corrects.",
+    "name": "Page « Mineur - Liste des Centres Médico Psychologique (CMP) » (91I05), EPS Barthélemy Durand, consultée en décembre 2026",
+    "title": "EPS Barthélemy Durand, CMP du secteur 91I05",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-barthelemy-durand.fr/cmp-i05",
+    "archive": "https://web.archive.org/web/20260810113752id_/https://www.eps-barthelemy-durand.fr/cmp-i05",
+    "pinned": "archive",
+    "sha256": "aad2f7bf492cdaef36b1df77e6c91b6388a61987128abf06959d25f5aded5a54",
+    "file": "eps-bd-cmp-91i05-2026.html",
+    "first": true
+  },
+  "eps-bd-dispositifs-91i05": {
+    "note": "List of the other 91I05 child units of the EPS Barthélemy Durand (undated, consulted December 2026, same text as the June 2026 capture): the CATTP « La Terrasse » answers on 01 69 04 14 15; the 01 69 04 45 46 the 2026 Essonne guide gives it is the line of the family care unit (UAFT) at the same address.",
+    "name": "Page « Mineur - Liste des dispositifs spécifiques » (91I05), EPS Barthélemy Durand, consultée en décembre 2026",
+    "title": "EPS Barthélemy Durand, dispositifs du secteur 91I05",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-barthelemy-durand.fr/copy-2-of-cmp-i05-1",
+    "archive": "https://web.archive.org/web/20260614034649id_/https://www.eps-barthelemy-durand.fr/copy-2-of-cmp-i05-1",
+    "pinned": "archive",
+    "sha256": "b7e617a5c27a7b3911d3d2cc2a90ad49d25606e31e532c89035944aea6debac0",
+    "file": "eps-bd-dispositifs-91i05-2026.html",
+    "first": true
   }
 }

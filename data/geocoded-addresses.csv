@@ -3332,7 +3332,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 91,"8, rue du Bas Coudray, 91100 Corbeil-Essonnes",48.60418,2.48525,0.97,housenumber,Rue du Bas Coudray,91100,Corbeil-Essonnes,,91174
 91,"8-10, rue du Bois Sauvage, 91000 Évry-Courcouronnes",48.64326,2.42211,0.93,housenumber,Rue du Bois Sauvage,91000,Évry-Courcouronnes,Évry,91228
 91,"8-9, place Aux Herbes, 91350 Grigny",48.65298,2.37232,0.91,housenumber,Place aux Herbes,91350,Grigny,,91286
-91,"86, boulevard du Docteur Cathelin, 91160 Longjumeau",48.68894,2.29589,0.97,housenumber,Boulevard du Docteur Cathelin,91160,Longjumeau,,91345
+91,"86, boulevard du Dr Cathelin, 91160 Longjumeau",48.68894,2.29589,0.84,housenumber,Boulevard du Docteur Cathelin,91160,Longjumeau,,91345
 91,"89, rue du Billoir, 91600 Savigny-sur-Orge",48.67499,2.34295,0.97,housenumber,Rue du Billoir,91600,Savigny-sur-Orge,,91589
 91,"9, avenue d'Orléans, 91580 Étréchy",48.48916,2.18903,0.96,housenumber,Avenue d’Orléans,91580,Étréchy,,91226
 91,"9, cours Blaise Pascal, 91000 Évry-Courcouronnes",48.62759,2.43084,0.97,housenumber,Cours Blaise Pascal,91000,Évry-Courcouronnes,Évry,91228
