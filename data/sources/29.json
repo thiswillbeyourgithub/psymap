@@ -82,14 +82,13 @@
     "file": "epsm29-cmp-roger-gentis-2026.html"
   },
   "epsm29-cmpi-audierne": {
-    "name": "Page « CMPI Audierne », site de l'EPSM du Finistère Sud, décembre 2026",
+    "name": "Page « CMPI Audierne », site de l'EPSM du Finistère Sud, modifiée le 23 décembre 2026",
     "title": "EPSM du Finistère Sud, CMPI Audierne",
-    "edition": "décembre 2026",
+    "edition": "23 décembre 2026",
     "url": "https://www.epsm-quimper.fr/etablissement/cmpi-audierne/",
-    "archive": "https://web.archive.org/web/20261219042311id_/https://www.epsm-quimper.fr/etablissement/cmpi-audierne/",
-    "pinned": "archive",
-    "sha256": "da608ac192de700758eef40ea415b7486ce0a513a9f0588ddab1f8f8e83ec579",
-    "file": "epsm29-cmpi-audierne-2026.html"
+    "sha256": "a56cad6e637d76e6e090be6906c3dc6beebace563b23716c3a06e6491576ca1f",
+    "file": "epsm29-cmpi-audierne-2026-12-23.html",
+    "archive_pending": true
   },
   "epsm29-cmpi-ty-carre": {
     "name": "Page « CMPI Ty Carré Châteaulin », site de l'EPSM du Finistère Sud, décembre 2026",
@@ -367,5 +366,29 @@
     "pinned": "archive",
     "sha256": "bf8804006f42ffedaf0f954b2a556bb11bb92c890f5c9ff69694563654a01a15",
     "file": "epsm-quimper-plaquette-pea-2025.pdf"
+  },
+  "ch-morlaix-hdj-landivisiau": {
+    "doc": "ch-morlaix-hdj-landivisiau: transcribed_cmps.py (Finistère, web page, keep_finess).",
+    "note": "The page of the Landivisiau day hospital gives its phone as shared with the CMP / CATTP at the same address (FINESS 290034743, which gives the hospital switchboard).",
+    "name": "Page « Hôpital de jour Landivisiau », Centre Hospitalier des Pays de Morlaix, avril 2026",
+    "title": "Centre Hospitalier des Pays de Morlaix, hôpital de jour et CMP / CATTP de Landivisiau",
+    "edition": "avril 2026",
+    "url": "https://www.ch-morlaix.fr/hopital-de-jour-landivisiau",
+    "archive": "https://web.archive.org/web/20260418110609id_/https://www.ch-morlaix.fr/hopital-de-jour-landivisiau",
+    "pinned": "archive",
+    "sha256": "0b00f6c6018d738b8e08b5824e293498b9a6a009374c14a3163ff629ea3fdccc",
+    "file": "ch-morlaix-hdj-landivisiau-2026.html",
+    "keep_finess": true
+  },
+  "fhf-ghbs-cmp-quimperle": {
+    "note": "FHF annuaire page of the GHBS adult CMP of Quimperlé (FINESS 290034792, which gives the GHBS switchboard), updated 10/11/2026; the GHBS page of the CMP gives the same secretariat phone.",
+    "name": "Fiche « Centre Médico Psychologique (QUIMPERLE) » de l'annuaire des établissements de la FHF, mise à jour le 10/11/2026",
+    "title": "Annuaire FHF, GHBS, Centre médico-psychologique de Quimperlé",
+    "edition": "10 novembre 2026",
+    "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1449-establishment11279",
+    "archive_pending": true,
+    "sha256": "4a2c40f3bbb8dd1920a43db93062068efd5f74d098c6d20ed51f10f63fa9d76d",
+    "file": "fhf-ghbs-cmp-quimperle-2026.html",
+    "keep_finess": true
   }
 }

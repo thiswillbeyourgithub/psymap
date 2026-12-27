@@ -679,7 +679,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 28,"Avenue Justin Clichy, 28310 Janville-en-Beauce",48.20309,1.88002,0.95,street,Avenue Justin Clichy,28310,Janville-en-Beauce,Janville,28199
 28,"Villa du Parc II, 1c rue de la République, 28110 Lucé",48.44063,1.47145,0.97,housenumber,Rue de la République,28110,Lucé,,28218
 29,"11 rue de Keridreuff, 29770 Audierne",48.02142,-4.53903,0.96,housenumber,Rue de Keridreuff,29770,Audierne,Audierne,29003
-29,"14 ter, rue du Dr Menguy, 29270 Carhaix-Plouguer",48.27422,-3.57917,0.78,housenumber,Rue du Docteur Menguy,29270,Carhaix-Plouguer,,29024
 29,"14, avenue de Kerarthur, 29120 Pont L'Abbé",47.86568,-4.21694,0.96,housenumber,Avenue de Kerarthur,29120,Pont-l'Abbé,,29220
 29,"19 rue du Commandant Fernand, 29100 Douarnenez",48.09187,-4.33863,0.97,housenumber,Rue du Commandant Fernand,29100,Douarnenez,,29046
 29,"2 Boulevard des Frères Lumière, 29260 Lesneven",48.57534,-4.31806,0.95,housenumber,Boulevard des Frères Lumière,29260,Lesneven,,29124
@@ -688,9 +687,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 29,"20 allée de Rome, 29000 Quimper",47.99754,-4.13990,0.87,street,Allée de Rome,29000,Quimper,,29232
 29,"20 rue Lamartine, 29900 Concarneau",47.88558,-3.92399,0.89,housenumber,Rue de Lamartine,29900,Concarneau,,29039
 29,"4 allée Marc Elder, 29000 Quimper",47.97830,-4.08291,0.96,housenumber,Allée Marc Elder,29000,Quimper,,29232
+29,"4 rue Henri Dunant, Quimperlé",47.86881,-3.55041,0.96,housenumber,Rue Henri Dunant,29300,Quimperlé,,29233
 29,4 rue Jean-Marie Pédel 29470 Plougastel-Daoulas,48.37134,-4.36819,0.96,housenumber,Rue Jean Marie Pédel,29470,Plougastel-Daoulas,,29189
 29,"4, rue Douaumont, 29400 Landivisiau",48.50660,-4.06970,0.96,housenumber,Rue Douaumont,29400,Landivisiau,,29105
 29,"4, rue Henri Dunant, 29300 Quimperlé",47.86881,-3.55041,0.96,housenumber,Rue Henri Dunant,29300,Quimperlé,,29233
+29,"4-6 rue Douaumont, 29400 Landivisiau",48.50657,-4.06968,0.91,housenumber,Rue Douaumont,29400,Landivisiau,,29105
 29,"40 rue de Provence, 29200 Brest",48.40771,-4.51478,0.78,housenumber,Avenue de Provence,29200,Brest,,29019
 29,"49 Rue de la Fontaine Blanche, 29800 Landerneau",48.45238,-4.25267,0.97,housenumber,rue de la Fontaine Blanche,29800,Landerneau,,29103
 29,"4A allée des Troènes, 29000 Quimper",47.99614,-4.08562,0.97,housenumber,Allée des Troènes,29000,Quimper,,29232

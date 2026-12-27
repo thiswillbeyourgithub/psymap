@@ -100,6 +100,10 @@ def test_sector_given_by_a_document() -> None:
     morhange = [{"insee": "57483", "name": "Morhange", "parts": [{"a": "57G08", "c": "57I03"}]}]
     both = {**row("CMP ENFANTS/CMP-CATTP ADULTES MORHANGE", dept="57", commune="483", cp="57340 MORHANGE"), "nofinesset": "570014464"}
     assert attach([both], morhange, {"57G08", "57I03"}) == []
+    # The Carhaix CMP moved to 6 rue Duguesclin (CH de Morlaix leaflet, 2025).
+    carhaix = [{"insee": "29024", "name": "Carhaix-Plouguer", "parts": [{"a": "29G07", "c": "29I03"}]}]
+    menguy = {**row("CMP CATTP CARHAIX-PLOUGUER", dept="29", commune="024", cp="29270 CARHAIX PLOUGUER"), "nofinesset": "290024223"}
+    assert attach([menguy], carhaix, {"29G07", "29I03"}) == []
 
 
 def test_split_city() -> None:

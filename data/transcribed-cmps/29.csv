@@ -18,7 +18,7 @@ ch-landerneau-psychiatrie,0,29G13,CMP et CATTP de Landerneau,"49 Rue de la Fonta
 ch-landerneau-psychiatrie,0,29G13,CMP de Crozon,"Rue Nominoé Le Clos du Bois, 29160 Crozon",02 29 25 07 71,Ouvert le mardi et le vendredi.
 ch-landerneau-psychiatrie,0,29G13,CMP de Pont-de-Buis,"Maison Pour Tous, 43 B Grand Rue, 29590 Pont de Buis",02 98 73 10 56,Ouvert le mercredi.
 epsm29-cmpi-ty-carre,0,29I04,CMPI Ty Carré Châteaulin,"9 rue Ty Carré, 29150 Châteaulin",02 98 86 26 98,
-epsm29-cmpi-audierne,0,29I04,CMPI Audierne,"6, quai Anatole France, 29770 Audierne",02 98 75 04 94,
+epsm29-cmpi-audierne,0,29I04,CMPI Audierne,"6, quai Anatole France, 29770 Audierne",02 21 33 30 11,
 epsm29-cmpi-quimper,0,29I45,CMPI Quimper,"8 rue du stade, 29107 Quimper cedex",02 98 98 67 69,
 sante-fr-cmp-adulte-lesneven-29g05,0,29G05,CMP CATTP adultes de Lesneven,"2 Boulevard des Frères Lumière, 29260 Lesneven",02 98 83 26 67,
 sante-fr-cmp-adulte-saint-martin-des-champs-29g06,0,29G06,CMP CATTP adultes de Saint-Martin-des-Champs,"Allée de Kerdéozer, 29600 Saint-Martin-des-Champs",02 98 88 14 05,
@@ -33,3 +33,5 @@ sante-fr-cmp-enfant-concarneau-29i05,0,29I05,CMP enfants de Concarneau,"61 Rue d
 sante-fr-cmp-adulte-saint-michel-29g12,0,29G12,CMP adultes Saint-Michel de Quimperlé,"Place Saint Michel, 29300 Quimperlé",02 98 96 63 51,
 sante-fr-cmpea-jules-guesde-brest-29i01,0,29I01,CMPEA Jules Guesde,"55 rue Jules Guesde, 29200 Brest",02 98 22 33 33,0 à 18 ans ; CHU de Brest ; 29I01 d'après la commune (carte ANAP).
 sante-fr-cmp-enfants-plouzane-29i01,0,29I01,CMPEA de Plouzané,"rue des Myosotis, 29280 Plouzané",02 98 41 54 55 / 02 98 22 33 33,Code 29I01 dans le titre et l'URL de la fiche.
+ch-morlaix-hdj-landivisiau,0,29G05,CMP CATTP de Landivisiau,"4-6 rue Douaumont, 29400 Landivisiau",02 98 68 40 50,"Numéro unique de l'hôpital de jour, commun avec le CMP / CATTP voisin, à la même adresse."
+fhf-ghbs-cmp-quimperle,0,29G12,Centre médico-psychologique de Quimperlé,4 rue Henri Dunant,02 97 06 50 81,À Quimperlé (29300).

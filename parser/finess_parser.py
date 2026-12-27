@@ -87,6 +87,9 @@ FINESS_SOURCE: dict[str, str] = {
 # la Gare, where FINESS keeps 1 rue de l'Hôtel de Ville, and give the
 # Morhange child antenna its own phones, where FINESS gives the adult CMP's:
 # "" drops both FINESS copies (57G08, 57I03).
+# The September 2025 leaflet of the CH des Pays de Morlaix says the Carhaix
+# CMP moved to 6 rue Duguesclin: "" drops the "CMP CATTP CARHAIX-PLOUGUER"
+# (29G07, 29I03), its former 14 ter rue du Dr Menguy.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -99,6 +102,7 @@ SECTORS: dict[str, str] = {
     "380016469": "",
     "570014456": "",
     "570014464": "",
+    "290024223": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
