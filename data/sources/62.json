@@ -42,5 +42,16 @@
     "pinned": "archive",
     "sha256": "1422f4446c5bd08893695d071302a91d02f08594a538b35fdd47fa3fe226f2ea",
     "file": "ghtpsy-cmp-dolto-62i04-2025.html"
+  },
+  "ch-lens-pedopsychiatrie-2026": {
+    "doc": "ch-lens-pedopsychiatrie-2026: transcribed_cmps.py (Pas-de-Calais, the two child CMPs of the CH de Lens, 62I05).",
+    "name": "Page « Pédopsychiatrie », site du CH de Lens, août 2026",
+    "title": "CH de Lens, pédopsychiatrie",
+    "edition": "août 2026",
+    "url": "https://www.ch-lens.fr/offre-de-soins/trouver-un-service/pedopsychiatrie/",
+    "archive": "https://web.archive.org/web/20260817203611id_/https://www.ch-lens.fr/offre-de-soins/trouver-un-service/pedopsychiatrie/",
+    "pinned": "archive",
+    "sha256": "88b74fcf781e7f70d266df3123f8b8b7b3809770ff16fa985f1bf4c3a3766e75",
+    "file": "ch-lens-pedopsychiatrie-2026.html"
   }
 }

@@ -1740,10 +1740,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 62,"44 bis, rue de la République, 62450 Bapaume",50.10332,2.85587,0.80,street,Rue de la République,62450,Bapaume,,62080
 62,"46, route de La Bassée, 62300 Lens",50.43710,2.82156,0.98,housenumber,Route de la Bassée,62300,Lens,,62498
 62,"522, rue Louis Dussart, 62700 Bruay-la-Buissière",50.47862,2.55644,0.97,housenumber,Rue Louis Dussart,62700,Bruay-la-Buissière,Bruay-en-Artois,62178
+62,"6 ter Rue Auguste Lefebvre, 62300 Lens",50.43880,2.81407,0.90,housenumber,Rue Auguste Lefebvre,62300,Lens,,62498
 62,"6, voie Bossuet, résidence Saint-Pol, 62000 Arras",50.29999,2.74497,0.56,housenumber,Voie Bossuet,62000,Arras,,62041
 62,64 rue Verte 62100 Calais,50.94605,1.86268,0.97,housenumber,Rue Verte,62100,Calais,,62193
 62,"64, rue verte, 62100 Calais",50.94605,1.86268,0.97,housenumber,Rue Verte,62100,Calais,,62193
-62,"9, rue Léon Blum, 62800 Liévin",50.42383,2.79328,0.96,housenumber,Rue Léon Blum,62800,Liévin,,62510
+62,"9 rue Léon Blum, 62800 Liévin",50.42383,2.79328,0.96,housenumber,Rue Léon Blum,62800,Liévin,,62510
 62,"97, rue Salvador Allende, 62220 Carvin",50.49574,2.95894,0.89,street,Rue Salvador Allendé,62220,Carvin,,62215
 62,"Boulevard Lamendin, 62160 Bully-les-Mines",50.46210,2.71487,0.82,street,Boulevard Arthur Lamendin,62160,Bully-les-Mines,,62186
 62,"Centre Hospitalier - Route départementale 140, 62180 Rang-du-Fliers",50.41443,1.66301,0.95,locality,,62180,Rang-du-Fliers,,62688
@@ -1753,7 +1754,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 62,"Rue Claude, 62240 Desvres",50.66760,1.84022,0.95,street,Rue Claude,62240,Desvres,,62268
 62,"Rue Florent Évrard, 62220 Carvin",50.48555,2.94704,0.97,street,Rue Florent Evrard,62220,Carvin,,62215
 62,"Rue Émile Zola, 62440 Harnes",50.44196,2.89906,0.97,street,Rue Emile Zola,62440,Harnes,,62413
-62,"Service Lebovici - CH Lens - 99, route de la Bassée (Entrée rue Auguste Lefebvre), 62307 Lens cedex",50.43948,2.82077,0.87,housenumber,Route de la Bassée,62300,Lens,,62498
 62,"rue d'Hesdin, 62130 Gauchin-Verloingt",50.37825,2.32306,0.94,street,Rue d'Hesdin,62130,Gauchin-Verloingt,,62367
 63,"14 Avenue Georges Clémenceau, 63600 Ambert",45.55271,3.74093,0.96,housenumber,Avenue Georges Clémenceau,63600,Ambert,,63003
 63,2 bis rue Eugène Gilbert 63200 RIOM,45.88920,3.11000,0.88,housenumber,Rue Eugène Gilbert,63200,Riom,,63300
