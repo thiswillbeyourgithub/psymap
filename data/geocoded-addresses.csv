@@ -1008,6 +1008,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 37,"Rue de la Foulerie, Château-Renault",47.58950,0.90998,0.95,street,Rue de la Foulerie,37110,Château-Renault,,37063
 37,"Rue des Ursulines, Amboise",47.40595,0.98105,0.96,street,Rue des Ursulines,37400,Amboise,,37003
 37,"rue des Ursulines, 37403 AMBOISE cedex",47.40595,0.98105,0.84,street,Rue des Ursulines,37400,Amboise,,37003
+38,"1 allée Docteur Calmette, 38130 Échirolles",45.14107,5.71757,0.96,housenumber,Allée Docteur Calmette,38130,Échirolles,,38151
 38,"1 allée du Docteur Calmette, 38130 Échirolles",45.14107,5.71757,0.90,housenumber,Allée Docteur Calmette,38130,Échirolles,,38151
 38,"1 bis rue de la Gare, 38120 Saint-Égrève",45.23467,5.67584,0.89,housenumber,rue de la gare,38120,Saint-Égrève,,38382
 38,1 bis rue des Thénevaux 38350 La Mure,44.90498,5.79380,0.89,housenumber,Rue des Thenevaux,38350,La Mure,,38269
@@ -1015,17 +1016,16 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"1 place des Allobroges, 38200 Vienne",45.52076,4.87070,0.96,housenumber,Place des Allobroges,38200,Vienne,,38544
 38,"1 rue Charles Berty, 38380 Saint Laurent du Pont",45.38811,5.72990,0.96,housenumber,rue Charles Berty,38380,Saint-Laurent-du-Pont,,38412
 38,"1 rue Dubois Fontanelle, 38100 Grenoble",45.17165,5.74094,0.97,housenumber,Rue Dubois Fontanelle,38100,Grenoble,,38185
+38,"1 rue d’Auvergne, 38130 Échirolles",45.15461,5.71655,0.96,housenumber,Rue d'Auvergne,38130,Échirolles,,38151
 38,"1 ter rue de la République, 38550 Le Péage-de-Roussillon",45.37628,4.79805,0.92,housenumber,Rue de la République,38550,Le Péage-de-Roussillon,,38298
 38,"1 ter rue de la République, 38550 Péage-de-Roussillon",45.37628,4.79805,0.87,housenumber,Rue de la République,38550,Le Péage-de-Roussillon,,38298
 38,"1, rue Charles Berty, 38380 Saint-Laurent-du-Pont",45.38811,5.72990,0.96,housenumber,rue Charles Berty,38380,Saint-Laurent-du-Pont,,38412
-38,"1, rue Dr Calmette, 38130 Échirolles",45.14107,5.71757,0.65,housenumber,Allée Docteur Calmette,38130,Échirolles,,38151
-38,"1, rue d'Auvergne, 38130 Échirolles",45.15461,5.71655,0.96,housenumber,Rue d'Auvergne,38130,Échirolles,,38151
 38,"10 Avenue du Grand Tissage, 38300 Bourgoin-Jallieu",45.59101,5.27533,0.96,housenumber,Avenue du Grand Tissage,38300,Bourgoin-Jallieu,,38053
 38,"10 avenue du Grand Tissage, 38300 Bourgoin-Jallieu",45.59101,5.27533,0.96,housenumber,Avenue du Grand Tissage,38300,Bourgoin-Jallieu,,38053
 38,"10, avenue du Grand Tissage, 38300 Bourgoin-Jallieu",45.59101,5.27533,0.96,housenumber,Avenue du Grand Tissage,38300,Bourgoin-Jallieu,,38053
 38,"10, rue Stalingrad, 38430 Moirans",45.32650,5.56699,0.79,street,Rue de Stalingrad,38430,Moirans,,38239
 38,"10, rue du Breuil, 38450 Vif",45.05461,5.66603,0.96,housenumber,Rue du Breuil,38450,Vif,,38545
-38,"118, rue des Ifs, 38500 Coublevie",45.35263,5.61298,0.95,housenumber,Rue des Ifs,38500,Coublevie,,38133
+38,"118 rue des Ifs, 38500 Coublevie",45.35263,5.61298,0.95,housenumber,Rue des Ifs,38500,Coublevie,,38133
 38,"12 rue du Polygone, 38450 Vif",45.05856,5.66873,0.96,housenumber,Rue du Polygone,38450,Vif,,38545
 38,"13 bis, rue de la Charite, 38200 Vienne",45.52536,4.87677,0.89,housenumber,Rue de la Charité,38200,Vienne,,38544
 38,"14, avenue Auguste Ferrier, 38130 Échirolles",45.14529,5.70676,0.96,housenumber,Avenue Auguste Ferrier,38130,Échirolles,,38151
@@ -1041,7 +1041,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"200 avenue de la Gare, Le Bourg-d'Oisans",45.05893,6.02830,0.95,housenumber,Avenue de la Gare,38520,Le Bourg-d'Oisans,,38052
 38,"21 rue Laurent Gayet, 38530 Pontcharra",45.43210,6.02207,0.96,housenumber,Rue Laurent Gayet,38530,Pontcharra,,38314
 38,"217 rue Elsa Triolet, 38220 Vizille",45.08100,5.76865,0.96,housenumber,Rue Elsa Triolet,38220,Vizille,,38562
-38,"23, rue Pierre Semard, 38130 Échirolles",45.14922,5.71012,0.97,housenumber,Rue Pierre Sémard,38130,Échirolles,,38151
+38,"23 rue Pierre Sémard, 38130 Échirolles",45.14922,5.71012,0.97,housenumber,Rue Pierre Sémard,38130,Échirolles,,38151
 38,237 rue de la Maladière 38950 Saint-Martin-le-Vinoux,45.21865,5.69091,0.89,street,Rue de la Maladière,38950,Saint-Martin-le-Vinoux,,38423
 38,"24 boulevard de la Chantourne, 38700 La Tronche",45.19720,5.75155,0.96,housenumber,Boulevard de la Chantourne,38700,La Tronche,,38516
 38,"27 rue Antoine Girard, 38800 Le Pont-de-Claix",45.12796,5.69740,0.83,housenumber,Avenue Antoine Girard,38800,Le Pont-de-Claix,,38317
@@ -1073,6 +1073,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"7 rue des Colibris, 38100 Grenoble",45.16709,5.73006,0.97,housenumber,Rue des Colibris,38100,Grenoble,,38185
 38,"7, allée Charles Baudelaire, 38120 Fontanil-Cornillon",45.25520,5.66190,0.95,housenumber,Allée Charles Baudelaire,38120,Fontanil-Cornillon,,38170
 38,70 allée de la Bâtie 38330 Saint-Ismier,45.23882,5.84991,0.96,housenumber,Allée de la Batie,38330,Saint-Ismier,,38397
+38,"70 allée de la Bâtie, 38330 Saint-Ismier",45.23882,5.84991,0.96,housenumber,Allée de la Batie,38330,Saint-Ismier,,38397
 38,"70 rue Henry Gérard, 38260 La Côte-Saint-André",45.38745,5.25816,0.95,housenumber,Rue Henry Gerard,38260,La Côte-Saint-André,,38130
 38,"70, allée de la Batie, 38330 Saint-Ismier",45.23882,5.84991,0.96,housenumber,Allée de la Batie,38330,Saint-Ismier,,38397
 38,"78 avenue de la République, 38090 Villefontaine",45.61214,5.15408,0.96,housenumber,Avenue de la Republique,38090,Villefontaine,,38553
@@ -1083,7 +1084,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"9 rue Claude Contamin, 38110 La Tour-du-Pin",45.56675,5.44154,0.96,housenumber,Rue Claude Contamin,38110,La Tour-du-Pin,,38509
 38,"9, rue Auguste Ravier, 38510 Morestel",45.67732,5.46886,0.77,housenumber,Rue François Auguste Ravier,38510,Morestel,,38261
 38,"9, rue des Carmes, 38200 Vienne",45.52562,4.87667,0.96,housenumber,Rue des Carmes,38200,Vienne,,38544
-38,"916 Place Henri Barbusse, 38220 Vizille",45.07909,5.77435,0.85,street,Place Henri Barbusse,38220,Vizille,,38562
 38,"93 rue Henri Fabre, 38920 Crolles",45.27369,5.89388,0.96,housenumber,Rue Henri Fabre,38920,Crolles,,38140
 38,"96 rue Sadi Carnot, 38140 Rives",45.35137,5.50116,0.96,housenumber,Rue Sadi Carnot,38140,Rives,,38337
 38,"Boulevard Michel Servet, 38200 Vienne",45.51831,4.86892,0.96,street,Boulevard Michel Servet,38200,Vienne,,38544

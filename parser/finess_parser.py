@@ -80,7 +80,9 @@ FINESS_SOURCE: dict[str, str] = {
 # CHARNY" (89G03) closed: Sirene gives its site, SIRET 26890002400145, 45
 # rue Lamothe, closed since 2005-12-25
 # (https://recherche-entreprises.api.gouv.fr/search?q=chs+yonne&code_commune=89086),
-# so "" drops it.
+# so "" drops it. The CH Alpes-Isère page of the CMPEA Vizille (December
+# 2026) moved it to 217 rue Elsa Triolet with a new phone: "" drops the
+# "CMP ENFANTS VIZILLE" (38I03), its former place Henri Barbusse and phone.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -90,6 +92,7 @@ SECTORS: dict[str, str] = {
     "820009181": "",
     "130010358": "13G13",
     "890007800": "",
+    "380016469": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

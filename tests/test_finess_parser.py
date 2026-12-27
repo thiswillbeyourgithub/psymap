@@ -87,6 +87,11 @@ def test_sector_given_by_a_document() -> None:
     charny = [{"insee": "89086", "name": "Charny Orée de Puisaye", "parts": [{"a": "89G03", "c": "89I01"}]}]
     closed = {**row("CENTRE MEDICO-PSYCHOLOGIQUE CHARNY", dept="89", commune="086", cp="89120 CHARNY OREE DE PUISAYE"), "nofinesset": "890007800"}
     assert attach([closed], charny, {"89G03", "89I01"}) == []
+    # The CMPEA Vizille moved (CH Alpes-Isère page, December 2026): its
+    # FINESS copy keeps the former place Henri Barbusse.
+    vizille = [{"insee": "38562", "name": "Vizille", "parts": [{"a": "38G05", "c": "38I03"}]}]
+    moved = {**row("CMP ENFANTS VIZILLE", dept="38", commune="562", cp="38220 VIZILLE"), "nofinesset": "380016469"}
+    assert attach([moved], vizille, {"38G05", "38I03"}) == []
 
 
 def test_split_city() -> None:
