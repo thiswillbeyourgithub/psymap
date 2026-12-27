@@ -416,6 +416,10 @@ being reviewed. Each one is parsed by its own module:
 - "dac19-cmp-adultes-merlines": transcribed_cmps.py (Corrèze, web page, keep_finess).
 - "dac19-cmp-enfants-brive": transcribed_cmps.py (Corrèze, web page, keep_finess).
 - "dac87-centre-proximite-saint-yrieix": transcribed_cmps.py (Haute-Vienne, web page, keep_finess).
+- "dac87-cmp-haut-limousin": transcribed_cmps.py (Haute-Vienne, web page, keep_finess).
+- "ch-niort-cmp-niortais": transcribed_cmps.py (Deux-Sèvres, intersector CMP of Niort, web page).
+- "ch-forez-pedopsychiatrie": transcribed_cmps.py (Loire, child structures of 42I02, web page).
+- "ch-roanne-pedopsychiatrie": transcribed_cmps.py (Loire, child structures of 42I01, web page).
 - "dac64-cmpea-bayonne": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
 - "dac64-cmpea-saint-jean-pied-de-port": transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).
 - "dac86-cmp-enfants-chatellerault": transcribed_cmps.py (Vienne, web page, keep_finess).
@@ -7126,7 +7130,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CMP adultes de Cahors",
         "edition": "consultée en décembre 2026",
         "url": "https://www.institut-camille-miret.fr/unite/cmp-adultes-cahors/",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227000451id_/https://www.institut-camille-miret.fr/unite/cmp-adultes-cahors/",
+        "pinned": "archive",
         "sha256": "887fce38069047b82d7acd91188e1cade5b6a0d3ce684711a7ed3f1a9c4a9af3",
         "file": "icm-cmp-adultes-cahors-2026.html",
         "keep_finess": True,
@@ -7136,7 +7141,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CMP adultes de Gourdon",
         "edition": "consultée en décembre 2026",
         "url": "https://www.institut-camille-miret.fr/unite/centre-medico-psychologique-cmp-adultes-de-gourdon/",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227000533id_/https://www.institut-camille-miret.fr/unite/centre-medico-psychologique-cmp-adultes-de-gourdon/",
+        "pinned": "archive",
         "sha256": "1db4bd9b21369040d28493e55dd94436a88a56916652a8a1820eddd4ef52342a",
         "file": "icm-cmp-adultes-gourdon-2026.html",
         "keep_finess": True,
@@ -9066,6 +9072,52 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "e286298457bcf5fb143bd451d5456324688edfbf167db0d77d1e5b000e638972",
         "file": "dac87-centre-proximite-saint-yrieix-2026.html",
         "keep_finess": True,
+    },
+    # Haute-Vienne, DAC 87. The CMP Haut Limousin (Magnac-Laval) lists among its
+    # communes Bellac and 22 other communes of 87G01, and 14 of 87G02, where the
+    # CH Esquirol page already places it: one CMP for both sectors.
+    "dac87-cmp-haut-limousin": {
+        "name": "Fiche « CMP Haut Limousin » de l'annuaire du DAC 87, consultée en décembre 2026",
+        "title": "Annuaire DAC 87, CMP Haut Limousin (Magnac-Laval)",
+        "edition": "consultée en décembre 2026",
+        "url": "https://annuaire.dac-87.fr/node/20040",
+        "archive_pending": True,
+        "sha256": "ad8a4a2311d37f0bec86838e65cdc51bc950795c06475da9bd77408693a2ceac",
+        "file": "dac87-cmp-haut-limousin-2026.html",
+        "keep_finess": True,
+    },
+    # Deux-Sèvres, CH de Niort. « Dispositif intersectoriel » for the adults of
+    # the Niort area, a town the PTSM 79 page splits between sectors 1 to 3
+    # (79G01-G03); the PTSM and Santé.fr give rue Mazagran, same phone.
+    "ch-niort-cmp-niortais": {
+        "name": "Page « Centre médico-psychologique niortais », CH de Niort, consultée en décembre 2026",
+        "title": "CH de Niort, CMP niortais",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-niort.fr/patients-residents-et-accompagnants/nos-services/centre-medico-psychologique-niortais",
+        "archive_pending": True,
+        "sha256": "633390b04b514a38244c3e578a0591d646b80ba4435c22b696c3a958f2259c63",
+        "file": "ch-niort-cmp-niortais-2026.html",
+    },
+    # Loire, CH du Forez: child psychiatry of Feurs and Montbrison (42I02).
+    # FINESS gives the Feurs CMP rue Camille Pariat, without phone.
+    "ch-forez-pedopsychiatrie": {
+        "name": "Page « Psychiatrie enfant : CATTP, CMP, CTP », CH du Forez, mars 2026",
+        "title": "CH du Forez, psychiatrie de l'enfant",
+        "edition": "mars 2026",
+        "url": "https://www.ch-forez.fr/patient-visiteur/nos-poles-et-services/pole-mere-enfant/psychiatrie-enfant-cattp-cmp-ctp/",
+        "archive_pending": True,
+        "sha256": "f2787ba624c5cef22e19f2bdb6f9ec713f21d7b6983d3aa6decb33a15dc39ed2",
+        "file": "ch-forez-pedopsychiatrie-2026.html",
+    },
+    # Loire, CH de Roanne: child psychiatry of Roanne (42I01).
+    "ch-roanne-pedopsychiatrie": {
+        "name": "Page « Psychiatrie de l'enfant et de l'adolescent », CH de Roanne, consultée en décembre 2026",
+        "title": "CH de Roanne, psychiatrie de l'enfant et de l'adolescent",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-roanne.fr/service-31-psychiatrie-de-l-enfant-de-l-adolescent.html",
+        "archive_pending": True,
+        "sha256": "b62fda2a091854ab96058cdde9dd991b07d4a5df613f13e9d466a9b4be1ea8e1",
+        "file": "ch-roanne-pedopsychiatrie-2026.html",
     },
     # Annuaire of the DAC 64 (Dispositif d'appui à la coordination des Pyrénées-Atlantiques),
     # CH de la Côte Basque child CMP cards, archived by Save Page Now. No sector

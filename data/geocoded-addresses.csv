@@ -962,7 +962,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 36,"Hôtel Chevallier d'Ars, La Châtre",46.58173,1.98670,0.34,street,Place de l’Hotel de Ville,36400,La Châtre,,36046
 36,"Pôle de Psychiatrie 44 boulevard de la Valla, Châteauroux",46.81056,1.67546,0.64,housenumber,Boulevard de la Valla,36000,Châteauroux,,36044
 37,"11, rue Jacques Monod - 37170 Chambray-lès-Tours",47.34797,0.70731,0.96,housenumber,Rue Jacques Monod,37170,Chambray-lès-Tours,,37050
-37,"11, rue Jacques Monod, 37170 Chambray-lès-Tours",47.34797,0.70731,0.96,housenumber,Rue Jacques Monod,37170,Chambray-lès-Tours,,37050
 37,"13 rue Paul Louis Courier, Bléré",47.32750,0.98964,0.96,housenumber,Rue Paul Louis Courier,37150,Bléré,,37027
 37,"13, rue Jacques Monod, 37170 Chambray-lès-Tours",47.34819,0.70732,0.96,housenumber,Rue Jacques Monod,37170,Chambray-lès-Tours,,37050
 37,17 rue Saint Jean - 37500 Chinon,47.17227,0.24782,0.96,housenumber,Rue Saint Jean,37500,Chinon,,37072
@@ -1139,12 +1138,15 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 41,"rue Marescot, 41800 Montoire-sur-le-Loir",47.75133,0.86247,0.95,street,Rue Marescot,41800,Montoire-sur-le-Loir,,41149
 42,"1, Impasse Albert Camus 42160 Andrézieux-Bouthéon",45.52680,4.27252,0.96,housenumber,Impasse Albert Camus,42160,Andrézieux-Bouthéon,,42005
 42,"10 Grande Rue de Randan, 42110 Feurs",45.74190,4.21851,0.96,housenumber,Grande Rue de Randan,42110,Feurs,,42094
+42,"10 rue de Randan, Feurs",45.74190,4.21851,0.74,housenumber,Grande Rue de Randan,42110,Feurs,,42094
 42,"10, place Mandrillon, 42130 Boën-sur-Lignon",45.74491,4.00468,0.83,housenumber,Place Émile Mandrillon,42130,Boën-sur-Lignon,,42019
+42,"11 boulevard des Côtes, Roanne",46.04421,4.08166,0.96,housenumber,Boulevard des Côtes,42300,Roanne,,42187
 42,"2 Rue Dupuytren, 42100 Saint-Étienne",45.41365,4.39138,0.97,housenumber,Rue Dupuytren,42100,Saint-Étienne,,42218
 42,"2 bis, rue de l'Alcazar, 42700 Firminy",45.39547,4.29200,0.88,housenumber,Rue de l'Alcazar,42700,Firminy,,42095
 42,"23 rue du Pont Fournas, 42400 Saint-Chamond",45.47288,4.51463,0.97,housenumber,Rue du pont Fournas,42400,Saint-Chamond,,42207
 42,"23, rue du Pont Fournas, 42400 Saint-Chamond",45.47288,4.51463,0.97,housenumber,Rue du pont Fournas,42400,Saint-Chamond,,42207
 42,"25 Boulevard de la Préfecture, 42600 Montbrison",45.60914,4.06149,0.97,housenumber,Boulevard de la Préfecture,42600,Montbrison,,42147
+42,"25 Boulevard de la Préfecture, Montbrison",45.60914,4.06149,0.97,housenumber,Boulevard de la Préfecture,42600,Montbrison,,42147
 42,"25, boulevard de la Prefecture, 42600 Montbrison",45.60914,4.06149,0.97,housenumber,Boulevard de la Préfecture,42600,Montbrison,,42147
 42,"26, rue Camille Pariat, 42110 Feurs",45.74572,4.22120,0.96,housenumber,Rue Camille Pariat,42110,Feurs,,42094
 42,"28 Rue Alsace Lorraine, 42400 Saint-Chamond",45.47512,4.50710,0.97,housenumber,Rue Alsace Lorraine,42400,Saint-Chamond,,42207
@@ -1155,9 +1157,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 42,"5, rue Nouvelle, 42340 Veauche",45.55784,4.28821,0.96,housenumber,Rue Nouvelle,42340,Veauche,,42323
 42,"55, rue Rene Cassin, 42430 Saint-Just-en-Chevalet",45.91437,3.84821,0.95,housenumber,rue rené cassin,42430,Saint-Just-en-Chevalet,,42248
 42,"56 rue des Martyrs de la Résistance, 42800 Rive de Gier",45.54145,4.64122,0.97,housenumber,Rue des Martyrs de la Resistance,42800,Rive-de-Gier,,42186
-42,"75, boulevard Jean-Baptiste Clement, 42328 Roanne",46.04296,4.08199,0.86,housenumber,Boulevard Jean-Baptiste Clément,42300,Roanne,,42187
+42,66 rue de Charlieu,46.04434,4.07952,0.97,housenumber,Rue de Charlieu,42300,Roanne,,42187
+42,"75-81 boulevard Jean-Baptiste Clément, Roanne",46.04355,4.08248,0.91,housenumber,Boulevard Jean-Baptiste Clément,42300,Roanne,,42187
 42,"79 Boulevard Jean-Baptiste Clément, 42300 Roanne",46.04337,4.08232,0.97,housenumber,Boulevard Jean-Baptiste Clément,42300,Roanne,,42187
-42,"81, boulevard Jean-Baptiste Clement, 42300 Roanne",46.04355,4.08248,0.97,housenumber,Boulevard Jean-Baptiste Clément,42300,Roanne,,42187
 42,"Impasse Albert Camus, 42160 Andrézieux-Bouthéon",45.52637,4.27251,0.96,street,Impasse Albert Camus,42160,Andrézieux-Bouthéon,,42005
 42,"Place Émile Mandrillon, 42130 Boën-sur-Lignon",45.74494,4.00431,0.95,street,Place Émile Mandrillon,42130,Boën-sur-Lignon,,42019
 42,entrée 81 - 83 rue de Charlieu,46.04429,4.07878,0.97,housenumber,Rue de Charlieu,42300,Roanne,,42187
@@ -2856,6 +2858,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 79,24 Boulevard Raymond Vouhé - 79100 Thouars,46.97585,-0.19885,0.96,housenumber,Boulevard Raymond Vouhé,79100,Thouars,Thouars,79329
 79,"29, rue des Seillons - 79110 Chef-Boutonne",46.10749,-0.06507,0.89,housenumber,Rue des Seillon,79110,Chef-Boutonne,Chef-Boutonne,79083
 79,3 impasse de la Recouvrance - 79000 Niort,46.33462,-0.47562,0.91,street,Impasse de la Recouvrance,79000,Niort,,79191
+79,"40 avenue Charles-de-Gaulle, 79000 Niort",46.31556,-0.45852,0.97,housenumber,Avenue Charles de Gaulle,79000,Niort,,79191
 79,"40, avenue Charles-de-Gaulle 79000 Niort",46.31556,-0.45852,0.97,housenumber,Avenue Charles de Gaulle,79000,Niort,,79191
 79,"5 ter, rue St Pierre - 79500 Melle",46.22423,-0.14650,0.75,housenumber,Rue Saint-pierre,79500,Melle,Melle,79174
 79,7 rue Jean Mermoz 79300 Bressuire,46.85193,-0.47236,0.96,housenumber,Rue Jean Mermoz,79300,Bressuire,Saint-Porchaire,79049
@@ -3008,7 +3011,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 86,Allée des Anciennes Serres 86280 Saint-Benoît,46.56252,0.36529,0.95,street,Allée des Anciennes Serres,86280,Saint-Benoît,,86214
 87,39 rue Jean-Baptiste Ruchaud 87000 Limoges,45.81668,1.24460,0.97,housenumber,rue Jean-Baptiste Ruchaud,87000,Limoges,,87085
 87,4 Rue Paul Bert 87500 Saint-Yrieix-la-Perche,45.51572,1.20296,0.91,street,Rue Paul Bert,87500,Saint-Yrieix-la-Perche,,87187
-87,"4, rue Paul Bert, 87500 Saint-Yrieix-la-Perche",45.51572,1.20296,0.91,street,Rue Paul Bert,87500,Saint-Yrieix-la-Perche,,87187
+87,"8 Avenue George Sand, 87190 Magnac-Laval",46.21933,1.17357,0.95,housenumber,Avenue George Sand,87190,Magnac-Laval,,87089
 87,"CPSM Haut Limousin, 8 Avenue Georges Sand, 87190 Magnac-Laval",46.21933,1.17357,0.88,housenumber,Avenue George Sand,87190,Magnac-Laval,,87089
 87,"CPSM Val de Vienne, 2 Avenue Précoin, 87200 Saint Junien",45.89127,0.89715,0.88,housenumber,Avenue de Précoin,87200,Saint-Junien,,87154
 87,"HJ et CMP Saint Leonard, Rue Daniel Lamazière, 87400 Saint Léonard de Noblat",45.83733,1.48829,0.65,street,Rue Daniel Lamaziére,87400,Saint-Léonard-de-Noblat,,87161

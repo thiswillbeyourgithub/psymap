@@ -1898,3 +1898,13 @@ sante-fr-marseille-cmp-lafon-13g03,0,13G03,CMP Lafon service Zendjidjian (AP-HM)
 ars-paca-inventaire-13-2017,18,13I01,CMP enfants Salvator (AP-HM),"15 boulevard Salvator, 13006 Marseille",04 91 01 58 10,"Pédopsychiatrie de l'AP-HM, dans le 6e arrondissement que seul le 13I01 dessert ; le document ne donne pas le code."
 ars-paca-inventaire-13-2017,27,13I06,CMP Pythéas,"6 rue Pythéas, 13001 Marseille",04 91 55 59 37,"Pédopsychiatrie du CH Édouard Toulouse, dans le 1er arrondissement que seul le 13I06 dessert ; le document ne donne pas le code."
 ars-paca-inventaire-13-2017,27,13I06,CMP Buttes des Carmes,"ZAC Sainte Barbe, 13002 Marseille",04 91 56 18 69,"Pédopsychiatrie du CH Édouard Toulouse, dans le 2e arrondissement que seul le 13I06 dessert ; le document ne donne pas le code."
+dac87-cmp-haut-limousin,0,87G01,CMP Haut Limousin (Magnac-Laval),"8 Avenue George Sand, 87190 Magnac-Laval",05 55 60 51 50,"CMP adultes du CH Esquirol, partagé avec 87G02 : la liste des communes de la fiche comprend Bellac et 22 autres communes de 87G01."
+ch-niort-cmp-niortais,0,79G01,CMP Niortais,"40 avenue Charles-de-Gaulle, 79000 Niort",05 49 78 23 96,"Dispositif intersectoriel adulte de l'agglomération niortaise ; Niort est partagée entre les secteurs 1 à 3."
+ch-niort-cmp-niortais,0,79G02,CMP Niortais,"40 avenue Charles-de-Gaulle, 79000 Niort",05 49 78 23 96,"Dispositif intersectoriel adulte de l'agglomération niortaise ; Niort est partagée entre les secteurs 1 à 3."
+ch-niort-cmp-niortais,0,79G03,CMP Niortais,"40 avenue Charles-de-Gaulle, 79000 Niort",05 49 78 23 96,"Dispositif intersectoriel adulte de l'agglomération niortaise ; Niort est partagée entre les secteurs 1 à 3."
+ch-forez-pedopsychiatrie,0,42I02,CMP et CATTG enfants de Feurs,10 rue de Randan,04 77 27 55 49,
+ch-forez-pedopsychiatrie,0,42I02,Hôpital de jour enfants (6-12 ans) de Montbrison,25 Boulevard de la Préfecture,04 77 96 72 40,
+ch-forez-pedopsychiatrie,0,42I02,CMP et CATTG adolescents (12-17 ans) de Montbrison,25 Boulevard de la Préfecture,04 77 96 75 04,
+ch-roanne-pedopsychiatrie,0,42I01,CATTP La Maisonnée - Le Patio,75-81 boulevard Jean-Baptiste Clément,04 77 44 31 70 / 04 77 44 31 71,À Roanne.
+ch-roanne-pedopsychiatrie,0,42I01,Hôpital de jour La Petite Maison,66 rue de Charlieu,04 77 44 33 86,À Roanne.
+ch-roanne-pedopsychiatrie,0,42I01,Hôpital de jour La Véranda,11 boulevard des Côtes,04 77 44 38 39,À Roanne.
