@@ -1265,7 +1265,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 44,"9 bis, rue Denieul et Gastineau, 44110 Châteaubriant",47.72138,-1.37874,0.91,housenumber,Rue  Denieul et Gastineau,44110,Châteaubriant,,44036
 44,"CMP Beaumanoir, 16 rue Lamoricière, 44000 NANTES",47.21306,-1.57160,0.87,housenumber,Rue Lamoricière,44100,Nantes,,44109
 44,"le Pont Pietin, Bp 59, 44130 Blain",47.46697,-1.81670,0.95,street,le Pont Piétin,44130,Blain,,44015
-44,"le Pont Piétin, Bp 59, 44130 Blain",47.46697,-1.81670,0.95,street,le Pont Piétin,44130,Blain,,44015
+44,"le Pont Piétin, 44130 Blain",47.46697,-1.81670,0.95,street,le Pont Piétin,44130,Blain,,44015
 44,"rue Saint-Blaise, 44270 Machecoul",46.99380,-1.81896,0.95,street,Rue Saint-Blaise,44270,Machecoul-Saint-Même,Machecoul,44087
 44,"rue St Blaise, 44400 Rezé",47.15710,-1.53435,0.66,street,Rue Blaise Pascal,44400,Rezé,,44143
 45,"11 avenue JF Kennedy, 45100 Orléans",47.83935,1.93435,0.63,housenumber,Avenue du Président John Kennedy,45100,Orléans,,45234

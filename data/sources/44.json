@@ -97,6 +97,18 @@
     "file": "epsylan-ou-consulter-2025.html",
     "keep_finess": true
   },
+  "sante-fr-epsylan-cattg-site-blain": {
+    "doc": "sante-fr-epsylan-cattg-site-blain: transcribed_cmps.py (Loire-Atlantique, web page, keep_finess).",
+    "note": "Loire-Atlantique, 44G15. La fiche donne le même numéro que le CMP adultes Héric et le CMP du site Epsylan.",
+    "name": "Fiche « Epsylan - pôle adulte psychiatrie - CATTG site Epsylan », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CATTG site Epsylan (Blain)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/blain/psychiatrie-adultes-epsylan-cattg-blain",
+    "archive_pending": true,
+    "sha256": "f5097bbf04205678b0c1deb9a028ecd1b169f1e97d65a9fd5b2928a5337e7671",
+    "file": "sante-fr-epsylan-cattg-site-blain-2026.html",
+    "keep_finess": true
+  },
   "epsylan-cmp-nort-2024": {
     "name": "« Plaquette CMP Nort-sur-Erdre, pôle Est (PLA 036) », EPSYLAN, avril 2024",
     "title": "EPSYLAN, CMP adultes de Nort-sur-Erdre",
