@@ -277,5 +277,16 @@
     "pinned": "archive",
     "sha256": "4435eddfc2ae60edf2e73ab61b83d7702c9a940e375415f0c98ce4c19fc43bb5",
     "file": "cesame-cmp-tosquelles-2026.html"
+  },
+  "cesame-annexe3-2024": {
+    "doc": "cesame-annexe3-2024: commune_checks.py (Maine-et-Loire adults, « Communes rattachées » of each CMP; each coded by its CMP in data/transcribed-cmps/49.csv (Segré and Avrillé 49G05, Baugé 49G06, Roi René 49G01); data/commune-checks.csv).",
+    "name": "« Annexe 3, Nouvelle organisation du CESAME », CESAME, janvier 2024",
+    "title": "CESAME, annexe 3, nouvelle organisation des secteurs",
+    "edition": "janvier 2024",
+    "url": "https://www.ch-cesame-angers.fr/data/2023_12_13_annexe_3_organisation_secteurs.pdf",
+    "archive": "https://web.archive.org/web/20240714205045id_/https://www.ch-cesame-angers.fr/data/2023_12_13_annexe_3_organisation_secteurs.pdf",
+    "pinned": "archive",
+    "sha256": "1da2c5632286f977189a8ea9f6b9a3692a9845813d8a6f1356c2190c5c6ae3ea",
+    "file": "cesame-annexe3-2024.pdf"
   }
 }

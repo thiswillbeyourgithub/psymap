@@ -280,5 +280,16 @@
     "pinned": "archive",
     "sha256": "0f87d467e87c24ff360446bfba3b79756d7b3613bb6c4eee342fdb19793f7bbe",
     "file": "fsjd-cmpea-dinan-2026.pdf"
+  },
+  "fbs-cmp-zones-2020": {
+    "doc": "fbs-cmp-zones-2020: commune_checks.py (Côtes-d'Armor adults, map « Zones d'intervention des C.M.P. » whose colour of each commune gives its CMP, lecture visuelle, the commune index beside it only giving map squares; CMP Lannion 22G01, CMP Saint-Quay-Portrieux, antenne of Paimpol, 22G03; data/commune-checks.csv).",
+    "name": "« Zones d'intervention des C.M.P. de la Fondation Bon Sauveur de Bégard », Fondation Bon Sauveur, janvier 2020",
+    "title": "Fondation Bon Sauveur, zones d'intervention des CMP",
+    "edition": "janvier 2020",
+    "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Zones_d_Intervention_des_CMP_-_V2019.pdf",
+    "archive": "https://web.archive.org/web/20230609104434id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Zones_d_Intervention_des_CMP_-_V2019.pdf",
+    "pinned": "archive",
+    "sha256": "6f014e09f0016b2645283f560e6c2572b0de626df36ead50777fbb85d9a57bb2",
+    "file": "fbs-cmp-zones-2020.pdf"
   }
 }

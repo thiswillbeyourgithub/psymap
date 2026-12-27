@@ -84,5 +84,15 @@
     "pinned": "archive",
     "sha256": "14482698e5cea13a7decc989d1e0e249a744e6c205e3efda7dca60472a9838d2",
     "file": "dac79-cmp-saint-maixent-2026.html"
+  },
+  "dac79-cmp-parthenay": {
+    "note": "CMP of the CH de Niort at Parthenay, sector 3 (79G03) on the PTSM 79 page (ptsm79-parcours-soin). Saint-Maxire, Saint-Rémy, Sciecq (also on the Niort list) and Cherveux (Saint-Maixent list) left out. Web page.",
+    "name": "Fiche « CMP-CATTP Parthenay » de l'annuaire du DAC 79, consultée en décembre 2026",
+    "title": "Annuaire DAC 79, CMP-CATTP de Parthenay, CH de Niort",
+    "edition": "consultée en décembre 2026",
+    "url": "https://annuaire.dac-79.fr/node/19516",
+    "archive_pending": true,
+    "sha256": "1e199db740cbf4d1ad387a2a082ad90f4f90a9de6f918a62a2adeb1c8cf96134",
+    "file": "dac79-cmp-parthenay-2026.html"
   }
 }

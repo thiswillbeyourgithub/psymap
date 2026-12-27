@@ -86,5 +86,16 @@
     "pinned": "archive",
     "sha256": "1e92064647004da35bc00275e5a29ab43271a40ab8125e2d120996ea59fe9fe5",
     "file": "clsm-saint-malo-livret-2025.pdf"
+  },
+  "chgr-carte-adulte-2023": {
+    "doc": "chgr-carte-adulte-2023: commune_checks.py (Ille-et-Vilaine adults, map image « PSYCHIATRIE ADULTE, Sectorisation département », INFO-VE-PRE-05 version 4, whose fill colour of each commune gives its sector, lecture visuelle; an image, so scanned and page 0; data/commune-checks.csv).",
+    "name": "Carte « Psychiatrie adulte, sectorisation département », CH Guillaume Régnier, version 4 de novembre 2023",
+    "title": "CH Guillaume Régnier, carte de la sectorisation adulte",
+    "edition": "novembre 2023",
+    "url": "https://www.ch-guillaumeregnier.fr/sectorisation/img/carte_sectorisation_adulte_departement.png",
+    "archive_pending": true,
+    "scanned": true,
+    "sha256": "03789b3a2b7e0194d2c5572f1819db0dcb55b83da303811a3cf4c2710a4132d7",
+    "file": "chgr-carte-adulte-2023.png"
   }
 }

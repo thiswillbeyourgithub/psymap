@@ -250,5 +250,16 @@
     "pinned": "archive",
     "sha256": "078a20a85fcd3234c134df3e6f36d2cea0ba35dd44d55dafecba53c67405931e",
     "file": "cglpl-epsm-sarthe-2024.pdf"
+  },
+  "epsm72-livret-presentation-2026": {
+    "doc": "epsm72-livret-presentation-2026: commune_checks.py (Sarthe adults, p. 5 map « 6 secteurs de psychiatrie générale (adultes) » numbered 1, 3 to 7 (72G01, 72G03 to 72G07), lecture visuelle: commune outlines fitted on the map, colour covering most of each commune; communes on a boundary (under 70 % of one colour) left out; a map without names, so scanned; data/commune-checks.csv).",
+    "name": "« Livret de présentation », EPSM de la Sarthe, avril 2026",
+    "title": "EPSM de la Sarthe, livret de présentation",
+    "edition": "avril 2026",
+    "url": "https://www.epsm-sarthe.fr/wp-content/uploads/2026/04/Livret-de-presentation-EPSM.pdf",
+    "archive_pending": true,
+    "scanned": true,
+    "sha256": "cb9fb41c26e9755581a89f816ec7c52ecef1d7c2c303c4a1e409cc624cdf284f",
+    "file": "epsm72-livret-presentation-2026.pdf"
   }
 }

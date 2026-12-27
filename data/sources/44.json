@@ -301,5 +301,15 @@
     "pinned": "archive",
     "sha256": "dcca9f799261946eee938976a877494a70d1905101aa271c5a89b861559ba012",
     "file": "ars-pdl-annuaire-acteurs-44-2021.pdf"
+  },
+  "orvault-ccas-convention-sante-mentale-2025": {
+    "doc": "orvault-ccas-convention-sante-mentale-2025: commune_checks.py (Loire-Atlantique adults, p. 2: the service de Psychiatrie 1 of the CHU de Nantes (44G01, data/transcribed-cmps/44.csv) covers Saint-Herblain, Couëron, Indre and the south of Orvault, which is left out; data/commune-checks.csv).",
+    "name": "Délibération DCA2025M12N08 « Santé mentale : convention de partenariat 2026-2029 », conseil d'administration du CCAS d'Orvault, 16 décembre 2025",
+    "title": "CCAS d'Orvault, convention santé mentale 2026-2029",
+    "edition": "décembre 2025",
+    "url": "https://www.orvault.fr/wp-content/uploads/2026/02/DCA2025M12N08_CONVENTION_PARTENARIAT_SANTE_MENTALE.pdf",
+    "archive_pending": true,
+    "sha256": "93ff582c36df1fe34a1be81091a83a2c876069b46bf67543ea04a8aa9cb4ccee",
+    "file": "orvault-ccas-convention-sante-mentale-2025.pdf"
   }
 }
