@@ -98,17 +98,6 @@
     "sha256": "0ae553047f67a0b185f0d48a92db0cccfd4825d4a448a3e7fb64884e7585d0ed",
     "file": "chu-tours-sectorisation-saint-pierre-des-corps-2026.html"
   },
-  "sante-fr-cmp-infanto-juvenile-amboise-37i01": {
-    "name": "Fiche « CMP infanto-juvénile Amboise » (37I01), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP infanto-juvénile Amboise (37I01)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-hospitalier-ch/amboise/chic-amboise-hopital-robert-debre/cmp-infanto-juvenile-amboise",
-    "archive": "https://web.archive.org/web/20261223000439id_/https://www.sante.fr/centre-hospitalier-ch/amboise/chic-amboise-hopital-robert-debre/cmp-infanto-juvenile-amboise",
-    "pinned": "archive",
-    "sha256": "75bdce2797142ead35b8426e23114982adc7fa4242239510757b717165f2e8ff",
-    "file": "sante-fr-cmp-infanto-juvenile-amboise-37i01-2026.html",
-    "keep_finess": true
-  },
   "sante-fr-cmp-infanto-juvenile-chateau-renault-37i01": {
     "name": "Fiche « CMP infanto-juvénile Château-Renault » (37I01), Santé.fr, décembre 2026",
     "title": "Santé.fr, CMP infanto-juvénile Château-Renault (37I01)",
@@ -140,6 +129,18 @@
     "pinned": "archive",
     "sha256": "472e107115c97714a1420400ce25dd1312e5eb7d22ca25521664e01dd5b2f4cb",
     "file": "sante-fr-cmp-enfants-ados-chambray-37i03-2026.html",
+    "keep_finess": true
+  },
+  "chic-amboise-uslp-2022": {
+    "doc": "chic-amboise-uslp-2022: transcribed_cmps.py (Indre-et-Loire, PDF).",
+    "note": "Indre-et-Loire, leaflet of the parenthood unit (USLP) of the « 1er Intersecteur de Psychiatrie Infanto-Juvénile » (37I01) of the CH intercommunal Amboise Château-Renault, held in its CMP for children of Tours and Amboise: their addresses and secretariat phones. Not every CMP of the sector, so FINESS is kept after it. The Château-Renault child CMP stays on its Santé.fr page. No Wayback capture yet.",
+    "name": "Plaquette « Unité de soins de la parentalité (U.S.L.P.) », Centre hospitalier intercommunal Amboise Château-Renault, 2022",
+    "title": "CHIC Amboise Château-Renault, plaquette de l'USLP",
+    "edition": "2022",
+    "url": "https://www.1000jours-plt.org/app/uploads/2023/10/plaquette-USLP-2022.pdf",
+    "archive_pending": true,
+    "sha256": "39d85283704f1fcceb1c4e12f8905af9c2560785b1610dafced80fb74b57f6d8",
+    "file": "chic-amboise-uslp-2022.pdf",
     "keep_finess": true
   }
 }

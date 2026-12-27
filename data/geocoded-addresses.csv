@@ -996,6 +996,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 37,"31, rue de la Petite Gare, 37800 Sainte-Maure-de-Touraine",47.10807,0.61184,0.96,housenumber,Rue de la Petite Gare,37800,Sainte-Maure-de-Touraine,,37226
 37,"4, rue du 11 Novembre, 37500 Chinon",47.16487,0.24743,0.96,housenumber,Rue du 11 Novembre,37500,Chinon,,37072
 37,"7, rue de Tours, 37600 Loches",47.13017,0.99835,0.96,housenumber,Rue de Tours,37600,Loches,,37132
+37,"90 rue Marcel Tribut, 37000 TOURS",47.38990,0.70074,0.98,housenumber,Rue Marcel Tribut,37000,Tours,,37261
 37,"Boulevard Jules Joran, 37110 Château-Renault",47.58890,0.91793,0.96,street,Boulevard Jules Joran,37110,Château-Renault,,37063
 37,CH Paul Martinais - 1 rue du Dr Martinais - 37600 Loches,47.12880,1.00208,0.79,housenumber,Rue du Docteur Martinais,37600,Loches,,37132
 37,Espace de la Chevalerie - 114-116 Avenue MAGINOT - 37100 TOURS,47.41567,0.68879,0.75,housenumber,Avenue André Maginot,37100,Tours,,37261
@@ -1004,8 +1005,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 37,Mairie,46.14446,6.08132,0.95,locality,,74160,Saint-Julien-en-Genevois,,74243
 37,"Place de la Liberation, 37150 Bléré",47.32776,0.99120,0.96,street,Place de la Libération,37150,Bléré,,37027
 37,"Rue de la Foulerie, Château-Renault",47.58950,0.90998,0.95,street,Rue de la Foulerie,37110,Château-Renault,,37063
-37,"Rue des Ursulines, 37400 Amboise",47.40595,0.98105,0.96,street,Rue des Ursulines,37400,Amboise,,37003
 37,"Rue des Ursulines, Amboise",47.40595,0.98105,0.96,street,Rue des Ursulines,37400,Amboise,,37003
+37,"rue des Ursulines, 37403 AMBOISE cedex",47.40595,0.98105,0.84,street,Rue des Ursulines,37400,Amboise,,37003
 38,"1 allée du Docteur Calmette, 38130 Échirolles",45.14107,5.71757,0.90,housenumber,Allée Docteur Calmette,38130,Échirolles,,38151
 38,"1 bis rue de la Gare, 38120 Saint-Égrève",45.23467,5.67584,0.89,housenumber,rue de la gare,38120,Saint-Égrève,,38382
 38,"1 place Gambetta, 38210 Tullins",45.29903,5.48265,0.95,housenumber,Place Gambetta,38210,Tullins,,38517
