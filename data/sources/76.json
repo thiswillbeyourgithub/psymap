@@ -457,5 +457,16 @@
     "sha256": "d9bdb04175403ec09312cf1efa52ffa97bce598d16f67b1c4b5fde20f5d62a74",
     "file": "sante-fr-psychiatrie-liaison-fecamp-76g10-2026.html",
     "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-blangy-76g12": {
+    "note": "Santé.fr (ROR) fiche of the CH de Dieppe adult CMP in Blangy-sur-Bresle (76G12 by the ANAP sector map, the fiche names no sector), absent from the GHT Caux Maritime adult page. No Wayback capture yet, hence the live copy.",
+    "name": "Fiche « CMP adultes Blangy s/Bresle CH Dieppe » (76G12), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CMP adultes Blangy-sur-Bresle (76G12)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/blangy-sur-bresle/cmp-adultes-blangy-sbresle-ch-dieppe",
+    "archive_pending": true,
+    "sha256": "62498ae0217693b5657ae44108e92b7de023315ed5cc4d5eb67bdeb239c9fe20",
+    "file": "sante-fr-cmp-adultes-blangy-76g12-2026.html",
+    "keep_finess": true
   }
 }
