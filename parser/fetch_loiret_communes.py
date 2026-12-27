@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the EPSM du Loiret Georges Daumézon search
@@ -22,7 +22,7 @@ Usage::
     uv run parser/fetch_loiret_communes.py   # about 12 min
 
 It writes data/communes-loiret.csv (paths.commune_tool_file), in the format
-of the commune tools (commune_checks.COMMUNE_TOOLS)::
+of the commune tools (commune_documents.COMMUNE_TOOLS)::
 
     id,commune,age,cmp
     3482,Olivet,a,CMP Orléans Frantz Fanon
@@ -46,7 +46,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
 from street_tables import select_options  # noqa: E402
 

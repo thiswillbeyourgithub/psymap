@@ -1,0 +1,194 @@
+"""
+Official documents over the ANAP map: a commune takes the sector its
+documents agree on against the map.
+
+The map dates from about 2018 and some departments were re-zoned since.
+When at least two documents (keys of "guides") give the same other sector
+at sector level, none gives the map's or a third one, the commune is in
+one part and the sector has a CMP, the commune takes that sector
+(follow_documents, follow), the documents confirm it (commune_checks.cross_check,
+run after), and one "mismatch" issue per old and new sector says so
+(follow_issues; 112 child sectors of the Calvados re-zoned by the EPSM
+Caen in 2019, for instance).
+
+Written with Claude Code.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+from loguru import logger
+
+from commune_checks import reference, retained_text, spell_names
+from commune_documents import HOSPITAL_SEP, code_sectors
+from coverage import has_cmp
+from issues import base_codes, make_issue
+from llm_pages import KIND_LABELS
+
+
+@dataclass
+class Followed:
+    """
+    An age of an ANAP commune whose map sector gives way to the one its
+    official documents agree on (follow_documents).
+
+    Attributes
+    ----------
+    insee, name, d : str
+        The commune, e.g. "14009", "Amfreville", "14".
+    kind : str
+        "a" or "c".
+    old, new : str
+        The map's sector and the documents' one, e.g. "14G02", "14G08".
+    page : str
+        "page" of the commune's ANAP part (its INSEE code on the map).
+    src : list[tuple[str, int | str]]
+        (key in "guides", page) of each document giving `new`, in the order
+        of the `docs` of follow_documents.
+    """
+
+    insee: str
+    name: str
+    d: str
+    kind: str
+    old: str
+    new: str
+    page: str
+    src: list[tuple[str, int | str]]
+
+
+def follow_documents(*, entries: list[dict], docs: dict[str, dict[str, dict[str, list[tuple]]]], sectors: dict[str, dict]) -> list[Followed]:
+    """
+    The ages of the ANAP communes whose official documents agree on another
+    sector than the map's, which the commune then takes (follow).
+
+    The map dates from about 2018 and some departments were re-zoned since
+    (Calvados, ARS Normandie, April 2019): when at least two documents (keys
+    of `docs`, two documents of one hospital count as two) give the same
+    other sector at sector level, and none gives the map's one or a third
+    one, the documents win, as anap_parser.RENUMBERED does for 62I02. Only a
+    commune of one part (no street table, no former commune in another
+    sector) is followed, to a sector with a CMP (coverage.has_cmp). A
+    hospital-level row (HOSPITAL_SEP) never counts for the new sector, but
+    one without it blocks the change.
+
+    Examples
+    --------
+    >>> part = {"label": "Amfreville", "part": "", "a": "14G02", "c": "14I01", "page": "14009"}
+    >>> entries = [{"insee": "14009", "name": "Amfreville", "d": "14", "g": "anap", "streets": False, "parts": [part]}]
+    >>> sectors = {"14G08": {"st": [{"n": "CMP"}]}}
+    >>> two = {"caen-2019": {"14009": {"a": [("14G08", 3)]}}, "caen-tool": {"14009": {"a": [("14G08", "77")], "c": [("14I01", "77")]}}}
+    >>> follow_documents(entries=entries, docs=two, sectors=sectors)
+    [Followed(insee='14009', name='Amfreville', d='14', kind='a', old='14G02', new='14G08', page='14009', src=[('caen-2019', 3), ('caen-tool', '77')])]
+
+    One document is not enough, and one giving the map's sector blocks:
+
+    >>> follow_documents(entries=entries, docs={"caen-2019": two["caen-2019"]}, sectors=sectors)
+    []
+    >>> follow_documents(entries=entries, docs=two | {"ars": {"14009": {"a": [("14G02", 0)]}}}, sectors=sectors)
+    []
+
+    Parameters
+    ----------
+    entries : list[dict]
+        Commune entries (guide_entries.CommuneTable.entries), not changed.
+    docs : dict[str, dict[str, dict[str, list[tuple]]]]
+        Key in "guides" -> INSEE -> kind -> [(sector code, page)], the `doc`
+        of commune_checks.cross_check of each document.
+    sectors : dict[str, dict]
+        Sector entries: the new sector must be one, with a CMP.
+
+    Returns
+    -------
+    list[Followed]
+        The changes, in entry order.
+    """
+    out = []
+    for e in entries:
+        if reference(e) != "anap" or e.get("streets") or len(e["parts"]) != 1:
+            continue
+        part = e["parts"][0]
+        for kind in KIND_LABELS:
+            old = part.get(kind)
+            claims = [(key, doc[e["insee"]][kind]) for key, doc in docs.items() if doc.get(e["insee"], {}).get(kind)]
+            # The sectors of each document at sector level, with their first
+            # page; the sectors of the documents giving only a hospital.
+            given = {key: (base_codes([c for c, _ in rows if HOSPITAL_SEP not in c]), next((pg for c, pg in rows if HOSPITAL_SEP not in c), None)) for key, rows in claims}
+            hospitals = [base_codes([s for c, _ in rows for s in code_sectors(c)]) for key, rows in claims if not given[key][0]]
+            agreeing = {key: at for key, at in given.items() if at[0]}
+            codes = set().union(*(at[0] for at in agreeing.values()))
+            if not old or len(agreeing) < 2 or len(codes) != 1:
+                continue
+            (new,) = codes
+            if new == old or not has_cmp(sectors.get(new)) or any(new not in h for h in hospitals):
+                continue
+            out.append(Followed(e["insee"], e["name"], e["d"], kind, old, new, part["page"], [(key, pg) for key, (_, pg) in agreeing.items()]))
+    return out
+
+
+def follow(*, entries: list[dict], followed: list[Followed]) -> None:
+    """
+    Give the communes of follow_documents their new sectors, logging how many
+    by department. Run before commune_checks.cross_check, which then confirms them with
+    each document giving the new sector ("chk").
+
+    >>> entries = [{"insee": "14009", "parts": [{"a": "14G02", "c": "14I01"}]}]
+    >>> follow(entries=entries, followed=[Followed("14009", "Amfreville", "14", "a", "14G02", "14G08", "14009", [])])
+    >>> entries[0]["parts"]
+    [{'a': '14G08', 'c': '14I01'}]
+    """
+    by_insee = {e["insee"]: e for e in entries}
+    by_dept: dict[str, int] = {}
+    for f in followed:
+        by_insee[f.insee]["parts"][0][f.kind] = f.new
+        by_dept[f.d] = by_dept.get(f.d, 0) + 1
+    for d, n in sorted(by_dept.items()):
+        logger.info(f"official documents over the ANAP map in {d}: {n} commune sectors")
+    logger.info(f"official documents over the ANAP map: {len(followed)} commune sectors in {len(by_dept)} departments")
+
+
+def follow_issues(*, followed: list[Followed], guides: dict[str, dict]) -> list[dict]:
+    """
+    One "mismatch" issue per department, kind, map sector, new sector and
+    documents of follow_documents, worded as commune_checks.renumber_issues.
+
+    Examples
+    --------
+    >>> f = lambda i, n: Followed(i, n, "14", "a", "14G02", "14G08", i, [("caen-2019", 3), ("caen-tool", "77")])
+    >>> guides = {"caen-2019": {"name": "sectorisation 2019"}, "caen-tool": {"name": "outil EPSM"}}
+    >>> [i] = follow_issues(followed=[f("14009", "Amfreville"), f("14010", "Ranville")], guides=guides)
+    >>> i["insee"], i["codes"], i["src"]
+    (['14009', '14010'], ['14G02', '14G08'], [['caen-2019', 3, 'Secteur adulte'], ['caen-tool', '77', 'Secteur adulte'], ['anap', '14009', 'Carte ANAP']])
+    >>> i["text"][:127]
+    'Pour Amfreville et Ranville, la carte ANAP donne le secteur adulte 14G02, mais « sectorisation 2019 » et « outil EPSM » donnent'
+
+    Parameters
+    ----------
+    followed : list[Followed]
+        follow_documents.
+    guides : dict[str, dict]
+        Sources of the data file, for their names.
+
+    Returns
+    -------
+    list[dict]
+        The issues, sorted by department, kind and sectors.
+    """
+    groups: dict[tuple, list[Followed]] = {}
+    for f in followed:
+        groups.setdefault((f.d, f.kind, f.old, f.new, tuple(k for k, _ in f.src)), []).append(f)
+    out = []
+    for (d, kind, old, new, keys), found in sorted(groups.items()):
+        label = KIND_LABELS[kind]
+        out.append(
+            make_issue(
+                kind="mismatch",
+                d=d,
+                insee=[f.insee for f in found],
+                codes=[old, new],
+                text=retained_text(who=spell_names([f.name for f in found]), label=label, old=old, new=new, sources=[guides[k] for k in keys]),
+                src=[*([k, pg, f"Secteur {label}"] for k, pg in found[0].src), ["anap", found[0].page, "Carte ANAP"]],
+            )
+        )
+    return out

@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the CHRU de Tours search ("Sectorisation
@@ -19,7 +19,7 @@ Usage::
     uv run parser/fetch_tours_communes.py   # about 25 min
 
 It writes data/communes-tours.csv, in the format of the commune tools
-(commune_checks.COMMUNE_TOOLS)::
+(commune_documents.COMMUNE_TOOLS)::
 
     id,commune,age,cmp
     8375,Abilly,a,Centre Médico Psychologique (CMP) de Loches
@@ -43,7 +43,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
 from street_tables import select_options  # noqa: E402
 

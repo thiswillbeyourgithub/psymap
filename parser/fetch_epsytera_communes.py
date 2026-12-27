@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the searches "Trouver mon lieu de soin" of the
@@ -22,7 +22,7 @@ Usage::
     uv run parser/fetch_epsytera_communes.py   # about 55 min
 
 It writes data/communes-epsytera.csv (paths.commune_tool_file), in the
-format of the commune tools (commune_checks.COMMUNE_TOOLS), the id being the
+format of the commune tools (commune_documents.COMMUNE_TOOLS), the id being the
 postcode and commune the search is asked with::
 
     id,commune,age,cmp
@@ -48,7 +48,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from fetch_nancy_streets import asker  # noqa: E402
 
 SOURCE = COMMUNE_TOOLS["epsytera-communes"]

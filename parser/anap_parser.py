@@ -257,7 +257,7 @@ def renumber_rows(
     rows : list[AnapRow]
         read_rows(ANAP_FILE).
     official : dict[str, dict[str, list[tuple[str, int]]]]
-        INSEE -> kind -> [(sector code, page)], commune_checks.arrete_doc.
+        INSEE -> kind -> [(sector code, page)], commune_documents.arrete_doc.
     moves : dict[str, list[tuple[str, str]]]
         read_moves(ANAP_MOVES_FILE).
 

@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf", "pyproj", "shapely"]
+# dependencies = ["click", "loguru", "pyproj", "shapely"]
 # ///
 """
 Download a layer of an ARS GIS portal giving the psychiatric sector of each
@@ -32,7 +32,7 @@ Usage::
     uv run parser/fetch_ars_communes.py ars-aura-adultes
 
 It writes the tool's file (paths.commune_tool_file), in the format of the
-commune tools (commune_checks.COMMUNE_TOOLS), the sector code standing as
+commune tools (commune_documents.COMMUNE_TOOLS), the sector code standing as
 the CMP of the "coded" tool::
 
     id,commune,age,cmp
@@ -59,7 +59,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
 
 
@@ -102,7 +102,7 @@ def layer_rows(features: list[dict], fields: dict[str, str], age: str, depts: li
     """
     The tool rows of the features of a layer: one per commune of `depts`
     whose features all give it the same sector code, labelled with its
-    INSEE code as postcode so commune_checks.label_place finds its
+    INSEE code as postcode so commune_documents.label_place finds its
     department. The features are those of the layer (an IRIS table) or of
     polygon_features (with POLYGON_FIELDS).
 
@@ -162,7 +162,7 @@ def polygon_features(*, zones: list[dict], field: str, communes: dict[str, list[
     by_dept : bool
         Code a commune "<zone> (<department>)": a zone that is a hospital's
         territory crosses department borders, where the hospital may hold
-        no sector (commune_checks.COMMUNE_TOOLS "by_dept").
+        no sector (commune_documents.COMMUNE_TOOLS "by_dept").
 
     Returns
     -------

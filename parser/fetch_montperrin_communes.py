@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the CH Montperrin search (Aix-en-Provence,
@@ -25,7 +25,7 @@ Usage::
     uv run parser/fetch_montperrin_communes.py   # about 3 min
 
 It writes data/communes-montperrin.csv (paths.commune_tool_file), in the
-format of the commune tools (commune_checks.COMMUNE_TOOLS)::
+format of the commune tools (commune_documents.COMMUNE_TOOLS)::
 
     id,commune,age,cmp
     15,Alleins 13980,a,CMP Villa Blanche
@@ -50,7 +50,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from communes import label_postcode, postcodes  # noqa: E402
 from downloads import get  # noqa: E402
 from paths import COMMUNES_FILE  # noqa: E402

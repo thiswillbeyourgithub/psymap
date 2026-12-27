@@ -22,7 +22,7 @@ import re
 
 import pytest
 
-from commune_checks import COMMUNE_TOOLS, read_check_rows
+from commune_documents import COMMUNE_TOOLS, read_check_rows
 from communes import normalize_name
 from datafile import merge_data
 from departments import DEPT_NAMES, sector_dept

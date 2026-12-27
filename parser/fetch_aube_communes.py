@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the EPSM de l'Aube search ("Votre structure de
@@ -21,7 +21,7 @@ Usage::
     uv run parser/fetch_aube_communes.py   # about 25 min
 
 It writes data/communes-aube.csv (paths.commune_tool_file), in the format of
-the commune tools (commune_checks.COMMUNE_TOOLS), the id being the INSEE
+the commune tools (commune_documents.COMMUNE_TOOLS), the id being the INSEE
 code::
 
     id,commune,age,cmp
@@ -50,7 +50,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
 from paths import COMMUNES_FILE  # noqa: E402
 
@@ -133,7 +133,7 @@ def fetch_search(source: dict, search: str, publics: dict[str, dict[str, str]], 
     for n, (dept, commune) in enumerate(communes, 1):
         for cp in commune["codesPostaux"]:
             # A postcode of another department (Saint-Eulien, 51, has 52100)
-            # would place the commune there for commune_checks.label_place:
+            # would place the commune there for commune_documents.label_place:
             # the label gives its INSEE code instead, as fetch_ars_communes.
             place = cp if cp.startswith(dept) else commune["code"]
             for age, params in publics.items():

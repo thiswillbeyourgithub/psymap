@@ -212,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.568.0"
+__version__ = "0.569.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -233,7 +233,9 @@ from dom_tables import TABLES as DOM_TABLES, add_dom  # noqa: E402
 from finess_parser import FINESS_SOURCE  # noqa: E402
 from websites import add_websites, read_websites, website_counts  # noqa: E402
 from geocode import accept, add_positions, geocode, geocoded_addresses, read_positions, read_towns, write_positions  # noqa: E402
-from commune_checks import COMMUNE_TOOLS, arrete_doc, cross_check, fill_absent, follow, follow_documents, follow_issues, read_check_rows, tool_doc, transcribed_docs  # noqa: E402
+from commune_checks import cross_check, fill_absent  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, arrete_doc, read_check_rows, tool_doc, transcribed_docs  # noqa: E402
+from commune_follow import follow, follow_documents, follow_issues  # noqa: E402
 from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from issues import anap_mismatches, finess_unlisted  # noqa: E402
@@ -421,7 +423,7 @@ def build() -> None:
         finess=FINESS_SOURCE,
     )
     # The official documents giving the sector of each commune
-    # (commune_checks.py), as (key, doc, partial): the arrêté of the Nord,
+    # (commune_documents.py), as (key, doc, partial): the arrêté of the Nord,
     # Pas-de-Calais and Somme, whose ANAP communes do not come from it, the
     # lists of data/commune-checks.csv and the commune search tools
     # (COMMUNE_TOOLS, by key: their files are read in any order). A list,

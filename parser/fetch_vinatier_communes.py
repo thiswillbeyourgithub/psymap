@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the search "Où consulter ?" of the CH Le
@@ -22,7 +22,7 @@ Usage::
     uv run parser/fetch_vinatier_communes.py   # about 5 s
 
 It writes data/communes-vinatier.csv, in the format of the commune tools
-(commune_checks.COMMUNE_TOOLS)::
+(commune_documents.COMMUNE_TOOLS)::
 
     id,commune,age,cmp
     8,Bron,a,CMP/CADEO Bron
@@ -47,7 +47,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
 
 SOURCE = COMMUNE_TOOLS["vinatier-communes"]

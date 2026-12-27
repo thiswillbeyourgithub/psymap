@@ -278,7 +278,7 @@ def mismatch_text(
         Name of the reference, e.g. '« guide Yvelines 2026 »'.
     hospital : bool
         The source lists the communes of a hospital, `mine` being all its
-        sectors (commune_checks.HOSPITAL_SEP).
+        sectors (commune_documents.HOSPITAL_SEP).
 
     Returns
     -------

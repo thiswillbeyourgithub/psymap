@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the EPSM de la Marne search ("L'EPSM vous
@@ -36,7 +36,7 @@ Usage::
     uv run parser/fetch_marne_communes.py   # about 25 min
 
 It writes data/communes-marne.csv (paths.commune_tool_file), in the format of
-the commune tools (commune_checks.COMMUNE_TOOLS), the id being the INSEE
+the commune tools (commune_documents.COMMUNE_TOOLS), the id being the INSEE
 code::
 
     id,commune,age,cmp
@@ -58,7 +58,7 @@ import click
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS  # noqa: E402
+from commune_documents import COMMUNE_TOOLS  # noqa: E402
 from fetch_aube_communes import fetch_search, poste_name  # noqa: E402
 
 SOURCE = COMMUNE_TOOLS["marne-communes"]

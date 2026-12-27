@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the search of the CHS de la Savoie (Bassens,
@@ -29,7 +29,7 @@ Usage::
     uv run parser/fetch_chs73_communes.py   # about 35 min
 
 It writes data/communes-chs73.csv, in the format of the commune tools
-(commune_checks.COMMUNE_TOOLS)::
+(commune_documents.COMMUNE_TOOLS)::
 
     id,commune,age,cmp
     YENNE,YENNE,a,C.M.P. de Yenne
@@ -56,7 +56,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from communes import normalize_name  # noqa: E402
 from downloads import get  # noqa: E402
 

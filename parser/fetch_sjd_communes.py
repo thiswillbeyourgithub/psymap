@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the structure search of the CH Saint-Jean-de-Dieu
@@ -24,7 +24,7 @@ Usage::
     uv run parser/fetch_sjd_communes.py   # about 3 min
 
 It writes data/communes-sjd.csv, in the format of the commune tools
-(commune_checks.COMMUNE_TOOLS)::
+(commune_documents.COMMUNE_TOOLS)::
 
     id,commune,age,cmp
     montrottier,Montrottier,a,CSA de Tassin la Demi Lune – G25
@@ -49,7 +49,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
 
 SOURCE = COMMUNE_TOOLS["sjd-communes"]

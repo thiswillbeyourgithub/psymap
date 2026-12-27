@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the search "Où consulter ?" of the EPSM de
@@ -18,7 +18,7 @@ Usage::
     uv run parser/fetch_jury_communes.py   # about 7 min
 
 It writes data/communes-jury.csv (paths.commune_tool_file), in the format
-of the commune tools (commune_checks.COMMUNE_TOOLS)::
+of the commune tools (commune_documents.COMMUNE_TOOLS)::
 
     id,commune,age,cmp
     WOIPPY,WOIPPY,a,CMP2
@@ -41,7 +41,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
 from street_tables import select_options  # noqa: E402
 

@@ -18,7 +18,7 @@ import re
 
 import pytest
 
-from commune_checks import COMMUNE_TOOLS, read_check_rows
+from commune_documents import COMMUNE_TOOLS, read_check_rows
 from departments import sector_dept
 from pdf_sources import PDF_SOURCES
 from transcribed_cmps import read_transcribed_cmps

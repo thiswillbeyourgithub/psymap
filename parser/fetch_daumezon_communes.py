@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the CH Georges Daumézon search ("Où
@@ -20,7 +20,7 @@ Usage::
     uv run parser/fetch_daumezon_communes.py   # about 5 min
 
 It writes data/communes-daumezon.csv (paths.commune_tool_file), in the
-format of the commune tools (commune_checks.COMMUNE_TOOLS)::
+format of the commune tools (commune_documents.COMMUNE_TOOLS)::
 
     id,commune,age,cmp
     bouaye,BOUAYE (44340),a,Centre Médico-Psychologique et Hôpital de jour « Les Pibales »
@@ -45,7 +45,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
 from street_tables import options  # noqa: E402
 

@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the EPSYLAN search ("Où consulter",
@@ -24,7 +24,7 @@ Usage::
     uv run parser/fetch_epsylan_communes.py   # about 10 min
 
 It writes data/communes-epsylan.csv (paths.commune_tool_file), in the
-format of the commune tools (commune_checks.COMMUNE_TOOLS)::
+format of the commune tools (commune_documents.COMMUNE_TOOLS)::
 
     id,commune,age,cmp
     blain,Blain,c,"Centre Médico-Psychologique (CMP) pour enfants et adolescents, Blain"
@@ -48,7 +48,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table
+from commune_documents import COMMUNE_TOOLS, write_tool_table
 from downloads import get
 from street_tables import select_options
 

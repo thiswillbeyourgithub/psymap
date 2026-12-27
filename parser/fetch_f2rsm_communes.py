@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of « L'annuaire des CMP » of the F2RSM Psy
@@ -32,7 +32,7 @@ Usage::
     uv run parser/fetch_f2rsm_communes.py   # about 2 h 30
 
 It writes data/communes-f2rsm.csv (paths.commune_tool_file), in the
-format of the commune tools (commune_checks.COMMUNE_TOOLS), the commune
+format of the commune tools (commune_documents.COMMUNE_TOOLS), the commune
 labelled with its INSEE code instead of its department, as the ARS
 layers::
 
@@ -61,7 +61,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
 from street_tables import select_options  # noqa: E402
 
@@ -91,7 +91,7 @@ def quoted_options(page: str, select: str, value: str = r"\d+") -> list[tuple[st
 def commune_label(insee: str, label: str) -> str:
     """
     The label of a commune option with its INSEE code instead of its
-    department, so that commune_checks.label_place finds the department.
+    department, so that commune_documents.label_place finds the department.
 
     >>> commune_label("59009", "Villeneuve-d'Ascq (59)")
     "Villeneuve-d'Ascq (59009)"

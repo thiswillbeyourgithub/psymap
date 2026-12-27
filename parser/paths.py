@@ -45,15 +45,15 @@ TRANSCRIBED_CMPS_DIR : Path
     transcribed_cmps.py, each row checked against its page by the tests).
 COMMUNE_CHECKS_FILE : Path
     Versioned table of the communes of a sector transcribed by hand from
-    official documents, to cross-check the ANAP map (commune_checks.py, each
+    official documents, to cross-check the ANAP map (commune_documents.py, each
     name checked against its page by the tests).
 COMMUNE_TOOLS_DIR : Path
     Versioned directory of the commune search tools of hospitals, one JSON
     file per department, multi.json for those of several (read by
-    commune_checks.read_commune_tools).
+    commune_documents.read_commune_tools).
 COMMUNE_TOOL_TABLES_FILE : Path
     Versioned JSON of the tables several commune tools share, named by the
-    "include" field of their entries (read by commune_checks.py).
+    "include" field of their entries (read by commune_documents.py).
 WEBSITES_FILE : Path
     Versioned table of the websites of the sectors and of their structures
     (read by websites.py).
@@ -170,7 +170,7 @@ def commune_tool_file(name: str) -> Path:
     """
     Versioned table data/communes-<name>.csv of the communes with the CMPs a
     hospital search tool gives for each age, written by
-    parser/fetch_<name>_communes.py and read through commune_checks.COMMUNE_TOOLS.
+    parser/fetch_<name>_communes.py and read through commune_documents.COMMUNE_TOOLS.
 
     >>> commune_tool_file("pp33").relative_to(ROOT).as_posix()
     'data/communes-pp33.csv'

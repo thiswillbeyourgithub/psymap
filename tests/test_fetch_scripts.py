@@ -5,8 +5,8 @@ PEP 723 header exactly the packages its imports need, and the examples of
 the fetch scripts hold.
 
 The parser modules import each other as top-level modules, so a fetch
-script needs the packages of every module it reaches: fetch_aube_communes
-imports commune_checks, which reaches hdf_parser and PyMuPDF. Rather than
+script needs the packages of every module it reaches: fetch_orleans_streets
+imports transcribed_cmps, which reaches PyMuPDF. Rather than
 trusting each header, the test walks the imports (ast, function-level
 imports included since they run too) and compares.
 
@@ -86,10 +86,10 @@ def test_header_declares_imports(script: Path) -> None:
 
 
 def test_imported_distributions_follows_parser_modules() -> None:
-    """The walk goes through the parser modules: fetch_aube_communes.py
-    imports no PDF module itself, but commune_checks reaches PyMuPDF."""
-    assert "pymupdf" in imported_distributions(PARSER / "fetch_aube_communes.py")
-    assert "fitz" not in imported_distributions(PARSER / "fetch_aube_communes.py")
+    """The walk goes through the parser modules: fetch_orleans_streets.py
+    imports no PDF module itself, but transcribed_cmps reaches PyMuPDF."""
+    assert "pymupdf" in imported_distributions(PARSER / "fetch_orleans_streets.py")
+    assert "fitz" not in imported_distributions(PARSER / "fetch_orleans_streets.py")
 
 
 @pytest.mark.parametrize("script", FETCH_SCRIPTS, ids=lambda p: p.name)

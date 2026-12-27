@@ -227,7 +227,7 @@ def dept_coverage(
         # and the street tables (Lille, Dijon...): a document giving the
         # sectors of each street, i.e. confirming its commune once every
         # street has both sectors. A document listing the communes of a
-        # hospital (commune_checks.HOSPITAL_SEP) confirms none: cited, and
+        # hospital (commune_documents.HOSPITAL_SEP) confirms none: cited, and
         # counted apart.
         street_src = {e["g"] for e in covered if e["streets"] and e.get("g", "anap") != "anap"}
         chk_src = {x[1] for e in covered for x in e.get("chk", []) if is_sector_check(x)} | street_src

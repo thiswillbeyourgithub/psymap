@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the GCS Psychiatrie Publique 33 sector search
@@ -17,7 +17,7 @@ Usage::
     uv run parser/fetch_pp33_communes.py   # about 30 min: one request every 1.5 s
 
 It writes data/communes-pp33.csv (paths.commune_tool_file), sorted by
-commune then age, read by the build (commune_checks.py)::
+commune then age, read by the build (commune_documents.py)::
 
     id,commune,age,cmp
     896,Abzac (33230),a,CMP Coutras
@@ -43,7 +43,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
 from street_tables import form_build_id, select_options  # noqa: E402
 

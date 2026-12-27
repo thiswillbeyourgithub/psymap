@@ -327,7 +327,7 @@ def placed_elsewhere(sectors: dict[str, dict], cmps: list[Cmp]) -> list[Cmp]:
     another sector of the same department and age: the document's sector
     beats the one psymap deduces from the commune of the unit, which is the
     ANAP sector before the documents followed over the map
-    (commune_checks.follow). The CH de Novillars guides put the CMP of
+    (commune_follow.follow). The CH de Novillars guides put the CMP of
     Maîche in its Pôle B (25G02), while the ANAP map gives the commune
     to 25G07: FINESS must not list it again in 25G07.
 

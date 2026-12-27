@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the "Trouver mon secteur" search of the CH de
@@ -25,7 +25,7 @@ Usage::
     uv run parser/fetch_rouffach_communes.py   # one request, a few seconds
 
 It writes data/communes-rouffach.csv (paths.commune_tool_file), in the format
-of the commune tools (commune_checks.COMMUNE_TOOLS)::
+of the commune tools (commune_documents.COMMUNE_TOOLS)::
 
     id,commune,age,cmp
     ACHENHEIM,ACHENHEIM 67204,a,EPSAN-BRUMATH-G-05
@@ -47,7 +47,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from communes import normalize_name, postcodes  # noqa: E402
 from downloads import get  # noqa: E402
 from fetch_rouffach_streets import redirects  # noqa: E402

@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the CH Saint-Cyr-au-Mont-d'Or search (Rhône)
@@ -25,7 +25,7 @@ Usage::
     uv run parser/fetch_stcyr_communes.py   # a few seconds: one request
 
 It writes data/communes-stcyr.csv, sorted by commune then age, read by the
-build (commune_checks.py), the id being a slug of the commune label::
+build (commune_documents.py), the id being a slug of the commune label::
 
     id,commune,age,cmp
     thizy-les-bourgs,Thizy-les-Bourgs,a,"CMP - Pôle G34, Hôpital local, Thizy"
@@ -49,7 +49,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from communes import normalize_name  # noqa: E402
 from downloads import get  # noqa: E402
 

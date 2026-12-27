@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the child psychiatry search of the CHU de
@@ -25,7 +25,7 @@ Usage::
     uv run parser/fetch_montpellier_communes.py   # one request, a few seconds
 
 It writes data/communes-montpellier.csv (paths.commune_tool_file), in the
-format of the commune tools (commune_checks.COMMUNE_TOOLS)::
+format of the commune tools (commune_documents.COMMUNE_TOOLS)::
 
     id,commune,age,cmp
     LUNEL,LUNEL 34400,c,secteur1mtplunel
@@ -48,7 +48,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from communes import label_postcode, postcodes  # noqa: E402
 from downloads import get  # noqa: E402
 from paths import COMMUNES_FILE  # noqa: E402

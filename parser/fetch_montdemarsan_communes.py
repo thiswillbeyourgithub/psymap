@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf", "shapely"]
+# dependencies = ["click", "loguru", "shapely"]
 # ///
 """
 Download the commune table of the sector maps of the CHI de Mont-de-Marsan
@@ -26,7 +26,7 @@ Usage::
     uv run parser/fetch_montdemarsan_communes.py   # under a minute
 
 It writes data/communes-montdemarsan.csv (paths.commune_tool_file), in the
-format of the commune tools (commune_checks.COMMUNE_TOOLS), the id being
+format of the commune tools (commune_documents.COMMUNE_TOOLS), the id being
 the INSEE code::
 
     id,commune,age,cmp
@@ -55,7 +55,7 @@ from shapely.geometry.base import BaseGeometry
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
 
 SOURCE = COMMUNE_TOOLS["montdemarsan-communes"]

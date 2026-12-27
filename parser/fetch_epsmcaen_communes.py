@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the search "Trouver une consultation dans le
@@ -23,13 +23,13 @@ Usage::
     uv run parser/fetch_epsmcaen_communes.py   # about 30 min
 
 It writes data/communes-epsmcaen.csv, in the format of the commune tools
-(commune_checks.COMMUNE_TOOLS)::
+(commune_documents.COMMUNE_TOOLS)::
 
     id,commune,age,cmp
     14700 Falaise,Falaise 14700,a,CMP Yves Guillou (Caen) / CMP Falaise
 
 "id" is the suggestion of the site, "commune" the same with the postcode
-moved last, as commune_checks.label_place reads it.
+moved last, as commune_documents.label_place reads it.
 
 After a new download, update the "epsmcaen-communes" entry of data/commune-tools/14.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
@@ -51,7 +51,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
 
 SOURCE = COMMUNE_TOOLS["epsmcaen-communes"]

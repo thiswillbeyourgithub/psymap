@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the CMP search of the EPSM Finistère Sud
@@ -24,7 +24,7 @@ Usage::
     uv run parser/fetch_epsm_quimper_communes.py   # two requests, a few seconds
 
 It writes data/communes-epsm-quimper.csv (paths.commune_tool_file), in the
-format of the commune tools (commune_checks.COMMUNE_TOOLS)::
+format of the commune tools (commune_documents.COMMUNE_TOOLS)::
 
     id,commune,age,cmp
     Plomodiern,Plomodiern,c,CMPI Chateaulin
@@ -51,7 +51,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
 
 SOURCE = COMMUNE_TOOLS["epsm-quimper-communes"]

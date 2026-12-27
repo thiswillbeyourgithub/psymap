@@ -1,11 +1,12 @@
 """
 The commune lists transcribed by hand (data/commune-checks.csv,
-commune_checks.read_check_rows): every name must be found on its page of the
+commune_documents.read_check_rows): every name must be found on its page of the
 pinned copy of its document (unless scanned), and resolve to one commune of
 its department.
 """
 
 import doctest
+import importlib
 import json
 import sys
 from pathlib import Path
@@ -14,7 +15,9 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
-from commune_checks import COMMUNE_TOOLS, EXCLUDED, SHOWN, CheckRow, code_sectors, cross_check, fill_absent, follow, follow_documents, place, read_check_rows, read_commune_tools, spell_names, transcribed_docs  # noqa: E402
+from commune_checks import SHOWN, cross_check, fill_absent, spell_names  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, EXCLUDED, CheckRow, code_sectors, place, read_check_rows, read_commune_tools, transcribed_docs  # noqa: E402
+from commune_follow import follow, follow_documents  # noqa: E402
 from communes import normalize_name  # noqa: E402
 from paths import COMMUNE_TOOL_TABLES_FILE, COMMUNE_TOOLS_DIR, commune_tool_file  # noqa: E402
 from pdf_sources import PDF_SOURCES, dump_sources, read_source_file, source_path  # noqa: E402
@@ -287,12 +290,12 @@ def test_tools_merge_their_shared_tables(tmp_path: Path) -> None:
         read_commune_tools(tmp_path / "tools", tables)
 
 
-def test_doctests() -> None:
-    """The examples of commune_checks.py hold (anap_parser.renumber_rows,
-    commune_checks.renumber_issues...)."""
-    import commune_checks
-
-    assert doctest.testmod(commune_checks).failed == 0
+@pytest.mark.parametrize("module", ["commune_checks", "commune_documents", "commune_follow"])
+def test_doctests(module: str) -> None:
+    """The examples of the cross-check modules hold
+    (commune_checks.renumber_issues, commune_documents.transcribed_docs,
+    commune_follow.follow_documents...)."""
+    assert doctest.testmod(importlib.import_module(module)).failed == 0
 
 
 def test_polygon_features() -> None:

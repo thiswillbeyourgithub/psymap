@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["click", "loguru", "pymupdf"]
+# dependencies = ["click", "loguru"]
 # ///
 """
 Download the commune table of the search "Où consulter ?" of the EPSM de la
@@ -22,7 +22,7 @@ Usage::
     uv run parser/fetch_epsm72_communes.py   # about 30 min
 
 It writes data/communes-epsm72.csv (paths.commune_tool_file), in the format
-of the commune tools (commune_checks.COMMUNE_TOOLS)::
+of the commune tools (commune_documents.COMMUNE_TOOLS)::
 
     id,commune,age,cmp
     1729,AIGNE,a,CMP Hélène Chaigneau +de 18 ans . Sect.3 . Le Mans / CMP +de 16 ans . Conlie / ...
@@ -47,7 +47,7 @@ from loguru import logger
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from commune_checks import COMMUNE_TOOLS, write_tool_table  # noqa: E402
+from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
 from street_tables import select_options  # noqa: E402
 
