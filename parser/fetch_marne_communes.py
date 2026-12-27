@@ -27,8 +27,9 @@ no CMP for is logged and left out.
 The child search knows some communes by their name
 (personne=23&cp=51160&ville=Avenay-Val-d'Or), others by their La Poste
 spelling only (fetch_aube_communes.poste_name: ville=ST+VRAIN answers,
-ville=Saint-Vrain answers nothing; the adult search knows only the name) or
-by an older name (CHILD_NAMES): the three are tried in turn.
+ville=Saint-Vrain answers nothing) or by an older name (OLD_NAMES): the
+three are tried in turn. The adult search knows no La Poste spelling, but
+some older names (Cœur-de-la-Vallée as Reuil): the name, then OLD_NAMES.
 
 Usage::
 
@@ -64,10 +65,10 @@ SOURCE = COMMUNE_TOOLS["marne-communes"]
 SEARCH = "https://www.epsm-marne.fr/recherche/structures"
 PUBLICS = {"a": {"personne": "21"}, "c": {"personne": "23"}}
 REIMS = "51454"
-# The name the child search knows a commune by when it is not its La Poste
-# spelling, found by hand: the commune it merged or renamed (for a merger,
+# The name the search knows a commune by when it is not its name or its La
+# Poste spelling, found by hand: the commune it merged or renamed (for a merger,
 # the one whose INSEE code it kept), or the search's own spelling.
-CHILD_NAMES = {
+OLD_NAMES = {
     "51030": "AY",  # Aÿ-Champagne
     "51075": "BOURGOGNE",  # Bourgogne-Fresne
     "51086": "BREUIL",  # Breuil-sur-Vesle
@@ -85,7 +86,10 @@ CHILD_NAMES = {
 @click.option("--delay", default=1.0, show_default=True, help="Seconds between two requests.")
 def main(delay: float) -> None:
     """Download the commune table of the EPSM de la Marne search into data/communes-marne.csv."""
-    spellings = {"c": lambda commune: [commune["nom"], poste_name(commune["nom"]), *filter(None, [CHILD_NAMES.get(commune["code"])])]}
+    def old(commune: dict) -> list[str]:
+        return list(filter(None, [OLD_NAMES.get(commune["code"])]))
+
+    spellings = {"a": lambda commune: [commune["nom"], *old(commune)], "c": lambda commune: [commune["nom"], poste_name(commune["nom"]), *old(commune)]}
     fetch_search(SOURCE, SEARCH, PUBLICS, {"a": {REIMS}}, delay, prefixes=None, spellings=spellings)
 
 
