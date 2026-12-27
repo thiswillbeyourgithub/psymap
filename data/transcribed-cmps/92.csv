@@ -1,16 +1,40 @@
 source,page,code,name,address,phones,note
-sante-fr-cmp-adultes-jean-jaures-92g01,0,92G01,CMP adultes Jean-Jaurès,"29 Rue Jean Jaurès, 92230 Gennevilliers",01 41 47 94 65,
-sante-fr-cmp-adultes-la-croix-rouge-92g01,0,92G01,CMP adultes La Croix Rouge,"196 Boulevard Galliéni, 92390 Villeneuve-la-Garenne",01 41 21 41 36,
-sante-fr-cmp-adultes-jacinthe-92g02,0,92G02,CMP adultes Jacinthe,"5 Avenue du Docteur Fleming, 92600 Asnières-sur-Seine",01 41 47 94 50,
-sante-fr-cmp-adultes-la-chaise-bleue-92g03,0,92G03,CMP adultes La Chaise Bleue,"12 Rue Fanny, 92110 Clichy",01 41 06 63 70,
-sante-fr-cmp-adultes-rabelais-92g02,0,92G02,CMP adultes Rabelais,"5 Rue Rabelais, 92600 Asnières-sur-Seine",01 41 32 24 20,
-sante-fr-cmp-enfants-centre-maurice-pariente-asnieres-92i01,0,92I01,CMP enfants Centre Maurice Pariente,"12 Grande Rue Charles de Gaulle, 92600 Asnières-sur-Seine",01 41 32 24 10,
-sante-fr-cmp-enfants-clichy-92i01,0,92I01,CMP enfants de Clichy,"27 Rue Pierre Bérégovoy, 92110 Clichy",01 41 06 63 50,
-sante-fr-cmp-enfants-danton-92i01,0,92I01,CMP enfants Danton,"2 Rue Danton, 92230 Gennevilliers",01 41 32 25 50,
-sante-fr-cmp-unite-du-tout-petit-danton-92i01,0,92I01,CMP Unité du tout-petit Danton,"2 Rue Danton, 92230 Gennevilliers",01 41 32 25 50,
-sante-fr-cmp-enfants-gennevilliers-92i01,0,92I01,CMP enfants des Petites Murailles,"18 Rue des Petites Murailles, 92230 Gennevilliers",01 41 47 94 80,
-sante-fr-cmp-enfants-levallois-92i01,0,92I01,CMP enfants de Levallois,"7 Rue Camille Desmoulins, 92300 Levallois-Perret",01 41 34 07 20,
-sante-fr-cmp-enfants-villeneuve-92i01,0,92I01,CMP enfants de Villeneuve,"36 Quai d’Asnières, 92390 Villeneuve-la-Garenne",01 41 47 90 80,
+eps-roger-prevot-cmp-92g01-gennevilliers,0,92G01,CMP adultes de Gennevilliers,7 rue Clara Zetkin 92230 Gennevilliers,01 41 47 94 65,"La fiche Santé.fr et le guide Psycom 2018 donnaient encore le 29 rue Jean-Jaurès, avec le même téléphone."
+eps-roger-prevot-6,0,92G01,CMP adultes de Villeneuve-la-Garenne,196 boulevard Galliéni 92390 Villeneuve-la-Garenne,01 41 21 41 36,
+eps-roger-prevot-7,0,92G01,CATTG,7 rue Clara Zetkin 92230 Gennevilliers,01 41 47 94 65,
+eps-roger-prevot-3,0,92G01,Hôpital de jour,7 rue Clara Zetkin 92230 Gennevilliers,01 41 32 25 15,
+eps-roger-prevot-4,0,92G01,Hôpital de nuit,4 rue Danton 92230 Gennevilliers,01 41 32 25 15,
+eps-roger-prevot-2,0,92G01,Hospitalisation à temps complet (EPS Roger Prévot),52 rue de Paris 95570 Moisselles,01 39 35 63 04,La page donne « 01 39 35 63 04/05 ».
+eps-roger-prevot-11,0,92G02,CMP adultes Rabelais,5 rue Rabelais 92600 Asnières-sur-Seine,01 41 32 24 20,
+eps-roger-prevot-10,0,92G02,CMP adultes Fleming,3 avenue du Dr Fleming 92600 Asnières-sur-Seine,01 41 47 94 50,"La fiche Santé.fr de mai 2026 donnait le 5 avenue du Docteur Fleming, avec le même téléphone."
+eps-roger-prevot-12,0,92G02,CATTG,16 place des Victoires 92600 Asnières-sur-Seine,01 41 11 28 40,
+eps-roger-prevot-9,0,92G02,Hôpital de jour « Sandor Ferenczi »,35 rue Robert Dupont 92600 Asnières-sur-Seine,01 41 32 24 35,
+eps-roger-prevot-8,0,92G02,Hospitalisation à temps complet (EPS Roger Prévot),52 rue de Paris 95570 Moisselles,01 39 35 63 36,La page donne « 01 39 35 63 36/37 ».
+eps-roger-prevot-16,0,92G03,CMP adultes de Clichy,12 rue Fanny 92110 Clichy,01 41 06 63 70,La page donne « 01 41 06 63 70/80 ».
+eps-roger-prevot-18,0,92G03,CATTG,99 boulevard Victor Hugo 92110 Clichy,01 47 30 51 63,
+eps-roger-prevot-17,0,92G03,Unité d'accueil parents/enfants,99 boulevard Victor Hugo 92110 Clichy,01 47 30 51 64,
+eps-roger-prevot-14,0,92G03,Hôpital de jour « Le Chemin »,99 boulevard Victor Hugo 92110 Clichy,01 47 30 51 57,
+eps-roger-prevot-15,0,92G03,Hôpital de jour gérontopsychiatrique « L'Olivier »,5/7 rue Foucault 92110 Clichy,01 55 46 95 77,
+eps-roger-prevot-13,0,92G03,Hospitalisation à temps complet (EPS Roger Prévot),52 rue de Paris 95570 Moisselles,01 39 35 63 67,La page donne « 01 39 35 63 67/68 ».
+eps-roger-prevot-cmp-92g04-levallois-perret,0,92G04,CMP adultes de Levallois-Perret,"86 rue du Président Wilson, 92300 Levallois-Perret",01 55 46 90 50,
+eps-roger-prevot-22,0,92G04,CATTG,86 rue du Président Wilson 92300 Levallois-Perret,01 55 46 90 72,
+eps-roger-prevot-20,0,92G04,Hôpital de jour,86 rue du Président Wilson 92300 Levallois-Perret,01 55 46 90 62,
+eps-roger-prevot-19,0,92G04,Hospitalisation à temps complet (EPS Roger Prévot),52 rue de Paris 95570 Moisselles,01 39 35 63 87,La page donne « 01 39 35 63 87/88 ».
+eps-roger-prevot-cmp-92g05-la-garenne-colombes,0,92G05,CMP adultes de La Garenne-Colombes,"3 bis rue de l'Aigle, 92250 La Garenne-Colombes",01 46 49 16 40,
+eps-roger-prevot-26,0,92G05,CATTG « restau psy »,23 bis rue de Plaisance 92250 La Garenne-Colombes,01 41 19 75 25,
+eps-roger-prevot-24,0,92G05,Hôpital de jour,23 bis rue de Plaisance 92250 La Garenne-Colombes,01 41 19 75 20,
+eps-roger-prevot-23,0,92G05,Hospitalisation à temps complet (EPS Roger Prévot au CASH de Nanterre),403 avenue de la République 92014 Nanterre,01 56 47 03 40,
+eps-roger-prevot-37,0,92G05,Foyer de postcure (EPS Roger Prévot),"52, rue de Paris 95570 Moisselles",01 39 35 64 22,
+eps-roger-prevot-28,0,92I01,CMP enfants de Villeneuve-la-Garenne,36 quai d'Asnières 92390 Villeneuve-la-Garenne,01 41 47 90 80,
+eps-roger-prevot-29,0,92I01,CMP enfants des Petites Murailles,18 rue des Petites Murailles 92230 Gennevilliers,01 41 47 94 80,
+eps-roger-prevot-30,0,92I01,CMP enfants Danton,2 rue Danton 92230 Gennevilliers,01 41 32 25 50,
+eps-roger-prevot-31,0,92I01,CMP enfants d'Asnières-sur-Seine,12 bis grande rue Charles de Gaulle 92600 Asnières sur Seine,01 41 32 24 10,
+eps-roger-prevot-32,0,92I01,CMP enfants de Clichy,27 rue Pierre Bérégovoy 92110 Clichy,01 41 06 63 50,
+eps-roger-prevot-33,0,92I01,CMP enfants de Levallois-Perret,7 rue Camille Desmoulins 92300 Levallois-Perret,01 41 34 07 20,
+eps-roger-prevot-34,0,92I01,CATTP,10 bis grande rue Charles de Gaulle 92600 Asnières sur Seine,01 41 32 25 60,
+eps-roger-prevot-35,0,92I01,Unité médico-psychologique de coordination,2 rue Danton 92230 Gennevilliers,01 41 32 25 60,
+eps-roger-prevot-36,0,92I01,Unité d'accueil thérapeutique pour adolescents (UATA),12 bis grande rue Charles de Gaulle 92600 Asnières-sur-Seine,01 41 11 83 90,
+eps-roger-prevot-27,0,92I01,Hôpital de jour enfants,6 rue Danton 92230 Gennevilliers,01 41 32 25 30,
 psysudparis-92g09,0,92G09,Centre médico-psychologique de Suresnes - Centre Jean Wier,"5 rue Michelet, 92150 Suresnes",01 42 11 78 60,
 psysudparis-92g09,0,92G09,Centre d'activités thérapeutiques de Suresnes,"14 avenue du Général Charles de Gaulle, 92150 Suresnes",01 42 11 78 80,
 psysudparis-92g09,0,92G09,Hôpital de jour Suresnes - Centre Jean Wier,"5, rue Michelet, 92150 Suresnes",01 42 11 78 63,
@@ -77,8 +101,6 @@ chtr-plaquette-2026,4,92I04,CMP de Rueil,"34 avenue Albert 1er, 92500 Rueil-Malm
 chtr-plaquette-2026,4,92I04,CMP de Saint-Cloud,"3/5 rue Tahère, 92210 Saint-Cloud",01 46 02 32 49,enfants et adolescents (0-17 ans)
 chtr-plaquette-2026,4,92I04,Hôpital de jour « Le Petit Hans »,"24 rue de la Paix, 92500 Rueil-Malmaison",01 47 14 07 67,enfants (4-11 ans)
 chtr-plaquette-2026,4,92I04,Hôpital de jour de Saint-Cloud,"3/5 rue Tahère, 92210 Saint-Cloud",01 46 02 80 15,adolescents (11-17 ans)
-eps-roger-prevot-cmp-92g04-levallois-perret,0,92G04,CMP adultes de Levallois-Perret,"86 rue du Président Wilson, 92300 Levallois-Perret",01 55 46 90 50,
-eps-roger-prevot-cmp-92g05-la-garenne-colombes,0,92G05,CMP adultes de La Garenne-Colombes,"3 bis rue de l'Aigle, 92250 La Garenne-Colombes",01 46 49 16 40,
 sante-fr-cmp-adultes-guy-de-maupassant-92g06,0,92G06,CMP adultes Guy de Maupassant,"17 Rue Moslard, 92700 Colombes",01 47 81 60 61,
 sante-fr-cmp-adultes-avenue-jeanne-asnieres-92g07,0,92G07,CMP adultes avenue Jeanne,"1 Avenue Jeanne, 92600 Asnières-sur-Seine",01 47 90 60 99,
 sante-fr-cattp-courbevoie-92g07,0,92G07,Cattp adultes courbevoie,"11 Rue Du Commandant Lamy, 92400 Courbevoie",01 41 16 97 27,"Courbevoie n'est que dans 92G07 ; le guide de 2018 donnait le 01 41 46 97 27."
@@ -88,4 +110,3 @@ sante-fr-cmp-vieux-pont-nanterre-92g10,0,92G10,CMP Vieux Pont,"1 Rue du Vieux-Po
 mgen-centre-ambulatoire-rueil,0,92G11,Centre ambulatoire de Rueil-Malmaison,"18 bd de l’Hôpital Stell, 92500 Rueil-Malmaison",01 85 01 64 00,Centre médico-psychologique et hôpital de jour (page de l'ESM MGEN).
 mgen-esm-rueil-neuilly,0,92G11,ESM de Rueil-Malmaison Neuilly-sur-Seine,"2, Rue du Lac 92500 Rueil-Malmaison",01 41 39 29 00,Site d'hospitalisation complète des secteurs 92G08 et 92G11.
 aphp-corentin-celton-psychiatrie,0,92G12,"Unité de soins externes (USE), psychiatrie de l’Hôpital Corentin-Celton","4 Parvis Corentin Celton, 92130 Issy-les-Moulineaux",01 58 00 40 00,Suivi ambulatoire et visites à domicile des habitants d’Issy-les-Moulineaux et de Vanves ; standard de l’hôpital.
-eps-roger-prevot-cmp-92g01-gennevilliers,0,92G01,CMP adultes de Gennevilliers,7 rue Clara Zetkin 92230 Gennevilliers,01 41 47 94 65,"Adresse de la page de l'EPS Roger Prévot consultée en décembre 2026. La fiche Santé.fr et le guide Psycom 2018 donnent encore 29 rue Jean-Jaurès, avec le même téléphone."

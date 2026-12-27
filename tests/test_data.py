@@ -427,19 +427,6 @@ def test_finess_unlisted_are_issues(data: dict) -> None:
     assert 30 <= len(unlisted) <= 200
 
 
-def test_first_fiches_replace_only_their_guide_cmp(data: dict) -> None:
-    """A dated Santé.fr fiche of a CMP comes first in its Psycom guide sector
-    and replaces the guide's copy of that CMP only (build_data
-    append_structures, "first"). Regression: "CMP - Rabelais", 5 rue
-    Rabelais, was dropped for the Jacinthe fiche at 5 av. du Dr Fleming (same
-    number and postcode). The guide's Rabelais copy now gives way to the
-    Rabelais fiche only."""
-    names = lambda code: [st["n"] for st in data["sectors"][code]["st"]]
-    g02, g01 = names("92G02"), names("92G01")
-    assert g02[:2] == ["CMP adultes Jacinthe", "CMP adultes Rabelais"] and "CMP - Rabelais" not in g02 and not any("Jacinthes" in n for n in g02)
-    assert g01[:2] == ["CMP adultes Jean-Jaurès", "CMP adultes La Croix Rouge"] and "CATTP" in g01
-
-
 def test_replace_pages_supersede_the_guide(data: dict) -> None:
     """A page marked "replace" gives all the structures of its IDF sector
     (build_data, pdf_sources.py "replace"): 94G10 shows the GHT Psy Sud Paris
@@ -489,18 +476,22 @@ def test_chi_creteil_pages_replace_the_guide(data: dict) -> None:
     assert not any("Ambalais" in s["a"] for s in data["sectors"]["94I01"]["st"])
 
 
-def test_roger_prevot_pages_date_the_guide_cmps(data: dict) -> None:
-    """The EPS Roger Prévot CMP pages of 92G04 and 92G05 ("first", consulted
-    December 2026) replace the 2018 guide's copy of the same CMP, while the
-    guide's other structures (CATTP Le Pas Sage, Restau-Psy) stay listed and
-    the sector keeps citing the guide."""
-    for code, key, addr, other in (("92G04", "eps-roger-prevot-cmp-92g04-levallois-perret", "86 rue du Président Wilson", "CATTP Le Pas Sage"),
-                                   ("92G05", "eps-roger-prevot-cmp-92g05-la-garenne-colombes", "3 bis rue de l'Aigle", "Restau-Psy")):
-        st = data["sectors"][code]["st"]
-        assert st[0]["g"] == key and st[0]["a"].startswith(addr), code
-        assert sum(s["a"].lower().startswith(addr.lower()) and s["n"].startswith(("CMP", "Centre M")) for s in st) == 1, code
-        assert any(other in s["n"] for s in st) and data["sectors"][code]["d"] == "92", code
-        assert key in data["guides"]
+def test_roger_prevot_pages_replace_the_guide(data: dict) -> None:
+    """The EPS Roger Prévot pages (one per structure, "replace" on the first
+    of each sector) are all that 92G01 to 92G05 and 92I01 list: no 2018 guide
+    or Santé.fr row left, the stale 29 rue Jean-Jaurès CMP of 92G01 is gone,
+    and the full-time hospitalisation in Moisselles (95) stays in its sector."""
+    for code, first in (("92G01", "eps-roger-prevot-cmp-92g01-gennevilliers"), ("92G02", "eps-roger-prevot-11"), ("92G03", "eps-roger-prevot-16"),
+                        ("92G04", "eps-roger-prevot-cmp-92g04-levallois-perret"), ("92G05", "eps-roger-prevot-cmp-92g05-la-garenne-colombes"),
+                        ("92I01", "eps-roger-prevot-28")):
+        sec = data["sectors"][code]
+        assert sec["g"] == first and "g" not in sec["st"][0], code
+        assert all(s["g"].startswith("eps-roger-prevot-") for s in sec["st"][1:]), code
+        assert len({s["g"] for s in sec["st"][1:]}) == len(sec["st"]) - 1, code
+    g01 = data["sectors"]["92G01"]["st"]
+    assert not any("Jean" in s["a"] for s in g01)
+    assert any("Moisselles" in s["a"] and s["p"] == ["01 39 35 63 04"] for s in g01)
+
 
 def test_ghu_guide_dates_the_2021_paris_guide(data: dict) -> None:
     sec = data["sectors"]

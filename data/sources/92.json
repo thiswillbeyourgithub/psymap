@@ -1,139 +1,4 @@
 {
-  "sante-fr-cmp-adultes-jean-jaures-92g01": {
-    "note": "Santé.fr (ROR) pages of CMPs of the Hauts-de-Seine, with the sector code in their URL, archived in 2026: each goes first in its sector of the 2018 Psycom guide and replaces the guide's copy of the same CMP, the other structures of the guide staying listed (first). First phone of each page.",
-    "name": "Fiche « CMP adultes Jean-Jaurès » (92G01), Santé.fr, mai 2026",
-    "title": "Santé.fr, CMP adultes Jean-Jaurès (92G01)",
-    "edition": "mai 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/gennevilliers/cmp-cattp-adultes-jean-jaures-92g01/cmp-adultes-jean-jaures-92g01",
-    "archive": "https://web.archive.org/web/20260521211121id_/https://www.sante.fr/centre-medico-psychologique-cmp/gennevilliers/cmp-cattp-adultes-jean-jaures-92g01/cmp-adultes-jean-jaures-92g01",
-    "pinned": "archive",
-    "sha256": "0b44a03447404c98ced6f35af497b484b51d1f84d5685ea2dc482744c28488f5",
-    "file": "sante-fr-cmp-adultes-jean-jaures-92g01-2026.html",
-    "first": true
-  },
-  "sante-fr-cmp-adultes-la-croix-rouge-92g01": {
-    "name": "Fiche « CMP adultes La Croix Rouge » (92G01), Santé.fr, mai 2026",
-    "title": "Santé.fr, CMP adultes La Croix Rouge (92G01)",
-    "edition": "mai 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/villeneuve-la-garenne/cmp-adultes-la-croix-rouge-92g01/cmp-adultes-la-croix-rouge-92g01",
-    "archive": "https://web.archive.org/web/20260510060306id_/https://www.sante.fr/centre-medico-psychologique-cmp/villeneuve-la-garenne/cmp-adultes-la-croix-rouge-92g01/cmp-adultes-la-croix-rouge-92g01",
-    "pinned": "archive",
-    "sha256": "981184e4b91b7fb24fd8bc1770a691893518d789d9951c1eed572344f6faa754",
-    "file": "sante-fr-cmp-adultes-la-croix-rouge-92g01-2026.html",
-    "first": true
-  },
-  "sante-fr-cmp-adultes-jacinthe-92g02": {
-    "name": "Fiche « CMP adultes Jacinthe » (92G02), Santé.fr, mai 2026",
-    "title": "Santé.fr, CMP adultes Jacinthe (92G02)",
-    "edition": "mai 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/asnieres-sur-seine/cmp-adultes-jacinthe-92g02/cmp-adultes-jacinthe-92g02",
-    "archive": "https://web.archive.org/web/20260510173725id_/https://www.sante.fr/centre-medico-psychologique-cmp/asnieres-sur-seine/cmp-adultes-jacinthe-92g02/cmp-adultes-jacinthe-92g02",
-    "pinned": "archive",
-    "sha256": "65f3a01555f94d718695aad6f289412824a131732aea4efe8c09083355397828",
-    "file": "sante-fr-cmp-adultes-jacinthe-92g02-2026.html",
-    "first": true
-  },
-  "sante-fr-cmp-adultes-la-chaise-bleue-92g03": {
-    "note": "Santé.fr (ROR) pages of six CMPs of sectors 92G02, 92G03 and 92I01 (Asnières, Clichy, Gennevilliers), sector code in their URL, archived in December 2026: each goes first in its sector of the 2018 Psycom guide and replaces the guide's copy of the same CMP, the other structures of the guide staying listed (first). First phone of each page.",
-    "name": "Fiche « CMP adultes La Chaise Bleue » (92G03, Clichy), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP adultes La Chaise Bleue (92G03)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/clichy/cmp-adultes-92g03/cmp-adultes-la-chaise-bleue-92g03",
-    "archive": "https://web.archive.org/web/20261222134025id_/https://www.sante.fr/centre-medico-psychologique-cmp/clichy/cmp-adultes-92g03/cmp-adultes-la-chaise-bleue-92g03",
-    "pinned": "archive",
-    "sha256": "428873f4ac4243e02705b3abec18176c8e06e9bac98ecb099d3806714508c18c",
-    "file": "sante-fr-cmp-adultes-la-chaise-bleue-92g03-2026.html",
-    "first": true
-  },
-  "sante-fr-cmp-adultes-rabelais-92g02": {
-    "name": "Fiche « CMP adultes Rabelais » (92G02, Asnières-sur-Seine), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP adultes Rabelais (92G02)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/asnieres-sur-seine/cmp-adultes-rabelais-92g02/cmp-adultes-rabelais-92g02",
-    "archive": "https://web.archive.org/web/20261222133759id_/https://www.sante.fr/centre-medico-psychologique-cmp/asnieres-sur-seine/cmp-adultes-rabelais-92g02/cmp-adultes-rabelais-92g02",
-    "pinned": "archive",
-    "sha256": "3134462a5e65e052ba7e31ac1cbe87f2f8aeb5738c6fabf33f6f1ed842bafefa",
-    "file": "sante-fr-cmp-adultes-rabelais-92g02-2026.html",
-    "first": true
-  },
-  "sante-fr-cmp-enfants-centre-maurice-pariente-asnieres-92i01": {
-    "name": "Fiche « CMP enfants Centre Maurice Pariente » (92I01, Asnières-sur-Seine), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP enfants Centre Maurice Pariente (92I01)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/asnieres-sur-seine/cmp-enfants-centre-maurice-pariente-asnieres-92i01/cmp-enfants-centre-maurice-pariente-asnieres-92i01",
-    "archive": "https://web.archive.org/web/20261222133521id_/https://www.sante.fr/centre-medico-psychologique-cmp/asnieres-sur-seine/cmp-enfants-centre-maurice-pariente-asnieres-92i01/cmp-enfants-centre-maurice-pariente-asnieres-92i01",
-    "pinned": "archive",
-    "sha256": "096199db2441dd74ead5a449e3df6d720577d4751f53d2b1e0b0f758c9aad9c8",
-    "file": "sante-fr-cmp-enfants-centre-maurice-pariente-asnieres-92i01-2026.html",
-    "first": true
-  },
-  "sante-fr-cmp-enfants-clichy-92i01": {
-    "name": "Fiche « CMP enfants de Clichy » (92I01, Clichy), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP enfants de Clichy (92I01)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/clichy/cmp-enfants-clichy-92i01/cmp-enfants-clichy-92i01",
-    "archive": "https://web.archive.org/web/20261222133851id_/https://www.sante.fr/centre-medico-psychologique-cmp/clichy/cmp-enfants-clichy-92i01/cmp-enfants-clichy-92i01",
-    "pinned": "archive",
-    "sha256": "0281db26a1e3ba1f8e0ff90681874599e428366f95cf7da805cf7a49862aa208",
-    "file": "sante-fr-cmp-enfants-clichy-92i01-2026.html",
-    "first": true
-  },
-  "sante-fr-cmp-enfants-danton-92i01": {
-    "name": "Fiche « CMP enfants Danton » (92I01, Gennevilliers), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP enfants Danton (92I01)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/gennevilliers/cmp-et-cattp-enfants-danton-92i01/cmp-enfants-danton-92i01",
-    "archive": "https://web.archive.org/web/20261222133559id_/https://www.sante.fr/centre-medico-psychologique-cmp/gennevilliers/cmp-et-cattp-enfants-danton-92i01/cmp-enfants-danton-92i01",
-    "pinned": "archive",
-    "sha256": "896cb92a56d4f441adfe8b84e85b0d8bef9e93a296e6823f526c05b58a2c4f0b",
-    "file": "sante-fr-cmp-enfants-danton-92i01-2026.html",
-    "first": true
-  },
-  "sante-fr-cmp-unite-du-tout-petit-danton-92i01": {
-    "name": "Fiche « CMP Unité du tout-petit Danton » (92I01, Gennevilliers), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP Unité du tout-petit Danton (92I01)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/gennevilliers/cmp-et-cattp-enfants-danton-92i01/cmp-unite-du-tout-petit-danton-92i01",
-    "archive": "https://web.archive.org/web/20261222133948id_/https://www.sante.fr/centre-medico-psychologique-cmp/gennevilliers/cmp-et-cattp-enfants-danton-92i01/cmp-unite-du-tout-petit-danton-92i01",
-    "pinned": "archive",
-    "sha256": "4647aa8982222818c3d4604eb43fcd9f595a46d48830ae69fb478b8424b88b20",
-    "file": "sante-fr-cmp-unite-du-tout-petit-danton-92i01-2026.html",
-    "first": true
-  },
-  "sante-fr-cmp-enfants-gennevilliers-92i01": {
-    "note": "Santé.fr (ROR) pages of CMPs of the Hauts-de-Seine and Val-de-Marne, sector code in their URL, archived in December 2026: each goes first in its sector of the 2018 Psycom guide and replaces the guide's copy of the same CMP, the other structures of the guide staying listed (first). First phone of each page.",
-    "name": "Fiche « CMP enfants des Petites Murailles » (92I01), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP enfants gennevilliers 92I01 (92I01)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/gennevilliers/cmp-enfants-gennevilliers-92i01/cmp-enfants-gennevilliers-92i01",
-    "archive": "https://web.archive.org/web/20261222134310id_/https://www.sante.fr/centre-medico-psychologique-cmp/gennevilliers/cmp-enfants-gennevilliers-92i01/cmp-enfants-gennevilliers-92i01",
-    "pinned": "archive",
-    "sha256": "8c062ef767c28192eaab5000c3f25598705348c51e729ea801da11f5ec53bf58",
-    "file": "sante-fr-cmp-enfants-gennevilliers-92i01-2026.html",
-    "first": true
-  },
-  "sante-fr-cmp-enfants-levallois-92i01": {
-    "name": "Fiche « CMP enfants de Levallois » (92I01), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP enfants levallois 92I01 (92I01)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/levallois-perret/cmp-enfants-levallois-92i01/cmp-enfants-levallois-92i01",
-    "archive": "https://web.archive.org/web/20261222134553id_/https://www.sante.fr/centre-medico-psychologique-cmp/levallois-perret/cmp-enfants-levallois-92i01/cmp-enfants-levallois-92i01",
-    "pinned": "archive",
-    "sha256": "af16651eb853c43a2c1dee7620bacbf7a77c05df2141b21aae062605f5ece49b",
-    "file": "sante-fr-cmp-enfants-levallois-92i01-2026.html",
-    "first": true
-  },
-  "sante-fr-cmp-enfants-villeneuve-92i01": {
-    "name": "Fiche « CMP enfants de Villeneuve » (92I01), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP enfants villeneuve 92I01 (92I01)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/villeneuve-la-garenne/cmp-enfants-villeneuve-92i01/cmp-enfants-villeneuve-92i01",
-    "archive": "https://web.archive.org/web/20261222134225id_/https://www.sante.fr/centre-medico-psychologique-cmp/villeneuve-la-garenne/cmp-enfants-villeneuve-92i01/cmp-enfants-villeneuve-92i01",
-    "pinned": "archive",
-    "sha256": "28e591bda76c5cde95d05420405877d34dc42f8fabf598f06f750016e20ee21c",
-    "file": "sante-fr-cmp-enfants-villeneuve-92i01-2026.html",
-    "first": true
-  },
   "psysudparis-92g09": {
     "note": "Sector pages of the GHT Psy Sud Paris (GH Paul Guiraud and EPS Erasme), the hospitals of these sectors: communes and structures of each sector, site updated in 2025-2026. They replace the 2018 Psycom guides of the 92 and 94 and the Santé.fr fiches of these sectors (replace), several of which gave old addresses (CMP of Choisy-le-Roi at 1 avenue Pablo Picasso, moved to the ZAC du port). Rows: CMP, CATTG, day hospitals and CASA; not the mobile teams, wards and flats. Not the CATTG of Boulogne-Billancourt (postcode 91200 on the page, the CMP's address) nor the day hospital of Villejuif (no address).",
     "name": "Secteur 92G09 (adultes), GHT Psy Sud Paris, décembre 2026",
@@ -279,30 +144,6 @@
     "file": "chtr-plaquette-2026.pdf",
     "replace": true
   },
-  "eps-roger-prevot-cmp-92g04-levallois-perret": {
-    "doc": "eps-roger-prevot-cmp-*: transcribed_cmps.py (Hauts-de-Seine, web pages, first).",
-    "note": "Pages of the CMPs of the EPS Roger Prévot for 92G04 (Levallois-Perret) and 92G05 (La Garenne-Colombes), the two north Hauts-de-Seine sectors without Santé.fr fiche: undated, consulted in December 2026, first in their sector before the 2018 Psycom guide, which stays cited with its own date. Wayback capture pending.",
-    "name": "Page « CMP adultes de Levallois-Perret » (92G04), site de l'EPS Roger Prévot, consultée en décembre 2026",
-    "title": "EPS Roger Prévot, CMP adultes de Levallois-Perret (92G04)",
-    "edition": "consultée en décembre 2026",
-    "url": "https://www.eps-rogerprevot.fr/0/9/6/21",
-    "archive": "https://web.archive.org/web/20261224042857id_/https://www.eps-rogerprevot.fr/0/9/6/21",
-    "pinned": "archive",
-    "sha256": "cc0ab20677e1033b3b8eae43fef5154f8bc62cccd2dfc1ce50547fe25124253f",
-    "file": "eps-roger-prevot-cmp-92g04-levallois-perret-2026.html",
-    "first": true
-  },
-  "eps-roger-prevot-cmp-92g05-la-garenne-colombes": {
-    "name": "Page « CMP adultes de La Garenne-Colombes » (92G05), site de l'EPS Roger Prévot, consultée en décembre 2026",
-    "title": "EPS Roger Prévot, CMP adultes de La Garenne-Colombes (92G05)",
-    "edition": "consultée en décembre 2026",
-    "url": "https://www.eps-rogerprevot.fr/92G05-CMP/9/6/25",
-    "archive": "https://web.archive.org/web/20261224042938id_/https://www.eps-rogerprevot.fr/92G05-CMP/9/6/25",
-    "pinned": "archive",
-    "sha256": "6a1b5ff55dc46c3d3a26f10792a2ac5b9a25ff7ea1cd383cb03c7fdac1905c9b",
-    "file": "eps-roger-prevot-cmp-92g05-la-garenne-colombes-2026.html",
-    "first": true
-  },
   "sante-fr-cmp-adultes-guy-de-maupassant-92g06": {
     "note": "Santé.fr (ROR) fiches of the CMPs of 92G06, 92G07, 92G10 and 94G09, sectors listed only by the 2018 Psycom guides: no sector code in the fiche, its sector is the guide's CMP at the same address. First in their sector. Wayback capture pending.",
     "name": "Fiche « CMP adultes Guy de Maupassant » (92G06, Colombes), Santé.fr, décembre 2026",
@@ -392,7 +233,7 @@
     "first": true
   },
   "eps-roger-prevot-cmp-92g01-gennevilliers": {
-    "note": "Page of the CMP of Gennevilliers of the EPS Roger Prévot for 92G01: undated, consulted in December 2026, put before the 2018 guide's structures (after the Santé.fr fiches, in source order). The Santé.fr fiche and the 2018 Psycom guide, which still give 29 rue Jean-Jaurès with the same phone, stay cited with their own date. Wayback capture pending.",
+    "doc": "eps-roger-prevot-*: transcribed_cmps.py (Hauts-de-Seine, web pages, one per structure, replace on the first one of each sector).",
     "name": "Page « CMP de Gennevilliers » (92G01), site de l'EPS Roger Prévot, consultée en décembre 2026",
     "title": "EPS Roger Prévot, CMP de Gennevilliers (92G01)",
     "edition": "consultée en décembre 2026",
@@ -401,7 +242,330 @@
     "pinned": "archive",
     "sha256": "2968960e4ba4aff8509123502a7e45506a30b5a8edfdc88a9535ea3d7163370d",
     "file": "eps-roger-prevot-cmp-92g01-gennevilliers-2026.html",
-    "first": true
+    "replace": true,
+    "note": "Pages of the EPS Roger Prévot (undated, consulted in December 2026), one per structure, each writing its sector (92G01 to 92G05, 92I01): CMP, CATTG or CATTP, day and night hospitals, parent-child and adolescent units, and the full-time hospitalisation units (Moisselles, CASH de Nanterre). They replace the 2018 Psycom guide and the Santé.fr fiches of these sectors (replace on the first page of each sector), which gave the 92G01 CMP at 29 rue Jean-Jaurès and 5 avenue du Docteur Fleming for 92G02. Page 38 repeats the CASH de Nanterre unit of page 23 and is left out. Phones written « 01 41 06 63 70/80 » keep their first number. Wayback capture pending for the new pages."
+  },
+  "eps-roger-prevot-cmp-92g04-levallois-perret": {
+    "name": "Page « CMP adultes de Levallois-Perret » (92G04), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CMP adultes de Levallois-Perret (92G04)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/0/9/6/21",
+    "archive": "https://web.archive.org/web/20261224042857id_/https://www.eps-rogerprevot.fr/0/9/6/21",
+    "pinned": "archive",
+    "sha256": "cc0ab20677e1033b3b8eae43fef5154f8bc62cccd2dfc1ce50547fe25124253f",
+    "file": "eps-roger-prevot-cmp-92g04-levallois-perret-2026.html",
+    "replace": true
+  },
+  "eps-roger-prevot-cmp-92g05-la-garenne-colombes": {
+    "name": "Page « CMP adultes de La Garenne-Colombes » (92G05), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CMP adultes de La Garenne-Colombes (92G05)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/92G05-CMP/9/6/25",
+    "archive": "https://web.archive.org/web/20261224042938id_/https://www.eps-rogerprevot.fr/92G05-CMP/9/6/25",
+    "pinned": "archive",
+    "sha256": "6a1b5ff55dc46c3d3a26f10792a2ac5b9a25ff7ea1cd383cb03c7fdac1905c9b",
+    "file": "eps-roger-prevot-cmp-92g05-la-garenne-colombes-2026.html",
+    "replace": true
+  },
+  "eps-roger-prevot-6": {
+    "name": "Page « CMP » (92G01, Villeneuve-la-Garenne), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CMP adultes de Villeneuve-la-Garenne (92G01, Villeneuve-la-Garenne)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/6",
+    "archive_pending": true,
+    "sha256": "b15912a2353c019d09dc4bc849251afe9ba70ea2dd1b65f08e76f0375a649b89",
+    "file": "eps-roger-prevot-6-2026.html"
+  },
+  "eps-roger-prevot-7": {
+    "name": "Page « CATTG » (92G01, Gennevilliers), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CATTG (92G01, Gennevilliers)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/7",
+    "archive_pending": true,
+    "sha256": "f431c78069afcf785db0286978dfbd730ae7f21e47667801ffa7ca70edc307d8",
+    "file": "eps-roger-prevot-7-2026.html"
+  },
+  "eps-roger-prevot-3": {
+    "name": "Page « Hôpital de jour » (92G01, Gennevilliers), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Hôpital de jour (92G01, Gennevilliers)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/3",
+    "archive_pending": true,
+    "sha256": "e247380368af153ab9e1f3da1d5de890b9c5bfa6eb15df51f7a8e88ad4a9acf7",
+    "file": "eps-roger-prevot-3-2026.html"
+  },
+  "eps-roger-prevot-4": {
+    "name": "Page « Hôpital de nuit » (92G01, Gennevilliers), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Hôpital de nuit (92G01, Gennevilliers)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/4",
+    "archive_pending": true,
+    "sha256": "7f1404ef6748c96f9894c66f3e0255c5f08fc354670455603817c973abb8519d",
+    "file": "eps-roger-prevot-4-2026.html"
+  },
+  "eps-roger-prevot-2": {
+    "name": "Page « EPS Roger Prévot - Hospitalisation à temps complet » (92G01, Moisselles), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Hospitalisation à temps complet (EPS Roger Prévot) (92G01, Moisselles)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/2",
+    "archive_pending": true,
+    "sha256": "017124e2bdcd94f52908235dcd3d505cb0567586cac82870c72eb2bf24a7cf9b",
+    "file": "eps-roger-prevot-2-2026.html"
+  },
+  "eps-roger-prevot-11": {
+    "name": "Page « CMP » (92G02, Asnières-sur-Seine, rue Rabelais), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CMP adultes Rabelais (92G02, Asnières-sur-Seine, rue Rabelais)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/11",
+    "archive_pending": true,
+    "sha256": "db3c06e825f4c52ae662779e03b7237fc6bd5693ed8e174f2cfc2ac8bbdb78a6",
+    "file": "eps-roger-prevot-11-2026.html",
+    "replace": true
+  },
+  "eps-roger-prevot-10": {
+    "name": "Page « CMP » (92G02, Asnières-sur-Seine, avenue du Dr Fleming), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CMP adultes Fleming (92G02, Asnières-sur-Seine, avenue du Dr Fleming)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/10",
+    "archive_pending": true,
+    "sha256": "5d50daccbb4555b05d33be64d958713dc3e7c1338f18938a51e23c99ef7761cb",
+    "file": "eps-roger-prevot-10-2026.html"
+  },
+  "eps-roger-prevot-12": {
+    "name": "Page « CATTG » (92G02, Asnières-sur-Seine), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CATTG (92G02, Asnières-sur-Seine)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/12",
+    "archive_pending": true,
+    "sha256": "962fbfc0e8aebb2860a47e39c184fdae3c8b6a44f018b4cab268c6e125f35b6e",
+    "file": "eps-roger-prevot-12-2026.html"
+  },
+  "eps-roger-prevot-9": {
+    "name": "Page « Hôpital de jour » (92G02, Asnières-sur-Seine), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Hôpital de jour « Sandor Ferenczi » (92G02, Asnières-sur-Seine)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/9",
+    "archive_pending": true,
+    "sha256": "a35b2954b7f87e1903e7f4d54bb3f66ec50356736dde6d8c3948d91e1291ab40",
+    "file": "eps-roger-prevot-9-2026.html"
+  },
+  "eps-roger-prevot-8": {
+    "name": "Page « EPS Roger Prévot - Hospitalisation à temps complet » (92G02, Moisselles), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Hospitalisation à temps complet (EPS Roger Prévot) (92G02, Moisselles)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/8",
+    "archive_pending": true,
+    "sha256": "0e0bce59df0a4916b9ba282df327ca1b11a54c86da896d15bd7a52034d92d79f",
+    "file": "eps-roger-prevot-8-2026.html"
+  },
+  "eps-roger-prevot-16": {
+    "name": "Page « CMP » (92G03, Clichy), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CMP adultes de Clichy (92G03, Clichy)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/16",
+    "archive_pending": true,
+    "sha256": "db720a7ac2c4ad78408513bc8a5cd33319500f21b5508407b783034b893e559d",
+    "file": "eps-roger-prevot-16-2026.html",
+    "replace": true
+  },
+  "eps-roger-prevot-18": {
+    "name": "Page « CATTG » (92G03, Clichy), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CATTG (92G03, Clichy)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/18",
+    "archive_pending": true,
+    "sha256": "75961e74c1be615c085458e7a8faf8f99ccd0dfd863a58184e87592e090cb0e5",
+    "file": "eps-roger-prevot-18-2026.html"
+  },
+  "eps-roger-prevot-17": {
+    "name": "Page « UNITE ACCUEIL PARENTS/ENFANTS » (92G03, Clichy), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Unité d'accueil parents/enfants (92G03, Clichy)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/17",
+    "archive_pending": true,
+    "sha256": "31d2b9d5801f366edd8d481636d40556a01c2ff7b5eb88d24c5f8d910825bfb6",
+    "file": "eps-roger-prevot-17-2026.html"
+  },
+  "eps-roger-prevot-14": {
+    "name": "Page « Hôpital de jour » (92G03, Clichy), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Hôpital de jour « Le Chemin » (92G03, Clichy)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/14",
+    "archive_pending": true,
+    "sha256": "c408d65e576aa13eadbc43976d62cfc96ff3df215ceccea68b128c5b455078ad",
+    "file": "eps-roger-prevot-14-2026.html"
+  },
+  "eps-roger-prevot-15": {
+    "name": "Page « Hôpital de jour psychogériatrique » (92G03, Clichy), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Hôpital de jour gérontopsychiatrique « L'Olivier » (92G03, Clichy)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/15",
+    "archive_pending": true,
+    "sha256": "f8eb9c205c2c0ae6cf79a861aacaa7b074dfc55cb4cf6ddcb273fce14be47749",
+    "file": "eps-roger-prevot-15-2026.html"
+  },
+  "eps-roger-prevot-13": {
+    "name": "Page « EPS Roger Prévot - Hospitalisation à temps complet » (92G03, Moisselles), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Hospitalisation à temps complet (EPS Roger Prévot) (92G03, Moisselles)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/13",
+    "archive_pending": true,
+    "sha256": "bcd53d80667eee834b064eaee32b0a547beffd3c7b37f9917552388a49ee91be",
+    "file": "eps-roger-prevot-13-2026.html"
+  },
+  "eps-roger-prevot-22": {
+    "name": "Page « CATTG » (92G04, Levallois-Perret), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CATTG (92G04, Levallois-Perret)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/22",
+    "archive_pending": true,
+    "sha256": "20be8729bd04ab6db72818cfd09f7af61ae10f0fcceeed28f2205378a54ebbe8",
+    "file": "eps-roger-prevot-22-2026.html"
+  },
+  "eps-roger-prevot-20": {
+    "name": "Page « Hôpital de jour » (92G04, Levallois-Perret), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Hôpital de jour (92G04, Levallois-Perret)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/20",
+    "archive_pending": true,
+    "sha256": "758ffe09376214535f5ed54798eefb85b381caf671b9f7c7561875e0ca72944b",
+    "file": "eps-roger-prevot-20-2026.html"
+  },
+  "eps-roger-prevot-19": {
+    "name": "Page « EPS Roger Prévot - Hospitalisation à temps complet » (92G04, Moisselles), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Hospitalisation à temps complet (EPS Roger Prévot) (92G04, Moisselles)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/19",
+    "archive_pending": true,
+    "sha256": "fd21cd017bd9a014b4b8ede27542edb5a8963f6731d7505d3634ce1bf5083be4",
+    "file": "eps-roger-prevot-19-2026.html"
+  },
+  "eps-roger-prevot-26": {
+    "name": "Page « CATTG \"restau psy\" » (92G05, La Garenne-Colombes), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CATTG « restau psy » (92G05, La Garenne-Colombes)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/26",
+    "archive_pending": true,
+    "sha256": "aa28f7b1a1b474a04ebe1b2b1e362e480f4e75c4d933b4416bdee8987ed11fdf",
+    "file": "eps-roger-prevot-26-2026.html"
+  },
+  "eps-roger-prevot-24": {
+    "name": "Page « HOPITAL DE JOUR » (92G05, La Garenne-Colombes), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Hôpital de jour (92G05, La Garenne-Colombes)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/24",
+    "archive_pending": true,
+    "sha256": "affa0f8f38f98c53149cb4cf212b4c23bf6b6faf08529fea7c92dab8e74b2d20",
+    "file": "eps-roger-prevot-24-2026.html"
+  },
+  "eps-roger-prevot-23": {
+    "name": "Page « EPS Roger Prévot au CASH de Nanterre - Hospitalisation à temps complet » (92G05, Nanterre), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Hospitalisation à temps complet (EPS Roger Prévot au CASH de Nanterre) (92G05, Nanterre)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/23",
+    "archive_pending": true,
+    "sha256": "cf91215ee7ce5c47ac35b38a3a4a08be62fb98d8ef3d15966c06c1aea343726c",
+    "file": "eps-roger-prevot-23-2026.html"
+  },
+  "eps-roger-prevot-37": {
+    "name": "Page « EPS Roger Prévot Foyer Postcure - Hospitalisation à temps complet » (92G05, Moisselles), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Foyer de postcure (EPS Roger Prévot) (92G05, Moisselles)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/37",
+    "archive_pending": true,
+    "sha256": "e5dbe50221f30183107d07211172c5cf631e10ddfb22afd5a6763daf77f5da93",
+    "file": "eps-roger-prevot-37-2026.html"
+  },
+  "eps-roger-prevot-28": {
+    "name": "Page « CMP » (92I01, Villeneuve-la-Garenne), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CMP enfants de Villeneuve-la-Garenne (92I01, Villeneuve-la-Garenne)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/28",
+    "archive_pending": true,
+    "sha256": "96c489f01674d0d83943dc358599aca1a637da2bbbcc52cbfaa0e9307ec5ac89",
+    "file": "eps-roger-prevot-28-2026.html",
+    "replace": true
+  },
+  "eps-roger-prevot-29": {
+    "name": "Page « CMP » (92I01, Gennevilliers, rue des Petites Murailles), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CMP enfants des Petites Murailles (92I01, Gennevilliers, rue des Petites Murailles)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/29",
+    "archive_pending": true,
+    "sha256": "f71af63be9882f87be782d93c6e97dea4a1f3cdd4524a09c864ae62cba0f9ee5",
+    "file": "eps-roger-prevot-29-2026.html"
+  },
+  "eps-roger-prevot-30": {
+    "name": "Page « CMP » (92I01, Gennevilliers, rue Danton), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CMP enfants Danton (92I01, Gennevilliers, rue Danton)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/30",
+    "archive_pending": true,
+    "sha256": "4f79c0fb6703da95377467a3026f5ac181b66151d6c1c4d86f6cabd699ebc697",
+    "file": "eps-roger-prevot-30-2026.html"
+  },
+  "eps-roger-prevot-31": {
+    "name": "Page « CMP » (92I01, Asnières-sur-Seine), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CMP enfants d'Asnières-sur-Seine (92I01, Asnières-sur-Seine)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/31",
+    "archive_pending": true,
+    "sha256": "a190ea3fae3335c178a3d8af2ee7a3187c45228309431c6ff280cb41557fd029",
+    "file": "eps-roger-prevot-31-2026.html"
+  },
+  "eps-roger-prevot-32": {
+    "name": "Page « CMP » (92I01, Clichy), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CMP enfants de Clichy (92I01, Clichy)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/32",
+    "archive_pending": true,
+    "sha256": "608d90b407f6303fb38ed5a9241b1078dd6f8ff40e62b5b0f34aae72dabce721",
+    "file": "eps-roger-prevot-32-2026.html"
+  },
+  "eps-roger-prevot-33": {
+    "name": "Page « CMP » (92I01, Levallois-Perret), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CMP enfants de Levallois-Perret (92I01, Levallois-Perret)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/33",
+    "archive_pending": true,
+    "sha256": "b28982b9b2aadddce5ab4cd385ee68fde3b76771c7fc4c47a33341fdee94e087",
+    "file": "eps-roger-prevot-33-2026.html"
+  },
+  "eps-roger-prevot-34": {
+    "name": "Page « CATTP » (92I01, Asnières-sur-Seine), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, CATTP (92I01, Asnières-sur-Seine)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/34",
+    "archive_pending": true,
+    "sha256": "f5115e2c939cba1dc5ce898bce1602997ca7730fb2bae237fd1df21735cf3d97",
+    "file": "eps-roger-prevot-34-2026.html"
+  },
+  "eps-roger-prevot-35": {
+    "name": "Page « UNITE MEDICO PSYCHOLOGIQUE DE COORDINATION » (92I01, Gennevilliers), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Unité médico-psychologique de coordination (92I01, Gennevilliers)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/35",
+    "archive_pending": true,
+    "sha256": "6412f893d9af8a11eb2bb36c27af3c3a9431d0557ea958168f8fc1647da1da1b",
+    "file": "eps-roger-prevot-35-2026.html"
+  },
+  "eps-roger-prevot-36": {
+    "name": "Page « UNITE D'ACCUEIL THERAPEUTIQUE POUR ADOLESCENTS (UATA) » (92I01, Asnières-sur-Seine), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Unité d'accueil thérapeutique pour adolescents (UATA) (92I01, Asnières-sur-Seine)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/36",
+    "archive_pending": true,
+    "sha256": "495a1d7181243ed310ec4dc3601880592fe89e36cfb40a80bc3cf498d8123906",
+    "file": "eps-roger-prevot-36-2026.html"
+  },
+  "eps-roger-prevot-27": {
+    "name": "Page « HOPITAL DE JOUR ENFANTS » (92I01, Gennevilliers), site de l'EPS Roger Prévot, consultée en décembre 2026",
+    "title": "EPS Roger Prévot, Hôpital de jour enfants (92I01, Gennevilliers)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.eps-rogerprevot.fr/x/9/6/27",
+    "archive_pending": true,
+    "sha256": "c496c4980bc1311f94ab187329c8ea313ccfbf118daa1121b630a6b87b516578",
+    "file": "eps-roger-prevot-27-2026.html"
   },
   "ars92-annuaire-2026": {
     "name": "ARS Île-de-France, délégation des Hauts-de-Seine",

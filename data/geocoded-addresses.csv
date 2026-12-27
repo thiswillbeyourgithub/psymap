@@ -992,7 +992,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 37,"Rue des Ursulines, Amboise",47.40595,0.98105,0.96,street,Rue des Ursulines,37400,Amboise,,37003
 38,"1 allée du Docteur Calmette, 38130 Échirolles",45.14107,5.71757,0.90,housenumber,Allée Docteur Calmette,38130,Échirolles,,38151
 38,"1 bis rue de la Gare, 38120 Saint-Égrève",45.23467,5.67584,0.89,housenumber,rue de la gare,38120,Saint-Égrève,,38382
-38,"1 bis, rue des Thenevaux, 38350 La Mure",44.90498,5.79380,0.89,housenumber,Rue des Thenevaux,38350,La Mure,,38269
 38,"1 place Gambetta, 38210 Tullins",45.29903,5.48265,0.95,housenumber,Place Gambetta,38210,Tullins,,38517
 38,"1 place des Allobroges, 38200 Vienne",45.52076,4.87070,0.96,housenumber,Place des Allobroges,38200,Vienne,,38544
 38,"1 rue Charles Berty, 38380 Saint Laurent du Pont",45.38811,5.72990,0.96,housenumber,rue Charles Berty,38380,Saint-Laurent-du-Pont,,38412
@@ -1008,7 +1007,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"10, avenue du Grand Tissage, 38300 Bourgoin-Jallieu",45.59101,5.27533,0.96,housenumber,Avenue du Grand Tissage,38300,Bourgoin-Jallieu,,38053
 38,"10, rue Stalingrad, 38430 Moirans",45.32650,5.56699,0.79,street,Rue de Stalingrad,38430,Moirans,,38239
 38,"10, rue du Breuil, 38450 Vif",45.05461,5.66603,0.96,housenumber,Rue du Breuil,38450,Vif,,38545
-38,"111, rue General de Gaulle, 38220 Vizille",45.07706,5.77258,0.90,housenumber,Rue du Général de Gaulle,38220,Vizille,,38562
 38,"118, rue des Ifs, 38500 Coublevie",45.35263,5.61298,0.95,housenumber,Rue des Ifs,38500,Coublevie,,38133
 38,"12 rue du Polygone, 38450 Vif",45.05856,5.66873,0.96,housenumber,Rue du Polygone,38450,Vif,,38545
 38,"13 bis, rue de la Charite, 38200 Vienne",45.52536,4.87677,0.89,housenumber,Rue de la Charité,38200,Vienne,,38544
@@ -1998,7 +1996,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 72,"38, rue du Mans, 72240 Conlie",48.12051,-0.01353,0.85,street,Rue du Mans,72240,Conlie,,72089
 72,4 ter Bv Marie et Alexandre Oyon 72100 LE MANS,47.99468,0.18769,0.72,housenumber,Boulevard Marie et Alexandre Oyon,72100,Le Mans,,72181
 72,"5 Allée Saint-Martin, 72500 Montval-sur-Loir",47.69134,0.42028,0.70,housenumber,Allée Saint Martin Château-du-Loir,72500,Montval-sur-Loir,Château-du-Loir,72071
-72,"5, allée St Martin, 72500 Montval-sur-Loir",47.69134,0.42028,0.63,housenumber,Allée Saint Martin Château-du-Loir,72500,Montval-sur-Loir,Château-du-Loir,72071
 72,"56 av. Pierre Brûlé, 72400 LA FERTÉ BERNARD",48.18928,0.66290,0.84,housenumber,Avenue Pierre Brule,72400,La Ferté-Bernard,,72132
 72,"56, avenue Pierre Brule, 72400 La Ferté-Bernard",48.18928,0.66290,0.97,housenumber,Avenue Pierre Brule,72400,La Ferté-Bernard,,72132
 72,"La Martinière, 3 rue de la Martinière, 72300 SABLÉ SUR SARTHE",47.83950,-0.31244,0.96,housenumber,Rue de la Martinière,72300,Sablé-sur-Sarthe,,72264
@@ -3357,7 +3354,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"1, place du 14 juillet, 92240 Malakoff",48.81978,2.30123,0.96,housenumber,Place du 14 Juillet,92240,Malakoff,,92046
 92,"10 av. Jean Baptiste Clement, 92140 CLAMART",48.80040,2.26725,0.85,housenumber,Avenue Jean-baptiste Clément,92140,Clamart,,92023
 92,"10 av. Pierre Grenier, 92100 BOULOGNE-BILLANCOURT",48.82633,2.24921,0.87,housenumber,Avenue Pierre Grenier,92100,Boulogne-Billancourt,,92012
-92,"10 bis Grande rue Charles de, Gaulle 92600 ASNIÈRES",48.90702,2.28647,0.74,street,Grande Rue Charles de Gaulle,92600,Asnières-sur-Seine,,92004
+92,10 bis grande rue Charles de Gaulle 92600 Asnières sur Seine,48.90702,2.28647,0.87,street,Grande Rue Charles de Gaulle,92600,Asnières-sur-Seine,,92004
 92,"10 boulevard des Frères Vigouroux, 92140 CLAMART",48.81289,2.27352,0.97,housenumber,Boulevard des Frères Vigouroux,92140,Clamart,,92023
 92,"10 place des Provinces, 92170 VANVES",48.82593,2.29412,0.87,locality,,92170,Vanves,,92075
 92,"10 rue Jean-Baptiste Lebon, 92000 NANTERRE",48.89124,2.19361,0.97,housenumber,Rue Jean-Baptiste Lebon,92000,Nanterre,,92050
@@ -3383,16 +3380,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,113 rue Pascal 92160 ANTONY,48.74173,2.31468,0.97,housenumber,Rue Pascal,92160,Antony,,92002
 92,"118 rue du Château, 92100 BOULOGNE-BILLANCOURT",48.84242,2.24070,0.98,housenumber,Rue du Château,92100,Boulogne-Billancourt,,92012
 92,"119 Grande Rue, 92310 SÈVRES",48.82160,2.20555,0.97,housenumber,Grande Rue,92310,Sèvres,,92072
-92,"12 Grande Rue Charles de Gaulle, 92600 Asnières-sur-Seine",48.90584,2.28687,0.98,housenumber,Grande Rue Charles de Gaulle,92600,Asnières-sur-Seine,,92004
-92,"12 Rue Fanny, 92110 Clichy",48.89949,2.31532,0.96,housenumber,Rue Fanny,92110,Clichy,,92024
 92,"12 bis Grande rue Charles de Gaulle, 92230 ASNIÈRES",48.90587,2.28685,0.70,housenumber,Grande Rue Charles de Gaulle,92600,Asnières-sur-Seine,,92004
+92,12 bis grande rue Charles de Gaulle 92600 Asnières sur Seine,48.90587,2.28685,0.93,housenumber,Grande Rue Charles de Gaulle,92600,Asnières-sur-Seine,,92004
+92,12 bis grande rue Charles de Gaulle 92600 Asnières-sur-Seine,48.90587,2.28685,0.93,housenumber,Grande Rue Charles de Gaulle,92600,Asnières-sur-Seine,,92004
 92,"12 rue Ernest Rena, 92310 SÈVRES",48.82042,2.21436,0.88,housenumber,Rue Ernest Renan,92310,Sèvres,,92072
 92,12 rue Fanny 92110 CLICHY,48.89949,2.31532,0.96,housenumber,Rue Fanny,92110,Clichy,,92024
-92,"12 rue Fanny, 92110 CLICHY",48.89949,2.31532,0.96,housenumber,Rue Fanny,92110,Clichy,,92024
-92,"12 rue Fanny, 92110 CLICHY-LA-GARENNE",48.89949,2.31532,0.68,housenumber,Rue Fanny,92110,Clichy,,92024
+92,12 rue Fanny 92110 Clichy,48.89949,2.31532,0.96,housenumber,Rue Fanny,92110,Clichy,,92024
 92,"12 rue Paul Vaillant Couturier, 92140 CLAMART",48.80201,2.26526,0.97,housenumber,Rue Paul Vaillant-couturier,92140,Clamart,,92023
 92,"12 rue de Bagneux, 92320 CHÂTILLON",48.79842,2.29272,0.97,housenumber,Rue de Bagneux,92320,Châtillon,,92020
-92,"12 rue de Fanny, 92110 CLICHY",48.89949,2.31532,0.86,housenumber,Rue Fanny,92110,Clichy,,92024
 92,12 rue des Monceaux - 92220 BAGNEUX,48.79376,2.30417,0.96,housenumber,Rue des Monceaux,92220,Bagneux,,92007
 92,"12 rue des Moulins à Vent, 92260 FONTENAY-AUX-ROSES",48.79498,2.27785,0.97,housenumber,Rue des Moulins à Vent,92260,Fontenay-aux-Roses,,92032
 92,"12 rue Émile-Landrin, 92100 BOULOGNE-BILLANCOURT",48.83530,2.24674,0.98,housenumber,Rue Emile Landrin,92100,Boulogne-Billancourt,,92012
@@ -3431,7 +3426,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"157 rue de la Porte de Trivaux, 92140 CLAMART",48.78991,2.25379,0.98,housenumber,Rue de la Porte de Trivaux,92140,Clamart,,92023
 92,"16 Grande Rue, 92310 SÈVRES",48.82643,2.21868,0.97,housenumber,Grande Rue,92310,Sèvres,,92072
 92,16 place des Victoires 92600 ASNIERES,48.91036,2.29174,0.77,housenumber,Place des Victoires,92600,Asnières-sur-Seine,,92004
-92,"16 place des Victoires, 92600 ASNIÈRES-SUR-SEINE",48.91036,2.29174,0.97,housenumber,Place des Victoires,92600,Asnières-sur-Seine,,92004
+92,16 place des Victoires 92600 Asnières-sur-Seine,48.91036,2.29174,0.97,housenumber,Place des Victoires,92600,Asnières-sur-Seine,,92004
 92,"17 Rue Moslard, 92700 Colombes",48.91631,2.23796,0.98,housenumber,Rue Moslard,92700,Colombes,,92025
 92,"17 av. de Verdun, 92330 SCEAUX",48.78016,2.29672,0.79,housenumber,Avenue de Verdun,92330,Sceaux,,92071
 92,17 rue Moslard 92700 COLOMBES,48.91631,2.23796,0.98,housenumber,Rue Moslard,92700,Colombes,,92025
@@ -3441,11 +3436,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"171 av. Georges Clemenceau, 92000 NANTERRE",48.88651,2.21349,0.86,housenumber,Avenue Georges Clemenceau,92000,Nanterre,,92050
 92,"1713, avenue Roger Salengro, 92370 Chaville",48.80761,2.18659,0.97,housenumber,Avenue Roger Salengro,92370,Chaville,,92022
 92,"178 rue des Renouillers, 92700 COLOMBES",48.92345,2.23602,0.98,housenumber,Rue des Renouillers,92700,Colombes,,92025
-92,"18 Rue des Petites Murailles, 92230 Gennevilliers",48.93187,2.29716,0.97,housenumber,Rue des Petites Murailles,92230,Gennevilliers,,92036
 92,"18 bd de l’Hôpital Stell, 92500 Rueil-Malmaison",48.87981,2.18531,0.82,housenumber,Boulevard de l'Hôpital Stell,92500,Rueil-Malmaison,,92063
 92,"18 rue Camille Pelletan, 92120 MONTROUGE",48.81678,2.30952,0.97,housenumber,Rue Camille Pelletan,92120,Montrouge,,92049
 92,"18 rue Gounod, 92210 SAINT-CLOUD",48.84291,2.21239,0.97,housenumber,Rue Gounod,92210,Saint-Cloud,,92064
 92,18 rue de l’Île-de-France 92140 CLAMART,48.78387,2.24545,0.97,housenumber,rue de l'île-de-france,92140,Clamart,,92023
+92,18 rue des Petites Murailles 92230 Gennevilliers,48.93187,2.29716,0.97,housenumber,Rue des Petites Murailles,92230,Gennevilliers,,92036
 92,"18 rue des Petites Murailles, 92230 GENNEVILLIERS",48.93187,2.29716,0.97,housenumber,Rue des Petites Murailles,92230,Gennevilliers,,92036
 92,"18, rue Camille Pelletan, 92120 Montrouge",48.81678,2.30952,0.97,housenumber,Rue Camille Pelletan,92120,Montrouge,,92049
 92,"18, rue de l'Île-de-France, 92140 Clamart",48.78387,2.24545,0.97,housenumber,rue de l'île-de-france,92140,Clamart,,92023
@@ -3453,16 +3448,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"19 rue du Val, 92190 MEUDON",48.81169,2.24608,0.97,housenumber,Rue du Val,92190,Meudon,,92048
 92,"19, rue Béranger, 92240 Malakoff",48.82086,2.30255,0.97,housenumber,Rue Béranger,92240,Malakoff,,92046
 92,"194 av. de Verdun, 92130 ISSY-LES-MOULINEAUX",48.81862,2.24549,0.86,housenumber,Avenue de Verdun,92130,Issy-les-Moulineaux,,92040
-92,"196 Boulevard Galliéni, 92390 Villeneuve-la-Garenne",48.93400,2.33283,0.97,housenumber,Boulevard Galliéni,92390,Villeneuve-la-Garenne,,92078
 92,"196 boulevard Gallieni, 92390 VILLENEUVE-LA-GARENNE",48.93400,2.33283,0.97,housenumber,Boulevard Galliéni,92390,Villeneuve-la-Garenne,,92078
+92,196 boulevard Galliéni 92390 Villeneuve-la-Garenne,48.93400,2.33283,0.97,housenumber,Boulevard Galliéni,92390,Villeneuve-la-Garenne,,92078
 92,"196 boulevard Galliéni, 92390 VILLENEUVE-LA-GARENNE",48.93400,2.33283,0.97,housenumber,Boulevard Galliéni,92390,Villeneuve-la-Garenne,,92078
 92,"198, avenue de Verdun, 92130 Issy-les-Moulineaux",48.81867,2.24524,0.98,housenumber,Avenue de Verdun,92130,Issy-les-Moulineaux,,92040
-92,"2 Rue Danton, 92230 Gennevilliers",48.91720,2.29774,0.97,housenumber,Rue Danton,92230,Gennevilliers,,92036
 92,"2 bis rue Cremieux, 92250 LA GARENNE-COLOMBES",48.90326,2.24700,0.90,housenumber,Rue Crémieux,92250,La Garenne-Colombes,,92035
 92,"2 passage Jacques Prévert, 92700 COLOMBES",48.92216,2.25235,0.96,housenumber,Passage Jacques Prévert,92700,Colombes,,92025
 92,2 rue Danton 92230 GENNEVILLIERS,48.91720,2.29774,0.97,housenumber,Rue Danton,92230,Gennevilliers,,92036
-92,"2 rue Danton, 92230 GENNEVILLIERS",48.91720,2.29774,0.97,housenumber,Rue Danton,92230,Gennevilliers,,92036
-92,"2 rue Danton, 92330 GENNEVILLIERS",48.91720,2.29774,0.91,housenumber,Rue Danton,92230,Gennevilliers,,92036
+92,2 rue Danton 92230 Gennevilliers,48.91720,2.29774,0.97,housenumber,Rue Danton,92230,Gennevilliers,,92036
 92,"2 rue Diderot, 92170 VANVES",48.81871,2.28682,0.97,housenumber,Rue Diderot,92170,Vanves,,92075
 92,"2 rue Gaston Paymal, 92100 CLICHY",48.90189,2.31084,0.91,housenumber,Rue Gaston Paymal,92110,Clichy,,92024
 92,"2 rue Pablo Neruda, 92220 BAGNEUX",48.79417,2.30324,0.96,housenumber,Rue Pablo Néruda,92220,Bagneux,,92007
@@ -3488,12 +3481,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,22 rue Fontaine Henri IV 92370 CHAVILLE,48.81152,2.19273,0.84,housenumber,Rue de la Fontaine Henri IV,92370,Chaville,,92022
 92,"22 rue Prosper Legouté, 92160 ANTONY",48.74767,2.29477,0.97,housenumber,Rue Prosper Legouté,92160,Antony,,92002
 92,"22, rue de la Fontaine Henri IV, 92370 Chaville",48.81152,2.19273,0.96,housenumber,Rue de la Fontaine Henri IV,92370,Chaville,,92022
+92,23 bis rue de Plaisance 92250 La Garenne-Colombes,48.90976,2.25100,0.92,housenumber,Rue de Plaisance,92250,La Garenne-Colombes,,92035
 92,"23 bis rue de Plaisance, 92250 LA GARENNE-COLOMBES",48.90976,2.25100,0.92,housenumber,Rue de Plaisance,92250,La Garenne-Colombes,,92035
 92,"23 rue Pradier, 92140 VILLE D'AVRAY",48.82901,2.19707,0.81,housenumber,Rue Pradier,92410,Ville-d'Avray,,92077
 92,"23 rue Pradier, 92140 VILLE D’AVRAY",48.82901,2.19707,0.81,housenumber,Rue Pradier,92410,Ville-d'Avray,,92077
 92,"23 rue Ravon, 92340 BOURG-LA-REINE",48.77936,2.31898,0.97,housenumber,Rue Ravon,92340,Bourg-la-Reine,,92014
 92,23 rue de Lénine 92000,48.88747,2.19670,0.41,housenumber,Avenue Vladimir Ilitch Lénine,92000,Nanterre,,92050
-92,"23 rue de Plaisance, 92250 LA GARENNE-COLOMBES",48.90987,2.25094,0.97,housenumber,Rue de Plaisance,92250,La Garenne-Colombes,,92035
 92,"24 av. du Docteur Calmette, 92140 CLAMART",48.81318,2.27034,0.84,housenumber,Avenue du Docteur Calmette,92140,Clamart,,92023
 92,"24 rue Charles Paradinas, 92110 CLICHY",48.90509,2.30583,0.97,housenumber,Rue Charles Paradinas,92110,Clichy,,92024
 92,"24 rue de la Paix, 92500 Rueil-Malmaison",48.87180,2.19657,0.97,housenumber,Rue de la Paix,92500,Rueil-Malmaison,,92063
@@ -3507,15 +3500,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"26 rue Auguste Rodin, 92310 SEVRES",48.82153,2.21511,0.96,housenumber,Rue Auguste Rodin,92310,Sèvres,,92072
 92,"26 rue Pradier, 92410 VILLE D’AVRAY",48.82895,2.19665,0.96,housenumber,Rue Pradier,92410,Ville-d'Avray,,92077
 92,"26 rue du Pere Komitas, 92370 CHAVILLE",48.80907,2.18436,0.97,housenumber,Rue du Père Komitas,92370,Chaville,,92022
-92,"27 Rue Pierre Bérégovoy, 92110 Clichy",48.90473,2.30018,0.97,housenumber,Rue Pierre Bérégovoy,92110,Clichy,,92024
 92,"27 bis av. Victor Cresson, 92130 ISSY-LES-MOULINEAUX",48.82284,2.26921,0.83,housenumber,Avenue Victor Cresson,92130,Issy-les-Moulineaux,,92040
 92,27 rue Bérégovoy 92110 CLICHY,48.90473,2.30018,0.79,housenumber,Rue Pierre Bérégovoy,92110,Clichy,,92024
 92,"27 rue Joseph Lahuec, 92290 CHÂTENAY-MALABRY",48.76088,2.27606,0.97,housenumber,Rue Joseph Lahuec,92290,Châtenay-Malabry,,92019
 92,"27 rue Michelet, 92000 NANTERRE",48.89449,2.18833,0.81,housenumber,Rue Jules Michelet,92000,Nanterre,,92050
+92,27 rue Pierre Bérégovoy 92110 Clichy,48.90473,2.30018,0.97,housenumber,Rue Pierre Bérégovoy,92110,Clichy,,92024
 92,"27 rue de la Paix, 92000 NANTERRE",48.88769,2.22375,0.97,housenumber,Rue de la Paix,92000,Nanterre,,92050
 92,"27, avenue Léon Blum, 92350 Le Plessis-Robinson",48.77378,2.25337,0.97,housenumber,Avenue Léon Blum,92350,Le Plessis-Robinson,,92060
 92,"28 rue Pradier, 92410 VILLE D’AVRAY",48.82894,2.19667,0.96,housenumber,Rue Pradier,92410,Ville-d'Avray,,92077
-92,"29 Rue Jean Jaurès, 92230 Gennevilliers",48.93075,2.29511,0.97,housenumber,Rue Jean Jaurès,92230,Gennevilliers,,92036
 92,29 rue Jean Jaurès 92230 GENNEVILLIERS,48.93075,2.29511,0.97,housenumber,Rue Jean Jaurès,92230,Gennevilliers,,92036
 92,"29 rue Jean Jaurès, 92230 GENNEVILLIERS",48.93075,2.29511,0.97,housenumber,Rue Jean Jaurès,92230,Gennevilliers,,92036
 92,"29 rue Paul Rivet, 92350 LE PLESSIS-ROBINSON",48.78417,2.25872,0.96,housenumber,Rue Paul Rivet,92350,Le Plessis-Robinson,,92060
@@ -3525,8 +3517,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"3 av. Caroline, 92210 SAINT-CLOUD",48.85190,2.21339,0.80,housenumber,Avenue Caroline,92210,Saint-Cloud,,92064
 92,"3 av. de Garlande, 92220 BAGNEUX",48.79886,2.30124,0.81,housenumber,Avenue de Garlande,92220,Bagneux,,92007
 92,"3 av. de l’Europe, 92300 LEVALLOIS-PERRET",48.89680,2.28335,0.84,housenumber,Avenue de l'Europe,92300,Levallois-Perret,,92044
+92,3 avenue du Dr Fleming 92600 Asnières-sur-Seine,48.93172,2.28132,0.85,housenumber,Avenue du Docteur Fleming,92600,Asnières-sur-Seine,,92004
 92,"3 bis rue Chevreul, 92150 Suresnes",48.86660,2.22369,0.88,housenumber,Rue Chevreul,92150,Suresnes,,92073
-92,"3 bis rue de l'Aigle, 92250 LA GARENNE-COLOMBES",48.91064,2.25396,0.91,housenumber,Rue de l'Aigle,92250,La Garenne-Colombes,,92035
 92,"3 bis rue de l'Aigle, 92250 La Garenne-Colombes",48.91064,2.25396,0.91,housenumber,Rue de l'Aigle,92250,La Garenne-Colombes,,92035
 92,"3 bis rue de l’Aigle, 92250 LA GARENNE-COLOMBES",48.91064,2.25396,0.91,housenumber,Rue de l'Aigle,92250,La Garenne-Colombes,,92035
 92,"3 place Silly, 92211 SAINT-CLOUD CEDEX",48.84385,2.21816,0.78,housenumber,Place de Silly,92210,Saint-Cloud,,92064
@@ -3550,10 +3542,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"34 avenue Albert 1er, 92500 Rueil-Malmaison",48.88228,2.17742,0.98,housenumber,Avenue Albert 1er,92500,Rueil-Malmaison,,92063
 92,"35 boulevard Gambetta, 92130 ISSY-LES-MOULINEAUX",48.82750,2.27796,0.97,housenumber,Boulevard Gambetta,92130,Issy-les-Moulineaux,,92040
 92,"35 rue Georges Sorel, 92100 BOULOGNE-BILLANCOURT",48.83489,2.24099,0.97,housenumber,Rue Georges Sorel,92100,Boulogne-Billancourt,,92012
-92,"35 rue Robert Dupont, 92600 ASNIÈRES-SUR-SEINE",48.92075,2.28267,0.98,housenumber,Rue Robert Dupont,92600,Asnières-sur-Seine,,92004
-92,"36 Quai d’Asnières, 92390 Villeneuve-la-Garenne",48.93262,2.33555,0.97,housenumber,Quai d'Asnières,92390,Villeneuve-la-Garenne,,92078
+92,35 rue Robert Dupont 92600 Asnières-sur-Seine,48.92075,2.28267,0.98,housenumber,Rue Robert Dupont,92600,Asnières-sur-Seine,,92004
 92,"36 av. Thierry, 92410 VILLE D’AVRAY",48.82787,2.17804,0.82,housenumber,Avenue Thierry,92410,Ville-d'Avray,,92077
 92,"36 boulevard du Général Leclerc, 92205 NEUILLY-SUR-SEINE",48.89070,2.26180,0.91,housenumber,Boulevard du Général Leclerc,92200,Neuilly-sur-Seine,,92051
+92,36 quai d'Asnières 92390 Villeneuve-la-Garenne,48.93262,2.33555,0.97,housenumber,Quai d'Asnières,92390,Villeneuve-la-Garenne,,92078
 92,"36 quai d’Asnières, 92390 VILLENEUVE-LA-GARENNE",48.93262,2.33555,0.97,housenumber,Quai d'Asnières,92390,Villeneuve-la-Garenne,,92078
 92,36 rue Jean Bleuzen - 92170 VANVES,48.82141,2.29306,0.97,housenumber,Rue Jean Bleuzen,92170,Vanves,,92075
 92,"36 rue du Colonel Candelot, 92340 BOURG-LA-REINE",48.77935,2.30795,0.96,housenumber,Rue du Colonel Candelot,92340,Bourg-la-Reine,,92014
@@ -3570,6 +3562,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"4 parvis Corentin Celton, 92130 ISSY-LES-MOULINEAUX",48.82820,2.27942,0.96,housenumber,Parvis Corentin Celton,92130,Issy-les-Moulineaux,,92040
 92,"4 passage Georges Hany, 92000 NANTERRE",48.89085,2.19325,0.97,housenumber,Passage Georges Hany,92000,Nanterre,,92050
 92,"4 place du Village,, Parc des Barbanniers, 92230 GENNEVILLIERS",48.93570,2.30415,0.88,housenumber,Place du Village des Barbanniers,92230,Gennevilliers,,92036
+92,4 rue Danton 92230 Gennevilliers,48.91726,2.29785,0.97,housenumber,Rue Danton,92230,Gennevilliers,,92036
 92,"4 rue Pablo Neruda, 92220 BAGNEUX",48.79376,2.30351,0.96,housenumber,Rue Pablo Néruda,92220,Bagneux,,92007
 92,"4 rue Pierre Dupont, 92150 SURESNES",48.86751,2.22519,0.97,housenumber,Rue Pierre Dupont,92150,Suresnes,,92073
 92,"40 rue Henri de la Touche, 92290 CHÂTENAY-MALABRY",48.76952,2.25175,0.91,housenumber,Rue Henri de Latouche,92290,Châtenay-Malabry,,92019
@@ -3579,6 +3572,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,403 av. de la République 92000,48.91263,2.22322,0.81,housenumber,Avenue de la République,92000,Nanterre,,92050
 92,"403 av. de la République, 92000 NANTERRE",48.91263,2.22322,0.85,housenumber,Avenue de la République,92000,Nanterre,,92050
 92,"403 av. de la République, 92014 NANTERRE",48.91263,2.22322,0.74,housenumber,Avenue de la République,92000,Nanterre,,92050
+92,403 avenue de la République 92014 Nanterre,48.91263,2.22322,0.85,housenumber,Avenue de la République,92000,Nanterre,,92050
 92,"41 rue Kilford, 92400 Courbevoie",48.90111,2.25373,0.97,housenumber,Rue Kilford,92400,Courbevoie,,92026
 92,"41 rue de Plaisance, 92250 LA GARENNE-COLOMBES",48.90822,2.25187,0.97,housenumber,Rue de Plaisance,92250,La Garenne-Colombes,,92035
 92,"41 rue de Saint Denis, 92100 BOULOGNE-BILLANCOURT",48.84604,2.23251,0.92,housenumber,Rue Saint-Denis,92100,Boulogne-Billancourt,,92012
@@ -3596,8 +3590,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"47 avenue Jean Jaurès, 92150 Suresnes",48.86569,2.20262,0.97,housenumber,Avenue Jean Jaurès,92150,Suresnes,,92073
 92,"48 av. Victor Hugo, 92220 BAGNEUX",48.80458,2.32205,0.73,street,Avenue Victor Hugo,92220,Bagneux,,92007
 92,"48-50 av. Victor Hugo, 92220 BAGNEUX",48.80458,2.32205,0.68,street,Avenue Victor Hugo,92220,Bagneux,,92007
-92,"5 Avenue du Docteur Fleming, 92600 Asnières-sur-Seine",48.93198,2.28164,0.97,housenumber,Avenue du Docteur Fleming,92600,Asnières-sur-Seine,,92004
-92,"5 Rue Rabelais, 92600 Asnières-sur-Seine",48.91324,2.29071,0.97,housenumber,Rue Rabelais,92600,Asnières-sur-Seine,,92004
 92,5 av. du Dr Fleming 92600 ASNIÈRES,48.93198,2.28164,0.58,housenumber,Avenue du Docteur Fleming,92600,Asnières-sur-Seine,,92004
 92,"5 boulevard Edgard Quinet, 92700 COLOMBES",48.92328,2.24934,0.90,housenumber,Boulevard Edgar Quinet,92700,Colombes,,92025
 92,"5 boulevard du Sud-Est, 92000 Nanterre",48.88904,2.19783,0.97,housenumber,Boulevard du Sud-Est,92000,Nanterre,,92050
@@ -3607,16 +3599,18 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"5 rue Michelet, 92150 SURESNES",48.87674,2.23204,0.97,housenumber,Rue Michelet,92150,Suresnes,,92073
 92,"5 rue Michelet, 92150 Suresnes",48.87674,2.23204,0.97,housenumber,Rue Michelet,92150,Suresnes,,92073
 92,5 rue Rabelais 92600 ASNIÈRES,48.91324,2.29071,0.73,housenumber,Rue Rabelais,92600,Asnières-sur-Seine,,92004
+92,5 rue Rabelais 92600 Asnières-sur-Seine,48.91324,2.29071,0.97,housenumber,Rue Rabelais,92600,Asnières-sur-Seine,,92004
 92,5 rue Rollin 92210 SAINT-CLOUD,48.84064,2.20190,0.78,housenumber,Rue Gaston Rollin,92210,Saint-Cloud,,92064
 92,"5 rue du Général Cordonnier, 92200 NEUILLY-SUR-SEINE",48.88374,2.27479,0.97,housenumber,Rue du General Cordonnier,92200,Neuilly-sur-Seine,,92051
 92,"5, rue Avaulée, 92240 Malakoff",48.81634,2.29205,0.97,housenumber,Rue Avaulée,92240,Malakoff,,92046
 92,"5, rue Michelet, 92150 Suresnes",48.87674,2.23204,0.97,housenumber,Rue Michelet,92150,Suresnes,,92073
-92,"5/7 rue Foucault, 92110 CLICHY",48.90116,2.31224,0.90,housenumber,Rue Foucault,92110,Clichy,,92024
+92,5/7 rue Foucault 92110 Clichy,48.90116,2.31224,0.90,housenumber,Rue Foucault,92110,Clichy,,92024
 92,"50, rue des Abondances, 92100 Boulogne-Billancourt",48.84585,2.23021,0.98,housenumber,Rue des Abondances,92100,Boulogne-Billancourt,,92012
 92,"50-52 rue Reinhardt, 92100 BOULOGNE-BILLANCOURT",48.83448,2.23344,0.92,housenumber,Rue Reinhardt,92100,Boulogne-Billancourt,,92012
 92,"50-52 rue Reinhardt, 92100 Boulogne-Billancourt",48.83448,2.23344,0.92,housenumber,Rue Reinhardt,92100,Boulogne-Billancourt,,92012
 92,"51 rue de Louveau, 92320 CHÂTILLON",48.80356,2.29579,0.88,housenumber,Rue Louveau,92320,Châtillon,,92020
-92,"52 rue de Paris, 95570 MOISSELLES",49.05020,2.33568,0.96,housenumber,Rue de Paris,95570,Moisselles,,95409
+92,52 rue de Paris 95570 Moisselles,49.05020,2.33568,0.96,housenumber,Rue de Paris,95570,Moisselles,,95409
+92,"52, rue de Paris 95570 Moisselles",49.05020,2.33568,0.96,housenumber,Rue de Paris,95570,Moisselles,,95409
 92,"55 rue d’Aguesseau, 92100 BOULOGNE-BILLANCOURT",48.84216,2.23694,0.98,housenumber,Rue d'Aguesseau,92100,Boulogne-Billancourt,,92012
 92,"57 rue Denfert Rochereau, 92100 BOULOGNE-BILLANCOURT",48.84423,2.24541,0.92,street,Rue Denfert-Rochereau,92100,Boulogne-Billancourt,,92012
 92,"57 rue de la Concorde, 92600 ASNIÈRES-SUR-SEINE",48.91349,2.28982,0.97,housenumber,Rue de la Concorde,92600,Asnières-sur-Seine,,92004
@@ -3625,7 +3619,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"6 av. Lénine, 92000 NANTERRE",48.88755,2.19893,0.54,housenumber,Avenue Vladimir Ilitch Lénine,92000,Nanterre,,92050
 92,"6 place du Marché, 92110 CLICHY",48.90281,2.30335,0.90,street,Place du Marché,92110,Clichy,,92024
 92,"6 rue Antoine Petit, 92260 FONTENAY-AUX-ROSES",48.78914,2.28808,0.96,housenumber,Rue Antoine Petit,92260,Fontenay-aux-Roses,,92032
-92,"6 rue Danton, 92230 GENNEVILLIERS",48.91751,2.29822,0.97,housenumber,Rue Danton,92230,Gennevilliers,,92036
+92,6 rue Danton 92230 Gennevilliers,48.91751,2.29822,0.97,housenumber,Rue Danton,92230,Gennevilliers,,92036
 92,"6 rue Ledru Rollin, 92260 FONTENAY-AUX-ROSES",48.79324,2.28427,0.97,housenumber,Rue Ledru Rollin,92260,Fontenay-aux-Roses,,92032
 92,"6 rue des Alouettes, 92000 NANTERRE",48.88397,2.21250,0.92,street,Rue des Alouettes,92000,Nanterre,,92050
 92,"6 rue du 11 novembre 1918, 92700 COLOMBES",48.92264,2.25352,0.96,housenumber,Rue du 11 Novembre 1918,92700,Colombes,,92025
@@ -3640,13 +3634,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"64 rue des Meuniers, 92220 Bagneux",48.79780,2.31497,0.97,housenumber,Rue des Meuniers,92220,Bagneux,,92007
 92,"64 rue du Fond De La Noue, 92390 VILLENEUVE-LA-GARENNE",48.93420,2.32820,0.97,housenumber,Rue du Fond de la Noue,92390,Villeneuve-la-Garenne,,92078
 92,"66 rue Pierre Timbaud, 92230 GENNEVILLIERS",48.93402,2.29618,0.87,housenumber,rue jean-pierre timbaud,92230,Gennevilliers,,92036
-92,"7 Rue Camille Desmoulins, 92300 Levallois-Perret",48.88885,2.28432,0.97,housenumber,Rue Camille Desmoulins,92300,Levallois-Perret,,92044
 92,"7 allée de Verrières, 92290 CHÂTENAY-MALABRY",48.77172,2.25826,0.97,housenumber,Allée de Verrières,92290,Châtenay-Malabry,,92019
 92,7 rue Amaury Duval 92120 MONTROUGE,48.81702,2.32391,0.96,housenumber,Rue Amaury Duval,92120,Montrouge,,92049
 92,"7 rue Armory du Val, 92120 MONTROUGE",48.81702,2.32391,0.71,housenumber,Rue Amaury Duval,92120,Montrouge,,92049
+92,7 rue Camille Desmoulins 92300 Levallois-Perret,48.88885,2.28432,0.97,housenumber,Rue Camille Desmoulins,92300,Levallois-Perret,,92044
 92,"7 rue Camille Desmoulins, 92300 LEVALLOIS-PERRET",48.88885,2.28432,0.97,housenumber,Rue Camille Desmoulins,92300,Levallois-Perret,,92044
 92,7 rue Clara Zetkin 92230 Gennevilliers,48.91920,2.29636,0.96,housenumber,Rue Clara Zetkin,92230,Gennevilliers,,92036
-92,"7 rue Clara Zetkin, 92230 GENNEVILLIERS",48.91920,2.29636,0.96,housenumber,Rue Clara Zetkin,92230,Gennevilliers,,92036
 92,"7 rue Voltaire, 92800 PUTEAUX",48.87649,2.23802,0.97,housenumber,Rue Voltaire,92800,Puteaux,,92062
 92,"7 square Robinson, 92330 SCEAUX",48.77945,2.28222,0.96,housenumber,Square Robinson,92330,Sceaux,,92071
 92,"7, rue Amaury Duval, 92120 Montrouge",48.81702,2.32391,0.96,housenumber,Rue Amaury Duval,92120,Montrouge,,92049
@@ -3668,6 +3661,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,85 av. du Général Leclerc 92340,48.78149,2.31664,0.81,housenumber,Avenue du Général Leclerc,92340,Bourg-la-Reine,,92014
 92,"85 bis av. Albert 1er, 92500 RUEIL-MALMAISON",48.88411,2.17401,0.80,housenumber,Avenue Albert 1er,92500,Rueil-Malmaison,,92063
 92,"86 rue du President Wilson, 92300 LEVALLOIS-PERRET",48.89486,2.28798,0.98,housenumber,Rue du President Wilson,92300,Levallois-Perret,,92044
+92,86 rue du Président Wilson 92300 Levallois-Perret,48.89486,2.28798,0.98,housenumber,Rue du President Wilson,92300,Levallois-Perret,,92044
 92,"86 rue du Président Wilson, 92300 LEVALLOIS-PERRET",48.89486,2.28798,0.98,housenumber,Rue du President Wilson,92300,Levallois-Perret,,92044
 92,"86 rue du Président Wilson, 92300 Levallois-Perret",48.89486,2.28798,0.86,housenumber,Rue du President Wilson,92300,Levallois-Perret,,92044
 92,"87 rue Jules Guesde, 92300 LEVALLOIS-PERRET",48.89567,2.29042,0.98,housenumber,Rue Jules Guesde,92300,Levallois-Perret,,92044
@@ -3682,7 +3676,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"95 rue Youri Gagarine, 92700 COLOMBES",48.92428,2.24163,0.97,housenumber,Rue Youri Gagarine,92700,Colombes,,92025
 92,"95 rue Youri Gagarine, 92700 Colombes",48.92428,2.24163,0.97,housenumber,Rue Youri Gagarine,92700,Colombes,,92025
 92,99 boulevard Victor Hugo 92110 CLICHY,48.90118,2.31627,0.98,housenumber,Boulevard Victor Hugo,92110,Clichy,,92024
-92,"99 boulevard Victor Hugo, 92110 CLICHY",48.90118,2.31627,0.98,housenumber,Boulevard Victor Hugo,92110,Clichy,,92024
+92,99 boulevard Victor Hugo 92110 Clichy,48.90118,2.31627,0.98,housenumber,Boulevard Victor Hugo,92110,Clichy,,92024
 92,"Bâtiment Delory (1er étage), 24 bis av. André-Morizet, 92100 BOULOGNE-BILLANCOURT",48.83530,2.24099,0.62,housenumber,Avenue André Morizet,92100,Boulogne-Billancourt,,92012
 92,"Bâtiment Delory (1er étage), 24 bis, avenue André-Morizet, 92100 BOULOGNE-BILLANCOURT",48.83530,2.24099,0.65,housenumber,Avenue André Morizet,92100,Boulogne-Billancourt,,92012
 92,"Bâtiment G, 1 rue du Petit Clamart, 78140 Vélizy-Villacoublay",48.78255,2.22544,0.96,housenumber,Rue du Petit-Clamart,78140,Vélizy-Villacoublay,,78640
