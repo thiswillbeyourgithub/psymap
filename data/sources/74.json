@@ -76,13 +76,12 @@
     "doc": "epsm74-cmp-evian: transcribed_cmps.py (Haute-Savoie, web page, keep_finess).",
     "name": "EPSM de la Haute-Savoie",
     "title": "CMP d'Évian-les-Bains",
-    "edition": "juin 2026",
+    "edition": "consultée en décembre 2026",
     "url": "https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-evian-les-bains-24",
-    "archive": "https://web.archive.org/web/20260609205917id_/https://www.ch-epsm74.org/etablissements/centre-medico-psychologique-evian-les-bains-24",
-    "pinned": "archive",
-    "sha256": "892bbfda929c6ea47ee2da8af3ebce7d16e7ef4c0a91c19544a657ad3a46eb0c",
-    "file": "epsm74-cmp-evian-2026.html",
-    "keep_finess": true
+    "sha256": "9a806f6a43e094fe1e7dc306546a650e13f54f9cf880d0e953a31c3c15ad8bd8",
+    "file": "epsm74-cmp-evian-2026-12.html",
+    "keep_finess": true,
+    "archive_pending": true
   },
   "epsm74-cmp-cluses": {
     "doc": "epsm74-cmp-cluses: transcribed_cmps.py (Haute-Savoie, web page, keep_finess).",
@@ -248,6 +247,72 @@
     "pinned": "archive",
     "sha256": "c201aaf2376e8d6742654cd4a9acc623201680b07a32b96f30c2895258edbbd1",
     "file": "epsm74-corolle-bonneville-2026.html",
+    "keep_finess": true
+  },
+  "epsm74-cattg-bonneville": {
+    "doc": "epsm74-cattg-bonneville: transcribed_cmps.py (Haute-Savoie, web page, keep_finess).",
+    "name": "Page « CATTG de Bonneville », site de l'EPSM de la Haute-Savoie, consultée en décembre 2026",
+    "title": "EPSM de la Haute-Savoie, CATTG de Bonneville",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-epsm74.org/etablissements/centre-dactivites-therapeutiques-et-de-temps-de-groupe-booneville-8",
+    "archive_pending": true,
+    "sha256": "215d77503e91e915f89b61bc1ac8e7b1237cecee0105c1bc96db596e968d09d6",
+    "file": "epsm74-cattg-bonneville-2026.html",
+    "keep_finess": true
+  },
+  "epsm74-cattg-cluses": {
+    "doc": "epsm74-cattg-cluses: transcribed_cmps.py (Haute-Savoie, web page, keep_finess).",
+    "name": "Page « CATTG de Cluses », site de l'EPSM de la Haute-Savoie, consultée en décembre 2026",
+    "title": "EPSM de la Haute-Savoie, CATTG de Cluses",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-epsm74.org/etablissements/centre-dactivites-therapeutiques-et-de-temps-de-groupe-cluses-19",
+    "archive_pending": true,
+    "sha256": "c09fb6442b77052aab4d213265d804e5dfe6f6f5377c707bc1fa3b39de488d65",
+    "file": "epsm74-cattg-cluses-2026.html",
+    "keep_finess": true
+  },
+  "epsm74-cattg-ados-vetraz": {
+    "doc": "epsm74-cattg-ados-vetraz: transcribed_cmps.py (Haute-Savoie, web page, keep_finess).",
+    "name": "Page « CATTG Ados de Vétraz-Monthoux », site de l'EPSM de la Haute-Savoie, consultée en décembre 2026",
+    "title": "EPSM de la Haute-Savoie, CATTG Ados de Vétraz-Monthoux",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-epsm74.org/etablissements/centre-dactivites-therapeutiques-et-de-temps-de-groupe-adolescents-vetraz-monthoux-36",
+    "archive_pending": true,
+    "sha256": "6e2040bbd3a6fbb832b63f4e67f3e66bc79267bdadaaac7932eec1453ca54698",
+    "file": "epsm74-cattg-ados-vetraz-2026.html",
+    "keep_finess": true
+  },
+  "epsm74-cattg-ados-thonon": {
+    "doc": "epsm74-cattg-ados-thonon: transcribed_cmps.py (Haute-Savoie, web page, keep_finess).",
+    "name": "Page « CATTG Ados de Thonon-les-Bains », site de l'EPSM de la Haute-Savoie, consultée en décembre 2026",
+    "title": "EPSM de la Haute-Savoie, CATTG Ados de Thonon-les-Bains",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-epsm74.org/etablissements/centre-dactivites-therapeutiques-et-de-temps-de-groupe-adolescents-thonon-les-bains-49",
+    "archive_pending": true,
+    "sha256": "01d22fd298330a0a3ab4c8c02e0b1abe945245df61a9f9477ffbe8b318d3ae82",
+    "file": "epsm74-cattg-ados-thonon-2026.html",
+    "keep_finess": true
+  },
+  "epsm74-cattgi-sallanches": {
+    "doc": "epsm74-cattgi-sallanches: transcribed_cmps.py (Haute-Savoie, web page, keep_finess).",
+    "name": "Page « CATTGI de Sallanches », site de l'EPSM de la Haute-Savoie, consultée en décembre 2026",
+    "title": "EPSM de la Haute-Savoie, CATTGI de Sallanches",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-epsm74.org/etablissements/centre-dactivites-therapeutiques-et-de-temps-de-groupe-infanto-juvenile-sallanches-42",
+    "archive_pending": true,
+    "sha256": "558ddd7355e91df3f242cab1c9172d590a3128fc94cc7986acff42a378e8d87a",
+    "file": "epsm74-cattgi-sallanches-2026.html",
+    "keep_finess": true
+  },
+  "epsm74-cattgi-cluses": {
+    "doc": "epsm74-cattgi-cluses: transcribed_cmps.py (Haute-Savoie, web page, keep_finess).",
+    "name": "Page « CATTGI Winnicott de Cluses », site de l'EPSM de la Haute-Savoie, consultée en décembre 2026",
+    "title": "EPSM de la Haute-Savoie, CATTGI Winnicott de Cluses",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-epsm74.org/etablissements/centre-dactivites-therapeutiques-et-de-temps-de-groupe-infanto-juvenile-winnicott-cluses-39",
+    "archive_pending": true,
+    "sha256": "2e65dcddb9923b314d8c60cf329fd4ec6a37f250450519ba8d9d897266fe190e",
+    "file": "epsm74-cattgi-cluses-2026.html",
     "keep_finess": true
   }
 }

@@ -104,6 +104,13 @@ def test_sector_given_by_a_document() -> None:
     carhaix = [{"insee": "29024", "name": "Carhaix-Plouguer", "parts": [{"a": "29G07", "c": "29I03"}]}]
     menguy = {**row("CMP CATTP CARHAIX-PLOUGUER", dept="29", commune="024", cp="29270 CARHAIX PLOUGUER"), "nofinesset": "290024223"}
     assert attach([menguy], carhaix, {"29G07", "29I03"}) == []
+    # The Évian CMP and the Bonneville CATTG moved (EPSM 74 pages, 2026).
+    evian = [{"insee": "74119", "name": "Évian-les-Bains", "parts": [{"a": "74G07", "c": "74I03"}]}]
+    escoubes = {**row("CMP ADULTES EVIAN-LES-BAINS", dept="74", commune="119", cp="74500 EVIAN LES BAINS"), "nofinesset": "740013289"}
+    assert attach([escoubes], evian, {"74G07"}) == []
+    bonneville = [{"insee": "74042", "name": "Bonneville", "parts": [{"a": "74G05", "c": "74I02"}]}]
+    manet = {**row("CATTG ADULTES BONNEVILLE", dept="74", commune="042", cp="74130 BONNEVILLE"), "nofinesset": "740015110"}
+    assert attach([manet], bonneville, {"74G05"}) == []
 
 
 def test_split_city() -> None:
@@ -136,7 +143,7 @@ def test_built_finess_sectors(france: dict) -> None:
     # still lists a FINESS unit: keep_finess sources keep them, so it barely
     # falls as transcribed sources replace FINESS as the primary source.
     held = [s for s in france["sectors"].values() if any(st.get("note", "").startswith("N° FINESS") for st in s["st"])]
-    assert len(held) > 250
+    assert len(held) > 200
     assert france["guides"]["finess"]["link"].startswith("https://www.data.gouv.fr/")
     for code, s in fin.items():
         assert s["st"] and s["st"][0]["note"].startswith(f"N° FINESS {s['page']}."), code

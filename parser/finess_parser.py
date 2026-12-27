@@ -90,6 +90,10 @@ FINESS_SOURCE: dict[str, str] = {
 # The September 2025 leaflet of the CH des Pays de Morlaix says the Carhaix
 # CMP moved to 6 rue Duguesclin: "" drops the "CMP CATTP CARHAIX-PLOUGUER"
 # (29G07, 29I03), its former 14 ter rue du Dr Menguy.
+# The EPSM de la Haute-Savoie pages (December 2026) put the Évian adult CMP
+# at 16 avenue Jean Léger and the Bonneville adult CATTG at 12 rue du Manet:
+# "" drops the "CMP ADULTES EVIAN-LES-BAINS" (74G07, place du Docteur Jean
+# Escoubès) and the "CATTG ADULTES BONNEVILLE" (74G05, 10 rue du Manet).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -103,6 +107,8 @@ SECTORS: dict[str, str] = {
     "570014456": "",
     "570014464": "",
     "290024223": "",
+    "740013289": "",
+    "740015110": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

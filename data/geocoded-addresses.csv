@@ -2062,15 +2062,15 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 73,"61, rue Grenette - 73600 MOUTIERS",45.48428,6.53305,0.95,housenumber,Rue Grenette,73600,Moûtiers,,73181
 73,"94, rue Antoine BORREL 73800 MONTMELIAN",45.50047,6.05560,0.88,street,Rue Antoine Borrel,73800,Montmélian,,73171
 73,"94, rue Antoine Borrel 73800 MONTMELIAN",45.50047,6.05560,0.88,street,Rue Antoine Borrel,73800,Montmélian,,73171
-74,"1 Place du Docteur Jean Escoubès Bâtiment A - Immeuble ""Le Bornan » 74500 Evian-les-Bains",46.40113,6.58529,0.59,housenumber,Place Docteur Jean Escoubes,74500,Évian-les-Bains,,74119
 74,1 avenue de Larringes 74500 Évian-les-Bains,46.39909,6.58536,0.96,housenumber,Avenue De Larringes,74500,Évian-les-Bains,,74119
 74,"1 bis, boulevard du Fier, Annecy",45.91323,6.11394,0.88,housenumber,Boulevard du Fier,74000,Annecy,Annecy,74010
 74,1 rue de la Forêt - 74150 Rumilly,45.86504,5.93633,0.95,housenumber,Rue de la Forêt,74150,Rumilly,,74225
 74,10 rue du Manet 74130 Bonneville,46.08014,6.40594,0.97,housenumber,Rue du manet,74130,Bonneville,,74042
 74,"10, rue du Manet, 74130 Bonneville",46.08014,6.40594,0.97,housenumber,Rue du manet,74130,Bonneville,,74042
+74,"12 rue du Manet, Bonneville",46.08016,6.40593,0.97,housenumber,Rue du manet,74130,Bonneville,,74042
 74,127 rue Dominique Cancellieri 74700 Sallanches,45.94057,6.63428,0.97,housenumber,Rue Dominique Cancellieri,74700,Sallanches,,74256
-74,"127, rue Cancellieri, 74700 Sallanches",45.94057,6.63428,0.76,housenumber,Rue Dominique Cancellieri,74700,Sallanches,,74256
 74,"16 Rue des Mouettes, 74940 Annecy",45.90959,6.14805,0.97,housenumber,Rue des Mouettes,74940,Annecy,Annecy-le-Vieux,74010
+74,2 rue Pierre et Marie Curie 74100 Vétraz-Monthoux,46.18116,6.24851,0.95,housenumber,Rue Pierre et Marie Curie,74100,Vétraz-Monthoux,,74298
 74,"2, rue Claude Debussy, 74100 Ville-la-Grand",46.20275,6.25948,0.91,street,Rue claude debussy,74100,Ville-la-Grand,,74305
 74,"2, rue Pierre et Marie Curie, 74100 Vétraz-Monthoux",46.18116,6.24851,0.95,housenumber,Rue Pierre et Marie Curie,74100,Vétraz-Monthoux,,74298
 74,219 route des Bois des Fornets 74800 La Roche-sur-Foron,46.06092,6.32256,0.77,housenumber,Chemin des bois des fornets,74800,La Roche-sur-Foron,,74224
@@ -2087,13 +2087,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 74,"43, chemin des Carres, 74100 Vétraz-Monthoux",46.18074,6.25106,0.97,housenumber,Chemin des Carres,74100,Vétraz-Monthoux,,74298
 74,"43, rue du Val Vert, Seynod, 74600 Annecy",45.89069,6.11048,0.80,housenumber,Rue du Val Vert,74600,Annecy,Seynod,74010
 74,5 rue des Mésanges 74160 Saint-Julien en Genevois,46.14474,6.07723,0.96,housenumber,Rue des Mésanges,74160,Saint-Julien-en-Genevois,,74243
-74,"6, route de Vongy, 74200 Thonon-les-Bains",46.38235,6.50480,0.97,housenumber,Route de Vongy,74200,Thonon-les-Bains,,74281
+74,6 route de Vongy 74200 Thonon-les-Bains,46.38235,6.50480,0.97,housenumber,Route de Vongy,74200,Thonon-les-Bains,,74281
 74,"7, rue des Ecoles, 74150 Rumilly",45.86469,5.94534,0.67,housenumber,Rue des Tours,74150,Rumilly,,74225
 74,74230 Thônes,45.88425,6.32186,0.94,municipality,,74230,Thônes,,74280
 74,8 rue Blaise Pascal 74600 Annecy,45.88617,6.10455,0.97,housenumber,Rue Blaise Pascal,74600,Annecy,Seynod,74010
 74,"87, route d'Annecy, Pole Medico Social, 74350 Cruseilles",46.03218,6.10662,0.62,housenumber,Route d'Annecy,74350,Cruseilles,,74096
 74,9 route de Châtillon 74300 Cluses,46.06816,6.58148,0.70,housenumber,Avenue de Châtillon,74300,Cluses,,74081
-74,"9, avenue de Chatillon, 74300 Cluses",46.06816,6.58148,0.96,housenumber,Avenue de Châtillon,74300,Cluses,,74081
+74,Immeuble Le Cordelier - 16 avenue Jean Léger 74500 Evian-les-Bains,46.40044,6.59394,0.96,housenumber,Avenue Jean Leger,74500,Évian-les-Bains,,74119
 74,Impasse Henri Becquerel 74100 Vétraz-Monthoux,46.18082,6.24747,0.96,street,Impasse Henri Becquerel,74100,Vétraz-Monthoux,,74298
 74,"impasse Henri Becquerel, 74100 Vétraz-Monthoux",46.18082,6.24747,0.96,street,Impasse Henri Becquerel,74100,Vétraz-Monthoux,,74298
 74,"rue Jean Jacques Rousseau, 74230 Thônes",45.88232,6.32652,0.96,street,Rue Jean-Jacques Rousseau,74230,Thônes,,74280
