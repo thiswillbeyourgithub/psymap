@@ -1106,11 +1106,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 39,"9 rue de la gare, 39300 Champagnole",46.74878,5.90934,0.90,street,Rue de la Gare,39300,Champagnole,,39097
 39,"Mont-Bayard - Montée de la pierre, 39200 Saint-Claude",46.38610,5.86720,0.95,locality,,39200,Saint-Claude,,39478
 40,"1 avenue de la Gare, Mimizan",44.20173,-1.22886,0.96,housenumber,Avenue de la Gare,40200,Mimizan,,40184
+40,1 rue Labadie 40100 Dax,43.70589,-1.05142,0.97,housenumber,Rue Labadie,40100,Dax,,40088
 40,1 rue labadie - Dax,43.70589,-1.05142,0.97,housenumber,Rue Labadie,40100,Dax,,40088
 40,"1, avenue des Chevreuils, 40160 Parentis-en-Born",44.35694,-1.06499,0.92,street,Avenue des Chevreuils,40160,Parentis-en-Born,,40217
-40,"1, rue Dalis, 40160 Parentis-en-Born",44.35399,-1.07028,0.83,street,Rue de Dalis,40160,Parentis-en-Born,,40217
-40,"1, rue Labadie, 40100 Dax",43.70589,-1.05142,0.97,housenumber,Rue Labadie,40100,Dax,,40088
-40,"1, rue Labadie, Bp 323, 40107 Dax",43.70589,-1.05142,0.81,housenumber,Rue Labadie,40100,Dax,,40088
 40,"13, boulevard Jean de Lattre de Tassigny, 40000 Mont-de-Marsan",43.89213,-0.49736,0.88,housenumber,Boulevard Jean-Marie de Lattre de Tassigny,40000,Mont-de-Marsan,,40192
 40,"13, rue du Bellocq, 40500 Saint-Sever",43.75733,-0.57041,0.96,housenumber,Rue du Bellocq,40500,Saint-Sever,,40282
 40,239 rue Guy Boniface 40160 Parentis en Born,44.35342,-1.06928,0.95,housenumber,Rue Guy Boniface,40160,Parentis-en-Born,,40217
@@ -1122,7 +1120,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 40,41 rue Isidore Salles 40110 Morcenx-la-Nouvelle,44.03509,-0.91993,0.96,housenumber,Rue Isidore Salles,40110,Morcenx-la-Nouvelle,Morcenx,40197
 40,"41, rue Isidore Salles, 40110 Morcenx-la-Nouvelle",44.03509,-0.91993,0.96,housenumber,Rue Isidore Salles,40110,Morcenx-la-Nouvelle,Morcenx,40197
 40,45 avenue du Docteur Jean Lamothe 40120 Roquefort,44.03412,-0.32114,0.95,housenumber,Avenue du Docteur Jean Lamothe,40120,Roquefort,,40245
-40,"49, route de Dax, 40230 Saint-Vincent-de-Tyrosse",43.66999,-1.27820,0.89,street,Route de Dax,40230,Saint-Vincent-de-Tyrosse,,40284
 40,"5, allée Claude Lora, 40000 Mont-de-Marsan",43.89096,-0.47860,0.87,housenumber,Allée Claude Mora,40000,Mont-de-Marsan,,40192
 40,"50, Rue Jean Jaures, Montfort-en-Chalosse",43.71014,-0.84021,0.81,housenumber,Avenue Jean Jaurès,40380,Montfort-en-Chalosse,,40194
 40,"52, place de la Boiterie, 40190 Villeneuve-de-Marsan",43.89140,-0.30408,0.95,housenumber,Place de la Boiterie,40190,Villeneuve-de-Marsan,,40331
@@ -1132,6 +1129,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 40,8 rue Saint Vincent de Paul 40250 Mugron,43.74992,-0.75025,0.95,housenumber,Rue Saint Vincent de Paul,40250,Mugron,,40201
 40,"929 route du Houga, Aire-sur-l'Adour",43.71355,-0.24907,0.96,housenumber,Route du Houga,40800,Aire-sur-l'Adour,,40001
 40,"Place des Cagots, Roquefort",44.03239,-0.32366,0.95,street,Place des Cagots,40120,Roquefort,,40245
+40,Rue des Écoles 40330 Amou,43.59314,-0.74743,0.94,street,Rue des Ecoles,40330,Amou,,40002
 40,avenue de Nonères 40000 Mont-de-Marsan,43.89803,-0.50145,0.97,street,Avenue de Noneres,40000,Mont-de-Marsan,,40192
 40,"avenue de la Gare, 40700 Hagetmau",43.65850,-0.58688,0.96,street,Avenue de la Gare,40700,Hagetmau,,40119
 40,"centre Médico-social BP 11 198 Av de la Gare, Hagetmau",43.65827,-0.58884,0.53,housenumber,Avenue de la Gare,40700,Hagetmau,,40119
@@ -1143,7 +1141,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 40,"mairie, 93 rue Hôtel de Ville, Lit-et-Mixe",44.03396,-1.25820,0.83,housenumber,Rue de l'Hôtel de Ville,40170,Lit-et-Mixe,,40157
 40,"maison de retraite, 174 Av. de l’hôpital, Gabarret",43.98555,0.00303,0.77,housenumber,Avenue de l'Hôpital,40310,Gabarret,,40102
 40,"maison de retraite, 5 rue Gourgues, Geaune",43.64076,-0.37707,0.95,housenumber,Rue Gourgues,40320,Geaune,,40110
-40,rue des Écoles 40330 Amou,43.59314,-0.74743,0.94,street,Rue des Ecoles,40330,Amou,,40002
 41,10 rue des Charmes 41300 Salbris,47.42468,2.05997,0.96,housenumber,Rue des Charmes,41300,Salbris,,41232
 41,"10, rue des Charmes 41300 Salbris",47.42468,2.05997,0.96,housenumber,Rue des Charmes,41300,Salbris,,41232
 41,103 avenue Jean Moulin 41100 Vendôme,47.80475,1.04763,0.97,housenumber,Avenue Jean Moulin,41100,Vendôme,,41269

@@ -177,6 +177,13 @@ def test_sector_given_by_a_document() -> None:
         places = [{"insee": "86" + commune, "name": town, "parts": [codes]}]
         antenna = {**row(name, dept="86", commune=commune, cp="86000 " + town.upper()), "nofinesset": finess}
         assert attach([antenna], places, set(codes.values())) == []
+    # The Parentis CMP and the Tyrosse CMPEA have moved (CH pages, 2024 and 2026).
+    parentis = [{"insee": "40217", "name": "Parentis-en-Born", "parts": [{"a": "40G01", "c": "40I01"}]}]
+    dalis = {**row("CMP ADULTES & ADOLESCENTS - PARENTIS", dept="40", commune="217", cp="40160 PARENTIS EN BORN"), "nofinesset": "400013470"}
+    assert attach([dalis], parentis, {"40I01"}) == []
+    tyrosse = [{"insee": "40284", "name": "Saint-Vincent-de-Tyrosse", "parts": [{"a": "40G04", "c": "40I02"}]}]
+    dax = {**row("CMPEA - ST-VINCENT-DE-TYROSSE", dept="40", commune="284", cp="40230 ST VINCENT DE TYROSSE"), "nofinesset": "400013116"}
+    assert attach([dax], tyrosse, {"40I02"}) == []
 
 
 def test_split_city() -> None:

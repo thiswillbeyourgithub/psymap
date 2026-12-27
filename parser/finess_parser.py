@@ -136,6 +136,11 @@ FINESS_SOURCE: dict[str, str] = {
 # FINESS copies "CMP NEUVILLE DE POITOU", "CMP CIVRAY", "CMP LUSIGNAN", "CMP
 # CHAUVIGNY" and "CMP MONTMORILLON" (former addresses and phones), which FINESS
 # also put in the child sectors 86I01 and 86I02.
+# The CH de Mont-de-Marsan Landes Nord page (2024 capture) puts the Parentis
+# CMP at 239 rue Guy Boniface and the CH de Dax page of the Tyrosse CMPEA
+# (April 2026) at 65 allée des Camélias: "" drops the FINESS copies "CMP
+# ADULTES & ADOLESCENTS - PARENTIS" (40I01, 1 rue Dalis) and "CMPEA -
+# ST-VINCENT-DE-TYROSSE" (40I02, 49 route de Dax).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -172,6 +177,8 @@ SECTORS: dict[str, str] = {
     "860785773": "",
     "860785849": "",
     "860785856": "",
+    "400013470": "",
+    "400013116": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

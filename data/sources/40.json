@@ -91,5 +91,26 @@
     "sha256": "6791aab0bdafb9cc9302b69294acd0d2e5a737ad21b7bd4363cb09bc555751ac",
     "file": "ch-dax-cmpea-tyrosse-2026.html",
     "keep_finess": true
+  },
+  "dac40-cmp-amou": {
+    "doc": "dac40-cmp-amou: transcribed_cmps.py (Landes, web page).",
+    "note": "Landes, 40G03. Card of the DAC 40 directory (Annuaire PTA 40), more recent than the 2024 capture of the CH de Mont-de-Marsan page, which only gave « Conseil Général ».",
+    "name": "Fiche « CMP AMOU : Centre Médico-Psychologique (CMP) et Centre de Santé Mentale (CSM) » de l'annuaire du DAC 40, consultée en décembre 2026",
+    "title": "Annuaire DAC 40, CMP Amou",
+    "edition": "consultée en décembre 2026",
+    "url": "https://annuaire.dac-40.fr/unites/cmp-amou-centre-medico-psychologique-cmp-et-centre-de-sante-mentale-csm",
+    "archive_pending": true,
+    "sha256": "88246889735a1fa27ef02ac1c12742ece0461c65751608dba2067b0b643279eb",
+    "file": "dac40-cmp-amou-2026-12.html"
+  },
+  "ch-dax-cmpi-dax": {
+    "doc": "ch-dax-cmpi-dax: transcribed_cmps.py (Landes, web page).",
+    "name": "CH de Dax",
+    "title": "Centre Médico Psychologique Infantile - CMPI - Dax",
+    "edition": "mai 2026",
+    "url": "https://www.ch-dax.fr/l-offre-de-soins/les-services-de-l-hopital/centre-medico-psychologique-infantile-cmpi-dax",
+    "archive_pending": true,
+    "sha256": "b7eb131940b9e60aeaa6054834ab98abb4f36162fa7c7db5a92c6056d0eb9cc9",
+    "file": "ch-dax-cmpi-dax-2026-12.html"
   }
 }

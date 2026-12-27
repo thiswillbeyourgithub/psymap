@@ -2,7 +2,7 @@ source,page,code,name,address,phones,note
 ch-mont-de-marsan-secteur-landes-sud,0,40G03,CMP de Tartas,54 Allée Daret,05 58 05 20 23,Dans la maison de retraite.
 ch-mont-de-marsan-secteur-landes-sud,0,40G03,CMP de Montfort-en-Chalosse,"50, Rue Jean Jaures",05 58 05 20 23,Hôpital de jour et CATTP au même endroit.
 ch-mont-de-marsan-secteur-landes-sud,0,40G03,CMP de Peyrehorade,283 rue Chapons,05 58 05 20 23,"Consultations médicales à la maison de retraite, consultations infirmières au centre socio-culturel."
-ch-mont-de-marsan-secteur-landes-sud,0,40G03,CMP d'Amou,Conseil Général,05 58 05 20 23,La page ne donne pas de rue.
+dac40-cmp-amou,0,40G03,CMP d'Amou,Rue des Écoles 40330 Amou,05 58 05 20 23,La page du CH de 2024 donnait « Conseil Général ».
 ch-mont-de-marsan-secteur-landes-sud,0,40G03,CMP de Mugron,Maison du Pays/ Office du tourisme,05 58 05 20 23,La page ne donne pas de rue.
 ch-mont-de-marsan-secteur-landes-nord,0,40G01,CMP de Biscarrosse,"centre administratif, rue Edouard Branly",05 58 05 20 60,
 ch-mont-de-marsan-secteur-landes-nord,0,40G01,CMP de Castets,"centre social, 364 Avenue Jean Noël Serret",05 58 05 20 60,Consultations infirmières seulement.
@@ -26,3 +26,4 @@ ch-mont-de-marsan-cmp-enfants-parentis,0,40I01,CMP/CATTP Enfants Parentis en Bor
 ch-dax-centre-sante-mentale,0,40G04,Centre de Santé Mentale de Dax,1 rue labadie - Dax,05 58 91 48 38 / 05 58 91 46 84,"Page sans secteur ; code du secteur de la commune (carte ANAP). Antenne de consultations à Soustons, sans adresse."
 ch-dax-cmp-adultes-tyrosse,0,40G04,CMP Adultes de Saint-Vincent-de-Tyrosse,65 Allée des camélias - Saint-Vincent-de-Tyrosse,05 58 48 54 62,"Page sans secteur ; code du secteur de la commune (carte ANAP). Antennes à Capbreton, Tarnos, Pouillon et Peyrehorade, sans adresse."
 ch-dax-cmpea-tyrosse,0,40I02,CMPEA de Saint-Vincent-de-Tyrosse,65 Allée des camélias - Saint-Vincent-de-Tyrosse,05 58 77 45 60,Page sans secteur ; code du secteur de la commune (carte ANAP). FINESS donne 49 route de Dax.
+ch-dax-cmpi-dax,0,40I02,CMPI de Dax,1 rue Labadie 40100 Dax,05 58 91 48 59,"Page sans secteur ; code du secteur de la commune (carte ANAP). Antennes de Montfort-en-Chalosse et Tartas, sans adresse. FINESS donnait le 05 58 91 48 48."
