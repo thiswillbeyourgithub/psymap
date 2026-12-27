@@ -12,8 +12,9 @@ sante-fr-consultation-psychiatrie-adulte-la-traversiere-montpellier-nord-est-34g
 sante-fr-centre-medico-psychologique-cmp-sete-34g08,0,34G08,CMP CATTP La Palanca de Sète,"11 Rue des Peupliers, 34200 Sète",04 99 04 03 27,
 sante-fr-cattp-pezenas-34g09,0,34G09,CATTP adultes de Pézenas,"5 Boulevard Voltaire, 34120 Pézenas",04 67 98 01 02,
 sante-fr-cmp-adulte-saint-pons-de-thomieres-34g11,0,34G11,CMP adultes de Saint-Pons-de-Thomières,"Route d’Artenac, 34220 Saint-Pons-de-Thomières",04 34 85 80 64,
-sante-fr-cmp-enfants-lunel-34i01,0,34I01,CMP enfants de Lunel,"54 r ferrade, 34400 Lunel",04 67 83 24 40,
-sante-fr-cmp-enfant-et-adolescent-gignac-34i02,0,34I02,CMP enfants et adolescents de Gignac,"Rue du Micocoulier, 34150 Gignac",04 67 33 26 50,
+chu-montpellier-mpea1,0,34I01,"CMPEA de Lunel (MPEA 1, CHU de Montpellier)",450 rue des Abrivados 34400 LUNEL,04 67 33 30 80,"Lunel n'est qu'en 34I01 (ANAP). Remplace la fiche Santé.fr (54 rue Ferrade, 04 67 83 24 40), qui semble périmée."
+chu-montpellier-mpea2,0,34I02,"MPEA 2 Peyre Plantade, Hôpital La Colombière (CHU de Montpellier)",39 avenue Charles Flahault 34090 Montpellier,04 67 33 96 88,Consultations du secteur 2 de pédopsychiatrie du CHU.
+chu-montpellier-mpea2,0,34I02,"CMPEA de Gignac (MPEA 2, CHU de Montpellier)",231 avenue du Mas Salat 34150 Gignac,04 67 33 26 50,"Gignac n'est qu'en 34I02 (ANAP). Même téléphone que la fiche Santé.fr (rue du Micocoulier), autre adresse."
 ch-beziers-livret-consultations-2025,14,34G12,CMP Béziers (CH de Béziers),Site Perréal - Les Arènes - Bd du Dr Mourrut 34500 Béziers,04 34 85 80 60,"Le livret ne donne pas les codes : CMP des secteurs 10 et 11 du CH, seul CMP de Béziers ; 34G12 et 34G14 sont les deux secteurs de la ville."
 ch-beziers-livret-consultations-2025,14,34G14,CMP Béziers (CH de Béziers),Site Perréal - Les Arènes - Bd du Dr Mourrut 34500 Béziers,04 34 85 80 60,"Le livret ne donne pas les codes : CMP des secteurs 10 et 11 du CH, seul CMP de Béziers ; 34G12 et 34G14 sont les deux secteurs de la ville."
 ch-beziers-cmp-bedarieux,0,34G10,CMP et hôpital de jour de Bédarieux,"1 rue du Pont Sicard 34600 Bédarieux",04 67 95 10 13,"La page dit « Secteur 9 », numérotation du CH de Béziers ; Bédarieux est en 34G10 sur la carte ANAP."

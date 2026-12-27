@@ -107,6 +107,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 04,"ST ANDRÉ LES ALPES, 04170",43.95834,6.50604,0.77,municipality,,04170,Saint-André-les-Alpes,,04173
 04,"Site Romieu, rue de l'Ancienne Maternité, DIGNE-LES-BAINS, 04000",,,0.00,,,,,,
 04,"Vallée de la Blanche, SEYNE-LES-ALPES, 04140",45.01146,6.12484,0.59,street,Rue de la Vallée-blanche,38860,Les Deux Alpes,Mont-de-Lans,38253
+04,Villa Meineri,49.69453,0.34337,0.34,street,Rue Menetti Villa,76400,Maniquerville,,76406
+04,Zone artisanale les Blâches Gombert 04160 Château-Arnoux,44.07875,6.00275,0.58,locality,,04160,Château-Arnoux-Saint-Auban,,04049
 04,"Zone commerciale Nord, 3, allée des Érables, SISTERON, 04200",44.23804,5.90880,0.96,housenumber,Allée des Érables,04200,Sisteron,,04209
 05,"1 bis rue Carnot, 05000 Gap",44.56076,6.08200,0.87,housenumber,Rue Carnot,05000,Gap,Gap,05061
 05,"13A Avenue Adrien Daurelle, 05100 Briançon",44.90714,6.62980,0.96,housenumber,Avenue Adrien Daurelle,05100,Briançon,,05023
@@ -888,22 +890,23 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 34,"17, rue Condorcet, 34110 Frontignan",43.44760,3.74648,0.97,housenumber,Rue Condorcet,34110,Frontignan,,34108
 34,1881 avenue du Père Soulas,43.62634,3.84878,0.98,housenumber,Avenue du Père Soulas,34090,Montpellier,,34172
 34,"23 rue de l'Artisanat, 34400 Lunel",43.67833,4.11983,0.97,housenumber,Rue de l’Artisanat,34400,Lunel,,34145
+34,231 avenue du Mas Salat 34150 Gignac,43.65839,3.54223,0.96,housenumber,Avenue du Mas Salat,34150,Gignac,,34114
 34,"3, rue du Pont Sicard, 34600 Bédarieux",43.61344,3.15942,0.95,housenumber,Rue du Pont Sicard,34600,Bédarieux,,34028
 34,"30 Rue Jean Moulin, 34200 Sète",43.41023,3.68801,0.97,housenumber,Rue Jean Moulin,34200,Sète,,34301
 34,"30, rue Jean Moulin, 34200 Sète",43.41023,3.68801,0.97,housenumber,Rue Jean Moulin,34200,Sète,,34301
 34,"308 Avenue de la Republique, 34700 Lodève",43.73494,3.32168,0.96,housenumber,Avenue de la Republique,34700,Lodève,,34142
 34,"39 Avenue Charles Flahault, 34090 Montpellier",43.62781,3.85813,0.98,housenumber,Avenue Charles Flahault,34090,Montpellier,,34172
+34,39 avenue Charles Flahault 34090 Montpellier,43.62781,3.85813,0.98,housenumber,Avenue Charles Flahault,34090,Montpellier,,34172
 34,"4 Rue Guy Soulet, 34140 Mèze",43.42982,3.60620,0.95,housenumber,Rue Guy Soulet,34140,Mèze,,34157
 34,"4, rue Guy Soule, 34140 Mèze",43.42982,3.60620,0.85,housenumber,Rue Guy Soulet,34140,Mèze,,34157
+34,450 rue des Abrivados 34400 LUNEL,43.66925,4.12836,0.80,housenumber,Avenue des Abrivados,34400,Lunel,,34145
 34,"5 Boulevard Voltaire, 34120 Pézenas",43.46281,3.42223,0.96,housenumber,Boulevard Voltaire,34120,Pézenas,,34199
 34,"502 rue Louise Michel, 34000 Montpellier",43.62053,3.90330,0.98,housenumber,Rue Louise Michel,34000,Montpellier,,34172
-34,"54 r ferrade, 34400 Lunel",43.66953,4.12752,0.68,housenumber,Rue de la Ferrade,34400,Lunel,,34145
 34,"7, chemin d Artenac, 34220 Saint-Pons-de-Thomières",43.48665,2.75841,0.73,street,Route d’Artenac,34220,Saint-Pons-de-Thomières,,34284
 34,8 rue des volontaires,48.84323,2.30662,0.98,housenumber,Rue des Volontaires,75015,Paris,,75115
 34,"Le Champollion, 55 rue du Mistral, 34970 Lattes",43.58748,3.92940,0.96,housenumber,Rue du Mistral,34970,Lattes,,34129
 34,"Route d’Artenac, 34220 Saint-Pons-de-Thomières",43.48665,2.75841,0.96,street,Route d’Artenac,34220,Saint-Pons-de-Thomières,,34284
 34,"Rue du Lt Cl Dimitri Amilakvari, 34500",43.34155,3.25611,0.65,street,Rue Dimitri Amilakvari,34500,Béziers,,34032
-34,"Rue du Micocoulier, 34150 Gignac",43.65802,3.54264,0.95,street,Rue du Micocoulier,34150,Gignac,,34114
 34,Site Perréal - Les Arènes - Bd du Dr Mourrut 34500 Béziers,43.34674,3.23359,0.63,street,Boulevard du Docteur Mourrut,34500,Béziers,,34032
 34,"avenue du Marechal Leclerc, 34140 Mèze",43.42349,3.60155,0.59,street,Avenue Gal Leclerc Mal de France,34140,Mèze,,34157
 34,"place de la Fontaine, Prades-le-Lez",43.69830,3.86454,0.95,street,place de la fontaine,34730,Prades-le-Lez,,34217

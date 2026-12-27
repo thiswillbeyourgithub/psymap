@@ -152,28 +152,6 @@
     "file": "sante-fr-cmp-adulte-saint-pons-de-thomieres-34g11-2026.html",
     "keep_finess": true
   },
-  "sante-fr-cmp-enfants-lunel-34i01": {
-    "name": "Fiche « CMP enfants de Lunel » (34I01), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP enfants de Lunel (34I01)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lunel/chu-montpellier-psychiatrie-infanto-juvenile-hj-cmp-lunel/cmp-enfants-lunel-34i01",
-    "archive": "https://web.archive.org/web/20261220113159id_/https://www.sante.fr/centre-medico-psychologique-cmp/lunel/chu-montpellier-psychiatrie-infanto-juvenile-hj-cmp-lunel/cmp-enfants-lunel-34i01",
-    "pinned": "archive",
-    "sha256": "744c2298ec918575df5390b26d146f585380d17cfc1995df5570cd94df2ff6d1",
-    "file": "sante-fr-cmp-enfants-lunel-34i01-2026.html",
-    "keep_finess": true
-  },
-  "sante-fr-cmp-enfant-et-adolescent-gignac-34i02": {
-    "name": "Fiche « CMP enfants et adolescents de Gignac » (34I02), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP enfants et adolescents de Gignac (34I02)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/gignac/chu-montpellier-psychiatrie-infanto-juvenile-hj-cmp-cattp-gignac/cmp-enfant-et-adolescent-gignac-34i02",
-    "archive": "https://web.archive.org/web/20261220113239id_/https://www.sante.fr/centre-medico-psychologique-cmp/gignac/chu-montpellier-psychiatrie-infanto-juvenile-hj-cmp-cattp-gignac/cmp-enfant-et-adolescent-gignac-34i02",
-    "pinned": "archive",
-    "sha256": "52bad0152bc7b6c5c576476685ecd8aba8add7c3c20a8101427d67dd1300389b",
-    "file": "sante-fr-cmp-enfant-et-adolescent-gignac-34i02-2026.html",
-    "keep_finess": true
-  },
   "ch-beziers-livret-consultations-2025": {
     "doc": "ch-beziers-livret-consultations-2025: transcribed_cmps.py (Hérault, CMP Béziers of 34G12 and 34G14, p. 14).",
     "note": "Patient booklet of the CH de Béziers (June 2025): its one Béziers CMP serves the CH sectors 10 and 11, the two city sectors 34G12 and 34G14. The site blocks scripted downloads, so the copy is the Wayback capture.",
@@ -252,5 +230,27 @@
     "pinned": "archive",
     "sha256": "833b20e194a3e50a906ed199a8915f92128a01e15387cb62fe9465defc3d04b7",
     "file": "chu-montpellier-mpea-2026.html"
+  },
+  "chu-montpellier-mpea1": {
+    "doc": "chu-montpellier-mpea1, chu-montpellier-mpea2: transcribed_cmps.py (Hérault, web pages, keep_finess).",
+    "note": "Page of the child and adolescent psychiatry sector 1 of the CHU de Montpellier (Lunel CMPEA). Sector 1 is 34I01: Lunel is only in 34I01 (ANAP). Replaces the Santé.fr fiche of the CMP enfants de Lunel (54 rue Ferrade, 04 67 83 24 40), which looks outdated, and the FINESS unit at that address. The Saint-Éloi address of the page has no phone, so no row.",
+    "name": "Page « MPEA secteur 1 », CHU de Montpellier, consultée en décembre 2026",
+    "title": "CHU de Montpellier, MPEA secteur 1",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chu-montpellier.fr/fr/mpea1",
+    "archive_pending": true,
+    "sha256": "38fa3284b21e964c4a0cdd640507a27fe06a9335192a28d923be39e096f6d74b",
+    "file": "chu-montpellier-mpea1-2026.html"
+  },
+  "chu-montpellier-mpea2": {
+    "note": "Page of the child and adolescent psychiatry sector 2 of the CHU de Montpellier (its intro says « secteur 1 » by mistake, the title says 2): Peyre Plantade (Hôpital La Colombière) and the Gignac CMPEA. Sector 2 is 34I02: Gignac is only in 34I02 (ANAP). Replaces the Santé.fr fiche of the CMP de Gignac (rue du Micocoulier, same phone); the CHU page chu-montpellier-mpea prints a third address (42 Grand Rue). keep_finess keeps the FINESS CATTP of Gignac.",
+    "name": "Page « MPEA secteur 2 », CHU de Montpellier, consultée en décembre 2026",
+    "title": "CHU de Montpellier, MPEA secteur 2",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chu-montpellier.fr/fr/mpea2",
+    "archive_pending": true,
+    "sha256": "4754daf2c114a271739df38d26ad0b5a006c17911ba711cb2741fcb00b722bf5",
+    "file": "chu-montpellier-mpea2-2026.html",
+    "keep_finess": true
   }
 }

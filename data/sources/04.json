@@ -11,6 +11,28 @@
     "sha256": "f3a4b8cafa9429bdb31c0ca02b91f0fedff409d166ca9140291e01964030f357",
     "file": "ars-paca-esper-guide-04-2025.pdf"
   },
+  "chateau-arnoux-autres-organismes": {
+    "doc": "chateau-arnoux-autres-organismes, ch-digne-depliant-pedopsychiatrie: transcribed_cmps.py (Alpes-de-Haute-Provence, Château-Arnoux structures of 04I01).",
+    "note": "Town page listing the CMPEA (« ancien CMPI ») of Château-Arnoux, zone artisanale les Blâches Gombert, 04 92 30 13 44, the number the 2024 flyer of the CH de Digne gives too; the 2025 ARS guide prints 04 92 30 19 89, the number of the Digne CMPEA. 04I01 covers the whole department. Web page.",
+    "name": "Page « Autres organismes », site de la mairie de Château-Arnoux-Saint-Auban, page mise à jour en mai 2022",
+    "title": "Mairie de Château-Arnoux-Saint-Auban, autres organismes",
+    "edition": "page mise à jour en mai 2022",
+    "url": "https://chateau-arnoux-saint-auban.fr/autres-organismes/",
+    "archive_pending": true,
+    "sha256": "8330bd06b14447d4aa663b1c959d01ea47baa26de57ad033b9697a241227e675",
+    "file": "chateau-arnoux-autres-organismes-2022.html"
+  },
+  "ch-digne-depliant-pedopsychiatrie": {
+    "note": "Flyer of the child psychiatry of the CH de Digne-les-Bains (« DIG PEDO DOC 28 / JANVIER 2024 »), scanned with an OCR text layer, page 3: the Centre de Jour Enfants of Château-Arnoux, Villa Meineri, impasse Reine Jeanne, 04 92 30 14 60 (the town page gives the flyer's fax, 04 92 62 60 36). The OCR misreads the street words, so the row prints only « Villa Meineri ». The Sisteron antenna (no street) is left out.",
+    "name": "Dépliant « La pédopsychiatrie » du CH de Digne-les-Bains (DIG PEDO DOC 28), janvier 2024, scan publié par l'Unafam",
+    "title": "CH de Digne-les-Bains, dépliant « La pédopsychiatrie »",
+    "edition": "janvier 2024",
+    "url": "https://www.unafam.org/sites/default/files/fichiers-joints/04-2024/Flyer%20La%20p%C3%A9dopsychiatrie.R%205.pdf",
+    "archive_pending": true,
+    "sha256": "0488dbf3516df4760dd57f095366743860244459e8f20e6f4b50b402fc6ecc77",
+    "file": "ch-digne-depliant-pedopsychiatrie-2024.pdf",
+    "scanned": true
+  },
   "ght04-pedopsychiatrie": {
     "doc": "ght04-pedopsychiatrie, ght04-psychiatrie-adulte, chbd-psychiatrie-infanto-juvenile, ch-castelluccio-psychiatrie-enfant, cglpl-castelluccio-2017, cglpl-san-ornello-2020: commune_checks.py (Alpes-de-Haute-Provence, Hautes-Alpes, Corse, data/commune-checks.csv, whole department).",
     "name": "Page « Pédopsychiatrie » (offre de soins), GHT des Alpes-de-Haute-Provence, décembre 2026",
