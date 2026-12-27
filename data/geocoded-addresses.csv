@@ -1576,8 +1576,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"10 bis, place du marché aux toiles, 59280 Armentières",50.68822,2.88269,0.84,housenumber,Place du Marche aux Toiles,59280,Armentières,,59017
 59,"101, rue des prêtres - Le Cerisier, 59660 Merville",50.64523,2.63637,0.72,housenumber,Rue des Pretres,59660,Merville,,59400
 59,"108, rue Félix Coquelle, 59240 Dunkerque",51.03861,2.41204,0.98,housenumber,Rue Félix Coquelle,59240,Dunkerque,Dunkerque,59183
+59,"11 rue Notre Dame, Condé-sur-l'Escaut",50.45031,3.59258,0.96,housenumber,Rue Notre-dame,59163,Condé-sur-l'Escaut,,59153
 59,"11, rue Diligent, 59155 Faches-Thumesnil",50.60501,3.06636,0.84,housenumber,Rue André Diligent,59155,Faches-Thumesnil,,59220
-59,"11, rue Notre-Dame, 59163 Condé-sur-l’Escaut",50.45031,3.59258,0.96,housenumber,Rue Notre-dame,59163,Condé-sur-l'Escaut,,59153
 59,"11, rue des Arbress, 59140 Dunkerque",51.03963,2.37947,0.95,housenumber,Rue des Arbres,59140,Dunkerque,Dunkerque,59183
 59,"119 bis rue du Gal de Gaulle, La Madeleine",50.65258,3.07276,0.72,housenumber,Rue du Général de Gaulle,59110,La Madeleine,,59368
 59,"12, boulevard du Président Kennedy, 59220 Denain",50.33255,3.39021,0.71,housenumber,Boulevard Kennedy,59220,Denain,,59172
@@ -1602,7 +1602,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"234 rue Pierre Mauroy, 59000 Lille",50.63063,3.06842,0.88,housenumber,Rue Pierre Mauroy,59800,Lille,Lille,59350
 59,"239, rue du Faubourg de Roubaix, 59000 Lille",50.64242,3.09154,0.90,housenumber,Rue du Faubourg de Roubaix,59800,Lille,Lille,59350
 59,"24, boulevard Pasteur - BP 249, 59607 Maubeuge cedex",50.27903,3.96176,0.75,housenumber,Boulevard Louis Pasteur,59600,Maubeuge,,59392
-59,"272, rue Jean Jaurès, 59264 Onnaing",50.38666,3.60105,0.97,housenumber,Rue Jean Jaurès,59264,Onnaing,,59447
 59,"276, rue Hector Despret, 59460 Jeumont",50.29638,4.09797,0.86,street,Rue Hector Despret,59460,Jeumont,,59324
 59,"3 H, route du Pont de Pierre, 59820 Gravelines",50.98302,2.13999,0.79,housenumber,Rue du Pont de Pierre,59820,Gravelines,,59273
 59,"3, rue du Fort Minique, 59300 Valenciennes",50.35861,3.53311,0.96,housenumber,Rue du Fort Minique,59300,Valenciennes,,59606
@@ -1628,7 +1627,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"55, rue de Lille, 59100 Roubaix",50.68648,3.17084,0.98,housenumber,Rue de Lille,59100,Roubaix,,59512
 59,"55, rue de la Poterne, 59310 Orchies",50.47240,3.24787,0.97,housenumber,Rue de la Poterne,59310,Orchies,,59449
 59,"554, rue de Lannoy, 59100 Roubaix",50.67809,3.19799,0.98,housenumber,Rue de Lannoy,59100,Roubaix,,59512
-59,"56, rue de Rivoli, 59230 Saint-Amand-les-Eaux",50.45272,3.42919,0.97,housenumber,Rue de Rivoli,59230,Saint-Amand-les-Eaux,,59526
+59,"56 rue de Rivoli, Saint-Amand-les-Eaux",50.45272,3.42919,0.97,housenumber,Rue de Rivoli,59230,Saint-Amand-les-Eaux,,59526
 59,"56, rue du Dr V. Leplat, 59150 Wattrelos",50.70011,3.21204,0.65,street,Rue du Docteur Victor Leplat,59150,Wattrelos,,59650
 59,"6, place Plichon, 59270 Bailleul",50.73885,2.72890,0.96,housenumber,Place Plichon,59270,Bailleul,,59043
 59,"65B boulevard Joseph Hentgès, 59113 SECLIN Téléphone :",50.55283,3.03146,0.71,street,Boulevard Joseph Hentges,59113,Seclin,,59560
@@ -1641,7 +1640,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"74, rue Jean Jaurès, 59220 Denain",50.33244,3.39192,0.79,housenumber,Avenue Jean Jaurès,59220,Denain,,59172
 59,"74, rue Nationale, 59710 Pont-à-Marcq",50.51899,3.11572,0.97,housenumber,Rue Nationale,59710,Pont-à-Marcq,,59466
 59,"75, rue Nationale, 59200 Tourcoing",50.72435,3.15497,0.98,housenumber,Rue Nationale,59200,Tourcoing,,59599
-59,"80, route de Bonsecours, 59163 Condé-sur-l’Escaut",50.46459,3.59491,0.97,housenumber,Route de Bonsecours,59163,Condé-sur-l'Escaut,,59153
+59,"80 route de Bonsecours, Condé-sur-l'Escaut",50.46459,3.59491,0.97,housenumber,Route de Bonsecours,59163,Condé-sur-l'Escaut,,59153
 59,"80, rue Auguste Potié, 59320 Haubourdin",50.60862,2.99178,0.97,housenumber,Rue Auguste Potié,59320,Haubourdin,,59286
 59,"84, rue Auguste Potié, 59320 Haubourdin",50.60872,2.99257,0.97,housenumber,Rue Auguste Potié,59320,Haubourdin,,59286
 59,"86, rue Pellart, 59100 Roubaix",50.69635,3.18374,0.98,housenumber,Rue Pellart,59100,Roubaix,,59512
@@ -1652,10 +1651,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"91, rue du Dr V. Leplat, 59150 Wattrelos",50.70011,3.21204,0.65,street,Rue du Docteur Victor Leplat,59150,Wattrelos,,59650
 59,"92, rue du Général De Gaulle, 59370 Mons-en-Barœul",50.64511,3.10069,0.98,housenumber,Rue du Général De Gaulle,59370,Mons-en-Barœul,,59410
 59,"Avenue Aristide Briand, 59280 Armentières",50.68900,2.88345,0.96,street,Avenue Aristide Briand,59280,Armentières,,59017
-59,"Avenue Désandrouin, 59300 Valenciennes",50.36131,3.49538,0.98,street,Avenue Desandrouin,59300,Valenciennes,,59606
+59,"Château Leroux, 272 rue Jean-Jaurès, 59264 Onnaing",50.38666,3.60105,0.97,housenumber,Rue Jean Jaurès,59264,Onnaing,,59447
 59,Route de Cambrai 59187 Dechy,50.33788,3.09924,0.95,street,Route de Cambrai,59187,Dechy,,59170
 59,"Rue de l'Hôpital - BP 29, 59611 Fourmies cedex",50.01175,4.05964,0.85,street,Rue de l'Hôpital,59610,Fourmies,,59249
 59,"Résidence Hollebecque, rue du commissariat, 59190 Hazebrouck",50.72156,2.54110,0.60,street,Rue du Commissariat,59190,Hazebrouck,,59295
+59,"avenue Désandrouin, Bâtiment Désandrouin, Valenciennes",50.36131,3.49538,0.98,street,Avenue Desandrouin,59300,Valenciennes,,59606
 59,"rue George Sand, 59760 Grande-Synthe",51.01745,2.30887,0.96,street,Rue George Sand,59760,Grande-Synthe,,59271
 60,"1 bis, ruelle Paradis, 60140 Liancourt",49.33311,2.46287,0.82,housenumber,Ruelle du Paradis,60140,Liancourt,,60360
 60,"1, rue Henri Barbusse, 60110 Méru",49.23481,2.10523,0.90,street,Rue Henri Barbusse,60110,Méru,,60395

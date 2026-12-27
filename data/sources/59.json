@@ -203,5 +203,24 @@
     "archive_pending": true,
     "sha256": "ddb436e38f2f7c18d867956959745188b15ccd2cfe95466c0f1b7e8b907a5231",
     "file": "epsm-al-cmp-59i04-nouveau-siecle-2026.html"
+  },
+  "chvalenciennes-cmp-adultes-2026": {
+    "doc": "chvalenciennes-cmp-*: transcribed_cmps.py (Nord, CH de Valenciennes CMPs, numbers changed since the February 2025 F2RSM annuaire).",
+    "name": "« Centres médico-psychologiques (CMP) », psychiatrie adulte, site du CH de Valenciennes, décembre 2026",
+    "title": "CH de Valenciennes, CMP adultes",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-valenciennes.fr/charges/centres-medico-psychologiques-2/",
+    "archive_pending": true,
+    "sha256": "10439f72a543718591513c92f9a2b0d5c7a4673d45aa82481b65a6930d6a3b59",
+    "file": "chvalenciennes-cmp-adultes-2026.html"
+  },
+  "chvalenciennes-cmp-enfants-2026": {
+    "name": "« Centres médico-psychologiques (CMP) », pédopsychiatrie, site du CH de Valenciennes, décembre 2026",
+    "title": "CH de Valenciennes, CMP enfants",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-valenciennes.fr/charges/centres-medico-psychologiques/",
+    "archive_pending": true,
+    "sha256": "adf89a14a2e50fe5f7cb147ddfda27e296f6e9da763ce91c4a84f9e1c6f9cf30",
+    "file": "chvalenciennes-cmp-enfants-2026.html"
   }
 }
