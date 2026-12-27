@@ -17,8 +17,9 @@ The rules use what the records cite (output_files.record_source):
   source (reverified), or the ANAP map
   completed by a regional CMP document (Nord, Pas-de-Calais, Somme,
   Ille-et-Vilaine, Haute-Garonne): the communes are unchecked, or partly
-  confirmed by an official document (commune_checks.py, "chk"), but the
-  sectors have CMPs. Once every commune is confirmed by a recent document
+  confirmed by an official document (commune_checks.py, "chk"; a commune
+  whose sector two documents agree on against the map takes theirs,
+  confirmed), but the sectors have CMPs. Once every commune is confirmed by a recent document
   (or has a recent street table giving both sectors of each street) and
   every sector has a CMP, the department is "ok".
 - "probable" (Probable): the ANAP map whose sectors only got CMPs from

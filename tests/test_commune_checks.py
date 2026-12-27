@@ -14,7 +14,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
-from commune_checks import COMMUNE_TOOLS, EXCLUDED, SHOWN, CheckRow, code_sectors, cross_check, fill_absent, place, read_check_rows, read_commune_tools, spell_names, transcribed_docs  # noqa: E402
+from commune_checks import COMMUNE_TOOLS, EXCLUDED, SHOWN, CheckRow, code_sectors, cross_check, fill_absent, follow, follow_documents, place, read_check_rows, read_commune_tools, spell_names, transcribed_docs  # noqa: E402
 from communes import normalize_name  # noqa: E402
 from paths import COMMUNE_TOOL_TABLES_FILE, COMMUNE_TOOLS_DIR, commune_tool_file  # noqa: E402
 from pdf_sources import PDF_SOURCES, dump_sources, read_source_file, source_path  # noqa: E402
@@ -173,6 +173,43 @@ def test_filled_from_two_documents() -> None:
     assert entries[0]["g"] == "ptsm21-quetigny-p1"
     assert entries[0]["parts"] == [{"label": "Arcey", "part": "", "a": "21G04", "c": "21I02", "page": 0, "pc": 0, "gc": "ptsm21-petits-pas-p1"}]
     assert entries[0]["chk"] == [["a", "ptsm21-quetigny-p1", 0], ["c", "ptsm21-petits-pas-p1", 0]]
+
+
+def test_follow_documents() -> None:
+    """Two documents agreeing on another sector than the map's (Amfreville,
+    14G02 on the map, 14G08 in the EPSM Caen documents after the 2019
+    re-zoning) win; one alone does not, nor hospital rows, a document
+    giving the map's sector or a third one blocks, and a commune split
+    between parts is left to its map."""
+    sectors = {"14G08": {"st": [{"n": "CMP"}]}, "14G03": {"st": [{"n": "CMP"}]}}
+
+    def commune(*parts: str) -> list[dict]:
+        return [{"insee": "14009", "name": "Amfreville", "d": "14", "g": "anap", "streets": False,
+                 "parts": [{"label": "Amfreville", "part": "", "a": a, "c": "14I01", "page": "14009"} for a in parts]}]
+
+    two = {"sectorisation": {"14009": {"a": [("14G08", 3)]}}, "tool": {"14009": {"a": [("14G08", "77")]}}}
+    entries = commune("14G02")
+    [f] = follow_documents(entries=entries, docs=two, sectors=sectors)
+    assert (f.kind, f.old, f.new, f.src) == ("a", "14G02", "14G08", [("sectorisation", 3), ("tool", "77")])
+    follow(entries=entries, followed=[f])
+    assert entries[0]["parts"][0]["a"] == "14G08"
+    # Then each document confirms the commune at sector level.
+    for key, doc in two.items():
+        assert cross_check(entries=entries, key=key, doc=doc, guides={}, partial=True) == []
+    assert entries[0]["chk"] == [["a", "sectorisation", 3], ["a", "tool", "77"]]
+
+    assert follow_documents(entries=commune("14G02"), docs={"tool": two["tool"]}, sectors=sectors) == []
+    for dissent in ("14G02", "14G03", "14G08/14G03"):
+        rows = [(c, 5) for c in dissent.split("/")]
+        assert follow_documents(entries=commune("14G02"), docs=two | {"ars": {"14009": {"a": rows}}}, sectors=sectors) == []
+    hospitals = {"h1": {"14009": {"a": [("14G08+14G09", 1)]}}, "h2": {"14009": {"a": [("14G08+14G03", 2)]}}}
+    assert follow_documents(entries=commune("14G02"), docs=hospitals, sectors=sectors) == []
+    # A hospital row without the new sector blocks, one with it does not.
+    assert follow_documents(entries=commune("14G02"), docs=two | {"h": {"14009": {"a": [("14G02+14G03", 1)]}}}, sectors=sectors) == []
+    assert len(follow_documents(entries=commune("14G02"), docs=two | hospitals, sectors=sectors)) == 1
+    assert follow_documents(entries=commune("14G02", "14G05"), docs=two, sectors=sectors) == []
+    # A new sector without CMP is not followed.
+    assert follow_documents(entries=commune("14G02"), docs=two, sectors={"14G08": {"st": []}}) == []
 
 
 def test_spell_names() -> None:

@@ -212,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.563.1"
+__version__ = "0.564.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -233,7 +233,7 @@ from dom_tables import TABLES as DOM_TABLES, add_dom  # noqa: E402
 from finess_parser import FINESS_SOURCE  # noqa: E402
 from websites import add_websites, read_websites, website_counts  # noqa: E402
 from geocode import accept, add_positions, geocode, geocoded_addresses, read_positions, read_towns, write_positions  # noqa: E402
-from commune_checks import COMMUNE_TOOLS, arrete_doc, cross_check, fill_absent, read_check_rows, tool_doc, transcribed_docs  # noqa: E402
+from commune_checks import COMMUNE_TOOLS, arrete_doc, cross_check, fill_absent, follow, follow_documents, follow_issues, read_check_rows, tool_doc, transcribed_docs  # noqa: E402
 from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from issues import anap_mismatches, finess_unlisted  # noqa: E402
@@ -420,27 +420,35 @@ def build() -> None:
         guides=guides,
         finess=FINESS_SOURCE,
     )
-    # The ANAP communes of the Nord, Pas-de-Calais and Somme, cross-checked
-    # with the arrêté their communes do not come from (commune_checks.py).
-    issues += cross_check(
-        entries=table.entries,
-        key="hdf-arrete",
-        doc=hdf_doc,
-        guides=guides,
-    )
-    docs = {"hdf-arrete": hdf_doc}
+    # The official documents giving the sector of each commune
+    # (commune_checks.py), as (key, doc, partial): the arrêté of the Nord,
+    # Pas-de-Calais and Somme, whose ANAP communes do not come from it, the
+    # lists of data/commune-checks.csv and the commune search tools
+    # (COMMUNE_TOOLS, by key: their files are read in any order). A list,
+    # not a dict: a key can be both a list and a tool (chu-montpellier-mpea:
+    # a hospital row for Montpellier, the MPEA tool for the other communes),
+    # each cross-checked on its own.
+    checks = [("hdf-arrete", hdf_doc, False)]
     for key, doc in transcribed_docs(read_check_rows(), table.entries).items():
         guides.setdefault(key, guide_entry(key))
-        issues += cross_check(entries=table.entries, key=key, doc=doc, guides=guides, partial=True)
-        docs[key] = doc
-    # And those of the commune search tools (COMMUNE_TOOLS), by key: their
-    # files are read in any order.
+        checks.append((key, doc, True))
     for key, tool in sorted(COMMUNE_TOOLS.items()):
         check_pdf(path=tool["file"], expected=tool["sha256"], label=key)
         guides[key] = {k: tool[k] for k in SOURCE_KEYS}
-        doc = tool_doc(read_table(tool["file"]), table.entries, tool)
-        issues += cross_check(entries=table.entries, key=key, doc=doc, guides=guides, partial=tool["partial"])
-        docs[key] = doc
+        checks.append((key, tool_doc(read_table(tool["file"]), table.entries, tool), tool["partial"]))
+    # The rows of each source, both docs of a key merged: one source.
+    docs: dict[str, dict] = {}
+    for key, doc, _ in checks:
+        for insee, kinds in doc.items():
+            for kind, rows in kinds.items():
+                docs.setdefault(key, {}).setdefault(insee, {}).setdefault(kind, []).extend(rows)
+    # Where two of them agree on another sector than the map's, the commune
+    # takes it, before the cross-check, which then confirms it with them.
+    followed = follow_documents(entries=table.entries, docs=docs, sectors=sectors)
+    follow(entries=table.entries, followed=followed)
+    issues += follow_issues(followed=followed, guides=guides)
+    for key, doc, partial in checks:
+        issues += cross_check(entries=table.entries, key=key, doc=doc, guides=guides, partial=partial)
     # The communes absent from the map, from these documents when they agree.
     filled = fill_absent(entries=table.entries, docs=docs, codes=set(sectors))
     logger.info(f"{len(filled)} communes absent from the map given the sectors of official documents: {filled}")
