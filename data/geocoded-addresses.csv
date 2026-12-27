@@ -2931,23 +2931,21 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 79,"8, rue Eloi Ricard - 79500 Melle",46.22729,-0.14116,0.96,housenumber,Rue Eloi Ricard,79500,Melle,Melle,79174
 79,"Place du Centenaire, 79400 Saint-Maixent-l'École",46.41141,-0.20337,0.68,street,Place du Marché,79400,Saint-Maixent-l'École,,79270
 79,Rue de Goise - 79000 Niort,46.31306,-0.45397,0.98,street,Rue de Goise,79000,Niort,,79191
+80,"1 rue du Bois de Sapin, 80600 Doullens",50.15407,2.35180,0.95,housenumber,Rue du Bois de Sapin,80600,Doullens,,80253
 80,"1, bis, rue Ambroise Paré, 80200 Péronne",49.93417,2.93413,0.88,housenumber,Rue Ambroise Paré,80200,Péronne,,80620
 80,"1, rue du Moulinet, 80700 Roye",49.69681,2.79146,0.88,street,Rue du Moulinet,80700,Roye,,80685
-80,"12, rue d'Airaines, 80640 Hornoy-le-Bourg",49.84759,1.90302,0.95,housenumber,Rue d'Airaines,80640,Hornoy-le-Bourg,,80443
 80,"15, place de l'Hôtel de ville, 80400 Ham",49.74789,3.07234,0.96,housenumber,Place de l’Hotel de Ville,80400,Ham,,80410
 80,"17, rue Jules Vallès, 80130 Friville-Escarbotin",50.08980,1.55204,0.96,housenumber,Rue Jules Vallés,80130,Friville-Escarbotin,,80368
-80,"18, rue Blondel, 80640 Hornoy-le-Bourg",49.84801,1.89806,0.95,housenumber,Rue Blondel,80640,Hornoy-le-Bourg,,80443
 80,"2 bis, place au Feurre, 80000 Amiens",49.89688,2.29798,0.89,housenumber,Place au Feurre,80000,Amiens,,80021
 80,"23, rue Pasteur, 80130 Friville-Escarbotin",50.08910,1.54306,0.96,housenumber,Rue Pasteur,80130,Friville-Escarbotin,,80368
 80,"275, rue Jules Barni, 80000 Amiens",49.88622,2.31829,0.98,housenumber,Rue Jules Barni,80000,Amiens,,80021
+80,"3 rue d'Airaines, 80640 Hornoy-le-Bourg",49.84724,1.90278,0.95,housenumber,Rue d'Airaines,80640,Hornoy-le-Bourg,,80443
 80,"3, rue de l'Hôtel Dieu, 80100 Abbeville",50.10401,1.83027,0.97,housenumber,Rue de l'Hôtel-dieu,80100,Abbeville,,80001
-80,"6, rue du Quai, 80800 Corbie",49.90762,2.50863,0.96,housenumber,Rue du Quai,80800,Corbie,,80212
+80,"33 rue Gambetta, 80800 Corbie",49.91399,2.51473,0.96,housenumber,Rue Gambetta,80800,Corbie,,80212
 80,"64 Bis rue du Vivier, 80000 Amiens",49.89310,2.30909,0.89,housenumber,Rue du Vivier,80000,Amiens,,80021
-80,"64, bis rue du Vivier, 80000 Amiens",49.89310,2.30909,0.89,housenumber,Rue du Vivier,80000,Amiens,,80021
 80,"7, rue des Chanoines (2e étage), 80200 Péronne",49.92711,2.93305,0.96,housenumber,Rue des Chanoines,80200,Péronne,,80620
 80,"7, rue du chemin vert, 80500 Montdidier",49.65019,2.57186,0.96,housenumber,Rue du Chemin Vert,80500,Montdidier,,80561
 80,"CCAS. Rue Ambroise Croizat, 80420 Flixecourt",50.01027,2.08086,0.51,street,Rue Croquoison,80420,Flixecourt,,80318
-80,"CH, route de Routequeue, 80600 Doullens",50.15146,2.35229,0.81,street,Rue de Routequeue,80600,Doullens,,80253
 80,"Centre Hospitalier de Corbie, 33 rue Gambetta, 80800 Corbie",49.91399,2.51473,0.96,housenumber,Rue Gambetta,80800,Corbie,,80212
 80,"Route de Saint-Pol, 80600 Doullens",50.16186,2.33589,0.96,street,Route de Saint-Pol,80600,Doullens,,80253
 80,"Rue Tien-Tsin, 80300 Albert",50.00113,2.65328,0.96,street,Rue Tien Tsin,80300,Albert,,80016

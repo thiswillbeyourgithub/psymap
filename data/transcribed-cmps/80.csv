@@ -1,3 +1,11 @@
 source,page,code,name,address,phones,note
 epsm-somme-cmp-vivier,0,80G08,CMP Vivier (CAPA),"64 Bis rue du Vivier, 80000 Amiens",03 22 45 46 79,Seul CMP adultes de l'EPSM à Amiens ; la page ne cite pas le secteur.
 epsm-somme-cmp-capa-2026,6,80G02,CMP adultes Corbie,"Centre Hospitalier de Corbie, 33 rue Gambetta, 80800 Corbie",03 22 96 10 32,"Dépliant sans code ; secteur de la commune (carte ANAP). Même adresse et même téléphone sur la page du CMP (site de l'EPSM, décembre 2026) ; l'annuaire F2RSM (février 2025) donnait encore le 6, rue du Quai et le 03 22 91 40 56."
+epsm-somme-cmp-vivier,0,80G01,CMP adultes Le Capas,"64 Bis rue du Vivier, 80000 Amiens",03 22 45 46 79,Le CMP Vivier (CAPA) de l'EPSM ; la page ne cite pas le secteur.
+epsm-somme-cmp-hornoy-le-bourg,0,80G01,CMP adultes (antenne),"3 rue d'Airaines, 80640 Hornoy-le-Bourg",03 22 90 65 63,"Page sans secteur ; secteur de l'annuaire F2RSM, qui donnait (février 2025) le 12, rue d'Airaines et le 03 22 45 46 79."
+epsm-somme-cmp-place-au-feurre-doullens,0,80I01,CMP infanto-juvénile,"1 rue du Bois de Sapin, 80600 Doullens",03 22 91 11 22,"Antenne de Doullens du CMP Place au Feurre ; l'annuaire F2RSM (février 2025) la plaçait au CH, route de Routequeue."
+f2rsm-cmp,48,80I01,CMP infanto-juvénile,"2 bis, place au Feurre, 80000 Amiens",03 22 91 11 22,Inchangé depuis l'annuaire F2RSM (février 2025).
+f2rsm-cmp,49,80I01,CMP infanto-juvénile,"CCAS. Rue Ambroise Croizat, 80420 Flixecourt",03 22 91 11 22,Inchangé depuis l'annuaire F2RSM (février 2025).
+epsm-somme-cmp-jules-ferry-corbie,0,80I02,CMP infanto-juvénile,"33 rue Gambetta, 80800 Corbie",03 22 22 36 00,"Antenne de Corbie du CMP Jules Ferry Le Belvédère ; l'annuaire F2RSM (février 2025) donnait le 6, rue du Quai et le 03 22 96 00 00."
+epsm-somme-cmp-jules-ferry-hornoy-le-bourg,0,80I02,CMP infanto-juvénile,"3 rue d'Airaines, 80640 Hornoy-le-Bourg",03 22 22 36 00,"Antenne d'Hornoy-le-Bourg du CMP Jules Ferry Le Belvédère ; l'annuaire F2RSM (février 2025) donnait le 18, rue Blondel et le 03 22 90 65 63."
+f2rsm-cmp,48,80I02,CMP infanto-juvénile Jules Ferry,"275, rue Jules Barni, 80000 Amiens",03 22 22 36 00,Inchangé depuis l'annuaire F2RSM (février 2025).

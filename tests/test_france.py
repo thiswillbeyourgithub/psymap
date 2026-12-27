@@ -76,7 +76,10 @@ F2RSM_OVERRIDDEN = {
     "62I06": "ch-henin-psychiatrie-infanto-juvenile-2026",
     "62I07": "ghat-structures-ville-pedopsychiatrie-2026",
     "62I08": "epsm-camiers-cmp-2026",
+    "80G01": "epsm-somme-cmp-vivier",
     "80G02": "epsm-somme-cmp-capa-2026",
+    "80I01": "epsm-somme-cmp-place-au-feurre-doullens",
+    "80I02": "epsm-somme-cmp-jules-ferry-corbie",
 }
 # Same for the CH Guillaume Régnier leaflet (regnier_parser.py, June 2025):
 # the 35 sectors it runs, the others belong to the Saint-Malo and Redon
