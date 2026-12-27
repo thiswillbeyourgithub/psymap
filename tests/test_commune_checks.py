@@ -123,6 +123,24 @@ def test_cross_check_reduces_map_sub_sectors() -> None:
     issues = cross_check(entries=entries, key="k", doc={"95018": {"a": [("95G05", 0)]}}, guides={"k": {"name": "couche"}, "anap": {}})
     assert issues == [] and entries[0]["chk"] == [["a", "k", 0]]
 
+def test_hospital_row_decides_partial_sector_rows() -> None:
+    """The CH Douai page puts Douai (59178) under 59G28 alone, the map splits
+    it between 59G27 and 59G28: the sector row neither confirms nor
+    contradicts the map, so the hospital row 59G27+59G28 of the same page
+    gives Douai its weak check. A commune its sector row confirms keeps
+    that confirmation only."""
+    part = lambda a: {"label": "X", "part": "", "a": a, "c": "", "page": "x"}
+    entries = [
+        {"insee": "59178", "name": "Douai", "d": "59", "g": "anap", "parts": [part("59G27"), part("59G28")]},
+        {"insee": "59028", "name": "Auby", "d": "59", "g": "anap", "parts": [part("59G27")]},
+    ]
+    doc = {i: {"a": [(code, 0), ("59G27+59G28", 0)]} for i, code in [("59178", "59G28"), ("59028", "59G27")]}
+    issues = cross_check(entries=entries, key="chdouai-cmp-cattp-2025", doc=doc, guides={"chdouai-cmp-cattp-2025": {"name": "page"}, "anap": {}}, partial=True)
+    assert issues == []
+    assert entries[0]["chk"] == [["a", "chdouai-cmp-cattp-2025", 0, "h"]]
+    assert entries[1]["chk"] == [["a", "chdouai-cmp-cattp-2025", 0]]
+
+
 def test_filled_communes_are_confirmed() -> None:
     """A commune absent from the map (Chesley, 10098) given its sectors by an
     official document is confirmed by every document giving them, so its

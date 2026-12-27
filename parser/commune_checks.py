@@ -37,7 +37,10 @@ listing the communes of a hospital, not of its sectors, gives them all in
 the code: "34G01+34G02+...+34G07" (HOSPITAL_SEP). A commune whose map
 sector is one of them gets a weaker check, ``["a", key, page, "h"]``
 (llm_pages.HOSPITAL_CHECK), never counted as a confirmation; one whose map
-sector is none of them is a mismatch. A hospital of a single sector ends
+sector is none of them is a mismatch. The hospital rows of a commune count
+only when its sector rows in the same document neither confirm nor
+contradict the map (none, or one sector of a commune the map splits). A
+hospital of a single sector ends
 with the separator, "61G03+": a document giving no code proves the
 hospital, not the sector.
 
@@ -638,6 +641,15 @@ def cross_check(
     >>> entries[0]["chk"]
     [['a', 'hdf-arrete', 3], ['a', 'hdf-arrete', 4, 'h']]
 
+    A sector-level row inside the map's sectors (Douai, 59G28 on the page,
+    59G27 and 59G28 on the map) gives no verdict: the hospital row decides.
+
+    >>> douai = [{"insee": "59178", "name": "Douai", "d": "59", "g": "anap", "parts": [part("59G27", ""), part("59G28", "")]}]
+    >>> cross_check(entries=douai, key="hdf-arrete", doc={"59178": {"a": [("59G28", 0), ("59G27+59G28", 0)]}}, guides=guides)
+    []
+    >>> douai[0]["chk"]
+    [['a', 'hdf-arrete', 0, 'h']]
+
     An overseas department has a three-digit code:
 
     >>> reunion = [{"insee": "97411", "name": "Saint-Denis", "d": "974", "g": "anap", "parts": [part("99G01", "99I01")]}]
@@ -655,7 +667,8 @@ def cross_check(
     doc : dict[str, dict[str, list[tuple[str, int]]]]
         INSEE -> kind -> [(sector code, page)], e.g. arrete_doc; a code of
         several sectors joined by HOSPITAL_SEP is a hospital-level row,
-        used when the kind has no sector-level one.
+        used when the kind has no sector-level one or when those neither
+        agree nor disagree with the map.
     guides : dict[str, dict]
         Sources of the data file, for the names in the texts.
     partial : bool
@@ -688,16 +701,24 @@ def cross_check(
             # The sector-level rows, else those of the hospital (one of its
             # sectors only is known): a map sector among them is a weaker
             # check, a commune split with another hospital's sector (an
-            # overlap) neither.
-            used = [(c, pg) for c, pg in rows[kind] if HOSPITAL_SEP not in c] or rows[kind]
-            hospital = HOSPITAL_SEP in used[0][0]
-            doc_codes = base_codes([c for code, _ in used for c in code_sectors(code)])
+            # overlap) neither. The hospital rows also decide when the
+            # sector rows give no verdict, one set of sectors inside the
+            # other: Douai, under 59G28 alone on the CH Douai page, split
+            # 59G27/59G28 by the map, is in the hospital's 59G27+59G28.
             map_codes = base_codes([p[kind] for p in e["parts"] if p[kind]])
-            page = used[0][1]
-            if hospital:
-                agree, disagree = bool(map_codes) and map_codes <= doc_codes, bool(map_codes) and not map_codes & doc_codes
-            else:
-                agree, disagree = map_codes == doc_codes, not (map_codes <= doc_codes or doc_codes <= map_codes)
+            sector_rows = [(c, pg) for c, pg in rows[kind] if HOSPITAL_SEP not in c]
+            hospital_rows = [(c, pg) for c, pg in rows[kind] if HOSPITAL_SEP in c]
+            for hospital, used in ((False, sector_rows), (True, hospital_rows)):
+                if not used:
+                    continue
+                doc_codes = base_codes([c for code, _ in used for c in code_sectors(code)])
+                page = used[0][1]
+                if hospital:
+                    agree, disagree = bool(map_codes) and map_codes <= doc_codes, bool(map_codes) and not map_codes & doc_codes
+                else:
+                    agree, disagree = map_codes == doc_codes, not (map_codes <= doc_codes or doc_codes <= map_codes)
+                if agree or disagree:
+                    break
             if agree:
                 chk.append([kind, key, page, HOSPITAL_CHECK] if hospital else [kind, key, page])
             elif disagree:
