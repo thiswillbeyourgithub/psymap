@@ -52,11 +52,19 @@ MAX_WITHOUT_SECTOR = 15
 # (hdf_parser.CMP_ONLY_DEPTS), the ones it has no CMP for (February 2025
 # edition, checked by hand: none of these codes is in the PDF), and the ones
 # a hospital document takes over (62G01: its CMP, shared with 62G02 in the
-# annuaire, comes from the CH Calais page; 80G02: its Corbie CMP moved to the
-# CH de Corbie, 33 rue Gambetta, per the EPSM de la Somme June 2026 leaflet).
+# annuaire, comes from the CH Calais page; the others: a hospital page or
+# leaflet gives a CMP that moved or changed number since, e.g. 80G02: its
+# Corbie CMP moved to the CH de Corbie per the EPSM de la Somme June 2026
+# leaflet).
 CMP_ONLY_DEPTS = {"59", "62", "80"}
 NO_F2RSM_CMP = {"59G17", "80G08"}
-F2RSM_OVERRIDDEN = {"62G01": "ch-calais-cmp-adultes", "80G02": "epsm-somme-cmp-capa-2026"}
+F2RSM_OVERRIDDEN = {
+    "59G05": "ghtpsy-cmp-hazebrouck-59g05-2026",
+    "59G18": "epsm-lm-csm-trieste-59g18",
+    "59G19": "ghtpsy-plaquette-59g19-2026",
+    "62G01": "ch-calais-cmp-adultes",
+    "80G02": "epsm-somme-cmp-capa-2026",
+}
 # Same for the CH Guillaume Régnier leaflet (regnier_parser.py, June 2025):
 # the 35 sectors it runs, the others belong to the Saint-Malo and Redon
 # hospitals.

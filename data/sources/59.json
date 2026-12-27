@@ -154,5 +154,34 @@
     "pinned": "archive",
     "sha256": "914dab5739554602695fb6d90abfa09b7f2727814c9274e7e24cbe7ccc463a81",
     "file": "chsaintamand-psychiatrie-2026.html"
+  },
+  "ghtpsy-cmp-hazebrouck-59g05-2026": {
+    "doc": "ghtpsy-cmp-hazebrouck-59g05-2026, epsm-lm-csm-trieste-59g18, ghtpsy-plaquette-59g19-2026: transcribed_cmps.py (Nord, EPSM des Flandres and EPSM Lille Métropole CMPs that moved or changed number since the February 2025 F2RSM annuaire).",
+    "name": "« CMP et CATTG d'Hazebrouck » (secteur 59G05, EPSM des Flandres), site du GHT de psychiatrie du Nord - Pas-de-Calais, décembre 2026",
+    "title": "GHT de psychiatrie du Nord - Pas-de-Calais, CMP et CATTG d'Hazebrouck",
+    "edition": "décembre 2026",
+    "url": "https://www.ghtpsy-npdc.fr/structure/epsm-fl/cmp-et-cattg-dhazebrouck",
+    "archive_pending": true,
+    "sha256": "2def588998b96cf43c5a7800a0148875bb9f0577be139680afce0650d4df17c1",
+    "file": "ghtpsy-cmp-hazebrouck-59g05-2026.html"
+  },
+  "epsm-lm-csm-trieste-59g18": {
+    "name": "« Centre de Santé Mentale Trieste » (secteur 59G18), site de l'EPSM Lille Métropole, novembre 2025",
+    "title": "EPSM Lille Métropole, centre de santé mentale Trieste",
+    "edition": "novembre 2025",
+    "url": "https://www.epsm-lille-metropole.fr/structures/59g18/centre-de-sante-mentale-trieste",
+    "archive": "https://web.archive.org/web/20251121052002id_/https://www.epsm-lille-metropole.fr/structures/59g18/centre-de-sante-mentale-trieste",
+    "pinned": "archive",
+    "sha256": "1f19a211df462fdf5daebb6e8fe9ac6c32decce091b29fc86740c04f8df6ffe4",
+    "file": "epsm-lm-csm-trieste-59g18-2025.html"
+  },
+  "ghtpsy-plaquette-59g19-2026": {
+    "name": "Plaquette du secteur 59G19 (EPSM Lille Métropole), site du GHT de psychiatrie du Nord - Pas-de-Calais, novembre 2026",
+    "title": "GHT de psychiatrie du Nord - Pas-de-Calais, plaquette du secteur 59G19",
+    "edition": "novembre 2026",
+    "url": "https://www.ghtpsy-npdc.fr/sites/default/files/2026-11/2026-11-9_LM-G19_Plaquette-secteur.pdf",
+    "archive_pending": true,
+    "sha256": "de0afe7cfee147d246803fd911b51ac406aedda416adb6f56e0cd1d545ba8f3d",
+    "file": "ghtpsy-plaquette-59g19-2026.pdf"
   }
 }

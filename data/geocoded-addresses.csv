@@ -1571,6 +1571,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 58,Centre social - Place Louis Lepère - Moulins Engilbert,46.98867,3.80910,0.69,street,Place Louis Lepère,58290,Moulins-Engilbert,,58182
 58,Place Louis Bouiller - 58240,46.79057,3.11548,0.81,street,Place Louis Bouiller,58240,Saint-Pierre-le-Moûtier,,58264
 58,Rue du Collège - 58400,50.69643,3.17800,0.69,street,Rue du Collège,59100,Roubaix,,59512
+59,"1 place des Bleuets, 59250 Halluin",50.77953,3.11493,0.95,housenumber,Place des Bleuets,59250,Halluin,,59279
 59,"1, rue des Comices, 59650 Villeneuve-d’Ascq",50.64061,3.15241,0.97,housenumber,Rue des Comices,59650,Villeneuve-d'Ascq,,59009
 59,"10 bis, place du marché aux toiles, 59280 Armentières",50.68822,2.88269,0.84,housenumber,Place du Marche aux Toiles,59280,Armentières,,59017
 59,"101, rue des prêtres - Le Cerisier, 59660 Merville",50.64523,2.63637,0.72,housenumber,Rue des Pretres,59660,Merville,,59400
@@ -1578,7 +1579,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"11, rue Diligent, 59155 Faches-Thumesnil",50.60501,3.06636,0.84,housenumber,Rue André Diligent,59155,Faches-Thumesnil,,59220
 59,"11, rue Notre-Dame, 59163 Condé-sur-l’Escaut",50.45031,3.59258,0.96,housenumber,Rue Notre-dame,59163,Condé-sur-l'Escaut,,59153
 59,"11, rue des Arbress, 59140 Dunkerque",51.03963,2.37947,0.95,housenumber,Rue des Arbres,59140,Dunkerque,Dunkerque,59183
-59,"119, rue du Général de Gaulle, 59110 La Madeleine",50.65249,3.07272,0.97,housenumber,Rue du Général de Gaulle,59110,La Madeleine,,59368
+59,"119 bis rue du Gal de Gaulle, La Madeleine",50.65258,3.07276,0.72,housenumber,Rue du Général de Gaulle,59110,La Madeleine,,59368
 59,"12, boulevard du Président Kennedy, 59220 Denain",50.33255,3.39021,0.71,housenumber,Boulevard Kennedy,59220,Denain,,59172
 59,"12, faubourg Fauroeulx, 59530 Le Quesnoy",50.24439,3.64415,0.96,housenumber,Faubourg Fauroeulx,59530,Le Quesnoy,,59481
 59,"129, rue de la République, 59540 Caudry",50.12914,3.40521,0.97,housenumber,Rue de la République,59540,Caudry,,59139
@@ -1588,7 +1589,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"142, rue Gambetta, 59330 Hautmont",50.25732,3.90899,0.97,housenumber,Rue Gambetta,59330,Hautmont,,59291
 59,"172, rue de Wazemmes, 59000 Lille",50.62309,3.05498,0.98,housenumber,Rue de Wazemmes,59000,Lille,Lille,59350
 59,"18, rue Sencier, 59611 Fourmies cedex",50.01632,4.05526,0.84,housenumber,Rue Sencier,59610,Fourmies,,59249
-59,"180, rue de Lille, 59250 Halluin",50.77825,3.12450,0.98,housenumber,Rue de Lille,59250,Halluin,,59279
 59,"181, rue Gauthier, 59400 Cambrai",50.16226,3.25603,0.98,housenumber,Rue Gauthier,59400,Cambrai,,59122
 59,"187, route de Douai, 59165 Auberchicourt",50.33425,3.22347,0.83,housenumber,Rue de Douai,59165,Auberchicourt,,59024
 59,"2, Grand'Place, 59560 Comines",50.76499,3.00671,0.96,housenumber,Grand Place,59560,Comines,,59152
@@ -1655,7 +1655,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"Avenue Désandrouin, 59300 Valenciennes",50.36131,3.49538,0.98,street,Avenue Desandrouin,59300,Valenciennes,,59606
 59,Route de Cambrai 59187 Dechy,50.33788,3.09924,0.95,street,Route de Cambrai,59187,Dechy,,59170
 59,"Rue de l'Hôpital - BP 29, 59611 Fourmies cedex",50.01175,4.05964,0.85,street,Rue de l'Hôpital,59610,Fourmies,,59249
-59,"Rue du commissariat - Résidence Hollebecque, 59190 Hazebrouck",50.72156,2.54110,0.60,street,Rue du Commissariat,59190,Hazebrouck,,59295
+59,"Résidence Hollebecque, rue du commissariat, 59190 Hazebrouck",50.72156,2.54110,0.60,street,Rue du Commissariat,59190,Hazebrouck,,59295
 59,"rue George Sand, 59760 Grande-Synthe",51.01745,2.30887,0.96,street,Rue George Sand,59760,Grande-Synthe,,59271
 60,"1 bis, ruelle Paradis, 60140 Liancourt",49.33311,2.46287,0.82,housenumber,Ruelle du Paradis,60140,Liancourt,,60360
 60,"1, rue Henri Barbusse, 60110 Méru",49.23481,2.10523,0.90,street,Rue Henri Barbusse,60110,Méru,,60395
