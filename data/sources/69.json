@@ -50,12 +50,12 @@
     "doc": "arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp-2: transcribed_cmps.py (Rhône, web page).",
     "name": "CH Saint Jean de Dieu (Fondation ARHM)",
     "title": "CSA de Thurins",
-    "edition": "décembre 2025",
+    "edition": "juin 2026",
     "url": "https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-cmp-cattp-2/",
-    "archive": "https://web.archive.org/web/20251205150137id_/https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-cmp-cattp-2/",
+    "archive": "https://web.archive.org/web/20260608203528id_/https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-cmp-cattp-2/",
     "pinned": "archive",
-    "sha256": "4b4e0c7bec5aff580e1c877191ee15d927ae07546132670f1bded0e7eae4578f",
-    "file": "arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp-2.html"
+    "sha256": "08d79f5b84bafeafc8b731ced7b66ab4af1f55476a1ec3f9127cf5669d0fdca3",
+    "file": "arhm-sjd-centre-de-soins-ambulatoires-cmp-cattp-2-2026.html"
   },
   "arhm-sjd-centre-medico-psychologique": {
     "doc": "arhm-sjd-centre-medico-psychologique: transcribed_cmps.py (Rhône, web page).",
@@ -116,12 +116,12 @@
     "doc": "arhm-sjd-centre-de-soins-ambulatoires-dyvours: transcribed_cmps.py (Rhône, web page).",
     "name": "CH Saint Jean de Dieu (Fondation ARHM)",
     "title": "CSA d'Yvours",
-    "edition": "décembre 2025",
+    "edition": "juillet 2026",
     "url": "https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-dyvours/",
-    "archive": "https://web.archive.org/web/20251205152851id_/https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-dyvours/",
+    "archive": "https://web.archive.org/web/20260720222822id_/https://sjd.fondationarhm.fr/structures/centre-de-soins-ambulatoires-dyvours/",
     "pinned": "archive",
-    "sha256": "3a7c0634b14eaad6dde829c6b74392e874a233b879c373510ec1f37dbcb6214b",
-    "file": "arhm-sjd-centre-de-soins-ambulatoires-dyvours.html"
+    "sha256": "df1412dc7a556ec21bc59845f1f88370e0c3306119c1b5df812d8277556823be",
+    "file": "arhm-sjd-centre-de-soins-ambulatoires-dyvours-2026.html"
   },
   "arhm-sjd-cmp-cattp-csa-pour-adolescents-arthur-rimbaud": {
     "doc": "arhm-sjd-cmp-cattp-csa-pour-adolescents-arthur-rimbaud: transcribed_cmps.py (Rhône, web page).",
@@ -248,23 +248,23 @@
     "doc": "arhm-sjd-centre-medico-psychologique-4: transcribed_cmps.py (Rhône, web page).",
     "name": "CH Saint Jean de Dieu (Fondation ARHM)",
     "title": "CMP de Sainte-Foy-lès-Lyon",
-    "edition": "décembre 2025",
+    "edition": "juin 2026",
     "url": "https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-4/",
-    "archive": "https://web.archive.org/web/20251205143204id_/https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-4/",
+    "archive": "https://web.archive.org/web/20260608201041id_/https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-4/",
     "pinned": "archive",
-    "sha256": "ae2ba2f0e1a4b7f6bf799458a08e1b5053cc12ac1cee58a1e81210667b80ddc7",
-    "file": "arhm-sjd-centre-medico-psychologique-4.html"
+    "sha256": "bc7b0cb4549f1d24fc944b26f4cacd3e70db050dd6f144abf650ab0db493553a",
+    "file": "arhm-sjd-centre-medico-psychologique-4-2026.html"
   },
   "arhm-sjd-centre-medico-psychologique-5": {
     "doc": "arhm-sjd-centre-medico-psychologique-5: transcribed_cmps.py (Rhône, web page).",
     "name": "CH Saint Jean de Dieu (Fondation ARHM)",
     "title": "CMP de Francheville",
-    "edition": "décembre 2025",
+    "edition": "juin 2026",
     "url": "https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-5/",
-    "archive": "https://web.archive.org/web/20251205142048id_/https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-5/",
+    "archive": "https://web.archive.org/web/20260608200406id_/https://sjd.fondationarhm.fr/structures/centre-medico-psychologique-5/",
     "pinned": "archive",
-    "sha256": "17b9fed3214ba5ede50da0bda2f2deeb7967bfe12f6e4994e392be0393a714b6",
-    "file": "arhm-sjd-centre-medico-psychologique-5.html"
+    "sha256": "b1dc5ee8088e02f4d043556a9cf019ccf6bd661d0217a9610f465ee67db8702a",
+    "file": "arhm-sjd-centre-medico-psychologique-5-2026.html"
   },
   "sante-fr-cmp-infanto-juvenile-chassieu-69i05": {
     "name": "Fiche « CMP infanto-juvénile de Chassieu (CH Le Vinatier) » (69I05), Santé.fr, décembre 2026",

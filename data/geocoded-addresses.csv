@@ -1901,7 +1901,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 68,avenue de Rome à Colmar,48.07511,7.32840,0.89,street,Avenue de Rome,68000,Colmar,,68066
 68,rue Wilson à Sainte-Marie-aux-Mines,48.24866,7.18788,0.91,street,Rue Wilson,68160,Sainte-Marie-aux-Mines,,68298
 69,1 Avenue Montlouis 69410 Champagne-au-Mont-d’Or,45.79965,4.78662,0.91,housenumber,Avenue de Montlouis,69410,Champagne-au-Mont-d'Or,,69040
-69,1 bis chemin de Torey 69340 Francheville,45.74896,4.75600,0.81,housenumber,Chemin du Torey,69340,Francheville,,69089
+69,1 bis chemin de Torey - Bâtiment B 69340 Francheville,45.74896,4.75600,0.65,housenumber,Chemin du Torey,69340,Francheville,,69089
+69,1 bis chemin de Torey - Bâtiment C 69340 Francheville,45.74896,4.75600,0.65,housenumber,Chemin du Torey,69340,Francheville,,69089
 69,1 bis rue de Rome 69140 Rillieux-la-Pape,45.81921,4.90533,0.89,housenumber,Rue de Rome,69140,Rillieux-la-Pape,,69286
 69,1 rue Robespierre 69700 Givors,45.58669,4.77109,0.71,housenumber,Rue Maximilien Robespierre,69700,Givors,,69091
 69,10 avenue Jean Jaurès 69800 Saint-Priest,45.69706,4.94114,0.97,housenumber,Avenue Jean Jaurès,69800,Saint-Priest,,69290
@@ -1966,7 +1967,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 69,71 rue François Peissel 69300 Caluire,45.79610,4.84152,0.79,housenumber,Rue François Peissel,69300,Caluire-et-Cuire,,69034
 69,72 route de Vienne 69320 Feyzin,45.67111,4.86001,0.97,housenumber,Route de Vienne,69320,Feyzin,,69276
 69,77 rue Maryse Bastié 69008 Lyon,45.73282,4.87405,0.98,housenumber,Rue Maryse Bastié,69008,Lyon,,69388
-69,78 Chemin de Montray 69110 Sainte-Foy-lès-Lyon,45.73145,4.79407,0.97,housenumber,Chemin de Montray,69110,Sainte-Foy-lès-Lyon,,69202
 69,"9 rue Marcel Therras, 69150 Décines-charpieu",45.77391,4.97359,0.96,housenumber,Rue Marcel Therras,69150,Décines-Charpieu,,69275
 69,9 rue des Teinturiers 69100 VILLEURBANNE,45.76997,4.86690,0.97,housenumber,Rue des Teinturiers,69100,Villeurbanne,,69266
 69,"98, rue Boileau, 69006 Lyon 6e",45.76754,4.84921,0.87,housenumber,Rue Boileau,69006,Lyon,,69386
