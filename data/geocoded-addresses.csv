@@ -664,6 +664,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 27,"78 Rue de la Vannerie, 27130 Verneuil d'Avre et d'Iton",48.74014,0.92393,0.96,housenumber,Rue de la Vannerie,27130,Verneuil d'Avre et d'Iton,Verneuil-sur-Avre,27679
 27,"88 Rue de Bizy, 27200 Vernon",49.08722,1.47020,0.97,housenumber,Rue de Bizy,27200,Vernon,,27681
 27,"Route de Rouen, 27140 Gisors",49.27923,1.76413,0.97,street,Route de Rouen,27140,Gisors,,27284
+27,"Route de Rouen, BP 83, 27140 Gisors",49.27923,1.76413,0.97,street,Route de Rouen,27140,Gisors,,27284
 28,"1 rue Gabriel Lelong, 28000 Chartres",48.44138,1.48266,0.97,housenumber,Rue Gabriel Lelong,28000,Chartres,,28085
 28,12 cité des vallées - 28800 BONNEVAL,48.18146,1.39413,0.95,housenumber,Cité des Vallées,28800,Bonneval,,28051
 28,"129, rue de Chartres, 28630 Morancez",48.41044,1.48935,0.96,housenumber,Rue de Chartres,28630,Morancez,,28269
@@ -2037,7 +2038,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 72,"Maison du département, 1 place de la République, 72600 MAMERS",48.34877,0.36848,0.96,housenumber,Place de la Republique,72600,Mamers,,72180
 72,"Route de Mesles sur Sarthe, 72600 MAMERS",48.36014,0.35865,0.77,street,Route du Mele Sur Sarthe,72600,Mamers,,72180
 72,"la Chasse du Point du Jour, Bp 10129, 72200 Le Bailleul",47.75064,-0.15853,0.50,street,Lieu Dit le Point du Jour,72200,Crosmières,,72110
-72,"route du Mesle sur Sarthe, 72600 Mamers",48.36014,0.35865,0.87,street,Route du Mele Sur Sarthe,72600,Mamers,,72180
 73,107 avenue du Mont Cenis 73300 ST JEAN DE MAURIENNE,45.27395,6.34883,0.88,housenumber,Avenue du Mont Cenis,73300,Saint-Jean-de-Maurienne,,73248
 73,"111, route de Chambuet 73170 YENNE",45.69879,5.75781,0.96,housenumber,Route de Chambuet,73170,Yenne,,73330
 73,"122, rue de la Prairie 73420 VOGLANS",45.62561,5.87742,0.84,street,Rue de la Prairie,73420,Voglans,,73329
@@ -3013,8 +3013,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 84,"1 rue du Ventoux, 84110 Vaison-la-Romaine",44.24011,5.07384,0.96,housenumber,Rue du Ventoux,84110,Vaison-la-Romaine,,84137
 84,"10, place Saint Pierre, 84400 Apt",43.87586,5.39954,0.87,street,Place Saint Pierre,84400,Apt,,84003
 84,"100 Route d'Orange Les Coustouyes, 84600 Valréas",44.37027,4.97897,0.96,housenumber,Route d'Orange Les Coustouyes,84600,Valréas,,84138
-84,"11, avenue de la Liberation, 84800 L'Isle-sur-la-Sorgue",43.91776,5.05017,0.91,street,Avenue de la Libération,84800,L'Isle-sur-la-Sorgue,,84054
-84,"12 ter, avenue Gabriel Peri, 13160 Châteaurenard",43.88327,4.85195,0.91,housenumber,Avenue Gabriel Péri,13160,Châteaurenard,,13027
 84,"18 rue Ernest Renan, 84110 Vaison-la-Romaine",44.24018,5.07405,0.96,housenumber,Rue Ernest Renan,84110,Vaison-la-Romaine,,84137
 84,"181, rue Françoise Benoit, 84000 Avignon",43.92879,4.82796,0.96,housenumber,Rue Françoise Benoit,84000,Avignon,,84007
 84,"2 rue Saint Augustin, 84600 Valréas",44.38350,4.99123,0.71,housenumber,Rue Saint Augustins La Ville,84600,Valréas,,84138
@@ -3031,7 +3029,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 84,"Centre de soins psychothérapiques Parc Gentilly, Rue de la Coquille, 84700 Sorgues",44.00627,4.87793,0.96,street,Rue de la Coquille,84700,Sorgues,,84129
 84,"Chemin de Queyradel, 84100 Orange",44.13457,4.79616,0.96,street,Chemin de Queyradel,84100,Orange,,84087
 84,"Pôle de santé 980 rue Alphonse Daudet, 84500 Bollène",44.28461,4.75346,0.71,housenumber,Rue Alphonse Daudet,84500,Bollène,,84019
-84,"allée du 26 Aout 1944, 84110 Vaison-la-Romaine",44.23970,5.08061,0.96,street,Allée du 26 Août 1944,84110,Vaison-la-Romaine,,84137
 85,"1, rue Edouard MANET 85600 Montaigu-Vendée",46.97223,-1.30536,0.96,housenumber,Rue Edouard Manet,85600,Montaigu-Vendée,Montaigu,85146
 85,"100, rue des Carrieres, 85400 Luçon",46.46319,-1.17726,0.97,housenumber,Rue des carrières,85400,Luçon,,85128
 85,"100, rue des Carrières, 85400 Luçon",46.46319,-1.17726,0.97,housenumber,Rue des carrières,85400,Luçon,,85128

@@ -143,6 +143,16 @@ def test_sector_given_by_a_document() -> None:
     mamers = [{"insee": "72180", "name": "Mamers", "parts": [{"a": "72G03", "c": "72I03"}]}]
     epsm = {**row("CMP CATTP EPSM MAMERS", dept="72", commune="180", cp="72600 MAMERS"), "nofinesset": "720007749"}
     assert attach([epsm], mamers, {"72G03", "72I03"}) == []
+    # The ESMJ of Vaison moved to 18 rue Ernest Renan; two CMPEA closed (2024).
+    vaison = [{"insee": "84137", "name": "Vaison-la-Romaine", "parts": [{"a": "84G07", "c": "84I01"}]}]
+    esmj = {**row("ESMJ VAISON", dept="84", commune="137", cp="84110 VAISON LA ROMAINE"), "nofinesset": "840011621"}
+    assert attach([esmj], vaison, {"84G07", "84I01"}) == []
+    chateaurenard = [{"insee": "13027", "name": "Châteaurenard", "parts": [{"a": "13G27", "c": "84I02"}]}]
+    cmpea = {**row("CMPEA CHATEAURENARD", dept="13", commune="027", cp="13160 CHATEAURENARD"), "nofinesset": "130042823"}
+    assert attach([cmpea], chateaurenard, {"84I02"}) == []
+    isle = [{"insee": "84054", "name": "L'Isle-sur-la-Sorgue", "parts": [{"a": "84G05", "c": "84I02"}]}]
+    cmpea = {**row("CMPEA ISLE SUR LA SORGUE", dept="84", commune="054", cp="84800 L ISLE SUR LA SORGUE"), "nofinesset": "840013213"}
+    assert attach([cmpea], isle, {"84I02"}) == []
 
 
 def test_split_city() -> None:

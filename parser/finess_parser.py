@@ -114,6 +114,13 @@ FINESS_SOURCE: dict[str, str] = {
 # The EPSM de la Sarthe page of the Mamers CMP (over 16, December 2026)
 # gives it 02 43 78 57 59 / 02 43 31 31 58: "" drops the "CMP CATTP EPSM
 # MAMERS" (72I03) and its 02 43 50 21 60.
+# The CH de Montfavet directory (December 2026) puts the Espace santé mentale
+# des jeunes of Vaison-la-Romaine at 18 rue Ernest Renan: "" drops the "ESMJ
+# VAISON" (84I01), allée du 26 Août 1944, same phone. The CMPEA of
+# Châteaurenard and of L'Isle-sur-la-Sorgue closed in October 2024
+# (written question n° 2294, JO of 26 November 2024,
+# https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE2294.pdf)
+# and are missing from that directory: "" drops them (84I02).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -138,6 +145,9 @@ SECTORS: dict[str, str] = {
     "640021226": "",
     "370017444": "",
     "720007749": "",
+    "840011621": "",
+    "130042823": "",
+    "840013213": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
