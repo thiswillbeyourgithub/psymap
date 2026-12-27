@@ -67,7 +67,10 @@ against that file, and the app cites it without archived copy. The live
 page cannot give that file back, so a machine without it builds without it
 (source_files.get_pdf). Once captured, the entry gets its "archive" and
 "pinned", and the capture replaces the file and the hash: `build_data.py
-archive` does both (archive.py).
+archive` does both (archive.py). A page whose rows are the answer to a form
+sent by POST has "form": true besides "archive_pending": its URL alone gives
+the empty form, so `archive` never captures it and it stays pending (the
+EPSM 71 « Où consulter ? » answers, one entry per territory).
 
 A scan with no text layer has "scanned": true: the names of its
 commune-checks.csv rows cannot be found on the page by the tests, so they

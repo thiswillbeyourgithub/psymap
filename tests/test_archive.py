@@ -91,3 +91,20 @@ def test_watch_rows_are_captured_but_not_pinned(tmp_path, monkeypatch):
     assert pinned == 0 and {p.name: p.read_text(encoding="utf-8") for p in directory.iterdir()} == before
     [row] = read_log(log)
     assert (row["key"], row["attempts"], row["last result"]) == ("street-tool", "1", "captured 20261223004012")
+
+
+def test_form_answers_are_never_sent_to_save_page_now(tmp_path, monkeypatch):
+    # A capture of the URL of a form answer would hold the empty form, and
+    # pinning it would replace the transcribed rows' file.
+    directory = tmp_path / "sources"
+    directory.mkdir()
+    entry = {**ENTRIES["a"], "form": True}
+    (directory / "71.json").write_text(dump_sources({"a": entry}), encoding="utf-8")
+    log = tmp_path / "pending.local.md"
+    asked = []
+    monkeypatch.setattr(archive, "capture_since", lambda url, since: asked.append(url))
+    monkeypatch.setattr(archive, "save_page_now", lambda url: asked.append(url) or "20261223004012")
+    pinned = archive.archive_pending(
+        sources=read_sources(directory)[0], sources_dir=directory, log=log, local_path=lambda k: tmp_path / k, hours=1, pause=0
+    )
+    assert pinned == 0 and asked == [] and read_sources(directory)[0]["a"] == entry

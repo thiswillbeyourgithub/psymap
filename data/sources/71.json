@@ -117,6 +117,7 @@
     "edition": "décembre 2026",
     "url": "https://www.epsm71.fr/ou-consulter/",
     "archive_pending": true,
+    "form": true,
     "sha256": "01609f079d6bcb681f70c568892dccf0b4fa31b49e4df020cc0acab0860f1e3b",
     "file": "epsm71-ou-consulter-creusot-montceau-2026.html"
   },
@@ -126,6 +127,7 @@
     "edition": "décembre 2026",
     "url": "https://www.epsm71.fr/ou-consulter/",
     "archive_pending": true,
+    "form": true,
     "sha256": "9860a2224452e60e04ea5ad3b47cb3bf4e2814f2d9f6a74f28c6b4052e540708",
     "file": "epsm71-ou-consulter-grand-chalon-2026.html"
   },
@@ -135,6 +137,7 @@
     "edition": "décembre 2026",
     "url": "https://www.epsm71.fr/ou-consulter/",
     "archive_pending": true,
+    "form": true,
     "sha256": "fe812f8220b91a74370cb3e60c10c0054d25f51c50050c94cab49c7f0732ecc5",
     "file": "epsm71-ou-consulter-bresse-2026.html"
   },
@@ -144,6 +147,7 @@
     "edition": "décembre 2026",
     "url": "https://www.epsm71.fr/ou-consulter/",
     "archive_pending": true,
+    "form": true,
     "sha256": "0c9fa3552e7183e768f3870175d8c2bfb855eb0dfa1aeeaf696077e80caacc55",
     "file": "epsm71-ou-consulter-bourgogne-meridionale-2026.html"
   }

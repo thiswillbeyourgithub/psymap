@@ -77,14 +77,16 @@ def now() -> str:
 
 def pending_sources(sources: dict[str, dict]) -> dict[str, str]:
     """
-    The entries waiting for their capture.
+    The entries waiting for their capture, the answers to a form ("form")
+    left out: a capture of their URL would only hold the empty form.
 
     Examples
     --------
-    >>> pending_sources({"a": {"url": "u", "archive_pending": True}, "b": {"url": "v", "archive": "w"}})
+    >>> pending_sources({"a": {"url": "u", "archive_pending": True}, "b": {"url": "v", "archive": "w"},
+    ...                  "f": {"url": "u", "archive_pending": True, "form": True}})
     {'a': 'u'}
     """
-    return {key: meta["url"] for key, meta in sources.items() if meta.get("archive_pending")}
+    return {key: meta["url"] for key, meta in sources.items() if meta.get("archive_pending") and not meta.get("form")}
 
 
 def read_log(path: Path) -> list[dict[str, str]]:

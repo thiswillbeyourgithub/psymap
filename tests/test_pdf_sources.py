@@ -16,7 +16,7 @@ from pdf_sources import PDF_SOURCES, dump_sources, read_source_file, read_source
 
 # Fields every entry has, and the only other ones it may have.
 REQUIRED = {"name", "title", "edition", "url", "sha256", "file"}
-OPTIONAL = {"doc", "note", "archive", "pinned", "archive_pending", "keep_finess", "append", "first", "replace", "scanned", "drops"}
+OPTIONAL = {"doc", "note", "archive", "pinned", "archive_pending", "keep_finess", "append", "first", "replace", "scanned", "drops", "form"}
 FILES = sorted(SOURCES_DIR.glob("*.json"))
 
 
@@ -68,3 +68,5 @@ def test_source_file_is_valid(path):
         assert all(isinstance(names, list) and all(isinstance(n, str) for n in names) for names in entry.get("drops", {}).values()), key
         # A pending page has no capture yet, a captured one is not pending.
         assert ("archive_pending" in entry) != ("archive" in entry) or "pinned" not in entry, key
+        # A form answer is never captured (archive.pending_sources), so it stays pending.
+        assert "form" not in entry or "archive_pending" in entry, key
