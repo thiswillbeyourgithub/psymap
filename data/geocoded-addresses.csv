@@ -1142,17 +1142,21 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 40,"maison de retraite, 174 Av. de l’hôpital, Gabarret",43.98555,0.00303,0.77,housenumber,Avenue de l'Hôpital,40310,Gabarret,,40102
 40,"maison de retraite, 5 rue Gourgues, Geaune",43.64076,-0.37707,0.95,housenumber,Rue Gourgues,40320,Geaune,,40110
 40,rue des Écoles 40330 Amou,43.59314,-0.74743,0.94,street,Rue des Ecoles,40330,Amou,,40002
-41,"10, rue des Charmes, 41300 Salbris",47.42468,2.05997,0.96,housenumber,Rue des Charmes,41300,Salbris,,41232
+41,10 rue des Charmes 41300 Salbris,47.42468,2.05997,0.96,housenumber,Rue des Charmes,41300,Salbris,,41232
+41,"10, rue des Charmes 41300 Salbris",47.42468,2.05997,0.96,housenumber,Rue des Charmes,41300,Salbris,,41232
 41,103 avenue Jean Moulin 41100 Vendôme,47.80475,1.04763,0.97,housenumber,Avenue Jean Moulin,41100,Vendôme,,41269
-41,"14, avenue de l Europe, 41600 Lamotte-Beuvron",47.58743,2.01615,0.95,housenumber,Avenue de l'Europe,41600,Lamotte-Beuvron,,41106
+41,14 avenue de l’Europe 41600 Lamotte-Beuvron,47.58743,2.01615,0.95,housenumber,Avenue de l'Europe,41600,Lamotte-Beuvron,,41106
 41,"149 bd Roosevelt, 41100 Vendôme",47.80179,1.05662,0.57,housenumber,Boulevard du Président Roosevelt,41100,Vendôme,,41269
 41,"2, place du Mail, 41170 Mondoubleau",47.98231,0.89684,0.94,housenumber,Place du Mail,41170,Mondoubleau,,41143
-41,"20, rue Theo Bertin, 41700 Le Controis-en-Sologne",47.41734,1.43119,0.91,housenumber,Rue Théo Berthin,41700,Le Controis-en-Sologne,Contres,41059
-41,"22, avenue des Plantes, 41400 Montrichard Val de Cher",47.34038,1.17395,0.87,housenumber,Avenue des Platanes,41400,Montrichard Val de Cher,Montrichard,41151
+41,20 rue Théo Bertin 41700 Contres,47.41734,1.43119,0.88,housenumber,Rue Théo Berthin,41700,Le Controis-en-Sologne,Contres,41059
+41,"20, rue Théo Bertin 41700 Contres",47.41734,1.43119,0.88,housenumber,Rue Théo Berthin,41700,Le Controis-en-Sologne,Contres,41059
+41,22 avenue des Platanes 41400 Montrichard,47.34038,1.17395,0.96,housenumber,Avenue des Platanes,41400,Montrichard Val de Cher,Montrichard,41151
 41,"31 av maunoury, 41000 Blois",47.59387,1.33911,0.59,housenumber,Avenue du Maréchal Maunoury,41000,Blois,,41018
-41,"33, rue Emile Morin, 41600 Lamotte-Beuvron",47.60434,2.02561,0.82,housenumber,Avenue Emile Morin,41600,Lamotte-Beuvron,,41106
+41,33 rue Emile Morin 41600 Lamotte-Beuvron,47.60434,2.02561,0.82,housenumber,Avenue Emile Morin,41600,Lamotte-Beuvron,,41106
+41,"33, rue Emile Morin 41600 Lamotte-Beuvron",47.60434,2.02561,0.82,housenumber,Avenue Emile Morin,41600,Lamotte-Beuvron,,41106
 41,"4 bis, rue du Gouffre, 41000 Blois",47.58775,1.32830,0.87,housenumber,Rue du Gouffre,41000,Blois,,41018
-41,"43, rue Nationale, 41140 Noyers-sur-Cher",47.27612,1.40068,0.96,housenumber,Rue Nationale,41140,Noyers-sur-Cher,,41164
+41,43 rue Nationale 41140,47.27612,1.40068,0.96,housenumber,Rue Nationale,41140,Noyers-sur-Cher,,41164
+41,"43, rue Nationale 41140 Noyers-sur-Cher",47.27612,1.40068,0.96,housenumber,Rue Nationale,41140,Noyers-sur-Cher,,41164
 41,"5, rue Condorcet, 41100 Saint-Ouen",47.80922,1.08230,0.96,housenumber,Rue Condorcet,41100,Saint-Ouen,,41226
 41,"50 Rue Florimond Robertet, Blois",47.58092,1.32339,0.97,housenumber,Rue Florimond Robertet,41000,Blois,,41018
 41,"51, rue des Capucins, 41200 Romorantin-Lanthenay",47.35765,1.73395,0.97,housenumber,Rue des Capucins,41200,Romorantin-Lanthenay,,41194

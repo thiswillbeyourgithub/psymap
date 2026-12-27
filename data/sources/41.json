@@ -35,6 +35,19 @@
     "file": "ch-romorantin-cmp-adolescent-2024.html",
     "keep_finess": true
   },
+  "ch-romorantin-cattp-enfant": {
+    "doc": "ch-romorantin-cattp-enfant: transcribed_cmps.py (Loir-et-Cher, web page, keep_finess).",
+    "note": "Child and adolescent CATTP page of the CH Romorantin-Lanthenay: four antennas (Contres, Lamotte-Beuvron, Noyers-sur-Cher, Salbris) and one contact line, 02.54.88.36.01 (the call link of the page dials 02 54 88 31 13, the CMP line). keep_finess.",
+    "name": "CH Romorantin-Lanthenay",
+    "title": "Le Centre d'Accueil Thérapeutique à Temps Partiel - Enfant & Adolescent",
+    "edition": "juillet 2024",
+    "url": "https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-enfant-adolescent/le-centre-daccueil-therapeutique-a-temps-partiel-enfant-adolescent/",
+    "archive": "https://web.archive.org/web/20240714144950id_/https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-enfant-adolescent/le-centre-daccueil-therapeutique-a-temps-partiel-enfant-adolescent/",
+    "pinned": "archive",
+    "sha256": "557d9efef2abed7d0584ab9c28c14a4d4ec9011b7eb0b367132b7083ac686aa5",
+    "file": "ch-romorantin-cattp-enfant-2024.html",
+    "keep_finess": true
+  },
   "ch-blois-pedopsychiatrie": {
     "name": "CH de Blois",
     "title": "Pédopsychiatrie",
