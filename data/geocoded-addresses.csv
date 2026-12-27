@@ -1591,6 +1591,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"18, rue Sencier, 59611 Fourmies cedex",50.01632,4.05526,0.84,housenumber,Rue Sencier,59610,Fourmies,,59249
 59,"181, rue Gauthier, 59400 Cambrai",50.16226,3.25603,0.98,housenumber,Rue Gauthier,59400,Cambrai,,59122
 59,"187, route de Douai, 59165 Auberchicourt",50.33425,3.22347,0.83,housenumber,Rue de Douai,59165,Auberchicourt,,59024
+59,"19 Bis Av. du Président John F. Kennedy, 59000 Lille",50.63203,3.06727,0.67,housenumber,Avenue du Président John-Fitzgerald Kennedy,59800,Lille,Lille,59350
 59,"2, Grand'Place, 59560 Comines",50.76499,3.00671,0.96,housenumber,Grand Place,59560,Comines,,59152
 59,"20, bis avenue de la Libération, 59310 Orchies",50.47303,3.23655,0.91,housenumber,Avenue de la Liberation,59310,Orchies,,59449
 59,"201, rue d'Arras, 59500 Douai",50.36755,3.07287,0.97,housenumber,Rue d’Arras,59500,Douai,,59178
@@ -1598,6 +1599,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"21, avenue du Maréchal Foch, 59130 Lambersart",50.64803,3.02710,0.97,housenumber,Avenue du Maréchal Foch,59130,Lambersart,,59328
 59,"21, rue Gambetta - BP 19, 59490 Somain",50.35862,3.28301,0.83,housenumber,Rue Leon Gambetta,59490,Somain,,59574
 59,"21, rue du Bruille, 59230 Saint-Amand-les-Eaux",50.44801,3.42514,0.96,housenumber,Rue du Bruille,59230,Saint-Amand-les-Eaux,,59526
+59,"234 rue Pierre Mauroy, 59000 Lille",50.63063,3.06842,0.88,housenumber,Rue Pierre Mauroy,59800,Lille,Lille,59350
 59,"239, rue du Faubourg de Roubaix, 59000 Lille",50.64242,3.09154,0.90,housenumber,Rue du Faubourg de Roubaix,59800,Lille,Lille,59350
 59,"24, boulevard Pasteur - BP 249, 59607 Maubeuge cedex",50.27903,3.96176,0.75,housenumber,Boulevard Louis Pasteur,59600,Maubeuge,,59392
 59,"272, rue Jean Jaurès, 59264 Onnaing",50.38666,3.60105,0.97,housenumber,Rue Jean Jaurès,59264,Onnaing,,59447
@@ -1632,7 +1634,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"65B boulevard Joseph Hentgès, 59113 SECLIN Téléphone :",50.55283,3.03146,0.71,street,Boulevard Joseph Hentges,59113,Seclin,,59560
 59,"7 rue St Vincent de Paul, 59200 Tourcoing",50.71455,3.15813,0.86,housenumber,Rue Saint Vincent de Paul,59200,Tourcoing,,59599
 59,"7, rue Saint-Vincent de Paul, 59200 Tourcoing",50.71455,3.15813,0.97,housenumber,Rue Saint Vincent de Paul,59200,Tourcoing,,59599
-59,"7, rue du Nouveau Siècle, 59800 Lille",50.63665,3.05967,0.97,housenumber,Rue du Nouveau Siècle,59800,Lille,Lille,59350
 59,"70 Rue du Chêne Houpline, 59200 Tourcoing",50.72811,3.16962,0.98,housenumber,Rue du Chêne Houpline,59200,Tourcoing,,59599
 59,"72, boulevard Froissart, 59300 Valenciennes",50.36398,3.52282,0.97,housenumber,Boulevard Froissart,59300,Valenciennes,,59606
 59,"72, rue nationale, 59710 Pont-à-Marcq",50.51762,3.11704,0.97,housenumber,Rue Nationale,59710,Pont-à-Marcq,,59466
@@ -1647,7 +1648,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"87, rue du général De Gaulle, 59660 Merville",50.63845,2.64097,0.97,housenumber,Rue du General de Gaulle,59660,Merville,,59400
 59,"89, rue Rémy Duquesnoy, 59220 Denain",50.33109,3.39175,0.97,housenumber,Rue Rémy Duquesnoy,59220,Denain,,59172
 59,"9, rue Saint-Sébastien, 59140 Dunkerque",51.03384,2.37960,0.97,housenumber,Rue Saint Sébastien,59140,Dunkerque,Dunkerque,59183
-59,"9-11, rue du Barbier Maës, 59000 Lille",50.63224,3.06413,0.82,housenumber,Rue du Barbier Maes,59800,Lille,Lille,59350
 59,"91, rue Wagon, 59500 Douai",50.36883,3.08798,0.73,housenumber,Rue Maurice Wagon,59500,Douai,,59178
 59,"91, rue du Dr V. Leplat, 59150 Wattrelos",50.70011,3.21204,0.65,street,Rue du Docteur Victor Leplat,59150,Wattrelos,,59650
 59,"92, rue du Général De Gaulle, 59370 Mons-en-Barœul",50.64511,3.10069,0.98,housenumber,Rue du Général De Gaulle,59370,Mons-en-Barœul,,59410

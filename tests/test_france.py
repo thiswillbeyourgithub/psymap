@@ -62,6 +62,8 @@ F2RSM_OVERRIDDEN = {
     "59G05": "ghtpsy-cmp-hazebrouck-59g05-2026",
     "59G18": "epsm-lm-csm-trieste-59g18",
     "59G19": "ghtpsy-plaquette-59g19-2026",
+    "59G22": "epsm-al-cmp-59g22",
+    "59I04": "epsm-al-cmp-59i04-nouveau-siecle",
     "62G01": "ch-calais-cmp-adultes",
     "80G02": "epsm-somme-cmp-capa-2026",
 }
