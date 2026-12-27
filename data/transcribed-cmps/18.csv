@@ -1,6 +1,8 @@
 source,page,code,name,address,phones,note
 ch-george-sand-vierzon,0,18G03,CMP Vierzon Mehun,1 bis rue du Mouton 18100 VIERZON,02 48 52 98 30,Code du secteur déduit de l'unité FINESS à la même adresse.
 ch-george-sand-issoudun,0,18G04,CMP Issoudun Lignières,Avenue Jean Bonnefont 36100 ISSOUDUN,02 54 49 39 39,Code du secteur déduit de l'unité FINESS à la même adresse.
+ch-george-sand-st-florent,0,18G03,CMP relais de Saint-Florent-sur-Cher,"5, rue Gabriel Dordain 18400 SAINT FLORENT",02 48 23 53 00,"Relais du CMP de Vierzon-Mehun, code déduit de l'unité FINESS à la même adresse (avenue Gabriel Dordain, 02 48 23 53 01 dans FINESS)."
+ch-george-sand-lignieres,0,18G04,CMP relais de Lignières,2 rue de la fonderie 18160 LIGNIERES,02 48 82 18 40,"Relais du CMP d'Issoudun-Lignières, code déduit de l'unité FINESS à la même adresse (FINESS y donne le 02 54 49 39 39 du CMP d'Issoudun)."
 ch-george-sand-vierzon-enf,0,18I01,CMPEA / CATTP / HJ - Vierzon,1 bis rue du Mouton 18100 VIERZON,02 48 52 97 60,Code du secteur déduit de l'unité FINESS à la même adresse.
 ch-george-sand-carolus,0,18I01,CMP / CATTP / HJ enfants - Carolus,1 rue Carolus 18000 BOURGES,02 48 67 86 86,Code du secteur déduit de l'unité FINESS à la même adresse.
 sante-fr-cmp-aubigny-18g02,0,18G02,CMP adultes Aubigny-sur-Nère,"23 Rue Sainte Anne, 18700 Aubigny-sur-Nère",02 48 67 20 57,

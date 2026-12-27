@@ -24,6 +24,28 @@
     "file": "ch-george-sand-issoudun-2024.html",
     "keep_finess": true
   },
+  "ch-george-sand-st-florent": {
+    "doc": "ch-george-sand-st-florent: transcribed_cmps.py (Cher, web page, keep_finess).",
+    "name": "Centre hospitalier George Sand",
+    "title": "CMP relais - St Florent",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-george-sand.fr/fiche-service.php?SID=41",
+    "archive_pending": true,
+    "sha256": "f071542fe11574bb02351477f0f8dfae146f55fac754fa4fe0ffb877901863ea",
+    "file": "ch-george-sand-st-florent-2026-12.html",
+    "keep_finess": true
+  },
+  "ch-george-sand-lignieres": {
+    "doc": "ch-george-sand-lignieres: transcribed_cmps.py (Cher, web page, keep_finess).",
+    "name": "Centre hospitalier George Sand",
+    "title": "CMP relais - Lignières",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-george-sand.fr/fiche-service.php?SID=46",
+    "archive_pending": true,
+    "sha256": "2df2d479fd46d38145766bc3f254115a352f03172c3d225c7182b097499d6f21",
+    "file": "ch-george-sand-lignieres-2026-12.html",
+    "keep_finess": true
+  },
   "ch-george-sand-vierzon-enf": {
     "doc": "ch-george-sand-vierzon-enf: transcribed_cmps.py (Cher, web page, keep_finess).",
     "name": "Centre hospitalier George Sand",

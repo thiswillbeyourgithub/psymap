@@ -479,6 +479,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 18,"12, impasse Route de Culan, 18200 Orval",46.72558,2.48661,0.87,street,Impasse Route de Culan,18200,Orval,,18172
 18,"14, rue du Champ de Foire, 18800 Baugy",47.08258,2.73150,0.95,housenumber,Rue du Champ de Foire,18800,Baugy,Baugy,18023
 18,"2, rue de la Fonderie, 18160 Lignières",46.75267,2.17505,0.95,housenumber,Rue de la Fonderie,18160,Lignières,,18127
+18,2 rue de la fonderie 18160 LIGNIERES,46.75267,2.17505,0.95,housenumber,Rue de la Fonderie,18160,Lignières,,18127
 18,"23 Rue Sainte Anne, 18700 Aubigny-sur-Nère",47.48575,2.44123,0.96,housenumber,Rue Sainte Anne,18700,Aubigny-sur-Nère,,18015
 18,"34, rue Louise Michel, 18000 Bourges",47.10742,2.40716,0.97,housenumber,Rue Louise Michel,18000,Bourges,,18033
 18,38 rue de la Croix Blanche - 18600 Sancoins,46.82933,2.91797,0.96,housenumber,Rue de la Croix Blanche,18600,Sancoins,,18242
@@ -486,6 +487,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 18,"43, avenue de la Republique, 18200 Saint-Amand-Montrond",46.72953,2.50939,0.97,housenumber,Avenue de la République,18200,Saint-Amand-Montrond,,18197
 18,"5, avenue Gabriel Dordain, 18400 Saint-Florent-sur-Cher",46.99410,2.24894,0.93,street,Avenue Gabriel Dordain,18400,Saint-Florent-sur-Cher,,18207
 18,"7 Route d’Amigny, 18300 Sancerre",47.32864,2.82837,0.95,housenumber,Route d'Amigny,18300,Sancerre,,18241
+18,"5, rue Gabriel Dordain 18400 SAINT FLORENT",46.99410,2.24894,0.69,street,Avenue Gabriel Dordain,18400,Saint-Florent-sur-Cher,,18207
 18,"7, route d Amigny, 18300 Sancerre",47.32864,2.82837,0.95,housenumber,Route d'Amigny,18300,Sancerre,,18241
 18,"7, rue du General Gustave Ferrie, 18000 Bourges",47.09237,2.39237,0.80,housenumber,Rue du Général Ferrié,18000,Bourges,,18033
 18,"77, rue Louis Mallet, 18000 Bourges",47.07987,2.38105,0.98,housenumber,Rue Louis Mallet,18000,Bourges,,18033
