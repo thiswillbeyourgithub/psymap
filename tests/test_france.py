@@ -80,6 +80,7 @@ F2RSM_OVERRIDDEN = {
     "80G02": "epsm-somme-cmp-capa-2026",
     "80I01": "epsm-somme-cmp-place-au-feurre-doullens",
     "80I02": "epsm-somme-cmp-jules-ferry-corbie",
+    "80I03": "sante-fr-albert-cmp-enfant",
 }
 # Same for the CH Guillaume Régnier leaflet (regnier_parser.py, June 2025):
 # the 35 sectors it runs, the others belong to the Saint-Malo and Redon

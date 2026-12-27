@@ -59,5 +59,16 @@
     "archive_pending": true,
     "sha256": "e3db6211788a7eba4a9acb8542a58d68ec1cf7a5d1b598bbaaaebbcc32875646",
     "file": "epsm-somme-cmp-jules-ferry-hornoy-le-bourg-2026-12.html"
+  },
+  "sante-fr-albert-cmp-enfant": {
+    "doc": "sante-fr-albert-cmp-enfant: transcribed_cmps.py (Somme, Santé.fr fiche, web page).",
+    "note": "Santé.fr (ROR) page of the child CMP of Albert (CH de Péronne), sector 80I03; the other CMP of the sector stay those of the F2RSM directory.",
+    "name": "Fiche « CMP enfant Albert » du CH de Péronne, Santé.fr, août 2026",
+    "title": "Santé.fr, CMP enfant d'Albert (CH de Péronne)",
+    "edition": "août 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/albert/cmp-enfant-albert-ch-peronne/cmp-enfant-albert",
+    "archive_pending": true,
+    "sha256": "c7c40efccc9828dd14dbfa069da1d34f45fb9f98d8f22d355d04de43d5c0ad98",
+    "file": "sante-fr-albert-cmp-enfant-2026.html"
   }
 }

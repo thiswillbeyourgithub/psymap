@@ -2949,6 +2949,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 80,"Centre Hospitalier de Corbie, 33 rue Gambetta, 80800 Corbie",49.91399,2.51473,0.96,housenumber,Rue Gambetta,80800,Corbie,,80212
 80,"Route de Saint-Pol, 80600 Doullens",50.16186,2.33589,0.96,street,Route de Saint-Pol,80600,Doullens,,80253
 80,"Rue Tien-Tsin, 80300 Albert",50.00113,2.65328,0.96,street,Rue Tien Tsin,80300,Albert,,80016
+80,"Rue du 8 Mai 1945, 80300 Albert",50.00079,2.65522,0.96,street,Rue du 8 Mai 1945,80300,Albert,,80016
 81,"1 Avenue Général Hoche, Albi",43.94434,2.15688,0.98,housenumber,Avenue Général Hoche,81000,Albi,,81004
 81,"109 Ter chemin du Corporal, 81100 Castres",43.60057,2.22372,0.91,housenumber,Chemin du Corporal,81100,Castres,,81065
 81,"109 bis chemin du Corporal, 81100 Castres",43.60061,2.22380,0.91,housenumber,Chemin du Corporal,81100,Castres,,81065
