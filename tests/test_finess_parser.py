@@ -157,6 +157,16 @@ def test_newer_cmp_cattp_keeps_the_guide_cattp_with_its_own_phone() -> None:
     assert same_structure(fiche, replace(guide, phones=["01 44 41 41 20"]), moved=True)
 
 
+def test_glued_bis_is_a_house_number() -> None:
+    """The "4bis avenue du Stade" of Lurcy-Lévis (03G07, printed without
+    town) is not the FINESS "1, rue du Stade" of Gannat: their numbers
+    differ."""
+    lurcy = Cmp(code="03G07", name="CMP adultes Lurcy-Lévis", address="Maison Médicale, 4bis avenue du Stade", phones=["04 70 02 26 33"], page=0)
+    gannat = Cmp(code="03G03", name="CMP Adultes Gannat", address="1, rue du Stade, 03800 Gannat", phones=[], page=0)
+    assert not same_structure(lurcy, gannat)
+    assert same_structure(lurcy, replace(gannat, address="4 bis, avenue du Stade, 03320 Lurcy-Lévis"))
+
+
 def test_doctests_sector_assembly() -> None:
     assert doctest.testmod(sector_assembly).failed == 0
 

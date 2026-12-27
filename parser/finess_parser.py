@@ -262,8 +262,9 @@ def kinds(name: str) -> set[str]:
 GENERIC_WORDS = {"SAINT", "SAINTE", "HOPITAL", "CENTRE", "MAISON", "ESPACE"}
 
 # The house numbers opening a normalized address: norm() turns "75-81",
-# "2, 4" and "2 & 4" into numbers separated by a space, and keeps "2 ET 4".
-NUMBERS = r"\b\d+(?:\s+(?:ET\s+)?\d+)*\b"
+# "2, 4" and "2 & 4" into numbers separated by a space, and keeps "2 ET 4";
+# a "4bis" printed in one word stays a number.
+NUMBERS = r"\b\d+(?:BIS|TER|QUATER)?(?:\s+(?:ET\s+)?\d+)*\b"
 
 
 def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
