@@ -135,6 +135,10 @@ def test_sector_given_by_a_document() -> None:
     lons = [{"insee": "64348", "name": "Lons", "parts": [{"a": "64G01", "c": "64I01"}]}]
     vert_galant = {**row("CMPEA LONS", dept="64", commune="348", cp="64140 LONS"), "nofinesset": "640021226"}
     assert attach([vert_galant], lons, {"64I01"}) == []
+    # The Sainte-Maure antenna takes the CH du Chinonais phones (2026).
+    sainte_maure = [{"insee": "37226", "name": "Sainte-Maure-de-Touraine", "parts": [{"a": "37G05", "c": "37I03"}]}]
+    antenne = {**row("CMP ADULTES ANTENNE STE MAURE", dept="37", commune="226", cp="37800 STE MAURE DE TOURAINE"), "nofinesset": "370017444"}
+    assert attach([antenne], sainte_maure, {"37G05"}) == []
 
 
 def test_split_city() -> None:

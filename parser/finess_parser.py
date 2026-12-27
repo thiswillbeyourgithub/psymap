@@ -108,6 +108,9 @@ FINESS_SOURCE: dict[str, str] = {
 # The CMPEA of Lons moved in April 2026 to 15 bis rue du Traquet in Pau, as
 # CMPEA « Couronne Ouest » (https://www.ch-pyrenees.fr/actualites/le-c-m-p-e-a-de-lons-sinstalle-rue-du-traquet/):
 # "" drops the "CMPEA LONS" (64I01), 3 impasse du Vert Galant.
+# The CH du Chinonais page (December 2026) gives the Sainte-Maure-de-Touraine
+# antenna of the Chinon CMP its secretariat, 02 47 93 75 53: "" drops the
+# "CMP ADULTES ANTENNE STE MAURE" (37G05) and its 02 47 65 42 25.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -130,6 +133,7 @@ SECTORS: dict[str, str] = {
     "140018870": "",
     "140033705": "",
     "640021226": "",
+    "370017444": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

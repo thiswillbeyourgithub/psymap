@@ -32,8 +32,8 @@
     "file": "chu-tours-cmp-loches-2026.html"
   },
   "chu-tours-cmp-psychiatrie-b": {
-    "doc": "chu-tours-cmp-psychiatrie-b, chu-tours-cmp-chinon, chu-tours-cmp-chic, chu-tours-cmp-clocheville, chic-amboise-psychiatrie-adultes: transcribed_cmps.py (Indre-et-Loire, web pages).",
-    "note": "Indre-et-Loire. Pages CMP du CHRU de Tours (Psychiatrie B, Chinon, CHIC, Clocheville) et page psychiatrie adultes du CH intercommunal Amboise Château-Renault. Seule Clocheville nomme son intersecteur (II) ; ailleurs code du secteur de la commune. Psychiatrie B, Chinon et Clocheville gardent FINESS (CMP Psychiatrie A de Chambray, antenne de Sainte-Maure, autres CMP enfants). Web pages.",
+    "doc": "chu-tours-cmp-psychiatrie-b, chu-tours-cmp-chinon, chu-tours-cmp-chic, chu-tours-cmp-clocheville, chic-amboise-psychiatrie-adultes, chic-amboise-psychiatrie-infanto-juvenile, ch-chinon-psychotherapie-adulte: transcribed_cmps.py (Indre-et-Loire, web pages).",
+    "note": "Indre-et-Loire. Pages CMP du CHRU de Tours (Psychiatrie B, Chinon, CHIC, Clocheville) pages psychiatrie adultes et infanto-juvénile du CH intercommunal Amboise Château-Renault, page psychothérapie adultes du CH du Chinonais (antenne de Sainte-Maure). Seule Clocheville nomme son intersecteur (II) ; ailleurs code du secteur de la commune. Psychiatrie B, Chinon et Clocheville gardent FINESS (CMP Psychiatrie A de Chambray, CMP du 4 rue du 11 Novembre à Chinon, autres CMP enfants). Web pages.",
     "name": "CHRU de Tours",
     "title": "Psychiatrie B, CMP, CATTP et hôpital de jour Espace de la Douzillère",
     "edition": "juillet 2026",
@@ -98,17 +98,6 @@
     "sha256": "0ae553047f67a0b185f0d48a92db0cccfd4825d4a448a3e7fb64884e7585d0ed",
     "file": "chu-tours-sectorisation-saint-pierre-des-corps-2026.html"
   },
-  "sante-fr-cmp-infanto-juvenile-chateau-renault-37i01": {
-    "name": "Fiche « CMP infanto-juvénile Château-Renault » (37I01), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP infanto-juvénile Château-Renault (37I01)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-hospitalier-ch/chateau-renault/chic-chateau-renault-hop-dr-j-delaneau/cmp-infanto-juvenile-chateau-renault",
-    "archive": "https://web.archive.org/web/20261223000524id_/https://www.sante.fr/centre-hospitalier-ch/chateau-renault/chic-chateau-renault-hop-dr-j-delaneau/cmp-infanto-juvenile-chateau-renault",
-    "pinned": "archive",
-    "sha256": "69b0dc418fc0fd7d690bc7f038d4335d5c73ef8089c2a08c0dc45e0a17ea3517",
-    "file": "sante-fr-cmp-infanto-juvenile-chateau-renault-37i01-2026.html",
-    "keep_finess": true
-  },
   "sante-fr-cmp-enfants-ligueil-37i03": {
     "name": "Fiche « CMP enfants Ligueil », Santé.fr, décembre 2026",
     "title": "Santé.fr, CMP enfants Ligueil (37I03)",
@@ -143,5 +132,23 @@
     "sha256": "39d85283704f1fcceb1c4e12f8905af9c2560785b1610dafced80fb74b57f6d8",
     "file": "chic-amboise-uslp-2022.pdf",
     "keep_finess": true
+  },
+  "ch-chinon-psychotherapie-adulte": {
+    "name": "CH du Chinonais",
+    "title": "Psychothérapie adultes",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-chinon.fr/psychotherapie-adulte.html",
+    "sha256": "f9d7f160fa3b9499a559916de401a54c932fee3da728733caa9d0093ac95ec2e",
+    "file": "ch-chinon-psychotherapie-adulte-2026-12.html",
+    "archive_pending": true
+  },
+  "chic-amboise-psychiatrie-infanto-juvenile": {
+    "name": "CH intercommunal Amboise Château-Renault",
+    "title": "Psychiatrie infanto-juvénile",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-amboise-chateaurenault.fr/4730-psychiatrie-infanto-juvenile.htm",
+    "sha256": "a97ff80ec0ffea93a80b1b2d026c2320360017a77df4c4e1e7f360e37a1b1276",
+    "file": "chic-amboise-psychiatrie-infanto-juvenile-2026-12.html",
+    "archive_pending": true
   }
 }
