@@ -258,28 +258,28 @@
     "file": "lorquin-cmp-enfants-dieuze-2026.html",
     "keep_finess": true
   },
-  "lorquin-plaquette-cmpe-sarrebourg": {
-    "doc": "lorquin-plaquette-cmpe-sarrebourg: transcribed_cmps.py (Moselle, PDF, keep_finess).",
-    "name": "Plaquette « CMP Enfants et Adolescents de Sarrebourg », CH de Lorquin, mai 2020",
-    "title": "CH de Lorquin, plaquette du CMP Enfants et Adolescents de Sarrebourg",
-    "edition": "mai 2020",
-    "url": "https://www.ch-lorquin.fr/wp-content/uploads/2020/11/24_CMPESBG.pdf",
-    "archive": "https://web.archive.org/web/20261227074332id_/https://www.ch-lorquin.fr/wp-content/uploads/2020/11/24_CMPESBG.pdf",
+  "lorquin-cmp-enfants-sarrebourg": {
+    "doc": "lorquin-cmp-enfants-sarrebourg: transcribed_cmps.py (Moselle, web page, keep_finess).",
+    "name": "Page « CMP Roger Misès – Sarrebourg », CH de Lorquin, août 2026",
+    "title": "CH de Lorquin, CMP Enfants et Adolescents « Roger Misès » de Sarrebourg",
+    "edition": "août 2026",
+    "url": "https://www.ch-lorquin.fr/centre-medico-psychologique-enfants-et-adolescents-roger-mises-sarrebourg/",
+    "archive": "https://web.archive.org/web/20260815043633id_/https://www.ch-lorquin.fr/centre-medico-psychologique-enfants-et-adolescents-roger-mises-sarrebourg/",
     "pinned": "archive",
-    "sha256": "900b045a03cdd0a40324fc552194cb48551af8ea5b99dade9493636ea4c0196e",
-    "file": "lorquin-plaquette-cmpe-sarrebourg-2020.pdf",
+    "sha256": "0d39ab7003375b429a8694fb6dfc915183716671f20a1a6c1437bc40d9d722f0",
+    "file": "lorquin-cmp-enfants-sarrebourg-2026.html",
     "keep_finess": true
   },
-  "lorquin-plaquette-cmpe-saint-avold": {
-    "doc": "lorquin-plaquette-cmpe-saint-avold: transcribed_cmps.py (Moselle, PDF, keep_finess).",
-    "name": "Plaquette « CMP Enfants et Adolescents de Saint-Avold », CH de Lorquin, mai 2020",
-    "title": "CH de Lorquin, plaquette du CMP Enfants et Adolescents de Saint-Avold",
-    "edition": "mai 2020",
-    "url": "https://www.ch-lorquin.fr/wp-content/uploads/2020/11/28_CMPESA.pdf",
-    "archive": "https://web.archive.org/web/20261227074533id_/https://www.ch-lorquin.fr/wp-content/uploads/2020/11/28_CMPESA.pdf",
+  "lorquin-cmp-enfants-saint-avold": {
+    "doc": "lorquin-cmp-enfants-saint-avold: transcribed_cmps.py (Moselle, web page, keep_finess).",
+    "name": "Page « CMP Enfants – Saint-Avold », CH de Lorquin, août 2026",
+    "title": "CH de Lorquin, CMP Enfants et Adolescents de Saint-Avold",
+    "edition": "août 2026",
+    "url": "https://www.ch-lorquin.fr/cmp-enfants-saint-avold/",
+    "archive": "https://web.archive.org/web/20260815042011id_/https://www.ch-lorquin.fr/cmp-enfants-saint-avold/",
     "pinned": "archive",
-    "sha256": "4d73f02d693dfe89d316133a6960934443eeb31c544218fcc0d74e8aa02339ba",
-    "file": "lorquin-plaquette-cmpe-saint-avold-2020.pdf",
+    "sha256": "31758841ef4359ed7241ea78bc4ca31317077873d6e59e6eab4e6b3f794419b8",
+    "file": "lorquin-cmp-enfants-saint-avold-2026.html",
     "keep_finess": true
   },
   "chr-metz-thionville-cmpi": {
