@@ -14,7 +14,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
 import geocode  # noqa: E402
-from geocode import Position, accept, add_positions, query_text, read_positions, read_towns, write_positions  # noqa: E402
+from geocode import Position, accept, add_positions, geocoded_addresses, query_text, read_overrides, read_positions, read_towns, unmatched_overrides, write_positions  # noqa: E402
 
 MOZART = Position(
     d="94", a="1, allée Mozart, 94470 Boissy Saint Léger", lat=48.75435, lon=2.50444, score=0.96,
@@ -157,13 +157,75 @@ def test_add_positions_names_the_town_of_a_bare_street() -> None:
     assert add_positions(data, {("40", sore.a): sore}, {"40": ["Sore", "Pissos"]})["placed"] == 1
 
 
+BAYEUX = "CMP adultes du CH de Bayeux"
+BAYEUX_PRINTED = Position(
+    d="14", a="13 route de vaux, 14400 Bayeux", lat=49.29881, lon=-0.70307, score=0.78, type="housenumber",
+    street="Route de Bayeux", postcode="14400", city="Vaux-sur-Aure", oldcity="", citycode="14732",
+)
+BAYEUX_QUERY = replace(
+    BAYEUX_PRINTED, a="13 Route de Vaux-sur-Aure, 14400 Bayeux", lat=49.28685, lon=-0.70399, score=0.96,
+    street="Route de Vaux-sur-Aure", city="Bayeux", citycode="14047",
+)
+
+
+def test_add_positions_reads_the_override_query() -> None:
+    """The geocoder sends the printed "route de vaux" to Vaux-sur-Aure,
+    refused; the override query places the CMP in Bayeux and the data
+    keeps the printed address."""
+    positions = {("14", p.a): p for p in (BAYEUX_PRINTED, BAYEUX_QUERY)}
+
+    def run(overrides: dict | None) -> dict:
+        data = {"sectors": {"14G05": {"d": "14", "st": [{"n": BAYEUX, "a": BAYEUX_PRINTED.a}]}}, "units": []}
+        assert add_positions(data, positions, {}, overrides)["placed"] == (overrides is not None)
+        return data["sectors"]["14G05"]["st"][0]
+
+    assert "ll" not in run(None)
+    s = run({("14G05", BAYEUX, BAYEUX_PRINTED.a): BAYEUX_QUERY.a})
+    assert s == {"n": BAYEUX, "a": BAYEUX_PRINTED.a, "ll": [49.28685, -0.70399]}
+
+
+@pytest.mark.parametrize(
+    "rows",
+    [
+        [f"14G05,{BAYEUX},x,a,https://x,", f"14G05,{BAYEUX},x,b,https://x,"],
+        [f"14G05,{BAYEUX},x, ,https://x,"],
+        [f"14G05,{BAYEUX},x,a,www.x.fr,"],
+    ],
+)
+def test_read_overrides_refuses(tmp_path: Path, rows: list[str]) -> None:
+    path = tmp_path / "overrides.csv"
+    path.write_text("\n".join(["code,name,address,query,evidence_url,note", *rows]) + "\n", encoding="utf-8")
+    with pytest.raises(ValueError):
+        read_overrides(path)
+
+
+def test_read_overrides_of_the_repo_name_existing_structures(data: dict, france: dict) -> None:
+    """A renamed or moved structure would lose its override silently: the
+    build refuses."""
+    overrides = read_overrides()
+    assert ("14G05", BAYEUX, BAYEUX_PRINTED.a) in overrides
+    sectors = {"sectors": {**data["sectors"], **france["sectors"]}, "units": []}
+    assert unmatched_overrides(sectors, overrides) == []
+    moved = {("14G05", BAYEUX, "x"): BAYEUX_QUERY.a}
+    assert unmatched_overrides(sectors, moved) == [f"14G05 {BAYEUX!r} 'x'"]
+
+
+def test_override_leaves_the_namesakes_alone() -> None:
+    """59I08 prints three "CMP infanto-juvénile": the override of the one of
+    Aniche must not move the ones of Douai and Orchies."""
+    name, aniche, douai = "CMP infanto-juvénile", "Site CH Dechy Route de Cambrai, 59580 Aniche", "201, rue d'Arras, 59500 Douai"
+    data = {"sectors": {"59I08": {"d": "59", "st": [{"n": name, "a": aniche}, {"n": name, "a": douai}]}}, "units": []}
+    keys = [key for key, _ in geocoded_addresses(data, {}, {("59I08", name, aniche): "Route de Cambrai 59187 Dechy"})]
+    assert keys == [("59", "Route de Cambrai 59187 Dechy"), ("59", douai)]
+
+
 def test_extract_covers_the_data(data: dict, france: dict) -> None:
     """Every address of the built data is in the extract (else run
     `build_data.py fetch-geocode`), and almost all of them are placed."""
     counts = {"placed": 0, "refused": 0, "missing": 0}
-    towns = read_towns()
+    towns, overrides = read_towns(), read_overrides()
     for d in (data, france):
-        for k, v in add_positions(d, read_positions(), towns).items():
+        for k, v in add_positions(d, read_positions(), towns, overrides).items():
             counts[k] += v
     assert counts["missing"] == 0
     assert counts["placed"] > 0.9 * sum(counts.values())

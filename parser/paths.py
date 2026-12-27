@@ -33,6 +33,9 @@ GEOCODE_FILE : Path
     Versioned table of the addresses of the structures with their GPS
     position from the BAN geocoder (geocode.py, written by `build_data.py
     fetch-geocode`).
+GEOCODE_OVERRIDES_FILE : Path
+    Versioned table of the geocoder queries that replace the printed
+    address of a few structures (geocode.py).
 FINESS_FILE : Path
     Versioned extract of the FINESS directory: its CMPs and CATTPs with
     address and phone (written by fetch_finess.py, read by finess_parser.py).
@@ -136,6 +139,7 @@ ANAP_MOVES_FILE = ROOT / "data" / "anap-insee-moves.csv"
 ANAP_RESTORED_FILE = ROOT / "data" / "anap-insee-restored.csv"
 BAN_FILE = ROOT / "data" / "ban-voies.csv"
 GEOCODE_FILE = ROOT / "data" / "geocoded-addresses.csv"
+GEOCODE_OVERRIDES_FILE = ROOT / "data" / "geocode-overrides.csv"
 FINESS_FILE = ROOT / "data" / "finess-cmp.csv"
 SOURCES_DIR = ROOT / "data" / "sources"
 TRANSCRIBED_CMPS_DIR = ROOT / "data" / "transcribed-cmps"

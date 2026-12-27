@@ -57,6 +57,18 @@ brackets naming an entrance or another street ("(Entrée rue Auguste
 Lefebvre)", `without_asides`, also ignored by `accept`) and what follows
 the town.
 
+A structure whose printed address the geocoder cannot place gets its query
+from paths.GEOCODE_OVERRIDES_FILE, one row per structure with the columns
+code (sector), name and address (its "n" and "a", as printed: one sector
+may print one name at several addresses, and a new printed address must be
+looked at again), query, evidence_url (the official page or file giving
+that address) and note (for the maintainers: why, and when the answer is
+only a street or a quarter). The query replaces the located
+address everywhere, in the key of the extract and for `accept`, while the
+data keeps the printed address: "13 Route de Vaux-sur-Aure, 14400 Bayeux"
+for the "13 route de vaux, 14400 Bayeux" of the CMP adultes du CH de Bayeux
+(14G05), which the geocoder sends to the Route de Vaux of Vaux-sur-Aure.
+
 Written with Claude Code.
 """
 
@@ -74,7 +86,7 @@ from dataclasses import astuple, dataclass, fields
 from pathlib import Path
 from typing import Iterable
 
-from paths import COMMUNES_FILE, GEOCODE_FILE
+from paths import COMMUNES_FILE, GEOCODE_FILE, GEOCODE_OVERRIDES_FILE
 
 GEOCODE_URL = "https://data.geopf.fr/geocodage/search/csv"
 GEOCODE_BATCH = 1000
@@ -785,35 +797,89 @@ def _ask(queries: list[tuple[str, str, str]], url: str) -> list[Position]:
     return out
 
 
-def structure_records(data: dict) -> Iterable[tuple[str, dict]]:
+def structure_records(data: dict) -> Iterable[tuple[str, str, dict]]:
     """
-    Yield (department, structure) for every structure of a data dict, in the
-    sectors and in the units.
+    Yield (sector code, department, structure) for every structure of a
+    data dict, in the sectors and in the units (code "").
 
     Parameters
     ----------
     data : dict
         Data dict, or any dict with "sectors" and "units".
     """
-    for sector in data["sectors"].values():
+    for code, sector in data["sectors"].items():
         for s in sector["st"]:
-            yield sector["d"], s
+            yield code, sector["d"], s
     for unit in data["units"]:
         for s in unit["st"]:
-            yield unit["d"], s
+            yield "", unit["d"], s
 
 
-def geocoded_addresses(data: dict, towns: dict[str, list[str]]) -> Iterable[tuple[tuple[str, str], dict]]:
+def read_overrides(path: Path = GEOCODE_OVERRIDES_FILE) -> dict[tuple[str, str, str], str]:
     """
-    Yield ((department, located_address), structure) for every structure
-    of a data dict with an address: the keys of the extract.
+    The geocoder queries replacing the address of a few structures (see
+    the module docstring).
+
+    Parameters
+    ----------
+    path : Path
+        CSV with the columns code, name, address, query, evidence_url, note.
+
+    Returns
+    -------
+    dict[tuple[str, str, str], str]
+        Query by (sector code, structure name, printed address), e.g.
+        ``{("14G05", "CMP adultes du CH de Bayeux", "13 route de vaux, 14400
+        Bayeux"): "13 Route de Vaux-sur-Aure, 14400 Bayeux"}``.
+
+    Raises
+    ------
+    ValueError
+        On a structure listed twice, an empty query or an evidence_url that
+        is not http(s).
     """
-    for d, s in structure_records(data):
+    out = {}
+    with path.open(encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            key = (r["code"], r["name"], r["address"])
+            if key in out:
+                raise ValueError(f"{path.name}: {key} listed twice")
+            if not r["query"].strip() or not r["evidence_url"].startswith(("https://", "http://")):
+                raise ValueError(f"{path.name}: {key} needs a query and an http(s) evidence_url")
+            out[key] = r["query"]
+    return out
+
+
+def unmatched_overrides(data: dict, overrides: dict[tuple[str, str, str], str]) -> list[str]:
+    """
+    The overrides naming no structure, e.g. ``["14G05 'CMP adultes du CH de
+    Bayeu' '13 route de vaux, 14400 Bayeux'"]``, for the build to refuse: a
+    renamed or moved structure must not lose its position silently.
+    """
+    known = {(code, s["n"], s["a"]) for code, _, s in structure_records(data) if s.get("a")}
+    return [f"{code} {name!r} {a!r}" for code, name, a in overrides if (code, name, a) not in known]
+
+
+def geocoded_addresses(
+    data: dict, towns: dict[str, list[str]], overrides: dict[tuple[str, str, str], str] | None = None
+) -> Iterable[tuple[tuple[str, str], dict]]:
+    """
+    Yield ((department, located_address or query of `read_overrides`),
+    structure) for every structure of a data dict with an address: the keys
+    of the extract.
+    """
+    overrides = overrides or {}
+    for code, d, s in structure_records(data):
         if s.get("a"):
-            yield (d, located_address(s, towns.get(d, []))), s
+            yield (d, overrides.get((code, s["n"], s["a"])) or located_address(s, towns.get(d, []))), s
 
 
-def add_positions(data: dict, positions: dict[tuple[str, str], Position], towns: dict[str, list[str]]) -> dict[str, int]:
+def add_positions(
+    data: dict,
+    positions: dict[tuple[str, str], Position],
+    towns: dict[str, list[str]],
+    overrides: dict[tuple[str, str, str], str] | None = None,
+) -> dict[str, int]:
     """
     Give each structure with a known position its "ll" key, [lat, lon].
 
@@ -825,6 +891,8 @@ def add_positions(data: dict, positions: dict[tuple[str, str], Position], towns:
         The extract (read_positions).
     towns : dict[str, list[str]]
         Communes of each department (read_towns), for `located_address`.
+    overrides : dict[tuple[str, str, str], str] | None
+        Queries replacing some addresses (read_overrides).
 
     Returns
     -------
@@ -834,7 +902,7 @@ def add_positions(data: dict, positions: dict[tuple[str, str], Position], towns:
         `fetch-geocode`).
     """
     counts = {"placed": 0, "refused": 0, "missing": 0}
-    for key, s in geocoded_addresses(data, towns):
+    for key, s in geocoded_addresses(data, towns, overrides):
         p = positions.get(key)
         if p is None:
             counts["missing"] += 1
