@@ -2566,6 +2566,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,9 rue de Verdun 76260 EU,50.04804,1.42118,0.96,housenumber,Rue de Verdun,76260,Eu,,76255
 76,Avenue John Fitzgerald Kennedy 76120 Le Grand-Quevilly,49.40861,1.05148,0.96,street,Avenue John Fitzgerald Kennedy,76120,Le Grand-Quevilly,,76322
 76,"Hôpital Flaubert, pavillon Le Phare, 55 bis rue Gustave Flaubert, 76600 Le Havre",49.49818,0.11301,0.91,housenumber,Rue Gustave Flaubert,76600,Le Havre,,76351
+76,"Hôpital Jacques Monod, 29 avenue Pierre Mendès France, 76290 Montivilliers",49.52766,0.18388,0.96,housenumber,Avenue Pierre Mendès France,76290,Montivilliers,,76447
 76,"Hôpital Pierre Janet, 47 rue de Tourneville 76600 Le Havre",49.50049,0.12232,0.98,housenumber,Rue de Tourneville,76600,Le Havre,,76351
 76,"Hôpital local de Gournay-en-Bray, 30 avenue 1ère armée française, Gournay en Bray (76220)",49.47833,1.72401,0.78,housenumber,Av de la 1ere Armee Francaise,76220,Gournay-en-Bray,,76312
 76,Immeuble Futura rue Degenestais - 76170 Lillebonne,49.52202,0.53192,0.73,street,Rue Auguste Desgenetais,76170,Lillebonne,,76384

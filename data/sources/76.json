@@ -433,5 +433,18 @@
     "pinned": "archive",
     "sha256": "4599a53c2942a40737e1c36d1c09626ee292c49dc22be34a93efbc9c863b5fdb",
     "file": "ch-rouvray-cmp-saint-gervais-2026.pdf"
+  },
+  "ghh-emcp": {
+    "doc": "ghh-emcp: transcribed_cmps.py (Seine-Maritime, web page, keep_finess).",
+    "note": "Seine-Maritime, 76G13. La page de l'équipe mobile donne le secrétariat et le lieu de consultation (hôpital Jacques Monod) sans code de secteur ; le code vient de l'unité FINESS à la même adresse.",
+    "name": "Page « Équipe Mobile de Consultations Psychiatriques (EMCP) », site du Groupe Hospitalier du Havre, juillet 2026",
+    "title": "GHH, équipe mobile de consultations psychiatriques (Montivilliers)",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-havre.fr/notre-offre-de-soins/service/urgences-psychiatriques/equipe-mobile-de-consultations-psychiatriques-emcp/",
+    "archive": "https://web.archive.org/web/20260716080402id_/https://www.ch-havre.fr/notre-offre-de-soins/service/urgences-psychiatriques/equipe-mobile-de-consultations-psychiatriques-emcp/",
+    "pinned": "archive",
+    "sha256": "d5dff57a80609056c772c875d3cecfdf5d1238b39d0b05cdcaa9d8038f517438",
+    "file": "ghh-emcp-2026.html",
+    "keep_finess": true
   }
 }
