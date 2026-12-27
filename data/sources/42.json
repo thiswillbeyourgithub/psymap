@@ -45,6 +45,19 @@
     "file": "sante-fr-boen-cmp-adultes-42g03-2026.html",
     "keep_finess": true
   },
+  "ville-montbrison-psychiatrie-adultes": {
+    "doc": "ville-montbrison-psychiatrie-adultes: transcribed_cmps.py (Loire, web page, keep_finess).",
+    "note": "Town directory entry for the adult psychiatry of the CH du Forez (sectors 42G03 and 42G04): the day hospital and CATTP site of Montbrison with its phone, the same as the « Hôpital de jour Montbrison » line of the CH page. keep_finess.",
+    "name": "Annuaire de la Ville de Montbrison, « Psychiatrie adultes (secteurs Feurs et Montbrison), Centre hospitalier du Forez, site de Montbrison », juillet 2026",
+    "title": "Ville de Montbrison, psychiatrie adultes du CH du Forez",
+    "edition": "juillet 2026",
+    "url": "https://ville-montbrison.fr/annuaire/psychiatrie-adultes-secteurs-feurs-et-montbrison-centre-hospitalier-du-forez-site-de-montbrison/",
+    "archive": "https://web.archive.org/web/20260719160903id_/https://ville-montbrison.fr/annuaire/psychiatrie-adultes-secteurs-feurs-et-montbrison-centre-hospitalier-du-forez-site-de-montbrison/",
+    "pinned": "archive",
+    "sha256": "6b71522d9cf34bc6cd6c2d68c04cfed680f47ae0268b762da252ba72e9baf5b9",
+    "file": "ville-montbrison-psychiatrie-adultes-2026.html",
+    "keep_finess": true
+  },
   "sante-fr-feurs-cmp-adultes-42g04": {
     "name": "Fiche « CMP adultes de Feurs (CH Forez) » (42G04), Santé.fr, décembre 2026",
     "title": "Santé.fr, CMP adultes de Feurs (CH Forez) (42G04)",
@@ -98,6 +111,29 @@
     "pinned": "archive",
     "sha256": "34209227fd16757a4814b700c52b5eb2271d9a93e4e10a2b7a9e1bd6580fedaf",
     "file": "sante-fr-centre-medico-psychologique-cmp-les-iris-42i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfant-charlieu": {
+    "doc": "sante-fr-cmp-enfant-charlieu, sante-fr-cmp-enfant-st-just: transcribed_cmps.py (Loire, web pages, keep_finess).",
+    "note": "Santé.fr (ROR) page of the CH Roanne child CMP antenna of Charlieu, without sector code (42I01 in FINESS); same two lines as the CMP Les Iris of Roanne. keep_finess.",
+    "name": "Fiche « Cmp enfant charlieu » (CH Roanne), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CMP enfants de Charlieu (CH Roanne)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/charlieu/ch-roanne-cmp-enfant-charlieu/cmp-enfant-charlieu",
+    "archive_pending": true,
+    "sha256": "b04cb0514bfef07ff603fdec61831462cc8621a79ac78078b2b336738da35843",
+    "file": "sante-fr-cmp-enfant-charlieu-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfant-st-just": {
+    "note": "Santé.fr (ROR) page of the CH Roanne child CMP antenna of Saint-Just-en-Chevalet, without sector code (42I01 in FINESS); same two lines as the CMP Les Iris of Roanne. keep_finess.",
+    "name": "Fiche « Cmp enfant st just » (CH Roanne), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CMP enfants de Saint-Just-en-Chevalet (CH Roanne)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-just-en-chevalet/ch-roanne-cmp-enfant-st-just/cmp-enfant-st-just",
+    "archive_pending": true,
+    "sha256": "c5b0c7c1abb43a536de2a6ae86baaf65460e559ad5b86bd63e10465f90d72433",
+    "file": "sante-fr-cmp-enfant-st-just-2026.html",
     "keep_finess": true
   },
   "sante-fr-cmp-42i02": {
