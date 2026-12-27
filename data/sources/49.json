@@ -67,8 +67,9 @@
     "title": "CESAME, CMP / CATTP Quémard Blandin",
     "edition": "page mise à jour en décembre 2026",
     "url": "https://www.ch-cesame-angers.fr/structures/cmp-cattp-quemard-blandin",
-    "archive_pending": true,
-    "sha256": "b5ee58b6903b0a81fd70e81c9dbadc2db25de70b668e066a4737ae99efdaa902",
+    "archive": "https://web.archive.org/web/20261227085722id_/https://www.ch-cesame-angers.fr/structures/cmp-cattp-quemard-blandin",
+    "pinned": "archive",
+    "sha256": "017487e9c41ac1d074e94cc9123ab77e0cd2ebd1aa5854b758e1d03afe05e02b",
     "file": "cesame-cmp-quemard-blandin-2026.html"
   },
   "cesame-cmp-segre": {

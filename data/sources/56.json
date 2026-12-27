@@ -159,7 +159,8 @@
     "title": "EPSM Morbihan, CMPS Vannes",
     "edition": "Juin 2023",
     "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2023-06%20-%20Plaquette%20CMPS%20Vannes.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261227090550id_/https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2023-06%20-%20Plaquette%20CMPS%20Vannes.pdf",
+    "pinned": "archive",
     "sha256": "7b696c04dad97a4e0b9576f7a44620675ebde5e7cb48d0b6a58fcbbd8427e5b5",
     "file": "epsm-morbihan-cmps-vannes-2023.pdf"
   }

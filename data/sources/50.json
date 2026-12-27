@@ -16,8 +16,9 @@
     "title": "Fondation Bon Sauveur de la Manche, CMP Insertion",
     "edition": "page mise à jour en octobre 2026",
     "url": "https://www.fbs50.fr/service/cmp-insertion/",
-    "archive_pending": true,
-    "sha256": "1f66b66b7f2a31908c7a1c62de8b0aed7e1a99848ac4aa1cda39f5504c900f03",
+    "archive": "https://web.archive.org/web/20261227085827id_/https://www.fbs50.fr/service/cmp-insertion/",
+    "pinned": "archive",
+    "sha256": "093a8420a9e93c003118a9d7b971f2543944afd9e3509bfa735b1674a79ce7fe",
     "file": "fbs50-cmp-insertion-2026.html"
   },
   "sante-fr-cmp-lessay-50g02-fbs-picauville-50g02": {

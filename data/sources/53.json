@@ -107,8 +107,9 @@
     "title": "Santé.fr, CMP de Craon",
     "edition": "page mise à jour en novembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/craon/cmp-craon-0",
-    "archive_pending": true,
-    "sha256": "2fe590b46070838c8c5161258f1cad524e528190cfb98aedace81c643a8750c5",
+    "archive": "https://web.archive.org/web/20261227090009id_/https://www.sante.fr/centre-medico-psychologique-cmp/craon/cmp-craon-0",
+    "pinned": "archive",
+    "sha256": "0f257d1c4f7334f9587e231b058b7091bb09f1719dfdb250f7b50df2ce05ab4c",
     "file": "sante-fr-cmp-craon-53g04-2026.html",
     "keep_finess": true
   },
@@ -117,8 +118,9 @@
     "title": "Santé.fr, CMP de Grez-en-Bouère",
     "edition": "page mise à jour en novembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/grez-en-bouere/cmp-grez-en-bouere-0",
-    "archive_pending": true,
-    "sha256": "e71ec939c6ef4d1cf0e1083bc52d65da963ad5d320b2f88720f46b43e631c8af",
+    "archive": "https://web.archive.org/web/20261227090051id_/https://www.sante.fr/centre-medico-psychologique-cmp/grez-en-bouere/cmp-grez-en-bouere-0",
+    "pinned": "archive",
+    "sha256": "2199dcc51ce65953bf7f121680aa477640af37e02fb7e81bf2df0de76fd3cc43",
     "file": "sante-fr-cmp-grez-en-bouere-53g04-2026.html",
     "keep_finess": true
   },
