@@ -40,13 +40,13 @@ hpevm-94g04,2,94G04,Hôpital de jour,"12, rue de Chennevières, 94350 Villiers-s
 hpevm-94g04,2,94G04,Centre d'accueil thérapeutique à temps partiel (CATTP) Espace « Henriette Zéphir »,"28, Clos des Perroquets, 94500 Champigny-sur-Marne",01 55 98 10 56,
 hpevm-94g05,2,94G05,Centre médico-psychologique Jean Moulin à Saint-Maur (CMP),"8, boulevard de Champigny, 94100 Saint-Maur-des-Fossés",01 41 81 45 45,ou 01 41 81 45 50
 hpevm-94g05,2,94G05,Centre de consultations de Joinville-le-Pont,"18, avenue Joyeuse, 94340 Joinville-le-Pont",01 48 89 63 00,ou 01 48 89 63 86; consultations médicales et psychologiques seulement
-hpevm-94g05,2,94G05,Hôpital de jour,"8, boulevard de Champigny, 94100 Saint-Maur-des-Fossés",01 41 81 45 45,ou 01 41 81 45 50
-hpevm-94g05,2,94G05,Centre d'accueil thérapeutique à temps partiel (CATTP),"8, boulevard de Champigny, 94100 Saint-Maur-des-Fossés",01 41 81 45 45,ou 01 41 81 45 50
+hpevm-hdj-94g05,0,94G05,Hôpital de jour,"8, boulevard de Champigny, 94100 Saint-Maur-des-Fossés",01 41 81 45 50,
+hpevm-cattp-94g05,0,94G05,Centre d'accueil thérapeutique à temps partiel (CATTP),"8, boulevard de Champigny, 94100 Saint-Maur-des-Fossés",01 41 81 45 50,
 hpevm-94g16,2,94G16,CMP Mary Barnes,"1, rue de l'Abreuvoir, 94220 Charenton-le-Pont",01 49 77 00 43,
 hpevm-94g16,2,94G16,Accueil de crise,"1, rue de l'Abreuvoir, 94220 Charenton-le-Pont",01 49 77 00 43,au CMP Mary Barnes
 hpevm-94g16,2,94G16,CATTP,"1, rue de l'Abreuvoir, 94220 Charenton-le-Pont",01 49 77 00 43,au CMP Mary Barnes
 hpevm-94g16,2,94G16,CMP Les Lilas,"9, rue du Général Leclerc, 94140 Alfortville",01 41 79 18 22,
-hpevm-94g16,2,94G16,Hôpital de jour,"9, rue du Général Leclerc, 94140 Alfortville",01 41 79 18 22,au CMP Les Lilas
+hpevm-hdj-les-lilas-94g16,0,94G16,Hôpital de jour Les Lilas,"9, avenue du Général Leclerc, 94140 Alfortville",01 43 96 89 60,
 hpevm-94g16,2,94G16,CATTP,"9, rue du Général Leclerc, 94140 Alfortville",01 41 79 18 22,au CMP Les Lilas
 hpevm-94i02,2,94I02,CMP de Vincennes,"7, rue Monmory, 94300 Vincennes",01 43 28 26 83,
 hpevm-94i02,2,94I02,CMP de Fontenay,"24, rue Emile Roux, 94120 Fontenay-sous-Bois",01 48 75 19 00,
@@ -54,7 +54,7 @@ hpevm-94i02,2,94I02,CMP de Joinville-le-Pont,"18, avenue Joyeuse, 94340 Joinvill
 hpevm-94i02,2,94I02,CMP de Saint-Maur,"42, avenue Victor Hugo, 94100 Saint-Maur-des-Fossés",01 48 86 03 88,
 hpevm-94i02,2,94I02,CATTP Entr'autres,"42, avenue Victor Hugo, 94100 Saint-Maur-des-Fossés",01 48 86 03 88,
 hpevm-94i02,2,94I02,CMP pour Adolescents,"6, rue Dohis, 94300 Vincennes",01 43 28 25 85,
-hpevm-94i02,2,94I02,CATTP Ado,"112, rue de Lagny, 93100 Montreuil",01 41 72 06 66,en Seine-Saint-Denis
+hpevm-cattp-ado-94i02,0,94I02,CATTP Ado,"112, rue de Lagny, 93100 Montreuil",01 41 72 06 60,en Seine-Saint-Denis
 hpevm-94i02,2,94I02,CATTP La Marelle,"7, rue Monmory, 94300 Vincennes",01 43 28 77 78,
 hpevm-94i02,2,94I02,Hôpital de Jour Le 124,"8-10, rue de Neuilly, 94120 Fontenay-sous-Bois",01 43 98 10 24,
 hpevm-94i02,2,94I02,CCASA (centre communautaire d'accueil et de soins pour adolescents),"112, rue de Lagny, 93100 Montreuil",01 41 72 06 60 / 01 41 72 06 61,en Seine-Saint-Denis

@@ -295,5 +295,48 @@
     "archive_pending": true,
     "sha256": "b390af21569397455745c36dd36e1f592d200ec8a9a0a8271ec4b7aee0fe58af",
     "file": "hpevm-rapport-activite-2024.pdf"
+  },
+  "hpevm-hdj-94g05": {
+    "note": "Page of the 94G05 day hospital (undated, consulted December 2026, same phone as the April 2026 capture): the secretariat answers on 01 41 81 45 50, which the March 2024 pole leaflet only gave as a second number.",
+    "name": "Page « Hôpital de Jour » (94G05, Saint-Maur-des-Fossés), Hôpitaux Paris Est Val-de-Marne, consultée en décembre 2026",
+    "title": "Hôpitaux Paris Est Val-de-Marne, hôpital de jour du pôle 94G05",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.hpevm.fr/Hopital-de-Jour/5/138/170",
+    "archive": "https://web.archive.org/web/20260417063616id_/https://www.hpevm.fr/Hopital-de-Jour/5/138/170",
+    "pinned": "archive",
+    "sha256": "b51f5b5201793c08373e4f25c473f4ddb055adf2c3b61d91eea82e33ebf0a019",
+    "file": "hpevm-hdj-94g05-2026.html"
+  },
+  "hpevm-cattp-94g05": {
+    "note": "Page of the 94G05 CATTP (undated, consulted December 2026): the secretariat answers on 01 41 81 45 50, which the March 2024 pole leaflet only gave as a second number.",
+    "name": "Page « Centre d'accueil thérapeutique à temps partiel » (94G05, Saint-Maur-des-Fossés), Hôpitaux Paris Est Val-de-Marne, consultée en décembre 2026",
+    "title": "Hôpitaux Paris Est Val-de-Marne, CATTP du pôle 94G05",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.hpevm.fr/CATTP-Pole94G05/5/138/167",
+    "archive_pending": true,
+    "sha256": "19615d56f182d88e2aec49129fb8b22df8a861ac93de093e4b7b5833386dee3f",
+    "file": "hpevm-cattp-94g05-2026.html"
+  },
+  "hpevm-hdj-les-lilas-94g16": {
+    "note": "Page of the Les Lilas day hospital (undated, consulted December 2026, same text as the June 2026 capture): the team answers on 01 43 96 89 60; the February 2026 pole leaflet gave the number of the CMP Les Lilas it shares a building with.",
+    "name": "Page « Hôpital de jour Les Lilas » (94G16, Alfortville), Hôpitaux Paris Est Val-de-Marne, consultée en décembre 2026",
+    "title": "Hôpitaux Paris Est Val-de-Marne, hôpital de jour Les Lilas (94G16)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.hpevm.fr/Hopital-Jour-Alfortville/5/138/39",
+    "archive": "https://web.archive.org/web/20260617070606id_/https://www.hpevm.fr/Hopital-Jour-Alfortville/5/138/39",
+    "pinned": "archive",
+    "sha256": "daf7cba8959b4aa30705b7959806ca4b1ba8f3b24c11b9ef19ca87c53f1ffe68",
+    "file": "hpevm-hdj-les-lilas-94g16-2026.html"
+  },
+  "hpevm-cattp-ado-94i02": {
+    "note": "Page of the 94I02 adolescent CATTP in Montreuil (undated, consulted December 2026, same phone as the July 2026 capture): 01 41 72 06 60, the CCASA secretariat, in place of the March 2024 pole leaflet's 01 41 72 06 66.",
+    "name": "Page « Centre d'accueil thérapeutique à temps partiel adolescents » (94I02, Montreuil), Hôpitaux Paris Est Val-de-Marne, consultée en décembre 2026",
+    "title": "Hôpitaux Paris Est Val-de-Marne, CATTP adolescents du pôle 94I02",
+    "edition": "consultée en décembre 2026",
+    "url": "https://hpevm.fr/cattp-ados/5/138/193",
+    "archive": "https://web.archive.org/web/20260713120332id_/https://hpevm.fr/cattp-ados/5/138/193",
+    "pinned": "archive",
+    "sha256": "4bf430ab62c7696523782eb584ec68b8d1942b7c6f2102def1202aa0811333cd",
+    "file": "hpevm-cattp-ado-94i02-2026.html"
   }
 }
