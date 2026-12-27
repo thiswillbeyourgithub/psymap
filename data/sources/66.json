@@ -8,6 +8,15 @@
     "sha256": "64d8d86fed0a1c4792daa5750c5d297baf1e59346da0ff11b78a250d4c20155e",
     "file": "ch-thuir-pole-sud-2026.html"
   },
+  "ch-thuir-pole-nord-ouest": {
+    "name": "Page « Pôle Nord-Ouest » du CH de Thuir",
+    "title": "CH de Thuir, pôle Nord-Ouest",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-thuir.fr/poles/pole-nord-ouest/",
+    "archive_pending": true,
+    "sha256": "95a8f1f14a3f07f08f4adfcbcc04e88ef86548fc265d0fdea69fe68190148e16",
+    "file": "ch-thuir-pole-nord-ouest-2026.html"
+  },
   "ch-thuir-annuaire-structures": {
     "doc": "ch-thuir-annuaire-structures: transcribed_cmps.py (Pyrénées-Orientales, web page).",
     "note": "Pyrénées-Orientales. Le CH de Thuir liste ses structures par pôle, sans code de secteur ; adultes : code de la commune, enfants : mention « secteur Nord/Sud ». CMP du pôle Perpignan (Moulin à Vent, Wilson : 66G03 ou 66G05) et CMP intersectoriel de Perpignan omis. Pas de keep_finess : les unités FINESS restantes ont d'anciennes adresses (St-Paul rue Arago, Thuir enfants) ou ne sont plus listées (Saillagouse). Web page.",
