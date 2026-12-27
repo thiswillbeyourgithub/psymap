@@ -1921,6 +1921,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 69,2 Quai du Commerce 69009 Lyon,45.78509,4.81268,0.97,housenumber,Quai du Commerce,69009,Lyon,,69389
 69,2 avenue Marie-Thérèse Prost 69250 Neuville sur Saône,45.87713,4.84187,0.95,housenumber,Avenue Marie-Thérèse Prost,69250,Neuville-sur-Saône,,69143
 69,2 bis avenue Marcel Cachin 69200 Vénissieux,45.69331,4.87590,0.91,housenumber,Avenue Marcel Cachin,69200,Vénissieux,,69259
+69,20 boulevard des droits de l'homme 69120 Vaulx-en-Velin,45.76304,4.93309,0.97,housenumber,Boulevard des Droits de l'Homme,69120,Vaulx-en-Velin,,69256
 69,"20, boulevard des Droits de l'Homme, 69120 Vaulx-en-Velin",45.76304,4.93309,0.97,housenumber,Boulevard des Droits de l'Homme,69120,Vaulx-en-Velin,,69256
 69,21 rue Jules Ferry 69200 Vénissieux,45.69893,4.88620,0.97,housenumber,Rue Jules Ferry,69200,Vénissieux,,69259
 69,"215, route de Vienne, 69008 Lyon 8e",45.73088,4.85373,0.89,housenumber,Route de Vienne,69008,Lyon,,69388
