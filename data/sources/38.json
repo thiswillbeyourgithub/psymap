@@ -102,6 +102,17 @@
     "file": "chai-vizille-adultes-2026.html",
     "keep_finess": true
   },
+  "chai-vizille-adultes-depliant-2026": {
+    "doc": "chai-vizille-adultes-depliant-2026: transcribed_cmps.py (Isère, leaflet, p. 1 street « 217 rue Elsa Triolet » that the web page chai-vizille-adultes lacks; its other phone 04 56 78 83 60 is a typo, keep_finess).",
+    "name": "Dépliant de présentation « CMP / CATTG adultes Vizille », CH Alpes-Isère, mis à jour en décembre 2026",
+    "title": "CH Alpes-Isère, dépliant CMP / CATTG adultes Vizille",
+    "edition": "décembre 2026",
+    "url": "https://ch-alpes-isere.fr/wp-content/uploads/2026/12/Depliant-de-presentation-CMP-CATTG-adultes-Vizille-MAJ-Decembre-2026.pdf",
+    "archive_pending": true,
+    "sha256": "a534bdb043491c88f8bc744ee223e5cfbcaa2422aba3835495d449977037cfa7",
+    "file": "chai-vizille-adultes-depliant-2026.pdf",
+    "keep_finess": true
+  },
   "chai-vif-adultes": {
     "doc": "chai-vif-adultes: transcribed_cmps.py (Isère, web page, keep_finess).",
     "name": "Page « CMP / CATTG adultes Vif » (unités de soins), CH Alpes-Isère, juillet 2026",
