@@ -1,0 +1,37 @@
+{
+  "cpo-communes": {
+    "note": "edition: The search shows no date: the month of the download. at: \"{}\" is the INSEE code of the commune, stored as the check's page. partial: The CH de Flers serves the adults of the west of the Orne (61G03), for which the search gives no adult structure. renames: The communes are those of geo.api.gouv.fr, asked by INSEE code: no rename. cmps: Sector of each structure: the code of its sante.fr page (transcribed CMPs of the Orne: Alençon adults 61G01 and children 61I01, Argentan adults 61G02 and children 61I02, Mortagne-au-Perche adults 61G04), else the ANAP sector of all its communes (L'Aigle adults 42 of 42 in 61G04, Bellême 47 of 47 in 61G01, La Ferté-Macé 54 of 54 in 61G02, Sées its only commune in 61G01; Domfront 21 of 21, Flers 67 of 67 and La Ferté-Macé 28 of 28 children in 61I02, L'Aigle 59 of 61 and Bellême 44 of 44 and Mortagne 75 of 75 children in 61I01). cmps, CMP Pivot - ALENCON: 11 of its communes (Carrouges, Ciral...) are in 61I02 for the ANAP map, a disagreement reported. cmps, CMP/CATTP Proximité - VIMOUTIERS/GACE: its communes are in 61G02 (25) and 61G04 (42) for the ANAP map, hospital level. cmps, CMP de Proximité - VIMOUTIERS: 27 communes in 61I01 and 6 in 61I02 for the ANAP map, hospital level.",
+    "name": "recherche « Où consulter ? » du Centre psychothérapique de l'Orne",
+    "title": "Centre psychothérapique de l'Orne",
+    "edition": "consultée en décembre 2026",
+    "url": "https://chs-orne.fr/index.php/menuouconsulter",
+    "link": "https://chs-orne.fr/index.php/menuouconsulter",
+    "at": "commune INSEE {} de la recherche",
+    "sha256": "f69dc76580cbbbdb0e3432eed79b2f418ba5327f1d97b945ecd80874411d286d",
+    "file": "cpo",
+    "depts": [
+      "61"
+    ],
+    "partial": true,
+    "renames": {},
+    "cmps": {
+      "CMP/CATTP Pivot - ALENCON": "61G01",
+      "CMP/CATTP Proximité - BELLEME": "61G01",
+      "CMP/CATTP Proximité - SEES": "61G01",
+      "CMP/CATTP Pivot - ARGENTAN": "61G02",
+      "CMP/CATTP Proximité - FERTE MACE": "61G02",
+      "CMP/CATTP Proximité - VIMOUTIERS/GACE": "61G02+61G04",
+      "CMP/CATTP Pivot - L'AIGLE": "61G04",
+      "CMP/CATTP Pivot - MORTAGNE AU PERCHE": "61G04",
+      "CMP Pivot - ALENCON": "61I01",
+      "CMP Pivot - L'AIGLE": "61I01",
+      "CMP de Proximité - BELLEME": "61I01",
+      "CMP de Proximité - MORTAGNE AU PERCHE": "61I01",
+      "CMP de Proximité - VIMOUTIERS": "61I01+61I02",
+      "CMP Pivot - ARGENTAN": "61I02",
+      "CMP Pivot - FLERS": "61I02",
+      "CMP de Proximité - LA FERTE MACE": "61I02",
+      "Antenne du CMP de la FERTE MACE - DOMFRONT": "61I02"
+    }
+  }
+}

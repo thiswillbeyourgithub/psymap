@@ -1,0 +1,698 @@
+id,commune,age,cmp
+61001,Alençon (61001),a,CMP/CATTP Pivot - ALENCON
+61001,Alençon (61001),c,CMP Pivot - ALENCON
+61002,Almenêches (61002),a,CMP/CATTP Pivot - ARGENTAN
+61002,Almenêches (61002),c,CMP Pivot - ARGENTAN
+61005,Appenai-sous-Bellême (61005),a,CMP/CATTP Proximité - BELLEME
+61005,Appenai-sous-Bellême (61005),c,CMP de Proximité - BELLEME
+61006,Argentan (61006),a,CMP/CATTP Pivot - ARGENTAN
+61006,Argentan (61006),c,CMP Pivot - ARGENTAN
+61007,Athis-Val de Rouvre (61007),c,CMP Pivot - FLERS
+61008,Aube (61008),a,CMP/CATTP Pivot - L'AIGLE
+61008,Aube (61008),c,CMP Pivot - L'AIGLE
+61010,Aubry-le-Panthou (61010),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61010,Aubry-le-Panthou (61010),c,CMP de Proximité - VIMOUTIERS
+61011,Aubusson (61011),c,CMP Pivot - FLERS
+61012,Auguaise (61012),a,CMP/CATTP Pivot - L'AIGLE
+61012,Auguaise (61012),c,CMP Pivot - L'AIGLE
+61013,Aunay-les-Bois (61013),a,CMP/CATTP Pivot - ALENCON
+61013,Aunay-les-Bois (61013),c,CMP Pivot - ALENCON
+61014,Aunou-le-Faucon (61014),a,CMP/CATTP Pivot - ARGENTAN
+61014,Aunou-le-Faucon (61014),c,CMP Pivot - ARGENTAN
+61015,Aunou-sur-Orne (61015),a,CMP/CATTP Pivot - ALENCON
+61015,Aunou-sur-Orne (61015),c,CMP Pivot - ALENCON
+61018,Avernes-Saint-Gourgon (61018),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61018,Avernes-Saint-Gourgon (61018),c,CMP de Proximité - VIMOUTIERS
+61020,Avoine (61020),a,CMP/CATTP Pivot - ARGENTAN
+61020,Avoine (61020),c,CMP Pivot - ARGENTAN
+61021,Avrilly (61021),c,Antenne du CMP de la FERTE MACE - DOMFRONT
+61023,Bailleul (61023),a,CMP/CATTP Pivot - ARGENTAN
+61023,Bailleul (61023),c,CMP Pivot - ARGENTAN
+61024,Banvou (61024),c,CMP Pivot - FLERS
+61026,Barville (61026),a,CMP/CATTP Pivot - ALENCON
+61026,Barville (61026),c,CMP de Proximité - BELLEME
+61028,Bazoches-au-Houlme (61028),a,CMP/CATTP Pivot - ARGENTAN
+61028,Bazoches-au-Houlme (61028),c,CMP Pivot - ARGENTAN
+61029,Bazoches-sur-Hoëne (61029),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61029,Bazoches-sur-Hoëne (61029),c,CMP de Proximité - MORTAGNE AU PERCHE
+61032,Beaufai (61032),a,CMP/CATTP Pivot - L'AIGLE
+61032,Beaufai (61032),c,CMP Pivot - L'AIGLE
+61034,Beaulieu (61034),a,CMP/CATTP Pivot - L'AIGLE
+61034,Beaulieu (61034),c,CMP Pivot - L'AIGLE
+61035,Beauvain (61035),a,CMP/CATTP Proximité - FERTE MACE
+61035,Beauvain (61035),c,CMP de Proximité - LA FERTE MACE
+61036,Belfonds (61036),a,CMP/CATTP Pivot - ARGENTAN
+61036,Belfonds (61036),c,CMP Pivot - ARGENTAN
+61196,Belforêt-en-Perche (61196),a,CMP/CATTP Proximité - BELLEME
+61196,Belforêt-en-Perche (61196),c,CMP de Proximité - BELLEME
+61037,Bellavilliers (61037),a,CMP/CATTP Proximité - BELLEME
+61037,Bellavilliers (61037),c,CMP de Proximité - BELLEME
+61040,Bellou-en-Houlme (61040),c,CMP Pivot - FLERS
+61041,Bellou-le-Trichard (61041),a,CMP/CATTP Proximité - BELLEME
+61041,Bellou-le-Trichard (61041),c,CMP de Proximité - BELLEME
+61038,Bellême (61038),a,CMP/CATTP Proximité - BELLEME
+61038,Bellême (61038),c,CMP de Proximité - BELLEME
+61043,Berd'huis (61043),a,CMP/CATTP Proximité - BELLEME
+61043,Berd'huis (61043),c,CMP de Proximité - BELLEME
+61044,Berjou (61044),c,CMP Pivot - FLERS
+61046,Bizou (61046),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61046,Bizou (61046),c,CMP de Proximité - MORTAGNE AU PERCHE
+61375,Boischampré (61375),a,CMP/CATTP Pivot - ARGENTAN
+61375,Boischampré (61375),c,CMP Pivot - ARGENTAN
+61049,Boissei-la-Lande (61049),a,CMP/CATTP Pivot - ARGENTAN
+61049,Boissei-la-Lande (61049),c,CMP Pivot - ARGENTAN
+61051,Boitron (61051),a,CMP/CATTP Pivot - ALENCON
+61051,Boitron (61051),c,CMP Pivot - ALENCON
+61052,Bonnefoi (61052),a,CMP/CATTP Pivot - L'AIGLE
+61052,Bonnefoi (61052),c,CMP Pivot - L'AIGLE
+61053,Bonsmoulins (61053),a,CMP/CATTP Pivot - L'AIGLE
+61053,Bonsmoulins (61053),c,CMP Pivot - L'AIGLE
+61055,Boucé (61055),a,CMP/CATTP Pivot - ARGENTAN
+61055,Boucé (61055),c,CMP Pivot - ARGENTAN
+61048,Boëcé (61048),a,CMP/CATTP Pivot - ALENCON
+61048,Boëcé (61048),c,CMP de Proximité - MORTAGNE AU PERCHE
+61060,Brethel (61060),a,CMP/CATTP Pivot - L'AIGLE
+61060,Brethel (61060),c,CMP Pivot - L'AIGLE
+61061,Bretoncelles (61061),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61061,Bretoncelles (61061),c,CMP de Proximité - MORTAGNE AU PERCHE
+61062,Brieux (61062),a,CMP/CATTP Pivot - ARGENTAN
+61062,Brieux (61062),c,CMP Pivot - ARGENTAN
+61063,Briouze (61063),c,CMP Pivot - FLERS
+61064,Brullemail (61064),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61064,Brullemail (61064),c,CMP de Proximité - MORTAGNE AU PERCHE
+61067,Bures (61067),a,CMP/CATTP Pivot - ALENCON
+61067,Bures (61067),c,CMP Pivot - ALENCON
+61068,Bursard (61068),a,CMP/CATTP Pivot - ALENCON
+61068,Bursard (61068),c,CMP Pivot - ALENCON
+61066,Buré (61066),a,CMP/CATTP Pivot - ALENCON
+61066,Buré (61066),c,CMP de Proximité - MORTAGNE AU PERCHE
+61069,Cahan (61069),c,CMP Pivot - FLERS
+61070,Caligny (61070),c,CMP Pivot - FLERS
+61071,Camembert (61071),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61071,Camembert (61071),c,CMP de Proximité - VIMOUTIERS
+61072,Canapville (61072),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61072,Canapville (61072),c,CMP de Proximité - VIMOUTIERS
+61074,Carrouges (61074),a,CMP/CATTP Proximité - FERTE MACE
+61074,Carrouges (61074),c,CMP Pivot - ALENCON
+61075,Ceaucé (61075),c,Antenne du CMP de la FERTE MACE - DOMFRONT
+61078,Cerisy-Belle-Étoile (61078),c,CMP Pivot - FLERS
+61077,Cerisé (61077),a,CMP/CATTP Pivot - ALENCON
+61077,Cerisé (61077),c,CMP Pivot - ALENCON
+61079,Ceton (61079),a,CMP/CATTP Proximité - BELLEME
+61079,Ceton (61079),c,CMP de Proximité - BELLEME
+61080,Chahains (61080),a,CMP/CATTP Proximité - FERTE MACE
+61080,Chahains (61080),c,CMP Pivot - ARGENTAN
+61081,Chailloué (61081),a,CMP/CATTP Pivot - ARGENTAN
+61081,Chailloué (61081),c,CMP Pivot - ARGENTAN
+61088,Champ-Haut (61088),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61088,Champ-Haut (61088),c,CMP Pivot - L'AIGLE
+61084,Champcerie (61084),a,CMP/CATTP Pivot - ARGENTAN
+61084,Champcerie (61084),c,CMP Pivot - ARGENTAN
+61087,Champeaux-sur-Sarthe (61087),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61087,Champeaux-sur-Sarthe (61087),c,CMP de Proximité - MORTAGNE AU PERCHE
+61089,Champosoult (61089),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61089,Champosoult (61089),c,CMP de Proximité - VIMOUTIERS
+61091,Champsecret (61091),c,Antenne du CMP de la FERTE MACE - DOMFRONT
+61092,Chandai (61092),a,CMP/CATTP Pivot - L'AIGLE
+61092,Chandai (61092),c,CMP Pivot - L'AIGLE
+61093,Chanu (61093),c,CMP Pivot - FLERS
+61429,Charencey (61429),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61429,Charencey (61429),c,CMP Pivot - L'AIGLE
+61103,Chaumont (61103),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61103,Chaumont (61103),c,CMP de Proximité - VIMOUTIERS
+61105,Chemilli (61105),a,CMP/CATTP Proximité - BELLEME
+61105,Chemilli (61105),c,CMP de Proximité - BELLEME
+61107,Ciral (61107),a,CMP/CATTP Proximité - FERTE MACE
+61107,Ciral (61107),c,CMP Pivot - ALENCON
+61108,Cisai-Saint-Aubin (61108),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61108,Cisai-Saint-Aubin (61108),c,CMP Pivot - L'AIGLE
+61111,Colombiers (61111),a,CMP/CATTP Pivot - ALENCON
+61111,Colombiers (61111),c,CMP Pivot - ALENCON
+61113,Comblot (61113),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61113,Comblot (61113),c,CMP de Proximité - MORTAGNE AU PERCHE
+61114,Commeaux (61114),a,CMP/CATTP Pivot - ARGENTAN
+61114,Commeaux (61114),c,CMP Pivot - ARGENTAN
+61117,Condé-sur-Sarthe (61117),a,CMP/CATTP Pivot - ALENCON
+61117,Condé-sur-Sarthe (61117),c,CMP Pivot - ALENCON
+61118,Corbon (61118),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61118,Corbon (61118),c,CMP de Proximité - MORTAGNE AU PERCHE
+61120,Coudehard (61120),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61120,Coudehard (61120),c,CMP de Proximité - VIMOUTIERS
+61121,Coulimer (61121),a,CMP/CATTP Proximité - BELLEME
+61121,Coulimer (61121),c,CMP de Proximité - MORTAGNE AU PERCHE
+61122,Coulmer (61122),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61122,Coulmer (61122),c,CMP Pivot - L'AIGLE
+61123,Coulonces (61123),a,CMP/CATTP Pivot - ARGENTAN
+61123,Coulonces (61123),c,CMP Pivot - ARGENTAN
+61126,Coulonges-sur-Sarthe (61126),a,CMP/CATTP Pivot - ALENCON
+61126,Coulonges-sur-Sarthe (61126),c,CMP Pivot - ALENCON
+61050,Cour-Maugis sur Huisne (61050),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61050,Cour-Maugis sur Huisne (61050),c,CMP de Proximité - MORTAGNE AU PERCHE
+61129,Courgeon (61129),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61129,Courgeon (61129),c,CMP de Proximité - MORTAGNE AU PERCHE
+61130,Courgeoût (61130),a,CMP/CATTP Proximité - BELLEME
+61130,Courgeoût (61130),c,CMP de Proximité - MORTAGNE AU PERCHE
+61133,Courtomer (61133),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61133,Courtomer (61133),c,CMP de Proximité - MORTAGNE AU PERCHE
+61137,Craménil (61137),c,CMP Pivot - FLERS
+61138,Croisilles (61138),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61138,Croisilles (61138),c,CMP Pivot - ARGENTAN
+61139,Crouttes (61139),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61139,Crouttes (61139),c,CMP de Proximité - VIMOUTIERS
+61140,Crulai (61140),a,CMP/CATTP Pivot - L'AIGLE
+61140,Crulai (61140),c,CMP Pivot - L'AIGLE
+61141,Cuissai (61141),a,CMP/CATTP Pivot - ALENCON
+61141,Cuissai (61141),c,CMP Pivot - ALENCON
+61142,Dame-Marie (61142),a,CMP/CATTP Proximité - BELLEME
+61142,Dame-Marie (61142),c,CMP de Proximité - BELLEME
+61143,Damigny (61143),a,CMP/CATTP Pivot - ALENCON
+61143,Damigny (61143),c,CMP Pivot - ALENCON
+61145,Domfront en Poiraie (61145),c,Antenne du CMP de la FERTE MACE - DOMFRONT
+61146,Dompierre (61146),c,CMP Pivot - FLERS
+61148,Durcet (61148),c,CMP Pivot - FLERS
+61156,Essay (61156),a,CMP/CATTP Pivot - ALENCON
+61156,Essay (61156),c,CMP Pivot - ALENCON
+61158,Faverolles (61158),a,CMP/CATTP Proximité - FERTE MACE
+61158,Faverolles (61158),c,CMP de Proximité - LA FERTE MACE
+61159,Fay (61159),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61159,Fay (61159),c,CMP Pivot - L'AIGLE
+61160,Feings (61160),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61160,Feings (61160),c,CMP de Proximité - MORTAGNE AU PERCHE
+61166,Ferrières-la-Verrerie (61166),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61166,Ferrières-la-Verrerie (61166),c,CMP de Proximité - MORTAGNE AU PERCHE
+61169,Flers (61169),c,CMP Pivot - FLERS
+61170,Fleuré (61170),a,CMP/CATTP Pivot - ARGENTAN
+61170,Fleuré (61170),c,CMP Pivot - ARGENTAN
+61171,Fontaine-les-Bassets (61171),a,CMP/CATTP Pivot - ARGENTAN
+61171,Fontaine-les-Bassets (61171),c,CMP Pivot - ARGENTAN
+61176,Francheville (61176),a,CMP/CATTP Pivot - ARGENTAN
+61176,Francheville (61176),c,CMP Pivot - ARGENTAN
+61180,Fresnay-le-Samson (61180),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61180,Fresnay-le-Samson (61180),c,CMP de Proximité - VIMOUTIERS
+61181,Gacé (61181),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61181,Gacé (61181),c,CMP Pivot - L'AIGLE
+61182,Gandelain (61182),a,CMP/CATTP Proximité - FERTE MACE
+61182,Gandelain (61182),c,CMP Pivot - ALENCON
+61189,Giel-Courteilles (61189),a,CMP/CATTP Pivot - ARGENTAN
+61189,Giel-Courteilles (61189),c,CMP Pivot - ARGENTAN
+61190,Ginai (61190),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61190,Ginai (61190),c,CMP Pivot - ARGENTAN
+61474,Gouffern en Auge (61474),a,CMP/CATTP Pivot - ARGENTAN
+61474,Gouffern en Auge (61474),c,CMP Pivot - ARGENTAN
+61198,Guerquesalles (61198),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61198,Guerquesalles (61198),c,CMP de Proximité - VIMOUTIERS
+61197,Guêprei (61197),a,CMP/CATTP Pivot - ARGENTAN
+61197,Guêprei (61197),c,CMP Pivot - ARGENTAN
+61183,Gâprée (61183),a,CMP/CATTP Pivot - ALENCON
+61183,Gâprée (61183),c,CMP Pivot - ALENCON
+61199,Habloville (61199),a,CMP/CATTP Pivot - ARGENTAN
+61199,Habloville (61199),c,CMP Pivot - ARGENTAN
+61202,Hauterive (61202),a,CMP/CATTP Pivot - ALENCON
+61202,Hauterive (61202),c,CMP Pivot - ALENCON
+61203,Héloup (61203),a,CMP/CATTP Pivot - ALENCON
+61203,Héloup (61203),c,CMP Pivot - ALENCON
+61207,Igé (61207),a,CMP/CATTP Proximité - BELLEME
+61207,Igé (61207),c,CMP de Proximité - BELLEME
+61208,Irai (61208),a,CMP/CATTP Pivot - L'AIGLE
+61208,Irai (61208),c,CMP Pivot - L'AIGLE
+61209,Joué-du-Bois (61209),a,CMP/CATTP Proximité - FERTE MACE
+61209,Joué-du-Bois (61209),c,CMP de Proximité - LA FERTE MACE
+61210,Joué-du-Plain (61210),a,CMP/CATTP Pivot - ARGENTAN
+61210,Joué-du-Plain (61210),c,CMP Pivot - ARGENTAN
+61211,Juvigny Val d'Andaine (61211),a,CMP/CATTP Proximité - FERTE MACE
+61211,Juvigny Val d'Andaine (61211),c,CMP de Proximité - LA FERTE MACE
+61212,Juvigny-sur-Orne (61212),a,CMP/CATTP Pivot - ARGENTAN
+61212,Juvigny-sur-Orne (61212),c,CMP Pivot - ARGENTAN
+61214,L'Aigle (61214),a,CMP/CATTP Pivot - L'AIGLE
+61214,L'Aigle (61214),c,CMP Pivot - L'AIGLE
+61206,L'Hôme-Chamondot (61206),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61206,L'Hôme-Chamondot (61206),c,CMP de Proximité - MORTAGNE AU PERCHE
+61228,L'Orée-d'Écouves (61228),a,CMP/CATTP Proximité - FERTE MACE
+61228,L'Orée-d'Écouves (61228),c,CMP Pivot - ALENCON
+61030,La Bazoque (61030),c,CMP Pivot - FLERS
+61039,La Bellière (61039),a,CMP/CATTP Pivot - ARGENTAN
+61039,La Bellière (61039),c,CMP Pivot - ARGENTAN
+61095,La Chapelle-Biche (61095),c,CMP Pivot - FLERS
+61097,La Chapelle-Montligeon (61097),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61097,La Chapelle-Montligeon (61097),c,CMP de Proximité - MORTAGNE AU PERCHE
+61099,La Chapelle-Souëf (61099),a,CMP/CATTP Proximité - BELLEME
+61099,La Chapelle-Souëf (61099),c,CMP de Proximité - BELLEME
+61100,La Chapelle-Viel (61100),a,CMP/CATTP Pivot - L'AIGLE
+61100,La Chapelle-Viel (61100),c,CMP Pivot - L'AIGLE
+61094,La Chapelle-au-Moine (61094),c,CMP Pivot - FLERS
+61098,La Chapelle-près-Sées (61098),a,CMP/CATTP Pivot - ALENCON
+61098,La Chapelle-près-Sées (61098),c,CMP Pivot - ALENCON
+61104,La Chaux (61104),a,CMP/CATTP Proximité - FERTE MACE
+61104,La Chaux (61104),c,CMP de Proximité - LA FERTE MACE
+61124,La Coulonche (61124),c,CMP Pivot - FLERS
+61165,La Ferrière-Bochard (61165),a,CMP/CATTP Pivot - ALENCON
+61165,La Ferrière-Bochard (61165),c,CMP Pivot - ALENCON
+61164,La Ferrière-Béchet (61164),a,CMP/CATTP Pivot - ALENCON
+61164,La Ferrière-Béchet (61164),c,CMP Pivot - ALENCON
+61162,La Ferrière-au-Doyen (61162),a,CMP/CATTP Pivot - L'AIGLE
+61162,La Ferrière-au-Doyen (61162),c,CMP Pivot - L'AIGLE
+61163,La Ferrière-aux-Étangs (61163),c,CMP Pivot - FLERS
+61168,La Ferté Macé (61168),a,CMP/CATTP Proximité - FERTE MACE
+61168,La Ferté Macé (61168),c,CMP de Proximité - LA FERTE MACE
+61167,La Ferté-en-Ouche (61167),a,CMP/CATTP Pivot - L'AIGLE
+61167,La Ferté-en-Ouche (61167),c,CMP Pivot - L'AIGLE
+61178,La Fresnaie-Fayel (61178),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61178,La Fresnaie-Fayel (61178),c,CMP de Proximité - VIMOUTIERS
+61193,La Gonfrière (61193),a,CMP/CATTP Pivot - L'AIGLE
+61193,La Gonfrière (61193),c,CMP Pivot - L'AIGLE
+61218,La Lande-Patry (61218),c,CMP Pivot - FLERS
+61219,La Lande-Saint-Siméon (61219),c,CMP Pivot - FLERS
+61216,La Lande-de-Goult (61216),a,CMP/CATTP Proximité - FERTE MACE
+61216,La Lande-de-Goult (61216),c,CMP Pivot - ARGENTAN
+61217,La Lande-de-Lougé (61217),a,CMP/CATTP Proximité - FERTE MACE
+61217,La Lande-de-Lougé (61217),c,CMP Pivot - ARGENTAN
+61241,La Madeleine-Bouvet (61241),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61241,La Madeleine-Bouvet (61241),c,CMP de Proximité - MORTAGNE AU PERCHE
+61277,La Mesnière (61277),a,CMP/CATTP Pivot - ALENCON
+61277,La Mesnière (61277),c,CMP de Proximité - MORTAGNE AU PERCHE
+61295,La Motte-Fouquet (61295),a,CMP/CATTP Proximité - FERTE MACE
+61295,La Motte-Fouquet (61295),c,CMP de Proximité - LA FERTE MACE
+61350,La Roche-Mabile (61350),a,CMP/CATTP Proximité - FERTE MACE
+61350,La Roche-Mabile (61350),c,CMP Pivot - ALENCON
+61466,La Selle-la-Forge (61466),c,CMP Pivot - FLERS
+61493,La Trinité-des-Laitiers (61493),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61493,La Trinité-des-Laitiers (61493),c,CMP Pivot - L'AIGLE
+61500,La Ventrouze (61500),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61500,La Ventrouze (61500),c,CMP de Proximité - MORTAGNE AU PERCHE
+61213,Lalacelle (61213),a,CMP/CATTP Proximité - FERTE MACE
+61213,Lalacelle (61213),c,CMP Pivot - ALENCON
+61215,Laleu (61215),a,CMP/CATTP Pivot - ALENCON
+61215,Laleu (61215),c,CMP Pivot - ALENCON
+61221,Landigou (61221),c,CMP Pivot - FLERS
+61222,Landisacq (61222),c,CMP Pivot - FLERS
+61224,Larré (61224),a,CMP/CATTP Pivot - ALENCON
+61224,Larré (61224),c,CMP Pivot - ALENCON
+61054,Le Bosc-Renoult (61054),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61054,Le Bosc-Renoult (61054),c,CMP de Proximité - VIMOUTIERS
+61056,Le Bouillon (61056),a,CMP/CATTP Pivot - ALENCON
+61056,Le Bouillon (61056),c,CMP Pivot - ALENCON
+61076,Le Cercueil (61076),a,CMP/CATTP Pivot - ARGENTAN
+61076,Le Cercueil (61076),c,CMP Pivot - ARGENTAN
+61082,Le Chalange (61082),a,CMP/CATTP Pivot - ALENCON
+61082,Le Chalange (61082),c,CMP Pivot - ALENCON
+61085,Le Champ-de-la-Pierre (61085),a,CMP/CATTP Proximité - FERTE MACE
+61085,Le Champ-de-la-Pierre (61085),c,CMP Pivot - ARGENTAN
+61101,Le Château-d'Almenêches (61101),a,CMP/CATTP Pivot - ARGENTAN
+61101,Le Château-d'Almenêches (61101),c,CMP Pivot - ARGENTAN
+61102,Le Châtellier (61102),c,CMP Pivot - FLERS
+61195,Le Grais (61195),a,CMP/CATTP Pivot - ARGENTAN
+61195,Le Grais (61195),c,CMP de Proximité - LA FERTE MACE
+61242,Le Mage (61242),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61242,Le Mage (61242),c,CMP de Proximité - MORTAGNE AU PERCHE
+61261,Le Ménil-Broût (61261),a,CMP/CATTP Pivot - ALENCON
+61261,Le Ménil-Broût (61261),c,CMP Pivot - ALENCON
+61259,Le Ménil-Bérard (61259),a,CMP/CATTP Pivot - L'AIGLE
+61259,Le Ménil-Bérard (61259),c,CMP Pivot - L'AIGLE
+61262,Le Ménil-Ciboult (61262),c,CMP Pivot - FLERS
+61266,Le Ménil-Guyon (61266),a,CMP/CATTP Pivot - ALENCON
+61266,Le Ménil-Guyon (61266),c,CMP Pivot - ALENCON
+61271,Le Ménil-Scelleur (61271),a,CMP/CATTP Proximité - FERTE MACE
+61271,Le Ménil-Scelleur (61271),c,CMP Pivot - ARGENTAN
+61272,Le Ménil-Vicomte (61272),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61272,Le Ménil-Vicomte (61272),c,CMP de Proximité - VIMOUTIERS
+61260,Le Ménil-de-Briouze (61260),c,CMP Pivot - FLERS
+61258,Le Mêle-sur-Sarthe (61258),a,CMP/CATTP Pivot - ALENCON
+61258,Le Mêle-sur-Sarthe (61258),c,CMP Pivot - ALENCON
+61323,Le Pas-Saint-l'Homer (61323),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61323,Le Pas-Saint-l'Homer (61323),c,CMP de Proximité - MORTAGNE AU PERCHE
+61328,Le Pin-au-Haras (61328),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61328,Le Pin-au-Haras (61328),c,CMP Pivot - ARGENTAN
+61329,Le Pin-la-Garenne (61329),a,CMP/CATTP Proximité - BELLEME
+61329,Le Pin-la-Garenne (61329),c,CMP de Proximité - MORTAGNE AU PERCHE
+61331,Le Plantis (61331),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61331,Le Plantis (61331),c,CMP de Proximité - MORTAGNE AU PERCHE
+61346,Le Renouard (61346),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61346,Le Renouard (61346),c,CMP de Proximité - VIMOUTIERS
+61461,Le Sap-André (61461),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61461,Le Sap-André (61461),c,CMP Pivot - L'AIGLE
+61422,Les Aspres (61422),a,CMP/CATTP Pivot - L'AIGLE
+61422,Les Aspres (61422),c,CMP Pivot - L'AIGLE
+61086,Les Champeaux (61086),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61086,Les Champeaux (61086),c,CMP de Proximité - VIMOUTIERS
+61187,Les Genettes (61187),a,CMP/CATTP Pivot - L'AIGLE
+61187,Les Genettes (61187),c,CMP Pivot - L'AIGLE
+61274,Les Menus (61274),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61274,Les Menus (61274),c,CMP de Proximité - MORTAGNE AU PERCHE
+61463,Les Monts d'Andaine (61463),a,CMP/CATTP Proximité - FERTE MACE
+61463,Les Monts d'Andaine (61463),c,CMP de Proximité - LA FERTE MACE
+61499,Les Ventes-de-Bourse (61499),a,CMP/CATTP Pivot - ALENCON
+61499,Les Ventes-de-Bourse (61499),c,CMP Pivot - ALENCON
+61512,Les Yveteaux (61512),a,CMP/CATTP Proximité - FERTE MACE
+61512,Les Yveteaux (61512),c,CMP Pivot - ARGENTAN
+61227,Lignou (61227),a,CMP/CATTP Proximité - FERTE MACE
+61227,Lignou (61227),c,CMP Pivot - FLERS
+61225,Lignères (61225),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61225,Lignères (61225),c,CMP Pivot - L'AIGLE
+61229,Loisail (61229),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61229,Loisail (61229),c,CMP de Proximité - MORTAGNE AU PERCHE
+61230,Longny les Villages (61230),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61230,Longny les Villages (61230),c,CMP de Proximité - MORTAGNE AU PERCHE
+61232,Lonlay-l'Abbaye (61232),c,Antenne du CMP de la FERTE MACE - DOMFRONT
+61233,Lonlay-le-Tesson (61233),a,CMP/CATTP Proximité - FERTE MACE
+61233,Lonlay-le-Tesson (61233),c,CMP de Proximité - LA FERTE MACE
+61234,Lonrai (61234),a,CMP/CATTP Pivot - ALENCON
+61234,Lonrai (61234),c,CMP Pivot - ALENCON
+61237,Lougé-sur-Maire (61237),a,CMP/CATTP Proximité - FERTE MACE
+61237,Lougé-sur-Maire (61237),c,CMP Pivot - ARGENTAN
+61238,Louvières-en-Auge (61238),a,CMP/CATTP Pivot - ARGENTAN
+61238,Louvières-en-Auge (61238),c,CMP Pivot - ARGENTAN
+61240,Macé (61240),a,CMP/CATTP Pivot - ARGENTAN
+61240,Macé (61240),c,CMP Pivot - ARGENTAN
+61243,Magny-le-Désert (61243),a,CMP/CATTP Proximité - FERTE MACE
+61243,Magny-le-Désert (61243),c,CMP de Proximité - LA FERTE MACE
+61244,Mahéru (61244),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61244,Mahéru (61244),c,CMP Pivot - L'AIGLE
+61248,Mantilly (61248),c,Antenne du CMP de la FERTE MACE - DOMFRONT
+61251,Marchemaisons (61251),a,CMP/CATTP Pivot - ALENCON
+61251,Marchemaisons (61251),c,CMP Pivot - ALENCON
+61252,Mardilly (61252),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61252,Mardilly (61252),c,CMP de Proximité - VIMOUTIERS
+61255,Mauves-sur-Huisne (61255),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61255,Mauves-sur-Huisne (61255),c,CMP de Proximité - MORTAGNE AU PERCHE
+61275,Merlerault-le-Pin (61275),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61275,Merlerault-le-Pin (61275),c,CMP Pivot - ARGENTAN
+61276,Merri (61276),a,CMP/CATTP Pivot - ARGENTAN
+61276,Merri (61276),c,CMP Pivot - ARGENTAN
+61278,Messei (61278),c,CMP Pivot - FLERS
+61279,Mieuxcé (61279),a,CMP/CATTP Pivot - ALENCON
+61279,Mieuxcé (61279),c,CMP Pivot - ALENCON
+61281,Moncy (61281),c,CMP Pivot - FLERS
+61289,Mont-Ormel (61289),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61289,Mont-Ormel (61289),c,CMP de Proximité - VIMOUTIERS
+61283,Montabard (61283),a,CMP/CATTP Pivot - ARGENTAN
+61283,Montabard (61283),c,CMP Pivot - ARGENTAN
+61284,Montchevrel (61284),a,CMP/CATTP Pivot - ALENCON
+61284,Montchevrel (61284),c,CMP Pivot - ALENCON
+61286,Montgaudry (61286),a,CMP/CATTP Proximité - BELLEME
+61286,Montgaudry (61286),c,CMP de Proximité - BELLEME
+61287,Montilly-sur-Noireau (61287),c,CMP Pivot - FLERS
+61288,Montmerrei (61288),a,CMP/CATTP Pivot - ARGENTAN
+61288,Montmerrei (61288),c,CMP Pivot - ARGENTAN
+61290,Montreuil-au-Houlme (61290),a,CMP/CATTP Proximité - FERTE MACE
+61290,Montreuil-au-Houlme (61290),c,CMP Pivot - ARGENTAN
+61291,Montreuil-la-Cambe (61291),a,CMP/CATTP Pivot - ARGENTAN
+61291,Montreuil-la-Cambe (61291),c,CMP Pivot - ARGENTAN
+61194,Monts-sur-Orne (61194),a,CMP/CATTP Pivot - ARGENTAN
+61194,Monts-sur-Orne (61194),c,CMP Pivot - ARGENTAN
+61292,Montsecret-Clairefougère (61292),c,CMP Pivot - FLERS
+61293,Mortagne-au-Perche (61293),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61293,Mortagne-au-Perche (61293),c,CMP de Proximité - MORTAGNE AU PERCHE
+61294,Mortrée (61294),a,CMP/CATTP Pivot - ARGENTAN
+61294,Mortrée (61294),c,CMP Pivot - ARGENTAN
+61297,Moulins-la-Marche (61297),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61297,Moulins-la-Marche (61297),c,CMP Pivot - L'AIGLE
+61298,Moulins-sur-Orne (61298),a,CMP/CATTP Pivot - ARGENTAN
+61298,Moulins-sur-Orne (61298),c,CMP Pivot - ARGENTAN
+61300,Moutiers-au-Perche (61300),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61300,Moutiers-au-Perche (61300),c,CMP de Proximité - MORTAGNE AU PERCHE
+61256,Médavy (61256),a,CMP/CATTP Pivot - ARGENTAN
+61256,Médavy (61256),c,CMP Pivot - ARGENTAN
+61257,Méhoudin (61257),a,CMP/CATTP Proximité - FERTE MACE
+61257,Méhoudin (61257),c,CMP de Proximité - LA FERTE MACE
+61263,Ménil-Erreux (61263),a,CMP/CATTP Pivot - ALENCON
+61263,Ménil-Erreux (61263),c,CMP Pivot - ALENCON
+61264,Ménil-Froger (61264),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61264,Ménil-Froger (61264),c,CMP Pivot - ARGENTAN
+61265,Ménil-Gondouin (61265),a,CMP/CATTP Pivot - ARGENTAN
+61265,Ménil-Gondouin (61265),c,CMP Pivot - ARGENTAN
+61267,Ménil-Hermei (61267),a,CMP/CATTP Pivot - ARGENTAN
+61267,Ménil-Hermei (61267),c,CMP Pivot - ARGENTAN
+61268,Ménil-Hubert-en-Exmes (61268),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61268,Ménil-Hubert-en-Exmes (61268),c,CMP de Proximité - VIMOUTIERS
+61269,Ménil-Hubert-sur-Orne (61269),c,CMP Pivot - FLERS
+61273,Ménil-Vin (61273),a,CMP/CATTP Pivot - ARGENTAN
+61273,Ménil-Vin (61273),c,CMP Pivot - L'AIGLE
+61301,Neauphe-sous-Essai (61301),a,CMP/CATTP Pivot - ALENCON
+61301,Neauphe-sous-Essai (61301),c,CMP Pivot - ALENCON
+61302,Neauphe-sur-Dive (61302),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61302,Neauphe-sur-Dive (61302),c,CMP Pivot - ARGENTAN
+61304,Neuilly-le-Bisson (61304),a,CMP/CATTP Pivot - ALENCON
+61304,Neuilly-le-Bisson (61304),c,CMP Pivot - ALENCON
+61307,Neuville-sur-Touques (61307),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61307,Neuville-sur-Touques (61307),c,CMP de Proximité - VIMOUTIERS
+61308,Neuvy-au-Houlme (61308),a,CMP/CATTP Pivot - ARGENTAN
+61308,Neuvy-au-Houlme (61308),c,CMP Pivot - ARGENTAN
+61303,Nécy (61303),a,CMP/CATTP Pivot - ARGENTAN
+61303,Nécy (61303),c,CMP Pivot - ARGENTAN
+61314,Occagnes (61314),a,CMP/CATTP Pivot - ARGENTAN
+61314,Occagnes (61314),c,CMP Pivot - ARGENTAN
+61316,Ommoy (61316),a,CMP/CATTP Pivot - ARGENTAN
+61316,Ommoy (61316),c,CMP Pivot - ARGENTAN
+61317,Orgères (61317),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61317,Orgères (61317),c,CMP Pivot - L'AIGLE
+61319,Origny-le-Roux (61319),a,CMP/CATTP Proximité - BELLEME
+61319,Origny-le-Roux (61319),c,CMP de Proximité - BELLEME
+61321,Pacé (61321),a,CMP/CATTP Pivot - ALENCON
+61321,Pacé (61321),c,CMP Pivot - ALENCON
+61322,Parfondeval (61322),a,CMP/CATTP Proximité - BELLEME
+61322,Parfondeval (61322),c,CMP de Proximité - BELLEME
+61324,Passais Villages (61324),c,Antenne du CMP de la FERTE MACE - DOMFRONT
+61309,Perche en Nocé (61309),a,CMP/CATTP Proximité - BELLEME
+61309,Perche en Nocé (61309),c,CMP de Proximité - BELLEME
+61326,Perrou (61326),c,Antenne du CMP de la FERTE MACE - DOMFRONT
+61327,Pervenchères (61327),a,CMP/CATTP Proximité - BELLEME
+61327,Pervenchères (61327),c,CMP de Proximité - BELLEME
+61330,Planches (61330),a,CMP/CATTP Pivot - L'AIGLE
+61330,Planches (61330),c,CMP Pivot - L'AIGLE
+61332,Pointel (61332),c,CMP Pivot - FLERS
+61333,Pontchardon (61333),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61333,Pontchardon (61333),c,CMP de Proximité - VIMOUTIERS
+61336,Pouvrai (61336),a,CMP/CATTP Proximité - BELLEME
+61336,Pouvrai (61336),c,CMP de Proximité - BELLEME
+61339,Putanges-le-Lac (61339),a,CMP/CATTP Pivot - ARGENTAN
+61339,Putanges-le-Lac (61339),c,CMP Pivot - ARGENTAN
+61342,Rai (61342),a,CMP/CATTP Pivot - L'AIGLE
+61342,Rai (61342),c,CMP Pivot - L'AIGLE
+61349,Ri (61349),a,CMP/CATTP Pivot - ARGENTAN
+61349,Ri (61349),c,CMP Pivot - ARGENTAN
+61096,Rives d'Andaine (61096),a,CMP/CATTP Proximité - FERTE MACE
+61096,Rives d'Andaine (61096),c,CMP de Proximité - LA FERTE MACE
+61351,Roiville (61351),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61351,Roiville (61351),c,CMP de Proximité - MORTAGNE AU PERCHE
+61357,Rouperroux (61357),a,CMP/CATTP Proximité - FERTE MACE
+61357,Rouperroux (61357),c,CMP Pivot - ALENCON
+61344,Rânes (61344),a,CMP/CATTP Proximité - FERTE MACE
+61344,Rânes (61344),c,CMP Pivot - ARGENTAN
+61345,Rémalard en Perche (61345),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61345,Rémalard en Perche (61345),c,CMP de Proximité - MORTAGNE AU PERCHE
+61347,Résenlieu (61347),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61347,Résenlieu (61347),c,CMP de Proximité - VIMOUTIERS
+61348,Réveillon (61348),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61348,Réveillon (61348),c,CMP de Proximité - MORTAGNE AU PERCHE
+61352,Rônai (61352),a,CMP/CATTP Pivot - ARGENTAN
+61352,Rônai (61352),c,CMP Pivot - ARGENTAN
+61116,Sablons sur Huisne (61116),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61116,Sablons sur Huisne (61116),c,CMP de Proximité - MORTAGNE AU PERCHE
+61358,Sai (61358),a,CMP/CATTP Pivot - ARGENTAN
+61358,Sai (61358),c,CMP Pivot - ARGENTAN
+61360,Saint-Agnan-sur-Sarthe (61360),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61360,Saint-Agnan-sur-Sarthe (61360),c,CMP de Proximité - MORTAGNE AU PERCHE
+61361,Saint-André-de-Briouze (61361),a,CMP/CATTP Proximité - FERTE MACE
+61361,Saint-André-de-Briouze (61361),c,CMP Pivot - FLERS
+61362,Saint-André-de-Messei (61362),c,CMP Pivot - FLERS
+61363,Saint-Aquilin-de-Corbion (61363),a,CMP/CATTP Pivot - L'AIGLE
+61363,Saint-Aquilin-de-Corbion (61363),c,CMP Pivot - L'AIGLE
+61365,Saint-Aubin-d'Appenai (61365),a,CMP/CATTP Pivot - ALENCON
+61365,Saint-Aubin-d'Appenai (61365),c,CMP Pivot - ALENCON
+61366,Saint-Aubin-de-Bonneval (61366),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61366,Saint-Aubin-de-Bonneval (61366),c,CMP de Proximité - VIMOUTIERS
+61367,Saint-Aubin-de-Courteraie (61367),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61367,Saint-Aubin-de-Courteraie (61367),c,CMP de Proximité - MORTAGNE AU PERCHE
+61370,Saint-Brice (61370),c,Antenne du CMP de la FERTE MACE - DOMFRONT
+61371,Saint-Brice-sous-Rânes (61371),a,CMP/CATTP Proximité - FERTE MACE
+61371,Saint-Brice-sous-Rânes (61371),c,CMP Pivot - ARGENTAN
+61369,Saint-Bômer-les-Forges (61369),c,CMP Pivot - FLERS
+61374,Saint-Christophe-de-Chaulieu (61374),c,CMP Pivot - FLERS
+61376,Saint-Clair-de-Halouze (61376),c,CMP Pivot - FLERS
+61379,Saint-Cyr-la-Rosière (61379),a,CMP/CATTP Proximité - BELLEME
+61379,Saint-Cyr-la-Rosière (61379),c,CMP de Proximité - BELLEME
+61372,Saint-Céneri-le-Gérei (61372),a,CMP/CATTP Pivot - ALENCON
+61372,Saint-Céneri-le-Gérei (61372),c,CMP Pivot - ALENCON
+61381,Saint-Denis-sur-Huisne (61381),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61381,Saint-Denis-sur-Huisne (61381),c,CMP de Proximité - MORTAGNE AU PERCHE
+61382,Saint-Denis-sur-Sarthon (61382),a,CMP/CATTP Pivot - ALENCON
+61382,Saint-Denis-sur-Sarthon (61382),c,CMP Pivot - ALENCON
+61384,Saint-Ellier-les-Bois (61384),a,CMP/CATTP Proximité - FERTE MACE
+61384,Saint-Ellier-les-Bois (61384),c,CMP Pivot - ALENCON
+61386,Saint-Evroult-Notre-Dame-du-Bois (61386),a,CMP/CATTP Pivot - L'AIGLE
+61386,Saint-Evroult-Notre-Dame-du-Bois (61386),c,CMP Pivot - L'AIGLE
+61385,Saint-Evroult-de-Montfort (61385),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61385,Saint-Evroult-de-Montfort (61385),c,CMP Pivot - L'AIGLE
+61387,Saint-Fraimbault (61387),c,Antenne du CMP de la FERTE MACE - DOMFRONT
+61388,Saint-Fulgent-des-Ormes (61388),a,CMP/CATTP Proximité - BELLEME
+61388,Saint-Fulgent-des-Ormes (61388),c,CMP de Proximité - BELLEME
+61390,Saint-Georges-d'Annebecq (61390),a,CMP/CATTP Proximité - FERTE MACE
+61390,Saint-Georges-d'Annebecq (61390),c,CMP de Proximité - LA FERTE MACE
+61391,Saint-Georges-des-Groseillers (61391),c,CMP Pivot - FLERS
+61392,Saint-Germain-d'Aunay (61392),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61392,Saint-Germain-d'Aunay (61392),c,CMP de Proximité - VIMOUTIERS
+61393,Saint-Germain-de-Clairefeuille (61393),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61393,Saint-Germain-de-Clairefeuille (61393),c,CMP Pivot - ARGENTAN
+61396,Saint-Germain-de-Martigny (61396),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61396,Saint-Germain-de-Martigny (61396),c,CMP de Proximité - MORTAGNE AU PERCHE
+61394,Saint-Germain-de-la-Coudre (61394),a,CMP/CATTP Proximité - BELLEME
+61394,Saint-Germain-de-la-Coudre (61394),c,CMP de Proximité - BELLEME
+61395,Saint-Germain-des-Grois (61395),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61395,Saint-Germain-des-Grois (61395),c,CMP de Proximité - MORTAGNE AU PERCHE
+61397,Saint-Germain-du-Corbéis (61397),a,CMP/CATTP Pivot - ALENCON
+61397,Saint-Germain-du-Corbéis (61397),c,CMP Pivot - ALENCON
+61398,Saint-Germain-le-Vieux (61398),a,CMP/CATTP Pivot - ALENCON
+61398,Saint-Germain-le-Vieux (61398),c,CMP Pivot - ALENCON
+61399,Saint-Gervais-des-Sablons (61399),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61399,Saint-Gervais-des-Sablons (61399),c,CMP de Proximité - VIMOUTIERS
+61400,Saint-Gervais-du-Perron (61400),a,CMP/CATTP Pivot - ALENCON
+61400,Saint-Gervais-du-Perron (61400),c,CMP Pivot - ALENCON
+61401,Saint-Gilles-des-Marais (61401),c,Antenne du CMP de la FERTE MACE - DOMFRONT
+61402,Saint-Hilaire-de-Briouze (61402),a,CMP/CATTP Proximité - FERTE MACE
+61402,Saint-Hilaire-de-Briouze (61402),c,CMP Pivot - FLERS
+61404,Saint-Hilaire-le-Châtel (61404),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61404,Saint-Hilaire-le-Châtel (61404),c,CMP de Proximité - MORTAGNE AU PERCHE
+61405,Saint-Hilaire-sur-Erre (61405),a,CMP/CATTP Proximité - BELLEME
+61405,Saint-Hilaire-sur-Erre (61405),c,CMP de Proximité - BELLEME
+61406,Saint-Hilaire-sur-Risle (61406),a,CMP/CATTP Pivot - L'AIGLE
+61406,Saint-Hilaire-sur-Risle (61406),c,CMP Pivot - L'AIGLE
+61411,Saint-Jouin-de-Blavou (61411),a,CMP/CATTP Proximité - BELLEME
+61411,Saint-Jouin-de-Blavou (61411),c,CMP de Proximité - MORTAGNE AU PERCHE
+61412,Saint-Julien-sur-Sarthe (61412),a,CMP/CATTP Pivot - ALENCON
+61412,Saint-Julien-sur-Sarthe (61412),c,CMP de Proximité - BELLEME
+61413,Saint-Lambert-sur-Dive (61413),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61413,Saint-Lambert-sur-Dive (61413),c,CMP Pivot - ARGENTAN
+61414,Saint-Langis-lès-Mortagne (61414),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61414,Saint-Langis-lès-Mortagne (61414),c,CMP de Proximité - MORTAGNE AU PERCHE
+61415,Saint-Léger-sur-Sarthe (61415),a,CMP/CATTP Pivot - ALENCON
+61415,Saint-Léger-sur-Sarthe (61415),c,CMP Pivot - ALENCON
+61416,Saint-Léonard-des-Parcs (61416),a,CMP/CATTP Pivot - ARGENTAN
+61416,Saint-Léonard-des-Parcs (61416),c,CMP Pivot - ARGENTAN
+61418,Saint-Mard-de-Réno (61418),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61418,Saint-Mard-de-Réno (61418),c,CMP de Proximité - MORTAGNE AU PERCHE
+61421,Saint-Mars-d'Égrenne (61421),c,Antenne du CMP de la FERTE MACE - DOMFRONT
+61423,Saint-Martin-d'Écublei (61423),a,CMP/CATTP Pivot - L'AIGLE
+61423,Saint-Martin-d'Écublei (61423),c,CMP Pivot - L'AIGLE
+61424,Saint-Martin-des-Landes (61424),a,CMP/CATTP Proximité - FERTE MACE
+61424,Saint-Martin-des-Landes (61424),c,CMP Pivot - ALENCON
+61425,Saint-Martin-des-Pézerits (61425),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61425,Saint-Martin-des-Pézerits (61425),c,CMP Pivot - L'AIGLE
+61426,Saint-Martin-du-Vieux-Bellême (61426),a,CMP/CATTP Proximité - BELLEME
+61426,Saint-Martin-du-Vieux-Bellême (61426),c,CMP de Proximité - BELLEME
+61427,Saint-Martin-l'Aiguillon (61427),a,CMP/CATTP Proximité - FERTE MACE
+61427,Saint-Martin-l'Aiguillon (61427),c,CMP Pivot - ARGENTAN
+61432,Saint-Michel-Tubœuf (61432),a,CMP/CATTP Pivot - L'AIGLE
+61432,Saint-Michel-Tubœuf (61432),c,CMP Pivot - L'AIGLE
+61435,Saint-Nicolas-de-Sommaire (61435),a,CMP/CATTP Pivot - L'AIGLE
+61435,Saint-Nicolas-de-Sommaire (61435),c,CMP Pivot - L'AIGLE
+61433,Saint-Nicolas-des-Bois (61433),a,CMP/CATTP Pivot - ALENCON
+61433,Saint-Nicolas-des-Bois (61433),c,CMP Pivot - ALENCON
+61438,Saint-Ouen-de-Sécherouvre (61438),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61438,Saint-Ouen-de-Sécherouvre (61438),c,CMP de Proximité - MORTAGNE AU PERCHE
+61439,Saint-Ouen-le-Brisoult (61439),a,CMP/CATTP Proximité - FERTE MACE
+61439,Saint-Ouen-le-Brisoult (61439),c,CMP de Proximité - LA FERTE MACE
+61440,Saint-Ouen-sur-Iton (61440),a,CMP/CATTP Pivot - L'AIGLE
+61440,Saint-Ouen-sur-Iton (61440),c,CMP Pivot - L'AIGLE
+61442,Saint-Patrice-du-Désert (61442),a,CMP/CATTP Proximité - FERTE MACE
+61442,Saint-Patrice-du-Désert (61442),c,CMP de Proximité - LA FERTE MACE
+61443,Saint-Paul (61443),c,CMP Pivot - FLERS
+61444,Saint-Philbert-sur-Orne (61444),c,CMP Pivot - FLERS
+61445,Saint-Pierre-d'Entremont (61445),c,CMP Pivot - FLERS
+61446,Saint-Pierre-des-Loges (61446),a,CMP/CATTP Pivot - L'AIGLE
+61446,Saint-Pierre-des-Loges (61446),c,CMP Pivot - L'AIGLE
+61447,Saint-Pierre-du-Regard (61447),c,CMP Pivot - FLERS
+61448,Saint-Pierre-la-Bruyère (61448),a,CMP/CATTP Proximité - BELLEME
+61448,Saint-Pierre-la-Bruyère (61448),c,CMP de Proximité - BELLEME
+61450,Saint-Quentin-de-Blavou (61450),a,CMP/CATTP Proximité - BELLEME
+61450,Saint-Quentin-de-Blavou (61450),c,CMP de Proximité - MORTAGNE AU PERCHE
+61451,Saint-Quentin-les-Chardonnets (61451),c,CMP Pivot - FLERS
+61452,Saint-Roch-sur-Égrenne (61452),c,Antenne du CMP de la FERTE MACE - DOMFRONT
+61453,Saint-Sauveur-de-Carrouges (61453),a,CMP/CATTP Proximité - FERTE MACE
+61453,Saint-Sauveur-de-Carrouges (61453),c,CMP Pivot - ALENCON
+61456,Saint-Sulpice-sur-Risle (61456),a,CMP/CATTP Pivot - L'AIGLE
+61456,Saint-Sulpice-sur-Risle (61456),c,CMP Pivot - L'AIGLE
+61457,Saint-Symphorien-des-Bruyères (61457),a,CMP/CATTP Pivot - L'AIGLE
+61457,Saint-Symphorien-des-Bruyères (61457),c,CMP Pivot - L'AIGLE
+61373,Sainte-Céronne-lès-Mortagne (61373),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61373,Sainte-Céronne-lès-Mortagne (61373),c,CMP de Proximité - MORTAGNE AU PERCHE
+61389,Sainte-Gauburge-Sainte-Colombe (61389),a,CMP/CATTP Pivot - L'AIGLE
+61389,Sainte-Gauburge-Sainte-Colombe (61389),c,CMP Pivot - L'AIGLE
+61407,Sainte-Honorine-la-Chardonne (61407),c,CMP Pivot - FLERS
+61408,Sainte-Honorine-la-Guillaume (61408),c,CMP Pivot - FLERS
+61419,Sainte-Marguerite-de-Carrouges (61419),a,CMP/CATTP Proximité - FERTE MACE
+61419,Sainte-Marguerite-de-Carrouges (61419),c,CMP Pivot - ALENCON
+61420,Sainte-Marie-la-Robert (61420),a,CMP/CATTP Proximité - FERTE MACE
+61420,Sainte-Marie-la-Robert (61420),c,CMP Pivot - ARGENTAN
+61436,Sainte-Opportune (61436),c,CMP Pivot - FLERS
+61454,Sainte-Scolasse-sur-Sarthe (61454),a,CMP/CATTP Pivot - ALENCON
+61454,Sainte-Scolasse-sur-Sarthe (61454),c,CMP Pivot - ALENCON
+61459,Saires-la-Verrerie (61459),c,CMP Pivot - FLERS
+61460,Sap-en-Auge (61460),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61460,Sap-en-Auge (61460),c,CMP de Proximité - VIMOUTIERS
+61462,Sarceaux (61462),a,CMP/CATTP Pivot - ARGENTAN
+61462,Sarceaux (61462),c,CMP Pivot - ARGENTAN
+61467,Semallé (61467),a,CMP/CATTP Pivot - ALENCON
+61467,Semallé (61467),c,CMP Pivot - ALENCON
+61473,Sevrai (61473),a,CMP/CATTP Pivot - ARGENTAN
+61473,Sevrai (61473),c,CMP Pivot - ARGENTAN
+61475,Soligny-la-Trappe (61475),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61475,Soligny-la-Trappe (61475),c,CMP de Proximité - MORTAGNE AU PERCHE
+61476,Suré (61476),a,CMP/CATTP Proximité - BELLEME
+61476,Suré (61476),c,CMP de Proximité - BELLEME
+61464,Sées (61464),a,CMP/CATTP Proximité - SEES
+61464,Sées (61464),c,CMP Pivot - ALENCON
+61472,Sévigny (61472),a,CMP/CATTP Pivot - ARGENTAN
+61472,Sévigny (61472),c,CMP Pivot - ARGENTAN
+61479,Tanques (61479),a,CMP/CATTP Pivot - ARGENTAN
+61479,Tanques (61479),c,CMP Pivot - ARGENTAN
+61480,Tanville (61480),a,CMP/CATTP Pivot - ALENCON
+61480,Tanville (61480),c,CMP Pivot - ALENCON
+61481,Tellières-le-Plessis (61481),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61481,Tellières-le-Plessis (61481),c,CMP de Proximité - MORTAGNE AU PERCHE
+61482,Tessé-Froulay (61482),a,CMP/CATTP Proximité - FERTE MACE
+61482,Tessé-Froulay (61482),c,CMP de Proximité - LA FERTE MACE
+61485,Ticheville (61485),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61485,Ticheville (61485),c,CMP de Proximité - VIMOUTIERS
+61486,Tinchebray-Bocage (61486),c,CMP Pivot - FLERS
+61487,Torchamp (61487),c,Antenne du CMP de la FERTE MACE - DOMFRONT
+61488,Touquettes (61488),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61488,Touquettes (61488),c,CMP Pivot - L'AIGLE
+61490,Tournai-sur-Dive (61490),a,CMP/CATTP Pivot - ARGENTAN
+61490,Tournai-sur-Dive (61490),c,CMP Pivot - ARGENTAN
+61491,Tourouvre au Perche (61491),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61491,Tourouvre au Perche (61491),c,CMP de Proximité - MORTAGNE AU PERCHE
+61494,Trun (61494),a,CMP/CATTP Pivot - ARGENTAN
+61494,Trun (61494),c,CMP Pivot - ARGENTAN
+61492,Trémont (61492),a,CMP/CATTP Pivot - ALENCON
+61492,Trémont (61492),c,CMP Pivot - ALENCON
+61484,Val-au-Perche (61484),a,CMP/CATTP Proximité - BELLEME
+61484,Val-au-Perche (61484),c,CMP de Proximité - BELLEME
+61497,Valframbert (61497),a,CMP/CATTP Pivot - ALENCON
+61497,Valframbert (61497),c,CMP Pivot - ALENCON
+61498,Vaunoise (61498),a,CMP/CATTP Proximité - BELLEME
+61498,Vaunoise (61498),c,CMP de Proximité - BELLEME
+61501,Verrières (61501),a,CMP/CATTP Proximité - BELLEME
+61501,Verrières (61501),c,CMP de Proximité - MORTAGNE AU PERCHE
+61502,Vidai (61502),a,CMP/CATTP Proximité - BELLEME
+61502,Vidai (61502),c,CMP de Proximité - BELLEME
+61503,Vieux-Pont (61503),a,CMP/CATTP Pivot - ARGENTAN
+61503,Vieux-Pont (61503),c,CMP Pivot - ARGENTAN
+61505,Villedieu-lès-Bailleul (61505),a,CMP/CATTP Pivot - ARGENTAN
+61505,Villedieu-lès-Bailleul (61505),c,CMP Pivot - ARGENTAN
+61507,Villiers-sous-Mortagne (61507),a,CMP/CATTP Pivot - MORTAGNE AU PERCHE
+61507,Villiers-sous-Mortagne (61507),c,CMP de Proximité - MORTAGNE AU PERCHE
+61508,Vimoutiers (61508),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61508,Vimoutiers (61508),c,CMP de Proximité - VIMOUTIERS
+61510,Vitrai-sous-Laigle (61510),a,CMP/CATTP Pivot - L'AIGLE
+61510,Vitrai-sous-Laigle (61510),c,CMP Pivot - L'AIGLE
+61149,Échalou (61149),c,CMP Pivot - FLERS
+61150,Échauffour (61150),a,CMP/CATTP Pivot - L'AIGLE
+61150,Échauffour (61150),c,CMP Pivot - L'AIGLE
+61151,Écorcei (61151),a,CMP/CATTP Pivot - L'AIGLE
+61151,Écorcei (61151),c,CMP Pivot - L'AIGLE
+61152,Écorches (61152),a,CMP/CATTP Proximité - VIMOUTIERS/GACE
+61152,Écorches (61152),c,CMP de Proximité - VIMOUTIERS
+61153,Écouché-les-Vallées (61153),a,CMP/CATTP Pivot - ARGENTAN
+61153,Écouché-les-Vallées (61153),c,CMP Pivot - ARGENTAN
+61341,Écouves (61341),a,CMP/CATTP Pivot - ALENCON
+61341,Écouves (61341),c,CMP Pivot - ALENCON
