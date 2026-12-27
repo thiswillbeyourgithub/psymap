@@ -1580,7 +1580,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"11, rue Diligent, 59155 Faches-Thumesnil",50.60501,3.06636,0.84,housenumber,Rue André Diligent,59155,Faches-Thumesnil,,59220
 59,"11, rue des Arbress, 59140 Dunkerque",51.03963,2.37947,0.95,housenumber,Rue des Arbres,59140,Dunkerque,Dunkerque,59183
 59,"119 bis rue du Gal de Gaulle, La Madeleine",50.65258,3.07276,0.72,housenumber,Rue du Général de Gaulle,59110,La Madeleine,,59368
-59,"12, boulevard du Président Kennedy, 59220 Denain",50.33255,3.39021,0.71,housenumber,Boulevard Kennedy,59220,Denain,,59172
 59,"12, faubourg Fauroeulx, 59530 Le Quesnoy",50.24439,3.64415,0.96,housenumber,Faubourg Fauroeulx,59530,Le Quesnoy,,59481
 59,"129, rue de la République, 59540 Caudry",50.12914,3.40521,0.97,housenumber,Rue de la République,59540,Caudry,,59139
 59,"13, Cour Godart, 59160 Lomme",50.63933,3.01833,0.87,street,Cour Godart,59160,Lille,Lomme,59350
@@ -1604,7 +1603,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"24, boulevard Pasteur - BP 249, 59607 Maubeuge cedex",50.27903,3.96176,0.75,housenumber,Boulevard Louis Pasteur,59600,Maubeuge,,59392
 59,"276, rue Hector Despret, 59460 Jeumont",50.29638,4.09797,0.86,street,Rue Hector Despret,59460,Jeumont,,59324
 59,"3 H, route du Pont de Pierre, 59820 Gravelines",50.98302,2.13999,0.79,housenumber,Rue du Pont de Pierre,59820,Gravelines,,59273
-59,"3, rue du Fort Minique, 59300 Valenciennes",50.35861,3.53311,0.96,housenumber,Rue du Fort Minique,59300,Valenciennes,,59606
+59,"3 rue Fort Minique, 59300 Valenciennes",50.35861,3.53311,0.89,housenumber,Rue du Fort Minique,59300,Valenciennes,,59606
+59,"30 Avenue Jean Jaurès, 59220 Denain",50.32920,3.39546,0.97,housenumber,Avenue Jean Jaurès,59220,Denain,,59172
 59,"304, avenue Alfred Motte, 59100 Roubaix",50.67673,3.19814,0.98,housenumber,Avenue Alfred Motte,59100,Roubaix,,59512
 59,"33, rue de Lille, 59100 Roubaix",50.68697,3.17220,0.98,housenumber,Rue de Lille,59100,Roubaix,,59512
 59,"34, rue de Cassel, 59270 Bailleul",50.73863,2.72690,0.97,housenumber,Rue de Cassel,59270,Bailleul,,59043
@@ -1636,8 +1636,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"70 Rue du Chêne Houpline, 59200 Tourcoing",50.72811,3.16962,0.98,housenumber,Rue du Chêne Houpline,59200,Tourcoing,,59599
 59,"72, boulevard Froissart, 59300 Valenciennes",50.36398,3.52282,0.97,housenumber,Boulevard Froissart,59300,Valenciennes,,59606
 59,"72, rue nationale, 59710 Pont-à-Marcq",50.51762,3.11704,0.97,housenumber,Rue Nationale,59710,Pont-à-Marcq,,59466
+59,"74 rue Jean Jaurès, 59220 Denain",50.33244,3.39192,0.79,housenumber,Avenue Jean Jaurès,59220,Denain,,59172
 59,"74, avenue de la Fosse aux Chênes, 59100 Roubaix",50.69849,3.17450,0.97,housenumber,Avenue de la Fosse aux Chênes,59100,Roubaix,,59512
-59,"74, rue Jean Jaurès, 59220 Denain",50.33244,3.39192,0.79,housenumber,Avenue Jean Jaurès,59220,Denain,,59172
 59,"74, rue Nationale, 59710 Pont-à-Marcq",50.51899,3.11572,0.97,housenumber,Rue Nationale,59710,Pont-à-Marcq,,59466
 59,"75, rue Nationale, 59200 Tourcoing",50.72435,3.15497,0.98,housenumber,Rue Nationale,59200,Tourcoing,,59599
 59,"80 route de Bonsecours, Condé-sur-l'Escaut",50.46459,3.59491,0.97,housenumber,Route de Bonsecours,59163,Condé-sur-l'Escaut,,59153
@@ -1645,7 +1645,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"84, rue Auguste Potié, 59320 Haubourdin",50.60872,2.99257,0.97,housenumber,Rue Auguste Potié,59320,Haubourdin,,59286
 59,"86, rue Pellart, 59100 Roubaix",50.69635,3.18374,0.98,housenumber,Rue Pellart,59100,Roubaix,,59512
 59,"87, rue du général De Gaulle, 59660 Merville",50.63845,2.64097,0.97,housenumber,Rue du General de Gaulle,59660,Merville,,59400
-59,"89, rue Rémy Duquesnoy, 59220 Denain",50.33109,3.39175,0.97,housenumber,Rue Rémy Duquesnoy,59220,Denain,,59172
 59,"9, rue Saint-Sébastien, 59140 Dunkerque",51.03384,2.37960,0.97,housenumber,Rue Saint Sébastien,59140,Dunkerque,Dunkerque,59183
 59,"91, rue Wagon, 59500 Douai",50.36883,3.08798,0.73,housenumber,Rue Maurice Wagon,59500,Douai,,59178
 59,"91, rue du Dr V. Leplat, 59150 Wattrelos",50.70011,3.21204,0.65,street,Rue du Docteur Victor Leplat,59150,Wattrelos,,59650

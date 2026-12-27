@@ -222,5 +222,15 @@
     "archive_pending": true,
     "sha256": "adf89a14a2e50fe5f7cb147ddfda27e296f6e9da763ce91c4a84f9e1c6f9cf30",
     "file": "chvalenciennes-cmp-enfants-2026.html"
+  },
+  "chdenain-livret-2026": {
+    "doc": "chdenain-livret-2026: transcribed_cmps.py (Nord, CH de Denain child CMPs, numbers changed since the February 2025 F2RSM annuaire).",
+    "name": "Livret d'accueil 2026 du Centre hospitalier de Denain, mars 2026",
+    "title": "CH de Denain, livret d'accueil 2026",
+    "edition": "mars 2026",
+    "url": "https://www.ch-denain.fr/app/uploads/2026/03/CHDenain_2026_Livret-Accueil-1.pdf",
+    "archive_pending": true,
+    "sha256": "8906d55a14b7bca38a29cba8b2435f4598317c3dafc482ac2d6735c08c4fd122",
+    "file": "chdenain-livret-2026.pdf"
   }
 }
