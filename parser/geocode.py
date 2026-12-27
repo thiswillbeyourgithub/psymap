@@ -275,6 +275,10 @@ def printed_town(address: str) -> tuple[str, str]:
     ('04100', 'MANOSQUE')
     >>> printed_town("7, Rue Nicolas Colbert, 58210")
     ('58210', '')
+    >>> printed_town("Avenue du Président Kennedy, Le Grand Quevilly (76120)")
+    ('76120', 'Le Grand Quevilly')
+    >>> printed_town("Muzillac (56190), 3 rue du Stade")
+    ('56190', 'Muzillac')
     >>> printed_town("146, rue Charles de Gaulle")
     ('', '')
     """
@@ -283,13 +287,17 @@ def printed_town(address: str) -> tuple[str, str]:
     if not found:
         return "", ""
     m = found[-1]
-    after = re.split(r"[,(]|\s[-–]\s", text[m.end() :])[0].strip()
-    if not after:
-        # "MANOSQUE, 04100", not "7, Rue Nicolas Colbert, 58210".
-        before = [p.strip() for p in re.split(r",|\s[-–]\s", text[: m.start()]) if p.strip()]
-        after = before[-1] if before and not re.search(r"\d", before[-1]) else ""
-        after = "" if set(words(after)) & GENERIC else after
-    return m.group(1), after
+    after = re.split(r"[,(]|\s[-–]\s", text[m.end() :])
+    town = after[0].strip(" )")
+    if not town:
+        # "88000, Epinal", "MANOSQUE, 04100" or "Le Grand Quevilly (76120)",
+        # not "7, Rue Nicolas Colbert, 58210".
+        before = [p.strip(" (") for p in re.split(r",|\s[-–]\s", text[: m.start()]) if p.strip(" (")]
+        around = [p.strip() for p in after[1:2]] + before[-1:]
+        if text[: m.start()].rstrip().endswith("("):
+            around.reverse()
+        town = next((p for p in around if p and not re.search(r"\d", p) and not set(words(p)) & STREET_TYPES), "")
+    return m.group(1), town
 
 
 def same_street(address: str, street: str) -> bool:

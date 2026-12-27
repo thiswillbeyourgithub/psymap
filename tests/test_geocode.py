@@ -51,6 +51,13 @@ MOZART = Position(
         ({"a": "4 impasse du chemin de Fer, (par la rue Maurice Thorez), 92000 NANTERRE", "d": "92",
           "postcode": "92000", "city": "Nanterre", "citycode": "92050", "street": "Rue Maurice Thorez",
           "score": 0.53, "type": "street"}, "street of the access"),
+        # The town printed before a bracketed postcode.
+        ({"a": "Avenue du Président Kennedy, Le Grand Quevilly (76120)", "d": "76", "postcode": "76140",
+          "city": "Le Petit-Quevilly", "citycode": "76498", "street": "Rue du President Kennedy",
+          "score": 0.63, "type": "street"}, "other commune, bracketed postcode"),
+        ({"a": "Locminé (56500), zone artisanale de Kerjean", "d": "56", "postcode": "56500",
+          "city": "Évellys", "citycode": "56144", "street": "Zone artisanale de Kerivan",
+          "score": 0.61, "type": "street"}, "other commune, town before its postcode"),
     ],
 )
 def test_accept_refuses(change: dict, why: str) -> None:
@@ -79,6 +86,11 @@ def test_accept_refuses(change: dict, why: str) -> None:
         # Low score, but the street and the commune are printed word for word.
         {"a": "Centre de soins Parc Gentilly, Rue de la Coquille, 84700 Sorgues", "d": "84", "score": 0.41,
          "postcode": "84700", "city": "Sorgues", "street": "Rue de la Coquille", "citycode": "84129"},
+        # The town after the postcode, and before a bracketed one.
+        {"a": "18, rue, de la Préfecture, 88000, Epinal", "d": "88", "postcode": "88000", "city": "Épinal",
+         "street": "Rue de la Préfecture", "citycode": "88160"},
+        {"a": "Questembert (56230), Espace de santé Ségalen, 3 rue du Pont à Tan", "d": "56", "score": 0.54,
+         "postcode": "56230", "city": "Questembert", "street": "Rue du Pont à Tan", "citycode": "56184"},
     ],
 )
 def test_accept_keeps(change: dict) -> None:
