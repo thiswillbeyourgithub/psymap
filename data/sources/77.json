@@ -1,7 +1,7 @@
 {
   "cd77-guide-handicap-psychique-2021": {
     "doc": "cd77-guide-handicap-psychique-2021: commune_checks.py (Seine-et-Marne, data/commune-checks.csv).",
-    "note": "Département de Seine-et-Marne: the table « Liste des communes par sectorisation » (printed p. 119 ff.) names the hospital of the adult and child sector of every commune. The child hospitals are one sector each (77I01 to 77I05, codes from the guide's own CMP directory) and so is CH de Provins (77G08); the other adult hospitals group several sectors.",
+    "note": "Département de Seine-et-Marne: the table « Liste des communes par sectorisation » (printed p. 119 ff.) names the hospital of the adult and child sector of every commune. The child hospitals are one sector each (77I01 to 77I05, codes from the guide's own CMP directory) and so is CH de Provins (77G08); the other adult hospitals group several sectors. Favières, Gretz-Armainvilliers, Liverdy-en-Brie, Presles-en-Brie and Tournan-en-Brie, printed under GHEF Jossigny (77I01, 77G14 to 77G17) here, left out: the newer Psycom guide 77 of 2025 (PDF pages 16 and 46) and the ARS Île-de-France tool put them in 77I04 and 77G09-77G10 (Coulommiers).",
     "name": "Guide du handicap psychique, Département de Seine-et-Marne, août 2021",
     "title": "Département de Seine-et-Marne, guide du handicap psychique",
     "edition": "août 2021",
