@@ -1240,8 +1240,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 44,"34 rue de Nantes, 44260 Savenay",47.36116,-1.94200,0.96,housenumber,Rue de Nantes,44260,Savenay,,44195
 44,"34, rue de Nantes, 44260 Savenay",47.36116,-1.94200,0.96,housenumber,Rue de Nantes,44260,Savenay,,44195
 44,"36, rue Jules Verne, 44700 Orvault",47.25201,-1.61948,0.97,housenumber,Rue Jules Verne,44700,Orvault,,44114
-44,"38 rue Clément Bachelier, 44400 Rezé",47.18466,-1.57238,0.97,housenumber,Rue Clément Bachelier,44400,Rezé,,44143
 44,"38, rue Clement Bachelier, 44400 Rezé",47.18466,-1.57238,0.97,housenumber,Rue Clément Bachelier,44400,Rezé,,44143
+44,"38, rue Clément Bachelier, 44400 Rezé",47.18466,-1.57238,0.97,housenumber,Rue Clément Bachelier,44400,Rezé,,44143
 44,"4 avenue Millet, 44 000 Nantes",47.22062,-1.52965,0.97,housenumber,Avenue Millet,44000,Nantes,,44109
 44,4 rue Marin-Marie 44210 Pornic,47.11387,-2.08049,0.95,housenumber,Rue Marin-Marie,44210,Pornic,,44131
 44,41 avenue de la Brière - 1er étage 44350 Guérande,47.33328,-2.42021,0.77,housenumber,Avenue de la Brière,44350,Guérande,,44069
@@ -1257,7 +1257,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 44,"6 chemin de Criboeuf, 44160 Pontchâteau",47.43746,-2.09450,0.96,housenumber,Chemin de Criboeuf,44160,Pontchâteau,,44129
 44,6 rue Sénéchal 44350 Guérande,47.33181,-2.42451,0.88,housenumber,Rue du Sénéchal,44350,Guérande,,44069
 44,"6, rue Senechal, 44350 Guérande",47.33181,-2.42451,0.88,housenumber,Rue du Sénéchal,44350,Guérande,,44069
-44,"67 rue de Cugand, 44190 Clisson",47.08098,-1.27841,0.80,housenumber,Route de Cugand,44190,Clisson,,44043
+44,"67, route de Cugand, 44190 Clisson",47.08098,-1.27841,0.97,housenumber,Route de Cugand,44190,Clisson,,44043
 44,"7 rue Haute Roche, Nantes",47.22583,-1.56195,0.98,housenumber,Rue Haute Roche,44000,Nantes,,44109
 44,"7, rue Galilee, 44340 Bouguenais",47.17535,-1.61689,0.96,housenumber,Rue Galilée,44340,Bouguenais,,44020
 44,"9 Rue Denieul et Gastineau, 44110 Châteaubriant",47.72091,-1.37847,0.96,housenumber,Rue  Denieul et Gastineau,44110,Châteaubriant,,44036

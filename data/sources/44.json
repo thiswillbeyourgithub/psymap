@@ -348,5 +348,16 @@
     "pinned": "archive",
     "sha256": "93ff582c36df1fe34a1be81091a83a2c876069b46bf67543ea04a8aa9cb4ccee",
     "file": "orvault-ccas-convention-sante-mentale-2025.pdf"
+  },
+  "ch-gdaumezon-ou-consulter-2026": {
+    "doc": "ch-gdaumezon-ou-consulter-2026: transcribed_cmps.py (Loire-Atlantique, web page).",
+    "note": "Page « Où consulter ? » du CH Georges Daumézon, qui a remplacé les pages des pôles : elle liste les lieux de consultation sans âge ni secteur ; ses lignes gardent le secteur que leur donnaient les pages des pôles.",
+    "name": "Page « Où consulter ? », site du CH Georges Daumézon, consultée en décembre 2026",
+    "title": "CH Georges Daumézon, où consulter",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-gdaumezon.fr/ou-consulter/",
+    "archive_pending": true,
+    "sha256": "a3dc20b2c486542277ade61d891cde8a85fad3bff6075080b634a065087c7d98",
+    "file": "ch-gdaumezon-ou-consulter-2026.html"
   }
 }
