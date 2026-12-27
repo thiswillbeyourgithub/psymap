@@ -99,8 +99,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 04,"Centre Socio-Culturel La Cordelière, FORCALQUIER, 04300",43.95931,5.78169,0.48,street,Place des Cordeliers,04300,Forcalquier,,04088
 04,"EHPAD SRR Korian le Verdon, route de Riez, GRÉOUX-LES-BAINS, 04800",,,0.00,,,,,,
 04,"Hôpital local, 8, rue Maurin, BARCELONNETTE, 04400",44.38750,6.64954,0.95,housenumber,Rue Maurin,04400,Barcelonnette,,04019
+04,"Place de l'Hôtel de Ville (dans les locaux de la mairie), VILLENEUVE, 04180",43.88875,5.86482,0.44,street,Place de la Ricaude,04180,Villeneuve,,04242
 04,"Rue de l'Ancienne Maternité, Site Romieu, DIGNE-LES-BAINS, 04000",,,0.00,,,,,,
 04,"Rue de l'Eden, Le Manuesca, 3e étage, MANOSQUE, 04100",43.82654,5.79024,0.95,municipality,,04100,Manosque,,04112
+04,"SEYNE, 04140",44.34362,6.36867,0.94,municipality,,04140,Seyne,,04205
+04,"ST ANDRÉ LES ALPES, 04170",43.95834,6.50604,0.77,municipality,,04170,Saint-André-les-Alpes,,04173
 04,"Site Romieu, rue de l'Ancienne Maternité, DIGNE-LES-BAINS, 04000",,,0.00,,,,,,
 04,"Vallée de la Blanche, SEYNE-LES-ALPES, 04140",45.01146,6.12484,0.59,street,Rue de la Vallée-blanche,38860,Les Deux Alpes,Mont-de-Lans,38253
 04,"Zone commerciale Nord, 3, allée des Érables, SISTERON, 04200",44.23804,5.90880,0.96,housenumber,Allée des Érables,04200,Sisteron,,04209
@@ -724,6 +727,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 2B,Ancien hôpital Toga 20200 Bastia,42.70824,9.45181,0.48,locality,,20200,Bastia,,2B033
 2B,Col de la Fogata - route de Calvi 20220 Ile Rousse,42.62960,8.93087,0.90,street,Route de Calvi,20220,L'Île-Rousse,,2B134
 2B,Hôpital de Toga 20200 Bastia,42.70887,9.44972,0.49,locality,,20200,Bastia,,2B033
+2B,"Immeuble « Les Pléïades » derrière la crèche, Bastia",42.68761,9.43518,0.95,municipality,,20200,Bastia,,2B033
 2B,Place Micheli - Centre ville 20240 Ghisonaccia,42.04350,9.40726,0.53,municipality,,20240,Ghisonaccia,,2B123
 2B,Place de l'Eglise 20240 Ghisonaccia,42.01658,9.40677,0.56,street,Rue de la Poste,20240,Ghisonaccia,,2B123
 2B,avenue Jean Nicoli - Dispensaire 20250 Corte,42.30822,9.15581,0.47,street,Résidence Peru,20250,Corte,,2B096
@@ -731,7 +735,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 2B,route du Cimetière 20220 Ile-Rousse,42.62931,8.93495,0.67,street,Chemin du Cimetière,20220,L'Île-Rousse,,2B134
 2B,"résidence Fior d'Isula, 20220 L'Île-Rousse",42.63057,8.93444,0.65,street,Rue Fior di l'Isula,20220,L'Île-Rousse,,2B134
 2B,"résidence les Pleiades, 20600 Bastia",42.67323,9.43946,0.69,street,Les Pléiades,20600,Bastia,,2B033
-30,"1, avenue Emile Jamais, 30250 Sommières",43.78085,4.09179,0.95,housenumber,Avenue Emile Jamais,30250,Sommières,,30321
+30,"1, avenue Émile Jamais 30250 Sommières",43.78085,4.09179,0.95,housenumber,Avenue Emile Jamais,30250,Sommières,,30321
 30,"1, rue des Micocouliers, 30200 Bagnols-sur-Cèze",44.15723,4.61633,0.95,housenumber,Rue des Micocouliers,30200,Bagnols-sur-Cèze,,30028
 30,"10 rue Pasteur, 30300 Beaucaire",43.80519,4.63892,0.96,housenumber,Rue Pasteur,30300,Beaucaire,,30032
 30,"10, rue Pasteur, 30300 Beaucaire",43.80519,4.63892,0.96,housenumber,Rue Pasteur,30300,Beaucaire,,30032
@@ -1792,6 +1796,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 65,"5 Passage du Parc, 65400 Argelès Gazost",43.00566,-0.09914,0.95,housenumber,Passage du Parc,65400,Argelès-Gazost,,65025
 65,"6, rue du 4 septembre, Lannemezan",43.12780,0.39066,0.90,street,Rue du 4 Septembre,65300,Lannemezan,,65258
 65,"644, route de Toulouse, 65300 Lannemezan",43.11902,0.41212,0.96,housenumber,Route de Toulouse,65300,Lannemezan,,65258
+65,"Maison de la Vallée, 65 120 LUZ SAINT SAUVEUR",42.85742,-0.00536,0.82,municipality,,65120,Luz-Saint-Sauveur,,65295
 65,"Rue Pierre Trouillé, 65500 Vic-en-Bigorre",43.38747,0.05277,0.95,street,Rue Pierre Trouille,65500,Vic-en-Bigorre,,65460
 66,10 -12 rue Ibn Sinaï dit Avicenne – 66330 Cabestany,42.69076,2.93769,0.90,housenumber,Rue Ibn Sinai Dit Avicenne,66330,Cabestany,,66028
 66,14 rue de Rouges-Gorges - 66000 Perpignan,42.71487,2.88589,0.91,housenumber,Rue des Rouges-Gorges,66000,Perpignan,,66136
@@ -2930,15 +2935,19 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 82,"100, rue Leon Cladel, 82000 Montauban",44.02218,1.35279,0.98,housenumber,rue léon cladel,82000,Montauban,,82121
 82,"11, rue Jouhaux 82000 MONTAUBAN",44.01466,1.37409,0.83,housenumber,rue léon jouhaux,82000,Montauban,,82121
 82,"13 Rue du Général Gras, 82200 Moissac",44.10459,1.08870,0.96,housenumber,Rue du Général Gras,82200,Moissac,,82112
+82,"14 avenue GAMBETTA, 82000 MONTAUBAN",44.01612,1.35823,0.97,housenumber,Avenue Gambetta,82000,Montauban,,82121
 82,"14 avenue leon gambetta, 82000 Montauban",44.01612,1.35823,0.85,housenumber,Avenue Gambetta,82000,Montauban,,82121
+82,"2 rue Alphonse DAUDET, 82170 GRISOLLES",43.82320,1.29704,0.96,housenumber,Rue Alphonse Daudet,82170,Grisolles,,82075
+82,2050 Chemin des Gardelles 82 000 Montauban,44.03434,1.31469,0.90,housenumber,chemin des gardelles,82000,Montauban,,82121
 82,23 rue du Dr Alibert 82000 MONTAUBAN,44.02171,1.35053,0.81,housenumber,rue du docteur alibert,82000,Montauban,,82121
 82,3 boulevard Alsace Lorraine 82200 Moissac,44.10267,1.08328,0.96,housenumber,Boulevard Alsace-Lorraine,82200,Moissac,,82112
 82,"3, boulevard Alsace Lorraine, 82200 Moissac",44.10267,1.08328,0.96,housenumber,Boulevard Alsace-Lorraine,82200,Moissac,,82112
 82,"370 Avenue du 8 mai 1945, 82800 Nègrepelisse",44.07491,1.51621,0.96,housenumber,Avenue du 8 mai 1945,82800,Nègrepelisse,,82134
 82,"40 rue de la Font, 82 500 Beaumont de Lomagne",43.88182,0.98844,0.90,housenumber,Rue de la Font,82500,Beaumont-de-Lomagne,,82013
-82,"75, rue des Marchats, 82800 Nègrepelisse",44.07450,1.51934,0.96,housenumber,Rue des Marchats,82800,Nègrepelisse,,82134
+82,"75 rue des MARCHATS, 82800 NEGREPELISSE",44.07450,1.51934,0.96,housenumber,Rue des Marchats,82800,Nègrepelisse,,82134
 82,8 Boulevard de Torsiac 82400 VALENCE D'AGEN,44.10818,0.89360,0.80,housenumber,Boulevard de Torsiac,82400,Valence,,82186
-82,"8 bis, boulevard de Torsiac, 82400 Valence",44.10804,0.89371,0.89,housenumber,Boulevard de Torsiac,82400,Valence,,82186
+82,8 boulevard de TORSIAC 82400 Valence d’Agen,44.10818,0.89360,0.80,housenumber,Boulevard de Torsiac,82400,Valence,,82186
+82,"83, rue de la Mouline, Castelsarrasin",44.03513,1.11260,0.96,housenumber,Rue de la Mouline,82100,Castelsarrasin,,82033
 82,"84, rue de la Mouline, 82100 Castelsarrasin",44.03304,1.11042,0.89,street,Rue de la Mouline,82100,Castelsarrasin,,82033
 82,99 avenue de Courbieu 82100 CASTELSARRASIN,44.04760,1.09701,0.97,housenumber,Avenue de Courbieu,82100,Castelsarrasin,,82033
 82,"99, avenue de Courbieu, 82100 Castelsarrasin",44.04760,1.09701,0.97,housenumber,Avenue de Courbieu,82100,Castelsarrasin,,82033

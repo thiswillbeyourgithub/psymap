@@ -256,6 +256,7 @@ being reviewed. Each one is parsed by its own module:
 - "ch-dax-cmpea-tyrosse": transcribed_cmps.py (Landes, web page).
 - "unafam-gard-guide": transcribed_cmps.py (Gard, PDF guide).
 - "chu-nimes-psychiatrie-enfant": transcribed_cmps.py (Gard, web page).
+- "chu-nimes-cmp-sommieres": transcribed_cmps.py (Gard, web page).
 - "cigalieres-cmpea-le-bosquet": transcribed_cmps.py (Gard, web page).
 - "ars-pdl-annuaire-acteurs-49": transcribed_cmps.py (Maine-et-Loire, PDF guide).
 - "ch-moulins-yzeure-cmp-adulte-moulins": transcribed_cmps.py (Allier, web page).
@@ -276,6 +277,8 @@ being reviewed. Each one is parsed by its own module:
 - "sante-fr-cmp-enfants-pamiers-09i01", "sante-fr-cmp-enfants-lavelanet-09i01", "icm-cmp-adultes-cahors", "icm-cmp-adultes-gourdon", "icm-cmp-adultes-prayssac", "ch-bastia-cmp-fango", "sante-fr-cmp-commentry-03i03": transcribed_cmps.py (Ariège, Lot, Haute-Corse, Allier, web pages).
 - "ght09-cmp-enfants-saint-girons": transcribed_cmps.py (Occitanie, web page).
 - "ch-montauban-pedopsychiatrie-cmp": transcribed_cmps.py (Occitanie, web page).
+- "ch-bastia-cmp-adultes": transcribed_cmps.py (Haute-Corse, web page).
+- "ch-montauban-psychiatrie-adulte-cmp": transcribed_cmps.py (Tarn-et-Garonne, web page).
 - "correze-fr-cmp-tulle": transcribed_cmps.py (Corrèze, Indre, web page).
 - "ch-brive-cmp-adultes": transcribed_cmps.py (Corrèze, Indre, web page).
 - "mdph36-cmp-departemental-pivot-chateauroux": transcribed_cmps.py (Corrèze, Indre, web page).
@@ -6963,6 +6966,17 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "chu-nimes-psychiatrie-enfant-2026.html",
         "keep_finess": True,
     },
+    # Gard, adult CMP of Sommières, a commune only 30G07 covers.
+    "chu-nimes-cmp-sommieres": {
+        "name": "Page « Centre Médico-Psychologique pour Adultes – Sommières », CHU de Nîmes, page mise à jour en juillet 2025",
+        "title": "CHU de Nîmes, CMP adultes de Sommières",
+        "edition": "page mise à jour en juillet 2025",
+        "url": "https://www.chu-nimes.fr/poles/pole-psychiatrie/centre-medico-psychologique-pour-adultes-sommieres",
+        "archive_pending": True,
+        "sha256": "858e4fdaf11d53e0f8670e0826d259262dee0f9011d8f7b52d22dfcc5c691f0c",
+        "file": "chu-nimes-cmp-sommieres-2025.html",
+        "keep_finess": True,
+    },
     "cigalieres-cmpea-le-bosquet": {
         "name": "Association Cigalières",
         "title": "C.M.P.E.A. Le Bosquet",
@@ -7286,6 +7300,17 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "ch-bastia-cmp-fango-2021.html",
         "keep_finess": True,
     },
+    # Haute-Corse, adult CMP of Montesoro (Bastia); its head is the 2nd secteur's chief in the CH organigramme, so 2BG02.
+    "ch-bastia-cmp-adultes": {
+        "name": "Page « Centres Médico-Psychologiques (CMP) Adultes », CH de Bastia, consultée en décembre 2026",
+        "title": "CH de Bastia, centres médico-psychologiques adultes",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-bastia.fr/pole/geriatrie/centres-medico-psychologiques-pour-adultes/",
+        "archive_pending": True,
+        "sha256": "d55f70b8fe273782df4fec35caf9f2d34aee1fd9918b446c4e9a276e48fa562e",
+        "file": "ch-bastia-cmp-adultes-2026.html",
+        "keep_finess": True,
+    },
     "sante-fr-cmp-commentry-03i03": {
         "name": "Fiche « CMP Commentry », Santé.fr, décembre 2026",
         "title": "Santé.fr, CMP enfants et adolescents de Commentry (03I03)",
@@ -7317,6 +7342,17 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "ff7e54a269caff09ef53f7c09084d4e9824645528225c5650e5f8ad1b78085b0",
         "file": "ch-montauban-pedopsychiatrie-cmp-2026.html",
+        "keep_finess": True,
+    },
+    # Tarn-et-Garonne, adult CMP of the CH de Montauban; each heading names its secteur (1, 2, 3 = 82G01, 82G02, 82G03).
+    "ch-montauban-psychiatrie-adulte-cmp": {
+        "name": "Page « Les centres médicaux psychologiques (CMP) et centres d’accueil thérapeutique à temps partiel (CATTP) » (psychiatrie adulte), CH de Montauban, consultée en décembre 2026",
+        "title": "CH de Montauban, centres médico-psychologiques de psychiatrie adulte",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-montauban.fr/pole/pole-psychiatrie-adulte/psychiatrie-adulte/page/les-centre-medicaux-psychologiques/",
+        "archive_pending": True,
+        "sha256": "34ee3a6fd20abbbcb9d6ecd7089bf3dbeede6a351bff0a719be5ac4e72e82d8f",
+        "file": "ch-montauban-psychiatrie-adulte-cmp-2026.html",
         "keep_finess": True,
     },
     # Corrèze, Indre. Pages du département de la Corrèze (CMP Tulle), du CH de Brive, de la MDPH de
@@ -8073,7 +8109,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Triptyque du CMP pour enfants et adolescents de Devant-lès-Ponts",
         "edition": "août 2026",
         "url": "https://www.epsm-metz-jury.fr/wp-content/uploads/Triptyque-CMP-Devant-les-Ponts.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227002354id_/https://www.epsm-metz-jury.fr/wp-content/uploads/Triptyque-CMP-Devant-les-Ponts.pdf",
+        "pinned": "archive",
         "sha256": "c2e76b65eb31e0d3e7c539bf89a00c362a449ba87f869659fe4176e1e9f7a3aa",
         "file": "epsm-metz-jury-cmp-devant-les-ponts-2026.pdf",
         "keep_finess": True,
@@ -10537,7 +10574,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "EPSM de la Guadeloupe, livret d'accueil",
         "edition": "juin 2025",
         "url": "https://epsm-guadeloupe.fr/wp-content/uploads/2025/07/Livret-daccueil-EPSMG.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227002427id_/https://epsm-guadeloupe.fr/wp-content/uploads/2025/07/Livret-daccueil-EPSMG.pdf",
+        "pinned": "archive",
         "sha256": "7e815e7043ecb0ddc5e74318e05ef6452567a6e1a5157831de0c5660312dbbb6",
         "file": "epsm-guadeloupe-livret-2025.pdf",
     },
@@ -10546,7 +10584,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Guide EBEP Onisep Guadeloupe",
         "edition": "décembre 2018",
         "url": "https://www.ac-guadeloupe.fr/sites/default/files/documents/www_guideebepmodif.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227002512id_/https://www.ac-guadeloupe.fr/sites/default/files/documents/www_guideebepmodif.pdf",
+        "pinned": "archive",
         "sha256": "bd51f70c21ef945588ffca1a48fc5a52756db95c04a177d2fae7d5b86f3d5e5d",
         "file": "onisep-guadeloupe-ebep-2018.pdf",
     },
@@ -13302,7 +13341,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "EPSM de La Réunion, rapport d'activité 2025",
         "edition": "octobre 2026",
         "url": "https://epsmr.org/media/uploads/2026/10/26/livraison_epsmr_ra_2025_a4_260826-modif-magasin-dil.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227002539id_/https://epsmr.org/media/uploads/2026/10/26/livraison_epsmr_ra_2025_a4_260826-modif-magasin-dil.pdf",
+        "pinned": "archive",
         "sha256": "b90a5c2d2bf7e591f90be7c9834e50133d6de66773c6d6432b34fdefbae53e64",
         "file": "epsmr-ra2025-2026.pdf",
     },
@@ -13837,7 +13877,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CH Charles Perrens, guide santé mentale des élus de Gironde 2023",
         "edition": "novembre 2023",
         "url": "https://www.ch-perrens.fr/sites/ch-perrens.fr/files/2024-04/guide-sante-mentale-elus-gironde-nov-2023_compressed%20%281%29.pdf",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227002604id_/https://www.ch-perrens.fr/sites/ch-perrens.fr/files/2024-04/guide-sante-mentale-elus-gironde-nov-2023_compressed%20%281%29.pdf",
+        "pinned": "archive",
         "sha256": "1a49b108881084288cb19628b86fdf278c865e2614294b40e9406ac42bedb79d",
         "file": "ch-perrens-guide-elus-gironde-2023.pdf",
     },
@@ -14394,7 +14435,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "RéPsy, fiche CMP CATTP Voiron « Les Jardins du Consul » (CHAI)",
         "edition": "fiche mise à jour en juillet 2025",
         "url": "https://www.repsy.fr/annuaire/cmp-cattp-voiron-les-jardins-du-consul-chai/",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227002635id_/https://www.repsy.fr/annuaire/cmp-cattp-voiron-les-jardins-du-consul-chai/",
+        "pinned": "archive",
         "sha256": "51f564fd8222ff0bf259bb456f97d4fbd9ce5eef8966265d97da3a4ef61842eb",
         "file": "repsy-fiche-cmp-voiron-2025.html",
     },
@@ -14403,7 +14445,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "RéPsy, fiche CMP Dolto (CHAI)",
         "edition": "fiche mise à jour en juillet 2025",
         "url": "https://www.repsy.fr/annuaire/cmp-dolto-chai/",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227002719id_/https://www.repsy.fr/annuaire/cmp-dolto-chai/",
+        "pinned": "archive",
         "sha256": "90216b0af0dfcccbf0ec04a41db78fa1846584669f072b875a90a5be7750c1e9",
         "file": "repsy-fiche-cmp-dolto-2025.html",
     },
@@ -14412,7 +14455,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "RéPsy, fiche CMP Les Oréades (CHAI)",
         "edition": "fiche mise à jour en juillet 2025",
         "url": "https://www.repsy.fr/annuaire/cmp-les-oreades-chai/",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227002839id_/https://www.repsy.fr/annuaire/cmp-les-oreades-chai/",
+        "pinned": "archive",
         "sha256": "ad986b14d057a2cd52fcb9d3b823945f3c4b543497245c6a822d8d16a91056cb",
         "file": "repsy-fiche-cmp-les-oreades-2025.html",
     },
@@ -14421,7 +14465,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "RéPsy, fiche CMP Villard de Lans (CHAI)",
         "edition": "fiche mise à jour en juillet 2025",
         "url": "https://www.repsy.fr/annuaire/cmp-villard-de-lans-chai/",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227003012id_/https://www.repsy.fr/annuaire/cmp-villard-de-lans-chai/",
+        "pinned": "archive",
         "sha256": "a78cc6bfd0ddae6415cb09e087c213a81c371fda4fcf2842a2421fbf04d06ac0",
         "file": "repsy-fiche-cmp-villard-de-lans-2025.html",
     },
@@ -15494,7 +15539,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "PTSM 21, CMP CATTP Upsilon, CH La Chartreuse (21I02), communes",
         "edition": "fiche mise à jour en décembre 2022",
         "url": "https://www.ptsm21.fr/wp-json/wp/v2/commune?post=5689&per_page=100&page=1",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227003050id_/https://www.ptsm21.fr/wp-json/wp/v2/commune?post=5689&per_page=100&page=1",
+        "pinned": "archive",
         "sha256": "b749d8dbd110a689cd71d2aa75cd0ba76922b0624a709f022ef58f18712e22d7",
         "file": "ptsm21-upsilon-p1.json",
     },
@@ -15503,7 +15549,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "PTSM 21, CMP CATTP Upsilon, CH La Chartreuse (21I02), communes",
         "edition": "fiche mise à jour en décembre 2022",
         "url": "https://www.ptsm21.fr/wp-json/wp/v2/commune?post=5689&per_page=100&page=2",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227003119id_/https://www.ptsm21.fr/wp-json/wp/v2/commune?post=5689&per_page=100&page=2",
+        "pinned": "archive",
         "sha256": "d6f42abd28ad4302df990d9a4975a57f01624b401bcaccbf28bec17636c3cfc7",
         "file": "ptsm21-upsilon-p2.json",
     },
@@ -15512,7 +15559,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "PTSM 21, CMP CATTP Upsilon, CH La Chartreuse (21I02), communes",
         "edition": "fiche mise à jour en décembre 2022",
         "url": "https://www.ptsm21.fr/wp-json/wp/v2/commune?post=5689&per_page=100&page=3",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227003148id_/https://www.ptsm21.fr/wp-json/wp/v2/commune?post=5689&per_page=100&page=3",
+        "pinned": "archive",
         "sha256": "8f99aea96af30059f6fb0dbf414c4ba9d14542d55e506efd2e67dc1078922649",
         "file": "ptsm21-upsilon-p3.json",
     },
@@ -15521,7 +15569,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "PTSM 21, CMP CATTP Upsilon, CH La Chartreuse (21I02), communes",
         "edition": "fiche mise à jour en décembre 2022",
         "url": "https://www.ptsm21.fr/wp-json/wp/v2/commune?post=5689&per_page=100&page=4",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227003215id_/https://www.ptsm21.fr/wp-json/wp/v2/commune?post=5689&per_page=100&page=4",
+        "pinned": "archive",
         "sha256": "f9bb9db28785f4bf7505d5cd13127dbc72099ab6ff39a411572081c4204f5c91",
         "file": "ptsm21-upsilon-p4.json",
     },
