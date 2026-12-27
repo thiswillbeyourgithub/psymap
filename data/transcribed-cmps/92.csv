@@ -81,8 +81,11 @@ eps-roger-prevot-cmp-92g04-levallois-perret,0,92G04,CMP adultes de Levallois-Per
 eps-roger-prevot-cmp-92g05-la-garenne-colombes,0,92G05,CMP adultes de La Garenne-Colombes,"3 bis rue de l'Aigle, 92250 La Garenne-Colombes",01 46 49 16 40,
 sante-fr-cmp-adultes-guy-de-maupassant-92g06,0,92G06,CMP adultes Guy de Maupassant,"17 Rue Moslard, 92700 Colombes",01 47 81 60 61,
 sante-fr-cmp-adultes-avenue-jeanne-asnieres-92g07,0,92G07,CMP adultes avenue Jeanne,"1 Avenue Jeanne, 92600 Asnières-sur-Seine",01 47 90 60 99,
-sante-fr-cmp-mgen-neuilly-92g08,0,92G08,CMP MGEN de Neuilly-sur-Seine,"40 Rue du Pont, 92200 Neuilly-sur-Seine",01 83 75 75 50,
+sante-fr-cattp-courbevoie-92g07,0,92G07,Cattp adultes courbevoie,"11 Rue Du Commandant Lamy, 92400 Courbevoie",01 41 16 97 27,"Courbevoie n'est que dans 92G07 ; le guide de 2018 donnait le 01 41 46 97 27."
+mgen-centre-ambulatoire-neuilly,0,92G08,Centre ambulatoire de Neuilly-sur-Seine,"40 rue du Pont, 92200 NEUILLY-SUR-SEINE",01 83 75 75 50,Centre médico-psychologique et hôpital de jour (page de l'ESM MGEN).
+mgen-esm-rueil-neuilly,0,92G08,ESM de Rueil-Malmaison Neuilly-sur-Seine,"2, Rue du Lac 92500 Rueil-Malmaison",01 41 39 29 00,Site d'hospitalisation complète des secteurs 92G08 et 92G11.
 sante-fr-cmp-vieux-pont-nanterre-92g10,0,92G10,CMP Vieux Pont,"1 Rue du Vieux-Pont, 92000 Nanterre",01 47 21 40 00,
-sante-fr-cmp-cattp-mgen-rueil-malmaison-92g11,0,92G11,CMP CATTP MGEN de Rueil-Malmaison,"18 Boulevard de l’Hôpital Stell, 92500 Rueil-Malmaison",01 85 01 64 00,
+mgen-centre-ambulatoire-rueil,0,92G11,Centre ambulatoire de Rueil-Malmaison,"18 bd de l’Hôpital Stell, 92500 Rueil-Malmaison",01 85 01 64 00,Centre médico-psychologique et hôpital de jour (page de l'ESM MGEN).
+mgen-esm-rueil-neuilly,0,92G11,ESM de Rueil-Malmaison Neuilly-sur-Seine,"2, Rue du Lac 92500 Rueil-Malmaison",01 41 39 29 00,Site d'hospitalisation complète des secteurs 92G08 et 92G11.
 aphp-corentin-celton-psychiatrie,0,92G12,"Unité de soins externes (USE), psychiatrie de l’Hôpital Corentin-Celton","4 Parvis Corentin Celton, 92130 Issy-les-Moulineaux",01 58 00 40 00,Suivi ambulatoire et visites à domicile des habitants d’Issy-les-Moulineaux et de Vanves ; standard de l’hôpital.
 eps-roger-prevot-cmp-92g01-gennevilliers,0,92G01,CMP adultes de Gennevilliers,7 rue Clara Zetkin 92230 Gennevilliers,01 41 47 94 65,"Adresse de la page de l'EPS Roger Prévot consultée en décembre 2026. La fiche Santé.fr et le guide Psycom 2018 donnent encore 29 rue Jean-Jaurès, avec le même téléphone."

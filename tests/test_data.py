@@ -542,16 +542,27 @@ def test_establishment_pages_date_the_2021_paris_guide(data: dict) -> None:
 def test_sante_fr_fiches_date_the_2018_guide_sectors(data: dict) -> None:
     """The Santé.fr fiches ("first", December 2026) lead the 92 and 94 sectors
     that only had the 2018 Psycom guide: Colombes keeps one CMP with the
-    fiche's new phone, Rueil lists the MGEN CMP at the Hôpital Stell, and the
-    sector still cites its guide."""
+    fiche's new phone, and the sector still cites its guide. The Courbevoie
+    CATTP fiche supersedes the guide's CATTP with the wrong phone."""
     for code, addr, phone in (("92G06", "17 Rue Moslard", "01 47 81 60 61"), ("92G07", "1 Avenue Jeanne", "01 47 90 60 99"),
-                              ("92G08", "40 Rue du Pont", "01 83 75 75 50"), ("92G10", "1 Rue du Vieux-Pont", "01 47 21 40 00"),
-                              ("92G11", "18 Boulevard de l’Hôpital Stell", "01 85 01 64 00"),
-                              ("94G09", "18 Place Pierre Semard", "01 43 89 26 93")):
+                              ("92G10", "1 Rue du Vieux-Pont", "01 47 21 40 00"), ("94G09", "18 Place Pierre Semard", "01 43 89 26 93")):
         sec = data["sectors"][code]
         first = sec["st"][0]
         assert first["g"].startswith("sante-fr-") and first["a"].startswith(addr) and phone in first["p"], code
         assert first["g"] in data["guides"] and sec["d"] == code[:2], code
+    cattp = [s["p"] for s in data["sectors"]["92G07"]["st"] if "Commandant Lamy" in s["a"]]
+    assert cattp == [["01 41 16 97 27"]]
+
+
+def test_mgen_pages_replace_the_guide(data: dict) -> None:
+    """The MGEN centre pages ("replace") are the sources of 92G08 and 92G11:
+    each lists its ambulatory centre, then the ESM hospitalisation site they
+    share, and the 2018 guide units (2 rue du Lac CMP, Neuilly CATTP) are gone."""
+    for code, addr, phone in (("92G08", "40 rue du Pont", "01 83 75 75 50"), ("92G11", "18 bd de l’Hôpital Stell", "01 85 01 64 00")):
+        sec = data["sectors"][code]
+        assert sec["g"].startswith("mgen-centre-ambulatoire-"), code
+        assert [(s["a"].split(",")[0], s["p"], s.get("g")) for s in sec["st"]] == [
+            (addr, [phone], None), ("2", ["01 41 39 29 00"], "mgen-esm-rueil-neuilly")], code
 
 
 def test_sante_fr_fiche_confirms_the_paimpol_leaflet(france: dict) -> None:

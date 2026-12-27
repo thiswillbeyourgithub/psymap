@@ -304,7 +304,7 @@
     "first": true
   },
   "sante-fr-cmp-adultes-guy-de-maupassant-92g06": {
-    "note": "Santé.fr (ROR) fiches of the CMPs of 92G06-G08, 92G10, 92G11 and 94G09, sectors listed only by the 2018 Psycom guides: no sector code in the fiche, its sector is the guide's CMP at the same address or, for Rueil (MGEN, now boulevard de l'Hôpital Stell), the town's. First in their sector. Wayback capture pending.",
+    "note": "Santé.fr (ROR) fiches of the CMPs of 92G06, 92G07, 92G10 and 94G09, sectors listed only by the 2018 Psycom guides: no sector code in the fiche, its sector is the guide's CMP at the same address. First in their sector. Wayback capture pending.",
     "name": "Fiche « CMP adultes Guy de Maupassant » (92G06, Colombes), Santé.fr, décembre 2026",
     "title": "Santé.fr, CMP adultes Guy de Maupassant (92G06)",
     "edition": "décembre 2026",
@@ -326,15 +326,16 @@
     "file": "sante-fr-cmp-adultes-avenue-jeanne-asnieres-92g07-2026.html",
     "first": true
   },
-  "sante-fr-cmp-mgen-neuilly-92g08": {
-    "name": "Fiche « CMP MGEN de Neuilly-sur-Seine » (92G08, Neuilly-sur-Seine), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP MGEN de Neuilly-sur-Seine (92G08)",
+  "sante-fr-cattp-courbevoie-92g07": {
+    "doc": "transcribed_cmps.py (Hauts-de-Seine, Santé.fr fiche, first).",
+    "name": "Fiche « Cattp adultes courbevoie » (92G07, Courbevoie), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP adultes de Courbevoie (92G07)",
     "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/neuilly-sur-seine/cmp-cattp-mgen-de-neuilly-sur-seine/centre-medico-psychologique-cmp",
-    "archive": "https://web.archive.org/web/20261224043213id_/https://www.sante.fr/centre-medico-psychologique-cmp/neuilly-sur-seine/cmp-cattp-mgen-de-neuilly-sur-seine/centre-medico-psychologique-cmp",
-    "pinned": "archive",
-    "sha256": "7837e1e4356587a26d1d0ced91a48c5a3f6af02ed3196d3315d12891b219f380",
-    "file": "sante-fr-cmp-mgen-neuilly-92g08-2026.html",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/courbevoie/cattp-adultes-courbevoie",
+    "archive_pending": true,
+    "sha256": "f8ad66a561e5c651140badca4cab4c4f6a28899fab3823ed2755c3c906d1ecbf",
+    "file": "sante-fr-cattp-courbevoie-92g07-2026.html",
+    "note": "Santé.fr fiche without sector code: Courbevoie is only in 92G07. Its phone 01 41 16 97 27 supersedes the 2018 guide's 01 41 46 97 27 for the same CATTP. Wayback capture pending.",
     "first": true
   },
   "sante-fr-cmp-vieux-pont-nanterre-92g10": {
@@ -348,16 +349,36 @@
     "file": "sante-fr-cmp-vieux-pont-nanterre-92g10-2026.html",
     "first": true
   },
-  "sante-fr-cmp-cattp-mgen-rueil-malmaison-92g11": {
-    "name": "Fiche « CMP CATTP MGEN de Rueil-Malmaison » (92G11, Rueil-Malmaison), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP CATTP MGEN de Rueil-Malmaison (92G11)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/rueil-malmaison/cmp-cattp-mgen-rueil-malmaison",
-    "archive": "https://web.archive.org/web/20261224043348id_/https://www.sante.fr/centre-medico-psychologique-cmp/rueil-malmaison/cmp-cattp-mgen-rueil-malmaison",
-    "pinned": "archive",
-    "sha256": "aee49f1d823469f865145823f081a6589f90c54349c097ae162047def05353a1",
-    "file": "sante-fr-cmp-cattp-mgen-rueil-malmaison-92g11-2026.html",
-    "first": true
+  "mgen-centre-ambulatoire-rueil": {
+    "doc": "mgen-*: transcribed_cmps.py (Hauts-de-Seine, web pages, replace).",
+    "name": "Page « Centre ambulatoire de Rueil-Malmaison » (92G11), MGEN, consultée en décembre 2026",
+    "title": "MGEN, centre ambulatoire de Rueil-Malmaison (92G11)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://proximite.mgen.fr/226-centre-ambulatoire-de-rueil-malmaison",
+    "archive_pending": true,
+    "sha256": "edd98cb8a796d5571831be8d42f970db5cc140bfce8f6e93d8bb494a19b82925",
+    "file": "mgen-centre-ambulatoire-rueil-2026.html",
+    "note": "MGEN pages of the ESM de Rueil-Malmaison et Neuilly-sur-Seine (undated, consulted in December 2026). Each centre ambulatoire page writes its sector (92G11 Rueil, 92G08 Neuilly) and lists the whole sector with the ESM page, which names the CMP and day hospital of each centre and the full-time hospitalisation site of both sectors at 2 rue du Lac: they replace the 2018 Psycom guide (replace), whose CMP, CATTP and HDJ at 2 rue du Lac are gone, and the Santé.fr fiches of the same two centres.",
+    "replace": true
+  },
+  "mgen-centre-ambulatoire-neuilly": {
+    "name": "Page « Centre ambulatoire de Neuilly-sur-Seine » (92G08), MGEN, consultée en décembre 2026",
+    "title": "MGEN, centre ambulatoire de Neuilly-sur-Seine (92G08)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://proximite.mgen.fr/227-centre-ambulatoire-de-neuilly-sur-seine",
+    "archive_pending": true,
+    "sha256": "43f7161be3beaaa938714c1fb7ea464ede2a3afd0b85a77c2c3333d695cb067d",
+    "file": "mgen-centre-ambulatoire-neuilly-2026.html",
+    "replace": true
+  },
+  "mgen-esm-rueil-neuilly": {
+    "name": "Page « ESM de Rueil-Malmaison Neuilly-sur-Seine » (92G08 et 92G11), MGEN, consultée en décembre 2026",
+    "title": "MGEN, ESM de Rueil-Malmaison et Neuilly-sur-Seine (92G08, 92G11)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://proximite.mgen.fr/200-esm-de-rueil-malmaison-neuilly-sur-seine",
+    "archive_pending": true,
+    "sha256": "652f196cc00df71b659a7c86cef66e0790b1ed7d255e4e4ab135115416e0d9f8",
+    "file": "mgen-esm-rueil-neuilly-2026.html"
   },
   "aphp-corentin-celton-psychiatrie": {
     "note": "AP-HP page of the psychiatry and addictology department of the Hôpital Corentin-Celton (sector 92G12, Issy-les-Moulineaux and Vanves): its unité de soins externes (USE) is the sector's ambulatory unit, the CMP of the sector, at the hospital, with the hospital switchboard as only phone. It comes first in the 2018 guide sector, whose EMPSA and alcohol consultation stay listed. Wayback capture pending.",

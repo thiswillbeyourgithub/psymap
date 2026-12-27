@@ -245,7 +245,8 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     but then the street words (street types aside) must match too (35 boulevard Hugues 13012 and
     35 rue Paradis 13001 are two places of Marseille). With `moved`, for a
     newer fiche of a CMP against a guide that lists every kind of unit
-    (build_data: sources with "first"), both must be named CMP, and the
+    (build_data: sources with "first"), both must be named CMP (or both a
+    CATTP, or both a day hospital), and the
     street words (street types aside) must match while the house numbers
     may differ (a CMP that moved along its street), or, in the same
     postcode, they share a phone (a CMP that moved to another street).
@@ -276,6 +277,9 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     (False, True)
     >>> same_structure(j, c("Appartements Thérapeutiques", "5 rue Michelet, 92150 SURESNES"), moved=True)
     False
+    >>> t = c("Cattp adultes courbevoie", "11 Rue Du Commandant Lamy, 92400 Courbevoie")
+    >>> same_structure(t, c("CATTP Adultes", "11 rue du Commandant Lamy, 92400 COURBEVOIE"), moved=True), same_structure(t, c("CMP", "11 rue du Commandant Lamy, 92400 COURBEVOIE"), moved=True)
+    (True, False)
     >>> f = c("CMP adultes Jacinthe", "5 Avenue du Docteur Fleming, 92600 Asnières-sur-Seine")
     >>> same_structure(f, c("CMP - Rabelais", "5 rue Rabelais, 92600 ASNIÈRES-SUR-SEINE"), moved=True), same_structure(f, c("CMP - Rabelais", "5 avenue Rabelais, 92600 ASNIÈRES-SUR-SEINE"), moved=True)
     (False, False)
@@ -310,9 +314,10 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     >>> same_structure(r, c("CATTP Enfant", "81, boulevard Jean-Baptiste Clement, 42300 Roanne")), same_structure(r, c("CATTP", "79 bd Jean-Baptiste Clément, 42300 Roanne"))
     (True, False)
     """
-    if not kinds(a.name) & kinds(b.name):
+    shared = kinds(a.name) & kinds(b.name)
+    if not shared:
         return False
-    if moved and not all(re.search(r"\bCMP|\bCENTRE MEDICO.?PSYCHOLOGIQUE", norm(x.name)) for x in (a, b)):
+    if moved and shared == {"cmp"} and not all(re.search(r"\bCMP|\bCENTRE MEDICO.?PSYCHOLOGIQUE", norm(x.name)) for x in (a, b)):
         return False
     place = [re.fullmatch(r"(.*)\b(\d{5})\b(.*)", norm(x.address)) for x in (a, b)]
     if not any(place):

@@ -3369,6 +3369,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"101 - 103 rue Henri Dunant, 92700 COLOMBES",48.91797,2.23507,0.88,housenumber,Rue Henri Dunant,92700,Colombes,,92025
 92,"101 av. Henri Barbusse, 92141 CLAMART",48.81452,2.25759,0.76,housenumber,Avenue Henri Barbusse,92140,Clamart,,92023
 92,"104 boulevard Raymond Poincaré, 92380 GARCHES",48.83838,2.17073,0.97,housenumber,Boulevard Raymond Poincaré,92380,Garches,,92033
+92,"11 Rue Du Commandant Lamy, 92400 Courbevoie",48.90701,2.27147,0.96,housenumber,Rue Du Commandant Lamy,92400,Courbevoie,,92026
 92,"11 av. Lamartine, 92600 ASNIÈRES-SUR-SEINE",48.92469,2.27983,0.85,housenumber,Avenue Lamartine,92600,Asnières-sur-Seine,,92004
 92,"11 rue de la Porte Jaune, 92380 GARCHES",48.84238,2.19885,0.97,housenumber,Rue de la Porte Jaune,92380,Garches,,92033
 92,"11 rue de la République, 92190 MEUDON",48.81043,2.23656,0.97,housenumber,Rue de la République,92190,Meudon,,92048
@@ -3440,8 +3441,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"171 av. Georges Clemenceau, 92000 NANTERRE",48.88651,2.21349,0.86,housenumber,Avenue Georges Clemenceau,92000,Nanterre,,92050
 92,"1713, avenue Roger Salengro, 92370 Chaville",48.80761,2.18659,0.97,housenumber,Avenue Roger Salengro,92370,Chaville,,92022
 92,"178 rue des Renouillers, 92700 COLOMBES",48.92345,2.23602,0.98,housenumber,Rue des Renouillers,92700,Colombes,,92025
-92,"18 Boulevard de l’Hôpital Stell, 92500 Rueil-Malmaison",48.87981,2.18531,0.97,housenumber,Boulevard de l'Hôpital Stell,92500,Rueil-Malmaison,,92063
 92,"18 Rue des Petites Murailles, 92230 Gennevilliers",48.93187,2.29716,0.97,housenumber,Rue des Petites Murailles,92230,Gennevilliers,,92036
+92,"18 bd de l’Hôpital Stell, 92500 Rueil-Malmaison",48.87981,2.18531,0.82,housenumber,Boulevard de l'Hôpital Stell,92500,Rueil-Malmaison,,92063
 92,"18 rue Camille Pelletan, 92120 MONTROUGE",48.81678,2.30952,0.97,housenumber,Rue Camille Pelletan,92120,Montrouge,,92049
 92,"18 rue Gounod, 92210 SAINT-CLOUD",48.84291,2.21239,0.97,housenumber,Rue Gounod,92210,Saint-Cloud,,92064
 92,18 rue de l’Île-de-France 92140 CLAMART,48.78387,2.24545,0.97,housenumber,rue de l'île-de-france,92140,Clamart,,92023
@@ -3470,8 +3471,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"2 rue des Longs Prés, 92100 BOULOGNE-BILLANCOURT",48.83281,2.24621,0.98,housenumber,Rue des Longs Prés,92100,Boulogne-Billancourt,,92012
 92,2 rue du Lac 92500 RUEIL-MALMAISON,48.86988,2.18323,0.97,housenumber,Rue du Lac,92500,Rueil-Malmaison,,92063
 92,"2 rue du Lac, 92150 RUEIL-MALMAISON",48.86988,2.18323,0.86,housenumber,Rue du Lac,92500,Rueil-Malmaison,,92063
-92,"2 rue du Lac, 92500 RUEIL-MALMAISON",48.86988,2.18323,0.97,housenumber,Rue du Lac,92500,Rueil-Malmaison,,92063
 92,"2 rue du Passage J. Prévert, 92700 Colombes",48.92216,2.25235,0.71,housenumber,Passage Jacques Prévert,92700,Colombes,,92025
+92,"2, Rue du Lac 92500 Rueil-Malmaison",48.86988,2.18323,0.97,housenumber,Rue du Lac,92500,Rueil-Malmaison,,92063
 92,"20 rue Marceau (3e étage), 92170 VANVES",48.82350,2.29546,0.73,housenumber,Rue Marceau,92170,Vanves,,92075
 92,"20 rue de Chateaubriand, 92290 CHÂTENAY-MALABRY",48.76876,2.27090,0.97,housenumber,Rue de Châteaubriand,92290,Châtenay-Malabry,,92019
 92,"21 Rue des Croissants, 92380 Garches",48.84519,2.19680,0.97,housenumber,Rue des Croissants,92380,Garches,,92033
@@ -3571,7 +3572,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"4 place du Village,, Parc des Barbanniers, 92230 GENNEVILLIERS",48.93570,2.30415,0.88,housenumber,Place du Village des Barbanniers,92230,Gennevilliers,,92036
 92,"4 rue Pablo Neruda, 92220 BAGNEUX",48.79376,2.30351,0.96,housenumber,Rue Pablo Néruda,92220,Bagneux,,92007
 92,"4 rue Pierre Dupont, 92150 SURESNES",48.86751,2.22519,0.97,housenumber,Rue Pierre Dupont,92150,Suresnes,,92073
-92,"40 Rue du Pont, 92200 Neuilly-sur-Seine",48.88797,2.25811,0.97,housenumber,Rue du Pont,92200,Neuilly-sur-Seine,,92051
 92,"40 rue Henri de la Touche, 92290 CHÂTENAY-MALABRY",48.76952,2.25175,0.91,housenumber,Rue Henri de Latouche,92290,Châtenay-Malabry,,92019
 92,"40 rue d'Estienne d'Orves, 92260 FONTENAY-AUX-ROSES",48.78750,2.28380,0.97,housenumber,Rue d'Estienne d'Orves,92260,Fontenay-aux-Roses,,92032
 92,40 rue du Pont 92200 NEUILLY-SUR-SEINE,48.88797,2.25811,0.97,housenumber,Rue du Pont,92200,Neuilly-sur-Seine,,92051
