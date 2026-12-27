@@ -1,0 +1,44 @@
+{
+  "sante-fr-cmp-nord-adultes-ajaccio": {
+    "name": "Santé.fr",
+    "title": "Cmp nord adultes, Ajaccio",
+    "edition": "avril 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ajaccio/cmp-nord-adultes/cmp-nord-adultes",
+    "archive": "https://web.archive.org/web/20260412051207id_/https://www.sante.fr/centre-medico-psychologique-cmp/ajaccio/cmp-nord-adultes/cmp-nord-adultes",
+    "pinned": "archive",
+    "sha256": "cc5e55a26c7519d6a6f3b4f6e1ef3b313af455bf3c68057cd92a83b8a6514853",
+    "file": "sante-fr-cmp-nord-adultes-ajaccio-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-rundinella-ajaccio": {
+    "name": "Santé.fr",
+    "title": "Cmp enfants Rundinella, Ajaccio",
+    "edition": "avril 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ajaccio/cmp-enfants-rundinella/cmp-enfants-rundinella",
+    "archive": "https://web.archive.org/web/20260412070920id_/https://www.sante.fr/centre-medico-psychologique-cmp/ajaccio/cmp-enfants-rundinella/cmp-enfants-rundinella",
+    "pinned": "archive",
+    "sha256": "8b84954ea7cac478ad3297958fc4ddbf4ba7ad0fccacb374641810c47c89b1af",
+    "file": "sante-fr-cmp-enfants-rundinella-ajaccio-2026.html",
+    "keep_finess": true
+  },
+  "ch-castelluccio-psychiatrie-enfant": {
+    "name": "Page « Psychiatrie enfant », CH de Castelluccio (Ajaccio), juillet 2026",
+    "title": "CH de Castelluccio, psychiatrie enfant",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-castelluccio.fr/services/psychiatrie-enfant",
+    "archive": "https://web.archive.org/web/20260710105446id_/https://www.ch-castelluccio.fr/services/psychiatrie-enfant",
+    "pinned": "archive",
+    "sha256": "9564532800c118da7242c20afda39be5ddecc66fd5725f05891634699cf5a483",
+    "file": "ch-castelluccio-psychiatrie-enfant-2026.html"
+  },
+  "cglpl-castelluccio-2017": {
+    "name": "« Rapport de visite du centre hospitalier spécialisé de Castelluccio (Corse-du-Sud) », CGLPL, décembre 2018 (visite d'avril 2017)",
+    "title": "CGLPL, CHS de Castelluccio (Ajaccio)",
+    "edition": "décembre 2018",
+    "url": "https://www.cglpl.fr/app/uploads/2018/12/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-de-Castelluccio-Corse-du-Sud.pdf",
+    "archive": "https://web.archive.org/web/20261226031545id_/https://www.cglpl.fr/app/uploads/2018/12/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-de-Castelluccio-Corse-du-Sud.pdf",
+    "pinned": "archive",
+    "sha256": "48e203b8794dd8e4e9e76d92e2e994f1b7eb51f6e87be771dc2af5df0e3883ca",
+    "file": "cglpl-castelluccio-2017.pdf"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "ch-camille-claudel-cmp-adultes": {
+    "doc": "ch-camille-claudel-cmp-adultes: transcribed_cmps.py (Charente, web page).",
+    "note": "Charente, CH Camille Claudel. Ses pages listent les CMP adultes et enfants sans code ; ses six secteurs internes (Cognac, Angoulême, Soyaux, Barbezieux, La Rochefoucauld, Ruffec) ne recoupent pas les quatre secteurs ANAP, donc chaque CMP va au secteur ANAP de sa commune. Les CMP d'Angoulême, commune partagée, sont repris dans chacun de ses secteurs. FINESS classe des unités adultes en 16I01/16I02, d'où pas de keep_finess. Web pages.",
+    "name": "CH Camille Claudel",
+    "title": "Troubles psychiques chez l'adulte",
+    "edition": "mai 2026",
+    "url": "https://ch-claudel.fr/offre-de-soins/soins-pour-adultes/troubles-psychiques-chez-ladulte/",
+    "archive": "https://web.archive.org/web/20260510205953id_/https://ch-claudel.fr/offre-de-soins/soins-pour-adultes/troubles-psychiques-chez-ladulte/",
+    "pinned": "archive",
+    "sha256": "3aef4f39089edf6f8155d3560a4a76b958050700b272252ce842cb702b0bf6c1",
+    "file": "ch-camille-claudel-cmp-adultes-2026.html"
+  },
+  "ch-camille-claudel-cmp-enfants": {
+    "doc": "ch-camille-claudel-cmp-enfants: transcribed_cmps.py (Charente, web page).",
+    "name": "CH Camille Claudel",
+    "title": "Enfance (3-8 ans)",
+    "edition": "août 2026",
+    "url": "https://ch-claudel.fr/offre-de-soins/soins-enfants-adolescents-sante-mentale/enfance-3-8-ans/",
+    "archive": "https://web.archive.org/web/20260810040946id_/https://ch-claudel.fr/offre-de-soins/soins-enfants-adolescents-sante-mentale/enfance-3-8-ans/",
+    "pinned": "archive",
+    "sha256": "3ee51495946127247725929290953571ae54cd91a37dc0231491d8190e3a6ef4",
+    "file": "ch-camille-claudel-cmp-enfants-2026.html"
+  },
+  "ch-claudel-presentation": {
+    "name": "Page « Présentation de l'hôpital Camille Claudel », CH Camille Claudel, décembre 2025",
+    "title": "CH Camille Claudel, présentation",
+    "edition": "décembre 2025",
+    "url": "https://ch-claudel.fr/etablissement/presentation-hopital-camille-claudel/",
+    "archive": "https://web.archive.org/web/20260810043914id_/https://ch-claudel.fr/etablissement/presentation-hopital-camille-claudel/",
+    "pinned": "archive",
+    "sha256": "b7e51cf0cc4f87b1bb356539e6384d3685fabb1c24643af786d6951087e91ebf",
+    "file": "ch-claudel-presentation-2025.html"
+  },
+  "ch-claudel-cmp-cognac-2025": {
+    "doc": "Dépliants CMP du CH Camille Claudel (16G01-G04, 16I01, 16I02, 2025), plaquette CMP Montceau de l'EPSM 71 (2022), plaquette CMP Briec de l'EPSM du Finistère Sud (2021).",
+    "note": "CMP leaflets found through the WordPress media API: CH Camille Claudel (Angouleme) 2025 sector leaflets, each with a \"Communes desservies\" list; EPSM 71 Montceau-les-Mines (May 2022); EPSM du Finistere Sud Briec (uploaded November 2021). No code is printed: each CMP is listed under a single sector in france.jsonl. The Cognac child and Louhans leaflets are left out: their CMP is under several sectors or none; the Angouleme one only confirms the hospital (hospital-level rows). Communes merged since the leaflet was printed are left out.",
+    "name": "Dépliant « CMP adultes de Cognac », CH Camille Claudel (Angoulême), mars 2025",
+    "title": "CH Camille Claudel (Angoulême), CMP Cognac",
+    "edition": "mars 2025",
+    "url": "https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-cognac.pdf",
+    "archive": "https://web.archive.org/web/20261225004111id_/https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-cognac.pdf",
+    "pinned": "archive",
+    "sha256": "bf1b4072feda7a9304c9d3632a6a93a99df94b4c00e696c4f84f5bddbab492f2",
+    "file": "ch-claudel-cmp-cognac-2025.pdf"
+  },
+  "ch-claudel-cmp-soyaux-2025": {
+    "name": "Dépliant « CMP adultes de Soyaux », CH Camille Claudel (Angoulême), mars 2025",
+    "title": "CH Camille Claudel (Angoulême), CMP Soyaux",
+    "edition": "mars 2025",
+    "url": "https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-soyaux.pdf",
+    "archive": "https://web.archive.org/web/20261225004140id_/https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-soyaux.pdf",
+    "pinned": "archive",
+    "sha256": "69eaba50f56ffc78f9d96a42e8bc82c6e4196e2d8123549929b53844e7fa084c",
+    "file": "ch-claudel-cmp-soyaux-2025.pdf"
+  },
+  "ch-claudel-cmp-angouleme-2025": {
+    "name": "Dépliant « CMP adultes, secteur Angoulême », CH Camille Claudel (Angoulême), mars 2025",
+    "title": "CH Camille Claudel (Angoulême), CMP Angoulême",
+    "edition": "mars 2025",
+    "url": "https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-angouleme.pdf",
+    "archive": "https://web.archive.org/web/20261226145240id_/https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-angouleme.pdf",
+    "pinned": "archive",
+    "sha256": "a116ab8d2c6ffafb6c1ac0d4931dfa1782b3aa322a62687f5c71a7c17f2146df",
+    "file": "ch-claudel-cmp-angouleme-2025.pdf"
+  },
+  "ch-claudel-cmp-larochefoucauld-2025": {
+    "name": "Dépliant « CMP adultes de La Rochefoucauld », CH Camille Claudel (Angoulême), mars 2025",
+    "title": "CH Camille Claudel (Angoulême), CMP La Rochefoucauld",
+    "edition": "mars 2025",
+    "url": "https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-larochefoucauld.pdf",
+    "archive": "https://web.archive.org/web/20261225004204id_/https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-larochefoucauld.pdf",
+    "pinned": "archive",
+    "sha256": "d0defe714c9918d9eaf46ebbf8b20ad8d4aa8a54f10719ec7448d008312699b2",
+    "file": "ch-claudel-cmp-larochefoucauld-2025.pdf"
+  },
+  "ch-claudel-cmp-barbezieux-2025": {
+    "name": "Dépliant « CMP adultes de Barbezieux », CH Camille Claudel (Angoulême), mars 2025",
+    "title": "CH Camille Claudel (Angoulême), CMP Barbezieux",
+    "edition": "mars 2025",
+    "url": "https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-barbezieux.pdf",
+    "archive": "https://web.archive.org/web/20261225004230id_/https://ch-claudel.fr/wp-content/uploads/2025/07/depliant-cmp-secteur-barbezieux.pdf",
+    "pinned": "archive",
+    "sha256": "928039592aa822a87a60e05ac8e91e9cf633942ff4d206133c29436b26ab27df",
+    "file": "ch-claudel-cmp-barbezieux-2025.pdf"
+  },
+  "ch-claudel-cmp-ruffec-2025": {
+    "name": "Dépliant « CMP adultes de Ruffec », CH Camille Claudel (Angoulême), novembre 2025",
+    "title": "CH Camille Claudel (Angoulême), CMP Ruffec",
+    "edition": "novembre 2025",
+    "url": "https://ch-claudel.fr/wp-content/uploads/2025/11/depliant-cmp-secteur-ruffec-1-2.pdf",
+    "archive": "https://web.archive.org/web/20261225004303id_/https://ch-claudel.fr/wp-content/uploads/2025/11/depliant-cmp-secteur-ruffec-1-2.pdf",
+    "pinned": "archive",
+    "sha256": "860e003b332ab43e9692ff09c94ada8b0350a18b21db03b470563e9fe35142be",
+    "file": "ch-claudel-cmp-ruffec-2025.pdf"
+  },
+  "ch-claudel-cmpea-barbezieux-2025": {
+    "name": "Dépliant « CMP et hôpital de jour 3-8 ans Les Passeroses, Barbezieux », CH Camille Claudel (Angoulême), mars 2025",
+    "title": "CH Camille Claudel (Angoulême), CMP enfants 3-8 ans Les Passeroses (Barbezieux)",
+    "edition": "mars 2025",
+    "url": "https://ch-claudel.fr/wp-content/uploads/2025/11/depliant-cmp-secteur-barbezieux.pdf",
+    "archive": "https://web.archive.org/web/20261225004333id_/https://ch-claudel.fr/wp-content/uploads/2025/11/depliant-cmp-secteur-barbezieux.pdf",
+    "pinned": "archive",
+    "sha256": "05cb07655332fb5430ee243e71a5fc0deb4ac3bb16c1755fbed3c11ca6393af8",
+    "file": "ch-claudel-cmpea-barbezieux-2025.pdf"
+  },
+  "ch-claudel-cmpea-chasseneuil-2025": {
+    "name": "Dépliant « CMP et hôpital de jour 3-8 ans Les Orpins, Chasseneuil », CH Camille Claudel (Angoulême), mars 2025",
+    "title": "CH Camille Claudel (Angoulême), CMP enfants 3-8 ans Les Orpins (Chasseneuil)",
+    "edition": "mars 2025",
+    "url": "https://ch-claudel.fr/wp-content/uploads/2025/11/depliant-cmp-secteur-chasseneuil.pdf",
+    "archive": "https://web.archive.org/web/20261225004403id_/https://ch-claudel.fr/wp-content/uploads/2025/11/depliant-cmp-secteur-chasseneuil.pdf",
+    "pinned": "archive",
+    "sha256": "9259f56d6e5e6982c2531e7d6c7c10933099765310677ebba3edac997046abec",
+    "file": "ch-claudel-cmpea-chasseneuil-2025.pdf"
+  },
+  "ch-claudel-cmpea-ruffec-2025": {
+    "name": "Dépliant « CMP et hôpital de jour 3-8 ans Le Lien, Ruffec », CH Camille Claudel (Angoulême), mars 2025",
+    "title": "CH Camille Claudel (Angoulême), CMP enfants 3-8 ans Le Lien (Ruffec)",
+    "edition": "mars 2025",
+    "url": "https://ch-claudel.fr/wp-content/uploads/2025/11/depliant-cmp-secteur-ruffec.pdf",
+    "archive": "https://web.archive.org/web/20261225074745id_/https://ch-claudel.fr/wp-content/uploads/2025/11/depliant-cmp-secteur-ruffec.pdf",
+    "pinned": "archive",
+    "sha256": "c5a8369521f4c7dde8f9562da893fdf7f7a9e3330152eb46f6ac3c704122959c",
+    "file": "ch-claudel-cmpea-ruffec-2025.pdf"
+  }
+}

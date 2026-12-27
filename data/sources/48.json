@@ -1,0 +1,35 @@
+{
+  "sante-fr-mende-cmp-enfants-48i01": {
+    "name": "Fiche « CMP infanto-juvénile enfants de Mende (CH François Tosquelles) » (48I01), Santé.fr, septembre 2026",
+    "title": "Santé.fr, CMP infanto-juvénile enfants de Mende (CH François Tosquelles) (48I01)",
+    "edition": "septembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/mende/ch-francois-tosquelles-psychiatrie-infanto-juvenile-cmp-enfants-mende/cmp-infanto-juvenile-enfants-mende-48i01",
+    "archive": "https://web.archive.org/web/20260905170122id_/https://www.sante.fr/centre-medico-psychologique-cmp/mende/ch-francois-tosquelles-psychiatrie-infanto-juvenile-cmp-enfants-mende/cmp-infanto-juvenile-enfants-mende-48i01",
+    "pinned": "archive",
+    "sha256": "c2d3ae71f5e878a50f1226486ce2a9c103a6a7a03a95a262a77343f550ef944f",
+    "file": "sante-fr-mende-cmp-enfants-48i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adulte-la-clairiere-marvejols-48g01": {
+    "name": "Fiche « CMP adulte La Clairière (Marvejols) » (48G01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte La Clairière (Marvejols) (48G01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marvejols/ch-francois-tosquelles-psychiatrie-adulte-cmp-la-clairiere-marvejols/cmp-adulte-la-clairiere-marvejols-48g01",
+    "archive": "https://web.archive.org/web/20261220114702id_/https://www.sante.fr/centre-medico-psychologique-cmp/marvejols/ch-francois-tosquelles-psychiatrie-adulte-cmp-la-clairiere-marvejols/cmp-adulte-la-clairiere-marvejols-48g01",
+    "pinned": "archive",
+    "sha256": "590b57c01cae93926757fde36f7485228320e43d738220f46df49789286b5239",
+    "file": "sante-fr-cmp-adulte-la-clairiere-marvejols-48g01-2026.html",
+    "keep_finess": true
+  },
+  "epsm-lozere-presentation": {
+    "doc": "epsm-lozere-presentation: commune_checks.py (Lozère, data/commune-checks.csv, whole department).",
+    "name": "Page « Présentation de l'EPSM », EPSM de la Lozère, septembre 2023",
+    "title": "EPSM de la Lozère, présentation",
+    "edition": "septembre 2023",
+    "url": "https://www.epsm-lozere.fr/l-epsm/presentation-de-l-epsm/",
+    "archive": "https://web.archive.org/web/20260610023922id_/https://www.epsm-lozere.fr/l-epsm/presentation-de-l-epsm/",
+    "pinned": "archive",
+    "sha256": "8cd1165f9322d7fabc1d3c7ee0b8677b34fd525a0b14d6a323409891955c8a1b",
+    "file": "epsm-lozere-presentation-2023.html"
+  }
+}

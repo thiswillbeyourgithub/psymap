@@ -1,0 +1,91 @@
+{
+  "sante-fr-cmp-geronto-psychiatrie-cahors-46g01": {
+    "name": "Fiche « CMP de gérontopsychiatrie de Cahors » (46G01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP de gérontopsychiatrie de Cahors (46G01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/cahors/ch-jp-falret-psychiatrie-adulte-et-infanto-juvenile-cmp-cattp-cahors/cmp-geronto-psychiatrie-cahors-46g01",
+    "archive": "https://web.archive.org/web/20261220114436id_/https://www.sante.fr/centre-medico-psychologique-cmp/cahors/ch-jp-falret-psychiatrie-adulte-et-infanto-juvenile-cmp-cattp-cahors/cmp-geronto-psychiatrie-cahors-46g01",
+    "pinned": "archive",
+    "sha256": "db8878c9edab95c5a9bf6064a4cda8294cdea30886a4bdec01c0b57e5ef8d5c1",
+    "file": "sante-fr-cmp-geronto-psychiatrie-cahors-46g01-2026.html",
+    "keep_finess": true
+  },
+  "institut-camille-miret-cmp": {
+    "doc": "institut-camille-miret-cmp: transcribed_cmps.py (Occitanie, web page).",
+    "note": "Lot, Ariège, Tarn-et-Garonne. Pages des CMP de l'Institut Camille Miret (46G02, 46I01), du GHT de l'Ariège (09I01) et du CH de Montauban (82I01), sans code : secteur de la commune (carte ANAP). FINESS gardé à côté. Web pages.",
+    "name": "Institut Camille Miret",
+    "title": "Centres médico-psychologiques (CMP)",
+    "edition": "juillet 2026",
+    "url": "https://www.institut-camille-miret.fr/centres-medico-psychologiques-cmp/",
+    "archive": "https://web.archive.org/web/20260712183558id_/https://www.institut-camille-miret.fr/centres-medico-psychologiques-cmp/",
+    "pinned": "archive",
+    "sha256": "53a30db05e142a7ac6de32bd0c6e1143f0dc433a86e73dd84333f1873b54ef8f",
+    "file": "institut-camille-miret-cmp-2026.html",
+    "keep_finess": true
+  },
+  "institut-camille-miret-psychiatrie-enfant": {
+    "doc": "institut-camille-miret-psychiatrie-enfant: transcribed_cmps.py (Occitanie, web page).",
+    "name": "Institut Camille Miret",
+    "title": "Psychiatrie enfant",
+    "edition": "juillet 2026",
+    "url": "https://www.institut-camille-miret.fr/offre-de-soins/psychiatrie/psychiatrie-enfant/",
+    "archive": "https://web.archive.org/web/20260711044307id_/https://www.institut-camille-miret.fr/offre-de-soins/psychiatrie/psychiatrie-enfant/",
+    "pinned": "archive",
+    "sha256": "03987c3eed9f0729b440481e17b105cb7e8f164d676ce0830bec1c66593d228b",
+    "file": "institut-camille-miret-psychiatrie-enfant-2026.html",
+    "keep_finess": true
+  },
+  "icm-cmp-adultes-cahors": {
+    "name": "Institut Camille Miret",
+    "title": "CMP adultes de Cahors",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.institut-camille-miret.fr/unite/cmp-adultes-cahors/",
+    "archive": "https://web.archive.org/web/20261227000451id_/https://www.institut-camille-miret.fr/unite/cmp-adultes-cahors/",
+    "pinned": "archive",
+    "sha256": "887fce38069047b82d7acd91188e1cade5b6a0d3ce684711a7ed3f1a9c4a9af3",
+    "file": "icm-cmp-adultes-cahors-2026.html",
+    "keep_finess": true
+  },
+  "icm-cmp-adultes-gourdon": {
+    "name": "Institut Camille Miret",
+    "title": "CMP adultes de Gourdon",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.institut-camille-miret.fr/unite/centre-medico-psychologique-cmp-adultes-de-gourdon/",
+    "archive": "https://web.archive.org/web/20261227000533id_/https://www.institut-camille-miret.fr/unite/centre-medico-psychologique-cmp-adultes-de-gourdon/",
+    "pinned": "archive",
+    "sha256": "1db4bd9b21369040d28493e55dd94436a88a56916652a8a1820eddd4ef52342a",
+    "file": "icm-cmp-adultes-gourdon-2026.html",
+    "keep_finess": true
+  },
+  "icm-cmp-adultes-prayssac": {
+    "name": "Institut Camille Miret",
+    "title": "CMP adultes de Prayssac",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.institut-camille-miret.fr/unite/cmp-adultes-prayssac/",
+    "archive": "https://web.archive.org/web/20261227000609id_/https://www.institut-camille-miret.fr/unite/cmp-adultes-prayssac/",
+    "pinned": "archive",
+    "sha256": "4210b56781ad6d56ff9b69b635173c035420c9d797fa64aea9629db5a86979b4",
+    "file": "icm-cmp-adultes-prayssac-2026.html",
+    "keep_finess": true
+  },
+  "creai-occitanie-lot-2020": {
+    "name": "« Repérage et prise en charge précoce : CAMSP, CMP, CMPP » (Lot), CREAI-ORS Occitanie pour l'ARS Occitanie, juillet 2020",
+    "title": "CREAI-ORS Occitanie, CAMSP CMP CMPP du Lot",
+    "edition": "juillet 2020",
+    "url": "https://creaiors-occitanie.fr/wp-content/uploads/2022/03/46-2019-Rapport-CAMSP-CMP-CMPP-VF.pdf",
+    "archive": "https://web.archive.org/web/20261226031922id_/https://creaiors-occitanie.fr/wp-content/uploads/2022/03/46-2019-Rapport-CAMSP-CMP-CMPP-VF.pdf",
+    "pinned": "archive",
+    "sha256": "d18031cbbd43cf043fa969b0242978e17bba7257a7f727be4a31c1d708a4f827",
+    "file": "creai-occitanie-lot-2020.pdf"
+  },
+  "icm-ch-falret": {
+    "name": "Page « CH Jean-Pierre Falret », Institut Camille Miret, mai 2026",
+    "title": "Institut Camille Miret, CH Jean-Pierre Falret",
+    "edition": "mai 2026",
+    "url": "https://www.institut-camille-miret.fr/ch-jean-pierre-falret/",
+    "archive": "https://web.archive.org/web/20260712183644id_/https://www.institut-camille-miret.fr/ch-jean-pierre-falret/",
+    "pinned": "archive",
+    "sha256": "0f711c87a1186841f3b5028d222b959644ca6a60ffd6391469d96e6fe63cc2dd",
+    "file": "icm-ch-falret-2026.html"
+  }
+}

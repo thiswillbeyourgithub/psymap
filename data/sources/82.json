@@ -1,0 +1,78 @@
+{
+  "sante-fr-moissac-cmp-adulte-82g03": {
+    "name": "Fiche « CMP adulte de Moissac (CH Montauban) » (82G03), Santé.fr, juillet 2026",
+    "title": "Santé.fr, CMP adulte de Moissac (CH Montauban) (82G03)",
+    "edition": "juillet 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/moissac/ch-montauban-psychiatrie-adulte-cmp-moissac/cmp-adulte-moissac-82g03",
+    "archive": "https://web.archive.org/web/20260711210433id_/https://www.sante.fr/centre-medico-psychologique-cmp/moissac/ch-montauban-psychiatrie-adulte-cmp-moissac/cmp-adulte-moissac-82g03",
+    "pinned": "archive",
+    "sha256": "88af90c7697b8ebbd6ef531ecf5ae3c2a44f4b7bddb9c15ad418515e99045f93",
+    "file": "sante-fr-moissac-cmp-adulte-82g03-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-montauban-cmp-adulte-gambetta-82g01-82g02": {
+    "name": "Fiche « CMP adulte Gambetta de Montauban (CH Montauban) » (82G01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte Gambetta de Montauban (CH Montauban) (82G01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/montauban/ch-montauban-psychiatrie-adulte-cmp-cattp-montauban/cmp-adulte-gambetta-montauban-82g01-82g02",
+    "archive": "https://web.archive.org/web/20261220103747id_/https://www.sante.fr/centre-medico-psychologique-cmp/montauban/ch-montauban-psychiatrie-adulte-cmp-cattp-montauban/cmp-adulte-gambetta-montauban-82g01-82g02",
+    "pinned": "archive",
+    "sha256": "6aa7cc3869662279bb0a8462179c3fb0e19d4b7adcac550fea880ad5e421932a",
+    "file": "sante-fr-montauban-cmp-adulte-gambetta-82g01-82g02-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-caussade-cmp-adulte-82g02": {
+    "name": "Fiche « CMP adulte de Caussade (CH Montauban) » (82G02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte de Caussade (CH Montauban) (82G02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/negrepelisse/ch-montauban-psychiatrie-adulte-cmp-cattp-caussade/cmp-adulte-caussade-82g02",
+    "archive": "https://web.archive.org/web/20261220103827id_/https://www.sante.fr/centre-medico-psychologique-cmp/negrepelisse/ch-montauban-psychiatrie-adulte-cmp-cattp-caussade/cmp-adulte-caussade-82g02",
+    "pinned": "archive",
+    "sha256": "0e86c93e66e0acb8ff26169afdf879edafca00b7d3aec84dad3dbe8e8dc916c4",
+    "file": "sante-fr-caussade-cmp-adulte-82g02-2026.html",
+    "keep_finess": true
+  },
+  "ch-montauban-pedopsychiatrie-cmp": {
+    "doc": "ch-montauban-pedopsychiatrie-cmp: transcribed_cmps.py (Occitanie, web page).",
+    "name": "CH de Montauban",
+    "title": "Psychiatrie enfant adolescent : centres médico-psychologiques",
+    "edition": "avril 2026",
+    "url": "https://www.ch-montauban.fr/pole/pole-psychiatrie-adulte/psychiatrie-enfant-adolescent/page/centres-medicaux-psychologiques/",
+    "archive": "https://web.archive.org/web/20260415132240id_/https://www.ch-montauban.fr/pole/pole-psychiatrie-adulte/psychiatrie-enfant-adolescent/page/centres-medicaux-psychologiques/",
+    "pinned": "archive",
+    "sha256": "ff7e54a269caff09ef53f7c09084d4e9824645528225c5650e5f8ad1b78085b0",
+    "file": "ch-montauban-pedopsychiatrie-cmp-2026.html",
+    "keep_finess": true
+  },
+  "ch-montauban-psychiatrie-adulte-cmp": {
+    "doc": "ch-montauban-psychiatrie-adulte-cmp: transcribed_cmps.py (Tarn-et-Garonne, web page).",
+    "note": "Tarn-et-Garonne, adult CMP of the CH de Montauban; each heading names its secteur (1, 2, 3 = 82G01, 82G02, 82G03).",
+    "name": "Page « Les centres médicaux psychologiques (CMP) et centres d’accueil thérapeutique à temps partiel (CATTP) » (psychiatrie adulte), CH de Montauban, consultée en décembre 2026",
+    "title": "CH de Montauban, centres médico-psychologiques de psychiatrie adulte",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-montauban.fr/pole/pole-psychiatrie-adulte/psychiatrie-adulte/page/les-centre-medicaux-psychologiques/",
+    "archive_pending": true,
+    "sha256": "34ee3a6fd20abbbcb9d6ecd7089bf3dbeede6a351bff0a719be5ac4e72e82d8f",
+    "file": "ch-montauban-psychiatrie-adulte-cmp-2026.html",
+    "keep_finess": true
+  },
+  "ptsm82-2021": {
+    "name": "Diagnostic du projet territorial de santé mentale de Tarn-et-Garonne, mars 2021",
+    "title": "PTSM 82, diagnostic",
+    "edition": "mars 2021",
+    "url": "https://sante.gouv.fr/IMG/pdf/ptsm82.pdf",
+    "archive": "https://web.archive.org/web/20230119203745id_/https://sante.gouv.fr/IMG/pdf/ptsm82.pdf",
+    "pinned": "archive",
+    "sha256": "8e109ced56d52335b1a261ffa0811217366313baab1b33d50bd6222c84374ddb",
+    "file": "ptsm82-2021.pdf"
+  },
+  "ch-montauban-presentation": {
+    "name": "Page « Présentation » du CH de Montauban, décembre 2026",
+    "title": "CH de Montauban, présentation",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-montauban.fr/service/nous-connaitre/page/presentation/",
+    "archive_pending": true,
+    "sha256": "011d379d8e0ab916cf9737682be479bbc95ddb9fa6142eea6c16af8c0a263482",
+    "file": "ch-montauban-presentation.html"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "sante-fr-saint-jean-en-royans-antenne-26g02": {
+    "name": "Fiche « Antenne de Saint-Jean-en-Royans (CH Drôme Vivarais) » (26G02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, Antenne de Saint-Jean-en-Royans (CH Drôme Vivarais) (26G02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-jean-en-royans/ch-drome-vivarais-antenne-st-jean-en-royans/antenne-saint-jean-en-royans",
+    "archive": "https://web.archive.org/web/20261220103949id_/https://www.sante.fr/centre-medico-psychologique-cmp/saint-jean-en-royans/ch-drome-vivarais-antenne-st-jean-en-royans/antenne-saint-jean-en-royans",
+    "pinned": "archive",
+    "sha256": "59340502e8662385a8e56d5e63156970f1b6bb75978d2b334975babe24c08f37",
+    "file": "sante-fr-saint-jean-en-royans-antenne-26g02-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-romans-cattg-adulte-zola-26g02": {
+    "name": "Fiche « CATTG adulte Romans Zola (CH Drôme Vivarais) » (26G02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTG adulte Romans Zola (CH Drôme Vivarais) (26G02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/romans-sur-isere/cattg-adulte-romans-zola/cattg-adulte-romans-zola",
+    "archive": "https://web.archive.org/web/20261220104031id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/romans-sur-isere/cattg-adulte-romans-zola/cattg-adulte-romans-zola",
+    "pinned": "archive",
+    "sha256": "12e05ff0c20077a584c25fde0def9d880ee9143a2b31552ca462f18db74b02ec",
+    "file": "sante-fr-romans-cattg-adulte-zola-26g02-2026.html",
+    "keep_finess": true
+  },
+  "chsm-privas-cmp-enfants-montelimar": {
+    "doc": "chsm-privas-cmp-enfants-montelimar: transcribed_cmps.py (Drôme, PDF, keep_finess).",
+    "note": "Drôme, CHSM Sainte-Marie de Privas : plaquette du CMP et de l'hôpital de jour pour enfants de Montélimar (« intersecteur de pédopsychiatrie Sud », sans code). Montélimar est entière en 26I03 sur l'ANAP ; les autres CMP FINESS du secteur restent (keep_finess). PDF.",
+    "name": "CHSM Sainte-Marie de Privas",
+    "title": "Centre médico-psychologique et hôpital de jour pour enfants et adolescents, Montélimar",
+    "edition": "juin 2024",
+    "url": "https://www.chsmprivas.ahsm.fr/app/uploads/sites/7/2024/06/CMPHDJIJMONTELIMAR.pub_.pdf",
+    "archive": "https://web.archive.org/web/20261223020500id_/https://www.chsmprivas.ahsm.fr/app/uploads/sites/7/2024/06/CMPHDJIJMONTELIMAR.pub_.pdf",
+    "pinned": "archive",
+    "sha256": "f78bc46f190b83a947fb61dccebcc72c2a3f254e756a78a5976fe8f222de3027",
+    "file": "chsm-privas-cmp-enfants-montelimar-2024.pdf",
+    "keep_finess": true
+  },
+  "cls-montelimar-2026": {
+    "doc": "cls-montelimar-2026: commune_checks.py (CLS 2026-2030 of Montélimar Agglomération hosted by ARS Auvergne-Rhône-Alpes, diagnostic of May 2025: p11 « 5 communes dépendent du secteur de psychiatrie du CHDV » and names them; hospital-level adult and child rows; the other 22 communes, said to depend on CH Sainte-Marie Privas, are not named in a sentence, so not used).",
+    "name": "Contrat local de santé 2026-2030 de Montélimar Agglomération",
+    "title": "CLS Montélimar Agglomération 2026-2030",
+    "edition": "2026 (diagnostic de mai 2025)",
+    "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/media/157938/download?inline",
+    "archive": "https://web.archive.org/web/20261226140425id_/https://www.auvergne-rhone-alpes.ars.sante.fr/media/157938/download?inline",
+    "pinned": "archive",
+    "sha256": "412594fab21f08195d9c6788868f0128b2ca87246646e814a08b9c751def1f37",
+    "file": "cls-montelimar-2026.pdf"
+  }
+}

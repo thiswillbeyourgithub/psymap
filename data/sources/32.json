@@ -1,0 +1,56 @@
+{
+  "sante-fr-cmp-adulte-auch-32g01": {
+    "name": "Fiche « CMP CATTP adultes d'Auch » (32G01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP CATTP adultes d'Auch (32G01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/auch/ch-gers-psychiatrie-adulte-cmp-cattp-auch/cmp-adulte-auch-32g01",
+    "archive": "https://web.archive.org/web/20261220112703id_/https://www.sante.fr/centre-medico-psychologique-cmp/auch/ch-gers-psychiatrie-adulte-cmp-cattp-auch/cmp-adulte-auch-32g01",
+    "pinned": "archive",
+    "sha256": "7d21b8254911149d06483b570afa0557a67f0b420dd2829c3baa5c399558457a",
+    "file": "sante-fr-cmp-adulte-auch-32g01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-infanto-juvenile-fleurance-32i01": {
+    "name": "Fiche « CMP infanto-juvénile de Fleurance » (32I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP infanto-juvénile de Fleurance (32I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/fleurance/ch-gers-psychiatrie-infanto-juvenile-cmp-fleurance/cmp-infanto-juvenile-fleurance-32i01",
+    "archive": "https://web.archive.org/web/20261220112832id_/https://www.sante.fr/centre-medico-psychologique-cmp/fleurance/ch-gers-psychiatrie-infanto-juvenile-cmp-fleurance/cmp-infanto-juvenile-fleurance-32i01",
+    "pinned": "archive",
+    "sha256": "373d0bf5ac7e2b28848689c02e21e1663bd6e56443f1e3b570278885e1cde235",
+    "file": "sante-fr-cmp-infanto-juvenile-fleurance-32i01-2026.html",
+    "keep_finess": true
+  },
+  "ch-gers-carte": {
+    "doc": "ch-gers-carte: transcribed_cmps.py (Gers).",
+    "note": "Gers, CH du Gers. Its site map lists every CMP of the department without sector codes: the adult ones are attached by their commune, each in a single adult sector on the ANAP map (Auch, split, is left to its Santé.fr fiche); the child ones all go to 32I01, the only child sector.",
+    "name": "Page « Carte des sites dans le Gers », site du CH du Gers, décembre 2026",
+    "title": "CH du Gers, carte des sites",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-gers.fr/carte",
+    "archive": "https://web.archive.org/web/20261223021844id_/https://www.ch-gers.fr/carte",
+    "pinned": "archive",
+    "sha256": "b2e0368bdc413d7f0d8c183df6fa645dc1074404ba691a365eac7470d8fac7ad",
+    "file": "ch-gers-carte-2026.html"
+  },
+  "creai-occitanie-gers-2020": {
+    "name": "« Repérage et prise en charge précoce : CAMSP, CMP, CMPP » (Gers), CREAI-ORS Occitanie pour l'ARS Occitanie, septembre 2020",
+    "title": "CREAI-ORS Occitanie, CAMSP CMP CMPP du Gers",
+    "edition": "septembre 2020",
+    "url": "https://creaiors-occitanie.fr/wp-content/uploads/2022/03/32-2019-Rapport-CAMSP-CMP-CMPP-VF.pdf",
+    "archive": "https://web.archive.org/web/20261226031832id_/https://creaiors-occitanie.fr/wp-content/uploads/2022/03/32-2019-Rapport-CAMSP-CMP-CMPP-VF.pdf",
+    "pinned": "archive",
+    "sha256": "e424bbb5f2868c116aad0a1be145e14828fd2abfee1ac5b1958ee5698035345f",
+    "file": "creai-occitanie-gers-2020.pdf"
+  },
+  "cglpl-ch-gers-2019": {
+    "name": "Rapport de visite du CGLPL, CH spécialisé du Gers (Auch), visite de mars 2019, juillet 2020",
+    "title": "CGLPL, CH du Gers 2019",
+    "edition": "juillet 2020",
+    "url": "https://www.cglpl.fr/app/uploads/2020/07/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-du-Gers-%C3%A0-Auch-Gers.pdf",
+    "archive": "https://web.archive.org/web/20261226032647id_/https://www.cglpl.fr/app/uploads/2020/07/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-du-Gers-%C3%A0-Auch-Gers.pdf",
+    "pinned": "archive",
+    "sha256": "cc55a7be6663f1af00d6b79c71ff3d503ccee513edd76c82177c391ca8d4ac77",
+    "file": "cglpl-ch-gers-2019.pdf"
+  }
+}

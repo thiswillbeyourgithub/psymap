@@ -1323,7 +1323,7 @@ STREET_SOURCES: dict[str, dict] = {
         "insee": "21231",
         "rows": street_rows(dijon_label, str),
         # The CMPs of the sectors on the pages of the CH La Chartreuse and of
-        # the CHU (sources "ptsm21-*" of pdf_sources.py). The 120 adult
+        # the CHU (sources "ptsm21-*" of data/sources/21.json). The 120 adult
         # streets spelled or cut differently on the child pages have no
         # child CMP: the ANAP map pairs each adult sector of Dijon with both
         # child ones (373 and 163 streets for Carnot).

@@ -1,6 +1,6 @@
 """
 Tests of the Wayback capture queue (parser/archive.py): the pending log and
-the rewriting of a pdf_sources.py entry once its capture is taken. No
+the rewriting of a data/sources/*.json entry once its capture is taken. No
 network: the requests to the Wayback Machine are replaced by stubs.
 
 Written with Claude Code.
@@ -8,26 +8,26 @@ Written with Claude Code.
 
 import hashlib
 
+import pytest
+
 import archive
 from archive import pin, read_log, sync_log, write_log
-from pdf_sources import PDF_SOURCES
+from pdf_sources import dump_sources, read_sources
 
 SHA0 = "0" * 64
-ENTRY = f'''PDF_SOURCES = {{
-    "a": {{
-        "url": "https://x.fr/a",
-        "archive_pending": True,
-        "sha256": "{SHA0}",
-        "file": "a.html",
-    }},
-    "b": {{
-        "url": "https://x.fr/b",
-        "archive_pending": True,
-        "sha256": "{SHA0}",
-        "file": "b.html",
-    }},
-}}
-'''
+ENTRIES = {
+    key: {"url": f"https://x.fr/{key}", "archive_pending": True, "sha256": SHA0, "file": f"{key}.html"}
+    for key in ("a", "b")
+}
+
+
+def sources_dir(tmp_path):
+    """A data/sources directory holding ENTRIES in 75.json, and an other file."""
+    directory = tmp_path / "sources"
+    directory.mkdir()
+    (directory / "75.json").write_text(dump_sources(ENTRIES), encoding="utf-8")
+    (directory / "multi.json").write_text(dump_sources({"c": {"url": "https://x.fr/c"}}), encoding="utf-8")
+    return directory
 
 
 def test_log_round_trip(tmp_path):
@@ -39,33 +39,21 @@ def test_log_round_trip(tmp_path):
     ]
 
 
-def test_pin_only_touches_its_entry():
-    out = pin(ENTRY, "b", "20261223004012", "b" * 64)
-    assert out.count('"archive_pending": True,') == 1
-    assert '"archive": "https://web.archive.org/web/20261223004012id_/https://x.fr/b",\n        "pinned": "archive",' in out
-    assert out.count(SHA0) == 1 and "b" * 64 in out
+def test_pin_keeps_the_field_order():
+    out = pin(ENTRIES["b"], "20261223004012", "b" * 64)
+    assert list(out) == ["url", "archive", "pinned", "sha256", "file"]
+    assert out["archive"] == "https://web.archive.org/web/20261223004012id_/https://x.fr/b" and out["sha256"] == "b" * 64
 
 
 def test_pin_refuses_an_entry_already_pinned():
-    once = pin(ENTRY, "a", "20261223004012", "a" * 64)
-    try:
-        pin(once, "a", "20261223004012", "a" * 64)
-    except ValueError:
-        return
-    raise AssertionError("pinning twice should fail")
-
-
-def test_pin_matches_the_real_table():
-    # The regex of pin must find the entries as pdf_sources.py writes them.
-    text = (archive.Path(archive.__file__).parent / "pdf_sources.py").read_text(encoding="utf-8")
-    key = next(k for k, m in PDF_SOURCES.items() if m.get("archive_pending"))
-    assert f'"{key}"' in pin(text, key, "20261223004012", "c" * 64).split('"archive": "https://web.archive.org/web/20261223004012id_/')[0]
+    once = pin(ENTRIES["a"], "20261223004012", "a" * 64)
+    with pytest.raises(ValueError):
+        pin(once, "20261223004012", "a" * 64)
 
 
 def test_archive_pending_pins_captured_pages_and_logs_the_others(tmp_path, monkeypatch):
-    sources_file = tmp_path / "pdf_sources.py"
-    sources_file.write_text(ENTRY, encoding="utf-8")
-    sources = {"a": {"url": "https://x.fr/a", "archive_pending": True}, "b": {"url": "https://x.fr/b", "archive_pending": True}}
+    directory = sources_dir(tmp_path)
+    sources = read_sources(directory)[0]
     log = tmp_path / "pending.local.md"
     monkeypatch.setattr(archive, "capture_since", lambda url, since: None)
     monkeypatch.setattr(archive, "save_page_now", lambda url: "20261223004012" if url.endswith("/a") else None)
@@ -76,27 +64,30 @@ def test_archive_pending_pins_captured_pages_and_logs_the_others(tmp_path, monke
     monkeypatch.setattr(archive.time, "time", lambda: clock[0])
     monkeypatch.setattr(archive.time, "sleep", lambda s: clock.__setitem__(0, clock[0] + s))
     pinned = archive.archive_pending(
-        sources=sources, sources_file=sources_file, log=log, local_path=lambda k: tmp_path / f"{k}.html", hours=1, pause=4000
+        sources=sources, sources_dir=directory, log=log, local_path=lambda k: tmp_path / f"{k}.html", hours=1, pause=4000
     )
     assert pinned == 1
     assert (tmp_path / "a.html").read_bytes() == b"<html>a</html>"
-    text = sources_file.read_text(encoding="utf-8")
-    assert hashlib.sha256(b"<html>a</html>").hexdigest() in text and text.count('"archive_pending": True,') == 1
+    # Only "a" changed, rewritten in its own file with the same dump format.
+    after = read_sources(directory)[0]
+    assert after["a"] == pin(ENTRIES["a"], "20261223004012", hashlib.sha256(b"<html>a</html>").hexdigest())
+    assert after["b"] == ENTRIES["b"] and after["c"] == {"url": "https://x.fr/c"}
+    assert (directory / "75.json").read_text(encoding="utf-8") == dump_sources({"a": after["a"], "b": ENTRIES["b"]})
     [row] = read_log(log)
     assert (row["key"], row["attempts"], row["last result"]) == ("b", "2", "SPN failed")
 
 
 def test_watch_rows_are_captured_but_not_pinned(tmp_path, monkeypatch):
-    sources_file = tmp_path / "pdf_sources.py"
-    sources_file.write_text(ENTRY, encoding="utf-8")
+    directory = sources_dir(tmp_path)
+    before = {p.name: p.read_text(encoding="utf-8") for p in directory.iterdir()}
     log = tmp_path / "pending.local.md"
     archive.watch(log, "street-tool", "https://x.fr/tool")
     monkeypatch.setattr(archive, "capture_since", lambda url, since: None)
     monkeypatch.setattr(archive, "save_page_now", lambda url: "20261223004012")
     monkeypatch.setattr(archive.time, "sleep", lambda s: None)
     pinned = archive.archive_pending(
-        sources={}, sources_file=sources_file, log=log, local_path=lambda k: tmp_path / k, hours=1, pause=0
+        sources={}, sources_dir=directory, log=log, local_path=lambda k: tmp_path / k, hours=1, pause=0
     )
-    assert pinned == 0 and sources_file.read_text(encoding="utf-8") == ENTRY
+    assert pinned == 0 and {p.name: p.read_text(encoding="utf-8") for p in directory.iterdir()} == before
     [row] = read_log(log)
     assert (row["key"], row["attempts"], row["last result"]) == ("street-tool", "1", "captured 20261223004012")

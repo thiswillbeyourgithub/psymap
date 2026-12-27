@@ -36,6 +36,9 @@ GEOCODE_FILE : Path
 FINESS_FILE : Path
     Versioned extract of the FINESS directory: its CMPs and CATTPs with
     address and phone (written by fetch_finess.py, read by finess_parser.py).
+SOURCES_DIR : Path
+    Versioned directory of the downloaded documents other than the Psycom
+    guides, one JSON file per department (read by pdf_sources.py).
 TRANSCRIBED_CMPS_FILE : Path
     Versioned table of the CMPs transcribed by hand from hospital web pages
     and small PDFs (read by transcribed_cmps.py, each row checked against its
@@ -101,7 +104,7 @@ GRENOBLE_STREETS_FILE : Path
     CH Alpes-Isère list (written by fetch_grenoble_streets.py, read by
     street_tables.py).
 ARCHIVE_LOG_FILE : Path
-    Git-ignored markdown log of the web pages of pdf_sources.py still waiting
+    Git-ignored markdown log of the web pages of SOURCES_DIR still waiting
     for their Wayback capture (written by `build_data.py archive`, see
     archive.py).
 WEB_DIR : Path
@@ -127,6 +130,7 @@ ANAP_RESTORED_FILE = ROOT / "data" / "anap-insee-restored.csv"
 BAN_FILE = ROOT / "data" / "ban-voies.csv"
 GEOCODE_FILE = ROOT / "data" / "geocoded-addresses.csv"
 FINESS_FILE = ROOT / "data" / "finess-cmp.csv"
+SOURCES_DIR = ROOT / "data" / "sources"
 TRANSCRIBED_CMPS_FILE = ROOT / "data" / "transcribed-cmps.csv"
 COMMUNE_CHECKS_FILE = ROOT / "data" / "commune-checks.csv"
 WEBSITES_FILE = ROOT / "data" / "websites.csv"

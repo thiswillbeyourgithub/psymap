@@ -1,0 +1,80 @@
+{
+  "sante-fr-saint-affrique-cmp-adultes-12g05": {
+    "note": "Santé.fr (ROR) pages with the sector code in their title, each confirming one structure of a sector FINESS alone gave so far: the other FINESS units of the sector stay listed after it (keep_finess). First phone of each page (the second one is the hospital switchboard).",
+    "name": "Fiche « CMP adultes de Saint-Affrique (CH Millau) » (12G05), Santé.fr, septembre 2026",
+    "title": "Santé.fr, CMP adultes de Saint-Affrique (CH Millau) (12G05)",
+    "edition": "septembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-affrique/ch-millau-psychiatrie-adulte-cmp-st-affrique/cmp-adultes-saint-affrique-12g05",
+    "archive": "https://web.archive.org/web/20260905085551id_/https://www.sante.fr/centre-medico-psychologique-cmp/saint-affrique/ch-millau-psychiatrie-adulte-cmp-st-affrique/cmp-adultes-saint-affrique-12g05",
+    "pinned": "archive",
+    "sha256": "aeb41e0759ecb1797e8ce5bcf284c4f636f8d25435e472e8087f50914150e228",
+    "file": "sante-fr-saint-affrique-cmp-adultes-12g05-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-rodez-cmp-adolescents-12i01": {
+    "name": "Fiche « CMP adolescents de Rodez (CH Rodez) » (12I01), Santé.fr, juillet 2026",
+    "title": "Santé.fr, CMP adolescents de Rodez (CH Rodez) (12I01)",
+    "edition": "juillet 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/rodez/ch-rodez-psychiatrie-adolescents-cmp-rodez/cmp-adolescents-rodez-12i01",
+    "archive": "https://web.archive.org/web/20260710145410id_/https://www.sante.fr/centre-medico-psychologique-cmp/rodez/ch-rodez-psychiatrie-adolescents-cmp-rodez/cmp-adolescents-rodez-12i01",
+    "pinned": "archive",
+    "sha256": "19cdd446624ced691fc196f41df15d377cbe2475a8c082ebb45505e64a892878",
+    "file": "sante-fr-rodez-cmp-adolescents-12i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adulte-rodez-12g01": {
+    "name": "Fiche « CMP adulte Bourran de Rodez » (12G01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte Bourran de Rodez (12G01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/rodez/ch-ste-marie-psychiatrie-adulte-cmp-bourran-rodez/cmp-adulte-rodez-12g01",
+    "archive": "https://web.archive.org/web/20261220105806id_/https://www.sante.fr/centre-medico-psychologique-cmp/rodez/ch-ste-marie-psychiatrie-adulte-cmp-bourran-rodez/cmp-adulte-rodez-12g01",
+    "pinned": "archive",
+    "sha256": "b973cde7ba635a77d32ec236bfd137a3ef471d7c28a0c87693a17c484ffa78bc",
+    "file": "sante-fr-cmp-adulte-rodez-12g01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adulte-espalion-12g02": {
+    "name": "Fiche « CMP adulte d'Espalion » (12G02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte d'Espalion (12G02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/espalion/ch-ste-marie-psychiatrie-adulte-cmp-espalion/cmp-adulte-espalion-12g02",
+    "archive": "https://web.archive.org/web/20261220105846id_/https://www.sante.fr/centre-medico-psychologique-cmp/espalion/ch-ste-marie-psychiatrie-adulte-cmp-espalion/cmp-adulte-espalion-12g02",
+    "pinned": "archive",
+    "sha256": "5075249e940f076d64a6671227f735363fbbdc82e8bc3ebc01f477c54c37e05a",
+    "file": "sante-fr-cmp-adulte-espalion-12g02-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adulte-requista-12g03": {
+    "name": "Fiche « CMP adulte de Réquista » (12G03), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte de Réquista (12G03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/requista/ch-ste-marie-psychiatrie-adulte-cmp-requista/cmp-adulte-requista-12g03",
+    "archive": "https://web.archive.org/web/20261220110026id_/https://www.sante.fr/centre-medico-psychologique-cmp/requista/ch-ste-marie-psychiatrie-adulte-cmp-requista/cmp-adulte-requista-12g03",
+    "pinned": "archive",
+    "sha256": "91c6b30858a492ddd5833dd26b25af795f965e417a1c306299843786a607d3ea",
+    "file": "sante-fr-cmp-adulte-requista-12g03-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adulte-capdenac-gare-12g04": {
+    "name": "Fiche « CMP adulte de Capdenac-Gare » (12G04), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte de Capdenac-Gare (12G04)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/capdenac-gare/ch-ste-marie-psychiatrie-adulte-cmp-capdenac-gare/cmp-adulte-capdenac-gare-12g04",
+    "archive": "https://web.archive.org/web/20261220110109id_/https://www.sante.fr/centre-medico-psychologique-cmp/capdenac-gare/ch-ste-marie-psychiatrie-adulte-cmp-capdenac-gare/cmp-adulte-capdenac-gare-12g04",
+    "pinned": "archive",
+    "sha256": "6e02859ee36b17d21e5fb58cf88794f3e75530972e54f110e353fb9cfa936993",
+    "file": "sante-fr-cmp-adulte-capdenac-gare-12g04-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-infanto-juvenile-saint-affrique-12i02": {
+    "name": "Fiche « CMP infanto-juvénile de Saint-Affrique » (12I02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP infanto-juvénile de Saint-Affrique (12I02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-affrique/ch-millau-psychiatrie-infanto-juvenile-cmp-st-affrique/cmp-infanto-juvenile-saint-affrique-12i02",
+    "archive": "https://web.archive.org/web/20261220110150id_/https://www.sante.fr/centre-medico-psychologique-cmp/saint-affrique/ch-millau-psychiatrie-infanto-juvenile-cmp-st-affrique/cmp-infanto-juvenile-saint-affrique-12i02",
+    "pinned": "archive",
+    "sha256": "80a1f700d681a251778adc11b0e0717475a2673a31fcfdf7471883607ae75899",
+    "file": "sante-fr-cmp-infanto-juvenile-saint-affrique-12i02-2026.html",
+    "keep_finess": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "nh-navarre-trouver-un-etablissement": {
+    "doc": "nh-navarre-trouver-un-etablissement: transcribed_cmps.py (Eure, web page).",
+    "note": "Eure. Le NH Navarre liste ses CMP et CATTP (adresse, téléphone) sans code de secteur ; le code vient de la commune. Le CMP adultes d'Évreux (15 rue Lépouzé) et le CATTP St Taurin sont omis : Évreux est partagée entre 27G01 et 27G02. Web page.",
+    "name": "Nouvel Hôpital de Navarre",
+    "title": "Trouver un établissement",
+    "edition": "novembre 2025",
+    "url": "https://www.nh-navarre.fr/le-nouvel-hopital-de-navarre/connaitre-le-nouvel-hopital-de-navarre/trouver-un-etablissement/",
+    "archive": "https://web.archive.org/web/20251110232231id_/https://www.nh-navarre.fr/le-nouvel-hopital-de-navarre/connaitre-le-nouvel-hopital-de-navarre/trouver-un-etablissement/",
+    "pinned": "archive",
+    "sha256": "84d3ec8977790d1bf10e613caaf13c2cc6b6205a4a936027e382b9b1533ea828",
+    "file": "nh-navarre-trouver-un-etablissement-2025.html"
+  },
+  "nhn-chiffres-cles-2025": {
+    "name": "Plaquette « Chiffres clés 2025 » du Nouvel Hôpital de Navarre, mise à jour en juin 2026",
+    "title": "Nouvel Hôpital de Navarre, chiffres clés 2025",
+    "edition": "juin 2026",
+    "url": "https://www.nh-navarre.fr/wp-content/uploads/2026/09/Plaquette-Chiffres-cles-2025-NHN-.pdf",
+    "archive_pending": true,
+    "sha256": "54aa4dde92183f4b18d85b86b36e4faf4965ad358e68d265518ef56124032631",
+    "file": "nhn-chiffres-cles-2025.pdf"
+  }
+}

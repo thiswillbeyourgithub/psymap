@@ -1,0 +1,112 @@
+{
+  "sante-mentale-ain-nous-orienter": {
+    "doc": "sante-mentale-ain-nous-orienter: transcribed_cmps.py (Ain, web page, keep_finess).",
+    "note": "Ain, Centre psychothérapique de l'Ain. La page « Nous orienter » liste les CMP par territoire, sans code : chaque CMP prend le secteur de l'unité FINESS à la même adresse. Les CMP de Ferney-Voltaire, Bellegarde et Oyonnax (enfants) n'y figurent pas, d'où keep_finess. Ardèche, CHSM de Privas : la page « Où consulter ? » liste ses CMP adultes et infanto-juvéniles, sectorisés comme les unités FINESS. Web pages.",
+    "name": "Centre psychothérapique de l'Ain (Santé mentale Ain)",
+    "title": "Nous orienter",
+    "edition": "juillet 2026",
+    "url": "https://www.sante-mentale-ain.fr/prendre-soin/nous-orienter/",
+    "archive": "https://web.archive.org/web/20260717211742id_/https://www.sante-mentale-ain.fr/prendre-soin/nous-orienter/",
+    "pinned": "archive",
+    "sha256": "ae7f90db819a6e64325dca5d07aeb6edf8e57e73bc5195a30a45ac13197cf5ad",
+    "file": "sante-mentale-ain-nous-orienter-2026.html",
+    "keep_finess": true
+  },
+  "cpa01-cmpij-ferney-voltaire": {
+    "doc": "cpa01-cmpij-ferney-voltaire, cpa01-cmpij-bellegarde, cpa01-cmpij-oyonnax, sante-fr-cmp-tournesols-reims-51i03, sante-fr-cmp-charles-perrault-reims-51i03, sante-fr-cmpea-jules-guesde-brest-29i01, sante-fr-cmp-enfants-plouzane-29i01, ch-blois-pedopsychiatrie, epsm-aube-cmp-cattg-preludes, epsm-metz-jury-cmp-devant-les-ponts: transcribed_cmps.py (Ain, Marne, Finistère, Loir-et-Cher, Aube, Moselle, web pages and a leaflet, keep_finess).",
+    "name": "Centre psychothérapique de l'Ain",
+    "title": "CMPIJ Ferney-Voltaire",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.cpa01.fr/service-offres-de-soins/cmpij-ferney-voltaire/",
+    "archive_pending": true,
+    "sha256": "463b4df36c30e24be6587134616bea0089a2bb709fcf909876449ca5916d2965",
+    "file": "cpa01-cmpij-ferney-voltaire-2026.html",
+    "keep_finess": true
+  },
+  "cpa01-cmpij-bellegarde": {
+    "name": "Centre psychothérapique de l'Ain",
+    "title": "CMPIJ Bellegarde-sur-Valserine",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.cpa01.fr/service-offres-de-soins/cmpij-bellegarde-sur-valserine/",
+    "archive_pending": true,
+    "sha256": "21ccae05711b85a07b5ea35b3152878d9f186289bca25da5e7c4084d2e73546d",
+    "file": "cpa01-cmpij-bellegarde-2026.html",
+    "keep_finess": true
+  },
+  "cpa01-cmpij-oyonnax": {
+    "name": "Centre psychothérapique de l'Ain",
+    "title": "CMPIJ Oyonnax",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.cpa01.fr/service-offres-de-soins/cmpij-oyonnax/",
+    "archive_pending": true,
+    "sha256": "441883ef41cad56f8703561e26c37a830fc1ad0af9266f3e2f6cf1b93380a14a",
+    "file": "cpa01-cmpij-oyonnax-2026.html",
+    "keep_finess": true
+  },
+  "cglpl-cpa-ain-2019": {
+    "name": "Rapport de deuxième visite du Centre psychothérapique de l'Ain (Bourg-en-Bresse) par le CGLPL, visite de juin 2019",
+    "title": "CGLPL, deuxième visite du CPA de Bourg-en-Bresse",
+    "edition": "juin 2019",
+    "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-la-deuxieme-visite-du-centre-psychotherapique-de-lain-a-bourg-en-bresse-ain.pdf",
+    "archive": "https://web.archive.org/web/20261226132053id_/https://www.cglpl.fr/app/uploads/2024/10/rapport-de-la-deuxieme-visite-du-centre-psychotherapique-de-lain-a-bourg-en-bresse-ain.pdf",
+    "pinned": "archive",
+    "sha256": "d4b94b73945f710cb26683f4bc34994410f2bdd710221668f55ac001929b4349",
+    "file": "cglpl-cpa-ain-2019.pdf"
+  },
+  "cpa01-secteur-centre-communes-p1": {
+    "doc": "cpa01-secteur-*: commune_checks.py (Ain, data/commune-checks.csv).",
+    "note": "Communes of the four adult sectors of the Centre psychotherapique de l'Ain, from the WordPress API of cpa01.fr (communes-thematic terms of the \"consultations\" posts Secteur Centre, Ouest, Est, Sud; 100 per page). Edition from the post modified date. Codes by CMP match (Bourg 01G01; Montrevel, Chatillon 01G02; Oyonnax, Ferney 01G03; Amberieu, Belley, Montluel 01G04). Condeissiat, Confort and Servignat, listed under two sectors, are skipped.",
+    "name": "« Secteur Centre », communes (page 1), Centre psychothérapique de l’Ain, secteur mis à jour en septembre 2023",
+    "title": "CPA de l’Ain, secteur Centre (01G01), communes",
+    "edition": "secteur mis à jour en septembre 2023",
+    "url": "https://www.cpa01.fr/wp-json/wp/v2/communes-thematic?post=1396&per_page=100&page=1",
+    "archive_pending": true,
+    "sha256": "4815da99660c171ff43c44cb3f913997debadb0ed99585915f560f58a834103e",
+    "file": "cpa01-secteur-centre-communes-p1.json"
+  },
+  "cpa01-secteur-est-communes-p1": {
+    "name": "« Secteur Est », communes (page 1), Centre psychothérapique de l’Ain, secteur mis à jour en septembre 2023",
+    "title": "CPA de l’Ain, secteur Est (01G03), communes",
+    "edition": "secteur mis à jour en septembre 2023",
+    "url": "https://www.cpa01.fr/wp-json/wp/v2/communes-thematic?post=1378&per_page=100&page=1",
+    "archive_pending": true,
+    "sha256": "89ca147bc2a8f94c8c12b7a826c1e9f35e05e5d0b2c90aa16e99773fe06d0541",
+    "file": "cpa01-secteur-est-communes-p1.json"
+  },
+  "cpa01-secteur-ouest-communes-p1": {
+    "name": "« Secteur Ouest », communes (page 1), Centre psychothérapique de l’Ain, secteur mis à jour en février 2026",
+    "title": "CPA de l’Ain, secteur Ouest (01G02), communes",
+    "edition": "secteur mis à jour en février 2026",
+    "url": "https://www.cpa01.fr/wp-json/wp/v2/communes-thematic?post=1372&per_page=100&page=1",
+    "archive_pending": true,
+    "sha256": "3a780e36395fadab8334f99a1218392a328658a40f2dc2ed1b628fd5fdd9baa8",
+    "file": "cpa01-secteur-ouest-communes-p1.json"
+  },
+  "cpa01-secteur-ouest-communes-p2": {
+    "name": "« Secteur Ouest », communes (page 2), Centre psychothérapique de l’Ain, secteur mis à jour en février 2026",
+    "title": "CPA de l’Ain, secteur Ouest (01G02), communes",
+    "edition": "secteur mis à jour en février 2026",
+    "url": "https://www.cpa01.fr/wp-json/wp/v2/communes-thematic?post=1372&per_page=100&page=2",
+    "archive_pending": true,
+    "sha256": "24e86a940f555c869b40ff6f7d3aa547c7fa65e7254066e7d4cc66ea3675f829",
+    "file": "cpa01-secteur-ouest-communes-p2.json"
+  },
+  "cpa01-secteur-sud-communes-p1": {
+    "name": "« Secteur Sud », communes (page 1), Centre psychothérapique de l’Ain, secteur mis à jour en septembre 2023",
+    "title": "CPA de l’Ain, secteur Sud (01G04), communes",
+    "edition": "secteur mis à jour en septembre 2023",
+    "url": "https://www.cpa01.fr/wp-json/wp/v2/communes-thematic?post=1370&per_page=100&page=1",
+    "archive_pending": true,
+    "sha256": "81ef9e633e6e8ecfcf115f710b401b4e11eeec3588301aaaeaccba9677376a54",
+    "file": "cpa01-secteur-sud-communes-p1.json"
+  },
+  "cpa01-secteur-sud-communes-p2": {
+    "name": "« Secteur Sud », communes (page 2), Centre psychothérapique de l’Ain, secteur mis à jour en septembre 2023",
+    "title": "CPA de l’Ain, secteur Sud (01G04), communes",
+    "edition": "secteur mis à jour en septembre 2023",
+    "url": "https://www.cpa01.fr/wp-json/wp/v2/communes-thematic?post=1370&per_page=100&page=2",
+    "archive_pending": true,
+    "sha256": "d9b9d733313d3f2233f050104519ec0e6661aa3a40798710a356f31bc1fa886e",
+    "file": "cpa01-secteur-sud-communes-p2.json"
+  }
+}

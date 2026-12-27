@@ -1,0 +1,58 @@
+{
+  "mdph36-cmp-departemental-pivot-chateauroux": {
+    "doc": "mdph36-cmp-departemental-pivot-chateauroux: transcribed_cmps.py (Corrèze, Indre, web page).",
+    "name": "MDPH de l'Indre",
+    "title": "Centre médico-psychologique départemental pivot de Châteauroux (CMPDP)",
+    "edition": "septembre 2025",
+    "url": "https://www.mdph36.fr/partenaire/centre-medico-psychologique-departemental-pivot-de-chateauroux-cmpdp/",
+    "archive": "https://web.archive.org/web/20250914142224id_/https://www.mdph36.fr/partenaire/centre-medico-psychologique-departemental-pivot-de-chateauroux-cmpdp/",
+    "pinned": "archive",
+    "sha256": "aca797c6070ef07b405f5457000161c7725cc75512e7bbb116711d18d7edb4a2",
+    "file": "mdph36-cmp-departemental-pivot-chateauroux-2025.html",
+    "keep_finess": true
+  },
+  "ch-chateauroux-le-blanc-psychiatrie-infanto-juvenile": {
+    "doc": "ch-chateauroux-le-blanc-psychiatrie-infanto-juvenile: transcribed_cmps.py (Corrèze, Indre, web page).",
+    "name": "CH Châteauroux-Le Blanc",
+    "title": "Psychiatrie infanto-juvénile (S.P.I.J)",
+    "edition": "juin 2025",
+    "url": "https://www.ch-chateauroux-leblanc.fr/offresoinsch/16/psychiatrie-infanto-juvenile-s-p-i-j-",
+    "archive": "https://web.archive.org/web/20250621105328id_/https://www.ch-chateauroux-leblanc.fr/offresoinsch/16/psychiatrie-infanto-juvenile-s-p-i-j-",
+    "pinned": "archive",
+    "sha256": "72caabdf7b1c0d757a017606cc24ee5bbad93c277497f1d1a543528a2965a98c",
+    "file": "ch-chateauroux-le-blanc-psychiatrie-infanto-juvenile-2025.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-la-chatre-36g03": {
+    "name": "Fiche « CMP adultes La Châtre » (36G03), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes La Châtre (36G03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/la-chatre/ch-chateauroux-site-de-la-chatre/cmp-la-chatre",
+    "archive": "https://web.archive.org/web/20261223000329id_/https://www.sante.fr/centre-hospitalier-ch/la-chatre/ch-chateauroux-site-de-la-chatre/cmp-la-chatre",
+    "pinned": "archive",
+    "sha256": "04aecd101c9dfa6bc8da2a21cc1ee74e728bbb8e01ec30d83670d36e61567832",
+    "file": "sante-fr-cmp-la-chatre-36g03-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-valencay-36g02": {
+    "name": "Fiche « CMP adultes de Valençay », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes de Valençay (36G02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/valencay/cmp-adultes-valencay/cmp",
+    "archive": "https://web.archive.org/web/20261224052413id_/https://www.sante.fr/centre-medico-psychologique-cmp/valencay/cmp-adultes-valencay/cmp",
+    "pinned": "archive",
+    "sha256": "1b43f2e41f2a19cbb6cce9a05a5751905a8b696d943801b12fb74b98d52e0c32",
+    "file": "sante-fr-cmp-adultes-valencay-36g02-2026.html",
+    "keep_finess": true
+  },
+  "cglpl-ch-chateauroux-2022": {
+    "name": "« Rapport de visite du centre hospitalier de Châteauroux-Le Blanc (Indre) », CGLPL, octobre 2024 (visite de janvier 2022)",
+    "title": "CGLPL, CH de Châteauroux-Le Blanc",
+    "edition": "octobre 2024",
+    "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-hospitalier-de-chateauroux-le-blanc-indre.pdf",
+    "archive": "https://web.archive.org/web/20261226031800id_/https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-hospitalier-de-chateauroux-le-blanc-indre.pdf",
+    "pinned": "archive",
+    "sha256": "c9fdc31c3614eedc9d0cf5f441901bee418771ffb053065c9ba3a72bbd19f4a6",
+    "file": "cglpl-ch-chateauroux-2022.pdf"
+  }
+}

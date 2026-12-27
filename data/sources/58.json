@@ -1,0 +1,45 @@
+{
+  "chpl-cartes-adresses-secteurs": {
+    "doc": "chpl-cartes-adresses-secteurs: transcribed_cmps.py (Nièvre).",
+    "note": "Nièvre, CH Pierre Lôo. Its map of the north sector (page 5) gives the CMPs of Cosne, Clamecy, Varzy, Corbigny and La Charité, all towns of 58G01 only on the ANAP map. The addresses have a postcode but no town, which the CMP names give. Nevers is split between 58G01 and 58G04. Page 6, the \"secteur Nevers\", gives the CMP of Nevers, tied to 58G04, the ANAP sector made of the commune of Nevers alone. Its map draws that sector over the Nevers suburbs too, the communes of 58G02 on the ANAP map, so the same CMP serves 58G02. Page 7, the \"secteur Sud\", gives the CMPs and antennas of Guérigny, Châtillon-en-Bazois, Château-Chinon, Imphy, Luzy, Saint-Pierre-le-Moûtier and Decize, all towns of 58G03 on the ANAP map.",
+    "name": "« Cartes et adresses des secteurs », CH Pierre Lôo (La Charité-sur-Loire), mai 2024",
+    "title": "CH Pierre Lôo, cartes et adresses des secteurs",
+    "edition": "mai 2024",
+    "url": "https://ghtnievre.fr/sites/default/files/media/2024-05/CHPL-Cartes&adressesSecteurs-013(X).pdf",
+    "archive": "https://web.archive.org/web/20261219065542id_/https://ghtnievre.fr/sites/default/files/media/2024-05/CHPL-Cartes&adressesSecteurs-013(X).pdf",
+    "sha256": "dbddeda402ea98d5d59596890e032fa49814126685a3e23043283f3ca15fa9af",
+    "file": "chpl-cartes-adresses-secteurs-2024.pdf"
+  },
+  "ch-nevers-psychiatrie": {
+    "doc": "ch-nevers-psychiatrie: transcribed_cmps.py (Nièvre, web page).",
+    "note": "Nièvre, CH de Nevers (GHT Nièvre), page psychiatrie : CMPEA du secteur enfants 58I01 (Decize, Moulins-Engilbert, Nevers, Clamecy, Cosne-sur-Loire). Web page.",
+    "name": "CH de Nevers",
+    "title": "Psychiatrie",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-nevers.fr/fr/psychiatrie",
+    "archive": "https://web.archive.org/web/20261219192357id_/https://www.ch-nevers.fr/fr/psychiatrie",
+    "pinned": "archive",
+    "sha256": "b34a938625530c828c1049da8f65ca245b1c82ebad7a17c2398593cddd193567",
+    "file": "ch-nevers-psychiatrie-2026.html"
+  },
+  "pe-chpl58-2026": {
+    "name": "Projet d'établissement 2026-2030 du CH Pierre Lôo (Nièvre)",
+    "title": "CH Pierre Lôo, projet d'établissement 2026-2030",
+    "edition": "décembre 2025",
+    "url": "https://www.ch-nevers.fr/sites/default/files/media/2025-12/pe_2026-2030_-_016_l.pdf",
+    "archive": "https://web.archive.org/web/20261226032846id_/https://www.ch-nevers.fr/sites/default/files/media/2025-12/pe_2026-2030_-_016_l.pdf",
+    "pinned": "archive",
+    "sha256": "e255ef5cad7413a4fa3fc468f3f1b760854e321e37b64caa46e5f96c77572958",
+    "file": "pe-chpl58-2026.pdf"
+  },
+  "ptsm58-2019": {
+    "name": "Projet territorial de santé mentale de la Nièvre, novembre 2019",
+    "title": "PTSM 58",
+    "edition": "novembre 2019",
+    "url": "https://www.bourgogne-franche-comte.ars.sante.fr/system/files/2019-11/PTSM58_nov2019.pdf",
+    "archive": "https://web.archive.org/web/20261226032959id_/https://www.bourgogne-franche-comte.ars.sante.fr/system/files/2019-11/PTSM58_nov2019.pdf",
+    "pinned": "archive",
+    "sha256": "6f1a234074172ddb75478717e31776ccffe210564b63cd80bbb74d1965064d0a",
+    "file": "ptsm58-2019.pdf"
+  }
+}

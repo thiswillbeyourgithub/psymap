@@ -1,0 +1,68 @@
+{
+  "crc-epsm-guadeloupe": {
+    "note": "Chambre régionale des comptes, report on the EPSM de Guadeloupe: the communes of each adult sector (graph 3, page 31) and the child sectors (page 15, map page 106). Wayback capture pending.",
+    "name": "Rapport d'observations définitives de la Chambre régionale des comptes sur l'EPSM de Guadeloupe",
+    "title": "CRC Guadeloupe, EPSM de Guadeloupe",
+    "edition": "délibéré le 17 octobre 2025, publié en mars 2026",
+    "url": "https://www.ccomptes.fr/sites/default/files/2026-03/RAN2026-0006.pdf",
+    "archive": "https://web.archive.org/web/20261223011253id_/https://www.ccomptes.fr/sites/default/files/2026-03/RAN2026-0006.pdf",
+    "pinned": "archive",
+    "sha256": "9b690befd75ada8d802c1cff16226fd56fba0e399b61056c2a0b3fdc76b2a760",
+    "file": "crc-epsm-guadeloupe-2026.pdf"
+  },
+  "epsm-guadeloupe-adulte": {
+    "doc": "epsm-guadeloupe-adulte, epsm-guadeloupe-infanto: transcribed_cmps.py (Guadeloupe, web pages). epsm-guadeloupe-adulte: commune_checks.py too (the « Communes desservies » of 96G01 to 96G05, « les Saintes » and « Marie-Galante » read as their communes; data/commune-checks.csv).",
+    "note": "EPSM de Guadeloupe, adult and child care pages: the CMPs of its six adult sectors (96G01-96G06) and two child ones (96I01, 96I02). The Port-Louis health centre and the Désirade dispensary of 96G06 are not CMPs.",
+    "name": "« L'offre de soins en psychiatrie adulte », site de l'EPSM de Guadeloupe, décembre 2026",
+    "title": "EPSM de Guadeloupe, psychiatrie adulte",
+    "edition": "décembre 2026",
+    "url": "https://epsm-guadeloupe.fr/loffre-de-soins-en-psychiatrie-adulte/",
+    "archive": "https://web.archive.org/web/20261205174618id_/https://epsm-guadeloupe.fr/loffre-de-soins-en-psychiatrie-adulte/",
+    "pinned": "archive",
+    "sha256": "7303cacd0715d2667cb53cb51471663571b82e72906aaef3c5fb9c78e1dd2e2a",
+    "file": "epsm-guadeloupe-adulte-2026.html"
+  },
+  "epsm-guadeloupe-livret-2025": {
+    "doc": "epsm-guadeloupe-livret-2025: commune_checks.py (EPSM de la Guadeloupe welcome booklet, June 2025, « Secteur 96G0x ... communes desservies » pages 15 to 22, the only source naming Morne-à-l'Eau in 96G06; data/commune-checks.csv).",
+    "name": "« Livret d'accueil », EPSM de la Guadeloupe, juin 2025",
+    "title": "EPSM de la Guadeloupe, livret d'accueil",
+    "edition": "juin 2025",
+    "url": "https://epsm-guadeloupe.fr/wp-content/uploads/2025/07/Livret-daccueil-EPSMG.pdf",
+    "archive": "https://web.archive.org/web/20261227002427id_/https://epsm-guadeloupe.fr/wp-content/uploads/2025/07/Livret-daccueil-EPSMG.pdf",
+    "pinned": "archive",
+    "sha256": "7e815e7043ecb0ddc5e74318e05ef6452567a6e1a5157831de0c5660312dbbb6",
+    "file": "epsm-guadeloupe-livret-2025.pdf"
+  },
+  "onisep-guadeloupe-ebep-2018": {
+    "doc": "onisep-guadeloupe-ebep-2018: commune_checks.py (Onisep guide « Scolariser les élèves à besoins éducatifs particuliers » of the académie de Guadeloupe, December 2018, p47: communes per child CMP, tied to 96I01 and 96I02 through the CMPs of epsm-guadeloupe-infanto; « Les Saintes » and « Marie-Galante » read as their communes, « Dehaies » is Deshaies; data/commune-checks.csv).",
+    "name": "guide Onisep « Scolariser les élèves à besoins éducatifs particuliers » en Guadeloupe, académie de Guadeloupe, décembre 2018",
+    "title": "Guide EBEP Onisep Guadeloupe",
+    "edition": "décembre 2018",
+    "url": "https://www.ac-guadeloupe.fr/sites/default/files/documents/www_guideebepmodif.pdf",
+    "archive": "https://web.archive.org/web/20261227002512id_/https://www.ac-guadeloupe.fr/sites/default/files/documents/www_guideebepmodif.pdf",
+    "pinned": "archive",
+    "sha256": "bd51f70c21ef945588ffca1a48fc5a52756db95c04a177d2fae7d5b86f3d5e5d",
+    "file": "onisep-guadeloupe-ebep-2018.pdf"
+  },
+  "epsm-guadeloupe-infanto": {
+    "name": "« L'offre de soins en psychiatrie infanto-juvénile », site de l'EPSM de Guadeloupe, novembre 2026",
+    "title": "EPSM de Guadeloupe, psychiatrie infanto-juvénile",
+    "edition": "novembre 2026",
+    "url": "https://epsm-guadeloupe.fr/loffre-de-soins-en-psychiatrie-infanto-juvenile/",
+    "archive": "https://web.archive.org/web/20261130150713id_/https://epsm-guadeloupe.fr/loffre-de-soins-en-psychiatrie-infanto-juvenile/",
+    "pinned": "archive",
+    "sha256": "45e8b4c2e67fbd28caea3a19d01d35773015cc56dfd47ba39bc2a767c0e8df97",
+    "file": "epsm-guadeloupe-infanto-2026.html"
+  },
+  "ars-guadeloupe-carte-2018": {
+    "doc": "ars-guadeloupe-carte-2018: commune_checks.py (« La sectorisation psychiatrique en Guadeloupe », DIM of the EPSM de la Guadeloupe, July 2018, published by ARS Guadeloupe, p1 with a text layer: each block « EPSM-G: Secteur 96G0n » then its communes, « Les Saintes » and « Marie-Galante » read as their communes; 96G06 lacks Morne-à-l'Eau, named only by its CMP; data/commune-checks.csv).",
+    "name": "ARS Guadeloupe, EPSM de la Guadeloupe",
+    "title": "La sectorisation psychiatrique en Guadeloupe",
+    "edition": "juillet 2018",
+    "url": "https://www.guadeloupe.ars.sante.fr/media/28889/download",
+    "archive": "https://web.archive.org/web/20261226141014id_/https://www.guadeloupe.ars.sante.fr/media/28889/download",
+    "pinned": "archive",
+    "sha256": "0e0f7c179bd0f466a39f389374ed8bc8dfed3492369ca9175f240a71a4e40ef2",
+    "file": "ars-guadeloupe-carte-2018.pdf"
+  }
+}

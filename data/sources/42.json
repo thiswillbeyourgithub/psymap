@@ -1,0 +1,181 @@
+{
+  "ch-roanne-psychiatrie-adulte": {
+    "doc": "ch-roanne-psychiatrie-adulte: transcribed_cmps.py (Loire, a web page).",
+    "note": "Loire, CH de Roanne. Its adult psychiatry page gives one CMP, with a phone for its \"secteur 1\" and \"secteur 2\": its two adult sectors, 42G01 and 42G02, on the ANAP map. The page gives the CMP entrance without postcode; the hospital is in Roanne.",
+    "name": "Page « Psychiatrie adulte », site du CH de Roanne, décembre 2026",
+    "title": "CH de Roanne, psychiatrie adulte",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-roanne.fr/annuaire/annuaire-des-services/service-30-psychiatrie-adulte.html",
+    "archive": "https://web.archive.org/web/20261219071312id_/https://www.ch-roanne.fr/annuaire/annuaire-des-services/service-30-psychiatrie-adulte.html",
+    "pinned": "archive",
+    "sha256": "d1d9e7d17dbbb66ff420fa09fa0356602b4f7b1e03c58892169aeda7ff6b3885",
+    "file": "ch-roanne-psychiatrie-adulte-2026.html"
+  },
+  "chu-saint-etienne-psy-gier": {
+    "doc": "chu-saint-etienne-psy-gier: transcribed_cmps.py (Loire, web page).",
+    "note": "Loire, CHU de Saint-Étienne: page of its psychiatry sector GIER. Its CMP is in Saint-Chamond (42G11 on the ANAP map, and FINESS codes it 42g11); its CATTP and mobile team are in Rive-de-Gier, a commune of 42G08.",
+    "name": "Page « Psychiatrie Secteur GIER, pour une consultation », CHU de Saint-Étienne, mars 2025",
+    "title": "CHU de Saint-Étienne, psychiatrie secteur Gier",
+    "edition": "mars 2025",
+    "url": "https://www.chu-st-etienne.fr/Offre_De_Soins/Psy_GIER/Consultation",
+    "archive": "https://web.archive.org/web/20251014230034id_/https://www.chu-st-etienne.fr/Offre_De_Soins/Psy_GIER/Consultation",
+    "pinned": "archive",
+    "sha256": "5489e69f0efcc3d37ce760b31a430b55a77ddce0ac3c9d85c711a1f974387050",
+    "file": "chu-saint-etienne-psy-gier-2025.html"
+  },
+  "sante-fr-saint-etienne-cattp-dupuytren-42g06": {
+    "name": "Fiche « Cattp dupuytren (42g06) », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP Dupuytren Saint-Étienne (42G06)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/saint-etienne/cattp-adultes-saint-etienne/cattp-dupuytren-42g06",
+    "archive": "https://web.archive.org/web/20261220103302id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/saint-etienne/cattp-adultes-saint-etienne/cattp-dupuytren-42g06",
+    "pinned": "archive",
+    "sha256": "fcf7d27663850f1a5edf99339068e4da659914d20445d09ae7dc775a33df2c69",
+    "file": "sante-fr-saint-etienne-cattp-dupuytren-42g06-2026.html"
+  },
+  "sante-fr-boen-cmp-adultes-42g03": {
+    "note": "Santé.fr (ROR) pages, each confirming one structure of a sector FINESS alone gave so far: the other FINESS units of the sector stay listed after it (keep_finess). First phone of each page (the second one, when there is one, is the hospital switchboard).",
+    "name": "Fiche « CMP adultes de Boën-sur-Lignon (CH Forez) » (42G03), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes de Boën-sur-Lignon (CH Forez) (42G03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/boen-sur-lignon/cmp-adultes-boen-sur-lignon/cmp-boen-42g03",
+    "archive": "https://web.archive.org/web/20261220103542id_/https://www.sante.fr/centre-medico-psychologique-cmp/boen-sur-lignon/cmp-adultes-boen-sur-lignon/cmp-boen-42g03",
+    "pinned": "archive",
+    "sha256": "b7ba52f0f988975bfefd6a6513416a3e97c9b528315e15371c995c4cd73767c0",
+    "file": "sante-fr-boen-cmp-adultes-42g03-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-feurs-cmp-adultes-42g04": {
+    "name": "Fiche « CMP adultes de Feurs (CH Forez) » (42G04), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes de Feurs (CH Forez) (42G04)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/feurs/cmp-adultes-feurs/cmp-adulte-feurs-42g04",
+    "archive": "https://web.archive.org/web/20261220103706id_/https://www.sante.fr/centre-medico-psychologique-cmp/feurs/cmp-adultes-feurs/cmp-adulte-feurs-42g04",
+    "pinned": "archive",
+    "sha256": "cb172a67bc814d17d3f28b874370bd4332e4ff1d35c5592e6761e9197aaa59ae",
+    "file": "sante-fr-feurs-cmp-adultes-42g04-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-veauche-cmp-adultes-42g04": {
+    "name": "Fiche « CMP adultes de Veauche (CH Forez) » (42G04), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes de Veauche (CH Forez) (42G04)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/veauche/cmp-adultes-veauche/cmp-veauche-42g04",
+    "archive": "https://web.archive.org/web/20261220103625id_/https://www.sante.fr/centre-medico-psychologique-cmp/veauche/cmp-adultes-veauche/cmp-veauche-42g04",
+    "pinned": "archive",
+    "sha256": "2ded36309547e36b434bf028d19d9a7b830e70c96289258d80aaf4a03310421d",
+    "file": "sante-fr-veauche-cmp-adultes-42g04-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-consult-42g05": {
+    "name": "Fiche « CMP adultes de Firminy » (42G05), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes de Firminy (42G05)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/firminy/cmp-adultes-firminy/cmp-consult-42g05",
+    "archive": "https://web.archive.org/web/20261220113957id_/https://www.sante.fr/centre-medico-psychologique-cmp/firminy/cmp-adultes-firminy/cmp-consult-42g05",
+    "pinned": "archive",
+    "sha256": "d7419c207440ddedeb40de4ed118efe600a6448088e8ae768acd3360761ee8d1",
+    "file": "sante-fr-cmp-consult-42g05-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-42g07": {
+    "name": "Fiche « CMP d'Andrézieux-Bouthéon » (42G07), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP d'Andrézieux-Bouthéon (42G07)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/andrezieux-boutheon/psy-plaine-cmp-andrezieux/cmp-42g07",
+    "archive": "https://web.archive.org/web/20261220114042id_/https://www.sante.fr/centre-medico-psychologique-cmp/andrezieux-boutheon/psy-plaine-cmp-andrezieux/cmp-42g07",
+    "pinned": "archive",
+    "sha256": "56b028448b906e442afdbdee04be278a3618cf64ecaf80abc590351503280ca0",
+    "file": "sante-fr-cmp-42g07-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-centre-medico-psychologique-cmp-les-iris-42i01": {
+    "name": "Fiche « CMP enfants et adolescents Les Iris (Roanne) » (42I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants et adolescents Les Iris (Roanne) (42I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/roanne/cmp-infanto-juvenile-les-iris-roanne/centre-medico-psychologique-cmp-les-iris-42i01",
+    "archive": "https://web.archive.org/web/20261220114124id_/https://www.sante.fr/centre-medico-psychologique-cmp/roanne/cmp-infanto-juvenile-les-iris-roanne/centre-medico-psychologique-cmp-les-iris-42i01",
+    "pinned": "archive",
+    "sha256": "34209227fd16757a4814b700c52b5eb2271d9a93e4e10a2b7a9e1bd6580fedaf",
+    "file": "sante-fr-centre-medico-psychologique-cmp-les-iris-42i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-42i02": {
+    "name": "Fiche « CMP-CATTP infanto-juvénile de Montbrison » (42I02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP-CATTP infanto-juvénile de Montbrison (42I02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/montbrison/cmpcattp-infanto-juvenile-montbrison/cmp-42i02",
+    "archive": "https://web.archive.org/web/20261220114204id_/https://www.sante.fr/centre-medico-psychologique-cmp/montbrison/cmpcattp-infanto-juvenile-montbrison/cmp-42i02",
+    "pinned": "archive",
+    "sha256": "50fda52802ca82523c93000abeb5ea517bee51e1048dfeada4cdfa6516cb3d58",
+    "file": "sante-fr-cmp-42i02-2026.html",
+    "keep_finess": true
+  },
+  "ch-forez-pedopsychiatrie": {
+    "doc": "ch-forez-pedopsychiatrie: transcribed_cmps.py (Loire, child structures of 42I02, web page).",
+    "note": "Loire, CH du Forez: child psychiatry of Feurs and Montbrison (42I02). FINESS gives the Feurs CMP rue Camille Pariat, without phone.",
+    "name": "Page « Psychiatrie enfant : CATTP, CMP, CTP », CH du Forez, mars 2026",
+    "title": "CH du Forez, psychiatrie de l'enfant",
+    "edition": "mars 2026",
+    "url": "https://www.ch-forez.fr/patient-visiteur/nos-poles-et-services/pole-mere-enfant/psychiatrie-enfant-cattp-cmp-ctp/",
+    "archive_pending": true,
+    "sha256": "f2787ba624c5cef22e19f2bdb6f9ec713f21d7b6983d3aa6decb33a15dc39ed2",
+    "file": "ch-forez-pedopsychiatrie-2026.html"
+  },
+  "ch-roanne-pedopsychiatrie": {
+    "doc": "ch-roanne-pedopsychiatrie: transcribed_cmps.py (Loire, child structures of 42I01, web page).",
+    "note": "Loire, CH de Roanne: child psychiatry of Roanne (42I01).",
+    "name": "Page « Psychiatrie de l'enfant et de l'adolescent », CH de Roanne, consultée en décembre 2026",
+    "title": "CH de Roanne, psychiatrie de l'enfant et de l'adolescent",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-roanne.fr/service-31-psychiatrie-de-l-enfant-de-l-adolescent.html",
+    "archive_pending": true,
+    "sha256": "b62fda2a091854ab96058cdde9dd991b07d4a5df613f13e9d466a9b4be1ea8e1",
+    "file": "ch-roanne-pedopsychiatrie-2026.html"
+  },
+  "sante-fr-secteur-pedo-psy-andrezieux-42i03": {
+    "name": "Fiche « CMP de pédopsychiatrie d'Andrézieux-Bouthéon (CHU de Saint-Étienne) », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP de pédopsychiatrie d'Andrézieux-Bouthéon (CHU de Saint-Étienne) (42I03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/andrezieux-boutheon/secteur-pedo-psy-bv/secteur-pedo-psy-bv",
+    "archive": "https://web.archive.org/web/20261224051547id_/https://www.sante.fr/centre-medico-psychologique-cmp/andrezieux-boutheon/secteur-pedo-psy-bv/secteur-pedo-psy-bv",
+    "pinned": "archive",
+    "sha256": "be4c3c8959823360927ab7eb84c241c719951fa12319e666103d36d6e2326507",
+    "file": "sante-fr-secteur-pedo-psy-andrezieux-42i03-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-cattp-infanto-juvenile-saint-chamond-42i04": {
+    "name": "Fiche « CMP-CATTP infanto-juvénile de Saint-Chamond (CHU de Saint-Étienne) », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP-CATTP infanto-juvénile de Saint-Chamond (CHU de Saint-Étienne) (42I04)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-chamond/cmpcattp-infanto-juvenile-saint-chamond/cmp-42i03",
+    "archive": "https://web.archive.org/web/20261224051623id_/https://www.sante.fr/centre-medico-psychologique-cmp/saint-chamond/cmpcattp-infanto-juvenile-saint-chamond/cmp-42i03",
+    "pinned": "archive",
+    "sha256": "72af65aa00e7a6199cee1f31c015f05838d2c1ca5cafa648c4a188243b68829f",
+    "file": "sante-fr-cmp-cattp-infanto-juvenile-saint-chamond-42i04-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-saint-chamond-42g11": {
+    "name": "Fiche « CMP adultes de Saint-Chamond (CHU de Saint-Étienne) », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes de Saint-Chamond (CHU de Saint-Étienne) (42G11)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-chamond/cmp-adultes-saint-chamond/cmp-consult-42g08",
+    "archive": "https://web.archive.org/web/20261224052035id_/https://www.sante.fr/centre-medico-psychologique-cmp/saint-chamond/cmp-adultes-saint-chamond/cmp-consult-42g08",
+    "pinned": "archive",
+    "sha256": "1ebe4f046a1bee61651fcad8581dd88e2102b7e5efb51d737672fc5b9e4f39cc",
+    "file": "sante-fr-cmp-adultes-saint-chamond-42g11-2026.html",
+    "keep_finess": true
+  },
+  "chu-saint-etienne-cmp-andrezieux-2024": {
+    "note": "Saint-Étienne 42G10 (CHU): the CHU names its sectors Plaine, Gier, Ondaine and Saint-Étienne, never 42Gxx. Its page « Psychiatrie secteur La Plaine » (data of 8 November 2024, Wayback 20250713231253 of https://www.chu-st-etienne.fr/Offre_De_Soins/Psy_Plaine/Presentation) lists « St Priest-en-Jarez, Villars, Sorbier, La Talaudière, Andrézieux, St Jean Bonnefonds, St Just St Rambert »: the ANAP communes of 42G07 (Andrézieux, Villars, Saint-Just-Saint-Rambert) and 42G10 (Saint-Priest-en-Jarez, Sorbiers, La Talaudière, Saint-Jean-Bonnefonds), so its CMP, on this June 2024 leaflet, serves 42G10 too. keep_finess.",
+    "name": "Plaquette « Centre médico-psychologique Andrézieux-Bouthéon », pôle psychiatrie secteur Plaine, CHU de Saint-Étienne, juin 2024",
+    "title": "CHU de Saint-Étienne, CMP Andrézieux-Bouthéon",
+    "edition": "juin 2024",
+    "url": "https://www.chu-st-etienne.fr/Offre_de_Soins/Psychiatrie/Plaquette%20cmp%20andrezieux%20boutheon.pdf",
+    "archive": "https://web.archive.org/web/20261224052652id_/https://www.chu-st-etienne.fr/Offre_de_Soins/Psychiatrie/Plaquette%20cmp%20andrezieux%20boutheon.pdf",
+    "pinned": "archive",
+    "sha256": "91207423a73243be96473d0d06ff02e8f6d14c309cf7c54b05cae3aad178f281",
+    "file": "chu-saint-etienne-cmp-andrezieux-2024.pdf",
+    "keep_finess": true
+  }
+}

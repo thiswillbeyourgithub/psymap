@@ -1,0 +1,100 @@
+{
+  "sante-fr-cherbourg-cattp-la-glacerie-50g01": {
+    "name": "Fiche « CATTP La Glacerie 50g01 FBS » de la Fondation Bon Sauveur de la Manche, Santé.fr, juillet 2026",
+    "title": "Santé.fr, CATTP La Glacerie (50G01)",
+    "edition": "juillet 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/cherbourg-en-cotentin/cattp-la-glacerie-50g01-fbs",
+    "archive": "https://web.archive.org/web/20260711122844id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/cherbourg-en-cotentin/cattp-la-glacerie-50g01-fbs",
+    "pinned": "archive",
+    "sha256": "91f1f65e4998c72456663e390427262f6d6e83ba8baf40501dc2e7be56747bdf",
+    "file": "sante-fr-cherbourg-cattp-la-glacerie-50g01-2026.html"
+  },
+  "sante-fr-cmp-lessay-50g02-fbs-picauville-50g02": {
+    "name": "Fiche « CMP de Lessay (Fondation Bon Sauveur de Picauville) » (50G02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP de Lessay (Fondation Bon Sauveur de Picauville) (50G02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lessay/cmp-lessay-50g02-fbs-picauville",
+    "archive": "https://web.archive.org/web/20261220114742id_/https://www.sante.fr/centre-medico-psychologique-cmp/lessay/cmp-lessay-50g02-fbs-picauville",
+    "pinned": "archive",
+    "sha256": "0d0bc89e5ed825dd3414a8d72d0a1739c1e98651c540c8564d9ddd581572c7e8",
+    "file": "sante-fr-cmp-lessay-50g02-fbs-picauville-50g02-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-l-de-ferjol-50g05-fbs-manche-50g05": {
+    "name": "Fiche « CMP Lasthénie de Ferjol de Coutances (Fondation Bon Sauveur de la Manche) » (50G05), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP Lasthénie de Ferjol de Coutances (Fondation Bon Sauveur de la Manche) (50G05)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/coutances/cmp-l-de-ferjol-50g05-fbs-manche",
+    "archive": "https://web.archive.org/web/20261220114822id_/https://www.sante.fr/centre-medico-psychologique-cmp/coutances/cmp-l-de-ferjol-50g05-fbs-manche",
+    "pinned": "archive",
+    "sha256": "96a24359009a2bae542cb8c130a6a4890a57d9046a5080d356575edcfd65dfef",
+    "file": "sante-fr-cmp-l-de-ferjol-50g05-fbs-manche-50g05-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-inters-50g06-07-ch-de-lestran-50g06": {
+    "name": "Fiche « CMP intersectoriel de Pontorson (CH de l'Estran) » (50G06), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP intersectoriel de Pontorson (CH de l'Estran) (50G06)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/pontorson/cmp-inters-50g06-07-ch-de-lestran",
+    "archive": "https://web.archive.org/web/20261220114903id_/https://www.sante.fr/centre-medico-psychologique-cmp/pontorson/cmp-inters-50g06-07-ch-de-lestran",
+    "pinned": "archive",
+    "sha256": "6fbfcaf5fcbb3be05d277b8dcb5e87b3a692a82bbf75e6528a989c327de68508",
+    "file": "sante-fr-cmp-inters-50g06-07-ch-de-lestran-50g06-2026.html",
+    "keep_finess": true
+  },
+  "fbs-manche-cmp-adultes": {
+    "doc": "fbs-manche-cmp-adultes, fbs-manche-temps-partiel-adultes, fbs-manche-cmp-enfants, ch-estran-cmp-adultes-2023: transcribed_cmps.py (Manche, web pages and PDF).",
+    "note": "Manche. Fondation Bon Sauveur (pages CMP et temps partiel adultes, CMP enfants) et CH de l'Estran (plaquette des CMP adultes, avril 2023), sans secteur : code du secteur de la commune. Carentan, partagée en adultes, n'est reprise qu'en enfants (50I01) ; la plaquette enfants de l'Estran (2021) est trop ancienne. Web pages and PDF.",
+    "name": "Fondation Bon Sauveur de la Manche",
+    "title": "Centres médico-psychologiques (psychiatrie adulte)",
+    "edition": "avril 2026",
+    "url": "https://www.fbs50.fr/psychiatrie-adulte/centres-medico-psychologiques/",
+    "archive": "https://web.archive.org/web/20260411084723id_/https://www.fbs50.fr/psychiatrie-adulte/centres-medico-psychologiques/",
+    "pinned": "archive",
+    "sha256": "01b6f1a77b3b4445ed67f501c9e22284facf94170839d6ae496d18c395a62524",
+    "file": "fbs-manche-cmp-adultes-2026.html"
+  },
+  "fbs-manche-temps-partiel-adultes": {
+    "name": "Fondation Bon Sauveur de la Manche",
+    "title": "Activités et soins à temps partiel (psychiatrie adulte)",
+    "edition": "avril 2026",
+    "url": "https://www.fbs50.fr/psychiatrie-adulte/activites-et-soins-a-temps-partiel/",
+    "archive": "https://web.archive.org/web/20260411083141id_/https://www.fbs50.fr/psychiatrie-adulte/activites-et-soins-a-temps-partiel/",
+    "pinned": "archive",
+    "sha256": "e7b3fdae8b47be4935d9c89984caead86451381bbea248d643254bafbb6ec512",
+    "file": "fbs-manche-temps-partiel-adultes-2026.html"
+  },
+  "fbs-manche-cmp-enfants": {
+    "name": "Fondation Bon Sauveur de la Manche",
+    "title": "Centres médico-psychologiques (pédopsychiatrie)",
+    "edition": "mars 2026",
+    "url": "https://www.fbs50.fr/pedopsychiatrie/centres-medico-psychologiques/",
+    "archive": "https://web.archive.org/web/20260309154739id_/https://www.fbs50.fr/pedopsychiatrie/centres-medico-psychologiques/",
+    "pinned": "archive",
+    "sha256": "fc6a79867d6ed378df8eea2615dcdd04df6b3d0ce70c61575bc6fec6fa24355e",
+    "file": "fbs-manche-cmp-enfants-2026.html"
+  },
+  "ch-estran-cmp-adultes-2023": {
+    "name": "CH de l'Estran",
+    "title": "Les CMP adultes (plaquette)",
+    "edition": "avril 2023",
+    "url": "https://www.ch-estran.fr/wp-content/uploads/2023/05/plaquette-CMP-PSMA-avril-2023-V2-internet.pdf",
+    "archive": "https://web.archive.org/web/20240715034909id_/https://www.ch-estran.fr/wp-content/uploads/2023/05/plaquette-CMP-PSMA-avril-2023-V2-internet.pdf",
+    "pinned": "archive",
+    "sha256": "62b9116d60b8f0b8d0591ddb7ac932b18b5c693a2ab6b9dcf1e7c52b23e73a23",
+    "file": "ch-estran-cmp-adultes-2023.pdf"
+  },
+  "ch-estran-psmea": {
+    "doc": "ch-estran-psmea: transcribed_cmps.py (Manche, a leaflet, keep_finess).",
+    "note": "Leaflet of the child and adolescent mental health pole (PSMEA) of the CH de l'Estran, July 2026 (Wayback capture pending). It gives no sector code: the CH de l'Estran runs the single child sector 50I03, which the ANAP gives to all these communes. FINESS units kept (keep_finess), FINESS also lists the CATTPs.",
+    "name": "Plaquette « Pôle santé mentale enfants et adolescents », CH de l'Estran, juillet 2026",
+    "title": "CH de l'Estran, pôle santé mentale enfants et adolescents",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-estran.fr/wp-content/uploads/2026/09/plaquette-pole-psmea-juillet-2026-VF.pdf",
+    "archive": "https://web.archive.org/web/20261225014643id_/https://www.ch-estran.fr/wp-content/uploads/2026/09/plaquette-pole-psmea-juillet-2026-VF.pdf",
+    "pinned": "archive",
+    "sha256": "ce3b98467df233404044802f9351d6f096baeb6860a97224192a5b96afa16339",
+    "file": "ch-estran-psmea-2026.pdf",
+    "keep_finess": true
+  }
+}

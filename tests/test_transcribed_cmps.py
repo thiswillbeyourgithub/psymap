@@ -63,23 +63,6 @@ def test_phoneless_rows_take_the_finess_phone(france: dict) -> None:
         assert st and all(s["p"] and FINESS_PHONE_NOTE in s["note"] for s in st), c
 
 
-def test_source_keys_are_unique() -> None:
-    """A key written twice in PDF_SOURCES is silently overridden by the last
-    one, so the first entry, its capture and its rows' document are lost."""
-    import ast
-
-    path = Path(__file__).resolve().parent.parent / "parser" / "pdf_sources.py"
-    tree = ast.parse(path.read_text(encoding="utf-8"))
-    table = next(
-        n.value
-        for n in ast.walk(tree)
-        if isinstance(n, (ast.Assign, ast.AnnAssign))
-        and any(getattr(t, "id", None) == "PDF_SOURCES" for t in (n.targets if isinstance(n, ast.Assign) else [n.target]))
-    )
-    keys = [k.value for k in table.keys]
-    assert not [k for k, n in collections.Counter(keys).items() if n > 1]
-
-
 def test_source_files_are_unique() -> None:
     """Two sources sharing a local file overwrite each other's copy (the
     CESAME adult page "cesame-cmp-segre" and the child one): the hash check of

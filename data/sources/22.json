@@ -1,0 +1,264 @@
+{
+  "fsjd-trouver-une-unite": {
+    "doc": "fsjd-*, ahb-plaquette-cmp, bon-sauveur-cmp-*: transcribed_cmps.py (Côtes-d'Armor, a web page and leaflets).",
+    "note": "Côtes-d'Armor, CH Dinan/Saint-Brieuc (Fondation Saint Jean de Dieu) and AHB (Plouguernével). No sector codes: the Saint-Brieuc leaflet lists on p. 2 communes of both 22G04 (Plérin, Ploufragan...) and 22G05 (Langueux, Hillion...); Lamballe-Armor is in 22G05 alone, Dinan and Plancoët in 22G06, Loudéac and Rostrenen in 22G07 on the ANAP map.",
+    "name": "Page « Trouver une unité », site du CH Dinan/Saint-Brieuc (Fondation Saint Jean de Dieu), décembre 2026",
+    "title": "CH Dinan/Saint-Brieuc, trouver une unité",
+    "edition": "décembre 2026",
+    "url": "https://chdinansaintbrieuc-fsjd.fr/offre-de-soins/trouver-une-unite/",
+    "archive": "https://web.archive.org/web/20261219054853id_/https://chdinansaintbrieuc-fsjd.fr/offre-de-soins/trouver-une-unite/",
+    "pinned": "archive",
+    "sha256": "63f6f1260dd37755704b58243308b8647aaa8fc5e4abd9e03fc6b6d611458bbd",
+    "file": "fsjd-trouver-une-unite-2026.html"
+  },
+  "fsjd-cmp-saint-brieuc": {
+    "name": "Plaquette « Centre médico-psychologique Saint-Brieuc », CH Dinan/Saint-Brieuc, décembre 2024",
+    "title": "CH Dinan/Saint-Brieuc, CMP de Saint-Brieuc",
+    "edition": "décembre 2024",
+    "url": "https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2025/01/QUAL-DREF-523-001-CMP-Saint-Brieuc-01.2025.pdf",
+    "archive": "https://web.archive.org/web/20250912121724id_/https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2025/01/QUAL-DREF-523-001-CMP-Saint-Brieuc-01.2025.pdf",
+    "sha256": "5b46acdad0e067a199bdea4473d9ff321c8544103e76e257754dafee2f21ef11",
+    "file": "fsjd-cmp-saint-brieuc-2024.pdf"
+  },
+  "ahb-plaquette-cmp": {
+    "name": "Plaquette commune CMP-CMPS-CMPEA, Association Hospitalière de Bretagne, avril 2022",
+    "title": "AHB, CMP, CMPS et CMPEA",
+    "edition": "avril 2022",
+    "url": "https://www.bretagne.paps.sante.fr/system/files/2022-04/Plaquette%20commune%20CMP-CMPS-CMPEA%20V2.pdf",
+    "archive": "https://web.archive.org/web/20261219054927id_/https://www.bretagne.paps.sante.fr/system/files/2022-04/Plaquette%20commune%20CMP-CMPS-CMPEA%20V2.pdf",
+    "sha256": "cc1d9164d58276b8dfa6884a94a5e7609ab49a5f3509f114bcbb87241aa8db97",
+    "file": "ahb-plaquette-cmp-2022.pdf"
+  },
+  "bon-sauveur-cmp-begard": {
+    "note": "Côtes-d'Armor, Fondation Bon Sauveur (Bégard). The leaflets (still online, byte-identical to their 2023 Wayback copies) name no sector; Bégard and Guingamp/Pabu are in 22G02, Paimpol and Saint-Quay-Portrieux in 22G03 on the ANAP map. The CMP page, whose Lannion address differs from the 2020 leaflet, cannot be archived (Save Page Now fails).",
+    "name": "Plaquette « Centre médico-psychologique de Bégard », Fondation Bon Sauveur, janvier 2020",
+    "title": "Fondation Bon Sauveur, CMP de Bégard",
+    "edition": "janvier 2020",
+    "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Begard_CMP_Plaquette.pdf",
+    "archive": "https://web.archive.org/web/20230609104449id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Begard_CMP_Plaquette.pdf",
+    "sha256": "1cd3aa28d4fcd60d96f78b1b2ae57a3410ce3fdfcf20043febdf91c0383a8506",
+    "file": "bon-sauveur-cmp-begard-2020.pdf"
+  },
+  "bon-sauveur-cmp-guingamp": {
+    "name": "Plaquette « Centre médico-psychologique de Guingamp », Fondation Bon Sauveur, janvier 2020",
+    "title": "Fondation Bon Sauveur, CMP de Guingamp",
+    "edition": "janvier 2020",
+    "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Guingamp_CMP_Plaquette.pdf",
+    "archive": "https://web.archive.org/web/20230609104511id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Guingamp_CMP_Plaquette.pdf",
+    "sha256": "ce2fa8a6ca31ef6d4ba3dc6729ac4df3587b7f3c04081e766e3db9238b5200dc",
+    "file": "bon-sauveur-cmp-guingamp-2020.pdf"
+  },
+  "bon-sauveur-cmp-paimpol": {
+    "name": "Plaquette « Centre médico-psychologique de Paimpol », Fondation Bon Sauveur, janvier 2020",
+    "title": "Fondation Bon Sauveur, CMP de Paimpol",
+    "edition": "janvier 2020",
+    "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Paimpol_CMP_Plaquette.pdf",
+    "archive": "https://web.archive.org/web/20230609104409id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Paimpol_CMP_Plaquette.pdf",
+    "sha256": "24f46389778ddebe74bf714e36944925d4c5c6f83562a1d7e7bdc730eb3da7ce",
+    "file": "bon-sauveur-cmp-paimpol-2020.pdf"
+  },
+  "bon-sauveur-cmp-saint-quay": {
+    "name": "Plaquette « Centre médico-psychologique de Saint-Quay-Portrieux », Fondation Bon Sauveur, janvier 2020",
+    "title": "Fondation Bon Sauveur, CMP de Saint-Quay-Portrieux",
+    "edition": "janvier 2020",
+    "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Saint-Quay_CMP_Plaquette.pdf",
+    "archive": "https://web.archive.org/web/20230609104411id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Saint-Quay_CMP_Plaquette.pdf",
+    "sha256": "3d33fa4aa8c56b18ec1912f760cac90a10678f299bdd9e4f736a21000c2c3390",
+    "file": "bon-sauveur-cmp-saint-quay-2020.pdf"
+  },
+  "ahb-cmpea-loudeac": {
+    "doc": "ahb-cmpea-*: transcribed_cmps.py (Côtes-d'Armor, web pages).",
+    "note": "AHB (Plouguernével), page of its child CMP of Loudéac (22I03).",
+    "name": "« Centre Médico-psychologique Enfants & Adolescents Loudéac », site de l'Association hospitalière de Bretagne, octobre 2025",
+    "title": "AHB, CMPEA de Loudéac",
+    "edition": "octobre 2025",
+    "url": "https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-enfants-adolescents/centre-medico-psychologique-enfants-adolescents-loudeac/",
+    "archive": "https://web.archive.org/web/20251028051538id_/https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-enfants-adolescents/centre-medico-psychologique-enfants-adolescents-loudeac/",
+    "pinned": "archive",
+    "sha256": "4d6279e5a93f16b2e601573da0fded13ad8ca2dccfc3320ac38202528214ab5f",
+    "file": "ahb-cmpea-loudeac-2025.html"
+  },
+  "ahb-cmpea-rostrenen": {
+    "doc": "ahb-cmpea-rostrenen: transcribed_cmps.py (Côtes-d'Armor, web page).",
+    "name": "« Centre Médico-psychologique Enfants & Adolescents Rostrenen », AHB, décembre 2026",
+    "title": "AHB, CMPEA Rostrenen",
+    "edition": "décembre 2026",
+    "url": "https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-enfants-adolescents/centre-medico-psychologique-enfants-adolescents-rostrenen/",
+    "archive": "https://web.archive.org/web/20261220102231id_/https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-enfants-adolescents/centre-medico-psychologique-enfants-adolescents-rostrenen/",
+    "pinned": "archive",
+    "sha256": "9b549f60fd662af3c65eb52ffe452b4439f088663286fc1d2cf858d3611b75e5",
+    "file": "ahb-cmpea-rostrenen-2026.html"
+  },
+  "sante-fr-cmp-adulte-lannion-22g01": {
+    "note": "Sources for three sectors with no structure so far: a Santé.fr page with the sector code in its title (22G01), the Doubs PTSM directory (25G04) and the Vinatier care offer (69G06). The PDFs are existing Wayback captures, byte-identical to the live files.",
+    "name": "Fiche « CMP adultes de Lannion (Fondation Bon Sauveur de Bégard) » (22G01), Santé.fr, septembre 2026",
+    "title": "Santé.fr, CMP adultes de Lannion (Fondation Bon Sauveur de Bégard) (22G01)",
+    "edition": "septembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lannion/ch-bon-sauveur-hj-cmp-cattg-adultes-lannion/cmp-adulte-lannion-22g01",
+    "archive": "https://web.archive.org/web/20260905080821id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lannion/ch-bon-sauveur-hj-cmp-cattg-adultes-lannion/cmp-adulte-lannion-22g01",
+    "pinned": "archive",
+    "sha256": "f1fe59682c34276c90720fdc32ebb30d90069f890485b3320cac7c76db2d85c9",
+    "file": "sante-fr-cmp-adulte-lannion-22g01-2026.html"
+  },
+  "sante-fr-cmp-adulte-begard-22g02": {
+    "note": "Santé.fr (ROR) page of CH Bon Sauveur CMP Bégard, sector code 22G02 in title: confirms the 2020 Bon Sauveur page CMP, which stays listed and cites the fiche (append). Second phone (02 96 45 20 10) is the hospital switchboard, left out.",
+    "name": "Fiche « CMP adulte Bégard » (22G02), Santé.fr, septembre 2026",
+    "title": "Santé.fr, CMP adulte Bégard (22G02)",
+    "edition": "septembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/begard/ch-bon-sauveur-begard/cmp-adulte-begard-22g02",
+    "archive": "https://web.archive.org/web/20260904141037id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/begard/ch-bon-sauveur-begard/cmp-adulte-begard-22g02",
+    "pinned": "archive",
+    "sha256": "71120a74bab5e9715770ebf1e0131b82d83316a9d189c27420233024c4ab1ff0",
+    "file": "sante-fr-cmp-adulte-begard-22g02-2026.html",
+    "append": true
+  },
+  "sante-fr-cmp-adulte-quintin-22g02": {
+    "name": "Fiche « CMP adulte de Quintin » (22G02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte de Quintin (22G02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/quintin/ch-bon-sauveur-cmp-cattg-adultes-quintin/cmp-adulte-quintin-22g02",
+    "archive": "https://web.archive.org/web/20261223010018id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/quintin/ch-bon-sauveur-cmp-cattg-adultes-quintin/cmp-adulte-quintin-22g02",
+    "pinned": "archive",
+    "sha256": "aba628fb5ffef2853ad7292951346326e356e8e0a73ec85820c616922a6cf20e",
+    "file": "sante-fr-cmp-adulte-quintin-22g02-2026.html",
+    "append": true
+  },
+  "sante-fr-cmp-adulte-callac-22g02": {
+    "name": "Fiche « CMP adulte de Callac » (22G02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte de Callac (22G02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/callac/ch-bon-sauveur-cmp-adulte-callac/cmp-adulte-callac-22g02",
+    "archive": "https://web.archive.org/web/20261223010118id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/callac/ch-bon-sauveur-cmp-adulte-callac/cmp-adulte-callac-22g02",
+    "pinned": "archive",
+    "sha256": "615e73468fc57a0a24627a9a59685044d1296e934873343482c96a0ea5aa4f09",
+    "file": "sante-fr-cmp-adulte-callac-22g02-2026.html",
+    "append": true
+  },
+  "fbs-cmpea-guingamp-22i01": {
+    "note": "Pages of the Fondation Bon Sauveur (Bégard) directory for its child and adolescent CMPs (CMPEA) of Guingamp (in Pabu), Lannion and Paimpol, pôle infanto-juvénile. The pages give no sector code: each is attached to 22I01, the child sector of its commune. The FINESS units stay listed after them (keep_finess).",
+    "name": "Annuaire des structures, « CMPEA de Guingamp », Fondation Bon Sauveur, décembre 2026",
+    "title": "Fondation Bon Sauveur, CMPEA de Guingamp (22I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.fondationbonsauveur.com/annuaire-des-structures-192/cmpea-de-guingamp-107.html",
+    "archive_pending": true,
+    "sha256": "330669c68a60ca3d40810d1a25bef6447462167a063f80411f687b85f042e93a",
+    "file": "fbs-cmpea-guingamp-22i01-2026.html",
+    "keep_finess": true
+  },
+  "fbs-cmpea-lannion-22i01": {
+    "name": "Annuaire des structures, « CMPEA de Lannion », Fondation Bon Sauveur, décembre 2026",
+    "title": "Fondation Bon Sauveur, CMPEA de Lannion (22I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.fondationbonsauveur.com/annuaire-des-structures-192/cmpea-de-lannion-63.html",
+    "archive_pending": true,
+    "sha256": "9dfe9fa0f38503d3cdb6b716d2c71b232bcdcccc9eb976b9987af6e1168914a4",
+    "file": "fbs-cmpea-lannion-22i01-2026.html",
+    "keep_finess": true
+  },
+  "fbs-cmpea-paimpol-22i01": {
+    "name": "Annuaire des structures, « CMPEA de Paimpol », Fondation Bon Sauveur, décembre 2026",
+    "title": "Fondation Bon Sauveur, CMPEA de Paimpol (22I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.fondationbonsauveur.com/annuaire-des-structures-192/cmpea-de-paimpol-113.html",
+    "archive_pending": true,
+    "sha256": "5f64c610fa3447a4981b94f8870ab8bc38b119df7ffb03e8fe76780db6265ba5",
+    "file": "fbs-cmpea-paimpol-22i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-ch-bon-sauveur-cmp-adultes-paimpol-22g03": {
+    "note": "Santé.fr (ROR) fiche of the Paimpol site of 22G03: it confirms the CMP of the 2020 Fondation Bon Sauveur leaflet, which then cites it (its own sub-fiche, titled 22G03, gives the Bégard address). The Saint-Quay fiche is not used: titled 22G01 (Lannion) while the ANAP puts Saint-Quay-Portrieux in 22G03, and it would leave the Saint-Quay leaflet uncited. Wayback capture pending.",
+    "name": "Fiche « CH Bon Sauveur HJ CMP CATTG adultes Paimpol » (22G03, Paimpol), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CH Bon Sauveur HJ CMP CATTG adultes Paimpol (22G03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/paimpol/ch-bon-sauveur-hj-cmp-cattg-adultes-paimpol",
+    "archive": "https://web.archive.org/web/20261224043500id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/paimpol/ch-bon-sauveur-hj-cmp-cattg-adultes-paimpol",
+    "pinned": "archive",
+    "sha256": "6b2b246d582404fec908ed91d94e4aad700900a4b18e0e6bee23f0d2f87afa04",
+    "file": "sante-fr-ch-bon-sauveur-cmp-adultes-paimpol-22g03-2026.html",
+    "append": true
+  },
+  "fbs-cmpea-zones-2017": {
+    "name": "Carte « Zones d'intervention des C.M.P.E.A. », Fondation Bon Sauveur (Bégard), pôle infanto-juvénile, janvier 2017",
+    "title": "Fondation Bon Sauveur, zones d'intervention des CMPEA",
+    "edition": "janvier 2017",
+    "url": "https://www.fondationbonsauveur.com/fileadmin/user_upload/Zones_d_intervention_des_CMPEA_2017.pdf",
+    "archive": "https://web.archive.org/web/20230609105805id_/https://www.fondationbonsauveur.com/fileadmin/user_upload/Zones_d_intervention_des_CMPEA_2017.pdf",
+    "pinned": "archive",
+    "sha256": "a29a878d84d213e007aeaa04089c271014cc19997ed031398bed6ffd26144da6",
+    "file": "fbs-cmpea-zones-2017.pdf"
+  },
+  "fbs-cmp-lannion-2020": {
+    "doc": "fbs-cmp-*: commune_checks.py (Côtes-d'Armor, data/commune-checks.csv).",
+    "note": "Fondation Bon Sauveur (Bégard) adult CMP leaflets, \"MàJ Janvier 2020\", whose map names the communes each CMP serves, cross-checking the ANAP communes (data/commune-checks.csv). Codes: the CMP's sector in the structures already sourced (Lannion 22G01, Callac and Quintin 22G02). The live site blocks scripts, the Wayback copies are pinned.",
+    "name": "« Lannion CMP Plaquette », Fondation Bon Sauveur, janvier 2020",
+    "title": "Fondation Bon Sauveur, CMP adultes de Lannion",
+    "edition": "janvier 2020",
+    "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Lannion_CMP_Plaquette.pdf",
+    "archive": "https://web.archive.org/web/20230609104419id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Lannion_CMP_Plaquette.pdf",
+    "pinned": "archive",
+    "sha256": "d2b2dda1008c02155d03a8814e6021a53c111346e9d2720c758c34f2da24c0a9",
+    "file": "fbs-cmp-lannion-2020.pdf"
+  },
+  "fbs-cmp-callac-2020": {
+    "name": "« Callac CMP Plaquette », Fondation Bon Sauveur, janvier 2020",
+    "title": "Fondation Bon Sauveur, CMP adultes de Callac",
+    "edition": "janvier 2020",
+    "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Callac_CMP_Plaquette.pdf",
+    "archive": "https://web.archive.org/web/20230609185948id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Callac_CMP_Plaquette.pdf",
+    "pinned": "archive",
+    "sha256": "44042300e346773ab0ab3e6419db596ac6bf8bbac44e12dcbd0036ba4cf2ebb9",
+    "file": "fbs-cmp-callac-2020.pdf"
+  },
+  "fbs-cmp-quintin-2020": {
+    "name": "« Quintin CMP Plaquette », Fondation Bon Sauveur, janvier 2020",
+    "title": "Fondation Bon Sauveur, CMP adultes de Quintin",
+    "edition": "janvier 2020",
+    "url": "https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Quintin_CMP_Plaquette.pdf",
+    "archive": "https://web.archive.org/web/20230609104548id_/https://www.fondationbonsauveur.com/fileadmin/DOCUMENTS/1-Patient-Usager/Offre_de_soins/Quintin_CMP_Plaquette.pdf",
+    "pinned": "archive",
+    "sha256": "2462a383393de0a7f2a9be03ac0b74a54052179f49a3893d9e8774e79b5415df",
+    "file": "fbs-cmp-quintin-2020.pdf"
+  },
+  "fsjd-cmp-dinan-2026": {
+    "doc": "Plaquette CMP de Dinan, Fondation Saint-Jean-de-Dieu, mars 2026 : 22G06.",
+    "note": "CMP leaflet of the Fondation Saint-Jean-de-Dieu in Dinan, no printed code: 22G06 is the sector of the CMP Dinan and Plancoet. Pluduno is left out (missing from the commune table), \"Tramain Trebedan\" is two communes. The Saint-Brieuc CMP and CMPEA leaflets list communes of two sectors or of the child sector, so they only confirm the hospital (hospital-level rows).",
+    "name": "« Centre Médico-Psychologique Dinan (plaquette) », Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, mars 2026",
+    "title": "Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, CMP Dinan",
+    "edition": "mars 2026",
+    "url": "https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2026/06/CMP-DINAN_QUAL-DREF-406.008_MAJ-2026.pdf",
+    "archive": "https://web.archive.org/web/20261225003601id_/https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2026/06/CMP-DINAN_QUAL-DREF-406.008_MAJ-2026.pdf",
+    "pinned": "archive",
+    "sha256": "bf2e12dd12119f81e9c97833676e8656d4f3423c5175c9fe18ded3a7b61d4466",
+    "file": "fsjd-cmp-dinan-2026.pdf"
+  },
+  "fsjd-cmp-saint-brieuc-2026": {
+    "name": "« Centre Médico-Psychologique Saint-Brieuc (plaquette) », Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, mars 2026",
+    "title": "Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, CMP Saint-Brieuc",
+    "edition": "mars 2026",
+    "url": "https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2026/06/QUAL-DREF-523-000-CMP-Saint-Brieuc-2026.pdf",
+    "archive": "https://web.archive.org/web/20261226145102id_/https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2026/06/QUAL-DREF-523-000-CMP-Saint-Brieuc-2026.pdf",
+    "pinned": "archive",
+    "sha256": "3e1946f2d850ceaeb0628c858e753dbfdffe30485c07df63426de83cb61c25ea",
+    "file": "fsjd-cmp-saint-brieuc-2026.pdf"
+  },
+  "fsjd-cmpea-saint-brieuc-2026": {
+    "name": "« CMPEA Saint-Brieuc (plaquette) », Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, mars 2026",
+    "title": "Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, CMPEA Saint-Brieuc",
+    "edition": "mars 2026",
+    "url": "https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2026/06/QUAL-DREF-420-005_CMPEA-ST-BRIEUC_2026.pdf",
+    "archive": "https://web.archive.org/web/20261226145140id_/https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2026/06/QUAL-DREF-420-005_CMPEA-ST-BRIEUC_2026.pdf",
+    "pinned": "archive",
+    "sha256": "960bf2989c5b2857e2be52c0aa7b600881ae4bde0d9e8672610a786761843834",
+    "file": "fsjd-cmpea-saint-brieuc-2026.pdf"
+  },
+  "fsjd-cmpea-dinan-2026": {
+    "name": "« CMPEA Dinan (plaquette) », Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, mars 2026",
+    "title": "Fondation Saint-Jean-de-Dieu, CH Dinan Saint-Brieuc, CMPEA Dinan",
+    "edition": "mars 2026",
+    "url": "https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2026/06/QUAL-DREF-407-005_CMPEA_Dinan-2026.pdf",
+    "archive": "https://web.archive.org/web/20261226145206id_/https://chdinansaintbrieuc-fsjd.fr/wp-content/uploads/2026/06/QUAL-DREF-407-005_CMPEA_Dinan-2026.pdf",
+    "pinned": "archive",
+    "sha256": "0f87d467e87c24ff360446bfba3b79756d7b3613bb6c4eee342fdb19793f7bbe",
+    "file": "fsjd-cmpea-dinan-2026.pdf"
+  }
+}

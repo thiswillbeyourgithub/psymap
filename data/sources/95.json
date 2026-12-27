@@ -1,0 +1,22 @@
+{
+  "novo-emep-2026": {
+    "name": "Hôpital NOVO",
+    "title": "Équipe mobile d'évaluation psychiatrique (EMEP), dépliant",
+    "edition": "avril 2026",
+    "url": "https://www.hopital-novo.fr/sites/default/files/media/2026-05/d10143-triptyque-emep-hd.pdf",
+    "archive_pending": true,
+    "sha256": "08553af7753b193221f5ff6f741a7d382c2fa0d7a4b1f7cbff7154f636e652c4",
+    "file": "novo-emep-2026.pdf"
+  },
+  "simone-veil-pedopsy-eml-95i04": {
+    "doc": "simone-veil-pedopsy-eml-95i04: commune_checks.py (Val-d'Oise, data/commune-checks.csv).",
+    "note": "Hôpital Simone Veil (Eaubonne-Montmorency): the leaflet of the child psychiatry liaison team lists the towns of sector 95I04 (\"95-1-04\").",
+    "name": "Plaquette « L'Équipe Mobile de Liaison (EML) », pédopsychiatrie, hôpital Simone Veil, janvier 2027",
+    "title": "Hôpital Simone Veil, pédopsychiatrie, équipe mobile de liaison (secteur 95I04)",
+    "edition": "janvier 2027",
+    "url": "https://www.hopital-simoneveil.fr/fileadmin/Webmestre-fichiers/Download_PDF/Pedopsy/Plaquette_EML_CPT_janvier_2027.pdf",
+    "archive_pending": true,
+    "sha256": "692386a223e1139bc178b81007c77aef2d0c6dd01ead7e44d21be862df0cb195",
+    "file": "simone-veil-pedopsy-eml-95i04-2027.pdf"
+  }
+}

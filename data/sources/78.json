@@ -1,0 +1,54 @@
+{
+  "ch-plaisir-carte-secteurs-2025": {
+    "doc": "ch-plaisir-carte-secteurs-2025, ars92-annuaire-2026, novo-emep-2026, hpevm-rapport-activite-2023: commune_checks.py (CH de Plaisir adult sector map, September 2025, p1: the sector of each commune read from the colour under its label; ARS Île-de-France « Annuaire santé 92 », July 2026, p12 adults and p13 children with codes printed; Hôpital NOVO leaflet of the EMEP, April 2026, p1: « communes des secteurs G01, G02 et G12 », a hospital-level row; Hôpitaux de Saint-Maurice activity report 2023, p4: 94G01, 94G05 and the joint 94I03 and 94I04).",
+    "name": "CH de Plaisir",
+    "title": "Carte des secteurs de psychiatrie adulte",
+    "edition": "septembre 2025",
+    "url": "https://ch-plaisir.fr/Ressources/FCK/Carte%20secteurs%20psychiatrique%20pour%20adulte%20-%20pdf.pdf",
+    "archive": "https://web.archive.org/web/20261226134810id_/https://ch-plaisir.fr/Ressources/FCK/Carte%20secteurs%20psychiatrique%20pour%20adulte%20-%20pdf.pdf",
+    "pinned": "archive",
+    "sha256": "1177ed02e1eceeeb260fa0d9a9c5cd2ab844ede02340d18a2aa5fbef327414a9",
+    "file": "ch-plaisir-carte-secteurs-2025.pdf"
+  },
+  "th-roussel-cmp-vesinet-78i03-2026": {
+    "name": "« Secteur 78I03 », CH Théophile Roussel, Juillet 2026",
+    "title": "CH Théophile Roussel, secteur 78I03",
+    "edition": "Juillet 2026",
+    "url": "https://www.th-roussel.fr/wp-content/uploads/2026/07/plaquetteCMP-CATTG_LeVesinet.pdf",
+    "archive": "https://web.archive.org/web/20261225010601id_/https://www.th-roussel.fr/wp-content/uploads/2026/07/plaquetteCMP-CATTG_LeVesinet.pdf",
+    "pinned": "archive",
+    "sha256": "aa52352050356b543ae0c2702a16b03d63e12cc72aef649e1c9e947714a81589",
+    "file": "th-roussel-cmp-vesinet-78i03-2026.pdf"
+  },
+  "th-roussel-cmp-marly-le-roi-2023": {
+    "name": "« Plaquette CMP Marly-le-Roi », CH Théophile Roussel, Mai 2023",
+    "title": "CH Théophile Roussel, CMP Marly-le-Roi",
+    "edition": "Mai 2023",
+    "url": "https://www.th-roussel.fr/wp-content/uploads/2017/11/Plaquette_CMP_MarlyLeRoi-mai-2023.pdf",
+    "archive": "https://web.archive.org/web/20261225010708id_/https://www.th-roussel.fr/wp-content/uploads/2017/11/Plaquette_CMP_MarlyLeRoi-mai-2023.pdf",
+    "pinned": "archive",
+    "sha256": "20289175199ba30fc734aadb15476feeca4401504b58673715e3085bafb968d0",
+    "file": "th-roussel-cmp-marly-le-roi-2023.pdf"
+  },
+  "th-roussel-cmp-maisons-laffitte-2023": {
+    "name": "« Plaquette CMP Maisons-Laffitte », CH Théophile Roussel, Mars 2023",
+    "title": "CH Théophile Roussel, CMP Maisons-Laffitte",
+    "edition": "Mars 2023",
+    "url": "https://www.th-roussel.fr/wp-content/uploads/2017/11/Plaquette_CMP_MaisonsLaffitte-1.pdf",
+    "archive": "https://web.archive.org/web/20261225010737id_/https://www.th-roussel.fr/wp-content/uploads/2017/11/Plaquette_CMP_MaisonsLaffitte-1.pdf",
+    "pinned": "archive",
+    "sha256": "63310be2b16392f1e904d5ad3a5539ee2eb7e83ab8e1527320d9ff0a13e9cb15",
+    "file": "th-roussel-cmp-maisons-laffitte-2023.pdf"
+  },
+  "ctsm78nord-communes-par-secteurs-2022": {
+    "note": "Table of the communes of the Yvelines Nord (CTSM 78 Nord: CH François Quesnay, CHI Poissy-Saint-Germain, CH Théophile Roussel...) with their adult and child sector, one row per commune (PDF exported from Excel on 30 March 2022). Merged communes (Jeufosse, Port-Villez, Fourqueux) are left out of data/commune-checks.csv.",
+    "name": "« Communes Yvelines Nord par secteurs », CTSM 78 Nord, Mars 2022",
+    "title": "CTSM 78 Nord, communes par secteurs",
+    "edition": "Mars 2022",
+    "url": "https://www.ctsm78nord.fr/app/uploads/2022/03/Communes-YN-par-secteurs.pdf",
+    "archive": "https://web.archive.org/web/20261225010930id_/https://www.ctsm78nord.fr/app/uploads/2022/03/Communes-YN-par-secteurs.pdf",
+    "pinned": "archive",
+    "sha256": "11f44fc213083bccad3dc083ceff8b721cb33c3b5755593eb6d12849c84befaa",
+    "file": "ctsm78nord-communes-par-secteurs-2022.pdf"
+  }
+}

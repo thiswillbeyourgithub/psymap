@@ -1,0 +1,157 @@
+{
+  "epsm-caen-sectorisation-2019": {
+    "doc": "epsm-caen-sectorisation-2019, epsm-caen-vire-evrecy-2019, epsm-caen-cmp-falaise-2021: commune_checks.py (Calvados adult sectors after the April 2019 redrawing: EPSM Caen commune table, 522 communes, Caen and Ifs split by street, Cesny-les-Sources split, Périers-en-Auge left out because the table merges it into Mézidon Vallée d'Auge; Vire-Évrecy and Falaise leaflets agree with it; data/commune-checks.csv).",
+    "name": "« Sectorisation de la psychiatrie adulte sur le département du Calvados » (nouveaux secteurs au 24/04/2019), EPSM Caen, mars 2019",
+    "title": "EPSM Caen, sectorisation adulte du Calvados (avril 2019)",
+    "edition": "mars 2019",
+    "url": "https://www.epsm-caen.fr/Ressources/2019-03-20%20Nouvelle%20sectorisation%20finalis%E9e%20des%20communes%20du%20calvados.pdf",
+    "archive": "https://web.archive.org/web/20240914135654id_/https://www.epsm-caen.fr/Ressources/2019-03-20%20Nouvelle%20sectorisation%20finalis%E9e%20des%20communes%20du%20calvados.pdf",
+    "pinned": "archive",
+    "sha256": "5a4ed982ee66ade7ce6eb6a453b64bf822ad16163318f0bd3105c35e234d5cc2",
+    "file": "epsm-caen-sectorisation-2019.pdf"
+  },
+  "epsm-caen-vire-evrecy-2019": {
+    "name": "« Pôle Vire Évrecy », fiche de présentation, EPSM Caen, décembre 2019",
+    "title": "EPSM Caen, pôle Vire Évrecy (secteur 14G04)",
+    "edition": "décembre 2019",
+    "url": "https://www.epsm-caen.fr/Ressources/2020-02%20%20fiche%20pr%C3%A9sentation%20pole%20Vire%20Evrecy.pdf",
+    "archive": "https://web.archive.org/web/20250723140029id_/https://www.epsm-caen.fr/Ressources/2020-02%20%20fiche%20pr%C3%A9sentation%20pole%20Vire%20Evrecy.pdf",
+    "pinned": "archive",
+    "sha256": "28a413c57635c912eef1244b319c20663241fc6ceb3cc57cd17578b8492989ab",
+    "file": "epsm-caen-vire-evrecy-2019.pdf"
+  },
+  "epsm-caen-cmp-falaise-2021": {
+    "name": "« CMP de Falaise », plaquette du pôle Caen Sud, EPSM Caen, mai 2021",
+    "title": "EPSM Caen, CMP de Falaise (secteur 14G03)",
+    "edition": "mai 2021",
+    "url": "https://www.epsm-caen.fr/Ressources/2021-05%20-%20plaquette%20CMP%20de%20Falaise.pdf",
+    "archive": "https://web.archive.org/web/20230130013707id_/https://www.epsm-caen.fr/Ressources/2021-05%20-%20plaquette%20CMP%20de%20Falaise.pdf",
+    "pinned": "archive",
+    "sha256": "409dc11536908f781bd0726c63f3edb0d152e63704e353177d7698c981fc2523",
+    "file": "epsm-caen-cmp-falaise-2021.pdf"
+  },
+  "sante-fr-cmp-herouville-14g01-chu-caen-14g01": {
+    "name": "Fiche « CMP d'Hérouville-Saint-Clair (CHU Caen) » (14G01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP d'Hérouville-Saint-Clair (CHU Caen) (14G01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/herouville-saint-clair/cmp-herouville-14g01-chu-caen",
+    "archive": "https://web.archive.org/web/20261220111622id_/https://www.sante.fr/centre-medico-psychologique-cmp/herouville-saint-clair/cmp-herouville-14g01-chu-caen",
+    "pinned": "archive",
+    "sha256": "757e0cb32f903ce756dd5a6d04380dfd7e1c12eec9daadbbb7bf8e26a4fe1f98",
+    "file": "sante-fr-cmp-herouville-14g01-chu-caen-14g01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-caen-sud-14g03-cmp-y-guillou-psychiatrie-consultation-14g03": {
+    "name": "Fiche « CMP Caen Sud Yves Guillou » (14G03), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP Caen Sud Yves Guillou (14G03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/caen/caen-sud-14g03-cmp-yguillou-psychiatrie-consultation/caen-sud-14g03-cmp-y-guillou-psychiatrie-consultation",
+    "archive": "https://web.archive.org/web/20261220111831id_/https://www.sante.fr/centre-medico-psychologique-cmp/caen/caen-sud-14g03-cmp-yguillou-psychiatrie-consultation/caen-sud-14g03-cmp-y-guillou-psychiatrie-consultation",
+    "pinned": "archive",
+    "sha256": "375c9bc7da2136da07596f87303c9d5eeee7e92e8001c086a4f1a452737b917a",
+    "file": "sante-fr-caen-sud-14g03-cmp-y-guillou-psychiatrie-consultation-14g03-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-vire-evrecy-14g04-cmp-evrecy-psychiatrie-consultation-14g04": {
+    "name": "Fiche « CMP d'Évrecy » (14G04), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP d'Évrecy (14G04)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/evrecy/vire-evrecy-14g04-cmp-evrecy-psychiatrie-consultation/vire-evrecy-14g04-cmp-evrecy-psychiatrie-consultation",
+    "archive": "https://web.archive.org/web/20261220111912id_/https://www.sante.fr/centre-medico-psychologique-cmp/evrecy/vire-evrecy-14g04-cmp-evrecy-psychiatrie-consultation/vire-evrecy-14g04-cmp-evrecy-psychiatrie-consultation",
+    "pinned": "archive",
+    "sha256": "7d175999e7b4da36e3fd379fe16a905008ccc2afadc80b4b4463e82555005c89",
+    "file": "sante-fr-vire-evrecy-14g04-cmp-evrecy-psychiatrie-consultation-14g04-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cote-fleurie-14g08-cmp-dives-sur-mer-psychiatrie-consultation-14g08": {
+    "name": "Fiche « CMP de Dives-sur-Mer » (14G08), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP de Dives-sur-Mer (14G08)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/dives-sur-mer/cote-fleurie-14g08-cmp-dives-sur-mer-psychiatrie-consultation/cote-fleurie-14g08-cmp-dives-sur-mer-psychiatrie-consultation",
+    "archive": "https://web.archive.org/web/20261220112033id_/https://www.sante.fr/centre-medico-psychologique-cmp/dives-sur-mer/cote-fleurie-14g08-cmp-dives-sur-mer-psychiatrie-consultation/cote-fleurie-14g08-cmp-dives-sur-mer-psychiatrie-consultation",
+    "pinned": "archive",
+    "sha256": "11aca650f93c7e8928c685f3d644acc1014165e175630324a2f4b3ed7d63b05b",
+    "file": "sante-fr-cote-fleurie-14g08-cmp-dives-sur-mer-psychiatrie-consultation-14g08-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-caen-plaine-14g09-cmp-chemin-vert-psychiatrie-consultation-14g09": {
+    "name": "Fiche « CMP Caen Plaine Chemin Vert » (14G09), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP Caen Plaine Chemin Vert (14G09)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/caen/caen-plaine-14g09-cmp-chemin-vert-psychiatrie-consultation/caen-plaine-14g09-cmp-chemin-vert-psychiatrie-consultation",
+    "archive": "https://web.archive.org/web/20261220112115id_/https://www.sante.fr/centre-medico-psychologique-cmp/caen/caen-plaine-14g09-cmp-chemin-vert-psychiatrie-consultation/caen-plaine-14g09-cmp-chemin-vert-psychiatrie-consultation",
+    "pinned": "archive",
+    "sha256": "eb87ad79ae89bddf9d5c57caeef4c8f333c4b1f0c5eba7ff7c5293f90a09ca47",
+    "file": "sante-fr-caen-plaine-14g09-cmp-chemin-vert-psychiatrie-consultation-14g09-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmpea-14i01-ch-bayeux-14i01": {
+    "name": "Fiche « CMP enfants et adolescents de Bayeux » (14I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants et adolescents de Bayeux (14I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/bayeux/cmpea-14i01-ch-bayeux",
+    "archive": "https://web.archive.org/web/20261220112155id_/https://www.sante.fr/centre-medico-psychologique-cmp/bayeux/cmpea-14i01-ch-bayeux",
+    "pinned": "archive",
+    "sha256": "6b9865ece2e0667f49128061ab1666e87e3a51fb42a8a102ec34f2691991e54d",
+    "file": "sante-fr-cmpea-14i01-ch-bayeux-14i01-2026.html",
+    "keep_finess": true
+  },
+  "epsm-caen-annuaire-structures": {
+    "doc": "epsm-caen-annuaire-structures, epsm-caen-pole-pedopsychiatrie: transcribed_cmps.py (Calvados, web pages).",
+    "note": "Calvados. EPSM Caen : annuaire des structures (adultes, sans code ; secteurs nommés par la page du pôle adulte) et page du pôle de pédopsychiatrie (services sans code, code par commune ; keep_finess garde les CATTP). Web pages.",
+    "name": "EPSM Caen",
+    "title": "Annuaire des structures",
+    "edition": "juillet 2026",
+    "url": "https://epsm-caen.fr/annuaire-des-structures/",
+    "archive": "https://web.archive.org/web/20260716201457id_/https://epsm-caen.fr/annuaire-des-structures/",
+    "pinned": "archive",
+    "sha256": "6669348c6580040a83190fca2c01a9ce7714bc8d7af3496ccd69a18d1f7d67cb",
+    "file": "epsm-caen-annuaire-structures-2026.html"
+  },
+  "epsm-caen-pole-pedopsychiatrie": {
+    "name": "EPSM Caen",
+    "title": "Le pôle de psychiatrie de l'enfant et de l'adolescent",
+    "edition": "avril 2026",
+    "url": "https://epsm-caen.fr/lepsm-caen/les-poles-dactivites/le-pole-de-psychiatrie-de-lenfant-et-de-ladolescent/",
+    "archive": "https://web.archive.org/web/20260411183222id_/https://epsm-caen.fr/lepsm-caen/les-poles-dactivites/le-pole-de-psychiatrie-de-lenfant-et-de-ladolescent/",
+    "pinned": "archive",
+    "sha256": "a8c82481bf56cd9cd6bbff1c339738a14602383eba19b9ff2b27f80994b0ccb3",
+    "file": "epsm-caen-pole-pedopsychiatrie-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-bayeux-14g05": {
+    "note": "Santé.fr (ROR) pages with the sector code in their title, each confirming one structure of a sector FINESS alone gave so far: the other FINESS units of the sector stay listed after it (keep_finess). First phone of each page.",
+    "name": "Fiche « CMP adultes du CH de Bayeux » (14G05), Santé.fr, mai 2026",
+    "title": "Santé.fr, CMP adultes du CH de Bayeux (14G05)",
+    "edition": "mai 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/bayeux/cmp-adultes-14g05-ch-bayeux",
+    "archive": "https://web.archive.org/web/20260510090940id_/https://www.sante.fr/centre-medico-psychologique-cmp/bayeux/cmp-adultes-14g05-ch-bayeux",
+    "pinned": "archive",
+    "sha256": "ee16ad9a44059fad71bb6f075181d59e05dc10435a07508d46ba2d5a95e8972e",
+    "file": "sante-fr-cmp-adultes-bayeux-14g05-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-isigny-sur-mer-14g05": {
+    "name": "Fiche « CMP d'Isigny-sur-Mer du CH de Bayeux » (14G05), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP d'Isigny-sur-Mer du CH de Bayeux (14G05)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/isigny-sur-mer/cmp-isignymer-14g05-ch-bayeux",
+    "archive": "https://web.archive.org/web/20261223020612id_/https://www.sante.fr/centre-medico-psychologique-cmp/isigny-sur-mer/cmp-isignymer-14g05-ch-bayeux",
+    "pinned": "archive",
+    "sha256": "77f163d0c8dd870540c7a6da85d09ae7447934aad2b6eab3264bd171839ad954",
+    "file": "sante-fr-cmp-isigny-sur-mer-14g05-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-les-monts-daunay-14g06": {
+    "note": "Santé.fr (ROR) pages of CMPs listed by FINESS alone: Les Monts d'Aunay (14G06), Andrézieux-Bouthéon and Saint-Chamond (42I03, 42I04; the Saint-Chamond page is coded 42i03, the CHU's numbering, Saint-Chamond being 42I04 on the ANAP map), the Apsyades CMPEA of Ancenis and Pontchâteau (44I01, 44I02), Trélazé (49I01) and Le Luc (83G12). Pages without sector code: sector of the commune on the ANAP map. Wayback captures pending.",
+    "name": "Fiche « CMP adultes des Monts d'Aunay (CH Aunay-Bayeux) », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes des Monts d'Aunay (CH Aunay-Bayeux) (14G06)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/les-monts-daunay/cmp-les-monts-daunay-chab/cmp-les-monts-daunay",
+    "archive": "https://web.archive.org/web/20261224051508id_/https://www.sante.fr/centre-medico-psychologique-cmp/les-monts-daunay/cmp-les-monts-daunay-chab/cmp-les-monts-daunay",
+    "pinned": "archive",
+    "sha256": "dc28acc9081d8f72c6c8a0de9b6062cde4dac6333542db113c58030eefac13b4",
+    "file": "sante-fr-cmp-les-monts-daunay-14g06-2026.html",
+    "keep_finess": true
+  }
+}

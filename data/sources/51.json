@@ -1,0 +1,129 @@
+{
+  "epsm-marne-reims-5": {
+    "doc": "epsm-marne-*: transcribed_cmps.py (Marne, web pages).",
+    "note": "Marne, EPSM de la Marne. The pages tie a CMP to a sector by the G0x code of the service e-mails (G03, G04, G05, G06, G08, G09, g10) or by name (\"Service Reims 5\"). The châlonnais service covers Châlons and Sainte-Menehould, i.e. 51G01 and 51G02 on the ANAP map.",
+    "name": "Page « Service Reims 5 », site de l'EPSM de la Marne, décembre 2026",
+    "title": "EPSM de la Marne, service Reims 5",
+    "edition": "décembre 2026",
+    "url": "https://epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/service-reims-5",
+    "archive": "https://web.archive.org/web/20260512191033id_/https://epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/service-reims-5",
+    "pinned": "archive",
+    "sha256": "a72213c780f6f6fed729b205ea986e425d18cec2a3b44c42d1965b2e652af0e3",
+    "file": "epsm-marne-reims-5-2026.html"
+  },
+  "epsm-marne-reims-6": {
+    "name": "Page « Service Reims 6 », site de l'EPSM de la Marne, décembre 2026",
+    "title": "EPSM de la Marne, service Reims 6",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/service-reims-6",
+    "archive": "https://web.archive.org/web/20261219055512id_/https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/service-reims-6",
+    "pinned": "archive",
+    "sha256": "aaaa91548358bf4b5ddb8eb41fe2b429c2f439b95343696d59c02ba47b0202c9",
+    "file": "epsm-marne-reims-6-2026.html"
+  },
+  "epsm-marne-lieux-consultation": {
+    "name": "Page « Lieux de consultation », site de l'EPSM de la Marne, décembre 2026",
+    "title": "EPSM de la Marne, lieux de consultation",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/lieux-consultation",
+    "archive": "https://web.archive.org/web/20261219055536id_/https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/lieux-consultation",
+    "pinned": "archive",
+    "sha256": "c3890ecedecf47c8e940c37e4e67da435ea012bb3cf7df1703c0cc388de8525b",
+    "file": "epsm-marne-lieux-consultation-2026.html"
+  },
+  "epsm-marne-epernay": {
+    "name": "Page « Le service d'Épernay (secteur ZEP) », site de l'EPSM de la Marne, décembre 2026",
+    "title": "EPSM de la Marne, service d'Épernay",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/le-service-depernay-secteur-zep",
+    "archive": "https://web.archive.org/web/20261219055612id_/https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/le-service-depernay-secteur-zep",
+    "pinned": "archive",
+    "sha256": "e711ade0c031fba243053645bfdb67cee1d68f36498ab87dc3addcfbce1b36f7",
+    "file": "epsm-marne-epernay-2026.html"
+  },
+  "epsm-marne-chalons": {
+    "name": "Page « Le service châlonnais (secteur ZCH) », site de l'EPSM de la Marne, décembre 2026",
+    "title": "EPSM de la Marne, service châlonnais",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/le-service-chalonnais-secteur-zch",
+    "archive": "https://web.archive.org/web/20261219055637id_/https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/le-service-chalonnais-secteur-zch",
+    "pinned": "archive",
+    "sha256": "95639123a10f85e1b6c9cc023f60aa46175f5cab74dcd241c5161dd7e3a2f3ce",
+    "file": "epsm-marne-chalons-2026.html"
+  },
+  "epsm-marne-vitry-sezanne": {
+    "name": "Page « Le service de Vitry-le-François et de Sézanne (secteur ZVI/ZSE) », site de l'EPSM de la Marne, décembre 2026",
+    "title": "EPSM de la Marne, service de Vitry-le-François et de Sézanne",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/le-service-vitry-le-francois-et-sezanne-secteur-zvizse",
+    "archive": "https://web.archive.org/web/20261219055701id_/https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/le-service-vitry-le-francois-et-sezanne-secteur-zvizse",
+    "pinned": "archive",
+    "sha256": "6f755a79754f3c34b166ccb433e4aa54892b17191e125532b6dcbd2276948911",
+    "file": "epsm-marne-vitry-sezanne-2026.html"
+  },
+  "epsm-marne-lieux-consultation-enfants": {
+    "note": "Marne, EPSM de la Marne, page « Lieux de consultation » de la psychiatrie de l'enfant et de l'adolescent : CMP de Châlons et Vitry (secteur 51I02), d'Épernay et Sézanne (secteur 51I01). Web page.",
+    "name": "EPSM de la Marne",
+    "title": "Psychiatrie de l'enfant et de l'adolescent, lieux de consultation",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-lenfant-et-ladolescent/lieux-consultation",
+    "archive": "https://web.archive.org/web/20261219192149id_/https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-lenfant-et-ladolescent/lieux-consultation",
+    "pinned": "archive",
+    "sha256": "b676d8b2db24b0d9a8d7b6af4288f4587ead0fdcd3c45c53fb24fbc7fa200299",
+    "file": "epsm-marne-lieux-consultation-enfants-2026.html"
+  },
+  "sante-fr-cmp-tournesols-reims-51i03": {
+    "name": "Fiche « CMP Les Tournesols », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP Les Tournesols (51I03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/reims/cmp-les-tournesols-chu-de-reims/cmp-les-tournesols",
+    "archive": "https://web.archive.org/web/20261227001956id_/https://www.sante.fr/centre-medico-psychologique-cmp/reims/cmp-les-tournesols-chu-de-reims/cmp-les-tournesols",
+    "pinned": "archive",
+    "sha256": "45da5470e8ebc61f5bb7099d4f2a090ce84f307fcf730868def04ee3a4387e18",
+    "file": "sante-fr-cmp-tournesols-reims-51i03-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-charles-perrault-reims-51i03": {
+    "name": "Fiche « CMP infanto-juvénile Charles Perrault », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP infanto-juvénile Charles Perrault (51I03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/reims/cmp-infanto-juvenile-charles-perrault/cmp-infanto-juvenile-charles-perrault",
+    "archive": "https://web.archive.org/web/20261227002034id_/https://www.sante.fr/centre-medico-psychologique-cmp/reims/cmp-infanto-juvenile-charles-perrault/cmp-infanto-juvenile-charles-perrault",
+    "pinned": "archive",
+    "sha256": "e387bb1c935b45825d25795924f42777bd9b0829b78ee88bfb9edd52f2cd47b8",
+    "file": "sante-fr-cmp-charles-perrault-reims-51i03-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-sainte-menehould-51g02": {
+    "note": "Santé.fr (ROR) fiche of the EPSM de la Marne adult CMP in Sainte-Menehould, a 51G02 commune by the ANAP sector map, listed after the Châlons CMP of the service page (the fiche names no sector).",
+    "name": "Fiche « CMP adultes Sainte-Menehould » (51G02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes Sainte-Menehould (51G02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/sainte-menehould/cmp-adultes-sainte-menehould-epsm-marne",
+    "archive": "https://web.archive.org/web/20261223022052id_/https://www.sante.fr/centre-medico-psychologique-cmp/sainte-menehould/cmp-adultes-sainte-menehould-epsm-marne",
+    "pinned": "archive",
+    "sha256": "c546d2b66d92dffbb557098a5ae48cce49293cd984bfe4cd0217680de14d382d",
+    "file": "sante-fr-cmp-adultes-sainte-menehould-51g02-2026.html"
+  },
+  "sante-fr-cmp-les-promenades-fismes-51i03": {
+    "name": "Fiche « CMP « Les Promenades » CHU Reims, Fismes », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP « Les Promenades » CHU Reims, Fismes (51I03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/fismes/cmp-les-promenades-chu-reims/cmp-les-promenades",
+    "archive": "https://web.archive.org/web/20261224051313id_/https://www.sante.fr/centre-medico-psychologique-cmp/fismes/cmp-les-promenades-chu-reims/cmp-les-promenades",
+    "pinned": "archive",
+    "sha256": "b6f7190df7180316062f7c44c02a38d98e53914a8398eff07fdff95daf179985",
+    "file": "sante-fr-cmp-les-promenades-fismes-51i03-2026.html",
+    "keep_finess": true
+  },
+  "epsm-marne-reims-10": {
+    "name": "« Service Reims 10 », EPSM de la Marne, décembre 2026",
+    "title": "EPSM de la Marne, service Reims 10",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/service-reims-10",
+    "archive": "https://web.archive.org/web/20261225021123id_/https://www.epsm-marne.fr/nos-offres-de-soins/psychiatrie-adulte/service-reims-10",
+    "pinned": "archive",
+    "sha256": "ba6c47f96b8d7e3bd2b98b6cd7e2aa4057863fc3a0d08f251cb11673671b54ee",
+    "file": "epsm-marne-reims-10.html"
+  }
+}

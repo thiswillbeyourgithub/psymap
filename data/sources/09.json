@@ -1,0 +1,78 @@
+{
+  "sante-fr-cmp-adultes-lavelanet-09g01": {
+    "name": "Fiche « CMP adultes de Lavelanet » (09G01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes de Lavelanet (09G01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lavelanet/ch-ariege-couserans-psychiatrie-cmp-lavelanet/cmp-adultes-lavelanet-09g01",
+    "archive": "https://web.archive.org/web/20261220105410id_/https://www.sante.fr/centre-medico-psychologique-cmp/lavelanet/ch-ariege-couserans-psychiatrie-cmp-lavelanet/cmp-adultes-lavelanet-09g01",
+    "pinned": "archive",
+    "sha256": "8b832031a1beca1bcf41d1575cbdd12b0bf2f4f8370af77463fa998c9387c3b8",
+    "file": "sante-fr-cmp-adultes-lavelanet-09g01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-foix-adultes-09g02": {
+    "name": "Fiche « CMP adultes de Foix » (09G02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes de Foix (09G02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/foix/ch-ariege-couserans-psychiatrie-adulte-cmp-foix/cmp-foix-adultes-09g02",
+    "archive": "https://web.archive.org/web/20261220105450id_/https://www.sante.fr/centre-medico-psychologique-cmp/foix/ch-ariege-couserans-psychiatrie-adulte-cmp-foix/cmp-foix-adultes-09g02",
+    "pinned": "archive",
+    "sha256": "33235941ac0f6006a3898a6d4e16dda859364f58c402492851dfe781fdc0f23a",
+    "file": "sante-fr-cmp-foix-adultes-09g02-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-pamiers-09i01": {
+    "doc": "sante-fr-cmp-enfants-pamiers-09i01, sante-fr-cmp-enfants-lavelanet-09i01, icm-cmp-adultes-cahors, icm-cmp-adultes-gourdon, icm-cmp-adultes-prayssac, ch-bastia-cmp-fango, sante-fr-cmp-commentry-03i03: transcribed_cmps.py (Ariège, Lot, Haute-Corse, Allier, web pages).",
+    "name": "Fiche « CMP enfants Pamiers », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants de Pamiers (09I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/pamiers/ch-ariege-couserans-psychiatrie-adulte-cmp-pamiers/cmp-enfants-pamiers-09i01",
+    "archive_pending": true,
+    "sha256": "2dafadebc66e467ee5387c7d1789acdc05bc7f7bb25970a2d9cd731876fbd70b",
+    "file": "sante-fr-cmp-enfants-pamiers-09i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-lavelanet-09i01": {
+    "name": "Fiche « CMP enfants Lavelanet », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants de Lavelanet (09I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lavelanet/ch-ariege-couserans-psychiatrie-cmp-lavelanet/cmp-enfants-lavenalet-09i01",
+    "archive_pending": true,
+    "sha256": "68705f7ebbfa4fc4349f23eae5080fdf6d1e83ae405a97cb5af004ff46951e27",
+    "file": "sante-fr-cmp-enfants-lavelanet-09i01-2026.html",
+    "keep_finess": true
+  },
+  "ght09-cmp-enfants-saint-girons": {
+    "doc": "ght09-cmp-enfants-saint-girons: transcribed_cmps.py (Occitanie, web page).",
+    "name": "GHT de l'Ariège",
+    "title": "CMP enfants Saint-Girons, CATTP Lorry (CHAC)",
+    "edition": "juillet 2026",
+    "url": "https://www.ght09.fr/cmp-enfants-saint-girons-cattp-lorry-chac/",
+    "archive": "https://web.archive.org/web/20260718180122id_/https://www.ght09.fr/cmp-enfants-saint-girons-cattp-lorry-chac/",
+    "pinned": "archive",
+    "sha256": "b468718c1a75c435a2faed06a60bda67fb3279e1d6141bd73a54941af68b580e",
+    "file": "ght09-cmp-enfants-saint-girons-2026.html",
+    "keep_finess": true
+  },
+  "creai-occitanie-ariege-2020": {
+    "name": "« Repérage et prise en charge précoce : CAMSP, CMP, CMPP » (Ariège), CREAI-ORS Occitanie pour l'ARS Occitanie, septembre 2020",
+    "title": "CREAI-ORS Occitanie, CAMSP CMP CMPP de l'Ariège",
+    "edition": "septembre 2020",
+    "url": "https://creaiors-occitanie.fr/wp-content/uploads/2022/03/09-2019-Rapport-CAMSP-CMP-CMPP-VF.pdf",
+    "archive": "https://web.archive.org/web/20261226031952id_/https://creaiors-occitanie.fr/wp-content/uploads/2022/03/09-2019-Rapport-CAMSP-CMP-CMPP-VF.pdf",
+    "pinned": "archive",
+    "sha256": "3d07c8c494ced2a33f990c835998fe2ecc282d51472585238e8c2e8a20b0314d",
+    "file": "creai-occitanie-ariege-2020.pdf"
+  },
+  "ght09-repartition-lits-places": {
+    "doc": "ght09-repartition-lits-places, ch-claudel-presentation, icm-ch-falret, epsm-aube-livret-2025, ch-belair-projet-2023, chd-candelie-projet-2022, chs-jura-projet-2023, cglpl-ch-gers-2019: commune_checks.py (Ariège, Charente, Lot, Aube, Ardennes, Lot-et-Garonne, Jura, Gers, data/commune-checks.csv, whole department, hospital level).",
+    "name": "Page « La répartition des lits et des places au CHAC », GHT de l'Ariège, juillet 2026",
+    "title": "GHT 09, lits et places du CHAC",
+    "edition": "juillet 2026",
+    "url": "https://www.ght09.fr/la-repartition-des-lits-et-des-places-au-chac/",
+    "archive": "https://web.archive.org/web/20260808220407id_/https://www.ght09.fr/la-repartition-des-lits-et-des-places-au-chac/",
+    "pinned": "archive",
+    "sha256": "92246f2f24ba005e8059ff3ab84ec133f24cdd3a593410a3bacd047b6f6684e0",
+    "file": "ght09-repartition-lits-places-2026.html"
+  }
+}

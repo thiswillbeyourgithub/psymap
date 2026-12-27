@@ -1,0 +1,145 @@
+{
+  "chu-tours-cmp-cpu": {
+    "doc": "chu-tours-cmp-*: transcribed_cmps.py (Indre-et-Loire, web pages).",
+    "note": "Indre-et-Loire, CHRU de Tours. One page per CMP. The CPU and Psychiatrie D pages name their sector (37G02, 37G03); the Loches page does not, but Loches is only in 37G06 on the ANAP map.",
+    "name": "Page « CMP de la Clinique psychiatrique universitaire », site du CHRU de Tours, décembre 2026",
+    "title": "CHRU de Tours, CMP de la Clinique psychiatrique universitaire",
+    "edition": "décembre 2026",
+    "url": "https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-clinique-psychiatrique-universitaire-cpu/",
+    "archive": "https://web.archive.org/web/20261219064034id_/https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-clinique-psychiatrique-universitaire-cpu/",
+    "pinned": "archive",
+    "sha256": "ab614cc923246adeab870a0822d67ce26dadd9b2a5e3e9c020125aa90ae1c9f5",
+    "file": "chu-tours-cmp-cpu-2026.html"
+  },
+  "chu-tours-cmp-psychiatrie-d": {
+    "name": "Page « CMP Psychiatrie D », site du CHRU de Tours, décembre 2026",
+    "title": "CHRU de Tours, CMP Psychiatrie D",
+    "edition": "décembre 2026",
+    "url": "https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-psychiatrie-d/",
+    "archive": "https://web.archive.org/web/20261219064103id_/https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-psychiatrie-d/",
+    "pinned": "archive",
+    "sha256": "bdb275ebb0db12becca96ec6286f4a226ee1d927b214bf8166165cea840a91be",
+    "file": "chu-tours-cmp-psychiatrie-d-2026.html"
+  },
+  "chu-tours-cmp-loches": {
+    "name": "Page « CMP de Loches », site du CHRU de Tours, décembre 2026",
+    "title": "CHRU de Tours, CMP de Loches",
+    "edition": "décembre 2026",
+    "url": "https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-de-loches/",
+    "archive": "https://web.archive.org/web/20261219064127id_/https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-de-loches/",
+    "pinned": "archive",
+    "sha256": "7f137ab6372eb714af933209452c3c60424b622ef93140770efd94b845d2fe7f",
+    "file": "chu-tours-cmp-loches-2026.html"
+  },
+  "chu-tours-cmp-psychiatrie-b": {
+    "doc": "chu-tours-cmp-psychiatrie-b, chu-tours-cmp-chinon, chu-tours-cmp-chic, chu-tours-cmp-clocheville, chic-amboise-psychiatrie-adultes: transcribed_cmps.py (Indre-et-Loire, web pages).",
+    "note": "Indre-et-Loire. Pages CMP du CHRU de Tours (Psychiatrie B, Chinon, CHIC, Clocheville) et page psychiatrie adultes du CH intercommunal Amboise Château-Renault. Seule Clocheville nomme son intersecteur (II) ; ailleurs code du secteur de la commune. Psychiatrie B, Chinon et Clocheville gardent FINESS (CMP Psychiatrie A de Chambray, antenne de Sainte-Maure, autres CMP enfants). Web pages.",
+    "name": "CHRU de Tours",
+    "title": "Psychiatrie B, CMP, CATTP et hôpital de jour Espace de la Douzillère",
+    "edition": "juillet 2026",
+    "url": "https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/psychiatrie-b-cpts-hospitalisation-de-jour-cattp-cmp-espace-de-la-douzillere/",
+    "archive": "https://web.archive.org/web/20260718053724id_/https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/psychiatrie-b-cpts-hospitalisation-de-jour-cattp-cmp-espace-de-la-douzillere/",
+    "pinned": "archive",
+    "sha256": "91162260f748d0ae9281a35a010295c4576425eb27395467fedd5f2eab895aca",
+    "file": "chu-tours-cmp-psychiatrie-b-2026.html",
+    "keep_finess": true
+  },
+  "chu-tours-cmp-chinon": {
+    "name": "CHRU de Tours",
+    "title": "Centre médico-psychologique Saint Jean de Chinon",
+    "edition": "juin 2026",
+    "url": "https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-saint-jean-de-chinon/",
+    "archive": "https://web.archive.org/web/20260609053531id_/https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-saint-jean-de-chinon/",
+    "pinned": "archive",
+    "sha256": "43636e59546862bcdea7305beb0cb2ea67d0586570c42d5fb39dc7a9d6703098",
+    "file": "chu-tours-cmp-chinon-2026.html",
+    "keep_finess": true
+  },
+  "chic-amboise-psychiatrie-adultes": {
+    "name": "CH intercommunal Amboise Château-Renault",
+    "title": "Psychiatrie adultes",
+    "edition": "février 2025",
+    "url": "https://ch-amboise-chateaurenault.fr/psychiatrie/",
+    "archive": "https://web.archive.org/web/20250217131728id_/https://ch-amboise-chateaurenault.fr/psychiatrie/",
+    "pinned": "archive",
+    "sha256": "f14ae677d620dd810053766617ecf714296ca59ed80fe0367f900385503fc2b9",
+    "file": "chic-amboise-psychiatrie-adultes-2025.html"
+  },
+  "chu-tours-cmp-chic": {
+    "name": "CHRU de Tours",
+    "title": "Centre médico-psychologique du CH intercommunal Amboise Château-Renault",
+    "edition": "mai 2026",
+    "url": "https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-centre-hospitalier-intercommunal-amboise-chateau-renault-chic/",
+    "archive": "https://web.archive.org/web/20260519062741id_/https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-centre-hospitalier-intercommunal-amboise-chateau-renault-chic/",
+    "pinned": "archive",
+    "sha256": "9649c787bab257bfc2e1958bfb7001b5c7e7c148d4ea92892d9375785226977d",
+    "file": "chu-tours-cmp-chic-2026.html"
+  },
+  "chu-tours-cmp-clocheville": {
+    "name": "CHRU de Tours",
+    "title": "Centre médico-psychologique pédiatrique Clocheville",
+    "edition": "août 2026",
+    "url": "https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-clocheville/",
+    "archive": "https://web.archive.org/web/20260813151345id_/https://www.chu-tours.fr/etre-soigne-et-rendre-visite-a-un-patient/joindre-le-chru/liste-des-services/centre-medico-psychologique-cmp-clocheville/",
+    "pinned": "archive",
+    "sha256": "216319f37ed1dc2efcafb4091123698a6750ee7e860b1a42611587faf22210d9",
+    "file": "chu-tours-cmp-clocheville-2026.html",
+    "keep_finess": true
+  },
+  "chu-tours-sectorisation-saint-pierre-des-corps": {
+    "doc": "chu-tours-sectorisation-saint-pierre-des-corps: transcribed_cmps.py (Indre-et-Loire, web page).",
+    "note": "Indre-et-Loire. Result of the CHRU de Tours psychiatric sectorisation lookup for the commune of Saint-Pierre-des-Corps (a commune of 37G01 only in the ANAP map): Psychiatrie A, CMP in Chambray-les-Tours. Saint-Avertin and Montlouis give the same answer; Chambray and Joue go to Psychiatrie B (37G04). Web page.",
+    "name": "Sectorisation psychiatrie du CHRU de Tours, résultat pour Saint-Pierre-des-Corps, décembre 2026",
+    "title": "CHRU de Tours, sectorisation psychiatrie (Saint-Pierre-des-Corps)",
+    "edition": "décembre 2026",
+    "url": "https://www.chu-tours.fr/sectorisation-psychiatrie/?sect_id=8599&sect_type=c&chtours_evol=sectorisation",
+    "archive": "https://web.archive.org/web/20261222133425id_/https://www.chu-tours.fr/sectorisation-psychiatrie/?sect_id=8599&sect_type=c&chtours_evol=sectorisation",
+    "pinned": "archive",
+    "sha256": "0ae553047f67a0b185f0d48a92db0cccfd4825d4a448a3e7fb64884e7585d0ed",
+    "file": "chu-tours-sectorisation-saint-pierre-des-corps-2026.html"
+  },
+  "sante-fr-cmp-infanto-juvenile-amboise-37i01": {
+    "name": "Fiche « CMP infanto-juvénile Amboise » (37I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP infanto-juvénile Amboise (37I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/amboise/chic-amboise-hopital-robert-debre/cmp-infanto-juvenile-amboise",
+    "archive": "https://web.archive.org/web/20261223000439id_/https://www.sante.fr/centre-hospitalier-ch/amboise/chic-amboise-hopital-robert-debre/cmp-infanto-juvenile-amboise",
+    "pinned": "archive",
+    "sha256": "75bdce2797142ead35b8426e23114982adc7fa4242239510757b717165f2e8ff",
+    "file": "sante-fr-cmp-infanto-juvenile-amboise-37i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-infanto-juvenile-chateau-renault-37i01": {
+    "name": "Fiche « CMP infanto-juvénile Château-Renault » (37I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP infanto-juvénile Château-Renault (37I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/chateau-renault/chic-chateau-renault-hop-dr-j-delaneau/cmp-infanto-juvenile-chateau-renault",
+    "archive": "https://web.archive.org/web/20261223000524id_/https://www.sante.fr/centre-hospitalier-ch/chateau-renault/chic-chateau-renault-hop-dr-j-delaneau/cmp-infanto-juvenile-chateau-renault",
+    "pinned": "archive",
+    "sha256": "69b0dc418fc0fd7d690bc7f038d4335d5c73ef8089c2a08c0dc45e0a17ea3517",
+    "file": "sante-fr-cmp-infanto-juvenile-chateau-renault-37i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-ligueil-37i03": {
+    "name": "Fiche « CMP enfants Ligueil », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants Ligueil (37I03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ligueil/cmp-enfants-ligueil/cmp-ligueil",
+    "archive": "https://web.archive.org/web/20261224051117id_/https://www.sante.fr/centre-medico-psychologique-cmp/ligueil/cmp-enfants-ligueil/cmp-ligueil",
+    "pinned": "archive",
+    "sha256": "ae797c3229b285183801a46cda9f6c912daaed6864005381f87c72c84cc42249",
+    "file": "sante-fr-cmp-enfants-ligueil-37i03-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-ados-chambray-37i03": {
+    "name": "Fiche « CMP enfants ados Chambray », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants ados Chambray (37I03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/chambray-les-tours/cmp-enfants-ados-perinat-chambray/cmp-enfants-ados-chambray",
+    "archive": "https://web.archive.org/web/20261224051157id_/https://www.sante.fr/centre-medico-psychologique-cmp/chambray-les-tours/cmp-enfants-ados-perinat-chambray/cmp-enfants-ados-chambray",
+    "pinned": "archive",
+    "sha256": "472e107115c97714a1420400ce25dd1312e5eb7d22ca25521664e01dd5b2f4cb",
+    "file": "sante-fr-cmp-enfants-ados-chambray-37i03-2026.html",
+    "keep_finess": true
+  }
+}

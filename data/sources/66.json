@@ -1,0 +1,46 @@
+{
+  "sante-fr-ceret-cmp-adulte-66g04": {
+    "name": "Fiche « CMP adulte de Céret (CH Thuir) » (66G04), Santé.fr, juin 2026",
+    "title": "Santé.fr, CMP adulte de Céret (CH Thuir) (66G04)",
+    "edition": "juin 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ceret/ch-thuir-psychiatrie-adulte-cmp-ceret/cmp-adulte-ceret-66g04",
+    "archive": "https://web.archive.org/web/20260605215658id_/https://www.sante.fr/centre-medico-psychologique-cmp/ceret/ch-thuir-psychiatrie-adulte-cmp-ceret/cmp-adulte-ceret-66g04",
+    "pinned": "archive",
+    "sha256": "7ed22b9e7fd843bc9c10ad5f62b2ced9729e655a6ac30aacc1c20db26b20102e",
+    "file": "sante-fr-ceret-cmp-adulte-66g04-2026.html",
+    "keep_finess": true
+  },
+  "ch-thuir-annuaire-structures": {
+    "doc": "ch-thuir-annuaire-structures: transcribed_cmps.py (Pyrénées-Orientales, web page).",
+    "note": "Pyrénées-Orientales. Le CH de Thuir liste ses structures par pôle, sans code de secteur ; adultes : code de la commune, enfants : mention « secteur Nord/Sud ». CMP du pôle Perpignan (Moulin à Vent, Wilson : 66G03 ou 66G05) et CMP intersectoriel de Perpignan omis. Pas de keep_finess : les unités FINESS restantes ont d'anciennes adresses (St-Paul rue Arago, Thuir enfants) ou ne sont plus listées (Saillagouse). Web page.",
+    "name": "Centre hospitalier de Thuir",
+    "title": "Annuaire : une structure",
+    "edition": "juin 2026",
+    "url": "https://www.ch-thuir.fr/annuaire/une-structure/",
+    "archive": "https://web.archive.org/web/20260610154946id_/https://www.ch-thuir.fr/annuaire/une-structure/",
+    "pinned": "archive",
+    "sha256": "59a7d36fd471c48e979e55612911a7b1721fdc12f073d605b10aa4f831f2bd93",
+    "file": "ch-thuir-annuaire-structures-2026.html"
+  },
+  "sante-fr-cmp-adulte-moulin-vent-perpignan-66g03": {
+    "name": "Fiche « CMP adultes Moulin à Vent Perpignan (CH de Thuir) » (66G03), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes Moulin à Vent Perpignan (CH de Thuir) (66G03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/perpignan/ch-thuir-psychiatrie-adulte-cmp-perpignan/cmp-adulte-moulin-vent-perpignan-66g03",
+    "archive": "https://web.archive.org/web/20261221093406id_/https://www.sante.fr/centre-medico-psychologique-cmp/perpignan/ch-thuir-psychiatrie-adulte-cmp-perpignan/cmp-adulte-moulin-vent-perpignan-66g03",
+    "pinned": "archive",
+    "sha256": "2aed57f62d09f50c4c01cd223d4f1e785fde4dec2565a06e5e687d92aac235e4",
+    "file": "sante-fr-cmp-adulte-moulin-vent-perpignan-66g03-2026.html",
+    "keep_finess": true
+  },
+  "ch-thuir-pea-2024": {
+    "name": "Page « Pôle enfants et adolescents » du CHS de Thuir, juin 2024",
+    "title": "CHS de Thuir, pôle enfants et adolescents",
+    "edition": "juin 2024",
+    "url": "https://www.ch-thuir.fr/poles/enfants-adolescents/",
+    "archive": "https://web.archive.org/web/20261226131241id_/https://www.ch-thuir.fr/poles/enfants-adolescents/",
+    "pinned": "archive",
+    "sha256": "fd45efd36e0d139a8a82c6c4cce162a52ed1654825dbfece53a7cc9763712e2d",
+    "file": "ch-thuir-pea-2024.html"
+  }
+}

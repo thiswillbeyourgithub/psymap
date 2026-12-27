@@ -1,0 +1,134 @@
+{
+  "chlaval-psychiatrie-adulte": {
+    "doc": "chlaval-psychiatrie-adulte: transcribed_cmps.py (Mayenne, web page).",
+    "note": "Page « Psychiatrie adulte » du CH de Laval : CMP Laval Est, Laval Ouest et Evron, sans code de secteur. Est = 53G03 (Évron, Bonchamp), Ouest = 53G02 (Saint-Berthevin, Loiron-Ruillé) d'après les communes ANAP. Web page.",
+    "name": "CH de Laval",
+    "title": "Psychiatrie adulte (Service de Psychiatrie Adulte Lavallois)",
+    "edition": "décembre 2026",
+    "url": "https://www.chlaval.fr/services/psychiatrie-adulte/",
+    "archive": "https://web.archive.org/web/20261219180408id_/https://www.chlaval.fr/services/psychiatrie-adulte/",
+    "pinned": "archive",
+    "sha256": "a2ce27f7a0e3034bd24aaa7c9dc5044364c2e630effc77a825a146ccf9f8584b",
+    "file": "chlaval-psychiatrie-adulte-2026.html"
+  },
+  "ch-haut-anjou-flyer-cmp": {
+    "name": "CH du Haut Anjou",
+    "title": "Dépliant CMP et UMP",
+    "edition": "avril 2024",
+    "url": "https://www.ch-hautanjou.fr/wp-content/uploads/2022/11/flyer-cmp_ump.pdf",
+    "archive_pending": true,
+    "sha256": "2a1eb1e7c27a6bfec0c89bd6d99c2730c74f74d4cad86221d028ea1d57914778",
+    "file": "ch-haut-anjou-flyer-cmp-2024.pdf",
+    "keep_finess": true
+  },
+  "ch-mayenne-livret-sante-mentale": {
+    "doc": "ch-mayenne-livret-sante-mentale: transcribed_cmps.py (Mayenne, PDF).",
+    "note": "Mayenne, CH du Nord-Mayenne. Livret d'accueil santé mentale : le pôle assure le secteur « Nord-Mayenne (53 G 01) » (p.2) ; p.4 donne ses trois CMP adultes avec adresse et téléphone (p.5 les répète avec deux numéros erronés). Ils remplacent les unités FINESS du secteur, aux adresses périmées. PDF.",
+    "name": "CH du Nord-Mayenne, livret d'accueil santé mentale",
+    "title": "Votre livret d'accueil santé mentale, site La Plaine",
+    "edition": "novembre 2024",
+    "url": "https://www.ch-mayenne.fr/document/livret-daccueil-sante-mentale.pdf",
+    "archive": "https://web.archive.org/web/20261223020748id_/https://www.ch-mayenne.fr/document/livret-daccueil-sante-mentale.pdf",
+    "pinned": "archive",
+    "sha256": "c97e15c74db8e85645ed725129a9cd2e7f569be3b0f491f38caa4a3982e14386",
+    "file": "ch-mayenne-livret-sante-mentale-2024.pdf"
+  },
+  "ch-haut-anjou-psychiatrie": {
+    "doc": "ch-haut-anjou-psychiatrie: transcribed_cmps.py (Mayenne, web page, keep_finess).",
+    "note": "Mayenne, CH du Haut-Anjou, établissement désigné du 53G04. Sa page psychiatrie donne l'adresse de l'hôpital Saint-Julien et le téléphone du CMP, sans code ; Château-Gontier-sur-Mayenne est entière en 53G04 sur l'ANAP. Les autres CMP FINESS du secteur restent (keep_finess).",
+    "name": "Page « Psychiatrie », site du CH du Haut-Anjou, décembre 2026",
+    "title": "CH du Haut-Anjou, psychiatrie",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-hautanjou.fr/specialite/psychiatrie/",
+    "archive": "https://web.archive.org/web/20261223020833id_/https://www.ch-hautanjou.fr/specialite/psychiatrie/",
+    "pinned": "archive",
+    "sha256": "ec4c7d7501047712d4c1ebe4fcf369e847d8e7d172b9a51e9b9ba202b306df1d",
+    "file": "ch-haut-anjou-psychiatrie-2026.html",
+    "keep_finess": true
+  },
+  "ptsm53-cmp-infanto-juvenile-mayenne": {
+    "doc": "ptsm53-*: transcribed_cmps.py (Mayenne, web pages, keep_finess for the adult ones).",
+    "note": "Mayenne, annuaire du Projet territorial de santé mentale (ptsm53.fr), fiches mises à jour en avril 2026 : une page par CMP, sans code de secteur, rattachée par sa commune (carte ANAP). Laval, partagée entre 53I01 et 53I02, n'est pas reprise. Les fiches enfants remplacent les unités FINESS, aux adresses périmées (et qui mettent en 53I02 les CMP adultes du Haut-Anjou) ; en 53G04 les autres CMP FINESS restent (keep_finess).",
+    "name": "Fiche « CMP infanto-juvénile de Mayenne », annuaire du PTSM 53, avril 2026",
+    "title": "PTSM 53, CMP infanto-juvénile de Mayenne",
+    "edition": "avril 2026",
+    "url": "https://ptsm53.fr/annuaire/centre-hospitalier-nord-mayenne-mayenne/cmp-infanto-juvenile-mayenne/",
+    "archive": "https://web.archive.org/web/20261223020917id_/https://ptsm53.fr/annuaire/centre-hospitalier-nord-mayenne-mayenne/cmp-infanto-juvenile-mayenne/",
+    "pinned": "archive",
+    "sha256": "eb037f7efda3ba84a1d5c0d32064d1a8d3171a355dfaa445483469d17618317b",
+    "file": "ptsm53-cmp-infanto-juvenile-mayenne-2026.html"
+  },
+  "ptsm53-cmp-infanto-juvenile-ernee": {
+    "name": "Fiche « CMP infanto-juvénile d'Ernée », annuaire du PTSM 53, avril 2026",
+    "title": "PTSM 53, CMP infanto-juvénile d'Ernée",
+    "edition": "avril 2026",
+    "url": "https://ptsm53.fr/annuaire/centre-hospitalier-de-laval/cmp-infanto-juvenile-ernee/",
+    "archive": "https://web.archive.org/web/20261223021004id_/https://ptsm53.fr/annuaire/centre-hospitalier-de-laval/cmp-infanto-juvenile-ernee/",
+    "pinned": "archive",
+    "sha256": "2bf626ec9e7aed2d5a9f1a1529d975a4f2dcbee120df7532c30d4f1fb96a81b8",
+    "file": "ptsm53-cmp-infanto-juvenile-ernee-2026.html"
+  },
+  "ptsm53-cmp-infanto-juvenile-evron": {
+    "name": "Fiche « CMP infanto-juvénile d'Évron », annuaire du PTSM 53, avril 2026",
+    "title": "PTSM 53, CMP infanto-juvénile d'Évron",
+    "edition": "avril 2026",
+    "url": "https://ptsm53.fr/annuaire/centre-hospitalier-de-laval/cmp-infanto-juvenile-evron/",
+    "archive": "https://web.archive.org/web/20261223021048id_/https://ptsm53.fr/annuaire/centre-hospitalier-de-laval/cmp-infanto-juvenile-evron/",
+    "pinned": "archive",
+    "sha256": "76ecf93eed52cda13060455ac929a905ea4638eeb11aad9fb2e53dfe35997305",
+    "file": "ptsm53-cmp-infanto-juvenile-evron-2026.html"
+  },
+  "ptsm53-cmp-chateau-gontier-sur-mayenne": {
+    "name": "Fiche « CMP infanto-juvénile de Château-Gontier », annuaire du PTSM 53, avril 2026",
+    "title": "PTSM 53, CMP infanto-juvénile de Château-Gontier",
+    "edition": "avril 2026",
+    "url": "https://ptsm53.fr/annuaire/centre-hospitalier-du-haut-anjou-chateau-gontier-sur-mayenne/cmp-chateau-gontier-sur-mayenne/",
+    "archive": "https://web.archive.org/web/20261223021207id_/https://ptsm53.fr/annuaire/centre-hospitalier-du-haut-anjou-chateau-gontier-sur-mayenne/cmp-chateau-gontier-sur-mayenne/",
+    "pinned": "archive",
+    "sha256": "c7439ade6c7fca0c32314c88c55458be45b36d0c1ce93f140a47632c438ef889",
+    "file": "ptsm53-cmp-chateau-gontier-sur-mayenne-2026.html"
+  },
+  "ptsm53-cmp-adultes-cosse-le-vivien": {
+    "name": "Fiche « CMP adultes de Cossé-le-Vivien », annuaire du PTSM 53, avril 2026",
+    "title": "PTSM 53, CMP adultes de Cossé-le-Vivien",
+    "edition": "avril 2026",
+    "url": "https://ptsm53.fr/annuaire/centre-hospitalier-du-haut-anjou-chateau-gontier-sur-mayenne/cmp-adultes-cosse-le-vivien/",
+    "archive": "https://web.archive.org/web/20261223021252id_/https://ptsm53.fr/annuaire/centre-hospitalier-du-haut-anjou-chateau-gontier-sur-mayenne/cmp-adultes-cosse-le-vivien/",
+    "pinned": "archive",
+    "sha256": "d7c4b0ae48a08c0096cf2836447f889cca1f8a25352a9eae98f0fd5bf76d76db",
+    "file": "ptsm53-cmp-adultes-cosse-le-vivien-2026.html",
+    "keep_finess": true
+  },
+  "ptsm53-cmp-adulte-renaze": {
+    "name": "Fiche « CMP adultes de Renazé », annuaire du PTSM 53, avril 2026",
+    "title": "PTSM 53, CMP adultes de Renazé",
+    "edition": "avril 2026",
+    "url": "https://ptsm53.fr/annuaire/centre-hospitalier-du-haut-anjou-chateau-gontier-sur-mayenne/cmp-adulte-renaze/",
+    "archive": "https://web.archive.org/web/20261223021339id_/https://ptsm53.fr/annuaire/centre-hospitalier-du-haut-anjou-chateau-gontier-sur-mayenne/cmp-adulte-renaze/",
+    "pinned": "archive",
+    "sha256": "2dce5004cb7488033319963ae5230f6868e069a19640077af554b4b22cb04787",
+    "file": "ptsm53-cmp-adulte-renaze-2026.html",
+    "keep_finess": true
+  },
+  "chl-pedopsychiatrie-mayenne": {
+    "doc": "chl-pedopsychiatrie-mayenne: commune_checks.py (Mayenne, data/commune-checks.csv, whole department, hospital level).",
+    "name": "Page « Pédopsychiatrie », CH de Laval, février 2026",
+    "title": "CH de Laval, pédopsychiatrie",
+    "edition": "février 2026",
+    "url": "https://www.chlaval.fr/services/pedopsychiatrie/",
+    "archive": "https://web.archive.org/web/20260510115455id_/https://www.chlaval.fr/services/pedopsychiatrie/",
+    "pinned": "archive",
+    "sha256": "0ea6b183f9e5fe52e9202a7c9d728a2b1a2366bbcea7e5d964df6e32047d4ffb",
+    "file": "chl-pedopsychiatrie-mayenne-2026.html"
+  },
+  "ars-pdl-annuaire-acteurs-53": {
+    "name": "« Agir ensemble contre le suicide en Pays de la Loire », annuaire des acteurs ressources de la Mayenne, ARS Pays de la Loire, 2022",
+    "title": "ARS Pays de la Loire, annuaire des acteurs ressources, Mayenne",
+    "edition": "2022",
+    "url": "https://www.pays-de-la-loire.ars.sante.fr/media/13732/download",
+    "archive": "https://web.archive.org/web/20230711111938id_/https://www.pays-de-la-loire.ars.sante.fr/media/13732/download",
+    "pinned": "archive",
+    "sha256": "75548ac17820fee8032dbbfc77782da6b3f4a79798138ce84285ce7766059f90",
+    "file": "ars-pdl-annuaire-acteurs-53-2022.pdf"
+  }
+}

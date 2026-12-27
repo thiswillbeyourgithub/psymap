@@ -1,0 +1,90 @@
+{
+  "ghr-cmp": {
+    "doc": "ghr-cmp: regnier_parser.py (Ille-et-Vilaine)",
+    "name": "« Les soins ambulatoires en psychiatrie », CH Guillaume Régnier, 02/06/2025",
+    "title": "Soins ambulatoires CH Guillaume Régnier",
+    "edition": "juin 2025",
+    "url": "https://www.ch-guillaumeregnier.fr/data/Les_soins_ambulatoire_en_psychiatrie.pdf",
+    "archive": "https://web.archive.org/web/20260306113453id_/https://www.ch-guillaumeregnier.fr/data/Les_soins_ambulatoire_en_psychiatrie.pdf",
+    "sha256": "10c3480e0bd830fd3b4212821e97c00a031d000e15f5370076d68f91b351edde",
+    "file": "ch-guillaume-regnier-soins-ambulatoires-2025.pdf"
+  },
+  "chgr-flyer-cmp-vitre-2024": {
+    "doc": "chgr-flyer-cmp-vitre-2024, repsy-repertoire-isere-2020, marseille-orienter-cmp-2017, cglpl-edouard-toulouse-2018, fbs-cmpea-zones-2017, mazurelle-secteurs-adulte-2026, mazurelle-secteurs-enfant-2026: commune_checks.py (Ille-et-Vilaine, Isère, Bouches-du-Rhône, Côtes-d'Armor, Vendée, data/commune-checks.csv).",
+    "name": "« CMP Vitré, secteur G06 », dépliant du CH Guillaume Régnier, mai 2024",
+    "title": "CH Guillaume Régnier, CMP Vitré",
+    "edition": "mai 2024",
+    "url": "https://landavran.fr/wp-content/uploads/sites/311/2018/01/Flyer-CMP-Vitre.pdf",
+    "archive_pending": true,
+    "sha256": "8e3dff493425701cb5699ef41777703f1557c3ff52ddeba61dec67882b197d58",
+    "file": "chgr-flyer-cmp-vitre-2024.pdf"
+  },
+  "ghre-cmp-adultes": {
+    "doc": "ghre-cmp-adultes, ghre-cmpea: transcribed_cmps.py (Ille-et-Vilaine, web pages).",
+    "note": "Ille-et-Vilaine: the CMPs of the GH Rance Émeraude (Saint-Malo), web pages. The adult page lists the communes of each CMP: Dinard and Combourg are in 35G01, Dol-de-Bretagne in 35G02, Saint-Malo serves both.",
+    "name": "« CMP adultes », site du GH Rance Émeraude, décembre 2026",
+    "title": "GH Rance Émeraude, CMP adultes",
+    "edition": "décembre 2026",
+    "url": "https://www.gh-re.fr/cmp-st-malo/5/43/156",
+    "archive": "https://web.archive.org/web/20261219142126id_/https://www.gh-re.fr/cmp-st-malo/5/43/156",
+    "pinned": "archive",
+    "sha256": "615f72dc6e71e539aeacf8d7766e40bc8afd6f478f5af1a05bafb065b603f49a",
+    "file": "ghre-cmp-adultes-2026.html"
+  },
+  "ghre-cmpea": {
+    "name": "« CMPEA », site du GH Rance Émeraude, décembre 2026",
+    "title": "GH Rance Émeraude, CMPEA",
+    "edition": "décembre 2026",
+    "url": "https://www.gh-re.fr/CMPEA/5/43/31",
+    "archive": "https://web.archive.org/web/20261219142150id_/https://www.gh-re.fr/CMPEA/5/43/31",
+    "pinned": "archive",
+    "sha256": "0611d29a5af8dba443be584228420366b1600d74547f9371d4d2886fac10c864",
+    "file": "ghre-cmpea-2026.html"
+  },
+  "sante-fr-cattp-adultes-redon-secteur-35g11": {
+    "name": "Fiche « CATTP adultes de Redon » (35G11), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP adultes de Redon (35G11)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/redon/chirc-cattp-redon/cattp-adultes-redon-secteur-35g11",
+    "archive": "https://web.archive.org/web/20261220113321id_/https://www.sante.fr/centre-medico-psychologique-cmp/redon/chirc-cattp-redon/cattp-adultes-redon-secteur-35g11",
+    "pinned": "archive",
+    "sha256": "e652a77b2f2d9933a45971f4bc08ceeb32d4c6fb7c5f703d1e3a9f61c1fd8a94",
+    "file": "sante-fr-cattp-adultes-redon-secteur-35g11-2026.html",
+    "keep_finess": true
+  },
+  "ch-redon-cmp-2021": {
+    "doc": "ch-redon-cmp-2021: transcribed_cmps.py (Ille-et-Vilaine, adult CMP of 35G11, web page).",
+    "note": "Ille-et-Vilaine, CHI Redon-Carentoir, page of its adult CMP, which serves \"le secteur géographique 35G11\". The site has been in maintenance (503) since at least late 2026, so the last capture of the page (2021) is the copy. Web page.",
+    "name": "CHI Redon-Carentoir",
+    "title": "Centre médico-psychologique (CMP)",
+    "edition": "septembre 2021",
+    "url": "https://www.ch-redon-carentoir.fr/patients/je-decouvre-les-services-1945.html?tx_stratishospital_services%5Bservice%5D=34&tx_stratishospital_services%5Baction%5D=show&tx_stratishospital_services%5Bcontroller%5D=Service&cHash=5a869f784653c7dfc66d8c2c652f5664",
+    "archive": "https://web.archive.org/web/20210918155849id_/https://www.ch-redon-carentoir.fr/patients/je-decouvre-les-services-1945.html?tx_stratishospital_services%5Bservice%5D=34&tx_stratishospital_services%5Baction%5D=show&tx_stratishospital_services%5Bcontroller%5D=Service&cHash=5a869f784653c7dfc66d8c2c652f5664",
+    "pinned": "archive",
+    "sha256": "bb31d749b924358013410879b4fbb98eafd4fff86a3ef159dc01019a8c5a1bcf",
+    "file": "ch-redon-cmp-2021.html"
+  },
+  "ghre-cmpea-communes-2021": {
+    "doc": "ghre-cmpea-communes-2021: commune_checks.py (Ille-et-Vilaine, data/commune-checks.csv, CMPEA commune lists of 35I01).",
+    "name": "Page « Psychiatrie de l'enfant et de l'adolescent », GHT Rance Émeraude, 2021",
+    "title": "GHT Rance Émeraude, psychiatrie de l'enfant et de l'adolescent",
+    "edition": "septembre 2021",
+    "url": "https://www.cht-ranceemeraude.fr/sante-mentale/psychiatrie-de-lenfant-et-de-ladolescent.html",
+    "archive": "https://web.archive.org/web/20210916104904id_/https://www.cht-ranceemeraude.fr/sante-mentale/psychiatrie-de-lenfant-et-de-ladolescent.html",
+    "pinned": "archive",
+    "sha256": "1074bb0d0c1c27a0fcf35c93190b3e863116bddec625ea1d10f9181be2ca6acb",
+    "file": "ghre-cmpea-communes-2021.html"
+  },
+  "clsm-saint-malo-livret-2025": {
+    "doc": "clsm-saint-malo-livret-2025: commune_checks.py (Ille-et-Vilaine, data/commune-checks.csv).",
+    "note": "Livret santé mentale of the Conseil local de santé mentale of the Pays de Saint-Malo (CCAS de Saint-Malo, September 2025): its page 6 table gives the communes of each CMP with its printed sector (G01, G02, G07, G08), which cross-check the ANAP communes (data/commune-checks.csv). Left out: the Côtes-d'Armor communes of the Dinard CMP (Lancieux, Langrolay-sur-Rance, Pleslin-Trigavou, Saint-Jacut-de-la-Mer, Tréméreuc), and the communes merged since (Ploubalay, Plessix-Balisson, Trégon, Lanhélin, Saint-Pierre-de-Plesguen, Tressé, Hédé). The G08 column lists only its three Pays de Saint-Malo communes. Its G01 and G02 are swapped against ANAP for every commune (Saint-Malo and Dol in G01, Dinard and Combourg in G02), which the mismatch issues show; G07 and G08 agree.",
+    "name": "« La santé mentale nous concerne tous », Conseil local de santé mentale du Pays de Saint-Malo, septembre 2025",
+    "title": "CLSM du Pays de Saint-Malo, livret santé mentale",
+    "edition": "septembre 2025",
+    "url": "https://santementale35.fr/app/uploads/2025/09/livret-sante-mentale-m6pqnh-compressed.pdf",
+    "archive": "https://web.archive.org/web/20261225000220id_/https://santementale35.fr/app/uploads/2025/09/livret-sante-mentale-m6pqnh-compressed.pdf",
+    "pinned": "archive",
+    "sha256": "1e92064647004da35bc00275e5a29ab43271a40ab8125e2d120996ea59fe9fe5",
+    "file": "clsm-saint-malo-livret-2025.pdf"
+  }
+}

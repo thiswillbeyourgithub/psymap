@@ -1,0 +1,45 @@
+{
+  "sante-fr-belfort-cmp-basquiat": {
+    "note": "Santé.fr (ROR) page of the adolescent CMP Basquiat in Belfort, sector 90I01.",
+    "name": "Fiche « Cmp adolescent basquiat », Santé.fr, juillet 2026",
+    "title": "Santé.fr, CMP adolescent Basquiat (Belfort)",
+    "edition": "juillet 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/belfort/centre-medico-psychologique-adolescent-basquiat/cmp-adolescent-basquiat",
+    "archive": "https://web.archive.org/web/20260717050813id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/belfort/centre-medico-psychologique-adolescent-basquiat/cmp-adolescent-basquiat",
+    "pinned": "archive",
+    "sha256": "6c05e2b5a0860274ba3ebbcf2ef0967a753d9706bf5d7dc035a967f940e3becf",
+    "file": "sante-fr-belfort-cmp-basquiat-2026.html"
+  },
+  "sante-fr-bavilliers-cmp-enfants-90i01": {
+    "name": "Fiche « Cmp enfants aire urbaine - 90i01 » du Centre Pierre Engel, Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants Aire urbaine (90I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bavilliers/centre-pierre-engel/cmp-enfants-aire-urbaine-90i01",
+    "archive": "https://web.archive.org/web/20261220102436id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bavilliers/centre-pierre-engel/cmp-enfants-aire-urbaine-90i01",
+    "pinned": "archive",
+    "sha256": "d54643e2186b4c3957278bc3205ca14429b60c8b787da2470f73323b30374a64",
+    "file": "sante-fr-bavilliers-cmp-enfants-90i01-2026.html"
+  },
+  "sante-fr-bavilliers-hdj-enfants-90i01": {
+    "name": "Fiche « Hopital de jour enfants aire urbaine - 90i01 » du Centre Pierre Engel, Santé.fr, décembre 2026",
+    "title": "Santé.fr, HDJ enfants Aire urbaine (90I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bavilliers/centre-pierre-engel/hopital-de-jour-enfants-aire-urbaine-90i01",
+    "archive": "https://web.archive.org/web/20261220102518id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bavilliers/centre-pierre-engel/hopital-de-jour-enfants-aire-urbaine-90i01",
+    "pinned": "archive",
+    "sha256": "5d57ae533ca0051e4c2d999fcd40fdd0ded0506e80440faf9901ec52ae444e09",
+    "file": "sante-fr-bavilliers-hdj-enfants-90i01-2026.html"
+  },
+  "csm-nfc-annuaire": {
+    "doc": "csm-nfc-annuaire: transcribed_cmps.py (Territoire de Belfort, the CPG Belfort of sector 90G03).",
+    "note": "Annuaire de la Coordination santé mentale Nord Franche-Comté: the fiche of the CPG Belfort (AHBFC) says it takes care of the adult sector 90G03 outside the hospital. 90G03 is the current code of the Belfort adult psychiatry (the PTSM 2019-2023 merges 90G01 and 90G02), the ANAP list still has 90G01 and 90G02, so both get this CMP.",
+    "name": "Annuaire de la Coordination santé mentale Nord Franche-Comté, 2026",
+    "title": "Coordination santé mentale Nord Franche-Comté, annuaire",
+    "edition": "2026",
+    "url": "https://coordination-sante-mentale.fr/annuaire--1643810185.html",
+    "archive": "https://web.archive.org/web/20261219073624id_/https://coordination-sante-mentale.fr/annuaire--1643810185.html",
+    "pinned": "archive",
+    "sha256": "3c6f6899cdbf5d7bf63faf741574a2002d715dd85ed44e370f448102ee1c9c68",
+    "file": "csm-nfc-annuaire-2026.html"
+  }
+}

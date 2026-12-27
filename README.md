@@ -260,7 +260,7 @@ print(beauvais["parts"][0]["a"], beauvais["parts"][0]["c"])  # 60G01 60I02
 
 ## Installation et mise en ligne
 
-Les données et les PDF ne sont **pas versionnés** (les PDF appartiennent à leurs éditeurs) : voir [Démarrage rapide](#démarrage-rapide). `download` les met dans `data/psycom-guides-sante-mentale/`, qui sert de copie locale. Si un éditeur retire un PDF, sa copie archivée (clé `archive` de `GUIDES` dans `parser/build_data.py` et de `parser/pdf_sources.py`) est le même fichier : il suffit de la mettre comme `url`. Le script se lance aussi sans installation grâce à son en-tête PEP 723 : `uv run parser/build_data.py serve`.
+Les données et les PDF ne sont **pas versionnés** (les PDF appartiennent à leurs éditeurs) : voir [Démarrage rapide](#démarrage-rapide). `download` les met dans `data/psycom-guides-sante-mentale/`, qui sert de copie locale. Si un éditeur retire un PDF, sa copie archivée (clé `archive` de `GUIDES` dans `parser/build_data.py` et des fichiers `data/sources/*.json`) est le même fichier : il suffit de la mettre comme `url`. Le script se lance aussi sans installation grâce à son en-tête PEP 723 : `uv run parser/build_data.py serve`.
 
 Pour mettre le site en ligne : lancez `build`, puis copiez le dossier `web/` sur n'importe quel hébergement statique, puis lancez `generate --out` sur ce dossier publié : il y ajoute `site-config.js`, `changelog.json` (notes de version), les pages Markdown (voir [Assistants IA](#assistants-ia)) et, avec la mesure d'audience, les pages HTML dont la politique de sécurité autorise le serveur umami. `generate` refuse d'écrire dans `web/`. Le site ne fonctionne pas ouvert en `file://`.
 
@@ -287,7 +287,7 @@ python parser/build_data.py fetch-communes   # met à jour la copie locale des c
 python parser/build_data.py fetch-ban        # extrait les voies de Paris, Saint-Denis et Montreuil de la Base Adresse Nationale dans data/ban-voies.csv
 python parser/build_data.py fetch-geocode   # géocode avec la BAN les adresses de la dernière construction absentes de data/geocoded-addresses.csv (`--all` : toutes)
 python parser/build_data.py check-sources    # vérifie que chaque PDF est toujours en ligne, à son adresse et dans la Wayback Machine, et que c'est le même fichier
-python parser/build_data.py archive          # capture sur la Wayback Machine les pages web en attente (archive_pending) et les épingle dans parser/pdf_sources.py ; suivi dans pending-archive.local.md, `--watch CLÉ URL` y ajoute une page hors table à capturer
+python parser/build_data.py archive          # capture sur la Wayback Machine les pages web en attente (archive_pending) et les épingle dans data/sources/*.json ; suivi dans pending-archive.local.md, `--watch CLÉ URL` y ajoute une page hors table à capturer
 python parser/build_data.py site-config      # affiche site-config.js (mesure d'audience)
 python parser/build_data.py generate --out D # écrit site-config.js, changelog.json, llms.txt, md/ et, avec umami, les pages avec leur CSP dans D
 uv run parser/fetch_anap.py                  # extrait la carte ANAP dans data/anap-zones.csv (à lancer à chaque mise à jour de la carte)

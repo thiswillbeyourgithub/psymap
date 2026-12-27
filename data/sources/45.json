@@ -1,0 +1,34 @@
+{
+  "epsm-loiret-filiere-ambulatoire": {
+    "doc": "epsm-loiret-filiere-ambulatoire, epsm-loiret-pedopsychiatrie, ch-montargis-services: transcribed_cmps.py (Loiret, web pages).",
+    "note": "Loiret. EPSM du Loiret (pages des filières adulte et enfant, CMP sans secteur) et CH de l'agglomération montargoise : code du secteur de la commune ; les CMP d'Orléans (ville partagée) ne sont pas repris. Web pages.",
+    "name": "EPSM du Loiret",
+    "title": "Filière ambulatoire (psychiatrie de l'adulte)",
+    "edition": "juin 2026",
+    "url": "https://www.epsm-loiret.fr/nos-activites/psychiatrie-de-ladulte/filiere-ambulatoire/",
+    "archive": "https://web.archive.org/web/20260616221347id_/https://www.epsm-loiret.fr/nos-activites/psychiatrie-de-ladulte/filiere-ambulatoire/",
+    "pinned": "archive",
+    "sha256": "0ad71920518325434b32e7a6ee67a2ffc0f765ccd4b0a541b85eaebe57619535",
+    "file": "epsm-loiret-filiere-ambulatoire-2026.html"
+  },
+  "epsm-loiret-pedopsychiatrie": {
+    "name": "EPSM du Loiret",
+    "title": "Psychiatrie de l'enfant et de l'adolescent",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-loiret.fr/nos-activites/psychiatrie-de-lenfant-et-de-ladolescent/",
+    "archive": "https://web.archive.org/web/20261215181445id_/https://www.epsm-loiret.fr/nos-activites/psychiatrie-de-lenfant-et-de-ladolescent/",
+    "pinned": "archive",
+    "sha256": "ffcdc3389f40a45e49d34dc60de1f5dd1958c381f63d5e3f4608f6237090ccf6",
+    "file": "epsm-loiret-pedopsychiatrie-2026.html"
+  },
+  "ch-montargis-services": {
+    "name": "CH de l'agglomération montargoise",
+    "title": "Services par ordre alphabétique",
+    "edition": "février 2025",
+    "url": "https://www.ch-montargis.fr/services/services-par-ordre-alphabetique",
+    "archive": "https://web.archive.org/web/20250208181555id_/https://www.ch-montargis.fr/services/services-par-ordre-alphabetique",
+    "pinned": "archive",
+    "sha256": "c505f488d3d062953b1843a241e8c6c2be12ddf3a0d7916425bff043dec15ef0",
+    "file": "ch-montargis-services-2025.html"
+  }
+}

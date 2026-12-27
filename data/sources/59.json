@@ -1,0 +1,157 @@
+{
+  "epsm-lm-cmp-arthur-rimbaud": {
+    "doc": "epsm-lm-cmp-arthur-rimbaud: transcribed_cmps.py (Nord, web page).",
+    "note": "Nord: the CMP Arthur Rimbaud of the EPSM Lille Métropole, shared by 59G16 and 59G17 (bi-sectoral, per its URL), web page.",
+    "name": "« Centre médico-psychologique bi-sectoriel Arthur Rimbaud », site de l'EPSM Lille Métropole, décembre 2026",
+    "title": "EPSM Lille Métropole, CMP Arthur Rimbaud",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-lille-metropole.fr/structures/59g16-17/centre-medico-psychologique-bi-sectoriel-arthur-rimbaud",
+    "archive": "https://web.archive.org/web/20261219142435id_/https://www.epsm-lille-metropole.fr/structures/59g16-17/centre-medico-psychologique-bi-sectoriel-arthur-rimbaud",
+    "pinned": "archive",
+    "sha256": "d674f6253d70089f4b4ff9b9f3efcfd40de3e31cbecb6cb0f1dc3b9f85c9de14",
+    "file": "epsm-lm-cmp-arthur-rimbaud-2026.html"
+  },
+  "epsm-al-59i04-2020": {
+    "doc": "epsm-al-*: commune_checks.py (Nord, data/commune-checks.csv, EPSM-AL CMP leaflets for 59I04, 59I06, 59I07, 59G11).",
+    "name": "EPSM de l'agglomération lilloise, plaquette de l'hôpital de jour Le Regain (secteur 59I04), janvier 2020",
+    "title": "EPSM-AL, hôpital de jour Le Regain",
+    "edition": "janvier 2020",
+    "url": "https://www.epsm-al.fr/sites/default/files/2020-01/plaquette-hopital-de-jour-Le-Regain_EPSMal.pdf",
+    "archive": "https://web.archive.org/web/20261226033023id_/https://www.epsm-al.fr/sites/default/files/2020-01/plaquette-hopital-de-jour-Le-Regain_EPSMal.pdf",
+    "pinned": "archive",
+    "sha256": "76cb230f456b5d1570b130e6b8d5386bd16d75312704bb864b68326909abaa6b",
+    "file": "epsm-al-59i04-2020.pdf"
+  },
+  "epsm-al-59i06-vda-2020": {
+    "name": "EPSM de l'agglomération lilloise, plaquette du CMP de Villeneuve-d'Ascq (secteur 59I06), mars 2020",
+    "title": "EPSM-AL, CMP enfants Villeneuve-d'Ascq",
+    "edition": "mars 2020",
+    "url": "https://www.epsm-al.fr/sites/default/files/2020-03/plaquette-i06-villeneuve-dascq-epsmal.pdf",
+    "archive": "https://web.archive.org/web/20261226033045id_/https://www.epsm-al.fr/sites/default/files/2020-03/plaquette-i06-villeneuve-dascq-epsmal.pdf",
+    "pinned": "archive",
+    "sha256": "c6bcf2d4cc5a90eead60349a2bbe37e92636c35adb5a88388a789bae1aad52e4",
+    "file": "epsm-al-59i06-vda-2020.pdf"
+  },
+  "epsm-al-59i06-mons-2020": {
+    "name": "EPSM de l'agglomération lilloise, plaquette du CMP de Mons-en-Barœul (secteur 59I06), mars 2020",
+    "title": "EPSM-AL, CMP enfants Mons-en-Barœul",
+    "edition": "mars 2020",
+    "url": "https://www.epsm-al.fr/sites/default/files/2020-03/plaquette-i06-cmp-mons-EPSMal.pdf",
+    "archive_pending": true,
+    "sha256": "027a8aaa58ab65995641b4033ba13ca507e1da992f557804d2f4441073405a38",
+    "file": "epsm-al-59i06-mons-2020.pdf"
+  },
+  "epsm-al-59i06-madeleine-2020": {
+    "name": "EPSM de l'agglomération lilloise, plaquette du CMP de La Madeleine (secteur 59I06), mars 2020",
+    "title": "EPSM-AL, CMP enfants La Madeleine",
+    "edition": "mars 2020",
+    "url": "https://www.epsm-al.fr/sites/default/files/2020-03/Plaquette-i06-la-madeleine-epsmal.pdf",
+    "archive": "https://web.archive.org/web/20261226033133id_/https://www.epsm-al.fr/sites/default/files/2020-03/Plaquette-i06-la-madeleine-epsmal.pdf",
+    "pinned": "archive",
+    "sha256": "88c58f99c4df492d1ab4b9bb9ab5eda751864733288117131333f8767606d7b9",
+    "file": "epsm-al-59i06-madeleine-2020.pdf"
+  },
+  "epsm-al-59i06-pam-2020": {
+    "name": "EPSM de l'agglomération lilloise, plaquette du CMP de Pont-à-Marcq (secteur 59I06), mars 2020",
+    "title": "EPSM-AL, CMP enfants Pont-à-Marcq",
+    "edition": "mars 2020",
+    "url": "https://www.epsm-al.fr/sites/default/files/2020-03/plaquette-i06-pont-a-marcq-epsmal.pdf",
+    "archive": "https://web.archive.org/web/20261226033159id_/https://www.epsm-al.fr/sites/default/files/2020-03/plaquette-i06-pont-a-marcq-epsmal.pdf",
+    "pinned": "archive",
+    "sha256": "52e55b8b6898dcdfcf824248364f6c2d15989c12ff32bd7806bdfedd0f9e6ea4",
+    "file": "epsm-al-59i06-pam-2020.pdf"
+  },
+  "epsm-al-59g11-2025": {
+    "name": "EPSM de l'agglomération lilloise, plaquette du secteur 59G11 (CMP Adrienne Bolland), novembre 2025",
+    "title": "EPSM-AL, secteur 59G11",
+    "edition": "novembre 2025",
+    "url": "https://www.epsm-al.fr/sites/default/files/2026-03/20251113-Plaquette-secteur-59G11%20%281%29%20%281%29.pdf",
+    "archive": "https://web.archive.org/web/20261226033223id_/https://www.epsm-al.fr/sites/default/files/2026-03/20251113-Plaquette-secteur-59G11%20%281%29%20%281%29.pdf",
+    "pinned": "archive",
+    "sha256": "f22f66518ad4b0da4befc7f05711d1e9b8581cb5cff96b72d07097b88475f7e8",
+    "file": "epsm-al-59g11-2025.pdf"
+  },
+  "epsm-al-59i07-2020": {
+    "name": "EPSM de l'agglomération lilloise, plaquette du CMP Pellart de Roubaix (secteur 59I07), mars 2020",
+    "title": "EPSM-AL, CMP enfants Roubaix Pellart",
+    "edition": "mars 2020",
+    "url": "https://www.epsm-al.fr/sites/default/files/2020-03/plaquette-i07-cmp-roubaix-pellart-epsmal.pdf",
+    "archive": "https://web.archive.org/web/20261226033250id_/https://www.epsm-al.fr/sites/default/files/2020-03/plaquette-i07-cmp-roubaix-pellart-epsmal.pdf",
+    "pinned": "archive",
+    "sha256": "076744bcff2b85d77b5cfe421faab4bdb2a5a29a8ea3d020a592b56c1a1fa8b2",
+    "file": "epsm-al-59i07-2020.pdf"
+  },
+  "ars-hdf-sectorisation-59": {
+    "name": "« Secteurs et établissement de santé de rattachement du Nord », ARS Hauts-de-France, publié en novembre 2023 (annexe 6 du guide des soins psychiatriques sans consentement)",
+    "title": "ARS Hauts-de-France, secteurs de psychiatrie du Nord",
+    "edition": "novembre 2023",
+    "url": "https://www.hauts-de-france.ars.sante.fr/system/files/2023-11/Secteurs%20et%20%C3%A9tablissement%20de%20sant%C3%A9%20de%20rattachement%20du%20Nord.pdf",
+    "archive": "https://web.archive.org/web/20261226133555id_/https://www.hauts-de-france.ars.sante.fr/system/files/2023-11/Secteurs%20et%20%C3%A9tablissement%20de%20sant%C3%A9%20de%20rattachement%20du%20Nord.pdf",
+    "pinned": "archive",
+    "sha256": "dd8e1d3012f3faee504cbf597ee2b6d91b3e6dd903d24857e31d97f83b505b89",
+    "file": "ars-hdf-sectorisation-59-2023.pdf"
+  },
+  "epsm-lm-plaquette-59g21-2024": {
+    "name": "Plaquette du secteur G21 de l'EPSM Lille-Métropole, décembre 2024",
+    "title": "EPSM Lille-Métropole, plaquette du secteur 59G21",
+    "edition": "décembre 2024",
+    "url": "https://www.epsm-lille-metropole.fr/sites/default/files/2025-01/20241219_LM-G21_Plaquette-secteur.pdf",
+    "archive": "https://web.archive.org/web/20261226133627id_/https://www.epsm-lille-metropole.fr/sites/default/files/2025-01/20241219_LM-G21_Plaquette-secteur.pdf",
+    "pinned": "archive",
+    "sha256": "61008bfbc15643d332b407b60a0879a310c77638a55df62e065df917140e13a0",
+    "file": "epsm-lm-plaquette-59g21-2024.pdf"
+  },
+  "epsm-al-psychiatrie-roubaix-2018": {
+    "name": "EPSM Lille-Métropole",
+    "title": "EPSM Lille-Métropole, plaquette des secteurs de psychiatrie de Roubaix",
+    "edition": "avril 2018",
+    "url": "https://www.epsm-al.fr/sites/default/files/2018-07/Plaquette%20secteur%20psy%20Roubaix%202018-epsmal.pdf",
+    "archive": "https://web.archive.org/web/20211017213805id_/https://www.epsm-al.fr/sites/default/files/2018-07/Plaquette%20secteur%20psy%20Roubaix%202018-epsmal.pdf",
+    "pinned": "archive",
+    "sha256": "e38f4cd8806c221f3b1c587910854f5c472dac579bc994fea85df177ea143fd2",
+    "file": "epsm-al-psychiatrie-roubaix-2018.pdf"
+  },
+  "ghtpsy-poste-59g20-2025": {
+    "doc": "ghtpsy-poste-59g20-2025: commune_checks.py (job profile of the GHT de psychiatrie Nord-Pas-de-Calais, August 2025: « Le Secteur 59G20 regroupe les populations des communes de ... »; Lomme, an associated commune of Lille, is left out).",
+    "name": "GHT de psychiatrie Nord-Pas-de-Calais",
+    "title": "Profil de poste cadre de santé USIV EMSIAD EMRIC, pôle 59G20",
+    "edition": "août 2025",
+    "url": "https://www.ghtpsy-npdc.fr/sites/default/files/2025-09/Profil%20de%20poste%20CS%20USIV%20EMSIAD%20EMRIC%20p%C3%B4le%2059G20%20ao%C3%BBt%202025.pdf",
+    "archive": "https://web.archive.org/web/20261226134711id_/https://www.ghtpsy-npdc.fr/sites/default/files/2025-09/Profil%20de%20poste%20CS%20USIV%20EMSIAD%20EMRIC%20p%C3%B4le%2059G20%20ao%C3%BBt%202025.pdf",
+    "pinned": "archive",
+    "sha256": "f1ff3732eeedfc30f6d81d0f72657bcb88c27d2514a2bed9d8626bb581374da0",
+    "file": "ghtpsy-poste-59g20-2025.pdf"
+  },
+  "chdouai-cmp-cattp-2025": {
+    "doc": "Pages de psychiatrie adulte des CH de Douai (59G27, 59G28, août 2025), Denain (59G33, 59G34, juillet 2026) et Saint-Amand-les-Eaux (59G29, octobre 2026).",
+    "note": "Nord, three hospital pages found by the sitemap probe that print the sector codes with their communes (no date printed, the sitemap lastmod is the edition). CH Douai CMP-CATTP page (August 2025): perimeter of Douai = 59G28, perimeter of Roost-Warendin = 59G27 (Douai is listed only under G28). CH Denain adult psychiatry page (July 2026): 59G33 Denain-Wallers and 59G34 Denain-Bouchain, Denain shared between both. CH Saint-Amand-les-Eaux psychiatry page (October 2026): 59G29, 17 communes named although the page says 18.",
+    "name": "« CMP - CATTP », CH de Douai, août 2025",
+    "title": "CH de Douai, CMP et CATTP de psychiatrie adulte",
+    "edition": "août 2025",
+    "url": "https://www.ch-douai.fr/service/cmp-cattp/",
+    "archive": "https://web.archive.org/web/20261225010222id_/https://www.ch-douai.fr/service/cmp-cattp/",
+    "pinned": "archive",
+    "sha256": "dfcc3a516b8c1b5fbf6749f86dada7b3162f79a33cf24067e4ec8db8d71610b8",
+    "file": "chdouai-cmp-cattp-2025.html"
+  },
+  "chdenain-psychiatrie-adultes-2026": {
+    "name": "« Psychiatrie adultes », CH de Denain, juillet 2026",
+    "title": "CH de Denain, psychiatrie adultes",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-denain.fr/specialite/psychiatrie-adultes/",
+    "archive": "https://web.archive.org/web/20261225010306id_/https://www.ch-denain.fr/specialite/psychiatrie-adultes/",
+    "pinned": "archive",
+    "sha256": "a6883637d3cacc26f398f156b69c0128e4aeb9b7d3790c04b8da0f1e0efb78df",
+    "file": "chdenain-psychiatrie-adultes-2026.html"
+  },
+  "chsaintamand-psychiatrie-2026": {
+    "name": "« Psychiatrie », CH de Saint-Amand-les-Eaux, octobre 2026",
+    "title": "CH de Saint-Amand-les-Eaux, psychiatrie",
+    "edition": "octobre 2026",
+    "url": "https://www.ch-saint-amand-les-eaux.fr/services/psychiatrie/",
+    "archive": "https://web.archive.org/web/20261225010346id_/https://www.ch-saint-amand-les-eaux.fr/services/psychiatrie/",
+    "pinned": "archive",
+    "sha256": "914dab5739554602695fb6d90abfa09b7f2727814c9274e7e24cbe7ccc463a81",
+    "file": "chsaintamand-psychiatrie-2026.html"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "sante-fr-carcassonne-cmp-adulte-11g03": {
+    "note": "Santé.fr (ROR) page with the sector code in its title: USSAP, adult CMP Marcou 3 of Carcassonne (11G03). Carcassonne is split between 11G02 and 11G03 on the ANAP map.",
+    "name": "Fiche « Cmp adulte - carcassonne - 11g03 » de l'USSAP, Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte Carcassonne (11G03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/carcassonne/ussap-chs-psychiatrie-adulte-cmp-cattp-marcou-3-carcassonne/cmp-adulte-carcassonne-11g03",
+    "archive": "https://web.archive.org/web/20261220101924id_/https://www.sante.fr/centre-medico-psychologique-cmp/carcassonne/ussap-chs-psychiatrie-adulte-cmp-cattp-marcou-3-carcassonne/cmp-adulte-carcassonne-11g03",
+    "pinned": "archive",
+    "sha256": "d8a9634392cd6109f1f801c1de385e9bd587d4c1edc5a9c0fb46b35c622f741b",
+    "file": "sante-fr-carcassonne-cmp-adulte-11g03-2026.html"
+  },
+  "sante-fr-carcassonne-cmp-adulte-11g02": {
+    "note": "Santé.fr (ROR) pages with the sector code in their title, for sectors without any structure: USSAP CMP Marcou 2 of Carcassonne (11G02), AP-HM CMP Lafon (13G02, Marseille 5e and 6e) and CMP Michelet (13G06), CATTP of Vienne (38G14, ESMPI). 04 91 38 00 00 is the AP-HM switchboard.",
+    "name": "Fiche « Cmp adulte - 11g02 - carcassonne » de l'USSAP, Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte Carcassonne (11G02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/carcassonne/ussap-chs-psychiatrie-adulte-cmp-citfa-emgp-empp-marcou-2-carcassonne/cmp-adulte-11g02-carcassonne",
+    "archive": "https://web.archive.org/web/20261220102140id_/https://www.sante.fr/centre-medico-psychologique-cmp/carcassonne/ussap-chs-psychiatrie-adulte-cmp-citfa-emgp-empp-marcou-2-carcassonne/cmp-adulte-11g02-carcassonne",
+    "pinned": "archive",
+    "sha256": "b13e79f2a0284a4f611227f49c3103c3958b433ef6dc730f12c85a50ab557a39",
+    "file": "sante-fr-carcassonne-cmp-adulte-11g02-2026.html"
+  },
+  "sante-fr-cmp-adulte-limoux-11g01": {
+    "name": "Fiche « CMP adulte de Limoux » (11G01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte de Limoux (11G01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/limoux/ussap-chs-psychiatrie-adulte-cmp-limoux/cmp-adulte-limoux-11g01",
+    "archive": "https://web.archive.org/web/20261220105603id_/https://www.sante.fr/centre-medico-psychologique-cmp/limoux/ussap-chs-psychiatrie-adulte-cmp-limoux/cmp-adulte-limoux-11g01",
+    "pinned": "archive",
+    "sha256": "34bd7e87eb568bb8fc48666a82812962de302f0bef7707bcfd0545cbe631b609",
+    "file": "sante-fr-cmp-adulte-limoux-11g01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adulte-lezignan-corbieres-11g04": {
+    "name": "Fiche « CMP adulte de Lézignan-Corbières » (11G04), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte de Lézignan-Corbières (11G04)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lezignan-corbieres/ussap-chs-psychiatrie-adulte-infanto-juvenile-cmp-cattp-emilia-lezignan/cmp-adulte-lezignan-corbieres-11g04",
+    "archive": "https://web.archive.org/web/20261220105643id_/https://www.sante.fr/centre-medico-psychologique-cmp/lezignan-corbieres/ussap-chs-psychiatrie-adulte-infanto-juvenile-cmp-cattp-emilia-lezignan/cmp-adulte-lezignan-corbieres-11g04",
+    "pinned": "archive",
+    "sha256": "fa8c3c33c9ec2c1081398fb91200987abf35551ff4adc2e7a41a6e36ebc001f1",
+    "file": "sante-fr-cmp-adulte-lezignan-corbieres-11g04-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-infanto-juvenile-carcassonne-11i01": {
+    "name": "Fiche « CMP infanto-juvénile de Carcassonne » (11I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP infanto-juvénile de Carcassonne (11I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/carcassonne/ussap-chs-psychiatrie-infanto-juvenile-cmp-hj-carcassonne/cmp-infanto-juvenile-carcassonne-11i01",
+    "archive": "https://web.archive.org/web/20261220105726id_/https://www.sante.fr/centre-medico-psychologique-cmp/carcassonne/ussap-chs-psychiatrie-infanto-juvenile-cmp-hj-carcassonne/cmp-infanto-juvenile-carcassonne-11i01",
+    "pinned": "archive",
+    "sha256": "6e7bd86e76709f51f54c767cec6870d4c8da89dc0bc612477a02fedfcaa5fda5",
+    "file": "sante-fr-cmp-infanto-juvenile-carcassonne-11i01-2026.html",
+    "keep_finess": true
+  },
+  "ch-narbonne-cmp-adultes": {
+    "doc": "ch-narbonne-cmp-adultes: transcribed_cmps.py (Aude, web page, keep_finess).",
+    "note": "CH de Narbonne CMP pages. The adult page is titled \"secteur V\" (11G05: Narbonne CMP and Port-la-Nouvelle). The child and adolescent pages give no code: Narbonne and Lézignan-Corbières are both in 11I02 on the ANAP map. FINESS units kept (keep_finess).",
+    "name": "Page « Centre Médico Psychologique secteur V », site du CH de Narbonne, juin 2026",
+    "title": "CH de Narbonne, CMP de Narbonne (secteur V)",
+    "edition": "juin 2026",
+    "url": "https://www.ch-narbonne.fr/centre-medico-psychologique-pour-adultes/",
+    "archive": "https://web.archive.org/web/20260608082640id_/https://www.ch-narbonne.fr/centre-medico-psychologique-pour-adultes/",
+    "pinned": "archive",
+    "sha256": "f0c484939a322dffb144310e8fb8794fe6326cd6d40b1ca1b2aaec47943ec631",
+    "file": "ch-narbonne-cmp-adultes-2026.html",
+    "keep_finess": true
+  },
+  "ch-narbonne-cmp-enfants": {
+    "doc": "ch-narbonne-cmp-enfants: transcribed_cmps.py (Aude, web page, keep_finess).",
+    "name": "Page « Centre médico-psychologique pour enfant et adolescent », site du CH de Narbonne, février 2026",
+    "title": "CH de Narbonne, CMP Brossolette (Dispositif de soins pour enfants)",
+    "edition": "février 2026",
+    "url": "https://www.ch-narbonne.fr/centre-medico-psychologique-pour-enfant-et-adolescent/",
+    "archive": "https://web.archive.org/web/20260212014751id_/https://www.ch-narbonne.fr/centre-medico-psychologique-pour-enfant-et-adolescent/",
+    "pinned": "archive",
+    "sha256": "ca34afc6a078f531ecfaf4ea60c7315e560f29f8fbd595df392c9c490425e059",
+    "file": "ch-narbonne-cmp-enfants-2026.html",
+    "keep_finess": true
+  },
+  "ch-narbonne-cmp-adolescents": {
+    "doc": "ch-narbonne-cmp-adolescents: transcribed_cmps.py (Aude, web page, keep_finess).",
+    "name": "Page « Centre médico-psychologique pour adolescent », site du CH de Narbonne, juillet 2026",
+    "title": "CH de Narbonne, CMP Dunant (Dispositif de soins pour adolescents)",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-narbonne.fr/centre-medico-psychologique-pour-adolescent/",
+    "archive": "https://web.archive.org/web/20260718233639id_/https://www.ch-narbonne.fr/centre-medico-psychologique-pour-adolescent/",
+    "pinned": "archive",
+    "sha256": "f63d38a72f08f01e856f98efb92f3201e9e04423c99a0e61b720781e8e156e75",
+    "file": "ch-narbonne-cmp-adolescents-2026.html",
+    "keep_finess": true
+  }
+}

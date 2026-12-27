@@ -1,0 +1,157 @@
+{
+  "epsm56-pole-saint-ave": {
+    "doc": "epsm56-pole-saint-ave, epsm56-pole-vannes, epsm56-pole-enfant: transcribed_cmps.py (Morbihan).",
+    "note": "EPSM Morbihan numbers its sectors apart from ANAP (Saint-Avé \"G10\" covers communes ANAP puts in 56G05-56G07): each CMPS goes to every ANAP sector holding communes it serves, with a note naming them.",
+    "name": "« Pôle Saint-Avé - Ploërmel - Locminé », fiche de pôle, EPSM Morbihan, octobre 2025",
+    "title": "EPSM Morbihan, pôle Saint-Avé Ploërmel Locminé",
+    "edition": "octobre 2025",
+    "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/2025-10/03.%20Fiche%20de%20p%C3%B4le%20%20SAINT%20AVE%20PLOERMEL%20LOCMINE%20VF.pdf",
+    "archive": "https://web.archive.org/web/20260217185048id_/https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/2025-10/03.%20Fiche%20de%20p%C3%B4le%20%20SAINT%20AVE%20PLOERMEL%20LOCMINE%20VF.pdf",
+    "sha256": "f7fd2f1ebbb90df77bb4599162e127c4a46626127a3fa07c8920b5d662531351",
+    "file": "epsm-morbihan-pole-saint-ave-2025.pdf"
+  },
+  "epsm56-pole-vannes": {
+    "name": "« Pôle Vannes - Muzillac - Auray », fiche de pôle, EPSM Morbihan, juillet 2026",
+    "title": "EPSM Morbihan, pôle Vannes Muzillac Auray",
+    "edition": "juillet 2026",
+    "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/2026-07/02.%20Fiche%20de%20p%C3%B4le%20%20VANNES%20MUZILLAC%20AURAY.pdf",
+    "archive": "https://web.archive.org/web/20261219035259id_/https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/2026-07/02.%20Fiche%20de%20p%C3%B4le%20%20VANNES%20MUZILLAC%20AURAY.pdf",
+    "sha256": "6219951a074b52701963944e233ddd3055966cff0691f3090cddbc78ad991dbd",
+    "file": "epsm-morbihan-pole-vannes-2026.pdf"
+  },
+  "epsm56-pole-enfant": {
+    "name": "« Pôle de psychiatrie de l'enfant et de l'adolescent », fiche de pôle, EPSM Morbihan, octobre 2025",
+    "title": "EPSM Morbihan, pédopsychiatrie",
+    "edition": "octobre 2025",
+    "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/2026-07/07.%20Fiche%20de%20p%C3%B4le%20%20DE%20PSYCHIATRIE%20DE%20L%27ENFANT%20ET%20DE%20L%27ADOLESCENT%20VF-2.pdf",
+    "archive": "https://web.archive.org/web/20261219035257id_/https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/2026-07/07.%20Fiche%20de%20p%C3%B4le%20%20DE%20PSYCHIATRIE%20DE%20L%27ENFANT%20ET%20DE%20L%27ADOLESCENT%20VF-2.pdf",
+    "sha256": "85761a651b2add0d40996b9bb5dfda597673c9eb58ddb1d5e82ae518c61e3d3b",
+    "file": "epsm-morbihan-pole-enfant-2025.pdf"
+  },
+  "ch-charcot-adulte": {
+    "doc": "ch-charcot-adulte, ch-charcot-enfant: transcribed_cmps.py (Morbihan, web pages).",
+    "name": "« CMP/CATTP/HDJ », site du CH Charcot (EPSM Sud Bretagne), juin 2026",
+    "title": "CH Charcot, CMP adultes",
+    "edition": "juin 2026",
+    "url": "https://www.ch-charcot56.fr/offre-de-soins/pole-de-psychiatrie-adulte/cmp-hdj-cattp/",
+    "archive": "https://web.archive.org/web/20260608115000id_/https://www.ch-charcot56.fr/offre-de-soins/pole-de-psychiatrie-adulte/cmp-hdj-cattp/",
+    "pinned": "archive",
+    "sha256": "c1176afc98a9ba06940d9407030ea24517677603cfff9bffe0c8c03f01c85b5a",
+    "file": "ch-charcot-adulte-2026.html"
+  },
+  "ch-charcot-enfant": {
+    "name": "« Pôle de psychiatrie pour l'enfant et l'adolescent », site du CH Charcot (EPSM Sud Bretagne), juillet 2026",
+    "title": "CH Charcot, pédopsychiatrie",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-charcot56.fr/offre-de-soins/pole-de-psychiatrie-pour-lenfant-et-ladolescent/",
+    "archive": "https://web.archive.org/web/20260713160530id_/https://www.ch-charcot56.fr/offre-de-soins/pole-de-psychiatrie-pour-lenfant-et-ladolescent/",
+    "pinned": "archive",
+    "sha256": "17399b3a334c31f77c79a3a3d92bdbd82779d0d0066ceaef2fb299233564a4fd",
+    "file": "ch-charcot-enfant-2026.html"
+  },
+  "charcot-embase-2026": {
+    "doc": "charcot-embase-2026: commune_checks.py (Morbihan, data/commune-checks.csv).",
+    "name": "« EMBASE », dépliant du CH Charcot (EPSM Sud Bretagne), mai 2026",
+    "title": "CH Charcot, EMBASE (secteur 56I01)",
+    "edition": "mai 2026",
+    "url": "https://www.ch-charcot56.fr/wp-content/uploads/sites/12/2026/06/flyer_embase_mai_2026.pdf",
+    "archive": "https://web.archive.org/web/20261226030558id_/https://www.ch-charcot56.fr/wp-content/uploads/sites/12/2026/06/flyer_embase_mai_2026.pdf",
+    "pinned": "archive",
+    "sha256": "5b09d2b2d2ef3e435146e41efe2c83e1c2af6312f7d5b30f29061f50e90c3554",
+    "file": "ch-charcot-embase-2026.pdf"
+  },
+  "ahb-cmp-pontivy": {
+    "doc": "ahb-cmp-pontivy, ahb-cmp-gourin: transcribed_cmps.py (Morbihan, web pages).",
+    "name": "« Centre médico-psychologique Pontivy », site de l'Association hospitalière de Bretagne, avril 2024",
+    "title": "AHB, CMP de Pontivy",
+    "edition": "avril 2024",
+    "url": "https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-adultes/centre-medico-psychologique-pontivy/",
+    "archive": "https://web.archive.org/web/20240424101212id_/https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-adultes/centre-medico-psychologique-pontivy/",
+    "pinned": "archive",
+    "sha256": "c18c8b909857cc09a7413b47d6959d62319da08f20f0351311b07f044ee54c7f",
+    "file": "ahb-cmp-pontivy-2024.html"
+  },
+  "ahb-cmp-gourin": {
+    "name": "« Centre médico-psychologique Gourin », site de l'Association hospitalière de Bretagne, octobre 2025",
+    "title": "AHB, CMP de Gourin",
+    "edition": "octobre 2025",
+    "url": "https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-adultes/centre-medico-psychologique-gourin/",
+    "archive": "https://web.archive.org/web/20251028045857id_/https://www.ahbretagne.com/usagers-proches/consultations/souffrance-psychique-adultes/centre-medico-psychologique-gourin/",
+    "pinned": "archive",
+    "sha256": "3874df34506f1cd799eb1036cd966596054a992ba93e892a966a9bed2895acce",
+    "file": "ahb-cmp-gourin-2025.html"
+  },
+  "epsm-morbihan-premier-contact": {
+    "doc": "epsm-morbihan-premier-contact, nhn-chiffres-cles-2025, cglpl-ch-macon-2024: commune_checks.py (Morbihan adults and children by CMP, Eure children, Saône-et-Loire children; data/commune-checks.csv, hospital level except the Morbihan adult CMPs of one sector).",
+    "name": "Page « Premier contact avec un CMP / CPEA » de l'EPSM Morbihan (communes de chaque CMP et CPEA), consultée en décembre 2026",
+    "title": "EPSM Morbihan, premier contact avec un CMP / CPEA",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-morbihan.fr/premier-contact-avec-un-cmp-cpea",
+    "archive": "https://web.archive.org/web/20261226132412id_/https://www.epsm-morbihan.fr/premier-contact-avec-un-cmp-cpea",
+    "pinned": "archive",
+    "sha256": "112cc6fd6e138511c87c5fc00aed2d7ac3e02cd6c90e872a0042329da9e1a5ee",
+    "file": "epsm-morbihan-premier-contact-2026.html"
+  },
+  "epsm-morbihan-cmps-auray-2024": {
+    "doc": "epsm-morbihan-cmps-*, epsm-quimper-unite-la-ramende-2025: commune_checks.py (Morbihan, Finistère, data/commune-checks.csv).",
+    "note": "Commune lists of EPSM Morbihan CMPS leaflets and of the EPSM Finistere Sud La Ramende page. The Saint-Ave leaflet prints the obsolete code \"G10\", mapped to 56G06 by CMP match; La Ramende prints \"G11\" (29G11).",
+    "name": "« Plaquette CMPS Auray », EPSM Morbihan, Septembre 2024",
+    "title": "EPSM Morbihan, CMPS Auray",
+    "edition": "Septembre 2024",
+    "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2023-06%20-%20Plaquette%20CMPS%20AURAY.pdf",
+    "archive": "https://web.archive.org/web/20261225000343id_/https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2023-06%20-%20Plaquette%20CMPS%20AURAY.pdf",
+    "pinned": "archive",
+    "sha256": "5bb6f78b64cc871f2ca3abe1dca490e89f46e35789d28e57c671acceba508d8b",
+    "file": "epsm-morbihan-cmps-auray-2024.pdf"
+  },
+  "epsm-morbihan-cmps-locmine-2025": {
+    "name": "« Plaquette CMPS Locminé », EPSM Morbihan, Avril 2025",
+    "title": "EPSM Morbihan, CMPS Locminé",
+    "edition": "Avril 2025",
+    "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2023-06%20-%20Plaquette%20CMPS%20Locmin%C3%A9-V2.pdf",
+    "archive": "https://web.archive.org/web/20261225000407id_/https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2023-06%20-%20Plaquette%20CMPS%20Locmin%C3%A9-V2.pdf",
+    "pinned": "archive",
+    "sha256": "e1a6259acb3931ef19bc7e51ce1c70e0404143821cd2ab958545d1d76589a63d",
+    "file": "epsm-morbihan-cmps-locmine-2025.pdf"
+  },
+  "epsm-morbihan-cpea-locmine-2021": {
+    "name": "« Plaquette CPEA Locminé », EPSM Morbihan, Octobre 2021",
+    "title": "EPSM Morbihan, CPEA Locminé",
+    "edition": "Octobre 2021",
+    "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2021-10%20-%20Plaquette%20CPEA%20Locmin%C3%A9.pdf",
+    "archive": "https://web.archive.org/web/20261225074719id_/https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2021-10%20-%20Plaquette%20CPEA%20Locmin%C3%A9.pdf",
+    "pinned": "archive",
+    "sha256": "0e0799fb3b415d96de83470c668a9d299cac47c0194e7a2289cd5d0cbc90d058",
+    "file": "epsm-morbihan-cpea-locmine-2021.pdf"
+  },
+  "epsm-morbihan-cmps-ploermel-2025": {
+    "name": "« Plaquette CMPS Ploërmel », EPSM Morbihan, Novembre 2025",
+    "title": "EPSM Morbihan, CMPS Ploërmel",
+    "edition": "Novembre 2025",
+    "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2025%20Plaquette%20CMPS%20Ploermel_compressed.pdf",
+    "archive": "https://web.archive.org/web/20261225000437id_/https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2025%20Plaquette%20CMPS%20Ploermel_compressed.pdf",
+    "pinned": "archive",
+    "sha256": "f26f165cdceaa44897b3ac521052e24ae361ede87e355fe14da520e2884413bc",
+    "file": "epsm-morbihan-cmps-ploermel-2025.pdf"
+  },
+  "epsm-morbihan-cmps-saint-ave-2024": {
+    "name": "« Plaquette CMPS Saint-Avé », EPSM Morbihan, Juillet 2024",
+    "title": "EPSM Morbihan, CMPS Saint-Avé",
+    "edition": "Juillet 2024",
+    "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2023-06%20-%20Plaquette%20CMPS%20Saint-Av%C3%A9.pdf",
+    "archive": "https://web.archive.org/web/20261225000532id_/https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2023-06%20-%20Plaquette%20CMPS%20Saint-Av%C3%A9.pdf",
+    "pinned": "archive",
+    "sha256": "974d1acd833387e9d8203c693d6605f47ca3e24a2a5fd1d115b0ba48ccfabda5",
+    "file": "epsm-morbihan-cmps-saint-ave-2024.pdf"
+  },
+  "epsm-morbihan-cmps-muzillac-2024": {
+    "name": "« Plaquette CMPS Muzillac », EPSM Morbihan, Septembre 2024",
+    "title": "EPSM Morbihan, CMPS Muzillac",
+    "edition": "Septembre 2024",
+    "url": "https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2023-06%20-%20Plaquette%20CMPS%20Muzillac.pdf",
+    "archive": "https://web.archive.org/web/20261225000600id_/https://www.epsm-morbihan.fr/sites/epsm-morbihan.fr/files/medias/Plaquettes%20des%20services/2023-06%20-%20Plaquette%20CMPS%20Muzillac.pdf",
+    "pinned": "archive",
+    "sha256": "a1ba511170bdfe5fc19aecd82bdc5f2a40841991c71fad34be6b350707fe1aa8",
+    "file": "epsm-morbihan-cmps-muzillac-2024.pdf"
+  }
+}

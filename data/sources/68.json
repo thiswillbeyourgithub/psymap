@@ -1,0 +1,100 @@
+{
+  "ch-rouffach-pole-2-3": {
+    "doc": "ch-rouffach-*: transcribed_cmps.py (Haut-Rhin, leaflets and a web page).",
+    "note": "Each leaflet of the CH de Rouffach covers a pole of two sectors. A CMP goes to the sector of its town in the ANAP map (Munster and Rouffach 68G02, Ensisheim 68G03, Guebwiller and Pfastatt 68G04, Thann and Masevaux 68G05, Kingersheim 68G09), the CMP of Colmar to both 68G02 and 68G03 (Colmar is split). In Mulhouse, the mail addresses \"ctj.mulhouse.s9\" and \"kingersheim.s9\" put the quai d'Isly centre in 68G09, which leaves the Terrasses du Miroir to 68G08.",
+    "name": "Plaquette « Pôle d'activité clinique 2/3 », CH de Rouffach, juin 2023",
+    "title": "CH de Rouffach, pôle 2/3",
+    "edition": "juin 2023",
+    "url": "https://www.ch-rouffach.fr/wp-content/uploads/2024/01/PL-COM-35-pole-2_3.pdf",
+    "archive": "https://web.archive.org/web/20261219051429id_/https://www.ch-rouffach.fr/wp-content/uploads/2024/01/PL-COM-35-pole-2_3.pdf",
+    "sha256": "29a8323e8000c6a53f380efa8b8ab5b005bdd0de6b0449df4a962261a3ab681a",
+    "file": "ch-rouffach-pole-2-3-2023.pdf"
+  },
+  "ch-rouffach-pole-4-5": {
+    "note": "Pole 4/5: \"Centre médico-psychologique (CMP) [...] Localisation : Rouffach (Centre hospitalier), Guebwiller, Pfastatt, Thann, Masevaux\" (page 1); the addresses on page 2 are those of the day centres.",
+    "name": "Plaquette « Pôle Lauch-Thur-Doller », CH de Rouffach, juillet 2024",
+    "title": "CH de Rouffach, pôle Lauch-Thur-Doller",
+    "edition": "juillet 2024",
+    "url": "https://www.ch-rouffach.fr/wp-content/uploads/2024/07/2024_0731_carteo_poleLTD.pdf",
+    "archive": "https://web.archive.org/web/20261219051430id_/https://www.ch-rouffach.fr/wp-content/uploads/2024/07/2024_0731_carteo_poleLTD.pdf",
+    "sha256": "4066d7d6eb7c52189f02fafc24bca076da482749d85f63275c853d86af8789c9",
+    "file": "ch-rouffach-pole-4-5-2024.pdf"
+  },
+  "ch-rouffach-pole-8-9": {
+    "name": "Plaquette « Pôle d'activité clinique 8/9 », CH de Rouffach, août 2025",
+    "title": "CH de Rouffach, pôle 8/9",
+    "edition": "août 2025",
+    "url": "https://www.ch-rouffach.fr/wp-content/uploads/2025/12/CH_Rouffach-pole-8-9_2025.pdf",
+    "archive": "https://web.archive.org/web/20261219051430id_/https://www.ch-rouffach.fr/wp-content/uploads/2025/12/CH_Rouffach-pole-8-9_2025.pdf",
+    "sha256": "5d8a18b712bc5750c2839738d8cb719396bee43d7a487e2478d6e89f824e973a",
+    "file": "ch-rouffach-pole-8-9-2025.pdf"
+  },
+  "ch-rouffach-secteur-g10": {
+    "name": "Page « CM Roggenberg Altkirch 10 », site du CH de Rouffach, décembre 2026",
+    "title": "CH de Rouffach, secteur G10",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-rouffach.fr/cm-roggenberg-altkirch-10/",
+    "archive": "https://web.archive.org/web/20261219051433id_/https://www.ch-rouffach.fr/cm-roggenberg-altkirch-10/",
+    "pinned": "archive",
+    "sha256": "8b66df8524f345b8422f7cf5c59cbfc9191588e618832934b0d31438f32902d6",
+    "file": "ch-rouffach-secteur-g10-2026.html"
+  },
+  "ch-rouffach-enfants": {
+    "doc": "ch-rouffach-enfants: transcribed_cmps.py (Haut-Rhin, web page).",
+    "note": "Haut-Rhin, CH de Rouffach, page du pôle de psychiatrie enfants et adolescents (secteur 68I02) : centres psychothérapeutiques de jour de Rouffach, Cernay et Mulhouse. Web page.",
+    "name": "CH de Rouffach",
+    "title": "Psychiatrie enfants et ados",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-rouffach.fr/offre-de-soins/psychiatrie-enfants-et-ados/",
+    "archive": "https://web.archive.org/web/20261219185835id_/https://www.ch-rouffach.fr/offre-de-soins/psychiatrie-enfants-et-ados/",
+    "pinned": "archive",
+    "sha256": "718d267eb5ba7e951360688b9237d1edd083092a48a987d6b105b378f932a6fa",
+    "file": "ch-rouffach-enfants-2026.html"
+  },
+  "ghrmsa-psychiatrie-adulte-extra": {
+    "doc": "ghrmsa-psychiatrie-adulte-extra: transcribed_cmps.py (Haut-Rhin, web page, keep_finess).",
+    "note": "GHRMSA service page « Psychiatrie adulte - Prise en charge extra hospitalière » (December 2026). The Saint-Louis CMP/CATTP moved to 8 rue Saint-Damien (hospital site), the page says it serves sector 6 (68G06, also the ANAP sector of Saint-Louis). The Sierentz CATTP hosts CMP consultations, sector from the ANAP commune (68G07). FINESS units kept. The child CMP/CATTP 3-11 of the Hasenrain hospital page goes to 68I03, the ANAP child sector of the CH de Mulhouse (68I02 is the CH de Rouffach). Wayback capture pending (archive_pending).",
+    "name": "Page « Psychiatrie adulte, prise en charge extra hospitalière », GHR Mulhouse Sud Alsace, décembre 2026",
+    "title": "GHRMSA, psychiatrie adulte extra hospitalière",
+    "edition": "décembre 2026",
+    "url": "https://www.ghrmsa.fr/fonctionnel/annuaire-des-services/detail-des-services-483.html?tx_stratishospital_services%5Bservice%5D=126&tx_stratishospital_services%5Baction%5D=show&tx_stratishospital_services%5Bcontroller%5D=Service&cHash=f3699c8948911b1e375397d1f45bf172",
+    "archive_pending": true,
+    "sha256": "8fc4fb02e8a7e16103733860c3d8920bef7105e539857a45c756a1a09469e1e8",
+    "file": "ghrmsa-psychiatrie-adulte-extra-2026.html",
+    "keep_finess": true
+  },
+  "ghrmsa-cmp-enfants-3-11": {
+    "doc": "ghrmsa-cmp-enfants-3-11: transcribed_cmps.py (Haut-Rhin, web page, keep_finess).",
+    "name": "Page « CMP - CATTP 3/11 ans », GHR Mulhouse Sud Alsace, décembre 2026",
+    "title": "GHRMSA, CMP-CATTP enfants 3/11 ans",
+    "edition": "décembre 2026",
+    "url": "https://www.ghrmsa.fr/fonctionnel/annuaire-des-services/detail-des-services-483.html?tx_stratishospital_services%5Bservice%5D=168&tx_stratishospital_services%5Baction%5D=show&tx_stratishospital_services%5Bcontroller%5D=Service&cHash=ae5db618c1f684a1b3e37f899c90c27a",
+    "archive_pending": true,
+    "sha256": "8d9507920e4f0f1e9c706bc207ede7cad460f9c6033a6d3c78d12e16c68158a7",
+    "file": "ghrmsa-cmp-enfants-3-11-2026.html",
+    "keep_finess": true
+  },
+  "hcc-psychiatrie-adulte": {
+    "note": "Adult psychiatry page of the Hôpitaux Civils de Colmar, which names its sector 68G01 and places its CMPs avenue de Rome in Colmar and rue Wilson in Sainte-Marie-aux-Mines, without street numbers. Its only phone is the hospital switchboard.",
+    "name": "Page « Présentation du service de psychiatrie adulte », Hôpitaux Civils de Colmar, mai 2024",
+    "title": "Hôpitaux Civils de Colmar, psychiatrie adulte (68G01)",
+    "edition": "mai 2024",
+    "url": "https://ch-colmar.fr/pole/psychiatrie-adulte/psychiatrie-adulte/",
+    "archive": "https://web.archive.org/web/20261223022139id_/https://ch-colmar.fr/pole/psychiatrie-adulte/psychiatrie-adulte/",
+    "pinned": "archive",
+    "sha256": "5eb3cfe244a812e762ac876afc353528f8206a6d48fa562e93112947cfeb5622",
+    "file": "hcc-psychiatrie-adulte-2024.html"
+  },
+  "cra-alsace-diagnostic-enfant": {
+    "doc": "cra-alsace-diagnostic-enfant: transcribed_cmps.py (Haut-Rhin, child sector services by sector code).",
+    "note": "CRA Alsace, page « Diagnostic d'un enfant ou adolescent en Alsace »: for each child psychiatry sector it gives the service and its address. 68I01 (Colmar) is the child psychiatry of the Hôpitaux Civils de Colmar.",
+    "name": "Page « Diagnostic d'un enfant / adolescent en Alsace », Centre Ressources Autisme Alsace, 2026",
+    "title": "CRA Alsace, diagnostic d'un enfant ou adolescent en Alsace",
+    "edition": "2026",
+    "url": "https://cra-alsace.fr/diagnostic-dun-enfant-adolescent-en-alsace/",
+    "archive": "https://web.archive.org/web/20260312143218id_/https://cra-alsace.fr/diagnostic-dun-enfant-adolescent-en-alsace/",
+    "pinned": "archive",
+    "sha256": "11c70ded76ae2176b833355efe580bcf60e14e7e10b6b83d4ac4c3fe216babd7",
+    "file": "cra-alsace-diagnostic-enfant-2026.html"
+  }
+}

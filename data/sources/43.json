@@ -1,0 +1,103 @@
+{
+  "chsm-le-puy-ou-consulter": {
+    "doc": "chsm-le-puy-ou-consulter: transcribed_cmps.py (Haute-Loire, a web page).",
+    "note": "CH Sainte-Marie du Puy-en-Velay (AHSM), page « Où consulter ? » (Haute-Loire).",
+    "name": "« Où consulter ? », site du Centre hospitalier Sainte-Marie du Puy-en-Velay (AHSM), janvier 2025",
+    "title": "CH Sainte-Marie Le Puy, où consulter",
+    "edition": "janvier 2025",
+    "url": "https://www.chsmlepuyenvelay.ahsm.fr/ou-consulter/",
+    "archive": "https://web.archive.org/web/20250121223431id_/https://www.chsmlepuyenvelay.ahsm.fr/ou-consulter/",
+    "pinned": "archive",
+    "sha256": "9e3c14d9171a3b840b7a28e4b7f38f95416bae3654193d9b71a183d5b66518fe",
+    "file": "chsm-le-puy-ou-consulter-2025.html"
+  },
+  "sante-fr-brioude-cmp-adultes": {
+    "note": "Santé.fr (ROR) pages of the adult CMP and CATTP of Brioude (CH Sainte-Marie Le Puy), sector 43G04.",
+    "name": "Fiche « CHSM43 CMP adultes Brioude », Santé.fr, mai 2026",
+    "title": "Santé.fr, CMP adultes de Brioude (CH Sainte-Marie)",
+    "edition": "mai 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/brioude/chsm43-cmp-adultes-brioude",
+    "archive": "https://web.archive.org/web/20260510043548id_/https://www.sante.fr/centre-medico-psychologique-cmp/brioude/chsm43-cmp-adultes-brioude",
+    "pinned": "archive",
+    "sha256": "6f631461eb7afc97e023abdd212df578907bf17ea4322ba6456e8118d338b707",
+    "file": "sante-fr-brioude-cmp-adultes-2026.html"
+  },
+  "sante-fr-brioude-cattp-adultes": {
+    "name": "Fiche « CHSM 43 CATTP adultes Brioude », Santé.fr, mai 2026",
+    "title": "Santé.fr, CATTP adultes de Brioude (CH Sainte-Marie)",
+    "edition": "mai 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/brioude/chsm-43-cattp-adultes-brioude",
+    "archive": "https://web.archive.org/web/20260508144450id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/brioude/chsm-43-cattp-adultes-brioude",
+    "pinned": "archive",
+    "sha256": "f13d83ae5e60f37e79032e68931a56c098d63d5631449b334485c0a1723a21ba",
+    "file": "sante-fr-brioude-cattp-adultes-2026.html"
+  },
+  "sante-fr-monistrol-cattp-adultes-43g01": {
+    "name": "Fiche « CATTP adultes de Monistrol-sur-Loire (CH Sainte-Marie) » (43G01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP adultes de Monistrol-sur-Loire (CH Sainte-Marie) (43G01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/monistrol-sur-loire/chsm43-cattp-adultes-monistrol-sur-loire/cattp-adultes-monistrol",
+    "archive": "https://web.archive.org/web/20261220103909id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/monistrol-sur-loire/chsm43-cattp-adultes-monistrol-sur-loire/cattp-adultes-monistrol",
+    "pinned": "archive",
+    "sha256": "2f1f5c91e3afdc1765b71ec6edf94931e82c15828498d5d09e9fe6c98d2134df",
+    "file": "sante-fr-monistrol-cattp-adultes-43g01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-brioude-cmp-enfants-43i01": {
+    "note": "Santé.fr (ROR) pages, each confirming one structure of a sector FINESS alone gave so far, or a second structure of a sector they already confirm: the other FINESS units of the sector stay listed after them (keep_finess).",
+    "name": "Fiche « CMP enfants de Brioude (CH Sainte-Marie) » (43I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants de Brioude (CH Sainte-Marie) (43I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/brioude/chsm43-cmp-enfants-brioude/cmp-enfants-brioude",
+    "archive": "https://web.archive.org/web/20261220104354id_/https://www.sante.fr/centre-medico-psychologique-cmp/brioude/chsm43-cmp-enfants-brioude/cmp-enfants-brioude",
+    "pinned": "archive",
+    "sha256": "52b4dbba7f3d0ad7dd100c992b342e77b28baae010c51158815ea30cf2888d7d",
+    "file": "sante-fr-brioude-cmp-enfants-43i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-brioude-cattp-enfants-43i01": {
+    "name": "Fiche « CATTP enfants de Brioude (CH Sainte-Marie) » (43I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP enfants de Brioude (CH Sainte-Marie) (43I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/brioude/chsm-43-cattp-enfants-brioude/cattp-enfants-brioude",
+    "archive": "https://web.archive.org/web/20261220104505id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/brioude/chsm-43-cattp-enfants-brioude/cattp-enfants-brioude",
+    "pinned": "archive",
+    "sha256": "e0a514d4bc871ea2608e829b8dbba3f3f4cddc105245ff5296cb0bc6d5e290dc",
+    "file": "sante-fr-brioude-cattp-enfants-43i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-le-puy-cmp-enfants-43i01": {
+    "name": "Fiche « CMP enfants du Puy-en-Velay (CH Sainte-Marie) » (43I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants du Puy-en-Velay (CH Sainte-Marie) (43I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/le-puy-en-velay/chsm43-cmp-enfants-le-puy/cmp-enfants-le-puy",
+    "archive": "https://web.archive.org/web/20261220104635id_/https://www.sante.fr/centre-medico-psychologique-cmp/le-puy-en-velay/chsm43-cmp-enfants-le-puy/cmp-enfants-le-puy",
+    "pinned": "archive",
+    "sha256": "54d06b59fa769fb395f98a7a0531d1c27df31a6afba615a3bf9bc29acf1f79d7",
+    "file": "sante-fr-le-puy-cmp-enfants-43i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-le-puy-cattp-enfants-43i01": {
+    "note": "Santé.fr page of the CATTP enfants du Puy-en-Velay, sister of the CMP page above (no sector code on the page, only children's sector of Haute-Loire).",
+    "name": "Fiche « CATTP enfants du Puy-en-Velay (CH Sainte-Marie) » (43I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP enfants du Puy-en-Velay (CH Sainte-Marie) (43I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/le-puy-en-velay/chsm43-cattp-enfants-le-puy/cattp-enfants-le-puy",
+    "archive": "https://web.archive.org/web/20261220104806id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/le-puy-en-velay/chsm43-cattp-enfants-le-puy/cattp-enfants-le-puy",
+    "pinned": "archive",
+    "sha256": "cdd562bf8be2195f7066bb4ca925ac9e73b6e82d454440444c707c2703c1f4a7",
+    "file": "sante-fr-le-puy-cattp-enfants-43i01-2026.html",
+    "keep_finess": true
+  },
+  "cglpl-ch-sainte-marie-le-puy-2018": {
+    "doc": "cglpl-ch-sainte-marie-le-puy-2018: commune_checks.py (Haute-Loire adults, data/commune-checks.csv, whole department, hospital level).",
+    "name": "Rapport de visite du CGLPL, centre hospitalier spécialisé Sainte-Marie au Puy-en-Velay, visite de décembre 2016, publié en novembre 2018",
+    "title": "CGLPL, CH Sainte-Marie Le Puy 2016",
+    "edition": "novembre 2018",
+    "url": "https://www.cglpl.fr/wp-content/uploads/2018/11/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-Sainte-Marie-au-Puy-en-Velay-Haute-Loire.pdf",
+    "archive": "https://web.archive.org/web/20240701193527id_/https://www.cglpl.fr/wp-content/uploads/2018/11/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-Sainte-Marie-au-Puy-en-Velay-Haute-Loire.pdf",
+    "pinned": "archive",
+    "sha256": "8fe11fdbdbe5899dc6fea81d1723069b4a240a45971747da57b0578259f9b8d1",
+    "file": "cglpl-ch-sainte-marie-le-puy-2018.pdf"
+  }
+}

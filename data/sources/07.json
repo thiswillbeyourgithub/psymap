@@ -1,0 +1,13 @@
+{
+  "chsm-privas-ou-consulter": {
+    "doc": "chsm-privas-ou-consulter: transcribed_cmps.py (Ardèche, web page).",
+    "name": "CHSM Sainte-Marie de Privas",
+    "title": "Où consulter ?",
+    "edition": "janvier 2026",
+    "url": "https://www.chsmprivas.ahsm.fr/ou-consulter/",
+    "archive": "https://web.archive.org/web/20260126212238id_/https://www.chsmprivas.ahsm.fr/ou-consulter/",
+    "pinned": "archive",
+    "sha256": "83267d6324d6481a2d5468b01aac78c6840cc179e9db6068ec173c4b65fad216",
+    "file": "chsm-privas-ou-consulter-2026.html"
+  }
+}

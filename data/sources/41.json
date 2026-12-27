@@ -1,0 +1,84 @@
+{
+  "sante-fr-cmp-adultes-blois": {
+    "note": "Loir-et-Cher. Fiche Santé.fr du CMP adultes de Blois et pages du CH Romorantin-Lanthenay (CMP adulte et adolescent), sans code : secteur de la commune (carte ANAP). FINESS gardé à côté. Web pages.",
+    "name": "Santé.fr",
+    "title": "Cmp adultes blois",
+    "edition": "juillet 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/blois/cmp-adultes-blois",
+    "archive": "https://web.archive.org/web/20260706140617id_/https://www.sante.fr/centre-medico-psychologique-cmp/blois/cmp-adultes-blois",
+    "pinned": "archive",
+    "sha256": "87f709a6244a963fab867295ee218a896ed8c671f68450f99479512edf577e2e",
+    "file": "sante-fr-cmp-adultes-blois-2026.html",
+    "keep_finess": true
+  },
+  "ch-romorantin-cmp-adulte": {
+    "doc": "ch-romorantin-cmp-adulte: transcribed_cmps.py (Loir-et-Cher, web page).",
+    "name": "CH Romorantin-Lanthenay",
+    "title": "Le centre médico-psychologique adulte",
+    "edition": "juillet 2024",
+    "url": "https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-adulte/le-centre-medico-psychologique-adulte/",
+    "archive": "https://web.archive.org/web/20240714133918id_/https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-adulte/le-centre-medico-psychologique-adulte/",
+    "pinned": "archive",
+    "sha256": "e8e94dbe318072ca9cffcaecc0e0dca0a48b6f304d242d80e0c2ad3f3c7804c0",
+    "file": "ch-romorantin-cmp-adulte-2024.html",
+    "keep_finess": true
+  },
+  "ch-romorantin-cmp-adolescent": {
+    "doc": "ch-romorantin-cmp-adolescent: transcribed_cmps.py (Loir-et-Cher, web page).",
+    "name": "CH Romorantin-Lanthenay",
+    "title": "Le Centre Médico-psychologique Adolescent 13-18 ans",
+    "edition": "juillet 2024",
+    "url": "https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-enfant-adolescent/le-centre-medico-psychologique-adolescent-13-18-ans/",
+    "archive": "https://web.archive.org/web/20240714145349id_/https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-enfant-adolescent/le-centre-medico-psychologique-adolescent-13-18-ans/",
+    "pinned": "archive",
+    "sha256": "b64436cf3dcaf7a7d933e3f2f07ff9dbfc0017211db02b8eada2ae8f58c90566",
+    "file": "ch-romorantin-cmp-adolescent-2024.html",
+    "keep_finess": true
+  },
+  "ch-blois-pedopsychiatrie": {
+    "name": "CH de Blois",
+    "title": "Pédopsychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-blois.com/pedopsychiatrie/",
+    "archive": "https://web.archive.org/web/20261227002229id_/https://ch-blois.com/pedopsychiatrie/",
+    "pinned": "archive",
+    "sha256": "8f01889e108548db7f197badb8f30918e2855fc31d8afe5f4e87180df139b093",
+    "file": "ch-blois-pedopsychiatrie-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfant-blois-41i01": {
+    "note": "Santé.fr (ROR) pages of child and teen CMPs in Blois (41I01), Dreux (28I03) and Chartres (28I02). The pages give no sector code: each is attached to the child sector of its commune. The other FINESS units of the sector stay listed after it (keep_finess). First phone of each page (the hospital switchboard for Chartres).",
+    "name": "Fiche « CMP enfants Blois » (41I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants Blois (41I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/blois/cmp-enfants-blois/cmp-enfant-blois",
+    "archive": "https://web.archive.org/web/20261223001306id_/https://www.sante.fr/centre-medico-psychologique-cmp/blois/cmp-enfants-blois/cmp-enfant-blois",
+    "pinned": "archive",
+    "sha256": "0702a99fe0936c3e9dc36d8ff539e00a6ad1f81d56d8ddd31d3e9fa048d3cfbc",
+    "file": "sante-fr-cmp-enfant-blois-41i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adolescents-blois-41i01": {
+    "name": "Fiche « CMP adolescents Blois » (41I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adolescents Blois (41I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/blois/cmp-adolescents-blois",
+    "archive": "https://web.archive.org/web/20261223001347id_/https://www.sante.fr/centre-medico-psychologique-cmp/blois/cmp-adolescents-blois",
+    "pinned": "archive",
+    "sha256": "661796f699f0cb41e139a6e5754ef5867e7b7d80a3bacdb5a39e7a81245fc287",
+    "file": "sante-fr-cmp-adolescents-blois-41i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-ch-vendome-41g01": {
+    "note": "Santé.fr (ROR) pages without sector code, in the sector of their commune on the ANAP map: the adult CMP of the CH de Vendôme (41G01, missing from FINESS) and the child CMP-CATTP of Romilly-sur-Seine (10I02). Wayback captures pending.",
+    "name": "Fiche « CMP du CH de Vendôme », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP du CH de Vendôme (41G01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/vendome/service-psychiatrie-annexe-ch-vendome/centre-medico-psychologique",
+    "archive": "https://web.archive.org/web/20261224051354id_/https://www.sante.fr/centre-hospitalier-ch/vendome/service-psychiatrie-annexe-ch-vendome/centre-medico-psychologique",
+    "pinned": "archive",
+    "sha256": "e947d242cc1665fad00495005c3a6e022fb39ef4d246dc6107de0aaf9e6f8e1f",
+    "file": "sante-fr-cmp-ch-vendome-41g01-2026.html",
+    "keep_finess": true
+  }
+}

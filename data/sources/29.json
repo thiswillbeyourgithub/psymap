@@ -1,0 +1,389 @@
+{
+  "epsm29-cmp-douarnenez": {
+    "doc": "epsm29-*, chu-brest-cmp, chu-brest-psychiatrie-adulte, ch-landerneau-psychiatrie: transcribed_cmps.py (Finistère, web pages).",
+    "note": "Finistère: the EPSM du Finistère Sud has one page per CMP, the CHU de Brest one list of its adult CMPs plus a page of its sectors, the CH de Landerneau one page for its sector 13. The EPSM numbers its adult sectors G89 (pôle 1, the 29G08 and 29G09 of the ANAP map merged), G10 and G11, so rows go by the commune of the CMP; Quimper is split between the four of them.",
+    "name": "Page « CMP Douarnenez », site de l'EPSM du Finistère Sud, décembre 2026",
+    "title": "EPSM du Finistère Sud, CMP Douarnenez",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-quimper.fr/etablissement/cmp-douarnenez/",
+    "archive": "https://web.archive.org/web/20261219042047id_/https://www.epsm-quimper.fr/etablissement/cmp-douarnenez/",
+    "pinned": "archive",
+    "sha256": "e0fe8a85acdb9f3c2e80406428a6bc3ecc636aee6211bdf5e8cdee8bc311bfe0",
+    "file": "epsm29-cmp-douarnenez-2026.html"
+  },
+  "epsm29-cmp-audierne": {
+    "name": "Page « CMP Audierne », site de l'EPSM du Finistère Sud, décembre 2026",
+    "title": "EPSM du Finistère Sud, CMP Audierne",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-quimper.fr/etablissement/cmp-audierne-antenne/",
+    "archive": "https://web.archive.org/web/20261219042115id_/https://www.epsm-quimper.fr/etablissement/cmp-audierne-antenne/",
+    "pinned": "archive",
+    "sha256": "b09df2cf1d8e50237e2367622cb3ded08e30c2d0a3fc62f8ef3edbf1e0a72ff8",
+    "file": "epsm29-cmp-audierne-2026.html"
+  },
+  "epsm29-cmp-briec-chateaulin": {
+    "name": "Page « CMP Briec - Châteaulin », site de l'EPSM du Finistère Sud, décembre 2026",
+    "title": "EPSM du Finistère Sud, CMP Briec - Châteaulin",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-quimper.fr/etablissement/camp-briec-chateaulin/",
+    "archive": "https://web.archive.org/web/20261219042113id_/https://www.epsm-quimper.fr/etablissement/camp-briec-chateaulin/",
+    "pinned": "archive",
+    "sha256": "c7864c804a5bf127a8bcbf18cfbe816a4ecd27c78903672b90121c0d46666d10",
+    "file": "epsm29-cmp-briec-chateaulin-2026.html"
+  },
+  "epsm29-cmp-kerarthur": {
+    "name": "Page « CMP Kerarthur - Pont-l'Abbé », site de l'EPSM du Finistère Sud, décembre 2026",
+    "title": "EPSM du Finistère Sud, CMP Kerarthur - Pont-l'Abbé",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-quimper.fr/etablissement/cmp-kerarthur/",
+    "archive": "https://web.archive.org/web/20261219042113id_/https://www.epsm-quimper.fr/etablissement/cmp-kerarthur/",
+    "pinned": "archive",
+    "sha256": "502806dd69c56aa99306ed85d39c818f909841da0a6cd36761bddc5a094f5ac3",
+    "file": "epsm29-cmp-kerarthur-2026.html"
+  },
+  "epsm29-cmp-lidaps": {
+    "name": "Page « CMP Le Lidaps - Concarneau », site de l'EPSM du Finistère Sud, décembre 2026",
+    "title": "EPSM du Finistère Sud, CMP Le Lidaps - Concarneau",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-quimper.fr/etablissement/lidaps-concarneau/",
+    "archive": "https://web.archive.org/web/20261219042208id_/https://www.epsm-quimper.fr/etablissement/lidaps-concarneau/",
+    "pinned": "archive",
+    "sha256": "84667992f229e2c4d74caa591dd2ff14a52ed74fa8911d1999b40b8802e9ac57",
+    "file": "epsm29-cmp-lidaps-2026.html"
+  },
+  "epsm29-cmp-hippodrome": {
+    "name": "Page « CMP de l'Hippodrome - Quimper », site de l'EPSM du Finistère Sud, décembre 2026",
+    "title": "EPSM du Finistère Sud, CMP de l'Hippodrome - Quimper",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-quimper.fr/etablissement/cmp-de-lhippodrome/",
+    "archive": "https://web.archive.org/web/20261219042209id_/https://www.epsm-quimper.fr/etablissement/cmp-de-lhippodrome/",
+    "pinned": "archive",
+    "sha256": "420783fbb4f25932b4875c38a856f99ce7e5e9f0ec8ea17b81948e22b43e4802",
+    "file": "epsm29-cmp-hippodrome-2026.html"
+  },
+  "epsm29-cmp-antonin-artaud": {
+    "name": "Page « CMP Antonin Artaud - Quimper », site de l'EPSM du Finistère Sud, décembre 2026",
+    "title": "EPSM du Finistère Sud, CMP Antonin Artaud - Quimper",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-quimper.fr/etablissement/cmp-antonin-artaud/",
+    "archive": "https://web.archive.org/web/20261219042207id_/https://www.epsm-quimper.fr/etablissement/cmp-antonin-artaud/",
+    "pinned": "archive",
+    "sha256": "831cbc49824d84f4ab357a2c1febbfbbd6b5a7f68ca073e65b9a90372879c467",
+    "file": "epsm29-cmp-antonin-artaud-2026.html"
+  },
+  "epsm29-cmp-roger-gentis": {
+    "name": "Page « CMP Roger Gentis - Quimper », site de l'EPSM du Finistère Sud, décembre 2026",
+    "title": "EPSM du Finistère Sud, CMP Roger Gentis - Quimper",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-quimper.fr/etablissement/cmp-roger-gentis/",
+    "archive": "https://web.archive.org/web/20261219042437id_/https://www.epsm-quimper.fr/etablissement/cmp-roger-gentis/",
+    "pinned": "archive",
+    "sha256": "96c2e2ab283af3c96e089899b28dd962f8c2d28b798a0eb5d8fd2fcea899ed56",
+    "file": "epsm29-cmp-roger-gentis-2026.html"
+  },
+  "epsm29-cmpi-audierne": {
+    "name": "Page « CMPI Audierne », site de l'EPSM du Finistère Sud, décembre 2026",
+    "title": "EPSM du Finistère Sud, CMPI Audierne",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-quimper.fr/etablissement/cmpi-audierne/",
+    "archive": "https://web.archive.org/web/20261219042311id_/https://www.epsm-quimper.fr/etablissement/cmpi-audierne/",
+    "pinned": "archive",
+    "sha256": "da608ac192de700758eef40ea415b7486ce0a513a9f0588ddab1f8f8e83ec579",
+    "file": "epsm29-cmpi-audierne-2026.html"
+  },
+  "epsm29-cmpi-ty-carre": {
+    "name": "Page « CMPI Ty Carré Châteaulin », site de l'EPSM du Finistère Sud, décembre 2026",
+    "title": "EPSM du Finistère Sud, CMPI Ty Carré Châteaulin",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-quimper.fr/etablissement/cmp-ty-carre/",
+    "archive": "https://web.archive.org/web/20261219042413id_/https://www.epsm-quimper.fr/etablissement/cmp-ty-carre/",
+    "pinned": "archive",
+    "sha256": "d1b105372bb3b0512706f9b4a12fee89f9b48276ced4ca284043787c221d8749",
+    "file": "epsm29-cmpi-ty-carre-2026.html"
+  },
+  "epsm29-cmpi-quimper": {
+    "name": "Page « CMPI Quimper », site de l'EPSM du Finistère Sud, décembre 2026",
+    "title": "EPSM du Finistère Sud, CMPI Quimper",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm-quimper.fr/etablissement/cmp-quimper-1/",
+    "archive": "https://web.archive.org/web/20261219042310id_/https://www.epsm-quimper.fr/etablissement/cmp-quimper-1/",
+    "pinned": "archive",
+    "sha256": "81437b57cb54bf846a611962b19fa3673d21b60923bab46452bdbf4ecbcca408",
+    "file": "epsm29-cmpi-quimper-2026.html"
+  },
+  "chu-brest-cmp": {
+    "name": "Page « Centre Médico Psychologique (CMP) », site du CHU de Brest, décembre 2026",
+    "title": "CHU de Brest, Centre Médico Psychologique (CMP)",
+    "edition": "décembre 2026",
+    "url": "https://www.chu-brest.fr/notre-offre-de-soin/centre-medico-psychologique-cmp",
+    "archive": "https://web.archive.org/web/20261219042309id_/https://www.chu-brest.fr/notre-offre-de-soin/centre-medico-psychologique-cmp",
+    "pinned": "archive",
+    "sha256": "b2b3c1314db092cfbbdce43fa3b5494bd0c4c49bdaad5844c695ce7803d1147f",
+    "file": "chu-brest-cmp-2026.html"
+  },
+  "chu-brest-psychiatrie-adulte": {
+    "name": "Page « Psychiatrie de l'adulte », site du CHU de Brest, décembre 2026",
+    "title": "CHU de Brest, Psychiatrie de l'adulte",
+    "edition": "décembre 2026",
+    "url": "https://www.chu-brest.fr/notre-offre-de-soin/psychiatrie-de-ladulte",
+    "archive": "https://web.archive.org/web/20261219042501id_/https://www.chu-brest.fr/notre-offre-de-soin/psychiatrie-de-ladulte",
+    "pinned": "archive",
+    "sha256": "47ea945c4d84b1dc7eab54a709418d737cee878c978d70cd8e66829da1e81afd",
+    "file": "chu-brest-psychiatrie-adulte-2026.html"
+  },
+  "ch-landerneau-psychiatrie": {
+    "name": "Page « Psychiatrie », site du Centre hospitalier de Landerneau, décembre 2026",
+    "title": "Centre hospitalier de Landerneau, Psychiatrie",
+    "edition": "décembre 2026",
+    "url": "https://www.hopital-landerneau.fr/notre-offre-de-soin/psychiatrie",
+    "archive": "https://web.archive.org/web/20261219042519id_/https://www.hopital-landerneau.fr/notre-offre-de-soin/psychiatrie",
+    "pinned": "archive",
+    "sha256": "07d341ce0cca73fa6b275c4e258e1ca4931bb4b502959c76b4e21cbfa66e662f",
+    "file": "ch-landerneau-psychiatrie-2026.html"
+  },
+  "sante-fr-cmp-adulte-lesneven-29g05": {
+    "name": "Fiche « CMP CATTP adultes de Lesneven » (29G05), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP CATTP adultes de Lesneven (29G05)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lesneven/chpm-cmp-cattp-valy-nevez-adultes-lesneven/cmp-adulte-lesneven-29g05",
+    "archive": "https://web.archive.org/web/20261220112346id_/https://www.sante.fr/centre-medico-psychologique-cmp/lesneven/chpm-cmp-cattp-valy-nevez-adultes-lesneven/cmp-adulte-lesneven-29g05",
+    "pinned": "archive",
+    "sha256": "2dbfb66fe12aab6cbbab14c21f47ffc11bea2df0e80a5c783dc90fdee6931804",
+    "file": "sante-fr-cmp-adulte-lesneven-29g05-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adulte-saint-martin-des-champs-29g06": {
+    "name": "Fiche « CMP CATTP adultes de Saint-Martin-des-Champs » (29G06), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP CATTP adultes de Saint-Martin-des-Champs (29G06)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-martin-des-champs/chpm-cmp-cattp-adultes-st-martin-des-champs/cmp-adulte-saint-martin-des-champs-29g06",
+    "archive": "https://web.archive.org/web/20261220112426id_/https://www.sante.fr/centre-medico-psychologique-cmp/saint-martin-des-champs/chpm-cmp-cattp-adultes-st-martin-des-champs/cmp-adulte-saint-martin-des-champs-29g06",
+    "pinned": "archive",
+    "sha256": "33908794b90127a711291bee0be4af5355a442807561218de0cc2b1fa3684f08",
+    "file": "sante-fr-cmp-adulte-saint-martin-des-champs-29g06-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adulte-huelgoat-29g07": {
+    "name": "Fiche « CMP CATTP adultes de Huelgoat » (29G07), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP CATTP adultes de Huelgoat (29G07)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/huelgoat/chpm-cmp-cattp-adultes-huelgoat/cmp-adulte-huelgoat-29g07",
+    "archive": "https://web.archive.org/web/20261220112545id_/https://www.sante.fr/centre-medico-psychologique-cmp/huelgoat/chpm-cmp-cattp-adultes-huelgoat/cmp-adulte-huelgoat-29g07",
+    "pinned": "archive",
+    "sha256": "d4b9e94e7845b62b74d669f4819bf3cbaf9c4018b886825920f10e8998dacd12",
+    "file": "sante-fr-cmp-adulte-huelgoat-29g07-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmpea-jules-guesde-brest-29i01": {
+    "name": "Fiche « CMPEA Jules Guesde », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMPEA Jules Guesde (29I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/brest/chu-brest-cmp-cattp-adultes-enfants-jules-guesde-brest/consultations-psychiatrie-enfant-unidep",
+    "archive": "https://web.archive.org/web/20261227002114id_/https://www.sante.fr/centre-medico-psychologique-cmp/brest/chu-brest-cmp-cattp-adultes-enfants-jules-guesde-brest/consultations-psychiatrie-enfant-unidep",
+    "pinned": "archive",
+    "sha256": "573f04b58577490ba31120d3952eaa2f0b604039442d4981c563ed629e6f6be3",
+    "file": "sante-fr-cmpea-jules-guesde-brest-29i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-plouzane-29i01": {
+    "name": "Fiche « CMP enfants Plouzané », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants Plouzané (29I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/plouzane/chu-brest-cmp-enfants-plouzane/cmp-enfant-plouzane-29i01",
+    "archive": "https://web.archive.org/web/20261227002149id_/https://www.sante.fr/centre-hospitalier-regional-chr/plouzane/chu-brest-cmp-enfants-plouzane/cmp-enfant-plouzane-29i01",
+    "pinned": "archive",
+    "sha256": "f1013466cda53b13bc9d91d06ebc5ef402462df2654430b6c90381390d372970",
+    "file": "sante-fr-cmp-enfants-plouzane-29i01-2026.html",
+    "keep_finess": true
+  },
+  "fhf-ch-morlaix-cmpi-29i03": {
+    "note": "FHF annuaire pages (updated October-November 2026) with the sector code in the unit name: CH des Pays de Morlaix CMPI of Le Folgoët (29I03), EPSM Finistère Sud child units of Quimperlé and Scaër (29I05). FINESS units stay (keep_finess).",
+    "name": "Fiche « Centre médico-psychologique infantile, secteur 29I03, Le Folgoët » de l'annuaire des établissements de la FHF, décembre 2026",
+    "title": "Annuaire FHF, Centre médico-psychologique infantile, secteur 29I03, Le Folgoët",
+    "edition": "décembre 2026",
+    "url": "https://etablissements.fhf.fr/annuaire/establishment/structure667-establishment10986",
+    "archive": "https://web.archive.org/web/20261222125030id_/https://etablissements.fhf.fr/annuaire/establishment/structure667-establishment10986",
+    "pinned": "archive",
+    "sha256": "f68905333c6c417e6a1d23c21626e295493cdf20ee1234d1116638e4911534b6",
+    "file": "fhf-ch-morlaix-cmpi-29i03-2026.html",
+    "keep_finess": true
+  },
+  "fhf-epsm-finistere-sud-camp-quimperle": {
+    "name": "Fiche « CAMP Quimperlé (pôle de psychiatrie de l'enfant et de l'adolescent, secteur 29I05) » de l'annuaire des établissements de la FHF, décembre 2026",
+    "title": "Annuaire FHF, CAMP Quimperlé (pôle de psychiatrie de l'enfant et de l'adolescent, secteur 29I05)",
+    "edition": "décembre 2026",
+    "url": "https://etablissements.fhf.fr/annuaire/establishment/structure657-establishment2050",
+    "archive": "https://web.archive.org/web/20261222125829id_/https://etablissements.fhf.fr/annuaire/establishment/structure657-establishment2050",
+    "pinned": "archive",
+    "sha256": "9297ebe42782d7af14d31fa0d61b4dcdfe6967011f98646ca3272ae6fac16afb",
+    "file": "fhf-epsm-finistere-sud-camp-quimperle-2026.html",
+    "keep_finess": true
+  },
+  "fhf-epsm-finistere-sud-consultations-scaer": {
+    "name": "Fiche « Centre de consultations de Scaër (pôle PEA, secteur 29I05) » de l'annuaire des établissements de la FHF, décembre 2026",
+    "title": "Annuaire FHF, Centre de consultations de Scaër (pôle PEA, secteur 29I05)",
+    "edition": "décembre 2026",
+    "url": "https://etablissements.fhf.fr/annuaire/establishment/structure657-establishment7427",
+    "archive": "https://web.archive.org/web/20261222125904id_/https://etablissements.fhf.fr/annuaire/establishment/structure657-establishment7427",
+    "pinned": "archive",
+    "sha256": "e005abe800846d59ae855a5d24826e1ffd370bd697428a91568096ebb729ba33",
+    "file": "fhf-epsm-finistere-sud-consultations-scaer-2026.html",
+    "keep_finess": true
+  },
+  "fhf-epsm-finistere-sud-hj-quimperle": {
+    "name": "Fiche « Hôpital de jour Tamm-Ha-Tamm Quimperlé (secteur 29I05) » de l'annuaire des établissements de la FHF, décembre 2026",
+    "title": "Annuaire FHF, Hôpital de jour Tamm-Ha-Tamm Quimperlé (secteur 29I05)",
+    "edition": "décembre 2026",
+    "url": "https://etablissements.fhf.fr/annuaire/establishment/structure657-establishment2058",
+    "archive": "https://web.archive.org/web/20261222125939id_/https://etablissements.fhf.fr/annuaire/establishment/structure657-establishment2058",
+    "pinned": "archive",
+    "sha256": "61b35a66d316d045cb93331663f09b08e453b6b1429e65184a9dcb05c7d48918",
+    "file": "fhf-epsm-finistere-sud-hj-quimperle-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfant-plougastel-29i01": {
+    "name": "Fiche « CMP enfants de Plougastel-Daoulas » (29I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants de Plougastel-Daoulas (29I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/plougastel-daoulas/chu-brest-cmp-enfants-plougastel-daoulas/cmp-enfant-plougastel-29i01",
+    "archive": "https://web.archive.org/web/20261223020533id_/https://www.sante.fr/centre-hospitalier-regional-chr/plougastel-daoulas/chu-brest-cmp-enfants-plougastel-daoulas/cmp-enfant-plougastel-29i01",
+    "pinned": "archive",
+    "sha256": "6ba788cf2c41dc1cf4d0ce9f04e0c4e2b6c068cf112e325a4dc93d9907c50aa4",
+    "file": "sante-fr-cmp-enfant-plougastel-29i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfant-concarneau-29i05": {
+    "name": "Fiche « CMP enfants de Concarneau » (29I05), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants de Concarneau (29I05)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/concarneau/epsm-finistere-sud-site-porzou-concarneau/cmp-enfant-concarneau-29i05",
+    "archive": "https://web.archive.org/web/20261223005524id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/concarneau/epsm-finistere-sud-site-porzou-concarneau/cmp-enfant-concarneau-29i05",
+    "pinned": "archive",
+    "sha256": "bd65ce14a8809058b397aa81432203997e8a97acacc05725ee44967fec456317",
+    "file": "sante-fr-cmp-enfant-concarneau-29i05-2026.html",
+    "append": true
+  },
+  "sante-fr-cmp-adulte-saint-michel-29g12": {
+    "name": "Fiche « CMP adultes Saint-Michel de Quimperlé » (29G12), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes Saint-Michel de Quimperlé (29G12)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/quimperle/ghbs-cmp-cattp-st-michel/cmp-adulte-saint-michel-29g12",
+    "archive": "https://web.archive.org/web/20261223014623id_/https://www.sante.fr/centre-hospitalier-ch/quimperle/ghbs-cmp-cattp-st-michel/cmp-adulte-saint-michel-29g12",
+    "pinned": "archive",
+    "sha256": "d1cb3ceeb44324f044bf5e289a3269fb6bb2b52b49398ef608e7983d534bf2e6",
+    "file": "sante-fr-cmp-adulte-saint-michel-29g12-2026.html",
+    "keep_finess": true
+  },
+  "epsm-quimper-unite-la-ramende-2025": {
+    "name": "« Unité d'admission La Ramende », EPSM Finistère Sud, Juin 2025",
+    "title": "EPSM Finistère Sud, unité La Ramende",
+    "edition": "Juin 2025",
+    "url": "https://www.epsm-quimper.fr/etablissement/unite-dadmission-la-ramende/",
+    "archive": "https://web.archive.org/web/20261225000724id_/https://www.epsm-quimper.fr/etablissement/unite-dadmission-la-ramende/",
+    "pinned": "archive",
+    "sha256": "3533a9219440fae11fec44e9d030d07a648f39c8bcc551183e0f74027a5b50bd",
+    "file": "epsm-quimper-unite-la-ramende-2025.html"
+  },
+  "ch-morlaix-cmp-landivisiau-2018": {
+    "doc": "Dépliants CMP du CH des Pays de Morlaix (29G05-G07, 2018 à 2025) et plaquette CMP Quimperlé et Scaër du GHBS (29G12, 2021).",
+    "note": "CMP leaflets of the CH des Pays de Morlaix, one per sub-sector, printing \"Secteur 29 G 0x\" (2018 ones uploaded in March 2018, made in late 2017), and the GHBS Quimperle and Scaer leaflet (December 2021, no code; its CMP page prints 29G12 and both CMPs are only in 29G12). Morlaix is in 29G05 on the 2018 leaflet and in 29G07 on the 2024 one, as split by the ANAP map. Merged communes left out: Brignogan-Plage, Plouneour-Trez, Saint-Thegonnec, Loc-Eguiner. The undated sector pages of ch-morlaix.fr are not used.",
+    "name": "« CMP sous-secteur de Landivisiau (flyer) », Centre Hospitalier des Pays de Morlaix, mars 2018",
+    "title": "Centre Hospitalier des Pays de Morlaix, CMP de Landivisiau (sous-secteur)",
+    "edition": "mars 2018",
+    "url": "https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20LANDIVISIAU%20S5%20VD.pdf",
+    "archive": "https://web.archive.org/web/20261225003638id_/https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20LANDIVISIAU%20S5%20VD.pdf",
+    "pinned": "archive",
+    "sha256": "866b6cacf46d64416836280c9cd51a32e7fbe8b8f5f0d985b6f646fcba88e9da",
+    "file": "ch-morlaix-cmp-landivisiau-2018.pdf"
+  },
+  "ch-morlaix-cmp-lesneven-2018": {
+    "name": "« CMP sous-secteur de Lesneven (flyer) », Centre Hospitalier des Pays de Morlaix, mars 2018",
+    "title": "Centre Hospitalier des Pays de Morlaix, CMP de Lesneven (sous-secteur)",
+    "edition": "mars 2018",
+    "url": "https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20LESNEVEN%20S5%20VD.pdf",
+    "archive": "https://web.archive.org/web/20261225003702id_/https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20LESNEVEN%20S5%20VD.pdf",
+    "pinned": "archive",
+    "sha256": "3e7bea50c71ec21e5b1d64c580c3653f2b8e42ccefcec81fd7445bf7e5e17b47",
+    "file": "ch-morlaix-cmp-lesneven-2018.pdf"
+  },
+  "ch-morlaix-cmp-morlaix-s5-2018": {
+    "name": "« CMP sous-secteur de Morlaix (flyer, secteur 29 G 05) », Centre Hospitalier des Pays de Morlaix, mars 2018",
+    "title": "Centre Hospitalier des Pays de Morlaix, CMP de Morlaix (sous-secteur, ancienne version)",
+    "edition": "mars 2018",
+    "url": "https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20MORLAIX%20S5%20VD.pdf",
+    "archive": "https://web.archive.org/web/20261225003729id_/https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20MORLAIX%20S5%20VD.pdf",
+    "pinned": "archive",
+    "sha256": "77c65643b3ba07c08aba48828c617572541a3068b84379077e0d5dbc95afbc76",
+    "file": "ch-morlaix-cmp-morlaix-s5-2018.pdf"
+  },
+  "ch-morlaix-cmp-st-pol-2018": {
+    "name": "« CMP sous-secteur de St Pol de Léon (flyer) », Centre Hospitalier des Pays de Morlaix, mars 2018",
+    "title": "Centre Hospitalier des Pays de Morlaix, CMP de St-Pol-de-Léon (sous-secteur)",
+    "edition": "mars 2018",
+    "url": "https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20ST%20POL%20VD.pdf",
+    "archive": "https://web.archive.org/web/20261225003805id_/https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20ST%20POL%20VD.pdf",
+    "pinned": "archive",
+    "sha256": "ab70a34e32b4bfd9aa2693135be419058f1bf4fd494606a6853e0fb62a820ecc",
+    "file": "ch-morlaix-cmp-st-pol-2018.pdf"
+  },
+  "ch-morlaix-cmp-st-martin-2023": {
+    "name": "« CMP sous-secteur de St Martin-des-Champs (flyer) », Centre Hospitalier des Pays de Morlaix, mars 2023",
+    "title": "Centre Hospitalier des Pays de Morlaix, CMP de St-Martin-des-Champs (sous-secteur)",
+    "edition": "mars 2023",
+    "url": "https://www.ch-morlaix.fr/sites/default/files/2023-03/flyer%20CMP%20ST%20MARTIN%20DES%20CHAMPS.pdf",
+    "archive": "https://web.archive.org/web/20261225003831id_/https://www.ch-morlaix.fr/sites/default/files/2023-03/flyer%20CMP%20ST%20MARTIN%20DES%20CHAMPS.pdf",
+    "pinned": "archive",
+    "sha256": "baa98fb426788db149cd0c367fa369583f38d0504786f349b8e7031589dd94cd",
+    "file": "ch-morlaix-cmp-st-martin-2023.pdf"
+  },
+  "ch-morlaix-cmp-huelgoat-2018": {
+    "name": "« CMP sous-secteur de Huelgoat (flyer) », Centre Hospitalier des Pays de Morlaix, mars 2018",
+    "title": "Centre Hospitalier des Pays de Morlaix, CMP de Huelgoat (sous-secteur)",
+    "edition": "mars 2018",
+    "url": "https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20HUELGOAT%20VD%20S7.pdf",
+    "archive": "https://web.archive.org/web/20261225003856id_/https://www.ch-morlaix.fr/sites/default/files/2018-03/flyer%20CMP%20HUELGOAT%20VD%20S7.pdf",
+    "pinned": "archive",
+    "sha256": "dcd6256db0c7601dc739cb3dc539a80ff466258b02c7361151f7f78d2e1cc7a7",
+    "file": "ch-morlaix-cmp-huelgoat-2018.pdf"
+  },
+  "ch-morlaix-cmp-morlaix-2024": {
+    "name": "« CMP sous-secteur de Morlaix (flyer, secteur 29 G 07) », Centre Hospitalier des Pays de Morlaix, novembre 2024",
+    "title": "Centre Hospitalier des Pays de Morlaix, CMP de Morlaix (sous-secteur)",
+    "edition": "novembre 2024",
+    "url": "https://www.ch-morlaix.fr/sites/default/files/2024-11/Flyer%20CMP%20Morlaix%20V1.pdf",
+    "archive": "https://web.archive.org/web/20261225003921id_/https://www.ch-morlaix.fr/sites/default/files/2024-11/Flyer%20CMP%20Morlaix%20V1.pdf",
+    "pinned": "archive",
+    "sha256": "972449534d3a3816fc640f40387c11069b1be85e78a8c7eee924158e35638c28",
+    "file": "ch-morlaix-cmp-morlaix-2024.pdf"
+  },
+  "ch-morlaix-cmp-carhaix-2025": {
+    "name": "« CMP sous-secteur de Carhaix (flyer) », Centre Hospitalier des Pays de Morlaix, septembre 2025",
+    "title": "Centre Hospitalier des Pays de Morlaix, CMP de Carhaix (sous-secteur)",
+    "edition": "septembre 2025",
+    "url": "https://www.ch-morlaix.fr/sites/default/files/2025-09/Flyer%20CMP%20Carhaix%20V1.pdf",
+    "archive": "https://web.archive.org/web/20261226004209id_/https://www.ch-morlaix.fr/sites/default/files/2025-09/Flyer%20CMP%20Carhaix%20V1.pdf",
+    "pinned": "archive",
+    "sha256": "7ab9d30f5023025bc59cc4209481bfa50bbe3a9667165431f0f17e0e013ee566",
+    "file": "ch-morlaix-cmp-carhaix-2025.pdf"
+  },
+  "ghbs-cmp-quimperle-scaer-2021": {
+    "name": "« CMP Centres Médico-Psychologiques (plaquette Quimperlé & Scaër) », GH Bretagne Sud, décembre 2021",
+    "title": "GH Bretagne Sud, CMP Quimperlé (Saint-Michel) et CMP Scaër",
+    "edition": "décembre 2021",
+    "url": "https://www.ghbs.bzh/fileadmin/medias/Publications/2021-12-20_centre_medico_psychologique_quimperle_plaquetteV4.pdf",
+    "archive": "https://web.archive.org/web/20261225004031id_/https://www.ghbs.bzh/fileadmin/medias/Publications/2021-12-20_centre_medico_psychologique_quimperle_plaquetteV4.pdf",
+    "pinned": "archive",
+    "sha256": "b7752695bba47403cd76961a9064e0d9d8fa805dcf95e75542041378f6e98cf1",
+    "file": "ghbs-cmp-quimperle-scaer-2021.pdf"
+  },
+  "epsm-quimper-cmp-briec-2021": {
+    "name": "Plaquette 2021 « CMP de Briec », EPSM du Finistère Sud, novembre 2021",
+    "title": "EPSM du Finistère Sud, CAMP/CMP de Briec-Châteaulin",
+    "edition": "novembre 2021",
+    "url": "https://www.epsm-quimper.fr/wp-content/uploads/sites/3/2021/11/plaquette-2021-cmp-briec-v28-01-21.pdf",
+    "archive": "https://web.archive.org/web/20261225004503id_/https://www.epsm-quimper.fr/wp-content/uploads/sites/3/2021/11/plaquette-2021-cmp-briec-v28-01-21.pdf",
+    "pinned": "archive",
+    "sha256": "9263e2c1d7fe4fc441bcd62442cee2320912ddab42c00b4449320b1d11ddd31b",
+    "file": "epsm-quimper-cmp-briec-2021.pdf"
+  }
+}

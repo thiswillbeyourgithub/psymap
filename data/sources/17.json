@@ -1,0 +1,183 @@
+{
+  "ch-larochelle-psychiatrie-adulte-2026": {
+    "doc": "ch-larochelle-psychiatrie-adulte-2026, ch-larochelle-pedopsychiatrie-2025: transcribed_cmps.py (Charente-Maritime, web pages). Annuaire CMP des Hôpitaux La Rochelle Ré Aunis (17G01-G03, janvier 2024).",
+    "note": "Charente-Maritime, CH La Rochelle: the adult psychiatry page lists the CMP of its numbered sectors 1 to 3 (17G01 to 17G03) and the child page those of intersecteur I. The child CMPs of Marennes and Oléron go to 17I03, the code of those communes. Web pages.",
+    "name": "CH de La Rochelle",
+    "title": "Psychiatrie adulte",
+    "edition": "janvier 2026",
+    "url": "https://www.ch-larochelle.fr/service/les-services-de-soins/psychiatrie/psychiatrie-adulte/",
+    "archive": "https://web.archive.org/web/20260122154448id_/https://www.ch-larochelle.fr/service/les-services-de-soins/psychiatrie/psychiatrie-adulte/",
+    "pinned": "archive",
+    "sha256": "0191bfab2f6e2f59ecd41aec3085bc61baf21f81ab5aee73e81acaf3f110a348",
+    "file": "ch-larochelle-psychiatrie-adulte-2026.html"
+  },
+  "ch-larochelle-pedopsychiatrie-2025": {
+    "name": "CH de La Rochelle",
+    "title": "Intersecteur de pédopsychiatrie de l'enfant (0-12 ans)",
+    "edition": "novembre 2025",
+    "url": "https://www.ch-larochelle.fr/service/les-services-de-soins/psychiatrie/intersecteur-de-pedopsychiatrie-de-lenfant-0-12-ans/",
+    "archive": "https://web.archive.org/web/20251117001736id_/https://www.ch-larochelle.fr/service/les-services-de-soins/psychiatrie/intersecteur-de-pedopsychiatrie-de-lenfant-0-12-ans/",
+    "pinned": "archive",
+    "sha256": "2369ae4ef24f393b951e60ec1d44b99a4505777312f80bc53d66c73dcc859cd6",
+    "file": "ch-larochelle-pedopsychiatrie-2025.html"
+  },
+  "ch-jonzac-espas": {
+    "doc": "ch-jonzac-espas: transcribed_cmps.py (Charente-Maritime, web page).",
+    "note": "Charente-Maritime, CH Jonzac: the ambulatory pages of its adult sectors of Royan and Jonzac (secteurs 6 and 7 of the pôle page, 17G06 and 17G07 in FINESS) with their antennas, and the child UMPE pages of Royan and Jonzac (17I02). Web pages.",
+    "name": "CH de Jonzac",
+    "title": "ESPAS / ESPRIT (secteur de Royan)",
+    "edition": "juin 2026",
+    "url": "https://www.ch-jonzac.fr/psychiatrie-adulte/secteur-de-royan/equipe-de-secteur-psychiatrique-daide-et-de-soins-espas-equipe",
+    "archive": "https://web.archive.org/web/20260618074620id_/https://www.ch-jonzac.fr/psychiatrie-adulte/secteur-de-royan/equipe-de-secteur-psychiatrique-daide-et-de-soins-espas-equipe",
+    "pinned": "archive",
+    "sha256": "e4d6134114ecc2f13a2aa8a9cea717a99cdc1da8723d3a0d58f766bb9fe3b8b3",
+    "file": "ch-jonzac-espas.html"
+  },
+  "ch-jonzac-passerelle": {
+    "doc": "ch-jonzac-passerelle: transcribed_cmps.py (Charente-Maritime, web page).",
+    "name": "CH de Jonzac",
+    "title": "Centre ambulatoire La Passerelle (secteur de Jonzac)",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-jonzac.fr/psychiatrie-adulte/secteur-de-jonzac/centre-ambulatoire-la-passerelle",
+    "archive": "https://web.archive.org/web/20260714071313id_/https://www.ch-jonzac.fr/psychiatrie-adulte/secteur-de-jonzac/centre-ambulatoire-la-passerelle",
+    "pinned": "archive",
+    "sha256": "c7a4175205cab435f86dc5fa479a21915385d78df04caa035c165da52ca58a05",
+    "file": "ch-jonzac-passerelle.html"
+  },
+  "ch-jonzac-umpe-royan": {
+    "doc": "ch-jonzac-umpe-royan: transcribed_cmps.py (Charente-Maritime, web page).",
+    "name": "CH de Jonzac",
+    "title": "UMPE Royan",
+    "edition": "mars 2026",
+    "url": "https://www.ch-jonzac.fr/pedopsychiatrie/umpe-royan",
+    "archive": "https://web.archive.org/web/20260808132017id_/https://www.ch-jonzac.fr/pedopsychiatrie/umpe-royan",
+    "pinned": "archive",
+    "sha256": "ec3e9f45bdda78c5a227972669fd7f26bf66b5d6d5be857ff898b84568ad4122",
+    "file": "ch-jonzac-umpe-royan.html"
+  },
+  "ch-jonzac-umpe-jonzac": {
+    "doc": "ch-jonzac-umpe-jonzac: transcribed_cmps.py (Charente-Maritime, web page).",
+    "name": "CH de Jonzac",
+    "title": "UMPE Jonzac",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-jonzac.fr/pedopsychiatrie/umpe-jonzac",
+    "archive": "https://web.archive.org/web/20260808135824id_/https://www.ch-jonzac.fr/pedopsychiatrie/umpe-jonzac",
+    "pinned": "archive",
+    "sha256": "b08a415b38bed39f4fe143ff45d9654f017bd9019a7b8c9dcf292843815355f0",
+    "file": "ch-jonzac-umpe-jonzac.html"
+  },
+  "ch-jonzac-umpa-royan": {
+    "doc": "ch-jonzac-umpa-royan, ch-jonzac-umpa-jonzac, sante-fr-cmp-mirambeau-17g07, sante-fr-cmp-orignolles-17g07, ch-haut-anjou-flyer-cmp: transcribed_cmps.py (Charente-Maritime and Mayenne, web pages and a leaflet).",
+    "name": "CH de Jonzac",
+    "title": "UMPA Royan (pédopsychiatrie)",
+    "edition": "mars 2026",
+    "url": "https://www.ch-jonzac.fr/pedopsychiatrie/umpa-royan",
+    "archive_pending": true,
+    "sha256": "76999d1e3c0961250dc680355163c4e27691b76e7cc06db7cf8811b22a32c6e7",
+    "file": "ch-jonzac-umpa-royan-2026.html",
+    "keep_finess": true
+  },
+  "ch-jonzac-umpa-jonzac": {
+    "name": "CH de Jonzac",
+    "title": "UMPA Jonzac (pédopsychiatrie)",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-jonzac.fr/pedopsychiatrie/umpa-jonzac",
+    "archive_pending": true,
+    "sha256": "2f3cb9adc1ba78b73b7c9a416e48d99bb5637dd585eb2f372da0ef4c830e3872",
+    "file": "ch-jonzac-umpa-jonzac-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-mirambeau-17g07": {
+    "name": "Fiche « CMP Mirambeau », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP Mirambeau (17G07)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/mirambeau/cmp-mirambeau-ch-de-jonzac",
+    "archive_pending": true,
+    "sha256": "cc388d83dd65f3c357c890f28fa983eda8b5e9f9c68a544362437d3482b1cc2e",
+    "file": "sante-fr-cmp-mirambeau-17g07-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-orignolles-17g07": {
+    "name": "Fiche « CMP Orignolles », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP Orignolles (17G07)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/orignolles/cmp-orignolles-ch-de-jonzac/cmp-centre-medico-psychologique-orignolles",
+    "archive_pending": true,
+    "sha256": "5d4fb41540775ace2a2d9f28fb18bdce0b0ae1b815ff440a9936103ba20958ce",
+    "file": "sante-fr-cmp-orignolles-17g07-2026.html",
+    "keep_finess": true
+  },
+  "gh-saintes-cmp-secteur-5": {
+    "doc": "gh-saintes-cmp-secteur-5: transcribed_cmps.py (Charente-Maritime).",
+    "note": "Charente-Maritime, GH Saintes / Saint-Jean-d'Angély: its adult sector 4 brochure (Saint-Jean-d'Angély, 17G04), the CMP page of its sector 5 (Saintes, 17G05) and its child psychiatry page (17I03). The secteur 4 web page has no capture, hence the brochure.",
+    "name": "GH Saintes / Saint-Jean-d'Angély",
+    "title": "CMP : Centre médico psychologique (secteur 5)",
+    "edition": "avril 2026",
+    "url": "https://saintes.gh-saintesangely.fr/service/cmp-centre-medico-psychologique-secteur-5/",
+    "archive": "https://web.archive.org/web/20260416015927id_/https://saintes.gh-saintesangely.fr/service/cmp-centre-medico-psychologique-secteur-5/",
+    "pinned": "archive",
+    "sha256": "341b7b54e1d8d02bb30aed6dee4085bb960e2f0269bae574222267b5b9221768",
+    "file": "gh-saintes-cmp-secteur-5.html"
+  },
+  "gh-saintesangely-plaquette-secteur-4": {
+    "doc": "gh-saintesangely-plaquette-secteur-4: transcribed_cmps.py (Charente-Maritime).",
+    "name": "GH Saintes / Saint-Jean-d'Angély",
+    "title": "Structures extra hospitalières, psychiatrie adulte secteur 4",
+    "edition": "février 2025",
+    "url": "https://gh-saintesangely.fr/app/uploads/2023/09/9344-PLAQUETTE-SECTEUR-4-DE-PSYCHIATRIE-DE-LADULTE-EXT.pdf",
+    "archive": "https://web.archive.org/web/20250429112200id_/https://gh-saintesangely.fr/app/uploads/2023/09/9344-PLAQUETTE-SECTEUR-4-DE-PSYCHIATRIE-DE-LADULTE-EXT.pdf",
+    "pinned": "archive",
+    "sha256": "596bd874a0c26fce7432d47bdaf970807f2c7c8eb607b2b754fb2cae2d18a329",
+    "file": "gh-saintesangely-plaquette-secteur-4.pdf"
+  },
+  "gh-saintes-pedopsychiatrie": {
+    "doc": "gh-saintes-pedopsychiatrie: transcribed_cmps.py (Charente-Maritime).",
+    "name": "GH Saintes / Saint-Jean-d'Angély",
+    "title": "Psychiatrie infanto-juvénile",
+    "edition": "juin 2026",
+    "url": "https://saintes.gh-saintesangely.fr/specialite/psychiatrie-infanto-juvenile/",
+    "archive": "https://web.archive.org/web/20260616144506id_/https://saintes.gh-saintesangely.fr/specialite/psychiatrie-infanto-juvenile/",
+    "pinned": "archive",
+    "sha256": "4789b915c2232577ca33bb205d18ec4314876bcafe20921d01297d7363f5dd8a",
+    "file": "gh-saintes-pedopsychiatrie.html"
+  },
+  "dac17-cmp-jonzac-passerelle": {
+    "doc": "dac17-*, dac79-*, dac86-*, dac87-*: commune_checks.py (Charente-Maritime, Deux-Sèvres, Vienne, Haute-Vienne, data/commune-checks.csv, DAC/PTA directory CMP pages, code from the communes).",
+    "name": "Fiche « Centre Ambulatoire de Soins La Passerelle, CH Jonzac » de l'annuaire du DAC 17, décembre 2026",
+    "title": "Annuaire DAC 17, Centre Ambulatoire de Soins La Passerelle, CH Jonzac",
+    "edition": "décembre 2026",
+    "url": "https://annuaire.pta17.fr/node/23106",
+    "archive_pending": true,
+    "sha256": "85b3dc8fbc48407f66448533d07c53941db2267485551db9b64f3b6039c1f49e",
+    "file": "dac17-cmp-jonzac-passerelle-2026.html"
+  },
+  "dac17-campe-saint-jean-dangely": {
+    "name": "Fiche « CAMPE Saint-Jean-d'Angély » de l'annuaire du DAC 17, décembre 2026",
+    "title": "Annuaire DAC 17, CAMPE Saint-Jean-d'Angély",
+    "edition": "décembre 2026",
+    "url": "https://annuaire.pta17.fr/node/23196",
+    "archive": "https://web.archive.org/web/20261226033605id_/https://annuaire.pta17.fr/node/23196",
+    "pinned": "archive",
+    "sha256": "f2dd27b1643322563e2f5265f6284a2879c73bc2d5afb73e27d3b397f657843c",
+    "file": "dac17-campe-saint-jean-dangely-2026.html"
+  },
+  "dac17-cmp-adultes-royan": {
+    "name": "Fiche « CMP adultes de Royan » de l'annuaire du DAC 17, décembre 2026",
+    "title": "Annuaire DAC 17, CMP adultes de Royan",
+    "edition": "décembre 2026",
+    "url": "https://annuaire.pta17.fr/node/23201",
+    "archive_pending": true,
+    "sha256": "59c88a7bb4d13a43832f7a4197769c09427f0701fad8262312cf51f22c5aa491",
+    "file": "dac17-cmp-adultes-royan-2026.html"
+  },
+  "dac17-cmp-enfants-marennes": {
+    "name": "Fiche « CMP enfants/adolescents de Marennes » de l'annuaire du DAC 17, décembre 2026",
+    "title": "Annuaire DAC 17, CMP enfants/adolescents de Marennes",
+    "edition": "décembre 2026",
+    "url": "https://annuaire.dac-17.fr/node/23135",
+    "archive": "https://web.archive.org/web/20261226144857id_/https://annuaire.dac-17.fr/node/23135",
+    "pinned": "archive",
+    "sha256": "54e7aa01dd5f2860e5da79ddd1a3db02b1a5912f064b4dad39a8d77c1e888d32",
+    "file": "dac17-cmp-enfants-marennes-2026.html"
+  }
+}

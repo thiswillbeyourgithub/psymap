@@ -1,0 +1,122 @@
+{
+  "chu-clermont-psychiatrie-b": {
+    "doc": "chu-clermont-*, sante-fr-ambert-cmp-63g02: transcribed_cmps.py (Puy-de-Dôme, web pages).",
+    "note": "Puy-de-Dôme. The CHU page names its CMP \"Cournon 63G09\"; the sante.fr entry of the CH Ambert is titled \"Cmp adulte (63g02)\". The Gerzat CMP page gives no sector: Gerzat is in 63G08 alone among the adult sectors of the ANAP map, which the CHU (Psychiatrie A) serves.",
+    "name": "Page « Psychiatrie adulte B », site du CHU de Clermont-Ferrand, décembre 2026",
+    "title": "CHU de Clermont-Ferrand, psychiatrie adulte B",
+    "edition": "décembre 2026",
+    "url": "https://www.chu-clermontferrand.fr/liste-services/psychiatrie-adulte/psychiatrie-adulte-b",
+    "archive": "https://web.archive.org/web/20261219053119id_/https://www.chu-clermontferrand.fr/liste-services/psychiatrie-adulte/psychiatrie-adulte-b",
+    "pinned": "archive",
+    "sha256": "9a2b170984c40dcd8880cf4f5994aaff50d6818854dddbe9da31a4c270c2b6df",
+    "file": "chu-clermont-psychiatrie-b-2026.html"
+  },
+  "chu-clermont-cmp-gerzat": {
+    "name": "Page « Ouverture d'un CMP à Gerzat », site du CHU de Clermont-Ferrand, juillet 2024",
+    "title": "CHU de Clermont-Ferrand, CMP de Gerzat",
+    "edition": "juillet 2024",
+    "url": "https://www.chu-clermontferrand.fr/ouverture-dun-cmp-gerzat",
+    "archive": "https://web.archive.org/web/20261219053155id_/https://www.chu-clermontferrand.fr/ouverture-dun-cmp-gerzat",
+    "pinned": "archive",
+    "sha256": "0438a066ca00c6681d85df715ef485b1d1e08c46291afc646917909311dc9260",
+    "file": "chu-clermont-cmp-gerzat-2024.html"
+  },
+  "sante-fr-ambert-cmp-63g02": {
+    "doc": "sante-fr-*: transcribed_cmps.py (Santé.fr fiches of one CMP each, web pages; keep_finess, append or first, see parser/pdf_sources.py).",
+    "name": "Fiche « Cmp adulte (63g02) » du CH d'Ambert, Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte du CH d'Ambert",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/ambert/ch-ambert/cmp-adulte-63g02",
+    "archive": "https://web.archive.org/web/20261219053221id_/https://www.sante.fr/centre-hospitalier-ch/ambert/ch-ambert/cmp-adulte-63g02",
+    "pinned": "archive",
+    "sha256": "a5f6879307ccdec8d9306ae71e90039f5cc13d0c14f626e87b41ad410d98933e",
+    "file": "sante-fr-ambert-cmp-63g02-2026.html"
+  },
+  "chu-clermont-pedopsy": {
+    "note": "Puy-de-Dôme, CHU de Clermont-Ferrand, page de la psychiatrie de l'enfant et de l'adolescent (secteur 63I03) : consultations du site Gabriel-Montpied et CMP d'Issoire. Web page.",
+    "name": "CHU de Clermont-Ferrand",
+    "title": "Psychiatrie de l'enfant et de l'adolescent",
+    "edition": "décembre 2026",
+    "url": "https://www.chu-clermontferrand.fr/liste-services/psychiatrie-de-lenfant-et-de-ladolescent",
+    "archive": "https://web.archive.org/web/20261219193335id_/https://www.chu-clermontferrand.fr/liste-services/psychiatrie-de-lenfant-et-de-ladolescent",
+    "pinned": "archive",
+    "sha256": "65b36f6481e67474ed97e94537adeb4f1cc3538d7be85852db35372a9fc57ce4",
+    "file": "chu-clermont-pedopsy-2026.html"
+  },
+  "sante-fr-thiers-consultation-psychiatrie": {
+    "note": "Santé.fr (ROR) page of the adult psychiatry consultation of the CH de Thiers, designated establishment of 63G01.",
+    "name": "Fiche « Consultation psychiatrie » du CH de Thiers, Santé.fr, juin 2026",
+    "title": "Santé.fr, consultation psychiatrie adulte (CH Thiers)",
+    "edition": "juin 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/thiers/ch-de-thiers/consultation-psychiatrie",
+    "archive": "https://web.archive.org/web/20260616093033id_/https://www.sante.fr/centre-hospitalier-ch/thiers/ch-de-thiers/consultation-psychiatrie",
+    "pinned": "archive",
+    "sha256": "6c07591570ecda80d235500b6f2fe9e547f621b9db58ef4153c90724a25e4ec4",
+    "file": "sante-fr-thiers-consultation-psychiatrie-2026.html"
+  },
+  "sante-fr-thiers-consultation-pedopsychiatrie": {
+    "name": "Fiche « Consultation pédopsychiatrie » du CH de Thiers, Santé.fr, décembre 2026",
+    "title": "Santé.fr, consultation pédopsychiatrie CH Thiers",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/thiers/ch-de-thiers/consultation-pedopsychiatrie",
+    "archive": "https://web.archive.org/web/20261220103008id_/https://www.sante.fr/centre-hospitalier-ch/thiers/ch-de-thiers/consultation-pedopsychiatrie",
+    "pinned": "archive",
+    "sha256": "47e839e8dbf462a35bfee62a38fb2f9ba4301cb54b77cc60e2a7d534b79eb943",
+    "file": "sante-fr-thiers-consultation-pedopsychiatrie-2026.html"
+  },
+  "sante-fr-thiers-hopital-de-jour": {
+    "name": "Fiche « Hôpital de jour psychiatrie » du CH de Thiers, Santé.fr, décembre 2026",
+    "title": "Santé.fr, hôpital de jour psychiatrie CH Thiers",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/thiers/ch-de-thiers/hopital-de-jour-psychiatrie",
+    "archive": "https://web.archive.org/web/20261220102926id_/https://www.sante.fr/centre-hospitalier-ch/thiers/ch-de-thiers/hopital-de-jour-psychiatrie",
+    "pinned": "archive",
+    "sha256": "f1b501622c2159a13cc33c3dc9f33dc67ee16462cc1b305a6ad547fabcac8380",
+    "file": "sante-fr-thiers-hopital-de-jour-2026.html"
+  },
+  "chsm-clermont-ou-consulter": {
+    "doc": "chsm-clermont-ou-consulter: transcribed_cmps.py (Puy-de-Dôme, web page).",
+    "note": "Puy-de-Dôme, CH Sainte-Marie de Clermont-Ferrand, page « où consulter », sans code de secteur. Seuls les CMP hors de Clermont-Ferrand (ville partagée entre cinq secteurs) sont repris, avec le code du secteur de leur commune : Youx (63G03), Riom (63G05, 63I02), Issoire (63G06), Saint-Éloy (63I02). Web page.",
+    "name": "CH Sainte-Marie de Clermont-Ferrand",
+    "title": "Où consulter ?",
+    "edition": "janvier 2026",
+    "url": "https://www.chsmclermontferrand.ahsm.fr/ou-consulter/",
+    "archive": "https://web.archive.org/web/20260105211939id_/https://www.chsmclermontferrand.ahsm.fr/ou-consulter/",
+    "pinned": "archive",
+    "sha256": "9ce430159caac6d87ef99e55ef1f9c8531c322507894c999d184cd518fd6daf6",
+    "file": "chsm-clermont-ou-consulter-2026.html"
+  },
+  "ahsm-cmp-secteur-63g04": {
+    "doc": "ahsm-cmp-secteur-63g04, ahsm-cmp-secteur-63g07: transcribed_cmps.py (Puy-de-Dôme, 2021 web pages).",
+    "note": "CH Sainte-Marie Clermont-Ferrand (AHSM): the 2021 pages of the sector CMPs 63G04 and 63G07 (Wayback captures; the site was rebuilt without sector codes). Both CMPs sit at the hospital, 33 rue Gabriel Péri.",
+    "name": "Page « Centre Médico-Psychologique du Secteur 63G04 », Association hospitalière Sainte-Marie, 2021",
+    "title": "AHSM, CMP du secteur 63G04 (2021)",
+    "edition": "2021",
+    "url": "https://www.ahsm.eu/implantations/centre-medico-psychologique-du-secteur-63g04",
+    "archive": "https://web.archive.org/web/20211019151011id_/https://www.ahsm.eu/implantations/centre-medico-psychologique-du-secteur-63g04",
+    "pinned": "archive",
+    "sha256": "0b42f072fbffb0696342d6920f63e8d1654b499cee65c0d6c172f2855f1f650b",
+    "file": "ahsm-cmp-secteur-63g04-2021.html"
+  },
+  "ahsm-cmp-secteur-63g07": {
+    "name": "Page « Centre Médico-Psychologique du Secteur 63G07 », Association hospitalière Sainte-Marie, 2021",
+    "title": "AHSM, CMP du secteur 63G07 (2021)",
+    "edition": "2021",
+    "url": "https://www.ahsm.eu/implantations/centre-medico-psychologique-du-secteur-63g07",
+    "archive": "https://web.archive.org/web/20211019154502id_/https://www.ahsm.eu/implantations/centre-medico-psychologique-du-secteur-63g07",
+    "pinned": "archive",
+    "sha256": "fd52bf5155c1dde836c95879122789e8a0a67feb218abc12766c1e15efac9582",
+    "file": "ahsm-cmp-secteur-63g07-2021.html"
+  },
+  "clsm-issoire-etude-2021": {
+    "doc": "clsm-issoire-etude-2021: commune_checks.py (Agglo Pays d'Issoire CLSM feasibility study, September 2021, p12 section 5.2.1: adults of Plauzat and Parent at CHU Clermont, Sugères at CH Ambert, children of the Agglo at CHU Clermont; hospital-level rows; the other Agglo communes are named on other pages only, so not used).",
+    "name": "Agglo Pays d'Issoire",
+    "title": "Étude d'opportunité de la mise en œuvre d'un CLSM à l'échelle d'Agglo Pays d'Issoire",
+    "edition": "septembre 2021",
+    "url": "https://ressources-clsm.org/sites/default/files/2025-04/%C3%89tude%20d'opportunit%C3%A9%20de%20la%20mise%20en%20%C5%93uvre%20d'un%20CLSM%20%C3%A0%20l'%C3%A9chelle%20d'Agglo%20Pays%20d'Issoire%20-%20CLSM%20Agglo%20Pays%20d'Issoire.pdf",
+    "archive": "https://web.archive.org/web/20261226140008id_/https://ressources-clsm.org/sites/default/files/2025-04/%C3%89tude%20d'opportunit%C3%A9%20de%20la%20mise%20en%20%C5%93uvre%20d'un%20CLSM%20%C3%A0%20l'%C3%A9chelle%20d'Agglo%20Pays%20d'Issoire%20-%20CLSM%20Agglo%20Pays%20d'Issoire.pdf",
+    "pinned": "archive",
+    "sha256": "aae76873403f2885709df3d24398ceb69e30b0d1e9fa3faff461fed5812118f3",
+    "file": "clsm-issoire-etude-2021.pdf"
+  }
+}

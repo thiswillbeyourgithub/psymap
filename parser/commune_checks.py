@@ -953,7 +953,7 @@ COMMUNE_TOOLS: dict[str, dict] = {
         # whole hospital. In the Bouches-du-Rhône, the adult communes of the
         # Grand Avignon Alpilles pôle are those of the CMP L'Acampado
         # (Châteaurenard) and the CMP of Saint-Rémy, the 13G27 of the map (see
-        # the Santé.fr page of L'Acampado in pdf_sources.py); those of the
+        # the Santé.fr page of L'Acampado in data/sources/13.json); those of the
         # Luberon-Val de Durance pôle (Orgon, Plan-d'Orgon, Sénas, its CMPs in
         # the Vaucluse) are left out. The other pôles span several sectors of
         # the hospital: hospital level.

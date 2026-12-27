@@ -1,0 +1,169 @@
+{
+  "chs-yonne-sens": {
+    "doc": "chs-yonne-sens: transcribed_cmps.py (Yonne, web page).",
+    "note": "Yonne. Le CHS de l'Yonne publie une page par CMP. Le secteur adulte vient de l'adresse électronique secteurN@ de chaque page ; l'intersecteur enfant de la commune. Sans keep_finess : FINESS range les CMP adultes aussi dans les intersecteurs enfants. Web pages.",
+    "name": "Centre hospitalier spécialisé de l'Yonne",
+    "title": "CMP de Sens",
+    "edition": "juin 2026",
+    "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/sens/",
+    "archive": "https://web.archive.org/web/20260624150037id_/https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/sens/",
+    "pinned": "archive",
+    "sha256": "12382676f86f9672b43e708980db318540636b70125104b91ad5e906d5c43230",
+    "file": "chs-yonne-sens-2026.html"
+  },
+  "chs-yonne-joigny": {
+    "doc": "chs-yonne-joigny: transcribed_cmps.py (Yonne, web page).",
+    "name": "Centre hospitalier spécialisé de l'Yonne",
+    "title": "CMP de Joigny",
+    "edition": "juillet 2026",
+    "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/joigny/",
+    "archive": "https://web.archive.org/web/20260712151102id_/https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/joigny/",
+    "pinned": "archive",
+    "sha256": "366f1cb7d39419793dcbdd4a210b624b7089681732de399c966ae81f119ce88d",
+    "file": "chs-yonne-joigny-2026.html"
+  },
+  "chs-yonne-st-florentin": {
+    "doc": "chs-yonne-st-florentin: transcribed_cmps.py (Yonne, web page).",
+    "name": "Centre hospitalier spécialisé de l'Yonne",
+    "title": "CMP de Saint-Florentin",
+    "edition": "juin 2026",
+    "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/st-florentin/",
+    "archive": "https://web.archive.org/web/20260607162552id_/https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/st-florentin/",
+    "pinned": "archive",
+    "sha256": "3f4b54a3e9cce83aaae804b34dc6a8604783d0902de494a100d4db3935585a3e",
+    "file": "chs-yonne-st-florentin-2026.html"
+  },
+  "chs-yonne-toucy": {
+    "doc": "chs-yonne-toucy: transcribed_cmps.py (Yonne, web page, keep_finess: Bléneau and Charny stay in 89G03).",
+    "name": "Centre hospitalier spécialisé de l'Yonne",
+    "title": "CMP de Toucy",
+    "edition": "juin 2026",
+    "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/toucy/",
+    "archive": "https://web.archive.org/web/20260607170418id_/https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/toucy/",
+    "pinned": "archive",
+    "sha256": "5813fad8b4783e7abe18ca07629993ec7dacd34cee6a9205a073bfeb99698cbb",
+    "file": "chs-yonne-toucy-2026.html",
+    "keep_finess": true
+  },
+  "chs-yonne-avallon": {
+    "doc": "chs-yonne-avallon: transcribed_cmps.py (Yonne, web page).",
+    "name": "Centre hospitalier spécialisé de l'Yonne",
+    "title": "CMP d'Avallon",
+    "edition": "septembre 2026",
+    "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/avallon/",
+    "archive": "https://web.archive.org/web/20260905140431id_/https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/avallon/",
+    "pinned": "archive",
+    "sha256": "6c6488ba9df3f03cb0ceab42ec7ee21f25b1a859801564c386b320fad319b086",
+    "file": "chs-yonne-avallon-2026.html"
+  },
+  "chs-yonne-tonnerre": {
+    "doc": "chs-yonne-tonnerre: transcribed_cmps.py (Yonne, web page).",
+    "name": "Centre hospitalier spécialisé de l'Yonne",
+    "title": "CMP de Tonnerre",
+    "edition": "avril 2026",
+    "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/tonnerre/",
+    "archive": "https://web.archive.org/web/20260411182406id_/https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/tonnerre/",
+    "pinned": "archive",
+    "sha256": "838f7619dc01d97aed9eca527ea8a598b95d06b14be740a55f980ae2e4b45926",
+    "file": "chs-yonne-tonnerre-2026.html"
+  },
+  "chs-yonne-auxerre": {
+    "doc": "chs-yonne-auxerre: transcribed_cmps.py (Yonne, intersectoral adult CMP of Auxerre, web page).",
+    "note": "Yonne, adult CMP of Auxerre, intersectoral: Auxerre is split between 89G02, 89G03 and 89G04.",
+    "name": "« Auxerre » (pôles de psychiatrie pour adultes), Centre hospitalier spécialisé de l'Yonne, consultée en décembre 2026",
+    "title": "Centre hospitalier spécialisé de l'Yonne, CMP/CATTP d'Auxerre",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/les-3-poles-de-psychiatrie-pour-adultes/",
+    "archive_pending": true,
+    "sha256": "8f354a76fea3325646238b1f30ba2537620472c8e2f42b43b78cb82d5ce8286e",
+    "file": "chs-yonne-auxerre-2026.html"
+  },
+  "chs-yonne-enf-sens": {
+    "doc": "chs-yonne-enf-sens: transcribed_cmps.py (Yonne, web page).",
+    "name": "Centre hospitalier spécialisé de l'Yonne",
+    "title": "CMP enfants de Sens",
+    "edition": "mai 2026",
+    "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/sens/",
+    "archive": "https://web.archive.org/web/20260510113717id_/https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/sens/",
+    "pinned": "archive",
+    "sha256": "3137ba01a3c95f4e13a8722001146485f808755b86e836aadf8aafb2be93b698",
+    "file": "chs-yonne-enf-sens-2026.html"
+  },
+  "chs-yonne-enf-joigny": {
+    "doc": "chs-yonne-enf-joigny: transcribed_cmps.py (Yonne, web page).",
+    "name": "Centre hospitalier spécialisé de l'Yonne",
+    "title": "CMP enfants de Joigny",
+    "edition": "août 2026",
+    "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/joigny/",
+    "archive": "https://web.archive.org/web/20260814220501id_/https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/joigny/",
+    "pinned": "archive",
+    "sha256": "56bba46dc9797a348519cf1d8221afbdafe61ca85d4f30536c1f731f94a412c7",
+    "file": "chs-yonne-enf-joigny-2026.html"
+  },
+  "chs-yonne-enf-stflorentin": {
+    "doc": "chs-yonne-enf-stflorentin: transcribed_cmps.py (Yonne, web page).",
+    "name": "Centre hospitalier spécialisé de l'Yonne",
+    "title": "CMP enfants de Saint-Florentin",
+    "edition": "juin 2026",
+    "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/st-florentin/",
+    "archive": "https://web.archive.org/web/20260607170943id_/https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/st-florentin/",
+    "pinned": "archive",
+    "sha256": "a68dcae798735e2c98e1768c7253789f958f1c60649b5bc38e4375a64672512b",
+    "file": "chs-yonne-enf-stflorentin-2026.html"
+  },
+  "chs-yonne-enf-avallon": {
+    "doc": "chs-yonne-enf-avallon: transcribed_cmps.py (Yonne, web page).",
+    "name": "Centre hospitalier spécialisé de l'Yonne",
+    "title": "CMP enfants d'Avallon",
+    "edition": "juillet 2026",
+    "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/avallon/",
+    "archive": "https://web.archive.org/web/20260712154635id_/https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/avallon/",
+    "pinned": "archive",
+    "sha256": "7465347a346e8ebf0d08af05b4dd67a9bb94562cd859e422fe7c53bc26c0948b",
+    "file": "chs-yonne-enf-avallon-2026.html"
+  },
+  "chs-yonne-enf-toucy": {
+    "doc": "chs-yonne-enf-toucy: transcribed_cmps.py (Yonne, web page).",
+    "name": "Centre hospitalier spécialisé de l'Yonne",
+    "title": "CMP enfants de Toucy",
+    "edition": "décembre 2026",
+    "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/toucy/",
+    "archive": "https://web.archive.org/web/20261223020129id_/https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/toucy/",
+    "pinned": "archive",
+    "sha256": "f37420589cdf64c2e30d7571b995c6120b2beaab4800e4a80757dbec64e1dd19",
+    "file": "chs-yonne-enf-toucy-2026.html"
+  },
+  "chs-yonne-enf-tonnerre": {
+    "doc": "chs-yonne-enf-tonnerre: transcribed_cmps.py (Yonne, web page).",
+    "name": "Centre hospitalier spécialisé de l'Yonne",
+    "title": "CMP enfants de Tonnerre",
+    "edition": "décembre 2026",
+    "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/tonnerre/",
+    "archive": "https://web.archive.org/web/20261223020217id_/https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/tonnerre/",
+    "pinned": "archive",
+    "sha256": "f9152f926f81e5ac9ca9e56ea29ad497a5c0f941abc601f7bacdd8d8ea0a575b",
+    "file": "chs-yonne-enf-tonnerre-2026.html"
+  },
+  "chs-yonne-auxerre-enfants": {
+    "doc": "chs-yonne-auxerre-enfants: transcribed_cmps.py (Yonne, child CMP of Auxerre, web page).",
+    "note": "Yonne, child CMP of Auxerre, a town split between 89I01 and 89I02.",
+    "name": "« Le Pôle de psychiatrie Infanto-juvénile et adolescents d'Auxerre », Centre hospitalier spécialisé de l'Yonne, consultée en décembre 2026",
+    "title": "Centre hospitalier spécialisé de l'Yonne, CMP/CATTP enfants d'Auxerre",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/pole-psychiatrie-infento-juvenile-auxerre/",
+    "archive_pending": true,
+    "sha256": "932837db26852ea0a66a2f1f29a66292f57d7db95731a7fb299a6906e6accf89",
+    "file": "chs-yonne-auxerre-enfants-2026.html"
+  },
+  "ptsm89-2019": {
+    "doc": "ptsm89-2019: commune_checks.py (Yonne, data/commune-checks.csv, whole department, hospital level).",
+    "name": "« Projet territorial de santé mentale 89 », diagnostic, ARS Bourgogne-Franche-Comté, septembre 2019",
+    "title": "PTSM de l'Yonne",
+    "edition": "septembre 2019",
+    "url": "https://www.bourgogne-franche-comte.ars.sante.fr/system/files/2019-09/PTSM89_Septembre2019.pdf",
+    "archive": "https://web.archive.org/web/20261226032151id_/https://www.bourgogne-franche-comte.ars.sante.fr/system/files/2019-09/PTSM89_Septembre2019.pdf",
+    "pinned": "archive",
+    "sha256": "bee4c1e272ad0f5f173b581faa8773fb74a949e3939767bbf819c35e0293bcde",
+    "file": "ptsm89-2019.pdf"
+  }
+}

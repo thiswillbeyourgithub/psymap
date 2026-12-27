@@ -1,0 +1,81 @@
+{
+  "ch-esquirol-consultations": {
+    "doc": "ch-esquirol-consultations: transcribed_cmps.py (Haute-Vienne, a web page).",
+    "note": "Haute-Vienne, CH Esquirol. The page lists the adult CMPs by town (\"bassin\"), without sector: Magnac-Laval is in 87G02, Saint-Léonard-de- Noblat in 87G03, Saint-Junien in 87G05 on the ANAP map. The Limoges CMPs are left out (Limoges is split between the five sectors).",
+    "name": "Page « Consultations » (adultes), site du CH Esquirol, décembre 2026",
+    "title": "CH Esquirol, consultations adultes",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-esquirol-limoges.fr/offres-de-soin/consultation/?public=major",
+    "archive": "https://web.archive.org/web/20261219063033id_/https://www.ch-esquirol-limoges.fr/offres-de-soin/consultation/?public=major",
+    "pinned": "archive",
+    "sha256": "7e3941460ae51c3dd6814956b94dc6bf77619e9e2405df0fa06a6a1a0fb5fd39",
+    "file": "ch-esquirol-consultations-2026.html"
+  },
+  "ch-esquirol-consultations-mineurs": {
+    "doc": "ch-esquirol-consultations-mineurs: transcribed_cmps.py (Haute-Vienne, a web page).",
+    "note": "Haute-Vienne: the ITARD child consultation centre of the CH Esquirol (Limoges), whose leaflet lists outreach consultations in Bellac, Beaubreuil and Eymoutiers, all in 87I01; web page.",
+    "name": "« Consultation » (public mineur), site du CH Esquirol, décembre 2026",
+    "title": "CH Esquirol, consultations pour mineurs",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-esquirol-limoges.fr/offres-de-soin/consultation/?public=minor",
+    "archive": "https://web.archive.org/web/20261219193659id_/https://www.ch-esquirol-limoges.fr/offres-de-soin/consultation/?public=minor",
+    "pinned": "archive",
+    "sha256": "300eda63ddf03ffc5e047d3c27e9f449e451a427f60d0359786d97bb2350fa71",
+    "file": "ch-esquirol-consultations-mineurs-2026.html"
+  },
+  "dac87-centre-proximite-saint-yrieix": {
+    "doc": "dac87-centre-proximite-saint-yrieix: transcribed_cmps.py (Haute-Vienne, web page, keep_finess).",
+    "note": "Annuaire of the DAC 87 (Dispositif d'appui à la coordination de la Haute-Vienne), CH Jacques Boutard CMP card, archived by Save Page Now. No sector code: the CMP gets the ANAP sector of its commune (87G04). FINESS units kept (keep_finess).",
+    "name": "Fiche « Centre de proximité en santé mentale (CMP) de Saint-Yrieix-la-Perche » de l'annuaire du DAC 87, décembre 2026",
+    "title": "Annuaire DAC 87, Centre de proximité en santé mentale (CMP) de Saint-Yrieix-la-Perche",
+    "edition": "décembre 2026",
+    "url": "https://annuaire.dac-87.fr/node/19757",
+    "archive": "https://web.archive.org/web/20261221115534id_/https://annuaire.dac-87.fr/node/19757",
+    "pinned": "archive",
+    "sha256": "e286298457bcf5fb143bd451d5456324688edfbf167db0d77d1e5b000e638972",
+    "file": "dac87-centre-proximite-saint-yrieix-2026.html",
+    "keep_finess": true
+  },
+  "dac87-cmp-haut-limousin": {
+    "doc": "dac87-cmp-haut-limousin: transcribed_cmps.py (Haute-Vienne, web page, keep_finess).",
+    "note": "Haute-Vienne, DAC 87. The CMP Haut Limousin (Magnac-Laval) lists among its communes Bellac and 22 other communes of 87G01, and 14 of 87G02, where the CH Esquirol page already places it: one CMP for both sectors.",
+    "name": "Fiche « CMP Haut Limousin » de l'annuaire du DAC 87, consultée en décembre 2026",
+    "title": "Annuaire DAC 87, CMP Haut Limousin (Magnac-Laval)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://annuaire.dac-87.fr/node/20040",
+    "archive_pending": true,
+    "sha256": "ad8a4a2311d37f0bec86838e65cdc51bc950795c06475da9bd77408693a2ceac",
+    "file": "dac87-cmp-haut-limousin-2026.html",
+    "keep_finess": true
+  },
+  "dac87-cmp-saint-junien": {
+    "name": "Fiche « CMP Saint-Junien, CH Esquirol » de l'annuaire du DAC 87, décembre 2026",
+    "title": "Annuaire DAC 87, CMP Saint-Junien, CH Esquirol",
+    "edition": "décembre 2026",
+    "url": "https://annuaire.pta87.fr/node/20039",
+    "archive": "https://web.archive.org/web/20261226143835id_/https://annuaire.pta87.fr/node/20039",
+    "pinned": "archive",
+    "sha256": "005428df5ef58e76f1cc8d764c3d11013bd5d0bb1b45c8847e50f2558e409807",
+    "file": "dac87-cmp-saint-junien-2026.html"
+  },
+  "dac87-cmp-saint-leonard": {
+    "name": "Fiche « CMP Monts et Barrages Saint-Léonard, CH Esquirol » de l'annuaire du DAC 87, décembre 2026",
+    "title": "Annuaire DAC 87, CMP Monts et Barrages Saint-Léonard, CH Esquirol",
+    "edition": "décembre 2026",
+    "url": "https://annuaire.pta87.fr/node/20041",
+    "archive": "https://web.archive.org/web/20261226143920id_/https://annuaire.pta87.fr/node/20041",
+    "pinned": "archive",
+    "sha256": "c03a5a497a3c0e838a6604a96846e8263b521a65b16783dba7b48114649ef474",
+    "file": "dac87-cmp-saint-leonard-2026.html"
+  },
+  "cglpl-esquirol-2022": {
+    "name": "Rapport de deuxième visite du CGLPL, centre hospitalier Esquirol de Limoges, visite d'octobre 2022",
+    "title": "CGLPL, CH Esquirol Limoges 2022",
+    "edition": "octobre 2022",
+    "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-deuxieme-visite-du-centre-hospitalier-esquirol-de-limoges-haute-vienne.pdf",
+    "archive": "https://web.archive.org/web/20261226131458id_/https://www.cglpl.fr/app/uploads/2024/10/rapport-de-deuxieme-visite-du-centre-hospitalier-esquirol-de-limoges-haute-vienne.pdf",
+    "pinned": "archive",
+    "sha256": "707601dcc398876c6a53240c3488965570b6a0718df9b2230bfe030cbb9f8497",
+    "file": "cglpl-esquirol-2022.pdf"
+  }
+}

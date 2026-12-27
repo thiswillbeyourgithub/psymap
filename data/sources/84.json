@@ -1,0 +1,38 @@
+{
+  "ch-montfavet-offre-adulte": {
+    "doc": "ch-montfavet-offre-adulte: transcribed_cmps.py (Vaucluse, a web page).",
+    "note": "Vaucluse, CH de Montfavet. The page lists the CMPs by town and pôle, with no sector: Carpentras is in 84G01, Orange in 84G02, Sorgues in 84G03, L'Isle-sur-la-Sorgue in 84G05, Cavaillon and Apt in 84G06 on the ANAP map, Bollène, Vaison-la-Romaine and Valréas in 84G07. The Avignon CMPs are left out (Avignon is split between 84G03, 84G04 and 84G05).",
+    "name": "Page « L'offre de soins adulte », site du CH de Montfavet, décembre 2026",
+    "title": "CH de Montfavet, offre de soins adulte",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-montfavet.fr/nos-activites/loffre-de-soins-adulte/",
+    "archive": "https://web.archive.org/web/20261219060804id_/https://www.ch-montfavet.fr/nos-activites/loffre-de-soins-adulte/",
+    "pinned": "archive",
+    "sha256": "90c6da8b10dec753d7ad95f5c12e1f09696fe84587c24735bad6136ab4fce39a",
+    "file": "ch-montfavet-offre-adulte-2026.html"
+  },
+  "ch-montfavet-offre-enfant": {
+    "doc": "ch-montfavet-offre-enfant: transcribed_cmps.py (Vaucluse, web page, keep_finess).",
+    "note": "CH de Montfavet child and adolescent offer page: CMP without sector code. Bollène, Carpentras, Orange, Sorgues, Valréas and Vaison-la-Romaine are in 84I01, Apt and Cavaillon in 84I02 on the ANAP map. The Avignon CMP (Joly Jean) is left out (Avignon is split between 84I01 and 84I02). FINESS units kept (keep_finess).",
+    "name": "Page « L'offre de soins enfant et adolescent », site du CH de Montfavet, juillet 2026",
+    "title": "CH de Montfavet, CMP Enfants-Adolescents Carpentras",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-montfavet.fr/nos-activites/loffre-de-soins-enfant-et-adolescent/",
+    "archive": "https://web.archive.org/web/20260715105249id_/https://www.ch-montfavet.fr/nos-activites/loffre-de-soins-enfant-et-adolescent/",
+    "pinned": "archive",
+    "sha256": "8617c39a7c05f52beaf2b802fd712bda7988be82ead7879453b3709fef57d380",
+    "file": "ch-montfavet-offre-enfant-2026.html",
+    "keep_finess": true
+  },
+  "vaucluse-livret-sism-2024": {
+    "doc": "vaucluse-livret-sism-2024, chs-savoie-presentation-2026, cglpl-cpa-ain-2019, cglpl-epsm-vendee-2022: commune_checks.py (Vaucluse without the canton de Pertuis, INSEE COG 2026, Savoie, Ain, Vendée children, data/commune-checks.csv, whole department, hospital level).",
+    "name": "Livret adultes « SISM 2024 » du Conseil départemental de Vaucluse, avril 2024",
+    "title": "Conseil départemental de Vaucluse, livret adultes SISM 2024",
+    "edition": "avril 2024",
+    "url": "https://www.vaucluse.fr/fileadmin/Documents_PDF/Nos_services/Solidarites/MDPH_2024/Livrets/2_-_SISM_24_Livret_Adultes_HD.pdf",
+    "archive": "https://web.archive.org/web/20261226131907id_/https://www.vaucluse.fr/fileadmin/Documents_PDF/Nos_services/Solidarites/MDPH_2024/Livrets/2_-_SISM_24_Livret_Adultes_HD.pdf",
+    "pinned": "archive",
+    "sha256": "bc9ff3e82b33f04071563235f79baa142adfbfd8eaa140f748728232cb885213",
+    "file": "vaucluse-livret-sism-2024.pdf"
+  }
+}

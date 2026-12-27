@@ -13,7 +13,7 @@ captures later, for every pending entry, least recently tried first:
    else ask SPN for one (GET https://web.archive.org/save/<url>, which
    redirects to /web/<14-digit timestamp>/<url> once captured);
 2. download the raw capture (/web/<timestamp>id_/<url>) over the local copy;
-3. rewrite the entry in pdf_sources.py: "archive_pending" becomes "archive"
+3. rewrite the entry in its data/sources/*.json file: "archive_pending" becomes "archive"
    and "pinned", "sha256" becomes the capture's (`pin`).
 
 The rows transcribed from the page are left alone: the build checks them
@@ -55,12 +55,13 @@ from pathlib import Path
 from loguru import logger
 
 from downloads import BROWSER_UA, NoRedirect, get
+from pdf_sources import update_source
 
 LOG_COLUMNS = ["key", "url", "added", "last check", "attempts", "last result"]
 LOG_HEADER = (
     "# Pages en attente d'archivage Save Page Now\n\n"
     "Tenu par `python parser/build_data.py archive` : une ligne par source `archive_pending` de "
-    "parser/pdf_sources.py, supprimée dès que sa capture est épinglée, et une ligne par page "
+    "data/sources/, supprimée dès que sa capture est épinglée, et une ligne par page "
     "suivie (`archive --watch`), gardée avec « captured <horodatage> » jusqu'à suppression à la main. "
     "Dates en UTC.\n\n"
 )
@@ -189,43 +190,32 @@ def capture_since(url: str, since: str) -> str | None:
     return ts if len(ts) == 14 and ts[:8] >= day else None
 
 
-def pin(source: str, key: str, ts: str, sha: str) -> str:
+def pin(entry: dict, ts: str, sha: str) -> dict:
     """
-    The text of pdf_sources.py with the pending entry `key` pinned to its
-    capture `ts`: "archive" and "pinned" replace "archive_pending", the
+    The pending entry `entry` pinned to its capture `ts`: "archive" and
+    "pinned" replace "archive_pending" (at its place in the entry), the
     capture's hash replaces the live copy's.
 
     Examples
     --------
-    >>> src = '''    "k": {
-    ...         "url": "https://x.fr/p",
-    ...         "archive_pending": True,
-    ...         "sha256": "''' + "0" * 64 + '''",
-    ...     },
-    ... '''
-    >>> print(pin(src, "k", "20261223004012", "a" * 64), end="")
-        "k": {
-            "url": "https://x.fr/p",
-            "archive": "https://web.archive.org/web/20261223004012id_/https://x.fr/p",
-            "pinned": "archive",
-            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-        },
+    >>> pin({"url": "https://x.fr/p", "archive_pending": True, "sha256": "0" * 64}, "20261223004012", "a" * 64)
+    ... # doctest: +NORMALIZE_WHITESPACE
+    {'url': 'https://x.fr/p', 'archive': 'https://web.archive.org/web/20261223004012id_/https://x.fr/p',
+     'pinned': 'archive', 'sha256': 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'}
     """
-    block = re.search(rf'    "{re.escape(key)}": {{\n(?:        .*\n)*?    }},\n', source)
-    if not block or '"archive_pending": True,' not in block.group(0):
-        raise ValueError(f"{key}: no pending entry in pdf_sources.py")
-    old = block.group(0)
-    url = re.search(r'"url": "([^"]+)"', old).group(1)
-    new = old.replace(
-        '"archive_pending": True,',
-        f'"archive": "https://web.archive.org/web/{ts}id_/{url}",\n        "pinned": "archive",',
-    )
-    new = re.sub(r'"sha256": "[0-9a-f]{64}"', f'"sha256": "{sha}"', new)
-    return source.replace(old, new)
+    if not entry.get("archive_pending"):
+        raise ValueError(f"{entry['url']}: not pending")
+    out: dict = {}
+    for field, value in entry.items():
+        if field == "archive_pending":
+            out |= {"archive": f"https://web.archive.org/web/{ts}id_/{entry['url']}", "pinned": "archive"}
+        else:
+            out[field] = sha if field == "sha256" else value
+    return out
 
 
 def archive_pending(
-    *, sources: dict[str, dict], sources_file: Path, log: Path, local_path, hours: float, pause: int
+    *, sources: dict[str, dict], sources_dir: Path, log: Path, local_path, hours: float, pause: int
 ) -> int:
     """
     Capture and pin the pending entries, and capture the watch rows, until
@@ -235,7 +225,8 @@ def archive_pending(
     Two failures in a row end a round (SPN limits are global, so the next
     pages would fail too; one failure may be the site), then `pause` seconds
     of sleep before the next round. `sources` is PDF_SOURCES as imported at
-    start, `sources_file` the pdf_sources.py that `pin` rewrites, and
+    start, `sources_dir` the data/sources directory whose files the pinned
+    entries are rewritten in (pdf_sources.update_source), and
     `local_path(key)` the local copy of an entry (pdf_sources.source_path).
     """
     end = time.time() + hours * 3600
@@ -262,8 +253,8 @@ def archive_pending(
                     logger.warning(f"{row['key']}: {result} ({e!r})")
                 else:
                     local_path(row["key"]).write_bytes(body)
-                    text = pin(sources_file.read_text(encoding="utf-8"), row["key"], ts, hashlib.sha256(body).hexdigest())
-                    sources_file.write_text(text, encoding="utf-8")
+                    sha = hashlib.sha256(body).hexdigest()
+                    update_source(row["key"], lambda entry: pin(entry, ts, sha), sources_dir)
                     result = "pinned"
                     done.add(row["key"])
             record_try(log, row["key"], result)

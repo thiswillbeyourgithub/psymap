@@ -1,0 +1,24 @@
+{
+  "ch-calais-cmp-adultes": {
+    "doc": "ch-calais-cmp-adultes: transcribed_cmps.py (Pas-de-Calais, web page).",
+    "note": "Pas-de-Calais: the single adult CMP of the CH de Calais, shared by its two adult sectors 62G01 and 62G02 (the page names no sector), web page.",
+    "name": "« CMP Adultes », site du CH de Calais, décembre 2026",
+    "title": "CH de Calais, CMP adultes",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-calais.fr/pole-sante-mentale-et-addictologie/cmp-adultes/",
+    "archive": "https://web.archive.org/web/20261219142453id_/https://www.ch-calais.fr/pole-sante-mentale-et-addictologie/cmp-adultes/",
+    "pinned": "archive",
+    "sha256": "02a97fa9e850313a1f857ccfadaf2f00a2063c9092ef3b4cf70f713405ef709e",
+    "file": "ch-calais-cmp-adultes-2026.html"
+  },
+  "ars-hdf-sectorisation-62": {
+    "doc": "ars-hdf-sectorisation-62, ars-hdf-sectorisation-59, epsm-lm-plaquette-59g21-2024: commune_checks.py (Calaisis, Boulonnais, Douaisis, 59G20 and 59G21 adults; data/commune-checks.csv, by sector, Calais shared by 62G01 and 62G02).",
+    "name": "« Secteurs et établissement de santé de rattachement du Pas-de-Calais », ARS Hauts-de-France, publié en novembre 2023 (annexe 6 du guide des soins psychiatriques sans consentement)",
+    "title": "ARS Hauts-de-France, secteurs de psychiatrie du Pas-de-Calais",
+    "edition": "novembre 2023",
+    "url": "https://www.hauts-de-france.ars.sante.fr/system/files/2023-11/Secteurs%20et%20%C3%A9tablissement%20de%20sant%C3%A9%20de%20rattachement%20du%20Pas-de-Calais.pdf",
+    "archive_pending": true,
+    "sha256": "90f4a7224660da6250509eda7e7a83b2d736f1440944f43a28c4cdd85fd14952",
+    "file": "ars-hdf-sectorisation-62-2023.pdf"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "ch-cannes-cmp": {
+    "doc": "ch-cannes-cmp: transcribed_cmps.py (Alpes-Maritimes, a web page).",
+    "note": "Alpes-Maritimes, CH de Cannes. Its CMP page gives the CMP of its \"secteur 2\" (06G02); its \"secteur 3\" CMP, the Saint Germain, is the one the ANAP map lists in 06G03.",
+    "name": "Page « CMP », site du CH de Cannes Simone Veil, décembre 2026",
+    "title": "CH de Cannes, CMP",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-cannes.fr/offre-de-soin/cmp/",
+    "archive": "https://web.archive.org/web/20261219065133id_/https://www.ch-cannes.fr/offre-de-soin/cmp/",
+    "pinned": "archive",
+    "sha256": "d14b7a9c51e2c5d2109b7515311e822a32b4799fa1865feff73e53ae7907ade2",
+    "file": "ch-cannes-cmp-2026.html"
+  },
+  "chu-nice-psychiatrie-consultation": {
+    "doc": "chu-nice-psychiatrie-consultation: transcribed_cmps.py (Alpes-Maritimes, web page).",
+    "note": "Alpes-Maritimes: the adult CMP of the CHU de Nice (06G07, its only adult sector; the page does not name it), web page.",
+    "name": "« Psychiatrie : consultations », site du CHU de Nice, décembre 2026",
+    "title": "CHU de Nice, consultations de psychiatrie",
+    "edition": "décembre 2026",
+    "url": "https://www.chu-nice.fr/offre-de-soins/sante-mentale-addictologie-sante-publique-medecine-legale/psychiatrie/psychiatrie-consultation/",
+    "archive": "https://web.archive.org/web/20261219141804id_/https://www.chu-nice.fr/offre-de-soins/sante-mentale-addictologie-sante-publique-medecine-legale/psychiatrie/psychiatrie-consultation/",
+    "pinned": "archive",
+    "sha256": "e291f2e1f5ce9a4a8077fe59df5c5dd71cad1db960cb5dc9a79d55151adc805f",
+    "file": "chu-nice-psychiatrie-consultation-2026.html"
+  },
+  "sante-fr-cmp-costanzo-06i05": {
+    "name": "Fiche « CMP Costanzo de Nice » (06I05), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP Costanzo de Nice (06I05)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/nice/cmp-costanzo-06i05",
+    "archive": "https://web.archive.org/web/20261220105331id_/https://www.sante.fr/centre-medico-psychologique-cmp/nice/cmp-costanzo-06i05",
+    "pinned": "archive",
+    "sha256": "26507a5f5a191c2b47a0e0225a97e8099f79a89c0c2ad8141c36f2f7fe5d7e29",
+    "file": "sante-fr-cmp-costanzo-06i05-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-consultation-hopital-du-petit-paris-06g01": {
+    "note": "Alpes-Maritimes: Santé.fr page of the 06G01 CMP (2022, phone still on the CH Grasse site in 2026), CH Cannes child psychiatry page (06I01), CH Antibes one-CMP pages (keep_finess; the Antibes adult CMP serves both 06G04 and 06G05, which share the town), and the Lenval consultation pages of child sectors 06I03 and 06I04. Web pages.",
+    "name": "Santé.fr",
+    "title": "CMP consultation hôpital du Petit Paris (06G01)",
+    "edition": "août 2022",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/grasse/hopital-du-petit-paris/cmp-consultation-hopital-du-petit-paris-06g01",
+    "archive": "https://web.archive.org/web/20220819202235id_/https://www.sante.fr/centre-hospitalier-ch/grasse/hopital-du-petit-paris/cmp-consultation-hopital-du-petit-paris-06g01",
+    "pinned": "archive",
+    "sha256": "a0151961ce2e3aae9f8f82182626d95fce067b93dd8d2736e3051ff2aa40cae8",
+    "file": "sante-fr-cmp-consultation-hopital-du-petit-paris-06g01.html"
+  },
+  "ch-cannes-pedopsychiatrie": {
+    "doc": "ch-cannes-pedopsychiatrie: transcribed_cmps.py (Alpes-Maritimes, web page).",
+    "name": "CH de Cannes Simone Veil",
+    "title": "Pédopsychiatrie",
+    "edition": "mai 2026",
+    "url": "https://www.ch-cannes.fr/offre-de-soin/pedopsychiatrie/",
+    "archive": "https://web.archive.org/web/20260518125912id_/https://www.ch-cannes.fr/offre-de-soin/pedopsychiatrie/",
+    "pinned": "archive",
+    "sha256": "35191353c03c20923e9ccd9cbf694a003598bb8ec081f4e68c6d077bafe5e3d8",
+    "file": "ch-cannes-pedopsychiatrie.html"
+  },
+  "ch-antibes-cmp-antibes-adulte": {
+    "doc": "ch-antibes-cmp-antibes-adulte: transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).",
+    "name": "CH d'Antibes Juan-les-Pins",
+    "title": "CMP Antibes - Adulte",
+    "edition": "mai 2026",
+    "url": "https://www.ch-antibes.fr/fr/cmp-antibes-adulte/5/7/51",
+    "archive": "https://web.archive.org/web/20260510225905id_/https://www.ch-antibes.fr/fr/cmp-antibes-adulte/5/7/51",
+    "pinned": "archive",
+    "sha256": "8f1774032aee8b8f2fb8913827ab640f3210e3c0a86bdd0dcfc298b170e25097",
+    "file": "ch-antibes-cmp-antibes-adulte.html",
+    "keep_finess": true
+  },
+  "ch-antibes-cmp-vence-adulte": {
+    "doc": "ch-antibes-cmp-vence-adulte: transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).",
+    "name": "CH d'Antibes Juan-les-Pins",
+    "title": "CMP Vence - Adulte",
+    "edition": "mai 2026",
+    "url": "https://www.ch-antibes.fr/fr/cmp-vence-adulte/5/7/48",
+    "archive": "https://web.archive.org/web/20260510235419id_/https://www.ch-antibes.fr/fr/cmp-vence-adulte/5/7/48",
+    "pinned": "archive",
+    "sha256": "27ce19396d93909a27d373fd330120e305f6ae58605c196d83f9369e9fb7625c",
+    "file": "ch-antibes-cmp-vence-adulte.html",
+    "keep_finess": true
+  },
+  "ch-antibes-cmp-valbonne-enfant": {
+    "doc": "ch-antibes-cmp-valbonne-enfant: transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).",
+    "name": "CH d'Antibes Juan-les-Pins",
+    "title": "CMP Valbonne - Enfant",
+    "edition": "mai 2026",
+    "url": "https://www.ch-antibes.fr/fr/cmp-valbonne-enfant/5/7/65",
+    "archive": "https://web.archive.org/web/20260519001131id_/https://www.ch-antibes.fr/fr/cmp-valbonne-enfant/5/7/65",
+    "pinned": "archive",
+    "sha256": "9a18aa9e4eab6080c3bde4c6faa590ed11b97d72097c97d4253a6c24062fcc08",
+    "file": "ch-antibes-cmp-valbonne-enfant.html",
+    "keep_finess": true
+  },
+  "ch-antibes-cmp-vallauris-enfant": {
+    "doc": "ch-antibes-cmp-vallauris-enfant: transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).",
+    "name": "CH d'Antibes Juan-les-Pins",
+    "title": "CMP Vallauris - Enfant",
+    "edition": "mai 2026",
+    "url": "https://www.ch-antibes.fr/fr/cmp-vallauris-enfant/5/7/41",
+    "archive": "https://web.archive.org/web/20260511004104id_/https://www.ch-antibes.fr/fr/cmp-vallauris-enfant/5/7/41",
+    "pinned": "archive",
+    "sha256": "16002528f1bab43bd7880521a1a7381110443e9f7caac370fffdb40073bcbf01",
+    "file": "ch-antibes-cmp-vallauris-enfant.html",
+    "keep_finess": true
+  },
+  "lenval-consultations-nice-ouest": {
+    "doc": "lenval-consultations-nice-ouest: transcribed_cmps.py (Alpes-Maritimes, web page).",
+    "name": "Fondation Lenval",
+    "title": "Pédopsychiatrie, consultations Nice Ouest",
+    "edition": "juillet 2026",
+    "url": "https://lenval.org/pedopsychiatrie/consultations_nice_ouest/",
+    "archive": "https://web.archive.org/web/20260722101109id_/https://lenval.org/pedopsychiatrie/consultations_nice_ouest/",
+    "pinned": "archive",
+    "sha256": "04122291b6c8d7fb39b4fc985bfd683f184b3d48459c401463606aeb5cce6e00",
+    "file": "lenval-consultations-nice-ouest.html"
+  },
+  "lenval-consultations-nice-centre-nord": {
+    "doc": "lenval-consultations-nice-centre-nord: transcribed_cmps.py (Alpes-Maritimes, web page).",
+    "name": "Fondation Lenval",
+    "title": "Pédopsychiatrie, consultations Nice Centre/Nord et Vallées",
+    "edition": "juillet 2026",
+    "url": "https://lenval.org/pedopsychiatrie/consultations_nice_centre_nord_vesubie_var/",
+    "archive": "https://web.archive.org/web/20260722113316id_/https://lenval.org/pedopsychiatrie/consultations_nice_centre_nord_vesubie_var/",
+    "pinned": "archive",
+    "sha256": "e839415fe575aacc546699a8da05abfbe606c5e5a6db7f11b7f5742b4eda2285",
+    "file": "lenval-consultations-nice-centre-nord.html"
+  },
+  "chsm-nice-ou-consulter": {
+    "doc": "chsm-nice-ou-consulter: transcribed_cmps.py (Alpes-Maritimes, web page, keep_finess).",
+    "note": "CHS Sainte-Marie Nice (AHSM) \"Où consulter ?\" page: lists the AHSM CMPs without sector codes. Cagnes-sur-Mer and Menton are single-sector communes, so their CMPs give 06G06 and 06G13 from the ANAP commune. 06G08-06G12 get theirs from the poles of the projet d'établissement 2024-2028 (pp. 30-31, sector -> pole -> CMPs, see the row notes): https://www.chsmnice.ahsm.fr/app/uploads/sites/8/2024/05/Projet_etablissement_2024-2028_Sainte-Marie_Nice.pdf (Wayback 20240619225712). FINESS units kept (keep_finess).",
+    "name": "Page « Où consulter ? », site du CH Sainte-Marie Nice (AHSM), janvier 2026",
+    "title": "CH Sainte-Marie Nice, CMP Cagnes-sur-Mer",
+    "edition": "janvier 2026",
+    "url": "https://www.chsmnice.ahsm.fr/ou-consulter/",
+    "archive": "https://web.archive.org/web/20260115055607id_/https://www.chsmnice.ahsm.fr/ou-consulter/",
+    "pinned": "archive",
+    "sha256": "630650ce0a14f5470bf13ffacbda7c2a3e67f506997edb6511bb289f8bd220fd",
+    "file": "chsm-nice-ou-consulter-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-la-trinite-06g12": {
+    "note": "Santé.fr (ROR) pages of CMPs listed by FINESS alone: La Trinité (06G12, no sector code, sector of the commune on the ANAP map), Saint-Chamond adults (42G11, page coded 42g08 by the CHU, FINESS and ANAP say 42G11) and the Bassin de Thau child CMPs of Frontignan, Mèze and Sète (34I03, pages coded 34i04 by the hospital, FINESS and ANAP say 34I03). Wayback captures pending.",
+    "name": "Fiche « CMP de La Trinité », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP de La Trinité (06G12)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/la-trinite/cmp-la-trinite",
+    "archive": "https://web.archive.org/web/20261224051953id_/https://www.sante.fr/centre-medico-psychologique-cmp/la-trinite/cmp-la-trinite",
+    "pinned": "archive",
+    "sha256": "c571bad20d8ec185d5be15e031dc718f21829d7b97771daf731a9d2ea18e2730",
+    "file": "sante-fr-cmp-la-trinite-06g12-2026.html",
+    "keep_finess": true
+  },
+  "ch-antibes-psychiatrie-adulte": {
+    "name": "CH d'Antibes",
+    "title": "CH d'Antibes, psychiatrie adulte (secteurs 4 et 5)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-antibes.fr/fr/Psychiatrie-adulte/5/7/37",
+    "archive_pending": true,
+    "sha256": "6825cdbaf385c46c729634b5106933e078177cb5c6abeffb1a7fb2a307a23fce",
+    "file": "ch-antibes-psychiatrie-adulte-2026.html"
+  },
+  "ch-antibes-cmp-antibes-enfant": {
+    "name": "CH d'Antibes",
+    "title": "CH d'Antibes, CMP Antibes enfant",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-antibes.fr/fr/cmp-antibes-enfant/5/7/40",
+    "archive": "https://web.archive.org/web/20260510235127id_/https://www.ch-antibes.fr/fr/cmp-antibes-enfant/5/7/40",
+    "pinned": "archive",
+    "sha256": "a70d04233f8a4cdea5b60629007655e880b59162d01bf7fa13ab9ce7ad4fa2e9",
+    "file": "ch-antibes-cmp-antibes-enfant-2026.html"
+  },
+  "ch-antibes-cmp-vence-enfant": {
+    "name": "CH d'Antibes",
+    "title": "CH d'Antibes, CMP Vence enfant",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-antibes.fr/fr/cmp-vence-enfant/5/7/42",
+    "archive_pending": true,
+    "sha256": "d56fc7aa1ced5f84e4bcb5696d1a8fbcef736c89dfcb6d978c197b5fe10d7118",
+    "file": "ch-antibes-cmp-vence-enfant-2026.html"
+  },
+  "cglpl-ch-cannes-2023": {
+    "doc": "cglpl-ch-cannes-2023, epsm-al-psychiatrie-roubaix-2018, istres-annuaire-handicap-2023: commune_checks.py (CGLPL visit of CH Simone Veil de Cannes, May 2023, report published April 2024, p13: the communes of 06G02 and 06G03, Cannes split between both; EPSM Lille-Métropole Roubaix leaflet « Version Avril 2018 », p2: sectors read visually from the map colours; Ville d'Istres disability directory, November 2023, p14: the Istres CMP of « secteur 25 » of CH Martigues; data/commune-checks.csv). The Nantes Métropole guide rows (p10 and p12) reuse guide-sante-mentale-nantes-metropole-2026.",
+    "name": "CGLPL",
+    "title": "CGLPL, rapport de visite du centre hospitalier Simone Veil de Cannes (mai 2023)",
+    "edition": "avril 2024",
+    "url": "https://www.cglpl.fr/app/uploads/2024/04/Rapport-de-visite-du-centre-hospitalier-Simone-Veil-de-Cannes-Alpes-Maritimes.pdf",
+    "archive": "https://web.archive.org/web/20261226134258id_/https://www.cglpl.fr/app/uploads/2024/04/Rapport-de-visite-du-centre-hospitalier-Simone-Veil-de-Cannes-Alpes-Maritimes.pdf",
+    "pinned": "archive",
+    "sha256": "f7da72ae8cd668e134651cd7926c2bd8200ebe52f248685e446d932c3d01689b",
+    "file": "cglpl-ch-cannes-2023-2024.pdf"
+  },
+  "chsm-nice-pe-2024": {
+    "doc": "chsm-nice-pe-2024, chsm-nice-pe-2018: commune_checks.py (projets d'établissement of the Hôpital Sainte-Marie de Nice: the 2024-2028 one, p16, gives the communes of « secteurs 11 et 12 », « secteur 13 » and « la partie du secteur 6 et le secteur 8 »; the 2018-2022 one, p46, gives its infra-territoires without sector numbers, a hospital-level row over its seven adult sectors).",
+    "name": "Hôpital Sainte-Marie de Nice",
+    "title": "Projet d'établissement 2024-2028 de l'Hôpital Sainte-Marie de Nice",
+    "edition": "mai 2024",
+    "url": "https://www.chsmnice.ahsm.fr/app/uploads/sites/8/2024/05/Projet_etablissement_2024-2028_Sainte-Marie_Nice.pdf",
+    "archive": "https://web.archive.org/web/20240619225712id_/https://www.chsmnice.ahsm.fr/app/uploads/sites/8/2024/05/Projet_etablissement_2024-2028_Sainte-Marie_Nice.pdf",
+    "pinned": "archive",
+    "sha256": "3ab722b6e37481e6949e3342efb12e8c4a921a2f28b5553fe13092e1dd7ce55d",
+    "file": "chsm-nice-pe-2024.pdf"
+  },
+  "chsm-nice-pe-2018": {
+    "name": "Hôpital Sainte-Marie de Nice",
+    "title": "Projet d'établissement 2018-2022 de l'Hôpital Sainte-Marie de Nice",
+    "edition": "février 2018",
+    "url": "https://www.chsmnice.ahsm.fr/app/uploads/sites/8/2021/09/1-Projet-etablissement-2018-2022_compressed.pdf",
+    "archive_pending": true,
+    "sha256": "7903bae0596150da841af4d4c2405dbcefb1e40c97c8615cb9b9612af2090bd4",
+    "file": "chsm-nice-pe-2018.pdf"
+  },
+  "lenval-cmp-est-menton-i05": {
+    "name": "« Consultations Nice Est > Menton | Pédopsychiatrie Lenval », Fondation Lenval, page non datée consultée en décembre 2026",
+    "title": "Fondation Lenval, CMP Costanzo, Ariane, Carret (Nice), Menton, La Trinité",
+    "edition": "consultée en décembre 2026",
+    "url": "https://lenval.org/pedopsychiatrie/consultations_nice_est_menton/",
+    "archive": "https://web.archive.org/web/20261225000142id_/https://lenval.org/pedopsychiatrie/consultations_nice_est_menton/",
+    "pinned": "archive",
+    "sha256": "a13d4a53182ead1c6ac12e8f892b5e72f8da03dcf3c9b2b7d9f839a4c538ba36",
+    "file": "lenval-cmp-est-menton-i05.html"
+  },
+  "ch-cannes-psychiatrie": {
+    "name": "Page « Psychiatrie », site du CH de Cannes Simone Veil, juillet 2026",
+    "title": "CH de Cannes, secteurs de psychiatrie adulte",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-cannes.fr/offre-de-soin/psychiatrie/",
+    "archive": "https://web.archive.org/web/20261225081850id_/https://www.ch-cannes.fr/offre-de-soin/psychiatrie/",
+    "pinned": "archive",
+    "sha256": "664e213f8edca0d086d025c78ae76c68aea79f2671b5a3fb28a61e3fb94dcb3c",
+    "file": "ch-cannes-psychiatrie-2026.html"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "ch-niort-cmp-saint-maixent": {
+    "doc": "ch-niort-cmp-saint-maixent: transcribed_cmps.py (Deux-Sèvres, web page).",
+    "note": "Deux-Sèvres, CH de Niort: page of its CMP of Saint-Maixent-l'École, sector 79G03.",
+    "name": "Page « Centre médico-psychologique de Saint-Maixent », CH de Niort, février 2026",
+    "title": "CH de Niort, CMP de Saint-Maixent",
+    "edition": "février 2026",
+    "url": "https://www.ch-niort.fr/patients-residents-et-accompagnants/nos-services/centre-medico-psychologique-de-saint-maixent",
+    "archive": "https://web.archive.org/web/20260215015854id_/https://www.ch-niort.fr/patients-residents-et-accompagnants/nos-services/centre-medico-psychologique-de-saint-maixent",
+    "pinned": "archive",
+    "sha256": "c2ecacfba2b50f4cbabb3e9c5c44410266ebc227c25a304014d4a2433dff8570",
+    "file": "ch-niort-cmp-saint-maixent-2026.html"
+  },
+  "ptsm79-parcours-soin": {
+    "doc": "ptsm79-parcours-soin, chnds-pedopsychiatrie: transcribed_cmps.py (Deux-Sèvres, web pages).",
+    "note": "Deux-Sèvres. Page « parcours de soin » du PTSM 79 (santementale79.fr), qui numérote les secteurs adultes 1 à 5 : 4 Thouarsais, 5 Bressuirais ; ailleurs code du secteur de la commune. Elle met Parthenay (CMP adulte et enfants du CH de Niort) en secteur 3, l'ANAP en 79G04 et 79I02 : non repris. Page pédopsychiatrie du CH Nord Deux-Sèvres pour l'UMPEA de Thouars. Web pages.",
+    "name": "PTSM des Deux-Sèvres (santementale79.fr)",
+    "title": "Parcours de soin",
+    "edition": "juillet 2026",
+    "url": "https://santementale79.fr/parcours-soin/",
+    "archive": "https://web.archive.org/web/20260716071603id_/https://santementale79.fr/parcours-soin/",
+    "pinned": "archive",
+    "sha256": "b7c6a50419de4c64c56fb82c57ee07014b37d3c40bf9a4d01a860cf434c6b87f",
+    "file": "ptsm79-parcours-soin-2026.html"
+  },
+  "chnds-pedopsychiatrie": {
+    "name": "CH Nord Deux-Sèvres",
+    "title": "Pédopsychiatrie",
+    "edition": "février 2026",
+    "url": "https://www.chnds.fr/Pedo-psychiatrie/5/13/5",
+    "archive": "https://web.archive.org/web/20260210063441id_/https://www.chnds.fr/Pedo-psychiatrie/5/13/5",
+    "pinned": "archive",
+    "sha256": "33c5da165ad58f21d0bb88fd2867ec11096618fd4730ae4131ffac258fc53862",
+    "file": "chnds-pedopsychiatrie-2026.html"
+  },
+  "ch-niort-cmp-niortais": {
+    "doc": "ch-niort-cmp-niortais: transcribed_cmps.py (Deux-Sèvres, intersector CMP of Niort, web page).",
+    "note": "Deux-Sèvres, CH de Niort. « Dispositif intersectoriel » for the adults of the Niort area, a town the PTSM 79 page splits between sectors 1 to 3 (79G01-G03); the PTSM and Santé.fr give rue Mazagran, same phone.",
+    "name": "Page « Centre médico-psychologique niortais », CH de Niort, consultée en décembre 2026",
+    "title": "CH de Niort, CMP niortais",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-niort.fr/patients-residents-et-accompagnants/nos-services/centre-medico-psychologique-niortais",
+    "archive_pending": true,
+    "sha256": "633390b04b514a38244c3e578a0591d646b80ba4435c22b696c3a958f2259c63",
+    "file": "ch-niort-cmp-niortais-2026.html"
+  },
+  "dac79-cmp-thouars": {
+    "name": "Fiche « CMP de Thouars, CH Nord Deux-Sèvres » de l'annuaire du DAC 79, décembre 2026",
+    "title": "Annuaire DAC 79, CMP de Thouars, CH Nord Deux-Sèvres",
+    "edition": "décembre 2026",
+    "url": "https://annuaire.dac-79.fr/node/19526",
+    "archive": "https://web.archive.org/web/20261226033728id_/https://annuaire.dac-79.fr/node/19526",
+    "pinned": "archive",
+    "sha256": "8753f2a957bde5ce316a302580fad2aa1a5d288063be241d3a49ff31a94ee5ef",
+    "file": "dac79-cmp-thouars-2026.html"
+  },
+  "dac79-cmp-bressuire": {
+    "name": "Fiche « CMP de Bressuire, CH Nord Deux-Sèvres » de l'annuaire du DAC 79, décembre 2026",
+    "title": "Annuaire DAC 79, CMP de Bressuire, CH Nord Deux-Sèvres",
+    "edition": "décembre 2026",
+    "url": "https://annuaire.dac-79.fr/node/19527",
+    "archive": "https://web.archive.org/web/20261226033911id_/https://annuaire.dac-79.fr/node/19527",
+    "pinned": "archive",
+    "sha256": "8743d610e2c0d50214756514ac46995dea5ae342ccbd35c26d3da91fec383c68",
+    "file": "dac79-cmp-bressuire-2026.html"
+  },
+  "dac79-cmp-niortais": {
+    "name": "Fiche « CMP Niortais, CH Niort » de l'annuaire du DAC 79, décembre 2026",
+    "title": "Annuaire DAC 79, CMP Niortais, CH Niort",
+    "edition": "décembre 2026",
+    "url": "https://annuaire.dac-79.fr/node/19513",
+    "archive": "https://web.archive.org/web/20261226033956id_/https://annuaire.dac-79.fr/node/19513",
+    "pinned": "archive",
+    "sha256": "e414e095fc7464dd598e961d67c1cfe1bc2307fd75140eba7aecd4fd2831561a",
+    "file": "dac79-cmp-niortais-2026.html"
+  },
+  "dac79-cmp-saint-maixent": {
+    "name": "Fiche « CMP-CATTP Saint-Maixent, CH Niort » de l'annuaire du DAC 79, décembre 2026",
+    "title": "Annuaire DAC 79, CMP-CATTP Saint-Maixent, CH Niort",
+    "edition": "décembre 2026",
+    "url": "https://annuaire.dac-79.fr/node/19515",
+    "archive": "https://web.archive.org/web/20261226034146id_/https://annuaire.dac-79.fr/node/19515",
+    "pinned": "archive",
+    "sha256": "14482698e5cea13a7decc989d1e0e249a744e6c205e3efda7dca60472a9838d2",
+    "file": "dac79-cmp-saint-maixent-2026.html"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "ch-candelie-livret-psy": {
+    "doc": "ch-candelie-livret-psy: transcribed_cmps.py (Lot-et-Garonne, a PDF).",
+    "note": "Lot-et-Garonne, CHD La Candélie. Its 2024 patient booklet lists the adult CMPs. Nérac is only in 47G02 and Fumel only in 47G05 on the ANAP map. Its pôle Garonne et Confluent page gives the FINESS CMPs of 47G01 (Tonneins) and 47G03 (Marmande, Casteljaloux, Miramont) at the same addresses, without code: they take FINESS's sector (keep_finess).",
+    "name": "Livret d'accueil en psychiatrie du CHD La Candélie, mars 2024",
+    "title": "CHD La Candélie, livret psychiatrie",
+    "edition": "2024",
+    "url": "https://ch-candelie.fr/images/docs/Livret_Psy_CHD_Candelie_1_compressed.pdf",
+    "archive": "https://web.archive.org/web/20240519125440id_/https://ch-candelie.fr/images/docs/Livret_Psy_CHD_Candelie_1_compressed.pdf",
+    "sha256": "b336305fdd6e3bc9f2913bf3a8bc38c318e3bb6b26a019e3e33aba6c35b271ef",
+    "file": "ch-candelie-livret-psy-2024.pdf",
+    "keep_finess": true
+  },
+  "dac47-cmp-hdj-jardins-de-capel": {
+    "doc": "dac47-cmp-hdj-jardins-de-capel: transcribed_cmps.py (Lot-et-Garonne, web page, keep_finess).",
+    "note": "Annuaire of the DAC 47 (Dispositif d'appui à la coordination du Lot-et-Garonne), CHD La Candélie card of the Les Jardins de Capel CMP and day hospital in Bias, archived by Save Page Now. No sector code: ANAP sector of its commune (47G04). FINESS units kept (keep_finess).",
+    "name": "Fiche « CMP hôpital de jour Les Jardins de Capel » de l'annuaire du DAC 47, décembre 2026",
+    "title": "Annuaire DAC 47, CMP hôpital de jour Les Jardins de Capel",
+    "edition": "décembre 2026",
+    "url": "https://annuaire.dac-47.fr/node/19919",
+    "archive": "https://web.archive.org/web/20261221120204id_/https://annuaire.dac-47.fr/node/19919",
+    "pinned": "archive",
+    "sha256": "ba2096c298681e9e6fb1330995d123bd970fb6c3d1d303724c0d9d7b8b09530f",
+    "file": "dac47-cmp-hdj-jardins-de-capel-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-nerac-47i01": {
+    "note": "Santé.fr (ROR) fiche of the CHD La Candélie child CMP in Nérac, a 47I01 commune by the ANAP sector map (the fiche names no sector). The other FINESS units of the sector stay listed after it (keep_finess).",
+    "name": "Fiche « CMP enfants Nérac » (47I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants Nérac (47I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/nerac/hdj-hopital-de-jour-cattp-cmp-de-lalbret-chd-la-candelie/cmp-enfants-centre-medico-psychologique-nerac",
+    "archive": "https://web.archive.org/web/20261223021548id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/nerac/hdj-hopital-de-jour-cattp-cmp-de-lalbret-chd-la-candelie/cmp-enfants-centre-medico-psychologique-nerac",
+    "pinned": "archive",
+    "sha256": "e9c69bd63e800fbdf0bc132164e636156d86d341e26d15d803d0df7cc4626a9f",
+    "file": "sante-fr-cmp-enfants-nerac-47i01-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-marmande-47i02": {
+    "note": "Santé.fr (ROR) pages of the CHD La Candélie child CMPs (patients aged 0 or 2 to 12) in Marmande, Villeneuve-sur-Lot, Fumel and Miramont-de-Guyenne. The pages give no sector code: they are attached to 47I02, the child sector of these four communes. The FINESS units stay listed after them (keep_finess), for the Réséda teen CMPs. First phone of each page.",
+    "name": "Fiche « CMP enfants Marmande Les Oyats » (47I02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants Marmande Les Oyats (47I02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/marmande/hdj-hopital-de-jour-cmpe-cattp-les-oyats-chd-la-candelie/cmp-centre-medico-psychologique-marmande",
+    "archive": "https://web.archive.org/web/20261223022227id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/marmande/hdj-hopital-de-jour-cmpe-cattp-les-oyats-chd-la-candelie/cmp-centre-medico-psychologique-marmande",
+    "pinned": "archive",
+    "sha256": "644c8e8b43e976f27a730f5fa100fbd0733eb23f00774a34997e43fd40e91992",
+    "file": "sante-fr-cmp-enfants-marmande-47i02-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-villeneuve-sur-lot-47i02": {
+    "name": "Fiche « CMP enfants Villeneuve-sur-Lot L'Araucaria » (47I02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants Villeneuve-sur-Lot L'Araucaria (47I02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/villeneuve-sur-lot/hdj-hopital-de-jour-cmp-cattp-lauraucaria-chd-la-candelie/cmp-centre-medico-psychologiquevilleneuvelot",
+    "archive": "https://web.archive.org/web/20261223022311id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/villeneuve-sur-lot/hdj-hopital-de-jour-cmp-cattp-lauraucaria-chd-la-candelie/cmp-centre-medico-psychologiquevilleneuvelot",
+    "pinned": "archive",
+    "sha256": "79ca93930c143ef342fb95cb35f5399b5a71923ef5b450bead3359d57ffb265c",
+    "file": "sante-fr-cmp-enfants-villeneuve-sur-lot-47i02-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-fumel-47i02": {
+    "name": "Fiche « CMP enfants Fumel Las Limousines » (47I02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants Fumel Las Limousines (47I02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/fumel/hdj-hopital-de-jour-cmp-cattp-fumel-chd-la-candelie/cmp-centre-medico-psychologique-las-limousines-fumel",
+    "archive": "https://web.archive.org/web/20261223022353id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/fumel/hdj-hopital-de-jour-cmp-cattp-fumel-chd-la-candelie/cmp-centre-medico-psychologique-las-limousines-fumel",
+    "pinned": "archive",
+    "sha256": "8d56c579acb3e9cbc3e06086b5095f4dd8ba77ae37857095b494ceb5e99ffe27",
+    "file": "sante-fr-cmp-enfants-fumel-47i02-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-miramont-47i02": {
+    "name": "Fiche « CMPI Miramont-de-Guyenne » (47I02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMPI Miramont-de-Guyenne (47I02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/miramont-de-guyenne/cmpe-soussial-chd-la-candelie/cmpi-centre-medico-psychologique-infantile-de-miramont",
+    "archive": "https://web.archive.org/web/20261223000124id_/https://www.sante.fr/centre-medico-psychologique-cmp/miramont-de-guyenne/cmpe-soussial-chd-la-candelie/cmpi-centre-medico-psychologique-infantile-de-miramont",
+    "pinned": "archive",
+    "sha256": "ea90d96df083129277c6cdaea099952a3f0dc49840873145e82e93998abe9f27",
+    "file": "sante-fr-cmp-enfants-miramont-47i02-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-agen-47i01": {
+    "note": "Santé.fr (ROR) page of the CHD La Candélie child CMP La Goulfie in Agen (patients aged 0 to 12). The page gives no sector code: it is attached to 47I01, the child sector of Agen. The FINESS units stay listed after it (keep_finess).",
+    "name": "Fiche « CMP enfants Agen La Goulfie » (47I01), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants Agen La Goulfie (47I01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/agen/hdj-hopital-de-jour-les-3-rosiers-cmpe-cattp-chd-la-candelie/cmp-centre-medico-psychologique-la-goulfie-agen",
+    "archive": "https://web.archive.org/web/20261223002048id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/agen/hdj-hopital-de-jour-les-3-rosiers-cmpe-cattp-chd-la-candelie/cmp-centre-medico-psychologique-la-goulfie-agen",
+    "pinned": "archive",
+    "sha256": "805cf95b65a0a36fceb66547b20aefa4c4c55ca71ccb02eafbdc6c51051d3b4a",
+    "file": "sante-fr-cmp-enfants-agen-47i01-2026.html",
+    "keep_finess": true
+  },
+  "chd-candelie-projet-2022": {
+    "name": "Projet d'établissement 2022-2027 du CHD La Candélie",
+    "title": "CHD La Candélie, projet d'établissement 2022-2027",
+    "edition": "2022",
+    "url": "https://ch-candelie.fr/images/docs/PROJET%20ETABLISSEMENT%202022%202027%20_%20CHD%20CANDELIE%20_%20BIS.pdf",
+    "archive_pending": true,
+    "sha256": "c6fb7bcafc4d1abe5e64406136bf5658c48d6805e7987872167d5f5dd85423b5",
+    "file": "chd-candelie-projet-2022.pdf"
+  }
+}

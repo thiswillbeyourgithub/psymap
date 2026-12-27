@@ -16,7 +16,7 @@ One row per website, with the columns code, structure, url and note:
 - note: where the URL was found or why there is none, for the maintainers
   only.
 
-The sources themselves stay in pdf_sources.py: a website is the page a
+The sources themselves stay in data/sources/ (pdf_sources.py): a website is the page a
 patient may open (its live URL), not a pinned copy, and it may be the page
 the CMPs were transcribed from.
 

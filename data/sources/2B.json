@@ -1,0 +1,35 @@
+{
+  "ch-bastia-cmp-fango": {
+    "name": "CH de Bastia",
+    "title": "Centre médico-psychologique du Fango",
+    "edition": "octobre 2021",
+    "url": "https://www.ch-bastia.fr/2021/10/25/centre-medico-psychologique-du-fango/",
+    "archive": "https://web.archive.org/web/20261227000646id_/https://www.ch-bastia.fr/2021/10/25/centre-medico-psychologique-du-fango/",
+    "pinned": "archive",
+    "sha256": "4bdb2e264af8809e7087f91a5ebad8e9044862290fb8909e164c7245c82b62b3",
+    "file": "ch-bastia-cmp-fango-2021.html",
+    "keep_finess": true
+  },
+  "ch-bastia-cmp-adultes": {
+    "doc": "ch-bastia-cmp-adultes: transcribed_cmps.py (Haute-Corse, web page).",
+    "note": "Haute-Corse, adult CMP of Montesoro (Bastia); its head is the 2nd secteur's chief in the CH organigramme, so 2BG02.",
+    "name": "Page « Centres Médico-Psychologiques (CMP) Adultes », CH de Bastia, consultée en décembre 2026",
+    "title": "CH de Bastia, centres médico-psychologiques adultes",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-bastia.fr/pole/geriatrie/centres-medico-psychologiques-pour-adultes/",
+    "archive_pending": true,
+    "sha256": "d55f70b8fe273782df4fec35caf9f2d34aee1fd9918b446c4e9a276e48fa562e",
+    "file": "ch-bastia-cmp-adultes-2026.html",
+    "keep_finess": true
+  },
+  "cglpl-san-ornello-2020": {
+    "name": "« Rapport de visite de la clinique San Ornello à Borgo (Haute-Corse) », CGLPL, juin 2021 (visite de juin 2020)",
+    "title": "CGLPL, clinique San Ornello (Borgo)",
+    "edition": "juin 2021",
+    "url": "https://www.cglpl.fr/app/uploads/2021/06/Rapport-de-visite-de-la-clinique-San-Ornello-%C3%A0-Borgo-Haute-Corse.pdf",
+    "archive": "https://web.archive.org/web/20261226031612id_/https://www.cglpl.fr/app/uploads/2021/06/Rapport-de-visite-de-la-clinique-San-Ornello-%C3%A0-Borgo-Haute-Corse.pdf",
+    "pinned": "archive",
+    "sha256": "d5803aa0c85e31c784f2c1196381e2de603a25a2c34b3f52c6b8b03b8d9c3216",
+    "file": "cglpl-san-ornello-2020.pdf"
+  }
+}

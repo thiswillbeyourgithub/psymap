@@ -1,0 +1,48 @@
+{
+  "henri-ey-offre-2024": {
+    "doc": "henri-ey-offre-2024: transcribed_cmps.py (Eure-et-Loir).",
+    "note": "Eure-et-Loir, 2024 booklet of the CH Henri Ey, coded by sector: the CMP of Chartres shared by 28G01, 28G02 and 28G06 (pages 13 and 15; not given to 28G02, whose FINESS units in Morancez and Janville it would hide), the 28G03 CMPs (page 17) and the 28I01 child CMPs (page 22).",
+    "name": "« Offre de soins et hébergement 2024 », CH Henri Ey (Bonneval), 2024",
+    "title": "CH Henri Ey, offre de soins 2024",
+    "edition": "2024",
+    "url": "https://www.ch-henriey.fr/Contenu/telechargement/Offre%20de%20soins%20et%20hebergement%202024.pdf",
+    "archive": "https://web.archive.org/web/20261219141530id_/https://www.ch-henriey.fr/Contenu/telechargement/Offre%20de%20soins%20et%20hebergement%202024.pdf",
+    "pinned": "archive",
+    "sha256": "a4bf66fc4ff8bb2879e875f74a05e8f393d1302a56574b96d4983fa0931f721f",
+    "file": "ch-henri-ey-offre-de-soins-2024.pdf"
+  },
+  "sante-fr-cmp-enfants-ados-perinat-dreux-28i03": {
+    "name": "Fiche « CMP enfants et adolescents Dreux » (28I03), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants et adolescents Dreux (28I03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/dreux/cmp-enfants-ados-perinat-dreux",
+    "archive": "https://web.archive.org/web/20261223001929id_/https://www.sante.fr/centre-medico-psychologique-cmp/dreux/cmp-enfants-ados-perinat-dreux",
+    "pinned": "archive",
+    "sha256": "92d7cec86a7af112dcf46c1939dc203341ebf8e4cb5c4c1f6d2d36a7abe11599",
+    "file": "sante-fr-cmp-enfants-ados-perinat-dreux-28i03-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-ados-perinat-chartres-28i02": {
+    "name": "Fiche « CMP enfants et adolescents Chartres » (28I02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants et adolescents Chartres (28I02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/chartres/cmp-enfants-ados-perinat-chartres",
+    "archive": "https://web.archive.org/web/20261223002008id_/https://www.sante.fr/centre-medico-psychologique-cmp/chartres/cmp-enfants-ados-perinat-chartres",
+    "pinned": "archive",
+    "sha256": "328cea7a83c32ef17b3fa91f22f898da8bf604b5b1bb87f2f8c6fcb111eb6e0b",
+    "file": "sante-fr-cmp-enfants-ados-perinat-chartres-28i02-2026.html",
+    "keep_finess": true
+  },
+  "ch-dreux-sites": {
+    "doc": "ch-dreux-sites: transcribed_cmps.py (Eure-et-Loir, the adult CMP of the CH de Dreux).",
+    "note": "CH de Dreux, page « Les différents sites hospitaliers »: the adult CMP (with the day hospital and the CATTP) is listed among the equipment of the main site, hôpital Victor-Jousselin, without an address of its own. The CH de Dreux is the designated établissement of both adult sectors 28G04 and 28G05 and has a single adult CMP, so both get it.",
+    "name": "Page « Les différents sites hospitaliers », Centre hospitalier de Dreux, 2025",
+    "title": "CH de Dreux, les différents sites hospitaliers",
+    "edition": "2025",
+    "url": "https://www.ch-dreux.fr/Structures/2/2",
+    "archive": "https://web.archive.org/web/20250719090634id_/https://www.ch-dreux.fr/Structures/2/2",
+    "pinned": "archive",
+    "sha256": "3ea99d671435981d340372809d4f40849f2c91ad77c045a97260b97f7bfbcf79",
+    "file": "ch-dreux-sites-2025.html"
+  }
+}

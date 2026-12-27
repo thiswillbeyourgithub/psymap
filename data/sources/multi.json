@@ -1,0 +1,149 @@
+{
+  "hdf-arrete": {
+    "doc": "hdf-arrete and f2rsm-cmp: hdf_parser.py (Hauts-de-France)",
+    "name": "arrêté ARS Hauts-de-France n°2023-76 du 26/12/2023",
+    "title": "Hauts-de-France",
+    "edition": "2023",
+    "url": "https://www.hauts-de-france.gouv.fr/sites/default/files/contenu/telechargement/113554/849229/file/recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf",
+    "archive": "https://web.archive.org/web/20261214113253id_/https://www.hauts-de-france.gouv.fr/sites/default/files/contenu/telechargement/113554/849229/file/recueiln%20%C2%B0110%20du%205%20f%C3%A9vrier%202024.pdf",
+    "sha256": "330ef4759ac14274fb93cb8d0eb930109d8db70dd46318ebd78383dd091f9929",
+    "file": "raa-hdf-2024-110.pdf"
+  },
+  "f2rsm-cmp": {
+    "name": "annuaire des CMP des Hauts-de-France, F2RSM Psy, février 2025",
+    "title": "Annuaire des CMP F2RSM Psy",
+    "edition": "février 2025",
+    "url": "https://www.f2rsmpsy.fr/fichs/32486.pdf",
+    "archive": "https://web.archive.org/web/20251226061000id_/https://www.f2rsmpsy.fr/fichs/32486.pdf",
+    "sha256": "89ec7c8f373edc569d6508faac6cab7fb6efaa78cfa7b03413b658968564081e",
+    "file": "f2rsm-annuaire-cmp-2025.pdf"
+  },
+  "ars-normandie-zones-2019": {
+    "doc": "ars-normandie-zones-2019: commune_checks.py (Calvados, Manche, Orne, data/commune-checks.csv, hospital level, scanned).",
+    "name": "« Arrêté du 8 avril 2019 relatif à la définition des nouvelles zones d'intervention en psychiatrie générale et infanto-juvénile (Calvados, Manche, Orne) », ARS Normandie, avril 2019",
+    "title": "ARS Normandie, zones d'intervention en psychiatrie 2019 (14, 50, 61)",
+    "edition": "avril 2019",
+    "url": "https://www.normandie.ars.sante.fr/media/16010/download?inline",
+    "archive": "https://web.archive.org/web/20261226030725id_/https://www.normandie.ars.sante.fr/media/16010/download?inline",
+    "pinned": "archive",
+    "scanned": true,
+    "sha256": "8275fd9b581c11677e691ea3566444568359a2ec0b13ba028c1f29b718b117df",
+    "file": "ars-normandie-zones-2019.pdf"
+  },
+  "ars-bretagne-etablissements-2026": {
+    "doc": "ars-bretagne-etablissements-2026: commune_checks.py (Côtes-d'Armor, Finistère, Ille-et-Vilaine, Morbihan, data/commune-checks.csv, hospital level, spreadsheet).",
+    "name": "« Liste des communes et établissements habilités à recevoir des personnes hospitalisées sans leur consentement », ARS Bretagne, août 2026",
+    "title": "ARS Bretagne, communes et établissements habilités (soins sans consentement)",
+    "edition": "août 2026",
+    "url": "https://www.bretagne.ars.sante.fr/media/1994/download?inline",
+    "archive": "https://web.archive.org/web/20261226030752id_/https://www.bretagne.ars.sante.fr/media/1994/download?inline",
+    "pinned": "archive",
+    "sha256": "07a23e8648a0638c62a1561afe0c6aad0d5f6616274ae0bdced899b6ade5ceab",
+    "file": "ars-bretagne-etablissements-2026.xls"
+  },
+  "ght-coeurgrandest-cmp-adulte": {
+    "doc": "ght-coeurgrandest-cmp-adulte: transcribed_cmps.py (Haute-Marne, a web page).",
+    "note": "Haute-Marne, CH de la Haute-Marne. The GHT Coeur Grand Est page lists its adult CMPs. Joinville is only in 52G04 on the ANAP map; the CMP of Saint-Dizier is left out, the town being split between 52G03 and 52G04.",
+    "name": "Page « CMP-CATTP adulte », site du GHT Coeur Grand Est, décembre 2026",
+    "title": "GHT Coeur Grand Est, CMP-CATTP adulte",
+    "edition": "décembre 2026",
+    "url": "https://ght-coeurgrandest.fr/specialites/consultation-medico-psycholique-cmp-cattp-adulte/",
+    "archive": "https://web.archive.org/web/20261219072032id_/https://ght-coeurgrandest.fr/specialites/consultation-medico-psycholique-cmp-cattp-adulte/",
+    "pinned": "archive",
+    "sha256": "02f12124c2cbf9cd616c3df7b5ec679fc17a1d3570e582ef8f400827353058b7",
+    "file": "ght-coeurgrandest-cmp-adulte-2026.html"
+  },
+  "ch-drome-vivarais-consultations": {
+    "doc": "ch-drome-vivarais-consultations: transcribed_cmps.py (Drôme, web page).",
+    "note": "Drôme, CH Drôme Vivarais. La page « Venir en consultation » range ses structures par secteur Nord / Centre / Sud, sans code : le code vient de la commune de chaque CMP. Valence étant partagée entre 26G03 (avec le Diois) et 26G04, le CMP Hugo va en 26G04, qui n'avait rien. 26G02 (Santé.fr) et 26I03 (CMP de Montélimar d'un autre établissement, gardé par FINESS) ne sont pas repris. Ses CMP ardéchois de Tournon et Guilherand-Granges vont en 07G02 et 07I01, comme leurs unités FINESS. Web page.",
+    "name": "CH Drôme Vivarais",
+    "title": "Venir en consultation",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-dromevivarais.fr/venir-en-consultation/",
+    "archive": "https://web.archive.org/web/20261219182314id_/https://www.ch-dromevivarais.fr/venir-en-consultation/",
+    "pinned": "archive",
+    "sha256": "bf968cc5da88d3a219a4410cc3f6066d7872eafc27ead4cc5a031e8552d7e328",
+    "file": "ch-drome-vivarais-venir-en-consultation-2026.html"
+  },
+  "ght-coeurgrandest-cmp-enfant": {
+    "doc": "ght-coeurgrandest-cmp-enfant: transcribed_cmps.py (Meuse, a web page).",
+    "note": "Meuse and Haute-Marne: child CMP directory of the GHT Coeur Grand Est (CH Bar-le-Duc Fains-Véel 55I01, CH Verdun Saint-Mihiel 55I02), web page.",
+    "name": "Page « CMP-CATTP enfant », site du GHT Coeur Grand Est, décembre 2026",
+    "title": "GHT Coeur Grand Est, CMP-CATTP enfant",
+    "edition": "décembre 2026",
+    "url": "https://ght-coeurgrandest.fr/specialites/consultation-medico-psychologique-cmp-cattp-enfant/",
+    "archive": "https://web.archive.org/web/20261219195354id_/https://ght-coeurgrandest.fr/specialites/consultation-medico-psychologique-cmp-cattp-enfant/",
+    "pinned": "archive",
+    "sha256": "89613ae2bd1eb3d413c575ec2314f45c3b5c068be026bdbe0f128608690e5803",
+    "file": "ght-coeurgrandest-cmp-enfant-2026.html"
+  },
+  "unafam-corse-lieux-de-soins-adultes": {
+    "doc": "unafam-corse-lieux-de-soins-adultes: transcribed_cmps.py (Corse, web page).",
+    "note": "Corse. Listes des lieux de soins adultes et jeunes de l'UNAFAM Corse (octobre 2022) et fiches Santé.fr d'Ajaccio, sans code sauf Toga (G01) : secteur de la commune (carte ANAP), nord et sud d'Ajaccio d'après le CH de Castelluccio. FINESS gardé à côté. Web pages.",
+    "name": "UNAFAM Corse",
+    "title": "Liste des lieux de soins adultes en Corse",
+    "edition": "octobre 2022",
+    "url": "https://www.unafam.org/corse/liste-des-lieux-de-soins-adultes-en-corse",
+    "archive": "https://web.archive.org/web/20260720214434id_/https://www.unafam.org/corse/liste-des-lieux-de-soins-adultes-en-corse",
+    "pinned": "archive",
+    "sha256": "424b15a9456ac46a7d2be063c333f0fd1dd82b56044a06d47629908fa9fbc8d7",
+    "file": "unafam-corse-lieux-de-soins-adultes-2022.html",
+    "keep_finess": true
+  },
+  "unafam-corse-lieux-de-soins-jeunes": {
+    "doc": "unafam-corse-lieux-de-soins-jeunes: transcribed_cmps.py (Corse, web page).",
+    "name": "UNAFAM Corse",
+    "title": "Liste des lieux de soins jeunes",
+    "edition": "octobre 2022",
+    "url": "https://www.unafam.org/corse/liste-des-lieux-de-soins-jeunes",
+    "archive": "https://web.archive.org/web/20260307174628id_/https://www.unafam.org/corse/liste-des-lieux-de-soins-jeunes",
+    "pinned": "archive",
+    "sha256": "7d1bae5e62130065ac8930ba743285a87d1147a5f3df194ede1d85d04e5a2e5d",
+    "file": "unafam-corse-lieux-de-soins-jeunes-2022.html",
+    "keep_finess": true
+  },
+  "cglpl-ahbfc-2024": {
+    "doc": "cglpl-ahbfc-2024, pe-chpl58-2026, ptsm58-2019: commune_checks.py (Territoire de Belfort, Haute-Saône adults, Nièvre, data/commune-checks.csv, whole department, hospital level).",
+    "name": "Rapport de visite du CGLPL, CHS de Saint-Rémy et Nord Franche-Comté (AHBFC), visite de juillet-août 2024",
+    "title": "CGLPL, AHBFC 2024",
+    "edition": "août 2024",
+    "url": "https://www.cglpl.fr/app/uploads/2025/05/rapport-de-visite-du-centre-hospitalier-specialise-de-saint-remy-et-nord-franche-comte-haute-saone.pdf",
+    "archive": "https://web.archive.org/web/20261226032712id_/https://www.cglpl.fr/app/uploads/2025/05/rapport-de-visite-du-centre-hospitalier-specialise-de-saint-remy-et-nord-franche-comte-haute-saone.pdf",
+    "pinned": "archive",
+    "sha256": "adb451a116583beef451b815ba0ff8d0bbfe919a75aad8a94402c96f20d3d5e8",
+    "file": "cglpl-ahbfc-2024.pdf"
+  },
+  "ars-bretagne-zones-2019": {
+    "doc": "ars-bretagne-zones-2019: commune_checks.py (Côtes-d'Armor, Finistère, Ille-et-Vilaine and Morbihan children, Redon adults; data/commune-checks.csv, hospital level, scanned).",
+    "name": "« Arrêté du 1er avril 2019 portant désignation des zones d'intervention des missions de psychiatrie de secteur », ARS Bretagne, recueil des actes administratifs R53-2019-032, avril 2019",
+    "title": "ARS Bretagne, zones d'intervention en psychiatrie 2019",
+    "edition": "avril 2019",
+    "url": "https://www.prefectures-regions.gouv.fr/bretagne/irecontenu/telechargement/57436/377779/file/recueil-r53-2019-032-recueil-des-actes-administratifs.pdf",
+    "archive": "https://web.archive.org/web/20251120024551id_/https://www.prefectures-regions.gouv.fr/bretagne/irecontenu/telechargement/57436/377779/file/recueil-r53-2019-032-recueil-des-actes-administratifs.pdf",
+    "pinned": "archive",
+    "scanned": true,
+    "sha256": "cbf34c8ca798e531888b483787ca5a749a965ea3c806ebbfd82bd7de644afa4d",
+    "file": "ars-bretagne-zones-2019.pdf"
+  },
+  "ptsm31-diagnostic-2019": {
+    "doc": "ptsm31-diagnostic-2019, chu-montpellier-mpea: commune_checks.py (PTSM 31 diagnostic, December 2019: p31 communes of the CH Lannemezan adult sector in Haute-Garonne, p30 31G07, p32-33 child sectors 1 and 2; CHU Montpellier MPEA page: children living in Montpellier go to the CHU units). The Montpellier row on chu-montpellier-secteurs is hospital level (split city).",
+    "name": "PTSM de la Haute-Garonne",
+    "title": "Diagnostic territorial partagé en santé mentale de la Haute-Garonne",
+    "edition": "décembre 2019",
+    "url": "https://www.ptsm31.org/wp-content/uploads/2019/12/PTMS31-Diagnostic-Haute-Garonne-VF.pdf",
+    "archive": "https://web.archive.org/web/20261226140055id_/https://www.ptsm31.org/wp-content/uploads/2019/12/PTMS31-Diagnostic-Haute-Garonne-VF.pdf",
+    "pinned": "archive",
+    "sha256": "29a29028e2c918f59540d7f0e62c57c8ac709f232c456acce34f08b17b977322",
+    "file": "ptsm31-diagnostic-2019.pdf"
+  },
+  "th-roussel-nos-unites-2026": {
+    "name": "« Nos unités Yvelines et Hauts-de-Seine », CH Théophile Roussel, Mai 2026",
+    "title": "CH Théophile Roussel, liste des unités",
+    "edition": "Mai 2026",
+    "url": "https://www.th-roussel.fr/wp-content/uploads/2026/05/Liste-unite_CHTR_060526.pdf",
+    "archive": "https://web.archive.org/web/20261225010537id_/https://www.th-roussel.fr/wp-content/uploads/2026/05/Liste-unite_CHTR_060526.pdf",
+    "pinned": "archive",
+    "sha256": "8cfe14e047703f129e743e80625f7d8378125e3de3763da18eda49d2544ac881",
+    "file": "th-roussel-nos-unites-2026.pdf"
+  }
+}

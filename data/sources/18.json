@@ -1,0 +1,97 @@
+{
+  "ch-george-sand-vierzon": {
+    "doc": "ch-george-sand-vierzon: transcribed_cmps.py (Cher, web page, keep_finess).",
+    "note": "Cher. Le CH George Sand publie une fiche par service (adresse, téléphone) sans code de secteur ; le code vient de l'unité FINESS à la même adresse, et les autres unités FINESS sont gardées (keep_finess). Web pages.",
+    "name": "Centre hospitalier George Sand",
+    "title": "CMP Vierzon Mehun",
+    "edition": "décembre 2025",
+    "url": "https://www.ch-george-sand.fr/fiche-service.php?SID=21",
+    "archive": "https://web.archive.org/web/20251209194001id_/https://www.ch-george-sand.fr/fiche-service.php?SID=21",
+    "pinned": "archive",
+    "sha256": "27c95d856d23d86ff497e48db11547105d4ed2bc1dfdbd343b98854262655d18",
+    "file": "ch-george-sand-vierzon-2025.html",
+    "keep_finess": true
+  },
+  "ch-george-sand-issoudun": {
+    "doc": "ch-george-sand-issoudun: transcribed_cmps.py (Cher, web page, keep_finess).",
+    "name": "Centre hospitalier George Sand",
+    "title": "CMP Issoudun Lignières",
+    "edition": "décembre 2024",
+    "url": "https://www.ch-george-sand.fr/fiche-service.php?SID=15",
+    "archive": "https://web.archive.org/web/20241213174250id_/https://www.ch-george-sand.fr/fiche-service.php?SID=15",
+    "pinned": "archive",
+    "sha256": "601b8007657f6e6257ce6cb842aadf477f721bac5c7b3e01619da3c8cbf3a8e1",
+    "file": "ch-george-sand-issoudun-2024.html",
+    "keep_finess": true
+  },
+  "ch-george-sand-vierzon-enf": {
+    "doc": "ch-george-sand-vierzon-enf: transcribed_cmps.py (Cher, web page, keep_finess).",
+    "name": "Centre hospitalier George Sand",
+    "title": "CMPEA / CATTP / HJ - Vierzon",
+    "edition": "décembre 2024",
+    "url": "https://www.ch-george-sand.fr/fiche-service.php?SID=42",
+    "archive": "https://web.archive.org/web/20241216123907id_/https://www.ch-george-sand.fr/fiche-service.php?SID=42",
+    "pinned": "archive",
+    "sha256": "7df0b1120ac72e3ba3e066e1799c1f5b56b8d05ccb291d8e6bc5d7036f245c35",
+    "file": "ch-george-sand-vierzon-enf-2024.html",
+    "keep_finess": true
+  },
+  "ch-george-sand-carolus": {
+    "doc": "ch-george-sand-carolus: transcribed_cmps.py (Cher, web page, keep_finess).",
+    "name": "Centre hospitalier George Sand",
+    "title": "CMP / CATTP / HJ enfants - Carolus",
+    "edition": "août 2026",
+    "url": "https://www.ch-george-sand.fr/fiche-service.php?SID=34",
+    "archive": "https://web.archive.org/web/20260811130517id_/https://www.ch-george-sand.fr/fiche-service.php?SID=34",
+    "pinned": "archive",
+    "sha256": "c0186c1af589e69576369809af8d114c41931651d064f3fd9af3b3877e1203e9",
+    "file": "ch-george-sand-carolus-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-aubigny-18g02": {
+    "note": "Santé.fr (ROR) pages of CMPs in the Cher (Aubigny-sur-Nère, Orval), the Indre (La Châtre) and the Indre-et-Loire (CHIC Amboise-Château-Renault child CMPs). The pages give no sector code: each is attached to the sector of its commune. The other FINESS units of the sector stay listed after it (keep_finess). First phone of each page (the CHIC switchboard for the two child CMPs).",
+    "name": "Fiche « CMP adultes Aubigny-sur-Nère » (18G02), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes Aubigny-sur-Nère (18G02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/aubigny-sur-nere/cmp-adultes-aubigny/cmp-aubigny",
+    "archive": "https://web.archive.org/web/20261223000205id_/https://www.sante.fr/centre-medico-psychologique-cmp/aubigny-sur-nere/cmp-adultes-aubigny/cmp-aubigny",
+    "pinned": "archive",
+    "sha256": "490b235e01fdd6fbf68fef886cf5987879ac5fb988e36fda22e164151487ca34",
+    "file": "sante-fr-cmp-aubigny-18g02-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-orval-18g05": {
+    "name": "Fiche « CMP adultes Orval » (18G05), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes Orval (18G05)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/orval/cmp-adultes-orval/cmp-orval",
+    "archive": "https://web.archive.org/web/20261223000248id_/https://www.sante.fr/centre-medico-psychologique-cmp/orval/cmp-adultes-orval/cmp-orval",
+    "pinned": "archive",
+    "sha256": "2d4df7578b66511795d9ab8c8b0bd8c592a2854d11cd5b2f2505794c3f475389",
+    "file": "sante-fr-cmp-orval-18g05-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-sancerre-18g01": {
+    "note": "Santé.fr (ROR) pages of CMPs listed by FINESS alone that give no phone: Sancerre (18G01) and Valençay (36G02); each takes the phone of the FINESS unit at its address (build_data.FINESS_PHONE_NOTE). Wayback captures pending.",
+    "name": "Fiche « CMP adultes de Sancerre », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes de Sancerre (18G01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/sancerre/cmp-adultes-sancerre/cmp-sancerre",
+    "archive": "https://web.archive.org/web/20261224052312id_/https://www.sante.fr/centre-medico-psychologique-cmp/sancerre/cmp-adultes-sancerre/cmp-sancerre",
+    "pinned": "archive",
+    "sha256": "d5a007a6c51f46e90f3e3a5e4ce1414d635bf16ab1603e37880d7d0e2f81da9b",
+    "file": "sante-fr-cmp-adultes-sancerre-18g01-2026.html",
+    "keep_finess": true
+  },
+  "cglpl-chs-george-sand-2019": {
+    "doc": "cglpl-chs-george-sand-2019, cglpl-ch-chateauroux-2022, creai-occitanie-*-2020, ptsm-limousin-diagnostic-2020: commune_checks.py (Cher, Indre, Gers, Hautes-Pyrénées, Lot, Ariège, Corrèze, data/commune-checks.csv, whole department).",
+    "name": "« Rapport de visite du centre hospitalier George Sand à Bourges (Cher) », CGLPL, avril 2021 (visite de décembre 2019)",
+    "title": "CGLPL, CH George Sand (Bourges)",
+    "edition": "avril 2021",
+    "url": "https://www.cglpl.fr/app/uploads/2021/04/Rapport-de-visite-du-centre-hospitalier-Georges-Sand-%C3%A0-Bourges-Cher-1.pdf",
+    "archive": "https://web.archive.org/web/20261226031734id_/https://www.cglpl.fr/app/uploads/2021/04/Rapport-de-visite-du-centre-hospitalier-Georges-Sand-%C3%A0-Bourges-Cher-1.pdf",
+    "pinned": "archive",
+    "sha256": "2f560faeae47f2cb62d244b06d67fc46174f3c2891606bb2043c2162d0cd6a73",
+    "file": "cglpl-chs-george-sand-2019.pdf"
+  }
+}
