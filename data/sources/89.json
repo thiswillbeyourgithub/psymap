@@ -157,15 +157,16 @@
     "sha256": "fa2e6d973d4ba54937b6ef74d2c1033201aebf3bcd5fe6423cbd25565a9719f8",
     "file": "chs-yonne-auxerre-enfants-2026.html"
   },
-  "ptsm89-2019": {
-    "doc": "ptsm89-2019: commune_checks.py (Yonne, data/commune-checks.csv, whole department, hospital level).",
-    "name": "« Projet territorial de santé mentale 89 », diagnostic, ARS Bourgogne-Franche-Comté, septembre 2019",
-    "title": "PTSM de l'Yonne",
-    "edition": "septembre 2019",
-    "url": "https://www.bourgogne-franche-comte.ars.sante.fr/system/files/2019-09/PTSM89_Septembre2019.pdf",
-    "archive": "https://web.archive.org/web/20261226032151id_/https://www.bourgogne-franche-comte.ars.sante.fr/system/files/2019-09/PTSM89_Septembre2019.pdf",
+  "chs-yonne-presentation": {
+    "doc": "chs-yonne-presentation: commune_checks.py (Yonne, web page, data/commune-checks.csv, whole department, hospital level).",
+    "note": "Les deux pôles du CHS (adultes, infanto-juvénile) couvrent tout le département. La page « Découpage sectoriel » du CHS décrit le pôle infanto-juvénile comme deux secteurs, l'un pour les enfants, l'autre pour les adolescents, couvrant chacun tout le département, et non comme les deux secteurs géographiques 89I01 et 89I02 de la carte ANAP.",
+    "name": "Centre hospitalier spécialisé de l'Yonne",
+    "title": "Présentation générale du Centre Hospitalier Spécialisé de l'Yonne",
+    "edition": "décembre 2026",
+    "url": "https://www.chs-yonne.fr/etablissement/presentation/",
+    "archive": "https://web.archive.org/web/20261224074038id_/https://www.chs-yonne.fr/etablissement/presentation/",
     "pinned": "archive",
-    "sha256": "bee4c1e272ad0f5f173b581faa8773fb74a949e3939767bbf819c35e0293bcde",
-    "file": "ptsm89-2019.pdf"
+    "sha256": "8625d1c6ac07d53bf8d5dce969b3779b07c0537931a15dc7b2eb2d6b234ba2d2",
+    "file": "chs-yonne-presentation-2026.html"
   }
 }
