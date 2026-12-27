@@ -83,7 +83,7 @@ STREET_COMMUNES: frozenset[str] = frozenset({f"751{i:02d}" for i in range(1, 21)
 
 # Articles and prepositions, absent from the index labels ("Abbé Groult rue"
 # for "Rue de l'Abbé Groult"), so ignored on both sides. Same words as
-# STOPWORDS in web/search.js, which ignores them in typed queries.
+# STOPWORDS in web/streets.js, which ignores them in typed queries.
 STOPWORDS = frozenset({"de", "du", "des", "la", "le", "les", "l", "d", "a", "au", "aux", "et"})
 
 # Search radius around a missing street, and how much farther than the
@@ -273,7 +273,7 @@ def in_ranges(ranges: list[list[int | None]] | None, n: int) -> bool:
     """
     Whether a house number is in the ranges of an index row.
 
-    Same rule as numberStatus in web/search.js (strict parity), for the
+    Same rule as numberStatus in web/streets.js (strict parity), for the
     positions of the rows; an unparsed qualifier (None) or a whole street
     ([]) takes every number.
 

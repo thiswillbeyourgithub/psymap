@@ -363,7 +363,7 @@ export function cpoaHtml(data, reason) {
  * Bucarest is "CMP Amsterdam" there. They are searchable and shown, never
  * in place of the Psycom name.
  * `group` is the number the build shares between the copies of a structure
- * printed several times (key "k", see parser/identity.py and search.js
+ * printed several times (key "k", see parser/identity.py and structure-search.js
  * structureId), null for a structure printed once.
  * `web` is the website of the structure (data/websites.csv), "" if none.
  * `src` is the key in data.guides of a structure's own source when it is

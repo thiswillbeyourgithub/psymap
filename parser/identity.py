@@ -20,7 +20,7 @@ The web app used to compare the exact address strings, so a search for
 
 `assign_identities` gives every structure printed more than once the same
 group number, written as the key "k" of its data file entry; the app
-(web/search.js structureId) uses it as the identity of the structure. Two
+(web/structure-search.js structureId) uses it as the identity of the structure. Two
 structures are the same when:
 
 - their phones are the same set (order and copies ignored);

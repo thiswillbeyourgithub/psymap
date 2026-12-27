@@ -45,7 +45,7 @@ Every page (`index.html`, `print.html`, `status/index.html`) loads, in this orde
 | `site-config.js` | classic, optional | `window.PSYMAP_CONFIG`, generated (see above) |
 | `app.js` / `print.js` / `status.js` | module | the page itself |
 
-The modules share `common.js` (data loading, shared rendering, zone filter) and `page.js` (`initPage()`: umami tag, service worker, "new version online" check; Web Storage access, error banners, log formatting); the search page also imports `changelog.js` (release notes), `searchbox.js` (typing debounce, recent searches, keyboard navigation) and `search.js` (search engine and autocompletion, pure functions). `sw.js` is the service worker (offline use, strategy explained at its top).
+The modules share `common.js` (data loading, shared rendering, zone filter) and `page.js` (`initPage()`: umami tag, service worker, "new version online" check; Web Storage access, error banners, log formatting); the search page also imports `changelog.js` (release notes), `searchbox.js` (typing debounce, recent searches, keyboard navigation) and `search.js` (search engine and autocompletion, pure functions, with `streets.js` for the street-name matching and `structure-search.js` for the sector and structure search). `sw.js` is the service worker (offline use, strategy explained at its top).
 
 Stored in `localStorage`: `psymap.theme`, `psymap.ages` (adult / child filter), `psymap.zone`, `psymap.recent` (last searches, 72 hours at most) and `psymap.changelogSeen` (last version whose notes were seen). In `sessionStorage`: `psymap.selection` (structures ticked for printing). Every access goes through `storageGet`/`storageSet` of `page.js`, which never throw (with cookies blocked, even reading `window.localStorage` throws): the page then works without remembering anything. `theme.js`, a classic script run before the modules, wraps its own accesses; a test in `tests/test_common.mjs` keeps the other scripts off direct Web Storage access.
 
@@ -123,6 +123,8 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/street_tables/` | City street tables (CMP by street or house-number range) of `france.jsonl`, replacing the ANAP sectors of their commune: a module per city, shared helpers in `common.py`, `STREET_SOURCES` and `add_street_table` in `sources.py` |
 | `parser/downloads.py` | Browser user agent and GET helper of the build and the fetch scripts |
 | `web/search.js` | Search engine and autocompletion (pure functions) |
+| `web/streets.js` | Street-name matching of the search engine: normalization, typo-tolerant scoring, house-number ranges |
+| `web/structure-search.js` | Search of sectors by code and structures by name or acronym |
 | `web/common.js` | Data loading, shared rendering, zone filter |
 | `web/page.js` | Start-up of every page (umami tag, service worker, update check), Web Storage access, error banners, log formatting |
 | `web/changelog.js` | Release notes helpers ("Nouveautés") |
@@ -150,7 +152,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 
 Some logic exists in Python (build) and in JavaScript (browser) and must stay identical:
 
-- name normalisation: `normalize_name` (`parser/communes.py`) and `norm` (`web/search.js`). A node test compares `norm` to the Python doctests;
+- name normalisation: `normalize_name` (`parser/communes.py`) and `norm` (`web/streets.js`). A node test compares `norm` to the Python doctests;
 - reading `data.jsonl`: `read_data` (`parser/datafile.py`) and `parseDataJsonl` (`web/common.js`). The Python and node tests load the data through these two functions;
 - merging with `france.jsonl`: `merge_data` (`parser/datafile.py`) and `mergeData` (`web/common.js`);
 - the link to a source: `source_link` (`parser/llm_pages.py`) and `sourceLink` (`web/common.js`), page of a PDF or ANAP map link template;

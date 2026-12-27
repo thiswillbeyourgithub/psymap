@@ -10,9 +10,10 @@
  */
 
 import {
-  buildIndex, search, communeSectorSummary, norm,
-  communeCompletions, streetCompletions, searchFields, searchStructures, isCmp, isHospitalUnit, structureId, streetLabel,
+  buildIndex, search, communeSectorSummary, communeCompletions, streetCompletions, searchFields,
 } from "./search.js";
+import { norm, streetLabel } from "./streets.js";
+import { searchStructures, isCmp, isHospitalUnit, structureId } from "./structure-search.js";
 import {
   esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, zoneData, mergeData, ZONES, structure,
   extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel, UNIT_LABELS, loadData,
@@ -245,7 +246,7 @@ function sectorHtml(code, kind, alone = false) {
  * (common.js unitLabel), and only the units of the card's age are shown
  * (the zone of an adult sector lists child structures too).
  * A unit also printed in the sector block, or in two lists, is shown once
- * (same structure, see search.js structureId).
+ * (same structure, see structure-search.js structureId).
  * @param {string} code sector code
  * @param {"a"|"c"} kind age of the card
  * @param {object} s data.sectors[code]

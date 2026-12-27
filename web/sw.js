@@ -44,6 +44,8 @@ const PRECACHE = [
   "changelog.js",
   "searchbox.js",
   "search.js",
+  "streets.js",
+  "structure-search.js",
   "print.js",
   "theme.js",
   "logger.js",
