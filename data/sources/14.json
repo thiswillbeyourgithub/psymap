@@ -1,6 +1,7 @@
 {
   "epsm-caen-sectorisation-2019": {
     "doc": "epsm-caen-sectorisation-2019, epsm-caen-vire-evrecy-2019, epsm-caen-cmp-falaise-2021: commune_checks.py (Calvados adult sectors after the April 2019 redrawing: EPSM Caen commune table, 522 communes, Caen and Ifs split by street, Cesny-les-Sources split, Périers-en-Auge left out because the table merges it into Mézidon Vallée d'Auge; Vire-Évrecy and Falaise leaflets agree with it; data/commune-checks.csv).",
+    "note": "Escoville, Hérouvillette, Ranville and Touffréville, in 14G02 in this March 2019 table (pages 3, 4 and 7), are left out of its rows: the newer EPSM Caen commune search (June 2025, epsmcaen-communes) puts them in 14G08 (CMP Dives-sur-Mer / Équemauville).",
     "name": "« Sectorisation de la psychiatrie adulte sur le département du Calvados » (nouveaux secteurs au 24/04/2019), EPSM Caen, mars 2019",
     "title": "EPSM Caen, sectorisation adulte du Calvados (avril 2019)",
     "edition": "mars 2019",
