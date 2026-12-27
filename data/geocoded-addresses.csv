@@ -431,7 +431,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 16,3 place du Champ de Foire 16300 BARBEZIEUX,45.47027,-0.15814,0.72,housenumber,Place du Champ de Foire,16300,Barbezieux-Saint-Hilaire,,16028
 16,32 rue des Champs du Château 16100 COGNAC,45.69917,-0.32395,0.97,housenumber,Rue des Champs du Château,16100,Cognac,,16102
 16,37 rue Léonce Guimberteau 16000 ANGOULÊME,45.64172,0.16045,0.97,housenumber,Rue Leonce Guimberteau,16000,Angoulême,,16015
-16,5bis rue des Paleines 16270 TERRES-DE-HAUTE-CHARENTE,45.88461,0.58300,0.96,housenumber,Rue des Paleines,16270,Terres-de-Haute-Charente,Roumazières-Loubert,16192
+16,3bis rue des Paleines 16270 TERRES-DE-HAUTE-CHARENTE,45.88235,0.58267,0.87,street,Rue des Paleines,16270,Terres-de-Haute-Charente,Roumazières-Loubert,16192
 16,91 boulevard de Bretagne 16710 SAINT-YRIEIX-SUR-CHARENTE,45.66275,0.15611,0.95,housenumber,Boulevard de Bretagne,16710,Saint-Yrieix-sur-Charente,,16358
 16,Chemin des prés 16210 CHALAIS,45.27128,0.04218,0.95,street,Chemin des Pres,16210,Chalais,,16073
 16,Hôpital local - 14 rue Jacques Moreau 16200 JARNAC,45.68348,-0.17321,0.96,housenumber,Rue Jacques Moreau,16200,Jarnac,,16167

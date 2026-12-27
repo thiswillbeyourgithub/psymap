@@ -94,6 +94,15 @@
     "sha256": "860e003b332ab43e9692ff09c94ada8b0350a18b21db03b470563e9fe35142be",
     "file": "ch-claudel-cmp-ruffec-2025.pdf"
   },
+  "ch-claudel-cmp-terres-de-haute-charente": {
+    "name": "Page « CMP Terres-De-Haute-Charente », site du CH Camille Claudel, octobre 2026",
+    "title": "CH Camille Claudel (Angoulême), CMP Terres-de-Haute-Charente",
+    "edition": "octobre 2026",
+    "url": "https://ch-claudel.fr/lieu-de-soin/cmp-terres-de-haute-charente/",
+    "archive_pending": true,
+    "sha256": "ec4ec72fbb0321555104bf79db3a7d29aad92f45c125e64621df240d127a7d7f",
+    "file": "ch-claudel-cmp-terres-de-haute-charente-2026-12.html"
+  },
   "ch-claudel-cmpea-barbezieux-2025": {
     "name": "Dépliant « CMP et hôpital de jour 3-8 ans Les Passeroses, Barbezieux », CH Camille Claudel (Angoulême), mars 2025",
     "title": "CH Camille Claudel (Angoulême), CMP enfants 3-8 ans Les Passeroses (Barbezieux)",
