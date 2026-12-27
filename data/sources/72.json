@@ -283,5 +283,17 @@
     "scanned": true,
     "sha256": "cb9fb41c26e9755581a89f816ec7c52ecef1d7c2c303c4a1e409cc624cdf284f",
     "file": "epsm72-livret-presentation-2026.pdf"
+  },
+  "sante-fr-epsm-sarthe-cattp-oree": {
+    "doc": "sante-fr-epsm-sarthe-cattp-oree: transcribed_cmps.py (Sarthe, web page, keep_finess).",
+    "note": "Sarthe, CATTG de la personne âgée d'Allonnes (72G05). La fiche ne donne que le standard de l'EPSM.",
+    "name": "Fiche « PHAPPA - SPPA CATTP (Orée 1), EPSM de la Sarthe - CATTG de la personne âgée », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CATTP Orée de l'EPSM de la Sarthe (Allonnes)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/allonnes/epsm-de-la-sarthe-allonnes/phappa-sppa-cattp-oree-1",
+    "archive_pending": true,
+    "sha256": "ef880622b7f0f73f41b41aa4280f2b38137d795c69c6335d5227341736ebbb11",
+    "file": "sante-fr-epsm-sarthe-cattp-oree-2026.html",
+    "keep_finess": true
   }
 }
