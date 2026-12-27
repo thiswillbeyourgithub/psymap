@@ -224,5 +224,30 @@
     "pinned": "archive",
     "sha256": "09853adfe418769b67c8062a0ae8bea425bfcd363a76fad263b0df543eb0f18c",
     "file": "cglpl-annecy-2018.pdf"
+  },
+  "epsm74-emas-bonneville": {
+    "doc": "epsm74-emas-bonneville, epsm74-corolle-bonneville: transcribed_cmps.py (Haute-Savoie, web pages, keep_finess).",
+    "note": "Haute-Savoie, 74G05. Page de l'équipe mobile d'accompagnement à la sortie (adresse, téléphones).",
+    "name": "Page « Équipe Mobile d'Accompagnement à la Sortie », site de l'EPSM de la Haute-Savoie, janvier 2026",
+    "title": "EPSM74, équipe mobile d'accompagnement à la sortie (Bonneville)",
+    "edition": "janvier 2026",
+    "url": "https://www.ch-epsm74.org/etablissements/equipe-mobile-daccompagnement-a-la-sortie-bonneville-6",
+    "archive": "https://web.archive.org/web/20260124180815id_/https://www.ch-epsm74.org/etablissements/equipe-mobile-daccompagnement-a-la-sortie-bonneville-6",
+    "pinned": "archive",
+    "sha256": "01f2ae377b7b64b2df97f3017f38519c5ebda4b50ad79b99b92b319b9a4ccfb8",
+    "file": "epsm74-emas-bonneville-2026.html",
+    "keep_finess": true
+  },
+  "epsm74-corolle-bonneville": {
+    "note": "Haute-Savoie, 74I02. Page de l'équipe mobile de psychiatrie périnatale La Corolle (adresse, téléphone).",
+    "name": "Page « Équipe Mobile de Psychiatrie Périnatale \"La Corolle\" », site de l'EPSM de la Haute-Savoie, janvier 2026",
+    "title": "EPSM74, équipe mobile de psychiatrie périnatale La Corolle (Bonneville)",
+    "edition": "janvier 2026",
+    "url": "https://www.ch-epsm74.org/etablissements/equipe-mobile-de-psychiatrie-perinatale-la-corolle-bonneville-56",
+    "archive": "https://web.archive.org/web/20260107044808id_/https://www.ch-epsm74.org/etablissements/equipe-mobile-de-psychiatrie-perinatale-la-corolle-bonneville-56",
+    "pinned": "archive",
+    "sha256": "c201aaf2376e8d6742654cd4a9acc623201680b07a32b96f30c2895258edbbd1",
+    "file": "epsm74-corolle-bonneville-2026.html",
+    "keep_finess": true
   }
 }

@@ -2080,7 +2080,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 74,4 allée de la Mandallaz 74370 Epagny Metz-Tessy,45.93536,6.11669,0.88,housenumber,Allée de la Mandallaz,74330,Epagny Metz-Tessy,Metz-Tessy,74112
 74,"4, allée de la Mandallaz, 74370 Epagny Metz-Tessy",45.93536,6.11669,0.88,housenumber,Allée de la Mandallaz,74330,Epagny Metz-Tessy,Metz-Tessy,74112
 74,"41, rue du Val Vert, Seynod, 74600 Annecy",45.89053,6.11044,0.80,housenumber,Rue du Val Vert,74600,Annecy,Seynod,74010
-74,"410, rue du Manet, 74130 Bonneville",46.08321,6.40731,0.97,housenumber,Rue du manet,74130,Bonneville,,74042
+74,"410 Rue du Manet, 74130 Bonneville",46.08321,6.40731,0.97,housenumber,Rue du manet,74130,Bonneville,,74042
+74,"410 rue du Manet, 74130 Bonneville",46.08321,6.40731,0.97,housenumber,Rue du manet,74130,Bonneville,,74042
 74,43 chemin des Carrés 74100 Vétraz-Monthoux,46.18074,6.25106,0.97,housenumber,Chemin des Carres,74100,Vétraz-Monthoux,,74298
 74,"43, chemin des Carres, 74100 Vétraz-Monthoux",46.18074,6.25106,0.97,housenumber,Chemin des Carres,74100,Vétraz-Monthoux,,74298
 74,"43, rue du Val Vert, Seynod, 74600 Annecy",45.89069,6.11048,0.80,housenumber,Rue du Val Vert,74600,Annecy,Seynod,74010
