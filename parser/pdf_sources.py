@@ -55,6 +55,10 @@ the guide's copy of it, the other structures of the guide staying listed
 (the 92 and 94 guides of 2018). One with "replace": true gives all the
 structures of its sectors, Île-de-France ones included, like a page outside
 it (the sector pages of the GHT Psy Sud Paris replace the 2018 guides).
+A page showing that a structure of an older source closed or merged into
+another lists it under "drops", names by sector code (`{"92G10": ["CMP
+Petit Nanterre"]}`, sector_assembly.drop_structures), with or without
+rows of its own.
 
 A web page Save Page Now could not capture yet (its rate limit, an outage)
 has "archive_pending": true and no "archive" nor "pinned": its "sha256" and

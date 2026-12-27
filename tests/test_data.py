@@ -342,6 +342,16 @@ def test_every_sector_has_a_source_page(data: dict) -> None:
         assert s["st"], code
 
 
+def test_dropped_structures_are_gone(data: dict) -> None:
+    """A structure a page shows closed or merged (pdf_sources.py "drops",
+    « CMP Petit Nanterre » in 92G10) is listed no more."""
+    drops = [s["drops"] for s in PDF_SOURCES.values() if "drops" in s]
+    assert drops
+    for by_code in drops:
+        for code, names in by_code.items():
+            assert not set(names) & {st["n"] for st in data["sectors"][code]["st"]}, code
+
+
 def test_cmp_listed_first(data: dict) -> None:
     """The app shows the CMP (the usual first contact) first."""
     for code, s in data["sectors"].items():

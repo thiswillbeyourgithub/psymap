@@ -16,7 +16,7 @@ from pdf_sources import PDF_SOURCES, dump_sources, read_source_file, read_source
 
 # Fields every entry has, and the only other ones it may have.
 REQUIRED = {"name", "title", "edition", "url", "sha256", "file"}
-OPTIONAL = {"doc", "note", "archive", "pinned", "archive_pending", "keep_finess", "append", "first", "replace", "scanned"}
+OPTIONAL = {"doc", "note", "archive", "pinned", "archive_pending", "keep_finess", "append", "first", "replace", "scanned", "drops"}
 FILES = sorted(SOURCES_DIR.glob("*.json"))
 
 
@@ -63,6 +63,8 @@ def test_source_file_is_valid(path):
         assert re.fullmatch(r"[a-z0-9][a-z0-9-]*", key), key
         assert REQUIRED <= set(entry) <= REQUIRED | OPTIONAL, (key, set(entry) - REQUIRED - OPTIONAL)
         assert all(isinstance(entry[f], str) for f in REQUIRED | {"doc", "note", "archive", "pinned"} if f in entry), key
-        assert all(entry[f] is True for f in OPTIONAL - {"doc", "note", "archive", "pinned"} if f in entry), key
+        assert all(entry[f] is True for f in OPTIONAL - {"doc", "note", "archive", "pinned", "drops"} if f in entry), key
+        # Names of structures by sector code (sector_assembly.drop_structures).
+        assert all(isinstance(names, list) and all(isinstance(n, str) for n in names) for names in entry.get("drops", {}).values()), key
         # A pending page has no capture yet, a captured one is not pending.
         assert ("archive_pending" in entry) != ("archive" in entry) or "pinned" not in entry, key

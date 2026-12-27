@@ -190,6 +190,22 @@
     "file": "sante-fr-cmp-vieux-pont-nanterre-92g10-2026.html",
     "first": true
   },
+  "ch-nanterre-sante-mentale-92g10": {
+    "note": "The page lists one CMP for « Secteur de Nanterre 92G10 », Tél. 01 47 21 40 00, the phone of CMP Vieux Pont at 1 rue du Vieux-Pont (Santé.fr fiche above, and https://www.nanterre.fr/annuaires/equipements/detail/centre-medico-psychologique-nanterre-centre). Its 2019 copies listed a second one at 01 57 68 17 30, the « CMP Petit Nanterre » of the 2018 guide, which it drops.",
+    "name": "Page « Pôle Santé mentale » du Centre d'Accueil et de Soins Hospitaliers de Nanterre, juillet 2026",
+    "title": "CASH de Nanterre, pôle Santé mentale",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-nanterre.fr/Sante-mentale/5/31/47",
+    "archive": "https://web.archive.org/web/20260714123658id_/https://www.ch-nanterre.fr/Sante-mentale/5/31/47",
+    "pinned": "archive",
+    "sha256": "7711ca062e86993cfdd9c12533bcf702a0a4fb473a8fc0e587159be869a65856",
+    "file": "ch-nanterre-sante-mentale-92g10-2026.html",
+    "drops": {
+      "92G10": [
+        "CMP Petit Nanterre"
+      ]
+    }
+  },
   "mgen-centre-ambulatoire-rueil": {
     "doc": "mgen-*: transcribed_cmps.py (Hauts-de-Seine, web pages, replace).",
     "name": "Page « Centre ambulatoire de Rueil-Malmaison » (92G11), MGEN, consultée en décembre 2026",

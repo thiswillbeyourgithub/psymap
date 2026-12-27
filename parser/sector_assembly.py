@@ -321,6 +321,40 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
                     s["note"] = " ".join(filter(None, [s.get("note"), FINESS_PHONE_NOTE]))
 
 
+def drop_structures(sectors: dict[str, dict], drops: dict[str, list[str]]) -> None:
+    """
+    Remove the structures a newer page shows closed or merged (the "drops"
+    of a source, pdf_sources.py) from their sector: the 2018 92 guide's
+    « CMP Petit Nanterre », gone from the CH de Nanterre page that lists
+    one CMP for 92G10. A name that matches no structure fails the build,
+    so an entry cannot go stale unseen.
+
+    Parameters
+    ----------
+    sectors : dict[str, dict]
+        Sector entries, changed in place.
+    drops : dict[str, list[str]]
+        Names of the structures to remove, by sector code.
+
+    Examples
+    --------
+    >>> sectors = {"92G10": {"st": [{"n": "CMP Vieux Pont"}, {"n": "CMP Petit Nanterre"}]}}
+    >>> drop_structures(sectors, {"92G10": ["CMP Petit Nanterre"]})
+    >>> sectors["92G10"]["st"]
+    [{'n': 'CMP Vieux Pont'}]
+    >>> drop_structures(sectors, {"92G10": ["CMP Petit Nanterre"]})
+    Traceback (most recent call last):
+    ...
+    ValueError: 92G10 has no structure 'CMP Petit Nanterre' to drop
+    """
+    for code, names in drops.items():
+        st = sectors[code]["st"]
+        for name in names:
+            if not any(s["n"] == name for s in st):
+                raise ValueError(f"{code} has no structure {name!r} to drop")
+            st[:] = [s for s in st if s["n"] != name]
+
+
 def placed_elsewhere(sectors: dict[str, dict], cmps: list[Cmp]) -> list[Cmp]:
     """
     The FINESS CMPs (attach_finess) a document does not already list in
@@ -431,6 +465,11 @@ def add_sector_cmps(
     # sector (the 92 and 94 guides of 2018). One marked "replace" is the
     # sector's source even in Île-de-France: the sector pages of the GHT Psy
     # Sud Paris (2025-2026) supersede the 2018 guides and Santé.fr fiches.
+    # A page showing a guide structure closed or merged names it under
+    # "drops" (pdf_sources.py). No record cites it, so it stays out of the
+    # data file: its entry in data/sources is the evidence.
+    for source in [s for s in PDF_SOURCES.values() if "drops" in s]:
+        drop_structures(sectors, source["drops"])
     for key, cmps in read_transcribed_cmps().items():
         if PDF_SOURCES[key].get("first"):
             guides[key] = guide_entry(key)
