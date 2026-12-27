@@ -11,6 +11,17 @@
     "file": "mdph36-cmp-departemental-pivot-chateauroux-2025.html",
     "keep_finess": true
   },
+  "mdph36-cmp-cattp-argenton-le-pechereau": {
+    "note": "MDPH of the Indre: page of the adult CMP-CATTP of Argenton-sur-Creuse at Le Pêchereau (link to the adult consultations of the CH Châteauroux), without sector code. Gives the phone the FINESS CATTP of 36G03 at that address lacks; its copy in the child sector 36I01 is left as is.",
+    "name": "Fiche « C.M.P./C.A.T.P.P Argenton-Sur-Creuse - Le Pêchereau », MDPH de l'Indre, consultée en décembre 2026",
+    "title": "MDPH de l'Indre, CMP-CATTP Argenton-sur-Creuse - Le Pêchereau",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.mdph36.fr/partenaire/c-m-p-c-a-t-p-p-argenton-sur-creuse-le-pechereau/",
+    "archive_pending": true,
+    "sha256": "db7c783112af4d71058ae8b09a8a8cd5850dea20856a3e216d928b805c0b841e",
+    "file": "mdph36-cmp-cattp-argenton-le-pechereau-2026.html",
+    "keep_finess": true
+  },
   "ch-chateauroux-le-blanc-psychiatrie-infanto-juvenile": {
     "doc": "ch-chateauroux-le-blanc-psychiatrie-infanto-juvenile: transcribed_cmps.py (Corrèze, Indre, web page).",
     "name": "CH Châteauroux-Le Blanc",

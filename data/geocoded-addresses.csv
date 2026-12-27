@@ -978,6 +978,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 36,"32, d   Espace Voltaire, 36000 Châteauroux",46.81106,1.69949,0.76,housenumber,Place Voltaire,36000,Châteauroux,,36044
 36,"37, rue Aristide Briand, 36500 Buzançais",46.89080,1.42206,0.88,street,Rue Aristide Briand,36500,Buzançais,,36031
 36,"4, rue des Frenes, 36200 Le Pêchereau",46.57775,1.53320,0.95,housenumber,Rue des Frenes,36200,Le Pêchereau,,36154
+36,"4, rue des Frêne 36200 Le pechereau",46.57775,1.53320,0.88,housenumber,Rue des Frenes,36200,Le Pêchereau,,36154
 36,"40 Rue des Oiseaux, 36400 La Châtre",46.56904,1.98511,0.96,housenumber,Rue des Oiseaux,36400,La Châtre,,36046
 36,"40, rue des Oiseaux, 36400 La Châtre",46.56904,1.98511,0.96,housenumber,Rue des Oiseaux,36400,La Châtre,,36046
 36,"44, boulevard de la Valla, 36000 Châteauroux",46.81056,1.67546,0.97,housenumber,Boulevard de la Valla,36000,Châteauroux,,36044
