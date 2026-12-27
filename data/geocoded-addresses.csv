@@ -544,7 +544,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 22,3 rue Charles Gerhardt 22300 Lannion,48.73295,-3.44435,0.90,street,Rue Charles Gerhardt,22300,Lannion,,22113
 22,"3 rue Châteaubriand, 22110 Rostrenen",48.23733,-3.31249,0.95,housenumber,Rue Chateaubriand,22110,Rostrenen,,22266
 22,"35 boulevard Maréchal Foch, 22410 Saint-Quay Portrieux",48.65077,-2.83116,0.91,housenumber,Boulevard du Maréchal Foch,22410,Saint-Quay-Portrieux,,22325
-22,"35 rue Ollivier Perrin, 22110 Rostrenen",48.23640,-3.31373,0.96,housenumber,Rue Ollivier Perrin,22110,Rostrenen,,22266
 22,"38 rue de Moncontour, 22600 Loudéac",48.17904,-2.75643,0.96,housenumber,Rue de Moncontour,22600,Loudéac,,22136
 22,"39, rue du Général Leclerc 22500 Paimpol",48.77826,-3.04071,0.96,housenumber,Rue du Général Leclerc,22500,Paimpol,,22162
 22,"4 rue Alice Pasco, 56300 Pontivy",48.05964,-2.96168,0.95,housenumber,Rue Alice Pasco,56300,Pontivy,,56178
@@ -739,15 +738,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 2A,"rue Vincentellu d Istria, 20137 Porto-Vecchio",41.60016,9.27147,0.73,street,Carrughju Vincetellu D'Istria,20137,Porto-Vecchio,,2A247
 2B,"15 Avenue Jean Zuccarelli, 20200 BASTIA",42.70343,9.44290,0.96,housenumber,Avenue Jean Zuccarelli,20200,Bastia,,2B033
 2B,"34 Cours Paoli, 20250 Corte",42.31023,9.14966,0.96,housenumber,Cours Paoli,20250,Corte,,2B096
-2B,"34, cours Paoli, 20250 Corte",42.31023,9.14966,0.96,housenumber,Cours Paoli,20250,Corte,,2B096
-2B,Col de la Fogata - route de Calvi 20220 Ile Rousse,42.62960,8.93087,0.90,street,Route de Calvi,20220,L'Île-Rousse,,2B134
+2B,"34 cours Paoli, 20250 Corte",42.31023,9.14966,0.96,housenumber,Cours Paoli,20250,Corte,,2B096
 2B,"Immeuble « Les Pléïades » derrière la crèche, Bastia",42.68761,9.43518,0.95,municipality,,20200,Bastia,,2B033
 2B,Place Micheli - Centre ville 20240 Ghisonaccia,42.02484,9.41000,0.54,street,Résidence San Michele,20240,Ghisonaccia,,2B123
 2B,Place de l'Eglise 20240 Ghisonaccia,42.01658,9.40677,0.56,street,Rue de la Poste,20240,Ghisonaccia,,2B123
 2B,Quartier Toga 20200 Bastia,42.70824,9.45181,0.96,locality,,20200,Bastia,,2B033
-2B,avenue Jean Nicoli 20250 Corte,42.30648,9.15278,0.96,street,Avenue Jean Nicoli,20250,Corte,,2B096
-2B,route du Cimetière 20220 Ile-Rousse,42.62931,8.93495,0.67,street,Chemin du Cimetière,20220,L'Île-Rousse,,2B134
-2B,"résidence Fior d'Isula, 20220 L'Île-Rousse",42.63057,8.93444,0.65,street,Rue Fior di l'Isula,20220,L'Île-Rousse,,2B134
+2B,"Résidence Fior di L'Isula, 20220 L'Île-Rousse",42.63057,8.93444,0.75,street,Rue Fior di l'Isula,20220,L'Île-Rousse,,2B134
+2B,"Résidence Fior di l'Isula II, route de Calvi, 20220 Île-Rousse",42.62960,8.93087,0.54,street,Route de Calvi,20220,L'Île-Rousse,,2B134
 2B,"résidence les Pleiades, 20600 Bastia",42.67323,9.43946,0.69,street,Les Pléiades,20600,Bastia,,2B033
 30,"1 Rue de la Citadelle, 30200 Bagnols-sur-Cèze",44.15666,4.61637,0.95,housenumber,Rue de la Citadelle,30200,Bagnols-sur-Cèze,,30028
 30,"1, avenue Émile Jamais 30250 Sommières",43.78085,4.09179,0.95,housenumber,Avenue Emile Jamais,30250,Sommières,,30321

@@ -12,7 +12,7 @@
   },
   "ch-bastia-cmp-adultes": {
     "doc": "ch-bastia-cmp-adultes: transcribed_cmps.py (Haute-Corse, web page).",
-    "note": "Haute-Corse, adult CMPs of Montesoro (Bastia; its head is the 2nd secteur's chief in the CH organigramme, so 2BG02) and of Corte (34 Cours Paoli, newer than the avenue Jean Nicoli of the UNAFAM list, as FINESS).",
+    "note": "Haute-Corse, adult CMPs of Montesoro (Bastia; its head is the 2nd secteur's chief in the CH organigramme, so 2BG02), of Corte (34 Cours Paoli, newer than the avenue Jean Nicoli of the UNAFAM list, as FINESS) and of L'Île-Rousse (Résidence Fior di L'Isula, newer than the col de la Fogata of the UNAFAM list, as FINESS).",
     "name": "Page « Centres Médico-Psychologiques (CMP) Adultes », CH de Bastia, consultée en décembre 2026",
     "title": "CH de Bastia, centres médico-psychologiques adultes",
     "edition": "consultée en décembre 2026",
@@ -21,6 +21,18 @@
     "pinned": "archive",
     "sha256": "13ad7d3e231e77b32d2561786a3614cadb96fad049ba60e1915a05dab22fb14f",
     "file": "ch-bastia-cmp-adultes-2026.html",
+    "keep_finess": true
+  },
+  "ch-bastia-cmp-enfants": {
+    "doc": "ch-bastia-cmp-enfants: transcribed_cmps.py (Haute-Corse, web page).",
+    "note": "Haute-Corse, child CMPs of Corte (34 cours Paoli) and of L'Île-Rousse (Résidence Fior di l'Isula II), newer than the avenue Jean Nicoli and route du Cimetière of the UNAFAM list. The page gives no code nor phone: 2BI01, only child sector of the department.",
+    "name": "Page « Centres Médico-Psychologiques (CMP) pour enfants et adolescents », CH de Bastia, consultée en décembre 2026",
+    "title": "CH de Bastia, centres médico-psychologiques pour enfants et adolescents",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-bastia.fr/pole/geriatrie/centres-medico-psychologiques-pour-enfants-et-adolescents/",
+    "archive_pending": true,
+    "sha256": "1d39f6956553c02df65eb8f58407a97450df18f9479eb77a33f17056e6d34a99",
+    "file": "ch-bastia-cmp-enfants-2026.html",
     "keep_finess": true
   },
   "cglpl-san-ornello-2020": {
