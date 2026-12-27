@@ -533,9 +533,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 22,"11 rue du 18 juin, 22500 Paimpol",48.77857,-3.04657,0.96,housenumber,Rue du 18 Juin,22500,Paimpol,,22162
 22,"117 rue de Brest, 22100 Dinan",48.45086,-2.06542,0.97,housenumber,Rue de Brest,22100,Dinan,Dinan,22050
 22,13 Chemin des Capucins - Park Marvailh 22200 Pabu,,,0.00,,,,,,
-22,"14 Rue Charles le Goffic, 22160 Callac",48.40113,-3.42978,0.96,housenumber,Rue Charles le Goffic,22160,Callac,,22025
+22,"13b rue de Trorozec, 22300 Lannion",48.72355,-3.46381,0.96,housenumber,Rue de Trorozec,22300,Lannion,,22113
 22,"14, rue Charles le Goffic, 22160 Callac",48.40113,-3.42978,0.96,housenumber,Rue Charles le Goffic,22160,Callac,,22025
-22,"17 bis rue d'Armor, 22200 Guingamp",48.56238,-3.15018,0.51,street,Rue au Blé,22200,Guingamp,,22070
+22,"14bis rue Charles Le Goffic, 22160 Callac",48.40108,-3.43008,0.96,housenumber,Rue Charles le Goffic,22160,Callac,,22025
+22,"17 bis rue Armor, 22205 Pabu",48.56813,-3.14509,0.52,street,Rue de l'Armor,22200,Pabu,,22161
 22,"19 rue des Gallois, 22000 Saint-Brieuc",48.49566,-2.74525,0.97,housenumber,Rue des Gallois,22000,Saint-Brieuc,,22278
 22,3 rue Charles Gerhardt 22300 Lannion,48.73295,-3.44435,0.90,street,Rue Charles Gerhardt,22300,Lannion,,22113
 22,"3 rue Châteaubriand, 22110 Rostrenen",48.23733,-3.31249,0.95,housenumber,Rue Chateaubriand,22110,Rostrenen,,22266
@@ -545,8 +546,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 22,"39, rue du Général Leclerc 22500 Paimpol",48.77826,-3.04071,0.96,housenumber,Rue du Général Leclerc,22500,Paimpol,,22162
 22,"4 rue Alice Pasco, 56300 Pontivy",48.05964,-2.96168,0.95,housenumber,Rue Alice Pasco,56300,Pontivy,,56178
 22,"44 bis rue Jean-Louis Kergaravat, 56110 Gourin",48.13663,-3.61076,0.90,housenumber,Rue Jean Louis Kergaravat,56110,Gourin,,56066
-22,"7 Rue de Kerampont, 22300 Lannion",48.73000,-3.46119,0.97,housenumber,Rue de Kerampont,22300,Lannion,,22113
-22,"8 Rue de la Corderie, 22800 Quintin",48.40727,-2.91682,0.95,housenumber,Rue de la Corderie,22800,Quintin,,22262
+22,"8 rue de la corderie, 22800 Quintin",48.40727,-2.91682,0.95,housenumber,Rue de la Corderie,22800,Quintin,,22262
 22,"9 rue de la Préjentais, 22100 Dinan",48.45586,-2.05209,0.96,housenumber,Rue de la Préjentais,22100,Dinan,Dinan,22050
 22,"Avenue de Bretagne, 22440 Ploufragan",48.49258,-2.79123,0.96,street,Avenue de Bretagne,22440,Ploufragan,,22215
 22,"Centre Maria Estrella, Bâtiment A, 19 rue des Gallois, 22000 Saint-Brieuc",48.49566,-2.74525,0.97,housenumber,Rue des Gallois,22000,Saint-Brieuc,,22278

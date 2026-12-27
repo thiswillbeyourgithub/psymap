@@ -7,7 +7,9 @@ fsjd-trouver-une-unite,0,22G06,CMP Plancoët,"Place du Tramway, 22130 Plancoët"
 ahb-plaquette-cmp,2,22G07,CMP-CMPS de Rostrenen,"35 rue Ollivier Perrin, 22110 Rostrenen",02 96 57 40 65,
 ahb-plaquette-cmp,2,22G07,CMP-CMPS de Loudéac,"38 rue de Moncontour, 22600 Loudéac",02 96 25 36 80,
 bon-sauveur-cmp-begard,1,22G02,CMP de Bégard,"1 rue du Bon Sauveur, 22140 Bégard",02 96 45 37 91 / 02 96 45 37 48,
-bon-sauveur-cmp-guingamp,1,22G02,CMP de Guingamp,"17 bis rue d'Armor, 22200 Guingamp",02 96 44 10 12,"Adresse donnée en 2026 par le site de la Fondation : 17 bis rue Armor, 22205 Pabu."
+fbs-cmp-2026,0,22G02,CMP / CATTP Pabu-Guingamp,"17 bis rue Armor, 22205 Pabu",02 96 44 10 12,"La plaquette de 2020 donnait le 17 bis rue d'Armor, 22200 Guingamp, avec le même téléphone."
+fbs-cmp-2026,0,22G02,Antenne CMP Callac,"14bis rue Charles Le Goffic, 22160 Callac",02 96 45 53 29,"La fiche Santé.fr de décembre 2026 donnait le 14 rue Charles le Goffic, avec le même téléphone."
+fbs-cmp-2026,0,22G02,Antenne CMP / CATTP Quintin,"8 rue de la corderie, 22800 Quintin",02 96 58 52 04,"La page donne aussi le 06 03 97 67 23 ; la fiche Santé.fr de décembre 2026 donnait le 02 96 74 93 94."
 bon-sauveur-cmp-paimpol,1,22G03,CMP de Paimpol,"11 rue du 18 juin, 22500 Paimpol",02 96 55 37 40,
 bon-sauveur-cmp-saint-quay,1,22G03,CMP de Saint-Quay-Portrieux,"35 boulevard Maréchal Foch, 22410 Saint-Quay Portrieux",02 96 70 31 68,
 fsjd-trouver-une-unite,0,22I02,"CMPEA Saint-Brieuc","19 rue des Gallois, 22000 Saint-Brieuc",02.96.68.24.24,"Unité enfants du CH Dinan / Saint-Brieuc ; la page ne donne pas le secteur, Saint-Brieuc est en 22I02 selon l'ANAP."
@@ -22,10 +24,8 @@ ahb-cmpea-loudeac,0,22I03,CMPEA Loudéac,"11 rue de la Chesnaie, 22600 Loudéac"
 ahb-cmpea-rostrenen,0,22I03,CMPEA Rostrenen,"3 rue Châteaubriand, 22110 Rostrenen",02 96 29 28 77,
 ahb-cmpea-gourin,0,22I03,CMPEA Gourin,"44 bis rue Jean-Louis Kergaravat, 56110 Gourin",02 97 23 49 79,Gourin (Morbihan) est en 22I03 (ANAP).
 ahb-cmpea-pontivy,0,22I03,CMPEA Pontivy,"4 rue Alice Pasco, 56300 Pontivy",02 97 25 71 61,Pontivy (Morbihan) est en 22I03 (ANAP).
-sante-fr-cmp-adulte-lannion-22g01,0,22G01,CMP adultes de Lannion (Fondation Bon Sauveur de Bégard),"7 Rue de Kerampont, 22300 Lannion",02 96 37 47 08 / 02 96 37 84 95,Seul le titre de la fiche donne le secteur.
+fbs-cmp-2026,0,22G01,CMP / CATTP « Le Léguer » Lannion,"13b rue de Trorozec, 22300 Lannion",02 96 37 47 08,"La plaquette de 2020 et la fiche Santé.fr de septembre 2026 donnaient le 7 rue de Kerampont, avec le même téléphone."
 sante-fr-cmp-adulte-begard-22g02,0,22G02,CMP adulte Bégard,"1 Rue du Bon Sauveur, 22140 Bégard",02 96 45 37 48,
-sante-fr-cmp-adulte-quintin-22g02,0,22G02,CMP adulte de Quintin,"8 Rue de la Corderie, 22800 Quintin",02 96 74 93 94,
-sante-fr-cmp-adulte-callac-22g02,0,22G02,CMP adulte de Callac,"14 Rue Charles le Goffic, 22160 Callac",02 96 45 53 29,
 fbs-cmpea-guingamp-22i01,0,22I01,CMPEA de Guingamp,13 Chemin des Capucins - Park Marvailh 22200 Pabu,02 96 12 12 25,
 fbs-cmpea-lannion-22i01,0,22I01,CMPEA de Lannion (Centre Françoise Dolto),3 rue Charles Gerhardt 22300 Lannion,02 96 14 19 14,
 fbs-cmpea-paimpol-22i01,0,22I01,CMPEA de Paimpol,"39, rue du Général Leclerc 22500 Paimpol",02 96 20 07 61,

@@ -44,6 +44,7 @@
   },
   "ptsm-doubs-annuaire-2023": {
     "doc": "ptsm-doubs-annuaire-2023: transcribed_cmps.py (Doubs, CHU consultation of 25G04, p. 76).",
+    "note": "Source for a sector with no structure before it (25G04), like the Vinatier care offer for 69G06: both PDFs are existing Wayback captures, byte-identical to the live files.",
     "name": "annuaire thématique du PTSM du Doubs, juin 2023",
     "title": "PTSM du Doubs, annuaire thématique",
     "edition": "juin 2023",
