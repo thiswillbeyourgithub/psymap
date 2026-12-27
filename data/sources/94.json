@@ -264,7 +264,7 @@
     "file": "psy-mondor-cmp-aristote-94g06-g07-2024.html"
   },
   "chiv-cmp-94g09": {
-    "doc": "chiv-cmp-94g09, hpevm-rapport-activite-2022: commune_checks.py (Val-de-Marne, data/commune-checks.csv).",
+    "doc": "chiv-cmp-94g09, hpevm-rapport-activite-2024: commune_checks.py (Val-de-Marne, data/commune-checks.csv).",
     "note": "Page of the CMP of the CHIV (Villeneuve-Saint-Georges): the six communes of 94G09; edition from the lastmod of the site's wp-sitemap.",
     "name": "Page « Centre médico-psychologique », Centre hospitalier intercommunal de Villeneuve-Saint-Georges, novembre 2026",
     "title": "CHI de Villeneuve-Saint-Georges, centre médico-psychologique (secteur 94G09)",
@@ -286,14 +286,14 @@
     "file": "chiv-pluce-94g09-2026.html",
     "first": true
   },
-  "hpevm-rapport-activite-2022": {
-    "note": "2022 activity report of the Hôpitaux de Saint-Maurice (now HPEVM): page 12 lists the five communes of the child sector 94I02.",
-    "name": "Rapport d'activité 2022, Hôpitaux de Saint-Maurice",
-    "title": "Hôpitaux de Saint-Maurice, rapport d'activité 2022",
-    "edition": "2022",
-    "url": "https://www.hpevm.fr/Ressources/FCK/RA_2022_SM.pdf",
+  "hpevm-rapport-activite-2024": {
+    "note": "2024 activity report of the Hôpitaux Paris Est Val-de-Marne (PDF of November 2025): page 6 lists the five communes of the child sector 94I02 in short form, page 36 counts « 5 communes de Vincennes à Saint-Maur des Fossés ». Same communes as the 2022 report of the Hôpitaux de Saint-Maurice (https://www.hpevm.fr/Ressources/FCK/RA_2022_SM.pdf, p. 12), which it replaces.",
+    "name": "Rapport d'activité 2024, Hôpitaux Paris Est Val-de-Marne, novembre 2025",
+    "title": "HPEVM, rapport d'activité 2024",
+    "edition": "novembre 2025",
+    "url": "https://hpevm.fr/Ressources/FCK/RA_2024_HPEVM.pdf",
     "archive_pending": true,
-    "sha256": "5658f07af1a34c3042f1e6583682377135df0e98500a1801fff3859eede7510f",
-    "file": "hpevm-rapport-activite-2022.pdf"
+    "sha256": "b390af21569397455745c36dd36e1f592d200ec8a9a0a8271ec4b7aee0fe58af",
+    "file": "hpevm-rapport-activite-2024.pdf"
   }
 }
