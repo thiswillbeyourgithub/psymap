@@ -21,7 +21,7 @@
     "file": "passerelles83-enfant-2023.pdf"
   },
   "chi-fsr-psychiatrie": {
-    "doc": "chi-fsr-psychiatrie, chi-fsr-femme-mere-enfant, passerelles83-cmp-dracenie: transcribed_cmps.py (Var, web pages).",
+    "doc": "chi-fsr-psychiatrie, chi-fsr-femme-mere-enfant, sante-fr-cmp-le-malmont-83g12-83g13: transcribed_cmps.py (Var, web pages).",
     "note": "Web pages of the CHI de Fréjus Saint-Raphaël (Var 83G10, 83G11, 83I04). The adult one names no sector: its CMPs are given to the sector of their commune (Sainte-Maxime 83G10, Fréjus 83G11).",
     "name": "« Psychiatrie », site du CHI de Fréjus Saint-Raphaël, juin 2026",
     "title": "CHI Fréjus Saint-Raphaël, psychiatrie",
@@ -53,16 +53,16 @@
     "sha256": "1af07c629f7ecf6f646c590303dfe3d8687d1a8f108a260031e6b706d089d503",
     "file": "ars-paca-inventaire-83-2017.pdf"
   },
-  "passerelles83-cmp-dracenie": {
-    "note": "Single adult CMP of CH de la Dracénie, given to the sector of its commune (Draguignan, 83G13); 83G12 keeps its FINESS CMP at Le Luc.",
-    "name": "« CMP Centre hospitalier de la Dracénie », site de Passerelles 83, septembre 2026",
-    "title": "Passerelles 83, CMP du CH de la Dracénie",
-    "edition": "septembre 2026",
-    "url": "https://www.passerelles83.fr/cmp-centre-hospitalier-de-la-dracenie-2/",
-    "archive": "https://web.archive.org/web/20260905140658id_/https://www.passerelles83.fr/cmp-centre-hospitalier-de-la-dracenie-2/",
-    "pinned": "archive",
-    "sha256": "38cf9fa6283511338eeb96d51fc43f4601facc3ff2c3aa95d8cf75e9d99857c1",
-    "file": "passerelles83-cmp-dracenie-2026.html"
+  "sante-fr-cmp-le-malmont-83g12-83g13": {
+    "note": "Adult CMP of CH de la Dracénie at Le Malmont (Draguignan), « secteur g12/g13 » in the fiche title: listed in both sectors, after the Le Luc CMP in 83G12. It replaces the September 2026 Passerelles 83 page, whose 04 94 60 56 82 is the phone of the CMP's head nurse given for staff exchanges.",
+    "name": "Fiche « Cmp pôle santé mentale (le malmont) - secteur g12/g13 », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CMP pôle santé mentale (Le Malmont, 83G12 et 83G13)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/draguignan/ch-dracenie-psy-gen-hj-amb-g12-13/cmp-pole-sante-mentale-le-malmont-secteur-g12g13",
+    "archive_pending": true,
+    "sha256": "5d7dfc0a599e6b7354384620e8bd66c416a7ad86814dd42bfa9f48c4f91e4ed7",
+    "file": "sante-fr-cmp-le-malmont-83g12-83g13-2026.html",
+    "keep_finess": true
   },
   "sante-fr-cmp-adultes-le-luc-83g12": {
     "name": "Fiche « CMP adultes du Luc », Santé.fr, décembre 2026",
