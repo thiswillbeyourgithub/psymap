@@ -755,15 +755,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 2B,route du Cimetière 20220 Ile-Rousse,42.62931,8.93495,0.67,street,Chemin du Cimetière,20220,L'Île-Rousse,,2B134
 2B,"résidence Fior d'Isula, 20220 L'Île-Rousse",42.63057,8.93444,0.65,street,Rue Fior di l'Isula,20220,L'Île-Rousse,,2B134
 2B,"résidence les Pleiades, 20600 Bastia",42.67323,9.43946,0.69,street,Les Pléiades,20600,Bastia,,2B033
+30,"1 Rue de la Citadelle, 30200 Bagnols-sur-Cèze",44.15666,4.61637,0.95,housenumber,Rue de la Citadelle,30200,Bagnols-sur-Cèze,,30028
 30,"1, avenue Émile Jamais 30250 Sommières",43.78085,4.09179,0.95,housenumber,Avenue Emile Jamais,30250,Sommières,,30321
 30,"1, rue Sainte-Anne, 30000 Nîmes",43.83367,4.36360,0.59,housenumber,Rue Jeanne d'Arc,30000,Nîmes,,30189
-30,"1, rue des Micocouliers, 30200 Bagnols-sur-Cèze",44.15723,4.61633,0.95,housenumber,Rue des Micocouliers,30200,Bagnols-sur-Cèze,,30028
 30,"10 rue Pasteur, 30300 Beaucaire",43.80519,4.63892,0.96,housenumber,Rue Pasteur,30300,Beaucaire,,30032
 30,"10, rue Pasteur, 30300 Beaucaire",43.80519,4.63892,0.96,housenumber,Rue Pasteur,30300,Beaucaire,,30032
 30,"12, rue Farciennes, 30300 Beaucaire",43.81094,4.63630,0.74,housenumber,Avenue de Farciennes,30300,Beaucaire,,30032
 30,"171 route de Sauve, 30900 Nîmes",43.83961,4.32098,0.98,housenumber,Route de Sauve,30900,Nîmes,,30189
 30,"190 rue du 19 Mars 1962, 30200 Bagnols-sur-Cèze",44.15445,4.62020,0.96,housenumber,Rue du 19 Mars 1962,30200,Bagnols-sur-Cèze,,30028
-30,"190, rue du 19 Mars 1962, 30200 Bagnols-sur-Cèze",44.15445,4.62020,0.96,housenumber,Rue du 19 Mars 1962,30200,Bagnols-sur-Cèze,,30028
 30,22 Grand Rue Jean Moulin – 30100 ALES,44.12338,4.07347,0.97,housenumber,Grand Rue Jean Moulin,30100,Alès,,30007
 30,"27, boulevard des Cevennes, 30120 Le Vigan",43.98632,3.60256,0.96,housenumber,Boulevard des Cévennes,30120,Le Vigan,,30350
 30,"29 Avenue Emmanuel d'Alzon, 30120 Le Vigan",43.99235,3.60930,0.96,housenumber,Avenue Emmanuel d'Alzon,30120,Le Vigan,,30350
