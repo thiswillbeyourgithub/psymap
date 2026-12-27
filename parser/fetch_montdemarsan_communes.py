@@ -15,10 +15,11 @@ Their KML (https://www.google.com/maps/d/kml?mid=<mid>&forcekml=1, the mids
 read from the page) is compared with the contours of the communes of the
 Landes from geo.api.gouv.fr: a commune belongs to a polygon when at least
 90 % of its area lies in it, for example Aire-sur-l'Adour (40001) in the
-adult polygon "Secteur EST". A commune under 90 % in every polygon of a
-map (crossed by a border drawn by hand, Mont-de-Marsan split between the
-three adult ones) is left out of that age, as is a commune outside the map (the west of the department, served by the CH de
-Dax).
+adult polygon "Secteur EST". A commune the map covers but none of its
+polygons does at 90 % (crossed by a border drawn by hand) gets one row per
+polygon covering at least 15 % of it: Mont-de-Marsan, 50 % Nord, 31 % Est
+and 19 % Sud, gets the three adult sectors. A commune outside the map (the
+west of the department, served by the CH de Dax) is left out of that age.
 
 Usage::
 
@@ -65,6 +66,9 @@ NS = {"k": "http://www.opengis.net/kml/2.2"}
 AGES = {"adulte": "a", "enfant": "c"}
 # Share of the area of a commune a polygon must cover to give its sector.
 INSIDE = 0.9
+# Share of a commune split between polygons each of them must cover to
+# give its sector (a smaller one is taken for the slack of the drawing).
+SHARED = 0.15
 
 
 def map_ids(page: str) -> list[str]:
@@ -124,23 +128,31 @@ def placemarks(kml: str) -> tuple[str, list[tuple[str, BaseGeometry]]]:
     return ages[0], polys
 
 
-def commune_sector(contour: BaseGeometry, polys: list[tuple[str, BaseGeometry]]) -> tuple[str | None, float]:
+def commune_sectors(contour: BaseGeometry, polys: list[tuple[str, BaseGeometry]]) -> tuple[list[str], float]:
     """
-    The sector of the polygon covering at least INSIDE of a commune's area
-    (None if none does) and the share of the commune all polygons cover.
+    The sector of the polygon covering at least INSIDE of a commune's area,
+    else, the polygons covering INSIDE of it together, those covering at
+    least SHARED of it, and the share of the commune all polygons cover.
     Areas in degrees: a ratio within a commune, the distortion cancels out.
 
     >>> polys = [("A", Polygon([(0, 0), (2, 0), (2, 2), (0, 2)])), ("B", Polygon([(2, 0), (4, 0), (4, 2), (2, 2)]))]
-    >>> commune_sector(Polygon([(0, 0), (1, 0), (1, 1), (0, 1)]), polys)
-    ('A', 1.0)
-    >>> commune_sector(Polygon([(1.5, 0), (2.5, 0), (2.5, 1), (1.5, 1)]), polys)
-    (None, 1.0)
-    >>> commune_sector(Polygon([(5, 0), (6, 0), (6, 1), (5, 1)]), polys)
-    (None, 0.0)
+    >>> commune_sectors(Polygon([(0, 0), (1, 0), (1, 1), (0, 1)]), polys)
+    (['A'], 1.0)
+    >>> commune_sectors(Polygon([(1.5, 0), (2.5, 0), (2.5, 1), (1.5, 1)]), polys)
+    (['A', 'B'], 1.0)
+    >>> commune_sectors(Polygon([(1.1, 0), (2.1, 0), (2.1, 1), (1.1, 1)]), polys)
+    (['A'], 1.0)
+    >>> commune_sectors(Polygon([(1.5, 0), (2.5, 0), (2.5, 1), (1.5, 1)]), polys[:1])
+    ([], 0.5)
+    >>> commune_sectors(Polygon([(5, 0), (6, 0), (6, 1), (5, 1)]), polys)
+    ([], 0.0)
     """
     shares = {name: contour.intersection(poly).area / contour.area for name, poly in polys}
+    covered = sum(shares.values())
     best = max(shares, key=shares.get)
-    return (best if shares[best] >= INSIDE else None), sum(shares.values())
+    if shares[best] >= INSIDE:
+        return [best], covered
+    return ([name for name, share in shares.items() if share >= SHARED] if covered >= INSIDE else []), covered
 
 
 @click.command()
@@ -158,17 +170,19 @@ def main(delay: float) -> None:
     logger.info(f"{len(maps)} maps, {len(communes)} communes")
     rows = []
     for age, polys in maps:
-        outside, border = 0, []
+        outside, border, shared = 0, [], []
         for c in communes:
             contour = make_valid(shape(c["contour"]))
-            sector, covered = commune_sector(contour, polys)
-            if sector is not None:
-                rows.append({"id": c["code"], "commune": c["nom"], "age": age, "cmp": sector})
-            elif covered < 1 - INSIDE:
+            sectors, covered = commune_sectors(contour, polys)
+            rows += [{"id": c["code"], "commune": c["nom"], "age": age, "cmp": sector} for sector in sectors]
+            if len(sectors) > 1:
+                shared.append(f"{c['nom']} ({', '.join(sectors)})")
+            elif not sectors and covered < 1 - INSIDE:
                 outside += 1
-            else:
+            elif not sectors:
                 border.append(f"{c['nom']} ({covered:.0%})")
-        logger.info(f"{age}: {outside} communes outside the map, {len(border)} left out at a border: {', '.join(border)}")
+        logger.info(f"{age}: {outside} communes outside the map, {len(shared)} shared: {'; '.join(shared)}")
+        logger.info(f"{age}: {len(border)} left out at the edge of the map: {', '.join(border)}")
     write_tool_table(SOURCE, rows)
 
 
