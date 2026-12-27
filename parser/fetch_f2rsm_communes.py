@@ -39,7 +39,7 @@ layers::
     id,commune,age,cmp
     59009,Villeneuve-d'Ascq (59009),c,59I06
 
-After a new download, update commune_checks.COMMUNE_TOOLS["f2rsm-communes"]
+After a new download, update the "f2rsm-communes" entry of data/commune-tools/multi.json
 (edition, and the sha256 the build checks; a new sector code needs its
 "cmps" entry).
 

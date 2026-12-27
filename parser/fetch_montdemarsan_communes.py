@@ -31,7 +31,7 @@ the INSEE code::
     id,commune,age,cmp
     40001,Aire-sur-l'Adour,a,Secteur extra hospitalier Adultes Landes Est
 
-After a new download, update commune_checks.COMMUNE_TOOLS["montdemarsan-communes"]
+After a new download, update the "montdemarsan-communes" entry of data/commune-tools/40.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

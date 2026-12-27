@@ -31,7 +31,7 @@ build (commune_checks.py), the id being a slug of the commune label::
     thizy-les-bourgs,Thizy-les-Bourgs,a,"CMP - Pôle G34, Hôpital local, Thizy"
 
 with the CMPs of a commune separated by " / ". After a new download, update
-commune_checks.COMMUNE_TOOLS["stcyr-communes"] (edition, and the sha256 the
+the "stcyr-communes" entry of data/commune-tools/69.json (edition, and the sha256 the
 build checks; a new CMP needs its sector).
 
 Written with Claude Code.

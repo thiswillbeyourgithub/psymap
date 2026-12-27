@@ -34,7 +34,7 @@ It writes data/communes-chs73.csv, in the format of the commune tools
     id,commune,age,cmp
     YENNE,YENNE,a,C.M.P. de Yenne
 
-After a new download, update commune_checks.COMMUNE_TOOLS["chs73-communes"]
+After a new download, update the "chs73-communes" entry of data/commune-tools/73.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

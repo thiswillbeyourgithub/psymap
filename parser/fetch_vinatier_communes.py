@@ -27,7 +27,7 @@ It writes data/communes-vinatier.csv, in the format of the commune tools
     id,commune,age,cmp
     8,Bron,a,CMP/CADEO Bron
 
-After a new download, update commune_checks.COMMUNE_TOOLS["vinatier-communes"]
+After a new download, update the "vinatier-communes" entry of data/commune-tools/69.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

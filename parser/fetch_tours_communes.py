@@ -24,7 +24,7 @@ It writes data/communes-tours.csv, in the format of the commune tools
     id,commune,age,cmp
     8375,Abilly,a,Centre Médico Psychologique (CMP) de Loches
 
-After a new download, update commune_checks.COMMUNE_TOOLS["tours-communes"]
+After a new download, update the "tours-communes" entry of data/commune-tools/37.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

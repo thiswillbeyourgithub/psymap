@@ -30,7 +30,7 @@ of the commune tools (commune_checks.COMMUNE_TOOLS)::
     id,commune,age,cmp
     ACHENHEIM,ACHENHEIM 67204,a,EPSAN-BRUMATH-G-05
 
-After a new download, update commune_checks.COMMUNE_TOOLS["rouffach-communes"]
+After a new download, update the "rouffach-communes" entry of data/commune-tools/multi.json
 (edition, and the sha256 the build checks; a new sector page needs its code).
 
 Written with Claude Code.

@@ -24,7 +24,7 @@ It writes data/communes-cpa01.csv, in the format of the commune tools
     id,commune,age,cmp
     oyonnax,Oyonnax,a,CMP Oyonnax
 
-After a new download, update commune_checks.COMMUNE_TOOLS["cpa01-communes"]
+After a new download, update the "cpa01-communes" entry of data/commune-tools/01.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

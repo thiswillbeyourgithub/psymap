@@ -42,7 +42,7 @@ code::
     51262,Frignicourt (51300),a,Centre Médico-Psychologique (CMP) et Centre d’Activités Thérapeutiques et Temps de Groupe (CATTG) - Vitry-le-François
     51262,Frignicourt (51300),c,Centre Médico Psychologique pour Enfants et Adolescent(e)s (CMPE) - Vitry-le-François
 
-After a new download, update commune_checks.COMMUNE_TOOLS["marne-communes"]
+After a new download, update the "marne-communes" entry of data/commune-tools/51.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

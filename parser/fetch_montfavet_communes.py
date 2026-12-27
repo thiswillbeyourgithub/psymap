@@ -29,7 +29,7 @@ format of the commune tools (commune_checks.COMMUNE_TOOLS)::
     id,commune,age,cmp
     Barbentane,Barbentane 13570,a,Pôle Grand Avignon Alpilles (13)
 
-After a new download, update commune_checks.COMMUNE_TOOLS["montfavet-communes"]
+After a new download, update the "montfavet-communes" entry of data/commune-tools/multi.json
 (edition, and the sha256 the build checks; a new pôle needs its sectors).
 
 Written with Claude Code.

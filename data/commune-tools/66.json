@@ -1,0 +1,45 @@
+{
+  "thuir-communes": {
+    "note": "edition: WordPress modified date of the page. link: A form posted: no link to a commune's answer. renames: The children search splits Perpignan into districts, Nyls is a village of Ponteilla. cmps: Sector of each CMP: ANAP structures of the sector, the child ones by « secteur Nord » (66I01) or « Sud » (66I02).",
+    "name": "recherche « Prendre un 1er contact » du CH de Thuir",
+    "title": "CH de Thuir",
+    "edition": "mars 2022",
+    "url": "https://www.ch-thuir.fr/patient-es-et-aidant-es/pour-une-premiere-consultation/prendre-un-1er-contact/",
+    "link": "https://www.ch-thuir.fr/patient-es-et-aidant-es/pour-une-premiere-consultation/prendre-un-1er-contact/",
+    "at": "commune n° {} de la recherche",
+    "sha256": "73aad751392a031dbd202ed7de6deb174c1b60170a190a3c2afa4944def676e7",
+    "file": "thuir",
+    "depts": [
+      "66"
+    ],
+    "partial": false,
+    "renames": {
+      "FELLUNS": "Feilluns",
+      "NYLS": "Ponteilla",
+      "TARGASSONNE": "Targasonne",
+      "PERPIGNAN PORTE D’ESPAGNE": "Perpignan",
+      "PERPIGNAN SAINT-CHARLES": "Perpignan",
+      "PERPIGNAN SAINT-GAUDERIQUE": "Perpignan",
+      "PERPIGNAN SAINT-JEAN": "Perpignan",
+      "PERPIGNAN SAINT-MARTIN": "Perpignan",
+      "PERPIGNAN SAINT-MATHIEU": "Perpignan"
+    },
+    "cmps": {
+      "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel « Sol I Ven »": "66G01",
+      "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel « Conflent-Ribéral »": "66G02",
+      "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel « La Vanera »": "66G02",
+      "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel Thuir": "66G03",
+      "Centre médico-psychologique Argelès": "66G04",
+      "Centre médico-psychologique Céret": "66G04",
+      "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel Canet": "66G05",
+      "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel Elne": "66G05",
+      "Centre médico-psychologique enfants et adolescents Osséja ( secteur Nord )": "66I01",
+      "Centre médico-psychologique enfants et adolescents Prades ( secteur Nord)": "66I01",
+      "Centre médico-psychologique Saint-Paul-de-Fenouillet (Antenne du CMP Perpignan - secteur Nord)": "66I01",
+      "Centre médico-psychologique Cabestany": "66I02",
+      "Centre médico-psychologique Port-Vendres (Antenne du CMP de Céret - secteur Sud )": "66I02",
+      "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel Céret ( secteur Sud )": "66I02",
+      "Centre médico-psychologique et centre d'accueil thérapeutiques à temps partiel Thuir ( secteur Sud )": "66I02"
+    }
+  }
+}

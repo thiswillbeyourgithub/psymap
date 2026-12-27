@@ -28,7 +28,7 @@ format of the commune tools (commune_checks.COMMUNE_TOOLS)::
     id,commune,age,cmp
     MURET,MURET,a,Centre médico-psychologique de Muret
 
-After a new download, update commune_checks.COMMUNE_TOOLS["marchant-communes"]
+After a new download, update the "marchant-communes" entry of data/commune-tools/31.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

@@ -26,7 +26,7 @@ of the commune tools (commune_checks.COMMUNE_TOOLS)::
     id,commune,age,cmp
     9,Aschbach,c,Pôle de psychiatrie infanto-juvénile 67I02
 
-After a new download, update commune_checks.COMMUNE_TOOLS["erstein-communes"]
+After a new download, update the "erstein-communes" entry of data/commune-tools/67.json
 (edition, and the sha256 the build checks; a new structure needs its sector).
 
 Written with Claude Code.

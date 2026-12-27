@@ -39,9 +39,9 @@ the CMP of the "coded" tool::
     47132,Lalandusse (47132),a,47G04
 
 A commune whose IRIS lie in several sectors, or split between polygons, is
-left out. After a new
-download, update the tool's COMMUNE_TOOLS edition (the date of the layer)
-and the sha256 the build checks.
+left out. After a new download, update the edition (the date of the layer)
+and the sha256 the build checks of the tool's entry in
+data/commune-tools/multi.json.
 
 Written with Claude Code.
 """

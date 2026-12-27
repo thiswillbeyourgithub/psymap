@@ -1,0 +1,81 @@
+{
+  "daumezon-communes": {
+    "note": "edition: WordPress modified date of the page. link: \"{}\" is the commune slug of the search, stored as the check's page. partial: The hospital's own sectors only, the south of the department. renames: Labels naming no commune of today: former communes (Saint-Cyr is a village of Bourgneuf) and a misspelling. cmps: The adult CMPs of the hospital's three sectors (Rezé, Vertou) and its child CMPs, all of the 44I03 sector.",
+    "name": "recherche « Où consulter ? » du CH Georges Daumézon",
+    "title": "CH Georges Daumézon",
+    "edition": "novembre 2026",
+    "url": "https://www.ch-gdaumezon.fr/ou-consulter/",
+    "link": "https://www.ch-gdaumezon.fr/ou-consulter/?_communes={}",
+    "at": "commune « {} » de la recherche",
+    "sha256": "726ddf5e264249c438038bf629d31ea23fd6d6f0c3a96a8006b2295472278ddb",
+    "file": "daumezon",
+    "depts": [
+      "44"
+    ],
+    "partial": true,
+    "renames": {
+      "BOURGNEUF-EN-RETZ": "Villeneuve-en-Retz",
+      "SAINT-CYR-EN-RETZ": "Villeneuve-en-Retz",
+      "SAINT-AIGNAN-DE-GRAND-LIEU": "Saint-Aignan-Grandlieu",
+      "SAINT-AIGNAN-DE-GRANDLIEU": "Saint-Aignan-Grandlieu"
+    },
+    "cmps": {
+      "Centre Médico-Psychologique et Hôpital de jour « Le Bois Marinier »": "44G07",
+      "Centre Médico-Psychologique et Hôpital de jour « Les Pibales »": "44G07",
+      "Centre Médico-Psychologique et Hôpital de jour « Marie de Rais »": "44G07",
+      "Centre Médico-Psychologique et Hôpital de jour « Le Bas Landreau »": "44G08",
+      "Centre Médico-Psychologique « Le Champ Libre »": "44G08",
+      "Centre Médico-Psychologique et Hôpital de jour « La Noë de l’Epinette »": "44G09",
+      "Centre Médico-Psychologique « La Nouaison »": "44G09",
+      "Centre Médico-Psychologique et Hôpital de jour « Frida Kahlo »": "44I03",
+      "Centre Médico-Psychologique et Hôpital de jour « Joséphine Baker »": "44I03",
+      "Centre Médico-Psychologique et Hôpital de jour « La Roche Blanche »": "44I03",
+      "Centre Médico-Psychologique et Hôpital de jour « La Tannerie »": "44I03"
+    }
+  },
+  "epsylan-communes": {
+    "note": "edition: dateModified of the page (JSON-LD, also its page-sitemap lastmod). link: \"{}\" is the commune slug of the search, stored as the check's page. cmps: The page names one CMP per commune and age. The other hospitals (CHU, Daumézon, Saint-Nazaire) are named for both ages: their adult communes span several sectors, so only Daumézon's and Saint-Nazaire's children are checked; the Héric, Nort-sur-Erdre and Savenay adult CMPs straddle sectors too.",
+    "name": "recherche « Où consulter » de l'EPSYLAN",
+    "title": "EPSYLAN",
+    "edition": "mars 2026",
+    "url": "https://www.ch-epsylan.fr/ou-consulter/",
+    "link": "https://www.ch-epsylan.fr/ou-consulter/?ville={}",
+    "at": "commune « {} » de la recherche",
+    "sha256": "fee3b018ca81c60f4961dcd7fd0f25f8574176c0df8c05ca2a59db422c32dd42",
+    "file": "epsylan",
+    "depts": [
+      "44"
+    ],
+    "partial": true,
+    "renames": {
+      "Chaumes-en-Retz-Arthon-en-Retz": "Chaumes-en-Retz",
+      "Chaumes-en-Retz-Chéméré": "Chaumes-en-Retz",
+      "Divatte-sur-Loire-Barbechat": "Divatte-sur-Loire",
+      "Divatte-sur-Loire-La-Chapelle-Basse-Mer": "Divatte-sur-Loire",
+      "Saint-Aignan-de-Grandlieu": "Saint-Aignan-Grandlieu"
+    },
+    "cmps": {
+      "CH Georges Daumézon, Bouguenais": {
+        "a": null,
+        "c": "44I03"
+      },
+      "CH de Saint Nazaire - Site d’Heinlex, Saint-Nazaire": {
+        "a": null,
+        "c": "44I04"
+      },
+      "CHU de Nantes – Hôpital Saint Jacques, Nantes": null,
+      "CHI Redon-Carentoir, Redon": "35G11",
+      "Centre Médico-Psychologique (CMP) pour adolescents (13 - 17 ans), Nantes": "44I05",
+      "Centre Médico-Psychologique (CMP) pour enfants (0 - 5 ans), Nantes": "44I05",
+      "Centre Médico-Psychologique (CMP) pour enfants et adolescents (6 - 12 ans), Nantes": "44I05",
+      "Centre Médico-Psychologique (CMP) pour enfants et adolescents, Blain": "44I05",
+      "Centre Médico-Psychologique (CMP) pour enfants et adolescents, Châteaubriant": "44I05",
+      "Centre Médico-Psychologique (CMP) pour adultes, Châteaubriant": "44G12",
+      "Centre médico-psychologique (CMP) pour adultes, Ancenis - Saint-Géréon": "44G13",
+      "Centre médico-psychologique (CMP) pour adultes, Héric": null,
+      "Centre médico-psychologique (CMP) pour adultes, Nort-sur-Erdre": null,
+      "Centre médico-psychologique (CMP) pour adultes, Pontchâteau": "44G14",
+      "Centre médico-psychologique (CMP) pour adultes, Savenay": null
+    }
+  }
+}

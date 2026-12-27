@@ -1,0 +1,44 @@
+{
+  "erstein-communes": {
+    "note": "edition: The page shows no date: the month of the download. link: A POST form: the link opens the search. partial: Children only, and Strasbourg (the HUS's 67I03) answers nothing. renames: Former communes of communes nouvelles -> commune of today. cmps: The EPSAN's poles print their code; the centres de jour are the CH d'Erstein's, whose only child sector is 67I04.",
+    "name": "recherche de secteur enfants et adolescents du CH d'Erstein",
+    "title": "CH d'Erstein",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-erstein.fr/je-suis-un-patient-un-resident/enfants-adolescents-16-ans/consultation/",
+    "link": "https://www.ch-erstein.fr/je-suis-un-patient-un-resident/enfants-adolescents-16-ans/consultation/",
+    "at": "commune n° {} de la recherche",
+    "sha256": "5bbc7201b75c7aa46be106cc055ef6d56ddaf5dff66e8e71017b9926f3d324fa",
+    "file": "erstein",
+    "depts": [
+      "67"
+    ],
+    "partial": true,
+    "renames": {
+      "Allenwiller": "Sommerau",
+      "Auenheim": "Rountzenheim-Auenheim",
+      "Birkenwald": "Sommerau",
+      "Geiswiller": "Geiswiller-Zœbersdorf",
+      "Gingsheim": "Wingersheim les Quatre Bans",
+      "Hohatzenheim": "Wingersheim les Quatre Bans",
+      "La Walck": "Val-de-Moder",
+      "Mittelhausen": "Wingersheim les Quatre Bans",
+      "Pfaffenhoffen": "Val-de-Moder",
+      "Pfettisheim": "Truchtersheim",
+      "Ringeldorf": "Val-de-Moder",
+      "Rountzenheim": "Rountzenheim-Auenheim",
+      "Salenthal": "Sommerau",
+      "Schaffhouse-sur-Zorn": "Hochfelden",
+      "Singrist": "Sommerau",
+      "Uberach": "Val-de-Moder",
+      "Wingersheim": "Wingersheim les Quatre Bans",
+      "Zoebersdorf": "Geiswiller-Zœbersdorf"
+    },
+    "cmps": {
+      "Pôle de psychiatrie infanto-juvénile 67I01": "67I01",
+      "Pôle de psychiatrie infanto-juvénile 67I02": "67I02",
+      "Centre de jour pour l'enfant, l'adolescent et sa famille de Molsheim": "67I04",
+      "Centre de Jour pour l’enfant, l'adolescent et sa famille de Sélestat": "67I04",
+      "Centre de jour pour l'enfant, l'adolescent et sa famille d'Erstein": "67I04"
+    }
+  }
+}

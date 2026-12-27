@@ -27,7 +27,7 @@ of the commune tools (commune_checks.COMMUNE_TOOLS)::
     id,commune,age,cmp
     1729,AIGNE,a,CMP Hélène Chaigneau +de 18 ans . Sect.3 . Le Mans / CMP +de 16 ans . Conlie / ...
 
-After a new download, update commune_checks.COMMUNE_TOOLS["epsm72-communes"]
+After a new download, update the "epsm72-communes" entry of data/commune-tools/72.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

@@ -32,7 +32,7 @@ format of the commune tools (commune_checks.COMMUNE_TOOLS)::
     id,commune,age,cmp
     mourenx,Mourenx,a,C.M.P./H.J. Mourenx
 
-After a new download, update commune_checks.COMMUNE_TOOLS["pyrenees-communes"]
+After a new download, update the "pyrenees-communes" entry of data/commune-tools/64.json
 (edition: the month of the latest "modified" the run logs, and the sha256
 the build checks; a new CMP needs its sector).
 

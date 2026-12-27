@@ -6,6 +6,7 @@ its department.
 """
 
 import doctest
+import json
 import sys
 from pathlib import Path
 
@@ -13,9 +14,10 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
-from commune_checks import COMMUNE_TOOLS, EXCLUDED, SHOWN, CheckRow, code_sectors, cross_check, place, read_check_rows, spell_names, transcribed_docs  # noqa: E402
+from commune_checks import COMMUNE_TOOLS, EXCLUDED, SHOWN, CheckRow, code_sectors, cross_check, place, read_check_rows, read_commune_tools, spell_names, transcribed_docs  # noqa: E402
 from communes import normalize_name  # noqa: E402
-from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
+from paths import COMMUNE_TOOL_TABLES_FILE, COMMUNE_TOOLS_DIR, commune_tool_file  # noqa: E402
+from pdf_sources import PDF_SOURCES, dump_sources, read_source_file, source_path  # noqa: E402
 from street_tables import read_table  # noqa: E402
 from transcribed_cmps import source_page_text  # noqa: E402
 
@@ -166,6 +168,34 @@ def test_tool_cmps_are_sectors_of_their_department(key: str, france: dict, data:
         for c in code_sectors(code)
         if c not in sectors or (sectors[c]["d"] not in tool["depts"] and c not in near)
     }
+
+
+@pytest.mark.parametrize("path", sorted(COMMUNE_TOOLS_DIR.glob("*.json")), ids=lambda p: p.name)
+def test_tool_file_is_valid(path: Path) -> None:
+    """A tool is in the file of its single department, multi.json for
+    several, written as pdf_sources.dump_sources writes it, and its
+    "include" names known shared tables."""
+    tables = json.loads(COMMUNE_TOOL_TABLES_FILE.read_text(encoding="utf-8"))
+    entries = read_source_file(path)
+    assert path.read_text(encoding="utf-8") == dump_sources(entries)
+    for key, entry in entries.items():
+        depts = entry["depts"]
+        assert path.stem == (depts[0] if len(depts) == 1 else "multi"), key
+        assert set(entry.get("include", {}).values()) <= set(tables), key
+
+
+def test_tools_merge_their_shared_tables(tmp_path: Path) -> None:
+    """The loader puts back the Path of "file" and merges an "include" table
+    before the entry's own items; a key in two files is refused."""
+    tables = tmp_path / "tables.json"
+    tables.write_text(json.dumps({"t": {"note": "", "table": {"A": None, "B": "1"}}}), encoding="utf-8")
+    (tmp_path / "tools").mkdir()
+    (tmp_path / "tools" / "13.json").write_text(dump_sources({"k": {"file": "k", "include": {"cmps": "t"}, "cmps": {"B": "2", "C": "3"}}}), encoding="utf-8")
+    tools = read_commune_tools(tmp_path / "tools", tables)
+    assert tools == {"k": {"file": commune_tool_file("k"), "cmps": {"A": None, "B": "2", "C": "3"}}}
+    (tmp_path / "tools" / "84.json").write_text(dump_sources({"k": {"file": "k"}}), encoding="utf-8")
+    with pytest.raises(ValueError, match="k is in both 13.json and 84.json"):
+        read_commune_tools(tmp_path / "tools", tables)
 
 
 def test_doctests() -> None:

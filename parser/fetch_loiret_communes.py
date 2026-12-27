@@ -27,7 +27,7 @@ of the commune tools (commune_checks.COMMUNE_TOOLS)::
     id,commune,age,cmp
     3482,Olivet,a,CMP Orléans Frantz Fanon
 
-After a new download, update commune_checks.COMMUNE_TOOLS["loiret-communes"]
+After a new download, update the "loiret-communes" entry of data/commune-tools/45.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

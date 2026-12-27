@@ -24,7 +24,7 @@ It writes data/communes-cesame.csv, in the format of the commune tools
     id,commune,age,cmp
     121623,Trélazé (49800),a,Roi René
 
-After a new download, update commune_checks.COMMUNE_TOOLS["cesame-communes"]
+After a new download, update the "cesame-communes" entry of data/commune-tools/49.json
 (edition, and the sha256 the build checks; a new sector name needs its
 sector code).
 

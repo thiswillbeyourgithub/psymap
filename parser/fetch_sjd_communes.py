@@ -30,7 +30,7 @@ It writes data/communes-sjd.csv, in the format of the commune tools
     montrottier,Montrottier,a,CSA de Tassin la Demi Lune – G25
 
 with the CMPs of a commune separated by " / ". After a new download, update
-commune_checks.COMMUNE_TOOLS["sjd-communes"] (edition, and the sha256 the
+the "sjd-communes" entry of data/commune-tools/69.json (edition, and the sha256 the
 build checks; a new CMP needs its sector).
 
 Written with Claude Code.

@@ -29,7 +29,7 @@ postcode and commune the search is asked with::
     54200-TOUL,TOUL (54200),a,CMP – CATTG de Toul et Equipe Mobile d’Intervention Psychiatrie Précarité (EMIPP)
 
 After a new download, update
-commune_checks.COMMUNE_TOOLS["epsytera-communes"] (edition, and the sha256
+the "epsytera-communes" entry of data/commune-tools/multi.json (edition, and the sha256
 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

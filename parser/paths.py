@@ -47,6 +47,13 @@ COMMUNE_CHECKS_FILE : Path
     Versioned table of the communes of a sector transcribed by hand from
     official documents, to cross-check the ANAP map (commune_checks.py, each
     name checked against its page by the tests).
+COMMUNE_TOOLS_DIR : Path
+    Versioned directory of the commune search tools of hospitals, one JSON
+    file per department, multi.json for those of several (read by
+    commune_checks.read_commune_tools).
+COMMUNE_TOOL_TABLES_FILE : Path
+    Versioned JSON of the tables several commune tools share, named by the
+    "include" field of their entries (read by commune_checks.py).
 WEBSITES_FILE : Path
     Versioned table of the websites of the sectors and of their structures
     (read by websites.py).
@@ -133,6 +140,8 @@ FINESS_FILE = ROOT / "data" / "finess-cmp.csv"
 SOURCES_DIR = ROOT / "data" / "sources"
 TRANSCRIBED_CMPS_DIR = ROOT / "data" / "transcribed-cmps"
 COMMUNE_CHECKS_FILE = ROOT / "data" / "commune-checks.csv"
+COMMUNE_TOOLS_DIR = ROOT / "data" / "commune-tools"
+COMMUNE_TOOL_TABLES_FILE = ROOT / "data" / "commune-tool-tables.json"
 WEBSITES_FILE = ROOT / "data" / "websites.csv"
 TOURS_STREETS_FILE = ROOT / "data" / "streets-tours.csv"
 TOULOUSE_STREETS_FILE = ROOT / "data" / "streets-toulouse.csv"

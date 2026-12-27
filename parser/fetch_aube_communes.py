@@ -27,7 +27,7 @@ code::
     id,commune,age,cmp
     10323,Romilly-sur-Seine (10100),a,Centre Médico Psychologique Ouest Adulte
 
-After a new download, update commune_checks.COMMUNE_TOOLS["aube-communes"]
+After a new download, update the "aube-communes" entry of data/commune-tools/10.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

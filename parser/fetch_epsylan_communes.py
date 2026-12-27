@@ -29,7 +29,7 @@ format of the commune tools (commune_checks.COMMUNE_TOOLS)::
     id,commune,age,cmp
     blain,Blain,c,"Centre Médico-Psychologique (CMP) pour enfants et adolescents, Blain"
 
-After a new download, update commune_checks.COMMUNE_TOOLS["epsylan-communes"]
+After a new download, update the "epsylan-communes" entry of data/commune-tools/44.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

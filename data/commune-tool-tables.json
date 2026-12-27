@@ -1,0 +1,40 @@
+{
+  "occitanie-renames": {
+    "note": "The communes of the ARS Occitanie layer under a name of before a merger or a rename, keyed with their INSEE code since several are communes elsewhere in the region (Le Vigan, Quissac).",
+    "table": {
+      "Caychax (09088)": "Caychax-et-Senconac",
+      "Saint-Amans (09255)": "Bézac",
+      "Senconac (09287)": "Caychax-et-Senconac",
+      "Cransac (12083)": "Cransac-les-Thermes",
+      "Corbès (30094)": "Thoiras-Corbès",
+      "Peyrolles (30195)": "Peyrolles-en-Cévennes",
+      "Thoiras (30329)": "Thoiras-Corbès",
+      "Salerm (31522)": "Salherm",
+      "Cabas-Loumassès (32067)": "Cap d'Astarac",
+      "Monbardon (32260)": "Cap d'Astarac",
+      "Montpézat (32289)": "Montpezat",
+      "Saint-Blancard (32365)": "Cap d'Astarac",
+      "Sarcos (32413)": "Cap d'Astarac",
+      "Villefranche (32465)": "Villefranche-d'Astarac",
+      "Dio-et-Valquières (34093)": "Lunas-les-Châteaux",
+      "Lunas (34144)": "Lunas-les-Châteaux",
+      "Castelnau Montratier-Sainte Alauzie (46063)": "Castelnau-Montratier",
+      "Lhospitalet (46172)": "Pern-Lhospitalet",
+      "Pern (46217)": "Pern-Lhospitalet",
+      "Quissac (46233)": "Quissac-en-Quercy",
+      "Le Vigan (46334)": "Le Vigan-en-Quercy",
+      "Escroux (81085)": "Lacapelle-Escroux"
+    }
+  },
+  "aura-dropped": {
+    "note": "The zones of the ARS Auvergne-Rhône-Alpes layers in a department where their hospital holds no sector, for both ages (see \"ars-aura-adultes\").",
+    "table": {
+      "AIN (74)": null,
+      "ARDECHE-DROME PRIVAS (26)": null,
+      "ARDECHE-DROME PRIVAS (42)": null,
+      "DROME-VIVARAIS (07)": null,
+      "HTE LOIRE (15)": null,
+      "LOIRE ROANNE (03)": null
+    }
+  }
+}

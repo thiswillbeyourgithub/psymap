@@ -1,0 +1,30 @@
+{
+  "aube-communes": {
+    "note": "edition: The page shows no date: the month of the download. partial: The EPSM serves the whole department; Troyes (split by street) is not in the table. cmps: Sector of each CMP: the ANAP structures of the sector at its address, else the sector of its communes. cmps, Centre Médico Psychologique Est Bar sur Seine: Not an ANAP structure: all its communes of a known sector are 10G01. cmps, CMP/CATTG \"La maison des mots\": Brienne-la-Vieille, 183 of its 193 communes of a known sector. cmps, CMP/CATTG Pasteur Enfant - Troyes: 90 avenue Pasteur, Troyes, 66 of its 77 communes. cmps, CMP/CATTG \"Préludes\": Bar-sur-Seine only, with no sector in ANAP: nothing tells.",
+    "name": "recherche « Votre structure de soins » de l'EPSM de l'Aube",
+    "title": "EPSM de l'Aube",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-aube.fr/patients-famille/psychiatrie-pour-adulte/soins-ambulatoires/votre-structure-de-soins/",
+    "link": "https://www.epsm-aube.fr/patients-famille/psychiatrie-pour-adulte/soins-ambulatoires/votre-structure-de-soins/",
+    "at": "commune INSEE {} de la recherche",
+    "sha256": "1376969eeeac008df9c122f1f52fa0cfc09a62951267f4af543e4e9dd922132d",
+    "file": "aube",
+    "depts": [
+      "10"
+    ],
+    "partial": false,
+    "renames": {},
+    "cmps": {
+      "Centre Médico Psychologique Est Bar sur Aube": "10G01",
+      "Centre Médico Psychologique Est Brienne le Château": "10G01",
+      "Centre Médico Psychologique Est Bar sur Seine": "10G01",
+      "Centre Médico Psychologique Adulte Nord": "10G02",
+      "Centre Médico Psychologique Ouest Adulte": "10G03",
+      "Centre Médico Psychologique Sud": "10G04",
+      "CMP/CATTG \"La maison des mots\"": "10I01",
+      "CMP/CATTG/HDJ \"Prémices\"": "10I02",
+      "CMP/CATTG Pasteur Enfant - Troyes": "10I12",
+      "CMP/CATTG \"Préludes\"": null
+    }
+  }
+}

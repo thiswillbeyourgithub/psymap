@@ -31,7 +31,7 @@ format of the commune tools (commune_checks.COMMUNE_TOOLS)::
     15,Alleins 13980,a,CMP Villa Blanche
 
 After a new download, update
-commune_checks.COMMUNE_TOOLS["montperrin-communes"] (edition, and the sha256
+the "montperrin-communes" entry of data/commune-tools/multi.json (edition, and the sha256
 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

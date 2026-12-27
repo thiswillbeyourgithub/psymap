@@ -30,7 +30,7 @@ format of the commune tools (commune_checks.COMMUNE_TOOLS)::
     id,commune,age,cmp
     LUNEL,LUNEL 34400,c,secteur1mtplunel
 
-After a new download, update commune_checks.COMMUNE_TOOLS["chu-montpellier-mpea"]
+After a new download, update the "chu-montpellier-mpea" entry of data/commune-tools/multi.json
 (edition, and the sha256 the build checks; a new block needs its sector).
 
 Written with Claude Code.

@@ -1,0 +1,39 @@
+{
+  "epsm-quimper-communes": {
+    "note": "edition: WordPress date of the two CSV files of the search (13/04/2026), also in their names. link: A search block of the home page, without a link per commune. at: \"{}\" is the commune label of the search, stored as the check's page. partial: The south of the Finistère only; Brest, Morlaix, Landerneau and Quimperlé's adult sector are other hospitals'. Quimper, split by street, is left out. renames: Former communes merged into their neighbour. cmps: Sector of each CMP: the one whose ANAP structures include it, else that of its communes. CMP Hippodrome is a structure of 29G08 and 29G09 (the EPSM's \"G89\"): None. CMP Antonin Artaud is a 29G10 structure, though it also serves Guengat and Plogonnec (29G09 in the map). The child ties follow the leaflet of the child pole: CMPI Quimper 1 (whose ANAP structure \"CMPI Quimper\" is the 29I45 of Quimper city alone) and Quimper 2 serve 29I04 communes, Quimper 3 29I05 ones but Plomelin and Tourch (29I04 in the map). CMPI Châteaulin also serves Saint-Ségal (29I01 in the map).",
+    "name": "recherche de CMP de l'EPSM Finistère Sud",
+    "title": "EPSM Finistère Sud (Quimper)",
+    "edition": "avril 2026",
+    "url": "https://www.epsm-quimper.fr/",
+    "link": "https://www.epsm-quimper.fr/",
+    "at": "commune {} de la recherche",
+    "sha256": "79c46c0c4a1ae4e1d4bb465ef3011a4b72aee232b4577826ec00f165dbb80d82",
+    "file": "epsm-quimper",
+    "depts": [
+      "29"
+    ],
+    "partial": true,
+    "renames": {
+      "Rosporden- Kernevel": "Rosporden",
+      "Treffiagat Léchiagat": "Treffiagat"
+    },
+    "cmps": {
+      "CMP Antonin Artaud": "29G10",
+      "CMP Briec": "29G08",
+      "CMP Douarnenez": "29G09",
+      "CMP Hippodrome": null,
+      "CMP Kerarthur": "29G10",
+      "CMP Lidaps": "29G11",
+      "CMP Roger Gentis": "29G11",
+      "CMPI AUDIERNE": "29I04",
+      "CMPI Chateaulin": "29I04",
+      "CMPI Concarneau": "29I05",
+      "CMPI DOUARNENEZ": "29I04",
+      "CMPI QUIMPERLE": "29I05",
+      "CMPI Quimper 1": "29I04",
+      "CMPI Quimper 2": "29I04",
+      "CMPI Quimper 3": "29I05",
+      "CMPI SCAER": "29I05"
+    }
+  }
+}

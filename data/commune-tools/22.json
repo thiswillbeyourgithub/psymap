@@ -1,0 +1,28 @@
+{
+  "fsjd22-communes": {
+    "note": "edition: WordPress modified date of the page. link: A form posted: no link to a commune's answer. partial: Other hospitals (Bégard, Plouguernével) share the department. renames: Pluduno became Val-d'Arguenon. cmps: ANAP structures of the sector. \"CMP Saint-Brieuc\" is listed in both 22G04 and 22G05: 22G04, the sector of the communes answering it alone (those of 22G05 also answer \"CMP Lamballe\"). The child CMPs are all of the 22I02 sector.",
+    "name": "recherche « Où m'adresser » du CH Dinan / Saint-Brieuc",
+    "title": "CH Dinan / Saint-Brieuc (Fondation Saint-Jean-de-Dieu)",
+    "edition": "mai 2024",
+    "url": "https://chdinansaintbrieuc-fsjd.fr/nous-connaitre/ou-m-adresser/",
+    "link": "https://chdinansaintbrieuc-fsjd.fr/nous-connaitre/ou-m-adresser/",
+    "at": "commune « {} » de la recherche",
+    "sha256": "458f32fd9337a3089a2ecc6d4cd4d905fd44e9e7b85932f52f3ef999d9f112d6",
+    "file": "fsjd22",
+    "depts": [
+      "22"
+    ],
+    "partial": true,
+    "renames": {
+      "Pluduno": "Val-d'Arguenon"
+    },
+    "cmps": {
+      "CMP Dinan": "22G06",
+      "CMP Lamballe": "22G05",
+      "CMP Saint-Brieuc": "22G04",
+      "CMPEA Dinan": "22I02",
+      "CMPEA Lamballe": "22I02",
+      "CMPEA Saint-Brieuc": "22I02"
+    }
+  }
+}

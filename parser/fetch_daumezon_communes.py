@@ -25,7 +25,7 @@ format of the commune tools (commune_checks.COMMUNE_TOOLS)::
     id,commune,age,cmp
     bouaye,BOUAYE (44340),a,Centre Médico-Psychologique et Hôpital de jour « Les Pibales »
 
-After a new download, update commune_checks.COMMUNE_TOOLS["daumezon-communes"]
+After a new download, update the "daumezon-communes" entry of data/commune-tools/44.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

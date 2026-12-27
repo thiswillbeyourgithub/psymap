@@ -219,7 +219,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.547.0"
+__version__ = "0.548.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -1789,8 +1789,9 @@ def build() -> None:
         guides.setdefault(key, guide_entry(key))
         issues += cross_check(entries=table.entries, key=key, doc=doc, guides=guides, partial=True)
         docs[key] = doc
-    # And those of the commune search tools (COMMUNE_TOOLS).
-    for key, tool in COMMUNE_TOOLS.items():
+    # And those of the commune search tools (COMMUNE_TOOLS), by key: their
+    # files are read in any order.
+    for key, tool in sorted(COMMUNE_TOOLS.items()):
         check_pdf(path=tool["file"], expected=tool["sha256"], label=key)
         guides[key] = {k: tool[k] for k in SOURCE_KEYS}
         doc = tool_doc(read_table(tool["file"]), table.entries, tool)

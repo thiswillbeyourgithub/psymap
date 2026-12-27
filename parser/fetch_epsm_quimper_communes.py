@@ -31,7 +31,7 @@ format of the commune tools (commune_checks.COMMUNE_TOOLS)::
 
 After a new download (the files are renamed after their date, see
 /wp-json/wp/v2/media?search=hors-quimper), update CSV_FILES and
-commune_checks.COMMUNE_TOOLS["epsm-quimper-communes"] (edition, and the
+the "epsm-quimper-communes" entry of data/commune-tools/29.json (edition, and the
 sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

@@ -26,7 +26,7 @@ It writes data/communes-fsjd22.csv, in the format of the commune tools
     id,commune,age,cmp
     Erquy,Erquy,a,CMP Lamballe / CMP Saint-Brieuc
 
-After a new download, update commune_checks.COMMUNE_TOOLS["fsjd22-communes"]
+After a new download, update the "fsjd22-communes" entry of data/commune-tools/22.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.

@@ -23,7 +23,7 @@ commune then age, read by the build (commune_checks.py)::
     896,Abzac (33230),a,CMP Coutras
 
 with the CMPs of a commune separated by " / ". After a new download, update
-commune_checks.COMMUNE_TOOLS["pp33-secteurs"] (edition, and the sha256 the build checks; a new
+the "pp33-secteurs" entry of data/commune-tools/33.json (edition, and the sha256 the build checks; a new
 CMP needs its sector).
 
 Written with Claude Code.

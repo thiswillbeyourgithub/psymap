@@ -31,7 +31,7 @@ It writes data/communes-epsmcaen.csv, in the format of the commune tools
 "id" is the suggestion of the site, "commune" the same with the postcode
 moved last, as commune_checks.label_place reads it.
 
-After a new download, update commune_checks.COMMUNE_TOOLS["epsmcaen-communes"]
+After a new download, update the "epsmcaen-communes" entry of data/commune-tools/14.json
 (edition, and the sha256 the build checks; a new CMP needs its sector).
 
 Written with Claude Code.
