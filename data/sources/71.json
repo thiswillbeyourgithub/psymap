@@ -55,20 +55,9 @@
     "sha256": "c0f88484bf90a48810b0a87b86c47b530cefd248d622a7c10f1e4da97d1ec091",
     "file": "epsm71-annuaire-2026.html"
   },
-  "sante-fr-cmp-enfants-macon": {
-    "doc": "sante-fr-cmp-enfants-macon: transcribed_cmps.py (Saône-et-Loire, Santé.fr fiche, web page).",
-    "note": "Saône-et-Loire, child CMP of Mâcon, a commune only 71I03 covers.",
-    "name": "Fiche « Cmp enfants et adolescents macon », Santé.fr, page mise à jour en novembre 2026",
-    "title": "Santé.fr, CMP enfants et adolescents de Mâcon",
-    "edition": "page mise à jour en novembre 2026",
-    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/macon/centre-medico-psychologique-enfants/cmp-enfants-et-adolescents-macon",
-    "archive": "https://web.archive.org/web/20261227005912id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/macon/centre-medico-psychologique-enfants/cmp-enfants-et-adolescents-macon",
-    "pinned": "archive",
-    "sha256": "d4b1392df0b41a256c5cb86a71484f08d4de177462aecc1983e8b801822b6829",
-    "file": "sante-fr-cmp-enfants-macon-2026.html"
-  },
   "sante-fr-montceau-cmp-adulte": {
-    "note": "Santé.fr (ROR) pages of the adult and child CMP of Montceau-les-Mines (EPSM 71), sectors 71G03 and 71I02.",
+    "doc": "sante-fr-montceau-cmp-adulte: transcribed_cmps.py (Saône-et-Loire, Santé.fr fiche, web page).",
+    "note": "Santé.fr (ROR) page of the adult CMP of Montceau-les-Mines (EPSM 71), sector 71G03. The child CMPs of the EPSM come from its « Où consulter ? » results (epsm71-ou-consulter-*).",
     "name": "Fiche « CMP adulte Montceau » de l'EPSM 71, Santé.fr, août 2026",
     "title": "Santé.fr, CMP adulte de Montceau-les-Mines (EPSM 71)",
     "edition": "août 2026",
@@ -77,16 +66,6 @@
     "pinned": "archive",
     "sha256": "5a676ede92a94836fac66b5659d1a4838bbfb8c41fb98bc486252beb6d3285c7",
     "file": "sante-fr-montceau-cmp-adulte-2026.html"
-  },
-  "sante-fr-montceau-cmp-enfant": {
-    "name": "Fiche « CMP enfant Montceau » de l'EPSM 71, Santé.fr, août 2026",
-    "title": "Santé.fr, CMP enfant de Montceau-les-Mines (EPSM 71)",
-    "edition": "août 2026",
-    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/montceau-les-mines/hopital-de-jour-saint-exupery/cmp-enfant-montceau",
-    "archive": "https://web.archive.org/web/20260811134918id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/montceau-les-mines/hopital-de-jour-saint-exupery/cmp-enfant-montceau",
-    "pinned": "archive",
-    "sha256": "e23496653d68537680eab83503403e34122eb17a8df46877e34f943841f5c7b8",
-    "file": "sante-fr-montceau-cmp-enfant-2026.html"
   },
   "cglpl-ch-macon-2024": {
     "name": "Rapport de visite du pôle de psychiatrie du centre hospitalier de Mâcon (hôpital des Chanaux) par le CGLPL, visite de novembre 2024",
@@ -129,5 +108,43 @@
     "pinned": "archive",
     "sha256": "c12ed94e4be1b7fb928fb58a46157de12030eac84a6a49a7e1939da3afaa25d2",
     "file": "epsm71-cmp-montceau-2022.pdf"
+  },
+  "epsm71-ou-consulter-creusot-montceau": {
+    "doc": "epsm71-ou-consulter-*: transcribed_cmps.py (Saône-et-Loire, web pages).",
+    "note": "Results of the EPSM 71 « Où consulter ? » form for « Moins de 16 ans », one entry per territory (the Autunois one is empty): child CMPs with address and phone, no sector named, so each row takes the child sector of its commune (ANAP), except the Centre Winnicott of Saint-Rémy (71I02 commune) listed for the Grand Chalon territory, so 71I01. The form is sent by POST (fields age and lieux), the URL alone gives the empty form and the site blocks Save Page Now: the files are Chromium renders of the results of December 2026, and a Wayback capture of the URL would not hold the rows. Web pages.",
+    "name": "Résultats « Où consulter ? » (moins de 16 ans, territoire Le Creusot-Montceau), site de l'EPSM de Saône-et-Loire, décembre 2026",
+    "title": "EPSM 71, Où consulter ? (enfants, Le Creusot-Montceau)",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm71.fr/ou-consulter/",
+    "archive_pending": true,
+    "sha256": "01609f079d6bcb681f70c568892dccf0b4fa31b49e4df020cc0acab0860f1e3b",
+    "file": "epsm71-ou-consulter-creusot-montceau-2026.html"
+  },
+  "epsm71-ou-consulter-grand-chalon": {
+    "name": "Résultats « Où consulter ? » (moins de 16 ans, territoire Grand Chalon), site de l'EPSM de Saône-et-Loire, décembre 2026",
+    "title": "EPSM 71, Où consulter ? (enfants, Grand Chalon)",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm71.fr/ou-consulter/",
+    "archive_pending": true,
+    "sha256": "9860a2224452e60e04ea5ad3b47cb3bf4e2814f2d9f6a74f28c6b4052e540708",
+    "file": "epsm71-ou-consulter-grand-chalon-2026.html"
+  },
+  "epsm71-ou-consulter-bresse": {
+    "name": "Résultats « Où consulter ? » (moins de 16 ans, territoire Bresse Val de Saône), site de l'EPSM de Saône-et-Loire, décembre 2026",
+    "title": "EPSM 71, Où consulter ? (enfants, Bresse Val de Saône)",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm71.fr/ou-consulter/",
+    "archive_pending": true,
+    "sha256": "fe812f8220b91a74370cb3e60c10c0054d25f51c50050c94cab49c7f0732ecc5",
+    "file": "epsm71-ou-consulter-bresse-2026.html"
+  },
+  "epsm71-ou-consulter-bourgogne-meridionale": {
+    "name": "Résultats « Où consulter ? » (moins de 16 ans, territoire Bourgogne méridionale), site de l'EPSM de Saône-et-Loire, décembre 2026",
+    "title": "EPSM 71, Où consulter ? (enfants, Bourgogne méridionale)",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm71.fr/ou-consulter/",
+    "archive_pending": true,
+    "sha256": "0c9fa3552e7183e768f3870175d8c2bfb855eb0dfa1aeeaf696077e80caacc55",
+    "file": "epsm71-ou-consulter-bourgogne-meridionale-2026.html"
   }
 }

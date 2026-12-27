@@ -1975,18 +1975,24 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 70,"Place du champ de foire, 70500 JUSSEY",47.82691,5.90295,0.95,street,Place du Champ de Foire,70500,Jussey,,70292
 70,"Rue du Clair Soleil, 70190 Rioz",47.42101,6.07446,0.96,street,Rue du Clair Soleil,70190,Rioz,,70447
 71,1271 boulevard Victor Schoelcher 71000 MÂCON,46.31359,4.81540,0.95,housenumber,Boulevard Victor Schœlcher,71000,Mâcon,,71270
+71,"1271 boulevard Victor Schoelcher, 71000 MACON",46.31359,4.81540,0.95,housenumber,Boulevard Victor Schœlcher,71000,Mâcon,,71270
+71,"16 Rue Bernard Renaud, 71400 AUTUN",46.95424,4.29783,0.83,housenumber,Rue Bernard Renault,71400,Autun,,71014
 71,"16 Rue Bernard Renault, 71400 Autun",46.95424,4.29783,0.96,housenumber,Rue Bernard Renault,71400,Autun,,71014
 71,"16 rue du Pré des Angles, 71600 Paray-le-Monial",46.45618,4.10997,0.96,housenumber,Rue du Pre des Angles,71600,Paray-le-Monial,,71342
 71,2 Bis av Saint Exupéry 71300 MONTCEAU,46.67884,4.36878,0.63,housenumber,Avenue Saint-Exupéry,71300,Montceau-les-Mines,,71306
 71,20 rue des Bordes (Entrée Place de la Charité) 71500 LOUHANS,46.62696,5.22359,0.56,housenumber,Rue des Bordes,71500,Louhans-Châteaurenaud,,71263
 71,"20 rue des bordes, 71500 Louhans",46.62696,5.22359,0.72,housenumber,Rue des Bordes,71500,Louhans-Châteaurenaud,,71263
+71,"23 rue Chaise, 71200 LE CREUSOT",46.80493,4.42708,0.81,housenumber,Rue de la Chaise,71200,Le Creusot,,71153
 71,"37 bis, rempart Saint-Vincent, 71100 Chalon-sur-Saône",46.78728,4.85194,0.89,housenumber,Rempart Saint-vincent,71100,Chalon-sur-Saône,,71076
 71,"4 Avenue Saint-exupéry, 71300 Montceau-les-Mines",46.67905,4.36852,0.96,housenumber,Avenue Saint-Exupéry,71300,Montceau-les-Mines,,71306
 71,4 av St Exupéry 71300 MONTCEAU,46.67905,4.36852,0.56,housenumber,Avenue Saint-Exupéry,71300,Montceau-les-Mines,,71306
+71,"4 av St Exupéry, 71300 MONTCEAU",46.67905,4.36852,0.56,housenumber,Avenue Saint-Exupéry,71300,Montceau-les-Mines,,71306
 71,4 rue du Capitaine DRILLIEN 71100 CHALON SUR SAONE,46.77613,4.84144,0.90,housenumber,Rue Capitaine Drillien,71100,Chalon-sur-Saône,,71076
+71,"5 avenue du 23 janvier, 71700 TOURNUS",46.55978,4.91428,0.96,housenumber,Avenue du 23 Janvier,71700,Tournus,,71543
 71,55 rue Auguste Champion 71331 SEVREY,46.72644,4.83078,0.80,housenumber,Rue Auguste Champion,71100,Sevrey,,71520
-71,"86 Rue Rambuteau, 71000 Mâcon",46.30708,4.82579,0.97,housenumber,Rue Rambuteau,71000,Mâcon,,71270
+71,"Centre Winnicott - 1 avenue de l'Europe, 71100 SAINT RÉMY",46.76442,4.83254,0.96,housenumber,Avenue de l’Europe,71100,Saint-Rémy,,71475
 71,"Pôle Santé, 6, route de Joncy, 71460 Saint-Gengoux-le-National",46.61347,4.66066,0.95,housenumber,Route de Joncy,71460,Saint-Gengoux-le-National,,71417
+71,"Rue du Pré des Angles, 71600 PARAY LE MONIAL",46.45650,4.10966,0.96,street,Rue du Pre des Angles,71600,Paray-le-Monial,,71342
 71,"Tour Kennedy, 3ème étage, 211 rue Kennedy, 71000 Mâcon",46.31882,4.83524,0.52,housenumber,rue du Président Kennedy,71000,Mâcon,,71270
 72,"12 rue du Petit Renard, 72200 LA FLÈCHE",47.70275,-0.06573,0.96,housenumber,Rue du Petit Renard,72200,La Flèche,,72154
 72,14 rue Monthéard 72100 LE MANS,47.99505,0.21629,0.79,housenumber,Rue de Monthéard,72000,Le Mans,,72181
