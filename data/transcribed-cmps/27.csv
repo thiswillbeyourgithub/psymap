@@ -16,7 +16,7 @@ nh-navarre-trouver-un-etablissement,0,27G05,CMP adultes Pont-Audemer,"6 Place An
 nh-navarre-trouver-un-etablissement,0,27G05,CATTP adultes Pont-Audemer,"6 Place André Delarue, 27500 Pont-Audemer",02 32 56 79 62,Code du secteur de la commune (FINESS).
 nh-navarre-trouver-un-etablissement,0,27G06,CMP adultes Vernon,"28 Rue de Gamilly, 27200 Vernon",02 32 71 66 70,Code du secteur de la commune (FINESS).
 nh-navarre-trouver-un-etablissement,0,27G06,CATTP adultes Vernon,"26 Rue de Gamilly, 27200 Vernon",02 32 51 24 65,Code du secteur de la commune (FINESS).
-nh-navarre-trouver-un-etablissement,0,27G06,CMP adultes Gisors,"Route de Rouen, 27140 Gisors",02 32 33 89 90,Code du secteur de la commune (FINESS).
+nhn-plaquette-cmp-adultes-gisors,2,27G06,CMP adultes Gisors,"Route de Rouen, BP 83, 27140 Gisors",02 32 30 32 64,Code du secteur de la commune (FINESS). Locaux du CH de Gisors.
 nh-navarre-trouver-un-etablissement,0,27I01,CMP enfants et adolescents Verneuil-sur-Avre,"78 Rue de la Vannerie, 27130 Verneuil d'Avre et d'Iton",02 32 78 86 21,Code du secteur de la commune (FINESS).
 nh-navarre-trouver-un-etablissement,0,27I01,CMP enfants et adolescents Pont-Audemer,"66 Rue Jules Ferry, 27500 Pont-Audemer",02 32 20 60 00,Code du secteur de la commune (FINESS).
 nh-navarre-trouver-un-etablissement,0,27I01,CMP enfants et adolescents Bernay,"26 Rue Leprévost de Beaumont, 27300 Bernay",02 32 45 63 14,Code du secteur de la commune (FINESS).
@@ -26,5 +26,5 @@ nh-navarre-trouver-un-etablissement,0,27I02,CATTP enfants Saint-Michel Évreux,"
 nh-navarre-trouver-un-etablissement,0,27I02,CATTP adolescents Évreux,"72 Rue Saint-Louis, 27000 Évreux",02 32 37 02 89,Code du secteur de la commune (FINESS).
 nh-navarre-trouver-un-etablissement,0,27I02,CMP enfants et adolescents Louviers,"2 Rue Saint-Jean, 27400 Louviers",02 32 40 10 00,Code du secteur de la commune (FINESS).
 nh-navarre-trouver-un-etablissement,0,27I03,CMP enfants et adolescents Vernon,"88 Rue de Bizy, 27200 Vernon",02 32 71 29 20,Code du secteur de la commune (FINESS).
-nh-navarre-trouver-un-etablissement,0,27I03,CMP enfants et adolescents Gisors,"Route de Rouen, 27140 Gisors",02 32 33 89 80,Code du secteur de la commune (FINESS).
-nh-navarre-trouver-un-etablissement,0,27I03,CATTP enfants Gisors,"Route de Rouen, 27140 Gisors",02 32 33 89 80,Code du secteur de la commune (FINESS).
+nhn-plaquette-cmp-enfants-gisors,1,27I03,CMP enfants et adolescents Gisors,"Route de Rouen, 27140 Gisors",02 32 30 32 61,Code du secteur de la commune (FINESS). Locaux du CH de Gisors.
+nhn-plaquette-cattp-enfants-gisors,1,27I03,CATTP enfants Gisors,"Route de Rouen, 27140 Gisors",02 32 30 32 61,Code du secteur de la commune (FINESS). Locaux du CH de Gisors.

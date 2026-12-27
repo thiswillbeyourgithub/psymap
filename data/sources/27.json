@@ -1,7 +1,7 @@
 {
   "nh-navarre-trouver-un-etablissement": {
-    "doc": "nh-navarre-trouver-un-etablissement: transcribed_cmps.py (Eure, web page).",
-    "note": "Eure. Le NH Navarre liste ses CMP et CATTP (adresse, téléphone) sans code de secteur ; le code vient de la commune. Le CMP adultes d'Évreux (15 rue Lépouzé) et le CATTP St Taurin sont omis : Évreux est partagée entre 27G01 et 27G02. Web page.",
+    "doc": "nh-navarre-trouver-un-etablissement, nhn-plaquette-cmp-adultes-gisors, nhn-plaquette-cmp-enfants-gisors, nhn-plaquette-cattp-enfants-gisors: transcribed_cmps.py (Eure, web page and PDFs).",
+    "note": "Eure. Le NH Navarre liste ses CMP et CATTP (adresse, téléphone) sans code de secteur ; le code vient de la commune. Le CMP adultes d'Évreux (15 rue Lépouzé) et le CATTP St Taurin sont omis : Évreux est partagée entre 27G01 et 27G02. Les plaquettes de janvier 2026 du CMP adultes, du CMP enfants et du CATTP enfants de Gisors donnent leurs nouveaux numéros. Web page and PDFs.",
     "name": "Nouvel Hôpital de Navarre",
     "title": "Trouver un établissement",
     "edition": "novembre 2025",
@@ -19,5 +19,32 @@
     "archive_pending": true,
     "sha256": "54aa4dde92183f4b18d85b86b36e4faf4965ad358e68d265518ef56124032631",
     "file": "nhn-chiffres-cles-2025.pdf"
+  },
+  "nhn-plaquette-cmp-adultes-gisors": {
+    "name": "Nouvel Hôpital de Navarre",
+    "title": "Plaquette du CMP Adultes de Gisors (PEC-ACC-INFO-021, V4)",
+    "edition": "janvier 2026",
+    "url": "https://www.nh-navarre.fr/wp-content/uploads/2019/05/PEC-ACC-INFO-021-CMPA-Gisors.pdf",
+    "sha256": "8ab5a6483243e89680998a11e8899094ddda52ffd8581ed4821db869321ed097",
+    "file": "nhn-plaquette-cmp-adultes-gisors-2026-01.pdf",
+    "archive_pending": true
+  },
+  "nhn-plaquette-cmp-enfants-gisors": {
+    "name": "Nouvel Hôpital de Navarre",
+    "title": "Plaquette du CMP Enfants et Adolescents de Gisors (PEC-MINEUR-INFO-034, V3)",
+    "edition": "janvier 2026",
+    "url": "https://www.nh-navarre.fr/wp-content/uploads/2019/05/plaquette-cmp-gisors-enfant-V3.pdf",
+    "sha256": "fb774b26a8426b079a42f9c820688e6242ff89ffaccc386c84c6481ece801891",
+    "file": "nhn-plaquette-cmp-enfants-gisors-2026-01.pdf",
+    "archive_pending": true
+  },
+  "nhn-plaquette-cattp-enfants-gisors": {
+    "name": "Nouvel Hôpital de Navarre",
+    "title": "Plaquette du CATTP enfants de Gisors (PEC-MINEUR-INFO-033, V3)",
+    "edition": "janvier 2026",
+    "url": "https://www.nh-navarre.fr/wp-content/uploads/2019/06/plaquette-cattp-enfants-gisors-V3-1.pdf",
+    "sha256": "4a0f656b9a28a846ec4181a725df9c0b3d48ed796c5c3eff4f26b37bb3495c88",
+    "file": "nhn-plaquette-cattp-enfants-gisors-2026-01.pdf",
+    "archive_pending": true
   }
 }
