@@ -243,13 +243,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 11,"rue Dr Roueylou, 11500 Quillan",42.88120,2.18424,0.71,street,Rue du Docteur Roueylou,11500,Quillan,Quillan,11304
 12,"1, impasse des Peyrieres, 12510 Olemps",44.34482,2.55585,0.95,housenumber,Impasse des Peyrières,12510,Olemps,,12174
 12,"14, rue Mathieu Prevot, 12100 Millau",44.10436,3.08178,0.97,housenumber,Rue Mathieu Prévot,12100,Millau,,12145
-12,"148, rue du Printemps, 12100 Millau",44.10491,3.06854,0.97,housenumber,Rue du Printemps,12100,Millau,,12145
+12,148 rue du printemps à Millau,44.10491,3.06854,0.90,housenumber,Rue du Printemps,12100,Millau,,12145
 12,"15, boulevard de l'Ayrolle, 12100 Millau",44.09902,3.07754,0.97,housenumber,Boulevard de l'Ayrolle,12100,Millau,,12145
 12,"16 Avenue de la Vallée du Tarn, 12170 Réquista",44.03102,2.53542,0.95,housenumber,Avenue de la Vallée du Tarn,12170,Réquista,,12197
 12,"16 av st pierre, 12500 Espalion",44.52068,2.75817,0.65,housenumber,Avenue de Saint-Pierre,12500,Espalion,,12096
 12,"19, rue de la Tuiliere, 12130 Saint Geniez d'Olt et d'Aubrac",44.46393,2.97374,0.96,housenumber,Rue de la Tuilière,12130,Saint Geniez d'Olt et d'Aubrac,Saint-Geniez-d'Olt,12224
 12,"2 Rue de Lisbonne, 12000 Rodez",44.35986,2.55961,0.96,housenumber,Rue de Lisbonne,12000,Rodez,,12202
-12,"2, rue de Lisbonne, 12000 Rodez",44.35986,2.55961,0.96,housenumber,Rue de Lisbonne,12000,Rodez,,12202
 12,"24 Rue Émile Maruéjouls, 12700 Capdenac-Gare",44.57315,2.08045,0.96,housenumber,Rue Émile Maruéjouls,12700,Capdenac-Gare,,12052
 12,"3, rue du Champ Prieur, 12100 Millau",44.09819,3.08274,0.89,housenumber,Rue du Champ du Prieur,12100,Millau,,12145
 12,"32, avenue Caylet, 12200 Villefranche-de-Rouergue",44.34065,2.03222,0.85,housenumber,Avenue Joseph Caylet,12200,Villefranche-de-Rouergue,,12300
@@ -261,7 +260,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 12,"69 Boulevard de Verdun, 12400 Saint-Affrique",43.95821,2.88376,0.96,housenumber,Boulevard de Verdun,12400,Saint-Affrique,,12208
 12,"69 pl du general leclerc, 12400 Saint-affrique",43.95663,2.88330,0.56,street,Place Maréchal Leclerc,12400,Saint-Affrique,,12208
 12,"71, avenue Paul Ramadier, 12300 Decazeville",44.55596,2.26863,0.96,housenumber,Avenue Paul Ramadier,12300,Decazeville,,12089
-12,"9, rue Abbe Bessou, 12000 Rodez",44.35023,2.57168,0.96,housenumber,Rue Abbe Bessou,12000,Rodez,,12202
+12,"9 Rue Abbe Bessou, 12000 Rodez",44.35023,2.57168,0.96,housenumber,Rue Abbe Bessou,12000,Rodez,,12202
 12,"9, rue Maurice Bompard, 12027 Rodez",44.34995,2.57922,0.72,housenumber,Rue Maurice Bompart,12000,Rodez,,12202
 12,"Avenue de l’Hopital, 12000 Rodez",44.35999,2.55542,0.96,street,Avenue de l’Hopital,12000,Rodez,,12202
 12,"avenue de l Hopital, 12000 Rodez",44.35999,2.55542,0.96,street,Avenue de l’Hopital,12000,Rodez,,12202

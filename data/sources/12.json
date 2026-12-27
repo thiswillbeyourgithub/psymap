@@ -76,5 +76,39 @@
     "sha256": "80a1f700d681a251778adc11b0e0717475a2673a31fcfdf7471883607ae75899",
     "file": "sante-fr-cmp-infanto-juvenile-saint-affrique-12i02-2026.html",
     "keep_finess": true
+  },
+  "sante-fr-cattp-adultes-rodez": {
+    "note": "Santé.fr (ROR) page of the adult CATTP of the CH Sainte-Marie in Rodez, without sector code (12G01 in FINESS). Gives the phone the FINESS unit lacks.",
+    "name": "Fiche « Ch ste marie - psychiatrie adulte - cattp - rodez », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CATTP adultes de Rodez (CH Sainte-Marie)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/rodez/ch-ste-marie-psychiatrie-adulte-cattp-rodez",
+    "archive_pending": true,
+    "sha256": "34c43ccf9416a1827d737b9963c1fb5bc3956fdd18d295e5753080e7a576c245",
+    "file": "sante-fr-cattp-adultes-rodez-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cattp-adultes-clinique-sainte-marie-rodez": {
+    "note": "Santé.fr (ROR) page of the adult CATTP rue de Lisbonne in Rodez, without sector code (12G01 in FINESS, as a CATTG). Gives the phone the FINESS unit lacks.",
+    "name": "Fiche « Ch ste marie - psychiatrie adulte - cattp clinique ste marie - rodez », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CATTP adultes de la clinique Sainte-Marie (Rodez)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/rodez/ch-ste-marie-psychiatrie-adulte-cattp-clinique-ste-marie-rodez",
+    "archive_pending": true,
+    "sha256": "1e4cbb4e6973689dc13da1233f74b93ebecc1771e543a6b0252700107cbf7c62",
+    "file": "sante-fr-cattp-adultes-clinique-sainte-marie-rodez-2026.html",
+    "keep_finess": true
+  },
+  "ch-millau-les-sites": {
+    "note": "CH Millau list of its sites, without sector code (12G05 in FINESS). Gives the phone of the adult CMP, rue du Printemps, that the FINESS unit lacks.",
+    "name": "Page « Les sites » du Centre hospitalier de Millau, août 2026",
+    "title": "CH de Millau, les sites",
+    "edition": "août 2026",
+    "url": "https://www.ch-millau.fr/hopital/l-organisation-du-centre-hospitalier/les-sites/",
+    "archive": "https://web.archive.org/web/20260812121728id_/https://www.ch-millau.fr/hopital/l-organisation-du-centre-hospitalier/les-sites/",
+    "pinned": "archive",
+    "sha256": "f899e1a69256301651da89ef64362d17c106e33606dbb18baec87fa1684eadc2",
+    "file": "ch-millau-les-sites-2026.html",
+    "keep_finess": true
   }
 }
