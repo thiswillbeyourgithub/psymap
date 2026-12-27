@@ -689,5 +689,25 @@
     "sha256": "77a9162d6c5c9bee2a55532c0ee9df3037c8707af8a66351a9d1e27bf3144fc3",
     "file": "sante-fr-cattp-le-colibri-2026.html",
     "keep_finess": true
+  },
+  "sante-fr-cmp-de-tarascon-secteur-13g26-adultes": {
+    "name": "Fiche « Cmp de tarascon - secteur 13g26 - adultes », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP de Tarascon (13G26)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/tarascon/cmp-de-tarascon-secteur-13g26-adultes/cmp-de-tarascon-secteur-13g26-adultes",
+    "archive_pending": true,
+    "sha256": "f086fdd48460faa05aa412009b62927de0e777d53504f4f495b5b465f9b0bdec",
+    "file": "sante-fr-cmp-de-tarascon-secteur-13g26-adultes-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-centre-accueil-pour-ado-ch-arles": {
+    "name": "Fiche « Centre accueil pour ado ch arles », Santé.fr, décembre 2026",
+    "title": "Santé.fr, Centre d'accueil pour adolescents du CH d'Arles",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/arles/centre-accueil-pour-ado-ch-arles",
+    "archive_pending": true,
+    "sha256": "4701bd233d0fd4800a14d43b42bbeba0008d4984dbbfd66b66d4a6677f0f2a6c",
+    "file": "sante-fr-centre-accueil-pour-ado-ch-arles-2026.html",
+    "keep_finess": true
   }
 }

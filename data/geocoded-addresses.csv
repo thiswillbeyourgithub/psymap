@@ -284,8 +284,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"150, rue Crimee, 13003 Marseille 3e",43.30985,5.37767,0.87,housenumber,Rue de crimee,13003,Marseille,,13203
 13,"17, avenue Jean Jaures, 13120 Gardanne",43.45540,5.46741,0.80,housenumber,Rue Jean Jaurés,13120,Gardanne,,13041
 13,"180, allée Robert Govi, 13400 Aubagne",43.29655,5.57196,0.96,housenumber,Allée Robert Govi,13400,Aubagne,,13005
-13,"2, avenue Victor Hugo, 13200 Arles",43.67517,4.63299,0.97,housenumber,Avenue Victor Hugo,13200,Arles,,13004
-13,"2, rue de Pise Quartier Barriol, 13200 Arles",43.66740,4.61423,0.55,street,Rue de Pise,13200,Arles,,13004
+13,"2 Avenue Victor Hugo, 13200 Arles",43.67517,4.63299,0.97,housenumber,Avenue Victor Hugo,13200,Arles,,13004
 13,"2, rue des Trois Rois, 13006 Marseille 6e",43.29472,5.38431,0.90,housenumber,Rue des trois rois,13006,Marseille,,13206
 13,"2, traverse Notre Dame, 13011 Marseille 11e",43.28766,5.46374,0.82,locality,,13011,Marseille,,13211
 13,"2, traverse Notre-Dame, 13011 Marseille",43.28766,5.46374,0.91,locality,,13011,Marseille,,13211
@@ -343,6 +342,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,Avenue Felix Ziem - Quartier de Jonquieres Traverse Charles Marville 13500 Martigues,43.40179,5.04846,0.51,street,Rue Charles Marville,13500,Martigues,,13056
 13,"Avenue de saint louis, 13015 Marseille",43.34826,5.35889,0.98,street,Avenue de saint louis,13015,Marseille,,13215
 13,"Avenue du Pigonnet, 13090 Aix-en-Provence",43.51784,5.43923,0.97,street,Avenue du Pigonnet,13090,Aix-en-Provence,,13001
+13,"Boulevard Gustave Desplaces, 13150 Tarascon",43.80174,4.65873,0.95,street,Boulevard Gustave Desplaces,13150,Tarascon,,13108
 13,"Boulevard des nations unies, 13300 Salon de Provence",43.65182,5.10291,0.96,street,Boulevard des Nations Unies,13300,Salon-de-Provence,,13103
 13,"Carrefour du Griffon, Bât 8, 820 route de la Seds, 13127 Vitrolles",43.43089,5.27339,0.86,street,Route de la seds,13127,Vitrolles,,13117
 13,"Chemin st joseph a ste marthe, 13014 Marseille",43.34280,5.38513,0.75,street,Chemin de saint joseph a sainte marthe,13014,Marseille,,13214
@@ -363,7 +363,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"chemin des Aires Bat A4, 13120 Gardanne",43.45494,5.47871,0.57,street,Les Aires,13120,Gardanne,,13041
 13,"place des Vents Provencaux, 13140 Miramas",43.59254,5.00889,0.96,street,Place des Vents Provencaux,13140,Miramas,,13063
 13,"rue Flisi Zac de Mallebarge, 13230 Port-Saint-Louis-du-Rhône",43.39097,4.81013,0.73,street,Rue du Malebarge,13230,Port-Saint-Louis-du-Rhône,,13078
-13,"rue Gustave Desplaces, 13150 Tarascon",43.80174,4.65873,0.71,street,Boulevard Gustave Desplaces,13150,Tarascon,,13108
 13,"rue abbé Couture, 13140 Miramas",43.58527,5.00549,0.97,street,Rue Abbé Couture,13140,Miramas,,13063
 13,rue de la République 13110 Port-de-Bouc,43.40282,4.98178,0.97,street,Rue de la République,13110,Port-de-Bouc,,13077
 13,"rue des Romarins Res J.Moulin, 13310 Saint-Martin-de-Crau",43.64110,4.81755,0.74,street,Rue des Romarins,13310,Saint-Martin-de-Crau,,13097
