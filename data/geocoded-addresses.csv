@@ -3731,7 +3731,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"Hôpital Louis Mourier, 178 rue des Renouillers, 92700 COLOMBES",48.92345,2.23602,0.98,housenumber,Rue des Renouillers,92700,Colombes,,92025
 92,"Immeuble Le Colbert, 92350 LE PLESSIS-ROBINSON",48.78407,2.26800,0.73,street,Rue Colbert,92350,Le Plessis-Robinson,,92060
 93,"1 bis, rue du Plouich, 93200 Saint-Denis",48.94311,2.38217,0.90,housenumber,Rue du Plouich,93200,Saint-Denis,Saint-Denis,93066
-93,"1 ter, rue Saint-Louis, 93250 Villemomble",48.88816,2.51001,0.90,housenumber,Rue Saint Louis,93250,Villemomble,,93077
 93,"1, avenue Jules Ferry, 93420 Villepinte",48.95441,2.53663,0.97,housenumber,Avenue Jules Ferry,93420,Villepinte,,93078
 93,"1, avenue de Bellevue, 93220 Gagny",48.88523,2.55609,0.90,street,Avenue de Bellevue,93220,Gagny,,93032
 93,"1, avenue de la Source, 93700 Drancy",48.91815,2.45100,0.96,housenumber,Avenue De La Source,93700,Drancy,,93029
@@ -3739,7 +3738,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"1, place Youri Gagarine, 93200 Saint-Denis",48.93162,2.38178,0.97,housenumber,Place Youri Gagarine,93200,Saint-Denis,Saint-Denis,93066
 93,"1, rue Cabanis - 75014 Paris",48.83023,2.34045,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
 93,"1, rue Chaptal prolongée, 93800 Épinay-sur-Seine",48.95020,2.32170,0.96,housenumber,Rue Chaptal Prolongée,93800,Épinay-sur-Seine,,93031
-93,"1, rue Eugénie Cotton, 93420 Villepinte",48.95644,2.54668,0.96,housenumber,Rue Eugénie Cotton,93420,Villepinte,,93078
 93,"1, rue Lépine, 93500 Pantin",48.89429,2.41990,0.97,housenumber,Rue Lépine,93500,Pantin,,93055
 93,"1, rue de la Pointe, 93230 Romainville",48.89322,2.43896,0.96,housenumber,Rue de la Pointe,93230,Romainville,,93063
 93,"1, rue de la vieille Mer, 93240 Stains",48.95351,2.39465,0.97,housenumber,Rue de la Vieille Mer,93240,Stains,,93072
@@ -3750,9 +3748,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"100, rue Lavoisier, 93110 Rosny-sous-Bois",48.86159,2.49119,0.97,housenumber,Rue Lavoisier,93110,Rosny-sous-Bois,,93064
 93,"104, avenue du Maréchal Foch, 93360 Neuilly-Plaisance",48.85994,2.51416,0.97,housenumber,Avenue du Maréchal Foch,93360,Neuilly-Plaisance,,93049
 93,"105/107, avenue Aristide Briand, 93190 Livry-Gargan",48.91313,2.52359,0.90,housenumber,Avenue Aristide Briand,93190,Livry-Gargan,,93046
+93,"11 rue Roger Salengro, 93700 Drancy",48.92087,2.44057,0.98,housenumber,Rue Roger Salengro,93700,Drancy,,93029
 93,"11, allée des Marronniers, 93380 Pierrefitte-sur-Seine",48.96381,2.36939,0.97,housenumber,Allée des Marronniers,93380,Saint-Denis,Pierrefitte-sur-Seine,93066
 93,"110, avenue du président, Salvador Allende, 93100 Montreuil",48.87372,2.46078,0.98,housenumber,Avenue du President Salvador Allende,93100,Montreuil,,93048
-93,"112, rue Roger Salengro, 93700 Drancy",48.91819,2.43764,0.87,street,Rue Roger Salengro,93700,Drancy,,93029
 93,"12, chemin du moulin Basset, 93200 Saint-Denis",48.93392,2.37693,0.97,housenumber,Chemin du Moulin Basset,93200,Saint-Denis,Saint-Denis,93066
 93,"12, rue de la Ferme, 93000 Bobigny",48.91103,2.43620,0.97,housenumber,Rue de la Ferme,93000,Bobigny,,93008
 93,"12, rue Émile Beaufils, 93100 Montreuil",48.87118,2.45384,0.98,housenumber,Rue Emile Beaufils,93100,Montreuil,,93048
@@ -3772,22 +3770,20 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"158, rue Roger Salengro, 93140 Bondy",48.89509,2.47673,0.98,housenumber,Rue Roger Salengro,93140,Bondy,,93010
 93,"16, avenue Jean Jaurès, 93800 Épinay-sur-Seine",48.95380,2.31683,0.97,housenumber,Avenue Jean Jaurès,93800,Épinay-sur-Seine,,93031
 93,"16, avenue du Général Leclerc, 93120 La Courneuve",48.92646,2.37914,0.97,housenumber,Avenue du Général Leclerc,93120,La Courneuve,,93027
-93,"16, avenue du Maréchal Juin, 93260 Les Lilas",48.88008,2.42185,0.97,housenumber,Avenue du Maréchal Juin,93260,Les Lilas,,93045
 93,"16, rue Berlioz, 93000 Bobigny",48.90517,2.45664,0.78,housenumber,Rue Hector Berlioz,93000,Bobigny,,93008
 93,"16, rue du Breuil, 93140 Bondy",48.90326,2.47597,0.97,housenumber,Rue du Breuil,93140,Bondy,,93010
 93,"167, rue de Paris, 93260 Les Lilas",48.88072,2.41903,0.97,housenumber,Rue de Paris,93260,Les Lilas,,93045
 93,"17, allée des Roses, 93130 Noisy-le-Sec",48.88497,2.45681,0.96,housenumber,Allee des Roses,93130,Noisy-le-Sec,,93053
-93,"17, rue Carnot, 93230 Romainville",48.88489,2.43774,0.97,housenumber,Rue Carnot,93230,Romainville,,93063
 93,"17, rue Charles Tillon, 93300 Aubervilliers",48.91824,2.39324,0.90,street,Rue Charles Tillon,93300,Aubervilliers,,93001
 93,"18, avenue de Verdun, 93130 Noisy-le-Sec",48.89567,2.45623,0.97,housenumber,Avenue de Verdun,93130,Noisy-le-Sec,,93053
 93,"18, avenue du Général Leclerc, 93120 La Courneuve",48.92642,2.37942,0.97,housenumber,Avenue du Général Leclerc,93120,La Courneuve,,93027
 93,"18, rue de l’Avenir, 93800 Épinay-sur-Seine",48.95581,2.32973,0.97,housenumber,Rue de l'Avenir,93800,Épinay-sur-Seine,,93031
 93,"19, avenue du Général de Gaulle, 93440 Dugny",48.94896,2.41453,0.96,housenumber,Avenue du Général de Gaulle,93440,Dugny,,93030
 93,"19, rue Desportes, 93400 Saint-Ouen",48.90248,2.34740,0.75,housenumber,Rue Desportes,93400,Saint-Ouen-sur-Seine,,93070
-93,"19/21, rue Victor Beausse, 93100 Montreuil",48.86714,2.44403,0.90,housenumber,Rue Victor Beausse,93100,Montreuil,,93048
 93,"19/21, rue des Saules, 93800 Épinay-sur-Seine",48.95995,2.31015,0.90,housenumber,Rue des Saules,93800,Épinay-sur-Seine,,93031
 93,"197, boulevard de Strasbourg, 93600 Aulnay-sous-Bois",48.91841,2.47995,0.98,housenumber,Boulevard de Strasbourg,93600,Aulnay-sous-Bois,,93005
 93,"198, rue de Rosny, 93100 Montreuil",48.86787,2.45890,0.98,housenumber,Rue de Rosny,93100,Montreuil,,93048
+93,"198-200 boulevard de la Boissière, 93100 Montreuil",48.87694,2.46437,0.91,housenumber,Boulevard de la Boissière,93100,Montreuil,,93048
 93,"2, Galerie François Truffaut, 93300 Aubervilliers",48.91480,2.39973,0.96,housenumber,Galerie Francois Truffaut,93300,Aubervilliers,,93001
 93,"2, avenue Aimé Césaire, 93500 Pantin",48.91434,2.41156,0.96,housenumber,Avenue Aimé Césaire,93500,Pantin,,93055
 93,"2, avenue Romain Rolland, 93200 Saint-Denis",48.93724,2.37313,0.98,housenumber,Avenue Romain Rolland,93200,Saint-Denis,Saint-Denis,93066
@@ -3800,10 +3796,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"2/8, rue Albert Dhalenne, 93400 Saint-Ouen",48.91692,2.32904,0.75,housenumber,Rue Albert Dhalenne,93400,Saint-Ouen-sur-Seine,,93070
 93,"20, rue de Toul, 93200 Saint-Denis",48.93193,2.35810,0.97,housenumber,Rue de Toul,93200,Saint-Denis,Saint-Denis,93066
 93,"202, avenue Jean Jaurès, 93330 Neuilly-sur-Marne",48.86242,2.54951,0.97,housenumber,Avenue Jean Jaures,93330,Neuilly-sur-Marne,,93050
-93,"203/213, rue Paul Vaillant-Couturier, 93000 Bobigny",48.90778,2.45219,0.78,housenumber,Avenue Paul Vaillant-Couturier,93000,Bobigny,,93008
+93,"203/213 rue Paul Vaillant Couturier, 93000 Bobigny",48.90778,2.45219,0.78,housenumber,Avenue Paul Vaillant-Couturier,93000,Bobigny,,93008
 93,"209, avenue des Nations, 93290 Tremblay-en-France",48.98114,2.51921,0.96,housenumber,Avenue des Nations,93290,Tremblay-en-France,,93073
 93,"21, rue de la République, 93200 Saint-Denis",48.93605,2.35666,0.98,housenumber,Rue de la République,93200,Saint-Denis,Saint-Denis,93066
 93,"21/29, route de la Poterie, 93200 Saint-Denis",48.94396,2.34690,0.72,street,Rue de la Poterie,93200,Saint-Denis,Saint-Denis,93066
+93,"22 Avenue Albert Einstein, 93150 Le Blanc-Mesnil",48.94401,2.47234,0.97,housenumber,Avenue Albert Einstein,93150,Le Blanc-Mesnil,,93007
 93,"22, rue Henri Barbusse, 93300 Aubervilliers",48.90315,2.38884,0.98,housenumber,Rue Henri Barbusse,93300,Aubervilliers,,93001
 93,"23, avenue de Rosny, 93130 Noisy-le-Sec",48.88783,2.47159,0.98,housenumber,Avenue de Rosny,93130,Noisy-le-Sec,,93053
 93,"23, rue Delizy, 93500 Pantin",48.89546,2.40956,0.97,housenumber,Rue Delizy,93500,Pantin,,93055
@@ -3843,16 +3840,16 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"35, rue Formagne, 93500 Pantin",48.89266,2.42224,0.97,housenumber,Rue Formagne,93500,Pantin,,93055
 93,"36, avenue Paul Vaillant-Couturier, 93240 Stains",48.95269,2.38187,0.97,housenumber,Avenue Paul Vaillant-Couturier,93240,Stains,,93072
 93,"36, rue Trévet, 93300 Aubervilliers",48.90573,2.39302,0.97,housenumber,Rue Trevet,93300,Aubervilliers,,93001
+93,"4 rue de l'Union, 93130 Noisy-le-Sec",48.89484,2.45969,0.97,housenumber,Rue de l'Union,93130,Noisy-le-Sec,,93053
 93,"4, allée de la Pérouse, 93270 Sevran",48.94611,2.51922,0.88,housenumber,Allée la Perouse,93270,Sevran,,93071
 93,"4, avenue des Chèvrefeuilles, 93220 Gagny",48.88929,2.54544,0.97,housenumber,Avenue des Chèvrefeuilles,93220,Gagny,,93032
 93,"4, cours de la République, 93140 Bondy",48.90248,2.48030,0.97,housenumber,Cours de la République,93140,Bondy,,93010
+93,"4, rue Franklin 93200 Saint-Denis",48.93518,2.35549,0.97,housenumber,Rue Franklin,93200,Saint-Denis,Saint-Denis,93066
 93,"4, rue Franklin, 93200 Saint-Denis",48.93518,2.35549,0.97,housenumber,Rue Franklin,93200,Saint-Denis,Saint-Denis,93066
 93,"4, rue de la Pochette, 93000 Bobigny",48.91241,2.44441,0.97,housenumber,Rue de la Pochette,93000,Bobigny,,93008
-93,"4, rue de l’Union, 93130 Noisy-le-Sec",48.89484,2.45969,0.97,housenumber,Rue de l'Union,93130,Noisy-le-Sec,,93053
 93,"4, rue du Général Donzelot, 93330 Neuilly-sur-Marne",48.85837,2.54262,0.97,housenumber,Rue du General Donzelot,93330,Neuilly-sur-Marne,,93050
-93,"4, rue du Lieutenant Thomas, 93170 Bagnolet",48.85974,2.41940,0.97,housenumber,Rue du Lieutenant Thomas,93170,Bagnolet,,93006
+93,"41 rue Delizy, Immeuble Le Diamant - 2ème étage, 93500 Pantin",48.89729,2.40773,0.97,housenumber,Rue Delizy,93500,Pantin,,93055
 93,"41, avenue de Verdun, 93140 Bondy",48.90338,2.49242,0.97,housenumber,Avenue de Verdun,93140,Bondy,,93010
-93,"41, rue Delizy, 93500 Pantin",48.89729,2.40773,0.97,housenumber,Rue Delizy,93500,Pantin,,93055
 93,"42, avenue du Maréchal Leclerc, 93190 Livry-Gargan",48.92040,2.53967,0.97,housenumber,Avenue du Maréchal Leclerc,93190,Livry-Gargan,,93046
 93,"43, rue Jean Jaurès, 93200 Saint-Denis",48.93642,2.36160,0.97,housenumber,Rue Jean Jaurès,93200,Saint-Denis,Saint-Denis,93066
 93,"45, rue Richard Gardebled, 93110 Rosny-sous-Bois",48.87600,2.48400,0.97,housenumber,Rue Richard Gardebled,93110,Rosny-sous-Bois,,93064
@@ -3903,6 +3900,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"8/10, allée du Glacis, 93160 Noisy-le-Grand",48.83869,2.57475,0.92,housenumber,Allee du Glacis,93160,Noisy-le-Grand,,93051
 93,"8/10, rue Henri Becquerel, 93270 Sevran",48.94320,2.52777,0.84,street,Rue Henri Becquerel,93270,Sevran,,93071
 93,"8/10, rue Pierre Boudet, 93100 Montreuil",48.86073,2.46859,0.66,housenumber,Rue Pierre Curie,93100,Montreuil,,93048
+93,"81 avenue Jean Jaurès, 93110 Rosny-sous-Bois",48.86649,2.48708,0.98,housenumber,Avenue Jean Jaurès,93110,Rosny-sous-Bois,,93064
 93,"81, avenue Jean Jaurès, 93110 Rosny-sous-Bois",48.86649,2.48708,0.98,housenumber,Avenue Jean Jaurès,93110,Rosny-sous-Bois,,93064
 93,"83, rue Anatole France, 93120 La Courneuve",48.92181,2.40297,0.97,housenumber,Rue Anatole France,93120,La Courneuve,,93027
 93,"84, rue Paul et Camille Thomoux, 93330 Neuilly-sur-Marne",48.86248,2.53024,0.98,housenumber,Rue Paul et Camille Thomoux,93330,Neuilly-sur-Marne,,93050
@@ -3922,6 +3920,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"Avenue du Général de Gaulle, 93110 Rosny-sous-Bois",48.87999,2.47771,0.97,street,Avenue du Général de Gaulle,93110,Rosny-sous-Bois,,93064
 93,"Boulevard Robert Ballanger, 93600 Aulnay-sous-Bois",48.95842,2.48874,0.96,street,Boulevard Robert Ballanger,93600,Aulnay-sous-Bois,,93005
 93,"Bâtiment Urgences - niveau 1, 2, rue du Docteur Delafontaine, 93200 Saint-Denis",48.93617,2.37259,0.82,housenumber,Rue du Docteur Delafontaine,93200,Saint-Denis,Saint-Denis,93066
+93,"CHI R.Ballanger, Bd R. Ballanger, 93602 Aulnay S/Bois Cedex",48.95879,2.48851,0.47,street,Parc Robert Ballanger,93600,Aulnay-sous-Bois,,93005
+93,CHI Robert Ballanger-bat 7-1er étage-936002 Aulnay-sous-Bois,48.95879,2.48851,0.59,street,Parc Robert Ballanger,93600,Aulnay-sous-Bois,,93005
 93,"Hôpital Sainte-Anne, 1, rue Cabanis - 75014 Paris",48.83023,2.34045,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
 93,"Mail des trois Rivières, 93240 Stains",48.95125,2.39393,0.96,street,Mail des Trois Rivières,93240,Stains,,93072
 93,"Ouverture prévue début 2023, 93200 Saint-Denis",,,0.00,,,,,,

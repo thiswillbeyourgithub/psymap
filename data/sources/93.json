@@ -71,5 +71,108 @@
     "pinned": "archive",
     "sha256": "ac7323077b006dd98381bb12a72c40621dd1bcc65d9bcdf96bd21924cf04a133",
     "file": "eps-ville-evrard-93i04-2026.html"
+  },
+  "ght-gpne-psychiatrie-a-93g07": {
+    "note": "GHT Grand Paris Nord-Est page of the 93G07 adult sector (sitemap lastmod 16 June 2026; the capture of that morning has the same CMP lines): the Eugénie Cotton CMP of Villepinte is now in building 8 of the CHI Robert Ballanger, 01 49 36 73 59, in place of the 2022 guide's 1 rue Eugénie Cotton line.",
+    "name": "Page « Psychiatrie A, secteur 93G07 (Aulnay-sous-Bois, Villepinte) », GHT Grand Paris Nord-Est, juin 2026",
+    "title": "GHT Grand Paris Nord-Est, psychiatrie A (93G07)",
+    "edition": "juin 2026",
+    "url": "https://www.ght-gpne.fr/service/psychiatrie-a-secteur-93g07-aulnay-sous-bois-villepinte/",
+    "archive": "https://web.archive.org/web/20260616091857id_/https://www.ght-gpne.fr/service/psychiatrie-a-secteur-93g07-aulnay-sous-bois-villepinte/",
+    "pinned": "archive",
+    "sha256": "d5355cea5e4578b1c30c78b4f75ac6da112ff55fac707471e812df34a925124e",
+    "file": "ght-gpne-psychiatrie-a-93g07-2026.html",
+    "first": true,
+    "drops": {
+      "93G07": [
+        "CMP"
+      ]
+    }
+  },
+  "ght-gpne-pedopsychiatrie-93i04": {
+    "note": "GHT Grand Paris Nord-Est page of the 93I04 child sector (sitemap lastmod 7 December 2026, later than its last capture): the Le Blanc-Mesnil CMP « La Maison » and the CATTP La Pirouette (01 82 37 23 40, the phone of the 2022 guide's CATTP l'Iliade) are at 22 avenue Albert Einstein, and the Tremblay-en-France CMP in building 7 of the CHI Robert Ballanger. The page prints the hospital's postcode 936002.",
+    "name": "Page « Pédopsychiatrie » (93I04), GHT Grand Paris Nord-Est, décembre 2026",
+    "title": "GHT Grand Paris Nord-Est, pédopsychiatrie (93I04)",
+    "edition": "décembre 2026",
+    "url": "https://www.ght-gpne.fr/service/pedopsychiatrie/",
+    "archive_pending": true,
+    "sha256": "32f7aeb74f43506afb5ab6d70662123f90a552b90641c425ea1889a0775b1858",
+    "file": "ght-gpne-pedopsychiatrie-93i04-2026.html",
+    "first": true,
+    "drops": {
+      "93I04": [
+        "CMP Enfants Le Blanc-Mesnil Centre hospitalier intercommunal Robert Ballanger",
+        "CATTP Enfants l’Iliade Centre hospitalier intercommunal Robert Ballanger",
+        "CMP Enfants Tremblay-en-France"
+      ]
+    }
+  },
+  "ch-stdenis-pedopsychiatrie-93i01": {
+    "note": "CH de Saint-Denis page of its child psychiatry (undated, consulted December 2026, same text as the May 2025 capture): one line, 01 48 20 07 63, for the Casanova CMP, the post-traumatic stress consultation and the Marronniers day centre at 4 rue Franklin, in place of the 2022 guide's 01 48 20 95 88 for the consultation. The guide's CMP Franklin, same address and line, is the page's CMP Casanova.",
+    "name": "Page « Pédopsychiatrie », Centre hospitalier de Saint-Denis, consultée en décembre 2026",
+    "title": "Centre hospitalier de Saint-Denis, pédopsychiatrie (93I01)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-stdenis.fr/service-de-soins/pedopsychiatrie-addictologie/pedopsychiatrie",
+    "archive": "https://web.archive.org/web/20250517160053id_/https://www.ch-stdenis.fr/service-de-soins/pedopsychiatrie-addictologie/pedopsychiatrie",
+    "pinned": "archive",
+    "sha256": "b9e1b67e97ca1e99f418a609ad44a387c2feb76e76140332112c4a59a63c97c2",
+    "file": "ch-stdenis-pedopsychiatrie-93i01-2026.html",
+    "first": true,
+    "drops": {
+      "93I01": [
+        "Consultation post-traumatique"
+      ]
+    }
+  },
+  "eps-ville-evrard-93i02-unites": {
+    "note": "EPS de Ville-Evrard page of the 93I02 child sector (updated 29 January 2026): the Drancy CMP-CATTG is at 11 rue Roger Salengro, not 112 as in the 2022 guide.",
+    "name": "Page « Secteur 93I02 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur infanto-juvénile 93I02",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/infanto-juvenile/i02",
+    "archive": "https://web.archive.org/web/20260713035826id_/https://www.eps-ville-evrard.fr/secteurs/infanto-juvenile/i02",
+    "pinned": "archive",
+    "sha256": "5c752caed010e1415406bdc34858671d8966be5f10a85c6a2ed19c3fc98fa2f2",
+    "file": "eps-ville-evrard-93i02-2026.html",
+    "first": true
+  },
+  "eps-ville-evrard-93i03-unites": {
+    "note": "EPS de Ville-Evrard page of the 93I03 child sector (updated 29 January 2026): the Montreuil CMP, La Nacelle, the day hospitals La Comète (formerly Régis, same phone) and UPI D'API are at 198-200 boulevard de la Boissière in Montreuil. The 2024 activity report (page 37) says the unified Montreuil CMP now takes the requests of Montreuil, Romainville, Bagnolet and Les Lilas, whose CMPs the page no longer lists: they are dropped, and the Bobigny, Noisy-le-Sec and Pantin centres (same names in the 2022 guide) come from this page.",
+    "name": "Page « Secteur 93I03 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur infanto-juvénile 93I03",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/infanto-juvenile/i03",
+    "archive": "https://web.archive.org/web/20260813153146id_/https://www.eps-ville-evrard.fr/secteurs/infanto-juvenile/i03",
+    "pinned": "archive",
+    "sha256": "864ed6f1ca1366114cb5c54bb6c86ba4980c2c17d8b29cd1522d091f62f51e0a",
+    "file": "eps-ville-evrard-93i03-2026.html",
+    "first": true,
+    "drops": {
+      "93I03": [
+        "CMP",
+        "CMP et CATTP",
+        "CMP et CATTP - Centre de jour",
+        "La Nacelle Unité d’hospitalisation à temps plein UHTP, HJ et CATTP Classe passerelle EPS Ville-Évrard",
+        "HJ Régis EPS Ville-Évrard",
+        "HJ UPID API EPS Ville-Évrard"
+      ]
+    }
+  },
+  "eps-ville-evrard-93i05-unites": {
+    "note": "EPS de Ville-Evrard page of the 93I05 child sector (updated 29 January 2026): the Rosny-sous-Bois CMP (01 48 94 55 83) serves Rosny-sous-Bois and Villemomble, its CATTG has 01 45 28 57 14, and the Villemomble address of the 2022 guide's CMP (1 ter rue Saint-Louis) now only hosts the parents-babies unit HESTIA: that CMP is dropped.",
+    "name": "Page « Secteur 93I05 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur infanto-juvénile 93I05",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/infanto-juvenile/i05",
+    "archive": "https://web.archive.org/web/20260813143247id_/https://www.eps-ville-evrard.fr/secteurs/infanto-juvenile/i05",
+    "pinned": "archive",
+    "sha256": "3109b814881386f0ce91b4be5d5f93d1fc6d2bec1c212a215d7ea11c1c88fec4",
+    "file": "eps-ville-evrard-93i05-2026.html",
+    "first": true,
+    "drops": {
+      "93I05": [
+        "CMP"
+      ]
+    }
   }
 }
