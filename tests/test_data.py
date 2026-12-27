@@ -25,11 +25,21 @@ from transcribed_cmps import read_transcribed_cmps
 
 STREET_LABEL, STREET_COMMUNE, STREET_QUAL, STREET_RANGES, STREET_ADULT, STREET_CHILD, STREET_PAGE = range(7)
 
-# Official communes the guides do not list, checked by hand.
-# Wy-dit-Joli-Village (95): missing from the commune index of the 95 guide.
+# Official communes the guides do not list, checked by hand, that no other
+# official document gives both sectors of (commune_checks.fill_absent).
 # Hargicourt (02): missing from the adult tables of the HdF arrêté (see
 # tests/test_hdf_parser.py ONE_KIND_ONLY).
-ABSENT_FROM_GUIDES = {"95690", "02370"}
+ABSENT_FROM_GUIDES = {"02370"}
+# Wy-dit-Joli-Village (95): missing from the commune index of the 95 guide,
+# its adult sector from the adult ARS Île-de-France tool, its child one from
+# the infanto-juvenile one.
+FILLED = {"95690": ("ars-idf-adultes", "ars-idf-ij")}
+
+
+def from_guide(c: dict) -> bool:
+    """A commune of a Psycom guide (no "g") or of the HdF arrêté, not one
+    the guides leave out given its sectors by other documents (FILLED)."""
+    return c.get("g") in (None, "hdf-arrete")
 
 # Minimum rows on every index page except the last one of each index. Real
 # values (2026-12 build): Paris street index 78-95 rows per page, Saint-Denis
@@ -76,7 +86,7 @@ def street_rows_per_page(data: dict) -> dict[str, collections.Counter]:
 def commune_rows_per_page(data: dict) -> dict[str, collections.Counter]:
     """{dept: Counter({pdf page: number of commune index rows})}."""
     out: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
-    for c in data["communes"]:
+    for c in filter(from_guide, data["communes"]):
         for p in c["parts"]:
             out[c["d"]][p["page"]] += 1
     return out
@@ -238,7 +248,10 @@ def test_every_commune_resolves_to_sectors(data: dict) -> None:
             missing.append(c["insee"])
         for p in c["parts"]:
             assert p["a"] in data["sectors"] and p["c"] in data["sectors"], (c["name"], p)
-            assert isinstance(p["page"], int) and p["page"] > 0, (c["name"], p)
+            if from_guide(c):
+                assert isinstance(p["page"], int) and p["page"] > 0, (c["name"], p)
+            else:
+                assert (c["g"], p["gc"]) == FILLED[c["insee"]], (c["name"], p)
     assert set(missing) == ABSENT_FROM_GUIDES
 
 

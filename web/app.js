@@ -363,7 +363,9 @@ function approxHtml(v) {
 /**
  * Source links of a commune part. A Psycom guide gives both sectors on one
  * index page (`page`); the Hauts-de-France arrêté has one table per age,
- * so the adult sector is on `page` and the child one on `pc`.
+ * so the adult sector is on `page` and the child one on `pc`. A commune
+ * absent from the map whose ages come from two documents
+ * (commune_checks.fill_absent) cites the child one in `gc`.
  * @example partSources({d: "60", g: "hdf-arrete"}, {page: 38, pc: 122})
  *   // two links: "Secteur adulte : arrêté ..., page 38 du PDF", "Secteur enfant : ..., page 122 du PDF"
  */
@@ -371,7 +373,7 @@ function partSources(c, p) {
   // A former commune kept next to a street table (Lomme in Lille) has its own source.
   const s = p.g ?? src(c);
   if (p.pc === undefined) return srcLink(s, p.page, "Secteurs de la commune");
-  return `${showKind("a") ? srcLink(s, p.page, "Secteur adulte de la commune") : ""}${showKind("c") ? srcLink(s, p.pc, "Secteur enfant de la commune") : ""}`;
+  return `${showKind("a") ? srcLink(s, p.page, "Secteur adulte de la commune") : ""}${showKind("c") ? srcLink(p.gc ?? s, p.pc, "Secteur enfant de la commune") : ""}`;
 }
 
 /**

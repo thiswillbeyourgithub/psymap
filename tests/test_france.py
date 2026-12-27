@@ -108,8 +108,10 @@ def test_every_record_has_an_online_link(france: dict) -> None:
                 assert p["page"].isdigit() and p["pc"].isdigit(), (c["insee"], p)
             elif c["g"] in CHECK_SOURCES | TOOL_SOURCES:
                 # A commune absent from the map (commune_checks.fill_absent):
-                # the page, row or name of the document giving its sectors.
-                assert p["page"], (c["insee"], p)
+                # the page, row or name of the document giving its sectors,
+                # and of the one giving its child sector if another ("gc");
+                # page 0 for a web page (Arcey, 21018).
+                assert p["page"] != "" and p.get("gc", c["g"]) in CHECK_SOURCES | TOOL_SOURCES, (c["insee"], p)
             else:
                 assert INSEE_RE.fullmatch(p["page"]), (c["insee"], p)
     for code, s in france["sectors"].items():
@@ -151,6 +153,11 @@ def test_absent_communes_take_official_sectors(france: dict) -> None:
     assert by_insee["62847"]["parts"] == [{"label": "Verquigneul", "part": "", "a": "62G12", "c": "62I04", "page": 65, "pc": 142}]
     assert by_insee["01096"]["parts"][0]["page"] == "chaveyriat"
     assert "pc" not in by_insee["01096"]["parts"][0]
+    # Arcey (21018): its adult sector on one PTSM 21 page, its child one on
+    # another, cited in "gc".
+    assert by_insee["21018"]["g"] == "ptsm21-quetigny-p1"
+    assert by_insee["21018"]["parts"][0]["gc"] == "ptsm21-petits-pas-p1"
+    assert {x[1] for x in by_insee["21018"]["chk"]} == {"ptsm21-quetigny-p1", "ptsm21-petits-pas-p1"}
 
 
 def test_every_sector_is_used(france: dict) -> None:

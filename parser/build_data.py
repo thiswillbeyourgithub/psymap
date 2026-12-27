@@ -153,7 +153,9 @@ stay small because the whole file is loaded by the browser:
          "parts": [{"label": "Saint-Denis (sud)", "part": "sud",
                     "a": "93G03", "c": "93I01", "page": 219}]},
         # Oise: the adult and child sectors are on different pages of the
-        # arrêté, "pc" is the page of the child one
+        # arrêté, "pc" is the page of the child one; "gc" the key in
+        # "guides" of a child sector taken from another document
+        # (commune_checks.fill_absent)
         {"d": "60", "g": "hdf-arrete", "name": "Beauvais", ...,
          "parts": [{"label": "Beauvais", "part": "", "a": "60G01",
                     "c": "60I01", "page": 38, "pc": 117}]}
@@ -210,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.561.0"
+__version__ = "0.562.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the

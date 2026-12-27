@@ -98,8 +98,9 @@ test("old commune name resolves through its alias", () => {
 });
 
 test("commune absent from the guides is still found", () => {
-  const r = search(idx, "wy dit joli");
-  assert.equal(r.communes[0].insee, "95690");
+  // Hargicourt: no adult row in the HdF arrêté (tests/test_data.py ABSENT_FROM_GUIDES).
+  const r = search(idxFr, "hargicourt");
+  assert.equal(r.communes[0].insee, "02370");
   assert.equal(r.communes[0].parts.length, 0);
 });
 

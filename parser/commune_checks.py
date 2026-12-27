@@ -747,9 +747,11 @@ def fill_absent(*, entries: list[dict], docs: dict[str, dict[str, dict[str, list
     About forty communes have no ANAP row (data/anap-zones.csv), e.g.
     Verquigneul (62847), which the Hauts-de-France arrêté puts in 62G12
     (page 65) and 62I04 (page 142). The part cites the first document giving
-    both ages ("g", like an Oise commune of the arrêté); a commune whose
-    documents give one age only, or two sectors of an age, stays without
-    parts. Every document giving a sector of the commune confirms it
+    both ages ("g", like an Oise commune of the arrêté), else the first
+    giving the adult sector ("g", "page") and the first giving the child one
+    ("gc", "pc"), e.g. Arcey (21018), on one PTSM 21 page as 21G04 and on
+    another as 21I02. A commune whose documents give one age only, or two
+    sectors of an age, stays without parts. Every document giving a sector of the commune confirms it
     ("chk", as in cross_check, hospital-level rows left out): the commune
     has no map to check, its department can still reach tier "ok"
     (coverage.py).
@@ -761,11 +763,16 @@ def fill_absent(*, entries: list[dict], docs: dict[str, dict[str, dict[str, list
     >>> docs = {"tool": {"62848": {"a": [("62G12", "7")]}},
     ...         "hdf-arrete": {"62847": {"a": [("62G12", 65)], "c": [("62I04", 142)]}, "62848": {"c": [("62I04", 142)]}}}
     >>> fill_absent(entries=entries, docs=docs, codes={"62G12", "62I04"})
-    ['62847']
-    >>> entries[0]["g"], entries[0]["parts"], entries[1]["parts"]
-    ('hdf-arrete', [{'label': 'Verquigneul', 'part': '', 'a': '62G12', 'c': '62I04', 'page': 65, 'pc': 142}], [])
+    ['62847', '62848']
+    >>> entries[0]["g"], entries[0]["parts"]
+    ('hdf-arrete', [{'label': 'Verquigneul', 'part': '', 'a': '62G12', 'c': '62I04', 'page': 65, 'pc': 142}])
     >>> entries[0]["chk"]
     [['a', 'hdf-arrete', 65], ['c', 'hdf-arrete', 142]]
+
+    Verquin, its adult sector from the tool, its child one from the arrêté:
+
+    >>> entries[1]["g"], entries[1]["parts"]
+    ('tool', [{'label': 'Verquin', 'part': '', 'a': '62G12', 'c': '62I04', 'page': '7', 'pc': 142, 'gc': 'hdf-arrete'}])
 
     Parameters
     ----------
@@ -795,21 +802,27 @@ def fill_absent(*, entries: list[dict], docs: dict[str, dict[str, dict[str, list
                 logger.info(f"no sectors for {e['name']} ({e['insee']}), absent from the map: documents give {found}")
             continue
         sector = {k: next(iter(v)) for k, v in found.items()}
-        # The first document giving both ages, for one source link per part.
+        # The pages of the sectors in each document giving one.
         pages = [
             (key, {kind: [p for code, p in rows if code == sector[kind]] for kind, rows in doc[e["insee"]].items()})
             for key, doc in docs.items()
             if e["insee"] in doc
         ]
+        # The first document giving both ages, else the first giving the
+        # adult sector and the first giving the child one (Arcey 21018: one
+        # PTSM page per sector), each age citing its own document.
         both = [(key, by_kind) for key, by_kind in pages if by_kind.get("a") and by_kind.get("c")]
-        if not both:
-            logger.info(f"no sectors for {e['name']} ({e['insee']}): {sector} come from different documents")
-            continue
-        key, by_kind = both[0]
-        e["g"] = key
-        part = {"label": e["name"], "part": "", **sector, "page": by_kind["a"][0]}
-        # "pc" only for two pages (an arrêté), else the app shows one link.
-        e["parts"].append(part | ({"pc": by_kind["c"][0]} if by_kind["c"][0] != part["page"] else {}))
+        adult_key, adult = both[0] if both else next((key, by_kind) for key, by_kind in pages if by_kind.get("a"))
+        child_key, child = both[0] if both else next((key, by_kind) for key, by_kind in pages if by_kind.get("c"))
+        e["g"] = adult_key
+        part = {"label": e["name"], "part": "", **sector, "page": adult["a"][0]}
+        # "pc" only for two pages (an arrêté, two documents), else the app
+        # shows one link; "gc" only for a child sector of another document.
+        if child_key != adult_key:
+            part |= {"pc": child["c"][0], "gc": child_key}
+        elif child["c"][0] != part["page"]:
+            part["pc"] = child["c"][0]
+        e["parts"].append(part)
         # Its reference is no map but these documents: each confirms the
         # ages it gives (cross_check skipped the commune, without parts).
         e["chk"] = [[kind, key, at[0]] for key, by_kind in pages for kind, at in by_kind.items() if at]

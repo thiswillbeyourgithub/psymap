@@ -141,6 +141,22 @@ def test_filled_communes_are_confirmed() -> None:
     assert "chk" not in other[0]
 
 
+def test_filled_from_two_documents() -> None:
+    """A commune absent from the map whose adult sector is on one document
+    and its child sector on another (Arcey, 21018: two PTSM 21 pages) takes
+    each age from its document, the child one cited in "gc", and both
+    documents confirm it."""
+    entries = [{"insee": "21018", "name": "Arcey", "d": "21", "parts": [], "streets": False}]
+    docs = {
+        "ptsm21-quetigny-p1": {"21018": {"a": [("21G04", 0)]}},
+        "ptsm21-petits-pas-p1": {"21018": {"c": [("21I02", 0)]}},
+    }
+    assert fill_absent(entries=entries, docs=docs, codes={"21G04", "21I02"}) == ["21018"]
+    assert entries[0]["g"] == "ptsm21-quetigny-p1"
+    assert entries[0]["parts"] == [{"label": "Arcey", "part": "", "a": "21G04", "c": "21I02", "page": 0, "pc": 0, "gc": "ptsm21-petits-pas-p1"}]
+    assert entries[0]["chk"] == [["a", "ptsm21-quetigny-p1", 0], ["c", "ptsm21-petits-pas-p1", 0]]
+
+
 def test_spell_names() -> None:
     names = [f"C{i}" for i in range(SHOWN + 2)]
     assert spell_names(names[:1]) == "C0"
