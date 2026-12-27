@@ -426,5 +426,17 @@
     "sha256": "478084d0105b853412f8bfd0e7659682fa8ab34478cc39370cb54e4075517e1e",
     "file": "sante-fr-cattg-esm-lacassagne-lyon-2026.html",
     "keep_finess": true
+  },
+  "arhm-sjd-iris-2024": {
+    "doc": "arhm-sjd-iris-2024: transcribed_cmps.py (Rhône, IRIS of 69G02, p. 1, keep_finess).",
+    "name": "Plaquette « Institut régional d'interventions systémiques (IRIS) », CH Saint Jean de Dieu, juin 2024",
+    "title": "CH Saint Jean de Dieu, plaquette de l'IRIS",
+    "edition": "juin 2024",
+    "url": "https://sjd.fondationarhm.fr/wp-content/uploads/sites/2/2025/10/Plaquette_IRIS-partenaires_juin-2024-3.pdf",
+    "archive": "https://web.archive.org/web/20260808061842id_/https://sjd.fondationarhm.fr/wp-content/uploads/sites/2/2025/10/Plaquette_IRIS-partenaires_juin-2024-3.pdf",
+    "pinned": "archive",
+    "sha256": "50c7912197bff0ec5b44398cd552582360c0efd34214f015a49f605ad8171151",
+    "file": "arhm-sjd-iris-2024.pdf",
+    "keep_finess": true
   }
 }

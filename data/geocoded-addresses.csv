@@ -1912,6 +1912,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 69,11 A rue du 14 juillet 69220 Belleville,46.10631,4.73835,0.89,housenumber,Rue du 14 Juillet,69220,Belleville-en-Beaujolais,Belleville,69019
 69,110 avenue Jean Jaurès 69007 Lyon,45.74300,4.84037,0.98,housenumber,Avenue Jean Jaurès,69007,Lyon,,69387
 69,12 rue de Cuire 69004 Lyon,45.77586,4.83064,0.97,housenumber,Rue de Cuire,69004,Lyon,,69384
+69,13 rue Victor Hugo - 69002 Lyon,45.75572,4.83094,0.97,housenumber,Rue Victor Hugo,69002,Lyon,,69382
 69,"13, rue Victor Hugo, 69002 Lyon 2e",45.75572,4.83094,0.88,housenumber,Rue Victor Hugo,69002,Lyon,,69382
 69,"136, rue Louis Becker, 69100 Villeurbanne",45.76525,4.87742,0.98,housenumber,Rue Louis Becker,69100,Villeurbanne,,69266
 69,162 Grande Rue 69600 Oullins,45.71340,4.80500,0.98,housenumber,Grande Rue,69600,Oullins-Pierre-Bénite,Oullins,69149
