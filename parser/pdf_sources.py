@@ -119,6 +119,7 @@ being reviewed. Each one is parsed by its own module:
 - "mazurelle-hdj-cmp-cattg-adultes-bleu-chevolleau": transcribed_cmps.py (Vendée, web page, keep_finess).
 - "mazurelle-cmp-et-cattg-montaigu": transcribed_cmps.py (Vendée, web page, keep_finess).
 - "mazurelle-cmp-cattg-de-chantonnay": transcribed_cmps.py (Vendée, web page, keep_finess).
+- "mazurelle-cmp-cattg-enfants-la-chataigneraie", "mazurelle-cmp-et-hopital-de-jour-rabelais", "mazurelle-cmp-cattp-et-hopital-de-jour-3", "mazurelle-cmp-cattg-et-hopital-de-jour-le-tricotin", "mazurelle-cmp-et-cattg-le-centre-des-milles-lieux", "mazurelle-cmp-de-sainte-hermine": transcribed_cmps.py (Vendée, web pages, keep_finess).
 - "ch-lvo-sante-mentale-2025": transcribed_cmps.py (Vendée, 85G05, web page).
 - "ch-st-cyr-annuaire-2025": transcribed_cmps.py (Rhône, CH Saint-Cyr pôles G34, G35, I14, web page).
 - "ch-larochelle-psychiatrie-adulte-2026", "ch-larochelle-pedopsychiatrie-2025": transcribed_cmps.py (Charente-Maritime, web pages).
@@ -230,7 +231,9 @@ being reviewed. Each one is parsed by its own module:
 - "cesame-cmp-segre": transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).
 - "cesame-cmp-avrille": transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).
 - "cesame-cmp-doue-en-anjou": transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).
+- "cesame-hdj-lardin-de-musset-2026": transcribed_cmps.py (Maine-et-Loire, web page).
 - "ch-cholet-sante-mentale-adulte": transcribed_cmps.py (Maine-et-Loire, web page).
+- "ch-cholet-pedopsychiatrie-2026": transcribed_cmps.py (Maine-et-Loire, web page).
 - "ch-saumur-pedopsychiatrie": transcribed_cmps.py (Maine-et-Loire, web page).
 - "ch-daumezon-communes-par-secteur", "ch-saumur-communes-secteurs": commune_checks.py (Loire-Atlantique 44G07 to 44G09 and 44I03, the PDF prints G06 to G08 and I03; Maine-et-Loire adults 49G06, 49G07, 49G10; data/commune-checks.csv).
 - "ch-gdaumezon-pole-44g06", "-44g07", "-44g08": transcribed_cmps.py (Loire-Atlantique, web pages).
@@ -317,6 +320,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-sarthe-cmp-cattg-sable-sur-sarthe": transcribed_cmps.py (Sarthe, web page, keep_finess).
 - "epsm-sarthe-cmp-cattg-francoise-dolto-montval-sur-loir": transcribed_cmps.py (Sarthe, web page, keep_finess).
 - "epsm-sarthe-cmp-enfants-mamers": transcribed_cmps.py (Sarthe, web page, keep_finess).
+- "epsm-sarthe-cmp-enfants-sille-2026", "epsm-sarthe-cmp-enfants-la-ferte-bernard-2026": transcribed_cmps.py (Sarthe, web pages, keep_finess).
 - "epsm-aube-cmp-est-bar-sur-aube": transcribed_cmps.py (Aube, web page, keep_finess).
 - "cpa01-cmpij-ferney-voltaire", "cpa01-cmpij-bellegarde", "cpa01-cmpij-oyonnax", "sante-fr-cmp-tournesols-reims-51i03", "sante-fr-cmp-charles-perrault-reims-51i03", "sante-fr-cmpea-jules-guesde-brest-29i01", "sante-fr-cmp-enfants-plouzane-29i01", "ch-blois-pedopsychiatrie", "epsm-aube-cmp-cattg-preludes", "epsm-metz-jury-cmp-devant-les-ponts": transcribed_cmps.py (Ain, Marne, Finistère, Loir-et-Cher, Aube, Moselle, web pages and a leaflet, keep_finess).
 - "epsm-aube-cmp-est-brienne-le-chateau": transcribed_cmps.py (Aube, web page, keep_finess).
@@ -4849,6 +4853,72 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "file": "mazurelle-cmp-cattg-de-chantonnay.html",
         "keep_finess": True,
     },
+    # Vendée, child CMP of La Châtaigneraie, a commune only 85I02 covers.
+    "mazurelle-cmp-cattg-enfants-la-chataigneraie": {
+        "name": "« CMP et CATTG enfants La Châtaigneraie », EPSM de Vendée Georges Mazurelle, page mise à jour en janvier 2026",
+        "title": "EPSM de Vendée Georges Mazurelle, CMP et CATTG enfants La Châtaigneraie",
+        "edition": "page mise à jour en janvier 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-cattg-enfants-la-chataigneraie/",
+        "archive_pending": True,
+        "sha256": "20f9a9544f64163896471d7bab765936da97429c9a45d522abbd565cb435db7f",
+        "file": "mazurelle-cmp-cattg-enfants-la-chataigneraie-2026.html",
+        "keep_finess": True,
+    },
+    # Vendée, child CMP of Fontenay-le-Comte, a commune only 85I02 covers.
+    "mazurelle-cmp-et-hopital-de-jour-rabelais": {
+        "name": "« CMP-CATTG et Hôpital de Jour Rabelais (enfants) », EPSM de Vendée Georges Mazurelle, page mise à jour en mars 2026",
+        "title": "EPSM de Vendée Georges Mazurelle, CMP-CATTG et Hôpital de Jour Rabelais (enfants)",
+        "edition": "page mise à jour en mars 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-et-hopital-de-jour-rabelais/",
+        "archive_pending": True,
+        "sha256": "9f26ee609ccd079ca2a416427f02584a3599c19ce42c9fcbeda357621c1a74b9",
+        "file": "mazurelle-cmp-et-hopital-de-jour-rabelais-2026.html",
+        "keep_finess": True,
+    },
+    # Vendée, child CMP of Luçon, a commune only 85I02 covers.
+    "mazurelle-cmp-cattp-et-hopital-de-jour-3": {
+        "name": "« CMP Le Nautilus », EPSM de Vendée Georges Mazurelle, page mise à jour en mai 2023",
+        "title": "EPSM de Vendée Georges Mazurelle, CMP Le Nautilus",
+        "edition": "page mise à jour en mai 2023",
+        "url": "https://www.ch-mazurelle.fr/cmp-cattp-et-hopital-de-jour-3/",
+        "archive_pending": True,
+        "sha256": "1dbc82b05ae05ecfe66b52b41bbd7aaa5ac49dfd8378c601e049b91579aa6954",
+        "file": "mazurelle-cmp-cattp-et-hopital-de-jour-3-2023.html",
+        "keep_finess": True,
+    },
+    # Vendée, child CMP of Les Herbiers, a commune only 85I03 covers.
+    "mazurelle-cmp-cattg-et-hopital-de-jour-le-tricotin": {
+        "name": "« CMP-CATTG et Hôpital de Jour Le Tricotin », EPSM de Vendée Georges Mazurelle, page mise à jour en janvier 2026",
+        "title": "EPSM de Vendée Georges Mazurelle, CMP-CATTG et Hôpital de Jour Le Tricotin",
+        "edition": "page mise à jour en janvier 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-cattg-et-hopital-de-jour-le-tricotin/",
+        "archive_pending": True,
+        "sha256": "1cd47ba6da649ce25e5b59e0c2d8ecd41be6091707286df499cc4b85d01edd13",
+        "file": "mazurelle-cmp-cattg-et-hopital-de-jour-le-tricotin-2026.html",
+        "keep_finess": True,
+    },
+    # Vendée, child CMP of Aizenay, a commune only 85I03 covers.
+    "mazurelle-cmp-et-cattg-le-centre-des-milles-lieux": {
+        "name": "« CMP-CATTG Le Centre des Mille Lieux », EPSM de Vendée Georges Mazurelle, page mise à jour en janvier 2026",
+        "title": "EPSM de Vendée Georges Mazurelle, CMP-CATTG Le Centre des Mille Lieux",
+        "edition": "page mise à jour en janvier 2026",
+        "url": "https://www.ch-mazurelle.fr/cmp-et-cattg-le-centre-des-milles-lieux/",
+        "archive_pending": True,
+        "sha256": "8ea6f9fb8e863866c53b5e0dd2598969b85afd01e69e5fa1a20d3f75bcea692a",
+        "file": "mazurelle-cmp-et-cattg-le-centre-des-milles-lieux-2026.html",
+        "keep_finess": True,
+    },
+    # Vendée, adult CMP of Sainte-Hermine (Saint-Jean-d'Hermine), a commune only 85G06 covers.
+    "mazurelle-cmp-de-sainte-hermine": {
+        "name": "« CMP de Sainte-Hermine », EPSM de Vendée Georges Mazurelle, page mise à jour en juin 2017",
+        "title": "EPSM de Vendée Georges Mazurelle, CMP de Sainte-Hermine",
+        "edition": "page mise à jour en juin 2017",
+        "url": "https://www.ch-mazurelle.fr/cmp-de-sainte-hermine/",
+        "archive_pending": True,
+        "sha256": "2a8419dbf38e425a1fc27b617c3c9fef0050a47dd09ac2b99f07b93766f27379",
+        "file": "mazurelle-cmp-de-sainte-hermine-2017.html",
+        "keep_finess": True,
+    },
     # Vendée, CH Loire Vendée Océan, page "Santé Mentale": its three adult CMPs
     # with address and phone; the CH is the only establishment of 85G05. Web page.
     "ch-lvo-sante-mentale-2025": {
@@ -6205,6 +6275,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "865f2a51c861d8b8176260bada20ffc9bb9a16b8c21d3e5708c19030809ef797",
         "file": "ch-cholet-sante-mentale-adulte-2026.html",
     },
+    # Maine-et-Loire, child units of the "secteur de Cholet" (cantons of Cholet, Chemillé, Beaupréau...): 49I03.
+    "ch-cholet-pedopsychiatrie-2026": {
+        "name": "« Psychiatrie de l’enfant et de l’adolescent », Centre hospitalier de Cholet, consultée en décembre 2026",
+        "title": "Centre hospitalier de Cholet, psychiatrie de l'enfant et de l'adolescent",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.ch-cholet.fr/psychiatrie-de-lenfant-et-de-ladolescent",
+        "archive_pending": True,
+        "sha256": "9ad2d40ede847834a6289166e0ab73944c20f3deb6cdaa36109cd967c784cfd7",
+        "file": "ch-cholet-pedopsychiatrie-2026.html",
+    },
     "ch-saumur-pedopsychiatrie": {
         "name": "Centre hospitalier de Saumur",
         "title": "Pédopsychiatrie : j'ai moins de 18 ans",
@@ -7152,7 +7232,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CMP adultes de Prayssac",
         "edition": "consultée en décembre 2026",
         "url": "https://www.institut-camille-miret.fr/unite/cmp-adultes-prayssac/",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227000609id_/https://www.institut-camille-miret.fr/unite/cmp-adultes-prayssac/",
+        "pinned": "archive",
         "sha256": "4210b56781ad6d56ff9b69b635173c035420c9d797fa64aea9629db5a86979b4",
         "file": "icm-cmp-adultes-prayssac-2026.html",
         "keep_finess": True,
@@ -7162,8 +7243,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Centre médico-psychologique du Fango",
         "edition": "octobre 2021",
         "url": "https://www.ch-bastia.fr/2021/10/25/centre-medico-psychologique-du-fango/",
-        "archive_pending": True,
-        "sha256": "36fd96316f8eba2543235fc445405ec18b3d9785770476810e6c2355c068fe06",
+        "archive": "https://web.archive.org/web/20261227000646id_/https://www.ch-bastia.fr/2021/10/25/centre-medico-psychologique-du-fango/",
+        "pinned": "archive",
+        "sha256": "4bdb2e264af8809e7087f91a5ebad8e9044862290fb8909e164c7245c82b62b3",
         "file": "ch-bastia-cmp-fango-2021.html",
         "keep_finess": True,
     },
@@ -7172,8 +7254,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Santé.fr, CMP enfants et adolescents de Commentry (03I03)",
         "edition": "décembre 2026",
         "url": "https://www.sante.fr/centre-medico-psychologique-cmp/commentry/cmp-enfants-et-adolescents-commentry/cmp-commentry-03i03",
-        "archive_pending": True,
-        "sha256": "b6859c73cf9ffff4cc2464f69dcee366e5a16e4dbd330c4a468b80a626151afb",
+        "archive": "https://web.archive.org/web/20261227000739id_/https://www.sante.fr/centre-medico-psychologique-cmp/commentry/cmp-enfants-et-adolescents-commentry/cmp-commentry-03i03",
+        "pinned": "archive",
+        "sha256": "77cce08af04048ff4d8ac14dfa3c8d4fe61a94bcac6cab587dab5e3e52f5c8c1",
         "file": "sante-fr-cmp-commentry-03i03-2026.html",
         "keep_finess": True,
     },
@@ -7814,6 +7897,28 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "e46fe000648e9e35c3ba6065202b7fb85ebb51fdf0c3a8e00bd2b43225d17755",
         "file": "epsm-sarthe-cmp-enfants-mamers-2026.html",
+        "keep_finess": True,
+    },
+    # Sarthe, child CMP of Sillé-le-Guillaume, a commune only 72I03 covers.
+    "epsm-sarthe-cmp-enfants-sille-2026": {
+        "name": "« CMP/CATTG -de 16 ans . Sillé le Guillaume », EPSM de la Sarthe, consultée en décembre 2026",
+        "title": "EPSM de la Sarthe, CMP enfants Sillé-le-Guillaume",
+        "edition": "consultée en décembre 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-cattg-sille-le-guillaume/",
+        "archive_pending": True,
+        "sha256": "32e9f678ca03f15a729d290aee2948537ad11dd8a55adf7c2585a8c0375c2495",
+        "file": "epsm-sarthe-cmp-enfants-sille-2026.html",
+        "keep_finess": True,
+    },
+    # Sarthe, child CMP of La Ferté-Bernard, a commune only 72I02 covers.
+    "epsm-sarthe-cmp-enfants-la-ferte-bernard-2026": {
+        "name": "« CMP/CATTG -de 16 ans . La Ferté Bernard », EPSM de la Sarthe, consultée en décembre 2026",
+        "title": "EPSM de la Sarthe, CMP enfants La Ferté-Bernard",
+        "edition": "consultée en décembre 2026",
+        "url": "https://epsm-sarthe.fr/structures/cmp-cattg-la-ferte-bernard/",
+        "archive_pending": True,
+        "sha256": "c6c29cd65dea59d7f8348d1ae3a186a43d617978939e07cb6ed4a7714117dde5",
+        "file": "epsm-sarthe-cmp-enfants-la-ferte-bernard-2026.html",
         "keep_finess": True,
     },
     # EPSM de l'Aube structure pages (2025-2026): no sector code, each CMP takes the
@@ -14610,6 +14715,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "5354ecf8fe2e404141c0212e94513ba9a4870d0d236fbb7a83c7ab421db91d19",
         "file": "cesame-cmp-trelaze-2026.html",
+    },
+    # Maine-et-Loire, adult day hospital of the "Secteur Loire 1" (49G04), like Buttes de Pigeon.
+    "cesame-hdj-lardin-de-musset-2026": {
+        "name": "« Lardin de Musset », CH CESAME Angers, page mise à jour en janvier 2026",
+        "title": "CH CESAME Angers, hôpital de jour Lardin de Musset",
+        "edition": "page mise à jour en janvier 2026",
+        "url": "https://www.ch-cesame-angers.fr/lardin-de-musset",
+        "archive_pending": True,
+        "sha256": "4100145dcd2e6b67c4a17016170e8de2c75189341ddadf072da875949baee722",
+        "file": "cesame-hdj-lardin-de-musset-2026.html",
     },
     "cesame-cmp-enfants-segre-2026": {
         "name": "« Segré », CH CESAME Angers, page mise à jour en juillet 2026",

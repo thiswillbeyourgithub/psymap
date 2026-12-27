@@ -1175,9 +1175,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 44,"1, boulevard de la Gare, 44390 Nort-sur-Erdre",47.44134,-1.50298,0.96,housenumber,Boulevard de la gare,44390,Nort-sur-Erdre,,44110
 44,"1, boulevard de la gare, 44390 Nort-sur-Erdre",47.44134,-1.50298,0.96,housenumber,Boulevard de la gare,44390,Nort-sur-Erdre,,44110
 44,"1, rue Victor Hugo, 44400 Rezé",47.18885,-1.55166,0.97,housenumber,Rue Victor Hugo,44400,Rezé,,44143
+44,"11 rue du Douet Garnier, 44000 Nantes",47.22557,-1.57289,0.98,housenumber,Rue du Douet Garnier,44000,Nantes,,44109
 44,"11, rue E Machecoul, 44310 Saint-Philbert-de-Grand-Lieu",47.03702,-1.64835,0.82,housenumber,Route de Machecoul,44310,Saint-Philbert-de-Grand-Lieu,,44188
 44,"11, rue de Machecoul, 44310 Saint-Philbert-de-Grand-Lieu",47.03702,-1.64835,0.87,housenumber,Route de Machecoul,44310,Saint-Philbert-de-Grand-Lieu,,44188
 44,"110 place Charles de Gaulle, 44150 Ancenis-Saint-Géréon",47.36967,-1.17930,0.96,housenumber,Place Charles de Gaulle,44150,Ancenis-Saint-Géréon,Ancenis,44003
+44,"110 place Général de Gaulle, 44 150 Ancenis",47.36967,-1.17930,0.61,housenumber,Place Charles de Gaulle,44150,Ancenis-Saint-Géréon,Ancenis,44003
 44,12 rue de l'horizon 44210 Saint-Michel Chef Chef,47.18274,-2.15061,0.85,housenumber,Rue de l’Horizon,44730,Saint-Michel-Chef-Chef,,44182
 44,"12, avenue Gustave Eiffel, ZA de Boisdon, 44810 Héric",47.41336,-1.66391,0.70,housenumber,Avenue Gustave Eiffel,44810,Héric,,44073
 44,"12, rue Gustave Eiffel, 44810 Héric",47.41336,-1.66391,0.79,housenumber,Avenue Gustave Eiffel,44810,Héric,,44073
@@ -1202,10 +1204,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 44,"3, rue Grenouillet, 44350 Guérande",47.32973,-2.43201,0.81,housenumber,Rue de la Grenouillet,44350,Guérande,,44069
 44,"3, rue des Châtaigniers, 44160 Pontchâteau",47.44068,-2.10268,0.96,housenumber,Rue des Châtaigniers,44160,Pontchâteau,,44129
 44,"3, rue des Châtaigniers, Bâtiment A, 44160 Pontchâteau",47.44068,-2.10268,0.76,housenumber,Rue des Châtaigniers,44160,Pontchâteau,,44129
+44,"34 rue de Nantes, 44260 Savenay",47.36116,-1.94200,0.96,housenumber,Rue de Nantes,44260,Savenay,,44195
 44,"34, rue de Nantes, 44260 Savenay",47.36116,-1.94200,0.96,housenumber,Rue de Nantes,44260,Savenay,,44195
 44,"36, rue Jules Verne, 44700 Orvault",47.25201,-1.61948,0.97,housenumber,Rue Jules Verne,44700,Orvault,,44114
 44,"38 rue Clément Bachelier, 44400 Rezé",47.18466,-1.57238,0.97,housenumber,Rue Clément Bachelier,44400,Rezé,,44143
 44,"38, rue Clement Bachelier, 44400 Rezé",47.18466,-1.57238,0.97,housenumber,Rue Clément Bachelier,44400,Rezé,,44143
+44,"4 avenue Millet, 44 000 Nantes",47.22062,-1.52965,0.87,housenumber,Avenue Millet,44000,Nantes,,44109
 44,4 rue Marin-Marie 44210 Pornic,47.11387,-2.08049,0.95,housenumber,Rue Marin-Marie,44210,Pornic,,44131
 44,41 avenue de la Brière - 1er étage 44350 Guérande,47.33328,-2.42021,0.77,housenumber,Avenue de la Brière,44350,Guérande,,44069
 44,"5 allée des Jonquilles, 44640 Le Pellerin",47.19827,-1.75256,0.96,housenumber,Allée des Jonquilles,44640,Le Pellerin,,44120
@@ -1215,10 +1219,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 44,"540 boulevard du Docteur Moutel, 44150 Ancenis - Saint-Géréon",47.37225,-1.17835,0.96,housenumber,Boulevard du Docteur Moutel,44150,Ancenis-Saint-Géréon,Ancenis,44003
 44,"55, rue Michel Ange, 44600 Saint-Nazaire",47.26191,-2.26795,0.90,street,Rue Michel Ange,44600,Saint-Nazaire,,44184
 44,57 rue Michel Ange 44606 Saint-Nazaire,47.26179,-2.26804,0.88,housenumber,Rue Michel Ange,44600,Saint-Nazaire,,44184
+44,"6 avenue Jacques Cartier, 44 800 Saint-Herblain",47.22326,-1.63446,0.78,housenumber,Rue Jacques Cartier,44800,Saint-Herblain,,44162
+44,"6 avenue Jacques Cartier, 44800 Saint-Herblain",47.22326,-1.63446,0.83,housenumber,Rue Jacques Cartier,44800,Saint-Herblain,,44162
 44,"6 chemin de Criboeuf, 44160 Pontchâteau",47.43746,-2.09450,0.96,housenumber,Chemin de Criboeuf,44160,Pontchâteau,,44129
 44,6 rue Sénéchal 44350 Guérande,47.33181,-2.42451,0.88,housenumber,Rue du Sénéchal,44350,Guérande,,44069
 44,"6, rue Senechal, 44350 Guérande",47.33181,-2.42451,0.88,housenumber,Rue du Sénéchal,44350,Guérande,,44069
 44,"67 rue de Cugand, 44190 Clisson",47.08098,-1.27841,0.80,housenumber,Route de Cugand,44190,Clisson,,44043
+44,"7 rue Haute Roche, Nantes",47.22583,-1.56195,0.98,housenumber,Rue Haute Roche,44000,Nantes,,44109
 44,"7, rue Galilee, 44340 Bouguenais",47.17535,-1.61689,0.96,housenumber,Rue Galilée,44340,Bouguenais,,44020
 44,"9 Rue Denieul et Gastineau, 44110 Châteaubriant",47.72091,-1.37847,0.96,housenumber,Rue  Denieul et Gastineau,44110,Châteaubriant,,44036
 44,"9 bis, rue Denieul et Gastineau, 44110 Châteaubriant",47.72138,-1.37874,0.91,housenumber,Rue  Denieul et Gastineau,44110,Châteaubriant,,44036
@@ -1301,12 +1308,15 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 48,"rue de l'Hopital, 48120 Saint-Alban-sur-Limagnole",44.78119,3.38958,0.95,street,Rue de l’Hôpital,48120,Saint-Alban-sur-Limagnole,,48132
 49,"1 chemin du Stade, 49500 Segré-en-Anjou Bleu",47.68807,-0.86806,0.96,housenumber,Chemin du Stade,49500,Segré-en-Anjou Bleu,Segré,49331
 49,"1, chemin du Stade, 49500 Segré-en-Anjou Bleu",47.68807,-0.86806,0.96,housenumber,Chemin du Stade,49500,Segré-en-Anjou Bleu,Segré,49331
+49,"13, rue Saint Gilles, 49120 Chemillé",47.20840,-0.72459,0.96,housenumber,Rue Saint-Gilles,49120,Chemillé-en-Anjou,Chemillé,49092
+49,"24, rue de Mont de Vie, 49600 Beaupréau",47.20500,-0.98758,0.89,housenumber,Rue Mont de Vie,49600,Beaupréau-en-Mauges,Beaupréau,49023
 49,"24, rue de Mont de Vie, 49600 Beaupréau-en-Mauges",47.20500,-0.98758,0.91,housenumber,Rue Mont de Vie,49600,Beaupréau-en-Mauges,Beaupréau,49023
 49,"27, route de Bouchemaine, 49130 Sainte-Gemmes-sur-Loire",47.42240,-0.56463,0.96,housenumber,Route de Bouchemaine,49130,Sainte-Gemmes-sur-Loire,,49278
 49,"3 impasse Maryse Bastié, 49240 Avrillé",47.50337,-0.58337,0.96,housenumber,Impasse Maryse Bastié,49240,Avrillé,,49015
 49,"3 rue Adrien Meslier, 49170 Saint-Georges-sur-Loire",47.39807,-0.75358,0.95,housenumber,Rue Adrien Meslier,49170,Saint-Georges-sur-Loire,,49283
 49,"3, rue Adrien  Meslier, 49170 Saint-Georges-sur-Loire",47.39807,-0.75358,0.95,housenumber,Rue Adrien Meslier,49170,Saint-Georges-sur-Loire,,49283
 49,"3, rue Maryse Bastie, 49240 Avrillé",47.50337,-0.58337,0.73,housenumber,Impasse Maryse Bastié,49240,Avrillé,,49015
+49,"33, Rue de la Charnasserie, 49100 Angers",47.49091,-0.55435,0.97,housenumber,Rue de la Charnasserie,49100,Angers,,49007
 49,"34, rue Nationale, 49300 Cholet",47.06182,-0.87519,0.98,housenumber,Rue Nationale,49300,Cholet,Cholet,49099
 49,"4 bis, rue de l’Aumônerie – 49 600 BEAUPREAU",47.20197,-0.97983,0.83,housenumber,Rue de l'Aumonerie,49600,Beaupréau-en-Mauges,Beaupréau,49023
 49,"4 rue Seigneur, 49400 Saumur",47.25570,-0.07834,0.97,housenumber,Rue Seigneur,49400,Saumur,Saumur,49328
@@ -1315,9 +1325,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 49,"51, avenue Mendes France, 49800 Trélazé",47.45025,-0.50416,0.82,housenumber,Avenue Pierre Mendès France,49800,Trélazé,,49353
 49,"66 Place René Nicolas, 49700 Doué-en-Anjou",47.19332,-0.27290,0.96,housenumber,Place rené nicolas,49700,Doué-en-Anjou,Doué-la-Fontaine,49125
 49,"7 boulevard du Roi René, 49000 Angers",47.46850,-0.55789,0.88,housenumber,Boulevard du Roi René,49100,Angers,,49007
+49,"7, Rue Buttes de Pigeon, 49100 Angers",47.47418,-0.53953,0.88,housenumber,Rue des Buttes de Pigeon,49100,Angers,,49007
+49,"72, Rue Lardin de Musset, 49100 Angers",47.47436,-0.53890,0.98,housenumber,Rue Lardin de Musset,49100,Angers,,49007
 49,"8 chemin de Rancan, 49150 Baugé-en-Anjou",47.53641,-0.10401,0.96,housenumber,Chemin de Rancan,49150,Baugé-en-Anjou,Baugé,49018
 49,"94 place René Nicolas, 49700 Doué-en-Anjou",47.19350,-0.27245,0.96,housenumber,Place rené nicolas,49700,Doué-en-Anjou,Doué-la-Fontaine,49125
 49,Angers,47.46747,-0.56161,0.96,municipality,,49000,Angers,,49007
+49,"Avenue des Cordeliers, 49300 Cholet",47.05828,-0.88419,0.96,street,Avenue des Cordeliers,49300,Cholet,Cholet,49099
 49,Beaupréau,46.31593,-0.97104,0.95,street,Beaupréau,17230,Marans,,17218
 49,"Carré d’Orgemont, 5 rue Papiau de la Verrie, Bâtiment Mayenne, 49000 Angers",47.44459,-0.54513,0.65,street,Rue Papiau de la Verrie,49000,Angers,,49007
 49,Centre Ambulatoire Psychiatrique – 34 rue Nationale – 49300 CHOLET,47.06182,-0.87519,0.98,housenumber,Rue Nationale,49300,Cholet,Cholet,49099
@@ -1961,7 +1974,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 72,"2 rue Abbé Lelièvre, 72130 FRESNAY SUR SARTHE",48.28448,0.02404,0.86,housenumber,Rue de L Abbe Lelievre,72130,Fresnay-sur-Sarthe,Fresnay-sur-Sarthe,72138
 72,"2, rue Abbe Lelievre, 72130 Fresnay-sur-Sarthe",48.28448,0.02404,0.86,housenumber,Rue de L Abbe Lelievre,72130,Fresnay-sur-Sarthe,Fresnay-sur-Sarthe,72138
 72,"20, avenue du 19 Mars 1962, 72703 Allonnes",47.95972,0.16532,0.87,housenumber,Avenue du 19 mars 1962,72700,Allonnes,,72003
-72,"20, place St Julien, 72400 La Ferté-Bernard",48.18692,0.64944,0.86,housenumber,Place Saint Julien,72400,La Ferté-Bernard,,72132
+72,"20, place Saint Julien, 72400 La Ferté-Bernard",48.18692,0.64944,0.96,housenumber,Place Saint Julien,72400,La Ferté-Bernard,,72132
 72,"22 av. du 19 mars 1962, 72700 ALLONNES",47.95860,0.16555,0.82,housenumber,Avenue du 19 mars 1962,72700,Allonnes,,72003
 72,"22 rue Maximilien Gaisneau, 72170 Beaumont-sur-Sarthe",48.22539,0.12968,0.95,housenumber,Rue Maximilien Gaisneau,72170,Beaumont-sur-Sarthe,,72029
 72,"22, avenue du 19 Mars 1962, 72703 Allonnes",47.95860,0.16555,0.87,housenumber,Avenue du 19 mars 1962,72700,Allonnes,,72003
@@ -1969,7 +1982,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 72,"28, place Saint Martin, 72500 MONTVAL SUR LOIR",47.69228,0.41960,0.61,housenumber,Rue Saint Martin Château-du-Loir,72500,Montval-sur-Loir,Château-du-Loir,72071
 72,"3 rue de la Martinière, 72300 SABLÉ SUR SARTHE",47.83950,-0.31244,0.96,housenumber,Rue de la Martinière,72300,Sablé-sur-Sarthe,,72264
 72,"3 rue des Pommes d’amour, 72260 Marolles-les-Braults",48.25605,0.31476,0.95,housenumber,Rue des Pommes d'Amour,72260,Marolles-les-Braults,Marolles-les-Braults,72189
-72,"30, rue Dr Touchard, 72140 Sillé-le-Guillaume",48.18305,-0.12669,0.78,housenumber,Rue du Docteur Touchard,72140,Sillé-le-Guillaume,,72334
+72,"30 rue du Dr Touchard, 72140 Sillé le Guillaume",48.18305,-0.12669,0.83,housenumber,Rue du Docteur Touchard,72140,Sillé-le-Guillaume,,72334
 72,35 bis rue James Pradier 72100 LE MANS,47.96680,0.21257,0.90,housenumber,Rue James Pradier,72100,Le Mans,,72181
 72,"38 rue du Mans, 72240 CONLIE",48.12051,-0.01353,0.85,street,Rue du Mans,72240,Conlie,,72089
 72,"38, rue du Mans, 72240 Conlie",48.12051,-0.01353,0.85,street,Rue du Mans,72240,Conlie,,72089
@@ -2964,10 +2977,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 84,"Chemin de Queyradel, 84100 Orange",44.13457,4.79616,0.96,street,Chemin de Queyradel,84100,Orange,,84087
 84,"Pôle de santé 980 rue Alphonse Daudet, 84500 Bollène",44.28461,4.75346,0.71,housenumber,Rue Alphonse Daudet,84500,Bollène,,84019
 84,"allée du 26 Aout 1944, 84110 Vaison-la-Romaine",44.23970,5.08061,0.96,street,Allée du 26 Août 1944,84110,Vaison-la-Romaine,,84137
-85,"1, impasse Ambroise Pare, 85190 Aizenay",46.74153,-1.61232,0.96,housenumber,Impasse Ambroise Paré,85190,Aizenay,,85003
-85,"1, impasse Ambroise Paré, 85190 Aizenay",46.74153,-1.61232,0.96,housenumber,Impasse Ambroise Paré,85190,Aizenay,,85003
+85,"1, place de la Gare, 85210 Sainte-Hermine",46.55673,-1.06151,0.83,housenumber,Place de la Gare,85210,Saint-Jean-d'Hermine,Ste Hermine,85223
 85,"1, rue Edouard MANET 85600 Montaigu-Vendée",46.97223,-1.30536,0.96,housenumber,Rue Edouard Manet,85600,Montaigu-Vendée,Montaigu,85146
 85,"100, rue des Carrieres, 85400 Luçon",46.46319,-1.17726,0.97,housenumber,Rue des carrières,85400,Luçon,,85128
+85,"100, rue des Carrières, 85400 Luçon",46.46319,-1.17726,0.97,housenumber,Rue des carrières,85400,Luçon,,85128
 85,"12, rue de l'Egault, 85600 Montaigu-Vendée",46.97212,-1.30862,0.67,housenumber,Rue de bel air,85600,Montaigu-Vendée,Montaigu,85146
 85,"12, rue de l’Egault 85600 MONTAIGU",46.97212,-1.30862,0.62,housenumber,Rue de bel air,85600,Montaigu-Vendée,Montaigu,85146
 85,122 rue de l’estacade 85550 LA BARRE DE MONTS,46.88876,-2.11280,0.83,housenumber,Avenue de l'estacade,85550,La Barre-de-Monts,,85012
@@ -2976,7 +2989,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 85,"19, rue de Védrines 85000 La Roche-sur-Yon",46.67710,-1.43179,0.89,housenumber,Rue vedrines,85000,La Roche-sur-Yon,,85191
 85,"19, rue du Moulin Rouge 85000 La Roche-sur-Yon",46.66612,-1.41825,0.97,housenumber,Rue du moulin rouge,85000,La Roche-sur-Yon,,85191
 85,21 rue Ernest Vignaux 85200 Fontenay-le-Comte,46.46965,-0.81774,0.96,housenumber,Rue ernest vignaux,85200,Fontenay-le-Comte,,85092
-85,"24, rue Rabelais, 85200 Fontenay-le-Comte",46.46758,-0.81117,0.97,housenumber,Rue rabelais,85200,Fontenay-le-Comte,,85092
+85,"24, rue François Rabelais, 85200 Fontenay-le-Comte",46.46758,-0.81117,0.79,housenumber,Rue rabelais,85200,Fontenay-le-Comte,,85092
 85,"3, rue Pierre de Coubertin, 85500 Les Herbiers",46.86187,-1.01655,0.80,housenumber,Rue du Baron Pierre de Coubertin,85500,Les Herbiers,,85109
 85,32 place Alfred Kasler 85300 CHALLANS,46.83555,-1.88356,0.89,housenumber,Place Alfred Kastler,85300,Challans,,85047
 85,"32, place Alfred Kastler, 85300 Challans",46.83555,-1.88356,0.96,housenumber,Place Alfred Kastler,85300,Challans,,85047
@@ -2985,15 +2998,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 85,"4, Place Richelieu 85400 Luçon",46.45490,-1.16735,0.87,housenumber,Place de richelieu,85400,Luçon,,85128
 85,"4, place Richelieu, 85400 Luçon",46.45490,-1.16735,0.87,housenumber,Place de richelieu,85400,Luçon,,85128
 85,5 place du Dr Gaborit 85120 La Chataigneraie,46.64435,-0.74119,0.74,housenumber,Place du docteur jean gaborit,85120,La Châtaigneraie,,85059
-85,"5, place du Docteur  Gaborit, 85120 La Châtaigneraie",46.64435,-0.74119,0.86,housenumber,Place du docteur jean gaborit,85120,La Châtaigneraie,,85059
 85,"5, place du Docteur Gaborit, 85120 La Châtaigneraie",46.64435,-0.74119,0.86,housenumber,Place du docteur jean gaborit,85120,La Châtaigneraie,,85059
 85,67 résidence Grand Pavois Rue de Friedland 85000 La Roche sur Yon,46.67657,-1.42460,0.60,street,Rue de friedland,85000,La Roche-sur-Yon,,85191
 85,"7 bis, rue Collineau 85110 Chantonnay",46.68736,-1.04840,0.80,housenumber,Rue collineau,85110,Chantonnay,,85051
 85,"7, rue Flandres Dunkerque 85000 La Roche-sur-Yon",46.66250,-1.42918,0.89,housenumber,Rue des flandres dunkerque,85000,La Roche-sur-Yon,,85191
 85,Chemin du Bel Air 85500 Les Herbiers,46.87508,-1.01245,0.86,street,Chemin de Bel Air,85500,Les Herbiers,,85109
 85,"Espace Grain de Sel, 18 rue de la Poste, 85330 Noirmoutier-en-l'Île",47.00393,-2.24656,0.95,housenumber,Rue de la Poste,85330,Noirmoutier-en-l'Île,,85163
+85,"Espace Madeleine Brès, 1, impasse Ambroise Paré, 85190 Aizenay",46.74153,-1.61232,0.96,housenumber,Impasse Ambroise Paré,85190,Aizenay,,85003
 85,Les Tamaris-1er étage 6 Boulevard Laplace 85100 LES SABLES D’ OLONNE,46.49329,-1.76857,0.67,housenumber,Boulevard Laplace,85100,Les Sables-d'Olonne,Les Sables d'olonne,85194
-85,"place de l'Ancienne Gare Routière, 85210 Saint-Jean-d'Hermine",46.52607,-1.12130,0.62,street,Rue de l'ancienne école,85210,Saint-Jean-d'Hermine,St Jean de Beugné,85223
 85,rue Jules Ferry 85800 SAINT GILLES CROIX DE VIE,46.69656,-1.92840,0.95,street,Rue jules ferry,85800,Saint-Gilles-Croix-de-Vie,,85222
 85,"rue de Friedland, 85400 Luçon",46.45789,-1.16003,0.57,street,Rue de paris,85400,Luçon,,85128
 86,"1, cité de la Roche, 86160 Gençay",46.36995,0.40342,0.95,housenumber,Cité de la Roche,86160,Gençay,,86103
