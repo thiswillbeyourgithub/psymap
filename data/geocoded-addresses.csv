@@ -3899,8 +3899,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"Ouverture prévue début 2023, 93200 Saint-Denis",,,0.00,,,,,,
 93,"Pavillon « Cèdres », 202, avenue Jean Jaurès, 93330 Neuilly-sur-Marne",48.86242,2.54951,0.97,housenumber,Avenue Jean Jaures,93330,Neuilly-sur-Marne,,93050
 93,"Rue Pierre Yves Petit, 93600 Aulnay-sous-Bois",48.95570,2.48643,0.96,street,Rue Pierre Yves Petit,93600,Aulnay-sous-Bois,,93005
+94,1 allée des boutons d’or à Créteil (94000),48.80041,2.45175,0.88,housenumber,Allee des Boutons d’Or,94000,Créteil,,94028
 94,"1, allée Mozart, 94470 Boissy Saint Léger",48.75435,2.50444,0.96,housenumber,Allee Mozart,94470,Boissy-Saint-Léger,,94004
-94,"1, allée des Boutons d'Or, 94000 Créteil",48.80041,2.45175,0.97,housenumber,Allee des Boutons d’Or,94000,Créteil,,94028
 94,"1, allée du marché, 94000 Créteil",48.78147,2.46542,0.96,housenumber,Allee du Marche,94000,Créteil,,94028
 94,"1, avenue Marthe, 94500 Champigny-sur-Marne",48.81471,2.56195,0.97,housenumber,Avenue Marthe,94500,Champigny-sur-Marne,,94017
 94,"1, impasse de l’Abbaye, 94100 Saint-Maur-des-Fossés",48.81311,2.47547,0.92,street,Impasse de l’Abbaye,94100,Saint-Maur-des-Fossés,,94068
@@ -3950,7 +3950,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 94,"18, rue Juliette Savar, 94000 Créteil",48.78671,2.46229,0.98,housenumber,Rue Juliette Savar,94000,Créteil,,94028
 94,"18, rue du Docteur Roux, 94600 Choisy-le-Roi",48.77136,2.40559,0.97,housenumber,Rue du Docteur Roux,94600,Choisy-le-Roi,,94022
 94,"180-183 bis, rue Paul Vaillant, 94140 Alfortville",48.80355,2.42035,0.71,housenumber,Rue Paul Vaillant Couturier,94140,Alfortville,,94002
-94,"19 bis, rue du Buisson, 94100 Créteil",48.79931,2.46331,0.80,housenumber,Rue du Buisson,94000,Créteil,,94028
 94,"19, 22, 23, Villa Corse, 94430 Chennevières-sur-Marne",48.80212,2.55446,0.85,housenumber,Villa Corse,94430,Chennevières-sur-Marne,,94019
 94,"19, rue Carnot, 94800 Villejuif",48.79870,2.35690,0.97,housenumber,Rue Carnot,94800,Villejuif,,94076
 94,"19, rue Dispan, 94240 L’Haye-les-Roses",48.78006,2.33903,0.89,housenumber,Rue Dispan,94240,L'Haÿ-les-Roses,,94038
@@ -4017,13 +4016,16 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 94,"38, avenue la Bruyère, 94400 Vitry-sur-Seine",48.78531,2.40309,0.98,housenumber,Avenue la Bruyère,94400,Vitry-sur-Seine,,94081
 94,"39 avenue Carnot, 94500 Champigny-sur-Marne",48.81205,2.50600,0.97,housenumber,Avenue Carnot,94500,Champigny-sur-Marne,,94017
 94,"4 avenue Carnot, 94230 Cachan",48.79739,2.33026,0.97,housenumber,Avenue Carnot,94230,Cachan,,94016
+94,4 place de la Chênaie à Boissy-Saint-Léger (94470),48.75484,2.49837,0.88,housenumber,Place de la Chênaie,94470,Boissy-Saint-Léger,,94004
 94,"4, avenue Carnot, 94230 Cachan",48.79739,2.33026,0.97,housenumber,Avenue Carnot,94230,Cachan,,94016
 94,"4, avenue Cintrat, 94420 Le Plessis-Trévise",48.80550,2.56702,0.97,housenumber,avenue cintrât,94420,Le Plessis-Trévise,,94059
-94,"4, place de la Chênaie, 94470 Boissy-Saint-Léger",48.75484,2.49837,0.96,housenumber,Place de la Chênaie,94470,Boissy-Saint-Léger,,94004
 94,"4, rue Raspail, 94230 Cachan",48.79551,2.33396,0.97,housenumber,Rue Raspail,94230,Cachan,,94016
 94,"4, rue du Dr Calmette, 94310 Orly",48.74603,2.40872,0.79,housenumber,Rue du Docteur Calmette,94310,Orly,,94054
 94,"4, rue du noyer Saint Germain, 94440 Santeny",48.71958,2.56504,0.95,housenumber,Rue du Noyer Saint Germain,94440,Santeny,,94070
 94,"4-6bis, rue des Chrysanthèmes, 94500 Champigny-sur-Marne",48.81027,2.55880,0.85,street,Rue des Chrysanthemes,94500,Champigny-sur-Marne,,94017
+94,"40 Allée de la Source, 94190 Villeneuve-Saint-Georges",48.72317,2.45026,0.97,housenumber,Allée de la Source,94190,Villeneuve-Saint-Georges,,94078
+94,"40 Allée de la Source, 94195 Villeneuve-Saint-Georges Cedex",48.72317,2.45026,0.90,housenumber,Allée de la Source,94190,Villeneuve-Saint-Georges,,94078
+94,40 avenue de Verdun 94010 Créteil Cedex,48.79770,2.46454,0.87,housenumber,Avenue de Verdun,94000,Créteil,,94028
 94,"40 rue de Mesly, Créteil",48.78903,2.46136,0.97,housenumber,Rue de Mesly,94000,Créteil,,94028
 94,"40, allée de la Source, 94195 Villeneuve-Saint-Georges Cedex",48.72317,2.45026,0.90,housenumber,Allée de la Source,94190,Villeneuve-Saint-Georges,,94078
 94,"40, avenue de Verdun, 94000 Créteil",48.79770,2.46454,0.97,housenumber,Avenue de Verdun,94000,Créteil,,94028
@@ -4047,8 +4049,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 94,"5, rue de la Bergère, 94550 Chevilly-Larue",48.77297,2.33552,0.96,housenumber,Rue de la Bergère,94550,Chevilly-Larue,,94021
 94,"5, voie des meuniers, Chevilly-Larue 94550",48.76152,2.36633,0.91,housenumber,voie des meuniers,94550,Chevilly-Larue,,94021
 94,"50, rue du Lieutenant Petit Leroy, 94550 Chevilly-Larue",48.77112,2.35744,0.97,housenumber,Rue du Lieutenant Petit Leroy,94550,Chevilly-Larue,,94021
+94,51 rue Henri Janin à Villeneuve-Saint-Georges (94190),48.73248,2.45024,0.90,housenumber,Rue Henri Janin,94190,Villeneuve-Saint-Georges,,94078
 94,"51, avenue du Maréchal de Lattre de Tassigny, 94000 Créteil",48.79846,2.45458,0.80,housenumber,Av du Mal de Lattre de Tassigny,94000,Créteil,,94028
-94,"51, rue Henri Janin, 94190 Villeneuve-Saint-Georges",48.73248,2.45024,0.97,housenumber,Rue Henri Janin,94190,Villeneuve-Saint-Georges,,94078
 94,"52, rue Jules Guesde, 94140 Alfortville",48.80542,2.41824,0.97,housenumber,Rue Jules Guesde,94140,Alfortville,,94002
 94,54 avenue de la République 94800 Villejuif,48.78856,2.35866,0.98,housenumber,Avenue de la République,94800,Villejuif,,94076
 94,"54, avenue François Vincent Raspail, 94117 Arcueil Cedex",48.80600,2.33968,0.89,housenumber,Avenue François Vincent Raspail,94110,Arcueil,,94003
@@ -4056,10 +4058,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 94,"54/56, rue Édouard Vaillant, 94140 Alfortville",48.81103,2.41780,0.91,housenumber,Rue Edouard Vaillant,94140,Alfortville,,94002
 94,"55, avenue Danielle Casanova, 94200 Ivry-sur-Seine",48.81600,2.38289,0.97,housenumber,Avenue Danielle Casanova,94200,Ivry-sur-Seine,,94041
 94,"57, avenue Coeuilly, 94420 Le Plessis-Trévise",48.80762,2.55999,0.91,housenumber,avenue de coeuilly,94420,Le Plessis-Trévise,,94059
+94,"6 Rue du Chemin Vert, 94380 Bonneuil-sur-Marne",48.77108,2.48450,0.96,housenumber,Rue du Chemin Vert,94380,Bonneuil-sur-Marne,,94011
 94,"6 bis, A, 1 rue de la Fontaine, 94470 Boissy-Saint-Léger",48.75109,2.50989,0.82,housenumber,Rue de la Fontaine,94470,Boissy-Saint-Léger,,94004
 94,"6, rue Dohis, 94300 Vincennes",48.84616,2.42245,0.97,housenumber,Rue Dohis,94300,Vincennes,,94080
 94,"6, rue Jean Jupillat, 94320 Thiais",48.76317,2.39251,0.96,housenumber,Rue Jean Jupillat,94320,Thiais,,94073
-94,"6, rue du Chemin Vert, 94380 Bonneuil-sur-Marne",48.77108,2.48450,0.96,housenumber,Rue du Chemin Vert,94380,Bonneuil-sur-Marne,,94011
 94,"6, rue du Général Leclerc, 94520 Mandres-les-Roses",48.70182,2.54299,0.96,housenumber,Rue du Général Leclerc,94520,Mandres-les-Roses,,94047
 94,"63, rue Pasteur, 94380 Bonneuil-sur-Marne",48.77581,2.47756,0.97,housenumber,Rue Pasteur,94380,Bonneuil-sur-Marne,,94011
 94,"65, rue de Verdun, 94800 Villejuif",48.78864,2.35405,0.97,housenumber,Rue de Verdun,94800,Villejuif,,94076
@@ -4104,7 +4106,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 94,"9, rue Promenée Venise Gosnat, 94200 Ivry-Sur-Seine",48.81157,2.38563,0.89,housenumber,Promenee Venise Gosnat,94200,Ivry-sur-Seine,,94041
 94,"9, rue Victor Hugo, 94700 Maisons-Alfort",48.80127,2.43281,0.97,housenumber,Rue Victor Hugo,94700,Maisons-Alfort,,94046
 94,"9, rue du Général Leclerc, 94140 Alfortville",48.80023,2.41983,0.83,housenumber,Avenue du Général Leclerc,94140,Alfortville,,94002
-94,"9, rue du Moulin, 94000 Créteil",48.79486,2.46509,0.97,housenumber,Rue du Moulin,94000,Créteil,,94028
 94,"9-10, Villa Picardie / 14-15, Villa Picardie /, 11, Villa Normandie, 94430 Chennevières-sur-Marne",48.80640,2.55534,0.52,housenumber,Villa Picardie,94430,Chennevières-sur-Marne,,94019
 94,"BP 32 - 4/6, rue des Granges, 94401 Vitry-sur-Seine Cedex",48.78609,2.39737,0.83,housenumber,Rue des Granges,94400,Vitry-sur-Seine,,94081
 94,"CMP du Cadran, 24, rue du Cadran, 94220 Charenton-le-Pont",48.82066,2.41274,0.96,housenumber,Rue du Cadran,94220,Charenton-le-Pont,,94018
@@ -4112,7 +4113,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 94,"Centre hospitalier Fondation Vallée, 7, rue Benserade, 94250 Gentilly",48.81049,2.34785,0.96,housenumber,Rue Bensérade,94250,Gentilly,,94037
 94,"Centre hospitalier Intercommunal de Villeneuve Saint Georges, 40, allée de la Source, 94195 Villeneuve-Saint-Georges Cedex, Rez-de-Chaussée porte n°6",48.72317,2.45026,0.90,housenumber,Allée de la Source,94190,Villeneuve-Saint-Georges,,94078
 94,"Centre hospitalier Intercommunal de Villeneuve-Saint-Georges, 40, allée de la Source, 94195 Villeneuve-Saint-Georges",48.72317,2.45026,0.90,housenumber,Allée de la Source,94190,Villeneuve-Saint-Georges,,94078
-94,"Centre hospitalier intercommunal de Créteil, 40, avenue de Verdun, 94000 Créteil",48.79770,2.46454,0.97,housenumber,Avenue de Verdun,94000,Créteil,,94028
 94,"Centre hospitalier les Murets, 17, rue du Général Leclerc, 94510 La Queue-en-Brie",48.78583,2.58047,0.96,housenumber,Rue du Général Leclerc,94510,La Queue-en-Brie,,94060
 94,"Centre hospitalier universitaire Bicêtre, 78, avenue du Général Leclerc, 94270 Le Kremlin-Bicêtre",48.81005,2.35790,0.85,housenumber,Rue du Général Leclerc,94270,Le Kremlin-Bicêtre,,94043
 94,"Centre hospitalier universitaire Bicêtre, 78, rue du Général Leclerc, 94275 Le Kremlin-Bicêtre",48.81005,2.35790,0.90,housenumber,Rue du Général Leclerc,94270,Le Kremlin-Bicêtre,,94043

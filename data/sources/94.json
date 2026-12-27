@@ -166,7 +166,7 @@
     "replace": true
   },
   "chic-pedopsy-secteur-1": {
-    "note": "Child psychiatry pages of the CHI de Créteil (WordPress, modified March and November 2026). 94I01 (secteur 94/01, CMP run by the UDSM) lists all the sector's structures: it replaces the 2018 Psycom guide (replace); the Plessis-Trévise CMP is moving and its communes go to Villiers and Champigny. The 94I05 page describes the university service, not all its CMP: its Créteil CMP (moved to the Maison de l'Enfant et de la Famille) and ESCAPAD go first, the other CMP of the guide staying listed (first).",
+    "note": "Child psychiatry pages of the CHI de Créteil (WordPress, modified March and November 2026). 94I01 (secteur 94/01, CMP run by the UDSM) lists all the sector's structures: it replaces the 2018 Psycom guide (replace); the Plessis-Trévise CMP is moving and its communes go to Villiers and Champigny. The 94I05 page (5ème intersecteur) lists the whole sector: CMP of Créteil (moved to the Maison de l'Enfant et de la Famille), Boissy-Saint-Léger and Villeneuve-Saint-Georges, ESCAPAD, the day hospitals and the perinatal unit; it replaces the 2018 guide (replace), whose 19 bis rue du Buisson CMP and 9 rue du Moulin units are gone. The Bonneuil CMP, absent from the page, comes from its Santé.fr fiche.",
     "name": "Page « Psychiatrie de l’Enfant et de l’Adolescent / Secteur 1 », Centre hospitalier intercommunal de Créteil, mars 2026",
     "title": "CHI de Créteil, pédopsychiatrie secteur 1",
     "edition": "mars 2026",
@@ -186,7 +186,17 @@
     "pinned": "archive",
     "sha256": "637374aa0786e21c02ffaa6666c1957d2592b72ef7fc1ca9c95482fe1ceff613",
     "file": "chic-pedopsy-secteur-5-2026.html",
-    "first": true
+    "replace": true
+  },
+  "sante-fr-cmp-enfants-bonneuil-94i05": {
+    "doc": "transcribed_cmps.py (Val-de-Marne, Santé.fr fiche, grouped under chic-pedopsy-secteur-5).",
+    "name": "Fiche « Centre médico-psychologique de l'enfant et de l'adolescent (pédopsychiatrie) (CMP) » (94I05, Bonneuil-sur-Marne), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP enfants et adolescents de Bonneuil-sur-Marne (94I05)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/bonneuil-sur-marne/cmpsyinfanto-juvenile-chic/centre-medico-psychologique-de-lenfant-et-de-ladolescent-pedopsychiatrie-cmp",
+    "archive_pending": true,
+    "sha256": "22d268b3684303149d0421d78fac4caeff9fce2c0be3fda36ffff34b0364b3ec",
+    "file": "sante-fr-cmp-enfants-bonneuil-94i05-2026.html"
   },
   "psy-mondor-contacts-2024": {
     "note": "Contacts page of the psychiatry service of the Hôpitaux universitaires Henri Mondor (psy-mondor.fr, updated 21 November 2024), the hospital of 94G06-G08: its two CMP and the shared-care consultation (DSP) at Albert-Chenevier. No sector codes: as in the 2018 Psycom guide (and the 2019 CMP Aristote leaflet of the AP-HP), Aristote serves 94G06 (Maisons-Alfort) and 94G07 (Créteil), Mozart 94G08 (Boissy-Saint-Léger). It replaces the guide (replace), whose 94G08 CMP still had its pre-2019 address; not the wards and therapeutic flats.",
@@ -209,6 +219,17 @@
     "pinned": "archive",
     "sha256": "e9a3b8d0f38f63f82ea9219b493bea3a185fbb2bd93a3e4e276d0e169acfde4a",
     "file": "sante-fr-cmp-adultes-lucie-raymond-aubrac-94g09-2026.html",
+    "first": true
+  },
+  "sante-fr-hdj-94g09": {
+    "doc": "transcribed_cmps.py (Val-de-Marne, Santé.fr fiche, first).",
+    "name": "Fiche « Hôpital de jour de psychiatrie 94g09 » (Villeneuve-Saint-Georges), Santé.fr, décembre 2026",
+    "title": "Santé.fr, hôpital de jour de psychiatrie 94G09",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/villeneuve-saint-georges/chi-de-villeneuve-st-georges-chiv/hopital-de-jour-de-psychiatrie-94g09",
+    "archive_pending": true,
+    "sha256": "c186fe43aaa3620180028f1fa2fb7763873f568a0fe5d6e51dbbb6f65fc54361",
+    "file": "sante-fr-hdj-94g09-2026.html",
     "first": true
   },
   "hpevm-rapport-activite-2023": {
@@ -253,6 +274,17 @@
     "pinned": "archive",
     "sha256": "62a0a6bceac14c1b13a454dbddb87dc31872934c6d67319351092e269bda4409",
     "file": "chiv-cmp-94g09-2026.html"
+  },
+  "chiv-pluce-94g09": {
+    "doc": "transcribed_cmps.py (Val-de-Marne, web page, first).",
+    "name": "Page « Consultation de Psychiatrie – Psychologie adulte – Unité PLUCE », Centre hospitalier intercommunal de Villeneuve-Saint-Georges, novembre 2026",
+    "title": "CHI de Villeneuve-Saint-Georges, consultation de psychiatrie adulte, unité PLUCE (secteur 94G09)",
+    "edition": "novembre 2026",
+    "url": "https://chiv.fr/structures/consultation-de-psychiatrie-unite-pluce/",
+    "archive_pending": true,
+    "sha256": "5c9b8255a6b13eb31bf4c3ec9e98efb567feb5d567d1153f1487474aa174de23",
+    "file": "chiv-pluce-94g09-2026.html",
+    "first": true
   },
   "hpevm-rapport-activite-2022": {
     "note": "2022 activity report of the Hôpitaux de Saint-Maurice (now HPEVM): page 12 lists the five communes of the child sector 94I02.",

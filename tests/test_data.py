@@ -21,6 +21,7 @@ import pytest
 from commune_checks import COMMUNE_TOOLS, read_check_rows
 from departments import sector_dept
 from pdf_sources import PDF_SOURCES
+from transcribed_cmps import read_transcribed_cmps
 
 STREET_LABEL, STREET_COMMUNE, STREET_QUAL, STREET_RANGES, STREET_ADULT, STREET_CHILD, STREET_PAGE = range(7)
 
@@ -46,8 +47,11 @@ HDF_DEPTS = {"60", "02"}
 HDF_SOURCES = {"hdf-arrete", "f2rsm-cmp"}
 # Newer fiches of CMPs listed by an IDF guide, cited by their structures
 # (pdf_sources.py "first"), and the pages replacing the guide in its sectors
-# ("replace", all in IDF so far).
-FIRST_SOURCES = {key for key, v in PDF_SOURCES.items() if v.get("first") or v.get("replace")}
+# ("replace", all in IDF so far), with the pages of the rows grouped under
+# them (the Santé.fr fiche of the Bonneuil CMP after the 94I05 page).
+FIRST_SOURCES = {key for key, v in PDF_SOURCES.items() if v.get("first") or v.get("replace")} | {
+    c.source for cmps in read_transcribed_cmps().values() for c in cmps if c.source and sector_dept(c.code) in PSYCOM_DEPTS
+}
 # The documents cross-checking the communes of the Psycom guides
 # (commune_checks.py, data/commune-checks.csv, and the commune tools that
 # cover only these departments, the ARS Île-de-France layers).
@@ -470,14 +474,18 @@ def test_replace_leaflet_moves_moved_structures(data: dict) -> None:
     assert not any("Gounod" in s["a"] for s in i04["st"])
 
 
-def test_first_page_goes_ahead_of_the_guide(data: dict) -> None:
-    """The CHI de Créteil page of 94I05 (chic-pedopsy-secteur-5, "first") gives
-    the Créteil child CMP at 23 avenue Sainte-Marie: it goes first, while the
-    guide's Boissy CMP, absent from the page, stays listed. In 94I01 ("replace")
-    the moving Plessis-Trévise CMP of the guide is gone."""
+def test_chi_creteil_pages_replace_the_guide(data: dict) -> None:
+    """The CHI de Créteil page of 94I05 (chic-pedopsy-secteur-5, "replace")
+    lists the whole intersector: the Créteil child CMP at 23 avenue
+    Sainte-Marie first, the Boissy CMP from the page, the guide's 19 bis rue
+    du Buisson CMP and 9 rue du Moulin units gone; the Bonneuil CMP, absent
+    from the page, comes last and cites its Santé.fr fiche. In 94I01 the
+    moving Plessis-Trévise CMP of the guide is gone."""
     i05 = data["sectors"]["94I05"]["st"]
     assert "Sainte-Marie" in i05[0]["a"]
     assert any("Boissy" in s["a"] for s in i05)
+    assert not any("Buisson" in s["a"] or "Moulin" in s["a"] for s in i05)
+    assert "Chemin Vert" in i05[-1]["a"] and i05[-1]["g"] == "sante-fr-cmp-enfants-bonneuil-94i05"
     assert not any("Ambalais" in s["a"] for s in data["sectors"]["94I01"]["st"])
 
 
