@@ -1,7 +1,7 @@
 {
   "ars-reunion-prs": {
     "doc": "ars-reunion-prs, crc-epsm-guadeloupe: dom_tables.py (La Réunion, Guadeloupe).",
-    "note": "ARS La Réunion, PRS 2012-2016, schéma d'organisation des soins: the sector tables of pages 69-70 (dom_tables.py). Older than the other sources, but the only one giving the communes of each sector of the island.",
+    "note": "ARS La Réunion, PRS 2012-2016, schéma d'organisation des soins: the sector tables of pages 69-70 (dom_tables.py). Older than the other sources, but the only one giving the communes of the sectors of the CHU site Sud (99G04, 99G05, 99I03, 99I04); those of the EPSMR come from its 2025 activity report (epsmr-ra2025).",
     "name": "Schéma d'organisation des soins du PRS 2012-2016, ARS La Réunion",
     "title": "PRS La Réunion 2012-2016",
     "edition": "juillet 2012",
@@ -55,7 +55,7 @@
     "file": "epsmr-ra2023-2025.pdf"
   },
   "epsmr-ra2025": {
-    "doc": "epsmr-ra2025: commune_checks.py (EPSM de La Réunion 2025 activity report, published October 2026, pages 14 and 15: same pôle commune lists as the 2023 one; data/commune-checks.csv).",
+    "doc": "epsmr-ra2025: dom_tables.py (EPSM de La Réunion 2025 activity report, published October 2026, pages 14 and 15: the communes of its three pôles, each an adult and a child sector, 99G01/99I01 Nord, 99G02/99I02 Est, 99G03/99I05 Ouest; same lists as the 2023 report and the PRS target column).",
     "name": "EPSM de La Réunion",
     "title": "EPSM de La Réunion, rapport d'activité 2025",
     "edition": "octobre 2026",

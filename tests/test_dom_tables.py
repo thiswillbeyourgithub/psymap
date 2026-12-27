@@ -1,7 +1,7 @@
 """
 Tests of parser/dom_tables.py against its documents: the ARS La Réunion plan
-(PRS 2012-2016, pages 69-70 as printed) and the CRC report on the EPSM de
-Guadeloupe (page 31). Skipped when a PDF is not downloaded (`python
+(PRS 2012-2016, pages 69-70 as printed), the EPSMR 2025 activity report
+(pages 14-15) and the CRC report on the EPSM de Guadeloupe (page 31). Skipped when a PDF is not downloaded (`python
 parser/build_data.py download`).
 """
 
@@ -39,6 +39,26 @@ PRINTED = {
     "97422": "Le Tampon",
     "97423": "Trois Bassins",
     "97424": "Cilaos",
+}
+
+
+# The communes of the EPSMR pôles as its 2025 report prints them ("du Port",
+# "Piton Sainte Rose").
+EPSMR_PRINTED = {
+    "97402": "Bras-Panon",
+    "97406": "Plaine des Palmistes",
+    "97407": "Port",
+    "97408": "Possession",
+    "97409": "Saint-André",
+    "97410": "Saint-Benoît",
+    "97411": "Saint-Denis",
+    "97413": "Saint-Leu",
+    "97415": "Saint-Paul",
+    "97418": "Sainte-Marie",
+    "97419": "Piton Sainte Rose",
+    "97420": "Sainte-Suzanne",
+    "97421": "Salazie",
+    "97423": "Trois Bassins",
 }
 
 
@@ -102,6 +122,25 @@ def test_every_commune_once_per_kind(table, communes):
     each with one adult and one child sector."""
     assert set(commune_sectors(table)) == communes
     assert all(set(kinds) == {"G", "I"} for kinds in commune_sectors(table).values())
+
+
+def test_cited_sectors_on_their_page():
+    """
+    The EPSMR report gives each pôle's communes in one sentence, "Le Pôle Nord
+    accueille les patients [...] des communes de Saint-Denis et de
+    Sainte-Marie.", for the adult and the child sector alike.
+    """
+    poles = {"99G01": "Nord", "99I01": "Nord", "99G02": "Est", "99I02": "Est", "99G03": "Ouest", "99I05": "Ouest"}
+    assert set(REUNION.cited) == set(poles)
+    for code, (key, page) in REUNION.cited.items():
+        text = " ".join(page_text(key, page).split()).replace("- ", "-")
+        start = text.index(f"Le Pôle {poles[code]} accueille")
+        sentence = text[start : text.index(".", start)]
+        names = [EPSMR_PRINTED[insee] for insee in REUNION.sectors[code][1]]
+        assert not [n for n in names if n not in sentence], code
+        # No commune of another pôle.
+        others = [n for i, n in EPSMR_PRINTED.items() if i not in REUNION.sectors[code][1] and n in sentence]
+        assert not others, (code, others)
 
 
 def test_guadeloupe_child_sectors_by_island():

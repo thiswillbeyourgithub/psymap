@@ -34,7 +34,7 @@ from street_tables import STREET_SOURCES
 from transcribed_cmps import read_transcribed_cmps
 
 # {document key: department} of the overseas tables.
-DOM_KEYS = {t.key: t.dept for t in DOM_TABLES}
+DOM_KEYS = {key: t.dept for t in DOM_TABLES for key in t.keys}
 
 PSYCOM_DEPTS = {"75", "77", "78", "91", "92", "93", "94", "95"}
 HDF_DEPTS = {"60", "02"}

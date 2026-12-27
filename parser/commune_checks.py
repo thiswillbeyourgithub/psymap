@@ -210,7 +210,7 @@ def reference(entry: dict) -> str | None:
         (or the entry has no part): the commune is not checked.
     """
     refs = {p.get("g") or entry.get("g") or entry["d"] for p in entry["parts"]}
-    own = {"anap", entry["d"], *(t.key for t in DOM_TABLES if t.dept == entry["d"])}
+    own = {"anap", entry["d"], *(k for t in DOM_TABLES if t.dept == entry["d"] for k in t.keys)}
     return next(iter(refs)) if len(refs) == 1 and refs <= own else None
 
 

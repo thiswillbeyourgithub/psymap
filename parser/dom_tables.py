@@ -3,16 +3,18 @@ The psychiatric sectors of the overseas departments listed, which the ANAP
 map does not cover: one DomTable each, transcribed from an official document
 that gives the communes of each sector.
 
-La Réunion (974): the regional health plan of the ARS La Réunion (PRS
-2012-2016, "Schéma d'organisation des soins", pdf_sources "ars-reunion-prs"),
-whose pages 69-70 (as printed) list the communes of each sector in 2011 and
-at the plan's target ("Echéance PRS (2016)"). The target column is used: it
-is the one the EPSMR follows today (its 2024 activity report gives
-Saint-Denis and Sainte-Marie to its North pole, as 99G01 here). One
-exception: the plan marks Le Tampon "Rattachement à revoir" in both adult
-sectors of the South, without deciding. It keeps its 2011 sector, 99G04 (CHU
-site Sud). The child sector of Saint-Denis is printed "99G01" in the child
-table, a typo for 99I01 (the code of the FHF sector directory).
+La Réunion (974): the three sectors of the EPSMR (Nord, Est, Ouest, each an
+adult and a child sector with the same communes) come from its 2025 activity
+report (pdf_sources "epsmr-ra2025", pages 14-15), those of the CHU site Sud
+from the regional health plan of the ARS La Réunion (PRS 2012-2016, "Schéma
+d'organisation des soins", pdf_sources "ars-reunion-prs"), whose pages 69-70
+(as printed) list the communes of each sector in 2011 and at the plan's
+target ("Echéance PRS (2016)"). The target column is used: the EPSMR report
+gives the same communes for its sectors. One exception: the plan marks Le
+Tampon "Rattachement à revoir" in both adult sectors of the South, without
+deciding. It keeps its 2011 sector, 99G04 (CHU site Sud). The child sector
+of Saint-Denis is printed "99G01" in the child table, a typo for 99I01 (the
+code of the FHF sector directory).
 
 Guadeloupe (971): the report of the Chambre régionale des comptes on the
 EPSM de Guadeloupe (2026, pdf_sources "crc-epsm-guadeloupe"). Its graph 3
@@ -26,7 +28,7 @@ Grande-Terre with Marie-Galante and La Désirade, those of 96G04-96G06.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from loguru import logger
 
@@ -50,6 +52,9 @@ class DomTable:
     sectors : dict[str, tuple[str, tuple[str, ...]]]
         {sector code: (établissement, INSEE codes of its communes)}, e.g.
         "99G01": (EPSMR, ("97411", "97418")) for Saint-Denis and Sainte-Marie.
+    cited : dict[str, tuple[str, int]]
+        Sectors given by another document than "key": {sector code: (its
+        key in PDF_SOURCES, physical page)}, e.g. "99G01": ("epsmr-ra2025", 14).
     """
 
     key: str
@@ -57,28 +62,49 @@ class DomTable:
     adult_page: int
     child_page: int
     sectors: dict[str, tuple[str, tuple[str, ...]]]
+    cited: dict[str, tuple[str, int]] = field(default_factory=dict)
+
+    @property
+    def keys(self) -> set[str]:
+        """Keys of all its documents, e.g. {"ars-reunion-prs", "epsmr-ra2025"}."""
+        return {self.key, *(key for key, _ in self.cited.values())}
+
+    def source(self, code: str) -> tuple[str, int]:
+        """
+        Key and physical page of the document giving a sector.
+
+        Examples
+        --------
+        >>> REUNION.source("99G04"), REUNION.source("99I02")
+        (('ars-reunion-prs', 67), ('epsmr-ra2025', 15))
+        """
+        return self.cited.get(code) or (self.key, self.adult_page if code[2] == "G" else self.child_page)
 
 
 EPSMR = "Établissement public de santé mentale de La Réunion"
 CHU_SUD = "CHU de La Réunion (site Sud)"
 
+# The three pôles of the EPSMR, each an adult and a child sector with the
+# same communes, and their page in its 2025 activity report, e.g. Nord:
+# Saint-Denis and Sainte-Marie, page 14.
+_EPSMR_POLES = {
+    ("99G01", "99I01"): (("97411", "97418"), 14),
+    ("99G02", "99I02"): (("97420", "97409", "97402", "97421", "97410", "97406", "97419"), 15),
+    ("99G03", "99I05"): (("97408", "97407", "97415", "97423", "97413"), 15),
+}
 REUNION = DomTable(
     key="ars-reunion-prs",
     dept="974",
     adult_page=67,
     child_page=68,
     sectors={
-        "99G01": (EPSMR, ("97411", "97418")),
-        "99G02": (EPSMR, ("97420", "97409", "97402", "97421", "97410", "97406", "97419")),
-        "99G03": (EPSMR, ("97408", "97407", "97415", "97423", "97413")),
+        **{code: (EPSMR, communes) for codes, (communes, _) in _EPSMR_POLES.items() for code in codes},
         "99G04": (CHU_SUD, ("97401", "97404", "97414", "97424", "97403", "97422")),
         "99G05": (CHU_SUD, ("97416", "97405", "97412", "97417")),
-        "99I01": (EPSMR, ("97411", "97418")),
-        "99I02": (EPSMR, ("97420", "97409", "97402", "97421", "97410", "97406", "97419")),
-        "99I05": (EPSMR, ("97408", "97407", "97415", "97423", "97413")),
         "99I04": (CHU_SUD, ("97401", "97404", "97414", "97424", "97403")),
         "99I03": (CHU_SUD, ("97422", "97416", "97405", "97412", "97417")),
     },
+    cited={code: ("epsmr-ra2025", page) for codes, (_, page) in _EPSMR_POLES.items() for code in codes},
 )
 
 EPSMG = "Établissement public de santé mentale de Guadeloupe"
@@ -156,10 +182,11 @@ def add_dom(*, entries: list[dict], sectors: dict[str, dict]) -> set[str]:
     added: set[str] = set()
     for table in TABLES:
         for code, (etab, _) in table.sectors.items():
+            key, page = table.source(code)
             sectors[code] = {
                 "d": sector_dept(code),
-                "g": table.key,
-                "page": table.adult_page if code[2] == "G" else table.child_page,
+                "g": key,
+                "page": page,
                 "att": f"Établissement désigné : {etab}",
                 "own": True,
                 "shared": [],
@@ -175,15 +202,18 @@ def add_dom(*, entries: list[dict], sectors: dict[str, dict]) -> set[str]:
                 logger.warning(f"{table.dept}: {entry['name']} ({entry['insee']}) in no sector")
                 continue
             used.add(entry["insee"])
-            entry["g"] = table.key
+            (key, page), (child_key, child_page) = table.source(kinds["G"]), table.source(kinds["I"])
+            if child_key != key:
+                raise ValueError(f"{table.dept}: {entry['name']} cites {key} and {child_key}")
+            entry["g"] = key
             entry["parts"].append(
                 {
                     "label": entry["name"],
                     "part": "",
                     "a": kinds["G"],
                     "c": kinds["I"],
-                    "page": table.adult_page,
-                    "pc": table.child_page,
+                    "page": page,
+                    "pc": child_page,
                 }
             )
         unused = sorted(set(by_insee) - used)

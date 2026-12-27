@@ -92,7 +92,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/ban.py` | Streets missing from the street indexes: position of the house numbers from the Base Adresse Nationale (`data/ban-voies.csv`), nearest indexed streets |
 | `parser/geocode.py` | GPS position (`ll`) of the structures: BAN geocoder answers kept in `data/geocoded-addresses.csv` (`fetch-geocode`), accepted only in the right department, commune and street |
 | `parser/anap_parser.py` | Rest of France: sectors of each commune from the ANAP map (`data/anap-zones.csv`, `data/anap-insee-moves.csv`, `data/anap-insee-restored.csv`) |
-| `parser/dom_tables.py` | Overseas departments, absent from the ANAP map, one `DomTable` each: La Réunion (974) from the ARS regional health plan 2012-2016 (target column), Guadeloupe (971) from the 2026 CRC report on its EPSM; sector codes `99G..`/`96G..` mapped to their department by `departments.sector_dept` |
+| `parser/dom_tables.py` | Overseas departments, absent from the ANAP map, one `DomTable` each: La Réunion (974) from the EPSMR 2025 activity report for its Nord, Est and Ouest sectors and the ARS regional health plan 2012-2016 (target column) for the CHU Sud ones (`cited` gives the document of each sector not from `key`), Guadeloupe (971) from the 2026 CRC report on its EPSM; sector codes `99G..`/`96G..` mapped to their department by `departments.sector_dept` |
 | `parser/fetch_anap.py` | Extraction of the ANAP map into `data/` (run by hand) |
 | `parser/finess_parser.py` | CMPs of the ANAP sectors without one, deduced from FINESS (`data/finess-cmp.csv`): sector from the name and commune of each CMP |
 | `parser/fetch_finess.py` | Extraction of the FINESS CMPs and CATTPs into `data/` (run by hand) |
