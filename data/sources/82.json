@@ -46,15 +46,15 @@
     "file": "ch-montauban-psychiatrie-adulte-cmp-2026.html",
     "keep_finess": true
   },
-  "ptsm82-2021": {
-    "name": "Diagnostic du projet territorial de santé mentale de Tarn-et-Garonne, mars 2021",
-    "title": "PTSM 82, diagnostic",
-    "edition": "mars 2021",
-    "url": "https://sante.gouv.fr/IMG/pdf/ptsm82.pdf",
-    "archive": "https://web.archive.org/web/20230119203745id_/https://sante.gouv.fr/IMG/pdf/ptsm82.pdf",
-    "pinned": "archive",
-    "sha256": "8e109ced56d52335b1a261ffa0811217366313baab1b33d50bd6222c84374ddb",
-    "file": "ptsm82-2021.pdf"
+  "ch-montauban-hdj-ados-2024": {
+    "note": "Leaflet of the adolescent day hospital, dated by its upload folder (2024/07/04) and its PDF modification date (June 2024). Its p. 2 names « Le secteur de psychiatrie infanto-juvénile du Tarn et Garonne (82.I.01) », the department's single child sector, as the March 2021 PTSM diagnostic did (https://sante.gouv.fr/IMG/pdf/ptsm82.pdf, p. 28), which it replaces.",
+    "name": "Plaquette « Hôpital de jour pour adolescents », CH de Montauban, juin 2024",
+    "title": "CH de Montauban, hôpital de jour pour adolescents",
+    "edition": "juin 2024",
+    "url": "https://www.ch-montauban.fr/media/uploads/2024/07/04/plaquette-hopital-de-jour-adolescents.pdf",
+    "archive_pending": true,
+    "sha256": "c7be56985d0490b774a55873a1197d4ab6d30f653ef8d5ef4510be90c95b3b8c",
+    "file": "ch-montauban-hdj-ados-2024.pdf"
   },
   "ch-montauban-presentation": {
     "name": "Page « Présentation » du CH de Montauban, décembre 2026",
