@@ -495,6 +495,16 @@
     "sha256": "6fc90ae9ece006e32f9d1d29f55a31006f9f4f69d6348ebfb05af0f297671e38",
     "file": "ch-pyrenees-cmp-mauleon-2023.pdf"
   },
+  "ch-pyrenees-cmp-duchene-2023": {
+    "doc": "ch-pyrenees-cmp-duchene-2023: commune_checks.py (page du CMP Henri Duchêne, « secteur G04 (Ouzom, Gave et Rives du Neez et Pau) » : la numérotation du CH n'est pas celle de l'ANAP, d'où une ligne au niveau de l'hôpital 64G02+64G03+64G04+64G05 pour Pau).",
+    "name": "« C.M.P. Henri Duchêne », Centre hospitalier des Pyrénées, décembre 2023",
+    "title": "Centre hospitalier des Pyrénées, CMP Henri Duchêne",
+    "edition": "page modifiée en décembre 2023",
+    "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-henri-duchene-2/",
+    "archive_pending": true,
+    "sha256": "8906a0e81bdb12d630a6bca1f71f0dd7765f87a7eefd75cb38059e243c7ff4cc",
+    "file": "ch-pyrenees-cmp-duchene-2023.html"
+  },
   "chcb-secteur-6-2025": {
     "doc": "Page du secteur 6 de psychiatrie adulte du CH de la Côte Basque (64G06, octobre 2025).",
     "note": "Charente-Maritime, Hôpitaux La Rochelle Ré Aunis: the \"Annuaire CMP\" page (CMP posts of January 2024) lists every commune of its adult sectors in a select, each option carrying a data-cmp-secteur id (20506, 20515, 20521). The site answers with the adult CMP of that id: Le Sémaphore and the Marans, Saint-Martin-de-Ré and Surgères antennas for 20506 (17G01), Le Belem for 20515 (17G02), Le Pavois, L'Estran and Le Cap for 20521 (17G03), each CMP under that single code in france.jsonl. La Rochelle itself is split by street and L'Ile d'Aix has no CMP; the child CMP only come from a POST request, left out. Communes merged since (Marennes, Saint-Germain-de-Marencennes, Vandré) are left out. Pyrénées-Atlantiques, CH de la Côte Basque: the \"Secteur 6\" page of the adult psychiatry lists the communes of the sector (sitemap lastmod October 2025, no date printed), printed code 6 = 64G06 (CMP Cambo, Saint-Jean-Pied-de-Port, Saint-Jean-de-Luz, Hendaye). The Saint-Jean-Pied-de-Port area is given as a range (\"de Bidarray à Mendive\") and left out. The sector 7 and 8 pages give cantons, not communes.",

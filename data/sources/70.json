@@ -33,5 +33,15 @@
     "pinned": "archive",
     "sha256": "92cb4b7bf28c522125ff7a417c988258576566ac097827e56ff1415fc465fd76",
     "file": "sante-fr-rioz-cmpa-2026.html"
+  },
+  "ptsm70-diagnostic-2019": {
+    "doc": "ptsm70-diagnostic-2019: commune_checks.py (p. 17 : l'intersecteur de pédopsychiatrie de l'AHBFC, 70I01, couvre la Haute-Saône « hors territoire d'Héricourt et de Champagney ». Les 29 exclusions sont une dérivation volontairement large, non imprimée : les communes actuelles de la CC du Pays d'Héricourt (20) et de la CC Rahin et Chérimont (9), qui restent donc non confirmées.)",
+    "name": "« Projet territorial de santé mentale de la Haute-Saône, diagnostic », ARS Bourgogne-Franche-Comté, septembre 2019",
+    "title": "ARS Bourgogne-Franche-Comté, PTSM de la Haute-Saône",
+    "edition": "septembre 2019",
+    "url": "https://www.bourgogne-franche-comte.ars.sante.fr/system/files/2019-09/PTSM70_Septembre2019.pdf",
+    "archive_pending": true,
+    "sha256": "31ab4e7eca9b5a82d3cb9e82c626de94c7cda3f90dfb6dcc40915b2d9f119586",
+    "file": "ptsm70-diagnostic-2019.pdf"
   }
 }
