@@ -749,6 +749,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 2B,"résidence Fior d'Isula, 20220 L'Île-Rousse",42.63057,8.93444,0.65,street,Rue Fior di l'Isula,20220,L'Île-Rousse,,2B134
 2B,"résidence les Pleiades, 20600 Bastia",42.67323,9.43946,0.69,street,Les Pléiades,20600,Bastia,,2B033
 30,"1, avenue Émile Jamais 30250 Sommières",43.78085,4.09179,0.95,housenumber,Avenue Emile Jamais,30250,Sommières,,30321
+30,"1, rue Sainte-Anne, 30000 Nîmes",43.83367,4.36360,0.59,housenumber,Rue Jeanne d'Arc,30000,Nîmes,,30189
 30,"1, rue des Micocouliers, 30200 Bagnols-sur-Cèze",44.15723,4.61633,0.95,housenumber,Rue des Micocouliers,30200,Bagnols-sur-Cèze,,30028
 30,"10 rue Pasteur, 30300 Beaucaire",43.80519,4.63892,0.96,housenumber,Rue Pasteur,30300,Beaucaire,,30032
 30,"10, rue Pasteur, 30300 Beaucaire",43.80519,4.63892,0.96,housenumber,Rue Pasteur,30300,Beaucaire,,30032
@@ -756,7 +757,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 30,"171 route de Sauve, 30900 Nîmes",43.83961,4.32098,0.98,housenumber,Route de Sauve,30900,Nîmes,,30189
 30,"190 rue du 19 Mars 1962, 30200 Bagnols-sur-Cèze",44.15445,4.62020,0.96,housenumber,Rue du 19 Mars 1962,30200,Bagnols-sur-Cèze,,30028
 30,"190, rue du 19 Mars 1962, 30200 Bagnols-sur-Cèze",44.15445,4.62020,0.96,housenumber,Rue du 19 Mars 1962,30200,Bagnols-sur-Cèze,,30028
-30,"203, rue du Lot des Truquailles, 30960 Les Mages",44.22555,4.16626,0.95,housenumber,Rue du lot des Truquailles,30960,Les Mages,,30152
 30,22 Grand Rue Jean Moulin – 30100 ALES,44.12338,4.07347,0.97,housenumber,Grand Rue Jean Moulin,30100,Alès,,30007
 30,"27, boulevard des Cevennes, 30120 Le Vigan",43.98632,3.60256,0.96,housenumber,Boulevard des Cévennes,30120,Le Vigan,,30350
 30,"29 Avenue Emmanuel d'Alzon, 30120 Le Vigan",43.99235,3.60930,0.96,housenumber,Avenue Emmanuel d'Alzon,30120,Le Vigan,,30350
@@ -779,6 +779,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 30,"Maison des Services, avenue du Mont Aigoual, 34190 Ganges",43.93109,3.70688,0.62,street,Avenue du Mont Aigoual,34190,Ganges,,34111
 30,"Route de Ganges, 30170 Saint-Hippolyte-du-Fort",43.96068,3.84527,0.96,street,Route de Ganges,30170,Saint-Hippolyte-du-Fort,,30263
 30,"Rue Hoche, 30000 Nîmes",43.84708,4.36741,0.97,street,Rue Hoche,30000,Nîmes,,30189
+30,"Rue Montaury, 30900 Nîmes",43.83400,4.34380,0.98,street,Rue Montaury,30900,Nîmes,,30189
+30,"Rue cité Paul Giran Pellecuer, 30000 Nîmes",43.84970,4.37478,0.74,street,Rue Cité Paul Giran,30000,Nîmes,,30189
+30,chemin des Truquailles – 30960 LES MAGES,44.22494,4.16820,0.96,street,Chemin des Truquaillés,30960,Les Mages,,30152
 30,"chemin du Paradis, Bp 56, 30700 Uzès",44.00808,4.41145,0.96,street,Chemin du Paradis,30700,Uzès,,30334
 30,"galerie des Patres, 30700 Uzès",44.00077,4.40709,0.67,street,Chemin de la Galerie des Pâtres,30700,Uzès,,30334
 31,"1 allée des Flandres Dunkerque 1940, bâtiment B1, 31700 Blagnac",43.63820,1.38075,0.72,housenumber,Allée Flandres Dunkerque 1940,31700,Blagnac,,31069

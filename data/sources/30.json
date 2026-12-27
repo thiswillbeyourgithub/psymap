@@ -23,7 +23,7 @@
   },
   "ch-ales-psychiatrie-adulte-2026": {
     "doc": "ch-ales-psychiatrie-adulte-2026, ch-ales-psychiatrie-enfant-2026 (keep_finess): transcribed_cmps.py (Gard, web pages).",
-    "note": "Gard, CH Alès-Cévennes: the adult psychiatry page lists its three CMP and the child page its two Alès CMP, without sector names; codes from the FINESS units at the same addresses. The child page lacks the Anduze, Saint-Hippolyte and Le Vigan CMP of FINESS, so those stay (\"keep_finess\"). Web pages.",
+    "note": "Gard, CH Alès-Cévennes: the adult psychiatry page lists its three CMP and the child page its two Alès CMP, without sector names; codes from the FINESS units at the same addresses. The child page lacks the Anduze, Saint-Hippolyte and Le Vigan CMP of FINESS, so those stay (\"keep_finess\"). The 2023 welcome booklet (ch-ales-livret-2023, p. 25) adds the CMPEA of Les Mages, a commune only 30I02 covers. Web pages and PDF.",
     "name": "CH Alès-Cévennes",
     "title": "Psychiatrie adulte",
     "edition": "mai 2026",
@@ -44,9 +44,19 @@
     "file": "ch-ales-psychiatrie-enfant-2026.html",
     "keep_finess": true
   },
+  "ch-ales-livret-2023": {
+    "name": "Livret d'accueil 2023, Centre hospitalier d'Alès-Cévennes, septembre 2023",
+    "title": "CH Alès-Cévennes, livret d'accueil 2023",
+    "edition": "septembre 2023",
+    "url": "https://www.ch-ales.fr/wp-content/uploads/2023/09/Livret-daccueil-2023-V19.09.2023.pdf",
+    "archive": "https://web.archive.org/web/20240714103057id_/https://www.ch-ales.fr/wp-content/uploads/2023/09/Livret-daccueil-2023-V19.09.2023.pdf",
+    "pinned": "archive",
+    "sha256": "39f5af43c8a7c94318dbf01f1ee8bc1d3fe1a9df0fa93f88fb293e9726c90494",
+    "file": "ch-ales-livret-2023.pdf"
+  },
   "unafam-gard-guide": {
     "doc": "unafam-gard-guide: transcribed_cmps.py (Gard, PDF guide).",
-    "note": "Gard, CH Le Mas Careiron (30G05-30G07) et psychiatrie de l'enfant (30I03). Le site du Mas Careiron n'a pas de capture : CMP d'Uzès, Beaucaire, Remoulins, Bagnols et Ganges depuis le guide UNAFAM 2018 (sans codes, secteur de la commune), Anduze et Le Vigan depuis Santé.fr. Enfants : CMPEA Unité Sud du CHU de Nîmes (Vauvert, Saint-Gilles) et Le Bosquet (Cigalières). FINESS est gardé à côté. Guide PDF et web pages.",
+    "note": "Gard, CH Le Mas Careiron (30G05-30G07) et psychiatrie de l'enfant (30I03). Le site du Mas Careiron n'a pas de capture : CMP d'Uzès, Beaucaire, Remoulins, Bagnols et Ganges depuis le guide UNAFAM 2018 (sans codes, secteur de la commune), Anduze et Le Vigan depuis Santé.fr. Enfants : CMPEA des unités Ouest, Est (Nîmes) et Sud (Vauvert, Saint-Gilles) du CHU de Nîmes et Le Bosquet (Cigalières). FINESS est gardé à côté. Guide PDF et web pages.",
     "name": "Guide des services de soins et d'aides à la vie sociale du Gard, UNAFAM, édition 2018",
     "title": "UNAFAM Gard, guide 2018",
     "edition": "2018",
