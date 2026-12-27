@@ -36,7 +36,7 @@
     "scanned": true
   },
   "ght04-pedopsychiatrie": {
-    "doc": "ght04-pedopsychiatrie, ght04-psychiatrie-adulte, chbd-psychiatrie-infanto-juvenile, ch-castelluccio-psychiatrie-enfant, cglpl-castelluccio-2017, cglpl-san-ornello-2020: commune_checks.py (Alpes-de-Haute-Provence, Hautes-Alpes, Corse, data/commune-checks.csv, whole department).",
+    "doc": "ght04-pedopsychiatrie, ght04-psychiatrie-adulte, chbd-psychiatrie-infanto-juvenile, ch-castelluccio-psychiatrie-enfant, ch-castelluccio-psychiatrie-adulte, cglpl-san-ornello-2020: commune_checks.py (Alpes-de-Haute-Provence, Hautes-Alpes, Corse, data/commune-checks.csv, whole department).",
     "name": "Page « Pédopsychiatrie » (offre de soins), GHT des Alpes-de-Haute-Provence, décembre 2026",
     "title": "GHT 04, pédopsychiatrie",
     "edition": "décembre 2026",

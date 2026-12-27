@@ -31,14 +31,14 @@
     "sha256": "9564532800c118da7242c20afda39be5ddecc66fd5725f05891634699cf5a483",
     "file": "ch-castelluccio-psychiatrie-enfant-2026.html"
   },
-  "cglpl-castelluccio-2017": {
-    "name": "« Rapport de visite du centre hospitalier spécialisé de Castelluccio (Corse-du-Sud) », CGLPL, décembre 2018 (visite d'avril 2017)",
-    "title": "CGLPL, CHS de Castelluccio (Ajaccio)",
-    "edition": "décembre 2018",
-    "url": "https://www.cglpl.fr/app/uploads/2018/12/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-de-Castelluccio-Corse-du-Sud.pdf",
-    "archive": "https://web.archive.org/web/20261226031545id_/https://www.cglpl.fr/app/uploads/2018/12/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-de-Castelluccio-Corse-du-Sud.pdf",
+  "ch-castelluccio-psychiatrie-adulte": {
+    "name": "Page « Psychiatrie adulte », CH de Castelluccio (Ajaccio), août 2026",
+    "title": "CH de Castelluccio, psychiatrie adulte",
+    "edition": "août 2026",
+    "url": "https://www.ch-castelluccio.fr/services/psychiatrie-adulte",
+    "archive": "https://web.archive.org/web/20260809100729id_/https://www.ch-castelluccio.fr/services/psychiatrie-adulte",
     "pinned": "archive",
-    "sha256": "48e203b8794dd8e4e9e76d92e2e994f1b7eb51f6e87be771dc2af5df0e3883ca",
-    "file": "cglpl-castelluccio-2017.pdf"
+    "sha256": "c21ef6e840433e5c8fafc1bea7dbb60d213ddf4f012e5eff4984fdcede9269fa",
+    "file": "ch-castelluccio-psychiatrie-adulte-2026.html"
   }
 }
