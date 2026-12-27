@@ -3069,6 +3069,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 86,"18, rue Salvador Allende, 86400 Civray",46.14049,0.29492,0.95,housenumber,Rue Salvador Allende,86400,Civray,,86078
 86,"19, rue Jules Ferry, 86170 Neuville-de-Poitou",46.68235,0.24267,0.77,locality,,86170,Neuville-de-Poitou,,86177
 86,"2, rue Henri Dunant, 86500 Montmorillon",46.42888,0.86625,0.96,housenumber,Rue Henri Dunant,86500,Montmorillon,,86165
+86,"25 Rue Maurice Aguillon, 86110 Mirebeau",46.78743,0.18291,0.95,housenumber,Rue Maurice Aguillon,86110,Mirebeau,,86160
 86,"25, rue Maurice Aiguillon, 86110 Mirebeau",46.78743,0.18291,0.88,housenumber,Rue Maurice Aguillon,86110,Mirebeau,,86160
 86,"37, rue Faideau, 86300 Chauvigny",46.57049,0.64490,0.96,housenumber,Rue Faideau,86300,Chauvigny,,86070
 86,7 Allée Martin Luther King 86000 Poitiers,46.58110,0.36362,0.97,housenumber,Allée Martin Luther King,86000,Poitiers,,86194

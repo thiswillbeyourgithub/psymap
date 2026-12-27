@@ -126,5 +126,17 @@
     "pinned": "archive",
     "sha256": "81544b0a7d376e8c250b1f15ab7e7b639aa4162c0d887e377d0910bcbd9729f5",
     "file": "ch-laborit-communes-2026.json"
+  },
+  "sante-fr-cmp-mirebeau": {
+    "doc": "sante-fr-cmp-mirebeau: transcribed_cmps.py (Vienne, web page, keep_finess).",
+    "note": "Vienne, 86G01. La fiche ne donne pas de code ; la page du secteur 1 Poitiers-Loudun du CH Laborit cite l'antenne CMP de Mirebeau et donne le même secrétariat.",
+    "name": "Fiche « Cmp mirebeau », Santé.fr, consultée en décembre 2026",
+    "title": "CMP Mirebeau",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/mirebeau/cmp-mirebeau-0",
+    "archive_pending": true,
+    "sha256": "4b5e2c9187c9d36436367e868eb28a0b82dfbdd14c838748d7a42b447012b7cf",
+    "file": "sante-fr-cmp-mirebeau-2026.html",
+    "keep_finess": true
   }
 }
