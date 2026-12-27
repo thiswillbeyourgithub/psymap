@@ -175,11 +175,17 @@ def test_built_structure_has_position(data: dict) -> None:
     assert abs(lat - 48.7543) < 0.001 and abs(lon - 2.5044) < 0.001
 
 
-def test_geocode_upload_starts_with_a_byte_order_mark(monkeypatch: pytest.MonkeyPatch) -> None:
-    """The batch endpoint reads a small upload without BOM as Latin-1."""
+ANSWER_HEADER = "i,q,latitude,longitude,result_score,result_type,result_street,result_postcode,result_city,result_oldcity,result_citycode\n"
+
+
+def fake_endpoint(monkeypatch: pytest.MonkeyPatch, answers: list[str]) -> list[bytes]:
+    """Make the batch endpoint answer `answers` (CSV rows after the header) in turn; return the uploads."""
     sent = []
 
     class Answer:
+        def __init__(self, rows: str):
+            self.rows = rows
+
         def __enter__(self):
             return self
 
@@ -187,14 +193,32 @@ def test_geocode_upload_starts_with_a_byte_order_mark(monkeypatch: pytest.Monkey
             return False
 
         def read(self) -> bytes:
-            return b"i,q,latitude,longitude,result_score,result_type,result_street,result_postcode,result_city,result_oldcity,result_citycode\n"
+            return (ANSWER_HEADER + self.rows).encode()
 
     def urlopen(req, timeout):
         sent.append(req.data)
-        return Answer()
+        return Answer(answers[len(sent) - 1])
 
     monkeypatch.setattr(geocode.urllib.request, "urlopen", urlopen)
+    return sent
+
+
+def test_geocode_upload_starts_with_a_byte_order_mark(monkeypatch: pytest.MonkeyPatch) -> None:
+    """The batch endpoint reads a small upload without BOM as Latin-1."""
+    sent = fake_endpoint(monkeypatch, [""])
     geocode.geocode([("76", "Rue des Pres, 76400 Fécamp")])
     csv_part = sent[0].split(b"Content-Type: text/csv\r\n\r\n", 1)[1]
     assert csv_part.startswith(b"\xef\xbb\xbfi,q\n")
     assert "Fécamp".encode() in csv_part
+
+
+def test_geocode_asks_again_without_a_wrong_postcode(monkeypatch: pytest.MonkeyPatch) -> None:
+    """The data file prints 30000 for the rue des Tilleuls of Nîmes (30900)."""
+    sent = fake_endpoint(monkeypatch, [
+        "0,q,43.82861,4.38619,0.51,street,Rue des Piboules,30000,Nîmes,,30189\n",
+        "0,q,43.83224,4.35074,0.83,housenumber,Rue des Tilleuls,30900,Nîmes,,30189\n",
+    ])
+    [p] = geocode.geocode([("30", "61 r des tilleuls, 30000 Nîmes")])
+    assert "61 r des tilleuls, Nîmes".encode() in sent[1]
+    assert (p.street, p.postcode) == ("Rue des Tilleuls", "30900")
+    assert accept(p)

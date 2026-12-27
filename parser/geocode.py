@@ -14,7 +14,8 @@ Broustra, Sore" for the "CMP de Sore"):
 `build_data.py fetch-geocode` (run after a build) sends the addresses of the
 data files that are not in the extract yet to the batch endpoint of the
 geocoder (GEOCODE_URL, one CSV upload per GEOCODE_BATCH addresses) and
-appends their rows (`--all` sends every address again). The build then
+appends their rows (`--all` sends every address again), asking again
+without the postcode when the answer is refused (`geocode`). The build then
 gives each structure whose answer passes `accept` an "ll" key, `[lat, lon]`.
 
 The extract keeps every answer, even refused ones, so that tuning `accept`
@@ -363,12 +364,12 @@ def printed_town(address: str) -> tuple[str, str]:
     return m.group(1), town
 
 
-def same_street(address: str, street: str) -> bool:
+def same_street(address: str, street: str, last: bool = False) -> bool:
     """
     Whether at least half of the distinctive words of the street of an
     answer are in the address, give or take a typo, or its last one: the
     name of a street named after someone, whose first names the address
-    often leaves out.
+    often leaves out. With `last`, the last one is needed.
 
     Examples
     --------
@@ -398,6 +399,8 @@ def same_street(address: str, street: str) -> bool:
     False
     >>> same_street("25 les Hautes Plaines, 91940 Les Ulis", "Residence les Hautes Plaines")
     True
+    >>> same_street("rue Jacques Gavini, 20090 Ajaccio", "Rue Jacques Dominati", last=True)
+    False
     """
     distinctive = distinctive_words(street)
     printed = words(address)
@@ -410,6 +413,8 @@ def same_street(address: str, street: str) -> bool:
             w == word or (min(len(w), len(word)) >= 5 and difflib.SequenceMatcher(None, w, word).ratio() >= 0.8) for w in printed
         )
 
+    if last:
+        return bool(distinctive) and found(distinctive[-1])
     return 2 * sum(map(found, distinctive)) >= len(distinctive) or bool(distinctive) and found(distinctive[-1])
 
 
@@ -698,6 +703,13 @@ def geocode(addresses: list[tuple[str, str]], url: str = GEOCODE_URL) -> list[Po
     Geocode addresses with the BAN batch endpoint, one upload per
     GEOCODE_BATCH addresses.
 
+    A refused answer for an address printing its town is asked again
+    without the postcode, which the data file sometimes gets wrong ("61 r
+    des tilleuls, 30000 Nîmes" for 30900 went to the rue des Piboules); the
+    second answer replaces the first one when it passes `accept` and names
+    the last word of the printed street (not the "Rue Jacques Dominati"
+    for the "rue Jacques Gavini" of Ajaccio, 20090).
+
     Parameters
     ----------
     addresses : list[tuple[str, str]]
@@ -710,14 +722,42 @@ def geocode(addresses: list[tuple[str, str]], url: str = GEOCODE_URL) -> list[Po
     list[Position]
         One per address, accepted or not (see `accept`).
     """
+    out = _ask([(d, a, query_text(a)) for d, a in addresses], url)
+    again = [i for i, p in enumerate(out) if not accept(p) and printed_town(p.a)[1]]
+    retry = _ask([(out[i].d, out[i].a, without_postcode(query_text(out[i].a))) for i in again], url)
+    for i, p in zip(again, retry):
+        if accept(p) and same_street(without_asides(p.a), p.street, last=True):
+            out[i] = p
+    return out
+
+
+def without_postcode(query: str) -> str:
+    """
+    Query without its postcode.
+
+    Examples
+    --------
+    >>> without_postcode("61 r des tilleuls, 30000 Nîmes")
+    '61 r des tilleuls, Nîmes'
+    >>> without_postcode("Avenue du Président Kennedy, Le Grand Quevilly (76120)")
+    'Avenue du Président Kennedy, Le Grand Quevilly'
+    """
+    return re.sub(r"\s*\(?\b\d{5}\b\)?", "", query).replace(", ,", ",").strip(" ,")
+
+
+def _ask(queries: list[tuple[str, str, str]], url: str) -> list[Position]:
+    """
+    Answers of the batch endpoint to (department, address as printed,
+    query) triples, in the same order.
+    """
     out = []
-    for start in range(0, len(addresses), GEOCODE_BATCH):
-        batch = addresses[start : start + GEOCODE_BATCH]
+    for start in range(0, len(queries), GEOCODE_BATCH):
+        batch = queries[start : start + GEOCODE_BATCH]
         buf = io.StringIO()
         w = csv.writer(buf, lineterminator="\n")
         w.writerow(["i", "q"])
-        for i, (_, a) in enumerate(batch):
-            w.writerow([i, query_text(a)])
+        for i, (_, _, q) in enumerate(batch):
+            w.writerow([i, q])
         # Without a byte order mark the endpoint guesses the encoding, and
         # reads a small batch as Latin-1: "Rue des Pres, 76400 Fécamp" became
         # "FÃ©camp", answered "Chemin des Hauts Camps 76400 Saint-Léonard".
@@ -726,7 +766,7 @@ def geocode(addresses: list[tuple[str, str]], url: str = GEOCODE_URL) -> list[Po
         with urllib.request.urlopen(req, timeout=300) as resp:
             answer = resp.read().decode("utf-8-sig")
         for row in csv.DictReader(io.StringIO(answer)):
-            d, a = batch[int(row["i"])]
+            d, a, _ = batch[int(row["i"])]
             out.append(
                 Position(
                     d=d,

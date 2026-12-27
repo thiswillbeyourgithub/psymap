@@ -146,7 +146,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 06,"3 rue des abeilles, 06510 Carros",43.77164,7.19316,0.95,housenumber,Rue des Abeilles,06510,Carros,,06033
 06,"341, avenue du Gal Leclerc, 06700 Saint-Laurent-du-Var",43.67475,7.18905,0.87,housenumber,Avenue du Général Leclerc,06700,Saint-Laurent-du-Var,,06123
 06,"35 Avenue de la Gare, 06800 Cagnes-sur-Mer",43.65767,7.14740,0.97,housenumber,Avenue de la Gare,06800,Cagnes-sur-Mer,,06027
-06,"35 boulevard de La Madeleine, 06200 Nice",43.69293,7.24180,0.58,street,Boulevard de Magnan,06200,Nice,,06088
+06,"35 boulevard de La Madeleine, 06200 Nice",43.69610,7.24182,0.99,housenumber,Boulevard de la Madeleine,06000,Nice,,06088
 06,"35, avenue de la Gare, 06800 Cagnes-sur-Mer",43.65767,7.14740,0.97,housenumber,Avenue de la Gare,06800,Cagnes-sur-Mer,,06027
 06,"4 Avenue du Château, 06340 La Trinité",43.73975,7.31104,0.96,housenumber,Avenue du Château,06340,La Trinité,,06149
 06,"4, avenue du Chateau, 06340 La Trinité",43.73975,7.31104,0.96,housenumber,Avenue du Château,06340,La Trinité,,06149
@@ -628,7 +628,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 26,"1, allée des Rossignols, 26220 Dieulefit",44.52799,5.06448,0.96,housenumber,Allée des Rossignols,26220,Dieulefit,,26114
 26,103 bis chemin de Ravaly 26200 MONTELIMAR,44.53243,4.75969,0.91,housenumber,Chemin de Ravaly,26200,Montélimar,,26198
 26,"103 bis, chemin de Ravaly, 26200 Montélimar",44.53243,4.75969,0.91,housenumber,Chemin de Ravaly,26200,Montélimar,,26198
-26,"1049, route de Montélimar Quartier les Grands Moulins 26200 DIEULEFIT",44.55084,4.77098,0.50,street,Route de Dieulefit,26200,Montélimar,,26198
+26,"1049, route de Montélimar Quartier les Grands Moulins 26200 DIEULEFIT",44.52409,5.04132,0.57,street,Quartier les Grands Moulins,26220,Dieulefit,,26114
 26,126 avenue Victor Hugo 26000 VALENCE,44.92477,4.88796,0.98,housenumber,Avenue Victor Hugo,26000,Valence,,26362
 26,15 rue Diane de Poitiers 26240 SAINT VALLIER,45.18248,4.81585,0.96,housenumber,Rue Diane de Poitiers,26240,Saint-Vallier,,26333
 26,"16, allée Georges Bernanos, 26700 Pierrelatte",44.37488,4.70600,0.96,housenumber,Allée Georges Bernanos,26700,Pierrelatte,,26235
@@ -757,7 +757,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 2B,"résidence les Pleiades, 20600 Bastia",42.67323,9.43946,0.69,street,Les Pléiades,20600,Bastia,,2B033
 30,"1 Rue de la Citadelle, 30200 Bagnols-sur-Cèze",44.15666,4.61637,0.95,housenumber,Rue de la Citadelle,30200,Bagnols-sur-Cèze,,30028
 30,"1, avenue Émile Jamais 30250 Sommières",43.78085,4.09179,0.95,housenumber,Avenue Emile Jamais,30250,Sommières,,30321
-30,"1, rue Sainte-Anne, 30000 Nîmes",43.83367,4.36360,0.59,housenumber,Rue Jeanne d'Arc,30000,Nîmes,,30189
+30,"1, rue Sainte-Anne, 30000 Nîmes",43.83436,4.35070,0.97,housenumber,Rue Sainte-Anne,30900,Nîmes,,30189
 30,"10 rue Pasteur, 30300 Beaucaire",43.80519,4.63892,0.96,housenumber,Rue Pasteur,30300,Beaucaire,,30032
 30,"10, rue Pasteur, 30300 Beaucaire",43.80519,4.63892,0.96,housenumber,Rue Pasteur,30300,Beaucaire,,30032
 30,"12, rue Farciennes, 30300 Beaucaire",43.81094,4.63630,0.74,housenumber,Avenue de Farciennes,30300,Beaucaire,,30032
@@ -774,7 +774,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 30,"34 B, avenue Jean Baptiste Dumas 30100 Alès",44.13284,4.08053,0.90,housenumber,Avenue Jean Baptiste Dumas,30100,Alès,,30007
 30,"5, rue Mas de Barbet, 30600 Vauvert",43.70073,4.28334,0.83,street,Rue du Mas de Barbet,30600,Vauvert,,30341
 30,"59 bis, art de Ganges, 30170 Saint-Hippolyte-du-Fort",43.96068,3.84527,0.71,street,Route de Ganges,30170,Saint-Hippolyte-du-Fort,,30263
-30,"61 r des tilleuls, 30000 Nîmes",43.82861,4.38619,0.51,street,Rue des Piboules,30000,Nîmes,,30189
+30,"61 r des tilleuls, 30000 Nîmes",43.83225,4.35074,0.83,housenumber,Rue des Tilleuls,30900,Nîmes,,30189
 30,7 lotissement Fabiargues – 30500 ST AMBROIX,44.25430,4.20150,0.80,housenumber,Lotissement de Fabiargues,30500,Saint-Ambroix,,30227
 30,"79 La Figuière, 30140 Anduze",44.04417,3.98375,0.95,housenumber,La Figuière,30140,Anduze,,30010
 30,"79, chemin de la Figuiere, 30140 Anduze",44.04417,3.98375,0.70,housenumber,La Figuière,30140,Anduze,,30010
@@ -934,7 +934,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 35,"12 rue Franz Heller, 35700 RENNES",48.12971,-1.66402,0.97,housenumber,Rue Franz Heller,35700,Rennes,,35238
 35,"15 Boulevard Denis Papin, 35500 VITRE",48.10741,-1.21659,0.96,housenumber,Boulevard Denis Papin,35500,Vitré,,35360
 35,"15 rue du Château d’Eau, 35250 SAINT AUBIN D’AUBIGNE",48.26404,-1.60874,0.96,housenumber,Rue du Château d'Eau,35250,Saint-Aubin-d'Aubigné,,35251
-35,"154 rue de Châtillon, 35200 RENNES",48.09323,-1.64826,0.66,housenumber,Rue de Vern,35200,Rennes,,35238
+35,"154 rue de Châtillon, 35200 RENNES",48.09148,-1.67202,0.98,housenumber,Rue de Châtillon,35000,Rennes,,35238
 35,"16 Rue Pierre Semart, 35120 Dol-de-Bretagne",48.54455,-1.74875,0.88,housenumber,Rue Pierre Sémard,35120,Dol-de-Bretagne,,35095
 35,"16 rue Luc Urbain, 35580 GUICHEN",47.96678,-1.79467,0.96,housenumber,Rue Luc Urbain,35580,Guichen,,35126
 35,"2 allée des chataigniers, 35270 Combourg",48.41427,-1.73637,0.90,street,Allée Des Châtaigniers,35270,Combourg,,35085
@@ -1800,7 +1800,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 64,64240 Hasparren,43.39927,-1.31507,0.94,municipality,,64240,Hasparren,,64256
 64,Boulevard des Remparts – 64330 GARLIN,43.56231,-0.27190,0.95,street,Boulevard des Remparts,64330,Garlin,,64233
 64,Boulevard des remparts – 64330 GARLIN,43.56231,-0.27190,0.95,street,Boulevard des Remparts,64330,Garlin,,64233
-64,Centre Elgar - 64240 Hasparren,43.38340,-1.30485,0.51,street,Rue Argenterie,64240,Hasparren,,64256
+64,Centre Elgar - 64240 Hasparren,43.39927,-1.31507,0.51,municipality,,64240,Hasparren,,64256
 64,Place Berchon – 64800 NAY,43.18062,-0.26129,0.94,street,Place Berchon,64800,Nay,,64417
 64,Rue Jeanne Sibas – 64130 MAULEON,43.22320,-0.88743,0.69,street,Rue Jeanne de Sibas,64130,Mauléon-Licharre,,64371
 64,Rue Jeanne de Sibas – 64130 MAULEON,43.22320,-0.88743,0.76,street,Rue Jeanne de Sibas,64130,Mauléon-Licharre,,64371
@@ -2288,11 +2288,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"28, avenue du docteur Netter, 75012 Paris",48.84288,2.40539,0.84,housenumber,Avenue du Docteur Arnold Netter,75012,Paris,,75112
 75,"28, rue Darcet, 75017 Paris",48.88452,2.32463,0.97,housenumber,Rue Darcet,75017,Paris,,75117
 75,"28, rue Pouchet, 75017 Paris",48.89296,2.31972,0.98,housenumber,Rue Pouchet,75017,Paris,,75117
-75,"29 Rue Saint-Didier, 75016 Paris",48.85666,2.27603,0.65,housenumber,Rue Singer,75016,Paris,,75116
+75,"29 Rue Saint-Didier, 75016 Paris",48.86630,2.28582,0.98,housenumber,Rue Saint-Didier,75116,Paris,,75116
 75,"29, boulevard Bessières, 75017 Paris",48.89736,2.32534,0.98,housenumber,Boulevard Bessières,75017,Paris,,75117
 75,"29, rue Félicien David, 75016 Paris",48.84866,2.27363,0.98,housenumber,Rue Félicien David,75016,Paris,,75116
 75,"29, rue Navarin, 75009 Paris",48.87984,2.33781,0.87,housenumber,Rue de Navarin,75009,Paris,,75109
-75,"29, rue Saint-Didier, 75016 Paris",48.85666,2.27603,0.65,housenumber,Rue Singer,75016,Paris,,75116
+75,"29, rue Saint-Didier, 75016 Paris",48.86630,2.28582,0.98,housenumber,Rue Saint-Didier,75116,Paris,,75116
 75,"29, rue du Faubourg Saint-Antoine, 75011 Paris",48.85262,2.37168,0.98,housenumber,Rue du Faubourg Saint-Antoine,75011,Paris,,75111
 75,"3, Cité Angoulême, 75011 Paris",48.86669,2.37473,0.91,housenumber,Cité d'Angoulême,75011,Paris,,75111
 75,"3, avenue Jean Jaurès, 93330 Neuilly-sur-Marne",48.86286,2.54563,0.97,housenumber,Avenue Jean Jaures,93330,Neuilly-sur-Marne,,93050
@@ -4170,7 +4170,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,"1, chemin du Pont, 95640 Marines",49.14279,1.98994,0.95,housenumber,Chemin du Pont,95640,Marines,,95370
 95,"1, impasse du Petit Moulin, 95340 Persan",49.14430,2.27210,0.96,housenumber,Impasse du Petit Moulin,95340,Persan,,95487
 95,"1, place Marc Sangnier, 95500 Gonesse",49.00156,2.42274,0.96,housenumber,Place Marc Sangnier,95500,Gonesse,,95277
-95,"1, place de la Vesprée, 95000 Cergy",49.03710,2.07897,0.63,housenumber,Place de la Fontaine,95000,Cergy,,95127
+95,"1, place de la Vesprée, 95000 Cergy",49.04752,2.01472,0.58,housenumber,Rond-Point de la Vesprèe,95800,Cergy,,95127
 95,"1, place des Pinets, 95000 Cergy",49.04581,2.00948,0.96,housenumber,Place des Pinets,95000,Cergy,,95127
 95,"1, rue Cabanis - 75014 Paris",48.83023,2.34045,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
 95,"1, rue Nationale, 95490 Vauréal",49.03565,2.03401,0.97,housenumber,Rue Nationale,95490,Vauréal,,95637
@@ -4213,7 +4213,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,"16, rue Édouard Bourchy, 95260 Beaumont-sur-Oise",49.14212,2.28830,0.97,housenumber,Rue Edouard Bourchy,95260,Beaumont-sur-Oise,,95052
 95,"165, rue de Paris, 95680 Montlignon",49.02118,2.29254,0.96,housenumber,Rue de Paris,95680,Montlignon,,95426
 95,"17, place Marc Sangnier, 95500 Gonesse",49.00206,2.42284,0.96,housenumber,Place Marc Sangnier,95500,Gonesse,,95277
-95,"18, boulevard de la Paix, 95000 Cergy",49.03189,2.06342,0.63,housenumber,Boulevard du Port,95000,Cergy,,95127
+95,"18, boulevard de la Paix, 95000 Cergy",49.05331,2.03147,0.96,housenumber,Boulevard de la Paix,95800,Cergy,,95127
 95,"18, rue de la République, 95440 Écouen",49.02213,2.37764,0.96,housenumber,Rue de la République,95440,Écouen,,95205
 95,"19, rue de Vincourt, 95280 Jouy-le-Moutier",49.01033,2.05665,0.96,housenumber,Rue de Vincourt,95280,Jouy-le-Moutier,,95323
 95,"199, avenue de la Division Leclerc, 95200 Sarcelles",48.98994,2.37354,0.98,housenumber,Avenue de la Division Leclerc,95200,Sarcelles,,95585
@@ -4248,7 +4248,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,"31, avenue des Châtaigniers, 95150 Taverny",49.02470,2.18834,0.97,housenumber,Avenue des Châtaigniers,95150,Taverny,,95607
 95,"31, avenue du Terroir, 95000 Cergy",49.04750,2.01657,0.86,housenumber,Avenue du Terroir,95800,Cergy,,95127
 95,"31, rue Cauchoix, 95170 Deuil-la-Barre",48.97523,2.32135,0.97,housenumber,Rue Cauchoix,95170,Deuil-la-Barre,,95197
-95,"31, rue du Terroir, 95000 Cergy",49.03174,2.06482,0.70,housenumber,Rue du Brûloir,95000,Cergy,,95127
+95,"31, rue du Terroir, 95000 Cergy",49.04750,2.01657,0.73,housenumber,Avenue du Terroir,95800,Cergy,,95127
 95,"33, route Stratégique, 95240 Cormeilles-en-Parisis",48.98190,2.20654,0.90,street,Route Stratégique,95240,Cormeilles-en-Parisis,,95176
 95,"339, rue Louis Savoie, 95120 Ermont",48.99353,2.25726,0.97,housenumber,Rue Louis Savoie,95120,Ermont,,95219
 95,"34, avenue Pierre Sémard, 95400 Arnouville",48.99684,2.41503,0.96,housenumber,Avenue Pierre Semard,95400,Arnouville,,95019
@@ -4282,7 +4282,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,"51, rue des Valanchards, 95280 Jouy-le-Moutier",49.02078,2.01470,0.96,housenumber,Rue des Valanchards,95280,Jouy-le-Moutier,,95323
 95,"51-53, rue des Valanchards, 95280 Jouy-le-Moutier",49.02076,2.01447,0.90,housenumber,Rue des Valanchards,95280,Jouy-le-Moutier,,95323
 95,"52, rue de Paris, 95570 Moisselles",49.05020,2.33568,0.96,housenumber,Rue de Paris,95570,Moisselles,,95409
-95,"6, avenue de l'Ile-de-France, 95000 Pontoise",49.03415,2.08547,0.57,housenumber,Avenue de la Palette,95000,Pontoise,,95500
+95,"6, avenue de l'Ile-de-France, 95000 Pontoise",49.06496,2.09443,0.97,housenumber,Avenue de l’Ile de France,95300,Pontoise,,95500
 95,"6, avenue de l’Ile-de-France - 95300 Pontoise",49.06496,2.09443,0.97,housenumber,Avenue de l’Ile de France,95300,Pontoise,,95500
 95,"6, avenue du Maréchal Foch, 95500 Gonesse",49.00249,2.41951,0.89,housenumber,Avenue Maréchal Foch,95500,Gonesse,,95277
 95,"6, rue des Astres Beiges, 95000 Cergy",49.05054,2.01081,0.86,housenumber,Rue des Astres Beiges,95800,Cergy,,95127
@@ -4335,7 +4335,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 971,22 rue Théodore Gisors 97190 GOSIER,16.20943,-61.49641,0.82,street,Rue Theodore Gisors,97190,Le Gosier,,97113
 971,"26, Lot les Flamboyants, 97130 CAPESTERRE-BELLE-EAU",16.05359,-61.56348,0.55,street,Rue des Filaos,97130,Capesterre-Belle-Eau,,97107
 971,"33, rue Martin Luther King, 97100 BASSE-TERRE",15.99206,-61.72571,0.96,housenumber,Rue Martin Luther King,97100,Basse-Terre,,97105
-971,"41 Route du Raizet, Immeuble CARIBEX 2e étage porte de droite 97139 LES ABYMES",16.25277,-61.49347,0.40,street,Route de Caraque,97139,Les Abymes,,97101
+971,"41 Route du Raizet, Immeuble CARIBEX 2e étage porte de droite 97139 LES ABYMES",16.24220,-61.53085,0.34,street,Immeuble Liber Plocoste Sud,97139,Les Abymes,,97101
 971,"77 lotissement Desvarieux, Voie des colibris Bosredon 97111 MORNE-À-L’EAU",16.31233,-61.48812,0.39,locality,,97111,Morne-à-l'Eau,,97116
 971,93 rue les Poiriers 97139 ABYMES,16.28914,-61.49240,0.78,street,Rue des Poiriers,97139,Les Abymes,,97101
 971,A155 rue Léthière 97180 SAINTE-ANNE,16.22487,-61.38291,0.84,street,Rue Lethière,97180,Sainte-Anne,,97128
