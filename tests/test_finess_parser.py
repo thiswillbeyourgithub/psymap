@@ -111,6 +111,11 @@ def test_sector_given_by_a_document() -> None:
     bonneville = [{"insee": "74042", "name": "Bonneville", "parts": [{"a": "74G05", "c": "74I02"}]}]
     manet = {**row("CATTG ADULTES BONNEVILLE", dept="74", commune="042", cp="74130 BONNEVILLE"), "nofinesset": "740015110"}
     assert attach([manet], bonneville, {"74G05"}) == []
+    # The Feurs CMPs are at 10 rue de Randan (CH du Forez pages, 2026).
+    feurs = [{"insee": "42094", "name": "Feurs", "parts": [{"a": "42G04", "c": "42I02"}]}]
+    adults = {**row("CMP ADULTES FEURS", dept="42", commune="094", cp="42110 FEURS"), "nofinesset": "420012486"}
+    children = {**row("CMP - CATTP ENFANTS FEURS", dept="42", commune="094", cp="42110 FEURS"), "nofinesset": "420012494"}
+    assert attach([adults, children], feurs, {"42G04", "42I02"}) == []
 
 
 def test_split_city() -> None:

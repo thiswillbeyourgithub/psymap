@@ -94,6 +94,10 @@ FINESS_SOURCE: dict[str, str] = {
 # at 16 avenue Jean Léger and the Bonneville adult CATTG at 12 rue du Manet:
 # "" drops the "CMP ADULTES EVIAN-LES-BAINS" (74G07, place du Docteur Jean
 # Escoubès) and the "CATTG ADULTES BONNEVILLE" (74G05, 10 rue du Manet).
+# The CH du Forez pages (2026) put the adult CMP and the child CMP/CATTG of
+# Feurs at 10 rue de Randan: "" drops their FINESS copies "CMP ADULTES
+# FEURS" (42G04) and "CMP - CATTP ENFANTS FEURS" (42I02), rue Camille
+# Pariat, the hospital's address.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -109,6 +113,8 @@ SECTORS: dict[str, str] = {
     "290024223": "",
     "740013289": "",
     "740015110": "",
+    "420012486": "",
+    "420012494": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
