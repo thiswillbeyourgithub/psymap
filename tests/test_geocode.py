@@ -115,6 +115,8 @@ def test_accept_keeps(change: dict) -> None:
         ("Immeuble Futura rue Degenestais - 76170 Lillebonne", "rue Degenestais, 76170 Lillebonne"),
         # The name before the street goes.
         ("Château Prost, Place du Château, 21130 Auxonne", "Place du Château, 21130 Auxonne"),
+        # The town first, its postcode in brackets: the geocoder went to Illzach.
+        ("Muzillac (56190), 32 rue du Hinly, centre Les Bruyères", "32 rue du Hinly, centre Les Bruyères, 56190 Muzillac"),
     ],
 )
 def test_query_text(address: str, query: str) -> None:

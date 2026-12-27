@@ -214,7 +214,7 @@ def query_text(address: str) -> str:
     >>> query_text("21, rue Thiers, 88000, Epinal, Porte 2")
     '21, rue Thiers, 88000, Epinal'
     >>> query_text("Muzillac (56190), 3 rue du Stade")
-    'Muzillac (56190), 3 rue du Stade'
+    '3 rue du Stade, 56190 Muzillac'
     >>> query_text("Mairie d'Eauze - Place de la République -BP 20 - 32800 EAUZE")
     'Place de la République, 32800 EAUZE'
     >>> query_text("Rue de l'Eden, Le Manuesca, 3e étage, MANOSQUE, 04100")
@@ -229,6 +229,11 @@ def query_text(address: str) -> str:
     # A postcode printed after its town: put it back in front.
     if len(parts) > 1 and POSTCODE_RE.fullmatch(parts[-1]):
         parts[-2:] = [f"{parts[-1]} {parts[-2]}"]
+    # A town printed first with its postcode in brackets: put it last, the
+    # geocoder sent "Muzillac (56190), 3 rue du Stade" to Illzach.
+    town_first = re.fullmatch(r"([^\d()]+?)\s*\((\d{5})\)", parts[0]) if len(parts) > 1 else None
+    if town_first:
+        parts = parts[1:] + [f"{town_first[2]} {town_first[1]}"]
     # Floors and buildings go first, so that the "3" of "3e étage" is not
     # taken for a house number below.
     parts = [q for q in map(_without_noise, parts) if q] or parts
@@ -252,9 +257,8 @@ def query_text(address: str) -> str:
             parts = parts[start:]
         elif not POSTCODE_RE.fullmatch(parts[first].split()[0]):
             parts = parts[first:]
-    # What follows the town is a building or a door too, unless the town
-    # comes first ("Muzillac (56190), 3 rue du Stade") or the postcode stands
-    # alone before it ("21, rue Thiers, 88000, Epinal").
+    # What follows the town is a building or a door too, unless the postcode
+    # stands alone before it ("21, rue Thiers, 88000, Epinal").
     town = max((i for i, p in enumerate(parts) if POSTCODE_RE.search(p)), default=0)
     if town:
         parts = parts[: town + 1 + bool(POSTCODE_RE.fullmatch(parts[town]))]

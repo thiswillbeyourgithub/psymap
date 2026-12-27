@@ -1505,19 +1505,19 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 56,"7 rue de Kéramont, Plouay",47.91367,-3.32965,0.96,housenumber,Rue de Keramont,56240,Plouay,,56166
 56,"76 Faubourg de la Madeleine, 56140 Malestroit",47.81353,-2.37621,0.96,housenumber,Faubourg de la Madeleine,56140,Malestroit,,56124
 56,"8 rue du Dr Carpentier, 56700 Hennebont",47.80564,-3.27393,0.73,housenumber,Rue du Docteur Paul Carpentier,56700,Hennebont,,56083
-56,"Auray (56400), 19 rue Général Auguste La Houlle",47.67102,-2.99740,0.67,housenumber,Rue du Gal Auguste la Houille,56400,Auray,,56007
-56,"Auray (56400), 27 rue Pierre de Coubertin",47.67589,-2.98869,0.87,housenumber,Rue Pierre de Coubertin,56400,Auray,,56007
+56,"Auray (56400), 19 rue Général Auguste La Houlle",47.67102,-2.99740,0.74,housenumber,Rue du Gal Auguste la Houille,56400,Auray,,56007
+56,"Auray (56400), 27 rue Pierre de Coubertin",47.67589,-2.98869,0.96,housenumber,Rue Pierre de Coubertin,56400,Auray,,56007
 56,"FAM de Belle-Ile, Le Palais",,,0.00,,,,,,
-56,"Locminé (56500), zone artisanale de Kerjean",47.99356,-2.83705,0.61,street,Zone artisanale de Kerivan,56500,Évellys,Naizin,56144
-56,"Muzillac (56190), 3 rue du Stade",47.77804,7.34821,0.49,housenumber,Rue du Stade,68110,Illzach,,68154
-56,"Muzillac (56190), 32 rue du Hinly, centre Les Bruyères",,,0.00,,,,,,
+56,"Locminé (56500), zone artisanale de Kerjean",47.87554,-2.82546,0.69,locality,,56500,Locminé,,56117
+56,"Muzillac (56190), 3 rue du Stade",47.55547,-2.47997,0.96,housenumber,Rue du Stade,56190,Muzillac,,56143
+56,"Muzillac (56190), 32 rue du Hinly, centre Les Bruyères",47.56205,-2.47346,0.59,housenumber,Rue du Hinly,56190,Muzillac,,56143
 56,"Ménimur, 4 avenue Edgar Degas, Vannes",47.67191,-2.76557,0.97,housenumber,Avenue Edgar Degas,56000,Vannes,,56260
-56,"Ploërmel (56800), rue Francis Mayer, Parc d'Activités de Ronsouze",47.92519,-2.39017,0.47,street,Rue de Ronsouze,56800,Ploërmel,Ploërmel,56165
-56,"Questembert (56230), Espace de santé Ségalen, 3 rue du Pont à Tan",47.66427,-2.45915,0.54,street,Rue du Pont à Tan,56230,Questembert,,56184
+56,"Ploërmel (56800), rue Francis Mayer, Parc d'Activités de Ronsouze",47.92519,-2.39017,0.49,street,Rue de Ronsouze,56800,Ploërmel,Ploërmel,56165
+56,"Questembert (56230), Espace de santé Ségalen, 3 rue du Pont à Tan",47.66427,-2.45915,0.91,street,Rue du Pont à Tan,56230,Questembert,,56184
 56,"Résidence Connect, bâtiment B, 28 bis rue du Général Leclerc, 56800 Ploërmel",47.92811,-2.39816,0.82,housenumber,Rue du General Leclerc,56800,Ploërmel,Ploërmel,56165
-56,"Sarzeau (56370), Domaine de Rhuys, 1A rue Adrien Régent",47.52779,-2.76353,0.59,housenumber,Rue Adrien Régent,56370,Sarzeau,,56240
-56,"Vannes (56000), Beaupré-Lalande, 3 rue Blaise Pascal",47.65642,-2.73724,0.60,housenumber,Rue Blaise Pascal,56000,Vannes,,56260
-56,"Vannes (56000), Laroiseau, 11 rue Anita Conti",47.67155,-2.78577,0.67,housenumber,Rue Anita Conti,56000,Vannes,,56260
+56,"Sarzeau (56370), Domaine de Rhuys, 1A rue Adrien Régent",47.52779,-2.76353,0.96,housenumber,Rue Adrien Régent,56370,Sarzeau,,56240
+56,"Vannes (56000), Beaupré-Lalande, 3 rue Blaise Pascal",47.65642,-2.73724,0.97,housenumber,Rue Blaise Pascal,56000,Vannes,,56260
+56,"Vannes (56000), Laroiseau, 11 rue Anita Conti",47.67155,-2.78577,0.97,housenumber,Rue Anita Conti,56000,Vannes,,56260
 57,"1 rue Nicolas Jung, 57050 Metz",49.13318,6.15451,0.97,housenumber,Rue Nicolas Jung,57050,Metz,,57463
 57,"1, rue de l'Hotel de Ville, 57380 Faulquemont",49.04855,6.59470,0.95,housenumber,Rue de l'Hôtel de Ville,57380,Faulquemont,,57209
 57,"1, rue de la Poterne, 57100 THIONVILLE",49.35665,6.16581,0.96,housenumber,Rue de la Poterne,57100,Thionville,,57672
