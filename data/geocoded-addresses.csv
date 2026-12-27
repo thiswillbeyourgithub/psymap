@@ -1428,7 +1428,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 52,"avenue du Capitaine Baudoin, 52200 Langres",47.85450,5.32976,0.96,street,Avenue du Capitaine Baudoin,52200,Langres,Langres,52269
 52,"route de Nancy, 52200 Langres",47.86817,5.32860,0.77,street,Rue de Nancy,52200,Langres,Langres,52269
 53,"1, quai du Docteur Georges Lefèvre 53200 CHÂTEAU-GONTIER SUR MAYENNE",47.82603,-0.70138,0.84,housenumber,Quai du Docteur Lefevre,53200,Château-Gontier-sur-Mayenne,Château-Gontier,53062
-53,"1, route de Nantes, 53400 Craon",47.84611,-0.96292,0.90,street,route de Nantes,53400,Craon,,53084
 53,"13, impasse Garnier, 53200 Château-Gontier-sur-Mayenne",47.82286,-0.70640,0.91,street,Impasse Garnier,53200,Château-Gontier-sur-Mayenne,Château-Gontier,53062
 53,"130 Rue Jacques Prévert, 53230 Cossé-le-Vivien",47.94514,-0.90818,0.95,housenumber,rue Jacques Prévert,53230,Cossé-le-Vivien,,53077
 53,"146, rue Charles de Gaulle, Mayenne",48.30487,-0.61884,0.97,housenumber,Rue Charles De Gaulle,53100,Mayenne,,53147
@@ -1438,14 +1437,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 53,"20, avenue de Paris, Ernée",48.29600,-0.92279,0.96,housenumber,Avenue de Paris,53500,Ernée,,53096
 53,"23 place des Pommeraies, Laval",48.07886,-0.75506,0.97,housenumber,Place des Pommeraies,53000,Laval,,53130
 53,"26 Rue Daudier, 53800 Renazé",47.79511,-1.06423,0.96,housenumber,Rue Daudier,53800,Renazé,,53188
-53,"26, rue de la Liberation, 53290 Grez-en-Bouère",47.87372,-0.52083,0.95,housenumber,Rue de la Libération,53290,Grez-en-Bouère,,53110
+53,"26 Rue de la Libération, 53290 Grez-en-Bouère",47.87372,-0.52083,0.95,housenumber,Rue de la Libération,53290,Grez-en-Bouère,,53110
 53,"27, rue du Dr Antoine, Villaines-la-Juhel",48.34309,-0.27478,0.81,housenumber,Rue du Docteur Antoine,53700,Villaines-la-Juhel,,53271
 53,"29, rue de la Liberation, 53400 Craon",47.84924,-0.95563,0.96,housenumber,rue de la Libération,53400,Craon,,53084
 53,"8 rue Léon Courcelles, Evron",48.15434,-0.39895,0.86,housenumber,Rue Léon Courcelle,53600,Évron,Évron,53097
 53,"80 rue du Bois de l'Huisserie, Laval",48.05442,-0.76682,0.97,housenumber,Rue du Bois de l'Huisserie,53000,Laval,,53130
 53,"9 Bd du Maréchal Leclerc, 53600 Évron",48.15831,-0.40655,0.77,housenumber,Boulevard du Maréchal Leclerc,53600,Évron,Évron,53097
-53,Grez-en-Bouère,47.87719,-0.52565,0.94,municipality,,53290,Grez-en-Bouère,,53110
-53,Pôle de Santé de Craon,43.71783,4.78375,0.42,locality,,13520,Paradou,,13068
+53,"route de Nantes, 53400 Craon",47.84611,-0.96292,0.96,street,route de Nantes,53400,Craon,,53084
 54,"1 Bd de Riolle, 54700 Pont-à-Mousson",48.90090,6.05204,0.72,housenumber,Boulevard de Riolles,54700,Pont-à-Mousson,,54431
 54,"13 Rue de la Charrue, 54210 Saint-Nicolas-de-Port",48.63324,6.30218,0.96,housenumber,Rue de la Charrue,54210,Saint-Nicolas-de-Port,,54483
 54,"16-18 Rue de Lasalle, 54340 Pompey",48.76411,6.11999,0.87,housenumber,Rue de Lasalle,54340,Pompey,,54430

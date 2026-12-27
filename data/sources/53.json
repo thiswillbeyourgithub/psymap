@@ -11,17 +11,6 @@
     "sha256": "a2ce27f7a0e3034bd24aaa7c9dc5044364c2e630effc77a825a146ccf9f8584b",
     "file": "chlaval-psychiatrie-adulte-2026.html"
   },
-  "ch-haut-anjou-flyer-cmp": {
-    "name": "CH du Haut Anjou",
-    "title": "Dépliant CMP et UMP",
-    "edition": "avril 2024",
-    "url": "https://www.ch-hautanjou.fr/wp-content/uploads/2022/11/flyer-cmp_ump.pdf",
-    "archive": "https://web.archive.org/web/20261227042123id_/https://www.ch-hautanjou.fr/wp-content/uploads/2022/11/flyer-cmp_ump.pdf",
-    "pinned": "archive",
-    "sha256": "2590bf3f0e473affb8231beb08a50148c39adbc272653adda6bd1fdda5a4f7a4",
-    "file": "ch-haut-anjou-flyer-cmp-2024.pdf",
-    "keep_finess": true
-  },
   "ch-mayenne-livret-sante-mentale": {
     "doc": "ch-mayenne-livret-sante-mentale: transcribed_cmps.py (Mayenne, PDF).",
     "note": "Mayenne, CH du Nord-Mayenne. Livret d'accueil santé mentale : le pôle assure le secteur « Nord-Mayenne (53 G 01) » (p.2) ; p.4 donne ses trois CMP adultes avec adresse et téléphone (p.5 les répète avec deux numéros erronés). Ils remplacent les unités FINESS du secteur, aux adresses périmées. PDF.",
@@ -109,6 +98,28 @@
     "pinned": "archive",
     "sha256": "2dce5004cb7488033319963ae5230f6868e069a19640077af554b4b22cb04787",
     "file": "ptsm53-cmp-adulte-renaze-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-craon-53g04": {
+    "doc": "sante-fr-cmp-craon-53g04, sante-fr-cmp-grez-en-bouere-53g04: transcribed_cmps.py (Mayenne, web pages, keep_finess).",
+    "note": "Santé.fr pages of the Craon and Grez-en-Bouère CMPs, updated November 2026, without sector code nor public. The April 2024 CMP leaflet of the CH du Haut Anjou (single adult sector, 53G04) lists them among its CMPs, by appointment through its single number 02 43 70 73 10, which the row notes give. Other FINESS units kept (keep_finess). First phone of the page.",
+    "name": "Fiche « Cmp craon », Santé.fr, page mise à jour en novembre 2026",
+    "title": "Santé.fr, CMP de Craon",
+    "edition": "page mise à jour en novembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/craon/cmp-craon-0",
+    "archive_pending": true,
+    "sha256": "2fe590b46070838c8c5161258f1cad524e528190cfb98aedace81c643a8750c5",
+    "file": "sante-fr-cmp-craon-53g04-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-grez-en-bouere-53g04": {
+    "name": "Fiche « Cmp grez en bouere », Santé.fr, page mise à jour en novembre 2026",
+    "title": "Santé.fr, CMP de Grez-en-Bouère",
+    "edition": "page mise à jour en novembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/grez-en-bouere/cmp-grez-en-bouere-0",
+    "archive_pending": true,
+    "sha256": "e71ec939c6ef4d1cf0e1083bc52d65da963ad5d320b2f88720f46b43e631c8af",
+    "file": "sante-fr-cmp-grez-en-bouere-53g04-2026.html",
     "keep_finess": true
   },
   "chl-pedopsychiatrie-mayenne": {
