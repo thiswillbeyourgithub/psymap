@@ -316,7 +316,7 @@
   },
   "ghh-psychiatrie-enfants-consultations-2019": {
     "doc": "ghh-psychiatrie-enfants-consultations-2019: transcribed_cmps.py (Seine-Maritime, web page, keep_finess).",
-    "note": "Child psychiatry consultations page of the Groupe Hospitalier du Havre (« Dernière mise à jour le 28 novembre 2019 », Wayback capture January 2021). It names the heads of child sectors 76I06 and 76I05 and lists 8 CMPs without saying which sector each belongs to: the six in Le Havre (a commune split between 76I05 and 76I06 at the ANAP) are listed under both codes, like the adult CMP Est and Ouest; Futura (Lillebonne) is already the 76I06 CMP of the 2019 GHH directory. The page also lists Astrolabe (Fécamp) among the GHH child CMPs, while the ANAP puts Fécamp in 76I07: left in 76I07 (ghh-cmp-fecamp), question for the user. FINESS units kept (keep_finess).",
+    "note": "Child psychiatry consultations page of the Groupe Hospitalier du Havre (« Dernière mise à jour le 28 novembre 2019 », Wayback capture January 2021). It names the heads of child sectors 76I06 and 76I05 and lists 8 CMPs without saying which sector each belongs to: the two of Le Havre still kept from it, Bonnafé and Caucriauville (a commune split between 76I05 and 76I06 at the ANAP), are listed under both codes, like the adult CMP Est and Ouest; Odyssée, Les Jardins de Charcot and Andersen moved to Le Phare and P'tit Hans is cited from its current page (ghh-cmp-le-phare, ghh-ptit-hans). Futura (Lillebonne) is already the 76I06 CMP of the 2019 GHH directory. The page also lists Astrolabe (Fécamp) among the GHH child CMPs, while the ANAP puts Fécamp in 76I07: left in 76I07 (ghh-cmp-fecamp), question for the user. FINESS units kept (keep_finess).",
     "name": "Page « Psychiatrie enfants, Consultations », Groupe Hospitalier du Havre, novembre 2019",
     "title": "Groupe Hospitalier du Havre, psychiatrie enfants, consultations",
     "edition": "novembre 2019",
@@ -325,6 +325,28 @@
     "pinned": "archive",
     "sha256": "8947ddfe3bf510a8747c8c78e03e68bc08fb66c76d956d769c7d0f58bd0f551f",
     "file": "ghh-psychiatrie-enfants-consultations-2019.html",
+    "keep_finess": true
+  },
+  "ghh-cmp-le-phare": {
+    "doc": "ghh-cmp-le-phare, ghh-ptit-hans: transcribed_cmps.py (Seine-Maritime, web pages, keep_finess).",
+    "note": "CMP Le Phare and P'tit Hans pages of the GHH child psychiatry service (undated, consulted December 2026), no sector code: listed under 76I05 and 76I06 like the 2019 rows. Le Phare (Hôpital Flaubert) replaces the 2019 CMPs Odyssée, Les Jardins de Charcot and Andersen, regrouped there from October 2023 (Le Stétho, local medical news site, 10 October and 20 December 2023; the GHH service page lists only CMP Le Phare and CMP Fécamp, and 6 rue Lanfant de Metz now hosts the Maison de l'Adolescent). Bonnafé stays on the 2019 page (Le Stétho: the only consultation unit left in town, for the southern districts); Caucriauville too, current status unconfirmed. SPN could not capture them (Wayback offline): local copies (archive_pending).",
+    "name": "Page « CMP Le Phare », Groupe Hospitalier du Havre, consultée en décembre 2026",
+    "title": "Groupe Hospitalier du Havre, CMP Le Phare",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-havre.fr/cmp-lephare/",
+    "archive_pending": true,
+    "sha256": "fd79ca9da3294bd0e6d334c63d4a8d4e01d73a9cb38bc1652fc4a78333e8b281",
+    "file": "ghh-cmp-le-phare-2026.html",
+    "keep_finess": true
+  },
+  "ghh-ptit-hans": {
+    "name": "Page « P'tit Hans », Groupe Hospitalier du Havre, consultée en décembre 2026",
+    "title": "Groupe Hospitalier du Havre, P'tit Hans",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-havre.fr/ptit-hans/",
+    "archive_pending": true,
+    "sha256": "bf9176ce1c3e076d3e1f2a33a2b70ab422322ffdee6050eccb32e46c9f0facb3",
+    "file": "ghh-ptit-hans-2026.html",
     "keep_finess": true
   },
   "ch-dieppe-empp-2023": {
