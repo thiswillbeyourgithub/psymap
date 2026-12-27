@@ -10,6 +10,38 @@
     "sha256": "1177ed02e1eceeeb260fa0d9a9c5cd2ab844ede02340d18a2aa5fbef327414a9",
     "file": "ch-plaisir-carte-secteurs-2025.pdf"
   },
+  "ch-plaisir-carte-ij-2025": {
+    "doc": "ch-plaisir-carte-ij-2025: commune_checks.py (CH de Plaisir child sector map, created January 2025, modified 22 September 2025, p1: the sector of each commune read from the colour under its label, green 78I04, yellow 78I05, blue 78I06, like the adult map; Goupillières and Hargeville carry no label and are left out; data/commune-checks.csv).",
+    "name": "« Secteurs de psychiatrie infanto-juvénile », carte du CH de Plaisir, septembre 2025",
+    "title": "CH de Plaisir, carte des secteurs de psychiatrie infanto-juvénile",
+    "edition": "septembre 2025",
+    "url": "https://ch-plaisir.fr/Ressources/FCK/Carte%20secteurs%20de%20psychiatrie%20infanto-juv%E9nile%20-%20pdf.pdf",
+    "archive_pending": true,
+    "sha256": "089dfc9d6ac1efa4bbad2d738a78a03ab27033c5e457f840cc96f9d1b8b04f75",
+    "file": "ch-plaisir-carte-ij-2025.pdf"
+  },
+  "ch-plaisir-cmpe-guyancourt": {
+    "doc": "ch-plaisir-cmpe-guyancourt, ch-plaisir-cmpea-st-cyr: commune_checks.py (Yvelines children, data/commune-checks.csv).",
+    "note": "CH de Plaisir child CMP pages, undated, consulted in December 2026, list the communes each CMP serves. The Guyancourt page prints « sectorisé (78I04) »; the Saint-Cyr page prints no code: 78I04 comes from its CMP (1 rue de l'Abbaye, 01 30 07 25 70), listed in 78I04 by the guide Yvelines 2026.",
+    "name": "« CMPE Guyancourt », site du CH de Plaisir, page non datée consultée en décembre 2026",
+    "title": "CH de Plaisir, CMPE Guyancourt (78I04)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-plaisir.fr/cmpe-guyancourt/5/10/30",
+    "archive": "https://web.archive.org/web/20260517051532id_/https://www.ch-plaisir.fr/cmpe-guyancourt/5/10/30",
+    "pinned": "archive",
+    "sha256": "da52184266f7e1ab5e8e467bf55feaccd32402279b2c5e8464e5f823b1b10e09",
+    "file": "ch-plaisir-cmpe-guyancourt-2026.html"
+  },
+  "ch-plaisir-cmpea-st-cyr": {
+    "name": "« CMPEA de Saint-Cyr-l'École », site du CH de Plaisir, page non datée consultée en décembre 2026",
+    "title": "CH de Plaisir, CMPEA Saint-Cyr-l'École (78I04)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-plaisir.fr/cmpea-st-cyr-lecole/5/10/34",
+    "archive": "https://web.archive.org/web/20260517055842id_/https://www.ch-plaisir.fr/cmpea-st-cyr-lecole/5/10/34",
+    "pinned": "archive",
+    "sha256": "cd307d6feb05cd230fa9f5f10bfa7285e199f26635bab379d0205f32a4cff833",
+    "file": "ch-plaisir-cmpea-st-cyr-2026.html"
+  },
   "th-roussel-cmp-vesinet-78i03-2026": {
     "name": "« Secteur 78I03 », CH Théophile Roussel, Juillet 2026",
     "title": "CH Théophile Roussel, secteur 78I03",
