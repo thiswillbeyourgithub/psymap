@@ -66,6 +66,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-somme-cmp-vivier": transcribed_cmps.py (Somme, web page).
 - "chu-dijon-cmp-beauregard": transcribed_cmps.py (Côte-d'Or, web page).
 - "epsm71-annuaire": transcribed_cmps.py (Saône-et-Loire, web page).
+- "sante-fr-cmp-enfants-macon": transcribed_cmps.py (Saône-et-Loire, Santé.fr fiche, web page).
 - "chlaval-psychiatrie-adulte": transcribed_cmps.py (Mayenne, web page).
 - "ch-annecy-psychiatrie-adulte": transcribed_cmps.py (Haute-Savoie, web page).
 - "sante-fr-*": transcribed_cmps.py (Santé.fr fiches of one CMP each, web pages;
@@ -190,12 +191,14 @@ being reviewed. Each one is parsed by its own module:
 - "chs-yonne-toucy": transcribed_cmps.py (Yonne, web page, keep_finess: Bléneau and Charny stay in 89G03).
 - "chs-yonne-avallon": transcribed_cmps.py (Yonne, web page).
 - "chs-yonne-tonnerre": transcribed_cmps.py (Yonne, web page).
+- "chs-yonne-auxerre": transcribed_cmps.py (Yonne, intersectoral adult CMP of Auxerre, web page).
 - "chs-yonne-enf-sens": transcribed_cmps.py (Yonne, web page).
 - "chs-yonne-enf-joigny": transcribed_cmps.py (Yonne, web page).
 - "chs-yonne-enf-stflorentin": transcribed_cmps.py (Yonne, web page).
 - "chs-yonne-enf-avallon": transcribed_cmps.py (Yonne, web page).
 - "chs-yonne-enf-toucy": transcribed_cmps.py (Yonne, web page).
 - "chs-yonne-enf-tonnerre": transcribed_cmps.py (Yonne, web page).
+- "chs-yonne-auxerre-enfants": transcribed_cmps.py (Yonne, child CMP of Auxerre, web page).
 - "ch-george-sand-vierzon": transcribed_cmps.py (Cher, web page, keep_finess).
 - "ch-george-sand-issoudun": transcribed_cmps.py (Cher, web page, keep_finess).
 - "ch-george-sand-vierzon-enf": transcribed_cmps.py (Cher, web page, keep_finess).
@@ -324,6 +327,7 @@ being reviewed. Each one is parsed by its own module:
 - "epsm-aube-cmp-est-bar-sur-aube": transcribed_cmps.py (Aube, web page, keep_finess).
 - "cpa01-cmpij-ferney-voltaire", "cpa01-cmpij-bellegarde", "cpa01-cmpij-oyonnax", "sante-fr-cmp-tournesols-reims-51i03", "sante-fr-cmp-charles-perrault-reims-51i03", "sante-fr-cmpea-jules-guesde-brest-29i01", "sante-fr-cmp-enfants-plouzane-29i01", "ch-blois-pedopsychiatrie", "epsm-aube-cmp-cattg-preludes", "epsm-metz-jury-cmp-devant-les-ponts": transcribed_cmps.py (Ain, Marne, Finistère, Loir-et-Cher, Aube, Moselle, web pages and a leaflet, keep_finess).
 - "epsm-aube-cmp-est-brienne-le-chateau": transcribed_cmps.py (Aube, web page, keep_finess).
+- "epsm-aube-cmp-bar-sur-seine": transcribed_cmps.py (Aube, web page).
 - "epsm-aube-cmp-nord-adulte": transcribed_cmps.py (Aube, web page, keep_finess).
 - "epsm-aube-cmp-ouest": transcribed_cmps.py (Aube, web page, keep_finess).
 - "epsm-aube-cmp-la-maison-des-mots": transcribed_cmps.py (Aube, web page, keep_finess).
@@ -431,6 +435,7 @@ being reviewed. Each one is parsed by its own module:
 - "dac86-cmpea-pre-medard": transcribed_cmps.py (Vienne, web page, keep_finess).
 - "dac47-cmp-hdj-jardins-de-capel": transcribed_cmps.py (Lot-et-Garonne, web page, keep_finess).
 - "fhf-*": transcribed_cmps.py (fiches of the FHF annuaire des établissements, web pages, keep_finess).
+- "sante-fr-cmp-enfants-briey": transcribed_cmps.py (Meurthe-et-Moselle, Santé.fr fiche, web page).
 - "ghh-cmp-fecamp": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
 - "ght-caux-psychiatrie-adulte": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
 - "ght-caux-psychiatrie-enfant": transcribed_cmps.py (Seine-Maritime, web page, keep_finess).
@@ -1051,7 +1056,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
     # The Hôpitaux de l'Est Mosellan (CHS de Sarreguemines) name their adult
     # CMPs by town: Bitche 57G10, Freyming 57G11, Forbach 57G12 and
     # Sarreguemines 57G13, the main town of each ANAP sector. None names
-    # 57G14 (Sarralbe, Puttelange). Their 3 child CMPs serve 57I04.
+    # 57G14 (Sarralbe, Puttelange), but the 2023 leaflet of the Sarreguemines
+    # CMP lists 15 of its communes, so that CMP also serves 57G14. Their 3
+    # child CMPs serve 57I04.
     "hem-cmp-sarreguemines": {
         "name": "Page « CMP Sarreguemines », site des Hôpitaux de l'Est Mosellan, décembre 2026",
         "title": "Hôpitaux de l'Est Mosellan, CMP Sarreguemines",
@@ -2314,6 +2321,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "c0f88484bf90a48810b0a87b86c47b530cefd248d622a7c10f1e4da97d1ec091",
         "file": "epsm71-annuaire-2026.html",
+    },
+    # Saône-et-Loire, child CMP of Mâcon, a commune only 71I03 covers.
+    "sante-fr-cmp-enfants-macon": {
+        "name": "Fiche « Cmp enfants et adolescents macon », Santé.fr, page mise à jour en novembre 2026",
+        "title": "Santé.fr, CMP enfants et adolescents de Mâcon",
+        "edition": "page mise à jour en novembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/macon/centre-medico-psychologique-enfants/cmp-enfants-et-adolescents-macon",
+        "archive_pending": True,
+        "sha256": "f068ba4236e6ced339089963bf38b152742793471b5846a72111dd219873d9c5",
+        "file": "sante-fr-cmp-enfants-macon-2026.html",
     },
     # Page « Psychiatrie adulte » du CH de Laval : CMP Laval Est, Laval Ouest et
     # Evron, sans code de secteur. Est = 53G03 (Évron, Bonchamp), Ouest = 53G02
@@ -5768,6 +5785,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "838f7619dc01d97aed9eca527ea8a598b95d06b14be740a55f980ae2e4b45926",
         "file": "chs-yonne-tonnerre-2026.html",
     },
+    # Yonne, adult CMP of Auxerre, intersectoral: Auxerre is split between 89G02, 89G03 and 89G04.
+    "chs-yonne-auxerre": {
+        "name": "« Auxerre » (pôles de psychiatrie pour adultes), Centre hospitalier spécialisé de l'Yonne, consultée en décembre 2026",
+        "title": "Centre hospitalier spécialisé de l'Yonne, CMP/CATTP d'Auxerre",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.chs-yonne.fr/ou-consulter/plus-de-18-ans/les-3-poles-de-psychiatrie-pour-adultes/",
+        "archive_pending": True,
+        "sha256": "8f354a76fea3325646238b1f30ba2537620472c8e2f42b43b78cb82d5ce8286e",
+        "file": "chs-yonne-auxerre-2026.html",
+    },
     "chs-yonne-enf-sens": {
         "name": "Centre hospitalier spécialisé de l'Yonne",
         "title": "CMP enfants de Sens",
@@ -5827,6 +5854,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "pinned": "archive",
         "sha256": "f9152f926f81e5ac9ca9e56ea29ad497a5c0f941abc601f7bacdd8d8ea0a575b",
         "file": "chs-yonne-enf-tonnerre-2026.html",
+    },
+    # Yonne, child CMP of Auxerre, a town split between 89I01 and 89I02.
+    "chs-yonne-auxerre-enfants": {
+        "name": "« Le Pôle de psychiatrie Infanto-juvénile et adolescents d'Auxerre », Centre hospitalier spécialisé de l'Yonne, consultée en décembre 2026",
+        "title": "Centre hospitalier spécialisé de l'Yonne, CMP/CATTP enfants d'Auxerre",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.chs-yonne.fr/ou-consulter/moins-de-18-ans/pole-psychiatrie-infento-juvenile-auxerre/",
+        "archive_pending": True,
+        "sha256": "932837db26852ea0a66a2f1f29a66292f57d7db95731a7fb299a6906e6accf89",
+        "file": "chs-yonne-auxerre-enfants-2026.html",
     },
     # Cher. Le CH George Sand publie une fiche par service (adresse, téléphone) sans code de
     # secteur ; le code vient de l'unité FINESS à la même adresse, et les autres unités FINESS
@@ -7970,8 +8007,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Santé.fr, CMP Les Tournesols (51I03)",
         "edition": "décembre 2026",
         "url": "https://www.sante.fr/centre-medico-psychologique-cmp/reims/cmp-les-tournesols-chu-de-reims/cmp-les-tournesols",
-        "archive_pending": True,
-        "sha256": "389a7637723c376545361f0361e0ae76c48394ff22f822d27578ecf210749f19",
+        "archive": "https://web.archive.org/web/20261227001956id_/https://www.sante.fr/centre-medico-psychologique-cmp/reims/cmp-les-tournesols-chu-de-reims/cmp-les-tournesols",
+        "pinned": "archive",
+        "sha256": "45da5470e8ebc61f5bb7099d4f2a090ce84f307fcf730868def04ee3a4387e18",
         "file": "sante-fr-cmp-tournesols-reims-51i03-2026.html",
         "keep_finess": True,
     },
@@ -7980,8 +8018,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Santé.fr, CMP infanto-juvénile Charles Perrault (51I03)",
         "edition": "décembre 2026",
         "url": "https://www.sante.fr/centre-medico-psychologique-cmp/reims/cmp-infanto-juvenile-charles-perrault/cmp-infanto-juvenile-charles-perrault",
-        "archive_pending": True,
-        "sha256": "5564c1267b47e2e425339e50f255573b8e7221fd3d58899e9686e12f55abb2a4",
+        "archive": "https://web.archive.org/web/20261227002034id_/https://www.sante.fr/centre-medico-psychologique-cmp/reims/cmp-infanto-juvenile-charles-perrault/cmp-infanto-juvenile-charles-perrault",
+        "pinned": "archive",
+        "sha256": "e387bb1c935b45825d25795924f42777bd9b0829b78ee88bfb9edd52f2cd47b8",
         "file": "sante-fr-cmp-charles-perrault-reims-51i03-2026.html",
         "keep_finess": True,
     },
@@ -7990,8 +8029,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Santé.fr, CMPEA Jules Guesde (29I01)",
         "edition": "décembre 2026",
         "url": "https://www.sante.fr/centre-medico-psychologique-cmp/brest/chu-brest-cmp-cattp-adultes-enfants-jules-guesde-brest/consultations-psychiatrie-enfant-unidep",
-        "archive_pending": True,
-        "sha256": "f2b90b87bebd839eeea294cc0bfdd054991613fc688bef3ea7ea1423a46452f0",
+        "archive": "https://web.archive.org/web/20261227002114id_/https://www.sante.fr/centre-medico-psychologique-cmp/brest/chu-brest-cmp-cattp-adultes-enfants-jules-guesde-brest/consultations-psychiatrie-enfant-unidep",
+        "pinned": "archive",
+        "sha256": "573f04b58577490ba31120d3952eaa2f0b604039442d4981c563ed629e6f6be3",
         "file": "sante-fr-cmpea-jules-guesde-brest-29i01-2026.html",
         "keep_finess": True,
     },
@@ -8000,8 +8040,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Santé.fr, CMP enfants Plouzané (29I01)",
         "edition": "décembre 2026",
         "url": "https://www.sante.fr/centre-hospitalier-regional-chr/plouzane/chu-brest-cmp-enfants-plouzane/cmp-enfant-plouzane-29i01",
-        "archive_pending": True,
-        "sha256": "ef492e1968884f587e7069e732c8d8db9013275668e8edc9d2cdfe3dd3f2f0f3",
+        "archive": "https://web.archive.org/web/20261227002149id_/https://www.sante.fr/centre-hospitalier-regional-chr/plouzane/chu-brest-cmp-enfants-plouzane/cmp-enfant-plouzane-29i01",
+        "pinned": "archive",
+        "sha256": "f1013466cda53b13bc9d91d06ebc5ef402462df2654430b6c90381390d372970",
         "file": "sante-fr-cmp-enfants-plouzane-29i01-2026.html",
         "keep_finess": True,
     },
@@ -8010,8 +8051,9 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "Pédopsychiatrie",
         "edition": "consultée en décembre 2026",
         "url": "https://ch-blois.com/pedopsychiatrie/",
-        "archive_pending": True,
-        "sha256": "5eb22ad7e3413d1f68994aad780c726327775920a49b385466b93e9711f8d915",
+        "archive": "https://web.archive.org/web/20261227002229id_/https://ch-blois.com/pedopsychiatrie/",
+        "pinned": "archive",
+        "sha256": "8f01889e108548db7f197badb8f30918e2855fc31d8afe5f4e87180df139b093",
         "file": "ch-blois-pedopsychiatrie-2026.html",
         "keep_finess": True,
     },
@@ -8020,7 +8062,8 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "title": "CMP/CATTG Préludes",
         "edition": "consultée en décembre 2026",
         "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/cmpcattg-preludes/",
-        "archive_pending": True,
+        "archive": "https://web.archive.org/web/20261227002320id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/cmpcattg-preludes/",
+        "pinned": "archive",
         "sha256": "bb9d7f404b1d86cf5f0ef14b678881858bb9a5ddb7035e2a16a42fc1674fb391",
         "file": "epsm-aube-cmp-cattg-preludes-2026.html",
         "keep_finess": True,
@@ -8045,6 +8088,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "3b6e0c61cb5715fbb4abffd6d2e0067ccf18065ef1568d05b5199fa004a3047d",
         "file": "epsm-aube-cmp-est-brienne-le-chateau-2025.html",
         "keep_finess": True,
+    },
+    # Aube, Est CMP of Bar-sur-Seine (no ANAP sector); the EPSM commune search ties it to 10G01.
+    "epsm-aube-cmp-bar-sur-seine": {
+        "name": "« Centre Médico Psychologique Est Bar sur Seine », EPSM de l'Aube, consultée en décembre 2026",
+        "title": "EPSM Aube, Centre Médico Psychologique Est Bar sur Seine",
+        "edition": "consultée en décembre 2026",
+        "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/centre-medico-psychologique-est-bar-sur-seine/",
+        "archive_pending": True,
+        "sha256": "4f921c382b5e611623a25ae0b02bae45402c64877e673f7256c5e37743cce305",
+        "file": "epsm-aube-cmp-bar-sur-seine-2026.html",
     },
     "epsm-aube-cmp-nord-adulte": {
         "name": "Page « Centre Médico Psychologique Adulte Nord » de l'EPSM de l'Aube, octobre 2026",
@@ -9975,6 +10028,16 @@ PDF_SOURCES: dict[str, dict[str, str | bool]] = {
         "sha256": "aa4f90757fc283e45c6053a1ef1ff23d6fa6ce489e8c500effea98663f47c4f7",
         "file": "fhf-ch-briey-cmp-infantile-longwy-2026.html",
         "keep_finess": True,
+    },
+    # Meurthe-et-Moselle, child CMP of Briey (Val de Briey), a commune only 54I03 covers.
+    "sante-fr-cmp-enfants-briey": {
+        "name": "Fiche « Cmp enf » (Cmp enf et ado / hj enf du ch briey), Santé.fr, page mise à jour en novembre 2026",
+        "title": "Santé.fr, CMP enfants et adolescents du CH de Briey",
+        "edition": "page mise à jour en novembre 2026",
+        "url": "https://www.sante.fr/centre-hospitalier-ch/briey/cmp-enf-et-ado-hj-enf-du-ch-briey-briey/cmp-enf",
+        "archive_pending": True,
+        "sha256": "508f94638111b1e6ea31210d4610b5406ab813d68a841010646ed7c86f7af14b",
+        "file": "sante-fr-cmp-enfants-briey-2026.html",
     },
     # FHF annuaire pages (updated October-November 2026) with the sector code in the unit name: CH des Pays de Morlaix CMPI of Le Folgoët (29I03), EPSM Finistère Sud child units of Quimperlé and Scaër (29I05). FINESS units stay (keep_finess).
     "fhf-ch-morlaix-cmpi-29i03": {

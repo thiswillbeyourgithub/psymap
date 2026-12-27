@@ -208,6 +208,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 10,"4 rue du Stade, 10110 Bar-sur-Seine",48.11972,4.37461,0.96,housenumber,Rue Du Stade,10110,Bar-sur-Seine,,10034
 10,"5 rue Fort Chevreuse (Entrée par le 19/21 avenue Pasteur), 10000 Troyes",,,0.00,,,,,,
 10,"77 rue de Preize, 10000 Troyes",48.30482,4.07079,0.98,housenumber,Rue de Preize,10000,Troyes,,10387
+10,"9 bis Place de l’Eglise, 10110 Bar-sur-Seine",48.11520,4.37478,0.82,street,Place De L Eglise,10110,Bar-sur-Seine,,10034
 10,"90 Avenue Pasteur, 10000 Troyes",48.30227,4.06347,0.98,housenumber,Avenue Pasteur,10000,Troyes,,10387
 10,"rue Gaston Checq, 10200 Bar-sur-Aube",48.23222,4.71555,0.88,street,Rue Gaston Cheq,10200,Bar-sur-Aube,,10033
 10,"Église Saint-Martin, rue Arago, 10100 Romilly-sur-Seine",48.51923,3.72437,0.61,street,Rue Arago,10100,Romilly-sur-Seine,,10323
@@ -1447,6 +1448,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 54,"7 Rue Jacquard, 54500 Vandœuvre-lès-Nancy",48.65503,6.17766,0.96,housenumber,Rue Jacquard,54500,Vandœuvre-lès-Nancy,,54547
 54,"7 Rue de l'Abbé Renard, 54300 Lunéville",48.58882,6.49057,0.91,street,Rue de l’Abbé Renard,54300,Lunéville,,54329
 54,"7, rue de la Colline, 54000 Nancy",48.69871,6.16138,0.98,housenumber,Rue de la Colline,54000,Nancy,,54395
+54,"Quartier des vignottes, 54150 Briey",49.26948,5.92012,0.55,street,Quartier de la Fenotte,54150,Val de Briey,Mance,54099
 54,"Rue de la Bannie, 54350 Mont-Saint-Martin",49.53811,5.77802,0.96,street,Rue de la Bannie,54350,Mont-Saint-Martin,,54382
 55,12 Place Saint Nicolas Verdun,49.15672,5.38181,0.96,housenumber,Place Saint Nicolas,55100,Verdun,,55545
 55,"15 Rue André Theuriet, Stenay",49.49240,5.18651,0.95,housenumber,Rue André Theuriet,55700,Stenay,,55502
@@ -1515,6 +1517,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 57,"6, Rue des Imprimeurs, 57220 BOULAY MOSELLE",49.18196,6.49519,0.95,housenumber,Rue des Imprimeurs,57220,Boulay-Moselle,,57097
 57,"69 rue des Augustins, 57230 Bitche",49.05574,7.43334,0.66,housenumber,Rue Saint-augustin,57230,Bitche,,57089
 57,"7 avenue de la Blies, 57200 Sarreguemines",49.11665,7.07027,0.97,housenumber,Avenue de la Blies,57200,Sarreguemines,,57631
+57,"7, avenue de la Blies 57200 SARREGUEMINES",49.11665,7.07027,0.97,housenumber,Avenue de la Blies,57200,Sarreguemines,,57631
 57,"7, rue Erckmann-Chatrian, 57400 SARREBOURG",48.73798,7.05471,0.96,housenumber,Rue Erckmann Chatrian,57400,Sarrebourg,,57630
 57,"8, place de la République, 57100 Thionville",49.35491,6.16273,0.97,housenumber,Place de la République,57100,Thionville,,57672
 57,"Cité Sociale, 17 Rue du Général Henry, 57290 Fameck",49.30696,6.10609,0.97,housenumber,Rue du Général Henry,57290,Fameck,,57206
@@ -1965,6 +1968,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 71,4 av St Exupéry 71300 MONTCEAU,46.67905,4.36852,0.56,housenumber,Avenue Saint-Exupéry,71300,Montceau-les-Mines,,71306
 71,4 rue du Capitaine DRILLIEN 71100 CHALON SUR SAONE,46.77613,4.84144,0.90,housenumber,Rue Capitaine Drillien,71100,Chalon-sur-Saône,,71076
 71,55 rue Auguste Champion 71331 SEVREY,46.72644,4.83078,0.80,housenumber,Rue Auguste Champion,71100,Sevrey,,71520
+71,"86 Rue Rambuteau, 71000 Mâcon",46.30708,4.82579,0.97,housenumber,Rue Rambuteau,71000,Mâcon,,71270
 71,"Pôle Santé, 6, route de Joncy, 71460 Saint-Gengoux-le-National",46.61347,4.66066,0.95,housenumber,Route de Joncy,71460,Saint-Gengoux-le-National,,71417
 71,"Tour Kennedy, 3ème étage, 211 rue Kennedy, 71000 Mâcon",46.31882,4.83524,0.52,housenumber,rue du Président Kennedy,71000,Mâcon,,71270
 72,"12 rue du Petit Renard, 72200 LA FLÈCHE",47.70275,-0.06573,0.96,housenumber,Rue du Petit Renard,72200,La Flèche,,72154
@@ -3064,8 +3068,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 89,"12 avenue d’Amélia, Les champs Blancs, 89300 Joigny",47.97586,3.42608,0.62,housenumber,Avenue d'Amélia,89300,Joigny,,89206
 89,"12, rue de Dreux, 89220 Bléneau",47.69960,2.94625,0.95,housenumber,Rue de Dreux,89220,Bléneau,,89046
 89,"14 bis rue des Montagnes, 89130 Toucy",47.74013,3.29878,0.88,housenumber,Rue des Montagnes,89130,Toucy,,89419
+89,21 avenue Denfert Rochereau 89 000 Auxerre,47.79970,3.56190,0.91,housenumber,Avenue Denfert Rochereau,89000,Auxerre,,89024
 89,"21 rue de Fontenilles, 89700 Tonnerre",47.85532,3.97670,0.88,housenumber,Rue des Fontenilles,89700,Tonnerre,,89418
 89,"21 rue des Fontenilles, 89700 Tonnerre",47.85532,3.97670,0.96,housenumber,Rue des Fontenilles,89700,Tonnerre,,89418
+89,37 boulevard Vauban 89 000 Auxerre,47.79988,3.56652,0.89,housenumber,Boulevard Vauban,89000,Auxerre,,89024
 89,"4 rue de la Fontaine neuve, 89200 Avallon",47.48936,3.90441,0.96,housenumber,Rue de la Fontaine Neuve,89200,Avallon,,89025
 89,"4 rue de la fontaine neuve, 89200 Avallon",47.48936,3.90441,0.96,housenumber,Rue de la Fontaine Neuve,89200,Avallon,,89025
 89,"45, Rue Lamothe, 89120 Charny Orée de Puisaye",47.88867,3.09483,0.79,street,Rue de la Mothe,89120,Charny Orée de Puisaye,Charny,89086
