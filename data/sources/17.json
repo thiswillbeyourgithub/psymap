@@ -72,7 +72,8 @@
     "title": "UMPA Royan (pédopsychiatrie)",
     "edition": "mars 2026",
     "url": "https://www.ch-jonzac.fr/pedopsychiatrie/umpa-royan",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261227041841id_/https://www.ch-jonzac.fr/pedopsychiatrie/umpa-royan",
+    "pinned": "archive",
     "sha256": "76999d1e3c0961250dc680355163c4e27691b76e7cc06db7cf8811b22a32c6e7",
     "file": "ch-jonzac-umpa-royan-2026.html",
     "keep_finess": true
@@ -82,7 +83,8 @@
     "title": "UMPA Jonzac (pédopsychiatrie)",
     "edition": "juillet 2026",
     "url": "https://www.ch-jonzac.fr/pedopsychiatrie/umpa-jonzac",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261227041931id_/https://www.ch-jonzac.fr/pedopsychiatrie/umpa-jonzac",
+    "pinned": "archive",
     "sha256": "2f3cb9adc1ba78b73b7c9a416e48d99bb5637dd585eb2f372da0ef4c830e3872",
     "file": "ch-jonzac-umpa-jonzac-2026.html",
     "keep_finess": true
@@ -92,8 +94,9 @@
     "title": "Santé.fr, CMP Mirambeau (17G07)",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/mirambeau/cmp-mirambeau-ch-de-jonzac",
-    "archive_pending": true,
-    "sha256": "cc388d83dd65f3c357c890f28fa983eda8b5e9f9c68a544362437d3482b1cc2e",
+    "archive": "https://web.archive.org/web/20261227042013id_/https://www.sante.fr/centre-medico-psychologique-cmp/mirambeau/cmp-mirambeau-ch-de-jonzac",
+    "pinned": "archive",
+    "sha256": "75224280546115b0a40acce2476db1ff5a2d32e69506e36df0e8cd4c0f6a5a07",
     "file": "sante-fr-cmp-mirambeau-17g07-2026.html",
     "keep_finess": true
   },
@@ -102,8 +105,9 @@
     "title": "Santé.fr, CMP Orignolles (17G07)",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/orignolles/cmp-orignolles-ch-de-jonzac/cmp-centre-medico-psychologique-orignolles",
-    "archive_pending": true,
-    "sha256": "5d4fb41540775ace2a2d9f28fb18bdce0b0ae1b815ff440a9936103ba20958ce",
+    "archive": "https://web.archive.org/web/20261227042049id_/https://www.sante.fr/centre-medico-psychologique-cmp/orignolles/cmp-orignolles-ch-de-jonzac/cmp-centre-medico-psychologique-orignolles",
+    "pinned": "archive",
+    "sha256": "839f2d84e05c294ac19d49f5b94ab5d5a76c55bd55b58fc41f23bad0b717a7cd",
     "file": "sante-fr-cmp-orignolles-17g07-2026.html",
     "keep_finess": true
   },

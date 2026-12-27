@@ -72,8 +72,9 @@
     "title": "CH de Montauban, présentation",
     "edition": "décembre 2026",
     "url": "https://www.ch-montauban.fr/service/nous-connaitre/page/presentation/",
-    "archive_pending": true,
-    "sha256": "011d379d8e0ab916cf9737682be479bbc95ddb9fa6142eea6c16af8c0a263482",
+    "archive": "https://web.archive.org/web/20261227041404id_/https://www.ch-montauban.fr/service/nous-connaitre/page/presentation/",
+    "pinned": "archive",
+    "sha256": "846d045851e601333f2c35476f9a3a6c24e482cc2437786820d165c1b27916ff",
     "file": "ch-montauban-presentation.html"
   }
 }

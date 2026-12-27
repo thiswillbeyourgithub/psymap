@@ -5,7 +5,8 @@
     "title": "ARS PACA, inventaire psychiatrie des Bouches-du-Rhône",
     "edition": "novembre 2017",
     "url": "https://www.paca.ars.sante.fr/system/files/2017-12/Dpt13_inventaire_2017.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261227041731id_/https://www.paca.ars.sante.fr/system/files/2017-12/Dpt13_inventaire_2017.pdf",
+    "pinned": "archive",
     "sha256": "c7a63e5ab59008da5bd194b7a8baa65b432b6577d5c2122aee0b6305519c32be",
     "file": "ars-paca-inventaire-13-2017.pdf",
     "keep_finess": true
@@ -36,8 +37,9 @@
     "title": "Santé.fr, CMP Lafon Marseille (13G03)",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-regional-chr/marseille-5e-arrondissement/ap-hm-hopital-de-la-conception-marseille/cmp-lafon-service-zendjidjian-secteur-13g03",
-    "archive_pending": true,
-    "sha256": "09d0ee3d7563a95d54e7b472a379a05f17ec86bd72d8464cb50425e3acd8040a",
+    "archive": "https://web.archive.org/web/20261227041756id_/https://www.sante.fr/centre-hospitalier-regional-chr/marseille-5e-arrondissement/ap-hm-hopital-de-la-conception-marseille/cmp-lafon-service-zendjidjian-secteur-13g03",
+    "pinned": "archive",
+    "sha256": "9a03f5054c89806174b1b3a3e106a6eb62b15eb526038f3aae77469aabef41e0",
     "file": "sante-fr-marseille-cmp-lafon-13g03-2026.html",
     "keep_finess": true
   },

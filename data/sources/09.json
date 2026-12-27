@@ -27,8 +27,9 @@
     "title": "Santé.fr, CMP enfants de Pamiers (09I01)",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/pamiers/ch-ariege-couserans-psychiatrie-adulte-cmp-pamiers/cmp-enfants-pamiers-09i01",
-    "archive_pending": true,
-    "sha256": "2dafadebc66e467ee5387c7d1789acdc05bc7f7bb25970a2d9cd731876fbd70b",
+    "archive": "https://web.archive.org/web/20261227042230id_/https://www.sante.fr/centre-medico-psychologique-cmp/pamiers/ch-ariege-couserans-psychiatrie-adulte-cmp-pamiers/cmp-enfants-pamiers-09i01",
+    "pinned": "archive",
+    "sha256": "310a9b9f397df8ce9ac3ff03c9755606ee1974417a958ceeb8c3f020c5027462",
     "file": "sante-fr-cmp-enfants-pamiers-09i01-2026.html",
     "keep_finess": true
   },
