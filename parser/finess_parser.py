@@ -98,6 +98,9 @@ FINESS_SOURCE: dict[str, str] = {
 # Feurs at 10 rue de Randan: "" drops their FINESS copies "CMP ADULTES
 # FEURS" (42G04) and "CMP - CATTP ENFANTS FEURS" (42I02), rue Camille
 # Pariat, the hospital's address.
+# The CH Alès-Cévennes adult page (December 2026) puts the Saint-Ambroix CMP
+# at 241 route d'Alès: "" drops the "CMP ADULT-SSC ST AMBROIX" (30G04), its
+# former 7 lotissement Fabiargues.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -115,6 +118,7 @@ SECTORS: dict[str, str] = {
     "740015110": "",
     "420012486": "",
     "420012494": "",
+    "300016979": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

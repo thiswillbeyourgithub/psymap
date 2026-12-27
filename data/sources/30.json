@@ -26,12 +26,11 @@
     "note": "Gard, CH Alès-Cévennes: the adult psychiatry page lists its three CMP and the child page its two Alès CMP, without sector names; codes from the FINESS units at the same addresses. The child page lacks the Anduze, Saint-Hippolyte and Le Vigan CMP of FINESS, so those stay (\"keep_finess\"). The 2023 welcome booklet (ch-ales-livret-2023, p. 25) adds the CMPEA of Les Mages, a commune only 30I02 covers. Web pages and PDF.",
     "name": "CH Alès-Cévennes",
     "title": "Psychiatrie adulte",
-    "edition": "mai 2026",
+    "edition": "consultée en décembre 2026",
     "url": "https://www.ch-ales.fr/psychiatrie-adulte/",
-    "archive": "https://web.archive.org/web/20260511045907id_/https://www.ch-ales.fr/psychiatrie-adulte/",
-    "pinned": "archive",
-    "sha256": "4282acc0364f9ab6c547bdd9f947b27e278d3dce8182cc59f6bd48b5736f772e",
-    "file": "ch-ales-psychiatrie-adulte-2026.html"
+    "sha256": "cc6523df280387a9e6f823c70d1eac013ea5c538d393c72147c0eeebe32e81bb",
+    "file": "ch-ales-psychiatrie-adulte-2026-12.html",
+    "archive_pending": true
   },
   "ch-ales-psychiatrie-enfant-2026": {
     "name": "CH Alès-Cévennes",
@@ -225,6 +224,18 @@
     "pinned": "archive",
     "sha256": "3861525fc1b95578c6940a52e29b42012c19babdd003e8b1a10967852e069d7d",
     "file": "sante-fr-mas-careiron-cmpea-beaucaire-30i01-2026.html",
+    "keep_finess": true
+  },
+  "chu-nimes-cmp-vauvert": {
+    "doc": "chu-nimes-cmp-vauvert: transcribed_cmps.py (Gard, web page).",
+    "name": "Page « Centre Médico-Psychologique pour Adultes – Vauvert », CHU de Nîmes, capture d'août 2026",
+    "title": "CHU de Nîmes, CMP adultes de Vauvert",
+    "edition": "août 2026",
+    "url": "https://chu-nimes.fr/poles/pole-psychiatrie/centre-medico-psychologique-pour-adultes-vauvert",
+    "archive": "https://web.archive.org/web/20260813213553id_/https://chu-nimes.fr/poles/pole-psychiatrie/centre-medico-psychologique-pour-adultes-vauvert",
+    "pinned": "archive",
+    "sha256": "37d7ba847a7059951c34102a9ae963b143806965ac41ef708d68a473ca4c01a3",
+    "file": "chu-nimes-cmp-vauvert-2026.html",
     "keep_finess": true
   }
 }

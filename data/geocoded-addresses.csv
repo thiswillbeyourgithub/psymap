@@ -758,6 +758,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 30,"171 route de Sauve, 30900 Nîmes",43.83961,4.32098,0.98,housenumber,Route de Sauve,30900,Nîmes,,30189
 30,"190 rue du 19 Mars 1962, 30200 Bagnols-sur-Cèze",44.15445,4.62020,0.96,housenumber,Rue du 19 Mars 1962,30200,Bagnols-sur-Cèze,,30028
 30,22 Grand Rue Jean Moulin – 30100 ALES,44.12338,4.07347,0.97,housenumber,Grand Rue Jean Moulin,30100,Alès,,30007
+30,241 route d’Alès– 30500 ST AMBROIX,44.25819,4.19156,0.83,housenumber,Route d'Ales,30500,Saint-Ambroix,,30227
 30,"27, boulevard des Cevennes, 30120 Le Vigan",43.98632,3.60256,0.96,housenumber,Boulevard des Cévennes,30120,Le Vigan,,30350
 30,"29 Avenue Emmanuel d'Alzon, 30120 Le Vigan",43.99235,3.60930,0.96,housenumber,Avenue Emmanuel d'Alzon,30120,Le Vigan,,30350
 30,"29, Grand Rue, 30800 Saint-Gilles",43.67769,4.43210,0.96,housenumber,Grand Rue,30800,Saint-Gilles,,30258
@@ -766,10 +767,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 30,"31, avenue Emmanuel d'Alzon, 30120 Le Vigan",43.99239,3.60952,0.96,housenumber,Avenue Emmanuel d'Alzon,30120,Le Vigan,,30350
 30,"320, rue Salvador Allende, 30600 Vauvert",43.69832,4.28147,0.96,housenumber,Rue Salvador Allende,30600,Vauvert,,30341
 30,"34 B, avenue Jean Baptiste Dumas 30100 Alès",44.13284,4.08053,0.90,housenumber,Avenue Jean Baptiste Dumas,30100,Alès,,30007
-30,"5, rue Mas de Barbet, 30600 Vauvert",43.70073,4.28334,0.83,street,Rue du Mas de Barbet,30600,Vauvert,,30341
+30,"5, rue du Mas Barbet 30600 Vauvert",43.70073,4.28334,0.83,street,Rue du Mas de Barbet,30600,Vauvert,,30341
 30,"59 bis, art de Ganges, 30170 Saint-Hippolyte-du-Fort",43.96068,3.84527,0.71,street,Route de Ganges,30170,Saint-Hippolyte-du-Fort,,30263
 30,"61 r des tilleuls, 30000 Nîmes",43.83225,4.35074,0.83,housenumber,Rue des Tilleuls,30900,Nîmes,,30189
-30,7 lotissement Fabiargues – 30500 ST AMBROIX,44.25430,4.20150,0.80,housenumber,Lotissement de Fabiargues,30500,Saint-Ambroix,,30227
 30,"79 La Figuière, 30140 Anduze",44.04417,3.98375,0.95,housenumber,La Figuière,30140,Anduze,,30010
 30,"79, chemin de la Figuiere, 30140 Anduze",44.04417,3.98375,0.70,housenumber,La Figuière,30140,Anduze,,30010
 30,"9 bis, rue de l'Ancien Pont, 30210 Remoulins",43.93826,4.55958,0.89,housenumber,Rue de l'Ancien Pont,30210,Remoulins,,30212

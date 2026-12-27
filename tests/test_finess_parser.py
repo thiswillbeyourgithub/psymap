@@ -116,6 +116,10 @@ def test_sector_given_by_a_document() -> None:
     adults = {**row("CMP ADULTES FEURS", dept="42", commune="094", cp="42110 FEURS"), "nofinesset": "420012486"}
     children = {**row("CMP - CATTP ENFANTS FEURS", dept="42", commune="094", cp="42110 FEURS"), "nofinesset": "420012494"}
     assert attach([adults, children], feurs, {"42G04", "42I02"}) == []
+    # The Saint-Ambroix CMP is at 241 route d'Alès (CH Alès-Cévennes, 2026).
+    ambroix = [{"insee": "30227", "name": "Saint-Ambroix", "parts": [{"a": "30G04", "c": "30I02"}]}]
+    lot = {**row("CMP ADULT-SSC ST AMBROIX", dept="30", commune="227", cp="30500 ST AMBROIX"), "nofinesset": "300016979"}
+    assert attach([lot], ambroix, {"30G04"}) == []
 
 
 def test_split_city() -> None:
