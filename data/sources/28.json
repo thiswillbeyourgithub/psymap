@@ -55,5 +55,16 @@
     "sha256": "2835b6cf08c157affed134919111b87356fe357af3919cb4b4bf4fbfc90f1c11",
     "file": "sante-fr-cattp-janville-2026.html",
     "keep_finess": true
+  },
+  "sante-fr-cattg-enfants-chateaudun": {
+    "doc": "sante-fr-cattg-enfants-chateaudun: transcribed_cmps.py (Eure-et-Loir, web page).",
+    "note": "Santé.fr (ROR) page of the child CATTG of Châteaudun (28I01), December 2026: the rue de Vilsain of the henri-ey-offre-2024 booklet is now rue du Colonel Arnaud Beltrame, same number and phone.",
+    "name": "Fiche « Cattg enfants chateaudun », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTG enfants de Châteaudun",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/chateaudun/cattg-enfants-chateaudun",
+    "archive_pending": true,
+    "sha256": "3c696017088bca3bc7b9cd371eb99809b74297430502537e8c13c68c7a624db0",
+    "file": "sante-fr-cattg-enfants-chateaudun-2026-12.html"
   }
 }

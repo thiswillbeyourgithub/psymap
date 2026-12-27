@@ -676,7 +676,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 28,"55, avenue du General Leclerc, 28100 Dreux",48.74027,1.37855,0.97,housenumber,Avenue du Général Leclerc,28100,Dreux,,28134
 28,6 rue Mauté Lelasseux - 28400 NOGENT LE ROTROU,48.31669,0.81810,0.96,housenumber,Rue Mauté-lelasseux,28400,Nogent-le-Rotrou,,28280
 28,66 rue St Laurent - 28400 NOGENT-LE-ROTROU,48.31608,0.81776,0.86,housenumber,Rue Saint-laurent,28400,Nogent-le-Rotrou,,28280
-28,7 rue de Vilsain - 28200 CHÂTEAUDUN,48.07248,1.35335,0.77,street,Zc de Vilsain,28200,Châteaudun,,28088
+28,"7 Rue du Colonel Arnaud Beltrame, 28200 Châteaudun",48.07632,1.35721,0.96,housenumber,Rue du Colonel Arnaud Beltrame,28200,Châteaudun,,28088
 28,"Avenue Justin Clichy, 28310 Janville-en-Beauce",48.20309,1.88002,0.95,street,Avenue Justin Clichy,28310,Janville-en-Beauce,Janville,28199
 28,"Villa du Parc II, 1c rue de la République, 28110 Lucé",48.44063,1.47145,0.97,housenumber,Rue de la République,28110,Lucé,,28218
 29,"11 rue de Keridreuff, 29770 Audierne",48.02142,-4.53903,0.96,housenumber,Rue de Keridreuff,29770,Audierne,Audierne,29003
