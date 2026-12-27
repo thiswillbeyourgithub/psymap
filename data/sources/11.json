@@ -76,6 +76,41 @@
     "sha256": "f267d94b945efea5c6da7be12cca2d15e23c1b377ffb560e969a9a7bee70371e",
     "file": "ussap-ipij-castelnaudary-2026.html"
   },
+  "ussap-ipij-carcassonne": {
+    "note": "Aude, 11I01: USSAP page of the child CMP and day hospital of Carcassonne, giving the phone of admissions in CMP-CATTP, for the FINESS CATTG at the same address.",
+    "name": "Page « CMP et Hôpital de Jour enfant IPIJ Carcassonne », site de l'USSAP, consultée en décembre 2026",
+    "title": "USSAP, CMP et hôpital de jour enfant IPIJ de Carcassonne",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ussap.fr/etablissements/cmp-et-hopital-de-jour-enfant-ipij-carcassonne/",
+    "archive_pending": true,
+    "sha256": "88ccd1a67dad1e9c626b211ce18d3e8dd13368a82918c9f24e2c2a4620def707",
+    "file": "ussap-ipij-carcassonne-2026.html",
+    "keep_finess": true
+  },
+  "ussap-cmp-cattp-limoux": {
+    "note": "Aude, 11G01: USSAP page of the adult CMP and CATTP of Limoux, for the FINESS CATTG at the address of the CMP.",
+    "name": "Page « Centre Médico-Psychologique et Centre d’Accueil Thérapeutique Temps Partiel Limoux », site de l'USSAP, septembre 2026",
+    "title": "USSAP, CMP et CATTP adultes de Limoux",
+    "edition": "septembre 2026",
+    "url": "https://www.ussap.fr/etablissements/centre-medico-psychologique-et-centre-daccueil-therapeutique-a-temps-partiel-limoux-cmp-cattp-limoux/",
+    "archive": "https://web.archive.org/web/20260905000935id_/https://www.ussap.fr/etablissements/centre-medico-psychologique-et-centre-daccueil-therapeutique-a-temps-partiel-limoux-cmp-cattp-limoux/",
+    "pinned": "archive",
+    "sha256": "2b082a2be877f8f719bb48b0d3b037f9c638a981124bb2d98cefd23eed868586",
+    "file": "ussap-cmp-cattp-limoux-2026.html",
+    "keep_finess": true
+  },
+  "ussap-parcours-psychiatrie": {
+    "note": "Aude: USSAP list of its psychiatric establishments (entries of December 2019), giving the address and phone of the psychosocial rehabilitation centre of Limoux, a FINESS unit of 11G01 and 11I01.",
+    "name": "Page « Psychiatrie » (parcours), site de l'USSAP, septembre 2026",
+    "title": "USSAP, établissements du parcours psychiatrie",
+    "edition": "septembre 2026",
+    "url": "https://www.ussap.fr/type_de_parcours/psychiatrie/",
+    "archive": "https://web.archive.org/web/20260904223334id_/https://www.ussap.fr/type_de_parcours/psychiatrie/",
+    "pinned": "archive",
+    "sha256": "f2c63aeac568f99788e8eaa4951082bfd47bb346135aeafe6e06f50ffc8b226d",
+    "file": "ussap-parcours-psychiatrie-2026.html",
+    "keep_finess": true
+  },
   "ch-narbonne-cmp-adultes": {
     "doc": "ch-narbonne-cmp-adultes: transcribed_cmps.py (Aude, web page, keep_finess).",
     "note": "CH de Narbonne CMP pages. The adult page is titled \"secteur V\" (11G05: Narbonne CMP and Port-la-Nouvelle). The child and adolescent pages give no code: Narbonne and Lézignan-Corbières are both in 11I02 on the ANAP map. FINESS units kept (keep_finess).",
