@@ -131,6 +131,10 @@ def test_sector_given_by_a_document() -> None:
     caen = [{"insee": "14118", "name": "Caen", "parts": [{"a": "14G09", "c": "14I02"}]}]
     tour = {**row("CMP CAEN PLAINE - CHEMIN VERT (14G09)", dept="14", commune="118", cp="14000 CAEN"), "nofinesset": "140033705"}
     assert attach([tour], caen, {"14G09"}) == []
+    # The CMPEA of Lons moved to Pau (CH des Pyrénées news, April 2026).
+    lons = [{"insee": "64348", "name": "Lons", "parts": [{"a": "64G01", "c": "64I01"}]}]
+    vert_galant = {**row("CMPEA LONS", dept="64", commune="348", cp="64140 LONS"), "nofinesset": "640021226"}
+    assert attach([vert_galant], lons, {"64I01"}) == []
 
 
 def test_split_city() -> None:

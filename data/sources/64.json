@@ -77,13 +77,13 @@
   "chcb-saint-jean-de-luz": {
     "doc": "chcb-saint-jean-de-luz: transcribed_cmps.py (Pyrénées-Atlantiques, web page).",
     "name": "Centre hospitalier de la Côte Basque",
-    "title": "Centre Médico-Psychologique (CMP) Centre d'Accueil Thérapeutique à Temps Partiel (CATTP) de Saint Jean de Luz",
-    "edition": "février 2025",
-    "url": "https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1398-secteur-6/1747-centre-medico-psychologique-cmp-centre-d-accueil-therapeutique-a-temps-partiel-cattp-de-saint-jean-de-luz",
-    "archive": "https://web.archive.org/web/20250206171208id_/https://www.ch-cotebasque.fr/offre-de-soins/psychiatrie/1398-secteur-6/1747-centre-medico-psychologique-cmp-centre-d-accueil-therapeutique-a-temps-partiel-cattp-de-saint-jean-de-luz",
+    "title": "Centre Médico-Psychologique (CMP) Centre d'Accueil Thérapeutique à Temps Partiel (CATTG) de Saint Jean de Luz",
+    "edition": "août 2026",
+    "url": "https://www.ch-cote-basque.fr/offre-de-soins/psychiatrie/les-unites-sectorielle/secteur-6/unites-extra-hospitaliere/centre-medico-psychologique-cmp-centre-daccueil-therapeutique-a-temps-partiel-cattg-de-saint-jean-de-luz/",
+    "archive": "https://web.archive.org/web/20260812213050id_/https://www.ch-cote-basque.fr/offre-de-soins/psychiatrie/les-unites-sectorielle/secteur-6/unites-extra-hospitaliere/centre-medico-psychologique-cmp-centre-daccueil-therapeutique-a-temps-partiel-cattg-de-saint-jean-de-luz/",
     "pinned": "archive",
-    "sha256": "92687d2a9701884beb6a5516d653798fbb2d9c006c4fe06622123286a596ab04",
-    "file": "chcb-saint-jean-de-luz-2025.html"
+    "sha256": "079b612e76384dcc15ee9429f4720cba3ec885af6ad6b88563da407f84dfe45c",
+    "file": "chcb-saint-jean-de-luz-2026.html"
   },
   "chcb-hendaye": {
     "doc": "chcb-hendaye: transcribed_cmps.py (Pyrénées-Atlantiques, web page).",
@@ -190,15 +190,14 @@
   },
   "ch-pyrenees-cmpea-garlin": {
     "doc": "ch-pyrenees-cmpea-garlin: transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).",
-    "name": "Page « CMPEA-CATTP de Garlin », site du CH des Pyrénées, août 2026",
+    "name": "Page « CMPEA-CATTP de Garlin », site du CH des Pyrénées, décembre 2026",
     "title": "CH des Pyrénées, CMPEA-CATTP de Garlin",
-    "edition": "août 2026",
+    "edition": "consultée en décembre 2026",
     "url": "https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-c-a-t-t-p-garlin/",
-    "archive": "https://web.archive.org/web/20260809100034id_/https://www.ch-pyrenees.fr/secteurs/c-m-p-e-a-c-a-t-t-p-garlin/",
-    "pinned": "archive",
-    "sha256": "7ce03cc424be5944301ecfe033ea8c23a543039908f1f3f04fac9e87a75e57a3",
-    "file": "ch-pyrenees-cmpea-garlin-2026.html",
-    "keep_finess": true
+    "sha256": "decd3e2a7046300b25a45d459d05d0a0465e51551d02509984a1d2b7b9c58c42",
+    "file": "ch-pyrenees-cmpea-garlin-2026-12.html",
+    "keep_finess": true,
+    "archive_pending": true
   },
   "ch-pyrenees-cmpea-couronne-ouest": {
     "doc": "ch-pyrenees-cmpea-couronne-ouest: transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).",

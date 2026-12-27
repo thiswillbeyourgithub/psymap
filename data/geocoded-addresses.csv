@@ -1776,9 +1776,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 64,"15 Bis, Rue Hapetenia, Hendaye",43.35352,-1.77203,0.75,housenumber,Rue hapetenia,64700,Hendaye,,64260
 64,"15, bis rue du Traquet – 64000 PAU",43.32132,-0.37360,0.88,housenumber,rue du Traquet,64000,Pau,,64445
 64,16 Chemin Abbé Edouard Cestac 64100 Bayonne,43.48424,-1.48518,0.96,housenumber,Chemin Abbé Edouard Cestac,64100,Bayonne,,64102
+64,16 rue Duconte – 64500 Saint Jean de Luz,43.39265,-1.65428,0.96,housenumber,Rue Duconte,64500,Saint-Jean-de-Luz,,64483
 64,17 Avenue Renaud 64220 Saint-Jean-Pied-de-Port,43.16470,-1.23785,0.95,housenumber,Avenue Renaud,64220,Saint-Jean-Pied-de-Port,,64485
 64,"18, rue Gastagnalde, 64700 Hendaye",43.36127,-1.76068,0.97,housenumber,Rue gastagnalde,64700,Hendaye,,64260
-64,19 Avenue Ithurralde - 64500 Saint Jean de Luz,43.39212,-1.65408,0.86,housenumber,Avenue André Ithurralde,64500,Saint-Jean-de-Luz,,64483
 64,"19, avenue Andre Ithurralde, 64500 Saint-Jean-de-Luz",43.39212,-1.65408,0.97,housenumber,Avenue André Ithurralde,64500,Saint-Jean-de-Luz,,64483
 64,1A avenue Fleming – 64400 OLORON-SAINTE-MARIE,43.19659,-0.61827,0.76,street,Avenue Alexander Fleming,64400,Oloron-Sainte-Marie,,64422
 64,"1B, avenue Flemming, 64400 OLORON",43.19659,-0.61827,0.52,street,Avenue Alexander Fleming,64400,Oloron-Sainte-Marie,,64422
@@ -1788,7 +1788,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 64,"27, route de Bayonne – 64140 BILLERE",43.30109,-0.39506,0.97,housenumber,route de Bayonne,64140,Billère,,64129
 64,"27, route de Bayonne, 64140 Billère",43.30109,-0.39506,0.97,housenumber,route de Bayonne,64140,Billère,,64129
 64,3 route de Saint Michel - 64220 Saint Jean Pied de Port,43.15926,-1.23879,0.95,housenumber,Route de Saint-Michel,64220,Saint-Jean-Pied-de-Port,,64485
-64,"3, impasse du Vert Galant, 64140 Lons",43.30803,-0.40540,0.96,housenumber,Impasse Du Vert Galant,64140,Lons,,64348
 64,"3, route de Saint Michel, 64220 Saint-Jean-Pied-de-Port",43.15926,-1.23879,0.95,housenumber,Route de Saint-Michel,64220,Saint-Jean-Pied-de-Port,,64485
 64,4 allée des chênes - 64600 Biarritz,43.48106,-1.54353,0.85,housenumber,Allée des Chênes,64200,Biarritz,,64122
 64,4 avenue des Pyrénées 64260 Arudy,43.10317,-0.42741,0.96,housenumber,Avenue des Pyrénées,64260,Arudy,,64062

@@ -105,6 +105,9 @@ FINESS_SOURCE: dict[str, str] = {
 # the one of Condé-en-Normandie at 3 rue Molière and the Chemin Vert CMP of
 # Caen at 8-10 rue Bailey (moved on 31 August 2026): "" drops their FINESS
 # copies (14G04, 3 rue de Blon and 2 rue Molière; 14G09, 10 rue Molière).
+# The CMPEA of Lons moved in April 2026 to 15 bis rue du Traquet in Pau, as
+# CMPEA « Couronne Ouest » (https://www.ch-pyrenees.fr/actualites/le-c-m-p-e-a-de-lons-sinstalle-rue-du-traquet/):
+# "" drops the "CMPEA LONS" (64I01), 3 impasse du Vert Galant.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -126,6 +129,7 @@ SECTORS: dict[str, str] = {
     "140033648": "",
     "140018870": "",
     "140033705": "",
+    "640021226": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
