@@ -277,7 +277,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"118, chemin de Mimet, 13015 Marseille 15e",43.38156,5.35844,0.88,housenumber,Chemin de mimet,13015,Marseille,,13215
 13,12 chemin du temple 13200 Arles,43.70074,4.63709,0.97,housenumber,Chemin du Temple,13200,Arles,,13004
 13,"12 r gallieni, 13200 Arles",43.67967,4.61223,0.53,street,Rue du Maréchal Galliéni,13200,Arles,,13004
-13,"133 Boulevard Pécout, 84120 Pertuis",43.69133,5.50232,0.70,housenumber,Boulevard Jean-Baptiste Pecout,84120,Pertuis,,84089
 13,"133, boulevard Pecout, 84120 Pertuis",43.69133,5.50232,0.70,housenumber,Boulevard Jean-Baptiste Pecout,84120,Pertuis,,84089
 13,"147 boulevard baille, 13005 Marseille",43.28878,5.39458,0.87,street,Boulevard baille,13005,Marseille,,13205
 13,"15 boulevard Salvator, 13006 Marseille",43.29124,5.38209,0.84,housenumber,Boulevard louis salvator,13006,Marseille,,13206
@@ -317,6 +316,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"43 avenue de la Viste, 13015 Marseille",43.35577,5.35722,0.98,housenumber,Avenue de la viste,13015,Marseille,,13215
 13,"43, avenue de la Viste, 13015 Marseille 15e",43.35577,5.35722,0.89,housenumber,Avenue de la viste,13015,Marseille,,13215
 13,"44 Boulevard michelet, 13008 Marseille",43.26980,5.39221,0.97,housenumber,Boulevard michelet,13008,Marseille,,13208
+13,"494 rue Gustave Lançon, 84120 Pertuis",43.69881,5.48938,0.97,housenumber,Rue Gustave Lançon,84120,Pertuis,,84089
 13,"5 bis, rue Neuve, 13150 Tarascon",43.80343,4.65884,0.77,housenumber,Rue Neuve,13150,Tarascon,,13108
 13,"5, avenue Ambroise Croisat, 13130 Berre-l'Étang",43.48159,5.17066,0.89,housenumber,Avenue Ambroise Croizat,13130,Berre-l'Étang,,13014
 13,"50, avenue Andre Roussin, 13016 Marseille 16e",43.35646,5.33827,0.80,street,Avenue andre roussin,13016,Marseille,,13216

@@ -255,16 +255,15 @@
     "file": "montperrin-longarel-2024.html",
     "keep_finess": true
   },
-  "montperrin-garance": {
-    "doc": "montperrin-garance: transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).",
-    "name": "Page « CMP La Garance de Pertuis », site du CH Montperrin, février 2021",
-    "title": "CH Montperrin, CMP La Garance de Pertuis",
-    "edition": "février 2021",
+  "montperrin-garance-2026": {
+    "doc": "montperrin-garance-2026: transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).",
+    "name": "Page « CMP / CATTP La Garance », site du CH Montperrin, consultée en décembre 2026",
+    "title": "CH Montperrin, CMP / CATTP La Garance de Pertuis",
+    "edition": "consultée en décembre 2026",
     "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-La-Garance.aspx",
-    "archive": "https://web.archive.org/web/20210227063539id_/https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-La-Garance.aspx",
-    "pinned": "archive",
-    "sha256": "0d767c79c5ea56549d6f39e7cd1c299f358dd9be0e497f7700ba56d923043a7b",
-    "file": "montperrin-garance-2021.html",
+    "archive_pending": true,
+    "sha256": "3032a813e3b22d82d87f02bd7d327327c0ee4aa45195b9b86b039454151cfd8a",
+    "file": "montperrin-garance-2026.html",
     "keep_finess": true
   },
   "montperrin-trident": {
