@@ -15,7 +15,7 @@
    an ad blocker) is left alone: the page works without it.
 
    Exposes window.showErrorBanner(message) so app code can surface a caught
-   error the same way (common.js showError wraps it), and
+   error the same way (page.js showError wraps it), and
    window.showBanner(message, {kind: "info", action: {label, run}}) for a
    neutral notice with a button, e.g. the "new version" offer of common.js
    watchForUpdates.

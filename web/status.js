@@ -14,7 +14,8 @@
  * Written with Claude Code.
  */
 
-import { esc, issueText, tierBadge, loadData, mergeData, LOAD_ERROR, showError, initPage } from "./common.js";
+import { esc, issueText, tierBadge, loadData, mergeData } from "./common.js";
+import { LOAD_ERROR, showError, initPage } from "./page.js";
 
 /**
  * One gauge: a label, "n / total (pct %)", a bar filled to n / total and

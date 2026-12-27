@@ -14,11 +14,13 @@ import {
   communeCompletions, streetCompletions, searchFields, searchStructures, isCmp, isHospitalUnit, structureId, streetLabel,
 } from "./search.js";
 import {
-  esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, zoneData, mergeData, ZONES, structure, extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel, UNIT_LABELS,
-  loadData, LOAD_ERROR, showError, sectorWebHtml, initPage, adaptiveDebounce, SITE,
-  RECENT_KEY, pruneRecent, addRecent, debugMode, formatLogs,
-  compareVersions, unseenVersions, takeSeenVersion, changelogHtml, storageGet, storageSet, inseeDept, navMove,
+  esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, zoneData, mergeData, ZONES, structure,
+  extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel, UNIT_LABELS, loadData,
+  sectorWebHtml, SITE, inseeDept,
 } from "./common.js";
+import { LOAD_ERROR, showError, initPage, debugMode, formatLogs, storageGet, storageSet } from "./page.js";
+import { compareVersions, unseenVersions, takeSeenVersion, changelogHtml } from "./changelog.js";
+import { adaptiveDebounce, RECENT_KEY, pruneRecent, addRecent, navMove } from "./searchbox.js";
 
 const GEOCODER = "https://data.geopf.fr/geocodage/search";
 const $ = (sel) => document.querySelector(sel);
@@ -30,7 +32,7 @@ let idx = null;
  * Kept across searches (a patient may need an adult and a child CMP, or two
  * addresses) and across reloads of the tab (sessionStorage, which is never
  * shared with other tabs and is dropped when the tab closes). Every storage
- * access goes through common.js storageGet/storageSet, which never throw:
+ * access goes through page.js storageGet/storageSet, which never throw:
  * with cookies blocked the page works, without remembering anything. */
 const SEL_KEY = "psymap.selection";
 function readSelection() {
@@ -70,7 +72,7 @@ let fullData = null;
 let franceLoad = null;
 let franceLoaded = false;
 
-/* Recent searches (common.js addRecent / pruneRecent: last 5, 72 h, this
+/* Recent searches (searchbox.js addRecent / pruneRecent: last 5, 72 h, this
  * browser only). Shown in place of the results while the search box is
  * empty, as buttons that fill it (the [data-fill] handler). A query is
  * remembered once it has results and the typing has paused for
@@ -802,7 +804,7 @@ $("#sel-print").addEventListener("click", () => openPrint([...selected]));
 $("#sel-clear").addEventListener("click", () => {
   for (const key of [...selected]) toggleSelected(key, false);
 });
-/* Keyboard navigation of the results (common.js navMove): Tab from the last
+/* Keyboard navigation of the results (searchbox.js navMove): Tab from the last
  * search field goes to the result cards (straight to the structures of a
  * single card), up and down move, right and left switch between a card and
  * its structures. Structures folded in a closed "N autre(s) structure(s)"
@@ -916,7 +918,7 @@ $("#keys-btn").addEventListener("click", () => {
   $("#about").close();
   $("#keys").showModal();
 });
-// "Nouveautés" (common.js, changelog.json): opened once after an update
+// "Nouveautés" (changelog.js, changelog.json): opened once after an update
 // with the releases this browser has not run yet, and from About with every
 // release. changelog.json is fetched only then, not on every visit.
 async function showReleases(title, pick) {

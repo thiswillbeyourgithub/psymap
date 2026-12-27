@@ -45,9 +45,9 @@ Every page (`index.html`, `print.html`, `status/index.html`) loads, in this orde
 | `site-config.js` | classic, optional | `window.PSYMAP_CONFIG`, generated (see above) |
 | `app.js` / `print.js` / `status.js` | module | the page itself |
 
-The modules share `common.js` (data loading, shared rendering, zone filter, umami tag, `initPage()` with the "new version online" check, the release notes helpers) and the search page also imports `search.js` (search engine and autocompletion, pure functions). `sw.js` is the service worker (offline use, strategy explained at its top).
+The modules share `common.js` (data loading, shared rendering, zone filter) and `page.js` (`initPage()`: umami tag, service worker, "new version online" check; Web Storage access, error banners, log formatting); the search page also imports `changelog.js` (release notes), `searchbox.js` (typing debounce, recent searches, keyboard navigation) and `search.js` (search engine and autocompletion, pure functions). `sw.js` is the service worker (offline use, strategy explained at its top).
 
-Stored in `localStorage`: `psymap.theme`, `psymap.ages` (adult / child filter), `psymap.zone`, `psymap.recent` (last searches, 72 hours at most) and `psymap.changelogSeen` (last version whose notes were seen). In `sessionStorage`: `psymap.selection` (structures ticked for printing). Every access goes through `storageGet`/`storageSet` of `common.js`, which never throw (with cookies blocked, even reading `window.localStorage` throws): the page then works without remembering anything. `theme.js`, a classic script run before the modules, wraps its own accesses; a test in `tests/test_common.mjs` keeps the other scripts off direct Web Storage access.
+Stored in `localStorage`: `psymap.theme`, `psymap.ages` (adult / child filter), `psymap.zone`, `psymap.recent` (last searches, 72 hours at most) and `psymap.changelogSeen` (last version whose notes were seen). In `sessionStorage`: `psymap.selection` (structures ticked for printing). Every access goes through `storageGet`/`storageSet` of `page.js`, which never throw (with cookies blocked, even reading `window.localStorage` throws): the page then works without remembering anything. `theme.js`, a classic script run before the modules, wraps its own accesses; a test in `tests/test_common.mjs` keeps the other scripts off direct Web Storage access.
 
 ## Serving
 
@@ -123,7 +123,10 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/street_tables/` | City street tables (CMP by street or house-number range) of `france.jsonl`, replacing the ANAP sectors of their commune: a module per city, shared helpers in `common.py`, `STREET_SOURCES` and `add_street_table` in `sources.py` |
 | `parser/downloads.py` | Browser user agent and GET helper of the build and the fetch scripts |
 | `web/search.js` | Search engine and autocompletion (pure functions) |
-| `web/common.js` | Data loading, shared rendering, zone filter, umami tag, update check, release notes helpers |
+| `web/common.js` | Data loading, shared rendering, zone filter |
+| `web/page.js` | Start-up of every page (umami tag, service worker, update check), Web Storage access, error banners, log formatting |
+| `web/changelog.js` | Release notes helpers ("Nouveautés") |
+| `web/searchbox.js` | Search box helpers: typing debounce, recent searches, keyboard navigation (pure functions) |
 | `web/app.js`, `web/index.html` | Search page, phone first |
 | `web/status.js`, `web/status/index.html` | "État des sources" page (`/status/`): gauges of the totals, reliability of each department (best tier first), all inconsistencies, communes missing from the sources. Not cached offline |
 | `web/print.js`, `web/print.html` | Printable sheet |

@@ -2,7 +2,7 @@
  * psymap service worker: lets the installed app (or a bookmarked tab) work
  * without network, for instance in a hospital basement with no signal.
  *
- * Registered by common.js registerServiceWorker (called from app.js and
+ * Registered by page.js registerServiceWorker (called from app.js and
  * print.js). It lives at the root of web/ because a service worker only
  * controls the pages under its own folder.
  *
@@ -40,6 +40,9 @@ const PRECACHE = [
   "print.html",
   "app.js",
   "common.js",
+  "page.js",
+  "changelog.js",
+  "searchbox.js",
   "search.js",
   "print.js",
   "theme.js",

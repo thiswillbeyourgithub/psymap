@@ -69,7 +69,7 @@ PSYMAP_ALLOW_LOCAL_COMMUNES
 Analytics (optional, off unless both URL and website id are set): the pages
 load `site-config.js`, which `serve` generates on the fly and deploy.sh
 generates with the `generate` command (it is never a file in web/, so a
-copy of web/ holds no analytics setting). web/common.js injectAnalytics then
+copy of web/ holds no analytics setting). web/page.js injectAnalytics then
 adds the umami tracker tag.
 
 PSYMAP_UMAMI_URL
@@ -212,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.597.0"
+__version__ = "0.598.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the

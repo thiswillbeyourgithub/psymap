@@ -62,6 +62,17 @@ def test_precache_covers_page_assets() -> None:
     assert set(re.findall(r"url\(([^)]+)\)", css)) - entries == set()
 
 
+def test_precache_covers_imported_modules() -> None:
+    """Every module a precached script imports (`from "./page.js"`) is
+    precached too: the pages only name app.js and print.js, and an offline
+    page whose import fails stays blank."""
+    entries = set(precache_entries())
+    for name in [e for e in entries if e.endswith(".js")]:
+        code = (WEB_DIR / name).read_text(encoding="utf-8")
+        imported = set(re.findall(r'(?:from|import)\s+"\./([^"]+\.js)"', code))
+        assert imported - entries == set(), name
+
+
 def test_pages_load_error_banner_first() -> None:
     """Every page loads error-banner.js as a classic script before its
     module, so a module that fails to load still gets a red banner."""

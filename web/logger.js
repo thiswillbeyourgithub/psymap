@@ -1,5 +1,5 @@
 /* Ring buffer of the console output, for the "Copier les journaux" button
-   of the About dialog (app.js, formatted by common.js formatLogs).
+   of the About dialog (app.js, formatted by page.js formatLogs).
 
    A CLASSIC script loaded first in the <head> of every page, so it records
    from the start: it wraps console.log/info/warn/error/debug (the original

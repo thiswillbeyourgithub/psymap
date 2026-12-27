@@ -16,9 +16,10 @@
  */
 
 import {
-  esc, tel, sourceLink, cpoaHtml, src, sourcesText, IDF_DEPTS, structure, extrasHtml, parseKeys, holder, sectorKind, unitLabel,
-  loadData, LOAD_ERROR, showError, initPage, SITE, storageGet, storageSet,
+  esc, tel, sourceLink, cpoaHtml, src, sourcesText, IDF_DEPTS, structure, extrasHtml, parseKeys, holder,
+  sectorKind, unitLabel, loadData, SITE,
 } from "./common.js";
+import { LOAD_ERROR, showError, initPage, storageGet, storageSet } from "./page.js";
 
 const $ = (sel) => document.querySelector(sel);
 let data = null;

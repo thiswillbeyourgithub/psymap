@@ -4,7 +4,7 @@ Release notes of psymap: the "Nouveautés" window shown once after an update.
 One French file per released version, ``docs/changelog/<version>/fr.md``
 (psymap is French only, so there is no English twin). ``build_data.py``
 turns them into ``changelog.json`` (served by `serve`, written by
-`generate`), and web/common.js picks which releases to show.
+`generate`), and web/changelog.js picks which releases to show.
 
 The format, kept small so writing one is a two-minute job::
 
