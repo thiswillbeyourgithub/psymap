@@ -64,5 +64,16 @@
     "archive_pending": true,
     "sha256": "8d4cfa540ccb261956d89dbd4601e85da958145d3ee834199f1aad6894c9a59d",
     "file": "ch-henin-psychiatrie-infanto-juvenile-2026.html"
+  },
+  "ghat-structures-ville-pedopsychiatrie-2026": {
+    "doc": "ghat-structures-ville-pedopsychiatrie-2026: transcribed_cmps.py (Pas-de-Calais, the three child CMPs of the GH Artois-Ternois, 62I07).",
+    "name": "Page « Structures de ville (pédopsychiatrie) », site du GH Artois-Ternois, janvier 2026",
+    "title": "GH Artois-Ternois, structures de ville en pédopsychiatrie",
+    "edition": "janvier 2026",
+    "url": "https://www.gh-artoisternois.fr/offre-de-soin/structures-de-ville-pedopsychiatrie/",
+    "archive": "https://web.archive.org/web/20260510034604id_/https://www.gh-artoisternois.fr/offre-de-soin/structures-de-ville-pedopsychiatrie/",
+    "pinned": "archive",
+    "sha256": "ea5f871cac3190ced1bb1b49cfe015243c32e844539e42afe20cb791bffd9c8d",
+    "file": "ghat-structures-ville-pedopsychiatrie-2026.html"
   }
 }
