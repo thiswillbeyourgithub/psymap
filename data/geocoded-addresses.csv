@@ -289,6 +289,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"2, rue de Pise Quartier Barriol, 13200 Arles",43.66740,4.61423,0.55,street,Rue de Pise,13200,Arles,,13004
 13,"2, rue des Trois Rois, 13006 Marseille 6e",43.29472,5.38431,0.90,housenumber,Rue des trois rois,13006,Marseille,,13206
 13,"2, traverse Notre Dame, 13011 Marseille 11e",43.28766,5.46374,0.82,locality,,13011,Marseille,,13211
+13,"2, traverse Notre-Dame, 13011 Marseille",43.28766,5.46374,0.91,locality,,13011,Marseille,,13211
 13,"203 Avenue Gaston Cabrier, 13300 Salon-de-Provence",43.64137,5.10274,0.97,housenumber,Avenue Gaston Cabrier,13300,Salon-de-Provence,,13103
 13,"203, avenue Gaston Cabrier, 13300 Salon-de-Provence",43.64137,5.10274,0.97,housenumber,Avenue Gaston Cabrier,13300,Salon-de-Provence,,13103
 13,"214, rue Rabelais, 13016 Marseille 16e",43.36061,5.32940,0.87,housenumber,Rue rabelais,13016,Marseille,,13216
@@ -353,7 +354,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,Quartier Les Heures Claires BP 70 13800 Istres,43.49465,4.99892,0.75,street,les Heures Claires,13800,Istres,,13047
 13,"Rue francis de pressense, 13001 Marseille",43.30082,5.37669,0.97,street,Rue francis de pressense,13001,Marseille,,13201
 13,"Rue félix Pyat, 13530 Trets",43.44698,5.68543,0.96,street,Rue Felix Pyat,13530,Trets,,13110
-13,"Traverse notre dame, 13011 Marseille",43.28766,5.46374,0.96,locality,,13011,Marseille,,13211
 13,"ZAC Sainte Barbe, 13002 Marseille",43.30020,5.37420,0.80,street,Rue sainte barbe,13002,Marseille,,13202
 13,"ZAC de Sainte Barbe, 13002 Marseille 2e",43.30020,5.37420,0.73,street,Rue sainte barbe,13002,Marseille,,13202
 13,"avenue des Soeurs Gastine, 13400 Aubagne",43.29111,5.56435,0.97,street,Avenue des Soeurs Gastine,13400,Aubagne,,13005

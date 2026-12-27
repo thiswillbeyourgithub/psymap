@@ -107,17 +107,6 @@
     "file": "sante-fr-cmp-michelet-rehabilitation-psychosociale-secteur-13g05-et-13g06-13g05-2026.html",
     "keep_finess": true
   },
-  "sante-fr-cmp-saint-marcel-secteur-13g07": {
-    "name": "Fiche « CMP Saint-Marcel » (13G07), Santé.fr, décembre 2026",
-    "title": "Santé.fr, CMP Saint-Marcel (13G07)",
-    "edition": "décembre 2026",
-    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-saint-marcel/cmp-saint-marcel-secteur-13g07",
-    "archive": "https://web.archive.org/web/20261220110417id_/https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-saint-marcel/cmp-saint-marcel-secteur-13g07",
-    "pinned": "archive",
-    "sha256": "5a52e3730ecfdc2166b685b00177154cbe49a69ec43dc1027ef91d75c8a91056",
-    "file": "sante-fr-cmp-saint-marcel-secteur-13g07-2026.html",
-    "keep_finess": true
-  },
   "sante-fr-cmp-saint-barnabe-secteur-13g08": {
     "name": "Fiche « CMP CATTP Saint-Barnabé » (13G08), Santé.fr, décembre 2026",
     "title": "Santé.fr, CMP CATTP Saint-Barnabé (13G08)",
@@ -637,7 +626,7 @@
     "keep_finess": true
   },
   "ch-valvert-livret-accueil-2025": {
-    "doc": "ch-valvert-livret-accueil-2025: commune_checks.py (Bouches-du-Rhône, livret d'accueil of CH Valvert, pp. 5-6: adult sectors 7 to 10 (13G07-13G10) and child sector 3 (13I03) with their arrondissements and communes; child sector 4 is given by cantons only, left out; data/commune-checks.csv).",
+    "doc": "ch-valvert-livret-accueil-2025: commune_checks.py (Bouches-du-Rhône, livret d'accueil of CH Valvert, pp. 5-6: adult sectors 7 to 10 (13G07-13G10) and child sector 3 (13I03) with their arrondissements and communes; child sector 4 is given by cantons only, left out; data/commune-checks.csv) and transcribed_cmps.py (p. 25, annuaire des structures: the Saint-Marcel CMP-CATTP of sector 7, 13G07).",
     "name": "« Livret d'accueil », CH Valvert, version d'août 2025",
     "title": "CH Valvert, livret d'accueil 2025",
     "edition": "août 2025",
