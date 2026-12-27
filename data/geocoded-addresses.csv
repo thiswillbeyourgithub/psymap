@@ -401,10 +401,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 14,"875, route de Caen, 14123 Ifs",49.16033,-0.34753,0.77,housenumber,Rue de Caen,14123,Ifs,,14341
 14,"9, place de la Mare, 14000 Caen",49.18764,-0.36696,0.97,housenumber,Place de la Mare,14000,Caen,,14118
 14,"9D rue Jules Ferry, 14270 Mézidon Vallée d'Auge",49.07166,-0.07499,0.96,housenumber,Rue Jules Ferry,14270,Mézidon Vallée d'Auge,Mézidon-Canon,14431
+14,"Boulevard Bercagnes, 14700 Falaise",48.89155,-0.20494,0.85,street,Boulevard des Bercagnes,14700,Falaise,,14258
 14,"Centre hospitalier, 6 boulevard des Bercagnes, 14700 Falaise",48.89155,-0.20494,0.90,street,Boulevard des Bercagnes,14700,Falaise,,14258
 14,"La Haute Folie, 14200 Hérouville-Saint-Clair",49.19939,-0.34103,0.96,street,La Haute Folie,14200,Hérouville-Saint-Clair,,14327
 14,"Maison des services, 31 rue de Vire, 14260 Aunay-sur-Odon",49.01680,-0.63727,0.96,housenumber,Rue de Vire,14260,Les Monts d'Aunay,Aunay-sur-Odon,14027
-14,"boulevard de Bercagnes, 14700 Falaise",48.89155,-0.20494,0.88,street,Boulevard des Bercagnes,14700,Falaise,,14258
 14,chemin de la Plane 14130 Saint-Gatien-des-Bois,49.38289,0.20226,0.94,street,Chemin de la Plane,14130,Saint-Gatien-des-Bois,,14578
 14,"chemin du Gros Hetre, 14100 Lisieux",49.15276,0.24777,0.97,street,Chemin du Gros Hêtre,14100,Lisieux,,14366
 14,"la  Haute Folie, 14200 Hérouville-Saint-Clair",49.19939,-0.34103,0.96,street,La Haute Folie,14200,Hérouville-Saint-Clair,,14327
