@@ -174,6 +174,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 07,12 bis Les Allées de Sion 07200 AUBENAS,44.62002,4.39742,0.77,housenumber,Allees de Sion,07200,Aubenas,,07019
 07,18 rue Ferdinand Hérold 07270 LAMASTRE,44.98459,4.57776,0.96,housenumber,Rue Ferdinand Hérold,07270,Lamastre,,07129
 07,197 Rue Marie Curie Quai Jean Jaurès 07800 LA-VOULTE-SUR-RHONE,44.80211,4.78452,0.66,street,Quai Jean Jaurès,07800,La Voulte-sur-Rhône,,07349
+07,2 rue Marie Giraud 07100 Annonay,45.24342,4.66517,0.95,housenumber,Rue Marie Giraud,07100,Annonay,,07010
 07,33 avenue de Chomérac 07000 PRIVAS,44.73272,4.59831,0.88,housenumber,Avenue Chomérac,07000,Privas,,07186
 07,35 avenue de Chomérac 07000 PRIVAS,44.73347,4.59709,0.80,street,Avenue Chomérac,07000,Privas,,07186
 07,380 rue Montgolfier 07500 GUILHERAND GRANGES,44.93246,4.87303,0.96,housenumber,Rue Montgolfier,07500,Guilherand-Granges,,07102
@@ -185,7 +186,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 07,Avenue Jean Moulin 07700 BOURG-SAINT-ANDEOL,44.38017,4.63185,0.96,street,Avenue Jean Moulin,07700,Bourg-Saint-Andéol,,07042
 07,Avenue de la Libération 07160 LE CHEYLARD,44.90696,4.42217,0.95,street,Avenue de la Libération,07160,Le Cheylard,,07064
 07,Rue Saint-Prix Barou 07100 ANNONAY,45.24327,4.66508,0.96,street,Rue Saint - Prix Barou,07100,Annonay,,07010
-07,Rue de la Gendarmerie 07100 ANNONAY,45.24436,4.67500,0.64,street,Avenue de la Gare,07100,Annonay,,07010
 08,1 rue Jean Mermoz – 08300 RETHEL,49.51417,4.37214,0.90,street,Rue Jean Mermoz,08300,Rethel,Rethel,08362
 08,"1 rue Jean Mermoz, 08300 RETHEL",49.51417,4.37214,0.90,street,Rue Jean Mermoz,08300,Rethel,Rethel,08362
 08,"10 place André Carrée, 08400 VOUZIERS",49.39362,4.70229,0.95,housenumber,Place André Carrée,08400,Vouziers,Vouziers,08490
