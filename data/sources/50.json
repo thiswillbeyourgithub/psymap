@@ -152,5 +152,16 @@
     "archive_pending": true,
     "sha256": "c81f5d7f3e446b93fcb2b12ac25f9efbaaa0f45d5ef2457681fab762d70aa877",
     "file": "fbs50-cmp-cerisy-2026-12.html"
+  },
+  "ch-estran-livret-psma": {
+    "doc": "ch-estran-livret-psma: transcribed_cmps.py (Manche, a leaflet).",
+    "note": "Patient booklet of the adult mental health pole (PSMA) of the CH de l'Estran, August 2026 (Wayback capture pending). Its page 22 (printed 20) lists the ambulatory units by town, without sector code: sector of their FINESS copies (50G06).",
+    "name": "« Livret d'accueil du patient, pôle santé mentale adultes », CH de l'Estran, août 2026",
+    "title": "CH de l'Estran, Livret d'accueil du patient, pôle santé mentale adultes",
+    "edition": "août 2026",
+    "url": "https://www.ch-estran.fr/wp-content/uploads/2026/08/livret-accueil-PSMA-aout-2026-int.pdf",
+    "archive_pending": true,
+    "sha256": "fd0d06c49323db8e1f45488c285c131f8c5ae074122b30b7f1a602af6c3123ca",
+    "file": "ch-estran-livret-psma-2026-12.pdf"
   }
 }

@@ -1371,7 +1371,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 49,"Espace Winnicott - 106 rue du Mouton, 49400 Saumur",47.25193,-0.07848,0.96,housenumber,Rue du Mouton,49400,Saumur,Saumur,49328
 49,"Maison de santé pluridisciplinaire - 8 boulevard du Maréchal Foch, 49150 Baugé-en-Anjou",47.53815,-0.10533,0.96,housenumber,Boulevard du Maréchal Foch,49150,Baugé-en-Anjou,Baugé,49018
 50,"102-104 Avenue de Normandie, 50130 CHERBOURG-EN-COTENTIN",49.62858,-1.62379,0.90,housenumber,Avenue de Normandie,50130,Cherbourg-en-Cotentin,Cherbourg-Octeville,50129
-50,"11, rue Pierre Paris, 50800 Villedieu-les-Poêles-Rouffigny",48.83590,-1.22173,0.96,housenumber,Rue Pierre Paris,50800,Villedieu-les-Poêles-Rouffigny,Villedieu-les-Poêles,50639
 50,"112, impasse des Trémailleurs, 50400 Granville",48.83316,-1.55172,0.95,housenumber,Impasse des Tremailleurs,50400,Granville,,50218
 50,"112, impasse des trémailleurs, Granville",48.83316,-1.55172,0.95,housenumber,Impasse des Tremailleurs,50400,Granville,,50218
 50,"12 boulevard d’Hauteserve, Granville",48.83762,-1.59452,0.96,housenumber,Boulevard d'Hauteserve,50400,Granville,,50218
@@ -1381,6 +1380,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 50,"2 rue des Bergeronnettes, 50700 VALOGNES",49.51528,-1.46270,0.96,housenumber,Rue des Bergeronnettes,50700,Valognes,,50615
 50,"22 rue du Docteur Eugène Béchet, Avranches",48.68554,-1.35286,0.96,housenumber,Rue du Docteur Eugène Béchet,50300,Avranches,Avranches,50025
 50,"22, rue du Dr Eugene Bechet, 50300 Avranches",48.68554,-1.35286,0.83,housenumber,Rue du Docteur Eugène Béchet,50300,Avranches,Avranches,50025
+50,24 rue du Général de Gaulle 50800 Villedieu-les-Poêles-Rouffigny,48.83656,-1.22099,0.96,housenumber,Rue du Général de Gaulle,50800,Villedieu-les-Poêles-Rouffigny,Villedieu-les-Poêles,50639
 50,"25, rue Emile Poirier, 50250 La Haye",49.29196,-1.54500,0.96,housenumber,Rue Emile Poirier,50250,La Haye,La Haye-du-Puits,50236
 50,"29, rue Saint Paul, 50400 Granville",48.83591,-1.58964,0.97,housenumber,Rue Saint-Paul,50400,Granville,,50218
 50,"3 Rue d’Alsace, 50100 Cherbourg-en-Cotentin",49.62789,-1.62269,0.96,housenumber,rue d'Alsace,50100,Cherbourg-en-Cotentin,Cherbourg-Octeville,50129
@@ -1389,11 +1389,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 50,"4 rue du Pavillon, 50700 VALOGNES",49.51144,-1.46694,0.96,housenumber,Rue du Pavillon,50700,Valognes,,50615
 50,"4, boulevard Encoignard, 50200 Coutances",49.04265,-1.44592,0.96,housenumber,Boulevard Encoignard,50200,Coutances,,50147
 50,"4, rue du Champs de Courses, 50350 Donville-les-Bains",48.85240,-1.57892,0.90,housenumber,Rue du Champ de Courses,50350,Donville-les-Bains,,50165
-50,"40, rue du Bourg l'Abbesse, 50800 Villedieu-les-Poêles-Rouffigny",48.84131,-1.22380,0.96,housenumber,Rue du Bourg l'Abbesse,50800,Villedieu-les-Poêles-Rouffigny,Villedieu-les-Poêles,50639
 50,"42 Rue de la Libération, 50170 Pontorson",48.55389,-1.50113,0.96,housenumber,Rue de la Libération 50170 Pontorson,50170,Pontorson,Pontorson,50410
 50,"42 rue de la libération, Pontorson",48.55389,-1.50113,0.82,housenumber,Rue de la Libération 50170 Pontorson,50170,Pontorson,Pontorson,50410
 50,"42, rue de la Liberation, 50170 Pontorson",48.55389,-1.50113,0.96,housenumber,Rue de la Libération 50170 Pontorson,50170,Pontorson,Pontorson,50410
-50,"48, rue du Rocher, 50140 Mortain-Bocage",48.64437,-0.94136,0.96,housenumber,Rue du Rocher,50140,Mortain-Bocage,Mortain,50359
 50,"5 rue des Bouvreuils, 50340 Les Pieux",49.50912,-1.81491,0.96,housenumber,Rue des Bouvreuils,50340,Les Pieux,,50402
 50,"61, rue de la Liberation, 50240 Saint-James",48.52240,-1.32347,0.97,housenumber,Rue de la Libération,50240,Saint-James,Saint-James,50487
 50,"62 rue de Caugé, Pontorson",48.55670,-1.49387,0.52,housenumber,Rue de Caugé - Boucey - Pontorson 50170 Pontorson,50170,Pontorson,Pontorson,50410
@@ -1404,8 +1402,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 50,"76 bld Mendès-France, 50100 CHERBOURG-EN-COTENTIN",49.63445,-1.62624,0.73,housenumber,boulevard pierre mendès france,50100,Cherbourg-en-Cotentin,Cherbourg-Octeville,50129
 50,"9, rue des Aubepines, 50250 La Haye",49.29422,-1.54030,0.70,housenumber,Chemin des Aubépines,50250,La Haye,La Haye-du-Puits,50236
 50,"Fil de l'eau, 1 rue de Strasbourg, Espace d'Activités de l'Amont Quentin, 50100 Cherbourg-en-Cotentin",49.63131,-1.62257,0.52,housenumber,Chemin de l'Amont Quentin,50100,Cherbourg-en-Cotentin,Cherbourg-Octeville,50129
+50,"Hôpital de Mortain, Mortain-Bocage",48.64661,-0.93148,0.66,locality,,50140,Mortain-Bocage,Mortain,50359
 50,Hôpital de Saint James,47.67459,-0.88453,0.41,street,Rue de l’Hôpital,49500,Segré-en-Anjou Bleu,Sainte-Gemmes-d'Andigné,49331
 50,"La Banque a Genets, 50470 Cherbourg-en-Cotentin",49.60697,-1.61181,0.80,street,Avenue de la Banque a Genets,50470,Cherbourg-en-Cotentin,La Glacerie,50129
+50,"PSLA 24 rue du Général de Gaulle, Villedieu-les-Poêles-Rouffigny",48.83656,-1.22099,0.89,housenumber,Rue du Général de Gaulle,50800,Villedieu-les-Poêles-Rouffigny,Villedieu-les-Poêles,50639
 50,"Place de Bretagne, Saint-Hilaire-du-Harcouët",48.57061,-1.09581,0.95,street,Place de Bretagne,50600,Saint-Hilaire-du-Harcouët,Saint-Hilaire-du-Harcouët,50484
 50,"Rue Albert 1er, 50200 Coutances",49.04328,-1.44297,0.95,street,Rue Albert 1er,50200,Coutances,,50147
 50,"Rue Elisabeth de Surville, 50000 SAINT-LÔ",49.11216,-1.09520,0.96,street,Rue Élisabeth de Surville,50000,Saint-Lô,,50502

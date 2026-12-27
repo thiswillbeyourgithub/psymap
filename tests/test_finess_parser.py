@@ -157,6 +157,15 @@ def test_sector_given_by_a_document() -> None:
     cherbourg = [{"insee": "50129", "name": "Cherbourg-en-Cotentin", "parts": [{"a": "50G02", "c": "50I01"}]}]
     macons = {**row("CATTP CHARCOT (50G02)- FBS PICAUVILLE", dept="50", commune="129", cp="50110 CHERBOURG EN COTENTIN"), "nofinesset": "500017249"}
     assert attach([macons], cherbourg, {"50G02"}) == []
+    # The CH de l'Estran desks of Mortain and Villedieu (leaflets, 2026).
+    mortain = [{"insee": "50359", "name": "Mortain-Bocage", "parts": [{"a": "50G06", "c": "50I03"}]}]
+    rocher = {**row("PIASP MORTAIN (50G06) - CH DE L'ESTRAN", dept="50", commune="359", cp="50140 MORTAIN BOCAGE"), "nofinesset": "500015433"}
+    assert attach([rocher], mortain, {"50G06"}) == []
+    villedieu = [{"insee": "50639", "name": "Villedieu-les-Poêles-Rouffigny", "parts": [{"a": "50G06", "c": "50I03"}]}]
+    cp = "50800 VILLEDIEU LES POELES ROUFFIGNY"
+    bourg = {**row("PIASP VILLEDIEU (50G06) - CH ESTRAN", dept="50", commune="639", cp=cp), "nofinesset": "500015458"}
+    paris = {**row("PASP VILLEDIEU (50I03) - CH ESTRAN", dept="50", commune="639", cp=cp), "nofinesset": "500015631"}
+    assert attach([bourg, paris], villedieu, {"50G06", "50I03"}) == []
 
 
 def test_split_city() -> None:

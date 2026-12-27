@@ -124,6 +124,11 @@ FINESS_SOURCE: dict[str, str] = {
 # The Fondation Bon Sauveur de la Manche page of the CATTG Charcot (October
 # 2026) puts it at 3 rue d'Alsace in Cherbourg-en-Cotentin: "" drops the
 # "CATTP CHARCOT (50G02)- FBS PICAUVILLE" (50G02), its former 80 rue des Maçons.
+# The CH de l'Estran booklet (August 2026) and child leaflet (July 2026) hold
+# the nurse access desks of Mortain (Hôpital de Mortain) and Villedieu (PSLA, 24
+# rue du Général de Gaulle): "" drops the FINESS copies "PIASP MORTAIN (50G06)"
+# (48 rue du Rocher), "PIASP VILLEDIEU (50G06)" (40 rue du Bourg l'Abbesse) and
+# "PASP VILLEDIEU (50I03)" (11 rue Pierre Paris), with their former phones.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -152,6 +157,9 @@ SECTORS: dict[str, str] = {
     "130042823": "",
     "840013213": "",
     "500017249": "",
+    "500015433": "",
+    "500015458": "",
+    "500015631": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
