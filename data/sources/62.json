@@ -75,5 +75,16 @@
     "pinned": "archive",
     "sha256": "ea5f871cac3190ced1bb1b49cfe015243c32e844539e42afe20cb791bffd9c8d",
     "file": "ghat-structures-ville-pedopsychiatrie-2026.html"
+  },
+  "epsm-camiers-cmp-2026": {
+    "doc": "epsm-camiers-cmp-2026: transcribed_cmps.py (Pas-de-Calais, the child CMPs of the EPSM de Camiers, 62I08).",
+    "name": "Page « Centres médico-psychologiques », site de l'EPSM de Camiers, juillet 2026",
+    "title": "EPSM de Camiers, centres médico-psychologiques",
+    "edition": "juillet 2026",
+    "url": "https://www.epsm-camiers.com/centres-medico-psychologiques/",
+    "archive": "https://web.archive.org/web/20260716201859id_/https://www.epsm-camiers.com/centres-medico-psychologiques/",
+    "pinned": "archive",
+    "sha256": "f281d980fdaff2eb8e92ba11b6301a9cb3b557c5ba196763625190afa6da1291",
+    "file": "epsm-camiers-cmp-2026.html"
   }
 }

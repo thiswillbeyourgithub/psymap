@@ -75,6 +75,7 @@ F2RSM_OVERRIDDEN = {
     "62I05": "ch-lens-pedopsychiatrie-2026",
     "62I06": "ch-henin-psychiatrie-infanto-juvenile-2026",
     "62I07": "ghat-structures-ville-pedopsychiatrie-2026",
+    "62I08": "epsm-camiers-cmp-2026",
     "80G02": "epsm-somme-cmp-capa-2026",
 }
 # Same for the CH Guillaume Régnier leaflet (regnier_parser.py, June 2025):
@@ -242,7 +243,7 @@ def test_f2rsm_cmps(france: dict) -> None:
     roubaix = {"n": "CMP infanto-juvénile", "a": "304, avenue Alfred Motte, 59100 Roubaix", "p": ["03 20 75 09 81"]}
     assert any(st.items() >= roubaix.items() for st in s["st"])
     s = france["sectors"]["62I08"]
-    assert s["g"] == "f2rsm-cmp" and s["att"] == "Établissement désigné : EPSM IDAC de Camiers"
+    assert s["g"] == "epsm-camiers-cmp-2026" and s["att"] == "Établissement désigné : EPSM IDAC de Camiers"
     assert {st["a"].rsplit(" ", 1)[-1] for st in s["st"]} == {"Auchy-les-Hesdin", "Berck", "Étaples"}
     berck = next(c for c in france["communes"] if c["insee"] == "62108")
     assert {p["c"] for p in berck["parts"]} == {"62I08"}
