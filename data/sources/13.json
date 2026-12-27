@@ -669,5 +669,25 @@
     "sha256": "87de528125a508ac09fe330ad1f67a396f74fb75cace192ad3465c7ad8b9e03d",
     "file": "montperrin-cattp-melodie-2025.html",
     "keep_finess": true
+  },
+  "sante-fr-cattp-maison-rose": {
+    "name": "Fiche « Cattp maison rose », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP Maison Rose (Marseille 3e)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/marseille/cattp-maison-rose/cattp-maison-rose",
+    "archive_pending": true,
+    "sha256": "b65b3a7fe0ac5cff30cfbe983480da61568ed35f6e589255cdf6bd4c3d399b3d",
+    "file": "sante-fr-cattp-maison-rose-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cattp-le-colibri": {
+    "name": "Fiche « Cattp le colibri », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP Le Colibri (Marseille 14e)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/marseille/cattp-le-colibri/cattp-le-colibri",
+    "archive_pending": true,
+    "sha256": "77a9162d6c5c9bee2a55532c0ee9df3037c8707af8a66351a9d1e27bf3144fc3",
+    "file": "sante-fr-cattp-le-colibri-2026.html",
+    "keep_finess": true
   }
 }
