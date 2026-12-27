@@ -65,5 +65,27 @@
     "sha256": "6cb7d3efe468f4767283111d0c72f3dfe4d8e2db902b4ba95e397bceba08365d",
     "file": "sante-fr-cmp-argentan-61g02-2026.html",
     "keep_finess": true
+  },
+  "cpo-alencon-ou-consulter-la-ferte-mace": {
+    "note": "Answer of the « Où consulter » search of the Centre Psychothérapique de l'Orne for LA FERTE MACE (61600): adult and child CMP of the commune with address and phone, without sector code (the FINESS units of these places give it).",
+    "name": "Recherche « Où consulter » pour La Ferte Mace, Centre Psychothérapique de l'Orne, consultée en décembre 2026",
+    "title": "CPO Alençon, Où consulter : LA FERTE MACE (61600)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://cpo-alencon.fr/cpo/search.php?codevalue=61168",
+    "archive_pending": true,
+    "sha256": "dac42c39ce51340cb6bd38e14640243e651cac4acdff3b93beb7bf1c87965056",
+    "file": "cpo-alencon-ou-consulter-la-ferte-mace-2026-12.html",
+    "keep_finess": true
+  },
+  "cpo-alencon-ou-consulter-l-aigle": {
+    "note": "Answer of the « Où consulter » search of the Centre Psychothérapique de l'Orne for L AIGLE (61300): adult and child CMP of the commune with address and phone, without sector code (the FINESS units of these places give it).",
+    "name": "Recherche « Où consulter » pour L Aigle, Centre Psychothérapique de l'Orne, consultée en décembre 2026",
+    "title": "CPO Alençon, Où consulter : L AIGLE (61300)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://cpo-alencon.fr/cpo/search.php?codevalue=61214",
+    "archive_pending": true,
+    "sha256": "e095a4a2ea5f2adc45b8b90603901764bfeb16f6e1b4d2591e9cb05f732c6223",
+    "file": "cpo-alencon-ou-consulter-l-aigle-2026-12.html",
+    "keep_finess": true
   }
 }

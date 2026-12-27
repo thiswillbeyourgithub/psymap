@@ -1683,11 +1683,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 60,"7A, avenue de l'Europe, 60200 Compiègne",49.40437,2.80678,0.97,housenumber,Avenue de l'Europe,60200,Compiègne,,60159
 60,"9, place Barbier, 60210 Grandvilliers",49.66509,1.94108,0.96,housenumber,Place Barbier,60210,Grandvilliers,,60286
 60,"Avenue Alsace-Lorraine, 60400 Noyon",49.58626,2.99920,0.91,street,Avenue d’Alsace Lorraine,60400,Noyon,,60471
+61,1 Rue du Dr ROUYER 61300 L'AIGLE,48.76292,0.62829,0.79,housenumber,Rue du Docteur Rouyer,61300,L'Aigle,,61214
 61,"11, rue Porte Rabel, 61300 L'Aigle",48.76271,0.62882,0.96,housenumber,Rue Porte Rabel,61300,L'Aigle,,61214
 61,"16 Rue de la Vicomté, 61200 Argentan",48.74554,-0.02082,0.96,housenumber,Rue de la Vicomté,61200,Argentan,,61006
 61,"16, rue Vicomte, 61200 Argentan",48.74554,-0.02082,0.80,housenumber,Rue de la Vicomté,61200,Argentan,,61006
 61,"188, rue de Domfront, 61100 Flers",48.74003,-0.57230,0.97,housenumber,Rue de Domfront,61100,Flers,,61169
-61,"20, rue d'Alencon, 61600 La Ferté Macé",48.58827,-0.35654,0.96,housenumber,Rue d'Alençon,61600,La Ferté Macé,La Ferté-Macé,61168
 61,"23 Rue du Docteur Maubert, 61100 Flers",48.74142,-0.57391,0.96,housenumber,Rue du Docteur Maubert,61100,Flers,,61169
 61,"269, rue Jacques Prevert, 61100 Flers",48.74697,-0.54123,0.96,housenumber,Rue Jacques Prevert,61100,Flers,,61169
 61,"28, rue de la Gare, 61700 Domfront en Poiraie",48.59060,-0.65828,0.96,housenumber,Rue de la Gare,61700,Domfront en Poiraie,Domfront,61145
@@ -1700,12 +1700,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 61,"79, rue de la Republique, 61500 Sées",48.60216,0.17164,0.96,housenumber,Rue de la République,61500,Sées,,61464
 61,"79, rue de la République, 61500 Sées",48.60216,0.17164,0.96,housenumber,Rue de la République,61500,Sées,,61464
 61,"93 Rue de Lancrel, 61000 Alençon",48.43606,0.08121,0.97,housenumber,Rue de Lancrel,61000,Alençon,,61001
+61,Rue Soeur Marie Boitier 61600 LA FERTE MACE,48.59516,-0.35354,0.96,street,Rue Soeur Marie Boitier,61600,La Ferté Macé,La Ferté-Macé,61168
 61,"Rue de Longny, 61400 Mortagne-au-Perche",48.52225,0.55240,0.96,street,Rue de Longny,61400,Mortagne-au-Perche,,61293
 61,"Zc de Préfontaine, 61400 Mortagne-au-Perche",48.50962,0.56259,0.89,street,ZAC de Préfontaine,61400,Mortagne-au-Perche,,61293
 61,"allée Raoul Barbe, 61300 L'Aigle",48.76403,0.62528,0.95,street,Allée Raoul Barbé,61300,L'Aigle,,61214
 61,"place Boucicault, 61130 Bellême",48.37439,0.56446,0.86,street,Place Boucicaut,61130,Bellême,,61038
 61,"rue Anne Marie Javouhey, 61000 Alençon",48.43260,0.08039,0.97,street,Rue Anne-Marie Javouhey,61000,Alençon,,61001
-61,"rue Soeur Boitier, 61600 La Ferté Macé",48.59516,-0.35354,0.83,street,Rue Soeur Marie Boitier,61600,La Ferté Macé,La Ferté-Macé,61168
 61,"rue Soeur Marie Boitier, 61600 La Ferté Macé",48.59516,-0.35354,0.96,street,Rue Soeur Marie Boitier,61600,La Ferté Macé,La Ferté-Macé,61168
 61,"rue de la Gare, 61700 Domfront en Poiraie",48.59087,-0.65424,0.96,street,Rue de la Gare,61700,Domfront en Poiraie,Domfront,61145
 62,"1, avenue Carnot, 62120 Aire-sur-la-Lys",50.63992,2.40344,0.96,housenumber,Avenue Carnot,62120,Aire-sur-la-Lys,,62014

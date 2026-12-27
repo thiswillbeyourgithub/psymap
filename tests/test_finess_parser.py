@@ -207,6 +207,13 @@ def test_sector_given_by_a_document() -> None:
     revin = [{"insee": "08363", "name": "Revin", "parts": [{"a": "08G01", "c": "08I01"}]}]
     mai = {**row("CMP ADULTES DE REVIN", dept="08", commune="363", cp="08500 REVIN"), "nofinesset": "080001795"}
     assert attach([mai], revin, {"08G01"}) == []
+    # The La Ferté-Macé adult CATTP and the L'Aigle child CMP take the CPO search (2026).
+    ferte = [{"insee": "61168", "name": "La Ferté-Macé", "parts": [{"a": "61G02", "c": "61I02"}]}]
+    alencon = {**row("CATTP LA FERTE MACE 61G02- CPO ALENCON", dept="61", commune="168", cp="61600 LA FERTE MACE"), "nofinesset": "610790545"}
+    assert attach([alencon], ferte, {"61G02"}) == []
+    aigle = [{"insee": "61214", "name": "L'Aigle", "parts": [{"a": "61G04", "c": "61I01"}]}]
+    rabel = {**row("CMP L'AIGLE (61I01) - CPO ALENCON", dept="61", commune="214", cp="61300 L AIGLE"), "nofinesset": "610789901"}
+    assert attach([rabel], aigle, {"61I01"}) == []
 
 
 def test_split_city() -> None:

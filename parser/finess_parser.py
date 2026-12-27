@@ -157,6 +157,11 @@ FINESS_SOURCE: dict[str, str] = {
 # at 4 avenue Pasteur and Revin at 10 rue du Colonel Vaulet: "" drops the "CMP
 # ADULTES DE GIVET" (29 rue Thiers) and "CMP ADULTES DE REVIN" (330 allée du
 # 8 Mai 45), both 08G01.
+# The « Où consulter » search of the CPO Alençon (December 2026) puts the La
+# Ferté-Macé adult CMP/CATTP rue Soeur Marie Boitier and the L'Aigle child CMP at
+# 1 rue du Docteur Rouyer: "" drops the "CATTP LA FERTE MACE 61G02- CPO
+# ALENCON" (20 rue d'Alençon) and the "CMP L'AIGLE (61I01) - CPO ALENCON" (11
+# rue Porte Rabel).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -201,6 +206,8 @@ SECTORS: dict[str, str] = {
     "120005764": "",
     "080001803": "",
     "080001795": "",
+    "610790545": "",
+    "610789901": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
