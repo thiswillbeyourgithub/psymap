@@ -479,7 +479,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 18,"2, rue de la Fonderie, 18160 Lignières",46.75267,2.17505,0.95,housenumber,Rue de la Fonderie,18160,Lignières,,18127
 18,"23 Rue Sainte Anne, 18700 Aubigny-sur-Nère",47.48575,2.44123,0.96,housenumber,Rue Sainte Anne,18700,Aubigny-sur-Nère,,18015
 18,"34, rue Louise Michel, 18000 Bourges",47.10742,2.40716,0.97,housenumber,Rue Louise Michel,18000,Bourges,,18033
-18,"38, rue de la Croix Blanche, 18600 Sancoins",46.82933,2.91797,0.96,housenumber,Rue de la Croix Blanche,18600,Sancoins,,18242
+18,38 rue de la Croix Blanche - 18600 Sancoins,46.82933,2.91797,0.96,housenumber,Rue de la Croix Blanche,18600,Sancoins,,18242
+18,38 rue de la croix blanche 18600 SANCOINS,46.82933,2.91797,0.96,housenumber,Rue de la Croix Blanche,18600,Sancoins,,18242
 18,"43, avenue de la Republique, 18200 Saint-Amand-Montrond",46.72953,2.50939,0.97,housenumber,Avenue de la République,18200,Saint-Amand-Montrond,,18197
 18,"5, avenue Gabriel Dordain, 18400 Saint-Florent-sur-Cher",46.99410,2.24894,0.93,street,Avenue Gabriel Dordain,18400,Saint-Florent-sur-Cher,,18207
 18,"7 Route d’Amigny, 18300 Sancerre",47.32864,2.82837,0.95,housenumber,Route d'Amigny,18300,Sancerre,,18241

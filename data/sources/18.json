@@ -93,5 +93,16 @@
     "pinned": "archive",
     "sha256": "2f560faeae47f2cb62d244b06d67fc46174f3c2891606bb2043c2162d0cd6a73",
     "file": "cglpl-chs-george-sand-2019.pdf"
+  },
+  "ch-george-sand-livret-accueil": {
+    "note": "CH George Sand booklet listing its CMPs and their antennas, without sector codes: the Sancoins antennas of the adult CMP of Orval (18G05) and of the child CMP of Saint-Amand-Montrond (18I01), which FINESS lists without phone. Wayback capture pending.",
+    "name": "Livret d'accueil du patient du Centre hospitalier George Sand, mars 2023",
+    "title": "CH George Sand, livret d'accueil du patient",
+    "edition": "mars 2023",
+    "url": "https://www.ch-george-sand.fr/document/la_patient_maj_mars_2023_ng.pdf",
+    "archive_pending": true,
+    "sha256": "72cf1008ceecfcc0f276101eaad65d4d695e5fe58fb0eb444cdb03c73afe06b4",
+    "file": "ch-george-sand-livret-accueil-2023.pdf",
+    "keep_finess": true
   }
 }
