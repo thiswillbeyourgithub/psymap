@@ -2989,7 +2989,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 82,"83, rue de la Mouline, Castelsarrasin",44.03513,1.11260,0.96,housenumber,Rue de la Mouline,82100,Castelsarrasin,,82033
 82,99 avenue de Courbieu 82100 CASTELSARRASIN,44.04760,1.09701,0.97,housenumber,Avenue de Courbieu,82100,Castelsarrasin,,82033
 82,"99, avenue de Courbieu, 82100 Castelsarrasin",44.04760,1.09701,0.97,housenumber,Avenue de Courbieu,82100,Castelsarrasin,,82033
-83,"105 chemin du Chevalier, 83470 Saint-Maximin",43.45235,5.87757,0.71,housenumber,Chemin du Chevalier,83470,Saint-Maximin-la-Sainte-Baume,,83116
 83,"105 chemin du Chevalier, 83470 Saint-Maximin-la-Sainte-Baume",43.45235,5.87757,0.96,housenumber,Chemin du Chevalier,83470,Saint-Maximin-la-Sainte-Baume,,83116
 83,"107 rue Revel, 83000 Toulon",43.12636,5.92833,0.97,housenumber,Rue Revel,83000,Toulon,,83137
 83,"148 boulevard Gambetta, 83390 Cuers",43.23924,6.07618,0.96,housenumber,Boulevard Gambetta,83390,Cuers,,83049
@@ -2999,15 +2998,15 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 83,"42 avenue Jean Jaurès, 83700 Saint-Raphaël",43.42380,6.77032,0.96,housenumber,Avenue Jean Jaures,83700,Saint-Raphaël,,83118
 83,"42 avenue St-Exupéry, Sainte-Maxime",43.30698,6.63226,0.84,housenumber,Avenue Saint Exupéry,83120,Sainte-Maxime,,83115
 83,"7 rue Jean Jaurès, 83340 Le Luc",43.39441,6.31522,0.97,housenumber,Rue Jean Jaurès,83340,Le Luc,,83073
-83,"9 avenue Riondet, 83400 Hyères",43.12087,6.12107,0.97,housenumber,Avenue Riondet,83400,Hyères,,83069
+83,"9-11 avenue Riondet, 83400 Hyères",43.12095,6.12099,0.91,housenumber,Avenue Riondet,83400,Hyères,,83069
 83,"Bat 2, 380, rue Jean Aicard, 83300 Draguignan",43.54052,6.45868,0.83,housenumber,Rue Jean Aicard,83300,Draguignan,,83050
 83,"CH George Sand, pavillon Arthur Rimbaud, avenue Jules Renard, 83500 La Seyne-sur-Mer",43.11057,5.87067,0.96,street,avenue jules renard,83500,La Seyne-sur-Mer,,83126
+83,"Centre de Psychiatrie Ambulatoire, 270 chemin Saint Pierre, 83170 Brignoles",43.40194,6.06525,0.90,housenumber,Chemin de Saint Pierre,83170,Brignoles,,83023
 83,"Centre la Magdeleine, 452 rue du Général Brosset, Fréjus",43.43459,6.74839,0.97,housenumber,Rue du General BROSSET,83600,Fréjus,,83061
-83,"Chemin Saint Pierre, 83170 Brignoles",43.40057,6.06527,0.89,street,Chemin de Saint Pierre,83170,Brignoles,,83023
 83,"Hôpital George Sand, pavillon Toussaint Merle, avenue Jules Renard, 83500 La Seyne-sur-Mer",43.11057,5.87067,0.96,street,avenue jules renard,83500,La Seyne-sur-Mer,,83126
+83,"Immeuble « Aigue-Marine », ZI Les Conzacs, 169 boulevard Bernard Long, 83170 Brignoles",43.40595,6.05404,0.97,housenumber,Boulevard Bernard Long,83170,Brignoles,,83023
 83,"Rue Blaise Pascal, 83310 Cogolin",43.25569,6.52180,0.96,street,Rue Blaise Pascal,83310,Cogolin,,83042
-83,"Résidence « Le Calamondin », chemin de la Villette, 83400 Hyères",43.10729,6.12471,0.57,street,Chemin de la Vilette,83400,Hyères,,83069
-83,"« L'Aigue-Marine », 169 boulevard Bernard Long, ZA Les Conzacs, 83170 Brignoles",43.40595,6.05404,0.72,housenumber,Boulevard Bernard Long,83170,Brignoles,,83023
+83,"Résidence « Le Calamondin », 170 chemin de la Villette, 83400 Hyères",43.10820,6.12379,0.94,housenumber,Chemin de la Vilette,83400,Hyères,,83069
 84,"1 rue du Ventoux, 84110 Vaison-la-Romaine",44.24011,5.07384,0.96,housenumber,Rue du Ventoux,84110,Vaison-la-Romaine,,84137
 84,"10, place Saint Pierre, 84400 Apt",43.87586,5.39954,0.87,street,Place Saint Pierre,84400,Apt,,84003
 84,"100 Route d'Orange Les Coustouyes, 84600 Valréas",44.37027,4.97897,0.96,housenumber,Route d'Orange Les Coustouyes,84600,Valréas,,84138

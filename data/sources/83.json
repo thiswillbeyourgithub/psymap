@@ -1,7 +1,7 @@
 {
   "passerelles83-adulte": {
     "doc": "passerelles83-adulte, passerelles83-enfant: transcribed_cmps.py (Var)",
-    "note": "Repertoire of the Var mental health services (transcribed_cmps.py): the CMPs of the CHITS and CHHG adult sectors (83G01-83G09), pages 52-54.",
+    "note": "Repertoire of the Var mental health services (transcribed_cmps.py): the CMPs of the CHITS adult sectors (83G01-83G05), page 52; the CHHG CMPs (83G06-83G09) come from ch-pierrefeu-coordonnees-2026.",
     "name": "« Cartographie et répertoire, secteur adulte » (V6), GCSMS Passerelles 83, août 2023",
     "title": "Répertoire adulte Passerelles 83",
     "edition": "août 2023",
@@ -11,7 +11,7 @@
     "file": "passerelles83-adulte-2023.pdf"
   },
   "passerelles83-enfant": {
-    "note": "Its child and adolescent counterpart: the CMPs of the CHITS and CHHG child sectors (83I01-83I03), pages 29-31.",
+    "note": "Its child and adolescent counterpart: the CMPs of the CHITS child sectors (83I01-83I02), page 31; the CHHG CMPEA (83I03) come from ch-pierrefeu-coordonnees-2026.",
     "name": "« Cartographie et répertoire, secteur enfant-adolescent » (V1), GCSMS Passerelles 83, août 2023",
     "title": "Répertoire enfant-adolescent Passerelles 83",
     "edition": "août 2023",
@@ -19,6 +19,16 @@
     "archive": "https://web.archive.org/web/20261219034247id_/https://www.passerelles83.fr/wp-content/uploads/2023/08/CARTOGRAPHIEetREPERTOIRE-EnfAdo-GCSMSPASSERELLES83-V1.pdf",
     "sha256": "1d3ee953cfcf14bb32fea28de317ecfb0c286b552525a2df25d01acfa9fcb6bc",
     "file": "passerelles83-enfant-2023.pdf"
+  },
+  "ch-pierrefeu-coordonnees-2026": {
+    "note": "Page « Coordonnées tous sites » of CH Henri Guérin (Pierrefeu-du-Var), the hospital's own directory of its sites by town: it gives the current address and phone of the adult CMPs of Brignoles, Cuers, Hyères, La Garde and Saint-Maximin (83G06 to 83G09) and of the four CMPEA of 83I03, replacing the 2023 Passerelles 83 repertoire for these rows. It prints no sector code: the sector of each CMP comes from the commune lists of the hospital's leaflets and uMap map (data/commune-checks.csv); the attachments of the Cuers adult CMP to 83G06, 83G08 and 83G09 come from the 2023 repertoire.",
+    "name": "Page « Coordonnées tous sites », CH Henri Guérin (Pierrefeu-du-Var), consultée en décembre 2026",
+    "title": "CH Henri Guérin (Pierrefeu-du-Var), coordonnées tous sites",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-pierrefeu.fr/coordonnees-tous-sites/",
+    "archive_pending": true,
+    "sha256": "6b4022310e20e39142e45c95d79cc782b62cdeb4b893e6d9562f40123d47842d",
+    "file": "ch-pierrefeu-coordonnees-2026.html"
   },
   "chi-fsr-psychiatrie": {
     "doc": "chi-fsr-psychiatrie, chi-fsr-femme-mere-enfant, sante-fr-cmp-le-malmont-83g12-83g13: transcribed_cmps.py (Var, web pages).",
