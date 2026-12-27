@@ -68,8 +68,19 @@ FINESS_SOURCE: dict[str, str] = {
 # in Luçon (85G02) with another phone, is the CMP-CATTG Paul Verlaine of La
 # Roche-sur-Yon that the EPSM de Vendée page lists in its sector Vendée Bocage
 # 1 (85G03): "" drops it, as no FINESS address of that sector would match
-# the page's one (finess_parser.same_structure).
-SECTORS: dict[str, str] = {"370017410": "37G01", "870016649": "87G04", "720014604": "72G07", "850033002": ""}
+# the page's one (finess_parser.same_structure). The Lannemezan page lists the
+# Luz-Saint-Sauveur antenna at the Maison de la Vallée (65G02) and the CH de
+# Montauban page the Castelsarrasin CMP at 83 rue de la Mouline (82G03): ""
+# drops their FINESS copies (2 rue d'Ossun, 84 rue de la Mouline), which no
+# address rule can merge.
+SECTORS: dict[str, str] = {
+    "370017410": "37G01",
+    "870016649": "87G04",
+    "720014604": "72G07",
+    "850033002": "",
+    "650007776": "",
+    "820009181": "",
+}
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
 

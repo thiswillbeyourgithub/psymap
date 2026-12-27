@@ -119,7 +119,7 @@
     "file": "ch-cholet-sante-mentale-adulte-2026.html"
   },
   "ch-cholet-pedopsychiatrie-2026": {
-    "doc": "ch-cholet-pedopsychiatrie-2026: transcribed_cmps.py (Maine-et-Loire, web page).",
+    "doc": "ch-cholet-pedopsychiatrie-2026: transcribed_cmps.py (Maine-et-Loire, web page, keep_finess).",
     "note": "Maine-et-Loire, child units of the \"secteur de Cholet\" (cantons of Cholet, Chemillé, Beaupréau...): 49I03.",
     "name": "« Psychiatrie de l’enfant et de l’adolescent », Centre hospitalier de Cholet, consultée en décembre 2026",
     "title": "Centre hospitalier de Cholet, psychiatrie de l'enfant et de l'adolescent",
@@ -128,7 +128,8 @@
     "archive": "https://web.archive.org/web/20261227005603id_/https://www.ch-cholet.fr/psychiatrie-de-lenfant-et-de-ladolescent",
     "pinned": "archive",
     "sha256": "9ad2d40ede847834a6289166e0ab73944c20f3deb6cdaa36109cd967c784cfd7",
-    "file": "ch-cholet-pedopsychiatrie-2026.html"
+    "file": "ch-cholet-pedopsychiatrie-2026.html",
+    "keep_finess": true
   },
   "ch-saumur-pedopsychiatrie": {
     "doc": "ch-saumur-pedopsychiatrie: transcribed_cmps.py (Maine-et-Loire, web page).",
@@ -152,8 +153,8 @@
     "file": "ch-saumur-communes-secteurs-2026.pdf"
   },
   "ars-pdl-annuaire-acteurs-49": {
-    "doc": "ars-pdl-annuaire-acteurs-49: transcribed_cmps.py (Maine-et-Loire, PDF guide).",
-    "note": "Maine-et-Loire. Annuaire des acteurs ressources ARS 2023 : seule source du CMP Buttes de Pigeon (ancien secteur Loire E du CESAME = communes du 49G04, sans autre CMP) et des téléphones des CSMP enfants du CH de Cholet (49I03). Ni adresse ni code national : commune seule, FINESS gardé. PDF.",
+    "doc": "ars-pdl-annuaire-acteurs-49: commune_checks.py (Maine-et-Loire, communes listed under each CMP; data/commune-checks.csv).",
+    "note": "Maine-et-Loire. Annuaire des acteurs ressources ARS 2023 : communes listées sous chaque CMP, sans adresse ni code national. Les CMP eux-mêmes viennent des pages du CESAME et du CH de Cholet, plus récentes. PDF.",
     "name": "« Agir ensemble contre le suicide en Pays de la Loire », annuaire des acteurs ressources du Maine-et-Loire, ARS Pays de la Loire, 2023",
     "title": "ARS Pays de la Loire, annuaire des acteurs ressources, Maine-et-Loire",
     "edition": "2023",
@@ -161,8 +162,7 @@
     "archive": "https://web.archive.org/web/20230711111938id_/https://www.pays-de-la-loire.ars.sante.fr/media/13730/download",
     "pinned": "archive",
     "sha256": "9006bafd9d2fa58b71c3b93057e8a998bcb4b29a3cf4debd0d5736bd72e61e0c",
-    "file": "ars-pdl-annuaire-acteurs-49-2023.pdf",
-    "keep_finess": true
+    "file": "ars-pdl-annuaire-acteurs-49-2023.pdf"
   },
   "sante-fr-cmp-infanto-juvenile-picasso-trelaze-49i01": {
     "name": "Fiche « CMP infanto-juvénile Picasso, Trélazé (Cesame) », Santé.fr, décembre 2026",

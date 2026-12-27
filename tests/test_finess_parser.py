@@ -68,6 +68,14 @@ def test_sector_given_by_a_document() -> None:
     lucon = [{"insee": "85128", "name": "Luçon", "parts": [{"a": "85G02", "c": "85I02"}]}]
     cattg = {**row("CATTG PAUL VERLAINE - ADULTES", dept="85", commune="128", cp="85400 LUCON"), "categetab": "425", "nofinesset": "850033002"}
     assert attach([cattg], lucon, {"85G02", "85G03"}) == []
+    # The FINESS copies of the Luz antenna and of the Castelsarrasin CMP
+    # repeat a structure the hospital page gives at another address.
+    luz = [{"insee": "65295", "name": "Luz-Saint-Sauveur", "parts": [{"a": "65G02", "c": "65I01"}]}]
+    antenna = {**row("CMP ADULTE ANTENNE CONSULTATION LUZ SAINT SAUVEUR", dept="65", commune="295", cp="65120 LUZ ST SAUVEUR"), "nofinesset": "650007776"}
+    assert attach([antenna], luz, {"65G02"}) == []
+    castel = [{"insee": "82033", "name": "Castelsarrasin", "parts": [{"a": "82G03", "c": "82I01"}]}]
+    mouline = {**row("CMP CATTP ADULTES CH MONTAUBAN", dept="82", commune="033", cp="82100 CASTELSARRASIN"), "nofinesset": "820009181"}
+    assert attach([mouline], castel, {"82G03"}) == []
 
 
 def test_split_city() -> None:
