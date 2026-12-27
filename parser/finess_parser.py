@@ -129,6 +129,13 @@ FINESS_SOURCE: dict[str, str] = {
 # rue du Général de Gaulle): "" drops the FINESS copies "PIASP MORTAIN (50G06)"
 # (48 rue du Rocher), "PIASP VILLEDIEU (50G06)" (40 rue du Bourg l'Abbesse) and
 # "PASP VILLEDIEU (50I03)" (11 rue Pierre Paris), with their former phones.
+# The DAC 86 directory (December 2026) holds the CH Laborit adult CMP antennas
+# of Neuville-de-Poitou (Impasse Jules Ferry), Civray (11 rue Salvador
+# Allendé), Lusignan (rue de Chypre), Chauvigny (7 rue des Entrepreneurs) and
+# Montmorillon (4 rue des Récollets), with the sector phones: "" drops their
+# FINESS copies "CMP NEUVILLE DE POITOU", "CMP CIVRAY", "CMP LUSIGNAN", "CMP
+# CHAUVIGNY" and "CMP MONTMORILLON" (former addresses and phones), which FINESS
+# also put in the child sectors 86I01 and 86I02.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -160,6 +167,11 @@ SECTORS: dict[str, str] = {
     "500015433": "",
     "500015458": "",
     "500015631": "",
+    "860785757": "",
+    "860785765": "",
+    "860785773": "",
+    "860785849": "",
+    "860785856": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

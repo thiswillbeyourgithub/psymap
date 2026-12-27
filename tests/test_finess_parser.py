@@ -166,6 +166,17 @@ def test_sector_given_by_a_document() -> None:
     bourg = {**row("PIASP VILLEDIEU (50G06) - CH ESTRAN", dept="50", commune="639", cp=cp), "nofinesset": "500015458"}
     paris = {**row("PASP VILLEDIEU (50I03) - CH ESTRAN", dept="50", commune="639", cp=cp), "nofinesset": "500015631"}
     assert attach([bourg, paris], villedieu, {"50G06", "50I03"}) == []
+    # The CH Laborit antennas take their DAC 86 cards (2026).
+    for name, finess, town, commune, codes in [
+        ("CMP NEUVILLE DE POITOU", "860785757", "Neuville-de-Poitou", "177", {"a": "86G01", "c": "86I01"}),
+        ("CMP CIVRAY", "860785765", "Civray", "078", {"a": "86G02", "c": "86I02"}),
+        ("CMP LUSIGNAN", "860785773", "Lusignan", "139", {"a": "86G02", "c": "86I02"}),
+        ("CMP CHAUVIGNY", "860785849", "Chauvigny", "070", {"a": "86G03", "c": "86I02"}),
+        ("CMP MONTMORILLON", "860785856", "Montmorillon", "165", {"a": "86G03", "c": "86I02"}),
+    ]:
+        places = [{"insee": "86" + commune, "name": town, "parts": [codes]}]
+        antenna = {**row(name, dept="86", commune=commune, cp="86000 " + town.upper()), "nofinesset": finess}
+        assert attach([antenna], places, set(codes.values())) == []
 
 
 def test_split_city() -> None:

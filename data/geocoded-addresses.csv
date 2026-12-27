@@ -3060,18 +3060,18 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 85,rue Jules Ferry 85800 SAINT GILLES CROIX DE VIE,46.69656,-1.92840,0.95,street,Rue jules ferry,85800,Saint-Gilles-Croix-de-Vie,,85222
 86,"1, cité de la Roche, 86160 Gençay",46.36995,0.40342,0.95,housenumber,Cité de la Roche,86160,Gençay,,86103
 86,"10, rue Jeruzalem, 86190 Vouillé",46.63763,0.16567,0.77,housenumber,Rue de Jérusalem,86190,Vouillé,,86294
+86,11 Rue Salvador Allendé 86400 Civray,46.14024,0.29456,0.95,housenumber,Rue Salvador Allende,86400,Civray,,86078
 86,"14 rue Gay Lussac, 86000 Poitiers",46.57749,0.37484,0.88,street,Rue Gay Lussac,86000,Poitiers,,86194
-86,"18, rue Salvador Allende, 86400 Civray",46.14049,0.29492,0.95,housenumber,Rue Salvador Allende,86400,Civray,,86078
-86,"19, rue Jules Ferry, 86170 Neuville-de-Poitou",46.68235,0.24267,0.77,locality,,86170,Neuville-de-Poitou,,86177
-86,"2, rue Henri Dunant, 86500 Montmorillon",46.42888,0.86625,0.96,housenumber,Rue Henri Dunant,86500,Montmorillon,,86165
 86,"25 Rue Maurice Aguillon, 86110 Mirebeau",46.78743,0.18291,0.95,housenumber,Rue Maurice Aguillon,86110,Mirebeau,,86160
 86,"25, rue Maurice Aiguillon, 86110 Mirebeau",46.78743,0.18291,0.88,housenumber,Rue Maurice Aguillon,86110,Mirebeau,,86160
-86,"37, rue Faideau, 86300 Chauvigny",46.57049,0.64490,0.96,housenumber,Rue Faideau,86300,Chauvigny,,86070
+86,4 Rue des Recollets 86500 Montmorillon,46.42501,0.86876,0.96,housenumber,Rue des Recollets,86500,Montmorillon,,86165
 86,7 Allée Martin Luther King 86000 Poitiers,46.58110,0.36362,0.97,housenumber,Allée Martin Luther King,86000,Poitiers,,86194
+86,7 Rue des Entrepreneurs 86300 Chauvigny,46.55724,0.62209,0.96,housenumber,Rue des Entrepreneurs,86300,Chauvigny,,86070
 86,78 Rue Jean Vilar 86100 Châtellerault,46.83050,0.55610,0.97,housenumber,Rue Jean Vilar,86100,Châtellerault,,86066
 86,"78 rue Jean Vilar, 86100 Châtellerault",46.83050,0.55610,0.97,housenumber,Rue Jean Vilar,86100,Châtellerault,,86066
-86,"8, rue Carnot, 86600 Lusignan",46.43524,0.12050,0.95,housenumber,Rue Carnot,86600,Lusignan,,86139
 86,Allée des Anciennes Serres 86280 Saint-Benoît,46.56252,0.36529,0.95,street,Allée des Anciennes Serres,86280,Saint-Benoît,,86214
+86,Impasse Jules Ferry 86170 Neuville-de-Poitou,46.68176,0.24295,0.95,street,Impasse Jules Ferry,86170,Neuville-de-Poitou,,86177
+86,Rue de Chypre 86600 Lusignan,46.43439,0.12324,0.96,street,Rue de Chypre,86600,Lusignan,,86139
 87,39 rue Jean-Baptiste Ruchaud 87000 Limoges,45.81668,1.24460,0.97,housenumber,rue Jean-Baptiste Ruchaud,87000,Limoges,,87085
 87,4 Rue Paul Bert 87500 Saint-Yrieix-la-Perche,45.51572,1.20296,0.91,street,Rue Paul Bert,87500,Saint-Yrieix-la-Perche,,87187
 87,"8 Avenue George Sand, 87190 Magnac-Laval",46.21933,1.17357,0.95,housenumber,Avenue George Sand,87190,Magnac-Laval,,87089
