@@ -327,6 +327,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"73, avenue Saint Marcel, 13011 Marseille 11e",43.28937,5.49686,0.61,street,Avenue de saint menet,13011,Marseille,,13211
 13,74 Avenue du Président Kennedy - 13600 La Ciotat,43.17904,5.60092,0.97,housenumber,Avenue du Président Kennedy,13600,La Ciotat,,13028
 13,"830, boulevard Salvator Allende, 13190 Allauch",43.35213,5.47962,0.60,housenumber,Avenue Salvador Allende,13190,Allauch,,13002
+13,"9 rue Lafon, 13006 Marseille",43.29152,5.38162,0.97,housenumber,Rue lafon,13006,Marseille,,13206
 13,"9, rue Lafon, 13006 Marseille 6e",43.29152,5.38162,0.87,housenumber,Rue lafon,13006,Marseille,,13206
 13,"93, avenue Francois Mitterand, 13170 Les Pennes-Mirabeau",43.38012,5.34850,0.96,housenumber,Avenue François Mitterrand,13170,Les Pennes-Mirabeau,,13071
 13,Allée Robert Govi - 13400 Aubagne,43.29605,5.57147,0.96,street,Allée Robert Govi,13400,Aubagne,,13005
