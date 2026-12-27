@@ -442,7 +442,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 17,1 rue du Docteur Schweitzer 17000 La Rochelle,46.15862,-1.14577,0.97,housenumber,Rue du Docteur Schweitzer,17000,La Rochelle,,17300
 17,"1, Place de Verdun 17300 Rochefort",45.93482,-0.96495,0.95,housenumber,Place de Verdun,17300,Rochefort,,17299
 17,"1, allée des soupirs 17120 COZES",45.58347,-0.83068,0.95,housenumber,Allée des Soupirs,17120,Cozes,,17131
-17,"1, avenue de la victoire 17260 GEMOZAC",45.57023,-0.67680,0.96,housenumber,Avenue de la Victoire,17260,Gémozac,,17172
 17,"1, avenue du Nid d'aigle 17200 ROYAN",45.62340,-1.01359,0.96,housenumber,Avenue du Nid d'Aigle,17200,Royan,,17306
 17,"11, avenue des poilus 17500 JONZAC",45.43979,-0.43601,0.96,housenumber,Avenue des Poilus,17500,Jonzac,,17197
 17,"12, rue du 8 Mai 1945 17700 Surgères",46.10423,-0.73880,0.79,housenumber,Avenue du 8 Mai 1945,17700,Surgères,,17434
@@ -451,12 +450,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 17,"17, avenue de Royan 17130 MONTENDRE",45.28818,-0.41040,0.96,housenumber,Avenue de Royan,17130,Montendre,,17240
 17,18 avenue du Port 17400 Saint-Jean-d’Angély,45.94656,-0.52915,0.96,housenumber,Avenue du Port,17400,Saint-Jean-d'Angély,,17347
 17,"18, rue Félix Faure 17500 JONZAC",45.44739,-0.43434,0.96,housenumber,Rue Félix Faure,17500,Jonzac,,17197
+17,"1A, avenue de la victoire 17260 GEMOZAC",45.56965,-0.67679,0.96,housenumber,Avenue de la Victoire,17260,Gémozac,,17172
 17,"2 Rue des Récollets, 17150 Mirambeau",45.37312,-0.56910,0.95,housenumber,Rue des Récollets,17150,Mirambeau,,17236
 17,2 rue du pressoir 17310 St-Pierre-d ‘Oléron,45.94500,-1.30626,0.86,housenumber,Rue du Pressoir,17310,Saint-Pierre-d'Oléron,,17385
 17,208 rue Marius Lacroix 17000 La Rochelle,46.17451,-1.14235,0.89,street,Rue Marius Lacroix,17000,La Rochelle,,17300
 17,208 rue Marius Lacroix BP517 17022 La Rochelle Cedex 1,46.17451,-1.14235,0.76,street,Rue Marius Lacroix,17000,La Rochelle,,17300
 17,21 rue de l'Alma - 17100 Saintes,45.74528,-0.65155,0.97,housenumber,Rue de l'Alma,17100,Saintes,,17415
-17,"22, rue du bois de fouilloux 17530 ARVERT",45.74532,-1.13362,0.96,housenumber,Rue du Bois de Fouilloux,17530,Arvert,,17021
 17,28-30 rue de Vassiac 17270 MONTGUYON,45.21794,-0.18608,0.88,housenumber,Rue de Vassiac,17270,Montguyon,,17241
 17,"34D, rue Thiers 17600 SAUJON",45.66971,-0.92318,0.97,housenumber,Rue Thiers,17600,Saujon,,17421
 17,"35, avenue du Général de Gaulle 17230 Marans",46.30501,-0.98794,0.96,housenumber,Avenue du Général de Gaulle,17230,Marans,,17218
@@ -466,6 +465,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 17,6/8 rue Jelu 17400 Saint-Jean-d’Angély,45.94245,-0.52018,0.91,housenumber,Rue Jélu,17400,Saint-Jean-d'Angély,,17347
 17,"66, avenue Daniel Hedde 17200 ROYAN",45.63522,-1.02917,0.97,housenumber,Avenue Daniel Hedde,17200,Royan,,17306
 17,"7, allées des combes 17440 Aytré",46.13586,-1.10408,0.87,housenumber,Allée des Combes,17440,Aytré,,17028
+17,7A rue de la Source 17530 ARVERT,45.74336,-1.12084,0.95,housenumber,Rue de la Source,17530,Arvert,,17021
 17,"9, av. du Maréchal Leclerc 17320 Marennes",45.82058,-1.09934,0.84,housenumber,Avenue du Maréchal Leclerc,17320,Marennes-Hiers-Brouage,Marennes,17219
 17,"CH Béligon – 01, avenue de Béligon 17300 Rochefort",45.96613,-0.96087,0.94,housenumber,Avenue de Beligon,17300,Rochefort,,17299
 17,"R de l’eglise - presbytere, 17210 Orignolles",45.23088,-0.23328,0.63,street,Rue du Presbytère,17210,Orignolles,,17269
@@ -996,13 +996,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 37,"2 rue de la Charpraie, 37170 Chambray-lès-Tours",47.33383,0.73739,0.96,housenumber,Rue de la Charpraie,37170,Chambray-lès-Tours,,37050
 37,"25, rue de la Douzillère - Joué-Lès-Tours",47.34414,0.65542,0.97,housenumber,Rue de la Douzillère,37300,Joué-lès-Tours,,37122
 37,"27 rue A.Thiphaine – Salle Baric, Monnaie",47.50161,0.78439,0.54,housenumber,Rue Alfred Tiphaine,37380,Monnaie,,37153
-37,"31, rue de la Petite Gare, 37800 Sainte-Maure-de-Touraine",47.10807,0.61184,0.96,housenumber,Rue de la Petite Gare,37800,Sainte-Maure-de-Touraine,,37226
+37,"31 rue de la petite gare, Sainte-Maure-de-Touraine",47.10807,0.61184,0.96,housenumber,Rue de la Petite Gare,37800,Sainte-Maure-de-Touraine,,37226
 37,4 rue de l'Hôtel de Ville 37370 Neuvy-le-Roi,47.60341,0.59393,0.94,housenumber,Rue de l'Hotel de Ville,37370,Neuvy-le-Roi,,37170
 37,"4, rue du 11 Novembre, 37500 Chinon",47.16487,0.24743,0.96,housenumber,Rue du 11 Novembre,37500,Chinon,,37072
 37,49 boulevard Béranger 37000 Tours,47.38928,0.68072,0.98,housenumber,Boulevard Béranger,37000,Tours,,37261
 37,"7, rue de Tours, 37600 Loches",47.13017,0.99835,0.96,housenumber,Rue de Tours,37600,Loches,,37132
 37,"90 rue Marcel Tribut, 37000 TOURS",47.38990,0.70074,0.98,housenumber,Rue Marcel Tribut,37000,Tours,,37261
-37,"Boulevard Jules Joran, 37110 Château-Renault",47.58890,0.91793,0.96,street,Boulevard Jules Joran,37110,Château-Renault,,37063
+37,"Boulevard Jules Joran, Château-Renault",47.58890,0.91793,0.96,street,Boulevard Jules Joran,37110,Château-Renault,,37063
 37,CH Paul Martinais - 1 rue du Dr Martinais - 37600 Loches,47.12880,1.00208,0.79,housenumber,Rue du Docteur Martinais,37600,Loches,,37132
 37,Espace de la Chevalerie - 114-116 Avenue MAGINOT - 37100 TOURS,47.41567,0.68879,0.75,housenumber,Avenue André Maginot,37100,Tours,,37261
 37,Espace de la Chevalerie - 114-116 Avenue Maginot - 37100 Tours,47.41567,0.68879,0.75,housenumber,Avenue André Maginot,37100,Tours,,37261
@@ -1760,6 +1760,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 63,"33 rue Gabriel Péri, CS 9912, 63037 Clermont-Ferrand Cedex 1",45.77988,3.07737,0.85,housenumber,rue Gabriel Péri,63000,Clermont-Ferrand,,63113
 63,"35 rue du Commerce, 63800 Cournon d'Auvergne",45.73993,3.20129,0.97,housenumber,rue du Commerce,63800,Cournon-d'Auvergne,,63124
 63,"35 rue du commerce, 63 800 Cournon",45.73993,3.20129,0.73,housenumber,rue du Commerce,63800,Cournon-d'Auvergne,,63124
+63,37 rue Gabriel Péri 63037 CLERMONT-FERRAND,45.78051,3.07682,0.85,housenumber,rue Gabriel Péri,63000,Clermont-Ferrand,,63113
 63,5 bis avenue Antoine Caux 63200 RIOM,45.88871,3.11011,0.80,street,Avenue Antoine Caux,63200,Riom,,63300
 63,"58 Rue Montalembert, 63000 Clermont-Ferrand",45.75691,3.09437,0.97,housenumber,rue Montalembert,63000,Clermont-Ferrand,,63113
 63,"66 avenue Antonin Gaillard, 63500 Issoire",45.54787,3.26193,0.96,housenumber,Avenue Antonin Gaillard,63500,Issoire,,63178
