@@ -2119,6 +2119,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"11-13 rue Lacaze, 75014 Paris",48.82495,2.33024,0.87,housenumber,Rue Lacaze,75014,Paris,,75114
 75,"11-15, cité Champagne, 75020 Paris",48.85341,2.40449,0.89,housenumber,Cité Champagne,75020,Paris,,75120
 75,"110, rue Lemercier, 75017 Paris",48.89007,2.31770,0.98,housenumber,Rue Lemercier,75017,Paris,,75117
+75,"114 avenue Flandre, 75019 Paris",48.89195,2.37885,0.90,housenumber,Avenue de Flandre,75019,Paris,,75119
 75,"114, avenue de Flandre, 75019 Paris",48.89195,2.37885,0.98,housenumber,Avenue de Flandre,75019,Paris,,75119
 75,"114, rue du Temple, 75003 Paris",48.86287,2.35796,0.97,housenumber,Rue du Temple,75003,Paris,,75103
 75,"115, rue de la Santé, 75013 Paris",48.82868,2.34173,0.98,housenumber,Rue de la Santé,75013,Paris,,75113
@@ -2130,6 +2131,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"12, rue Jacquemont, 75017 Paris",48.88804,2.32271,0.97,housenumber,Rue Jacquemont,75017,Paris,,75117
 75,"12, rue Tourneux, 75012 Paris",48.83782,2.39895,0.97,housenumber,Rue Tourneux,75012,Paris,,75112
 75,"12, rue des Hospitalières Saint-Gervais, 75004 Paris",48.85813,2.35923,0.96,housenumber,Rue des Hospitalières Saint-Gervais,75004,Paris,,75104
+75,"12, rue du Val d’Osne (entrée bleue), Bâtiment P - Porte P28, 94410 Saint-Maurice",48.82023,2.42344,0.97,housenumber,Rue du Val d'Osne,94410,Saint-Maurice,,94069
 75,"12, rue du Val d’Osne, 94410 Saint-Maurice",48.82023,2.42344,0.97,housenumber,Rue du Val d'Osne,94410,Saint-Maurice,,94069
 75,"12-14 Cité Falguière, 75015 Paris",48.84087,2.31203,0.88,housenumber,Cité Falguière,75015,Paris,,75115
 75,"120, quai de Jemmapes, 75010 Paris",48.87521,2.36410,0.98,housenumber,Quai de Jemmapes,75010,Paris,,75110
@@ -2155,19 +2157,21 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"137, rue de la Convention, 75015 Paris",48.83990,2.29082,0.99,housenumber,Rue de la Convention,75015,Paris,,75115
 75,"14 Rue Brantôme, 75003 Paris",48.86245,2.35322,0.96,housenumber,Rue Brantôme,75003,Paris,,75103
 75,"14 Rue Eugénie Eboué, 75012 Paris",48.84559,2.38653,0.97,housenumber,Rue Eugénie Éboué,75012,Paris,,75112
+75,"14 rue de Thionville, 75019 Paris",48.88849,2.38192,0.98,housenumber,Rue de Thionville,75019,Paris,,75119
 75,"14, avenue René Boylesve, 75016 Paris",48.85654,2.28418,0.97,housenumber,Avenue René Boylesve,75016,Paris,,75116
 75,"14, boulevard de Vaugirard, 75015 Paris",48.84194,2.31930,0.98,housenumber,Boulevard de Vaugirard,75015,Paris,,75115
 75,"14, rue Brantôme, 75003 Paris",48.86245,2.35322,0.96,housenumber,Rue Brantôme,75003,Paris,,75103
 75,"14, rue Mademoiselle, 75015 Paris",48.84354,2.29518,0.98,housenumber,Rue Mademoiselle,75015,Paris,,75115
-75,"14, rue de Thionville, 75019 Paris",48.88849,2.38192,0.98,housenumber,Rue de Thionville,75019,Paris,,75119
 75,"14, rue de la Fontaine-à-Mulard, 75013 Paris",48.82326,2.34914,0.98,housenumber,Rue de la Fontaine à Mulard,75013,Paris,,75113
 75,"14, rue des Tourelles, 75020 Paris",48.87461,2.40410,0.98,housenumber,Rue des Tourelles,75020,Paris,,75120
+75,"145 bis rue d’Alésia, 75014 Paris",48.82994,2.32057,0.79,housenumber,Rue d'Alésia,75014,Paris,,75114
 75,"145 bis, rue d’Alésia, 75014 Paris",48.82994,2.32057,0.79,housenumber,Rue d'Alésia,75014,Paris,,75114
 75,"146, avenue de Saint-Ouen, 75018 Paris",48.89689,2.32892,0.98,housenumber,Avenue de Saint-Ouen,75018,Paris,,75118
 75,"148, rue des Poissonniers, 75018 Paris",48.89730,2.35286,0.98,housenumber,Rue des Poissonniers,75018,Paris,,75118
 75,"149-161, rue de Sèvres, 75015 Paris",48.84542,2.31238,0.86,housenumber,Rue de Sèvres,75015,Paris,,75115
 75,"15 Rue Pierre Demours, 75017 Paris",48.88060,2.29301,0.98,housenumber,Rue Pierre Demours,75017,Paris,,75117
 75,"15 Square des Cardeurs, 75020 Paris",48.85884,2.40765,0.97,housenumber,Square des Cardeurs,75020,Paris,,75120
+75,"15 avenue de la Porte de Choisy, 75013 Paris",48.81864,2.36558,0.97,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
 75,"15, avenue de la Porte de Choisy, 75013 Paris",48.81864,2.36558,0.97,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
 75,"15, rue Castagnary, 75015 Paris",48.83522,2.30989,0.98,housenumber,Rue Castagnary,75015,Paris,,75115
 75,"15, rue de l’École de médecine, Escalier G, 3e étage, 75006 Paris",48.85077,2.34118,0.66,housenumber,Rue de l'École de Médecine,75006,Paris,,75106
@@ -2200,9 +2204,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"18, rue Rémy de Gourmont, 75018 Paris",48.87748,2.37672,0.87,housenumber,Rue Rémy de Gourmont,75019,Paris,,75119
 75,"18, rue de Varize, 75016 Paris",48.84221,2.25732,0.97,housenumber,Rue de Varize,75016,Paris,,75116
 75,"18, rue de la Convention, 75015 Paris",48.84511,2.27882,0.99,housenumber,Rue de la Convention,75015,Paris,,75115
-75,"18-20 rue de la Tour d’Auvergne, 4e et 5e étages, 75009 Paris",48.87910,2.34402,0.62,housenumber,Rue Louise-Émilie de La Tour d'Auvergne,75009,Paris,,75109
 75,"18-20, rue d’Auvergne, 4e étage, 75009 Paris",48.87839,2.33553,0.63,housenumber,Rue d'Aumale,75009,Paris,,75109
-75,"18-26, rue Goubet, 75019 Paris",48.88588,2.39004,0.87,housenumber,Rue Goubet,75019,Paris,,75119
+75,"18/20, rue Louise-Émilie de la Tour d’Auvergne, 75009 Paris",48.87910,2.34402,0.92,housenumber,Rue Louise-Émilie de La Tour d'Auvergne,75009,Paris,,75109
 75,"180, rue du Faubourg Saint-Antoine, 75012 Paris",48.85019,2.38265,0.98,housenumber,Rue du Faubourg Saint-Antoine,75012,Paris,,75112
 75,"181, avenue Daumesnil, 75012 Paris",48.84049,2.39251,0.98,housenumber,Avenue Daumesnil,75012,Paris,,75112
 75,"181, rue du Faubourg Saint-Antoine, 75011 Paris",48.85054,2.38118,0.98,housenumber,Rue du Faubourg Saint-Antoine,75011,Paris,,75111
@@ -2222,7 +2225,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"20 Rue Louise-Emilie de la Tour d’Auvergne, 75009 Paris",48.87910,2.34402,0.97,housenumber,Rue Louise-Émilie de La Tour d'Auvergne,75009,Paris,,75109
 75,"20 Villa Compoint, 75017 Paris",48.89169,2.32477,0.97,housenumber,Villa Compoint,75017,Paris,,75117
 75,"20 villa Compoint, 75017 Paris",48.89169,2.32477,0.97,housenumber,Villa Compoint,75017,Paris,,75117
-75,"20, Villa Compoint, 75017 Paris",48.89169,2.32477,0.97,housenumber,Villa Compoint,75017,Paris,,75117
 75,"20, allée des Frères Voisins, 75015 Paris",48.82818,2.27220,0.90,housenumber,Allée des Frères Voisin,75015,Paris,,75115
 75,"20, rue Bellier-Dedouvre, 75013 Paris",48.82495,2.35060,0.97,housenumber,Rue Bellier-Dedouvre,75013,Paris,,75113
 75,"20, rue Championnet, 75018 Paris",48.89540,2.35093,0.98,housenumber,Rue Championnet,75018,Paris,,75118
@@ -2307,7 +2309,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"3, rue de Ridder, 75014 Paris",48.83113,2.31182,0.97,housenumber,Rue de Ridder,75014,Paris,,75114
 75,"3, villa du Clos-de-Malevart, 75011 Paris",48.86930,2.37280,0.97,housenumber,Villa du Clos de Malevart,75011,Paris,,75111
 75,"3-5 rue Lespagnol, 75020 Paris",48.85857,2.39251,0.90,housenumber,Rue Lespagnol,75020,Paris,,75120
-75,"3-5 rue Ridder, 75014 Paris",48.83123,2.31166,0.81,housenumber,Rue de Ridder,75014,Paris,,75114
 75,"3-5, rue Eugène Millon, 75015 Paris",48.83808,2.29362,0.92,housenumber,Rue Eugène Millon,75015,Paris,,75115
 75,"3-5, rue Lespagnol, 75020 Paris",48.85857,2.39251,0.90,housenumber,Rue Lespagnol,75020,Paris,,75120
 75,"30, rue Mogador, 75009 Paris",48.87568,2.33133,0.87,housenumber,Rue de Mogador,75009,Paris,,75109
@@ -2370,12 +2371,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"47-83, boulevard de l’Hôpital, 75013 Paris",48.83861,2.36117,0.91,housenumber,Boulevard de l'Hôpital,75013,Paris,,75113
 75,"48, boulevard Sérurier, 75019 Paris",48.87864,2.40257,0.98,housenumber,Boulevard Sérurier,75019,Paris,,75119
 75,"49, rue du Faubourg Poissonnière, 75009 Paris",48.87435,2.34787,0.97,housenumber,Rue du Faubourg Poissonnière,75009,Paris,,75109
+75,"5 rue Lebouteux, 75017 Paris",48.88350,2.31628,0.97,housenumber,Rue Lebouteux,75017,Paris,,75117
 75,"5, cour de la Métairie, 75020 Paris",48.87357,2.38576,0.97,housenumber,Cour de la Métairie,75020,Paris,,75120
 75,"5, place des Fêtes, 75019 Paris",48.87748,2.39313,0.97,housenumber,Place des Fêtes,75019,Paris,,75119
 75,"5, rue Charles Baudelaire, 75012 Paris",48.84970,2.37686,0.97,housenumber,Rue Charles Baudelaire,75012,Paris,,75112
 75,"5, rue Delaître, 75020 Paris",48.86723,2.38743,0.97,housenumber,Rue Delaitre,75020,Paris,,75120
 75,"5, rue Jean-Sébastien Bach, 75013 Paris",48.83068,2.36536,0.97,housenumber,Rue Jean-Sébastien Bach,75013,Paris,,75113
-75,"5, rue Lebouteux, 75017 Paris",48.88350,2.31628,0.97,housenumber,Rue Lebouteux,75017,Paris,,75117
 75,"5, rue des Beaux-Arts, 75006 Paris",48.85629,2.33595,0.97,housenumber,Rue des Beaux-Arts,75006,Paris,,75106
 75,"5, rue des Messageries, 75010 Paris",48.87616,2.35041,0.97,housenumber,Rue des Messageries,75010,Paris,,75110
 75,"5, rue du Marché Ordener, 75018 Paris",48.89436,2.33446,0.97,housenumber,Rue du Marché Ordener,75018,Paris,,75118
@@ -2493,7 +2494,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"Site Hauteville, 24-26 rue d’Hauteville, 75010 Paris",48.87266,2.35027,0.89,housenumber,Rue d'Hauteville,75010,Paris,,75110
 75,"Site Henri Ey, 15, avenue de la Porte de Choisy, 1er étage, 75013 Paris",48.81864,2.36558,0.80,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
 75,"Site Henri Ey, 15, avenue de la Porte de Choisy, 3e étage, 75013 Paris",48.81864,2.36558,0.81,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
-75,"Site Henri Ey, 15, avenue de la Porte de Choisy, 6e étage, 75013 Paris",48.81864,2.36558,0.81,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
 75,"Site Henri Ey, 15, avenue de la Porte de Choisy, 75013 Paris",48.81864,2.36558,0.97,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
 75,"Site Lariboisière, 2, rue Ambroise Paré, 75010 Paris",48.88190,2.35376,0.97,housenumber,Rue Ambroise Paré,75010,Paris,,75110
 75,"Site Levert, 27, rue Levert, 75020 Paris",48.87461,2.39155,0.98,housenumber,Rue Levert,75020,Paris,,75120

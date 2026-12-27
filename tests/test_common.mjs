@@ -118,7 +118,8 @@ test("extrasHtml: the GHU Paris aliases come first, escaped", () => {
 
 test("some structures of the real data have fax and emails", () => {
   const all = Object.values(data.sectors).flatMap((s) => s.st);
-  assert.ok(all.filter((x) => x.f).length > 50);
+  // Newer web pages replace guide lines without their fax: the count shrinks.
+  assert.ok(all.filter((x) => x.f).length > 25);
   assert.ok(all.filter((x) => x.e).length > 50);
 });
 

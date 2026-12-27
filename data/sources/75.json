@@ -303,7 +303,7 @@
   },
   "asm13-cmp-paumelle-75g12": {
     "doc": "asm13-cmp-paumelle-75g12: transcribed_cmps.py (Paris, web page, first).",
-    "note": "Paris 75G12: page of the Centre Philippe Paumelle on the ASM 13 site (undated, consulted December 2026), « le Centre Médico Psychologique du 13e arrondissement », in place of the 2021 Psycom guide's copy. The site answers 403 to curl's default user agent (a Firefox one works). The Alfred Binet page (75I05) gives neither address nor switchboard phone, not used.",
+    "note": "Paris 75G12: page of the Centre Philippe Paumelle on the ASM 13 site (undated, consulted December 2026), « le Centre Médico Psychologique du 13e arrondissement », in place of the 2021 Psycom guide's copy. The site answers 403 to curl's default user agent (a Firefox one works). The Alfred Binet page (75I05) gives neither address nor switchboard phone, not used. Its EMPSA secretariat (01 40 77 44 08) replaces the guide's switchboard line of the team.",
     "name": "Page « Le Centre Philippe Paumelle : CMP pour adultes », site de l'ASM 13, consultée en décembre 2026",
     "title": "ASM 13, Centre Philippe Paumelle",
     "edition": "consultée en décembre 2026",
@@ -311,7 +311,12 @@
     "archive_pending": true,
     "sha256": "52d5371666b9a29877c8872ac26661932b0e7b3d1be64d82fad1b4540d107ec2",
     "file": "asm13-cmp-paumelle-2026.html",
-    "first": true
+    "first": true,
+    "drops": {
+      "75G12": [
+        "Centre Philippe Paumelle Équipe mobile psychiatrie du sujet âgé (EMPSA)"
+      ]
+    }
   },
   "sante-fr-cmp-enfants-robert-debre-75i12": {
     "note": "Santé.fr (ROR) fiche of the Robert Debré child CMP (75I12), first ahead of the 2021 Psycom guide's CMP at 13 square des Cardeurs (01 43 79 73 45): the fiche and FINESS both give 15 square des Cardeurs, 01 43 79 63 55. Wayback capture pending.",
@@ -447,5 +452,150 @@
     "sha256": "de61e091594e4ba4fcbcf243a480642e01d3f98a4abf0667f40bd5828bab2678",
     "file": "ghu-hdj-olivier-75i11-2025.html",
     "first": true
+  },
+  "ghu-hdj-crehaps-75g05-06": {
+    "note": "Replaces the 2021 Paris guide's phone of the CREHAPS day hospital (01 42 81 27 22, the CMP's).",
+    "name": "Page « Centre de Réhabilitation Psycho-Sociale Hôpital de Jour (CREHAPS) » (75G05-06, Paris), annuaire du GHU Paris psychiatrie et neurosciences, janvier 2025",
+    "title": "GHU Paris, CREHAPS (75G05-06)",
+    "edition": "janvier 2025",
+    "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/centre-de-rehabilitation-psycho-sociale-hopital-de-jour-crehaps",
+    "archive_pending": true,
+    "sha256": "943081ca6d0bd105c30255dc3c73e4f8e5892556344a3c365a56ed26fd042bf4",
+    "file": "ghu-hdj-crehaps-75g05-06-2025.html",
+    "first": true,
+    "drops": {
+      "75G05-06": [
+        "HJ CREHAPS (Centre de réhabilitation psycho-sociale)"
+      ]
+    }
+  },
+  "ghu-uh-henri-ey-75g05-06": {
+    "note": "The two wards of the sector at the Henri Ey site, Opéra and Concorde, with their own phones: they replace the 2021 Paris guide's single line (6e étage, 01 69 25 43 96). The page gives 01.69.25.44.52/51 for Concorde: only the first is transcribed.",
+    "name": "Page « Unités d'hospitalisations - Henri Ey - Secteur 75G05-06 » (Paris), annuaire du GHU Paris psychiatrie et neurosciences, août 2026",
+    "title": "GHU Paris, unités d'hospitalisation Henri Ey (75G05-06)",
+    "edition": "août 2026",
+    "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/unites-dhospitalisations-henri-ey-secteur-75g05-06",
+    "archive_pending": true,
+    "sha256": "652f9562d7c529feae752da7c37c1fb7494a210283ce16f10651bf38b5ea10ea",
+    "file": "ghu-uh-henri-ey-75g05-06-2026.html",
+    "first": true,
+    "drops": {
+      "75G05-06": [
+        "Unités d’hospitalisation"
+      ]
+    }
+  },
+  "hpevm-uh-louise-michel-75g10-11": {
+    "note": "Page of the Louise Michel ward of the Hôpitaux Paris Est Val-de-Marne (undated, consulted December 2026, same text as the July 2026 capture): Porte P28, 01 43 96 60 38 / 61 27, in place of the 2021 Paris guide's line (Porte P23, 01 43 96 62 08). Only the first phone is transcribed.",
+    "name": "Page « Unité Louise Michel » (75G10-11, Paris), Hôpitaux Paris Est Val-de-Marne, consultée en décembre 2026",
+    "title": "Hôpitaux Paris Est Val-de-Marne, unité Louise Michel (75G10-11)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://hpevm.fr/Louise-Michel/5/138/81",
+    "archive": "https://web.archive.org/web/20260713123203id_/https://hpevm.fr/Louise-Michel/5/138/81",
+    "pinned": "archive",
+    "sha256": "8cdcceafb159067883872b455ecf6d46cedd1ddc770d565e8d7b2c712c713d03",
+    "file": "hpevm-uh-louise-michel-75g10-11-2026.html",
+    "first": true,
+    "drops": {
+      "75G10-11": [
+        "Unités d’hospitalisation"
+      ]
+    }
+  },
+  "ghu-hdj-alesia-75g13": {
+    "note": "The day hospital moved on 23 August 2023 to 145 bis rue d’Alésia (the 2021 Paris guide gives 3-5 rue Ridder).",
+    "name": "Page « Hôpital De Jour Alésia » (75G13, Paris), annuaire du GHU Paris psychiatrie et neurosciences, septembre 2023",
+    "title": "GHU Paris, hôpital de jour Alésia (75G13)",
+    "edition": "septembre 2023",
+    "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/hopital-de-jour-alesia",
+    "archive_pending": true,
+    "sha256": "91c7500c82e7c6d2e06886f02763a8e6ea8fe35a258958336b33a376c237e280",
+    "file": "ghu-hdj-alesia-75g13-2023.html",
+    "first": true,
+    "drops": {
+      "75G13": [
+        "HJ"
+      ]
+    }
+  },
+  "ghu-cattg-lebouteux-75g20-21": {
+    "name": "Page « Centre d'Activités Thérapeutiques et de Temps de Groupe Lebouteux (CATTG) » (75G20-21, Paris), annuaire du GHU Paris psychiatrie et neurosciences, avril 2026",
+    "title": "GHU Paris, CATTG Lebouteux (75G20-21)",
+    "edition": "avril 2026",
+    "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/centre-dactivites-therapeutiques-et-de-temps-de-groupe-lebouteux",
+    "archive_pending": true,
+    "sha256": "b7856d6832083d03377ebf5390104ebd12e8bc235f888e802ed962df713cfe63",
+    "file": "ghu-cattg-lebouteux-75g20-21-2026.html",
+    "first": true,
+    "drops": {
+      "75G20-21": [
+        "CATTP"
+      ]
+    }
+  },
+  "ghu-cattg-la-comete-75g25": {
+    "name": "Page « Centre d'Activités Thérapeutiques et de Temps de Groupe La comète (CATTG) 75G25 » (Paris), annuaire du GHU Paris psychiatrie et neurosciences, avril 2026",
+    "title": "GHU Paris, CATTG La comète (75G25)",
+    "edition": "avril 2026",
+    "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/centre-dactivites-therapeutiques-et-de-temps-de-groupe-la-comete",
+    "archive_pending": true,
+    "sha256": "af5cb05fbe05efd99c69f7a2bd6439d093f38f258b4d191595fe4a09a496e982",
+    "file": "ghu-cattg-la-comete-75g25-2026.html",
+    "first": true,
+    "drops": {
+      "75G25": [
+        "CATTP"
+      ]
+    }
+  },
+  "ghu-aft-pole-20-75g27": {
+    "note": "The intersector AFT of 75G27 and 75G28 at 13 square des Cardeurs (the 2021 Paris guide gives 9-11 rue du Télégraphe, same phone).",
+    "name": "Page « Accueil Familial Thérapeutique intersectoriel (AFT) et appartement associatifs - Pôles 20 - G27, G28 » (Paris), annuaire du GHU Paris psychiatrie et neurosciences, juin 2026",
+    "title": "GHU Paris, AFT intersectoriel du 20e (75G27, 75G28)",
+    "edition": "juin 2026",
+    "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/accueil-familial-therapeutique-intersectoriel-aft-et-appartement",
+    "archive_pending": true,
+    "sha256": "bfb121e98dfaa20b566f323d79c11f3d6d2e269f33481f7bcda29eed91d80797",
+    "file": "ghu-aft-pole-20-75g27-2026.html",
+    "first": true,
+    "drops": {
+      "75G27": [
+        "AFT"
+      ],
+      "75G28": [
+        "AFT"
+      ]
+    }
+  },
+  "ghu-hdj-compoint-75i09": {
+    "name": "Page « Hôpital de Jour Compoint (HDJ) » (75I09, Paris), annuaire du GHU Paris psychiatrie et neurosciences, avril 2026",
+    "title": "GHU Paris, hôpital de jour Compoint (75I09)",
+    "edition": "avril 2026",
+    "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/hopital-de-jour-compoint-hdj-secteur-psychiatrie-de-lenfant-et-de",
+    "archive_pending": true,
+    "sha256": "b779cc8bec46ae0135b57f2c9767b2c10b109f89b82e034f046951be1f44ea37",
+    "file": "ghu-hdj-compoint-75i09-2026.html",
+    "first": true,
+    "drops": {
+      "75I09": [
+        "HJ"
+      ]
+    }
+  },
+  "ghu-upb-henri-michaux-75i11": {
+    "note": "Replaces the 2021 Paris guide's phone of the parents-baby unit (01 40 05 62 86).",
+    "name": "Page « Centre Henri Michaux - Unité Parents-Bébé » (75I11, Paris), annuaire du GHU Paris psychiatrie et neurosciences, août 2025",
+    "title": "GHU Paris, unité parents-bébé Henri Michaux (75I11)",
+    "edition": "août 2025",
+    "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/centre-henri-michaux-unite-parents-bebe-secteur-psychiatrie-de",
+    "archive_pending": true,
+    "sha256": "b662fab6a0ac010f96a1876ba6fac80563abce0e8c1ae5a815d011e1a43511e7",
+    "file": "ghu-upb-henri-michaux-75i11-2025.html",
+    "first": true,
+    "drops": {
+      "75I11": [
+        "Unité parents-bébés"
+      ]
+    }
   }
 }
