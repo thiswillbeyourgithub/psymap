@@ -337,5 +337,18 @@
     "pinned": "archive",
     "sha256": "620b76fb99e732dba69c938e0c44afcb412115d2b24bc2e796c2a6c9a4c021c0",
     "file": "hem-decoupage-sectoriel-2018.pdf"
+  },
+  "lorquin-cmpe-morhange": {
+    "doc": "lorquin-cmpe-morhange: transcribed_cmps.py (Moselle, web page, keep_finess).",
+    "note": "The Morhange antenna of the child CMP of Dieuze (57I03), whose FINESS copy (570014464, finess_parser.SECTORS) gives the phone of the adult CMP.",
+    "name": "Page « CMPE – Morhange », CH de Lorquin, juillet 2026",
+    "title": "CH de Lorquin, CMP enfants, antenne de Morhange",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-lorquin.fr/cmp-morhange/",
+    "archive": "https://web.archive.org/web/20260715111807id_/https://www.ch-lorquin.fr/cmp-morhange/",
+    "pinned": "archive",
+    "sha256": "5187d2b94817a2e1833121c496b2eb8169e21555e93d569708c33b2a36739f86",
+    "file": "lorquin-cmpe-morhange-2026.html",
+    "keep_finess": true
   }
 }

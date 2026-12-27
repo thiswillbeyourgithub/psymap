@@ -92,6 +92,14 @@ def test_sector_given_by_a_document() -> None:
     vizille = [{"insee": "38562", "name": "Vizille", "parts": [{"a": "38G05", "c": "38I03"}]}]
     moved = {**row("CMP ENFANTS VIZILLE", dept="38", commune="562", cp="38220 VIZILLE"), "nofinesset": "380016469"}
     assert attach([moved], vizille, {"38G05", "38I03"}) == []
+    # The CMP of Faulquemont moved to 36 rue de la Gare; the Morhange child
+    # antenna has its own phones (CH de Lorquin pages, 2026).
+    faulquemont = [{"insee": "57209", "name": "Faulquemont", "parts": [{"a": "57G08", "c": "57I03"}]}]
+    old_place = {**row("CMP ADULTES FAULQUEMONT", dept="57", commune="209", cp="57380 FAULQUEMONT"), "nofinesset": "570014456"}
+    assert attach([old_place], faulquemont, {"57G08", "57I03"}) == []
+    morhange = [{"insee": "57483", "name": "Morhange", "parts": [{"a": "57G08", "c": "57I03"}]}]
+    both = {**row("CMP ENFANTS/CMP-CATTP ADULTES MORHANGE", dept="57", commune="483", cp="57340 MORHANGE"), "nofinesset": "570014464"}
+    assert attach([both], morhange, {"57G08", "57I03"}) == []
 
 
 def test_split_city() -> None:

@@ -83,6 +83,10 @@ FINESS_SOURCE: dict[str, str] = {
 # so "" drops it. The CH Alpes-Isère page of the CMPEA Vizille (December
 # 2026) moved it to 217 rue Elsa Triolet with a new phone: "" drops the
 # "CMP ENFANTS VIZILLE" (38I03), its former place Henri Barbusse and phone.
+# The CH de Lorquin pages (2026) put the Faulquemont adult CMP at 36 rue de
+# la Gare, where FINESS keeps 1 rue de l'Hôtel de Ville, and give the
+# Morhange child antenna its own phones, where FINESS gives the adult CMP's:
+# "" drops both FINESS copies (57G08, 57I03).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -93,6 +97,8 @@ SECTORS: dict[str, str] = {
     "130010358": "13G13",
     "890007800": "",
     "380016469": "",
+    "570014456": "",
+    "570014464": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

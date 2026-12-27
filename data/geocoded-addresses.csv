@@ -1522,7 +1522,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 56,"Vannes (56000), Beaupré-Lalande, 3 rue Blaise Pascal",47.65642,-2.73724,0.97,housenumber,Rue Blaise Pascal,56000,Vannes,,56260
 56,"Vannes (56000), Laroiseau, 11 rue Anita Conti",47.67155,-2.78577,0.97,housenumber,Rue Anita Conti,56000,Vannes,,56260
 57,"1 rue Nicolas Jung, 57050 Metz",49.13318,6.15451,0.97,housenumber,Rue Nicolas Jung,57050,Metz,,57463
-57,"1, rue de l'Hotel de Ville, 57380 Faulquemont",49.04855,6.59470,0.95,housenumber,Rue de l'Hôtel de Ville,57380,Faulquemont,,57209
 57,"1, rue de la Poterne, 57100 THIONVILLE",49.35665,6.16581,0.96,housenumber,Rue de la Poterne,57100,Thionville,,57672
 57,"100 route de Thionville, 57050 Metz",49.13849,6.16719,0.72,housenumber,Avenue de Thionville,57050,Metz,,57463
 57,"16 rue Houillère, 57800 Freyming-Merlebach",49.14869,6.80850,0.96,housenumber,Rue Houillère,57800,Freyming-Merlebach,,57240
@@ -1533,7 +1532,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 57,"20 rue Gambetta, 57000 Metz",49.11023,6.17590,0.97,housenumber,Rue Gambetta,57000,Metz,,57463
 57,"21, rue des Américains, 57500 SAINT-AVOLD",49.10450,6.70742,0.97,housenumber,Rue des Americains,57500,Saint-Avold,,57606
 57,"24 Rue de la Prte de France, 57340 MOHRANGE",48.92399,6.63270,0.78,housenumber,Rue de la Porte de France,57340,Morhange,,57483
-57,"24, rue de la Porte de France, 57340 Morhange",48.92399,6.63270,0.96,housenumber,Rue de la Porte de France,57340,Morhange,,57483
+57,"24 Rue de la Prte de France, Morhange",48.92399,6.63270,0.89,housenumber,Rue de la Porte de France,57340,Morhange,,57483
 57,"26 rue Guynemer, 57950 Montigny-lès-Metz",49.10185,6.15262,0.79,housenumber,Rue Aviateur Guynemer,57950,Montigny-lès-Metz,,57480
 57,"28 avenue de Spicheren, 57600 Forbach",49.18670,6.90568,0.96,housenumber,Avenue de Spicheren,57600,Forbach,,57227
 57,"2A rue René François Jolly, 57200 Sarreguemines",49.10258,7.09907,0.90,street,Rue Rene Francois Jolly,57200,Sarreguemines,,57631
