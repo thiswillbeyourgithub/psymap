@@ -4,6 +4,7 @@ geocode.py): the acceptance rules on real geocoder mistakes, the round trip
 of the extract, and the "ll" keys of the built data.
 """
 
+import doctest
 import sys
 from dataclasses import replace
 from pathlib import Path
@@ -13,7 +14,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
 import geocode  # noqa: E402
-from geocode import Position, accept, add_positions, read_positions, read_towns, write_positions  # noqa: E402
+from geocode import Position, accept, add_positions, query_text, read_positions, read_towns, write_positions  # noqa: E402
 
 MOZART = Position(
     d="94", a="1, allée Mozart, 94470 Boissy Saint Léger", lat=48.75435, lon=2.50444, score=0.96,
@@ -43,6 +44,13 @@ MOZART = Position(
           "street": "Rue de l'ancienne école", "score": 0.5, "type": "street"}, "other street, same 'ancienne'"),
         ({"a": "1, rue Sainte-Anne, 30000 Nîmes", "d": "30", "postcode": "30000", "city": "Nîmes",
           "citycode": "30189", "street": "Rue Jeanne d'Arc", "score": 0.59}, "other street, 'Anne' in 'Jeanne'"),
+        # The street of a bracket naming an entrance, printed word for word.
+        ({"a": "Service Lebovici - CH Lens - 99, route de la Bassée (Entrée rue Auguste Lefebvre), 62307 Lens cedex",
+          "d": "62", "postcode": "62300", "city": "Lens", "citycode": "62498", "street": "Rue Auguste Lefebvre",
+          "score": 0.48, "type": "street"}, "street of the entrance"),
+        ({"a": "4 impasse du chemin de Fer, (par la rue Maurice Thorez), 92000 NANTERRE", "d": "92",
+          "postcode": "92000", "city": "Nanterre", "citycode": "92050", "street": "Rue Maurice Thorez",
+          "score": 0.53, "type": "street"}, "street of the access"),
     ],
 )
 def test_accept_refuses(change: dict, why: str) -> None:
@@ -75,6 +83,23 @@ def test_accept_refuses(change: dict, why: str) -> None:
 )
 def test_accept_keeps(change: dict) -> None:
     assert accept(replace(MOZART, **change))
+
+
+@pytest.mark.parametrize(
+    ("address", "query"),
+    [
+        # A bracket naming the entrance: the geocoder answered its street.
+        ("Service Lebovici - CH Lens - 99, route de la Bassée (Entrée rue Auguste Lefebvre), 62307 Lens cedex",
+         "99, route de la Bassée, 62307 Lens"),
+    ],
+)
+def test_query_text(address: str, query: str) -> None:
+    """Addresses of the data file whose query lost or blurred the street."""
+    assert query_text(address) == query
+
+
+def test_doctests() -> None:
+    assert doctest.testmod(geocode).failed == 0
 
 
 def test_extract_round_trip(tmp_path: Path) -> None:

@@ -51,8 +51,10 @@ Before sending, `query_text` drops what the geocoder cannot read: postal
 boxes ("BP 65714", "Cedex 1") and the names of buildings or hospitals
 printed before the street ("Hôpital Albert Chenevier, Pavillon Rist, 40, rue
 de Mesly, 94010 Créteil Cedex" is sent as "40, rue de Mesly, 94010 Créteil"),
-buildings, floors and doors ("Bâtiment P", "2e étage", "Porte P23") and what
-follows the town.
+buildings, floors and doors ("Bâtiment P", "2e étage", "Porte P23"), the
+brackets naming an entrance or another street ("(Entrée rue Auguste
+Lefebvre)", `without_asides`, also ignored by `accept`) and what follows
+the town.
 
 Written with Claude Code.
 """
@@ -95,10 +97,13 @@ NOISE_RE = re.compile(
 )
 # Words of a street name that do not tell streets apart ("Place de
 # l'Ancienne Gare Routière" is not the "Rue de l'ancienne école").
-GENERIC = set(
+# Words naming a kind of street.
+STREET_TYPES = set(
     "rue avenue boulevard place chemin route impasse allee quai cours square residence cite lotissement "
-    "quartier zone zac za lieu dit hameau voie passage faubourg sentier parvis rond point esplanade "
-    "promenade traverse montee le la les de du des d l et a au aux en sur sous ancien ancienne "
+    "voie passage faubourg sentier parvis esplanade promenade traverse montee".split()
+)
+GENERIC = STREET_TYPES | set(
+    "quartier zone zac za lieu dit hameau rond point le la les de du des d l et a au aux en sur sous ancien ancienne "
     "saint sainte docteur general marechal president professeur".split()
 )
 ABBREVIATIONS = {
@@ -208,8 +213,10 @@ def query_text(address: str) -> str:
     '21, rue Thiers, 88000, Epinal'
     >>> query_text("Muzillac (56190), 3 rue du Stade")
     'Muzillac (56190), 3 rue du Stade'
+    >>> query_text("Service Lebovici - CH Lens - 99, route de la Bassée (Entrée rue Auguste Lefebvre), 62307 Lens")
+    '99, route de la Bassée, 62307 Lens'
     """
-    text = BOX_RE.sub("", address)
+    text = without_asides(BOX_RE.sub("", address))
     parts = [p.strip() for p in re.split(r",|\s[-–]\s", text)]
     parts = [p for p in parts if p]
     # A postcode printed after its town: put it back in front.
@@ -229,6 +236,31 @@ def query_text(address: str) -> str:
     if town:
         parts = parts[: town + 1 + bool(POSTCODE_RE.fullmatch(parts[town]))]
     return ", ".join(parts)[:MAX_QUERY]
+
+
+def without_asides(address: str) -> str:
+    """
+    Address without the brackets that name another street, an entrance,
+    a building or a floor: the geocoder answers the street of "(Entrée rue
+    Auguste Lefebvre)" instead of the route de la Bassée, and that street,
+    printed word for word, would pass `named_street`. Other brackets (a
+    postcode, a town) stay.
+
+    Examples
+    --------
+    >>> without_asides("20 rue des Bordes (Entrée Place de la Charité) 71500 LOUHANS")
+    '20 rue des Bordes 71500 LOUHANS'
+    >>> without_asides("7, rue des Chanoines (2e étage), 80200 Péronne")
+    '7, rue des Chanoines, 80200 Péronne'
+    >>> without_asides("87 avenue d’Altkirch Hôpital du Hasenrain (Mulhouse)")
+    '87 avenue d’Altkirch Hôpital du Hasenrain (Mulhouse)'
+    """
+
+    def aside(m: re.Match) -> str:
+        inner = m.group(1)
+        return "" if set(words(inner)) & STREET_TYPES or NOISE_RE.search(inner) else m.group(0)
+
+    return re.sub(r"\s*\(([^()]*)\)", aside, address)
 
 
 def printed_town(address: str) -> tuple[str, str]:
@@ -332,7 +364,7 @@ def named_street(p: Position) -> bool:
     False
     """
     distinctive = distinctive_words(p.street)
-    printed = tuple(words(p.a))
+    printed = tuple(words(without_asides(p.a)))
     return (
         bool(distinctive)
         and _contains(printed, tuple(words(p.street)))
@@ -425,7 +457,7 @@ def accept(p: Position) -> bool:
             return False
     elif not p.citycode.startswith(p.d):
         return False
-    return same_town(p.a, p) and same_street(p.a, p.street)
+    return same_town(p.a, p) and same_street(without_asides(p.a), p.street)
 
 
 def read_towns(path: Path = COMMUNES_FILE) -> dict[str, list[str]]:

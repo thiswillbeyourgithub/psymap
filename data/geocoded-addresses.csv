@@ -216,7 +216,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 10,"34 rue de la paix, 10000 Troyes",48.30177,4.06942,0.98,housenumber,Rue de la Paix,10000,Troyes,,10387
 10,"36 avenue Pasteur, 10000 Troyes",48.29965,4.06564,0.98,housenumber,Avenue Pasteur,10000,Troyes,,10387
 10,"4 rue du Stade, 10110 Bar-sur-Seine",48.11972,4.37461,0.96,housenumber,Rue Du Stade,10110,Bar-sur-Seine,,10034
-10,"5 rue Fort Chevreuse (Entrée par le 19/21 avenue Pasteur), 10000 Troyes",,,0.00,,,,,,
+10,"5 rue Fort Chevreuse (Entrée par le 19/21 avenue Pasteur), 10000 Troyes",48.29968,4.06524,0.89,housenumber,Rue du Fort Chevreuse,10000,Troyes,,10387
 10,"77 rue de Preize, 10000 Troyes",48.30482,4.07079,0.98,housenumber,Rue de Preize,10000,Troyes,,10387
 10,"9 bis Place de l’Eglise, 10110 Bar-sur-Seine",48.11520,4.37478,0.82,street,Place De L Eglise,10110,Bar-sur-Seine,,10034
 10,"90 Avenue Pasteur, 10000 Troyes",48.30227,4.06347,0.98,housenumber,Avenue Pasteur,10000,Troyes,,10387
@@ -810,7 +810,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 31,44 Rue Antoine Ricord 31100 Toulouse,43.57304,1.41990,0.98,housenumber,Rue Antoine Ricord,31100,Toulouse,,31555
 31,"45 Rue du Prat, 31770 Colomiers",43.61396,1.33421,0.97,housenumber,Rue du Prat,31770,Colomiers,,31149
 31,"52, rue Jacques Babinet 31100 Toulouse",43.57523,1.40825,0.98,housenumber,Rue Jacques Babinet,31100,Toulouse,,31555
-31,"57 bd de l’Embouchure (bat. A), 31200 Toulouse",43.61349,1.43012,0.70,housenumber,Boulevard de l'Embouchure,31200,Toulouse,,31555
+31,"57 bd de l’Embouchure (bat. A), 31200 Toulouse",43.61349,1.43012,0.79,housenumber,Boulevard de l'Embouchure,31200,Toulouse,,31555
 31,60 avenue Gaston Doumergue 31130 Balma,43.62454,1.49739,0.97,housenumber,Avenue Gaston Doumergue,31130,Balma,,31044
 31,"68 Chemin Lassalle, 31660 Bessières",43.80183,1.60498,0.96,housenumber,Chemin Lassalle,31660,Bessières,,31066
 31,"7 r des tuileries, 31560 Nailloux",43.36011,1.62476,0.65,housenumber,Rue de la Tuilerie,31560,Nailloux,,31396
@@ -1752,7 +1752,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 62,"Rue Claude, 62240 Desvres",50.66760,1.84022,0.95,street,Rue Claude,62240,Desvres,,62268
 62,"Rue Florent Évrard, 62220 Carvin",50.48555,2.94704,0.97,street,Rue Florent Evrard,62220,Carvin,,62215
 62,"Rue Émile Zola, 62440 Harnes",50.44196,2.89906,0.97,street,Rue Emile Zola,62440,Harnes,,62413
-62,"Service Lebovici - CH Lens - 99, route de la Bassée (Entrée rue Auguste Lefebvre), 62307 Lens cedex",,,0.00,,,,,,
+62,"Service Lebovici - CH Lens - 99, route de la Bassée (Entrée rue Auguste Lefebvre), 62307 Lens cedex",50.43948,2.82077,0.87,housenumber,Route de la Bassée,62300,Lens,,62498
 62,"rue d'Hesdin, 62130 Gauchin-Verloingt",50.37825,2.32306,0.94,street,Rue d'Hesdin,62130,Gauchin-Verloingt,,62367
 63,"14 Avenue Georges Clémenceau, 63600 Ambert",45.55271,3.74093,0.96,housenumber,Avenue Georges Clémenceau,63600,Ambert,,63003
 63,2 bis rue Eugène Gilbert 63200 RIOM,45.88920,3.11000,0.88,housenumber,Rue Eugène Gilbert,63200,Riom,,63300
@@ -1993,7 +1993,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 71,"16 Rue Bernard Renault, 71400 Autun",46.95424,4.29783,0.96,housenumber,Rue Bernard Renault,71400,Autun,,71014
 71,"16 rue du Pré des Angles, 71600 Paray-le-Monial",46.45618,4.10997,0.96,housenumber,Rue du Pre des Angles,71600,Paray-le-Monial,,71342
 71,2 Bis av Saint Exupéry 71300 MONTCEAU,46.67884,4.36878,0.63,housenumber,Avenue Saint-Exupéry,71300,Montceau-les-Mines,,71306
-71,20 rue des Bordes (Entrée Place de la Charité) 71500 LOUHANS,46.62696,5.22359,0.56,housenumber,Rue des Bordes,71500,Louhans-Châteaurenaud,,71263
+71,20 rue des Bordes (Entrée Place de la Charité) 71500 LOUHANS,46.62696,5.22359,0.72,housenumber,Rue des Bordes,71500,Louhans-Châteaurenaud,,71263
 71,"20 rue des bordes, 71500 Louhans",46.62696,5.22359,0.72,housenumber,Rue des Bordes,71500,Louhans-Châteaurenaud,,71263
 71,"23 rue Chaise, 71200 LE CREUSOT",46.80493,4.42708,0.81,housenumber,Rue de la Chaise,71200,Le Creusot,,71153
 71,"37 bis, rempart Saint-Vincent, 71100 Chalon-sur-Saône",46.78728,4.85194,0.89,housenumber,Rempart Saint-vincent,71100,Chalon-sur-Saône,,71076
@@ -2941,7 +2941,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 80,"6, rue du Quai, 80800 Corbie",49.90762,2.50863,0.96,housenumber,Rue du Quai,80800,Corbie,,80212
 80,"64 Bis rue du Vivier, 80000 Amiens",49.89310,2.30909,0.89,housenumber,Rue du Vivier,80000,Amiens,,80021
 80,"64, bis rue du Vivier, 80000 Amiens",49.89310,2.30909,0.89,housenumber,Rue du Vivier,80000,Amiens,,80021
-80,"7, rue des Chanoines (2e étage), 80200 Péronne",49.92711,2.93305,0.76,housenumber,Rue des Chanoines,80200,Péronne,,80620
+80,"7, rue des Chanoines (2e étage), 80200 Péronne",49.92711,2.93305,0.96,housenumber,Rue des Chanoines,80200,Péronne,,80620
 80,"7, rue du chemin vert, 80500 Montdidier",49.65019,2.57186,0.96,housenumber,Rue du Chemin Vert,80500,Montdidier,,80561
 80,"CCAS. Rue Ambroise Croizat, 80420 Flixecourt",50.01027,2.08086,0.51,street,Rue Croquoison,80420,Flixecourt,,80318
 80,"CH, route de Routequeue, 80600 Doullens",50.15146,2.35229,0.75,street,Rue de Routequeue,80600,Doullens,,80253
@@ -3505,7 +3505,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"2 rue du Lac, 92150 RUEIL-MALMAISON",48.86988,2.18323,0.86,housenumber,Rue du Lac,92500,Rueil-Malmaison,,92063
 92,"2 rue du Passage J. Prévert, 92700 Colombes",48.92216,2.25235,0.71,housenumber,Passage Jacques Prévert,92700,Colombes,,92025
 92,"2, Rue du Lac 92500 Rueil-Malmaison",48.86988,2.18323,0.97,housenumber,Rue du Lac,92500,Rueil-Malmaison,,92063
-92,"20 rue Marceau (3e étage), 92170 VANVES",48.82350,2.29546,0.73,housenumber,Rue Marceau,92170,Vanves,,92075
+92,"20 rue Marceau (3e étage), 92170 VANVES",48.82350,2.29546,0.97,housenumber,Rue Marceau,92170,Vanves,,92075
 92,"20 rue de Chateaubriand, 92290 CHÂTENAY-MALABRY",48.76876,2.27090,0.97,housenumber,Rue de Châteaubriand,92290,Châtenay-Malabry,,92019
 92,"21 Rue des Croissants, 92380 Garches",48.84519,2.19680,0.97,housenumber,Rue des Croissants,92380,Garches,,92033
 92,21 place des Muguets 92000 NANTERRE,48.91036,2.22144,0.97,housenumber,Place des Muguets,92000,Nanterre,,92050
@@ -3596,7 +3596,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 92,"39 rue Volant, 92000 Nanterre",48.89243,2.19736,0.98,housenumber,Rue Volant,92000,Nanterre,,92050
 92,"4 Parvis Corentin Celton, 92130 Issy-les-Moulineaux",48.82820,2.27942,0.96,housenumber,Parvis Corentin Celton,92130,Issy-les-Moulineaux,,92040
 92,"4 allée Mozart, 92400 COURBEVOIE",48.89115,2.25373,0.96,housenumber,Allée Mozart,92400,Courbevoie,,92026
-92,"4 impasse du chemin de Fer, (par la rue Maurice Thorez), 92000 NANTERRE",48.89075,2.19512,0.53,housenumber,Rue Maurice Thorez,92000,Nanterre,,92050
+92,"4 impasse du chemin de Fer, (par la rue Maurice Thorez), 92000 NANTERRE",48.89233,2.19652,0.97,housenumber,Impasse du Chemin de Fer,92000,Nanterre,,92050
 92,"4 parvis Corentin Celton, 92130 ISSY-LES-MOULINEAUX",48.82820,2.27942,0.96,housenumber,Parvis Corentin Celton,92130,Issy-les-Moulineaux,,92040
 92,"4 passage Georges Hany, 92000 NANTERRE",48.89085,2.19325,0.97,housenumber,Passage Georges Hany,92000,Nanterre,,92050
 92,"4 place du Village,, Parc des Barbanniers, 92230 GENNEVILLIERS",48.93570,2.30415,0.88,housenumber,Place du Village des Barbanniers,92230,Gennevilliers,,92036
