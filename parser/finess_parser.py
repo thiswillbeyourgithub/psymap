@@ -228,6 +228,11 @@ def kinds(name: str) -> set[str]:
     return found or {"cmp"}
 
 
+# The house numbers opening a normalized address: norm() turns "75-81",
+# "2, 4" and "2 & 4" into numbers separated by a space, and keeps "2 ET 4".
+NUMBERS = r"\b\d+(?:\s+(?:ET\s+)?\d+)*\b"
+
+
 def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     """
     Whether two structures of a sector are the same one: a kind in common (`kinds`),
@@ -301,6 +306,9 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     >>> a = c("CMP des Arènes", "2 et 4, rue de Négogousses, 31000 Toulouse")
     >>> same_structure(a, c("CMP adulte", "4 Rue de Negogousses, 31100 Toulouse")), same_structure(a, c("CMP adulte", "6 Rue de Negogousses, 31100 Toulouse"))
     (True, False)
+    >>> r = c("CATTP Le Patio", "75-81 boulevard Jean-Baptiste Clément, 42300 Roanne")
+    >>> same_structure(r, c("CATTP Enfant", "81, boulevard Jean-Baptiste Clement, 42300 Roanne")), same_structure(r, c("CATTP", "79 bd Jean-Baptiste Clément, 42300 Roanne"))
+    (True, False)
     """
     if not kinds(a.name) & kinds(b.name):
         return False
@@ -313,11 +321,11 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     words = [set(re.findall(r"[A-Z]{4,}", x)) for x in street]
     named = (words[0] & words[1]) - {w for v in STREET_TYPES.values() for w in norm(v).split()}
     if not all(place):
-        num = [set(re.findall(r"\d+", m.group())) if (m := re.search(r"\b\d+(?:\s*(?:,|ET|-|&)\s*\d+)*\b", x)) else set() for x in street]
+        num = [set(re.findall(r"\d+", m.group())) if (m := re.search(NUMBERS, x)) else set() for x in street]
         if num[0] and num[1] and not num[0] & num[1]:
             return False
         return bool(named - {"SAINT", "SAINTE", "HOPITAL", "CENTRE", "MAISON", "ESPACE"}) or bool(set(a.phones) & set(b.phones))
-    num = [set(re.findall(r"\d+", m.group())) if (m := re.match(r"\d+(?:\s*(?:,|ET|-|&)\s*\d+)*\b", x)) else set() for x in street]
+    num = [set(re.findall(r"\d+", m.group())) if (m := re.match(NUMBERS, x)) else set() for x in street]
     towns = sorted(re.sub(r" ?CEDEX.*", "", t).strip() for t in town)
     if cp[0] != cp[1] and (not (towns[1] + " ").startswith(towns[0] + " ") or not named):
         return False
