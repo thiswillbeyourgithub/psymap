@@ -1523,9 +1523,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 57,"26 rue Guynemer, 57950 Montigny-lès-Metz",49.10185,6.15262,0.79,housenumber,Rue Aviateur Guynemer,57950,Montigny-lès-Metz,,57480
 57,"28 avenue de Spicheren, 57600 Forbach",49.18670,6.90568,0.96,housenumber,Avenue de Spicheren,57600,Forbach,,57227
 57,"2A rue René François Jolly, 57200 Sarreguemines",49.10258,7.09907,0.90,street,Rue Rene Francois Jolly,57200,Sarreguemines,,57631
+57,"31, rue Mangin, 57500 SAINT-AVOLD",49.10687,6.71563,0.73,housenumber,Rue du General Mangin,57500,Saint-Avold,,57606
 57,"36 rue de la Gare, 57380 FAULQUEMONT",49.04542,6.60559,0.96,housenumber,Rue de la Gare,57380,Faulquemont,,57209
 57,"39, boulevard Jeanne d'Arc, 57100 Thionville",49.35562,6.15950,0.97,housenumber,Boulevard Jeanne d’Arc,57100,Thionville,,57672
 57,"4 Rue des Roses, 57185 Clouange",49.26122,6.09297,0.70,housenumber,Impasse des Roses,57185,Clouange,,57143
+57,"4, rue de l’Auvergne, 57400 SARREBOURG",48.73456,7.05236,0.65,housenumber,Rue de la Marne,57400,Sarrebourg,,57630
 57,"49 rue de la Gare, 57300 Hagondange",49.25233,6.16584,0.97,housenumber,Rue de la Gare,57300,Hagondange,,57283
 57,"490, Chemin Royal, 57260 DIEUZE",48.80612,6.72565,0.96,housenumber,Chemin Royal,57260,Dieuze,,57177
 57,"5 Esplanade de la liberté, 57700 HAYANGE",49.32875,6.06604,0.96,housenumber,Esplanade de la Liberte,57700,Hayange,,57306
