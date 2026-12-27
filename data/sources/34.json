@@ -108,6 +108,18 @@
     "file": "sante-fr-lodeve-cmp-adulte-34g04-2026.html",
     "keep_finess": true
   },
+  "sante-fr-gignac-cmp-adulte-34g04": {
+    "note": "Santé.fr (ROR) page of the adult CMP of Gignac, sector code 34G04 in its title. Gives the phone the FINESS unit lacks; the second phone of the page (the CHU switchboard) is left out.",
+    "name": "Fiche « CMP adulte de Gignac (CHU Montpellier) » (34G04), Santé.fr, juillet 2026",
+    "title": "Santé.fr, CMP adulte de Gignac (CHU Montpellier) (34G04)",
+    "edition": "juillet 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/gignac/chu-montpellier-psychiatrie-adulte-cmp-gignac/cmp-adulte-gignac-34g04",
+    "archive": "https://web.archive.org/web/20260717212710id_/https://www.sante.fr/centre-medico-psychologique-cmp/gignac/chu-montpellier-psychiatrie-adulte-cmp-gignac/cmp-adulte-gignac-34g04",
+    "pinned": "archive",
+    "sha256": "bc0ac3ff27c5c8d9d7b70314860040a51e028dbca0281a85eb03998de459006b",
+    "file": "sante-fr-gignac-cmp-adulte-34g04-2026.html",
+    "keep_finess": true
+  },
   "sante-fr-consultation-psychiatrie-adulte-la-traversiere-montpellier-nord-est-34g07": {
     "note": "Santé.fr (ROR) page of the CHU Montpellier adult consultation of sector 34G07 (Nord-Est), listed after the UNAFAM Hérault structure of the sector.",
     "name": "Fiche « Consultation adultes La Traversière (CHU Montpellier) » (34G07), Santé.fr, décembre 2026",

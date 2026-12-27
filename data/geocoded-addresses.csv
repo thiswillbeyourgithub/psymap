@@ -894,6 +894,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 34,"11 Rue des Peupliers, 34200 Sète",43.41055,3.66870,0.96,housenumber,Rue des Peupliers,34200,Sète,,34301
 34,"11, rue des Peupliers, 34200 Sète",43.41055,3.66870,0.96,housenumber,Rue des Peupliers,34200,Sète,,34301
 34,"12, rue d'Assas, 34300 Agde",43.31385,3.47600,0.97,housenumber,Rue d’Assas,34300,Agde,,34003
+34,"13 Route de Montpellier, 34150 Gignac",43.64939,3.55678,0.96,housenumber,Route de Montpellier,34150,Gignac,,34114
 34,"13, route de Montpellier, 34150 Gignac",43.64939,3.55678,0.96,housenumber,Route de Montpellier,34150,Gignac,,34114
 34,"17 Rue Condorcet, 34110 Frontignan",43.44760,3.74648,0.97,housenumber,Rue Condorcet,34110,Frontignan,,34108
 34,"17, rue Condorcet, 34110 Frontignan",43.44760,3.74648,0.97,housenumber,Rue Condorcet,34110,Frontignan,,34108
