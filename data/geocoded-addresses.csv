@@ -621,9 +621,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 25,"8 rue du collège, 25500 Morteau",47.05820,6.60619,0.96,housenumber,Rue du Collège,25500,Morteau,,25411
 25,"Avenue Léon Blum, 25200 Montbéliard",47.49782,6.80218,0.96,street,Avenue Léon Blum,25200,Montbéliard,,25388
 25,"Maison de santé - 5, rue des Boutons d'Or - 25120 MAICHE",47.25550,6.79739,0.95,housenumber,Rue des Boutons d’Or,25120,Maîche,,25356
-26,"1, allée des Rossignols, 26220 Dieulefit",44.52799,5.06448,0.96,housenumber,Allée des Rossignols,26220,Dieulefit,,26114
+26,"1 F, allée des Rossignols 26220 DIEULEFIT",44.52755,5.06387,0.89,housenumber,Allée des Rossignols,26220,Dieulefit,,26114
+26,"103 Chemin de Ravaly, 26200 Montélimar",44.53273,4.75963,0.97,housenumber,Chemin de Ravaly,26200,Montélimar,,26198
 26,103 bis chemin de Ravaly 26200 MONTELIMAR,44.53243,4.75969,0.91,housenumber,Chemin de Ravaly,26200,Montélimar,,26198
-26,"103 bis, chemin de Ravaly, 26200 Montélimar",44.53243,4.75969,0.91,housenumber,Chemin de Ravaly,26200,Montélimar,,26198
 26,"1049, route de Montélimar Quartier les Grands Moulins 26200 DIEULEFIT",44.52409,5.04132,0.57,street,Quartier les Grands Moulins,26220,Dieulefit,,26114
 26,126 avenue Victor Hugo 26000 VALENCE,44.92477,4.88796,0.98,housenumber,Avenue Victor Hugo,26000,Valence,,26362
 26,15 rue Diane de Poitiers 26240 SAINT VALLIER,45.18248,4.81585,0.96,housenumber,Rue Diane de Poitiers,26240,Saint-Vallier,,26333
@@ -632,7 +632,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 26,"23, rue du Docteur Roux, 26110 Nyons",44.35847,5.13503,0.88,housenumber,Rue Docteur Roux,26110,Nyons,,26220
 26,"4, place du Theatre, 26200 Montélimar",44.55706,4.74746,0.96,housenumber,Place du Theatre,26200,Montélimar,,26198
 26,"47 Avenue Emile Zola, 26100 Romans-sur-Isère",45.05154,5.05984,0.97,housenumber,Avenue Emile Zola,26100,Romans-sur-Isère,,26281
-26,"47, avenue Emile Zola, 26100 Romans-sur-Isère",45.05154,5.05984,0.97,housenumber,Avenue Emile Zola,26100,Romans-sur-Isère,,26281
+26,47 avenue Emile Zola 26100 ROMANS,45.05154,5.05984,0.77,housenumber,Avenue Emile Zola,26100,Romans-sur-Isère,,26281
 26,5 rue Musselon 26100 ROMANS,45.04287,5.05406,0.72,housenumber,Rue Musselon,26100,Romans-sur-Isère,,26281
 26,70 rue Renée Cassin 26170 BUIS-LES-BARONNIES,44.27386,5.27290,0.93,housenumber,Rue René Cassin,26170,Buis-les-Baronnies,,26063
 26,"82b, Boulevard Pierre Tézier 26000 VALENCE",44.90610,4.91001,0.96,housenumber,Boulevard Pierre Tézier,26000,Valence,,26362

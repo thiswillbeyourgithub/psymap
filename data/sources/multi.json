@@ -55,7 +55,7 @@
   },
   "ch-drome-vivarais-consultations": {
     "doc": "ch-drome-vivarais-consultations: transcribed_cmps.py (Drôme, web page).",
-    "note": "Drôme, CH Drôme Vivarais. La page « Venir en consultation » range ses structures par secteur Nord / Centre / Sud, sans code : le code vient de la commune de chaque CMP. Valence étant partagée entre 26G03 (avec le Diois) et 26G04, le CMP Hugo va en 26G04, qui n'avait rien. 26G02 (Santé.fr) et 26I03 (CMP de Montélimar d'un autre établissement, gardé par FINESS) ne sont pas repris. Ses CMP ardéchois de Tournon et Guilherand-Granges vont en 07G02 et 07I01, comme leurs unités FINESS. Web page.",
+    "note": "Drôme, CH Drôme Vivarais. La page « Venir en consultation » range ses structures par secteur Nord / Centre / Sud, sans code : le code vient de la commune de chaque CMP. Valence étant partagée entre 26G03 (avec le Diois) et 26G04, le CMP Hugo va en 26G04, qui n'avait rien. En 26G02 (Santé.fr) et 26I03 (CMP de Montélimar d'un autre établissement, gardé par FINESS), seuls le CMP-CATTP-HDJ Émile Zola de Romans et le CMP enfants de Dieulefit, unités FINESS sans téléphone, sont repris. Ses CMP ardéchois de Tournon et Guilherand-Granges vont en 07G02 et 07I01, comme leurs unités FINESS. Web page.",
     "name": "CH Drôme Vivarais",
     "title": "Venir en consultation",
     "edition": "décembre 2026",
