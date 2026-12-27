@@ -19,5 +19,82 @@
     "archive_pending": true,
     "sha256": "692386a223e1139bc178b81007c77aef2d0c6dd01ead7e44d21be862df0cb195",
     "file": "simone-veil-pedopsy-eml-95i04-2027.pdf"
+  },
+  "novo-psy-adulte-95": {
+    "note": "Adult psychiatry page of the Hôpital NOVO (undated, consulted December 2026, no Wayback capture), newer than the December 2025 Val-d'Oise guide: the 95G01 CMP is at the Centre Jean Delay in Pontoise (the guide's 10 rue de l'Éclipse is the CMP of Cergy-Saint-Christophe, 95G02), the 95G12 CMP at 31 rue Carnot in Magny-en-Vexin (01 34 30 52 24), and the 95G08 day hospital on the route de Noisy in Beaumont-sur-Oise answers on 01 30 28 36 07. The CMP of Beaumont confirms the guide and stays listed first in 95G08.",
+    "name": "Page « Psychiatrie adulte », Hôpital NOVO, consultée en décembre 2026",
+    "title": "Hôpital NOVO, psychiatrie adulte",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.hopital-novo.fr/services/psychiatrie-adulte",
+    "archive_pending": true,
+    "sha256": "d096caf9a5da3923579ce76c074c6acfeabdec4fb939018f55f54a70a8b945c3",
+    "file": "novo-psy-adulte-95-2026.html",
+    "first": true,
+    "drops": {
+      "95G01": [
+        "CMP - HÔPITAL NOVO SITE DE PONTOISE"
+      ]
+    }
+  },
+  "novo-pedopsychiatrie-95i02": {
+    "note": "Child psychiatry page of the Hôpital NOVO (undated, consulted December 2026, no Wayback capture): the CMP Grande Ourse, 18 boulevard de la Paix, answers on 01 30 75 83 43 and 01 30 75 83 52 (the December 2025 guide gives it the 01 30 75 83 40 of the CATTG Astréa at the same address); the CMP of Cergy-le-Haut confirms the guide.",
+    "name": "Page « Pédopsychiatrie », Hôpital NOVO, consultée en décembre 2026",
+    "title": "Hôpital NOVO, pédopsychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.hopital-novo.fr/services/pedopsychiatrie",
+    "archive_pending": true,
+    "sha256": "ed4aa1731f0b1fdc46e9dbfa099d4e3c88ca414cabb6f25bdce6fa5f21aa0081",
+    "file": "novo-pedopsychiatrie-95i02-2026.html",
+    "first": true
+  },
+  "novo-urgences-pediatriques-95i02": {
+    "note": "Pediatric emergencies page of the Hôpital NOVO (undated, consulted December 2026): the Pontoise emergencies answer on 01 30 75 43 78. Its November 2026 capture still gave the 01 30 75 40 03 of the December 2025 guide, so the live copy is kept until a newer capture.",
+    "name": "Page « Urgences pédiatriques », Hôpital NOVO, consultée en décembre 2026",
+    "title": "Hôpital NOVO, urgences pédiatriques",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.hopital-novo.fr/services/urgences-pediatriques",
+    "archive_pending": true,
+    "sha256": "f1e2e2e58405c9fb973e607e4c8f7e05670c581c329b58656b573e5006e70a15",
+    "file": "novo-urgences-pediatriques-95i02-2026.html",
+    "first": true,
+    "drops": {
+      "95I02": [
+        "URGENCES PÉDIATRIQUES - HÔPITAL NOVO SITE DE PONTOISE"
+      ]
+    }
+  },
+  "ch-gonesse-cmp-95i03": {
+    "note": "CMP page of the CH de Gonesse child psychiatry (undated, with 2024 figures, consulted December 2026, same file as the August 2026 capture), newer than the December 2025 guide: the CMP of Louvres is at 155 rue de Paris, 95380 Louvres, and the CMP of Sarcelles answers on 01 34 07 77 81. It lists the three CMPs of the guide, whose copies (all named « CMP - CENTRE HOSPITALIER DE GONESSE ») are dropped.",
+    "name": "Page « Psychiatrie infanto-juvénile : les centres médico-psychologiques », Centre hospitalier de Gonesse, consultée en décembre 2026",
+    "title": "CH de Gonesse, CMP de psychiatrie infanto-juvénile",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.hopital-de-gonesse.fr/service-de-soins/psychiatrie-infanto-juvenile/psychiatrie-infanto-juvenile-les-centres-medico",
+    "archive": "https://web.archive.org/web/20260818122333id_/https://www.hopital-de-gonesse.fr/service-de-soins/psychiatrie-infanto-juvenile/psychiatrie-infanto-juvenile-les-centres-medico",
+    "pinned": "archive",
+    "sha256": "c41d46c9aedb4473962c2286292f14453b6ac14f24ccf7ac22b11f5b9071911c",
+    "file": "ch-gonesse-cmp-95i03-2026.html",
+    "first": true,
+    "drops": {
+      "95I03": [
+        "CMP - CENTRE HOSPITALIER DE GONESSE"
+      ]
+    }
+  },
+  "ch-gonesse-bebes-95i03": {
+    "note": "Baby units page of the CH de Gonesse child psychiatry (undated, with 2024 figures, consulted December 2026, same file as the August 2026 capture): the maternity liaison answers on 01 34 53 27 28, where the December 2025 guide gives 01 34 53 27 33.",
+    "name": "Page « Les unités bébés », Centre hospitalier de Gonesse, consultée en décembre 2026",
+    "title": "CH de Gonesse, unités bébés",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.hopital-de-gonesse.fr/service-de-soins/psychiatrie-infanto-juvenile/les-unites-bebes",
+    "archive": "https://web.archive.org/web/20260818110406id_/https://www.hopital-de-gonesse.fr/service-de-soins/psychiatrie-infanto-juvenile/les-unites-bebes",
+    "pinned": "archive",
+    "sha256": "3999d7b4c27acaa156d62fde10fd6370d22fc8968486ab43c92a2d05a8710846",
+    "file": "ch-gonesse-bebes-95i03-2026.html",
+    "first": true,
+    "drops": {
+      "95I03": [
+        "LIAISON MATERNITÉ - CENTRE HOSPITALIER DE GONESSE"
+      ]
+    }
   }
 }

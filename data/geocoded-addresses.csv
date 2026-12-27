@@ -4192,7 +4192,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,"11, rue Racine, 95140 Garges-lès-Gonesse",48.97534,2.39137,0.85,housenumber,Rue Jean Racine,95140,Garges-lès-Gonesse,,95268
 95,"110, rue Rouget de l'Isle, 95870 Bezons",48.93482,2.21435,0.80,street,Rue Rouget de Lisle,95870,Bezons,,95063
 95,"114, quai de Bezons, 95100 Argenteuil",48.93275,2.23891,0.97,housenumber,Quai de Bezons,95100,Argenteuil,,95018
-95,"115, rue de Paris, 95380 Chennevières-lès-Louvres",49.03973,2.50773,0.68,street,Rue de Chennevieres,95380,Louvres,,95351
 95,"12, avenue du 8 mai 1945, 95200 Sarcelles",48.97757,2.37255,0.97,housenumber,Avenue du 8 Mai 1945,95200,Sarcelles,,95585
 95,"12, boulevard Maurice Berteaux, 95100 Argenteuil",48.94858,2.25425,0.97,housenumber,Boulevard Maurice Berteaux,95100,Argenteuil,,95018
 95,"12, rue Philibert Delorme, 95140 Garges-lès-Gonesse",48.96788,2.40275,0.97,housenumber,Rue Philibert Delorme,95140,Garges-lès-Gonesse,,95268
@@ -4206,15 +4205,18 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,"14-16, rue de Verdun, 95370 Montigny-lès-Cormeilles",48.98499,2.19206,0.91,housenumber,Rue de Verdun,95370,Montigny-lès-Cormeilles,,95424
 95,"14-16, rue des Bouquinvilles, 95600 Eaubonne",48.97765,2.27434,0.90,housenumber,Rue des Bouquinvilles,95600,Eaubonne,,95203
 95,"15, boulevard Bergson, 95200 Sarcelles",48.97458,2.37617,0.84,housenumber,Boulevard Henri Bergson,95200,Sarcelles,,95585
+95,"155 rue de Paris, 95380 Louvres",49.04836,2.51165,0.97,housenumber,Rue de Paris,95380,Louvres,,95351
 95,"16, boulevard du Petit Château, 95600 Eaubonne",48.99017,2.27362,0.97,housenumber,Boulevard du Petit Chateau,95600,Eaubonne,,95203
 95,"16, rue de l'Équerre, 95310 Saint-Ouen-l'Aumône",49.04377,2.13406,0.96,housenumber,Rue de l’Equerre,95310,Saint-Ouen-l'Aumône,,95572
 95,"16, rue Édouard Bourchy, 95260 Beaumont-sur-Oise",49.14212,2.28830,0.97,housenumber,Rue Edouard Bourchy,95260,Beaumont-sur-Oise,,95052
 95,"165, rue de Paris, 95680 Montlignon",49.02118,2.29254,0.96,housenumber,Rue de Paris,95680,Montlignon,,95426
 95,"17, place Marc Sangnier, 95500 Gonesse",49.00206,2.42284,0.96,housenumber,Place Marc Sangnier,95500,Gonesse,,95277
+95,"18 boulevard de la Paix, Bâtiment 11, 95800 Cergy-Saint-Christophe",49.05331,2.03147,0.66,housenumber,Boulevard de la Paix,95800,Cergy,,95127
 95,"18, boulevard de la Paix, 95000 Cergy",49.05331,2.03147,0.96,housenumber,Boulevard de la Paix,95800,Cergy,,95127
 95,"18, rue de la République, 95440 Écouen",49.02213,2.37764,0.96,housenumber,Rue de la République,95440,Écouen,,95205
 95,"19, rue de Vincourt, 95280 Jouy-le-Moutier",49.01033,2.05665,0.96,housenumber,Rue de Vincourt,95280,Jouy-le-Moutier,,95323
 95,"199, avenue de la Division Leclerc, 95200 Sarcelles",48.98994,2.37354,0.98,housenumber,Avenue de la Division Leclerc,95200,Sarcelles,,95585
+95,"2 rue du Lendemain, 95800 Cergy-le-Haut",49.04865,2.01257,0.77,housenumber,Rue du Lendemain,95800,Cergy,,95127
 95,"2, avenue du Parc, 95000 Cergy",49.03251,2.07331,0.97,housenumber,Avenue du Parc,95000,Cergy,,95127
 95,"2, boulevard du 19 mars 1962 - 95503 Gonesse Cedex",48.99471,2.44884,0.87,housenumber,Boulevard du 19 Mars 1962,95500,Gonesse,,95277
 95,"2, boulevard du 19 mars 1962, 95500 Gonesse",48.99471,2.44884,0.96,housenumber,Boulevard du 19 Mars 1962,95500,Gonesse,,95277
@@ -4223,13 +4225,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,"2, rue de l'Église, 95580 Andilly",49.00415,2.30225,0.95,housenumber,Rue de l’Église,95580,Andilly,,95014
 95,"2, rue de la Côte des Auges, 95180 Menucourt",49.02836,1.99244,0.96,housenumber,Rue de la Cote des Auges,95180,Menucourt,,95388
 95,"2, rue des Charpentiers, 95330 Domont",49.02781,2.34428,0.96,housenumber,Rue des Charpentiers,95330,Domont,,95199
-95,"2, rue du Lendemain, 95000 Cergy",49.04865,2.01257,0.85,housenumber,Rue du Lendemain,95800,Cergy,,95127
 95,"2-4, rue Jean de la Fontaine, 95400 Villiers-le-Bel",49.00347,2.41505,0.88,street,Rue Jean de la Fontaine,95400,Villiers-le-Bel,,95680
 95,"21, route de Moussy, 95750 Chars",49.15477,1.93270,0.77,housenumber,Rue de Moussy,95750,Chars,,95142
 95,"211, rue d'Herblay, 95150 Taverny",49.01337,2.20603,0.98,housenumber,Rue d'Herblay,95150,Taverny,,95607
 95,"218, chaussée Jules César, 95250 Beauchamp",49.01585,2.17796,0.97,housenumber,Chaussee Jules Cesar,95250,Beauchamp,,95051
 95,"23, rue des Frères Capucins, 95310 Saint-Ouen-l'Aumône",49.04158,2.11006,0.96,housenumber,Rue des Frères Capucins,95310,Saint-Ouen-l'Aumône,,95572
-95,"24, avenue du 8 mai 1945, 95200 Sarcelles",48.97712,2.37526,0.97,housenumber,Avenue du 8 Mai 1945,95200,Sarcelles,,95585
+95,24 av du 8 mai 1945 à Sarcelles,48.97712,2.37526,0.76,housenumber,Avenue du 8 Mai 1945,95200,Sarcelles,,95585
 95,"25, rue Edmond Turcq - 95260 Beaumont-sur-Oise",49.14457,2.29071,0.97,housenumber,Rue Edmond Turcq,95260,Beaumont-sur-Oise,,95052
 95,"25, rue Edmond Turcq, 95260 Beaumont-sur-Oise",49.14457,2.29071,0.97,housenumber,Rue Edmond Turcq,95260,Beaumont-sur-Oise,,95052
 95,"25, rue Edmont Turcq, 95260 Beaumont-sur-Oise",49.14457,2.29071,0.88,housenumber,Rue Edmond Turcq,95260,Beaumont-sur-Oise,,95052
@@ -4243,6 +4244,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,"3, rue Jules Vincent, 95410 Groslay",48.98427,2.34578,0.96,housenumber,Rue Jules Vincent,95410,Groslay,,95288
 95,"3, rue Molière, 95420 Magny-en-Vexin",49.15253,1.78160,0.95,housenumber,Rue Molière,95420,Magny-en-Vexin,,95355
 95,"3, rue Xavier Bichat, 95520 Osny",49.07491,2.07547,0.96,housenumber,Rue Xavier Bichat,95520,Osny,,95476
+95,"31 rue Carnot, 95420 Magny-en-Vexin",49.15491,1.78577,0.88,street,Rue Carnot,95420,Magny-en-Vexin,,95355
 95,"31, avenue des Châtaigniers, 95150 Taverny",49.02470,2.18834,0.97,housenumber,Avenue des Châtaigniers,95150,Taverny,,95607
 95,"31, avenue du Terroir, 95000 Cergy",49.04750,2.01657,0.86,housenumber,Avenue du Terroir,95800,Cergy,,95127
 95,"31, rue Cauchoix, 95170 Deuil-la-Barre",48.97523,2.32135,0.97,housenumber,Rue Cauchoix,95170,Deuil-la-Barre,,95197
@@ -4266,7 +4268,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,"42, rue André et Auguste Rouzée, 95330 Domont",49.03387,2.32556,0.97,housenumber,Rue Auguste et André Rouzée,95330,Domont,,95199
 95,"42, rue Auguste et Andrée Rouzée, 95330 Domont",49.03387,2.32556,0.95,housenumber,Rue Auguste et André Rouzée,95330,Domont,,95199
 95,"42, rue de Montmorency, 95230 Soisy-sous-Montmorency",48.98891,2.30513,0.97,housenumber,Rue de Montmorency,95230,Soisy-sous-Montmorency,,95598
-95,"43, rue Jean Camus, 95500 Gonesse",48.98425,2.45113,0.96,housenumber,Rue Jean Camus,95500,Gonesse,,95277
+95,"43 rue Jean Camus, 95500 Gonesse",48.98425,2.45113,0.96,housenumber,Rue Jean Camus,95500,Gonesse,,95277
 95,"43, rue de la Halte, 95120 Ermont",48.98965,2.26283,0.96,housenumber,Rue de la Halte,95120,Ermont,,95219
 95,"45, rue du Fief, 95100 Argenteuil",48.95052,2.23757,0.98,housenumber,Rue du Fief,95100,Argenteuil,,95018
 95,"46, rue Louise Michel, 95190 Goussainville",49.03131,2.47314,0.97,housenumber,Rue Louise Michel,95190,Goussainville,,95280
@@ -4280,6 +4282,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,"51, rue des Valanchards, 95280 Jouy-le-Moutier",49.02078,2.01470,0.96,housenumber,Rue des Valanchards,95280,Jouy-le-Moutier,,95323
 95,"51-53, rue des Valanchards, 95280 Jouy-le-Moutier",49.02076,2.01447,0.90,housenumber,Rue des Valanchards,95280,Jouy-le-Moutier,,95323
 95,"52, rue de Paris, 95570 Moisselles",49.05020,2.33568,0.96,housenumber,Rue de Paris,95570,Moisselles,,95409
+95,"6 Av. de l'Île de France, 95300 Pontoise",49.06496,2.09443,0.84,housenumber,Avenue de l’Ile de France,95300,Pontoise,,95500
 95,"6, avenue de l'Ile-de-France, 95000 Pontoise",49.06496,2.09443,0.97,housenumber,Avenue de l’Ile de France,95300,Pontoise,,95500
 95,"6, avenue de l’Ile-de-France - 95300 Pontoise",49.06496,2.09443,0.97,housenumber,Avenue de l’Ile de France,95300,Pontoise,,95500
 95,"6, avenue du Maréchal Foch, 95500 Gonesse",49.00249,2.41951,0.89,housenumber,Avenue Maréchal Foch,95500,Gonesse,,95277
@@ -4295,6 +4298,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,"69, rue Lieutenant-Colonel Prudhon, 95100 Argenteuil",48.94580,2.23874,0.92,housenumber,Rue du Lieutenant Colonel Prudhon,95100,Argenteuil,,95018
 95,"69, rue du Lieutenant-Colonel Prudhon, 95100 Argenteuil",48.94580,2.23874,0.97,housenumber,Rue du Lieutenant Colonel Prudhon,95100,Argenteuil,,95018
 95,"7 Rond Point de la Victoire, 95400 Arnouville",48.97835,2.42201,0.96,housenumber,Rond-point de la Victoire,95400,Arnouville,,95019
+95,"7 bis rue Léon Godin, 95260 Beaumont-sur-Oise",49.14069,2.28485,0.90,housenumber,Rue Léon Godin,95260,Beaumont-sur-Oise,,95052
 95,"7 bis, rue Léon Godin, 95260 Beaumont-sur-Oise",49.14069,2.28485,0.90,housenumber,Rue Léon Godin,95260,Beaumont-sur-Oise,,95052
 95,"7, avenue Georges Clemenceau, 95160 Montmorency",48.99349,2.32102,0.97,housenumber,Avenue Georges Clemenceau,95160,Montmorency,,95428
 95,"7, avenue de Verdun, 95310 Saint-Ouen-l'Aumône",49.03973,2.10482,0.97,housenumber,Avenue de Verdun,95310,Saint-Ouen-l'Aumône,,95572
@@ -4319,6 +4323,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,95260 Beaumont-sur-Oise,49.14173,2.29195,0.95,municipality,,95260,Beaumont-sur-Oise,,95052
 95,"Accueil et urgences psychiatriques :, 6, avenue de l’Ile-de-France - 95300 Pontoise",49.06496,2.09443,0.97,housenumber,Avenue de l’Ile de France,95300,Pontoise,,95500
 95,"Allée de la Clairière, 95630 Mériel",49.07266,2.21552,0.95,locality,,95630,Mériel,,95392
+95,"Bâtiment M, Centre Jean Delay, avenue de l'Ile-de-France, 95300 Pontoise",49.06464,2.09281,0.97,street,Avenue de l’Ile de France,95300,Pontoise,,95500
 95,"Centre Psychothérapeutique des Oliviers, 95260 Beaumont-sur-Oise",49.14393,2.29606,0.48,street,Rue de Senlis,95260,Beaumont-sur-Oise,,95052
 95,"Route Stratégique, 95240 Cormeilles-en-Parisis",48.98190,2.20654,0.96,street,Route Stratégique,95240,Cormeilles-en-Parisis,,95176
 95,"Route de Noisy, 95260 Beaumont-sur-Oise",49.14468,2.31086,0.96,street,Route de Noisy,95260,Beaumont-sur-Oise,,95052

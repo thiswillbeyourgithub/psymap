@@ -229,8 +229,8 @@ test("misspelled commune typed alone: did you mean", () => {
 const names = (q) => searchStructures(idx, q).structures.map((x) => x.name);
 
 test("structureId is the same for a structure printed twice", () => {
-  // The Pontoise intersector CMP: in the 95G01 block and in the intersector list.
-  const u = data.units.find((x) => x.st[0].n === "CMP - HÔPITAL NOVO SITE DE PONTOISE" && x.s?.includes("95G01"));
+  // The Pontoise intersector CATTG: in the 95G01 block and in the intersector list.
+  const u = data.units.find((x) => x.st[0].n === "CATTG (EX-CATTP) JEAN DELAY" && x.s?.includes("95G01"));
   const i = data.sectors["95G01"].st.findIndex((x) => x.n === u.st[0].n);
   assert.equal(structureId(structure(u, 0)), structureId(structure(data.sectors["95G01"], i)));
 });
