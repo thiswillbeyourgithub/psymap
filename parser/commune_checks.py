@@ -44,7 +44,9 @@ hospital, not the sector.
 The reference of a commune (the "map" above) is the ANAP map or the Psycom
 guide of its department ("78" for Ablis), whatever its parts cite. A commune
 with a part from another source (the Lille streets, the arrêté of the Aisne)
-is skipped: that source is already better than the map.
+is skipped: that source is already better than the map. A commune absent
+from the map, given its sectors by these documents (fill_absent), is
+confirmed by each of them.
 
 Written with Claude Code.
 """
@@ -747,7 +749,10 @@ def fill_absent(*, entries: list[dict], docs: dict[str, dict[str, dict[str, list
     (page 65) and 62I04 (page 142). The part cites the first document giving
     both ages ("g", like an Oise commune of the arrêté); a commune whose
     documents give one age only, or two sectors of an age, stays without
-    parts.
+    parts. Every document giving a sector of the commune confirms it
+    ("chk", as in cross_check, hospital-level rows left out): the commune
+    has no map to check, its department can still reach tier "ok"
+    (coverage.py).
 
     Examples
     --------
@@ -759,6 +764,8 @@ def fill_absent(*, entries: list[dict], docs: dict[str, dict[str, dict[str, list
     ['62847']
     >>> entries[0]["g"], entries[0]["parts"], entries[1]["parts"]
     ('hdf-arrete', [{'label': 'Verquigneul', 'part': '', 'a': '62G12', 'c': '62I04', 'page': 65, 'pc': 142}], [])
+    >>> entries[0]["chk"]
+    [['a', 'hdf-arrete', 65], ['c', 'hdf-arrete', 142]]
 
     Parameters
     ----------
@@ -803,5 +810,8 @@ def fill_absent(*, entries: list[dict], docs: dict[str, dict[str, dict[str, list
         part = {"label": e["name"], "part": "", **sector, "page": by_kind["a"][0]}
         # "pc" only for two pages (an arrêté), else the app shows one link.
         e["parts"].append(part | ({"pc": by_kind["c"][0]} if by_kind["c"][0] != part["page"] else {}))
+        # Its reference is no map but these documents: each confirms the
+        # ages it gives (cross_check skipped the commune, without parts).
+        e["chk"] = [[kind, key, at[0]] for key, by_kind in pages for kind, at in by_kind.items() if at]
         filled.append(e["insee"])
     return filled

@@ -14,7 +14,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
-from commune_checks import COMMUNE_TOOLS, EXCLUDED, SHOWN, CheckRow, code_sectors, cross_check, place, read_check_rows, read_commune_tools, spell_names, transcribed_docs  # noqa: E402
+from commune_checks import COMMUNE_TOOLS, EXCLUDED, SHOWN, CheckRow, code_sectors, cross_check, fill_absent, place, read_check_rows, read_commune_tools, spell_names, transcribed_docs  # noqa: E402
 from communes import normalize_name  # noqa: E402
 from paths import COMMUNE_TOOL_TABLES_FILE, COMMUNE_TOOLS_DIR, commune_tool_file  # noqa: E402
 from pdf_sources import PDF_SOURCES, dump_sources, read_source_file, source_path  # noqa: E402
@@ -122,6 +122,24 @@ def test_cross_check_reduces_map_sub_sectors() -> None:
     entries = [{"insee": "95018", "name": "Argenteuil", "d": "95", "g": "anap", "parts": [part]}]
     issues = cross_check(entries=entries, key="k", doc={"95018": {"a": [("95G05", 0)]}}, guides={"k": {"name": "couche"}, "anap": {}})
     assert issues == [] and entries[0]["chk"] == [["a", "k", 0]]
+
+def test_filled_communes_are_confirmed() -> None:
+    """A commune absent from the map (Chesley, 10098) given its sectors by an
+    official document is confirmed by every document giving them, so its
+    department can reach tier "ok"; one giving another sector fills nothing."""
+    entries = [{"insee": "10098", "name": "Chesley", "d": "10", "parts": [], "streets": False}]
+    docs = {
+        "tool": {"10098": {"a": [("10G01", "10098")], "c": [("10I01", "10098")]}},
+        "page": {"10098": {"a": [("10G01", 3)]}},
+        "hosp": {"10098": {"c": [("10I01+10I02", 5)]}},
+    }
+    assert fill_absent(entries=entries, docs=docs, codes={"10G01", "10I01"}) == ["10098"]
+    assert entries[0]["chk"] == [["a", "tool", "10098"], ["c", "tool", "10098"], ["a", "page", 3]]
+    other = [{"insee": "10098", "name": "Chesley", "d": "10", "parts": [], "streets": False}]
+    docs["page"]["10098"]["a"] = [("10G02", 3)]
+    assert fill_absent(entries=other, docs=docs, codes={"10G01", "10G02", "10I01"}) == []
+    assert "chk" not in other[0]
+
 
 def test_spell_names() -> None:
     names = [f"C{i}" for i in range(SHOWN + 2)]
