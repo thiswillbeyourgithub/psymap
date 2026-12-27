@@ -121,7 +121,7 @@ def test_commune_cites_its_cross_check(france: dict) -> None:
 
 def test_part_cites_its_own_source() -> None:
     """A part with its own "g" cites that source, not the commune's, as
-    partSources of web/app.js does: Lomme, an ANAP part of Lille, whose
+    partSources of web/results.js does: Lomme, an ANAP part of Lille, whose
     commune cites the street tool (street_tables)."""
     from llm_pages import render_commune
 

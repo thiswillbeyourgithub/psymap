@@ -94,7 +94,7 @@ export function structureId(x) {
 /**
  * Whether a structure is a CMP (adult) or CMPP (child), by acronym or in full
  * ("Centre médico-psychologique Artemisia"). Shared by the search ranking
- * (CMP first) and the sector cards of app.js (CMP shown, the rest folded),
+ * (CMP first) and the sector cards of results.js (CMP shown, the rest folded),
  * so both agree on what a CMP is.
  * @param {string} name structure name
  * @returns {boolean}

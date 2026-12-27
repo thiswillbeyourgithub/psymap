@@ -64,7 +64,7 @@ status bar color; theme.js keeps it equal to the page background. -->
         </button>
       </div>
       <!-- Advanced search: one field per part of the address, each with
-           an autocomplete list (app.js autocomplete, search.js
+           an autocomplete list (autocomplete.js, search.js
            communeCompletions / streetCompletions). Replaces the bar above
            when shown. -->
       <div id="adv" hidden>
@@ -86,7 +86,7 @@ status bar color; theme.js keeps it equal to the page background. -->
         </div>
         <p id="adv-note" class="small" hidden></p>
       </div>
-      <!-- Age selector (app.js `ages`): which sectors the results show.
+      <!-- Age selector (results.js `ages`): which sectors the results show.
            Remembered across visits. Styled as a .seg segmented control. -->
       <div class="seg" role="radiogroup" aria-label="Secteurs affichés">
         <label><input type="radio" name="ages" value="both" checked> Adulte et enfant</label>

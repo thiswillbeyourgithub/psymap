@@ -268,7 +268,7 @@ a { color: var(--accent-text); }
   margin: 0 0 0.7rem;
 }
 .card h2 { font-size: 1.05rem; margin: 0 0 0.4rem; }
-/* "Sources" button of a result (app.js card), at the end of its heading. */
+/* "Sources" button of a result (results.js card), at the end of its heading. */
 .srcbtn { float: right; padding: 0 0 0 0.5rem; font-weight: normal; }
 #sources-list { padding-left: 1.1rem; }
 #sources-list li { margin: 0.4rem 0; }
@@ -336,7 +336,7 @@ a { color: var(--accent-text); }
 .mail a { overflow-wrap: anywhere; }
 .sector > .web { margin: 0.2rem 0; }
 /* Where a structure is listed (sectors, unit lists): one line each. The
-   category of a unit (app.js unitsHtml, common.js unitLabel) is a framed
+   category of a unit (results.js unitsHtml, common.js unitLabel) is a framed
    label, so an intersector or emergency structure never passes for one of
    the sector's own structures. */
 .stb .note { display: block; }
@@ -443,7 +443,7 @@ details summary { cursor: pointer; color: var(--accent-text); font-size: 0.88rem
    sticky: a sticky bar sits right under the results when they are shorter
    than the screen, i.e. in the middle of it. Being out of the flow, it would
    cover the end of the page, so the body gets its height as bottom padding
-   while it is shown (.with-selbar, set by app.js renderSelBar). */
+   while it is shown (.with-selbar, set by selection.js renderSelBar). */
 #selbar {
   position: fixed;
   left: 0;

@@ -474,7 +474,7 @@ def render_commune(c: dict, streets: list[list], data: dict) -> str:
             lines.append(f"- **{label}** : adulte {sector_link(p['a'], data)}, enfant {sector_link(p['c'], data)}")
             # A part with its own source (Lomme, an ANAP part of Lille whose
             # commune cites the street tool) cites it, as partSources of
-            # web/app.js does.
+            # web/results.js does.
             key = p.get("g") or src_key(c)
             if "pc" in p:
                 # Arrêté of an ARS: adult and child tables on different pages,
@@ -567,7 +567,7 @@ def render_secteur(code: str, data: dict, communes: list[str], units: list[dict]
 
 
 # Shown for a sector whose source lists no structure (ANAP map), same text
-# as the app (web/app.js sectorHtml).
+# as the app (web/results.js sectorHtml).
 NO_STRUCTURE = "Pas de coordonnées dans la source : contactez l'établissement désigné pour connaître le CMP du secteur."
 
 

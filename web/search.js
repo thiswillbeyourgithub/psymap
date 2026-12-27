@@ -106,7 +106,7 @@ export function buildIndex(data) {
 }
 
 /**
- * Units to list on each sector card, by relation (see app.js sectorHtml):
+ * Units to list on each sector card, by relation (see results.js sectorHtml):
  *   - `bySector`: sector code -> [{j, rel}], rel "s" when the unit serves
  *     the sector (intersector CMP of 95G01 and 95G02), "z" when the unit is
  *     only in its zone of proximity (non-sectorized structures of the zone);

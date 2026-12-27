@@ -45,7 +45,7 @@ Every page (`index.html`, `print.html`, `status/index.html`) loads, in this orde
 | `site-config.js` | classic, optional | `window.PSYMAP_CONFIG`, generated (see above) |
 | `app.js` / `print.js` / `status.js` | module | the page itself |
 
-The modules share `common.js` (data loading, shared rendering, zone filter) and `page.js` (`initPage()`: umami tag, service worker, "new version online" check; Web Storage access, error banners, log formatting); the search page also imports `changelog.js` (release notes), `searchbox.js` (typing debounce, recent searches, keyboard navigation) and `search.js` (search engine and autocompletion, pure functions, with `streets.js` for the street-name matching and `structure-search.js` for the sector and structure search). `sw.js` is the service worker (offline use, strategy explained at its top).
+The modules share `common.js` (data loading, shared rendering, zone filter) and `page.js` (`initPage()`: umami tag, service worker, "new version online" check; Web Storage access, error banners, log formatting); the search page also imports `results.js` (HTML of the result cards), `selection.js` (print selection), `autocomplete.js` (advanced search lists), `changelog.js` (release notes), `searchbox.js` (typing debounce, recent searches, keyboard navigation) and `search.js` (search engine and autocompletion, pure functions, with `streets.js` for the street-name matching and `structure-search.js` for the sector and structure search). `sw.js` is the service worker (offline use, strategy explained at its top).
 
 Stored in `localStorage`: `psymap.theme`, `psymap.ages` (adult / child filter), `psymap.zone`, `psymap.recent` (last searches, 72 hours at most) and `psymap.changelogSeen` (last version whose notes were seen). In `sessionStorage`: `psymap.selection` (structures ticked for printing). Every access goes through `storageGet`/`storageSet` of `page.js`, which never throw (with cookies blocked, even reading `window.localStorage` throws): the page then works without remembering anything. `theme.js`, a classic script run before the modules, wraps its own accesses; a test in `tests/test_common.mjs` keeps the other scripts off direct Web Storage access.
 
@@ -130,6 +130,9 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `web/changelog.js` | Release notes helpers ("Nouveautés") |
 | `web/searchbox.js` | Search box helpers: typing debounce, recent searches, keyboard navigation (pure functions) |
 | `web/app.js`, `web/index.html` | Search page, phone first |
+| `web/results.js` | HTML of the search results: commune, street and sector cards, structures found by name |
+| `web/selection.js` | Print selection of the search page and its bottom bar |
+| `web/autocomplete.js` | Accessible autocomplete list of the advanced search fields |
 | `web/status.js`, `web/status/index.html` | "État des sources" page (`/status/`): gauges of the totals, reliability of each department (best tier first), all inconsistencies, communes missing from the sources. Not cached offline |
 | `web/print.js`, `web/print.html` | Printable sheet |
 | `web/theme.js`, `web/style.css` | Purple day / night theme |
