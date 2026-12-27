@@ -40,7 +40,7 @@ CODE_RE = re.compile(r"^(\d{2}[GI]\d{2}(?:-[0-9A-Z]+)?|\*[A-Z])$")
 # Footnote codes, resolved to the sector code used in the sector pages.
 # Paris index footnote: "* A : Rattachement au pôle adultes 5e, 6e et 7e
 # arrondissements : Secteur 75I09 Sud" (7e arrondissement child sector), whose
-# block is titled "Secteur 75I09 Sud" (see sector_parser.heading_codes).
+# block is titled "Secteur 75I09 Sud" (see sector_headings.heading_codes).
 FOOTNOTE_CODES = {("75", "*A"): "75I09-Sud"}
 PAGE_RE = re.compile(r"^\d{1,3}$")
 

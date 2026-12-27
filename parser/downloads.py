@@ -1,5 +1,5 @@
 """
-HTTP helpers shared by the build (build_data.fetch_bytes) and the fetch
+HTTP helpers shared by the build (source_files.fetch_bytes) and the fetch
 scripts (fetch_anap.py, fetch_finess.py, fetch_*_streets.py).
 """
 

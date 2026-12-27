@@ -23,7 +23,7 @@ from .toulouse import toulouse_rows
 from .tours import tours_rows
 
 # Street tables, by source key (its key in the data file's "guides"). The
-# hash pins the CSV like the PDFs (build_data.check_pdf): a new download is
+# hash pins the CSV like the PDFs (source_files.check_pdf): a new download is
 # reviewed before use. "rows" reads the CSV rows, "cmps" maps the CMPs of
 # the tool to their sectors. A street without child CMP takes the child
 # sector the ANAP map pairs with its adult one if "anap_child", else none;
@@ -374,7 +374,7 @@ def add_street_table(*, key: str, rows: list[dict[str, str]], entries: list[dict
     rows : list[dict[str, str]]
         read_table of its file.
     entries : list[dict]
-        Commune entries (build_data.CommuneTable.entries). The commune's
+        Commune entries (guide_entries.CommuneTable.entries). The commune's
         entry gets ``"streets": True``, the source as "g" and no parts but
         those of "keep_parts" (former communes the tool leaves out, e.g.
         "ancienne commune Lomme"), each with its former source as "g", and

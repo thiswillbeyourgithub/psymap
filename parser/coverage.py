@@ -4,7 +4,7 @@ from the records of the data files and written to their "meta" record, so
 the app and the status page (web/status.js) read it without knowing the
 rules.
 
-The rules use what the records cite (build_data.record_source):
+The rules use what the records cite (output_files.record_source):
 
 - "ok" (Vérifié): every commune and sector comes from a primary source at
   most OLD_YEARS old: a Psycom guide (Paris, Yvelines...) or the ARS
@@ -174,7 +174,7 @@ def dept_coverage(
     Parameters
     ----------
     entries : list[dict]
-        All commune entries (build_data.CommuneTable.entries), e.g.
+        All commune entries (guide_entries.CommuneTable.entries), e.g.
         ``{"insee": "92002", "name": "Antony", "d": "92", "parts": [...],
         "streets": False, ...}``.
     streets : list[list]

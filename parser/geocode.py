@@ -419,7 +419,7 @@ def accept(p: Position) -> bool:
 def read_towns(path: Path = COMMUNES_FILE) -> dict[str, list[str]]:
     """
     Names of the communes of each department, from the local copy of the
-    official list (build_data.load_communes keeps it fresh).
+    official list (official_communes.load_communes keeps it fresh).
     """
     return {d: [c["nom"] for c in communes] for d, communes in json.loads(path.read_text(encoding="utf-8")).items()}
 

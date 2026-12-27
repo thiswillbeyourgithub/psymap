@@ -76,7 +76,7 @@ def test_index_rows_match_pdf_codes(data: dict) -> None:
 
 
 def test_cpoa_phones_on_source_page(data: dict) -> None:
-    """The CPOA block (hardcoded in build_data.CPOA) is still on its page."""
+    """The CPOA block (hardcoded in guides.CPOA) is still on its page."""
     cpoa = data["cpoa"]
     path = guide_path(cpoa["d"])
     if not path.exists():

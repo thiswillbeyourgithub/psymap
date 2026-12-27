@@ -44,7 +44,7 @@ two regional documents instead (the Oise, 60, then the Aisne, 02):
 
 The annuaire also covers the Nord, the Pas-de-Calais and the Somme (59, 62,
 80): there it only gives the CMPs of the ANAP sectors (CMP_ONLY_DEPTS,
-build_data.add_cmps).
+sector_assembly.add_cmps).
 
 Both PDFs are downloaded at build time and checked by SHA-256 like the
 Psycom guides (see pdf_sources.py).
@@ -157,7 +157,7 @@ class Cmp:
         transcribed_cmps.py).
     note : str
         Optional text shown under the structure (the "note" field of the
-        data file, see build_data.structure_entry), e.g. the Toulouse
+        data file, see guide_entries.structure_entry), e.g. the Toulouse
         quartiers a CMP serves (marchant_parser.py). Empty for the F2RSM.
     areas : list[str]
         Quartiers of a city the CMP serves, as printed, e.g. ["Bonnefoy",
@@ -186,8 +186,8 @@ def cmp_structures(cmps: list[Cmp]) -> list[dict]:
     """
     The "st" list of a sector entry (datafile.py) from its CMPs.
 
-    Shared by the Oise / Aisne sectors (build_data.add_hdf) and the ANAP
-    sectors with regional CMPs (build_data.add_cmps), so all write the
+    Shared by the Oise / Aisne sectors (sector_assembly.add_hdf) and the ANAP
+    sectors with regional CMPs (sector_assembly.add_cmps), so all write the
     same structure fields.
 
     Parameters
@@ -202,7 +202,7 @@ def cmp_structures(cmps: list[Cmp]) -> list[dict]:
         60240 Chaumont-en-Vexin", "p": ["03 44 49 01 82"]}]``, plus a
         "note" key for the CMPs that have one and a "g" one for those from
         another source than their sector's (Cmp.source), each written only
-        then, like build_data.structure_entry, to keep the data file small.
+        then, like guide_entries.structure_entry, to keep the data file small.
     """
     return [
         {"n": c.name, "a": c.address, "p": c.phones, **({"note": c.note} if c.note else {}), **({"g": c.source} if c.source else {})}

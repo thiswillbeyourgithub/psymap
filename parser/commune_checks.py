@@ -232,7 +232,7 @@ def transcribed_docs(rows: list[CheckRow], entries: list[dict]) -> dict[str, dic
     rows : list[CheckRow]
         read_check_rows.
     entries : list[dict]
-        Commune entries (build_data.CommuneTable.entries).
+        Commune entries (guide_entries.CommuneTable.entries).
 
     Returns
     -------
@@ -307,7 +307,7 @@ def commune_finder(entries: list[dict]) -> Callable[[str, str], str]:
     Parameters
     ----------
     entries : list[dict]
-        Commune entries (build_data.CommuneTable.entries).
+        Commune entries (guide_entries.CommuneTable.entries).
 
     Returns
     -------
@@ -416,7 +416,7 @@ def tool_doc(rows: list[dict[str, str]], entries: list[dict], tool: dict) -> dic
     rows : list[dict[str, str]]
         street_tables.read_table of the tool's file.
     entries : list[dict]
-        Commune entries (build_data.CommuneTable.entries).
+        Commune entries (guide_entries.CommuneTable.entries).
     tool : dict
         A COMMUNE_TOOLS value ("depts", "cmps", "renames": label, with or
         without its postcode, -> commune name, for labels naming no commune
@@ -645,7 +645,7 @@ def cross_check(
     Parameters
     ----------
     entries : list[dict]
-        Commune entries (build_data.CommuneTable.entries); only those of the
+        Commune entries (guide_entries.CommuneTable.entries); only those of the
         ANAP map or of a Psycom guide (reference), in the document's
         departments, are checked.
     key : str

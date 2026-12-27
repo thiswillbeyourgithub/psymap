@@ -114,7 +114,7 @@ DEPT_NAMES: dict[str, str] = {
     "94": "Val-de-Marne",
     "95": "Val-d'Oise",
     # Last, in the order they were added: the build numbers the communes in
-    # this order (build_data.fetch_official_communes).
+    # this order (official_communes.fetch_official_communes).
     "974": "La Réunion",
     "971": "Guadeloupe",
 }

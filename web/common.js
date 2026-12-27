@@ -526,7 +526,7 @@ const sourceName = (g) => g.name ?? `guide ${g.title} ${g.edition}`;
  * as a whole, without page.
  *
  * A PDF with an `archive` (Wayback Machine copy of the very same file, see
- * GUIDES in parser/build_data.py) gets a second link to the same page of
+ * GUIDES in parser/guides.py) gets a second link to the same page of
  * that copy, so the result can still be checked if the publisher removes
  * or replaces the PDF.
  * @param {object} data parsed data
@@ -672,7 +672,7 @@ export const ZONES = ["idf", "fr"];
  *
  * "fr" keeps everything. "idf" keeps the Île-de-France communes, sectors and
  * sources. Streets refer to communes by their index in data.communes, and
- * the build writes the Île-de-France communes first (parser/build_data.py
+ * the build writes the Île-de-France communes first (parser/official_communes.py
  * fetch_official_communes), so the kept communes are a prefix of the list
  * and every street index stays valid: with 1285 IDF communes then the
  * Hauts-de-France ones, communes[0..1284] are kept as is. Units ("U<j>", indices in
@@ -755,7 +755,7 @@ export function cpoaHtml(data, reason) {
  * structureId), null for a structure printed once.
  * `web` is the website of the structure (data/websites.csv), "" if none.
  * `src` is the key in data.guides of a structure's own source when it is
- * not the sector's (key "g", build_data.append_structures: the Santé.fr
+ * not the sector's (key "g", sector_assembly.append_structures: the Santé.fr
  * fiche of a CMP after the older guide of its sector), "" otherwise.
  * @returns {{name: string, site: string|null, addr: string, phones: string[],
  *   fax: string[], emails: string[], note: string, aliases: string[],

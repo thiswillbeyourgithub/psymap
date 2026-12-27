@@ -75,9 +75,9 @@ from hdf_parser import postcode_comma  # noqa: E402
 from paths import OUT_FILE, PDF_DIR  # noqa: E402
 from pdf_fonts import open_pdf  # noqa: E402
 from pdf_sources import PDF_SOURCES  # noqa: E402
-from sector_parser import extract_phones, split_fax  # noqa: E402
+from contact_details import extract_phones, split_fax  # noqa: E402
 
-# Phone numbers are normalized by sector_parser.normalize_phone through
+# Phone numbers are normalized by contact_details.normalize_phone through
 # extract_phones, so they are comparable with the ones of the data file.
 
 # The guide is also a source of CMPs, so its metadata (url, sha256, edition,

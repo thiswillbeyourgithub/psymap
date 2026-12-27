@@ -1,0 +1,445 @@
+"""
+CMPs of the sectors from regional documents: the Hauts-de-France arrêté
+and annuaire (add_hdf), the sector documents of the other departments
+(add_cmps) and the transcribed CMPs with their first/replace/append and
+FINESS rules (add_sector_cmps).
+"""
+
+from __future__ import annotations
+
+from loguru import logger
+
+from anap_parser import SOURCE_KEYS
+from departments import sector_dept
+from pdf_fonts import open_pdf
+from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS, ArreteRow, Cmp, cmp_structures, parse_annuaire, parse_arrete
+from pdf_sources import PDF_SOURCES, guide_entry, source_path
+from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier
+from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant
+from finess_parser import FINESS_SOURCE, read_finess, same_structure, attach as attach_finess
+from transcribed_cmps import read_transcribed_cmps
+from commune_checks import renumber_issues
+from issues import area_overlaps, cmp_gaps
+from paths import FINESS_FILE
+from source_files import check_pdf
+from guide_entries import CommuneTable
+
+
+def add_hdf(*, table: CommuneTable, sectors: dict[str, dict], guides: dict[str, dict]) -> None:
+    """
+    Add the Hauts-de-France departments of HDF_DEPTS to the data.
+
+    The communes come from the arrêté (one adult and one child row each),
+    the structures of a sector from the CMPs of the F2RSM annuaire. Unlike
+    the Psycom guides there is no street index and no intersector unit.
+
+    Parameters
+    ----------
+    table : CommuneTable
+        Communes of the data file, whose HdF entries get their parts.
+    sectors : dict[str, dict]
+        Sector entries, completed in place, e.g. "60G02" ->
+        ``{"d": "60", "g": "f2rsm-cmp", "page": 18, "att": "Établissement
+        désigné : EPSM de l'Oise", "own": True, "shared": [], "st": [{"n":
+        "CMP adultes Séraphine", "a": "34, rue Pierre Budin, 60240
+        Chaumont-en-Vexin", "p": ["03 44 49 01 82"]}]}``.
+    guides : dict[str, dict]
+        Sources of the data file, completed with the arrêté and the
+        annuaire.
+    """
+    for key in ("hdf-arrete", "f2rsm-cmp"):
+        guides[key] = guide_entry(key)
+    depts = set(HDF_DEPTS)
+    rows = parse_arrete(open_pdf(source_path("hdf-arrete")), depts)
+    cmps = parse_annuaire(open_pdf(source_path("f2rsm-cmp")), depts)
+    logger.info(f"HdF {sorted(depts)}: {len(rows)} arrêté rows, {len(cmps)} CMPs")
+
+    # Sectors: every code of the arrêté, with the CMPs of the annuaire. The
+    # source page is the one of the first CMP (the "Fiche secteur" link of
+    # the app); a sector without CMP points at the arrêté instead and fails
+    # tests/test_data.py (no phone), as a Psycom sector without block would.
+    by_code: dict[str, list] = {}
+    for c in cmps:
+        by_code.setdefault(c.code, []).append(c)
+    for r in rows:
+        if r.code in sectors:
+            continue
+        found = by_code.get(r.code, [])
+        if not found:
+            logger.warning(f"HdF: no CMP in the annuaire for sector {r.code}")
+        sectors[r.code] = {
+            "d": sector_dept(r.code),
+            "g": "f2rsm-cmp" if found else "hdf-arrete",
+            "page": found[0].page if found else r.page,
+            "att": f"Établissement désigné : {r.etab}",
+            "own": True,
+            "shared": [],
+            "st": cmp_structures(found),
+        }
+    unknown = sorted(set(by_code) - set(sectors))
+    if unknown:
+        logger.warning(f"HdF: CMPs of sectors absent from the arrêté: {unknown}")
+
+    # Communes: the arrêté lists each one once per kind ("G" adult, "I"
+    # child), on different pages. One part per commune, as for an unsplit
+    # commune of a Psycom guide. The part label is the official name: the
+    # arrêté sometimes prints an older one (see ARRETE_INSEE).
+    by_insee: dict[str, dict[str, ArreteRow]] = {}
+    for r in rows:
+        by_insee.setdefault(r.insee, {})[r.code[2]] = r
+    used: set[str] = set()
+    for entry in table.entries:
+        if entry["d"] not in depts:
+            continue
+        insee = ARRETE_INSEE.get(entry["insee"], entry["insee"])
+        kinds = by_insee.get(insee, {})
+        adult, child = kinds.get("G"), kinds.get("I")
+        # Marked as used even when incomplete, so the warning below only
+        # lists arrêté codes that match no official commune at all.
+        used.add(insee)
+        if adult is None or child is None:
+            # A part needs both sectors (the UI shows them side by side), so
+            # the commune stays without parts, like a commune missing from a
+            # Psycom index (Hargicourt, 02370, has no adult row).
+            logger.warning(f"HdF: {entry['name']} ({insee}) lacks an adult or a child row in the arrêté")
+            continue
+        entry["g"] = "hdf-arrete"
+        entry["parts"].append({"label": entry["name"], "part": "", "a": adult.code, "c": child.code, "page": adult.page, "pc": child.page})
+    unused = sorted(set(by_insee) - used - set(ARRETE_OBSOLETE))
+    if unused:
+        logger.warning(f"HdF: arrêté communes unknown to geo.api: {unused}")
+
+
+def add_cmps(
+    *,
+    sectors: dict[str, dict],
+    codes: set[str],
+    guides: dict[str, dict],
+    key: str,
+    depts: set[str],
+    cmps: list[Cmp],
+    guide: dict[str, str] | None = None,
+    gaps: bool = True,
+) -> list[dict]:
+    """
+    Give the ANAP sectors of some departments the CMPs of a regional
+    document: the F2RSM annuaire for the Nord, the Pas-de-Calais and the
+    Somme (hdf_parser.CMP_ONLY_DEPTS), the CH Guillaume Régnier leaflet for
+    the Ille-et-Vilaine (regnier_parser.py), the CH Gérard Marchant one for
+    the Toulouse adult sectors (marchant_parser.py), the CMPs transcribed
+    from hospital web pages and small PDFs (transcribed_cmps.py). Also FINESS
+    (finess_parser.py), for the sectors none of these gives a CMP to.
+
+    The communes stay those of the ANAP map (see hdf_parser.CMP_ONLY_DEPTS
+    for why the arrêté is not used in the Nord); only the sectors change: a
+    sector with CMPs gets them as structures and cites the document page of
+    the first one ("g": key, "page": a PDF page), exactly like an Oise
+    sector, so the app links its "Fiche secteur" to the PDF. Its "att" (the
+    établissement named by ANAP) is kept. A sector without CMP stays an ANAP
+    one (link to the map, no structure).
+
+    Parameters
+    ----------
+    sectors : dict[str, dict]
+        Sector entries, completed in place, e.g. "59I13" -> ``{"d": "59",
+        "g": "f2rsm-cmp", "page": 38, "att": "Établissement désigné : ...",
+        "own": True, "shared": [], "st": [{"n": "CMP infanto-juvénile", "a":
+        "304, avenue Alfred Motte, 59100 Roubaix", "p": ["03 20 75 09
+        81"]}, ...]}``.
+    codes : set[str]
+        Codes of the ANAP sectors (add_anap's result): only those are
+        changed, never a sector of the Oise or the Aisne.
+    guides : dict[str, dict]
+        Sources of the data file, completed with the document.
+    key : str
+        Key of the document in pdf_sources.PDF_SOURCES, e.g. "ghr-cmp".
+    depts : set[str]
+        Departments whose ANAP sectors take their CMPs from the document.
+    cmps : list[Cmp]
+        CMPs read from the document, in page order.
+    guide : dict[str, str] | None
+        Entry of the source in `guides`; by default the PDF_SOURCES one of
+        `key` (pdf_sources.guide_entry).
+    gaps : bool
+        Whether to report the gaps: not for FINESS, which has no CMP for
+        hundreds of sectors and does not claim to.
+
+    Returns
+    -------
+    list[dict]
+        Issues for the gaps between the document and the map
+        (issues.cmp_gaps): sectors without CMP, CMPs of unknown sectors.
+    """
+    guides[key] = guide or guide_entry(key)
+    by_code: dict[str, list[Cmp]] = {}
+    for c in cmps:
+        by_code.setdefault(c.code, []).append(c)
+    targets = sorted(c for c in codes if sectors[c]["d"] in depts)
+    for code in targets:
+        found = by_code.get(code)
+        if found:
+            sectors[code].update(g=key, page=found[0].page, st=cmp_structures(found))
+    # Expected (tests/test_france.py): the F2RSM annuaire of February 2025
+    # has no CMP for 59G17
+    # and 80G08; the Régnier leaflet has the adolescent
+    # intersector I09 and none of the sectors of the Saint-Malo and Redon
+    # hospitals (35G01, 35G02, 35G11, 35I01); the Marchant leaflet only has
+    # the adult sectors (31I01-31I03 stay without CMP).
+    without = [c for c in targets if c not in by_code]
+    orphans = [c for c in cmps if c.code not in targets]
+    logger.info(f"{key}: CMPs for {len(targets) - len(without)} of {len(targets)} ANAP sectors of {len(depts)} departments")
+    if not gaps:
+        return []
+    if without or orphans:
+        logger.warning(
+            f"{key} {sorted(depts)}: ANAP sectors without CMP {without}, "
+            f"CMPs of sectors unknown to ANAP {sorted({c.code for c in orphans})}"
+        )
+    return cmp_gaps(key=key, guides=guides, sectors=sectors, without=without, orphans=orphans)
+
+
+# Note of a CMP whose source gives no phone, given the one of the FINESS
+# unit at its address (append_structures).
+FINESS_PHONE_NOTE = "Téléphone du répertoire FINESS, la source n’en donnant pas."
+
+
+def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", first: bool = False) -> None:
+    """
+    Add CMPs to the structures a sector already has, matched with
+    finess_parser.same_structure. Used for the FINESS units kept after a
+    one-CMP page ("keep_finess"), for the documents that complete an older
+    source rather than replace it ("append", the Santé.fr fiches of the
+    Toulouse CMPs after the 2018 Marchant leaflet) and for the newer fiches
+    of CMPs listed by an old Psycom guide ("first", the 92 and 94 guides of
+    2018). The sector keeps its "g" and "page"; each added structure cites
+    `key` in its own "g" (web/common.js structure) when given.
+
+    Parameters
+    ----------
+    sectors : dict[str, dict]
+        Sector entries, completed in place.
+    cmps : list[Cmp]
+        CMPs to add, each to the sector of its code, in document order.
+    key : str
+        Key in pdf_sources.PDF_SOURCES of their document, "" to cite none.
+    first : bool
+        Put the CMPs first, after those of the sources added before, and
+        drop the structures of the sector's own source they match, even at
+        another number of the same street (the older copy of the same CMP;
+        two fiches at one address both stay), keeping the "site" of the
+        dropped copy (the 2021 Paris guide's « CMP Centre Eugène Millon »
+        of CMP Javel, the GHU guide's « CMP Javel - Eugène Millon »);
+        by default the others come last and a matched CMP stays where it
+        is, citing `key` and gaining its phones (a newer page confirming
+        a CMP of the older source).
+        Without `key` (the FINESS units kept after a source), a FINESS CMP
+        that moved (same_structure `moved`) and shares a phone is the
+        source's CMP too: FINESS keeps the old address of many (CMP Ussel 8
+        rue de Grammont, the CH page 28 avenue Jean Jaurès, same phone),
+        while the CMP ados at 55 rue Michel Ange, Saint-Nazaire, another
+        phone, is not the CMP enfants at 57.
+        A source's CMP without a phone (a Santé.fr fiche that gives none)
+        takes the phones of the FINESS unit at its address, said in its
+        note (FINESS_PHONE_NOTE).
+        The CMPs of one call are distinct structures: they only match the
+        structures the sector had before it (the FINESS CMP Louis Becker and
+        the perinatal CMP LAPS at 136 rue Louis Becker, Villeurbanne, both stay).
+
+    Examples
+    --------
+    >>> sectors = {"69I04": {"st": [{"n": "CMP ITTAC", "a": "9 rue des Teinturiers 69100 Villeurbanne", "p": []}]}}
+    >>> append_structures(sectors, [Cmp(code="69I04", name=n, address="136, rue Louis Becker, 69100 Villeurbanne", phones=[], page=0)
+    ...                             for n in ("CMP Louis Becker", "CMP Laps")])
+    >>> [s["n"] for s in sectors["69I04"]["st"]]
+    ['CMP ITTAC', 'CMP Louis Becker', 'CMP Laps']
+    >>> sectors = {"19G03": {"st": [{"n": "CMP adultes d'Ussel", "a": "28 Avenue Jean Jaurès 19200 Ussel", "p": ["05 55 72 46 00"]}]}}
+    >>> append_structures(sectors, [Cmp(code="19G03", name="CMP Ussel", address="8, rue de Grammont, 19200 Ussel", phones=["05 55 72 46 00"], page=0)])
+    >>> [s["n"] for s in sectors["19G03"]["st"]]
+    ["CMP adultes d'Ussel"]
+    >>> sectors = {"18G01": {"st": [{"n": "CMP adultes", "a": "7 route d'Amigny, 18300 Sancerre", "p": []}]}}
+    >>> append_structures(sectors, [Cmp(code="18G01", name="CMP Sancerre", address="7, route d'Amigny, 18300 Sancerre", phones=["02 48 00 00 00"], page=0)])
+    >>> sectors["18G01"]["st"]
+    [{'n': 'CMP adultes', 'a': "7 route d'Amigny, 18300 Sancerre", 'p': ['02 48 00 00 00'], 'note': 'Téléphone du répertoire FINESS, la source n’en donnant pas.'}]
+    >>> sectors = {"44I04": {"st": [{"n": "CMP enfants", "a": "57 rue Michel Ange 44606 Saint-Nazaire", "p": ["02 40 90 75 10"]}]}}
+    >>> append_structures(sectors, [Cmp(code="44I04", name="CMP Ados", address="55, rue Michel Ange, 44606 Saint-Nazaire", phones=["02 40 22 05 90"], page=0)])
+    >>> [s["n"] for s in sectors["44I04"]["st"]]
+    ['CMP enfants', 'CMP Ados']
+    >>> sectors = {"31G01": {"st": [{"n": "CMP Villa Albert", "a": "236 Route de Seysses, 31100 Toulouse", "p": []}]}}
+    >>> append_structures(sectors, [Cmp(code="31G01", name="CMP de Muret", address="95 Rue de Louge, 31600 Muret", phones=[], page=0)],
+    ...                   key="sante-fr-cmp-adulte-muret-31g01")
+    >>> [(s["n"], s.get("g")) for s in sectors["31G01"]["st"]]
+    [('CMP Villa Albert', None), ('CMP de Muret', 'sante-fr-cmp-adulte-muret-31g01')]
+    >>> sectors = {"31G07": {"st": [{"n": "CMP La Grave - CHU", "a": "Place Lange, 31000 Toulouse", "p": ["05 61 77 79 00"]}]}}
+    >>> append_structures(sectors, [Cmp(code="31G07", name="CMP La Grave", address="Pl lange, 31000 Toulouse",
+    ...                                 phones=["05 61 77 79 00", "05 61 77 78 33"], page=0)], key="sante-fr-z")
+    >>> sectors["31G07"]["st"]
+    [{'n': 'CMP La Grave - CHU', 'a': 'Place Lange, 31000 Toulouse', 'p': ['05 61 77 79 00', '05 61 77 78 33'], 'g': 'sante-fr-z'}]
+    >>> sectors = {"92G01": {"st": [{"n": "HDJ", "a": "7 rue Clara Zetkin, 92230 GENNEVILLIERS", "p": []},
+    ...                             {"n": "CMP - Gennevilliers", "a": "29 rue Jean Jaurès, 92230 GENNEVILLIERS", "p": []}]}}
+    >>> append_structures(sectors, [
+    ...     Cmp(code="92G01", name="CMP de Gennevilliers", address="29 rue Jean Jaurès, 92230 Gennevilliers", phones=[], page=0),
+    ...     Cmp(code="92G01", name="CMP de Villeneuve", address="1 rue X, 92390 Villeneuve-la-Garenne", phones=[], page=0),
+    ... ], key="sante-fr-x", first=True)
+    >>> [(s["n"], s.get("g")) for s in sectors["92G01"]["st"]]
+    [('CMP de Gennevilliers', 'sante-fr-x'), ('CMP de Villeneuve', 'sante-fr-x'), ('HDJ', None)]
+    >>> append_structures(sectors, [Cmp(code="92G01", name="CMP de Clichy", address="2 rue Y, 92110 Clichy", phones=[], page=0)], key="sante-fr-y", first=True)
+    >>> [s["n"] for s in sectors["92G01"]["st"]]
+    ['CMP de Gennevilliers', 'CMP de Villeneuve', 'CMP de Clichy', 'HDJ']
+    >>> append_structures(sectors, [Cmp(code="92G01", name="CMP Unité du tout-petit", address="29 rue Jean Jaurès, 92230 Gennevilliers", phones=[], page=0)], key="sante-fr-z", first=True)
+    >>> [s["n"] for s in sectors["92G01"]["st"]]
+    ['CMP de Gennevilliers', 'CMP de Villeneuve', 'CMP de Clichy', 'CMP Unité du tout-petit', 'HDJ']
+    >>> sectors = {"75G16": {"st": [{"n": "CMP Javel", "a": "3-5, rue Eugène Millon, 75015 Paris", "p": [], "site": "CMP Centre Eugène Millon"}]}}
+    >>> append_structures(sectors, [Cmp(code="75G16", name="CMP Javel", address="3-5 rue Eugène Millon, 75015 Paris", phones=[], page=0)], key="ghu", first=True)
+    >>> sectors["75G16"]["st"]
+    [{'n': 'CMP Javel', 'a': '3-5 rue Eugène Millon, 75015 Paris', 'p': [], 'g': 'ghu', 'site': 'CMP Centre Eugène Millon'}]
+    """
+    added: set[int] = set()
+    for cmp in cmps:
+        st = sectors[cmp.code]["st"]
+        same = [s for s in st if not (first and "g" in s) and id(s) not in added
+                and any(same_structure(cmp, Cmp(code=cmp.code, name=s["n"], address=s["a"], phones=s.get("p", []), page=0), moved=m)
+                        for m in {first, first or not (key or set(cmp.phones).isdisjoint(s.get("p", [])))})]
+        new = [{**s, **({"g": key} if key else {})} for s in cmp_structures([cmp])]
+        added.update(id(s) for s in new)
+        if first:
+            for site in [s["site"] for s in same if "site" in s][:1]:
+                for s in new:
+                    s.setdefault("site", site)
+            kept = [s for s in st if s not in same]
+            i = next((n for n, s in enumerate(kept) if "g" not in s), len(kept))
+            st[:] = kept[:i] + new + kept[i:]
+        elif not same:
+            st += new
+        elif key:
+            for s in same:
+                s["g"] = key
+                s["p"] = s["p"] + [p for p in cmp.phones if p not in s["p"]]
+        else:
+            for s in same:
+                if not s["p"] and cmp.phones:
+                    s["p"] = cmp.phones
+                    s["note"] = " ".join(filter(None, [s.get("note"), FINESS_PHONE_NOTE]))
+
+
+def add_sector_cmps(
+    *, sectors: dict[str, dict], codes: set[str], guides: dict[str, dict], entries: list[dict], renumbered: list, doc: dict, moves: dict
+) -> tuple[list[dict], list]:
+    """
+    Give the ANAP sectors their CMPs, document by document, from the most
+    precise down to FINESS, and list the gaps between each document and the
+    map as issues.
+
+    Parameters
+    ----------
+    sectors : dict[str, dict]
+        Sectors of the build by code, their "st" (structures) and "g"
+        (source) changed in place.
+    codes : set[str]
+        The codes of the ANAP sectors (add_anap, add_dom).
+    guides : dict[str, dict]
+        "guides" of the data file, given the documents used.
+    entries : list[dict]
+        Commune entries (CommuneTable.entries).
+    renumbered : list
+        The ANAP rows anap_parser.renumber_rows moved, for their issues.
+    doc : dict
+        The arrêté of the Nord, Pas-de-Calais and Somme (arrete_doc).
+    moves : dict
+        anap_parser.read_moves.
+
+    Returns
+    -------
+    tuple[list[dict], list]
+        The issues (issues.py), e.g. ``[{"kind": "cmp-gap", "d": "59",
+        ...}]``, and the FINESS rows (read_finess), also used by
+        finess_unlisted.
+    """
+    # The CMPs of some ANAP sectors, from regional documents (add_cmps),
+    # whose gaps with the map are the first issues: discrepancies shown with
+    # the results and on the status page (issues.py).
+    issues = add_cmps(
+        sectors=sectors,
+        codes=codes,
+        guides=guides,
+        key="f2rsm-cmp",
+        depts=set(CMP_ONLY_DEPTS),
+        cmps=parse_annuaire(open_pdf(source_path("f2rsm-cmp")), set(CMP_ONLY_DEPTS)),
+    )
+    issues += renumber_issues(
+        moved=renumbered,
+        doc=doc,
+        keys=["hdf-arrete", "f2rsm-cmp"],
+        sectors=sectors,
+        guides=guides,
+        names={e["insee"]: e["name"] for e in entries},
+        moves=moves,
+    )
+    issues += add_cmps(
+        sectors=sectors,
+        codes=codes,
+        guides=guides,
+        key="ghr-cmp",
+        depts={REGNIER_DEPT},
+        cmps=parse_regnier(open_pdf(source_path("ghr-cmp"))),
+    )
+    marchant = parse_marchant(open_pdf(source_path("chgm-cmp")))
+    issues += add_cmps(
+        sectors=sectors,
+        codes=codes,
+        guides=guides,
+        key="chgm-cmp",
+        depts={MARCHANT_DEPT},
+        cmps=marchant,
+    )
+    # The 5 Toulouse quartiers the Marchant leaflet lists under two sectors.
+    issues += area_overlaps(cmps=marchant, key="chgm-cmp", insee=TOULOUSE_INSEE)
+    # The CMPs transcribed by hand (transcribed_cmps.py): only the sectors a
+    # document lists are its targets, the others of the department
+    # keep FINESS (EPSAN: 67G01-67G08, not the HUS and Erstein sectors).
+    # A document marked "append" (pdf_sources.py) completes the structures
+    # of an older source instead: the sector keeps citing that one. One
+    # marked "first" puts its CMP ahead of the older copy in a Psycom guide
+    # sector (the 92 and 94 guides of 2018). One marked "replace" is the
+    # sector's source even in Île-de-France: the sector pages of the GHT Psy
+    # Sud Paris (2025-2026) supersede the 2018 guides and Santé.fr fiches.
+    for key, cmps in read_transcribed_cmps().items():
+        if PDF_SOURCES[key].get("first"):
+            guides[key] = guide_entry(key)
+            append_structures(sectors, [c for c in cmps if c.code in sectors and c.code not in codes], key, first=True)
+            continue
+        listed = {c.code for c in cmps} & (set(sectors) if PDF_SOURCES[key].get("replace") else codes)
+        if PDF_SOURCES[key].get("append"):
+            guides[key] = guide_entry(key)
+            append_structures(sectors, [c for c in cmps if c.code in listed], key)
+            continue
+        issues += add_cmps(
+            sectors=sectors,
+            codes=listed,
+            guides=guides,
+            key=key,
+            depts={sectors[c]["d"] for c in listed},
+            cmps=cmps,
+        )
+        # The CMPs of other pages grouped under this one cite their own.
+        guides |= {c.source: guide_entry(c.source) for c in cmps if c.source}
+    # Last, the CMPs FINESS gives the ANAP sectors still without one: a
+    # deduction (finess_parser.py), below every document above. The
+    # extract is checked like the ANAP one.
+    check_pdf(path=FINESS_FILE, expected=FINESS_SOURCE["sha256"], label="FINESS")
+    finess_rows = read_finess(FINESS_FILE)
+    open_codes = {c for c in codes if not sectors[c]["st"]}
+    add_cmps(
+        sectors=sectors,
+        codes=open_codes,
+        guides=guides,
+        key="finess",
+        depts={sectors[c]["d"] for c in open_codes},
+        cmps=attach_finess(finess_rows, entries, open_codes),
+        guide={k: FINESS_SOURCE[k] for k in SOURCE_KEYS},
+        gaps=False,
+    )
+    # The sectors whose source gives one structure only ("keep_finess", a
+    # Santé.fr page of one CMP) keep their other FINESS units after it.
+    kept = {c for c in codes if PDF_SOURCES.get(sectors[c]["g"], {}).get("keep_finess")}
+    append_structures(sectors, attach_finess(finess_rows, entries, kept))
+    return issues, finess_rows

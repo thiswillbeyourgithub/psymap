@@ -332,7 +332,7 @@ Les réglages umami sont lus par `serve`, qui sert `site-config.js`, et par `sit
 <details>
 <summary>Vérification des PDF et de la carte ANAP</summary>
 
-Les extracteurs dépendent de la mise en page exacte de chaque édition. Le SHA-256 attendu de chaque PDF est écrit dans `GUIDES` (`parser/build_data.py`), à côté de son URL. Si le Psycom publie une nouvelle édition à la même adresse, la construction s'arrête avec un message explicite.
+Les extracteurs dépendent de la mise en page exacte de chaque édition. Le SHA-256 attendu de chaque PDF est écrit dans `GUIDES` (`parser/guides.py`), à côté de son URL. Si le Psycom publie une nouvelle édition à la même adresse, la construction s'arrête avec un message explicite.
 
 La carte ANAP n'a pas de PDF : `parser/fetch_anap.py` l'extrait du classeur Tableau (le module `tableauhyperapi` pèse 90 Mo, d'où un script séparé, lancé à la main) dans `data/anap-zones.csv`, versionné, avec les anciens codes INSEE des communes fusionnées dans `data/anap-insee-moves.csv`, et les communes rétablies depuis une commune que la carte liste encore seule (Lieoux, sortie de Saint-Gaudens en 2008, prend sa ligne) dans `data/anap-insee-restored.csv`. La construction n'a donc besoin ni de Tableau ni du réseau pour l'ANAP, et vérifie le SHA-256 du CSV (`ANAP_SOURCE` de `parser/anap_parser.py`) comme celui d'un PDF.
 

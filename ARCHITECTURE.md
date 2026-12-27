@@ -24,7 +24,7 @@ deploy.sh (gitignored) ──> stage web/ + generate --out, rsync to the VPS sit
 docker/ (Caddy container, 127.0.0.1:8559) ──> behind the VPS's shared caddy (TLS, logs only)
 ```
 
-The generated files (`generated_files()` in `parser/build_data.py`):
+The generated files (`generated_files()` in `parser/site_files.py`):
 
 - `site-config.js`: `window.PSYMAP_CONFIG` (version, umami settings), from `__version__` and the `PSYMAP_UMAMI_*` variables;
 - `changelog.json`: the release notes of `docs/changelog/<version>/fr.md`, newest first (`parser/changelog.py`);
@@ -68,11 +68,21 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 
 | File | Role |
 |---|---|
-| `parser/build_data.py` | Command line, PDF checks, data assembly, generated files, CSP, `__version__` |
+| `parser/build_data.py` | Command line (`build` and the other commands), `__version__` |
+| `parser/guides.py` | Psycom guides of Île-de-France (`GUIDES`: URL, archive, SHA-256), the CPOA, merged communes |
+| `parser/source_files.py` | Download and SHA-256 check of the source files, `check-sources` status of each |
+| `parser/official_communes.py` | Official communes from geo.api.gouv.fr, local copy `data/geo-api-communes.json` |
+| `parser/guide_entries.py` | Sector, structure and unit entries of the guides, their commune index (`CommuneTable`), `read_guides` |
+| `parser/sector_assembly.py` | CMPs of the sectors from regional documents and transcribed CMPs (`first`, `replace`, `append`, `keep_finess`), FINESS fallback |
+| `parser/output_files.py` | Split of the built data into `web/data.jsonl` and `web/france.jsonl` |
+| `parser/site_files.py` | Generated files (`site-config.js`, `changelog.json`, Markdown pages), CSP, handler of `serve` |
 | `parser/pdf_layout.py` | Words and lines of a PDF page (PyMuPDF) |
 | `parser/pdf_fonts.py` | Repair of fonts whose ToUnicode table is incomplete (guide 93) |
 | `parser/index_parser.py` | Street index (Paris, Saint-Denis, Montreuil) and commune index |
-| `parser/sector_parser.py` | Sector pages (structures, addresses, phone numbers) |
+| `parser/sector_parser.py` | Sector blocks of the guide pages (structures and their details) |
+| `parser/guide_lines.py` | Text lines of a guide page with their font style, page furniture |
+| `parser/sector_headings.py` | Sector codes and the sector headings that start and end each block |
+| `parser/contact_details.py` | Phone and fax numbers, addresses, floors and emails of the guide lines |
 | `parser/unit_parser.py` | Inter-sector and non-sectorised structures, emergencies |
 | `parser/ghu_parser.py` | Names of the Paris structures from the GHU Paris guide |
 | `parser/hdf_parser.py` | Hauts-de-France: sector of each commune of the Oise and Aisne (ARS decree) and CMPs of each sector of the five departments (F2RSM Psy directory) |
@@ -141,4 +151,4 @@ Some logic exists in Python (build) and in JavaScript (browser) and must stay id
 - the link to a source: `source_link` (`parser/llm_pages.py`) and `sourceLink` (`web/common.js`), page of a PDF or ANAP map link template;
 - the inconsistencies of a commune or sector and their rendering: `place_issues` (`parser/datafile.py`) and `placeIssues` (`web/common.js`), `issues_md` (`parser/llm_pages.py`) and `issuesHtml` (`web/common.js`);
 - the displayed names, reused by the Markdown pages so an assistant reads the same words as the app: structure category names (`UNIT_LABELS` in `parser/llm_pages.py` and `web/common.js`) and source names (`source_name` and `sourceName`);
-- the geocoder origin: `GEOCODER_ORIGIN` (`parser/build_data.py`, for the CSP) and `GEOCODER` (`web/app.js`), checked by a test.
+- the geocoder origin: `GEOCODER_ORIGIN` (`parser/site_files.py`, for the CSP) and `GEOCODER` (`web/app.js`), checked by a test.

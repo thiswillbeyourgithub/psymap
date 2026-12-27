@@ -5,6 +5,9 @@ Each regression test reproduces the text of a real guide page that was once
 parsed wrongly, so the bug cannot come back silently.
 """
 
+import doctest
+import importlib
+
 import pytest
 
 from communes import match_commune, normalize_name, parse_qualifier, split_part
@@ -913,3 +916,9 @@ def test_index_columns_ignores_street_named_nom() -> None:
     cols, body_top = index_columns(words)
     assert cols == [16.0, 203.0]
     assert body_top < 60
+
+
+@pytest.mark.parametrize("module", ["contact_details", "guide_lines", "sector_headings", "sector_parser"])
+def test_guide_parser_doctests(module: str) -> None:
+    """The examples in the docstrings of the guide parser modules, e.g. extract_phones("01 46 74 31 09 / 31 11 / 31 12")."""
+    assert doctest.testmod(importlib.import_module(module)).failed == 0

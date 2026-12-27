@@ -61,7 +61,7 @@ test("structure fills the optional fields omitted by data.jsonl", () => {
 });
 
 test("structure: src is the key g of a structure citing its own source", () => {
-  // build_data.append_structures: a Santé.fr fiche after the Marchant CMP.
+  // sector_assembly.append_structures: a Santé.fr fiche after the Marchant CMP.
   const s = { st: [{ n: "CMP adulte de Muret", a: "95 Rue de Louge, 31600 Muret", p: [], g: "sante-fr-cmp-adulte-muret-31g01" }] };
   assert.equal(structure(s, 0).src, "sante-fr-cmp-adulte-muret-31g01");
 });
@@ -273,7 +273,7 @@ test("sourceLink cites a Psycom guide by title and edition, another source by na
 });
 
 test("sourceLink adds the same page of the archived copy of a PDF", () => {
-  // Every PDF source has a Wayback Machine copy (build_data.GUIDES "archive"),
+  // Every PDF source has a Wayback Machine copy (guides.GUIDES "archive"),
   // linked so a result stays checkable if the publisher removes the PDF.
   for (const key of ["75", "f2rsm-cmp"]) {
     const html = sourceLink(data, key, 7, "Source");

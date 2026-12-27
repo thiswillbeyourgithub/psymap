@@ -43,20 +43,9 @@ from dataclasses import dataclass, field
 
 import fitz
 
-from sector_parser import (
-    HEADING_RE,
-    TAG_CONTINUATION_RE,
-    TAG_RE,
-    TITLE_RE,
-    Line,
-    Structure,
-    furniture_length,
-    heading_codes,
-    is_heading,
-    is_label,
-    page_lines,
-    parse_block,
-)
+from guide_lines import Line, furniture_length, page_lines
+from sector_headings import HEADING_RE, TAG_CONTINUATION_RE, TAG_RE, heading_codes, is_heading
+from sector_parser import TITLE_RE, Structure, is_label, parse_block
 
 # Section headers, matched on bold lines that are not structure names (see
 # `section_of`). Upper case only: "Urgences" in mixed case is a legend line
@@ -285,7 +274,7 @@ def merge_headers(lines: list[Line]) -> list[Line]:
             continue
         skip = furniture_length(lines, i)
         if skip:
-            # Introduction sentence or legend (see sector_parser.PROSE_RE
+            # Introduction sentence or legend (see guide_lines.PROSE_RE
             # and LEGEND_RE).
             i += skip
             continue

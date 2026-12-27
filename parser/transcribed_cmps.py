@@ -12,7 +12,7 @@ check every address and phone against the text of that page of the pinned
 copy, so a typo or a row from another page fails.
 
 The rows become Cmp records like those of the PDF parsers (page 0 for a
-web page, linked as a whole), and build_data.add_cmps gives them to the
+web page, linked as a whole), and sector_assembly.add_cmps gives them to the
 ANAP sectors.
 """
 
@@ -87,7 +87,7 @@ def read_transcribed_cmps(path: Path = TRANSCRIBED_CMPS_DIR, own: set[str] | Non
     shown with a "Fiche de la structure" link). The rows of a source that
     completes its sectors instead of being cited by them ("append" or "first"
     in pdf_sources.py) keep their own key: each of their structures cites its
-    page (build_data.append_structures).
+    page (sector_assembly.append_structures).
 
     >>> import tempfile
     >>> csv_text = "source,page,code,name,address,phones,note\\n" \\

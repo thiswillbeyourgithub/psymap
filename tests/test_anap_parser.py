@@ -19,7 +19,7 @@ def row(insee: str, name: str, adult: str, child: str, etab: str = "CH X") -> An
 
 
 def entry(insee: str, name: str) -> dict:
-    """A commune entry as build_data.CommuneTable makes them."""
+    """A commune entry as guide_entries.CommuneTable makes them."""
     return {"insee": insee, "name": name, "d": insee[:2], "alias": [], "parts": [], "streets": []}
 
 

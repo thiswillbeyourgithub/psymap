@@ -175,7 +175,7 @@ def source_link(data: dict, key: str, page: int | str, what: str = "source") -> 
     g = data["guides"][key]
     if "link" in g:
         return f"[{what} : {source_name(g)}, {g['at'].replace('{}', str(page))}]({link_url(g, page)})"
-    # The Wayback Machine copy of the same PDF (see build_data.GUIDES), in
+    # The Wayback Machine copy of the same PDF (see guides.GUIDES), in
     # case the publisher removes it. A web page (page 0, see
     # pdf_sources.PDF_SOURCES) is linked as a whole.
     at, text = (f"#page={page}", f", page {page}") if page else ("", "")

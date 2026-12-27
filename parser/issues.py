@@ -46,7 +46,7 @@ from anap_parser import current_insee
 from departments import sector_dept
 from finess_parser import CMP_CATEGORY, SMALL, address, commune_code, nice, norm
 from llm_pages import source_name
-from sector_parser import expand_code
+from sector_headings import expand_code
 
 # For the type hints only.
 if TYPE_CHECKING:
@@ -320,7 +320,7 @@ def anap_mismatches(
     Parameters
     ----------
     entries : list[dict]
-        Commune entries (build_data.CommuneTable.entries), e.g. ``{"insee":
+        Commune entries (guide_entries.CommuneTable.entries), e.g. ``{"insee":
         "78621", "name": "Trappes", "d": "78", "parts": [{"label":
         "Trappes", "part": "", "a": "78G08", "c": "78I05", "page": 12}],
         "streets": False, ...}``.
@@ -393,7 +393,7 @@ def cmp_gaps(
 ) -> list[dict]:
     """
     Issues for the gaps between a regional CMP document and the ANAP map
-    (build_data.add_cmps).
+    (sector_assembly.add_cmps).
 
     Parameters
     ----------

@@ -11,7 +11,7 @@ consulter ?" page, and its site has no other list of CMPs (the sector maps
 it links are images of August 2018).
 
 The communes keep their sectors from the ANAP map (anap_parser.py): the
-leaflet only gives the CMPs of the sectors (build_data.add_cmps), like the
+leaflet only gives the CMPs of the sectors (sector_assembly.add_cmps), like the
 F2RSM annuaire for the Nord. Its sector numbers are the ANAP ones, checked
 when the source was added: ANAP splits Toulouse into 31G01-31G08, and each
 leaflet sector lies on the side of Toulouse where ANAP puts the suburbs of

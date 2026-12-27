@@ -379,7 +379,7 @@ def commune_parts(entry: dict, own: list[AnapRow], former: list[tuple[str, AnapR
     Parameters
     ----------
     entry : dict
-        Commune entry of the data file (build_data.CommuneTable), for its
+        Commune entry of the data file (guide_entries.CommuneTable), for its
         official "name".
     own : list[AnapRow]
         Rows with the commune's own INSEE code. Several rows mean either
@@ -447,7 +447,7 @@ def add_anap(
     Parameters
     ----------
     entries : list[dict]
-        Commune entries of the data file (build_data.CommuneTable.entries),
+        Commune entries of the data file (guide_entries.CommuneTable.entries),
         whose entries outside `skip` get their parts, "g": "anap" and the
         names of their former communes as aliases.
     sectors : dict[str, dict]
@@ -476,7 +476,7 @@ def add_anap(
     set[str]
         Codes of the sectors added here, e.g. {"01G02", "59G01", ...}: the
         sectors of france.jsonl. Not the ones whose "g" is "anap", since
-        build_data.add_cmps changes it for those with a CMP.
+        sector_assembly.add_cmps changes it for those with a CMP.
     """
     guides["anap"] = {k: ANAP_SOURCE[k] for k in (*SOURCE_KEYS, "archive")}
     rows = [r for r in rows if r.insee[:2] not in skip]

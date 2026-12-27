@@ -9,7 +9,7 @@ CMPs of the Ille-et-Vilaine (35) sectors run by the CH Guillaume Régnier
 
 The communes of the department keep their sectors from the ANAP map
 (anap_parser.py): the leaflet only gives the structures of the sectors
-(build_data.add_cmps), like the F2RSM annuaire for the Nord. Its sector
+(sector_assembly.add_cmps), like the F2RSM annuaire for the Nord. Its sector
 numbers are the ANAP ones: the commune names printed on each sector map are
 those ANAP gives to the same code (35G04: Fougères, Louvigné-du-Désert...;
 35I02: Vitré, Fougères, Betton...), checked when the source was added.

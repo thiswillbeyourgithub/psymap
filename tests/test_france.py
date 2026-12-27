@@ -6,7 +6,7 @@ The point of these checks is that every record stays verifiable online like
 the Psycom ones: a commune part or a sector of the ANAP source carries an
 INSEE code as "page", which the "link" template of data["guides"]["anap"]
 turns into a filtered view of the ANAP map. The exception is the sectors
-that have CMPs in a regional document (build_data.add_cmps): the F2RSM
+that have CMPs in a regional document (sector_assembly.add_cmps): the F2RSM
 annuaire for the Nord, Pas-de-Calais and Somme, the CH Guillaume Régnier
 leaflet for the Ille-et-Vilaine, the CH Gérard Marchant one for the Toulouse
 adult sectors. They cite its PDF page, like the Oise ones.

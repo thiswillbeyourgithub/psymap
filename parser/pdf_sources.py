@@ -4,7 +4,7 @@ web pages that give the sectors of a commune or the CMPs of a sector
 outside Île-de-France.
 
 They are downloaded at build time and checked by SHA-256 like the Psycom
-guides (build_data.required_pdfs), so a new edition is never used before
+guides (source_files.required_pdfs), so a new edition is never used before
 being reviewed. Each one is parsed by its own module, named in the "doc"
 field of its entry (or of the first entry of its group).
 
@@ -25,7 +25,7 @@ Fields of an entry: "name" is how the web app cites it in its source links
 and footers (web/common.js pdfLink, sourcesText), where the Psycom guides
 are cited as "guide <title> <edition>"; "title" and "edition" its short
 label; "url" the live document; "archive" a Wayback Machine copy of the
-same file (see build_data.GUIDES, checked by `check-sources`); "sha256"
+same file (see guides.GUIDES, checked by `check-sources`); "sha256"
 and "file" the reviewed copy and its local name. The keys are the "g"
 value of the data file records that come from them (see build_data.py).
 "doc" (which module reads the document, and for what) and "note" (any
@@ -48,7 +48,7 @@ switchboard).
 
 A web page that completes an older source of its sectors rather than
 replacing it has "append": true: its CMPs come after those of the older
-source, which the sector keeps citing (build_data.append_structures; the
+source, which the sector keeps citing (sector_assembly.append_structures; the
 Santé.fr fiches of the Toulouse CMPs after the 2018 Marchant leaflet). One
 with "first": true puts its CMP first in a Psycom guide sector and drops
 the guide's copy of it, the other structures of the guide staying listed
@@ -61,7 +61,7 @@ has "archive_pending": true and no "archive" nor "pinned": its "sha256" and
 local file are a direct download of the live page, its rows are checked
 against that file, and the app cites it without archived copy. The live
 page cannot give that file back, so a machine without it builds without it
-(build_data.get_pdf). Once captured, the entry gets its "archive" and
+(source_files.get_pdf). Once captured, the entry gets its "archive" and
 "pinned", and the capture replaces the file and the hash: `build_data.py
 archive` does both (archive.py).
 

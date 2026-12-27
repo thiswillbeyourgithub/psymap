@@ -21,7 +21,7 @@ of the CMPs whose age is known, 114 of 117 land in the sector the guide
 gives them (the 3 others are CMPs the guide does not list). It stays a
 deduction, which the app says (coverage tier "probable", the note of the
 source): the build only uses it for the ANAP sectors no better source
-gives a CMP to (build_data.add_cmps).
+gives a CMP to (sector_assembly.add_cmps).
 
 Prison units (SMPR, USMP) are left out: they serve no commune.
 
@@ -356,7 +356,7 @@ def attach(rows: list[dict[str, str]], entries: list[dict], codes: set[str]) -> 
     rows : list[dict[str, str]]
         FINESS rows (read_finess).
     entries : list[dict]
-        Commune entries (build_data.CommuneTable.entries), for the sectors
+        Commune entries (guide_entries.CommuneTable.entries), for the sectors
         of each commune ("parts" with "a" and "c") and its official name.
     codes : set[str]
         Sectors that may receive a FINESS CMP: the ANAP sectors no better

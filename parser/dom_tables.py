@@ -139,7 +139,7 @@ def add_dom(*, entries: list[dict], sectors: dict[str, dict]) -> set[str]:
     Parameters
     ----------
     entries : list[dict]
-        Commune entries of the data file (build_data.CommuneTable.entries),
+        Commune entries of the data file (guide_entries.CommuneTable.entries),
         whose overseas ones get one part each, e.g. ``{"label": "Le Tampon",
         "part": "", "a": "99G04", "c": "99I03", "page": 67, "pc": 68}``.
     sectors : dict[str, dict]
