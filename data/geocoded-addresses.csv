@@ -1018,11 +1018,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"1 rue Dubois Fontanelle, 38100 Grenoble",45.17165,5.74094,0.97,housenumber,Rue Dubois Fontanelle,38100,Grenoble,,38185
 38,"1 ter rue de la République, 38550 Le Péage-de-Roussillon",45.37628,4.79805,0.92,housenumber,Rue de la République,38550,Le Péage-de-Roussillon,,38298
 38,"1 ter rue de la République, 38550 Péage-de-Roussillon",45.37628,4.79805,0.87,housenumber,Rue de la République,38550,Le Péage-de-Roussillon,,38298
-38,"1 ter, rue de la Republique, 38550 Le Péage-de-Roussillon",45.37628,4.79805,0.92,housenumber,Rue de la République,38550,Le Péage-de-Roussillon,,38298
 38,"1, rue Charles Berty, 38380 Saint-Laurent-du-Pont",45.38811,5.72990,0.96,housenumber,rue Charles Berty,38380,Saint-Laurent-du-Pont,,38412
 38,"1, rue Dr Calmette, 38130 Échirolles",45.14107,5.71757,0.65,housenumber,Allée Docteur Calmette,38130,Échirolles,,38151
 38,"1, rue d'Auvergne, 38130 Échirolles",45.15461,5.71655,0.96,housenumber,Rue d'Auvergne,38130,Échirolles,,38151
 38,"10 Avenue du Grand Tissage, 38300 Bourgoin-Jallieu",45.59101,5.27533,0.96,housenumber,Avenue du Grand Tissage,38300,Bourgoin-Jallieu,,38053
+38,"10 avenue du Grand Tissage, 38300 Bourgoin-Jallieu",45.59101,5.27533,0.96,housenumber,Avenue du Grand Tissage,38300,Bourgoin-Jallieu,,38053
 38,"10, avenue du Grand Tissage, 38300 Bourgoin-Jallieu",45.59101,5.27533,0.96,housenumber,Avenue du Grand Tissage,38300,Bourgoin-Jallieu,,38053
 38,"10, rue Stalingrad, 38430 Moirans",45.32650,5.56699,0.79,street,Rue de Stalingrad,38430,Moirans,,38239
 38,"10, rue du Breuil, 38450 Vif",45.05461,5.66603,0.96,housenumber,Rue du Breuil,38450,Vif,,38545
@@ -1049,6 +1049,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"270 chemin des Reys, 38380 Saint-Laurent-du-Pont",45.38782,5.74178,0.96,housenumber,Chemin des Reys,38380,Saint-Laurent-du-Pont,,38412
 38,"276, rue de Belledonne, 38520 Le Bourg-d'Oisans",45.05932,6.03089,0.95,housenumber,Rue de Belledonne,38520,Le Bourg-d'Oisans,,38052
 38,"3 avenue Charles-Gabriel Pravaz, 38480 Pont-de-Beauvoisin",45.53505,5.67081,0.81,housenumber,Av Dr Charles Gabriel Pravaz,38480,Le Pont-de-Beauvoisin,,38315
+38,"3 rue de la gare, 38120 Saint-Égrève",45.23444,5.67547,0.96,housenumber,rue de la gare,38120,Saint-Égrève,,38382
 38,"3 rue du Marché Vieux, 38460 Crémieu",45.72644,5.25390,0.96,housenumber,Rue du Marché Vieux,38460,Crémieu,,38138
 38,"3, rue de la Gare, 38120 Saint-Égrève",45.23444,5.67547,0.96,housenumber,rue de la gare,38120,Saint-Égrève,,38382
 38,"3, rue de la Gare, Cs 20100, 38120 Saint-Égrève",45.23444,5.67547,0.96,housenumber,rue de la gare,38120,Saint-Égrève,,38382
@@ -1079,7 +1080,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"78, rue de la Republique, 38090 Villefontaine",45.61214,5.15408,0.83,housenumber,Avenue de la Republique,38090,Villefontaine,,38553
 38,"8 impasse Ambroise Croizat, 38090 Villefontaine",45.61043,5.15968,0.96,housenumber,Impasse Ambroise Croizat,38090,Villefontaine,,38553
 38,"8, place du Cn de la Resistance, 38400 Saint-Martin-d'Hères",45.18482,5.75402,0.75,street,Place Conseil De La Resistance,38400,Saint-Martin-d'Hères,,38421
-38,"840, route de la Batie, 38110 Saint-Clair-de-la-Tour",45.58265,5.50063,0.95,housenumber,Route de la Batie,38110,Saint-Clair-de-la-Tour,,38377
+38,840 route de la Bâtie 38110 Saint-Clair-de-la-Tour,45.58265,5.50063,0.95,housenumber,Route de la Batie,38110,Saint-Clair-de-la-Tour,,38377
 38,"9 rue Claude Contamin, 38110 La Tour-du-Pin",45.56675,5.44154,0.96,housenumber,Rue Claude Contamin,38110,La Tour-du-Pin,,38509
 38,"9, rue Auguste Ravier, 38510 Morestel",45.67732,5.46886,0.77,housenumber,Rue François Auguste Ravier,38510,Morestel,,38261
 38,"9, rue des Carmes, 38200 Vienne",45.52562,4.87667,0.96,housenumber,Rue des Carmes,38200,Vienne,,38544
@@ -1088,6 +1089,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"96 rue Sadi Carnot, 38140 Rives",45.35137,5.50116,0.96,housenumber,Rue Sadi Carnot,38140,Rives,,38337
 38,"Boulevard Michel Servet, 38200 Vienne",45.51831,4.86892,0.96,street,Boulevard Michel Servet,38200,Vienne,,38544
 38,Boulevard de la Chantourne 38700 La Tronche,45.19788,5.74916,0.96,street,Boulevard de la Chantourne,38700,La Tronche,,38516
+38,"Pôle Santé, 19 rue Centrale, 38230 Pont-de-Chéruy",45.75106,5.17355,0.96,housenumber,Rue Centrale,38230,Pont-de-Chéruy,,38316
 38,"Rue des Frères Lumière, 38200 Vienne",45.51241,4.91726,0.95,street,Rue des Frères Lumière,38200,Vienne,,38544
 38,"Rue des Frères Lumière, ZA du Château Malissol, 38200 Vienne",45.51241,4.91726,0.59,street,Rue des Frères Lumière,38200,Vienne,,38544
 39,"15 Place de Verdun, Bâtiment Le Président - 3ième étage, 39000 Lons le Saunier",46.67429,5.55925,0.54,housenumber,Place de Verdun,39000,Lons-le-Saunier,,39300

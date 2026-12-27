@@ -139,6 +139,18 @@
     "file": "chai-lemperiere-fontanil-adultes-2026.html",
     "keep_finess": true
   },
+  "sante-fr-dspp-saint-egreve": {
+    "doc": "sante-fr-dspp-saint-egreve: transcribed_cmps.py (Isère, web page, keep_finess).",
+    "note": "Santé.fr (ROR) page of the DSPP of the CH Alpes-Isère in Saint-Égrève, without sector code (38G08 and 38I04 in FINESS). Its phone is the number of the Saint-Égrève site on the CH home page, hence a switchboard. keep_finess.",
+    "name": "Fiche « Dspp (dispositif soutien psy precarite) », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, DSPP (dispositif de soutien psychologique précarité) de Saint-Égrève",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-egreve/dspp-dispositif-soutien-psy-precarite/dspp-dispositif-soutien-psy-precarite",
+    "archive_pending": true,
+    "sha256": "626fe9f1f18653b3bea0694d8b984ca4804ab95effc31c007b7338c6a57f3439",
+    "file": "sante-fr-dspp-saint-egreve-2026.html",
+    "keep_finess": true
+  },
   "chai-voiron-adultes": {
     "doc": "chai-voiron-adultes: transcribed_cmps.py (Isère, web page, keep_finess).",
     "name": "Page « CMP / CATTG adultes Voiron » (unités de soins), CH Alpes-Isère, août 2026",
@@ -233,6 +245,18 @@
     "pinned": "archive",
     "sha256": "88b013a474c4e768e4eafd33b9b0266fff9fab17260908b9d205a9a3c05fde17",
     "file": "chai-cmpea-rives-2026.html",
+    "keep_finess": true
+  },
+  "chai-emiss-nord": {
+    "doc": "chai-emiss-nord: transcribed_cmps.py (Isère, web page, keep_finess).",
+    "note": "CH Alpes-Isère page of the EMISS secteur Nord (mobile team for the IME of the Nord-Isère), listed by FINESS in 38G11 and 38I05. keep_finess.",
+    "name": "Page « EMISS Secteur Nord, Équipe Mobile Interdisciplinaire Sanitaire et Sociale » (unités de soins), CH Alpes-Isère, consultée en décembre 2026",
+    "title": "CH Alpes-Isère, EMISS secteur Nord",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-alpes-isere.fr/unite-de-soins/emiss-secteur-nord-equipe-mobile-interdisciplinaire-sanitaire-et-sociale/",
+    "archive_pending": true,
+    "sha256": "c1359a51b3f3dfef1a3de578b9c547701f485670191eb639789e0998f6be5044",
+    "file": "chai-emiss-nord-2026.html",
     "keep_finess": true
   },
   "chai-cmpea-saint-laurent-du-pont": {
