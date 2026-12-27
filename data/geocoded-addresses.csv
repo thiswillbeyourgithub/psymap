@@ -387,7 +387,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 14,"270, rue des Acres, 14500 Vire Normandie",48.84133,-0.89611,0.97,housenumber,Rue des Acres,14500,Vire Normandie,Vire,14762
 14,"3, rue de Blon, 14500 Vire Normandie",48.83677,-0.87903,0.83,street,Ruelle de Blon,14500,Vire Normandie,Vaudry,14762
 14,"31, rue Montfiquet, 14400 Bayeux",49.28105,-0.70818,0.96,housenumber,Rue Montfiquet,14400,Bayeux,,14047
-14,"31, rue de Vire, 14260 Les Monts d'Aunay",49.01680,-0.63727,0.96,housenumber,Rue de Vire,14260,Les Monts d'Aunay,Aunay-sur-Odon,14027
 14,"35, route de Trouville, 14000 Caen",49.17579,-0.33425,0.88,street,Route de Trouville,14000,Caen,,14118
 14,"4 C chemin de Rocques, 14 100 Lisieux",49.15275,0.23002,0.82,housenumber,Chemin de Rocques,14100,Lisieux,,14366
 14,"4, rue Desvaux, 14500 Vire Normandie",48.83707,-0.88379,0.78,street,Rue Émile Desvaux,14500,Vire Normandie,Vire,14762
@@ -396,7 +395,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 14,"6 rue Elsa Triolet, 14460 Colombelles",49.20520,-0.29664,0.96,housenumber,Rue Elsa Triolet,14460,Colombelles,,14167
 14,"65, rue Gambetta, 14150 Ouistreham",49.27870,-0.25957,0.97,housenumber,Rue Gambetta,14150,Ouistreham,,14488
 14,"7 Rue Pierre Curie, 14160 Dives-sur-Mer",49.28210,-0.10183,0.95,housenumber,Rue Pierre Curie,14160,Dives-sur-Mer,,14225
-14,"7, avenue de Cambridge, 14200 Hérouville-Saint-Clair",49.21426,-0.35709,0.96,housenumber,Avenue de Cambridge,14200,Hérouville-Saint-Clair,,14327
+14,"7 avenue de Cambridge, CITIS, 14200 Hérouville-Saint-Clair",49.21426,-0.35709,0.86,housenumber,Avenue de Cambridge,14200,Hérouville-Saint-Clair,,14327
 14,"72 Boulevard Yves Guillou, 14000 Caen",49.17194,-0.38751,0.97,housenumber,Boulevard Yves Guillou,14000,Caen,,14118
 14,"8 Rue de Cherbourg, 14230 Isigny-sur-Mer",49.31681,-1.10319,0.96,housenumber,Rue de Cherbourg,14230,Isigny-sur-Mer,Isigny-sur-Mer,14342
 14,"80 boulevard Dunois, 14000 Caen",49.18518,-0.38592,0.97,housenumber,Boulevard Dunois,14000,Caen,,14118
@@ -406,6 +405,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 14,"9D rue Jules Ferry, 14270 Mézidon Vallée d'Auge",49.07166,-0.07499,0.96,housenumber,Rue Jules Ferry,14270,Mézidon Vallée d'Auge,Mézidon-Canon,14431
 14,"Centre hospitalier, 6 boulevard des Bercagnes, 14700 Falaise",48.89155,-0.20494,0.90,street,Boulevard des Bercagnes,14700,Falaise,,14258
 14,"La Haute Folie, 14200 Hérouville-Saint-Clair",49.19939,-0.34103,0.96,street,La Haute Folie,14200,Hérouville-Saint-Clair,,14327
+14,"Maison des services, 31 rue de Vire, 14260 Aunay-sur-Odon",49.01680,-0.63727,0.96,housenumber,Rue de Vire,14260,Les Monts d'Aunay,Aunay-sur-Odon,14027
 14,"boulevard de Bercagnes, 14700 Falaise",48.89155,-0.20494,0.88,street,Boulevard des Bercagnes,14700,Falaise,,14258
 14,"chemin de la Plane, 14600 Équemauville",49.39487,0.21236,0.73,street,Chemin de la Butte,14600,Équemauville,,14243
 14,"chemin du Gros Hetre, 14100 Lisieux",49.15276,0.24777,0.97,street,Chemin du Gros Hêtre,14100,Lisieux,,14366

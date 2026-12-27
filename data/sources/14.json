@@ -119,6 +119,29 @@
     "file": "epsm-caen-pole-pedopsychiatrie-2026.html",
     "keep_finess": true
   },
+  "ch-ab-cmpea-herouville": {
+    "doc": "ch-ab-cmpea-herouville, ch-ab-cmpea-aunay: transcribed_cmps.py (Calvados, web pages, keep_finess).",
+    "note": "Calvados, CH Aunay-Bayeux pages of its CMPEA, no sector named: Hérouville-Saint-Clair is in 14I01 alone and Les Monts d'Aunay in 14I04 alone on the ANAP map. The Bayeux CMPEA page gives the address and phone of its Santé.fr row, kept. The Hérouville page changed its phone in December 2026 (02 31 93 50 80 in the June 2026 capture, the newest): its December copy waits for a capture. FINESS units kept (keep_finess).",
+    "name": "Page « CMPEA Hérouville », site du Centre hospitalier Aunay-Bayeux, décembre 2026",
+    "title": "CH Aunay-Bayeux, CMPEA d'Hérouville-Saint-Clair",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-ab.fr/offre-de-soins/psychiatrie-de-lenfant-et-de-ladolescent/herouville/",
+    "archive_pending": true,
+    "sha256": "db83623293e2e9887234c9fe887b56750bb39d824e6c9de2a91e95cba594c31a",
+    "file": "ch-ab-cmpea-herouville-2026.html",
+    "keep_finess": true
+  },
+  "ch-ab-cmpea-aunay": {
+    "name": "Page « CMPEA Aunay », site du Centre hospitalier Aunay-Bayeux, mai 2026",
+    "title": "CH Aunay-Bayeux, CMPEA d'Aunay-sur-Odon",
+    "edition": "mai 2026",
+    "url": "https://www.ch-ab.fr/offre-de-soins/psychiatrie-de-lenfant-et-de-ladolescent/aunay/",
+    "archive": "https://web.archive.org/web/20260516112421id_/https://www.ch-ab.fr/offre-de-soins/psychiatrie-de-lenfant-et-de-ladolescent/aunay/",
+    "pinned": "archive",
+    "sha256": "f615f75bf2286e18aeca20ccfb230bd3795c16fb459c6425c9f8487d9574975f",
+    "file": "ch-ab-cmpea-aunay-2026.html",
+    "keep_finess": true
+  },
   "sante-fr-cmp-adultes-bayeux-14g05": {
     "note": "Santé.fr (ROR) pages with the sector code in their title, each confirming one structure of a sector FINESS alone gave so far: the other FINESS units of the sector stay listed after it (keep_finess). First phone of each page.",
     "name": "Fiche « CMP adultes du CH de Bayeux » (14G05), Santé.fr, mai 2026",
