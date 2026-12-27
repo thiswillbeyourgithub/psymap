@@ -360,6 +360,9 @@ def same_town(address: str, p: Position) -> bool:
     True
     >>> same_town("4 rue Pierre Julien, 26300 Montélirma", p)
     False
+    >>> from dataclasses import replace
+    >>> same_town("26 rue Jean Charcot au Havre", replace(p, city="Le Havre"))
+    True
     """
     towns = [compact(t) for t in (p.city, p.oldcity) if t]
     postcode, town = printed_town(address)
@@ -374,6 +377,8 @@ def same_town(address: str, p: Position) -> bool:
         # "7, Rue Nicolas Colbert, 58210": the postcode names the commune.
         return postcode == p.postcode
     printed = compact(address)
+    # "26 rue Jean Charcot au Havre": "au" is "à le", "aux" is "à les".
+    towns += [f"au{t[2:]}" for t in towns if t.startswith("le")] + [f"aux{t[3:]}" for t in towns if t.startswith("les")]
     # "54 Allée Daret", in a sector of the Landes: no town to check, only
     # an exact house number is trusted (the department is checked apart).
     return any(t in printed for t in towns) or (p.type == "housenumber" and p.score >= 0.8)

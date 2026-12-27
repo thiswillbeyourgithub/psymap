@@ -2531,9 +2531,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,"18, rue des Pres, 76400 Fécamp",49.75866,0.37368,0.97,housenumber,Rue des Pres,76400,Fécamp,,76259
 76,"19, avenue du President Coty, 76170 Lillebonne",49.51912,0.54400,0.68,housenumber,Avenue Rene Coty,76170,Lillebonne,,76384
 76,"19A Rue des cordelières 2ème étage - Appt 10, NEUFCHATEL EN BRAY (76270)",49.73176,1.44416,0.70,housenumber,Rue des Cordelières,76270,Neufchâtel-en-Bray,,76462
+76,2 rue de Dieppe au Havre,49.50744,0.17611,0.76,housenumber,Rue de Dieppe,76610,Le Havre,,76351
 76,"21 Rue Pasteur Apt. 17 - Résidence Foyer Soleil, Grand-Couronne",49.36173,1.00975,0.50,housenumber,Rue Pasteur,76530,Grand-Couronne,,76319
 76,"22 rue Edmond Labbé, YVETOT (76190)",49.61825,0.75065,0.91,housenumber,Rue Edmond Labbé,76190,Yvetot,,76758
 76,23 avenue Gambetta 76400 FECAMP,49.75902,0.37369,0.96,housenumber,Avenue Gambetta,76400,Fécamp,,76259
+76,26 rue Jean Charcot au Havre,49.49836,0.10215,0.79,housenumber,Rue Jean Charcot,76600,Le Havre,,76351
 76,"267 Rue aux Juifs, BUCHY (76750)",49.58372,1.35619,0.89,housenumber,Rue aux Juifs,76750,Buchy,Buchy,76146
 76,"26A cours Carnot, ELBEUF (76500)",49.28708,1.01289,0.91,housenumber,Cours Carnot,76500,Elbeuf,,76231
 76,"29, rue Pierre Mendes France, 76290 Montivilliers",49.52766,0.18388,0.83,housenumber,Avenue Pierre Mendès France,76290,Montivilliers,,76447
@@ -2545,8 +2547,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,4 rue Alexandre Dumas 76200 Dieppe,49.92592,1.06870,0.96,housenumber,Rue Alexandre Dumas,76200,Dieppe,,76217
 76,"4, rue Felix Faure, 76680 Saint-Saëns",49.67242,1.28413,0.95,housenumber,Rue Felix Faure,76680,Saint-Saëns,,76648
 76,"40 rue Colette, SAINT ETIENNE DU ROUVRAY (76800)",49.39805,1.06501,0.90,street,Rue Colette,76800,Saint-Étienne-du-Rouvray,,76575
+76,53 rue Pressensé au Havre,49.49671,0.15130,0.61,street,Rue de Pressensé,76600,Le Havre,,76351
 76,"55 Rue de la Paix, OISSEL (76350)",49.34032,1.09806,0.75,housenumber,Rue de la Paix,76350,Oissel-sur-Seine,,76484
+76,55 bis rue Gustave Flaubert au Havre,49.49818,0.11301,0.77,housenumber,Rue Gustave Flaubert,76600,Le Havre,,76351
 76,"575 Avenue du Maréchal Juin, BOIS GUILLAUME (76230)",49.46291,1.12173,0.92,housenumber,Avenue du Maréchal Juin,76230,Bois-Guillaume,,76108
+76,6 rue l'Enfant de Metz au Havre,49.50062,0.12330,0.69,housenumber,Rue Lanfant de Metz,76600,Le Havre,,76351
 76,"7, rue Edmond Spalikowski, 76690 Clères",49.59971,1.11048,0.95,housenumber,Rue Edmond Spalikowski,76690,Clères,,76179
 76,"76 Rue Léon Gambetta, 76210 Bolbec",49.56851,0.47069,0.97,housenumber,Rue Léon Gambetta,76210,Bolbec,,76114
 76,8 rue pierre Pocholle 76200 Dieppe,49.92651,1.08296,0.96,housenumber,Rue Pierre Pocholle,76200,Dieppe,,76217
@@ -2558,6 +2563,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,9 bis rue nationale 76460 Saint-Valery-en-Caux,49.86788,0.71349,0.83,street,Rue Nationale,76460,Saint-Valery-en-Caux,,76655
 76,9 rue de Verdun - 76260 EU,50.04804,1.42118,0.96,housenumber,Rue de Verdun,76260,Eu,,76255
 76,9 rue de Verdun 76260 EU,50.04804,1.42118,0.96,housenumber,Rue de Verdun,76260,Eu,,76255
+76,94 rue Desramé au Havre,49.52078,0.10222,0.76,housenumber,Rue Desramé,76620,Le Havre,,76351
 76,"Av du président kennedy, 76120 Le grand quevilly",49.43185,1.05949,0.64,street,Rue du President Kennedy,76140,Le Petit-Quevilly,,76498
 76,"Avenue du Président Kennedy, Le Grand Quevilly (76120)",49.40981,1.04385,0.95,municipality,,76120,Le Grand-Quevilly,,76322
 76,"Hôpital Pierre Janet, 47 rue de Tourneville 76600 Le Havre",49.50049,0.12232,0.98,housenumber,Rue de Tourneville,76600,Le Havre,,76351

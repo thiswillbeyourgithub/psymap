@@ -314,6 +314,19 @@
     "file": "ghh-annuaire-medical-2019.pdf",
     "keep_finess": true
   },
+  "ghh-psychiatrie-enfants-consultations-2019": {
+    "doc": "ghh-psychiatrie-enfants-consultations-2019: transcribed_cmps.py (Seine-Maritime, web page, keep_finess).",
+    "note": "Child psychiatry consultations page of the Groupe Hospitalier du Havre (« Dernière mise à jour le 28 novembre 2019 », Wayback capture January 2021). It names the heads of child sectors 76I06 and 76I05 and lists 8 CMPs without saying which sector each belongs to: the six in Le Havre (a commune split between 76I05 and 76I06 at the ANAP) are listed under both codes, like the adult CMP Est and Ouest; Futura (Lillebonne) is already the 76I06 CMP of the 2019 GHH directory. The page also lists Astrolabe (Fécamp) among the GHH child CMPs, while the ANAP puts Fécamp in 76I07: left in 76I07 (ghh-cmp-fecamp), question for the user. FINESS units kept (keep_finess).",
+    "name": "Page « Psychiatrie enfants, Consultations », Groupe Hospitalier du Havre, novembre 2019",
+    "title": "Groupe Hospitalier du Havre, psychiatrie enfants, consultations",
+    "edition": "novembre 2019",
+    "url": "https://www.ch-havre.fr/nos-offres-de-soins/psychiatrie/psychiatrie-enfants/consultations/",
+    "archive": "https://web.archive.org/web/20210126033523id_/https://www.ch-havre.fr/nos-offres-de-soins/psychiatrie/psychiatrie-enfants/consultations/",
+    "pinned": "archive",
+    "sha256": "8947ddfe3bf510a8747c8c78e03e68bc08fb66c76d956d769c7d0f58bd0f551f",
+    "file": "ghh-psychiatrie-enfants-consultations-2019.html",
+    "keep_finess": true
+  },
   "ch-dieppe-empp-2023": {
     "doc": "ch-dieppe-empp-2023: commune_checks.py (CH de Dieppe leaflet of the Equipe mobile psychiatrie précarité, « date de diffusion février 2023 », p1 « carte des secteurs » 11 and 12, which p2 names 76G11 and 76G12; the map is an image on a pre-2016 commune base, so the source is marked scanned: each current commune's centroid was projected on the map by an affine fit on 58 OCR-read labels and given the colour around it, communes with mixed colour or at the edge left out; data/commune-checks.csv).",
     "name": "Centre hospitalier de Dieppe",

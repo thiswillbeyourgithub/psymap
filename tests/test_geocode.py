@@ -65,6 +65,9 @@ def test_accept_refuses(change: dict, why: str) -> None:
          "street": "Rue Nicolas Colbert"},
         {"a": "Mairie - 11 place de la Mairie 16310 MONTEMBOEUF", "d": "16", "postcode": "16310",
          "city": "Montembœuf", "street": "Place de la Mairie"},
+        # No postcode, "au Havre" for Le Havre, house number below 0.8.
+        {"a": "26 rue Jean Charcot au Havre", "d": "76", "score": 0.79, "postcode": "76600",
+         "city": "Le Havre", "street": "Rue Jean Charcot", "citycode": "76351"},
         # Low score, but the street and the commune are printed word for word.
         {"a": "Centre de soins Parc Gentilly, Rue de la Coquille, 84700 Sorgues", "d": "84", "score": 0.41,
          "postcode": "84700", "city": "Sorgues", "street": "Rue de la Coquille", "citycode": "84129"},
