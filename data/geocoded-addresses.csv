@@ -880,6 +880,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 33,"9 avenue Comberlin, 33210 Langon",44.54881,-0.25551,0.87,housenumber,Avenue de Comberlin,33210,Langon,,33227
 33,"9 avenue de Comberlin, 33210 Langon",44.54881,-0.25551,0.96,housenumber,Avenue de Comberlin,33210,Langon,,33227
 33,"Bâtiment du Conseil Général, 10 avenue Pierre Wiehn, 33600 Pessac",44.80171,-0.63142,0.97,housenumber,Avenue Pierre Wiehn,33600,Pessac,,33318
+33,"Centre Hospitalier de Cadillac, 26 route de Branne, 33410 Cadillac",44.63980,-0.31459,0.65,street,Route de Branne,33410,Cadillac-sur-Garonne,,33081
 33,"Place Aristide Briand, 33480 Castelnau de Médoc",45.02742,-0.79831,0.96,street,Place Aristide Briand,33480,Castelnau-de-Médoc,,33104
 33,"Pôle Santé, 12 avenue Arthur Rimbaud 33400 Talence",44.79070,-0.58822,0.96,housenumber,Avenue Arthur Rimbaud,33400,Talence,,33522
 33,"Résidence ""Le Pigeonnier"" 2, place du Chamoine Patry, 33610 Cestas",44.74108,-0.68653,0.52,housenumber,Place Chanoine Patry,33610,Cestas,,33122

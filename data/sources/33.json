@@ -386,6 +386,16 @@
     "sha256": "ea65eb1f4656ee8f4710646a71cfe536c5b48f0ba63f6d5b080fde66f813ed13",
     "file": "ch-cadillac-cmpea-cadillac-2024.pdf"
   },
+  "ch-cadillac-umpj33-2025": {
+    "note": "Leaflet of the UMPJ-33 (unité médico-psychologique judiciaire, court-ordered care for adults of the whole department, run with the CH Charles Perrens), page 1: its single secretariat 05 56 56 39 33 and its Cadillac antenna, 26 route de Branne, at the CH de Cadillac. It names no sector: the antenna stays in 33G15, where FINESS (330068172, standard 05 56 76 54 54) places it.",
+    "name": "Plaquette « UMPJ-33, Unité médico-psychologique judiciaire », CH de Cadillac, avril 2025",
+    "title": "CH de Cadillac, plaquette UMPJ-33",
+    "edition": "avril 2025",
+    "url": "https://www.ch-cadillac.fr/sites/default/files/2026-10/plaquette_umpj33_avril_2025.pdf",
+    "archive_pending": true,
+    "sha256": "5268ccd0035161a966d6916e5fb3bef30a650e2ff1b1ff496fdb2a5057207ce1",
+    "file": "ch-cadillac-umpj33-2025.pdf"
+  },
   "dac33-cmp-lesparre": {
     "name": "Dispositif d'appui à la coordination de la Gironde",
     "title": "Annuaire DAC 33 : CMP LESPARRE",
