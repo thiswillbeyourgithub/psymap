@@ -96,17 +96,21 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 04,"7061, rue du Dr Casimir Caire, FORCALQUIER, 04300",43.96082,5.77737,0.67,street,Avenue du Docteur Casimir Caire,04300,Forcalquier,,04088
 04,"766, chemin du Bac, ORAISON, 04700",43.92245,5.91141,0.96,housenumber,Chemin du Bac,04700,Oraison,,04143
 04,"83, boulevard Victor Hugo, DIGNE-LES-BAINS, 04000",44.10005,6.23154,0.97,housenumber,Boulevard Victor Hugo,04000,Digne-les-Bains,,04070
+04,Banon,44.02718,5.63962,0.94,municipality,,04150,Banon,,04018
 04,"Boulevard des Tilleuls, LES MÉES, 04190",44.03042,5.97776,0.96,street,Boulevard des Tilleuls,04190,Les Mées,,04116
+04,Castellane,42.36942,9.49371,0.94,street,Castellane,20230,San-Nicolao,,2B313
 04,"Centre Socio-Culturel La Cordelière, FORCALQUIER, 04300",43.95931,5.78169,0.48,street,Place des Cordeliers,04300,Forcalquier,,04088
 04,"EHPAD SRR Korian le Verdon, route de Riez, GRÉOUX-LES-BAINS, 04800",,,0.00,,,,,,
 04,"Hôpital local, 8, rue Maurin, BARCELONNETTE, 04400",44.38750,6.64954,0.95,housenumber,Rue Maurin,04400,Barcelonnette,,04019
+04,Oraison,43.90067,5.91554,0.94,municipality,,04700,Oraison,,04143
 04,"Place de l'Hôtel de Ville (dans les locaux de la mairie), VILLENEUVE, 04180",43.88875,5.86482,0.44,street,Place de la Ricaude,04180,Villeneuve,,04242
 04,"Rue de l'Ancienne Maternité, Site Romieu, DIGNE-LES-BAINS, 04000",,,0.00,,,,,,
 04,"Rue de l'Eden, Le Manuesca, 3e étage, MANOSQUE, 04100",43.82654,5.79024,0.95,municipality,,04100,Manosque,,04112
 04,"SEYNE, 04140",44.34362,6.36867,0.94,municipality,,04140,Seyne,,04205
 04,"ST ANDRÉ LES ALPES, 04170",43.95834,6.50604,0.77,municipality,,04170,Saint-André-les-Alpes,,04173
+04,Saint-André-les-Alpes,43.95834,6.50604,0.94,municipality,,04170,Saint-André-les-Alpes,,04173
+04,Seyne-les-Alpes,44.34363,6.36761,0.44,locality,,04140,Seyne,,04205
 04,"Site Romieu, rue de l'Ancienne Maternité, DIGNE-LES-BAINS, 04000",,,0.00,,,,,,
-04,"Vallée de la Blanche, SEYNE-LES-ALPES, 04140",45.01146,6.12484,0.59,street,Rue de la Vallée-blanche,38860,Les Deux Alpes,Mont-de-Lans,38253
 04,Villa Meineri,49.69453,0.34337,0.34,street,Rue Menetti Villa,76400,Maniquerville,,76406
 04,Zone artisanale les Blâches Gombert 04160 Château-Arnoux,44.07875,6.00275,0.58,locality,,04160,Château-Arnoux-Saint-Auban,,04049
 04,"Zone commerciale Nord, 3, allée des Érables, SISTERON, 04200",44.23804,5.90880,0.96,housenumber,Allée des Érables,04200,Sisteron,,04209

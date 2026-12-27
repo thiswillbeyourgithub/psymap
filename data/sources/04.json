@@ -53,5 +53,28 @@
     "pinned": "archive",
     "sha256": "68df1d732a6901211f13cbb84685aed1101809adb1122ea73d7e3df005083727",
     "file": "ght04-psychiatrie-adulte-2026.html"
+  },
+  "ght04-carte-psychiatrie-adulte": {
+    "doc": "ght04-carte-psychiatrie-adulte, ght04-carte-pedopsychiatrie: transcribed_cmps.py (Alpes-de-Haute-Provence, maps of the CMPs of 04G01, 04G02 and 04I01, phones and towns only, no street).",
+    "note": "Undated Canva map (PDF metadata: 25 November 2026), dated by its upload folder wp-content/uploads/2026/12. Its CMP list is headed « Secteur Nord » (04G01 in the ANAP) and « Secteur Sud » (04G02); the antennas are listed apart, without sector, and the map splits the department by an unlabelled dotted line (visual reading). Seyne-les-Alpes is printed with 04 92 35 01 02, Barcelonnette with 07 72 25 67 12 (the 2025 ARS guide gives that one to both).",
+    "name": "Carte « La psychiatrie générale dans les Alpes-de-Haute-Provence », CH de Digne-les-Bains (GHT 04), PDF non daté mis en ligne en décembre 2026",
+    "title": "GHT 04, carte de la psychiatrie générale",
+    "edition": "mise en ligne en décembre 2026",
+    "url": "https://www.ght04.fr/wp-content/uploads/2026/12/psychiatrie-adulte-carte-des-structures.pdf",
+    "archive": "https://web.archive.org/web/20261227064738id_/https://www.ght04.fr/wp-content/uploads/2026/12/psychiatrie-adulte-carte-des-structures.pdf",
+    "pinned": "archive",
+    "sha256": "53406fcabf8d81aa1dc088c3250cb183181732341aae233eb28283465ca38671",
+    "file": "ght04-carte-psychiatrie-adulte-2026.pdf"
+  },
+  "ght04-carte-pedopsychiatrie": {
+    "note": "Undated Canva map (PDF metadata: 25 November 2026), dated by its upload folder wp-content/uploads/2026/11. The CMPEA-CATTG antennas are listed in two columns, « Secteur Nord » with 04 92 30 18 89 and « Secteur Sud » with 04 92 72 60 46 (the Manosque CMPEA number); the split is checked on the rendered page (visual reading). The Nord number differs by one digit from the Digne CMPEA (04 92 30 19 89), which the 2024 flyer and the 2025 ARS guide give to the Nord antennas: probably a misprint, so the Nord antennas (Sisteron, Château-Arnoux, Saint-André, Seyne) get no row from this map.",
+    "name": "Carte « La pédopsychiatrie dans les Alpes-de-Haute-Provence », CH de Digne-les-Bains (GHT 04), PDF non daté mis en ligne en novembre 2026",
+    "title": "GHT 04, carte de la pédopsychiatrie",
+    "edition": "mise en ligne en novembre 2026",
+    "url": "https://www.ght04.fr/wp-content/uploads/2026/11/pedopsychiatrie-carte-structures-04.pdf",
+    "archive": "https://web.archive.org/web/20261227064742id_/https://www.ght04.fr/wp-content/uploads/2026/11/pedopsychiatrie-carte-structures-04.pdf",
+    "pinned": "archive",
+    "sha256": "6d28bbb67998ee938c7aff9ab80bcce5505f3169c49757f254b7adbbcb4dab3b",
+    "file": "ght04-carte-pedopsychiatrie-2026.pdf"
   }
 }
