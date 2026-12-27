@@ -74,6 +74,17 @@
     "sha256": "f1b501622c2159a13cc33c3dc9f33dc67ee16462cc1b305a6ad547fabcac8380",
     "file": "sante-fr-thiers-hopital-de-jour-2026.html"
   },
+  "ch-thiers-cmpea": {
+    "note": "Puy-de-Dôme, CH de Thiers, page of its three child CMPs (Ambert, Cournon d'Auvergne, Thiers), no sector named: the CH de Thiers child sector is 63I01, which alone covers Ambert and Cournon-d'Auvergne on the ANAP map. The Thiers CMP keeps its Santé.fr row (same address and phone). The site only answers over http; the capture is pinned under the https URL. Web page.",
+    "name": "Page « Psychiatrie infanto-juvénile » (CMPEA), site du Centre hospitalier de Thiers, août 2026",
+    "title": "CH de Thiers, centres médico-psychologiques pour enfants et adolescents",
+    "edition": "août 2026",
+    "url": "https://www.ch-thiers.fr/index.asp?id=56",
+    "archive": "https://web.archive.org/web/20260812030053id_/https://www.ch-thiers.fr/index.asp?id=56",
+    "pinned": "archive",
+    "sha256": "d08605f096820e43b4bc97086cd1e1e5a2cb57d0bf4878721e0eac529adf6e2e",
+    "file": "ch-thiers-cmpea-2026.html"
+  },
   "chsm-clermont-ou-consulter": {
     "doc": "chsm-clermont-ou-consulter: transcribed_cmps.py (Puy-de-Dôme, web page).",
     "note": "Puy-de-Dôme, CH Sainte-Marie de Clermont-Ferrand, page « où consulter », sans code de secteur. Seuls les CMP hors de Clermont-Ferrand (ville partagée entre cinq secteurs) sont repris, avec le code du secteur de leur commune : Youx (63G03), Riom (63G05, 63I02), Issoire (63G06), Saint-Éloy (63I02). Web page.",

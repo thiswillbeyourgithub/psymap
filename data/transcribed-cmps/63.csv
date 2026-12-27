@@ -6,8 +6,10 @@ chu-clermont-pedopsy,0,63I03,Consultations et hôpitaux de jour enfants et adole
 chu-clermont-pedopsy,0,63I03,CMP Issoire,"66 avenue Antonin Gaillard, 63500 Issoire",04 73 55 01 36,
 sante-fr-thiers-consultation-psychiatrie,0,63G01,Consultation psychiatrie adulte du CH de Thiers,"Route du Fau, 63300 Thiers",04 73 51 10 72 / 04 73 51 10 00,Seule consultation de psychiatrie adulte du CH de Thiers sur Santé.fr ; 04 73 51 10 00 est le standard.
 sante-fr-thiers-consultation-pedopsychiatrie,0,63I01,Consultation pédopsychiatrie du CH de Thiers,"Route du Fau, 63300 Thiers",04 73 51 12 90,
+ch-thiers-cmpea,0,63I01,CMPEA d'Ambert (CH de Thiers),"9 Place Les Chazeaux, 63600 Ambert",04 73 82 24 26,Page sans secteur ; Ambert n'est couverte que par 63I01 (carte ANAP).
+ch-thiers-cmpea,0,63I01,CMPEA de Cournon-d'Auvergne (CH de Thiers),"35 rue du commerce, 63 800 Cournon",04 73 51 12 82,Page sans secteur ; Cournon-d'Auvergne n'est couverte que par 63I01 (carte ANAP).
 sante-fr-thiers-hopital-de-jour,0,63G01,Hôpital de jour psychiatrie du CH de Thiers,"Route du Fau, 63300 Thiers",04 73 51 10 00,Numéro du standard de l'hôpital.
-chsm-clermont-ou-consulter,0,63G03,Centre médico-psychologique Youx Nord,Cité de Montjoie 63700 YOUX,04 73 85 46 03,Page sans secteur ; code du secteur de la commune (carte ANAP). FINESS place le CMP et le CATTP au 24 rue du Muguet.
+chsm-clermont-ou-consulter,0,63G03,Centre médico-psychologique Youx Nord,Cité de Montjoie 63700 YOUX,04 73 85 46 03,"Page sans secteur ; code du secteur de la commune (carte ANAP). FINESS place le CMP et le CATTP au 24 rue du Muguet. Le livret d'accueil du CH Sainte-Marie de septembre 2026 (sans téléphone) donne « CMP + CATTG Youx, 1 rue du Muguet, 63700 Youx »."
 chsm-clermont-ou-consulter,0,63G05,Centre médico-psychologique Riom Nord,5 bis avenue Antoine Caux 63200 RIOM,04 73 38 36 27,Page sans secteur ; code du secteur de la commune (carte ANAP).
 chsm-clermont-ou-consulter,0,63G06,Centre médico-psychologique Issoire Sud,7 boulevard André Malraux 63500 ISSOIRE,04 73 89 21 07,Page sans secteur ; code du secteur de la commune (carte ANAP).
 chsm-clermont-ou-consulter,0,63I02,Centre médico-psychologique Riom – Pédo Psy,2 bis rue Eugène Gilbert 63200 RIOM,04 73 33 16 96,Page sans secteur ; code du secteur de la commune (carte ANAP).
