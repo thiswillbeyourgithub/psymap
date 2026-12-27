@@ -102,6 +102,8 @@ STREET_TYPES = set(
     "rue avenue boulevard place chemin route impasse allee quai cours square residence cite lotissement "
     "voie passage faubourg sentier parvis esplanade promenade traverse montee".split()
 )
+# Named housing estates rather than streets.
+ESTATES = {"residence", "lotissement", "cite"}
 GENERIC = STREET_TYPES | set(
     "quartier zone zac za lieu dit hameau rond point le la les de du des d l et a au aux en sur sous ancien ancienne "
     "saint sainte docteur general marechal president professeur".split()
@@ -213,22 +215,43 @@ def query_text(address: str) -> str:
     '21, rue Thiers, 88000, Epinal'
     >>> query_text("Muzillac (56190), 3 rue du Stade")
     'Muzillac (56190), 3 rue du Stade'
+    >>> query_text("Mairie d'Eauze - Place de la République -BP 20 - 32800 EAUZE")
+    'Place de la République, 32800 EAUZE'
+    >>> query_text("Rue de l'Eden, Le Manuesca, 3e étage, MANOSQUE, 04100")
+    "Rue de l'Eden, Le Manuesca, 04100 MANOSQUE"
     >>> query_text("Service Lebovici - CH Lens - 99, route de la Bassée (Entrée rue Auguste Lefebvre), 62307 Lens")
     '99, route de la Bassée, 62307 Lens'
     """
     text = without_asides(BOX_RE.sub("", address))
-    parts = [p.strip() for p in re.split(r",|\s[-–]\s", text)]
+    # "-BP 20 - 32800 EAUZE" leaves "- 32800 EAUZE".
+    parts = [p.strip(" -–") for p in re.split(r",|\s[-–]\s", text)]
     parts = [p for p in parts if p]
     # A postcode printed after its town: put it back in front.
     if len(parts) > 1 and POSTCODE_RE.fullmatch(parts[-1]):
         parts[-2:] = [f"{parts[-1]} {parts[-2]}"]
-    # The first segment with a digit is the street number or the postcode:
+    # Floors and buildings go first, so that the "3" of "3e étage" is not
+    # taken for a house number below.
+    parts = [q for q in map(_without_noise, parts) if q] or parts
+    # The first segment with a digit holds the street number or the postcode:
     # what comes before is a name, unless it is the street itself ("Place
     # Charles de Gaulle" followed by the postcode).
     first = next((i for i, p in enumerate(parts) if re.search(r"\d", p)), 0)
-    if first and not POSTCODE_RE.fullmatch(parts[first].split()[0]):
-        parts = parts[first:]
-    parts = [p for p in parts if POSTCODE_RE.search(p) or not NOISE_RE.match(p)] or parts
+    if first:
+        names = [bool(set(words(p)) & STREET_TYPES) for p in parts]
+        # The segments naming a street right before the last one before
+        # `first` ("route d'Arca, Res. Sampiero").
+        start = max((i for i in range(first) if names[i]), default=None)
+        while start and names[start - 1]:
+            start -= 1
+        if not POSTCODE_RE.fullmatch(re.search(r"\d+", parts[first]).group()):
+            parts = parts[first:]
+        # A postcode with no street in its segment: the street has no number
+        # and comes before it ("Mairie d'Eauze - Place de la République -
+        # 32800 EAUZE", "avenue Jean Nicoli - Dispensaire 20250 Corte").
+        elif start is not None and not names[first]:
+            parts = parts[start:]
+        elif not POSTCODE_RE.fullmatch(parts[first].split()[0]):
+            parts = parts[first:]
     # What follows the town is a building or a door too, unless the town
     # comes first ("Muzillac (56190), 3 rue du Stade") or the postcode stands
     # alone before it ("21, rue Thiers, 88000, Epinal").
@@ -236,6 +259,25 @@ def query_text(address: str) -> str:
     if town:
         parts = parts[: town + 1 + bool(POSTCODE_RE.fullmatch(parts[town]))]
     return ", ".join(parts)[:MAX_QUERY]
+
+
+def _without_noise(part: str) -> str:
+    """
+    A segment of an address without the building, floor or door it
+    names: empty, or the street it also names ("Immeuble Futura rue
+    Degenestais"), but not the street of an entrance ("Entrée rue X").
+    A segment with the postcode stays whole.
+
+    Examples
+    --------
+    >>> _without_noise("Immeuble Futura rue Degenestais"), _without_noise("2ème étage"), _without_noise("Entrée rue X")
+    ('rue Degenestais', '', '')
+    """
+    if POSTCODE_RE.search(part) or not NOISE_RE.match(part):
+        return part
+    w = part.split()
+    street = next((i for i, x in enumerate(w) if set(words(x)) & STREET_TYPES), None)
+    return " ".join(w[street:]) if street and not words(part)[0].startswith("entr") else ""
 
 
 def without_asides(address: str) -> str:
@@ -327,9 +369,20 @@ def same_street(address: str, street: str) -> bool:
 
     >>> same_street("1, rue Sainte-Anne, 30000 Nîmes", "Rue Jeanne d'Arc")
     False
+
+    A housing estate is not the street the address names (the geocoder
+    does not know the place Micheli of Ghisonaccia).
+
+    >>> same_street("Place Micheli, 20240 Ghisonaccia", "Résidence San Michele")
+    False
+    >>> same_street("25 les Hautes Plaines, 91940 Les Ulis", "Residence les Hautes Plaines")
+    True
     """
     distinctive = distinctive_words(street)
     printed = words(address)
+    kind = words(street)[:1]
+    if kind and kind[0] in ESTATES and kind[0] not in printed and set(printed) & (STREET_TYPES - ESTATES):
+        return False
 
     def found(word: str) -> bool:
         return any(

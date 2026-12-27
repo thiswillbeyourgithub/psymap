@@ -58,6 +58,9 @@ MOZART = Position(
         ({"a": "Locminé (56500), zone artisanale de Kerjean", "d": "56", "postcode": "56500",
           "city": "Évellys", "citycode": "56144", "street": "Zone artisanale de Kerivan",
           "score": 0.61, "type": "street"}, "other commune, town before its postcode"),
+        ({"a": "Place Micheli - Centre ville 20240 Ghisonaccia", "d": "2B", "postcode": "20240",
+          "city": "Ghisonaccia", "citycode": "2B123", "street": "Résidence San Michele", "score": 0.54,
+          "type": "street"}, "housing estate for a square"),
     ],
 )
 def test_accept_refuses(change: dict, why: str) -> None:
@@ -103,6 +106,15 @@ def test_accept_keeps(change: dict) -> None:
         # A bracket naming the entrance: the geocoder answered its street.
         ("Service Lebovici - CH Lens - 99, route de la Bassée (Entrée rue Auguste Lefebvre), 62307 Lens cedex",
          "99, route de la Bassée, 62307 Lens"),
+        # A street with no number, before the postcode.
+        ("Mairie d'Eauze - Place de la République -BP 20 - 32800 EAUZE", "Place de la République, 32800 EAUZE"),
+        ("avenue Jean Nicoli - Dispensaire 20250 Corte", "avenue Jean Nicoli, Dispensaire 20250 Corte"),
+        ("Avenue du Président Kennedy, Le Grand Quevilly (76120)",
+         "Avenue du Président Kennedy, Le Grand Quevilly (76120)"),
+        ("Rue de l'Eden, Le Manuesca, 3e étage, MANOSQUE, 04100", "Rue de l'Eden, Le Manuesca, 04100 MANOSQUE"),
+        ("Immeuble Futura rue Degenestais - 76170 Lillebonne", "rue Degenestais, 76170 Lillebonne"),
+        # The name before the street goes.
+        ("Château Prost, Place du Château, 21130 Auxonne", "Place du Château, 21130 Auxonne"),
     ],
 )
 def test_query_text(address: str, query: str) -> None:

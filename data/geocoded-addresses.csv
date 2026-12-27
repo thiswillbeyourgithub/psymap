@@ -100,17 +100,17 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 04,"Boulevard des Tilleuls, LES MÉES, 04190",44.03042,5.97776,0.96,street,Boulevard des Tilleuls,04190,Les Mées,,04116
 04,Castellane,42.36942,9.49371,0.94,street,Castellane,20230,San-Nicolao,,2B313
 04,"Centre Socio-Culturel La Cordelière, FORCALQUIER, 04300",43.95931,5.78169,0.48,street,Place des Cordeliers,04300,Forcalquier,,04088
-04,"EHPAD SRR Korian le Verdon, route de Riez, GRÉOUX-LES-BAINS, 04800",,,0.00,,,,,,
+04,"EHPAD SRR Korian le Verdon, route de Riez, GRÉOUX-LES-BAINS, 04800",43.75725,5.91135,0.95,street,Route de Riez,04800,Gréoux-les-Bains,,04094
 04,"Hôpital local, 8, rue Maurin, BARCELONNETTE, 04400",44.38750,6.64954,0.95,housenumber,Rue Maurin,04400,Barcelonnette,,04019
 04,Oraison,43.90067,5.91554,0.94,municipality,,04700,Oraison,,04143
 04,"Place de l'Hôtel de Ville (dans les locaux de la mairie), VILLENEUVE, 04180",43.88875,5.86482,0.44,street,Place de la Ricaude,04180,Villeneuve,,04242
 04,"Rue de l'Ancienne Maternité, Site Romieu, DIGNE-LES-BAINS, 04000",,,0.00,,,,,,
-04,"Rue de l'Eden, Le Manuesca, 3e étage, MANOSQUE, 04100",43.82654,5.79024,0.95,municipality,,04100,Manosque,,04112
+04,"Rue de l'Eden, Le Manuesca, 3e étage, MANOSQUE, 04100",43.83164,5.78431,0.67,street,Rue de l'Eden,04100,Manosque,,04112
 04,"SEYNE, 04140",44.34362,6.36867,0.94,municipality,,04140,Seyne,,04205
 04,"ST ANDRÉ LES ALPES, 04170",43.95834,6.50604,0.77,municipality,,04170,Saint-André-les-Alpes,,04173
 04,Saint-André-les-Alpes,43.95834,6.50604,0.94,municipality,,04170,Saint-André-les-Alpes,,04173
 04,Seyne-les-Alpes,44.34363,6.36761,0.44,locality,,04140,Seyne,,04205
-04,"Site Romieu, rue de l'Ancienne Maternité, DIGNE-LES-BAINS, 04000",,,0.00,,,,,,
+04,"Site Romieu, rue de l'Ancienne Maternité, DIGNE-LES-BAINS, 04000",44.09243,6.23717,0.77,street,Rue de l'Ancienne Mairie,04000,Digne-les-Bains,,04070
 04,Villa Meineri,49.69453,0.34337,0.34,street,Rue Menetti Villa,76400,Maniquerville,,76406
 04,Zone artisanale les Blâches Gombert 04160 Château-Arnoux,44.07875,6.00275,0.58,locality,,04160,Château-Arnoux-Saint-Auban,,04049
 04,"Zone commerciale Nord, 3, allée des Érables, SISTERON, 04200",44.23804,5.90880,0.96,housenumber,Allée des Érables,04200,Sisteron,,04209
@@ -221,7 +221,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 10,"9 bis Place de l’Eglise, 10110 Bar-sur-Seine",48.11520,4.37478,0.82,street,Place De L Eglise,10110,Bar-sur-Seine,,10034
 10,"90 Avenue Pasteur, 10000 Troyes",48.30227,4.06347,0.98,housenumber,Avenue Pasteur,10000,Troyes,,10387
 10,"rue Gaston Checq, 10200 Bar-sur-Aube",48.23222,4.71555,0.88,street,Rue Gaston Cheq,10200,Bar-sur-Aube,,10033
-10,"Église Saint-Martin, rue Arago, 10100 Romilly-sur-Seine",48.51923,3.72437,0.61,street,Rue Arago,10100,Romilly-sur-Seine,,10323
+10,"Église Saint-Martin, rue Arago, 10100 Romilly-sur-Seine",48.51923,3.72437,0.96,street,Rue Arago,10100,Romilly-sur-Seine,,10323
 11,"1 Boulevard Marcou, 11000 Carcassonne",43.21049,2.34677,0.97,housenumber,Boulevard Marcou,11000,Carcassonne,,11069
 11,1 rue Simon Castan à Narbonne,43.18524,2.99683,0.91,housenumber,Rue Simon Castan,11100,Narbonne,,11262
 11,"12, rue Henri Dunant à Narbonne",43.17980,2.99803,0.81,street,Rue Henri Dunant,11100,Narbonne,,11262
@@ -529,7 +529,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 21,"8 avenue de la Concorde, 21000 Dijon",47.35113,5.04141,0.97,housenumber,Avenue de la Concorde,21000,Dijon,,21231
 21,"9 Boulevard Carnot, Dijon",47.31768,5.04558,0.98,housenumber,Boulevard Carnot,21000,Dijon,,21231
 21,9 rue Jean Giono - 21000 DIJON,47.35298,5.05030,0.97,housenumber,Rue Jean Giono,21000,Dijon,,21231
-21,"Château Prost, Place du Château, 21130 Auxonne",47.18591,5.39284,0.40,street,Rue Claude Matrat,21130,Auxonne,,21038
+21,"Château Prost, Place du Château, 21130 Auxonne",47.19148,5.38381,0.78,street,Rue du Château,21130,Auxonne,,21038
 21,"Hôpital d'enfants, Dijon",47.31640,5.03039,0.45,street,Rue de l'Hôpital,21000,Dijon,,21231
 21,"Parc Tertiaire du Cap Vert, 20 rue du Cap Vert, 21800 Quetigny",47.31161,5.09237,0.96,housenumber,Rue du Cap Vert,21800,Quetigny,,21515
 22,"1 rue du Bon Sauveur, 22140 Bégard",48.63054,-3.29570,0.96,housenumber,Rue du Bon Sauveur,22140,Bégard,,22004
@@ -748,9 +748,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 2B,Col de la Fogata - route de Calvi 20220 Ile Rousse,42.62960,8.93087,0.90,street,Route de Calvi,20220,L'Île-Rousse,,2B134
 2B,Hôpital de Toga 20200 Bastia,42.70887,9.44972,0.49,locality,,20200,Bastia,,2B033
 2B,"Immeuble « Les Pléïades » derrière la crèche, Bastia",42.68761,9.43518,0.95,municipality,,20200,Bastia,,2B033
-2B,Place Micheli - Centre ville 20240 Ghisonaccia,42.04350,9.40726,0.53,municipality,,20240,Ghisonaccia,,2B123
+2B,Place Micheli - Centre ville 20240 Ghisonaccia,42.02484,9.41000,0.54,street,Résidence San Michele,20240,Ghisonaccia,,2B123
 2B,Place de l'Eglise 20240 Ghisonaccia,42.01658,9.40677,0.56,street,Rue de la Poste,20240,Ghisonaccia,,2B123
-2B,avenue Jean Nicoli - Dispensaire 20250 Corte,42.30822,9.15581,0.47,street,Résidence Peru,20250,Corte,,2B096
+2B,avenue Jean Nicoli - Dispensaire 20250 Corte,42.30648,9.15278,0.69,street,Avenue Jean Nicoli,20250,Corte,,2B096
 2B,avenue Jean Nicoli 20250 Corte,42.30648,9.15278,0.96,street,Avenue Jean Nicoli,20250,Corte,,2B096
 2B,route du Cimetière 20220 Ile-Rousse,42.62931,8.93495,0.67,street,Chemin du Cimetière,20220,L'Île-Rousse,,2B134
 2B,"résidence Fior d'Isula, 20220 L'Île-Rousse",42.63057,8.93444,0.65,street,Rue Fior di l'Isula,20220,L'Île-Rousse,,2B134
@@ -782,7 +782,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 30,"95 Rue du Professeur Claude Gateff, 30100 Alès",44.13020,4.11101,0.67,housenumber,Rue Claude Gateff,30100,Alès,,30007
 30,"Chemin du Paradis, 30700 Uzès",44.00808,4.41145,0.96,street,Chemin du Paradis,30700,Uzès,,30334
 30,"Immeuble Alzon 2e étage, place des Cordeliers, 30700 Uzès",44.01291,4.41595,0.55,street,Place des Cordeliers,30700,Uzès,,30334
-30,"Maison des Services, avenue du Mont Aigoual, 34190 Ganges",43.93109,3.70688,0.62,street,Avenue du Mont Aigoual,34190,Ganges,,34111
+30,"Maison des Services, avenue du Mont Aigoual, 34190 Ganges",43.93109,3.70688,0.95,street,Avenue du Mont Aigoual,34190,Ganges,,34111
 30,"Route de Ganges, 30170 Saint-Hippolyte-du-Fort",43.96068,3.84527,0.96,street,Route de Ganges,30170,Saint-Hippolyte-du-Fort,,30263
 30,"Rue Hoche, 30000 Nîmes",43.84708,4.36741,0.97,street,Rue Hoche,30000,Nîmes,,30189
 30,"Rue Montaury, 30900 Nîmes",43.83400,4.34380,0.98,street,Rue Montaury,30900,Nîmes,,30189
@@ -833,7 +833,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 32,"8, avenue de Chanzy - bât. Germaine Morteau - 2ème étage, 32300",43.51093,0.40355,0.58,housenumber,Avenue Chanzy,32300,Mirande,,32256
 32,"Avenue de Chanzy, 32300 Mirande",43.51044,0.40309,0.86,street,Avenue Chanzy,32300,Mirande,,32256
 32,"Le Garri, 6, cours Gambetta, 32700 Lectoure",43.93342,0.62676,0.95,housenumber,Cours Gambetta,32700,Lectoure,,32208
-32,Mairie d'Eauze - Place de la République -BP 20 - 32800 EAUZE,,,0.00,,,,,,
+32,Mairie d'Eauze - Place de la République -BP 20 - 32800 EAUZE,43.86109,0.10151,0.95,street,Place de la Republique,32800,Eauze,,32119
 33,"1 rue Pablo Neruda, 33140 Villenave d'Ornon",44.78580,-0.58200,0.92,street,Rue Pablo Neruda,33140,Villenave-d'Ornon,,33550
 33,"10 avenue Pierre Whien, 33600 Pessac",44.80171,-0.63142,0.83,housenumber,Avenue Pierre Wiehn,33600,Pessac,,33318
 33,11 Rue Ernest Lalanne 33230 Coutras,45.03712,-0.13196,0.96,housenumber,Rue Ernest Lalanne,33230,Coutras,,33138
@@ -1104,7 +1104,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 39,"5 avenue aristide briand, 39100 Dole",47.09457,5.49144,0.97,housenumber,Avenue Aristide Briand,39100,Dole,,39198
 39,"6 avenue de l'Europe, 39500 Tavaux",47.04197,5.41051,0.96,housenumber,Avenue de l’Europe,39500,Tavaux,,39526
 39,"9 rue de la gare, 39300 Champagnole",46.74878,5.90934,0.90,street,Rue de la Gare,39300,Champagnole,,39097
-39,"Mont-Bayard - Montée de la pierre, 39200 Saint-Claude",46.38610,5.86720,0.73,locality,,39200,Saint-Claude,,39478
+39,"Mont-Bayard - Montée de la pierre, 39200 Saint-Claude",46.38610,5.86720,0.95,locality,,39200,Saint-Claude,,39478
 40,"1 avenue de la Gare, Mimizan",44.20173,-1.22886,0.96,housenumber,Avenue de la Gare,40200,Mimizan,,40184
 40,1 rue labadie - Dax,43.70589,-1.05142,0.97,housenumber,Rue Labadie,40100,Dax,,40088
 40,"1, avenue des Chevreuils, 40160 Parentis-en-Born",44.35694,-1.06499,0.92,street,Avenue des Chevreuils,40160,Parentis-en-Born,,40217
@@ -1839,7 +1839,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 66,47 avenue de Belfort – 66000 Perpignan,42.68818,2.88142,0.98,housenumber,Avenue de Belfort,66000,Perpignan,,66136
 66,5 rue Maréchal Joffre – 66500 Prades,42.61661,2.42657,0.96,housenumber,Rue Marechal Joffre,66500,Prades,,66149
 66,7 chemin de Vivès - 66400 Céret,42.49807,2.74554,0.96,housenumber,Chemin de Vivès,66400,Céret,,66049
-66,"CH de Thuir, avenue du Roussillon – 66300 Thuir",42.62917,2.74920,0.69,street,Avenue du Roussillon,66300,Thuir,,66210
+66,"CH de Thuir, avenue du Roussillon – 66300 Thuir",42.62917,2.74920,0.95,street,Avenue du Roussillon,66300,Thuir,,66210
 66,Résidence les Micocouliers - 66700 Argelès-sur-Mer,42.54403,3.01522,0.74,street,Rue des Micocouliers,66700,Argelès-sur-Mer,,66008
 66,"chemin de Salaou, lieu-dit Léon Blum - 66300 Thuir",42.63338,2.76280,0.56,street,Chemin du Salaou,66300,Thuir,,66210
 67,"1 boulevard du Maréchal Foch, 67600 Sélestat",48.25863,7.45037,0.96,housenumber,Boulevard du Marechal Foch,67600,Sélestat,,67462
@@ -2561,11 +2561,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,9 rue de Verdun - 76260 EU,50.04804,1.42118,0.96,housenumber,Rue de Verdun,76260,Eu,,76255
 76,9 rue de Verdun 76260 EU,50.04804,1.42118,0.96,housenumber,Rue de Verdun,76260,Eu,,76255
 76,"Av du président kennedy, 76120 Le grand quevilly",49.43185,1.05949,0.64,street,Rue du President Kennedy,76140,Le Petit-Quevilly,,76498
-76,"Avenue du Président Kennedy, Le Grand Quevilly (76120)",49.40981,1.04385,0.95,municipality,,76120,Le Grand-Quevilly,,76322
+76,"Avenue du Président Kennedy, Le Grand Quevilly (76120)",49.43185,1.05949,0.63,street,Rue du President Kennedy,76140,Le Petit-Quevilly,,76498
 76,"Hôpital Flaubert, pavillon Le Phare, 55 bis rue Gustave Flaubert, 76600 Le Havre",49.49818,0.11301,0.91,housenumber,Rue Gustave Flaubert,76600,Le Havre,,76351
 76,"Hôpital Pierre Janet, 47 rue de Tourneville 76600 Le Havre",49.50049,0.12232,0.98,housenumber,Rue de Tourneville,76600,Le Havre,,76351
 76,"Hôpital local de Gournay-en-Bray, 30 avenue 1ère armée française, Gournay en Bray (76220)",49.47833,1.72401,0.78,housenumber,Av de la 1ere Armee Francaise,76220,Gournay-en-Bray,,76312
-76,Immeuble Futura rue Degenestais - 76170 Lillebonne,49.51959,0.53493,0.95,municipality,,76170,Lillebonne,,76384
+76,Immeuble Futura rue Degenestais - 76170 Lillebonne,49.52202,0.53192,0.73,street,Rue Auguste Desgenetais,76170,Lillebonne,,76384
 76,"Rue Danton, 76140 Le Petit-Quevilly",49.42080,1.05632,0.96,street,Rue Danton,76140,Le Petit-Quevilly,,76498
 76,"Rue des Pres, 76400 Fécamp",49.75926,0.37080,0.97,street,Rue des Pres,76400,Fécamp,,76259
 76,"avenue Pasteur, Bp 219, 76202 Dieppe",49.92062,1.07850,0.83,street,Avenue Pasteur,76200,Dieppe,,76217
@@ -2702,7 +2702,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 77,"Site de Melun, Urgences pédiatriques, 270, avenue Marc Jacquet - 77000 Melun",48.55690,2.64326,0.96,housenumber,Avenue Marc Jacquet,77000,Melun,,77288
 77,"Site de Montereau-Fault-Yonne, Urgences, 1 bis, rue Victor Hugo - 77130 Montereau-Fault-Yonne",48.38287,2.95397,0.91,housenumber,Rue Victor Hugo,77130,Montereau-Fault-Yonne,,77305
 77,"Site de Nemours, Urgences psychiatriques, 15, rue des Chaudins - 77140 Nemours",48.26199,2.70412,0.96,housenumber,Rue des Chaudins,77140,Nemours,,77333
-77,"Urgences, Route de Chalautre - BP 212 - 77160 Provins",48.55259,3.30316,0.76,street,Route de Chalautre,77160,Provins,,77379
+77,"Urgences, Route de Chalautre - BP 212 - 77160 Provins",48.55259,3.30316,0.97,street,Route de Chalautre,77160,Provins,,77379
 78,"1 bis, rue de Limoges, 78000 Versailles",48.79998,2.13225,0.90,housenumber,Rue de Limoges,78000,Versailles,,78646
 78,"1, allée André Chénier, 78260 Achères",48.95699,2.06242,0.96,housenumber,Allée André Chénier,78260,Achères,,78005
 78,"1, place Albert Uderzo, 78420 Carrières-sur-Seine",48.91403,2.17259,0.96,housenumber,Place Albert Uderzo,78420,Carrières-sur-Seine,,78124
@@ -2944,7 +2944,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 80,"7, rue des Chanoines (2e étage), 80200 Péronne",49.92711,2.93305,0.96,housenumber,Rue des Chanoines,80200,Péronne,,80620
 80,"7, rue du chemin vert, 80500 Montdidier",49.65019,2.57186,0.96,housenumber,Rue du Chemin Vert,80500,Montdidier,,80561
 80,"CCAS. Rue Ambroise Croizat, 80420 Flixecourt",50.01027,2.08086,0.51,street,Rue Croquoison,80420,Flixecourt,,80318
-80,"CH, route de Routequeue, 80600 Doullens",50.15146,2.35229,0.75,street,Rue de Routequeue,80600,Doullens,,80253
+80,"CH, route de Routequeue, 80600 Doullens",50.15146,2.35229,0.81,street,Rue de Routequeue,80600,Doullens,,80253
 80,"Route de Saint-Pol, 80600 Doullens",50.16186,2.33589,0.96,street,Route de Saint-Pol,80600,Doullens,,80253
 80,"Rue Tien-Tsin, 80300 Albert",50.00113,2.65328,0.96,street,Rue Tien Tsin,80300,Albert,,80016
 81,"1 Avenue Général Hoche, Albi",43.94434,2.15688,0.98,housenumber,Avenue Général Hoche,81000,Albi,,81004
@@ -3000,10 +3000,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 83,"7 rue Jean Jaurès, 83340 Le Luc",43.39441,6.31522,0.97,housenumber,Rue Jean Jaurès,83340,Le Luc,,83073
 83,"9 avenue Riondet, 83400 Hyères",43.12087,6.12107,0.97,housenumber,Avenue Riondet,83400,Hyères,,83069
 83,"Bat 2, 380, rue Jean Aicard, 83300 Draguignan",43.54052,6.45868,0.83,housenumber,Rue Jean Aicard,83300,Draguignan,,83050
-83,"CH George Sand, pavillon Arthur Rimbaud, avenue Jules Renard, 83500 La Seyne-sur-Mer",43.11057,5.87067,0.52,street,avenue jules renard,83500,La Seyne-sur-Mer,,83126
+83,"CH George Sand, pavillon Arthur Rimbaud, avenue Jules Renard, 83500 La Seyne-sur-Mer",43.11057,5.87067,0.96,street,avenue jules renard,83500,La Seyne-sur-Mer,,83126
 83,"Centre la Magdeleine, 452 rue du Général Brosset, Fréjus",43.43459,6.74839,0.97,housenumber,Rue du General BROSSET,83600,Fréjus,,83061
 83,"Chemin Saint Pierre, 83170 Brignoles",43.40057,6.06527,0.89,street,Chemin de Saint Pierre,83170,Brignoles,,83023
-83,"Hôpital George Sand, pavillon Toussaint Merle, avenue Jules Renard, 83500 La Seyne-sur-Mer",43.11057,5.87067,0.66,street,avenue jules renard,83500,La Seyne-sur-Mer,,83126
+83,"Hôpital George Sand, pavillon Toussaint Merle, avenue Jules Renard, 83500 La Seyne-sur-Mer",43.11057,5.87067,0.96,street,avenue jules renard,83500,La Seyne-sur-Mer,,83126
 83,"Rue Blaise Pascal, 83310 Cogolin",43.25569,6.52180,0.96,street,Rue Blaise Pascal,83310,Cogolin,,83042
 83,"Résidence « Le Calamondin », chemin de la Villette, 83400 Hyères",43.10729,6.12471,0.57,street,Chemin de la Vilette,83400,Hyères,,83069
 83,"« L'Aigue-Marine », 169 boulevard Bernard Long, ZA Les Conzacs, 83170 Brignoles",43.40595,6.05404,0.72,housenumber,Boulevard Bernard Long,83170,Brignoles,,83023
@@ -3024,8 +3024,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 84,"75 Bd Salvador Allende, 84700 Sorgues",44.00289,4.87843,0.78,housenumber,Boulevard Salvador Allende,84700,Sorgues,,84129
 84,"79 Allée des Ormeaux, 84800 Isle-sur-la-Sorgue",43.92284,5.05396,0.92,housenumber,Allée des Ormeaux,84800,L'Isle-sur-la-Sorgue,,84054
 84,"86 avenue Philippe de Girard, 84400 Apt",43.87636,5.38902,0.89,street,Avenue Philippe de Girard,84400,Apt,,84003
-84,"Centre Hospitalier Louis Giorgi d'Orange, Avenue de Lavoisier, 84106 Orange",44.14635,4.82364,0.41,street,Avenue de Lavoisier,84100,Orange,,84087
-84,"Centre de soins psychothérapiques Parc Gentilly, Rue de la Coquille, 84700 Sorgues",44.00627,4.87793,0.41,street,Rue de la Coquille,84700,Sorgues,,84129
+84,"Centre Hospitalier Louis Giorgi d'Orange, Avenue de Lavoisier, 84106 Orange",44.14635,4.82364,0.85,street,Avenue de Lavoisier,84100,Orange,,84087
+84,"Centre de soins psychothérapiques Parc Gentilly, Rue de la Coquille, 84700 Sorgues",44.00627,4.87793,0.96,street,Rue de la Coquille,84700,Sorgues,,84129
 84,"Chemin de Queyradel, 84100 Orange",44.13457,4.79616,0.96,street,Chemin de Queyradel,84100,Orange,,84087
 84,"Pôle de santé 980 rue Alphonse Daudet, 84500 Bollène",44.28461,4.75346,0.71,housenumber,Rue Alphonse Daudet,84500,Bollène,,84019
 84,"allée du 26 Aout 1944, 84110 Vaison-la-Romaine",44.23970,5.08061,0.96,street,Allée du 26 Août 1944,84110,Vaison-la-Romaine,,84137
@@ -3077,7 +3077,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 87,"8 Avenue George Sand, 87190 Magnac-Laval",46.21933,1.17357,0.95,housenumber,Avenue George Sand,87190,Magnac-Laval,,87089
 87,"CPSM Haut Limousin, 8 Avenue Georges Sand, 87190 Magnac-Laval",46.21933,1.17357,0.88,housenumber,Avenue George Sand,87190,Magnac-Laval,,87089
 87,"CPSM Val de Vienne, 2 Avenue Précoin, 87200 Saint Junien",45.89127,0.89715,0.88,housenumber,Avenue de Précoin,87200,Saint-Junien,,87154
-87,"HJ et CMP Saint Leonard, Rue Daniel Lamazière, 87400 Saint Léonard de Noblat",45.83733,1.48829,0.65,street,Rue Daniel Lamaziére,87400,Saint-Léonard-de-Noblat,,87161
+87,"HJ et CMP Saint Leonard, Rue Daniel Lamazière, 87400 Saint Léonard de Noblat",45.83733,1.48829,0.95,street,Rue Daniel Lamaziére,87400,Saint-Léonard-de-Noblat,,87161
 88,1 avenue Graillet - 88500 Mirecourt,48.29801,6.13228,0.95,housenumber,Avenue Graillet,88500,Mirecourt,,88304
 88,1 avenue Graillet 88500 Mirecourt,48.29801,6.13228,0.95,housenumber,Avenue Graillet,88500,Mirecourt,,88304
 88,10 rue Thiers 88000 Epinal,48.17232,6.45106,0.97,housenumber,Rue Thiers,88000,Épinal,,88160
@@ -4339,14 +4339,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 971,"77 lotissement Desvarieux, Voie des colibris Bosredon 97111 MORNE-À-L’EAU",16.31233,-61.48812,0.39,locality,,97111,Morne-à-l'Eau,,97116
 971,93 rue les Poiriers 97139 ABYMES,16.28914,-61.49240,0.78,street,Rue des Poiriers,97139,Les Abymes,,97101
 971,A155 rue Léthière 97180 SAINTE-ANNE,16.22487,-61.38291,0.84,street,Rue Lethière,97180,Sainte-Anne,,97128
-971,Allée Poinsettias - Bellevue 97170 PETIT-BOURG,16.19817,-61.59347,0.96,street,Bellevue,97170,Petit-Bourg,,97118
-971,"Allée des Cocotiers, Zone de Marquisat 97130 CAPESTERRE BELLE EAU",16.04257,-61.60327,0.75,street,Route de Petit Marquisat,97130,Capesterre-Belle-Eau,,97107
+971,Allée Poinsettias - Bellevue 97170 PETIT-BOURG,16.19782,-61.59240,0.72,street,Allee des Poinsettias,97170,Petit-Bourg,,97118
+971,"Allée des Cocotiers, Zone de Marquisat 97130 CAPESTERRE BELLE EAU",16.05100,-61.56505,0.58,street,Rue du Marquisat de Bouillet,97130,Capesterre-Belle-Eau,,97107
 971,Angle des rues Jean Jaurès 97122 BAIE-MAHAULT,16.26657,-61.58543,0.74,street,Rue jean jaurès,97122,Baie-Mahault,,97103
-971,"Hôpital Joseph RICOU, (Site du CHU de la Guadeloupe), Bâtiment 0 - 1er étage, 97159 POINTE-À-PITRE",16.23619,-61.53776,0.70,municipality,,97110,Pointe-à-Pitre,,97120
+971,"Hôpital Joseph RICOU, (Site du CHU de la Guadeloupe), Bâtiment 0 - 1er étage, 97159 POINTE-À-PITRE",16.32725,-61.35576,0.32,street,Rue du Docteur Joseph Ricou,97160,Le Moule,,97117
 971,Maison ANICETTE - Section Richeval 97111 MORNE-A-L’EAU,16.34078,-61.45708,0.74,locality,,97111,Morne-à-l'Eau,,97116
 971,Route de Bambara Lotissement Peter Toussaint - 97112 GRAND-BOURG,15.88698,-61.30948,0.54,street,Route de Bambara,97112,Grand-Bourg,,97112
 971,Rue Léon Gontrand Damas 97112 GRAND-BOURG,15.88546,-61.31884,0.95,street,Rue Leon Gontrand Damas,97112,Grand-Bourg,,97112
-971,Rue Saint-Louis du Sénégal - Bergevin 97110 POINTE-A-PITRE,16.24601,-61.53679,0.96,street,Bergevin,97110,Pointe-à-Pitre,,97120
+971,Rue Saint-Louis du Sénégal - Bergevin 97110 POINTE-A-PITRE,16.24629,-61.54228,0.80,street,Rue Saint-Louis du Sénégal,97110,Pointe-à-Pitre,,97120
 971,Rue le Boyer 97115 SAINTE-ROSE,16.32611,-61.69742,0.84,street,Le Boyer,97115,Sainte-Rose,,97129
 971,Résidence Ciboneye - Appartement 311 Boulevard de l’amitié des peuples de la Caraïbe 97110 POINTE-A PITRE,16.25157,-61.54672,0.59,street,Bd Amitie Peuples de la Caraibe,97110,Pointe-à-Pitre,,97120
 971,Section Thomas 97125 BOUILLANTE,16.11138,-61.76723,0.60,street,Route de Thomas,97125,Bouillante,,97106
