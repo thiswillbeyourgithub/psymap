@@ -229,6 +229,8 @@ def test_follow_decisive_document() -> None:
     assert follow_documents(entries=entries, docs=sarthe | {"ars": {"72003": {"a": [("72G02", 1)]}}}, sectors=sectors, decisive=decisive) == []
     [f] = follow_documents(entries=entries, docs=sarthe, sectors=sectors, decisive=decisive)
     assert (f.old, f.new, f.src) == ("72G02", "72G05", [("epsm72", 8)])
+    # Decisive for other departments only, it does not move a commune of the 72.
+    assert follow_documents(entries=entries, docs=sarthe, sectors=sectors, decisive=decisive_keys({"epsm72": {"decisive": ["07", "26"]}})) == []
     [i] = follow_issues(followed=[f], guides={"epsm72": {"name": "livret EPSM"}})
     assert "mais « livret EPSM » donne 72G05" in i["text"]
 

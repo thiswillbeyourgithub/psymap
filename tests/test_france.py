@@ -368,6 +368,17 @@ def test_decisive_map_moves_communes(france: dict) -> None:
     assert issue["codes"] == ["76G06", "76G12"] and [k for k, *_ in issue["src"]] == ["ch-dieppe-empp-2023", "anap"]
 
 
+def test_decisive_tool_in_its_departments_only(france: dict) -> None:
+    """The commune search of the Association Hospitalière Sainte-Marie is
+    decisive in the Ardèche and the Drôme only: it moves Livron-sur-Drôme
+    (26165) from the 26G04 of the CH Drôme Vivarais to the Privas sector
+    07G03, but not Saint-Cézaire-sur-Siagne (06118), which it gives the
+    Cagnes-sur-Mer CMP of 06G06 amid the 06G01 of the CH de Grasse."""
+    parts = {c["insee"]: c["parts"][0] for c in france["communes"] if c["insee"] in ("26165", "06118")}
+    assert (parts["26165"]["a"], parts["26165"]["c"]) == ("07G03", "07I01")
+    assert parts["06118"]["a"] == "06G01"
+
+
 def test_transcribed_page_keeps_all_cmps(france: dict) -> None:
     """A transcribed page replaces the FINESS CMPs of its sector, so it must
     list them all: the GH Rance Émeraude CMPEA page gives 35I01 its two
