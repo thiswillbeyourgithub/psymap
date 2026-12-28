@@ -204,7 +204,7 @@
     "file": "cglpl-ch-cannes-2023-2024.pdf"
   },
   "chsm-nice-pe-2024": {
-    "doc": "chsm-nice-pe-2024, chsm-nice-pe-2018: commune_checks.py (projets d'établissement of the Hôpital Sainte-Marie de Nice: the 2024-2028 one, p16, gives the communes of « secteurs 11 et 12 », « secteur 13 » and « la partie du secteur 6 et le secteur 8 »; the 2018-2022 one, p46, gives its infra-territoires without sector numbers, a hospital-level row over its seven adult sectors).",
+    "doc": "chsm-nice-pe-2024, chsm-nice-pe-2018: commune_checks.py (projets d'établissement of the Hôpital Sainte-Marie de Nice: the 2024-2028 one, p16, gives the communes of « secteurs 11 et 12 », « secteur 13 » and « la partie du secteur 6 et le secteur 8 »; the 2018-2022 one, p46, gives its infra-territoires without sector numbers, a hospital-level row over its seven adult sectors); transcribed_cmps.py for the full-time units of its three adult poles, p16, at the hospital address of p4.",
     "name": "Hôpital Sainte-Marie de Nice",
     "title": "Projet d'établissement 2024-2028 de l'Hôpital Sainte-Marie de Nice",
     "edition": "mai 2024",
@@ -253,5 +253,55 @@
     "archive_pending": true,
     "sha256": "84d312f0dbbf6eb6d374047428a5e702b0318136bf012b3dc0216d4c83211ea4",
     "file": "cpts-baous-annuaire-tnd-2026.pdf"
+  },
+  "ch-grasse-psychiatrie-hospitalisation": {
+    "note": "Alpes-Maritimes, CH de Grasse page of its full-time adult psychiatry unit, Espace Pré Vert (bâtiment Les Oliviers), which it ties to « le secteur Grassois G01 » (06G01), with the hospitalisation secretariat and the hospital address. Web page.",
+    "name": "Page « Psychiatrie, hospitalisation complète », CH de Grasse, consultée en décembre 2026",
+    "title": "CH de Grasse, psychiatrie, hospitalisation complète",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-grasse.fr/offre-de-soins/psychiatrie-hospitalisation-complete/",
+    "archive_pending": true,
+    "sha256": "920c23cba61a34b910a66484daa37849dc2dfc6ce6edb9d16c3cc2430276d9ff",
+    "file": "ch-grasse-psychiatrie-hospitalisation-2026.html"
+  },
+  "ch-antibes-temps-complet": {
+    "note": "Alpes-Maritimes, CH d'Antibes page of its full-time adult psychiatry hospitalisation, with one secretariat for « secteur 4 et secteur 5 » (06G04 and 06G05) and the hospital address. Web page.",
+    "name": "Page « Hospitalisation à temps complet », CH d'Antibes, consultée en décembre 2026",
+    "title": "CH d'Antibes, hospitalisation à temps complet",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-antibes.fr/fr/temps-complet/5/7/38",
+    "archive_pending": true,
+    "sha256": "bb91f2a24d29f60223911c6b1e00db3a2a67e391cd7ca0032aaca58abbbb9915",
+    "file": "ch-antibes-temps-complet-2026.html"
+  },
+  "chu-nice-psychiatrie-hospitalisation": {
+    "note": "Alpes-Maritimes, CHU de Nice page of its adult psychiatry hospitalisation at the hôpital Pasteur: units G1A and G1B (pavillon G) and M1 and M2A (pavillon M) with their nurses' stations. They go on 06G07: the CGLPL report of its April 2017 visit (https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-hospitalier-universitaire-de-nice-alpes-maritimes.pdf) says the CHU serves only « secteur 06G07 ». Web page.",
+    "name": "Page « Psychiatrie, hospitalisation », CHU de Nice, consultée en décembre 2026",
+    "title": "CHU de Nice, psychiatrie, hospitalisation",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chu-nice.fr/offre-de-soins/sante-mentale-addictologie-sante-publique-medecine-legale/psychiatrie/psychiatrie-hospitalisation/",
+    "archive_pending": true,
+    "sha256": "20d5441acd3ef1f96d6e6993653b4a18d7517d1f1191da400c3ee37a718bb791",
+    "file": "chu-nice-psychiatrie-hospitalisation-2026.html"
+  },
+  "lenval-hospitalisation-nice-ouest": {
+    "note": "Alpes-Maritimes, Fondation Lenval page of its child units: the USPE (Unité de Soins Pédopsychiatriques pour Enfants) is « une structure intersectorielle ouverte sur le département pour les enfants de moins de 12 ans », so it goes on the five child sectors 06I01 to 06I05. The page gives only the foundation address and switchboard. Web page.",
+    "name": "Page « Hospitalisation Nice Ouest », pédopsychiatrie de la Fondation Lenval, consultée en décembre 2026",
+    "title": "Fondation Lenval, pédopsychiatrie, hospitalisation Nice Ouest",
+    "edition": "consultée en décembre 2026",
+    "url": "https://lenval.org/pedopsychiatrie/hospitalisation_nice_ouest/",
+    "archive_pending": true,
+    "sha256": "346cd02ded6e6f3b741ebe4d787a97d3315c7d9bf20ab858e0631c655625fcbb",
+    "file": "lenval-hospitalisation-nice-ouest-2026.html"
+  },
+  "lenval-hospitalisation-nice-centre-nord": {
+    "note": "Alpes-Maritimes, Fondation Lenval page of the units of its Nice Centre/Nord and valleys sector (06I04, as in its consultations page): the adolescent eating disorder and depression unit (UPATD) with its contact number. Web page.",
+    "name": "Page « Hospitalisation Nice Centre Nord Vallée Vésubie Tinée Var », pédopsychiatrie de la Fondation Lenval, consultée en décembre 2026",
+    "title": "Fondation Lenval, pédopsychiatrie, hospitalisation Nice Centre Nord",
+    "edition": "consultée en décembre 2026",
+    "url": "https://lenval.org/pedopsychiatrie/hospitalisation_nice_centre_nord/",
+    "archive_pending": true,
+    "sha256": "7926d56d97ec22df49c8536f06f4b6ad07359dba2b1d7afd03e31353ba45f0dc",
+    "file": "lenval-hospitalisation-nice-centre-nord-2026.html"
   }
 }

@@ -138,9 +138,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 05,"Place des Aires, 05300 Laragne Montéglin",44.31545,5.82343,0.96,street,Place des Aires,05300,Laragne-Montéglin,,05070
 05,"Rue du Docteur Provansal, 05300 Laragne-Montéglin",44.32103,5.81563,0.95,street,Rue du Docteur Provansal,05300,Laragne-Montéglin,,05070
 05,"rue de la Liberte, 05200 Embrun",44.56336,6.49395,0.97,street,Rue de la Liberté,05200,Embrun,,05046
+06,"107, Avenue de Nice, 06606 ANTIBES Cedex",43.60060,7.12159,0.87,housenumber,Avenue de Nice,06600,Antibes,,06004
 06,"115 Promenade des Anglais, 06200 Nice",43.69057,7.24501,0.99,housenumber,Promenade des Anglais,06200,Nice,,06088
 06,"12 Rue du Bosquet, 06150 CANNES LA BOCCA",43.55046,6.98058,0.76,housenumber,Rue du Bosquet,06150,Cannes,,06029
 06,"124, Av Michel Jourdan 06150 Cannes La Bocca",43.55669,6.96934,0.69,housenumber,Avenue Michel Jourdan,06150,Cannes,,06029
+06,"15 Avenue des Broussailles, CS 50008, 06414 Cannes CEDEX",43.56282,7.00529,0.84,housenumber,Avenue des Broussailles,06400,Cannes,,06029
 06,"15, avenue des Broussailles – CS 50008 – 06414 Cannes",43.56282,7.00529,0.84,housenumber,Avenue des Broussailles,06400,Cannes,,06029
 06,16 rue Prato 06500 MENTON,43.77465,7.49860,0.96,housenumber,Rue Prato,06500,Menton,,06083
 06,18 avenue Cyrille Besset 06100 NICE,43.71582,7.25952,0.98,housenumber,Avenue Cyrille Besset,06100,Nice,,06088
@@ -152,6 +154,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 06,26 Avenue Notre Dame 06000 NICE,43.70385,7.26735,0.98,housenumber,Avenue Notre-Dame,06000,Nice,,06088
 06,"27 Boulevard Paul Montel, Leader Bâtiment Apollo, 06200 Nice",43.67271,7.20894,0.61,housenumber,Boulevard Paul Montel,06200,Nice,,06088
 06,"3 rue des abeilles, 06510 Carros",43.77164,7.19316,0.95,housenumber,Rue des Abeilles,06510,Carros,,06033
+06,"30 Voie Romaine, 06000 Nice",43.72364,7.28169,0.98,housenumber,Voie Romaine,06000,Nice,,06088
 06,"341, avenue du Gal Leclerc, 06700 Saint-Laurent-du-Var",43.67475,7.18905,0.87,housenumber,Avenue du Général Leclerc,06700,Saint-Laurent-du-Var,,06123
 06,"35 Avenue de la Gare, 06800 Cagnes-sur-Mer",43.65767,7.14740,0.97,housenumber,Avenue de la Gare,06800,Cagnes-sur-Mer,,06027
 06,"35 boulevard de La Madeleine, 06200 Nice",43.69610,7.24182,0.99,housenumber,Boulevard de la Madeleine,06000,Nice,,06088
@@ -163,9 +166,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 06,"5, avenue de Vilaine, 06240 Beausoleil",43.74058,7.42065,0.94,housenumber,Avenue de Villaine,06240,Beausoleil,,06012
 06,56 boulevard du général Delfino 06300 NICE,43.70393,7.28918,0.81,housenumber,Boulevard Général Louis Delfino,06300,Nice,,06088
 06,"57 Avenue de Californie, 06200 Nice",43.68940,7.24123,0.91,housenumber,Avenue de la Californie,06200,Nice,,06088
+06,"57 avenue de la Californie, 06200 Nice",43.68940,7.24123,0.99,housenumber,Avenue de la Californie,06200,Nice,,06088
 06,65 avenue de la Gare 06800 CAGNES-SUR-MER,43.66120,7.14867,0.97,housenumber,Avenue de la Gare,06800,Cagnes-sur-Mer,,06027
 06,"78 bd victor hugo,  06135 Grasse",43.64976,6.91754,0.67,housenumber,Boulevard Victor Hugo,06130,Grasse,,06069
 06,"84 Boulevard Général Louis Delfino, 06300 Nice",43.70313,7.29195,0.98,housenumber,Boulevard Général Louis Delfino,06300,Nice,,06088
+06,"87, avenue Joseph Raybaud, 06300 NICE",43.73132,7.28399,0.88,housenumber,Avenue Joseph Raybaud,06000,Nice,,06088
 06,9 Bis Avenue de la Résistance Le Riou 06140 Vence,43.72281,7.10993,0.70,street,Avenue de la Résistance,06140,Vence,,06157
 06,"9, avenue de la Resistance, 06140 Vence",43.72279,7.11034,0.96,housenumber,Avenue de la Résistance,06140,Vence,,06157
 06,"9, rue Henry Barbara - Garbejaire 06560 VALBONNE",43.62219,7.04592,0.66,housenumber,Rue Henri Barbara,06560,Valbonne,,06152
@@ -173,6 +178,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 06,"9, rue de l'Argilac, 06510 Carros",43.77495,7.19130,0.96,housenumber,Rue de l'Argilac,06510,Carros,,06033
 06,"Boulevard des 2 Vallons, 06220 Vallauris",43.57807,7.05200,0.97,street,Boulevard des 2 Vallons,06220,Vallauris,,06155
 06,Centre social polyvalent Avenue du Stade 06220 VALLAURIS,43.57617,7.05460,0.55,street,Avenue du Stade,06220,Vallauris,,06155
+06,"Chemin de Clavary, 06130 Grasse",43.61948,6.93192,0.96,street,Chemin de Clavary,06130,Grasse,,06069
 06,"Grasse 2000 Quartier La Paoute 229, route de Cannes 06130 Grasse",43.63651,6.95705,0.50,street,Route de la Paoute,06130,Grasse,,06069
 06,Résidence le Saint Germain Bât B Niveau 2 43 rue Mérimée 06110 Le Cannet,43.56694,7.01765,0.43,housenumber,Rue Merimée,06110,Le Cannet,,06030
 06,"boulevard Dr Rene Roques, 06450 Roquebillière",44.01390,7.30288,0.77,street,Boulevard du Docteur René Roques,06450,Roquebillière,,06103
