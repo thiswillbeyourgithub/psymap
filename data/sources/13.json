@@ -709,5 +709,38 @@
     "sha256": "4701bd233d0fd4800a14d43b42bbeba0008d4984dbbfd66b66d4a6677f0f2a6c",
     "file": "sante-fr-centre-accueil-pour-ado-ch-arles-2026.html",
     "keep_finess": true
+  },
+  "aphm-psychiatrie-secteurs-1-5": {
+    "note": "AP-HM page of the adult psychiatry service of sectors 1 and 5 (13G01, Marseille 10e, and 13G05, Marseille 8e) as of December 2026: it lists its three full-time units ANTARES, VEGA and CENTAURE, without address or unit phone.",
+    "name": "Page « Psychiatrie Secteur 1 et 5 - 8e et 10e arrondissements de Marseille », AP-HM, consultée en décembre 2026",
+    "title": "AP-HM, psychiatrie secteurs 1 et 5",
+    "edition": "consultée en décembre 2026",
+    "url": "https://fr.ap-hm.fr/service/psychiatrie-secteur-un-cinq-huitieme-dixieme-arrondissements-marseille",
+    "archive_pending": true,
+    "sha256": "5806c8318eacdda0fb6ecc8264d4771abaffedee5da63ef09a5b613401df4e9d",
+    "file": "aphm-psychiatrie-secteurs-1-5-2026.html",
+    "append": true
+  },
+  "aphm-secteur-6-hospitalisation": {
+    "note": "Hospitalisation page of the AP-HM sector 6 site (13G06) as of December 2026: admissions go to the Orion unit (hôpital Sainte-Marguerite, bâtiment Solaris), with the service secretariat phones.",
+    "name": "Page « Hospitalisation », site Psychiatrie Secteur 6 - Marseille, AP-HM, consultée en décembre 2026",
+    "title": "AP-HM, psychiatrie secteur 6, hospitalisation",
+    "edition": "consultée en décembre 2026",
+    "url": "https://fr.ap-hm.fr/site/psychiatrie-secteur-6-marseille/prendre-rendez-vous/hospitalisation",
+    "archive_pending": true,
+    "sha256": "a1e2c0a28df7deda06afdc729a89dccd06dcee65e45bdc6464a1a25836bcc948",
+    "file": "aphm-secteur-6-hospitalisation-2026.html",
+    "append": true
+  },
+  "cglpl-aphm-psychiatrie-2024": {
+    "note": "CGLPL report on the AP-HM psychiatry pole (visit of 6 to 17 January 2020), published October 2024: p.60 places six units at the hôpital de la Conception (Marseille 5e), units 1 and 2 of each of sectors 2, 3 and 4 (13G02 to 13G04, the CMP Lafon services of Drs Dassa, Zendjidjian and Chabannes).",
+    "name": "« Rapport de visite du pôle de psychiatrie de l'Assistance publique-Hôpitaux de Marseille », CGLPL, octobre 2024 (visite de janvier 2020)",
+    "title": "CGLPL, pôle de psychiatrie de l'AP-HM",
+    "edition": "octobre 2024",
+    "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-pole-de-psychiatrie-de-lassistance-publique-des-hopitaux-de-marseille-bouches-du-rhone.pdf",
+    "archive_pending": true,
+    "sha256": "2c45acfb9673c1b578a14fbac0620910837d9a7d5f4ebe586942fbb58ec4a475",
+    "file": "cglpl-aphm-psychiatrie-2024.pdf",
+    "append": true
   }
 }

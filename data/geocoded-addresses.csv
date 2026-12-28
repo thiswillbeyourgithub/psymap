@@ -354,6 +354,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"HLM le Clos la Rose Bat 28, 13013 Marseille 13e",43.32716,5.42306,0.51,street,Avenue de la rose,13013,Marseille,,13213
 13,Hôtel Dieu - 1 avenue de Verdun 13410 LAMBESC,43.65334,5.26480,0.96,housenumber,Avenue de Verdun,13410,Lambesc,,13050
 13,"Le Bel Ormeau, Bât H, 373 Av. Jean Paul Coste, 13100 Aix en Provence",43.51384,5.45913,0.86,housenumber,Avenue  Jean-Paul Coste,13100,Aix-en-Provence,,13001
+13,Marseille,43.28200,5.40500,0.97,municipality,,13001,Marseille,,13055
 13,"Place des Vents provençaux, 13140 Miramas",43.59254,5.00889,0.96,street,Place des Vents Provencaux,13140,Miramas,,13063
 13,Place du Marché 13270 Fos-sur-Mer,43.43978,4.94481,0.95,street,Place du Marche,13270,Fos-sur-Mer,,13039
 13,Quartier Les Heures Claires BP 70 13800 Istres,43.49465,4.99892,0.75,street,les Heures Claires,13800,Istres,,13047
