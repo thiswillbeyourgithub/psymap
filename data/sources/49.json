@@ -185,7 +185,8 @@
     "archive": "https://web.archive.org/web/20261226133703id_/https://www.ch-cesame-angers.fr/sites/ch-cesame.fr/files/2026-02/Livret%20d%27accueil%20patient%20-%202026.pdf",
     "pinned": "archive",
     "sha256": "07f7fb07f6605e012488bde5478ed48826a36b7fc35c19fbad9b0858d13a8d13",
-    "file": "cesame-livret-accueil-adulte-2026.pdf"
+    "file": "cesame-livret-accueil-adulte-2026.pdf",
+    "append": true
   },
   "cholet-communes-csmpe-2018": {
     "name": "Centre hospitalier de Cholet",
@@ -302,5 +303,27 @@
     "pinned": "archive",
     "sha256": "1da2c5632286f977189a8ea9f6b9a3692a9845813d8a6f1356c2190c5c6ae3ea",
     "file": "cesame-annexe3-2024.pdf"
+  },
+  "cesame-livret-accueil-enfant-2026": {
+    "note": "Maine-et-Loire, CESAME child welcome booklet, p. 12 « Nos lieux de soins »: the Centre Roger Mises (33 rue de la Charnasserie, Angers) has one full-time unit per child sector, Flavigny for the « Secteur Est » (CMP Chagall, Picasso, Trelaze: 49I01 in the repo) and Solotareff for the « Secteur Ouest » (CMP Tosquelles, Segre, Saint-Georges-sur-Loire: 49I04), each with its phone. The pole page says the units also take the Cholet and Saumur sectors by agreement, without naming them: not added there.",
+    "name": "Livret d'accueil enfant 2026, CESAME Angers",
+    "title": "CESAME, livret d'accueil enfant 2026",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-cesame-angers.fr/sites/ch-cesame.fr/files/2026-03/Livret%20d%27accueil%20enfant%20-%202026.pdf",
+    "archive_pending": true,
+    "sha256": "8b4fd3ef87ebb1334eb7d3f2d43b5b8fef49fa54217e429435f46a59fa35ec4b",
+    "file": "cesame-livret-accueil-enfant-2026.pdf",
+    "append": true
+  },
+  "ars-pdl-guide-sante-mentale-49-2019": {
+    "note": "Maine-et-Loire, ARS Pays de la Loire practical guide (« Actualisé nov 2019 »): under « SECTEUR 10 - ADULTES », the CH de Saumur's short-stay full-time unit Loire (Batiment le Vigneau, its phone), the only short-stay unit of the single adult sector 49G10; the unit Le Thouet is rehabilitation, left out.",
+    "name": "« Guide pratique en santé mentale à destination des usagers, Maine-et-Loire », ARS Pays de la Loire, novembre 2019",
+    "title": "Guide pratique en santé mentale, Maine-et-Loire",
+    "edition": "novembre 2019",
+    "url": "https://www.pays-de-la-loire.ars.sante.fr/system/files/2020-02/Guide_pratique_en_sante_mentale_usagers-maine-et-loire.pdf",
+    "archive_pending": true,
+    "sha256": "1af1af60779ebdec2dea5ea28ee18cc6c4755163889c4d47c7d91a7d02817505",
+    "file": "ars-pdl-guide-sante-mentale-49-2019.pdf",
+    "append": true
   }
 }
