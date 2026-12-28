@@ -44,6 +44,7 @@
     "keep_finess": true
   },
   "cglpl-cpa-ain-2019": {
+    "note": "Second CGLPL visit of the Centre psychothérapique de l'Ain (3 to 13 June 2019): p.18 gives the six adult admission units of the Saint-Georges site by sector (Centre, Ouest, Est, Sud, the ANAP names of 01G01-01G04), p.101 and p.103 the two child psychiatry units of the single intersector 01I01. Appended to the sectors' structures.",
     "name": "Rapport de deuxième visite du Centre psychothérapique de l'Ain (Bourg-en-Bresse) par le CGLPL, visite de juin 2019",
     "title": "CGLPL, deuxième visite du CPA de Bourg-en-Bresse",
     "edition": "juin 2019",
@@ -51,7 +52,8 @@
     "archive": "https://web.archive.org/web/20261226132053id_/https://www.cglpl.fr/app/uploads/2024/10/rapport-de-la-deuxieme-visite-du-centre-psychotherapique-de-lain-a-bourg-en-bresse-ain.pdf",
     "pinned": "archive",
     "sha256": "d4b94b73945f710cb26683f4bc34994410f2bdd710221668f55ac001929b4349",
-    "file": "cglpl-cpa-ain-2019.pdf"
+    "file": "cglpl-cpa-ain-2019.pdf",
+    "append": true
   },
   "cpa01-secteur-centre-communes-p1": {
     "doc": "cpa01-secteur-*: commune_checks.py (Ain, data/commune-checks.csv).",

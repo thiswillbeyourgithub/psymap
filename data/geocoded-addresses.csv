@@ -27,6 +27,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 01,"60, rue Aristide Briand, 01500 Ambérieu-en-Bugey",45.95822,5.35191,0.97,housenumber,Rue Aristide Briand,01500,Ambérieu-en-Bugey,,01004
 01,900 route de Paris 01440 Viriat,46.22229,5.20918,0.96,housenumber,Route de Paris,01440,Viriat,,01451
 01,Allée de L'Esme 01600 Trévoux,45.93674,4.78839,0.95,street,Allee de l’Esme,01600,Trévoux,,01427
+01,Avenue de Marboz 01000 Bourg-en-Bresse,46.22193,5.22829,0.97,street,avenue de marboz,01000,Bourg-en-Bresse,,01053
 01,"Ilot Baudin, 01300 Belley",45.75928,5.69036,0.81,locality,,01300,Belley,,01034
 01,Ilôt Baudin 01300 Belley,45.75928,5.69036,0.81,locality,,01300,Belley,,01034
 01,Place de la Résistance 01340 Montrevel-en-Bresse,46.33732,5.13002,0.95,street,Place de la Résistance,01340,Montrevel-en-Bresse,,01266
