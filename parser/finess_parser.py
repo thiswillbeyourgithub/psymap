@@ -178,7 +178,10 @@ FINESS_SOURCE: dict[str, str] = {
 # 04 92 20 14 30).
 # CH Aurillac child psychiatry page (December 2026) puts the Maurs child CMP
 # at 27 place de l'Europe, 04 71 49 03 64: "" drops "CMP ENFANT MAURS"
-# (15I01, 7 avenue de Bagnac, no phone).
+# (15I01, 7 avenue de Bagnac, no phone). The same page (August 2026) puts the
+# Aurillac child CMP on boulevard Louis Dauzier, 04 71 46 47 34: "" drops "CMP
+# ENFANT - AURILLAC" (15I01, 50 avenue de la République, the hospital's
+# address, no phone).
 # CH Montauban child psychiatry page (April 2026) and the Sante.fr 82I01
 # fiche (December 2026) put the Montauban child CMP at 23 rue du Docteur
 # Alibert, 05 63 92 86 93: "" drops "CMP PIJ CH MONTAUBAN" (82I01, 100 rue
@@ -253,6 +256,7 @@ SECTORS: dict[str, str] = {
     "120006986": "",
     "120008933": "12I01",
     "120008925": "12I01",
+    "150004158": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
