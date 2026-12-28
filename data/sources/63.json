@@ -119,5 +119,49 @@
     "pinned": "archive",
     "sha256": "aae76873403f2885709df3d24398ceb69e30b0d1e9fa3faff461fed5812118f3",
     "file": "clsm-issoire-etude-2021.pdf"
+  },
+  "sante-fr-chu63-berlioz-hc": {
+    "note": "Santé.fr (ROR) page of the CHU unit titled « Psychiatrie a - berlioz (63g08) : hc », hc being hospitalisation complète. Appended to the sector's structures.",
+    "name": "Fiche « Psychiatrie a - berlioz (63g08) : hc », CHU de Clermont-Ferrand, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, unité Berlioz (CHU de Clermont-Ferrand)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/clermont-ferrand/chu63-pole-psychiatrie/psychiatrie-berlioz-63g08-hc-psychose-du-sujet-jeune-et-schizophrenie",
+    "archive_pending": true,
+    "sha256": "2d1b2fc488462e8f747781a493962e6f9c054619103946174291d27568cf34ba",
+    "file": "sante-fr-chu63-berlioz-hc-2026.html",
+    "append": true
+  },
+  "sante-fr-chu63-rameau-hc": {
+    "note": "Santé.fr (ROR) page of the CHU unit titled « Géronto-psychiatrie a - rameau : hc (63g08) ». The CHU's own psychiatry page (December 2026) still lists the unité Rameau. Appended to the sector's structures.",
+    "name": "Fiche « Géronto-psychiatrie a - rameau : hc (63g08) », CHU de Clermont-Ferrand, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, unité Rameau (CHU de Clermont-Ferrand)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/clermont-ferrand/chu63-pole-psychiatrie/geronto-psychiatrie-rameau-hc-63g08",
+    "archive_pending": true,
+    "sha256": "ea60083d656ffccff4e6a4b494d42280d7bbb26ae68aafd5db784a40c14d926f",
+    "file": "sante-fr-chu63-rameau-hc-2026.html",
+    "append": true
+  },
+  "cglpl-ch-thiers-2025": {
+    "note": "CGLPL report on the mental health pole of the CH de Thiers (visit of July 2025). Page 10: the adult service serves « les secteurs psychiatriques de Thiers (63G01) et d'Ambert (63G02) » and has one full-time unit, George Sand, on the site Route de Fau. No phone is printed for the unit. Appended to the sectors' structures.",
+    "name": "« Rapport de visite : Pôle de santé mentale du centre hospitalier de Thiers (Puy-de-Dôme) », CGLPL, février 2026 (visite de juillet 2025)",
+    "title": "CGLPL, CH de Thiers, visite de 2025",
+    "edition": "février 2026",
+    "url": "https://www.cglpl.fr/app/uploads/2026/02/rapport-de-visite-du-pole-de-psychiatrie-du-centre-hospitalier-de-thiers-puy-de-dome.pdf",
+    "archive_pending": true,
+    "sha256": "58fe8132030aec5c17c4811206294f7a7fc9e688116ba3d96778243bcba22fb1",
+    "file": "cglpl-ch-thiers-2025.pdf",
+    "append": true
+  },
+  "cglpl-chsm-clermont-2022": {
+    "note": "CGLPL report on the CH Sainte-Marie de Clermont-Ferrand (visit of February 2022). Page 15: the hospital covers one child and adolescent sector and has two units for minors, the USE (a weekday unit, left out) and the crisis unit UFADO. The ANAP map gives the Association Hospitalière Sainte-Marie exactly one child sector, 63I02. No phone is printed for the unit. Appended to the sector's structures.",
+    "name": "« Rapport de visite : Centre hospitalier spécialisé Sainte-Marie de Clermont-Ferrand (Puy-de-Dôme) », CGLPL, février 2023 (visite de février 2022)",
+    "title": "CGLPL, CH Sainte-Marie de Clermont-Ferrand, visite de 2022",
+    "edition": "février 2023",
+    "url": "https://www.cglpl.fr/app/uploads/2023/02/Rapport-de-la-deuxi%C3%A8me-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-Sainte-Marie-de-Clermont-Ferrand-Puy-de-D%C3%B4me.pdf",
+    "archive_pending": true,
+    "sha256": "4c14c2b2b860d9e3b6ff3e50b1e92beff5f356ec08a67120babfe711759516c8",
+    "file": "cglpl-chsm-clermont-2022.pdf",
+    "append": true
   }
 }

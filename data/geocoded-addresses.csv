@@ -1888,18 +1888,23 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 63,"14 Avenue Georges Clémenceau, 63600 Ambert",45.55271,3.74093,0.96,housenumber,Avenue Georges Clémenceau,63600,Ambert,,63003
 63,2 bis rue Eugène Gilbert 63200 RIOM,45.88920,3.11000,0.88,housenumber,Rue Eugène Gilbert,63200,Riom,,63300
 63,"3 rue Émile Zola, 63360 Gerzat",45.82446,3.14634,0.96,housenumber,rue Emile Zola,63360,Gerzat,,63164
+63,33 rue Gabriel Péri 63000 Clermont-Ferrand,45.77988,3.07737,0.97,housenumber,rue Gabriel Péri,63000,Clermont-Ferrand,,63113
 63,"33 rue Gabriel Péri, CS 9912, 63037 Clermont-Ferrand Cedex 1",45.77988,3.07737,0.85,housenumber,rue Gabriel Péri,63000,Clermont-Ferrand,,63113
 63,"35 rue du Commerce, 63800 Cournon d'Auvergne",45.73993,3.20129,0.97,housenumber,rue du Commerce,63800,Cournon-d'Auvergne,,63124
 63,"35 rue du commerce, 63 800 Cournon",45.73993,3.20129,0.73,housenumber,rue du Commerce,63800,Cournon-d'Auvergne,,63124
 63,37 rue Gabriel Péri 63037 CLERMONT-FERRAND,45.78051,3.07682,0.85,housenumber,rue Gabriel Péri,63000,Clermont-Ferrand,,63113
 63,5 bis avenue Antoine Caux 63200 RIOM,45.88871,3.11011,0.80,street,Avenue Antoine Caux,63200,Riom,,63300
 63,"58 Rue Montalembert, 63000 Clermont-Ferrand",45.75691,3.09437,0.97,housenumber,rue Montalembert,63000,Clermont-Ferrand,,63113
+63,"58 rue Montalembert, 63000 Clermont-Ferrand",45.75691,3.09437,0.97,housenumber,rue Montalembert,63000,Clermont-Ferrand,,63113
 63,"66 avenue Antonin Gaillard, 63500 Issoire",45.54787,3.26193,0.96,housenumber,Avenue Antonin Gaillard,63500,Issoire,,63178
 63,7 boulevard André Malraux 63500 ISSOIRE,45.54528,3.24324,0.96,housenumber,Boulevard André Malraux,63500,Issoire,,63178
 63,"9 Place Les Chazeaux, 63600 Ambert",45.55053,3.74170,0.66,housenumber,Rue des Chazeaux,63600,Ambert,,63003
 63,Centre social 10 Rue Jean Jaurès 63700 Saint-ELOY LES MINES,46.16815,2.83055,0.75,housenumber,Rue Jean Jaurès,63700,Saint-Éloy-les-Mines,,63338
 63,Cité de Montjoie 63700 YOUX,46.13119,2.81815,0.79,street,Rue de Montjoie,63700,Youx,,63471
+63,Route du Fau 63300 Thiers,45.85516,3.51568,0.96,street,Route du Fau,63300,Thiers,,63430
 63,"Route du Fau, 63300 Thiers",45.85515,3.51580,0.96,street,Route du Fau,63300,Thiers,,63430
+63,"Rue Montalembert, 63000 Clermont-Ferrand",45.75851,3.09416,0.97,street,rue Montalembert,63000,Clermont-Ferrand,,63113
+63,"rue Montalembert, 63000 Clermont-Ferrand",45.75851,3.09416,0.97,street,rue Montalembert,63000,Clermont-Ferrand,,63113
 64,1 avenue Pierre Angot – 64150 MOURENX,43.36825,-0.62631,0.95,housenumber,Avenue Pierre Angot,64150,Mourenx,,64410
 64,"1, avenue Pierre Angot, 64150 Mourenx",43.36825,-0.62631,0.95,housenumber,Avenue Pierre Angot,64150,Mourenx,,64410
 64,11 rue Gaskoina 64240 Hasparren,43.38498,-1.30637,0.96,housenumber,Rue Gaskoina,64240,Hasparren,,64256
