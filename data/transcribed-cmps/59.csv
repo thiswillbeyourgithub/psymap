@@ -47,3 +47,16 @@ epsm-lm-clinique-jerome-bosch,0,59G21,"Clinique Jérôme Bosch, hospitalisation 
 sante-fr-chu-lille-cac,0,59G08,"Centre d’accueil et de crise (CAC), hospitalisation complète","R andre verhaeghe, 59037 Lille",03 20 44 42 15,"Hôpital Fontan, CHU de Lille."
 sante-fr-chu-lille-clerambault,0,59G08,"Unité De Clérambault, hospitalisation complète en soins sans consentement","R andre verhaeghe, 59037 Lille",03 20 44 42 15,"Hôpital Fontan, CHU de Lille."
 sante-fr-chu-lille-deniker,0,59G08,"Unité Deniker, hospitalisation complète en soins libres","R andre verhaeghe, 59037 Lille",03 20 44 42 15,"Hôpital Fontan, CHU de Lille."
+epsm-al-hopitaux-et-cliniques,0,59G11,"Unité d’hospitalisation générale (UPG) G11, Clinique de psychiatrie de Lille","1 rue de Lommelet, BP4, 59871 Saint-André-lez-Lille cedex",03 20 63 76 00,
+epsm-al-hopitaux-et-cliniques,0,59G22,"Unité d’hospitalisation générale (UPG) G22, Clinique de psychiatrie de Lille","1 rue de Lommelet, BP4, 59871 Saint-André-lez-Lille cedex",03 20 63 76 00,
+epsm-al-hopitaux-et-cliniques,0,59G23,"Unité d’hospitalisation générale (UPG) G23, Clinique de psychiatrie de Lille","1 rue de Lommelet, BP4, 59871 Saint-André-lez-Lille cedex",03 20 63 76 00,
+epsm-al-hopitaux-et-cliniques,0,59G24,"Unité d’hospitalisation générale (UPG) G24, Clinique de psychiatrie de Lille","1 rue de Lommelet, BP4, 59871 Saint-André-lez-Lille cedex",03 20 63 76 00,
+epsm-al-hopitaux-et-cliniques,0,59G12,"Unité d’hospitalisation générale (UPG) G12, Hôpital Lucien Bonnafé","140 rue de Charleroi, 59100 Roubaix",03 28 32 50 10,
+epsm-al-hopitaux-et-cliniques,0,59G13,"Unité d’hospitalisation générale (UPG) G13, Hôpital Lucien Bonnafé","140 rue de Charleroi, 59100 Roubaix",03 28 32 50 10,
+epsm-al-hopitaux-et-cliniques,0,59G14,"Unité d’hospitalisation générale (UPG) G14, Hôpital Lucien Bonnafé","140 rue de Charleroi, 59100 Roubaix",03 28 32 50 10,
+epsm-al-hopitaux-et-cliniques,0,59G15,"Unité d’hospitalisation générale (UPG) G15, Hôpital Lucien Bonnafé","140 rue de Charleroi, 59100 Roubaix",03 28 32 50 10,
+epsm-al-hopitaux-et-cliniques,0,59G12,"Centre d'Accueil Psychiatrique Intersectoriel (CAPI), hospitalisation courte en soins libres","140 rue de Charleroi, 59100 Roubaix",03 28 32 50 60,"Unité commune aux secteurs 59G12, 59G13, 59G14 et 59G15."
+epsm-al-hopitaux-et-cliniques,0,59G13,"Centre d'Accueil Psychiatrique Intersectoriel (CAPI), hospitalisation courte en soins libres","140 rue de Charleroi, 59100 Roubaix",03 28 32 50 60,"Unité commune aux secteurs 59G12, 59G13, 59G14 et 59G15."
+epsm-al-hopitaux-et-cliniques,0,59G14,"Centre d'Accueil Psychiatrique Intersectoriel (CAPI), hospitalisation courte en soins libres","140 rue de Charleroi, 59100 Roubaix",03 28 32 50 60,"Unité commune aux secteurs 59G12, 59G13, 59G14 et 59G15."
+epsm-al-hopitaux-et-cliniques,0,59G15,"Centre d'Accueil Psychiatrique Intersectoriel (CAPI), hospitalisation courte en soins libres","140 rue de Charleroi, 59100 Roubaix",03 28 32 50 60,"Unité commune aux secteurs 59G12, 59G13, 59G14 et 59G15."
+epsm-al-hopitaux-et-cliniques,0,59I04,"Clinique de l'Ado, hospitalisation","1 rue de lommelet, 59350 Saint-André-lez-Lille",03 59 09 03 70,"Unité intersectorielle, 12 à 16 ans."

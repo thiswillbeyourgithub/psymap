@@ -1584,6 +1584,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 58,Place Louis Bouiller - 58240,46.79057,3.11548,0.81,street,Place Louis Bouiller,58240,Saint-Pierre-le-Moûtier,,58264
 58,Rue du Collège - 58400,50.69643,3.17800,0.69,street,Rue du Collège,59100,Roubaix,,59512
 59,"1 place des Bleuets, 59250 Halluin",50.77953,3.11493,0.95,housenumber,Place des Bleuets,59250,Halluin,,59279
+59,"1 rue de Lommelet, BP4, 59871 Saint-André-lez-Lille cedex",50.66528,3.04546,0.79,street,Rue de Lommelet,59350,Saint-André-lez-Lille,,59527
+59,"1 rue de lommelet, 59350 Saint-André-lez-Lille",50.66528,3.04546,0.91,street,Rue de Lommelet,59350,Saint-André-lez-Lille,,59527
 59,"1, rue des Comices, 59650 Villeneuve-d’Ascq",50.64061,3.15241,0.97,housenumber,Rue des Comices,59650,Villeneuve-d'Ascq,,59009
 59,"10 bis, place du marché aux toiles, 59280 Armentières",50.68822,2.88269,0.84,housenumber,Place du Marche aux Toiles,59280,Armentières,,59017
 59,"101, rue des prêtres - Le Cerisier, 59660 Merville",50.64523,2.63637,0.72,housenumber,Rue des Pretres,59660,Merville,,59400
@@ -1598,6 +1600,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"13, Cour Godart, 59160 Lomme",50.63933,3.01833,0.87,street,Cour Godart,59160,Lille,Lomme,59350
 59,"13, rue Denis Papin, 59760 Grande-Synthe",51.01915,2.29822,0.96,housenumber,Rue Denis Papin,59760,Grande-Synthe,,59271
 59,"13, résidence Matisse - Place du marché, 59620 Aulnoye-Aymeries",50.19706,3.84080,0.81,housenumber,Résidence Henri Matisse Pl du Marché,59620,Aulnoye-Aymeries,,59033
+59,"140 rue de Charleroi, 59100 Roubaix",50.68196,3.20020,0.97,housenumber,Rue de Charleroi,59100,Roubaix,,59512
 59,"142, rue Gambetta, 59330 Hautmont",50.25732,3.90899,0.97,housenumber,Rue Gambetta,59330,Hautmont,,59291
 59,"155 Rue du Président Coty, 59200 Tourcoing",50.74342,3.18159,0.98,housenumber,Rue du Président Coty,59200,Tourcoing,,59599
 59,"172, rue de Wazemmes, 59000 Lille",50.62309,3.05498,0.98,housenumber,Rue de Wazemmes,59000,Lille,Lille,59350

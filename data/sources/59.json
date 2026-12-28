@@ -364,5 +364,16 @@
     "sha256": "904fb6d3bd45f1ddb1dffeedd11e03ff51441929b65ba7290d18b0520352392e",
     "file": "sante-fr-chu-lille-deniker-2026.html",
     "append": true
+  },
+  "epsm-al-hopitaux-et-cliniques": {
+    "note": "Nord, EPSM de l'agglomération lilloise, directory of its hospitals and clinics (addresses, phones). The CGLPL report (visit of December 2019, published February 2021, https://www.cglpl.fr/app/uploads/2021/02/Rapport-de-visite-de-l%C3%A9tablissement-public-de-sant%C3%A9-mentale-de-lagglom%C3%A9ration-lilloise-Nord.pdf) gives each general psychiatry sector one closed general hospitalisation unit (UPG, 20 beds) on its site, Clinique de psychiatrie de Lille at Saint-André for 59G11, 59G22, 59G23 and 59G24, Hôpital Lucien Bonnafé at Roubaix for 59G12 to 59G15, and the CAPI (20 beds, short stays in soins libres) for the four Roubaix sectors; the directory pages per sector list the same sites (https://www.epsm-al.fr/annuaire/structures?field_secteur_target_id=19 for 59G11, 26 for 59G12), and the Clinique de l'Ado under 59I04 (id 38).",
+    "name": "Annuaire « Hôpitaux et cliniques », EPSM de l'agglomération lilloise, consulté en décembre 2026",
+    "title": "EPSM de l'agglomération lilloise, hôpitaux et cliniques",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-al.fr/annuaire/structures?field_structure_type_target_id=30",
+    "archive_pending": true,
+    "sha256": "afca0dd12941f79da543b09f043e445f5b78c2c23598a105f71ed606f9b6b4f3",
+    "file": "epsm-al-hopitaux-et-cliniques-2026.html",
+    "append": true
   }
 }
