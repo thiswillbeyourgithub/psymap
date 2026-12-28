@@ -3228,7 +3228,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 88,10 rue du 10e Bataillon de Chasseurs à Pied 88100 Saint-Dié-des-Vosges,48.28279,6.95564,0.87,housenumber,Rue 10ème Bataillon de Chasseurs a Pieds,88100,Saint-Dié-des-Vosges,,88413
 88,10 rue du Luxembourg 88800 Vittel,48.20255,5.93874,0.95,housenumber,Rue du Luxembourg,88800,Vittel,,88516
 88,"11, Chemin des Granges Puton, 88200, Remiremont",48.01005,6.58806,0.96,housenumber,Chemin des Granges Puton,88200,Remiremont,,88383
+88,"1115 Av. René Porterat, 88500 Mirecourt",48.29868,6.11955,0.83,housenumber,Avenue René Porterat,88500,Mirecourt,,88304
 88,1115 avenue Porterat 88500 MIRECOURT,48.29868,6.11955,0.85,housenumber,Avenue René Porterat,88500,Mirecourt,,88304
+88,1115 avenue Porterat 88500 Mirecourt,48.29868,6.11955,0.85,housenumber,Avenue René Porterat,88500,Mirecourt,,88304
 88,"13B boulevard de la Jamagne, 88400 Gérardmer",48.07480,6.87379,0.88,housenumber,Boulevard de la Jamagne,88400,Gérardmer,,88196
 88,14 rue Marcelle Goulette - 88130 Charmes,48.37286,6.29357,0.86,housenumber,Rue Marcel Goulette,88130,Charmes,,88090
 88,16 rue de l'hôpital - 88600 BRUYERES,48.20680,6.72366,0.95,housenumber,Rue de l'Hôpital,88600,Bruyères,,88078

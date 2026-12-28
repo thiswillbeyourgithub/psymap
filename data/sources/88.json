@@ -363,6 +363,7 @@
     "file": "cglpl-ravenel-2019.pdf"
   },
   "ch-ravenel-poles-2026": {
+    "note": "CH Ravenel poles page: the Remiremont pole's full-time unit Chopin (88G02, the code of the pole's Remiremont and Gérardmer CMPs) and the Déodatie pole's admission unit Apollinaire (88G05, the code of its Saint-Dié CMP), both at the Mirecourt site; the page gives no unit phone. The Ouest vosgien unit Colisée is left out: that pole's CMPs fall in both 88G01 and 88G03 by commune only. Appended to the sectors' structures.",
     "name": "Page « Les pôles du CHR » du CH Ravenel (Epsytera), février 2026",
     "title": "CH Ravenel, les pôles",
     "edition": "février 2026",
@@ -370,6 +371,29 @@
     "archive": "https://web.archive.org/web/20261226131806id_/https://epsytera.fr/ch-ravenel/les-poles-du-chr/",
     "pinned": "archive",
     "sha256": "3ecc48af15464fb980d2e9c748902ba0686a66599a2db0d852b1dd1f909934ce",
-    "file": "ch-ravenel-poles-2026.html"
+    "file": "ch-ravenel-poles-2026.html",
+    "append": true
+  },
+  "ch-ravenel-pole-vosges-centrales": {
+    "note": "CH Ravenel Vosges Centrales pole page: admission units Artaud and Baudelaire (full-time, Mirecourt site) with their secretariat phones, on 88G04 (the code of the pole's Epinal and Xertigny CMPs). Appended to the sector's structures.",
+    "name": "Page « Pôle des Vosges Centrales », site Epsytera du CH Ravenel, consultée en décembre 2026",
+    "title": "CH Ravenel, pôle des Vosges Centrales",
+    "edition": "consultée en décembre 2026",
+    "url": "https://epsytera.fr/centre-hospitalier-ravenel/pole-psychiatrie-adulte-ch-ravenel/pole-des-vosges-centrales/",
+    "archive_pending": true,
+    "sha256": "7fc314c4677dc3d31435e0df0d68ad9228514464c07cbb2bfb95a0f4cfe0deb4",
+    "file": "ch-ravenel-pole-vosges-centrales-2026.html",
+    "append": true
+  },
+  "ch-ravenel-pole-enfant-adolescents": {
+    "note": "CH Ravenel child and adolescent pole page: the pole is departmental (ch-ravenel-poles-2026) and Tremplin is its only full-time unit, so it goes on 88I01 and 88I02. Appended to the sectors' structures.",
+    "name": "Page « Pôle Enfants et Adolescents », site Epsytera du CH Ravenel, consultée en décembre 2026",
+    "title": "CH Ravenel, pôle Enfants et Adolescents",
+    "edition": "consultée en décembre 2026",
+    "url": "https://epsytera.fr/centre-hospitalier-ravenel/pole-enfant-et-adolescents/",
+    "archive_pending": true,
+    "sha256": "3bbb1d48dd4cf0ae0c79bf8927ebb0f7ea6ba407b035d6a24cad62097bef81c0",
+    "file": "ch-ravenel-pole-enfant-adolescents-2026.html",
+    "append": true
   }
 }
