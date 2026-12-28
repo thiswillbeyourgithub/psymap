@@ -59,6 +59,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 03,"24 rue Bintot, Vichy",46.12841,3.42252,0.97,housenumber,Rue Bintot,03200,Vichy,,03310
 03,"29 rue Pierre et Marie Curie, Saint-Pourçain-sur-Sioule",46.30997,3.30171,0.96,housenumber,Rue Pierre et Marie Curie,03500,Saint-Pourçain-sur-Sioule,,03254
 03,"3 Rue Jean Billaud, 03100 Montluçon",46.34219,2.58826,0.97,housenumber,Rue Jean Billaud,03100,Montluçon,,03185
+03,30 Rue Roc 03170 Saint-Angel,46.33991,2.64460,0.65,street,Rue Roc du Saint,03170,Saint-Angel,,03217
+03,"30 rue Roc, 03170 Saint-Angel",46.33991,2.64460,0.65,street,Rue Roc du Saint,03170,Saint-Angel,,03217
 03,"32 Cours Tracy, 03300 Cusset",46.13471,3.45549,0.96,housenumber,Cours Tracy,03300,Cusset,,03095
 03,"32 rue Champ Feuillet, 03500 Saint-Pourçain-sur-Sioule",46.30441,3.28216,0.91,housenumber,Rue du Champ Feuillet,03500,Saint-Pourçain-sur-Sioule,,03254
 03,"32, cours Tracy, 03300 Cusset",46.13471,3.45549,0.96,housenumber,Cours Tracy,03300,Cusset,,03095
@@ -72,11 +74,15 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 03,"7, parc le Plessis, 03130 Le Donjon",46.35359,3.79517,0.89,street,Parc le Plessis,03130,Le Donjon,,03103
 03,"8 Impasse du Chateau d’Eau, 03200 Vichy",46.12139,3.42508,0.96,housenumber,Impasse du Chateau d'Eau,03200,Vichy,,03310
 03,"8, rue du Chateau, 03200 Vichy",46.12577,3.43364,0.77,housenumber,Rue de Chateaudun,03200,Vichy,,03310
+03,"Boulevard Denière, BP 2757, 03207 Vichy Cédex",46.12823,3.43389,0.72,street,Boulevard Denière,03200,Vichy,,03310
 03,"Boulevard de l’Hotel de Ville, 03120 Lapalisse",46.25005,3.63877,0.95,street,Boulevard de l’Hotel de Ville,03120,Lapalisse,,03138
+03,"Centre hospitalier, 03360 Ainay-le-Château",46.71231,2.69427,0.57,street,Rue de l’Hôpital,03360,Ainay-le-Château,,03003
 03,"Espace Georges Canguilhem, Impasse Victoria, Vichy",46.12792,3.42212,0.46,street,Impasse Victoria,03200,Vichy,,03310
 03,"Maison Médicale, 4bis avenue du Stade, Lurcy-Lévis",46.73451,2.94389,0.80,street,Avenue du Stade,03320,Lurcy-Lévis,,03155
 03,"Maison de Santé Pluridisciplinaire, 91 Boulevard Jean Bignon, 03160 Bourbon-L'Archambault",46.58286,3.04923,0.90,street,Boulevard Jean Bignon,03160,Bourbon-l'Archambault,,03036
 03,"Maison de Santé, 6ter rue Charles-Louis Philippe, Cosne-d'Allier",46.47835,2.83114,0.95,housenumber,Rue Charles Louis Philippe,03430,Cosne-d'Allier,,03084
+03,Route de Gennetines 03400 Yzeure,46.57544,3.34729,0.97,street,Route de Gennetines,03400,Yzeure,,03321
+03,"Route de Gennetines, 03400 Yzeure",46.57544,3.34729,0.97,street,Route de Gennetines,03400,Yzeure,,03321
 03,"Route de Vichy, 03290 Dompierre-sur-Besbre",46.51332,3.67567,0.96,street,Route de Vichy,03290,Dompierre-sur-Besbre,,03102
 03,"Rue Roger Dégoulange, 03250 Le Mayet-de-Montagne",46.07129,3.66434,0.95,street,Rue Roger Dégoulange,03250,Le Mayet-de-Montagne,,03165
 03,"Rue de la Gendarmerie, 03150 Varennes-sur-Allier",46.31545,3.39760,0.95,street,Rue de la Gendarmerie,03150,Varennes-sur-Allier,,03298

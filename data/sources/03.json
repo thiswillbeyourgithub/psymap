@@ -314,5 +314,115 @@
     "sha256": "80e0db3eed7ce7300358a569daf71a779346bfe2245584c3a1d76c2dec9b3faa",
     "file": "ch-moulins-yzeure-cmp-enfants-2026.html",
     "keep_finess": true
+  },
+  "sante-fr-hc-carbillet-03g01": {
+    "note": "Allier, Santé.fr fiche of December 2026 of the Carbillet admission pavilion of the CH de Moulins-Yzeure, full-time hospitalisation of sector 03G01 (code in the title). Its only phone, given as the secretariat, is the hospital switchboard.",
+    "name": "Fiche « Hospitalisation complète pavillon d'entrée Carbillet (secteur 03G01) », Santé.fr, décembre 2026",
+    "title": "Santé.fr, hospitalisation complète pavillon d'entrée Carbillet (03G01)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/yzeure/ch-specialise-yzeure/hospitalisation-complete-pavillon-dentree-carbillet-secteur-03g01",
+    "archive_pending": true,
+    "sha256": "8156f6b9815fa3abc972152b791b4260ebf7118567849bf35cd0e6dffc2ebcc3",
+    "file": "sante-fr-hc-carbillet-03g01-2026.html",
+    "append": true
+  },
+  "sante-fr-hc-lauzier-03g02": {
+    "note": "Allier, Santé.fr fiche of December 2026 of the Lauzier admission pavilion of the CH de Moulins-Yzeure, full-time hospitalisation of sector 03G02 (code in the title). Its only phone, given as the secretariat, is the hospital switchboard.",
+    "name": "Fiche « Hospitalisation complète pavillon d'entrée Lauzier (secteur 03G02) », Santé.fr, décembre 2026",
+    "title": "Santé.fr, hospitalisation complète pavillon d'entrée Lauzier (03G02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/yzeure/ch-specialise-yzeure/hospitalisation-complete-pavillon-dentree-lauzier-secteur-03g02",
+    "archive_pending": true,
+    "sha256": "2e5233eb4a29ece4da9e01aba3c5ae3d7fc29c32ff7d3dbe03b96f62b3015aa4",
+    "file": "sante-fr-hc-lauzier-03g02-2026.html",
+    "append": true
+  },
+  "ch-moulins-yzeure-sante-mentale": {
+    "note": "Allier, CH de Moulins-Yzeure, page of December 2026 on its mental health offer, all on the Yzeure site: the full-time geriatric psychiatry unit of the hospital, which runs the adult sectors 03G01 and 03G02, and the full-time adolescent unit for the 12-18 year olds of the whole department (03I01-03I03). Long-stay units are left out. No street or unit phone.",
+    "name": "Page « Santé mentale », CH de Moulins-Yzeure, décembre 2026",
+    "title": "CH de Moulins-Yzeure, santé mentale",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-moulins-yzeure.fr/notre-offre-de-soin/sante-mentale/",
+    "archive_pending": true,
+    "sha256": "7a67d6e7fe162a7429998ded0f1b4e59ce55e772788a84836075741de7501f6d",
+    "file": "ch-moulins-yzeure-sante-mentale-2026.html",
+    "append": true
+  },
+  "ch-vichy-psychiatrie-vichy-ouest-hospitalisation": {
+    "note": "Allier, CH de Vichy, page of November 2026 of the full-time unit of the Vichy-Ouest sector (03G03 in repo, whose CMP is the CMP Vichy Ouest), building 5, with its secretariat phone.",
+    "name": "Page « Psychiatrie Vichy-Ouest hospitalisation », CH de Vichy, novembre 2026",
+    "title": "CH de Vichy, psychiatrie Vichy-Ouest hospitalisation",
+    "edition": "novembre 2026",
+    "url": "https://www.ch-vichy.fr/mdepartment/psychiatrie-vichy-ouest-hospitalisation/",
+    "archive_pending": true,
+    "sha256": "bd4baed7ca8fed12e826bd1183553fa71f02ec33ad299a5c38cb6875e8459080",
+    "file": "ch-vichy-psychiatrie-vichy-ouest-hospitalisation-2026.html",
+    "append": true
+  },
+  "ch-vichy-psychiatrie-vichy-est-hospitalisation": {
+    "note": "Allier, CH de Vichy, page of January 2026 of the full-time unit of the Vichy-Est sector (03G04 in repo, whose CMP is the CMP Vichy Est), building 6, with its secretariat phone.",
+    "name": "Page « Psychiatrie Vichy-Est hospitalisation », CH de Vichy, janvier 2026",
+    "title": "CH de Vichy, psychiatrie Vichy-Est hospitalisation",
+    "edition": "janvier 2026",
+    "url": "https://www.ch-vichy.fr/mdepartment/psychiatrie-vichy-est-hospitalisation/",
+    "archive_pending": true,
+    "sha256": "611b453242b51d9d61f08d779280937ae14430409fa7e488db750db3c6b3a186",
+    "file": "ch-vichy-psychiatrie-vichy-est-hospitalisation-2026.html",
+    "append": true
+  },
+  "ch-vichy-upsa": {
+    "note": "Allier, CH de Vichy, page of January 2026 of its geriatric psychiatry unit (UPSA), full-time, building 16, with its secretariat phone. It is the only elderly unit of the hospital, which runs both Vichy adult sectors (03G03, 03G04).",
+    "name": "Page « Unité de psychiatrie sujet âgé (UPSA) », CH de Vichy, janvier 2026",
+    "title": "CH de Vichy, unité de psychiatrie sujet âgé",
+    "edition": "janvier 2026",
+    "url": "https://www.ch-vichy.fr/mdepartment/unite-psychiatrie-sujet-age/",
+    "archive_pending": true,
+    "sha256": "8082997696e389eb5722c1227e4d8e373a346555c7dffa69fee262ee5229772b",
+    "file": "ch-vichy-upsa-2026.html",
+    "append": true
+  },
+  "sante-fr-unite-admission-est-03g05": {
+    "note": "Allier, Santé.fr fiche of December 2026 of the Est admission unit of the CH de Montluçon (Châtelard site), full-time hospitalisation of sector 03G05 (code in the title, which matches the Est CMP of the repo). Its only phone, given as the secretariat, is the hospital switchboard.",
+    "name": "Fiche « Unité admission est (03G05) », Santé.fr, décembre 2026",
+    "title": "Santé.fr, unité admission est (03G05)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/saint-angel/service-de-psychiatrie-chatelard/unite-admission-est-03g05",
+    "archive_pending": true,
+    "sha256": "b78aae0fb663c6c534a9d85d3fad4717f18bdaef845264d9537c231e40c9541c",
+    "file": "sante-fr-unite-admission-est-03g05-2026.html",
+    "append": true
+  },
+  "sante-fr-unite-admission-ouest-03g06": {
+    "note": "Allier, Santé.fr fiche of December 2026 of the Ouest admission unit of the CH de Montluçon (Châtelard site), full-time hospitalisation of sector 03G06 (code in the title, which matches the Lakanal Ouest CMP of the repo). Its only phone, given as the secretariat, is the hospital switchboard.",
+    "name": "Fiche « Unité admission ouest (03G06) », Santé.fr, décembre 2026",
+    "title": "Santé.fr, unité admission ouest (03G06)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/saint-angel/service-de-psychiatrie-chatelard/unite-admission-ouest-03g06",
+    "archive_pending": true,
+    "sha256": "55dcb9a57d53ba90cc8043b3bfac95a5db36e38756f05cc4e4162818d6c6fa45",
+    "file": "sante-fr-unite-admission-ouest-03g06-2026.html",
+    "append": true
+  },
+  "cglpl-ch-montlucon-2019": {
+    "note": "First CGLPL visit of the CH de Montluçon (9 to 12 September 2019), PDF of April 2021: p.15 gives the geriatric psychiatry admission unit (17 beds) of the Châtelard site, serving the same three sectors as the child psychiatry, i.e. Montluçon Ouest, Montluçon Est and Ainay-le-Château (03G05-03G07). The report swaps the 03G05/03G06 codes of the two Montluçon sectors, so only the sector names are used.",
+    "name": "« Rapport de visite : Centre hospitalier de Montluçon (Allier) », Contrôleur général des lieux de privation de liberté, avril 2021",
+    "title": "CGLPL, CH de Montluçon, visite de 2019",
+    "edition": "avril 2021",
+    "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-hospitalier-de-montlucon-allier.pdf",
+    "archive_pending": true,
+    "sha256": "32e0d711dffd94eb696640f1c1730a614f471be17488a70db18cac8730b6e771",
+    "file": "cglpl-ch-montlucon-2019.pdf",
+    "append": true
+  },
+  "chs-ainay-unite-d-accueil": {
+    "note": "Allier, CH d'Ainay-le-Château, page of its Unité d'Accueil (19 beds, short and medium stays), whose patients come from sector 03G07. Only the site-wide switchboard is given, so no phone.",
+    "name": "Page « Unité d'Accueil (UA) », CH d'Ainay-le-Château, consultée en décembre 2026",
+    "title": "CH d'Ainay-le-Château, unité d'accueil",
+    "edition": "consultée en décembre 2026",
+    "url": "https://chs-ainay.fr/index.php?page=unite-d-accueil",
+    "archive_pending": true,
+    "sha256": "fb89defea63f4f844e0b15518e06e4c0c9f225a8a83136d225d5629070f9e5bf",
+    "file": "chs-ainay-unite-d-accueil-2026.html",
+    "append": true
   }
 }
