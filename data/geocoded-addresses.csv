@@ -436,10 +436,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 15,27 place de l’Europe – 15600 MAURS,44.71304,2.19886,0.95,housenumber,Place de l’Europe,15600,Maurs,,15122
 15,"34 Rue Sorel, 15100 Saint-Flour",45.03444,3.09226,0.96,housenumber,Rue Sorel,15100,Saint-Flour,,15187
 15,"50 Avenue de la République, Aurillac",44.92552,2.43907,0.97,housenumber,Avenue de la République,15000,Aurillac,,15014
+15,50 avenue de la République 15000 Aurillac,44.92552,2.43907,0.97,housenumber,Avenue de la République,15000,Aurillac,,15014
+15,"50, avenue de la République 15000 Aurillac",44.92552,2.43907,0.97,housenumber,Avenue de la République,15000,Aurillac,,15014
 15,Avenue Fernand Talandier 15200 Mauriac,45.21668,2.34008,0.96,street,Avenue Fernand Talandier,15200,Mauriac,,15120
 15,Bd Fernand Tallandier – 15200 MAURIAC,45.21668,2.34008,0.75,street,Avenue Fernand Talandier,15200,Mauriac,,15120
 15,Bd Louis Dauzier – 15000 AURILLAC,44.92599,2.43212,0.75,street,Boulevard Louis Dauzier,15000,Aurillac,,15014
 15,"Centre communal de Santé – 27, place de l’Europe 15600 Maurs",44.71304,2.19886,0.95,housenumber,Place de l’Europe,15600,Maurs,,15122
+15,Volzac 15100 Saint-Flour,45.02822,3.06280,0.69,street,Lieu dit Volzac,15100,Saint-Flour,,15187
 16,1 rue du grand pré 16260 CHASSENEUIL,45.81920,0.44734,0.69,housenumber,Rue du Grand Pre,16260,Chasseneuil-sur-Bonnieure,,16085
 16,152 rue Alfred de Vigny 16000 ANGOULÊME,45.64743,0.17572,0.98,housenumber,Rue Alfred de Vigny,16000,Angoulême,,16015
 16,1bis avenue de la gare 16110 LA ROCHEFOUCAULD,45.74067,0.38773,0.95,housenumber,Avenue de la Gare,16110,La Rochefoucauld-en-Angoumois,La Rochefoucauld,16281

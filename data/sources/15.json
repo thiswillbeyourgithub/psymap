@@ -70,5 +70,38 @@
     "sha256": "7525c738d482bc508412a080747245bd39b9cd0bccae72eb4555733bd7cb8ee9",
     "file": "ch-aurillac-psychiatrie-enfant-adolescent-2026-12.html",
     "keep_finess": true
+  },
+  "cglpl-ch-aurillac-2021": {
+    "note": "First CGLPL visit of the CH Henri Mondor d'Aurillac (6 to 10 September 2021): p.15 gives the full-time units by sector. Its secteur 1 and secteur 2 are 15G01 and 15G02 (santé.fr names the secteur 2 unit Simon « 15g02 »; secteur 1 holds Mauriac, whose CMP is in 15G01). Simon, closed since, and Claude Bernard, now shared (ch-aurillac-claude-bernard), are not taken. Appended to the sectors' structures.",
+    "name": "« Rapport de visite : Centre hospitalier Henri Mondor à Aurillac (Cantal) », Contrôleur général des lieux de privation de liberté, visite de septembre 2021",
+    "title": "CGLPL, CH Henri Mondor d'Aurillac, visite de 2021",
+    "edition": "septembre 2021",
+    "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-hospitalier-henri-mondor-a-aurillac-cantal.pdf",
+    "archive_pending": true,
+    "sha256": "5c2e6bf55f209a3b66553d0a2ddb1215a027addde5bae358b97bed3a31cf8978",
+    "file": "cglpl-ch-aurillac-2021.pdf",
+    "append": true
+  },
+  "ch-aurillac-claude-bernard": {
+    "note": "CH d'Aurillac page of the locked unit Claude Bernard (15 beds), which it gives to the adult sectors 1 and 2 (15G01 and 15G02, see cglpl-ch-aurillac-2021). Appended to the sectors' structures.",
+    "name": "Page « Psychiatrie : Claude Bernard », CH Henri Mondor d'Aurillac, consultée en décembre 2026",
+    "title": "CH d'Aurillac, unité Claude Bernard",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-aurillac.fr/service/psychiatrie-claude-bernard/",
+    "archive_pending": true,
+    "sha256": "d33831bd3a5342fbcfcef58607e95d086f93a91197f5fa26391667e053ccb780",
+    "file": "ch-aurillac-claude-bernard-2026.html",
+    "append": true
+  },
+  "ch-stflour-psychiatrie": {
+    "note": "CH de Saint-Flour psychiatry page: its single adult sector (15G03) has the full-time units Sophia and Antinea (22 beds) on the Volzac site. Phone of the service secretariat. Appended to the sector's structures.",
+    "name": "Page « Psychiatrie », CH de Saint-Flour, consultée en décembre 2026",
+    "title": "CH de Saint-Flour, psychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-stflour.fr/service/psychiatrie/",
+    "archive_pending": true,
+    "sha256": "d7a9f195cce5cbecaa7347b77ead49c7ad12d924fe92f0893c945a165cf31f0b",
+    "file": "ch-stflour-psychiatrie-2026.html",
+    "append": true
   }
 }
