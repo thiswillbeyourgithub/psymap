@@ -2219,12 +2219,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 71,20 rue des Bordes (Entrée Place de la Charité) 71500 LOUHANS,46.62696,5.22359,0.72,housenumber,Rue des Bordes,71500,Louhans-Châteaurenaud,,71263
 71,"20 rue des bordes, 71500 Louhans",46.62696,5.22359,0.72,housenumber,Rue des Bordes,71500,Louhans-Châteaurenaud,,71263
 71,"23 rue Chaise, 71200 LE CREUSOT",46.80493,4.42708,0.81,housenumber,Rue de la Chaise,71200,Le Creusot,,71153
+71,"350 Bd Louis Escande, 71000 Mâcon",46.31599,4.81479,0.75,housenumber,Boulevard Louis Escande,71000,Mâcon,,71270
 71,"37 bis, rempart Saint-Vincent, 71100 Chalon-sur-Saône",46.78728,4.85194,0.89,housenumber,Rempart Saint-vincent,71100,Chalon-sur-Saône,,71076
 71,"4 Avenue Saint-exupéry, 71300 Montceau-les-Mines",46.67905,4.36852,0.96,housenumber,Avenue Saint-Exupéry,71300,Montceau-les-Mines,,71306
 71,4 av St Exupéry 71300 MONTCEAU,46.67905,4.36852,0.56,housenumber,Avenue Saint-Exupéry,71300,Montceau-les-Mines,,71306
 71,"4 av St Exupéry, 71300 MONTCEAU",46.67905,4.36852,0.56,housenumber,Avenue Saint-Exupéry,71300,Montceau-les-Mines,,71306
 71,4 rue du Capitaine DRILLIEN 71100 CHALON SUR SAONE,46.77613,4.84144,0.90,housenumber,Rue Capitaine Drillien,71100,Chalon-sur-Saône,,71076
 71,"5 avenue du 23 janvier, 71700 TOURNUS",46.55978,4.91428,0.96,housenumber,Avenue du 23 Janvier,71700,Tournus,,71543
+71,55 rue Auguste Champion - SEVREY 71331 CHALON-SUR-SAONE CEDEX,46.72644,4.83078,0.55,housenumber,Rue Auguste Champion,71100,Sevrey,,71520
 71,55 rue Auguste Champion 71331 SEVREY,46.72644,4.83078,0.80,housenumber,Rue Auguste Champion,71100,Sevrey,,71520
 71,"Centre Winnicott - 1 avenue de l'Europe, 71100 SAINT RÉMY",46.76442,4.83254,0.96,housenumber,Avenue de l’Europe,71100,Saint-Rémy,,71475
 71,"Pôle Santé, 6, route de Joncy, 71460 Saint-Gengoux-le-National",46.61347,4.66066,0.95,housenumber,Route de Joncy,71460,Saint-Gengoux-le-National,,71417

@@ -152,5 +152,15 @@
     "form": true,
     "sha256": "0c9fa3552e7183e768f3870175d8c2bfb855eb0dfa1aeeaf696077e80caacc55",
     "file": "epsm71-ou-consulter-bourgogne-meridionale-2026.html"
+  },
+  "epsm71-offre-enfants": {
+    "note": "The page says the single « Psychiatrie Infanto-Juvénile Départementale » pole runs the two full-time units Source and Eau-Vive at the Sevrey site; this pole covers all three child sectors 71I01 to 71I03.",
+    "name": "Page « L'offre de soins enfants », site de l'EPSM de Saône-et-Loire, décembre 2026",
+    "title": "EPSM 71, offre de soins enfants",
+    "edition": "décembre 2026",
+    "url": "https://www.epsm71.fr/offre-de-soins/loffre-de-soins-enfants/",
+    "archive_pending": true,
+    "sha256": "97b63abe9c54a1ddd169cd45b02a395292571595db7d4e564e2956015e0a39b6",
+    "file": "epsm71-offre-enfants-2026.html"
   }
 }
