@@ -475,5 +475,16 @@
     "pinned": "archive",
     "sha256": "785fb475ec9e8daefb499959d743d68e8174ca9a13a4cfb5a868796f0799a95d",
     "file": "dac33-cmp-eysines-2026.html"
+  },
+  "cglpl-ch-cadillac-2023": {
+    "note": "Second CGLPL visit of the CH de Cadillac (31 July to 11 August 2023), PDF of April 2024: p.14 lists the full-time units by pôle with its sectors (pôle A, G10 and G11: Pinel and CPL Lormont; pôle B, G12 and G13: Tosquelles and Clinique d'Ornon; pôle C, G14 and G15: Charcot) and the intersector pôle (short-stay unit UCS, Parchappe gerontopsychiatry). Trélat-Marguerite (long-stay patients) is left out; Seglas is left out because the hospital page of December 2026 no longer lists it among its open full-time units. The report gives no street: the addresses come from the hospital page « Hospitalisation à temps complet » (geocode overrides).",
+    "name": "« Rapport de visite : Centre hospitalier spécialisé de Cadillac (Gironde) », 2e visite, Contrôleur général des lieux de privation de liberté, avril 2024",
+    "title": "CGLPL, CH de Cadillac, visite de 2023",
+    "edition": "avril 2024",
+    "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-deuxieme-visite-du-centre-hospitalier-specialise-de-cadillac-gironde.pdf",
+    "archive_pending": true,
+    "sha256": "24cc9280532573bc456f72896fc1c2202843d9b807eb187c4baf85b2e0e62710",
+    "file": "cglpl-ch-cadillac-2023.pdf",
+    "append": true
   }
 }

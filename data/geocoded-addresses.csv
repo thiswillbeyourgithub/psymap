@@ -900,6 +900,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 33,"3, place Saint Michel, 33190 La Réole",44.58473,-0.03884,0.95,housenumber,Place Saint-Michel,33190,La Réole,,33352
 33,"30 boulevard Victor Hugo, 33670 Créon",44.77558,-0.34625,0.96,housenumber,Boulevard Victor Hugo,33670,Créon,,33140
 33,"31 rue des Cavailles, 33310 Lormont",44.86536,-0.52269,0.96,housenumber,Rue des Cavailles,33310,Lormont,,33249
+33,"31 rue des Cavaillès, 33310 Lormont",44.86536,-0.52269,0.96,housenumber,Rue des Cavailles,33310,Lormont,,33249
 33,"31, rue des Cavaillès, 33310 Lormont",44.86536,-0.52269,0.96,housenumber,Rue des Cavailles,33310,Lormont,,33249
 33,"36 cours Maréchal Gallieni, 33400 Talence",44.82442,-0.59080,0.98,housenumber,Cours Maréchal Gallieni,33400,Talence,,33522
 33,4 Chemin de Peyrissol 33390 Blaye,45.13936,-0.65368,0.89,street,Chemin de Peyrissol,33390,Blaye,,33058
@@ -916,9 +917,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 33,"57 rue du Stade, 33710 Pugnac",45.08490,-0.48868,0.95,housenumber,Rue du Stade,33710,Pugnac,,33341
 33,"570 route de Toulouse, 33140 Villenave d'Ornon",44.78164,-0.56581,0.98,housenumber,Route de Toulouse,33140,Villenave-d'Ornon,,33550
 33,"570, route de Toulouse, 33140 Villenave-d'Ornon",44.78164,-0.56581,0.98,housenumber,Route de Toulouse,33140,Villenave-d'Ornon,,33550
+33,"6 rue Victor Jara, 33140 Villenave-d'Ornon",44.78924,-0.58454,0.96,housenumber,Rue Victor Jara,33140,Villenave-d'Ornon,,33550
 33,"6, rue de Tivoli, 33480 Castelnau-de-Médoc",45.02794,-0.79918,0.95,housenumber,Rue de Tivoli,33480,Castelnau-de-Médoc,,33104
 33,70 Rue des Réaux 33500 Libourne,44.89843,-0.22801,0.97,housenumber,Rue des Réaux,33500,Libourne,,33243
 33,"72, rue du Xiv Juillet, 33210 Langon",44.54959,-0.24707,0.60,housenumber,Cours du 14 Juillet,33210,Langon,,33227
+33,"89 rue Cazeaux-Cazalet, 33410 Cadillac-sur-Garonne",44.63498,-0.31771,0.96,housenumber,Rue Cazeaux-Cazalet,33410,Cadillac-sur-Garonne,,33081
 33,"9 avenue Comberlin, 33210 Langon",44.54881,-0.25551,0.87,housenumber,Avenue de Comberlin,33210,Langon,,33227
 33,"9 avenue de Comberlin, 33210 Langon",44.54881,-0.25551,0.96,housenumber,Avenue de Comberlin,33210,Langon,,33227
 33,"Bâtiment du Conseil Général, 10 avenue Pierre Wiehn, 33600 Pessac",44.80171,-0.63142,0.97,housenumber,Avenue Pierre Wiehn,33600,Pessac,,33318
