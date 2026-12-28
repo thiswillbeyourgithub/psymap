@@ -65,7 +65,7 @@
     "file": "ch-redon-cmp-2021.html"
   },
   "ghre-cmpea-communes-2021": {
-    "doc": "ghre-cmpea-communes-2021: commune_checks.py (Ille-et-Vilaine, data/commune-checks.csv, CMPEA commune lists of 35I01).",
+    "doc": "ghre-cmpea-communes-2021: commune_checks.py (Ille-et-Vilaine, data/commune-checks.csv, CMPEA commune lists of 35I01, with the Côtes-d'Armor communes of the canton de Ploubalay, which the page says belong to the intersecteur 35I01).",
     "name": "Page « Psychiatrie de l'enfant et de l'adolescent », GHT Rance Émeraude, 2021",
     "title": "GHT Rance Émeraude, psychiatrie de l'enfant et de l'adolescent",
     "edition": "septembre 2021",
