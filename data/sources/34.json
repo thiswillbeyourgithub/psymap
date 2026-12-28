@@ -223,7 +223,7 @@
   },
   "chu-montpellier-mpea1": {
     "doc": "chu-montpellier-mpea1, chu-montpellier-mpea2: transcribed_cmps.py (Hérault, web pages, keep_finess).",
-    "note": "Page of the child and adolescent psychiatry sector 1 of the CHU de Montpellier (Lunel CMPEA). Sector 1 is 34I01: Lunel is only in 34I01 (ANAP). Replaces the Santé.fr fiche of the CMP enfants de Lunel (54 rue Ferrade, 04 67 83 24 40), which looks outdated, and the FINESS unit at that address. The Saint-Éloi address of the page has no phone, so no row.",
+    "note": "Page of the child and adolescent psychiatry sector 1 of the CHU de Montpellier (Lunel CMPEA). Sector 1 is 34I01: Lunel is only in 34I01 (ANAP). Replaces the Santé.fr fiche of the CMP enfants de Lunel (54 rue Ferrade, 04 67 83 24 40), which looks outdated, and the FINESS unit at that address. The Saint-Éloi consultation address of the page has no phone, so no row there. Its « Hospitalisation à temps complet » list gives two full-time units, the UCAP (13-18 years, site de la Colombière) and the 11-15 unit at Saint-Eloi, listed in 34I01 only (the sector 2 page does not name them); no phone.",
     "name": "Page « MPEA secteur 1 », CHU de Montpellier, consultée en décembre 2026",
     "title": "CHU de Montpellier, MPEA secteur 1",
     "edition": "consultée en décembre 2026",
@@ -244,5 +244,148 @@
     "sha256": "4754daf2c114a271739df38d26ad0b5a006c17911ba711cb2741fcb00b722bf5",
     "file": "chu-montpellier-mpea2-2026.html",
     "keep_finess": true
+  },
+  "sante-fr-chu-montpellier-hc-mairet-34g01": {
+    "note": "Santé.fr (ROR) page of the CHU de Montpellier full-time adult unit Clinique Mairet: its sector code, the hospital address and switchboard. The CHU page « Votre secteur géodémographique » (source chu-montpellier-secteurs) gives the unit (Montpellier Ville I sector) its own line 04 67 33 97 13, quoted in the row note. The CGLPL (February 2020 visit, pp. 19-20) says the seven units are intersectoral since 2019, patients placed where a bed is free. Appended to the sector's structures.",
+    "name": "Fiche « Hc psychiatrie adulte Clinique Mairet (34g01) » du CHU de Montpellier, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, Clinique Mairet (CHU de Montpellier, 34G01)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-hopital-la-colombiere/hc-psychiatrie-adulte-clinique-mairet-montpellier-1-34g01",
+    "archive_pending": true,
+    "sha256": "d8f1bf4c1734f2e4f8adfd5daae5dbe94fbcf52f56925b613d43a74b0c7e69fb",
+    "file": "sante-fr-chu-montpellier-hc-mairet-34g01-2026.html",
+    "append": true
+  },
+  "sante-fr-chu-montpellier-hc-le-guilhem-34g02": {
+    "note": "Santé.fr (ROR) page of the CHU de Montpellier full-time adult unit Clinique Le Guilhem 1: its sector code, the hospital address and switchboard. The CHU page « Votre secteur géodémographique » (source chu-montpellier-secteurs) gives the unit (Montpellier Ville II sector) its own line 04 67 33 97 72, quoted in the row note. The CGLPL (February 2020 visit, pp. 19-20) says the seven units are intersectoral since 2019, patients placed where a bed is free. Appended to the sector's structures.",
+    "name": "Fiche « Hc psychiatrie adulte Clinique Le Guilhem 1 (34g02) » du CHU de Montpellier, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, Clinique Le Guilhem 1 (CHU de Montpellier, 34G02)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-hopital-la-colombiere/hc-psychiatrie-adulte-clinique-le-guilhem-montpellier-2-34g02",
+    "archive_pending": true,
+    "sha256": "6c831c298ac98e8dd53ec11e37670687e50d90a93cd15c43f1b57a7cc7ccd5df",
+    "file": "sante-fr-chu-montpellier-hc-le-guilhem-34g02-2026.html",
+    "append": true
+  },
+  "sante-fr-chu-montpellier-hc-le-vidourle-34g03": {
+    "note": "Santé.fr (ROR) page of the CHU de Montpellier full-time adult unit Pavillon Le Vidourle: its sector code, the hospital address and switchboard. The CHU page « Votre secteur géodémographique » (source chu-montpellier-secteurs) gives the unit (Montpellier Lunel sector) its own line 04 67 33 98 29, quoted in the row note. The CGLPL (February 2020 visit, pp. 19-20) says the seven units are intersectoral since 2019, patients placed where a bed is free. Appended to the sector's structures.",
+    "name": "Fiche « Hc psychiatrie adulte Pavillon Le Vidourle (34g03) » du CHU de Montpellier, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, Pavillon Le Vidourle (CHU de Montpellier, 34G03)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-hopital-la-colombiere/hc-psychiatrie-adulte-clinique-le-vidourle-montpellier-lunel-34g03",
+    "archive_pending": true,
+    "sha256": "a6bebdde8913b7a717e439afc056d78e161c3a32847900e79d6104cb0fbdad1f",
+    "file": "sante-fr-chu-montpellier-hc-le-vidourle-34g03-2026.html",
+    "append": true
+  },
+  "sante-fr-chu-montpellier-hc-henri-ey-34g04": {
+    "note": "Santé.fr (ROR) page of the CHU de Montpellier full-time adult unit Clinique Henri Ey: its sector code, the hospital address and switchboard. The CHU page « Votre secteur géodémographique » (source chu-montpellier-secteurs) gives the unit (Montpellier Lodève sector) its own line 04 67 33 97 44, quoted in the row note. The CGLPL (February 2020 visit, pp. 19-20) says the seven units are intersectoral since 2019, patients placed where a bed is free. Appended to the sector's structures.",
+    "name": "Fiche « Hc psychiatrie adulte Clinique Henri Ey (34g04) » du CHU de Montpellier, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, Clinique Henri Ey (CHU de Montpellier, 34G04)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-hopital-la-colombiere/hc-psychiatrie-adulte-clinique-henri-ey-montpellier-lodeve-34g04",
+    "archive_pending": true,
+    "sha256": "d915fd425b57e8ea0ca8f06c4fb0857621f5181b1ce1e5485d102e08f4873841",
+    "file": "sante-fr-chu-montpellier-hc-henri-ey-34g04-2026.html",
+    "append": true
+  },
+  "sante-fr-chu-montpellier-hc-littoral-34g05": {
+    "note": "Santé.fr (ROR) page of the CHU de Montpellier full-time adult unit Clinique du Littoral: its sector code, the hospital address and switchboard. The CHU page « Votre secteur géodémographique » (source chu-montpellier-secteurs) gives the unit (Montpellier Littoral sector) its own line 04 67 33 99 19, quoted in the row note. The CGLPL (February 2020 visit, pp. 19-20) says the seven units are intersectoral since 2019, patients placed where a bed is free. Appended to the sector's structures.",
+    "name": "Fiche « Hc psychiatrie adulte Clinique du Littoral (34g05) » du CHU de Montpellier, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, Clinique du Littoral (CHU de Montpellier, 34G05)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-hopital-la-colombiere/hc-psychiatrie-adulte-clinique-littoral-montpellier-littoral-34g05",
+    "archive_pending": true,
+    "sha256": "3b74298f9a0bef9a25c7ba63544d80632a9d1a656012f50493e9c816ef941eb4",
+    "file": "sante-fr-chu-montpellier-hc-littoral-34g05-2026.html",
+    "append": true
+  },
+  "sante-fr-chu-montpellier-hc-les-tilleuls-34g06": {
+    "note": "Santé.fr (ROR) page of the CHU de Montpellier full-time adult unit Clinique les Tilleuls: its sector code, the hospital address and switchboard. The CHU page « Votre secteur géodémographique » (source chu-montpellier-secteurs) gives the unit (Montpellier Mèze sector) its own line 04 67 33 98 12, quoted in the row note. The CGLPL (February 2020 visit, pp. 19-20) says the seven units are intersectoral since 2019, patients placed where a bed is free. Appended to the sector's structures.",
+    "name": "Fiche « Hc psychiatrie adulte Clinique les Tilleuls (34g06) » du CHU de Montpellier, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, Clinique les Tilleuls (CHU de Montpellier, 34G06)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-hopital-la-colombiere/hc-psychiatrie-adulte-clinique-les-tilleuls-montpellier-meze-34g06",
+    "archive_pending": true,
+    "sha256": "d436f988b325b9ea79546ebc927f3342fde259227c83da6ce2f3b43f2a8303a8",
+    "file": "sante-fr-chu-montpellier-hc-les-tilleuls-34g06-2026.html",
+    "append": true
+  },
+  "sante-fr-chu-montpellier-hc-la-traversiere-34g07": {
+    "note": "Santé.fr (ROR) page of the CHU de Montpellier full-time adult unit Clinique La Traversière: its sector code, the hospital address and switchboard. The CHU page « Votre secteur géodémographique » (source chu-montpellier-secteurs) gives the unit (Montpellier Nord-Est sector) its own line 04 67 33 97 83, quoted in the row note. The CGLPL (February 2020 visit, pp. 19-20) says the seven units are intersectoral since 2019, patients placed where a bed is free. Appended to the sector's structures.",
+    "name": "Fiche « Hc psychiatrie adulte Clinique La Traversière (34g07) » du CHU de Montpellier, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, Clinique La Traversière (CHU de Montpellier, 34G07)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-hopital-la-colombiere/hc-psychiatrie-adulte-clinique-la-traversiere-montpellier-34g07",
+    "archive_pending": true,
+    "sha256": "60397dcd268c40107384966b6d25210d51bae654dbcc3c6f85acf534645511e8",
+    "file": "sante-fr-chu-montpellier-hc-la-traversiere-34g07-2026.html",
+    "append": true
+  },
+  "sante-fr-chu-montpellier-hc-jeunes-adultes-34g01": {
+    "note": "Santé.fr (ROR) page « Hc psychiatrie jeunes adultes - montpellier - 34g01 » of the CHU de Montpellier: full-time young adult unit (UJA), its sector code, the hospital address and switchboard. The CGLPL (February 2020 visit, p. 19) lists the UJA (15 to 25 years) among the pole's specialised units; only 34G01 is written on the fiche, so it is listed there only. Appended to the sector's structures.",
+    "name": "Fiche « Hc psychiatrie jeunes adultes - montpellier - 34g01 » du CHU de Montpellier, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète jeunes adultes (CHU de Montpellier, 34G01)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-hopital-la-colombiere/hc-psychiatrie-jeunes-adultes-montpellier-34g01",
+    "archive_pending": true,
+    "sha256": "a6cf21b3818ab9212b091bb4b68c7309ffd0d234517ac8e178f15a3da0aa0d8d",
+    "file": "sante-fr-chu-montpellier-hc-jeunes-adultes-34g01-2026.html",
+    "append": true
+  },
+  "sante-fr-ch-beziers-hc-jonquieres-34g09": {
+    "note": "Santé.fr (ROR) page of the CH de Béziers full-time adult unit Les Jonquières (Centre psychothérapique Camille Claudel): sector code(s) 34G09, address and the reception phone that the CH page of its secteur 9 also prints. The CH counts three adult sectors (9, 10, 11), the codes of these fiches; nothing ties the units to 34G12 or 34G14. Appended to the sectors' structures.",
+    "name": "Fiche « hc-psychiatrie-adultes-jonquieres-beziers-34g09 » du CH de Béziers, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, Les Jonquières (CH de Béziers, 34G09)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/beziers/ch-beziers-psychiatrie-adulte-centre-psychotherapie-camille-claudel-beziers/hc-psychiatrie-adultes-jonquieres-beziers-34g09",
+    "archive_pending": true,
+    "sha256": "a220ba27b842c0eb947aba84cf6099102afe2d5df34ca3ce55263b1d2afb936f",
+    "file": "sante-fr-ch-beziers-hc-jonquieres-34g09-2026.html",
+    "append": true
+  },
+  "sante-fr-ch-beziers-hc-espinouse-34g10": {
+    "note": "Santé.fr (ROR) page of the CH de Béziers full-time adult unit L'Espinousse (Centre psychothérapique Camille Claudel): sector code(s) 34G10, address and the reception phone that the CH page of its secteur 10 also prints. The CH counts three adult sectors (9, 10, 11), the codes of these fiches; nothing ties the units to 34G12 or 34G14. Appended to the sectors' structures.",
+    "name": "Fiche « hc-psychiatrie-adulte-espinouse-beziers-34g10 » du CH de Béziers, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, L'Espinousse (CH de Béziers, 34G10)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/beziers/ch-beziers-psychiatrie-adulte-centre-psychotherapie-camille-claudel-beziers/hc-psychiatrie-adulte-espinouse-beziers-34g10",
+    "archive_pending": true,
+    "sha256": "2d34c30450759f478a31957ae92845955ca3603359ea1f56d7b1acc1a2e54355",
+    "file": "sante-fr-ch-beziers-hc-espinouse-34g10-2026.html",
+    "append": true
+  },
+  "sante-fr-ch-beziers-hc-les-airelles-34g11": {
+    "note": "Santé.fr (ROR) page of the CH de Béziers full-time adult unit Les Airelles (Centre psychothérapique Camille Claudel): sector code(s) 34G11, address and the reception phone that the CH page of its secteur 11 also prints. The CH counts three adult sectors (9, 10, 11), the codes of these fiches; nothing ties the units to 34G12 or 34G14. Appended to the sectors' structures.",
+    "name": "Fiche « hc-psychiatrie-adulte-les-airelles-beziers-34g11 » du CH de Béziers, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, Les Airelles (CH de Béziers, 34G11)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/beziers/ch-beziers-psychiatrie-adulte-centre-psychotherapie-camille-claudel-beziers/hc-psychiatrie-adulte-les-airelles-beziers-34g11",
+    "archive_pending": true,
+    "sha256": "4282ee453b2dd3a02cab298e3df5cec004a899500abd999acea8928911d7fe3f",
+    "file": "sante-fr-ch-beziers-hc-les-airelles-34g11-2026.html",
+    "append": true
+  },
+  "sante-fr-ch-beziers-hc-minerve-34g09-34g10-34g11": {
+    "note": "Santé.fr (ROR) page of the CH de Béziers full-time adult unit intersectorielle Minerve (Centre psychothérapique Camille Claudel): sector code(s) 34G09, 34G10, 34G11, address and the reception phone that the CH page of its intersecteur also prints. The CH counts three adult sectors (9, 10, 11), the codes of these fiches; nothing ties the units to 34G12 or 34G14. Appended to the sectors' structures.",
+    "name": "Fiche « hc-psychiatrie-adultes-minerve-beziers-34g09-34g10-34g11 » du CH de Béziers, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, intersectorielle Minerve (CH de Béziers, 34G09, 34G10, 34G11)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/beziers/ch-beziers-psychiatrie-adulte-centre-psychotherapie-camille-claudel-beziers/hc-psychiatrie-adultes-minerve-beziers-34g09-34g10-34g11",
+    "archive_pending": true,
+    "sha256": "ada165eb042814ff907b5f273886942b01fad541e7d67099db7fa5b01f4b978c",
+    "file": "sante-fr-ch-beziers-hc-minerve-34g09-34g10-34g11-2026.html",
+    "append": true
+  },
+  "ch-beziers-ueco": {
+    "note": "CH de Béziers page of the UECO (unité d'évaluation de la crise et d'orientation): 10 beds of voluntary full-time hospitalisation of at most about 72 hours, from 12 years, after the emergency department; secretariat phone; the hospital address in the footer (the CGLPL, April 2017 visit, places the UECO in the general hospital). The CH sector pages list it in the intersecteur of its three adult sectors 9, 10, 11 (34G09 to 34G11 by the Santé.fr fiches of their units), so it is listed in those three. Appended to the sectors' structures.",
+    "name": "Page « Unité d'évaluation de la crise et d'orientation (UECO) », site du CH de Béziers, consultée en décembre 2026",
+    "title": "CH de Béziers, UECO",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-beziers.fr/services/sante-mentale-psychiatrie-adulte-enfant-medical-center/ueco-unite-evaluation-de-la-crise-et-orientation/",
+    "archive_pending": true,
+    "sha256": "b651456283410aef862d213aaf67d9814ee3009e9bce1c36f6754baddd84534e",
+    "file": "ch-beziers-ueco-2026.html",
+    "append": true
   }
 }
