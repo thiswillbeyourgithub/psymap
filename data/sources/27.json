@@ -46,5 +46,16 @@
     "sha256": "4a0f656b9a28a846ec4181a725df9c0b3d48ed796c5c3eff4f26b37bb3495c88",
     "file": "nhn-plaquette-cattp-enfants-gisors-2026-01.pdf",
     "archive_pending": true
+  },
+  "nh-navarre-organisation-soins": {
+    "note": "Nouvel Hôpital de Navarre page of its care organisation since January 2020: the pôle départemental de psychiatrie adultes with its closed secure unit (Erable pourpre) and its unit for anxio-depressive and eating disorders (Tulipier pourpre), and the pôle départemental de pédopsychiatrie with its 8-bed adolescent hospitalisation unit (UHA). Per the CGLPL report on the Nouvel Hôpital de Navarre (second visit, 6 to 10 February 2023, https://www.cglpl.fr/app/uploads/2024/10/rapport-de-deuxieme-visite-du-centre-hospitalier-specialise-devreux-eure.pdf), page 12, the NHN serves all the adult and child sectors of the Eure, and page 25 calls Tulipier pourpre and Erable pourpre « unités transversales ». The address is the hospital's (62 route de Conches, livret de présentation of March 2022, https://www.nh-navarre.fr/wp-content/uploads/2022/03/1a-001-livret-presentation-NHN-mars2022.pdf, page 7); the page gives only the switchboard. The admission units, assigned on the livret map by commune of residence and not by sector code, are left out. Erable pourpre and Tulipier pourpre listed in 27G01 to 27G06, the UHA in 27I01 to 27I03. Appended to the sectors' structures.",
+    "name": "Page « Notre organisation du dispositif de soins », site du Nouvel Hôpital de Navarre, consultée en décembre 2026",
+    "title": "Nouvel Hôpital de Navarre, organisation du dispositif de soins",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.nh-navarre.fr/patients-usagers/notre-offre-de-soins-2/notre-organisation-du-dispositif-de-soins/",
+    "archive_pending": true,
+    "sha256": "d6e2aecf38d5987bdd1288b151662cdb302b35934963d11f492e6f8f45ab7c7a",
+    "file": "nh-navarre-organisation-soins-2026.html",
+    "append": true
   }
 }

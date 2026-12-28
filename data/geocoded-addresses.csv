@@ -721,6 +721,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 27,"38 Rue de Brionne, 27520 Bourgtheroulde-Infreville",49.29718,0.87169,0.96,housenumber,Rue de Brionne,27520,Grand Bourgtheroulde,Bourgtheroulde-Infreville,27105
 27,"6 Place André Delarue, 27500 Pont-Audemer",49.35258,0.50481,0.95,housenumber,Place André Delarue,27500,Pont-Audemer,Pont-Audemer,27467
 27,"61 Rue du Chanoine Boulogne, 27220 Saint-André-de-l'Eure",48.90808,1.27534,0.96,housenumber,Rue du Chanoine Boulogne,27220,Saint-André-de-l'Eure,,27507
+27,62 route de Conches 27000 Évreux,49.01750,1.11453,0.97,housenumber,Route de Conches,27000,Évreux,,27229
 27,"66 Rue Jules Ferry, 27500 Pont-Audemer",49.35024,0.50910,0.97,housenumber,Rue Jules Ferry,27500,Pont-Audemer,Pont-Audemer,27467
 27,"72 Rue Saint-Louis, 27000 Évreux",49.02366,1.15499,0.97,housenumber,Rue Saint-Louis,27000,Évreux,,27229
 27,"73 Rue de Beaulieu, 27400 Louviers",49.20926,1.15950,0.88,housenumber,Rue Beaulieu,27400,Louviers,,27375
