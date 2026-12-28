@@ -52,6 +52,28 @@
     "file": "sante-fr-cmp-adulte-lezignan-corbieres-11g04-2026.html",
     "keep_finess": true
   },
+  "sante-fr-cmp-adulte-narbonne-11g04": {
+    "note": "Aude, 11G04: Santé.fr fiche of the USSAP adult CMP of Narbonne (16 and over), 2 boulevard du Docteur Lacroix, where FINESS has the CMP and CATTP \"Pole Narbonne Lezignan Secteur 4\" without phone (SECTORS moves them from 11I02 to 11G04).",
+    "name": "Fiche « Cmp adulte - narbonne - 11g04 » de l'USSAP, Santé.fr, novembre 2026",
+    "title": "Santé.fr, CMP adulte Narbonne (11G04)",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/narbonne/ussap-chs-psychiatrie-adulte-cmp-emipp-narbonne/cmp-adulte-narbonne-11g04",
+    "archive_pending": true,
+    "sha256": "924659c66f1229d9a80556dbfc07ab4d390a0f4f6e04283434a6e7f942eddfd2",
+    "file": "sante-fr-cmp-adulte-narbonne-11g04-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adulte-port-la-nouvelle-11g05": {
+    "note": "Aude, 11G05: Santé.fr fiche of the Port-la-Nouvelle adult CMP of the CH de Narbonne, giving its secretariat phone where the CH page gives the sector appointment line.",
+    "name": "Fiche « Cmp adulte - port-la-nouvelle » du CH de Narbonne, Santé.fr, février 2026",
+    "title": "Santé.fr, CMP adulte de Port-la-Nouvelle (11G05)",
+    "edition": "février 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/port-la-nouvelle/ch-narbonne-psychiatrie-adulte-cmpcattp-port-la-nouvelle/cmp-adulte-port-la-nouvelle",
+    "archive_pending": true,
+    "sha256": "dadb72dd216ea264ef00ff553f0101ce945cdfa601c3d1f0200781bdde2b182e",
+    "file": "sante-fr-cmp-adulte-port-la-nouvelle-11g05-2026.html",
+    "keep_finess": true
+  },
   "sante-fr-cmp-infanto-juvenile-carcassonne-11i01": {
     "name": "Fiche « CMP infanto-juvénile de Carcassonne » (11I01), Santé.fr, décembre 2026",
     "title": "Santé.fr, CMP infanto-juvénile de Carcassonne (11I01)",
@@ -107,6 +129,17 @@
     "sha256": "2b082a2be877f8f719bb48b0d3b037f9c638a981124bb2d98cefd23eed868586",
     "file": "ussap-cmp-cattp-limoux-2026.html",
     "keep_finess": true
+  },
+  "ussap-cmp-quillan": {
+    "note": "Aude, 11G01: USSAP page of the adult CMP (antenne de prévention) of Quillan, no sector named: Quillan is in 11G01 on the ANAP map. It writes « rue du Dr Rouyelou », the BAN « rue du Docteur Roueylou » where FINESS has the CMP without phone (SECTORS drops that copy).",
+    "name": "Page « CMP adulte Antenne de prévention Quillan », site de l'USSAP, août 2026",
+    "title": "USSAP, CMP adulte de Quillan",
+    "edition": "août 2026",
+    "url": "https://www.ussap.fr/etablissements/cmp-adulte-antenne-de-prevention-quillan-centre-medico-psychologique/",
+    "archive": "https://web.archive.org/web/20260812152049id_/https://www.ussap.fr/etablissements/cmp-adulte-antenne-de-prevention-quillan-centre-medico-psychologique/",
+    "pinned": "archive",
+    "sha256": "95252448aece79e427d328715abd93fe4a0481f12c88e7a6b7f03511d83830b8",
+    "file": "ussap-cmp-quillan-2026.html"
   },
   "ussap-parcours-psychiatrie": {
     "note": "Aude: USSAP list of its psychiatric establishments (entries of December 2019), giving the address and phone of the psychosocial rehabilitation centre of Limoux, a FINESS unit of 11G01 and 11I01.",

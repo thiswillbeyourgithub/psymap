@@ -221,7 +221,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 11,"1 Boulevard Marcou, 11000 Carcassonne",43.21049,2.34677,0.97,housenumber,Boulevard Marcou,11000,Carcassonne,,11069
 11,1 rue Simon Castan à Narbonne,43.18524,2.99683,0.91,housenumber,Rue Simon Castan,11100,Narbonne,,11262
 11,"12, rue Henri Dunant à Narbonne",43.17980,2.99803,0.81,street,Rue Henri Dunant,11100,Narbonne,,11262
-11,150 rue Frédéric de Girard à Port-la-Nouvelle,43.00684,3.04410,0.92,housenumber,Rue Frédéric de Girard,11210,Port-la-Nouvelle,,11266
+11,"150 rue Frédéric de Girard, 11210 Port-la-Nouvelle",43.00684,3.04410,0.96,housenumber,Rue Frédéric de Girard,11210,Port-la-Nouvelle,,11266
+11,"2 Boulevard du Docteur Lacroix, 11100 Narbonne",43.18025,3.00109,0.97,housenumber,Boulevard du Docteur Lacroix,11100,Narbonne,,11262
 11,"2, allée des Lilas, 11400 Castelnaudary",43.31658,1.96193,0.95,housenumber,Allee des Lilas,11400,Castelnaudary,,11076
 11,"2, boulevard du Docteur Lacroix, 11100 Narbonne",43.18025,3.00109,0.97,housenumber,Boulevard du Docteur Lacroix,11100,Narbonne,,11262
 11,"21 chemin de Ronde, 11300 Limoux",43.05547,2.22246,0.96,housenumber,Chemin de Ronde,11300,Limoux,,11206
@@ -236,9 +237,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 11,7 rue Pierre Brossolette à Narbonne,43.18236,2.98953,0.91,housenumber,Rue Pierre Brossolette,11100,Narbonne,,11262
 11,"Allée des Lilas, 11400 Castelnaudary",43.31681,1.96175,0.95,street,Allee des Lilas,11400,Castelnaudary,,11076
 11,"Antenne de Lézignan 3 Cité Jean Moulin, Lézignan-Corbières",43.19912,2.76361,0.64,housenumber,Cité Jean Moulin,11200,Lézignan-Corbières,,11203
+11,"Hôpital local, rue du Dr Rouyelou 11500 Quillan",42.88120,2.18424,0.66,street,Rue du Docteur Roueylou,11500,Quillan,Quillan,11304
 11,"Pôle santé, 1 allée des Lilas, 11400 Castelnaudary",43.31677,1.96170,0.95,housenumber,Allee des Lilas,11400,Castelnaudary,,11076
 11,"Route de saint-polycarpe, 11300 Limoux",43.04468,2.24172,0.96,street,Route de Saint-Polycarpe,11300,Limoux,,11206
-11,"rue Dr Roueylou, 11500 Quillan",42.88120,2.18424,0.71,street,Rue du Docteur Roueylou,11500,Quillan,Quillan,11304
 12,"1, impasse des Peyrieres, 12510 Olemps",44.34482,2.55585,0.95,housenumber,Impasse des Peyrières,12510,Olemps,,12174
 12,"14, rue Mathieu Prevot, 12100 Millau",44.10436,3.08178,0.97,housenumber,Rue Mathieu Prévot,12100,Millau,,12145
 12,148 rue du printemps à Millau,44.10491,3.06854,0.90,housenumber,Rue du Printemps,12100,Millau,,12145
@@ -2971,7 +2972,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 81,"82 Rue de Lavazière, Albi",43.91807,2.14798,0.97,housenumber,Rue de Lavazière,81000,Albi,,81004
 81,"Chemin de la Duchesse, 81500 Lavaur",43.69590,1.80487,0.97,street,Chemin de la Duchesse,81500,Lavaur,,81140
 81,"Place Henry Dunant, Réalmont",43.77357,2.18594,0.95,street,Place Henry Dunant,81120,Réalmont,,81222
-82,"100, rue Leon Cladel, 82000 Montauban",44.02218,1.35279,0.98,housenumber,rue léon cladel,82000,Montauban,,82121
 82,"11, rue Jouhaux 82000 MONTAUBAN",44.01466,1.37409,0.83,housenumber,rue léon jouhaux,82000,Montauban,,82121
 82,"13 Rue du Général Gras, 82200 Moissac",44.10459,1.08870,0.96,housenumber,Rue du Général Gras,82200,Moissac,,82112
 82,"14 avenue GAMBETTA, 82000 MONTAUBAN",44.01612,1.35823,0.97,housenumber,Avenue Gambetta,82000,Montauban,,82121

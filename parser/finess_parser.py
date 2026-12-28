@@ -183,6 +183,12 @@ FINESS_SOURCE: dict[str, str] = {
 # fiche (December 2026) put the Montauban child CMP at 23 rue du Docteur
 # Alibert, 05 63 92 86 93: "" drops "CMP PIJ CH MONTAUBAN" (82I01, 100 rue
 # Leon Cladel, no phone).
+# The Santé.fr fiche « Cmp adulte - narbonne - 11g04 » (November 2026) puts the
+# USSAP adult CMP (16 and over) at 2 boulevard du Docteur Lacroix: its FINESS
+# CMP and CATTP "POLE NARBONNE LEZIGNAN SECTEUR 4", deduced as 11I02 from
+# their commune, go to 11G04. The USSAP page of the Quillan adult CMP writes
+# « rue du Dr Rouyelou »: "" drops the "CMP ADULT-SSC QUILLAN" (11G01, « rue Dr
+# Roueylou », no phone), which no address rule can merge.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -236,6 +242,9 @@ SECTORS: dict[str, str] = {
  "050007269": "",
  "150004174": "",
  "820010288": "",
+    "110007390": "11G04",
+    "110007408": "11G04",
+    "110007374": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
