@@ -78,6 +78,15 @@
     "sha256": "c7439ade6c7fca0c32314c88c55458be45b36d0c1ce93f140a47632c438ef889",
     "file": "ptsm53-cmp-chateau-gontier-sur-mayenne-2026.html"
   },
+  "ptsm53-cmp-infanto-juvenile-laval": {
+    "name": "Fiche « CMP infanto-juvénile Laval », annuaire du PTSM 53, avril 2026",
+    "title": "PTSM 53, CMP infanto-juvénile de Laval",
+    "edition": "avril 2026",
+    "url": "https://ptsm53.fr/annuaire/centre-hospitalier-de-laval/cmp-infanto-juvenile-laval/",
+    "archive_pending": true,
+    "sha256": "97f5ef63d927c9097f1f91eb0a6ef336561b0bea64d50627bb61a4288ed1f669",
+    "file": "ptsm53-cmp-infanto-juvenile-laval-2026.html"
+  },
   "ptsm53-cmp-adultes-cosse-le-vivien": {
     "name": "Fiche « CMP adultes de Cossé-le-Vivien », annuaire du PTSM 53, avril 2026",
     "title": "PTSM 53, CMP adultes de Cossé-le-Vivien",

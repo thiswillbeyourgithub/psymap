@@ -1453,6 +1453,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 53,"26 Rue de la Libération, 53290 Grez-en-Bouère",47.87372,-0.52083,0.95,housenumber,Rue de la Libération,53290,Grez-en-Bouère,,53110
 53,"27, rue du Dr Antoine, Villaines-la-Juhel",48.34309,-0.27478,0.81,housenumber,Rue du Docteur Antoine,53700,Villaines-la-Juhel,,53271
 53,"29, rue de la Liberation, 53400 Craon",47.84924,-0.95563,0.96,housenumber,rue de la Libération,53400,Craon,,53084
+53,"33 Rue du Haut Rocher, 53000 Laval",48.06548,-0.78257,0.97,housenumber,Rue du Haut Rocher,53000,Laval,,53130
 53,"8 rue Léon Courcelles, Evron",48.15434,-0.39895,0.86,housenumber,Rue Léon Courcelle,53600,Évron,Évron,53097
 53,"80 rue du Bois de l'Huisserie, Laval",48.05442,-0.76682,0.97,housenumber,Rue du Bois de l'Huisserie,53000,Laval,,53130
 53,"9 Bd du Maréchal Leclerc, 53600 Évron",48.15831,-0.40655,0.77,housenumber,Boulevard du Maréchal Leclerc,53600,Évron,Évron,53097
