@@ -357,6 +357,17 @@ def test_hdf_arrete_cross_check(france: dict) -> None:
     assert sum(len(hdf(c["insee"])) == 2 for c in somme) > 0.95 * len(somme)
 
 
+def test_decisive_map_moves_communes(france: dict) -> None:
+    """The CH de Dieppe sector map of 2023, flagged "decisive", moves
+    Foucarmont (76278) alone from its ANAP sector 76G06 to 76G12, which it
+    confirms, the map's sector staying shown in a mismatch issue."""
+    (foucarmont,) = [c for c in france["communes"] if c["insee"] == "76278"]
+    assert foucarmont["parts"][0]["a"] == "76G12"
+    assert ["a", "ch-dieppe-empp-2023", 1] in foucarmont["chk"]
+    (issue,) = [i for i in france["issues"] if "76278" in i.get("insee", []) and i["kind"] == "mismatch"]
+    assert issue["codes"] == ["76G06", "76G12"] and [k for k, *_ in issue["src"]] == ["ch-dieppe-empp-2023", "anap"]
+
+
 def test_transcribed_page_keeps_all_cmps(france: dict) -> None:
     """A transcribed page replaces the FINESS CMPs of its sector, so it must
     list them all: the GH Rance Émeraude CMPEA page gives 35I01 its two

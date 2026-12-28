@@ -359,7 +359,8 @@
     "pinned": "archive",
     "sha256": "c209338caa89fe335bcc54341901e954c2dabd181434fd88c1871b259da0ecde",
     "file": "ch-dieppe-empp-2023.pdf",
-    "scanned": true
+    "scanned": true,
+    "decisive": true
   },
   "ght-caux-rapport-activite-2023": {
     "doc": "ght-caux-rapport-activite-2023: commune_checks.py (GHT Caux Maritime 2023 activity report, p20: the child sector of the CH de Dieppe, which holds only 76I04, « s'étendant autour de Dieppe, de Eu à Saint Valéry et jusque Auffay »; those 4 places at hospital level; data/commune-checks.csv).",
