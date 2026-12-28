@@ -1472,6 +1472,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 48,"chemin du Cros, 48200 Saint-Chély-d'Apcher",44.79518,3.27766,0.95,street,Chemin du Cros,48200,Saint-Chély-d'Apcher,,48140
 48,"impasse de la Serve, 48400 Florac Trois Rivières",44.32290,3.59608,0.80,street,Rue de la Serve,48400,Florac Trois Rivières,Florac,48061
 48,"place Francois Mitterrand, 48400 Florac Trois Rivières",44.32295,3.59335,0.95,street,Place Francois Mitterrand,48400,Florac Trois Rivières,Florac,48061
+48,"rue de l'hôpital, 48120 Saint Alban sur Limagnole",44.78119,3.38958,0.95,street,Rue de l’Hôpital,48120,Saint-Alban-sur-Limagnole,,48132
 49,"1 chemin du Stade, 49500 Segré-en-Anjou Bleu",47.68807,-0.86806,0.96,housenumber,Chemin du Stade,49500,Segré-en-Anjou Bleu,Segré,49331
 49,"1, chemin du Stade, 49500 Segré-en-Anjou Bleu",47.68807,-0.86806,0.96,housenumber,Chemin du Stade,49500,Segré-en-Anjou Bleu,Segré,49331
 49,"13, rue Saint Gilles, 49120 Chemillé",47.20840,-0.72459,0.96,housenumber,Rue Saint-Gilles,49120,Chemillé-en-Anjou,Chemillé,49092

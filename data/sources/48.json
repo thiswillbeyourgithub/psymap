@@ -43,5 +43,15 @@
     "sha256": "5a2ce189b47a0071acf6ff153a8206f9e12d9d4e1bafa56561472a11dafeec39",
     "file": "sante-fr-cmp-adulte-saint-alban-48g01-2026.html",
     "keep_finess": true
+  },
+  "epsm-lozere-organisation": {
+    "note": "Lozère, EPSM de la Lozère directory: address and phone of the UAP in Mende and of the géronto-psychiatrie unit in Saint-Alban, two of the full-time units that epsm-lozere-presentation lists for the only adult sector, 48G01. The UPC, URE and URO, which the EPSM calls rehabilitation units, are left out. Web page.",
+    "name": "Page « Organisation et annuaire », EPSM de la Lozère, consultée en décembre 2026",
+    "title": "EPSM de la Lozère, organisation et annuaire",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-lozere.fr/l-epsm/organisation-et-annuaire/",
+    "archive_pending": true,
+    "sha256": "f6812e81c3f6039b7fd289ea2a6b0f9d0e67763151506e36a4360911a808dea4",
+    "file": "epsm-lozere-organisation-2026.html"
   }
 }
