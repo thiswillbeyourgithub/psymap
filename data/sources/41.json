@@ -114,5 +114,60 @@
     "sha256": "06f22cbba4b8bfb7c9a1aaa639c0342a226f7c145dbebd1000e6fe69445733ba",
     "file": "ch-vendome-cmp-2026.html",
     "keep_finess": true
+  },
+  "ch-vendome-les-cypres": {
+    "note": "CH de Vendôme-Montoire page « Les Cyprès, Psychiatrie, Hospitalisation » (pôle santé mentale). The CH de Vendôme-Montoire has one psychiatry pole and the ANAP map gives it exactly one adult sector, 41G01, so its full-time unit goes on 41G01. Appended to the sector's structures.",
+    "name": "Page « Les Cyprès, Psychiatrie, Hospitalisation », site du Centre hospitalier de Vendôme-Montoire, consultée en décembre 2026",
+    "title": "CH de Vendôme-Montoire, Les Cyprès",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-vendome.fr/les-cypres-psychiatrie-hospitalisation/",
+    "archive_pending": true,
+    "sha256": "f54dab9924bcf47098fc38b932b216bffc7a9769a22957428b15cdd7f235841e",
+    "file": "ch-vendome-les-cypres-2026.html",
+    "append": true
+  },
+  "ch-vendome-les-amandiers": {
+    "note": "CH de Vendôme-Montoire page « Les Amandiers, Psychiatrie, Hospitalisation » (pôle santé mentale). The CH de Vendôme-Montoire has one psychiatry pole and the ANAP map gives it exactly one adult sector, 41G01, so its full-time unit goes on 41G01. Appended to the sector's structures.",
+    "name": "Page « Les Amandiers, Psychiatrie, Hospitalisation », site du Centre hospitalier de Vendôme-Montoire, consultée en décembre 2026",
+    "title": "CH de Vendôme-Montoire, Les Amandiers",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-vendome.fr/les-amandiers-psychiatrie-hospitalisation/",
+    "archive_pending": true,
+    "sha256": "b40032141250dae4792865934d3c00fa699c9b50ff2c063e6905568e69508dd6",
+    "file": "ch-vendome-les-amandiers-2026.html",
+    "append": true
+  },
+  "ch-blois-psychiatrie-generale": {
+    "note": "CH Simone Veil de Blois adult psychiatry page: one service working « selon le principe de la sectorisation », with two full-time units (UAC and UAE) in the psychiatry building, Mail Pierre Charlot. The ANAP map gives the CH de Blois exactly one adult sector, 41G02, so both units go on 41G02. Appended to the sector's structures.",
+    "name": "Page « Psychiatrie générale », site du Centre hospitalier Simone Veil de Blois, consultée en décembre 2026",
+    "title": "CH de Blois, psychiatrie générale",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-blois.com/psychiatrie-generale/",
+    "archive_pending": true,
+    "sha256": "8c9c005c29c91bdf31ef958d79c9ab5505d9dcd0fe47f8df2e8f70887cf96944",
+    "file": "ch-blois-psychiatrie-generale-2026.html",
+    "append": true
+  },
+  "ch-romorantin-le-hallier": {
+    "note": "CH de Romorantin-Lanthenay page of the closed unit « Le Hallier » (32 rooms). The CH de Romorantin-Lanthenay has one adult mental health service (both units list the same team) and the ANAP map gives it exactly one adult sector, 41G03, so the unit goes on 41G03. The page gives no street: geocoded at the CH address from its contact page (data/geocode-overrides.csv). Appended to the sector's structures.",
+    "name": "Page « L'unité fermée de santé mentale Le Hallier », site du Centre hospitalier de Romorantin-Lanthenay, consultée en décembre 2026",
+    "title": "CH de Romorantin-Lanthenay, Le Hallier",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-adulte/lunite-fermee-de-sante-mentale-le-hallier/",
+    "archive_pending": true,
+    "sha256": "912633a6f2b17349d64029d896333957e6bf532037524ebe092bbf20df78a08a",
+    "file": "ch-romorantin-le-hallier-2026.html",
+    "append": true
+  },
+  "ch-romorantin-chercherelle": {
+    "note": "CH de Romorantin-Lanthenay page of the full-time unit « Chercherelle » (17 rooms). The CH de Romorantin-Lanthenay has one adult mental health service (both units list the same team) and the ANAP map gives it exactly one adult sector, 41G03, so the unit goes on 41G03. The page gives no street: geocoded at the CH address from its contact page (data/geocode-overrides.csv). Appended to the sector's structures.",
+    "name": "Page « L'unité d'hospitalisation de santé mentale Chercherelle », site du Centre hospitalier de Romorantin-Lanthenay, consultée en décembre 2026",
+    "title": "CH de Romorantin-Lanthenay, Chercherelle",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-romorantin.fr/offre-de-soins/pole-sante-mentale/sante-mentale-adulte/lunite-dhospitalisation-de-sante-mentale-chercherelle/",
+    "archive_pending": true,
+    "sha256": "1df293150613515ec0b149d783449646283604b24188bd491de73590d3d58995",
+    "file": "ch-romorantin-chercherelle-2026.html",
+    "append": true
   }
 }

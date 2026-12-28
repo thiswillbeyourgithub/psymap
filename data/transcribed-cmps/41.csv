@@ -18,3 +18,11 @@ ch-romorantin-cattp-enfant,0,41I02,CATTP enfants et adolescents de Contres (CH R
 ch-romorantin-cattp-enfant,0,41I02,CATTP enfants et adolescents de Lamotte-Beuvron (CH Romorantin-Lanthenay),33 rue Emile Morin 41600 Lamotte-Beuvron,02.54.88.36.01,Antenne du CATTP enfants et adolescents de Romorantin-Lanthenay : la page donne une ligne commune.
 ch-romorantin-cattp-enfant,0,41I02,CATTP enfants et adolescents de Noyers-sur-Cher (CH Romorantin-Lanthenay),43 rue Nationale 41140,02.54.88.36.01,"Antenne du CATTP enfants et adolescents de Romorantin-Lanthenay : la page donne une ligne commune. La page écrit « Noyers-sur-Che »."
 ch-romorantin-cattp-enfant,0,41I02,CATTP enfants et adolescents de Salbris (CH Romorantin-Lanthenay),10 rue des Charmes 41300 Salbris,02.54.88.36.01,Antenne du CATTP enfants et adolescents de Romorantin-Lanthenay : la page donne une ligne commune.
+ch-vendome-les-cypres,0,41G01,"Les Cyprès, unité d'hospitalisation de psychiatrie (CH de Vendôme-Montoire)","98 rue Poterie, 41106 Vendôme Cedex",02 54 23 36 41,
+ch-vendome-les-amandiers,0,41G01,"Les Amandiers, unité d'hospitalisation de psychiatrie (CH de Vendôme-Montoire)","98 rue Poterie, 41106 Vendôme Cedex",02 54 23 36 41,
+ch-blois-psychiatrie-generale,0,41G02,"Unité d'Apaisement et de Crise (UAC), hospitalisation complète (CH de Blois)","Mail Pierre Charlot, 41000 Blois",02 54 55 60 06,
+ch-blois-psychiatrie-generale,0,41G02,"Unité d'Admission et d'Evaluation (UAE), hospitalisation complète (CH de Blois)","Mail Pierre Charlot, 41000 Blois",02 54 55 60 06,
+ch-romorantin-le-hallier,0,41G03,"Le Hallier, unité fermée d'hospitalisation de santé mentale (CH de Romorantin-Lanthenay)",Centre Hospitalier Romorantin-Lanthenay,02.54.88.34.47,
+ch-romorantin-chercherelle,0,41G03,"Chercherelle, unité d'hospitalisation de santé mentale (CH de Romorantin-Lanthenay)",Centre Hospitalier Romorantin-Lanthenay,02.54.88.34.45,
+ch-blois-pedopsychiatrie,0,41I01,"Unité d'hospitalisation complète pour adolescents (UHA, CH de Blois)",mail Pierre Charlot 41000 Blois,02 54 78 67 49,Unité commune aux secteurs 41I01 et 41I02.
+ch-blois-pedopsychiatrie,0,41I02,"Unité d'hospitalisation complète pour adolescents (UHA, CH de Blois)",mail Pierre Charlot 41000 Blois,02 54 78 67 49,Unité commune aux secteurs 41I01 et 41I02.

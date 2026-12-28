@@ -1235,7 +1235,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 41,"84 avenue de Paris, Romorantin-Lanthenay",47.38030,1.73698,0.97,housenumber,Avenue de Paris,41200,Romorantin-Lanthenay,,41194
 41,"85 Rue du Foix, 41000 Blois",47.58005,1.32438,0.97,housenumber,Rue du Foix,41000,Blois,,41018
 41,"85, Ter  Rue du Foix, 41000 Blois",47.57964,1.32367,0.88,housenumber,Rue du Foix,41000,Blois,,41018
+41,96 rue des Capucins 41200 Romorantin-Lanthenay,47.35900,1.73343,0.97,housenumber,Rue des Capucins,41200,Romorantin-Lanthenay,,41194
+41,"98 rue Poterie, 41106 Vendôme Cedex",47.79460,1.06417,0.84,housenumber,Rue Poterie,41100,Vendôme,,41269
 41,Espace Henri Hennet – 51 rue des Capucins 41200 Romorantin-Lanthenay,47.35765,1.73395,0.97,housenumber,Rue des Capucins,41200,Romorantin-Lanthenay,,41194
+41,"Mail Pierre Charlot, 41000 Blois",47.60024,1.34152,0.97,street,Mail Pierre Charlot,41000,Blois,,41018
+41,mail Pierre Charlot 41000 Blois,47.60024,1.34152,0.97,street,Mail Pierre Charlot,41000,Blois,,41018
 41,"rue Marescot, 41800 Montoire-sur-le-Loir",47.75133,0.86247,0.95,street,Rue Marescot,41800,Montoire-sur-le-Loir,,41149
 42,"1, Impasse Albert Camus 42160 Andrézieux-Bouthéon",45.52680,4.27252,0.96,housenumber,Impasse Albert Camus,42160,Andrézieux-Bouthéon,,42005
 42,"10 Avenue des Monts du Soir, Montbrison",45.61269,4.04897,0.96,housenumber,Avenue des Monts du Soir,42600,Montbrison,,42147
