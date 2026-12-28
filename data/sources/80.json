@@ -76,5 +76,71 @@
     "pinned": "archive",
     "sha256": "a70489178d6eff4722ebed302140c3b074a861114287013c0a0a03e0a76c51af",
     "file": "sante-fr-albert-cmp-enfant-2026.html"
+  },
+  "epsm-somme-lasegue-aubanel": {
+    "note": "EPSM de la Somme page of the admission units Lasègue and Aubanel (two full-time hospitalisation units of 20 beds, acute phase): unit address and phone. The tie to the sectors comes from the CGLPL report on the second visit of the EPSM de la Somme (visit of 8 to 12 January 2024, https://www.cglpl.fr/app/uploads/2025/01/rapport-de-deuxieme-visite-de-letablissement-de-sante-mentale-de-la-somme-somme.pdf): page 14 says the EPSM serves four adult sectors, is in charge by convention of the hospitalisation of the patients of the Montdidier-Roye sector, and gave up the sectorisation of its hospitalisation; page 25 says a care track replaced the sector inside the hospital and puts « à disposition de tous les cas d'admission » the beds of the UAO and of the units Aubanel, Lasègue and gerontopsychiatry. The four adult sectors of the EPSM are 80G01, 80G02, 80G04 and 80G08 (ANAP sector map, establishment « EPSM de la Somme »), Montdidier-Roye is 80G03. Listed in 80G01, 80G02, 80G03, 80G04 and 80G08. Appended to the sectors' structures.",
+    "name": "Page « Unités d'entrées Lasègue et Aubanel » de l'EPSM de la Somme, consultée en décembre 2026",
+    "title": "EPSM de la Somme, unités d'entrées Lasègue et Aubanel",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-somme.fr/structure/unites-dentrees-lasegue-et-aubanel/",
+    "archive_pending": true,
+    "sha256": "1f5e6aa6773199877681044da36f8e6f0e62e6a05105acf946ad26a10f82e0a0",
+    "file": "epsm-somme-lasegue-aubanel-2026.html",
+    "append": true
+  },
+  "epsm-somme-psychogeriatrie": {
+    "note": "EPSM de la Somme page of the psychogeriatric unit (hospitalisation complète, patients over 75, over 65 by derogation): unit address and the switchboard the page gives as its phone. The tie to the sectors comes from the CGLPL report on the second visit of the EPSM de la Somme (visit of 8 to 12 January 2024, https://www.cglpl.fr/app/uploads/2025/01/rapport-de-deuxieme-visite-de-letablissement-de-sante-mentale-de-la-somme-somme.pdf): page 14 says the EPSM serves four adult sectors, is in charge by convention of the hospitalisation of the patients of the Montdidier-Roye sector, and gave up the sectorisation of its hospitalisation; page 25 says a care track replaced the sector inside the hospital and puts « à disposition de tous les cas d'admission » the beds of the UAO and of the units Aubanel, Lasègue and gerontopsychiatry. The four adult sectors of the EPSM are 80G01, 80G02, 80G04 and 80G08 (ANAP sector map, establishment « EPSM de la Somme »), Montdidier-Roye is 80G03. Listed in 80G01, 80G02, 80G03, 80G04 and 80G08. Appended to the sectors' structures.",
+    "name": "Page « Psychogériatrie » de l'EPSM de la Somme, consultée en décembre 2026",
+    "title": "EPSM de la Somme, unité de psychogériatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-somme.fr/structure/psychogeriatrie/",
+    "archive_pending": true,
+    "sha256": "e0ff09d1c99160744d2a1851973d22a8ec389cebe468625ff909775968e9c2d3",
+    "file": "epsm-somme-psychogeriatrie-2026.html",
+    "append": true
+  },
+  "epsm-somme-upa": {
+    "note": "EPSM de la Somme page of the Unité de Psychiatrie Adulte (suicidal crisis, anxiety and depression, mainly young adults of 17 to 29), which has a full-time hospitalisation unit, a week hospitalisation unit and a day care: unit address and phone. The tie to the sectors comes from the CGLPL report on the second visit of the EPSM de la Somme (visit of 8 to 12 January 2024, https://www.cglpl.fr/app/uploads/2025/01/rapport-de-deuxieme-visite-de-letablissement-de-sante-mentale-de-la-somme-somme.pdf): page 14 says the EPSM serves four adult sectors, is in charge by convention of the hospitalisation of the patients of the Montdidier-Roye sector, and gave up the sectorisation of its hospitalisation; page 25 says a care track replaced the sector inside the hospital and puts « à disposition de tous les cas d'admission » the beds of the UAO and of the units Aubanel, Lasègue and gerontopsychiatry. The four adult sectors of the EPSM are 80G01, 80G02, 80G04 and 80G08 (ANAP sector map, establishment « EPSM de la Somme »), Montdidier-Roye is 80G03. The UPA belongs to the pôle « filières et réhabilitation psycho-sociale » (page 14), not named among the admission beds open to all cases, so it is listed in the four EPSM sectors 80G01, 80G02, 80G04 and 80G08 only. Appended to the sectors' structures.",
+    "name": "Page « Unité de Psychiatrie Adulte » de l'EPSM de la Somme, consultée en décembre 2026",
+    "title": "EPSM de la Somme, Unité de Psychiatrie Adulte (UPA)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-somme.fr/structure/unite-de-psychiatrie-adulte/",
+    "archive_pending": true,
+    "sha256": "6fad5d49bf5212dbbd10798d086c144bee03e5f6efa689b7547f50a676493bad",
+    "file": "epsm-somme-upa-2026.html",
+    "append": true
+  },
+  "epsm-somme-mara-selvini": {
+    "note": "EPSM de la Somme page of the full-time hospitalisation unit for adolescents (12 to 17) Mara Selvini: unit address and secretariat phone. The CGLPL report on the second visit of the EPSM (January 2024, https://www.cglpl.fr/app/uploads/2025/01/rapport-de-deuxieme-visite-de-letablissement-de-sante-mentale-de-la-somme-somme.pdf), page 14, says the EPSM is the only one able to hospitalise full-time children of 4 to 17, from the department beyond 12, and page 15 puts Mara Selvini (12 to 17) in its child psychiatry pole. Listed in the child sectors of the department, 80I01 to 80I04. Appended to the sectors' structures.",
+    "name": "Page « Unité d'hospitalisation complète pour adolescents Mara Selvini » de l'EPSM de la Somme, consultée en décembre 2026",
+    "title": "EPSM de la Somme, unité Mara Selvini",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-somme.fr/structure/unite-mara-selvini/",
+    "archive_pending": true,
+    "sha256": "d7a10cafc8f6802196fa1c09d3f01726a535eb18ca16a679d2e1c55680b13850",
+    "file": "epsm-somme-mara-selvini-2026.html",
+    "append": true
+  },
+  "ch-abbeville-psychiatrie-unites": {
+    "note": "CH d'Abbeville page « Psychiatrie Adulte Unités d'hospitalisation »: the hospital covers the 6th (80G06) and 7th (80G07) adult sectors; Psychiatrie A (7th sector) and Psychiatrie B (6th sector) are full-time hospitalisation units of 30 beds; secretariat phones; the hospital address in the footer. Psychiatrie A listed in 80G07, Psychiatrie B in 80G06. Appended to the sectors' structures.",
+    "name": "Page « Psychiatrie Adulte Unités d'hospitalisation » du CH d'Abbeville, consultée en décembre 2026",
+    "title": "CH d'Abbeville, unités d'hospitalisation de psychiatrie adulte",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-abbeville.fr/psychiatrie-adulte-unites-dhospitalisation/",
+    "archive_pending": true,
+    "sha256": "66abc913bad0dc0bb0e98c928b064a75bd4d1a8c6a20426c73ff2f1383674404",
+    "file": "ch-abbeville-psychiatrie-unites-2026.html",
+    "append": true
+  },
+  "sante-fr-peronne-henry-ey-hc": {
+    "note": "Santé.fr (ROR) page « Psychiatrie - hc » (hospitalisation complète, psychiatrie adulte) of the Centre Henry Ey of the CH de Péronne: address and phone. The tie to the sector comes from the CGLPL report on the Centre Henri Ey (visit of 9 to 12 October 2023, https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-henri-ey-pole-de-psychiatrie-du-centre-hospitalier-de-peronne-somme.pdf), page 2: the CH de Péronne takes charge of the adult population of sector 80G05 with a single full-time unit of 19 beds. Listed in 80G05. Appended to the sector's structures.",
+    "name": "Fiche « Psychiatrie - hc » du Centre Henry Ey (CH de Péronne), Santé.fr, août 2026",
+    "title": "Santé.fr, hospitalisation complète du Centre Henry Ey (CH de Péronne)",
+    "edition": "août 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/peronne/centre-henry-ey-ch-peronne/psychiatrie-hc",
+    "archive_pending": true,
+    "sha256": "304ca260ac4efc534f7e7b1e91c94669a6c45ab719e4fd843936da2a8cfca999",
+    "file": "sante-fr-peronne-henry-ey-hc-2026.html",
+    "append": true
   }
 }

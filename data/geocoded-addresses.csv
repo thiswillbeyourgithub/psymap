@@ -3115,12 +3115,15 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 80,"3 rue d'Airaines, 80640 Hornoy-le-Bourg",49.84724,1.90278,0.95,housenumber,Rue d'Airaines,80640,Hornoy-le-Bourg,,80443
 80,"3, rue de l'Hôtel Dieu, 80100 Abbeville",50.10401,1.83027,0.97,housenumber,Rue de l'Hôtel-dieu,80100,Abbeville,,80001
 80,"33 rue Gambetta, 80800 Corbie",49.91399,2.51473,0.96,housenumber,Rue Gambetta,80800,Corbie,,80212
+80,"43 rue Isle, Abbeville",50.10112,1.83106,0.79,housenumber,Rue de l'Isle,80100,Abbeville,,80001
 80,"64 Bis rue du Vivier, 80000 Amiens",49.89310,2.30909,0.89,housenumber,Rue du Vivier,80000,Amiens,,80021
 80,"7, rue des Chanoines (2e étage), 80200 Péronne",49.92711,2.93305,0.96,housenumber,Rue des Chanoines,80200,Péronne,,80620
 80,"7, rue du chemin vert, 80500 Montdidier",49.65019,2.57186,0.96,housenumber,Rue du Chemin Vert,80500,Montdidier,,80561
 80,"CCAS. Rue Ambroise Croizat, 80420 Flixecourt",50.01027,2.08086,0.51,street,Rue Croquoison,80420,Flixecourt,,80318
 80,"Centre Hospitalier de Corbie, 33 rue Gambetta, 80800 Corbie",49.91399,2.51473,0.96,housenumber,Rue Gambetta,80800,Corbie,,80212
+80,"Route de Paris, 80000 Amiens",49.88534,2.28749,0.79,street,Rue de Paris,80000,Amiens,,80021
 80,"Route de Saint-Pol, 80600 Doullens",50.16186,2.33589,0.96,street,Route de Saint-Pol,80600,Doullens,,80253
+80,"Rue Hector Berlioz, 80200 Péronne",49.93675,2.92042,0.95,street,Rue Hector Berlioz,80200,Péronne,,80620
 80,"Rue Tien-Tsin, 80300 Albert",50.00113,2.65328,0.96,street,Rue Tien Tsin,80300,Albert,,80016
 80,"Rue du 8 Mai 1945, 80300 Albert",50.00079,2.65522,0.96,street,Rue du 8 Mai 1945,80300,Albert,,80016
 81,"1 Avenue Général Hoche, Albi",43.94434,2.15688,0.98,housenumber,Avenue Général Hoche,81000,Albi,,81004
