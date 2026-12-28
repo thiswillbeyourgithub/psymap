@@ -507,6 +507,9 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     shared phone, the sector standing for the town (words like Saint or
     Hôpital aside), unless the house numbers
     (anywhere in the street: "Hôpital Clocheville 49 Bd Béranger") differ.
+    Two hospitalisation units are the same only under the same name: the
+    CAC, De Clérambault and Deniker units of the Hôpital Fontan (59G08) share
+    an address and a phone.
 
     >>> c = lambda n, a: Cmp(code="03G01", name=n, address=a, phones=[], page=0)
     >>> s = c("CMP adultes", "107 Rue Jean de Lingendes, 03290 Dompierre-sur-Besbre")
@@ -569,9 +572,12 @@ def same_structure(a: Cmp, b: Cmp, moved: bool = False) -> bool:
     >>> r = c("CATTP Le Patio", "75-81 boulevard Jean-Baptiste Clément, 42300 Roanne")
     >>> same_structure(r, c("CATTP Enfant", "81, boulevard Jean-Baptiste Clement, 42300 Roanne")), same_structure(r, c("CATTP", "79 bd Jean-Baptiste Clément, 42300 Roanne"))
     (True, False)
+    >>> h = c("Unité Deniker, hospitalisation complète", "R andre verhaeghe, 59037 Lille")
+    >>> same_structure(h, c("Unité Deniker, hospitalisation complète", "R andre verhaeghe, 59037 Lille")), same_structure(h, c("Centre d’accueil et de crise, hospitalisation complète", "R andre verhaeghe, 59037 Lille"))
+    (True, False)
     """
     shared = kinds(a.name) & kinds(b.name)
-    if not shared:
+    if not shared or (shared == {"hosp"} and norm(a.name) != norm(b.name)):
         return False
     if moved and shared == {"cmp"} and not all(re.search(r"\bCMP|\bCENTRE MEDICO.?PSYCHOLOGIQUE", norm(x.name)) for x in (a, b)):
         return False

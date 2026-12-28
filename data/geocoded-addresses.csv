@@ -1605,7 +1605,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"181, rue Gauthier, 59400 Cambrai",50.16226,3.25603,0.98,housenumber,Rue Gauthier,59400,Cambrai,,59122
 59,"187, route de Douai, 59165 Auberchicourt",50.33425,3.22347,0.83,housenumber,Rue de Douai,59165,Auberchicourt,,59024
 59,"19 Bis Av. du Président John F. Kennedy, 59000 Lille",50.63203,3.06727,0.67,housenumber,Avenue du Président John-Fitzgerald Kennedy,59800,Lille,Lille,59350
-59,"2 Rue André Verhaeghe, 59000 Lille",50.60695,3.05585,0.76,housenumber,Rue Désiré Verhaeghe,59000,Lille,Lille,59350
+59,2 Rue du Docteur Schweitzer 59000 Lille,50.61243,3.03018,0.96,housenumber,Rue du Docteur Schweitzer,59000,Lille,Lille,59350
 59,"2, Grand'Place, 59560 Comines",50.76499,3.00671,0.96,housenumber,Grand Place,59560,Comines,,59152
 59,"20, bis avenue de la Libération, 59310 Orchies",50.47303,3.23655,0.91,housenumber,Avenue de la Liberation,59310,Orchies,,59449
 59,"201, rue d'Arras, 59500 Douai",50.36755,3.07287,0.97,housenumber,Rue d’Arras,59500,Douai,,59178

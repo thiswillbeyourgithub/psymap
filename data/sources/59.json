@@ -331,5 +331,38 @@
     "sha256": "c9148ef71937ef6b26be5d716e286772112d1370a50537748dae67432bb484a9",
     "file": "epsm-lm-clinique-jerome-bosch-2026.html",
     "append": true
+  },
+  "sante-fr-chu-lille-cac": {
+    "note": "Santé.fr (ROR) page of a full-time adult psychiatry unit of the Hôpital Fontan (CHU de Lille), phone of the secretariat. Tie to 59G08 from the CGLPL report on the CHRU de Lille (visit of 9-13 April 2018, https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-hospitalier-regional-universitaire-de-lille-nord.pdf), page 9: the CHRU is in charge of a single adult sector, 59G08 on the ANAP map (CHU Lille); its table on page 10 lists the full-time adult units at Fontan 1: CAC (12 beds), De Clérambault (18 beds, closed) and Deniker (16 beds, open).",
+    "name": "Fiche « Hc psy centre accueil crise », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Centre d’accueil et de crise (CAC) (CHU de Lille)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/lille/hopital-fontan-chu-lille/hc-psy-centre-accueil-crise",
+    "archive_pending": true,
+    "sha256": "e01740d9853354c0027cbbc971ec0d392f51cff7f94e176740bda4c1cbeca3f2",
+    "file": "sante-fr-chu-lille-cac-2026.html",
+    "append": true
+  },
+  "sante-fr-chu-lille-clerambault": {
+    "note": "Santé.fr (ROR) page of a full-time adult psychiatry unit of the Hôpital Fontan (CHU de Lille), phone of the secretariat. Tie to 59G08 from the CGLPL report on the CHRU de Lille (visit of 9-13 April 2018, https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-hospitalier-regional-universitaire-de-lille-nord.pdf), page 9: the CHRU is in charge of a single adult sector, 59G08 on the ANAP map (CHU Lille); its table on page 10 lists the full-time adult units at Fontan 1: CAC (12 beds), De Clérambault (18 beds, closed) and Deniker (16 beds, open).",
+    "name": "Fiche « Hc psy ssc - unité de clérembault », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Unité De Clérambault (CHU de Lille)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/lille/hopital-fontan-chu-lille/hc-psy-ssc-unite-de-clerembault",
+    "archive_pending": true,
+    "sha256": "5f9310b1d6382b3d3861fa77258d156587d86a2189db78d24f901e18caf7fca2",
+    "file": "sante-fr-chu-lille-clerambault-2026.html",
+    "append": true
+  },
+  "sante-fr-chu-lille-deniker": {
+    "note": "Santé.fr (ROR) page of a full-time adult psychiatry unit of the Hôpital Fontan (CHU de Lille), phone of the secretariat. Tie to 59G08 from the CGLPL report on the CHRU de Lille (visit of 9-13 April 2018, https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-hospitalier-regional-universitaire-de-lille-nord.pdf), page 9: the CHRU is in charge of a single adult sector, 59G08 on the ANAP map (CHU Lille); its table on page 10 lists the full-time adult units at Fontan 1: CAC (12 beds), De Clérambault (18 beds, closed) and Deniker (16 beds, open).",
+    "name": "Fiche « Hc psy adulte - unité deniker », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Unité Deniker (CHU de Lille)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/lille/hopital-fontan-chu-lille/hc-psy-adulte-unite-deniker",
+    "archive_pending": true,
+    "sha256": "904fb6d3bd45f1ddb1dffeedd11e03ff51441929b65ba7290d18b0520352392e",
+    "file": "sante-fr-chu-lille-deniker-2026.html",
+    "append": true
   }
 }
