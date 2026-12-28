@@ -300,5 +300,18 @@
     "sha256": "497e2afcc2ff1fa75a4b8711f4e6e5f21cc9fe7eba89314c8571424659b86e5b",
     "file": "ch-montlucon-livret-accueil-2021.pdf",
     "keep_finess": true
+  },
+  "ch-moulins-yzeure-cmp-enfants": {
+    "doc": "ch-moulins-yzeure-cmp-enfants: transcribed_cmps.py (Allier, web page, keep_finess).",
+    "note": "Allier, 03I01: CMP enfants et adolescents page of the CH Moulins-Yzeure (pivot CMP at Yzeure, peripheral CMPs at Dompierre-sur-Besbre and Saint-Pourçain-sur-Sioule), one secretariat for the three, 04 15 14 84 95. The live page (modified December 2026) is unchanged. FINESS units kept (keep_finess).",
+    "name": "CH Moulins-Yzeure",
+    "title": "CMP Enfants et Adolescents",
+    "edition": "juillet 2026",
+    "url": "https://www.ch-moulins-yzeure.fr/specialite/cmp-enfants-et-adolescents/",
+    "archive": "https://web.archive.org/web/20260722161925id_/https://www.ch-moulins-yzeure.fr/specialite/cmp-enfants-et-adolescents/",
+    "pinned": "archive",
+    "sha256": "80e0db3eed7ce7300358a569daf71a779346bfe2245584c3a1d76c2dec9b3faa",
+    "file": "ch-moulins-yzeure-cmp-enfants-2026.html",
+    "keep_finess": true
   }
 }

@@ -57,7 +57,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 03,"18 Avenue du 8 Mai 1945, 03100 Montluçon",46.34262,2.60824,0.97,housenumber,Avenue du 8 Mai 1945,03100,Montluçon,,03185
 03,"18 rue des Tanneries, 03000 Moulins",46.56526,3.33576,0.97,housenumber,Rue des Tanneries,03000,Moulins,,03190
 03,"24 rue Bintot, Vichy",46.12841,3.42252,0.97,housenumber,Rue Bintot,03200,Vichy,,03310
-03,"29, rue Pierre et Marie Curie, 03500 Saint-Pourçain-sur-Sioule",46.30997,3.30171,0.96,housenumber,Rue Pierre et Marie Curie,03500,Saint-Pourçain-sur-Sioule,,03254
+03,"29 rue Pierre et Marie Curie, Saint-Pourçain-sur-Sioule",46.30997,3.30171,0.96,housenumber,Rue Pierre et Marie Curie,03500,Saint-Pourçain-sur-Sioule,,03254
 03,"3 Rue Jean Billaud, 03100 Montluçon",46.34219,2.58826,0.97,housenumber,Rue Jean Billaud,03100,Montluçon,,03185
 03,"32 Cours Tracy, 03300 Cusset",46.13471,3.45549,0.96,housenumber,Cours Tracy,03300,Cusset,,03095
 03,"32 rue Champ Feuillet, 03500 Saint-Pourçain-sur-Sioule",46.30441,3.28216,0.91,housenumber,Rue du Champ Feuillet,03500,Saint-Pourçain-sur-Sioule,,03254

@@ -214,6 +214,10 @@ FINESS_SOURCE: dict[str, str] = {
 # "Hôpital de jour séquentiel (Corrèze)", a CATTP of the CH de Brive (19I01),
 # at 2 rue des Charrons, transcribed under 19I01: "" drops "CATTP DE
 # CORREZE" (deduced 19G01 and 19I01, lieu-dit la Queyrie).
+# The CH Moulins-Yzeure child CMP page (July 2026 capture, unchanged in
+# December 2026) gives the Saint-Pourçain CMP only the shared secretariat,
+# 04 15 14 84 95, transcribed under 03I01: "" drops "CMP ENFANTS POURCAIN
+# SUR SIOULE" (same address, older local number 04 70 45 35 75).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -279,6 +283,7 @@ SECTORS: dict[str, str] = {
     "360009773": "",
     "440064103": "",
     "190009944": "",
+    "030008189": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
