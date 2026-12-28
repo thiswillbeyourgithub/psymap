@@ -73,6 +73,17 @@
     "file": "dac19-cmp-enfants-brive-2026.html",
     "keep_finess": true
   },
+  "dac19-cmp-enfants-tulle": {
+    "note": "Corrèze, 19I01 (the only child intersector of the department): DAC 19 directory card of the child and adolescent CMP secretariat of Tulle and Uzerche, with its phone and the commune only.",
+    "name": "Fiche « CMP Enfants / Adolescents, Sécrétariat CGI Tulle Uzerche » de l'annuaire du DAC 19, décembre 2026",
+    "title": "Annuaire DAC 19, CMP enfants et adolescents de Tulle",
+    "edition": "décembre 2026",
+    "url": "https://annuaire.dac-19.fr/node/21682",
+    "archive_pending": true,
+    "sha256": "8af7faa36faa664f35c010759b906ec4091c73c3ce4cbfdc1a352db8372a099c",
+    "file": "dac19-cmp-enfants-tulle-2026.html",
+    "keep_finess": true
+  },
   "egletons-fr-cmp-enfants": {
     "doc": "egletons-fr-cmp-enfants: transcribed_cmps.py (Corrèze, web page).",
     "note": "Égletons town page of the child CMP of the CH de Brive (same phone on ch-brive.fr). 19I01 is the only child sector of Corrèze. Web page.",

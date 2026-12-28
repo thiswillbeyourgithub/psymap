@@ -413,7 +413,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 15,27 place de l’Europe – 15600 MAURS,44.71304,2.19886,0.95,housenumber,Place de l’Europe,15600,Maurs,,15122
 15,"34 Rue Sorel, 15100 Saint-Flour",45.03444,3.09226,0.96,housenumber,Rue Sorel,15100,Saint-Flour,,15187
 15,"50 Avenue de la République, Aurillac",44.92552,2.43907,0.97,housenumber,Avenue de la République,15000,Aurillac,,15014
-15,"50, avenue de la Republique, 15000 Aurillac",44.92552,2.43907,0.97,housenumber,Avenue de la République,15000,Aurillac,,15014
 15,Avenue Fernand Talandier 15200 Mauriac,45.21668,2.34008,0.96,street,Avenue Fernand Talandier,15200,Mauriac,,15120
 15,Bd Fernand Tallandier – 15200 MAURIAC,45.21668,2.34008,0.75,street,Avenue Fernand Talandier,15200,Mauriac,,15120
 15,Bd Louis Dauzier – 15000 AURILLAC,44.92599,2.43212,0.75,street,Boulevard Louis Dauzier,15000,Aurillac,,15014
@@ -502,6 +501,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 19,"8, rue de Grammont, 19200 Ussel",45.55385,2.31609,0.96,housenumber,Rue de Grammont,19200,Ussel,,19275
 19,Boulevard Doc Verlhac 19100 Brive-la-Gaillarde,45.16801,1.53547,0.96,street,Boulevard Doc Verlhac,19100,Brive-la-Gaillarde,,19031
 19,"Place Jean Tavé, Tulle",45.26644,1.77071,0.69,locality,,19000,Tulle,,19272
+19,Tulle,45.26718,1.76407,0.95,municipality,,19000,Tulle,,19272
 19,"la Petite Ruelle, 19340 Merlines",45.64387,2.46045,0.64,street,La Grande Ruelle,19340,Merlines,,19134
 19,"la Queyrie, 19800 Corrèze",45.33528,1.87227,0.51,street,Rue de la Moncourier,19800,Corrèze,,19062
 19,"place Jean Tave, 19000 Tulle",45.26644,1.77071,0.74,locality,,19000,Tulle,,19272
