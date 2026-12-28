@@ -1934,6 +1934,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 66,47 avenue de Belfort – 66000 Perpignan,42.68818,2.88142,0.98,housenumber,Avenue de Belfort,66000,Perpignan,,66136
 66,5 rue Maréchal Joffre – 66500 Prades,42.61661,2.42657,0.96,housenumber,Rue Marechal Joffre,66500,Prades,,66149
 66,7 chemin de Vivès - 66400 Céret,42.49807,2.74554,0.96,housenumber,Chemin de Vivès,66400,Céret,,66049
+66,728 avenue du Languedoc – 66000 Perpignan,42.73079,2.88898,0.88,street,Avenue du Languedoc,66000,Perpignan,,66136
 66,"CH de Thuir, avenue du Roussillon – 66300 Thuir",42.62917,2.74920,0.95,street,Avenue du Roussillon,66300,Thuir,,66210
 66,Résidence les Micocouliers - 66700 Argelès-sur-Mer,42.54403,3.01522,0.74,street,Rue des Micocouliers,66700,Argelès-sur-Mer,,66008
 66,"chemin de Salaou, lieu-dit Léon Blum - 66300 Thuir",42.63338,2.76280,0.56,street,Chemin du Salaou,66300,Thuir,,66210
