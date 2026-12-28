@@ -99,6 +99,26 @@
     "sha256": "f4e6b3466f84b16e680fe6a59a5a2f9853acead813e67aea47fb74048dd9a0b7",
     "file": "ght04-cmp-saint-auban-2026.html"
   },
+  "ght04-cms-seyne": {
+    "note": "Live GHT 04 page of the Seyne-les-Alpes adult consultations (CH de Digne, Secteur Nord, at the CMS), undated: « Vallée de la blanche », the name of the local hospital, 04 92 35 01 02. No Wayback capture.",
+    "name": "Page « Psychiatrie générale du secteur Nord : CMS Seyne Les Alpes », site du GHT des Alpes-de-Haute-Provence, consultée en décembre 2026",
+    "title": "GHT 04, CMS Seyne-les-Alpes",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-nord-cms-seyne-les-alpes/",
+    "archive_pending": true,
+    "sha256": "6ff71ab86d680e8381102c79779b02682a25870c563b4e2d2afc7eb7175c9705",
+    "file": "ght04-cms-seyne-2026.html"
+  },
+  "ght04-cms-saint-andre": {
+    "note": "Live GHT 04 page of the Saint-André-les-Alpes adult consultations (CH de Digne, Secteur Nord, at the CMS), undated: place de Verdun, 04 92 89 10 23. No Wayback capture.",
+    "name": "Page « Psychiatrie générale du secteur Nord : CMS Saint André les Alpes », site du GHT des Alpes-de-Haute-Provence, consultée en décembre 2026",
+    "title": "GHT 04, CMS Saint-André-les-Alpes",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-nord-cms-saint-andre-les-alpes/",
+    "archive_pending": true,
+    "sha256": "820f4ad7640cd19388a537608e4d142c648fb410dfed74f78c6a3e11deb476e4",
+    "file": "ght04-cms-saint-andre-2026.html"
+  },
   "ght04-villa-verte": {
     "note": "Live GHT 04 page of VillaVerte, the Forcalquier adult CMP (CH de Digne, Secteur Sud; its psychiatrist card says « CMP Forcalquier »), undated: 1 avenue du Docteur Casimir Caire, 04 92 30 13 86. The 2025 ARS guide prints « 7061, rue du Dr Casimir Caire ». No Wayback capture.",
     "name": "Page « Psychiatrie générale du secteur Sud : VillaVerte », site du GHT des Alpes-de-Haute-Provence, consultée en décembre 2026",

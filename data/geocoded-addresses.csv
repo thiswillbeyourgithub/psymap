@@ -102,15 +102,15 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 04,Oraison,43.90067,5.91554,0.94,municipality,,04700,Oraison,,04143
 04,Place Aimé Aillaud 04180 Villeneuve,43.89408,5.86071,0.95,street,Place Aimé Aillaud,04180,Villeneuve,,04242
 04,"Place Emile Bouteuil, 04500 Riez",43.81885,6.09098,0.95,street,Place Emile Bouteuil,04500,Riez,,04166
-04,Place de Verdun 04170 Saint-André-les-Alpes,43.96709,6.50821,0.95,street,Place de Verdun,04170,Saint-André-les-Alpes,,04173
+04,"Place Verdun, 04170 Saint-André Les Alpes",43.96709,6.50821,0.88,street,Place de Verdun,04170,Saint-André-les-Alpes,,04173
 04,"Rue Elie Louis Julien , 04700 Oraison",43.91621,5.91998,0.96,street,Rue Elie Louis Julien,04700,Oraison,,04143
 04,"Rue de l'Ancienne Maternité, Site Romieu, DIGNE-LES-BAINS, 04000",,,0.00,,,,,,
 04,"Rue de l'Eden, Le Manuesca, 3e étage, MANOSQUE, 04100",43.83164,5.78431,0.67,street,Rue de l'Eden,04100,Manosque,,04112
 04,Rue du 11 Novembre 04120 Castellane,43.84679,6.51136,0.95,street,Rue du 11 Novembre,04120,Castellane,,04039
 04,"SEYNE, 04140",44.34362,6.36867,0.94,municipality,,04140,Seyne,,04205
 04,"ST ANDRÉ LES ALPES, 04170",43.95834,6.50604,0.77,municipality,,04170,Saint-André-les-Alpes,,04173
-04,Seyne-les-Alpes,44.34363,6.36761,0.44,locality,,04140,Seyne,,04205
 04,"Site Romieu, rue de l'Ancienne Maternité, DIGNE-LES-BAINS, 04000",44.09243,6.23717,0.77,street,Rue de l'Ancienne Mairie,04000,Digne-les-Bains,,04070
+04,"Vallée de la blanche, 04140 Seyne Les Alpes",45.01146,6.12484,0.59,street,Rue de la Vallée-blanche,38860,Les Deux Alpes,Mont-de-Lans,38253
 04,Zone artisanale les Blâches Gombert 04160 Château-Arnoux,44.07875,6.00275,0.58,locality,,04160,Château-Arnoux-Saint-Auban,,04049
 04,"Zone commerciale Nord, 3, allée des Érables, SISTERON, 04200",44.23804,5.90880,0.96,housenumber,Allée des Érables,04200,Sisteron,,04209
 05,"1 bis rue Carnot, 05000 Gap",44.56076,6.08200,0.87,housenumber,Rue Carnot,05000,Gap,Gap,05061
