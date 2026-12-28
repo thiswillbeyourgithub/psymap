@@ -177,5 +177,49 @@
     "sha256": "dc28acc9081d8f72c6c8a0de9b6062cde4dac6333542db113c58030eefac13b4",
     "file": "sante-fr-cmp-les-monts-daunay-14g06-2026.html",
     "keep_finess": true
+  },
+  "chu-caen-psychiatrie-adulte": {
+    "note": "Calvados, CHU de Caen adult psychiatry page: its CAMP takes the population of the sector Caen Nord (14G01, the CHU's only adult sector, which the EPSM Caen pole page also gives to the CHU); full-time units UH1, UH2 and the crisis and post-emergency unit at the Centre Esquirol (the closed intensive care unit is left out).",
+    "name": "Page « Psychiatrie adulte », site du CHU de Caen Normandie, consultée en décembre 2026",
+    "title": "CHU de Caen Normandie, psychiatrie adulte",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chu-caen.fr/page-services/psychiatrie-adulte/",
+    "archive_pending": true,
+    "sha256": "2affe9d6f68a51d28a311d1ffce4fe14f484ae080f8e163e2f1f3f244986e60d",
+    "file": "chu-caen-psychiatrie-adulte-2026.html",
+    "append": true
+  },
+  "chu-caen-pedopsychiatrie": {
+    "note": "Calvados, CHU de Caen child and adolescent psychiatry page: the regional adolescent crisis and hospitalisation unit (UCHA, 11 to 18 years). The EPSM Caen child pole page (epsm-caen-pole-pedopsychiatrie) sends its patients over 12 to the CHU for full-time hospitalisation: added to 14I02-14I04, the sectors of that pole.",
+    "name": "Page « Psychiatrie de l'enfant et de l'adolescent », site du CHU de Caen Normandie, consultée en décembre 2026",
+    "title": "CHU de Caen Normandie, psychiatrie de l'enfant et de l'adolescent",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chu-caen.fr/page-services/psychiatrie-de-lenfant-et-de-ladolescent/",
+    "archive_pending": true,
+    "sha256": "25509af27ded0ef50e3713d6443acec9da85ad9596092b5ea2e2eaf1076cb148",
+    "file": "chu-caen-pedopsychiatrie-2026.html",
+    "append": true
+  },
+  "ch-ab-psychiatrie-adulte-bayeux": {
+    "note": "Calvados, CH Aunay-Bayeux adult psychiatry page (site de Bayeux): the Nerval units are the hospital's only adult full-time units (its Aunay and Isigny sites have CMPs only); the EPSM Caen pole page names the CH Aunay-Bayeux responsible for the sector du Bessin (14G05, Bayeux).",
+    "name": "Page « Psychiatrie de l'adulte, site de Bayeux », site du Centre hospitalier Aunay-Bayeux, consultée en décembre 2026",
+    "title": "CH Aunay-Bayeux, psychiatrie de l'adulte (Bayeux)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-ab.fr/offre-de-soins/psychiatrie-de-ladulte/bayeux/",
+    "archive_pending": true,
+    "sha256": "efbeab96396d665d3eb27e3046e28a4ae3367cac30987cd42e49fb7fc49c23b5",
+    "file": "ch-ab-psychiatrie-adulte-bayeux-2026.html",
+    "append": true
+  },
+  "ch-ab-pedopsychiatrie-bayeux": {
+    "note": "Calvados, CH Aunay-Bayeux child psychiatry page (site de Bayeux): Presqu'Île, the hospital's only child full-time unit, used by its sector 14I01; the EPSM Caen child pole page (epsm-caen-pole-pedopsychiatrie) sends its patients under 12 to it: also added to 14I02-14I04.",
+    "name": "Page « Psychiatrie de l'enfant et de l'adolescent, site de Bayeux », site du Centre hospitalier Aunay-Bayeux, consultée en décembre 2026",
+    "title": "CH Aunay-Bayeux, psychiatrie de l'enfant et de l'adolescent (Bayeux)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-ab.fr/offre-de-soins/psychiatrie-de-lenfant-et-de-ladolescent/bayeux/",
+    "archive_pending": true,
+    "sha256": "86f95298d25d455c59b72d2fe23b4ea39f95c533d4e748ec2001245cc424fe60",
+    "file": "ch-ab-pedopsychiatrie-bayeux-2026.html",
+    "append": true
   }
 }

@@ -380,6 +380,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"résidence la Tuilerie Bat B2, 13112 La Destrousse",43.38532,5.59724,0.58,street,Chemin de la Tuiliere,13112,La Destrousse,,13031
 14,"1 boulevard du 11 Novembre, 14110 Condé en Normandie",48.84839,-0.55268,0.96,housenumber,Boulevard du 11 Novembre,14110,Condé-en-Normandie,Condé-sur-Noireau,14174
 14,"13 Route de Vaux-sur-Aure, 14400 Bayeux",49.28685,-0.70399,0.96,housenumber,Route de Vaux-sur-Aure,14400,Bayeux,,14047
+14,"15 Route de Vaux sur Aure, 14400 Bayeux",49.28763,-0.70397,0.96,housenumber,Route de Vaux-sur-Aure,14400,Bayeux,,14047
+14,"15 ter rue Saint-Ouen, 14053 Caen",49.17670,-0.37679,0.74,housenumber,Rue Saint-Ouen,14000,Caen,,14118
 14,"15, rue Saint Ouen, Cs 45373, 14053 Caen",49.17720,-0.37777,0.79,housenumber,Rue Saint-Ouen,14000,Caen,,14118
 14,"16 Rue de la Cabottière, 14210 Évrecy",49.10176,-0.50504,0.95,housenumber,Rue de la Cabottière,14210,Évrecy,,14257
 14,"16 rue de l'Hôpital, 14260 Les Monts d'Aunay",49.01907,-0.63459,0.95,housenumber,Rue de l'Hôpital,14260,Les Monts d'Aunay,Aunay-sur-Odon,14027
@@ -412,13 +414,16 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 14,"93 rue Trainerie, 14500 Vire Normandie",48.83665,-0.88036,0.97,housenumber,Rue Trainerie,14500,Vire Normandie,Vire,14762
 14,"9D rue Jules Ferry, 14270 Mézidon Vallée d'Auge",49.07166,-0.07499,0.96,housenumber,Rue Jules Ferry,14270,Mézidon Vallée d'Auge,Mézidon-Canon,14431
 14,"Boulevard Bercagnes, 14700 Falaise",48.89155,-0.20494,0.85,street,Boulevard des Bercagnes,14700,Falaise,,14258
+14,"Centre Esquirol, Rue Professeur Édouard Zarifian, 14000 Caen",49.20836,-0.35159,0.76,street,Rue Professeur Édouard Zarifian,14200,Hérouville-Saint-Clair,,14327
 14,"Centre hospitalier, 6 boulevard des Bercagnes, 14700 Falaise",48.89155,-0.20494,0.90,street,Boulevard des Bercagnes,14700,Falaise,,14258
+14,"Hôpital Femme-Enfant-Hématologie, Avenue de la Côte de Nacre, CS 30001, 14033 Caen cedex 9",49.19998,-0.36077,0.83,street,Avenue de la Côte de Nacre,14000,Caen,,14118
 14,"La Haute Folie, 14200 Hérouville-Saint-Clair",49.19939,-0.34103,0.96,street,La Haute Folie,14200,Hérouville-Saint-Clair,,14327
 14,"Le Pré 2, 2 place Maréchal Foch, 14130 Pont-l'Évêque",49.28607,0.18763,0.74,housenumber,Place du Maréchal Foch,14130,Pont-l'Évêque,Pont-l'Evêque,14514
 14,"Maison des services, 31 rue de Vire, 14260 Aunay-sur-Odon",49.01680,-0.63727,0.96,housenumber,Rue de Vire,14260,Les Monts d'Aunay,Aunay-sur-Odon,14027
 14,chemin de la Plane 14130 Saint-Gatien-des-Bois,49.38289,0.20226,0.94,street,Chemin de la Plane,14130,Saint-Gatien-des-Bois,,14578
 14,"chemin du Gros Hetre, 14100 Lisieux",49.15276,0.24777,0.97,street,Chemin du Gros Hêtre,14100,Lisieux,,14366
 14,"la  Haute Folie, 14200 Hérouville-Saint-Clair",49.19939,-0.34103,0.96,street,La Haute Folie,14200,Hérouville-Saint-Clair,,14327
+14,"rue d'Argouges, 14400 Bayeux",49.28744,-0.70791,0.96,street,Rue d'Argouges,14400,Bayeux,,14047
 14,"rue de Canteloup, 14600 Honfleur",49.40831,0.24664,0.77,locality,,14600,Honfleur,,14333
 15,"1, rue du Docteur Lionnet, 15100 Saint-Flour",45.03357,3.08449,0.96,housenumber,Rue du Docteur Lionnet,15100,Saint-Flour,,15187
 15,27 place de l’Europe – 15600 MAURS,44.71304,2.19886,0.95,housenumber,Place de l’Europe,15600,Maurs,,15122
