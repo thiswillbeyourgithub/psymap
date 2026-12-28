@@ -10,5 +10,16 @@
     "pinned": "archive",
     "sha256": "80cd7e3618027f85491d295a0fe11a18e48dae9506f62be65e84101334a7f75f",
     "file": "ch-la-valette-repertoire-2023.pdf"
+  },
+  "ch-la-valette-pole-adulte": {
+    "note": "Creuse, CH La Valette (Saint-Vaury) adult pole page, published September 2020: the pole covers the whole department (23G01 and 23G02, both designated to the CH La Valette) and has two full-time units, Véronèse (voluntary care) and Henri Ey (care without consent and crisis), shared by both sectors.",
+    "name": "Page « Pôle inter-établissement de psychiatrie générale adulte », site du Centre hospitalier La Valette, septembre 2020",
+    "title": "CH La Valette, pôle de psychiatrie générale adulte",
+    "edition": "septembre 2020",
+    "url": "https://www.ch-st-vaury.fr/pole-inter-etablissement-de-psychiatrie-generale-adulte/",
+    "archive_pending": true,
+    "sha256": "2ea07be1654e4dd0ee48a1368ad36ab6b9eb9b95bbb16f6f52c04a81ce6467d6",
+    "file": "ch-la-valette-pole-adulte-2026.html",
+    "append": true
   }
 }

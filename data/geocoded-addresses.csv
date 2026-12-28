@@ -586,6 +586,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 23,"19 Avenue Turgot, 23400 Bourganeuf",45.95284,1.75189,0.95,housenumber,Avenue Turgot,23400,Bourganeuf,,23030
 23,"5, Avenue Mendès France, Résidence Saint François, 23000 Guéret",46.16578,1.87311,0.56,housenumber,Avenue Pierre Mendès France,23000,Guéret,,23096
 23,"7 Rue Claude Monet, 23300 La Souterraine",46.23014,1.49064,0.96,housenumber,Rue Claude Monet,23300,La Souterraine,,23176
+23,"Route de Bussière-Dunoise, Saint-Vaury, Creuse 23320",46.25283,1.76293,0.78,street,Route de Saint-vaury,23320,Bussière-Dunoise,,23036
 23,"Route de la foret, 23200 Blessac",45.96224,2.12733,0.94,street,Route de La Forêt,23200,Blessac,,23024
 24,1 Espace Pierre Beylot 24800 Thiviers,45.42177,0.92344,0.94,housenumber,Espace Pierre Beylot,24800,Thiviers,,24551
 24,1 Rue du 19 Mars 1962 24300 Nontron,45.53766,0.66468,0.95,housenumber,Rue du 19 Mars 1962,24300,Nontron,,24311
