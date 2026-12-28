@@ -179,6 +179,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 07,1 avenue de la République 07110 LARGENTIERE,44.54417,4.29294,0.96,housenumber,Avenue de la République,07110,Largentière,,07132
 07,12 bis Les Allées de Sion 07200 AUBENAS,44.62002,4.39742,0.77,housenumber,Allees de Sion,07200,Aubenas,,07019
 07,18 rue Ferdinand Hérold 07270 LAMASTRE,44.98459,4.57776,0.96,housenumber,Rue Ferdinand Hérold,07270,Lamastre,,07129
+07,19 rue Saint-Prix Barou BP 130 07100 ANNONAY,45.24386,4.66404,0.96,housenumber,Rue Saint - Prix Barou,07100,Annonay,,07010
 07,197 Rue Marie Curie Quai Jean Jaurès 07800 LA-VOULTE-SUR-RHONE,44.80211,4.78452,0.66,street,Quai Jean Jaurès,07800,La Voulte-sur-Rhône,,07349
 07,2 rue Marie Giraud 07100 Annonay,45.24342,4.66517,0.95,housenumber,Rue Marie Giraud,07100,Annonay,,07010
 07,33 avenue de Chomérac 07000 PRIVAS,44.73272,4.59831,0.88,housenumber,Avenue Chomérac,07000,Privas,,07186

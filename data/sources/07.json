@@ -9,5 +9,18 @@
     "pinned": "archive",
     "sha256": "83267d6324d6481a2d5468b01aac78c6840cc179e9db6068ec173c4b65fad216",
     "file": "chsm-privas-ou-consulter-2026.html"
+  },
+  "ahsm-us2-chiron-2021": {
+    "doc": "ahsm-us2-chiron-2021: transcribed_cmps.py (Ardèche, 2021 web page).",
+    "note": "AHSM 2021 page (Wayback capture) of US2, the short-stay full-time unit on the 2nd floor of the clinique Joseph Chiron in Annonay, structure « SECTEUR 1 » (07G01, the Annonay sector). US1 (1st floor) is a medium-stay rehabilitation unit and is left out. Appended to the sector's structures.",
+    "name": "Page « US2 Clinique Joseph Chiron 2nd étage », Association hospitalière Sainte-Marie, 2021",
+    "title": "AHSM, US2 clinique Joseph Chiron (2021)",
+    "edition": "2021",
+    "url": "https://www.ahsm.eu/implantations/us2-clinique-joseph-chiron-2nd-etage",
+    "archive": "https://web.archive.org/web/20211128000015id_/https://www.ahsm.eu/implantations/us2-clinique-joseph-chiron-2nd-etage",
+    "pinned": "archive",
+    "sha256": "fd9d66b9ddff33dcada53a4da20c12960894692cade0143789da5300b0c56a25",
+    "file": "ahsm-us2-chiron-2021.html",
+    "append": true
   }
 }
