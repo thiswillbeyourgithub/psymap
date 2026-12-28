@@ -1605,10 +1605,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 53,"9 Bd du Maréchal Leclerc, 53600 Évron",48.15831,-0.40655,0.77,housenumber,Boulevard du Maréchal Leclerc,53600,Évron,Évron,53097
 53,"route de Nantes, 53400 Craon",47.84611,-0.96292,0.96,street,route de Nantes,53400,Craon,,53084
 54,"1 Bd de Riolle, 54700 Pont-à-Mousson",48.90090,6.05204,0.72,housenumber,Boulevard de Riolles,54700,Pont-à-Mousson,,54431
+54,"1 rue des Citronniers, 54520 Laxou",48.68339,6.14622,0.62,housenumber,Rue des Clos,54520,Laxou,,54304
+54,1 rue du Docteur Archambault 54520 Laxou,48.67798,6.13720,0.95,housenumber,Rue du Docteur Archambault,54520,Laxou,,54304
+54,"11 rue des Glacis, 54000 Nancy",48.70019,6.17441,0.97,housenumber,Rue des Glacis,54000,Nancy,,54395
 54,"13 Rue de la Charrue, 54210 Saint-Nicolas-de-Port",48.63324,6.30218,0.96,housenumber,Rue de la Charrue,54210,Saint-Nicolas-de-Port,,54483
 54,"16-18 Rue de Lasalle, 54340 Pompey",48.76411,6.11999,0.87,housenumber,Rue de Lasalle,54340,Pompey,,54430
 54,"17, rue de Sete, 54260 Longuyon",49.44726,5.59916,0.96,housenumber,Rue de Sète,54260,Longuyon,,54322
 54,"18, rue de Deauville, 54260 Longuyon",49.44705,5.60025,0.96,housenumber,Rue de Deauville,54260,Longuyon,,54322
+54,"2 allée des Erables, 54520 Laxou",48.68269,6.14630,0.69,street,Allée des Mirabelles,54520,Laxou,,54304
 54,"2 bis Rle Brudchoux, 54210 Saint-Nicolas-de-Port",48.63018,6.30642,0.76,housenumber,Ruelle Brudchoux,54210,Saint-Nicolas-de-Port,,54483
 54,"2 rue Hyppolite d'Huart, 54400 Longwy",49.51423,5.77186,0.65,housenumber,Avenue Hippolyte d'Huart,54400,Longwy,,54323
 54,"21 bis avenue Aristide Briand, 54230 Neuves-Maisons",48.61125,6.10220,0.91,housenumber,Avenue Aristide Briand,54230,Neuves-Maisons,,54397
@@ -1616,14 +1620,21 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 54,"24 Rue Joly, 54200 Toul",48.67656,5.88913,0.97,housenumber,Rue Joly,54200,Toul,,54528
 54,"29 Rue Clemenceau, 54700 Pont-à-Mousson",48.90116,6.05491,0.96,housenumber,Rue Clémenceau,54700,Pont-à-Mousson,,54431
 54,"29 Rue des Prés, 54270 Essey-lès-Nancy",48.70189,6.22328,0.96,housenumber,Rue des Près,54270,Essey-lès-Nancy,,54184
+54,"3 rue des Citronniers, 54520 Laxou",48.68364,6.14627,0.62,housenumber,Rue des Clos,54520,Laxou,,54304
 54,"4 Pl. Robert Laverny, 54100 Nancy",48.70236,6.16021,0.77,housenumber,Rue Robert Laverny,54100,Nancy,,54395
+54,"4 allée des Érables, 54520 Laxou",48.68197,6.14501,0.74,housenumber,Allée des Mirabelles,54520,Laxou,,54304
+54,"4, Rue Alfred Labbé, 54350 Mont-Saint-Martin",49.53805,5.77949,0.96,housenumber,Rue Alfred Labbé,54350,Mont-Saint-Martin,,54382
 54,"4, rue Joseph Ferry, 54190 Villerupt",49.47165,5.93153,0.96,housenumber,Rue Joseph Ferry,54190,Villerupt,,54580
 54,"40 rue Jean Jaurès, 54800 Jarny",49.16557,5.86863,0.77,housenumber,Avenue Jean Jaures,54800,Jarny,,54273
+54,"5 Rue Dominique Level, 54300 Lunéville",48.58809,6.49136,0.96,housenumber,Rue Dominique Level,54300,Lunéville,,54329
 54,"6 Rue des Lombards, 54200 Toul",48.67541,5.89086,0.96,housenumber,Rue des Lombards,54200,Toul,,54528
 54,"6 bis rue Girardet, 54300 Lunéville",48.58941,6.49250,0.78,housenumber,Rue Jean Girardet,54300,Lunéville,,54329
 54,"7 Rue Jacquard, 54500 Vandœuvre-lès-Nancy",48.65503,6.17766,0.96,housenumber,Rue Jacquard,54500,Vandœuvre-lès-Nancy,,54547
 54,"7 Rue de l'Abbé Renard, 54300 Lunéville",48.58882,6.49057,0.91,street,Rue de l’Abbé Renard,54300,Lunéville,,54329
 54,"7, rue de la Colline, 54000 Nancy",48.69871,6.16138,0.98,housenumber,Rue de la Colline,54000,Nancy,,54395
+54,"8 rue des Aulnes, 54520 Laxou",48.68401,6.14643,0.67,housenumber,Rue des Clos,54520,Laxou,,54304
+54,"Centre Hospitalier, Pl. Colombe, 54700 Pont-à-Mousson",48.90584,6.05111,0.71,street,Place Jules Colombé,54700,Pont-à-Mousson,,54431
+54,"Hôpital d’Enfants de Brabois, 8 Rue du Morvan, 54500 Vandœuvre-lès-Nancy",48.64752,6.15310,0.97,housenumber,Rue du Morvan,54500,Vandœuvre-lès-Nancy,,54547
 54,"Quartier des vignottes, 54150 Briey",49.26948,5.92012,0.55,street,Quartier de la Fenotte,54150,Val de Briey,Mance,54099
 54,"Rue de la Bannie, 54350 Mont-Saint-Martin",49.53811,5.77802,0.96,street,Rue de la Bannie,54350,Mont-Saint-Martin,,54382
 55,12 Place Saint Nicolas Verdun,49.15672,5.38181,0.96,housenumber,Place Saint Nicolas,55100,Verdun,,55545

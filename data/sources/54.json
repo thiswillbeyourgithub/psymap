@@ -228,5 +228,150 @@
     "pinned": "archive",
     "sha256": "d9f8137e3a17e3542af2fa3c2d4f456cf89feea90c56e698091f89178b229722",
     "file": "cpn-livret-internes-2026.pdf"
+  },
+  "cpn-unite-a": {
+    "note": "The page names the « Pôle Hospitalo-Universitaire de Psychiatrie d'Adulte du Grand Nancy » as the unit's pole; the CPN interns booklet (cpn-livret-internes-2026, p. 16) says this pole covers sectors G01, G04 and G05.",
+    "name": "Page « Unité A », site du Centre Psychothérapique de Nancy, décembre 2026",
+    "title": "CPN, Unité A",
+    "edition": "décembre 2026",
+    "url": "https://epsytera.fr/cpn/unite-a/",
+    "archive_pending": true,
+    "sha256": "ad9280871db1931e1a8a3524e6fa17aca182d8e7b6eb3d8fafd1c40324726127",
+    "file": "cpn-unite-a-2026.html",
+    "keep_finess": true
+  },
+  "cpn-unite-b": {
+    "note": "The page names the « Pôle Hospitalo-Universitaire de Psychiatrie d'Adulte du Grand Nancy » as the unit's pole; the CPN interns booklet (cpn-livret-internes-2026, p. 16) says this pole covers sectors G01, G04 and G05.",
+    "name": "Page « Unité B », site du Centre Psychothérapique de Nancy, décembre 2026",
+    "title": "CPN, Unité B",
+    "edition": "décembre 2026",
+    "url": "https://epsytera.fr/cpn/unite-b/",
+    "archive_pending": true,
+    "sha256": "eda5c87b5b9c259922b3c0177fc8b7331de5aae4ab6074cef72304e717a63f44",
+    "file": "cpn-unite-b-2026.html",
+    "keep_finess": true
+  },
+  "cpn-unite-c": {
+    "note": "The page names the « Pôle Hospitalo-Universitaire de Psychiatrie d'Adulte du Grand Nancy » as the unit's pole; the CPN interns booklet (cpn-livret-internes-2026, p. 16) says this pole covers sectors G01, G04 and G05.",
+    "name": "Page « Unité C », site du Centre Psychothérapique de Nancy, décembre 2026",
+    "title": "CPN, Unité C",
+    "edition": "décembre 2026",
+    "url": "https://epsytera.fr/cpn/unite-c/",
+    "archive_pending": true,
+    "sha256": "20efc0a0435092416614ebae64cae6eb9f4df27a5bf43d5fd3814d3cd3b8aaba",
+    "file": "cpn-unite-c-2026.html",
+    "keep_finess": true
+  },
+  "cpn-unite-f": {
+    "note": "The page names the « Pôle Hospitalo-Universitaire de Psychiatrie d'Adulte du Grand Nancy » as the unit's pole; the CPN interns booklet (cpn-livret-internes-2026, p. 16) says this pole covers sectors G01, G04 and G05.",
+    "name": "Page « Unité F », site du Centre Psychothérapique de Nancy, décembre 2026",
+    "title": "CPN, Unité F",
+    "edition": "décembre 2026",
+    "url": "https://epsytera.fr/cpn/unite-f/",
+    "archive_pending": true,
+    "sha256": "7267ea5a2bbeea39d479d8dc1ed60353c4f881a16fdeeffe1000622d1fa24e79",
+    "file": "cpn-unite-f-2026.html",
+    "keep_finess": true
+  },
+  "cpn-archambault": {
+    "note": "The page names the « Pôle Hospitalo-Universitaire de Psychiatrie d'Adulte du Grand Nancy » as the unit's pole; the CPN interns booklet (cpn-livret-internes-2026, p. 16) says this pole covers sectors G01, G04 and G05.",
+    "name": "Page « Archambault », site du Centre Psychothérapique de Nancy, décembre 2026",
+    "title": "CPN, Archambault",
+    "edition": "décembre 2026",
+    "url": "https://epsytera.fr/cpn/archambault/",
+    "archive_pending": true,
+    "sha256": "9380015587ef5ceebd1cba5061bfa3640cd9f8c8810e55d5331f23bf38bfdac2",
+    "file": "cpn-archambault-2026.html",
+    "keep_finess": true
+  },
+  "cpn-unite-2": {
+    "note": "The page names the « Pôle de psychiatrie et de psychologie clinique secteurs de Pont à Mousson et de Toul » as the unit's pole; the CPN interns booklet (cpn-livret-internes-2026, p. 19) says this pole covers Pont-à-Mousson (G02) and Toul (G06). The page says the unit serves the « secteur de Pont-à-Mousson et de Toul ».",
+    "name": "Page « Unité 2 », site du Centre Psychothérapique de Nancy, décembre 2026",
+    "title": "CPN, Unité 2",
+    "edition": "décembre 2026",
+    "url": "https://epsytera.fr/cpn/unite-2/",
+    "archive_pending": true,
+    "sha256": "9dd65ac66e7da329858bbe991ed10c934f7b9f7eb47256f5ee096984fa31620a",
+    "file": "cpn-unite-2-2026.html"
+  },
+  "cpn-pole-pont-a-mousson-toul": {
+    "note": "The page title gives the pole's sectors, G02 and G06; it lists the Unité 6, unité de soins protégés (USP 6) as « Hospitalisation complète ».",
+    "name": "Page « Pôle de psychiatrie et de psychologie clinique secteurs de Pont-à-Mousson (G02) et de Toul (G06) », site du Centre Psychothérapique de Nancy, décembre 2026",
+    "title": "CPN, Pôle de psychiatrie et de psychologie clinique secteurs de Pont-à-Mousson (G02) et de Toul (G06)",
+    "edition": "décembre 2026",
+    "url": "https://epsytera.fr/centre-psychotherapique-de-nancy/pole-psychiatrie-adultes/pole-de-psychiatrie-et-de-psychologie-clinique-secteurs-de-pont-a-mousson-g02-et-de-toul-g06/",
+    "archive_pending": true,
+    "sha256": "9dd07bc54b1b783885ef763fe23fd8727fd520930f4ec265a7107762401cb833",
+    "file": "cpn-pole-pont-a-mousson-toul-2026.html"
+  },
+  "cpn-unite-6": {
+    "note": "The page names the « Pôle de psychiatrie et de psychologie clinique secteurs de Pont à Mousson et de Toul » as the unit's pole; the CPN interns booklet (cpn-livret-internes-2026, p. 19) says this pole covers Pont-à-Mousson (G02) and Toul (G06). The page says the unit serves the « secteur de Toul » (G06).",
+    "name": "Page « Unité 6 – Unité de Soins Libres (USL 6) », site du Centre Psychothérapique de Nancy, décembre 2026",
+    "title": "CPN, Unité 6 – Unité de Soins Libres (USL 6)",
+    "edition": "décembre 2026",
+    "url": "https://epsytera.fr/cpn/unite-6/",
+    "archive_pending": true,
+    "sha256": "5961ec37ee087fa93d3a104e676d8342330d9c5a4a969b9842f9c6dbc9668901",
+    "file": "cpn-unite-6-2026.html"
+  },
+  "cpn-uppam": {
+    "note": "The page names the « Pôle de psychiatrie et de psychologie clinique secteurs de Pont à Mousson et de Toul » as the unit's pole; the CPN interns booklet (cpn-livret-internes-2026, p. 19) says this pole covers Pont-à-Mousson (G02) and Toul (G06). The page says the unit serves the « secteur de Pont-à-Mousson » (G02).",
+    "name": "Page « UPPAM – Unité de Psychiatrie de Pont-à-Mousson », site du Centre Psychothérapique de Nancy, décembre 2026",
+    "title": "CPN, UPPAM – Unité de Psychiatrie de Pont-à-Mousson",
+    "edition": "décembre 2026",
+    "url": "https://epsytera.fr/cpn/uppam/",
+    "archive_pending": true,
+    "sha256": "baee8cca6cb8dee5dd5c2f6473ded48928a299953f40e74ef1783ca882ac5a43",
+    "file": "cpn-uppam-2026.html"
+  },
+  "cpn-philia": {
+    "note": "The page names the « Pôle de Psychiatrie Adultes de Lunéville et Saint Nicolas de Port » as the unit's pole; the CPN interns booklet (cpn-livret-internes-2026, p. 22) says this pole covers G03 and G07.",
+    "name": "Page « Philia », site du Centre Psychothérapique de Nancy, décembre 2026",
+    "title": "CPN, Philia",
+    "edition": "décembre 2026",
+    "url": "https://epsytera.fr/cpn/philia/",
+    "archive_pending": true,
+    "sha256": "677ec35308e605c928d64b2688f488f0e0061de2740a3e8acc2716a77758b312",
+    "file": "cpn-philia-2026.html"
+  },
+  "cpn-upm": {
+    "note": "The page names the « Pôle de Psychiatrie Adultes de Lunéville et Saint Nicolas de Port » as the unit's pole; the CPN interns booklet (cpn-livret-internes-2026, p. 22) says this pole covers G03 and G07.",
+    "name": "Page « UPM – Unité de Psychologie Médicale », site du Centre Psychothérapique de Nancy, décembre 2026",
+    "title": "CPN, UPM – Unité de Psychologie Médicale",
+    "edition": "décembre 2026",
+    "url": "https://epsytera.fr/cpn/upm/",
+    "archive_pending": true,
+    "sha256": "30c2f052fec3b37eab4f3257f461d11878152cf83d8ef9fc83303a6a114a53ef",
+    "file": "cpn-upm-2026.html"
+  },
+  "cpn-horizon": {
+    "note": "The page names the PUPEA as the unit's pole; the CPN interns booklet (cpn-livret-internes-2026, p. 24) says the PUPEA covers sectors I01, I02 and I04.",
+    "name": "Page « Unité d'hospitalisation pour adolescents Horizon », site du Centre Psychothérapique de Nancy, décembre 2026",
+    "title": "CPN, Unité d'hospitalisation pour adolescents Horizon",
+    "edition": "décembre 2026",
+    "url": "https://epsytera.fr/cpn/unite-dhospitalisation-pour-adolescents-horizon/",
+    "archive_pending": true,
+    "sha256": "6b7074c81704ee1c3da9c3a9c945784bc470adbd5574e2ef9bcddcb808a7c235",
+    "file": "cpn-horizon-2026.html"
+  },
+  "cpn-brabois": {
+    "note": "The page names the PUPEA as the unit's pole; the CPN interns booklet (cpn-livret-internes-2026, p. 24) says the PUPEA covers sectors I01, I02 and I04.",
+    "name": "Page « Unité d'hospitalisation Brabois », site du Centre Psychothérapique de Nancy, décembre 2026",
+    "title": "CPN, Unité d'hospitalisation Brabois",
+    "edition": "décembre 2026",
+    "url": "https://epsytera.fr/cpn/unite-hospitalisation-brabois/",
+    "archive_pending": true,
+    "sha256": "67fbde72edf589e42eb8f3690ad772941e101777111e060f0205e9cc0ab2caf3",
+    "file": "cpn-brabois-2026.html"
+  },
+  "cpn-pupea": {
+    "note": "The page names the PUPEA as the unit's pole; the CPN interns booklet (cpn-livret-internes-2026, p. 24) says the PUPEA covers sectors I01, I02 and I04. It lists the Centre de soins pour adolescents Les Glacis as « Hospitalisation complète ».",
+    "name": "Page « Pôle Universitaire de Psychiatrie de l'Enfant et de l'Adolescent (PUPEA) », site du Centre Psychothérapique de Nancy, décembre 2026",
+    "title": "CPN, Pôle Universitaire de Psychiatrie de l'Enfant et de l'Adolescent (PUPEA)",
+    "edition": "décembre 2026",
+    "url": "https://epsytera.fr/centre-psychotherapique-de-nancy/pole-universitaire-de-psychiatrie-de-lenfant-et-de-ladolescent-pupea/",
+    "archive_pending": true,
+    "sha256": "86e76a6d48a2871bd3b1c5f6fe6243877638df4fa6b6b8ac52fe1f78591ab614",
+    "file": "cpn-pupea-2026.html"
   }
 }

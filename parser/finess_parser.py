@@ -286,6 +286,8 @@ SECTORS: dict[str, str] = {
     "030008189": "",
 }
 
+# Start of the note of every FINESS unit, before its number (attach).
+NOTE_PREFIX = "N° FINESS"
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
 
 CODE = re.compile(r"\b(\d{2}|2[AB]) ?([GI]) ?0?(\d{1,2})\b")
@@ -678,7 +680,7 @@ def attach(rows: list[dict[str, str]], entries: list[dict], codes: set[str]) -> 
                         address=address(row, city),
                         phones=phone(row["telephone"]),
                         page=row["nofinesset"],
-                        note=" ".join(x for x in (f"N° FINESS {row['nofinesset']}.", note) if x),
+                        note=" ".join(x for x in (f"{NOTE_PREFIX} {row['nofinesset']}.", note) if x),
                         areas=[],
                     )
                 )

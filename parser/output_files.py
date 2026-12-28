@@ -9,6 +9,7 @@ import datetime as dt
 from pathlib import Path
 
 from coverage import TIERS
+from finess_parser import NOTE_PREFIX as FINESS_NOTE
 from issues import KINDS
 from paths import FRANCE_FILE, OUT_FILE
 from guides import CPOA
@@ -80,6 +81,10 @@ def split_files(
     france_guides = {record_source(r) for r in [*france_sectors.values(), *cited] if r["d"] not in local}
     # Plus the sources of single structures (append_structures).
     france_guides |= {s["g"] for v in france_sectors.values() for s in v["st"] if "g" in s}
+    # And FINESS, cited by the note of the units a "keep_finess" sector keeps
+    # after its source (sector_assembly.append_structures), also once no
+    # sector takes FINESS as its first source.
+    france_guides |= {"finess" for v in france_sectors.values() for s in v["st"] if s.get("note", "").startswith(FINESS_NOTE)}
     # An issue goes to the file of its department, with the sources it cites
     # (an IDF commune may cite the ANAP map, which data.jsonl lacks otherwise).
     local_issues = [i for i in issues if i["d"] in local]
