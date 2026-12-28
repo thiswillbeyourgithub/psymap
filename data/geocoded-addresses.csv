@@ -1426,9 +1426,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 51,"Centre Clairmarais, 10, rue Gaston Boyer, 51100 Reims",49.26155,4.02059,0.97,housenumber,Rue Gaston Boyer,51100,Reims,,51454
 51,"Centre de Jour, 11 bis, Rue de la Pépinière, 51300 Vitry-le-François",48.71678,4.58580,0.91,housenumber,Rue de la Pépinière,51300,Vitry-le-François,,51649
 51,"Clinique de Champagne, 1, rue de l'Université, 51100 Reims",49.25321,4.03642,0.97,housenumber,Rue de l'Université,51100,Reims,,51454
-52,"1 rue Marc Chagall, 52000 Chaumont",48.09928,5.15348,0.79,housenumber,Avenue Marc Chagall,52000,Chaumont,,52121
 52,"11 rue Gambetta, 52200 Langres",47.86168,5.33221,0.96,housenumber,Rue Gambetta,52200,Langres,Langres,52269
-52,"16 rue des Abbés Durand, 52000 Chaumont",48.10737,5.13821,0.96,housenumber,Rue des Abbés Durand,52000,Chaumont,,52121
+52,14 rue Bartholdi - Chaumont,48.11203,5.13315,0.96,housenumber,Rue Bartholdi,52000,Chaumont,,52121
+52,"14 rue Bartholdi, Chaumont",48.11203,5.13315,0.96,housenumber,Rue Bartholdi,52000,Chaumont,,52121
 52,"16 rue des Lachats, 52100 Saint-Dizier",48.63434,4.96121,0.97,housenumber,Rue des Lachats,52100,Saint-Dizier,,52448
 52,"16, rue des Lachats, 52100 Saint-Dizier",48.63434,4.96121,0.97,housenumber,Rue des Lachats,52100,Saint-Dizier,,52448
 52,"31 rue Charles de Gaulle, 52130 Wassy",48.50022,4.95583,0.96,housenumber,Rue Charles de Gaulle,52130,Wassy,,52550
