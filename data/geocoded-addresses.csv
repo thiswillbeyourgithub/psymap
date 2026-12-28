@@ -1992,13 +1992,16 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 67,"11, rue du Cdt Schweisguth, 67120 Molsheim",48.53665,7.49746,0.75,housenumber,Rue du Commandant Schweisguth,67120,Molsheim,,67300
 67,"13 quai Fustel de Coulanges, Strasbourg",48.57489,7.75012,0.97,housenumber,Quai Fustel de Coulanges,67000,Strasbourg,,67482
 67,"13 quai Fustel, 67000 Strasbourg",48.57489,7.75012,0.70,housenumber,Quai Fustel de Coulanges,67000,Strasbourg,,67482
+67,13 route de Krafft 67150 Erstein,48.42829,7.68324,0.96,housenumber,Route de Krafft,67150,Erstein,,67130
 67,"13 route de Krafft, 67150 Erstein",48.42829,7.68324,0.96,housenumber,Route de Krafft,67150,Erstein,,67130
+67,"141, avenue de Strasbourg - 67170 BRUMATH",48.71555,7.70655,0.97,housenumber,Avenue de Strasbourg,67170,Brumath,,67067
 67,"15 rue Cranach, 67200 Strasbourg",48.56527,7.71746,0.97,housenumber,Rue Cranach,67200,Strasbourg,,67482
 67,"15, rue des Fleurs - 67160 WISSEMBOURG",49.03696,7.95196,0.96,housenumber,Rue des Fleurs,67160,Wissembourg,,67544
 67,"161, rue du Maréchal Foch, 67380 Lingolsheim",48.55238,7.67363,0.97,housenumber,Rue du Maréchal Foch,67380,Lingolsheim,,67267
 67,"1A, rue du Château, 67500 Haguenau",48.81626,7.78817,0.96,housenumber,Rue du Château,67500,Haguenau,,67180
 67,"2 rue des Jardins, 67400 Illkirch",48.53140,7.71860,0.70,housenumber,Rue des Jardins,67400,Illkirch-Graffenstaden,,67218
 67,"2, rue Colomé, 67500 Haguenau",48.81970,7.78650,0.96,housenumber,Rue Colomé,67500,Haguenau,,67180
+67,"20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",48.60554,7.71604,0.67,street,Rue Becquerel,67200,Strasbourg,,67482
 67,"20, rue des Officiers, 67800 Bischheim",48.61233,7.75318,0.97,housenumber,Rue des Officiers,67800,Bischheim,,67043
 67,"20, rue du Général Leclerc, 67120 Molsheim",48.54034,7.48973,0.96,housenumber,Rue du Général Leclerc,67120,Molsheim,,67300
 67,"24, rue de la Laine, 67160 Wissembourg",49.03832,7.94715,0.96,housenumber,Rue de la Laine,67160,Wissembourg,,67544

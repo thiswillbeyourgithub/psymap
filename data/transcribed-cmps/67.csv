@@ -38,3 +38,27 @@ epsan-plaquette-i01,3,67I01,Centre Psychothérapique pour Enfants et Adolescents
 epsan-plaquette-i01,3,67I01,Centre Psychothérapique pour Enfants et Adolescents de Bischwiller,"4, rue de l'Artisanat - 67240 BISCHWILLER",03 88 64 46 21,"CMP, hôpital de jour et CATTP."
 epsan-plaquette-i01,3,67I01,Centre Psychothérapique pour Enfants et Adolescents de Wissembourg,"15, rue des Fleurs - 67160 WISSEMBOURG",03 88 64 46 91,CMP.
 sante-fr-cmp-saverne-67i02,0,67I02,CMP enfants Saverne,"6 Rue Edmond About, 67700 Saverne",03 88 01 86 08,
+epsan-secteurs,0,67G01,"Unité d'hospitalisation complète, pavillon Barbe (EPSAN, Brumath)","141, avenue de Strasbourg - 67170 BRUMATH",03 88 64 45 36,
+epsan-secteurs,0,67G02,"Unité d'hospitalisation sectorielle ouverte, pavillon Oberlin (EPSAN, Brumath)","141, avenue de Strasbourg - 67170 BRUMATH",03 88 64 61 02,
+epsan-secteurs,0,67G02,"Unité d'hospitalisation intersectorielle de gérontopsychiatrie, pavillon Dagonet (EPSAN, Brumath)","141, avenue de Strasbourg - 67170 BRUMATH",03 88 64 61 02,Unité intersectorielle.
+epsan-secteurs,0,67G03,"Unité d'hospitalisation sectorielle ouverte, pavillon Augustin (EPSAN, Brumath)","141, avenue de Strasbourg - 67170 BRUMATH",03 88 64 61 03,
+epsan-secteurs,0,67G03,"Unité d'hospitalisation intersectorielle fermée, pavillon Pussin (EPSAN, Brumath)","141, avenue de Strasbourg - 67170 BRUMATH",03 88 64 61 03,Unité intersectorielle.
+epsan-secteurs,0,67G05,"Unité d'hospitalisation intersectorielle (UIF), pavillon Avicennes (EPSAN, Brumath)","141, avenue de Strasbourg - 67170 BRUMATH",03 88 64 61 05,Unité intersectorielle.
+epsan-secteurs,0,67G04,"Unité C, hospitalisation ouverte d'admission (EPSAN, Strasbourg-Cronenbourg)","20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",03 88 64 46 00,Unité commune aux secteurs 67G04 et 67G08.
+epsan-secteurs,0,67G04,"Unité D, hospitalisation fermée d'admission (EPSAN, Strasbourg-Cronenbourg)","20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",03 88 64 46 00,Unité commune aux secteurs 67G04 et 67G08.
+epsan-secteurs,0,67G04,"Unité intersectorielle gérontopsychiatrique, hospitalisation d'admission (EPSAN, Strasbourg-Cronenbourg)","20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",03 88 64 46 00,Unité commune aux secteurs 67G04 et 67G08.
+epsan-secteurs,0,67G04,"Unité E, hospitalisation ouverte (EPSAN, Strasbourg-Cronenbourg)","20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",03 88 64 61 00,"Unité commune aux secteurs 67G04, 67G06, 67G07 et 67G08."
+epsan-secteurs,0,67G08,"Unité C, hospitalisation ouverte d'admission (EPSAN, Strasbourg-Cronenbourg)","20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",03 88 64 46 00,Unité commune aux secteurs 67G04 et 67G08.
+epsan-secteurs,0,67G08,"Unité D, hospitalisation fermée d'admission (EPSAN, Strasbourg-Cronenbourg)","20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",03 88 64 46 00,Unité commune aux secteurs 67G04 et 67G08.
+epsan-secteurs,0,67G08,"Unité intersectorielle gérontopsychiatrique, hospitalisation d'admission (EPSAN, Strasbourg-Cronenbourg)","20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",03 88 64 46 00,Unité commune aux secteurs 67G04 et 67G08.
+epsan-secteurs,0,67G08,"Unité E, hospitalisation ouverte (EPSAN, Strasbourg-Cronenbourg)","20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",03 88 64 61 00,"Unité commune aux secteurs 67G04, 67G06, 67G07 et 67G08."
+epsan-secteurs,0,67G06,"Unité A, hospitalisation ouverte d'admission (EPSAN, Strasbourg-Cronenbourg)","20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",03 88 64 61 00,Unité commune aux secteurs 67G06 et 67G07.
+epsan-secteurs,0,67G06,"Unité B, hospitalisation fermée d'admission (EPSAN, Strasbourg-Cronenbourg)","20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",03 88 64 61 00,Unité commune aux secteurs 67G06 et 67G07.
+epsan-secteurs,0,67G06,"Unité E, hospitalisation ouverte (EPSAN, Strasbourg-Cronenbourg)","20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",03 88 64 61 00,"Unité commune aux secteurs 67G04, 67G06, 67G07 et 67G08."
+epsan-secteurs,0,67G07,"Unité A, hospitalisation ouverte d'admission (EPSAN, Strasbourg-Cronenbourg)","20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",03 88 64 61 00,Unité commune aux secteurs 67G06 et 67G07.
+epsan-secteurs,0,67G07,"Unité B, hospitalisation fermée d'admission (EPSAN, Strasbourg-Cronenbourg)","20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",03 88 64 61 00,Unité commune aux secteurs 67G06 et 67G07.
+epsan-secteurs,0,67G07,"Unité E, hospitalisation ouverte (EPSAN, Strasbourg-Cronenbourg)","20, rue Becquerel - Cronenbourg - 67200 STRASBOURG",03 88 64 61 00,"Unité commune aux secteurs 67G04, 67G06, 67G07 et 67G08."
+erstein-ppac,0,67G10,"Département intersectoriel de psychogériatrie, hospitalisation complète (CH d'Erstein)",13 route de Krafft 67150 Erstein,,"Unité commune aux secteurs 67G10, 67G11 et 67G12."
+erstein-ppac,0,67G11,"Département intersectoriel de psychogériatrie, hospitalisation complète (CH d'Erstein)",13 route de Krafft 67150 Erstein,,"Unité commune aux secteurs 67G10, 67G11 et 67G12."
+erstein-ppac,0,67G12,"Département intersectoriel de psychogériatrie, hospitalisation complète (CH d'Erstein)",13 route de Krafft 67150 Erstein,,"Unité commune aux secteurs 67G10, 67G11 et 67G12."
+hus-psy-enfant,0,67I03,"Hospitalisation à temps complet pour adolescents de 12 à 18 ans (Hôpital de l'Elsau, CHU de Strasbourg)","15 rue Cranach, 67200 Strasbourg",03 88 11 59 23,
