@@ -238,5 +238,137 @@
     "sha256": "37d7ba847a7059951c34102a9ae963b143806965ac41ef708d68a473ca4c01a3",
     "file": "chu-nimes-cmp-vauvert-2026.html",
     "keep_finess": true
+  },
+  "chu-nimes-clinique-psychiatrie-polyvalente": {
+    "note": "CHU de Nîmes page of its « Clinique de Psychiatrie Polyvalente », a 20-bed unit of the Pôle Psychiatries for patients « du secteur nîmois », i.e. the two CHU adult sectors 30G01 and 30G02 (the troubles thymiques page lists their CMP rue Hoche, rue des Tilleuls and Vauvert). Listed in 30G01 and 30G02. Appended to the sectors' structures.",
+    "name": "Page « Clinique de Psychiatrie Polyvalente », site du CHU de Nîmes, consultée en décembre 2026",
+    "title": "CHU de Nîmes, Clinique de Psychiatrie Polyvalente",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chu-nimes.fr/poles/pole-psychiatrie/clinique-psychiatrie-polyvalente",
+    "archive_pending": true,
+    "sha256": "495136838549d5037771c8f769b69776778fa8fd206e5b97a3e57942a0d20bdb",
+    "file": "chu-nimes-clinique-psychiatrie-polyvalente-2026.html",
+    "append": true
+  },
+  "chu-nimes-clinique-jeune-adulte": {
+    "note": "CHU de Nîmes page of its « Clinique de Psychologie Médicale du Jeune Adulte », a 20-bed unit of the Pôle Psychiatries for patients « du secteur nîmois », i.e. the two CHU adult sectors 30G01 and 30G02 (the troubles thymiques page lists their CMP rue Hoche, rue des Tilleuls and Vauvert). Listed in 30G01 and 30G02. Appended to the sectors' structures.",
+    "name": "Page « Clinique de Psychologie Médicale du Jeune Adulte », site du CHU de Nîmes, consultée en décembre 2026",
+    "title": "CHU de Nîmes, Clinique de Psychologie Médicale du Jeune Adulte",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chu-nimes.fr/poles/pole-psychiatrie/clinique-psychologie-medicale-jeune-adulte",
+    "archive_pending": true,
+    "sha256": "ba82f6f0573631da3a7ad101de0c5e7d16aa00ea12e64fd116acd70ec37f19d4",
+    "file": "chu-nimes-clinique-jeune-adulte-2026.html",
+    "append": true
+  },
+  "chu-nimes-clinique-troubles-thymiques": {
+    "note": "CHU de Nîmes page of its « Clinique des Troubles Thymiques », a 20-bed unit of the Pôle Psychiatries for patients « du secteur nîmois », i.e. the two CHU adult sectors 30G01 and 30G02 (the troubles thymiques page lists their CMP rue Hoche, rue des Tilleuls and Vauvert). Listed in 30G01 and 30G02. Appended to the sectors' structures.",
+    "name": "Page « Clinique des Troubles Thymiques », site du CHU de Nîmes, consultée en décembre 2026",
+    "title": "CHU de Nîmes, Clinique des Troubles Thymiques",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chu-nimes.fr/poles/pole-psychiatrie/clinique-troubles-thymiques",
+    "archive_pending": true,
+    "sha256": "a92b3346c303232ac0c6173b2d8fbd6480943ee41d7d5a793c951e1ee2ceedd9",
+    "file": "chu-nimes-clinique-troubles-thymiques-2026.html",
+    "append": true
+  },
+  "sante-fr-ch-ales-hc-unite-a-30g03": {
+    "note": "Santé.fr (ROR) page « Hc psychiatrie adulte unité a - alès - 30g03 » of the CH Alès-Cévennes: full-time adult unit A, its sector code, the hospital address and switchboard. The unit's own line (04 66 78 30 94) is on the CH adult psychiatry page (source ch-ales-psychiatrie-adulte-2026), quoted in the row note. Listed in 30G03. Appended to the sector's structures.",
+    "name": "Fiche « Hc psychiatrie adulte unité a - alès - 30g03 » (CH Alès-Cévennes), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, unité A d'hospitalisation complète adulte du CH Alès-Cévennes (30G03)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/ales/ch-ales-cevennes-unite-de-soins-normalises-psychiatrie/hc-psychiatrie-adulte-unite-ales-30g03",
+    "archive_pending": true,
+    "sha256": "2fae8fe513ef1ff75a4acaf14a285509699f8a0d673f182bff91bbf93e1291af",
+    "file": "sante-fr-ch-ales-hc-unite-a-30g03-2026.html",
+    "append": true
+  },
+  "sante-fr-ch-ales-hc-unite-b-30g04": {
+    "note": "Santé.fr (ROR) page « Hc psychiatrie adulte unité b - alès - 30g04 » of the CH Alès-Cévennes: full-time adult unit B, its sector code, the hospital address and switchboard. The unit's own line (04 66 78 30 92) is on the CH adult psychiatry page (source ch-ales-psychiatrie-adulte-2026), quoted in the row note. Listed in 30G04. Appended to the sector's structures.",
+    "name": "Fiche « Hc psychiatrie adulte unité b - alès - 30g04 » (CH Alès-Cévennes), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, unité B d'hospitalisation complète adulte du CH Alès-Cévennes (30G04)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ales/ch-ales-cevennes-unite-de-soins-normalises-psychiatrie/hc-psychiatrie-adulte-unite-b-ales-30g04",
+    "archive_pending": true,
+    "sha256": "49f2b48a85f848805665a007c7662da92e9d243ef108047811074539c5292d09",
+    "file": "sante-fr-ch-ales-hc-unite-b-30g04-2026.html",
+    "append": true
+  },
+  "sante-fr-ch-ales-hc-unite-c-30g04": {
+    "note": "Santé.fr (ROR) page « Hc psychiatrie adulte unité c - alès - 30g04 » of the CH Alès-Cévennes: full-time adult unit C, its sector code, the hospital address and switchboard. The unit's own line (04 66 78 30 91) is on the CH adult psychiatry page (source ch-ales-psychiatrie-adulte-2026), quoted in the row note. Listed in 30G04. Appended to the sector's structures.",
+    "name": "Fiche « Hc psychiatrie adulte unité c - alès - 30g04 » (CH Alès-Cévennes), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, unité C d'hospitalisation complète adulte du CH Alès-Cévennes (30G04)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/ales/ch-ales-cevennes-unite-de-soins-normalises-psychiatrie/hc-psychiatrie-adulte-unite-c-ales-30g04",
+    "archive_pending": true,
+    "sha256": "bd647e068c51bb7902ba8e151773ccbd5b3eb1a450b662e843ae4a2eca42df2b",
+    "file": "sante-fr-ch-ales-hc-unite-c-30g04-2026.html",
+    "append": true
+  },
+  "fhf-mas-careiron-pussin-30g05": {
+    "note": "FHF annuaire des établissements page « Secteur 30G05 - Unité d'hospitalisation temps plein Jean Baptiste PUSSIN » of the CH Le Mas Careiron: full-time unit, sector code, address and phone (first phone kept, the second is the fax). Per the CGLPL report on the CH Le Mas Careiron (visit of February 2018, https://www.cglpl.fr/app/uploads/2019/07/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-dUz%C3%A8s-Gard.pdf), PDF page 15, it is the sector unit of the pôle 30G05. Appended to the sectors' structures.",
+    "name": "Fiche « Secteur 30G05 - Unité d'hospitalisation temps plein Jean Baptiste PUSSIN » de l'annuaire des établissements de la FHF, consultée en décembre 2026",
+    "title": "Annuaire FHF, Unité d'hospitalisation temps plein Jean-Baptiste Pussin (CH Le Mas Careiron, Uzès)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://etablissements.fhf.fr/annuaire/service/structure711-establishment-service21702",
+    "archive_pending": true,
+    "sha256": "0480e98365edc3f7e8372fa13b48a0d0961854c2cf75498cb99e65104d2e6675",
+    "file": "fhf-mas-careiron-pussin-30g05-2026.html",
+    "append": true
+  },
+  "fhf-mas-careiron-henry-ey-30g06": {
+    "note": "FHF annuaire des établissements page « Secteur 30G06 - Unité d'hospitalisation temps plein Henry EY » of the CH Le Mas Careiron: full-time unit, sector code, address and phone (first phone kept, the second is the fax). Per the CGLPL report on the CH Le Mas Careiron (visit of February 2018, https://www.cglpl.fr/app/uploads/2019/07/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-dUz%C3%A8s-Gard.pdf), PDF page 15, it is a sector unit of the pôle 30G06. Appended to the sectors' structures.",
+    "name": "Fiche « Secteur 30G06 - Unité d'hospitalisation temps plein Henry EY » de l'annuaire des établissements de la FHF, consultée en décembre 2026",
+    "title": "Annuaire FHF, Unité d'hospitalisation temps plein Henry Ey (CH Le Mas Careiron, Uzès)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://etablissements.fhf.fr/annuaire/service/structure711-establishment4514-service22470",
+    "archive_pending": true,
+    "sha256": "bb93b3ba681982182e4c36529b2589e4fa8befb3a3f5d02228111907096ceb96",
+    "file": "fhf-mas-careiron-henry-ey-30g06-2026.html",
+    "append": true
+  },
+  "fhf-mas-careiron-st-hippolyte-30g07": {
+    "note": "FHF annuaire des établissements page « Secteur 30G07 - Unité d'hospitalisation temps plein Saint Hippolyte du Fort » of the CH Le Mas Careiron: full-time unit, sector code, address and phone (first phone kept, the second is the fax). Per the CGLPL report on the CH Le Mas Careiron (visit of February 2018, https://www.cglpl.fr/app/uploads/2019/07/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-dUz%C3%A8s-Gard.pdf), PDF page 15, it is the sector unit of the pôle 30G07, located at Saint-Hippolyte-du-Fort, 50 km from Uzès (the fiche gives the Uzès head office address: the row keeps the commune, geocoded at the address of FINESS 300012572, same phone, through data/geocode-overrides.csv). Appended to the sectors' structures.",
+    "name": "Fiche « Secteur 30G07 - Unité d'hospitalisation temps plein Saint Hippolyte du Fort » de l'annuaire des établissements de la FHF, consultée en décembre 2026",
+    "title": "Annuaire FHF, Unité d'hospitalisation temps plein de Saint-Hippolyte-du-Fort (CH Le Mas Careiron)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://etablissements.fhf.fr/annuaire/service/structure711-establishment4514-service22474",
+    "archive_pending": true,
+    "sha256": "74ecc342e79b27bbb568ed31f59f96cb6df03f8bb3afde0ff1384df9ea64dcd3",
+    "file": "fhf-mas-careiron-st-hippolyte-30g07-2026.html",
+    "append": true
+  },
+  "fhf-mas-careiron-nash": {
+    "note": "FHF annuaire des établissements page « Secteur 30G07 - Unité fermée John Forbes NASH » of the CH Le Mas Careiron: full-time unit, sector code, address and phone (first phone kept, the second is the fax). Per the CGLPL report on the CH Le Mas Careiron (visit of February 2018, https://www.cglpl.fr/app/uploads/2019/07/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-dUz%C3%A8s-Gard.pdf), PDF page 15, it is the « unité fermée intersectorielle départementale » of the pôle 30G07, where agitated patients of any unit are transferred, so it is listed in 30G05 to 30G07. Appended to the sectors' structures.",
+    "name": "Fiche « Secteur 30G07 - Unité fermée John Forbes NASH » de l'annuaire des établissements de la FHF, consultée en décembre 2026",
+    "title": "Annuaire FHF, Unité fermée John Forbes Nash, hospitalisation temps plein (CH Le Mas Careiron, Uzès)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://etablissements.fhf.fr/annuaire/service/structure711-establishment4514-service22484",
+    "archive_pending": true,
+    "sha256": "b2d16e703fc8e99717d1d7422507425095f05d6669c5da6688ee2d6d3f8411ae",
+    "file": "fhf-mas-careiron-nash-2026.html",
+    "append": true
+  },
+  "fhf-mas-careiron-le-guillant": {
+    "note": "FHF annuaire des établissements page « Secteur 30G06 - Unité de gérontopsychiatrie Germaine LE GUILLANT » of the CH Le Mas Careiron: full-time unit, sector code, address and phone (first phone kept, the second is the fax). Per the CGLPL report on the CH Le Mas Careiron (visit of February 2018, https://www.cglpl.fr/app/uploads/2019/07/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-dUz%C3%A8s-Gard.pdf), PDF page 15, it is the « unité départementale de géronto-psychiatrie » for people over 65 of the pôle 30G06, so it is listed in 30G05 to 30G07. Appended to the sectors' structures.",
+    "name": "Fiche « Secteur 30G06 - Unité de gérontopsychiatrie Germaine LE GUILLANT » de l'annuaire des établissements de la FHF, consultée en décembre 2026",
+    "title": "Annuaire FHF, Unité de gérontopsychiatrie Germaine Le Guillant, hospitalisation temps plein (CH Le Mas Careiron, Uzès)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://etablissements.fhf.fr/annuaire/service/structure711-establishment4514-service22486",
+    "archive_pending": true,
+    "sha256": "9a8acc4d32e29f06a75fb72f47feb783af9b77f47c9f7973f2255a119306a548",
+    "file": "fhf-mas-careiron-le-guillant-2026.html",
+    "append": true
+  },
+  "fhf-mas-careiron-anzieu-30i01": {
+    "note": "FHF annuaire des établissements page « Secteur 30I03 - Unité d'hospitalisation temps plein de pédopsychiatrie ANZIEU » of the CH Le Mas Careiron: full-time unit, sector code, address and phone (first phone kept, the second is the fax). The fiche says 30I03, the hospital's own numbering of its child sector (see sante-fr-mas-careiron-cmpea-uzes-30i01): ANAP 30I01. Appended to the sectors' structures.",
+    "name": "Fiche « Secteur 30I03 - Unité d'hospitalisation temps plein de pédopsychiatrie ANZIEU » de l'annuaire des établissements de la FHF, consultée en décembre 2026",
+    "title": "Annuaire FHF, Unité d'hospitalisation temps plein de pédopsychiatrie Anzieu (CH Le Mas Careiron, Uzès)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://etablissements.fhf.fr/annuaire/service/structure711-establishment4514-service22494",
+    "archive_pending": true,
+    "sha256": "6fc6e6ddb85802f572a3682571af0bae2e338ec98f0bdda08aadb9b085b1398c",
+    "file": "fhf-mas-careiron-anzieu-30i01-2026.html",
+    "append": true
   }
 }
