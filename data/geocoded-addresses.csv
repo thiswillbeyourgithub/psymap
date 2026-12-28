@@ -741,6 +741,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 27,"Route de Rouen, 27140 Gisors",49.27923,1.76413,0.97,street,Route de Rouen,27140,Gisors,,27284
 27,"Route de Rouen, BP 83, 27140 Gisors",49.27923,1.76413,0.97,street,Route de Rouen,27140,Gisors,,27284
 28,"1 rue Gabriel Lelong, 28000 Chartres",48.44138,1.48266,0.97,housenumber,Rue Gabriel Lelong,28000,Chartres,,28085
+28,"1 rue des Venelles, 28630 Le Coudray",48.41776,1.50309,0.94,housenumber,Rue des Venelles,28630,Le Coudray,,28110
 28,12 cité des vallées - 28800 BONNEVAL,48.18146,1.39413,0.95,housenumber,Cité des Vallées,28800,Bonneval,,28051
 28,"129, rue de Chartres, 28630 Morancez",48.41044,1.48935,0.96,housenumber,Rue de Chartres,28630,Morancez,,28269
 28,"34 Rue du Docteur Maunoury, 28000 Chartres",48.44085,1.48246,0.97,housenumber,Rue du Docteur Maunoury,28000,Chartres,,28085
