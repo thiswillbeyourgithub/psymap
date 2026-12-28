@@ -979,6 +979,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 36,"28 route des Hervaux, Buzançais",46.88700,1.41477,0.79,housenumber,Rue des Hervaux,36500,Buzançais,,36031
 36,"32 D Espace Voltaire, Châteauroux",46.81106,1.69949,0.73,housenumber,Place Voltaire,36000,Châteauroux,,36044
 36,"32, d   Espace Voltaire, 36000 Châteauroux",46.81106,1.69949,0.76,housenumber,Place Voltaire,36000,Châteauroux,,36044
+36,"33, rue Aristide Briand 36500 Buzancais",46.89080,1.42206,0.88,street,Rue Aristide Briand,36500,Buzançais,,36031
 36,"37, rue Aristide Briand, 36500 Buzançais",46.89080,1.42206,0.88,street,Rue Aristide Briand,36500,Buzançais,,36031
 36,"4, rue des Frenes, 36200 Le Pêchereau",46.57775,1.53320,0.95,housenumber,Rue des Frenes,36200,Le Pêchereau,,36154
 36,"4, rue des Frêne 36200 Le pechereau",46.57775,1.53320,0.88,housenumber,Rue des Frenes,36200,Le Pêchereau,,36154

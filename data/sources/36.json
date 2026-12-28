@@ -11,6 +11,18 @@
     "file": "mdph36-cmp-departemental-pivot-chateauroux-2025.html",
     "keep_finess": true
   },
+  "mdph36-cmp-cattp-buzancais": {
+    "note": "Indre, 36G02: MDPH 36 directory card of the adult CMP/CATTP of Buzançais (CH Châteauroux-Le Blanc), published in December 2023, with its own phone.",
+    "name": "MDPH de l'Indre",
+    "title": "C.M.P./C.A.T.P.P Buzançais",
+    "edition": "juin 2025",
+    "url": "https://www.mdph36.fr/partenaire/c-m-p-c-a-t-p-p-buzancais/",
+    "archive": "https://web.archive.org/web/20250625073738id_/https://www.mdph36.fr/partenaire/c-m-p-c-a-t-p-p-buzancais/",
+    "pinned": "archive",
+    "sha256": "3221a4e44f25c360bcd79e21ccc572303a1f532062c1169901be8fa2b3677ec9",
+    "file": "mdph36-cmp-cattp-buzancais-2025.html",
+    "keep_finess": true
+  },
   "mdph36-cmp-cattp-argenton-le-pechereau": {
     "note": "MDPH of the Indre: page of the adult CMP-CATTP of Argenton-sur-Creuse at Le Pêchereau (link to the adult consultations of the CH Châteauroux), without sector code. Gives the phone the FINESS CATTP of 36G03 at that address lacks; its copy in the child sector 36I01 is left as is.",
     "name": "Fiche « C.M.P./C.A.T.P.P Argenton-Sur-Creuse - Le Pêchereau », MDPH de l'Indre, consultée en décembre 2026",
