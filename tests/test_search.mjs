@@ -502,3 +502,22 @@ test("isHospitalUnit: list C full-time units appear on each of their sectors", (
   }
   assert.ok(france.sectors["89G01"].st.some((x) => isHospitalUnit(x.n) && /Henri Ey/.test(x.n) && /Sens/.test(x.a)));
 });
+
+test("isHospitalUnit: list D full-time units appear on each of their sectors", () => {
+  // [code, unit name, address]: shared units on every sector they serve
+  // (Clinique Marguerite Duras of the CH du Gers, Le Pech of the CH de
+  // Lavaur, L'Insula of Vendée Bocage 2), one unit per sector elsewhere.
+  const cases = [
+    ...["32G01", "32G02", "32G03"].map((code) => [code, /Marguerite Duras/, /Auch/]),
+    ["45G06", /UHP/, /Amilly/],
+    ["50G06", /Normandie/, /Pontorson/],
+    ["62I08", /L'Escale/, /Camiers/],
+    ...["81G04", "81G05"].map((code) => [code, /Le Pech/, /Lavaur/]),
+    ...["85G04", "85G06"].map((code) => [code, /L'Insula/, /Roche-sur-Yon/]),
+    ["86G01", /Mirandes/, /Poitiers/],
+    ...["86I01", "86I02"].map((code) => [code, /soins et d'orientation/, /Tony Lainé/]),
+  ];
+  for (const [code, name, address] of cases) {
+    assert.ok(france.sectors[code].st.some((x) => isHospitalUnit(x.n) && name.test(x.n) && address.test(x.a)), `${code} ${name}`);
+  }
+});
