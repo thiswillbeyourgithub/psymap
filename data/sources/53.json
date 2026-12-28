@@ -1,7 +1,7 @@
 {
   "chlaval-psychiatrie-adulte": {
     "doc": "chlaval-psychiatrie-adulte: transcribed_cmps.py (Mayenne, web page).",
-    "note": "Page « Psychiatrie adulte » du CH de Laval : CMP Laval Est, Laval Ouest et Evron, sans code de secteur. Est = 53G03 (Évron, Bonchamp), Ouest = 53G02 (Saint-Berthevin, Loiron-Ruillé) d'après les communes ANAP. Web page.",
+    "note": "Page « Psychiatrie adulte » du CH de Laval : CMP Laval Est, Laval Ouest et Evron, sans code de secteur. Est = 53G03 (Évron, Bonchamp), Ouest = 53G02 (Saint-Berthevin, Loiron-Ruillé) d'après les communes ANAP. Le SPAL (court séjour et soins de suite, 40 rue Saint-Benoît) assure l'hospitalisation à temps plein des deux secteurs, avec un secrétariat par secteur ; les soins de suite sont laissés de côté. Web page.",
     "name": "CH de Laval",
     "title": "Psychiatrie adulte (Service de Psychiatrie Adulte Lavallois)",
     "edition": "décembre 2026",
@@ -13,7 +13,7 @@
   },
   "ch-mayenne-livret-sante-mentale": {
     "doc": "ch-mayenne-livret-sante-mentale: transcribed_cmps.py (Mayenne, PDF).",
-    "note": "Mayenne, CH du Nord-Mayenne. Livret d'accueil santé mentale : le pôle assure le secteur « Nord-Mayenne (53 G 01) » (p.2) ; p.4 donne ses trois CMP adultes avec adresse et téléphone (p.5 les répète avec deux numéros erronés). Ils remplacent les unités FINESS du secteur, aux adresses périmées. PDF.",
+    "note": "Mayenne, CH du Nord-Mayenne. Livret d'accueil santé mentale : le pôle assure le secteur « Nord-Mayenne (53 G 01) » (p.2) ; p.4 donne ses trois CMP adultes avec adresse et téléphone (p.5 les répète avec deux numéros erronés). Ils remplacent les unités FINESS du secteur, aux adresses périmées. p.3 donne l'unité d'admission et de court séjour, pavillon 4 « Le Rivage » ; les pavillons 1 (moyen séjour) et 3 (séjour prolongé, handicap) et l'unité de soins intensifs de jour du pavillon 2 sont laissés de côté. PDF.",
     "name": "CH du Nord-Mayenne, livret d'accueil santé mentale",
     "title": "Votre livret d'accueil santé mentale, site La Plaine",
     "edition": "novembre 2024",
@@ -154,5 +154,17 @@
     "pinned": "archive",
     "sha256": "75548ac17820fee8032dbbfc77782da6b3f4a79798138ce84285ce7766059f90",
     "file": "ars-pdl-annuaire-acteurs-53-2022.pdf"
+  },
+  "cglpl-ch-haut-anjou-2017": {
+    "doc": "cglpl-ch-haut-anjou-2017: transcribed_cmps.py (Mayenne, PDF, append).",
+    "note": "Mayenne, CH du Haut-Anjou. Rapport du CGLPL (visite du 10 au 12 juillet 2017, PDF de décembre 2018) : p.10, le pôle psychiatrie « couvre le quatrième secteur du Sud de la Mayenne » (53G04) avec vingt-cinq lits d'hospitalisation complète, tous dans l'unité d'hospitalisation en psychiatrie (UHP). La page imprime l'hôpital sans rue : l'adresse de l'hôpital Saint-Julien (page ch-haut-anjou-psychiatrie) est une surcharge de géocodage. PDF.",
+    "name": "« Rapport de visite : Centre hospitalier du Haut Anjou (Mayenne) », Contrôleur général des lieux de privation de liberté, décembre 2018",
+    "title": "CGLPL, CH du Haut-Anjou, visite de 2017",
+    "edition": "décembre 2018",
+    "url": "https://www.cglpl.fr/app/uploads/2018/12/Rapport-de-visite-du-centre-hospitalier-du-Haut-Anjou-%C3%A0-Ch%C3%A2teau-Gontier-Mayenne.pdf",
+    "archive_pending": true,
+    "sha256": "9de7d3f4840b13246da52bdc76b158023e58d2a386716ed64d9ffbc5856ffdb8",
+    "file": "cglpl-ch-haut-anjou-2017.pdf",
+    "append": true
   }
 }
