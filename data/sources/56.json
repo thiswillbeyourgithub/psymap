@@ -1,7 +1,7 @@
 {
   "epsm56-pole-saint-ave": {
     "doc": "epsm56-pole-saint-ave, epsm56-pole-vannes, epsm56-pole-enfant: transcribed_cmps.py (Morbihan).",
-    "note": "EPSM Morbihan numbers its sectors apart from ANAP (Saint-Avé \"G10\" covers communes ANAP puts in 56G05-56G07): each CMPS goes to every ANAP sector holding communes it serves, with a note naming them.",
+    "note": "EPSM Morbihan numbers its sectors apart from ANAP (Saint-Avé \"G10\" covers communes ANAP puts in 56G05-56G07): each CMPS goes to every ANAP sector holding communes it serves, with a note naming them. Page 2 of each fiche gives the pole's full-time admission clinics (and the CPPA for children), placed on the codes the fiche heading names (G10 left out of Triskell, its ANAP code being only deduced from the CMPs).",
     "name": "« Pôle Saint-Avé - Ploërmel - Locminé », fiche de pôle, EPSM Morbihan, octobre 2025",
     "title": "EPSM Morbihan, pôle Saint-Avé Ploërmel Locminé",
     "edition": "octobre 2025",
@@ -49,6 +49,17 @@
     "sha256": "17399b3a334c31f77c79a3a3d92bdbd82779d0d0066ceaef2fb299233564a4fd",
     "file": "ch-charcot-enfant-2026.html"
   },
+  "ch-charcot-unites-admissions": {
+    "note": "CH Charcot (EPSM Sud Bretagne), adult admission units page: four full-time admission units with their phones, at the Caudan site. The adult pole (PPA) covers sectors 56G01, 56G02 and 56G03 (pole page and ch-charcot-adulte) and the page does not split the units by sector, so each goes on all three. Long-stay and rehabilitation units are left out. Appended to the sectors' structures.",
+    "name": "« Unités d'admissions », pôle de psychiatrie adulte, site du CH Charcot (EPSM Sud Bretagne), décembre 2026",
+    "title": "CH Charcot, unités d'admissions",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-charcot56.fr/offre-de-soins/pole-de-psychiatrie-adulte/unites-dadmissions/",
+    "archive_pending": true,
+    "sha256": "f4a28eb08473e61c4d09f6b93aa2798a4460a354219e842354bb3aaff66f3fb2",
+    "file": "ch-charcot-unites-admissions-2026.html",
+    "append": true
+  },
   "charcot-embase-2026": {
     "doc": "charcot-embase-2026: commune_checks.py (Morbihan, data/commune-checks.csv).",
     "name": "« EMBASE », dépliant du CH Charcot (EPSM Sud Bretagne), mai 2026",
@@ -80,6 +91,17 @@
     "pinned": "archive",
     "sha256": "3874df34506f1cd799eb1036cd966596054a992ba93e892a966a9bed2895acce",
     "file": "ahb-cmp-gourin-2025.html"
+  },
+  "ahb-plaquette-secteur-56g09": {
+    "note": "AHB leaflet of adult sector 56G09 (November 2023): page 3 gives the sector's full-time units, Frida Kahlo at the CHCB (Noyal-Pontivy, address from the leaflet's page 7) and the intersectoral Gauguin unit at the CH de Plouguernével (Côtes-d'Armor). Appended to the sector's structures.",
+    "name": "« Secteur de psychiatrie adultes 56G09 », plaquette de l'Association hospitalière de Bretagne, novembre 2023",
+    "title": "AHB, plaquette du secteur 56G09",
+    "edition": "novembre 2023",
+    "url": "https://cptspaysdesrohan.fr/wp-content/plugins/id_annuaire_cpts/files/mediatheque/files/7/plaquette_secteur_56g09.pdf",
+    "archive_pending": true,
+    "sha256": "12970d3864656abcdf0b3be4f0887e886982190b88263d60845251c2caea7f40",
+    "file": "ahb-plaquette-secteur-56g09-2023.pdf",
+    "append": true
   },
   "epsm-morbihan-premier-contact": {
     "doc": "epsm-morbihan-premier-contact, nhn-chiffres-cles-2025, cglpl-ch-macon-2024: commune_checks.py (Morbihan adults and children by CMP, Eure children, Saône-et-Loire children; data/commune-checks.csv, hospital level except the Morbihan adult CMPs of one sector).",

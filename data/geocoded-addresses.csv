@@ -1575,8 +1575,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 56,"15 Impasse de la Bouillerie, 56500 Locminé",47.88092,-2.83200,0.75,housenumber,Rue de la Bouillerie,56500,Locminé,,56117
 56,"18 rue Ampère, ZI Kermelin, 56890 Saint-Avé",47.67948,-2.73814,0.69,housenumber,Rue Ampère,56890,Saint-Avé,,56206
 56,"2 Rue de la Piscine, Nivillac",47.51951,-2.29207,0.95,housenumber,Rue de la Piscine,56130,Nivillac,,56147
+56,2 route de Rostrenen - 22110 PLOUGUERNÉVEL,48.24213,-3.25913,0.96,housenumber,Route de Rostrenen,22110,Plouguernével,,22220
 56,"2 rue de Poulorio, Lorient",47.75648,-3.36502,0.83,housenumber,Rue du Poulorio,56100,Lorient,,56121
+56,20 Boulevard du Général Guillaudot 56000 Vannes,47.66683,-2.74558,0.96,housenumber,Boulevard du Général Guillaudot,56000,Vannes,,56260
 56,"20 rue Jean-Louis Kergaravat, 56110 Gourin",48.13721,-3.61004,0.89,street,Rue Jean Louis Kergaravat,56110,Gourin,,56066
+56,22 Rue de l'Hôpital 56890 Saint-Avé,47.69736,-2.75460,0.97,housenumber,Rue de l’Hopital,56890,Saint-Avé,,56206
 56,"25 rue Neuve, 56240 Plouay",47.91913,-3.33171,0.96,housenumber,Rue Neuve,56240,Plouay,,56166
 56,"26 rue Lalumec, Hennebont",47.81181,-3.26009,0.86,housenumber,Rue de Lalumec,56700,Hennebont,,56083
 56,"3 rue du Pont A'Tan, 56230 Questembert",47.66427,-2.45915,0.91,street,Rue du Pont à Tan,56230,Questembert,,56184
@@ -1589,6 +1592,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 56,"Auray (56400), 19 rue Général Auguste La Houlle",47.67102,-2.99740,0.74,housenumber,Rue du Gal Auguste la Houille,56400,Auray,,56007
 56,"Auray (56400), 27 rue Pierre de Coubertin",47.67589,-2.98869,0.96,housenumber,Rue Pierre de Coubertin,56400,Auray,,56007
 56,"FAM de Belle-Ile, Le Palais",,,0.00,,,,,,
+56,Kério 56920 Noyal-Pontivy,48.09135,-2.91324,0.95,street,Kério,56920,Noyal-Pontivy,,56151
+56,Le Trescoët 56850 Caudan,47.82917,-3.32110,0.95,street,Le Trescoët,56850,Caudan,,56036
 56,"Locminé (56500), zone artisanale de Kerjean",47.87554,-2.82546,0.69,locality,,56500,Locminé,,56117
 56,"Muzillac (56190), 3 rue du Stade",47.55547,-2.47997,0.96,housenumber,Rue du Stade,56190,Muzillac,,56143
 56,"Muzillac (56190), 32 rue du Hinly, centre Les Bruyères",47.56205,-2.47346,0.59,housenumber,Rue du Hinly,56190,Muzillac,,56143
