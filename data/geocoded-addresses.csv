@@ -2673,13 +2673,15 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,"31C, ancienne route de Duclair, Canteleu (76380)",49.44676,1.02367,0.93,housenumber,Ancienne Route de Duclair,76380,Canteleu,,76157
 76,"394 Avenue Anatole France, Duclair (76480)",49.48264,0.88013,0.91,housenumber,Avenue Anatole France,76480,Duclair,,76222
 76,"4 Rue Félix FAURE, SAINT SAENS (76680)",49.67242,1.28413,0.90,housenumber,Rue Felix Faure,76680,Saint-Saëns,,76648
+76,4 Rue Paul Éluard 76300 Sotteville-lès-Rouen,49.39926,1.09959,0.97,housenumber,Rue Paul Eluard,76300,Sotteville-lès-Rouen,,76681
 76,4 rue Alexandre Dumas 76200 Dieppe,49.92592,1.06870,0.96,housenumber,Rue Alexandre Dumas,76200,Dieppe,,76217
 76,"4, rue Felix Faure, 76680 Saint-Saëns",49.67242,1.28413,0.95,housenumber,Rue Felix Faure,76680,Saint-Saëns,,76648
 76,"40 rue Colette, SAINT ETIENNE DU ROUVRAY (76800)",49.39805,1.06501,0.90,street,Rue Colette,76800,Saint-Étienne-du-Rouvray,,76575
+76,47 rue de Tourneville 76600 LE HAVRE,49.50049,0.12232,0.98,housenumber,Rue de Tourneville,76600,Le Havre,,76351
+76,47 rue de Tourneville 76600 Le Havre,49.50049,0.12232,0.98,housenumber,Rue de Tourneville,76600,Le Havre,,76351
 76,53 rue Pressensé au Havre,49.49671,0.15130,0.61,street,Rue de Pressensé,76600,Le Havre,,76351
 76,"55 Rue de la Paix, OISSEL (76350)",49.34032,1.09806,0.75,housenumber,Rue de la Paix,76350,Oissel-sur-Seine,,76484
 76,"575 Avenue du Maréchal Juin, BOIS GUILLAUME (76230)",49.46291,1.12173,0.92,housenumber,Avenue du Maréchal Juin,76230,Bois-Guillaume,,76108
-76,"7, rue Edmond Spalikowski, 76690 Clères",49.59971,1.11048,0.95,housenumber,Rue Edmond Spalikowski,76690,Clères,,76179
 76,"76 Rue Léon Gambetta, 76210 Bolbec",49.56851,0.47069,0.97,housenumber,Rue Léon Gambetta,76210,Bolbec,,76114
 76,"8 Rue du Petit Fontaine, 76340 Blangy-sur-Bresle",49.92862,1.63202,0.96,housenumber,Rue du Petit Fontaine,76340,Blangy-sur-Bresle,,76101
 76,8 rue pierre Pocholle 76200 Dieppe,49.92651,1.08296,0.96,housenumber,Rue Pierre Pocholle,76200,Dieppe,,76217
@@ -2691,6 +2693,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,9 rue de Verdun - 76260 EU,50.04804,1.42118,0.96,housenumber,Rue de Verdun,76260,Eu,,76255
 76,9 rue de Verdun 76260 EU,50.04804,1.42118,0.96,housenumber,Rue de Verdun,76260,Eu,,76255
 76,Avenue John Fitzgerald Kennedy 76120 Le Grand-Quevilly,49.40861,1.05148,0.96,street,Avenue John Fitzgerald Kennedy,76120,Le Grand-Quevilly,,76322
+76,Avenue Pasteur 76200 Dieppe,49.92062,1.07850,0.96,street,Avenue Pasteur,76200,Dieppe,,76217
 76,"Hôpital Flaubert, pavillon Le Phare, 55 bis rue Gustave Flaubert, 76600 Le Havre",49.49818,0.11301,0.91,housenumber,Rue Gustave Flaubert,76600,Le Havre,,76351
 76,"Hôpital Jacques Monod, 29 avenue Pierre Mendès France, 76290 Montivilliers",49.52766,0.18388,0.96,housenumber,Avenue Pierre Mendès France,76290,Montivilliers,,76447
 76,"Hôpital Pierre Janet, 47 rue de Tourneville 76600 Le Havre",49.50049,0.12232,0.98,housenumber,Rue de Tourneville,76600,Le Havre,,76351
