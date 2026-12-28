@@ -9,3 +9,6 @@ ch-bastia-cmp-enfants,0,2BI01,CMP de l'enfant et de la famille de L'Île-Rousse 
 unafam-corse-lieux-de-soins-jeunes,0,2BI01,CMP enfants de Ghisonaccia (CH de Bastia),Place de l'Eglise 20240 Ghisonaccia,04 95 56 12 00,Liste sans code : secteur infanto-juvénile unique du département.
 ch-bastia-cmp-fango,0,2BI01,CMP Adolescents du Fango (ex Ondina),"15 Avenue Jean Zuccarelli, 20200 BASTIA",04 95 59 14 30,Actualité du 25 octobre 2021 ; 2BI01 seul intersecteur du CH de Bastia.
 ch-bastia-cmp-adultes,0,2BG02,CMP adultes de Montesoro,Immeuble « Les Pléïades » derrière la crèche,04 95 33 06 65,"À Bastia. La page ne donne pas le secteur ; sa responsable médicale dirige le 2e secteur dans l'organigramme du CH, soit 2BG02."
+ch-bastia-psychiatrie-1er-secteur,0,2BG01,"Psychiatrie 1er secteur, hospitalisation complète","BP 680, 20604 Bastia Cedex",04 95 59 10 21,19 lits. Secrétariat : 04 95 59 10 24.
+ch-bastia-psychiatrie-2nd-secteur,0,2BG02,"Psychiatrie 2nd secteur, hospitalisation complète","BP 680, 20604 Bastia Cedex",,"19 lits, 2e étage du bâtiment Toussaint Braccini."
+ch-bastia-pedopsychiatrie-hospitalisation,0,2BI01,Unité d’hospitalisation complète de psychiatrie de l’enfant et de l’adolescent,"BP 680, 20604 Bastia Cedex",,Accueil 24h/24 en situation de crise ; 2BI01 seul intersecteur du département.

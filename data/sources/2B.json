@@ -44,5 +44,38 @@
     "pinned": "archive",
     "sha256": "d5803aa0c85e31c784f2c1196381e2de603a25a2c34b3f52c6b8b03b8d9c3216",
     "file": "cglpl-san-ornello-2020.pdf"
+  },
+  "ch-bastia-psychiatrie-1er-secteur": {
+    "note": "Haute-Corse, CH de Bastia full-time ward of the 1st adult sector (19 beds), 2BG01: the CH holds 2BG01 and 2BG02 and its 2nd secteur is 2BG02. Address is the CH postal footer; phone is the ward's.",
+    "name": "Page « Psychiatrie 1er secteur », CH de Bastia, consultée en décembre 2026",
+    "title": "CH de Bastia, psychiatrie 1er secteur",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-bastia.fr/pole/geriatrie/psychiatrie-1er-secteur/",
+    "archive_pending": true,
+    "sha256": "383865856a3b4b1aec935ba73a884f5b1663565778a3eb5aa29fe32e342fefb9",
+    "file": "ch-bastia-psychiatrie-1er-secteur-2026.html",
+    "append": true
+  },
+  "ch-bastia-psychiatrie-2nd-secteur": {
+    "note": "Haute-Corse, CH de Bastia full-time ward of the 2nd adult sector (19 beds, 2nd floor of the Toussaint Braccini building), 2BG02. The page gives no ward phone.",
+    "name": "Page « Psychiatrie 2nd secteur », CH de Bastia, consultée en décembre 2026",
+    "title": "CH de Bastia, psychiatrie 2nd secteur",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-bastia.fr/pole/geriatrie/psychiatrie-2nd-secteur/",
+    "archive_pending": true,
+    "sha256": "bd4566e92e878030b87d95c618868cb380a129ee028b652807a1959e41ce733a",
+    "file": "ch-bastia-psychiatrie-2nd-secteur-2026.html",
+    "append": true
+  },
+  "ch-bastia-pedopsychiatrie-hospitalisation": {
+    "note": "Haute-Corse, CH de Bastia full-time child and adolescent psychiatry unit, 2BI01, only child sector of the department. The page gives no unit phone.",
+    "name": "Page « Unité d’hospitalisation complète de psychiatrie de l’enfant et de l’adolescent », CH de Bastia, consultée en décembre 2026",
+    "title": "CH de Bastia, unité d’hospitalisation complète de psychiatrie de l’enfant et de l’adolescent",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-bastia.fr/pole/geriatrie/unite-dhospitalisation-complete-de-psychiatrie-de-lenfant-et-de-ladolescent/",
+    "archive_pending": true,
+    "sha256": "8117f6383efe4d9d5d7aba718133e7ce03524adadcf30db28f2d2815abbc0867",
+    "file": "ch-bastia-pedopsychiatrie-hospitalisation-2026.html",
+    "append": true
   }
 }
