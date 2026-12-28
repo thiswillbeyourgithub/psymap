@@ -130,6 +130,9 @@ function placeText(communes, { commune, place }) {
   return place ? `${place} (${c.name})` : `${c.name} (${c.cp.join(", ")})`;
 }
 
+/** The places of a street in alphabetical order of their placeText. */
+const byPlace = (communes, places) => [...places].sort((a, b) => placeText(communes, a).localeCompare(placeText(communes, b), "fr"));
+
 /**
  * "Did you mean" for a query naming no commune whose street is in no index:
  * the communes having the typed street, best street first, a street's
@@ -145,7 +148,7 @@ function placeText(communes, { commune, place }) {
 export function streetSuggestions(list, communes, q, limit = 8) {
   const out = [];
   for (const m of matchStreets(list, q.street, null, true)) {
-    const places = [...m.places].sort((a, b) => placeText(communes, a).localeCompare(placeText(communes, b), "fr"));
+    const places = byPlace(communes, m.places);
     for (const p of places) {
       if (out.length >= limit) return out;
       out.push({ label: `${m.s.name}, ${placeText(communes, p)}`, fill: fillText(list, communes, q.number, m.s.name, p) });
@@ -171,7 +174,7 @@ export function streetListCompletions(list, communes, q, limit = 8) {
   const perStreet = matches.length > 1 ? 3 : limit;
   const out = [];
   for (const m of matches) {
-    const places = [...m.places].sort((a, b) => placeText(communes, a).localeCompare(placeText(communes, b), "fr"));
+    const places = byPlace(communes, m.places);
     for (const p of places.slice(0, perStreet)) {
       if (out.length >= limit) return out;
       out.push({ label: m.s.name, detail: placeText(communes, p), fill: fillText(list, communes, q.number, m.s.name, p), fuzzy: m.fuzzy });
