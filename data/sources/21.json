@@ -484,5 +484,126 @@
     "pinned": "archive",
     "sha256": "f9bb9db28785f4bf7505d5cd13127dbc72099ab6ff39a411572081c4204f5c91",
     "file": "ptsm21-upsilon-p4.json"
+  },
+  "chartreuse-hc-altair": {
+    "note": "CH La Chartreuse unit leaflet (Altaïr): unit phone and hospital address on page 1; the CGLPL 2023 report on the CH La Chartreuse lists it among the full-time units of the desectorised intra-hospital pole that serves adult sectors 2, 4, 5, 6 and 7, so it goes on 21G02, 21G04, 21G05, 21G06 and 21G07. Appended to the sectors' structures.",
+    "name": "Plaquette « Altaïr », CH La Chartreuse (Dijon), octobre 2025",
+    "title": "CH La Chartreuse, Altaïr",
+    "edition": "Octobre 2025",
+    "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/11/Plaquette_Altair.pdf",
+    "archive_pending": true,
+    "sha256": "3404bc1475537ee212d41ae1eac2ce840cab76c101eb84709df66498d3c68945",
+    "file": "chartreuse-hc-altair-2025.pdf",
+    "append": true
+  },
+  "chartreuse-hc-buffon": {
+    "note": "CH La Chartreuse unit leaflet (Buffon): unit phone and hospital address on page 1; the CGLPL 2023 report on the CH La Chartreuse lists it among the full-time units of the desectorised intra-hospital pole that serves adult sectors 2, 4, 5, 6 and 7, so it goes on 21G02, 21G04, 21G05, 21G06 and 21G07. Appended to the sectors' structures.",
+    "name": "Plaquette « Buffon », CH La Chartreuse (Dijon), octobre 2025",
+    "title": "CH La Chartreuse, Buffon",
+    "edition": "Octobre 2025",
+    "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2023/06/Plaquette_Buffon.pdf",
+    "archive_pending": true,
+    "sha256": "7de7094aa3cf64bb6323d425e341077d2afabc2741373cdf40ede4a68eedf190",
+    "file": "chartreuse-hc-buffon-2025.pdf",
+    "append": true
+  },
+  "chartreuse-hc-camille-claudel": {
+    "note": "CH La Chartreuse unit leaflet (Camille Claudel): unit phone and hospital address on page 1; the CGLPL 2023 report on the CH La Chartreuse lists it among the full-time units of the desectorised intra-hospital pole that serves adult sectors 2, 4, 5, 6 and 7, so it goes on 21G02, 21G04, 21G05, 21G06 and 21G07. Appended to the sectors' structures.",
+    "name": "Plaquette « Camille Claudel », CH La Chartreuse (Dijon), octobre 2025",
+    "title": "CH La Chartreuse, Camille Claudel",
+    "edition": "Octobre 2025",
+    "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/03/Plaquette_Camille_Claudel.pdf",
+    "archive_pending": true,
+    "sha256": "e19a6e2ccb4d05ad39834df5cb320aee6cc046f5d019d0f4bea380b39214ff73",
+    "file": "chartreuse-hc-camille-claudel-2025.pdf",
+    "append": true
+  },
+  "chartreuse-hc-cassiopee": {
+    "note": "CH La Chartreuse unit leaflet (Cassiopée): unit phone and hospital address on page 1; the CGLPL 2023 report on the CH La Chartreuse lists it among the full-time units of the desectorised intra-hospital pole that serves adult sectors 2, 4, 5, 6 and 7, so it goes on 21G02, 21G04, 21G05, 21G06 and 21G07. Appended to the sectors' structures.",
+    "name": "Plaquette « Cassiopée », CH La Chartreuse (Dijon), octobre 2025",
+    "title": "CH La Chartreuse, Cassiopée",
+    "edition": "Octobre 2025",
+    "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/06/Plaquette_Cassiopee.pdf",
+    "archive_pending": true,
+    "sha256": "dd1715ecc1a8f947505ff6a93f337cf4cd3185172be8e325f4159bbab8308254",
+    "file": "chartreuse-hc-cassiopee-2025.pdf",
+    "append": true
+  },
+  "chartreuse-hc-mandela": {
+    "note": "CH La Chartreuse unit leaflet (Mandela): unit phone and hospital address on page 1; the CGLPL 2023 report on the CH La Chartreuse lists it among the full-time units of the desectorised intra-hospital pole that serves adult sectors 2, 4, 5, 6 and 7, so it goes on 21G02, 21G04, 21G05, 21G06 and 21G07. Appended to the sectors' structures.",
+    "name": "Plaquette « Mandela », CH La Chartreuse (Dijon), octobre 2025",
+    "title": "CH La Chartreuse, Mandela",
+    "edition": "Octobre 2025",
+    "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/11/Plaquette_MANDELA.pdf",
+    "archive_pending": true,
+    "sha256": "e5854b569a1e6c4e8b1c8060a05af16b99a2a9dbae40075535e6c94f1a68cbdd",
+    "file": "chartreuse-hc-mandela-2025.pdf",
+    "append": true
+  },
+  "chartreuse-hc-gerontopsychiatrie": {
+    "note": "CH La Chartreuse unit leaflet (Gérontopsychiatrie): unit phone and hospital address on page 1; the CGLPL 2023 report on the CH La Chartreuse lists it among the full-time units of the desectorised intra-hospital pole that serves adult sectors 2, 4, 5, 6 and 7, so it goes on 21G02, 21G04, 21G05, 21G06 and 21G07. Appended to the sectors' structures.",
+    "name": "Plaquette « Gérontopsychiatrie », CH La Chartreuse (Dijon), octobre 2025",
+    "title": "CH La Chartreuse, Gérontopsychiatrie",
+    "edition": "Octobre 2025",
+    "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/03/Plaquette_Geronto_Psychiatrie.pdf",
+    "archive_pending": true,
+    "sha256": "70c3332506241769aa958401bc65fa23008b59dcfc870b944a0c92d57d677320",
+    "file": "chartreuse-hc-gerontopsychiatrie-2025.pdf",
+    "append": true
+  },
+  "chartreuse-hc-pop": {
+    "note": "CH La Chartreuse unit leaflet (POP, short-stay beds): unit phone and hospital address on page 1; the CGLPL 2023 report on the CH La Chartreuse lists it among the full-time units of the desectorised intra-hospital pole that serves adult sectors 2, 4, 5, 6 and 7, so it goes on 21G02, 21G04, 21G05, 21G06 and 21G07. Appended to the sectors' structures.",
+    "name": "Plaquette « Plateforme d'orientation psychiatrique (POP) », CH La Chartreuse (Dijon), mars 2022",
+    "title": "CH La Chartreuse, Plateforme d'orientation psychiatrique (POP)",
+    "edition": "Mars 2022",
+    "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2020/12/Plaquette_POP_2022.pdf",
+    "archive_pending": true,
+    "sha256": "4695d2a90c2b1f12542061205758333c6de8b9df9e741a8365038f74eced5972",
+    "file": "chartreuse-hc-pop-2022.pdf",
+    "append": true
+  },
+  "chartreuse-hc-adolits": {
+    "note": "CH La Chartreuse unit leaflet (ADOLITS, departmental adolescent crisis unit): unit phone and hospital address on page 1; the CH La Chartreuse adolescent page calls it a departmental full-time crisis unit, so it goes on the three child sectors 21I01, 21I02 and 21I03. Appended to the sectors' structures.",
+    "name": "Plaquette « ADOLITS », CH La Chartreuse (Dijon), août 2025",
+    "title": "CH La Chartreuse, ADOLITS",
+    "edition": "Août 2025",
+    "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2021/03/Plaquette_Adolits.pdf",
+    "archive_pending": true,
+    "sha256": "fe4f23a280edba3164ad51feeb22fbe8cfbab9ba85f0403bc7b56bd65008cee2",
+    "file": "chartreuse-hc-adolits-2025.pdf",
+    "append": true
+  },
+  "chu-dijon-hospitalisation-complete": {
+    "note": "CHU Dijon adult psychiatry page: the two full-time units of the bâtiment Marion, whose first mission is the patients of sector G01, with the hospitalisation phone and the CHU address. Appended to the sector's structures.",
+    "name": "Page « Hospitalisation complète / Consultations en psychiatrie », site du CHU Dijon Bourgogne, consultée en décembre 2026",
+    "title": "CHU Dijon Bourgogne, hospitalisation complète en psychiatrie adulte",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chu-dijon.fr/service/psychiatrie-adultes/hospitalisation-complete-consultations-en-psychiatrie",
+    "archive_pending": true,
+    "sha256": "3ced9cec315033a5ca5017d6e033c52751918e550fafcc87aa658a5f4c1b2b2b",
+    "file": "chu-dijon-hospitalisation-complete-2026.html",
+    "append": true
+  },
+  "chu-dijon-u2c": {
+    "note": "CHU Dijon page of the U2C, a full-time unit run by the CHU adult psychiatry teams (sector G01) on the CH La Chartreuse site; the page gives no unit phone. Appended to the sector's structures.",
+    "name": "Page « U2C Unité CHU Chartreuse », site du CHU Dijon Bourgogne, consultée en décembre 2026",
+    "title": "CHU Dijon Bourgogne, U2C Unité CHU Chartreuse",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chu-dijon.fr/service/psychiatrie-adultes/u2c-unite-chu-chartreuse",
+    "archive_pending": true,
+    "sha256": "fc75f9960cde6191e58c5fdee1710de9d8516edb194ef72a150e17ac1b25d119",
+    "file": "chu-dijon-u2c-2026.html",
+    "append": true
+  },
+  "sante-fr-semur-psychiatrie-hc": {
+    "note": "Santé.fr fiche of the full-time adult psychiatry of the CH Robert Morlevat (secretariat phone, address); the CGLPL report on its January 2019 visit says this psychiatry pole, with its two full-time units L'Escale and USP, serves sector 21G03 alone. Appended to the sector's structures.",
+    "name": "Fiche « Psychiatrie generale hc » (CH Robert Morlevat, Semur-en-Auxois), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, psychiatrie générale en hospitalisation complète du CH de Semur-en-Auxois",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/semur-en-auxois/pole-psychiatrie-sante-mentale/psychiatrie-generale-hc",
+    "archive_pending": true,
+    "sha256": "3594f8af56b174987d25efa25d7a3018cb0a8b5ec83c4181b7a0c285867a3a2b",
+    "file": "sante-fr-semur-psychiatrie-hc-2026.html",
+    "append": true
   }
 }

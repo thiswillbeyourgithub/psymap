@@ -544,12 +544,15 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 19,"place Senechal, 19200 Ussel",45.54747,2.30971,0.85,street,Place du Senechal,19200,Ussel,,19275
 19,"rue Docteur Sikora, 19300 Égletons",45.40552,2.04572,0.87,street,Rue du Docteur Sikora,19300,Égletons,,19073
 19,"rue Marechal Brune, 19100 Brive-la-Gaillarde",45.16199,1.53097,0.86,street,Rue Mal Brune,19100,Brive-la-Gaillarde,,19031
+21,1 Bd Chanoine Kir BP 23314 - 21033 DIJON Cedex,47.32172,5.01111,0.62,housenumber,Boulevard Chanoine Kir,21000,Dijon,,21231
 21,"1 Bd Chanoine Kir, Dijon",47.32172,5.01111,0.70,housenumber,Boulevard Chanoine Kir,21000,Dijon,,21231
 21,1 Boulevard Chanoine Kir - 21000 DIJON,47.32172,5.01111,0.97,housenumber,Boulevard Chanoine Kir,21000,Dijon,,21231
 21,1 boulevard Chanoine Kir - 21000 DIJON,47.32172,5.01111,0.97,housenumber,Boulevard Chanoine Kir,21000,Dijon,,21231
 21,"10 Rue de Pins, 21120 IS SUR TILLE",47.51616,5.10307,0.88,housenumber,Rue des Pins,21120,Is-sur-Tille,,21317
 21,14 rue Paul Gaffarel 21000 Dijon,47.32020,5.07325,0.88,street,Rue Paul Gaffarel,21000,Dijon,,21231
+21,2 BD Maréchal de Lattre de Tassigny 21000 Dijon,47.32218,5.06567,0.82,housenumber,Boulevard maréchal de Lattre de Tassigny,21000,Dijon,,21231
 21,"2 bis route de Dijon, 21600 Longvic",47.28351,5.06360,0.89,housenumber,Route de Dijon,21600,Longvic,,21355
+21,"2 r du huit mai, 21140 Semur-en-auxois",47.49531,4.34248,0.67,street,Rue du 8 Mai,21140,Semur-en-Auxois,,21603
 21,2 rue Henri Dunant - 21200 BEAUNE,47.02023,4.83488,0.96,housenumber,Rue Henri Dunant,21200,Beaune,,21054
 21,2 rue Henri Dunant - BEAUNE,47.02023,4.83488,0.96,housenumber,Rue Henri Dunant,21200,Beaune,,21054
 21,"2, rue Courtépée 21210 SAULIEU",47.28194,4.22935,0.96,housenumber,Rue Courtépée,21210,Saulieu,,21584
