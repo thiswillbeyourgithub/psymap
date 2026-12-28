@@ -269,5 +269,16 @@
     "sha256": "06e9cd0e801a4549350c2c518a6024e0234591ac41e27d8e40120cbaa08fbe1a",
     "file": "ch-narbonne-psychiatrie-adulte-hc-2026.html",
     "append": true
+  },
+  "ussap-cmp-cattp-narbonne": {
+    "note": "USSAP page of its adult CMP-CATTP of Narbonne (Immeuble Saint-Paul, 2 boulevard du Docteur Lacroix), without sector code: the CMP is the 11G04 Santé.fr row; gives the CATTP its phone, which its FINESS unit lacks. The page writes 11200, the postcode of Lézignan: the row keeps the street alone, in Narbonne.",
+    "name": "Page « CMP et CATTP adulte Narbonne », USSAP, consultée en décembre 2026",
+    "title": "USSAP, CMP et CATTP adulte de Narbonne",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ussap.fr/etablissements/cmp-et-cattp-adulte-narbonne/",
+    "archive_pending": true,
+    "sha256": "2c0f0600e3fb673e6fa3e330c2d32a5c64975cd24810c1eefb2bdf3a7f47ee19",
+    "file": "ussap-cmp-cattp-narbonne-2026.html",
+    "keep_finess": true
   }
 }

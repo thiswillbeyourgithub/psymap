@@ -222,6 +222,10 @@ FINESS_SOURCE: dict[str, str] = {
 # 6 bis rue du Pavé, for the patients of its adult sector, already listed by
 # the Santé.fr card of its CATTG under 03G07: "" drops "CATTP DU CH D'AINAY LE
 # CHATEAU" (deduced as 03I03, no phone).
+# The USSAP page of its child CMP-CATTP and day hospital IPIJ of Limoux puts
+# them at 21 chemin de Ronde, 04 68 74 64 49, transcribed under 11I01: ""
+# drops "CMP ENF ADO LIMOUX" and "CATTG AMBU ENF ADO LIMOUX" (25 chemin de
+# Ronde, the USSAP head office, no phone), which the house number keeps apart.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -289,6 +293,8 @@ SECTORS: dict[str, str] = {
     "190009944": "",
     "030008189": "",
     "030009005": "",
+    "110011095": "",
+    "110011061": "",
 }
 
 # Start of the note of every FINESS unit, before its number (attach).

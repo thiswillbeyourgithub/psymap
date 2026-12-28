@@ -6,7 +6,7 @@ sante-fr-cmp-adulte-castelnaudary-11g01,0,11G01,CMP adulte de Castelnaudary,"All
 sante-fr-cmp-adulte-lezignan-corbieres-11g04,0,11G04,CMP adulte de Lézignan-Corbières,"44 Boulevard Gabriel Péri, 11200 Lézignan-Corbières",04 68 27 20 38,
 sante-fr-cmp-adulte-narbonne-11g04,0,11G04,CMP adulte de Narbonne (USSAP),"2 Boulevard du Docteur Lacroix, 11100 Narbonne",04 68 42 80 32,Patientèle de 16 ans et plus.
 sante-fr-cmp-infanto-juvenile-carcassonne-11i01,0,11I01,CMP infanto-juvénile de Carcassonne,"58 Route Minervoise, 11000 Carcassonne",04 68 11 56 80,
-ussap-ipij-limoux,0,11I01,CMP et hôpital de jour enfant IPIJ de Limoux (USSAP),"21 chemin de Ronde, 11300 Limoux",04 68 74 64 49,"Page sans code ; secteur de la commune (carte ANAP). FINESS donne le 25, chemin de Ronde (siège de l'USSAP), sans téléphone."
+ussap-ipij-limoux,0,11I01,CMP-CATTP et hôpital de jour enfant IPIJ de Limoux (USSAP),"21 chemin de Ronde, 11300 Limoux",04 68 74 64 49,"Page sans code ; secteur de la commune (carte ANAP). FINESS donne le 25, chemin de Ronde (siège de l'USSAP), sans téléphone."
 ussap-ipij-castelnaudary,0,11I01,CMP/CATTP IPIJ enfant de Castelnaudary (USSAP),"Pôle santé, 1 allée des Lilas, 11400 Castelnaudary",04 11 69 07 90,"Page sans code ; secteur de la commune (carte ANAP). FINESS donne un CATTG au 2, allée des Lilas (04 68 74 64 18)."
 ch-narbonne-cmp-adultes,0,11G05,CMP de Narbonne (secteur V),"1 rue Simon Castan à Narbonne",04 68 42 66 20 / 04 68 42 66 30,La page dit « secteur V ».
 ch-narbonne-cmp-enfants,0,11I02,CMP Brossolette (Dispositif de soins pour enfants),"7 rue Pierre Brossolette à Narbonne",04 68 42 65 80,"Secteur ANAP de la commune, la page ne donne pas de code."
@@ -38,3 +38,4 @@ sante-fr-hc-domitia-narbonne-11g04,0,11G04,"Clinique Via Domitia, hospitalisatio
 ch-narbonne-psychiatrie-adulte-hc,0,11G05,"Unité d'hospitalisation complète A, secteur fermé (CH de Narbonne)",1 rue Simon Castan à Narbonne,04 68 42 66 20 / 04 68 42 66 30,Téléphones du secrétariat d'hospitalisation.
 ch-narbonne-psychiatrie-adulte-hc,0,11G05,"Unité d'hospitalisation complète B, secteur libre (clinique Sainte-Thérèse, CH de Narbonne)",1 rue Simon Castan à Narbonne,04 68 42 66 20 / 04 68 42 66 30,Téléphones du secrétariat d'hospitalisation.
 sante-fr-ussap-carcassonne-hc-udaspa,0,11I01,"Unité d'hospitalisation complète UDASPA, adolescents de 12 à 18 ans (USSAP, Carcassonne)","1690 Chemin de la Madeleine, 11000 Carcassonne",04 68 11 87 50,
+ussap-cmp-cattp-narbonne,0,11G04,CATTP adulte de Narbonne (USSAP),Im. St Paul 2 bd Docteur Lacroix,04 68 42 80 32,"À Narbonne. Page sans code ; CATTP au CMP adulte de Narbonne, en 11G04. La page écrit « 11200 Narbonne », code postal de Lézignan-Corbières."
