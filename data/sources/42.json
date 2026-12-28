@@ -1,7 +1,7 @@
 {
   "ch-roanne-psychiatrie-adulte": {
+    "note": "Loire, CH de Roanne. Its adult psychiatry page gives one CMP, with a phone for its \"secteur 1\" and \"secteur 2\": its two adult sectors, 42G01 and 42G02, on the ANAP map. The page gives the CMP entrance without postcode; the hospital is in Roanne. It also gives the phone of the full-time unit (hospitalisation continue) of each sector, placed at the hospital address of the page footer.",
     "doc": "ch-roanne-psychiatrie-adulte: transcribed_cmps.py (Loire, a web page).",
-    "note": "Loire, CH de Roanne. Its adult psychiatry page gives one CMP, with a phone for its \"secteur 1\" and \"secteur 2\": its two adult sectors, 42G01 and 42G02, on the ANAP map. The page gives the CMP entrance without postcode; the hospital is in Roanne.",
     "name": "Page « Psychiatrie adulte », site du CH de Roanne, décembre 2026",
     "title": "CH de Roanne, psychiatrie adulte",
     "edition": "décembre 2026",
@@ -215,5 +215,98 @@
     "sha256": "91207423a73243be96473d0d06ff02e8f6d14c309cf7c54b05cae3aad178f281",
     "file": "chu-saint-etienne-cmp-andrezieux-2024.pdf",
     "keep_finess": true
+  },
+  "ch-forez-psychiatrie-adulte": {
+    "note": "CH du Forez adult psychiatry page (updated May 2026): its two full-time units, co-secteur A and co-secteur B, with the inpatient secretariat phones and the Montbrison site address. The pole serves sectors 42G03 and 42G04 (ville-montbrison-psychiatrie-adultes) and the page does not say which co-secteur is which code, so both units go on both sectors. Appended to the sectors' structures.",
+    "name": "Page « Psychiatrie adulte », pôle de psychiatrie du Centre hospitalier du Forez, mise à jour le 4 mai 2026",
+    "title": "CH du Forez, psychiatrie adulte",
+    "edition": "mai 2026",
+    "url": "https://www.ch-forez.fr/patient-visiteur/nos-poles-et-services/pole-psychiatrie/psychiatrie-adulte.html",
+    "archive_pending": true,
+    "sha256": "26fdebdfce71d7a65dfd2bbba62c29b252d95686e124d4bde5a696124519e60c",
+    "file": "ch-forez-psychiatrie-adulte-2026.html",
+    "append": true
+  },
+  "sante-fr-ua1-unite-dhospitalisation-complete-42g08": {
+    "note": "Santé.fr cards of the CHU de Saint-Étienne full-time units at the hôpital Nord, each titled with its sector code (UA1 42G08, UA2 42G05, UA3 42G07, UA4, UA6 and UA7 42G06, UMPPA 42I03); the phone is the secretariat line each card gives. Appended to the sectors' structures.",
+    "name": "Fiche « Ua1 - unité d'hospitalisation complète (42g08) », CHU de Saint-Étienne, hôpital Nord, Santé.fr, décembre 2026",
+    "title": "Santé.fr, UA1 du CHU de Saint-Étienne (42G08)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/saint-priest-en-jarez/chu-saint-etienne/ua1-unite-dhospitalisation-complete-42g08",
+    "archive_pending": true,
+    "sha256": "6b937b804327682f1e3073dcd56589b0e2fc8b98d99d949dd57a519f6d51838b",
+    "file": "sante-fr-ua1-unite-dhospitalisation-complete-42g08-2026.html",
+    "append": true
+  },
+  "sante-fr-ua2-unite-dhospitalisation-complete-42g05": {
+    "name": "Fiche « Ua2 - unité d'hospitalisation complète (42g05) », CHU de Saint-Étienne, hôpital Nord, Santé.fr, décembre 2026",
+    "title": "Santé.fr, UA2 du CHU de Saint-Étienne (42G05)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/saint-priest-en-jarez/chu-saint-etienne/ua2-unite-dhospitalisation-complete-42g05",
+    "archive_pending": true,
+    "sha256": "663c207ad6fde318dd3a8363ec90c8bcc5e8f6c36e113a1adf82a41649dc5fd5",
+    "file": "sante-fr-ua2-unite-dhospitalisation-complete-42g05-2026.html",
+    "append": true
+  },
+  "sante-fr-ua3-unite-dhospitalisation-complete-42g07": {
+    "name": "Fiche « Ua3 - unité d'hospitalisation complète (42g07) », CHU de Saint-Étienne, hôpital Nord, Santé.fr, décembre 2026",
+    "title": "Santé.fr, UA3 du CHU de Saint-Étienne (42G07)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/saint-priest-en-jarez/chu-saint-etienne/ua3-unite-dhospitalisation-complete-42g07",
+    "archive_pending": true,
+    "sha256": "a11088a33a27450c9403453bb45f1f5d236814ebd46c2fc5a3516bf74c7d988b",
+    "file": "sante-fr-ua3-unite-dhospitalisation-complete-42g07-2026.html",
+    "append": true
+  },
+  "sante-fr-ua4-unite-dhospitalisation-complete-42g06": {
+    "name": "Fiche « Ua4 - unité d'hospitalisation complète (42g06) », CHU de Saint-Étienne, hôpital Nord, Santé.fr, décembre 2026",
+    "title": "Santé.fr, UA4 du CHU de Saint-Étienne (42G06)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/saint-priest-en-jarez/chu-saint-etienne/ua4-unite-dhospitalisation-complete-42g06",
+    "archive_pending": true,
+    "sha256": "2e51315139834bd36126869330891c1d06ba63df999bc17de8c610fab6d752a7",
+    "file": "sante-fr-ua4-unite-dhospitalisation-complete-42g06-2026.html",
+    "append": true
+  },
+  "sante-fr-ua6-unite-dhospitalisation-complete-42g06": {
+    "name": "Fiche « Ua6- unité d'hospitalisation complète (42g06) », CHU de Saint-Étienne, hôpital Nord, Santé.fr, décembre 2026",
+    "title": "Santé.fr, UA6 du CHU de Saint-Étienne (42G06)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/saint-priest-en-jarez/chu-saint-etienne/ua6-unite-dhospitalisation-complete-42g06",
+    "archive_pending": true,
+    "sha256": "8fe76e4f741eae77bbf9e90c5038b102a241a1bf9e84228f72dcb7a702b59f87",
+    "file": "sante-fr-ua6-unite-dhospitalisation-complete-42g06-2026.html",
+    "append": true
+  },
+  "sante-fr-ua7-unite-dhospitalisation-complete-42g06": {
+    "name": "Fiche « Ua7- unité d'hospitalisation complète (42g06) », CHU de Saint-Étienne, hôpital Nord, Santé.fr, décembre 2026",
+    "title": "Santé.fr, UA7 du CHU de Saint-Étienne (42G06)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/saint-priest-en-jarez/chu-saint-etienne/ua7-unite-dhospitalisation-complete-42g06",
+    "archive_pending": true,
+    "sha256": "f2846eb8fdc8fd04ed4654d1f9f19a2248f2334924fc9db7f1fa92f341897206",
+    "file": "sante-fr-ua7-unite-dhospitalisation-complete-42g06-2026.html",
+    "append": true
+  },
+  "sante-fr-ua0-umppa-service-pre-adolescents-42i03": {
+    "name": "Fiche « Ua0 umppa - service pré-adolescents (42i03) », CHU de Saint-Étienne, hôpital Nord, Santé.fr, décembre 2026",
+    "title": "Santé.fr, UA0 UMPPA du CHU de Saint-Étienne (42I03)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/saint-priest-en-jarez/chu-saint-etienne/ua0-umppa-service-pre-adolescents-42i03",
+    "archive_pending": true,
+    "sha256": "675c32ab528b8c9740121fe29289eaa30d6920679593e6621fd96fcdeaf29e6d",
+    "file": "sante-fr-ua0-umppa-service-pre-adolescents-42i03-2026.html",
+    "append": true
+  },
+  "chu-saint-etienne-pierre-male-hospitalisation": {
+    "note": "CHU de Saint-Étienne, Centre Pierre Mâle (updated September 2024): its single adolescent full-time unit, UA0 UMPA, at the hôpital Nord site, with its secretariat phone. The CHU holds the two child sectors 42I03 and 42I04, so the unit goes on both. Appended to the sectors' structures.",
+    "name": "Page « Pour une hospitalisation », psychiatrie de l'enfant et de l'adolescent, Centre Pierre Mâle, CHU de Saint-Étienne, mise à jour le 10 septembre 2024",
+    "title": "CHU de Saint-Étienne, Centre Pierre Mâle, hospitalisation",
+    "edition": "septembre 2024",
+    "url": "https://www.chu-st-etienne.fr/Offre_De_Soins/Pedopsychiatrie_Centre_Pierre_Male/Hospitalisation",
+    "archive_pending": true,
+    "sha256": "b7cafd142ecafb1b8e1df04c6077c8b8a345a71ec3f2307c28f7fafde64774be",
+    "file": "chu-saint-etienne-pierre-male-hospitalisation-2024.html",
+    "append": true
   }
 }

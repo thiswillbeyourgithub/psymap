@@ -1239,6 +1239,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 42,"25 Boulevard de la Préfecture, 42600 Montbrison",45.60914,4.06149,0.97,housenumber,Boulevard de la Préfecture,42600,Montbrison,,42147
 42,"25 Boulevard de la Préfecture, Montbrison",45.60914,4.06149,0.97,housenumber,Boulevard de la Préfecture,42600,Montbrison,,42147
 42,"28 Rue Alsace Lorraine, 42400 Saint-Chamond",45.47512,4.50710,0.97,housenumber,Rue Alsace Lorraine,42400,Saint-Chamond,,42207
+42,28 rue de Charlieu - 42300 Roanne,46.04306,4.07808,0.97,housenumber,Rue de Charlieu,42300,Roanne,,42187
 42,"28, rue Alsace Lorraine, 42400 Saint-Chamond",45.47512,4.50710,0.97,housenumber,Rue Alsace Lorraine,42400,Saint-Chamond,,42207
 42,"2bis Rue de l’Alcazar, 42700 Firminy",45.39547,4.29200,0.96,housenumber,Rue de l'Alcazar,42700,Firminy,,42095
 42,"4 Rue André Farinet, 42190 Charlieu",46.15833,4.17340,0.96,housenumber,Rue André Farinet,42190,Charlieu,,42052
@@ -1249,6 +1250,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 42,66 rue de Charlieu,46.04434,4.07952,0.97,housenumber,Rue de Charlieu,42300,Roanne,,42187
 42,"75-81 boulevard Jean-Baptiste Clément, Roanne",46.04355,4.08248,0.91,housenumber,Boulevard Jean-Baptiste Clément,42300,Roanne,,42187
 42,"79 Boulevard Jean-Baptiste Clément, 42300 Roanne",46.04337,4.08232,0.97,housenumber,Boulevard Jean-Baptiste Clément,42300,Roanne,,42187
+42,Avenue Albert Raimond 42270 Saint-Priest-en-Jarez,45.47443,4.36923,0.97,street,Avenue Albert Raimond,42270,Saint-Priest-en-Jarez,,42275
+42,"Avenue Albert Raimond, 42270 Saint-Priest-en-Jarez",45.47443,4.36923,0.97,street,Avenue Albert Raimond,42270,Saint-Priest-en-Jarez,,42275
+42,Avenue des Monts du Soir 42600 Montbrison,45.61288,4.04697,0.96,street,Avenue des Monts du Soir,42600,Montbrison,,42147
 42,"Impasse Albert Camus, 42160 Andrézieux-Bouthéon",45.52637,4.27251,0.96,street,Impasse Albert Camus,42160,Andrézieux-Bouthéon,,42005
 42,"Place Émile Mandrillon, 42130 Boën-sur-Lignon",45.74494,4.00431,0.95,street,Place Émile Mandrillon,42130,Boën-sur-Lignon,,42019
 42,entrée 81 - 83 rue de Charlieu,46.04429,4.07878,0.97,housenumber,Rue de Charlieu,42300,Roanne,,42187
