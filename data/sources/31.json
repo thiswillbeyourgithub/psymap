@@ -214,5 +214,60 @@
     "pinned": "archive",
     "sha256": "a190e809c64935d44f0049641d28babea910a6c4eea8458cffc69a2f5d2967ee",
     "file": "chu-toulouse-cmp-la-grave-2026.html"
+  },
+  "cglpl-ch-gerard-marchant-2024": {
+    "note": "Second CGLPL visit of the CH Gérard Marchant (1 to 10 July 2024), PDF of June 2025: pp.17-18 give the admission unit of each adult sector it runs (1 Prigogine, 2 Van Gogh, 3 Verlaine, 4 Claudel, 5 Cervantes, 6 Artaud, 8 De Nerval, sector numbers matching the 31G01-31G08 CMPs of the repo) and the young adult admission pavilion (PAJA) of the 4/5 intersector. Rehabilitation units (USR), the UHSA and the long-stay unit are left out. No street or unit phone.",
+    "name": "« Rapport de visite : Centre hospitalier Gérard Marchant à Toulouse (Haute-Garonne) », 2e visite, Contrôleur général des lieux de privation de liberté, juin 2025",
+    "title": "CGLPL, CH Gérard Marchant, visite de 2024",
+    "edition": "juin 2025",
+    "url": "https://www.cglpl.fr/app/uploads/2025/06/rapport-de-la-deuxieme-visite-du-centre-hospitalier-gerard-marchant-a-toulouse-haute-garonne.pdf",
+    "archive_pending": true,
+    "sha256": "4ed31563366d5d4b320fe9756ea1b4e8b546bfdb9ef75661c9484c89240b70c2",
+    "file": "cglpl-ch-gerard-marchant-2024.pdf",
+    "append": true
+  },
+  "sante-fr-hc-psychiatrie-adulte-uf1-31g07": {
+    "note": "Haute-Garonne, Santé.fr fiche of December 2026 of the UF1 full-time adult psychiatry unit of the CHU de Toulouse (Purpan), sector 31G07 (code in the title), with its secretariat phone.",
+    "name": "Fiche « Hc psychiatrie adulte uf1 31g07 », Santé.fr, décembre 2026",
+    "title": "Santé.fr, hospitalisation complète psychiatrie adulte UF1 (31G07)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/toulouse/chu-toulouse-psychiatrie-adulte/hc-psychiatrie-adulte-uf1-31g07",
+    "archive_pending": true,
+    "sha256": "30fb4706e2d7d435425f464831f7e164a5005f964d1d31e30bd8af23e84debe7",
+    "file": "sante-fr-hc-psychiatrie-adulte-uf1-31g07-2026.html",
+    "append": true
+  },
+  "chu-toulouse-uhba": {
+    "note": "Haute-Garonne, CHU de Toulouse, page of June 2026 of the brief hospitalisation unit for adolescents (UHBA) of its child and adolescent psychiatry service, which covers sector 31I01 (page of the chu-toulouse-cmp-enfants source), with its secretariat phone.",
+    "name": "Page « Hospitalisations brèves pour adolescent·es (UHBA) », CHU de Toulouse, juin 2026",
+    "title": "CHU de Toulouse, hospitalisations brèves pour adolescent·es (UHBA)",
+    "edition": "juin 2026",
+    "url": "https://www.chu-toulouse.fr/hospitalisations-breves-pour-adolescent-es-uhba",
+    "archive_pending": true,
+    "sha256": "34d02f3834dea3475beed56b17038161cc8231f7b42a5db76da864356dcc91bd",
+    "file": "chu-toulouse-uhba-2026.html",
+    "append": true
+  },
+  "sante-fr-hc-la-villa": {
+    "note": "Haute-Garonne, Santé.fr fiche of December 2026 of La Villa, full-time unit for the 11-18 year olds of the adolescent clinic of the CHU de Toulouse, whose child psychiatry covers sector 31I01. Its only phone, given as the secretariat, is the CHU switchboard.",
+    "name": "Fiche « Hc psychiatrie enfants adolescent la villa », Santé.fr, décembre 2026",
+    "title": "Santé.fr, hospitalisation complète psychiatrie enfants-adolescents La Villa",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/toulouse/chu-toulouse-psychiatrie-infanto-juvenile-cl-adolescence/hc-psychiatrie-enfants-adolescent-la-villa",
+    "archive_pending": true,
+    "sha256": "d98d939a0849f8160f7172b07bd0cd069e524ad6330eb65791924aed4133c24c",
+    "file": "sante-fr-hc-la-villa-2026.html",
+    "append": true
+  },
+  "sante-fr-hc-e2-pedopsychiatrie": {
+    "note": "Haute-Garonne, Santé.fr fiche of December 2026 of the E2 full-time child psychiatry unit (0-16 years) of the CHU de Toulouse children's hospital, whose child psychiatry covers sector 31I01, with its secretariat phone.",
+    "name": "Fiche « Hc e2 pédopsychiatrie », Santé.fr, décembre 2026",
+    "title": "Santé.fr, hospitalisation complète E2 pédopsychiatrie",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/toulouse/chu-toulouse-hopitaux-mere-et-enfants/hc-e2-pedopsychiatrie",
+    "archive_pending": true,
+    "sha256": "dc2ec9b3e3d32d3e5cb2a960748ea8126b3fdbd45fee2e176e3d030f2b7d934f",
+    "file": "sante-fr-hc-e2-pedopsychiatrie-2026.html",
+    "append": true
   }
 }

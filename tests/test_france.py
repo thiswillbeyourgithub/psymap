@@ -275,10 +275,11 @@ def test_marchant_cmps(france: dict) -> None:
     with its own quartiers; sector 7 is the CHU one. The Santé.fr fiche of
     the CMP outside Toulouse ("append") comes after it, without taking the
     sector's citation (Colomiers for 31G06); the fiche of a leaflet CMP
-    dates it, adding its own line (Arènes: 23 83 for sector 6)."""
+    dates it, adding its own line (Arènes: 23 83 for sector 6). The
+    full-time units of the CGLPL report come after the CMPs."""
     for code, s in france["sectors"].items():
         assert (s["g"] == "chgm-cmp") == (code in MARCHANT_SECTORS), code
-    arenes = france["sectors"]["31G06"]["st"]
+    arenes = [st for st in france["sectors"]["31G06"]["st"] if not is_hospital_unit(st["n"])]
     assert len(arenes) == 2 and france["sectors"]["31G06"]["page"] == 2
     assert {k: arenes[1][k] for k in "nap"} == {"n": "CMP adulte de Colomiers", "a": "45 Rue du Prat, 31770 Colomiers", "p": ["05 61 43 45 20"]}
     assert {k: arenes[0][k] for k in "napg"} == {"n": "CMP des Arènes", "a": "2 et 4, rue de Négogousses, 31000 Toulouse",
