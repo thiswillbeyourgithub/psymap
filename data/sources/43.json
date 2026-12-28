@@ -110,5 +110,60 @@
     "sha256": "73e67fd47569dfc9876b3113994657b5630655e685e764d0fd687a4c2e50645d",
     "file": "sante-fr-monistrol-cattp-enfants-43i01-2026.html",
     "keep_finess": true
+  },
+  "sante-fr-chsm43-uao": {
+    "note": "Santé.fr (ROR) page of the full-time unit « Unité hospitalisation temps plein accueil orientation » (hospitalisation complète) of the CH Sainte-Marie in Le Puy-en-Velay, with the hospital address and the switchboard as the unit phone. The tie to the sectors comes from the hospital page « Notre offre de soins » (https://www.chsmlepuyenvelay.ahsm.fr/offre-de-soins/, consulted in December 2026), which lists in the Pôle Adulte the adult CMPs of Le Puy-en-Velay (Les Carmes), Brioude and Monistrol-sur-Loire (the CMPs of 43G01 to 43G04) and, as its full-time hospitalisation, the UAO, Saint-Roch, Saint-Michel 1 and Saint-Michel 2, organised by care track and not by sector; listed in 43G01 to 43G04. Appended to the sectors' structures.",
+    "name": "Fiche « Unité hospitalisation temps plein accueil orientation », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Unité d'accueil et d'observation (UAO) du CH Sainte-Marie du Puy-en-Velay",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-puy-en-velay/chsm43-centre-hospitalier-sainte-marie-le-puy-en-velay/unite-hospitalisation-temps-plein-accueil-orientation",
+    "archive_pending": true,
+    "sha256": "92270f1db408c721f5a41c360b78e4d846a0b2e8d4bbcd78aceec12382e92fa7",
+    "file": "sante-fr-chsm43-uao-2026.html",
+    "append": true
+  },
+  "sante-fr-chsm43-saint-roch": {
+    "note": "Santé.fr (ROR) page of the full-time unit « Unité hospitalisation temps plein st-roch patients agités » (hospitalisation complète) of the CH Sainte-Marie in Le Puy-en-Velay, with the hospital address and the switchboard as the unit phone. The tie to the sectors comes from the hospital page « Notre offre de soins » (https://www.chsmlepuyenvelay.ahsm.fr/offre-de-soins/, consulted in December 2026), which lists in the Pôle Adulte the adult CMPs of Le Puy-en-Velay (Les Carmes), Brioude and Monistrol-sur-Loire (the CMPs of 43G01 to 43G04) and, as its full-time hospitalisation, the UAO, Saint-Roch, Saint-Michel 1 and Saint-Michel 2, organised by care track and not by sector; listed in 43G01 to 43G04. Appended to the sectors' structures.",
+    "name": "Fiche « Unité hospitalisation temps plein st-roch patients agités », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Unité Saint-Roch (patients agités) du CH Sainte-Marie du Puy-en-Velay",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-puy-en-velay/chsm43-centre-hospitalier-sainte-marie-le-puy-en-velay/unite-hospitalisation-temps-plein-st-roch-patients-agites",
+    "archive_pending": true,
+    "sha256": "6aebd64a24d3d52d2b0da92bae3aaf7ba5a21833f8837d7f742d424915e6c140",
+    "file": "sante-fr-chsm43-saint-roch-2026.html",
+    "append": true
+  },
+  "sante-fr-chsm43-saint-michel-1": {
+    "note": "Santé.fr (ROR) page of the full-time unit « Unité hospitalisation temps plein st-michel 1 troubles psychiques débutants » (hospitalisation complète) of the CH Sainte-Marie in Le Puy-en-Velay, with the hospital address and the switchboard as the unit phone. The tie to the sectors comes from the hospital page « Notre offre de soins » (https://www.chsmlepuyenvelay.ahsm.fr/offre-de-soins/, consulted in December 2026), which lists in the Pôle Adulte the adult CMPs of Le Puy-en-Velay (Les Carmes), Brioude and Monistrol-sur-Loire (the CMPs of 43G01 to 43G04) and, as its full-time hospitalisation, the UAO, Saint-Roch, Saint-Michel 1 and Saint-Michel 2, organised by care track and not by sector; listed in 43G01 to 43G04. Appended to the sectors' structures.",
+    "name": "Fiche « Unité hospitalisation temps plein st-michel 1 troubles psychiques débutants », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Unité Saint-Michel 1 (troubles psychiques débutants) du CH Sainte-Marie du Puy-en-Velay",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-puy-en-velay/chsm43-centre-hospitalier-sainte-marie-le-puy-en-velay/unite-hospitalisation-temps-plein-st-michel-1-troubles-psychiques-debutants",
+    "archive_pending": true,
+    "sha256": "f288ae423c5db5d94569520fe18a9c2aa3a388987d92f6b417c77eb409a05a84",
+    "file": "sante-fr-chsm43-saint-michel-1-2026.html",
+    "append": true
+  },
+  "sante-fr-chsm43-saint-michel-2": {
+    "note": "Santé.fr (ROR) page of the full-time unit « Unité hospitalisation temps plein st-michel 2 troubles humeur » (hospitalisation complète) of the CH Sainte-Marie in Le Puy-en-Velay, with the hospital address and the switchboard as the unit phone. The tie to the sectors comes from the hospital page « Notre offre de soins » (https://www.chsmlepuyenvelay.ahsm.fr/offre-de-soins/, consulted in December 2026), which lists in the Pôle Adulte the adult CMPs of Le Puy-en-Velay (Les Carmes), Brioude and Monistrol-sur-Loire (the CMPs of 43G01 to 43G04) and, as its full-time hospitalisation, the UAO, Saint-Roch, Saint-Michel 1 and Saint-Michel 2, organised by care track and not by sector; listed in 43G01 to 43G04. Appended to the sectors' structures.",
+    "name": "Fiche « Unité hospitalisation temps plein st-michel 2 troubles humeur », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Unité Saint-Michel 2 (troubles de l'humeur) du CH Sainte-Marie du Puy-en-Velay",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-puy-en-velay/chsm43-centre-hospitalier-sainte-marie-le-puy-en-velay/unite-hospitalisation-temps-plein-st-michel-2-troubles-humeur",
+    "archive_pending": true,
+    "sha256": "7d282410ec8a534d72876ff2efc505e601b7ef3c47aa958b9b75333da102389b",
+    "file": "sante-fr-chsm43-saint-michel-2-2026.html",
+    "append": true
+  },
+  "sante-fr-chsm43-enfants-adolescents": {
+    "note": "Santé.fr (ROR) page of the full-time unit « Unité hospitalisation temps plein enfants adolescents » (hospitalisation complète) of the CH Sainte-Marie in Le Puy-en-Velay, with the hospital address and the switchboard as the unit phone. The tie to the sector comes from the hospital page « Notre offre de soins » (https://www.chsmlepuyenvelay.ahsm.fr/offre-de-soins/, consulted in December 2026), which lists in the Pôle Enfant et Adolescent the child CMPs of Le Puy-en-Velay, Brioude and Monistrol-sur-Loire (the CMPs of 43I01) and, as its full-time hospitalisation, the adolescent unit L'Envolée; listed in 43I01. Appended to the sector's structures.",
+    "name": "Fiche « Unité hospitalisation temps plein enfants adolescents », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, Unité enfants adolescents du CH Sainte-Marie du Puy-en-Velay",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-puy-en-velay/chsm43-centre-hospitalier-sainte-marie-le-puy-en-velay/unite-hospitalisation-temps-plein-enfants-adolescents",
+    "archive_pending": true,
+    "sha256": "de21d9255abec6167862f239a287a8aff3f8df4062fa9c730fb8e8510b37086e",
+    "file": "sante-fr-chsm43-enfants-adolescents-2026.html",
+    "append": true
   }
 }
