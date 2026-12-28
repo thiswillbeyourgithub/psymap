@@ -28,6 +28,7 @@ import {
 
 const GEOCODER = "https://data.geopf.fr/geocodage/search";
 const $ = (sel) => document.querySelector(sel);
+const CLIPBOARD_ERROR = "Copie impossible dans le presse-papiers (navigateur trop ancien ou page non sécurisée).";
 const input = $("#q");
 const out = $("#results");
 
@@ -384,6 +385,22 @@ document.addEventListener("keydown", (e) => {
   } else return;
   e.preventDefault();
 });
+// Phone numbers: a tap on a touch screen follows the tel: link and calls; a
+// mouse click copies the number as displayed ("01 45 65 81 09"), since a
+// computer rarely places calls and the tel: link there opens an app picker.
+document.addEventListener("click", async (e) => {
+  const a = e.target.closest("a.tel");
+  if (!a || matchMedia("(pointer: coarse)").matches) return;
+  e.preventDefault();
+  try {
+    await navigator.clipboard.writeText(a.textContent);
+    a.dataset.copied = "";
+    setTimeout(() => { delete a.dataset.copied; }, 1500);
+  } catch (err) {
+    console.warn("clipboard", err);
+    showError(CLIPBOARD_ERROR);
+  }
+});
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-fill]");
   if (!b) return;
@@ -494,7 +511,7 @@ $("#copy-logs").addEventListener("click", async (e) => {
     setTimeout(() => { btn.textContent = "Copier les journaux"; }, 2000);
   } catch (err) {
     console.warn("clipboard", err);
-    showError("Copie impossible dans le presse-papiers (navigateur trop ancien ou page non sécurisée).");
+    showError(CLIPBOARD_ERROR);
   }
 });
 // Smooth scroll is decorative: users who ask the system for reduced motion
