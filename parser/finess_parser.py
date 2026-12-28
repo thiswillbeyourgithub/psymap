@@ -173,6 +173,9 @@ FINESS_SOURCE: dict[str, str] = {
 # The Institut Camille Miret page of the Lacapelle-Marival adult CATTG (July
 # 2026) gives Grand'rue and its own phone: "" drops the "CMP CATTG ADULTE-SSC
 # LACAPELLE MARIVAL" (46G02), switchboard phone only.
+# CH Buëch-Durance page CMP - CATTP Veynes (December 2026) puts both at 7
+# rue de la Tuilerie, 04 92 20 14 29: "" drops "CATTP VEYNES" (05G01, 7 bis,
+# 04 92 20 14 30).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -223,6 +226,7 @@ SECTORS: dict[str, str] = {
     "650788391": "",
     "550004964": "",
     "460005606": "",
+ "050007269": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

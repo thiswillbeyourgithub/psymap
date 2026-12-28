@@ -1,36 +1,24 @@
 {
-  "sante-fr-briancon-cmp-lescale": {
-    "note": "Santé.fr (ROR) pages of the CH des Escartons de Briançon, the designated establishment of sector 05G02 (north of the Hautes-Alpes).",
-    "name": "Fiche « CMP L'Escale - secteur nord » du CH des Escartons de Briançon, Santé.fr, avril 2026",
-    "title": "Santé.fr, CMP L'Escale (Briançon)",
-    "edition": "avril 2026",
-    "url": "https://www.sante.fr/centre-hospitalier-ch/briancon/ch-des-escartons-de-briancon/cmp-lescale-secteur-nord",
-    "archive": "https://web.archive.org/web/20260421163459id_/https://www.sante.fr/centre-hospitalier-ch/briancon/ch-des-escartons-de-briancon/cmp-lescale-secteur-nord",
-    "pinned": "archive",
-    "sha256": "cf14b3c0b4d6891c735a1d03177804eeced371bdfe106201c67fd2af4ef1536b",
-    "file": "sante-fr-briancon-cmp-lescale-2026.html"
-  },
-  "sante-fr-briancon-cattp": {
-    "name": "Fiche « Psychiatrie CATTP » du CH des Escartons de Briançon, Santé.fr, juin 2026",
-    "title": "Santé.fr, CATTP psychiatrie adulte (Briançon)",
-    "edition": "juin 2026",
-    "url": "https://www.sante.fr/centre-hospitalier-ch/briancon/ch-des-escartons-de-briancon/psychiatrie-cattp",
-    "archive": "https://web.archive.org/web/20260609020705id_/https://www.sante.fr/centre-hospitalier-ch/briancon/ch-des-escartons-de-briancon/psychiatrie-cattp",
-    "pinned": "archive",
-    "sha256": "fd782c1f230895999e5568042982b50dee2100a67614505b4848733a0062ce46",
-    "file": "sante-fr-briancon-cattp-2026.html"
+  "ch-briancon-psychiatrie": {
+    "note": "CH des Escartons de Briançon, the designated establishment of sector 05G02 (north of the Hautes-Alpes). Live psychiatry page of the CH des Escartons de Briançon (undated, consulted December 2026): L'Escale, the extra-hospital service (CMP, CATTP and day hospital), is reached at 04 92 20 24 24; the hospital address is 24 avenue Adrien Daurelle, 05105 Briançon (CEDEX). The Santé.fr pages of 2026 only gave the switchboard, 04 92 25 25 25. Its 30 March 2026 Wayback capture already gives 04.92.20.24.24; the live copy confirms it in December 2026.",
+    "name": "Page « Psychiatrie » (spécialités), CH des Escartons de Briançon, consultée en décembre 2026",
+    "title": "CH des Escartons de Briançon, psychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-briancon.fr/fr/specialite/psychiatre",
+    "archive_pending": true,
+    "sha256": "6d8a3a00604df02edc59e376f940ed236e8a92e4dd5f1a07077f5a67f9bb2c1a",
+    "file": "ch-briancon-psychiatrie-2026.html"
   },
   "chbd-cmp-chaigneau-gap": {
     "doc": "chbd-cmp-chaigneau-gap: transcribed_cmps.py (Hautes-Alpes, web page, keep_finess).",
     "note": "CH Buëch-Durance (Laragne-Montéglin) unit pages. No sector code on the pages: Gap, Laragne, Veynes and Embrun are in 05G01 on the ANAP map, and 05I01 covers the whole department. Adult pages keep the other FINESS units (keep_finess); child pages do not, since FINESS lists the adult CMPs under 05I01 too.",
-    "name": "Page « Centre de santé mentale Hélène Chaigneau » (unités de soins), CH Buëch-Durance, juin 2024",
+    "name": "Page « Centre de santé mentale Hélène Chaigneau » (unités de soins), CH Buëch-Durance, consultée en décembre 2026",
     "title": "CH Buëch-Durance, Centre de santé mentale Hélène Chaigneau",
-    "edition": "juin 2024",
+    "edition": "consultée en décembre 2026",
     "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-sante-mentale-helene-chaigneau",
-    "archive": "https://web.archive.org/web/20240612152910id_/https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-sante-mentale-helene-chaigneau",
-    "pinned": "archive",
-    "sha256": "41198f73d11dfbb4c6f8da31c744132eac0f4b7ea2ced955e8081a8d2a14592b",
-    "file": "chbd-cmp-chaigneau-gap-2024.html",
+    "sha256": "2e69d9b042a94471500d957283756c97fd9eb8157d5d99babc498e948a506936",
+    "file": "chbd-cmp-chaigneau-gap-2026.html",
+    "archive_pending": true,
     "keep_finess": true
   },
   "chbd-cmp-le-club-laragne": {
@@ -47,14 +35,13 @@
   },
   "chbd-cmp-veynes": {
     "doc": "chbd-cmp-veynes: transcribed_cmps.py (Hautes-Alpes, web page, keep_finess).",
-    "name": "Page « CMP de Veynes » (unités de soins), CH Buëch-Durance, septembre 2023",
+    "name": "Page « CMP - CATTP Veynes » (unités de soins), CH Buëch-Durance, consultée en décembre 2026",
     "title": "CH Buëch-Durance, CMP de Veynes",
-    "edition": "septembre 2023",
+    "edition": "consultée en décembre 2026",
     "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-medico-psychologie-centre-accueil-therapeutique-temps-partiel",
-    "archive": "https://web.archive.org/web/20230923233247id_/https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-medico-psychologie-centre-accueil-therapeutique-temps-partiel",
-    "pinned": "archive",
-    "sha256": "7323a8ade4ef66fb070651864a276828fb6aeb212c7ddc2ae421f86e52621565",
-    "file": "chbd-cmp-veynes-2023.html",
+    "sha256": "753c4f641bc08533c98a77eb1679a4441ca3e527ac71cecc7263c89c67c495d4",
+    "file": "chbd-cmp-veynes-2026.html",
+    "archive_pending": true,
     "keep_finess": true
   },
   "chbd-cmp-petit-nice-embrun": {
