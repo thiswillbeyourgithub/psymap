@@ -337,6 +337,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"711, avenue Salvador Allende, 13190 Allauch",43.35202,5.47970,0.97,housenumber,Avenue Salvador Allende,13190,Allauch,,13002
 13,"73 boulevard Saint Marcel, 13011 Marseille",43.28886,5.45999,0.91,housenumber,Boulevard de saint marcel,13011,Marseille,,13211
 13,74 Avenue du Président Kennedy - 13600 La Ciotat,43.17904,5.60092,0.97,housenumber,Avenue du Président Kennedy,13600,La Ciotat,,13028
+13,"78, boulevard des Libérateurs, 13011 Marseille",43.29736,5.46053,0.97,housenumber,Boulevard des liberateurs,13011,Marseille,,13211
 13,"830, boulevard Salvator Allende, 13190 Allauch",43.35213,5.47962,0.60,housenumber,Avenue Salvador Allende,13190,Allauch,,13002
 13,"9 rue Lafon, 13006 Marseille",43.29152,5.38162,0.97,housenumber,Rue lafon,13006,Marseille,,13206
 13,"9, rue Lafon, 13006 Marseille 6e",43.29152,5.38162,0.87,housenumber,Rue lafon,13006,Marseille,,13206
