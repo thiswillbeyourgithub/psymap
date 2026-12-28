@@ -28,3 +28,12 @@ ch-lavaur-cmp-enfants-castres,0,81I02,CMP enfants Castres,"109 bis chemin du Cor
 ch-lavaur-cmp-adolescents-castres,0,81I02,CMP adolescents Castres,"109 Ter chemin du Corporal, 81100 Castres",05 63 72 84 10,"Page du CH de Lavaur, sans code ; code du secteur de la commune (carte ANAP)."
 ch-lavaur-cmp-enfants-mazamet,0,81I02,CMP enfants Mazamet,"14 rue Nouvela, 81200 Mazamet",05 63 61 94 83,"Page du CH de Lavaur, sans code ; code du secteur de la commune (carte ANAP)."
 sante-fr-cmp-infanto-juvenile-cantepau-81i01,0,81I01,CMP infanto-juvénile Cantepau Albi,"8 Square Bonaparte, 81000 Albi",05 63 48 55 83,
+ch-lavaur-le-pech,0,81G04,"Le Pech, hospitalisation complète adultes (CH de Lavaur)","1, place Viala - BP 85, 81500 Lavaur",05 63 83 30 15,Unité commune aux secteurs 81G04 et 81G05.
+ch-lavaur-la-gravette,0,81G04,"La Gravette, hospitalisation complète adultes (CH de Lavaur)","1, place Viala - BP 85, 81500 Lavaur",05 63 83 31 20,Unité commune aux secteurs 81G04 et 81G05.
+ch-lavaur-la-serene,0,81G04,"La Serène, hospitalisation complète adultes (CH de Lavaur)","1, place Viala - BP 85, 81500 Lavaur",05 63 83 31 63,Unité commune aux secteurs 81G04 et 81G05.
+ch-lavaur-upc,0,81G04,"Unité psychiatrique de Castres (UPC), hospitalisation complète adultes (CH de Lavaur)","Voie communal n° 30, 81000 Castres",05 63 74 47 70,Unité commune aux secteurs 81G04 et 81G05.
+ch-lavaur-le-pech,0,81G05,"Le Pech, hospitalisation complète adultes (CH de Lavaur)","1, place Viala - BP 85, 81500 Lavaur",05 63 83 30 15,Unité commune aux secteurs 81G04 et 81G05.
+ch-lavaur-la-gravette,0,81G05,"La Gravette, hospitalisation complète adultes (CH de Lavaur)","1, place Viala - BP 85, 81500 Lavaur",05 63 83 31 20,Unité commune aux secteurs 81G04 et 81G05.
+ch-lavaur-la-serene,0,81G05,"La Serène, hospitalisation complète adultes (CH de Lavaur)","1, place Viala - BP 85, 81500 Lavaur",05 63 83 31 63,Unité commune aux secteurs 81G04 et 81G05.
+ch-lavaur-upc,0,81G05,"Unité psychiatrique de Castres (UPC), hospitalisation complète adultes (CH de Lavaur)","Voie communal n° 30, 81000 Castres",05 63 74 47 70,Unité commune aux secteurs 81G04 et 81G05.
+bon-sauveur-alby-dolto,0,81I01,"Unité d'hospitalisation complète Dolto, adolescents de 12 à 18 ans (Fondation Bon Sauveur d'Alby)","20 Rue de la Rachoune, Albi",05 63 48 48 66,

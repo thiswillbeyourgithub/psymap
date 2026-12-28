@@ -3037,6 +3037,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 80,"Rue Tien-Tsin, 80300 Albert",50.00113,2.65328,0.96,street,Rue Tien Tsin,80300,Albert,,80016
 80,"Rue du 8 Mai 1945, 80300 Albert",50.00079,2.65522,0.96,street,Rue du 8 Mai 1945,80300,Albert,,80016
 81,"1 Avenue Général Hoche, Albi",43.94434,2.15688,0.98,housenumber,Avenue Général Hoche,81000,Albi,,81004
+81,"1, place Viala - BP 85, 81500 Lavaur",43.70086,1.81831,0.86,housenumber,Place Vialas,81500,Lavaur,,81140
 81,"109 Ter chemin du Corporal, 81100 Castres",43.60057,2.22372,0.91,housenumber,Chemin du Corporal,81100,Castres,,81065
 81,"109 bis chemin du Corporal, 81100 Castres",43.60061,2.22380,0.91,housenumber,Chemin du Corporal,81100,Castres,,81065
 81,"109 chemin du Corporal, 81100 Castres",43.60099,2.22473,0.97,housenumber,Chemin du Corporal,81100,Castres,,81065
@@ -3047,6 +3048,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 81,"17 rue Pierre Eugène Guiraud, 81200 Mazamet",43.49699,2.37148,0.95,housenumber,Rue Pierre Eugène Guiraud,81200,Mazamet,,81163
 81,"2 Rue Bosquet, Graulhet",43.76523,1.98486,0.96,housenumber,Rue Bosquet,81300,Graulhet,,81105
 81,"20 Avenue de la Liberté, Lacaune",43.70728,2.68986,0.95,housenumber,Avenue de la Liberté,81230,Lacaune,,81124
+81,"20 Rue de la Rachoune, Albi",43.91867,2.15416,0.86,street,Rue de la Rachoune,81000,Albi,,81004
 81,"22 route de Bel Air, 81500 Lavaur",43.70775,1.81386,0.96,housenumber,Route de Bel-Air,81500,Lavaur,,81140
 81,"27 Rue Flandres Dunkerque -40, Alban",43.88479,2.46609,0.95,housenumber,Rue Flandres Dunkerque-40,81250,Alban,,81003
 81,"3 passage Jean Rostand, 81300 Graulhet",43.77083,1.98823,0.96,housenumber,Passage Jean Rostand,81300,Graulhet,,81105
@@ -3054,6 +3056,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 81,"4 Rue Élie Aymeric, Rabastens",43.82460,1.72472,0.95,housenumber,Rue Elie Aymeric,81800,Rabastens,,81220
 81,"41 Boulevard du Lude, Albi",43.92038,2.15019,0.97,housenumber,Boulevard du Lude,81000,Albi,,81004
 81,"45 Av. Pierre Souyris, Valence-d'Albigeois",44.01747,2.39836,0.77,street,Avenue Pierre Souyris,81340,Valence-d'Albigeois,,81308
+81,6 Avenue de la Montagne Noire 81100 Castres,43.56659,2.26361,0.97,housenumber,Avenue de la Montagne Noire,81100,Castres,,81065
 81,"6 Faubourg de la Planquette, 81370 Saint-Sulpice",43.77226,1.68328,0.80,housenumber,Faubourg de la Planquette,81370,Saint-Sulpice-la-Pointe,,81271
 81,"6 Place du Languedoc, 81300 Graulhet",43.76272,1.99248,0.95,housenumber,Place du Languedoc,81300,Graulhet,,81105
 81,"8 Square Bonaparte, 81000 Albi",43.94289,2.15599,0.97,housenumber,Square Bonaparte,81000,Albi,,81004

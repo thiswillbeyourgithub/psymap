@@ -282,5 +282,60 @@
     "sha256": "95299b5d670c58c5d7409e76eb686f813bd11a9c946053c52b6ea46c86b6c352",
     "file": "sante-fr-cmp-infanto-juvenile-cantepau-81i01-2026.html",
     "keep_finess": true
+  },
+  "ch-lavaur-le-pech": {
+    "note": "Tarn, CH de Lavaur: Le Pech, 23-bed adult admission unit, with its secretariat phone. The CH de Lavaur runs only the adult sectors 81G04 and 81G05: its three Pinel units (Le Pech, La Gravette, La Serène) together do its adult full-time care, and the UPC is its Castres unit tied to the sectorisation. No date printed.",
+    "name": "Page « Le Pech », CH de Lavaur, consultée en décembre 2026",
+    "title": "Le Pech",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-lavaur.fr/psychiatrie/le-pech",
+    "archive_pending": true,
+    "sha256": "0878eaf07d63de87c0f47be94ba8eda3f658a602693f9ff5be6d510a5b685146",
+    "file": "ch-lavaur-le-pech-2026.html",
+    "append": true
+  },
+  "ch-lavaur-la-gravette": {
+    "note": "Tarn, CH de Lavaur: La Gravette, adult full-time unit, with its secretariat phone. The CH de Lavaur runs only the adult sectors 81G04 and 81G05: its three Pinel units (Le Pech, La Gravette, La Serène) together do its adult full-time care, and the UPC is its Castres unit tied to the sectorisation. No date printed.",
+    "name": "Page « La Gravette », CH de Lavaur, consultée en décembre 2026",
+    "title": "La Gravette",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-lavaur.fr/psychiatrie/la-gravette",
+    "archive_pending": true,
+    "sha256": "e62e669716a566ef98440ffc78bb647c27088fdbbd1e66fc1ccd11de9de0d951",
+    "file": "ch-lavaur-la-gravette-2026.html",
+    "append": true
+  },
+  "ch-lavaur-la-serene": {
+    "note": "Tarn, CH de Lavaur: La Serène, adult full-time unit, with its secretariat phone. The CH de Lavaur runs only the adult sectors 81G04 and 81G05: its three Pinel units (Le Pech, La Gravette, La Serène) together do its adult full-time care, and the UPC is its Castres unit tied to the sectorisation. No date printed.",
+    "name": "Page « La Serene », CH de Lavaur, consultée en décembre 2026",
+    "title": "La Serene",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-lavaur.fr/psychiatrie/la-serene",
+    "archive_pending": true,
+    "sha256": "68e67ada6427e525769f3d772e19204c2de900139f1f611e075d9008f7d87531",
+    "file": "ch-lavaur-la-serene-2026.html",
+    "append": true
+  },
+  "ch-lavaur-upc": {
+    "note": "Tarn, CH de Lavaur: the 40-bed UPC at Castres (15 short-stay beds, 25 medium-stay), with its secretariat phone. The CH de Lavaur runs only the adult sectors 81G04 and 81G05: its three Pinel units (Le Pech, La Gravette, La Serène) together do its adult full-time care, and the UPC is its Castres unit tied to the sectorisation. No date printed.",
+    "name": "Page « Unité psychiatrique de Castres (UPC) », CH de Lavaur, consultée en décembre 2026",
+    "title": "Unité psychiatrique de Castres (UPC)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-lavaur.fr/psychiatrie/unite-psychiatrique-de-castres-upc",
+    "archive_pending": true,
+    "sha256": "5013db379f16c111d26c3e0fcea2a102bb59bcb5f58868117374dcd7d9bbbd06",
+    "file": "ch-lavaur-upc-2026.html",
+    "append": true
+  },
+  "bon-sauveur-alby-dolto": {
+    "note": "Tarn, Fondation Bon Sauveur d'Alby: the Dolto adolescent full-time unit (12-18 years), with its phone. The foundation runs a single child intersector, 81I01, and Dolto is its only child full-time unit (CGLPL 2019). No date printed.",
+    "name": "Page « Unité d'hospitalisation complète « DOLTO » (adolescents) », Fondation Bon Sauveur d'Alby, consultée en décembre 2026",
+    "title": "Unité d'hospitalisation complète « DOLTO » (adolescents)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.bonsauveuralby.fr/etablissement/unite-dhospitalisation-complete-dolto-adolescents-a-albi/",
+    "archive_pending": true,
+    "sha256": "f0a3abdd19d121dfdc385a25dd6107ba25f1dbe10f08459d5dc8d75f9155cd69",
+    "file": "bon-sauveur-alby-dolto-2026.html",
+    "append": true
   }
 }
