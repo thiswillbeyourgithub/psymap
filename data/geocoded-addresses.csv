@@ -841,6 +841,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 31,Place du Docteur Baylac 31300 Toulouse,43.60818,1.39736,0.82,street,Place du Docteur Joseph Baylac,31300,Toulouse,,31555
 31,"rue Réclusane, 31300 Toulouse",43.59879,1.43231,0.98,street,Rue Réclusane,31300,Toulouse,,31555
 32,"10 cité Sainte Claire, 32100 CONDOM",43.95357,0.37794,0.96,housenumber,Cite Sainte Claire,32100,Condom,,32107
+32,"10 rue Michelet, BP 70363, 32008 Auch Cedex",43.64511,0.59325,0.83,housenumber,Rue Michelet,32000,Auch,,32013
 32,"12 Rue de la Somme, 32000 Auch",43.64730,0.59372,0.97,housenumber,Rue de la Somme,32000,Auch,,32013
 32,"12, avenue Pierre Mendès France, 32000",43.64655,0.59604,0.91,housenumber,Avenue Pierre Mendès France,32000,Auch,,32013
 32,"16 bis rue Estalens, 32110 Nogaro",43.75683,-0.02895,0.82,housenumber,Rue d’Estalens,32110,Nogaro,,32296

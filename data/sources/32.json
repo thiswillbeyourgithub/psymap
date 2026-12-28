@@ -41,5 +41,16 @@
     "pinned": "archive",
     "sha256": "cc55a7be6663f1af00d6b79c71ff3d503ccee513edd76c82177c391ca8d4ac77",
     "file": "cglpl-ch-gers-2019.pdf"
+  },
+  "ch-gers-annuaire": {
+    "note": "Gers, CH du Gers: directory of its structures, each with its filière, pole and phone. The two « Filière Admissions » clinics Marguerite Duras and Pussin are the adult full-time admission units (page « L'hospitalisation complète », https://www.ch-gers.fr/lhospitalisation-complete: two units on the Auch site for the whole adult psychiatry, so 32G01-32G03), and the Clinique Adolescents (11 to 17 years) the full-time adolescent unit of the single child sector 32I01 (page « Les lieux d'hospitalisation »). The address is the hospital's, in the page footer, where the page « La psychiatrie sur le territoire gersois » says inpatients are received. No date printed.",
+    "name": "Page « Annuaire », CH du Gers, consultée en décembre 2026",
+    "title": "CH du Gers, annuaire des structures",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-gers.fr/annuaire",
+    "archive_pending": true,
+    "sha256": "61ce010596824184a67896d3483edc8b1eb6f4af6bb4d2bf5601046532100f5e",
+    "file": "ch-gers-annuaire-2026.html",
+    "append": true
   }
 }
