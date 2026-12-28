@@ -1622,6 +1622,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"234 rue Pierre Mauroy, 59000 Lille",50.63063,3.06842,0.88,housenumber,Rue Pierre Mauroy,59800,Lille,Lille,59350
 59,"239, rue du Faubourg de Roubaix, 59000 Lille",50.64242,3.09154,0.90,housenumber,Rue du Faubourg de Roubaix,59800,Lille,Lille,59350
 59,"24, boulevard Pasteur - BP 249, 59607 Maubeuge cedex",50.27903,3.96176,0.75,housenumber,Boulevard Louis Pasteur,59600,Maubeuge,,59392
+59,25 Avenue Jean Jaurès BP 225 59220 Denain Cedex,50.32836,3.39587,0.97,housenumber,Avenue Jean Jaurès,59220,Denain,,59172
 59,"276, rue Hector Despret, 59460 Jeumont",50.29638,4.09797,0.86,street,Rue Hector Despret,59460,Jeumont,,59324
 59,"3 H, route du Pont de Pierre, 59820 Gravelines",50.98302,2.13999,0.79,housenumber,Rue du Pont de Pierre,59820,Gravelines,,59273
 59,"3 rue Fort Minique, 59300 Valenciennes",50.35861,3.53311,0.89,housenumber,Rue du Fort Minique,59300,Valenciennes,,59606

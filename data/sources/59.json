@@ -441,5 +441,16 @@
     "sha256": "d4155aa428df935c27a03c4be701846c2dbdb71b268ed05ecca8fa78d74f8a71",
     "file": "ch-valenciennes-psychiatrie-adulte-2026.html",
     "append": true
+  },
+  "ch-denain-usad": {
+    "note": "Nord, CH de Denain page of its anxiety-depression unit USAD as of December 2026 (15 beds, secretariat phone, hospital address in the footer); its menu also lists the acute unit UPHSA, whose own page is gone. The CH de Denain adult psychiatry page (source chdenain-psychiatrie-adultes-2026) lists both under its inpatient services for sectors 59G33 and 59G34. The rehabilitation unit URPS is skipped.",
+    "name": "Page « Unité de Soins pour Anxio-Dépressifs – USAD », CH de Denain, consultée en décembre 2026",
+    "title": "CH de Denain, unité de soins pour anxio-dépressifs",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-denain.fr/specialite/unite-de-soins-pour-anxio-depressifs-usad-2/",
+    "archive_pending": true,
+    "sha256": "94e4f35258c5f0934e1fb509fd8cc0b8c61fb74f4e51989033adb018f26f259f",
+    "file": "ch-denain-usad-2026.html",
+    "append": true
   }
 }
