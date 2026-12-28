@@ -1631,6 +1631,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 56,"Sarzeau (56370), Domaine de Rhuys, 1A rue Adrien Régent",47.52779,-2.76353,0.96,housenumber,Rue Adrien Régent,56370,Sarzeau,,56240
 56,"Vannes (56000), Beaupré-Lalande, 3 rue Blaise Pascal",47.65642,-2.73724,0.97,housenumber,Rue Blaise Pascal,56000,Vannes,,56260
 56,"Vannes (56000), Laroiseau, 11 rue Anita Conti",47.67155,-2.78577,0.97,housenumber,Rue Anita Conti,56000,Vannes,,56260
+57,"1 Rue Calmette, 57200 Sarreguemines",49.09932,7.08265,0.96,housenumber,Rue Calmette,57200,Sarreguemines,,57631
 57,"1 rue Nicolas Jung, 57050 Metz",49.13318,6.15451,0.97,housenumber,Rue Nicolas Jung,57050,Metz,,57463
 57,"1, rue de la Poterne, 57100 THIONVILLE",49.35665,6.16581,0.96,housenumber,Rue de la Poterne,57100,Thionville,,57672
 57,"100 route de Thionville, 57050 Metz",49.13849,6.16719,0.72,housenumber,Avenue de Thionville,57050,Metz,,57463
@@ -1654,10 +1655,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 57,"49 rue de la Gare, 57300 Hagondange",49.25233,6.16584,0.97,housenumber,Rue de la Gare,57300,Hagondange,,57283
 57,"490, Chemin Royal, 57260 DIEUZE",48.80612,6.72565,0.96,housenumber,Chemin Royal,57260,Dieuze,,57177
 57,"5 Esplanade de la liberté, 57700 HAYANGE",49.32875,6.06604,0.96,housenumber,Esplanade de la Liberte,57700,Hayange,,57306
+57,"5 Rue du Général de Gaulle, 57790 Lorquin",48.67336,7.00380,0.95,housenumber,Rue du Général de Gaulle,57790,Lorquin,,57414
 57,"5, cour de l'Abbaye, 57320 Bouzonville",49.29335,6.53199,0.95,housenumber,Cour de l’Abbaye,57320,Bouzonville,,57106
+57,"51 rue de Wendel, 57700 Hayange",49.32608,6.07150,0.97,housenumber,Rue de Wendel,57700,Hayange,,57306
 57,"6, Rue des Imprimeurs, 57220 BOULAY MOSELLE",49.18196,6.49519,0.95,housenumber,Rue des Imprimeurs,57220,Boulay-Moselle,,57097
 57,"69 rue des Augustins, 57230 Bitche",49.05574,7.43334,0.66,housenumber,Rue Saint-augustin,57230,Bitche,,57089
 57,"7 avenue de la Blies, 57200 Sarreguemines",49.11665,7.07027,0.97,housenumber,Avenue de la Blies,57200,Sarreguemines,,57631
+57,"7, Rue Lemire, 57500 Saint-Avold",49.09841,6.70577,0.97,housenumber,Rue Lemire,57500,Saint-Avold,,57606
 57,"7, avenue de la Blies 57200 SARREGUEMINES",49.11665,7.07027,0.97,housenumber,Avenue de la Blies,57200,Sarreguemines,,57631
 57,"7, rue Erckmann-Chatrian, 57400 SARREBOURG",48.73798,7.05471,0.96,housenumber,Rue Erckmann Chatrian,57400,Sarrebourg,,57630
 57,"8, place de la République, 57100 Thionville",49.35491,6.16273,0.97,housenumber,Place de la République,57100,Thionville,,57672
