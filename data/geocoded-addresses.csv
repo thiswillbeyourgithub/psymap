@@ -203,7 +203,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 09,"3 Avenue Paul Laffont, 09200 Saint-Girons",42.98529,1.14771,0.96,housenumber,Avenue Paul Laffont,09200,Saint-Girons,,09261
 09,"4 Chemin de Cailloup, 09100 Pamiers",43.11064,1.60839,0.96,housenumber,Chemin de Cailloup,09100,Pamiers,,09225
 09,"49 Rue Joseph Pujol, 09200 Saint-Girons",42.98295,1.14417,0.96,housenumber,Rue Joseph Pujol,09200,Saint-Girons,,09261
+09,"Quartier roses, 09190 Saint-lizier",43.00043,1.12663,0.51,municipality,,09190,Saint-Lizier,,09268
 09,Rue André et Eugène Regagnon 09200 Saint Girons,42.98362,1.14598,0.78,street,Rue Eugene Regagnon,09200,Saint-Girons,,09261
+09,Saint-Lizier,43.00043,1.12663,0.94,municipality,,09190,Saint-Lizier,,09268
 09,"rue Regagnon, 09200 Saint-Girons",42.98362,1.14598,0.79,street,Rue Eugene Regagnon,09200,Saint-Girons,,09261
 10,"1, Place Bonvalot, 10500 Brienne-le-Château",48.39148,4.52851,0.90,street,Place Bonvalot,10500,Brienne-le-Château,,10064
 10,"1, avenue du Chateau, 10100 Romilly-sur-Seine",48.51996,3.72682,0.96,housenumber,Avenue du Château,10100,Romilly-sur-Seine,,10323

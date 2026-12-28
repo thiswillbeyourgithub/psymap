@@ -8,3 +8,6 @@ ght09-cmp-enfants-lavelanet,0,09I01,CMP enfants de Lavelanet,Lavelanet,05 81 09 
 sante-fr-cmp-adultes-saint-girons,0,09G02,CMP adultes de Saint-Girons,"49 Rue Joseph Pujol, 09200 Saint-Girons",05 61 96 20 20,Standard du CH Ariège Couserans : la fiche ne donne pas de numéro direct.
 sante-fr-cattp-orry-enfants-09i01,0,09I01,CATTP enfants Orry de Saint-Girons,"3 Avenue Paul Laffont, 09200 Saint-Girons",05 61 96 21 68,Code 09I01 dans l'URL et le titre de la fiche.
 sante-fr-cattp-orry-enfants-09i01,0,09G02,CATTP enfants Orry de Saint-Girons,"3 Avenue Paul Laffont, 09200 Saint-Girons",05 61 96 21 68,"Code 09I01 dans la fiche ; FINESS met aussi ce CATTP enfants en 09G02."
+sante-fr-hc-uapa-09g01,0,09G01,"Hospitalisation complète, unité d'accueil patients secteur A","Quartier roses, 09190 Saint-lizier",05 61 96 20 20,À partir de 16 ans. Code 09G01 dans l'URL et le titre de la fiche.
+sante-fr-hc-uapb-09g02,0,09G02,"Hospitalisation complète, unité d'accueil patients secteur B","Quartier roses, 09190 Saint-lizier",05 61 96 20 20,À partir de 18 ans. Code 09G02 dans l'URL et le titre de la fiche.
+cglpl-chac-2021,17,09I01,"Unité Esquirol, hospitalisation complète enfants et adolescents",Saint-Lizier,,"Sept lits pour les 6-16 ans (rapport p. 81). Page sans rue : site de Rozès du CHAC, à Saint-Lizier."

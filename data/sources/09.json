@@ -133,5 +133,38 @@
     "sha256": "3669474e1ee539531e33e61aea2d9d6d5092605575e3d43ab1b3fa88858b3215",
     "file": "sante-fr-cmp-adultes-pamiers-09g01-2026.html",
     "keep_finess": true
+  },
+  "sante-fr-hc-uapa-09g01": {
+    "note": "Santé.fr (ROR) page of the CHAC full-time adult unit « unité d'accueil patients secteur A », code 09G01 in its URL and title: hospitalisation complète, Quartier Rozès at Saint-Lizier, the hospital phone given for the unit.",
+    "name": "Fiche « Hc psychiatrie adulte unité d'accueil patients secteur a 09g01 », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, unité d'accueil patients secteur A (09G01)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/saint-lizier/ch-ariege-couserans-st-lizier/hc-psychiatrie-adulte-unite-daccueil-patients-secteur-09g01",
+    "archive_pending": true,
+    "sha256": "47b0cba85f5d31c7ea713368be564a29263eab765645f40a18f72c1d30685dde",
+    "file": "sante-fr-hc-uapa-09g01-2026.html",
+    "append": true
+  },
+  "sante-fr-hc-uapb-09g02": {
+    "note": "Santé.fr (ROR) page of the CHAC full-time adult unit « unité d'accueil patients secteur B », code 09G02 in its URL and title: hospitalisation complète, Quartier Rozès at Saint-Lizier, the hospital phone given for the unit.",
+    "name": "Fiche « Hc psychiatrie adulte unité d'accueil patients secteur b 09g02 », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, unité d'accueil patients secteur B (09G02)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/saint-lizier/ch-ariege-couserans-st-lizier/hc-psychiatrie-adulte-unite-daccueil-patients-secteur-b-09g02",
+    "archive_pending": true,
+    "sha256": "c7fa8739276eec601cd1203d6dd264b648ffd8b66a4727d87787431aba84f6d0",
+    "file": "sante-fr-hc-uapb-09g02-2026.html",
+    "append": true
+  },
+  "cglpl-chac-2021": {
+    "note": "Third CGLPL visit of the CH Ariège Couserans (29 March to 2 April 2021), published May 2022: p.17 lists the child and adolescent psychiatry unit (unité Esquirol) on the Rozès site at Saint-Lizier, p.81 gives its seven beds for children aged 6 to 16. It is the only child inpatient unit of the CHAC, which holds the only child sector of Ariège (09I01).",
+    "name": "« Rapport de la troisième visite du centre hospitalier Ariège Couserans à Saint-Lizier (Ariège) », Contrôleur général des lieux de privation de liberté, mai 2022",
+    "title": "CGLPL, CH Ariège Couserans, visite de 2021",
+    "edition": "mai 2022",
+    "url": "https://www.cglpl.fr/app/uploads/2022/05/Rapport-de-la-troisi%C3%A8me-visite-du-centre-hospitalier-Ari%C3%A8ge-Couserans-%C3%A0-Saint-Lizier-Ari%C3%A8ge.pdf",
+    "archive_pending": true,
+    "sha256": "8e3e3539a2ed1e48ff6d2824443cd6ee777035d186aa454fbdc09d900984b496",
+    "file": "cglpl-chac-2021.pdf",
+    "append": true
   }
 }
