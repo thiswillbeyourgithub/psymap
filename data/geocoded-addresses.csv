@@ -1296,6 +1296,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 44,"le Pont Piétin, 44130 Blain",47.46697,-1.81670,0.95,street,le Pont Piétin,44130,Blain,,44015
 44,"rue Saint-Blaise, 44270 Machecoul",46.99380,-1.81896,0.95,street,Rue Saint-Blaise,44270,Machecoul-Saint-Même,Machecoul,44087
 44,"rue St Blaise, 44400 Rezé",47.15710,-1.53435,0.66,street,Rue Blaise Pascal,44400,Rezé,,44143
+45,"1 route de Chanteau, 45400 Fleury les Aubrais",47.94404,1.94505,0.95,housenumber,Route de Chanteau,45400,Fleury-les-Aubrais,,45147
 45,"11 avenue JF Kennedy, 45100 Orléans",47.83935,1.93435,0.63,housenumber,Avenue du Président John Kennedy,45100,Orléans,,45234
 45,"13 rue du Port Saint Roch, 45200 Montargis",47.99173,2.73340,0.96,housenumber,Rue du Port Saint-Roch,45200,Montargis,,45208
 45,"16 chemin des Boulats, 45110 Châteauneuf sur Loire",47.87282,2.20617,0.96,housenumber,Chemin des Boulats,45110,Châteauneuf-sur-Loire,,45082
@@ -1311,6 +1312,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 45,"5 rue de la Grille du Château, 45130 Meung sur Loire",47.82017,1.69256,0.96,housenumber,Rue de la Grille du Chateau,45130,Meung-sur-Loire,,45203
 45,"58 ter rue de la Cigogne, 45100 Orléans",47.88714,1.89917,0.91,housenumber,Rue de la Cigogne,45100,Orléans,,45234
 45,"64 rue du faubourg de Bourgogne, 45000 Orléans",47.90212,1.92626,0.98,housenumber,Rue du Faubourg de Bourgogne,45000,Orléans,,45234
+45,"658 rue des Bourgoins, 45200 Amilly",47.99851,2.77136,0.96,housenumber,Rue des Bourgoins,45200,Amilly,,45004
 45,"7 rue Louis Blanc, 45500 Gien",47.68334,2.63371,0.97,housenumber,Rue Louis Blanc,45500,Gien,,45155
 45,"8 ter rue Pablo Picasso, 45400 Fleury les Aubrais",47.93329,1.92155,0.90,housenumber,Rue Pablo Picasso,45400,Fleury-les-Aubrais,,45147
 45,"9 rue des côteaux du giennois, 45550 Gien",47.68310,2.65462,0.91,housenumber,Rue des Coteaux du Giennois,45500,Gien,,45155

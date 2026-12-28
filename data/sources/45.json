@@ -30,5 +30,27 @@
     "pinned": "archive",
     "sha256": "c505f488d3d062953b1843a241e8c6c2be12ddf3a0d7916425bff043dec15ef0",
     "file": "ch-montargis-services-2025.html"
+  },
+  "epsm-loiret-filiere-intra-crise": {
+    "note": "Loiret, EPSM Georges Daumezon: the adult pole's intra-crisis pathway, i.e. its four full-time units (open crisis Corbaz A and B, closed crisis Chaslin and Van Gogh) at the Fleury-les-Aubrais site, each with its phone. They serve every adult sector of the EPSM (45G01 to 45G05, 45G07 and 45G08, the sectors of its CMP on the page « Filière ambulatoire »); 45G06 is CH de Montargis. No date printed.",
+    "name": "Page « Filière intra-crise », EPSM du Loiret Georges Daumézon, consultée en décembre 2026",
+    "title": "Psychiatrie de l'adulte, filière intra-crise",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-loiret.fr/nos-activites/psychiatrie-de-ladulte/filiere-intra-crise/",
+    "archive_pending": true,
+    "sha256": "1838a1c9fd83f22632a3e2578e3aee7b41031c850d66f1873f76088844b1e928",
+    "file": "epsm-loiret-filiere-intra-crise-2026.html",
+    "append": true
+  },
+  "ch-montargis-pole-psychiatrie": {
+    "note": "Loiret, CH de l'agglomeration montargoise (CHAM): the psychiatry pole's services. Its Unite d'Hospitalisation Psychotherapeutique (UHP) is the full-time adult inpatient unit on the main Amilly site, with its secretariat phone; the CHAM runs the single adult sector 45G06. No date printed.",
+    "name": "Page « Services par pôles », pôle de psychiatrie, CH de l'agglomération montargoise, consultée en décembre 2026",
+    "title": "Services par pôles, psychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-montargis.fr/services/services-par-poles?tx_sitechumontargis_coverflow%5Bcontroller%5D=CoverFlow&tx_sitechumontargis_coverflow%5BserviceId%5D=10&cHash=97c1e8fc38526537dc7d962f72cead3f",
+    "archive_pending": true,
+    "sha256": "10864ed9d78099531c052eed4868688ee853c244b1bfa8d20f8dcab9063af80b",
+    "file": "ch-montargis-pole-psychiatrie-2026.html",
+    "append": true
   }
 }
