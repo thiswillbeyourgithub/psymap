@@ -699,3 +699,32 @@ test("isHospitalUnit: list I full-time units appear on each of their sectors", (
   ];
   assertHospitalUnits(cases);
 });
+
+test("isHospitalUnit: list J full-time units appear on each of their sectors", () => {
+  // [code, unit name, address]: one unit per sector, shared units on every
+  // sector they serve (CH d'Antibes, CH Sainte-Marie de Nice, CH Henri Ey,
+  // CPN, EPSM 71, CH de Mâcon, adolescent units).
+  const cases = [
+    ["05G01", /Chabre/, /Laragne/],
+    ["05G02", /Briançon/, /Briançon/],
+    ...each(["06G04", "06G05"], /Antibes/, /ANTIBES/),
+    ...each(["06G06", "06G08", "06G10"], /Sainte-Catherine/, /NICE/),
+    ["06G07", /G1A/, /Nice/],
+    ["12G05", /psychiatrie adulte/, /MILLAU/],
+    ...each(["12I01", "12I02"], /UMPA/, /Rodez/),
+    ...each(["28G01", "28G02", "28G06"], /Jean-Claude Baron/, /Le Coudray/),
+    ...each(["28G04", "28G05"], /Dreux/, /Kennedy/),
+    ["29G03", /Ar Raden/, /Bohars/],
+    ["29G13", /Kipfer/, /Landerneau/],
+    ...each(["29I04", "29I05"], /Pennad/, /Quimper/),
+    ...each(["39I01", "39I02"], /Perséphone/, /Dole/),
+    ["48G01", /UAP/, /Mende/],
+    ...each(["54G01", "54G04", "54G05"], /Archambault/, /Laxou/),
+    ["54G09", /Mont-Saint-Martin/, /Mont-Saint-Martin/],
+    ...each(["54I01", "54I02", "54I04"], /Les Glacis/, /Nancy/),
+    ["58G03", /Secteur Sud/, /Nevers/],
+    ...each(["71G06", "71G07", "71G08"], /UPL/, /Mâcon/),
+    ...each(["71I01", "71I02", "71I03"], /Source/, /SEVREY/),
+  ];
+  assertHospitalUnits(cases);
+});
