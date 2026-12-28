@@ -150,5 +150,16 @@
     "sha256": "a97ff80ec0ffea93a80b1b2d026c2320360017a77df4c4e1e7f360e37a1b1276",
     "file": "chic-amboise-psychiatrie-infanto-juvenile-2026-12.html",
     "archive_pending": true
+  },
+  "chu-tours-hospitalisation-complete": {
+    "note": "Indre-et-Loire, CHRU de Tours full-time psychiatry services (psychiatrie A, B, D, CPU, adolescents), regrouped on the Trousseau site. Sector ties from the CGLPL report on the CHRU (2017 visit, published July 2019): 37G01 psychiatrie A, 37G02 CPU, 37G03 psychiatrie D, 37G04 psychiatrie B, which also takes the 37G06 patients (Loches has no full-time beds); the adolescent unit belongs to the CHRU pole (37I02) and takes the minors of the CHIC Amboise (37I01) per the CGLPL report published April 2026. Pins from the Trousseau access page (geocode overrides).",
+    "name": "Page « Psychiatrie-Addictologie, activités d’hospitalisation complète », CHRU de Tours, consultée en décembre 2026",
+    "title": "CHRU de Tours, activités d’hospitalisation complète de psychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chu-tours.fr/psychiatrie-addictologie/psychiatrie-addictologie-activites-dhospitalisation-complete/",
+    "archive_pending": true,
+    "sha256": "f8b06863f71f1c117907156a61271d1fd792538d9016afd201ccc352d9a9c34f",
+    "file": "chu-tours-hospitalisation-complete-2026.html",
+    "append": true
   }
 }
