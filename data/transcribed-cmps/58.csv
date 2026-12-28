@@ -18,3 +18,11 @@ ch-nevers-psychiatrie,0,58I01,CMPEA - Moulins Engilbert,Centre social - Place Lo
 ch-nevers-psychiatrie,0,58I01,CMPEA - Nevers,26 place des Courlis - Nevers,03 86 71 87 50,
 ch-nevers-psychiatrie,0,58I01,CMPEA - Clamecy,35 Boulevard Misset Clamecy,03 86 27 13 02,
 ch-nevers-psychiatrie,0,58I01,CMPEA - Cosne-sur-Loire,Centre Hospitalier de Cosne-sur-Loire,03 86 26 55 00,
+chpl-cartes-adresses-secteurs,4,58G01,"Unité de gérontopsychiatrie, hospitalisation temps plein (CH Pierre Lôo)","51, rue des Hôtelleries- 58405 cedex",03 86 69 40 40,"Unité commune aux secteurs 58G01, 58G02, 58G03 et 58G04."
+chpl-cartes-adresses-secteurs,4,58G02,"Unité de gérontopsychiatrie, hospitalisation temps plein (CH Pierre Lôo)","51, rue des Hôtelleries- 58405 cedex",03 86 69 40 40,"Unité commune aux secteurs 58G01, 58G02, 58G03 et 58G04."
+chpl-cartes-adresses-secteurs,4,58G03,"Unité de gérontopsychiatrie, hospitalisation temps plein (CH Pierre Lôo)","51, rue des Hôtelleries- 58405 cedex",03 86 69 40 40,"Unité commune aux secteurs 58G01, 58G02, 58G03 et 58G04."
+chpl-cartes-adresses-secteurs,4,58G04,"Unité de gérontopsychiatrie, hospitalisation temps plein (CH Pierre Lôo)","51, rue des Hôtelleries- 58405 cedex",03 86 69 40 40,"Unité commune aux secteurs 58G01, 58G02, 58G03 et 58G04."
+chpl-cartes-adresses-secteurs,5,58G01,"Unité Entrants Secteur Nord, hospitalisation temps complet (CH Pierre Lôo)","51, Rue des Hôtelleries La Charité-sur-Loire 58405 Cedex",03 86 69 40 90,
+chpl-cartes-adresses-secteurs,6,58G02,"Unité Entrants Secteur Nevers, hospitalisation à temps complet (CH Pierre Lôo)","Site du Pré-Poitiers, 2, Rue du Dr Jules Renault, BP 60029 Nevers Cedex - 58027",03 86 21 28 28,Unité commune aux secteurs 58G02 et 58G04.
+chpl-cartes-adresses-secteurs,6,58G04,"Unité Entrants Secteur Nevers, hospitalisation à temps complet (CH Pierre Lôo)","Site du Pré-Poitiers, 2, Rue du Dr Jules Renault, BP 60029 Nevers Cedex - 58027",03 86 21 28 28,Unité commune aux secteurs 58G02 et 58G04.
+chpl-cartes-adresses-secteurs,7,58G03,"Unité Entrants Secteur Sud, hospitalisation temps complet (CH Pierre Lôo)","Site du Pré-Poitiers, 2, rue du Dr Jules Renault, BP 60029 Nevers Cedex - 58027",03 86 21 45 45,

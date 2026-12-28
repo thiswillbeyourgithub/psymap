@@ -1735,6 +1735,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 58,35 Boulevard Misset Clamecy,47.45798,3.51682,0.96,housenumber,Boulevard Misset,58500,Clamecy,,58079
 58,"38, rue Jean Marie Thévenin - 58120",47.06097,3.93575,0.90,housenumber,Rue Jean Marie Thévenin,58120,Château-Chinon (Ville),,58062
 58,"5-7, avenue Hoche -58170",46.79004,3.97447,0.87,housenumber,Avenue Hoche,58170,Luzy,,58149
+58,"51, Rue des Hôtelleries La Charité-sur-Loire 58405 Cedex",47.17293,3.01753,0.89,housenumber,Rue des Hôtelleries,58400,La Charité-sur-Loire,,58059
+58,"51, rue des Hôtelleries- 58405 cedex",47.17293,3.01753,0.90,housenumber,Rue des Hôtelleries,58400,La Charité-sur-Loire,,58059
 58,"60, rue de Chazeau - 58160",46.93714,3.26296,0.88,housenumber,Rue de Chazeau,58160,Imphy,,58134
 58,"7, Rue Nicolas Colbert, 58210",47.35658,3.38582,0.88,housenumber,Rue Nicolas Colbert,58210,Varzy,,58304
 58,"87, rue Champ Lauron - 58110",47.05631,3.66360,0.79,housenumber,Rue du Champ Lauron,58110,Châtillon-en-Bazois,,58065
@@ -1742,6 +1744,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 58,Centre social - Place Louis Lepère - Moulins Engilbert,46.98867,3.80910,0.69,street,Place Louis Lepère,58290,Moulins-Engilbert,,58182
 58,Place Louis Bouiller - 58240,46.79057,3.11548,0.81,street,Place Louis Bouiller,58240,Saint-Pierre-le-Moûtier,,58264
 58,Rue du Collège - 58400,50.69643,3.17800,0.69,street,Rue du Collège,59100,Roubaix,,59512
+58,"Site du Pré-Poitiers, 2, Rue du Dr Jules Renault, BP 60029 Nevers Cedex - 58027",46.98204,3.12303,0.70,housenumber,Rue du Docteur Jules Renault,58000,Nevers,,58194
+58,"Site du Pré-Poitiers, 2, rue du Dr Jules Renault, BP 60029 Nevers Cedex - 58027",46.98204,3.12303,0.70,housenumber,Rue du Docteur Jules Renault,58000,Nevers,,58194
 59,"1 place des Bleuets, 59250 Halluin",50.77953,3.11493,0.95,housenumber,Place des Bleuets,59250,Halluin,,59279
 59,"1 rue de Lommelet, BP4, 59871 Saint-André-lez-Lille cedex",50.66528,3.04546,0.79,street,Rue de Lommelet,59350,Saint-André-lez-Lille,,59527
 59,"1 rue de lommelet, 59350 Saint-André-lez-Lille",50.66528,3.04546,0.91,street,Rue de Lommelet,59350,Saint-André-lez-Lille,,59527
