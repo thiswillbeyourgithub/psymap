@@ -249,7 +249,7 @@ def test_f2rsm_cmps(france: dict) -> None:
     assert any(st.items() >= roubaix.items() for st in s["st"])
     s = france["sectors"]["62I08"]
     assert s["g"] == "epsm-camiers-cmp-2026" and s["att"] == "Établissement désigné : EPSM IDAC de Camiers"
-    assert {st["a"].rsplit(" ", 1)[-1] for st in s["st"]} == {"Auchy-les-Hesdin", "Berck", "Étaples"}
+    assert {st["a"].rsplit(" ", 1)[-1] for st in s["st"] if not is_hospital_unit(st["n"])} == {"Auchy-les-Hesdin", "Berck", "Étaples"}
     berck = next(c for c in france["communes"] if c["insee"] == "62108")
     assert {p["c"] for p in berck["parts"]} == {"62I08"}
 

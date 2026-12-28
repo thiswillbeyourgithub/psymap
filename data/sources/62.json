@@ -86,5 +86,82 @@
     "pinned": "archive",
     "sha256": "f281d980fdaff2eb8e92ba11b6301a9cb3b557c5ba196763625190afa6da1291",
     "file": "epsm-camiers-cmp-2026.html"
+  },
+  "ch-calais-sao": {
+    "note": "Pas-de-Calais, CH de Calais: its crisis admission unit, at the Georges Cabal mental health unit, with its hospitalisation phone. The hospital runs only the adult sectors 62G01 and 62G02, and the SAO is its only admission unit. No date printed.",
+    "name": "Page « SAO - Service d'accueil et d'orientation », Centre hospitalier de Calais, consultée en décembre 2026",
+    "title": "SAO - Service d'accueil et d'orientation",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-calais.fr/pole-sante-mentale-et-addictologie/sao-service-daccueil-et-dorientation/",
+    "archive_pending": true,
+    "sha256": "903136dedaccd215e19080a1428072b54494550fb8bd2493ba40d6251030971e",
+    "file": "ch-calais-sao-2026.html",
+    "append": true
+  },
+  "ch-calais-stabilisation": {
+    "note": "Pas-de-Calais, CH de Calais: its 19-bed stabilisation unit, which takes the patients after the SAO, for both its adult sectors 62G01 and 62G02. No date printed.",
+    "name": "Page « Stabilisation », Centre hospitalier de Calais, consultée en décembre 2026",
+    "title": "Stabilisation",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-calais.fr/pole-sante-mentale-et-addictologie/stabilisation/",
+    "archive_pending": true,
+    "sha256": "1feb63f5026201da28c031a6e9b5954067f28ffb7958b354f6ce0d4d22474024",
+    "file": "ch-calais-stabilisation-2026.html",
+    "append": true
+  },
+  "cham-psychiatrie": {
+    "note": "Pas-de-Calais, CHAM: says it is the mental health hospital of sector 62G05 and gives its full-time hospitalisation, 3 units of 15 beds at Rang-du-Fliers, unnamed; its only phone is the switchboard. No date printed.",
+    "name": "Page « Psychiatrie », Centre hospitalier de l'arrondissement de Montreuil, consultée en décembre 2026",
+    "title": "Psychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-montreuil.fr/service/psychiatrie/",
+    "archive_pending": true,
+    "sha256": "cce3ca73cefd55db1b0c39fd748e745026d43ec925c5e7883b47705dc6deade9",
+    "file": "cham-psychiatrie-2026.html",
+    "append": true
+  },
+  "epsm-vdla-livret-accueil-2025": {
+    "note": "Pas-de-Calais, EPSM Val de Lys-Artois: page 10 lists the adult sectors 62G06 to 62G12 and the child intersectors 62I03 and 62I04 with their full-time hospitalisation at Saint-Venant; page 9 gives the second site, the Centre Psychothérapique du Ternois at Gauchin-Verloingt, for the Ternois pole, i.e. the sector of Saint-Pol-sur-Ternoise. The GHT sector pages (https://www.ghtpsy-npdc.fr/secteur/secteur-62g06 and following) give each sector's beds: Saint-Venant for all but 62G08, whose 29 beds are at Gauchin-Verloingt, and 10 beds shared by 62I03 and 62I04. Units unnamed.",
+    "name": "Livret d'accueil 2025, EPSM Val de Lys-Artois (6 novembre 2025)",
+    "title": "Livret d'accueil",
+    "edition": "6 novembre 2025",
+    "url": "https://www.epsm-vdla.fr/sites/default/files/2026-02/20251106-VDLA-LivretAccueil-2025.pdf",
+    "archive_pending": true,
+    "sha256": "ec6e913d60dea2fffea42156b46f306d22fdd17f7d5530eff77bb4c010f9e482",
+    "file": "epsm-vdla-livret-accueil-2025.pdf",
+    "append": true
+  },
+  "ahnac-marronniers-contact": {
+    "note": "Pas-de-Calais, Centre de psychothérapie Les Marronniers at Bully-les-Mines: its single full-time hospitalisation service (44 beds per its intra-hospitalier page) with address and phone, and the CMPs of its two catchment areas, Bully-les-Mines and Liévin, both of sector 62G13. No date printed.",
+    "name": "Page « Contact & Accès », Centre de psychothérapie Les Marronniers (AHNAC), consultée en décembre 2026",
+    "title": "Contact & Accès",
+    "edition": "consultée en décembre 2026",
+    "url": "https://centre-psychotherapie.ahnac.com/contact/",
+    "archive_pending": true,
+    "sha256": "d1055c60275be613bef0e0840d3274929886f00165ca54b74f98819dfb72cd49",
+    "file": "ahnac-marronniers-contact-2026.html",
+    "append": true
+  },
+  "epsm-camiers-escale": {
+    "note": "Pas-de-Calais, EPSM de Camiers: its 5-bed crisis unit for adolescents, open to the child sectors of Boulogne-sur-Mer (62I02), Montreuil-Ternois (62I08) and Calais (62I01), and of Dunkerque. Only the switchboard as phone. No date printed.",
+    "name": "Page « Unité d'Hospitalisation complète L'ESCALE », EPSM de Camiers, consultée en décembre 2026",
+    "title": "Unité d'Hospitalisation complète L'ESCALE",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-camiers.com/unite-dhospitalisation-complete-lescale/",
+    "archive_pending": true,
+    "sha256": "80bec888f9a975f89298bb6837b855893682b6a05c9c49aa51871bed8c1b3f9b",
+    "file": "epsm-camiers-escale-2026.html",
+    "append": true
+  },
+  "ghat-cspa-roger-mises": {
+    "note": "Pas-de-Calais, GHAT: the adolescent centre of its child intersector 62I07 at Dainville, with its 6-bed crisis unit (UAC), the intersector's only full-time unit (the adolescent unit is weekly). No date printed.",
+    "name": "Page « CSPA Roger Misès », Groupe hospitalier Artois-Ternois, consultée en décembre 2026",
+    "title": "CSPA Roger Misès",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.gh-artoisternois.fr/offre-de-soin/cspa-roger-mises/",
+    "archive_pending": true,
+    "sha256": "3c53a99452c4cba59c9d00d9a1d88216b67f6e94473e41616e4d292928c76765",
+    "file": "ghat-cspa-roger-mises-2026.html",
+    "append": true
   }
 }

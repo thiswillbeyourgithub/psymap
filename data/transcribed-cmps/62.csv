@@ -20,3 +20,22 @@ ghat-structures-ville-pedopsychiatrie-2026,0,62I07,CMP de Vitry-en-Artois F. Dol
 epsm-camiers-cmp-2026,0,62I08,CMP Auchy-les-Hesdin,"25 Rue du 19 mars 1962, 62770 Auchy-les-Hesdin",03 21 04 63 60,
 epsm-camiers-cmp-2026,0,62I08,CMP Berck,"17 Rue Gabriel Péri, 62600 Berck",03 21 09 41 70,
 epsm-camiers-cmp-2026,0,62I08,CMP Étaples,"4 B Route de Boulogne, 62630 Étaples",03 21 09 32 59,"L'annuaire F2RSM (février 2025) donnait le 40, rue du Mont Levin."
+ch-calais-sao,0,62G01,"SAO (Service d'accueil et d'orientation), hospitalisation complète adultes (CH de Calais)","Grande rue du petit Courgain, à Calais",03 21 46 33 66,Unité commune aux secteurs 62G01 et 62G02.
+ch-calais-stabilisation,0,62G01,"Unité de stabilisation, hospitalisation complète adultes (CH de Calais)","Grande rue du petit Courgain, à Calais",03 21 46 33 66,Unité commune aux secteurs 62G01 et 62G02.
+ch-calais-sao,0,62G02,"SAO (Service d'accueil et d'orientation), hospitalisation complète adultes (CH de Calais)","Grande rue du petit Courgain, à Calais",03 21 46 33 66,Unité commune aux secteurs 62G01 et 62G02.
+ch-calais-stabilisation,0,62G02,"Unité de stabilisation, hospitalisation complète adultes (CH de Calais)","Grande rue du petit Courgain, à Calais",03 21 46 33 66,Unité commune aux secteurs 62G01 et 62G02.
+cham-psychiatrie,0,62G05,"Hospitalisation complète de psychiatrie adultes, 3 unités de Rang-du-Fliers (CHAM)","140 chemin départemental 191 BP 70008, 62180 Rang-du-Fliers",,
+epsm-vdla-livret-accueil-2025,10,62G06,Hospitalisation complète adultes du secteur 62G06 (EPSM Val de Lys-Artois),"20 rue de Busnes, 62350 Saint-Venant",03 21 63 66 00,
+epsm-vdla-livret-accueil-2025,10,62G07,Hospitalisation complète adultes du secteur 62G07 (EPSM Val de Lys-Artois),"20 rue de Busnes, 62350 Saint-Venant",03 21 63 66 00,
+epsm-vdla-livret-accueil-2025,10,62G09,Hospitalisation complète adultes du secteur 62G09 (EPSM Val de Lys-Artois),"20 rue de Busnes, 62350 Saint-Venant",03 21 63 66 00,
+epsm-vdla-livret-accueil-2025,10,62G10,Hospitalisation complète adultes du secteur 62G10 (EPSM Val de Lys-Artois),"20 rue de Busnes, 62350 Saint-Venant",03 21 63 66 00,
+epsm-vdla-livret-accueil-2025,10,62G11,Hospitalisation complète adultes du secteur 62G11 (EPSM Val de Lys-Artois),"20 rue de Busnes, 62350 Saint-Venant",03 21 63 66 00,
+epsm-vdla-livret-accueil-2025,10,62G12,Hospitalisation complète adultes du secteur 62G12 (EPSM Val de Lys-Artois),"20 rue de Busnes, 62350 Saint-Venant",03 21 63 66 00,
+epsm-vdla-livret-accueil-2025,9,62G08,"Centre Psychothérapique du Ternois, hospitalisation complète adultes (EPSM Val de Lys-Artois)","Rue d'Hesdin, 62130 Gauchin-Verloingt",03 21 41 36 88,
+epsm-vdla-livret-accueil-2025,10,62I03,Hospitalisation complète enfants et adolescents (EPSM Val de Lys-Artois),"20 rue de Busnes, 62350 Saint-Venant",03 21 63 66 00,Unité commune aux secteurs 62I03 et 62I04.
+epsm-vdla-livret-accueil-2025,10,62I04,Hospitalisation complète enfants et adolescents (EPSM Val de Lys-Artois),"20 rue de Busnes, 62350 Saint-Venant",03 21 63 66 00,Unité commune aux secteurs 62I03 et 62I04.
+ahnac-marronniers-contact,0,62G13,"Service d'hospitalisation complète, Centre de psychothérapie Les Marronniers (AHNAC)","Bd Lamendin, BP 75, 62160 Bully-les-Mines",03 21 45 87 00,
+epsm-camiers-escale,0,62I01,"Unité d'Hospitalisation complète L'Escale, accueil de crise pour adolescents (EPSM de Camiers)","2 Route de Widehem, 62176 Camiers",,"Unité commune aux secteurs 62I01, 62I02 et 62I08."
+epsm-camiers-escale,0,62I02,"Unité d'Hospitalisation complète L'Escale, accueil de crise pour adolescents (EPSM de Camiers)","2 Route de Widehem, 62176 Camiers",,"Unité commune aux secteurs 62I01, 62I02 et 62I08."
+epsm-camiers-escale,0,62I08,"Unité d'Hospitalisation complète L'Escale, accueil de crise pour adolescents (EPSM de Camiers)","2 Route de Widehem, 62176 Camiers",,"Unité commune aux secteurs 62I01, 62I02 et 62I08."
+ghat-cspa-roger-mises,0,62I07,"Unité d'Accueil et de Crise (UAC), hospitalisation complète pour adolescents (CSPA Roger Misès)","Dainville, Avenue de l'hippodrome",03 21 21 19 70,
