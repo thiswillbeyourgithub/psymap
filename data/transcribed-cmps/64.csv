@@ -27,3 +27,13 @@ ch-pyrenees-mauleon,0,64G05,CMP de Mauléon,"Rue Jeanne Sibas – 64130 MAULEON"
 ch-pyrenees-cmpea-nay,0,64I02,CMPEA-HJ de Nay,"Place Berchon – 64800 NAY",05 59 80 75 50,"Secteur ANAP de la commune, la page ne donne pas de code."
 dac64-cmpea-bayonne,0,64I03,CMPEA de Bayonne,"16 Chemin Abbé Edouard Cestac 64100 Bayonne",05 59 44 39 54,"Secteur ANAP de la commune, la fiche ne donne pas de code."
 dac64-cmpea-saint-jean-pied-de-port,0,64I03,CMPEA de Saint-Jean-Pied-de-Port / Garazi,"17 Avenue Renaud 64220 Saint-Jean-Pied-de-Port",05 59 37 26 36,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+chcb-la-rhune,0,64G06,Unité d'hospitalisation complète La Rhune (CH de la Côte Basque),Avenue de Cam de prats – 64100 Bayonne,05 59 44 42 62,
+chcb-usop,0,64G07,Unité d'hospitalisation complète USOP (CH de la Côte Basque),Avenue de Cam de prats – 64100 Bayonne,05 59 44 42 92,
+chcb-urtxoa,0,64G08,Unité d'hospitalisation complète Urtxoa (CH de la Côte Basque),Avenue de Cam de prats – 64100 Bayonne,05 59 44 42 32,
+chcb-uci,0,64G06,"Unité Contenante Intersectorielle (UCI), hospitalisation complète (CH de la Côte Basque)",Avenue de Cam de prats – 64100 Bayonne,05 59 44 42 34,"Unité commune aux secteurs 64G06, 64G07 et 64G08."
+chcb-uci,0,64G07,"Unité Contenante Intersectorielle (UCI), hospitalisation complète (CH de la Côte Basque)",Avenue de Cam de prats – 64100 Bayonne,05 59 44 42 34,"Unité commune aux secteurs 64G06, 64G07 et 64G08."
+chcb-uci,0,64G08,"Unité Contenante Intersectorielle (UCI), hospitalisation complète (CH de la Côte Basque)",Avenue de Cam de prats – 64100 Bayonne,05 59 44 42 34,"Unité commune aux secteurs 64G06, 64G07 et 64G08."
+ch-pyrenees-les-capucines,0,64I01,Unité d'hospitalisation complète pour adolescents « Les Capucines » (CH des Pyrénées),"29, avenue du Général-Leclerc - 64039 PAU cedex",05 59 80 94 36,Unité commune aux secteurs 64I01 et 64I02.
+ch-pyrenees-les-tamaris,0,64I01,"Centre de crise pour adolescents « Les Tamaris », hospitalisation de courte durée (CH des Pyrénées)","29, avenue du Général-Leclerc - 64039 PAU cedex",05 59 80 91 36,Unité commune aux secteurs 64I01 et 64I02.
+ch-pyrenees-les-capucines,0,64I02,Unité d'hospitalisation complète pour adolescents « Les Capucines » (CH des Pyrénées),"29, avenue du Général-Leclerc - 64039 PAU cedex",05 59 80 94 36,Unité commune aux secteurs 64I01 et 64I02.
+ch-pyrenees-les-tamaris,0,64I02,"Centre de crise pour adolescents « Les Tamaris », hospitalisation de courte durée (CH des Pyrénées)","29, avenue du Général-Leclerc - 64039 PAU cedex",05 59 80 91 36,Unité commune aux secteurs 64I01 et 64I02.

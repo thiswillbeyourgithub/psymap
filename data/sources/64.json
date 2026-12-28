@@ -517,5 +517,71 @@
     "pinned": "archive",
     "sha256": "c0604fb37a9a4c216cac254d5783710914fd1d1dddf811cddf7039848d4f8379",
     "file": "chcb-secteur-6-2025.html"
+  },
+  "chcb-la-rhune": {
+    "note": "Pyrénées-Atlantiques, CH de la Côte Basque: page of the adult full-time unit La Rhune (Cam de Prats site), filed under « Secteur 6 » > « Hospitalisation complète », and « Secteur 6 » is 64G06 (see chcb-cambo). No date printed.",
+    "name": "Page « La Rhune », CH de la Côte Basque, consultée en décembre 2026",
+    "title": "CH de la Côte Basque, unité La Rhune (secteur 6)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-cote-basque.fr/offre-de-soins/psychiatrie/les-unites-sectorielle/secteur-6/hospitalisation-complete/la-rhune/",
+    "archive_pending": true,
+    "sha256": "646fc4042b21aff17654e638e778e500bf6901d81213331bb45f02b81d7aa315",
+    "file": "chcb-la-rhune-2026.html",
+    "append": true
+  },
+  "chcb-usop": {
+    "note": "Pyrénées-Atlantiques, CH de la Côte Basque: page of the adult full-time unit USOP (Cam de Prats site), filed under « Secteur 7 » > « Hospitalisation complète », and « Secteur 7 » is 64G07 (see chcb-cambo). No date printed.",
+    "name": "Page « USOP », CH de la Côte Basque, consultée en décembre 2026",
+    "title": "CH de la Côte Basque, unité USOP (secteur 7)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-cote-basque.fr/offre-de-soins/psychiatrie/les-unites-sectorielle/secteur-7/hospitalisation-complete/usop/",
+    "archive_pending": true,
+    "sha256": "a1f1fd43a404bd22b5401e8ca8086bc758ea711fff281724a49c1e46f91c370d",
+    "file": "chcb-usop-2026.html",
+    "append": true
+  },
+  "chcb-urtxoa": {
+    "note": "Pyrénées-Atlantiques, CH de la Côte Basque: page of the adult full-time unit Urtxoa (Cam de Prats site), filed under « Secteur 8 » > « Hospitalisation complète », and « Secteur 8 » is 64G08 (see chcb-cambo). No date printed.",
+    "name": "Page « Urtxoa », CH de la Côte Basque, consultée en décembre 2026",
+    "title": "CH de la Côte Basque, unité Urtxoa (secteur 8)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-cote-basque.fr/offre-de-soins/psychiatrie/les-unites-sectorielle/secteur-8/hospitalisation-complete/urtxoa/",
+    "archive_pending": true,
+    "sha256": "4534f6251ea82ca6f24613a82bb415b5564a38cdfbad0a241e6d80aa5d8c3949",
+    "file": "chcb-urtxoa-2026.html",
+    "append": true
+  },
+  "chcb-uci": {
+    "note": "Pyrénées-Atlantiques, CH de la Côte Basque: page of the Unité Contenante Intersectorielle (11 beds, full-time, Cam de Prats site), signed by the head of the adult psychiatry pole, whose three sectors « Secteur 6, 7, 8 » are 64G06, 64G07 and 64G08 (see chcb-cambo). No date printed.",
+    "name": "Page « Unité Contenante Intersectorielle (UCI) », CH de la Côte Basque, consultée en décembre 2026",
+    "title": "CH de la Côte Basque, Unité Contenante Intersectorielle",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-cote-basque.fr/offre-de-soins/psychiatrie/site-de-cam-de-prats/unite-contenante-intersectorielle-uci/",
+    "archive_pending": true,
+    "sha256": "1176d15e2be9f0358b7832ad73f694f2f1c2037a85dc069276b65b9ba9cf14cd",
+    "file": "chcb-uci-2026.html",
+    "append": true
+  },
+  "ch-pyrenees-les-capucines": {
+    "note": "Pyrénées-Atlantiques, CH des Pyrénées: page of the adolescent full-time unit Les Capucines (8 beds, 13 to 18 years), part of the adolescent intersector of the child psychiatry pole 4, for the whole area of the hospital (Béarn and Soule), so both child sectors designated to the CH des Pyrénées, 64I01 and 64I02. No date printed.",
+    "name": "Page « Les Capucines », Centre hospitalier des Pyrénées, consultée en décembre 2026",
+    "title": "CH des Pyrénées, unité d'hospitalisation complète pour adolescents Les Capucines",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-pyrenees.fr/loffre-de-soins/composition-des-4-poles-medicaux/fiches-organigramme/les-capucines/",
+    "archive_pending": true,
+    "sha256": "88b07d02224995d7d5e6fcd049c036b5ca55ad5f4bb1f836a9a82fdc3f6c8021",
+    "file": "ch-pyrenees-les-capucines-2026.html",
+    "append": true
+  },
+  "ch-pyrenees-les-tamaris": {
+    "note": "Pyrénées-Atlantiques, CH des Pyrénées: page of the adolescent crisis centre Les Tamaris (5 beds, short stays, open 24 hours a day), part of the adolescent intersector of the child psychiatry pole 4, so shared by 64I01 and 64I02 like Les Capucines. Its leaflet is dated December 2024.",
+    "name": "Page « Les Tamaris », Centre hospitalier des Pyrénées, consultée en décembre 2026",
+    "title": "CH des Pyrénées, centre de crise pour adolescents Les Tamaris",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-pyrenees.fr/loffre-de-soins/composition-des-4-poles-medicaux/fiches-organigramme/les-capucines-2/",
+    "archive_pending": true,
+    "sha256": "1fd8926e36fa0d2915a3c3da9dc8e74c95c5ef47dd0072bf69a11c682c4b8f84",
+    "file": "ch-pyrenees-les-tamaris-2026.html",
+    "append": true
   }
 }

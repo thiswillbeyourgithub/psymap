@@ -1841,6 +1841,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 64,24 Avenue d'Espagne - 64250 Cambo les Bains,43.35866,-1.40619,0.96,housenumber,Avenue d'Espagne,64250,Cambo-les-Bains,,64160
 64,"27, route de Bayonne – 64140 BILLERE",43.30109,-0.39506,0.97,housenumber,route de Bayonne,64140,Billère,,64129
 64,"27, route de Bayonne, 64140 Billère",43.30109,-0.39506,0.97,housenumber,route de Bayonne,64140,Billère,,64129
+64,"29, avenue du Général-Leclerc - 64039 PAU cedex",43.30353,-0.33671,0.84,housenumber,avenue du général Leclerc,64000,Pau,,64445
 64,3 route de Saint Michel - 64220 Saint Jean Pied de Port,43.15926,-1.23879,0.95,housenumber,Route de Saint-Michel,64220,Saint-Jean-Pied-de-Port,,64485
 64,"3, route de Saint Michel, 64220 Saint-Jean-Pied-de-Port",43.15926,-1.23879,0.95,housenumber,Route de Saint-Michel,64220,Saint-Jean-Pied-de-Port,,64485
 64,4 allée des chênes - 64600 Biarritz,43.48106,-1.54353,0.85,housenumber,Allée des Chênes,64200,Biarritz,,64122
@@ -1852,6 +1853,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 64,"6, rue Blanche Hennebutte, 64100 Bayonne",43.50637,-1.47347,0.97,housenumber,Rue Blanche Hennebutte,64100,Bayonne,,64102
 64,"60, rue de la Passerelle – 64300 ORTHEZ",43.48204,-0.76544,0.95,housenumber,Rue de la passerelle,64300,Orthez,,64430
 64,64240 Hasparren,43.39927,-1.31507,0.94,municipality,,64240,Hasparren,,64256
+64,Avenue de Cam de prats – 64100 Bayonne,43.48409,-1.46369,0.97,street,Avenue de Cam de Prats,64100,Bayonne,,64102
 64,Boulevard des Remparts – 64330 GARLIN,43.56231,-0.27190,0.95,street,Boulevard des Remparts,64330,Garlin,,64233
 64,Boulevard des remparts – 64330 GARLIN,43.56231,-0.27190,0.95,street,Boulevard des Remparts,64330,Garlin,,64233
 64,Place Berchon – 64800 NAY,43.18062,-0.26129,0.94,street,Place Berchon,64800,Nay,,64417
