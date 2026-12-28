@@ -487,3 +487,18 @@ test("isHospitalUnit: shared full-time units appear on each of their sectors", (
     assert.ok(france.sectors[code].st.some((x) => isHospitalUnit(x.n) && /Artaud/.test(x.n)), code);
   }
 });
+
+test("isHospitalUnit: list C full-time units appear on each of their sectors", () => {
+  // HC1 and HC3 (CH Le Vinatier) serve 69G03 and 69G05; Odyssée (CH
+  // Esquirol, Limoges) serves 87I01, 87I02 and 23I01 across departments;
+  // the CHS de l'Yonne has one unit per adult sector (Henri Ey for 89G01).
+  for (const code of ["69G03", "69G05"]) {
+    for (const hc of ["HC1", "HC3"]) {
+      assert.ok(france.sectors[code].st.some((x) => isHospitalUnit(x.n) && x.n.includes(hc) && /Bron/.test(x.a)), `${code} ${hc}`);
+    }
+  }
+  for (const code of ["87I01", "87I02", "23I01"]) {
+    assert.ok(france.sectors[code].st.some((x) => isHospitalUnit(x.n) && /Odyss[ée]e/.test(x.n) && /Limoges/.test(x.a)), code);
+  }
+  assert.ok(france.sectors["89G01"].st.some((x) => isHospitalUnit(x.n) && /Henri Ey/.test(x.n) && /Sens/.test(x.a)));
+});

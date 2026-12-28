@@ -470,7 +470,13 @@ def add_sector_cmps(
     # data file: its entry in data/sources is the evidence.
     for source in [s for s in PDF_SOURCES.values() if "drops" in s]:
         drop_structures(sectors, source["drops"])
-    for key, cmps in read_transcribed_cmps().items():
+    # The "append" documents go last: a key first met in another
+    # department's file (the CH Esquirol guide, cited in 23.csv before
+    # 87.csv) would otherwise be wiped from a sector whose own source comes
+    # later (87I01 and its ITARD page).
+    transcribed = read_transcribed_cmps()
+    for key in sorted(transcribed, key=lambda k: bool(PDF_SOURCES[k].get("append"))):
+        cmps = transcribed[key]
         if PDF_SOURCES[key].get("first"):
             guides[key] = guide_entry(key)
             append_structures(sectors, [c for c in cmps if c.code in sectors and c.code not in codes], key, first=True)
