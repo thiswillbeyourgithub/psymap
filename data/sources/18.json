@@ -128,5 +128,27 @@
     "sha256": "72cf1008ceecfcc0f276101eaad65d4d695e5fe58fb0eb444cdb03c73afe06b4",
     "file": "ch-george-sand-livret-accueil-2023.pdf",
     "keep_finess": true
+  },
+  "ch-george-sand-uhcs": {
+    "note": "CH George Sand page of its pole of short-stay full-time units at Bourges (« Structures de soins pour une hospitalisation complète de courte durée »): G. de Maupassant, F. Chopin, A. de Musset, H. de Balzac and Aurore, secretariat phone and address. The CH George Sand is the only psychiatric hospital of the Cher and, per the CGLPL report on the CH George Sand (visit of 2 to 12 December 2019, source cglpl-chs-george-sand-2019), page 14 (« L'activité se répartit dans les unités d'hospitalisation en fonction des besoins de prise en charge et non pas du lieu de résidence. Cette organisation s'affranchit de toute notion de sectorisation. »), its units are not sectorised. Balzac and Aurore are left out: the CH George Sand news page on the ARS visit (https://www.ch-george-sand.fr/page.php?ID=118) calls them « services de réhabilitation psychosociale ». Maupassant, Chopin and Musset listed in 18G01 to 18G05. Appended to the sectors' structures.",
+    "name": "Page « Unités d'hospitalisation de court séjour », site du CH George Sand, consultée en décembre 2026",
+    "title": "CH George Sand, unités d'hospitalisation de court séjour (Bourges)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-george-sand.fr/fiche-service.php?SID=28",
+    "archive_pending": true,
+    "sha256": "378c6de7d3bd304ecbc457ee14894430a229d5c74ea7b359cb3d2c8119b1743b",
+    "file": "ch-george-sand-uhcs-2026.html",
+    "append": true
+  },
+  "ch-george-sand-casa": {
+    "note": "CH George Sand page of the Centre d'Accueil et de Soins pour Adolescents (CASA) at Bourges, « Unité d'hospitalisation de 8 lits de court séjour » of the child and adolescent pole: secretariat phone and address. Per the CGLPL report on the CH George Sand (visit of 2 to 12 December 2019, source cglpl-chs-george-sand-2019), page 14 (« L'activité se répartit dans les unités d'hospitalisation en fonction des besoins de prise en charge et non pas du lieu de résidence. Cette organisation s'affranchit de toute notion de sectorisation. ») (same page), it is the hospitalisation unit of the pôle médico-psychologique de l'enfant et de l'adolescent, which covers the only child sector of the Cher. Listed in 18I01. Appended to the sector's structures.",
+    "name": "Page « Centre d'Accueil et de Soins pour Adolescents (CASA) », site du CH George Sand, consultée en décembre 2026",
+    "title": "CH George Sand, CASA (Bourges)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-george-sand.fr/fiche-service.php?SID=29",
+    "archive_pending": true,
+    "sha256": "c3f851f49f8cb8f6ba27bbb078b00b2447aeb5ffd86a90a04c448f26aad23415",
+    "file": "ch-george-sand-casa-2026.html",
+    "append": true
   }
 }

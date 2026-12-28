@@ -531,6 +531,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 18,"7, route d Amigny, 18300 Sancerre",47.32864,2.82837,0.95,housenumber,Route d'Amigny,18300,Sancerre,,18241
 18,"7, rue du General Gustave Ferrie, 18000 Bourges",47.09237,2.39237,0.80,housenumber,Rue du Général Ferrié,18000,Bourges,,18033
 18,"77, rue Louis Mallet, 18000 Bourges",47.07987,2.38105,0.98,housenumber,Rue Louis Mallet,18000,Bourges,,18033
+18,"77, rue Louis Mallet, 18024 BOURGES",47.07987,2.38105,0.82,housenumber,Rue Louis Mallet,18000,Bourges,,18033
 18,Avenue Jean Bonnefont 36100 ISSOUDUN,46.95803,1.99695,0.96,street,Avenue Jean Bonnefont,36100,Issoudun,,36088
 18,"rue du Champ de Foire, 18800 Baugy",47.08281,2.72996,0.95,street,Rue du Champ de Foire,18800,Baugy,Baugy,18023
 19,"1 Rue Jean Filliol, 19100 Brive-la-Gaillarde",45.17126,1.53741,0.97,housenumber,Rue Jean Filliol,19100,Brive-la-Gaillarde,,19031
