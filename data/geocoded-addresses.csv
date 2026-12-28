@@ -1148,6 +1148,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 40,"54 Allée Daret, Tartas",43.83041,-0.80539,0.95,housenumber,Allée Daret,40400,Tartas,,40313
 40,"57, Grande rue, Villeneuve-de-Marsan",43.89231,-0.30547,0.88,housenumber,Grand Rue,40190,Villeneuve-de-Marsan,,40331
 40,65 Allée des camélias - Saint-Vincent-de-Tyrosse,43.66179,-1.31574,0.89,street,Allée des Camélias,40230,Saint-Vincent-de-Tyrosse,,40284
+40,"782 av de noneres, 40012 Mont de marsan cedex",43.90132,-0.50000,0.73,housenumber,Avenue de Noneres,40000,Mont-de-Marsan,,40192
+40,782 avenue de Nonères,43.90132,-0.50000,0.97,housenumber,Avenue de Noneres,40000,Mont-de-Marsan,,40192
 40,8 rue Saint Vincent de Paul 40250 Mugron,43.74992,-0.75025,0.95,housenumber,Rue Saint Vincent de Paul,40250,Mugron,,40201
 40,"929 route du Houga, Aire-sur-l'Adour",43.71355,-0.24907,0.96,housenumber,Route du Houga,40800,Aire-sur-l'Adour,,40001
 40,"Place des Cagots, Roquefort",44.03239,-0.32366,0.95,street,Place des Cagots,40120,Roquefort,,40245

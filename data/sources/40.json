@@ -114,5 +114,38 @@
     "pinned": "archive",
     "sha256": "b7eb131940b9e60aeaa6054834ab98abb4f36162fa7c7db5a92c6056d0eb9cc9",
     "file": "ch-dax-cmpi-dax-2026-12.html"
+  },
+  "cglpl-ch-mont-de-marsan-2024": {
+    "note": "CGLPL report on the psychiatry pole of the CH de Mont-de-Marsan (visit of 9 to 13 September 2019), published June 2024: the CH serves the Est, Nord and Sud adult sectors (40G02, 40G01, 40G03) and one child intersector (40I01); full-time hospitalisation is desectorised since 2007 (pp.12-13: Passerelle, Traversée, Airial, Fournière, the long-stay Aria and Sonatine, the rehabilitation unit Pastourelle, Caravelle for elderly patients, and the adolescent unit Bastide); p.10 gives the site address.",
+    "name": "« Rapport de visite du pôle de psychiatrie du centre hospitalier de Mont-de-Marsan (Landes) », CGLPL, juin 2024 (visite de septembre 2019)",
+    "title": "CGLPL, pôle de psychiatrie du CH de Mont-de-Marsan",
+    "edition": "juin 2024",
+    "url": "https://www.cglpl.fr/app/uploads/2024/06/rapport-de-visite-du-pole-de-psychiatrie-du-centre-hospitalier-de-mont-de-marsan-landes-1.pdf",
+    "archive_pending": true,
+    "sha256": "92d96de13245d43cc126a30f1353296123e7cb71d387905ff1c43b69a1c551a9",
+    "file": "cglpl-ch-mont-de-marsan-2024.pdf",
+    "append": true
+  },
+  "sante-fr-ch-mont-de-marsan-airial": {
+    "note": "Santé.fr (ROR) page of the adult unit Airial of the CH de Mont-de-Marsan (site Sainte-Anne): hospitalisation complète, with the secretariat phone; the CGLPL report (visit of September 2019) makes it a post-acute unit shared by the three sectors of the CH (40G01 to 40G03).",
+    "name": "Fiche « Psychiatrie adultes airial », CH de Mont-de-Marsan, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, psychiatrie adultes Airial (CH de Mont-de-Marsan)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/mont-de-marsan-cedex/hopital-centre-hospitalier-mont-de-marsan-site-de-ste-anne/psychiatrie-adultes-airial",
+    "archive_pending": true,
+    "sha256": "22080b217b6d46d17070c86c1fcbab8a56c52c5e0b04873dc63d04fa9761f9bb",
+    "file": "sante-fr-ch-mont-de-marsan-airial-2026.html",
+    "append": true
+  },
+  "sante-fr-ch-mont-de-marsan-bastide": {
+    "note": "Santé.fr (ROR) page « Pédo-psychiatrie admissions bastide » of the CH de Mont-de-Marsan (site Sainte-Anne): adolescents 12 to 21 years, with the secretariat phone; the CGLPL report (visit of September 2019) gives the CH a single child intersector (40I01) and a single adolescent inpatient unit, Bastide.",
+    "name": "Fiche « Pédo-psychiatrie admissions bastide », CH de Mont-de-Marsan, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, pédopsychiatrie, admissions Bastide (CH de Mont-de-Marsan)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/mont-de-marsan-cedex/hopital-centre-hospitalier-mont-de-marsan-site-de-ste-anne/pedo-psychiatrie-admissions-bastide",
+    "archive_pending": true,
+    "sha256": "88f3cffde9017835af6ff2562f1e0c20f12802783b24c7450ac9b2d4f99f9314",
+    "file": "sante-fr-ch-mont-de-marsan-bastide-2026.html",
+    "append": true
   }
 }
