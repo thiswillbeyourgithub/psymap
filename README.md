@@ -44,6 +44,7 @@ Tapez une adresse, une rue, une commune, un code secteur ou un nom de structure 
 | `Étampes` | Commune partagée : chaque quartier et son secteur |
 | `vincenes` | Faute de frappe : « Vouliez-vous dire : Vincennes » |
 | `allée yvette guilbert 75017` | Voie absente de l'index du guide (plus récente que lui) : secteur **approximatif**, celui des voies indexées les plus proches (rue Cardinet, à 81 m), à confirmer auprès du CMP |
+| `rue Albert-Dhalenne` | Rue tapée sans sa commune et absente des index des guides : « Vouliez-vous dire : Rue Albert Dhalenne, Saint-Ouen-sur-Seine (93400) », d'après la liste des rues d'Île-de-France de la Base Adresse Nationale, fautes de frappe comprises (`rue albert dalenne`) |
 | `75G16` | La fiche du secteur |
 | `cmp javel`, `hdj` | Les structures dont le nom contient ces mots |
 
@@ -56,6 +57,7 @@ Chaque structure a une icône d'impression qui ouvre une **fiche modifiable** po
 
 - `rue hoche 51 93100` : numéro après la rue, code postal.
 - `saint ou` : saisie partielle, avec des propositions de communes.
+- `rue albert dh` : pendant la saisie, une liste propose les communes puis les rues d'Île-de-France avec leur commune. Flèches haut et bas pour choisir, Entrée pour valider ; sans choix, Entrée cherche ce qui est tapé.
 - `Paris 15e` : les secteurs de l'arrondissement (le secteur dépend alors de la rue).
 - `75g02` : un secteur commun comme 75G01-02 est trouvé par chacun de ses codes. Sans département, `g18` ou `i05` donne ce secteur dans chaque département.
 - `cattp rochefort`, `hopital de jour` : recherche par nom de structure. Les sigles sont reconnus dans les deux sens : `centre medico psychologique artemisia` trouve « CMP Artemisia ».
@@ -172,7 +174,7 @@ Cela demande `https` (ou `localhost`) : avec `serve --host 0.0.0.0` en `http` su
 
 ## Confidentialité
 
-La recherche est **entièrement locale** : le navigateur charge `data.jsonl` (environ 220 Kio compressé), plus `france.jsonl` (environ 650 Kio) dans la zone « Toute la France », et cherche lui-même. Seul le bouton « Vérifier l'adresse » envoie la saisie à un service externe (la [Base Adresse Nationale](https://adresse.data.gouv.fr/)), et uniquement au clic.
+La recherche est **entièrement locale** : le navigateur charge `data.jsonl` (environ 220 Kio compressé), puis en arrière-plan `streets-idf.jsonl` (la liste des rues d'Île-de-France des suggestions, environ 650 Kio) à la première frappe, plus `france.jsonl` (environ 650 Kio) dans la zone « Toute la France », et cherche lui-même. Rien n'est envoyé pendant la saisie. Seul le bouton « Vérifier l'adresse » envoie la saisie à un service externe (la [Base Adresse Nationale](https://adresse.data.gouv.fr/)), et uniquement au clic.
 
 <details>
 <summary>Ce qui est gardé dans le navigateur, mesure d'audience</summary>
@@ -284,7 +286,7 @@ python parser/build_data.py serve            # construit si besoin et lance le s
 python parser/build_data.py download         # télécharge les guides Psycom, le guide GHU Paris et les documents régionaux
 python parser/build_data.py build            # PDF -> web/data.jsonl (environ 1 min)
 python parser/build_data.py fetch-communes   # met à jour la copie locale des communes officielles
-python parser/build_data.py fetch-ban        # extrait les voies de Paris, Saint-Denis et Montreuil de la Base Adresse Nationale dans data/ban-voies.csv
+python parser/build_data.py fetch-ban        # extrait de la Base Adresse Nationale les voies de Paris, Saint-Denis et Montreuil (data/ban-voies.csv) et les noms de rue d'Île-de-France (data/ban-voies-idf.csv)
 python parser/build_data.py fetch-geocode   # géocode avec la BAN les adresses de la dernière construction absentes de data/geocoded-addresses.csv (`--all` : toutes)
 python parser/build_data.py check-sources    # vérifie que chaque PDF est toujours en ligne, à son adresse et dans la Wayback Machine, et que c'est le même fichier
 python parser/build_data.py archive          # capture sur la Wayback Machine les pages web en attente (archive_pending) et les épingle dans data/sources/*.json ; suivi dans pending-archive.local.md, `--watch CLÉ URL` y ajoute une page hors table à capturer
@@ -338,7 +340,7 @@ Les extracteurs dépendent de la mise en page exacte de chaque édition. Le SHA-
 
 La carte ANAP n'a pas de PDF : `parser/fetch_anap.py` l'extrait du classeur Tableau (le module `tableauhyperapi` pèse 90 Mo, d'où un script séparé, lancé à la main) dans `data/anap-zones.csv`, versionné, avec les anciens codes INSEE des communes fusionnées dans `data/anap-insee-moves.csv`, et les communes rétablies depuis une commune que la carte liste encore seule (Lieoux, sortie de Saint-Gaudens en 2008, prend sa ligne) dans `data/anap-insee-restored.csv`. La construction n'a donc besoin ni de Tableau ni du réseau pour l'ANAP, et vérifie le SHA-256 du CSV (`ANAP_SOURCE` de `parser/anap_parser.py`) comme celui d'un PDF.
 
-La Base Adresse Nationale (BAN) n'a pas d'édition datée : son fichier `latest` change chaque semaine à la même adresse. `fetch-ban` en garde un extrait versionné, `data/ban-voies.csv` (les voies de Paris, Saint-Denis et Montreuil avec la position de chaque numéro, environ 3 Mo), dont la construction vérifie le SHA-256 (`BAN_SOURCE` de `parser/ban.py`). Pour le rafraîchir : `fetch-ban`, relire le `git diff`, puis reporter la date et l'empreinte affichées dans `BAN_SOURCE`.
+La Base Adresse Nationale (BAN) n'a pas d'édition datée : son fichier `latest` change chaque semaine à la même adresse. `fetch-ban` en garde deux extraits versionnés, dont la construction vérifie le SHA-256 (`BAN_SOURCE` de `parser/ban.py`) : `data/ban-voies.csv` (les voies de Paris, Saint-Denis et Montreuil avec la position de chaque numéro, environ 3 Mo) et `data/ban-voies-idf.csv` (chaque nom de rue d'Île-de-France avec sa commune et son ancienne commune, environ 3 Mo, `parser/ban_streets.py`), d'où la construction tire `web/streets-idf.jsonl`, non versionné, pour les suggestions de la recherche. Pour les rafraîchir : `fetch-ban`, relire le `git diff`, puis reporter la date et les deux empreintes affichées dans `BAN_SOURCE`. Les données de la BAN sont sous [Licence Ouverte / Etalab 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/).
 
 La position GPS des structures (`ll`) vient du géocodeur de la BAN, dont les réponses sont gardées dans un extrait versionné, `data/geocoded-addresses.csv` (une ligne par adresse, réponses refusées comprises). Après l'ajout d'une source, `fetch-geocode` envoie les nouvelles adresses, puis `build` relit l'extrait sans réseau. Une position fausse étant pire que pas de position, `parser/geocode.py` ne garde une réponse que si elle est au numéro ou à la rue, dans le bon département, la bonne commune et la bonne rue : par exemple « 3, rue Henri Dunant, 91700 Fleury-Mérogis », que le géocodeur ne connaît pas et place rue Hannah Arendt, est refusée. Une adresse imprimée sans commune est envoyée avec celle que nomme la structure (« 146, rue Charles de Gaulle » du « CMP adultes de Mayenne » devient « 146, rue Charles de Gaulle, Mayenne », que le géocodeur plaçait sinon à Bures-sur-Yvette, dans l'Essonne). Environ 97 % des structures sont placées.
 
@@ -421,7 +423,7 @@ git config core.hooksPath .githooks
 | `test_identity.py` | Regroupement des copies d'une structure (CPOA écrit de cinq façons) sans fusionner deux services d'un même standard (urgences pédiatriques et psychiatriques). |
 | `test_build_env.py` | SHA-256, téléchargement (reprise), repli sur les communes locales, réglages umami, serveur local. |
 | `test_pwa.py` | Application installable : chaque fichier de la liste de `sw.js` existe et chaque fichier chargé par les pages y figure, icônes du manifeste. |
-| `test_search.mjs`, `test_common.mjs` | Moteur de recherche, autocomplétion et fonctions partagées (`node --test tests/*.mjs`, aussi lancé par pytest si `node` est installé). Retrouve une rue sur quatre de l'index à partir d'une saisie naturelle. |
+| `test_search.mjs`, `test_idf_streets.mjs`, `test_common.mjs` | Moteur de recherche, autocomplétion (dont les rues d'Île-de-France de `streets-idf.jsonl`) et fonctions partagées (`node --test tests/*.mjs`, aussi lancé par pytest si `node` est installé). Retrouve une rue sur quatre de l'index à partir d'une saisie naturelle. |
 
 </details>
 
