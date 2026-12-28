@@ -1942,9 +1942,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 62,"97 rue Salvador Allendé, 62220 Carvin",50.49574,2.95894,0.89,street,Rue Salvador Allendé,62220,Carvin,,62215
 62,"Bd Lamendin, BP 75, 62160 Bully-les-Mines",50.46210,2.71487,0.65,street,Boulevard Arthur Lamendin,62160,Bully-les-Mines,,62186
 62,"Boulevard Lamendin, 62160 Bully-les-Mines",50.46210,2.71487,0.82,street,Boulevard Arthur Lamendin,62160,Bully-les-Mines,,62186
-62,"CCAS de Harnes, complexe Mimoun, chemin de la 2ème voie, 62440 Harnes",50.44496,2.88058,0.91,street,Chemin de la 2e Voie,62440,Harnes,,62413
 62,"Centre Hospitalier - Route départementale 140, 62180 Rang-du-Fliers",50.41443,1.66301,0.95,locality,,62180,Rang-du-Fliers,,62688
 62,"Centre socio-culturel Gino Sanna, 2e étage, impasse Pantigny, 62141 Evin Malmaison",50.43988,3.02955,0.76,street,Rue Pantigny,62141,Évin-Malmaison,,62321
+62,Chemin de la 2e Voie 62440 Harnes,50.44496,2.88058,0.97,street,Chemin de la 2e Voie,62440,Harnes,,62413
 62,"Dainville, Avenue de l'hippodrome",50.29221,2.72883,0.90,street,Avenue de l'Hippodrome,62000,Dainville,,62263
 62,"EPSM Val-de-Lys - Artois, 62350 Saint-Venant",,,0.00,,,,,,
 62,"Espace François Mitterrand, 140, rue des cheminots, 62490 Vitry-en-Artois",50.32754,2.98290,0.96,housenumber,Rue des Cheminots,62490,Vitry-en-Artois,,62865
