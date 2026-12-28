@@ -813,9 +813,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 31,"8, Port St Sauveur, 31400 Toulouse",43.59530,1.45676,0.76,housenumber,Port Saint Sauveur,31000,Toulouse,,31555
 31,"95 Rue de Louge, 31600 Muret",43.46084,1.32916,0.97,housenumber,Rue de Louge,31600,Muret,,31395
 31,"975 avenue de Villaudric, 31620 Fronton",43.83517,1.40076,0.96,housenumber,Avenue de Villaudric,31620,Fronton,,31202
-31,"Hôpital La Grave, pavillon Jean de Veyer",48.65722,-3.63415,0.37,street,Rue de l'Hôpital,22310,Plestin-les-Grèves,,22194
 31,"Place Lange, 31000 Toulouse",43.60083,1.43409,0.84,street,Place Lange,31300,Toulouse,,31555
 31,Place du Docteur Baylac 31300 Toulouse,43.60818,1.39736,0.82,street,Place du Docteur Joseph Baylac,31300,Toulouse,,31555
+31,"rue Réclusane, 31300 Toulouse",43.59879,1.43231,0.98,street,Rue Réclusane,31300,Toulouse,,31555
 32,"10 cité Sainte Claire, 32100 CONDOM",43.95357,0.37794,0.96,housenumber,Cite Sainte Claire,32100,Condom,,32107
 32,"12 Rue de la Somme, 32000 Auch",43.64730,0.59372,0.97,housenumber,Rue de la Somme,32000,Auch,,32013
 32,"12, avenue Pierre Mendès France, 32000",43.64655,0.59604,0.91,housenumber,Avenue Pierre Mendès France,32000,Auch,,32013
