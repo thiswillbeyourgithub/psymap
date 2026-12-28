@@ -753,5 +753,16 @@
     "sha256": "bd0b3073b5b9964fe81ddaa81a964cfb9dedcb42c2a0d55c8325d0d40845536a",
     "file": "sante-fr-chet-temps-plein-secteur-16-2026.html",
     "append": true
+  },
+  "cglpl-ch-montperrin-2020": {
+    "note": "CGLPL report on the CH Montperrin (visit of 4 to 12 February 2019), published October 2020: the p.11 table ties the full-time adult units to their sectors as of May 2019 (Magnan and Le Guillant to the Aix Gardanne Trets sector, 13G17 and 13G22; Reibaud to Aix Pertuis, 13G18; Régis to 13G20; Delay to 13G21) and gives the child psychiatry pole a single 10-bed adolescent unit, Oxalis (p.82: at the hôpital général d'Aix-en-Provence), shared by 13I07 to 13I09.",
+    "name": "« Rapport de visite du centre hospitalier Montperrin à Aix-en-Provence (Bouches-du-Rhône) », CGLPL, octobre 2020 (visite de février 2019)",
+    "title": "CGLPL, centre hospitalier Montperrin",
+    "edition": "octobre 2020",
+    "url": "https://www.cglpl.fr/app/uploads/2020/10/Rapport-de-visite-du-centre-hospitalier-Montperrin-%C3%A0-Aix-en-Provence-Bouches-du-Rh%C3%B4ne.pdf",
+    "archive_pending": true,
+    "sha256": "e4610d8db2690a21bbe366bf9391a5497e5761e56e10689691ba31a32a61c01a",
+    "file": "cglpl-ch-montperrin-2020.pdf",
+    "append": true
   }
 }

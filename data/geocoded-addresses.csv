@@ -276,6 +276,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"101 Avenue des caillols, 13012 Marseille",43.30375,5.43245,0.98,housenumber,Avenue des caillols,13012,Marseille,,13212
 13,"101, avenue des Caillols, 13012 Marseille 12e",43.30375,5.43245,0.89,housenumber,Avenue des caillols,13012,Marseille,,13212
 13,"109 Avenue du Petit Barthélémy, 13090 Aix-en-Provence",43.52245,5.43821,0.97,housenumber,Avenue du Petit Barthélémy,13090,Aix-en-Provence,,13001
+13,109 avenue du Petit Barthélémy,43.52245,5.43821,0.97,housenumber,Avenue du Petit Barthélémy,13090,Aix-en-Provence,,13001
 13,"118 Chemin de mimet, 13015 Marseille",43.38156,5.35844,0.98,housenumber,Chemin de mimet,13015,Marseille,,13215
 13,"118, chemin de Mimet, 13015 Marseille 15e",43.38156,5.35844,0.88,housenumber,Chemin de mimet,13015,Marseille,,13215
 13,12 chemin du temple 13200 Arles,43.70074,4.63709,0.97,housenumber,Chemin du Temple,13200,Arles,,13004
@@ -343,6 +344,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"9 rue Lafon, 13006 Marseille",43.29152,5.38162,0.97,housenumber,Rue lafon,13006,Marseille,,13206
 13,"9, rue Lafon, 13006 Marseille 6e",43.29152,5.38162,0.87,housenumber,Rue lafon,13006,Marseille,,13206
 13,"93, avenue Francois Mitterand, 13170 Les Pennes-Mirabeau",43.38012,5.34850,0.96,housenumber,Avenue François Mitterrand,13170,Les Pennes-Mirabeau,,13071
+13,Aix-en-Provence,43.54137,5.40612,0.96,municipality,,13080,Aix-en-Provence,,13001
 13,Allée Robert Govi - 13400 Aubagne,43.29605,5.57147,0.96,street,Allée Robert Govi,13400,Aubagne,,13005
 13,Avenue Felix Ziem - Quartier de Jonquieres Traverse Charles Marville 13500 Martigues,43.40179,5.04846,0.51,street,Rue Charles Marville,13500,Martigues,,13056
 13,"Avenue de saint louis, 13015 Marseille",43.34826,5.35889,0.98,street,Avenue de saint louis,13015,Marseille,,13215
