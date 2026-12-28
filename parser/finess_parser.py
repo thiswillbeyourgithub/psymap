@@ -170,6 +170,9 @@ FINESS_SOURCE: dict[str, str] = {
 # The GHT Coeur Grand Est adult CMP page (December 2026) puts the CMP-CATTP of
 # Ligny-en-Barrois at 22 place du Tripot, same phone: "" drops the "CATTP/CMP
 # ADULTES LIGNY-EN-BARROIS" (55G01, 26 rue des Marronniers).
+# The Institut Camille Miret page of the Lacapelle-Marival adult CATTG (July
+# 2026) gives Grand'rue and its own phone: "" drops the "CMP CATTG ADULTE-SSC
+# LACAPELLE MARIVAL" (46G02), switchboard phone only.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -219,6 +222,7 @@ SECTORS: dict[str, str] = {
     "650005374": "",
     "650788391": "",
     "550004964": "",
+    "460005606": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

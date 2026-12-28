@@ -87,5 +87,38 @@
     "pinned": "archive",
     "sha256": "0f711c87a1186841f3b5028d222b959644ca6a60ffd6391469d96e6fe63cc2dd",
     "file": "icm-ch-falret-2026.html"
+  },
+  "icm-cattg-adultes-cahors": {
+    "name": "Institut Camille Miret",
+    "title": "CATTG adultes de Cahors",
+    "edition": "juillet 2026",
+    "url": "https://www.institut-camille-miret.fr/unite/centre-daccueil-therapeutique-a-temps-partiel-adultes-cahors/",
+    "archive": "https://web.archive.org/web/20260711054104id_/https://www.institut-camille-miret.fr/unite/centre-daccueil-therapeutique-a-temps-partiel-adultes-cahors/",
+    "pinned": "archive",
+    "sha256": "d6a02de29701075d8605d2440234c880796fea73e9504fe6757a31e77610006d",
+    "file": "icm-cattg-adultes-cahors-2026.html",
+    "keep_finess": true
+  },
+  "icm-cattg-lacapelle-marival": {
+    "name": "Institut Camille Miret",
+    "title": "CATTG de Lacapelle-Marival",
+    "edition": "juillet 2026",
+    "url": "https://www.institut-camille-miret.fr/unite/centre-accueil-therapeutique-a-temps-partiel-adulte-lacapelle-marival/",
+    "archive": "https://web.archive.org/web/20260711044401id_/https://www.institut-camille-miret.fr/unite/centre-accueil-therapeutique-a-temps-partiel-adulte-lacapelle-marival/",
+    "pinned": "archive",
+    "sha256": "f8e587e73619789ff5df708cfe786b2e2e9025deb77935301283cad90cee4b4f",
+    "file": "icm-cattg-lacapelle-marival-2026.html",
+    "keep_finess": true
+  },
+  "icm-cattg-adultes-souillac": {
+    "name": "Institut Camille Miret",
+    "title": "CATTG adultes de Souillac",
+    "edition": "août 2026",
+    "url": "https://www.institut-camille-miret.fr/unite/centre-accueil-therapeutique-a-temps-partiel-adultes-souillac/",
+    "archive": "https://web.archive.org/web/20260817140654id_/https://www.institut-camille-miret.fr/unite/centre-accueil-therapeutique-a-temps-partiel-adultes-souillac/",
+    "pinned": "archive",
+    "sha256": "7b7264f1a71ec6dfba102061975f3bbc9b242168a39e81896972ad08cf140471",
+    "file": "icm-cattg-adultes-souillac-2026.html",
+    "keep_finess": true
   }
 }

@@ -1286,10 +1286,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 45,"9 rue des côteaux du giennois, 45550 Gien",47.68310,2.65462,0.91,housenumber,Rue des Coteaux du Giennois,45500,Gien,,45155
 45,"Allée Jacques Brel, 45770 Saran",47.95061,1.89821,0.96,street,Allée Jacques Brel,45770,Saran,,45302
 45,"Hôpital local, 15 avenue du petit Parc, 45600 Sully sur Loire",47.76533,2.37991,0.96,housenumber,Avenue du Petit Parc,45600,Sully-sur-Loire,,45315
-46,"10, rue des Granges, 46200 Souillac",44.89274,1.47920,0.95,housenumber,Rue des Granges,46200,Souillac,,46309
+46,10 Rue des Granges – 46200 SOUILLAC,44.89274,1.47920,0.95,housenumber,Rue des Granges,46200,Souillac,,46309
 46,11 Rue Barairon – 46300 Gourdon,44.73544,1.38086,0.95,housenumber,Rue Barairon,46300,Gourdon,,46127
 46,"11, rue Barairon, 46300 Gourdon",44.73544,1.38086,0.95,housenumber,Rue Barairon,46300,Gourdon,,46127
 46,"14, Boulevard Pasteur – 46100 Figeac",44.61049,2.02593,0.82,housenumber,boulevard Louis Pasteur,46100,Figeac,,46102
+46,"151, rue de la Guinguette – 46000 CAHORS",44.45643,1.44581,0.96,housenumber,Rue de la Guinguette,46000,Cahors,,46042
 46,"151, rue de la Guinguette, 46000 Cahors",44.45643,1.44581,0.96,housenumber,Rue de la Guinguette,46000,Cahors,,46042
 46,"173 r montaudie, 46000 Cahors",44.45475,1.44625,0.55,housenumber,Rue Jean Baptiste de Montaudié,46000,Cahors,,46042
 46,173 rue Montaudié – 46000 Cahors,44.45475,1.44625,0.62,housenumber,Rue Jean Baptiste de Montaudié,46000,Cahors,,46042
@@ -1299,10 +1300,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 46,"2 bis, rue Toulouse Lautrec, 46220 Prayssac",44.50379,1.18275,0.89,housenumber,Rue Toulouse Lautrec,46220,Prayssac,,46225
 46,366 avenue Robert Destic - 46400 Saint-Céré,44.85804,1.87970,0.86,street,Avenue Robert Destic,46400,Saint-Céré,,46251
 46,"366, avenue Robert Destic – 46400 Saint Céré",44.85804,1.87970,0.86,street,Avenue Robert Destic,46400,Saint-Céré,,46251
+46,Grand’rue – 46120 LACAPELLE MARIVAL,44.72881,1.92436,0.95,street,Grand Rue,46120,Lacapelle-Marival,,46143
 46,Route de Martel 46200 Souillac,44.90323,1.48166,0.95,street,Route de Martel,46200,Souillac,,46309
 46,Rue Faubourg St Pierre – 46500 Gramat,44.77770,1.72702,0.78,street,Rue du Faubourg Saint-Pierre,46500,Gramat,,46128
 46,Rue de l’Abbé Debons - 46100 Figeac,44.60961,2.02657,0.81,street,rue Abbé Debons,46100,Figeac,,46102
-46,"grande rue, 46120 Lacapelle-Marival",44.72881,1.92436,0.87,street,Grand Rue,46120,Lacapelle-Marival,,46143
 46,rue Edmond Michelet – 46200 Souillac,44.89167,1.47930,0.95,street,Rue Edmond Michelet,46200,Souillac,,46309
 47,1095 route de Carabelle 47300 Bias,44.40596,0.67007,0.96,housenumber,Route de Carabelle,47300,Bias,,47027
 47,"160 Avenue Soussial, 47800 Miramont-de-Guyenne",44.59964,0.36478,0.96,housenumber,Avenue Soussial,47800,Miramont-de-Guyenne,,47168
