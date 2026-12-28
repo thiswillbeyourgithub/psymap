@@ -111,5 +111,16 @@
     "sha256": "ef8c4ef172d0e081b466da5663cac0f0b7f79dfe06dbe217992c54801838da7b",
     "file": "cpo-dispositif-adolescents-2026.html",
     "append": true
+  },
+  "cpo-alencon-ou-consulter-mortagne": {
+    "note": "Answer of the « Où consulter » search of the Centre Psychothérapique de l'Orne for MORTAGNE AU PERCHE (61400): adult CMP/CATTP pivot at the ZC de Préfontaine and child CMP, with phone, without sector code. The adult CATTP FINESS unit at the ZC de Préfontaine is in 61G04, the sector of the commune.",
+    "name": "Recherche « Où consulter » pour Mortagne-au-Perche, Centre Psychothérapique de l'Orne, consultée en décembre 2026",
+    "title": "CPO Alençon, Où consulter : MORTAGNE AU PERCHE (61400)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://cpo-alencon.fr/cpo/search.php?codevalue=61293",
+    "archive_pending": true,
+    "sha256": "4f369ff77af43853a7288ecb6fcba89a029416b6b269db8a4ee2fef0d9cc129b",
+    "file": "cpo-alencon-ou-consulter-mortagne-2026-12.html",
+    "keep_finess": true
   }
 }
