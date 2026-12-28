@@ -55,7 +55,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 03,"107 Rue Jean de Lingendes, 03290 Dompierre-sur-Besbre",46.51855,3.67790,0.96,housenumber,Rue Jean de Lingendes,03290,Dompierre-sur-Besbre,,03102
 03,"18 Avenue du 8 Mai 1945, 03100 Montluçon",46.34262,2.60824,0.97,housenumber,Avenue du 8 Mai 1945,03100,Montluçon,,03185
 03,"18 rue des Tanneries, 03000 Moulins",46.56526,3.33576,0.97,housenumber,Rue des Tanneries,03000,Moulins,,03190
-03,"2, avenue de l'Europe, 03200 Vichy",46.14194,3.41119,0.64,street,Pont de l'Europe,03200,Vichy,,03310
 03,"24 rue Bintot, Vichy",46.12841,3.42252,0.97,housenumber,Rue Bintot,03200,Vichy,,03310
 03,"29, rue Pierre et Marie Curie, 03500 Saint-Pourçain-sur-Sioule",46.30997,3.30171,0.96,housenumber,Rue Pierre et Marie Curie,03500,Saint-Pourçain-sur-Sioule,,03254
 03,"3 Rue Jean Billaud, 03100 Montluçon",46.34219,2.58826,0.97,housenumber,Rue Jean Billaud,03100,Montluçon,,03185

@@ -197,6 +197,9 @@ FINESS_SOURCE: dict[str, str] = {
 # CENTRE" (9 rue Maurice Bompard, no phone). The same page puts the
 # adolescents (11 to 16) at avenue de l'Hôpital and the children of 3 to 6 at
 # Olemps: their "CMP PIJ", deduced as 12G01 and 12I01, go to 12I01 only.
+# The CH de Vichy page of the Vichy Est CMP (October 2025) puts it at 24 rue
+# Bintot, 04 70 97 13 73, transcribed under 03G04: "" drops "CMP ADULTES VICHY
+# EST" (deduced as 03G03, 2 avenue de l'Europe).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -257,6 +260,7 @@ SECTORS: dict[str, str] = {
     "120008933": "12I01",
     "120008925": "12I01",
     "150004158": "",
+    "030008338": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
