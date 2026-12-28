@@ -135,5 +135,82 @@
     "pinned": "archive",
     "sha256": "31c1f39d471f3777a176e5e9cd94bbfd95d801f7f01b667e90d030c5cae21b0d",
     "file": "ch-belair-projet-2023.pdf"
+  },
+  "ch-belair-unite-elan": {
+    "note": "CH Bélair unit page (Unité ELAN): secretariat phone and hospital address; the CGLPL 2022 report (§3.1) lists it among the intersector full-time units of the single psychiatry pole of the CH Bélair, the only psychiatric hospital of the Ardennes, so it goes on 08G01 to 08G04. Appended to the sectors' structures.",
+    "name": "Page « Unité ELAN », site du CH Bélair, consultée en décembre 2026",
+    "title": "CH Bélair, Unité ELAN",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-belair.fr/unite-elan/",
+    "archive_pending": true,
+    "sha256": "13496d2e4baaea569b83d55c00dbf818884e2245a88788c3b50df64a5995ec32",
+    "file": "ch-belair-unite-elan-2026.html",
+    "append": true
+  },
+  "ch-belair-unite-argonne": {
+    "note": "CH Bélair unit page (Unité Argonne): secretariat phone and hospital address; the CGLPL 2022 report (§3.1) lists it among the intersector full-time units of the single psychiatry pole of the CH Bélair, the only psychiatric hospital of the Ardennes, so it goes on 08G01 to 08G04. Appended to the sectors' structures.",
+    "name": "Page « Unité Argonne », site du CH Bélair, consultée en décembre 2026",
+    "title": "CH Bélair, Unité Argonne",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-belair.fr/unite-argonne/",
+    "archive_pending": true,
+    "sha256": "82348755c567673ac25d8a3c9a2fd67bb38d93b7f1677f3230536760ce37f076",
+    "file": "ch-belair-unite-argonne-2026.html",
+    "append": true
+  },
+  "ch-belair-unite-roc-la-tour": {
+    "note": "CH Bélair unit page (Unité ROC LA TOUR): secretariat phone and hospital address; the CGLPL 2022 report (§3.1) lists it among the intersector full-time units of the single psychiatry pole of the CH Bélair, the only psychiatric hospital of the Ardennes, so it goes on 08G01 to 08G04. Appended to the sectors' structures.",
+    "name": "Page « Unité ROC LA TOUR », site du CH Bélair, consultée en décembre 2026",
+    "title": "CH Bélair, Unité ROC LA TOUR",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-belair.fr/unite-roc-la-tour/",
+    "archive_pending": true,
+    "sha256": "f9f85612bb71c921290d9d892e58c961f6c00dcfd03de603dbf0396f8408cad7",
+    "file": "ch-belair-unite-roc-la-tour-2026.html",
+    "append": true
+  },
+  "ch-belair-unite-alyse": {
+    "note": "CH Bélair unit page (Unité de Gérontopsychiatrie ALYSE): secretariat phone and hospital address; the CGLPL 2022 report (§3.1) lists it among the intersector full-time units of the single psychiatry pole of the CH Bélair, the only psychiatric hospital of the Ardennes, so it goes on 08G01 to 08G04. Appended to the sectors' structures.",
+    "name": "Page « Unité de Gérontopsychiatrie ALYSE », site du CH Bélair, consultée en décembre 2026",
+    "title": "CH Bélair, Unité de Gérontopsychiatrie ALYSE",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-belair.fr/unite-de-gereontopsychiatrie-alyse/",
+    "archive_pending": true,
+    "sha256": "5ea76910c840bfdadceba4cfb4c9697a4b7b56e972c2b6b5efd6a86183622481",
+    "file": "ch-belair-unite-alyse-2026.html",
+    "append": true
+  },
+  "ch-belair-unite-les-4-vents": {
+    "note": "CH Bélair unit page (Les 4 vents): secretariat phone and hospital address; the CGLPL 2022 report (§3.1) lists it among the intersector full-time units of the single psychiatry pole of the CH Bélair, the only psychiatric hospital of the Ardennes, so it goes on 08G01 to 08G04. Appended to the sectors' structures.",
+    "name": "Page « Les 4 vents », site du CH Bélair, consultée en décembre 2026",
+    "title": "CH Bélair, Les 4 vents",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-belair.fr/unite-les-4-vents/",
+    "archive_pending": true,
+    "sha256": "b301cedaa9257785ee1b41420eb354d9209d81b084bc4419982fc28d3e9e7c02",
+    "file": "ch-belair-unite-les-4-vents-2026.html",
+    "append": true
+  },
+  "ch-belair-unite-la-goutelle": {
+    "note": "CH Bélair unit page (Unité LA GOUTELLE): secretariat phone and hospital address; the CGLPL 2022 report (§3.1) lists it among the intersector full-time units of the single psychiatry pole of the CH Bélair, the only psychiatric hospital of the Ardennes, so it goes on 08G01 to 08G04. Appended to the sectors' structures.",
+    "name": "Page « Unité LA GOUTELLE », site du CH Bélair, consultée en décembre 2026",
+    "title": "CH Bélair, Unité LA GOUTELLE",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-belair.fr/unite-la-goutelle/",
+    "archive_pending": true,
+    "sha256": "39d2502b4e6579cba31c322144e122c5a0cfdba7f55c7d2fbfddb348c041c832",
+    "file": "ch-belair-unite-la-goutelle-2026.html",
+    "append": true
+  },
+  "ch-belair-udhp": {
+    "note": "CH Bélair unit page (Unité Départementale d’Hospitalisation Pédopsychiatrique (UDHP)): secretariat phone and hospital address; the CH Bélair's only child full-time unit, departmental per its name and the CGLPL 2022 report, so it goes on 08I01 and 08I02. Appended to the sectors' structures.",
+    "name": "Page « Unité Départementale d’Hospitalisation Pédopsychiatrique (UDHP) », site du CH Bélair, consultée en décembre 2026",
+    "title": "CH Bélair, Unité Départementale d’Hospitalisation Pédopsychiatrique (UDHP)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-belair.fr/unite-departementale-dhospitalisation-pedopsychiatrique-udhp/",
+    "archive_pending": true,
+    "sha256": "804920f5e3515f6045111b1b58b9e5e4c560d6db6d24d3ad62d41b3cc8a0f32e",
+    "file": "ch-belair-udhp-2026.html",
+    "append": true
   }
 }

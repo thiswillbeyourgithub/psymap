@@ -195,6 +195,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 07,Rue Saint-Prix Barou 07100 ANNONAY,45.24327,4.66508,0.96,street,Rue Saint - Prix Barou,07100,Annonay,,07010
 08,1 rue Jean Mermoz – 08300 RETHEL,49.51417,4.37214,0.90,street,Rue Jean Mermoz,08300,Rethel,Rethel,08362
 08,"1 rue Jean Mermoz, 08300 RETHEL",49.51417,4.37214,0.90,street,Rue Jean Mermoz,08300,Rethel,Rethel,08362
+08,1 rue Pierre Hallali 08013 Charleville-Mézières Cedex,49.78741,4.72227,0.85,housenumber,Rue Pierre Hallali,08000,Charleville-Mézières,,08105
 08,"10 place André Carrée, 08400 VOUZIERS",49.39362,4.70229,0.95,housenumber,Place André Carrée,08400,Vouziers,Vouziers,08490
 08,10 rue du Colonel Vaulet – 08500 REVIN,49.93609,4.63146,0.96,housenumber,Rue du Colonel Vaulet,08500,Revin,,08363
 08,"2 rue de la fonderie, 08000 CHARLEVILLE-MEZIERES",49.75682,4.71943,0.96,housenumber,Rue de la Fonderie,08000,Charleville-Mézières,,08105
