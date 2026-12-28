@@ -22,10 +22,10 @@ Two files of the same format are written:
 Commands::
 
     uv run parser/build_data.py serve             # build if needed, then serve web/
-    uv run parser/build_data.py build             # parse sources -> web/data.jsonl, web/france.jsonl
+    uv run parser/build_data.py build             # parse sources -> web/data.jsonl, web/france.jsonl, web/streets-idf.jsonl
     uv run parser/build_data.py download          # fetch the PDFs (Psycom, HdF, GHU)
     uv run parser/build_data.py fetch-communes    # refresh the local communes fallback
-    uv run parser/build_data.py fetch-ban         # refresh the BAN extract (ban.py)
+    uv run parser/build_data.py fetch-ban         # refresh the BAN extracts (ban.py, ban_streets.py)
     uv run parser/build_data.py fetch-geocode     # geocode the new addresses of the last build (geocode.py)
     uv run parser/build_data.py check-sources     # every PDF still online (url and archive), same file
     uv run parser/build_data.py site-config       # print site-config.js (analytics)
@@ -212,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.852.0"
+__version__ = "0.853.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -238,9 +238,10 @@ from commune_documents import COMMUNE_TOOLS, arrete_doc, read_check_rows, tool_d
 from commune_follow import follow, follow_documents, follow_issues  # noqa: E402
 from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
+from ban_streets import read_streets, street_names, streets_jsonl, write_streets  # noqa: E402
 from issues import anap_mismatches, finess_unlisted  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
-from paths import ANAP_FILE, ANAP_MOVES_FILE, ANAP_RESTORED_FILE, ARCHIVE_LOG_FILE, BAN_FILE, FRANCE_FILE, GEOCODE_FILE, GEOCODE_OVERRIDES_FILE, OUT_FILE, SOURCES_DIR, WEB_DIR, WEBSITES_FILE  # noqa: E402
+from paths import ANAP_FILE, ANAP_MOVES_FILE, ANAP_RESTORED_FILE, ARCHIVE_LOG_FILE, BAN_FILE, BAN_STREETS_FILE, FRANCE_FILE, GEOCODE_FILE, GEOCODE_OVERRIDES_FILE, OUT_FILE, SOURCES_DIR, STREETS_FILE, WEB_DIR, WEBSITES_FILE  # noqa: E402
 from site_files import umami_config, site_config_js, SiteHandler, generated_files, served_paths  # noqa: E402
 # guide_path and FINESS_PHONE_NOTE are also imported from here by the tests.
 from guides import GUIDES, guide_path  # noqa: E402, F401
@@ -305,20 +306,27 @@ def fetch_communes() -> None:
 
 @cli.command("fetch-ban")
 def fetch_ban() -> None:
-    """Refresh data/ban-voies.csv from the Base Adresse Nationale (see ban.py)."""
-    # The department files (6 to 8 MB each) are only needed to write the
-    # extract: kept in a temporary folder, never in the repository.
+    """Refresh data/ban-voies.csv and data/ban-voies-idf.csv from the Base Adresse Nationale (see ban.py, ban_streets.py)."""
+    # The department files (6 to 30 MB each) are only needed to write the
+    # extracts: kept in a temporary folder, never in the repository. Every
+    # Île-de-France department for the street list, plus those of the
+    # communes with a street index.
+    voies, streets = [], set()
     with tempfile.TemporaryDirectory() as tmp:
-        voies = []
-        for dept in sorted({insee[:2] for insee in STREET_COMMUNES}):
+        for dept in sorted(set(GUIDES) | {insee[:2] for insee in STREET_COMMUNES}):
             path = Path(tmp) / f"adresses-{dept}.csv.gz"
             path.write_bytes(fetch_bytes(url=BAN_CSV_URL.format(dept=dept)))
             voies += read_ban_csv(path=path, insee=STREET_COMMUNES)
+            if dept in GUIDES:
+                streets |= street_names(path)
+            path.unlink()
     voies.sort(key=lambda v: v.id)
     write_extract(voies=voies, path=BAN_FILE)
+    write_streets(rows=streets, path=BAN_STREETS_FILE)
     logger.info(
         f"wrote {BAN_FILE} ({len(voies)} streets, {sum(len(v.points) for v in voies)} house numbers), "
-        f"SHA-256 {sha256(BAN_FILE)}: review the diff, then update ban.BAN_SOURCE (name, edition, sha256)"
+        f"SHA-256 {sha256(BAN_FILE)}, and {BAN_STREETS_FILE} ({len(streets)} streets), SHA-256 "
+        f"{sha256(BAN_STREETS_FILE)}: review the diff, then update ban.BAN_SOURCE (name, edition, sha256, streets_sha256)"
     )
 
 
@@ -518,6 +526,13 @@ def build() -> None:
             f"wrote {path} ({path.stat().st_size // 1024} KiB): {len(data['sectors'])} sectors, {len(data['units'])} units, "
             f"{len(data['communes'])} communes, {len(data['streets'])} streets, {len(data['issues'])} issues"
         )
+
+    # Street list of the Île-de-France search (ban_streets.py), from the
+    # second BAN extract, checked like the first.
+    check_pdf(path=BAN_STREETS_FILE, expected=BAN_SOURCE["streets_sha256"], label="BAN streets")
+    text = streets_jsonl(rows=read_streets(BAN_STREETS_FILE), communes=table.entries)
+    STREETS_FILE.write_text(text, encoding="utf-8")
+    logger.info(f"wrote {STREETS_FILE} ({STREETS_FILE.stat().st_size // 1024} KiB): {text.count(chr(10))} street names")
 
 
 @cli.command("site-config")

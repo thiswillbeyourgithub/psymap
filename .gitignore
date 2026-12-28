@@ -3,6 +3,8 @@
 web/data.jsonl
 web/france.jsonl
 data/psycom-guides-sante-mentale/
+# Street list of the search, generated from the versioned BAN extract.
+web/streets-idf.jsonl
 # Deploy script for the author's own VPS only (see its header).
 deploy.sh
 # Local settings (umami analytics, see env.example): never committed.

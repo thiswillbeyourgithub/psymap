@@ -12,7 +12,18 @@ import gzip
 import csv
 
 from ban import BAN_SOURCE, MAX_SECTORS, Voie, approx_voies, ban_key, in_ranges, match_label, read_ban_csv
-from paths import BAN_FILE
+from ban_streets import read_streets, street_names, streets_jsonl, write_streets
+from paths import BAN_FILE, BAN_STREETS_FILE
+
+BAN_COLS = ["id", "numero", "nom_voie", "code_insee", "code_insee_ancienne_commune", "nom_ancienne_commune", "lon", "lat"]
+
+
+def write_ban_file(path, rows: list[list[str]]) -> None:
+    """A tiny BAN department file (`adresses-XX.csv.gz`) of BAN_COLS rows."""
+    with gzip.open(path, "wt", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, delimiter=";")
+        w.writerow(BAN_COLS)
+        w.writerows(rows)
 
 
 def by_core(voies: list[Voie]) -> dict:
@@ -84,26 +95,53 @@ def test_read_ban_csv_skips_former_communes(tmp_path):
     # Pierrefitte-sur-Seine (93059) is inside Saint-Denis (93066) since
     # 2025 but has its own sector and no street index: its addresses are
     # left out, else they would take the sector of Saint-Denis streets.
-    cols = ["id", "numero", "nom_voie", "code_insee", "code_insee_ancienne_commune", "lon", "lat"]
     rows = [
-        ["93066_0001_00002", "2", "Rue de Paris", "93066", "93066", "2.35", "48.93"],
-        ["93066_0001_00001", "1", "Rue de Paris", "93066", "", "2.35", "48.93"],
-        ["93066_0002_00001", "1", "Rue Gaëtan Bruyère", "93066", "93059", "2.36", "48.96"],
-        ["75117_0003_00001", "1", "Voie B/17", "75117", "", "2.31", "48.88"],
+        ["93066_0001_00002", "2", "Rue de Paris", "93066", "93066", "Saint-Denis", "2.35", "48.93"],
+        ["93066_0001_00001", "1", "Rue de Paris", "93066", "", "", "2.35", "48.93"],
+        ["93066_0002_00001", "1", "Rue Gaëtan Bruyère", "93066", "93059", "Pierrefitte-sur-Seine", "2.36", "48.96"],
+        ["75117_0003_00001", "1", "Voie B/17", "75117", "", "", "2.31", "48.88"],
     ]
     path = tmp_path / "adresses-93.csv.gz"
-    with gzip.open(path, "wt", encoding="utf-8", newline="") as f:
-        w = csv.writer(f, delimiter=";")
-        w.writerow(cols)
-        w.writerows(rows)
+    write_ban_file(path, rows)
     out = read_ban_csv(path=path, insee=frozenset({"93066", "75117"}))
     assert [(v.id, v.name, [n for n, *_ in v.points]) for v in out] == [("93066_0001", "Rue de Paris", [1, 2])]
 
 
+def test_street_list_keeps_every_commune_once(tmp_path):
+    # Every street of the file, one per commune whatever its number of
+    # addresses; a street of a former commune keeps the former name, and
+    # the build writes it only if the data file knows it as an alias.
+    rows = [
+        ["93070_0001_00002", "2", "Rue Albert Dhalenne", "93070", "", "", "2.33", "48.91"],
+        ["93070_0001_00004", "4", "Rue Albert Dhalenne", "93070", "93070", "Saint-Ouen-sur-Seine", "2.33", "48.91"],
+        ["93066_0001_00001", "1", "Rue Albert-Dhalenne", "93066", "", "", "2.35", "48.93"],
+        ["93066_0002_00001", "1", "Rue Gaëtan Bruyère", "93066", "93059", "Pierrefitte-sur-Seine", "2.36", "48.96"],
+        ["75117_0003_00001", "1", "Voie B/17", "75117", "", "", "2.31", "48.88"],
+    ]
+    path = tmp_path / "adresses-93.csv.gz"
+    write_ban_file(path, rows)
+    names = street_names(path)
+    assert names == {
+        ("93070", "Rue Albert Dhalenne", ""),
+        ("93066", "Rue Albert-Dhalenne", ""),
+        ("93066", "Rue Gaëtan Bruyère", "Pierrefitte-sur-Seine"),
+    }
+    extract = tmp_path / "ban-voies-idf.csv"
+    write_streets(rows=names, path=extract)
+    communes = [{"insee": "93070", "alias": []}, {"insee": "93066", "alias": ["Pierrefitte-sur-Seine"]}]
+    # The two spellings normalise alike: one line, both communes, the
+    # first spelling on a tie.
+    assert streets_jsonl(rows=read_streets(extract), communes=communes).splitlines() == [
+        '["Rue Albert Dhalenne","93066","93070"]',
+        '["Rue Gaëtan Bruyère","93066 Pierrefitte-sur-Seine"]',
+    ]
+
+
 def test_extract_matches_its_recorded_hash():
     # The build checks it too; a refreshed extract must come with its new
-    # BAN_SOURCE (fetch-ban prints the hash).
+    # BAN_SOURCE (fetch-ban prints the hashes).
     assert hashlib.sha256(BAN_FILE.read_bytes()).hexdigest() == BAN_SOURCE["sha256"]
+    assert hashlib.sha256(BAN_STREETS_FILE.read_bytes()).hexdigest() == BAN_SOURCE["streets_sha256"]
 
 
 def test_built_data_approximates_yvette_guilbert(data):

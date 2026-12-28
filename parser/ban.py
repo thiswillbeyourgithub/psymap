@@ -45,6 +45,9 @@ which BAN streets count as already indexed and where the index rows are,
 and a miss only costs a row its position (about 800 of the 7100 rows,
 mostly squares, bridges and promenades without house numbers).
 
+The same department files also give the street list of the search
+completion and suggestions (ban_streets.py).
+
 Developed with Claude Code.
 """
 
@@ -55,6 +58,7 @@ import gzip
 import math
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Iterator
 
 from communes import normalize_name
 
@@ -63,13 +67,15 @@ from communes import normalize_name
 # it on a map. "sha256" is the hash of paths.BAN_FILE, checked by the build
 # (the `fetch-ban` command prints the new one).
 BAN_SOURCE: dict[str, str] = {
-    "name": "Base Adresse Nationale (extrait du 14/12/2026)",
+    "name": "Base Adresse Nationale (extrait du 28/12/2026)",
     "title": "Base Adresse Nationale",
-    "edition": "2026-12-14",
+    "edition": "2026-12-28",
     "url": "https://adresse.data.gouv.fr/donnees-nationales",
     "link": "https://adresse.data.gouv.fr/base-adresse-nationale/{}",
     "at": "voie {}",
-    "sha256": "e4cafa7256ad0a1e0c06a5f47207a8e54384db7304fb91a5afebe2fe8a7effb7",
+    "sha256": "66992997a9c83d1bbe862a3a739b6ee7980821468579fdd6523ef1d991d9b591",
+    # Hash of paths.BAN_STREETS_FILE, written by the same `fetch-ban`.
+    "streets_sha256": "64a8e8ed52ad271cc013e07a738ea32d8fc74a6e3ac10dbbf80d06f6e4472ada",
 }
 
 # One file per department, refreshed weekly at the same URL (no dated
@@ -124,6 +130,19 @@ class Voie:
     points: list[tuple[int, float, float]]
 
 
+def ban_rows(path: Path) -> Iterator[dict[str, str]]:
+    """
+    The addresses of a downloaded BAN department file (`adresses-XX.csv.gz`,
+    ";"-separated, columns id, numero, rep, nom_voie, code_insee, lon,
+    lat...), minus the "Voie B/3"-like names (unnamed technical ways of
+    Paris): nobody types them.
+    """
+    with gzip.open(path, "rt", encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f, delimiter=";"):
+            if "/" not in r["nom_voie"]:
+                yield r
+
+
 def read_ban_csv(*, path: Path, insee: frozenset[str]) -> list[Voie]:
     """
     Streets of some communes from a BAN department file.
@@ -131,43 +150,40 @@ def read_ban_csv(*, path: Path, insee: frozenset[str]) -> list[Voie]:
     Parameters
     ----------
     path : Path
-        A downloaded `adresses-XX.csv.gz` (";"-separated, one address per
-        line, columns id, numero, rep, nom_voie, code_insee, lon, lat...).
+        A downloaded `adresses-XX.csv.gz` (ban_rows).
     insee : frozenset[str]
         INSEE codes of the communes to keep.
 
     Returns
     -------
     list[Voie]
-        Sorted by id. "Voie B/3"-like names (unnamed technical ways of
-        Paris) are skipped: nobody types them. So are the addresses of
-        former communes merged into a kept one. A number with several
+        Sorted by id. The addresses of former communes merged into a
+        kept one are skipped. A number with several
         suffixes ("12", "12 bis") keeps its first position.
     """
     voies: dict[str, Voie] = {}
     seen: set[tuple[str, int]] = set()
-    with gzip.open(path, "rt", encoding="utf-8", newline="") as f:
-        for r in csv.DictReader(f, delimiter=";"):
-            if r["code_insee"] not in insee or "/" in r["nom_voie"]:
-                continue
-            # The addresses of a former commune merged into a kept one (e.g.
-            # Pierrefitte-sur-Seine, code_insee_ancienne_commune 93059,
-            # inside Saint-Denis 93066 since 2025) are not covered by the
-            # street index of the current commune: the guide gives them
-            # their own sector (93G03), so the nearest Saint-Denis streets
-            # would give a wrong one. They are left out of the extract.
-            old = r.get("code_insee_ancienne_commune") or r["code_insee"]
-            if old != r["code_insee"]:
-                continue
-            # "75117_9987_00012_bis" -> "75117_9987": commune, street, then
-            # the number and its suffix.
-            vid = "_".join(r["id"].split("_")[:2])
-            n = int(r["numero"])
-            if (vid, n) in seen:
-                continue
-            seen.add((vid, n))
-            v = voies.setdefault(vid, Voie(id=vid, insee=r["code_insee"], name=r["nom_voie"], points=[]))
-            v.points.append((n, round(float(r["lon"]), 4), round(float(r["lat"]), 4)))
+    for r in ban_rows(path):
+        if r["code_insee"] not in insee:
+            continue
+        # The addresses of a former commune merged into a kept one (e.g.
+        # Pierrefitte-sur-Seine, code_insee_ancienne_commune 93059,
+        # inside Saint-Denis 93066 since 2025) are not covered by the
+        # street index of the current commune: the guide gives them
+        # their own sector (93G03), so the nearest Saint-Denis streets
+        # would give a wrong one. They are left out of the extract.
+        old = r.get("code_insee_ancienne_commune") or r["code_insee"]
+        if old != r["code_insee"]:
+            continue
+        # "75117_9987_00012_bis" -> "75117_9987": commune, street, then
+        # the number and its suffix.
+        vid = "_".join(r["id"].split("_")[:2])
+        n = int(r["numero"])
+        if (vid, n) in seen:
+            continue
+        seen.add((vid, n))
+        v = voies.setdefault(vid, Voie(id=vid, insee=r["code_insee"], name=r["nom_voie"], points=[]))
+        v.points.append((n, round(float(r["lon"]), 4), round(float(r["lat"]), 4)))
     for v in voies.values():
         v.points.sort()
     return [voies[k] for k in sorted(voies)]

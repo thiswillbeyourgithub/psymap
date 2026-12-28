@@ -29,6 +29,11 @@ BAN_FILE : Path
     the communes with a street index, for the approximate sectors of the
     streets missing from the index (ban.py, written by `build_data.py
     fetch-ban`).
+BAN_STREETS_FILE : Path
+    Versioned extract of the Base Adresse Nationale: every street of the
+    Île-de-France departments with its commune, for the completion and
+    suggestions of the search (ban_streets.py, written by `build_data.py
+    fetch-ban`).
 GEOCODE_FILE : Path
     Versioned table of the addresses of the structures with their GPS
     position from the BAN geocoder (geocode.py, written by `build_data.py
@@ -127,6 +132,9 @@ OUT_FILE : Path
 FRANCE_FILE : Path
     The generated data file of the other departments (ANAP map), same
     format, loaded by the app only in the zone "Toute la France".
+STREETS_FILE : Path
+    The generated street list of the Île-de-France search (ban_streets.py),
+    loaded by the app on the first search that needs it.
 """
 
 from pathlib import Path
@@ -138,6 +146,7 @@ ANAP_FILE = ROOT / "data" / "anap-zones.csv"
 ANAP_MOVES_FILE = ROOT / "data" / "anap-insee-moves.csv"
 ANAP_RESTORED_FILE = ROOT / "data" / "anap-insee-restored.csv"
 BAN_FILE = ROOT / "data" / "ban-voies.csv"
+BAN_STREETS_FILE = ROOT / "data" / "ban-voies-idf.csv"
 GEOCODE_FILE = ROOT / "data" / "geocoded-addresses.csv"
 GEOCODE_OVERRIDES_FILE = ROOT / "data" / "geocode-overrides.csv"
 FINESS_FILE = ROOT / "data" / "finess-cmp.csv"
@@ -168,6 +177,7 @@ WEB_DIR = ROOT / "web"
 CHANGELOG_DIR = ROOT / "docs" / "changelog"
 OUT_FILE = WEB_DIR / "data.jsonl"
 FRANCE_FILE = WEB_DIR / "france.jsonl"
+STREETS_FILE = WEB_DIR / "streets-idf.jsonl"
 
 
 def commune_tool_file(name: str) -> Path:
