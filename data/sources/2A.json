@@ -41,5 +41,15 @@
     "pinned": "archive",
     "sha256": "c21ef6e840433e5c8fafc1bea7dbb60d213ddf4f012e5eff4984fdcede9269fa",
     "file": "ch-castelluccio-psychiatrie-adulte-2026.html"
+  },
+  "sante-fr-cmp-enfants-u-laricciu-ajaccio": {
+    "note": "Santé.fr (ROR) page « Cmp enfants-cisa u laricciu » of the CH de Castelluccio, without sector code (2AI01 is the only child sector): « Imm chemin de trabacchina, 20090 Ajaccio », 04 95 10 61 12, the FINESS address and phone. The CH page of August 2026 gives the phone but no street. No Wayback capture.",
+    "name": "Fiche « Cmp enfants-cisa u laricciu », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CMP enfants U Laricciu, Ajaccio",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ajaccio/cmp-enfants-cisa-u-laricciu",
+    "archive_pending": true,
+    "sha256": "a7b1a0d5800fefcf72ad76506c222733d55795e0b472a9415cb108e608e867a1",
+    "file": "sante-fr-cmp-enfants-u-laricciu-ajaccio-2026.html"
   }
 }
