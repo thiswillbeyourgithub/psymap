@@ -347,7 +347,7 @@
     "file": "epsm-quimper-plaquette-pea-2022.pdf"
   },
   "epsm-quimper-plaquette-cmp-2026": {
-    "doc": "epsm-quimper-plaquette-cmp-2026, epsm-quimper-plaquette-pea-2025: commune_checks.py (Finistère, leaflets of the adult CMPs, February 2026, and of the child pole, June 2025, of EPSM du Finistère Sud, p. 4: map whose commune names are text and whose colour gives the CMP, lecture visuelle; CMP Antonin Artaud « G10 (P2) », CMP Roger Gentis « G11 (P3) », CMPI Quimper 3 in 29I05; data/commune-checks.csv).",
+    "doc": "epsm-quimper-plaquette-cmp-2026, epsm-quimper-plaquette-pea-2025: commune_checks.py (Finistère, leaflets of the adult CMPs, February 2026, and of the child pole, June 2025, of EPSM du Finistère Sud, p. 4: map whose commune names are text and whose colour gives the CMP, lecture visuelle; CMP Antonin Artaud « G10 (P2) », CMP Roger Gentis « G11 (P3) », Kerlaz in the colour of the CMP Douarnenez/Audierne (29G09), CMPI Quimper 3 in 29I05; data/commune-checks.csv).",
     "name": "Plaquette « Pôle de psychiatrie de l'adulte, CMP », EPSM du Finistère Sud, février 2026",
     "title": "EPSM du Finistère Sud, plaquette des CMP adultes",
     "edition": "février 2026",
