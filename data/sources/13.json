@@ -797,5 +797,17 @@
     "sha256": "16e69e166c82a03a117fbf6702e247418a09de9d71a0c1ba5048d4cfe859001a",
     "file": "cglpl-ch-martigues-psychiatrie-2020.pdf",
     "append": true
+  },
+  "montperrin-carte-pea": {
+    "doc": "montperrin-carte-pea: commune_checks.py (Bouches-du-Rhône children, map image of the page « Zone de desserte » of the CH Montperrin, whose coloured zone of each CMP gives its communes, lu sur la carte: Rognes in the zone of the CMP de Lambesc (13I09), La Fare-les-Oliviers and Velaux in that of the CMP La Boétie at Berre (13I07); an image, so scanned and page 0; data/commune-checks.csv).",
+    "name": "Carte des secteurs de psychiatrie de l'enfant et de l'adolescent de la zone de desserte du CH Montperrin, consultée en décembre 2026",
+    "title": "CH Montperrin, carte de la zone de desserte enfants",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-montperrin.fr/PublishingImages/Pages/Page%20de%20contenu%20publique/Centre-hospitalier-psychiatrique-montperrin-zone-de-desserte/carte1.png",
+    "archive": "https://web.archive.org/web/20240212113219id_/https://www.ch-montperrin.fr/PublishingImages/Pages/Page%20de%20contenu%20publique/Centre-hospitalier-psychiatrique-montperrin-zone-de-desserte/carte1.png",
+    "pinned": "archive",
+    "scanned": true,
+    "sha256": "3e90520b0cd0cd26ff0e93f75be6b19c8fe3c40b8a44ec12b52b8e8b91468bb3",
+    "file": "montperrin-carte-pea-2026.png"
   }
 }
