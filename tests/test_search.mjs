@@ -503,6 +503,14 @@ test("isHospitalUnit: list C full-time units appear on each of their sectors", (
   assert.ok(france.sectors["89G01"].st.some((x) => isHospitalUnit(x.n) && /Henri Ey/.test(x.n) && /Sens/.test(x.a)));
 });
 
+// Each [code, unit name regex, address regex] case: the sector lists a
+// full-time unit whose name and address match.
+function assertHospitalUnits(cases) {
+  for (const [code, name, address] of cases) {
+    assert.ok(france.sectors[code].st.some((x) => isHospitalUnit(x.n) && name.test(x.n) && address.test(x.a)), `${code} ${name}`);
+  }
+}
+
 test("isHospitalUnit: list D full-time units appear on each of their sectors", () => {
   // [code, unit name, address]: shared units on every sector they serve
   // (Clinique Marguerite Duras of the CH du Gers, Le Pech of the CH de
@@ -517,9 +525,7 @@ test("isHospitalUnit: list D full-time units appear on each of their sectors", (
     ["86G01", /Mirandes/, /Poitiers/],
     ...["86I01", "86I02"].map((code) => [code, /soins et d'orientation/, /Tony Lainé/]),
   ];
-  for (const [code, name, address] of cases) {
-    assert.ok(france.sectors[code].st.some((x) => isHospitalUnit(x.n) && name.test(x.n) && address.test(x.a)), `${code} ${name}`);
-  }
+  assertHospitalUnits(cases);
 });
 
 test("isHospitalUnit: list E full-time units appear on each of their sectors", () => {
@@ -538,7 +544,60 @@ test("isHospitalUnit: list E full-time units appear on each of their sectors", (
     ...["99I01", "99I02", "99I03", "99I04", "99I05"].map((code) => [code, /Vanille/, /Grand Pourpier/]),
     ...["99G04", "99G05"].map((code) => [code, /LAGON/, /Pavillon 5/]),
   ];
-  for (const [code, name, address] of cases) {
-    assert.ok(france.sectors[code].st.some((x) => isHospitalUnit(x.n) && name.test(x.n) && address.test(x.a)), `${code} ${name}`);
-  }
+  assertHospitalUnits(cases);
+});
+
+test("isHospitalUnit: list F full-time units appear on each of their sectors", () => {
+  // [code, unit name, address]: one unit per sector, shared units on every
+  // sector they serve (Saintes, Forez, Charcot, EPSM Morbihan, URHEA, Dieppe
+  // UFI, Pierre Janet services, Equinoxe, Vauclaire UHA, Tremplin).
+  const each = (codes, name, address) => codes.map((code) => [code, name, address]);
+  const cases = [
+    ["01G01", /Epidaure/, /Bourg-en-Bresse/],
+    ["01G02", /Charmilles/, /Bourg-en-Bresse/],
+    ["01G03", /Chamoise/, /Bourg-en-Bresse/],
+    ["01G04", /Colombier/, /Bourg-en-Bresse/],
+    ["01I01", /US Ados/, /Bourg-en-Bresse/],
+    ["15G01", /Laborit/, /Aurillac/],
+    ["15G02", /Broussais/, /Aurillac/],
+    ["15G03", /Sophia/, /Volzac/],
+    ["17G01", /Anne Forestier/, /Marius Lacroix/],
+    ["17G02", /Marchand 1/, /Marius Lacroix/],
+    ["17G03", /Pierre Loti/, /Marius Lacroix/],
+    ...each(["17G04", "17G05"], /Unité A/, /Saintes/),
+    ["17G06", /Tosquelles/, /Vitaterne/],
+    ["17G07", /Les Chênes/, /Vitaterne/],
+    ["24G04", /Hospitalisation libre/, /Périgueux/],
+    ["24G05", /Sarlat/, /Sarlat-la-Canéda/],
+    ...each(["24I01", "24I02"], /Vauclaire/, /Bergerac/),
+    ["42G01", /secteur 1/, /Roanne/],
+    ["42G02", /secteur 2/, /Roanne/],
+    ...each(["42G03", "42G04"], /co-secteur A/, /Montbrison/),
+    ["42G05", /UA2/, /Saint-Priest-en-Jarez/],
+    ["42G06", /UA4/, /Saint-Priest-en-Jarez/],
+    ["42G07", /UA3/, /Saint-Priest-en-Jarez/],
+    ["42G08", /UA1/, /Saint-Priest-en-Jarez/],
+    ...each(["42I03", "42I04"], /UMPA/, /Hôpital Nord/),
+    ...each(["56G01", "56G02", "56G03"], /Pussin/, /Caudan/),
+    ...each(["56G04", "56G06", "56G07"], /Les Sources/, /56890/),
+    ...each(["56G05", "56G08"], /Triskell/, /56890/),
+    ["56G09", /Frida Kahlo/, /CHCB/],
+    ["56I01", /UHEA/, /Caudan/],
+    ...each(["56I02", "56I03"], /CPPA/, /Vannes/),
+    ["76G01", /Flaubert/, /Rouvray/],
+    ["76G02", /Daumezon 1/, /Rouvray/],
+    ["76G04", /Nerval/, /Rouvray/],
+    ["76G05", /Maupassant/, /Rouvray/],
+    ["76G08", /Verlaine/, /Rouvray/],
+    ...each(["76G11", "76G12"], /UFI/, /Dieppe/),
+    ...each(["76G13", "76G15"], /Alizé/, /Tourneville/),
+    ...each(["76G14", "76G16"], /Boréal/, /Tourneville/),
+    ...each(["76I01", "76I02", "76I03"], /URHEA/, /Rouvray/),
+    ...each(["76I05", "76I06", "76I07"], /Equinoxe/, /Havre/),
+    ["88G02", /Chopin/, /Mirecourt/],
+    ["88G04", /Artaud/, /Mirecourt/],
+    ["88G05", /Apollinaire/, /Mirecourt/],
+    ...each(["88I01", "88I02"], /Tremplin/, /Mirecourt/),
+  ];
+  assertHospitalUnits(cases);
 });
