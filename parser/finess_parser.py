@@ -210,6 +210,10 @@ FINESS_SOURCE: dict[str, str] = {
 # Louis de Broglie in Nantes, with the phone the MDPH 44 gave for the Orvault
 # CMPEA, and the EPSYLAN "Où consulter" page lists no Orvault site: "" drops
 # "CMPEA ORVAULT" (44I05, 36 rue Jules Verne, no phone).
+# The FHF directory card of FINESS 190009944 (November 2026) puts the
+# "Hôpital de jour séquentiel (Corrèze)", a CATTP of the CH de Brive (19I01),
+# at 2 rue des Charrons, transcribed under 19I01: "" drops "CATTP DE
+# CORREZE" (deduced 19G01 and 19I01, lieu-dit la Queyrie).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -274,6 +278,7 @@ SECTORS: dict[str, str] = {
     "310038039": "",
     "360009773": "",
     "440064103": "",
+    "190009944": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

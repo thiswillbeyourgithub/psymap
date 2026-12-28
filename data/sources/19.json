@@ -105,5 +105,18 @@
     "pinned": "archive",
     "sha256": "19764646f4b51fb3b72a29aa5cd3a0341ff75ee6628a6c8f6dc82d89d7c426c0",
     "file": "ptsm-limousin-diagnostic-2020.pdf"
+  },
+  "fhf-ch-brive-hdj-correze": {
+    "doc": "fhf-ch-brive-hdj-correze: transcribed_cmps.py (Corrèze, web page, keep_finess).",
+    "note": "Annuaire des établissements of the Fédération hospitalière de France (fiche updated November 2026), archived by Save Page Now: FINESS 190009944, « Hôpital de jour séquentiel (Corrèze) », category CATTP, depending on the CH de Brive, 2 rue des Charrons in Corrèze. The CH de Brive holds 19I01, the only child intersector of the department (Corrèze commune is 19G01 for adults, CH de Tulle). FINESS units kept (keep_finess).",
+    "name": "Fiche « Hôpital de jour séquentiel (Corrèze) » de l'annuaire des établissements de la FHF, novembre 2026",
+    "title": "Annuaire FHF, Hôpital de jour séquentiel (Corrèze)",
+    "edition": "novembre 2026",
+    "url": "https://etablissements.fhf.fr/annuaire/establishment/structure440-establishment597",
+    "archive": "https://web.archive.org/web/20261228040405id_/https://etablissements.fhf.fr/annuaire/establishment/structure440-establishment597",
+    "pinned": "archive",
+    "sha256": "aea1d466efba4d1d398eff91f891d4f00cdb9a38d067d02967ea18db15fac205",
+    "file": "fhf-ch-brive-hdj-correze-2026.html",
+    "keep_finess": true
   }
 }
