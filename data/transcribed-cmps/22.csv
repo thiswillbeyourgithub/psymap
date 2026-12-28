@@ -30,3 +30,8 @@ fbs-cmpea-guingamp-22i01,0,22I01,CMPEA de Guingamp,13 Chemin des Capucins - Park
 fbs-cmpea-lannion-22i01,0,22I01,CMPEA de Lannion (Centre Françoise Dolto),3 rue Charles Gerhardt 22300 Lannion,02 96 14 19 14,
 fbs-cmpea-paimpol-22i01,0,22I01,CMPEA de Paimpol,"39, rue du Général Leclerc 22500 Paimpol",02 96 20 07 61,
 sante-fr-ch-bon-sauveur-cmp-adultes-paimpol-22g03,0,22G03,CMP adultes de Paimpol (Fondation Bon Sauveur de Bégard),"11 Rue du 18 Juin, 22500 Paimpol",02 96 55 37 40,"Fiche du site de Paimpol, sans secteur ; la fiche du CMP, titrée « 22G03 », donne l'adresse de Bégard."
+sante-fr-hc-saint-luc-22g01,0,22G01,"Unité d'accueil Saint-Luc, hospitalisation complète en psychiatrie adulte (Fondation Bon Sauveur, Bégard)","1 Rue du Bon Sauveur, 22140 Bégard",02 96 45 20 10,
+sante-fr-hc-ker-avel-22g02,0,22G02,"Unité Ker Avel, hospitalisation complète en psychiatrie adulte (Fondation Bon Sauveur, Bégard)","1 Rue du Bon Sauveur, 22140 Bégard",02 96 45 20 10,
+cglpl-bon-sauveur-begard-2017,11,22G01,"Unité d'hospitalisation sans consentement Sainte-Camille (Fondation Bon Sauveur, Bégard)",1 rue du Bon Sauveur à Bégard,,"Unité commune aux secteurs 22G01, 22G02 et 22G03."
+cglpl-bon-sauveur-begard-2017,11,22G02,"Unité d'hospitalisation sans consentement Sainte-Camille (Fondation Bon Sauveur, Bégard)",1 rue du Bon Sauveur à Bégard,,"Unité commune aux secteurs 22G01, 22G02 et 22G03."
+cglpl-bon-sauveur-begard-2017,11,22G03,"Unité d'hospitalisation sans consentement Sainte-Camille (Fondation Bon Sauveur, Bégard)",1 rue du Bon Sauveur à Bégard,,"Unité commune aux secteurs 22G01, 22G02 et 22G03."

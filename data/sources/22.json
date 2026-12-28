@@ -263,5 +263,38 @@
     "pinned": "archive",
     "sha256": "6f014e09f0016b2645283f560e6c2572b0de626df36ead50777fbb85d9a57bb2",
     "file": "fbs-cmp-zones-2020.pdf"
+  },
+  "sante-fr-hc-saint-luc-22g01": {
+    "note": "Santé.fr (ROR) page of the full-time adult unit Saint-Luc of the CH Bon Sauveur in Bégard, sector code 22G01 in its title. The phone it gives for the unit is the hospital switchboard. No Santé.fr page ties Saint-Luc to 22G03. Appended to the sector's structures.",
+    "name": "Fiche « HC psychiatrie adulte Saint-Luc 22G01 », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, HC psychiatrie adulte Saint-Luc (22G01)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/begard/ch-bon-sauveur-begard/hc-psychiatrie-adulte-saint-luc-22g01",
+    "archive_pending": true,
+    "sha256": "855daff75a522ea77e94717c1f04c9950198fdc3b008c588873e2aedf8d9b6c6",
+    "file": "sante-fr-hc-saint-luc-22g01-2026.html",
+    "append": true
+  },
+  "sante-fr-hc-ker-avel-22g02": {
+    "note": "Santé.fr (ROR) page of the full-time adult unit Ker Avel of the CH Bon Sauveur in Bégard, sector code 22G02 in its title. The phone it gives for the unit is the hospital switchboard. Appended to the sector's structures.",
+    "name": "Fiche « HC psychiatrie adulte Ker Avel 22G02 », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, HC psychiatrie adulte Ker Avel (22G02)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/begard/ch-bon-sauveur-begard/hc-psychiatrie-adulte-ker-avel-22g02",
+    "archive_pending": true,
+    "sha256": "25dead0055fc4eb07650e52d599381f7fccada2e6958d553f31521f912000b78",
+    "file": "sante-fr-hc-ker-avel-22g02-2026.html",
+    "append": true
+  },
+  "cglpl-bon-sauveur-begard-2017": {
+    "note": "CGLPL report on the CH Bon Sauveur in Bégard (visit of 6 to 10 March 2017, PDF of November 2018). Page 11: address. Page 13: the hospital holds the adult sectors 22G01, 22G02 and 22G03. Page 15: the closed unit Sainte-Camille (soins sans consentement) is intersectoral, unlike the other units. No phone is printed for the unit. Les Glycines (gerontopsychiatry, future uncertain in 2017) is left out. Appended to the sectors' structures.",
+    "name": "« Rapport de visite : Centre hospitalier de Bégard, Fondation Bon Sauveur (Côtes-d'Armor) », CGLPL, novembre 2018 (visite de mars 2017)",
+    "title": "CGLPL, CH Bon Sauveur de Bégard, visite de 2017",
+    "edition": "novembre 2018",
+    "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-hospitalier-de-la-fondation-bon-sauveur-a-begard-cotes-darmor.pdf",
+    "archive_pending": true,
+    "sha256": "d4e5624143f7d4b5c966df6680b2ce6ba800c36aab2ef63e75907a209feefa54",
+    "file": "cglpl-bon-sauveur-begard-2017.pdf",
+    "append": true
   }
 }

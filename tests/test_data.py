@@ -20,6 +20,7 @@ import pytest
 
 from commune_documents import COMMUNE_TOOLS, read_check_rows
 from departments import sector_dept
+from finess_parser import is_hospital_unit
 from pdf_sources import PDF_SOURCES
 from transcribed_cmps import read_transcribed_cmps
 
@@ -587,8 +588,8 @@ def test_mgen_pages_replace_the_guide(data: dict) -> None:
 def test_sante_fr_fiche_confirms_the_paimpol_leaflet(france: dict) -> None:
     """The appended Santé.fr fiche of 22G03 matches the CMP of the 2020 Bon
     Sauveur leaflet, which stays single and cites it, while Saint-Quay keeps
-    its own leaflet."""
-    st = france["sectors"]["22G03"]["st"]
+    its own leaflet (the full-time units appended after them are left out)."""
+    st = [s for s in france["sectors"]["22G03"]["st"] if not is_hospital_unit(s["n"])]
     assert [(s["n"], s.get("g")) for s in st] == [("CMP de Paimpol", "sante-fr-ch-bon-sauveur-cmp-adultes-paimpol-22g03"),
                                                  ("CMP de Saint-Quay-Portrieux", "bon-sauveur-cmp-saint-quay")]
 
