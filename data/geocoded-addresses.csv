@@ -2955,6 +2955,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 79,"29, rue des Seillons - 79110 Chef-Boutonne",46.10749,-0.06507,0.89,housenumber,Rue des Seillon,79110,Chef-Boutonne,Chef-Boutonne,79083
 79,3 impasse de la Recouvrance - 79000 Niort,46.33462,-0.47562,0.91,street,Impasse de la Recouvrance,79000,Niort,,79191
 79,"40 avenue Charles-de-Gaulle, 79000 Niort",46.31556,-0.45852,0.97,housenumber,Avenue Charles de Gaulle,79000,Niort,,79191
+79,"40 avenue Charles-de-Gaulle, BP 70600, 79021 Niort Cedex",46.31556,-0.45852,0.83,housenumber,Avenue Charles de Gaulle,79000,Niort,,79191
 79,"40, avenue Charles-de-Gaulle 79000 Niort",46.31556,-0.45852,0.97,housenumber,Avenue Charles de Gaulle,79000,Niort,,79191
 79,"5 ter, rue St Pierre - 79500 Melle",46.22423,-0.14650,0.75,housenumber,Rue Saint-pierre,79500,Melle,Melle,79174
 79,7 rue Jean Mermoz 79300 Bressuire,46.85193,-0.47236,0.96,housenumber,Rue Jean Mermoz,79300,Bressuire,Saint-Porchaire,79049

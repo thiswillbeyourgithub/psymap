@@ -105,5 +105,16 @@
     "sha256": "837ade7d04169bbb09141b0f693b1823fc04134fd26a32e11f7db984300f13ca",
     "file": "chnds-livret-accueil-psychiatrie-2025-12.pdf",
     "append": true
+  },
+  "ch-niort-psychiatrie-prise-en-charge": {
+    "note": "Deux-Sèvres, CH de Niort mental health inpatient page « Prise en charge » as of December 2026: the adolescent unit is on the main site, avenue Charles-de-Gaulle. It is the only child psychiatry inpatient unit of the CH de Niort, which holds the southern child sector 79I01: the PTSM 79 diagnosis (March 2019, p. 32) gives it 9 full-time beds (« UFA admission hospitalisation complète ») and the CH organigram of January 2026 lists it as « Pédo-Psy Adolescents Hos ».",
+    "name": "Page « Prise en charge » (hospitalisation en santé mentale), CH de Niort, consultée en décembre 2026",
+    "title": "CH de Niort, hospitalisation en santé mentale, prise en charge",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-niort.fr/patients-residents-et-accompagnants/hospitalisation/hospitalisation-en-sante-mentale/prise-en-charge",
+    "archive_pending": true,
+    "sha256": "cd36fb02d0fe78073295d19ec1dedc4670940aec745fa860a94063f05a8c98dc",
+    "file": "ch-niort-psychiatrie-prise-en-charge-2026-12.html",
+    "append": true
   }
 }
