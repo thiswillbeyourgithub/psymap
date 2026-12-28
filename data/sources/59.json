@@ -452,5 +452,16 @@
     "sha256": "94e4f35258c5f0934e1fb509fd8cc0b8c61fb74f4e51989033adb018f26f259f",
     "file": "ch-denain-usad-2026.html",
     "append": true
+  },
+  "ch-cambrai-psychiatrie-hospitalisation": {
+    "note": "Nord, CH de Cambrai adult psychiatry inpatient page as of December 2026: the hospital runs the 3 general psychiatry sectors of the arrondissement (59G35, 59G36, 59G37 in the ANAP and F2RSM data) and lists its full-time units with their phones. The anxiety-depression unit USAD is kept; the intensive care unit USIP and the rehabilitation unit URPS are skipped.",
+    "name": "Page « Hospitalisation » du service de psychiatrie, CH de Cambrai, consultée en décembre 2026",
+    "title": "CH de Cambrai, psychiatrie, hospitalisation",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-cambrai.fr/3-psychiatrie.html",
+    "archive_pending": true,
+    "sha256": "a678135d5796b794b7404b909fb6a94d41ba70dae2aeab595d8eb412d4436f22",
+    "file": "ch-cambrai-psychiatrie-hospitalisation-2026.html",
+    "append": true
   }
 }

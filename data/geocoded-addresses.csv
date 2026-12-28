@@ -1644,6 +1644,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"46, rue du rivage, 59190 Hazebrouck",50.72102,2.53893,0.97,housenumber,Rue du Rivage,59190,Hazebrouck,,59295
 59,"49, rue Carnot - BP 55, 59820 Gravelines",50.98628,2.12954,0.97,housenumber,Rue Carnot,59820,Gravelines,,59273
 59,"50, avenue des Bains, 59140 Dunkerque",51.04430,2.38476,0.98,housenumber,Avenue des Bains,59140,Dunkerque,Dunkerque,59183
+59,"516 avenue de Paris, 59400 Cambrai",50.16655,3.22918,0.98,housenumber,Avenue de Paris,59400,Cambrai,,59122
 59,"52, place du 11 novembre, 59286 Roost-Warendin",50.41715,3.09217,0.86,housenumber,Place du 11 Novembre 1918,59286,Roost-Warendin,,59509
 59,"55, avenue Saint-Maur, 59110 La Madeleine",50.65244,3.08099,0.97,housenumber,Avenue Saint-Maur,59110,La Madeleine,,59368
 59,"55, rue de Lille, 59100 Roubaix",50.68648,3.17084,0.98,housenumber,Rue de Lille,59100,Roubaix,,59512
