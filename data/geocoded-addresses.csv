@@ -1019,6 +1019,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 37,Espace de la Chevalerie - 114-116 Avenue MAGINOT - 37100 TOURS,47.41567,0.68879,0.75,housenumber,Avenue André Maginot,37100,Tours,,37261
 37,Espace de la Chevalerie - 114-116 Avenue Maginot - 37100 Tours,47.41567,0.68879,0.75,housenumber,Avenue André Maginot,37100,Tours,,37261
 37,"Place de la Liberation, 37150 Bléré",47.32776,0.99120,0.96,street,Place de la Libération,37150,Bléré,,37027
+37,Route départementale 751 - 37500 Saint-Benoît-La-Forêt,47.22240,0.31993,0.65,street,Route de la Parenterie,37500,Saint-Benoît-la-Forêt,,37210
 37,"Rue de la Foulerie, Château-Renault",47.58950,0.90998,0.95,street,Rue de la Foulerie,37110,Château-Renault,,37063
 37,"Rue des Ursulines, Amboise",47.40595,0.98105,0.96,street,Rue des Ursulines,37400,Amboise,,37003
 37,"rue des Ursulines, 37403 AMBOISE cedex",47.40595,0.98105,0.84,street,Rue des Ursulines,37400,Amboise,,37003

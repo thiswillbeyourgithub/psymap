@@ -161,5 +161,16 @@
     "sha256": "f8b06863f71f1c117907156a61271d1fd792538d9016afd201ccc352d9a9c34f",
     "file": "chu-tours-hospitalisation-complete-2026.html",
     "append": true
+  },
+  "ch-chinon-unites-australe-boreale": {
+    "note": "Indre-et-Loire, CH du Chinonais adult full-time units Australe and Boréale (34 beds) at the hôpital François Rabelais, for the cantons of Azay-le-Rideau, Bourgueil, Chinon, L'Île-Bouchard, Richelieu and Sainte-Maure-de-Touraine: 37G05, only adult sector of the CH.",
+    "name": "Page « Service d’hospitalisation, unités Australe & Boréale, hôpital François Rabelais », CH du Chinonais, consultée en décembre 2026",
+    "title": "CH du Chinonais, unités d’hospitalisation Australe et Boréale",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-chinon.fr/service-d-hospitalisation-unites-a-b-hopital-francois-rabelais.html",
+    "archive_pending": true,
+    "sha256": "2024f6f8b0b42cf052279793a1894de2aba81cd7616a9d931a9b553492a6cfe5",
+    "file": "ch-chinon-unites-australe-boreale-2026.html",
+    "append": true
   }
 }
