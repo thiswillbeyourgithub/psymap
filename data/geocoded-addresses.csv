@@ -2106,6 +2106,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 73,"61, rue Grenette - 73600 MOUTIERS",45.48428,6.53305,0.95,housenumber,Rue Grenette,73600,Moûtiers,,73181
 73,"94, rue Antoine BORREL 73800 MONTMELIAN",45.50047,6.05560,0.88,street,Rue Antoine Borrel,73800,Montmélian,,73171
 73,"94, rue Antoine Borrel 73800 MONTMELIAN",45.50047,6.05560,0.88,street,Rue Antoine Borrel,73800,Montmélian,,73171
+73,BP 41126 73011 CHAMBERY Cedex,45.58322,5.90930,0.61,municipality,,73000,Chambéry,,73065
+73,BP 41126 Bassens - 73011 CHAMBERY Cedex,45.57005,5.93185,0.54,street,Avenue de Bassens,73000,Chambéry,,73065
+73,BP 41126 Bassens 73011 CHAMBERY Cedex,45.57005,5.93185,0.54,street,Avenue de Bassens,73000,Chambéry,,73065
 74,1 avenue de Larringes 74500 Évian-les-Bains,46.39909,6.58536,0.96,housenumber,Avenue De Larringes,74500,Évian-les-Bains,,74119
 74,"1 bis, boulevard du Fier, Annecy",45.91323,6.11394,0.88,housenumber,Boulevard du Fier,74000,Annecy,Annecy,74010
 74,1 rue de la Forêt - 74150 Rumilly,45.86504,5.93633,0.95,housenumber,Rue de la Forêt,74150,Rumilly,,74225

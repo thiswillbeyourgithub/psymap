@@ -275,5 +275,16 @@
     "archive_pending": true,
     "sha256": "aa7c29a8381eaac51c8a2edbea60358537170dcd15832cb4163c69584e84732c",
     "file": "chs-savoie-plaquette-chambery-le-haut-adultes-2026.pdf"
+  },
+  "chs-savoie-hospitalisation-2026": {
+    "note": "CHS de la Savoie page « Hospitalisation » as of December 2026: it lists the full-time units of the Bassens site with their phones but no sector. The sectors come from the CGLPL report of the second visit of the CHS (May-June 2021, published October 2024, https://www.cglpl.fr/app/uploads/2024/10/rapport-de-la-deuxieme-visite-du-centre-hospitalier-specialise-de-la-savoie-a-chambery-savoie.pdf, p.15): 73G01 Ey (and Lambert), 73G02 Bachelard and Pinel, 73G03 Tosquelles (and Pussin), 73G04 Racamier, 73G05 (Tarentaise) Belledonne, and one departmental unit for adolescents. Lambert and Pussin are no longer listed; Belledonne is not put on 73G06, the other Tarentaise code of the repo, since the report gives Tarentaise the single code 73G05.",
+    "name": "Page « Hospitalisation », CHS de la Savoie, consultée en décembre 2026",
+    "title": "CHS de la Savoie, hospitalisation",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chs-savoie.fr/hospitalisation-au-chs/",
+    "archive_pending": true,
+    "sha256": "8dbf02d6c6f53a51104d474dd8399ed8629bb53da4b45a1a645505c1cb7551fb",
+    "file": "chs-savoie-hospitalisation-2026.html",
+    "append": true
   }
 }
