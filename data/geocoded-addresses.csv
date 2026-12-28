@@ -478,7 +478,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 17,2 rue du pressoir 17310 St-Pierre-d ‘Oléron,45.94500,-1.30626,0.86,housenumber,Rue du Pressoir,17310,Saint-Pierre-d'Oléron,,17385
 17,208 rue Marius Lacroix 17000 La Rochelle,46.17451,-1.14235,0.89,street,Rue Marius Lacroix,17000,La Rochelle,,17300
 17,208 rue Marius Lacroix BP517 17022 La Rochelle Cedex 1,46.17451,-1.14235,0.76,street,Rue Marius Lacroix,17000,La Rochelle,,17300
+17,"208, rue Marius Lacroix 17000 La Rochelle",46.17451,-1.14235,0.89,street,Rue Marius Lacroix,17000,La Rochelle,,17300
 17,21 rue de l'Alma - 17100 Saintes,45.74528,-0.65155,0.97,housenumber,Rue de l'Alma,17100,Saintes,,17415
+17,21 rue de l’Alma 17100 Saintes,45.74528,-0.65155,0.97,housenumber,Rue de l'Alma,17100,Saintes,,17415
 17,28-30 rue de Vassiac 17270 MONTGUYON,45.21794,-0.18608,0.88,housenumber,Rue de Vassiac,17270,Montguyon,,17241
 17,"34D, rue Thiers 17600 SAUJON",45.66971,-0.92318,0.97,housenumber,Rue Thiers,17600,Saujon,,17421
 17,"35, avenue du Général de Gaulle 17230 Marans",46.30501,-0.98794,0.96,housenumber,Avenue du Général de Gaulle,17230,Marans,,17218
@@ -490,7 +492,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 17,"7, allées des combes 17440 Aytré",46.13586,-1.10408,0.87,housenumber,Allée des Combes,17440,Aytré,,17028
 17,7A rue de la Source 17530 ARVERT,45.74336,-1.12084,0.95,housenumber,Rue de la Source,17530,Arvert,,17021
 17,"9, av. du Maréchal Leclerc 17320 Marennes",45.82058,-1.09934,0.84,housenumber,Avenue du Maréchal Leclerc,17320,Marennes-Hiers-Brouage,Marennes,17219
+17,Boulevard Ambroise Paré 17100 Saintes,45.74678,-0.65610,0.96,street,Boulevard Ambroise Pare,17100,Saintes,,17415
 17,"CH Béligon – 01, avenue de Béligon 17300 Rochefort",45.96613,-0.96087,0.94,housenumber,Avenue de Beligon,17300,Rochefort,,17299
+17,Domaine des Fossés 17500 Saint-Martial-de-Vitaterne,45.45856,-0.43750,0.94,street,Domaine des Fossés,17500,Saint-Martial-de-Vitaterne,,17363
 17,"R de l’eglise - presbytere, 17210 Orignolles",45.23088,-0.23328,0.63,street,Rue du Presbytère,17210,Orignolles,,17269
 17,rue de Cariñena 17310 Saint-Pierre-d’Oléron,45.94265,-1.30501,0.96,street,Rue de Carinena,17310,Saint-Pierre-d'Oléron,,17385
 17,rue du Dr Roux 17320 Marennes,45.82363,-1.09781,0.77,street,Rue du Docteur Roux,17320,Marennes-Hiers-Brouage,Marennes,17219
