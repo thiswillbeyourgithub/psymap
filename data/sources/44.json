@@ -296,7 +296,7 @@
   },
   "chsn-pole-e-psychiatrie-2019": {
     "doc": "chsn-*: commune_checks.py (Pôle E page) and transcribed_cmps.py (sector page, keep_finess).",
-    "note": "CH de Saint-Nazaire pages of its adult psychiatry pole, 2019 Wayback captures (the current site no longer has them). The CH numbers its adult sectors 1 to 3 (FHF fiches: 1 Brière, 2 Presqu'île, 3 Estuaire Côte de Jade), no code: sector 3 is 44G15, the ANAP sector of its CMP L'Horizon (Saint-Michel-Chef-Chef), so the Pôle E page puts Trignac and Montoir-de-Bretagne in 44G15. Its other areas (Brière, Presqu'île Guérandaise, Côte de Jade) are zones, not lists: left out. The sector 1 page gives the intersectoral CMP Le Sémaphore (sectors 1 to 3), absent from the FHF fiches.",
+    "note": "CH de Saint-Nazaire pages of its adult psychiatry pole, 2019 Wayback captures (the current site no longer has them). The CH numbers its adult sectors 1 to 3 (FHF fiches: 1 Brière, 2 Presqu'île, 3 Estuaire Côte de Jade), no code: sector 3 is 44G15, the ANAP sector of its CMP L'Horizon (Saint-Michel-Chef-Chef), so the Pôle E page puts Trignac and Montoir-de-Bretagne in 44G15. Its other areas (Brière, Presqu'île Guérandaise, Côte de Jade) are zones, not lists: left out. The sector 1 page gives the intersectoral CMP Le Sémaphore (sectors 1 to 3), absent from the FHF fiches. The Pôle E page names the pole's intersectoral crisis unit (UNIC) at the Cité sanitaire, listed in the three sectors (appended to their structures); the admission units it gives are unnamed and, per the CGLPL (2025), now two intersectoral units A and B, left out.",
     "name": "Page « Pôle E » (psychiatrie adulte), CH de Saint-Nazaire, juin 2019",
     "title": "CH de Saint-Nazaire, Pôle E",
     "edition": "juin 2019",
@@ -304,7 +304,8 @@
     "archive": "https://web.archive.org/web/20190629124832id_/https://www.hopital-saintnazaire.fr/activites-medicales/pole-e-psychiatrie.html",
     "pinned": "archive",
     "sha256": "29c58031c9611743c160cec203c484e7ce35ecdebb538b2648760b4568527c5c",
-    "file": "chsn-pole-e-psychiatrie-2019.html"
+    "file": "chsn-pole-e-psychiatrie-2019.html",
+    "append": true
   },
   "chsn-psychiatrie-secteur-1-2019": {
     "name": "Page « Secteur 1 : Saint-Nazaire Centre et Brière » (Pôle E), CH de Saint-Nazaire, décembre 2019",
@@ -371,5 +372,49 @@
     "archive_pending": true,
     "sha256": "a3dc20b2c486542277ade61d891cde8a85fad3bff6075080b634a065087c7d98",
     "file": "ch-gdaumezon-ou-consulter-2026.html"
+  },
+  "sante-fr-ch-gdaumezon-hc-picasso-44g08": {
+    "note": "Santé.fr (ROR) page of the CH Georges Daumézon full-time adult unit Pablo Picasso, under the CH's own sector number 44g07: the CH pole page « pôle 44 G 07 » (source ch-gdaumezon-pole-44g07) names the same unit, and its towns are those of ANAP 44G08, the code kept. Gives the hospital address and switchboard. Appended to the sector's structures.",
+    "name": "Fiche « Hospitalisation complète picasso - psychiatrie adulte - 44g07 » du CH Georges Daumézon, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, unité Pablo Picasso (CH Georges Daumézon, 44G08)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bouguenais/ch-georges-daumezon/hospitalisation-complete-picasso-psychiatrie-adulte-44g07",
+    "archive_pending": true,
+    "sha256": "07a391cf41ede35cc62ff136544fdae469701dbf6010a3ac2bf7aaae64fb6d4b",
+    "file": "sante-fr-ch-gdaumezon-hc-picasso-44g08-2026.html",
+    "append": true
+  },
+  "sante-fr-ch-gdaumezon-hc-chagall-44g08": {
+    "note": "Santé.fr (ROR) page of the CH Georges Daumézon full-time adult unit Marc Chagall, under the CH's own sector number 44g07: the CH pole page « pôle 44 G 07 » (source ch-gdaumezon-pole-44g07) names the same unit, and its towns are those of ANAP 44G08, the code kept. Gives the hospital address and switchboard. Appended to the sector's structures.",
+    "name": "Fiche « Hospitalisation complète chagall - psychiatrie adulte - 44g07 » du CH Georges Daumézon, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, unité Marc Chagall (CH Georges Daumézon, 44G08)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bouguenais/ch-georges-daumezon/hospitalisation-complete-chagall-psychiatrie-adulte-44g07",
+    "archive_pending": true,
+    "sha256": "d4f6c01be6aed35d2f9b60ffcd47f75e9e275df0035527e23f89cc31c2198d8b",
+    "file": "sante-fr-ch-gdaumezon-hc-chagall-44g08-2026.html",
+    "append": true
+  },
+  "sante-fr-ch-gdaumezon-hc-de-vinci-44g09": {
+    "note": "Santé.fr (ROR) page of the CH Georges Daumézon full-time adult unit Léonard de Vinci, under the CH's own sector number 44g08: the CH pole page « pôle 44 G 08 » (source ch-gdaumezon-pole-44g08) names the same unit, and its towns are those of ANAP 44G09, the code kept. Gives the hospital address and switchboard. Appended to the sector's structures.",
+    "name": "Fiche « Hospitalisation complète vinci - psychiatrie adulte - 44g08 » du CH Georges Daumézon, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, unité Léonard de Vinci (CH Georges Daumézon, 44G09)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bouguenais/ch-georges-daumezon/hospitalisation-complete-de-vinci-psychiatrie-adulte-44g08",
+    "archive_pending": true,
+    "sha256": "f2d6fbf18faff45b8877c8293ec873c611f8d4b1439b3acf5f87021a7a6e67c0",
+    "file": "sante-fr-ch-gdaumezon-hc-de-vinci-44g09-2026.html",
+    "append": true
+  },
+  "sante-fr-ch-gdaumezon-hc-warhol-44g09": {
+    "note": "Santé.fr (ROR) page of the CH Georges Daumézon full-time adult unit Andy Warhol, under the CH's own sector number 44g08: the CH pole page « pôle 44 G 08 » (source ch-gdaumezon-pole-44g08) names the same unit, and its towns are those of ANAP 44G09, the code kept. Gives the hospital address and switchboard. Appended to the sector's structures.",
+    "name": "Fiche « Hospitalisation complète warhol - psychiatrie adulte - 44g08 » du CH Georges Daumézon, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète, unité Andy Warhol (CH Georges Daumézon, 44G09)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bouguenais/ch-georges-daumezon/hospitalisation-complete-warhol-psychiatrie-adulte-44g08",
+    "archive_pending": true,
+    "sha256": "063140855de1fb78f07058a7cc2d82e56230f4681bff4fc9d8af4aa569b9bf53",
+    "file": "sante-fr-ch-gdaumezon-hc-warhol-44g09-2026.html",
+    "append": true
   }
 }

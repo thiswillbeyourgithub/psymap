@@ -1310,6 +1310,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 44,"1, boulevard de la Gare, 44390 Nort-sur-Erdre",47.44134,-1.50298,0.96,housenumber,Boulevard de la gare,44390,Nort-sur-Erdre,,44110
 44,"1, boulevard de la gare, 44390 Nort-sur-Erdre",47.44134,-1.50298,0.96,housenumber,Boulevard de la gare,44390,Nort-sur-Erdre,,44110
 44,"1, rue Victor Hugo, 44400 Rezé",47.18885,-1.55166,0.97,housenumber,Rue Victor Hugo,44400,Rezé,,44143
+44,11 boulevard Georges Charpak 44600 Saint-Nazaire,47.26692,-2.25589,0.96,housenumber,Boulevard Georges Charpak,44600,Saint-Nazaire,,44184
 44,"11 rue du Douet Garnier, 44000 Nantes",47.22557,-1.57289,0.98,housenumber,Rue du Douet Garnier,44000,Nantes,,44109
 44,"11, rue E Machecoul, 44310 Saint-Philbert-de-Grand-Lieu",47.03702,-1.64835,0.82,housenumber,Route de Machecoul,44310,Saint-Philbert-de-Grand-Lieu,,44188
 44,"11, rue de Machecoul, 44310 Saint-Philbert-de-Grand-Lieu",47.03702,-1.64835,0.87,housenumber,Route de Machecoul,44310,Saint-Philbert-de-Grand-Lieu,,44188
@@ -1353,6 +1354,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 44,"53 rue Henri Sauvage, 44120 Vertou",47.18623,-1.51442,0.97,housenumber,Rue Henri Sauvage,44120,Vertou,,44215
 44,"53, rue Henri Sauvage, 44120 Vertou",47.18623,-1.51442,0.97,housenumber,Rue Henri Sauvage,44120,Vertou,,44215
 44,"540 boulevard du Docteur Moutel, 44150 Ancenis - Saint-Géréon",47.37225,-1.17835,0.96,housenumber,Boulevard du Docteur Moutel,44150,Ancenis-Saint-Géréon,Ancenis,44003
+44,"55 Rue Georges Clémenceau, 44340 Bouguenais",47.17827,-1.57973,0.97,housenumber,Rue Georges Clémenceau,44340,Bouguenais,,44020
 44,"55, rue Michel Ange, 44600 Saint-Nazaire",47.26191,-2.26795,0.90,street,Rue Michel Ange,44600,Saint-Nazaire,,44184
 44,57 rue Michel Ange 44606 Saint-Nazaire,47.26179,-2.26804,0.88,housenumber,Rue Michel Ange,44600,Saint-Nazaire,,44184
 44,"6 avenue Jacques Cartier, 44 800 Saint-Herblain",47.22326,-1.63446,0.83,housenumber,Rue Jacques Cartier,44800,Saint-Herblain,,44162
@@ -1366,6 +1368,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 44,"9 Rue Denieul et Gastineau, 44110 Châteaubriant",47.72091,-1.37847,0.96,housenumber,Rue  Denieul et Gastineau,44110,Châteaubriant,,44036
 44,"9 bis, rue Denieul et Gastineau, 44110 Châteaubriant",47.72138,-1.37874,0.91,housenumber,Rue  Denieul et Gastineau,44110,Châteaubriant,,44036
 44,"CMP Beaumanoir, 16 rue Lamoricière, 44000 NANTES",47.21306,-1.57160,0.87,housenumber,Rue Lamoricière,44100,Nantes,,44109
+44,"Hôpital Saint-Jacques, 85 rue Saint-Jacques, bâtiment Pinel, 44093 Nantes Cedex 1",47.19604,-1.53719,0.81,housenumber,Rue Saint Jacques,44200,Nantes,,44109
+44,"Hôpital Saint-Jacques, Pavillon Pierre-Janet, 85 rue Saint-Jacques, 44093 Nantes Cedex 1",47.19604,-1.53719,0.81,housenumber,Rue Saint Jacques,44200,Nantes,,44109
 44,"le Pont Pietin, Bp 59, 44130 Blain",47.46697,-1.81670,0.95,street,le Pont Piétin,44130,Blain,,44015
 44,"le Pont Piétin, 44130 Blain",47.46697,-1.81670,0.95,street,le Pont Piétin,44130,Blain,,44015
 44,"rue Saint-Blaise, 44270 Machecoul",46.99380,-1.81896,0.95,street,Rue Saint-Blaise,44270,Machecoul-Saint-Même,Machecoul,44087
