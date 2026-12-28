@@ -200,6 +200,9 @@ FINESS_SOURCE: dict[str, str] = {
 # The CH de Vichy page of the Vichy Est CMP (October 2025) puts it at 24 rue
 # Bintot, 04 70 97 13 73, transcribed under 03G04: "" drops "CMP ADULTES VICHY
 # EST" (deduced as 03G03, 2 avenue de l'Europe).
+# The CH de Lannemezan page of its pole A3 (August 2026) holds the Luchon
+# consultations at the Maison de Retraite Gabriel Rouy: "" drops "CMP ADULTE
+# ANTENNE BAGNERES DE LUCHON" (65G04, 4 avenue Alexandre Dumas, no phone).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -261,6 +264,7 @@ SECTORS: dict[str, str] = {
     "120008925": "12I01",
     "150004158": "",
     "030008338": "",
+    "310038039": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
