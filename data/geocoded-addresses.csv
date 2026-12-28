@@ -1014,6 +1014,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 37,"7, rue de Tours, 37600 Loches",47.13017,0.99835,0.96,housenumber,Rue de Tours,37600,Loches,,37132
 37,"90 rue Marcel Tribut, 37000 TOURS",47.38990,0.70074,0.98,housenumber,Rue Marcel Tribut,37000,Tours,,37261
 37,Avenue de la République 37170 Chambray-lès-Tours,47.34440,0.71389,0.97,street,Avenue de la République,37170,Chambray-lès-Tours,,37050
+37,Boulevard Jules Joran 37110 Château-Renault,47.58890,0.91793,0.96,street,Boulevard Jules Joran,37110,Château-Renault,,37063
 37,"Boulevard Jules Joran, Château-Renault",47.58890,0.91793,0.96,street,Boulevard Jules Joran,37110,Château-Renault,,37063
 37,CH Paul Martinais - 1 rue du Dr Martinais - 37600 Loches,47.12880,1.00208,0.79,housenumber,Rue du Docteur Martinais,37600,Loches,,37132
 37,Espace de la Chevalerie - 114-116 Avenue MAGINOT - 37100 TOURS,47.41567,0.68879,0.75,housenumber,Avenue André Maginot,37100,Tours,,37261

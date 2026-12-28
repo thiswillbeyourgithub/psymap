@@ -172,5 +172,16 @@
     "sha256": "2024f6f8b0b42cf052279793a1894de2aba81cd7616a9d931a9b553492a6cfe5",
     "file": "ch-chinon-unites-australe-boreale-2026.html",
     "append": true
+  },
+  "cglpl-chic-amboise-2025": {
+    "note": "Indre-et-Loire, CGLPL report on the psychiatry pole of the CH intercommunal Amboise Château-Renault (visit of March-April 2025): one adult full-time unit of 50 beds on the Château-Renault site, for the single adult sector of the CHIC (37G07). Pin from the CHIC psychiatry page (hôpital Jean Delaneau, geocode override).",
+    "name": "« Rapport de visite : Centre hospitalier intercommunal Amboise-Château-Renault (Indre-et-Loire) », CGLPL, avril 2026 (visite du 31 mars au 4 avril 2025)",
+    "title": "CGLPL, CH intercommunal Amboise Château-Renault",
+    "edition": "avril 2026",
+    "url": "https://www.cglpl.fr/app/uploads/2026/04/rapport-de-visite-du-pole-de-psychiatrie-du-centre-hospitalier-intercommunal-damboise-chateau-renault-indre-et-loire.pdf",
+    "archive_pending": true,
+    "sha256": "d3ee1d5d9421ff8e99ce558cffa0951a19b4cbe9244f0ce5b52786cdb3f9c7bc",
+    "file": "cglpl-chic-amboise-2025.pdf",
+    "append": true
   }
 }
