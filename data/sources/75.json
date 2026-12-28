@@ -597,5 +597,24 @@
         "Unité parents-bébés"
       ]
     }
+  },
+  "ghu-eliahs-pole-20-75g27": {
+    "note": "The intersector ELIAHS team of 75G27 and 75G28 (undated page, consulted December 2026): 13 square des Cardeurs, with its phone, where the 2021 Paris guide gives only an email (eliahs20@ghu-paris.fr). The page names the poles G27 and G28 only: the guide's copy in 75G29 stays.",
+    "name": "Page « Equipe de Liaison Intersectorielle d’Accompagnement entre habitat et Soins (ELIAHS) - Pôles 20 G27, G28 » (Paris), annuaire du GHU Paris psychiatrie et neurosciences, consultée en décembre 2026",
+    "title": "GHU Paris, ELIAHS du 20e (75G27, 75G28)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/equipe-de-liaison-intersectorielle-daccompagnement-entre-habitat",
+    "archive_pending": true,
+    "sha256": "08bd49912c19cc876113e0574a347c66e0d4fc7fe5324ce39988d17fe4858e3c",
+    "file": "ghu-eliahs-pole-20-75g27-2026.html",
+    "first": true,
+    "drops": {
+      "75G27": [
+        "Équipe de Liaison Intersectorielle d’Accompagnement entre Habitat et Soins ELIAHS 20"
+      ],
+      "75G28": [
+        "Équipe de Liaison Intersectorielle d’Accompagnement entre Habitat et Soins ELIAHS 20"
+      ]
+    }
   }
 }
