@@ -615,6 +615,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 25,"2, rue de Provence, 25110 Baume-les-Dames",47.35185,6.35858,0.95,housenumber,Rue de Provence,25110,Baume-les-Dames,,25047
 25,"3 bis place St Martin, 25440 QUINGEY",47.10370,5.88283,0.76,housenumber,Place Saint Martin,25440,Quingey,,25475
 25,3 boulevard Alexandre Fleming 25000 Besançon,47.22651,5.96392,0.96,housenumber,Boulevard Alexandre Fleming,25000,Besançon,,25056
+25,"3A rue de la Résistance, 25150 Pont de Roide",47.38428,6.76993,0.76,housenumber,Rue de la Résistance,25150,Pont-de-Roide-Vermondans,,25463
 25,4 Rue de Provence – 25 110 Baume-Les-Dames,47.35199,6.35851,0.95,housenumber,Rue de Provence,25110,Baume-les-Dames,,25047
 25,"4, Rue de Provence, 25110 Baume les Dames",47.35199,6.35851,0.95,housenumber,Rue de Provence,25110,Baume-les-Dames,,25047
 25,"5 rue Blaise Pascal, 25000 Besançon",47.21647,5.97893,0.97,housenumber,Rue Blaise Pascal,25000,Besançon,,25056
