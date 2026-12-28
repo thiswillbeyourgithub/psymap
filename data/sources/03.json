@@ -424,5 +424,16 @@
     "sha256": "fb89defea63f4f844e0b15518e06e4c0c9f225a8a83136d225d5629070f9e5bf",
     "file": "chs-ainay-unite-d-accueil-2026.html",
     "append": true
+  },
+  "sante-fr-cattp-adultes-vichy": {
+    "note": "Santé.fr (ROR) page of the intersector adult CATTP (CATTG) of the CH de Vichy, rue Bintot, without sector code: the FINESS unit \"CATTP ADULTES INTERSECTORIEL VICHY\" is in 03G03. Gives the phone the FINESS unit lacks (the second one is the CH switchboard).",
+    "name": "Fiche « Cattp adultes » (Vichy), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CATTP adultes de Vichy",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/vichy/cattp-adultes-intersectoriel-vichy/cattp-adultes-intersectoriel-vichy",
+    "archive_pending": true,
+    "sha256": "018bc3363fb23e8ab866c7a278b36252754bfcf6fdccbbe3512ae2b8360ed5e0",
+    "file": "sante-fr-cattp-adultes-vichy-2026.html",
+    "keep_finess": true
   }
 }

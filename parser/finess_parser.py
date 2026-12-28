@@ -218,6 +218,10 @@ FINESS_SOURCE: dict[str, str] = {
 # December 2026) gives the Saint-Pourçain CMP only the shared secretariat,
 # 04 15 14 84 95, transcribed under 03I01: "" drops "CMP ENFANTS POURCAIN
 # SUR SIOULE" (same address, older local number 04 70 45 35 75).
+# The CH d'Ainay-le-Château outpatient leaflet (January 2025) holds its CATTP,
+# 6 bis rue du Pavé, for the patients of its adult sector, already listed by
+# the Santé.fr card of its CATTG under 03G07: "" drops "CATTP DU CH D'AINAY LE
+# CHATEAU" (deduced as 03I03, no phone).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -284,6 +288,7 @@ SECTORS: dict[str, str] = {
     "440064103": "",
     "190009944": "",
     "030008189": "",
+    "030009005": "",
 }
 
 # Start of the note of every FINESS unit, before its number (attach).
