@@ -258,12 +258,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 12,"69 Boulevard de Verdun, 12400 Saint-Affrique",43.95821,2.88376,0.96,housenumber,Boulevard de Verdun,12400,Saint-Affrique,,12208
 12,"69 pl du general leclerc, 12400 Saint-affrique",43.95663,2.88330,0.56,street,Place Maréchal Leclerc,12400,Saint-Affrique,,12208
 12,"71, avenue Paul Ramadier, 12300 Decazeville",44.55596,2.26863,0.96,housenumber,Avenue Paul Ramadier,12300,Decazeville,,12089
+12,"89 avenue de la Gineste, 12000 Rodez",44.36319,2.55661,0.97,housenumber,Avenue de la Gineste,12000,Rodez,,12202
 12,"9 Rue Abbe Bessou, 12000 Rodez",44.35023,2.57168,0.96,housenumber,Rue Abbe Bessou,12000,Rodez,,12202
-12,"9, rue Maurice Bompard, 12027 Rodez",44.34995,2.57922,0.72,housenumber,Rue Maurice Bompart,12000,Rodez,,12202
 12,"Avenue de l’Hopital, 12000 Rodez",44.35999,2.55542,0.96,street,Avenue de l’Hopital,12000,Rodez,,12202
 12,"Lotissement Vidal, Avenue d'Espalion, 12130 SAINT-GENIEZ D'OLT",44.46141,2.96808,0.68,street,Avenue d'Espalion,12130,Saint Geniez d'Olt et d'Aubrac,Saint-Geniez-d'Olt,12224
 12,Rue du champ du Prieur à Millau,44.09839,3.08448,0.91,street,Rue du Champ du Prieur,12100,Millau,,12145
-12,"avenue de l Hopital, 12000 Rodez",44.35999,2.55542,0.96,street,Avenue de l’Hopital,12000,Rodez,,12202
 13,"1 Rue Sainte-Agnès, 13004 Marseille",43.31415,5.40810,0.91,street,Rue sainte agnes,13004,Marseille,,13204
 13,"1, avenue Jean Estienne Constant, 13127 Vitrolles",43.43948,5.25623,0.91,housenumber,Avenue Jean Etienne Constant,13127,Vitrolles,,13117
 13,"1, rue Saint Agnes, 13004 Marseille 4e",43.31415,5.40810,0.81,street,Rue sainte agnes,13004,Marseille,,13204

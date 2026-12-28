@@ -22,6 +22,18 @@
     "file": "sante-fr-rodez-cmp-adolescents-12i01-2026.html",
     "keep_finess": true
   },
+  "ch-rodez-pedopsychiatrie": {
+    "note": "Aveyron, 12I01: CH de Rodez child psychiatry page (children 3 to 16, Nord-Aveyron sector). It gives the new address of the Rodez child CMP, 89 avenue de la Gineste (FINESS keeps 9 rue Maurice Bompard, dropped by SECTORS), and the ages of the FINESS \"CMP PIJ\" units of Rodez (adolescents) and Olemps (children 3 to 6), which SECTORS keeps out of 12G01.",
+    "name": "Page « Pédo-psychiatrie », site du CH de Rodez, juin 2026",
+    "title": "CH de Rodez, pédopsychiatrie",
+    "edition": "juin 2026",
+    "url": "https://www.ch-rodez.fr/offre-de-soins/pedo-psychiatrie/",
+    "archive": "https://web.archive.org/web/20260611035007id_/https://www.ch-rodez.fr/offre-de-soins/pedo-psychiatrie/",
+    "pinned": "archive",
+    "sha256": "763ecca9d2b75db644335f880ab50209cf4964d5fcefce8155bfb301d740748f",
+    "file": "ch-rodez-pedopsychiatrie-2026.html",
+    "keep_finess": true
+  },
   "sante-fr-cmp-adulte-rodez-12g01": {
     "name": "Fiche « CMP adulte Bourran de Rodez » (12G01), Santé.fr, décembre 2026",
     "title": "Santé.fr, CMP adulte Bourran de Rodez (12G01)",
