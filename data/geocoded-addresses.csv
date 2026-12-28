@@ -2026,6 +2026,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 69,77 rue Maryse Bastié 69008 Lyon,45.73282,4.87405,0.98,housenumber,Rue Maryse Bastié,69008,Lyon,,69388
 69,"9 rue Marcel Therras, 69150 Décines-charpieu",45.77391,4.97359,0.96,housenumber,Rue Marcel Therras,69150,Décines-Charpieu,,69275
 69,9 rue des Teinturiers 69100 VILLEURBANNE,45.76997,4.86690,0.97,housenumber,Rue des Teinturiers,69100,Villeurbanne,,69266
+69,95 Bd Pinel 69678 Bron cedex,45.74205,4.89414,0.50,housenumber,Boulevard Pinel,69500,Bron,,69029
+69,"95, Boulevard PINEL - BP 300 39 69678 BRON CEDEX",45.74205,4.89414,0.71,housenumber,Boulevard Pinel,69500,Bron,,69029
 69,"98, rue Boileau, 69006 Lyon 6e",45.76754,4.84921,0.87,housenumber,Rue Boileau,69006,Lyon,,69386
 69,Chemin Notre Dame 69250 Albigny-sur-Saône,45.85808,4.83254,0.95,street,Chemin Notre-Dame,69250,Albigny-sur-Saône,,69003
 69,Hôpital Local de Grandris 69870 Grandris,46.04098,4.47625,0.59,street,Rue de l'Hôpital,69870,Grandris,,69093

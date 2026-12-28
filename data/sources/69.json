@@ -438,5 +438,41 @@
     "sha256": "50c7912197bff0ec5b44398cd552582360c0efd34214f015a49f605ad8171151",
     "file": "arhm-sjd-iris-2024.pdf",
     "keep_finess": true
+  },
+  "vinatier-hc1": {
+    "note": "Rhône, CH Le Vinatier, pôle Centre Rive Gauche: page of the adult full-time unit HC1, « Patients adultes de plus de 18 ans des arrondissements de Lyon 3ème, 6ème et 8ème ». Lyon 3e and 8e form 69G03 and 69G05 (see vinatier-offre-de-soins-2023); Lyon 6e (69G04) is left out pending the user's call. The code printed on the page (69G36) is the hospital's own.",
+    "name": "Page « Hospitalisation Complète HC1 », CH Le Vinatier, juin 2024",
+    "title": "CH Le Vinatier, Hospitalisation Complète HC1",
+    "edition": "juin 2024",
+    "url": "https://www.ch-le-vinatier.fr/annuaires/poles-et-services/unites-657/hospitalisation-complete-hc1-82.html?cHash=746ae73a722b8a5bb1b3ee476f484d8c",
+    "archive": "https://web.archive.org/web/20240602033738id_/https://www.ch-le-vinatier.fr/annuaires/poles-et-services/unites-657/hospitalisation-complete-hc1-82.html?cHash=746ae73a722b8a5bb1b3ee476f484d8c",
+    "pinned": "archive",
+    "sha256": "c49fe07f99e0057d36b1b582764ef7c2bb6686f276ec47c4cdaaf20370122608",
+    "file": "vinatier-hc1-2026.html",
+    "append": true
+  },
+  "vinatier-hc3": {
+    "note": "Rhône, CH Le Vinatier, pôle Centre Rive Gauche: page of the adult full-time unit HC3. The pole page (https://web.archive.org/web/20240602033521id_/https://www.ch-le-vinatier.fr/annuaires/poles-et-services-535/pole-centre-rive-gauche-20.html?cHash=ccfcbfcd862809fbd0202f50ccb2fc9a) lists HC1, HC2 and HC3 as the « Service d'hospitalisation » of its « Structures de secteur desservant les 3e, 6e, et 8e arrondissements », and Lyon 3e and 8e form 69G03 and 69G05 (see vinatier-offre-de-soins-2023); Lyon 6e (69G04) is left out pending the user's call. The code printed on the page (69G31) is the hospital's own.",
+    "name": "Page « Hospitalisation Complète HC3 », CH Le Vinatier, juin 2024",
+    "title": "CH Le Vinatier, Hospitalisation Complète HC3",
+    "edition": "juin 2024",
+    "url": "https://www.ch-le-vinatier.fr/annuaires/poles-et-services/unites-657/hospitalisation-complete-hc3-81.html?cHash=ee2d2967efc4a7182a903234acc80181",
+    "archive": "https://web.archive.org/web/20240602033513id_/https://www.ch-le-vinatier.fr/annuaires/poles-et-services/unites-657/hospitalisation-complete-hc3-81.html?cHash=ee2d2967efc4a7182a903234acc80181",
+    "pinned": "archive",
+    "sha256": "9c23d702e640bc88a37d5e2ff7bb5126b08ad359856b9141689f96f2ad30eeda",
+    "file": "vinatier-hc3-2026.html",
+    "append": true
+  },
+  "vinatier-flavigny": {
+    "note": "Rhône, CH Le Vinatier: page of the adolescent full-time unit Hubert Flavigny, for « Adolescents domiciliés dans le département du Rhône, âgés de 12 à 18 ans », so every Rhône child sector (69I01-69I10). With Ulysse (CH Saint Jean de Dieu) it forms the shared adolescent admission scheme of the Rhône; Ulysse has no official page and is not listed. The page title of this capture wrongly reads « Espaces verts - Horticulture ».",
+    "name": "Page « Unité Flavigny », CH Le Vinatier, février 2026",
+    "title": "CH Le Vinatier, unité d'hospitalisation pour adolescents Hubert Flavigny",
+    "edition": "février 2026",
+    "url": "https://www.ch-le-vinatier.fr/annuaires/poles-et-services/unites-657/unite-flavigny-78.html",
+    "archive": "https://web.archive.org/web/20260214011458id_/https://www.ch-le-vinatier.fr/annuaires/poles-et-services/unites-657/unite-flavigny-78.html",
+    "pinned": "archive",
+    "sha256": "4c7df4d954bbde6f53dc4db30533ad52a8d4a10af12852906813b0379ce73d85",
+    "file": "vinatier-flavigny-2026.html",
+    "append": true
   }
 }
