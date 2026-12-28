@@ -52,7 +52,8 @@
     "title": "CH de Montauban, hôpital de jour pour adolescents",
     "edition": "juin 2024",
     "url": "https://www.ch-montauban.fr/media/uploads/2024/07/04/plaquette-hopital-de-jour-adolescents.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228003238id_/https://www.ch-montauban.fr/media/uploads/2024/07/04/plaquette-hopital-de-jour-adolescents.pdf",
+    "pinned": "archive",
     "sha256": "c7be56985d0490b774a55873a1197d4ab6d30f653ef8d5ef4510be90c95b3b8c",
     "file": "ch-montauban-hdj-ados-2024.pdf"
   },

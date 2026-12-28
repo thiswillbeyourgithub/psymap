@@ -124,8 +124,9 @@
     "title": "CMP Mirebeau",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/mirebeau/cmp-mirebeau-0",
-    "archive_pending": true,
-    "sha256": "4b5e2c9187c9d36436367e868eb28a0b82dfbdd14c838748d7a42b447012b7cf",
+    "archive": "https://web.archive.org/web/20261228003536id_/https://www.sante.fr/centre-medico-psychologique-cmp/mirebeau/cmp-mirebeau-0",
+    "pinned": "archive",
+    "sha256": "dc7a64d32f0e7bc2d98c93e4c90383a6121b3e75a854179d4a940186546a70f5",
     "file": "sante-fr-cmp-mirebeau-2026.html",
     "keep_finess": true
   },

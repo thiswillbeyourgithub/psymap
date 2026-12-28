@@ -223,8 +223,9 @@
     "title": "MGEN, centre ambulatoire de Neuilly-sur-Seine (92G08)",
     "edition": "consultée en décembre 2026",
     "url": "https://proximite.mgen.fr/227-centre-ambulatoire-de-neuilly-sur-seine",
-    "archive_pending": true,
-    "sha256": "43f7161be3beaaa938714c1fb7ea464ede2a3afd0b85a77c2c3333d695cb067d",
+    "archive": "https://web.archive.org/web/20261228003859id_/https://proximite.mgen.fr/227-centre-ambulatoire-de-neuilly-sur-seine",
+    "pinned": "archive",
+    "sha256": "0b92d2c6798dcfebb78b3319f8bdff6fdb6d22839d36033c3bcb82c166fc9587",
     "file": "mgen-centre-ambulatoire-neuilly-2026.html",
     "replace": true
   },
@@ -233,8 +234,9 @@
     "title": "MGEN, ESM de Rueil-Malmaison et Neuilly-sur-Seine (92G08, 92G11)",
     "edition": "consultée en décembre 2026",
     "url": "https://proximite.mgen.fr/200-esm-de-rueil-malmaison-neuilly-sur-seine",
-    "archive_pending": true,
-    "sha256": "652f196cc00df71b659a7c86cef66e0790b1ed7d255e4e4ab135115416e0d9f8",
+    "archive": "https://web.archive.org/web/20261228003953id_/https://proximite.mgen.fr/200-esm-de-rueil-malmaison-neuilly-sur-seine",
+    "pinned": "archive",
+    "sha256": "ddb853e884abbe1aa0ed4af458b1b7acdb53427ac9e810618e68342b2f5cc2ac",
     "file": "mgen-esm-rueil-neuilly-2026.html"
   },
   "aphp-corentin-celton-psychiatrie": {
@@ -288,7 +290,8 @@
     "title": "EPS Roger Prévot, CMP adultes de Villeneuve-la-Garenne (92G01, Villeneuve-la-Garenne)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/6",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228004128id_/https://www.eps-rogerprevot.fr/x/9/6/6",
+    "pinned": "archive",
     "sha256": "b15912a2353c019d09dc4bc849251afe9ba70ea2dd1b65f08e76f0375a649b89",
     "file": "eps-roger-prevot-6-2026.html"
   },
@@ -297,7 +300,8 @@
     "title": "EPS Roger Prévot, CATTG (92G01, Gennevilliers)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/7",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228004225id_/https://www.eps-rogerprevot.fr/x/9/6/7",
+    "pinned": "archive",
     "sha256": "f431c78069afcf785db0286978dfbd730ae7f21e47667801ffa7ca70edc307d8",
     "file": "eps-roger-prevot-7-2026.html"
   },
@@ -306,7 +310,8 @@
     "title": "EPS Roger Prévot, Hôpital de jour (92G01, Gennevilliers)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/3",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228004319id_/https://www.eps-rogerprevot.fr/x/9/6/3",
+    "pinned": "archive",
     "sha256": "e247380368af153ab9e1f3da1d5de890b9c5bfa6eb15df51f7a8e88ad4a9acf7",
     "file": "eps-roger-prevot-3-2026.html"
   },
@@ -315,7 +320,8 @@
     "title": "EPS Roger Prévot, Hôpital de nuit (92G01, Gennevilliers)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/4",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228004510id_/https://www.eps-rogerprevot.fr/x/9/6/4",
+    "pinned": "archive",
     "sha256": "7f1404ef6748c96f9894c66f3e0255c5f08fc354670455603817c973abb8519d",
     "file": "eps-roger-prevot-4-2026.html"
   },
@@ -324,7 +330,8 @@
     "title": "EPS Roger Prévot, Hospitalisation à temps complet (EPS Roger Prévot) (92G01, Moisselles)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/2",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228004556id_/https://www.eps-rogerprevot.fr/x/9/6/2",
+    "pinned": "archive",
     "sha256": "017124e2bdcd94f52908235dcd3d505cb0567586cac82870c72eb2bf24a7cf9b",
     "file": "eps-roger-prevot-2-2026.html"
   },
@@ -333,7 +340,8 @@
     "title": "EPS Roger Prévot, CMP adultes Rabelais (92G02, Asnières-sur-Seine, rue Rabelais)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/11",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228004648id_/https://www.eps-rogerprevot.fr/x/9/6/11",
+    "pinned": "archive",
     "sha256": "db3c06e825f4c52ae662779e03b7237fc6bd5693ed8e174f2cfc2ac8bbdb78a6",
     "file": "eps-roger-prevot-11-2026.html",
     "replace": true
@@ -343,7 +351,8 @@
     "title": "EPS Roger Prévot, CMP adultes Fleming (92G02, Asnières-sur-Seine, avenue du Dr Fleming)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/10",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228004821id_/https://www.eps-rogerprevot.fr/x/9/6/10",
+    "pinned": "archive",
     "sha256": "5d50daccbb4555b05d33be64d958713dc3e7c1338f18938a51e23c99ef7761cb",
     "file": "eps-roger-prevot-10-2026.html"
   },
@@ -352,7 +361,8 @@
     "title": "EPS Roger Prévot, CATTG (92G02, Asnières-sur-Seine)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/12",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228004946id_/https://www.eps-rogerprevot.fr/x/9/6/12",
+    "pinned": "archive",
     "sha256": "962fbfc0e8aebb2860a47e39c184fdae3c8b6a44f018b4cab268c6e125f35b6e",
     "file": "eps-roger-prevot-12-2026.html"
   },
@@ -361,7 +371,8 @@
     "title": "EPS Roger Prévot, Hôpital de jour « Sandor Ferenczi » (92G02, Asnières-sur-Seine)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/9",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228005033id_/https://www.eps-rogerprevot.fr/x/9/6/9",
+    "pinned": "archive",
     "sha256": "a35b2954b7f87e1903e7f4d54bb3f66ec50356736dde6d8c3948d91e1291ab40",
     "file": "eps-roger-prevot-9-2026.html"
   },
@@ -370,7 +381,8 @@
     "title": "EPS Roger Prévot, Hospitalisation à temps complet (EPS Roger Prévot) (92G02, Moisselles)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/8",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228005215id_/https://www.eps-rogerprevot.fr/x/9/6/8",
+    "pinned": "archive",
     "sha256": "0e0bce59df0a4916b9ba282df327ca1b11a54c86da896d15bd7a52034d92d79f",
     "file": "eps-roger-prevot-8-2026.html"
   },
@@ -379,7 +391,8 @@
     "title": "EPS Roger Prévot, CMP adultes de Clichy (92G03, Clichy)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/16",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228005357id_/https://www.eps-rogerprevot.fr/x/9/6/16",
+    "pinned": "archive",
     "sha256": "db720a7ac2c4ad78408513bc8a5cd33319500f21b5508407b783034b893e559d",
     "file": "eps-roger-prevot-16-2026.html",
     "replace": true
@@ -389,7 +402,8 @@
     "title": "EPS Roger Prévot, CATTG (92G03, Clichy)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/18",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228005446id_/https://www.eps-rogerprevot.fr/x/9/6/18",
+    "pinned": "archive",
     "sha256": "75961e74c1be615c085458e7a8faf8f99ccd0dfd863a58184e87592e090cb0e5",
     "file": "eps-roger-prevot-18-2026.html"
   },
@@ -398,7 +412,8 @@
     "title": "EPS Roger Prévot, Unité d'accueil parents/enfants (92G03, Clichy)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/17",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228005632id_/https://www.eps-rogerprevot.fr/x/9/6/17",
+    "pinned": "archive",
     "sha256": "31d2b9d5801f366edd8d481636d40556a01c2ff7b5eb88d24c5f8d910825bfb6",
     "file": "eps-roger-prevot-17-2026.html"
   },
@@ -407,7 +422,8 @@
     "title": "EPS Roger Prévot, Hôpital de jour « Le Chemin » (92G03, Clichy)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/14",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228005821id_/https://www.eps-rogerprevot.fr/x/9/6/14",
+    "pinned": "archive",
     "sha256": "c408d65e576aa13eadbc43976d62cfc96ff3df215ceccea68b128c5b455078ad",
     "file": "eps-roger-prevot-14-2026.html"
   },
@@ -416,7 +432,8 @@
     "title": "EPS Roger Prévot, Hôpital de jour gérontopsychiatrique « L'Olivier » (92G03, Clichy)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/15",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228005958id_/https://www.eps-rogerprevot.fr/x/9/6/15",
+    "pinned": "archive",
     "sha256": "f8eb9c205c2c0ae6cf79a861aacaa7b074dfc55cb4cf6ddcb273fce14be47749",
     "file": "eps-roger-prevot-15-2026.html"
   },
@@ -425,7 +442,8 @@
     "title": "EPS Roger Prévot, Hospitalisation à temps complet (EPS Roger Prévot) (92G03, Moisselles)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/13",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228010202id_/https://www.eps-rogerprevot.fr/x/9/6/13",
+    "pinned": "archive",
     "sha256": "bcd53d80667eee834b064eaee32b0a547beffd3c7b37f9917552388a49ee91be",
     "file": "eps-roger-prevot-13-2026.html"
   },
@@ -434,7 +452,8 @@
     "title": "EPS Roger Prévot, CATTG (92G04, Levallois-Perret)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/22",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228010253id_/https://www.eps-rogerprevot.fr/x/9/6/22",
+    "pinned": "archive",
     "sha256": "20be8729bd04ab6db72818cfd09f7af61ae10f0fcceeed28f2205378a54ebbe8",
     "file": "eps-roger-prevot-22-2026.html"
   },
@@ -443,7 +462,8 @@
     "title": "EPS Roger Prévot, Hôpital de jour (92G04, Levallois-Perret)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/20",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228010402id_/https://www.eps-rogerprevot.fr/x/9/6/20",
+    "pinned": "archive",
     "sha256": "758ffe09376214535f5ed54798eefb85b381caf671b9f7c7561875e0ca72944b",
     "file": "eps-roger-prevot-20-2026.html"
   },
@@ -452,7 +472,8 @@
     "title": "EPS Roger Prévot, Hospitalisation à temps complet (EPS Roger Prévot) (92G04, Moisselles)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/19",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228010452id_/https://www.eps-rogerprevot.fr/x/9/6/19",
+    "pinned": "archive",
     "sha256": "fd21cd017bd9a014b4b8ede27542edb5a8963f6731d7505d3634ce1bf5083be4",
     "file": "eps-roger-prevot-19-2026.html"
   },
@@ -461,7 +482,8 @@
     "title": "EPS Roger Prévot, CATTG « restau psy » (92G05, La Garenne-Colombes)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/26",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228010542id_/https://www.eps-rogerprevot.fr/x/9/6/26",
+    "pinned": "archive",
     "sha256": "aa28f7b1a1b474a04ebe1b2b1e362e480f4e75c4d933b4416bdee8987ed11fdf",
     "file": "eps-roger-prevot-26-2026.html"
   },
@@ -470,7 +492,8 @@
     "title": "EPS Roger Prévot, Hôpital de jour (92G05, La Garenne-Colombes)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/24",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228010731id_/https://www.eps-rogerprevot.fr/x/9/6/24",
+    "pinned": "archive",
     "sha256": "affa0f8f38f98c53149cb4cf212b4c23bf6b6faf08529fea7c92dab8e74b2d20",
     "file": "eps-roger-prevot-24-2026.html"
   },
@@ -479,7 +502,8 @@
     "title": "EPS Roger Prévot, Hospitalisation à temps complet (EPS Roger Prévot au CASH de Nanterre) (92G05, Nanterre)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/23",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228010829id_/https://www.eps-rogerprevot.fr/x/9/6/23",
+    "pinned": "archive",
     "sha256": "cf91215ee7ce5c47ac35b38a3a4a08be62fb98d8ef3d15966c06c1aea343726c",
     "file": "eps-roger-prevot-23-2026.html"
   },
@@ -488,7 +512,8 @@
     "title": "EPS Roger Prévot, Foyer de postcure (EPS Roger Prévot) (92G05, Moisselles)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/37",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228011001id_/https://www.eps-rogerprevot.fr/x/9/6/37",
+    "pinned": "archive",
     "sha256": "e5dbe50221f30183107d07211172c5cf631e10ddfb22afd5a6763daf77f5da93",
     "file": "eps-roger-prevot-37-2026.html"
   },
@@ -497,7 +522,8 @@
     "title": "EPS Roger Prévot, CMP enfants de Villeneuve-la-Garenne (92I01, Villeneuve-la-Garenne)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/28",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228011052id_/https://www.eps-rogerprevot.fr/x/9/6/28",
+    "pinned": "archive",
     "sha256": "96c489f01674d0d83943dc358599aca1a637da2bbbcc52cbfaa0e9307ec5ac89",
     "file": "eps-roger-prevot-28-2026.html",
     "replace": true
@@ -507,7 +533,8 @@
     "title": "EPS Roger Prévot, CMP enfants des Petites Murailles (92I01, Gennevilliers, rue des Petites Murailles)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/29",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228011144id_/https://www.eps-rogerprevot.fr/x/9/6/29",
+    "pinned": "archive",
     "sha256": "f71af63be9882f87be782d93c6e97dea4a1f3cdd4524a09c864ae62cba0f9ee5",
     "file": "eps-roger-prevot-29-2026.html"
   },
@@ -516,7 +543,8 @@
     "title": "EPS Roger Prévot, CMP enfants Danton (92I01, Gennevilliers, rue Danton)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/30",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228011336id_/https://www.eps-rogerprevot.fr/x/9/6/30",
+    "pinned": "archive",
     "sha256": "4f79c0fb6703da95377467a3026f5ac181b66151d6c1c4d86f6cabd699ebc697",
     "file": "eps-roger-prevot-30-2026.html"
   },
@@ -525,7 +553,8 @@
     "title": "EPS Roger Prévot, CMP enfants d'Asnières-sur-Seine (92I01, Asnières-sur-Seine)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/31",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228011424id_/https://www.eps-rogerprevot.fr/x/9/6/31",
+    "pinned": "archive",
     "sha256": "a190ea3fae3335c178a3d8af2ee7a3187c45228309431c6ff280cb41557fd029",
     "file": "eps-roger-prevot-31-2026.html"
   },
@@ -534,7 +563,8 @@
     "title": "EPS Roger Prévot, CMP enfants de Clichy (92I01, Clichy)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/32",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228011525id_/https://www.eps-rogerprevot.fr/x/9/6/32",
+    "pinned": "archive",
     "sha256": "608d90b407f6303fb38ed5a9241b1078dd6f8ff40e62b5b0f34aae72dabce721",
     "file": "eps-roger-prevot-32-2026.html"
   },
@@ -543,7 +573,8 @@
     "title": "EPS Roger Prévot, CMP enfants de Levallois-Perret (92I01, Levallois-Perret)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/33",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228011610id_/https://www.eps-rogerprevot.fr/x/9/6/33",
+    "pinned": "archive",
     "sha256": "b28982b9b2aadddce5ab4cd385ee68fde3b76771c7fc4c47a33341fdee94e087",
     "file": "eps-roger-prevot-33-2026.html"
   },
@@ -552,7 +583,8 @@
     "title": "EPS Roger Prévot, CATTP (92I01, Asnières-sur-Seine)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/34",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228011659id_/https://www.eps-rogerprevot.fr/x/9/6/34",
+    "pinned": "archive",
     "sha256": "f5115e2c939cba1dc5ce898bce1602997ca7730fb2bae237fd1df21735cf3d97",
     "file": "eps-roger-prevot-34-2026.html"
   },
@@ -561,7 +593,8 @@
     "title": "EPS Roger Prévot, Unité médico-psychologique de coordination (92I01, Gennevilliers)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/35",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228011838id_/https://www.eps-rogerprevot.fr/x/9/6/35",
+    "pinned": "archive",
     "sha256": "6412f893d9af8a11eb2bb36c27af3c3a9431d0557ea958168f8fc1647da1da1b",
     "file": "eps-roger-prevot-35-2026.html"
   },
@@ -570,7 +603,8 @@
     "title": "EPS Roger Prévot, Unité d'accueil thérapeutique pour adolescents (UATA) (92I01, Asnières-sur-Seine)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/36",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228011945id_/https://www.eps-rogerprevot.fr/x/9/6/36",
+    "pinned": "archive",
     "sha256": "495a1d7181243ed310ec4dc3601880592fe89e36cfb40a80bc3cf498d8123906",
     "file": "eps-roger-prevot-36-2026.html"
   },
@@ -579,7 +613,8 @@
     "title": "EPS Roger Prévot, Hôpital de jour enfants (92I01, Gennevilliers)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.eps-rogerprevot.fr/x/9/6/27",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228012036id_/https://www.eps-rogerprevot.fr/x/9/6/27",
+    "pinned": "archive",
     "sha256": "c496c4980bc1311f94ab187329c8ea313ccfbf118daa1121b630a6b87b516578",
     "file": "eps-roger-prevot-27-2026.html"
   },

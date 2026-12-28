@@ -26,7 +26,8 @@
     "title": "CH Henri Guérin (Pierrefeu-du-Var), coordonnées tous sites",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-pierrefeu.fr/coordonnees-tous-sites/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228003309id_/https://www.ch-pierrefeu.fr/coordonnees-tous-sites/",
+    "pinned": "archive",
     "sha256": "6b4022310e20e39142e45c95d79cc782b62cdeb4b893e6d9562f40123d47842d",
     "file": "ch-pierrefeu-coordonnees-2026.html"
   },
@@ -69,8 +70,9 @@
     "title": "Santé.fr, CMP pôle santé mentale (Le Malmont, 83G12 et 83G13)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-ch/draguignan/ch-dracenie-psy-gen-hj-amb-g12-13/cmp-pole-sante-mentale-le-malmont-secteur-g12g13",
-    "archive_pending": true,
-    "sha256": "5d7dfc0a599e6b7354384620e8bd66c416a7ad86814dd42bfa9f48c4f91e4ed7",
+    "archive": "https://web.archive.org/web/20261228003452id_/https://www.sante.fr/centre-hospitalier-ch/draguignan/ch-dracenie-psy-gen-hj-amb-g12-13/cmp-pole-sante-mentale-le-malmont-secteur-g12g13",
+    "pinned": "archive",
+    "sha256": "239f6ed0cd5f13f298e9699866474ade05fe692fe79822a35e74a0fe6827b968",
     "file": "sante-fr-cmp-le-malmont-83g12-83g13-2026.html",
     "keep_finess": true
   },
