@@ -693,6 +693,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 26,"82b, Boulevard Pierre Tézier 26000 VALENCE",44.90610,4.91001,0.96,housenumber,Boulevard Pierre Tézier,26000,Valence,,26362
 26,"Avenue Maréchal Leclerc, 26190 Saint-Jean-en-Royans",45.02218,5.29078,0.95,street,Avenue Maréchal Leclerc,26190,Saint-Jean-en-Royans,,26307
 26,"CH de Die, Maison Administrative 17 rue Léon Archimbaud 26150 DIE",44.75597,5.37119,0.58,housenumber,Rue Léon Archimbaud,26150,Die,,26113
+26,"Domaine des Rebatières, 26760 Montéléger",44.87747,4.91672,0.72,street,Route des Rebatieres,26760,Montéléger,,26196
 26,Espace Béranger 7 rue du Lieutenant Prunet 26400 CREST,44.73373,5.01098,0.57,housenumber,Rue Lieutenant Michel Prunet,26400,Crest,,26108
 26,Rue Guillaume de Pays ZAC les Laurons 26110 NYONS,44.35141,5.12106,0.65,street,Rue Guillaume de Pays,26110,Nyons,,26220
 26,Rue Pierre Valette BP 30 26240 SAINT VALLIER,45.17555,4.82038,0.95,street,Rue Pierre Valette,26240,Saint-Vallier,,26333

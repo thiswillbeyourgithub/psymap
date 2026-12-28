@@ -56,5 +56,16 @@
     "sha256": "b602fed8ee2acf8c853fe29012d3e03dc00398eaccbe423bd71bb04e91e3f419",
     "file": "sante-fr-cattp-enfants-montelimar-2026.html",
     "keep_finess": true
+  },
+  "chdv-rapport-activite-2025": {
+    "note": "Activity report 2025 of the CH Drôme Vivarais. Page 10: the poles are the sectors Pôle Nord (26G12), Pôle Centre (26G34), Pôle Sud (26G56) and Pôle Enfant (26I70). Capacity tables: Unité polaire Nord 1 and 2 (page 32), Centre 1 and 2 (page 38), Sud 1 and 2 (page 43), Unité Dolto (page 27, listed as « UNITÉ DOLTO 26I01 » on page 29), all in Montéléger. Page 49: the UAEO of the transversal pole works for all the territorial poles and takes the first hospitalisations. Pôle Nord units listed in 26G01 and 26G02, Sud units in 26G05 and 26G06, Centre units in 26G04 only (the repo puts the Die antenna of the Sud pole in 26G03), UAEO in 26G01 to 26G06, Dolto in 26I01 only. No phone is given for the units. Appended to the sectors' structures.",
+    "name": "Rapport d'activité 2025 du Centre hospitalier Drôme Vivarais",
+    "title": "CH Drôme Vivarais, rapport d'activité 2025",
+    "edition": "juin 2026",
+    "url": "https://www.ch-dromevivarais.fr/wp-content/uploads/2026/08/Rapport-dactivite-CHDV-2025.pdf",
+    "archive_pending": true,
+    "sha256": "bed73b24aad7cfca497ed694ed39aec6e25cc36090e7c8609021d64b2306f734",
+    "file": "chdv-rapport-activite-2025.pdf",
+    "append": true
   }
 }
