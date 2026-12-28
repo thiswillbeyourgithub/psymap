@@ -56,6 +56,29 @@
     "file": "ght09-cmp-enfants-saint-girons-2026.html",
     "keep_finess": true
   },
+  "ght09-cmp-enfants-lavelanet": {
+    "note": "Pages of the GHT de l'Ariège (CHAC CMP, modified June 2026, unchanged in October 2026): medical secretariats, the town only for Lavelanet children (Santé.fr address through a geocode override), the address for Foix. keep_finess.",
+    "name": "GHT de l'Ariège",
+    "title": "CMP Enfants Lavelanet (CHAC)",
+    "edition": "juin 2026",
+    "url": "https://www.ght09.fr/cmp-enfants-lavelanet-chac/",
+    "archive": "https://web.archive.org/web/20260718184649id_/https://www.ght09.fr/cmp-enfants-lavelanet-chac/",
+    "pinned": "archive",
+    "sha256": "aa1fdf05e031c7208f781ef1af894baffc2a1e8fae973bebc8fab0152e880f03",
+    "file": "ght09-cmp-enfants-lavelanet-2026.html",
+    "keep_finess": true
+  },
+  "ght09-cmp-foix": {
+    "name": "GHT de l'Ariège",
+    "title": "CMP de Foix Haute-Ariège (CHAC)",
+    "edition": "juin 2026",
+    "url": "https://www.ght09.fr/cmp-de-foix-haute-ariege-chac/",
+    "archive": "https://web.archive.org/web/20260718185017id_/https://www.ght09.fr/cmp-de-foix-haute-ariege-chac/",
+    "pinned": "archive",
+    "sha256": "1aa2a319a9c3122bf647f05c3059f3bf18f66815031c31ae9e0bf372ef9afdd9",
+    "file": "ght09-cmp-foix-2026.html",
+    "keep_finess": true
+  },
   "creai-occitanie-ariege-2020": {
     "name": "« Repérage et prise en charge précoce : CAMSP, CMP, CMPP » (Ariège), CREAI-ORS Occitanie pour l'ARS Occitanie, septembre 2020",
     "title": "CREAI-ORS Occitanie, CAMSP CMP CMPP de l'Ariège",
