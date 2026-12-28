@@ -1558,6 +1558,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 52,"4 rue des Ursulines, 52300 Joinville",48.44405,5.13697,0.96,housenumber,Rue des Ursulines,52300,Joinville,,52250
 52,"4 rue du Val Barizien, 52000 Chaumont",48.10810,5.13515,0.97,housenumber,Rue du Val Barizien,52000,Chaumont,,52121
 52,"66, avenue Carnot, 52000 Chaumont",48.11937,5.13952,0.97,housenumber,Avenue Carnot,52000,Chaumont,,52121
+52,Carrefour Henri Rollin 52100 Saint-Dizier,48.63415,4.95512,0.95,street,Carrefour Henri Rollin,52100,Saint-Dizier,,52448
 52,Centre Hospitalier - rue de la Pitié Joinville,48.43812,5.13690,0.56,street,Rue de la Pitié,52300,Joinville,,52250
 52,"avenue du Capitaine Baudoin, 52200 Langres",47.85450,5.32976,0.96,street,Avenue du Capitaine Baudoin,52200,Langres,Langres,52269
 52,"route de Nancy, 52200 Langres",47.86817,5.32860,0.77,street,Rue de Nancy,52200,Langres,Langres,52269

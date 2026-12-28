@@ -34,7 +34,7 @@
     "append": true
   },
   "ght-coeurgrandest-hospitalisation-complete-12-ans": {
-    "note": "GHT Coeur Grand Est page of the full-time units for adolescents. The CGLPL report on the CH de Verdun Saint-Mihiel (visit of January 2023, p. 69) says its UHA « a une vocation départementale », so it goes on both Meuse child sectors, 55I01 and 55I02. Appended to the sectors' structures.",
+    "note": "GHT Coeur Grand Est page of the full-time units for adolescents. The CGLPL report on the CH de Verdun Saint-Mihiel (visit of January 2023, p. 69) says its UHA « a une vocation départementale », so it goes on both Meuse child sectors, 55I01 and 55I02. The only unit it gives for the CH de la Haute-Marne, MODADO (Saint-Dizier), goes on 52I01, the CH's and the department's only child sector. Appended to the sectors' structures.",
     "name": "Page « Hospitalisation complète (+12 ans) », site du GHT Coeur Grand Est, consultée en décembre 2026",
     "title": "GHT Coeur Grand Est, hospitalisation complète (+12 ans)",
     "edition": "consultée en décembre 2026",
