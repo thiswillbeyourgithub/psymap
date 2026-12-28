@@ -1587,6 +1587,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"1, rue des Comices, 59650 Villeneuve-d’Ascq",50.64061,3.15241,0.97,housenumber,Rue des Comices,59650,Villeneuve-d'Ascq,,59009
 59,"10 bis, place du marché aux toiles, 59280 Armentières",50.68822,2.88269,0.84,housenumber,Place du Marche aux Toiles,59280,Armentières,,59017
 59,"101, rue des prêtres - Le Cerisier, 59660 Merville",50.64523,2.63637,0.72,housenumber,Rue des Pretres,59660,Merville,,59400
+59,104 rue du Général Leclerc 59280 Armentières,50.68359,2.88859,0.97,housenumber,Rue du General Leclerc,59280,Armentières,,59017
 59,"108, rue Félix Coquelle, 59240 Dunkerque",51.03861,2.41204,0.98,housenumber,Rue Félix Coquelle,59240,Dunkerque,Dunkerque,59183
 59,"11 rue Notre Dame, Condé-sur-l'Escaut",50.45031,3.59258,0.96,housenumber,Rue Notre-dame,59163,Condé-sur-l'Escaut,,59153
 59,"11, rue Diligent, 59155 Faches-Thumesnil",50.60501,3.06636,0.84,housenumber,Rue André Diligent,59155,Faches-Thumesnil,,59220
@@ -1598,11 +1599,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"13, rue Denis Papin, 59760 Grande-Synthe",51.01915,2.29822,0.96,housenumber,Rue Denis Papin,59760,Grande-Synthe,,59271
 59,"13, résidence Matisse - Place du marché, 59620 Aulnoye-Aymeries",50.19706,3.84080,0.81,housenumber,Résidence Henri Matisse Pl du Marché,59620,Aulnoye-Aymeries,,59033
 59,"142, rue Gambetta, 59330 Hautmont",50.25732,3.90899,0.97,housenumber,Rue Gambetta,59330,Hautmont,,59291
+59,"155 Rue du Président Coty, 59200 Tourcoing",50.74342,3.18159,0.98,housenumber,Rue du Président Coty,59200,Tourcoing,,59599
 59,"172, rue de Wazemmes, 59000 Lille",50.62309,3.05498,0.98,housenumber,Rue de Wazemmes,59000,Lille,Lille,59350
 59,"18, rue Sencier, 59611 Fourmies cedex",50.01632,4.05526,0.84,housenumber,Rue Sencier,59610,Fourmies,,59249
 59,"181, rue Gauthier, 59400 Cambrai",50.16226,3.25603,0.98,housenumber,Rue Gauthier,59400,Cambrai,,59122
 59,"187, route de Douai, 59165 Auberchicourt",50.33425,3.22347,0.83,housenumber,Rue de Douai,59165,Auberchicourt,,59024
 59,"19 Bis Av. du Président John F. Kennedy, 59000 Lille",50.63203,3.06727,0.67,housenumber,Avenue du Président John-Fitzgerald Kennedy,59800,Lille,Lille,59350
+59,"2 Rue André Verhaeghe, 59000 Lille",50.60695,3.05585,0.76,housenumber,Rue Désiré Verhaeghe,59000,Lille,Lille,59350
 59,"2, Grand'Place, 59560 Comines",50.76499,3.00671,0.96,housenumber,Grand Place,59560,Comines,,59152
 59,"20, bis avenue de la Libération, 59310 Orchies",50.47303,3.23655,0.91,housenumber,Avenue de la Liberation,59310,Orchies,,59449
 59,"201, rue d'Arras, 59500 Douai",50.36755,3.07287,0.97,housenumber,Rue d’Arras,59500,Douai,,59178
@@ -1664,6 +1667,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"91, rue du Dr V. Leplat, 59150 Wattrelos",50.70011,3.21204,0.65,street,Rue du Docteur Victor Leplat,59150,Wattrelos,,59650
 59,"92, rue du Général De Gaulle, 59370 Mons-en-Barœul",50.64511,3.10069,0.98,housenumber,Rue du Général De Gaulle,59370,Mons-en-Barœul,,59410
 59,"967 av de Rosendaël, J. Callache, 59385 Dunkerque Cedex 1",51.03850,2.39914,0.61,housenumber,Avenue de Rosendaël Jacques Collache,59240,Dunkerque,Dunkerque,59183
+59,"Allée du Bois de l'Hôpital, 59113 Seclin",50.54738,3.01886,0.73,street,Chemin du Bois de l’Hopital,59113,Seclin,,59560
 59,"Avenue Aristide Briand, 59280 Armentières",50.68900,2.88345,0.96,street,Avenue Aristide Briand,59280,Armentières,,59017
 59,"Bâtiment des USN, 104 rue du Général Leclerc, 59280 Armentières",50.68359,2.88859,0.97,housenumber,Rue du General Leclerc,59280,Armentières,,59017
 59,"Château Leroux, 272 rue Jean-Jaurès, 59264 Onnaing",50.38666,3.60105,0.97,housenumber,Rue Jean Jaurès,59264,Onnaing,,59447

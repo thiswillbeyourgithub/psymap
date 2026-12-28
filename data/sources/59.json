@@ -287,5 +287,49 @@
     "sha256": "f40ac2b02d1a37e0bb2c360404ca56549c10eddca88a165037631fefc83167c1",
     "file": "ghtpsy-unites-toria-et-melusine-2026.html",
     "append": true
+  },
+  "cglpl-epsm-lm-2019": {
+    "note": "Nord, CGLPL report on the EPSM Lille-Métropole (visit of December 2019, published April 2021), page 15: full-time units of the Armentières site per sector, G07 La Pléiade, G18 La Clinique, G19 Cap-Hornier, G20 pavillon Lasègue, intersector I03 Nicolas de Staël. Unit names and full-time status as in the EPSM Lille-Métropole welcome booklet for nursing students (June 2023, https://www.epsm-lille-metropole.fr/sites/default/files/2023-09/2306_Livret-d-accueil-etudiants-paramedicaux.pdf). Pins from the EPSM address (geocode overrides).",
+    "name": "« Rapport de visite : Établissement public de santé mentale de Lille-Métropole (Nord) », CGLPL, avril 2021 (visite du 9 au 13 décembre 2019)",
+    "title": "CGLPL, EPSM de Lille-Métropole",
+    "edition": "avril 2021",
+    "url": "https://www.cglpl.fr/app/uploads/2021/04/Rapport-de-visite-de-l%C3%A9tablissement-public-de-sant%C3%A9-mentale-de-Lille-M%C3%A9tropole-Nord.pdf",
+    "archive_pending": true,
+    "sha256": "c665e4b254e972c7b6cd9366bf9991d5903e4a2d8cf988ab44bd61d5cedd70b7",
+    "file": "cglpl-epsm-lm-2019.pdf",
+    "append": true
+  },
+  "epsm-lm-clinique-de-seclin": {
+    "note": "Nord, EPSM Lille-Métropole hospitalisation site of Seclin. Its full-time units Ponctuation (16 beds), Parenthèse (16 beds) and the CAC (2 beds, short stays) are listed for the pole 59G09/59G10 in the EPSM Lille-Métropole welcome booklet for nursing students (June 2023, https://www.epsm-lille-metropole.fr/sites/default/files/2023-09/2306_Livret-d-accueil-etudiants-paramedicaux.pdf); the CGLPL report (April 2021) gives the 31 Seclin beds to G09/10.",
+    "name": "Page « Clinique de Seclin », EPSM Lille-Métropole, consultée en décembre 2026",
+    "title": "EPSM Lille-Métropole, Clinique de Seclin",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-lille-metropole.fr/structures/clinique-de-seclin",
+    "archive_pending": true,
+    "sha256": "6ef681e9b74adbf96e9ee5b1046380d22aedbb5029aac09212872d237ec6593b",
+    "file": "epsm-lm-clinique-de-seclin-2026.html",
+    "append": true
+  },
+  "epsm-lm-unites-tourquennoises": {
+    "note": "Nord, EPSM Lille-Métropole hospitalisation site of Tourcoing (UTP). The EPSM Lille-Métropole welcome booklet for nursing students (June 2023, https://www.epsm-lille-metropole.fr/sites/default/files/2023-09/2306_Livret-d-accueil-etudiants-paramedicaux.pdf) lists under « Hospitalisation temps plein » of the pole 59G16/59G17 the CIAC (8 beds) and the bi-sectoral unit (18 beds), and the 16-25 full-time unit (10 beds, on the UTP site) for 59G16-17, G18 and I03.",
+    "name": "Page « Unités Tourquennoises de Psychiatrie », EPSM Lille-Métropole, consultée en décembre 2026",
+    "title": "EPSM Lille-Métropole, Unités Tourquennoises de Psychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-lille-metropole.fr/structures/unites-tourquennoises-de-psychiatrie",
+    "archive_pending": true,
+    "sha256": "27a6a6aba0d8ffbdff34541886b8f2c3f6c1415b74ce35a1719170c642537a5a",
+    "file": "epsm-lm-unites-tourquennoises-2026.html",
+    "append": true
+  },
+  "epsm-lm-clinique-jerome-bosch": {
+    "note": "Nord, EPSM Lille-Métropole Clinique Jérôme Bosch, full-time hospitalisation of the pole 59G21 per the EPSM Lille-Métropole welcome booklet for nursing students (June 2023, https://www.epsm-lille-metropole.fr/sites/default/files/2023-09/2306_Livret-d-accueil-etudiants-paramedicaux.pdf) and the CGLPL report (April 2021).",
+    "name": "Page « Clinique Jérôme Bosch », EPSM Lille-Métropole, consultée en décembre 2026",
+    "title": "EPSM Lille-Métropole, Clinique Jérôme Bosch",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-lille-metropole.fr/structures/clinique-jerome-bosch",
+    "archive_pending": true,
+    "sha256": "c9148ef71937ef6b26be5d716e286772112d1370a50537748dae67432bb484a9",
+    "file": "epsm-lm-clinique-jerome-bosch-2026.html",
+    "append": true
   }
 }

@@ -26,3 +26,21 @@ ghtpsy-unites-toria-et-melusine-2026,0,59G05,Unité d'hospitalisation Toria,"Bâ
 ghtpsy-unites-toria-et-melusine-2026,0,59G05,Unité d'hospitalisation Mélusine,"Bâtiment des USN, 104 rue du Général Leclerc, 59280 Armentières",03 28 43 45 59,Unité commune aux secteurs 59G05 et 59G06.
 ghtpsy-unites-toria-et-melusine-2026,0,59G06,Unité d'hospitalisation Toria,"Bâtiment des USN, 104 rue du Général Leclerc, 59280 Armentières",03 28 43 47 72,Unité commune aux secteurs 59G05 et 59G06.
 ghtpsy-unites-toria-et-melusine-2026,0,59G06,Unité d'hospitalisation Mélusine,"Bâtiment des USN, 104 rue du Général Leclerc, 59280 Armentières",03 28 43 45 59,Unité commune aux secteurs 59G05 et 59G06.
+cglpl-epsm-lm-2019,15,59G07,Unité d’hospitalisation La Pléiade,Armentières,,Page sans rue : site de l'EPSM Lille-Métropole à Armentières.
+cglpl-epsm-lm-2019,15,59G18,"La Clinique du G18, hospitalisation temps plein",Armentières,,À partir de 16 ans. Page sans rue : site de l'EPSM Lille-Métropole à Armentières.
+cglpl-epsm-lm-2019,15,59G19,Hospitalisation temps plein Cap Hornier,Armentières,,Page sans rue : site de l'EPSM Lille-Métropole à Armentières.
+cglpl-epsm-lm-2019,15,59G20,"Unité Charles Lasègue, hospitalisation à temps plein",Armentières,,Page sans rue : site de l'EPSM Lille-Métropole à Armentières.
+cglpl-epsm-lm-2019,15,59I03,"Clinique Nicolas de Staël, hospitalisation à temps complet",Armentières,,"Unité intersectorielle de psychiatrie infanto-juvénile, 12-16 ans. Page sans rue : site de l'EPSM Lille-Métropole à Armentières."
+epsm-lm-clinique-de-seclin,0,59G09,Unité d’hospitalisation Ponctuation (Clinique de Seclin),"Allée du Bois de l'Hôpital, 59113 Seclin",03 62 21 20 30,Unité commune aux secteurs 59G09 et 59G10.
+epsm-lm-clinique-de-seclin,0,59G09,Unité d’hospitalisation Parenthèse (Clinique de Seclin),"Allée du Bois de l'Hôpital, 59113 Seclin",03 62 21 20 30,Unité commune aux secteurs 59G09 et 59G10.
+epsm-lm-clinique-de-seclin,0,59G09,"Centre d’accueil et de crise (CAC), hospitalisation (Clinique de Seclin)","Allée du Bois de l'Hôpital, 59113 Seclin",03 62 21 20 30,Unité commune aux secteurs 59G09 et 59G10.
+epsm-lm-clinique-de-seclin,0,59G10,Unité d’hospitalisation Ponctuation (Clinique de Seclin),"Allée du Bois de l'Hôpital, 59113 Seclin",03 62 21 20 30,Unité commune aux secteurs 59G09 et 59G10.
+epsm-lm-clinique-de-seclin,0,59G10,Unité d’hospitalisation Parenthèse (Clinique de Seclin),"Allée du Bois de l'Hôpital, 59113 Seclin",03 62 21 20 30,Unité commune aux secteurs 59G09 et 59G10.
+epsm-lm-clinique-de-seclin,0,59G10,"Centre d’accueil et de crise (CAC), hospitalisation (Clinique de Seclin)","Allée du Bois de l'Hôpital, 59113 Seclin",03 62 21 20 30,Unité commune aux secteurs 59G09 et 59G10.
+epsm-lm-unites-tourquennoises,0,59G16,"Unités Tourquennoises de Psychiatrie (UTP), hospitalisation temps plein","155 Rue du Président Coty, 59200 Tourcoing",03 62 59 00 00,Unité commune aux secteurs 59G16 et 59G17.
+epsm-lm-unites-tourquennoises,0,59G17,"Unités Tourquennoises de Psychiatrie (UTP), hospitalisation temps plein","155 Rue du Président Coty, 59200 Tourcoing",03 62 59 00 00,Unité commune aux secteurs 59G16 et 59G17.
+epsm-lm-unites-tourquennoises,0,59G16,Unité d’hospitalisation intersectorielle à temps complet 16-25 ans (UTP),"155 Rue du Président Coty, 59200 Tourcoing",03 62 59 00 00,"Unité commune aux secteurs 59G16, 59G17, 59G18 et 59I03."
+epsm-lm-unites-tourquennoises,0,59G17,Unité d’hospitalisation intersectorielle à temps complet 16-25 ans (UTP),"155 Rue du Président Coty, 59200 Tourcoing",03 62 59 00 00,"Unité commune aux secteurs 59G16, 59G17, 59G18 et 59I03."
+epsm-lm-unites-tourquennoises,0,59G18,Unité d’hospitalisation intersectorielle à temps complet 16-25 ans (UTP),"155 Rue du Président Coty, 59200 Tourcoing",03 62 59 00 00,"Unité commune aux secteurs 59G16, 59G17, 59G18 et 59I03."
+epsm-lm-unites-tourquennoises,0,59I03,Unité d’hospitalisation intersectorielle à temps complet 16-25 ans (UTP),"155 Rue du Président Coty, 59200 Tourcoing",03 62 59 00 00,"Unité commune aux secteurs 59G16, 59G17, 59G18 et 59I03."
+epsm-lm-clinique-jerome-bosch,0,59G21,"Clinique Jérôme Bosch, hospitalisation à temps complet","2 Rue André Verhaeghe, 59000 Lille",03 28 82 12 70,
