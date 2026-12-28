@@ -598,10 +598,11 @@ code,structure,url,note
 74G06,,https://www.ch-epsm74.org/comment-et-ou-consulter-1424,Page « Comment et où consulter » de l'EPSM de la Vallée de l'Arve.
 74I02,,https://www.ch-epsm74.org/la-psychiatrie-enfant-1417,Psychiatrie de l'enfant de l'EPSM de la Vallée de l'Arve.
 74I04,,https://www.ch-epsm74.org/la-psychiatrie-enfant-1417,Psychiatrie de l'enfant de l'EPSM de la Vallée de l'Arve.
-79G01,,,"Cherché : le site du CH de Niort ne liste pas ses CMP (seul un site tiers, santementale79.fr, le fait)."
-79G02,,,"Cherché : le site du CH de Niort ne liste pas ses CMP (seul un site tiers, santementale79.fr, le fait)."
-79G03,,,"Cherché : le site du CH de Niort ne liste pas ses CMP (seul un site tiers, santementale79.fr, le fait)."
-79I01,,,"Cherché : le site du CH de Niort ne liste pas ses CMP (seul un site tiers, santementale79.fr, le fait)."
+79G01,CMP La Clémentine,https://www.ch-niort.fr/patients-residents-et-accompagnants/nos-services/centre-medico-psychologique-la-clementine,
+79G02,CMP - CATTP de Chef-Boutonne,https://www.ch-niort.fr/patients-residents-et-accompagnants/nos-services/cmp-cattg-de-chef-boutonne,
+79G02,CMP - CATTP de Melle,https://www.ch-niort.fr/patients-residents-et-accompagnants/nos-services/cmp-cattg-de-melle,
+79G03,CMP de Saint-Maixent-l'École,https://www.ch-niort.fr/patients-residents-et-accompagnants/nos-services/cmp-cattg-de-saint-maixent,
+79I01,CMP enfants et adolescents de Melle,https://www.ch-niort.fr/patients-residents-et-accompagnants/nos-services/cmp-cattg-de-melle,
 03G01,,https://www.ch-moulins-yzeure.fr/specialite/cmp-adulte-moulins/,CMP adulte de Moulins (CH Moulins-Yzeure).
 03G02,,https://www.ch-moulins-yzeure.fr/specialite/cmp-adulte-moulins/,CMP adulte de Moulins (CH Moulins-Yzeure).
 03G03,,https://www.ch-vichy.fr/services/psychiatrie/,Psychiatrie du CH de Vichy (CMP Vichy Est et Ouest).
@@ -758,7 +759,7 @@ code,structure,url,note
 19G01,,https://www.ch-tulle.fr/fr/nos-services/psychiatrie/psychiatrie-extra-hospitaliere,Psychiatrie extra-hospitalière du CH de Tulle (CMP).
 19G02,,https://ch-brive.fr/service/centre-medico-psychologique-cmp/,CMP adultes du CH de Brive.
 19G03,,https://www.ch-eygurande.fr/offre-soins/ambulatoire/,"Soins ambulatoires du CH du Pays d'Eygurande (CMP Ussel, Bort-les-Orgues, Merlines)."
-19I01,,,Cherché : aucune page de pédopsychiatrie sur le site du CH de Brive.
+19I01,,https://ch-brive.fr/service/centre-medico-psychologique-pour-enfants/,"Page des CMP enfants du CH de Brive (Brive, Objat, Tulle, Uzerche, Égletons)."
 21G01,,https://www.chu-dijon.fr/service/psychiatrie-adultes,Psychiatrie adulte du CHU de Dijon (CMP/CATTP).
 21G03,,,Cherché : le site du CH de Semur-en-Auxois a un certificat TLS invalide.
 21I01,,https://www.chu-dijon.fr/service/psychiatrie-enfant-adolescent,Psychiatrie de l'enfant et de l'adolescent du CHU de Dijon.
@@ -841,13 +842,13 @@ code,structure,url,note
 13G16,Centre Medico Psychologique le Parc,https://ch-edouard-toulouse.fr/ou-consulter/cmp-du-parc-s16,
 13I05,CMP enfants Saint-Louis,https://ch-edouard-toulouse.fr/ou-consulter/cmp-st-louis,
 13I06,CMP Pythéas,https://ch-edouard-toulouse.fr/ou-consulter/cmp-pytheas-enfants,
-24G01,,,Cherché : le site du CH Vauclaire répond 503 (contrôle anti-robots).
-24G02,,,Cherché : le site du CH Vauclaire répond 503 (contrôle anti-robots).
-24G03,,,Cherché : le site du CH Vauclaire répond 503 (contrôle anti-robots).
+24G01,,https://www.ch-vauclaire.fr/les-poles/pole-b/,"Pôle adulte « Bergerac » du CH Vauclaire (répond 503 à curl, s'ouvre dans un navigateur)."
+24G02,,https://www.ch-vauclaire.fr/les-poles/pole-adulte-les-deux-vallees/,"Pôle adulte « Les deux vallées » (Nontron, Vallée de l'Isle) du CH Vauclaire (répond 503 à curl, s'ouvre dans un navigateur)."
+24G03,,https://www.ch-vauclaire.fr/les-poles/pole-adulte-les-deux-vallees/,"Pôle adulte « Les deux vallées » (Nontron, Vallée de l'Isle) du CH Vauclaire (répond 503 à curl, s'ouvre dans un navigateur)."
 24G04,,,Cherché : le site du CH de Périgueux répond 503 (maintenance).
 24G06,,,Cherché : le site du CH Vauclaire répond 503 (contrôle anti-robots).
 24G07,,,Cherché : le site du CH de Périgueux répond 503 (maintenance).
-24I01,,,Cherché : le site du CH Vauclaire répond 503 (contrôle anti-robots).
+24I01,,https://www.ch-vauclaire.fr/les-poles/pole-pedopsychiatrie/,"Pôle de pédopsychiatrie du CH Vauclaire (répond 503 à curl, s'ouvre dans un navigateur)."
 24I02,,,Cherché : le site du CH de Périgueux répond 503 (maintenance).
 25I02,,,Cherché : le site de l'AHBFC n'a pas de page des CMP enfants de Montbéliard.
 28G01,,https://www.ch-henriey.fr/Contenu/telechargement/Offre%20de%20soins%20et%20hebergement%202024.pdf,"Offre de soins 2024 du CH Henri Ey (CMP de Bonneval, Châteaudun, Nogent-le-Rotrou)."
