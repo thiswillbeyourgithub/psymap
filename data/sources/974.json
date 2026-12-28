@@ -74,5 +74,28 @@
     "pinned": "archive",
     "sha256": "4e7588153f1b3461a7d3f7956a8b682faac9ea24023ba39b9cce3920e89bdf1c",
     "file": "chu-reunion-corail-2024.html"
+  },
+  "epsmr-offre-de-soins": {
+    "doc": "epsmr-offre-de-soins, chu-reunion-lagon: transcribed_cmps.py (La Réunion, web pages, append; the Corail rows cite chu-reunion-corail).",
+    "note": "EPSM de La Réunion, care offer page: its full-time units listed under the North, East and West sectors (adult: Jasmin and Ylang Ylang, Alamanda and Acacias, Jamrose, Cardamome and Jacaranda; child: Vanille under each sector), the three pôles being 99G01/99I01, 99G02/99I02 and 99G03/99I05 (epsmr-ra2025). Vanille is « la seule unité d'hospitalisation pédopsychiatrique publique pour La Réunion et Mayotte » (2025 activity report, p.13) and also takes the minors of the CHU site Sud (CGLPL report on the CHU of Saint-Pierre, visit of October 2024, p.44: https://www.cglpl.fr/app/uploads/2025/09/rapport-de-visite-du-pole-de-psychiatrie-du-centre-hospitalier-universitaire-de-la-reunion-a-saint-pierre-la-reunion.pdf), so it is added to 99I03 and 99I04 too. The regional USIP is left out. Undated page.",
+    "name": "« L'offre de soins », Établissement public de santé mentale de La Réunion, consultée en décembre 2026",
+    "title": "EPSMR, l'offre de soins",
+    "edition": "consultée en décembre 2026",
+    "url": "https://epsmr.org/pole/1-l-offre-de-soins/",
+    "archive_pending": true,
+    "sha256": "2ed281df87d37cae2776c99204e8700b64bc25b68ccf8ba94fbd9350acb47772",
+    "file": "epsmr-offre-de-soins-2026.html",
+    "append": true
+  },
+  "chu-reunion-lagon": {
+    "note": "CHU de La Réunion, page of the closed full-time unit Lagon of its South site. The CGLPL report on the CHU of Saint-Pierre (visit of October 2024, p.9: https://www.cglpl.fr/app/uploads/2025/09/rapport-de-visite-du-pole-de-psychiatrie-du-centre-hospitalier-universitaire-de-la-reunion-a-saint-pierre-la-reunion.pdf) says that the patients in care without consent of the South site, whose psychiatry covers 99G04 and 99G05, are admitted in Lagon, and the Corail page (chu-reunion-corail) that Corail takes the South of the island, « des Avirons à Saint Philippe ». Both units are added to the two sectors.",
+    "name": "« Unité Hospitalisation LAGON », Centre hospitalier universitaire de La Réunion, novembre 2018",
+    "title": "CHU de La Réunion, unité Lagon",
+    "edition": "novembre 2018",
+    "url": "https://www.chu-reunion.fr/service/unite-hospitalisation-lagon/",
+    "archive_pending": true,
+    "sha256": "d510e2b1835d40a80680db330a2fb6a973ea84d86b6bf4f61a18899298009e4d",
+    "file": "chu-reunion-lagon-2018.html",
+    "append": true
   }
 }

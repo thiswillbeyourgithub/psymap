@@ -4497,8 +4497,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 974,"31 chemin Moulin Joli - Centre Eucalyptus, Bat B15, RDC, La Possession",-20.96004,55.32472,0.61,housenumber,Chemin Moulin Joli,97419,La Possession,,97408
 974,"31 chemin Moulin Joli - Centre Eucalyptus, Bat B16, 1er étage, La Possession",-20.96004,55.32472,0.66,housenumber,Chemin Moulin Joli,97419,La Possession,,97408
 974,"31 rue des Dahlias, Saint-Benoît",-21.05605,55.70953,0.81,housenumber,Rue des Dalhias,97470,Saint-Benoît,,97410
+974,"31 rue des Dalhias, 97470 Saint Benoît",-21.05605,55.70953,0.97,housenumber,Rue des Dalhias,97470,Saint-Benoît,,97410
+974,"31 rue des Dalhias, 97470 Saint-Benoît",-21.05605,55.70953,0.97,housenumber,Rue des Dalhias,97470,Saint-Benoît,,97410
 974,"35 rue des Dahlias, Saint-Benoît",-21.05528,55.70829,0.81,housenumber,Rue des Dalhias,97470,Saint-Benoît,,97410
+974,"42 chemin du Grand Pourpier, 97460 Saint-Paul",-20.97566,55.30026,0.90,housenumber,Chemin Grand Pourpier,97460,Saint-Paul,,97415
 974,"5 rue Galabé, Piton Saint-Leu",-21.21525,55.29706,0.76,housenumber,Rue Galabe,97424,Saint-Leu,,97413
 974,"8 bis rue André Lardy, Sainte-Marie",-20.89470,55.53263,0.89,housenumber,Rue André Lardy,97438,Sainte-Marie,,97418
 974,9 allée des Poètes 97410 Saint-Pierre,-21.34420,55.48769,0.97,housenumber,Allée des Poètes,97410,Saint-Pierre,,97416
 974,"95 rue Labourdonnais, Saint-Denis",-20.87505,55.45340,0.98,housenumber,Rue Labourdonnais,97400,Saint-Denis,,97411
+974,"Avenue Président Mitterrand, 97410 Saint-Pierre",-21.34487,55.48504,0.98,street,Avenue President Mitterrand,97410,Saint-Pierre,,97416
