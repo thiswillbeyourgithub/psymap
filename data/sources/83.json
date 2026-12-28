@@ -21,7 +21,7 @@
     "file": "passerelles83-enfant-2023.pdf"
   },
   "ch-pierrefeu-coordonnees-2026": {
-    "note": "Page « Coordonnées tous sites » of CH Henri Guérin (Pierrefeu-du-Var), the hospital's own directory of its sites by town: it gives the current address and phone of the adult CMPs of Brignoles, Cuers, Hyères, La Garde and Saint-Maximin (83G06 to 83G09) and of the four CMPEA of 83I03, replacing the 2023 Passerelles 83 repertoire for these rows. It prints no sector code: the sector of each CMP comes from the commune lists of the hospital's leaflets and uMap map (data/commune-checks.csv); the attachments of the Cuers adult CMP to 83G06, 83G08 and 83G09 come from the 2023 repertoire.",
+    "note": "Page « Coordonnées tous sites » of CH Henri Guérin (Pierrefeu-du-Var), the hospital's own directory of its sites by town: it gives the current address and phone of the adult CMPs of Brignoles, Cuers, Hyères, La Garde and Saint-Maximin (83G06 to 83G09) and of the four CMPEA of 83I03, replacing the 2023 Passerelles 83 repertoire for these rows. It prints no sector code: the sector of each CMP comes from the commune lists of the hospital's leaflets and uMap map (data/commune-checks.csv); the attachments of the Cuers adult CMP to 83G06, 83G08 and 83G09 come from the 2023 repertoire. It also gives the address and phone of the full-time units: their sector comes from the CGLPL report on the hospital (visit of 5 to 9 June 2023, https://www.cglpl.fr/app/uploads/2024/01/Rapport-de-visite-du-centre-hospitalier-Henri-Gu%C3%A9rin-de-Pierrefeu-du-Var-Var.pdf), page 11: pôle centre (G08) with Odyssée and Palmier 1, pôle nord (G06 and G09) with Platanes, pôle sud (G07) with Palmier 2, and the adolescent unit « Villa Nova » at La Garde, the unit of the hospital's single child and adolescent sector 83I03. The TED and psychiatry of the elderly units are left out.",
     "name": "Page « Coordonnées tous sites », CH Henri Guérin (Pierrefeu-du-Var), consultée en décembre 2026",
     "title": "CH Henri Guérin (Pierrefeu-du-Var), coordonnées tous sites",
     "edition": "consultée en décembre 2026",
@@ -264,5 +264,93 @@
     "archive_pending": true,
     "sha256": "b224c33a6a05ecd5f9d95a662cca3c98e91d6dc7b0b558cf21ce386a0ceaa02c",
     "file": "ch-pierrefeu-umap-adultes-2026.json"
+  },
+  "sante-fr-chits-psychiatrie-g01": {
+    "note": "Santé.fr (ROR) page of the unit « Psychiatrie g01 » of the CHI Toulon La Seyne-sur-Mer (hôpital Sainte-Musse): hospitalisation complète, psychiatrie adulte, address and phone (the hospital switchboard). The sector code is in the unit name; the CGLPL report on the psychiatric poles of the CHI (visit of 5 to 9 December 2016, https://www.cglpl.fr/app/uploads/2018/11/Rapport-de-visite-des-p%C3%B4les-de-psychiatrie-du-centre-hospitalier-intercommunal-de-Toulon-La-Seyne-sur-Mer-Var.pdf, page 9) also places the full-time beds of sectors G01 to G03 at the hôpital Sainte-Musse. Listed in 83G01. Appended to the sector's structures.",
+    "name": "Fiche « Psychiatrie g01 », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, psychiatrie G01 du CHI Toulon La Seyne-sur-Mer (hôpital Sainte-Musse)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/toulon/chits-hopital-sainte-musse-toulon/psychiatrie-g01",
+    "archive_pending": true,
+    "sha256": "d4c98d73e486d432dd431e5e8c2037b38b3cddf10d03d3ec2eec28a4f1830a9c",
+    "file": "sante-fr-chits-psychiatrie-g01-2026.html",
+    "append": true
+  },
+  "sante-fr-chits-psychiatrie-g02": {
+    "note": "Santé.fr (ROR) page of the unit « Psychiatrie g02 » of the CHI Toulon La Seyne-sur-Mer (hôpital Sainte-Musse): hospitalisation complète, psychiatrie adulte, address and phone (the hospital switchboard). The sector code is in the unit name; the CGLPL report on the psychiatric poles of the CHI (visit of 5 to 9 December 2016, https://www.cglpl.fr/app/uploads/2018/11/Rapport-de-visite-des-p%C3%B4les-de-psychiatrie-du-centre-hospitalier-intercommunal-de-Toulon-La-Seyne-sur-Mer-Var.pdf, page 9) also places the full-time beds of sectors G01 to G03 at the hôpital Sainte-Musse. Listed in 83G02. Appended to the sector's structures.",
+    "name": "Fiche « Psychiatrie g02 », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, psychiatrie G02 du CHI Toulon La Seyne-sur-Mer (hôpital Sainte-Musse)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/toulon/chits-hopital-sainte-musse-toulon/psychiatrie-g02",
+    "archive_pending": true,
+    "sha256": "f20c5f0b14fedfad7c1a570512d98976e1e08b7027fefc662a1aef1f8ab41f63",
+    "file": "sante-fr-chits-psychiatrie-g02-2026.html",
+    "append": true
+  },
+  "sante-fr-chits-psychiatrie-g03": {
+    "note": "Santé.fr (ROR) page of the unit « Psychiatrie g03 » of the CHI Toulon La Seyne-sur-Mer (hôpital Sainte-Musse): hospitalisation complète, psychiatrie adulte, address and phone (the hospital switchboard). The sector code is in the unit name; the CGLPL report on the psychiatric poles of the CHI (visit of 5 to 9 December 2016, https://www.cglpl.fr/app/uploads/2018/11/Rapport-de-visite-des-p%C3%B4les-de-psychiatrie-du-centre-hospitalier-intercommunal-de-Toulon-La-Seyne-sur-Mer-Var.pdf, page 9) also places the full-time beds of sectors G01 to G03 at the hôpital Sainte-Musse. Listed in 83G03. Appended to the sector's structures.",
+    "name": "Fiche « Psychiatrie g03 », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, psychiatrie G03 du CHI Toulon La Seyne-sur-Mer (hôpital Sainte-Musse)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/toulon/chits-hopital-sainte-musse-toulon/psychiatrie-g03",
+    "archive_pending": true,
+    "sha256": "853d934bba9081285f8f61b0ec7112460d2c20d0780ac7e633daa3760967bf5a",
+    "file": "sante-fr-chits-psychiatrie-g03-2026.html",
+    "append": true
+  },
+  "sante-fr-chits-psychiatrie-g04": {
+    "note": "Santé.fr (ROR) page of the unit « Psychiatrie g04 » of the CHI Toulon La Seyne-sur-Mer (hôpital George Sand): hospitalisation complète, psychiatrie adulte, address and phone (the hospital switchboard). The sector code is in the unit name; the CGLPL report on the psychiatric poles of the CHI (visit of 5 to 9 December 2016, https://www.cglpl.fr/app/uploads/2018/11/Rapport-de-visite-des-p%C3%B4les-de-psychiatrie-du-centre-hospitalier-intercommunal-de-Toulon-La-Seyne-sur-Mer-Var.pdf, page 9) also places the full-time beds of sectors G04 and G05 at La Seyne-sur-Mer. Listed in 83G04. Appended to the sector's structures.",
+    "name": "Fiche « Psychiatrie g04 », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, psychiatrie G04 du CHI Toulon La Seyne-sur-Mer (hôpital George Sand)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/la-seyne-sur-mer/chits-george-sand-la-seyne-sur-mer/psychiatrie-g04",
+    "archive_pending": true,
+    "sha256": "2393546da68eba05a34df96e819c4fecd3b9ec55c3585383497d58a2ee1df3e8",
+    "file": "sante-fr-chits-psychiatrie-g04-2026.html",
+    "append": true
+  },
+  "sante-fr-chits-psychiatrie-g05": {
+    "note": "Santé.fr (ROR) page of the unit « Psychiatrie g05 » of the CHI Toulon La Seyne-sur-Mer (hôpital George Sand): hospitalisation complète, psychiatrie adulte, address and phone (the hospital switchboard). The sector code is in the unit name; the CGLPL report on the psychiatric poles of the CHI (visit of 5 to 9 December 2016, https://www.cglpl.fr/app/uploads/2018/11/Rapport-de-visite-des-p%C3%B4les-de-psychiatrie-du-centre-hospitalier-intercommunal-de-Toulon-La-Seyne-sur-Mer-Var.pdf, page 9) also places the full-time beds of sectors G04 and G05 at La Seyne-sur-Mer. Listed in 83G05. Appended to the sector's structures.",
+    "name": "Fiche « Psychiatrie g05 », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, psychiatrie G05 du CHI Toulon La Seyne-sur-Mer (hôpital George Sand)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/la-seyne-sur-mer/chits-george-sand-la-seyne-sur-mer/psychiatrie-g05",
+    "archive_pending": true,
+    "sha256": "4332d61326ec77ae078689815c9cd9344f3736b58b4611248435f800a385fafe",
+    "file": "sante-fr-chits-psychiatrie-g05-2026.html",
+    "append": true
+  },
+  "sante-fr-chi-fsr-psy-hc-1er-etage": {
+    "note": "Santé.fr (ROR) page of the unit « Psychiatrie adultes hc 1er étage » of the CHI de Fréjus Saint-Raphaël: hospitalisation complète, psychiatrie adulte, address and phone (the hospital switchboard). The sector comes from the CHI page « Psychiatrie » (source chi-fsr-psychiatrie, consulted in December 2026), which lists « Psychiatrie 1er étage » as « Unité fermée g11 ». Listed in 83G11. Appended to the sector's structures.",
+    "name": "Fiche « Psychiatrie adultes hc 1er étage », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, psychiatrie adultes, hospitalisation complète, 1er étage du CHI de Fréjus Saint-Raphaël",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/frejus/chi-de-frejus-saint-raphael-frejus/psychiatrie-adultes-hc-1er-etage",
+    "archive_pending": true,
+    "sha256": "ff4b3be32066af645ff26127d341e43159b7ad9b776dfc52692950a62dece0c2",
+    "file": "sante-fr-chi-fsr-psy-hc-1er-etage-2026.html",
+    "append": true
+  },
+  "sante-fr-chi-fsr-psy-hc-2eme-etage": {
+    "note": "Santé.fr (ROR) page of the unit « Psychiatrie adultes hc 2ème étage » of the CHI de Fréjus Saint-Raphaël: hospitalisation complète, psychiatrie adulte, address and phone (the hospital switchboard). The sector comes from the CHI page « Psychiatrie » (source chi-fsr-psychiatrie, consulted in December 2026), which lists « Psychiatrie 2e étage » as « Unité ouverte g10 ». Listed in 83G10. Appended to the sector's structures.",
+    "name": "Fiche « Psychiatrie adultes hc 2ème étage », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, psychiatrie adultes, hospitalisation complète, 2e étage du CHI de Fréjus Saint-Raphaël",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/frejus/chi-de-frejus-saint-raphael-frejus/psychiatrie-adultes-hc-2eme-etage",
+    "archive_pending": true,
+    "sha256": "ccde004500be0fad6a978cc3a66bd6130e411cf3efe6329f2dc31b0cb6993381",
+    "file": "sante-fr-chi-fsr-psy-hc-2eme-etage-2026.html",
+    "append": true
+  },
+  "sante-fr-chi-fsr-arobase": {
+    "note": "Santé.fr (ROR) page of the unit « Arobase » of the CHI de Fréjus Saint-Raphaël: hospitalisation complète, psychiatrie de l'adolescent, patients aged 12 to 21, address and phone (the hospital switchboard). The CHI page « Femme Mère Enfant » (source chi-fsr-femme-mere-enfant) describes it as its full-time unit for adolescents (8 beds); the CHI has a single child and adolescent sector, 83I04 (ANAP map), so the unit is that sector's. Listed in 83I04. Appended to the sector's structures.",
+    "name": "Fiche « Unite d'hospitalisation adolescents arobase », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, unité d'hospitalisation adolescents Arobase du CHI de Fréjus Saint-Raphaël",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/frejus/chi-de-frejus-saint-raphael-frejus/unite-dhospitalisation-adolescents-arobase",
+    "archive_pending": true,
+    "sha256": "b848af56e6a419ff125665d8af159d47af07af7e5570696d703f8fbc9fb2ba45",
+    "file": "sante-fr-chi-fsr-arobase-2026.html",
+    "append": true
   }
 }
