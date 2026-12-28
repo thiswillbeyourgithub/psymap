@@ -206,6 +206,10 @@ FINESS_SOURCE: dict[str, str] = {
 # The MDPH 36 card of the CMP/CATTP of Buzançais (published December 2023)
 # gives 33 rue Aristide Briand and its own phone, 02 54 84 29 71: "" drops
 # "CENTRE MEDICO PSYCHOLOGIQUES ADULTES BUZANCAIS" (36G02, 37, no phone).
+# The EPSYLAN adolescent CMP leaflet (January 2026) serves Orvault from 407 rue
+# Louis de Broglie in Nantes, with the phone the MDPH 44 gave for the Orvault
+# CMPEA, and the EPSYLAN "Où consulter" page lists no Orvault site: "" drops
+# "CMPEA ORVAULT" (44I05, 36 rue Jules Verne, no phone).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -269,6 +273,7 @@ SECTORS: dict[str, str] = {
     "030008338": "",
     "310038039": "",
     "360009773": "",
+    "440064103": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."

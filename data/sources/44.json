@@ -149,6 +149,17 @@
     "sha256": "d6aabc0ed45d00a72c0e70c8444e1038c7af29f7eb1b92896d07e53b5eda4a44",
     "file": "epsylan-cmp-savenay-2024.pdf"
   },
+  "epsylan-cmp-ados-nantes-2026": {
+    "note": "Loire-Atlantique, 44I05: EPSYLAN leaflet of its adolescent care centre in Nantes (CMP, CATTG, day hospital), with the list of the towns its CMP serves, all in 44I05 on the ANAP map. keep_finess keeps the other FINESS units of 44I05.",
+    "name": "« Centre de soins pour adolescents de 13 à 17 ans, Nantes (PLA 891) », EPSYLAN, janvier 2026",
+    "title": "EPSYLAN, CMP pour adolescents de Nantes",
+    "edition": "janvier 2026",
+    "url": "https://www.ch-epsylan.fr/app/uploads/2020/10/PLA-891-Plaquette-Nantes-13-17-ans.pdf",
+    "archive_pending": true,
+    "sha256": "8352d5f6e3a94cf357a05c56e2eb55a85e116d0be5e185d9cf390cb537431dab",
+    "file": "epsylan-cmp-ados-nantes-2026.pdf",
+    "keep_finess": true
+  },
   "ch-daumezon-communes-par-secteur": {
     "doc": "ch-daumezon-communes-par-secteur, ch-saumur-communes-secteurs: commune_checks.py (Loire-Atlantique 44G07 to 44G09 and 44I03, the PDF prints G06 to G08 and I03; Maine-et-Loire adults 49G06, 49G07, 49G10; data/commune-checks.csv).",
     "name": "« Communes desservies par l'établissement », liste des communes par secteur, CH Georges Daumézon, mise à jour du 19 novembre 2020",
