@@ -742,5 +742,16 @@
     "sha256": "2c45acfb9673c1b578a14fbac0620910837d9a7d5f4ebe586942fbb58ec4a475",
     "file": "cglpl-aphm-psychiatrie-2024.pdf",
     "append": true
+  },
+  "sante-fr-chet-temps-plein-secteur-16": {
+    "note": "Santé.fr (ROR) page of the CH Édouard Toulouse full-time admission unit of sector 16 (13G16): hospitalisation complète, 18 to 65 years, 118 chemin de Mimet (Marseille 15e), the hospital phone given for the unit.",
+    "name": "Fiche « Admission temps plein - secteur 16 », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, admission temps plein, secteur 16 (CH Édouard Toulouse)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/marseille/ch-edouard-toulouse-marseille/admission-temps-plein-secteur-16",
+    "archive_pending": true,
+    "sha256": "bd0b3073b5b9964fe81ddaa81a964cfb9dedcb42c2a0d55c8325d0d40845536a",
+    "file": "sante-fr-chet-temps-plein-secteur-16-2026.html",
+    "append": true
   }
 }

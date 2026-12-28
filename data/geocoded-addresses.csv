@@ -276,6 +276,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"101 Avenue des caillols, 13012 Marseille",43.30375,5.43245,0.98,housenumber,Avenue des caillols,13012,Marseille,,13212
 13,"101, avenue des Caillols, 13012 Marseille 12e",43.30375,5.43245,0.89,housenumber,Avenue des caillols,13012,Marseille,,13212
 13,"109 Avenue du Petit Barthélémy, 13090 Aix-en-Provence",43.52245,5.43821,0.97,housenumber,Avenue du Petit Barthélémy,13090,Aix-en-Provence,,13001
+13,"118 Chemin de mimet, 13015 Marseille",43.38156,5.35844,0.98,housenumber,Chemin de mimet,13015,Marseille,,13215
 13,"118, chemin de Mimet, 13015 Marseille 15e",43.38156,5.35844,0.88,housenumber,Chemin de mimet,13015,Marseille,,13215
 13,12 chemin du temple 13200 Arles,43.70074,4.63709,0.97,housenumber,Chemin du Temple,13200,Arles,,13004
 13,"12 r gallieni, 13200 Arles",43.67967,4.61223,0.53,street,Rue du Maréchal Galliéni,13200,Arles,,13004
