@@ -98,5 +98,16 @@
     "sha256": "22cd4d818044aeed993449334a7202c932a4a0479763c15d1f96a35d9a2bee2b",
     "file": "ch-flers-service-entree-psychiatrie-2026.html",
     "append": true
+  },
+  "cpo-dispositif-adolescents": {
+    "note": "Orne, CPO d'Alençon adolescent service page as of December 2026: the service belongs to the CPO child psychiatry pole, which holds both child sectors 61I01 and 61I02 (ANAP map), and lists its only inpatient unit, the UHA (Pavillon Andaines, secretariat phone).",
+    "name": "Page « Dispositif pour adolescents », Centre psychothérapique de l'Orne, consultée en décembre 2026",
+    "title": "CPO d'Alençon, dispositif pour adolescents",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.cpo-alencon.fr/index.php/dispositif-pour-adolescents",
+    "archive_pending": true,
+    "sha256": "ef8c4ef172d0e081b466da5663cac0f0b7f79dfe06dbe217992c54801838da7b",
+    "file": "cpo-dispositif-adolescents-2026.html",
+    "append": true
   }
 }
