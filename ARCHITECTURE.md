@@ -162,4 +162,5 @@ Some logic exists in Python (build) and in JavaScript (browser) and must stay id
 - the link to a source: `source_link` (`parser/llm_pages.py`) and `sourceLink` (`web/common.js`), page of a PDF or ANAP map link template;
 - the inconsistencies of a commune or sector and their rendering: `place_issues` (`parser/datafile.py`) and `placeIssues` (`web/common.js`), `issues_md` (`parser/llm_pages.py`) and `issuesHtml` (`web/common.js`);
 - the displayed names, reused by the Markdown pages so an assistant reads the same words as the app: structure category names (`UNIT_LABELS` in `parser/llm_pages.py` and `web/common.js`) and source names (`source_name` and `sourceName`);
+- what a full-time hospitalisation unit is: `is_hospital_unit` (`parser/finess_parser.py`, so a unit never merges with the CMP at its address) and `isHospitalUnit` (`web/structure-search.js`, shown first on a sector card);
 - the geocoder origin: `GEOCODER_ORIGIN` (`parser/site_files.py`, for the CSP) and `GEOCODER` (`web/app.js`), checked by a test.

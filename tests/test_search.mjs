@@ -467,3 +467,11 @@ test("isHospitalUnit: inpatient units, not day or home hospitalization", () => {
   assert.equal(isHospitalUnit("Hospitalisation de jour Les Lilas"), false);
   assert.equal(isHospitalUnit("CMP Javel"), false);
 });
+
+test("isHospitalUnit: the full-time units added from the hospital pages count", () => {
+  // The two wards of the CH de Tulle (19G01, ch-tulle-psychiatrie-intra) are
+  // shown first on the sector card (results.js), beside its CMP.
+  const st = france.sectors["19G01"].st;
+  assert.ok(st.some((x) => isHospitalUnit(x.n) && /Tulle/.test(x.a)));
+  assert.ok(st.some((x) => !isHospitalUnit(x.n)));
+});

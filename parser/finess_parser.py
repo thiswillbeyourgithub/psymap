@@ -422,12 +422,30 @@ def explicit_code(name: str, dept: str) -> str:
     return ""
 
 
+def is_hospital_unit(name: str) -> bool:
+    """
+    Whether a structure is a full-time hospitalisation unit: its name says
+    « hospitalisation », not « hospitalisation de jour » nor « à domicile »
+    (HAD). Mirrors isHospitalUnit of web/structure-search.js for the names
+    the sources give.
+
+    >>> is_hospital_unit("Unité d’hospitalisation Rosa Parks"), is_hospital_unit("Hospitalisation de jour Les Lilas")
+    (True, False)
+    >>> is_hospital_unit("HAD - Hospitalisation à Domicile"), is_hospital_unit("CMP Javel")
+    (False, False)
+    """
+    n = f" {norm(name)} "
+    return " HOSPITALISATION " in n and " HAD " not in n and not re.search(r" HOSPITALISATION (DE JOUR|A DOMICILE) ", n)
+
+
 def kinds(name: str) -> set[str]:
     """
-    Kinds of a structure from its name: "cattp" (CATTP, CATTG, or spelled
+    Kinds of a structure from its name: "hosp" (full-time hospitalisation
+    unit, is_hospital_unit, only that kind), "cattp" (CATTP, CATTG, or spelled
     out as FINESS often does), "hj" (day hospital), "cmp" (named CMP or
     CMPEA, or anything else), for same_structure. A FINESS "CMP CATTG" unit
-    is both a CMP and a CATTG.
+    is both a CMP and a CATTG; a hospitalisation unit at the address of the
+    CMP of its hospital is another structure.
 
     >>> kinds("CATTG Adult Castelnaudary"), kinds("Hôpital de jour Les Arceaux"), kinds("CMP adultes Pagnol")
     ({'cattp'}, {'hj'}, {'cmp'})
@@ -437,7 +455,11 @@ def kinds(name: str) -> set[str]:
     ({'cattp'}, {'cattp'})
     >>> sorted(kinds("Ctre Medico-Psychologique/Ctre d'Accueil Therapeutique")), sorted(kinds("Centre Medico Psycho Centre Accueil Therapeutique Tps Partie"))
     (['cattp', 'cmp'], ['cattp', 'cmp'])
+    >>> kinds("Unité d’hospitalisation complète Le Cantou"), kinds("Unité d’hospitalisation de jour")
+    ({'hosp'}, {'cmp'})
     """
+    if is_hospital_unit(name):
+        return {"hosp"}
     n = norm(name)
     found = {
         k

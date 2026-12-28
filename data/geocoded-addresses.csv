@@ -492,19 +492,23 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 18,"77, rue Louis Mallet, 18000 Bourges",47.07987,2.38105,0.98,housenumber,Rue Louis Mallet,18000,Bourges,,18033
 18,Avenue Jean Bonnefont 36100 ISSOUDUN,46.95803,1.99695,0.96,street,Avenue Jean Bonnefont,36100,Issoudun,,36088
 18,"rue du Champ de Foire, 18800 Baugy",47.08281,2.72996,0.95,street,Rue du Champ de Foire,18800,Baugy,Baugy,18023
+19,"1 Rue Jean Filliol, 19100 Brive-la-Gaillarde",45.17126,1.53741,0.97,housenumber,Rue Jean Filliol,19100,Brive-la-Gaillarde,,19031
 19,"1, place du 19 Octobre, 19110 Bort-les-Orgues",45.40093,2.49579,0.95,housenumber,Place du 19 Octobre,19110,Bort-les-Orgues,,19028
 19,"14, rue du Commandant l’Herminier – 19100 Brive-La-Gaillarde",45.16632,1.50779,0.74,housenumber,Rue Cdt L'Herminier,19100,Brive-la-Gaillarde,,19031
 19,2 rue de la chapelle 19340 Merlines,45.64693,2.45893,0.95,housenumber,Rue de la Chapelle,19340,Merlines,,19134
 19,"2 rue des Charrons, 19800 Corrèze",45.37248,1.87215,0.95,housenumber,Rue des Charrons,19800,Corrèze,,19062
 19,"24, rue du Docteur Roux, 19100 Brive-la-Gaillarde",45.16001,1.53862,0.79,housenumber,Rue Doc Roux,19100,Brive-la-Gaillarde,,19031
 19,28 Avenue Jean Jaurès 19200 Ussel,45.55686,2.31729,0.96,housenumber,Avenue Jean Jaurès,19200,Ussel,,19275
+19,"3 place Maschat, 19000 Tulle",45.27038,1.76961,0.69,housenumber,Place du Docteur Maschat,19000,Tulle,,19272
 19,"3 rue du Docteur Sikora, 19300 Égletons",45.40541,2.04570,0.95,housenumber,Rue du Docteur Sikora,19300,Égletons,,19073
 19,32 Rue Jeanne d'Arc 19110 Bort-les-Orgues,45.40002,2.49576,0.95,housenumber,Rue Jeanne d'Arc,19110,Bort-les-Orgues,,19028
 19,"32, rue Jeanne d'Arc, 19110 Bort-les-Orgues",45.40002,2.49576,0.95,housenumber,Rue Jeanne d'Arc,19110,Bort-les-Orgues,,19028
 19,"8, rue de Grammont, 19200 Ussel",45.55385,2.31609,0.96,housenumber,Rue de Grammont,19200,Ussel,,19275
 19,Boulevard Doc Verlhac 19100 Brive-la-Gaillarde,45.16801,1.53547,0.96,street,Boulevard Doc Verlhac,19100,Brive-la-Gaillarde,,19031
+19,"La Cellette, 19340 Monestier-Merlines",45.64682,2.50507,0.66,street,La Vervialle,19340,Monestier-Merlines,,19141
 19,"Place Jean Tavé, Tulle",45.26644,1.77071,0.69,locality,,19000,Tulle,,19272
 19,Tulle,45.26718,1.76407,0.95,municipality,,19000,Tulle,,19272
+19,Ussel,45.55780,2.34413,0.95,street,Ussel,19200,Ussel,,19275
 19,"la Petite Ruelle, 19340 Merlines",45.64387,2.46045,0.64,street,La Grande Ruelle,19340,Merlines,,19134
 19,"place Jean Tave, 19000 Tulle",45.26644,1.77071,0.74,locality,,19000,Tulle,,19272
 19,"place Senechal, 19200 Ussel",45.54747,2.30971,0.85,street,Place du Senechal,19200,Ussel,,19275

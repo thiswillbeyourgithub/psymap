@@ -542,8 +542,16 @@ def accept(p: Position) -> bool:
     True
     >>> accept(replace(p, a="146, rue Charles de Gaulle, 91440 Bures-sur-Yvette"))
     True
+
+    A lieu-dit named after its commune is not the bare town a page prints:
+    « Ussel » alone went to the hamlet Ussel, 3 km from the town.
+
+    >>> accept(replace(p, d="19", a="Ussel", type="street", street="Ussel", city="Ussel", postcode="19200", citycode="19275"))
+    False
     """
     if p.lat is None or p.type not in PRECISE_TYPES:
+        return False
+    if p.street and words(p.street) == words(p.city):
         return False
     if p.score < MIN_SCORE and not (p.score >= MIN_NAMED_SCORE and named_street(p)):
         return False

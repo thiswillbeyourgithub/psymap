@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
 from build_data import FINESS_PHONE_NOTE  # noqa: E402
 from departments import sector_dept  # noqa: E402
-from finess_parser import norm  # noqa: E402
+from finess_parser import is_hospital_unit, norm  # noqa: E402
 from paths import TRANSCRIBED_CMPS_DIR  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
 from transcribed_cmps import read_transcribed_rows, source_page_text  # noqa: E402
@@ -59,15 +59,16 @@ def test_rows_are_on_their_page(key: str, page: int) -> None:
     missing += [(c.code, phone) for c in rows for phone in c.phones if f" {norm(phone)} " not in text]
     assert not missing
     # Without a phone only when the FINESS unit at its address lends one
-    # (test_phoneless_rows_take_the_finess_phone).
-    assert all(c.phones for c in rows) or PDF_SOURCES[key].get("keep_finess")
+    # (test_phoneless_rows_take_the_finess_phone), or for a hospitalisation
+    # unit whose page gives none (reached through the hospital).
+    assert all(c.phones or is_hospital_unit(c.name) for c in rows) or PDF_SOURCES[key].get("keep_finess")
 
 
 def test_phoneless_rows_take_the_finess_phone(france: dict) -> None:
     """A row without a phone (a Santé.fr fiche that gives none, Sancerre
     18G01) gets the phones of the FINESS unit at its address, and its note
     says so: a CMP the app shows without any phone is useless."""
-    phoneless = [c for _, c in ROWS if not c.phones]
+    phoneless = [c for _, c in ROWS if not c.phones and not is_hospital_unit(c.name)]
     assert phoneless
     for c in phoneless:
         st = [s for s in france["sectors"][c.code]["st"] if (s["n"], s["a"]) == (c.name, c.address)]

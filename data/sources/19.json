@@ -118,5 +118,38 @@
     "sha256": "aea1d466efba4d1d398eff91f891d4f00cdb9a38d067d02967ea18db15fac205",
     "file": "fhf-ch-brive-hdj-correze-2026.html",
     "keep_finess": true
+  },
+  "ch-tulle-psychiatrie-intra": {
+    "note": "Page of the inpatient psychiatry of the CH de Tulle (undated, consulted December 2026): its open ward (18 beds) and closed ward (10 beds), with the secretariat phone. The CH de Tulle holds the single adult sector 19G01; the page gives no code.",
+    "name": "Page « Psychiatrie intra hospitalière », Hôpital de Tulle, consultée en décembre 2026",
+    "title": "Hôpital de Tulle, psychiatrie intrahospitalière (19G01)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-tulle.fr/fr/nos-services/psychiatrie/psychiatrie-intra-hospitaliere",
+    "archive_pending": true,
+    "sha256": "bdc7d0bd99d86eb1d84b3ea260ff4eaf396cb263ec855e0f50d83e4884ea18ff",
+    "file": "ch-tulle-psychiatrie-intra-2026.html",
+    "append": true
+  },
+  "sante-fr-ch-brive-uhi": {
+    "note": "Santé.fr (ROR) fiche of the open general psychiatry ward (UHI, full-time hospitalisation) of the CH de Brive, Henri Laborit site; its phone is the one the fiche gives for the unit's secretariat. The CH de Brive holds the single adult sector 19G02; the fiche gives no code.",
+    "name": "Fiche « Service ouvert de psychiatrie générale (uhi) » (Brive-la-Gaillarde), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, service ouvert de psychiatrie générale (UHI) du CH de Brive",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/brive-la-gaillarde/ch-de-brive-site-specialise-henri-laborit/service-ouvert-de-psychiatrie-generale-uhi",
+    "archive_pending": true,
+    "sha256": "c84e8635ab37c97e3692fc021f2aada1e5e8c9d19b3b70dbffb01d8067419f3e",
+    "file": "sante-fr-ch-brive-uhi-2026.html",
+    "append": true
+  },
+  "chpe-parcours-psychiatrie-generale": {
+    "note": "Page of the general psychiatry pathway of the CH du Pays d'Eygurande (undated, consulted December 2026), the pathway of sector 19G03 (Haute-Corrèze): its four full-time units, the UHCU Le Cantou at Ussel (no street given) and the Admissions, Suite and Saint Dominique units at the hospital, La Cellette. The page gives only the hospital switchboard: no phone transcribed.",
+    "name": "Page « Parcours psychiatrie générale », Centre Hospitalier du Pays d'Eygurande, consultée en décembre 2026",
+    "title": "CH du Pays d'Eygurande, parcours psychiatrie générale (19G03)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-eygurande.fr/parcours-de-soins/parcours-psychiatrie-generale/",
+    "archive_pending": true,
+    "sha256": "f24a8eec9f1a1dadfa33875b1c8b5ce071313b8bfc1c5ff0dd38441c0bfa18b1",
+    "file": "chpe-parcours-psychiatrie-generale-2026.html",
+    "append": true
   }
 }

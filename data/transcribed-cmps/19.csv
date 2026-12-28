@@ -8,3 +8,10 @@ dac19-cmp-enfants-brive,0,19I01,CMP enfants et adolescents de Brive,"Boulevard D
 dac19-cmp-enfants-tulle,0,19I01,CMP enfants et adolescents de Tulle (secrétariat Tulle-Uzerche),Tulle,05.55.20.18.00,"Fiche sans rue. 19I01 est le seul intersecteur de la Corrèze."
 egletons-fr-cmp-enfants,0,19I01,Centre Médico Psychologique pour enfants d'Égletons,"3 rue du Docteur Sikora, 19300 Égletons",05 55 93 14 63,19I01 est le seul intersecteur de la Corrèze. Donne le téléphone de l'unité FINESS « CMP d'Egletons ».
 fhf-ch-brive-hdj-correze,0,19I01,Hôpital de jour séquentiel de Corrèze (CATTP « Un deux trois soleil »),"2 rue des Charrons, 19800 Corrèze",05 55 21 39 00,"Unité FINESS 190009944, qui la place encore lieu-dit la Queyrie. La fiche FHF la rattache au CH de Brive, qui tient 19I01, seul intersecteur enfants de la Corrèze ; FINESS ne disait pas adultes ou enfants."
+ch-tulle-psychiatrie-intra,0,19G01,Service d’hospitalisation ouvert (psychiatrie intrahospitalière),"3 place Maschat, 19000 Tulle",05 55 29 79 85,"18 lits, pour les patients en soins libres."
+ch-tulle-psychiatrie-intra,0,19G01,Service d’hospitalisation fermé (psychiatrie intrahospitalière),"3 place Maschat, 19000 Tulle",05 55 29 79 85,"10 lits, pour les patients en soins sous contrainte."
+sante-fr-ch-brive-uhi,0,19G02,"Service ouvert de psychiatrie générale (UHI), hospitalisation complète","1 Rue Jean Filliol, 19100 Brive-la-Gaillarde",05 55 92 60 00,
+chpe-parcours-psychiatrie-generale,0,19G03,Unité d’hospitalisation complète d’Ussel (UHCU) Le Cantou,Ussel,,Page sans rue : unité ouverte de 20 lits à Ussel.
+chpe-parcours-psychiatrie-generale,0,19G03,Unité des Admissions (hospitalisation complète),"La Cellette, 19340 Monestier-Merlines",,
+chpe-parcours-psychiatrie-generale,0,19G03,Unité de la Suite (hospitalisation complète),"La Cellette, 19340 Monestier-Merlines",,
+chpe-parcours-psychiatrie-generale,0,19G03,Unité Saint Dominique (hospitalisation complète),"La Cellette, 19340 Monestier-Merlines",,
