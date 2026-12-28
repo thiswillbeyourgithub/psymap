@@ -1208,6 +1208,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"Pôle Santé, 19 rue Centrale, 38230 Pont-de-Chéruy",45.75106,5.17355,0.96,housenumber,Rue Centrale,38230,Pont-de-Chéruy,,38316
 38,"Rue des Frères Lumière, 38200 Vienne",45.51241,4.91726,0.95,street,Rue des Frères Lumière,38200,Vienne,,38544
 38,"Rue des Frères Lumière, ZA du Château Malissol, 38200 Vienne",45.51241,4.91726,0.59,street,Rue des Frères Lumière,38200,Vienne,,38544
+39,"120 Route Nationale, BP 100, 39108 Dole cedex",47.07057,5.46520,0.79,street,Route Nationale,39100,Dole,,39198
 39,"15 Place de Verdun, Bâtiment Le Président - 3ième étage, 39000 Lons le Saunier",46.67429,5.55925,0.54,housenumber,Place de Verdun,39000,Lons-le-Saunier,,39300
 39,"18 quai Jobez, 39200 Morez",46.52021,6.02212,0.82,housenumber,Quai Jobez,39400,Hauts de Bienne,Morez,39368
 39,"2 Rue de l’Hôpital, 39200 Saint-Claude",46.38470,5.86790,0.95,housenumber,Rue de l’Hôpital,39200,Saint-Claude,,39478
@@ -1218,6 +1219,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 39,"5 avenue aristide briand, 39100 Dole",47.09457,5.49144,0.97,housenumber,Avenue Aristide Briand,39100,Dole,,39198
 39,"6 avenue de l'Europe, 39500 Tavaux",47.04197,5.41051,0.96,housenumber,Avenue de l’Europe,39500,Tavaux,,39526
 39,"9 rue de la gare, 39300 Champagnole",46.74878,5.90934,0.90,street,Rue de la Gare,39300,Champagnole,,39097
+39,"Avenue Léon Jouhaux, CS20079, 39108 Dole Cedex",47.08707,5.47820,0.85,street,Avenue Léon Jouhaux,39100,Dole,,39198
 39,"Mont-Bayard - Montée de la pierre, 39200 Saint-Claude",46.38610,5.86720,0.95,locality,,39200,Saint-Claude,,39478
 40,"1 avenue de la Gare, Mimizan",44.20173,-1.22886,0.96,housenumber,Avenue de la Gare,40200,Mimizan,,40184
 40,1 rue Labadie 40100 Dax,43.70589,-1.05142,0.97,housenumber,Rue Labadie,40100,Dax,,40088

@@ -113,5 +113,35 @@
     "pinned": "archive",
     "sha256": "f8d00871e0d9059a4bc1b569fdacd311ab479b0da58f69de9b203a17b81d2634",
     "file": "chs-jura-projet-2023.pdf"
+  },
+  "cglpl-chs-jura-2023": {
+    "note": "Jura, CGLPL report of the second visit of the CHS Saint-Ylie Jura (6 to 17 November 2023), p15: « le pôle infanto-juvénile couvre deux inter secteurs de psychiatrie. Une unité se trouve sur le site du CHS (Perséphone, 6 lits), et l'autre (UPA, 5 lits) est située dans les locaux du CH de Dole ». The Jura has two child sectors, 39I01 and 39I02, so both units go on both; the rows cite chs-jura-rapport-activite-2025 and ch-dole-upa for the addresses.",
+    "name": "CGLPL",
+    "title": "CGLPL, rapport de deuxième visite du centre hospitalier spécialisé Saint-Ylie Jura à Dole (novembre 2023)",
+    "edition": "janvier 2025",
+    "url": "https://www.cglpl.fr/app/uploads/2025/01/rapport-de-deuxieme-visite-du-centre-hospitalier-specialise-saint-ylie-jura-a-dole-jura.pdf",
+    "archive_pending": true,
+    "sha256": "e64d05eff1ebf008570c7911ad34a00dc9709e72464de8d468961093c1954e19",
+    "file": "cglpl-chs-jura-2023-2025.pdf"
+  },
+  "chs-jura-rapport-activite-2025": {
+    "note": "Jura, 2025 activity report of the CHS Saint-Ylie Jura: p1 gives the hospital address, p9 lists Perséphone (6 beds) under « Pôle Infanto-Juvénile », in full-time hospitalisation. The Perséphone row cites p1; its sector link is in cglpl-chs-jura-2023. The switchboard on p1 is not given for the unit, so the row has no phone.",
+    "name": "Rapport d'activité 2025, CHS Saint-Ylie Jura, juin 2026",
+    "title": "CHS Saint-Ylie Jura, rapport d'activité 2025",
+    "edition": "juin 2026",
+    "url": "https://www.chsjura.fr/wp-content/uploads/2026/06/01-Rapport-dactivite-2025-version-definitive.pdf",
+    "archive_pending": true,
+    "sha256": "21553358a8111368e2d68b8deb103f06bbfbe11518838b543ea26509613430a5",
+    "file": "chs-jura-rapport-activite-2025.pdf"
+  },
+  "ch-dole-upa": {
+    "note": "Jura, CH Louis Pasteur de Dole page of its « Unité pour adolescents » with « lits d'hospitalisation », its secretariat phone and the hospital address: it is the UPA that cglpl-chs-jura-2023 places « dans les locaux du CH de Dole » for the CHS child pole. Web page.",
+    "name": "Page « Unité pour adolescents », Centre hospitalier Louis Pasteur de Dole, consultée en décembre 2026",
+    "title": "CH Louis Pasteur de Dole, unité pour adolescents",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-dole.fr/notre-offre-de-soins/upa/",
+    "archive_pending": true,
+    "sha256": "8b148977bac4d3149768b34c006da35d12343547f2109c7bbbb90ddd32eb59dc",
+    "file": "ch-dole-upa-2026.html"
   }
 }
