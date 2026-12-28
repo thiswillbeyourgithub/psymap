@@ -103,5 +103,16 @@
     "sha256": "e947d242cc1665fad00495005c3a6e022fb39ef4d246dc6107de0aaf9e6f8e1f",
     "file": "sante-fr-cmp-ch-vendome-41g01-2026.html",
     "keep_finess": true
+  },
+  "ch-vendome-cmp": {
+    "note": "CMP page of the CH de Vendôme-Montoire (modified September 2026): secrétariat médical 02 54 23 36 41, no address but the CH footer (98 rue Poterie, Vendôme); the CMP stays at the Santé.fr address through a geocode override. keep_finess (CATTP of Montoire and Mondoubleau). Rendered copy (the site answers 403 to plain clients), Wayback capture pending.",
+    "name": "CH de Vendôme-Montoire",
+    "title": "Consultations Centre Médico-Psychologique (CMP)",
+    "edition": "septembre 2026",
+    "url": "https://www.ch-vendome.fr/consultations-centre-medico-psychologique-cmp/",
+    "archive_pending": true,
+    "sha256": "06f22cbba4b8bfb7c9a1aaa639c0342a226f7c145dbebd1000e6fe69445733ba",
+    "file": "ch-vendome-cmp-2026.html",
+    "keep_finess": true
   }
 }
