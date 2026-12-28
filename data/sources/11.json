@@ -192,5 +192,82 @@
     "sha256": "f63d38a72f08f01e856f98efb92f3201e9e04423c99a0e61b720781e8e156e75",
     "file": "ch-narbonne-cmp-adolescents-2026.html",
     "keep_finess": true
+  },
+  "ussap-clinique-les-tilleuls": {
+    "note": "USSAP page of the clinique Les Tilleuls at Limoux, the open full-time admission unit of the sector: address and phone. Its sector comes from the CGLPL report on the psychiatric services of the USSAP (visit of 23 to 27 November 2020, https://www.cglpl.fr/app/uploads/2024/06/rapport-de-visite-des-services-de-psychiatrie-de-lunion-sanitaire-et-sociale-aude-pyrenees-limoux-aude.pdf), page 56 (« Tilleuls (unité de soins libres pour le secteur 1, située en périphérie de Limoux) »), and from its Santé.fr fiche « Hc psychiatrie adulte les tilleuls - limoux - 11g01 » (https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/limoux/ussap-chs-psychiatrie-adulte-hccattp-clinique-aragou-limoux/hc-psychiatrie-adulte-les-tilleuls-limoux-11g01). Listed in 11G01. Appended to the sector's structures.",
+    "name": "Page « Clinique Les Tilleuls », site de l'USSAP, consultée en décembre 2026",
+    "title": "USSAP, clinique Les Tilleuls (Limoux)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ussap.fr/etablissements/clinique-les-tilleuls/",
+    "archive_pending": true,
+    "sha256": "749391f8324238143a8e802b78e7db2d2df0fb9f9f1605497ccb34a9f73d4d45",
+    "file": "ussap-clinique-les-tilleuls-2026.html",
+    "append": true
+  },
+  "ussap-unite-anne-marie-javouhey": {
+    "note": "USSAP page of the unité Anne-Marie Javouhey at Limoux, the closed intersector unit for involuntary care: full-time hospitalisation, address and phone. Per the CGLPL report on the psychiatric services of the USSAP (visit of 23 to 27 November 2020, https://www.cglpl.fr/app/uploads/2024/06/rapport-de-visite-des-services-de-psychiatrie-de-lunion-sanitaire-et-sociale-aude-pyrenees-limoux-aude.pdf), page 14, it admits the patients in involuntary care of the four USSAP sectors. Listed in the four USSAP adult sectors 11G01 to 11G04. Appended to the sectors' structures.",
+    "name": "Page « Unité Anne-Marie Javouhey (Unité AMJ) », site de l'USSAP, consultée en décembre 2026",
+    "title": "USSAP, unité Anne-Marie Javouhey (Limoux)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ussap.fr/actualites/unite-anne-marie-javouhey-unite-amj/",
+    "archive_pending": true,
+    "sha256": "6b77eb66df403ab4c4f0fe04d0bcdd27545eb6f38e849867f7e8daa200e6add0",
+    "file": "ussap-unite-anne-marie-javouhey-2026.html",
+    "append": true
+  },
+  "ussap-unite-michel-lapersonne": {
+    "note": "USSAP page of the unité Michel Lapersonne at Limoux, intersector full-time unit for chronic, severe psychiatric illness: address and phone. Per the CGLPL report on the psychiatric services of the USSAP (visit of 23 to 27 November 2020, https://www.cglpl.fr/app/uploads/2024/06/rapport-de-visite-des-services-de-psychiatrie-de-lunion-sanitaire-et-sociale-aude-pyrenees-limoux-aude.pdf), page 14, it is one of the two intersector units of the USSAP adult psychiatry. Listed in the four USSAP adult sectors 11G01 to 11G04. Appended to the sectors' structures.",
+    "name": "Page « Unité Michel Lapersonne psychiatrie adulte », site de l'USSAP, consultée en décembre 2026",
+    "title": "USSAP, unité Michel Lapersonne (Limoux)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ussap.fr/actualites/unite-michel-lapersonne-psychiatrie-adulte/",
+    "archive_pending": true,
+    "sha256": "13fc8c5cf016f1e54fb54cf0597b672a1fd090040c9b60e11a24617c362868ab",
+    "file": "ussap-unite-michel-lapersonne-2026.html",
+    "append": true
+  },
+  "ussap-unite-les-oliviers": {
+    "note": "USSAP page of the unité Les Oliviers at Lézignan-Corbières, intersector full-time unit (soins libres) for severe disorders of relation and communication: address and phone. Per the CGLPL report on the psychiatric services of the USSAP (visit of 23 to 27 November 2020, https://www.cglpl.fr/app/uploads/2024/06/rapport-de-visite-des-services-de-psychiatrie-de-lunion-sanitaire-et-sociale-aude-pyrenees-limoux-aude.pdf), page 14, it is one of the two intersector units of the USSAP adult psychiatry. Listed in the four USSAP adult sectors 11G01 to 11G04. Appended to the sectors' structures.",
+    "name": "Page « Unité Les Oliviers », site de l'USSAP, consultée en décembre 2026",
+    "title": "USSAP, unité Les Oliviers (Lézignan-Corbières)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ussap.fr/etablissements/unite-les-oliviers/",
+    "archive_pending": true,
+    "sha256": "11663a5148e2d1e96dacdfd3605adc96ee31a8450f5b6e94fa4802157a03e6c3",
+    "file": "ussap-unite-les-oliviers-2026.html",
+    "append": true
+  },
+  "sante-fr-ussap-carcassonne-hc-udaspa": {
+    "note": "Santé.fr page of the USSAP full-time psychiatric site of Carcassonne (adult hospitalisation complète Verdeau-Pailles and the adolescent unit UDASPA): address and phone (the site's secretariat). Per the CGLPL report on the psychiatric services of the USSAP (visit of 23 to 27 November 2020, https://www.cglpl.fr/app/uploads/2024/06/rapport-de-visite-des-services-de-psychiatrie-de-lunion-sanitaire-et-sociale-aude-pyrenees-limoux-aude.pdf), page 14, Carcassonne has one open admission unit for sectors 02 and 03, and page 71 attaches the UDASPA (adolescents of 12 to 18) to the child and adolescent intersector of the west of the Aude (11I01). Listed in 11G02, 11G03 and 11I01. Appended to the sectors' structures.",
+    "name": "Fiche « Ussap - chs - psychiatrie adulte & infanto-juvenile - hc hn verdeau pailles udaspa - carcassonne », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, USSAP Carcassonne, hospitalisation complète Verdeau-Pailles et UDASPA",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/carcassonne/ussap-chs-psychiatrie-adulte-infanto-juvenile-hc-hn-verdeau-pailles-udaspa-carcassonne",
+    "archive_pending": true,
+    "sha256": "56c3805c5f2dc8f742748953b5ca6a272745eee2d10e946d868c90ce2281426d",
+    "file": "sante-fr-ussap-carcassonne-hc-udaspa-2026.html",
+    "append": true
+  },
+  "sante-fr-hc-domitia-narbonne-11g04": {
+    "note": "Santé.fr (ROR) page of the full-time unit of the clinique Via Domitia (USSAP, Narbonne): hospitalisation complète, address and phone. The sector code is in the unit name. Listed in 11G04. Appended to the sector's structures.",
+    "name": "Fiche « Hc psychiatrie adulte via domitia - narbonne - 11g04 », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète Via Domitia (Narbonne, 11G04)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/narbonne/ussap-chs-psychiatrie-adulte-hc-clinique-domitia-narbonne/hc-psychiatrie-adulte-domitia-narbonne-11g04",
+    "archive_pending": true,
+    "sha256": "ae0d0cb877cefeb76f7f001c57c1229d3209f3671139399f59e7438d658d89cb",
+    "file": "sante-fr-hc-domitia-narbonne-11g04-2026.html",
+    "append": true
+  },
+  "ch-narbonne-psychiatrie-adulte-hc": {
+    "note": "CH de Narbonne page of its adult psychiatry full-time hospitalisation (modified September 2026): unit A (closed, involuntary care) and unit B (open, at the clinique Sainte-Thérèse) for the « secteur 5 de l'Aude » (11G05), the hospitalisation secretariat phones and the address of the service (1 rue Simon Castan). Listed in 11G05. Appended to the sector's structures.",
+    "name": "Page « Psychiatrie adulte - Hospitalisation complète », site du CH de Narbonne, septembre 2026",
+    "title": "CH de Narbonne, psychiatrie adulte, hospitalisation complète",
+    "edition": "septembre 2026",
+    "url": "https://ch-narbonne.fr/psychiatrie-adulte-2/",
+    "archive_pending": true,
+    "sha256": "06e9cd0e801a4549350c2c518a6024e0234591ac41e27d8e40120cbaa08fbe1a",
+    "file": "ch-narbonne-psychiatrie-adulte-hc-2026.html",
+    "append": true
   }
 }

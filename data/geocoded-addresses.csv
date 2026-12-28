@@ -239,10 +239,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 11,1 rue Simon Castan à Narbonne,43.18524,2.99683,0.91,housenumber,Rue Simon Castan,11100,Narbonne,,11262
 11,"12, rue Henri Dunant à Narbonne",43.17980,2.99803,0.81,street,Rue Henri Dunant,11100,Narbonne,,11262
 11,"150 rue Frédéric de Girard, 11210 Port-la-Nouvelle",43.00684,3.04410,0.96,housenumber,Rue Frédéric de Girard,11210,Port-la-Nouvelle,,11266
+11,"1690 Chemin de la Madeleine, 11000 Carcassonne",43.22829,2.38828,0.97,housenumber,Chemin de la Madeleine,11000,Carcassonne,,11069
 11,"2 Boulevard du Docteur Lacroix, 11100 Narbonne",43.18025,3.00109,0.97,housenumber,Boulevard du Docteur Lacroix,11100,Narbonne,,11262
 11,"2, allée des Lilas, 11400 Castelnaudary",43.31658,1.96193,0.95,housenumber,Allee des Lilas,11400,Castelnaudary,,11076
 11,"2, boulevard du Docteur Lacroix, 11100 Narbonne",43.18025,3.00109,0.97,housenumber,Boulevard du Docteur Lacroix,11100,Narbonne,,11262
 11,"21 chemin de Ronde, 11300 Limoux",43.05547,2.22246,0.96,housenumber,Chemin de Ronde,11300,Limoux,,11206
+11,"24 Place du 22 Septembre, BP 111, 11304 Limoux cedex",43.05450,2.22161,0.78,street,Place du 22 Septembre,11300,Limoux,,11206
 11,"25, chemin de Ronde, 11300 Limoux",43.05304,2.22281,0.87,street,Chemin de Ronde,11300,Limoux,,11206
 11,3 Cité Jean Moulin 11200 Lézignan-Corbières,43.19912,2.76361,0.96,housenumber,Cité Jean Moulin,11200,Lézignan-Corbières,,11203
 11,"44 Boulevard Gabriel Péri, 11200 Lézignan-Corbières",43.20184,2.76001,0.96,housenumber,Boulevard Gabriel Péri,11200,Lézignan-Corbières,,11203
@@ -252,9 +254,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 11,"6 Avenue du 1er Mai, 11300 Limoux",43.05576,2.22340,0.96,housenumber,Avenue du 1er Mai,11300,Limoux,,11206
 11,"6 avenue du 1er mai, 11300 Limoux",43.05576,2.22340,0.96,housenumber,Avenue du 1er Mai,11300,Limoux,,11206
 11,7 rue Pierre Brossolette à Narbonne,43.18236,2.98953,0.91,housenumber,Rue Pierre Brossolette,11100,Narbonne,,11262
+11,"8 Rue Charles Darwin, 11100 Narbonne",43.15975,2.96627,0.97,housenumber,Rue Charles Darwin,11100,Narbonne,,11262
 11,"Allée des Lilas, 11400 Castelnaudary",43.31681,1.96175,0.95,street,Allee des Lilas,11400,Castelnaudary,,11076
 11,"Antenne de Lézignan 3 Cité Jean Moulin, Lézignan-Corbières",43.19912,2.76361,0.64,housenumber,Cité Jean Moulin,11200,Lézignan-Corbières,,11203
+11,Avenue des Corbières 11200 Lézignan-Corbières,43.19440,2.75634,0.96,street,Avenue des Corbières,11200,Lézignan-Corbières,,11203
+11,"Chemin de Luguel, 11300 Limoux",43.05729,2.23176,0.96,street,Chemin de Luguel,11300,Limoux,,11206
 11,"Hôpital local, rue du Dr Rouyelou 11500 Quillan",42.88120,2.18424,0.66,street,Rue du Docteur Roueylou,11500,Quillan,Quillan,11304
+11,"Place du 22 septembre, 11300 Limoux",43.05450,2.22161,0.95,street,Place du 22 Septembre,11300,Limoux,,11206
 11,"Pôle santé, 1 allée des Lilas, 11400 Castelnaudary",43.31677,1.96170,0.95,housenumber,Allee des Lilas,11400,Castelnaudary,,11076
 11,"Route de saint-polycarpe, 11300 Limoux",43.04468,2.24172,0.96,street,Route de Saint-Polycarpe,11300,Limoux,,11206
 12,"1, impasse des Peyrieres, 12510 Olemps",44.34482,2.55585,0.95,housenumber,Impasse des Peyrières,12510,Olemps,,12174
