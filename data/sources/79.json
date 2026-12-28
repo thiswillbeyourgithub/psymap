@@ -94,5 +94,16 @@
     "archive_pending": true,
     "sha256": "1e199db740cbf4d1ad387a2a082ad90f4f90a9de6f918a62a2adeb1c8cf96134",
     "file": "dac79-cmp-parthenay-2026.html"
+  },
+  "chnds-livret-psychiatrie": {
+    "note": "Deux-Sèvres, CH Nord Deux-Sèvres psychiatry welcome booklet (V3, December 2025, linked from the CHNDS adult psychiatry page): two full-time units of 15 beds for the Thouars-Bressuire area (p. 4), named Cassiopée and Orion with their direct lines (p. 15); the address is on the back cover (p. 20). CHNDS is the only hospital of sectors 4 and 5 (79G04, 79G05) on the PTSM 79 page, which calls both units open full-time units.",
+    "name": "Livret d’accueil de la psychiatrie, CH Nord Deux-Sèvres, décembre 2025",
+    "title": "CH Nord Deux-Sèvres, livret d'accueil de la psychiatrie",
+    "edition": "décembre 2025",
+    "url": "https://www.chnds.fr/Ressources/FCK/Livret%20d'accueil%20de%20la%20psychiatrie%2029.12.2025%20-%20V3.pdf",
+    "archive_pending": true,
+    "sha256": "837ade7d04169bbb09141b0f693b1823fc04134fd26a32e11f7db984300f13ca",
+    "file": "chnds-livret-accueil-psychiatrie-2025-12.pdf",
+    "append": true
   }
 }
