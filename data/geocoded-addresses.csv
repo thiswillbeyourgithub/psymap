@@ -1375,6 +1375,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 50,"12 boulevard d’Hauteserve, Granville",48.83762,-1.59452,0.96,housenumber,Boulevard d'Hauteserve,50400,Granville,,50218
 50,"159 parc d’activité gaslonde, 50430 Lessay",49.21285,-1.54513,0.57,housenumber,Route de la Zone d’Activité de Gaslonde,50430,Lessay,Lessay,50267
 50,"18 rue des Résistants, 50700 Valognes",49.50967,-1.46772,0.96,housenumber,Rue des Résistants,50700,Valognes,,50615
+50,2 route de Pontorson 50240 Saint-James,48.52435,-1.32904,0.96,housenumber,Route de Pontorson,50240,Saint-James,Saint-James,50487
 50,"2 rue de l'Ancien canal, 50500 CARENTAN",49.30807,-1.24604,0.96,housenumber,Rue de l’Ancien Canal,50500,Carentan-les-Marais,Carentan,50099
 50,"2 rue des Bergeronnettes, 50700 VALOGNES",49.51528,-1.46270,0.96,housenumber,Rue des Bergeronnettes,50700,Valognes,,50615
 50,"22 rue du Docteur Eugène Béchet, Avranches",48.68554,-1.35286,0.96,housenumber,Rue du Docteur Eugène Béchet,50300,Avranches,Avranches,50025
@@ -1402,7 +1403,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 50,"9, rue des Aubepines, 50250 La Haye",49.29422,-1.54030,0.70,housenumber,Chemin des Aubépines,50250,La Haye,La Haye-du-Puits,50236
 50,"Fil de l'eau, 1 rue de Strasbourg, Espace d'Activités de l'Amont Quentin, 50100 Cherbourg-en-Cotentin",49.63131,-1.62257,0.52,housenumber,Chemin de l'Amont Quentin,50100,Cherbourg-en-Cotentin,Cherbourg-Octeville,50129
 50,"Hôpital de Mortain, Mortain-Bocage",48.64661,-0.93148,0.66,locality,,50140,Mortain-Bocage,Mortain,50359
-50,Hôpital de Saint James,47.67459,-0.88453,0.41,street,Rue de l’Hôpital,49500,Segré-en-Anjou Bleu,Sainte-Gemmes-d'Andigné,49331
 50,"La Banque a Genets, 50470 Cherbourg-en-Cotentin",49.60697,-1.61181,0.80,street,Avenue de la Banque a Genets,50470,Cherbourg-en-Cotentin,La Glacerie,50129
 50,"PSLA 24 rue du Général de Gaulle, Villedieu-les-Poêles-Rouffigny",48.83656,-1.22099,0.89,housenumber,Rue du Général de Gaulle,50800,Villedieu-les-Poêles-Rouffigny,Villedieu-les-Poêles,50639
 50,"Place de Bretagne, Saint-Hilaire-du-Harcouët",48.57061,-1.09581,0.95,street,Place de Bretagne,50600,Saint-Hilaire-du-Harcouët,Saint-Hilaire-du-Harcouët,50484
