@@ -16,3 +16,15 @@ dac86-antenne-cmp-civray,0,86G02,CMP de Civray,"11 Rue Salvador Allendé 86400 C
 dac86-antenne-cmp-lusignan,0,86G02,CMP de Lusignan,"Rue de Chypre 86600 Lusignan",05 16 52 61 06,"Antenne du secteur 2 du CH Laborit. FINESS donnait le 8 rue Carnot et le 05 49 43 78 60."
 dac86-antenne-cmp-chauvigny,0,86G03,CMP de Chauvigny,"7 Rue des Entrepreneurs 86300 Chauvigny",05 16 52 61 09,"Antenne du secteur 3 du CH Laborit. FINESS donnait le 37 rue Faideau et le 05 49 44 64 35."
 dac86-antenne-cmp-montmorillon,0,86G03,CMP de Montmorillon,"4 Rue des Recollets 86500 Montmorillon",05 16 52 61 09,"Antenne du secteur 3 du CH Laborit. FINESS donnait le 2 rue Henri Dunant et le 05 49 91 55 03."
+ch-laborit-hospitalisation-complete,0,86G01,"Unité Mirandes, hospitalisation complète adultes, psychiatrie générale (CH Laborit)","370 avenue Jacques Coeur, 86021 Poitiers cedex",05 49 44 57 24,
+ch-laborit-hospitalisation-complete,0,86G01,"Unité Scévolles, hospitalisation complète adultes, admission et crise (CH Laborit)","370 avenue Jacques Coeur, 86021 Poitiers cedex",05 49 44 57 24,
+ch-laborit-hospitalisation-complete,0,86G02,"Unité Erato, hospitalisation complète adultes, court séjour (CH Laborit)","370 avenue Jacques Coeur, 86021 Poitiers cedex",05 49 44 58 01,
+ch-laborit-hospitalisation-complete,0,86G02,"Unité Euterpe, hospitalisation complète adultes, crise, admission et orientation (CH Laborit)","370 avenue Jacques Coeur, 86021 Poitiers cedex",05 49 44 58 01,
+ch-laborit-hospitalisation-complete,0,86G02,"Unité Uranie, hospitalisation complète adultes, troubles de l'humeur et anxieux (CH Laborit)","370 avenue Jacques Coeur, 86021 Poitiers cedex",05 49 44 58 01,
+ch-laborit-hospitalisation-complete,0,86G03,"Unité Degas, hospitalisation complète adultes, crises et soins intensifs (CH Laborit)","370 avenue Jacques Coeur, 86021 Poitiers cedex",05 49 44 57 41,
+ch-laborit-hospitalisation-complete,0,86G03,"Unité Gauguin, hospitalisation complète adultes, admission (CH Laborit)","370 avenue Jacques Coeur, 86021 Poitiers cedex",05 49 44 57 41,
+ch-laborit-hospitalisation-complete,0,86G03,"Unité Monet, hospitalisation complète adultes, admission (CH Laborit)","370 avenue Jacques Coeur, 86021 Poitiers cedex",05 49 44 57 41,
+ch-laborit-hospitalisation-complete,0,86G04,"Unité Les Iris, hospitalisation complète adultes, psychiatrie générale (CH Laborit)","370 avenue Jacques Coeur, 86021 Poitiers cedex",05 49 44 57 65,
+ch-laborit-hospitalisation-complete,0,86G04,"Unité Les Tournesols, hospitalisation complète adultes, crise (CH Laborit)","370 avenue Jacques Coeur, 86021 Poitiers cedex",05 49 44 57 65,
+ch-laborit-adolescence,0,86I01,"Unité de soins et d'orientation, hospitalisation complète adolescents (CH Laborit)","Pavillon Tony Lainé, 370 avenue Jacques Cœur, 86021 Poitiers cedex",05 49 44 57 53,Unité commune aux secteurs 86I01 et 86I02.
+ch-laborit-adolescence,0,86I02,"Unité de soins et d'orientation, hospitalisation complète adolescents (CH Laborit)","Pavillon Tony Lainé, 370 avenue Jacques Cœur, 86021 Poitiers cedex",05 49 44 57 53,Unité commune aux secteurs 86I01 et 86I02.

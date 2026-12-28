@@ -3157,6 +3157,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 86,"14 rue Gay Lussac, 86000 Poitiers",46.57749,0.37484,0.88,street,Rue Gay Lussac,86000,Poitiers,,86194
 86,"25 Rue Maurice Aguillon, 86110 Mirebeau",46.78743,0.18291,0.95,housenumber,Rue Maurice Aguillon,86110,Mirebeau,,86160
 86,"25, rue Maurice Aiguillon, 86110 Mirebeau",46.78743,0.18291,0.88,housenumber,Rue Maurice Aguillon,86110,Mirebeau,,86160
+86,"370 avenue Jacques Coeur, 86021 Poitiers cedex",46.55550,0.39395,0.84,housenumber,Avenue Jacques Coeur,86000,Poitiers,,86194
 86,4 Rue des Recollets 86500 Montmorillon,46.42501,0.86876,0.96,housenumber,Rue des Recollets,86500,Montmorillon,,86165
 86,7 Allée Martin Luther King 86000 Poitiers,46.58110,0.36362,0.97,housenumber,Allée Martin Luther King,86000,Poitiers,,86194
 86,7 Rue des Entrepreneurs 86300 Chauvigny,46.55724,0.62209,0.96,housenumber,Rue des Entrepreneurs,86300,Chauvigny,,86070
@@ -3164,6 +3165,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 86,"78 rue Jean Vilar, 86100 Châtellerault",46.83050,0.55610,0.97,housenumber,Rue Jean Vilar,86100,Châtellerault,,86066
 86,Allée des Anciennes Serres 86280 Saint-Benoît,46.56252,0.36529,0.95,street,Allée des Anciennes Serres,86280,Saint-Benoît,,86214
 86,Impasse Jules Ferry 86170 Neuville-de-Poitou,46.68176,0.24295,0.95,street,Impasse Jules Ferry,86170,Neuville-de-Poitou,,86177
+86,"Pavillon Tony Lainé, 370 avenue Jacques Cœur, 86021 Poitiers cedex",46.55550,0.39395,0.84,housenumber,Avenue Jacques Coeur,86000,Poitiers,,86194
 86,Rue de Chypre 86600 Lusignan,46.43439,0.12324,0.96,street,Rue de Chypre,86600,Lusignan,,86139
 87,15 rue du Dr Raymond Marcland BP 61730 - 87025 Limoges Cedex,45.81566,1.23740,0.54,housenumber,rue Docteur Marcland,87000,Limoges,,87085
 87,39 rue Jean-Baptiste Ruchaud 87000 Limoges,45.81668,1.24460,0.97,housenumber,rue Jean-Baptiste Ruchaud,87000,Limoges,,87085

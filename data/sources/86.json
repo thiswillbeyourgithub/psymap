@@ -195,5 +195,27 @@
     "pinned": "archive",
     "sha256": "e0e0e8257c6ee78ecbc18189109990e903c54294d0b4f01309c5a34e7013d4c3",
     "file": "dac86-antenne-cmp-montmorillon-2026-12.html"
+  },
+  "ch-laborit-hospitalisation-complete": {
+    "note": "Vienne, CH Laborit, page of 8 July 2026: the full-time units of each adult sector by pavilion (secteur 1 Poitiers-Loudun to secteur 4 Châtellerault, the sectors of 86G01-86G04 in repo), with the pavilion secretariat phone. Kept: general, admission and crisis units; left out: moyen et long séjours (Massigny, Les Oliviers), addictions (Calliope, Cézanne) and the intersector units.",
+    "name": "Page « L'hospitalisation complète », CH Laborit (Poitiers), juillet 2026",
+    "title": "L'hospitalisation complète",
+    "edition": "juillet 2026",
+    "url": "https://ch-laborit.fr/services-de-soins/adultes/hospitalisation-complete/",
+    "archive_pending": true,
+    "sha256": "2fda38c850e1f0cabbaef015ba5c44c2bdfc5397701e890a381445b606fe45b7",
+    "file": "ch-laborit-hospitalisation-complete-2026.html",
+    "append": true
+  },
+  "ch-laborit-adolescence": {
+    "note": "Vienne, CH Laborit, page of 16 January 2026: the adolescent offer of the hospital, which runs both child sectors (86I01, 86I02). Under « Hospitalisation », Pavillon Tony Lainé has its secretariat phone; its Unité de soins et d'orientation is the only full-time adolescent unit kept (the intensive care unit and the weekly unit Les Trois Logis are left out).",
+    "name": "Page « L'adolescence (12-18 ans) », CH Laborit (Poitiers), janvier 2026",
+    "title": "L'adolescence (12-18 ans)",
+    "edition": "janvier 2026",
+    "url": "https://ch-laborit.fr/services-de-soins/pedopsychiatrie/adolescence/",
+    "archive_pending": true,
+    "sha256": "3bf9e3257982b62971ddb647902dea94a78fabfe8248caa66707444ee6ee80c8",
+    "file": "ch-laborit-adolescence-2026.html",
+    "append": true
   }
 }
