@@ -98,5 +98,16 @@
     "sha256": "28c769da6e07d723ec6a88fddb6ac8646ebde418a300544459bd987b06b7a647",
     "file": "sante-fr-cattp-orry-enfants-09i01-2026.html",
     "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-pamiers-09g01": {
+    "note": "Santé.fr (ROR) page of the adult CMP of Pamiers, code 09G01 in its URL and title: 4 chemin de Cailloup, 05 61 96 28 63, the medical secretariat the GHT 09 page of the CMP-CATTP adultes de Pamiers gives too (Wayback capture of 17 July 2026). FINESS gives this unit 05 61 96 28 60, the line of the child CMP at the same address. No Wayback capture of the Santé.fr page.",
+    "name": "Fiche « CMP Pamiers adultes » (09G01), Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, CMP adultes de Pamiers (09G01)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/pamiers/ch-ariege-couserans-psychiatrie-adulte-cmp-pamiers/cmp-pamiers-adultes-09g01",
+    "archive_pending": true,
+    "sha256": "97d9c5118fdf5badb5aa3e18096472a03605770d4a7156eccb2c41a33de4a2c8",
+    "file": "sante-fr-cmp-adultes-pamiers-09g01-2026.html",
+    "keep_finess": true
   }
 }
