@@ -1650,6 +1650,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"56 rue de Rivoli, Saint-Amand-les-Eaux",50.45272,3.42919,0.97,housenumber,Rue de Rivoli,59230,Saint-Amand-les-Eaux,,59526
 59,"56, rue du Dr V. Leplat, 59150 Wattrelos",50.70011,3.21204,0.65,street,Rue du Docteur Victor Leplat,59150,Wattrelos,,59650
 59,"6, place Plichon, 59270 Bailleul",50.73885,2.72890,0.96,housenumber,Place Plichon,59270,Bailleul,,59043
+59,"61 bis Rue Joseph Bouliez, 59490 Somain",50.35497,3.28617,0.90,housenumber,Rue Joseph Bouliez,59490,Somain,,59574
 59,"65B boulevard Joseph Hentgès, 59113 SECLIN Téléphone :",50.55283,3.03146,0.71,street,Boulevard Joseph Hentges,59113,Seclin,,59560
 59,"7 rue St Vincent de Paul, 59200 Tourcoing",50.71455,3.15813,0.86,housenumber,Rue Saint Vincent de Paul,59200,Tourcoing,,59599
 59,"7, rue Saint-Vincent de Paul, 59200 Tourcoing",50.71455,3.15813,0.97,housenumber,Rue Saint Vincent de Paul,59200,Tourcoing,,59599

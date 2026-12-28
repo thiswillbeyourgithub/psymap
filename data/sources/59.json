@@ -375,5 +375,16 @@
     "sha256": "afca0dd12941f79da543b09f043e445f5b78c2c23598a105f71ed606f9b6b4f3",
     "file": "epsm-al-hopitaux-et-cliniques-2026.html",
     "append": true
+  },
+  "ch-somain-hospitalisation-complete": {
+    "note": "Nord, CH de Somain, page of its psychiatry full-time unit Les 4 saisons (secretariat phone; address of the hospital in the page footer). The CH de Somain holds the single adult sector 59G25 (ANAP map).",
+    "name": "Page « Hospitalisation complète – Les 4 saisons », CH de Somain, consultée en décembre 2026",
+    "title": "CH de Somain, hospitalisation complète Les 4 saisons",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-somain.fr/hospitalisation/notre-offre-de-soins/?pole=126&structure=411",
+    "archive_pending": true,
+    "sha256": "a9b6aa239f1549850a323fe9cb00e7ec7d5af0048209263dc8b2534f073f6230",
+    "file": "ch-somain-hospitalisation-complete-2026.html",
+    "append": true
   }
 }
