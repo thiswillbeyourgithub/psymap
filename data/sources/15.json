@@ -58,5 +58,16 @@
     "sha256": "401134d4a6a52104c985ff63bbb152a327ee46711c29ef47c702b14e8cd7f70f",
     "file": "sante-fr-hdj-saint-flour-2026.html",
     "keep_finess": true
+  },
+  "ch-aurillac-psychiatrie-enfant-adolescent-2026-12": {
+    "note": "Live CH d'Aurillac child and adolescent psychiatry page (undated, consulted December 2026): the Maurs child CMP is now at 27 place de l'Europe, 04 71 49 03 64, the address and phone of the Maurs adult CMP (centre communal de santé). Its 9 August 2026 capture (ch-aurillac-psychiatrie-enfant-adolescent) still gives route de Bagnac and the Aurillac CMP number.",
+    "name": "Page « Service de psychiatrie de l'enfant et de l'adolescent », CH Henri Mondor d'Aurillac, consultée en décembre 2026",
+    "title": "CH d'Aurillac, psychiatrie de l'enfant et de l'adolescent, décembre 2026",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-aurillac.fr/service/service-de-psychiatrie-de-lenfant-et-de-ladolescent/",
+    "archive_pending": true,
+    "sha256": "50122aa5f4dc9391969f35ab200ee826356f54350950346117a6ffc86ec49610",
+    "file": "ch-aurillac-psychiatrie-enfant-adolescent-2026-12.html",
+    "keep_finess": true
   }
 }

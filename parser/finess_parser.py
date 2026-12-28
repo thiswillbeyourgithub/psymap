@@ -176,6 +176,9 @@ FINESS_SOURCE: dict[str, str] = {
 # CH Buëch-Durance page CMP - CATTP Veynes (December 2026) puts both at 7
 # rue de la Tuilerie, 04 92 20 14 29: "" drops "CATTP VEYNES" (05G01, 7 bis,
 # 04 92 20 14 30).
+# CH Aurillac child psychiatry page (December 2026) puts the Maurs child CMP
+# at 27 place de l'Europe, 04 71 49 03 64: "" drops "CMP ENFANT MAURS"
+# (15I01, 7 avenue de Bagnac, no phone).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -227,6 +230,7 @@ SECTORS: dict[str, str] = {
     "550004964": "",
     "460005606": "",
  "050007269": "",
+ "150004174": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
