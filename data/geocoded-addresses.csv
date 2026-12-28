@@ -116,13 +116,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 05,"13A Avenue Adrien Daurelle, 05100 Briançon",44.90714,6.62980,0.96,housenumber,Avenue Adrien Daurelle,05100,Briançon,,05023
 05,"14, rue du Moulin la Grange, 05300 Laragne-Montéglin",44.31267,5.82265,0.77,housenumber,Rue du Moulin,05300,Laragne-Montéglin,,05070
 05,"15 Avenue Arthur Audibert, 05300 Laragne",44.31556,5.82123,0.77,housenumber,Avenue Arthur Audibert,05300,Laragne-Montéglin,,05070
-05,"24 avenue Adrien Daurelle, 05100 Briançon",44.90637,6.63295,0.96,housenumber,Avenue Adrien Daurelle,05100,Briançon,,05023
+05,"24 Avenue Adrien Daurelle, 05105 Briançon",44.90637,6.63295,0.88,housenumber,Avenue Adrien Daurelle,05100,Briançon,,05023
 05,"26, rue Villarobert, 05000 Gap",44.57211,6.08723,0.88,housenumber,Rue de Villarobert,05000,Gap,Gap,05061
 05,"33 Avenue Commandant Dumont, 05000 Gap",44.56544,6.08352,0.97,housenumber,Avenue Commandant Dumont,05000,Gap,Gap,05061
 05,"33, avenue du Commandant Dumont, 05000 Gap",44.56544,6.08352,0.90,housenumber,Avenue Commandant Dumont,05000,Gap,Gap,05061
 05,"5, rue du Capitaine de Bresson, 05000 Gap",44.55935,6.08278,0.89,housenumber,Rue Capitaine de Bresson,05000,Gap,Gap,05061
 05,"58 Rue de la Liberté, 05200 Embrun",44.56336,6.49395,0.88,street,Rue de la Liberté,05200,Embrun,,05046
-05,"7 bis, rue de la Tuilerie, 05400 Veynes",44.53538,5.83037,0.80,street,Rue de la Tuilerie,05400,Veynes,,05179
 05,"7 rue de la Tuilerie, 05400 Veynes",44.53536,5.83106,0.95,housenumber,Rue de la Tuilerie,05400,Veynes,,05179
 05,"8 rue Pierre et Marie Curie, 05200 Embrun",44.56133,6.49272,0.95,housenumber,Rue Pierre et Marie Curie,05200,Embrun,,05046
 05,"Avenue Emile Didier, 05000 Gap",44.56532,6.09209,0.97,street,Avenue Emile Didier,05000,Gap,Gap,05061
@@ -201,7 +200,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 09,"18 Allées de Villote, 09000 Foix",42.96349,1.60610,0.96,housenumber,Allées de Villote,09000,Foix,,09122
 09,"3 Avenue Paul Laffont, 09200 Saint-Girons",42.98529,1.14771,0.96,housenumber,Avenue Paul Laffont,09200,Saint-Girons,,09261
 09,"4 Chemin de Cailloup, 09100 Pamiers",43.11064,1.60839,0.96,housenumber,Chemin de Cailloup,09100,Pamiers,,09225
-09,"4, chemin de Cailloup, 09100 Pamiers",43.11064,1.60839,0.96,housenumber,Chemin de Cailloup,09100,Pamiers,,09225
 09,"49 Rue Joseph Pujol, 09200 Saint-Girons",42.98295,1.14417,0.96,housenumber,Rue Joseph Pujol,09200,Saint-Girons,,09261
 09,Rue André et Eugène Regagnon 09200 Saint Girons,42.98362,1.14598,0.78,street,Rue Eugene Regagnon,09200,Saint-Girons,,09261
 09,"rue Regagnon, 09200 Saint-Girons",42.98362,1.14598,0.79,street,Rue Eugene Regagnon,09200,Saint-Girons,,09261
@@ -412,6 +410,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 14,"la  Haute Folie, 14200 Hérouville-Saint-Clair",49.19939,-0.34103,0.96,street,La Haute Folie,14200,Hérouville-Saint-Clair,,14327
 14,"rue de Canteloup, 14600 Honfleur",49.40831,0.24664,0.77,locality,,14600,Honfleur,,14333
 15,"1, rue du Docteur Lionnet, 15100 Saint-Flour",45.03357,3.08449,0.96,housenumber,Rue du Docteur Lionnet,15100,Saint-Flour,,15187
+15,27 place de l’Europe – 15600 MAURS,44.71304,2.19886,0.95,housenumber,Place de l’Europe,15600,Maurs,,15122
 15,"34 Rue Sorel, 15100 Saint-Flour",45.03444,3.09226,0.96,housenumber,Rue Sorel,15100,Saint-Flour,,15187
 15,"50 Avenue de la République, Aurillac",44.92552,2.43907,0.97,housenumber,Avenue de la République,15000,Aurillac,,15014
 15,"50, avenue de la Republique, 15000 Aurillac",44.92552,2.43907,0.97,housenumber,Avenue de la République,15000,Aurillac,,15014
@@ -419,7 +418,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 15,Bd Fernand Tallandier – 15200 MAURIAC,45.21668,2.34008,0.75,street,Avenue Fernand Talandier,15200,Mauriac,,15120
 15,Bd Louis Dauzier – 15000 AURILLAC,44.92599,2.43212,0.75,street,Boulevard Louis Dauzier,15000,Aurillac,,15014
 15,"Centre communal de Santé – 27, place de l’Europe 15600 Maurs",44.71304,2.19886,0.95,housenumber,Place de l’Europe,15600,Maurs,,15122
-15,Route de Bagnac – 15600 MAURS,44.70836,2.19590,0.94,street,Route de Bagnac,15600,Maurs,,15122
 16,1 rue du grand pré 16260 CHASSENEUIL,45.81920,0.44734,0.69,housenumber,Rue du Grand Pre,16260,Chasseneuil-sur-Bonnieure,,16085
 16,152 rue Alfred de Vigny 16000 ANGOULÊME,45.64743,0.17572,0.98,housenumber,Rue Alfred de Vigny,16000,Angoulême,,16015
 16,1bis avenue de la gare 16110 LA ROCHEFOUCAULD,45.74067,0.38773,0.95,housenumber,Avenue de la Gare,16110,La Rochefoucauld-en-Angoumois,La Rochefoucauld,16281
@@ -1335,10 +1333,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 48,"6, avenue Nelson Mandela, 48000 Mende",44.52449,3.49096,0.96,housenumber,Avenue Nelson Mandela,48000,Mende,,48095
 48,"7 Av des Martyrs de la Resistance, 48100 Marvejols",44.55582,3.29249,0.96,housenumber,Av des Martyrs de la Resistance,48100,Marvejols,,48092
 48,"7, avenue Martyrs de la Resistance, 48100 Marvejols",44.55582,3.29249,0.79,housenumber,Av des Martyrs de la Resistance,48100,Marvejols,,48092
+48,"Rue de l’Hôpital, 48120 Saint-Alban-sur-Limagnole",44.78119,3.38958,0.95,street,Rue de l’Hôpital,48120,Saint-Alban-sur-Limagnole,,48132
 48,"chemin du Cros, 48200 Saint-Chély-d'Apcher",44.79518,3.27766,0.95,street,Chemin du Cros,48200,Saint-Chély-d'Apcher,,48140
 48,"impasse de la Serve, 48400 Florac Trois Rivières",44.32290,3.59608,0.80,street,Rue de la Serve,48400,Florac Trois Rivières,Florac,48061
 48,"place Francois Mitterrand, 48400 Florac Trois Rivières",44.32295,3.59335,0.95,street,Place Francois Mitterrand,48400,Florac Trois Rivières,Florac,48061
-48,"rue de l'Hopital, 48120 Saint-Alban-sur-Limagnole",44.78119,3.38958,0.95,street,Rue de l’Hôpital,48120,Saint-Alban-sur-Limagnole,,48132
 49,"1 chemin du Stade, 49500 Segré-en-Anjou Bleu",47.68807,-0.86806,0.96,housenumber,Chemin du Stade,49500,Segré-en-Anjou Bleu,Segré,49331
 49,"1, chemin du Stade, 49500 Segré-en-Anjou Bleu",47.68807,-0.86806,0.96,housenumber,Chemin du Stade,49500,Segré-en-Anjou Bleu,Segré,49331
 49,"13, rue Saint Gilles, 49120 Chemillé",47.20840,-0.72459,0.96,housenumber,Rue Saint-Gilles,49120,Chemillé-en-Anjou,Chemillé,49092
