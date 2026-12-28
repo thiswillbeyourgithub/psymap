@@ -3060,6 +3060,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 84,"Centre de soins psychothérapiques Parc Gentilly, Rue de la Coquille, 84700 Sorgues",44.00627,4.87793,0.96,street,Rue de la Coquille,84700,Sorgues,,84129
 84,"Chemin de Queyradel, 84100 Orange",44.13457,4.79616,0.96,street,Chemin de Queyradel,84100,Orange,,84087
 84,"Pôle de santé 980 rue Alphonse Daudet, 84500 Bollène",44.28461,4.75346,0.71,housenumber,Rue Alphonse Daudet,84500,Bollène,,84019
+84,"avenue de la Pinède 20107, 84918 Avignon cedex 9",43.91872,4.89125,0.68,street,Avenue de la Pinède,84140,Avignon,,84007
 85,"1, rue Edouard MANET 85600 Montaigu-Vendée",46.97223,-1.30536,0.96,housenumber,Rue Edouard Manet,85600,Montaigu-Vendée,Montaigu,85146
 85,"100, rue des Carrieres, 85400 Luçon",46.46319,-1.17726,0.97,housenumber,Rue des carrières,85400,Luçon,,85128
 85,"100, rue des Carrières, 85400 Luçon",46.46319,-1.17726,0.97,housenumber,Rue des carrières,85400,Luçon,,85128

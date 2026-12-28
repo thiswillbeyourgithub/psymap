@@ -13,7 +13,7 @@
   },
   "ch-montfavet-offre-enfant": {
     "doc": "ch-montfavet-offre-enfant: transcribed_cmps.py (Vaucluse, web page, keep_finess).",
-    "note": "CH de Montfavet child and adolescent offer page: CMP without sector code. Bollène, Carpentras, Orange, Sorgues, Valréas and Vaison-la-Romaine are in 84I01, Apt and Cavaillon in 84I02 on the ANAP map. The Avignon CMP (Joly Jean) goes in both 84I01 and 84I02, which share Avignon. FINESS units kept (keep_finess).",
+    "note": "CH de Montfavet child and adolescent offer page: CMP without sector code. Bollène, Carpentras, Orange, Sorgues, Valréas and Vaison-la-Romaine are in 84I01, Apt and Cavaillon in 84I02 on the ANAP map. The Avignon CMP (Joly Jean) goes in both 84I01 and 84I02, which share Avignon. The full-time adolescent unit Le Hameau, the only child inpatient unit of the CH, which holds both child sectors, goes in both too. FINESS units kept (keep_finess).",
     "name": "Page « L'offre de soins enfant et adolescent », site du CH de Montfavet, juillet 2026",
     "title": "CH de Montfavet, CMP Enfants-Adolescents Carpentras",
     "edition": "juillet 2026",
