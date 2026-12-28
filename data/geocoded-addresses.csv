@@ -1901,6 +1901,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 68,avenue de Rome à Colmar,48.07511,7.32840,0.89,street,Avenue de Rome,68000,Colmar,,68066
 68,rue Wilson à Sainte-Marie-aux-Mines,48.24866,7.18788,0.91,street,Rue Wilson,68160,Sainte-Marie-aux-Mines,,68298
 69,1 Avenue Montlouis 69410 Champagne-au-Mont-d’Or,45.79965,4.78662,0.91,housenumber,Avenue de Montlouis,69410,Champagne-au-Mont-d'Or,,69040
+69,1 avenue du 8 Mai 1945 69620 Val d'Oingt,45.92034,4.58660,0.95,housenumber,Avenue du 8 Mai 1945,69620,Val d'Oingt,Le Bois-d'Oingt,69024
 69,1 bis chemin de Torey - Bâtiment B 69340 Francheville,45.74896,4.75600,0.65,housenumber,Chemin du Torey,69340,Francheville,,69089
 69,1 bis chemin de Torey - Bâtiment C 69340 Francheville,45.74896,4.75600,0.65,housenumber,Chemin du Torey,69340,Francheville,,69089
 69,1 bis rue de Rome 69140 Rillieux-la-Pape,45.81921,4.90533,0.89,housenumber,Rue de Rome,69140,Rillieux-la-Pape,,69286
@@ -1974,7 +1975,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 69,"98, rue Boileau, 69006 Lyon 6e",45.76754,4.84921,0.87,housenumber,Rue Boileau,69006,Lyon,,69386
 69,Chemin Notre Dame 69250 Albigny-sur-Saône,45.85808,4.83254,0.95,street,Chemin Notre-Dame,69250,Albigny-sur-Saône,,69003
 69,Hôpital Local de Grandris 69870 Grandris,46.04098,4.47625,0.59,street,Rue de l'Hôpital,69870,Grandris,,69093
-69,Mairie 69620 Le Bois d’Oingt,45.91697,4.58545,0.60,street,Rue Biolay,69620,Val d'Oingt,Le Bois-d'Oingt,69024
 69,Plateau d’Ouilly 69400 Villefranche s/s,45.98476,4.73311,0.48,street,Route de Frans,69400,Villefranche-sur-Saône,,69264
 69,Rue Jean Baptiste Perret – 69450  St Cyr au Mont d’Or,45.81737,4.83517,0.86,street,Rue Jean-Baptiste Perret,69450,Saint-Cyr-au-Mont-d'Or,,69191
 69,Rue Louis Foucré 69210 L’Arbresle,45.84142,4.61444,0.95,street,Rue Louis Foucre,69210,L'Arbresle,,69010
