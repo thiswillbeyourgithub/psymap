@@ -1482,7 +1482,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 55,"15 Rue André Theuriet, Stenay",49.49240,5.18651,0.95,housenumber,Rue André Theuriet,55700,Stenay,,55502
 55,"18 rue d'Anthouard, Verdun",49.15706,5.38348,0.96,housenumber,Rue d’Anthouard,55100,Verdun,,55545
 55,20 avenue de la 2e DB 55600 Montmédy,49.52032,5.36564,0.88,housenumber,Avenue de la 2e D.B,55600,Montmédy,,55351
-55,"26, rue des Marronniers, 55500 Ligny-en-Barrois",48.69162,5.32061,0.95,housenumber,Rue des Marronniers,55500,Ligny-en-Barrois,,55291
+55,22 place du Tripot - Ligny en Barrois,48.68888,5.32277,0.95,housenumber,Place du Tripot,55500,Ligny-en-Barrois,,55291
 55,"3 rue Morguesson, 55300 Saint-Mihiel",48.89058,5.53886,0.96,housenumber,Rue Morguesson,55300,Saint-Mihiel,,55463
 55,36 route de Bar à Fains-Véel,48.78996,5.13277,0.70,housenumber,Rue de Bar,55000,Fains-Véel,,55186
 55,5 rue de Grimonbois Bar-le-Duc,48.77342,5.17535,0.96,housenumber,Rue de Grimonbois,55000,Bar-le-Duc,,55029

@@ -167,6 +167,9 @@ FINESS_SOURCE: dict[str, str] = {
 # transcribed under 65I01: "" drops their FINESS copies deduced as 65G03, "CMP
 # LES TILLEULS PIJ LANNEMEZAN" and "CENTRE LA MARELLE CMP CATTP PIJ BAGNERES"
 # (05 62 91 01 02).
+# The GHT Coeur Grand Est adult CMP page (December 2026) puts the CMP-CATTP of
+# Ligny-en-Barrois at 22 place du Tripot, same phone: "" drops the "CATTP/CMP
+# ADULTES LIGNY-EN-BARROIS" (55G01, 26 rue des Marronniers).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -215,6 +218,7 @@ SECTORS: dict[str, str] = {
     "610789901": "",
     "650005374": "",
     "650788391": "",
+    "550004964": "",
 }
 
 NOTE_AGE = "Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux."
