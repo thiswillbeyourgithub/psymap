@@ -16,7 +16,7 @@ from pdf_sources import PDF_SOURCES, dump_sources, read_source_file, read_source
 
 # Fields every entry has, and the only other ones it may have.
 REQUIRED = {"name", "title", "edition", "url", "sha256", "file"}
-OPTIONAL = {"doc", "note", "archive", "pinned", "archive_pending", "keep_finess", "append", "first", "replace", "scanned", "drops", "form"}
+OPTIONAL = {"doc", "note", "archive", "pinned", "archive_pending", "keep_finess", "append", "first", "replace", "scanned", "drops", "form", "decisive"}
 FILES = sorted(SOURCES_DIR.glob("*.json"))
 
 

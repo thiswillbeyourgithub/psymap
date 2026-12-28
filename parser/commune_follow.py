@@ -4,7 +4,10 @@ documents agree on against the map.
 
 The map dates from about 2018 and some departments were re-zoned since.
 When at least two documents (keys of "guides") give the same other sector
-at sector level, none gives the map's or a third one, the commune is in
+at sector level, or one "decisive" document does (a recent sectorisation
+of the designated hospital or the ARS, flagged "decisive": true in its
+data/sources or data/commune-tools entry), none gives the map's or a third
+one, the commune is in
 one part and the sector has a CMP, the commune takes that sector
 (follow_documents, follow), the documents confirm it (commune_checks.cross_check,
 run after), and one "mismatch" issue per old and new sector says so
@@ -58,7 +61,9 @@ class Followed:
     src: list[tuple[str, int | str]]
 
 
-def follow_documents(*, entries: list[dict], docs: dict[str, dict[str, dict[str, list[tuple]]]], sectors: dict[str, dict]) -> list[Followed]:
+def follow_documents(
+    *, entries: list[dict], docs: dict[str, dict[str, dict[str, list[tuple]]]], sectors: dict[str, dict], decisive: frozenset[str] = frozenset(),
+) -> list[Followed]:
     """
     The ages of the ANAP communes whose official documents agree on another
     sector than the map's, which the commune then takes (follow).
@@ -67,7 +72,8 @@ def follow_documents(*, entries: list[dict], docs: dict[str, dict[str, dict[str,
     (Calvados, ARS Normandie, April 2019): when at least two documents (keys
     of `docs`, two documents of one hospital count as two) give the same
     other sector at sector level, and none gives the map's one or a third
-    one, the documents win, as anap_parser.RENUMBERED does for 62I02. Only a
+    one, the documents win, as anap_parser.RENUMBERED does for 62I02. One
+    document of `decisive` is enough. Only a
     commune of one part (no street table, no former commune in another
     sector) is followed, to a sector with a CMP (coverage.has_cmp). A
     hospital-level row (HOSPITAL_SEP) never counts for the new sector, but
@@ -86,6 +92,8 @@ def follow_documents(*, entries: list[dict], docs: dict[str, dict[str, dict[str,
 
     >>> follow_documents(entries=entries, docs={"caen-2019": two["caen-2019"]}, sectors=sectors)
     []
+    >>> len(follow_documents(entries=entries, docs={"caen-2019": two["caen-2019"]}, sectors=sectors, decisive=frozenset({"caen-2019"})))
+    1
     >>> follow_documents(entries=entries, docs=two | {"ars": {"14009": {"a": [("14G02", 0)]}}}, sectors=sectors)
     []
 
@@ -98,6 +106,8 @@ def follow_documents(*, entries: list[dict], docs: dict[str, dict[str, dict[str,
         of commune_checks.cross_check of each document.
     sectors : dict[str, dict]
         Sector entries: the new sector must be one, with a CMP.
+    decisive : frozenset[str]
+        Keys of `docs` that win alone (decisive_keys).
 
     Returns
     -------
@@ -118,13 +128,24 @@ def follow_documents(*, entries: list[dict], docs: dict[str, dict[str, dict[str,
             hospitals = [base_codes([s for c, _ in rows for s in code_sectors(c)]) for key, rows in claims if not given[key][0]]
             agreeing = {key: at for key, at in given.items() if at[0]}
             codes = set().union(*(at[0] for at in agreeing.values()))
-            if not old or len(agreeing) < 2 or len(codes) != 1:
+            if not old or len(codes) != 1 or (len(agreeing) < 2 and not agreeing.keys() & decisive):
                 continue
             (new,) = codes
             if new == old or not has_cmp(sectors.get(new)) or any(new not in h for h in hospitals):
                 continue
             out.append(Followed(e["insee"], e["name"], e["d"], kind, old, new, part["page"], [(key, pg) for key, (_, pg) in agreeing.items()]))
     return out
+
+
+def decisive_keys(sources: dict[str, dict]) -> frozenset[str]:
+    """
+    The keys of the sources (data/sources and data/commune-tools entries)
+    flagged "decisive": true, which follow_documents follows alone.
+
+    >>> sorted(decisive_keys({"epsm72-2026": {"decisive": True}, "ars": {}}))
+    ['epsm72-2026']
+    """
+    return frozenset(k for k, v in sources.items() if v.get("decisive"))
 
 
 def follow(*, entries: list[dict], followed: list[Followed]) -> None:

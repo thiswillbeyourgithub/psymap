@@ -26,8 +26,9 @@ agree against it (commune_follow):
   (the arrêté for the child sectors of Valenciennes, the map for the adult
   ones of Cambrai, which the arrêté lists under one): more precise, neither
   confirmed nor in disagreement, as in issues.anap_mismatches;
-- at least two documents agree on another sector: the commune takes it
-  beforehand (commune_follow), and they confirm it.
+- at least two documents, or one flagged "decisive", agree on another
+  sector: the commune takes it beforehand (commune_follow), and they
+  confirm it.
 
 A row listing the communes of a hospital, not of its sectors
 (commune_documents.HOSPITAL_SEP, "34G01+34G02"), checks weakly: a commune
@@ -80,6 +81,8 @@ def retained_text(*, who: str, label: str, old: str, new: str, sources: list[dic
     --------
     >>> retained_text(who="Berck", label="enfant", old="62I02", new="62I08", sources=[{"name": "A"}, {"name": "B"}])[:80]
     'Pour Berck, la carte ANAP donne le secteur enfant 62I02, mais « A » et « B » don'
+    >>> retained_text(who="Berck", label="enfant", old="62I02", new="62I08", sources=[{"name": "A"}])[57:79]
+    'mais « A » donne 62I08'
 
     Parameters
     ----------
@@ -100,8 +103,9 @@ def retained_text(*, who: str, label: str, old: str, new: str, sources: list[dic
         The French text.
     """
     names = spell_names([quoted(source_name(g)) for g in sources])
+    verb = "donnent" if len(sources) > 1 else "donne"
     return (
-        f"Pour {who}, la carte ANAP donne le secteur {label} {old}, mais {names} donnent {new}{why} : "
+        f"Pour {who}, la carte ANAP donne le secteur {label} {old}, mais {names} {verb} {new}{why} : "
         "c'est celui retenu ici, avec ses CMP. En cas de doute, appelez le CMP indiqué, il vous orientera."
     )
 

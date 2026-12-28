@@ -212,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.887.0"
+__version__ = "0.888.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -235,7 +235,7 @@ from websites import add_websites, read_websites, website_counts  # noqa: E402
 from geocode import accept, add_positions, geocode, geocoded_addresses, read_overrides, read_positions, read_towns, unmatched_overrides, write_positions  # noqa: E402
 from commune_checks import cross_check, fill_absent  # noqa: E402
 from commune_documents import COMMUNE_TOOLS, arrete_doc, read_check_rows, tool_doc, transcribed_docs  # noqa: E402
-from commune_follow import follow, follow_documents, follow_issues  # noqa: E402
+from commune_follow import decisive_keys, follow, follow_documents, follow_issues  # noqa: E402
 from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from ban_streets import read_streets, street_names, streets_jsonl, write_streets  # noqa: E402
@@ -453,9 +453,10 @@ def build() -> None:
         for insee, kinds in doc.items():
             for kind, rows in kinds.items():
                 docs.setdefault(key, {}).setdefault(insee, {}).setdefault(kind, []).extend(rows)
-    # Where two of them agree on another sector than the map's, the commune
-    # takes it, before the cross-check, which then confirms it with them.
-    followed = follow_documents(entries=table.entries, docs=docs, sectors=sectors)
+    # Where two of them, or a decisive one, agree on another sector than the
+    # map's, the commune takes it, before the cross-check, which then
+    # confirms it with them.
+    followed = follow_documents(entries=table.entries, docs=docs, sectors=sectors, decisive=decisive_keys(PDF_SOURCES | COMMUNE_TOOLS))
     follow(entries=table.entries, followed=followed)
     issues += follow_issues(followed=followed, guides=guides)
     for key, doc, partial in checks:

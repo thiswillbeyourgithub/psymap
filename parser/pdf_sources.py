@@ -75,7 +75,15 @@ EPSM 71 « Où consulter ? » answers, one entry per territory).
 A scan with no text layer has "scanned": true: the names of its
 commune-checks.csv rows cannot be found on the page by the tests, so they
 were checked once when transcribed, each against the INSEE code the scan
-prints next to it (the Normandie and Bretagne arrêtés of 2019).
+prints next to it (the Normandie and Bretagne arrêtés of 2019). A map
+read by eye (names placed by their coloured sector) has it too, its note
+saying « lu sur la carte ».
+
+A recent sectorisation of the designated hospital or the ARS (under ten
+years old) has "decisive": true: its commune-checks.csv rows alone move a
+commune away from its ANAP sector (commune_follow.follow_documents), the
+map's sector staying shown in a "mismatch" issue. A commune tool
+(commune_documents.read_commune_tools) takes the same flag.
 """
 
 from __future__ import annotations

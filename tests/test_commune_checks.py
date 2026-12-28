@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
 from commune_checks import SHOWN, cross_check, fill_absent, spell_names  # noqa: E402
 from commune_documents import COMMUNE_TOOLS, EXCLUDED, CheckRow, code_sectors, place, read_check_rows, read_commune_tools, transcribed_docs  # noqa: E402
-from commune_follow import follow, follow_documents  # noqa: E402
+from commune_follow import decisive_keys, follow, follow_documents, follow_issues  # noqa: E402
 from communes import normalize_name  # noqa: E402
 from paths import COMMUNE_TOOL_TABLES_FILE, COMMUNE_TOOLS_DIR, commune_tool_file  # noqa: E402
 from pdf_sources import PDF_SOURCES, dump_sources, read_source_file, source_path  # noqa: E402
@@ -213,6 +213,24 @@ def test_follow_documents() -> None:
     assert follow_documents(entries=commune("14G02", "14G05"), docs=two, sectors=sectors) == []
     # A new sector without CMP is not followed.
     assert follow_documents(entries=commune("14G02"), docs=two, sectors={"14G08": {"st": []}}) == []
+
+
+def test_follow_decisive_document() -> None:
+    """A decisive document (a recent sectorisation of the hospital, the EPSM
+    de la Sarthe booklet of 2026 for instance) moves a commune alone, with a
+    singular wording; a non-decisive one alone does not, and a dissenting
+    document still blocks."""
+    sectors = {"72G05": {"st": [{"n": "CMP"}]}}
+    entries = [{"insee": "72003", "name": "Aillières-Beauvoir", "d": "72", "g": "anap", "streets": False,
+                "parts": [{"label": "Aillières-Beauvoir", "part": "", "a": "72G02", "c": "72I01", "page": "72003"}]}]
+    sarthe = {"epsm72": {"72003": {"a": [("72G05", 8)]}}}
+    decisive = decisive_keys({"epsm72": {"decisive": True}, "ars": {}})
+    assert follow_documents(entries=entries, docs=sarthe, sectors=sectors) == []
+    assert follow_documents(entries=entries, docs=sarthe | {"ars": {"72003": {"a": [("72G02", 1)]}}}, sectors=sectors, decisive=decisive) == []
+    [f] = follow_documents(entries=entries, docs=sarthe, sectors=sectors, decisive=decisive)
+    assert (f.old, f.new, f.src) == ("72G02", "72G05", [("epsm72", 8)])
+    [i] = follow_issues(followed=[f], guides={"epsm72": {"name": "livret EPSM"}})
+    assert "mais « livret EPSM » donne 72G05" in i["text"]
 
 
 def test_spell_names() -> None:
