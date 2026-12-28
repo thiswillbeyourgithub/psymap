@@ -1737,6 +1737,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 61,"allée Raoul Barbe, 61300 L'Aigle",48.76403,0.62528,0.95,street,Allée Raoul Barbé,61300,L'Aigle,,61214
 61,"place Boucicault, 61130 Bellême",48.37439,0.56446,0.86,street,Place Boucicaut,61130,Bellême,,61038
 61,"rue Anne Marie Javouhey, 61000 Alençon",48.43260,0.08039,0.97,street,Rue Anne-Marie Javouhey,61000,Alençon,,61001
+61,"rue Eugène Garnier, Site Monod, 61100 Flers",48.74789,-0.54297,0.71,street,Rue Eugene Garnier,61100,Flers,,61169
 61,"rue Soeur Marie Boitier, 61600 La Ferté Macé",48.59516,-0.35354,0.96,street,Rue Soeur Marie Boitier,61600,La Ferté Macé,La Ferté-Macé,61168
 61,"rue de la Gare, 61700 Domfront en Poiraie",48.59087,-0.65424,0.96,street,Rue de la Gare,61700,Domfront en Poiraie,Domfront,61145
 62,"1, avenue Carnot, 62120 Aire-sur-la-Lys",50.63992,2.40344,0.96,housenumber,Avenue Carnot,62120,Aire-sur-la-Lys,,62014

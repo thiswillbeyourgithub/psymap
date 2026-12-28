@@ -87,5 +87,16 @@
     "sha256": "e095a4a2ea5f2adc45b8b90603901764bfeb16f6e1b4d2591e9cb05f732c6223",
     "file": "cpo-alencon-ou-consulter-l-aigle-2026-12.html",
     "keep_finess": true
+  },
+  "ch-flers-service-entree-psychiatrie": {
+    "note": "Orne, GHT Les Collines de Normandie page of the CH de Flers psychiatry admission service as of December 2026 (25 beds, nurses' office phone). It is the only psychiatric inpatient service of the CH de Flers, which holds the single adult sector 61G03 (ANAP map).",
+    "name": "Page « Service d’Entrée de Psychiatrie », GHT Les Collines de Normandie (CH de Flers), consultée en décembre 2026",
+    "title": "CH de Flers, service d'entrée de psychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ght-collinesdenormandie.fr/les-consultations/service-dentree-de-psychiatrie/",
+    "archive_pending": true,
+    "sha256": "22cd4d818044aeed993449334a7202c932a4a0479763c15d1f96a35d9a2bee2b",
+    "file": "ch-flers-service-entree-psychiatrie-2026.html",
+    "append": true
   }
 }
