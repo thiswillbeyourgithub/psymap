@@ -11,7 +11,7 @@
     "file": "ch-rouffach-pole-2-3-2023.pdf"
   },
   "ch-rouffach-pole-4-5": {
-    "note": "Pole 4/5: \"Centre médico-psychologique (CMP) [...] Localisation : Rouffach (Centre hospitalier), Guebwiller, Pfastatt, Thann, Masevaux\" (page 1); the addresses on page 2 are those of the day centres.",
+    "note": "Pole 4/5: \"Centre médico-psychologique (CMP) [...] Localisation : Rouffach (Centre hospitalier), Guebwiller, Pfastatt, Thann, Masevaux\" (page 1); the addresses on page 2 are those of the day centres. Page 2 lists the pole's hospitalisation units 18/1, 18/2, 9/1 and 9/2 with their phones, on 68G04 and 68G05 (9/3, therapeutic activities, left out).",
     "name": "Plaquette « Pôle Lauch-Thur-Doller », CH de Rouffach, juillet 2024",
     "title": "CH de Rouffach, pôle Lauch-Thur-Doller",
     "edition": "juillet 2024",
@@ -27,7 +27,8 @@
     "url": "https://www.ch-rouffach.fr/wp-content/uploads/2025/12/CH_Rouffach-pole-8-9_2025.pdf",
     "archive": "https://web.archive.org/web/20261219051430id_/https://www.ch-rouffach.fr/wp-content/uploads/2025/12/CH_Rouffach-pole-8-9_2025.pdf",
     "sha256": "5d8a18b712bc5750c2839738d8cb719396bee43d7a487e2478d6e89f824e973a",
-    "file": "ch-rouffach-pole-8-9-2025.pdf"
+    "file": "ch-rouffach-pole-8-9-2025.pdf",
+    "note": "Haut-Rhin, CH de Rouffach pole 8/9 brochure: page 2 gives its CMPs and its hospitalisation units 22/1, 22/2, 24/1 and pavilion 14 with their phones, on 68G08 and 68G09 (7/8 rehabilitation and 10 sleep units left out)."
   },
   "ch-rouffach-secteur-g10": {
     "name": "Page « CM Roggenberg Altkirch 10 », site du CH de Rouffach, décembre 2026",
@@ -41,7 +42,7 @@
   },
   "ch-rouffach-enfants": {
     "doc": "ch-rouffach-enfants: transcribed_cmps.py (Haut-Rhin, web page).",
-    "note": "Haut-Rhin, CH de Rouffach, page du pôle de psychiatrie enfants et adolescents (secteur 68I02) : centres psychothérapeutiques de jour de Rouffach, Cernay et Mulhouse. Web page.",
+    "note": "Haut-Rhin, CH de Rouffach, page du pôle de psychiatrie enfants et adolescents (secteur 68I02) : centres psychothérapeutiques de jour de Rouffach, Cernay et Mulhouse. Web page. Its unit Ado’Sphère (« 11 lits accueillant les adolescents du département ») goes on the three child sectors 68I01 to 68I03.",
     "name": "CH de Rouffach",
     "title": "Psychiatrie enfants et ados",
     "edition": "décembre 2026",
@@ -75,7 +76,7 @@
     "keep_finess": true
   },
   "hcc-psychiatrie-adulte": {
-    "note": "Adult psychiatry page of the Hôpitaux Civils de Colmar, which names its sector 68G01 and places its CMPs avenue de Rome in Colmar and rue Wilson in Sainte-Marie-aux-Mines, without street numbers. Its only phone is the hospital switchboard.",
+    "note": "Adult psychiatry page of the Hôpitaux Civils de Colmar, which names its sector 68G01 and places its CMPs avenue de Rome in Colmar and rue Wilson in Sainte-Marie-aux-Mines, without street numbers. Its only phone is the hospital switchboard. Its line « 2 unités d'hospitalisation temps plein au Parc » goes on 68G01, at the Parc site address of the page footer.",
     "name": "Page « Présentation du service de psychiatrie adulte », Hôpitaux Civils de Colmar, mai 2024",
     "title": "Hôpitaux Civils de Colmar, psychiatrie adulte (68G01)",
     "edition": "mai 2024",
@@ -96,5 +97,25 @@
     "pinned": "archive",
     "sha256": "11c70ded76ae2176b833355efe580bcf60e14e7e10b6b83d4ac4c3fe216babd7",
     "file": "cra-alsace-diagnostic-enfant-2026.html"
+  },
+  "ch-rouffach-psychiatrie-adultes": {
+    "note": "Haut-Rhin, CH de Rouffach adult psychiatry page: per pole (2/3, 4/5 Lauch-Thur-Doller, 8/9) its cantons and units. Only the pole 2/3 hospitalisation line is transcribed (« 4 unités d'hospitalisation, Pavillons 13 et 23 », unnamed), on 68G02 and 68G03; the pole brochures give the named units of the other poles. Web page.",
+    "name": "Page « Psychiatrie adulte », CH de Rouffach, consultée en décembre 2026",
+    "title": "CH de Rouffach, psychiatrie adulte",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-rouffach.fr/offre-de-soins/psychiatrie-adultes/",
+    "archive_pending": true,
+    "sha256": "7d7890468090b64280837afe57e5b8f6b304f440e4a019638d032db86e4b19be",
+    "file": "ch-rouffach-psychiatrie-adultes-2026.html"
+  },
+  "ugecam-roggenberg": {
+    "note": "Haut-Rhin, UGECAM page of the Roggenberg psychiatric hospital (Altkirch): « fait partie du 10ème secteur de psychiatrie générale du Haut Rhin », full-time care in « une des deux unités » (unnamed), on 68G10 with the hospital address and switchboard. Web page.",
+    "name": "Page « Hôpital psychiatrique spécialisé Le Roggenberg », Groupe UGECAM, consultée en décembre 2026",
+    "title": "UGECAM, Le Roggenberg (68G10)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.groupe-ugecam.fr/hopital-psychiatrique-specialise-le-roggenberg",
+    "archive_pending": true,
+    "sha256": "34d36e45882b2e7c5f540cc027797f1d4c925918342be3c6ba20174a4114bbcb",
+    "file": "ugecam-roggenberg-2026.html"
   }
 }
