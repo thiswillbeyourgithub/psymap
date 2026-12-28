@@ -1,0 +1,60 @@
+{
+  "chi-isarien-cmp-beauvais": {
+    "doc": "chi-isarien-*: transcribed_cmps.py (Oise, web pages, replace).",
+    "name": "Page « Centre Médico Psychologique de Beauvais », Centre Hospitalier Isarien, octobre 2025",
+    "title": "Centre Hospitalier Isarien, CMP de Beauvais",
+    "edition": "octobre 2025",
+    "url": "https://chi-epsm-oise.fr/offre-de-soins/psychiatrie-generale/pole-beauvais-meru/secteur-de-beauvais/centre-medico-psychologique-de-beauvais/",
+    "archive_pending": true,
+    "sha256": "28314f581cf68b7eedb7c43a92de67f59b8525a4826b9859176ec744b188a8b9",
+    "file": "chi-isarien-cmp-beauvais-2025.html",
+    "note": "Pages of the Centre Hospitalier Isarien (EPSM de l'Oise), dated by their article:modified_time. Each gives one CMP of a sector of the 2025 F2RSM annuaire at its new address and replaces it there (replace); the sector's other CMPs stay cited from the annuaire (f2rsm-cmp rows). No Wayback capture, and chi-epsm-oise.fr timed out from here in December 2026: the files are the copies downloaded on 2026-12-27 while checking the annuaire.",
+    "replace": true
+  },
+  "chi-isarien-cmp-senlis": {
+    "doc": "chi-isarien-*: transcribed_cmps.py (Oise, web pages, replace).",
+    "name": "Page « Centre Médico Psychologique de Senlis », Centre Hospitalier Isarien, août 2025",
+    "title": "Centre Hospitalier Isarien, CMP de Senlis",
+    "edition": "août 2025",
+    "url": "https://chi-epsm-oise.fr/offre-de-soins/psychiatrie-generale/pole-chantilly-senlis-2/secteur-senlis-1-seule-page-de-contenu/centre-medico-psychologique-de-senlis/",
+    "archive_pending": true,
+    "sha256": "039538db834fd1d93fe20f78bb2e89cb214594a92f67bbad14600d4ae25f3717",
+    "file": "chi-isarien-cmp-senlis-2025.html",
+    "note": "The CMP Les Cerises of the annuaire (same phone), moved to the avenue Félix Louat; its breadcrumb reads « Secteur de Chantilly- Pont Sainte Maxence » but its URL names the Senlis sector.",
+    "replace": true
+  },
+  "chi-isarien-cmp-enfants-compiegne": {
+    "doc": "chi-isarien-*: transcribed_cmps.py (Oise, web pages, replace).",
+    "name": "Page « CMP/CATTG Enfant de Compiègne », Centre Hospitalier Isarien, octobre 2026",
+    "title": "Centre Hospitalier Isarien, CMP enfants de Compiègne",
+    "edition": "octobre 2026",
+    "url": "https://chi-epsm-oise.fr/offre-de-soins/pole-de-psychiatrie-infanto-juvenile/service-oise-est/ccmp-cattg-enfant-compiegne/",
+    "archive_pending": true,
+    "sha256": "73b6d330e4e1db1f6c4deb46b151ec0915f55dbfc8e65d247822c49d948e70e2",
+    "file": "chi-isarien-cmp-enfants-compiegne-2026.html",
+    "replace": true
+  },
+  "chi-isarien-centre-tanit": {
+    "doc": "chi-isarien-*: transcribed_cmps.py (Oise, web pages, replace).",
+    "name": "Page « CMP/CATTG Enfant « Tanit » de Beauvais », Centre Hospitalier Isarien, octobre 2026",
+    "title": "Centre Hospitalier Isarien, CMP enfants Tanit (Beauvais)",
+    "edition": "octobre 2026",
+    "url": "https://chi-epsm-oise.fr/offre-de-soins/pole-de-psychiatrie-infanto-juvenile/secteur-oise-ouest/centre-tanit/",
+    "archive_pending": true,
+    "sha256": "1801a5aa6d60e23c226a61fc292af33cc4e5865dd2fb709ee23b8aa636305ee4",
+    "file": "chi-isarien-centre-tanit-2026.html",
+    "replace": true
+  },
+  "nouvelle-forge-crepy-en-valois": {
+    "doc": "nouvelle-forge-crepy-en-valois: transcribed_cmps.py (Oise, web page, replace).",
+    "name": "Page « Centre de consultation de Crépy-en-Valois », La Nouvelle Forge, consultée en décembre 2026",
+    "title": "La Nouvelle Forge, centre de consultation de Crépy-en-Valois",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.nouvelleforge.com/etablissement/centre-de-consultation-de-crepy-en-valois/",
+    "archive_pending": true,
+    "sha256": "208fbb3b4770fd909895974143795e48dd3b1a3ffd4d439d67f1638c806347e7",
+    "file": "nouvelle-forge-crepy-en-valois-2026.html",
+    "note": "The CMP/CMPP for children of La Nouvelle Forge in Crépy-en-Valois (undated page), moved from the rue Alphonse Cardin of the 2025 F2RSM annuaire; it replaces the annuaire in 60I03 (replace), whose other CMPs stay cited from it.",
+    "replace": true
+  }
+}

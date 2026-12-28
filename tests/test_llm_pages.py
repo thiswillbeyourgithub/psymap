@@ -59,7 +59,7 @@ def test_hdf_commune_cites_both_pages(pages: dict) -> None:
 
 def test_sector_page_lists_its_communes(pages: dict) -> None:
     text = pages["md/secteur/60G01.md"]
-    assert "26, rue du Pont Arcole, 60000 Beauvais" in text
+    assert "1 rue des Filatures, 60000 Beauvais" in text
     assert "- [Beauvais](/md/commune/60057.md)" in text
 
 

@@ -38,6 +38,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 02,"10, place du Général Leclerc, 02000 Laon",49.56438,3.62049,0.96,housenumber,Place du Général Leclerc,02000,Laon,,02408
 02,"108, avenue des Champs Élysées, 02500 Hirson",49.91115,4.08934,0.97,housenumber,Avenue des Champs Elysées,02500,Hirson,,02381
 02,"128, avenue Charles de Gaulle, 02500 Hirson",49.91750,4.08568,0.82,housenumber,Rue Charles de Gaulle,02500,Hirson,,02381
+02,"13 Rue Jean Monnet, 02300 Chauny",49.62827,3.21323,0.96,housenumber,Rue Jean Monnet,02300,Chauny,,02173
 02,"14, rue Léon Erst, 02110 Bohain-en-Vermandois",49.98598,3.45285,0.96,housenumber,Rue Léon Erst,02110,Bohain-en-Vermandois,,02095
 02,"179, rue Chantraine, 02120 Guise",49.89708,3.62539,0.96,housenumber,Rue Chantraine,02120,Guise,,02361
 02,"18, avenue Victor Hugo, 02300 Chauny",49.61867,3.21645,0.96,housenumber,Avenue Victor Hugo,02300,Chauny,,02173
@@ -49,7 +50,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 02,"5, rue Arnaud Bisson, 02100 Saint-Quentin",49.84647,3.28191,0.97,housenumber,Rue Arnaud Bisson,02100,Saint-Quentin,,02691
 02,"76, Grande Rue, 02400 Château-Thierry",49.04591,3.39983,0.97,housenumber,Grande Rue,02400,Château-Thierry,,02168
 02,"8, rue de Lyon, 02100 Saint-Quentin",49.84654,3.28960,0.97,housenumber,Rue de Lyon,02100,Saint-Quentin,,02691
-02,"CHG. 93, rue des anciens combattants AFN TOM, 02300 Chauny",49.62473,3.23210,0.78,street,Rue Anciens Combattants Afn Tom,02300,Chauny,,02173
 03,"1 Rue du Stade, 03800 Gannat",46.10339,3.19678,0.96,housenumber,Rue du Stade,03800,Gannat,,03118
 03,"10 Rue Lakanal, 03100 Montluçon",46.33983,2.59707,0.97,housenumber,Rue Lakanal,03100,Montluçon,,03185
 03,"107 Rue Jean de Lingendes, 03290 Dompierre-sur-Besbre",46.51855,3.67790,0.96,housenumber,Rue Jean de Lingendes,03290,Dompierre-sur-Besbre,,03102
@@ -1656,29 +1656,29 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"avenue Désandrouin, Bâtiment Désandrouin, Valenciennes",50.36131,3.49538,0.98,street,Avenue Desandrouin,59300,Valenciennes,,59606
 59,"rue George Sand, 59760 Grande-Synthe",51.01745,2.30887,0.96,street,Rue George Sand,59760,Grande-Synthe,,59271
 60,"1 bis, ruelle Paradis, 60140 Liancourt",49.33311,2.46287,0.82,housenumber,Ruelle du Paradis,60140,Liancourt,,60360
+60,"1 rue des Filatures, 60000 Beauvais",49.43062,2.07024,0.97,housenumber,Rue des Filatures,60000,Beauvais,,60057
 60,"1, rue Henri Barbusse, 60110 Méru",49.23481,2.10523,0.90,street,Rue Henri Barbusse,60110,Méru,,60395
 60,"1, rue Robert Trin, 60160 Montataire",49.25584,2.43518,0.96,housenumber,Rue Robert Trin,60160,Montataire,,60414
-60,"114, rue de Paris, 60200 Compiègne",49.40854,2.81452,0.98,housenumber,Rue de Paris,60200,Compiègne,,60159
 60,"142, place Carnot, 60230 Chambly",49.16409,2.24074,0.96,housenumber,Place Carnot,60230,Chambly,,60139
 60,"15, avenue Gambetta, 60600 Clermont",49.38212,2.41007,0.97,housenumber,Avenue Gambetta,60600,Clermont,,60157
 60,"15, avenue de Beauval, 60300 Senlis",49.20948,2.59508,0.96,housenumber,Avenue de Beauval,60300,Senlis,,60612
-60,"16 bis, rue Alphone Cardin, 60800 Crépy-en-Valois",49.23774,2.88538,0.85,housenumber,Rue Alphonse Cardin,60800,Crépy-en-Valois,,60176
+60,"16 rue Gustave Eiffel, 60000 Beauvais",49.41282,2.12084,0.97,housenumber,Rue Gustave Eiffel,60000,Beauvais,,60057
 60,"16, rue Aristide Briand, 60130 Saint-Just-en-Chaussée",49.50184,2.43031,0.96,housenumber,Rue Aristide Briand,60130,Saint-Just-en-Chaussée,,60581
-60,"2, avenue du 8 mai 1945 – Q. Argentine, 60000 Beauvais",49.43856,2.10144,0.71,street,Avenue du 8 Mai 1945,60000,Beauvais,,60057
+60,"2 rue Saint-Germain, 60800 Crépy-en-Valois",49.22822,2.90572,0.96,housenumber,Rue Saint Germain,60800,Crépy-en-Valois,,60176
 60,"2, rue Victor Hugo, 60100 Creil",49.26362,2.47958,0.97,housenumber,Rue Victor Hugo,60100,Creil,,60175
 60,"23, boulevard Sarrazin, 60400 Noyon",49.58066,3.00489,0.96,housenumber,Boulevard Sarrazin,60400,Noyon,,60471
 60,"24, avenue de la Rainette, 60100 Creil",49.25561,2.46711,0.96,housenumber,Avenue de la Rainette,60100,Creil,,60175
 60,"26, avenue de Senlis, 60800 Crépy-en-Valois",49.23231,2.88187,0.97,housenumber,Avenue de Senlis,60800,Crépy-en-Valois,,60176
-60,"26, rue du Pont Arcole, 60000 Beauvais",49.42587,2.08601,0.92,housenumber,Rue du Pont d'Arcole,60000,Beauvais,,60057
 60,"28, rue de la République, 60120 Breteuil",49.63262,2.29468,0.96,housenumber,Rue de la République,60120,Breteuil,,60104
+60,"3 Avenue de Landshut, 60200 Compiègne",49.40487,2.79784,0.97,housenumber,Avenue de Landshut,60200,Compiègne,,60159
 60,"32, avenue Maréchal Joffre, 60500 Chantilly",49.19137,2.46375,0.90,housenumber,Avenue du Maréchal Joffre,60500,Chantilly,,60141
 60,"33, rue Blanche, 60270 Gouvieux",49.18771,2.41425,0.96,housenumber,Rue Blanche,60270,Gouvieux,,60282
 60,"34, rue Pierre Budin, 60240 Chaumont-en-Vexin",49.26861,1.88711,0.96,housenumber,Rue Pierre Budin,60240,Chaumont-en-Vexin,,60143
 60,"38, rue Frédéric Raboisson, 60600 Clermont",49.38175,2.41210,0.97,housenumber,Rue Frédéric Raboisson,60600,Clermont,,60157
+60,"43 avenue Félix Louat, 60300 Senlis",49.20354,2.60620,0.96,housenumber,Avenue Félix Louat,60300,Senlis,,60612
 60,"5, place Camille Sellier, 60600 Clermont",49.38394,2.41307,0.95,housenumber,Place Camille Sellier,60600,Clermont,,60157
 60,"67, rue de Paris, 60120 Breteuil",49.62800,2.30029,0.96,housenumber,Rue de Paris,60120,Breteuil,,60104
 60,"7 ter, rue d’Halatte, 60130 Pont-Sainte-Maxence",49.29428,2.60671,0.79,housenumber,Rue d'Halatte,60700,Pont-Sainte-Maxence,,60509
-60,"7, avenue Foch, 60300 Senlis",49.20770,2.59029,0.67,housenumber,Avenue du Maréchal Foch,60300,Senlis,,60612
 60,"77, rue Louis Bloquet, 60110 Méru",49.23192,2.13849,0.97,housenumber,Rue Louis Bloquet,60110,Méru,,60395
 60,"7A, avenue de l'Europe, 60200 Compiègne",49.40437,2.80678,0.97,housenumber,Avenue de l'Europe,60200,Compiègne,,60159
 60,"9, place Barbier, 60210 Grandvilliers",49.66509,1.94108,0.96,housenumber,Place Barbier,60210,Grandvilliers,,60286

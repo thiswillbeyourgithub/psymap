@@ -57,14 +57,17 @@ HDF_DEPTS = {"60", "02"}
 HDF_SOURCES = {"hdf-arrete", "f2rsm-cmp"}
 # Newer fiches of CMPs listed by an IDF guide, cited by their structures
 # (pdf_sources.py "first"), and the pages replacing the guide in its sectors
-# ("replace", all in IDF so far), with the pages of the rows grouped under
-# them (the Santé.fr fiche of the Bonneuil CMP after the 94I05 page).
+# ("replace"), with the pages of the rows grouped under them (the Santé.fr
+# fiche of the Bonneuil CMP after the 94I05 page).
 FIRST_SOURCES = {key for key, v in PDF_SOURCES.items() if v.get("first") or v.get("replace")} | {
     c.source for cmps in read_transcribed_cmps().values() for c in cmps if c.source and sector_dept(c.code) in PSYCOM_DEPTS
 }
 # The documents cross-checking the communes of the Psycom guides
 # (commune_checks.py, data/commune-checks.csv, and the commune tools that
 # cover only these departments, the ARS Île-de-France layers).
+# The Hauts-de-France sectors whose CMPs come from a newer page ("replace",
+# the annuaire rows grouped under it), by sector code.
+HDF_REPLACED = {c.code: key for key, cmps in read_transcribed_cmps().items() for c in cmps if not c.source and sector_dept(c.code) in HDF_DEPTS}
 CHECK_SOURCES = {r.source for r in read_check_rows() if sector_dept(r.code) in PSYCOM_DEPTS} | {
     key for key, tool in COMMUNE_TOOLS.items() if set(tool["depts"]) <= PSYCOM_DEPTS
 }
@@ -125,7 +128,8 @@ def test_idf_communes_come_first(data: dict) -> None:
 
 def test_hdf_records_cite_their_source(data: dict) -> None:
     """Every Hauts-de-France commune part gives both arrêté pages, and every
-    sector cites the CMP annuaire with the établissement of the arrêté."""
+    sector cites the CMP annuaire (or the newer page replacing it) with the
+    établissement of the arrêté."""
     for c in data["communes"]:
         if c["d"] in HDF_DEPTS and c["insee"] not in ABSENT_FROM_GUIDES:
             assert c["g"] == "hdf-arrete" and len(c["parts"]) == 1, c
@@ -133,12 +137,12 @@ def test_hdf_records_cite_their_source(data: dict) -> None:
             assert p["a"][2] == "G" and p["c"][2] == "I" and p["page"] > 0 and p["pc"] > p["page"], c
     for code, s in data["sectors"].items():
         if s["d"] in HDF_DEPTS:
-            assert s["g"] == "f2rsm-cmp" and s["att"].startswith("Établissement désigné : "), code
+            assert s["g"] == HDF_REPLACED.get(code, "f2rsm-cmp") and s["att"].startswith("Établissement désigné : "), code
 
 
 def test_known_hdf_communes(data: dict) -> None:
     """Checked by hand in the arrêté (pages 38, 122, 40 and 125) and in the
-    annuaire (page 18). Les Hauts-Talican is listed under its former INSEE
+    CHI Isarien page of the Beauvais CMP. Les Hauts-Talican is listed under its former INSEE
     code 60054 (see hdf_parser.ARRETE_INSEE)."""
     by_insee = {c["insee"]: c for c in data["communes"]}
     assert {k: by_insee["60057"]["parts"][0][k] for k in ("a", "c", "page", "pc")} == {"a": "60G01", "c": "60I02", "page": 38, "pc": 122}
@@ -147,8 +151,9 @@ def test_known_hdf_communes(data: dict) -> None:
     # Aisne: Pargny-et-Filain is printed "Pargny-Filain" (pages 10 and 95),
     # next to the obsolete Filain row (see hdf_parser.ARRETE_OBSOLETE).
     assert {k: by_insee["02589"]["parts"][0][k] for k in ("a", "c", "page", "pc")} == {"a": "02G02", "c": "02I02", "page": 10, "pc": 95}
-    # ">=": the structure also has its position ("ll", geocode.py).
-    assert data["sectors"]["60G01"]["st"][0].items() >= {"n": "CMP adultes", "a": "26, rue du Pont Arcole, 60000 Beauvais", "p": ["03 44 02 53 85"]}.items()
+    # ">=": the structure also has its position ("ll", geocode.py). Its
+    # address comes from the newer page of the hospital (HDF_REPLACED).
+    assert data["sectors"]["60G01"]["st"][0].items() >= {"n": "CMP adultes", "a": "1 rue des Filatures, 60000 Beauvais", "p": ["03 44 02 53 85"]}.items()
 
 
 @pytest.mark.parametrize("dept", sorted(MIN_STREET_ROWS))
