@@ -154,6 +154,18 @@ function render() {
 }
 
 /**
+ * One line of clickable suggestions; a click types `fill` in the search field.
+ * @param {string} title text before the buttons
+ * @param {{fill: string, label: string}[]} items
+ * @returns {string} HTML
+ */
+function suggHtml(title, items) {
+  return `<div class="sugg">${title} : ${items
+    .map((x) => `<button type="button" data-fill="${esc(x.fill)}">${esc(x.label)}</button>`)
+    .join("")}</div>`;
+}
+
+/**
  * Render a search.js result (from `search` or `searchFields`).
  * @param {object} r the result
  * @param {string} hint advice after "Aucun résultat." when nothing matched
@@ -163,20 +175,9 @@ function render() {
  */
 function showResult(r, hint, before = "") {
   const html = [before];
-  if (r.suggestions.length) {
-    html.push(
-      `<div class="sugg">${r.fuzzy ? "Vouliez-vous dire" : "Communes"} : ${r.suggestions
-        .map((ci) => `<button type="button" data-fill="${esc(idx.communes[ci].name)}">${esc(idx.communes[ci].name)}</button>`)
-        .join("")}</div>`,
-    );
-  }
-  if (r.streets.length) {
-    html.push(
-      `<div class="sugg">Vouliez-vous dire : ${r.streets
-        .map((x) => `<button type="button" data-fill="${esc(x.fill)}">${esc(x.label)}</button>`)
-        .join("")}</div>`,
-    );
-  }
+  const names = r.suggestions.map((ci) => idx.communes[ci].name);
+  if (names.length) html.push(suggHtml(r.fuzzy ? "Vouliez-vous dire" : "Communes", names.map((n) => ({ fill: n, label: n }))));
+  if (r.streets.length) html.push(suggHtml("Vouliez-vous dire", r.streets));
   html.push(...r.communes.map(communeHtml));
   html.push(...r.approx.map(approxHtml));
   html.push(...r.groups.map(groupHtml));
