@@ -15,3 +15,7 @@ icm-cmp-adultes-prayssac,0,46G01,CMP adultes de Prayssac,2 bis rue Toulouse Laut
 icm-cattg-adultes-cahors,0,46G01,CATTG adultes de Cahors,"151, rue de la Guinguette – 46000 CAHORS",05 65 22 10 06,"Code non écrit : commune en 46G01 (ANAP), CATTG adultes du CH J-P Falret."
 icm-cattg-lacapelle-marival,0,46G02,CATTG de Lacapelle-Marival,Grand’rue – 46120 LACAPELLE MARIVAL,05 65 34 72 39,"Code non écrit : commune en 46G02 (ANAP), CATTG adultes du CH J-P Falret."
 icm-cattg-adultes-souillac,0,46G02,CATTG adultes de Souillac,10 Rue des Granges – 46200 SOUILLAC,05 65 27 08 21,"Code non écrit : commune en 46G02 (ANAP), CATTG adultes du CH J-P Falret."
+icm-ufhc-leyme,0,46G01,"Unité Fermée d'Hospitalisation et de Crise (UFHC), hospitalisation complète adultes (CH Jean-Pierre Falret)","375 route de Lacapelle-Marival, 46120 Leyme",05 65 10 20 30,Unité commune aux secteurs 46G01 et 46G02.
+icm-uhca-cahors,0,46G01,Unité d'Hospitalisation Complète Adultes de Cahors (UHCA) (CH Jean-Pierre Falret),"125 rue Pierre Bourthoumieux, 46000 Cahors",05 65 53 27 80,Unité commune aux secteurs 46G01 et 46G02.
+icm-ufhc-leyme,0,46G02,"Unité Fermée d'Hospitalisation et de Crise (UFHC), hospitalisation complète adultes (CH Jean-Pierre Falret)","375 route de Lacapelle-Marival, 46120 Leyme",05 65 10 20 30,Unité commune aux secteurs 46G01 et 46G02.
+icm-uhca-cahors,0,46G02,Unité d'Hospitalisation Complète Adultes de Cahors (UHCA) (CH Jean-Pierre Falret),"125 rue Pierre Bourthoumieux, 46000 Cahors",05 65 53 27 80,Unité commune aux secteurs 46G01 et 46G02.

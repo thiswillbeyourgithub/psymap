@@ -120,5 +120,27 @@
     "sha256": "7b7264f1a71ec6dfba102061975f3bbc9b242168a39e81896972ad08cf140471",
     "file": "icm-cattg-adultes-souillac-2026.html",
     "keep_finess": true
+  },
+  "icm-ufhc-leyme": {
+    "note": "Lot, CH Jean-Pierre Falret (Institut Camille Miret): its closed short-stay crisis unit at Leyme, open 24/7, with the phone and address of the page. The CH Falret runs psychiatry for the whole Lot, i.e. both adult sectors 46G01 and 46G02. No date printed.",
+    "name": "Page « Unité Fermée d'Hospitalisation et de Crise (UFHC) », Institut Camille Miret, consultée en décembre 2026",
+    "title": "Unité Fermée d'Hospitalisation et de Crise (UFHC)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.institut-camille-miret.fr/unite/unite-fermee-hospitalisation-et-crise/",
+    "archive_pending": true,
+    "sha256": "23e35e325c34069f0a729d83d121f993d63c06d6f8eee9e3d121c79df98f52a3",
+    "file": "icm-ufhc-leyme-2026.html",
+    "append": true
+  },
+  "icm-uhca-cahors": {
+    "note": "Lot, CH Jean-Pierre Falret (Institut Camille Miret): its adult full-time unit in Cahors, open 24/7, with the unit's own phone and address. Unit of the CH Falret, which runs both adult sectors 46G01 and 46G02. No date printed.",
+    "name": "Page « Unité d'Hospitalisation Complète Adultes de Cahors (UHCA) », Institut Camille Miret, consultée en décembre 2026",
+    "title": "Unité d'Hospitalisation Complète Adultes de Cahors (UHCA)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.institut-camille-miret.fr/unite/unite-hospitalisation-adultes-cahors/",
+    "archive_pending": true,
+    "sha256": "ff21e50ec9921a9d1725175dcebf82f707807d99d3aed27926ac38900517d5d3",
+    "file": "icm-uhca-cahors-2026.html",
+    "append": true
   }
 }

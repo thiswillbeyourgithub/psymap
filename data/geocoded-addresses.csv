@@ -1321,6 +1321,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 46,10 Rue des Granges – 46200 SOUILLAC,44.89274,1.47920,0.95,housenumber,Rue des Granges,46200,Souillac,,46309
 46,11 Rue Barairon – 46300 Gourdon,44.73544,1.38086,0.95,housenumber,Rue Barairon,46300,Gourdon,,46127
 46,"11, rue Barairon, 46300 Gourdon",44.73544,1.38086,0.95,housenumber,Rue Barairon,46300,Gourdon,,46127
+46,"125 rue Pierre Bourthoumieux, 46000 Cahors",44.44440,1.43557,0.96,housenumber,Rue Pierre Bourthoumieux,46000,Cahors,,46042
 46,"14, Boulevard Pasteur – 46100 Figeac",44.61049,2.02593,0.82,housenumber,boulevard Louis Pasteur,46100,Figeac,,46102
 46,"151, rue de la Guinguette – 46000 CAHORS",44.45643,1.44581,0.96,housenumber,Rue de la Guinguette,46000,Cahors,,46042
 46,"151, rue de la Guinguette, 46000 Cahors",44.45643,1.44581,0.96,housenumber,Rue de la Guinguette,46000,Cahors,,46042
@@ -1332,6 +1333,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 46,"2 bis, rue Toulouse Lautrec, 46220 Prayssac",44.50379,1.18275,0.89,housenumber,Rue Toulouse Lautrec,46220,Prayssac,,46225
 46,366 avenue Robert Destic - 46400 Saint-Céré,44.85804,1.87970,0.86,street,Avenue Robert Destic,46400,Saint-Céré,,46251
 46,"366, avenue Robert Destic – 46400 Saint Céré",44.85804,1.87970,0.86,street,Avenue Robert Destic,46400,Saint-Céré,,46251
+46,"375 route de Lacapelle-Marival, 46120 Leyme",44.78263,1.90576,0.94,housenumber,Route de Lacapelle Marival,46120,Leyme,,46170
 46,Grand’rue – 46120 LACAPELLE MARIVAL,44.72881,1.92436,0.95,street,Grand Rue,46120,Lacapelle-Marival,,46143
 46,Route de Martel 46200 Souillac,44.90323,1.48166,0.95,street,Route de Martel,46200,Souillac,,46309
 46,Rue Faubourg St Pierre – 46500 Gramat,44.77770,1.72702,0.78,street,Rue du Faubourg Saint-Pierre,46500,Gramat,,46128
