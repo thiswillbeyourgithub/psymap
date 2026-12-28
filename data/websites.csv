@@ -751,7 +751,7 @@ code,structure,url,note
 12I01,,https://www.ch-rodez.fr/offre-de-soins/pedo-psychiatrie/,Pédopsychiatrie du CH de Rodez.
 12I02,,https://www.ch-millau.fr/hopital/nos-services/psychiatrie-infanto-juvenile/,Psychiatrie infanto-juvénile du CH de Millau.
 14G01,,https://www.chu-caen.fr/en/services-page/adult-psychiatry/,Psychiatrie adulte du CHU de Caen (CMP).
-14I01,,,Cherché : la page de psychiatrie du CH de Bayeux ne répond plus (404).
+14I01,,https://www.ch-ab.fr/offre-de-soins/psychiatrie-de-lenfant-et-de-ladolescent/bayeux/,"Psychiatrie de l'enfant et de l'adolescent du CH Aunay-Bayeux (sites de Bayeux, Hérouville et Aunay)."
 15G03,,https://www.ch-stflour.fr/service/psychiatrie/,"Psychiatrie du CH de Saint-Flour (CMP, CATTP)."
 17I03,,https://saintes.gh-saintesangely.fr/loffre-de-soins/psychiatrie-infanto-juvenile,"Psychiatrie infanto-juvénile du GH Saintes Saint-Jean-d'Angély (CAMPE, CASPA)."
 18G05,,https://www.ch-george-sand.fr/page.php?ID=12,"Pôles du CH George Sand, dont le site de Dun-sur-Auron."
@@ -896,6 +896,7 @@ code,structure,url,note
 14I02,CMP Mda (14i02) - EPSM Caen,https://epsm-caen.fr/annuaire-des-structures/,Annuaire des structures de l'EPSM de Caen (secteur partagé avec le CH de Bayeux).
 14I02,CATTP Enfant Caen Gtep (14i02) - EPSM Caen,https://epsm-caen.fr/annuaire-des-structures/,Annuaire des structures de l'EPSM de Caen (secteur partagé avec le CH de Bayeux).
 14I02,CATTP Mda (14i02) - EPSM Caen,https://epsm-caen.fr/annuaire-des-structures/,Annuaire des structures de l'EPSM de Caen (secteur partagé avec le CH de Bayeux).
+14I02,CMP enfants CCTEF (Caen),https://epsm-caen.fr/lepsm-caen/les-poles-dactivites/le-pole-de-psychiatrie-de-lenfant-et-de-ladolescent/,Pôle de psychiatrie de l'enfant et de l'adolescent de l'EPSM de Caen (secteur partagé avec le CH de Bayeux).
 14I04,CMPEA Vire Normandie,https://epsm-caen.fr/annuaire-des-structures/,Annuaire des structures de l'EPSM de Caen (secteur partagé avec le CH de Bayeux).
 14I04,CMPEA Condé-en-Normandie,https://epsm-caen.fr/annuaire-des-structures/,Annuaire des structures de l'EPSM de Caen (secteur partagé avec le CH de Bayeux).
 14I04,CATTP Enfant Vire (14i04) - EPSM Caen,https://epsm-caen.fr/annuaire-des-structures/,Annuaire des structures de l'EPSM de Caen (secteur partagé avec le CH de Bayeux).
@@ -904,8 +905,9 @@ code,structure,url,note
 44G15,CATTG Epsylan Blain (Adulte),https://www.ch-epsylan.fr/ou-consulter/,Page « Où consulter » du CH de Blain (secteur partagé avec le CH de Saint-Nazaire).
 44G15,Epsylan - pôle adulte psychiatrie - CATTG site Epsylan,https://www.ch-epsylan.fr/ou-consulter/,Page « Où consulter » du CH de Blain (secteur partagé avec le CH de Saint-Nazaire).
 44G15,CATTG Epsylan  Héric (Adulte),https://www.ch-epsylan.fr/ou-consulter/,Page « Où consulter » du CH de Blain (secteur partagé avec le CH de Saint-Nazaire).
-14G05,,,"Cherché : secteur du CH de Bayeux, dont la page de psychiatrie ne répond plus (404)."
-14G06,,,"Cherché : seul CMP connu au CH Aunay-Bayeux, dont la page de psychiatrie ne répond plus (404)."
+14G05,CMP adultes du CH de Bayeux,https://www.ch-ab.fr/offre-de-soins/psychiatrie-de-ladulte/bayeux/,"Psychiatrie de l'adulte, site de Bayeux, du CH Aunay-Bayeux (secteur partagé avec le CHU de Caen)."
+14G05,CMP d'Isigny-sur-Mer du CH de Bayeux,https://www.ch-ab.fr/offre-de-soins/psychiatrie-de-ladulte/isigny/,"Psychiatrie de l'adulte, site d'Isigny, du CH Aunay-Bayeux (secteur partagé avec le CHU de Caen)."
+14G06,CMP adultes des Monts d'Aunay (CH Aunay-Bayeux),https://www.ch-ab.fr/offre-de-soins/psychiatrie-de-ladulte/aunay/,"Psychiatrie de l'adulte, site d'Aunay, du CH Aunay-Bayeux (secteur partagé avec le CH de Vire et l'EPSM de Caen)."
 75I02,,https://imm.fr/nos-specialites/psychiatrie/,
 75G12,,https://www.asm13.org/fr/le-centre-philippe-paumelle-cmp-pour-adultes,
 92G12,,https://hopital-corentincelton.aphp.fr/corentin-celton/service-de-psychiatrie-addictologie,
