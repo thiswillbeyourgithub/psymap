@@ -745,7 +745,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 2B,"15 Avenue Jean Zuccarelli, 20200 BASTIA",42.70343,9.44290,0.96,housenumber,Avenue Jean Zuccarelli,20200,Bastia,,2B033
 2B,"34 Cours Paoli, 20250 Corte",42.31023,9.14966,0.96,housenumber,Cours Paoli,20250,Corte,,2B096
 2B,"34 cours Paoli, 20250 Corte",42.31023,9.14966,0.96,housenumber,Cours Paoli,20250,Corte,,2B096
-2B,"Immeuble « Les Pléïades » derrière la crèche, Bastia",42.68761,9.43518,0.95,municipality,,20200,Bastia,,2B033
+2B,Les Pléiades 20600 Bastia,42.67323,9.43946,0.96,street,Les Pléiades,20600,Bastia,,2B033
 2B,Place Micheli - Centre ville 20240 Ghisonaccia,42.02484,9.41000,0.54,street,Résidence San Michele,20240,Ghisonaccia,,2B123
 2B,Place de l'Eglise 20240 Ghisonaccia,42.01658,9.40677,0.56,street,Rue de la Poste,20240,Ghisonaccia,,2B123
 2B,Quartier Toga 20200 Bastia,42.70824,9.45181,0.96,locality,,20200,Bastia,,2B033
