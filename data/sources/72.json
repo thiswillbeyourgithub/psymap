@@ -274,7 +274,7 @@
     "file": "cglpl-epsm-sarthe-2024.pdf"
   },
   "epsm72-livret-presentation-2026": {
-    "doc": "epsm72-livret-presentation-2026: commune_checks.py (Sarthe adults, p. 5 map « 6 secteurs de psychiatrie générale (adultes) » numbered 1, 3 to 7 (72G01, 72G03 to 72G07), lecture visuelle: commune outlines fitted on the map, colour covering most of each commune; communes on a boundary (under 70 % of one colour) left out; a map without names, so scanned; data/commune-checks.csv).",
+    "doc": "epsm72-livret-presentation-2026: commune_checks.py (Sarthe adults, p. 5 map « 6 secteurs de psychiatrie générale (adultes) » numbered 1, 3 to 7 (72G01, 72G03 to 72G07), lecture visuelle: commune outlines fitted on the map, colour covering most of each commune; communes on a boundary (under 70 % of one colour) left out; a map without names, so scanned; data/commune-checks.csv). The map has no sector 2: the communes ANAP gives 72G02 fall in its sectors 3 (Conlie, Fresnay-sur-Sarthe) and 5 (Sillé-le-Guillaume, Loué), as the commune search also answers; with no sector 2 left, Cures, La Quinte and Montreuil-le-Chétif (50 to 65 % in sector 3) take the larger share.",
     "name": "« Livret de présentation », EPSM de la Sarthe, avril 2026",
     "title": "EPSM de la Sarthe, livret de présentation",
     "edition": "avril 2026",

@@ -1,6 +1,6 @@
 {
   "epsm72-communes": {
-    "note": "edition: Modified date of the page (wp-json). link: A GET form, but the link opens the search. renames: Former communes of the tool -> commune nouvelle of today. cmps: Sector of each CMP: the ANAP sector whose structures include it. The search answers every CMP of the EPSM's own sectors, numbered as the map's but drawn differently (its sector 4, James Pradier and La Flèche, answers communes the map gives 72G05 and 72G06 too), and it has no sector 2: Conlie and Fresnay, the CMPs of 72G02, answer with its sectors 3 and 5. Its two children's sectors (Nord, Sud) gather the map's three: they answer CMPs of two sectors each. cmps, CMP Oyon +de 18 ans . Sect.1 . Le Mans: Adults. cmps, CMP Hélène Chaigneau +de 18 ans . Sect.7 . Le Mans: The map lists the Hélène Chaigneau CMP under 72G03, but this one is the tool's sector 7, whose other CMPs are those of 72G07. cmps, CMP/CATTG -de 16 ans . La Flèche: Children. cmps, CMP DW Winnicott -de 12 ans . Le Mans: The Le Mans CMPs of each children's sector, named by no ANAP structure: Winnicott answers with the Sud (72I01 mostly), Joan Miró with the Nord (72I03 mostly), each split between two sectors.",
+    "note": "edition: Modified date of the page (wp-json). link: A GET form, but the link opens the search. renames: Former communes of the tool -> commune nouvelle of today. cmps: Sector of each CMP: the ANAP sector whose structures include it. The search answers every CMP of the EPSM's own sectors, numbered as the map's but drawn differently (its sector 4, James Pradier and La Flèche, answers communes the map gives 72G05 and 72G06 too), and it has no sector 2, as the EPSM's 2026 booklet map: Fresnay, a CMP of 72G02, answers only with its sector 3, so it gives 72G03, and Conlie with its sectors 3 and 5, so it gives both (hospital level). Its two children's sectors (Nord, Sud) gather the map's three: they answer CMPs of two sectors each. cmps, CMP Oyon +de 18 ans . Sect.1 . Le Mans: Adults. cmps, CMP Hélène Chaigneau +de 18 ans . Sect.7 . Le Mans: The map lists the Hélène Chaigneau CMP under 72G03, but this one is the tool's sector 7, whose other CMPs are those of 72G07. cmps, CMP/CATTG -de 16 ans . La Flèche: Children. cmps, CMP DW Winnicott -de 12 ans . Le Mans: The Le Mans CMPs of each children's sector, named by no ANAP structure: Winnicott answers with the Sud (72I01 mostly), Joan Miró with the Nord (72I03 mostly), each split between two sectors.",
     "name": "recherche « Où consulter ? » de l'EPSM de la Sarthe",
     "title": "EPSM de la Sarthe",
     "edition": "mars 2026",
@@ -23,8 +23,8 @@
     "cmps": {
       "CMP Oyon +de 18 ans . Sect.1 . Le Mans": "72G01",
       "CMP +de 16 ans . Saint Calais": "72G01",
-      "CMP +de 16 ans . Conlie": "72G02",
-      "CMP +de 16 ans . Fresnay sur Sarthe": "72G02",
+      "CMP +de 16 ans . Conlie": "72G03+72G05",
+      "CMP +de 16 ans . Fresnay sur Sarthe": "72G03",
       "CMP Hélène Chaigneau +de 18 ans . Sect.3 . Le Mans": "72G03",
       "CMP +de 16 ans . Mamers": "72G03",
       "CMP James Pradier +de 18 ans . Le Mans": "72G04",

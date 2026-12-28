@@ -1,7 +1,10 @@
 source,page,code,name,address,phones,note
 epsm-sarthe-cmp-saint-calais,0,72G01,CMP adultes Saint-Calais,"2 bis rue de la Perrine, 72120 SAINT CALAIS",02 43 16 15 44,Code du secteur de la commune (FINESS).
 epsm-sarthe-cmp-conlie,0,72G02,CMP adultes Conlie,"38 rue du Mans, 72240 CONLIE",02 43 50 21 60,Code du secteur de la commune (FINESS).
+epsm-sarthe-cmp-conlie,0,72G03,CMP adultes Conlie,"38 rue du Mans, 72240 CONLIE",02 43 50 21 60,"La recherche « Où consulter ? » de l'EPSM donne ce CMP à son secteur 3, et la carte du livret d'avril 2026, sans secteur 2, y met les communes du nord de l'ancien 72G02."
+epsm-sarthe-cmp-conlie,0,72G05,CMP adultes Conlie,"38 rue du Mans, 72240 CONLIE",02 43 50 21 60,"La recherche « Où consulter ? » de l'EPSM donne ce CMP à son secteur 5, et la carte du livret d'avril 2026, sans secteur 2, y met les communes du sud de l'ancien 72G02."
 epsm-sarthe-cmp-fresnay-sur-sarthe,0,72G02,CMP adultes Fresnay-sur-Sarthe,"2 rue Abbé Lelièvre, 72130 FRESNAY SUR SARTHE",02 43 50 21 60,Code du secteur de la commune (FINESS).
+epsm-sarthe-cmp-fresnay-sur-sarthe,0,72G03,CMP adultes Fresnay-sur-Sarthe,"2 rue Abbé Lelièvre, 72130 FRESNAY SUR SARTHE",02 43 50 21 60,"La recherche « Où consulter ? » de l'EPSM donne ce CMP à son secteur 3, et la carte du livret d'avril 2026, sans secteur 2, y met les communes du nord de l'ancien 72G02."
 epsm-sarthe-cmp-mamers,0,72G03,CMP adultes Mamers,"Route de Mesles sur Sarthe, 72600 MAMERS",02 43 78 57 59 / 02 43 31 31 58,Code du secteur de la commune (FINESS).
 epsm-sarthe-cmp-la-fleche,0,72G04,CMP adultes La Flèche,"12 rue du Petit Renard, 72200 LA FLÈCHE",02 43 94 50 61,Code du secteur de la commune (FINESS).
 epsm-sarthe-cmp-sable-sur-sarthe,0,72G05,CMP adultes Sablé-sur-Sarthe,"3 rue de la Martinière, 72300 SABLÉ SUR SARTHE",02 72 88 42 95,Code du secteur de la commune (FINESS).
