@@ -95,8 +95,9 @@
     "title": "GHT Grand Paris Nord-Est, pédopsychiatrie (93I04)",
     "edition": "décembre 2026",
     "url": "https://www.ght-gpne.fr/service/pedopsychiatrie/",
-    "archive_pending": true,
-    "sha256": "32f7aeb74f43506afb5ab6d70662123f90a552b90641c425ea1889a0775b1858",
+    "archive": "https://web.archive.org/web/20261228072636id_/https://www.ght-gpne.fr/service/pedopsychiatrie/",
+    "pinned": "archive",
+    "sha256": "17e4ceaa2ba41a63b9c03223bac63ab23c6a75d797a0207064172f9950e3b220",
     "file": "ght-gpne-pedopsychiatrie-93i04-2026.html",
     "first": true,
     "drops": {

@@ -28,7 +28,8 @@
     "title": "EPSM de la Somme, Centre Médico-Psychologique Hornoy-Le-Bourg",
     "edition": "consultée en décembre 2026",
     "url": "https://www.epsm-somme.fr/structure/centre-medico-psychologique-hornoy-le-bourg/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228071343id_/https://www.epsm-somme.fr/structure/centre-medico-psychologique-hornoy-le-bourg/",
+    "pinned": "archive",
     "sha256": "f2d8b7db954021ec84dcaf51cc7936b9415870b003ebfe1444dde7729114f963",
     "file": "epsm-somme-cmp-hornoy-le-bourg-2026-12.html"
   },
@@ -38,7 +39,8 @@
     "title": "EPSM de la Somme, Centre Médico-Psychologique Place au Feurre, Antenne de Doullens",
     "edition": "consultée en décembre 2026",
     "url": "https://www.epsm-somme.fr/structure/centre-medico-psychologique-place-au-feurre-antenne-de-doullens/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228071430id_/https://www.epsm-somme.fr/structure/centre-medico-psychologique-place-au-feurre-antenne-de-doullens/",
+    "pinned": "archive",
     "sha256": "32cc66222ebc4984fb88c4361973fb8817f9d3fb8d06ffa9cfc10b5617d6efaa",
     "file": "epsm-somme-cmp-place-au-feurre-doullens-2026-12.html"
   },
@@ -48,7 +50,8 @@
     "title": "EPSM de la Somme, Centre Médico-Psychologique Jules Ferry Le Belvédère, Antenne de Corbie",
     "edition": "consultée en décembre 2026",
     "url": "https://www.epsm-somme.fr/structure/centre-medico-psychologique-jules-ferry-le-belvedere-antenne-de-corbie/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228071510id_/https://www.epsm-somme.fr/structure/centre-medico-psychologique-jules-ferry-le-belvedere-antenne-de-corbie/",
+    "pinned": "archive",
     "sha256": "fdf15c8deba61ece7f9df9d4e7050b8ef1ec7e04005365f8e3f3224570d42609",
     "file": "epsm-somme-cmp-jules-ferry-corbie-2026-12.html"
   },
@@ -57,7 +60,8 @@
     "title": "EPSM de la Somme, Centre Médico-Psychologique Jules Ferry Le Belvédère, Antenne d'Hornoy-le-Bourg",
     "edition": "consultée en décembre 2026",
     "url": "https://www.epsm-somme.fr/structure/centre-medico-psychologique-jules-ferry-le-belvedere-antenne-dhornoy-le-bourg/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228071556id_/https://www.epsm-somme.fr/structure/centre-medico-psychologique-jules-ferry-le-belvedere-antenne-dhornoy-le-bourg/",
+    "pinned": "archive",
     "sha256": "e3db6211788a7eba4a9acb8542a58d68ec1cf7a5d1b598bbaaaebbcc32875646",
     "file": "epsm-somme-cmp-jules-ferry-hornoy-le-bourg-2026-12.html"
   },
@@ -68,8 +72,9 @@
     "title": "Santé.fr, CMP enfant d'Albert (CH de Péronne)",
     "edition": "août 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/albert/cmp-enfant-albert-ch-peronne/cmp-enfant-albert",
-    "archive_pending": true,
-    "sha256": "c7c40efccc9828dd14dbfa069da1d34f45fb9f98d8f22d355d04de43d5c0ad98",
+    "archive": "https://web.archive.org/web/20261228071637id_/https://www.sante.fr/centre-medico-psychologique-cmp/albert/cmp-enfant-albert-ch-peronne/cmp-enfant-albert",
+    "pinned": "archive",
+    "sha256": "a70489178d6eff4722ebed302140c3b074a861114287013c0a0a03e0a76c51af",
     "file": "sante-fr-albert-cmp-enfant-2026.html"
   }
 }
