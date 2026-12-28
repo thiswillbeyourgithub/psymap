@@ -580,6 +580,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 22,"Rond Point de la Ville-es-Lan 6 rue de la Dehanne, 22400 Lamballe",48.46989,-2.54446,0.51,housenumber,Rue de la Dehanne (Maroué),22400,Lamballe-Armor,Maroué,22093
 23,"1, les Ouches de Budelle, 23110 Evaux les Bains",46.17800,2.48972,0.86,housenumber,Ouches de Budelle,23110,Évaux-les-Bains,,23076
 23,"15 Route de la Souterraine, 23320 Saint Vaury",46.20610,1.75188,0.95,housenumber,Route de la Souterraine,23320,Saint-Vaury,,23247
+23,15 rue du Dr Raymond Marcland BP 61730 - 87025 Limoges Cedex,45.81566,1.23740,0.54,housenumber,rue Docteur Marcland,87000,Limoges,,87085
 23,"16 bis rue de la Gare, 23600 Boussac",46.35079,2.22079,0.87,housenumber,Rue de la Gare,23600,Boussac,,23031
 23,"16 rue Roger Cerclier, 23200 Aubusson",45.95129,2.16784,0.96,housenumber,Rue Roger Cerclier,23200,Aubusson,,23008
 23,"17 Avenue Pierre Mendès France, 23000 Guéret",46.15925,1.87130,0.96,housenumber,Avenue Pierre Mendès France,23000,Guéret,,23096
@@ -3141,6 +3142,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 86,Allée des Anciennes Serres 86280 Saint-Benoît,46.56252,0.36529,0.95,street,Allée des Anciennes Serres,86280,Saint-Benoît,,86214
 86,Impasse Jules Ferry 86170 Neuville-de-Poitou,46.68176,0.24295,0.95,street,Impasse Jules Ferry,86170,Neuville-de-Poitou,,86177
 86,Rue de Chypre 86600 Lusignan,46.43439,0.12324,0.96,street,Rue de Chypre,86600,Lusignan,,86139
+87,15 rue du Dr Raymond Marcland BP 61730 - 87025 Limoges Cedex,45.81566,1.23740,0.54,housenumber,rue Docteur Marcland,87000,Limoges,,87085
 87,39 rue Jean-Baptiste Ruchaud 87000 Limoges,45.81668,1.24460,0.97,housenumber,rue Jean-Baptiste Ruchaud,87000,Limoges,,87085
 87,4 Rue Paul Bert 87500 Saint-Yrieix-la-Perche,45.51572,1.20296,0.91,street,Rue Paul Bert,87500,Saint-Yrieix-la-Perche,,87187
 87,"8 Avenue George Sand, 87190 Magnac-Laval",46.21933,1.17357,0.95,housenumber,Avenue George Sand,87190,Magnac-Laval,,87089

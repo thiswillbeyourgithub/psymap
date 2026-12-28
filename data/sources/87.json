@@ -79,5 +79,16 @@
     "pinned": "archive",
     "sha256": "6542ae75befaf1413c2db64eaa3e96b1753c3984410cd397d215334267b8c27c",
     "file": "ch-esquirol-livret-2025.pdf"
+  },
+  "ch-esquirol-guide-offre-de-soins": {
+    "note": "Haute-Vienne, CH Esquirol: « Guide 2026 » of its care offer, one sheet per unit. Page 83: the child full-time unit Odyssée (10 beds, up to 18 years) takes minors « issus de la région ex-Limousin », so both Haute-Vienne child sectors (87I01, 87I02) and the Creuse one, 23I01, whose own hospital (CH La Valette) sends its hospitalisations « dans le cadre d'une organisation régionale (Limousin) » to « l'Odyssée » (https://www.ch-st-vaury.fr/pole-de-psychiatrie-infanto-juvenile/view/all/, November 2020). The adult units sit in department-wide poles with no unit-sector link and are not listed.",
+    "name": "« Guide de l'offre de soins », CH Esquirol, 2026",
+    "title": "CH Esquirol, guide de l'offre de soins",
+    "edition": "2026",
+    "url": "https://www.ch-esquirol-limoges.fr/wp-content/uploads/2023/10/guide-offre-de-soins-1.pdf",
+    "archive_pending": true,
+    "sha256": "a8db9a709327899633f93db39575c0e25d07584815526ec5e4d2cf088f31c71f",
+    "file": "ch-esquirol-guide-offre-de-soins-2026.pdf",
+    "append": true
   }
 }
