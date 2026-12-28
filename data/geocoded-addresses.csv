@@ -735,6 +735,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 2A,Rue Vincentello d'Istria 20137 Porto-Vecchio,41.60016,9.27147,0.67,street,Carrughju Vincetellu D'Istria,20137,Porto-Vecchio,,2A247
 2A,Résidence les Mimosas Bât B 20118 Sagone,,,0.00,,,,,,
 2A,Strada di Mazzetta 20137 Porto-Vecchio,41.57904,9.27519,0.96,street,Strada di Mazzetta,20137,Porto-Vecchio,,2A247
+2A,Valle 20169 Bonifacio,41.40034,9.16518,0.94,street,Valle,20169,Bonifacio,,2A041
 2A,"avenue Jean Pandolfi, Imm Marina, 20110 Propriano",41.67457,8.90112,0.59,street,Rue Jean Paul Pandolfi,20110,Propriano,,2A249
 2A,chemin de Trabacchina 20090 Ajaccio,41.94465,8.75122,0.86,street,Chemin de Trabacchino,20090,Ajaccio,,2A004
 2A,"chemin de Trabacchina, Batiment B, 20090 Ajaccio",41.94465,8.75122,0.86,street,Chemin de Trabacchino,20090,Ajaccio,,2A004
