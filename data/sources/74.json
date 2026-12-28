@@ -332,5 +332,49 @@
     "sha256": "72d67b84daf03027d8f72e20689faf19a2dc0c01772c4a2cecfb7699bcfb10c3",
     "file": "epsm74-cattgi-cluses-2026.html",
     "keep_finess": true
+  },
+  "sante-fr-epsm74-unite-admission-voirons": {
+    "note": "Santé.fr (ROR) page of the EPSM 74 admission unit Voirons (La Roche-sur-Foron), full-time hospitalisation, whose title names the sector Genevois français and its code 74G04.",
+    "name": "Fiche « Unité d'admission Voirons - secteur Genevois français (74G04) », EPSM 74, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, unité d'admission Voirons (EPSM 74)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/la-roche-sur-foron/etablissement-public-de-sante-mentale-74/unite-dadmission-voirons-secteur-genevois-francais-74g04",
+    "archive_pending": true,
+    "sha256": "49fccc06026e6bc7f66984abe3e439c04c9c252e55b1df0cd210237770ec0d9a",
+    "file": "sante-fr-epsm74-unite-admission-voirons-2026.html",
+    "append": true
+  },
+  "sante-fr-epsm74-unite-admission-brevent": {
+    "note": "Santé.fr (ROR) page of the EPSM 74 admission unit Brévent (La Roche-sur-Foron), full-time hospitalisation, whose title names the sector Moyenne Vallée and its code 74G05.",
+    "name": "Fiche « Unité d'admission Brévent - secteur Moyenne Vallée (74G05) », EPSM 74, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, unité d'admission Brévent (EPSM 74)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/la-roche-sur-foron/etablissement-public-de-sante-mentale-74/unite-dadmission-brevent-secteur-moyenne-vallee-74g05",
+    "archive_pending": true,
+    "sha256": "2a386d3a8e415431d9acd3eeca3065d1dcc646ef05967f0401c1e9562fe01514",
+    "file": "sante-fr-epsm74-unite-admission-brevent-2026.html",
+    "append": true
+  },
+  "sante-fr-epsm74-unite-admission-aravis": {
+    "note": "Santé.fr (ROR) page of the EPSM 74 admission unit Aravis (La Roche-sur-Foron), full-time hospitalisation, whose title names the sector Haute Vallée and its code 74G06.",
+    "name": "Fiche « Unité d'admission Aravis - secteur Haute Vallée (74G06) », EPSM 74, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, unité d'admission Aravis (EPSM 74)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/la-roche-sur-foron/etablissement-public-de-sante-mentale-74/unite-dadmission-aravis-secteur-haute-vallee-74g06",
+    "archive_pending": true,
+    "sha256": "61bc1545a7abb67f60d625fbe67f883b40f66682c48fe5f910b44f07c0b2ccee",
+    "file": "sante-fr-epsm74-unite-admission-aravis-2026.html",
+    "append": true
+  },
+  "cglpl-epsm74-2024": {
+    "note": "CGLPL report of the second visit of the EPSM 74 at La Roche-sur-Foron (6 to 10 March 2023), published May 2024: p.13, the pôle du Chablais takes the patients of the Thonon-les-Bains and Évian-les-Bains sector (74G07 in the repo); its two Thonon units closed in 2021-2022 and twelve beds moved to La Roche-sur-Foron in the unit Les Rives du Léman.",
+    "name": "« Rapport de la deuxième visite de l'établissement public de santé mentale de La Roche-sur-Foron (Haute-Savoie) », CGLPL, mai 2024 (visite de mars 2023)",
+    "title": "CGLPL, EPSM 74 (La Roche-sur-Foron)",
+    "edition": "mai 2024",
+    "url": "https://www.cglpl.fr/app/uploads/2024/05/rapport-de-deuxieme-visite-de-letablissement-public-de-sante-mentale-de-la-roche-sur-foron-haute-savoie-2.pdf",
+    "archive_pending": true,
+    "sha256": "cb2109bc275c8d3fcc277773ed4f28a0bf13ec82a35be6aa782a9dccc42b810f",
+    "file": "cglpl-epsm74-2024.pdf",
+    "append": true
   }
 }

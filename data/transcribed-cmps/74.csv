@@ -29,3 +29,13 @@ epsm74-cattg-ados-vetraz,0,74I02,CATTG adolescents de Vétraz-Monthoux,2 rue Pie
 epsm74-cattg-ados-thonon,0,74I03,CATTG adolescents de Thonon-les-Bains,6 route de Vongy 74200 Thonon-les-Bains,04 50 97 58 81,
 epsm74-cattgi-sallanches,0,74I04,CATTG enfants de Sallanches,127 rue Dominique Cancellieri 74700 Sallanches,04 50 58 22 10,
 epsm74-cattgi-cluses,0,74I04,CATTG enfants Winnicott de Cluses,9 route de Châtillon 74300 Cluses,04 50 96 16 89,
+ch-annecy-psychiatrie-adulte,0,74G01,"Hospitalisation complète adulte, site d'Annecy (CH Annecy Genevois)","149, route des Sarves, Metz-Tessy",04 50 63 70 72,"Lits d'hospitalisation complète propres au secteur, sur le site d'Annecy."
+ch-annecy-psychiatrie-adulte,0,74G02,"Hospitalisation complète adulte, site d'Annecy (CH Annecy Genevois)","149, route des Sarves, Metz-Tessy",04 50 63 70 72,"Lits d'hospitalisation complète propres au secteur, sur le site d'Annecy."
+ch-annecy-psychiatrie-adulte,0,74G03,"Hospitalisation complète adulte, site d'Annecy (CH Annecy Genevois)","149, route des Sarves, Metz-Tessy",04 50 63 70 72,"Lits d'hospitalisation complète propres au secteur, sur le site d'Annecy."
+ch-annecy-psychiatrie-adulte,0,74G01,"Unité de Post-Urgences Psychiatriques (UPUP), hospitalisation de courte durée (CH Annecy Genevois)","Totem C, niveau 1",04 50 63 62 99,Unité intersectorielle.
+ch-annecy-psychiatrie-adulte,0,74G02,"Unité de Post-Urgences Psychiatriques (UPUP), hospitalisation de courte durée (CH Annecy Genevois)","Totem C, niveau 1",04 50 63 62 99,Unité intersectorielle.
+ch-annecy-psychiatrie-adulte,0,74G03,"Unité de Post-Urgences Psychiatriques (UPUP), hospitalisation de courte durée (CH Annecy Genevois)","Totem C, niveau 1",04 50 63 62 99,Unité intersectorielle.
+sante-fr-epsm74-unite-admission-voirons,0,74G04,"Unité d'admission Voirons, secteur Genevois français, hospitalisation complète (EPSM 74)","530 Rue de la patience, 74800 La Roche-sur-Foron",04 50 25 43 08,
+sante-fr-epsm74-unite-admission-brevent,0,74G05,"Unité d'admission Brévent, secteur Moyenne Vallée, hospitalisation complète (EPSM 74)","530 Rue de la patience, 74800 La Roche-sur-Foron",04 50 25 43 08,
+sante-fr-epsm74-unite-admission-aravis,0,74G06,"Unité d'admission Aravis, secteur Haute Vallée, hospitalisation complète (EPSM 74)","530 Rue de la patience, 74800 La Roche-sur-Foron",04 50 25 43 08,
+cglpl-epsm74-2024,13,74G07,"Unité d'hospitalisation Les Rives du Léman, La Roche-sur-Foron (EPSM 74)",La Roche-sur-Foron,,Unité du pôle du Chablais (secteur de Thonon-les-Bains et d'Évian-les-Bains). Page sans rue : site de l'EPSM 74 à La Roche-sur-Foron.
