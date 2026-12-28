@@ -1,7 +1,7 @@
 {
   "ch-camille-claudel-cmp-adultes": {
     "doc": "ch-camille-claudel-cmp-adultes: transcribed_cmps.py (Charente, web page).",
-    "note": "Charente, CH Camille Claudel. Ses pages listent les CMP adultes et enfants sans code ; ses six secteurs internes (Cognac, Angoulême, Soyaux, Barbezieux, La Rochefoucauld, Ruffec) ne recoupent pas les quatre secteurs ANAP, donc chaque CMP va au secteur ANAP de sa commune. Les CMP d'Angoulême, commune partagée, sont repris dans chacun de ses secteurs. FINESS classe des unités adultes en 16I01/16I02, d'où pas de keep_finess. Web pages.",
+    "note": "Charente, CH Camille Claudel. Ses pages listent les CMP adultes et enfants sans code ; ses six secteurs internes (Cognac, Angoulême, Soyaux, Barbezieux, La Rochefoucauld, Ruffec) ne recoupent pas les quatre secteurs ANAP, donc chaque CMP va au secteur ANAP de sa commune. Les CMP d'Angoulême, commune partagée, sont repris dans chacun de ses secteurs. FINESS classe des unités adultes en 16I01/16I02, d'où pas de keep_finess. Web pages. The page also names the open admission unit Henri Ey, which receives patients of the whole department: listed in 16G01 to 16G04. Dali and Moreau de Tours serve halves of the department named by geography only, and the medium-stay units are rehabilitation: left out.",
     "name": "CH Camille Claudel",
     "title": "Troubles psychiques chez l'adulte",
     "edition": "mai 2026",

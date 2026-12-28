@@ -450,6 +450,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 15,Volzac 15100 Saint-Flour,45.02822,3.06280,0.69,street,Lieu dit Volzac,15100,Saint-Flour,,15187
 16,1 rue du grand pré 16260 CHASSENEUIL,45.81920,0.44734,0.69,housenumber,Rue du Grand Pre,16260,Chasseneuil-sur-Bonnieure,,16085
 16,152 rue Alfred de Vigny 16000 ANGOULÊME,45.64743,0.17572,0.98,housenumber,Rue Alfred de Vigny,16000,Angoulême,,16015
+16,17 rue Camille Claudel 16400 LA COURONNE,45.62707,0.11954,0.96,housenumber,Rue Camille Claudel,16400,La Couronne,,16113
 16,1bis avenue de la gare 16110 LA ROCHEFOUCAULD,45.74067,0.38773,0.95,housenumber,Avenue de la Gare,16110,La Rochefoucauld-en-Angoumois,La Rochefoucauld,16281
 16,2 rue Charles Péguy 16000 ANGOULÊME,45.64600,0.13057,0.97,housenumber,Rue Charles Peguy,16000,Angoulême,,16015
 16,22 rue Maurice Ravel 16800 SOYAUX,45.64609,0.18429,0.96,housenumber,Rue Maurice Ravel,16800,Soyaux,,16374
