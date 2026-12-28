@@ -37,8 +37,9 @@
     "title": "Santé.fr, CMP adulte Castelnaudary (11G01)",
     "edition": "novembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/castelnaudary/ussap-chs-psychiatrie-adulte-cmp-castelnaudary/cmp-adulte-castelnaudary-11g01",
-    "archive_pending": true,
-    "sha256": "a18e984c392a8eb940f541b2acc37eefbefea1145c5912a3aa46f928127056ca",
+    "archive": "https://web.archive.org/web/20261228045128id_/https://www.sante.fr/centre-medico-psychologique-cmp/castelnaudary/ussap-chs-psychiatrie-adulte-cmp-castelnaudary/cmp-adulte-castelnaudary-11g01",
+    "pinned": "archive",
+    "sha256": "f6b0b903092b39998ad75429ea94385b99e1ff42f539087467ebb0076426ed58",
     "file": "sante-fr-cmp-adulte-castelnaudary-11g01-2026-12.html"
   },
   "sante-fr-cmp-adulte-lezignan-corbieres-11g04": {
@@ -58,8 +59,9 @@
     "title": "Santé.fr, CMP adulte Narbonne (11G04)",
     "edition": "novembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/narbonne/ussap-chs-psychiatrie-adulte-cmp-emipp-narbonne/cmp-adulte-narbonne-11g04",
-    "archive_pending": true,
-    "sha256": "924659c66f1229d9a80556dbfc07ab4d390a0f4f6e04283434a6e7f942eddfd2",
+    "archive": "https://web.archive.org/web/20261228045323id_/https://www.sante.fr/centre-medico-psychologique-cmp/narbonne/ussap-chs-psychiatrie-adulte-cmp-emipp-narbonne/cmp-adulte-narbonne-11g04",
+    "pinned": "archive",
+    "sha256": "15984fa25cbc6184e6eaa6123be62be82ac3626a1e95f998ae49f553ec2f9f96",
     "file": "sante-fr-cmp-adulte-narbonne-11g04-2026.html",
     "keep_finess": true
   },
@@ -69,8 +71,9 @@
     "title": "Santé.fr, CMP adulte de Port-la-Nouvelle (11G05)",
     "edition": "février 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/port-la-nouvelle/ch-narbonne-psychiatrie-adulte-cmpcattp-port-la-nouvelle/cmp-adulte-port-la-nouvelle",
-    "archive_pending": true,
-    "sha256": "dadb72dd216ea264ef00ff553f0101ce945cdfa601c3d1f0200781bdde2b182e",
+    "archive": "https://web.archive.org/web/20261228045411id_/https://www.sante.fr/centre-medico-psychologique-cmp/port-la-nouvelle/ch-narbonne-psychiatrie-adulte-cmpcattp-port-la-nouvelle/cmp-adulte-port-la-nouvelle",
+    "pinned": "archive",
+    "sha256": "1a46a4da453964858807cd843c01be94897e8d203406f318f7656399bd1bd2db",
     "file": "sante-fr-cmp-adulte-port-la-nouvelle-11g05-2026.html",
     "keep_finess": true
   },

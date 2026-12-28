@@ -38,8 +38,9 @@
     "title": "Santé.fr, CMP adulte de Saint-Alban-sur-Limagnole (48G01)",
     "edition": "novembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-alban-sur-limagnole/ch-francois-tosquelles-psychiatrie-adulte-cmp-saint-alban-sur-limagnole/cmp-adulte-saint-alban-sur-limagnole-48g01",
-    "archive_pending": true,
-    "sha256": "436e265161b5e6c9617655df8b6f440b99564f0a9de6fb78278f5510732880ef",
+    "archive": "https://web.archive.org/web/20261228054603id_/https://www.sante.fr/centre-medico-psychologique-cmp/saint-alban-sur-limagnole/ch-francois-tosquelles-psychiatrie-adulte-cmp-saint-alban-sur-limagnole/cmp-adulte-saint-alban-sur-limagnole-48g01",
+    "pinned": "archive",
+    "sha256": "5a2ce189b47a0071acf6ff153a8206f9e12d9d4e1bafa56561472a11dafeec39",
     "file": "sante-fr-cmp-adulte-saint-alban-48g01-2026.html",
     "keep_finess": true
   }

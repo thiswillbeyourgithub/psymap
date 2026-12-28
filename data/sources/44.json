@@ -155,7 +155,8 @@
     "title": "EPSYLAN, CMP pour adolescents de Nantes",
     "edition": "janvier 2026",
     "url": "https://www.ch-epsylan.fr/app/uploads/2020/10/PLA-891-Plaquette-Nantes-13-17-ans.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228054505id_/https://www.ch-epsylan.fr/app/uploads/2020/10/PLA-891-Plaquette-Nantes-13-17-ans.pdf",
+    "pinned": "archive",
     "sha256": "8352d5f6e3a94cf357a05c56e2eb55a85e116d0be5e185d9cf390cb537431dab",
     "file": "epsylan-cmp-ados-nantes-2026.pdf",
     "keep_finess": true

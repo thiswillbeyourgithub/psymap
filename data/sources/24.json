@@ -280,8 +280,9 @@
     "title": "Santé.fr, CMP adultes du Bugue",
     "edition": "octobre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/le-bugue/cmp-adultes-le-bugue-0",
-    "archive_pending": true,
-    "sha256": "9d7d6ed8f5c3849a86ec893f4edfd62e8e51945832a5136a91c57282def72603",
+    "archive": "https://web.archive.org/web/20261228050625id_/https://www.sante.fr/centre-medico-psychologique-cmp/le-bugue/cmp-adultes-le-bugue-0",
+    "pinned": "archive",
+    "sha256": "3c00fb076892065b77a384550e3a7e52ae8774f3b38a4f1113c3667d9416e3e4",
     "file": "sante-fr-cmp-adultes-le-bugue-2026-12.html"
   },
   "sante-fr-cmp-beaumont-enfants": {
@@ -291,8 +292,9 @@
     "title": "Santé.fr, CMP enfants de Beaumont",
     "edition": "octobre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/beaumontois-en-perigord/cmp-beaumont-enfants-0",
-    "archive_pending": true,
-    "sha256": "a35d192e11ea5b7ef2bf67b70eb9470734d99fb7bad73acd144bd5196ed0074d",
+    "archive": "https://web.archive.org/web/20261228050752id_/https://www.sante.fr/centre-medico-psychologique-cmp/beaumontois-en-perigord/cmp-beaumont-enfants-0",
+    "pinned": "archive",
+    "sha256": "9255e8c1346ef99c85906064cd4eb8ce27abe89b151d41797a1d3f08d5be6bce",
     "file": "sante-fr-cmp-beaumont-enfants-2026-12.html"
   }
 }

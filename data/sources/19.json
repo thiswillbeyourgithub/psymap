@@ -79,7 +79,8 @@
     "title": "Annuaire DAC 19, CMP enfants et adolescents de Tulle",
     "edition": "décembre 2026",
     "url": "https://annuaire.dac-19.fr/node/21682",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228050131id_/https://annuaire.dac-19.fr/node/21682",
+    "pinned": "archive",
     "sha256": "8af7faa36faa664f35c010759b906ec4091c73c3ce4cbfdc1a352db8372a099c",
     "file": "dac19-cmp-enfants-tulle-2026.html",
     "keep_finess": true
@@ -125,7 +126,8 @@
     "title": "Hôpital de Tulle, psychiatrie intrahospitalière (19G01)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-tulle.fr/fr/nos-services/psychiatrie/psychiatrie-intra-hospitaliere",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228050223id_/https://www.ch-tulle.fr/fr/nos-services/psychiatrie/psychiatrie-intra-hospitaliere",
+    "pinned": "archive",
     "sha256": "bdc7d0bd99d86eb1d84b3ea260ff4eaf396cb263ec855e0f50d83e4884ea18ff",
     "file": "ch-tulle-psychiatrie-intra-2026.html",
     "append": true
@@ -136,8 +138,9 @@
     "title": "Santé.fr, service ouvert de psychiatrie générale (UHI) du CH de Brive",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-ch/brive-la-gaillarde/ch-de-brive-site-specialise-henri-laborit/service-ouvert-de-psychiatrie-generale-uhi",
-    "archive_pending": true,
-    "sha256": "c84e8635ab37c97e3692fc021f2aada1e5e8c9d19b3b70dbffb01d8067419f3e",
+    "archive": "https://web.archive.org/web/20261228050328id_/https://www.sante.fr/centre-hospitalier-ch/brive-la-gaillarde/ch-de-brive-site-specialise-henri-laborit/service-ouvert-de-psychiatrie-generale-uhi",
+    "pinned": "archive",
+    "sha256": "cf9e509c3204e48d4be6f892db56146ce5c2c33c9aa4a564f75d37df0735c65b",
     "file": "sante-fr-ch-brive-uhi-2026.html",
     "append": true
   },
@@ -147,7 +150,8 @@
     "title": "CH du Pays d'Eygurande, parcours psychiatrie générale (19G03)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-eygurande.fr/parcours-de-soins/parcours-psychiatrie-generale/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228050450id_/https://www.ch-eygurande.fr/parcours-de-soins/parcours-psychiatrie-generale/",
+    "pinned": "archive",
     "sha256": "f24a8eec9f1a1dadfa33875b1c8b5ce071313b8bfc1c5ff0dd38441c0bfa18b1",
     "file": "chpe-parcours-psychiatrie-generale-2026.html",
     "append": true

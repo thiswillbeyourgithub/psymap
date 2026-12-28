@@ -83,8 +83,9 @@
     "title": "PTSM 53, CMP infanto-juvénile de Laval",
     "edition": "avril 2026",
     "url": "https://ptsm53.fr/annuaire/centre-hospitalier-de-laval/cmp-infanto-juvenile-laval/",
-    "archive_pending": true,
-    "sha256": "97f5ef63d927c9097f1f91eb0a6ef336561b0bea64d50627bb61a4288ed1f669",
+    "archive": "https://web.archive.org/web/20261228055231id_/https://ptsm53.fr/annuaire/centre-hospitalier-de-laval/cmp-infanto-juvenile-laval/",
+    "pinned": "archive",
+    "sha256": "72a6484a393a3a9817cc369d3a5a6bec3c12d41fdaee1c37b2fa69ce1ae2a4e5",
     "file": "ptsm53-cmp-infanto-juvenile-laval-2026.html"
   },
   "ptsm53-cmp-adultes-cosse-le-vivien": {

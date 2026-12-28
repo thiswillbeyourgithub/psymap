@@ -128,8 +128,9 @@
     "title": "Santé.fr, CATTP adultes de Naucelle (CH Sainte-Marie)",
     "edition": "novembre 2026",
     "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/naucelle/ch-ste-marie-psychiatrie-adulte-cattp-naucelle",
-    "archive_pending": true,
-    "sha256": "d40f7116022345503cd2950fccfe98baea3d098c843fc15de81af5f913b13372",
+    "archive": "https://web.archive.org/web/20261228045536id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/naucelle/ch-ste-marie-psychiatrie-adulte-cattp-naucelle",
+    "pinned": "archive",
+    "sha256": "54c234ac650a0d6feeaf305a14e3ffa97ca3645a63530d2e7b5e89e6c5d57dad",
     "file": "sante-fr-cattp-adultes-naucelle-2026-12.html",
     "keep_finess": true
   },

@@ -116,8 +116,9 @@
     "title": "Fondation Bon Sauveur de la Manche, CMP des Caps",
     "edition": "page mise à jour en octobre 2026",
     "url": "https://www.fbs50.fr/service/cmp-des-caps/",
-    "archive_pending": true,
-    "sha256": "0d8ec5659187679d8d50df202657a6d1e13f800024fdf1f84186ae3ee63d3511",
+    "archive": "https://web.archive.org/web/20261228054800id_/https://www.fbs50.fr/service/cmp-des-caps/",
+    "pinned": "archive",
+    "sha256": "d4cc72f8e62794c77c7d8bc997d9d8637b3da8f13117caceda4dee2affa383f2",
     "file": "fbs50-cmp-des-caps-2026-12.html"
   },
   "fbs50-cattg-charcot": {
@@ -127,8 +128,9 @@
     "title": "Fondation Bon Sauveur de la Manche, Centre d'activités thérapeutiques et de temps de groupe (CATTG) Charcot",
     "edition": "page mise à jour en octobre 2026",
     "url": "https://www.fbs50.fr/service/cattp-charcot/",
-    "archive_pending": true,
-    "sha256": "004ef51f04c9496a2ddaf964c3d6bf109fda271a2dae8d16e6b843f201a94908",
+    "archive": "https://web.archive.org/web/20261228054847id_/https://www.fbs50.fr/service/cattp-charcot/",
+    "pinned": "archive",
+    "sha256": "4b365309afab07b0ae7088107c6196247fad5794abf5722754729745080a2122",
     "file": "fbs50-cattg-charcot-2026-12.html"
   },
   "fbs50-hdj-le-buot": {
@@ -138,8 +140,9 @@
     "title": "Fondation Bon Sauveur de la Manche, Hôpital de jour Le Buot",
     "edition": "page mise à jour en octobre 2026",
     "url": "https://www.fbs50.fr/service/hopital-de-jour-le-buot/",
-    "archive_pending": true,
-    "sha256": "094c45b95eaac562822f719f83b983d815fdfae3f054140cbc3c3b2809ab99e9",
+    "archive": "https://web.archive.org/web/20261228054933id_/https://www.fbs50.fr/service/hopital-de-jour-le-buot/",
+    "pinned": "archive",
+    "sha256": "b281c8dfc552392316c5b0fca1bad371ed4ab174444980b473a4d79911ab5d5b",
     "file": "fbs50-hdj-le-buot-2026-12.html"
   },
   "fbs50-cmp-cerisy": {
@@ -149,8 +152,9 @@
     "title": "Fondation Bon Sauveur de la Manche, CMP Cerisy-la-Salle",
     "edition": "page mise à jour en octobre 2026",
     "url": "https://www.fbs50.fr/service/cmp-cerisy-la-salle/",
-    "archive_pending": true,
-    "sha256": "c81f5d7f3e446b93fcb2b12ac25f9efbaaa0f45d5ef2457681fab762d70aa877",
+    "archive": "https://web.archive.org/web/20261228055016id_/https://www.fbs50.fr/service/cmp-cerisy-la-salle/",
+    "pinned": "archive",
+    "sha256": "48f6735333cdd1a331bd0880d03d3b1bf8ed15fe97258d7a69269cadd4398889",
     "file": "fbs50-cmp-cerisy-2026-12.html"
   },
   "ch-estran-livret-psma": {

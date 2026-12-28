@@ -65,8 +65,9 @@
     "title": "CH d'Aurillac, psychiatrie de l'enfant et de l'adolescent, décembre 2026",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-aurillac.fr/service/service-de-psychiatrie-de-lenfant-et-de-ladolescent/",
-    "archive_pending": true,
-    "sha256": "50122aa5f4dc9391969f35ab200ee826356f54350950346117a6ffc86ec49610",
+    "archive": "https://web.archive.org/web/20261228045626id_/https://www.ch-aurillac.fr/service/service-de-psychiatrie-de-lenfant-et-de-ladolescent/",
+    "pinned": "archive",
+    "sha256": "7525c738d482bc508412a080747245bd39b9cd0bccae72eb4555733bd7cb8ee9",
     "file": "ch-aurillac-psychiatrie-enfant-adolescent-2026-12.html",
     "keep_finess": true
   }

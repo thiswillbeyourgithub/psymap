@@ -63,8 +63,9 @@
     "title": "Santé.fr, CATTG enfants de Châteaudun",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/chateaudun/cattg-enfants-chateaudun",
-    "archive_pending": true,
-    "sha256": "3c696017088bca3bc7b9cd371eb99809b74297430502537e8c13c68c7a624db0",
+    "archive": "https://web.archive.org/web/20261228052159id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/chateaudun/cattg-enfants-chateaudun",
+    "pinned": "archive",
+    "sha256": "2933612126f5338ec448b1615d548f7ad03eb9e64d7e1f18cf0275591ac6f118",
     "file": "sante-fr-cattg-enfants-chateaudun-2026-12.html"
   }
 }

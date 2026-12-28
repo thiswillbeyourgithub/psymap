@@ -128,8 +128,9 @@
     "title": "Santé.fr, CMP adultes de Pamiers (09G01)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/pamiers/ch-ariege-couserans-psychiatrie-adulte-cmp-pamiers/cmp-pamiers-adultes-09g01",
-    "archive_pending": true,
-    "sha256": "97d9c5118fdf5badb5aa3e18096472a03605770d4a7156eccb2c41a33de4a2c8",
+    "archive": "https://web.archive.org/web/20261228045041id_/https://www.sante.fr/centre-medico-psychologique-cmp/pamiers/ch-ariege-couserans-psychiatrie-adulte-cmp-pamiers/cmp-pamiers-adultes-09g01",
+    "pinned": "archive",
+    "sha256": "3669474e1ee539531e33e61aea2d9d6d5092605575e3d43ab1b3fa88858b3215",
     "file": "sante-fr-cmp-adultes-pamiers-09g01-2026.html",
     "keep_finess": true
   }

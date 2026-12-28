@@ -138,9 +138,10 @@
     "title": "Psychothérapie adultes",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-chinon.fr/psychotherapie-adulte.html",
-    "sha256": "f9d7f160fa3b9499a559916de401a54c932fee3da728733caa9d0093ac95ec2e",
+    "sha256": "109f9d6412c73c7f615aa510726bf5074c4bcc587d895992f5319b446ece03d0",
     "file": "ch-chinon-psychotherapie-adulte-2026-12.html",
-    "archive_pending": true
+    "archive": "https://web.archive.org/web/20261228052856id_/https://www.ch-chinon.fr/psychotherapie-adulte.html",
+    "pinned": "archive"
   },
   "chic-amboise-psychiatrie-infanto-juvenile": {
     "name": "CH intercommunal Amboise Château-Renault",
@@ -149,7 +150,8 @@
     "url": "https://www.ch-amboise-chateaurenault.fr/4730-psychiatrie-infanto-juvenile.htm",
     "sha256": "a97ff80ec0ffea93a80b1b2d026c2320360017a77df4c4e1e7f360e37a1b1276",
     "file": "chic-amboise-psychiatrie-infanto-juvenile-2026-12.html",
-    "archive_pending": true
+    "archive": "https://web.archive.org/web/20261228052959id_/https://www.ch-amboise-chateaurenault.fr/4730-psychiatrie-infanto-juvenile.htm",
+    "pinned": "archive"
   },
   "chu-tours-hospitalisation-complete": {
     "note": "Indre-et-Loire, CHRU de Tours full-time psychiatry services (psychiatrie A, B, D, CPU, adolescents), regrouped on the Trousseau site. Sector ties from the CGLPL report on the CHRU (2017 visit, published July 2019): 37G01 psychiatrie A, 37G02 CPU, 37G03 psychiatrie D, 37G04 psychiatrie B, which also takes the 37G06 patients (Loches has no full-time beds); the adolescent unit belongs to the CHRU pole (37I02) and takes the minors of the CHIC Amboise (37I01) per the CGLPL report published April 2026. Pins from the Trousseau access page (geocode overrides).",

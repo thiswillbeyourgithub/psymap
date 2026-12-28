@@ -177,8 +177,9 @@
     "title": "Santé.fr, CMP enfants et adolescents de Cosne-d'Allier",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/cosne-dallier/cmp-enfants-et-adolescents-cosne-dallier",
-    "archive_pending": true,
-    "sha256": "fadffc7c3c8c4899b346d3aff704a66a38a776bfd5ad35f960914f9f9bbad6a9",
+    "archive": "https://web.archive.org/web/20261228043908id_/https://www.sante.fr/centre-medico-psychologique-cmp/cosne-dallier/cmp-enfants-et-adolescents-cosne-dallier",
+    "pinned": "archive",
+    "sha256": "ebf62c433e08183faf7ddd1c359309f798cf5f26827fd08c3847f9d5b6e7957b",
     "file": "sante-fr-cmp-enfants-cosne-dallier-2026-12.html"
   },
   "sante-fr-cmp-enfants-vichy-03i02": {

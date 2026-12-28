@@ -5,8 +5,9 @@
     "title": "CH des Escartons de Briançon, psychiatrie",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-briancon.fr/fr/specialite/psychiatre",
-    "archive_pending": true,
-    "sha256": "6d8a3a00604df02edc59e376f940ed236e8a92e4dd5f1a07077f5a67f9bb2c1a",
+    "archive": "https://web.archive.org/web/20261228044646id_/https://www.ch-briancon.fr/fr/specialite/psychiatre",
+    "pinned": "archive",
+    "sha256": "f1a7cad5421311588bf8f826ce84003b2087545d585e24d8b7f4e1d4077b2354",
     "file": "ch-briancon-psychiatrie-2026.html"
   },
   "chbd-cmp-chaigneau-gap": {
@@ -18,7 +19,8 @@
     "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-sante-mentale-helene-chaigneau",
     "sha256": "2e69d9b042a94471500d957283756c97fd9eb8157d5d99babc498e948a506936",
     "file": "chbd-cmp-chaigneau-gap-2026.html",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228044735id_/https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-sante-mentale-helene-chaigneau",
+    "pinned": "archive",
     "keep_finess": true
   },
   "chbd-cmp-le-club-laragne": {
@@ -41,7 +43,8 @@
     "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-medico-psychologie-centre-accueil-therapeutique-temps-partiel",
     "sha256": "753c4f641bc08533c98a77eb1679a4441ca3e527ac71cecc7263c89c67c495d4",
     "file": "chbd-cmp-veynes-2026.html",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228044816id_/https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-medico-psychologie-centre-accueil-therapeutique-temps-partiel",
+    "pinned": "archive",
     "keep_finess": true
   },
   "chbd-cmp-petit-nice-embrun": {

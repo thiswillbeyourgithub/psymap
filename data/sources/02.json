@@ -5,8 +5,9 @@
     "title": "Santé.fr, CMP adultes de Chauny (EPSM de l'Aisne)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/chauny/cmp-chauny-psychiatrie-adulte-epsm-aisne",
-    "archive_pending": true,
-    "sha256": "22bc0f7a6c524d283b073f89850799807771f20d9cf279de07ab33b06edabf74",
+    "archive": "https://web.archive.org/web/20261228043819id_/https://www.sante.fr/centre-medico-psychologique-cmp/chauny/cmp-chauny-psychiatrie-adulte-epsm-aisne",
+    "pinned": "archive",
+    "sha256": "0a700ebc334127e3f08c69c1497c550c4a6c41538f6d8de2e6fa12ef28593866",
     "file": "sante-fr-chauny-cmp-adultes-2026.html",
     "note": "The single CMP of 02G05 at its new address, also on the EPSM de l'Aisne page of the CMP (modified in December 2024); it replaces the 2025 F2RSM annuaire there (replace).",
     "replace": true

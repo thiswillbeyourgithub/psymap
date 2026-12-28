@@ -85,8 +85,9 @@
     "title": "GHT 04, CMP Barcelonnette",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-nord-cmp-barcelonnette/",
-    "archive_pending": true,
-    "sha256": "ede3b64eedd9bc94a127ac2a48785d9e59c69e0e44eed7a79f0b6c695c9035c0",
+    "archive": "https://web.archive.org/web/20261228044000id_/https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-nord-cmp-barcelonnette/",
+    "pinned": "archive",
+    "sha256": "e41f47a82cda710eb2f32806b66d6b12ee672f8fe2f1db76c4bc72f4626af76e",
     "file": "ght04-cmp-barcelonnette-2026.html"
   },
   "ght04-cmp-saint-auban": {
@@ -95,8 +96,9 @@
     "title": "GHT 04, CMP Saint-Auban",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-nord-cmp-saint-auban/",
-    "archive_pending": true,
-    "sha256": "f4e6b3466f84b16e680fe6a59a5a2f9853acead813e67aea47fb74048dd9a0b7",
+    "archive": "https://web.archive.org/web/20261228044103id_/https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-nord-cmp-saint-auban/",
+    "pinned": "archive",
+    "sha256": "742a9c769b9fee4d8c1e4937bbc184a32c4cfe07e1b94e556a326c6041ba76e7",
     "file": "ght04-cmp-saint-auban-2026.html"
   },
   "ght04-cms-seyne": {
@@ -105,8 +107,9 @@
     "title": "GHT 04, CMS Seyne-les-Alpes",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-nord-cms-seyne-les-alpes/",
-    "archive_pending": true,
-    "sha256": "6ff71ab86d680e8381102c79779b02682a25870c563b4e2d2afc7eb7175c9705",
+    "archive": "https://web.archive.org/web/20261228044148id_/https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-nord-cms-seyne-les-alpes/",
+    "pinned": "archive",
+    "sha256": "1a38e5ca61c71d29bb15385979c5d2ffe4312114c27ad52abf99907275c6b6ce",
     "file": "ght04-cms-seyne-2026.html"
   },
   "ght04-cms-saint-andre": {
@@ -115,8 +118,9 @@
     "title": "GHT 04, CMS Saint-André-les-Alpes",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-nord-cms-saint-andre-les-alpes/",
-    "archive_pending": true,
-    "sha256": "820f4ad7640cd19388a537608e4d142c648fb410dfed74f78c6a3e11deb476e4",
+    "archive": "https://web.archive.org/web/20261228044235id_/https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-nord-cms-saint-andre-les-alpes/",
+    "pinned": "archive",
+    "sha256": "f59d7d39ae84a871dfa7580528679a646cbf04f6b77f8216242a73ebd81c06a0",
     "file": "ght04-cms-saint-andre-2026.html"
   },
   "ght04-villa-verte": {
@@ -125,8 +129,9 @@
     "title": "GHT 04, VillaVerte",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-sud-villa-verte/",
-    "archive_pending": true,
-    "sha256": "dc856f4cafc2b9a63f8e1da6652043cd31f16c31ce3019ac3b7abc23f4fd8a80",
+    "archive": "https://web.archive.org/web/20261228044321id_/https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-sud-villa-verte/",
+    "pinned": "archive",
+    "sha256": "23ebd7e5752b739c4ac0160616e8f51ac8673f18b3983bafc936d0d2fef91b22",
     "file": "ght04-villa-verte-2026.html"
   },
   "ght04-cmp-oraison": {
@@ -135,8 +140,9 @@
     "title": "GHT 04, CMP Oraison",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-sud-cmp-oraison/",
-    "archive_pending": true,
-    "sha256": "04df2d137016f81d890ccd05e79586c9d10599568de35d40ec5327875e5392a3",
+    "archive": "https://web.archive.org/web/20261228044408id_/https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-sud-cmp-oraison/",
+    "pinned": "archive",
+    "sha256": "8b1019592f734d5b015981766b79d9aded7830cf7c4886cbd3aaaf6f50bb95b3",
     "file": "ght04-cmp-oraison-2026.html"
   },
   "ght04-pole-riez": {
@@ -145,8 +151,9 @@
     "title": "GHT 04, Pôle Médico Technique de Riez",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-sud-pole-medico-technique-de-riez/",
-    "archive_pending": true,
-    "sha256": "8d52b04e70582b949dac99cd7f34485bf58c9c6f6028c4d241c0c9d31ced683c",
+    "archive": "https://web.archive.org/web/20261228044457id_/https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-sud-pole-medico-technique-de-riez/",
+    "pinned": "archive",
+    "sha256": "9d11f8611d288e7c27fc85c4a959daf4fe075d67cd70e9f94482b7ec8ed35dc2",
     "file": "ght04-pole-riez-2026.html"
   }
 }

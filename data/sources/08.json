@@ -108,8 +108,9 @@
     "title": "CH Bélair, CMP Millepertuis",
     "edition": "novembre 2026",
     "url": "https://www.ch-belair.fr/secteur-vallee-de-la-meuse-cmp-cattp-millepertuis-givet/",
-    "archive_pending": true,
-    "sha256": "150c7f8ef0ca5e1e13859d6e82eb01a8737653d8d06e23391be3ee938f747d06",
+    "archive": "https://web.archive.org/web/20261228044906id_/https://www.ch-belair.fr/secteur-vallee-de-la-meuse-cmp-cattp-millepertuis-givet/",
+    "pinned": "archive",
+    "sha256": "cd2f38e4365ebc8ecd2493d3d5b228101401f8a22cc57863ee5f7d822d994694",
     "file": "ch-belair-millepertuis-givet-2026-12.html",
     "keep_finess": true
   },
@@ -119,8 +120,9 @@
     "title": "CH Bélair, CMP Val de Meuse",
     "edition": "novembre 2026",
     "url": "https://www.ch-belair.fr/secteur-vallee-de-la-meuse-cmp-cattp-hdj-val-de-meuse-revin/",
-    "archive_pending": true,
-    "sha256": "894ae64d2960353685948bb8a3945c6dc235ceeb8e91d3bbbf50268a087986ff",
+    "archive": "https://web.archive.org/web/20261228044953id_/https://www.ch-belair.fr/secteur-vallee-de-la-meuse-cmp-cattp-hdj-val-de-meuse-revin/",
+    "pinned": "archive",
+    "sha256": "0413a5738244f4b84c6a080cd0a86abe634b7aafcc31edd1cd5f534861776d1e",
     "file": "ch-belair-val-de-meuse-revin-2026-12.html",
     "keep_finess": true
   },

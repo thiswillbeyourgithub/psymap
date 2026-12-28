@@ -220,8 +220,9 @@
     "title": "Santé.fr, CMP adultes Thônes",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-medico-psychologique-cmp/thones/cmp-adultes-thones-0",
-    "archive_pending": true,
-    "sha256": "465464e41d8f768652eb44468cc2b35507fd0273da36f2a1ced8593e79c4bf52",
+    "archive": "https://web.archive.org/web/20261228061854id_/https://www.sante.fr/centre-medico-psychologique-cmp/thones/cmp-adultes-thones-0",
+    "pinned": "archive",
+    "sha256": "96e8eba6bfd13e7506069cdb418251ad51878f752ad09799d31d92cd951f5129",
     "file": "sante-fr-cmp-adultes-thones-2026.html",
     "keep_finess": true
   },

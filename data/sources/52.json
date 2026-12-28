@@ -17,7 +17,8 @@
     "title": "GHT Coeur Grand Est, CMP-CATTP adulte, décembre 2026",
     "edition": "consultée en décembre 2026",
     "url": "https://ght-coeurgrandest.fr/specialites/consultation-medico-psycholique-cmp-cattp-adulte/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261228055135id_/https://ght-coeurgrandest.fr/specialites/consultation-medico-psycholique-cmp-cattp-adulte/",
+    "pinned": "archive",
     "sha256": "abdf7b2793c6db438b1706c04062d83d6c0e60dc7766b96aa33d11154468503b",
     "file": "ght-coeurgrandest-cmp-adulte-2026-12.html",
     "keep_finess": true
