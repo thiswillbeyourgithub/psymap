@@ -475,3 +475,15 @@ test("isHospitalUnit: the full-time units added from the hospital pages count", 
   assert.ok(st.some((x) => isHospitalUnit(x.n) && /Tulle/.test(x.a)));
   assert.ok(st.some((x) => !isHospitalUnit(x.n)));
 });
+
+test("isHospitalUnit: shared full-time units appear on each of their sectors", () => {
+  // Fournière (CH de Mont-de-Marsan, CGLPL) serves 40G01-40G03; Artaud
+  // (Lannemezan) is shared by 65G01 and 65G02 (transcribed-cmps append rows).
+  for (const code of ["40G01", "40G02", "40G03"]) {
+    const st = france.sectors[code].st;
+    assert.ok(st.some((x) => isHospitalUnit(x.n) && /Fourni[eè]re/.test(x.n) && /Non[eè]res/.test(x.a)), code);
+  }
+  for (const code of ["65G01", "65G02"]) {
+    assert.ok(france.sectors[code].st.some((x) => isHospitalUnit(x.n) && /Artaud/.test(x.n)), code);
+  }
+});
