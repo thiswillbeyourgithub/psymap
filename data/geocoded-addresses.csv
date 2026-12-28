@@ -4425,7 +4425,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 971,Bosredon 97111 Morne-à-l'Eau,16.31233,-61.48812,0.95,locality,,97111,Morne-à-l'Eau,,97116
 971,"Hôpital Joseph RICOU, (Site du CHU de la Guadeloupe), Bâtiment 0 - 1er étage, 97159 POINTE-À-PITRE",16.32725,-61.35576,0.32,street,Rue du Docteur Joseph Ricou,97160,Le Moule,,97117
 971,Maison ANICETTE - Section Richeval 97111 MORNE-A-L’EAU,16.34078,-61.45708,0.74,locality,,97111,Morne-à-l'Eau,,97116
+971,Montéran 97120 Saint-Claude,16.01562,-61.71089,0.95,street,Monteran,97120,Saint-Claude,,97124
 971,Route de Bambara Lotissement Peter Toussaint - 97112 GRAND-BOURG,15.88698,-61.30948,0.54,street,Route de Bambara,97112,Grand-Bourg,,97112
+971,Route de Chauvel 97139 Les Abymes,16.23861,-61.52748,0.69,street,Boulevard de Chauvel,97139,Les Abymes,,97101
 971,Rue Léon Gontrand Damas 97112 GRAND-BOURG,15.88546,-61.31884,0.95,street,Rue Leon Gontrand Damas,97112,Grand-Bourg,,97112
 971,Rue Saint-Louis du Sénégal - Bergevin 97110 POINTE-A-PITRE,16.24629,-61.54228,0.80,street,Rue Saint-Louis du Sénégal,97110,Pointe-à-Pitre,,97120
 971,Rue le Boyer 97115 SAINTE-ROSE,16.32611,-61.69742,0.84,street,Le Boyer,97115,Sainte-Rose,,97129
