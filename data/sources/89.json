@@ -168,5 +168,27 @@
     "pinned": "archive",
     "sha256": "8625d1c6ac07d53bf8d5dce969b3779b07c0537931a15dc7b2eb2d6b234ba2d2",
     "file": "chs-yonne-presentation-2026.html"
+  },
+  "chs-yonne-pole-adultes": {
+    "note": "Yonne, CHS de l'Yonne: page of the adult pole, one block per sector (« Secteur 1 : Sénonais » to « Secteur 4 : Avallonais / tonnerrois »), each with its reception address and phone and its full-time general psychiatry unit (Henri Ey, Marcel Aymé, Pierre Larousse, Marie Noël). Secteur N is 89G0N, as the secteurN@chs-yonne.fr addresses of the CMP pages show. No date printed.",
+    "name": "Page « Offre de soins et coordonnées, pôle de psychiatrie adultes », CHS de l'Yonne, consultée en décembre 2026",
+    "title": "CHS de l'Yonne, offre de soins et coordonnées du pôle de psychiatrie adultes",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chs-yonne.fr/professionnels-et-partenaires/offre-de-soins-et-coordonnees-pole-de-psychiatrie-adultes/",
+    "archive_pending": true,
+    "sha256": "a55c933363f8b16e0e2859dad503f4b778862a4cb698865a2d7f6bf892271673",
+    "file": "chs-yonne-pole-adultes-2026.html",
+    "append": true
+  },
+  "chs-yonne-pole-infanto-juvenile": {
+    "note": "Yonne, CHS de l'Yonne: page of the child and adolescent pole. Its « Secteur Adolescents » covers the whole department (see chs-yonne-presentation), so both 89I01 and 89I02, and its only full-time unit is Paul Claude Racamier (10 adolescents of 12 to 16 years). No date printed.",
+    "name": "Page « Offre de soins et coordonnées, pôle de psychiatrie infanto-juvénile et adolescents », CHS de l'Yonne, consultée en décembre 2026",
+    "title": "CHS de l'Yonne, offre de soins et coordonnées du pôle de psychiatrie infanto-juvénile et adolescents",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chs-yonne.fr/professionnels-et-partenaires/offre-de-soins-et-coordonnees-pole-de-psychiatrie-infanto-juvenile-et-adolescents/",
+    "archive_pending": true,
+    "sha256": "66322b1fbe37d2bd285a17a80e587899f2bf660e00c3c05970e6cf69d762b7f3",
+    "file": "chs-yonne-pole-infanto-juvenile-2026.html",
+    "append": true
   }
 }

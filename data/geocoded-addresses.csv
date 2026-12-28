@@ -3181,6 +3181,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 88,Maison de la Solidarité et de la Vie Sociale 32 rue de la Vallée de l’Aître 88220 Xertigny,48.04376,6.39779,0.50,housenumber,Rue de la Vallée de l'Aître,88220,Xertigny,,88530
 88,"N° 43 boulevard Thiers, 88200 Remiremont",48.01691,6.59629,0.85,housenumber,Boulevard Thiers,88200,Remiremont,,88383
 88,"Place Charles de Gaulle, 88150 Thaon-les-Vosges",48.25089,6.41835,0.95,street,Place Charles de Gaulle,88150,Thaon-les-Vosges,Thaon-les-Vosges,88465
+89,"1 rue Girard de Cailleux, B.P 99, 89011 Auxerre Cedex",47.80361,3.57167,0.67,street,Rue Girard de Cailleux,89000,Auxerre,,89024
 89,"1 rue sainte béate, 89 100 Sens",48.20570,3.30177,0.87,housenumber,Rue de Sainte Béate,89100,Sens,,89387
 89,"12 avenue d’Amélia, Les Champs Blancs, 89300 Joigny",47.97586,3.42608,0.62,housenumber,Avenue d'Amélia,89300,Joigny,,89206
 89,"12 avenue d’Amélia, Les champs Blancs, 89300 Joigny",47.97586,3.42608,0.62,housenumber,Avenue d'Amélia,89300,Joigny,,89206
@@ -3190,10 +3191,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 89,"21 rue de Fontenilles, 89700 Tonnerre",47.85532,3.97670,0.88,housenumber,Rue des Fontenilles,89700,Tonnerre,,89418
 89,"21 rue des Fontenilles, 89700 Tonnerre",47.85532,3.97670,0.96,housenumber,Rue des Fontenilles,89700,Tonnerre,,89418
 89,37 boulevard Vauban 89 000 Auxerre,47.79988,3.56652,0.97,housenumber,Boulevard Vauban,89000,Auxerre,,89024
+89,"4 avenue Pierre Scherrer, B.P 99, 89000 Auxerre cedex",47.80539,3.56999,0.82,housenumber,Avenue Pierre Scherrer,89000,Auxerre,,89024
+89,"4 avenue Pierre Scherrer, B.P 99, 89011 Auxerre Cedex",47.80539,3.56999,0.71,housenumber,Avenue Pierre Scherrer,89000,Auxerre,,89024
+89,"4 avenue Pierre Scherrer, B.P 99, 89011 Auxerre cedex",47.80539,3.56999,0.71,housenumber,Avenue Pierre Scherrer,89000,Auxerre,,89024
 89,"4 rue de la Fontaine neuve, 89200 Avallon",47.48936,3.90441,0.96,housenumber,Rue de la Fontaine Neuve,89200,Avallon,,89025
 89,"4 rue de la fontaine neuve, 89200 Avallon",47.48936,3.90441,0.96,housenumber,Rue de la Fontaine Neuve,89200,Avallon,,89025
 89,"5 rue Just Meisonnasse, 89 600 Saint-Florentin",47.99607,3.71835,0.95,housenumber,Rue Just Meisonnasse,89600,Saint-Florentin,,89345
 89,"5 rue Just Meisonnasse, 89600 St-Florentin",47.99607,3.71835,0.85,housenumber,Rue Just Meisonnasse,89600,Saint-Florentin,,89345
+89,"5/7 boulevard Maréchal Foch, 89100 Sens",48.19668,3.29324,0.92,housenumber,Boulevard Maréchal Foch,89100,Sens,,89387
 89,"rue Louise et Léon Vernis, 89100 Sens",48.20570,3.29254,0.96,street,Rue Louise et Léon Vernis,89100,Sens,,89387
 90,"2 Avenue des Usines, 90000 Belfort",47.64144,6.84883,0.96,housenumber,Avenue des Usines,90000,Belfort,,90010
 90,"5 Rue de Froideval, 90800 Bavilliers",47.61622,6.84072,0.95,housenumber,Rue de Froideval,90800,Bavilliers,,90008
