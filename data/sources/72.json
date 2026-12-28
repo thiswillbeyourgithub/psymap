@@ -295,5 +295,16 @@
     "sha256": "ef880622b7f0f73f41b41aa4280f2b38137d795c69c6335d5227341736ebbb11",
     "file": "sante-fr-epsm-sarthe-cattp-oree-2026.html",
     "keep_finess": true
+  },
+  "epsm-sarthe-organisation-offre-de-soins": {
+    "note": "Sarthe, EPSM de la Sarthe: page on how the hospital's care is organised. Its full-time units are shared by all its sectors: the four adult admission units have been « désectorisées pour les patients depuis fin juillet 2022 » (cglpl-epsm-sarthe-2024), the short-stay crisis unit UPCS belongs to the emergency pole serving the whole Sarthe, and the elderly unit and the child unit UPAH are the only ones of their kind. All seven adult and three child sectors of the repo are designated to the EPSM, although the CGLPL counts six and two. No date printed; no unit phone, only the switchboard.",
+    "name": "Page « Organisation de l'offre de soins », EPSM de la Sarthe, consultée en décembre 2026",
+    "title": "EPSM de la Sarthe, organisation de l'offre de soins",
+    "edition": "consultée en décembre 2026",
+    "url": "https://epsm-sarthe.fr/notre-hopital/notre-offre-de-soins/organisation-de-loffre-de-soins/",
+    "archive_pending": true,
+    "sha256": "f32f8e23e27aea19e9bd5d552d5a07a32098c568a7681dc8220fa63a92e9a574",
+    "file": "epsm-sarthe-organisation-offre-de-soins-2026.html",
+    "append": true
   }
 }
