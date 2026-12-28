@@ -99,5 +99,16 @@
     "pinned": "archive",
     "sha256": "8fe11fdbdbe5899dc6fea81d1723069b4a240a45971747da57b0578259f9b8d1",
     "file": "cglpl-ch-sainte-marie-le-puy-2018.pdf"
+  },
+  "sante-fr-monistrol-cattp-enfants-43i01": {
+    "name": "Fiche « CATTP enfants Monistrol » (CH Sainte-Marie), Santé.fr, avril 2026",
+    "title": "Santé.fr, CATTP enfants de Monistrol-sur-Loire (CH Sainte-Marie)",
+    "edition": "avril 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/monistrol-sur-loire/chsm43-cattp-enfants-monistrol-sur-loire/cattp-enfants-monistrol",
+    "archive": "https://web.archive.org/web/20260420152054id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/monistrol-sur-loire/chsm43-cattp-enfants-monistrol-sur-loire/cattp-enfants-monistrol",
+    "pinned": "archive",
+    "sha256": "73e67fd47569dfc9876b3113994657b5630655e685e764d0fd687a4c2e50645d",
+    "file": "sante-fr-monistrol-cattp-enfants-43i01-2026.html",
+    "keep_finess": true
   }
 }
