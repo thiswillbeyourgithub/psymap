@@ -263,6 +263,7 @@
     "keep_finess": true
   },
   "ch-perigueux-psychiatrie-adulte-2018": {
+    "note": "CH de Périgueux adult psychiatry page captured May 2018: the communes of sector 24G04 (commune checks) and its 60 full-time beds (hospitalisation libre), with the phone of the inpatient service. Appended to the sector's structures.",
     "doc": "ch-perigueux-psychiatrie-adulte-2018, cholet-communes-csmpe-2018: commune_checks.py (CH Périgueux adult psychiatry page captured May 2018: « Le secteur 24G04 ... accueille les patients domiciliés à ... »; CH Cholet list of the communes of the Cholet and Beaupréau child sector, October 2018, linked from the « secteur 49I03 » page; both pinned to Wayback).",
     "name": "Centre hospitalier de Périgueux",
     "title": "Psychiatrie adulte",
@@ -271,7 +272,8 @@
     "archive": "https://web.archive.org/web/20180527000538id_/https://www.ch-perigueux.fr/poles-et-services/rechercher-un-service-226/psychiatrie-adulte-18.html?cHash=2cafe1b4beba2118757e3016a868b17c",
     "pinned": "archive",
     "sha256": "0480379d66243159fa8ffd704d13546e5d38e09c35270444c53d1bea4d90afa8",
-    "file": "ch-perigueux-psychiatrie-adulte-2018.html"
+    "file": "ch-perigueux-psychiatrie-adulte-2018.html",
+    "append": true
   },
   "sante-fr-cmp-adultes-le-bugue": {
     "doc": "sante-fr-cmp-adultes-le-bugue: transcribed_cmps.py (Dordogne, web page).",
@@ -296,5 +298,38 @@
     "pinned": "archive",
     "sha256": "9255e8c1346ef99c85906064cd4eb8ce27abe89b151d41797a1d3f08d5be6bce",
     "file": "sante-fr-cmp-beaumont-enfants-2026-12.html"
+  },
+  "cglpl-ch-vauclaire-2019": {
+    "note": "First CGLPL visit of the CH Vauclaire (4 to 13 March 2019). P.67: its adolescent unit (UHA) of the Bergerac site is the only one of the department, which has two child sectors (24I01 and 24I02). Its adult units are not tied to sector codes. Appended to the sectors' structures.",
+    "name": "« Rapport de visite : Centre hospitalier spécialisé Vauclaire, sites de Bergerac et Montpon-Ménestérol (Dordogne) », Contrôleur général des lieux de privation de liberté, visite de mars 2019",
+    "title": "CGLPL, CH Vauclaire, visite de 2019",
+    "edition": "mars 2019",
+    "url": "https://www.cglpl.fr/app/uploads/2020/04/Rapport-de-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-Vauclaire-sites-de-Bergerac-et-Montpon-M%C3%A9nestrol-Dordogne.pdf",
+    "archive_pending": true,
+    "sha256": "f9ecd377bdf238e7bdb093f91fc0b0eecdd8e730d3a86b31f33fb75e65a14cf2",
+    "file": "cglpl-ch-vauclaire-2019.pdf",
+    "append": true
+  },
+  "hopital-fr-ch-perigueux-24g04": {
+    "note": "hopital.fr (FHF) card of the CH de Périgueux adult psychiatry service, titled « 24G04 », last modified August 2018: its intersectoral unit for care without consent (UIHSC, 15 beds). Phone: the service switchboard of the card. Appended to the sector's structures.",
+    "name": "Fiche « Psychiatrie adultes A 24G04 », Centre hospitalier de Périgueux, annuaire hopital.fr (Fédération hospitalière de France), modifiée en août 2018",
+    "title": "hopital.fr, psychiatrie adulte 24G04 du CH de Périgueux",
+    "edition": "août 2018",
+    "url": "https://www.hopital.fr/annuaire-service/psychiatrie-adultes-a-24g04-centre-hospitalier-perigueux,32952",
+    "archive_pending": true,
+    "sha256": "98d1b9d83b0903741f2fb91e3758a840c25031354320096f577c7299b0603fde",
+    "file": "hopital-fr-ch-perigueux-24g04-2018.html",
+    "append": true
+  },
+  "ch-sarlat-annuaire-offre-de-soins": {
+    "note": "CH de Sarlat care directory: its psychiatry service (single adult sector 24G05) has full-time hospitalisation, with the service phone. Address of the page footer. Appended to the sector's structures.",
+    "name": "Page « Annuaire offre de soins », Centre hospitalier Jean Leclaire de Sarlat, consultée en décembre 2026",
+    "title": "CH de Sarlat, annuaire de l'offre de soins",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-sarlat.wixsite.com/monsite/annuaire-offre-de-soins",
+    "archive_pending": true,
+    "sha256": "615ce0c5a41b39fa86e22b14435d6d9e261444c6f95887a855ffaaadacf11752",
+    "file": "ch-sarlat-annuaire-offre-de-soins-2026.html",
+    "append": true
   }
 }

@@ -612,6 +612,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 24,14 Rue Victoria 24000 Périgueux,45.19487,0.72691,0.96,housenumber,Rue Victoria,24000,Périgueux,,24322
 24,"143, rue d'Hippocrate, Zae Pierre Levee, 24310 Brantôme en Périgord",45.36219,0.66804,0.70,housenumber,Rue d'Hippocrate,24310,Brantôme en Périgord,Brantôme,24064
 24,146 Rue d'Hippocrate 24310 Brantôme en Périgord,45.36182,0.66803,0.95,housenumber,Rue d'Hippocrate,24310,Brantôme en Périgord,Brantôme,24064
+24,2 boulevard Albert Claveille 24100 Bergerac,44.85197,0.50216,0.97,housenumber,Boulevard Albert Claveille,24100,Bergerac,,24037
 24,2 rue Lucien Dubois 24200 Sarlat,44.87819,1.21768,0.75,housenumber,Rue Lucien Dubois,24200,Sarlat-la-Canéda,,24520
 24,"20, rue du Stade, 24490 La Roche-Chalais",45.15195,0.00941,0.81,housenumber,Avenue du Stade,24490,La Roche-Chalais,,24354
 24,23 Rue de la Boétie 24000 Périgueux,45.18906,0.72114,0.97,housenumber,Rue de la Boétie,24000,Périgueux,,24322
@@ -634,6 +635,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 24,Place des Droits de l'Homme 24300 Nontron,45.52328,0.66007,0.95,street,Place des Droits de l'Homme,24300,Nontron,,24311
 24,Place du Foirail 24120 Terrasson-Lavilledieu,45.12690,1.30339,0.95,street,Place du Foirail,24120,Terrasson-Lavilledieu,,24547
 24,Route de Périgueux 24600 Ribérac,45.25212,0.35258,0.96,street,Route de Périgueux,24600,Ribérac,,24352
+24,Rue Jean Leclaire 24200 Sarlat-la-Canéda,44.89849,1.21819,0.96,street,Rue Jean Leclaire,24200,Sarlat-la-Canéda,,24520
 24,"Rue de La Boétie, 24260 Le Bugue",44.92028,0.92562,0.95,street,Rue de La Boétie,24260,Le Bugue,,24067
 24,Rue du Jardin Public 24260 Le Bugue,44.91846,0.92604,0.95,street,Rue du Jardin Public,24260,Le Bugue,,24067
 24,Rue du Priolat 24220 Saint-Cyprien,44.86774,1.04392,0.95,street,Rue du Priolat,24220,Saint-Cyprien,,24396

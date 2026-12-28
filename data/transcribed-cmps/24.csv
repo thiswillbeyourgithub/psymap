@@ -27,3 +27,8 @@ dac24-cmp-enfants-saint-cyprien,0,24I02,CMP enfants et adolescents de Saint-Cypr
 dac24-cmp-adolescents-le-bugue,0,24I02,CMP adolescents du Bugue,"Rue du Jardin Public 24260 Le Bugue",05 53 54 93 37,"Secteur ANAP de la commune, la fiche ne donne pas de code."
 dac24-cmp-adolescents-thiviers,0,24I02,CMP adolescents de Thiviers,"1 Espace Pierre Beylot 24800 Thiviers",05 53 82 89 90,"Secteur ANAP de la commune, la fiche ne donne pas de code."
 cpts-viveval-parcours-sante-mentale,0,24G06,CMP adultes de Lalinde,24150 Lalinde,05 53 27 42 46,CH Vauclaire ; 24G06 d'après la commune (carte ANAP). La liste adultes de la page ne donne pas d'adresse.
+cglpl-ch-vauclaire-2019,67,24I01,Unité d'hospitalisation pour adolescents (UHA) du CH Vauclaire,"Site de Bergerac",,"Unité commune aux secteurs 24I01 et 24I02, seule du département (six lits)."
+cglpl-ch-vauclaire-2019,67,24I02,Unité d'hospitalisation pour adolescents (UHA) du CH Vauclaire,"Site de Bergerac",,"Unité commune aux secteurs 24I01 et 24I02, seule du département (six lits)."
+ch-perigueux-psychiatrie-adulte-2018,0,24G04,"Hospitalisation libre, temps plein (CH de Périgueux)","80, avenue Georges Pompidou CS 61205 24019 Périgueux",05 53 45 26 99,Soixante lits du secteur 24G04.
+hopital-fr-ch-perigueux-24g04,0,24G04,Unité intersectorielle d'hospitalisation sans consentement (UIHSC) du CH de Périgueux,"80, avenue Georges Pompidou 24019 Périgueux",05 53 45 29 05,Unité intersectorielle.
+ch-sarlat-annuaire-offre-de-soins,0,24G05,"Psychiatrie, hospitalisation temps plein (CH de Sarlat)","Le Pouget, avenue Jean Leclaire, CS 80201, 24200 Sarlat-la-Canéda",05 53 31 75 96,
