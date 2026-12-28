@@ -15,3 +15,10 @@ ch-montauban-psychiatrie-adulte-cmp,0,82G01,CMS de GRISOLLES (permanence),"2 rue
 ch-montauban-psychiatrie-adulte-cmp,0,82G02,CMP de NEGREPELISSE,"75 rue des MARCHATS, 82800 NEGREPELISSE",05 81 98 06 25 / 06 13 15 72 77,"La page le classe « Secteur 2 », soit 82G02, seul secteur adulte de Nègrepelisse."
 ch-montauban-psychiatrie-adulte-cmp,0,82G03,CMP Capou,2050 Chemin des Gardelles 82 000 Montauban,05 63 92 87 21,"La page le classe « Secteur 3 », soit 82G03."
 ch-montauban-psychiatrie-adulte-cmp,0,82G03,CMP Castelsarrasin,"83, rue de la Mouline",05 63 32 51 51,"À Castelsarrasin. La page écrit le code postal 82 300 (celui de Caussade) ; FINESS place le CMP au 84. Classé « Secteur 3 », soit 82G03, seul secteur adulte de Castelsarrasin."
+ch-montauban-hospitalisation-psy-adultes,0,82G01,"UOP 1, Unité Ouverte de Psychiatrie, hospitalisation complète (CH de Montauban)","100 rue Léon Cladel, 82000 Montauban",05 63 92 82 05,
+ch-montauban-hospitalisation-psy-adultes,0,82G01,"Foville, unité fermée d'hospitalisation en soins sous contrainte (CH de Montauban)","100 rue Léon Cladel, 82000 Montauban",05 63 92 82 06,
+ch-montauban-hospitalisation-psy-adultes,0,82G02,"UOP 2, Unité Ouverte de Psychiatrie, hospitalisation complète (CH de Montauban)","100 rue Léon Cladel, 82000 Montauban",05 63 92 88 70,
+ch-montauban-hospitalisation-psy-adultes,0,82G02,"Pinel A, unité fermée d'hospitalisation en soins sous contrainte (CH de Montauban)","100 rue Léon Cladel, 82000 Montauban",05 63 92 82 20,
+ch-montauban-hospitalisation-psy-adultes,0,82G03,"Les Platanes, unité d'admission en hospitalisation complète (CH de Montauban, Capou)",2050 Chemin des Gardelles à Montauban,05 63 92 87 12,
+ch-montauban-hospitalisation-psy-adultes,0,82G03,"Les Tilleuls, unité d'admission en hospitalisation complète (CH de Montauban, Capou)",2050 Chemin des Gardelles à Montauban,05 63 92 87 13,
+ch-montauban-usahc,0,82I01,"Unité de soins pour adolescents Hospitalisation-Consultation (USAHC), hospitalisation complète (CH de Montauban)","100 rue Léon Cladel, 82000 Montauban",05 63 92 82 30,

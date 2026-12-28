@@ -66,5 +66,27 @@
     "pinned": "archive",
     "sha256": "846d045851e601333f2c35476f9a3a6c24e482cc2437786820d165c1b27916ff",
     "file": "ch-montauban-presentation.html"
+  },
+  "ch-montauban-hospitalisation-psy-adultes": {
+    "note": "CH de Montauban page « L'Hospitalisation psy adultes »: it lists the full-time units under each sector heading, SECTEUR 1 (UOP 1, Unité Ouverte de Psychiatrie, and Foville, closed unit), SECTEUR 2 (UOP 2 and Pinel A, closed unit) and SECTEUR 3 (the admission units Les Platanes and Les Tilleuls, 2050 Chemin des Gardelles), with each unit's phone; secteur 1, 2, 3 are 82G01, 82G02, 82G03 as on the hospital's CMP page (source ch-montauban-psychiatrie-adulte-cmp). Units of sectors 1 and 2 take the hospital address of the page footer. The intersectoral units UPS, Les Magnolias and Les Seringas (rehabilitation, long stays) and the UIPPA (elderly) are left out. Appended to the sectors' structures.",
+    "name": "Page « L'Hospitalisation psy adultes » du CH de Montauban, consultée en décembre 2026",
+    "title": "CH de Montauban, hospitalisation en psychiatrie adulte",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-montauban.fr/service/lhospitalisation-psy-adultes-155/",
+    "archive_pending": true,
+    "sha256": "db68417b5a3fa70a3dd1dcc73aa62b05b68a92be2fd7cc1930eeca68dabc9dd2",
+    "file": "ch-montauban-hospitalisation-psy-adultes-2026.html",
+    "append": true
+  },
+  "ch-montauban-usahc": {
+    "note": "CH de Montauban page of the Unité de soins pour adolescents Hospitalisation-Consultation (USAHC), full-time hospitalisation of adolescents (12 to 18), 8 beds: phone and the hospital address of the page footer. The CH de Montauban runs 82I01, the single child sector of the department (source ch-montauban-hdj-ados-2024), and this is its only full-time child unit. Listed in 82I01. Appended to the sector's structures.",
+    "name": "Page « USAHC » du CH de Montauban, consultée en décembre 2026",
+    "title": "CH de Montauban, Unité de soins pour adolescents Hospitalisation-Consultation (USAHC)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-montauban.fr/service/usahc/",
+    "archive_pending": true,
+    "sha256": "987df90eee8f14759f53c7083f59f5020ed66b3144ab121d0dd4b4165b054ca8",
+    "file": "ch-montauban-usahc-2026.html",
+    "append": true
   }
 }

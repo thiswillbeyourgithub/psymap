@@ -3153,11 +3153,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 81,"82 Rue de Lavazière, Albi",43.91807,2.14798,0.97,housenumber,Rue de Lavazière,81000,Albi,,81004
 81,"Chemin de la Duchesse, 81500 Lavaur",43.69590,1.80487,0.97,street,Chemin de la Duchesse,81500,Lavaur,,81140
 81,"Place Henry Dunant, Réalmont",43.77357,2.18594,0.95,street,Place Henry Dunant,81120,Réalmont,,81222
+82,"100 rue Léon Cladel, 82000 Montauban",44.02218,1.35279,0.98,housenumber,rue léon cladel,82000,Montauban,,82121
 82,"11, rue Jouhaux 82000 MONTAUBAN",44.01466,1.37409,0.83,housenumber,rue léon jouhaux,82000,Montauban,,82121
 82,"13 Rue du Général Gras, 82200 Moissac",44.10459,1.08870,0.96,housenumber,Rue du Général Gras,82200,Moissac,,82112
 82,"14 avenue GAMBETTA, 82000 MONTAUBAN",44.01612,1.35823,0.97,housenumber,Avenue Gambetta,82000,Montauban,,82121
 82,"2 rue Alphonse DAUDET, 82170 GRISOLLES",43.82320,1.29704,0.96,housenumber,Rue Alphonse Daudet,82170,Grisolles,,82075
 82,2050 Chemin des Gardelles 82 000 Montauban,44.03434,1.31469,0.97,housenumber,chemin des gardelles,82000,Montauban,,82121
+82,2050 Chemin des Gardelles à Montauban,44.03434,1.31469,0.92,housenumber,chemin des gardelles,82000,Montauban,,82121
 82,23 rue du Dr Alibert 82000 MONTAUBAN,44.02171,1.35053,0.81,housenumber,rue du docteur alibert,82000,Montauban,,82121
 82,3 boulevard Alsace Lorraine 82200 Moissac,44.10267,1.08328,0.96,housenumber,Boulevard Alsace-Lorraine,82200,Moissac,,82112
 82,"3, boulevard Alsace Lorraine, 82200 Moissac",44.10267,1.08328,0.96,housenumber,Boulevard Alsace-Lorraine,82200,Moissac,,82112
