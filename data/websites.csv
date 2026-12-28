@@ -832,14 +832,15 @@ code,structure,url,note
 04G02,,https://www.ght04.fr/ch-digne/espace-psychiatrique/,"Espace psychiatrique du CH de Digne (GHT 04, lieux de consultation)."
 04I01,,https://www.ght04.fr/ch-digne/espace-psychiatrique/,"Espace psychiatrique du CH de Digne (GHT 04, lieux de consultation)."
 09I01,,https://www.ght09.fr/cmp-enfants-saint-girons-cattp-lorry-chac/,CMP enfants de Saint-Girons et CATTP l'Orry (GHT 09).
-13G11,,,Cherché : le domaine du CH Édouard Toulouse ne répond plus (DNS).
-13G12,,,Cherché : le domaine du CH Édouard Toulouse ne répond plus (DNS).
-13G13,,,Cherché : le domaine du CH Édouard Toulouse ne répond plus (DNS).
-13G14,,,Cherché : le domaine du CH Édouard Toulouse ne répond plus (DNS).
-13G15,,,Cherché : le domaine du CH Édouard Toulouse ne répond plus (DNS).
-13G16,,,Cherché : le domaine du CH Édouard Toulouse ne répond plus (DNS).
-13I05,,,Cherché : le domaine du CH Édouard Toulouse ne répond plus (DNS).
-13I06,,,Cherché : le domaine du CH Édouard Toulouse ne répond plus (DNS).
+13G11,CMP Pressensé (CHS Édouard Toulouse),https://ch-edouard-toulouse.fr/ou-consulter/cmp-pressense,
+13G12,CMP Belle de Mai,https://ch-edouard-toulouse.fr/ou-consulter/cmp-s12-belle-de-mai,
+13G13,CMP Sainte-Agnès,https://ch-edouard-toulouse.fr/ou-consulter/cmp-s13-saint-agnes,
+13G14,CMP La Marine Blanche (CHS Édouard Toulouse),https://ch-edouard-toulouse.fr/ou-consulter/cmp-marine-blanche,Page « CMP 14 » du CH Édouard Toulouse (266 chemin de Sainte-Marthe).
+13G15,CMP La Viste,https://ch-edouard-toulouse.fr/ou-consulter/cmp-la-viste,
+13G16,CMP Le Parc,https://ch-edouard-toulouse.fr/ou-consulter/cmp-du-parc-s16,
+13G16,Centre Medico Psychologique le Parc,https://ch-edouard-toulouse.fr/ou-consulter/cmp-du-parc-s16,
+13I05,CMP enfants Saint-Louis,https://ch-edouard-toulouse.fr/ou-consulter/cmp-st-louis,
+13I06,CMP Pythéas,https://ch-edouard-toulouse.fr/ou-consulter/cmp-pytheas-enfants,
 24G01,,,Cherché : le site du CH Vauclaire répond 503 (contrôle anti-robots).
 24G02,,,Cherché : le site du CH Vauclaire répond 503 (contrôle anti-robots).
 24G03,,,Cherché : le site du CH Vauclaire répond 503 (contrôle anti-robots).
