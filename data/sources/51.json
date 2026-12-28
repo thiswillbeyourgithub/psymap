@@ -1,7 +1,7 @@
 {
   "epsm-marne-reims-5": {
     "doc": "epsm-marne-*: transcribed_cmps.py (Marne, web pages).",
-    "note": "Marne, EPSM de la Marne. The pages tie a CMP to a sector by the G0x code of the service e-mails (G03, G04, G05, G06, G08, G09, g10) or by name (\"Service Reims 5\"). The châlonnais service covers Châlons and Sainte-Menehould, i.e. 51G01 and 51G02 on the ANAP map.",
+    "note": "Marne, EPSM de la Marne. The pages tie a CMP or a full-time unit to a sector by the G0x code of the service e-mails (G03, G04, G05, G06, G08, G09, g10) or by name (\"Service Reims 5\"). The châlonnais service covers Châlons and Sainte-Menehould, i.e. 51G01 and 51G02 on the ANAP map; the Vitry-Sézanne page says its admission unit U5 also takes the châlonnais patients.",
     "name": "Page « Service Reims 5 », site de l'EPSM de la Marne, décembre 2026",
     "title": "EPSM de la Marne, service Reims 5",
     "edition": "décembre 2026",
@@ -136,5 +136,16 @@
     "pinned": "archive",
     "sha256": "92c7e8b80a8f0186631affd7e3b2fdef1a3119a86d07cc484f3e4d17ba8d7e8f",
     "file": "epsm-marne-reims-4-2026.html"
+  },
+  "chu-reims-psychiatrie-enfant-adolescent": {
+    "note": "CHU de Reims page of the child and adolescent psychiatry service, updated October 2026: the service is in charge of the Marne Nord child sector (51I03) and runs the 12-bed adolescent full-time unit UPHA, « à vocation départementale » (so shared with the EPSM child sectors 51I01 and 51I02), and the 4-bed adolescent emergency unit SUP Ado.",
+    "name": "Page « Psychiatrie de l'enfant et de l'adolescent », CHU de Reims, mise à jour le 5 octobre 2026",
+    "title": "CHU de Reims, psychiatrie de l'enfant et de l'adolescent",
+    "edition": "octobre 2026",
+    "url": "https://www.chu-reims.fr/offre-de-soins/prises-en-charge/service/psychiatrie-enfant-et-adolescent",
+    "archive_pending": true,
+    "sha256": "46b8a29d3387e4bff17484182fa1a39ce0b315aa1e188781ba79632765181a50",
+    "file": "chu-reims-psychiatrie-enfant-adolescent-2026.html",
+    "append": true
   }
 }

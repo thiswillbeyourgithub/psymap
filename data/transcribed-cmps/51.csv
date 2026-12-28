@@ -18,3 +18,17 @@ sante-fr-cmp-adultes-sainte-menehould-51g02,0,51G02,CMP adultes Sainte-Menehould
 sante-fr-cmp-les-promenades-fismes-51i03,0,51I03,"CMP Les Promenades, Fismes (CHU de Reims)","11 rue des Écoles, 51170 Fismes",03 26 48 17 11,"0-21 ans. Fiche sans code de secteur : secteur enfants de la commune (carte ANAP), même adresse et même téléphone que FINESS."
 sante-fr-cmp-tournesols-reims-51i03,0,51I03,CMP Les Tournesols (enfants et adolescents),"44 Boulevard Charles Arnould, 51100 Reims",03 26 04 89 61,CHU de Reims ; 51I03 d'après la commune (carte ANAP).
 sante-fr-cmp-charles-perrault-reims-51i03,0,51I03,CMP infanto-juvénile Charles Perrault,"1 Rue de l’Université, 51100 Reims",03 26 78 70 73,0 à 11 ans ; CHU de Reims ; 51I03 d'après la commune (carte ANAP).
+epsm-marne-vitry-sezanne,0,51G08,Unité d'hospitalisation U5,"1, chemin de Bouy, 51022 Châlons-en-Champagne CEDEX",03 26 70 37 54,"Unité commune aux secteurs 51G01, 51G02, 51G08 et 51G09."
+epsm-marne-vitry-sezanne,0,51G09,Unité d'hospitalisation U5,"1, chemin de Bouy, 51022 Châlons-en-Champagne CEDEX",03 26 70 37 54,"Unité commune aux secteurs 51G01, 51G02, 51G08 et 51G09."
+epsm-marne-vitry-sezanne,0,51G01,Unité d'hospitalisation U5,"1, chemin de Bouy, 51022 Châlons-en-Champagne CEDEX",03 26 70 37 54,"Unité commune aux secteurs 51G01, 51G02, 51G08 et 51G09."
+epsm-marne-vitry-sezanne,0,51G02,Unité d'hospitalisation U5,"1, chemin de Bouy, 51022 Châlons-en-Champagne CEDEX",03 26 70 37 54,"Unité commune aux secteurs 51G01, 51G02, 51G08 et 51G09."
+epsm-marne-epernay,0,51G03,Unité d'hospitalisation U2,"1, chemin de Bouy, 51022 Châlons-en-Champagne CEDEX",03 26 70 37 67,
+epsm-marne-reims-4,0,51G04,Unité d'hospitalisation François Tosquelles,"8, rue Roger Aubry, 51100 Reims",03 26 61 16 26,Hôpital Henri-Ey.
+epsm-marne-reims-5,0,51G05,Unité d'hospitalisation Reims 5,"8, rue Roger Aubry, 51100 Reims",03 26 61 16 43,
+epsm-marne-reims-6,0,51G06,Unité d'hospitalisation Reims 6,"8, rue Roger Aubry, 51100 Reims",03 26 61 16 66,Hôpital Henri-Ey.
+epsm-marne-reims-10,0,51G10,Unité d'hospitalisation U1 (Reims 10),"8, rue Roger Aubry, 51100 Reims",03 26 83 25 05,Une des deux unités d'hospitalisation du secteur Reims 10.
+epsm-marne-reims-10,0,51G10,Unité d'hospitalisation U2 (Reims 10),"8, rue Roger Aubry, 51100 Reims",03 26 83 25 05,Une des deux unités d'hospitalisation du secteur Reims 10.
+chu-reims-psychiatrie-enfant-adolescent,0,51I03,"Unité pédopsychiatrique d'hospitalisation pour adolescents (UPHA), hospitalisation à temps plein",Reims,03 26 78 72 24,"Unité départementale commune aux secteurs 51I01, 51I02 et 51I03. Page sans rue : CHU de Reims ; téléphone du secrétariat du service."
+chu-reims-psychiatrie-enfant-adolescent,0,51I01,"Unité pédopsychiatrique d'hospitalisation pour adolescents (UPHA), hospitalisation à temps plein",Reims,03 26 78 72 24,"Unité départementale commune aux secteurs 51I01, 51I02 et 51I03. Page sans rue : CHU de Reims ; téléphone du secrétariat du service."
+chu-reims-psychiatrie-enfant-adolescent,0,51I02,"Unité pédopsychiatrique d'hospitalisation pour adolescents (UPHA), hospitalisation à temps plein",Reims,03 26 78 72 24,"Unité départementale commune aux secteurs 51I01, 51I02 et 51I03. Page sans rue : CHU de Reims ; téléphone du secrétariat du service."
+chu-reims-psychiatrie-enfant-adolescent,0,51I03,"SUP Ado, unité d'hospitalisation en urgence pour adolescents",Reims,03 26 78 72 24,Page sans rue : CHU de Reims ; téléphone du secrétariat du service.

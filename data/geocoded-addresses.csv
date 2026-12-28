@@ -1434,6 +1434,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 50,"place de Bretagne, 50600 Saint-Hilaire-du-Harcouët",48.57061,-1.09581,0.95,street,Place de Bretagne,50600,Saint-Hilaire-du-Harcouët,Saint-Hilaire-du-Harcouët,50484
 50,"rue de la Barberie, 50400 Granville",48.83529,-1.58153,0.96,street,Rue de la Barberie,50400,Granville,,50218
 51,"1 Rue de l’Université, 51100 Reims",49.25321,4.03642,0.97,housenumber,Rue de l'Université,51100,Reims,,51454
+51,"1, chemin de Bouy, 51022 Châlons-en-Champagne CEDEX",48.96707,4.36700,0.84,housenumber,Chemin de Bouy,51000,Châlons-en-Champagne,,51108
 51,"1, rue Brûlé-Barbey, 51170 Fismes",49.30877,3.68069,0.96,housenumber,Rue Brule Barbey,51170,Fismes,,51250
 51,"11 rue des Écoles, 51170 Fismes",49.30854,3.68217,0.95,housenumber,Rue des Ecoles,51170,Fismes,,51250
 51,"14, quai Notre Dame, 51000 Châlons-en-Champagne",48.95851,4.36215,0.96,housenumber,Quai Notre-Dame,51000,Châlons-en-Champagne,,51108
@@ -1447,9 +1448,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 51,"41, rue Pierre Bayen, 51000 Châlons-en-Champagne",48.96134,4.36383,0.97,housenumber,Rue Pierre Bayen,51000,Châlons-en-Champagne,,51108
 51,"44 Boulevard Charles Arnould, 51100 Reims",49.26880,4.01928,0.98,housenumber,Boulevard Charles Arnould,51100,Reims,,51454
 51,"72 rue Aristide Briand, 51120 Sézanne",48.72644,3.72615,0.56,housenumber,Rue de Broyes,51120,Sézanne,,51535
+51,"8, rue Roger Aubry, 51100 Reims",49.22766,4.02458,0.97,housenumber,Rue Roger Aubry,51100,Reims,,51454
 51,"Centre Clairmarais, 10, rue Gaston Boyer, 51100 Reims",49.26155,4.02059,0.97,housenumber,Rue Gaston Boyer,51100,Reims,,51454
 51,"Centre de Jour, 11 bis, Rue de la Pépinière, 51300 Vitry-le-François",48.71678,4.58580,0.91,housenumber,Rue de la Pépinière,51300,Vitry-le-François,,51649
 51,"Clinique de Champagne, 1, rue de l'Université, 51100 Reims",49.25321,4.03642,0.97,housenumber,Rue de l'Université,51100,Reims,,51454
+51,Reims,49.25095,4.05560,0.96,municipality,,51100,Reims,,51454
 52,"11 rue Gambetta, 52200 Langres",47.86168,5.33221,0.96,housenumber,Rue Gambetta,52200,Langres,Langres,52269
 52,14 rue Bartholdi - Chaumont,48.11203,5.13315,0.96,housenumber,Rue Bartholdi,52000,Chaumont,,52121
 52,"14 rue Bartholdi, Chaumont",48.11203,5.13315,0.96,housenumber,Rue Bartholdi,52000,Chaumont,,52121
