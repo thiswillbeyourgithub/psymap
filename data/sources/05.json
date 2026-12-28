@@ -1,6 +1,6 @@
 {
   "ch-briancon-psychiatrie": {
-    "note": "CH des Escartons de Briançon, the designated establishment of sector 05G02 (north of the Hautes-Alpes). Live psychiatry page of the CH des Escartons de Briançon (undated, consulted December 2026): L'Escale, the extra-hospital service (CMP, CATTP and day hospital), is reached at 04 92 20 24 24; the hospital address is 24 avenue Adrien Daurelle, 05105 Briançon (CEDEX). The Santé.fr pages of 2026 only gave the switchboard, 04 92 25 25 25. Its 30 March 2026 Wayback capture already gives 04.92.20.24.24; the live copy confirms it in December 2026.",
+    "note": "CH des Escartons de Briançon, the designated establishment of sector 05G02 (north of the Hautes-Alpes). Live psychiatry page of the CH des Escartons de Briançon (undated, consulted December 2026): L'Escale, the extra-hospital service (CMP, CATTP and day hospital), is reached at 04 92 20 24 24; the hospital address is 24 avenue Adrien Daurelle, 05105 Briançon (CEDEX). The Santé.fr pages of 2026 only gave the switchboard, 04 92 25 25 25. Its 30 March 2026 Wayback capture already gives 04.92.20.24.24; the live copy confirms it in December 2026. Its « service d'hospitalisation complète », the only full-time service of the pole, goes on 05G02 at the hospital address, without a phone.",
     "name": "Page « Psychiatrie » (spécialités), CH des Escartons de Briançon, consultée en décembre 2026",
     "title": "CH des Escartons de Briançon, psychiatrie",
     "edition": "consultée en décembre 2026",
@@ -134,5 +134,25 @@
     "pinned": "archive",
     "sha256": "eecbdb0668646cacb01b95a15eda71c0ff214ab38fb4b00bb2cf536d1347182b",
     "file": "chbd-cmp-communes-2020.pdf"
+  },
+  "chbd-provence-gentianes": {
+    "note": "Hautes-Alpes, CH Buëch-Durance page of its two full-time admission units at Laragne, Le Provence and Les Gentianes, with their address and medical secretariat. They go on 05G01: the CHBD adult psychiatry page (https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte, consulted December 2026) says the hospital serves « l'ensemble du secteur 05 G 01 » and lists them as its full-time units. Web page.",
+    "name": "Page « Le Provence et les Gentianes », CH Buëch-Durance, consultée en décembre 2026",
+    "title": "CH Buëch-Durance, Le Provence et les Gentianes",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/provence-gentianes-edelweiss",
+    "archive_pending": true,
+    "sha256": "510a54e222ea4f3764aa28f723098f7b8ffdc43140e384150fd425b1688025f1",
+    "file": "chbd-provence-gentianes-2026.html"
+  },
+  "chbd-geronto-chabre": {
+    "note": "Hautes-Alpes, CH Buëch-Durance page of its 15-bed old-age psychiatry full-time unit Chabre (Laragne), on 05G01 like Le Provence and Les Gentianes (see chbd-provence-gentianes). Web page.",
+    "name": "Page « Géronto-psychiatrie Chabre », CH Buëch-Durance, consultée en décembre 2026",
+    "title": "CH Buëch-Durance, géronto-psychiatrie Chabre",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/geronto-psychiatrie-chabre",
+    "archive_pending": true,
+    "sha256": "be38bbaf78baac1d5338c5a8c6ba3c1edc7c264e2102f4f6fb5d2c234d5b74d1",
+    "file": "chbd-geronto-chabre-2026.html"
   }
 }

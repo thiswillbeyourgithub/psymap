@@ -135,6 +135,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 05,"8 rue Pierre et Marie Curie, 05200 Embrun",44.56133,6.49272,0.95,housenumber,Rue Pierre et Marie Curie,05200,Embrun,,05046
 05,"Avenue Emile Didier, 05000 Gap",44.56532,6.09209,0.97,street,Avenue Emile Didier,05000,Gap,Gap,05061
 05,"Immeuble Guerin, 11 rue Moulin, 05300 Laragne",44.31179,5.82285,0.65,housenumber,Rue du Moulin,05300,Laragne-Montéglin,,05070
+05,"Place des Aires, 05300 Laragne Montéglin",44.31545,5.82343,0.96,street,Place des Aires,05300,Laragne-Montéglin,,05070
+05,"Rue du Docteur Provansal, 05300 Laragne-Montéglin",44.32103,5.81563,0.95,street,Rue du Docteur Provansal,05300,Laragne-Montéglin,,05070
 05,"rue de la Liberte, 05200 Embrun",44.56336,6.49395,0.97,street,Rue de la Liberté,05200,Embrun,,05046
 06,"115 Promenade des Anglais, 06200 Nice",43.69057,7.24501,0.99,housenumber,Promenade des Anglais,06200,Nice,,06088
 06,"12 Rue du Bosquet, 06150 CANNES LA BOCCA",43.55046,6.98058,0.76,housenumber,Rue du Bosquet,06150,Cannes,,06029
