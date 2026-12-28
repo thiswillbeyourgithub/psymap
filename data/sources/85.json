@@ -269,7 +269,8 @@
     "archive": "https://web.archive.org/web/20261227041016id_/https://www.ch-mazurelle.fr/wp-content/uploads/2026/02/2026-EPSM-Mazurelle-Poles-de-psychiatrie-de-ladulteUnites.pdf",
     "pinned": "archive",
     "sha256": "7dd60f788d54b5c85d13ae2de144c9c0897ac2f9bb9762213203748051bb0432",
-    "file": "mazurelle-secteurs-adulte-2026.pdf"
+    "file": "mazurelle-secteurs-adulte-2026.pdf",
+    "append": true
   },
   "mazurelle-secteurs-enfant-2026": {
     "name": "Carte « Pôles et secteurs de psychiatrie de l'enfant et de l'adolescent », EPSM Georges Mazurelle (La Roche-sur-Yon), janvier 2026",
@@ -321,5 +322,16 @@
     "archive_pending": true,
     "sha256": "dd9b271999b852f179b761d38c791fe1c747f510a0de2cd56fe8e21e1401b5f3",
     "file": "sante-fr-cmp-adultes-sainte-hermine-2026.html"
+  },
+  "mazurelle-pole-vendee-ocean": {
+    "note": "Vendée, EPSM Georges Mazurelle: the « pôle de secteur » Vendée Océan (CMP Le Train Bleu, Elline, Jean Itard, Les Charmettes, Noirmoutier, Yeu: 85I01 in repo) names « notre unité d'hospitalisation à temps plein » at the hospital, unnamed and phoneless. The repo also maps the pole to 85I02 through Le Nautilus (Luçon); the unit is not added there without a source naming that sector. No date printed (site footer « 2015 », content of 2026).",
+    "name": "Page « Le Pôle Vendée Océan de Psychiatrie de l'Enfant et de l'Adolescent », EPSM Georges Mazurelle, consultée en décembre 2026",
+    "title": "Le Pôle Vendée Océan de Psychiatrie de l'Enfant et de l'Adolescent",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-mazurelle.fr/le-pole-vendee-ocean-psychiatrie-enfant-adolescent/",
+    "archive_pending": true,
+    "sha256": "572c558ca965353d7a83422e2e3971d7ab2a2ed2ca1ef5c7fd38d7a615d4f9b4",
+    "file": "mazurelle-pole-vendee-ocean-2026.html",
+    "append": true
   }
 }

@@ -3141,7 +3141,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 85,67 résidence Grand Pavois Rue de Friedland 85000 La Roche sur Yon,46.67657,-1.42460,0.60,street,Rue de friedland,85000,La Roche-sur-Yon,,85191
 85,"7 bis, rue Collineau 85110 Chantonnay",46.68736,-1.04840,0.80,housenumber,Rue collineau,85110,Chantonnay,,85051
 85,"7, rue Flandres Dunkerque 85000 La Roche-sur-Yon",46.66250,-1.42918,0.89,housenumber,Rue des flandres dunkerque,85000,La Roche-sur-Yon,,85191
+85,Boulevard Guérin 85300 Challans,46.84729,-1.87163,0.96,street,Boulevard guérin,85300,Challans,,85047
+85,"Centre Hospitalier Georges Mazurelle, 85000 La Roche-sur-Yon",46.64575,-1.42023,0.68,street,Rue georges mazurelle,85000,La Roche-sur-Yon,,85191
 85,Chemin du Bel Air 85500 Les Herbiers,46.87508,-1.01245,0.86,street,Chemin de Bel Air,85500,Les Herbiers,,85109
+85,"EPSM Georges Mazurelle, La Roche-sur-Yon",46.64575,-1.42023,0.81,street,Rue georges mazurelle,85000,La Roche-sur-Yon,,85191
 85,"Espace Grain de Sel, 18 rue de la Poste, 85330 Noirmoutier-en-l'Île",47.00393,-2.24656,0.95,housenumber,Rue de la Poste,85330,Noirmoutier-en-l'Île,,85163
 85,"Espace Madeleine Brès, 1, impasse Ambroise Paré, 85190 Aizenay",46.74153,-1.61232,0.96,housenumber,Impasse Ambroise Paré,85190,Aizenay,,85003
 85,Les Tamaris-1er étage 6 Boulevard Laplace 85100 LES SABLES D’ OLONNE,46.49329,-1.76857,0.67,housenumber,Boulevard Laplace,85100,Les Sables-d'Olonne,Les Sables d'olonne,85194
