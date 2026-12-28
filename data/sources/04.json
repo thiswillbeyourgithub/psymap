@@ -78,5 +78,55 @@
     "pinned": "archive",
     "sha256": "6d28bbb67998ee938c7aff9ab80bcce5505f3169c49757f254b7adbbcb4dab3b",
     "file": "ght04-carte-pedopsychiatrie-2026.pdf"
+  },
+  "ght04-cmp-barcelonnette": {
+    "note": "Live GHT 04 page of the Barcelonnette adult CMP (CH de Digne, Secteur Nord), undated: 9 avenue de Nice, 07 72 25 67 12. The 2025 ARS guide still gives the local hospital, 8 rue Maurin. No Wayback capture.",
+    "name": "Page « Psychiatrie générale du secteur Nord : CMP Barcelonnette », site du GHT des Alpes-de-Haute-Provence, consultée en décembre 2026",
+    "title": "GHT 04, CMP Barcelonnette",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-nord-cmp-barcelonnette/",
+    "archive_pending": true,
+    "sha256": "ede3b64eedd9bc94a127ac2a48785d9e59c69e0e44eed7a79f0b6c695c9035c0",
+    "file": "ght04-cmp-barcelonnette-2026.html"
+  },
+  "ght04-cmp-saint-auban": {
+    "note": "Live GHT 04 page of the Saint-Auban adult CMP (CH de Digne, Secteur Nord), undated: « 24, cours Pechery, 04160 Saint-Auban » (cours Péchiney), 04 92 64 38 69. The 2025 ARS guide prints 28 cours Pechiney with the Sisteron postcode 04600. No Wayback capture.",
+    "name": "Page « Psychiatrie générale du secteur Nord : CMP Saint-Auban », site du GHT des Alpes-de-Haute-Provence, consultée en décembre 2026",
+    "title": "GHT 04, CMP Saint-Auban",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-nord-cmp-saint-auban/",
+    "archive_pending": true,
+    "sha256": "f4e6b3466f84b16e680fe6a59a5a2f9853acead813e67aea47fb74048dd9a0b7",
+    "file": "ght04-cmp-saint-auban-2026.html"
+  },
+  "ght04-villa-verte": {
+    "note": "Live GHT 04 page of VillaVerte, the Forcalquier adult CMP (CH de Digne, Secteur Sud; its psychiatrist card says « CMP Forcalquier »), undated: 1 avenue du Docteur Casimir Caire, 04 92 30 13 86. The 2025 ARS guide prints « 7061, rue du Dr Casimir Caire ». No Wayback capture.",
+    "name": "Page « Psychiatrie générale du secteur Sud : VillaVerte », site du GHT des Alpes-de-Haute-Provence, consultée en décembre 2026",
+    "title": "GHT 04, VillaVerte",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-sud-villa-verte/",
+    "archive_pending": true,
+    "sha256": "dc856f4cafc2b9a63f8e1da6652043cd31f16c31ce3019ac3b7abc23f4fd8a80",
+    "file": "ght04-villa-verte-2026.html"
+  },
+  "ght04-cmp-oraison": {
+    "note": "Live GHT 04 page of the Oraison adult CMP (CH de Digne, Secteur Sud), undated: rue Elie Louis Julien, 04 92 30 13 98. The 2025 ARS guide gives 766 chemin du Bac. No Wayback capture.",
+    "name": "Page « Psychiatrie générale du secteur Sud : CMP Oraison », site du GHT des Alpes-de-Haute-Provence, consultée en décembre 2026",
+    "title": "GHT 04, CMP Oraison",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-sud-cmp-oraison/",
+    "archive_pending": true,
+    "sha256": "04df2d137016f81d890ccd05e79586c9d10599568de35d40ec5327875e5392a3",
+    "file": "ght04-cmp-oraison-2026.html"
+  },
+  "ght04-pole-riez": {
+    "note": "Live GHT 04 page of the Pôle Médico Technique de Riez, the Riez adult CMP (CH de Digne, Secteur Sud; its psychiatrist card gives « CMP Riez : 04 86 72 11 70 »), undated: place Emile Bouteuil, appointments 07 76 86 50 30. The 2025 ARS guide gives 55 allées Louis Gardiol. No Wayback capture.",
+    "name": "Page « Psychiatrie générale du secteur Sud : Pôle Médico Technique de Riez », site du GHT des Alpes-de-Haute-Provence, consultée en décembre 2026",
+    "title": "GHT 04, Pôle Médico Technique de Riez",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ght04.fr/consultations/psychiatrie-generale-du-secteur-sud-pole-medico-technique-de-riez/",
+    "archive_pending": true,
+    "sha256": "8d52b04e70582b949dac99cd7f34485bf58c9c6f6028c4d241c0c9d31ced683c",
+    "file": "ght04-pole-riez-2026.html"
   }
 }

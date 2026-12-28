@@ -83,26 +83,26 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 03,"rue Bintot, 03200 Vichy",46.12853,3.42175,0.97,street,Rue Bintot,03200,Vichy,,03310
 03,"rue Denis Papin, 03000 Moulins",46.56512,3.34140,0.96,street,Rue Denis Papin,03000,Moulins,,03190
 03,"rue Roger Degoulange, 03250 Le Mayet-de-Montagne",46.07129,3.66434,0.95,street,Rue Roger Dégoulange,03250,Le Mayet-de-Montagne,,03165
+04,"1 avenue du Docteur Casimir Caire, 04300 Forcalquier",43.96082,5.77737,0.92,street,Avenue du Docteur Casimir Caire,04300,Forcalquier,,04088
 04,"118, rue des Plantiers, MANOSQUE 04100",43.82298,5.78418,0.91,housenumber,Rue des Plantiers,04100,Manosque,,04112
 04,"15, rue Alphonse Richard, DIGNE-LES-BAINS, 04000",44.09479,6.23390,0.90,street,Rue Alphonse Richard,04000,Digne-les-Bains,,04070
-04,"28, Cours Pechiney, SAINT-AUBAN, 04600",44.07176,5.99400,0.68,housenumber,Cours Péchiney,04600,Château-Arnoux-Saint-Auban,,04049
+04,24 cours Péchiney 04160 Château-Arnoux-Saint-Auban,44.07179,5.99385,0.89,housenumber,Cours Péchiney,04600,Château-Arnoux-Saint-Auban,,04049
 04,"30, rue Ampère Zone Industrielle St Joseph, MANOSQUE, 04100",43.82471,5.79889,0.44,street,Rue Ampère,04100,Manosque,,04112
 04,"359, avenue Frédéric Mistral, MANOSQUE, 04100",43.82215,5.78778,0.97,housenumber,Avenue Frédéric Mistral,04100,Manosque,,04112
 04,"55, allées Louis Gardiol RIEZ, 04500",43.81760,6.09109,0.96,housenumber,Allées Louis Gardiol,04500,Riez,,04166
-04,"55, allées Louis Gardiol, RIEZ, 04500",43.81760,6.09109,0.96,housenumber,Allées Louis Gardiol,04500,Riez,,04166
 04,"698, avenue Georges Pompidou, MANOSQUE, 04100",43.82654,5.78221,0.97,housenumber,Avenue Georges Pompidou,04100,Manosque,,04112
-04,"7061, rue du Dr Casimir Caire, FORCALQUIER, 04300",43.96082,5.77737,0.67,street,Avenue du Docteur Casimir Caire,04300,Forcalquier,,04088
-04,"766, chemin du Bac, ORAISON, 04700",43.92245,5.91141,0.96,housenumber,Chemin du Bac,04700,Oraison,,04143
 04,"83, boulevard Victor Hugo, DIGNE-LES-BAINS, 04000",44.10005,6.23154,0.97,housenumber,Boulevard Victor Hugo,04000,Digne-les-Bains,,04070
+04,"9 avenue de Nice, 04400 Barcelonnette",44.38510,6.64914,0.95,housenumber,Avenue de Nice,04400,Barcelonnette,,04019
 04,Banon,44.02718,5.63962,0.94,municipality,,04150,Banon,,04018
 04,"Boulevard des Tilleuls, LES MÉES, 04190",44.03042,5.97776,0.96,street,Boulevard des Tilleuls,04190,Les Mées,,04116
 04,"EHPAD SRR Korian le Verdon, route de Riez, GRÉOUX-LES-BAINS, 04800",43.75725,5.91135,0.95,street,Route de Riez,04800,Gréoux-les-Bains,,04094
-04,"Hôpital local, 8, rue Maurin, BARCELONNETTE, 04400",44.38750,6.64954,0.95,housenumber,Rue Maurin,04400,Barcelonnette,,04019
 04,Impasse de la Reine-Jeanne 04160 Château-Arnoux-Saint-Auban,44.09915,6.01142,0.95,street,Impasse de la Reine-Jeanne,04160,Château-Arnoux-Saint-Auban,,04049
 04,Impasse des Cordeliers 04300 Forcalquier,43.95947,5.78316,0.95,street,Impasse des Cordeliers,04300,Forcalquier,,04088
 04,Oraison,43.90067,5.91554,0.94,municipality,,04700,Oraison,,04143
 04,Place Aimé Aillaud 04180 Villeneuve,43.89408,5.86071,0.95,street,Place Aimé Aillaud,04180,Villeneuve,,04242
+04,"Place Emile Bouteuil, 04500 Riez",43.81885,6.09098,0.95,street,Place Emile Bouteuil,04500,Riez,,04166
 04,Place de Verdun 04170 Saint-André-les-Alpes,43.96709,6.50821,0.95,street,Place de Verdun,04170,Saint-André-les-Alpes,,04173
+04,"Rue Elie Louis Julien , 04700 Oraison",43.91621,5.91998,0.96,street,Rue Elie Louis Julien,04700,Oraison,,04143
 04,"Rue de l'Ancienne Maternité, Site Romieu, DIGNE-LES-BAINS, 04000",,,0.00,,,,,,
 04,"Rue de l'Eden, Le Manuesca, 3e étage, MANOSQUE, 04100",43.83164,5.78431,0.67,street,Rue de l'Eden,04100,Manosque,,04112
 04,Rue du 11 Novembre 04120 Castellane,43.84679,6.51136,0.95,street,Rue du 11 Novembre,04120,Castellane,,04039
