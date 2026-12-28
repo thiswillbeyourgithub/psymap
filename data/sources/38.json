@@ -691,5 +691,38 @@
     "sha256": "56fbe68ea1670ec4f0ca6a8f8efd759e251680d8ff07ce16aa2f53a495378c56",
     "file": "chai-cattg-coublevie-2026.html",
     "keep_finess": true
+  },
+  "chai-unite-gaia": {
+    "note": "CH Alpes-Isère page of the Gaïa full-time unit, « rattachée au Pôle hospitalo-universitaire Sud ». The PHU Sud page (https://ch-alpes-isere.fr/pole-hospitalo-universitaire-sud/) says the pole covers « 4 secteurs (G04, G05, G06, G07) » and lists « HC Gaïa », so the unit goes on 38G04-38G07. Appended to the sectors' structures.",
+    "name": "Page « Unité Gaïa, Pôle hospitalo-universitaire Sud », site du Centre hospitalier Alpes-Isère, consultée en décembre 2026",
+    "title": "CH Alpes-Isère, unité Gaïa",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-alpes-isere.fr/unite-de-soins/unite-gaia-pole-hospitalo-universitaire-sud/",
+    "archive_pending": true,
+    "sha256": "0d747692620f46e118943cee4588a283505e395d1ded5b642667c49585029edc",
+    "file": "chai-unite-gaia-2026.html",
+    "append": true
+  },
+  "chai-unite-helios": {
+    "note": "CH Alpes-Isère page of the Hélios full-time unit, « rattachée au Pôle hospitalo-universitaire Sud ». The PHU Sud page (https://ch-alpes-isere.fr/pole-hospitalo-universitaire-sud/) says the pole covers « 4 secteurs (G04, G05, G06, G07) » and lists « HC Hélios », so the unit goes on 38G04-38G07. Appended to the sectors' structures.",
+    "name": "Page « Unité Hélios, Pôle hospitalo-universitaire Sud », site du Centre hospitalier Alpes-Isère, consultée en décembre 2026",
+    "title": "CH Alpes-Isère, unité Hélios",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-alpes-isere.fr/unite-de-soins/unite-helios-pole-hospitalo-universitaire-sud/",
+    "archive_pending": true,
+    "sha256": "aaaac76e00c176eb3b21efcfdc3538d367286f63a09a7240252a374da099c620",
+    "file": "chai-unite-helios-2026.html",
+    "append": true
+  },
+  "fondation-boissel-esm-contact": {
+    "note": "ESM Portes de l'Isère (Fondation Boissel) contact page: each « Hospitalisation complète » block is tagged with its sector code (38G11 Hortensias, 38G12 Gentianes, 38G13 Bleuets, 38G14 and 38G15 site de Vienne, with « Unités U14 04 74 19 41 80 · U15 04 74 19 41 70 »). The intersector Airelles unit is left out. Appended to the sectors' structures.",
+    "name": "Page « Contact », site de l'ESM Portes de l'Isère (Fondation Boissel), consultée en décembre 2026",
+    "title": "ESM Portes de l'Isère, contact",
+    "edition": "consultée en décembre 2026",
+    "url": "https://esm.fondation-boissel.fr/contact/",
+    "archive_pending": true,
+    "sha256": "60989d82c71af7ae632399bf85e233add0f6a47008e8d7bf64bae5f61155a20c",
+    "file": "fondation-boissel-esm-contact-2026.html",
+    "append": true
   }
 }

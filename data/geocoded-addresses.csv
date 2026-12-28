@@ -1095,6 +1095,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"10, avenue du Grand Tissage, 38300 Bourgoin-Jallieu",45.59101,5.27533,0.96,housenumber,Avenue du Grand Tissage,38300,Bourgoin-Jallieu,,38053
 38,"10, rue Stalingrad, 38430 Moirans",45.32650,5.56699,0.79,street,Rue de Stalingrad,38430,Moirans,,38239
 38,"10, rue du Breuil, 38450 Vif",45.05461,5.66603,0.96,housenumber,Rue du Breuil,38450,Vif,,38545
+38,"100 avenue du Médipôle, 38300 Bourgoin-Jallieu",45.59919,5.24712,0.96,housenumber,Avenue du Médipôle,38300,Bourgoin-Jallieu,,38053
 38,"118 rue des Ifs, 38500 Coublevie",45.35263,5.61298,0.95,housenumber,Rue des Ifs,38500,Coublevie,,38133
 38,"12 rue du Polygone, 38450 Vif",45.05856,5.66873,0.96,housenumber,Rue du Polygone,38450,Vif,,38545
 38,"13 bis, rue de la Charite, 38200 Vienne",45.52536,4.87677,0.89,housenumber,Rue de la Charité,38200,Vienne,,38544
@@ -1118,6 +1119,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"270 chemin des Reys, 38380 Saint-Laurent-du-Pont",45.38782,5.74178,0.96,housenumber,Chemin des Reys,38380,Saint-Laurent-du-Pont,,38412
 38,"276, rue de Belledonne, 38520 Le Bourg-d'Oisans",45.05932,6.03089,0.95,housenumber,Rue de Belledonne,38520,Le Bourg-d'Oisans,,38052
 38,"3 avenue Charles-Gabriel Pravaz, 38480 Pont-de-Beauvoisin",45.53505,5.67081,0.81,housenumber,Av Dr Charles Gabriel Pravaz,38480,Le Pont-de-Beauvoisin,,38315
+38,3 rue de la Gare 38120 Saint-Égrève,45.23444,5.67547,0.96,housenumber,rue de la gare,38120,Saint-Égrève,,38382
 38,"3 rue de la gare, 38120 Saint-Égrève",45.23444,5.67547,0.96,housenumber,rue de la gare,38120,Saint-Égrève,,38382
 38,"3 rue du Marché Vieux, 38460 Crémieu",45.72644,5.25390,0.96,housenumber,Rue du Marché Vieux,38460,Crémieu,,38138
 38,"3, rue de la Gare, 38120 Saint-Égrève",45.23444,5.67547,0.96,housenumber,rue de la gare,38120,Saint-Égrève,,38382
@@ -1158,6 +1160,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 38,"96 rue Sadi Carnot, 38140 Rives",45.35137,5.50116,0.96,housenumber,Rue Sadi Carnot,38140,Rives,,38337
 38,"Boulevard Michel Servet, 38200 Vienne",45.51831,4.86892,0.96,street,Boulevard Michel Servet,38200,Vienne,,38544
 38,Boulevard de la Chantourne 38700 La Tronche,45.19788,5.74916,0.96,street,Boulevard de la Chantourne,38700,La Tronche,,38516
+38,"Montée du Docteur Chapuis, CS 50128, 38217 Vienne Cedex",45.53237,4.87648,0.60,street,Montée du Dr Maurice Chapuis,38200,Vienne,,38544
 38,"Pôle Santé, 19 rue Centrale, 38230 Pont-de-Chéruy",45.75106,5.17355,0.96,housenumber,Rue Centrale,38230,Pont-de-Chéruy,,38316
 38,"Rue des Frères Lumière, 38200 Vienne",45.51241,4.91726,0.95,street,Rue des Frères Lumière,38200,Vienne,,38544
 38,"Rue des Frères Lumière, ZA du Château Malissol, 38200 Vienne",45.51241,4.91726,0.59,street,Rue des Frères Lumière,38200,Vienne,,38544
