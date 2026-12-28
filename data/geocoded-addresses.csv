@@ -1346,6 +1346,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 47,"Impasse de la Goulfie, 47000 Agen",44.19277,0.63626,0.95,street,Impasse de la Goulfie,47000,Agen,,47001
 47,"MSP 2, 14A, rue des Abeilles 47700 CASTELJALOUX",44.31300,0.07913,0.83,housenumber,Rue des Abeilles,47700,Casteljaloux,,47052
 47,Maison de Santé Pluri-professionnelle Rue Henri CAILLAVET 47800 MIRAMONT DE GUYENNE,44.59981,0.35554,0.52,street,Rue Henri Caillavet,47800,Miramont-de-Guyenne,,47168
+47,"Route de la Candélie, 47480 Pont-du-Casse",44.23223,0.66112,0.95,street,Route de la Candelie,47480,Pont-du-Casse,,47209
 48,"10, boulevard Charles de Gaulle, 48300 Langogne",44.72667,3.85591,0.96,housenumber,Boulevard Charles de Gaulle,48300,Langogne,,48080
 48,"11, boulevard Charles de Gaulle, 48300 Langogne",44.72646,3.85614,0.96,housenumber,Boulevard Charles de Gaulle,48300,Langogne,,48080
 48,"15, rue du Pre Vival, 48000 Mende",44.51957,3.50093,0.96,housenumber,Rue du Pré Vival,48000,Mende,,48095

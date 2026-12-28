@@ -101,5 +101,16 @@
     "archive_pending": true,
     "sha256": "c6fb7bcafc4d1abe5e64406136bf5658c48d6805e7987872167d5f5dd85423b5",
     "file": "chd-candelie-projet-2022.pdf"
+  },
+  "ch-candelie-unites-hospitalisation-complete": {
+    "note": "CHD La Candélie page « Unités d'hospitalisation complète » as of December 2026: it lists the adult full-time units by pole with their phones (Camille Claudel and Lautréamont for the pôle Agen Albret, which the 2022-2027 projet d'établissement calls the pole of sector 47G02); the units of the other adult poles are left out because the projet's sector codes for them differ from the repo's.",
+    "name": "Page « Unités d'hospitalisation complète », CHD La Candélie, consultée en décembre 2026",
+    "title": "CHD La Candélie, unités d'hospitalisation complète",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-candelie.fr/patients-et-proches/hospitalisation/unite-hospitalisation-complete",
+    "archive_pending": true,
+    "sha256": "ae17e59f7ac4fb49a8b241f7bddac02f6889b4da5cf99fd9322a3c2708fdd85c",
+    "file": "ch-candelie-unites-hospitalisation-complete-2026.html",
+    "append": true
   }
 }
