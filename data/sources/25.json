@@ -121,5 +121,49 @@
     "pinned": "archive",
     "sha256": "7b3e592a3ee4e41262808a4bdeeb5af86cf2a9fcc4c0d8e3c7280c743d441147",
     "file": "ch-novillars-guide-2025.pdf"
+  },
+  "ch-novillars-unite-eole": {
+    "note": "CH de Novillars page of the EOLE admission unit: sectorised unit « relevant du Pôle B », and the repo maps pôle B to 25G02 (ch-novillars-guide-2025 commune annex), so it goes on 25G02 with its phone and the hospital address. Appended to the sector's structures.",
+    "name": "Page « Unité EOLE », site du Centre hospitalier de Novillars, consultée en décembre 2026",
+    "title": "CH de Novillars, unité EOLE",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-novillars.fr/offre-de-soins/s-17/unite-eole/",
+    "archive_pending": true,
+    "sha256": "4b327dfa3fbc1f172065cfd8ee60b7f2995eb7d803b7e4c8a8710403b1ed416e",
+    "file": "ch-novillars-unite-eole-2026.html",
+    "append": true
+  },
+  "ch-novillars-unite-cyclades": {
+    "note": "CH de Novillars page of the CYCLADES admission unit: intersector unit « relevant du Pôle B » (pôle B = 25G02 in the repo); the page does not say which other sectors it takes, so it only goes on 25G02. Appended to the sector's structures.",
+    "name": "Page « Unité CYCLADES », site du Centre hospitalier de Novillars, consultée en décembre 2026",
+    "title": "CH de Novillars, unité CYCLADES",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-novillars.fr/offre-de-soins/s-16/unite-cyclades/",
+    "archive_pending": true,
+    "sha256": "7d41de95f7e6e6c6d59e7d404b8e6ebe25faad2626173cf65659e76cfc55dc06",
+    "file": "ch-novillars-unite-cyclades-2026.html",
+    "append": true
+  },
+  "ch-novillars-unite-magnolia": {
+    "note": "CH de Novillars page of the MAGNOLIA unit: « Structure d'admission du Pôle C », sectorised, and the repo maps pôle C to 25G03, so it goes on 25G03. The unit block gives no street, the address is the hospital one in the page footer. Appended to the sector's structures.",
+    "name": "Page « Unité MAGNOLIA », site du Centre hospitalier de Novillars, consultée en décembre 2026",
+    "title": "CH de Novillars, unité MAGNOLIA",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-novillars.fr/offre-de-soins/s-26/unite-magnolia/",
+    "archive_pending": true,
+    "sha256": "e2589d80f0b12472e00159c0ce77e330b83f0dbfb73eb750819cd8110cbe8fb3",
+    "file": "ch-novillars-unite-magnolia-2026.html",
+    "append": true
+  },
+  "ch-novillars-espace-accueil-ado": {
+    "note": "CH de Novillars page of the Espace Accueil Adolescent at the CHU Saint-Jacques: 7-bed full-time adolescent unit for « résidant dans le département du Doubs », so it goes on both Doubs child sectors 25I01 and 25I02. Appended to the sectors' structures.",
+    "name": "Page « Espace Accueil Adolescent », site du Centre hospitalier de Novillars, consultée en décembre 2026",
+    "title": "CH de Novillars, Espace Accueil Adolescent",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-novillars.fr/offre-de-soins/s-41/espace-accueil-adolescent/",
+    "archive_pending": true,
+    "sha256": "2e55367a294377273d53f4ee50d799017ed0c4899e9b53bed48fc9f6dda08d2d",
+    "file": "ch-novillars-espace-accueil-ado-2026.html",
+    "append": true
   }
 }
