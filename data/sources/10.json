@@ -162,5 +162,60 @@
     "pinned": "archive",
     "sha256": "093cedec1d1b5091163868ebacb5e77a302eb4c02569257fe5682292a3db668e",
     "file": "epsm-aube-livret-2025.pdf"
+  },
+  "epsm-aube-up72": {
+    "note": "Web page (transcribed_cmps.py): the Unité Psychiatrique de 72H (UP 72) unit of the EPSM de l'Aube, very short hospitalisation (72 hours at most) of adults. Phone: secretariat. The EPSMA livret d'accueil of February 2025 (source epsm-aube-livret-2025, p4) says the adult pole has eight hospitalisation units receiving the patients of the whole department, so the unit is common to 10G01 to 10G04. Appended to the sectors' structures.",
+    "name": "Page « Unité Psychiatrique de 72H (UP 72) » de l'EPSM de l'Aube, consultée en décembre 2026",
+    "title": "EPSM Aube, Unité Psychiatrique de 72H (UP 72)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/unite-psychiatrique-de-72h-72/",
+    "archive_pending": true,
+    "sha256": "ce79aad52ab289af9c2f316c5b5fc74f6cd700b0a1af3221c669dfcd5e9d0391",
+    "file": "epsm-aube-up72-2026.html",
+    "append": true
+  },
+  "epsm-aube-uspa": {
+    "note": "Web page (transcribed_cmps.py): the Unité de Soins Psychiatriques Aigus (USPA) unit of the EPSM de l'Aube, 15 beds of short hospitalisation of adults. Phone: secretariat. The EPSMA livret d'accueil of February 2025 (source epsm-aube-livret-2025, p4) says the adult pole has eight hospitalisation units receiving the patients of the whole department, so the unit is common to 10G01 to 10G04. Appended to the sectors' structures.",
+    "name": "Page « Unité de Soins Psychiatriques Aigus (USPA) » de l'EPSM de l'Aube, consultée en décembre 2026",
+    "title": "EPSM Aube, Unité de Soins Psychiatriques Aigus (USPA)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/uspa/",
+    "archive_pending": true,
+    "sha256": "cecd78dc1ab9f8a1d5bd16452dcbdc93b2d09ea3052614224c4dd59ab8b4518a",
+    "file": "epsm-aube-uspa-2026.html",
+    "append": true
+  },
+  "epsm-aube-ellipses": {
+    "note": "Web page (transcribed_cmps.py): the Les Ellipses unit of the EPSM de l'Aube, admission unit for adults (short hospitalisation). Phone: secretariat. The EPSMA livret d'accueil of February 2025 (source epsm-aube-livret-2025, p4) says the adult pole has eight hospitalisation units receiving the patients of the whole department, so the unit is common to 10G01 to 10G04. Appended to the sectors' structures.",
+    "name": "Page « Les Ellipses » de l'EPSM de l'Aube, consultée en décembre 2026",
+    "title": "EPSM Aube, Les Ellipses",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/les-ellipses/",
+    "archive_pending": true,
+    "sha256": "27c4ee26a0d95ea3324dbf6059f59f52575a87197882b44701cbc409efd6ff98",
+    "file": "epsm-aube-ellipses-2026.html",
+    "append": true
+  },
+  "epsm-aube-meridiens": {
+    "note": "Web page (transcribed_cmps.py): the Les Méridiens unit of the EPSM de l'Aube, prolonged hospitalisation of patients under 65. Phone: secretariat. The EPSMA livret d'accueil of February 2025 (source epsm-aube-livret-2025, p4) says the adult pole has eight hospitalisation units receiving the patients of the whole department, so the unit is common to 10G01 to 10G04. Appended to the sectors' structures.",
+    "name": "Page « Les Méridiens » de l'EPSM de l'Aube, consultée en décembre 2026",
+    "title": "EPSM Aube, Les Méridiens",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/les-meridiens/",
+    "archive_pending": true,
+    "sha256": "bd1d56df2b3b4790f7a0f359e256c3811e4998aea8325846d63b6d61cedc330a",
+    "file": "epsm-aube-meridiens-2026.html",
+    "append": true
+  },
+  "epsm-aube-uhm-2025": {
+    "note": "Leaflet of the Unité d'Hospitalisation pour Mineurs « La Station » of the EPSM de l'Aube (March 2025). Page 1: address and secretariat phone. Page 2: the unit receives all the minors of the department needing full-time care, so it is common to the child sectors 10I01, 10I02 and 10I12. Appended to the sectors' structures.",
+    "name": "Dépliant « Unité d'Hospitalisation pour Mineurs (UHM) \"La Station\" » de l'EPSM de l'Aube, mars 2025",
+    "title": "EPSM Aube, UHM La Station",
+    "edition": "mars 2025",
+    "url": "https://www.epsm-aube.fr/sites/epsma/files/EPSMA-D%C3%A9pliant%20-%20UHM%20-%20Mars%202025.pdf",
+    "archive_pending": true,
+    "sha256": "c9d6afbd8201570fa8dec8d1ad465f27566b793196b788aa98c12da6639495d9",
+    "file": "epsm-aube-uhm-2025.pdf",
+    "append": true
   }
 }

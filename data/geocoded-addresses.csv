@@ -221,11 +221,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 10,"11, place de la Republique, 10500 Brienne-le-Château",48.39240,4.52856,0.95,housenumber,Place de la Republique,10500,Brienne-le-Château,,10064
 10,"2 rue Gaston Cheq, 10200 Bar-sur-Aube",48.23129,4.71497,0.96,housenumber,Rue Gaston Cheq,10200,Bar-sur-Aube,,10033
 10,"27 rue des Champs Elysées, 10100 Romilly-Sur-Seine",48.51816,3.72334,0.96,housenumber,Rue des Champs Élysées,10100,Romilly-sur-Seine,,10323
+10,"3 avenue de Bauffremont, 10500 Brienne-le-Château",48.39165,4.52069,0.94,housenumber,Avenue de Bauffremont,10500,Brienne-le-Château,,10064
 10,"32 rue Alexandre Hugot, 10500 Brienne-la-Vieille",48.37221,4.53019,0.95,housenumber,Rue Alexandre Hugot,10500,Brienne-la-Vieille,,10063
 10,"34 rue de la paix, 10000 Troyes",48.30177,4.06942,0.98,housenumber,Rue de la Paix,10000,Troyes,,10387
 10,"36 avenue Pasteur, 10000 Troyes",48.29965,4.06564,0.98,housenumber,Avenue Pasteur,10000,Troyes,,10387
+10,"37, rue de la Marne, 10000 Troyes",48.27734,4.07131,0.97,housenumber,Rue de la Marne,10000,Troyes,,10387
 10,"4 rue du Stade, 10110 Bar-sur-Seine",48.11972,4.37461,0.96,housenumber,Rue Du Stade,10110,Bar-sur-Seine,,10034
 10,"5 rue Fort Chevreuse (Entrée par le 19/21 avenue Pasteur), 10000 Troyes",48.29968,4.06524,0.89,housenumber,Rue du Fort Chevreuse,10000,Troyes,,10387
+10,"5 rue Raymond Burgard, 10000 Troyes",48.27562,4.06922,0.96,housenumber,Rue Raymond Burgard,10000,Troyes,,10387
 10,"77 rue de Preize, 10000 Troyes",48.30482,4.07079,0.98,housenumber,Rue de Preize,10000,Troyes,,10387
 10,"9 bis Place de l’Eglise, 10110 Bar-sur-Seine",48.11520,4.37478,0.82,street,Place De L Eglise,10110,Bar-sur-Seine,,10034
 10,"90 Avenue Pasteur, 10000 Troyes",48.30227,4.06347,0.98,housenumber,Avenue Pasteur,10000,Troyes,,10387
