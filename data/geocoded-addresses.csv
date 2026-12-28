@@ -1674,6 +1674,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"967 av de Rosendaël, J. Callache, 59385 Dunkerque Cedex 1",51.03850,2.39914,0.61,housenumber,Avenue de Rosendaël Jacques Collache,59240,Dunkerque,Dunkerque,59183
 59,"Allée du Bois de l'Hôpital, 59113 Seclin",50.54738,3.01886,0.73,street,Chemin du Bois de l’Hopital,59113,Seclin,,59560
 59,"Avenue Aristide Briand, 59280 Armentières",50.68900,2.88345,0.96,street,Avenue Aristide Briand,59280,Armentières,,59017
+59,"Avenue Désandrouin CS 50479, 59322 Valenciennes Cedex",50.36131,3.49538,0.84,street,Avenue Desandrouin,59300,Valenciennes,,59606
 59,"Bâtiment des USN, 104 rue du Général Leclerc, 59280 Armentières",50.68359,2.88859,0.97,housenumber,Rue du General Leclerc,59280,Armentières,,59017
 59,"Château Leroux, 272 rue Jean-Jaurès, 59264 Onnaing",50.38666,3.60105,0.97,housenumber,Rue Jean Jaurès,59264,Onnaing,,59447
 59,Route de Cambrai 59187 Dechy,50.33788,3.09924,0.95,street,Route de Cambrai,59187,Dechy,,59170

@@ -430,5 +430,16 @@
     "sha256": "6c5b311f3d041d3bfeeb1c0dd11eead9084fd439d70f5b3f1f1b494d69ec7496",
     "file": "ch-saint-amand-psychiatrie-hospitalisation-2026.html",
     "append": true
+  },
+  "ch-valenciennes-psychiatrie-adulte": {
+    "note": "Nord, CH de Valenciennes adult psychiatry service page as of December 2026: the service gathers the chiefs of sectors 59G30, 59G31 and 59G32 and lists the units of its inpatient centre Constance Pascal (on the main hospital site, address in the page footer, no unit phone). Rehabilitation and prolonged-care units are skipped.",
+    "name": "Page « Psychiatrie adulte », CH de Valenciennes, consultée en décembre 2026",
+    "title": "CH de Valenciennes, psychiatrie adulte, Centre de soins psychiatriques Constance Pascal",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-valenciennes.fr/services/psychiatrie-adulte/",
+    "archive_pending": true,
+    "sha256": "d4155aa428df935c27a03c4be701846c2dbdb71b268ed05ecca8fa78d74f8a71",
+    "file": "ch-valenciennes-psychiatrie-adulte-2026.html",
+    "append": true
   }
 }
