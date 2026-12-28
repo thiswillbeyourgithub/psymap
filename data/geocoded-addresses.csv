@@ -1433,9 +1433,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 50,"5 rue des Bouvreuils, 50340 Les Pieux",49.50912,-1.81491,0.96,housenumber,Rue des Bouvreuils,50340,Les Pieux,,50402
 50,"61, rue de la Liberation, 50240 Saint-James",48.52240,-1.32347,0.97,housenumber,Rue de la Libération,50240,Saint-James,Saint-James,50487
 50,"62 rue de Caugé, Pontorson",48.55670,-1.49387,0.52,housenumber,Rue de Caugé - Boucey - Pontorson 50170 Pontorson,50170,Pontorson,Pontorson,50410
+50,"65 Rue de Baltimore, 50000 Saint-Lô",49.11077,-1.09647,0.96,housenumber,Rue de Baltimore,50000,Saint-Lô,,50502
 50,"65 rue de Baltimore, 50008 Saint-Lô",49.11077,-1.09647,0.86,housenumber,Rue de Baltimore,50000,Saint-Lô,,50502
 50,"67 rue des écoles, 50210 Cerisy-la-Salle",49.02794,-1.27143,0.96,housenumber,Rue des Ecoles,50210,Cerisy-la-Salle,,50111
 50,"68, route du Havre de la Vanlée, 50290 Bricqueville-sur-Mer",48.91434,-1.53862,0.96,housenumber,Route du Havre de la Vanlee,50290,Bricqueville-sur-Mer,,50085
+50,"7 chaussée de Villecherel, 50170 Pontorson",48.55229,-1.51544,0.89,housenumber,Chaussée de Ville-Chérel 50170 Pontorson,50170,Pontorson,Pontorson,50410
 50,"70, rue de Mortain, 50600 Saint-Hilaire-du-Harcouët",48.57919,-1.09248,0.97,housenumber,Rue de Mortain,50600,Saint-Hilaire-du-Harcouët,Saint-Hilaire-du-Harcouët,50484
 50,"76 bld Mendès-France, 50100 CHERBOURG-EN-COTENTIN",49.63445,-1.62624,0.73,housenumber,boulevard pierre mendès france,50100,Cherbourg-en-Cotentin,Cherbourg-Octeville,50129
 50,"9, rue des Aubepines, 50250 La Haye",49.29422,-1.54030,0.70,housenumber,Chemin des Aubépines,50250,La Haye,La Haye-du-Puits,50236

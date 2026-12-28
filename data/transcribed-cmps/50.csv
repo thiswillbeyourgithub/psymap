@@ -29,3 +29,11 @@ ch-estran-psmea,1,50I03,Permanence d’accès aux soins psychiatriques de Villed
 fbs50-cmp-des-caps,0,50G02,Centre Médico-Psychologique des Caps,"5 rue des Bouvreuils, 50340 Les Pieux",02 33 52 13 21,"Page sans secteur ; secteur de la copie FINESS (500017108), qui donne le Bâtiment C et le 02 33 08 21 08."
 fbs50-cattg-charcot,0,50G02,CATTG Charcot,"3 Rue d’Alsace, 50100 Cherbourg-en-Cotentin",02 33 03 48 57,"Ancien CATTP Charcot ; page sans secteur, secteur de la copie FINESS « CATTP Charcot (50g02) » (500017249), au 80 rue des Maçons."
 fbs50-cmp-cerisy,0,50G05,Centre Médico-Psychologique Cerisy-la-Salle,"67 rue des écoles, 50210 Cerisy-la-Salle",02 33 76 73 55,"Page sans secteur ; secteur de la copie FINESS « CMP Cerisy (50g05) » (500017371), qui donne le 02 33 07 67 42."
+ch-estran-livret-psma,1,50G06,Unité d'hospitalisation Normandie rez de chaussée (admission),"7 chaussée de Villecherel, 50170 Pontorson",02 33 60 72 00,Unité commune aux secteurs 50G06 et 50G07.
+ch-estran-livret-psma,1,50G06,Unité d'hospitalisation Bretagne 1 (admission),"7 chaussée de Villecherel, 50170 Pontorson",02 33 60 72 00,Unité commune aux secteurs 50G06 et 50G07.
+ch-estran-livret-psma,1,50G06,Unité d'hospitalisation Normandie 1 (admission),"7 chaussée de Villecherel, 50170 Pontorson",02 33 60 72 00,Unité commune aux secteurs 50G06 et 50G07.
+ch-estran-livret-psma,1,50G07,Unité d'hospitalisation Normandie rez de chaussée (admission),"7 chaussée de Villecherel, 50170 Pontorson",02 33 60 72 00,Unité commune aux secteurs 50G06 et 50G07.
+ch-estran-livret-psma,1,50G07,Unité d'hospitalisation Bretagne 1 (admission),"7 chaussée de Villecherel, 50170 Pontorson",02 33 60 72 00,Unité commune aux secteurs 50G06 et 50G07.
+ch-estran-livret-psma,1,50G07,Unité d'hospitalisation Normandie 1 (admission),"7 chaussée de Villecherel, 50170 Pontorson",02 33 60 72 00,Unité commune aux secteurs 50G06 et 50G07.
+fbs50-annuaire-services,0,50I01,"Service La Parenthèse, unité d'hospitalisation programmée pour adolescents de 12 à 18 ans","65 Rue de Baltimore, 50000 Saint-Lô",,Unité commune aux secteurs 50I01 et 50I02.
+fbs50-annuaire-services,0,50I02,"Service La Parenthèse, unité d'hospitalisation programmée pour adolescents de 12 à 18 ans","65 Rue de Baltimore, 50000 Saint-Lô",,Unité commune aux secteurs 50I01 et 50I02.

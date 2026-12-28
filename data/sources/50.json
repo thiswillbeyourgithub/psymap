@@ -159,7 +159,7 @@
   },
   "ch-estran-livret-psma": {
     "doc": "ch-estran-livret-psma: transcribed_cmps.py (Manche, a leaflet).",
-    "note": "Patient booklet of the adult mental health pole (PSMA) of the CH de l'Estran, August 2026 (Wayback capture pending). Its page 22 (printed 20) lists the ambulatory units by town, without sector code: sector of their FINESS copies (50G06).",
+    "note": "Patient booklet of the adult mental health pole (PSMA) of the CH de l'Estran, August 2026 (Wayback capture pending). Its page 22 (printed 20) lists the ambulatory units by town, without sector code: sector of their FINESS copies (50G06). Its page 5 lists the 3 admission units of the Pontorson site, whose full-time units serve the whole Sud Manche, i.e. both adult sectors 50G06 and 50G07; their address and switchboard are on page 1.",
     "name": "« Livret d'accueil du patient, pôle santé mentale adultes », CH de l'Estran, août 2026",
     "title": "CH de l'Estran, Livret d'accueil du patient, pôle santé mentale adultes",
     "edition": "août 2026",
@@ -167,5 +167,16 @@
     "archive_pending": true,
     "sha256": "fd0d06c49323db8e1f45488c285c131f8c5ae074122b30b7f1a602af6c3123ca",
     "file": "ch-estran-livret-psma-2026-12.pdf"
+  },
+  "fbs50-annuaire-services": {
+    "note": "Manche, Fondation Bon Sauveur: directory of its services. Gives La Parenthèse, the foundation's only full-time unit for adolescents (12-18), at Saint-Lô, with its address and no phone. The foundation's child and adolescent pole runs both its child sectors 50I01 and 50I02. No date printed.",
+    "name": "Page « Annuaire des services », Fondation Bon Sauveur de la Manche, consultée en décembre 2026",
+    "title": "Annuaire des services",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.fbs50.fr/annuaire-des-services/",
+    "archive_pending": true,
+    "sha256": "d7133d0813d04d3844e4f6656ef921e30b6e4960ef6a2daa2ce42cf40d67cde2",
+    "file": "fbs50-annuaire-services-2026.html",
+    "append": true
   }
 }
