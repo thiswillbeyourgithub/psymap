@@ -202,6 +202,7 @@ kbd { font: inherit; font-size: 0.9em; padding: 0 0.3em; border: 1px solid curre
 .adv-row .num { width: 5rem; }
 /* Autocomplete list, under its input, over the results. */
 .ac-wrap { position: relative; }
+.q-wrap { flex: 1; min-width: 0; display: flex; }
 .ac {
   position: absolute;
   left: 0;

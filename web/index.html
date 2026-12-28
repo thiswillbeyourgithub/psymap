@@ -55,7 +55,12 @@ status bar color; theme.js keeps it equal to the page background. -->
   <div class="searchbox">
     <form id="f" role="search">
       <div class="bar">
-        <input id="q" type="search" aria-keyshortcuts="f /" disabled placeholder="Chargement…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Adresse, rue ou commune" enterkeyhint="search">
+        <!-- Completions of communes and streets (autocomplete.js, search.js
+             mainCompletions). -->
+        <div class="ac-wrap q-wrap">
+          <input id="q" type="search" aria-keyshortcuts="f /" disabled placeholder="Chargement…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Adresse, rue ou commune" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ac-q">
+          <ul id="ac-q" class="ac" role="listbox" hidden></ul>
+        </div>
         <button id="clear" type="button" aria-label="Effacer">×</button>
         <!-- Back to top lives here, not in the top bar: the top bar scrolls
              away while this search block stays pinned (style.css .searchbox). -->
@@ -169,6 +174,7 @@ status bar color; theme.js keeps it equal to the page background. -->
     <h2 id="keys-title">Raccourcis clavier</h2>
     <dl class="keys">
       <dt><kbd>f</kbd> ou <kbd>/</kbd></dt><dd>Placer le curseur dans la recherche</dd>
+      <dt><kbd>↓</kbd> <kbd>↑</kbd> dans la recherche</dt><dd>Parcourir les suggestions de communes et de rues, <kbd>Entrée</kbd> pour en choisir une (sans suggestion choisie, <kbd>Entrée</kbd> cherche ce qui est tapé)</dd>
       <dt><kbd>Tab</kbd> depuis la recherche</dt><dd>Aller aux résultats, ou directement aux structures s'il n'y a qu'un résultat</dd>
       <dt><kbd>↑</kbd> <kbd>↓</kbd></dt><dd>Résultat ou structure précédent / suivant</dd>
       <dt><kbd>→</kbd> <kbd>←</kbd></dt><dd>Passer d'un résultat à ses structures, et revenir</dd>
@@ -177,7 +183,7 @@ status bar color; theme.js keeps it equal to the page background. -->
       <dt><kbd>c</kbd></dt><dd>Vider la sélection</dd>
       <dt><kbd>?</kbd></dt><dd>Afficher cette aide</dd>
     </dl>
-    <p class="small">Sauf <kbd>Tab</kbd>, ces touches n'agissent pas pendant la saisie dans un champ.</p>
+    <p class="small">Sauf <kbd>Tab</kbd> et les suggestions, ces touches n'agissent pas pendant la saisie dans un champ.</p>
   </dialog>
   <script type="module" src="app.js"></script>
 </body>

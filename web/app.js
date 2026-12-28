@@ -14,7 +14,7 @@
  * bookmarked or shared.
  */
 
-import { buildIndex, search, communeCompletions, streetCompletions, searchFields } from "./search.js";
+import { buildIndex, search, communeCompletions, streetCompletions, mainCompletions, searchFields } from "./search.js";
 import { norm } from "./streets.js";
 import { searchStructures } from "./structure-search.js";
 import { esc, cpoaHtml, zoneData, mergeData, ZONES, loadData, SITE, inseeDept } from "./common.js";
@@ -56,8 +56,8 @@ let franceLoaded = false;
  * streets-idf.jsonl, about 650 KB compressed): the "did you mean" of a
  * street typed without its commune, and the street completions of the
  * search field, through idx.idfStreets (zone "idf" only). Fetched by the
- * first search of that zone, after the first render, so the page never
- * waits for it. Optional: on failure the search works as before, with a
+ * first keystroke or search of that zone, after the first render, so the
+ * page never waits for it. Optional: on failure the search works as before, with a
  * console warning and no retry before the next visit. */
 let streetList = null;
 let streetLoad = null;
@@ -76,6 +76,7 @@ function ensureStreets() {
         // Redraw the query on screen with the suggestions, unless the user
         // is on its results (the redraw would lose their focus).
         if (!adv.on && !out.contains(document.activeElement)) render();
+        mainList.refresh();
       },
       (err) => console.warn("streets-idf.jsonl", err),
     );
@@ -323,6 +324,15 @@ function loadHash() {
 // adaptiveDebounce); Enter searches at once.
 const typed = adaptiveDebounce(() => input.value !== shown && render());
 input.addEventListener("input", typed);
+// Completions of communes and streets: arrows then Enter pick one, Enter
+// alone searches what is typed. The streets come once streetList is loaded
+// (ensureStreets, started by the first keystroke).
+input.addEventListener("input", ensureStreets);
+const mainList = autocomplete(input, $("#ac-q"), (t) => mainCompletions(idx, t), () => {
+  typed.cancel();
+  render();
+  remember.flush();
+}, { openOnFocus: false, enterPicksFirst: false });
 // Enter is caught as a key, not as the form "submit" event: the form has
 // several text fields (advanced search) and no submit button, so browsers
 // never submit it implicitly. The autocomplete fields handle Enter

@@ -8,7 +8,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { parseDataJsonl, zoneData } from "../web/common.js";
-import { buildIndex, search } from "../web/search.js";
+import { buildIndex, search, mainCompletions } from "../web/search.js";
 import { parseStreetList } from "../web/idf-streets.js";
 
 const read = (name) => readFileSync(new URL(`../web/${name}`, import.meta.url), "utf8");
@@ -16,6 +16,7 @@ const idx = buildIndex(zoneData(parseDataJsonl(read("data.jsonl")), "idf"));
 const plain = { ...idx };
 idx.idfStreets = parseStreetList(read("streets-idf.jsonl"), idx.communes);
 const labels = (q) => search(idx, q).streets.map((x) => x.label);
+const completions = (q, i = idx) => mainCompletions(i, q).map((x) => `${x.label} / ${x.detail}`);
 
 test("a street out of the indexes typed without commune suggests its commune", () => {
   // The user's example: the street is in Saint-Ouen-sur-Seine (one sector
@@ -67,4 +68,42 @@ test("no suggestion when the street or the commune is found", () => {
   assert.deepEqual(labels("rue Lecourbe"), []);
   assert.deepEqual(labels("allee des tilleuls"), []);
   assert.deepEqual(labels("rue Albert-Dhalenne saint ouen"), []);
+});
+
+test("the main field completes streets with their commune", () => {
+  // With or without the street type, and with a typo.
+  for (const q of ["rue albert dh", "albert dhal", "rue albert dalenne"]) {
+    assert.deepEqual(completions(q), ["Rue Albert Dhalenne / Saint-Ouen-sur-Seine (93400)"], q);
+  }
+  // The pick is read by the normal search, house number included.
+  const [x] = mainCompletions(idx, "12 rue lecourbe");
+  assert.equal(x.fill, "12 Rue Lecourbe Paris 15e");
+  assert.equal(search(idx, x.fill).groups[0].rows[0].label, "Lecourbe rue");
+  // Restricted to the commune typed, the street type typed first.
+  assert.deepEqual(completions("rue de la rep montreuil"), [
+    "Rue de la République / Montreuil (93100)",
+    "Place de la République / Montreuil (93100)",
+  ]);
+});
+
+test("the main field completes communes first, then streets", () => {
+  const c = completions("saint ou");
+  assert.deepEqual(c.slice(0, 4), [
+    "Saint-Ouen-en-Brie / 77720",
+    "Saint-Ouen-sur-Morin / 77750",
+    "Saint-Ouen-sur-Seine / 93400",
+    "Saint-Ouen-l'Aumône / 95310",
+  ]);
+  assert.ok(c[4].startsWith("Avenue de Saint-Ouen / Paris 1"), c[4]);
+  // A typo correction only when nothing matches as typed.
+  assert.deepEqual(completions("bobgny")[0], "Bobigny / 93000");
+  // No street after a number or a street type, and no "Paris (tous les
+  // arrondissements)", which only the advanced search reads.
+  assert.ok(!completions("12 rue albert dh").some((x) => x.startsWith("Saint")));
+  assert.ok(!completions("pari").some((x) => x.startsWith("Paris (")));
+  // What is typed already is not offered again; the street list not loaded
+  // gives only communes.
+  assert.deepEqual(completions("Rue Albert Dhalenne Saint-Ouen-sur-Seine"), []);
+  assert.deepEqual(completions("albert dh", plain), []);
+  assert.deepEqual(completions("etampe", plain), ["Étampes / 91150"]);
 });

@@ -33,7 +33,7 @@
 import { structure, unitCode } from "./common.js";
 import { STOPWORDS, STREET_TYPES, norm, streetParts, streetLabel, streetScore, numberStatus, typedAsPrefixes } from "./streets.js";
 import { structureWords, addressWords, structureId, isCmp } from "./structure-search.js";
-import { streetSuggestions } from "./idf-streets.js";
+import { streetSuggestions, streetListCompletions } from "./idf-streets.js";
 
 // Any French postcode, not only the Île-de-France ones: the index may hold
 // other departments (zone "fr", common.js zoneData), and an unknown postcode
@@ -459,6 +459,35 @@ export function communeCompletions(idx, text, limit = 8) {
  * "lecourb" lists "Lecourbe rue", not also "Bon Secours imp." (2 letters
  * away from "lecourb"). */
 const dropFuzzyIfExact = (items) => (items.some((x) => !x.fuzzy) ? items.filter((x) => !x.fuzzy) : items);
+
+/**
+ * Completions of the main search field: the communes ("saint ou"), then
+ * the streets of the Île-de-France list (idx.idfStreets, once loaded:
+ * "albert dh", "12 rue albert dh", "rue hoche montreuil"); only streets
+ * once a house number or a street type is typed. `fill` is the text to put
+ * in the field, read by `search` like a typed query ("12 Rue Albert Dhalenne
+ * Saint-Ouen-sur-Seine"); a completion equal to the text is left out.
+ * @param {object} idx from buildIndex
+ * @param {string} text what the user typed
+ * @param {number} limit max completions
+ * @returns {Array<{label: string, detail: string, fill: string, fuzzy: boolean}>}
+ */
+export function mainCompletions(idx, text, limit = 8) {
+  const q = parseQuery(idx, text || "");
+  const communes =
+    q.number !== null || q.street.type
+      ? []
+      : communeCompletions(idx, text, limit)
+          // "Paris (tous les arrondissements)" only makes sense in the
+          // commune field of the advanced search.
+          .filter((x) => x.communes.length === 1)
+          .map((x) => ({ ...x, fill: x.label }));
+  const streets = idx.idfStreets && q.street.core.length ? streetListCompletions(idx.idfStreets, idx.communes, q, limit) : [];
+  const typed = norm(text || "");
+  return dropFuzzyIfExact([...communes, ...streets])
+    .filter((x) => norm(x.fill) !== typed)
+    .slice(0, limit);
+}
 
 /**
  * Completions of the street field of the advanced search, among the index

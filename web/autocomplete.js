@@ -1,7 +1,8 @@
 /*
- * Autocomplete list of the advanced search fields of the search page
- * (app.js: commune, then street), fed by search.js communeCompletions and
- * streetCompletions.
+ * Autocomplete lists of the search page (app.js): the main search field
+ * (search.js mainCompletions: communes and Île-de-France streets) and the
+ * advanced search fields (commune, then street: communeCompletions and
+ * streetCompletions).
  */
 
 import { esc } from "./common.js";
@@ -15,10 +16,19 @@ import { adaptiveDebounce } from "./searchbox.js";
  * "Vouliez-vous dire" heading.
  * @param {HTMLInputElement} inp
  * @param {HTMLUListElement} list
- * @param {(text: string) => Array<{label: string, detail: string, fuzzy: boolean}>} complete
- * @param {(item: object) => void} onPick called after the input got item.label
+ * @param {(text: string) => Array<{label: string, detail: string, fill?: string, fuzzy: boolean}>} complete
+ * @param {(item: object) => void} onPick called after the input got
+ *   item.fill, or item.label when it has no fill
+ * @param {object} [opts]
+ * @param {boolean} [opts.openOnFocus] list the completions on focus, not
+ *   only while typing
+ * @param {boolean} [opts.enterPicksFirst] Enter with nothing highlighted
+ *   picks the first item; when false it is left to the page (the main
+ *   field searches what is typed, the list is only a help)
+ * @returns {{refresh: () => void}} refresh: list again the completions of
+ *   the focused input, after a change of what `complete` knows
  */
-export function autocomplete(inp, list, complete, onPick) {
+export function autocomplete(inp, list, complete, onPick, { openOnFocus = true, enterPicksFirst = true } = {}) {
   let items = [];
   let active = -1;
   const options = () => list.querySelectorAll("[data-k]");
@@ -55,12 +65,12 @@ export function autocomplete(inp, list, complete, onPick) {
   const choose = (k) => {
     typedOpen.cancel();
     const x = items[k];
-    inp.value = x.label;
+    inp.value = x.fill ?? x.label;
     close();
     onPick(x);
   };
   inp.addEventListener("input", typedOpen);
-  inp.addEventListener("focus", open);
+  if (openOnFocus) inp.addEventListener("focus", open);
   inp.addEventListener("blur", () => {
     typedOpen.cancel();
     close();
@@ -73,10 +83,16 @@ export function autocomplete(inp, list, complete, onPick) {
       if (!items.length) return;
       e.preventDefault();
       highlight((active + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length);
-    } else if (e.key === "Enter" && !list.hidden) {
+    } else if (e.key === "Enter" && !list.hidden && (active >= 0 || enterPicksFirst)) {
       e.preventDefault();
       choose(Math.max(active, 0));
-    } else if (e.key === "Escape") close();
+    } else if (e.key === "Enter" || e.key === "Escape") {
+      // Escape closes an open list without emptying the field (the default
+      // of a type="search" input).
+      if (e.key === "Escape" && !list.hidden) e.preventDefault();
+      typedOpen.cancel();
+      close();
+    }
   });
   // pointerdown (not click) with preventDefault keeps the focus in the
   // input: otherwise its blur would close the list before the tap lands.
@@ -86,4 +102,5 @@ export function autocomplete(inp, list, complete, onPick) {
     e.preventDefault();
     choose(+li.dataset.k);
   });
+  return { refresh: () => document.activeElement === inp && open() };
 }
