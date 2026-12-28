@@ -11,3 +11,13 @@ ght-coeurgrandest-cmp-enfant,0,55I02,CMP antenne de Stenay,15 Rue André Theurie
 fhf-ch-bar-le-duc-cmp-cattp-adulte,0,55G01,CMP CATTP adulte Bar-le-Duc,"Place Exelmans, 55000 Bar-le-Duc",03 29 45 80 00,
 fhf-ch-bar-le-duc-cmp-adulte-saint-mihiel,0,55G01,CMP adulte Saint-Mihiel,"3 rue Morguesson, 55300 Saint-Mihiel",03 29 91 81 87,
 ght-coeurgrandest-cmp-adulte,0,55G01,CMP-CATTP de Ligny-en-Barrois,22 place du Tripot - Ligny en Barrois,03 29 77 09 09,"CH de Bar-le-Duc Fains-Véel ; la page ne cite pas le secteur (FINESS place l'unité en 55G01, 26 rue des Marronniers)."
+ght-coeurgrandest-hospitalisation-complete,0,55G01,"Breuil, hospitalisation complète (CH de Bar-le-Duc Fains-Véel)",36 rue de Bar Fains-Véel,03 29 76 86 29,
+ght-coeurgrandest-hospitalisation-complete,0,55G01,"Chânoi, hospitalisation complète (CH de Bar-le-Duc Fains-Véel)",36 rue de Bar Fains-Véel,,
+ght-coeurgrandest-hospitalisation-complete,0,55G01,"Le Placis, hospitalisation complète (CH de Bar-le-Duc Fains-Véel)",36 rue de Bar Fains-Véel,03 29 76 86 46,
+ght-coeurgrandest-hospitalisation-complete,0,55G01,"Verdilat, hospitalisation complète (CH de Bar-le-Duc Fains-Véel)",36 rue de Bar Fains-Véel,03 29 76 86 47,
+ght-coeurgrandest-hospitalisation-complete,0,55G01,"Psycho Gériatrie, hospitalisation complète (CH de Bar-le-Duc Fains-Véel)",Bâtiment les Sources 36 rue de Bar Fains-Véel,03 29 76 87 42,
+ght-coeurgrandest-hospitalisation-complete,0,55G02,"Cézanne, hospitalisation complète (CH de Verdun Saint-Mihiel)",Allée Desandrouins Verdun,03 29 83 85 06 / 03 29 83 85 54,
+ght-coeurgrandest-hospitalisation-complete,0,55G02,"Dali, hospitalisation complète (CH de Verdun Saint-Mihiel)",Allée Desandrouins Verdun,03 29 83 85 06 / 03 29 83 85 54,
+ght-coeurgrandest-hospitalisation-complete,0,55G02,"Picasso, hospitalisation complète (CH de Verdun Saint-Mihiel)",Allée Desandrouins Verdun,03 29 83 85 06 / 03 29 83 85 54,
+ght-coeurgrandest-hospitalisation-complete-12-ans,0,55I01,"Unité d'Hospitalisation Adolescents (UHA), hospitalisation complète (CH de Verdun Saint-Mihiel)",18 rue d'Anthouard - Verdun,03 29 83 19 25,Unité commune aux secteurs 55I01 et 55I02.
+ght-coeurgrandest-hospitalisation-complete-12-ans,0,55I02,"Unité d'Hospitalisation Adolescents (UHA), hospitalisation complète (CH de Verdun Saint-Mihiel)",18 rue d'Anthouard - Verdun,03 29 83 19 25,Unité commune aux secteurs 55I01 et 55I02.

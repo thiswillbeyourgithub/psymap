@@ -1576,15 +1576,19 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 54,"Rue de la Bannie, 54350 Mont-Saint-Martin",49.53811,5.77802,0.96,street,Rue de la Bannie,54350,Mont-Saint-Martin,,54382
 55,12 Place Saint Nicolas Verdun,49.15672,5.38181,0.96,housenumber,Place Saint Nicolas,55100,Verdun,,55545
 55,"15 Rue André Theuriet, Stenay",49.49240,5.18651,0.95,housenumber,Rue André Theuriet,55700,Stenay,,55502
+55,18 rue d'Anthouard - Verdun,49.15706,5.38348,0.96,housenumber,Rue d’Anthouard,55100,Verdun,,55545
 55,"18 rue d'Anthouard, Verdun",49.15706,5.38348,0.96,housenumber,Rue d’Anthouard,55100,Verdun,,55545
 55,20 avenue de la 2e DB 55600 Montmédy,49.52032,5.36564,0.88,housenumber,Avenue de la 2e D.B,55600,Montmédy,,55351
 55,22 place du Tripot - Ligny en Barrois,48.68888,5.32277,0.95,housenumber,Place du Tripot,55500,Ligny-en-Barrois,,55291
 55,"3 rue Morguesson, 55300 Saint-Mihiel",48.89058,5.53886,0.96,housenumber,Rue Morguesson,55300,Saint-Mihiel,,55463
 55,36 route de Bar à Fains-Véel,48.78996,5.13277,0.70,housenumber,Rue de Bar,55000,Fains-Véel,,55186
+55,36 rue de Bar Fains-Véel,48.78996,5.13277,0.95,housenumber,Rue de Bar,55000,Fains-Véel,,55186
 55,5 rue de Grimonbois Bar-le-Duc,48.77342,5.17535,0.96,housenumber,Rue de Grimonbois,55000,Bar-le-Duc,,55029
 55,6 rue de Saint-Mihiel,48.77079,5.16824,0.97,housenumber,Rue de Saint-mihiel,55000,Bar-le-Duc,,55029
 55,"72 rue Saint Sauveur, Verdun",49.15536,5.38915,0.97,housenumber,Rue Saint Sauveur,55100,Verdun,,55545
 55,95 rue Leroux Ligny en Barrois,48.69087,5.31891,0.96,housenumber,Rue Leroux,55500,Ligny-en-Barrois,,55291
+55,Allée Desandrouins Verdun,49.16318,5.41460,0.96,street,Allée Désandrouins,55100,Verdun,,55545
+55,Bâtiment les Sources 36 rue de Bar Fains-Véel,48.78990,5.13308,0.95,street,Rue de Bar,55000,Fains-Véel,,55186
 55,"Place Exelmans, 55000 Bar-le-Duc",48.77483,5.16232,0.96,street,Place Exelmans,55000,Bar-le-Duc,,55029
 56,"11 rue Blanqui, 56100 Lorient",47.75366,-3.36450,0.80,housenumber,Rue Louis Blanqui,56100,Lorient,,56121
 56,"13 Allée Gabriel Laurent, Lorient",47.73874,-3.39623,0.96,housenumber,Allée Gabriel Laurent,56100,Lorient,,56121

@@ -21,5 +21,27 @@
     "sha256": "80aa0223cc6eb8e5a76a8f00ea97ec9839824068ebf0a874900421320bf7352a",
     "file": "fhf-ch-bar-le-duc-cmp-adulte-saint-mihiel-2026.html",
     "keep_finess": true
+  },
+  "ght-coeurgrandest-hospitalisation-complete": {
+    "note": "GHT Coeur Grand Est page listing the adult full-time units per hospital. The ANAP map gives the CHS de Fains-Véel exactly one adult sector (55G01) and the CH de Verdun Saint-Mihiel exactly one (55G02), so the Fains-Véel units go on 55G01 and the Verdun ones (intersector within the CH per the CGLPL 2023 report) on 55G02. Chânoi is printed with « 09 29 76 86 29 », an obvious typo, so it has no phone. The CH de la Haute-Marne units are not list G. Appended to the sectors' structures.",
+    "name": "Page « Hospitalisation complète », site du GHT Coeur Grand Est, consultée en décembre 2026",
+    "title": "GHT Coeur Grand Est, hospitalisation complète",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ght-coeurgrandest.fr/specialites/hospitalisation-complete/",
+    "archive_pending": true,
+    "sha256": "73285d5af23962f03dcffe4862f5c5d0397d91134d5d6ce6d764b724103e238c",
+    "file": "ght-coeurgrandest-hospitalisation-complete-2026.html",
+    "append": true
+  },
+  "ght-coeurgrandest-hospitalisation-complete-12-ans": {
+    "note": "GHT Coeur Grand Est page of the full-time units for adolescents. The CGLPL report on the CH de Verdun Saint-Mihiel (visit of January 2023, p. 69) says its UHA « a une vocation départementale », so it goes on both Meuse child sectors, 55I01 and 55I02. Appended to the sectors' structures.",
+    "name": "Page « Hospitalisation complète (+12 ans) », site du GHT Coeur Grand Est, consultée en décembre 2026",
+    "title": "GHT Coeur Grand Est, hospitalisation complète (+12 ans)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ght-coeurgrandest.fr/specialites/hospitalisation-complete-12-ans/",
+    "archive_pending": true,
+    "sha256": "35e50267c637b252fdfc70118c78acfc9d89958331120f843c041aa7934fcede",
+    "file": "ght-coeurgrandest-hospitalisation-complete-12-ans-2026.html",
+    "append": true
   }
 }
