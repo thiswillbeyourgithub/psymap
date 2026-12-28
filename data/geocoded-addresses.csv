@@ -967,9 +967,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 35,"1 bis place Saint Nicolas, 35160 MONTFORT-SUR-MEU",48.13791,-1.95325,0.90,housenumber,Place Saint-Nicolas,35160,Montfort-sur-Meu,,35188
 35,"1 rue Charles Linbergh ZA La Chauvelière, 35150 JANZE",47.95561,-1.48832,0.60,housenumber,Rue Charles Lindbergh,35150,Janzé,,35136
 35,10 rue du Bois Perrin - RENNES,48.11624,-1.64517,0.97,housenumber,Rue du Bois Perrin,35700,Rennes,,35238
+35,"108 avenue du Général Leclerc, 35000 Rennes",48.11460,-1.65170,0.83,housenumber,Avenue Général Leclerc,35700,Rennes,,35238
 35,"11 rue de Verdun, 35470 BAIN DE BRETAGNE",47.84077,-1.68543,0.96,housenumber,rue de Verdun,35470,Bain-de-Bretagne,,35012
 35,"12 rue Chateaubriand, 35160 MONTFORT SUR MEU",48.13620,-1.94744,0.96,housenumber,Rue Chateaubriand,35160,Montfort-sur-Meu,,35188
 35,"12 rue Franz Heller, 35700 RENNES",48.12971,-1.66402,0.97,housenumber,Rue Franz Heller,35700,Rennes,,35238
+35,"14 rue Alain Lefort, 35400 St Malo",48.62020,-1.97828,0.65,housenumber,rue du docteur Alain Lefort,35400,Saint-Malo,,35288
 35,"15 Boulevard Denis Papin, 35500 VITRE",48.10741,-1.21659,0.96,housenumber,Boulevard Denis Papin,35500,Vitré,,35360
 35,"15 rue du Château d’Eau, 35250 SAINT AUBIN D’AUBIGNE",48.26404,-1.60874,0.96,housenumber,Rue du Château d'Eau,35250,Saint-Aubin-d'Aubigné,,35251
 35,"154 rue de Châtillon, 35200 RENNES",48.09148,-1.67202,0.98,housenumber,Rue de Châtillon,35000,Rennes,,35238
@@ -984,6 +986,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 35,"25 rue du Dr Dordain, 35310 MORDELLES",48.07089,-1.84265,0.81,housenumber,Rue du Docteur Dordain,35310,Mordelles,,35196
 35,"3 avenue Du Guesclin, 35190 TINTENIAC",48.32673,-1.83183,0.96,housenumber,Avenue du Guesclin,35190,Tinténiac,,35337
 35,"3 rue de Galerne, Redon",47.65598,-2.07969,0.87,street,Rue de Galerne,35600,Redon,,35236
+35,"4 Rue de la Riaudaie, 35600 Redon",47.66056,-2.06516,0.96,housenumber,Rue de la Riaudaie,35600,Redon,,35236
 35,"4 avenue du Général Wood, 35520 LA MEZIERE",48.21698,-1.74714,0.96,housenumber,Avenue du Général Wood,35520,La Mézière,,35177
 35,"4 place des Colombes, 35000 RENNES",48.10471,-1.68259,0.97,housenumber,Place des Colombes,35000,Rennes,,35238
 35,"4 rue du Centre Social, 35380 PLELAN-LE-GRAND",48.00245,-2.09623,0.95,housenumber,Rue du Centre Social,35380,Plélan-le-Grand,,35223

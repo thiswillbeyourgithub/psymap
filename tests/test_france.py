@@ -258,13 +258,14 @@ def test_regnier_cmps(france: dict) -> None:
     """The sectors of the CH Guillaume Régnier have the structures of its
     leaflet, and only those. Checked by hand in the PDF: "Secteur
     G03-G12" (page 4) is ANAP's 35G03, whose first structure is the CMP St
-    Exupéry; 35G05 only lists its day centre (page 9)."""
+    Exupéry; 35G05 only lists its day centre (page 9). The full-time units
+    of the CGLPL report come after the leaflet structures."""
     for code, s in france["sectors"].items():
         assert (s["g"] == "ghr-cmp") == (code in REGNIER_SECTORS), code
     s = france["sectors"]["35G03"]
     assert s["page"] == 4
     assert s["st"][0].items() >= {"n": "Centre Médico-Psychologique - St Exupéry", "a": "5 square Saint-Exupéry, 35000 RENNES", "p": ["02 99 63 54 55"]}.items()
-    assert [st["n"] for st in france["sectors"]["35G05"]["st"]] == ["Centre Thérapeutique de Jour - Les Colombes"]
+    assert [st["n"] for st in france["sectors"]["35G05"]["st"] if not is_hospital_unit(st["n"])] == ["Centre Thérapeutique de Jour - Les Colombes"]
     assert "35G12" not in france["sectors"] and "35I09" not in france["sectors"]
 
 

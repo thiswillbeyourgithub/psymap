@@ -98,5 +98,49 @@
     "scanned": true,
     "sha256": "03789b3a2b7e0194d2c5572f1819db0dcb55b83da303811a3cf4c2710a4132d7",
     "file": "chgr-carte-adulte-2023.png"
+  },
+  "ghre-psychiatrie-adulte-hospitalisation": {
+    "note": "Ille-et-Vilaine, GH Rance Émeraude (Saint-Malo), page of the Yves Pélicier mental health centre, its only adult psychiatry inpatient site, consulted in December 2026: it lists the full-time units ARMOR, KER LANN (elderly) and EVEHZ (involuntary care), shared by the two adult sectors of the GHRE (35G01 and 35G02), with the service phone. DIWALL (psychosocial rehabilitation) is left out.",
+    "name": "Page « Psychiatrie Adulte - Centre de Santé Mentale Yves Pélicier », GH Rance Émeraude, consultée en décembre 2026",
+    "title": "GH Rance Émeraude, psychiatrie adulte, Centre de santé mentale Yves Pélicier",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.gh-re.fr/Psychiatrie-Adulte/5/43/189",
+    "archive_pending": true,
+    "sha256": "42d3b296ecb74594a67b1a86c01bf16a5f1ee47896daddffa76d41adea33c44a",
+    "file": "ghre-psychiatrie-adulte-hospitalisation-2026.html",
+    "append": true
+  },
+  "ghre-usea": {
+    "note": "Ille-et-Vilaine, GH Rance Émeraude (Saint-Malo), page of the USEA, full-time unit for the 6-16 year olds of its child psychiatry, which runs the single child sector 35I01, consulted in December 2026, with its phone.",
+    "name": "Page « USEA », GH Rance Émeraude, consultée en décembre 2026",
+    "title": "GH Rance Émeraude, Unité de soins pour enfants et adolescents (USEA)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.gh-re.fr/USEA/5/43/35",
+    "archive_pending": true,
+    "sha256": "81be73598566906320ff72aa5322158594659ff0854cb248ea23cccbbf7e4b3d",
+    "file": "ghre-usea-2026.html",
+    "append": true
+  },
+  "sante-fr-hc-psychiatrie-adulte-secteur-35g11": {
+    "note": "Ille-et-Vilaine, Santé.fr fiche consulted in December 2026 of the full-time adult psychiatry unit of sector 35G11 (code in the title) at the Lanrua site of the CHI Redon-Carentoir, with its secretariat phone.",
+    "name": "Fiche « Hc psychiatrie adulte secteur 35g11 », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, hospitalisation complète psychiatrie adulte secteur 35G11",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/redon/chirc-site-unite-dhospit-lanrua-redon/hc-psychiatrie-adulte-secteur-35g11",
+    "archive_pending": true,
+    "sha256": "56631496a8a044ff863d01f4db1b92c8faaef6de43a313dac5e19c7d8d63bf3a",
+    "file": "sante-fr-hc-psychiatrie-adulte-secteur-35g11-2026.html",
+    "append": true
+  },
+  "cglpl-chgr-2025": {
+    "note": "Third CGLPL visit of the CH Guillaume Régnier in Rennes (29 September to 10 October 2025), PDF of September 2026: p.14 lists the admission units of each adult pôle named by its sectors (G03-G12: Deniker, Clérambault; G04-G06: Brocéliande, Regain, Mucchielli, Anne de Bretagne; G05-G10: Paumelle, Belle-Ile, Cézembre; G07-G08: Fréhel, Wier; G09: Swain, Canguilhem) and the intersector brief stay unit John Cade; p.87 gives the two full-time child units L'Hermione (under 16) and Pen Duick (16-18) of the intersector child hospitalisation scheme (DIHPSEA), which holds all the child full-time capacity. Left out: USI (intensive care), the medium/long stay units Pinel, Laborit and Botrel, the week units, the rehabilitation pôle STAR, Séglas (gerontopsychiatry without sectors) and the UHCD. The pages print the hospital without street: the address of p.13 is a geocode override.",
+    "name": "« Rapport de visite : Centre hospitalier Guillaume Régnier, Rennes (Ille-et-Vilaine) », 3e visite, Contrôleur général des lieux de privation de liberté, septembre 2026",
+    "title": "CGLPL, CH Guillaume Régnier, visite de 2025",
+    "edition": "septembre 2026",
+    "url": "https://www.cglpl.fr/app/uploads/2026/09/rapport-de-la-troisieme-visite-du-centre-hospitalier-guillaume-regnier-a-rennes-ille-et-vilaine.pdf",
+    "archive_pending": true,
+    "sha256": "a45f6781b30e2dde4f1235d6717d7674ea961802f2b2d6645c1b86c9dd5a296a",
+    "file": "cglpl-chgr-2025.pdf",
+    "append": true
   }
 }
