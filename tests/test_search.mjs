@@ -643,3 +643,37 @@ test("isHospitalUnit: list G full-time units appear on each of their sectors", (
   ];
   assertHospitalUnits(cases);
 });
+
+test("isHospitalUnit: list H full-time units appear on each of their sectors", () => {
+  // [code, unit name, address]: one unit per sector, shared units on every
+  // sector they serve (EPSM de l'Aube, CH Camille Claudel, Bon Sauveur de
+  // Bégard, CH Drôme Vivarais, CH Sainte-Marie, EPSM de la Somme, CH Henri
+  // Guérin, adolescent units).
+  const cases = [
+    ...each(["10G01", "10G02", "10G03", "10G04"], /Ellipses/, /Brienne/),
+    ...each(["10I01", "10I02", "10I12"], /La Station/, /Marne/),
+    ...each(["16G01", "16G02", "16G03", "16G04"], /Henri Ey/, /COURONNE/),
+    ["22G01", /Saint-Luc/, /Bégard/],
+    ["22G02", /Ker Avel/, /Bégard/],
+    ...each(["26G05", "26G06"], /Sud 1/, /Montéléger/),
+    ["26I01", /Dolto/, /Montéléger/],
+    ...each(["43G01", "43G02", "43G03", "43G04"], /Saint-Roch/, /Montredon/),
+    ...each(["57G07", "57G08"], /Admissions 1/, /Lorquin/),
+    ["57G09", /temps complet/, /Saint-Avold/],
+    ...each(["57G11", "57G12"], /Lilas/, /Sarreguemines/),
+    ...each(["57G16", "57G17"], /UPP/, /Hayange/),
+    ...each(["80G01", "80G02", "80G03", "80G04", "80G08"], /Lasègue/, /Amiens/),
+    ["80G05", /Henry Ey/, /Péronne/],
+    ["80G07", /Psychiatrie A/, /Abbeville/],
+    ...each(["80I01", "80I02", "80I03", "80I04"], /Mara Selvini/, /Amiens/),
+    ["82G02", /Pinel A/, /Montauban/],
+    ["82G03", /Platanes/, /Gardelles/],
+    ["83G01", /Psychiatrie G01/, /Sainte Claire Deville/],
+    ["83G05", /Psychiatrie G05/, /Jules Renard/],
+    ...each(["83G06", "83G09"], /Platanes/, /Pierrefeu/),
+    ["83G10", /G10/, /Saint-Lambert/],
+    ["83I03", /Villa Nova/, /La Garde/],
+    ["83I04", /Arobase/, /Saint-Lambert/],
+  ];
+  assertHospitalUnits(cases);
+});
