@@ -91,5 +91,104 @@
     "sha256": "18d620c1063f415c9c9273a57570b520a850324fa258d3279ba6f4ec07794a30",
     "file": "sante-fr-cattp-maison-bleue-lannemezan-2026.html",
     "keep_finess": true
+  },
+  "ch-lannemezan-pole-a1": {
+    "note": "Annuaire page of the adult psychiatry pole A1 (PPA1 Tarbes Nord Bagnères) of the Hôpitaux de Lannemezan: it lists the full-time units of the pole on the Lannemezan site with their phones; the acute admission unit Antonin Artaud is listed by both the A1 and the A2 pages, so it is shared by 65G01 and 65G02 (the Santé.fr unit pages give 65G01 for the A1 units and 65G02 for the A2 units).",
+    "name": "Page « Pôle Psychiatrie Adulte A1 », annuaire santé mentale, Hôpitaux de Lannemezan, consultée en décembre 2026",
+    "title": "Hôpitaux de Lannemezan, pôle de psychiatrie adulte A1",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-lannemezan.fr/annuaire/sante-mentale/pole-psychiatrie-adulte-a1/",
+    "archive_pending": true,
+    "sha256": "cc3cc8360eb504f69213a8a5bee43ae311a019f1d26ed8942dbf3c5078668435",
+    "file": "ch-lannemezan-pole-a1-2026.html",
+    "append": true
+  },
+  "ch-lannemezan-pole-a2": {
+    "note": "Annuaire page of the adult psychiatry pole A2 (PPA2 Tarbes Sud Lourdes) of the Hôpitaux de Lannemezan: it lists the full-time units of the pole on the Lannemezan site with their phones; the acute admission unit Antonin Artaud is listed by both the A2 and the A1 pages, so it is shared by 65G01 and 65G02 (the Santé.fr unit pages give 65G01 for the A1 units and 65G02 for the A2 units).",
+    "name": "Page « Pôle Psychiatrie Adulte A2 », annuaire santé mentale, Hôpitaux de Lannemezan, consultée en décembre 2026",
+    "title": "Hôpitaux de Lannemezan, pôle de psychiatrie adulte A2",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-lannemezan.fr/annuaire/sante-mentale/pole-psychiatrie-adulte-a2/",
+    "archive_pending": true,
+    "sha256": "aae7678388f8f208c72856f05454e7fb9d90862e87968bc22020a1ce1addcf4f",
+    "file": "ch-lannemezan-pole-a2-2026.html",
+    "append": true
+  },
+  "sante-fr-lannemezan-hc-4-rdc": {
+    "note": "Santé.fr (ROR) page of the full-time adult unit 4 RDC (admission fermée) of the CH de Lannemezan, whose title gives the sector code 65G01.",
+    "name": "Fiche « HC psychiatrie adultes 4 RDC (admission fermée) - 65G01 », CH de Lannemezan, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, HC psychiatrie adultes 4 RDC (admission fermée) (Lannemezan)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lannemezan/ch-de-lannemezan/hc-psychiatrie-adultes-4-rdc-admission-fermee-lannemezan-65g01",
+    "archive_pending": true,
+    "sha256": "fc5939a02f3271c9dcf56fea754536795524cecc83f700f7521a56c2bc568ee5",
+    "file": "sante-fr-lannemezan-hc-4-rdc-2026.html",
+    "append": true
+  },
+  "sante-fr-lannemezan-hc-5-rdc": {
+    "note": "Santé.fr (ROR) page of the full-time adult unit 5 RDC (admission ouverte) of the CH de Lannemezan, whose title gives the sector code 65G01.",
+    "name": "Fiche « HC psychiatrie adultes 5 RDC (admission ouverte) - 65G01 », CH de Lannemezan, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, HC psychiatrie adultes 5 RDC (admission ouverte) (Lannemezan)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lannemezan/ch-de-lannemezan/hc-psychiatrie-adultes-5-rdc-admission-ouverte-lannemezan-65g01",
+    "archive_pending": true,
+    "sha256": "756a3ce4f328b8a92611592b5dbe830138bbc3ea3f203f136c5b8e10974c189e",
+    "file": "sante-fr-lannemezan-hc-5-rdc-2026.html",
+    "append": true
+  },
+  "sante-fr-lannemezan-hc-3-rdc": {
+    "note": "Santé.fr (ROR) page of the full-time adult unit 3 RDC (admission fermée) of the CH de Lannemezan, whose title gives the sector code 65G02.",
+    "name": "Fiche « HC psychiatrie adultes 3 RDC (admission fermée) - 65G02 », CH de Lannemezan, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, HC psychiatrie adultes 3 RDC (admission fermée) (Lannemezan)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lannemezan/ch-de-lannemezan/hc-psychiatrie-adultes-3-rdc-admission-fermee-lannemezan-65g02",
+    "archive_pending": true,
+    "sha256": "c9969a05893441e2e253fb5bea6f03eddd15109668f90da318707c8345455a54",
+    "file": "sante-fr-lannemezan-hc-3-rdc-2026.html",
+    "append": true
+  },
+  "sante-fr-lannemezan-hc-3e-etage": {
+    "note": "Santé.fr (ROR) page of the full-time adult unit 3e étage (admission ouverte) of the CH de Lannemezan, whose title gives the sector code 65G02.",
+    "name": "Fiche « HC psychiatrie adultes 3e étage (admission ouverte) - 65G02 », CH de Lannemezan, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, HC psychiatrie adultes 3e étage (admission ouverte) (Lannemezan)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lannemezan/ch-de-lannemezan/hc-psychiatrie-adultes-3e-etage-admission-ouverte-65g02",
+    "archive_pending": true,
+    "sha256": "08335a4ecfe1c70c22083242a652df3d1c434ed9bc82651f19e3bb9afd8f774e",
+    "file": "sante-fr-lannemezan-hc-3e-etage-2026.html",
+    "append": true
+  },
+  "sante-fr-lannemezan-hc-clinique-du-lac": {
+    "note": "Santé.fr (ROR) page of the full-time adult unit Clinique du lac (admission ouverte) of the CH de Lannemezan, whose title gives the sector code 65G03.",
+    "name": "Fiche « HC psychiatrie adultes Clinique du lac (admission ouverte) - 65G03 », CH de Lannemezan, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, HC psychiatrie adultes Clinique du lac (admission ouverte) (Lannemezan)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lannemezan/ch-de-lannemezan/hc-psychiatrie-adultes-clinique-du-lac-admission-ouverte-lannemezan-65g03",
+    "archive_pending": true,
+    "sha256": "e1da3a1d06aa55737c9fa42b3970c3d8b5b34e59b1040f8303b9cb1faf24cca8",
+    "file": "sante-fr-lannemezan-hc-clinique-du-lac-2026.html",
+    "append": true
+  },
+  "sante-fr-lannemezan-hc-van-gogh": {
+    "note": "Santé.fr (ROR) page of the full-time adult unit Van Gogh (admission fermée) of the CH de Lannemezan, whose title gives the sector code 65G03.",
+    "name": "Fiche « HC psychiatrie adultes Van Gogh (admission fermée) - 65G03 », CH de Lannemezan, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, HC psychiatrie adultes Van Gogh (admission fermée) (Lannemezan)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lannemezan/ch-de-lannemezan/hc-psychiatrie-adultes-van-gogh-admission-fermee-lannemezan-65g03",
+    "archive_pending": true,
+    "sha256": "3c262e6db49a47fa6da72e0951428cd4cd923bcc5d3a340cf40f432c1f56dc45",
+    "file": "sante-fr-lannemezan-hc-van-gogh-2026.html",
+    "append": true
+  },
+  "ch-lannemezan-pole-pedopsychiatrie": {
+    "note": "Annuaire page of the child psychiatry pole of the Hôpitaux de Lannemezan, the only child sector of the department (65I01): it lists the adolescent full-time unit on the Lannemezan site with its secretariat phone.",
+    "name": "Page « Pôle de pédopsychiatrie », annuaire santé mentale, Hôpitaux de Lannemezan, consultée en décembre 2026",
+    "title": "Hôpitaux de Lannemezan, pôle de pédopsychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-lannemezan.fr/annuaire/sante-mentale/pole-de-pedopsychiatrie/",
+    "archive_pending": true,
+    "sha256": "559fb8e1bba8ee11303a223240c39d6a3fb8ff656438bfe2a67430c43fc5b8d1",
+    "file": "ch-lannemezan-pole-pedopsychiatrie-2026.html",
+    "append": true
   }
 }

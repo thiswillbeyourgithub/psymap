@@ -1867,7 +1867,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 65,"34, boulevard des Tilleuls 65300 Lannemezan",43.12017,0.38389,0.96,housenumber,Boulevard des Tilleuls,65300,Lannemezan,,65258
 65,"5 Passage du Parc, 65400 Argelès Gazost",43.00566,-0.09914,0.95,housenumber,Passage du Parc,65400,Argelès-Gazost,,65025
 65,"6, rue du 4 septembre, Lannemezan",43.12780,0.39066,0.90,street,Rue du 4 Septembre,65300,Lannemezan,,65258
+65,644 Route de Toulouse BP 90167 65308 LANNEMEZAN,43.11902,0.41212,0.87,housenumber,Route de Toulouse,65300,Lannemezan,,65258
 65,"644 Route de Toulouse, 65300 Lannemezan",43.11902,0.41212,0.96,housenumber,Route de Toulouse,65300,Lannemezan,,65258
+65,"644, route de Toulouse BP 90167 – 65308 LANNEMEZAN",43.11902,0.41212,0.87,housenumber,Route de Toulouse,65300,Lannemezan,,65258
 65,"644, route de Toulouse, 65300 Lannemezan",43.11902,0.41212,0.96,housenumber,Route de Toulouse,65300,Lannemezan,,65258
 65,"Rue Pierre Trouillé, 65500 Vic-en-Bigorre",43.38747,0.05277,0.95,street,Rue Pierre Trouille,65500,Vic-en-Bigorre,,65460
 66,10 -12 rue Ibn Sinaï dit Avicenne – 66330 Cabestany,42.69076,2.93769,0.90,housenumber,Rue Ibn Sinai Dit Avicenne,66330,Cabestany,,66028
