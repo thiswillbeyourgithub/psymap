@@ -1680,6 +1680,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"Bâtiment des USN, 104 rue du Général Leclerc, 59280 Armentières",50.68359,2.88859,0.97,housenumber,Rue du General Leclerc,59280,Armentières,,59017
 59,"Château Leroux, 272 rue Jean-Jaurès, 59264 Onnaing",50.38666,3.60105,0.97,housenumber,Rue Jean Jaurès,59264,Onnaing,,59447
 59,Route de Cambrai 59187 Dechy,50.33788,3.09924,0.95,street,Route de Cambrai,59187,Dechy,,59170
+59,"Rue Simone Veil, 59600 Maubeuge",50.28061,3.98883,0.95,street,Rue Simone Veil,59600,Maubeuge,,59392
 59,"Rue de l'Hôpital - BP 29, 59611 Fourmies cedex",50.01175,4.05964,0.85,street,Rue de l'Hôpital,59610,Fourmies,,59249
 59,Rue du Pont Neuf 59240 Dunkerque,51.03558,2.40092,0.98,street,Rue du Pont Neuf,59240,Dunkerque,Dunkerque,59183
 59,"Résidence Hollebecque, rue du commissariat, 59190 Hazebrouck",50.72156,2.54110,0.60,street,Rue du Commissariat,59190,Hazebrouck,,59295

@@ -463,5 +463,16 @@
     "sha256": "a678135d5796b794b7404b909fb6a94d41ba70dae2aeab595d8eb412d4436f22",
     "file": "ch-cambrai-psychiatrie-hospitalisation-2026.html",
     "append": true
+  },
+  "ch-maubeuge-admission-psychiatrie": {
+    "note": "Nord, CH de Maubeuge mental health pole page as of December 2026: the pole serves adult sectors G38, G39 and G40 with unnamed inpatient units (three closed units, an anxiety-depression unit, an open unit) and the Avesnois-Fourmies child psychiatry intersector (59I12, CH Maubeuge in the ANAP map) with a 9-bed unit for 15-18 year olds. Only the hospital switchboard is printed, so no phone is kept.",
+    "name": "Page « L'admission en psychiatrie », CH de Maubeuge, consultée en décembre 2026",
+    "title": "CH de Maubeuge, admission en psychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-maubeuge.fr/admission-en-psychiatrie",
+    "archive_pending": true,
+    "sha256": "c39cadfab0225622d765fb2fb6ab3b7ebb5327dac7542f05ca6c8de16f3a7be1",
+    "file": "ch-maubeuge-admission-psychiatrie-2026.html",
+    "append": true
   }
 }
