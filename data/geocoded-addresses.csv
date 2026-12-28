@@ -3059,6 +3059,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 85,"Place de l'Ancienne Gare Routière, 85210 Sainte-Hermine",46.52607,-1.12130,0.50,street,Rue de l'ancienne école,85210,Saint-Jean-d'Hermine,St Jean de Beugné,85223
 85,rue Jules Ferry 85800 SAINT GILLES CROIX DE VIE,46.69656,-1.92840,0.95,street,Rue jules ferry,85800,Saint-Gilles-Croix-de-Vie,,85222
 86,"1, cité de la Roche, 86160 Gençay",46.36995,0.40342,0.95,housenumber,Cité de la Roche,86160,Gençay,,86103
+86,"10 rue jeruzalem, 86190 Vouille",46.63763,0.16567,0.77,housenumber,Rue de Jérusalem,86190,Vouillé,,86294
 86,"10, rue Jeruzalem, 86190 Vouillé",46.63763,0.16567,0.77,housenumber,Rue de Jérusalem,86190,Vouillé,,86294
 86,11 Rue Salvador Allendé 86400 Civray,46.14024,0.29456,0.95,housenumber,Rue Salvador Allende,86400,Civray,,86078
 86,"14 rue Gay Lussac, 86000 Poitiers",46.57749,0.37484,0.88,street,Rue Gay Lussac,86000,Poitiers,,86194

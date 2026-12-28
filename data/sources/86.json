@@ -130,6 +130,17 @@
     "file": "sante-fr-cmp-mirebeau-2026.html",
     "keep_finess": true
   },
+  "sante-fr-cmp-vouille": {
+    "note": "Vienne, 86G01. La fiche ne donne pas de code ; la page du secteur 1 Poitiers-Loudun du CH Laborit cite l'antenne CMP de Vouillé et donne le même secrétariat.",
+    "name": "Fiche « Cmp vouille », Santé.fr, page mise à jour en octobre 2026",
+    "title": "CMP Vouillé",
+    "edition": "page mise à jour en octobre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/vouille/cmp-vouille-0",
+    "archive_pending": true,
+    "sha256": "cf104a3586a452db7ffa803564377b7492063da2c1c43c6512a082fa8f3f28b4",
+    "file": "sante-fr-cmp-vouille-2026.html",
+    "keep_finess": true
+  },
   "dac86-antenne-cmp-neuville": {
     "doc": "dac86-antenne-cmp-neuville: transcribed_cmps.py (Vienne, web page).",
     "note": "Annuaire of the DAC 86, CH Henri Laborit adult CMP antenna cards: each card names its CH Laborit sector (Secteur N = 86G0N, as on the sector pages). They replace the FINESS copies of these antennas, whose addresses and phones are older.",
