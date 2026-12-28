@@ -764,5 +764,38 @@
     "sha256": "e4610d8db2690a21bbe366bf9391a5497e5761e56e10689691ba31a32a61c01a",
     "file": "cglpl-ch-montperrin-2020.pdf",
     "append": true
+  },
+  "sante-fr-ch-martigues-psychiatrie-secteur-23": {
+    "note": "Santé.fr (ROR) page « Psychiatrie secteur 23 » of the hôpital du Vallon (CH de Martigues), sector 13G23: hospitalisation complète, 18 to 65 years, with the secretariat phone.",
+    "name": "Fiche « Psychiatrie secteur 23 », hôpital du Vallon, CH de Martigues, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, psychiatrie secteur 23 (hôpital du Vallon, Martigues)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/martigues/hopital-du-vallon-ch-martigues/psychiatrie-secteur-23",
+    "archive_pending": true,
+    "sha256": "1bdecfbbb958699a7ad125e3595ab4b17d42219128f0058d0ed1aaa8da576b85",
+    "file": "sante-fr-ch-martigues-psychiatrie-secteur-23-2026.html",
+    "append": true
+  },
+  "sante-fr-ch-martigues-psychiatrie-secteur-25": {
+    "note": "Santé.fr (ROR) page « Psychiatrie secteur 25 » of the hôpital du Vallon (CH de Martigues), sector 13G25: hospitalisation complète, 18 to 65 years, with the secretariat phone.",
+    "name": "Fiche « Psychiatrie secteur 25 », hôpital du Vallon, CH de Martigues, Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, psychiatrie secteur 25 (hôpital du Vallon, Martigues)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/martigues/hopital-du-vallon-ch-martigues/psychiatrie-secteur-25",
+    "archive_pending": true,
+    "sha256": "d01b9bd6eda24bbb6b9899c5afc8b8d99ce7110f76f55e66119e31798059f93a",
+    "file": "sante-fr-ch-martigues-psychiatrie-secteur-25-2026.html",
+    "append": true
+  },
+  "cglpl-ch-martigues-psychiatrie-2020": {
+    "note": "CGLPL report on the psychiatry pole of the CH de Martigues (visit of 13 to 17 May 2019), published October 2020: p.13 gives each of the three sectors G23, G24 and G25 one 25-bed full-time unit; p.14 places the three units at the site du Vallon.",
+    "name": "« Rapport de visite du pôle de psychiatrie du centre hospitalier de Martigues (Bouches-du-Rhône) », CGLPL, octobre 2020 (visite de mai 2019)",
+    "title": "CGLPL, pôle de psychiatrie du CH de Martigues",
+    "edition": "octobre 2020",
+    "url": "https://www.cglpl.fr/app/uploads/2020/10/Rapport-de-visite-du-p%C3%B4le-de-psychiatrie-du-centre-hospitalier-de-Martigues-Bouches-du-Rh%C3%B4ne.pdf",
+    "archive_pending": true,
+    "sha256": "16e69e166c82a03a117fbf6702e247418a09de9d71a0c1ba5048d4cfe859001a",
+    "file": "cglpl-ch-martigues-psychiatrie-2020.pdf",
+    "append": true
   }
 }

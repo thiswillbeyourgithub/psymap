@@ -351,6 +351,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"Avenue du Pigonnet, 13090 Aix-en-Provence",43.51784,5.43923,0.97,street,Avenue du Pigonnet,13090,Aix-en-Provence,,13001
 13,"Boulevard Gustave Desplaces, 13150 Tarascon",43.80174,4.65873,0.95,street,Boulevard Gustave Desplaces,13150,Tarascon,,13108
 13,"Boulevard des nations unies, 13300 Salon de Provence",43.65182,5.10291,0.96,street,Boulevard des Nations Unies,13300,Salon-de-Provence,,13103
+13,"Boulevard du 19 Mars 1962, 13500 Martigues",43.41652,5.05454,0.56,street,Boulevard des Moulins,13500,Martigues,,13056
 13,"Carrefour du Griffon, Bât 8, 820 route de la Seds, 13127 Vitrolles",43.43089,5.27339,0.86,street,Route de la seds,13127,Vitrolles,,13117
 13,"Chemin st joseph a ste marthe, 13014 Marseille",43.34280,5.38513,0.75,street,Chemin de saint joseph a sainte marthe,13014,Marseille,,13214
 13,"Cité Administrative, 314 Bd Paul Cézanne, 13120 Gardanne",43.45163,5.47048,0.76,housenumber,Boulevard Paul Cezanne,13120,Gardanne,,13041
@@ -359,6 +360,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,Hôtel Dieu - 1 avenue de Verdun 13410 LAMBESC,43.65334,5.26480,0.96,housenumber,Avenue de Verdun,13410,Lambesc,,13050
 13,"Le Bel Ormeau, Bât H, 373 Av. Jean Paul Coste, 13100 Aix en Provence",43.51384,5.45913,0.86,housenumber,Avenue  Jean-Paul Coste,13100,Aix-en-Provence,,13001
 13,Marseille,43.28200,5.40500,0.97,municipality,,13001,Marseille,,13055
+13,Martigues,43.37718,5.05031,0.95,municipality,,13117,Martigues,,13056
 13,"Place des Vents provençaux, 13140 Miramas",43.59254,5.00889,0.96,street,Place des Vents Provencaux,13140,Miramas,,13063
 13,Place du Marché 13270 Fos-sur-Mer,43.43978,4.94481,0.95,street,Place du Marche,13270,Fos-sur-Mer,,13039
 13,Quartier Les Heures Claires BP 70 13800 Istres,43.49465,4.99892,0.75,street,les Heures Claires,13800,Istres,,13047
