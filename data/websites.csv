@@ -804,7 +804,7 @@ code,structure,url,note
 53G01,,https://www.ch-mayenne.fr/ch-mayenne/decouvrir-l-offre-de-soins/26,"CMP adultes du CH Nord Mayenne (Mayenne, Ernée, Villaines-la-Juhel)."
 53G04,,https://www.ch-hautanjou.fr/specialite/psychiatrie/,Psychiatrie du CH du Haut-Anjou (CMP).
 58I01,,https://www.ch-nevers.fr/fr/psychiatrie,"Psychiatrie du CH de Nevers (CMPEA Nevers, Clamecy, Decize, Moulins-Engilbert)."
-59G08,,,Cherché : le CHU de Lille n'a pas de page listant ses CMP adultes (pages du pôle en 404).
+59G08,,https://www.chu-lille.fr/services/psychiatrie-adulte/,"Psychiatrie adulte du CHU de Lille, qui décrit le secteur 59G08 et son CMP d'Haubourdin."
 59G25,,https://ch-somain.fr/annuaire-des-services/,"Annuaire des services du CH de Somain (CMP Auberchicourt, Orchies, Somain)."
 59G29,,https://www.ch-saint-amand-les-eaux.fr/services/psychiatrie/,Psychiatrie du CH de Saint-Amand-les-Eaux (CMP).
 59G41,,https://www.ch-fourmies.fr/1843-psychiatrie.htm,Psychiatrie du CH de Fourmies.
@@ -875,7 +875,7 @@ code,structure,url,note
 54I03,,,Cherché : le site du CH de Briey ne répond pas (502).
 55G02,,https://ght-coeurgrandest.fr/specialites/consultation-medico-psycholique-cmp-cattp-adulte/,"CMP adultes du GHT Cœur Grand Est (Verdun, Montmédy)."
 55I02,,https://ght-coeurgrandest.fr/offre-de-soins-psychiatrie-chvsm/,Offre de psychiatrie du CH Verdun-Saint-Mihiel (CMP enfants et adolescents).
-62G14,,,Cherché : la page de psychiatrie adulte du GHT de l'Artois ne répond pas.
+62G14,,https://www.ch-lens.fr/offre-de-soins/trouver-un-service/psychiatrie-adulte/,"Psychiatrie adulte du CH de Lens (CMP du secteur de Lens, 46 route de La Bassée)."
 62G18,,https://www.gh-artoisternois.fr/offre-de-soin/structures-de-ville/,Structures de ville du GH Artois-Ternois (CMP et CATTP d'Arras).
 62G19,,https://www.gh-artoisternois.fr/offre-de-soin/structures-de-ville/,Structures de ville du GH Artois-Ternois (CMP et CATTP d'Arras).
 67I01,,https://www.ch-epsan.fr/secteurspsy.html,
@@ -883,7 +883,7 @@ code,structure,url,note
 18G04,,https://www.ch-george-sand.fr/page.php?ID=12,Pôles du CH George Sand (site de Chezal-Benoît).
 29I01,,https://www.chu-brest.fr/notre-offre-de-soin/psychiatrie-de-lenfant-et-de-ladolescent,Psychiatrie de l'enfant et de l'adolescent du CHU de Brest.
 59G01,,https://epsm-fl.fr/une-psychiatrie-de-proximite,Page sur la sectorisation de l'EPSM des Flandres (Bailleul).
-62G15,,,Cherché : la page de psychiatrie adulte du GHT de l'Artois (CH de Lens) ne répond pas.
+62G15,,https://www.ch-lens.fr/offre-de-soins/trouver-un-service/psychiatrie-adulte/,"Psychiatrie adulte du CH de Lens (CMP du secteur d'Avion, 3 rue des Déportés)."
 62G17,,https://www.ch-henin.fr/offre-de-soins/trouver-un-service/psychiatrie-adulte/,Psychiatrie adulte du CH d'Hénin-Beaumont (CMP).
 83G06,,https://www.ch-pierrefeu.fr/ou-consulter/adultes/,"Où consulter, adultes : CMP du CHS de Pierrefeu par secteur."
 83G09,,https://www.ch-pierrefeu.fr/ou-consulter/adultes/,"Où consulter, adultes : CMP du CHS de Pierrefeu par secteur."
@@ -1170,3 +1170,4 @@ code,structure,url,note
 44G10,,,"CH de Saint-Nazaire : le site refait n'a plus de page de psychiatrie, aucune trouvée."
 99I03,,https://www.chu-reunion.fr/service/cmpea/,"Page du CMPEA du CHU de La Réunion site Sud, auquel la FHF rattache les secteurs infanto-juvéniles 03 et 04 ; la page ne cite pas les codes."
 99I04,,https://www.chu-reunion.fr/service/cmpea/,"Page du CMPEA du CHU de La Réunion site Sud, auquel la FHF rattache les secteurs infanto-juvéniles 03 et 04 ; la page ne cite pas les codes."
+62I08,CMP Auchy-les-Hesdin,https://www.epsm-camiers.com/le-cmp-centre-medico-psychologique-dauchy-les-hesdin/,
