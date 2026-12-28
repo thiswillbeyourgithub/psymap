@@ -232,5 +232,60 @@
     "archive_pending": true,
     "sha256": "8906d55a14b7bca38a29cba8b2435f4598317c3dafc482ac2d6735c08c4fd122",
     "file": "chdenain-livret-2026.pdf"
+  },
+  "ghtpsy-centre-de-soins-la-tonnelle-2026": {
+    "note": "Nord, EPSM des Flandres full-time unit La Tonnelle (its downloadable leaflet calls it an « unité d'hospitalisation à temps complet »), listed under « Hôpitaux et cliniques » of sector 59G01; the EPSM welcome booklet (June 2022, https://www.ghtpsy-npdc.fr/sites/default/files/2022-06/Livret%20accueil%20EPSM%20des%20Flandres.pdf) lists it under the shared Dunkerque pole of 59G01 and 59G03.",
+    "name": "« Centre de Soins La Tonnelle » (EPSM des Flandres), site du GHT de psychiatrie du Nord - Pas-de-Calais, consultée en décembre 2026",
+    "title": "GHT de psychiatrie du Nord - Pas-de-Calais, Centre de Soins La Tonnelle",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ghtpsy-npdc.fr/structure/epsm-fl/centre-de-soins-la-tonnelle",
+    "archive_pending": true,
+    "sha256": "32f2a097693f8a766fa95a44f241d5ba1c34dd613f1e94db528f7cf474d9fea6",
+    "file": "ghtpsy-centre-de-soins-la-tonnelle-2026.html",
+    "append": true
+  },
+  "ghtpsy-clinique-psychotherapique-de-rosendael-2026": {
+    "note": "Nord, EPSM des Flandres Clinique psychothérapique de Rosendaël, listed under « Hôpitaux et cliniques » (not « Hôpitaux de jour ») of sector 59G01; the EPSM welcome booklet (June 2022, https://www.ghtpsy-npdc.fr/sites/default/files/2022-06/Livret%20accueil%20EPSM%20des%20Flandres.pdf) lists it under the shared Dunkerque pole of 59G01 and 59G03 with the phone 03 28 59 60 70 (the page prints a malformed number, not transcribed).",
+    "name": "« Clinique Psychothérapique de Rosendaël » (EPSM des Flandres), site du GHT de psychiatrie du Nord - Pas-de-Calais, consultée en décembre 2026",
+    "title": "GHT de psychiatrie du Nord - Pas-de-Calais, Clinique Psychothérapique de Rosendaël",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ghtpsy-npdc.fr/structure/epsm-fl/clinique-psychotherapique-de-rosendael",
+    "archive_pending": true,
+    "sha256": "cc790d2dccf4078985dc5c4a47abcd6893c8553776acbd75d0913f677bead510",
+    "file": "ghtpsy-clinique-psychotherapique-de-rosendael-2026.html",
+    "append": true
+  },
+  "ghtpsy-centre-de-soins-du-nombre-dor-2026": {
+    "note": "Nord, EPSM des Flandres Centre de soins du Nombre d'Or, listed under « Hôpitaux et cliniques » (not « Hôpitaux de jour ») of sector 59G02, with visiting hours; the EPSM welcome booklet (June 2022) lists it under 59G02 too.",
+    "name": "« Centre de Soins du Nombre d'Or » (EPSM des Flandres), site du GHT de psychiatrie du Nord - Pas-de-Calais, consultée en décembre 2026",
+    "title": "GHT de psychiatrie du Nord - Pas-de-Calais, Centre de Soins du Nombre d'Or",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ghtpsy-npdc.fr/structure/epsm-fl/centre-de-soins-du-nombre-dor",
+    "archive_pending": true,
+    "sha256": "8af12de37213a71ae95161f330e31a5f57c7bbadb984dd1f6706b208e6998dfc",
+    "file": "ghtpsy-centre-de-soins-du-nombre-dor-2026.html",
+    "append": true
+  },
+  "ghtpsy-centre-de-soins-jean-baptiste-pussin-2026": {
+    "note": "Nord, EPSM des Flandres Centre de soins Jean-Baptiste Pussin, listed under « Hôpitaux et cliniques » (not « Hôpitaux de jour ») of sector 59G04; the EPSM welcome booklet (June 2022) lists it under 59G04 too.",
+    "name": "« Centre de soins Jean-Baptiste Pussin » (EPSM des Flandres), site du GHT de psychiatrie du Nord - Pas-de-Calais, consultée en décembre 2026",
+    "title": "GHT de psychiatrie du Nord - Pas-de-Calais, Centre de soins Jean-Baptiste Pussin",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ghtpsy-npdc.fr/structure/epsm-fl/centre-de-soins-jean-baptiste-pussin",
+    "archive_pending": true,
+    "sha256": "3eaf590689c7400f59280fb2fc6e020872e877e07af1300d53e3569527eec289",
+    "file": "ghtpsy-centre-de-soins-jean-baptiste-pussin-2026.html",
+    "append": true
+  },
+  "ghtpsy-unites-toria-et-melusine-2026": {
+    "note": "Nord, EPSM des Flandres full-time units Toria and Mélusine (bâtiment des USN, Armentières), listed under « Hôpitaux et cliniques » of sector 59G06; the EPSM welcome booklet (June 2022, https://www.ghtpsy-npdc.fr/sites/default/files/2022-06/Livret%20accueil%20EPSM%20des%20Flandres.pdf) lists them under the shared Armentières heading of 59G05 and 59G06.",
+    "name": "« Unités Toria et Mélusine » (EPSM des Flandres), site du GHT de psychiatrie du Nord - Pas-de-Calais, consultée en décembre 2026",
+    "title": "GHT de psychiatrie du Nord - Pas-de-Calais, Unités Toria et Mélusine",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ghtpsy-npdc.fr/structure/epsm-fl/unites-toria-et-melusine",
+    "archive_pending": true,
+    "sha256": "f40ac2b02d1a37e0bb2c360404ca56549c10eddca88a165037631fefc83167c1",
+    "file": "ghtpsy-unites-toria-et-melusine-2026.html",
+    "append": true
   }
 }

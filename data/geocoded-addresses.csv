@@ -1610,6 +1610,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"21, avenue du Maréchal Foch, 59130 Lambersart",50.64803,3.02710,0.97,housenumber,Avenue du Maréchal Foch,59130,Lambersart,,59328
 59,"21, rue Gambetta - BP 19, 59490 Somain",50.35862,3.28301,0.83,housenumber,Rue Leon Gambetta,59490,Somain,,59574
 59,"21, rue du Bruille, 59230 Saint-Amand-les-Eaux",50.44801,3.42514,0.96,housenumber,Rue du Bruille,59230,Saint-Amand-les-Eaux,,59526
+59,"229 av du Général de Gaulle, 59180 Cappelle-La-Grande",50.99879,2.37142,0.87,housenumber,Avenue du Général de Gaulle,59180,Cappelle-la-Grande,,59131
+59,"229 av du Général de Gaulle, 59180 Cappelle-la-Grande",50.99879,2.37142,0.87,housenumber,Avenue du Général de Gaulle,59180,Cappelle-la-Grande,,59131
 59,"234 rue Pierre Mauroy, 59000 Lille",50.63063,3.06842,0.88,housenumber,Rue Pierre Mauroy,59800,Lille,Lille,59350
 59,"239, rue du Faubourg de Roubaix, 59000 Lille",50.64242,3.09154,0.90,housenumber,Rue du Faubourg de Roubaix,59800,Lille,Lille,59350
 59,"24, boulevard Pasteur - BP 249, 59607 Maubeuge cedex",50.27903,3.96176,0.75,housenumber,Boulevard Louis Pasteur,59600,Maubeuge,,59392
@@ -1661,10 +1663,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 59,"91, rue Wagon, 59500 Douai",50.36883,3.08798,0.73,housenumber,Rue Maurice Wagon,59500,Douai,,59178
 59,"91, rue du Dr V. Leplat, 59150 Wattrelos",50.70011,3.21204,0.65,street,Rue du Docteur Victor Leplat,59150,Wattrelos,,59650
 59,"92, rue du Général De Gaulle, 59370 Mons-en-Barœul",50.64511,3.10069,0.98,housenumber,Rue du Général De Gaulle,59370,Mons-en-Barœul,,59410
+59,"967 av de Rosendaël, J. Callache, 59385 Dunkerque Cedex 1",51.03850,2.39914,0.61,housenumber,Avenue de Rosendaël Jacques Collache,59240,Dunkerque,Dunkerque,59183
 59,"Avenue Aristide Briand, 59280 Armentières",50.68900,2.88345,0.96,street,Avenue Aristide Briand,59280,Armentières,,59017
+59,"Bâtiment des USN, 104 rue du Général Leclerc, 59280 Armentières",50.68359,2.88859,0.97,housenumber,Rue du General Leclerc,59280,Armentières,,59017
 59,"Château Leroux, 272 rue Jean-Jaurès, 59264 Onnaing",50.38666,3.60105,0.97,housenumber,Rue Jean Jaurès,59264,Onnaing,,59447
 59,Route de Cambrai 59187 Dechy,50.33788,3.09924,0.95,street,Route de Cambrai,59187,Dechy,,59170
 59,"Rue de l'Hôpital - BP 29, 59611 Fourmies cedex",50.01175,4.05964,0.85,street,Rue de l'Hôpital,59610,Fourmies,,59249
+59,Rue du Pont Neuf 59240 Dunkerque,51.03558,2.40092,0.98,street,Rue du Pont Neuf,59240,Dunkerque,Dunkerque,59183
 59,"Résidence Hollebecque, rue du commissariat, 59190 Hazebrouck",50.72156,2.54110,0.60,street,Rue du Commissariat,59190,Hazebrouck,,59295
 59,"avenue Désandrouin, Bâtiment Désandrouin, Valenciennes",50.36131,3.49538,0.98,street,Avenue Desandrouin,59300,Valenciennes,,59606
 59,"rue George Sand, 59760 Grande-Synthe",51.01745,2.30887,0.96,street,Rue George Sand,59760,Grande-Synthe,,59271
