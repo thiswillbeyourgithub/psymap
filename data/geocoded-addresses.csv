@@ -53,6 +53,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 03,"1 Rue du Stade, 03800 Gannat",46.10339,3.19678,0.96,housenumber,Rue du Stade,03800,Gannat,,03118
 03,"10 Rue Lakanal, 03100 Montluçon",46.33983,2.59707,0.97,housenumber,Rue Lakanal,03100,Montluçon,,03185
 03,"107 Rue Jean de Lingendes, 03290 Dompierre-sur-Besbre",46.51855,3.67790,0.96,housenumber,Rue Jean de Lingendes,03290,Dompierre-sur-Besbre,,03102
+03,"12 avenue du 11 Novembre, Cérilly",46.61897,2.81524,0.96,housenumber,Avenue du 11 Novembre,03350,Cérilly,,03048
 03,"18 Avenue du 8 Mai 1945, 03100 Montluçon",46.34262,2.60824,0.97,housenumber,Avenue du 8 Mai 1945,03100,Montluçon,,03185
 03,"18 rue des Tanneries, 03000 Moulins",46.56526,3.33576,0.97,housenumber,Rue des Tanneries,03000,Moulins,,03190
 03,"24 rue Bintot, Vichy",46.12841,3.42252,0.97,housenumber,Rue Bintot,03200,Vichy,,03310
@@ -75,6 +76,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 03,"Espace Georges Canguilhem, Impasse Victoria, Vichy",46.12792,3.42212,0.46,street,Impasse Victoria,03200,Vichy,,03310
 03,"Maison Médicale, 4bis avenue du Stade, Lurcy-Lévis",46.73451,2.94389,0.80,street,Avenue du Stade,03320,Lurcy-Lévis,,03155
 03,"Maison de Santé Pluridisciplinaire, 91 Boulevard Jean Bignon, 03160 Bourbon-L'Archambault",46.58286,3.04923,0.90,street,Boulevard Jean Bignon,03160,Bourbon-l'Archambault,,03036
+03,"Maison de Santé, 6ter rue Charles-Louis Philippe, Cosne-d'Allier",46.47835,2.83114,0.95,housenumber,Rue Charles Louis Philippe,03430,Cosne-d'Allier,,03084
 03,"Route de Vichy, 03290 Dompierre-sur-Besbre",46.51332,3.67567,0.96,street,Route de Vichy,03290,Dompierre-sur-Besbre,,03102
 03,"Rue Roger Dégoulange, 03250 Le Mayet-de-Montagne",46.07129,3.66434,0.95,street,Rue Roger Dégoulange,03250,Le Mayet-de-Montagne,,03165
 03,"Rue de la Gendarmerie, 03150 Varennes-sur-Allier",46.31545,3.39760,0.95,street,Rue de la Gendarmerie,03150,Varennes-sur-Allier,,03298

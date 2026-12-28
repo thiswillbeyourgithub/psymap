@@ -11,6 +11,8 @@ ch-moulins-yzeure-cmp-adulte-saint-pourcain,0,03G02,CMP adulte de Saint-Pourçai
 ch-vichy-cmp-vichy-ouest,0,03G03,CMP Vichy Ouest (CH de Vichy),"Espace Georges Canguilhem, Impasse Victoria, Vichy",04 70 97 33 99,"Page sans code : secteur Vichy-Ouest, dont l'antenne de Gannat (10 rue Saint-James, sur rendez-vous) est dans le 03G03 (carte ANAP). FINESS donne pour Gannat 1 rue du Stade."
 ch-vichy-cmp-vichy-est,0,03G04,CMP Vichy Est (CH de Vichy),"24 rue Bintot, Vichy",04 70 97 13 73,"Espace Georges Canguilhem, 2e étage. Page sans code : secteur Vichy-Est, avec antennes à Cusset, Varennes-sur-Allier, Lapalisse et Le Mayet-de-Montagne (sans adresse), communes du 03G04. FINESS donne 2 avenue de l'Europe."
 ch-ainay-secteur,0,03G07,CMP adultes Lurcy-Lévis,"Maison Médicale, 4bis avenue du Stade",04 70 02 26 33,À Lurcy-Lévis (03320). La fiche Santé.fr de décembre 2026 donne la place Charles de Gaulle.
+ch-ainay-secteur,0,03G07,CMP adultes Cérilly,12 avenue du 11 Novembre,04 70 67 55 41 / 04 70 02 26 33,À Cérilly (03350).
+ch-ainay-secteur,0,03G07,Antenne du CMP adultes à Cosne-d'Allier,"Maison de Santé, 6ter rue Charles-Louis Philippe",04 70 02 26 33,À Cosne-d'Allier (03430).
 sante-fr-cmp-montlucon-ouest-03g06,0,03G06,CMP adultes Lakanal de Montluçon,"10 Rue Lakanal, 03100 Montluçon",04 70 02 81 10,
 sante-fr-cmp-montlucon-03i03,0,03I03,CMP enfants et adolescents de Montluçon,"3 Rue Jean Billaud, 03100 Montluçon",04 70 02 17 60,
 sante-fr-cmp-enfants-cosne-dallier,0,03I03,CMP enfants et adolescents de Cosne-d'Allier,"4 Place du Coq Chantant, 03430 Cosne-d’Allier",04 70 02 30 30,"Standard du CH de Montluçon, seul numéro de la fiche. Secteur de l'unité FINESS, qui la mettait « cht du Petit Bois »."
