@@ -1,8 +1,8 @@
 """
 Run the JavaScript tests (tests/*.mjs: search engine, shared page helpers)
 from pytest, so that a single `pytest` runs everything. Skipped when node is
-not installed or web/data.jsonl and web/france.jsonl are not built (the JS
-tests load them).
+not installed or the web/*.jsonl files are not built (the JS tests load
+them).
 """
 
 import shutil
@@ -14,10 +14,13 @@ import pytest
 HERE = Path(__file__).resolve().parent
 DATA_FILE = HERE.parent / "web" / "data.jsonl"
 FRANCE_FILE = HERE.parent / "web" / "france.jsonl"
+STREETS_FILE = HERE.parent / "web" / "streets-idf.jsonl"
 
 
 @pytest.mark.skipif(shutil.which("node") is None, reason="node not installed")
-@pytest.mark.skipif(not DATA_FILE.exists() or not FRANCE_FILE.exists(), reason="web/data.jsonl or web/france.jsonl not built")
+@pytest.mark.skipif(
+    not all(f.exists() for f in (DATA_FILE, FRANCE_FILE, STREETS_FILE)), reason="web/data.jsonl, france.jsonl or streets-idf.jsonl not built"
+)
 def test_search_js() -> None:
     proc = subprocess.run(
         ["node", "--test", *map(str, sorted(HERE.glob("*.mjs")))],

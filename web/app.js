@@ -5,7 +5,8 @@
  * lives in selection.js and the autocomplete lists of the advanced search
  * in autocomplete.js; this file wires them to the page.
  *
- * Everything runs in the browser from data.jsonl; the only network request
+ * Everything runs in the browser from data.jsonl (plus streets-idf.jsonl
+ * and france.jsonl, fetched when needed); the only network request
  * besides the static files is the optional address check (BAN geocoder of
  * the IGN, data.geopf.fr), sent only when the user presses the button.
  *
@@ -22,6 +23,7 @@ import { compareVersions, unseenVersions, takeSeenVersion, changelogHtml } from 
 import { adaptiveDebounce, RECENT_KEY, pruneRecent, addRecent, navMove } from "./searchbox.js";
 import { selected, toggleSelected, renderSelBar, openPrint } from "./selection.js";
 import { autocomplete } from "./autocomplete.js";
+import { parseStreetList } from "./idf-streets.js";
 import {
   idx, setIndex, ages, setAges, structuresHtml, communeHtml, approxHtml, groupHtml, showAllHtml,
 } from "./results.js";
@@ -49,6 +51,35 @@ let zone = ZONES.includes(savedZone) ? savedZone : "idf";
 let fullData = null;
 let franceLoad = null;
 let franceLoaded = false;
+
+/* The Île-de-France street list (idf-streets.js parseStreetList, from
+ * streets-idf.jsonl, about 650 KB compressed): the "did you mean" of a
+ * street typed without its commune, and the street completions of the
+ * search field, through idx.idfStreets (zone "idf" only). Fetched by the
+ * first search of that zone, after the first render, so the page never
+ * waits for it. Optional: on failure the search works as before, with a
+ * console warning and no retry before the next visit. */
+let streetList = null;
+let streetLoad = null;
+function ensureStreets() {
+  if (streetLoad || zone !== "idf") return;
+  streetLoad = fetch("streets-idf.jsonl")
+    .then((resp) => {
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      return resp.text();
+    })
+    .then(
+      (text) => {
+        streetList = parseStreetList(text, zoneData(fullData, "idf").communes);
+        if (zone !== "idf") return;
+        idx.idfStreets = streetList;
+        // Redraw the query on screen with the suggestions, unless the user
+        // is on its results (the redraw would lose their focus).
+        if (!adv.on && !out.contains(document.activeElement)) render();
+      },
+      (err) => console.warn("streets-idf.jsonl", err),
+    );
+}
 
 /* Recent searches (searchbox.js addRecent / pruneRecent: last 5, 72 h, this
  * browser only). Shown in place of the results while the search box is
@@ -113,6 +144,7 @@ function render() {
     return;
   }
   queryKey = "q:" + raw;
+  ensureStreets();
   const found = showResult(search(idx, raw, cap()), "Vérifiez l'orthographe, ou utilisez « Vérifier l'adresse » ci-dessus.", structuresHtml(searchStructures(idx, raw, cap())));
   if (found) {
     toRemember = raw;
@@ -137,11 +169,18 @@ function showResult(r, hint, before = "") {
         .join("")}</div>`,
     );
   }
+  if (r.streets.length) {
+    html.push(
+      `<div class="sugg">Vouliez-vous dire : ${r.streets
+        .map((x) => `<button type="button" data-fill="${esc(x.fill)}">${esc(x.label)}</button>`)
+        .join("")}</div>`,
+    );
+  }
   html.push(...r.communes.map(communeHtml));
   html.push(...r.approx.map(approxHtml));
   html.push(...r.groups.map(groupHtml));
   if (r.more) html.push(showAllHtml(r.more, "voie(s)"));
-  const found = Boolean(before || r.communes.length || r.approx.length || r.groups.length || r.suggestions.length);
+  const found = Boolean(before || r.communes.length || r.approx.length || r.groups.length || r.suggestions.length || r.streets.length);
   if (!found) {
     // In Île-de-France mode an address elsewhere finds nothing: say where to
     // look instead of only blaming the spelling.
@@ -534,7 +573,7 @@ $("#site").href = `https://${SITE}`;
 
 /** Index the data of the current zone and show its date in the footer. */
 function useZone() {
-  setIndex(buildIndex(zoneData(fullData, zone)));
+  setIndex({ ...buildIndex(zoneData(fullData, zone)), idfStreets: zone === "idf" ? streetList : null });
   const pending = zone === "fr" && !franceLoaded ? " Chargement des autres départements…" : "";
   $("#meta").textContent = `Données extraites le ${fullData.generated}.${pending}`;
 }

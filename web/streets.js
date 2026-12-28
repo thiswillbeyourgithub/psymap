@@ -132,7 +132,7 @@ function lev(a, b, max) {
  * words of 4+ letters ("gener" for "general"); typos are accepted on longer
  * words only, so "rue" never matches "rus". Numbers must be exact.
  */
-function wordScore(q, u, isLast) {
+export function wordScore(q, u, isLast) {
   if (q === u) return 1;
   if (/\d/.test(q) || /\d/.test(u)) return 0;
   if (u.startsWith(q) && (q.length >= 4 || (isLast && q.length >= 2))) return 0.9;
@@ -175,6 +175,19 @@ export function streetScore(q, key) {
   let score = (0.7 * total) / q.core.length + 0.3 * coverage - 0.2 * misses;
   if (q.type && key.type) score += q.type === key.type ? 0.1 : -0.1;
   return Math.max(score, 0);
+}
+
+/** Whether every typed word starts a different word of the label (no typo
+ * correction needed): "abbe gr" for "Abbé Groult rue" -> true, "abe groult"
+ * -> false. Used to flag the autocorrected completions. */
+export function typedAsPrefixes(toks, words) {
+  const used = new Set();
+  return toks.every((t) => {
+    const j = words.findIndex((w, k) => !used.has(k) && w.startsWith(t));
+    if (j < 0) return false;
+    used.add(j);
+    return true;
+  });
 }
 
 /**

@@ -34,7 +34,10 @@ const CACHE = "psymap-v1";
 // only the experimental "Toute la France" zone fetches it (app.js
 // ensureFrance), so precaching it would make every install download it.
 // Once fetched it is stored by networkFirst like any other file, so that
-// zone works offline too after one online use.
+// zone works offline too after one online use. streets-idf.jsonl (the
+// street list of the search, 2.4 MB) is left out for the same reason: the
+// search works without it (app.js ensureStreets), and networkFirst stores
+// it at its first fetch, a few seconds after the first visit.
 const PRECACHE = [
   "./",
   "print.html",
@@ -48,6 +51,7 @@ const PRECACHE = [
   "searchbox.js",
   "search.js",
   "streets.js",
+  "idf-streets.js",
   "structure-search.js",
   "print.js",
   "theme.js",

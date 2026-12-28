@@ -31,8 +31,9 @@
  */
 
 import { structure, unitCode } from "./common.js";
-import { STOPWORDS, STREET_TYPES, norm, streetParts, streetLabel, streetScore, numberStatus } from "./streets.js";
+import { STOPWORDS, STREET_TYPES, norm, streetParts, streetLabel, streetScore, numberStatus, typedAsPrefixes } from "./streets.js";
 import { structureWords, addressWords, structureId, isCmp } from "./structure-search.js";
+import { streetSuggestions } from "./idf-streets.js";
 
 // Any French postcode, not only the Île-de-France ones: the index may hold
 // other departments (zone "fr", common.js zoneData), and an unknown postcode
@@ -289,7 +290,9 @@ export function parseQuery(idx, raw, { communeNames = true } = {}) {
  *   partial name (or, when `fuzzy`, a misspelled one: "did you mean");
  *   groups: street results grouped by street (rows of a split street
  *   together), best first; approx: streets missing from the indexes, with
- *   approximate sectors (approxVoies).
+ *   approximate sectors (approxVoies); streets: "did you mean" of a street
+ *   typed without its commune, from the Île-de-France street list
+ *   (idx.idfStreets, set by app.js once loaded; idf-streets.js).
  */
 export function search(idx, raw, maxGroups = 12) {
   let q = parseQuery(idx, raw);
@@ -336,7 +339,12 @@ export function search(idx, raw, maxGroups = 12) {
       .map((x) => x.communes[0]);
     fuzzy = suggestions.length > 0;
   }
-  return { ...result(idx, q, list, maxGroups), suggestions, fuzzy };
+  const res = { ...result(idx, q, list, maxGroups), suggestions, fuzzy };
+  // A street out of the indexes typed without its commune ("rue
+  // Albert-Dhalenne"): the communes having it, to pick one.
+  if (idx.idfStreets && !q.communes.length && !list.length && !suggestions.length)
+    res.streets = streetSuggestions(idx.idfStreets, idx.communes, q);
+  return res;
 }
 
 /**
@@ -355,7 +363,7 @@ function result(idx, q, list, maxGroups) {
     .filter((c) => !(c.streets && q.street.core.length && list.some((g) => g.inHint)))
     .filter((c) => !approx.some((v) => v.commune === c.i))
     .slice(0, 8);
-  return { q, communes, suggestions: [], fuzzy: false, groups: list.slice(0, maxGroups), more: Math.max(0, list.length - maxGroups), approx };
+  return { q, communes, suggestions: [], fuzzy: false, groups: list.slice(0, maxGroups), more: Math.max(0, list.length - maxGroups), approx, streets: [] };
 }
 
 /**
@@ -386,19 +394,6 @@ function approxVoies(idx, q, list) {
     .filter((v) => v.score > 0)
     .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name, "fr"))
     .slice(0, 3);
-}
-
-/** Whether every typed word starts a different word of the label (no typo
- * correction needed): "abbe gr" for "Abbé Groult rue" -> true, "abe groult"
- * -> false. Used to flag the autocorrected completions. */
-function typedAsPrefixes(toks, words) {
-  const used = new Set();
-  return toks.every((t) => {
-    const j = words.findIndex((w, k) => !used.has(k) && w.startsWith(t));
-    if (j < 0) return false;
-    used.add(j);
-    return true;
-  });
 }
 
 /** Pseudo commune of the advanced search covering the 20 arrondissements,
