@@ -2077,6 +2077,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 70,"12 Rue Marquiset, 70300 Luxeuil les Bains",47.81765,6.37888,0.96,housenumber,Rue Marquiset,70300,Luxeuil-les-Bains,,70311
 70,"14 rue de la pêcherie, 70500 Jussey",47.82623,5.90546,0.96,housenumber,Rue de la Pêcherie,70500,Jussey,,70292
 70,"17 rue de la Charité, 70100 GRAY",47.44470,5.59312,0.95,housenumber,Rue de la Charité,70100,Gray,,70279
+70,2 rue René Heymès 70000 Vesoul,47.63543,6.13956,0.77,housenumber,Avenue René Heymes,70000,Vesoul,,70550
 70,"4 rue Parmentier, 70200 Lure",47.68560,6.48930,0.96,housenumber,Rue Parmentier,70200,Lure,,70310
 70,"49 ZI Les Giranaux, 70100 Arc Les Gray",47.45282,5.59169,0.73,street,Rue Vergy - ZI Les Giranaux,70100,Arc-lès-Gray,,70026
 70,"52 rue Jean Jaurès, 70000 VESOUL",47.61528,6.15900,0.97,housenumber,Rue Jean Jaurès,70000,Vesoul,,70550
@@ -2084,7 +2085,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 70,"71 rue Baron Bouvier, 70000 VESOUL",47.62702,6.16154,0.97,housenumber,Rue Baron Bouvier,70000,Vesoul,,70550
 70,"83 rue Carnot, 70200 LURE",47.67744,6.50446,0.74,housenumber,Avenue Carnot,70200,Lure,,70310
 70,"9 rue Carnot, 70300 LUXEUIL",47.81889,6.37957,0.70,housenumber,Rue Carnot,70300,Luxeuil-les-Bains,,70311
+70,9 rue Raymond et Lucie Aubrac 70000 VESOUL,47.63469,6.14274,0.96,housenumber,Rue Raymond et Lucie Aubrac,70000,Vesoul,,70550
 70,"Place du champ de foire, 70500 JUSSEY",47.82691,5.90295,0.95,street,Place du Champ de Foire,70500,Jussey,,70292
+70,"Rue Justin et Claude Perchot, 70160 Saint-Rémy-en-Comté",47.83252,6.09359,0.95,street,Rue Justin et Claude Perchot,70160,Saint-Rémy-en-Comté,,70472
+70,Rue Perchot 70160 SAINT-REMY,47.83252,6.09359,0.50,street,Rue Justin et Claude Perchot,70160,Saint-Rémy-en-Comté,,70472
 70,"Rue du Clair Soleil, 70190 Rioz",47.42101,6.07446,0.96,street,Rue du Clair Soleil,70190,Rioz,,70447
 71,1271 boulevard Victor Schoelcher 71000 MÂCON,46.31359,4.81540,0.95,housenumber,Boulevard Victor Schœlcher,71000,Mâcon,,71270
 71,"1271 boulevard Victor Schoelcher, 71000 MACON",46.31359,4.81540,0.95,housenumber,Boulevard Victor Schœlcher,71000,Mâcon,,71270

@@ -1,7 +1,7 @@
 {
   "ahbfc-annuaire-sante-mentale": {
     "doc": "ahbfc-annuaire-sante-mentale: transcribed_cmps.py (Haute-Saône, a web page).",
-    "note": "Haute-Saône, AHBFC (CHS de Saint-Rémy). The directory of its mental health coordination platform lists its CMPs. Lure and Luxeuil-les-Bains are only in 70G03, Vesoul only in 70G04, Arc-lès-Gray and Jussey only in 70G01 on the ANAP map; the child CMPs are named 70I01 by the page itself.",
+    "note": "Haute-Saône, AHBFC (CHS de Saint-Rémy). The directory of its mental health coordination platform lists its CMPs. Lure and Luxeuil-les-Bains are only in 70G03, Vesoul only in 70G04, Arc-lès-Gray and Jussey only in 70G01 on the ANAP map; the child CMPs are named 70I01 by the page itself. It also lists the full-time units: Matisse Sujet Agé, Renoir and the UIA of Vesoul are tied to 70G01, 70G03 and 70G04 by the unit table of the CGLPL report (visit of 29 July to 8 August 2024, PDF of May 2025, p.14-15: https://www.cglpl.fr/app/uploads/2025/05/rapport-de-visite-du-centre-hospitalier-specialise-de-saint-remy-et-nord-franche-comte-haute-saone.pdf), the unit Horizon is named 70I01 by the page itself. Matisse (adults), which the page calls intersectoral while the CGLPL labels it 70G01, is left out, as are the long-stay, autism, addiction and rehabilitation units.",
     "name": "Annuaire de la plateforme de coordination en santé mentale de l'AHBFC, décembre 2026",
     "title": "AHBFC, annuaire santé mentale",
     "edition": "décembre 2026",
