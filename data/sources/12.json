@@ -23,7 +23,7 @@
     "keep_finess": true
   },
   "ch-rodez-pedopsychiatrie": {
-    "note": "Aveyron, 12I01: CH de Rodez child psychiatry page (children 3 to 16, Nord-Aveyron sector). It gives the new address of the Rodez child CMP, 89 avenue de la Gineste (FINESS keeps 9 rue Maurice Bompard, dropped by SECTORS), and the ages of the FINESS \"CMP PIJ\" units of Rodez (adolescents) and Olemps (children 3 to 6), which SECTORS keeps out of 12G01.",
+    "note": "Aveyron, 12I01: CH de Rodez child psychiatry page (children 3 to 16, Nord-Aveyron sector). It gives the new address of the Rodez child CMP, 89 avenue de la Gineste (FINESS keeps 9 rue Maurice Bompard, dropped by SECTORS), and the ages of the FINESS \"CMP PIJ\" units of Rodez (adolescents) and Olemps (children 3 to 6), which SECTORS keeps out of 12G01. Its adolescent full-time unit, the UMPA, « intersectoriel » for « l'ensemble du département », goes on 12I01 and 12I02.",
     "name": "Page « Pédo-psychiatrie », site du CH de Rodez, juin 2026",
     "title": "CH de Rodez, pédopsychiatrie",
     "edition": "juin 2026",
@@ -112,7 +112,7 @@
     "keep_finess": true
   },
   "chsm-rodez-ou-consulter": {
-    "note": "List of the consultation sites of the CH Sainte-Marie and the other Association Hospitalière Sainte-Marie hospitals (modified December 2025), without sector code: the code comes from the FINESS unit at the same place (keep_finess).",
+    "note": "List of the consultation sites of the CH Sainte-Marie and the other Association Hospitalière Sainte-Marie hospitals (modified December 2025), without sector code: the code comes from the FINESS unit at the same place (keep_finess). Its « Clinique de Villefranche-de-Rouergue », 32 avenue Caylet, goes on 12G03 and 12G04 as a full-time unit: the CH Sainte-Marie short-stay page (https://www.chsmrodez.ahsm.fr/offre-de-soins/nos-filieres-de-soins-intersectorielles/soins-sur-une-courte-duree/, consulted December 2026) says it serves « les secteurs 12GO3 [...] et 12GO4 » with 21 beds.",
     "name": "Page « Où consulter ? », Service public de psychiatrie de l'Aveyron (CH Sainte-Marie de Rodez), décembre 2025",
     "title": "CH Sainte-Marie de Rodez, Où consulter ?",
     "edition": "décembre 2025",
@@ -145,5 +145,15 @@
     "sha256": "f899e1a69256301651da89ef64362d17c106e33606dbb18baec87fa1684eadc2",
     "file": "ch-millau-les-sites-2026.html",
     "keep_finess": true
+  },
+  "ch-millau-unite-hospitalisation-complete": {
+    "note": "Aveyron, CH de Millau page of its adult full-time unit (22 lits, Centre de Santé Mentale, rue du Printemps), with its address and phone. It goes on 12G05: the CH de Millau adult psychiatry page (https://www.ch-millau.fr/hopital/nos-services/psychiatrie-adulte/, consulted December 2026) says its psychiatry is based on « le secteur constitué par l'aire géographique du Sud-Aveyron », the hospital's only adult sector. Web page.",
+    "name": "Page « Unité d'hospitalisation complète » (psychiatrie adulte), CH de Millau, consultée en décembre 2026",
+    "title": "CH de Millau, unité d'hospitalisation complète de psychiatrie adulte",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-millau.fr/hopital/nos-services/psychiatrie-adulte/unite-dhospitalisation-complete/",
+    "archive_pending": true,
+    "sha256": "35dd791f802da677b28867d6600990b0d12bc9783d2630a26e0cf278ed83cf62",
+    "file": "ch-millau-unite-hospitalisation-complete-2026.html"
   }
 }

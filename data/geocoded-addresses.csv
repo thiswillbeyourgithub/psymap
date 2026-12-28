@@ -274,11 +274,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 12,"1, impasse des Peyrieres, 12510 Olemps",44.34482,2.55585,0.95,housenumber,Impasse des Peyrières,12510,Olemps,,12174
 12,"14, rue Mathieu Prevot, 12100 Millau",44.10436,3.08178,0.97,housenumber,Rue Mathieu Prévot,12100,Millau,,12145
 12,148 rue du printemps à Millau,44.10491,3.06854,0.90,housenumber,Rue du Printemps,12100,Millau,,12145
+12,"148, rue du Printemps, 12100 MILLAU",44.10491,3.06854,0.97,housenumber,Rue du Printemps,12100,Millau,,12145
 12,"15, boulevard de l'Ayrolle, 12100 Millau",44.09902,3.07754,0.97,housenumber,Boulevard de l'Ayrolle,12100,Millau,,12145
 12,"16 Avenue de la Vallée du Tarn, 12170 Réquista",44.03102,2.53542,0.95,housenumber,Avenue de la Vallée du Tarn,12170,Réquista,,12197
 12,"16 av st pierre, 12500 Espalion",44.52068,2.75817,0.65,housenumber,Avenue de Saint-Pierre,12500,Espalion,,12096
 12,"2 Rue de Lisbonne, 12000 Rodez",44.35986,2.55961,0.96,housenumber,Rue de Lisbonne,12000,Rodez,,12202
 12,"24 Rue Émile Maruéjouls, 12700 Capdenac-Gare",44.57315,2.08045,0.96,housenumber,Rue Émile Maruéjouls,12700,Capdenac-Gare,,12052
+12,"32 Avenue Caylet, 12200 Villefranche-de-Rouergue",44.34065,2.03222,0.85,housenumber,Avenue Joseph Caylet,12200,Villefranche-de-Rouergue,,12300
 12,32 avenue Caylet 12200 VILLEFRANCHE-DE-ROUERGUE,44.34065,2.03222,0.85,housenumber,Avenue Joseph Caylet,12200,Villefranche-de-Rouergue,,12300
 12,"32, avenue Caylet, 12200 Villefranche-de-Rouergue",44.34065,2.03222,0.85,housenumber,Avenue Joseph Caylet,12200,Villefranche-de-Rouergue,,12300
 12,"4, rue Georges Buchens, 12500 Espalion",44.51871,2.75949,0.95,housenumber,Rue Georges Buchens,12500,Espalion,,12096
@@ -292,6 +294,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 12,"89 avenue de la Gineste, 12000 Rodez",44.36319,2.55661,0.97,housenumber,Avenue de la Gineste,12000,Rodez,,12202
 12,"9 Rue Abbe Bessou, 12000 Rodez",44.35023,2.57168,0.96,housenumber,Rue Abbe Bessou,12000,Rodez,,12202
 12,"Avenue de l’Hopital, 12000 Rodez",44.35999,2.55542,0.96,street,Avenue de l’Hopital,12000,Rodez,,12202
+12,"Avenue de l’Hôpital, 12000 Rodez",44.35999,2.55542,0.96,street,Avenue de l’Hopital,12000,Rodez,,12202
 12,"Lotissement Vidal, Avenue d'Espalion, 12130 SAINT-GENIEZ D'OLT",44.46141,2.96808,0.68,street,Avenue d'Espalion,12130,Saint Geniez d'Olt et d'Aubrac,Saint-Geniez-d'Olt,12224
 12,Rue du champ du Prieur à Millau,44.09839,3.08448,0.91,street,Rue du Champ du Prieur,12100,Millau,,12145
 13,"1 Rue Sainte-Agnès, 13004 Marseille",43.31415,5.40810,0.91,street,Rue sainte agnes,13004,Marseille,,13204
