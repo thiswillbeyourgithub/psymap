@@ -16,9 +16,11 @@ epsm74-cmpi-evian,0,74I03,CMPI d'Évian-les-Bains,1 avenue de Larringes 74500 É
 epsm74-cmpi-cluses,0,74I04,CMPI de Cluses,9 route de Châtillon 74300 Cluses,04 50 96 16 86,Code du secteur déduit de l'unité FINESS à la même adresse.
 epsm74-cmpi-sallanches,0,74I04,CMPI de Sallanches,127 rue Dominique Cancellieri 74700 Sallanches,04 50 58 41 34,Code du secteur déduit de l'unité FINESS à la même adresse.
 ch-annecy-pedopsychiatrie,0,74I01,CMPI Le Périclès,Immeuble Le Périclès – Entrée A / 2ème étage – 74370 EPAGNY METZ TESSY,04 85 52 29 00,Seul intersecteur infanto-juvénile du CH Annecy Genevois.
+ch-annecy-pedopsychiatrie,0,74I01,Centre Médico Psychologique Infantile de Rumilly,7 rue des Ecoles,04 50 01 45 12,"À Rumilly. La BAN ne connaît plus la rue des Écoles ; le site de la mairie (septembre 2025) donne le 7 Promenade Philippe Perron, où FINESS place aussi cette unité."
 ch-annecy-psychiatrie-adulte,0,74G01,CMPA / CATTP de Seynod,"8, rue Blaise Pascal",04 50 52 10 56,À Seynod. La page rattache au secteur 74G01 Seynod et Rumilly.
 ch-annecy-psychiatrie-adulte,0,74G01,CMPA Rumilly,1 rue de la Forêt - 74150 Rumilly,04 85 52 29 20,La page rattache au secteur 74G01 Seynod et Rumilly.
 sante-fr-cmp-site-annecy-le-vieux-74g01,0,74G02,CMP/CATTP adultes Annecy-le-Vieux,"16 Rue des Mouettes, 74940 Annecy",04 50 66 46 06,"La fiche porte le code 74G01, mais la page Psychiatrie adulte du CH Annecy Genevois (2026) range Annecy-le-Vieux dans le secteur 74G02, avec Faverges, Thônes et Cruseilles."
+sante-fr-cmp-adultes-thones,0,74G02,CMP adultes Thônes,"Maison du canton, 74230 Thones",04 50 02 07 19,"Antenne du site d'Annecy-le-Vieux. La fiche porte le code 74G01, mais la page Psychiatrie adulte du CH Annecy Genevois (2026) range Thônes dans le secteur 74G02."
 epsm74-emas-bonneville,0,74G05,Équipe mobile d'accompagnement à la sortie,"410 rue du Manet, 74130 Bonneville",04 50 03 45 09 / 06 46 22 24 60,
 epsm74-corolle-bonneville,0,74I02,Équipe mobile de psychiatrie périnatale La Corolle,"410 Rue du Manet, 74130 Bonneville",04 50 03 45 15,
 epsm74-cattg-bonneville,0,74G05,CATTG adultes de Bonneville,12 rue du Manet,04 50 03 45 05,À Bonneville. La page écrit « 74130 Booneville ».

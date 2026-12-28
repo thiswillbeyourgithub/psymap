@@ -215,6 +215,16 @@
     "file": "sante-fr-cmp-site-annecy-le-vieux-74g01-2026.html",
     "keep_finess": true
   },
+  "sante-fr-cmp-adultes-thones": {
+    "name": "Fiche « CMP adultes Thônes », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes Thônes",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/thones/cmp-adultes-thones-0",
+    "archive_pending": true,
+    "sha256": "465464e41d8f768652eb44468cc2b35507fd0273da36f2a1ced8593e79c4bf52",
+    "file": "sante-fr-cmp-adultes-thones-2026.html",
+    "keep_finess": true
+  },
   "cglpl-annecy-2018": {
     "name": "CGLPL",
     "title": "CGLPL, rapport de visite du pôle santé mentale du CH Annecy Genevois (mai 2018)",

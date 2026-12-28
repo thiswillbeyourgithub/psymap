@@ -2086,13 +2086,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 74,"43, rue du Val Vert, Seynod, 74600 Annecy",45.89069,6.11048,0.80,housenumber,Rue du Val Vert,74600,Annecy,Seynod,74010
 74,5 rue des Mésanges 74160 Saint-Julien en Genevois,46.14474,6.07723,0.96,housenumber,Rue des Mésanges,74160,Saint-Julien-en-Genevois,,74243
 74,6 route de Vongy 74200 Thonon-les-Bains,46.38235,6.50480,0.97,housenumber,Route de Vongy,74200,Thonon-les-Bains,,74281
-74,"7, rue des Ecoles, 74150 Rumilly",45.86469,5.94534,0.67,housenumber,Rue des Tours,74150,Rumilly,,74225
-74,74230 Thônes,45.88425,6.32186,0.94,municipality,,74230,Thônes,,74280
+74,7 Promenade Philippe Perron 74150 Rumilly,45.86536,5.94662,0.96,housenumber,Promenade Philippe Perron,74150,Rumilly,,74225
 74,8 rue Blaise Pascal 74600 Annecy,45.88617,6.10455,0.97,housenumber,Rue Blaise Pascal,74600,Annecy,Seynod,74010
 74,"87, route d'Annecy, Pole Medico Social, 74350 Cruseilles",46.03218,6.10662,0.62,housenumber,Route d'Annecy,74350,Cruseilles,,74096
 74,9 route de Châtillon 74300 Cluses,46.06816,6.58148,0.70,housenumber,Avenue de Châtillon,74300,Cluses,,74081
 74,Immeuble Le Cordelier - 16 avenue Jean Léger 74500 Evian-les-Bains,46.40044,6.59394,0.96,housenumber,Avenue Jean Leger,74500,Évian-les-Bains,,74119
 74,Impasse Henri Becquerel 74100 Vétraz-Monthoux,46.18082,6.24747,0.96,street,Impasse Henri Becquerel,74100,Vétraz-Monthoux,,74298
+74,"Maison du canton, 74230 Thones",45.89820,6.34222,0.40,street,Chemin des Maisons Fleuries,74230,Thônes,,74280
 74,"impasse Henri Becquerel, 74100 Vétraz-Monthoux",46.18082,6.24747,0.96,street,Impasse Henri Becquerel,74100,Vétraz-Monthoux,,74298
 74,"rue Jean Jacques Rousseau, 74230 Thônes",45.88232,6.32652,0.96,street,Rue Jean-Jacques Rousseau,74230,Thônes,,74280
 75,"1 unité par secteur, 129, rue d’Avron, 75020 Paris",48.85329,2.40891,0.59,housenumber,Rue d'Avron,75020,Paris,,75120
