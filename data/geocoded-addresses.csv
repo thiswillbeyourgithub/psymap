@@ -755,9 +755,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 28,"7 Rue du Colonel Arnaud Beltrame, 28200 Châteaudun",48.07632,1.35721,0.96,housenumber,Rue du Colonel Arnaud Beltrame,28200,Châteaudun,,28088
 28,"Avenue Justin Clichy, 28310 Janville-en-Beauce",48.20309,1.88002,0.95,street,Avenue Justin Clichy,28310,Janville-en-Beauce,Janville,28199
 28,"Villa du Parc II, 1c rue de la République, 28110 Lucé",48.44063,1.47145,0.97,housenumber,Rue de la République,28110,Lucé,,28218
+29,"1 route de Pencran, B.P. 719, 29800 Landerneau",48.44782,-4.23479,0.79,housenumber,route de Pencran,29800,Landerneau,,29103
 29,"11 rue de Keridreuff, 29770 Audierne",48.02142,-4.53903,0.96,housenumber,Rue de Keridreuff,29770,Audierne,Audierne,29003
 29,"14, avenue de Kerarthur, 29120 Pont L'Abbé",47.86568,-4.21694,0.96,housenumber,Avenue de Kerarthur,29120,Pont-l'Abbé,,29220
+29,"15, rue Kersaint Gilly, B.P. 97237, 29672 Morlaix cedex",48.56988,-3.83061,0.62,housenumber,Rue de Kersaint-gilly,29600,Morlaix,,29151
+29,"18 Hent Glaz, 29000 Quimper",47.99762,-4.08401,0.96,housenumber,Hent Glaz,29000,Quimper,,29232
 29,"19 rue du Commandant Fernand, 29100 Douarnenez",48.09187,-4.33863,0.97,housenumber,Rue du Commandant Fernand,29100,Douarnenez,,29046
+29,"2 Avenue Foch, 29200 Brest",48.39268,-4.48757,0.72,housenumber,Avenue Maréchal Foch,29200,Brest,,29019
 29,"2 Boulevard des Frères Lumière, 29260 Lesneven",48.57534,-4.31806,0.95,housenumber,Boulevard des Frères Lumière,29260,Lesneven,,29124
 29,"2 rue Vauban, 29130 Quimperlé",47.87750,-3.55449,0.77,street,Rue Vauban,29300,Quimperlé,,29233
 29,"2, boulevard des Freres Lumieres, 29260 Lesneven",48.57534,-4.31806,0.89,housenumber,Boulevard des Frères Lumière,29260,Lesneven,,29124
@@ -782,12 +786,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 29,"61 Rue de Trégunc, 29900 Concarneau",47.86618,-3.90232,0.97,housenumber,Rue de Trégunc,29900,Concarneau,,29039
 29,"7 rue Henri Moissan, 29200 Brest",48.38308,-4.50439,0.97,housenumber,Rue Henri Moissan,29200,Brest,,29019
 29,"7 rue Madeleine Lagadec, 29150 Briec de l'Odet",48.10273,-4.00299,0.64,housenumber,Rue Madeleine Lagadec,29510,Briec,,29020
+29,"8 rue du stade, 29000 Quimper",48.00181,-4.08337,0.97,housenumber,Rue du Stade,29000,Quimper,,29232
 29,"8 rue du stade, 29107 Quimper cedex",48.00181,-4.08337,0.77,housenumber,Rue du Stade,29000,Quimper,,29232
 29,"9 rue Ty Carré, 29150 Châteaulin",48.19812,-4.08101,0.88,housenumber,Rue de Ty Carré,29150,Châteaulin,,29026
 29,"Allée de Kerdéozer, 29600 Saint-Martin-des-Champs",48.57963,-3.85028,0.95,street,Allée de Kerdéozer,29600,Saint-Martin-des-Champs,,29254
 29,"Espace Louis COZ, 16 rue Pierre Jestin, 29860 Plabennec",48.50260,-4.42332,0.96,housenumber,rue Pierre Jestin,29860,Plabennec,,29160
 29,"Maison Pour Tous, 43 B Grand Rue, 29590 Pont de Buis",48.25494,-4.08989,0.58,street,rue Grand Rue,29590,Pont-de-Buis-lès-Quimerch,,29302
 29,"Place Saint Michel, 29300 Quimperlé",47.87089,-3.54890,0.96,street,Place Saint Michel,29300,Quimperlé,,29233
+29,"Route de Ploudalmézeau, 29820 Bohars",48.44130,-4.51069,0.95,street,Route de Ploudalmézeau,29820,Bohars,,29011
 29,"Rue Nominoé Le Clos du Bois, 29160 Crozon",48.25104,-4.49155,0.59,street,rue Nominoë,29160,Crozon,,29042
 29,"Rue de l'Oratoire, 29260 Le Folgoët",48.56232,-4.33819,0.96,street,Rue de l'Oratoire,29260,Le Folgoët,,29055
 29,"Rue des Cieux, 29690 Huelgoat",48.36161,-3.74694,0.96,street,Rue des Cieux,29690,Huelgoat,,29081

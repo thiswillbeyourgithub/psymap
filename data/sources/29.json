@@ -390,5 +390,65 @@
     "sha256": "4a2c40f3bbb8dd1920a43db93062068efd5f74d098c6d20ed51f10f63fa9d76d",
     "file": "fhf-ghbs-cmp-quimperle-2026.html",
     "keep_finess": true
+  },
+  "chu-brest-psychiatrie-enfant": {
+    "note": "Finistère, CHU de Brest child and adolescent psychiatry page: its full-time unit, the CDSEA (« Unité d'hospitalisation temps plein pour les enfants de 6 à 16 ans », Hôpital de Bohars, 02 98 01 50 60), goes on 29I01, the only child sector the repository gives to the CHU de Brest. Web page.",
+    "name": "Page « Psychiatrie de l'enfant et de l'adolescent », CHU de Brest, consultée en décembre 2026",
+    "title": "CHU de Brest, psychiatrie de l'enfant et de l'adolescent",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chu-brest.fr/notre-offre-de-soin/psychiatrie-de-lenfant-et-de-ladolescent",
+    "archive_pending": true,
+    "sha256": "e27e17a6d1802434e887ae5b7cb464ca05a39905fea22aa30b7cfec1b071405d",
+    "file": "chu-brest-psychiatrie-enfant-2026.html"
+  },
+  "ch-morlaix-psychiatrie": {
+    "note": "Finistère, CH des Pays de Morlaix psychiatry page: the hospital covers « secteurs 5, 6 et 7 » and the child « secteur 3 », with the hospital address in its footer, used for the four sector admission units named in the February 2018 pole leaflet (ch-morlaix-pole-psychiatrie-2018): Trevezel on 29G05, Mouettes on 29G06, Ty Mad on 29G07 and Roc'h Huella on 29I03. The switchboard in the footer is not given for the units, so they have no phone. Web page.",
+    "name": "Page « Psychiatrie », Centre hospitalier des Pays de Morlaix, consultée en décembre 2026",
+    "title": "CH des Pays de Morlaix, psychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-morlaix.fr/psychiatrie",
+    "archive_pending": true,
+    "sha256": "a7f3c1c6dbe5d820c12265885e50f2c1212b8d97a46b4faa49b4cb9e941c0f3a",
+    "file": "ch-morlaix-psychiatrie-2026.html"
+  },
+  "ch-morlaix-pole-psychiatrie-2018": {
+    "note": "Finistère, one-page leaflet of the CH des Pays de Morlaix psychiatry pole (version of 1 February 2018), one column per sector: « Unité d'Admission Sectorielle » Trevezel under « Secteur 29 G 05 », Mouettes under 29 G 06, Ty Mad under 29 G 07 and the « Unité d'Admission » Roc'h Huella under 29 I 03, « hospitalisation à temps complet ». It prints no address: the rows cite ch-morlaix-psychiatrie for it.",
+    "name": "Dépliant « Pôle de psychiatrie - addictologie », Centre hospitalier des Pays de Morlaix, février 2018",
+    "title": "CH des Pays de Morlaix, pôle de psychiatrie - addictologie",
+    "edition": "février 2018",
+    "url": "https://www.ch-morlaix.fr/sites/default/files/2018-03/flyerpr%C3%A9sentation%20pole%20psychiatrie%20addictologie%20version%2001022018%29.pdf",
+    "archive_pending": true,
+    "sha256": "3686583f8e9424e3c3505df65366fd1ad674165ed764e1602790d6c7956ee16e",
+    "file": "ch-morlaix-pole-psychiatrie-2018.pdf"
+  },
+  "epsm-quimper-unite-armor": {
+    "note": "Finistère, EPSM du Finistère Sud page of the Armor adult admission unit, « Unité d'hospitalisation complète d'admission [...] (secteur 29G10 [...]) », with its address and phone. Web page.",
+    "name": "Page « Unité d'admission Armor », EPSM du Finistère Sud, consultée en décembre 2026",
+    "title": "EPSM Finistère Sud, unité Armor",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-quimper.fr/etablissement/unite-dadmission-armor/",
+    "archive_pending": true,
+    "sha256": "c653c333edaf6256ee2fd7d3e8abd024ce496f12da16fd1ed28c7fe2bc7b1466",
+    "file": "epsm-quimper-unite-armor-2026.html"
+  },
+  "epsm-quimper-unite-huella": {
+    "note": "Finistère, EPSM du Finistère Sud page of the Huella adult admission unit, « (secteur 29G89 [...]) »: its communes (Briec, Châteaulin, Douarnenez, Pont-Croix and part of Quimper) span 29G08 and 29G09, so it goes on both. Web page.",
+    "name": "Page « Unité d'admission Huella », EPSM du Finistère Sud, consultée en décembre 2026",
+    "title": "EPSM Finistère Sud, unité Huella",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-quimper.fr/etablissement/unite-dadmission-huella/",
+    "archive_pending": true,
+    "sha256": "47f357eb7ad72fc0b47a90e49c0259bd4e8085c9a243c4b71a9ac3751a9b478c",
+    "file": "epsm-quimper-unite-huella-2026.html"
+  },
+  "epsm-quimper-hospitalisation-adolescents": {
+    "note": "Finistère, EPSM du Finistère Sud page of the two adolescent full-time units of its child and adolescent psychiatry pole, Tremen (12 to 15) and Pennad (16 to 17), 8 rue du Stade in Quimper: they go on the three child sectors of that pole, 29I04, 29I05 and 29I45. Web page.",
+    "name": "Page « Hospitalisation complète pour adolescents (de 12 à 17 ans) », EPSM du Finistère Sud, consultée en décembre 2026",
+    "title": "EPSM Finistère Sud, hospitalisation complète pour adolescents",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-quimper.fr/etablissement/hospitalisation-complete-pour-adolescents/",
+    "archive_pending": true,
+    "sha256": "d768ce0fe2d3bd66a30066889206ebb1941ce5629051e2c1d7b93800c83c71f0",
+    "file": "epsm-quimper-hospitalisation-adolescents-2026.html"
   }
 }
