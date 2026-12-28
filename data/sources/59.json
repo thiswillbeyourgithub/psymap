@@ -419,5 +419,16 @@
     "sha256": "1b5ef578e0bb6cf6782673cf5628355488f372464239e19e763f8336e98158b9",
     "file": "ch-douai-soins-psychiatriques-en-accueil-ouvert-2026.html",
     "append": true
+  },
+  "ch-saint-amand-hospitalisation-complete": {
+    "note": "Nord, CH de Saint-Amand-les-Eaux psychiatry page as of December 2026: sector 59G29 includes two full-time units at 2 rue Louise de Bettignies (admission unit UASP kept; the psychosocial rehabilitation unit USRP is skipped).",
+    "name": "Page « Psychiatrie », CH de Saint-Amand-les-Eaux, consultée en décembre 2026",
+    "title": "CH de Saint-Amand-les-Eaux, psychiatrie, hospitalisation complète",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-saint-amand-les-eaux.fr/services/psychiatrie/",
+    "archive_pending": true,
+    "sha256": "6c5b311f3d041d3bfeeb1c0dd11eead9084fd439d70f5b3f1f1b494d69ec7496",
+    "file": "ch-saint-amand-psychiatrie-hospitalisation-2026.html",
+    "append": true
   }
 }
