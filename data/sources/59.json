@@ -386,5 +386,38 @@
     "sha256": "a9b6aa239f1549850a323fe9cb00e7ec7d5af0048209263dc8b2534f073f6230",
     "file": "ch-somain-hospitalisation-complete-2026.html",
     "append": true
+  },
+  "ch-douai-centre-daccueil-et-de-crise": {
+    "note": "Nord, CH de Douai, page of its Centre d'accueil et de crise (10 beds, short stays, from 16), nursing office phone, address of the hospital. The general psychiatry pole of the CH de Douai is the inter-sector 59G27-59G28 (its CMP-CATTP page, https://www.ch-douai.fr/service/cmp-cattp/, consulted in December 2026).",
+    "name": "Page « Centre d’Accueil et de Crise », CH de Douai, consultée en décembre 2026",
+    "title": "CH de Douai, Centre d’Accueil et de Crise",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-douai.fr/offre-de-soins/hospitalisation/Psychiatrie/centre-daccueil-et-de-crise/",
+    "archive_pending": true,
+    "sha256": "0e5cd23695818a9d37e659e135af777c5a2a8b1074de598c0033beea309721ff",
+    "file": "ch-douai-centre-daccueil-et-de-crise-2026.html",
+    "append": true
+  },
+  "ch-douai-soins-attentifs-en-psychiatrie": {
+    "note": "Nord, CH de Douai, page of its USAP, full-time unit for involuntary admissions in the Clinique Jean-Baptiste Pussin, nursing office phone, address of the hospital. The general psychiatry pole of the CH de Douai is the inter-sector 59G27-59G28 (its CMP-CATTP page, https://www.ch-douai.fr/service/cmp-cattp/, consulted in December 2026).",
+    "name": "Page « Soins attentifs en psychiatrie », CH de Douai, consultée en décembre 2026",
+    "title": "CH de Douai, soins attentifs en psychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-douai.fr/offre-de-soins/hospitalisation/Psychiatrie/soins-attentifs-en-psychiatrie/",
+    "archive_pending": true,
+    "sha256": "d9b01128e0bffc24468cdfc4a9b5bcbc6b0c076fe3ac36a9adf24cc93090f544",
+    "file": "ch-douai-soins-attentifs-en-psychiatrie-2026.html",
+    "append": true
+  },
+  "ch-douai-soins-psychiatriques-en-accueil-ouvert": {
+    "note": "Nord, CH de Douai, page of its USAO, full-time unit in soins libres in the Clinique Jean-Baptiste Pussin, nursing office phone, address of the hospital. The general psychiatry pole of the CH de Douai is the inter-sector 59G27-59G28 (its CMP-CATTP page, https://www.ch-douai.fr/service/cmp-cattp/, consulted in December 2026).",
+    "name": "Page « Soins psychiatriques en accueil ouvert », CH de Douai, consultée en décembre 2026",
+    "title": "CH de Douai, soins psychiatriques en accueil ouvert",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-douai.fr/offre-de-soins/hospitalisation/Psychiatrie/soins-psychiatriques-en-accueil-ouvert/",
+    "archive_pending": true,
+    "sha256": "1b5ef578e0bb6cf6782673cf5628355488f372464239e19e763f8336e98158b9",
+    "file": "ch-douai-soins-psychiatriques-en-accueil-ouvert-2026.html",
+    "append": true
   }
 }
