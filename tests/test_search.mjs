@@ -677,3 +677,25 @@ test("isHospitalUnit: list H full-time units appear on each of their sectors", (
   ];
   assertHospitalUnits(cases);
 });
+
+test("isHospitalUnit: list I full-time units appear on each of their sectors", () => {
+  // [code, unit name, address]: one unit per sector, shared units on every
+  // sector they serve (CHU de Nîmes, Nouvel Hôpital de Navarre, CHU de
+  // Nantes, CH de Rouffach, adolescent units).
+  const cases = [
+    ["04G02", /Camille-Claudel/, /Digne-les-Bains/],
+    ["11G01", /Javouhey/, /Limoux/],
+    ...each(["18G01", "18G02"], /Musset/, /BOURGES/),
+    ...each(["27G01", "27G02"], /Erable pourpre/, /Navarre/),
+    ...each(["30G01", "30G02"], /psychiatrie polyvalente/, /Mas de Lauze/),
+    ["34G01", /Mairet/, /Montpellier/],
+    ...each(["44G03", "44G04"], /Antoni-Gaudi/, /Saint-Jacques/),
+    ["44G08", /Picasso/, /Bouguenais/],
+    ["52I01", /MODADO/, /Saint-Dizier/],
+    ["68G01", /du Parc/, /Colmar/],
+    ...each(["68G04", "68G05"], /18\/1/, /Rouffach/),
+    ["68G10", /Roggenberg/, /Altkirch/],
+    ...each(["68I01", "68I02", "68I03"], /Ado’Sphère/, /Rouffach/),
+  ];
+  assertHospitalUnits(cases);
+});
