@@ -239,6 +239,9 @@ FINESS_SOURCE: dict[str, str] = {
 # Cadillac page put it 31 rue des Cavaillès, transcribed under 33I06 as
 # "Consultation Enfant Lormont": "" drops "CMPEA LORMONT" (5 avenue de la
 # Résistance, same phone).
+# The CHU de Montpellier sector page (December 2026) puts the Mèze CMP Le
+# Clos du Moulin impasse lou Mézou, transcribed under 34G08: "" drops "CMP
+# ADULTES LE CLOS DU MOULIN MEZE" (avenue du Maréchal Leclerc, same phone).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -312,6 +315,7 @@ SECTORS: dict[str, str] = {
     "330062191": "",
     "330783275": "",
     "330064718": "",
+    "340021658": "",
 }
 
 # Start of the note of every FINESS unit, before its number (attach).

@@ -400,5 +400,15 @@
     "sha256": "b651456283410aef862d213aaf67d9814ee3009e9bce1c36f6754baddd84534e",
     "file": "ch-beziers-ueco-2026.html",
     "append": true
+  },
+  "hbt-structures-psychiatrie": {
+    "note": "Hérault, Hôpitaux du Bassin de Thau. Published September 2025, updated October 2025. Cited by the note of the CMP CATTP La Palanca (34G08): nurse line 04 30 84 12 60, older than the Santé.fr page shown.",
+    "name": "Page « Structures de psychiatrie », site des Hôpitaux du Bassin de Thau, octobre 2025",
+    "title": "Hôpitaux du Bassin de Thau, structures de psychiatrie",
+    "edition": "octobre 2025",
+    "url": "https://ch-bassindethau.fr/structures-de-psychiatrie/",
+    "archive_pending": true,
+    "sha256": "de2fc6599454d75b78d555746d589b9b23286e2b9dacfeeda7f19705b5e56d4b",
+    "file": "hbt-structures-psychiatrie-2026.html"
   }
 }
