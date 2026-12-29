@@ -2131,11 +2131,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 69,2 avenue Marie-Thérèse Prost 69250 Neuville sur Saône,45.87713,4.84187,0.95,housenumber,Avenue Marie-Thérèse Prost,69250,Neuville-sur-Saône,,69143
 69,2 bis avenue Marcel Cachin 69200 Vénissieux,45.69331,4.87590,0.91,housenumber,Avenue Marcel Cachin,69200,Vénissieux,,69259
 69,20 boulevard des droits de l'homme 69120 Vaulx-en-Velin,45.76304,4.93309,0.97,housenumber,Boulevard des Droits de l'Homme,69120,Vaulx-en-Velin,,69256
-69,"20, boulevard des Droits de l'Homme, 69120 Vaulx-en-Velin",45.76304,4.93309,0.97,housenumber,Boulevard des Droits de l'Homme,69120,Vaulx-en-Velin,,69256
 69,21 rue Jules Ferry 69200 Vénissieux,45.69893,4.88620,0.97,housenumber,Rue Jules Ferry,69200,Vénissieux,,69259
 69,"215, route de Vienne, 69008 Lyon 8e",45.73088,4.85373,0.89,housenumber,Route de Vienne,69008,Lyon,,69388
 69,"23 Rue Persoz, 69100 Villeurbanne",45.76218,4.88814,0.97,housenumber,Rue Persoz,69100,Villeurbanne,,69266
-69,"25 rue Jules Romains, 69120 Vaulx-en-velin",45.77834,4.91945,0.96,housenumber,Rue Jules Romains,69120,Vaulx-en-Velin,,69256
 69,"25, rue Jules Romains, 69120 Vaulx-en-Velin",45.77834,4.91945,0.96,housenumber,Rue Jules Romains,69120,Vaulx-en-Velin,,69256
 69,26 rue des Fayettes 69400  Villefranche s/s,45.98975,4.71894,0.82,housenumber,Rue des Fayettes,69400,Villefranche-sur-Saône,,69264
 69,278 rue de l’Ancienne Distillerie 69400 Gleizé,45.99734,4.70149,0.96,housenumber,Rue de l’Ancienne Distillerie,69400,Gleizé,,69092
@@ -2178,7 +2176,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 69,71 rue François Peissel 69300 Caluire,45.79610,4.84152,0.79,housenumber,Rue François Peissel,69300,Caluire-et-Cuire,,69034
 69,72 route de Vienne 69320 Feyzin,45.67111,4.86001,0.97,housenumber,Route de Vienne,69320,Feyzin,,69276
 69,77 rue Maryse Bastié 69008 Lyon,45.73282,4.87405,0.98,housenumber,Rue Maryse Bastié,69008,Lyon,,69388
-69,"9 rue Marcel Therras, 69150 Décines-charpieu",45.77391,4.97359,0.96,housenumber,Rue Marcel Therras,69150,Décines-Charpieu,,69275
+69,9 rue Marcel Therras 69150 Décines,45.77391,4.97359,0.76,housenumber,Rue Marcel Therras,69150,Décines-Charpieu,,69275
 69,9 rue des Teinturiers 69100 VILLEURBANNE,45.76997,4.86690,0.97,housenumber,Rue des Teinturiers,69100,Villeurbanne,,69266
 69,95 Bd Pinel 69678 Bron cedex,45.74205,4.89414,0.50,housenumber,Boulevard Pinel,69500,Bron,,69029
 69,"95, Boulevard PINEL - BP 300 39 69678 BRON CEDEX",45.74205,4.89414,0.71,housenumber,Boulevard Pinel,69500,Bron,,69029

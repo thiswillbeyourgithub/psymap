@@ -1,7 +1,7 @@
 {
   "vinatier-offre-de-soins-2023": {
-    "doc": "vinatier-offre-de-soins-2023: transcribed_cmps.py (Rhône, adult CMPs of 69G01-G10 and G12, p. 6, keep_finess).",
-    "note": "keep_finess: Its adult CMPs are named after the communes or Lyon arrondissements they serve, each a whole ANAP sector (69G01-G10, G12); the other FINESS units of those sectors stay listed.",
+    "doc": "vinatier-offre-de-soins-2023: transcribed_cmps.py (Rhône, adult CMPs of 69G01-G09, p. 6, keep_finess).",
+    "note": "keep_finess: Its adult CMPs are named after the communes or Lyon arrondissements they serve, each a whole ANAP sector (69G01-G09; the Vinatier structure directory, more recent, gives those of 69G10 and 69G12); the other FINESS units of those sectors stay listed.",
     "name": "« Nouvelle offre de soins », CH Le Vinatier, janvier 2023",
     "title": "CH Le Vinatier, nouvelle offre de soins",
     "edition": "janvier 2023",
@@ -474,5 +474,27 @@
     "sha256": "4c7df4d954bbde6f53dc4db30533ad52a8d4a10af12852906813b0379ce73d85",
     "file": "vinatier-flavigny-2026.html",
     "append": true
+  },
+  "vinatier-annuaire-page-3": {
+    "note": "Rhône, CMP adultes de Vaulx-en-Velin (69G12), plus récent que la brochure de janvier 2023.",
+    "name": "Annuaire des structures du CH Le Vinatier (page 3), consultée en décembre 2026",
+    "title": "CH Le Vinatier, annuaire des structures (page 3)",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-le-vinatier.fr/annuaires/structures-539.html?tx_stratishospitalpsycho_structures%5B__widget_0%5D%5BcurrentPage%5D=3&cHash=d957a9f3f97139497a8e6091dfa79557",
+    "archive_pending": true,
+    "sha256": "8d18ad0e6f980e87b4819f4cc6f5511dd8a889e7faff7ec5a1e221bb9f7ec506",
+    "file": "vinatier-annuaire-page-3-2026.html",
+    "keep_finess": true
+  },
+  "vinatier-annuaire-page-4": {
+    "note": "Rhône, CMP/CADEO adultes de Décines-Charpieu (69G10), plus récent que la brochure de janvier 2023.",
+    "name": "Annuaire des structures du CH Le Vinatier (page 4), consultée en décembre 2026",
+    "title": "CH Le Vinatier, annuaire des structures (page 4)",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-le-vinatier.fr/annuaires/structures-539.html?tx_stratishospitalpsycho_structures%5B__widget_0%5D%5BcurrentPage%5D=4&cHash=41525e74c46919684cd24a21524d1480",
+    "archive_pending": true,
+    "sha256": "e27a48e65ccb56482bfcade9fe21cafb50581b3b4f5e9da4dfee10d785e8c4db",
+    "file": "vinatier-annuaire-page-4-2026.html",
+    "keep_finess": true
   }
 }
