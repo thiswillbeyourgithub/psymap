@@ -1,6 +1,7 @@
 """
 Official documents over the ANAP map: a commune takes the sector its
-documents agree on against the map.
+documents agree on against the map, or against the Psycom guide of its
+department in Île-de-France (its reference, commune_checks.reference).
 
 The map dates from about 2018 and some departments were re-zoned since.
 When at least two documents (keys of "guides") give the same other sector
@@ -23,7 +24,7 @@ from dataclasses import dataclass
 
 from loguru import logger
 
-from commune_checks import reference, retained_text, spell_names
+from commune_checks import reference, reference_page, reference_source, retained_text, spell_names
 from commune_documents import HOSPITAL_SEP, code_sectors
 from coverage import has_cmp
 from issues import base_codes, make_issue
@@ -33,8 +34,9 @@ from llm_pages import KIND_LABELS
 @dataclass
 class Followed:
     """
-    An age of an ANAP commune whose map sector gives way to the one its
-    official documents agree on (follow_documents).
+    An age of a commune whose reference sector (the ANAP map's, or the
+    Psycom guide's in Île-de-France) gives way to the one its official
+    documents agree on (follow_documents).
 
     Attributes
     ----------
@@ -43,12 +45,15 @@ class Followed:
     kind : str
         "a" or "c".
     old, new : str
-        The map's sector and the documents' one, e.g. "14G02", "14G08".
-    page : str
-        "page" of the commune's ANAP part (its INSEE code on the map).
+        The reference's sector and the documents' one, e.g. "14G02", "14G08".
+    page : int | str
+        Page of the commune's part in its reference for `kind`
+        (commune_checks.reference_page: its INSEE code on the map).
     src : list[tuple[str, int | str]]
         (key in "guides", page) of each document giving `new`, in the order
         of the `docs` of follow_documents.
+    ref : str
+        The reference, "anap" or the department of the guide, e.g. "78".
     """
 
     insee: str
@@ -57,16 +62,18 @@ class Followed:
     kind: str
     old: str
     new: str
-    page: str
+    page: int | str
     src: list[tuple[str, int | str]]
+    ref: str = "anap"
 
 
 def follow_documents(
     *, entries: list[dict], docs: dict[str, dict[str, dict[str, list[tuple]]]], sectors: dict[str, dict], decisive: dict[str, frozenset[str] | None] | None = None,
 ) -> list[Followed]:
     """
-    The ages of the ANAP communes whose official documents agree on another
-    sector than the map's, which the commune then takes (follow).
+    The ages of the communes whose official documents agree on another
+    sector than their reference's, the ANAP map or, in Île-de-France, the
+    Psycom guide of the department, which the commune then takes (follow).
 
     The map dates from about 2018 and some departments were re-zoned since
     (Calvados, ARS Normandie, April 2019): when at least two documents (keys
@@ -87,7 +94,7 @@ def follow_documents(
     >>> sectors = {"14G08": {"st": [{"n": "CMP"}]}}
     >>> two = {"caen-2019": {"14009": {"a": [("14G08", 3)]}}, "caen-tool": {"14009": {"a": [("14G08", "77")], "c": [("14I01", "77")]}}}
     >>> follow_documents(entries=entries, docs=two, sectors=sectors)
-    [Followed(insee='14009', name='Amfreville', d='14', kind='a', old='14G02', new='14G08', page='14009', src=[('caen-2019', 3), ('caen-tool', '77')])]
+    [Followed(insee='14009', name='Amfreville', d='14', kind='a', old='14G02', new='14G08', page='14009', src=[('caen-2019', 3), ('caen-tool', '77')], ref='anap')]
 
     One document is not enough, and one giving the map's sector blocks:
 
@@ -98,6 +105,15 @@ def follow_documents(
     >>> follow_documents(entries=entries, docs={"caen-2019": two["caen-2019"]}, sectors=sectors, decisive={"caen-2019": frozenset({"50"})})
     []
     >>> follow_documents(entries=entries, docs=two | {"ars": {"14009": {"a": [("14G02", 0)]}}}, sectors=sectors)
+    []
+
+    A commune of a Psycom guide (Île-de-France) is followed too, one of an
+    overseas document is not:
+
+    >>> guide = [{"insee": "14009", "name": "Amfreville", "d": "14", "streets": False, "parts": [part | {"page": 12}]}]
+    >>> [(f.ref, f.page) for f in follow_documents(entries=guide, docs=two, sectors=sectors)]
+    [('14', 12)]
+    >>> follow_documents(entries=[guide[0] | {"g": "ars-reunion-prs"}], docs=two, sectors=sectors)
     []
 
     Parameters
@@ -122,7 +138,8 @@ def follow_documents(
     decisive = decisive or {}
     for e in entries:
         alone = {key for key, depts in decisive.items() if depts is None or e["d"] in depts}
-        if reference(e) != "anap" or e.get("streets") or len(e["parts"]) != 1:
+        ref = reference(e)
+        if ref not in ("anap", e["d"]) or e.get("streets") or len(e["parts"]) != 1:
             continue
         part = e["parts"][0]
         for kind in KIND_LABELS:
@@ -139,7 +156,7 @@ def follow_documents(
             (new,) = codes
             if new == old or not has_cmp(sectors.get(new)) or any(new not in h for h in hospitals):
                 continue
-            out.append(Followed(e["insee"], e["name"], e["d"], kind, old, new, part["page"], [(key, pg) for key, (_, pg) in agreeing.items()]))
+            out.append(Followed(e["insee"], e["name"], e["d"], kind, old, new, reference_page(part, kind), [(key, pg) for key, (_, pg) in agreeing.items()], ref))
     return out
 
 
@@ -173,8 +190,8 @@ def follow(*, entries: list[dict], followed: list[Followed]) -> None:
         by_insee[f.insee]["parts"][0][f.kind] = f.new
         by_dept[f.d] = by_dept.get(f.d, 0) + 1
     for d, n in sorted(by_dept.items()):
-        logger.info(f"official documents over the ANAP map in {d}: {n} commune sectors")
-    logger.info(f"official documents over the ANAP map: {len(followed)} commune sectors in {len(by_dept)} departments")
+        logger.info(f"official documents over the ANAP map or guide in {d}: {n} commune sectors")
+    logger.info(f"official documents over the ANAP map or guide: {len(followed)} commune sectors in {len(by_dept)} departments")
 
 
 def follow_issues(*, followed: list[Followed], guides: dict[str, dict]) -> list[dict]:
@@ -206,18 +223,19 @@ def follow_issues(*, followed: list[Followed], guides: dict[str, dict]) -> list[
     """
     groups: dict[tuple, list[Followed]] = {}
     for f in followed:
-        groups.setdefault((f.d, f.kind, f.old, f.new, tuple(k for k, _ in f.src)), []).append(f)
+        groups.setdefault((f.d, f.kind, f.old, f.new, tuple(k for k, _ in f.src), f.ref), []).append(f)
     out = []
-    for (d, kind, old, new, keys), found in sorted(groups.items()):
+    for (d, kind, old, new, keys, ref), found in sorted(groups.items()):
         label = KIND_LABELS[kind]
+        ref_name, ref_src = reference_source(ref=ref, page=found[0].page, kind=kind, guides=guides)
         out.append(
             make_issue(
                 kind="mismatch",
                 d=d,
                 insee=[f.insee for f in found],
                 codes=[old, new],
-                text=retained_text(who=spell_names([f.name for f in found]), label=label, old=old, new=new, sources=[guides[k] for k in keys]),
-                src=[*([k, pg, f"Secteur {label}"] for k, pg in found[0].src), ["anap", found[0].page, "Carte ANAP"]],
+                text=retained_text(who=spell_names([f.name for f in found]), label=label, old=old, new=new, sources=[guides[k] for k in keys], ref_name=ref_name),
+                src=[*([k, pg, f"Secteur {label}"] for k, pg in found[0].src), ref_src],
             )
         )
     return out

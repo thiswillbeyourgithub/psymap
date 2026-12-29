@@ -72,7 +72,7 @@ def spell_names(names: list[str]) -> str:
     return ", ".join(names[:SHOWN]) + f" et {len(names) - SHOWN} autres"
 
 
-def retained_text(*, who: str, label: str, old: str, new: str, sources: list[dict], why: str = "") -> str:
+def retained_text(*, who: str, label: str, old: str, new: str, sources: list[dict], why: str = "", ref_name: str = "la carte ANAP") -> str:
     """
     Text of a "mismatch" issue for communes whose map sector gives way to
     the one of the official documents (renumber_issues, commune_follow.follow_issues).
@@ -96,6 +96,8 @@ def retained_text(*, who: str, label: str, old: str, new: str, sources: list[dic
         Entries of "guides" of the documents giving `new`.
     why : str
         Said after the new sector, e.g. ", secteur absent de la carte".
+    ref_name : str
+        The reference giving `old` (reference_source), the map by default.
 
     Returns
     -------
@@ -105,7 +107,7 @@ def retained_text(*, who: str, label: str, old: str, new: str, sources: list[dic
     names = spell_names([quoted(source_name(g)) for g in sources])
     verb = "donnent" if len(sources) > 1 else "donne"
     return (
-        f"Pour {who}, la carte ANAP donne le secteur {label} {old}, mais {names} {verb} {new}{why} : "
+        f"Pour {who}, {ref_name} donne le secteur {label} {old}, mais {names} {verb} {new}{why} : "
         "c'est celui retenu ici, avec ses CMP. En cas de doute, appelez le CMP indiqué, il vous orientera."
     )
 
@@ -216,6 +218,32 @@ def reference(entry: dict) -> str | None:
     refs = {p.get("g") or entry.get("g") or entry["d"] for p in entry["parts"]}
     own = {"anap", entry["d"], *(k for t in DOM_TABLES if t.dept == entry["d"] for k in t.keys)}
     return next(iter(refs)) if len(refs) == 1 and refs <= own else None
+
+
+def reference_page(part: dict, kind: str) -> int | str:
+    """
+    Page of a commune part in its reference for an age: the child sector of
+    a guide may be on another page ("pc"), the map has the INSEE code.
+
+    >>> reference_page({"a": "78G16", "c": "78I05", "page": 103, "pc": 104}, "c"), reference_page({"a": "62G01", "page": "62001"}, "c")
+    (104, '62001')
+    """
+    return part["page"] if kind == "a" else part.get("pc", part["page"])
+
+
+def reference_source(*, ref: str, page: int | str, kind: str, guides: dict[str, dict]) -> tuple[str, list]:
+    """
+    How an issue names the reference of a commune (reference), and its
+    "src" item.
+
+    >>> reference_source(ref="anap", page="62001", kind="a", guides={})
+    ('la carte ANAP', ['anap', '62001', 'Carte ANAP'])
+    >>> reference_source(ref="78", page=103, kind="c", guides={"78": {"name": "guide Yvelines 2026"}})
+    ('« guide Yvelines 2026 »', ['78', 103, 'Secteur enfant'])
+    """
+    if ref == "anap":
+        return "la carte ANAP", ["anap", page, "Carte ANAP"]
+    return quoted(source_name(guides[ref])), [ref, page, f"Secteur {KIND_LABELS[kind]}"]
 
 
 def cross_check(
@@ -346,13 +374,7 @@ def cross_check(
     for (d, kind, doc_codes, map_codes, hospital), found in groups.items():
         who = spell_names([e["name"] for e, _ in found])
         first, page = found[0]
-        ref = reference(first)
-        if ref == "anap":
-            ref_name, ref_src = "la carte ANAP", ["anap", first["parts"][0]["page"], "Carte ANAP"]
-        else:
-            part = first["parts"][0]
-            ref_name = quoted(source_name(guides[ref]))
-            ref_src = [ref, part["page"] if kind == "a" else part.get("pc", part["page"]), f"Secteur {KIND_LABELS[kind]}"]
+        ref_name, ref_src = reference_source(ref=reference(first), page=reference_page(first["parts"][0], kind), kind=kind, guides=guides)
         out.append(
             make_issue(
                 kind="mismatch",

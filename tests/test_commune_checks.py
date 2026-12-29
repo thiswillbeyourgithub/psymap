@@ -235,6 +235,29 @@ def test_follow_decisive_document() -> None:
     assert "mais « livret EPSM » donne 72G05" in i["text"]
 
 
+def test_follow_guide_commune() -> None:
+    """An Île-de-France commune, whose reference is the Psycom guide of its
+    department, follows its documents too: Guyancourt, 78I05 in the guide
+    (page 105), 78I04 on the CH de Plaisir map and CMPE page, takes 78I04;
+    the issue names the guide, and the documents then confirm it."""
+    sectors = {"78I04": {"st": [{"n": "CMP"}]}}
+    entries = [{"insee": "78297", "name": "Guyancourt", "d": "78", "streets": False,
+                "parts": [{"label": "Guyancourt", "part": "", "a": "78G18", "c": "78I05", "page": 105}]}]
+    docs = {"ch-plaisir-carte-ij-2025": {"78297": {"c": [("78I04", 1)]}}, "ch-plaisir-cmpe-guyancourt": {"78297": {"c": [("78I04", 0)]}}}
+    [f] = follow_documents(entries=entries, docs=docs, sectors=sectors)
+    assert (f.kind, f.old, f.new, f.ref, f.page) == ("c", "78I05", "78I04", "78", 105)
+    # The ARS polygons giving the guide's sector block the change.
+    assert follow_documents(entries=entries, docs=docs | {"ars-idf-ij": {"78297": {"c": [("78I05", "78297")]}}}, sectors=sectors) == []
+    guides = {"78": {"title": "Yvelines", "edition": "2026"}, "ch-plaisir-carte-ij-2025": {"name": "carte IJ"}, "ch-plaisir-cmpe-guyancourt": {"name": "CMPE"}}
+    [i] = follow_issues(followed=[f], guides=guides)
+    assert i["text"].startswith("Pour Guyancourt, « guide Yvelines 2026 » donne le secteur enfant 78I05, mais « carte IJ » et « CMPE » donnent 78I04")
+    assert i["src"][-1] == ["78", 105, "Secteur enfant"]
+    follow(entries=entries, followed=[f])
+    for key, doc in docs.items():
+        assert cross_check(entries=entries, key=key, doc=doc, guides=guides, partial=True) == []
+    assert entries[0]["chk"] == [["c", "ch-plaisir-carte-ij-2025", 1], ["c", "ch-plaisir-cmpe-guyancourt", 0]]
+
+
 def test_spell_names() -> None:
     names = [f"C{i}" for i in range(SHOWN + 2)]
     assert spell_names(names[:1]) == "C0"
