@@ -69,6 +69,17 @@ MID_PHRASE_RE = re.compile(r"(?:^|\s)(?:de|du|des|d’|d'|la|le|les|l’|l'|et|�
 TITLE_RE = re.compile(r"class[ée]e par (zone|cat[ée]gorie)", re.IGNORECASE)
 
 
+def is_cmp_name(name: str) -> bool:
+    """
+    True for a "Centre médico-psychologique" style name (the usual entry
+    point, listed first in a sector).
+
+    >>> [is_cmp_name(n) for n in ("CMP Achères", "Centre médico-psychologique", "CMPEA Rambouillet", "Unité de préparation à la sortie (UPS)")]
+    [True, True, True, False]
+    """
+    return bool(re.search(r"\bCMP\b|CENTRE M[ÉE]DICO|CMPP|CMP-?EA|CMPEA", name.upper()))
+
+
 @dataclass
 class Structure:
     """
@@ -131,8 +142,7 @@ class Structure:
     @property
     def is_cmp(self) -> bool:
         """True for "Centre médico-psychologique" style entries (the usual entry point)."""
-        n = self.name.upper()
-        return bool(re.search(r"\bCMP\b|CENTRE M[ÉE]DICO|CMPP|CMP-?EA|CMPEA", n))
+        return is_cmp_name(self.name)
 
 
 @dataclass

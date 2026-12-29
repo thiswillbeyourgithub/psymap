@@ -16,6 +16,7 @@ from departments import sector_dept
 from pdf_fonts import open_pdf
 from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS, ArreteRow, Cmp, cmp_structures, parse_annuaire, parse_arrete
 from pdf_sources import PDF_SOURCES, guide_entry, source_path
+from sector_parser import is_cmp_name
 from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier
 from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant
 from finess_parser import FINESS_SOURCE, read_finess, read_note_table, read_notes, same_structure, unmatched_notes, attach as attach_finess
@@ -225,7 +226,9 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
     key : str
         Key in pdf_sources.PDF_SOURCES of their document, "" to cite none.
     first : bool
-        Put the CMPs first, after those of the sources added before, and
+        Put the CMPs first, after those of the sources added before (a
+        unit that is not a CMP, after the sector's CMPs when none precedes
+        it), and
         drop the structures of the sector's own source they match, even at
         another number of the same street (the older copy of the same CMP;
         two fiches at one address both stay), keeping the "site" of the
@@ -290,6 +293,11 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
     >>> append_structures(sectors, [Cmp(code="92G01", name="CMP Unité du tout-petit", address="29 rue Jean Jaurès, 92230 Gennevilliers", phones=[], page=0)], key="sante-fr-z", first=True)
     >>> [s["n"] for s in sectors["92G01"]["st"]]
     ['CMP de Gennevilliers', 'CMP de Villeneuve', 'CMP de Clichy', 'CMP Unité du tout-petit', 'HDJ']
+    >>> sectors = {"78G04": {"st": [{"n": "CMP Conflans", "a": "12 avenue Carnot, 78700 Conflans-Sainte-Honorine", "p": []},
+    ...                             {"n": "HDJ Conflans", "a": "12 avenue Carnot, 78700 Conflans-Sainte-Honorine", "p": []}]}}
+    >>> append_structures(sectors, [Cmp(code="78G04", name="UPS secteur IV", address="10 rue du Champ Gaillard, 78300 Poissy", phones=[], page=0)], key="sante-fr-u", first=True)
+    >>> [s["n"] for s in sectors["78G04"]["st"]]
+    ['CMP Conflans', 'UPS secteur IV', 'HDJ Conflans']
     >>> sectors = {"75G16": {"st": [{"n": "CMP Javel", "a": "3-5, rue Eugène Millon, 75015 Paris", "p": [], "site": "CMP Centre Eugène Millon"}]}}
     >>> append_structures(sectors, [Cmp(code="75G16", name="CMP Javel", address="3-5 rue Eugène Millon, 75015 Paris", phones=[], page=0)], key="ghu", first=True)
     >>> sectors["75G16"]["st"]
@@ -309,6 +317,11 @@ def append_structures(sectors: dict[str, dict], cmps: list[Cmp], key: str = "", 
                     s.setdefault("site", site)
             kept = [s for s in st if s not in same]
             i = next((n for n, s in enumerate(kept) if "g" not in s), len(kept))
+            if not any(is_cmp_name(s["n"]) for s in new + kept[:i]):
+                # A unit that is not a CMP would come first (the UPS of
+                # 78G04): it goes after the sector's CMPs, which stay its
+                # first contact.
+                i = next((n for n, s in enumerate(kept) if n >= i and "g" not in s and not is_cmp_name(s["n"])), len(kept))
             st[:] = kept[:i] + new + kept[i:]
         elif not same:
             st += new
