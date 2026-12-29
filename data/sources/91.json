@@ -135,5 +135,16 @@
     "sha256": "b7e617a5c27a7b3911d3d2cc2a90ad49d25606e31e532c89035944aea6debac0",
     "file": "eps-bd-dispositifs-91i05-2026.html",
     "first": true
+  },
+  "eps-bd-cmp-91g08": {
+    "note": "Page of the 91G08 Grigny CMP and CATTP of the EPS Barthélemy Durand (undated; the live page is behind an anti-robot check, read from its April 2026 Wayback capture). It places the CATTP Lucien Bonnafé at 1, place aux Quinconces; the October 2026 Essonne guide, more recent, keeps 25, rue de Schio, the page's value being a structure note (data/structure-notes.csv).",
+    "name": "Page « Liste des CMP » (91G08, Grigny), EPS Barthélemy Durand, copie d'avril 2026",
+    "title": "EPS Barthélemy Durand, CMP et CATTP du secteur 91G08",
+    "edition": "avril 2026",
+    "url": "https://www.eps-barthelemy-durand.fr/copy-2-of-liste-des-cmp-g08-2",
+    "archive": "https://web.archive.org/web/20260420062109id_/https://www.eps-barthelemy-durand.fr/copy-2-of-liste-des-cmp-g08-2",
+    "pinned": "archive",
+    "sha256": "25cbbff7a58437351888c308f90550f3c0c4a556c1abe76a0d229606c9225999",
+    "file": "eps-bd-cmp-91g08-2026.html"
   }
 }
