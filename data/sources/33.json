@@ -486,5 +486,97 @@
     "sha256": "24cc9280532573bc456f72896fc1c2202843d9b807eb187c4baf85b2e0e62710",
     "file": "cglpl-ch-cadillac-2023.pdf",
     "append": true
+  },
+  "ch-libourne-psychiatrie-adulte": {
+    "note": "CH de Libourne adult psychiatry page (undated): CMP list with the new 05 24 50 17 xx numbers of Castillon-la-Bataille and Sainte-Foy-la-Grande, newer than Santé.fr (July and November 2026) and the DAC 33 cards that keep the old ones.",
+    "name": "Page « Psychiatrie adulte », site du CH de Libourne, consultée en décembre 2026",
+    "title": "CH de Libourne, psychiatrie adulte",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-libourne.fr/offres-de-soins/nos-services-medicaux/psychiatrie-adulte/",
+    "archive_pending": true,
+    "sha256": "84ae7a9599f36f06dd0b2e34af774c7a063ac68c3f915f5822021a46b7545189",
+    "file": "ch-libourne-psychiatrie-adulte-2026.html",
+    "keep_finess": true
+  },
+  "ch-libourne-pedopsychiatrie": {
+    "note": "CH de Libourne child psychiatry page (undated): CMP Foch at 05 24 50 17 20, no street; newer than the Santé.fr fiche (November 2026, 05 57 74 07 48) that gives 189 avenue du Maréchal Foch.",
+    "name": "Page « Pédopsychiatrie », site du CH de Libourne, consultée en décembre 2026",
+    "title": "CH de Libourne, pédopsychiatrie",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-libourne.fr/offres-de-soins/nos-services-medicaux/pedopsychiatrie/",
+    "archive_pending": true,
+    "sha256": "b173bb78c020973b455b8c86a5d2049c64140e8f1ae0347f92c11d6fae6c7901",
+    "file": "ch-libourne-pedopsychiatrie-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-castillon": {
+    "note": "Santé.fr (ROR) page of the adult CMP of Castillon-la-Bataille (modified 2026-07-31): 05 57 40 37 65, older than the CH de Libourne page.",
+    "name": "Fiche « CMP adultes Castillon », Santé.fr, juillet 2026",
+    "title": "Santé.fr, CMP adultes de Castillon-la-Bataille",
+    "edition": "juillet 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/castillon-la-bataille/cmp-adultes-castillon/cmp-centre-medico-psychologique-castillon",
+    "archive_pending": true,
+    "sha256": "129ba058da45cffde19844524401cd3fcf113cc83b02189e0e15c2efcf3c4b5b",
+    "file": "sante-fr-cmp-adultes-castillon-2026.html"
+  },
+  "sante-fr-cmp-adultes-sainte-foy": {
+    "note": "Santé.fr (ROR) page of the adult CMP of Sainte-Foy-la-Grande (modified 2026-11-18): 05 57 41 94 40, older than the CH de Libourne page.",
+    "name": "Fiche « CMP adultes Sainte-Foy », Santé.fr, novembre 2026",
+    "title": "Santé.fr, CMP adultes de Sainte-Foy-la-Grande",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/sainte-foy-la-grande/cmp-adultes-sainte-foy/cmp-centre-medico-psychologique-adultes-sainte-foy",
+    "archive_pending": true,
+    "sha256": "c8cc915df7e808a8c761fc5cf184162a6d06121e3a7ad46db505e0bc09a5dcd8",
+    "file": "sante-fr-cmp-adultes-sainte-foy-2026.html"
+  },
+  "sante-fr-equipe-mobile-ados-medoc": {
+    "note": "Santé.fr (ROR) page of the Médoc adolescent mobile team (modified 2026-07-31): rue de la République in Blanquefort, phone of the Blanquefort CMPEA; newer than FINESS 330783275 (20 rue du Palais de Justice, Lesparre-Médoc).",
+    "name": "Fiche « Équipe mobile ados Médoc », Santé.fr, juillet 2026",
+    "title": "Santé.fr, équipe mobile ados du Médoc (Rénovation)",
+    "edition": "juillet 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/blanquefort/csmi-centre-de-sante-mentale-infantile-renovation-cmp-centre-medico-psychologique-de-blanquefort/equipe-mobile-ados-medoc",
+    "archive_pending": true,
+    "sha256": "5fc347c1857b36b1f43590dbcca7c6b7e94728cf91edadc922981474a4d8969a",
+    "file": "sante-fr-equipe-mobile-ados-medoc-2026.html"
+  },
+  "sante-fr-cmpea-lormont": {
+    "note": "Santé.fr (ROR) page of the Lormont CMPEA (modified 2026-10-05): rue des Cavailles like the CH de Cadillac page; newer than FINESS and the June 2025 leaflet (5 avenue de la Résistance).",
+    "name": "Fiche « CMPEA Lormont CH de Cadillac », Santé.fr, octobre 2026",
+    "title": "Santé.fr, CMPEA de Lormont (CH de Cadillac)",
+    "edition": "octobre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/lormont/cmpea-lormont-ch-de-cadillac/cmpea-centre-medico-psychologique-enfants-adolescents-lormont",
+    "archive_pending": true,
+    "sha256": "cf905dda621cd26592951bebf15f261530dabee39ad027c5bd7f82402f92a5d5",
+    "file": "sante-fr-cmpea-lormont-2026.html"
+  },
+  "sante-fr-cmp-adultes-langon": {
+    "note": "Santé.fr (ROR) page of the Langon adult CMP (modified 2026-10-05): 72 rue du XIV Juillet, older than the CH de Cadillac page (2 cours du XIV juillet) that stays displayed.",
+    "name": "Fiche « CMP Langon CH de Cadillac », Santé.fr, octobre 2026",
+    "title": "Santé.fr, CMP adultes de Langon (CH de Cadillac)",
+    "edition": "octobre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/langon/cmp-langon-ch-de-cadillac/cmp-centre-medico-psychologique-adultes-langon",
+    "archive_pending": true,
+    "sha256": "249ea9dba18e803c7dfe7d97c99a9376c50a7ef003281d118f688441df2d36d4",
+    "file": "sante-fr-cmp-adultes-langon-2026.html"
+  },
+  "ch-cadillac-plaquette-cmp-langon": {
+    "note": "CH de Cadillac leaflet CH-3-050 of the Langon adult CMP (file dated March 2026): 72 cours du XIV juillet, older than the CH de Cadillac page (2 cours du XIV juillet).",
+    "name": "Centre hospitalier de Cadillac",
+    "title": "Plaquette CMP LANGON",
+    "edition": "mars 2026",
+    "url": "https://www.ch-cadillac.fr/sites/default/files/upload/Brochures_plaquettes/CH-3-050_CMP_Langon_mars_2026.pdf",
+    "archive_pending": true,
+    "sha256": "17ebfef6e9b4dfe4e7c37c6a86999603a86b1e245f71d3b77d22d49e8edee54f",
+    "file": "ch-cadillac-plaquette-cmp-langon-2026.pdf"
+  },
+  "ch-cadillac-plaquette-cmpe-lormont": {
+    "note": "CH de Cadillac leaflet CH-3-068 of the Lormont child CMP (June 2025): 5 avenue de la Résistance, older than the Santé.fr fiche (October 2026) and the CH page (31 rue des Cavaillès).",
+    "name": "Centre hospitalier de Cadillac",
+    "title": "Plaquette CMPE LORMONT",
+    "edition": "juin 2025",
+    "url": "https://www.ch-cadillac.fr/sites/default/files/upload/Brochures_plaquettes/CH-3-068_CMP_Enfants_Lormont_juin_2025.pdf",
+    "archive_pending": true,
+    "sha256": "869f432217dd9ee222af339f14589c365a150fc8943f6d7912b12650cb7c1709",
+    "file": "ch-cadillac-plaquette-cmpe-lormont-2026.pdf"
   }
 }

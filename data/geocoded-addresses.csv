@@ -944,16 +944,15 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 33,"2, rue du Docteur Castera, 33290 Blanquefort",44.91047,-0.63332,0.96,housenumber,Rue du Docteur Castera,33290,Blanquefort,,33056
 33,"20, rue de la Republique, 33290 Blanquefort",44.90943,-0.63363,0.89,street,Rue de la République,33290,Blanquefort,,33056
 33,"20, rue de la République, 33290 Blanquefort",44.90943,-0.63363,0.89,street,Rue de la République,33290,Blanquefort,,33056
-33,"20, rue du Palais de Justice, 33340 Lesparre-Médoc",45.30783,-0.93877,0.96,housenumber,Rue du Palais de Justice,33340,Lesparre-Médoc,,33240
 33,"21, rue du Palais de Justine, 33340 Lesparre-Médoc",45.30779,-0.93897,0.88,housenumber,Rue du Palais de Justice,33340,Lesparre-Médoc,,33240
 33,"22, rue Pierre Curie, 33400 Talence",44.81140,-0.58872,0.97,housenumber,Rue Pierre Curie,33400,Talence,,33522
 33,"23, rue Jean Duperrier – 33160 St Médard en Jalles",44.89120,-0.71117,0.88,housenumber,Rue Jean Duperrier,33160,Saint-Médard-en-Jalles,,33449
 33,"23, rue Jean Duperrier, 33160 Saint-Médard-en-Jalles",44.89120,-0.71117,0.97,housenumber,Rue Jean Duperrier,33160,Saint-Médard-en-Jalles,,33449
 33,"24 avenue Hubert Dubedout, 33150 Cenon",44.84704,-0.51310,0.97,housenumber,Avenue Hubert Dubedout,33150,Cenon,,33119
 33,"26, route de Branne, 33410 Cadillac-sur-Garonne",44.63980,-0.31459,0.90,street,Route de Branne,33410,Cadillac-sur-Garonne,,33081
-33,27 Rue Antoune 33350 Castillon-la-Bataille,44.85433,-0.04781,0.96,housenumber,Rue Antoune,33350,Castillon-la-Bataille,,33108
+33,"27 rue Antoune, 33350 Castillon la Bataille",44.85433,-0.04781,0.96,housenumber,Rue Antoune,33350,Castillon-la-Bataille,,33108
 33,"28 rue de Suzon, 33830 Belin-Beliet",44.50581,-0.78587,0.82,housenumber,Route de Suzon,33830,Belin-Béliet,,33042
-33,3 Rue Ithier Gorin 33220 Sainte-Foy-la-Grande,44.84103,0.21253,0.95,housenumber,Rue Ithier Gorin,33220,Sainte-Foy-la-Grande,,33402
+33,"3 avenue Ithier Gorin, 33220 Ste Foy la Grande",44.84103,0.21253,0.73,housenumber,Rue Ithier Gorin,33220,Sainte-Foy-la-Grande,,33402
 33,"3 rue du Jard, 33700 Mérignac",44.84047,-0.63963,0.98,housenumber,Rue du Jard,33700,Mérignac,,33281
 33,"3, place Saint Michel, 33190 La Réole",44.58473,-0.03884,0.95,housenumber,Place Saint-Michel,33190,La Réole,,33352
 33,"30 boulevard Victor Hugo, 33670 Créon",44.77558,-0.34625,0.96,housenumber,Boulevard Victor Hugo,33670,Créon,,33140
@@ -971,7 +970,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 33,"46 avenue des Colonies, 33510 Andernos",44.74420,-1.08567,0.77,housenumber,Avenue des Colonies,33510,Andernos-les-Bains,,33005
 33,49 Rue Henri Groues Dit Abbe Pierre 33240 Saint-André-de-Cubzac,44.99108,-0.45882,0.55,street,Rue Henri Amédée Bellivier,33240,Saint-André-de-Cubzac,,33366
 33,"5 bis lotissement ""Les Jardins des Baries"", 33410 Cadillac sur Garonne",44.64266,-0.31490,0.55,street,Impasse des Jardins,33410,Cadillac-sur-Garonne,,33081
-33,"5, avenue de la Resistance, 33310 Lormont",44.87969,-0.51725,0.96,housenumber,Avenue de la Résistance,33310,Lormont,,33249
 33,"57 rue du Stade, 33710 Pugnac",45.08490,-0.48868,0.95,housenumber,Rue du Stade,33710,Pugnac,,33341
 33,"570 route de Toulouse, 33140 Villenave d'Ornon",44.78164,-0.56581,0.98,housenumber,Route de Toulouse,33140,Villenave-d'Ornon,,33550
 33,"570, route de Toulouse, 33140 Villenave-d'Ornon",44.78164,-0.56581,0.98,housenumber,Route de Toulouse,33140,Villenave-d'Ornon,,33550
@@ -986,6 +984,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 33,"Centre Hospitalier de Cadillac, 26 route de Branne, 33410 Cadillac",44.63980,-0.31459,0.65,street,Route de Branne,33410,Cadillac-sur-Garonne,,33081
 33,"Place Aristide Briand, 33480 Castelnau de Médoc",45.02742,-0.79831,0.96,street,Place Aristide Briand,33480,Castelnau-de-Médoc,,33104
 33,"Pôle Santé, 12 avenue Arthur Rimbaud 33400 Talence",44.79070,-0.58822,0.96,housenumber,Avenue Arthur Rimbaud,33400,Talence,,33522
+33,"Rue de la République, 33290 Blanquefort",44.90943,-0.63363,0.96,street,Rue de la République,33290,Blanquefort,,33056
 33,"Résidence ""Le Pigeonnier"" 2, place du Chamoine Patry, 33610 Cestas",44.74108,-0.68653,0.52,housenumber,Place Chanoine Patry,33610,Cestas,,33122
 33,"Tour Mozart, 2 rue Jean Artus, 33300 Bordeaux",44.86155,-0.58324,0.97,housenumber,Rue Jean Artus,33300,Bordeaux,,33063
 33,"place Saint Michel, 33190 La Réole",44.58450,-0.03898,0.95,street,Place Saint-Michel,33190,La Réole,,33352

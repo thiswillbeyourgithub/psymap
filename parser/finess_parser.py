@@ -229,6 +229,16 @@ FINESS_SOURCE: dict[str, str] = {
 # The CH Buëch-Durance page of its CAC « Le Relais » (December 2026) puts it
 # at 69 rue Carnot in Gap, 06 83 84 75 83, transcribed under 05G01: "" drops
 # "CMP LE RELAIS GAP" (5 rue du Capitaine de Bresson, 04 92 56 05 12).
+# The CH de Libourne child psychiatry page (December 2026) gives its CMP
+# Foch the 05 24 50 17 20, transcribed under 33I07 without street: "" drops
+# "CMP ENFANTS LIBOURNE" (189 avenue du Maréchal Foch, older 05 57 74 07 48).
+# The Santé.fr fiche of the Médoc adolescent mobile team (July 2026) puts it
+# rue de la République in Blanquefort, transcribed under 33I01: "" drops
+# "CMP EQUIPE MOBILE ADOLESCENT MEDOC" (20 rue du Palais de Justice, Lesparre).
+# The Santé.fr fiche of the Lormont CMPEA (October 2026) and the CH de
+# Cadillac page put it 31 rue des Cavaillès, transcribed under 33I06 as
+# "Consultation Enfant Lormont": "" drops "CMPEA LORMONT" (5 avenue de la
+# Résistance, same phone).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -299,6 +309,9 @@ SECTORS: dict[str, str] = {
     "110011095": "",
     "110011061": "",
     "050007277": "",
+    "330062191": "",
+    "330783275": "",
+    "330064718": "",
 }
 
 # Start of the note of every FINESS unit, before its number (attach).
