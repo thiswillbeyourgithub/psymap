@@ -217,5 +217,15 @@
     "sha256": "c9d6afbd8201570fa8dec8d1ad465f27566b793196b788aa98c12da6639495d9",
     "file": "epsm-aube-uhm-2025.pdf",
     "append": true
+  },
+  "sante-fr-cmp-brienne-est": {
+    "note": "Aube, 10G01: Santé.fr fiche of the EPSM de l'Aube adult CMP of Brienne-le-Château (modified 2026-11-30), newer than the EPSM page (mai 2025, 1 place Bonvalot) and FINESS (mai 2026, 03 25 92 88 51).",
+    "name": "Fiche « Cmp brienne est » de l'EPSM de l'Aube, Santé.fr, novembre 2026",
+    "title": "Santé.fr, CMP adultes Est de Brienne-le-Château",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/brienne-le-chateau/cmp-cattp-brienne-est/cmp-brienne-est",
+    "archive_pending": true,
+    "sha256": "ef25426c8a4f2ea69330cf44402cd2e88563624fb48fd0a0bbfc3532e6629afe",
+    "file": "sante-fr-cmp-brienne-est-2026.html"
   }
 }

@@ -2,7 +2,7 @@ source,page,code,name,address,phones,note
 epsm-aube-cmp-sud,0,10G04,CMP Sud (EPSM de l'Aube),"36 avenue Pasteur, 10000 Troyes",03 25 73 16 60,
 epsm-aube-cattg-sud,0,10G04,CATTG Sud (EPSM de l'Aube),"36 avenue Pasteur, 10000 Troyes",03 25 73 65 36,
 epsm-aube-cmp-est-bar-sur-aube,0,10G01,Centre Médico Psychologique Est Bar sur Aube,"2 rue Gaston Cheq, 10200 Bar-sur-Aube",03 25 57 32 35,"Secteur ANAP de la commune, la page ne donne pas de code."
-epsm-aube-cmp-est-brienne-le-chateau,0,10G01,Centre Médico Psychologique Est Brienne le Château,"1, Place Bonvalot, 10500 Brienne-le-Château",03 25 92 57 85,"Secteur ANAP de la commune, la page ne donne pas de code."
+sante-fr-cmp-brienne-est,0,10G01,Centre Médico Psychologique Est Brienne le Château,"11 Place de la Republique, 10500 Brienne-le-Château",03 25 92 57 85,"Secteur ANAP de la commune, la fiche ne donne pas de code. La page de l'EPSM de l'Aube (mai 2025) donne le 1, place Bonvalot ; FINESS (mai 2026) le 03 25 92 88 51."
 epsm-aube-cmp-nord-adulte,0,10G02,Centre Médico Psychologique Adulte Nord,"5 rue Fort Chevreuse (Entrée par le 19/21 avenue Pasteur), 10000 Troyes",03 25 71 84 71,"Secteur ANAP de la commune, la page ne donne pas de code."
 epsm-aube-cmp-ouest,0,10G03,Centre Médico Psychologique Ouest,"27 rue des Champs Elysées, 10100 Romilly-Sur-Seine",03 25 24 80 46,"Secteur ANAP de la commune, la page ne donne pas de code."
 epsm-aube-cmp-la-maison-des-mots,0,10I01,CMP/CATTP « La maison des mots »,"32 rue Alexandre Hugot, 10500 Brienne-la-Vieille",03 25 27 51 10,"Secteur ANAP de la commune, la page ne donne pas de code."
