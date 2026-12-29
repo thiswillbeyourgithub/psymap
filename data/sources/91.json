@@ -146,5 +146,41 @@
     "pinned": "archive",
     "sha256": "25cbbff7a58437351888c308f90550f3c0c4a556c1abe76a0d229606c9225999",
     "file": "eps-bd-cmp-91g08-2026.html"
+  },
+  "sante-fr-cattp-orsay-91g14": {
+    "note": "Santé.fr fiche modified 8 December 2026, newer than the October 2026 Essonne guide and the GHNE sector page of October 2026: the 91G14 CATTG at 2 rue Charles de Gaulle, Bures-sur-Yvette, 01 69 29 75 75 (guide: 01 69 29 74 63, GHNE page: 01 69 18 07 74, also the 91G16 Palaiseau CATTG's). First in sector, drops the guide copy.",
+    "name": "Fiche « Cattp orsay 91g14 extra » (91G14, Bures-sur-Yvette), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP Orsay (91G14)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/bures-sur-yvette/ghne-psychiatrie-adulte-domaine-du-grand-mesnil/cattp-orsay-91g14-extra",
+    "archive_pending": true,
+    "sha256": "ddeb798385c63c108baa6b8b65b3bc4d35274e31ee87014766c85d650f0ad5e5",
+    "file": "sante-fr-cattp-orsay-91g14-2026.html",
+    "first": true,
+    "drops": {
+      "91G14": [
+        "CATTG BURES-SUR-YVETTTE - GHNE"
+      ]
+    }
+  },
+  "ghne-cmp-adultes-2025-06": {
+    "note": "GHNE page of its adult CMPs (modified June 2025): CMP des Ulis 01 69 18 07 30, as in the October 2026 guide; cited in the structure note of that line beside the October 2026 sector page's 01 69 28 27 79.",
+    "name": "« Centres médico-psychologiques adultes », GH Nord-Essonne, juin 2025",
+    "title": "GH Nord-Essonne, CMP adultes",
+    "edition": "juin 2025",
+    "url": "https://www.gh-nord-essonne.fr/service/centres-medico-psychologiques-adultes/",
+    "archive_pending": true,
+    "sha256": "20dfc6b6048d94f60b9af2e52658e27790450a927171cfa86a82f364e28b4a63",
+    "file": "ghne-cmp-adultes-2025-06-2025.html"
+  },
+  "ghne-cmp-enfants-91i04": {
+    "note": "GHNE page of its 2-14 child CMPs (modified November 2025): CMP Massy 01 69 18 07 40 and HDJ PEP'IT 01 82 72 45 41, older than the October 2026 guide's 01 69 20 07 64 and 01 83 72 45 41, only cited in those lines' structure notes.",
+    "name": "« Centres médico-psychologiques 2 à 14 ans », GH Nord-Essonne, novembre 2025",
+    "title": "GH Nord-Essonne, CMP 2 à 14 ans (91I04)",
+    "edition": "novembre 2025",
+    "url": "https://www.gh-nord-essonne.fr/consultation/centres-medico-psychologiques-2-a-14-ans/",
+    "archive_pending": true,
+    "sha256": "827ff4041a09eed07f47c9f58dcb6e8a4bf27aaa26904bcda154486487d8884d",
+    "file": "ghne-cmp-enfants-91i04-2025.html"
   }
 }
