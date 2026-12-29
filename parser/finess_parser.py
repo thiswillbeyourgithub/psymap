@@ -493,7 +493,8 @@ def kinds(name: str) -> set[str]:
     """
     Kinds of a structure from its name: "hosp" (full-time hospitalisation
     unit, is_hospital_unit, only that kind), "cattp" (CATTP, CATTG, or spelled
-    out as FINESS often does), "hj" (day hospital), "cmp" (named CMP or
+    out as FINESS often does, even cut to "Accueil Therapeut" or misspelt
+    "Acceuil"), "hj" (day hospital), "cmp" (named CMP or
     CMPEA, or anything else), for same_structure. A FINESS "CMP CATTG" unit
     is both a CMP and a CATTG; a hospitalisation unit at the address of the
     CMP of its hospital is another structure.
@@ -503,6 +504,8 @@ def kinds(name: str) -> set[str]:
     >>> sorted(kinds("CMP CATTG Adult-Ssc Lavelanet")), sorted(kinds("Hj Pij CMPEA Gignac"))
     (['cattp', 'cmp'], ['cmp', 'hj'])
     >>> kinds("Centre Activites Therapeutiques et Temps en Groupe"), kinds("Centre d'Accueil Therapeutique a Temps Partiel Lafon")
+    ({'cattp'}, {'cattp'})
+    >>> kinds("Centre Accueil Therapeut Temps Partiel Adultes 61g04 - l'Aig"), kinds("Centre Acceuil Therapeut Tps Partiel Pers Agee")
     ({'cattp'}, {'cattp'})
     >>> sorted(kinds("Ctre Medico-Psychologique/Ctre d'Accueil Therapeutique")), sorted(kinds("Centre Medico Psycho Centre Accueil Therapeutique Tps Partie"))
     (['cattp', 'cmp'], ['cattp', 'cmp'])
@@ -515,7 +518,7 @@ def kinds(name: str) -> set[str]:
     found = {
         k
         for k, r in (
-            ("cattp", r"\bCATT|\bACCUEIL THERAPEUTIQUE|\bACTIVITES THERAPEUTIQUES ET TEMPS"),
+            ("cattp", r"\bCATT|\bACC[UE]{2}IL THERAPEUT|\bACTIVITES THERAPEUTIQUES ET TEMPS"),
             ("hj", r"\b(HJ|HDJ|HOPITAL DE JOUR)\b"),
             ("cmp", r"\bCMP(EA|E|IJ|I)?\b|\bMEDICO PSYCHO"),
         )

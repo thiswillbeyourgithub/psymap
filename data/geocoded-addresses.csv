@@ -1882,6 +1882,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 61,"3, rue Abbe Crestey, 61120 Vimoutiers",48.92892,0.19873,0.83,housenumber,Rue de l'Abbé Crestey,61120,Vimoutiers,,61508
 61,"31 rue Anne-Marie Javouhey, BP358, 61000 Alençon",48.43281,0.07943,0.97,housenumber,Rue Anne-Marie Javouhey,61000,Alençon,,61001
 61,"31, rue Anne Marie Javouhey, 61000 Alençon",48.43281,0.07943,0.97,housenumber,Rue Anne-Marie Javouhey,61000,Alençon,,61001
+61,"45 bis, rue Aristide Briand, 61200 Argentan",48.74606,-0.01661,0.82,housenumber,Rue Aristide Briand,61200,Argentan,,61006
 61,"45b Rue Aristide Briand, 61200 Argentan",48.74606,-0.01661,0.97,housenumber,Rue Aristide Briand,61200,Argentan,,61006
 61,"6, rue du Colonel Guerin, 61400 Mortagne-au-Perche",48.52246,0.54684,0.96,housenumber,Rue du Colonel Guérin,61400,Mortagne-au-Perche,,61293
 61,"60, rue Pont Vautier, 61120 Vimoutiers",48.92484,0.20214,0.89,housenumber,Rue du Pont Vautier,61120,Vimoutiers,,61508
