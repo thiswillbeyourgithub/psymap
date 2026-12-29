@@ -101,6 +101,7 @@
   },
   "ch-rouvray-secteurs-communes-2019": {
     "doc": "ch-rouvray-secteurs-communes-2019, dac24-cmp-enfants-velines: commune_checks.py (Seine-Maritime, Dordogne, data/commune-checks.csv).",
+    "note": "decisive: The table is dated 09/02/2015 (footer, PDF created that day), but the hospital put it online in June 2019, after the ANAP data (about 2018): its date is that of its publication. It writes the code of each commune, so it moves alone the child communes the map gives another sector (Ry and 12 neighbours 76I03 -> 76I02, Pavilly 76I01 -> 76I03...).",
     "name": "« Communes de compétence du CH du Rouvray, des différents secteurs Adultes et Enfants », CH du Rouvray, juin 2019",
     "title": "CH du Rouvray, communes des secteurs",
     "edition": "juin 2019",
@@ -108,7 +109,8 @@
     "archive": "https://web.archive.org/web/20261226031035id_/https://www.ch-lerouvray.fr/sites/default/files/files/pages/2019-06/SECTEURS_communes%20(2).pdf",
     "pinned": "archive",
     "sha256": "9f6afb999c656e538ad013140d98ce1830c5ba9d37a1196c979c9c08571445f0",
-    "file": "ch-rouvray-secteurs-communes-2019.pdf"
+    "file": "ch-rouvray-secteurs-communes-2019.pdf",
+    "decisive": true
   },
   "rouvray-cmp-elbeuf-enfants": {
     "doc": "rouvray-cmp-elbeuf-enfants: transcribed_cmps.py (Seine-Maritime, web page, keep_finess).",

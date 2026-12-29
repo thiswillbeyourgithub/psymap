@@ -368,6 +368,17 @@ def test_decisive_map_moves_communes(france: dict) -> None:
     assert issue["codes"] == ["76G06", "76G12"] and [k for k, *_ in issue["src"]] == ["ch-dieppe-empp-2023", "anap"]
 
 
+def test_decisive_table_dated_by_its_publication(france: dict) -> None:
+    """The CH du Rouvray commune table, printed 09/02/2015 but put online in
+    June 2019, after the ANAP data (about 2018), is decisive: Ry (76548)
+    goes from its ANAP child sector 76I03 to 76I02, Pavilly (76495) from
+    76I01 to 76I03."""
+    parts = {c["insee"]: c["parts"][0] for c in france["communes"] if c["insee"] in ("76548", "76495")}
+    assert (parts["76548"]["c"], parts["76495"]["c"]) == ("76I02", "76I03")
+    (issue,) = [i for i in france["issues"] if "76548" in i.get("insee", []) and i["kind"] == "mismatch"]
+    assert issue["codes"] == ["76I03", "76I02"] and [k for k, *_ in issue["src"]] == ["ch-rouvray-secteurs-communes-2019", "anap"]
+
+
 def test_decisive_tool_in_its_departments_only(france: dict) -> None:
     """The commune search of the Association Hospitalière Sainte-Marie is
     decisive in the Ardèche and the Drôme only: it moves Livron-sur-Drôme
