@@ -508,5 +508,55 @@
     "sha256": "a8c123f0488a219532ee5986deec3388ba5670805d7feb15e031a1f009ac585f",
     "file": "cglpl-ch-havre-2023.pdf",
     "append": true
+  },
+  "sante-fr-cleres-consultations-adultes": {
+    "note": "Seine-Maritime, 76G07: Santé.fr fiche of the CH du Rouvray Clères adult consultation (modified 2026-12-02, patients 18 to 65), 7 rue Edmond Spalikowski and 02 35 33 23 31 like FINESS 760024646; the 2019 CH page gives sector G07 and the Pavilly phone.",
+    "name": "Fiche « Unité consultations adultes Clères » du CH du Rouvray, Santé.fr, décembre 2026",
+    "title": "Santé.fr, consultations adultes de Clères (CH du Rouvray)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/cleres/unite-consultations-adultes-cleres",
+    "archive_pending": true,
+    "sha256": "83135bcead2c6bf38fd052dbd63d744f310d347ebe250f90418d43f9eb0da1bb",
+    "file": "sante-fr-cleres-consultations-adultes-2026.html"
+  },
+  "rouvray-unite-consultation-cleres": {
+    "note": "Seine-Maritime, 76G07: CH du Rouvray page of the Clères adult consultation (sitemap lastmod 2019-02-01), « Service de psychiatrie G07 », 64 côte du mont blanc, 02 35 92 78 30 (the Pavilly CMP phone), once a month; cited in the note of the Santé.fr row.",
+    "name": "Page « Unité de consultation de Clères pour adultes », CH du Rouvray, février 2019",
+    "title": "CH du Rouvray, unité de consultation de Clères",
+    "edition": "février 2019",
+    "url": "https://www.ch-lerouvray.fr/unite-de-consultation-de-cleres-pour-adultes",
+    "archive_pending": true,
+    "sha256": "66f793eedc560e1824630b9f494e27408283cf9586f126bb3ca32206054996a7",
+    "file": "rouvray-unite-consultation-cleres-2026.html"
+  },
+  "rouvray-cmp-saint-julien": {
+    "note": "Seine-Maritime, 76G09: CH du Rouvray page of the Saint-Julien adult CMP (sitemap lastmod 2019-01-10), hôpital Saint Julien rue Guillaume Lecointe, 02 32 88 65 25 like the newer Santé.fr fiche (rue Danton); cited in the note of the Santé.fr row.",
+    "name": "Page « Centre médico-psychologique Saint-Julien pour adultes », CH du Rouvray, janvier 2019",
+    "title": "CH du Rouvray, CMP Saint-Julien (Le Petit-Quevilly)",
+    "edition": "janvier 2019",
+    "url": "https://www.ch-lerouvray.fr/centre-medico-psychologique-saint-julien-pour-adultes",
+    "archive_pending": true,
+    "sha256": "9ef944431d40b2af5ff6f726a9f6246fad62791f275d8a8e10df9b10d04160df",
+    "file": "rouvray-cmp-saint-julien-2026.html"
+  },
+  "sante-fr-cmp-adultes-dieppe": {
+    "note": "Seine-Maritime, 76G11: Santé.fr fiche of the CH de Dieppe adult CMP (modified 2026-12-02, patients 18 to 65), avenue Pasteur and 02 32 14 75 61 like FINESS 760020479; cited in the FINESS note.",
+    "name": "Fiche « CMP Adultes Dieppe CH Dieppe », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes de Dieppe",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/dieppe/cmp-adultes-dieppe-ch-dieppe",
+    "archive_pending": true,
+    "sha256": "7f43ef3e2dc059b1cca4736e0f0673c3cbf31bcbef68397a76cc9f305ce8d6cc",
+    "file": "sante-fr-cmp-adultes-dieppe-2026.html"
+  },
+  "sante-fr-cmp-cattp-adultes-saint-valery": {
+    "note": "Seine-Maritime, 76G11: Santé.fr fiche of the CH de Dieppe adult CMP-CATTP of Saint-Valery-en-Caux (modified 2026-12-02, patients 16 and over), rue Jules Saint-Saëns and 02 32 97 09 91 like FINESS 760807313; cited in the FINESS note.",
+    "name": "Fiche « CMP CATTP Adultes St Valery CH Dieppe », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP-CATTP adultes de Saint-Valery-en-Caux",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-valery-en-caux/cmp-cattp-adultes-st-valery-ch-dieppe",
+    "archive_pending": true,
+    "sha256": "13e7545b92625b2a4c1d2701e7b8cba8ed4fb7480942ad34443144b8f5e14d10",
+    "file": "sante-fr-cmp-cattp-adultes-saint-valery-2026.html"
   }
 }

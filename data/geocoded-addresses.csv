@@ -2781,6 +2781,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,53 rue Pressensé au Havre,49.49671,0.15130,0.61,street,Rue de Pressensé,76600,Le Havre,,76351
 76,"55 Rue de la Paix, OISSEL (76350)",49.34032,1.09806,0.75,housenumber,Rue de la Paix,76350,Oissel-sur-Seine,,76484
 76,"575 Avenue du Maréchal Juin, BOIS GUILLAUME (76230)",49.46291,1.12173,0.92,housenumber,Avenue du Maréchal Juin,76230,Bois-Guillaume,,76108
+76,"7 Rue Edmond Spalikowski, 76690 Clères",49.59971,1.11048,0.95,housenumber,Rue Edmond Spalikowski,76690,Clères,,76179
 76,"76 Rue Léon Gambetta, 76210 Bolbec",49.56851,0.47069,0.97,housenumber,Rue Léon Gambetta,76210,Bolbec,,76114
 76,"8 Rue du Petit Fontaine, 76340 Blangy-sur-Bresle",49.92862,1.63202,0.96,housenumber,Rue du Petit Fontaine,76340,Blangy-sur-Bresle,,76101
 76,8 rue pierre Pocholle 76200 Dieppe,49.92651,1.08296,0.96,housenumber,Rue Pierre Pocholle,76200,Dieppe,,76217
@@ -2788,7 +2789,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,"86-88 rue des Martyrs de la Résistance, MAROMME (76150)",49.48239,1.04259,0.88,housenumber,Rue des Martyrs de la Resistance,76150,Maromme,,76410
 76,"8D rue des Pérêts, Le Mesnil Esnard (76240)",49.41073,1.13640,0.92,housenumber,Rue des Pérets,76240,Le Mesnil-Esnard,,76429
 76,9 bis rue Nationale 76460 Saint-Valery-en-Caux,49.86788,0.71349,0.83,street,Rue Nationale,76460,Saint-Valery-en-Caux,,76655
-76,9 bis rue nationale 76460 Saint-Valery-en-Caux,49.86788,0.71349,0.83,street,Rue Nationale,76460,Saint-Valery-en-Caux,,76655
 76,9 rue de Verdun - 76260 EU,50.04804,1.42118,0.96,housenumber,Rue de Verdun,76260,Eu,,76255
 76,9 rue de Verdun 76260 EU,50.04804,1.42118,0.96,housenumber,Rue de Verdun,76260,Eu,,76255
 76,Avenue John Fitzgerald Kennedy 76120 Le Grand-Quevilly,49.40861,1.05148,0.96,street,Avenue John Fitzgerald Kennedy,76120,Le Grand-Quevilly,,76322
