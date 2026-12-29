@@ -288,6 +288,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 12,"6, rue Seguret Saincric, 12000 Rodez",44.35223,2.57100,0.89,housenumber,Rue de Séguret Saincric,12000,Rodez,,12202
 12,"69 Boulevard de Verdun, 12400 Saint-Affrique",43.95821,2.88376,0.96,housenumber,Boulevard de Verdun,12400,Saint-Affrique,,12208
 12,"69 pl du general leclerc, 12400 Saint-affrique",43.95663,2.88330,0.56,street,Place Maréchal Leclerc,12400,Saint-Affrique,,12208
+12,"71 Avenue Paul Ramadier, 12300 Decazeville",44.55596,2.26863,0.96,housenumber,Avenue Paul Ramadier,12300,Decazeville,,12089
 12,"71, avenue Paul Ramadier, 12300 Decazeville",44.55596,2.26863,0.96,housenumber,Avenue Paul Ramadier,12300,Decazeville,,12089
 12,"89 avenue de la Gineste, 12000 Rodez",44.36319,2.55661,0.97,housenumber,Avenue de la Gineste,12000,Rodez,,12202
 12,"9 Rue Abbe Bessou, 12000 Rodez",44.35023,2.57168,0.96,housenumber,Rue Abbe Bessou,12000,Rodez,,12202

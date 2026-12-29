@@ -156,5 +156,15 @@
     "pinned": "archive",
     "sha256": "35dd791f802da677b28867d6600990b0d12bc9783d2630a26e0cf278ed83cf62",
     "file": "ch-millau-unite-hospitalisation-complete-2026.html"
+  },
+  "sante-fr-cattp-adultes-decazeville": {
+    "note": "Santé.fr (ROR) page of the adult CATTP of Decazeville (modified 19 November 2026), without sector code. Gives 05 65 43 75 91 where FINESS (May 2026) has 05 65 43 78 91; the second phone of the page is left out.",
+    "name": "Fiche « CATTP adultes Decazeville (CH Sainte-Marie) », Santé.fr, novembre 2026",
+    "title": "Santé.fr, CATTP adultes de Decazeville (CH Sainte-Marie)",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/decazeville/ch-ste-marie-psychiatrie-adulte-cattp-decazeville",
+    "archive_pending": true,
+    "sha256": "788d0b236c639e6b7cc597b89bbff313680ed21e0b6e34e9af76555eb569f195",
+    "file": "sante-fr-cattp-adultes-decazeville-2026.html"
   }
 }
