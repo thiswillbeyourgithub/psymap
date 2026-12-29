@@ -1,7 +1,7 @@
 {
   "passerelles83-adulte": {
+    "note": "Repertoire of the Var mental health services (transcribed_cmps.py): the CMPs of the CHITS adult sectors (83G01-83G03), page 52 (the La Seyne CMP of 83G04-83G05 comes from ch-toulon-psychiatrie-g0405, newer); the CHHG CMPs (83G06-83G09) come from ch-pierrefeu-coordonnees-2026.",
     "doc": "passerelles83-adulte, passerelles83-enfant: transcribed_cmps.py (Var)",
-    "note": "Repertoire of the Var mental health services (transcribed_cmps.py): the CMPs of the CHITS adult sectors (83G01-83G05), page 52; the CHHG CMPs (83G06-83G09) come from ch-pierrefeu-coordonnees-2026.",
     "name": "« Cartographie et répertoire, secteur adulte » (V6), GCSMS Passerelles 83, août 2023",
     "title": "Répertoire adulte Passerelles 83",
     "edition": "août 2023",
@@ -9,6 +9,16 @@
     "archive": "https://web.archive.org/web/20261219033622id_/https://www.passerelles83.fr/wp-content/uploads/2023/08/CARTOGRAPHIEetREPERTOIRE-Adulte-GCSMSPASSERELLES83-V6.pdf",
     "sha256": "c326d046b4b4decc56c2cff53c4009cc1e541f17226c6b019ad4e09b45e6b3e8",
     "file": "passerelles83-adulte-2023.pdf"
+  },
+  "ch-toulon-psychiatrie-g0405": {
+    "note": "Undated hospital page (consulted December 2026), newer than the Passerelles 83 directory: the CMP G04 and G05 at the Hôpital de La Seyne-sur-Mer, 04 94 11 30 90 (Passerelles 83: 04 94 11 30 85).",
+    "name": "Page « Psychiatrie Adultes Secteur G04/05 (Ouest Var) », CHITS Toulon La Seyne-sur-Mer, consultée en décembre 2026",
+    "title": "CHITS, psychiatrie adultes secteurs G04 et G05 (La Seyne-sur-Mer)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-toulon.fr/preparer-votre-venue/annuaire-des-services/detail-des-services-849/psychiatrie-adultes-secteur-g0405-ouest-var-51.html",
+    "archive_pending": true,
+    "sha256": "c472985c42a4d34311be9eaac69fa69c0359cb33238d1b03910ad0333ccb3442",
+    "file": "ch-toulon-psychiatrie-g0405-2026.html"
   },
   "passerelles83-enfant": {
     "note": "Its child and adolescent counterpart: the CMPs of the CHITS child sectors (83I01-83I02), page 31; the CHHG CMPEA (83I03) come from ch-pierrefeu-coordonnees-2026.",

@@ -3243,7 +3243,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 83,"7 rue Jean Jaurès, 83340 Le Luc",43.39441,6.31522,0.97,housenumber,Rue Jean Jaurès,83340,Le Luc,,83073
 83,"9-11 avenue Riondet, 83400 Hyères",43.12095,6.12099,0.91,housenumber,Avenue Riondet,83400,Hyères,,83069
 83,"Bat 2, 380, rue Jean Aicard, 83300 Draguignan",43.54052,6.45868,0.83,housenumber,Rue Jean Aicard,83300,Draguignan,,83050
-83,"CH George Sand, pavillon Arthur Rimbaud, avenue Jules Renard, 83500 La Seyne-sur-Mer",43.11057,5.87067,0.96,street,avenue jules renard,83500,La Seyne-sur-Mer,,83126
 83,"Centre de Psychiatrie Ambulatoire, 270 chemin Saint Pierre, 83170 Brignoles",43.40194,6.06525,0.90,housenumber,Chemin de Saint Pierre,83170,Brignoles,,83023
 83,"Centre la Magdeleine, 452 rue du Général Brosset, Fréjus",43.43459,6.74839,0.97,housenumber,Rue du General BROSSET,83600,Fréjus,,83061
 83,"Hôpital George Sand, pavillon Toussaint Merle, avenue Jules Renard, 83500 La Seyne-sur-Mer",43.11057,5.87067,0.96,street,avenue jules renard,83500,La Seyne-sur-Mer,,83126
@@ -3251,6 +3250,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 83,"Quartier Barnenq, 11 Route de Puget Ville, 83390 Pierrefeu-du-Var",43.23731,6.15030,0.90,street,Route de Puget-Ville,83390,Pierrefeu-du-Var,,83091
 83,"Rue Blaise Pascal, 83310 Cogolin",43.25569,6.52180,0.96,street,Rue Blaise Pascal,83310,Cogolin,,83042
 83,"Résidence « Le Calamondin », 170 chemin de la Villette, 83400 Hyères",43.10820,6.12379,0.94,housenumber,Chemin de la Vilette,83400,Hyères,,83069
+83,avenue Jules Renard 83500 La Seyne-sur-Mer,43.11057,5.87067,0.96,street,avenue jules renard,83500,La Seyne-sur-Mer,,83126
 83,"avenue Jules Renard, 83500 La Seyne-sur-Mer",43.11057,5.87067,0.96,street,avenue jules renard,83500,La Seyne-sur-Mer,,83126
 84,"1 rue du Ventoux, 84110 Vaison-la-Romaine",44.24011,5.07384,0.96,housenumber,Rue du Ventoux,84110,Vaison-la-Romaine,,84137
 84,"10, place Saint Pierre, 84400 Apt",43.87586,5.39954,0.87,street,Place Saint Pierre,84400,Apt,,84003
