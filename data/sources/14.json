@@ -99,6 +99,16 @@
     "sha256": "6669348c6580040a83190fca2c01a9ce7714bc8d7af3496ccd69a18d1f7d67cb",
     "file": "epsm-caen-annuaire-structures-2026.html"
   },
+  "epsm-caen-annuaire-enfants": {
+    "note": "Calvados. EPSM Caen directory, children view (the page loads it on the « Enfants et Adolescents » button, admin-ajax filter_posts profil=enf; the file is that answer). Undated, consulted December 2026: newer than the CH Aunay-Bayeux CMPEA page (August 2024, ch-ab-cmpea-aunay), so its CMPEA Aunay-sur-Odon address, 24 rue du 12 Juin 1944, is shown, the older 31 rue de Vire in the note.",
+    "name": "EPSM Caen, annuaire des structures, filtre « Enfants et Adolescents », consultée en décembre 2026",
+    "title": "EPSM Caen, annuaire des structures (enfants et adolescents)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://epsm-caen.fr/annuaire-des-structures/",
+    "archive_pending": true,
+    "sha256": "d60b884cde653e6a6e0ca36302fd5db147ecec0a284960b68715974060c25b4f",
+    "file": "epsm-caen-annuaire-enfants-2026.html"
+  },
   "epsm-caen-pole-pedopsychiatrie": {
     "name": "EPSM Caen",
     "title": "Le pôle de psychiatrie de l'enfant et de l'adolescent",
@@ -134,6 +144,7 @@
     "keep_finess": true
   },
   "ch-ab-cmpea-aunay": {
+    "note": "Page modified in August 2024: its address, Maison des services, 31 rue de Vire, is older than the EPSM Caen children directory (epsm-caen-annuaire-enfants, consulted December 2026), shown; cited in the note of the 14I04 row, no row of its own.",
     "name": "Page « CMPEA Aunay », site du Centre hospitalier Aunay-Bayeux, mai 2026",
     "title": "CH Aunay-Bayeux, CMPEA d'Aunay-sur-Odon",
     "edition": "mai 2026",
@@ -211,6 +222,16 @@
     "sha256": "efbeab96396d665d3eb27e3046e28a4ae3367cac30987cd42e49fb7fc49c23b5",
     "file": "ch-ab-psychiatrie-adulte-bayeux-2026.html",
     "append": true
+  },
+  "ch-ab-psychiatrie-adulte-isigny": {
+    "note": "Calvados, CH Aunay-Bayeux page of its Isigny-sur-Mer CMP (modified October 2024): 2 rue Alfred Pophilat, older than the Santé.fr fiche (December 2026, sante-fr-cmp-isigny-sur-mer-14g05) whose 8 rue de Cherbourg is shown; cited in the note, no row of its own.",
+    "name": "Page « Psychiatrie de l'adulte, site d'Isigny-sur-Mer », site du Centre hospitalier Aunay-Bayeux, octobre 2024",
+    "title": "CH Aunay-Bayeux, psychiatrie de l'adulte (Isigny-sur-Mer)",
+    "edition": "octobre 2024",
+    "url": "https://www.ch-ab.fr/offre-de-soins/psychiatrie-de-ladulte/isigny/",
+    "archive_pending": true,
+    "sha256": "2bb6f8434a65be1a139fd8d8e5c24b01f1112d0a9f824304d2250d0828ece05c",
+    "file": "ch-ab-psychiatrie-adulte-isigny-2024.html"
   },
   "ch-ab-pedopsychiatrie-bayeux": {
     "note": "Calvados, CH Aunay-Bayeux child psychiatry page (site de Bayeux): Presqu'Île, the hospital's only child full-time unit, used by its sector 14I01; the EPSM Caen child pole page (epsm-caen-pole-pedopsychiatrie) sends its patients under 12 to it: also added to 14I02-14I04.",

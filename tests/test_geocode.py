@@ -203,7 +203,7 @@ def test_read_overrides_of_the_repo_name_existing_structures(data: dict, france:
     """A renamed or moved structure would lose its override silently: the
     build refuses."""
     overrides = read_overrides()
-    assert ("14G05", BAYEUX, BAYEUX_PRINTED.a) in overrides
+    assert ("14G05", BAYEUX, "Route de Vaux-sur-Aure, 14400 Bayeux") in overrides
     sectors = {"sectors": {**data["sectors"], **france["sectors"]}, "units": []}
     assert unmatched_overrides(sectors, overrides) == []
     moved = {("14G05", BAYEUX, "x"): BAYEUX_QUERY.a}
