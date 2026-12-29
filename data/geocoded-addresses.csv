@@ -1885,11 +1885,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 61,"45 bis, rue Aristide Briand, 61200 Argentan",48.74606,-0.01661,0.82,housenumber,Rue Aristide Briand,61200,Argentan,,61006
 61,"45b Rue Aristide Briand, 61200 Argentan",48.74606,-0.01661,0.97,housenumber,Rue Aristide Briand,61200,Argentan,,61006
 61,"6, rue du Colonel Guerin, 61400 Mortagne-au-Perche",48.52246,0.54684,0.96,housenumber,Rue du Colonel Guérin,61400,Mortagne-au-Perche,,61293
-61,"60, rue Pont Vautier, 61120 Vimoutiers",48.92484,0.20214,0.89,housenumber,Rue du Pont Vautier,61120,Vimoutiers,,61508
+61,60 rue Pont Vautier 61120 VIMOUTIERS,48.92484,0.20214,0.89,housenumber,Rue du Pont Vautier,61120,Vimoutiers,,61508
 61,"76b r jullien, 61000 Alençon",48.43190,0.07837,0.61,housenumber,Rue Antoine Jullien,61000,Alençon,,61001
-61,"79, rue de la Republique, 61500 Sées",48.60216,0.17164,0.96,housenumber,Rue de la République,61500,Sées,,61464
-61,"79, rue de la République, 61500 Sées",48.60216,0.17164,0.96,housenumber,Rue de la République,61500,Sées,,61464
+61,79 rue de la République 61500 SEES,48.60216,0.17164,0.96,housenumber,Rue de la République,61500,Sées,,61464
 61,"93 Rue de Lancrel, 61000 Alençon",48.43606,0.08121,0.97,housenumber,Rue de Lancrel,61000,Alençon,,61001
+61,Allée Raoul BARBE 61300 L'AIGLE,48.76403,0.62528,0.95,street,Allée Raoul Barbé,61300,L'Aigle,,61214
+61,Place Boucicaut 61130 BELLEME,48.37439,0.56446,0.95,street,Place Boucicaut,61130,Bellême,,61038
 61,Rue Soeur Marie Boitier 61600 LA FERTE MACE,48.59516,-0.35354,0.96,street,Rue Soeur Marie Boitier,61600,La Ferté Macé,La Ferté-Macé,61168
 61,"Rue de Longny, 61400 Mortagne-au-Perche",48.52225,0.55240,0.96,street,Rue de Longny,61400,Mortagne-au-Perche,,61293
 61,ZC de Préfontaine 61400 MORTAGNE,48.50962,0.56259,0.68,street,ZAC de Préfontaine,61400,Mortagne-au-Perche,,61293

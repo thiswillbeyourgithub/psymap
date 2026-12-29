@@ -162,6 +162,13 @@ FINESS_SOURCE: dict[str, str] = {
 # 1 rue du Docteur Rouyer: "" drops the "CATTP LA FERTE MACE 61G02- CPO
 # ALENCON" (20 rue d'Alençon) and the "CMP L'AIGLE (61I01) - CPO ALENCON" (11
 # rue Porte Rabel).
+# The same search (December 2026, more recent than FINESS) gives other phones
+# for the adult CMPs of Bellême, L'Aigle, Vimoutiers and Sées, the child CMP
+# of Bellême, and puts the Vimoutiers adult CATTP with its CMP, 60 rue Pont
+# Vautier: "" drops "CMP BELLEME (61G01)", "CMP BELLEME (61I01)", "CMP (61G04)
+# - CPO ALENCON" (L'Aigle), "CMP VIMOUTIERS (61G04)", the "CATTP ADULTES" of
+# Vimoutiers (3 rue Abbé Crestey) and the "CMP - SÉES - CPO" and "CATTP
+# ADULTES" of Sées, kept as notes of the transcribed rows.
 # The Lannemezan child psychiatry page lists the CMP Les Tilleuls (34 boulevard
 # des Tilleuls, 05 31 04 00 14) and the CMP/CATTP La Marelle (05 31 04 00 18),
 # transcribed under 65I01: "" drops their FINESS copies deduced as 65G03, "CMP
@@ -302,6 +309,13 @@ SECTORS: dict[str, str] = {
     "080001795": "",
     "610790545": "",
     "610789901": "",
+    "610787491": "",
+    "610790305": "",
+    "610784084": "",
+    "610787525": "",
+    "610008864": "",
+    "610007965": "",
+    "610008856": "",
     "650005374": "",
     "650788391": "",
     "550004964": "",

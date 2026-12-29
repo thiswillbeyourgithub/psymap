@@ -1,9 +1,9 @@
 source,page,code,name,address,phones,note
 sante-fr-cmp-61g03-ch-flers-61g03,0,61G03,CMP de Flers,"23 Rue du Docteur Maubert, 61100 Flers",02 33 64 44 61,
 sante-fr-cmp-mortagne-61g04-cpo-alencon-61g04,0,61G04,CMP de Mortagne-au-Perche,"Rue de Longny, 61400 Mortagne-au-Perche",02 33 83 40 55,
-sante-fr-cmp-61i01-cpo-alencon-61i01,0,61I01,CMP enfants d'Alençon,"93 Rue de Lancrel, 61000 Alençon",02 33 82 62 55,
+sante-fr-cmp-61i01-cpo-alencon-61i01,0,61I01,CMP enfants d'Alençon,"93 Rue de Lancrel, 61000 Alençon",02 33 82 62 55,"La page « Où consulter » du CPO (consultée en décembre 2026, même mois que la fiche) donne le CMP pivot enfants au 93/96 rue de Lancrel, 02 33 82 69 55."
 sante-fr-cmp-argentan-61i02-cpo-alencon-61i02,0,61I02,CMP enfants d'Argentan,"16 Rue de la Vicomté, 61200 Argentan",02 33 67 11 99,
-sante-fr-cmp-alencon-61g01,0,61G01,CMP adultes d'Alençon,"76b r jullien, 61000 Alençon",02 33 28 88 44,"La fiche porte le code 61G05, comme celle d'Argentan ; 61G01 d'après la commune (carte ANAP) et FINESS."
+sante-fr-cmp-alencon-61g01,0,61G01,CMP adultes d'Alençon,"76b r jullien, 61000 Alençon",02 33 28 88 44,"La fiche porte le code 61G05, comme celle d'Argentan ; 61G01 d'après la commune (carte ANAP) et FINESS. La page « Où consulter » du CPO (consultée en décembre 2026, même mois que la fiche) donne le CMP/CATTP pivot adultes au 76 bis rue Julien, 02 33 32 07 71."
 sante-fr-cmp-argentan-61g02,0,61G02,CMP adultes d'Argentan,"45b Rue Aristide Briand, 61200 Argentan",02 33 67 53 52,"La fiche porte le code 61G05, comme celle d'Alençon ; 61G02 d'après la commune (carte ANAP) et FINESS."
 cpo-alencon-ou-consulter-la-ferte-mace,0,61G02,CMP/CATTP adultes de La Ferté-Macé (CPO),Rue Soeur Marie Boitier 61600 LA FERTE MACE,02 33 37 31 51,"Le CATTP adultes est avec le CMP, FINESS le place encore au 20 rue d'Alençon."
 cpo-alencon-ou-consulter-l-aigle,0,61I01,CMP enfants et adolescents de L'Aigle (CPO),1 Rue du Dr ROUYER 61300 L'AIGLE,02 33 24 18 47,"FINESS le place encore au 11 rue Porte Rabel, même numéro."
@@ -11,3 +11,8 @@ ch-flers-service-entree-psychiatrie,0,61G03,"Service d’Entrée de Psychiatrie,
 cpo-dispositif-adolescents,0,61I01,Unité d'Hospitalisation pour Adolescents (UHA),"31 rue Anne-Marie Javouhey, BP358, 61000 Alençon",02 33 80 71 47,"Pavillon Andaines, 1er étage. Unité commune aux secteurs 61I01 et 61I02."
 cpo-dispositif-adolescents,0,61I02,Unité d'Hospitalisation pour Adolescents (UHA),"31 rue Anne-Marie Javouhey, BP358, 61000 Alençon",02 33 80 71 47,"Pavillon Andaines, 1er étage. Unité commune aux secteurs 61I01 et 61I02."
 cpo-alencon-ou-consulter-mortagne,0,61G04,CATTP adultes de Mortagne-au-Perche (CPO),ZC de Préfontaine 61400 MORTAGNE,02 33 83 40 55,"À Mortagne-au-Perche. La page donne le CMP/CATTP pivot adultes à cette adresse ; Santé.fr place le CMP rue de Longny, même numéro."
+cpo-alencon-ou-consulter-belleme,0,61G01,CMP adultes de Bellême (CPO),Place Boucicaut 61130 BELLEME,02 33 83 40 55,La page donne le CMP/CATTP de proximité adultes à cette adresse ; FINESS (mai 2026) donne le 02 33 73 15 44.
+cpo-alencon-ou-consulter-belleme,0,61I01,CMP enfants et adolescents de Bellême (CPO),Place Boucicaut 61130 BELLEME,02 33 83 75 84,"FINESS (mai 2026) donne le 02 33 73 15 44, comme pour le CMP adultes."
+cpo-alencon-ou-consulter-sees,0,61G01,CMP/CATTP adultes de Sées (CPO),79 rue de la République 61500 SEES,02 33 32 07 71,"Ouvert le jeudi, au numéro du CMP/CATTP pivot d'Alençon ; FINESS (mai 2026) donne le 02 33 80 71 00 au CMP et le 02 33 31 52 67 au CATTP."
+cpo-alencon-ou-consulter-vimoutiers,0,61G04,CMP/CATTP adultes de Vimoutiers (CPO),60 rue Pont Vautier 61120 VIMOUTIERS,02 33 24 80 83,"CMP/CATTP de proximité de Vimoutiers et Gacé, au numéro du CMP/CATTP pivot de L'Aigle ; FINESS (mai 2026) donne le 02 33 35 78 13 au CMP et place le CATTP adultes au 3 rue Abbé Crestey (02 33 39 35 46), adresse et numéro du CMP enfants."
+cpo-alencon-ou-consulter-l-aigle,0,61G04,CMP adultes de L'Aigle (CPO),Allée Raoul BARBE 61300 L'AIGLE,02 33 24 80 83,La page donne le CMP/CATTP pivot adultes à cette adresse ; FINESS (mai 2026) donne le 02 33 34 29 33.

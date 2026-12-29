@@ -125,5 +125,48 @@
     "sha256": "4f369ff77af43853a7288ecb6fcba89a029416b6b269db8a4ee2fef0d9cc129b",
     "file": "cpo-alencon-ou-consulter-mortagne-2026-12.html",
     "keep_finess": true
+  },
+  "cpo-alencon-ou-consulter-alencon": {
+    "note": "Answer of the « Où consulter » search of the Centre Psychothérapique de l'Orne for ALENCON (61000): adult CMP/CATTP pivot (76 bis rue Julien, 02 33 32 07 71) and child CMP pivot (93/96 rue de Lancrel, 02 33 82 69 55), without sector code. Same month as the Santé.fr fiches of these CMPs, which give other phones and stay shown: only cited in their notes.",
+    "name": "Recherche « Où consulter » pour Alençon, Centre Psychothérapique de l'Orne, consultée en décembre 2026",
+    "title": "CPO Alençon, Où consulter : ALENCON (61000)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://cpo-alencon.fr/cpo/search.php?codevalue=61001",
+    "archive_pending": true,
+    "sha256": "1b180709d48d797911122dc892b5f75ad4e49a6db3112fa52567376252bc52e3",
+    "file": "cpo-alencon-ou-consulter-alencon-2026.html"
+  },
+  "cpo-alencon-ou-consulter-belleme": {
+    "note": "Answer of the « Où consulter » search of the Centre Psychothérapique de l'Orne for BELLEME (61130): adult CMP/CATTP and child CMP place Boucicaut, each with its own phone, without sector code (the FINESS units of the place give it). More recent than FINESS, whose CMP units here share 02 33 73 15 44.",
+    "name": "Recherche « Où consulter » pour Bellême, Centre Psychothérapique de l'Orne, consultée en décembre 2026",
+    "title": "CPO Alençon, Où consulter : BELLEME (61130)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://cpo-alencon.fr/cpo/search.php?codevalue=61038",
+    "archive_pending": true,
+    "sha256": "7e2dc4fcb2899dfea96433dcbbff246a38360f80ada56b52e48669dceb545105",
+    "file": "cpo-alencon-ou-consulter-belleme-2026.html",
+    "keep_finess": true
+  },
+  "cpo-alencon-ou-consulter-sees": {
+    "note": "Answer of the « Où consulter » search of the Centre Psychothérapique de l'Orne for SEES (61500): adult CMP/CATTP 79 rue de la République, open on Thursdays, with the phone of the Alençon pivot; children go to the Alençon child CMP. Without sector code (the FINESS units of the place give it).",
+    "name": "Recherche « Où consulter » pour Sées, Centre Psychothérapique de l'Orne, consultée en décembre 2026",
+    "title": "CPO Alençon, Où consulter : SEES (61500)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://cpo-alencon.fr/cpo/search.php?codevalue=61464",
+    "archive_pending": true,
+    "sha256": "621971bf1cb0237d98d8e0d01a9f8ed5df4d74ab1204a380f7d793c8985a2c53",
+    "file": "cpo-alencon-ou-consulter-sees-2026.html",
+    "keep_finess": true
+  },
+  "cpo-alencon-ou-consulter-vimoutiers": {
+    "note": "Answer of the « Où consulter » search of the Centre Psychothérapique de l'Orne for VIMOUTIERS (61120): adult CMP/CATTP Vimoutiers/Gacé 60 rue Pont Vautier with the phone of the L'Aigle pivot, child CMP 3 rue Abbé Crestey, without sector code (the FINESS units of the place give it).",
+    "name": "Recherche « Où consulter » pour Vimoutiers, Centre Psychothérapique de l'Orne, consultée en décembre 2026",
+    "title": "CPO Alençon, Où consulter : VIMOUTIERS (61120)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://cpo-alencon.fr/cpo/search.php?codevalue=61508",
+    "archive_pending": true,
+    "sha256": "6e75578421b722c11a25099d60f37db1c80e9de34c417dd539a35b06d9603460",
+    "file": "cpo-alencon-ou-consulter-vimoutiers-2026.html",
+    "keep_finess": true
   }
 }
