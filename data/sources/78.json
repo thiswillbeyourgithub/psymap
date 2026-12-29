@@ -237,5 +237,45 @@
         "UNITÉ DE PRÉPARATION À LA SORTIE - CHI POISSY ‒ SAINT-GERMAIN-EN-LAYE"
       ]
     }
+  },
+  "chips-livret-accueil-2022-10": {
+    "note": "CHIPS inpatient welcome booklet (October 2022): its child psychiatry day hospital of Conflans-Sainte-Honorine at 37 quai de la République, 01 39 27 54 69, the phone of the 78I02 HDJ Les Chasses Marées the May 2026 guide places at 20 rue Amargis; older than the guide, only cited in that line's structure note.",
+    "name": "Livret d'accueil de la personne hospitalisée, CHI de Poissy-Saint-Germain-en-Laye, octobre 2022",
+    "title": "CHIPS, livret d'accueil",
+    "edition": "octobre 2022",
+    "url": "https://www.ghtyvelinesnord.fr/wp-content/uploads/2022/10/doc-livret-daccueil-personne-hospitalisee-V12-CHIPS-octobre-2022_compressed.pdf",
+    "archive_pending": true,
+    "sha256": "ebe083ed72e3659be72be7617dcbb2520cb8e6d9140ab23f838b53537e434eee",
+    "file": "chips-livret-accueil-2022-10-2022.pdf"
+  },
+  "th-roussel-liste-unites-2026-05": {
+    "note": "CH Théophile Roussel unit list (6 May 2026): EMSE secretariat 01 30 86 38 03, same month as the May 2026 guide's 01 30 86 44 84, so the guide line stays shown and cites it in a structure note.",
+    "name": "Liste des unités du CH Théophile Roussel, 6 mai 2026",
+    "title": "CH Théophile Roussel, liste des unités",
+    "edition": "6 mai 2026",
+    "url": "https://www.th-roussel.fr/wp-content/uploads/2026/05/Liste-unite_CHTR_060526.pdf",
+    "archive_pending": true,
+    "sha256": "8cfe14e047703f129e743e80625f7d8378125e3de3763da18eda49d2544ac881",
+    "file": "th-roussel-liste-unites-2026-05-2026.pdf"
+  },
+  "ght-yvelines-nord-pedopsychiatrie-chimm-2023": {
+    "note": "GHT Yvelines Nord page of the CHI Meulan-Les Mureaux child psychiatry (updated 13 April 2023): CMP Aubergenville at 6 place Jean Monnet, 01 30 95 50 89; older than the May 2026 guide's 27, Grande Rue, only cited in that line's structure note.",
+    "name": "« Psychiatrie de l'enfant et de l'adolescent, CHI Meulan-Les Mureaux », site du GHT Yvelines Nord, 13 avril 2023",
+    "title": "GHT Yvelines Nord, pédopsychiatrie du CHIMM",
+    "edition": "13 avril 2023",
+    "url": "https://www.ghtyvelinesnord.fr/services/psychiatrie-de-l-enfant-et-de-l-adolescent/chi-meulan-les-mureaux/",
+    "archive_pending": true,
+    "sha256": "dc3859dade8aa1c400c4ed40c09261eea85e9d0ab9fa4597e7de75d0aa5c989e",
+    "file": "ght-yvelines-nord-pedopsychiatrie-chimm-2023.html"
+  },
+  "ch-versailles-pedopsychiatrie-78i06": {
+    "note": "CH de Versailles child psychiatry page (undated, consulted December 2026): « CMP Ado : 01 39 63 87 92 » with no address, newer than the May 2026 guide's 01 39 63 87 90; the guide line only cites it in a structure note, no mechanism changes a phone alone.",
+    "name": "« Psychiatrie de l'enfant et de l'adolescent », site du CH de Versailles, page non datée consultée en décembre 2026",
+    "title": "CH de Versailles, pédopsychiatrie (78I06)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-versailles.fr/Psychiatrie-enfant-adolescent/5/5/30",
+    "archive_pending": true,
+    "sha256": "efa242f1b9199a3252fadb47764c85a608570c33206bd3d9e6913dbfb6eb66bc",
+    "file": "ch-versailles-pedopsychiatrie-78i06-2026.html"
   }
 }
