@@ -2824,6 +2824,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 77,"19, rue Émile Ronne, 77290 Mitry-Mory",48.97901,2.62292,0.96,housenumber,Rue Emile Ronne,77290,Mitry-Mory,,77294
 77,"190, rue des Pièces de Lugny, 77550 Moissy-Cramayel",48.62584,2.58033,0.97,housenumber,Rue des Pièces de Lugny,77550,Moissy-Cramayel,,77296
 77,"2 bis, rue d'Orgemont, 77100 Meaux",48.95593,2.87000,0.79,housenumber,Rue d'Orgemont,77100,Meaux,,77284
+77,"2 rue Fréteau de Pény, 77000 Melun",48.53878,2.66618,0.90,street,Rue Fréteau de Pény,77000,Melun,,77288
 77,"2 ter, rue René Cassin, 77000 Melun",48.55144,2.67309,0.88,housenumber,Rue René Cassin,77000,Melun,,77288
 77,"2, avenue de Rebais, 77260 La Ferté-sous-Jouarre",48.93964,3.12599,0.97,housenumber,Avenue de Rebais,77260,La Ferté-sous-Jouarre,,77183
 77,"2, route de Montigny, 77450 Lesches",48.92580,2.80042,0.95,housenumber,Route de Montigny,77450,Lesches,,77248
@@ -2899,7 +2900,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 77,"77, avenue Jean Jaurès, 77176 Savigny-le-Temple",48.59657,2.57809,0.96,housenumber,Avenue Jean Jaures,77176,Savigny-le-Temple,,77445
 77,"8, avenue Pierre de Coubertin, 77610 Fontenay-Trésigny",48.70878,2.87073,0.95,housenumber,Avenue Pierre de Coubertin,77610,Fontenay-Trésigny,,77192
 77,"8, rue Martial Cordier, 77120 Coulommiers",48.81293,3.07714,0.96,housenumber,Rue Martial Cordier,77120,Coulommiers,,77131
-77,"8, rue de Vaux, 77000 Melun",48.53942,2.67329,0.97,housenumber,Rue de Vaux,77000,Melun,,77288
 77,"8, rue de l'Aluminium, 77176 Savigny-le-Temple",48.59483,2.58703,0.96,housenumber,Rue de l’Aluminium,77176,Savigny-le-Temple,,77445
 77,"8, rue de la Baraude, 77140 Nemours",48.26377,2.71154,0.95,housenumber,Rue de la Baraude,77140,Nemours,,77333
 77,"8, rue du Cottage, 77500 Chelles",48.86967,2.58040,0.76,housenumber,Rue des Cottages,77500,Chelles,,77108

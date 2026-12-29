@@ -52,5 +52,66 @@
         "LE SEXTANT CENTRE D'ACCUEIL POUR ADOLESCENTS - GHEF"
       ]
     }
+  },
+  "ghsif-psychiatrie-generale-77g03": {
+    "note": "GHSIF adult psychiatry page (undated, consulted December 2026): CMP Melun at 2 rue Fréteau de Pény (the former Marc Jacquet hospital site), 01 64 71 66 99, newer than the 2025 Paris-region guide's 8, rue de Vaux, which its row notes.",
+    "name": "Page « Psychiatrie générale » (77G03, Seine-et-Marne), Groupe hospitalier Sud Île-de-France, consultée en décembre 2026",
+    "title": "GHSIF, psychiatrie générale (77G03)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ghsif.fr/Psychiatrie-generale/5/101/43",
+    "archive_pending": true,
+    "sha256": "b820302efd4ade15835827c419a86a1cd6cabf18bcca446aad0c6d19eb43adfd",
+    "file": "ghsif-psychiatrie-generale-77g03-2026.html",
+    "first": true
+  },
+  "ghsif-pedopsychiatrie-77i02": {
+    "note": "GHSIF child psychiatry page (undated, consulted December 2026): CMP Brie Comte Robert, Les Chaperons I, 7 rue du 19 mars 1962, 01 81 74 31 60. Same month as the Santé.fr fiche (01 64 05 11 39, 1 rue du 19 Mars 1962), so the guide line it agrees with stays shown and both are cited in a structure note.",
+    "name": "Page « Pédopsychiatrie » (77I02, Seine-et-Marne), Groupe hospitalier Sud Île-de-France, consultée en décembre 2026",
+    "title": "GHSIF, pédopsychiatrie (77I02)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ghsif.fr/Pedo-Psychiatrie/5/101/41",
+    "archive_pending": true,
+    "sha256": "1e7e6aed6e9af86d1a336756c0ebbef62f7fe011bc7cd416b6e21a8d90fc9527",
+    "file": "ghsif-pedopsychiatrie-77i02-2026.html"
+  },
+  "sante-fr-cmp-chaperons-77i02": {
+    "note": "Santé.fr fiche of the CMP Les Chaperons (content date December 2026): 1 rue du 19 Mars 1962, 01 64 05 11 39, the guide's phone; cited in the structure note of the guide line (see ghsif-pedopsychiatrie-77i02).",
+    "name": "Fiche « CMP Chaperons » (77I02, Seine-et-Marne), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP Chaperons (77I02)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/brie-comte-robert/cmp-chaperons/centre-medico-psychologique-cmp",
+    "archive_pending": true,
+    "sha256": "50d5e4ef51ec42254f7015ae890a0c1c5a9a2ad1bcaab4fffcf7ba96325531b0",
+    "file": "sante-fr-cmp-chaperons-77i02-2026.html"
+  },
+  "ghef-pedopsychiatrie-page-77i05": {
+    "note": "GHEF child psychiatry page (undated, consulted December 2026): secretariat phones only, CMP Meaux Beauval 01 64 33 50 49 and CMP Villeparisis 01 60 21 57 40, as in the guide. Newer than the October 2026 GHEF leaflet (ghef-pedopsychiatrie-2026-10), whose other numbers and address are cited in structure notes.",
+    "name": "Page « Pédopsychiatrie » (77I05, Seine-et-Marne), Grand Hôpital de l'Est Francilien, consultée en décembre 2026",
+    "title": "GHEF, pédopsychiatrie (77I05)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ghef.fr/offre-de-soin/pedopsychiatrie",
+    "archive_pending": true,
+    "sha256": "1de5ca72c457305e17cf243202080940ebd4a2a780677c09882d4b6a2a2920b2",
+    "file": "ghef-pedopsychiatrie-page-77i05-2026.html"
+  },
+  "sante-fr-cmp-villeparisis-77i05": {
+    "note": "Santé.fr fiche of the Villeparisis child CMP (content date December 2026): 126 Avenue Aristide Briand, 01 60 22 21 10. Newer than the October 2026 GHEF leaflet (16 ter); cited in the structure note of the guide line.",
+    "name": "Fiche « Centre médico-psychologique 77I05 Villeparisis » (77I05, Seine-et-Marne), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP 77I05 Villeparisis (77I05)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/villeparisis/centre-medico-psychologique-77i05-villeparisis/cmp",
+    "archive_pending": true,
+    "sha256": "1f38caa2b38be408ce98bee617fd3e4930939a4dcf570503d6409021fdf805cc",
+    "file": "sante-fr-cmp-villeparisis-77i05-2026.html"
+  },
+  "ghef-psychiatrie-adulte-page-77g09": {
+    "note": "GHEF adult psychiatry page (undated, consulted December 2026): CATTG Coulommiers secretariat 01 64 65 38 74, with no address, so the guide line (01 64 65 73 35) cannot take it and only cites it in a structure note.",
+    "name": "Page « Psychiatrie adulte » (77G09, Seine-et-Marne), Grand Hôpital de l'Est Francilien, consultée en décembre 2026",
+    "title": "GHEF, psychiatrie adulte (77G09)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ghef.fr/offre-de-soin/psychiatrie-adulte",
+    "archive_pending": true,
+    "sha256": "519579e2e9390294b0ffb9372230b36a2739b7f8d28d3cdb7f619d16684c5d30",
+    "file": "ghef-psychiatrie-adulte-page-77g09-2026.html"
   }
 }
