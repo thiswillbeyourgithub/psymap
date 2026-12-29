@@ -104,8 +104,9 @@
     "title": "CH de Rouffach, psychiatrie adulte",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-rouffach.fr/offre-de-soins/psychiatrie-adultes/",
-    "archive_pending": true,
-    "sha256": "7d7890468090b64280837afe57e5b8f6b304f440e4a019638d032db86e4b19be",
+    "archive": "https://web.archive.org/web/20261229023621id_/https://www.ch-rouffach.fr/offre-de-soins/psychiatrie-adultes/",
+    "pinned": "archive",
+    "sha256": "a0b1ebc3706df9a1412aed88eda4a39b5bf79483de647699e90284604431d345",
     "file": "ch-rouffach-psychiatrie-adultes-2026.html"
   },
   "ugecam-roggenberg": {

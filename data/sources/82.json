@@ -73,8 +73,9 @@
     "title": "CH de Montauban, hospitalisation en psychiatrie adulte",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-montauban.fr/service/lhospitalisation-psy-adultes-155/",
-    "archive_pending": true,
-    "sha256": "db68417b5a3fa70a3dd1dcc73aa62b05b68a92be2fd7cc1930eeca68dabc9dd2",
+    "archive": "https://web.archive.org/web/20261229030111id_/https://www.ch-montauban.fr/service/lhospitalisation-psy-adultes-155/",
+    "pinned": "archive",
+    "sha256": "e05f215673e0e009839cdb29b4f2546b109f68c022f192401be268505640bfed",
     "file": "ch-montauban-hospitalisation-psy-adultes-2026.html",
     "append": true
   },
@@ -84,8 +85,9 @@
     "title": "CH de Montauban, Unité de soins pour adolescents Hospitalisation-Consultation (USAHC)",
     "edition": "consultée en décembre 2026",
     "url": "https://ch-montauban.fr/service/usahc/",
-    "archive_pending": true,
-    "sha256": "987df90eee8f14759f53c7083f59f5020ed66b3144ab121d0dd4b4165b054ca8",
+    "archive": "https://web.archive.org/web/20261229030200id_/https://ch-montauban.fr/service/usahc/",
+    "pinned": "archive",
+    "sha256": "6b03ad0a88a302efc7d5874bae29a76a7942d24f4f602965ab9c227a194c3b31",
     "file": "ch-montauban-usahc-2026.html",
     "append": true
   }

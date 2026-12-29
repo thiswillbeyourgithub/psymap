@@ -302,7 +302,8 @@
     "title": "EPSM de la Sarthe, organisation de l'offre de soins",
     "edition": "consultée en décembre 2026",
     "url": "https://epsm-sarthe.fr/notre-hopital/notre-offre-de-soins/organisation-de-loffre-de-soins/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229024009id_/https://epsm-sarthe.fr/notre-hopital/notre-offre-de-soins/organisation-de-loffre-de-soins/",
+    "pinned": "archive",
     "sha256": "f32f8e23e27aea19e9bd5d552d5a07a32098c568a7681dc8220fa63a92e9a574",
     "file": "epsm-sarthe-organisation-offre-de-soins-2026.html",
     "append": true

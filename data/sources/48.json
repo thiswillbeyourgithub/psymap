@@ -50,8 +50,9 @@
     "title": "EPSM de la Lozère, organisation et annuaire",
     "edition": "consultée en décembre 2026",
     "url": "https://www.epsm-lozere.fr/l-epsm/organisation-et-annuaire/",
-    "archive_pending": true,
-    "sha256": "f6812e81c3f6039b7fd289ea2a6b0f9d0e67763151506e36a4360911a808dea4",
+    "archive": "https://web.archive.org/web/20261229014419id_/https://www.epsm-lozere.fr/l-epsm/organisation-et-annuaire/",
+    "pinned": "archive",
+    "sha256": "68aeab3a3bb5d82a90070e3a0f99d5a8744c7b74a1546e48ca2859d19afbe658",
     "file": "epsm-lozere-organisation-2026.html"
   }
 }

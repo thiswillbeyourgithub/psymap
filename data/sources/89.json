@@ -175,8 +175,9 @@
     "title": "CHS de l'Yonne, offre de soins et coordonnées du pôle de psychiatrie adultes",
     "edition": "consultée en décembre 2026",
     "url": "https://www.chs-yonne.fr/professionnels-et-partenaires/offre-de-soins-et-coordonnees-pole-de-psychiatrie-adultes/",
-    "archive_pending": true,
-    "sha256": "a55c933363f8b16e0e2859dad503f4b778862a4cb698865a2d7f6bf892271673",
+    "archive": "https://web.archive.org/web/20261229031455id_/https://www.chs-yonne.fr/professionnels-et-partenaires/offre-de-soins-et-coordonnees-pole-de-psychiatrie-adultes/",
+    "pinned": "archive",
+    "sha256": "7ac01a508835dfe22628bd3a8a066b72f44f224c616ba9e69469589d8f0c6d47",
     "file": "chs-yonne-pole-adultes-2026.html",
     "append": true
   },
@@ -186,8 +187,9 @@
     "title": "CHS de l'Yonne, offre de soins et coordonnées du pôle de psychiatrie infanto-juvénile et adolescents",
     "edition": "consultée en décembre 2026",
     "url": "https://www.chs-yonne.fr/professionnels-et-partenaires/offre-de-soins-et-coordonnees-pole-de-psychiatrie-infanto-juvenile-et-adolescents/",
-    "archive_pending": true,
-    "sha256": "66322b1fbe37d2bd285a17a80e587899f2bf660e00c3c05970e6cf69d762b7f3",
+    "archive": "https://web.archive.org/web/20261229031637id_/https://www.chs-yonne.fr/professionnels-et-partenaires/offre-de-soins-et-coordonnees-pole-de-psychiatrie-infanto-juvenile-et-adolescents/",
+    "pinned": "archive",
+    "sha256": "0309b5b505a8ae9796881fdd45349cb7ad173533fc1f98ca43f9afff73b638c6",
     "file": "chs-yonne-pole-infanto-juvenile-2026.html",
     "append": true
   }

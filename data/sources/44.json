@@ -379,8 +379,9 @@
     "title": "Santé.fr, hospitalisation complète, unité Pablo Picasso (CH Georges Daumézon, 44G08)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bouguenais/ch-georges-daumezon/hospitalisation-complete-picasso-psychiatrie-adulte-44g07",
-    "archive_pending": true,
-    "sha256": "07a391cf41ede35cc62ff136544fdae469701dbf6010a3ac2bf7aaae64fb6d4b",
+    "archive": "https://web.archive.org/web/20261229014053id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bouguenais/ch-georges-daumezon/hospitalisation-complete-picasso-psychiatrie-adulte-44g07",
+    "pinned": "archive",
+    "sha256": "7603c31ec412497b1539b7fbdc0b9abe39798a93796009e21def57fc07d877e0",
     "file": "sante-fr-ch-gdaumezon-hc-picasso-44g08-2026.html",
     "append": true
   },
@@ -390,8 +391,9 @@
     "title": "Santé.fr, hospitalisation complète, unité Marc Chagall (CH Georges Daumézon, 44G08)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bouguenais/ch-georges-daumezon/hospitalisation-complete-chagall-psychiatrie-adulte-44g07",
-    "archive_pending": true,
-    "sha256": "d4f6c01be6aed35d2f9b60ffcd47f75e9e275df0035527e23f89cc31c2198d8b",
+    "archive": "https://web.archive.org/web/20261229014135id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bouguenais/ch-georges-daumezon/hospitalisation-complete-chagall-psychiatrie-adulte-44g07",
+    "pinned": "archive",
+    "sha256": "44430a0bec92dc36d4993410af8a4fcf376e742af3f300f47f8800e4ca056926",
     "file": "sante-fr-ch-gdaumezon-hc-chagall-44g08-2026.html",
     "append": true
   },
@@ -401,8 +403,9 @@
     "title": "Santé.fr, hospitalisation complète, unité Léonard de Vinci (CH Georges Daumézon, 44G09)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bouguenais/ch-georges-daumezon/hospitalisation-complete-de-vinci-psychiatrie-adulte-44g08",
-    "archive_pending": true,
-    "sha256": "f2d6fbf18faff45b8877c8293ec873c611f8d4b1439b3acf5f87021a7a6e67c0",
+    "archive": "https://web.archive.org/web/20261229014218id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bouguenais/ch-georges-daumezon/hospitalisation-complete-de-vinci-psychiatrie-adulte-44g08",
+    "pinned": "archive",
+    "sha256": "c7b950a01fffa27825eae2cbc8ae24df98c8716b23a6c12f851042fd8909c55f",
     "file": "sante-fr-ch-gdaumezon-hc-de-vinci-44g09-2026.html",
     "append": true
   },
@@ -412,8 +415,9 @@
     "title": "Santé.fr, hospitalisation complète, unité Andy Warhol (CH Georges Daumézon, 44G09)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bouguenais/ch-georges-daumezon/hospitalisation-complete-warhol-psychiatrie-adulte-44g08",
-    "archive_pending": true,
-    "sha256": "063140855de1fb78f07058a7cc2d82e56230f4681bff4fc9d8af4aa569b9bf53",
+    "archive": "https://web.archive.org/web/20261229014339id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bouguenais/ch-georges-daumezon/hospitalisation-complete-warhol-psychiatrie-adulte-44g08",
+    "pinned": "archive",
+    "sha256": "2941177d13218e5db1c46427c07bce22a6b5cd4a19bb7e43ad207c2e7cc5265f",
     "file": "sante-fr-ch-gdaumezon-hc-warhol-44g09-2026.html",
     "append": true
   }

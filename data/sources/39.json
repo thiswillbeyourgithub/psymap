@@ -120,7 +120,8 @@
     "title": "CGLPL, rapport de deuxième visite du centre hospitalier spécialisé Saint-Ylie Jura à Dole (novembre 2023)",
     "edition": "janvier 2025",
     "url": "https://www.cglpl.fr/app/uploads/2025/01/rapport-de-deuxieme-visite-du-centre-hospitalier-specialise-saint-ylie-jura-a-dole-jura.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229013651id_/https://www.cglpl.fr/app/uploads/2025/01/rapport-de-deuxieme-visite-du-centre-hospitalier-specialise-saint-ylie-jura-a-dole-jura.pdf",
+    "pinned": "archive",
     "sha256": "e64d05eff1ebf008570c7911ad34a00dc9709e72464de8d468961093c1954e19",
     "file": "cglpl-chs-jura-2023-2025.pdf"
   },
@@ -130,7 +131,8 @@
     "title": "CHS Saint-Ylie Jura, rapport d'activité 2025",
     "edition": "juin 2026",
     "url": "https://www.chsjura.fr/wp-content/uploads/2026/06/01-Rapport-dactivite-2025-version-definitive.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229013805id_/https://www.chsjura.fr/wp-content/uploads/2026/06/01-Rapport-dactivite-2025-version-definitive.pdf",
+    "pinned": "archive",
     "sha256": "21553358a8111368e2d68b8deb103f06bbfbe11518838b543ea26509613430a5",
     "file": "chs-jura-rapport-activite-2025.pdf"
   },
@@ -140,8 +142,9 @@
     "title": "CH Louis Pasteur de Dole, unité pour adolescents",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-dole.fr/notre-offre-de-soins/upa/",
-    "archive_pending": true,
-    "sha256": "8b148977bac4d3149768b34c006da35d12343547f2109c7bbbb90ddd32eb59dc",
+    "archive": "https://web.archive.org/web/20261229013949id_/https://www.ch-dole.fr/notre-offre-de-soins/upa/",
+    "pinned": "archive",
+    "sha256": "bbf3ba6b56185fffd272b1f893bddc307fa09e8b4409972a7d1a2e053df18f29",
     "file": "ch-dole-upa-2026.html"
   }
 }

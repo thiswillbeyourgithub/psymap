@@ -82,8 +82,9 @@
     "title": "EPSMR, l'offre de soins",
     "edition": "consultée en décembre 2026",
     "url": "https://epsmr.org/pole/1-l-offre-de-soins/",
-    "archive_pending": true,
-    "sha256": "2ed281df87d37cae2776c99204e8700b64bc25b68ccf8ba94fbd9350acb47772",
+    "archive": "https://web.archive.org/web/20261229031815id_/https://epsmr.org/pole/1-l-offre-de-soins/",
+    "pinned": "archive",
+    "sha256": "9e22fd5e5d58f54b5e769300cf594e5320ec5e9889f4157d4197f84ddd1276f6",
     "file": "epsmr-offre-de-soins-2026.html",
     "append": true
   },
@@ -93,8 +94,9 @@
     "title": "CHU de La Réunion, unité Lagon",
     "edition": "novembre 2018",
     "url": "https://www.chu-reunion.fr/service/unite-hospitalisation-lagon/",
-    "archive_pending": true,
-    "sha256": "d510e2b1835d40a80680db330a2fb6a973ea84d86b6bf4f61a18899298009e4d",
+    "archive": "https://web.archive.org/web/20261229031920id_/https://www.chu-reunion.fr/service/unite-hospitalisation-lagon/",
+    "pinned": "archive",
+    "sha256": "c26ff72b1d06a6c4bb64be4cf25af4604a630a17f01eab06ba61bb0a78f55075",
     "file": "chu-reunion-lagon-2018.html",
     "append": true
   }

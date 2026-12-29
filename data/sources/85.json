@@ -329,8 +329,9 @@
     "title": "Le Pôle Vendée Océan de Psychiatrie de l'Enfant et de l'Adolescent",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-mazurelle.fr/le-pole-vendee-ocean-psychiatrie-enfant-adolescent/",
-    "archive_pending": true,
-    "sha256": "572c558ca965353d7a83422e2e3971d7ab2a2ed2ca1ef5c7fd38d7a615d4f9b4",
+    "archive": "https://web.archive.org/web/20261229031020id_/https://www.ch-mazurelle.fr/le-pole-vendee-ocean-psychiatrie-enfant-adolescent/",
+    "pinned": "archive",
+    "sha256": "997f59387d53cdc82f6389e29df408751a368ccebb7a09556b17e4bca777c225",
     "file": "mazurelle-pole-vendee-ocean-2026.html",
     "append": true
   }

@@ -159,8 +159,9 @@
     "title": "EPSM 71, offre de soins enfants",
     "edition": "décembre 2026",
     "url": "https://www.epsm71.fr/offre-de-soins/loffre-de-soins-enfants/",
-    "archive_pending": true,
-    "sha256": "97b63abe9c54a1ddd169cd45b02a395292571595db7d4e564e2956015e0a39b6",
+    "archive": "https://web.archive.org/web/20261229023808id_/https://www.epsm71.fr/offre-de-soins/loffre-de-soins-enfants/",
+    "pinned": "archive",
+    "sha256": "21feeba46798ddef484bc1bb4b317a37736b5e869469545323e2df0a21f4b487",
     "file": "epsm71-offre-enfants-2026.html"
   }
 }

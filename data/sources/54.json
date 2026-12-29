@@ -235,8 +235,9 @@
     "title": "CPN, Unité A",
     "edition": "décembre 2026",
     "url": "https://epsytera.fr/cpn/unite-a/",
-    "archive_pending": true,
-    "sha256": "ad9280871db1931e1a8a3524e6fa17aca182d8e7b6eb3d8fafd1c40324726127",
+    "archive": "https://web.archive.org/web/20261229014513id_/https://epsytera.fr/cpn/unite-a/",
+    "pinned": "archive",
+    "sha256": "2c774402375dd02889e4f6b293eb666c22d770753f941b548b0a252a3fac6a9f",
     "file": "cpn-unite-a-2026.html",
     "keep_finess": true
   },
@@ -246,8 +247,9 @@
     "title": "CPN, Unité B",
     "edition": "décembre 2026",
     "url": "https://epsytera.fr/cpn/unite-b/",
-    "archive_pending": true,
-    "sha256": "eda5c87b5b9c259922b3c0177fc8b7331de5aae4ab6074cef72304e717a63f44",
+    "archive": "https://web.archive.org/web/20261229014559id_/https://epsytera.fr/cpn/unite-b/",
+    "pinned": "archive",
+    "sha256": "20c9f02ef3cef113396bf433d667c6d2500837bd76073dd53fc6c629487e8d9e",
     "file": "cpn-unite-b-2026.html",
     "keep_finess": true
   },
@@ -257,8 +259,9 @@
     "title": "CPN, Unité C",
     "edition": "décembre 2026",
     "url": "https://epsytera.fr/cpn/unite-c/",
-    "archive_pending": true,
-    "sha256": "20efc0a0435092416614ebae64cae6eb9f4df27a5bf43d5fd3814d3cd3b8aaba",
+    "archive": "https://web.archive.org/web/20261229014649id_/https://epsytera.fr/cpn/unite-c/",
+    "pinned": "archive",
+    "sha256": "d6fe5fa09d679b7ea7c5ae1404d226a9e9603cfb7e33d747be9c9b56cbc6920a",
     "file": "cpn-unite-c-2026.html",
     "keep_finess": true
   },
@@ -268,8 +271,9 @@
     "title": "CPN, Unité F",
     "edition": "décembre 2026",
     "url": "https://epsytera.fr/cpn/unite-f/",
-    "archive_pending": true,
-    "sha256": "7267ea5a2bbeea39d479d8dc1ed60353c4f881a16fdeeffe1000622d1fa24e79",
+    "archive": "https://web.archive.org/web/20261229014836id_/https://epsytera.fr/cpn/unite-f/",
+    "pinned": "archive",
+    "sha256": "b17534aff56251c8fa98e44a96231aa362787575c8ddb5d11fc03d5677348e8c",
     "file": "cpn-unite-f-2026.html",
     "keep_finess": true
   },
@@ -279,8 +283,9 @@
     "title": "CPN, Archambault",
     "edition": "décembre 2026",
     "url": "https://epsytera.fr/cpn/archambault/",
-    "archive_pending": true,
-    "sha256": "9380015587ef5ceebd1cba5061bfa3640cd9f8c8810e55d5331f23bf38bfdac2",
+    "archive": "https://web.archive.org/web/20261229014926id_/https://epsytera.fr/cpn/archambault/",
+    "pinned": "archive",
+    "sha256": "ad0ae705bd3782a0e192478a0fd82e43447e3499849bf32852319da8e27da595",
     "file": "cpn-archambault-2026.html",
     "keep_finess": true
   },
@@ -290,8 +295,9 @@
     "title": "CPN, Unité 2",
     "edition": "décembre 2026",
     "url": "https://epsytera.fr/cpn/unite-2/",
-    "archive_pending": true,
-    "sha256": "9dd65ac66e7da329858bbe991ed10c934f7b9f7eb47256f5ee096984fa31620a",
+    "archive": "https://web.archive.org/web/20261229015021id_/https://epsytera.fr/cpn/unite-2/",
+    "pinned": "archive",
+    "sha256": "b1e5bfceb4ccfd577c4165dd8c2d9ad81054e4891b56c25a3ffc95190647d1a2",
     "file": "cpn-unite-2-2026.html"
   },
   "cpn-pole-pont-a-mousson-toul": {
@@ -300,8 +306,9 @@
     "title": "CPN, Pôle de psychiatrie et de psychologie clinique secteurs de Pont-à-Mousson (G02) et de Toul (G06)",
     "edition": "décembre 2026",
     "url": "https://epsytera.fr/centre-psychotherapique-de-nancy/pole-psychiatrie-adultes/pole-de-psychiatrie-et-de-psychologie-clinique-secteurs-de-pont-a-mousson-g02-et-de-toul-g06/",
-    "archive_pending": true,
-    "sha256": "9dd07bc54b1b783885ef763fe23fd8727fd520930f4ec265a7107762401cb833",
+    "archive": "https://web.archive.org/web/20261229015110id_/https://epsytera.fr/centre-psychotherapique-de-nancy/pole-psychiatrie-adultes/pole-de-psychiatrie-et-de-psychologie-clinique-secteurs-de-pont-a-mousson-g02-et-de-toul-g06/",
+    "pinned": "archive",
+    "sha256": "7485ece24c4cf7f2e716506adcef34ddb2ffc8bceb66f913ed57de6624611318",
     "file": "cpn-pole-pont-a-mousson-toul-2026.html"
   },
   "cpn-unite-6": {
@@ -310,8 +317,9 @@
     "title": "CPN, Unité 6 – Unité de Soins Libres (USL 6)",
     "edition": "décembre 2026",
     "url": "https://epsytera.fr/cpn/unite-6/",
-    "archive_pending": true,
-    "sha256": "5961ec37ee087fa93d3a104e676d8342330d9c5a4a969b9842f9c6dbc9668901",
+    "archive": "https://web.archive.org/web/20261229015158id_/https://epsytera.fr/cpn/unite-6/",
+    "pinned": "archive",
+    "sha256": "e2853fca4a3307e52f8ef36df31e4725a86eb3544a771a012ccfbb62a04f273d",
     "file": "cpn-unite-6-2026.html"
   },
   "cpn-uppam": {
@@ -320,8 +328,9 @@
     "title": "CPN, UPPAM – Unité de Psychiatrie de Pont-à-Mousson",
     "edition": "décembre 2026",
     "url": "https://epsytera.fr/cpn/uppam/",
-    "archive_pending": true,
-    "sha256": "baee8cca6cb8dee5dd5c2f6473ded48928a299953f40e74ef1783ca882ac5a43",
+    "archive": "https://web.archive.org/web/20261229015249id_/https://epsytera.fr/cpn/uppam/",
+    "pinned": "archive",
+    "sha256": "39298645244cd0858193df0f3825cc25101be28f7f6c7783742db35a7d1fa781",
     "file": "cpn-uppam-2026.html"
   },
   "cpn-philia": {
@@ -330,8 +339,9 @@
     "title": "CPN, Philia",
     "edition": "décembre 2026",
     "url": "https://epsytera.fr/cpn/philia/",
-    "archive_pending": true,
-    "sha256": "677ec35308e605c928d64b2688f488f0e0061de2740a3e8acc2716a77758b312",
+    "archive": "https://web.archive.org/web/20261229015339id_/https://epsytera.fr/cpn/philia/",
+    "pinned": "archive",
+    "sha256": "831517ca355c0ccf6fc290e6e73cb494eef52b9fc96e766919073749136b2b75",
     "file": "cpn-philia-2026.html"
   },
   "cpn-upm": {
@@ -340,8 +350,9 @@
     "title": "CPN, UPM – Unité de Psychologie Médicale",
     "edition": "décembre 2026",
     "url": "https://epsytera.fr/cpn/upm/",
-    "archive_pending": true,
-    "sha256": "30c2f052fec3b37eab4f3257f461d11878152cf83d8ef9fc83303a6a114a53ef",
+    "archive": "https://web.archive.org/web/20261229015427id_/https://epsytera.fr/cpn/upm/",
+    "pinned": "archive",
+    "sha256": "6b909c205dde74ac301066be5afcb90b4de1ea413197d54d4ba419304c738b76",
     "file": "cpn-upm-2026.html"
   },
   "cpn-horizon": {
@@ -350,8 +361,9 @@
     "title": "CPN, Unité d'hospitalisation pour adolescents Horizon",
     "edition": "décembre 2026",
     "url": "https://epsytera.fr/cpn/unite-dhospitalisation-pour-adolescents-horizon/",
-    "archive_pending": true,
-    "sha256": "6b7074c81704ee1c3da9c3a9c945784bc470adbd5574e2ef9bcddcb808a7c235",
+    "archive": "https://web.archive.org/web/20261229015602id_/https://epsytera.fr/cpn/unite-dhospitalisation-pour-adolescents-horizon/",
+    "pinned": "archive",
+    "sha256": "5a02e6e7b2c0a60a2a82b8889f482f38bd3519bcd59d41a284d969400e6960d3",
     "file": "cpn-horizon-2026.html"
   },
   "cpn-brabois": {
@@ -360,8 +372,9 @@
     "title": "CPN, Unité d'hospitalisation Brabois",
     "edition": "décembre 2026",
     "url": "https://epsytera.fr/cpn/unite-hospitalisation-brabois/",
-    "archive_pending": true,
-    "sha256": "67fbde72edf589e42eb8f3690ad772941e101777111e060f0205e9cc0ab2caf3",
+    "archive": "https://web.archive.org/web/20261229015732id_/https://epsytera.fr/cpn/unite-hospitalisation-brabois/",
+    "pinned": "archive",
+    "sha256": "803312e798dfa6ba285c2569cf72c13fecd11fdd19dc699b90a3b3cc3a40302c",
     "file": "cpn-brabois-2026.html"
   },
   "cpn-pupea": {
@@ -370,8 +383,9 @@
     "title": "CPN, Pôle Universitaire de Psychiatrie de l'Enfant et de l'Adolescent (PUPEA)",
     "edition": "décembre 2026",
     "url": "https://epsytera.fr/centre-psychotherapique-de-nancy/pole-universitaire-de-psychiatrie-de-lenfant-et-de-ladolescent-pupea/",
-    "archive_pending": true,
-    "sha256": "86e76a6d48a2871bd3b1c5f6fe6243877638df4fa6b6b8ac52fe1f78591ab614",
+    "archive": "https://web.archive.org/web/20261229015829id_/https://epsytera.fr/centre-psychotherapique-de-nancy/pole-universitaire-de-psychiatrie-de-lenfant-et-de-ladolescent-pupea/",
+    "pinned": "archive",
+    "sha256": "9d5302c7fb2f87354d53bf3cef28db801c0ee847cce612abea3d1ee5c4521cf9",
     "file": "cpn-pupea-2026.html"
   }
 }

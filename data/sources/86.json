@@ -202,8 +202,9 @@
     "title": "L'hospitalisation complète",
     "edition": "juillet 2026",
     "url": "https://ch-laborit.fr/services-de-soins/adultes/hospitalisation-complete/",
-    "archive_pending": true,
-    "sha256": "2fda38c850e1f0cabbaef015ba5c44c2bdfc5397701e890a381445b606fe45b7",
+    "archive": "https://web.archive.org/web/20261229031122id_/https://ch-laborit.fr/services-de-soins/adultes/hospitalisation-complete/",
+    "pinned": "archive",
+    "sha256": "66308676f9c5498cdf740bb9572bc98a5d774d91db3b83cdef620f8469f52616",
     "file": "ch-laborit-hospitalisation-complete-2026.html",
     "append": true
   },
@@ -213,8 +214,9 @@
     "title": "L'adolescence (12-18 ans)",
     "edition": "janvier 2026",
     "url": "https://ch-laborit.fr/services-de-soins/pedopsychiatrie/adolescence/",
-    "archive_pending": true,
-    "sha256": "3bf9e3257982b62971ddb647902dea94a78fabfe8248caa66707444ee6ee80c8",
+    "archive": "https://web.archive.org/web/20261229031209id_/https://ch-laborit.fr/services-de-soins/pedopsychiatrie/adolescence/",
+    "pinned": "archive",
+    "sha256": "fd894eed25a7a874c26ed3e25cc40cd23770b6495e9b3437b93345851906d261",
     "file": "ch-laborit-adolescence-2026.html",
     "append": true
   }

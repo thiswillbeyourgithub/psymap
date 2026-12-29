@@ -480,7 +480,8 @@
     "title": "CGLPL, visite du CH du Rouvray",
     "edition": "octobre 2019",
     "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-hospitalier-du-rouvray-a-sotteville-les-rouen-seine-maritime.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229024715id_/https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-hospitalier-du-rouvray-a-sotteville-les-rouen-seine-maritime.pdf",
+    "pinned": "archive",
     "sha256": "354352e899c1fe248175eb45724abfb0168b04a0f728f89fe403fea3361f6ab1",
     "file": "cglpl-ch-rouvray-2019.pdf",
     "append": true
@@ -502,7 +503,8 @@
     "title": "CGLPL, deuxième visite du CH du Havre",
     "edition": "juillet 2023",
     "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-deuxieme-visite-du-centre-hospitalier-du-havre-seine-maritime.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229024910id_/https://www.cglpl.fr/app/uploads/2024/10/rapport-de-deuxieme-visite-du-centre-hospitalier-du-havre-seine-maritime.pdf",
+    "pinned": "archive",
     "sha256": "a8c123f0488a219532ee5986deec3388ba5670805d7feb15e031a1f009ac585f",
     "file": "cglpl-ch-havre-2023.pdf",
     "append": true

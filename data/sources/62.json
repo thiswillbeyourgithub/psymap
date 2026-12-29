@@ -93,8 +93,9 @@
     "title": "SAO - Service d'accueil et d'orientation",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-calais.fr/pole-sante-mentale-et-addictologie/sao-service-daccueil-et-dorientation/",
-    "archive_pending": true,
-    "sha256": "903136dedaccd215e19080a1428072b54494550fb8bd2493ba40d6251030971e",
+    "archive": "https://web.archive.org/web/20261229021118id_/https://www.ch-calais.fr/pole-sante-mentale-et-addictologie/sao-service-daccueil-et-dorientation/",
+    "pinned": "archive",
+    "sha256": "024778ed79e7d814ff85bdddc4177f525ae8402a632480e56023d89ae5f84766",
     "file": "ch-calais-sao-2026.html",
     "append": true
   },
@@ -104,8 +105,9 @@
     "title": "Stabilisation",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-calais.fr/pole-sante-mentale-et-addictologie/stabilisation/",
-    "archive_pending": true,
-    "sha256": "1feb63f5026201da28c031a6e9b5954067f28ffb7958b354f6ce0d4d22474024",
+    "archive": "https://web.archive.org/web/20261229021203id_/https://www.ch-calais.fr/pole-sante-mentale-et-addictologie/stabilisation/",
+    "pinned": "archive",
+    "sha256": "0d715d16584bcfb29487bf95719163509fd8e6f4bbe3d060a1d30616d79be029",
     "file": "ch-calais-stabilisation-2026.html",
     "append": true
   },
@@ -115,7 +117,8 @@
     "title": "Psychiatrie",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-montreuil.fr/service/psychiatrie/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229021252id_/https://www.ch-montreuil.fr/service/psychiatrie/",
+    "pinned": "archive",
     "sha256": "cce3ca73cefd55db1b0c39fd748e745026d43ec925c5e7883b47705dc6deade9",
     "file": "cham-psychiatrie-2026.html",
     "append": true
@@ -126,7 +129,8 @@
     "title": "Livret d'accueil",
     "edition": "6 novembre 2025",
     "url": "https://www.epsm-vdla.fr/sites/default/files/2026-02/20251106-VDLA-LivretAccueil-2025.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229021333id_/https://www.epsm-vdla.fr/sites/default/files/2026-02/20251106-VDLA-LivretAccueil-2025.pdf",
+    "pinned": "archive",
     "sha256": "ec6e913d60dea2fffea42156b46f306d22fdd17f7d5530eff77bb4c010f9e482",
     "file": "epsm-vdla-livret-accueil-2025.pdf",
     "append": true
@@ -148,7 +152,8 @@
     "title": "Unité d'Hospitalisation complète L'ESCALE",
     "edition": "consultée en décembre 2026",
     "url": "https://www.epsm-camiers.com/unite-dhospitalisation-complete-lescale/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229021513id_/https://www.epsm-camiers.com/unite-dhospitalisation-complete-lescale/",
+    "pinned": "archive",
     "sha256": "80bec888f9a975f89298bb6837b855893682b6a05c9c49aa51871bed8c1b3f9b",
     "file": "epsm-camiers-escale-2026.html",
     "append": true
@@ -159,7 +164,8 @@
     "title": "CSPA Roger Misès",
     "edition": "consultée en décembre 2026",
     "url": "https://www.gh-artoisternois.fr/offre-de-soin/cspa-roger-mises/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229021602id_/https://www.gh-artoisternois.fr/offre-de-soin/cspa-roger-mises/",
+    "pinned": "archive",
     "sha256": "3c53a99452c4cba59c9d00d9a1d88216b67f6e94473e41616e4d292928c76765",
     "file": "ghat-cspa-roger-mises-2026.html",
     "append": true

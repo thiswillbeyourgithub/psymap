@@ -13,8 +13,9 @@
     "title": "CH de Thuir, pôle Nord-Ouest",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-thuir.fr/poles/pole-nord-ouest/",
-    "archive_pending": true,
-    "sha256": "95a8f1f14a3f07f08f4adfcbcc04e88ef86548fc265d0fdea69fe68190148e16",
+    "archive": "https://web.archive.org/web/20261229032227id_/https://www.ch-thuir.fr/poles/pole-nord-ouest/",
+    "pinned": "archive",
+    "sha256": "2f3936f611163482b3050ed7dde7fee133f9b97f4e3cf2b19a2cc6561292bfc3",
     "file": "ch-thuir-pole-nord-ouest-2026.html"
   },
   "ch-thuir-annuaire-structures": {

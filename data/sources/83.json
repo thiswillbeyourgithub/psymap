@@ -348,8 +348,9 @@
     "title": "Santé.fr, unité d'hospitalisation adolescents Arobase du CHI de Fréjus Saint-Raphaël",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-ch/frejus/chi-de-frejus-saint-raphael-frejus/unite-dhospitalisation-adolescents-arobase",
-    "archive_pending": true,
-    "sha256": "b848af56e6a419ff125665d8af159d47af07af7e5570696d703f8fbc9fb2ba45",
+    "archive": "https://web.archive.org/web/20261229030856id_/https://www.sante.fr/centre-hospitalier-ch/frejus/chi-de-frejus-saint-raphael-frejus/unite-dhospitalisation-adolescents-arobase",
+    "pinned": "archive",
+    "sha256": "9c9ee9de9d4c43efdd56c73a8a3d0e8794c372493d4491d6c4ab3f567d8d0a7c",
     "file": "sante-fr-chi-fsr-arobase-2026.html",
     "append": true
   }

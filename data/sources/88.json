@@ -380,8 +380,9 @@
     "title": "CH Ravenel, pôle des Vosges Centrales",
     "edition": "consultée en décembre 2026",
     "url": "https://epsytera.fr/centre-hospitalier-ravenel/pole-psychiatrie-adulte-ch-ravenel/pole-des-vosges-centrales/",
-    "archive_pending": true,
-    "sha256": "7fc314c4677dc3d31435e0df0d68ad9228514464c07cbb2bfb95a0f4cfe0deb4",
+    "archive": "https://web.archive.org/web/20261229031319id_/https://epsytera.fr/centre-hospitalier-ravenel/pole-psychiatrie-adulte-ch-ravenel/pole-des-vosges-centrales/",
+    "pinned": "archive",
+    "sha256": "d9a930c7475fcf89796fe4c37e1ddc138acb153ab02886608a9056a7fb9cad9c",
     "file": "ch-ravenel-pole-vosges-centrales-2026.html",
     "append": true
   },
@@ -391,8 +392,9 @@
     "title": "CH Ravenel, pôle Enfants et Adolescents",
     "edition": "consultée en décembre 2026",
     "url": "https://epsytera.fr/centre-hospitalier-ravenel/pole-enfant-et-adolescents/",
-    "archive_pending": true,
-    "sha256": "3bbb1d48dd4cf0ae0c79bf8927ebb0f7ea6ba407b035d6a24cad62097bef81c0",
+    "archive": "https://web.archive.org/web/20261229031406id_/https://epsytera.fr/centre-hospitalier-ravenel/pole-enfant-et-adolescents/",
+    "pinned": "archive",
+    "sha256": "6a5bb620cd65978e158928edbfd6fc267f5b0c31b4a407523dfb0a4af476905a",
     "file": "ch-ravenel-pole-enfant-adolescents-2026.html",
     "append": true
   }

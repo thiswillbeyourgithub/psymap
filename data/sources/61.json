@@ -96,8 +96,9 @@
     "title": "CH de Flers, service d'entrée de psychiatrie",
     "edition": "consultée en décembre 2026",
     "url": "https://ght-collinesdenormandie.fr/les-consultations/service-dentree-de-psychiatrie/",
-    "archive_pending": true,
-    "sha256": "22cd4d818044aeed993449334a7202c932a4a0479763c15d1f96a35d9a2bee2b",
+    "archive": "https://web.archive.org/web/20261229020825id_/https://ght-collinesdenormandie.fr/les-consultations/service-dentree-de-psychiatrie/",
+    "pinned": "archive",
+    "sha256": "2ff1d0b2be049b2cfdaed9b99f85c3baac82a4feabf1a0e63eb2d1938f082abe",
     "file": "ch-flers-service-entree-psychiatrie-2026.html",
     "append": true
   },
@@ -107,8 +108,9 @@
     "title": "CPO d'Alençon, dispositif pour adolescents",
     "edition": "consultée en décembre 2026",
     "url": "https://www.cpo-alencon.fr/index.php/dispositif-pour-adolescents",
-    "archive_pending": true,
-    "sha256": "ef8c4ef172d0e081b466da5663cac0f0b7f79dfe06dbe217992c54801838da7b",
+    "archive": "https://web.archive.org/web/20261229020922id_/https://www.cpo-alencon.fr/index.php/dispositif-pour-adolescents",
+    "pinned": "archive",
+    "sha256": "83809f1dd813eacccb4add9d2017e5dd9b82c7dc7998b99a07c3b678bca632fe",
     "file": "cpo-dispositif-adolescents-2026.html",
     "append": true
   },
@@ -118,7 +120,8 @@
     "title": "CPO Alençon, Où consulter : MORTAGNE AU PERCHE (61400)",
     "edition": "consultée en décembre 2026",
     "url": "https://cpo-alencon.fr/cpo/search.php?codevalue=61293",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229021039id_/https://cpo-alencon.fr/cpo/search.php?codevalue=61293",
+    "pinned": "archive",
     "sha256": "4f369ff77af43853a7288ecb6fcba89a029416b6b269db8a4ee2fef0d9cc129b",
     "file": "cpo-alencon-ou-consulter-mortagne-2026-12.html",
     "keep_finess": true

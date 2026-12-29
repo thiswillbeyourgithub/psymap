@@ -126,8 +126,9 @@
     "title": "Santé.fr, unité Berlioz (CHU de Clermont-Ferrand)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-regional-chr/clermont-ferrand/chu63-pole-psychiatrie/psychiatrie-berlioz-63g08-hc-psychose-du-sujet-jeune-et-schizophrenie",
-    "archive_pending": true,
-    "sha256": "2d1b2fc488462e8f747781a493962e6f9c054619103946174291d27568cf34ba",
+    "archive": "https://web.archive.org/web/20261229021728id_/https://www.sante.fr/centre-hospitalier-regional-chr/clermont-ferrand/chu63-pole-psychiatrie/psychiatrie-berlioz-63g08-hc-psychose-du-sujet-jeune-et-schizophrenie",
+    "pinned": "archive",
+    "sha256": "b76e17806e92307ee6da44a55818af49f9b803dccacceb6d3d0b4599253dd81b",
     "file": "sante-fr-chu63-berlioz-hc-2026.html",
     "append": true
   },
@@ -137,8 +138,9 @@
     "title": "Santé.fr, unité Rameau (CHU de Clermont-Ferrand)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-regional-chr/clermont-ferrand/chu63-pole-psychiatrie/geronto-psychiatrie-rameau-hc-63g08",
-    "archive_pending": true,
-    "sha256": "ea60083d656ffccff4e6a4b494d42280d7bbb26ae68aafd5db784a40c14d926f",
+    "archive": "https://web.archive.org/web/20261229021805id_/https://www.sante.fr/centre-hospitalier-regional-chr/clermont-ferrand/chu63-pole-psychiatrie/geronto-psychiatrie-rameau-hc-63g08",
+    "pinned": "archive",
+    "sha256": "ee3a7f7402286153de7499c6a31bdd5aea5f9238584f562a7dfe128d81e24a53",
     "file": "sante-fr-chu63-rameau-hc-2026.html",
     "append": true
   },
@@ -148,7 +150,8 @@
     "title": "CGLPL, CH de Thiers, visite de 2025",
     "edition": "février 2026",
     "url": "https://www.cglpl.fr/app/uploads/2026/02/rapport-de-visite-du-pole-de-psychiatrie-du-centre-hospitalier-de-thiers-puy-de-dome.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229021846id_/https://www.cglpl.fr/app/uploads/2026/02/rapport-de-visite-du-pole-de-psychiatrie-du-centre-hospitalier-de-thiers-puy-de-dome.pdf",
+    "pinned": "archive",
     "sha256": "58fe8132030aec5c17c4811206294f7a7fc9e688116ba3d96778243bcba22fb1",
     "file": "cglpl-ch-thiers-2025.pdf",
     "append": true
@@ -159,7 +162,8 @@
     "title": "CGLPL, CH Sainte-Marie de Clermont-Ferrand, visite de 2022",
     "edition": "février 2023",
     "url": "https://www.cglpl.fr/app/uploads/2023/02/Rapport-de-la-deuxi%C3%A8me-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-Sainte-Marie-de-Clermont-Ferrand-Puy-de-D%C3%B4me.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229021926id_/https://www.cglpl.fr/app/uploads/2023/02/Rapport-de-la-deuxi%C3%A8me-visite-du-centre-hospitalier-sp%C3%A9cialis%C3%A9-Sainte-Marie-de-Clermont-Ferrand-Puy-de-D%C3%B4me.pdf",
+    "pinned": "archive",
     "sha256": "4c14c2b2b860d9e3b6ff3e50b1e92beff5f356ec08a67120babfe711759516c8",
     "file": "cglpl-chsm-clermont-2022.pdf",
     "append": true
