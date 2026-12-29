@@ -276,6 +276,12 @@ FINESS_SOURCE: dict[str, str] = {
 # December 2026, newer than FINESS and its Santé.fr fiche of July 2026) gives
 # 05 33 78 81 81, shown under 64G05: "" drops "CMP SAINT PALAIS" (same
 # address, deduced 64I02, 05 59 38 71 77), kept as a note of the 64G05 row.
+# The Santé.fr fiche of the CPA's UAE CATTP at Bourg-en-Bresse (December 2026)
+# gives 04 74 52 28 14 and the CPA page of the Ferney-Voltaire adult CATTG
+# (October 2026) 04 74 52 27 17, both newer than FINESS: "" drops "CATTG UAE
+# PSYCHIATRIE GENERALE" (04 74 52 28 13, deduced 01G01 and 01I01) and "CATTG
+# ADULTES FERNEY-VOLTAIRE" (04 74 52 27 81), kept as notes of the transcribed
+# rows (01G01 and 01G03).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -295,6 +301,8 @@ SECTORS: dict[str, str] = {
     "680011178": "",
     "680020526": "",
     "640790903": "",
+    "010009942": "",
+    "010008050": "",
     "420012486": "",
     "420012494": "",
     "300016979": "",

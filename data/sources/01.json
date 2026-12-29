@@ -43,6 +43,36 @@
     "file": "cpa01-cmpij-oyonnax-2026.html",
     "keep_finess": true
   },
+  "sante-fr-cattg-uae-bourg": {
+    "note": "Ain, Santé.fr fiche of the UAE (unité activité expression) adult CATTP of the CPA at Bourg-en-Bresse (content date 7 December 2026): 04 74 52 28 14, newer than FINESS 010009942 (May 2026 extract, 04 74 52 28 13), dropped in finess_parser.SECTORS and cited in the note.",
+    "name": "Fiche « Cattg unite activite expression » (CATTP UAE psychiatrie générale, Bourg-en-Bresse), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTG Unité activité expression (Bourg-en-Bresse)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/bourg-en-bresse/cattp-uae-psychiatrie-generale-bourg-en-bresse",
+    "archive_pending": true,
+    "sha256": "4dc683888128c6ea902d8b663ca0ce23ca5155cba6863812331d0a352acdb48a",
+    "file": "sante-fr-cattg-uae-bourg-2026.html"
+  },
+  "cpa01-cattg-ferney-voltaire": {
+    "note": "CPA page of the Ferney-Voltaire adult CATTG (WordPress modified date 13 October 2026, copy saved in December 2026 while cpa01.fr was unreachable): 04 74 52 27 17, newer than FINESS 010008050 (May 2026 extract, 04 74 52 27 81), dropped in finess_parser.SECTORS and cited in the note.",
+    "name": "Page « CATTG Ferney-Voltaire », Centre psychothérapique de l'Ain, mise à jour en octobre 2026",
+    "title": "CPA de l'Ain, CATTG Ferney-Voltaire",
+    "edition": "octobre 2026",
+    "url": "https://www.cpa01.fr/service-offres-de-soins/cattp-ferney-voltaire/",
+    "archive_pending": true,
+    "sha256": "9756ed54b519419ab9f76f36b53ea1840851d4284fd0426870e2aec8d272a750",
+    "file": "cpa01-cattg-ferney-voltaire-2026.html"
+  },
+  "cpa01-cmpij-saint-maurice-de-beynost": {
+    "note": "CPA page of the Saint-Maurice-de-Beynost child CMP (WordPress modified date 11 December 2025): 110 rue du Chat Botté, 01700 Beynost, older than the « Nous orienter » page (July 2026) whose 2 rue Honoré de Balzac stays shown. Cited in the note only.",
+    "name": "Page « CMPIJ Saint-Maurice-de-Beynost », Centre psychothérapique de l'Ain, mise à jour en décembre 2025",
+    "title": "CPA de l'Ain, CMPIJ Saint-Maurice-de-Beynost",
+    "edition": "décembre 2025",
+    "url": "https://www.cpa01.fr/service-offres-de-soins/cmpij-saint-maurice-de-beynost/",
+    "archive_pending": true,
+    "sha256": "19bd997f275a83d48dfecf47bb4023dd5d5f0bb55ebb84e66970b36e06849ff1",
+    "file": "cpa01-cmpij-saint-maurice-de-beynost-2025.html"
+  },
   "cglpl-cpa-ain-2019": {
     "note": "Second CGLPL visit of the Centre psychothérapique de l'Ain (3 to 13 June 2019): p.18 gives the six adult admission units of the Saint-Georges site by sector (Centre, Ouest, Est, Sud, the ANAP names of 01G01-01G04), p.101 and p.103 the two child psychiatry units of the single intersector 01I01. Appended to the sectors' structures.",
     "name": "Rapport de deuxième visite du Centre psychothérapique de l'Ain (Bourg-en-Bresse) par le CGLPL, visite de juin 2019",
