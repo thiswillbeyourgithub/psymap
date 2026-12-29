@@ -11,6 +11,26 @@
     "sha256": "84d3ec8977790d1bf10e613caaf13c2cc6b6205a4a936027e382b9b1533ea828",
     "file": "nh-navarre-trouver-un-etablissement-2025.html"
   },
+  "nh-navarre-trouver-un-etablissement-2026": {
+    "note": "Eure, Nouvel Hôpital de Navarre establishment finder (undated, consulted December 2026), kept for the 27G02 note only: it now gives the Saint-André-de-l'Eure adult CMP 02 32 32 35 96 (the Verneuil CMP number), while the Santé.fr fiche of the same month gives 02 32 37 39 69; same-month tie, so the row keeps the November 2025 copy (02 32 33 42 58).",
+    "name": "Page « Trouver un établissement », Nouvel Hôpital de Navarre, consultée en décembre 2026",
+    "title": "Nouvel Hôpital de Navarre, trouver un établissement",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.nh-navarre.fr/le-nouvel-hopital-de-navarre/connaitre-le-nouvel-hopital-de-navarre/trouver-un-etablissement/",
+    "archive_pending": true,
+    "sha256": "0142980e2aa7d024a9cbaede9a0eabd843e6c446421f7d2b8e2f9b76894feea5",
+    "file": "nh-navarre-trouver-un-etablissement-2026.html"
+  },
+  "sante-fr-cmp-adultes-saint-andre-de-leure": {
+    "note": "Eure, Santé.fr fiche of the Saint-André-de-l'Eure adult CMP (content date 2 December 2026, 02 32 37 39 69), cited in the 27G02 note: it ties with the NH Navarre page of the same month (02 32 32 35 96).",
+    "name": "Fiche « CMP adultes Saint-André-de-l'Eure », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes de Saint-André-de-l'Eure (NH Navarre)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/saint-andre-de-leure/cmp-adultes-st-andreeure-nh-navarre/cmp-adultes-saint-andre-de-leure",
+    "archive_pending": true,
+    "sha256": "8ef923a75793bd2f6deb08ba111871020ed46dfa09ed69d6f802fce8cb48fc1c",
+    "file": "sante-fr-cmp-adultes-saint-andre-de-leure-2026.html"
+  },
   "nhn-chiffres-cles-2025": {
     "name": "Plaquette « Chiffres clés 2025 » du Nouvel Hôpital de Navarre, mise à jour en juin 2026",
     "title": "Nouvel Hôpital de Navarre, chiffres clés 2025",
