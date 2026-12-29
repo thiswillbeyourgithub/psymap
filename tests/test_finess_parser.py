@@ -5,6 +5,7 @@ the cases where a CMP must not be attached, then the built file.
 Written with Claude Code.
 """
 
+import csv
 import doctest
 from dataclasses import replace
 from pathlib import Path
@@ -16,7 +17,8 @@ import sector_assembly
 from finess_parser import attach, read_notes, same_structure, unmatched_notes
 from hdf_parser import Cmp
 from pdf_sources import PDF_SOURCES
-from paths import FINESS_FILE, FINESS_NOTES_FILE
+from paths import FINESS_FILE, FINESS_NOTES_FILE, STRUCTURE_NOTES_FILE
+from sector_assembly import read_structure_notes
 
 ENTRIES = [
     {"insee": "01053", "name": "Bourg-en-Bresse", "parts": [{"a": "01G01", "c": "01I01"}]},
@@ -336,6 +338,7 @@ def test_no_c1_characters() -> None:
         ["640019303,64X03,a,https://x"],
         ["640019303,64I03, ,https://x"],
         ["640019303,64I03,a,www.x.fr"],
+        [" ,64I03,a,https://x"],
     ],
 )
 def test_read_notes_refuses(tmp_path: Path, rows: list[str]) -> None:
@@ -359,3 +362,38 @@ def test_read_notes_keys_by_unit_and_sector(tmp_path: Path) -> None:
 def test_built_finess_notes_shown(data: dict, france: dict) -> None:
     """Every note of data/finess-notes.csv reaches its unit (the build refuses otherwise)."""
     assert unmatched_notes({**data["sectors"], **france["sectors"]}, read_notes(FINESS_NOTES_FILE)) == []
+
+
+@pytest.mark.parametrize(
+    "rows",
+    [
+        ["60G02,CMP,a,https://x", "60G02,CMP,b,https://x"],
+        ["60G02, ,a,https://x"],
+        ["60X02,CMP,a,https://x"],
+        ["60G02,CMP, ,https://x"],
+        ["60G02,CMP,a,www.x.fr"],
+    ],
+)
+def test_read_structure_notes_refuses(tmp_path: Path, rows: list[str]) -> None:
+    path = tmp_path / "notes.csv"
+    path.write_text("\n".join(["code,name,note,evidence_url", *rows]) + "\n", encoding="utf-8")
+    with pytest.raises(ValueError):
+        read_structure_notes(path)
+
+
+def test_structure_notes_cite_sources() -> None:
+    """Every evidence_url of data/structure-notes.csv is the url of a source entry (data/sources)."""
+    urls = {s.get("url") for s in PDF_SOURCES.values()}
+    with STRUCTURE_NOTES_FILE.open(encoding="utf-8", newline="") as f:
+        assert [r["evidence_url"] for r in csv.DictReader(f) if r["evidence_url"] not in urls] == []
+
+
+def test_built_structure_notes_shown(data: dict, france: dict) -> None:
+    """Every note of data/structure-notes.csv reaches its structure (the build refuses otherwise)."""
+    sectors = {**data["sectors"], **france["sectors"]}
+    lost = [
+        f"{code} {name}"
+        for (code, name), note in read_structure_notes().items()
+        if not any(s["n"] == name and note in s.get("note", "") for s in sectors.get(code, {}).get("st", []))
+    ]
+    assert lost == []

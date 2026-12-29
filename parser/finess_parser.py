@@ -631,16 +631,63 @@ def read_finess(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(f))
 
 
-def read_notes(path: Path) -> dict[tuple[str, str], str]:
+SECTOR_CODE = r"(\d{2}|2[AB])[GI]\d{2}"
+
+
+def read_note_table(path: Path, key_fields: tuple[str, ...]) -> dict[tuple[str, ...], str]:
     """
-    The notes flagging a FINESS unit that an official page places in
-    another sector (paths.FINESS_NOTES_FILE): the unit stays where FINESS
-    puts it, the note tells where the page puts it.
+    The rows of a hand-written note table, each a note on one displayed
+    structure with the official page behind it: data/finess-notes.csv
+    (read_notes) and data/structure-notes.csv
+    (sector_assembly.read_structure_notes).
 
     Parameters
     ----------
     path : Path
-        CSV with the columns finess, code, note, evidence_url.
+        CSV with the columns `key_fields`, note and evidence_url; its
+        "code" column is a sector code.
+    key_fields : tuple[str, ...]
+        Columns naming the structure, e.g. ``("finess", "code")``.
+
+    Returns
+    -------
+    dict[tuple[str, ...], str]
+        Note by key, e.g. ``{("640019303", "64I03"): "Unité adultes selon le
+        CH de la Côte Basque (secteur 7), aussi affichée en 64G07."}``.
+
+    Raises
+    ------
+    ValueError
+        On a key listed twice, an empty key field, a malformed sector code,
+        an empty note or an evidence_url that is not http(s).
+    """
+    out: dict[tuple[str, ...], str] = {}
+    with path.open(newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            key = tuple(r[k] for k in key_fields)
+            if key in out:
+                raise ValueError(f"{path.name}: {key} listed twice")
+            if not all(v.strip() for v in key) or not re.fullmatch(SECTOR_CODE, r["code"]):
+                raise ValueError(f"{path.name}: {key} needs every key field and a sector code like 64I03")
+            if not r["note"].strip() or not r["evidence_url"].startswith(("https://", "http://")):
+                raise ValueError(f"{path.name}: {key} needs a note and an http(s) evidence_url")
+            out[key] = r["note"].strip()
+    return out
+
+
+def read_notes(path: Path) -> dict[tuple[str, str], str]:
+    """
+    The notes on a FINESS unit (paths.FINESS_NOTES_FILE): an official page
+    places it in another sector or age, or gives another address or phone
+    (the most recent official source wins: older, the page's value is the
+    note; newer, see data/transcribed-cmps). The unit stays where FINESS
+    puts it, with the note.
+
+    Parameters
+    ----------
+    path : Path
+        CSV with the columns finess, code, note, evidence_url
+        (read_note_table).
 
     Returns
     -------
@@ -652,21 +699,12 @@ def read_notes(path: Path) -> dict[tuple[str, str], str]:
     Raises
     ------
     ValueError
-        On a row listed twice, a malformed FINESS number or sector code, an
-        empty note or an evidence_url that is not http(s).
+        As read_note_table, and on a malformed FINESS number.
     """
-    out: dict[tuple[str, str], str] = {}
-    with path.open(newline="", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            key = (r["finess"], r["code"])
-            if key in out:
-                raise ValueError(f"{path.name}: {key} listed twice")
-            if not re.fullmatch(r"(\d{2}|2[AB])\d{7}", r["finess"]) or not re.fullmatch(r"(\d{2}|2[AB])[GI]\d{2}", r["code"]):
-                raise ValueError(f"{path.name}: {key} needs a 9-character FINESS number and a sector code like 64I03")
-            if not r["note"].strip() or not r["evidence_url"].startswith(("https://", "http://")):
-                raise ValueError(f"{path.name}: {key} needs a note and an http(s) evidence_url")
-            out[key] = r["note"].strip()
-    return out
+    out = read_note_table(path, ("finess", "code"))
+    if bad := [key for key in out if not re.fullmatch(r"(\d{2}|2[AB])\d{7}", key[0])]:
+        raise ValueError(f"{path.name}: {bad[0]} needs a 9-character FINESS number")
+    return out  # type: ignore[return-value]
 
 
 def unmatched_notes(sectors: dict[str, dict], notes: dict[tuple[str, str], str]) -> list[str]:

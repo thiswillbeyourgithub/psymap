@@ -7,6 +7,8 @@ FINESS rules (add_sector_cmps).
 
 from __future__ import annotations
 
+from pathlib import Path
+
 from loguru import logger
 
 from anap_parser import SOURCE_KEYS
@@ -16,11 +18,11 @@ from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS,
 from pdf_sources import PDF_SOURCES, guide_entry, source_path
 from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier
 from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant
-from finess_parser import FINESS_SOURCE, read_finess, read_notes, same_structure, unmatched_notes, attach as attach_finess
+from finess_parser import FINESS_SOURCE, read_finess, read_note_table, read_notes, same_structure, unmatched_notes, attach as attach_finess
 from transcribed_cmps import read_transcribed_cmps
 from commune_checks import renumber_issues
 from issues import area_overlaps, cmp_gaps
-from paths import FINESS_FILE, FINESS_NOTES_FILE
+from paths import FINESS_FILE, FINESS_NOTES_FILE, STRUCTURE_NOTES_FILE
 from source_files import check_pdf
 from guide_entries import CommuneTable
 
@@ -519,4 +521,65 @@ def add_sector_cmps(
     append_structures(sectors, placed_elsewhere(sectors, attach_finess(finess_rows, entries, kept, notes)))
     if lost := unmatched_notes(sectors, notes):
         raise ValueError(f"{FINESS_NOTES_FILE.name}: no unit shown for {', '.join(lost)}")
+    if lost := add_structure_notes(sectors, read_structure_notes()):
+        raise ValueError(f"{STRUCTURE_NOTES_FILE.name}: no single structure for {', '.join(lost)}")
     return issues, finess_rows
+
+
+def read_structure_notes(path: Path = STRUCTURE_NOTES_FILE) -> dict[tuple[str, str], str]:
+    """
+    The notes on structures with no row of their own to carry one (a
+    Psycom guide or the F2RSM annuaire is their source,
+    paths.STRUCTURE_NOTES_FILE): another official page gives an address or
+    phone that the more recent displayed source does not.
+
+    Parameters
+    ----------
+    path : Path
+        CSV with the columns code, name, note, evidence_url
+        (finess_parser.read_note_table).
+
+    Returns
+    -------
+    dict[tuple[str, str], str]
+        Note by (sector code, structure name), e.g. ``{("60G02", "CMP Mary
+        Cassatt"): "La page du CHI Isarien (2023) donne le 2 bis rue du 8 mai
+        1945."}``.
+    """
+    return read_note_table(path, ("code", "name"))  # type: ignore[return-value]
+
+
+def add_structure_notes(sectors: dict[str, dict], notes: dict[tuple[str, str], str]) -> list[str]:
+    """
+    Add each note of read_structure_notes to the one structure of its
+    sector with its name, after the note it has.
+
+    Parameters
+    ----------
+    sectors : dict[str, dict]
+        Sectors of the build by code, their structures changed in place.
+    notes : dict[tuple[str, str], str]
+        read_structure_notes.
+
+    Returns
+    -------
+    list[str]
+        The notes naming no structure or several, for the build to refuse:
+        a renamed structure must not lose its note silently.
+
+    Examples
+    --------
+    >>> sectors = {"78I02": {"st": [{"n": "HDJ", "note": "Ados."}, {"n": "CMP"}, {"n": "CMP"}]}}
+    >>> add_structure_notes(sectors, {("78I02", "HDJ"): "Le livret donne le 37.", ("78I02", "CMP"): "x", ("78I03", "HDJ"): "x"})
+    ["78I02 'CMP'", "78I03 'HDJ'"]
+    >>> sectors["78I02"]["st"][0]["note"]
+    'Ados. Le livret donne le 37.'
+    """
+    lost = []
+    for (code, name), note in notes.items():
+        found = [s for s in sectors.get(code, {}).get("st", []) if s["n"] == name]
+        if len(found) != 1:
+            lost.append(f"{code} {name!r}")
+            continue
+        found[0]["note"] = f"{found[0].get('note', '')} {note}".strip()
+    return lost
