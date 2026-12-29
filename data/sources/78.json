@@ -189,5 +189,53 @@
         "CENTRE DE JOUR EUGEN BLEULER - CENTRE HOSPITALIER DE VERSAILLES"
       ]
     }
+  },
+  "sante-fr-cattp-secteur-v-poissy-78g05": {
+    "note": "Santé.fr fiche modified 8 December 2026, newer than the May 2026 Psycom guide: the Poissy CATTG of 78G05 at 10 rue du Champ Gaillard (guide: 1), also 01 39 27 51 19. First in sector, drops the guide copy.",
+    "name": "Fiche « Cattp secteur V » (78G05, Poissy), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP secteur V de Poissy (78G05)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/poissy/centre-hospitalier-intercommunal-poissy-st-germain-site-de-poissy/cattp-secteur-v",
+    "archive_pending": true,
+    "sha256": "56a56c07bd1979f502cf58c6e7fcfb2fede4de19052b2561579ec87bfe1e3350",
+    "file": "sante-fr-cattp-secteur-v-poissy-78g05-2026.html",
+    "first": true,
+    "drops": {
+      "78G05": [
+        "CATTG POISSY - CHI POISSY ‒ SAINT-GERMAIN-EN-LAYE"
+      ]
+    }
+  },
+  "sante-fr-hdj-secteur-v-poissy-78g05": {
+    "note": "Santé.fr fiche modified 8 December 2026, newer than the May 2026 Psycom guide: the Poissy HDJ of 78G05 at 10 rue du Champ Gaillard, 01 39 27 51 19 (guide: 1, and the CATTG's 01 39 27 50 96). First in sector, drops the guide copy.",
+    "name": "Fiche « Hôpital de jour secteur V » (78G05, Poissy), Santé.fr, décembre 2026",
+    "title": "Santé.fr, hôpital de jour secteur V de Poissy (78G05)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/poissy/centre-hospitalier-intercommunal-poissy-st-germain-site-de-poissy/hopital-de-jour-secteur-v",
+    "archive_pending": true,
+    "sha256": "b50b9d88faa7d88972cabf5771b092482b312f27abd93c866b655816da5b6856",
+    "file": "sante-fr-hdj-secteur-v-poissy-78g05-2026.html",
+    "first": true,
+    "drops": {
+      "78G05": [
+        "HDJ POISSY - CHI POISSY ‒ SAINT-GERMAIN-EN-LAYE"
+      ]
+    }
+  },
+  "sante-fr-ups-secteur-iv-poissy-78g04": {
+    "note": "Santé.fr fiche modified 8 December 2026, newer than the May 2026 Psycom guide: the 78G04 UPS at 10 rue du Champ Gaillard, 01 39 27 40 50 (guide: 1, 01 39 27 50 99). After the sector's CMPs (not a CMP), drops the guide copy.",
+    "name": "Fiche « Unité de préparation à la sortie (UPS) secteur IV » (78G04, Poissy), Santé.fr, décembre 2026",
+    "title": "Santé.fr, UPS secteur IV de Poissy (78G04)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/poissy/centre-hospitalier-intercommunal-poissy-st-germain-site-de-poissy/unite-de-preparation-la-sortie-ups-secteur-iv",
+    "archive_pending": true,
+    "sha256": "1bfaa4856cf583bc52b312b4944536433ac4c26dde8df00c233cab7efccaaf72",
+    "file": "sante-fr-ups-secteur-iv-poissy-78g04-2026.html",
+    "first": true,
+    "drops": {
+      "78G04": [
+        "UNITÉ DE PRÉPARATION À LA SORTIE - CHI POISSY ‒ SAINT-GERMAIN-EN-LAYE"
+      ]
+    }
   }
 }
