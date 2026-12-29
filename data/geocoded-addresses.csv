@@ -1662,6 +1662,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 56,"3 rue du Pont A'Tan, 56230 Questembert",47.66427,-2.45915,0.91,street,Rue du Pont à Tan,56230,Questembert,,56184
 56,"4 rue Jean Cras, Lorient",47.76253,-3.37846,0.96,housenumber,Rue Jean Cras,56100,Lorient,,56121
 56,"5, 7, 9 rue des Ajoncs, 56300 Pontivy",48.06844,-2.97730,0.80,street,Rue des Ajoncs,56300,Pontivy,,56178
+56,"53 rue Blaise Pascal, 56000 Vannes",47.65638,-2.73777,0.97,housenumber,Rue Blaise Pascal,56000,Vannes,,56260
 56,"6 rue de Gâvres, 56290 Port-Louis",47.70571,-3.35300,0.95,housenumber,Rue de Gâvres,56290,Port-Louis,,56181
 56,"7 rue de Kéramont, Plouay",47.91367,-3.32965,0.96,housenumber,Rue de Keramont,56240,Plouay,,56166
 56,"76 Faubourg de la Madeleine, 56140 Malestroit",47.81353,-2.37621,0.96,housenumber,Faubourg de la Madeleine,56140,Malestroit,,56124
@@ -1679,7 +1680,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 56,"Questembert (56230), Espace de santé Ségalen, 3 rue du Pont à Tan",47.66427,-2.45915,0.91,street,Rue du Pont à Tan,56230,Questembert,,56184
 56,"Résidence Connect, bâtiment B, 28 bis rue du Général Leclerc, 56800 Ploërmel",47.92811,-2.39816,0.82,housenumber,Rue du General Leclerc,56800,Ploërmel,Ploërmel,56165
 56,"Sarzeau (56370), Domaine de Rhuys, 1A rue Adrien Régent",47.52779,-2.76353,0.96,housenumber,Rue Adrien Régent,56370,Sarzeau,,56240
-56,"Vannes (56000), Beaupré-Lalande, 3 rue Blaise Pascal",47.65642,-2.73724,0.97,housenumber,Rue Blaise Pascal,56000,Vannes,,56260
 56,"Vannes (56000), Laroiseau, 11 rue Anita Conti",47.67155,-2.78577,0.97,housenumber,Rue Anita Conti,56000,Vannes,,56260
 57,"1 Rue Calmette, 57200 Sarreguemines",49.09932,7.08265,0.96,housenumber,Rue Calmette,57200,Sarreguemines,,57631
 57,"1 rue Nicolas Jung, 57050 Metz",49.13318,6.15451,0.97,housenumber,Rue Nicolas Jung,57050,Metz,,57463

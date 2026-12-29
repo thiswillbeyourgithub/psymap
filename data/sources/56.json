@@ -28,6 +28,16 @@
     "sha256": "85761a651b2add0d40996b9bb5dfda597673c9eb58ddb1d5e82ae518c61e3d3b",
     "file": "epsm-morbihan-pole-enfant-2025.pdf"
   },
+  "epsm56-cpea-vannes-beaupre": {
+    "note": "Undated EPSM page (consulted December 2026), newer than the child pole sheet (October 2025, online July 2026): the CPEA de Vannes Beaupré-Lalande at 53 rue Blaise Pascal (sheet: 3), as the Santé.fr fiche and the January 2024 leaflet.",
+    "name": "Page « CPEA Vannes Beaupré », EPSM Morbihan, consultée en décembre 2026",
+    "title": "EPSM Morbihan, CPEA de Vannes Beaupré",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.epsm-morbihan.fr/cpea-vannes-beaupre",
+    "archive_pending": true,
+    "sha256": "d895cf4f167231fc86bad0df98490fdba5b1949602e6c24c8f846413a11a5b23",
+    "file": "epsm56-cpea-vannes-beaupre-2026.html"
+  },
   "ch-charcot-adulte": {
     "doc": "ch-charcot-adulte, ch-charcot-enfant: transcribed_cmps.py (Morbihan, web pages).",
     "name": "« CMP/CATTP/HDJ », site du CH Charcot (EPSM Sud Bretagne), juin 2026",
