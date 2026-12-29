@@ -16,11 +16,11 @@ from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS,
 from pdf_sources import PDF_SOURCES, guide_entry, source_path
 from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier
 from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant
-from finess_parser import FINESS_SOURCE, read_finess, same_structure, attach as attach_finess
+from finess_parser import FINESS_SOURCE, read_finess, read_notes, same_structure, unmatched_notes, attach as attach_finess
 from transcribed_cmps import read_transcribed_cmps
 from commune_checks import renumber_issues
 from issues import area_overlaps, cmp_gaps
-from paths import FINESS_FILE
+from paths import FINESS_FILE, FINESS_NOTES_FILE
 from source_files import check_pdf
 from guide_entries import CommuneTable
 
@@ -501,6 +501,7 @@ def add_sector_cmps(
     # extract is checked like the ANAP one.
     check_pdf(path=FINESS_FILE, expected=FINESS_SOURCE["sha256"], label="FINESS")
     finess_rows = read_finess(FINESS_FILE)
+    notes = read_notes(FINESS_NOTES_FILE)
     open_codes = {c for c in codes if not sectors[c]["st"]}
     add_cmps(
         sectors=sectors,
@@ -508,12 +509,14 @@ def add_sector_cmps(
         guides=guides,
         key="finess",
         depts={sectors[c]["d"] for c in open_codes},
-        cmps=placed_elsewhere(sectors, attach_finess(finess_rows, entries, open_codes)),
+        cmps=placed_elsewhere(sectors, attach_finess(finess_rows, entries, open_codes, notes)),
         guide={k: FINESS_SOURCE[k] for k in SOURCE_KEYS},
         gaps=False,
     )
     # The sectors whose source gives one structure only ("keep_finess", a
     # Santé.fr page of one CMP) keep their other FINESS units after it.
     kept = {c for c in codes if PDF_SOURCES.get(sectors[c]["g"], {}).get("keep_finess")}
-    append_structures(sectors, placed_elsewhere(sectors, attach_finess(finess_rows, entries, kept)))
+    append_structures(sectors, placed_elsewhere(sectors, attach_finess(finess_rows, entries, kept, notes)))
+    if lost := unmatched_notes(sectors, notes):
+        raise ValueError(f"{FINESS_NOTES_FILE.name}: no unit shown for {', '.join(lost)}")
     return issues, finess_rows

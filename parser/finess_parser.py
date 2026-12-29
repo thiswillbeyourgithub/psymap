@@ -631,7 +631,69 @@ def read_finess(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(f))
 
 
-def attach(rows: list[dict[str, str]], entries: list[dict], codes: set[str]) -> list[Cmp]:
+def read_notes(path: Path) -> dict[tuple[str, str], str]:
+    """
+    The notes flagging a FINESS unit that an official page places in
+    another sector (paths.FINESS_NOTES_FILE): the unit stays where FINESS
+    puts it, the note tells where the page puts it.
+
+    Parameters
+    ----------
+    path : Path
+        CSV with the columns finess, code, note, evidence_url.
+
+    Returns
+    -------
+    dict[tuple[str, str], str]
+        Note by (FINESS number, sector code), e.g. ``{("640019303",
+        "64I03"): "Unité adultes selon le CH de la Côte Basque (secteur 7),
+        aussi affichée en 64G07."}``.
+
+    Raises
+    ------
+    ValueError
+        On a row listed twice, a malformed FINESS number or sector code, an
+        empty note or an evidence_url that is not http(s).
+    """
+    out: dict[tuple[str, str], str] = {}
+    with path.open(newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            key = (r["finess"], r["code"])
+            if key in out:
+                raise ValueError(f"{path.name}: {key} listed twice")
+            if not re.fullmatch(r"(\d{2}|2[AB])\d{7}", r["finess"]) or not re.fullmatch(r"(\d{2}|2[AB])[GI]\d{2}", r["code"]):
+                raise ValueError(f"{path.name}: {key} needs a 9-character FINESS number and a sector code like 64I03")
+            if not r["note"].strip() or not r["evidence_url"].startswith(("https://", "http://")):
+                raise ValueError(f"{path.name}: {key} needs a note and an http(s) evidence_url")
+            out[key] = r["note"].strip()
+    return out
+
+
+def unmatched_notes(sectors: dict[str, dict], notes: dict[tuple[str, str], str]) -> list[str]:
+    """
+    The notes of read_notes whose unit the build does not show in their
+    sector, e.g. ``["640019303 64I03"]``, for the build to refuse: a note
+    must not vanish silently when FINESS or a document changes.
+
+    Examples
+    --------
+    >>> sectors = {"64I03": {"st": [{"n": "CMP d'Anglet", "note": "N° FINESS 640019303. Unité adultes."}]}}
+    >>> unmatched_notes(sectors, {("640019303", "64I03"): "Unité adultes.", ("640019311", "64I03"): "Unité adultes."})
+    ['640019311 64I03']
+    """
+    return [
+        f"{finess} {code}"
+        for (finess, code), note in notes.items()
+        if not any(
+            s.get("note", "").startswith(f"{NOTE_PREFIX} {finess}.") and note in s["note"]
+            for s in sectors.get(code, {}).get("st", [])
+        )
+    ]
+
+
+def attach(
+    rows: list[dict[str, str]], entries: list[dict], codes: set[str], notes: dict[tuple[str, str], str] | None = None
+) -> list[Cmp]:
     """
     The CMPs of FINESS, each with its deduced sector (module docstring).
 
@@ -645,6 +707,8 @@ def attach(rows: list[dict[str, str]], entries: list[dict], codes: set[str]) -> 
     codes : set[str]
         Sectors that may receive a FINESS CMP: the ANAP sectors no better
         source gives one to. A CMP of another sector is dropped.
+    notes : dict[tuple[str, str], str] or None
+        read_notes, added to the note of the unit in that sector.
 
     Returns
     -------
@@ -663,6 +727,8 @@ def attach(rows: list[dict[str, str]], entries: list[dict], codes: set[str]) -> 
     [('01I01', 'CMP Enfants-Ado Bourg', "14, rue de l'Ecole, 01000 Bourg-en-Bresse", ['04 74 52 27 08'])]
     >>> [(c.code, c.note) for c in attach([{**row, "rslongue": "CMP BOURG"}], entries, {"01G01", "01I01"})][0]
     ('01G01', 'N° FINESS 010002236. Secteur déduit par psymap : FINESS ne dit pas si ce lieu reçoit les adultes, les enfants ou les deux.')
+    >>> [c.note for c in attach([row], entries, {"01I01"}, {("010002236", "01I01"): "Unité adultes selon le CH."})]
+    ['N° FINESS 010002236. Unité adultes selon le CH.']
     """
     by_insee = {e["insee"]: e for e in entries}
     out: list[Cmp] = []
@@ -691,7 +757,9 @@ def attach(rows: list[dict[str, str]], entries: list[dict], codes: set[str]) -> 
                         address=address(row, city),
                         phones=phone(row["telephone"]),
                         page=row["nofinesset"],
-                        note=" ".join(x for x in (f"{NOTE_PREFIX} {row['nofinesset']}.", note) if x),
+                        note=" ".join(
+                            x for x in (f"{NOTE_PREFIX} {row['nofinesset']}.", note, (notes or {}).get((row["nofinesset"], code))) if x
+                        ),
                         areas=[],
                     )
                 )

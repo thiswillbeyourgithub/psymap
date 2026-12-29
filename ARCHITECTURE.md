@@ -144,6 +144,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `web/vendor/` | Third-party files served same-origin: eruda (debug console) and the Atkinson Hyperlegible Next font, each with its license |
 | `data/*.csv`, `data/geo-api-communes.json` | Versioned extracts of the ANAP map, the BAN and the official communes, checked by SHA-256 (except `geocoded-addresses.csv`, which grows with each new source) |
 | `data/geocode-overrides.csv` | Hand-written geocoder query (with its official evidence URL and a note) replacing the printed address of the few structures, keyed by sector, name and printed address, the BAN cannot place from it; the data keeps the printed address, the build refuses a row naming no structure |
+| `data/finess-notes.csv` | Hand-written note (with its official evidence URL) flagging a FINESS unit an official page places in another sector or age, keyed by FINESS number and the sector code where FINESS shows it: the unit stays displayed with the note (`finess_parser.read_notes`), the build refuses a row whose unit is not shown |
 | `docs/changelog/` | Release notes, one `fr.md` per version |
 | `docker/` | `docker-compose.yml`, `Dockerfile`, `Caddyfile` (security headers, rules for AI agents, Markdown 404): the container that serves the published site |
 | `docs/screenshot.webp` | README screenshot |

@@ -44,6 +44,9 @@ GEOCODE_OVERRIDES_FILE : Path
 FINESS_FILE : Path
     Versioned extract of the FINESS directory: its CMPs and CATTPs with
     address and phone (written by fetch_finess.py, read by finess_parser.py).
+FINESS_NOTES_FILE : Path
+    Versioned table of the notes flagging a FINESS unit that an official
+    page places in another sector (finess_parser.read_notes).
 SOURCES_DIR : Path
     Versioned directory of the downloaded documents other than the Psycom
     guides, one JSON file per department (read by pdf_sources.py).
@@ -150,6 +153,7 @@ BAN_STREETS_FILE = ROOT / "data" / "ban-voies-idf.csv"
 GEOCODE_FILE = ROOT / "data" / "geocoded-addresses.csv"
 GEOCODE_OVERRIDES_FILE = ROOT / "data" / "geocode-overrides.csv"
 FINESS_FILE = ROOT / "data" / "finess-cmp.csv"
+FINESS_NOTES_FILE = ROOT / "data" / "finess-notes.csv"
 SOURCES_DIR = ROOT / "data" / "sources"
 TRANSCRIBED_CMPS_DIR = ROOT / "data" / "transcribed-cmps"
 COMMUNE_CHECKS_FILE = ROOT / "data" / "commune-checks.csv"

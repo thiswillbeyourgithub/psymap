@@ -7,13 +7,16 @@ Written with Claude Code.
 
 import doctest
 from dataclasses import replace
+from pathlib import Path
+
+import pytest
 
 import finess_parser
 import sector_assembly
-from finess_parser import attach, same_structure
+from finess_parser import attach, read_notes, same_structure, unmatched_notes
 from hdf_parser import Cmp
 from pdf_sources import PDF_SOURCES
-from paths import FINESS_FILE
+from paths import FINESS_FILE, FINESS_NOTES_FILE
 
 ENTRIES = [
     {"insee": "01053", "name": "Bourg-en-Bresse", "parts": [{"a": "01G01", "c": "01I01"}]},
@@ -323,3 +326,36 @@ def test_no_c1_characters() -> None:
     text = FINESS_FILE.read_text(encoding="utf-8")
     assert not [c for c in text if "\x80" <= c <= "\x9f"]
     assert "MONTS D’OR" in text
+
+
+@pytest.mark.parametrize(
+    "rows",
+    [
+        ["640019303,64I03,a,https://x", "640019303,64I03,b,https://x"],
+        ["64001930,64I03,a,https://x"],
+        ["640019303,64X03,a,https://x"],
+        ["640019303,64I03, ,https://x"],
+        ["640019303,64I03,a,www.x.fr"],
+    ],
+)
+def test_read_notes_refuses(tmp_path: Path, rows: list[str]) -> None:
+    path = tmp_path / "notes.csv"
+    path.write_text("\n".join(["finess,code,note,evidence_url", *rows]) + "\n", encoding="utf-8")
+    with pytest.raises(ValueError):
+        read_notes(path)
+
+
+def test_read_notes_keys_by_unit_and_sector(tmp_path: Path) -> None:
+    """A unit of unknown age shows in two sectors: the note goes to the one named."""
+    path = tmp_path / "notes.csv"
+    path.write_text("finess,code,note,evidence_url\n010000001,01I01,Unité adultes selon le CH.,https://x\n", encoding="utf-8")
+    notes = read_notes(path)
+    assert notes == {("010000001", "01I01"): "Unité adultes selon le CH."}
+    got = {c.code: c.note for c in attach([row("CMP BOURG")], ENTRIES, CODES, notes)}
+    assert got["01I01"].endswith(" Unité adultes selon le CH.")
+    assert "Unité adultes" not in got["01G01"]
+
+
+def test_built_finess_notes_shown(data: dict, france: dict) -> None:
+    """Every note of data/finess-notes.csv reaches its unit (the build refuses otherwise)."""
+    assert unmatched_notes({**data["sectors"], **france["sectors"]}, read_notes(FINESS_NOTES_FILE)) == []
