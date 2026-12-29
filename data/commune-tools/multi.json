@@ -493,7 +493,7 @@
     }
   },
   "ars-naq-adultes": {
-    "note": "edition: Catalogue record dates (2024-08-06 to 2024-08-20), « COG au 1er janvier 2024 ». at: \"{}\" is the commune's INSEE code, stored as the check's page. cmps: The layer gives La Candelie's adult communes 47G02 to 47G04 only, ANAP 47G01 to 47G05 (a reorganisation): hospital level.",
+    "note": "edition: Catalogue record dates (2024-08-06 to 2024-08-20), « COG au 1er janvier 2024 ». at: \"{}\" is the commune's INSEE code, stored as the check's page. cmps: The layer gives La Candelie's adult communes 47G02 to 47G04 only, ANAP 47G01 to 47G05 (a reorganisation): hospital level. decisive: A recent ARS sectorisation (August 2024) wins over the ANAP map: La Mothe-Saint-Héray, Pamproux and five neighbours go from 79G03 to 79G02.",
     "name": "sectorisation communale psychiatrique adulte de l'ARS Nouvelle-Aquitaine",
     "title": "ARS Nouvelle-Aquitaine (AtlaSanté)",
     "edition": "août 2024",
@@ -517,6 +517,7 @@
       "87"
     ],
     "partial": false,
+    "decisive": true,
     "renames": {
       "Saint-Philippe-d'Aiguille": "Saint-Philippe-d'Aiguilhe"
     },
@@ -536,7 +537,7 @@
     }
   },
   "ars-naq-ij": {
-    "note": "edition: Catalogue record dates (2024-08-06 to 2024-08-20), « COG au 1er janvier 2024 ». at: \"{}\" is the commune's INSEE code, stored as the check's page. cmps: La Candelie's children are 47I01 where ANAP has 47I02, and ARS « 86I03 » merges 86I01 and 86I02: hospital level. Bordeaux, which ANAP splits between four sectors, is « 33I08 », a code of no sector.",
+    "note": "edition: Catalogue record dates (2024-08-06 to 2024-08-20), « COG au 1er janvier 2024 ». at: \"{}\" is the commune's INSEE code, stored as the check's page. cmps: La Candelie's children are 47I01 where ANAP has 47I02, and ARS « 86I03 » merges 86I01 and 86I02: hospital level. Bordeaux, which ANAP splits between four sectors, is « 33I08 », a code of no sector. decisive: A recent ARS sectorisation (August 2024) wins over the ANAP map: Parthenay and 22 neighbours go from 79I02 to 79I01.",
     "name": "sectorisation communale psychiatrique infanto-juvénile de l'ARS Nouvelle-Aquitaine",
     "title": "ARS Nouvelle-Aquitaine (AtlaSanté)",
     "edition": "août 2024",
@@ -560,6 +561,7 @@
       "87"
     ],
     "partial": false,
+    "decisive": true,
     "renames": {
       "Saint-Philippe-d'Aiguille": "Saint-Philippe-d'Aiguilhe"
     },
@@ -578,7 +580,7 @@
     }
   },
   "ars-occitanie-adultes": {
-    "note": "edition: Last edit of the layer's data (dataLastEditDate, 2024-02-20). at: \"{}\" is the commune's INSEE code, stored as the check's page. cmps: The layer numbers the CH de Béziers' sectors 34G09 to 34G11 and the CHS de Thuir's 66G01, 66G03 and 66G05, ANAP 34G09 to 34G14 and 66G01 to 66G05 with other limits: hospital level.",
+    "note": "edition: Last edit of the layer's data (dataLastEditDate, 2024-02-20). at: \"{}\" is the commune's INSEE code, stored as the check's page. cmps: The layer numbers the CH de Béziers' sectors 34G09 to 34G11 and the CHS de Thuir's 66G01, 66G03 and 66G05, ANAP 34G09 to 34G14 and 66G01 to 66G05 with other limits: hospital level. decisive: A recent ARS sectorisation (February 2024) wins over the ANAP map: 21 Gard communes around Sommières go from 30G07 to 30G01 (the Sommières adult CMP is the CHU de Nîmes', chu-nimes.fr), seven of the Thau basin from 34G08 to 34G06, Campagne and Garrigues from 34G07 to 34G03.",
     "name": "sectorisation psychiatrique adulte par IRIS de l'ARS Occitanie",
     "title": "ARS Occitanie (ArcGIS)",
     "edition": "février 2024",
@@ -603,6 +605,7 @@
       "82"
     ],
     "partial": false,
+    "decisive": true,
     "include": {
       "renames": "occitanie-renames"
     },
