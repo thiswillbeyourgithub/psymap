@@ -1089,6 +1089,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 36,"9 bis, boulevard Chanzy, 36300 Le Blanc",46.63468,1.05749,0.89,housenumber,Boulevard Chanzy,36300,Le Blanc,,36018
 36,"Pôle de Psychiatrie 44 boulevard de la Valla, Châteauroux",46.81056,1.67546,0.64,housenumber,Boulevard de la Valla,36000,Châteauroux,,36044
 37,"11, rue Jacques Monod - 37170 Chambray-lès-Tours",47.34797,0.70731,0.96,housenumber,Rue Jacques Monod,37170,Chambray-lès-Tours,,37050
+37,"12, rue Stéphane Pitard, Château-Renault",47.59122,0.90483,0.95,housenumber,Rue Stéphane Pitard,37110,Château-Renault,,37063
 37,"13 rue Paul Louis Courier, Bléré",47.32750,0.98964,0.96,housenumber,Rue Paul Louis Courier,37150,Bléré,,37027
 37,"13, rue Jacques Monod, 37170 Chambray-lès-Tours",47.34819,0.70732,0.96,housenumber,Rue Jacques Monod,37170,Chambray-lès-Tours,,37050
 37,17 rue Saint Jean - 37500 Chinon,47.17227,0.24782,0.96,housenumber,Rue Saint Jean,37500,Chinon,,37072
@@ -1112,7 +1113,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 37,Espace de la Chevalerie - 114-116 Avenue Maginot - 37100 Tours,47.41567,0.68879,0.75,housenumber,Avenue André Maginot,37100,Tours,,37261
 37,"Place de la Liberation, 37150 Bléré",47.32776,0.99120,0.96,street,Place de la Libération,37150,Bléré,,37027
 37,Route départementale 751 - 37500 Saint-Benoît-La-Forêt,47.22240,0.31993,0.65,street,Route de la Parenterie,37500,Saint-Benoît-la-Forêt,,37210
-37,"Rue de la Foulerie, Château-Renault",47.58950,0.90998,0.95,street,Rue de la Foulerie,37110,Château-Renault,,37063
 37,"Rue des Ursulines, Amboise",47.40595,0.98105,0.96,street,Rue des Ursulines,37400,Amboise,,37003
 37,"rue des Ursulines, 37403 AMBOISE cedex",47.40595,0.98105,0.84,street,Rue des Ursulines,37400,Amboise,,37003
 38,"1 allée Docteur Calmette, 38130 Échirolles",45.14107,5.71757,0.96,housenumber,Allée Docteur Calmette,38130,Échirolles,,38151

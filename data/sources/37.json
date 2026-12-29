@@ -65,6 +65,16 @@
     "sha256": "f14ae677d620dd810053766617ecf714296ca59ed80fe0367f900385503fc2b9",
     "file": "chic-amboise-psychiatrie-adultes-2025.html"
   },
+  "chic-amboise-psychiatrie-adultes-2026": {
+    "note": "Indre-et-Loire, new CHIC Amboise Château-Renault site, adult psychiatry page (undated, consulted December 2026): lists the six adult CMPs with the service secretariat (02 47 23 32 35 or 32 36) and gives the Château-Renault CMP at 12, rue Stéphane Pitard, newer than the CHRU de Tours page (chu-tours-cmp-chic, May 2026, rue de la Foulerie).",
+    "name": "Page « Psychiatrie adultes », Centre hospitalier intercommunal Amboise Château-Renault, consultée en décembre 2026",
+    "title": "CH intercommunal Amboise Château-Renault, psychiatrie adultes",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-amboise-chateaurenault.fr/1089-psychiatrie-adultes.htm",
+    "archive_pending": true,
+    "sha256": "5dd7c94d7e6c4c48a0dce625753177ed6ec71dc2cc1abe755cb2698ae538acd6",
+    "file": "chic-amboise-psychiatrie-adultes-2026.html"
+  },
   "chu-tours-cmp-chic": {
     "name": "CHRU de Tours",
     "title": "Centre médico-psychologique du CH intercommunal Amboise Château-Renault",
