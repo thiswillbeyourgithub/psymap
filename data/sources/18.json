@@ -147,7 +147,8 @@
     "title": "CH George Sand, CASA (Bourges)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-george-sand.fr/fiche-service.php?SID=29",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229010002id_/https://www.ch-george-sand.fr/fiche-service.php?SID=29",
+    "pinned": "archive",
     "sha256": "c3f851f49f8cb8f6ba27bbb078b00b2447aeb5ffd86a90a04c448f26aad23415",
     "file": "ch-george-sand-casa-2026.html",
     "append": true
