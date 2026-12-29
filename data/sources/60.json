@@ -57,5 +57,35 @@
     "file": "nouvelle-forge-crepy-en-valois-2026.html",
     "note": "The CMP/CMPP for children of La Nouvelle Forge in Crépy-en-Valois (undated page), moved from the rue Alphonse Cardin of the 2025 F2RSM annuaire; it replaces the annuaire in 60I03 (replace), whose other CMPs stay cited from it.",
     "replace": true
+  },
+  "sante-fr-cmp-meru-adultes-60g02": {
+    "note": "Santé.fr fiche of the Méru adult CMP (modified 19 August 2026), the newest source: rue Henri Barbusse, 03 44 22 41 30, as in the 2025 F2RSM annuaire it confirms; cited in the structure note of that 60G02 line.",
+    "name": "Fiche « Cmp meru adulte » (60G02, Méru), Santé.fr, août 2026",
+    "title": "Santé.fr, CMP adultes de Méru (60G02)",
+    "edition": "août 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/meru/cmp-meru-adulte-chi-epsm-oise/cmp-meru-adulte",
+    "archive_pending": true,
+    "sha256": "38b3ab5b417e7da1c3b39dca79b8170a2a5e548e8a32b301d8690c880b50b33f",
+    "file": "sante-fr-cmp-meru-adultes-60g02-2026.html"
+  },
+  "chi-isarien-cmp-meru": {
+    "note": "CH Isarien page of the CMP Mary Cassatt (modified February 2023): 2 bis rue du 8 mai 1945, Méru, older than the F2RSM annuaire and the Santé.fr fiche (rue Henri Barbusse), only cited in the 60G02 structure note.",
+    "name": "« Centre médico-psychologique Mary Cassatt de Méru », CH Isarien, février 2023",
+    "title": "CH Isarien, CMP Mary Cassatt de Méru",
+    "edition": "février 2023",
+    "url": "https://chi-epsm-oise.fr/offre-de-soins/psychiatrie-generale/pole-beauvais-meru/secteur-de-meru/centre-medico-psychologique-mary-cassat-de-meru/",
+    "archive_pending": true,
+    "sha256": "283e4c82fd7dfc41ce6a4f4b4f306acbf840989db53901204c2a3207a937c8ac",
+    "file": "chi-isarien-cmp-meru-2023.html"
+  },
+  "chi-isarien-cmp-crepy-en-valois": {
+    "note": "CH Isarien page of the Crépy-en-Valois adult CMP (modified July 2024): 19 bis avenue des Érables, older than the 26, avenue de Senlis of the February 2025 F2RSM annuaire, which stays shown with this address in its note.",
+    "name": "« Centre Médico Psychologique de Crépy en Valois », CH Isarien, juillet 2024",
+    "title": "CH Isarien, CMP adultes de Crépy-en-Valois",
+    "edition": "juillet 2024",
+    "url": "https://chi-epsm-oise.fr/offre-de-soins/psychiatrie-generale/pole-chantilly-senlis-2/secteur-senlis-1-seule-page-de-contenu/sa-cmp-villa-beau/",
+    "archive_pending": true,
+    "sha256": "cb6b713103e7b6f3e5242a165e60739d73ef96644346157eac3193bdf5b957aa",
+    "file": "chi-isarien-cmp-crepy-en-valois-2024.html"
   }
 }
