@@ -764,10 +764,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 29,"20 allée de Rome, 29000 Quimper",47.99754,-4.13990,0.87,street,Allée de Rome,29000,Quimper,,29232
 29,"20 rue Lamartine, 29900 Concarneau",47.88558,-3.92399,0.89,housenumber,Rue de Lamartine,29900,Concarneau,,29039
 29,"4 allée Marc Elder, 29000 Quimper",47.97830,-4.08291,0.96,housenumber,Allée Marc Elder,29000,Quimper,,29232
-29,"4 rue Henri Dunant, Quimperlé",47.86881,-3.55041,0.96,housenumber,Rue Henri Dunant,29300,Quimperlé,,29233
 29,4 rue Jean-Marie Pédel 29470 Plougastel-Daoulas,48.37134,-4.36819,0.96,housenumber,Rue Jean Marie Pédel,29470,Plougastel-Daoulas,,29189
 29,"4, rue Douaumont, 29400 Landivisiau",48.50660,-4.06970,0.96,housenumber,Rue Douaumont,29400,Landivisiau,,29105
-29,"4, rue Henri Dunant, 29300 Quimperlé",47.86881,-3.55041,0.96,housenumber,Rue Henri Dunant,29300,Quimperlé,,29233
 29,"4-6 rue Douaumont, 29400 Landivisiau",48.50657,-4.06968,0.91,housenumber,Rue Douaumont,29400,Landivisiau,,29105
 29,"40 rue de Provence, 29200 Brest",48.40771,-4.51478,0.78,housenumber,Avenue de Provence,29200,Brest,,29019
 29,"49 Rue de la Fontaine Blanche, 29800 Landerneau",48.45238,-4.25267,0.97,housenumber,rue de la Fontaine Blanche,29800,Landerneau,,29103

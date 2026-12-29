@@ -252,6 +252,10 @@ FINESS_SOURCE: dict[str, str] = {
 # 06 80 94 37 66, transcribed under 44G09 (pôle 44 G 08): "" drops "CATTG
 # ESPOIR UNITE DE REHABILITATION" (deduced 44I03, 7 rue Galilée, Bouguenais,
 # 06 08 94 37 66).
+# The Santé.fr fiche of the CMP Saint-Michel of Quimperlé (November 30,
+# 2026) puts it place Saint-Michel, 02 98 96 63 51, more recent than the FHF
+# annuaire and FINESS: "" drops "GHBS CMP CATTP ST MICHEL" (29G12, 4 rue
+# Henri Dunant, 02 98 96 60 00), kept as a note of the fiche row.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -328,6 +332,7 @@ SECTORS: dict[str, str] = {
     "340021658": "",
     "110002995": "",
     "440063949": "",
+    "290034792": "",
 }
 
 # Start of the note of every FINESS unit, before its number (attach).

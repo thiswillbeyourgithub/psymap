@@ -381,15 +381,14 @@
     "keep_finess": true
   },
   "fhf-ghbs-cmp-quimperle": {
-    "note": "FHF annuaire page of the GHBS adult CMP of Quimperlé (FINESS 290034792, which gives the GHBS switchboard), updated 10/11/2026; the GHBS page of the CMP gives the same secretariat phone.",
+    "note": "FHF annuaire page of the GHBS adult CMP of Quimperlé (FINESS 290034792, which gives the GHBS switchboard), updated 10/11/2026; the GHBS page of the CMP gives the same secretariat phone. Only cited in the note of the CMP Saint-Michel row: its Santé.fr fiche (November 30, 2026) is more recent.",
     "name": "Fiche « Centre Médico Psychologique (QUIMPERLE) » de l'annuaire des établissements de la FHF, mise à jour le 10/11/2026",
     "title": "Annuaire FHF, GHBS, Centre médico-psychologique de Quimperlé",
     "edition": "10 novembre 2026",
     "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1449-establishment11279",
     "archive_pending": true,
     "sha256": "4a2c40f3bbb8dd1920a43db93062068efd5f74d098c6d20ed51f10f63fa9d76d",
-    "file": "fhf-ghbs-cmp-quimperle-2026.html",
-    "keep_finess": true
+    "file": "fhf-ghbs-cmp-quimperle-2026.html"
   },
   "chu-brest-psychiatrie-enfant": {
     "note": "Finistère, CHU de Brest child and adolescent psychiatry page: its full-time unit, the CDSEA (« Unité d'hospitalisation temps plein pour les enfants de 6 à 16 ans », Hôpital de Bohars, 02 98 01 50 60), goes on 29I01, the only child sector the repository gives to the CHU de Brest. Web page.",

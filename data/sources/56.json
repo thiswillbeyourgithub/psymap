@@ -186,5 +186,15 @@
     "pinned": "archive",
     "sha256": "7b696c04dad97a4e0b9576f7a44620675ebde5e7cb48d0b6a58fcbbd8427e5b5",
     "file": "epsm-morbihan-cmps-vannes-2023.pdf"
+  },
+  "epsm56-cmps-auray": {
+    "note": "Morbihan, EPSM Morbihan page of the Auray adult CMPS (sector 56G04), dated by its sitemap lastmod (2024-12-03): it puts the Belle-Île CMP quai Roussel in Le Palais. Only cited in the note of the Belle-Île row (epsm56-pole-vannes, July 2026, more recent).",
+    "name": "Page « CMPS Auray », site de l'EPSM Morbihan, décembre 2024",
+    "title": "EPSM Morbihan, CMPS Auray",
+    "edition": "décembre 2024",
+    "url": "https://www.epsm-morbihan.fr/cmps-auray",
+    "archive_pending": true,
+    "sha256": "89a1f1bae15b702ddeb43b6edff73864cae626bc300cf4a5693fd9956755af3a",
+    "file": "epsm56-cmps-auray-2026.html"
   }
 }
