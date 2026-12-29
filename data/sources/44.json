@@ -420,5 +420,15 @@
     "sha256": "2941177d13218e5db1c46427c07bce22a6b5cd4a19bb7e43ad207c2e7cc5265f",
     "file": "sante-fr-ch-gdaumezon-hc-warhol-44g09-2026.html",
     "append": true
+  },
+  "fhf-ch-st-nazaire-cattp-pedopsychiatrie-saint-nazaire": {
+    "note": "Loire-Atlantique, 44I04: FHF directory fiche of the CH de Saint-Nazaire child CATTP (last updated 2026-11-25), 55 rue Michel-Ange, 02 40 90 53 95, the address of the FINESS CMP Ados 440037539 (02 40 22 05 90); its FINESS géographique 440025351 is the Pornic CMP. Cited in the FINESS note.",
+    "name": "Fiche « Pédopsychiatrie - Centre d'accueil thérapeutique à temps partiel (Saint-Nazaire) » de l'annuaire des établissements de la FHF, novembre 2026",
+    "title": "Annuaire FHF, CATTP de pédopsychiatrie de Saint-Nazaire",
+    "edition": "novembre 2026",
+    "url": "https://etablissements.fhf.fr/annuaire/establishment/structure1118-establishment10843",
+    "archive_pending": true,
+    "sha256": "b133fe28b8c9e9a22490a3832f3a08a5863e59cb4ad0c06f865d87c0ce7735e1",
+    "file": "fhf-ch-st-nazaire-cattp-pedopsychiatrie-saint-nazaire-2026.html"
   }
 }

@@ -247,6 +247,11 @@ FINESS_SOURCE: dict[str, str] = {
 # 2026) gives allée des Lilas, 04 11 69 07 95, transcribed under 11I01: ""
 # drops "CATTG EA CASTELNAUDARY" (deduced 11G01, 2 allée des Lilas, older
 # 04 68 74 64 18).
+# The CH Georges Daumézon « Où consulter ? » page (December 2026) puts its
+# Espoir psychosocial rehabilitation unit 472 route de Clisson in Vertou,
+# 06 80 94 37 66, transcribed under 44G09 (pôle 44 G 08): "" drops "CATTG
+# ESPOIR UNITE DE REHABILITATION" (deduced 44I03, 7 rue Galilée, Bouguenais,
+# 06 08 94 37 66).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -322,6 +327,7 @@ SECTORS: dict[str, str] = {
     "330064718": "",
     "340021658": "",
     "110002995": "",
+    "440063949": "",
 }
 
 # Start of the note of every FINESS unit, before its number (attach).
