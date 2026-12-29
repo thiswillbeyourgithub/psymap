@@ -117,5 +117,15 @@
     "sha256": "cd36fb02d0fe78073295d19ec1dedc4670940aec745fa860a94063f05a8c98dc",
     "file": "ch-niort-psychiatrie-prise-en-charge-2026-12.html",
     "append": true
+  },
+  "ch-niort-cmp-la-clementine": {
+    "note": "Deux-Sèvres, 79G01: CH de Niort page of the CMP La Clémentine (undated), newer than the PTSM directory (modified 2025-10-07) which gives 3 impasse de la Recouvrance.",
+    "name": "Page « Centre médico-psychologique La Clémentine », site du CH de Niort, consultée en décembre 2026",
+    "title": "CH de Niort, CMP La Clémentine",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-niort.fr/patients-residents-et-accompagnants/nos-services/centre-medico-psychologique-la-clementine",
+    "archive_pending": true,
+    "sha256": "5d3dd5acb7ef8a7a645c15caf6c32a23200f5fd52cf2ba8108993cbc3477e39c",
+    "file": "ch-niort-cmp-la-clementine-2026.html"
   }
 }

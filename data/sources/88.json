@@ -397,5 +397,15 @@
     "sha256": "6a5bb620cd65978e158928edbfd6fc267f5b0c31b4a407523dfb0a4af476905a",
     "file": "ch-ravenel-pole-enfant-adolescents-2026.html",
     "append": true
+  },
+  "sante-fr-co-cmp-mirecourt": {
+    "note": "Vosges, 88G03: Santé.fr fiche of the CH Ravenel adult CMP La Source (modified 2026-11-30, patients 21 to 75 and over), newer than the CH Ravenel page (modified 2026-07-10) which gives 09 29 37 34 95.",
+    "name": "Fiche « Co cmp mirecourt » du CH Ravenel, Santé.fr, novembre 2026",
+    "title": "Santé.fr, CMP adultes La Source de Mirecourt",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/mirecourt/hop-jour-adcmp-adcattp-enf-la-source/co-cmp-mirecourt",
+    "archive_pending": true,
+    "sha256": "ebfa633e87e1b7ae88deab3f4408d26a4ac626e8deb39fe1586f44add3b33d2d",
+    "file": "sante-fr-co-cmp-mirecourt-2026.html"
   }
 }

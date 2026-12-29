@@ -3156,7 +3156,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 79,"2 rue du Docteur André Colas, 79100 Thouars",46.97394,-0.18329,0.89,housenumber,Rue Docteur André Colas,79100,Thouars,Thouars,79329
 79,24 Boulevard Raymond Vouhé - 79100 Thouars,46.97585,-0.19885,0.96,housenumber,Boulevard Raymond Vouhé,79100,Thouars,Thouars,79329
 79,"29, rue des Seillons - 79110 Chef-Boutonne",46.10749,-0.06507,0.89,housenumber,Rue des Seillon,79110,Chef-Boutonne,Chef-Boutonne,79083
-79,3 impasse de la Recouvrance - 79000 Niort,46.33462,-0.47562,0.91,street,Impasse de la Recouvrance,79000,Niort,,79191
 79,"40 avenue Charles-de-Gaulle, 79000 Niort",46.31556,-0.45852,0.97,housenumber,Avenue Charles de Gaulle,79000,Niort,,79191
 79,"40 avenue Charles-de-Gaulle, BP 70600, 79021 Niort Cedex",46.31556,-0.45852,0.83,housenumber,Avenue Charles de Gaulle,79000,Niort,,79191
 79,"40, avenue Charles-de-Gaulle 79000 Niort",46.31556,-0.45852,0.97,housenumber,Avenue Charles de Gaulle,79000,Niort,,79191
@@ -3334,7 +3333,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 87,"CPSM Haut Limousin, 8 Avenue Georges Sand, 87190 Magnac-Laval",46.21933,1.17357,0.88,housenumber,Avenue George Sand,87190,Magnac-Laval,,87089
 87,"CPSM Val de Vienne, 2 Avenue Précoin, 87200 Saint Junien",45.89127,0.89715,0.88,housenumber,Avenue de Précoin,87200,Saint-Junien,,87154
 87,"HJ et CMP Saint Leonard, Rue Daniel Lamazière, 87400 Saint Léonard de Noblat",45.83733,1.48829,0.95,street,Rue Daniel Lamaziére,87400,Saint-Léonard-de-Noblat,,87161
-88,1 avenue Graillet - 88500 Mirecourt,48.29801,6.13228,0.95,housenumber,Avenue Graillet,88500,Mirecourt,,88304
+88,"1 Avenue Graillet, 88500 Mirecourt",48.29801,6.13228,0.95,housenumber,Avenue Graillet,88500,Mirecourt,,88304
 88,1 avenue Graillet 88500 Mirecourt,48.29801,6.13228,0.95,housenumber,Avenue Graillet,88500,Mirecourt,,88304
 88,10 rue Thiers 88000 Epinal,48.17232,6.45106,0.97,housenumber,Rue Thiers,88000,Épinal,,88160
 88,10 rue du 10e Bataillon de Chasseurs à Pied 88100 Saint-Dié-des-Vosges,48.28279,6.95564,0.87,housenumber,Rue 10ème Bataillon de Chasseurs a Pieds,88100,Saint-Dié-des-Vosges,,88413
