@@ -8,7 +8,7 @@ chcb-cambo,0,64G06,CMP Cambo-les-Bains,24 Avenue d'Espagne - 64250 Cambo les Bai
 chcb-saint-jean-pied-de-port,0,64G06,CMP Saint-Jean-Pied-de-Port,3 route de Saint Michel - 64220 Saint Jean Pied de Port,05 59 37 05 63,Code du secteur de la page (« Secteur 6 » du CH Côte Basque).
 chcb-saint-jean-de-luz,0,64G06,CMP / CATTG Saint-Jean-de-Luz,16 rue Duconte – 64500 Saint Jean de Luz,05 59 51 46 51,Code du secteur de la page (« Secteur 6 » du CH Côte Basque).
 chcb-hendaye,0,64G06,CMP Hendaye,"15 Bis, Rue Hapetenia",05 59 51 45 57,Code du secteur de la page (« Secteur 6 » du CH Côte Basque). La page ne donne pas la commune : Hendaye.
-chcb-saint-palais,0,64G05,CMP Saint-Palais,1355 route Equilamborde / 64120 Aïcirtiz-Camou-Suhast,05 33 78 81 81,"La page le range dans le « Secteur 6 » du CH Côte Basque, mais Aïcirits-Camou-Suhast est en 64G05 sur la carte ANAP (et dans FINESS)."
+chcb-saint-palais-2026,0,64G05,CMP Saint-Palais,1355 route Equilamborde / 64120 Aïcirtiz-Camou-Suhast,05 33 78 81 81,"La page le range dans le « Secteur 6 » du CH Côte Basque, mais Aïcirits-Camou-Suhast est en 64G05 sur la carte ANAP (et dans FINESS). FINESS (mai 2026) et la fiche Santé.fr (juillet 2026), plus anciens, donnent le 05 59 38 71 77."
 chcb-anglet,0,64G07,CMP Anglet,4 rue de Quesnel - 64600 Anglet,05 59 03 96 77,Code du secteur de la page (« Secteur 7 » du CH Côte Basque).
 chcb-biarritz,0,64G07,CMP / CATTP Biarritz,4 allée des chênes - 64600 Biarritz,05 59 22 64 65,Code du secteur de la page (« Secteur 7 » du CH Côte Basque).
 chcb-hasparren,0,64G07,CMP Hasparren,Centre Elgar - 64240 Hasparren,05 59 29 12 90,Code du secteur de la page (« Secteur 7 » du CH Côte Basque).

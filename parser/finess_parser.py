@@ -272,6 +272,10 @@ FINESS_SOURCE: dict[str, str] = {
 # and the Sierentz CATTP at 35 rue Rogg-Haas (68G07): "" drops "CATTP SAINT-LOUIS
 # - GHRMSA" (19 rue des Fleurs) and "CATTP SIERENTZ - GHRMSA" (28 rue
 # Rogg-Haas), kept as notes of the transcribed rows.
+# The CH de la Côte Basque page of its Saint-Palais adult CMP (consulted
+# December 2026, newer than FINESS and its Santé.fr fiche of July 2026) gives
+# 05 33 78 81 81, shown under 64G05: "" drops "CMP SAINT PALAIS" (same
+# address, deduced 64I02, 05 59 38 71 77), kept as a note of the 64G05 row.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -290,6 +294,7 @@ SECTORS: dict[str, str] = {
     "740017256": "",
     "680011178": "",
     "680020526": "",
+    "640790903": "",
     "420012486": "",
     "420012494": "",
     "300016979": "",

@@ -97,6 +97,7 @@
     "file": "chcb-hendaye-2025.html"
   },
   "chcb-saint-palais": {
+    "note": "Old CH de la Côte Basque site (February 2025); the 64G05 row cites the newer page of the new site (chcb-saint-palais-2026).",
     "doc": "chcb-saint-palais: transcribed_cmps.py (Pyrénées-Atlantiques, web page, keep_finess).",
     "name": "Centre hospitalier de la Côte Basque",
     "title": "Centre Médico-Psychologique (CMP) de Saint-Palais",
@@ -106,6 +107,17 @@
     "pinned": "archive",
     "sha256": "a0721199c75011303faa2388dd59ed86b6eedb9748af494a65000dce469c3a64",
     "file": "chcb-saint-palais-2025.html",
+    "keep_finess": true
+  },
+  "chcb-saint-palais-2026": {
+    "note": "Pyrénées-Atlantiques, new CH de la Côte Basque site, page of the Saint-Palais adult CMP (undated, consulted December 2026): same address and phone (05 33 78 81 81) as the February 2025 page of the old site (chcb-saint-palais), and newer than FINESS (May 2026) and the Santé.fr fiche « CMP de Saint Palais - CH Côte Basque » (July 2026), which give 05 59 38 71 77: the FINESS copy deduced in 64I02 is dropped (finess_parser.SECTORS).",
+    "name": "Page « Centre Médico-Psychologique (CMP) de Saint-Palais », Centre hospitalier de la Côte Basque, consultée en décembre 2026",
+    "title": "CH de la Côte Basque, CMP de Saint-Palais (secteur 6)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-cote-basque.fr/offre-de-soins/psychiatrie/les-unites-sectorielle/secteur-6/unites-extra-hospitaliere/centre-medico-psychologique-cmp-de-saintpalais/",
+    "archive_pending": true,
+    "sha256": "1af2c53159323866b55761b6a9d6ac9f6d5093489f85352c1dc283a5b7bf5c03",
+    "file": "chcb-saint-palais-2026.html",
     "keep_finess": true
   },
   "chcb-anglet": {
