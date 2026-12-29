@@ -419,10 +419,12 @@ def test_finess_units_at_one_address_stay_after_a_page(france: dict) -> None:
 
 
 def test_moved_finess_cmp_with_same_phone_is_dropped(france: dict) -> None:
-    """A FINESS CMP at its old address, with the phone of the CMP the CH
-    page gives, is that CMP (Ussel: 8 rue de Grammont at FINESS, 28 avenue
-    Jean Jaurès on the page); a neighbour with its own phone stays."""
-    assert not any("Grammont" in x["a"] for x in france["sectors"]["19G03"]["st"])
+    """A FINESS CMP with the phone of a transcribed CMP is that CMP, so no
+    FINESS copy is shown (Ussel: 8 rue de Grammont at FINESS and on the
+    Santé.fr fiche, newer than the DAC 19 card at 28 avenue Jean Jaurès);
+    a neighbour with its own phone stays."""
+    ussel = [x for x in france["sectors"]["19G03"]["st"] if "Grammont" in x["a"]]
+    assert [x.get("g") for x in ussel] == ["sante-fr-cmp-adultes-ussel"]
     assert any(x["n"] == "CMP Ados CH St Nazaire" for x in france["sectors"]["44I04"]["st"])
 
 

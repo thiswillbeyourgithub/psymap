@@ -200,5 +200,15 @@
     "sha256": "b2f9b6d8da4cbf970bb6a7f92cc26530096272505d6ce217b30264a7d30cb662",
     "file": "ch-lannemezan-pole-pedopsychiatrie-2026.html",
     "append": true
+  },
+  "sante-fr-cmp-adultes-centre-erasme-lannemezan-65g03": {
+    "note": "Hautes-Pyrénées, 65G03: Santé.fr fiche of the Erasme adult CMP (modified 2026-11-19, code 65G03 in its title), newer than the pole A3 page (modified 2025-02-28) which gives 6 rue du 4 Septembre.",
+    "name": "Fiche « CMP adultes Centre Erasme Lannemezan 65G03 » des Hôpitaux de Lannemezan, Santé.fr, novembre 2026",
+    "title": "Santé.fr, CMP adultes Centre Erasme de Lannemezan",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/lannemezan/hopitaux-de-lannemezan-psychiatrie-adulte-hj-cmp-cattp-centre-erasme-lannemezan/cmp-adultes-centre-erasme-lannemezan-65g03",
+    "archive_pending": true,
+    "sha256": "02234b504158c9c9649344c35a66348ae7b1c655ea92ae10b6f0191ebe916d40",
+    "file": "sante-fr-cmp-adultes-centre-erasme-lannemezan-65g03-2026.html"
   }
 }

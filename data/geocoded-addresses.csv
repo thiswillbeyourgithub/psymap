@@ -224,9 +224,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 09,Rue André et Eugène Regagnon 09200 Saint Girons,42.98362,1.14598,0.78,street,Rue Eugene Regagnon,09200,Saint-Girons,,09261
 09,Saint-Lizier,43.00043,1.12663,0.94,municipality,,09190,Saint-Lizier,,09268
 09,"rue Regagnon, 09200 Saint-Girons",42.98362,1.14598,0.79,street,Rue Eugene Regagnon,09200,Saint-Girons,,09261
-10,"1, Place Bonvalot, 10500 Brienne-le-Château",48.39148,4.52851,0.90,street,Place Bonvalot,10500,Brienne-le-Château,,10064
 10,"1, avenue du Chateau, 10100 Romilly-sur-Seine",48.51996,3.72682,0.96,housenumber,Avenue du Château,10100,Romilly-sur-Seine,,10323
-10,"11, place de la Republique, 10500 Brienne-le-Château",48.39240,4.52856,0.95,housenumber,Place de la Republique,10500,Brienne-le-Château,,10064
+10,"11 Place de la Republique, 10500 Brienne-le-Château",48.39240,4.52856,0.95,housenumber,Place de la Republique,10500,Brienne-le-Château,,10064
 10,"2 rue Gaston Cheq, 10200 Bar-sur-Aube",48.23129,4.71497,0.96,housenumber,Rue Gaston Cheq,10200,Bar-sur-Aube,,10033
 10,"27 rue des Champs Elysées, 10100 Romilly-Sur-Seine",48.51816,3.72334,0.96,housenumber,Rue des Champs Élysées,10100,Romilly-sur-Seine,,10323
 10,"3 avenue de Bauffremont, 10500 Brienne-le-Château",48.39165,4.52069,0.94,housenumber,Avenue de Bauffremont,10500,Brienne-le-Château,,10064
@@ -549,14 +548,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 19,2 rue de la chapelle 19340 Merlines,45.64693,2.45893,0.95,housenumber,Rue de la Chapelle,19340,Merlines,,19134
 19,"2 rue des Charrons, 19800 Corrèze",45.37248,1.87215,0.95,housenumber,Rue des Charrons,19800,Corrèze,,19062
 19,"24, rue du Docteur Roux, 19100 Brive-la-Gaillarde",45.16001,1.53862,0.79,housenumber,Rue Doc Roux,19100,Brive-la-Gaillarde,,19031
-19,28 Avenue Jean Jaurès 19200 Ussel,45.55686,2.31729,0.96,housenumber,Avenue Jean Jaurès,19200,Ussel,,19275
 19,"3 place Maschat, 19000 Tulle",45.27038,1.76961,0.69,housenumber,Place du Docteur Maschat,19000,Tulle,,19272
 19,"3 rue du Docteur Sikora, 19300 Égletons",45.40541,2.04570,0.95,housenumber,Rue du Docteur Sikora,19300,Égletons,,19073
 19,32 Rue Jeanne d'Arc 19110 Bort-les-Orgues,45.40002,2.49576,0.95,housenumber,Rue Jeanne d'Arc,19110,Bort-les-Orgues,,19028
 19,"32, rue Jeanne d'Arc, 19110 Bort-les-Orgues",45.40002,2.49576,0.95,housenumber,Rue Jeanne d'Arc,19110,Bort-les-Orgues,,19028
+19,"8 Rue de Grammont, 19200 Ussel",45.55385,2.31609,0.96,housenumber,Rue de Grammont,19200,Ussel,,19275
 19,"8, rue de Grammont, 19200 Ussel",45.55385,2.31609,0.96,housenumber,Rue de Grammont,19200,Ussel,,19275
-19,Boulevard Doc Verlhac 19100 Brive-la-Gaillarde,45.16801,1.53547,0.96,street,Boulevard Doc Verlhac,19100,Brive-la-Gaillarde,,19031
 19,"La Cellette, 19340 Monestier-Merlines",45.64682,2.50507,0.66,street,La Vervialle,19340,Monestier-Merlines,,19141
+19,"Passage Marechal Brune, 19100 Brive-la-Gaillarde",45.16189,1.53223,0.96,street,Passage Marechal Brune,19100,Brive-la-Gaillarde,,19031
 19,"Place Jean Tavé, Tulle",45.26644,1.77071,0.69,locality,,19000,Tulle,,19272
 19,Tulle,45.26718,1.76407,0.95,municipality,,19000,Tulle,,19272
 19,Ussel,45.55780,2.34413,0.95,street,Ussel,19200,Ussel,,19275
@@ -564,7 +563,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 19,"place Jean Tave, 19000 Tulle",45.26644,1.77071,0.74,locality,,19000,Tulle,,19272
 19,"place Senechal, 19200 Ussel",45.54747,2.30971,0.85,street,Place du Senechal,19200,Ussel,,19275
 19,"rue Docteur Sikora, 19300 Égletons",45.40552,2.04572,0.87,street,Rue du Docteur Sikora,19300,Égletons,,19073
-19,"rue Marechal Brune, 19100 Brive-la-Gaillarde",45.16199,1.53097,0.86,street,Rue Mal Brune,19100,Brive-la-Gaillarde,,19031
 21,1 Bd Chanoine Kir BP 23314 - 21033 DIJON Cedex,47.32172,5.01111,0.62,housenumber,Boulevard Chanoine Kir,21000,Dijon,,21231
 21,"1 Bd Chanoine Kir, Dijon",47.32172,5.01111,0.70,housenumber,Boulevard Chanoine Kir,21000,Dijon,,21231
 21,1 Boulevard Chanoine Kir - 21000 DIJON,47.32172,5.01111,0.97,housenumber,Boulevard Chanoine Kir,21000,Dijon,,21231
@@ -2021,13 +2019,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 65,"13 Rue Nansouty, 65000 Tarbes",43.22448,0.07382,0.96,housenumber,Rue Nansouty,65000,Tarbes,,65440
 65,13 rue Nansouty 65000 Tarbes,43.22448,0.07382,0.96,housenumber,Rue Nansouty,65000,Tarbes,,65440
 65,"13, rue Nansouty, Tarbes",43.22448,0.07382,0.96,housenumber,Rue Nansouty,65000,Tarbes,,65440
+65,"16 Rue du 4 Septembre, 65300 Lannemezan",43.12728,0.38559,0.96,housenumber,Rue du 4 Septembre,65300,Lannemezan,,65258
 65,"22, rue des Pyrénées, 65200 Bagnères de Bigorre",43.06173,0.15102,0.96,housenumber,Rue des Pyrénées,65200,Bagnères-de-Bigorre,,65059
 65,24 place Saint-Clément 65120 Luz-Saint-Sauveur,42.87060,-0.00447,0.95,housenumber,Place Saint Clément,65120,Luz-Saint-Sauveur,,65295
 65,"26 bis rue Geruzet, Bagnères-de-Bigorre",43.06822,0.14949,0.78,street,Rue Géruzet,65200,Bagnères-de-Bigorre,,65059
 65,"3 rue Anselme Lacadé, 65100 Lourdes",43.09353,-0.04554,0.96,housenumber,Rue Anselme Lacadé,65100,Lourdes,,65286
 65,"34, boulevard des Tilleuls 65300 Lannemezan",43.12017,0.38389,0.96,housenumber,Boulevard des Tilleuls,65300,Lannemezan,,65258
-65,"5 Passage du Parc, 65400 Argelès Gazost",43.00566,-0.09914,0.95,housenumber,Passage du Parc,65400,Argelès-Gazost,,65025
-65,"6, rue du 4 septembre, Lannemezan",43.12780,0.39066,0.90,street,Rue du 4 Septembre,65300,Lannemezan,,65258
 65,644 Route de Toulouse BP 90167 65308 LANNEMEZAN,43.11902,0.41212,0.87,housenumber,Route de Toulouse,65300,Lannemezan,,65258
 65,"644 Route de Toulouse, 65300 Lannemezan",43.11902,0.41212,0.96,housenumber,Route de Toulouse,65300,Lannemezan,,65258
 65,"644, route de Toulouse BP 90167 – 65308 LANNEMEZAN",43.11902,0.41212,0.87,housenumber,Route de Toulouse,65300,Lannemezan,,65258
@@ -3179,7 +3176,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 80,"33 rue Gambetta, 80800 Corbie",49.91399,2.51473,0.96,housenumber,Rue Gambetta,80800,Corbie,,80212
 80,"43 rue Isle, Abbeville",50.10112,1.83106,0.79,housenumber,Rue de l'Isle,80100,Abbeville,,80001
 80,"64 Bis rue du Vivier, 80000 Amiens",49.89310,2.30909,0.89,housenumber,Rue du Vivier,80000,Amiens,,80021
-80,"7, rue des Chanoines (2e étage), 80200 Péronne",49.92711,2.93305,0.96,housenumber,Rue des Chanoines,80200,Péronne,,80620
+80,"7 Rue des Chanoines, 80200 Péronne",49.92711,2.93305,0.96,housenumber,Rue des Chanoines,80200,Péronne,,80620
 80,"7, rue du chemin vert, 80500 Montdidier",49.65019,2.57186,0.96,housenumber,Rue du Chemin Vert,80500,Montdidier,,80561
 80,"CCAS. Rue Ambroise Croizat, 80420 Flixecourt",50.01027,2.08086,0.51,street,Rue Croquoison,80420,Flixecourt,,80318
 80,"Centre Hospitalier de Corbie, 33 rue Gambetta, 80800 Corbie",49.91399,2.51473,0.96,housenumber,Rue Gambetta,80800,Corbie,,80212

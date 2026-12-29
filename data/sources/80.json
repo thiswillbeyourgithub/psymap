@@ -148,5 +148,35 @@
     "sha256": "3d72b2f1c47eb11bccc151087005ce6a45ffca03f47e6032ff6ec784d1d728d6",
     "file": "sante-fr-peronne-henry-ey-hc-2026.html",
     "append": true
+  },
+  "sante-fr-cmp-enfant-peronne": {
+    "note": "Somme, 80I03: Santé.fr fiche of the CH de Péronne child CMP (modified 2026-08-19), 03 22 83 60 45, newer than the F2RSM directory (February 2025, 03 22 85 47 61) and the CH page (modified 2025-10-08, place du Jeu de Paume, 03 22 83 62 96).",
+    "name": "Fiche « Cmp enfant peronne » du CH de Péronne, Santé.fr, août 2026",
+    "title": "Santé.fr, CMP enfants de Péronne",
+    "edition": "août 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/peronne/cmp-enfant-peronne/cmp-enfant-peronne",
+    "archive_pending": true,
+    "sha256": "065e942fbda0c48912fec0fd57ffebfe786b6fd75953ab47510304cab774b92b",
+    "file": "sante-fr-cmp-enfant-peronne-2026.html"
+  },
+  "sante-fr-cmp-enfant-roye": {
+    "note": "Somme, 80I03: Santé.fr fiche of the CH de Péronne child CMP of Roye (modified 2026-08-19), rue du Moulinet like the F2RSM directory; the CH page (modified 2025-10-08) gives 10 rue du Beffroi. Cited in the note of the F2RSM row.",
+    "name": "Fiche « Cmp enfant roye - ch peronne », Santé.fr, août 2026",
+    "title": "Santé.fr, CMP enfants de Roye",
+    "edition": "août 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/roye/cmp-enfant-roye-ch-peronne",
+    "archive_pending": true,
+    "sha256": "35df59a1eda47eebd69516d1fe335e97290ef7df7c8d78163378fd35d0e90fa8",
+    "file": "sante-fr-cmp-enfant-roye-2026.html"
+  },
+  "ch-peronne-psychiatrie-pedopsychiatrie": {
+    "note": "Somme, 80G05 and 80I03: CH de Péronne page (modified 2025-10-08) listing its child CMPs of Roye (10 rue du Beffroi), Péronne (place du Jeu de Paume, 03 22 83 62 96) and Albert; older than their Santé.fr fiches (August 2026), cited in notes.",
+    "name": "Page « La psychiatrie et la pédo-psychiatrie » du Centre hospitalier de Péronne, octobre 2025",
+    "title": "CH de Péronne, la psychiatrie et la pédo-psychiatrie",
+    "edition": "octobre 2025",
+    "url": "https://www.ch-peronne.fr/la-psychiatrie-et-la-pedo-psychiatrie/",
+    "archive_pending": true,
+    "sha256": "5c729eee0a096b5f6f523f8537c265c23ba98311259913db0388adac7a609626",
+    "file": "ch-peronne-psychiatrie-pedopsychiatrie-2026.html"
   }
 }

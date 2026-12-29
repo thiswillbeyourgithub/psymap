@@ -155,5 +155,26 @@
     "sha256": "f24a8eec9f1a1dadfa33875b1c8b5ce071313b8bfc1c5ff0dd38441c0bfa18b1",
     "file": "chpe-parcours-psychiatrie-generale-2026.html",
     "append": true
+  },
+  "sante-fr-cmpea-brive": {
+    "note": "Corrèze, 19I01: Santé.fr fiche of the CH de Brive child CMP (modified 2026-10-05, children up to 16), the official source behind the 19I01 row; the DAC 19 card keeps boulevard du Docteur Verlhac, the hospital address.",
+    "name": "Fiche « CMPEA (centre médico-psychologique enfants adolescents) » du CH de Brive, Santé.fr, octobre 2026",
+    "title": "Santé.fr, CMPEA de Brive",
+    "edition": "octobre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/brive-la-gaillarde/cmpea-de-brive/cmpea-centre-medico-psychologique-enfants-adolescents",
+    "archive_pending": true,
+    "sha256": "b7b68ea9a2471aeee48dcebdb98369b0118ddab5e4c8cc52e6ef5eb221d11af6",
+    "file": "sante-fr-cmpea-brive-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-ussel": {
+    "note": "Corrèze, 19G03: Santé.fr fiche of the Ussel adult CMP (modified 2026-10-05), 8 rue de Grammont like FINESS; the DAC 19 card keeps 28 avenue Jean Jaurès.",
+    "name": "Fiche « CMP (centre médico-psychologique) adultes Ussel », Santé.fr, octobre 2026",
+    "title": "Santé.fr, CMP adultes d'Ussel",
+    "edition": "octobre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ussel/cmp-ussel/cmp-centre-medico-psychologique-adultes-ussel",
+    "archive_pending": true,
+    "sha256": "2a81afa8e1678485c5f8d69d264786684c3b30649a3bf92d6f32d1f9c61983da",
+    "file": "sante-fr-cmp-adultes-ussel-2026.html"
   }
 }

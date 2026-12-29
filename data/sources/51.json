@@ -148,5 +148,15 @@
     "sha256": "47fc62cf4616a550d69101cf48af888aea233d859ba940ebe24407cd2ceb774c",
     "file": "chu-reims-psychiatrie-enfant-adolescent-2026.html",
     "append": true
+  },
+  "sante-fr-cmpe-sezanne": {
+    "note": "Marne, 51I01: Santé.fr fiche of the EPSM Marne child CMP of Sézanne (modified 2026-11-30), 5 place de l'Hôtel de Ville; the undated EPSM Marne page (consultée en décembre 2026) is kept, this fiche is cited in its note.",
+    "name": "Fiche « Cmpe sézanne » de l'EPSM de la Marne, Santé.fr, novembre 2026",
+    "title": "Santé.fr, CMPE de Sézanne",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/sezanne/cmpe-de-sezanne-enfants-epsm-marne/cmpe-sezanne",
+    "archive_pending": true,
+    "sha256": "e14e97f86ae4f586ae9bbc22b658b2d73d0c41b586246dba448c5852a9b72acc",
+    "file": "sante-fr-cmpe-sezanne-2026.html"
   }
 }
