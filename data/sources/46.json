@@ -127,8 +127,9 @@
     "title": "Unité Fermée d'Hospitalisation et de Crise (UFHC)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.institut-camille-miret.fr/unite/unite-fermee-hospitalisation-et-crise/",
-    "archive_pending": true,
-    "sha256": "23e35e325c34069f0a729d83d121f993d63c06d6f8eee9e3d121c79df98f52a3",
+    "archive": "https://web.archive.org/web/20261229000322id_/https://www.institut-camille-miret.fr/unite/unite-fermee-hospitalisation-et-crise/",
+    "pinned": "archive",
+    "sha256": "181afad3f6ce541e29c678cc68ecb4cdd62efa0160280899ac9a01a77e15c8b2",
     "file": "icm-ufhc-leyme-2026.html",
     "append": true
   },
@@ -138,8 +139,9 @@
     "title": "Unité d'Hospitalisation Complète Adultes de Cahors (UHCA)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.institut-camille-miret.fr/unite/unite-hospitalisation-adultes-cahors/",
-    "archive_pending": true,
-    "sha256": "ff21e50ec9921a9d1725175dcebf82f707807d99d3aed27926ac38900517d5d3",
+    "archive": "https://web.archive.org/web/20261229000528id_/https://www.institut-camille-miret.fr/unite/unite-hospitalisation-adultes-cahors/",
+    "pinned": "archive",
+    "sha256": "0f7a6f98b4d9de2dc92769ae97719375d68e9b4509b9fc219c3f96d4e0a846b3",
     "file": "icm-uhca-cahors-2026.html",
     "append": true
   }

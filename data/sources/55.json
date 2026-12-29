@@ -28,7 +28,8 @@
     "title": "GHT Coeur Grand Est, hospitalisation complète",
     "edition": "consultée en décembre 2026",
     "url": "https://ght-coeurgrandest.fr/specialites/hospitalisation-complete/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229001421id_/https://ght-coeurgrandest.fr/specialites/hospitalisation-complete/",
+    "pinned": "archive",
     "sha256": "73285d5af23962f03dcffe4862f5c5d0397d91134d5d6ce6d764b724103e238c",
     "file": "ght-coeurgrandest-hospitalisation-complete-2026.html",
     "append": true
@@ -39,7 +40,8 @@
     "title": "GHT Coeur Grand Est, hospitalisation complète (+12 ans)",
     "edition": "consultée en décembre 2026",
     "url": "https://ght-coeurgrandest.fr/specialites/hospitalisation-complete-12-ans/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261229001518id_/https://ght-coeurgrandest.fr/specialites/hospitalisation-complete-12-ans/",
+    "pinned": "archive",
     "sha256": "35e50267c637b252fdfc70118c78acfc9d89958331120f843c041aa7934fcede",
     "file": "ght-coeurgrandest-hospitalisation-complete-12-ans-2026.html",
     "append": true

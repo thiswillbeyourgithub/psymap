@@ -143,8 +143,9 @@
     "title": "CHU de Reims, psychiatrie de l'enfant et de l'adolescent",
     "edition": "octobre 2026",
     "url": "https://www.chu-reims.fr/offre-de-soins/prises-en-charge/service/psychiatrie-enfant-et-adolescent",
-    "archive_pending": true,
-    "sha256": "46b8a29d3387e4bff17484182fa1a39ce0b315aa1e188781ba79632765181a50",
+    "archive": "https://web.archive.org/web/20261229001214id_/https://www.chu-reims.fr/offre-de-soins/prises-en-charge/service/psychiatrie-enfant-et-adolescent",
+    "pinned": "archive",
+    "sha256": "47fc62cf4616a550d69101cf48af888aea233d859ba940ebe24407cd2ceb774c",
     "file": "chu-reims-psychiatrie-enfant-adolescent-2026.html",
     "append": true
   }

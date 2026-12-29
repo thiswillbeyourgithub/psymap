@@ -357,8 +357,9 @@
     "title": "Santé.fr, Admissions 1 (admissions libres) du CH de Lorquin",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lorquin/centre-hospitalier-de-lorquin/admissions-1-admissions-libres",
-    "archive_pending": true,
-    "sha256": "1498e2bcf5ee39ef6f588461349d15ef95e3b72f7a99ad9cf91614067f07c73b",
+    "archive": "https://web.archive.org/web/20261229001927id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/lorquin/centre-hospitalier-de-lorquin/admissions-1-admissions-libres",
+    "pinned": "archive",
+    "sha256": "1e3d318b9e597a950f112a6dd52ea28c2f761cb88cc3e275f2dda5be30f7768a",
     "file": "sante-fr-lorquin-admissions-1-2026.html",
     "append": true
   },

@@ -174,8 +174,9 @@
     "title": "Annuaire des services",
     "edition": "consultée en décembre 2026",
     "url": "https://www.fbs50.fr/annuaire-des-services/",
-    "archive_pending": true,
-    "sha256": "d7133d0813d04d3844e4f6656ef921e30b6e4960ef6a2daa2ce42cf40d67cde2",
+    "archive": "https://web.archive.org/web/20261229001125id_/https://www.fbs50.fr/annuaire-des-services/",
+    "pinned": "archive",
+    "sha256": "1061cd0b4be09e545c5f50be6a037161ec081b497255bb20ab9580a0c7bba3d6",
     "file": "fbs50-annuaire-services-2026.html",
     "append": true
   }
