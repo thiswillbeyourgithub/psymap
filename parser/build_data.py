@@ -212,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.948.0"
+__version__ = "0.949.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -225,6 +225,7 @@ from anap_parser import ANAP_SOURCE, SOURCE_KEYS, add_anap, read_moves, read_res
 from departments import DEPT_NAMES  # noqa: E402
 from pdf_fonts import open_pdf  # noqa: E402
 from identity import assign_identities  # noqa: E402
+from contact_details import dedupe_numbers  # noqa: E402
 from ghu_parser import ghu_guide_path  # noqa: E402
 from hdf_parser import ARRETE_INSEE, CMP_ONLY_DEPTS, HDF_DEPTS, parse_arrete  # noqa: E402
 from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
@@ -483,6 +484,7 @@ def build() -> None:
     # After the aliases, which do not count, and on the sorted sectors so the
     # group numbers follow the order of the data file.
     sectors = dict(sorted(sectors.items()))
+    logger.info(f"{dedupe_numbers([*sectors.values(), *units])} phone or fax numbers listed twice in a structure, dropped")
     groups = assign_identities(sectors=sectors, units=units)
     logger.info(f"{groups} groups of structures printed several times (key \"k\")")
 

@@ -289,6 +289,15 @@ def test_phones_are_normalized(data: dict) -> None:
                 assert re.fullmatch(r"0\d( \d\d){4}", p), (code, st["n"], p)
 
 
+def test_no_number_listed_twice_in_a_structure(data: dict) -> None:
+    """The Antoine Béclère emergency department showed 01 45 37 42 16 twice
+    (contact_details.dedupe_numbers)."""
+    for rec in [*data["sectors"].values(), *data["units"]]:
+        for st in rec["st"]:
+            for key in ("p", "f"):
+                assert len(st.get(key, [])) == len(set(st.get(key, []))), (st["n"], st[key])
+
+
 def test_structure_names_are_names(data: dict) -> None:
     """Regression: the 93I03 "Projet 2023" announcement box, printed in the
     name style, was read as a 442-character structure name. The longest real

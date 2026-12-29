@@ -284,3 +284,38 @@ def is_url_piece(line: str, continues: bool = False) -> bool:
     if text.lower().startswith(("www.", "http")):
         return True
     return " " not in text and "@" not in text and ("/" in text or continues) and text[:1].islower()
+
+
+def dedupe_numbers(records: list[dict]) -> int:
+    """
+    Drop the phone and fax numbers a structure lists twice, keeping the
+    first copy: two sources merged into one row, or a guide printing a
+    number twice, used to show it twice on the same line (the Antoine
+    Béclère emergency department, 01 45 37 42 16).
+
+    Parameters
+    ----------
+    records : list[dict]
+        Sectors and units, each with "st" structures ({"p": [...], "f":
+        [...], ...}), changed in place.
+
+    Returns
+    -------
+    int
+        Numbers dropped.
+
+    Examples
+    --------
+    >>> rec = {"st": [{"n": "SAU", "p": ["01 45 37 42 16", "01 45 37 42 16"], "f": ["01 1", "01 1"]}]}
+    >>> dedupe_numbers([rec]), rec["st"][0]["p"], rec["st"][0]["f"]
+    (2, ['01 45 37 42 16'], ['01 1'])
+    """
+    dropped = 0
+    for rec in records:
+        for s in rec.get("st", []):
+            for key in ("p", "f"):
+                if key in s:
+                    kept = list(dict.fromkeys(s[key]))
+                    dropped += len(s[key]) - len(kept)
+                    s[key] = kept
+    return dropped
