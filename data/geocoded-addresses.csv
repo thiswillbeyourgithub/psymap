@@ -784,6 +784,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 29,"8 rue du stade, 29107 Quimper cedex",48.00181,-4.08337,0.77,housenumber,Rue du Stade,29000,Quimper,,29232
 29,"9 rue Ty Carré, 29150 Châteaulin",48.19812,-4.08101,0.88,housenumber,Rue de Ty Carré,29150,Châteaulin,,29026
 29,"Allée de Kerdéozer, 29600 Saint-Martin-des-Champs",48.57963,-3.85028,0.95,street,Allée de Kerdéozer,29600,Saint-Martin-des-Champs,,29254
+29,"Centre social La Courte échelle, Espace Eric Tabarly, 4, rue Anatole Le Braz, Plouzané",48.38326,-4.60553,0.96,housenumber,Rue Anatole le Braz,29280,Plouzané,,29212
 29,"Espace Louis COZ, 16 rue Pierre Jestin, 29860 Plabennec",48.50260,-4.42332,0.96,housenumber,rue Pierre Jestin,29860,Plabennec,,29160
 29,"Maison Pour Tous, 43 B Grand Rue, 29590 Pont de Buis",48.25494,-4.08989,0.58,street,rue Grand Rue,29590,Pont-de-Buis-lès-Quimerch,,29302
 29,"Place Saint Michel, 29300 Quimperlé",47.87089,-3.54890,0.96,street,Place Saint Michel,29300,Quimperlé,,29233
@@ -793,7 +794,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 29,"Rue des Cieux, 29690 Huelgoat",48.36161,-3.74694,0.96,street,Rue des Cieux,29690,Huelgoat,,29081
 29,"allée de Kerdéoser, 29600 Saint-Martin-des-Champs",48.57963,-3.85028,0.88,street,Allée de Kerdéozer,29600,Saint-Martin-des-Champs,,29254
 29,"rue des Cieux, 29690 Huelgoat",48.36161,-3.74694,0.96,street,Rue des Cieux,29690,Huelgoat,,29081
-29,"rue des Myosotis, 29280 Plouzané",48.37376,-4.58446,0.96,street,Rue des Myosotis,29280,Plouzané,,29212
 2A,"1 rue de la Marina, Quai l'Herminier 20110 Propriano",41.67627,8.89780,0.65,housenumber,Quai l'Herminier,20110,Propriano,,2A249
 2A,"1, rue de la Marine, Quai l Herminier, 20110 Propriano",41.67627,8.89780,0.65,housenumber,Quai l'Herminier,20110,Propriano,,2A249
 2A,11 Boulevard Fred Scaramoni 20000 Ajaccio,41.91518,8.72759,0.89,housenumber,Boulevard Fred Scamaroni,20000,Ajaccio,,2A004
