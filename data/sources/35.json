@@ -99,6 +99,17 @@
     "sha256": "03789b3a2b7e0194d2c5572f1819db0dcb55b83da303811a3cf4c2710a4132d7",
     "file": "chgr-carte-adulte-2023.png"
   },
+  "chgr-carte-pea-2024": {
+    "doc": "chgr-carte-pea-2024: commune_checks.py (Ille-et-Vilaine children, map image « PSYCHIATRIE DE L'ENFANT ET DE L'ADOLESCENT, Sectorisation département », INFO-VE-PRE-03 version 3, date d'application août 2024: the light green communes, labelled I03, are the CHGR's 35I03, lecture visuelle; the dark green ones (I02, I04 PHUPEA) are not told apart, so only 35I03 is transcribed; Rennes, split, is left out; an image, so scanned and page 0; data/commune-checks.csv).",
+    "name": "Carte « Psychiatrie de l'enfant et de l'adolescent, sectorisation département », CH Guillaume Régnier, version 3 d'août 2024",
+    "title": "CH Guillaume Régnier, carte de la sectorisation enfants",
+    "edition": "août 2024",
+    "url": "https://www.ch-guillaumeregnier.fr/sectorisation/img/carte_sectorisation_pea_departement.png",
+    "archive_pending": true,
+    "scanned": true,
+    "sha256": "03d2df58dabc6c59bb99f2bc49e40b20ba3c68e80a7c9a0fc3e195c5f1fae89d",
+    "file": "chgr-carte-pea-2024.png"
+  },
   "ghre-psychiatrie-adulte-hospitalisation": {
     "note": "Ille-et-Vilaine, GH Rance Émeraude (Saint-Malo), page of the Yves Pélicier mental health centre, its only adult psychiatry inpatient site, consulted in December 2026: it lists the full-time units ARMOR, KER LANN (elderly) and EVEHZ (involuntary care), shared by the two adult sectors of the GHRE (35G01 and 35G02), with the service phone. DIWALL (psychosocial rehabilitation) is left out.",
     "name": "Page « Psychiatrie Adulte - Centre de Santé Mentale Yves Pélicier », GH Rance Émeraude, consultée en décembre 2026",
