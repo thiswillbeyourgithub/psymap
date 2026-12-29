@@ -96,6 +96,16 @@
     "file": "mazurelle-cmp-cattg-camille-claudel.html",
     "keep_finess": true
   },
+  "sante-fr-cmp-camille-claudel-bocage-2": {
+    "note": "Vendée, Santé.fr fiche of the Camille Claudel CMP (content date 20 November 2026): 17 rue Védrines, newer than the EPSM Mazurelle page (January 2026, mazurelle-cmp-cattg-camille-claudel) whose 19, rue de Védrines goes to the note. Same phone.",
+    "name": "Fiche « Centre médico-psychologique de psychiatrie adultes Camille Claudel Bocage 2 La Roche-sur-Yon », Santé.fr, novembre 2026",
+    "title": "Santé.fr, CMP adultes Camille Claudel (Bocage 2, La Roche-sur-Yon)",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/la-roche-sur-yon/ch-g-mazurelle-cmp-adultes-bocage-2-camille-claudel-la-roche-sur-yon/centre-medico-psychologique-de-psychiatrie-adultes-camille-claudel-bocage-2-la-roche-sur-yon",
+    "archive_pending": true,
+    "sha256": "50771d27668f50df7ae6dec7fbbb7ef8cb93df468eacc7a0c7ee66a6d362f7e8",
+    "file": "sante-fr-cmp-camille-claudel-bocage-2-2026.html"
+  },
   "mazurelle-clepsydre-2026": {
     "name": "Plaquette « CLEPSYDRE », EPSM de Vendée Georges Mazurelle, janvier 2026",
     "title": "EPSM de Vendée Georges Mazurelle, CLEPSYDRE",

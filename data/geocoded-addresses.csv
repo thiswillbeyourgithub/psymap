@@ -3278,7 +3278,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 85,122 rue de l’estacade 85550 LA BARRE DE MONTS,46.88876,-2.11280,0.83,housenumber,Avenue de l'estacade,85550,La Barre-de-Monts,,85012
 85,"122, avenue de l'Estacade, 85550 La Barre-de-Monts",46.88876,-2.11280,0.96,housenumber,Avenue de l'estacade,85550,La Barre-de-Monts,,85012
 85,"15 rue Emilio Segré, 85300 Challans",46.83635,-1.88285,0.96,housenumber,Rue Emilio Segre,85300,Challans,,85047
-85,"19, rue de Védrines 85000 La Roche-sur-Yon",46.67710,-1.43179,0.89,housenumber,Rue vedrines,85000,La Roche-sur-Yon,,85191
+85,"17 Rue vedrines, 85000 La Roche-sur-Yon",46.67714,-1.43174,0.96,housenumber,Rue vedrines,85000,La Roche-sur-Yon,,85191
 85,"19, rue du Moulin Rouge 85000 La Roche-sur-Yon",46.66612,-1.41825,0.97,housenumber,Rue du moulin rouge,85000,La Roche-sur-Yon,,85191
 85,21 rue Ernest Vignaux 85200 Fontenay-le-Comte,46.46965,-0.81774,0.96,housenumber,Rue ernest vignaux,85200,Fontenay-le-Comte,,85092
 85,"24, rue François Rabelais, 85200 Fontenay-le-Comte",46.46758,-0.81117,0.79,housenumber,Rue rabelais,85200,Fontenay-le-Comte,,85092
