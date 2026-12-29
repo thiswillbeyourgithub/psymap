@@ -2488,7 +2488,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"24, rue des petits Hôtels, 75010 Paris",48.87754,2.35327,0.97,housenumber,Rue des Petits Hôtels,75010,Paris,,75110
 75,"24-26 rue d’Hauteville, 75010 paris",48.87266,2.35027,0.89,housenumber,Rue d'Hauteville,75010,Paris,,75110
 75,"24-26, rue d’Hauteville, 75010 Paris",48.87266,2.35027,0.89,housenumber,Rue d'Hauteville,75010,Paris,,75110
-75,"24A rue des Fossés Saint-Jacques, 75005 Paris",48.84488,2.34454,0.97,housenumber,Rue des Fossés Saint-Jacques,75005,Paris,,75105
 75,"25 Rue Servan, 75011 Paris",48.86029,2.38326,0.98,housenumber,Rue Servan,75011,Paris,,75111
 75,"25, boulevard de l’Hôpital, 75013 Paris",48.84105,2.36368,0.98,housenumber,Boulevard de l'Hôpital,75013,Paris,,75113
 75,"25, rue Charles Fournier, 75013 Paris",48.82522,2.35110,0.90,housenumber,Rue Charles Fourier,75013,Paris,,75113
@@ -2519,7 +2518,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"29, boulevard Bessières, 75017 Paris",48.89736,2.32534,0.98,housenumber,Boulevard Bessières,75017,Paris,,75117
 75,"29, rue Félicien David, 75016 Paris",48.84866,2.27363,0.98,housenumber,Rue Félicien David,75016,Paris,,75116
 75,"29, rue Navarin, 75009 Paris",48.87984,2.33781,0.87,housenumber,Rue de Navarin,75009,Paris,,75109
-75,"29, rue Saint-Didier, 75016 Paris",48.86630,2.28582,0.98,housenumber,Rue Saint-Didier,75116,Paris,,75116
 75,"29, rue du Faubourg Saint-Antoine, 75011 Paris",48.85262,2.37168,0.98,housenumber,Rue du Faubourg Saint-Antoine,75011,Paris,,75111
 75,"3, Cité Angoulême, 75011 Paris",48.86669,2.37473,0.91,housenumber,Cité d'Angoulême,75011,Paris,,75111
 75,"3, avenue Jean Jaurès, 93330 Neuilly-sur-Marne",48.86286,2.54563,0.97,housenumber,Avenue Jean Jaures,93330,Neuilly-sur-Marne,,93050
