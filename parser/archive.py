@@ -102,7 +102,12 @@ def read_log(path: Path) -> list[dict[str, str]]:
 
 
 def write_log(path: Path, rows: list[dict[str, str]]) -> None:
-    """Write the log atomically (a run interrupted mid-write keeps the old one)."""
+    """
+    Write the log atomically (a run interrupted mid-write keeps the old one).
+    A symlinked log (a worktree pointing at the main checkout's) stays a link:
+    the file it points to is the one replaced.
+    """
+    path = path.resolve()
     out = LOG_HEADER + "| " + " | ".join(LOG_COLUMNS) + " |\n|" + "---|" * len(LOG_COLUMNS) + "\n"
     out += "".join("| " + " | ".join(r[c] for c in LOG_COLUMNS) + " |\n" for r in rows)
     tmp = path.with_name(path.name + ".tmp")

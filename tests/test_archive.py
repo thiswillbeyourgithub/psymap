@@ -39,6 +39,17 @@ def test_log_round_trip(tmp_path):
     ]
 
 
+
+def test_write_log_keeps_a_symlink(tmp_path):
+    target = tmp_path / "main" / "pending.local.md"
+    target.parent.mkdir()
+    write_log(target, [])
+    link = tmp_path / "pending.local.md"
+    link.symlink_to(target)
+    rows = sync_log([], {"a": "https://x.fr/a"}, {"a"}, "2026-12-29 01:00")
+    write_log(link, rows)
+    assert link.is_symlink() and read_log(target) == rows
+
 def test_pin_keeps_the_field_order():
     out = pin(ENTRIES["b"], "20261223004012", "b" * 64)
     assert list(out) == ["url", "archive", "pinned", "sha256", "file"]
