@@ -263,6 +263,15 @@ FINESS_SOURCE: dict[str, str] = {
 # 2026) puts it place Saint-Michel, 02 98 96 63 51, more recent than the FHF
 # annuaire and FINESS: "" drops "GHBS CMP CATTP ST MICHEL" (29G12, 4 rue
 # Henri Dunant, 02 98 96 60 00), kept as a note of the fiche row.
+# The Santé.fr fiche of the EMPP du Genevois (December 2026) makes it an adult
+# team of 74G04 at 17 rue du Jura, Ambilly, 04 50 84 53 93, transcribed under
+# 74G04: "" drops "EMPP DU GENEVOIS" (deduced 74I02, 10 rue du Manet,
+# Bonneville, 04 50 95 43 40), kept as a note of the fiche row.
+# The GHRMSA adult psychiatry page (December 2026, more recent than FINESS and
+# Santé.fr) puts the Saint-Louis CATTP with its CMP at 8 rue Saint-Damien (68G06)
+# and the Sierentz CATTP at 35 rue Rogg-Haas (68G07): "" drops "CATTP SAINT-LOUIS
+# - GHRMSA" (19 rue des Fleurs) and "CATTP SIERENTZ - GHRMSA" (28 rue
+# Rogg-Haas), kept as notes of the transcribed rows.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -278,6 +287,9 @@ SECTORS: dict[str, str] = {
     "290024223": "",
     "740013289": "",
     "740015110": "",
+    "740017256": "",
+    "680011178": "",
+    "680020526": "",
     "420012486": "",
     "420012494": "",
     "300016979": "",

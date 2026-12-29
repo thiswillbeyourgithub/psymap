@@ -2092,10 +2092,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 68,"12 rue Brûlée, 68130 Altkirch",47.62084,7.24027,0.96,housenumber,Rue Brulée,68130,Altkirch,,68004
 68,"12 rue brûlée, BP 1001, 68134 Altkirch Cedex",47.62084,7.24027,0.83,housenumber,Rue Brulée,68130,Altkirch,,68004
 68,"13 rue du Rhône, Mulhouse",47.74171,7.33882,0.97,housenumber,Rue du Rhône,68100,Mulhouse,,68224
-68,"19, rue des Fleurs, 68300 Saint-Louis",47.59336,7.55872,0.97,housenumber,Rue des Fleurs,68300,Saint-Louis,,68297
 68,"2, rue de la Sinne, 68100 Mulhouse",47.74360,7.33493,0.97,housenumber,Rue de la Sinne,68100,Mulhouse,,68224
 68,27 rue du 4e Régiment de Spahis Marocains 68250 Rouffach,47.95041,7.29070,0.96,housenumber,Rue du 4e régiment de Spahis Marocains,68250,Rouffach,,68287
-68,"28, rue Rogg Haas, 68510 Sierentz",47.65209,7.45741,0.96,housenumber,Rue Rogg-haas,68510,Sierentz,,68309
 68,3 faubourg de Colmar,47.80905,7.17947,0.97,housenumber,Faubourg de Colmar,68700,Cernay,,68063
 68,35 rue Rogg-Haas 68510 Sierentz,47.65174,7.45854,0.96,housenumber,Rue Rogg-haas,68510,Sierentz,,68309
 68,"46 rue du Stauffen, 68000 Colmar",48.08626,7.33567,0.97,housenumber,Rue du Stauffen,68000,Colmar,,68066
@@ -2289,6 +2287,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 74,127 rue Dominique Cancellieri 74700 Sallanches,45.94057,6.63428,0.97,housenumber,Rue Dominique Cancellieri,74700,Sallanches,,74256
 74,"149, route des Sarves, Metz-Tessy, Annecy",45.92900,6.11440,0.69,street,Route des Sarves,74330,Epagny Metz-Tessy,Metz-Tessy,74112
 74,"16 Rue des Mouettes, 74940 Annecy",45.90959,6.14805,0.97,housenumber,Rue des Mouettes,74940,Annecy,Annecy-le-Vieux,74010
+74,"17 Rue du jura, 74100 Ambilly",46.19782,6.22700,0.96,housenumber,Rue du jura,74100,Ambilly,,74008
 74,2 rue Pierre et Marie Curie 74100 Vétraz-Monthoux,46.18116,6.24851,0.95,housenumber,Rue Pierre et Marie Curie,74100,Vétraz-Monthoux,,74298
 74,"2, rue Claude Debussy, 74100 Ville-la-Grand",46.20275,6.25948,0.91,street,Rue claude debussy,74100,Ville-la-Grand,,74305
 74,"2, rue Pierre et Marie Curie, 74100 Vétraz-Monthoux",46.18116,6.24851,0.95,housenumber,Rue Pierre et Marie Curie,74100,Vétraz-Monthoux,,74298

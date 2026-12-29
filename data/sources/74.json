@@ -380,5 +380,16 @@
     "sha256": "cb2109bc275c8d3fcc277773ed4f28a0bf13ec82a35be6aa782a9dccc42b810f",
     "file": "cglpl-epsm74-2024.pdf",
     "append": true
+  },
+  "sante-fr-empp-genevois-74g04": {
+    "note": "Santé.fr fiche modified 7 December 2026, newer than FINESS (May 2026 extract): the EMPP du Genevois is an adult team of 74G04 at 17 rue du Jura, Ambilly, 04 50 84 53 93; finess_parser.SECTORS drops its FINESS copy (740017256, deduced 74I02, Bonneville, 04 50 95 43 40).",
+    "name": "Fiche « Equipe mobile psychiatrie précarité - secteur genevois français (74g04) », Santé.fr, décembre 2026",
+    "title": "Santé.fr, équipe mobile psychiatrie précarité du Genevois français (74G04)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ambilly/equipe-mobile-psychiatrie-precarite-ambilly-genevois/equipe-mobile-psychiatrie-precarite-secteur-genevois-francais-74g04",
+    "archive_pending": true,
+    "sha256": "b701b2e2fdd9200a8422483d941b1933ee0ae409d095af31f29192440ab9b7df",
+    "file": "sante-fr-empp-genevois-74g04-2026.html",
+    "keep_finess": true
   }
 }

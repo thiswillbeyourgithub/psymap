@@ -64,6 +64,26 @@
     "file": "ghrmsa-psychiatrie-adulte-extra-2026.html",
     "keep_finess": true
   },
+  "sante-fr-ghrmsa-cattp-saint-louis": {
+    "note": "Santé.fr fiche of 30 November 2026, older than the GHRMSA adult psychiatry page (December 2026), which puts the Saint-Louis CATTP with its CMP at 8 rue Saint-Damien: its 19 rue des Fleurs is cited in the note of that row (finess_parser.SECTORS drops FINESS 680011178), no row of its own.",
+    "name": "Fiche « CATTP Saint-Louis » (GHRMSA), Santé.fr, novembre 2026",
+    "title": "Santé.fr, CATTP de Saint-Louis (GHRMSA)",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/saint-louis/ghrmsa-cattp-saint-louis",
+    "archive_pending": true,
+    "sha256": "76b38bd7258c6360868c059b1f5339a6ad235d7689d5772f930019d3de152e5a",
+    "file": "sante-fr-ghrmsa-cattp-saint-louis-2026.html"
+  },
+  "sante-fr-ghrmsa-cattp-sierentz": {
+    "note": "Santé.fr fiche of 30 November 2026, older than the GHRMSA adult psychiatry page (December 2026), which puts the Sierentz CATTP at 35 rue Rogg-Haas: its 28 rue Rogg-Haas is cited in the note of that row (finess_parser.SECTORS drops FINESS 680020526), no row of its own.",
+    "name": "Fiche « CATTP Sierentz » (GHRMSA), Santé.fr, novembre 2026",
+    "title": "Santé.fr, CATTP de Sierentz (GHRMSA)",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/sierentz/ghrmsa-cattp-sierentz",
+    "archive_pending": true,
+    "sha256": "dd1a3c0f933fc5827475041cd882e72834bf596202089754f2adedc921066423",
+    "file": "sante-fr-ghrmsa-cattp-sierentz-2026.html"
+  },
   "ghrmsa-cmp-enfants-3-11": {
     "doc": "ghrmsa-cmp-enfants-3-11: transcribed_cmps.py (Haut-Rhin, web page, keep_finess).",
     "name": "Page « CMP - CATTP 3/11 ans », GHR Mulhouse Sud Alsace, décembre 2026",
