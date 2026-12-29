@@ -1905,20 +1905,21 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 62,"1, place du château d'eau, 62290 Nœux-les-Mines",50.46461,2.67430,0.96,housenumber,Place du Château d'Eau,62290,Nœux-les-Mines,,62617
 62,"1, rue des remparts, 62190 Lillers",50.56214,2.48109,0.96,housenumber,Rue des Remparts,62190,Lillers,,62516
 62,"11, rue de Valmy, 62100 Calais",50.94705,1.86196,0.97,housenumber,Rue de Valmy,62100,Calais,,62193
-62,"120, rue Carnot, 62480 Le Portel",50.70889,1.57902,0.97,housenumber,Rue Carnot,62480,Le Portel,,62667
+62,"120 Rue Carnot, 62480 Le Portel",50.70889,1.57902,0.97,housenumber,Rue Carnot,62480,Le Portel,,62667
 62,"140 chemin départemental 191 BP 70008, 62180 Rang-du-Fliers",50.41595,1.66268,0.95,housenumber,Chemin Departemental 191,62180,Rang-du-Fliers,,62688
 62,"145, rue Salengro, 62110 Hénin-Beaumont",50.41818,2.95103,0.84,housenumber,Rue Roger Salengro,62110,Hénin-Beaumont,,62427
 62,"147, rue Buridan, 62400 Béthune",50.52847,2.63223,0.83,housenumber,Rue Jean Buridan,62400,Béthune,,62119
-62,"163, rue du chemin vert, 62200 Boulogne-sur-Mer",50.73529,1.60805,0.98,housenumber,Rue du Chemin Vert,62200,Boulogne-sur-Mer,,62160
+62,"163 Rue du chemin vert, 62200 Boulogne-sur-Mer",50.73529,1.60805,0.98,housenumber,Rue du Chemin Vert,62200,Boulogne-sur-Mer,,62160
 62,"17 Rue Gabriel Péri, 62600 Berck",50.40661,1.56817,0.96,housenumber,Rue Gabriel Péri,62600,Berck,,62108
 62,"177 rue de Bretagne, 62700 Bruay-la-Buissière",50.47739,2.55589,0.97,housenumber,Rue de Bretagne,62700,Bruay-la-Buissière,Bruay-en-Artois,62178
-62,"18, rue Maquétra, 62280 Saint-Martin-Boulogne",50.72695,1.62198,0.91,housenumber,Rue de Maquetra,62280,Saint-Martin-Boulogne,,62758
 62,"195, boulevard Basly, 62400 Béthune",50.53987,2.62879,0.57,housenumber,Rue Emile Basly,62400,Béthune,,62119
 62,"2 Route de Widehem, 62176 Camiers",50.56813,1.61736,0.96,housenumber,Route de Widehem,62176,Camiers,,62201
+62,"2 Rue Claude, 62240 Desvres",50.66758,1.84009,0.95,housenumber,Rue Claude,62240,Desvres,,62268
 62,"2, rue Pasteur, 62260 Auchel",50.50513,2.46986,0.96,housenumber,Rue Pasteur,62260,Auchel,,62048
 62,"2, rue des remparts, 62190 Lillers",50.56317,2.48004,0.90,street,Rue des Remparts,62190,Lillers,,62516
 62,"20 rue de Busnes, 62350 Saint-Venant",50.61693,2.53822,0.96,housenumber,Rue de Busnes,62350,Saint-Venant,,62770
 62,"20 rue de Sailly, 62290 Nœux-les-Mines",50.48190,2.66739,0.89,street,Rue de Sailly,62290,Nœux-les-Mines,,62617
+62,"24 Rue de Beaurepaire, 62200 Boulogne-sur-Mer",50.72996,1.61075,0.91,housenumber,Rue Beaurepaire,62200,Boulogne-sur-Mer,,62160
 62,"25 Rue du 19 mars 1962, 62770 Auchy-les-Hesdin",50.40192,2.09889,0.95,housenumber,Rue du 19 Mars 1962,62770,Auchy-lès-Hesdin,,62050
 62,"3 rue de l'arsenal, 62500 Saint-Omer",50.75167,2.26664,0.96,housenumber,Rue de l’Arsenal,62500,Saint-Omer,,62765
 62,"3, place Navarin, 62200 Boulogne-sur-Mer",50.72720,1.60682,0.92,street,Place Navarin,62200,Boulogne-sur-Mer,,62160
@@ -1949,7 +1950,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 62,"Espace Louise Weiss, 100 rue Auguste Dumand, 62000 Arras",50.29651,2.75402,0.85,street,Rue Auguste Dumand,62000,Arras,,62041
 62,"Grande rue du petit Courgain, à Calais",50.95823,1.88862,0.93,street,Grande Rue du Petit Courgain,62100,Calais,,62193
 62,"Polyclinique de Riaumont – Entrée consultations – Porte 2 – Rue Carnot, 62800 Liévin",50.41465,2.78329,0.73,street,Rue Carnot,62800,Liévin,,62510
-62,"Rue Claude, 62240 Desvres",50.66760,1.84022,0.95,street,Rue Claude,62240,Desvres,,62268
 62,"Rue Florent Évrard, 62220 Carvin",50.48555,2.94704,0.97,street,Rue Florent Evrard,62220,Carvin,,62215
 62,"Rue d'Hesdin, 62130 Gauchin-Verloingt",50.37825,2.32306,0.94,street,Rue d'Hesdin,62130,Gauchin-Verloingt,,62367
 62,"rue d'Hesdin, 62130 Gauchin-Verloingt",50.37825,2.32306,0.94,street,Rue d'Hesdin,62130,Gauchin-Verloingt,,62367

@@ -71,6 +71,7 @@ F2RSM_OVERRIDDEN = {
     "59I09": "chvalenciennes-cmp-enfants-2026",
     "59I10": "chdenain-livret-2026",
     "62G01": "ch-calais-cmp-adultes",
+    "62I02": "epsm-camiers-cmp-2026",
     "62I03": "ghtpsy-cmp-saint-omer-62i03-2026",
     "62I04": "ghtpsy-cmp-dolto-62i04-2025",
     "62I05": "ch-lens-pedopsychiatrie-2026",
