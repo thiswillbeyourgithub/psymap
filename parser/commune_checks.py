@@ -26,9 +26,9 @@ agree against it (commune_follow):
   (the arrêté for the child sectors of Valenciennes, the map for the adult
   ones of Cambrai, which the arrêté lists under one): more precise, neither
   confirmed nor in disagreement, as in issues.anap_mismatches;
-- at least two documents, or one flagged "decisive", agree on another
-  sector: the commune takes it beforehand (commune_follow), and they
-  confirm it.
+- at least two documents, or one flagged "decisive" and newer than the
+  reference, agree on another sector: the commune takes it beforehand
+  (commune_follow), and they confirm it.
 
 A row listing the communes of a hospital, not of its sectors
 (commune_documents.HOSPITAL_SEP, "34G01+34G02"), checks weakly: a commune

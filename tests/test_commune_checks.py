@@ -17,8 +17,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
 from commune_checks import SHOWN, cross_check, fill_absent, spell_names  # noqa: E402
 from commune_documents import COMMUNE_TOOLS, EXCLUDED, CheckRow, code_sectors, place, read_check_rows, read_commune_tools, transcribed_docs  # noqa: E402
-from commune_follow import decisive_keys, follow, follow_documents, follow_issues  # noqa: E402
+from anap_parser import ANAP_SECTORS_YEAR  # noqa: E402
+from commune_follow import decisive_keys, follow, follow_documents, follow_issues, reference_year  # noqa: E402
 from communes import normalize_name  # noqa: E402
+from coverage import edition_year  # noqa: E402
+from guides import GUIDES  # noqa: E402
 from paths import COMMUNE_TOOL_TABLES_FILE, COMMUNE_TOOLS_DIR, commune_tool_file  # noqa: E402
 from pdf_sources import PDF_SOURCES, dump_sources, read_source_file, source_path  # noqa: E402
 from street_tables import read_table  # noqa: E402
@@ -224,14 +227,15 @@ def test_follow_decisive_document() -> None:
     entries = [{"insee": "72003", "name": "Aillières-Beauvoir", "d": "72", "g": "anap", "streets": False,
                 "parts": [{"label": "Aillières-Beauvoir", "part": "", "a": "72G02", "c": "72I01", "page": "72003"}]}]
     sarthe = {"epsm72": {"72003": {"a": [("72G05", 8)]}}}
-    decisive = decisive_keys({"epsm72": {"decisive": True}, "ars": {}})
+    guides = {"epsm72": {"name": "livret EPSM", "edition": "2026"}}
+    decisive = decisive_keys({"epsm72": guides["epsm72"] | {"decisive": True}, "ars": {}})
     assert follow_documents(entries=entries, docs=sarthe, sectors=sectors) == []
-    assert follow_documents(entries=entries, docs=sarthe | {"ars": {"72003": {"a": [("72G02", 1)]}}}, sectors=sectors, decisive=decisive) == []
-    [f] = follow_documents(entries=entries, docs=sarthe, sectors=sectors, decisive=decisive)
+    assert follow_documents(entries=entries, docs=sarthe | {"ars": {"72003": {"a": [("72G02", 1)]}}}, sectors=sectors, decisive=decisive, guides=guides) == []
+    [f] = follow_documents(entries=entries, docs=sarthe, sectors=sectors, decisive=decisive, guides=guides)
     assert (f.old, f.new, f.src) == ("72G02", "72G05", [("epsm72", 8)])
     # Decisive for other departments only, it does not move a commune of the 72.
-    assert follow_documents(entries=entries, docs=sarthe, sectors=sectors, decisive=decisive_keys({"epsm72": {"decisive": ["07", "26"]}})) == []
-    [i] = follow_issues(followed=[f], guides={"epsm72": {"name": "livret EPSM"}})
+    assert follow_documents(entries=entries, docs=sarthe, sectors=sectors, decisive=decisive_keys({"epsm72": guides["epsm72"] | {"decisive": ["07", "26"]}}), guides=guides) == []
+    [i] = follow_issues(followed=[f], guides=guides)
     assert "mais « livret EPSM » donne 72G05" in i["text"]
 
 
@@ -256,6 +260,26 @@ def test_follow_guide_commune() -> None:
     for key, doc in docs.items():
         assert cross_check(entries=entries, key=key, doc=doc, guides=guides, partial=True) == []
     assert entries[0]["chk"] == [["c", "ch-plaisir-carte-ij-2025", 1], ["c", "ch-plaisir-cmpe-guyancourt", 0]]
+
+
+def test_follow_decisive_newer_than_reference() -> None:
+    """A decisive document only wins over an older reference: the 2024 ARS
+    Île-de-France polygons move Gagny (93G16 in the 2022 Seine-Saint-Denis
+    guide) to 93G09, not Mantes-la-Jolie (78G01 in the 2026 Yvelines guide)
+    to 78G02; the 2019 CH du Rouvray table wins over the ANAP map (about
+    2018), every decisive source being newer than it."""
+    sectors = {"93G09": {"st": [{"n": "CMP"}]}, "78G02": {"st": [{"n": "CMP"}]}}
+    commune = lambda insee, name, a, page: {"insee": insee, "name": name, "d": insee[:2], "streets": False, "parts": [{"label": name, "part": "", "a": a, "c": "", "page": page}]}  # noqa: E731
+    entries = [commune("93032", "Gagny", "93G16", 219), commune("78361", "Mantes-la-Jolie", "78G01", 106)]
+    docs = {"ars-idf-adultes": {"93032": {"a": [("93G09", "93032")]}, "78361": {"a": [("78G02", "78361")]}}}
+    guides = {"93": GUIDES["93"], "78": GUIDES["78"], "ars-idf-adultes": COMMUNE_TOOLS["ars-idf-adultes"]}
+    decisive = decisive_keys({k: COMMUNE_TOOLS[k] for k in ("ars-idf-adultes", "ars-idf-ij")})
+    [f] = follow_documents(entries=entries, docs=docs, sectors=sectors, decisive=decisive, guides=guides)
+    assert (f.name, f.old, f.new, f.ref) == ("Gagny", "93G16", "93G09", "93")
+    flagged = decisive_keys(PDF_SOURCES | COMMUNE_TOOLS)
+    assert "ch-rouvray-secteurs-communes-2019" in flagged and {"ars-idf-adultes", "ars-idf-ij"} <= flagged.keys()
+    assert reference_year("anap", {}) == ANAP_SECTORS_YEAR == 2018
+    assert all(edition_year((PDF_SOURCES | COMMUNE_TOOLS)[k]) > ANAP_SECTORS_YEAR for k in flagged)
 
 
 def test_spell_names() -> None:

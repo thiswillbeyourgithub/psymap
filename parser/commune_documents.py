@@ -81,8 +81,8 @@ def read_commune_tools(directory: Path = COMMUNE_TOOLS_DIR, tables: Path = COMMU
     the postcode when the bare name is a commune elsewhere, None for one
     that left the departments), "depts" the departments of its communes and
     "partial" whether it covers only part of them, "decisive" whether it
-    alone moves a commune off its ANAP sector (true, or the departments where
-    it does: pdf_sources, commune_follow).
+    alone moves a commune off the sector of an older reference (true, or
+    the departments where it does: pdf_sources, commune_follow).
     The edition is the date
     of the tool's page. A "coded" tool (an ARS GIS layer,
     fetch_ars_communes.py, whose "layer" names the INSEE, name and sector

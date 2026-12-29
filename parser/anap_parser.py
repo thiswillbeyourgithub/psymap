@@ -86,6 +86,12 @@ ANAP_SOURCE: dict[str, str] = {
     "sha256": "d5bc0ee0ae5cab5553a797d7500005a8436aa8cf492545f6d63d33c59e3f5517",
 }
 
+# Year of the sectorisation the map shows, older than its "edition": the
+# sectors the hospitals reported around 2018, the Calvados re-zoned in 2019
+# still on the old ones. A decisive document wins over the map only when
+# newer (commune_follow.follow_documents).
+ANAP_SECTORS_YEAR = 2018
+
 # Keys of ANAP_SOURCE copied into the data file (the hash is build-only).
 # The other sources with a link template (FINESS, BAN, street and commune
 # tools) share them; "archive" is the ANAP map's own.

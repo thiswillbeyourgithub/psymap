@@ -3,13 +3,14 @@ Official documents over the ANAP map: a commune takes the sector its
 documents agree on against the map, or against the Psycom guide of its
 department in Île-de-France (its reference, commune_checks.reference).
 
-The map dates from about 2018 and some departments were re-zoned since.
-When at least two documents (keys of "guides") give the same other sector
-at sector level, or one "decisive" document does (a recent sectorisation
-of the designated hospital or the ARS, flagged "decisive": true in its
-data/sources or data/commune-tools entry), none gives the map's or a third
-one, the commune is in
-one part and the sector has a CMP, the commune takes that sector
+The map dates from about 2018 (anap_parser.ANAP_SECTORS_YEAR) and some
+departments were re-zoned since. When at least two documents (keys of
+"guides") give the same other sector at sector level, or one "decisive"
+document newer than the reference does (a recent sectorisation of the
+designated hospital or the ARS, flagged "decisive": true in its
+data/sources or data/commune-tools entry), none gives the reference's or
+a third one, the commune is in one part and the sector has a CMP, the
+commune takes that sector
 (follow_documents, follow), the documents confirm it (commune_checks.cross_check,
 run after), and one "mismatch" issue per old and new sector says so
 (follow_issues; 112 child sectors of the Calvados re-zoned by the EPSM
@@ -24,9 +25,10 @@ from dataclasses import dataclass
 
 from loguru import logger
 
+from anap_parser import ANAP_SECTORS_YEAR
 from commune_checks import reference, reference_page, reference_source, retained_text, spell_names
 from commune_documents import HOSPITAL_SEP, code_sectors
-from coverage import has_cmp
+from coverage import edition_year, has_cmp
 from issues import base_codes, make_issue
 from llm_pages import KIND_LABELS
 
@@ -68,7 +70,8 @@ class Followed:
 
 
 def follow_documents(
-    *, entries: list[dict], docs: dict[str, dict[str, dict[str, list[tuple]]]], sectors: dict[str, dict], decisive: dict[str, frozenset[str] | None] | None = None,
+    *, entries: list[dict], docs: dict[str, dict[str, dict[str, list[tuple]]]], sectors: dict[str, dict],
+    decisive: dict[str, frozenset[str] | None] | None = None, guides: dict[str, dict] | None = None,
 ) -> list[Followed]:
     """
     The ages of the communes whose official documents agree on another
@@ -80,8 +83,9 @@ def follow_documents(
     of `docs`, two documents of one hospital count as two) give the same
     other sector at sector level, and none gives the map's one or a third
     one, the documents win, as anap_parser.RENUMBERED does for 62I02. One
-    document of `decisive` is enough, in the departments it is decisive for.
-    Only a
+    document of `decisive` is enough, in the departments it is decisive for,
+    against a reference of an older year (reference_year: a 2024 ARS layer
+    wins over the 2021 Paris guide, not over the 2026 Yvelines one). Only a
     commune of one part (no street table, no former commune in another
     sector) is followed, to a sector with a CMP (coverage.has_cmp). A
     hospital-level row (HOSPITAL_SEP) never counts for the new sector, but
@@ -98,11 +102,14 @@ def follow_documents(
 
     One document is not enough, and one giving the map's sector blocks:
 
-    >>> follow_documents(entries=entries, docs={"caen-2019": two["caen-2019"]}, sectors=sectors)
+    >>> caen = {"caen-2019": two["caen-2019"]}
+    >>> follow_documents(entries=entries, docs=caen, sectors=sectors)
     []
-    >>> len(follow_documents(entries=entries, docs={"caen-2019": two["caen-2019"]}, sectors=sectors, decisive={"caen-2019": None}))
+    >>> len(follow_documents(entries=entries, docs=caen, sectors=sectors, decisive={"caen-2019": None}, guides={"caen-2019": {"edition": "2019"}}))
     1
-    >>> follow_documents(entries=entries, docs={"caen-2019": two["caen-2019"]}, sectors=sectors, decisive={"caen-2019": frozenset({"50"})})
+    >>> follow_documents(entries=entries, docs=caen, sectors=sectors, decisive={"caen-2019": frozenset({"50"})}, guides={"caen-2019": {"edition": "2019"}})
+    []
+    >>> follow_documents(entries=entries, docs=caen, sectors=sectors, decisive={"caen-2019": None}, guides={"caen-2019": {"edition": "2015"}})
     []
     >>> follow_documents(entries=entries, docs=two | {"ars": {"14009": {"a": [("14G02", 0)]}}}, sectors=sectors)
     []
@@ -128,6 +135,9 @@ def follow_documents(
     decisive : dict[str, frozenset[str] | None] | None
         Keys of `docs` that win alone -> their departments, None for all
         (decisive_keys).
+    guides : dict[str, dict] | None
+        Sources of the data file, for the editions of the decisive
+        documents and of the Psycom guides (reference_year).
 
     Returns
     -------
@@ -135,12 +145,14 @@ def follow_documents(
         The changes, in entry order.
     """
     out = []
-    decisive = decisive or {}
+    decisive, guides = decisive or {}, guides or {}
+    years = {key: edition_year(guides.get(key, {})) for key in decisive}
     for e in entries:
-        alone = {key for key, depts in decisive.items() if depts is None or e["d"] in depts}
         ref = reference(e)
         if ref not in ("anap", e["d"]) or e.get("streets") or len(e["parts"]) != 1:
             continue
+        older = reference_year(ref, guides)
+        alone = {key for key, depts in decisive.items() if (depts is None or e["d"] in depts) and years[key] and older and years[key] > older}
         part = e["parts"][0]
         for kind in KIND_LABELS:
             old = part.get(kind)
@@ -160,17 +172,40 @@ def follow_documents(
     return out
 
 
+def reference_year(ref: str, guides: dict[str, dict]) -> int | None:
+    """
+    Year of a commune's reference (commune_checks.reference), which only a
+    newer decisive document overrides: the sectorisation the ANAP map shows
+    (anap_parser.ANAP_SECTORS_YEAR, not its edition), the edition of a
+    Psycom guide.
+
+    >>> reference_year("anap", {}), reference_year("75", {"75": {"edition": "2021"}})
+    (2018, 2021)
+    """
+    return ANAP_SECTORS_YEAR if ref == "anap" else edition_year(guides.get(ref, {}))
+
+
 def decisive_keys(sources: dict[str, dict]) -> dict[str, frozenset[str] | None]:
     """
     The keys of the sources (data/sources and data/commune-tools entries)
     flagged "decisive", which follow_documents follows alone: true for all
     their communes, or a list of departments (a tool of several hospitals,
-    decisive only where its hospital is the designated one).
+    decisive only where its hospital is the designated one). Each needs the
+    year it was published, compared with the reference's (reference_year):
+    the date an undated page was read (« consultée en ... ») is none.
 
-    >>> decisive_keys({"epsm72-2026": {"decisive": True}, "ahsm": {"decisive": ["07"]}, "ars": {}})
+    >>> decisive_keys({"epsm72-2026": {"decisive": True, "edition": "2026"}, "ahsm": {"decisive": ["07"], "edition": "2025"}, "ars": {}})
     {'epsm72-2026': None, 'ahsm': frozenset({'07'})}
+    >>> decisive_keys({"tool": {"decisive": True, "edition": "consultée en décembre 2026"}, "map": {"decisive": True}})
+    Traceback (most recent call last):
+    ...
+    ValueError: decisive sources without a publication year: ['tool', 'map']
     """
-    return {k: None if v["decisive"] is True else frozenset(v["decisive"]) for k, v in sources.items() if v.get("decisive")}
+    flagged = {k: v for k, v in sources.items() if v.get("decisive")}
+    undated = [k for k, v in flagged.items() if not edition_year(v) or v["edition"].startswith("consultée")]
+    if undated:
+        raise ValueError(f"decisive sources without a publication year: {undated}")
+    return {k: None if v["decisive"] is True else frozenset(v["decisive"]) for k, v in flagged.items()}
 
 
 def follow(*, entries: list[dict], followed: list[Followed]) -> None:

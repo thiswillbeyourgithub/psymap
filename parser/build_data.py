@@ -212,7 +212,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.900.0"
+__version__ = "0.901.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -453,10 +453,10 @@ def build() -> None:
         for insee, kinds in doc.items():
             for kind, rows in kinds.items():
                 docs.setdefault(key, {}).setdefault(insee, {}).setdefault(kind, []).extend(rows)
-    # Where two of them, or a decisive one, agree on another sector than the
-    # map's, the commune takes it, before the cross-check, which then
-    # confirms it with them.
-    followed = follow_documents(entries=table.entries, docs=docs, sectors=sectors, decisive=decisive_keys(PDF_SOURCES | COMMUNE_TOOLS))
+    # Where two of them, or a decisive one newer than the reference, agree
+    # on another sector than the reference's, the commune takes it, before
+    # the cross-check, which then confirms it with them.
+    followed = follow_documents(entries=table.entries, docs=docs, sectors=sectors, decisive=decisive_keys(PDF_SOURCES | COMMUNE_TOOLS), guides=guides)
     follow(entries=table.entries, followed=followed)
     issues += follow_issues(followed=followed, guides=guides)
     for key, doc, partial in checks:

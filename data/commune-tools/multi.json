@@ -669,7 +669,7 @@
     }
   },
   "ars-idf-adultes": {
-    "note": "edition: « Source : ARS-IDF 2024 » (abstract of the layers in the WFS GetCapabilities and attribution of the viewer). at: \"{}\" is the commune's INSEE code, stored as the check's page. cmps: « 93G10-A » is 93G10. No Paris code (« 75G01-02 », the paired sectors of data.jsonl) reaches the file: Paris is one commune, split between all of them.",
+    "note": "edition: « Source : ARS-IDF 2024 » (abstract of the layers in the WFS GetCapabilities and attribution of the viewer). at: \"{}\" is the commune's INSEE code, stored as the check's page. cmps: « 93G10-A » is 93G10. No Paris code (« 75G01-02 », the paired sectors of data.jsonl) reaches the file: Paris is one commune, split between all of them. decisive: A 2024 ARS sectorisation, it wins over the Psycom guides of an older edition (Paris 2021, Hauts-de-Seine and Val-de-Marne 2018, Seine-Saint-Denis 2022), the guide's sector staying shown, not over those of 2025 and 2026 (Seine-et-Marne, Yvelines, Essonne, Val-d'Oise).",
     "name": "sectorisation psychiatrique adulte de l'ARS Île-de-France",
     "title": "ARS Île-de-France (Santégraphie)",
     "edition": "2024",
@@ -689,6 +689,7 @@
       "95"
     ],
     "partial": false,
+    "decisive": true,
     "renames": {},
     "coded": true,
     "layer": {
@@ -701,7 +702,7 @@
     }
   },
   "ars-idf-ij": {
-    "note": "edition: « Source : ARS-IDF 2024 » (abstract of the layers in the WFS GetCapabilities and attribution of the viewer). at: \"{}\" is the commune's INSEE code, stored as the check's page. cmps: The layer's codes are those of the guides.",
+    "note": "edition: « Source : ARS-IDF 2024 » (abstract of the layers in the WFS GetCapabilities and attribution of the viewer). at: \"{}\" is the commune's INSEE code, stored as the check's page. cmps: The layer's codes are those of the guides. decisive: A 2024 ARS sectorisation, it wins over the Psycom guides of an older edition (Paris 2021, Hauts-de-Seine and Val-de-Marne 2018, Seine-Saint-Denis 2022), the guide's sector staying shown, not over those of 2025 and 2026 (Seine-et-Marne, Yvelines, Essonne, Val-d'Oise).",
     "name": "sectorisation psychiatrique infanto-juvénile de l'ARS Île-de-France",
     "title": "ARS Île-de-France (Santégraphie)",
     "edition": "2024",
@@ -721,6 +722,7 @@
       "95"
     ],
     "partial": false,
+    "decisive": true,
     "renames": {},
     "coded": true,
     "layer": {

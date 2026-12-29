@@ -81,8 +81,10 @@ saying « lu sur la carte ».
 
 A recent sectorisation of the designated hospital or the ARS (under ten
 years old) has "decisive": true: its commune-checks.csv rows alone move a
-commune away from its ANAP sector (commune_follow.follow_documents), the
-map's sector staying shown in a "mismatch" issue. A commune tool
+commune away from the sector of its reference, the ANAP map or the Psycom
+guide, when it was published in a later year (commune_follow.follow_documents:
+its "edition" is the date it was put online when later than the printed
+one), the reference's sector staying shown in a "mismatch" issue. A commune tool
 (commune_documents.read_commune_tools) takes the same flag, or the list of
 the departments where its hospital is the designated one.
 """
