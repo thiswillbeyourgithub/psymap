@@ -155,5 +155,15 @@
     "archive_pending": true,
     "sha256": "be38bbaf78baac1d5338c5a8c6ba3c1edc7c264e2102f4f6fb5d2c234d5b74d1",
     "file": "chbd-geronto-chabre-2026.html"
+  },
+  "chbd-cac-relais-gap": {
+    "note": "CH Buëch-Durance page of the CAC Le Relais, the adult CMP of Gap (69 rue Carnot, 06 83 84 75 83), sector 05G01 by its commune; newer than FINESS (5 rue du Capitaine de Bresson).",
+    "name": "CH Buëch-Durance",
+    "title": "Centre d'accueil et de consultations (CAC) Le Relais, Gap",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chbd-laragne.fr/offre-soin-laragne/psychiatrie-adulte/centre-accueil-consultations-cac-relais-gap",
+    "archive_pending": true,
+    "sha256": "fa369c3fd6e762c872a8291c2368f96f66c886ddec157ee9c65f616e1708d558",
+    "file": "chbd-cac-relais-gap-2026.html"
   }
 }

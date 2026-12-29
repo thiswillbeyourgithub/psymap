@@ -41,5 +41,15 @@
     "pinned": "archive",
     "sha256": "6f1a234074172ddb75478717e31776ccffe210564b63cd80bbb74d1965064d0a",
     "file": "ptsm58-2019.pdf"
+  },
+  "ch-decize-rapport-activite-2024": {
+    "note": "Activity report 2024 of the CH de Decize, put online July 2025: the CMP of Decize moved to 74 route de Moulins on 27/03/2024.",
+    "name": "CH de Decize",
+    "title": "Rapport d'activité 2024",
+    "edition": "juillet 2025",
+    "url": "https://www.ch-decize.com/sites/default/files/media/2025-07/rapport_dactivite_-_2024_-_vf_compressed.pdf",
+    "archive_pending": true,
+    "sha256": "4ba4d2dea0a577f133393d38ba577ba88361501c3d75ce2ea6cb281bb8b1da0c",
+    "file": "ch-decize-rapport-activite-2024-2026.pdf"
   }
 }

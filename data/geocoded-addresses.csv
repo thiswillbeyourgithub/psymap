@@ -128,8 +128,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 05,"26, rue Villarobert, 05000 Gap",44.57211,6.08723,0.88,housenumber,Rue de Villarobert,05000,Gap,Gap,05061
 05,"33 Avenue Commandant Dumont, 05000 Gap",44.56544,6.08352,0.97,housenumber,Avenue Commandant Dumont,05000,Gap,Gap,05061
 05,"33, avenue du Commandant Dumont, 05000 Gap",44.56544,6.08352,0.90,housenumber,Avenue Commandant Dumont,05000,Gap,Gap,05061
-05,"5, rue du Capitaine de Bresson, 05000 Gap",44.55935,6.08278,0.89,housenumber,Rue Capitaine de Bresson,05000,Gap,Gap,05061
 05,"58 Rue de la Liberté, 05200 Embrun",44.56336,6.49395,0.88,street,Rue de la Liberté,05200,Embrun,,05046
+05,69 rue Carnot - 05000 Gap,44.55691,6.07841,0.97,housenumber,Rue Carnot,05000,Gap,Gap,05061
 05,"7 rue de la Tuilerie, 05400 Veynes",44.53536,5.83106,0.95,housenumber,Rue de la Tuilerie,05400,Veynes,,05179
 05,"8 rue Pierre et Marie Curie, 05200 Embrun",44.56133,6.49272,0.95,housenumber,Rue Pierre et Marie Curie,05200,Embrun,,05046
 05,"Avenue Emile Didier, 05000 Gap",44.56532,6.09209,0.97,street,Avenue Emile Didier,05000,Gap,Gap,05061
@@ -811,6 +811,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 2A,"Res les Mimosas Bat B, Sagone, 20118 Coggia",42.12062,8.76027,0.34,locality,,20118,Coggia,,2A090
 2A,"Res les jardins de bodiccione batc c, 20090 Ajaccio",41.94315,8.74303,0.56,street,Résidence les Jardins d’Ajaccio,20090,Ajaccio,,2A004
 2A,"Route de St Antoine, BP 85, 20176 Ajaccio Cedex",41.92489,8.71187,0.79,street,Route de St Antoine,20000,Ajaccio,,2A004
+2A,"Route d’Arca, 20137 Porto-Vecchio",41.57147,9.22505,0.66,street,Traversa d'Arca,20137,Porto-Vecchio,,2A247
 2A,Rue Vincentello d'Istria 20137 Porto-Vecchio,41.60016,9.27147,0.67,street,Carrughju Vincetellu D'Istria,20137,Porto-Vecchio,,2A247
 2A,Résidence les Mimosas Bât B 20118 Sagone,,,0.00,,,,,,
 2A,Strada di Mazzetta 20137 Porto-Vecchio,41.57904,9.27519,0.96,street,Strada di Mazzetta,20137,Porto-Vecchio,,2A247
@@ -819,7 +820,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 2A,chemin de Trabacchina 20090 Ajaccio,41.94465,8.75122,0.86,street,Chemin de Trabacchino,20090,Ajaccio,,2A004
 2A,"chemin de Trabacchina, Batiment B, 20090 Ajaccio",41.94465,8.75122,0.86,street,Chemin de Trabacchino,20090,Ajaccio,,2A004
 2A,"les Jardins de Bodiccione Bat C, 20090 Ajaccio",41.94315,8.74303,0.53,street,Résidence les Jardins d’Ajaccio,20090,Ajaccio,,2A004
-2A,"route d'Arca, Res. Sampiero, 20137 Porto-Vecchio",41.57147,9.22505,0.56,street,Traversa d'Arca,20137,Porto-Vecchio,,2A247
 2A,"rue Jacques Gavini, 20090 Ajaccio",41.93372,8.74177,0.51,street,Rue des Joncs,20090,Ajaccio,,2A004
 2A,"rue Vincentellu d Istria, 20137 Porto-Vecchio",41.60016,9.27147,0.73,street,Carrughju Vincetellu D'Istria,20137,Porto-Vecchio,,2A247
 2B,"15 Avenue Jean Zuccarelli, 20200 BASTIA",42.70343,9.44290,0.96,housenumber,Avenue Jean Zuccarelli,20200,Bastia,,2B033
@@ -1461,6 +1461,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 48,"25, rue du Barry, 48200 Saint-Chély-d'Apcher",44.80407,3.27560,0.96,housenumber,Rue du Barry,48200,Saint-Chély-d'Apcher,,48140
 48,"28, boulevard de Chambrun, 48100 Marvejols",44.55391,3.29248,0.96,housenumber,Boulevard de Chambrun,48100,Marvejols,,48092
 48,"3, avenue Nelson Mandela, 48000 Mende",44.52432,3.49064,0.96,housenumber,Avenue Nelson Mandela,48000,Mende,,48095
+48,"3, rue Pierre Grasset 48300 Langogne",44.72859,3.85768,0.96,housenumber,Rue Pierre Grasset,48300,Langogne,,48080
 48,"4, place Charles de Gaulle, 48000 Mende",44.51819,3.50119,0.96,housenumber,Place Charles de Gaulle,48000,Mende,,48095
 48,"6 Avenue Nelson Mandela, 48000 Mende",44.52449,3.49096,0.96,housenumber,Avenue Nelson Mandela,48000,Mende,,48095
 48,"6, avenue Nelson Mandela, 48000 Mende",44.52449,3.49096,0.96,housenumber,Avenue Nelson Mandela,48000,Mende,,48095
@@ -1635,6 +1636,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 54,"Hôpital d’Enfants de Brabois, 8 Rue du Morvan, 54500 Vandœuvre-lès-Nancy",48.64752,6.15310,0.97,housenumber,Rue du Morvan,54500,Vandœuvre-lès-Nancy,,54547
 54,"Quartier des vignottes, 54150 Briey",49.26948,5.92012,0.55,street,Quartier de la Fenotte,54150,Val de Briey,Mance,54099
 54,"Rue de la Bannie, 54350 Mont-Saint-Martin",49.53811,5.77802,0.96,street,Rue de la Bannie,54350,Mont-Saint-Martin,,54382
+55,"1 Boulevard d’Argonne, 55000 Bar-le-Duc",48.78486,5.16500,0.96,housenumber,Boulevard d'Argonne,55000,Bar-le-Duc,,55029
 55,12 Place Saint Nicolas Verdun,49.15672,5.38181,0.96,housenumber,Place Saint Nicolas,55100,Verdun,,55545
 55,"15 Rue André Theuriet, Stenay",49.49240,5.18651,0.95,housenumber,Rue André Theuriet,55700,Stenay,,55502
 55,18 rue d'Anthouard - Verdun,49.15706,5.38348,0.96,housenumber,Rue d’Anthouard,55100,Verdun,,55545
@@ -1644,7 +1646,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 55,"3 rue Morguesson, 55300 Saint-Mihiel",48.89058,5.53886,0.96,housenumber,Rue Morguesson,55300,Saint-Mihiel,,55463
 55,36 route de Bar à Fains-Véel,48.78996,5.13277,0.70,housenumber,Rue de Bar,55000,Fains-Véel,,55186
 55,36 rue de Bar Fains-Véel,48.78996,5.13277,0.95,housenumber,Rue de Bar,55000,Fains-Véel,,55186
-55,5 rue de Grimonbois Bar-le-Duc,48.77342,5.17535,0.96,housenumber,Rue de Grimonbois,55000,Bar-le-Duc,,55029
 55,6 rue de Saint-Mihiel,48.77079,5.16824,0.97,housenumber,Rue de Saint-mihiel,55000,Bar-le-Duc,,55029
 55,"72 rue Saint Sauveur, Verdun",49.15536,5.38915,0.97,housenumber,Rue Saint Sauveur,55100,Verdun,,55545
 55,95 rue Leroux Ligny en Barrois,48.69087,5.31891,0.96,housenumber,Rue Leroux,55500,Ligny-en-Barrois,,55291

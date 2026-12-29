@@ -77,5 +77,15 @@
     "pinned": "archive",
     "sha256": "c9fdc31c3614eedc9d0cf5f441901bee418771ffb053065c9ba3a72bbd19f4a6",
     "file": "cglpl-ch-chateauroux-2022.pdf"
+  },
+  "ch-chateauroux-flyer-cmp-2019": {
+    "note": "Indre, 36G02-36G03: CH Châteauroux-Le Blanc flyer of the adult CMPs, September 2019, older phones kept as notes (finess-notes.csv).",
+    "name": "CH de Châteauroux-Le Blanc",
+    "title": "Flyer des CMP adultes (CMPDP et antennes)",
+    "edition": "septembre 2019",
+    "url": "https://www.ch-chateauroux-leblanc.fr/filesopen/Medecine/Flyer-CMP-09.2019.pdf",
+    "archive_pending": true,
+    "sha256": "b31c406ab598291ce575b1ce83314b3aebf1b71cf2add03975049d89c8cfff41",
+    "file": "ch-chateauroux-flyer-cmp-2019-2026.pdf"
   }
 }

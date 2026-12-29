@@ -45,5 +45,15 @@
     "sha256": "35e50267c637b252fdfc70118c78acfc9d89958331120f843c041aa7934fcede",
     "file": "ght-coeurgrandest-hospitalisation-complete-12-ans-2026.html",
     "append": true
+  },
+  "sante-fr-bar-le-duc-cmp-enfants": {
+    "note": "Santé.fr (ROR) page of the child CMP of Bar-le-Duc (CH de Bar-le-Duc Fains-Véel), sector 55I01; page modified 2026-11-30, newer than the GHT child CMP page.",
+    "name": "Fiche « Cmp inf-juv - Bar-le-Duc », Santé.fr, novembre 2026",
+    "title": "Santé.fr, CMP enfants de Bar-le-Duc (CH de Bar-le-Duc Fains-Véel)",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/bar-le-duc/hop-jourcattpcmp-enfants-bar-le-duc/cmp-inf-juv-bar-le-duc",
+    "archive_pending": true,
+    "sha256": "ae1102139c8e7ca840e01c51b998b1981eb00d957e81565d372c62137991079d",
+    "file": "sante-fr-bar-le-duc-cmp-enfants-2026.html"
   }
 }

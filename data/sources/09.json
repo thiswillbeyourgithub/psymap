@@ -166,5 +166,15 @@
     "sha256": "8e3e3539a2ed1e48ff6d2824443cd6ee777035d186aa454fbdc09d900984b496",
     "file": "cglpl-chac-2021.pdf",
     "append": true
+  },
+  "ght09-cmp-adultes-saint-girons": {
+    "note": "GHT 09 page of the adult CMP of Saint-Girons (modified 2026-10-15): secretariat 05 61 96 28 87, no address; the Santé.fr fiche (November 2026) is newer and stays displayed.",
+    "name": "GHT de l'Ariège",
+    "title": "CMP adultes de Saint-Girons (CH Ariège Couserans)",
+    "edition": "octobre 2026",
+    "url": "https://www.ght09.fr/cmp-adultes-saint-girons-chac/",
+    "archive_pending": true,
+    "sha256": "d934e6d2c0599b28ee2a911672eb7e75097fb0b27ddcfb1fd8d7f84a83b5a417",
+    "file": "ght09-cmp-adultes-saint-girons-2026.html"
   }
 }

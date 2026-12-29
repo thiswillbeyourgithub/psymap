@@ -79,5 +79,15 @@
     "sha256": "8117f6383efe4d9d5d7aba718133e7ce03524adadcf30db28f2d2815abbc0867",
     "file": "ch-bastia-pedopsychiatrie-hospitalisation-2026.html",
     "append": true
+  },
+  "ch-bastia-cmp-enfants-corte-2019": {
+    "note": "CH de Bastia news item of 2019-07-02 on the child CMP of Corte (34 cours Paoli, 04 95 55 68 88).",
+    "name": "CH de Bastia",
+    "title": "Le Centre Médico Psychothérapique Enfants de Corte ouvre ses portes aux parents",
+    "edition": "juillet 2019",
+    "url": "https://www.ch-bastia.fr/2019/07/02/le-centre-medico-psychotherapique-enfants-de-corte-du-centre-hospitalier-de-bastia-ouvre-ses-portes-aux-parents/",
+    "archive_pending": true,
+    "sha256": "c8242b7d0b6429b82732a996e42c81e32cdd70ce24e82f2f8c96a2f7a8de6999",
+    "file": "ch-bastia-cmp-enfants-corte-2019-2026.html"
   }
 }

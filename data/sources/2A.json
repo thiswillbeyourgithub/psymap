@@ -52,5 +52,15 @@
     "pinned": "archive",
     "sha256": "a7b1a0d5800fefcf72ad76506c222733d55795e0b472a9415cb108e608e867a1",
     "file": "sante-fr-cmp-enfants-u-laricciu-ajaccio-2026.html"
+  },
+  "sante-fr-cattp-adultes-porto-vecchio": {
+    "note": "Santé.fr (ROR) page of the adult CATTP of Porto-Vecchio (modified 2026-12-02), sector 2AG02 by its commune; newer than the CH de Castelluccio page (August 2026) and FINESS.",
+    "name": "Fiche « Cattp adultes Porto Vecchio », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP adultes de Porto-Vecchio (CH de Castelluccio)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/porto-vecchio/cattp-adultes-porto-vecchio",
+    "archive_pending": true,
+    "sha256": "ba227611b3258b5169cba0049556440a80ca09972c1ac3717812528dae252103",
+    "file": "sante-fr-cattp-adultes-porto-vecchio-2026.html"
   }
 }

@@ -111,5 +111,15 @@
     "pinned": "archive",
     "sha256": "b5f12ab4115aed4a41e5aa27185e485687525ccbb6a271d95c957851e2204688",
     "file": "cglpl-chhm-2024.pdf"
+  },
+  "ght-coeurgrandest-recreation-2027": {
+    "note": "GHT Coeur Grand Est news item of 2026-11-09: CMP and CATTP La Récréation (52I01) move to 20 rue des Lachats, Saint-Dizier, on 2027-01-04.",
+    "name": "GHT Cœur Grand Est",
+    "title": "Nouveaux locaux pour le CMP-CATTP La Récréation à partir du 04 janvier 2027",
+    "edition": "novembre 2026",
+    "url": "https://ght-coeurgrandest.fr/actualites/nouveaux-locaux-pour-le-cmp-cattp-la-recreation-a-partir-du-04-janvier-2027/",
+    "archive_pending": true,
+    "sha256": "7cdb762ed652f80a8d1f5336c2908aee1a763956b8c0db390d70c2b9ee61002c",
+    "file": "ght-coeurgrandest-recreation-2027-2026.html"
   }
 }

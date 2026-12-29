@@ -226,6 +226,9 @@ FINESS_SOURCE: dict[str, str] = {
 # them at 21 chemin de Ronde, 04 68 74 64 49, transcribed under 11I01: ""
 # drops "CMP ENF ADO LIMOUX" and "CATTG AMBU ENF ADO LIMOUX" (25 chemin de
 # Ronde, the USSAP head office, no phone), which the house number keeps apart.
+# The CH Buëch-Durance page of its CAC « Le Relais » (December 2026) puts it
+# at 69 rue Carnot in Gap, 06 83 84 75 83, transcribed under 05G01: "" drops
+# "CMP LE RELAIS GAP" (5 rue du Capitaine de Bresson, 04 92 56 05 12).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -295,6 +298,7 @@ SECTORS: dict[str, str] = {
     "030009005": "",
     "110011095": "",
     "110011061": "",
+    "050007277": "",
 }
 
 # Start of the note of every FINESS unit, before its number (attach).
