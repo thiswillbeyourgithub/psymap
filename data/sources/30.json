@@ -21,6 +21,16 @@
     "file": "sante-fr-cmp-adulte-nimes-les-tilleus-30g02-2026.html",
     "keep_finess": true
   },
+  "chu-nimes-cmp-tilleuls": {
+    "note": "CHU page modified 9 July 2025, older than the Santé.fr fiche of 20 November 2026 (04 66 23 40 61): its 04 66 68 55 20 is cited in the note of the fiche row, no row of its own.",
+    "name": "Page « Centre Médico-Psychologique pour Adultes – Rue des Tilleuls », CHU de Nîmes, juillet 2025",
+    "title": "CHU de Nîmes, CMP adultes rue des Tilleuls",
+    "edition": "juillet 2025",
+    "url": "https://www.chu-nimes.fr/poles/pole-psychiatrie/centre-medico-psychologique-pour-adultes-rue-tilleuls",
+    "archive_pending": true,
+    "sha256": "3f1a3be344815cf0a0441650187bcd333ef4eb9d52cfb989edcaee0e2405d954",
+    "file": "chu-nimes-cmp-tilleuls-2025.html"
+  },
   "ch-ales-psychiatrie-adulte-2026": {
     "doc": "ch-ales-psychiatrie-adulte-2026, ch-ales-psychiatrie-enfant-2026 (keep_finess): transcribed_cmps.py (Gard, web pages).",
     "note": "Gard, CH Alès-Cévennes: the adult psychiatry page lists its three CMP and the child page its two Alès CMP, without sector names; codes from the FINESS units at the same addresses. The child page lacks the Anduze, Saint-Hippolyte and Le Vigan CMP of FINESS, so those stay (\"keep_finess\"). The 2023 welcome booklet (ch-ales-livret-2023, p. 25) adds the CMPEA of Les Mages, a commune only 30I02 covers. Web pages and PDF.",
