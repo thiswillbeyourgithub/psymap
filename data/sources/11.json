@@ -281,5 +281,25 @@
     "sha256": "2c0f0600e3fb673e6fa3e330c2d32a5c64975cd24810c1eefb2bdf3a7f47ee19",
     "file": "ussap-cmp-cattp-narbonne-2026.html",
     "keep_finess": true
+  },
+  "sante-fr-cmp-infanto-juvenile-limoux-11i01": {
+    "note": "Aude, 11I01: Santé.fr fiche of the USSAP child CMP and day hospital of Limoux (modified 2026-11-20), newer than the USSAP page (modified 2024-12-04) which gives 21 chemin de Ronde.",
+    "name": "Fiche « Cmp infanto-juvénile - limoux - 11i01 » de l'USSAP, Santé.fr, novembre 2026",
+    "title": "Santé.fr, CMP infanto-juvénile de Limoux (11I01)",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/limoux/ussap-chs-psychiatrie-infanto-juvenile-cmp-hj-limoux/cmp-infanto-juvenile-limoux-11i01",
+    "archive_pending": true,
+    "sha256": "0eb566c84fcb30bef024e5c905aec6f01f1687baee57d31a78205fe95e096197",
+    "file": "sante-fr-cmp-infanto-juvenile-limoux-11i01-2026.html"
+  },
+  "sante-fr-ussap-cmp-cattp-infanto-juvenile-castelnaudary": {
+    "note": "Aude, 11I01: Santé.fr fiche of the USSAP child CMP-CATTP of Castelnaudary (modified 2026-11-19, no sector code), newer than the USSAP page (modified 2024-12-04) which gives 04 11 69 07 90.",
+    "name": "Fiche « Ussap - chs - psychiatrie infanto-juvenile - cmp cattp - castelnaudary », Santé.fr, novembre 2026",
+    "title": "Santé.fr, CMP-CATTP infanto-juvénile de Castelnaudary (USSAP)",
+    "edition": "novembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/castelnaudary/ussap-chs-psychiatrie-infanto-juvenile-cmp-cattp-castelnaudary",
+    "archive_pending": true,
+    "sha256": "3e221e13ea7266a528d88aebcf963d9bdc0444561122a93111846c189cfdb167",
+    "file": "sante-fr-ussap-cmp-cattp-infanto-juvenile-castelnaudary-2026.html"
   }
 }

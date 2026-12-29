@@ -222,8 +222,9 @@ FINESS_SOURCE: dict[str, str] = {
 # 6 bis rue du Pavé, for the patients of its adult sector, already listed by
 # the Santé.fr card of its CATTG under 03G07: "" drops "CATTP DU CH D'AINAY LE
 # CHATEAU" (deduced as 03I03, no phone).
-# The USSAP page of its child CMP-CATTP and day hospital IPIJ of Limoux puts
-# them at 21 chemin de Ronde, 04 68 74 64 49, transcribed under 11I01: ""
+# The Santé.fr fiche of the USSAP child CMP-CATTP and day hospital IPIJ of
+# Limoux (November 2026, newer than the USSAP page at 21 chemin de Ronde) puts
+# them place du 22 Septembre, 04 68 74 64 49, transcribed under 11I01: ""
 # drops "CMP ENF ADO LIMOUX" and "CATTG AMBU ENF ADO LIMOUX" (25 chemin de
 # Ronde, the USSAP head office, no phone), which the house number keeps apart.
 # The CH Buëch-Durance page of its CAC « Le Relais » (December 2026) puts it
@@ -242,6 +243,10 @@ FINESS_SOURCE: dict[str, str] = {
 # The CHU de Montpellier sector page (December 2026) puts the Mèze CMP Le
 # Clos du Moulin impasse lou Mézou, transcribed under 34G08: "" drops "CMP
 # ADULTES LE CLOS DU MOULIN MEZE" (avenue du Maréchal Leclerc, same phone).
+# The Santé.fr fiche of the USSAP child CMP-CATTP of Castelnaudary (November
+# 2026) gives allée des Lilas, 04 11 69 07 95, transcribed under 11I01: ""
+# drops "CATTG EA CASTELNAUDARY" (deduced 11G01, 2 allée des Lilas, older
+# 04 68 74 64 18).
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -316,6 +321,7 @@ SECTORS: dict[str, str] = {
     "330783275": "",
     "330064718": "",
     "340021658": "",
+    "110002995": "",
 }
 
 # Start of the note of every FINESS unit, before its number (attach).
