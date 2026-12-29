@@ -125,6 +125,8 @@ stay small because the whole file is loaded by the browser:
             # "k" group number shared by the copies of a structure printed
             # several times, in sectors and units alike (the CPOA of every
             # guide), which the app shows once (see identity.py)
+            # "kd" "cmp" or "hosp" (full-time unit), which the app shows
+            # first (finess_parser.tag_kinds)
             {"n": "CMP Javel", "site": "CMP Centre Eugène Millon",
              "a": "3-5, rue Eugène Millon, 75015 Paris",
              "p": ["01 45 65 61 11"], "f": ["01 45 65 61 10"]}
@@ -212,7 +214,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.950.0"
+__version__ = "0.951.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -226,6 +228,7 @@ from departments import DEPT_NAMES  # noqa: E402
 from pdf_fonts import open_pdf  # noqa: E402
 from identity import assign_identities  # noqa: E402
 from contact_details import dedupe_numbers  # noqa: E402
+from structure_names import tag_kinds  # noqa: E402
 from ghu_parser import ghu_guide_path  # noqa: E402
 from hdf_parser import ARRETE_INSEE, CMP_ONLY_DEPTS, HDF_DEPTS, parse_arrete  # noqa: E402
 from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
@@ -485,6 +488,7 @@ def build() -> None:
     # group numbers follow the order of the data file.
     sectors = dict(sorted(sectors.items()))
     logger.info(f"{dedupe_numbers([*sectors.values(), *units])} phone or fax numbers listed twice in a structure, dropped")
+    logger.info(f"{tag_kinds([*sectors.values(), *units])} structures tagged CMP or full-time unit (key \"kd\")")
     groups = assign_identities(sectors=sectors, units=units)
     logger.info(f"{groups} groups of structures printed several times (key \"k\")")
 

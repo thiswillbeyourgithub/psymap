@@ -27,7 +27,7 @@ from communes import normalize_name
 from datafile import merge_data
 from departments import DEPT_NAMES, sector_dept
 from dom_tables import TABLES as DOM_TABLES
-from finess_parser import is_hospital_unit
+from structure_names import is_hospital_unit
 from paths import GHT_NPDC_TOWNS_FILE
 from pdf_sources import PDF_SOURCES
 import street_tables

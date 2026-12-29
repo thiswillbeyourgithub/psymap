@@ -20,7 +20,7 @@ import pytest
 
 from commune_documents import COMMUNE_TOOLS, read_check_rows
 from departments import sector_dept
-from finess_parser import is_hospital_unit
+from structure_names import is_cmp_name, is_hospital_unit
 from pdf_sources import PDF_SOURCES
 from transcribed_cmps import read_transcribed_cmps
 
@@ -371,7 +371,7 @@ def test_cmp_listed_first(data: dict) -> None:
     """The app shows the CMP (the usual first contact) first."""
     for code, s in data["sectors"].items():
         names = [st["n"] for st in s["st"]]
-        has_cmp = [bool(re.search(r"CMP|Centre médico", n, re.I)) for n in names]
+        has_cmp = [is_cmp_name(n) for n in names]
         if any(has_cmp):
             assert has_cmp[0], (code, names[:3])
 

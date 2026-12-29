@@ -44,7 +44,8 @@ from typing import TYPE_CHECKING
 
 from anap_parser import current_insee
 from departments import sector_dept
-from finess_parser import CMP_CATEGORY, SMALL, address, commune_code, nice, norm
+from finess_parser import CMP_CATEGORY, SMALL, address, commune_code, nice
+from structure_names import norm
 from llm_pages import source_name
 from sector_headings import expand_code
 

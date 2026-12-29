@@ -12,7 +12,7 @@
 
 import { communeSectorSummary } from "./search.js";
 import { streetLabel } from "./streets.js";
-import { isCmp, isHospitalUnit, structureId } from "./structure-search.js";
+import { structureId } from "./structure-search.js";
 import {
   esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, structure,
   extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel, UNIT_LABELS,
@@ -140,9 +140,9 @@ function sectorHtml(code, kind, alone = false) {
   // CMP first (already sorted at build time), then the hospitalization
   // units, the others behind a toggle.
   const all = s.st.map((_, i) => ({ i, ...structure(s, i) }));
-  const cmp = all.filter((x) => isCmp(x.name));
+  const cmp = all.filter((x) => x.kind === "cmp");
   const first = cmp.length ? cmp : all.slice(0, 1);
-  const main = [...first, ...all.filter((x) => !first.includes(x) && isHospitalUnit(x.name))];
+  const main = [...first, ...all.filter((x) => !first.includes(x) && x.kind === "hosp")];
   const rest = all.filter((x) => !main.includes(x));
   const st = (x) => structureLi(code, x);
   const notes = [];

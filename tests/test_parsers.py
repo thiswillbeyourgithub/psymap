@@ -926,7 +926,7 @@ def test_index_columns_ignores_street_named_nom() -> None:
     assert body_top < 60
 
 
-@pytest.mark.parametrize("module", ["contact_details", "guide_lines", "sector_headings", "sector_parser"])
+@pytest.mark.parametrize("module", ["contact_details", "guide_lines", "sector_headings", "sector_parser", "structure_names"])
 def test_guide_parser_doctests(module: str) -> None:
     """The examples in the docstrings of the guide parser modules, e.g. extract_phones("01 46 74 31 09 / 31 11 / 31 12")."""
     assert doctest.testmod(importlib.import_module(module)).failed == 0

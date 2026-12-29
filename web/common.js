@@ -391,6 +391,8 @@ export function structure(sector, i) {
     group: x.k ?? null,
     web: x.w || "",
     src: x.g || "",
+    // "cmp" or "hosp" (full-time unit), from parser/finess_parser.py tag_kinds
+    kind: x.kd || "",
   };
 }
 

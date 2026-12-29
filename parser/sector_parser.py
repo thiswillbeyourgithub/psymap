@@ -40,6 +40,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field
 
+from structure_names import is_cmp_name
 from contact_details import AGE_RE, FLOOR_RE, POSTCODE_RE, SITE_RE, extract_email, extract_phones, is_address, is_url_piece, set_floor, split_fax
 from guide_lines import Line, WHITE, furniture_length, is_section_end, join_lines, words_of
 from sector_headings import Heading, HeadingScan, INLINE_SECTOR_RE, TAG_CONTINUATION_RE, TAG_RE, codes_overlap, find_block, is_heading, tag_codes
@@ -67,17 +68,6 @@ MID_PHRASE_RE = re.compile(r"(?:^|\s)(?:de|du|des|d’|d'|la|le|les|l’|l'|et|�
 # 92 variant "OFFRE DE SOINS, D’ACCOMPAGNEMENTS ET D’ENTRAIDE, CLASSÉE PAR
 # ZONE DE PROXIMITÉ" (styled like a structure name there).
 TITLE_RE = re.compile(r"class[ée]e par (zone|cat[ée]gorie)", re.IGNORECASE)
-
-
-def is_cmp_name(name: str) -> bool:
-    """
-    True for a "Centre médico-psychologique" style name (the usual entry
-    point, listed first in a sector).
-
-    >>> [is_cmp_name(n) for n in ("CMP Achères", "Centre médico-psychologique", "CMPEA Rambouillet", "Unité de préparation à la sortie (UPS)")]
-    [True, True, True, False]
-    """
-    return bool(re.search(r"\bCMP\b|CENTRE M[ÉE]DICO|CMPP|CMP-?EA|CMPEA", name.upper()))
 
 
 @dataclass

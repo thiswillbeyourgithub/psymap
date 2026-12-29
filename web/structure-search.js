@@ -92,34 +92,6 @@ export function structureId(x) {
 }
 
 /**
- * Whether a structure is a CMP (adult) or CMPP (child), by acronym or in full
- * ("Centre médico-psychologique Artemisia"). Shared by the search ranking
- * (CMP first) and the sector cards of results.js (CMP shown, the rest folded),
- * so both agree on what a CMP is.
- * @param {string} name structure name
- * @returns {boolean}
- * @example isCmp("Centre médico-psychologique Artemisia") // true
- * @example isCmp("CMPP Pichon-Rivière") // true
- * @example isCmp("Hôpital de jour") // false
- */
-export function isCmp(name) {
-  const words = structureWords(name);
-  return words.has("cmp") || words.has("cmpp");
-}
-
-/**
- * Whether a structure is an inpatient unit: full-time or weekly
- * hospitalization, not day hospital or home hospitalization (HAD).
- * @example isHospitalUnit("Unité d’hospitalisation Rosa Parks") // true
- * @example isHospitalUnit("UHTP La Nacelle") // true
- * @example isHospitalUnit("HAD - Hospitalisation à Domicile") // false
- */
-export function isHospitalUnit(name) {
-  const words = structureWords(name);
-  return words.has("hospitalisation") && !words.has("had") && !` ${norm(name)} `.includes(" hospitalisation de jour ");
-}
-
-/**
  * Codes a sector code stands for, lower case: "75G01-02" -> ["75g01-02",
  * "75g01", "75g02"], so typing "75G02" finds the joint sector. Other suffixes
  * ("95G05-A", "75I09-Sud") are part of the code.

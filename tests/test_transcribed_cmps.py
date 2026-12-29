@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
 from build_data import FINESS_PHONE_NOTE  # noqa: E402
 from departments import sector_dept  # noqa: E402
-from finess_parser import is_hospital_unit, norm  # noqa: E402
+from structure_names import is_hospital_unit, norm  # noqa: E402
 from paths import TRANSCRIBED_CMPS_DIR  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
 from transcribed_cmps import read_transcribed_rows, source_page_text  # noqa: E402

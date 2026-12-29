@@ -53,6 +53,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from commune_documents import COMMUNE_TOOLS, write_tool_table  # noqa: E402
 from downloads import get  # noqa: E402
+from structure_names import is_cmp_name  # noqa: E402
 
 SOURCE = COMMUNE_TOOLS["epsmcaen-communes"]
 SUGGESTIONS = "https://epsm-caen.fr/wp/wp-admin/admin-ajax.php?action=get_ville_suggestions"
@@ -90,7 +91,7 @@ def is_cmp(title: str) -> bool:
     """
     if "Maison des Adolescents" in title:
         return False
-    return bool(re.search(r"\bCMP(E|A|EA)?\b|Centre Médico[- ]Psychologique|^Centre de Santé Mentale", title, re.IGNORECASE))
+    return is_cmp_name(title) or re.match(r"Centre de Santé Mentale", title, re.IGNORECASE) is not None
 
 
 def commune_label(suggestion: str) -> str:

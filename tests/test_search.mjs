@@ -13,7 +13,7 @@ import {
   buildIndex, search, communeSectorSummary, communeCompletions, streetCompletions, searchFields, ALL_PARIS, unitIndex,
 } from "../web/search.js";
 import { norm, numberStatus, streetLabel } from "../web/streets.js";
-import { searchStructures, structureWords, isCmp, isHospitalUnit, structureId } from "../web/structure-search.js";
+import { searchStructures, structureWords, structureId } from "../web/structure-search.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
 // Most tests run on the default zone, Île-de-France; the "fr" index (with
@@ -258,14 +258,6 @@ test("searchStructures shows the CPOA once, whatever its spelling in each guide"
   assert.ok(r.some((x) => x.name.startsWith("Consultations famille sans patient")));
 });
 
-test("isCmp: acronym or full name, adult or child", () => {
-  assert.equal(isCmp("CMP Javel"), true);
-  assert.equal(isCmp("Centre médico-psychologique Artemisia"), true);
-  assert.equal(isCmp("CMPP Pichon-Rivière"), true);
-  assert.equal(isCmp("Hôpital de jour"), false);
-  assert.equal(isCmp("CATTP Rochefort"), false);
-});
-
 test("structureWords expands acronyms both ways", () => {
   const w = structureWords("CMP Javel");
   for (const x of ["cmp", "javel", "centre", "medico", "psychologique"]) assert.ok(w.has(x), x);
@@ -458,63 +450,53 @@ test("no approximation for the former commune of Pierrefitte inside Saint-Denis"
   assert.deepEqual(search(idx, "rue gaetan bruyere saint-denis").approx, []);
 });
 
-test("isHospitalUnit: inpatient units, not day or home hospitalization", () => {
-  assert.equal(isHospitalUnit("Unité d’hospitalisation Rosa Parks"), true);
-  assert.equal(isHospitalUnit("UNITÉ D'HOSPITALISATION 1 - CHSF"), true);
-  assert.equal(isHospitalUnit("UHTP La Nacelle"), true);
-  assert.equal(isHospitalUnit("HAD - Hospitalisation à Domicile"), false);
-  assert.equal(isHospitalUnit("Hospitalisation à domicile Coulommiers"), false);
-  assert.equal(isHospitalUnit("Hospitalisation de jour Les Lilas"), false);
-  assert.equal(isHospitalUnit("CMP Javel"), false);
-});
-
-test("isHospitalUnit: the full-time units added from the hospital pages count", () => {
+test("full-time units: the full-time units added from the hospital pages count", () => {
   // The two wards of the CH de Tulle (19G01, ch-tulle-psychiatrie-intra) are
   // shown first on the sector card (results.js), beside its CMP.
   const st = france.sectors["19G01"].st;
-  assert.ok(st.some((x) => isHospitalUnit(x.n) && /Tulle/.test(x.a)));
-  assert.ok(st.some((x) => !isHospitalUnit(x.n)));
+  assert.ok(st.some((x) => x.kd === "hosp" && /Tulle/.test(x.a)));
+  assert.ok(st.some((x) => x.kd !== "hosp"));
 });
 
-test("isHospitalUnit: shared full-time units appear on each of their sectors", () => {
+test("full-time units: shared full-time units appear on each of their sectors", () => {
   // Fournière (CH de Mont-de-Marsan, CGLPL) serves 40G01-40G03; Artaud
   // (Lannemezan) is shared by 65G01 and 65G02 (transcribed-cmps append rows).
   for (const code of ["40G01", "40G02", "40G03"]) {
     const st = france.sectors[code].st;
-    assert.ok(st.some((x) => isHospitalUnit(x.n) && /Fourni[eè]re/.test(x.n) && /Non[eè]res/.test(x.a)), code);
+    assert.ok(st.some((x) => x.kd === "hosp" && /Fourni[eè]re/.test(x.n) && /Non[eè]res/.test(x.a)), code);
   }
   for (const code of ["65G01", "65G02"]) {
-    assert.ok(france.sectors[code].st.some((x) => isHospitalUnit(x.n) && /Artaud/.test(x.n)), code);
+    assert.ok(france.sectors[code].st.some((x) => x.kd === "hosp" && /Artaud/.test(x.n)), code);
   }
 });
 
-test("isHospitalUnit: list C full-time units appear on each of their sectors", () => {
+test("full-time units: list C full-time units appear on each of their sectors", () => {
   // HC1 and HC3 (CH Le Vinatier) serve 69G03 and 69G05; Odyssée (CH
   // Esquirol, Limoges) serves 87I01, 87I02 and 23I01 across departments;
   // the CHS de l'Yonne has one unit per adult sector (Henri Ey for 89G01).
   for (const code of ["69G03", "69G05"]) {
     for (const hc of ["HC1", "HC3"]) {
-      assert.ok(france.sectors[code].st.some((x) => isHospitalUnit(x.n) && x.n.includes(hc) && /Bron/.test(x.a)), `${code} ${hc}`);
+      assert.ok(france.sectors[code].st.some((x) => x.kd === "hosp" && x.n.includes(hc) && /Bron/.test(x.a)), `${code} ${hc}`);
     }
   }
   for (const code of ["87I01", "87I02", "23I01"]) {
-    assert.ok(france.sectors[code].st.some((x) => isHospitalUnit(x.n) && /Odyss[ée]e/.test(x.n) && /Limoges/.test(x.a)), code);
+    assert.ok(france.sectors[code].st.some((x) => x.kd === "hosp" && /Odyss[ée]e/.test(x.n) && /Limoges/.test(x.a)), code);
   }
-  assert.ok(france.sectors["89G01"].st.some((x) => isHospitalUnit(x.n) && /Henri Ey/.test(x.n) && /Sens/.test(x.a)));
+  assert.ok(france.sectors["89G01"].st.some((x) => x.kd === "hosp" && /Henri Ey/.test(x.n) && /Sens/.test(x.a)));
 });
 
 // Each [code, unit name regex, address regex] case: the sector lists a
 // full-time unit whose name and address match.
 function assertHospitalUnits(cases) {
   for (const [code, name, address] of cases) {
-    assert.ok(france.sectors[code].st.some((x) => isHospitalUnit(x.n) && name.test(x.n) && address.test(x.a)), `${code} ${name}`);
+    assert.ok(france.sectors[code].st.some((x) => x.kd === "hosp" && name.test(x.n) && address.test(x.a)), `${code} ${name}`);
   }
 }
 
 // One [code, unit name regex, address regex] case per sector of a shared unit.
 const each = (codes, name, address) => codes.map((code) => [code, name, address]);
 
-test("isHospitalUnit: list D full-time units appear on each of their sectors", () => {
+test("full-time units: list D full-time units appear on each of their sectors", () => {
   // [code, unit name, address]: shared units on every sector they serve
   // (Clinique Marguerite Duras of the CH du Gers, Le Pech of the CH de
   // Lavaur, L'Insula of Vendée Bocage 2), one unit per sector elsewhere.
@@ -531,7 +513,7 @@ test("isHospitalUnit: list D full-time units appear on each of their sectors", (
   assertHospitalUnits(cases);
 });
 
-test("isHospitalUnit: list E full-time units appear on each of their sectors", () => {
+test("full-time units: list E full-time units appear on each of their sectors", () => {
   // [code, unit name, address]: shared units on every sector they serve
   // (Eddera of Castelluccio, UHPSA of Thuir, Vanille of the EPSMR, Lagon of
   // the CHU site Sud), one unit per sector elsewhere.
@@ -550,7 +532,7 @@ test("isHospitalUnit: list E full-time units appear on each of their sectors", (
   assertHospitalUnits(cases);
 });
 
-test("isHospitalUnit: list F full-time units appear on each of their sectors", () => {
+test("full-time units: list F full-time units appear on each of their sectors", () => {
   // [code, unit name, address]: one unit per sector, shared units on every
   // sector they serve (Saintes, Forez, Charcot, EPSM Morbihan, URHEA, Dieppe
   // UFI, Pierre Janet services, Equinoxe, Vauclaire UHA, Tremplin).
@@ -604,7 +586,7 @@ test("isHospitalUnit: list F full-time units appear on each of their sectors", (
   assertHospitalUnits(cases);
 });
 
-test("isHospitalUnit: list G full-time units appear on each of their sectors", () => {
+test("full-time units: list G full-time units appear on each of their sectors", () => {
   // [code, unit name, address]: one unit per sector, shared units on every
   // sector they serve (CH Bélair, CH La Chartreuse, CH Alpes-Isère, George
   // Sand of Thiers, EPSAN Cronenbourg, Erstein DIP, adolescent units).
@@ -644,7 +626,7 @@ test("isHospitalUnit: list G full-time units appear on each of their sectors", (
   assertHospitalUnits(cases);
 });
 
-test("isHospitalUnit: list H full-time units appear on each of their sectors", () => {
+test("full-time units: list H full-time units appear on each of their sectors", () => {
   // [code, unit name, address]: one unit per sector, shared units on every
   // sector they serve (EPSM de l'Aube, CH Camille Claudel, Bon Sauveur de
   // Bégard, CH Drôme Vivarais, CH Sainte-Marie, EPSM de la Somme, CH Henri
@@ -678,7 +660,7 @@ test("isHospitalUnit: list H full-time units appear on each of their sectors", (
   assertHospitalUnits(cases);
 });
 
-test("isHospitalUnit: list I full-time units appear on each of their sectors", () => {
+test("full-time units: list I full-time units appear on each of their sectors", () => {
   // [code, unit name, address]: one unit per sector, shared units on every
   // sector they serve (CHU de Nîmes, Nouvel Hôpital de Navarre, CHU de
   // Nantes, CH de Rouffach, adolescent units).
@@ -700,7 +682,7 @@ test("isHospitalUnit: list I full-time units appear on each of their sectors", (
   assertHospitalUnits(cases);
 });
 
-test("isHospitalUnit: list J full-time units appear on each of their sectors", () => {
+test("full-time units: list J full-time units appear on each of their sectors", () => {
   // [code, unit name, address]: one unit per sector, shared units on every
   // sector they serve (CH d'Antibes, CH Sainte-Marie de Nice, CH Henri Ey,
   // CPN, EPSM 71, CH de Mâcon, adolescent units).

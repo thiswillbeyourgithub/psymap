@@ -95,6 +95,7 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `parser/anap_parser.py` | Rest of France: sectors of each commune from the ANAP map (`data/anap-zones.csv`, `data/anap-insee-moves.csv`, `data/anap-insee-restored.csv`) |
 | `parser/dom_tables.py` | Overseas departments, absent from the ANAP map, one `DomTable` each: La Réunion (974) from the EPSMR 2025 activity report for its Nord, Est and Ouest sectors and the ARS regional health plan 2012-2016 (target column) for the CHU Sud ones (`cited` gives the document of each sector not from `key`), Guadeloupe (971) from the 2026 CRC report on its EPSM; sector codes `99G..`/`96G..` mapped to their department by `departments.sector_dept` |
 | `parser/fetch_anap.py` | Extraction of the ANAP map into `data/` (run by hand) |
+| `parser/structure_names.py` | What a CMP and a full-time hospitalisation unit are (`is_cmp_name`, `is_hospital_unit`), written by `tag_kinds` into each structure (`"kd"`) so the web app, which shows them first on a sector card, has no copy of the rule |
 | `parser/finess_parser.py` | CMPs of the ANAP sectors without one, deduced from FINESS (`data/finess-cmp.csv`): sector from the name and commune of each CMP |
 | `parser/fetch_finess.py` | Extraction of the FINESS CMPs and CATTPs into `data/` (run by hand) |
 | `parser/fetch_tours_streets.py` | Extraction of the CMP of each street of the CHRU de Tours tool into `data/` (run by hand) |
@@ -166,5 +167,4 @@ Some logic exists in Python (build) and in JavaScript (browser) and must stay id
 - the link to a source: `source_link` (`parser/llm_pages.py`) and `sourceLink` (`web/common.js`), page of a PDF or ANAP map link template;
 - the inconsistencies of a commune or sector and their rendering: `place_issues` (`parser/datafile.py`) and `placeIssues` (`web/common.js`), `issues_md` (`parser/llm_pages.py`) and `issuesHtml` (`web/common.js`);
 - the displayed names, reused by the Markdown pages so an assistant reads the same words as the app: structure category names (`UNIT_LABELS` in `parser/llm_pages.py` and `web/common.js`) and source names (`source_name` and `sourceName`);
-- what a full-time hospitalisation unit is: `is_hospital_unit` (`parser/finess_parser.py`, so a unit never merges with the CMP at its address) and `isHospitalUnit` (`web/structure-search.js`, shown first on a sector card);
 - the geocoder origin: `GEOCODER_ORIGIN` (`parser/site_files.py`, for the CSP) and `GEOCODER` (`web/app.js`), checked by a test.

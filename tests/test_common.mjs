@@ -49,6 +49,7 @@ test("structure of a site unit keeps the site name and address", () => {
     group: null,
     web: "",
     src: "ghu-paris-guide-2024",
+    kind: "cmp",
   });
 });
 
@@ -66,6 +67,7 @@ test("structure fills the optional fields omitted by data.jsonl", () => {
     group: null,
     web: "",
     src: "",
+    kind: "",
   });
 });
 

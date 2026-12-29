@@ -33,10 +33,10 @@ from __future__ import annotations
 
 import csv
 import re
-import unicodedata
 from pathlib import Path
 
 from hdf_parser import Cmp
+from structure_names import CMP_NAME, is_hospital_unit, norm
 
 # Same keys as anap_parser.ANAP_SOURCE (SOURCE_KEYS + sha256). FINESS has no
 # public page per establishment that could be checked to work without a
@@ -405,18 +405,6 @@ ACRONYMS = {"CMP", "CATTP", "CATTG", "CMPEA", "CMPE", "CMPI", "CMPIJ", "CH", "CH
 ARRONDISSEMENTS = {"69123": 69380, "13055": 13200, "75056": 75100}
 
 
-def norm(text: str) -> str:
-    """
-    Upper case ASCII words, for the patterns.
-
-    >>> norm("CMP Enfants-Ado l'Étoile"), norm("quai d’Asnières")
-    ('CMP ENFANTS ADO L ETOILE', 'QUAI D ASNIERES')
-    """
-    # The typographic apostrophe has no ASCII form: a space, not nothing.
-    ascii_ = unicodedata.normalize("NFKD", text.replace("’", " ")).encode("ascii", "ignore").decode()
-    return re.sub(r"[^A-Z0-9]+", " ", ascii_.upper()).strip()
-
-
 def nice(text: str) -> str:
     """
     A FINESS upper case text in sentence-like case, acronyms kept.
@@ -512,29 +500,13 @@ def explicit_code(name: str, dept: str) -> str:
     return ""
 
 
-def is_hospital_unit(name: str) -> bool:
-    """
-    Whether a structure is a full-time hospitalisation unit: its name says
-    « hospitalisation », not « hospitalisation de jour » nor « à domicile »
-    (HAD). Mirrors isHospitalUnit of web/structure-search.js for the names
-    the sources give.
-
-    >>> is_hospital_unit("Unité d’hospitalisation Rosa Parks"), is_hospital_unit("Hospitalisation de jour Les Lilas")
-    (True, False)
-    >>> is_hospital_unit("HAD - Hospitalisation à Domicile"), is_hospital_unit("CMP Javel")
-    (False, False)
-    """
-    n = f" {norm(name)} "
-    return " HOSPITALISATION " in n and " HAD " not in n and not re.search(r" HOSPITALISATION (DE JOUR|A DOMICILE) ", n)
-
-
 def kinds(name: str) -> set[str]:
     """
     Kinds of a structure from its name: "hosp" (full-time hospitalisation
     unit, is_hospital_unit, only that kind), "cattp" (CATTP, CATTG, or spelled
     out as FINESS often does, even cut to "Accueil Therapeut" or misspelt
-    "Acceuil"), "hj" (day hospital), "cmp" (named CMP or
-    CMPEA, or anything else), for same_structure. A FINESS "CMP CATTG" unit
+    "Acceuil"), "hj" (day hospital), "cmp" (structure_names.CMP_NAME, or
+    anything else), for same_structure. A FINESS "CMP CATTG" unit
     is both a CMP and a CATTG; a hospitalisation unit at the address of the
     CMP of its hospital is another structure.
 
@@ -559,7 +531,7 @@ def kinds(name: str) -> set[str]:
         for k, r in (
             ("cattp", r"\bCATT|\bACC[UE]{2}IL THERAPEUT|\bACTIVITES THERAPEUTIQUES ET TEMPS"),
             ("hj", r"\b(HJ|HDJ|HOPITAL DE JOUR)\b"),
-            ("cmp", r"\bCMP(EA|E|IJ|I)?\b|\bMEDICO PSYCHO"),
+            ("cmp", CMP_NAME),
         )
         if re.search(r, n)
     }

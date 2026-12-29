@@ -16,9 +16,9 @@ from departments import sector_dept
 from pdf_fonts import open_pdf
 from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS, ArreteRow, Cmp, cmp_structures, parse_annuaire, parse_arrete
 from pdf_sources import PDF_SOURCES, guide_entry, source_path
-from sector_parser import is_cmp_name
 from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier
 from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant
+from structure_names import is_cmp_name
 from finess_parser import FINESS_SOURCE, read_finess, read_note_table, read_notes, same_structure, unmatched_notes, attach as attach_finess
 from transcribed_cmps import read_transcribed_cmps
 from commune_checks import renumber_issues
