@@ -67,5 +67,15 @@
     "sha256": "bed73b24aad7cfca497ed694ed39aec6e25cc36090e7c8609021d64b2306f734",
     "file": "chdv-rapport-activite-2025.pdf",
     "append": true
+  },
+  "sante-fr-urgences-psychiatriques-montelimar": {
+    "note": "Drôme, 26I03: Santé.fr fiche of the CH de Montélimar psychiatric emergencies (modified 2026-12-07, patients 16 and over), quartier Beausseret like FINESS 260019302 but 04 75 54 87 22 instead of the FINESS 04 75 53 47 51; cited in the FINESS note.",
+    "name": "Fiche « Urgences psychiatriques - montelimar », Santé.fr, décembre 2026",
+    "title": "Santé.fr, urgences psychiatriques de Montélimar",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/montelimar/urgences-psychiatriques-montelimar-0",
+    "archive_pending": true,
+    "sha256": "e32b8b30169c149f2eadad7dd6d88553920a28032451fc97a2e4215bd16a3c21",
+    "file": "sante-fr-urgences-psychiatriques-montelimar-2026.html"
   }
 }

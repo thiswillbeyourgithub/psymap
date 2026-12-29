@@ -103,5 +103,15 @@
     "sha256": "d7a9f195cce5cbecaa7347b77ead49c7ad12d924fe92f0893c945a165cf31f0b",
     "file": "ch-stflour-psychiatrie-2026.html",
     "append": true
+  },
+  "sante-fr-cattp-ch-saint-flour": {
+    "note": "Cantal, 15G03 and 15I01: Santé.fr fiche of the CH de Saint-Flour CATTP (modified 2026-12-07, patients of all ages), 1 rue du Docteur Lionnet like FINESS, 04 71 60 64 64 (no phone in FINESS); cited in the FINESS note.",
+    "name": "Fiche « CATTP du CH de Saint-Flour », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP du CH de Saint-Flour",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/saint-flour/cattp-du-ch-de-saint-flour",
+    "archive_pending": true,
+    "sha256": "faaace3e898ea23362c3666a3249ef47a87c02ff3d02b8573b2ceb27402bc218",
+    "file": "sante-fr-cattp-ch-saint-flour-2026.html"
   }
 }
