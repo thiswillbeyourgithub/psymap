@@ -809,5 +809,46 @@
     "scanned": true,
     "sha256": "3e90520b0cd0cd26ff0e93f75be6b19c8fe3c40b8a44ec12b52b8e8b91468bb3",
     "file": "montperrin-carte-pea-2026.png"
+  },
+  "montperrin-tournesols-2026": {
+    "note": "CH Montperrin page of the adult CMP Les Tournesols (« secteur adultes 13G21 »): situated at 364 avenue Roger Salengro, contact block 42 bis; newer than FINESS (5 avenue Ambroise Croisat).",
+    "name": "Page « CMP Les Tournesols », site du CH Montperrin, consultée en décembre 2026",
+    "title": "CH Montperrin, CMP Les Tournesols de Berre-l'Étang",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Les-Tournesols.aspx",
+    "archive_pending": true,
+    "sha256": "695a8a8f56fdf421e11c942e1b787cff2c85c71d62d9293ab53b79a25ee219f3",
+    "file": "montperrin-tournesols-2026.html"
+  },
+  "montperrin-regain-2026": {
+    "note": "CH Montperrin page of the adult CMP Regain (« secteur adultes Aix-Pertuis »), 74 place Garcin in Pertuis, 04 90 08 80 23; newer than the Santé.fr fiche (April 2026) that gives the 13G18 code with the hospital address and switchboard. keep_finess: the page gives one structure.",
+    "name": "Page « CMP Regain », site du CH Montperrin, consultée en décembre 2026",
+    "title": "CH Montperrin, CMP Regain de Pertuis",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ch-montperrin.fr/Pages/Page%20de%20contenu%20publique/CMP-Regain.aspx",
+    "keep_finess": true,
+    "archive_pending": true,
+    "sha256": "f76808a004dfb9f772d7e41d63ba92da6613f98ce0708ede1474885d682defba",
+    "file": "montperrin-regain-2026.html"
+  },
+  "sante-fr-cmp-cattp-secteur-13i11-ch-arles": {
+    "note": "Santé.fr (ROR) page of the child CMP-CATTP of Tarascon, code 13I11 in its title (modified 2026-12-03): rue Neuve, CH d'Arles switchboard; newer than the CH d'Arles sector 11 page (15 cours Aristide Briand).",
+    "name": "Fiche « Cmp cattp secteur 13i11 ch arles », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP-CATTP du secteur 13I11 à Tarascon (CH d'Arles)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/tarascon/cmp-cattp-secteur-13i11-ch-arles/cmp-cattp-secteur-13i11-ch-arles",
+    "archive_pending": true,
+    "sha256": "322f727942a7f61dd873602e9bc8499a7ab6f17a4afb7ac729d0103d216fbaed",
+    "file": "sante-fr-cmp-cattp-secteur-13i11-ch-arles-2026.html"
+  },
+  "fhf-ch-arles-cmp-trinquetaille": {
+    "note": "Annuaire des établissements of the FHF, adult CMP of Arles (updated 30/07/2025): 54 rue du Maréchal Galliéni, older than the Santé.fr fiche (December 2026, 12 rue Gallieni) that stays displayed.",
+    "name": "Fiche FHF du CMP adultes de Trinquetaille (CH d'Arles), mise à jour le 30/07/2025",
+    "title": "Annuaire FHF, CMP adultes d'Arles (CH Joseph Imbert)",
+    "edition": "juillet 2025",
+    "url": "https://etablissements.fhf.fr/annuaire/establishment/structure295-establishment9858",
+    "archive_pending": true,
+    "sha256": "c0c94bb46718d9e7b9ef6c3f68f73bf9a38dd418e24d3024ae15da216c667c35",
+    "file": "fhf-ch-arles-cmp-trinquetaille-2026.html"
   }
 }

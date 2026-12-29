@@ -303,7 +303,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"10, rue Rabelais, 13016 Marseille 16e",43.35983,5.33131,0.79,street,Rue rabelais,13016,Marseille,,13216
 13,"101 Avenue des caillols, 13012 Marseille",43.30375,5.43245,0.98,housenumber,Avenue des caillols,13012,Marseille,,13212
 13,"101, avenue des Caillols, 13012 Marseille 12e",43.30375,5.43245,0.89,housenumber,Avenue des caillols,13012,Marseille,,13212
-13,"109 Avenue du Petit Barthélémy, 13090 Aix-en-Provence",43.52245,5.43821,0.97,housenumber,Avenue du Petit Barthélémy,13090,Aix-en-Provence,,13001
 13,109 avenue du Petit Barthélémy,43.52245,5.43821,0.97,housenumber,Avenue du Petit Barthélémy,13090,Aix-en-Provence,,13001
 13,"118 Chemin de mimet, 13015 Marseille",43.38156,5.35844,0.98,housenumber,Chemin de mimet,13015,Marseille,,13215
 13,"118, chemin de Mimet, 13015 Marseille 15e",43.38156,5.35844,0.88,housenumber,Chemin de mimet,13015,Marseille,,13215
@@ -312,7 +311,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"133, boulevard Pecout, 84120 Pertuis",43.69133,5.50232,0.70,housenumber,Boulevard Jean-Baptiste Pecout,84120,Pertuis,,84089
 13,"147 boulevard baille, 13005 Marseille",43.28878,5.39458,0.87,street,Boulevard baille,13005,Marseille,,13205
 13,"15 boulevard Salvator, 13006 Marseille",43.29124,5.38209,0.84,housenumber,Boulevard louis salvator,13006,Marseille,,13206
-13,15 cours Aristide Briand 13150 Tarascon,43.80313,4.65745,0.96,housenumber,Cours Aristide Briand,13150,Tarascon,,13108
 13,"150 Rue de crimee, 13003 Marseille",43.30985,5.37767,0.97,housenumber,Rue de crimee,13003,Marseille,,13203
 13,"150, rue Crimee, 13003 Marseille 3e",43.30985,5.37767,0.87,housenumber,Rue de crimee,13003,Marseille,,13203
 13,"17, avenue Jean Jaures, 13120 Gardanne",43.45540,5.46741,0.80,housenumber,Rue Jean Jaurés,13120,Gardanne,,13041
@@ -336,6 +334,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"325 avenue du petit barthélémy, 13090 Aix-en-Provence",43.52063,5.43731,0.97,housenumber,Avenue du Petit Barthélémy,13090,Aix-en-Provence,,13001
 13,"35 Avenue Jacques Trouillet, 13160 Châteaurenard",43.88619,4.84728,0.97,housenumber,Avenue Jacques Trouillet,13160,Châteaurenard,,13027
 13,"35 Boulevard hugues, 13012 Marseille",43.30145,5.41918,0.97,housenumber,Boulevard hugues,13012,Marseille,,13212
+13,364 avenue Roger Salengro 13130 Berre l'etang,43.47959,5.17179,0.96,housenumber,Avenue Roger Salengro,13130,Berre-l'Étang,,13014
 13,"372 Avenue Guillaume Dulac, 13600 La Ciotat",43.18900,5.60901,0.97,housenumber,Avenue Guillaume Dulac,13600,La Ciotat,,13028
 13,"372, avenue Guillaume du Lac, 13600 La Ciotat",43.18900,5.60901,0.91,housenumber,Avenue Guillaume Dulac,13600,La Ciotat,,13028
 13,"39, rue Francis de Pressense, 13001 Marseille 1er",43.30082,5.37669,0.83,street,Rue francis de pressense,13001,Marseille,,13201
@@ -351,7 +350,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"43, avenue de la Viste, 13015 Marseille 15e",43.35577,5.35722,0.89,housenumber,Avenue de la viste,13015,Marseille,,13215
 13,"44 Boulevard michelet, 13008 Marseille",43.26980,5.39221,0.97,housenumber,Boulevard michelet,13008,Marseille,,13208
 13,"494 rue Gustave Lançon, 84120 Pertuis",43.69881,5.48938,0.97,housenumber,Rue Gustave Lançon,84120,Pertuis,,84089
-13,"5 bis, rue Neuve, 13150 Tarascon",43.80343,4.65884,0.77,housenumber,Rue Neuve,13150,Tarascon,,13108
 13,"5, avenue Ambroise Croisat, 13130 Berre-l'Étang",43.48159,5.17066,0.89,housenumber,Avenue Ambroise Croizat,13130,Berre-l'Étang,,13014
 13,"50, avenue Andre Roussin, 13016 Marseille 16e",43.35646,5.33827,0.80,street,Avenue andre roussin,13016,Marseille,,13216
 13,"53 Boulevard Carnot, Aix-en-Provence",43.52821,5.45482,0.98,housenumber,Boulevard  Carnot,13100,Aix-en-Provence,,13001
@@ -367,6 +365,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"711, avenue Salvador Allende, 13190 Allauch",43.35202,5.47970,0.97,housenumber,Avenue Salvador Allende,13190,Allauch,,13002
 13,"73 boulevard Saint Marcel, 13011 Marseille",43.28886,5.45999,0.91,housenumber,Boulevard de saint marcel,13011,Marseille,,13211
 13,74 Avenue du Président Kennedy - 13600 La Ciotat,43.17904,5.60092,0.97,housenumber,Avenue du Président Kennedy,13600,La Ciotat,,13028
+13,74 Place Garcin 84120 Pertuis,43.69245,5.50476,0.96,housenumber,Place Garcin,84120,Pertuis,,84089
 13,"78, boulevard des Libérateurs, 13011 Marseille",43.29736,5.46053,0.97,housenumber,Boulevard des liberateurs,13011,Marseille,,13211
 13,"830, boulevard Salvator Allende, 13190 Allauch",43.35213,5.47962,0.60,housenumber,Avenue Salvador Allende,13190,Allauch,,13002
 13,"9 rue Lafon, 13006 Marseille",43.29152,5.38162,0.97,housenumber,Rue lafon,13006,Marseille,,13206
@@ -392,6 +391,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,"Place des Vents provençaux, 13140 Miramas",43.59254,5.00889,0.96,street,Place des Vents Provencaux,13140,Miramas,,13063
 13,Place du Marché 13270 Fos-sur-Mer,43.43978,4.94481,0.95,street,Place du Marche,13270,Fos-sur-Mer,,13039
 13,Quartier Les Heures Claires BP 70 13800 Istres,43.49465,4.99892,0.75,street,les Heures Claires,13800,Istres,,13047
+13,"Rue Neuve, 13150 Tarascon",43.80350,4.65902,0.96,street,Rue Neuve,13150,Tarascon,,13108
 13,"Rue francis de pressense, 13001 Marseille",43.30082,5.37669,0.97,street,Rue francis de pressense,13001,Marseille,,13201
 13,"Rue félix Pyat, 13530 Trets",43.44698,5.68543,0.96,street,Rue Felix Pyat,13530,Trets,,13110
 13,"ZAC Sainte Barbe, 13002 Marseille",43.30020,5.37420,0.80,street,Rue sainte barbe,13002,Marseille,,13202
