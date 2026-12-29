@@ -435,5 +435,15 @@
     "sha256": "018bc3363fb23e8ab866c7a278b36252754bfcf6fdccbbe3512ae2b8360ed5e0",
     "file": "sante-fr-cattp-adultes-vichy-2026.html",
     "keep_finess": true
+  },
+  "ch-moulins-yzeure-cmp-adulte-dompierre": {
+    "note": "Allier, 03G01: CH Moulins-Yzeure page of the adult CMP of Dompierre-sur-Besbre (modified 2024-11-07), older than the Santé.fr fiche shown, cited in its note.",
+    "name": "Page « CMP adulte Dompierre-sur-Besbre », site du CH Moulins-Yzeure, novembre 2024",
+    "title": "CH Moulins-Yzeure, CMP adulte de Dompierre-sur-Besbre",
+    "edition": "novembre 2024",
+    "url": "https://www.ch-moulins-yzeure.fr/specialite/cmp-adulte-dompierre-sur-besbre/",
+    "archive_pending": true,
+    "sha256": "80bcd0c83788d923af92e8143102707f2ac0f8be481092412d5e369a28563be9",
+    "file": "ch-moulins-yzeure-cmp-adulte-dompierre-2026.html"
   }
 }

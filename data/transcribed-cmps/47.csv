@@ -7,10 +7,10 @@ ch-candelie-livret-psy,35,47G03,Antenne CMP Casteljaloux,"MSP 2, 14A, rue des Ab
 ch-candelie-livret-psy,35,47G03,Antenne CMP Miramont de Guyenne,"Maison de Santé Pluri-professionnelle Rue Henri CAILLAVET 47800 MIRAMONT DE GUYENNE",05 53 77 85 37,
 dac47-cmp-hdj-jardins-de-capel,0,47G04,CMP hôpital de jour Les Jardins de Capel,"Lieu dit CAPEL 47300 BIAS",05 53 77 85 65,"Secteur ANAP de la commune, la fiche ne donne pas de code."
 sante-fr-cmp-enfants-nerac-47i01,0,47I01,CMP enfants Nérac,"17 Avenue du Marechal Foch, 47600 Nérac",05 53 97 60 40,"Fiche sans code de secteur, rattachée par la commune (Nérac est en 47I01 sur la carte ANAP)."
-sante-fr-cmp-enfants-marmande-47i02,0,47I02,CMP enfants Marmande Les Oyats,"8 Rue du Stade, 47200 Marmande",05 53 77 85 34,
-sante-fr-cmp-enfants-villeneuve-sur-lot-47i02,0,47I02,CMP enfants Villeneuve-sur-Lot L'Araucaria,"172 Avenue du Général de Gaulle, 47300 Villeneuve-sur-Lot",05 53 77 85 80,
+ch-candelie-cmpe-marmande,0,47I02,CMP enfants Marmande Les Oyats,"8 rue du Stade, 47200 Marmande",05 53 77 85 36,"Page sans code ; secteur de la fiche Santé.fr, qui (octobre 2026) donne le 05 53 77 85 34."
+ch-candelie-cmpe-villeneuve-sur-lot,0,47I02,CMP enfants Villeneuve-sur-Lot L'Araucaria,"174, av. du Général de Gaulle, 47300 Villeneuve-sur-Lot",05 53 77 85 81,"Page sans code ; secteur de la fiche Santé.fr, qui (octobre 2026) donne le 172 avenue du Général de Gaulle et le 05 53 77 85 80."
 sante-fr-cmp-enfants-fumel-47i02,0,47I02,CMP enfants Fumel Las Limousines,"2 Rue du Baron de Langsdorff, 47500 Fumel",05 53 77 79 99,
 sante-fr-cmp-enfants-miramont-47i02,0,47I02,CMPI Miramont-de-Guyenne,"160 Avenue Soussial, 47800 Miramont-de-Guyenne",05 53 93 26 94,
-sante-fr-cmp-enfants-agen-47i01,0,47I01,CMP enfants Agen La Goulfie,"Impasse de la Goulfie, 47000 Agen",05 53 98 60 30,
+ch-candelie-cmpe-agen,0,47I01,CMP enfants Agen La Goulfie,"Impasse la Goulfie, 47000 Agen",05 53 77 79 02,"Page sans code ; secteur de la fiche Santé.fr, qui (octobre 2026) donne le 05 53 98 60 30."
 ch-candelie-unites-hospitalisation-complete,0,47G02,Unité d'hospitalisation complète Camille Claudel,"Route de la Candélie, 47480 Pont-du-Casse",05 53 77 67 36,"Pôle Agen Albret, pôle du secteur 47G02 d'après le projet d'établissement 2022-2027."
 ch-candelie-unites-hospitalisation-complete,0,47G02,Unité d'hospitalisation complète Lautréamont,"Route de la Candélie, 47480 Pont-du-Casse",05 53 77 67 92,"Pôle Agen Albret, pôle du secteur 47G02 d'après le projet d'établissement 2022-2027."

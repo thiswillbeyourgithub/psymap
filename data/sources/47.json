@@ -112,5 +112,38 @@
     "sha256": "ae17e59f7ac4fb49a8b241f7bddac02f6889b4da5cf99fd9322a3c2708fdd85c",
     "file": "ch-candelie-unites-hospitalisation-complete-2026.html",
     "append": true
+  },
+  "ch-candelie-cmpe-agen": {
+    "note": "Lot-et-Garonne: CHD La Candélie children page filtered on the CMPE of Agen (undated), newer than its Santé.fr fiche (modified 2026-10-05) which gives another phone.",
+    "name": "Page « Enfants » du CHD La Candélie, CMPE de Agen, consultée en décembre 2026",
+    "title": "CHD La Candélie, CMPE de Agen",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-candelie.fr/enfants?filter_tag[0]=2",
+    "archive_pending": true,
+    "sha256": "c17e8ec83bc7c57d0b06420eb04f9c7b4be4a95ee873f952b0c47440ee8ae8b8",
+    "file": "ch-candelie-cmpe-agen-2026.html",
+    "keep_finess": true
+  },
+  "ch-candelie-cmpe-villeneuve-sur-lot": {
+    "note": "Lot-et-Garonne: CHD La Candélie children page filtered on the CMPE of Villeneuve-sur-Lot (undated), newer than its Santé.fr fiche (modified 2026-10-05) which gives another phone.",
+    "name": "Page « Enfants » du CHD La Candélie, CMPE de Villeneuve-sur-Lot, consultée en décembre 2026",
+    "title": "CHD La Candélie, CMPE de Villeneuve-sur-Lot",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-candelie.fr/enfants?filter_tag[0]=3",
+    "archive_pending": true,
+    "sha256": "85fdeea36cd8adc21d965b9ac53c6199bcb9f52653dd07451f3e17ccc81c2c93",
+    "file": "ch-candelie-cmpe-villeneuve-sur-lot-2026.html",
+    "keep_finess": true
+  },
+  "ch-candelie-cmpe-marmande": {
+    "note": "Lot-et-Garonne: CHD La Candélie children page filtered on the CMPE of Marmande (undated), newer than its Santé.fr fiche (modified 2026-10-05) which gives another phone.",
+    "name": "Page « Enfants » du CHD La Candélie, CMPE de Marmande, consultée en décembre 2026",
+    "title": "CHD La Candélie, CMPE de Marmande",
+    "edition": "consultée en décembre 2026",
+    "url": "https://ch-candelie.fr/enfants?filter_tag[0]=4",
+    "archive_pending": true,
+    "sha256": "f53d6087a92964b21d1400777786011f3c0a110b5fc1c21cef4535c3209c4a8d",
+    "file": "ch-candelie-cmpe-marmande-2026.html",
+    "keep_finess": true
   }
 }

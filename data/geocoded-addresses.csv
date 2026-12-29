@@ -1438,7 +1438,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 47,"160 Avenue Soussial, 47800 Miramont-de-Guyenne",44.59964,0.36478,0.96,housenumber,Avenue Soussial,47800,Miramont-de-Guyenne,,47168
 47,"17 Avenue du Marechal Foch, 47600 Nérac",44.13987,0.33544,0.96,housenumber,Avenue du Marechal Foch,47600,Nérac,,47195
 47,"17 avenue du Maréchal Foch, 47600 Nérac",44.13987,0.33544,0.96,housenumber,Avenue du Marechal Foch,47600,Nérac,,47195
-47,"172 Avenue du Général de Gaulle, 47300 Villeneuve-sur-Lot",44.41381,0.71335,0.98,housenumber,Avenue du Général de Gaulle,47300,Villeneuve-sur-Lot,,47323
+47,"174, av. du Général de Gaulle, 47300 Villeneuve-sur-Lot",44.41388,0.71346,0.88,housenumber,Avenue du Général de Gaulle,47300,Villeneuve-sur-Lot,,47323
 47,"2 Rue du Baron de Langsdorff, 47500 Fumel",44.50014,0.96160,0.95,housenumber,Rue du Baron de Langsdorff,47500,Fumel,,47106
 47,"2, rue des Abeilles, 47700 Casteljaloux",44.31631,0.07918,0.96,housenumber,Rue des Abeilles,47700,Casteljaloux,,47052
 47,"20, rue Roland Goumy, 47000 Agen",44.19593,0.62455,0.97,housenumber,Rue Roland Goumy,47000,Agen,,47001
@@ -1448,9 +1448,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 47,"31, impasse Magdeleine, 47200 Marmande",44.50242,0.17132,0.97,housenumber,Impasse Magdeleine,47200,Marmande,,47157
 47,"35, rue Charles de Gaulle, 47200 Marmande",44.50027,0.16713,0.97,housenumber,Rue Charles de Gaulle,47200,Marmande,,47157
 47,"4 rue du Baron de Langsdorff, 47500 Fumel",44.50051,0.96093,0.95,housenumber,Rue du Baron de Langsdorff,47500,Fumel,,47106
-47,"8 Rue du Stade, 47200 Marmande",44.50445,0.16104,0.96,housenumber,Rue du Stade,47200,Marmande,,47157
+47,"8 rue du Stade, 47200 Marmande",44.50445,0.16104,0.96,housenumber,Rue du Stade,47200,Marmande,,47157
 47,"Centre de soins «Dr Jean-Luc GEOFFROY» 35, rue Charles de Gaulle 47200 MARMANDE",44.50027,0.16713,0.52,housenumber,Rue Charles de Gaulle,47200,Marmande,,47157
-47,"Impasse de la Goulfie, 47000 Agen",44.19277,0.63626,0.95,street,Impasse de la Goulfie,47000,Agen,,47001
+47,"Impasse la Goulfie, 47000 Agen",44.19277,0.63626,0.87,street,Impasse de la Goulfie,47000,Agen,,47001
 47,"MSP 2, 14A, rue des Abeilles 47700 CASTELJALOUX",44.31300,0.07913,0.83,housenumber,Rue des Abeilles,47700,Casteljaloux,,47052
 47,Maison de Santé Pluri-professionnelle Rue Henri CAILLAVET 47800 MIRAMONT DE GUYENNE,44.59981,0.35554,0.52,street,Rue Henri Caillavet,47800,Miramont-de-Guyenne,,47168
 47,"Route de la Candélie, 47480 Pont-du-Casse",44.23223,0.66112,0.95,street,Route de la Candelie,47480,Pont-du-Casse,,47209
