@@ -2718,7 +2718,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"Site Hauteville, 24-26 rue d’Hauteville, 75010 Paris",48.87266,2.35027,0.89,housenumber,Rue d'Hauteville,75010,Paris,,75110
 75,"Site Henri Ey, 15, avenue de la Porte de Choisy, 1er étage, 75013 Paris",48.81864,2.36558,0.80,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
 75,"Site Henri Ey, 15, avenue de la Porte de Choisy, 3e étage, 75013 Paris",48.81864,2.36558,0.81,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
-75,"Site Henri Ey, 15, avenue de la Porte de Choisy, 75013 Paris",48.81864,2.36558,0.97,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
+75,"Site Henri Ey, 15, avenue de la Porte de Choisy, 4e étage, 75013 Paris",48.81864,2.36558,0.97,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
+75,"Site Henri Ey, 15, avenue de la Porte de Choisy, 5e étage, 75013 Paris",48.81864,2.36558,0.97,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
 75,"Site Lariboisière, 2, rue Ambroise Paré, 75010 Paris",48.88190,2.35376,0.97,housenumber,Rue Ambroise Paré,75010,Paris,,75110
 75,"Site Levert, 27, rue Levert, 75020 Paris",48.87461,2.39155,0.98,housenumber,Rue Levert,75020,Paris,,75120
 75,"Site Saint-Louis, 1, avenue Claude Vellefaux, 75010 Paris",48.87291,2.36979,0.97,housenumber,Avenue Claude Vellefaux,75010,Paris,,75110

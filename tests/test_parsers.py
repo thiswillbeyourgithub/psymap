@@ -209,18 +209,26 @@ def test_parse_block_owner_tags_and_floors() -> None:
     assert "4e étage" in st[3].address
 
 
-def test_parse_block_merges_sub_sector_units_of_merged_sector() -> None:
+def test_parse_block_names_sub_sector_units_of_merged_sector() -> None:
     """The 75G20-21 card used to show two "Unités d'hospitalisation" that only
-    differed by their floor (4e for 75G20, 5e for 75G21), read as duplicates:
-    they are one structure whose note says which floor serves which sector."""
+    differed by their floor, then one merged row whose note repeated both
+    phones: each unit is a row named after its sub-sector, its phone shown
+    once."""
     _, st = parse_block(P167, code="75G20-21")
-    units = [s for s in st if s.name == "Unités d’hospitalisation"]
-    assert [(s.address, s.phones, s.note) for s in units] == [
+    units = [s for s in st if s.name.startswith("Unités d’hospitalisation")]
+    assert [(s.name, s.address, s.phones, s.note) for s in units] == [
         (
-            "Site Henri Ey, 15, avenue de la Porte de Choisy, 75013 Paris",
-            ["01 69 25 44 11", "01 69 25 44 21"],
-            "Secteur 75G20 : 4e étage, 01 69 25 44 11 ; Secteur 75G21 : 5e étage, 01 69 25 44 21",
-        )
+            "Unités d’hospitalisation (secteur 75G20)",
+            "Site Henri Ey, 15, avenue de la Porte de Choisy, 4e étage, 75013 Paris",
+            ["01 69 25 44 11"],
+            "",
+        ),
+        (
+            "Unités d’hospitalisation (secteur 75G21)",
+            "Site Henri Ey, 15, avenue de la Porte de Choisy, 5e étage, 75013 Paris",
+            ["01 69 25 44 21"],
+            "",
+        ),
     ]
 
 

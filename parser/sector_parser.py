@@ -187,29 +187,25 @@ class SectorInfo:
         return out
 
 
-def merge_sub_sector_units(structures: list[Structure]) -> list[Structure]:
+def label_sub_sector_units(structures: list[Structure]) -> list[Structure]:
     """
-    Merge the per-sub-sector units of one site that a merged sector keeps.
+    Name the per-sub-sector units of one site that a merged sector keeps.
 
     The Paris guide p167 lists one site with a floor and a phone per sector:
     "Unités d'hospitalisation / Site Henri Ey / Secteur 75G19 / 3e étage /
     01 69 25 44 00 / Secteur 75G20 / 4e étage / 01 69 25 44 11 / Secteur
     75G21 / 5e étage / 01 69 25 44 21". parse_block makes one unit per tag,
     so the card of the merged sector 75G20-21 (both tags overlap its code)
-    showed two "Unités d'hospitalisation" that only differed by their floor:
-    the tag saying which sub-sector each one serves was lost, and users read
-    them as duplicates. They become one structure whose note says which
-    floor and phone serve which sub-sector:
+    showed two "Unités d'hospitalisation" that only differed by their floor,
+    read as duplicates. Merging them into one row repeated each phone in a
+    note saying which floor it serves. Each unit now stays a row of its own,
+    with its sub-sector in its name:
 
-        name  "Unités d'hospitalisation"
-        addr  "Site Henri Ey, 15, avenue de la Porte de Choisy, 75013 Paris"
-        p     ["01 69 25 44 11", "01 69 25 44 21"]
-        note  "Secteur 75G20 : 4e étage, 01 69 25 44 11 ; Secteur 75G21 :
-               5e étage, 01 69 25 44 21"
+        "Unités d'hospitalisation (secteur 75G20)"  4e étage  01 69 25 44 11
+        "Unités d'hospitalisation (secteur 75G21)"  5e étage  01 69 25 44 21
 
-    Only units of the same site (same `parent`) with owner tags are merged,
-    and only when their addresses agree once the floors are removed: a site
-    whose units sit in different streets keeps them apart.
+    Only units of the same site (same `parent`) with owner tags are named,
+    and only when two or more of them share a name.
 
     Parameters
     ----------
@@ -219,44 +215,17 @@ def merge_sub_sector_units(structures: list[Structure]) -> list[Structure]:
     Returns
     -------
     list[Structure]
-        Same list, each group of units replaced by one structure at the
-        place of its first unit.
+        The same structures, renamed in place.
     """
-
-    def street(s: Structure) -> tuple[str, ...]:
-        """Address lines without the floor or building lines."""
-        return tuple(a for a in s.address_lines if not FLOOR_RE.match(a))
-
     groups: dict[tuple, list[Structure]] = {}
     for s in structures:
         if s.parent is not None and s.owners:
-            groups.setdefault((id(s.parent), street(s)), []).append(s)
-    out: list[Structure] = []
-    for s in structures:
-        group = groups.get((id(s.parent), street(s))) if s.parent is not None and s.owners else None
-        if group is None or len(group) < 2:
-            out.append(s)
-            continue
-        if s is not group[0]:
-            continue
-        labels = []
-        for u in group:
-            floors = [a for a in u.address_lines if FLOOR_RE.match(a)]
-            labels.append(f"Secteur {', '.join(u.owners)} : {', '.join([*floors, ' / '.join(u.phones)])}")
-        merged = Structure(
-            name=s.name,
-            address_lines=list(street(s)),
-            note_lines=[" ; ".join(labels)],
-            owners=sorted({c for u in group for c in u.owners}),
-            site=s.site,
-            parent=s.parent,
-        )
-        for u in group:
-            for attr in ("phones", "fax", "emails", "note_lines"):
-                target = getattr(merged, attr)
-                target += [v for v in getattr(u, attr) if v not in target]
-        out.append(merged)
-    return out
+            groups.setdefault((id(s.parent), s.name), []).append(s)
+    for group in groups.values():
+        if len(group) > 1:
+            for u in group:
+                u.name = f"{u.name} ({'secteurs' if len(u.owners) > 1 else 'secteur'} {' / '.join(u.owners)})"
+    return structures
 
 
 def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]:
@@ -681,7 +650,7 @@ def parse_block(lines: list[str], code: str = "") -> tuple[str, list[Structure]]
     ]
     if code:
         structures = [s for s in structures if not s.owners or codes_overlap(s.owners, [code])]
-        structures = merge_sub_sector_units(structures)
+        structures = label_sub_sector_units(structures)
     for s in structures:
         s.name = re.sub(r"\s+", " ", s.name).strip()
         # White lines are labels on a coloured background, never a
