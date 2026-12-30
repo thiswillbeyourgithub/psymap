@@ -106,6 +106,7 @@
     "edition": "consultée en décembre 2026",
     "url": "https://epsm-caen.fr/annuaire-des-structures/",
     "archive_pending": true,
+    "form": true,
     "sha256": "d60b884cde653e6a6e0ca36302fd5db147ecec0a284960b68715974060c25b4f",
     "file": "epsm-caen-annuaire-enfants-2026.html"
   },

@@ -12,7 +12,8 @@ captures later, for every pending entry, least recently tried first:
    page was queued (an earlier SPN request whose answer timed out), use it,
    else ask SPN for one (GET https://web.archive.org/save/<url>, which
    redirects to /web/<14-digit timestamp>/<url> once captured);
-2. download the raw capture (/web/<timestamp>id_/<url>) over the local copy;
+2. download the raw capture (/web/<timestamp>id_/<url>) over the local copy, a
+   different previous copy kept as `<name>.pre-archive` (`replace_copy`);
 3. rewrite the entry in its data/sources/*.json file: "archive_pending" becomes "archive"
    and "pinned", "sha256" becomes the capture's (`pin`).
 
@@ -259,8 +260,7 @@ def archive_pending(
                     result = f"capture {ts} not downloaded"
                     logger.warning(f"{row['key']}: {result} ({e!r})")
                 else:
-                    local_path(row["key"]).write_bytes(body)
-                    sha = hashlib.sha256(body).hexdigest()
+                    sha = replace_copy(local_path(row["key"]), body)
                     update_source(row["key"], lambda entry: pin(entry, ts, sha), sources_dir)
                     result = "pinned"
                     done.add(row["key"])
@@ -277,6 +277,31 @@ def archive_pending(
         time.sleep(pause)
     logger.info(f"no page left to archive, {len(done)} pinned")
     return len(done)
+
+
+def replace_copy(path: Path, body: bytes) -> str:
+    """
+    Write the capture `body` over the local copy `path` and return its
+    SHA-256. A different previous copy is kept as `<name>.pre-archive`
+    next to it: when the capture no longer holds the transcribed rows
+    (page changed, or the copy was the answer to a click the capture
+    cannot replay, see "form"), the tests fail and that copy is what
+    the transcription was made from.
+
+    Examples
+    --------
+    >>> import tempfile
+    >>> d = Path(tempfile.mkdtemp())
+    >>> (d / "p.html").write_bytes(b"live") and None
+    >>> replace_copy(d / "p.html", b"live")[:8], sorted(f.name for f in d.iterdir())
+    ('247610f4', ['p.html'])
+    >>> replace_copy(d / "p.html", b"capture")[:8], (d / "p.html.pre-archive").read_bytes()
+    ('460ee6aa', b'live')
+    """
+    if path.exists() and path.read_bytes() != body:
+        path.replace(path.with_name(path.name + ".pre-archive"))
+    path.write_bytes(body)
+    return hashlib.sha256(body).hexdigest()
 
 
 def watch(log: Path, key: str, url: str) -> None:
