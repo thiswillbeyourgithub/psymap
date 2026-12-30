@@ -51,7 +51,8 @@ FINESS_NOTES_FILE : Path
 STRUCTURE_NOTES_FILE : Path
     Versioned table of the notes on a structure of a Psycom guide or of the
     F2RSM annuaire that an older or same-dated official page gives another
-    address or phone (sector_assembly.read_structure_notes).
+    address or phone, or whose phones a newer page giving only phones
+    replaces (sector_assembly.read_structure_notes).
 SOURCES_DIR : Path
     Versioned directory of the downloaded documents other than the Psycom
     guides, one JSON file per department (read by pdf_sources.py).

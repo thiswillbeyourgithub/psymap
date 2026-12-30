@@ -105,7 +105,7 @@
     "file": "sante-fr-cmp-villeparisis-77i05-2026.html"
   },
   "ghef-psychiatrie-adulte-page-77g09": {
-    "note": "GHEF adult psychiatry page (undated, consulted December 2026): CATTG Coulommiers secretariat 01 64 65 38 74, with no address, so the guide line (01 64 65 73 35) cannot take it and only cites it in a structure note.",
+    "note": "GHEF adult psychiatry page (undated, consulted December 2026): CATTG Coulommiers secretariat 01 64 65 38 74, with no address, so a phones row of data/structure-notes.csv replaces the guide line's 01 64 65 73 35 with it and keeps the older number in the note.",
     "name": "Page « Psychiatrie adulte » (77G09, Seine-et-Marne), Grand Hôpital de l'Est Francilien, consultée en décembre 2026",
     "title": "GHEF, psychiatrie adulte (77G09)",
     "edition": "consultée en décembre 2026",

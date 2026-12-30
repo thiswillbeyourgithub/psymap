@@ -7,6 +7,7 @@ FINESS rules (add_sector_cmps).
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 from loguru import logger
@@ -14,7 +15,7 @@ from loguru import logger
 from anap_parser import SOURCE_KEYS
 from departments import sector_dept
 from pdf_fonts import open_pdf
-from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS, ArreteRow, Cmp, cmp_structures, parse_annuaire, parse_arrete
+from hdf_parser import ARRETE_INSEE, ARRETE_OBSOLETE, CMP_ONLY_DEPTS, HDF_DEPTS, PHONE_NUMBER, ArreteRow, Cmp, cmp_structures, parse_annuaire, parse_arrete
 from pdf_sources import PDF_SOURCES, guide_entry, source_path
 from regnier_parser import DEPT as REGNIER_DEPT, parse_regnier
 from marchant_parser import DEPT as MARCHANT_DEPT, TOULOUSE_INSEE, parse_marchant
@@ -534,65 +535,118 @@ def add_sector_cmps(
     append_structures(sectors, placed_elsewhere(sectors, attach_finess(finess_rows, entries, kept, notes)))
     if lost := unmatched_notes(sectors, notes):
         raise ValueError(f"{FINESS_NOTES_FILE.name}: no unit shown for {', '.join(lost)}")
-    if lost := add_structure_notes(sectors, read_structure_notes()):
-        raise ValueError(f"{STRUCTURE_NOTES_FILE.name}: no single structure for {', '.join(lost)}")
     return issues, finess_rows
 
 
-def read_structure_notes(path: Path = STRUCTURE_NOTES_FILE) -> dict[tuple[str, str], str]:
+def read_structure_notes(path: Path = STRUCTURE_NOTES_FILE) -> dict[tuple[str, str], dict]:
     """
     The notes on structures with no row of their own to carry one (a
     Psycom guide or the F2RSM annuaire is their source,
     paths.STRUCTURE_NOTES_FILE): another official page gives an address or
-    phone that the more recent displayed source does not.
+    phone that the more recent displayed source does not. A row with phones
+    is the other way round (the most recent official source wins): its page,
+    newer than the displayed source, gives only the phones, no address, so
+    it cannot be transcribed as a row of its own (data/transcribed-cmps);
+    its phones replace those of the structure, which cites the page, and the
+    note keeps the older ones (add_structure_notes).
 
     Parameters
     ----------
     path : Path
-        CSV with the columns code, name, note, evidence_url
-        (finess_parser.read_note_table).
+        CSV with the columns code, name, phones (separated by " / ", empty
+        for a note alone), note, evidence_url (finess_parser.read_note_table);
+        with phones, the evidence_url is the url of their source entry.
 
     Returns
     -------
-    dict[tuple[str, str], str]
-        Note by (sector code, structure name), e.g. ``{("60G02", "CMP Mary
-        Cassatt"): "La page du CHI Isarien (2023) donne le 2 bis rue du 8 mai
-        1945."}``.
+    dict[tuple[str, str], dict]
+        Note, phones and source key (PDF_SOURCES, "" without phones) by
+        (sector code, structure name), e.g. ``{("60G02", "CMP Mary
+        Cassatt"): {"note": "La page du CHI Isarien (2023) donne le 2 bis rue
+        du 8 mai 1945.", "phones": [], "source": ""}, ("77G09", "CATTG
+        COULOMMIERS - GHEF"): {"note": "Le guide (2025) donne le 01 64 65 73
+        35.", "phones": ["01 64 65 38 74"], "source":
+        "ghef-psychiatrie-adulte-page-77g09"}}``.
+
+    Raises
+    ------
+    ValueError
+        As read_note_table, and on a phone not written like 01 23 45 67 89
+        or one whose evidence_url is not the url of a single source entry.
     """
-    return read_note_table(path, ("code", "name"))  # type: ignore[return-value]
+    out: dict[tuple[str, str], dict] = {}
+    for key, row in read_note_table(path, ("code", "name")).items():
+        phones = [p.strip() for p in row["phones"].split(" / ") if p.strip()]
+        sources = [k for k, s in PDF_SOURCES.items() if s.get("url") == row["evidence_url"]] if phones else [""]
+        if not all(re.fullmatch(PHONE_NUMBER, p) for p in phones) or len(sources) != 1:
+            raise ValueError(f"{path.name}: {key} needs phones like 01 23 45 67 89 and an evidence_url of one source entry")
+        out[key] = {"note": row["note"], "phones": phones, "source": sources[0]}  # type: ignore[index]
+    return out
 
 
-def add_structure_notes(sectors: dict[str, dict], notes: dict[tuple[str, str], str]) -> list[str]:
+def add_structure_notes(sectors: dict[str, dict], units: list[dict], notes: dict[tuple[str, str], dict]) -> list[str]:
     """
     Add each note of read_structure_notes to the one structure of its
-    sector with its name, after the note it has.
+    sector with its name, after the note it has. A note with phones also
+    gives them to that structure and to its copies (its "k",
+    identity.assign_identities: the 77G09 CATTG Coulommiers is printed in
+    77G10 and in an intersector list too), each citing their page ("g") and
+    given the note, which must quote every phone they replace: the older
+    value stays visible. Run after assign_identities, which groups the
+    copies by their printed phones.
 
     Parameters
     ----------
     sectors : dict[str, dict]
         Sectors of the build by code, their structures changed in place.
-    notes : dict[tuple[str, str], str]
+    units : list[dict]
+        Units of the build, the copies of their structures changed in place.
+    notes : dict[tuple[str, str], dict]
         read_structure_notes.
 
     Returns
     -------
     list[str]
-        The notes naming no structure or several, for the build to refuse:
-        a renamed structure must not lose its note silently.
+        The notes naming no structure or several, or not quoting a phone
+        they replace, for the build to refuse: a renamed structure must not
+        lose its note silently.
 
     Examples
     --------
-    >>> sectors = {"78I02": {"st": [{"n": "HDJ", "note": "Ados."}, {"n": "CMP"}, {"n": "CMP"}]}}
-    >>> add_structure_notes(sectors, {("78I02", "HDJ"): "Le livret donne le 37.", ("78I02", "CMP"): "x", ("78I03", "HDJ"): "x"})
+    >>> sectors = {"78I02": {"st": [{"n": "HDJ", "p": [], "note": "Ados."}, {"n": "CMP", "p": []}, {"n": "CMP", "p": []}]}}
+    >>> note = {"note": "x", "phones": [], "source": ""}
+    >>> add_structure_notes(sectors, [], {("78I02", "HDJ"): {**note, "note": "Le livret donne le 37."}, ("78I02", "CMP"): note, ("78I03", "HDJ"): note})
     ["78I02 'CMP'", "78I03 'HDJ'"]
     >>> sectors["78I02"]["st"][0]["note"]
     'Ados. Le livret donne le 37.'
+    >>> sectors = {"77G09": {"st": [{"n": "CATTG", "p": ["01 64 65 73 35"], "k": 3}]}}
+    >>> units = [{"st": [{"n": "CATTG", "p": ["01 64 65 73 35"], "k": 3}]}]
+    >>> newer = {"phones": ["01 64 65 38 74"], "source": "ghef-page"}
+    >>> add_structure_notes(sectors, units, {("77G09", "CATTG"): {**newer, "note": "Le guide donne le 01 64 75 38 74."}})
+    ["77G09 'CATTG' (note without 01 64 65 73 35)"]
+    >>> add_structure_notes(sectors, units, {("77G09", "CATTG"): {**newer, "note": "Le guide donne le 01 64 65 73 35."}})
+    []
+    >>> units[0]["st"][0]
+    {'n': 'CATTG', 'p': ['01 64 65 38 74'], 'k': 3, 'g': 'ghef-page', 'note': 'Le guide donne le 01 64 65 73 35.'}
     """
-    lost = []
-    for (code, name), note in notes.items():
+    copies: dict[int, list[dict]] = {}
+    for record in [*sectors.values(), *units]:
+        for s in record.get("st", []):
+            if "k" in s:
+                copies.setdefault(s["k"], []).append(s)
+    refused = []
+    for (code, name), row in notes.items():
         found = [s for s in sectors.get(code, {}).get("st", []) if s["n"] == name]
         if len(found) != 1:
-            lost.append(f"{code} {name!r}")
+            refused.append(f"{code} {name!r}")
             continue
-        found[0]["note"] = f"{found[0].get('note', '')} {note}".strip()
-    return lost
+        targets = copies.get(found[0].get("k"), found) if row["phones"] else found
+        replaced = {p for s in targets for p in s["p"]} - set(row["phones"]) if row["phones"] else set()
+        if unquoted := sorted(p for p in replaced if p not in row["note"]):
+            refused.append(f"{code} {name!r} (note without {', '.join(unquoted)})")
+            continue
+        for s in targets:
+            if row["phones"]:
+                s.update(p=list(row["phones"]), g=row["source"])
+            s["note"] = f"{s.get('note', '')} {row['note']}".strip()
+    return refused

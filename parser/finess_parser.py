@@ -686,7 +686,7 @@ def read_finess(path: Path) -> list[dict[str, str]]:
 SECTOR_CODE = r"(\d{2}|2[AB])[GI]\d{2}"
 
 
-def read_note_table(path: Path, key_fields: tuple[str, ...]) -> dict[tuple[str, ...], str]:
+def read_note_table(path: Path, key_fields: tuple[str, ...]) -> dict[tuple[str, ...], dict[str, str]]:
     """
     The rows of a hand-written note table, each a note on one displayed
     structure with the official page behind it: data/finess-notes.csv
@@ -696,16 +696,18 @@ def read_note_table(path: Path, key_fields: tuple[str, ...]) -> dict[tuple[str, 
     Parameters
     ----------
     path : Path
-        CSV with the columns `key_fields`, note and evidence_url; its
-        "code" column is a sector code.
+        CSV with the columns `key_fields`, note and evidence_url (and any
+        other); its "code" column is a sector code.
     key_fields : tuple[str, ...]
         Columns naming the structure, e.g. ``("finess", "code")``.
 
     Returns
     -------
-    dict[tuple[str, ...], str]
-        Note by key, e.g. ``{("640019303", "64I03"): "Unité adultes selon le
-        CH de la Côte Basque (secteur 7), aussi affichée en 64G07."}``.
+    dict[tuple[str, ...], dict[str, str]]
+        Row by key, its note stripped, e.g. ``{("640019303", "64I03"):
+        {"finess": "640019303", "code": "64I03", "note": "Unité adultes selon
+        le CH de la Côte Basque (secteur 7), aussi affichée en 64G07.",
+        "evidence_url": "https://..."}}``.
 
     Raises
     ------
@@ -713,7 +715,7 @@ def read_note_table(path: Path, key_fields: tuple[str, ...]) -> dict[tuple[str, 
         On a key listed twice, an empty key field, a malformed sector code,
         an empty note or an evidence_url that is not http(s).
     """
-    out: dict[tuple[str, ...], str] = {}
+    out: dict[tuple[str, ...], dict[str, str]] = {}
     with path.open(newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             key = tuple(r[k] for k in key_fields)
@@ -723,7 +725,7 @@ def read_note_table(path: Path, key_fields: tuple[str, ...]) -> dict[tuple[str, 
                 raise ValueError(f"{path.name}: {key} needs every key field and a sector code like 64I03")
             if not r["note"].strip() or not r["evidence_url"].startswith(("https://", "http://")):
                 raise ValueError(f"{path.name}: {key} needs a note and an http(s) evidence_url")
-            out[key] = r["note"].strip()
+            out[key] = {**r, "note": r["note"].strip()}
     return out
 
 
@@ -756,7 +758,7 @@ def read_notes(path: Path) -> dict[tuple[str, str], str]:
     out = read_note_table(path, ("finess", "code"))
     if bad := [key for key in out if not re.fullmatch(r"(\d{2}|2[AB])\d{7}", key[0])]:
         raise ValueError(f"{path.name}: {bad[0]} needs a 9-character FINESS number")
-    return out  # type: ignore[return-value]
+    return {key: row["note"] for key, row in out.items()}  # type: ignore[misc]
 
 
 def unmatched_notes(sectors: dict[str, dict], notes: dict[tuple[str, str], str]) -> list[str]:

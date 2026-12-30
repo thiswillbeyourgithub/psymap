@@ -22,6 +22,7 @@ from commune_documents import COMMUNE_TOOLS, read_check_rows
 from departments import sector_dept
 from structure_names import is_cmp_name, is_hospital_unit
 from pdf_sources import PDF_SOURCES
+from sector_assembly import read_structure_notes
 from transcribed_cmps import read_transcribed_cmps
 
 STREET_LABEL, STREET_COMMUNE, STREET_QUAL, STREET_RANGES, STREET_ADULT, STREET_CHILD, STREET_PAGE = range(7)
@@ -115,7 +116,9 @@ def test_every_department_is_indexed(data: dict) -> None:
     # "anap" and "finess": cited by the mismatch and unlisted issues only
     # (parser/issues.py); "ban": the source of the approximate streets
     # (parser/ban.py).
-    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES | FIRST_SOURCES | CHECK_SOURCES | {"anap", "ban", "finess"}
+    # The pages giving only the phones of a structure (data/structure-notes.csv).
+    phone_pages = {row["source"] for (code, _), row in read_structure_notes().items() if row["source"] and sector_dept(code) in PSYCOM_DEPTS | HDF_DEPTS}
+    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES | FIRST_SOURCES | CHECK_SOURCES | phone_pages | {"anap", "ban", "finess"}
 
 
 def test_idf_communes_come_first(data: dict) -> None:

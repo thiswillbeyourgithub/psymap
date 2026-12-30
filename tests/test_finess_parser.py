@@ -367,16 +367,20 @@ def test_built_finess_notes_shown(data: dict, france: dict) -> None:
 @pytest.mark.parametrize(
     "rows",
     [
-        ["60G02,CMP,a,https://x", "60G02,CMP,b,https://x"],
-        ["60G02, ,a,https://x"],
-        ["60X02,CMP,a,https://x"],
-        ["60G02,CMP, ,https://x"],
-        ["60G02,CMP,a,www.x.fr"],
+        ["60G02,CMP,,a,https://x", "60G02,CMP,,b,https://x"],
+        ["60G02, ,,a,https://x"],
+        ["60X02,CMP,,a,https://x"],
+        ["60G02,CMP,, ,https://x"],
+        ["60G02,CMP,,a,www.x.fr"],
+        # phones replacing the structure's: well formed, and cited by the
+        # url of one source entry (here none)
+        ["60G02,CMP,0123,a,https://x"],
+        ["60G02,CMP,01 23 45 67 89,a,https://x"],
     ],
 )
 def test_read_structure_notes_refuses(tmp_path: Path, rows: list[str]) -> None:
     path = tmp_path / "notes.csv"
-    path.write_text("\n".join(["code,name,note,evidence_url", *rows]) + "\n", encoding="utf-8")
+    path.write_text("\n".join(["code,name,phones,note,evidence_url", *rows]) + "\n", encoding="utf-8")
     with pytest.raises(ValueError):
         read_structure_notes(path)
 
@@ -393,7 +397,23 @@ def test_built_structure_notes_shown(data: dict, france: dict) -> None:
     sectors = {**data["sectors"], **france["sectors"]}
     lost = [
         f"{code} {name}"
-        for (code, name), note in read_structure_notes().items()
-        if not any(s["n"] == name and note in s.get("note", "") for s in sectors.get(code, {}).get("st", []))
+        for (code, name), row in read_structure_notes().items()
+        if not any(s["n"] == name and row["note"] in s.get("note", "") for s in sectors.get(code, {}).get("st", []))
     ]
     assert lost == []
+
+
+def test_built_structure_phones_replaced(data: dict, france: dict) -> None:
+    """A row of data/structure-notes.csv with phones (77G09 CATTG Coulommiers:
+    01 64 65 38 74 from the GHEF page) replaces the phones of its structure
+    and of its copies in other sectors and units (same identity "k"), which
+    then cite the page."""
+    sectors = {**data["sectors"], **france["sectors"]}
+    every = [s for sector in sectors.values() for s in sector["st"]] + [s for u in data["units"] + france["units"] for s in u["st"]]
+    wrong = []
+    for (code, name), row in read_structure_notes().items():
+        if row["phones"]:
+            (named,) = [s for s in sectors[code]["st"] if s["n"] == name]
+            copies = [s for s in every if s is named or ("k" in named and s.get("k") == named["k"])]
+            wrong += [f"{code} {s['n']} {s['p']} {s.get('g')}" for s in copies if (s["p"], s.get("g")) != (row["phones"], row["source"])]
+    assert wrong == []

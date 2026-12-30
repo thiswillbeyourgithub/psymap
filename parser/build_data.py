@@ -214,7 +214,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.951.0"
+__version__ = "0.952.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -245,14 +245,14 @@ from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban
 from ban_streets import read_streets, street_names, streets_jsonl, write_streets  # noqa: E402
 from issues import anap_mismatches, finess_unlisted  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
-from paths import ANAP_FILE, ANAP_MOVES_FILE, ANAP_RESTORED_FILE, ARCHIVE_LOG_FILE, BAN_FILE, BAN_STREETS_FILE, FRANCE_FILE, GEOCODE_FILE, GEOCODE_OVERRIDES_FILE, OUT_FILE, SOURCES_DIR, STREETS_FILE, WEB_DIR, WEBSITES_FILE  # noqa: E402
+from paths import ANAP_FILE, ANAP_MOVES_FILE, ANAP_RESTORED_FILE, ARCHIVE_LOG_FILE, BAN_FILE, BAN_STREETS_FILE, FRANCE_FILE, GEOCODE_FILE, GEOCODE_OVERRIDES_FILE, OUT_FILE, SOURCES_DIR, STREETS_FILE, STRUCTURE_NOTES_FILE, WEB_DIR, WEBSITES_FILE  # noqa: E402
 from site_files import umami_config, site_config_js, SiteHandler, generated_files, served_paths  # noqa: E402
 # guide_path and FINESS_PHONE_NOTE are also imported from here by the tests.
 from guides import GUIDES, guide_path  # noqa: E402, F401
 from source_files import sha256, fetch_bytes, check_pdf, required_pdfs, get_pdf, ensure_pdfs, source_status  # noqa: E402
 from official_communes import fetch_official_communes, save_communes, load_communes  # noqa: E402
 from guide_entries import add_aliases, CommuneTable, read_guides  # noqa: E402
-from sector_assembly import FINESS_PHONE_NOTE, add_hdf, add_sector_cmps  # noqa: E402, F401
+from sector_assembly import FINESS_PHONE_NOTE, add_hdf, add_sector_cmps, add_structure_notes, read_structure_notes  # noqa: E402, F401
 from output_files import split_files  # noqa: E402
 
 
@@ -491,6 +491,12 @@ def build() -> None:
     logger.info(f"{tag_kinds([*sectors.values(), *units])} structures tagged CMP or full-time unit (key \"kd\")")
     groups = assign_identities(sectors=sectors, units=units)
     logger.info(f"{groups} groups of structures printed several times (key \"k\")")
+    # The notes of data/structure-notes.csv, after the identities: the
+    # phones of a newer page replace the printed ones in every copy.
+    structure_notes = read_structure_notes()
+    if refused := add_structure_notes(sectors, units, structure_notes):
+        raise click.ClickException(f"rows of {STRUCTURE_NOTES_FILE.name} naming no single structure or not quoting a replaced phone: {refused}")
+    guides |= {n["source"]: guide_entry(n["source"]) for n in structure_notes.values() if n["source"]}
 
     # The websites of the sectors and of their structures (websites.py).
     wrong = add_websites(sectors, read_websites())

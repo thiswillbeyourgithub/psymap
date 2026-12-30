@@ -269,7 +269,7 @@
     "file": "ght-yvelines-nord-pedopsychiatrie-chimm-2023.html"
   },
   "ch-versailles-pedopsychiatrie-78i06": {
-    "note": "CH de Versailles child psychiatry page (undated, consulted December 2026): « CMP Ado : 01 39 63 87 92 » with no address, newer than the May 2026 guide's 01 39 63 87 90; the guide line only cites it in a structure note, no mechanism changes a phone alone.",
+    "note": "CH de Versailles child psychiatry page (undated, consulted December 2026): « CMP Ado : 01 39 63 87 92 » with no address, newer than the May 2026 guide's 01 39 63 87 90; a phones row of data/structure-notes.csv replaces the guide line's number with it and keeps the older one in the note.",
     "name": "« Psychiatrie de l'enfant et de l'adolescent », site du CH de Versailles, page non datée consultée en décembre 2026",
     "title": "CH de Versailles, pédopsychiatrie (78I06)",
     "edition": "consultée en décembre 2026",
