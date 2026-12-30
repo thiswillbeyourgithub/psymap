@@ -175,5 +175,228 @@
         "CMP"
       ]
     }
+  },
+  "eps-ville-evrard-93g03-unites": {
+    "note": "EPS de Ville-Evrard page of the 93G03 adult sector (updated 29 January 2026): its CMP, day hospital, CATTG, full-time and long-stay units and mobile teams, with the addresses and phones of the 2022 guide.",
+    "name": "Page « Secteur 93G03 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur adultes 93G03",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g03",
+    "archive_pending": true,
+    "sha256": "8c22619099ed1a2b09f1ee0d36f6dc2eba99f1444fff5992775c221dd78bce7b",
+    "file": "eps-ville-evrard-93g03-2026.html",
+    "first": true,
+    "drops": {
+      "93G03": [
+        "CATTP Camille Claudel",
+        "Unité d’hospitalisation temps plein UHTP et « dispositifs logements » EPS Ville-Évrard"
+      ]
+    }
+  },
+  "eps-ville-evrard-93g04-unites": {
+    "note": "EPS de Ville-Evrard page of the 93G04 adult sector (updated 29 January 2026): its CMP, day hospital, CATTG, full-time and long-stay units and mobile teams, with the addresses and phones of the 2022 guide.",
+    "name": "Page « Secteur 93G04 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur adultes 93G04",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g04",
+    "archive_pending": true,
+    "sha256": "76ca132b0a89656a7237917b5fe9d41a5e5f9c5917826666e4ed2fb89143d382",
+    "file": "eps-ville-evrard-93g04-2026.html",
+    "first": true,
+    "drops": {
+      "93G04": [
+        "CATTP",
+        "Unité d’hospitalisation temps plein UHTP et « dispositifs logements » EPS Ville-Évrard"
+      ]
+    }
+  },
+  "eps-ville-evrard-93g05-unites": {
+    "note": "EPS de Ville-Evrard page of the 93G05 adult sector (updated 29 January 2026): its CMP, day hospital, CATTG, full-time and long-stay units and mobile teams, with the addresses and phones of the 2022 guide.",
+    "name": "Page « Secteur 93G05 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur adultes 93G05",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g05",
+    "archive_pending": true,
+    "sha256": "40aaa66001757ea3a92b6232a7f0b597c32e721bc0cbbf29008fc9da5acd3b7b",
+    "file": "eps-ville-evrard-93g05-2026.html",
+    "first": true,
+    "drops": {
+      "93G05": [
+        "CATTP et antenne de soins",
+        "Unité d’hospitalisation temps plein UHTP"
+      ]
+    }
+  },
+  "eps-ville-evrard-93g06-unites": {
+    "note": "EPS de Ville-Evrard page of the 93G06 adult sector (updated 29 January 2026): its CMP, day hospital, CATTG, full-time and long-stay units and mobile teams, with the addresses and phones of the 2022 guide.",
+    "name": "Page « Secteur 93G06 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur adultes 93G06",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g06",
+    "archive_pending": true,
+    "sha256": "6eec168fb85b8b02834f2451c835f75b1f53b0c498990b61d9114819d68030f5",
+    "file": "eps-ville-evrard-93g06-2026.html",
+    "first": true,
+    "drops": {
+      "93G06": [
+        "Équipe mobile Centre Henri Duchêne",
+        "Équipe mobile géronto-psychiatrie Centre Henri Duchêne",
+        "CATTP Centre Henri Duchêne",
+        "Unité d’hospitalisation temps plein UHTP et « dispositifs logements »",
+        "Foyer de post-cure Centre Henri Duchêne"
+      ]
+    }
+  },
+  "eps-ville-evrard-93g09-unites": {
+    "note": "EPS de Ville-Evrard page of the 93G09 adult sector (updated 29 January 2026): its CMP, day hospital, CATTG, full-time and long-stay units and mobile teams, with the addresses and phones of the 2022 guide.",
+    "name": "Page « Secteur 93G09 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur adultes 93G09",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g09",
+    "archive_pending": true,
+    "sha256": "dd6ac178a69b9f36ed69e73144a1ea5b50385ad0abd953c5e35959af793fdb09",
+    "file": "eps-ville-evrard-93g09-2026.html",
+    "first": true,
+    "drops": {
+      "93G09": [
+        "Unité d’hospitalisation temps plein UHTP et « dispositifs logements » EPS Ville-Évrard"
+      ]
+    }
+  },
+  "eps-ville-evrard-93g10-unites": {
+    "note": "EPS de Ville-Evrard page of the 93G10 adult sector (updated 29 January 2026): its CMP, day hospital, CATTG, full-time and long-stay units and mobile teams, with the addresses and phones of the 2022 guide.",
+    "name": "Page « Secteur 93G10 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur adultes 93G10",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g10",
+    "archive_pending": true,
+    "sha256": "5c458cd5cde43dff70443c12f4abd76a48ea8c0d44b215bb108aff1e21599626",
+    "file": "eps-ville-evrard-93g10-2026.html",
+    "first": true,
+    "drops": {
+      "93G10": [
+        "Unité d’hospitalisation temps plein UHTP et « dispositifs logements » EPS Ville-Évrard"
+      ]
+    }
+  },
+  "eps-ville-evrard-93g11-unites": {
+    "note": "EPS de Ville-Evrard page of the 93G11 adult sector (updated 29 January 2026): its CMP, day hospital, CATTG, full-time and long-stay units and mobile teams, with the addresses and phones of the 2022 guide.",
+    "name": "Page « Secteur 93G11 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur adultes 93G11",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g11",
+    "archive_pending": true,
+    "sha256": "f5b05f72e2d71ba6e3321d0e56777ae5480b404845c1f5310acb95a9377b129d",
+    "file": "eps-ville-evrard-93g11-2026.html",
+    "first": true,
+    "drops": {
+      "93G11": [
+        "CATTP",
+        "Unité d’hospitalisation temps plein UHTP et « dispositifs logements » Clinique du Bois de Bondy"
+      ]
+    }
+  },
+  "eps-ville-evrard-93g12-unites": {
+    "note": "EPS de Ville-Evrard page of the 93G12 adult sector (updated 29 January 2026): its CMP, day hospital, CATTG, full-time and long-stay units and mobile teams, with the addresses and phones of the 2022 guide.",
+    "name": "Page « Secteur 93G12 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur adultes 93G12",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g12",
+    "archive_pending": true,
+    "sha256": "1f36fb9765a78e1a32a5294257f28bc2ca77f5476ef8a509a6acfa823df52082",
+    "file": "eps-ville-evrard-93g12-2026.html",
+    "first": true,
+    "drops": {
+      "93G12": [
+        "CATTP",
+        "Unité d’hospitalisation temps plein UHTP et « dispositifs logements » EPS Ville-Évrard"
+      ]
+    }
+  },
+  "eps-ville-evrard-93g13-unites": {
+    "note": "EPS de Ville-Evrard page of the 93G13 adult sector (updated 29 January 2026): its CMP, day hospital, CATTG, full-time and long-stay units and mobile teams, with the addresses and phones of the 2022 guide; it lists no full-time unit, so the guide's Aubervilliers one stays.",
+    "name": "Page « Secteur 93G13 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur adultes 93G13",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g13",
+    "archive_pending": true,
+    "sha256": "07e9aef247330c1a7f8e47bbefb4124270541422b576162db4dd1c3d38cd55d6",
+    "file": "eps-ville-evrard-93g13-2026.html",
+    "first": true,
+    "drops": {
+      "93G13": [
+        "CATTP",
+        "Hospitalisation à domicile HAD"
+      ]
+    }
+  },
+  "eps-ville-evrard-93g14-unites": {
+    "note": "EPS de Ville-Evrard page of the 93G14 adult sector (updated 29 January 2026): its CMP, day hospital, CATTG, full-time and long-stay units and mobile teams, with the addresses and phones of the 2022 guide; the guide's « Psychiatrie de liaison et d'urgence » (Bondy) is not on it and stays.",
+    "name": "Page « Secteur 93G14 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur adultes 93G14",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g14",
+    "archive_pending": true,
+    "sha256": "018790e422816b2d7378e99efdff2ffc094da8633e9f6f950395ca18214ce364",
+    "file": "eps-ville-evrard-93g14-2026.html",
+    "first": true,
+    "drops": {
+      "93G14": [
+        "Équipe mobile d’accueil, d’urgence et de crise EMAUC",
+        "Équipe mobile de gérontopsychiatrie Camille Claudel",
+        "CATTP « La Colombière »",
+        "Unité d’hospitalisation temps plein UHTP et « dispositifs logements » Clinique du Bois de Bondy"
+      ]
+    }
+  },
+  "eps-ville-evrard-93g15-unites": {
+    "note": "EPS de Ville-Evrard page of the 93G15 adult sector (updated 29 January 2026): its units; the Montfermeil CMP is at 61 rue du Général Leclerc, not avenue as in the 2022 guide.",
+    "name": "Page « Secteur 93G15 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur adultes 93G15",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g15",
+    "archive_pending": true,
+    "sha256": "fc538706aa4311a2d3b537721f943962dde946d1413ee96043ab44dc96929b2f",
+    "file": "eps-ville-evrard-93g15-2026.html",
+    "first": true,
+    "drops": {
+      "93G15": [
+        "Unité d’hospitalisation temps plein UHTP et « dispositifs logements » EPS Ville-Évrard",
+        "Antenne de soins infirmiers"
+      ]
+    }
+  },
+  "eps-ville-evrard-93g16-unites": {
+    "note": "EPS de Ville-Evrard page of the 93G16 adult sector (updated 29 January 2026): its CMP, day hospital, CATTG, full-time and long-stay units and mobile teams, with the addresses and phones of the 2022 guide.",
+    "name": "Page « Secteur 93G16 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur adultes 93G16",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g16",
+    "archive_pending": true,
+    "sha256": "4edb0a30f4d85260287d261f4524f93f2060d81c62f44afac3be56ac43beec96",
+    "file": "eps-ville-evrard-93g16-2026.html",
+    "first": true,
+    "drops": {
+      "93G16": [
+        "Unité d’hospitalisation temps plein UHTP et « dispositifs logements » EPS Ville-Évrard"
+      ]
+    }
+  },
+  "eps-ville-evrard-93g18-unites": {
+    "note": "EPS de Ville-Evrard page of the 93G18 adult sector (updated 29 January 2026): its CMP, day hospital, CATTG, full-time and long-stay units and mobile teams, with the addresses and phones of the 2022 guide.",
+    "name": "Page « Secteur 93G18 », EPS de Ville-Evrard, janvier 2026",
+    "title": "EPS de Ville-Evrard, secteur adultes 93G18",
+    "edition": "janvier 2026",
+    "url": "https://www.eps-ville-evrard.fr/secteurs/adultes-et-ados/g18",
+    "archive_pending": true,
+    "sha256": "40a4dc8dcdddb7560401cb25fbeda7ea28e784a62993658b585ced8bf3087576",
+    "file": "eps-ville-evrard-93g18-2026.html",
+    "first": true,
+    "drops": {
+      "93G18": [
+        "CATTP",
+        "Unité d’hospitalisation temps plein UHTP et « dispositifs logements » EPS Ville-Évrard"
+      ]
+    }
   }
 }
