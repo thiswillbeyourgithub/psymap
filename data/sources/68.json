@@ -80,8 +80,9 @@
     "title": "Santé.fr, CATTP de Sierentz (GHRMSA)",
     "edition": "novembre 2026",
     "url": "https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/sierentz/ghrmsa-cattp-sierentz",
-    "archive_pending": true,
-    "sha256": "dd1a3c0f933fc5827475041cd882e72834bf596202089754f2adedc921066423",
+    "archive": "https://web.archive.org/web/20261230224943id_/https://www.sante.fr/centre-daccueil-therapeutique-temps-partiel-cattp/sierentz/ghrmsa-cattp-sierentz",
+    "pinned": "archive",
+    "sha256": "e4e1bdc692d15039366ddf9afb27af8d0aa9638474730f051d66ff54189a98e4",
     "file": "sante-fr-ghrmsa-cattp-sierentz-2026.html"
   },
   "ghrmsa-cmp-enfants-3-11": {

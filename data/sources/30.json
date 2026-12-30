@@ -27,8 +27,9 @@
     "title": "CHU de Nîmes, CMP adultes rue des Tilleuls",
     "edition": "juillet 2025",
     "url": "https://www.chu-nimes.fr/poles/pole-psychiatrie/centre-medico-psychologique-pour-adultes-rue-tilleuls",
-    "archive_pending": true,
-    "sha256": "3f1a3be344815cf0a0441650187bcd333ef4eb9d52cfb989edcaee0e2405d954",
+    "archive": "https://web.archive.org/web/20261230223030id_/https://www.chu-nimes.fr/poles/pole-psychiatrie/centre-medico-psychologique-pour-adultes-rue-tilleuls",
+    "pinned": "archive",
+    "sha256": "848754e49bc420737d5c07befed4ee1dde1eab7a55b38ef89b29f13e7cddeec1",
     "file": "chu-nimes-cmp-tilleuls-2025.html"
   },
   "ch-ales-psychiatrie-adulte-2026": {

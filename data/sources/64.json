@@ -115,8 +115,9 @@
     "title": "CH de la Côte Basque, CMP de Saint-Palais (secteur 6)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-cote-basque.fr/offre-de-soins/psychiatrie/les-unites-sectorielle/secteur-6/unites-extra-hospitaliere/centre-medico-psychologique-cmp-de-saintpalais/",
-    "archive_pending": true,
-    "sha256": "1af2c53159323866b55761b6a9d6ac9f6d5093489f85352c1dc283a5b7bf5c03",
+    "archive": "https://web.archive.org/web/20261230224812id_/https://www.ch-cote-basque.fr/offre-de-soins/psychiatrie/les-unites-sectorielle/secteur-6/unites-extra-hospitaliere/centre-medico-psychologique-cmp-de-saintpalais/",
+    "pinned": "archive",
+    "sha256": "6ace66a62e6d4367a5d608975a93ef6257cf1908e041c07950ee3cb51e30541a",
     "file": "chcb-saint-palais-2026.html",
     "keep_finess": true
   },
