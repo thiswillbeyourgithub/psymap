@@ -96,5 +96,21 @@
         "LIAISON MATERNITÉ - CENTRE HOSPITALIER DE GONESSE"
       ]
     }
+  },
+  "ch-gonesse-clerambault-95g11": {
+    "note": "Adult sector page of the CH de Gonesse for the 11th sector (undated, its activity paragraph speaks of the end of the lockdown, consulted December 2026, no Wayback capture): the Unité de Clérambault ward, the CMP and CATTP at 34 avenue Pierre Sémard in Arnouville and the Hôtel-Dieu day hospital confirm the addresses and phones of the December 2025 Val-d'Oise guide. The guide's associative flats are not on the page and stay listed.",
+    "name": "Page « Unité de Clérambault - 11ème secteur », Centre hospitalier de Gonesse, consultée en décembre 2026",
+    "title": "CH de Gonesse, unité de Clérambault (11e secteur)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.hopital-de-gonesse.fr/service-de-soins/psychiatrie-adulte/unite-de-clerambaul-11-eme-secteur",
+    "archive_pending": true,
+    "sha256": "8bea912a7f2ae499208e94836b0d4de95fe890724ecd0a638bfdefd0345a0e97",
+    "file": "ch-gonesse-clerambault-95g11-2026.html",
+    "first": true,
+    "drops": {
+      "95G11": [
+        "UNITÉ DE CLÉRAMBAULT - CENTRE HOSPITALIER DE GONESSE"
+      ]
+    }
   }
 }

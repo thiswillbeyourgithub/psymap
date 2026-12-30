@@ -4531,7 +4531,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,"37 bis, rue de la Gare, 95170 Deuil-la-Barre",48.97531,2.33598,0.90,housenumber,Rue de la Gare,95170,Deuil-la-Barre,,95197
 95,"38, esplanade de l'Europe, 95100 Argenteuil",48.95282,2.22598,0.89,street,Esplanade de l’Europe,95100,Argenteuil,,95018
 95,"38, rue Carnot, 95420 Magny-en-Vexin",49.15488,1.78482,0.96,housenumber,Rue Carnot,95420,Magny-en-Vexin,,95355
-95,"38, rue de l'Hôtel-Dieu, 95500 Gonesse",48.98732,2.44835,0.89,street,Rue de l'Hôtel Dieu,95500,Gonesse,,95277
+95,"38, rue de l'Hôtel Dieu, 95500 Gonesse",48.98732,2.44835,0.89,street,Rue de l'Hôtel Dieu,95500,Gonesse,,95277
 95,"38, rue de la Station, 95130 Franconville",48.98640,2.23126,0.97,housenumber,Rue de la Station,95130,Franconville,,95252
 95,"4, avenue Charles de Gaulle, 95380 Chennevières-lès-Louvres",49.05058,2.50268,0.69,housenumber,Avenue Charles de Gaulle,95380,Louvres,,95351
 95,"4, place de Navarre, 95200 Sarcelles",48.97883,2.37767,0.97,housenumber,Place de Navarre,95200,Sarcelles,,95585
