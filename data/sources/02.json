@@ -11,5 +11,15 @@
     "file": "sante-fr-chauny-cmp-adultes-2026.html",
     "note": "The single CMP of 02G05 at its new address, also on the EPSM de l'Aisne page of the CMP (modified in December 2024); it replaces the 2025 F2RSM annuaire there (replace).",
     "replace": true
+  },
+  "epsmd-cmp-enfants-laon-2024": {
+    "note": "EPSMD page of the Laon child CMP (modified in December 2024): 2 route de Besny, 02000 Laon, same phone 03 23 27 18 40; older than the February 2025 F2RSM annuaire still displayed in 02I03 (10, place du Général Leclerc), so only cited by a note of data/structure-notes.csv.",
+    "name": "« Centre médico-psychologique pour enfants de Laon », EPSM départemental de l'Aisne, décembre 2024",
+    "title": "EPSMD de l'Aisne, CMP pour enfants de Laon",
+    "edition": "page modifiée en décembre 2024",
+    "url": "https://www.epsmd-aisne.fr/cmp/cmp-de-laon-2",
+    "archive_pending": true,
+    "sha256": "c1bd7e4f187c8771636d91c9ea33b7c4f1dd39cb00e2b22510db9a00e582f288",
+    "file": "epsmd-cmp-enfants-laon-2024.html"
   }
 }

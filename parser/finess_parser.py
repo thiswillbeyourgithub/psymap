@@ -686,7 +686,7 @@ def read_finess(path: Path) -> list[dict[str, str]]:
 SECTOR_CODE = r"(\d{2}|2[AB])[GI]\d{2}"
 
 
-def read_note_table(path: Path, key_fields: tuple[str, ...]) -> dict[tuple[str, ...], dict[str, str]]:
+def read_note_table(path: Path, key_fields: tuple[str, ...], optional: tuple[str, ...] = ()) -> dict[tuple[str, ...], dict[str, str]]:
     """
     The rows of a hand-written note table, each a note on one displayed
     structure with the official page behind it: data/finess-notes.csv
@@ -700,6 +700,9 @@ def read_note_table(path: Path, key_fields: tuple[str, ...]) -> dict[tuple[str, 
         other); its "code" column is a sector code.
     key_fields : tuple[str, ...]
         Columns naming the structure, e.g. ``("finess", "code")``.
+    optional : tuple[str, ...]
+        Columns ending the key that may be empty, e.g. ``("address",)`` to
+        tell apart structures of one name only when needed.
 
     Returns
     -------
@@ -718,10 +721,10 @@ def read_note_table(path: Path, key_fields: tuple[str, ...]) -> dict[tuple[str, 
     out: dict[tuple[str, ...], dict[str, str]] = {}
     with path.open(newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
-            key = tuple(r[k] for k in key_fields)
+            key = tuple(r[k] for k in key_fields + optional)
             if key in out:
                 raise ValueError(f"{path.name}: {key} listed twice")
-            if not all(v.strip() for v in key) or not re.fullmatch(SECTOR_CODE, r["code"]):
+            if not all(r[k].strip() for k in key_fields) or not re.fullmatch(SECTOR_CODE, r["code"]):
                 raise ValueError(f"{path.name}: {key} needs every key field and a sector code like 64I03")
             if not r["note"].strip() or not r["evidence_url"].startswith(("https://", "http://")):
                 raise ValueError(f"{path.name}: {key} needs a note and an http(s) evidence_url")

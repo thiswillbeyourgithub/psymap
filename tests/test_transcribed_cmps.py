@@ -18,7 +18,8 @@ from departments import sector_dept  # noqa: E402
 from structure_names import is_hospital_unit, norm  # noqa: E402
 from paths import TRANSCRIBED_CMPS_DIR  # noqa: E402
 from pdf_sources import PDF_SOURCES, source_path  # noqa: E402
-from transcribed_cmps import read_transcribed_rows, source_page_text  # noqa: E402
+from sector_assembly import unreached_cmps  # noqa: E402
+from transcribed_cmps import read_transcribed_cmps, read_transcribed_rows, source_page_text  # noqa: E402
 
 ROWS = read_transcribed_rows()
 # "+33 (0)5 61 77 78 46" normalizes to "33 0 5 61 77 78 46": read it as the
@@ -109,3 +110,13 @@ def test_files_are_read_in_name_order(tmp_path: Path) -> None:
     (tmp_path / "75.csv").write_text(header + "b,0,75G01,Y,2 rue B,02,\n", encoding="utf-8")
     (tmp_path / "2A.csv").write_text(header + "a,0,2AG01,X,1 rue A,01,\n", encoding="utf-8")
     assert [c.name for _, c in read_transcribed_rows(tmp_path)] == ["X", "Y"]
+
+
+def test_no_row_is_left_out(data: dict, france: dict) -> None:
+    """Every transcribed row reaches its sector: an f2rsm-cmp row of an Aisne
+    or Oise sector (data.jsonl, not an ANAP sector of france.jsonl) without
+    a "replace" page would be left out (the build warns,
+    sector_assembly.unreached_cmps); a note on a displayed annuaire CMP goes
+    to data/structure-notes.csv instead."""
+    sectors = {**data["sectors"], **france["sectors"]}
+    assert unreached_cmps(read_transcribed_cmps(), sectors, set(france["sectors"])) == []

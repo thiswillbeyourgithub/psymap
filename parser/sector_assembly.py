@@ -400,6 +400,71 @@ def placed_elsewhere(sectors: dict[str, dict], cmps: list[Cmp]) -> list[Cmp]:
     return [c for c in cmps if not listed(c)]
 
 
+def transcribed_targets(key: str, cmps: list[Cmp], sectors: dict[str, dict], codes: set[str]) -> set[str]:
+    """
+    The sectors the transcribed CMPs grouped under `key`
+    (read_transcribed_cmps) go to in add_sector_cmps: those of the build
+    outside the ANAP ones for a "first" source (a newer page put ahead of
+    a Psycom guide line), every sector of the build for a "replace" one,
+    only the ANAP sectors otherwise.
+
+    Parameters
+    ----------
+    key : str
+        PDF_SOURCES key of the group.
+    cmps : list[Cmp]
+        Its CMPs.
+    sectors : dict[str, dict]
+        Sectors of the build by code.
+    codes : set[str]
+        The codes of the ANAP sectors.
+
+    Returns
+    -------
+    set[str]
+        Sector codes, e.g. ``{"62I03"}``.
+    """
+    listed = {c.code for c in cmps} & set(sectors)
+    if PDF_SOURCES[key].get("first"):
+        return listed - codes
+    return listed if PDF_SOURCES[key].get("replace") else listed & codes
+
+
+def unreached_cmps(transcribed: dict[str, list[Cmp]], sectors: dict[str, dict], codes: set[str]) -> list[str]:
+    """
+    The transcribed CMPs add_sector_cmps leaves out because their group
+    targets no sector of theirs (transcribed_targets): an f2rsm-cmp row of
+    an Aisne or Oise sector, which only a "replace" page of the sector
+    brings in, or a row of a sector unknown to the build. The build warns
+    about them.
+
+    >>> cmp = Cmp(code="02I03", name="CMP infanto-juvénile", address="2 route de Besny, 02000 Laon", phones=[])
+    >>> sectors = {"02I03": {}, "62I03": {}}
+    >>> unreached_cmps({"f2rsm-cmp": [cmp, Cmp(code="62I03", name="CMP", address="", phones=[])]}, sectors, {"62I03"})
+    ["f2rsm-cmp 02I03 'CMP infanto-juvénile'"]
+
+    Parameters
+    ----------
+    transcribed : dict[str, list[Cmp]]
+        read_transcribed_cmps.
+    sectors : dict[str, dict]
+        Sectors of the build by code.
+    codes : set[str]
+        The codes of the ANAP sectors.
+
+    Returns
+    -------
+    list[str]
+        "key code 'name'" of each CMP left out.
+    """
+    return [
+        f"{key} {c.code} {c.name!r}"
+        for key, cmps in transcribed.items()
+        for c in cmps
+        if c.code not in transcribed_targets(key, cmps, sectors, codes)
+    ]
+
+
 def add_sector_cmps(
     *, sectors: dict[str, dict], codes: set[str], guides: dict[str, dict], entries: list[dict], renumbered: list, doc: dict, moves: dict
 ) -> tuple[list[dict], list]:
@@ -491,13 +556,15 @@ def add_sector_cmps(
     # 87.csv) would otherwise be wiped from a sector whose own source comes
     # later (87I01 and its ITARD page).
     transcribed = read_transcribed_cmps()
+    if ignored := unreached_cmps(transcribed, sectors, codes):
+        logger.warning(f"transcribed CMPs reaching no sector of their source, left out: {ignored}")
     for key in sorted(transcribed, key=lambda k: bool(PDF_SOURCES[k].get("append"))):
         cmps = transcribed[key]
+        listed = transcribed_targets(key, cmps, sectors, codes)
         if PDF_SOURCES[key].get("first"):
             guides[key] = guide_entry(key)
-            append_structures(sectors, [c for c in cmps if c.code in sectors and c.code not in codes], key, first=True)
+            append_structures(sectors, [c for c in cmps if c.code in listed], key, first=True)
             continue
-        listed = {c.code for c in cmps} & (set(sectors) if PDF_SOURCES[key].get("replace") else codes)
         if PDF_SOURCES[key].get("append"):
             guides[key] = guide_entry(key)
             append_structures(sectors, [c for c in cmps if c.code in listed], key)
@@ -538,7 +605,7 @@ def add_sector_cmps(
     return issues, finess_rows
 
 
-def read_structure_notes(path: Path = STRUCTURE_NOTES_FILE) -> dict[tuple[str, str], dict]:
+def read_structure_notes(path: Path = STRUCTURE_NOTES_FILE) -> dict[tuple[str, str, str], dict]:
     """
     The notes on structures with no row of their own to carry one (a
     Psycom guide or the F2RSM annuaire is their source,
@@ -553,18 +620,20 @@ def read_structure_notes(path: Path = STRUCTURE_NOTES_FILE) -> dict[tuple[str, s
     Parameters
     ----------
     path : Path
-        CSV with the columns code, name, phones (separated by " / ", empty
-        for a note alone), note, evidence_url (finess_parser.read_note_table);
+        CSV with the columns code, name, address (empty unless the sector
+        has several structures of that name, e.g. the three « CMP
+        infanto-juvénile » of 02I03), phones (separated by " / ", empty for
+        a note alone), note, evidence_url (finess_parser.read_note_table);
         with phones, the evidence_url is the url of their source entry.
 
     Returns
     -------
-    dict[tuple[str, str], dict]
+    dict[tuple[str, str, str], dict]
         Note, phones and source key (PDF_SOURCES, "" without phones) by
-        (sector code, structure name), e.g. ``{("60G02", "CMP Mary
-        Cassatt"): {"note": "La page du CHI Isarien (2023) donne le 2 bis rue
+        (sector code, structure name, displayed address or ""), e.g.
+        ``{("60G02", "CMP Mary Cassatt", ""): {"note": "La page du CHI Isarien (2023) donne le 2 bis rue
         du 8 mai 1945.", "phones": [], "source": ""}, ("77G09", "CATTG
-        COULOMMIERS - GHEF"): {"note": "Le guide (2025) donne le 01 64 65 73
+        COULOMMIERS - GHEF", ""): {"note": "Le guide (2025) donne le 01 64 65 73
         35.", "phones": ["01 64 65 38 74"], "source":
         "ghef-psychiatrie-adulte-page-77g09"}}``.
 
@@ -574,8 +643,8 @@ def read_structure_notes(path: Path = STRUCTURE_NOTES_FILE) -> dict[tuple[str, s
         As read_note_table, and on a phone not written like 01 23 45 67 89
         or one whose evidence_url is not the url of a single source entry.
     """
-    out: dict[tuple[str, str], dict] = {}
-    for key, row in read_note_table(path, ("code", "name")).items():
+    out: dict[tuple[str, str, str], dict] = {}
+    for key, row in read_note_table(path, ("code", "name"), optional=("address",)).items():
         phones = [p.strip() for p in row["phones"].split(" / ") if p.strip()]
         sources = [k for k, s in PDF_SOURCES.items() if s.get("url") == row["evidence_url"]] if phones else [""]
         if not all(re.fullmatch(PHONE_NUMBER, p) for p in phones) or len(sources) != 1:
@@ -584,10 +653,10 @@ def read_structure_notes(path: Path = STRUCTURE_NOTES_FILE) -> dict[tuple[str, s
     return out
 
 
-def add_structure_notes(sectors: dict[str, dict], units: list[dict], notes: dict[tuple[str, str], dict]) -> list[str]:
+def add_structure_notes(sectors: dict[str, dict], units: list[dict], notes: dict[tuple[str, str, str], dict]) -> list[str]:
     """
     Add each note of read_structure_notes to the one structure of its
-    sector with its name, after the note it has. A note with phones also
+    sector with its name (and address, when given), after the note it has. A note with phones also
     gives them to that structure and to its copies (its "k",
     identity.assign_identities: the 77G09 CATTG Coulommiers is printed in
     77G10 and in an intersector list too), each citing their page ("g") and
@@ -601,7 +670,7 @@ def add_structure_notes(sectors: dict[str, dict], units: list[dict], notes: dict
         Sectors of the build by code, their structures changed in place.
     units : list[dict]
         Units of the build, the copies of their structures changed in place.
-    notes : dict[tuple[str, str], dict]
+    notes : dict[tuple[str, str, str], dict]
         read_structure_notes.
 
     Returns
@@ -613,18 +682,22 @@ def add_structure_notes(sectors: dict[str, dict], units: list[dict], notes: dict
 
     Examples
     --------
-    >>> sectors = {"78I02": {"st": [{"n": "HDJ", "p": [], "note": "Ados."}, {"n": "CMP", "p": []}, {"n": "CMP", "p": []}]}}
+    >>> sectors = {"78I02": {"st": [{"n": "HDJ", "p": [], "note": "Ados."}, {"n": "CMP", "a": "1 rue A", "p": []}, {"n": "CMP", "a": "2 rue B", "p": []}]}}
     >>> note = {"note": "x", "phones": [], "source": ""}
-    >>> add_structure_notes(sectors, [], {("78I02", "HDJ"): {**note, "note": "Le livret donne le 37."}, ("78I02", "CMP"): note, ("78I03", "HDJ"): note})
+    >>> add_structure_notes(sectors, [], {("78I02", "HDJ", ""): {**note, "note": "Le livret donne le 37."}, ("78I02", "CMP", ""): note, ("78I03", "HDJ", ""): note})
     ["78I02 'CMP'", "78I03 'HDJ'"]
     >>> sectors["78I02"]["st"][0]["note"]
     'Ados. Le livret donne le 37.'
+    >>> add_structure_notes(sectors, [], {("78I02", "CMP", "2 rue B"): {**note, "note": "La page donne le 3 rue C."}, ("78I02", "CMP", "9 rue Z"): note})
+    ["78I02 'CMP' at '9 rue Z'"]
+    >>> sectors["78I02"]["st"][2]["note"]
+    'La page donne le 3 rue C.'
     >>> sectors = {"77G09": {"st": [{"n": "CATTG", "p": ["01 64 65 73 35"], "k": 3}]}}
     >>> units = [{"st": [{"n": "CATTG", "p": ["01 64 65 73 35"], "k": 3}]}]
     >>> newer = {"phones": ["01 64 65 38 74"], "source": "ghef-page"}
-    >>> add_structure_notes(sectors, units, {("77G09", "CATTG"): {**newer, "note": "Le guide donne le 01 64 75 38 74."}})
+    >>> add_structure_notes(sectors, units, {("77G09", "CATTG", ""): {**newer, "note": "Le guide donne le 01 64 75 38 74."}})
     ["77G09 'CATTG' (note without 01 64 65 73 35)"]
-    >>> add_structure_notes(sectors, units, {("77G09", "CATTG"): {**newer, "note": "Le guide donne le 01 64 65 73 35."}})
+    >>> add_structure_notes(sectors, units, {("77G09", "CATTG", ""): {**newer, "note": "Le guide donne le 01 64 65 73 35."}})
     []
     >>> units[0]["st"][0]
     {'n': 'CATTG', 'p': ['01 64 65 38 74'], 'k': 3, 'g': 'ghef-page', 'note': 'Le guide donne le 01 64 65 73 35.'}
@@ -635,10 +708,10 @@ def add_structure_notes(sectors: dict[str, dict], units: list[dict], notes: dict
             if "k" in s:
                 copies.setdefault(s["k"], []).append(s)
     refused = []
-    for (code, name), row in notes.items():
-        found = [s for s in sectors.get(code, {}).get("st", []) if s["n"] == name]
+    for (code, name, address), row in notes.items():
+        found = [s for s in sectors.get(code, {}).get("st", []) if s["n"] == name and address in ("", s.get("a"))]
         if len(found) != 1:
-            refused.append(f"{code} {name!r}")
+            refused.append(f"{code} {name!r}" + (f" at {address!r}" if address else ""))
             continue
         targets = copies.get(found[0].get("k"), found) if row["phones"] else found
         replaced = {p for s in targets for p in s["p"]} - set(row["phones"]) if row["phones"] else set()

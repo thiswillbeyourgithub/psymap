@@ -117,7 +117,7 @@ def test_every_department_is_indexed(data: dict) -> None:
     # (parser/issues.py); "ban": the source of the approximate streets
     # (parser/ban.py).
     # The pages giving only the phones of a structure (data/structure-notes.csv).
-    phone_pages = {row["source"] for (code, _), row in read_structure_notes().items() if row["source"] and sector_dept(code) in PSYCOM_DEPTS | HDF_DEPTS}
+    phone_pages = {row["source"] for (code, *_), row in read_structure_notes().items() if row["source"] and sector_dept(code) in PSYCOM_DEPTS | HDF_DEPTS}
     assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES | FIRST_SOURCES | CHECK_SOURCES | phone_pages | {"anap", "ban", "finess"}
 
 
