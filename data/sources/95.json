@@ -112,5 +112,27 @@
         "UNITÉ DE CLÉRAMBAULT - CENTRE HOSPITALIER DE GONESSE"
       ]
     }
+  },
+  "simone-veil-cmp-ermont-95g03": {
+    "note": "Page of the CH Simone Veil (Eaubonne-Montmorency) for the 95G03 CMP and CATTP in Ermont (undated, consulted December 2026, no Wayback capture): 1 rue Saint-Flaive Prolongée, 01 39 89 93 65, as in the December 2025 Val-d'Oise guide. The site's pages for the 95G03 day hospital and ward give phones but no street address, so the guide rows stay.",
+    "name": "Page « Centre d'accueil thérapeutique à temps partiel (CATTP) et Centre Médico-psychologique (CMP) - Ermont », Hôpital Simone Veil, consultée en décembre 2026",
+    "title": "Hôpital Simone Veil, CMP et CATTP d'Ermont",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.hopital-simoneveil.fr/services/centre-daccueil-therapeutique-a-temps-partiel-cattp-et-centre-medico-psychologique-cmp-ermont/",
+    "archive_pending": true,
+    "sha256": "b07f969b40ea47f7d2e3e98d124c15e53ff035583fa415b205ade1c66c868d38",
+    "file": "simone-veil-cmp-ermont-95g03-2026.html",
+    "first": true
+  },
+  "simone-veil-cmp-montmorency-95g07": {
+    "note": "Page of the CH Simone Veil (Eaubonne-Montmorency) for the 95G07 adult CMP (undated, consulted December 2026, no Wayback capture): CMP and CATTP at 1 ter rue Jean Moulin in Montmorency, 01 34 06 64 79, as in the December 2025 Val-d'Oise guide. The site's pages for the Le Cèdre day hospital and the Zarifian ward give phones but no street address, so the guide rows stay.",
+    "name": "Page « Centre Médico-Psychologique - adultes secteur G07 », Hôpital Simone Veil, consultée en décembre 2026",
+    "title": "Hôpital Simone Veil, CMP adultes du secteur G07",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.hopital-simoneveil.fr/services/centre-medico-psychologique-adultes-secteur-g07/",
+    "archive_pending": true,
+    "sha256": "216a862bba849be8543c9cb1fddb8cb12f13bade4ded031a5ffd6818230bda89",
+    "file": "simone-veil-cmp-montmorency-95g07-2026.html",
+    "first": true
   }
 }

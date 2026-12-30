@@ -4434,6 +4434,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 94,"Rue Dunoyer de Segonzac, 94510 La Queue-en-Brie",48.78924,2.57662,0.95,street,Rue Dunoyer de Segonzac,94510,La Queue-en-Brie,,94060
 94,"Résidence Montaleau, 1, place de la Gare, 94370 Sucy-en-Brie",48.77143,2.50917,0.96,housenumber,Place de la Gare,94370,Sucy-en-Brie,,94071
 94,"Résidence « Le Boécien », 4 bis, rue de Paris, 94470 Boissy-Saint-Léger",48.75291,2.50769,0.84,housenumber,Rue de Paris,94470,Boissy-Saint-Léger,,94004
+95,"1 Rue Saint-Flaive Prolongée, 95120 Ermont",48.99105,2.26083,0.96,housenumber,Rue Saint Flaive Prolongée,95120,Ermont,,95219
+95,"1 Ter, Rue Jean Moulin, 95160 Montmorency",48.98767,2.31727,0.89,housenumber,Rue Jean Moulin,95160,Montmorency,,95428
 95,"1 ter, rue Jean Moulin, 95160 Montmorency",48.98767,2.31727,0.89,housenumber,Rue Jean Moulin,95160,Montmorency,,95428
 95,"1, avenue des Beguines, 95000 Cergy",49.05017,2.03694,0.86,housenumber,Avenue des Béguines,95800,Cergy,,95127
 95,"1, avenue des Béguines, 95000 Cergy",49.05017,2.03694,0.86,housenumber,Avenue des Béguines,95800,Cergy,,95127
