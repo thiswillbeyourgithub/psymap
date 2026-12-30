@@ -54,9 +54,9 @@
     }
   },
   "ghsif-psychiatrie-generale-77g03": {
-    "note": "GHSIF adult psychiatry page (undated, consulted December 2026): CMP Melun at 2 rue Fréteau de Pény (the former Marc Jacquet hospital site), 01 64 71 66 99, newer than the 2025 Paris-region guide's 8, rue de Vaux, which its row notes.",
-    "name": "Page « Psychiatrie générale » (77G03, Seine-et-Marne), Groupe hospitalier Sud Île-de-France, consultée en décembre 2026",
-    "title": "GHSIF, psychiatrie générale (77G03)",
+    "note": "GHSIF adult psychiatry page (undated, consulted December 2026), newer than the 2025 Paris-region guide. It names no sector: its CMPs are placed by the guide's sector of the same town (Brie-Comte-Robert 77G01, Savigny-le-Temple 77G02, Melun 77G03, Dammarie-les-Lys 77G04). CMP Melun at 2 rue Fréteau de Pény (the former Marc Jacquet hospital site), 01 64 71 66 99, where the guide gives 8, rue de Vaux; CMP and CATTP Brie-Comte-Robert at 7 rue Petit de Beauverger (guide: 17); CMP Dammarie-les-Lys 01 64 10 28 60 (guide: 01 81 74 27 70): the rows note the guide's values. The intersectoral wards and the Melun day hospital, sector unnamed, are not transcribed.",
+    "name": "Page « Psychiatrie générale » (77G01 à 77G04, Seine-et-Marne), Groupe hospitalier Sud Île-de-France, consultée en décembre 2026",
+    "title": "GHSIF, psychiatrie générale (77G01 à 77G04)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ghsif.fr/Psychiatrie-generale/5/101/43",
     "archive_pending": true,
@@ -65,14 +65,15 @@
     "first": true
   },
   "ghsif-pedopsychiatrie-77i02": {
-    "note": "GHSIF child psychiatry page (undated, consulted December 2026): CMP Brie Comte Robert, Les Chaperons I, 7 rue du 19 mars 1962, 01 81 74 31 60. Same month as the Santé.fr fiche (01 64 05 11 39, 1 rue du 19 Mars 1962), so the guide line it agrees with stays shown and both are cited in a structure note.",
+    "note": "GHSIF child psychiatry page (undated, consulted December 2026), the hospital's one child sector 77I02, newer than the 2025 Paris-region guide: its day hospital (01 64 71 69 78, guide 01 64 87 04 87), CATTP Sénart, LEPI and five CMPs come first. CMP Brie Comte Robert, Les Chaperons I, 7 rue du 19 mars 1962, 01 81 74 31 60 is not transcribed: the Santé.fr fiche of the same month gives 01 64 05 11 39 at 1 rue du 19 Mars 1962, so the guide line it agrees with stays shown and both are cited in a structure note.",
     "name": "Page « Pédopsychiatrie » (77I02, Seine-et-Marne), Groupe hospitalier Sud Île-de-France, consultée en décembre 2026",
     "title": "GHSIF, pédopsychiatrie (77I02)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ghsif.fr/Pedo-Psychiatrie/5/101/41",
     "archive_pending": true,
     "sha256": "1e7e6aed6e9af86d1a336756c0ebbef62f7fe011bc7cd416b6e21a8d90fc9527",
-    "file": "ghsif-pedopsychiatrie-77i02-2026.html"
+    "file": "ghsif-pedopsychiatrie-77i02-2026.html",
+    "first": true
   },
   "sante-fr-cmp-chaperons-77i02": {
     "note": "Santé.fr fiche of the CMP Les Chaperons (content date December 2026): 1 rue du 19 Mars 1962, 01 64 05 11 39, the guide's phone; cited in the structure note of the guide line (see ghsif-pedopsychiatrie-77i02).",

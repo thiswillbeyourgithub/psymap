@@ -2800,13 +2800,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 76,"place des Marronniers, 76330 Port-Jérôme-sur-Seine",49.49515,0.56919,0.95,street,Place des Marronniers,76330,Port-Jérôme-sur-Seine,Notre-Dame-de-Gravenchon,76476
 76,"rue Jules Saint Saens, 76460 Saint-Valery-en-Caux",49.86234,0.70975,0.95,street,Rue Jules Saint-Saëns,76460,Saint-Valery-en-Caux,,76655
 76,"rue du Docteur Villers, Bp 310, 76503 Elbeuf",49.30593,1.04159,0.63,locality,,76410,Saint-Aubin-lès-Elbeuf,,76561
+77,"1 Résidence du Parc de la Mairie, 77190 Dammarie-les-Lys",48.51636,2.63488,0.95,housenumber,Residence du Parc de la Mairie,77190,Dammarie-les-Lys,,77152
 77,"1, avenue Marne-et-gondoire, 77600 Bussy-Saint-Martin",48.84053,2.66594,0.94,housenumber,Avenue Marne et Gondoire,77600,Bussy-Saint-Martin,,77059
 77,"1, cours de la Gondoire, 77600 Jossigny",48.85027,2.76889,0.94,housenumber,Cours de la Gondoire,77600,Jossigny,,77237
 77,"1, rue Cabanis - 75014 Paris",48.83023,2.34045,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
 77,"1, rue Raoul de Presles, 77440 Lizy-sur-Ourcq",49.02479,3.02217,0.95,housenumber,Rue Raoul de Presles,77440,Lizy-sur-Ourcq,,77257
 77,"1, rue Traversière, 77130 Montereau-Fault-Yonne",48.39544,2.95791,0.95,housenumber,Rue Traversière,77130,Montereau-Fault-Yonne,,77305
 77,"1, rue de l'île Saint-pierre, 77590 Bois-le-Roi",48.48186,2.70784,0.95,housenumber,Rue de l'Ile Saint Pierre,77590,Bois-le-Roi,,77037
-77,"1, résidence du Parc de la Mairie, 77190 Dammarie-les-Lys",48.51636,2.63488,0.95,housenumber,Residence du Parc de la Mairie,77190,Dammarie-les-Lys,,77152
 77,"10, route de Cannes, 77130 Varennes-sur-Seine",48.37374,2.95909,0.96,housenumber,Route de Cannes,77130,Varennes-sur-Seine,,77482
 77,"12, rue des Murs, 77650 Longueville",48.51585,3.24150,0.95,housenumber,Rue des Murs,77650,Longueville,,77260
 77,"126 ter, avenue Aristide Briand, 77270 Villeparisis",48.95050,2.60496,0.92,housenumber,Avenue Aristide Briand,77270,Villeparisis,,77514
@@ -2816,14 +2816,13 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 77,"15, rue des Chaudins, 77140 Nemours",48.26199,2.70412,0.96,housenumber,Rue des Chaudins,77140,Nemours,,77333
 77,"17, avenue du Maréchal Juin, 77000 Melun",48.54458,2.67835,0.96,housenumber,Avenue du Maréchal Juin,77000,Melun,,77288
 77,"17, rue Patras, 77120 Coulommiers",48.81360,3.08262,0.96,housenumber,Rue Patras,77120,Coulommiers,,77131
-77,"17, rue Petit de Beauverger, 77170 Brie-Comte-Robert",48.69385,2.60576,0.96,housenumber,Rue Petit de Beauverger,77170,Brie-Comte-Robert,,77053
 77,"17, rue Raymond Counil, 77500 Chelles",48.87242,2.58144,0.97,housenumber,Rue Raymond Counil,77500,Chelles,,77108
 77,"18, rue du Petit Huet, 77640 Jouarre",48.92795,3.12853,0.87,housenumber,Rue Petit Huet,77640,Jouarre,,77238
 77,"183, rue Grande, 77300 Fontainebleau",48.41098,2.70498,0.97,housenumber,Rue Grande,77300,Fontainebleau,,77186
 77,"19, allée de la Lisière, 77420 Champs-sur-Marne",48.84784,2.58809,0.96,housenumber,Allée de la Lisière,77420,Champs-sur-Marne,,77083
 77,"19, rue du Docteur Lardanchet, 77610 Neufmoutiers-en-Brie",48.76514,2.82025,0.95,housenumber,Rue du Docteur Lardanchet,77610,Neufmoutiers-en-Brie,,77336
 77,"19, rue Émile Ronne, 77290 Mitry-Mory",48.97901,2.62292,0.96,housenumber,Rue Emile Ronne,77290,Mitry-Mory,,77294
-77,"190, rue des Pièces de Lugny, 77550 Moissy-Cramayel",48.62584,2.58033,0.97,housenumber,Rue des Pièces de Lugny,77550,Moissy-Cramayel,,77296
+77,"190 rue des Pièces de Lugny, 77550 Moissy-Cramayel",48.62584,2.58033,0.97,housenumber,Rue des Pièces de Lugny,77550,Moissy-Cramayel,,77296
 77,"2 bis, rue d'Orgemont, 77100 Meaux",48.95593,2.87000,0.79,housenumber,Rue d'Orgemont,77100,Meaux,,77284
 77,"2 rue Fréteau de Pény, 77000 Melun",48.53878,2.66618,0.90,street,Rue Fréteau de Pény,77000,Melun,,77288
 77,"2 ter, rue René Cassin, 77000 Melun",48.55144,2.67309,0.88,housenumber,Rue René Cassin,77000,Melun,,77288
@@ -2833,8 +2832,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 77,"2, rue des Arches, 77710 Nanteau-sur-Lunain",48.25962,2.80352,0.94,housenumber,Rue des Arches,77710,Nanteau-sur-Lunain,,77329
 77,"2, rue du Bac, 77660 Saint-Jean-les-Deux-Jumeaux",48.95248,3.01883,0.94,housenumber,Rue du Bac,77660,Saint-Jean-les-Deux-Jumeaux,,77415
 77,"2-4, cours de la Gondoire, 77600 Jossigny",48.84928,2.77169,0.90,housenumber,Cours de la Gondoire,77600,Jossigny,,77237
+77,"20 rue Marcelline Leloup, 77176 Savigny-le-Temple",48.59454,2.58350,0.94,housenumber,Rue Marceline Leloup,77176,Savigny-le-Temple,,77445
 77,"20, rue Ganneval, 77230 Dammartin-en-Goële",49.05506,2.67936,0.97,housenumber,Rue Ganneval,77230,Dammartin-en-Goële,,77153
-77,"20, rue Marcelline Leloup, 77176 Savigny-le-Temple",48.59454,2.58350,0.94,housenumber,Rue Marceline Leloup,77176,Savigny-le-Temple,,77445
 77,"20, square du 8 Mai 1945, 77610 Fontenay-Trésigny",48.70640,2.87421,0.95,housenumber,Square du 8 Mai 1945,77610,Fontenay-Trésigny,,77192
 77,"201, rue de Noisement, 77550 Moissy-Cramayel",48.63241,2.59759,0.87,street,Rue de Noisement,77550,Moissy-Cramayel,,77296
 77,"23, boulevard Chilperic, 77500 Chelles",48.87429,2.58643,0.97,housenumber,Boulevard Chilpéric,77500,Chelles,,77108
@@ -2843,13 +2842,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 77,"25, avenue du Gendarme Castermant, 77500 Chelles",48.87803,2.60112,0.97,housenumber,Avenue du Gendarme Castermant,77500,Chelles,,77108
 77,"26, place des Colliberts, 77185 Lognes",48.83559,2.63598,0.96,housenumber,Place des Colliberts,77185,Lognes,,77258
 77,"27, avenue de Strasbourg, 77120 Coulommiers",48.80706,3.08377,0.97,housenumber,Avenue de Strasbourg,77120,Coulommiers,,77131
+77,"270 avenue Marc Jacquet, 77000 Melun",48.55690,2.64326,0.96,housenumber,Avenue Marc Jacquet,77000,Melun,,77288
 77,"270, avenue Marc Jacquet - 77000 Melun",48.55690,2.64326,0.96,housenumber,Avenue Marc Jacquet,77000,Melun,,77288
 77,"270, avenue Marc Jacquet, 77000 Melun",48.55690,2.64326,0.96,housenumber,Avenue Marc Jacquet,77000,Melun,,77288
 77,"278, rue de la Fosse Aux Anglais, 77190 Dammarie-les-Lys",48.53078,2.64452,0.97,housenumber,Rue de la Fosse aux Anglais,77190,Dammarie-les-Lys,,77152
 77,"28, avenue Victor Hugo, 77120 Coulommiers",48.81450,3.08278,0.96,housenumber,Avenue Victor Hugo,77120,Coulommiers,,77131
 77,"2a, rue d'Orgemont, 77100 Meaux",48.95593,2.86985,0.97,housenumber,Rue d'Orgemont,77100,Meaux,,77284
 77,"3 bis, rue Pierre Mendès France, 77200 Torcy",48.84086,2.65274,0.90,housenumber,Rue Pierre Mendes France,77200,Torcy,,77468
-77,"3, quai de Seine, 77000 La Rochette",48.52425,2.66926,0.95,housenumber,Quai de Seine,77000,La Rochette,,77389
+77,"3 quai de Seine, 77000 La Rochette",48.52425,2.66926,0.95,housenumber,Quai de Seine,77000,La Rochette,,77389
 77,"3, rue Pierre Mendès France, 77200 Torcy",48.84090,2.65282,0.96,housenumber,Rue Pierre Mendes France,77200,Torcy,,77468
 77,"3, rue de l'Avenir, 77340 Pontault-Combault",48.80345,2.61218,0.83,housenumber,Avenue de l'Avenir,77340,Pontault-Combault,,77373
 77,"30, avenue Carnot, 77140 Nemours",48.26908,2.68604,0.97,housenumber,Avenue Carnot,77140,Nemours,,77333
@@ -2871,7 +2871,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 77,"4, square Pierre et Marie Curie, 77100 Meaux",48.94899,2.90244,0.96,housenumber,Square Pierre et Marie Curie,77100,Meaux,,77284
 77,"40, avenue de Verdun, 77290 Mitry-Mory",48.95470,2.59698,0.97,housenumber,Avenue de Verdun,77290,Mitry-Mory,,77294
 77,"41, rue de Valengelier, 77500 Chelles",48.89147,2.59686,0.87,housenumber,Rue du Valengelier,77500,Chelles,,77108
-77,"48, square Nobel, 77350 Le Mée-sur-Seine",48.54541,2.61715,0.64,street,Square Poncelet,77350,Le Mée-sur-Seine,,77285
+77,"48 square Nobel, 77350 Le Mée-sur-Seine",48.54541,2.61715,0.64,street,Square Poncelet,77350,Le Mée-sur-Seine,,77285
 77,"5, rue Germaine Bouret, 77250 Villemer",48.31083,2.81308,0.94,housenumber,Rue Germaine Bouret,77250,Villemer,,77506
 77,"5, rue Jean Jaurès, 77410 Claye-Souilly",48.94487,2.68254,0.97,housenumber,Rue Jean Jaurès,77410,Claye-Souilly,,77118
 77,"5, rue de la Borne Blanche, 77380 Combs-la-Ville",48.65766,2.55129,0.96,housenumber,Rue de la Borne Blanche,77380,Combs-la-Ville,,77122
@@ -2896,12 +2896,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 77,"7, rue du 19 mars 1962, 77170 Brie-Comte-Robert",48.68543,2.61432,0.96,housenumber,Rue du 19 Mars 1962,77170,Brie-Comte-Robert,,77053
 77,"7, rue du Docteur Nicole Mangin, 77400 Lagny-sur-Marne",48.87308,2.69822,0.96,housenumber,rue du docteur nicole mangin,77400,Lagny-sur-Marne,,77243
 77,"7, rue du Moulin des Prés, 77120 Coulommiers",48.82102,3.08400,0.96,housenumber,Rue du Moulin des Prés,77120,Coulommiers,,77131
-77,"70, rue Jean-Philippe Rameau, 77190 Dammarie-les-Lys",48.51675,2.63582,0.82,housenumber,Allée Jean Philippe Rameau,77190,Dammarie-les-Lys,,77152
-77,"73, avenue Léon Blum, 77176 Savigny-le-Temple",48.59652,2.58139,0.96,housenumber,Avenue Léon Blum,77176,Savigny-le-Temple,,77445
-77,"77, avenue Jean Jaurès, 77176 Savigny-le-Temple",48.59657,2.57809,0.96,housenumber,Avenue Jean Jaures,77176,Savigny-le-Temple,,77445
+77,"70 rue Jean-Philippe Rameau, 77190 Dammarie-les-Lys",48.51675,2.63582,0.82,housenumber,Allée Jean Philippe Rameau,77190,Dammarie-les-Lys,,77152
+77,"73 avenue Léon Blum, 77176 Savigny-le-Temple",48.59652,2.58139,0.96,housenumber,Avenue Léon Blum,77176,Savigny-le-Temple,,77445
+77,"77 avenue Jean Jaurès, 77176 Savigny-le-Temple",48.59657,2.57809,0.96,housenumber,Avenue Jean Jaures,77176,Savigny-le-Temple,,77445
+77,"8 rue de l'Aluminium, 77176 Savigny-le-Temple",48.59483,2.58703,0.96,housenumber,Rue de l’Aluminium,77176,Savigny-le-Temple,,77445
 77,"8, avenue Pierre de Coubertin, 77610 Fontenay-Trésigny",48.70878,2.87073,0.95,housenumber,Avenue Pierre de Coubertin,77610,Fontenay-Trésigny,,77192
 77,"8, rue Martial Cordier, 77120 Coulommiers",48.81293,3.07714,0.96,housenumber,Rue Martial Cordier,77120,Coulommiers,,77131
-77,"8, rue de l'Aluminium, 77176 Savigny-le-Temple",48.59483,2.58703,0.96,housenumber,Rue de l’Aluminium,77176,Savigny-le-Temple,,77445
 77,"8, rue de la Baraude, 77140 Nemours",48.26377,2.71154,0.95,housenumber,Rue de la Baraude,77140,Nemours,,77333
 77,"8, rue du Cottage, 77500 Chelles",48.86967,2.58040,0.76,housenumber,Rue des Cottages,77500,Chelles,,77108
 77,"85, rue Alfred Maury, 77100 Meaux",48.96772,2.88027,0.97,housenumber,Rue Alfred Maury,77100,Meaux,,77284
@@ -2910,6 +2910,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 77,"9, rue Saint-Merry, 77300 Fontainebleau",48.40199,2.68959,0.97,housenumber,Rue Saint-merry,77300,Fontainebleau,,77186
 77,"9, rue de la Petite Vitesse, 77210 Avon",48.41692,2.72788,0.96,housenumber,Rue de la Petite Vitesse,77210,Avon,,77014
 77,"Chemin des Grattons, 77160 Provins",48.54554,3.30015,0.95,street,Chemin des Grattons,77160,Provins,,77379
+77,"Hôpital Local Pavillon Hôtel Dieu, 7 rue Petit de Beauverger, 77170 Brie-Comte-Robert",48.69349,2.60770,0.96,housenumber,Rue Petit de Beauverger,77170,Brie-Comte-Robert,,77053
 77,"Place Pierre de Coubertin, 22, avenue du Général Leclerc, 77610 Fontenay-Trésigny",48.70924,2.86987,0.91,street,Avenue du General Leclerc,77610,Fontenay-Trésigny,,77192
 77,"Route de Valence, 77670 Vernou-la-Celle-sur-Seine",48.39976,2.87110,0.96,street,Route de Valence,77670,Vernou-la-Celle-sur-Seine,,77494
 77,"Rue Claude Bernard, 77000 La Rochette",48.52300,2.66726,0.95,street,Rue Claude Bernard,77000,La Rochette,,77389

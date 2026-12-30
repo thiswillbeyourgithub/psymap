@@ -316,7 +316,6 @@ def test_structure_names_are_names(data: dict) -> None:
     [
         # Blocks that run over to the next page (sector_parser.block_lines).
         ("93I04", "Unité thérapeutique d’accueil familial (UTAF)"),
-        ("77I02", "CMP MELUN - GHSIF"),
         ("75G12", "Équipe de Liaison Intersectorielle"),
         ("75G12", "SAFT Accueil familial thérapeutique"),
     ],
