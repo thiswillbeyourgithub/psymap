@@ -3999,7 +3999,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"1, place Youri Gagarine, 93200 Saint-Denis",48.93162,2.38178,0.97,housenumber,Place Youri Gagarine,93200,Saint-Denis,Saint-Denis,93066
 93,"1, rue Cabanis - 75014 Paris",48.83023,2.34045,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
 93,"1, rue Chaptal prolongée, 93800 Épinay-sur-Seine",48.95020,2.32170,0.96,housenumber,Rue Chaptal Prolongée,93800,Épinay-sur-Seine,,93031
-93,"1, rue Lépine, 93500 Pantin",48.89429,2.41990,0.97,housenumber,Rue Lépine,93500,Pantin,,93055
 93,"1, rue de la Pointe, 93230 Romainville",48.89322,2.43896,0.96,housenumber,Rue de la Pointe,93230,Romainville,,93063
 93,"1, rue de la vieille Mer, 93240 Stains",48.95351,2.39465,0.97,housenumber,Rue de la Vieille Mer,93240,Stains,,93072
 93,"10 bis, rue Henri Maillard, 93220 Gagny",48.88509,2.53345,0.89,housenumber,Rue Henri Maillard,93220,Gagny,,93032
@@ -4042,9 +4041,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"18 avenue de Verdun, 93130 Noisy-le-Sec",48.89567,2.45623,0.97,housenumber,Avenue de Verdun,93130,Noisy-le-Sec,,93053
 93,"18 rue de l'Avenir, 93800 Epinay-sur-Seine",48.95581,2.32973,0.97,housenumber,Rue de l'Avenir,93800,Épinay-sur-Seine,,93031
 93,"18 rue de l'avenir, 93800 Epinay-sur-Seine",48.95581,2.32973,0.97,housenumber,Rue de l'Avenir,93800,Épinay-sur-Seine,,93031
-93,"18, avenue de Verdun, 93130 Noisy-le-Sec",48.89567,2.45623,0.97,housenumber,Avenue de Verdun,93130,Noisy-le-Sec,,93053
 93,"18, avenue du Général Leclerc, 93120 La Courneuve",48.92642,2.37942,0.97,housenumber,Avenue du Général Leclerc,93120,La Courneuve,,93027
-93,"18, rue de l’Avenir, 93800 Épinay-sur-Seine",48.95581,2.32973,0.97,housenumber,Rue de l'Avenir,93800,Épinay-sur-Seine,,93031
 93,"19, avenue du Général de Gaulle, 93440 Dugny",48.94896,2.41453,0.96,housenumber,Avenue du Général de Gaulle,93440,Dugny,,93030
 93,"19, rue Desportes, 93400 Saint-Ouen",48.90248,2.34740,0.75,housenumber,Rue Desportes,93400,Saint-Ouen-sur-Seine,,93070
 93,"19/21, rue des Saules, 93800 Épinay-sur-Seine",48.95995,2.31015,0.90,housenumber,Rue des Saules,93800,Épinay-sur-Seine,,93031
@@ -4076,7 +4073,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"24/28, rue du Bois Moussay, 93240 Stains",48.95597,2.36926,0.89,housenumber,Rue du Bois Moussay,93240,Stains,,93072
 93,"26 avenue Honorine, 93700 Drancy",48.91826,2.45125,0.97,housenumber,Avenue Honorine,93700,Drancy,,93029
 93,"26, avenue Galle, 93370 Montfermeil",48.90098,2.58293,0.97,housenumber,Avenue Galle,93370,Montfermeil,,93047
-93,"26, avenue Honorine, 93700 Drancy",48.91826,2.45125,0.97,housenumber,Avenue Honorine,93700,Drancy,,93029
 93,"26, avenue Louis Lemesle, 93150 Le Blanc-Mesnil",48.93584,2.46564,0.97,housenumber,Avenue Louis Lemesle,93150,Le Blanc-Mesnil,,93007
 93,"26, avenue Roger Salengro, 93120 La Courneuve",48.93165,2.38667,0.97,housenumber,Avenue Roger Salengro,93120,La Courneuve,,93027
 93,"26, rue Roger Salengro, 93240 Stains",48.94801,2.38444,0.97,housenumber,Rue Roger Salengro,93240,Stains,,93072
@@ -4124,7 +4120,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"45, rue Richard Gardebled, 93110 Rosny-sous-Bois",48.87600,2.48400,0.97,housenumber,Rue Richard Gardebled,93110,Rosny-sous-Bois,,93064
 93,"46, avenue Médéric, 93160 Noisy-le-Grand",48.82965,2.56330,0.98,housenumber,Avenue Médéric,93160,Noisy-le-Grand,,93051
 93,"48 rue Louise Michel, 93000 Bobigny",48.91241,2.44411,0.97,housenumber,Rue Louise Michel,93000,Bobigny,,93008
-93,"48, rue Louise Michel, 93000 Bobigny",48.91241,2.44411,0.97,housenumber,Rue Louise Michel,93000,Bobigny,,93008
 93,"5 bis, cours de la République, 93290 Tremblay-en-France",48.95009,2.56623,0.92,housenumber,Cours de la République,93290,Tremblay-en-France,,93073
 93,"5 rue Léger Félicité Sonthonax, 93300 Aubervilliers",48.91289,2.38739,0.96,housenumber,Rue Léger Felicité Sonthonax,93300,Aubervilliers,,93001
 93,"5 rue Léger-Félicité Sonthonax, 93300 Aubervilliers",48.91289,2.38739,0.96,housenumber,Rue Léger Felicité Sonthonax,93300,Aubervilliers,,93001
@@ -4148,18 +4143,15 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"59, rue de Vincennes, 93100 Montreuil",48.85424,2.43579,0.98,housenumber,Rue de Vincennes,93100,Montreuil,,93048
 93,"59-61 rue Victor Hugo, 93170 Bagnolet",48.85777,2.42001,0.90,housenumber,Rue Victor Hugo,93170,Bagnolet,,93006
 93,"59/61, avenue des Verveines, 93370 Montfermeil",48.88518,2.55201,0.90,housenumber,Avenue des Verveines,93370,Montfermeil,,93047
-93,"59/61, rue Victor Hugo, 93170 Bagnolet",48.85777,2.42001,0.90,housenumber,Rue Victor Hugo,93170,Bagnolet,,93006
 93,"6 allée du Vercors, 93120 La Courneuve",48.93181,2.39608,0.96,housenumber,Allée du Vercors,93120,La Courneuve,,93027
 93,"6 bis, rue Auguste Poullain, 93200 Saint-Denis",48.94080,2.35569,0.91,housenumber,Rue Auguste Poullain,93200,Saint-Denis,Saint-Denis,93066
 93,"6 boulevard Maxime Gorki, 93240 Stains",48.95447,2.38358,0.97,housenumber,Boulevard Maxime Gorki,93240,Stains,,93072
-93,"6, boulevard Maxime Gorki, 93240 Stains",48.95447,2.38358,0.97,housenumber,Boulevard Maxime Gorki,93240,Stains,,93072
 93,"6, rue Auguste Poullain, 93200 Saint-Denis",48.94080,2.35575,0.97,housenumber,Rue Auguste Poullain,93200,Saint-Denis,Saint-Denis,93066
 93,"6, rue Paul Cézanne, 93360 Neuilly-Plaisance",48.85157,2.51451,0.96,housenumber,Rue Paul Cezanne,93360,Neuilly-Plaisance,,93049
 93,"6/8 bis, allée des Fougères, 93340 Le Raincy",48.89309,2.50778,0.85,housenumber,Allée des Fougères,93340,Le Raincy,,93062
 93,"60, rue Franklin, 93100 Montreuil",48.86370,2.44435,0.97,housenumber,Rue Franklin,93100,Montreuil,,93048
 93,"60, rue de la République, 93100 Montreuil",48.85224,2.41613,0.97,housenumber,Rue de la République,93100,Montreuil,,93048
 93,"61 rue du Général Leclerc, 93370 Montfermeil",48.89888,2.57365,0.97,housenumber,Rue du Génèral Leclerc,93370,Montfermeil,,93047
-93,"61, rue du Général Leclerc, 93370 Montfermeil",48.89888,2.57365,0.97,housenumber,Rue du Génèral Leclerc,93370,Montfermeil,,93047
 93,"64/66, rue Robespierre, 93100 Montreuil",48.85145,2.42410,0.90,housenumber,Rue Robespierre,93100,Montreuil,,93048
 93,"67, boulevard Alsace-Lorraine, 93110 Rosny-sous-Bois",48.88482,2.48275,0.94,housenumber,Boulevard d'Alsace-lorraine,93110,Rosny-sous-Bois,,93064
 93,"7, avenue Gambetta, 93270 Sevran",48.93213,2.53712,0.97,housenumber,Avenue Gambetta,93270,Sevran,,93071
@@ -4178,7 +4170,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 93,"8-10 allée du Glacis - appartements 181-182, 93160 Noisy-le-Grand",48.83869,2.57475,0.62,housenumber,Allee du Glacis,93160,Noisy-le-Grand,,93051
 93,"8-10 allée du Glacis - appartements 183-184, 93160 Noisy-le-Grand",48.83869,2.57475,0.62,housenumber,Allee du Glacis,93160,Noisy-le-Grand,,93051
 93,"8-10 allée du Glacis - appartements 186-187, 93160 Noisy-le-Grand",48.83869,2.57475,0.62,housenumber,Allee du Glacis,93160,Noisy-le-Grand,,93051
-93,"8/10, allée du Glacis, 93160 Noisy-le-Grand",48.83869,2.57475,0.92,housenumber,Allee du Glacis,93160,Noisy-le-Grand,,93051
 93,"8/10, rue Henri Becquerel, 93270 Sevran",48.94320,2.52777,0.84,street,Rue Henri Becquerel,93270,Sevran,,93071
 93,"8/10, rue Pierre Boudet, 93100 Montreuil",48.86073,2.46859,0.66,housenumber,Rue Pierre Curie,93100,Montreuil,,93048
 93,"81 avenue Jean Jaurès, 93110 Rosny-sous-Bois",48.86649,2.48708,0.98,housenumber,Avenue Jean Jaurès,93110,Rosny-sous-Bois,,93064
@@ -4458,6 +4449,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,"1, rue des Pieux, 95100 Argenteuil",48.96666,2.22678,0.96,housenumber,Rue des Pieux,95100,Argenteuil,,95018
 95,"1, rue du Commandant Marchand, 95400 Arnouville",48.99503,2.41675,0.96,housenumber,Rue du Commandant Marchand,95400,Arnouville,,95019
 95,"10 bis, route d'Argenteuil, 95240 Cormeilles-en-Parisis",48.97052,2.19921,0.92,housenumber,Route d'Argenteuil,95240,Cormeilles-en-Parisis,,95176
+95,"10 rue de l'Éclipse, 95800 Cergy St Christophe",49.05272,2.03073,0.68,housenumber,Rue de l'Eclipse,95800,Cergy,,95127
 95,"10, avenue Marceau, 95250 Beauchamp",49.01468,2.20267,0.96,housenumber,Avenue Marceau,95250,Beauchamp,,95051
 95,"10, rue Charles Gros, 95320 Saint-Leu-la-Forêt",49.00153,2.25011,0.88,housenumber,Rue Charles Cros,95320,Saint-Leu-la-Forêt,,95563
 95,"10, rue Gaston Maurer, 95870 Bezons",48.93555,2.21529,0.97,housenumber,Rue Gaston Maurer,95870,Bezons,,95063
@@ -4587,8 +4579,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 95,"7, rue du Parc, 95300 Ennery",49.06107,2.11118,0.95,housenumber,Rue du Parc,95300,Ennery,,95211
 95,"70, avenue Georges Clemenceau, 95100 Argenteuil",48.95620,2.23183,0.98,housenumber,Avenue Georges Clemenceau,95100,Argenteuil,,95018
 95,"74, boulevard Joffre, 95240 Cormeilles-en-Parisis",48.96310,2.20108,0.97,housenumber,Boulevard Joffre,95240,Cormeilles-en-Parisis,,95176
+95,"8 Allée Normande, 95330 Domont",49.03246,2.33379,0.96,housenumber,Allée Normande,95330,Domont,,95199
+95,"8 allée Normande, 95330 Domont",49.03246,2.33379,0.96,housenumber,Allée Normande,95330,Domont,,95199
 95,"8 bis, allée Normande, 95330 Domont",49.03199,2.33326,0.88,housenumber,Allée Normande,95330,Domont,,95199
-95,"8, allée Normande, 95330 Domont",49.03246,2.33379,0.96,housenumber,Allée Normande,95330,Domont,,95199
 95,"8, rue Albert Molinier, 95410 Groslay",48.98543,2.34432,0.96,housenumber,Rue Albert Molinier,95410,Groslay,,95288
 95,"8, rue Berthelot, 95500 Gonesse",48.98275,2.45673,0.96,housenumber,Rue Berthelot,95500,Gonesse,,95277
 95,"8, rue Gaston Israël, 95880 Enghien-les-Bains",48.97397,2.30785,0.96,housenumber,Rue Gaston Israël,95880,Enghien-les-Bains,,95210
