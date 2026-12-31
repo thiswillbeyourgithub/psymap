@@ -230,7 +230,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.993.0"
+__version__ = "0.994.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -245,7 +245,7 @@ from pdf_fonts import open_pdf  # noqa: E402
 from identity import assign_identities  # noqa: E402
 from contact_details import dedupe_numbers  # noqa: E402
 from structure_names import tag_kinds  # noqa: E402
-from acronyms import expand_names  # noqa: E402
+from acronyms import expand_keys, expand_names  # noqa: E402
 from ghu_parser import ghu_guide_path  # noqa: E402
 from hdf_parser import ARRETE_INSEE, CMP_ONLY_DEPTS, HDF_DEPTS, parse_arrete  # noqa: E402
 from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
@@ -395,7 +395,9 @@ def fetch_geocode(everything: bool) -> None:
     if FRANCE_FILE.exists():
         data = merge_data(data, read_data(FRANCE_FILE))
     known = read_positions()
-    wanted = {key for key, _ in geocoded_addresses(data, read_towns(), read_overrides())}
+    # The overrides name the printed structures, the built data has uniform
+    # acronyms (acronyms.expand_names).
+    wanted = {key for key, _ in geocoded_addresses(data, read_towns(), expand_keys(read_overrides()))}
     # Addresses no longer printed are dropped, so the extract follows the data.
     known = {k: p for k, p in known.items() if k in wanted}
     todo = sorted(k for k in wanted if everything or k not in known)

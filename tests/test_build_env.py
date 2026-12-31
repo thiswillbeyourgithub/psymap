@@ -459,3 +459,28 @@ def test_official_communes_order(monkeypatch: pytest.MonkeyPatch) -> None:
     assert order == ["75101", "77001", "60057", "01001", "13201", "97411", "97101"]
     assert list(out)[: len(guides.GUIDES) + len(official_communes.HDF_DEPTS)] == [*guides.GUIDES, *official_communes.HDF_DEPTS]
     assert "972" not in out and all("codeDepartement" not in x for d in out.values() for x in d)
+
+
+def test_fetch_geocode_uses_overrides_of_expanded_names(tmp_path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """data/geocode-overrides.csv names the printed structures ("CMP Javel")
+    while the built data has uniform acronyms ("CMP (centre
+    médico-psychologique) Javel"): fetch-geocode must still send the
+    override query, else it rewrites data/geocoded-addresses.csv without it."""
+    from click.testing import CliRunner
+
+    out = tmp_path / "data.jsonl"
+    out.write_text("", encoding="utf-8")
+    address = "1, rue du 23eme Ri, 75015 Paris"
+    built = {"sectors": {"75G16": {"d": "75", "st": [{"n": "CMP (centre médico-psychologique) Javel", "a": address}]}}, "units": []}
+    sent = []
+    monkeypatch.setattr(build_data, "OUT_FILE", out)
+    monkeypatch.setattr(build_data, "FRANCE_FILE", tmp_path / "missing.jsonl")
+    monkeypatch.setattr(build_data, "read_data", lambda path: built)
+    monkeypatch.setattr(build_data, "read_positions", dict)
+    monkeypatch.setattr(build_data, "read_towns", dict)
+    monkeypatch.setattr(build_data, "read_overrides", lambda: {("75G16", "CMP Javel", address): "1 rue du 23e RI 75015 Paris"})
+    monkeypatch.setattr(build_data, "geocode", lambda todo: sent.extend(todo) or [])
+    monkeypatch.setattr(build_data, "write_positions", lambda positions: None)
+    result = CliRunner().invoke(build_data.cli, ["fetch-geocode"])
+    assert result.exit_code == 0, result.output
+    assert sent == [("75", "1 rue du 23e RI 75015 Paris")]
