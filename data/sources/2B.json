@@ -51,8 +51,9 @@
     "title": "CH de Bastia, psychiatrie 1er secteur",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-bastia.fr/pole/geriatrie/psychiatrie-1er-secteur/",
-    "archive_pending": true,
-    "sha256": "383865856a3b4b1aec935ba73a884f5b1663565778a3eb5aa29fe32e342fefb9",
+    "archive": "https://web.archive.org/web/20261231071711id_/https://www.ch-bastia.fr/pole/geriatrie/psychiatrie-1er-secteur/",
+    "pinned": "archive",
+    "sha256": "cb573ca6e02dcb21e13aad69dc6ea48fb36b3013d2599d4e9cdd72fa53eacbf4",
     "file": "ch-bastia-psychiatrie-1er-secteur-2026.html",
     "append": true
   },
