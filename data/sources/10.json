@@ -169,7 +169,8 @@
     "title": "EPSM Aube, Unité Psychiatrique de 72H (UP 72)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/unite-psychiatrique-de-72h-72/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261231002721id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/unite-psychiatrique-de-72h-72/",
+    "pinned": "archive",
     "sha256": "ce79aad52ab289af9c2f316c5b5fc74f6cd700b0a1af3221c669dfcd5e9d0391",
     "file": "epsm-aube-up72-2026.html",
     "append": true
@@ -180,7 +181,8 @@
     "title": "EPSM Aube, Unité de Soins Psychiatriques Aigus (USPA)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/uspa/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261231002841id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/uspa/",
+    "pinned": "archive",
     "sha256": "cecd78dc1ab9f8a1d5bd16452dcbdc93b2d09ea3052614224c4dd59ab8b4518a",
     "file": "epsm-aube-uspa-2026.html",
     "append": true
@@ -191,7 +193,8 @@
     "title": "EPSM Aube, Les Ellipses",
     "edition": "consultée en décembre 2026",
     "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/les-ellipses/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261231002917id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/les-ellipses/",
+    "pinned": "archive",
     "sha256": "27c4ee26a0d95ea3324dbf6059f59f52575a87197882b44701cbc409efd6ff98",
     "file": "epsm-aube-ellipses-2026.html",
     "append": true
@@ -202,7 +205,8 @@
     "title": "EPSM Aube, Les Méridiens",
     "edition": "consultée en décembre 2026",
     "url": "https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/les-meridiens/",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261231002952id_/https://www.epsm-aube.fr/patients-famille/toutes-nos-structures/les-meridiens/",
+    "pinned": "archive",
     "sha256": "bd1d56df2b3b4790f7a0f359e256c3811e4998aea8325846d63b6d61cedc330a",
     "file": "epsm-aube-meridiens-2026.html",
     "append": true
@@ -213,7 +217,8 @@
     "title": "EPSM Aube, UHM La Station",
     "edition": "mars 2025",
     "url": "https://www.epsm-aube.fr/sites/epsma/files/EPSMA-D%C3%A9pliant%20-%20UHM%20-%20Mars%202025.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261231003037id_/https://www.epsm-aube.fr/sites/epsma/files/EPSMA-D%C3%A9pliant%20-%20UHM%20-%20Mars%202025.pdf",
+    "pinned": "archive",
     "sha256": "c9d6afbd8201570fa8dec8d1ad465f27566b793196b788aa98c12da6639495d9",
     "file": "epsm-aube-uhm-2025.pdf",
     "append": true

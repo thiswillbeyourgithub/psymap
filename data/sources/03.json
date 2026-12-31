@@ -426,8 +426,9 @@
     "title": "CH d'Ainay-le-Château, unité d'accueil",
     "edition": "consultée en décembre 2026",
     "url": "https://chs-ainay.fr/index.php?page=unite-d-accueil",
-    "archive_pending": true,
-    "sha256": "fb89defea63f4f844e0b15518e06e4c0c9f225a8a83136d225d5629070f9e5bf",
+    "archive": "https://web.archive.org/web/20261231001622id_/https://chs-ainay.fr/index.php?page=unite-d-accueil",
+    "pinned": "archive",
+    "sha256": "da020be72836893114cd8164157a864374db9818e05545d68c0877dd0f10c735",
     "file": "chs-ainay-unite-d-accueil-2026.html",
     "append": true
   },
