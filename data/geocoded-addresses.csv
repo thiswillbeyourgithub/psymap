@@ -2337,6 +2337,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"102, avenue du Général Leclerc, 75014 Paris",48.82660,2.32614,0.98,housenumber,Avenue du Général Leclerc,75014,Paris,,75114
 75,"107, avenue Parmentier, 75011 Paris",48.86738,2.37280,0.98,housenumber,Avenue Parmentier,75011,Paris,,75111
 75,"11 Rue du Télégraphe, 75020 Paris",48.87190,2.39967,0.98,housenumber,Rue du Télégraphe,75020,Paris,,75120
+75,"11, avenue Philippe Auguste, 75011 Paris",48.85012,2.39460,0.98,housenumber,Avenue Philippe-Auguste,75011,Paris,,75111
 75,"11, boulevard de Ménilmontant, 75011 Paris",48.85907,2.38897,0.98,housenumber,Boulevard de Ménilmontant,75011,Paris,,75111
 75,"11, rue Albert Bayet, 75013 Paris",48.83049,2.35877,0.97,housenumber,Rue Albert Bayet,75013,Paris,,75113
 75,"11, rue Ferdinand Duval, 75004 Paris",48.85648,2.35940,0.96,housenumber,Rue Ferdinand Duval,75004,Paris,,75104
@@ -2351,6 +2352,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"114, rue du Temple, 75003 Paris",48.86287,2.35796,0.97,housenumber,Rue du Temple,75003,Paris,,75103
 75,"115, rue de la Santé, 75013 Paris",48.82868,2.34173,0.98,housenumber,Rue de la Santé,75013,Paris,,75113
 75,"116 A, rue du Temple, 75003 Paris",48.86290,2.35815,0.89,housenumber,Rue du Temple,75003,Paris,,75103
+75,"116A, rue du Temple, 75003 Paris",48.86290,2.35815,0.97,housenumber,Rue du Temple,75003,Paris,,75103
 75,"118, rue d’Assas, 75006 Paris",48.84212,2.33492,0.97,housenumber,Rue d'Assas,75006,Paris,,75106
 75,"119, rue des Pyrénées, 75020 Paris",48.85692,2.40431,0.99,housenumber,Rue des Pyrénées,75020,Paris,,75120
 75,"12 Rue Chomel, 75007 Paris",48.85195,2.32489,0.97,housenumber,Rue Chomel,75007,Paris,,75107
@@ -2735,8 +2737,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"Site Sainte-Anne, 7, rue Cabanis, Bâtiment Jean Delay, 75014 Paris",48.83028,2.33792,0.56,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, Pavillon Benjamin Ball, 2e étage, 1, rue Cabanis, 75014 Paris",48.83023,2.34045,0.73,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site des Hôpitaux de Saint-Maurice, 12, rue du Val d’Osne, 94410 Saint-Maurice",48.82023,2.42344,0.97,housenumber,Rue du Val d'Osne,94410,Saint-Maurice,,94069
-75,"Site des Hôpitaux de Saint-Maurice, 12, rue du Val d’Osne, Bâtiment P - Porte 5, 94410 Saint-Maurice",48.82023,2.42344,0.67,housenumber,Rue du Val d'Osne,94410,Saint-Maurice,,94069
-75,"Site des Hôpitaux de Saint-Maurice, 12, rue du Val d’Osne, Bâtiment P, 94410 Saint-Maurice, Unité d’hospitalisation Louise Michel, Porte P23",48.82023,2.42344,0.97,housenumber,Rue du Val d'Osne,94410,Saint-Maurice,,94069
 76,"1 Rue Auguste Desgenetais, 76170 Lillebonne",49.52219,0.53030,0.96,housenumber,Rue Auguste Desgenetais,76170,Lillebonne,,76384
 76,"1 Rue Denis Papin, Le Petit Quevilly (76140)",49.42114,1.06603,0.92,housenumber,Rue Denis Papin,76140,Le Petit-Quevilly,,76498
 76,"1 Rue Jules Deconihout, MONTVILLE (76710)",49.54210,1.07060,0.91,housenumber,Rue Jules-Deconihout,76710,Montville,,76452

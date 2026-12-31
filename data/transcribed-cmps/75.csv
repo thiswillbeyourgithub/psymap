@@ -180,6 +180,32 @@ ghu-hdj-crehaps-75g05-06,0,75G05-06,Hôpital de jour CREHAPS (Centre de réhabil
 ghu-uh-henri-ey-75g05-06,0,75G05-06,"Unité d’hospitalisation Opéra (site Henri Ey, 5e étage)","15 avenue de la Porte de Choisy, 75013 Paris",01 69 25 43 90,
 ghu-uh-henri-ey-75g05-06,0,75G05-06,"Unité d’hospitalisation Concorde (site Henri Ey, 4e étage)","15 avenue de la Porte de Choisy, 75013 Paris",01 69 25 44 52,
 hpevm-uh-louise-michel-75g10-11,0,75G10-11,Unité d’hospitalisation Louise Michel,"12, rue du Val d’Osne (entrée bleue), Bâtiment P - Porte P28, 94410 Saint-Maurice",01 43 96 60 38,
+hpevm-pole-paris-centre-75g01-02,0,75G01-02,CMP du Figuier,"2, rue du Figuier, 75004 Paris",01 48 87 79 33,
+hpevm-pole-paris-centre-75g01-02,0,75G01-02,"EMAPSY, équipe mobile et d’accueil psychiatrique","116A, rue du Temple, 75003 Paris",01 42 77 53 98,"Tous les jours, 24 h sur 24."
+hpevm-pole-paris-centre-75g01-02,0,75G01-02,"EMPSA, équipe mobile psychiatrie du sujet âgé","16, rue Eugénie Éboué, 75012 Paris",06 83 45 33 18,"Équipe commune aux pôles Paris Centre, Paris 11 et Paris 12."
+hpevm-pole-paris-centre-75g01-02,0,75G01-02,"Centre de jour L’Adamant (hôpital de jour, CATTP)","Port de la Rapée, 75012 Paris",01 53 46 75 00,Sur le bateau l’Adamant.
+hpevm-pole-paris-centre-75g01-02,0,75G01-02,Unité d’hospitalisation Averroès,"12, rue du Val d’Osne, 94410 Saint-Maurice",01 43 96 61 70,"Site Esquirol, bâtiment P, porte P5."
+hpevm-pole-paris-centre-75g01-02,0,75G01-02,Unité d’hospitalisation Rosa Parks,"12, rue du Val d’Osne, 94410 Saint-Maurice",01 43 96 66 80,"Site Esquirol, bâtiment P, porte P5."
+hpevm-pole-paris11-75g08-09,0,75G08-09,CATTP République,"39, avenue de la République, 75011 Paris",01 43 57 52 64,
+hpevm-pole-paris11-75g08-09,0,75G08-09,CATTP Servan,"25, rue Servan, 75011 Paris",01 43 79 81 44,
+hpevm-pole-paris11-75g08-09,0,75G08-09,Centre d’accueil psychiatrique (CAP) Bastille,"63, rue de la Roquette, 75011 Paris",01 47 00 23 26,"Tous les jours, 24 h sur 24 ; commun aux pôles Paris 11 et Paris 12."
+hpevm-pole-paris11-75g08-09,0,75G08-09,"USPPIIC, unité de soins psychiatriques de particulière intensité et d’intervention de crise","63, rue de la Roquette, 75011 Paris",01 47 00 90 51,Commune aux pôles Paris 11 et Paris 12.
+hpevm-pole-paris11-75g08-09,0,75G08-09,"Centre de jour « Les Taillandiers », réhabilitation psychosociale","1-3, passage des Taillandiers, 75011 Paris",01 55 28 93 20,
+hpevm-pole-paris11-75g08-09,0,75G08-09,"EMPSA, équipe mobile psychiatrie du sujet âgé","16, rue Eugénie Éboué, 75012 Paris",06 83 45 33 18,"Équipe commune aux pôles Paris Centre, Paris 11 et Paris 12."
+hpevm-pole-paris11-75g08-09,0,75G08-09,Unité d’hospitalisation Simone Veil,"12, rue du Val d’Osne, 94410 Saint-Maurice",01 43 96 62 16,"Site Esquirol, bâtiment P, porte P9. Le guide Psycom 2021 l’appelait unité Georges Sand (01 43 96 62 11), nom que garde l’adresse de sa page."
+hpevm-pole-paris11-75g08-09,0,75G08-09,Unité d’hospitalisation Joséphine Baker,"12, rue du Val d’Osne, 94410 Saint-Maurice",01 43 96 65 93,"Site Esquirol, bâtiment P, porte P61. Le guide Psycom 2021 l’appelait unité Jules Verne (même téléphone), nom que garde l’adresse de sa page."
+hpevm-pole-paris12-75g10-11,0,75G10-11,CATTP Saint-Éloi,"16, rue Eugénie Éboué, 75012 Paris",01 43 40 65 65,
+hpevm-pole-paris12-75g10-11,0,75G10-11,Centre de jour Colbert,"31, rue de la Brèche aux Loups, 75012 Paris",01 43 46 75 13,Le guide Psycom 2021 donnait le 01 43 46 53 73.
+hpevm-pole-paris12-75g10-11,0,75G10-11,Centre d’accueil psychiatrique (CAP) Bastille,"63, rue de la Roquette, 75011 Paris",01 47 00 23 26,"Tous les jours, 24 h sur 24 ; commun aux pôles Paris 11 et Paris 12."
+hpevm-pole-paris12-75g10-11,0,75G10-11,"USPPIIC, unité de soins psychiatriques de particulière intensité et d’intervention de crise","63, rue de la Roquette, 75011 Paris",01 47 00 90 51,Commune aux pôles Paris 11 et Paris 12.
+hpevm-pole-paris12-75g10-11,0,75G10-11,"SMART, service mobile d’accompagnement de rétablissement et de transition","16, rue Eugénie Éboué, 75012 Paris",01 73 46 24 12,
+hpevm-pole-paris12-75g10-11,0,75G10-11,"EMPSA, équipe mobile psychiatrie du sujet âgé","16, rue Eugénie Éboué, 75012 Paris",06 83 45 33 18,"Équipe commune aux pôles Paris Centre, Paris 11 et Paris 12."
+hpevm-pole-paris12-75g10-11,0,75G10-11,Unité d’hospitalisation Ravel,"12, rue du Val d’Osne, 94410 Saint-Maurice",01 43 96 62 00,"Site Esquirol, bâtiment P, porte P23."
+hpevm-pole-paris-centre-est-enfants-75i01,0,75I01,CMP Enfants - Adolescents Oberkampf (3-18 ans),"137, rue Oberkampf, 75011 Paris",01 43 38 08 08,
+hpevm-pole-paris-centre-est-enfants-75i01,0,75I01,CATTP 8-12 ans de la Roquette,"63, rue de la Roquette, 75011 Paris",01 47 00 50 63,
+hpevm-pole-paris-centre-est-enfants-75i01,0,75I01,CATTP USIS (unité de soutien à l’intégration scolaire),"63, rue de la Roquette, 75011 Paris",01 47 00 50 63,
+hpevm-pole-paris-centre-est-enfants-75i01,0,75I01,Hôpital de jour USAI (unité de soins ambulatoires intensifs),"14, rue Brantôme, 75003 Paris",01 48 04 85 56,
+hpevm-pole-paris-centre-est-enfants-75i01,0,75I01,"AMAC, accueil mobile pour adolescents en crise","11, avenue Philippe Auguste, 75011 Paris",06 99 97 21 34,"Aussi au 63, rue de la Roquette."
 ghu-hdj-alesia-75g13,0,75G13,Hôpital de jour Alésia,"145 bis rue d’Alésia, 75014 Paris",01 45 65 61 08,
 ghu-cattg-lebouteux-75g20-21,0,75G20-21,CATTG Lebouteux,"5 rue Lebouteux, 75017 Paris",01 45 77 94 65,
 ghu-cattg-la-comete-75g25,0,75G25,CATTG La Comète,"14 rue de Thionville, 75019 Paris",01 87 89 45 80,

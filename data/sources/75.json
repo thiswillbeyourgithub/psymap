@@ -585,6 +585,77 @@
     "sha256": "be234a6619934798e299c897b91e54f88a96588fd8f6c6649b1ebfc0003bdcaf",
     "file": "hpevm-cmp-brantome-75i01-2026.html"
   },
+  "hpevm-pole-paris-centre-75g01-02": {
+    "note": "Page of the Paris Centre pole of the Hôpitaux Paris Est Val-de-Marne (undated, consulted December 2026), « Secteurs 1-2 de psychiatrie générale de Paris »: its units in place of the 2021 Paris guide's lines (CMP du Figuier, EMAPSY, L'Adamant, the Averroès and Rosa Parks wards, now Porte P5 of building P) plus the EMPSA, which the Paris 11 and Paris 12 pole pages list too. The CMP Turbigo keeps its Santé.fr fiche (same month; this page prints 01 40 72 39 10, its own page 01 42 72 39 10). The AFT (01 43 96 66 87, like the guide) is printed without address, so the guide's line stays. Only the first phone of the CMP du Figuier is transcribed.",
+    "name": "Page « Pôle Paris Centre » (75G01-02, Paris), Hôpitaux Paris Est Val-de-Marne, consultée en décembre 2026",
+    "title": "Hôpitaux Paris Est Val-de-Marne, pôle Paris Centre (75G01-02)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://hpevm.fr/pole-paris-centre/2/210",
+    "archive_pending": true,
+    "sha256": "87f02c492ce9bd2754be5010058a9d079703805b7e57826db14712a087955f30",
+    "file": "hpevm-pole-paris-centre-75g01-02-2026.html",
+    "first": true,
+    "drops": {
+      "75G01-02": [
+        "Équipe mobile et d’accueil psychiatrique (EMAPSY)",
+        "CATTP et HJ Centre de jour L’Adamant"
+      ]
+    }
+  },
+  "hpevm-pole-paris11-75g08-09": {
+    "note": "Page of the Paris 11 pole of the Hôpitaux Paris Est Val-de-Marne (undated, consulted December 2026), « Secteurs 8-9 de psychiatrie générale de Paris »: its units in place of the 2021 Paris guide's lines. The wards Simone Veil and Joséphine Baker are the guide's George Sand and Jules Verne: their pages keep those names in their URL (https://hpevm.fr/George-Sand/5/138/97 gives 01 43 96 62 16 - 62 11 - 62 18, https://hpevm.fr/Jules-Verne/5/138/94 01 43 96 65 93); the guide's « Unités d'hospitalisation » heading line goes with them. The guide's Voltaire ward (01 43 96 65 92), absent from the page, stays. The CMPs keep their Santé.fr fiches (same month). The FACT team and the AFT (01 43 96 62 10, like the guide) are printed without address, and the gerontopsychiatry team (EMGP) only with the phones of the two CMPs, so the guide's AFT and mobile team lines stay. CAP Bastille and USPPIIC are also on the Paris 12 page.",
+    "name": "Page « Pôle Paris 11 » (75G08-09, Paris), Hôpitaux Paris Est Val-de-Marne, consultée en décembre 2026",
+    "title": "Hôpitaux Paris Est Val-de-Marne, pôle Paris 11 (75G08-09)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://hpevm.fr/pole-paris11/2/212",
+    "archive_pending": true,
+    "sha256": "717327a371c27f532ba20be7c5a529413228ecf4cdbcad14bab9ea316040b491",
+    "file": "hpevm-pole-paris11-75g08-09-2026.html",
+    "first": true,
+    "drops": {
+      "75G08-09": [
+        "HJ Centre de jour Les Taillandiers",
+        "Unités d’hospitalisation",
+        "Unités d’hospitalisation - Unité d’hospitalisation Georges Sand",
+        "Unités d’hospitalisation - Unité d’hospitalisation Jules Verne"
+      ]
+    }
+  },
+  "hpevm-pole-paris12-75g10-11": {
+    "note": "Page of the Paris 12 pole of the Hôpitaux Paris Est Val-de-Marne (undated, consulted December 2026), « Secteurs 10-11 de psychiatrie générale de Paris »: its units in place of the 2021 Paris guide's lines. The Centre de jour Colbert's phone becomes 01 43 46 75 13 (guide 01 43 46 53 73, in the row note). The guide's two « Porte P54 » lines (a misread of its ward list, 01 43 96 61 17 and 61 27) give way to the Ravel ward (Porte P23, 01 43 96 62 00 / 61 27); the Louise Michel ward keeps its own page (same Porte P28 and phone). The CMP Saint-Éloi keeps its Santé.fr fiche (same month). EDIPE, CMPA and the AFT (01 43 96 60 38, like the guide) are printed without address, so the guide's AFT line stays. Only the first phone of SMART is transcribed.",
+    "name": "Page « Pôle Paris 12 » (75G10-11, Paris), Hôpitaux Paris Est Val-de-Marne, consultée en décembre 2026",
+    "title": "Hôpitaux Paris Est Val-de-Marne, pôle Paris 12 (75G10-11)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://hpevm.fr/pole-paris12/2/213",
+    "archive_pending": true,
+    "sha256": "d715bc9442a9ce1cb4d76de945e8f5f058da170f7722459142f2f7e23ecf6146",
+    "file": "hpevm-pole-paris12-75g10-11-2026.html",
+    "first": true,
+    "drops": {
+      "75G10-11": [
+        "Centre de jour Colbert (HJ et CATTP)",
+        "Porte P54"
+      ]
+    }
+  },
+  "hpevm-pole-paris-centre-est-enfants-75i01": {
+    "note": "Page of the Paris Centre-Est children's pole of the Hôpitaux Paris Est Val-de-Marne (undated, consulted December 2026), « 1er secteur de psychiatrie infanto-juvénile de Paris »: its sector units in place of the 2021 Paris guide's lines. The CMPs Brantôme, La Roquette and Figuier keep their Santé.fr fiches (same month); the school units (UES Moussy and Titon) are left out, like the other pages' school units, and so are the units the page lists as « non sectorisées » (Espace Bastille, the deaf children's centre, the Figuier adoption clinic, La Pirogue, Mobipsy75, FACOM, La Maison de répit). The guide's « Consultation transculturelle La Pirogue » and « Accueil ouvert Parents-Enfants » lines stay (the page does not say they closed).",
+    "name": "Page « Pôle Paris Centre-Est Enfants » (75I01, Paris), Hôpitaux Paris Est Val-de-Marne, consultée en décembre 2026",
+    "title": "Hôpitaux Paris Est Val-de-Marne, pôle Paris Centre-Est Enfants (75I01)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://hpevm.fr/pole-paris-centre-est-enfants/2/216",
+    "archive_pending": true,
+    "sha256": "042b5473eff1d57462480fb1b7c037fde7aa1ad2137cdd13dfb1485aa3a6c4db",
+    "file": "hpevm-pole-paris-centre-est-enfants-75i01-2026.html",
+    "first": true,
+    "drops": {
+      "75I01": [
+        "Unité de soutien à l’intégration scolaire (CATTP)",
+        "CATTP",
+        "Unité de soins ambulatoires intensifs (HJ)"
+      ]
+    }
+  },
   "ghu-cmp-goubet-75i11": {
     "name": "Page « CMP Goubet » (75I11, Paris), annuaire du GHU Paris psychiatrie et neurosciences, juillet 2026",
     "title": "GHU Paris, CMP Goubet (75I11)",

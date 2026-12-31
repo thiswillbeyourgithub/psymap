@@ -1,0 +1,5 @@
+# 0.966.0 (2026-12-31)
+
+## Données
+
+- Paris : les pages des pôles Paris Centre (75G01-02), Paris 11 (75G08-09), Paris 12 (75G10-11) et Paris Centre-Est enfants (75I01) des Hôpitaux Paris Est Val-de-Marne (consultées en décembre 2026) remplacent le guide Psycom 2021 pour 26 unités : CMP du Figuier, EMAPSY, centre de jour L'Adamant, CATTP République, Servan et Saint-Éloi, CAP Bastille, USPPIIC, centre de jour Les Taillandiers, SMART, équipe mobile du sujet âgé (EMPSA), CMP Oberkampf, CATTP de la Roquette et USIS, hôpital de jour USAI, AMAC et les unités d'hospitalisation de Saint-Maurice. Les unités George Sand et Jules Verne s'appellent désormais Simone Veil (01 43 96 62 16) et Joséphine Baker ; le centre de jour Colbert répond au 01 43 46 75 13 (et non 01 43 46 53 73) ; les anciennes valeurs restent en note. L'unité Voltaire, les AFT, l'équipe mobile de gérontopsychiatrie, La Pirogue et l'Accueil ouvert Parents-Enfants, absents de ces pages ou sans adresse, gardent leur ligne de 2021. Les lignes Psycom citées seulement par le guide de 2021 passent de 69 à 50.
