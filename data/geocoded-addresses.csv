@@ -798,22 +798,20 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 29,"Rue des Cieux, 29690 Huelgoat",48.36161,-3.74694,0.96,street,Rue des Cieux,29690,Huelgoat,,29081
 29,"allée de Kerdéoser, 29600 Saint-Martin-des-Champs",48.57963,-3.85028,0.88,street,Allée de Kerdéozer,29600,Saint-Martin-des-Champs,,29254
 29,"rue des Cieux, 29690 Huelgoat",48.36161,-3.74694,0.96,street,Rue des Cieux,29690,Huelgoat,,29081
-2A,"1 rue de la Marina, Quai l'Herminier 20110 Propriano",41.67627,8.89780,0.65,housenumber,Quai l'Herminier,20110,Propriano,,2A249
+2A,"1 Rue de la Marine, 20110 Propriano",41.67554,8.89948,0.95,housenumber,Rue de la Marine,20110,Propriano,,2A249
+2A,"1 avenue jean pandolfi, 20110 Propriano",41.67491,8.90337,0.71,housenumber,Rue Jean Paul Pandolfi,20110,Propriano,,2A249
 2A,"1, rue de la Marine, Quai l Herminier, 20110 Propriano",41.67627,8.89780,0.65,housenumber,Quai l'Herminier,20110,Propriano,,2A249
-2A,11 Boulevard Fred Scaramoni 20000 Ajaccio,41.91518,8.72759,0.89,housenumber,Boulevard Fred Scamaroni,20000,Ajaccio,,2A004
+2A,"11 Boulevard Fred Scamaroni, 20000 Ajaccio",41.91518,8.72759,0.97,housenumber,Boulevard Fred Scamaroni,20000,Ajaccio,,2A004
 2A,"11, boulevard Fred Scamaroni, 20000 Ajaccio",41.91518,8.72759,0.97,housenumber,Boulevard Fred Scamaroni,20000,Ajaccio,,2A004
-2A,22 cours Soeur Amélie 20100 Sartene,41.61909,8.97296,0.96,housenumber,Cours Soeur Amelie,20100,Sartène,,2A272
+2A,"22 Cours Soeur Amelie, 20100 Sartène",41.61909,8.97296,0.96,housenumber,Cours Soeur Amelie,20100,Sartène,,2A272
 2A,"22, cours Soeur Amelie, 20100 Sartène",41.61909,8.97296,0.96,housenumber,Cours Soeur Amelie,20100,Sartène,,2A272
 2A,"30 Rue Colonel Colonna d’Ornano, 20000 Ajaccio",41.92921,8.73163,0.97,housenumber,Rue Colonel Colonna d’Ornano,20000,Ajaccio,,2A004
-2A,30 rue du Colonel Colonna d'Ornano 20090 Ajaccio,41.92921,8.73163,0.84,housenumber,Rue Colonel Colonna d’Ornano,20000,Ajaccio,,2A004
-2A,Immeuble Marina 1 avenue Jean Pandolfi 20110 Propriano,41.67491,8.90337,0.53,housenumber,Rue Jean Paul Pandolfi,20110,Propriano,,2A249
-2A,Les jardins de Bodiccione bât C bd Louis Campi 20090 Ajaccio,41.94226,8.74990,0.48,street,Boulevard Louis Campi,20090,Ajaccio,,2A004
 2A,"Res les Mimosas Bat B, Sagone, 20118 Coggia",42.12062,8.76027,0.34,locality,,20118,Coggia,,2A090
 2A,"Res les jardins de bodiccione batc c, 20090 Ajaccio",41.94315,8.74303,0.56,street,Résidence les Jardins d’Ajaccio,20090,Ajaccio,,2A004
+2A,"Res les mimosas, 20118 Coggia",42.10965,8.72692,0.40,municipality,,20118,Coggia,,2A090
 2A,"Route de St Antoine, BP 85, 20176 Ajaccio Cedex",41.92489,8.71187,0.79,street,Route de St Antoine,20000,Ajaccio,,2A004
 2A,"Route d’Arca, 20137 Porto-Vecchio",41.57147,9.22505,0.66,street,Traversa d'Arca,20137,Porto-Vecchio,,2A247
-2A,Rue Vincentello d'Istria 20137 Porto-Vecchio,41.60016,9.27147,0.67,street,Carrughju Vincetellu D'Istria,20137,Porto-Vecchio,,2A247
-2A,Résidence les Mimosas Bât B 20118 Sagone,,,0.00,,,,,,
+2A,"Rue Vincentellu d’Istria, 20137 Porto-Vecchio",41.60016,9.27147,0.78,street,Carrughju Vincentellu D'Istria,20137,Porto-Vecchio,,2A247
 2A,Strada di Mazzetta 20137 Porto-Vecchio,41.57904,9.27519,0.96,street,Strada di Mazzetta,20137,Porto-Vecchio,,2A247
 2A,Valle 20169 Bonifacio,41.40034,9.16518,0.94,street,Valle,20169,Bonifacio,,2A041
 2A,"avenue Jean Pandolfi, Imm Marina, 20110 Propriano",41.67457,8.90112,0.59,street,Rue Jean Paul Pandolfi,20110,Propriano,,2A249

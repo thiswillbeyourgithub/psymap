@@ -62,5 +62,93 @@
     "archive_pending": true,
     "sha256": "ba227611b3258b5169cba0049556440a80ca09972c1ac3717812528dae252103",
     "file": "sante-fr-cattp-adultes-porto-vecchio-2026.html"
+  },
+  "sante-fr-cmp-sud-adultes-ajaccio": {
+    "name": "Fiche « Cmp sud adultes », Santé.fr, décembre 2026",
+    "note": "Santé.fr (ROR) page of the adult CMP Sud of Ajaccio (modified 2026-12-02), sector 2AG02 as the south CMP of the CH de Castelluccio page; replaces the UNAFAM Corse list (October 2022).",
+    "title": "Santé.fr, CMP Sud adultes, Ajaccio (CH de Castelluccio)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ajaccio/cmp-sud-adultes/cmp-sud-adultes",
+    "archive_pending": true,
+    "sha256": "dd2540d74f8833aa74f8831c0201f835bfb1e072cf463cdeaecd472ddb5e6d21",
+    "file": "sante-fr-cmp-sud-adultes-ajaccio-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-sagone": {
+    "name": "Fiche « Cmp adultes-sagone », Santé.fr, décembre 2026",
+    "note": "Santé.fr (ROR) page of the adult CMP of Sagone (Coggia) (modified 2026-12-02), sector 2AG01 by its commune; replaces the UNAFAM Corse list (October 2022).",
+    "title": "Santé.fr, CMP adultes de Sagone (CH de Castelluccio)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/coggia/cmp-adultes-sagone/cmp-adultes-sagone",
+    "archive_pending": true,
+    "sha256": "498365b0617d3be63cadde6f32745c2b9d959f2d22cfd1acbfbf014e0ff3281d",
+    "file": "sante-fr-cmp-adultes-sagone-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-sartene": {
+    "name": "Fiche « Cmp adultes -sartene », Santé.fr, décembre 2026",
+    "note": "Santé.fr (ROR) page of the adult CMP of Sartène (modified 2026-12-02), sector 2AG02 by its commune; replaces the UNAFAM Corse list (October 2022).",
+    "title": "Santé.fr, CMP adultes de Sartène (CH de Castelluccio)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/sartene/cmp-adultes-sartene/cmp-adultes-sartene",
+    "archive_pending": true,
+    "sha256": "a3e3e86db08e06a5d6e90ee3c398e818270124abc4ddbaec1170ae278fd85540",
+    "file": "sante-fr-cmp-adultes-sartene-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-porto-vecchio": {
+    "name": "Fiche « Cmp porto vecchio psy adulte », Santé.fr, décembre 2026",
+    "note": "Santé.fr (ROR) page of the adult CMP of Porto-Vecchio (modified 2026-12-02), sector 2AG02 by its commune; replaces the UNAFAM Corse list (October 2022).",
+    "title": "Santé.fr, CMP adultes de Porto-Vecchio (CH de Castelluccio)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/porto-vecchio/cmp-porto-vecchio-psy-adulte/cmp-porto-vecchio-psy-adulte",
+    "archive_pending": true,
+    "sha256": "955c31e78a7c967301630eca959398f2d99c54b952333a793320a0accb0c1cf0",
+    "file": "sante-fr-cmp-adultes-porto-vecchio-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-adultes-propriano": {
+    "name": "Fiche « Cmp propriano », Santé.fr, décembre 2026",
+    "note": "Santé.fr (ROR) page of the adult CMP of Propriano (modified 2026-12-02), sector 2AG02 by its commune; replaces the UNAFAM Corse list (October 2022).",
+    "title": "Santé.fr, CMP adultes de Propriano (CH de Castelluccio)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/propriano/cmp-de-propriano/cmp-propriano",
+    "archive_pending": true,
+    "sha256": "ba7e0059f78928d6fa4f2b49e1b2ff30c55706a761439e30426e097026c87886",
+    "file": "sante-fr-cmp-adultes-propriano-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-i-tesori-ajaccio": {
+    "name": "Fiche « Cmp enfants-i tesori », Santé.fr, décembre 2026",
+    "note": "Santé.fr (ROR) page of the child CMP I Tesori of Ajaccio (modified 2026-12-02), sector 2AI01, the only child sector of the department; replaces the UNAFAM Corse list (October 2022).",
+    "title": "Santé.fr, CMP enfants I Tesori, Ajaccio (CH de Castelluccio)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ajaccio/cmp-enfants-i-tesori/cmp-enfants-i-tesori",
+    "archive_pending": true,
+    "sha256": "4d6a9d52b5bd46bf669af573e47421d18b49326e8d5d3f0c10300b11c325df80",
+    "file": "sante-fr-cmp-enfants-i-tesori-ajaccio-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-orizonti-porto-vecchio": {
+    "name": "Fiche « Cmp enfants-l orizonti », Santé.fr, décembre 2026",
+    "note": "Santé.fr (ROR) page of the child CMP L'Orizonti of Porto-Vecchio (modified 2026-12-02), sector 2AI01, the only child sector of the department; replaces the UNAFAM Corse list (October 2022).",
+    "title": "Santé.fr, CMP enfants L'Orizonti, Porto-Vecchio (CH de Castelluccio)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/porto-vecchio/cmp-enfants-l-orizonti/cmp-enfants-l-orizonti",
+    "archive_pending": true,
+    "sha256": "84bcd9b81bfc59562c81ace72434f2dd7946fc09f372669b599105f7a21e4c8c",
+    "file": "sante-fr-cmp-enfants-orizonti-porto-vecchio-2026.html",
+    "keep_finess": true
+  },
+  "sante-fr-cmp-enfants-acula-marina-propriano": {
+    "name": "Fiche « Cmp enfants-l'acula marina », Santé.fr, décembre 2026",
+    "note": "Santé.fr (ROR) page of the child CMP L'Acula Marina of Propriano (modified 2026-12-02), sector 2AI01, the only child sector of the department; replaces the UNAFAM Corse list (October 2022).",
+    "title": "Santé.fr, CMP enfants L'Acula Marina, Propriano (CH de Castelluccio)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/propriano/cmp-enfants-lacula-marina/cmp-enfants-lacula-marina",
+    "archive_pending": true,
+    "sha256": "2088443f311d99268865bc05c5b5ff40bca3f20d8d00a04cb92359eb45510222",
+    "file": "sante-fr-cmp-enfants-acula-marina-propriano-2026.html",
+    "keep_finess": true
   }
 }
