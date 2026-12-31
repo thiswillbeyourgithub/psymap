@@ -491,8 +491,9 @@
     "title": "CH La Chartreuse, Altaïr",
     "edition": "Octobre 2025",
     "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/11/Plaquette_Altair.pdf",
-    "archive_pending": true,
-    "sha256": "3404bc1475537ee212d41ae1eac2ce840cab76c101eb84709df66498d3c68945",
+    "archive": "https://web.archive.org/web/20261231005517id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/11/Plaquette_Altair.pdf",
+    "pinned": "archive",
+    "sha256": "c81b10875e77fd8b718600dfd6b8a609bbad8169a649bd0e934e2715137c7260",
     "file": "chartreuse-hc-altair-2025.pdf",
     "append": true
   },
@@ -513,7 +514,8 @@
     "title": "CH La Chartreuse, Camille Claudel",
     "edition": "Octobre 2025",
     "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/03/Plaquette_Camille_Claudel.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261231005653id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/03/Plaquette_Camille_Claudel.pdf",
+    "pinned": "archive",
     "sha256": "e19a6e2ccb4d05ad39834df5cb320aee6cc046f5d019d0f4bea380b39214ff73",
     "file": "chartreuse-hc-camille-claudel-2025.pdf",
     "append": true
@@ -524,7 +526,8 @@
     "title": "CH La Chartreuse, Cassiopée",
     "edition": "Octobre 2025",
     "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/06/Plaquette_Cassiopee.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261231005722id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/06/Plaquette_Cassiopee.pdf",
+    "pinned": "archive",
     "sha256": "dd1715ecc1a8f947505ff6a93f337cf4cd3185172be8e325f4159bbab8308254",
     "file": "chartreuse-hc-cassiopee-2025.pdf",
     "append": true
@@ -535,7 +538,8 @@
     "title": "CH La Chartreuse, Mandela",
     "edition": "Octobre 2025",
     "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/11/Plaquette_MANDELA.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261231005807id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/11/Plaquette_MANDELA.pdf",
+    "pinned": "archive",
     "sha256": "e5854b569a1e6c4e8b1c8060a05af16b99a2a9dbae40075535e6c94f1a68cbdd",
     "file": "chartreuse-hc-mandela-2025.pdf",
     "append": true
@@ -546,8 +550,9 @@
     "title": "CH La Chartreuse, Gérontopsychiatrie",
     "edition": "Octobre 2025",
     "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/03/Plaquette_Geronto_Psychiatrie.pdf",
-    "archive_pending": true,
-    "sha256": "70c3332506241769aa958401bc65fa23008b59dcfc870b944a0c92d57d677320",
+    "archive": "https://web.archive.org/web/20261231005855id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2022/03/Plaquette_Geronto_Psychiatrie.pdf",
+    "pinned": "archive",
+    "sha256": "820fd815afe55624b71c61d24fc27686517fa6c2a10da70fda46ec3ecdee7df9",
     "file": "chartreuse-hc-gerontopsychiatrie-2025.pdf",
     "append": true
   },
@@ -557,7 +562,8 @@
     "title": "CH La Chartreuse, Plateforme d'orientation psychiatrique (POP)",
     "edition": "Mars 2022",
     "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2020/12/Plaquette_POP_2022.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261231005929id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2020/12/Plaquette_POP_2022.pdf",
+    "pinned": "archive",
     "sha256": "4695d2a90c2b1f12542061205758333c6de8b9df9e741a8365038f74eced5972",
     "file": "chartreuse-hc-pop-2022.pdf",
     "append": true
@@ -568,7 +574,8 @@
     "title": "CH La Chartreuse, ADOLITS",
     "edition": "Août 2025",
     "url": "https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2021/03/Plaquette_Adolits.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261231010001id_/https://www.ch-lachartreuse-dijon-cotedor.fr/wp-content/uploads/2021/03/Plaquette_Adolits.pdf",
+    "pinned": "archive",
     "sha256": "fe4f23a280edba3164ad51feeb22fbe8cfbab9ba85f0403bc7b56bd65008cee2",
     "file": "chartreuse-hc-adolits-2025.pdf",
     "append": true
@@ -590,8 +597,9 @@
     "title": "CHU Dijon Bourgogne, U2C Unité CHU Chartreuse",
     "edition": "consultée en décembre 2026",
     "url": "https://www.chu-dijon.fr/service/psychiatrie-adultes/u2c-unite-chu-chartreuse",
-    "archive_pending": true,
-    "sha256": "fc75f9960cde6191e58c5fdee1710de9d8516edb194ef72a150e17ac1b25d119",
+    "archive": "https://web.archive.org/web/20261231010120id_/https://www.chu-dijon.fr/service/psychiatrie-adultes/u2c-unite-chu-chartreuse",
+    "pinned": "archive",
+    "sha256": "cee5e3e31e282c186687b9460080ca2915ae851234abe0097fa27bc54452de2f",
     "file": "chu-dijon-u2c-2026.html",
     "append": true
   },
@@ -601,8 +609,9 @@
     "title": "Santé.fr, psychiatrie générale en hospitalisation complète du CH de Semur-en-Auxois",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-ch/semur-en-auxois/pole-psychiatrie-sante-mentale/psychiatrie-generale-hc",
-    "archive_pending": true,
-    "sha256": "3594f8af56b174987d25efa25d7a3018cb0a8b5ec83c4181b7a0c285867a3a2b",
+    "archive": "https://web.archive.org/web/20261231010229id_/https://www.sante.fr/centre-hospitalier-ch/semur-en-auxois/pole-psychiatrie-sante-mentale/psychiatrie-generale-hc",
+    "pinned": "archive",
+    "sha256": "fbf62cf4e850f90c8c3e37904deced1effbbb110df0e2455fafa338d299f2b9b",
     "file": "sante-fr-semur-psychiatrie-hc-2026.html",
     "append": true
   }

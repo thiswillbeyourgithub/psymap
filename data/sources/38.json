@@ -720,8 +720,9 @@
     "title": "ESM Portes de l'Isère, contact",
     "edition": "consultée en décembre 2026",
     "url": "https://esm.fondation-boissel.fr/contact/",
-    "archive_pending": true,
-    "sha256": "60989d82c71af7ae632399bf85e233add0f6a47008e8d7bf64bae5f61155a20c",
+    "archive": "https://web.archive.org/web/20261231014053id_/https://esm.fondation-boissel.fr/contact/",
+    "pinned": "archive",
+    "sha256": "b9ed7d9cb9273263470cec6993e8e76f93693937ddadd6f55d1f3894290f82db",
     "file": "fondation-boissel-esm-contact-2026.html",
     "append": true
   }

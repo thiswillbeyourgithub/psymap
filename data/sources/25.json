@@ -139,8 +139,9 @@
     "title": "CH de Novillars, unité CYCLADES",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-novillars.fr/offre-de-soins/s-16/unite-cyclades/",
-    "archive_pending": true,
-    "sha256": "7d41de95f7e6e6c6d59e7d404b8e6ebe25faad2626173cf65659e76cfc55dc06",
+    "archive": "https://web.archive.org/web/20261231010856id_/https://www.ch-novillars.fr/offre-de-soins/s-16/unite-cyclades/",
+    "pinned": "archive",
+    "sha256": "793f4f45293c85bf30d7d9cdd4dd8479badc056961f3ed99b85f8933a1cb2515",
     "file": "ch-novillars-unite-cyclades-2026.html",
     "append": true
   },
@@ -150,8 +151,9 @@
     "title": "CH de Novillars, unité MAGNOLIA",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-novillars.fr/offre-de-soins/s-26/unite-magnolia/",
-    "archive_pending": true,
-    "sha256": "e2589d80f0b12472e00159c0ce77e330b83f0dbfb73eb750819cd8110cbe8fb3",
+    "archive": "https://web.archive.org/web/20261231010948id_/https://www.ch-novillars.fr/offre-de-soins/s-26/unite-magnolia/",
+    "pinned": "archive",
+    "sha256": "dee50354948fc2a406cd1bcb8eb9481315fbe47e3bdc86f27b89a1f16fb04401",
     "file": "ch-novillars-unite-magnolia-2026.html",
     "append": true
   },

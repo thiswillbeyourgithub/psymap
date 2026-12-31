@@ -211,8 +211,9 @@
     "title": "Hospitalisation à temps complet, unité d'admission Tosquelles (secteur de Royan)",
     "edition": "mars 2026",
     "url": "https://www.ch-jonzac.fr/psychiatrie-adulte/secteur-de-royan/hospitalisation-temps-complet-unite-dadmission-tosquelles",
-    "archive_pending": true,
-    "sha256": "cb62a7da9d02a2004f658176bdd5769e043f935520c6eeb55b463d52e3926888",
+    "archive": "https://web.archive.org/web/20261231005325id_/https://www.ch-jonzac.fr/psychiatrie-adulte/secteur-de-royan/hospitalisation-temps-complet-unite-dadmission-tosquelles",
+    "pinned": "archive",
+    "sha256": "3753de9aad230efa5621a487b6b9c724efa260793e765380124e01f7ed0d0190",
     "file": "ch-jonzac-tosquelles-2026.html",
     "append": true
   },
@@ -221,8 +222,9 @@
     "title": "Hospitalisation à temps complet, unité d'admission Les Chênes (secteur de Jonzac)",
     "edition": "mars 2026",
     "url": "https://www.ch-jonzac.fr/psychiatrie-adulte/secteur-de-jonzac/hospitalisation-temps-complet-unite-dadmission-les-chenes",
-    "archive_pending": true,
-    "sha256": "0c291fa00c53de71bbb748c83ef0e3bb1d88ae983c9401f9e1c7264273be2780",
+    "archive": "https://web.archive.org/web/20261231005427id_/https://www.ch-jonzac.fr/psychiatrie-adulte/secteur-de-jonzac/hospitalisation-temps-complet-unite-dadmission-les-chenes",
+    "pinned": "archive",
+    "sha256": "bd750b3b683be321610e59b982cc23b9b98dceb7b788c06d1923e6afe05cdbe2",
     "file": "ch-jonzac-les-chenes-2026.html",
     "append": true
   }

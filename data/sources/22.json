@@ -281,8 +281,9 @@
     "title": "Santé.fr, HC psychiatrie adulte Ker Avel (22G02)",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/begard/ch-bon-sauveur-begard/hc-psychiatrie-adulte-ker-avel-22g02",
-    "archive_pending": true,
-    "sha256": "25dead0055fc4eb07650e52d599381f7fccada2e6958d553f31521f912000b78",
+    "archive": "https://web.archive.org/web/20261231010349id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/begard/ch-bon-sauveur-begard/hc-psychiatrie-adulte-ker-avel-22g02",
+    "pinned": "archive",
+    "sha256": "7ea7420225a8ad9c77b02e52937a377f7d662210e51867c61dc5057b3c1f06da",
     "file": "sante-fr-hc-ker-avel-22g02-2026.html",
     "append": true
   },
@@ -292,7 +293,8 @@
     "title": "CGLPL, CH Bon Sauveur de Bégard, visite de 2017",
     "edition": "novembre 2018",
     "url": "https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-hospitalier-de-la-fondation-bon-sauveur-a-begard-cotes-darmor.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261231010432id_/https://www.cglpl.fr/app/uploads/2024/10/rapport-de-visite-du-centre-hospitalier-de-la-fondation-bon-sauveur-a-begard-cotes-darmor.pdf",
+    "pinned": "archive",
     "sha256": "d4e5624143f7d4b5c966df6680b2ce6ba800c36aab2ef63e75907a209feefa54",
     "file": "cglpl-bon-sauveur-begard-2017.pdf",
     "append": true

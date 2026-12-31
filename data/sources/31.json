@@ -221,7 +221,8 @@
     "title": "CGLPL, CH Gérard Marchant, visite de 2024",
     "edition": "juin 2025",
     "url": "https://www.cglpl.fr/app/uploads/2025/06/rapport-de-la-deuxieme-visite-du-centre-hospitalier-gerard-marchant-a-toulouse-haute-garonne.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261231011427id_/https://www.cglpl.fr/app/uploads/2025/06/rapport-de-la-deuxieme-visite-du-centre-hospitalier-gerard-marchant-a-toulouse-haute-garonne.pdf",
+    "pinned": "archive",
     "sha256": "4ed31563366d5d4b320fe9756ea1b4e8b546bfdb9ef75661c9484c89240b70c2",
     "file": "cglpl-ch-gerard-marchant-2024.pdf",
     "append": true
@@ -232,8 +233,9 @@
     "title": "Santé.fr, hospitalisation complète psychiatrie adulte UF1 (31G07)",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-regional-chr/toulouse/chu-toulouse-psychiatrie-adulte/hc-psychiatrie-adulte-uf1-31g07",
-    "archive_pending": true,
-    "sha256": "30fb4706e2d7d435425f464831f7e164a5005f964d1d31e30bd8af23e84debe7",
+    "archive": "https://web.archive.org/web/20261231011554id_/https://www.sante.fr/centre-hospitalier-regional-chr/toulouse/chu-toulouse-psychiatrie-adulte/hc-psychiatrie-adulte-uf1-31g07",
+    "pinned": "archive",
+    "sha256": "3219d0bec01d32905bc065a2b1145a7e680461831252112761ef4719db5e19e8",
     "file": "sante-fr-hc-psychiatrie-adulte-uf1-31g07-2026.html",
     "append": true
   },
@@ -243,8 +245,9 @@
     "title": "CHU de Toulouse, hospitalisations brèves pour adolescent·es (UHBA)",
     "edition": "juin 2026",
     "url": "https://www.chu-toulouse.fr/hospitalisations-breves-pour-adolescent-es-uhba",
-    "archive_pending": true,
-    "sha256": "34d02f3834dea3475beed56b17038161cc8231f7b42a5db76da864356dcc91bd",
+    "archive": "https://web.archive.org/web/20261231011723id_/https://www.chu-toulouse.fr/hospitalisations-breves-pour-adolescent-es-uhba",
+    "pinned": "archive",
+    "sha256": "ad037b33e2b5aff9579ab047f134f48e85bd6d6dafa9423fca6aac7d6ffee094",
     "file": "chu-toulouse-uhba-2026.html",
     "append": true
   },
@@ -254,8 +257,9 @@
     "title": "Santé.fr, hospitalisation complète psychiatrie enfants-adolescents La Villa",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-regional-chr/toulouse/chu-toulouse-psychiatrie-infanto-juvenile-cl-adolescence/hc-psychiatrie-enfants-adolescent-la-villa",
-    "archive_pending": true,
-    "sha256": "d98d939a0849f8160f7172b07bd0cd069e524ad6330eb65791924aed4133c24c",
+    "archive": "https://web.archive.org/web/20261231011809id_/https://www.sante.fr/centre-hospitalier-regional-chr/toulouse/chu-toulouse-psychiatrie-infanto-juvenile-cl-adolescence/hc-psychiatrie-enfants-adolescent-la-villa",
+    "pinned": "archive",
+    "sha256": "2798f42a9bb55a6e46e91f9330e40c38112aaf552715b45bde9a27c7cbb17a55",
     "file": "sante-fr-hc-la-villa-2026.html",
     "append": true
   },
@@ -265,8 +269,9 @@
     "title": "Santé.fr, hospitalisation complète E2 pédopsychiatrie",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-regional-chr/toulouse/chu-toulouse-hopitaux-mere-et-enfants/hc-e2-pedopsychiatrie",
-    "archive_pending": true,
-    "sha256": "dc2ec9b3e3d32d3e5cb2a960748ea8126b3fdbd45fee2e176e3d030f2b7d934f",
+    "archive": "https://web.archive.org/web/20261231011917id_/https://www.sante.fr/centre-hospitalier-regional-chr/toulouse/chu-toulouse-hopitaux-mere-et-enfants/hc-e2-pedopsychiatrie",
+    "pinned": "archive",
+    "sha256": "f70b462438e737a44926f9da20f8f730d78d1cf6acaaca35bc4e59b16229945a",
     "file": "sante-fr-hc-e2-pedopsychiatrie-2026.html",
     "append": true
   }
