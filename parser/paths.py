@@ -55,6 +55,9 @@ STRUCTURE_NOTES_FILE : Path
     replaces, or phones reported by someone working there
     (sector_assembly.read_structure_notes), keyed by sector code,
     name and, for one of several structures of that name, address.
+ACRONYMS_FILE : Path
+    Versioned glossary of the acronyms written « CMP (centre
+    médico-psychologique) » in the structure names (acronyms.read_acronyms).
 SOURCES_DIR : Path
     Versioned directory of the downloaded documents other than the Psycom
     guides, one JSON file per department (read by pdf_sources.py).
@@ -163,6 +166,7 @@ GEOCODE_OVERRIDES_FILE = ROOT / "data" / "geocode-overrides.csv"
 FINESS_FILE = ROOT / "data" / "finess-cmp.csv"
 FINESS_NOTES_FILE = ROOT / "data" / "finess-notes.csv"
 STRUCTURE_NOTES_FILE = ROOT / "data" / "structure-notes.csv"
+ACRONYMS_FILE = ROOT / "data" / "acronyms.csv"
 SOURCES_DIR = ROOT / "data" / "sources"
 TRANSCRIBED_CMPS_DIR = ROOT / "data" / "transcribed-cmps"
 COMMUNE_CHECKS_FILE = ROOT / "data" / "commune-checks.csv"

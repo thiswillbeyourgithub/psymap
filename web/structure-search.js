@@ -8,52 +8,32 @@
 
 import { STOPWORDS, STREET_TYPES, norm } from "./streets.js";
 
-// Acronyms of the guides and their meanings, normalized with `norm`. Used
-// in both directions: "CMP Javel" is also found by "centre medico
-// psychologique", and "Centre médico-psychologique Artemisia" by "cmp".
-// Only the well-established meanings are listed; an acronym whose meaning
-// is printed next to it in the guide ("Unité mobile ... (UMAAC)") needs no
-// entry.
-export const ACRONYMS = {
-  cmp: "centre medico psychologique",
-  cmpp: "centre medico psycho pedagogique",
-  cattp: "centre d accueil therapeutique a temps partiel",
-  hj: "hopital de jour",
-  hdj: "hopital de jour",
-  had: "hospitalisation a domicile",
-  vad: "visites a domicile",
-  sad: "soins a domicile",
-  sau: "service d accueil des urgences",
-  uia: "unite intersectorielle d accueil",
-  uhtp: "unite d hospitalisation temps plein",
-  empp: "equipe mobile psychiatrie precarite",
-  empsa: "equipe mobile psychiatrie du sujet age",
-  emppa: "equipe mobile psychiatrie de la personne agee",
-  cpoa: "centre psychiatrique d orientation et d accueil",
-  camsp: "centre d action medico sociale precoce",
-  csapa: "centre de soins d accompagnement et de prevention en addictologie",
-  aft: "accueil familial therapeutique",
-  uapb: "unite d accompagnement parents bebes",
-  mda: "maison des adolescents",
-  ime: "institut medico educatif",
-  sessad: "service d education speciale et de soins a domicile",
-  gem: "groupe d entraide mutuelle",
-  ghu: "groupe hospitalier universitaire",
-  eps: "etablissement public de sante",
-  chs: "centre hospitalier specialise",
-};
+/**
+ * The acronym glossary of the data file (meta "acronyms", written by
+ * parser/acronyms.py from data/acronyms.csv), normalized with `norm`, for
+ * structureWords.
+ * @param {Object<string, string>|undefined} glossary e.g. {CMP: "centre médico-psychologique"}
+ * @returns {Array<[string, string]>} e.g. [["cmp", "centre medico psychologique"]]
+ */
+export function acronymPairs(glossary) {
+  return Object.entries(glossary || {}).map(([acro, meaning]) => [norm(acro), norm(meaning)]);
+}
 
 /**
  * Searchable words of a structure: its name and site, plus the acronyms of
- * the meanings it spells out and the meanings of the acronyms it uses.
+ * the meanings it spells out and the meanings of the acronyms it uses. The
+ * names carry both since the build writes « CMP (centre
+ * médico-psychologique) Javel »; the aliases and unit headings may not,
+ * and « hôpital de jour » also finds an « HJ (hôpital de jour) ».
  * @param {string} text name and site of the structure
+ * @param {Array<[string, string]>} pairs from acronymPairs
  * @returns {Set<string>} e.g. "CMP Javel" -> {cmp, javel, centre, medico,
  *   psychologique}
  */
-export function structureWords(text) {
+export function structureWords(text, pairs) {
   const n = norm(text);
   const words = new Set(n.split(" ").filter(Boolean));
-  for (const [acro, meaning] of Object.entries(ACRONYMS)) {
+  for (const [acro, meaning] of pairs) {
     if (words.has(acro)) meaning.split(" ").forEach((w) => words.add(w));
     if (` ${n} `.includes(` ${meaning} `)) words.add(acro);
   }
@@ -150,7 +130,7 @@ function sectorQuery(data, m) {
  * @returns {{sectors: string[], structures: Array<{name: string,
  *   hits: Array<{code: string, i: number}>}>, more: number}}
  * @example searchStructures(idx, "cmp javel")
- *   // {sectors: [], structures: [{name: "CMP Javel", hits: [{code: "75G16", i: 0}]}], more: 0}
+ *   // {sectors: [], structures: [{name: "CMP (centre médico-psychologique) Javel", hits: [{code: "75G16", i: 0}]}], more: 0}
  */
 export function searchStructures(idx, raw, limit = 8) {
   const m = raw.trim().match(SECTOR_QUERY_RE);

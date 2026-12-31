@@ -13,7 +13,7 @@ import {
   buildIndex, search, communeSectorSummary, communeCompletions, streetCompletions, searchFields, ALL_PARIS, unitIndex,
 } from "../web/search.js";
 import { norm, numberStatus, streetLabel } from "../web/streets.js";
-import { searchStructures, structureWords, structureId } from "../web/structure-search.js";
+import { acronymPairs, searchStructures, structureWords, structureId } from "../web/structure-search.js";
 
 const data = parseDataJsonl(readFileSync(new URL("../web/data.jsonl", import.meta.url), "utf8"));
 // Most tests run on the default zone, Île-de-France; the "fr" index (with
@@ -230,7 +230,7 @@ const names = (q) => searchStructures(idx, q).structures.map((x) => x.name);
 
 test("structureId is the same for a structure printed twice", () => {
   // The Pontoise intersector CATTG: in the 95G01 block and in the intersector list.
-  const u = data.units.find((x) => x.st[0].n === "CATTG (EX-CATTP) JEAN DELAY" && x.s?.includes("95G01"));
+  const u = data.units.find((x) => x.st[0].n === "CATTG (centre d'activités thérapeutiques et de temps de groupe) (EX-CATTP) JEAN DELAY" && x.s?.includes("95G01"));
   const i = data.sectors["95G01"].st.findIndex((x) => x.n === u.st[0].n);
   assert.equal(structureId(structure(u, 0)), structureId(structure(data.sectors["95G01"], i)));
 });
@@ -250,7 +250,7 @@ test("searchStructures shows the CPOA once, whatever its spelling in each guide"
   // care, as "CPOA" / "Hôpital Sainte-Anne : 1, rue Cabanis - 75014 Paris",
   // "CPOA Hôpital Sainte-Anne" / "1, rue Cabanis, 75014 Paris", etc.
   const r = searchStructures(idx, "cpoa").structures;
-  const cpoa = r.filter((x) => x.name.startsWith("Centre psychiatrique d’orientation et d’accueil"));
+  const cpoa = r.filter((x) => x.name.startsWith("CPOA (centre psychiatrique d'orientation et d'accueil)"));
   assert.equal(cpoa.length, 1);
   assert.ok(cpoa[0].hits.length >= 5);
   assert.deepEqual(new Set(cpoa[0].hits.map((h) => data.units[+h.code.slice(1)].d)), new Set(["75", "77", "78", "91", "93", "95"]));
@@ -258,10 +258,12 @@ test("searchStructures shows the CPOA once, whatever its spelling in each guide"
   assert.ok(r.some((x) => x.name.startsWith("Consultations famille sans patient")));
 });
 
-test("structureWords expands acronyms both ways", () => {
-  const w = structureWords("CMP Javel");
+test("structureWords expands acronyms both ways, with the glossary of the data file", () => {
+  const pairs = acronymPairs(data.acronyms);
+  const w = structureWords("CMP Javel", pairs);
   for (const x of ["cmp", "javel", "centre", "medico", "psychologique"]) assert.ok(w.has(x), x);
-  assert.ok(structureWords("Hôpital de jour Les Arbres").has("hdj"));
+  const hj = structureWords("Hôpital de jour Les Arbres", pairs);
+  assert.ok(hj.has("hdj") && hj.has("hj"));
 });
 
 test("searchStructures by sector code", () => {
@@ -287,9 +289,9 @@ test("searchStructures by sector code without department", () => {
 });
 
 test("searchStructures by name, acronym and meaning", () => {
-  assert.equal(names("cmp javel")[0], "CMP Javel");
-  assert.equal(names("CATTP rochefort")[0], "CATTP Rochefort");
-  const aristote = "CMP Aristote";
+  assert.equal(names("cmp javel")[0], "CMP (centre médico-psychologique) Javel");
+  assert.equal(names("CATTP rochefort")[0], "CATTP (centre d'accueil thérapeutique à temps partiel) Rochefort");
+  const aristote = "CMP (centre médico-psychologique) Aristote";
   assert.equal(names("cmp aristote")[0], aristote);
   assert.equal(names("centre medico psychologique aristote")[0], aristote);
 });
@@ -308,10 +310,10 @@ test("searchStructures groups a structure shared by sectors", () => {
 test("searchStructures finds units by name and by list heading", () => {
   // An emergency service listed only on the emergency pages of the guide.
   const r = searchStructures(idx, "sau necker").structures[0];
-  assert.equal(r.name, "SAU Hôpital Necker");
+  assert.equal(r.name, "SAU (service d'accueil des urgences) Hôpital Necker");
   assert.equal(data.units[+r.hits[0].code.slice(1)].cat, "urg");
   // "pédiatriques" is only in the heading of its list.
-  assert.equal(names("pediatriques necker")[0], "SAU Hôpital Necker");
+  assert.equal(names("pediatriques necker")[0], "SAU (service d'accueil des urgences) Hôpital Necker");
   // Its second name in the guide, in the offer of care list, is the same
   // result (see structureId), with both lists as hits.
   assert.equal(r.hits.length, 2);
@@ -336,7 +338,7 @@ test("unitIndex ties units to sectors, zones and departments", () => {
   assert.deepEqual([...u.byDept], [["95", [1]]]);
   // Real data: the Pontoise intersector CMP is listed for 95G01.
   const cmp = idx.bySector.get("95G01").map(({ j }) => data.units[j].st[0].n);
-  assert.ok(cmp.includes("CMP - HÔPITAL NOVO SITE DE PONTOISE"));
+  assert.ok(cmp.includes("CMP (centre médico-psychologique) - HÔPITAL NOVO SITE DE PONTOISE"));
 });
 
 test("searchStructures ignores addresses", () => {
@@ -346,9 +348,9 @@ test("searchStructures ignores addresses", () => {
 
 test("searchStructures: address words count once a word is in the name", () => {
   // CMP Policlinique Ney, 124, boulevard Ney, 75018 Paris.
-  for (const q of ["cmp boulevard ney", "cmp bd ney", "cmp ney 75018", "cmp ney paris"]) assert.equal(names(q)[0], "CMP Policlinique Ney", q);
+  for (const q of ["cmp boulevard ney", "cmp bd ney", "cmp ney 75018", "cmp ney paris"]) assert.equal(names(q)[0], "CMP (centre médico-psychologique) Policlinique Ney", q);
   // A postcode lists the structures of that arrondissement.
-  assert.ok(names("cmp 75015").includes("CMP Javel"));
+  assert.ok(names("cmp 75015").includes("CMP (centre médico-psychologique) Javel"));
   // The name still ranks first: "ney" alone lists the Ney structures.
   assert.ok(names("ney").every((n) => n.includes("Ney")));
 });
@@ -365,7 +367,7 @@ test("zone fr: Oise communes are found, by name or postcode; zone idf ignores th
 test("zone fr: Oise sectors are found by code, Île-de-France results unchanged", () => {
   assert.deepEqual(searchStructures(idxFr, "60G01").sectors, ["60G01"]);
   assert.deepEqual(searchStructures(idx, "60G01").sectors, []);
-  assert.ok(searchStructures(idxFr, "cmp mary cassatt").structures.some((x) => x.name === "CMP adultes Mary Cassatt"));
+  assert.ok(searchStructures(idxFr, "cmp mary cassatt").structures.some((x) => x.name === "CMP (centre médico-psychologique) adultes Mary Cassatt"));
   const key = (ix, q) => search(ix, q).groups.map((g) => [g.label, g.status]);
   assert.deepEqual(key(idxFr, "12 rue Lecourbe 75015"), key(idx, "12 rue Lecourbe 75015"));
 });

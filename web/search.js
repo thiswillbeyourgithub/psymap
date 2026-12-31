@@ -32,7 +32,7 @@
 
 import { structure, unitCode } from "./common.js";
 import { STOPWORDS, STREET_TYPES, norm, streetParts, streetLabel, streetScore, numberStatus, typedAsPrefixes } from "./streets.js";
-import { structureWords, addressWords, structureId } from "./structure-search.js";
+import { acronymPairs, structureWords, addressWords, structureId } from "./structure-search.js";
 import { streetSuggestions, streetListCompletions } from "./idf-streets.js";
 
 // Any French postcode, not only the Île-de-France ones: the index may hold
@@ -89,15 +89,16 @@ export function buildIndex(data) {
   // pédiatriques") is searchable too, in `sub`: "urgences pediatriques"
   // finds them (see searchStructures for its weight).
   const structures = [];
+  const pairs = acronymPairs(data.acronyms);
   const add = (code, h, i, sub = "") => {
     const x = structure(h, i);
     structures.push({
       code, i, name: x.name, key: structureId(x),
       // GHU Paris aliases count as the name: "cmp amsterdam" finds the
       // 75G05-06 "CMP" of 7 rue de Bucarest.
-      words: structureWords(`${x.name} ${x.site || ""} ${x.aliases.join(" ")}`),
+      words: structureWords(`${x.name} ${x.site || ""} ${x.aliases.join(" ")}`, pairs),
       cmp: x.kind === "cmp",
-      sub: sub ? structureWords(sub) : null,
+      sub: sub ? structureWords(sub, pairs) : null,
       addr: addressWords(x.addr),
     });
   };

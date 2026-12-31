@@ -13,6 +13,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
+from acronyms import expand_acronyms  # noqa: E402
 from build_data import FINESS_PHONE_NOTE  # noqa: E402
 from departments import sector_dept  # noqa: E402
 from structure_names import is_hospital_unit, norm  # noqa: E402
@@ -72,7 +73,7 @@ def test_phoneless_rows_take_the_finess_phone(france: dict) -> None:
     phoneless = [c for _, c in ROWS if not c.phones and not is_hospital_unit(c.name)]
     assert phoneless
     for c in phoneless:
-        st = [s for s in france["sectors"][c.code]["st"] if (s["n"], s["a"]) == (c.name, c.address)]
+        st = [s for s in france["sectors"][c.code]["st"] if (s["n"], s["a"]) == (expand_acronyms(c.name), c.address)]
         assert st and all(s["p"] and FINESS_PHONE_NOTE in s["note"] for s in st), c
 
 

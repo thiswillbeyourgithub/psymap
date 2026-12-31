@@ -100,5 +100,5 @@ def test_another_place_or_no_phone_is_no_group() -> None:
 
 
 def test_built_cpoa_units_share_one_group(data: dict) -> None:
-    ks = {u["st"][0].get("k") for u in data["units"] if u["st"][0]["n"].startswith("Centre psychiatrique d’orientation et d’accueil")}
+    ks = {u["st"][0].get("k") for u in data["units"] if u["st"][0]["n"].startswith("CPOA (centre psychiatrique d'orientation et d'accueil)")}
     assert len(ks) == 1 and None not in ks

@@ -63,6 +63,13 @@ def test_sector_page_lists_its_communes(pages: dict) -> None:
     assert "- [Beauvais](/md/commune/60057.md)" in text
 
 
+def test_sector_page_names_like_the_app(pages: dict) -> None:
+    """The pages read the built names, so they show the same uniform
+    acronyms as the app (acronyms.expand_names)."""
+    text = pages["md/secteur/75G16.md"]
+    assert "CMP (centre médico-psychologique) Javel" in text and "CMP Javel" not in text
+
+
 def test_commune_without_sector(pages: dict) -> None:
     """Hargicourt has no adult row in the arrêté (tests/test_data.py
     ABSENT_FROM_GUIDES): its page says so instead of being empty."""

@@ -373,7 +373,8 @@ export function cpoaHtml(data, reason) {
  *   fax: string[], emails: string[], note: string, aliases: string[],
  *   group: number|null, web: string, src: string}}
  * @example structure(data.sectors["75G16"], 0)
- *   // {name: "CMP Javel", site: "CMP Centre Eugène Millon",
+ *   // {name: "CMP (centre médico-psychologique) Javel",
+ *   //  site: "CMP (centre médico-psychologique) Centre Eugène Millon",
  *   //  addr: "3-5, rue Eugène Millon, 75015 Paris", phones: ["01 45 65 61 11"],
  *   //  fax: [], emails: [], note: "", aliases: [], group: null, web: "", src: ""}
  */

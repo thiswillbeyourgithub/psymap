@@ -35,11 +35,11 @@ test("structure of a site unit keeps the site name and address", () => {
   // Vaugirard", "CMP Grenelle" and "CMP Javel", one phone per sector; the
   // GHU guide dates the CMP and the site stays.
   const s = data.sectors["75G16"];
-  const i = s.st.findIndex((x) => x.n === "CMP Javel");
+  const i = s.st.findIndex((x) => x.n === "CMP (centre médico-psychologique) Javel");
   assert.ok(i >= 0);
   assert.deepEqual(structure(s, i), {
-    name: "CMP Javel",
-    site: "CMP Centre Eugène Millon",
+    name: "CMP (centre médico-psychologique) Javel",
+    site: "CMP (centre médico-psychologique) Centre Eugène Millon",
     addr: "3-5, rue Eugène Millon, 75015 Paris",
     phones: ["01 45 65 61 11"],
     fax: [],

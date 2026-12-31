@@ -129,7 +129,9 @@ stay small because the whole file is loaded by the browser:
             # structure_names.STRUCTURE_KINDS ("cmp", "hosp", "hdj",
             # "cattp"...): the app shows the CMP and full-time units first
             # (structure_names.tag_kinds)
-            {"n": "CMP Javel", "site": "CMP Centre Eugène Millon",
+            # "n" and "site" have uniform acronyms (acronyms.expand_names)
+            {"n": "CMP (centre médico-psychologique) Javel",
+             "site": "CMP (centre médico-psychologique) Centre Eugène Millon",
              "a": "3-5, rue Eugène Millon, 75015 Paris",
              "p": ["01 45 65 61 11"], "f": ["01 45 65 61 10"]}
           ]
@@ -191,7 +193,9 @@ stay small because the whole file is loaded by the browser:
       "tiers": {"ok": ["Vérifié", "Source officielle récente ..."], ...},
       "kinds": {"overlap": "Quartier attribué à plusieurs secteurs", ...},
       # labels of the structure kinds "kd" (structure_names.STRUCTURE_KINDS)
-      "stkinds": {"cmp": "CMP", "hosp": "Hospitalisation complète", ...}
+      "stkinds": {"cmp": "CMP", "hosp": "Hospitalisation complète", ...},
+      # glossary of the acronyms of the names (acronyms.py), for the search
+      "acronyms": {"CMP": "centre médico-psychologique", ...}
     }
 
 Streets are arrays rather than objects because there are about 7000 of them
@@ -218,7 +222,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.991.0"
+__version__ = "0.992.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -233,6 +237,7 @@ from pdf_fonts import open_pdf  # noqa: E402
 from identity import assign_identities  # noqa: E402
 from contact_details import dedupe_numbers  # noqa: E402
 from structure_names import tag_kinds  # noqa: E402
+from acronyms import expand_names  # noqa: E402
 from ghu_parser import ghu_guide_path  # noqa: E402
 from hdf_parser import ARRETE_INSEE, CMP_ONLY_DEPTS, HDF_DEPTS, parse_arrete  # noqa: E402
 from pdf_sources import PDF_SOURCES, guide_entry, source_path  # noqa: E402
@@ -492,7 +497,6 @@ def build() -> None:
     # group numbers follow the order of the data file.
     sectors = dict(sorted(sectors.items()))
     logger.info(f"{dedupe_numbers([*sectors.values(), *units])} phone or fax numbers listed twice in a structure, dropped")
-    logger.info(f"{tag_kinds([*sectors.values(), *units])} structures tagged with a kind (key \"kd\")")
     groups = assign_identities(sectors=sectors, units=units)
     logger.info(f"{groups} groups of structures printed several times (key \"k\")")
     # The notes of data/structure-notes.csv, after the identities: the
@@ -518,6 +522,12 @@ def build() -> None:
     logger.info(f"positions of the structures with an address: {placed}")
     if placed["missing"]:
         logger.warning(f"{placed['missing']} addresses missing from {GEOCODE_FILE.name}: run fetch-geocode, then build")
+
+    # Uniform acronyms, « CMP (centre médico-psychologique) Javel », once
+    # every lookup by printed name is done (notes, websites, overrides),
+    # then the kinds, read from these names.
+    logger.info(f"{expand_names([*sectors.values(), *units])} structure names with uniform acronyms")
+    logger.info(f"{tag_kinds([*sectors.values(), *units])} structures tagged with a kind (key \"kd\")")
 
     uncovered = [f"{e['name']} ({e['insee']})" for e in table.entries if not e["parts"] and not e["streets"]]
     if uncovered:

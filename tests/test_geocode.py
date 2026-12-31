@@ -14,6 +14,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "parser"))
 
 import geocode  # noqa: E402
+from acronyms import expand_keys  # noqa: E402
 from geocode import Position, accept, add_positions, geocoded_addresses, query_text, read_overrides, read_positions, read_towns, unmatched_overrides, write_positions  # noqa: E402
 
 MOZART = Position(
@@ -201,11 +202,12 @@ def test_read_overrides_refuses(tmp_path: Path, rows: list[str]) -> None:
 
 def test_read_overrides_of_the_repo_name_existing_structures(data: dict, france: dict) -> None:
     """A renamed or moved structure would lose its override silently: the
-    build refuses."""
+    build refuses. The build matches the printed names, the built data has
+    uniform acronyms (acronyms.expand_names)."""
     overrides = read_overrides()
     assert ("14G05", BAYEUX, "Route de Vaux-sur-Aure, 14400 Bayeux") in overrides
     sectors = {"sectors": {**data["sectors"], **france["sectors"]}, "units": []}
-    assert unmatched_overrides(sectors, overrides) == []
+    assert unmatched_overrides(sectors, expand_keys(overrides)) == []
     moved = {("14G05", BAYEUX, "x"): BAYEUX_QUERY.a}
     assert unmatched_overrides(sectors, moved) == [f"14G05 {BAYEUX!r} 'x'"]
 
@@ -223,7 +225,7 @@ def test_extract_covers_the_data(data: dict, france: dict) -> None:
     """Every address of the built data is in the extract (else run
     `build_data.py fetch-geocode`), and almost all of them are placed."""
     counts = {"placed": 0, "refused": 0, "missing": 0}
-    towns, overrides = read_towns(), read_overrides()
+    towns, overrides = read_towns(), expand_keys(read_overrides())
     for d in (data, france):
         for k, v in add_positions(d, read_positions(), towns, overrides).items():
             counts[k] += v

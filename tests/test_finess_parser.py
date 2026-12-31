@@ -19,6 +19,7 @@ from hdf_parser import Cmp
 from pdf_sources import PDF_SOURCES
 from paths import FINESS_FILE, FINESS_NOTES_FILE, STRUCTURE_NOTES_FILE
 from sector_assembly import read_structure_notes
+from acronyms import expand_keys
 
 ENTRIES = [
     {"insee": "01053", "name": "Bourg-en-Bresse", "parts": [{"a": "01G01", "c": "01I01"}]},
@@ -317,7 +318,7 @@ def test_built_finess_placed_elsewhere(france: dict) -> None:
     the commune, and the Montluçon Ouest CMP of 10 rue Lakanal is in 03G06 (its CATTP
     stays in 03G05: another kind of structure)."""
     sectors = france["sectors"]
-    assert "CMP Maîche" in [t["n"] for t in sectors["25G02"]["st"]]
+    assert "CMP (centre médico-psychologique) Maîche" in [t["n"] for t in sectors["25G02"]["st"]]
     assert not any("Maîche" in t["a"] for t in sectors["25G07"]["st"])
     assert not any("Lakanal" in t["a"] and t["n"].startswith("CMP") for t in sectors["03G05"]["st"])
     assert any("Lakanal" in t["a"] for t in sectors["03G06"]["st"])
@@ -415,7 +416,7 @@ def test_built_structure_notes_shown(data: dict, france: dict) -> None:
     sectors = {**data["sectors"], **france["sectors"]}
     lost = [
         f"{code} {name}"
-        for (code, name, address), row in read_structure_notes().items()
+        for (code, name, address), row in expand_keys(read_structure_notes()).items()
         if not any(
             s["n"] == name and address in ("", s["a"]) and row["note"] in s.get("note", "") for s in sectors.get(code, {}).get("st", [])
         )
@@ -431,7 +432,7 @@ def test_built_structure_phones_replaced(data: dict, france: dict) -> None:
     sectors = {**data["sectors"], **france["sectors"]}
     every = [s for sector in sectors.values() for s in sector["st"]] + [s for u in data["units"] + france["units"] for s in u["st"]]
     wrong = []
-    for (code, name, address), row in read_structure_notes().items():
+    for (code, name, address), row in expand_keys(read_structure_notes()).items():
         if row["phones"]:
             (named,) = [s for s in sectors[code]["st"] if s["n"] == name and address in ("", s["a"])]
             copies = [s for s in every if s is named or ("k" in named and s.get("k") == named["k"])]

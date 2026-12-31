@@ -7,7 +7,7 @@ Psycom PDFs. It is JSON Lines, one record per line, each with a type `t`:
 
     {"t": "meta", "generated": "2026-12-02", "guides": {...}, "cpoa": {...},
      "coverage": {"75": {"tier": "ok", ...}}, "tiers": {...}, "kinds": {...},
-     "stkinds": {...}}
+     "stkinds": {...}, "acronyms": {...}}
     {"t": "sector", "code": "75G04", "d": "75", "page": 135, "att": ..., ...}
     {"t": "unit", "d": "95", "page": 55, "cat": "inter", "s": [...], "st": [...]}
     {"t": "commune", "d": "93", "name": "Saint-Denis", ...}
@@ -46,7 +46,7 @@ from typing import Iterator
 # of the structure kinds (structure_names.STRUCTURE_KINDS). They are data
 # rather than JavaScript constants so the status page (web/status.js) and
 # the sector cards (web/results.js) have no copy of them.
-OPTIONAL_META = ("coverage", "tiers", "kinds", "stkinds")
+OPTIONAL_META = ("coverage", "tiers", "kinds", "stkinds", "acronyms")
 
 
 def _records(data: dict) -> Iterator[dict]:
@@ -152,7 +152,7 @@ def merge_data(base: dict, extra: dict) -> dict:
     Mirrors `mergeData` of web/common.js (the app does the same in the
     browser). The communes of `extra` are appended, so the street indexes
     of `base` stay valid: build_data.py writes the two files from one commune
-    list, base first. Meta fields (generated, cpoa, tiers, kinds, stkinds) are those
+    list, base first. Meta fields (generated, cpoa, tiers, kinds, stkinds, acronyms) are those
     of `base`, except "coverage" which joins both.
 
     Parameters

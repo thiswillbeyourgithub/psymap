@@ -13,6 +13,7 @@ from finess_parser import NOTE_PREFIX as FINESS_NOTE
 from issues import KINDS
 from paths import FRANCE_FILE, OUT_FILE
 from structure_names import STRUCTURE_KINDS
+from acronyms import expand_acronyms, glossary_meta
 from guides import CPOA
 
 # The labels of the structure kinds ("kd"), for the web app.
@@ -107,7 +108,8 @@ def split_files(
             "generated": today,
             # Sorted, so the files do not depend on the order the sources are read in.
             "guides": {k: guides[k] for k in sorted(local_guides)},
-            "cpoa": CPOA,
+            # Named like the structures, « CPOA (centre psychiatrique ...) ».
+            "cpoa": CPOA | {"name": expand_acronyms(CPOA["name"])},
             "sectors": local_sectors,
             "units": units,
             "communes": entries[:n_local],
@@ -118,6 +120,7 @@ def split_files(
             "tiers": TIERS,
             "kinds": KINDS,
             "stkinds": STKINDS,
+            "acronyms": glossary_meta(),
         },
         FRANCE_FILE: {
             "generated": today,
@@ -135,6 +138,7 @@ def split_files(
             "tiers": TIERS,
             "kinds": KINDS,
             "stkinds": STKINDS,
+            "acronyms": glossary_meta(),
         },
     }
     return files

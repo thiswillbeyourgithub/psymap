@@ -18,6 +18,7 @@ import re
 
 import pytest
 
+from acronyms import expand_acronyms, glossary_meta
 from commune_documents import COMMUNE_TOOLS, read_check_rows
 from departments import sector_dept
 from structure_names import STRUCTURE_KINDS, is_cmp_name, is_hospital_unit, kind_of
@@ -157,7 +158,7 @@ def test_known_hdf_communes(data: dict) -> None:
     assert {k: by_insee["02589"]["parts"][0][k] for k in ("a", "c", "page", "pc")} == {"a": "02G02", "c": "02I02", "page": 10, "pc": 95}
     # ">=": the structure also has its position ("ll", geocode.py). Its
     # address comes from the newer page of the hospital (HDF_REPLACED).
-    assert data["sectors"]["60G01"]["st"][0].items() >= {"n": "CMP adultes", "a": "1 rue des Filatures, 60000 Beauvais", "p": ["03 44 02 53 85"]}.items()
+    assert data["sectors"]["60G01"]["st"][0].items() >= {"n": "CMP (centre médico-psychologique) adultes", "a": "1 rue des Filatures, 60000 Beauvais", "p": ["03 44 02 53 85"]}.items()
 
 
 @pytest.mark.parametrize("dept", sorted(MIN_STREET_ROWS))
@@ -305,10 +306,12 @@ def test_structure_names_are_names(data: dict) -> None:
     """Regression: the 93I03 "Projet 2023" announcement box, printed in the
     name style, was read as a 442-character structure name. The longest real
     names are about 120 characters ("UNITÉ DE PSYCHIATRIE DE LIAISON
-    INFANTO-JUVÉNILE - CENTRE HOSPITALIER ...")."""
+    INFANTO-JUVÉNILE - CENTRE HOSPITALIER ..."), counted without the
+    meanings of the acronyms (acronyms.expand_acronyms)."""
+    meanings = re.compile(" \\((?:" + "|".join(map(re.escape, data["acronyms"].values())) + ")\\)")
     for code, s in data["sectors"].items():
         for st in s["st"]:
-            assert len(st["n"]) < 150 and not st["n"].startswith("Projet "), (code, st["n"][:60])
+            assert len(meanings.sub("", st["n"])) < 150 and not st["n"].startswith("Projet "), (code, st["n"][:60])
 
 
 @pytest.mark.parametrize(
@@ -316,8 +319,8 @@ def test_structure_names_are_names(data: dict) -> None:
     [
         # Blocks that run over to the next page (sector_parser.block_lines).
         ("93I04", "Unité thérapeutique d’accueil familial (UTAF)"),
-        ("75G12", "Équipe de Liaison Intersectorielle"),
-        ("75G12", "SAFT Accueil familial thérapeutique"),
+        ("75G12", "ELIAHS (équipe de liaison intersectorielle"),
+        ("75G12", "SAFT (service d'accueil familial thérapeutique)"),
     ],
 )
 def test_sector_continuation_pages_are_read(data: dict, code: str, name: str) -> None:
@@ -393,6 +396,21 @@ def test_built_kinds(data: dict, france: dict) -> None:
     assert kinds == {*labels, None}
 
 
+def test_built_names_have_uniform_acronyms(data: dict, france: dict) -> None:
+    """Both files carry the glossary of data/acronyms.csv (the app searches
+    "cmp javel" with it), every structure name and site already has its
+    acronyms in the uniform form « CMP (centre médico-psychologique) Javel »,
+    and the kinds read from these names still tag the CMPs."""
+    for d in (data, france):
+        assert d["acronyms"] == glossary_meta()
+        for rec in [*d["sectors"].values(), *d["units"]]:
+            for s in rec["st"]:
+                for name in (s["n"], s.get("site", "")):
+                    assert expand_acronyms(name) == name, name
+    (javel,) = [s for s in data["sectors"]["75G16"]["st"] if s["n"] == "CMP (centre médico-psychologique) Javel"]
+    assert javel["kd"] == "cmp" and javel["site"] == "CMP (centre médico-psychologique) Centre Eugène Millon"
+
+
 def test_every_sector_is_used(data: dict) -> None:
     used = {c for s in data["streets"] for c in (s[STREET_ADULT], s[STREET_CHILD])}
     used |= {x for c in data["communes"] for p in c["parts"] for x in (p["a"], p["c"])}
@@ -437,14 +455,14 @@ def test_no_labels_in_unit_notes(data: dict) -> None:
         st = u["st"][0]
         assert not label.search(st.get("note", "")), (u["d"], u["page"], st["n"], st["note"][-60:])
         assert not re.search(r"\b\d\d[GI]\d\d\b", st["a"]), (u["d"], u["page"], st["n"], st["a"])
-    (epsylone,) = find_units(data, "77", "EMPP ÉQUIPE MOBILE PSYCHIATRIE PRÉCARITÉ EPSYLONE - GHSIF")
+    (epsylone,) = find_units(data, "77", "EMPP (équipe mobile psychiatrie précarité) EPSYLONE - GHSIF (groupe hospitalier Sud Île-de-France)")
     assert epsylone["s"] == ["77G01", "77G02", "77G03", "77G04", "77G05", "77G06", "77G07"]
 
 
 def test_known_units(data: dict) -> None:
     """Units checked by hand in the guides."""
     # 95 guide p55: the CMP of the Pontoise intersector serves 95G01 and 95G02.
-    (cmp,) = find_units(data, "95", "CMP - HÔPITAL NOVO SITE DE PONTOISE")
+    (cmp,) = find_units(data, "95", "CMP (centre médico-psychologique) - HÔPITAL NOVO SITE DE PONTOISE")
     assert cmp["cat"] == "inter" and cmp["s"] == ["95G01", "95G02"]
     # 75 guide p129: a sectorized emergency service, about the whole
     # department, so without the zone of the previous page.
@@ -488,7 +506,7 @@ def test_replace_pages_supersede_the_guide(data: dict) -> None:
     CMP of Choisy-le-Roi at the ZAC du port, neither the guide's copy nor the
     Santé.fr fiche at its old address, 1 avenue Pablo Picasso."""
     g10 = data["sectors"]["94G10"]
-    assert g10["g"] == "psysudparis-94g10" and g10["st"][0]["n"] == "Centre médico-psychologique de Choisy-le-Roi"
+    assert g10["g"] == "psysudparis-94g10" and g10["st"][0]["n"] == "CMP (centre médico-psychologique) de Choisy-le-Roi"
     assert g10["st"][0]["a"] == "2, ZAC du port, 41, avenue Louis Luc, 94600 Choisy-le-Roi"
     assert not any("Picasso" in s["a"] for s in g10["st"])
     assert "psysudparis-94g10" in data["guides"]
@@ -501,7 +519,7 @@ def test_replace_leaflet_splits_its_sectors(data: dict) -> None:
     fiche), and none of 94I03's Alfortville structures leaks into it."""
     i03, i04 = data["sectors"]["94I03"], data["sectors"]["94I04"]
     assert i03["g"] == i04["g"] == "hpevm-94i0304"
-    assert "CMP adolescents CAMPA" in [s["n"] for s in i04["st"]]
+    assert "CMP (centre médico-psychologique) adolescents CAMPA" in [s["n"] for s in i04["st"]]
     assert not any("Picasso" in s["a"] or "Alfortville" in s["a"] for s in i04["st"])
     assert any("Alfortville" in s["a"] for s in i03["st"])
 
@@ -512,7 +530,7 @@ def test_replace_leaflet_moves_moved_structures(data: dict) -> None:
     guide's 18 rue Gounod no longer shows up in 92I04."""
     i04 = data["sectors"]["92I04"]
     assert i04["g"] == "chtr-plaquette-2026"
-    assert any("Tahère" in s["a"] for s in i04["st"] if s["n"] == "CMP de Saint-Cloud")
+    assert any("Tahère" in s["a"] for s in i04["st"] if s["n"] == "CMP (centre médico-psychologique) de Saint-Cloud")
     assert not any("Gounod" in s["a"] for s in i04["st"])
 
 
@@ -554,18 +572,18 @@ def test_ghu_guide_dates_the_2021_paris_guide(data: dict) -> None:
     for code in ("75G04", "75G13", "75G14", "75G15", "75G16", "75G17", "75G22", "75G27", "75I03", "75I06", "75I08", "75I11"):
         assert sec[code]["st"][0]["g"] == ghu, code
     # the 2021 guide's CMP gave way to the same one, not listed twice
-    assert sum(s["n"] == "CMP" and "Varenne" in s["a"] for s in sec["75G04"]["st"]) == 1
-    assert any(s["n"] == "CMP Ridder Adolescents" for s in sec["75I06"]["st"])
+    assert sum(s["n"] == "CMP (centre médico-psychologique)" and "Varenne" in s["a"] for s in sec["75G04"]["st"]) == 1
+    assert any(s["n"] == "CMP (centre médico-psychologique) Ridder Adolescents" for s in sec["75I06"]["st"])
     # the CMP keeps the site the 2021 guide groups it under
-    assert sec["75G16"]["st"][0]["site"] == "CMP Centre Eugène Millon"
+    assert sec["75G16"]["st"][0]["site"] == "CMP (centre médico-psychologique) Centre Eugène Millon"
     # the 2021 guide's 35 rue Lespagnol is the GHU's 3-5
-    assert [s["a"] for s in sec["75G27"]["st"] if s["n"] == "CMP"] == ["3-5, rue Lespagnol, 75020 Paris"]
+    assert [s["a"] for s in sec["75G27"]["st"] if s["n"] == "CMP (centre médico-psychologique)"] == ["3-5, rue Lespagnol, 75020 Paris"]
     # 75G18 shows its newer Santé.fr fiche, which notes the guide's older phone for the same CMP;
     # the guide still gives the sector's other units
     st = sec["75G18"]["st"]
     assert st[0]["g"] == "sante-fr-cmp-saint-didier-75g18" and "01 45 65 61 23" in st[0]["note"]
     assert not any(s.get("g") == ghu and s["n"].startswith("CMP") for s in st)
-    assert any(s.get("g") == ghu and s["n"] == "CATTP" for s in st)
+    assert any(s.get("g") == ghu and s["n"] == "CATTP (centre d'accueil thérapeutique à temps partiel)" for s in st)
 
 
 def test_sante_fr_fiches_date_the_2021_paris_guide(data: dict) -> None:
@@ -618,8 +636,8 @@ def test_sante_fr_fiche_confirms_the_paimpol_leaflet(france: dict) -> None:
     Sauveur leaflet, which stays single and cites it, while Saint-Quay keeps
     its own leaflet (the full-time units appended after them are left out)."""
     st = [s for s in france["sectors"]["22G03"]["st"] if not is_hospital_unit(s["n"])]
-    assert [(s["n"], s.get("g")) for s in st] == [("CMP de Paimpol", "sante-fr-ch-bon-sauveur-cmp-adultes-paimpol-22g03"),
-                                                 ("CMP de Saint-Quay-Portrieux", "bon-sauveur-cmp-saint-quay")]
+    assert [(s["n"], s.get("g")) for s in st] == [("CMP (centre médico-psychologique) de Paimpol", "sante-fr-ch-bon-sauveur-cmp-adultes-paimpol-22g03"),
+                                                 ("CMP (centre médico-psychologique) de Saint-Quay-Portrieux", "bon-sauveur-cmp-saint-quay")]
 
 
 def test_replace_contacts_page_drops_old_guide_address(data: dict) -> None:
@@ -636,7 +654,7 @@ def test_nantes_cmp_beaumanoir_covers_44g02(france: dict) -> None:
     """The CHU's CMP Jules Verne page sends Orvault and Couëron, the 44G02 towns
     outside Nantes, to CMP Beaumanoir, whose address is on the sector 1 page."""
     st = france["sectors"]["44G02"]["st"]
-    assert st and st[0]["n"] == "CMP Beaumanoir"
+    assert st and st[0]["n"] == "CMP (centre médico-psychologique) Beaumanoir"
     assert "16 rue Lamoricière" in st[0]["a"] and "02 51 84 38 75" in st[0]["p"]
 
 

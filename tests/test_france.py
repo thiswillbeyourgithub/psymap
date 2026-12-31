@@ -212,7 +212,7 @@ def test_marseille_13g01_13g04_swap(france: dict) -> None:
     by_insee = {c["insee"]: c for c in france["communes"]}
     assert {p["a"] for p in by_insee["13204"]["parts"]} == {"13G04"}
     assert {p["a"] for p in by_insee["13210"]["parts"]} == {"13G01"}
-    assert "CMP Lafon service Chabannes (AP-HM)" in [st["n"] for st in france["sectors"]["13G04"]["st"]]
+    assert "CMP (centre médico-psychologique) Lafon service Chabannes (AP-HM)" in [st["n"] for st in france["sectors"]["13G04"]["st"]]
 
 
 def test_allier_child_swap(france: dict) -> None:
@@ -246,7 +246,7 @@ def test_f2rsm_cmps(france: dict) -> None:
     s = france["sectors"]["59I13"]
     assert s["page"] == 38
     # ">=": the structures also have their position ("ll", geocode.py).
-    roubaix = {"n": "CMP infanto-juvénile", "a": "304, avenue Alfred Motte, 59100 Roubaix", "p": ["03 20 75 09 81"]}
+    roubaix = {"n": "CMP (centre médico-psychologique) infanto-juvénile", "a": "304, avenue Alfred Motte, 59100 Roubaix", "p": ["03 20 75 09 81"]}
     assert any(st.items() >= roubaix.items() for st in s["st"])
     s = france["sectors"]["62I08"]
     assert s["g"] == "epsm-camiers-cmp-2026" and s["att"] == "Établissement désigné : EPSM IDAC de Camiers"
@@ -265,7 +265,7 @@ def test_regnier_cmps(france: dict) -> None:
         assert (s["g"] == "ghr-cmp") == (code in REGNIER_SECTORS), code
     s = france["sectors"]["35G03"]
     assert s["page"] == 4
-    assert s["st"][0].items() >= {"n": "Centre Médico-Psychologique - St Exupéry", "a": "5 square Saint-Exupéry, 35000 RENNES", "p": ["02 99 63 54 55"]}.items()
+    assert s["st"][0].items() >= {"n": "CMP (centre médico-psychologique) - St Exupéry", "a": "5 square Saint-Exupéry, 35000 RENNES", "p": ["02 99 63 54 55"]}.items()
     assert [st["n"] for st in france["sectors"]["35G05"]["st"] if not is_hospital_unit(st["n"])] == ["Centre Thérapeutique de Jour - Les Colombes"]
     assert "35G12" not in france["sectors"] and "35I09" not in france["sectors"]
 
@@ -283,12 +283,12 @@ def test_marchant_cmps(france: dict) -> None:
         assert (s["g"] == "chgm-cmp") == (code in MARCHANT_SECTORS), code
     arenes = [st for st in france["sectors"]["31G06"]["st"] if not is_hospital_unit(st["n"])]
     assert len(arenes) == 2 and france["sectors"]["31G06"]["page"] == 2
-    assert {k: arenes[1][k] for k in "nap"} == {"n": "CMP adulte de Colomiers", "a": "45 Rue du Prat, 31770 Colomiers", "p": ["05 61 43 45 20"]}
-    assert {k: arenes[0][k] for k in "napg"} == {"n": "CMP des Arènes", "a": "2 et 4, rue de Négogousses, 31000 Toulouse",
+    assert {k: arenes[1][k] for k in "nap"} == {"n": "CMP (centre médico-psychologique) adulte de Colomiers", "a": "45 Rue du Prat, 31770 Colomiers", "p": ["05 61 43 45 20"]}
+    assert {k: arenes[0][k] for k in "napg"} == {"n": "CMP (centre médico-psychologique) des Arènes", "a": "2 et 4, rue de Négogousses, 31000 Toulouse",
                                                  "p": ["05 62 74 23 70", "05 62 74 23 83"], "g": "sante-fr-cmp-adulte-toulouse-31g06"}
     assert arenes[0]["note"].startswith("Quartiers de Toulouse : Casselardit, Purpan, Lardenne, Barigoude,")
     assert "Le Mirail" in france["sectors"]["31G02"]["st"][0]["note"]
-    assert france["sectors"]["31G07"]["st"][0]["n"] == "CMP La Grave - CHU"
+    assert france["sectors"]["31G07"]["st"][0]["n"] == "CMP (centre médico-psychologique) La Grave - CHU (centre hospitalier universitaire)"
 
 
 def test_grouped_cmps_cite_their_own_page(france: dict) -> None:
@@ -299,9 +299,9 @@ def test_grouped_cmps_cite_their_own_page(france: dict) -> None:
     s = france["sectors"]["30G07"]
     assert s["g"] == "sante-fr-cmp-adulte-anduze-30g07"
     by_name = {x["n"]: x.get("g") for x in s["st"]}
-    assert by_name["CMP adulte d'Anduze (CH Le Mas Careiron)"] is None
-    assert by_name["CMP adultes de Ganges"] == "sante-fr-cmp-adultes-ganges-30g07"
-    assert by_name["CMP adulte du Vigan (CH Le Mas Careiron)"] == "sante-fr-cmp-adulte-le-vigan"
+    assert by_name["CMP (centre médico-psychologique) adulte d'Anduze (CH Le Mas Careiron)"] is None
+    assert by_name["CMP (centre médico-psychologique) adultes de Ganges"] == "sante-fr-cmp-adultes-ganges-30g07"
+    assert by_name["CMP (centre médico-psychologique) adulte du Vigan (CH Le Mas Careiron)"] == "sante-fr-cmp-adulte-le-vigan"
     assert {x["g"] for v in france["sectors"].values() for x in v["st"] if "g" in x} <= set(france["guides"])
 
 
@@ -396,7 +396,7 @@ def test_transcribed_page_keeps_all_cmps(france: dict) -> None:
     list them all: the GH Rance Émeraude CMPEA page gives 35I01 its two
     antennas, which FINESS had, besides Saint-Malo."""
     names = {s["n"] for s in france["sectors"]["35I01"]["st"]}
-    assert {"CMPEA de Saint-Malo", "CMPEA de Baguer-Pican", "CMPEA de Dinard"} <= names
+    assert {"CMPEA (centre médico-psychologique pour enfants et adolescents) de Saint-Malo", "CMPEA (centre médico-psychologique pour enfants et adolescents) de Baguer-Pican", "CMPEA (centre médico-psychologique pour enfants et adolescents) de Dinard"} <= names
 
 
 def test_rows_without_postcode_drop_their_finess_copy(france: dict) -> None:
@@ -406,8 +406,8 @@ def test_rows_without_postcode_drop_their_finess_copy(france: dict) -> None:
     another site stays (the Mer antenna of 41G02, phone of the Blois CMP)."""
     names = lambda code: [x["n"] for x in france["sectors"][code]["st"]]  # noqa: E731
     assert "Centre Medico Psychologiques Enfants le Blanc" not in names("36I01")
-    assert "CMP enfants du Blanc (CH Châteauroux-Le Blanc)" in names("36I01")
-    assert "Centre Medico Psychologique Adultes Antenne de Mer" in names("41G02")
+    assert "CMP (centre médico-psychologique) enfants du Blanc (CH Châteauroux-Le Blanc)" in names("36I01")
+    assert "CMP (centre médico-psychologique) Adultes Antenne de Mer" in names("41G02")
 
 
 def test_finess_units_at_one_address_stay_after_a_page(france: dict) -> None:
@@ -415,8 +415,8 @@ def test_finess_units_at_one_address_stay_after_a_page(france: dict) -> None:
     "keep_finess"), two FINESS units at one address are two structures:
     the CMP Louis Becker and the perinatal CMP LAPS, 136 rue Louis Becker."""
     names = [x["n"] for x in france["sectors"]["69I04"]["st"]]
-    assert "Centre Medico-Psychologique Louis Becker" in names
-    assert any(n.startswith("CMP Laps") for n in names)
+    assert "CMP (centre médico-psychologique) Louis Becker" in names
+    assert any(n.startswith("CMP (centre médico-psychologique) Laps") for n in names)
 
 
 def test_moved_finess_cmp_with_same_phone_is_dropped(france: dict) -> None:
@@ -426,7 +426,7 @@ def test_moved_finess_cmp_with_same_phone_is_dropped(france: dict) -> None:
     a neighbour with its own phone stays."""
     ussel = [x for x in france["sectors"]["19G03"]["st"] if "Grammont" in x["a"]]
     assert [x.get("g") for x in ussel] == ["sante-fr-cmp-adultes-ussel"]
-    assert any(x["n"] == "CMP Ados CH St Nazaire" for x in france["sectors"]["44I04"]["st"])
+    assert any(x["n"] == "CMP (centre médico-psychologique) Ados CH (centre hospitalier) St Nazaire" for x in france["sectors"]["44I04"]["st"])
 
 
 def test_tours_streets(data: dict, france: dict) -> None:
@@ -476,7 +476,7 @@ def test_orleans_streets(data: dict, france: dict) -> None:
     assert not any(s[6] in (2837, 2908) for s in rows)
     # The CMPs of the tool give 45G03 and 45G05 their page structures, e.g. Chanzy,
     # next to the full-time units of the EPSM's intra-crisis pathway.
-    for code, cmp in (("45G03", "CMP adultes Orléans Chanzy"), ("45G05", "CMP adultes Orléans La Source")):
+    for code, cmp in (("45G03", "CMP (centre médico-psychologique) adultes Orléans Chanzy"), ("45G05", "CMP (centre médico-psychologique) adultes Orléans La Source")):
         assert [st["n"] for st in france["sectors"][code]["st"] if not is_hospital_unit(st["n"])] == [cmp]
 
 
