@@ -114,5 +114,27 @@
     "archive_pending": true,
     "sha256": "519579e2e9390294b0ffb9372230b36a2739b7f8d28d3cdb7f619d16684c5d30",
     "file": "ghef-psychiatrie-adulte-page-77g09-2026.html"
+  },
+  "chssm-psychiatrie-adulte-77g07": {
+    "note": "Adult psychiatry page CH du Sud Seine-et-Marne (schema.org dateModified 2023-11-09, no Wayback capture), whose Nemours site serves Fontainebleau, Nemours and Montereau-Fault-Yonne sectors (77G05, 77G06, 77G07 in 2025 Paris-region guide). Older than guide, so only its one new unit is transcribed: CMPs and CATTPs Fontainebleau and Nemours and CMP Montereau agree with guide lines, which stay; CATTP Montereau (1, rue Traversière, CMP's phone), absent from guide, comes first in 77G07 and drops nothing (append does not reach guide sectors).",
+    "name": "Page « Psychiatrie adulte », Centre hospitalier du Sud Seine-et-Marne, mise à jour en novembre 2023",
+    "title": "CH du Sud Seine-et-Marne, psychiatrie adulte",
+    "edition": "novembre 2023",
+    "url": "https://www.ch-sud-seine-et-marne.fr/offre-de-soins/sante-mentale/psychiatrie-adulte/",
+    "archive_pending": true,
+    "sha256": "d0f050f1acdab45b405717757d49856f3430116fe2f4c81dea61a3c0ca1e4e8f",
+    "file": "chssm-psychiatrie-adulte-77g07-2023.html",
+    "first": true
+  },
+  "chssm-pedopsychiatrie-77i03": {
+    "note": "Child psychiatry page of the CH du Sud Seine-et-Marne (schema.org dateModified 2026-12-07, no Wayback capture), the hospital's one child sector 77I03, newer than the 2025 Paris-region guide: CMPs of Fontainebleau and Montereau, CATTPs « Petite enfance » and « Adolescents » (Nemours) and « Enfants » (Montereau), and the child and adolescent day hospitals of Nemours, both absent from the guide. Its CMP of Nemours at « 13, avenue des Chaudins » (same phone as the guide's 13, rue des Chaudins; the Base adresse nationale has only a rue des Chaudins in Nemours), the Scoubidou unit and the mobile team (no address) are not transcribed: the guide lines stay, as do the three liaison units the page does not list.",
+    "name": "Page « Psychiatrie infanto-juvénile » (77I03, Seine-et-Marne), Centre hospitalier du Sud Seine-et-Marne, mise à jour en décembre 2026",
+    "title": "CH du Sud Seine-et-Marne, psychiatrie infanto-juvénile (77I03)",
+    "edition": "décembre 2026",
+    "url": "https://www.ch-sud-seine-et-marne.fr/offre-de-soins/sante-mentale/psychiatrie-infanto-juvenile/",
+    "archive_pending": true,
+    "sha256": "6c95544f07a09f8b969cd844995d8941477878ab7102a63cf8810913ae8707c5",
+    "file": "chssm-pedopsychiatrie-77i03-2026.html",
+    "first": true
   }
 }

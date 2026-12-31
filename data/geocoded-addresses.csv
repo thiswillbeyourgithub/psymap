@@ -2806,6 +2806,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 77,"1, rue Cabanis - 75014 Paris",48.83023,2.34045,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
 77,"1, rue Raoul de Presles, 77440 Lizy-sur-Ourcq",49.02479,3.02217,0.95,housenumber,Rue Raoul de Presles,77440,Lizy-sur-Ourcq,,77257
 77,"1, rue Traversière, 77130 Montereau-Fault-Yonne",48.39544,2.95791,0.95,housenumber,Rue Traversière,77130,Montereau-Fault-Yonne,,77305
+77,"1, rue Traversière, Montereau-Fault-Yonne",48.39544,2.95791,0.95,housenumber,Rue Traversière,77130,Montereau-Fault-Yonne,,77305
 77,"1, rue de l'île Saint-pierre, 77590 Bois-le-Roi",48.48186,2.70784,0.95,housenumber,Rue de l'Ile Saint Pierre,77590,Bois-le-Roi,,77037
 77,"10, route de Cannes, 77130 Varennes-sur-Seine",48.37374,2.95909,0.96,housenumber,Route de Cannes,77130,Varennes-sur-Seine,,77482
 77,"12, rue des Murs, 77650 Longueville",48.51585,3.24150,0.95,housenumber,Rue des Murs,77650,Longueville,,77260
@@ -2814,6 +2815,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 77,"13, rue des Chaudins, 77140 Nemours",48.26173,2.70380,0.96,housenumber,Rue des Chaudins,77140,Nemours,,77333
 77,"1384, route de Liverdy, 77170 Coubert",48.67952,2.71669,0.95,housenumber,Route de Liverdy,77170,Coubert,,77127
 77,"15, rue des Chaudins, 77140 Nemours",48.26199,2.70412,0.96,housenumber,Rue des Chaudins,77140,Nemours,,77333
+77,"15, rue des Chaudins, Nemours",48.26199,2.70412,0.96,housenumber,Rue des Chaudins,77140,Nemours,,77333
 77,"17, avenue du Maréchal Juin, 77000 Melun",48.54458,2.67835,0.96,housenumber,Avenue du Maréchal Juin,77000,Melun,,77288
 77,"17, rue Patras, 77120 Coulommiers",48.81360,3.08262,0.96,housenumber,Rue Patras,77120,Coulommiers,,77131
 77,"17, rue Raymond Counil, 77500 Chelles",48.87242,2.58144,0.97,housenumber,Rue Raymond Counil,77500,Chelles,,77108
@@ -2859,6 +2861,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 77,"32, rue du Laiton, 77176 Savigny-le-Temple",48.59293,2.58891,0.96,housenumber,Rue du Laiton,77176,Savigny-le-Temple,,77445
 77,"33, allée Lavoisier, 77420 Champs-sur-Marne",48.83527,2.59103,0.96,housenumber,Allee Lavoisier,77420,Champs-sur-Marne,,77083
 77,"33, avenue de Surville, 77130 Montereau-Fault-Yonne",48.39185,2.95421,0.97,housenumber,Avenue de Surville,77130,Montereau-Fault-Yonne,,77305
+77,"33, avenue de Surville, Montereau-Fault-Yonne",48.39185,2.95421,0.97,housenumber,Avenue de Surville,77130,Montereau-Fault-Yonne,,77305
 77,"36, avenue Joseph Bodin de Boismortier, 77680 Roissy-en-Brie",48.80291,2.63479,0.97,housenumber,Avenue Joseph Bodin de Boismortier,77680,Roissy-en-Brie,,77390
 77,"3b, route de Marcilly, 77165 Saint-Soupplets",49.04248,2.81238,0.87,housenumber,Route de Marcilly,77165,Saint-Soupplets,,77437
 77,"4 bis, rue de la Croix, 77160 Chenoise",48.61540,3.18614,0.88,housenumber,Rue de la Croix,77160,Chenoise-Cucharmoy,Chenoise,77109
@@ -2909,6 +2912,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 77,"9, avenue de la Concorde, 77100 Meaux",48.94870,2.91069,0.97,housenumber,Avenue de la Concorde,77100,Meaux,,77284
 77,"9, rue Saint-Merry, 77300 Fontainebleau",48.40199,2.68959,0.97,housenumber,Rue Saint-merry,77300,Fontainebleau,,77186
 77,"9, rue de la Petite Vitesse, 77210 Avon",48.41692,2.72788,0.96,housenumber,Rue de la Petite Vitesse,77210,Avon,,77014
+77,"Bâtiment Philardeau, 55, boulevard du Maréchal Joffre, Fontainebleau",48.41204,2.69679,0.97,housenumber,Boulevard du Maréchal Joffre,77300,Fontainebleau,,77186
+77,"Chemin des Dames, 77140 Nemours",48.26365,2.70508,0.95,street,Chemin des Dames,77140,Nemours,,77333
 77,"Chemin des Grattons, 77160 Provins",48.54554,3.30015,0.95,street,Chemin des Grattons,77160,Provins,,77379
 77,"Hôpital Local Pavillon Hôtel Dieu, 7 rue Petit de Beauverger, 77170 Brie-Comte-Robert",48.69349,2.60770,0.96,housenumber,Rue Petit de Beauverger,77170,Brie-Comte-Robert,,77053
 77,"Place Pierre de Coubertin, 22, avenue du Général Leclerc, 77610 Fontenay-Trésigny",48.70924,2.86987,0.91,street,Avenue du General Leclerc,77610,Fontenay-Trésigny,,77192
