@@ -684,10 +684,12 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 25,"4, rue du Doct Charcot, 25220 Novillars",47.28392,6.12739,0.83,housenumber,Rue du Docteur Charcot,25220,Novillars,,25429
 25,"5 rue Blaise Pascal, 25000 Besançon",47.21647,5.97893,0.97,housenumber,Rue Blaise Pascal,25000,Besançon,,25056
 25,"5, Place du Général de Gaulle, 25800 VALDAHON",47.14809,6.34436,0.95,housenumber,Place du Général de Gaulle,25800,Valdahon,,25578
+25,"6 Allée Jean-Léon Gérôme, 25700 Valentigney",47.47888,6.82934,0.96,housenumber,Allée Jean-Léon Gérôme,25700,Valentigney,,25580
 25,"8 avenue Charles de Gaulle, 25500 Morteau",47.05815,6.60953,0.91,street,Avenue Charles de Gaulle,25500,Morteau,,25411
 25,"8 rue du collège, 25500 Morteau",47.05820,6.60619,0.96,housenumber,Rue du Collège,25500,Morteau,,25411
 25,"Avenue Léon Blum, 25200 Montbéliard",47.49782,6.80218,0.96,street,Avenue Léon Blum,25200,Montbéliard,,25388
 25,"Centre Hospitalier Novillars, Rue du Docteur Charcot, 25220 NOVILLARS",47.28463,6.12859,0.94,street,Rue du Docteur Charcot,25220,Novillars,,25429
+25,"Centre Jean Messagier - 1 rue robert cuisenier, 25200 MONTBELIARD",47.52434,6.78719,0.95,housenumber,Rue Robert Cuisenier,25200,Montbéliard,,25388
 25,"Espace Accueil Adolescents, Centre Hospitalier Universitaire, Hôpital Saint-Jacques, Avenue du 8 mai 1945, 25000 BESANCON",47.23494,6.01897,0.80,street,Avenue du Huit Mai 1945,25000,Besançon,,25056
 25,"Le Grandvallier, Rue du 3ème R.T.A., 25300 Pontarlier",46.90374,6.37016,0.74,street,Rue du 3e Rta,25300,Pontarlier,,25462
 25,"Maison de santé - 5, rue des Boutons d'Or - 25120 MAICHE",47.25550,6.79739,0.95,housenumber,Rue des Boutons d’Or,25120,Maîche,,25356

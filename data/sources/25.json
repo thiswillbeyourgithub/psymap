@@ -74,6 +74,26 @@
     "sha256": "890be768027b9f864e9d30dc825c2eac9a5c6c89276a5cb500b81cfcfcdbe1a2",
     "file": "sante-fr-montbeliard-cattp-hdj-blum-2026.html"
   },
+  "sante-fr-valentigney-cpg": {
+    "note": "Santé.fr (ROR) page of the general psychiatry centre of Valentigney (AHBFC), sector 25G07 by ahbfc-a-la-croisee-53.",
+    "name": "Fiche « Cpg valentigney », Santé.fr, décembre 2026",
+    "title": "Santé.fr, centre de psychiatrie générale de Valentigney (AHBFC)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/valentigney/chs-st-remy-et-nfc-cpg-valentigney",
+    "archive_pending": true,
+    "sha256": "0d1a8d902d39a136a4cd2955216534fc061db3fc56ea42bb2415b2d2185733b4",
+    "file": "sante-fr-valentigney-cpg-2026.html"
+  },
+  "ahbfc-a-la-croisee-53": {
+    "note": "AHBFC newsletter, p. 2: sector 25G07 includes the three units of the Jean Messagier site in Montbéliard, the rehabilitation unit of Héricourt, the general psychiatry centre of Valentigney, the CMP of Montbéliard and the psychiatric emergencies of Trévenans. Evidence for the 25G07 rows of sante-fr-montbeliard-cmpa and sante-fr-valentigney-cpg, no row of its own.",
+    "name": "« À la croisée... » n°53, journal de l'AHBFC, janvier 2025",
+    "title": "AHBFC, À la croisée n°53",
+    "edition": "janvier 2025",
+    "url": "https://www.ahbfc.fr/assets/files/actualites/journal/AlaCroisee53.pdf",
+    "archive_pending": true,
+    "sha256": "b11393991e3ba615847ffbc5688df64aa29d65b0d83fe7c9448582cf62eb2935",
+    "file": "ahbfc-a-la-croisee-53-2025.pdf"
+  },
   "ptsm-doubs-annuaire-2023": {
     "doc": "ptsm-doubs-annuaire-2023: transcribed_cmps.py (Doubs, CHU consultation of 25G04, p. 76).",
     "note": "Source for a sector with no structure before it (25G04), like the Vinatier care offer for 69G06: both PDFs are existing Wayback captures, byte-identical to the live files.",

@@ -145,5 +145,17 @@
     "pinned": "archive",
     "sha256": "8cfe14e047703f129e743e80625f7d8378125e3de3763da18eda49d2544ac881",
     "file": "th-roussel-nos-unites-2026.pdf"
+  },
+  "ahbfc-annuaire-aire-urbaine": {
+    "doc": "ahbfc-annuaire-aire-urbaine: transcribed_cmps.py (Haute-Saône and Doubs, a web page).",
+    "note": "AHBFC. The directory of its mental health coordination platform Aire Urbaine (Belfort, Montbéliard, Héricourt) names CMP Héricourt as \"service 70G02\" and the full-time units Dali, Léonard de Vinci and Picasso of the Centre Jean Messagier in Montbéliard as \"secteur 25G07\". Its CMP Belfort serves a local \"secteur 90G03\" absent from the ANAP map, so it is left out.",
+    "name": "Annuaire de la plateforme de coordination en santé mentale Aire Urbaine de l'AHBFC, décembre 2026",
+    "title": "AHBFC, annuaire santé mentale Aire Urbaine",
+    "edition": "décembre 2026",
+    "url": "https://coordination-sante-mentale.fr/annuaire--1643810185.html",
+    "archive": "https://web.archive.org/web/20261219073624id_/https://coordination-sante-mentale.fr/annuaire--1643810185.html",
+    "pinned": "archive",
+    "sha256": "3c6f6899cdbf5d7bf63faf741574a2002d715dd85ed44e370f448102ee1c9c68",
+    "file": "ahbfc-annuaire-aire-urbaine-2026.html"
   }
 }
