@@ -592,7 +592,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 21,"Château Prost, Place du Château, 21130 Auxonne",47.19148,5.38381,0.78,street,Rue du Château,21130,Auxonne,,21038
 21,"Parc Tertiaire du Cap Vert, 20 rue du Cap Vert, 21800 Quetigny",47.31161,5.09237,0.96,housenumber,Rue du Cap Vert,21800,Quetigny,,21515
 22,"1 Rue du Bon Sauveur, 22140 Bégard",48.63054,-3.29570,0.96,housenumber,Rue du Bon Sauveur,22140,Bégard,,22004
-22,1 rue du Bon Sauveur à Bégard,48.63054,-3.29570,0.89,housenumber,Rue du Bon Sauveur,22140,Bégard,,22004
 22,"1 rue du Bon Sauveur, 22140 Bégard",48.63054,-3.29570,0.96,housenumber,Rue du Bon Sauveur,22140,Bégard,,22004
 22,"10 rue de la Garde, 22400 Lamballe",48.46813,-2.51890,0.82,housenumber,Rue de la Garde,22400,Lamballe-Armor,Lamballe Centre,22093
 22,"11 bis, rue de la Gare, 22250 Broons",48.31905,-2.25723,0.88,housenumber,Rue de la Gare,22250,Broons,,22020
