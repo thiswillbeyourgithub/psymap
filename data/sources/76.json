@@ -475,7 +475,7 @@
     "keep_finess": true
   },
   "cglpl-ch-rouvray-2019": {
-    "note": "CGLPL visit of the CH du Rouvray (October 2019), p16-17: the full-time units by pole and Rouvray sector number. Rouvray sectors 1, 2, 4, 5 and 8 are the ANAP codes 76G01, 76G02, 76G04, 76G05 and 76G08 (CMP pages, rouvray-consultations-1); 3, 6, 7, 9 and 10 are numbered otherwise and left out. The child pole has a single, intersectoral unit, the URHEA, placed on the three Rouvray child sectors 76I01-76I03. The report gives no unit phone. Appended to the sectors' structures.",
+    "note": "CGLPL visit of the CH du Rouvray (October 2019), p16-17: the full-time units by pole and Rouvray sector number. Rouvray sectors 1, 2, 4 and 5 are the ANAP codes 76G01, 76G02, 76G04 and 76G05 (CMP pages, rouvray-consultations-1); 3, 6, 7, 9 and 10 are numbered otherwise and left out. Sector 8 (76G08) and the child pole's URHEA now cite the newer annual reports (ch-rouvray-rapport-annuel-2023 and -2024). The annual report for 2021 (July 2022) codes the same units G01-G05 in its activity tables, which print neither the hospital's name nor its address, so those rows stay on this report. The report gives no unit phone. Appended to the sectors' structures.",
     "name": "Rapport de visite du centre hospitalier du Rouvray à Sotteville-lès-Rouen par le CGLPL, visite d'octobre 2019",
     "title": "CGLPL, visite du CH du Rouvray",
     "edition": "octobre 2019",
@@ -484,6 +484,30 @@
     "pinned": "archive",
     "sha256": "354352e899c1fe248175eb45724abfb0168b04a0f728f89fe403fea3361f6ab1",
     "file": "cglpl-ch-rouvray-2019.pdf",
+    "append": true
+  },
+  "ch-rouvray-rapport-annuel-2023": {
+    "doc": "ch-rouvray-rapport-annuel-2023: transcribed_cmps.py (Seine-Maritime, annual report, append).",
+    "note": "CH du Rouvray annual report for 2023 (published July 2024), p12: the « secteur 8 » groups the full-time units Verlaine and Henderson (Rouvray sector 8 = ANAP 76G08, see cglpl-ch-rouvray-2019). No unit phone. Wayback capture pending.",
+    "name": "Rapport annuel 2023 du Centre hospitalier du Rouvray, juillet 2024",
+    "title": "CH du Rouvray, rapport annuel 2023",
+    "edition": "juillet 2024",
+    "url": "https://www.ch-lerouvray.fr/sites/default/files/2024-07/Rapport%20annuel%2023%20FINAL_compressed.pdf",
+    "archive_pending": true,
+    "sha256": "15a663911ec3a8fe30eeff72181c7379dfdf2aab8c4254a1dbfe77113a3f5761",
+    "file": "ch-rouvray-rapport-annuel-2023.pdf",
+    "append": true
+  },
+  "ch-rouvray-rapport-annuel-2024": {
+    "doc": "ch-rouvray-rapport-annuel-2024: transcribed_cmps.py (Seine-Maritime, annual report, append).",
+    "note": "CH du Rouvray annual report for 2024 (published July 2025), p79: the child pole's units at the CHR in Sotteville-lès-Rouen, among them the URHEA Arthur Rimbaud, without sector. It is intersectoral and regional, placed on the three Rouvray child sectors 76I01-76I03 as in cglpl-ch-rouvray-2019. The second full-time unit listed there, L'Astrolabe (hemi-regional), is not placed. No unit phone. Wayback capture pending.",
+    "name": "Rapport annuel 2024 du Centre hospitalier du Rouvray, juillet 2025",
+    "title": "CH du Rouvray, rapport annuel 2024",
+    "edition": "juillet 2025",
+    "url": "https://www.ch-lerouvray.fr/sites/default/files/2025-07/RAPPORT%20ANNUEL%202024_compressed%20%281%29.pdf",
+    "archive_pending": true,
+    "sha256": "703af20134ff33cbbf3c534095fea522323c9f9c749af51d09313f995c02d57c",
+    "file": "ch-rouvray-rapport-annuel-2024.pdf",
     "append": true
   },
   "ghh-hospitalisations-psychiatriques-adulte": {
