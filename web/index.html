@@ -113,6 +113,19 @@ status bar color; theme.js keeps it equal to the page background. -->
         <button id="adv-toggle" type="button" class="link" aria-expanded="false" aria-controls="adv">Recherche avancée (commune, voie, numéro)</button>
         <button id="geo" type="button" class="link">Vérifier l'adresse (envoie la saisie à la Base Adresse Nationale)</button>
       </div>
+      <!-- Advanced settings: structure types listed by the results
+           (results.js `kinds`, kind-filter.js), remembered across visits.
+           app.js builds one checkbox per kind of meta.stkinds once the data
+           is loaded. -->
+      <details id="settings">
+        <summary>Réglages avancés</summary>
+        <fieldset id="kinds">
+          <legend>Types de structures affichés</legend>
+          <div id="kinds-list" class="kinds"></div>
+          <label><input type="checkbox" id="kinds-none" checked> Inclure les structures non catégorisées</label>
+          <button type="button" class="link" data-kinds-reset>Tout afficher</button>
+        </fieldset>
+      </details>
     </form>
     <div id="ban"></div>
   </div>

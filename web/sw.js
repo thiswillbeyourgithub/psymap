@@ -43,6 +43,7 @@ const PRECACHE = [
   "print.html",
   "app.js",
   "results.js",
+  "kind-filter.js",
   "selection.js",
   "autocomplete.js",
   "common.js",

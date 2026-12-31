@@ -25,8 +25,9 @@ import { selected, toggleSelected, renderSelBar, openPrint } from "./selection.j
 import { autocomplete } from "./autocomplete.js";
 import { parseStreetList } from "./idf-streets.js";
 import {
-  idx, setIndex, ages, setAges, structuresHtml, communeHtml, approxHtml, groupHtml, showAllHtml,
+  idx, setIndex, ages, setAges, kinds, setKinds, kindFilterHtml, structuresHtml, communeHtml, approxHtml, groupHtml, showAllHtml,
 } from "./results.js";
+import { allKinds, kindShown } from "./kind-filter.js";
 
 const GEOCODER = "https://data.geopf.fr/geocodage/search";
 const $ = (sel) => document.querySelector(sel);
@@ -189,7 +190,7 @@ function showResult(r, hint, before = "") {
     const other = zone === "idf" ? " Adresse hors Île-de-France ? Choisissez la zone « Toute la France » (expérimental)." : "";
     html.push(`<p class="info">Aucun résultat. ${esc(hint)}${other}</p>`);
     html.push(cpoaHtml(idx.data, "Adresse introuvable."));
-  }
+  } else html.unshift(kindFilterHtml());
   out.innerHTML = html.join("");
   return found;
 }
@@ -236,6 +237,12 @@ function renderAdv() {
     // "Paris (tous les arrondissements)": 20 commune cards would say nothing.
     out.innerHTML = `<p class="info">Tapez le nom de la voie.</p>`;
   } else showResult(r, "");
+}
+
+/** Redraw the results of the search mode in use, after a setting changed. */
+function redraw() {
+  if (adv.on) renderAdv();
+  else render();
 }
 
 autocomplete(fCommune, $("#ac-commune"), (t) => communeCompletions(idx, t), (x) => {
@@ -463,8 +470,7 @@ document.addEventListener("click", (e) => {
 out.addEventListener("click", (e) => {
   if (e.target.closest("[data-show-all]")) {
     allFor = queryKey;
-    if (adv.on) renderAdv();
-    else render();
+    redraw();
     return;
   }
   if (e.target.id !== "recent-clear") return;
@@ -478,9 +484,32 @@ agesRadio(ages).checked = true;
 document.addEventListener("change", (e) => {
   if (e.target.name !== "ages") return;
   setAges(e.target.value);
+  if (idx) redraw();
+});
+/* "Réglages avancés": one checkbox per structure kind of the data
+ * (meta.stkinds), plus the structures without a kind, ticked when the type
+ * filter (results.js `kinds`, kind-filter.js) shows them. Built once the
+ * data is loaded, rebuilt by "Tout afficher". */
+function showKinds() {
+  $("#kinds-list").innerHTML = Object.entries(idx.data.stkinds)
+    .map(([k, label]) => `<label><input type="checkbox" data-kind="${esc(k)}"${kindShown(kinds, k) ? " checked" : ""}> ${esc(label)}</label>`)
+    .join("");
+  $("#kinds-none").checked = kinds.none;
+}
+document.addEventListener("change", (e) => {
+  if (!e.target.closest("#kinds")) return;
+  const off = [...document.querySelectorAll("#kinds-list input:not(:checked)")].map((x) => x.dataset.kind);
+  setKinds({ off: new Set(off), none: $("#kinds-none").checked });
+  if (idx) redraw();
+});
+// "Tout afficher", in the panel and in the line above the results
+// (results.js kindFilterHtml).
+document.addEventListener("click", (e) => {
+  if (!e.target.closest("[data-kinds-reset]")) return;
+  setKinds(allKinds());
   if (!idx) return;
-  if (adv.on) renderAdv();
-  else render();
+  showKinds();
+  redraw();
 });
 // Zone selector: same as the ages, but the index itself changes.
 const zoneRadio = (v) => document.querySelector(`input[name="zone"][value="${v}"]`);
@@ -616,8 +645,7 @@ function refreshZone() {
   useZone();
   // Communes picked in the advanced search may be outside the new zone.
   setCommunes(adv.communes.filter((ci) => ci < idx.communes.length));
-  if (adv.on) renderAdv();
-  else render();
+  redraw();
 }
 
 /**
@@ -644,6 +672,7 @@ loadData()
   .then((data) => {
     fullData = data;
     useZone();
+    showKinds();
     loadHash();
     renderSelBar();
     // Links to "#q=..." (or editing the URL) run a new search.

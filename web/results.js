@@ -4,10 +4,10 @@
  * units, and the structures found by name. Pure string builders; app.js
  * puts them on screen and handles the clicks.
  *
- * They read two pieces of state owned here: `idx`, the search.js index of
- * the current zone (set by app.js through setIndex), and `ages`, the age
- * selector (setAges). Both are live bindings: app.js imports them and sees
- * every change.
+ * They read three pieces of state owned here: `idx`, the search.js index of
+ * the current zone (set by app.js through setIndex), `ages`, the age
+ * selector (setAges), and `kinds`, the structure-type filter (setKinds).
+ * All are live bindings: app.js imports them and sees every change.
  */
 
 import { communeSectorSummary } from "./search.js";
@@ -20,6 +20,7 @@ import {
 } from "./common.js";
 import { storageGet, storageSet } from "./page.js";
 import { selected } from "./selection.js";
+import { loadKindFilter, saveKindFilter, applyKindFilter, kindShown, kindFilterSummary } from "./kind-filter.js";
 
 /** Index of the current zone (search.js buildIndex), null until loaded. */
 export let idx = null;
@@ -41,6 +42,27 @@ export let ages = AGES.includes(savedAges) ? savedAges : "both";
 export function setAges(v) {
   ages = v;
   storageSet("localStorage", AGES_KEY, ages);
+}
+
+/* Structure-type filter (kind-filter.js) of the "Réglages avancés" panel,
+ * kept across visits like the ages. Applied when rendering (sectorHtml,
+ * unitsHtml, structuresHtml), so app.js re-renders after setKinds. */
+export let kinds = loadKindFilter();
+/** Set and save `kinds` (app.js, on a change in the panel). */
+export function setKinds(f) {
+  kinds = f;
+  saveKindFilter(f);
+}
+
+/**
+ * Line above the results while the type filter hides something, with a
+ * button showing everything again ([data-kinds-reset], app.js), e.g.
+ * "Filtre de types (Réglages avancés), masqués : Addictologie, non catégorisées."
+ * @returns {string} HTML, "" when the filter hides nothing
+ */
+export function kindFilterHtml() {
+  const hidden = kindFilterSummary(kinds, idx.data.stkinds);
+  return hidden ? `<p class="info">Filtre de types (Réglages avancés), masqués : ${esc(hidden)}. <button type="button" class="link" data-kinds-reset>Tout afficher</button></p>` : "";
 }
 
 /** Whether the age selector shows sectors of this kind ("a" or "c"). */
@@ -101,8 +123,10 @@ export function structuresHtml(r) {
   // asked for that sector.
   const cards = r.sectors.map((code) => sectorHtml(code, sectorKind(code), true));
   // Structures keep only the sectors of the selected ages; one shared by
-  // adult and child sectors stays if either is selected.
-  const shown = r.structures.map((x) => ({ ...x, hits: x.hits.filter((h) => showHit(h.code)) })).filter((x) => x.hits.length);
+  // adult and child sectors stays if either is selected. The type filter
+  // drops the structures of a hidden kind.
+  const keep = (h) => showHit(h.code) && kindShown(kinds, structure(holder(idx.data, h.code), h.i).kind);
+  const shown = r.structures.map((x) => ({ ...x, hits: x.hits.filter(keep) })).filter((x) => x.hits.length);
   // .cards spaces the blocks out ("g18" lists one card per department).
   const wrap = (blocks) => (blocks.length ? `<div class="cards">${blocks.join("")}</div>` : "");
   if (!shown.length) return wrap(cards);
@@ -138,8 +162,9 @@ function sectorHtml(code, kind, alone = false) {
   if (!code) return `<div class="sector"><div class="sh"><span class="kind">${title}</span> <b>?</b></div><p class="warn">Secteur non précisé par la source pour ces numéros : renseignez-vous auprès de celle-ci.</p></div>`;
   if (!s) return `<div class="sector"><div class="sh"><span class="kind">${title}</span> <b>${esc(code || "?")}</b></div><p class="warn">Secteur introuvable dans le guide.</p>${cpoaHtml(idx.data, "Secteur introuvable.")}</div>`;
   // CMP first (already sorted at build time), then the hospitalization
-  // units, the others behind a toggle.
-  const all = s.st.map((_, i) => ({ i, ...structure(s, i) }));
+  // units, the others behind a toggle; the kinds hidden by the type filter
+  // left out and counted in a note.
+  const { shown: all, hidden } = applyKindFilter(kinds, s.st.map((_, i) => ({ i, ...structure(s, i) })));
   const cmp = all.filter((x) => x.kind === "cmp");
   const first = cmp.length ? cmp : all.slice(0, 1);
   const main = [...first, ...all.filter((x) => !first.includes(x) && x.kind === "hosp")];
@@ -156,13 +181,16 @@ function sectorHtml(code, kind, alone = false) {
   // Searched without result (data/websites.csv): said so, unless one of its
   // structures has its own website.
   if (s.w === "" && !s.st.some((x) => x.w)) notes.push("Pas de site web trouvé pour ce secteur.");
+  const units = unitsHtml(code, kind, s);
+  const masked = hidden + units.hidden;
+  if (masked) notes.push(`${masked} structure(s) masquée(s) par le filtre de types.`);
   return `<div class="sector">
     <div class="sh"><span class="kind">${title}</span> <b>${esc(code)}</b>${alone ? SOURCES_BTN : ""}</div>
     ${s.att ? `<div class="att">${esc(s.att)}</div>` : ""}
     ${sectorWebHtml(s.w)}
     <ul class="st">${main.map(st).join("")}</ul>
     ${rest.length ? `<details><summary>${rest.length} autre(s) structure(s)${restKinds ? ` : ${esc(restKinds)}` : ""}</summary><ul class="st">${rest.map(st).join("")}</ul></details>` : ""}
-    ${unitsHtml(code, kind, s)}
+    ${units.html}
     ${notes.length ? `<p class="note">${notes.join(" ")}</p>` : ""}
     ${issuesAt({ code })}
     ${srcLink(src(s), s.page, `${s.st.length ? "Structures" : "Établissement désigné"} du secteur ${code}`)}
@@ -181,29 +209,36 @@ function sectorHtml(code, kind, alone = false) {
  * (common.js unitLabel), and only the units of the card's age are shown
  * (the zone of an adult sector lists child structures too).
  * A unit also printed in the sector block, or in two lists, is shown once
- * (same structure, see structure-search.js structureId).
+ * (same structure, see structure-search.js structureId). The units of a
+ * kind hidden by the type filter are left out and counted.
  * @param {string} code sector code
  * @param {"a"|"c"} kind age of the card
  * @param {object} s data.sectors[code]
- * @returns {string} HTML, "" when no unit concerns the sector
+ * @returns {{html: string, hidden: number}} html "" when no unit is shown
  */
 function unitsHtml(code, kind, s) {
   const own = new Set(s.st.map((_, i) => structureId(structure(s, i))));
   const rels = [...(idx.bySector.get(code) || []), ...(idx.byDept.get(s.d) || []).map((j) => ({ j, rel: "d" }))];
   const groups = new Map(GROUPS.map((g) => [g.id, []]));
   const seen = new Set();
+  let hidden = 0;
   for (const { j, rel } of rels) {
     const u = idx.data.units[j];
     const x = structure(u, 0);
     const id = structureId(x);
     if (own.has(id) || seen.has(id) || !unitKinds(u).includes(kind)) continue;
     seen.add(id);
+    if (!kindShown(kinds, x.kind)) {
+      hidden++;
+      continue;
+    }
     const gid = rel === "s" ? `s-${u.cat}` : rel;
     groups.get(gid).push(structureLi(unitCode(j), { i: 0, ...x }, `<span class="note ulabel">${esc(unitLabel(u))}</span>${srcLink(src(u), u.page, `Autres structures (${UNIT_LABELS[u.cat].toLowerCase()})`)}`));
   }
-  return GROUPS.filter((g) => groups.get(g.id).length)
+  const html = GROUPS.filter((g) => groups.get(g.id).length)
     .map((g) => `<details class="units"><summary>${groups.get(g.id).length} ${g.title}</summary><ul class="st">${groups.get(g.id).join("")}</ul></details>`)
     .join("");
+  return { html, hidden };
 }
 
 // Groups of unitsHtml, in display order: id ("s-<category>" for the units
