@@ -1375,6 +1375,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 44,"540 boulevard du Docteur Moutel, 44150 Ancenis - Saint-Géréon",47.37225,-1.17835,0.96,housenumber,Boulevard du Docteur Moutel,44150,Ancenis-Saint-Géréon,Ancenis,44003
 44,"55 Rue Georges Clémenceau, 44340 Bouguenais",47.17827,-1.57973,0.97,housenumber,Rue Georges Clémenceau,44340,Bouguenais,,44020
 44,"55, rue Michel Ange, 44600 Saint-Nazaire",47.26191,-2.26795,0.90,street,Rue Michel Ange,44600,Saint-Nazaire,,44184
+44,57 rue Michel Ange 44600 Saint-Nazaire,47.26179,-2.26804,0.97,housenumber,Rue Michel Ange,44600,Saint-Nazaire,,44184
 44,57 rue Michel Ange 44606 Saint-Nazaire,47.26179,-2.26804,0.88,housenumber,Rue Michel Ange,44600,Saint-Nazaire,,44184
 44,"6 avenue Jacques Cartier, 44 800 Saint-Herblain",47.22326,-1.63446,0.83,housenumber,Rue Jacques Cartier,44800,Saint-Herblain,,44162
 44,"6 avenue Jacques Cartier, 44800 Saint-Herblain",47.22326,-1.63446,0.83,housenumber,Rue Jacques Cartier,44800,Saint-Herblain,,44162
