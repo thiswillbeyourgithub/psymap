@@ -54,6 +54,16 @@
     "file": "sante-fr-cmp-inters-50g06-07-ch-de-lestran-50g06-2026.html",
     "keep_finess": true
   },
+  "sante-fr-escalm-ch-estran": {
+    "note": "Manche, 50I03: Santé.fr fiche of the CH de l'Estran eating disorders CMP (ESCALM) in Bricqueville-sur-Mer (modified 2026-12-15, patients from 16), address like FINESS, phone (no phone in FINESS): transcribed under 50I03, where psymap puts the FINESS unit.",
+    "name": "Fiche « L'espace de soins du comportement alimentaire de la manche (cmp) », Santé.fr, décembre 2026",
+    "title": "Santé.fr, Espace de soins du comportement alimentaire de la Manche (ESCALM, CH de l'Estran)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/bricqueville-sur-mer/lespace-de-soins-du-comportement-alimentaire-de-la-manche-cmp/lescalm-ch-estran",
+    "archive_pending": true,
+    "sha256": "7c071ce5abe6ad875e06173a4c5bce1a87cc104d3331e199b46dfdcc18b0a0da",
+    "file": "sante-fr-escalm-ch-estran-2026.html"
+  },
   "fbs-manche-cmp-adultes": {
     "doc": "fbs-manche-cmp-adultes, fbs-manche-temps-partiel-adultes, fbs-manche-cmp-enfants, ch-estran-cmp-adultes-2023: transcribed_cmps.py (Manche, web pages and PDF).",
     "note": "Manche. Fondation Bon Sauveur (pages CMP et temps partiel adultes, CMP enfants) et CH de l'Estran (plaquette des CMP adultes, avril 2023), sans secteur : code du secteur de la commune. Carentan, partagée en adultes, n'est reprise qu'en enfants (50I01) ; la plaquette enfants de l'Estran (2021) est trop ancienne. Web pages and PDF.",
