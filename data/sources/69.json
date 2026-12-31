@@ -277,6 +277,16 @@
     "file": "sante-fr-cmp-infanto-juvenile-chassieu-69i05-2026.html",
     "keep_finess": true
   },
+  "sante-fr-cmp-infanto-juvenile-vaulx-en-velin": {
+    "note": "Rhône, 69I05: Santé.fr fiche of the CH Le Vinatier child CMP at 25 rue Jules Romains, Vaulx-en-Velin (modified 2026-12-07, patients up to 16, URL slug cmp-ppe-est), address like FINESS, phone (no phone in FINESS): transcribed under 69I05. The CH directory (December 2026) only lists the CMP at 20 boulevard des droits de l'homme.",
+    "name": "Fiche « Cmp infanto-juvenile - vaulx en velin », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP infanto-juvénile Vaulx-en-Velin",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/vaulx-en-velin/cmp-infanto-juvenile-vaulx-en-velin/cmp-ppe-est-vaulx-en-velin",
+    "archive_pending": true,
+    "sha256": "368b2811ab1040f4cbdee327d95acd89f8925a7691daf43ebb772b5a2905bc2e",
+    "file": "sante-fr-cmp-infanto-juvenile-vaulx-en-velin-2026.html"
+  },
   "vinatier-structures-enfants-p1": {
     "doc": "vinatier-structures-enfants-p1, vinatier-structures-enfants-p2: transcribed_cmps.py (Rhône, web pages, keep_finess).",
     "note": "CH Le Vinatier directory of child and adolescent structures (publicType=3), list pages 1 and 2 (December 2026). Each card lists the communes it serves; every CMP gets the ANAP child sector of its address commune, which is also the sector of all the communes it serves except Monplaisir and Maryse Bastie (Lyon 8e, serving Bron, Lyon 3e, 6e, 8e). FINESS kept. Wayback capture pending (archive_pending).",
