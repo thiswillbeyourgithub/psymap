@@ -875,5 +875,30 @@
         "Équipe de Liaison Intersectorielle d’Accompagnement entre Habitat et Soins ELIAHS 20"
       ]
     }
+  },
+  "sante-fr-cattp-rochefort-75g19": {
+    "note": "Santé.fr fiche CATTP Rochefort 75G19, renamed CATTG (consulted December 2026): 33 rue Henri Rochefort with CMP Rochefort phone (01 47 66 04 50, same on CMP fiche and GHU CMP page April 2026), so guide line keeps 31-33 rue Henri Rochefort and 01 44 15 97 68 and fiche is cited in structure note.",
+    "name": "Fiche « CATTP Rochefort » (75G19, Paris), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP Rochefort (75G19)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/paris/cmp-cattp-adultes-rochefort/cattp-rochefort-secteur-75g19",
+    "archive_pending": true,
+    "sha256": "c6ac43aada1665a5f2dc4edba76fffbf17ad97ec5a2e5040a4c72dadc5270c54",
+    "file": "sante-fr-cattp-rochefort-75g19-2026.html"
+  },
+  "sante-fr-uhtp-75g29": {
+    "note": "Santé.fr fiche GHU site Avron, titled « Hospitalisation temps plein - secteur saint blaise 75g29 est supprimé » (consulted December 2026): official source that the 75G29 full-time unit (129 rue d'Avron, 01 44 64 34 50) is closed, so guide line is dropped.",
+    "name": "Fiche « Hospitalisation temps plein - secteur Saint-Blaise 75G29 est supprimé » (75G29, Paris), Santé.fr, décembre 2026",
+    "title": "Santé.fr, hospitalisation temps plein 75G29 (supprimée)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/paris/ghu-paris-site-avron/hospitalisation-temps-plein-secteur-saint-blaise-75g29-est-supprime",
+    "archive_pending": true,
+    "sha256": "f175cc886586de933c3594f7c370e12b025b5f6338adab795c279095d5c64416",
+    "file": "sante-fr-uhtp-75g29-2026.html",
+    "drops": {
+      "75G29": [
+        "Unités d’hospitalisation"
+      ]
+    }
   }
 }

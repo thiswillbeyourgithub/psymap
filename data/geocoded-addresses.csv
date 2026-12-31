@@ -2318,7 +2318,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 74,"impasse Henri Becquerel, 74100 Vétraz-Monthoux",46.18082,6.24747,0.96,street,Impasse Henri Becquerel,74100,Vétraz-Monthoux,,74298
 74,"rue Jean Jacques Rousseau, 74230 Thônes",45.88232,6.32652,0.96,street,Rue Jean-Jacques Rousseau,74230,Thônes,,74280
 75,"1 rue Cabanis, 75014",48.83023,2.34045,0.79,housenumber,Rue Cabanis,75014,Paris,,75114
-75,"1 unité par secteur, 129, rue d’Avron, 75020 Paris",48.85329,2.40891,0.59,housenumber,Rue d'Avron,75020,Paris,,75120
 75,"1, place du Parvis de Notre Dame, 75004 Paris",48.85393,2.34835,0.65,housenumber,Parvis Notre-Dame Place Jean-Paul II,75004,Paris,,75104
 75,"1, place du Parvis de Notre-Dame, 75004 Paris",48.85393,2.34835,0.65,housenumber,Parvis Notre-Dame Place Jean-Paul II,75004,Paris,,75104
 75,"1, rue Cabanis, 75014 Paris",48.83023,2.34045,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
