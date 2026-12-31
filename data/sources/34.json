@@ -1,7 +1,7 @@
 {
   "chu-montpellier-secteurs": {
     "doc": "chu-montpellier-secteurs: transcribed_cmps.py (Hérault, a web page).",
-    "note": "Hérault, CHU de Montpellier. The page names its seven sectors (Montpellier Ville I, Littoral...) without code. Only \"Montpellier Littoral\" is tied to a code: its towns (cantons of Mauguio and Lattes, Mireval, Villeneuve-lès-Maguelone) are those of 34G05 on the ANAP map.",
+    "note": "Hérault, CHU de Montpellier. The page names its seven sectors (Montpellier Ville I, Littoral...) without code. Only \"Montpellier Littoral\" is tied to a code: its towns (cantons of Mauguio and Lattes, Mireval, Villeneuve-lès-Maguelone) are those of 34G05 on the ANAP map. \"Montpellier Ville II\" is 34G02: the Santé.fr page of its consultations (\"montpellier 2 - 34g02\") gives the same phone (04 67 33 97 91); its CMP Les Mûriers and CATTP les 2 lions go there.",
     "name": "Page « Votre secteur géodémographique », site du CHU de Montpellier, décembre 2026",
     "title": "CHU de Montpellier, secteurs de psychiatrie",
     "edition": "décembre 2026",
@@ -87,7 +87,7 @@
   },
   "unafam-herault-sectorisation": {
     "doc": "unafam-herault-sectorisation: transcribed_cmps.py (Hérault, web page).",
-    "note": "Hérault, UNAFAM Hérault: page describing the seven CHU de Montpellier sectors with their extra-muros units, without code. \"Nord-Est\" is 34G07: its towns (Prades-le-Lez, Grabels, Montferrier, Clapiers, cantons of Claret, Saint-Martin-de-Londres, Les Matelles) are those of 34G07 on the ANAP map. \"Mèze\" covers the canton of Mèze (34G08 on the ANAP map, filled by FINESS) plus Saint-Jean-de-Védas, Fabrègues and part of Montpellier, which are exactly 34G06: its Montpellier unit (CATTP Le Grand Chemin) goes there. \"Ville II\" is 34G02: the Santé.fr URLs of its Clinique Le Guilhem end in \"montpellier-2-34g02\", and those of the CATTP Le Grand Chemin in \"34g02-34g06\", so that CATTP serves both sectors.",
+    "note": "Hérault, UNAFAM Hérault: page describing the seven CHU de Montpellier sectors with their extra-muros units, without code. \"Nord-Est\" is 34G07: its towns (Prades-le-Lez, Grabels, Montferrier, Clapiers, cantons of Claret, Saint-Martin-de-Londres, Les Matelles) are those of 34G07 on the ANAP map. \"Mèze\" covers the canton of Mèze (34G08 on the ANAP map, filled by FINESS) plus Saint-Jean-de-Védas, Fabrègues and part of Montpellier, which are exactly 34G06: its Montpellier unit (CATTP Le Grand Chemin) goes there. \"Ville II\" is 34G02: the Santé.fr URLs of its Clinique Le Guilhem end in \"montpellier-2-34g02\", and those of the CATTP Le Grand Chemin in \"34g02-34g06\", so that CATTP serves both sectors. The CATTP Le Grand Chemin now cites its Santé.fr pages; the page stays cited for the Centre Les Arceaux (34G02) and the CMP Laurent Joubert (34G07), which no official page gives a sector.",
     "name": "Page « La sectorisation », UNAFAM Hérault, avril 2025",
     "title": "UNAFAM Hérault, la sectorisation",
     "edition": "avril 2025",
@@ -96,6 +96,26 @@
     "pinned": "archive",
     "sha256": "457d77cc062a8cb5f6a9d61417b27be41780cbc422380af4bacf5ef7f172eef4",
     "file": "unafam-herault-sectorisation-2025.html"
+  },
+  "sante-fr-cmp-adulte-montpellier-centre-34g06": {
+    "note": "Santé.fr (ROR) page of the adult CMP « Montpellier centre » of the CHU's CMP CATTP Grand Chemin (modified 2026-11-20), code 34g06 in its title; replaces the UNAFAM Hérault page (April 2025).",
+    "name": "Fiche « CMP adulte Montpellier centre » (34G06), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adulte Montpellier centre, CMP CATTP Grand Chemin (34G06)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-psychiatrie-adulte-cmp-cattp-grand-chemin-montpellier/cmp-adulte-montpellier-centre-montpellier-34g06",
+    "archive_pending": true,
+    "sha256": "ae18aa322ac763411c076585cf916baa4a806b68723de9b70e8e218e1d1b3276",
+    "file": "sante-fr-cmp-adulte-montpellier-centre-34g06-2026.html"
+  },
+  "sante-fr-cattp-adulte-montpellier-centre-34g02-34g06": {
+    "note": "Santé.fr (ROR) page of the adult CATTP « Montpellier centre » of the CHU's CMP CATTP Grand Chemin (modified 2026-11-20), codes 34g02 and 34g06 in its title (cited in 34G02, the CMP page standing for the place in 34G06); replaces the UNAFAM Hérault page (April 2025).",
+    "name": "Fiche « CATTP adulte Montpellier centre » (34G02 34G06), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP adulte Montpellier centre, CMP CATTP Grand Chemin (34G02 34G06)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-regional-chr/montpellier/chu-montpellier-psychiatrie-adulte-cmp-cattp-grand-chemin-montpellier/cattp-adulte-montpellier-centre-montpellier-34g02-34g06",
+    "archive_pending": true,
+    "sha256": "b0ef861e1d6fe3fc95d6f9e36749e022116bd3f124a491d59cf5d20226ae2fd5",
+    "file": "sante-fr-cattp-adulte-montpellier-centre-34g02-34g06-2026.html"
   },
   "sante-fr-lodeve-cmp-adulte-34g04": {
     "name": "Fiche « CMP adulte de Lodève (CHU Montpellier) » (34G04), Santé.fr, juin 2026",
