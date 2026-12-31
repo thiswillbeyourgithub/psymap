@@ -37,8 +37,9 @@
     "title": "Psychiatrie de l'adulte, filière intra-crise",
     "edition": "consultée en décembre 2026",
     "url": "https://www.epsm-loiret.fr/nos-activites/psychiatrie-de-ladulte/filiere-intra-crise/",
-    "archive_pending": true,
-    "sha256": "1838a1c9fd83f22632a3e2578e3aee7b41031c850d66f1873f76088844b1e928",
+    "archive": "https://web.archive.org/web/20261231021917id_/https://www.epsm-loiret.fr/nos-activites/psychiatrie-de-ladulte/filiere-intra-crise/",
+    "pinned": "archive",
+    "sha256": "ee3a34974b489d2d29af739409f65fad840d0465756a43b05dbc2c60441e35c6",
     "file": "epsm-loiret-filiere-intra-crise-2026.html",
     "append": true
   },
@@ -48,8 +49,9 @@
     "title": "Services par pôles, psychiatrie",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-montargis.fr/services/services-par-poles?tx_sitechumontargis_coverflow%5Bcontroller%5D=CoverFlow&tx_sitechumontargis_coverflow%5BserviceId%5D=10&cHash=97c1e8fc38526537dc7d962f72cead3f",
-    "archive_pending": true,
-    "sha256": "10864ed9d78099531c052eed4868688ee853c244b1bfa8d20f8dcab9063af80b",
+    "archive": "https://web.archive.org/web/20261231022001id_/https://www.ch-montargis.fr/services/services-par-poles?tx_sitechumontargis_coverflow%5Bcontroller%5D=CoverFlow&tx_sitechumontargis_coverflow%5BserviceId%5D=10&cHash=97c1e8fc38526537dc7d962f72cead3f",
+    "pinned": "archive",
+    "sha256": "be313202074b044d5398ecaf1e2f43cfbd19611ada0644ff85a42a288b30037a",
     "file": "ch-montargis-pole-psychiatrie-2026.html",
     "append": true
   }

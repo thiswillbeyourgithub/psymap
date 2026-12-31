@@ -117,8 +117,9 @@
     "title": "Santé.fr, Unité d'accueil et d'observation (UAO) du CH Sainte-Marie du Puy-en-Velay",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-puy-en-velay/chsm43-centre-hospitalier-sainte-marie-le-puy-en-velay/unite-hospitalisation-temps-plein-accueil-orientation",
-    "archive_pending": true,
-    "sha256": "92270f1db408c721f5a41c360b78e4d846a0b2e8d4bbcd78aceec12382e92fa7",
+    "archive": "https://web.archive.org/web/20261231021512id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-puy-en-velay/chsm43-centre-hospitalier-sainte-marie-le-puy-en-velay/unite-hospitalisation-temps-plein-accueil-orientation",
+    "pinned": "archive",
+    "sha256": "d94e33929423d3b04d3489d11c1d2daa089c595f66290bd14ae6bece98769fb1",
     "file": "sante-fr-chsm43-uao-2026.html",
     "append": true
   },
@@ -128,8 +129,9 @@
     "title": "Santé.fr, Unité Saint-Roch (patients agités) du CH Sainte-Marie du Puy-en-Velay",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-puy-en-velay/chsm43-centre-hospitalier-sainte-marie-le-puy-en-velay/unite-hospitalisation-temps-plein-st-roch-patients-agites",
-    "archive_pending": true,
-    "sha256": "6aebd64a24d3d52d2b0da92bae3aaf7ba5a21833f8837d7f742d424915e6c140",
+    "archive": "https://web.archive.org/web/20261231021623id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-puy-en-velay/chsm43-centre-hospitalier-sainte-marie-le-puy-en-velay/unite-hospitalisation-temps-plein-st-roch-patients-agites",
+    "pinned": "archive",
+    "sha256": "95d4184766a84422a52c64cb8e7d87f69811e93f9959226d955dfa38e38254b8",
     "file": "sante-fr-chsm43-saint-roch-2026.html",
     "append": true
   },
@@ -139,8 +141,9 @@
     "title": "Santé.fr, Unité Saint-Michel 1 (troubles psychiques débutants) du CH Sainte-Marie du Puy-en-Velay",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-puy-en-velay/chsm43-centre-hospitalier-sainte-marie-le-puy-en-velay/unite-hospitalisation-temps-plein-st-michel-1-troubles-psychiques-debutants",
-    "archive_pending": true,
-    "sha256": "f288ae423c5db5d94569520fe18a9c2aa3a388987d92f6b417c77eb409a05a84",
+    "archive": "https://web.archive.org/web/20261231021705id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-puy-en-velay/chsm43-centre-hospitalier-sainte-marie-le-puy-en-velay/unite-hospitalisation-temps-plein-st-michel-1-troubles-psychiques-debutants",
+    "pinned": "archive",
+    "sha256": "dd44b6a6e460a1abdbd9f6ac062022bc7d6c8cede30d6eb522f3a6b4eb0065b9",
     "file": "sante-fr-chsm43-saint-michel-1-2026.html",
     "append": true
   },
@@ -161,8 +164,9 @@
     "title": "Santé.fr, Unité enfants adolescents du CH Sainte-Marie du Puy-en-Velay",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-puy-en-velay/chsm43-centre-hospitalier-sainte-marie-le-puy-en-velay/unite-hospitalisation-temps-plein-enfants-adolescents",
-    "archive_pending": true,
-    "sha256": "de21d9255abec6167862f239a287a8aff3f8df4062fa9c730fb8e8510b37086e",
+    "archive": "https://web.archive.org/web/20261231021828id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/le-puy-en-velay/chsm43-centre-hospitalier-sainte-marie-le-puy-en-velay/unite-hospitalisation-temps-plein-enfants-adolescents",
+    "pinned": "archive",
+    "sha256": "edd65dfdffa650eb07fcd86a9a359580c723d1204d3da32d3d076a9b4e6f0a35",
     "file": "sante-fr-chsm43-enfants-adolescents-2026.html",
     "append": true
   }

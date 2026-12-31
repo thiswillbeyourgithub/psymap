@@ -143,8 +143,9 @@
     "title": "CH de Blois, psychiatrie générale",
     "edition": "consultée en décembre 2026",
     "url": "https://ch-blois.com/psychiatrie-generale/",
-    "archive_pending": true,
-    "sha256": "8c9c005c29c91bdf31ef958d79c9ab5505d9dcd0fe47f8df2e8f70887cf96944",
+    "archive": "https://web.archive.org/web/20261231015424id_/https://ch-blois.com/psychiatrie-generale/",
+    "pinned": "archive",
+    "sha256": "25d599b23ab2e1d9066066f399db63e41a462705a2aa5cacbf86ae49451241eb",
     "file": "ch-blois-psychiatrie-generale-2026.html",
     "append": true
   },

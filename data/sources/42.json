@@ -253,8 +253,9 @@
     "title": "Santé.fr, UA3 du CHU de Saint-Étienne (42G07)",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-regional-chr/saint-priest-en-jarez/chu-saint-etienne/ua3-unite-dhospitalisation-complete-42g07",
-    "archive_pending": true,
-    "sha256": "a11088a33a27450c9403453bb45f1f5d236814ebd46c2fc5a3516bf74c7d988b",
+    "archive": "https://web.archive.org/web/20261231020947id_/https://www.sante.fr/centre-hospitalier-regional-chr/saint-priest-en-jarez/chu-saint-etienne/ua3-unite-dhospitalisation-complete-42g07",
+    "pinned": "archive",
+    "sha256": "b9abde8edc35bb655efb3fe01d9f0f7f3cb2ab3f5927041791b62e162096bec0",
     "file": "sante-fr-ua3-unite-dhospitalisation-complete-42g07-2026.html",
     "append": true
   },
@@ -304,8 +305,9 @@
     "title": "CHU de Saint-Étienne, Centre Pierre Mâle, hospitalisation",
     "edition": "septembre 2024",
     "url": "https://www.chu-st-etienne.fr/Offre_De_Soins/Pedopsychiatrie_Centre_Pierre_Male/Hospitalisation",
-    "archive_pending": true,
-    "sha256": "b7cafd142ecafb1b8e1df04c6077c8b8a345a71ec3f2307c28f7fafde64774be",
+    "archive": "https://web.archive.org/web/20261231021423id_/https://www.chu-st-etienne.fr/Offre_De_Soins/Pedopsychiatrie_Centre_Pierre_Male/Hospitalisation",
+    "pinned": "archive",
+    "sha256": "843f13f01c94d4a3f88bca3106945458a52c55f8a885f43309cb13148d726d2e",
     "file": "chu-saint-etienne-pierre-male-hospitalisation-2024.html",
     "append": true
   }
