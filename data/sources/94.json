@@ -11,6 +11,17 @@
     "file": "sante-fr-cmp-94g12-2026.html",
     "first": true
   },
+  "sante-fr-cattp-94g12": {
+    "note": "Santé.fr (ROR) page of the CATTP of sector 94G12 (Ivry-sur-Seine, Hôpital Paul Brousse), sector code in its URL and title, consulted December 2026: goes first in its sector of the 2018 Psycom guide and replaces the guide's copy of the same CATTP, with the same address and phone (first).",
+    "name": "Fiche « Cattp 94g12 » (Ivry-sur-Seine), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP 94G12 (Ivry-sur-Seine)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/ivry-sur-seine/cmp-cattp-94g12/cattp-94g12",
+    "archive_pending": true,
+    "sha256": "ea8ea732b74a8f44af0029666a1f04afa4ad27674b536b8e64d8ed7c0130dd34",
+    "file": "sante-fr-cattp-94g12-2026.html",
+    "first": true
+  },
   "psysudparis-94g10": {
     "name": "Secteur 94G10 (adultes), GHT Psy Sud Paris, décembre 2026",
     "title": "GHT Psy Sud Paris, secteur 94G10",
