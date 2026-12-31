@@ -233,6 +233,26 @@
     "file": "sante-fr-hdj-94g09-2026.html",
     "first": true
   },
+  "sante-fr-cattp-94g09": {
+    "note": "Santé.fr fiche of the CHIV CATTP of 94G09, renamed CATTG (consulted December 2026): only the hospital address and switchboard (40 Allée de la Source, 01 43 86 20 00), as on every CHIV fiche, so the guide line keeps 22 avenue Gambetta and 01 43 89 66 02 (FINESS May 2026) and this fiche is cited in its structure note.",
+    "name": "Fiche « Centre d'accueil thérapeutique temps partiel cattp 94g09 » (Villeneuve-Saint-Georges), Santé.fr, décembre 2026",
+    "title": "Santé.fr, CATTP 94G09",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/villeneuve-saint-georges/chi-de-villeneuve-st-georges-chiv/centre-daccueil-therapeutique-temps-partiel-cattp-94g09",
+    "archive_pending": true,
+    "sha256": "f65de080308a274ae984176aaec11f300c505059fceb133298914caa7ed54c03",
+    "file": "sante-fr-cattp-94g09-2026.html"
+  },
+  "sante-fr-uhtp-94g09": {
+    "note": "Santé.fr fiche of the CHIV adult full-time unit of 94G09 (consulted December 2026): only the hospital switchboard (01 43 86 20 00), so the guide line keeps the secretariat 01 43 86 24 83, also on the unit page of chiv.fr (November 2026), and this fiche is cited in its structure note.",
+    "name": "Fiche « Unité d'hospitalisation temps plein de psychiatrie (uhtp) 94g09 » (Villeneuve-Saint-Georges), Santé.fr, décembre 2026",
+    "title": "Santé.fr, unité d'hospitalisation temps plein de psychiatrie 94G09",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/villeneuve-saint-georges/chi-de-villeneuve-st-georges-chiv/unite-dhospitalisation-temps-plein-de-psychiatrie-uhtp-94g09-0",
+    "archive_pending": true,
+    "sha256": "3d4cbfbf1ca6f91e4b6f669a00f31dc5ff520630aa9ed873c8f54d9a4b607a18",
+    "file": "sante-fr-uhtp-94g09-2026.html"
+  },
   "hpevm-rapport-activite-2023": {
     "name": "Hôpitaux Paris Est Val de Marne",
     "title": "Rapport d'activité 2023",
