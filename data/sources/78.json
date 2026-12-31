@@ -196,8 +196,9 @@
     "title": "Santé.fr, CATTP secteur V de Poissy (78G05)",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-ch/poissy/centre-hospitalier-intercommunal-poissy-st-germain-site-de-poissy/cattp-secteur-v",
-    "archive_pending": true,
-    "sha256": "56a56c07bd1979f502cf58c6e7fcfb2fede4de19052b2561579ec87bfe1e3350",
+    "archive": "https://web.archive.org/web/20261230235109id_/https://www.sante.fr/centre-hospitalier-ch/poissy/centre-hospitalier-intercommunal-poissy-st-germain-site-de-poissy/cattp-secteur-v",
+    "pinned": "archive",
+    "sha256": "007ac0d14fb2addc96ef35ca5571042d43a4ef7b0e24c15078e6d2037b7f2a38",
     "file": "sante-fr-cattp-secteur-v-poissy-78g05-2026.html",
     "first": true,
     "drops": {
@@ -212,8 +213,9 @@
     "title": "Santé.fr, hôpital de jour secteur V de Poissy (78G05)",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-ch/poissy/centre-hospitalier-intercommunal-poissy-st-germain-site-de-poissy/hopital-de-jour-secteur-v",
-    "archive_pending": true,
-    "sha256": "b50b9d88faa7d88972cabf5771b092482b312f27abd93c866b655816da5b6856",
+    "archive": "https://web.archive.org/web/20261230235153id_/https://www.sante.fr/centre-hospitalier-ch/poissy/centre-hospitalier-intercommunal-poissy-st-germain-site-de-poissy/hopital-de-jour-secteur-v",
+    "pinned": "archive",
+    "sha256": "e01fa5d4b88e520468f080aeea3a5c5580da7ebe1450d79a6f85936cb88e90c4",
     "file": "sante-fr-hdj-secteur-v-poissy-78g05-2026.html",
     "first": true,
     "drops": {
@@ -228,8 +230,9 @@
     "title": "Santé.fr, UPS secteur IV de Poissy (78G04)",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-ch/poissy/centre-hospitalier-intercommunal-poissy-st-germain-site-de-poissy/unite-de-preparation-la-sortie-ups-secteur-iv",
-    "archive_pending": true,
-    "sha256": "1bfaa4856cf583bc52b312b4944536433ac4c26dde8df00c233cab7efccaaf72",
+    "archive": "https://web.archive.org/web/20261230235235id_/https://www.sante.fr/centre-hospitalier-ch/poissy/centre-hospitalier-intercommunal-poissy-st-germain-site-de-poissy/unite-de-preparation-la-sortie-ups-secteur-iv",
+    "pinned": "archive",
+    "sha256": "b46fbd251c0b880a08e94f092c18627c0345430e883cb2dee4e04227a0bf5c41",
     "file": "sante-fr-ups-secteur-iv-poissy-78g04-2026.html",
     "first": true,
     "drops": {
@@ -244,7 +247,8 @@
     "title": "CHIPS, livret d'accueil",
     "edition": "octobre 2022",
     "url": "https://www.ghtyvelinesnord.fr/wp-content/uploads/2022/10/doc-livret-daccueil-personne-hospitalisee-V12-CHIPS-octobre-2022_compressed.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261230235315id_/https://www.ghtyvelinesnord.fr/wp-content/uploads/2022/10/doc-livret-daccueil-personne-hospitalisee-V12-CHIPS-octobre-2022_compressed.pdf",
+    "pinned": "archive",
     "sha256": "ebe083ed72e3659be72be7617dcbb2520cb8e6d9140ab23f838b53537e434eee",
     "file": "chips-livret-accueil-2022-10-2022.pdf"
   },
@@ -254,7 +258,8 @@
     "title": "CH Théophile Roussel, liste des unités",
     "edition": "6 mai 2026",
     "url": "https://www.th-roussel.fr/wp-content/uploads/2026/05/Liste-unite_CHTR_060526.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20261230235406id_/https://www.th-roussel.fr/wp-content/uploads/2026/05/Liste-unite_CHTR_060526.pdf",
+    "pinned": "archive",
     "sha256": "8cfe14e047703f129e743e80625f7d8378125e3de3763da18eda49d2544ac881",
     "file": "th-roussel-liste-unites-2026-05-2026.pdf"
   },
@@ -264,8 +269,9 @@
     "title": "GHT Yvelines Nord, pédopsychiatrie du CHIMM",
     "edition": "13 avril 2023",
     "url": "https://www.ghtyvelinesnord.fr/services/psychiatrie-de-l-enfant-et-de-l-adolescent/chi-meulan-les-mureaux/",
-    "archive_pending": true,
-    "sha256": "dc3859dade8aa1c400c4ed40c09261eea85e9d0ab9fa4597e7de75d0aa5c989e",
+    "archive": "https://web.archive.org/web/20261230235450id_/https://www.ghtyvelinesnord.fr/services/psychiatrie-de-l-enfant-et-de-l-adolescent/chi-meulan-les-mureaux/",
+    "pinned": "archive",
+    "sha256": "b4605a5d618ff17f8ebca95da24beb6e233dd893d0cc676189e24688fb5fa12f",
     "file": "ght-yvelines-nord-pedopsychiatrie-chimm-2023.html"
   },
   "ch-versailles-pedopsychiatrie-78i06": {
