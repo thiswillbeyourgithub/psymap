@@ -405,8 +405,9 @@
     "title": "Santé.fr, unité Les Acacias du CHS de Sarreguemines",
     "edition": "consultée en décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/sarreguemines/chs-de-sarreguemines/acacias",
-    "archive_pending": true,
-    "sha256": "82574d84639edf51efb68c638759a75662c5d0be8d627ef22c8504694e2aa9b0",
+    "archive": "https://web.archive.org/web/20261231022446id_/https://www.sante.fr/centre-hospitalier-specialise-de-lutte-contre-les-maladies-mentales/sarreguemines/chs-de-sarreguemines/acacias",
+    "pinned": "archive",
+    "sha256": "652e6d812cc5e3190494e6c774d574fb84dba5c0687dfa697eecfc9b120dd40a",
     "file": "sante-fr-chs-sarreguemines-acacias-2026.html",
     "append": true
   },

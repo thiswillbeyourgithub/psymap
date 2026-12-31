@@ -66,8 +66,9 @@
     "title": "CH Charcot, unités d'admissions",
     "edition": "consultée en décembre 2026",
     "url": "https://www.ch-charcot56.fr/offre-de-soins/pole-de-psychiatrie-adulte/unites-dadmissions/",
-    "archive_pending": true,
-    "sha256": "f4a28eb08473e61c4d09f6b93aa2798a4460a354219e842354bb3aaff66f3fb2",
+    "archive": "https://web.archive.org/web/20261231022358id_/https://www.ch-charcot56.fr/offre-de-soins/pole-de-psychiatrie-adulte/unites-dadmissions/",
+    "pinned": "archive",
+    "sha256": "d517d28177e6b7f1369fcc7cc3a728d138c73792214967393c09a0ec94959b07",
     "file": "ch-charcot-unites-admissions-2026.html",
     "append": true
   },
