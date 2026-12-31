@@ -27,19 +27,22 @@ def norm(text: str) -> str:
 
 
 # A CMP named by its acronym or spelled out, on a norm() name (is_cmp_name).
-CMP_NAME = re.compile(r"\bCMP(P|E|A|I|IJ|EA)?\b|\bMEDICO PSYCHO")
+CMP_NAME = re.compile(r"\bCMP(P|E|A|I|IJ|EA|S|PE)?\d?\b|\bC M P\b|\bMEDICO PSYCH(O|IATRIQUE)")
 
 
 def is_cmp_name(name: str) -> bool:
     """
     Whether a structure is a CMP, the usual first contact of a sector: CMP,
-    CMPP, CMPE, CMPA, CMPI, CMPIJ, CMPEA (CMP-EA) or spelled out
-    (« Centre médico-psychologique », « Ctre Medico Psycho »), not a
-    « Centre médico-social ». tag_kinds writes it into the data file, so the
+    CMPP, CMPE, CMPA, CMPI, CMPIJ, CMPEA (CMP-EA), CMPS, CMPPE, numbered
+    (« CMP1 de Metz »), dotted (« C.M.P. ») or spelled out (« Centre
+    médico-psychologique », « Ctre Medico Psycho », « Centre
+    médico-psychiatrique »), not a « Centre médico-social ». tag_kinds writes it into the data file, so the
     web app and the tests use this one definition.
 
     >>> [is_cmp_name(n) for n in ("CMP Achères", "Centre médico-psychologique", "CMPEA Rambouillet", "CMP-EA Tours", "CMPIJ Oyonnax", "CMPP Pichon-Rivière")]
     [True, True, True, True, True, True]
+    >>> [is_cmp_name(n) for n in ("CMP1 de Metz", "C.M.P. pour Adultes de Sarreguemines", "CMPS de Locminé", "CMPPE « A petits pas » Langon", "Centre Médico-Psychiatrique « Les Embruns »")]
+    [True, True, True, True, True]
     >>> [is_cmp_name(n) for n in ("Unité de préparation à la sortie (UPS)", "HJ Centre médico-social Cévennes Labrador", "CATTP Rochefort")]
     [False, False, False]
     >>> is_cmp_name("Unité Médico-Psychologique pour Adolescents (UMPA), hospitalisation complète")
