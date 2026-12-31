@@ -7,6 +7,7 @@
  */
 
 import { STOPWORDS, STREET_TYPES, norm } from "./streets.js";
+import { kindWords, kindPhrases } from "./kind-filter.js";
 
 /**
  * The acronym glossary of the data file (meta "acronyms", written by
@@ -111,12 +112,27 @@ function sectorQuery(data, m) {
   return Object.keys(data.sectors).filter((code) => sectorCodes(code).some(hit));
 }
 
+// A sector code among other words ("cmp g14", "hdj 13g01", "g20-21 sainte
+// anne"): both digits needed, as for a code typed alone without department.
+// Same groups as SECTOR_QUERY_RE, for sectorQuery.
+const SECTOR_WORD_RE = /^(\d[\dab])?([gi])(\d\d(?:-[a-z0-9]+)?)$/i;
+
 /**
  * Sectors whose code is typed, and structures whose name, site or acronyms
  * hold every typed word, words of the address counting too once one word is
  * in the name: "cmp ney 75018" or "cmp boulevard ney" find the CMP
  * Policlinique Ney (124, boulevard Ney, 75018 Paris), "12 rue lecourbe"
  * alone finds no structure (it is an address search).
+ *
+ * A sector code among other words makes them a filter of those sectors
+ * (SECTOR_WORD_RE): "g14" matches the code of that number in every
+ * department, "75g14" that sector only. Kind words (kind-filter.js
+ * kindWords) give `kinds`, which results.js shows strictly on the sector
+ * cards ("cmp g14": the CMPs of 75G14, 77G14, 78G14...). The other words
+ * then search the names of the structures of those sectors and kinds
+ * ("g16 javel"; units, outside the sector blocks, are left out). Without a
+ * sector code the kind words stay name words ("cmp javel"), and `kinds`
+ * only tells results.js to show every kind (kind-filter.js queryKindFilter).
  *
  * A structure printed in several sector blocks (a site shared by sectors
  * 75G20 and 75G21) is one result listing all its sectors. Units (intersector,
@@ -128,18 +144,52 @@ function sectorQuery(data, m) {
  * @param {string} raw user input
  * @param {number} limit maximum number of structure results
  * @returns {{sectors: string[], structures: Array<{name: string,
- *   hits: Array<{code: string, i: number}>}>, more: number}}
+ *   hits: Array<{code: string, i: number}>}>, more: number, kinds: string[],
+ *   bySector: boolean}} `bySector`: the query named sectors
  * @example searchStructures(idx, "cmp javel")
- *   // {sectors: [], structures: [{name: "CMP (centre médico-psychologique) Javel", hits: [{code: "75G16", i: 0}]}], more: 0}
+ *   // {sectors: [], structures: [{name: "CMP (centre médico-psychologique) Javel", hits: [{code: "75G16", i: 0}]}], more: 0, kinds: ["cmp"], bySector: false}
+ * @example searchStructures(idx, "cmp g14").sectors
+ *   // ["75G14", "77G14", "78G14", ...], with kinds ["cmp"] and bySector true
  */
 export function searchStructures(idx, raw, limit = 8) {
+  const none = { sectors: [], structures: [], more: 0, kinds: [], bySector: false };
   const m = raw.trim().match(SECTOR_QUERY_RE);
   const sectors = m && sectorQuery(idx.data, m);
-  if (sectors) return { sectors, structures: [], more: 0 };
-  const toks = norm(raw).split(" ").filter((t) => t && !STOPWORDS.has(t));
+  if (sectors) return { ...none, sectors, bySector: true };
+  const codes = new Set();
+  const others = [];
+  let bySector = false;
+  for (const w of raw.trim().split(/\s+/)) {
+    const s = w.match(SECTOR_WORD_RE);
+    if (!s) others.push(w);
+    else {
+      bySector = true;
+      for (const c of sectorQuery(idx.data, s)) codes.add(c);
+    }
+  }
+  const { kinds, rest } = kindPhrases(norm(others.join(" ")).split(" ").filter(Boolean), kindWords(idx.data.stkinds));
+  if (!bySector) return { ...byName(idx, norm(raw).split(" ").filter((t) => t && !STOPWORDS.has(t)), limit), kinds, bySector };
+  const words = rest.filter((t) => !STOPWORDS.has(t));
+  // In data order (by department), like a code typed alone.
+  if (!words.length) return { ...none, sectors: Object.keys(idx.data.sectors).filter((c) => codes.has(c)), kinds, bySector };
+  const keep = (st) => codes.has(st.code) && (!kinds.length || kinds.includes(st.kind));
+  return { ...byName(idx, words, limit, keep), kinds, bySector };
+}
+
+/**
+ * Structure name search of searchStructures.
+ * @param {object} idx from buildIndex
+ * @param {string[]} toks normalized words, without stop words
+ * @param {number} limit
+ * @param {(st: object) => boolean} keep which entries of idx.structures to search
+ * @returns {{sectors: string[], structures: Array<{name: string,
+ *   hits: Array<{code: string, i: number}>}>, more: number}}
+ */
+function byName(idx, toks, limit, keep = () => true) {
   if (!toks.length) return { sectors: [], structures: [], more: 0 };
   const found = new Map();
   for (const st of idx.structures) {
+    if (!keep(st)) continue;
     let exact = 0;
     let named = false;
     const ok = toks.every((t) => {
@@ -160,7 +210,7 @@ export function searchStructures(idx, raw, limit = 8) {
     if (!ok || !named) continue;
     const prev = found.get(st.key);
     if (prev) prev.hits.push({ code: st.code, i: st.i });
-    else found.set(st.key, { name: st.name, cmp: st.cmp, exact, hits: [{ code: st.code, i: st.i }] });
+    else found.set(st.key, { name: st.name, cmp: st.kind === "cmp", exact, hits: [{ code: st.code, i: st.i }] });
   }
   const list = [...found.values()].sort(
     // Shorter names first among equals: the typed words are then a larger

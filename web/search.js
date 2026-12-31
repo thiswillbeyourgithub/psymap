@@ -100,7 +100,7 @@ export function buildIndex(data) {
       // GHU Paris aliases count as the name: "cmp amsterdam" finds the
       // 75G05-06 "CMP" of 7 rue de Bucarest.
       words: structureWords(`${x.name} ${x.site || ""} ${x.aliases.join(" ")}`, pairs),
-      cmp: x.kind === "cmp",
+      kind: x.kind,
       sub: sub ? structureWords(sub, pairs) : null,
       addr: addressWords(x.addr),
     });

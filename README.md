@@ -47,6 +47,7 @@ Tapez une adresse, une rue, une commune, un code secteur ou un nom de structure 
 | `rue Albert-Dhalenne` | Rue tapée sans sa commune et absente des index des guides : « Vouliez-vous dire : Rue Albert Dhalenne, Saint-Ouen-sur-Seine (93400) », d'après la liste des rues d'Île-de-France de la Base Adresse Nationale, fautes de frappe comprises (`rue albert dalenne`) |
 | `75G16` | La fiche du secteur |
 | `cmp javel`, `hdj` | Les structures dont le nom contient ces mots |
+| `cmp g14`, `hdj 13g01` | Les CMP des secteurs G14 de chaque département (75G14, 77G14...), les hôpitaux de jour du secteur 13G01 |
 
 Quand la saisie est ambiguë, tous les résultats possibles sont affichés avec un avertissement. La requête est reprise dans l'URL (`#q=...`) : un résultat peut être mis en favori ou partagé.
 
@@ -60,6 +61,8 @@ Chaque structure a une icône d'impression qui ouvre une **fiche modifiable** po
 - `rue albert dh` : pendant la saisie, une liste propose les communes puis les rues d'Île-de-France avec leur commune. Flèches haut et bas pour choisir, Entrée pour valider ; sans choix, Entrée cherche ce qui est tapé.
 - `Paris 15e` : les secteurs de l'arrondissement (le secteur dépend alors de la rue).
 - `75g02` : un secteur commun comme 75G01-02 est trouvé par chacun de ses codes. Sans département, `g18` ou `i05` donne ce secteur dans chaque département.
+- `cmp g14`, `urgences 93g05`, `g16 javel` : un code de secteur parmi d'autres mots filtre ces secteurs. Les mots de type (`cmp`, `hdj`, `hospitalisation`, `addicto`, `cattp`, `ado`... : les types de structures et quelques variantes, liste dans `web/kind-filter.js`) ne gardent que ce type sur les cartes, à la place du filtre des « Réglages avancés » pour cette recherche ; les autres mots cherchent le nom parmi les structures de ces secteurs. Sans code de secteur, les mots de type restent une recherche par nom (`cmp javel`) et le filtre des Réglages avancés est ignoré.
+- Réglages avancés (sous la barre de recherche) : une case par type de structure et une pour les structures non catégorisées ; le choix est gardé sur l'appareil.
 - `cattp rochefort`, `hopital de jour` : recherche par nom de structure. Les sigles sont reconnus dans les deux sens : `centre medico psychologique artemisia` trouve « CMP Artemisia ».
 - `cmp amsterdam` : à Paris, le nom donné par le guide du GHU Paris quand le guide Psycom dit seulement « CMP » (voir [Noms du guide GHU Paris](#installation-et-mise-en-ligne)).
 

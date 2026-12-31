@@ -25,7 +25,7 @@ import { selected, toggleSelected, renderSelBar, openPrint } from "./selection.j
 import { autocomplete } from "./autocomplete.js";
 import { parseStreetList } from "./idf-streets.js";
 import {
-  idx, setIndex, ages, setAges, kinds, setKinds, kindFilterHtml, structuresHtml, communeHtml, approxHtml, groupHtml, showAllHtml,
+  idx, setIndex, ages, setAges, kinds, setKinds, setQuery, kindFilterHtml, structuresHtml, communeHtml, approxHtml, groupHtml, showAllHtml,
 } from "./results.js";
 import { allKinds, kindShown } from "./kind-filter.js";
 
@@ -147,7 +147,10 @@ function render() {
   }
   queryKey = "q:" + raw;
   ensureStreets();
-  const found = showResult(search(idx, raw, cap()), "Vérifiez l'orthographe, ou utilisez « Vérifier l'adresse » ci-dessus.", structuresHtml(searchStructures(idx, raw, cap())));
+  // Kind words of the query ("cmp g14") override the type filter (results.js setQuery).
+  const sr = searchStructures(idx, raw, cap());
+  setQuery(sr);
+  const found = showResult(search(idx, raw, cap()), "Vérifiez l'orthographe, ou utilisez « Vérifier l'adresse » ci-dessus.", structuresHtml(sr));
   if (found) {
     toRemember = raw;
     remember();
@@ -224,6 +227,7 @@ function setCommunes(communes) {
 }
 
 function renderAdv() {
+  setQuery(null);
   const street = fStreet.value.trim();
   if (!adv.communes.length) {
     out.innerHTML = fCommune.value.trim() ? `<p class="info">Choisissez une commune dans la liste.</p>` : "";

@@ -20,7 +20,7 @@ import {
 } from "./common.js";
 import { storageGet, storageSet } from "./page.js";
 import { selected } from "./selection.js";
-import { loadKindFilter, saveKindFilter, applyKindFilter, kindShown, kindFilterSummary } from "./kind-filter.js";
+import { loadKindFilter, saveKindFilter, applyKindFilter, kindShown, kindFilterSummary, queryKindFilter } from "./kind-filter.js";
 
 /** Index of the current zone (search.js buildIndex), null until loaded. */
 export let idx = null;
@@ -48,21 +48,43 @@ export function setAges(v) {
  * kept across visits like the ages. Applied when rendering (sectorHtml,
  * unitsHtml, structuresHtml), so app.js re-renders after setKinds. */
 export let kinds = loadKindFilter();
+/* Kind words of the query on screen ("cmp g14", from searchStructures),
+ * which override `kinds` for that query, and the filter in effect
+ * (kind-filter.js queryKindFilter). Set by app.js through setQuery before
+ * each render. */
+let query = { kinds: [], bySector: false };
+let shownKinds = kinds;
 /** Set and save `kinds` (app.js, on a change in the panel). */
 export function setKinds(f) {
   kinds = f;
   saveKindFilter(f);
+  setQuery(query);
+}
+/**
+ * Set the query whose results are rendered next.
+ * @param {{kinds: string[], bySector: boolean}|null} r from searchStructures,
+ *   null for the advanced search (no kind words)
+ */
+export function setQuery(r) {
+  query = r ? { kinds: r.kinds, bySector: r.bySector } : { kinds: [], bySector: false };
+  shownKinds = idx ? queryKindFilter(kinds, query.kinds, query.bySector, idx.data.stkinds) : kinds;
 }
 
 /**
- * Line above the results while the type filter hides something, with a
- * button showing everything again ([data-kinds-reset], app.js), e.g.
- * "Filtre de types (Réglages avancés), masqués : Addictologie, non catégorisées."
- * @returns {string} HTML, "" when the filter hides nothing
+ * Line above the results saying which types they leave out: those of the
+ * saved filter, with a button showing everything again ([data-kinds-reset],
+ * app.js), e.g. "Filtre de types (Réglages avancés), masqués : Addictologie,
+ * non catégorisées.", or those the query asks for ("cmp g14": "Recherche
+ * limitée aux types : CMP.").
+ * @returns {string} HTML, "" when nothing is left out
  */
 export function kindFilterHtml() {
-  const hidden = kindFilterSummary(kinds, idx.data.stkinds);
-  return hidden ? `<p class="info">Filtre de types (Réglages avancés), masqués : ${esc(hidden)}. <button type="button" class="link" data-kinds-reset>Tout afficher</button></p>` : "";
+  const saved = kindFilterSummary(kinds, idx.data.stkinds);
+  const named = query.kinds.map((k) => idx.data.stkinds[k]).join(", ");
+  const ignored = "le filtre des Réglages avancés est ignoré pour cette recherche";
+  if (named && query.bySector) return `<p class="info">Recherche limitée aux types : ${esc(named)}${saved ? ` ; ${ignored}` : ""}.</p>`;
+  if (named && saved) return `<p class="info">La recherche nomme un type de structure (${esc(named)}) : ${ignored}.</p>`;
+  return saved ? `<p class="info">Filtre de types (Réglages avancés), masqués : ${esc(saved)}. <button type="button" class="link" data-kinds-reset>Tout afficher</button></p>` : "";
 }
 
 /** Whether the age selector shows sectors of this kind ("a" or "c"). */
@@ -125,7 +147,7 @@ export function structuresHtml(r) {
   // Structures keep only the sectors of the selected ages; one shared by
   // adult and child sectors stays if either is selected. The type filter
   // drops the structures of a hidden kind.
-  const keep = (h) => showHit(h.code) && kindShown(kinds, structure(holder(idx.data, h.code), h.i).kind);
+  const keep = (h) => showHit(h.code) && kindShown(shownKinds, structure(holder(idx.data, h.code), h.i).kind);
   const shown = r.structures.map((x) => ({ ...x, hits: x.hits.filter(keep) })).filter((x) => x.hits.length);
   // .cards spaces the blocks out ("g18" lists one card per department).
   const wrap = (blocks) => (blocks.length ? `<div class="cards">${blocks.join("")}</div>` : "");
@@ -164,7 +186,7 @@ function sectorHtml(code, kind, alone = false) {
   // CMP first (already sorted at build time), then the hospitalization
   // units, the others behind a toggle; the kinds hidden by the type filter
   // left out and counted in a note.
-  const { shown: all, hidden } = applyKindFilter(kinds, s.st.map((_, i) => ({ i, ...structure(s, i) })));
+  const { shown: all, hidden } = applyKindFilter(shownKinds, s.st.map((_, i) => ({ i, ...structure(s, i) })));
   const cmp = all.filter((x) => x.kind === "cmp");
   const first = cmp.length ? cmp : all.slice(0, 1);
   const main = [...first, ...all.filter((x) => !first.includes(x) && x.kind === "hosp")];
@@ -228,7 +250,7 @@ function unitsHtml(code, kind, s) {
     const id = structureId(x);
     if (own.has(id) || seen.has(id) || !unitKinds(u).includes(kind)) continue;
     seen.add(id);
-    if (!kindShown(kinds, x.kind)) {
+    if (!kindShown(shownKinds, x.kind)) {
       hidden++;
       continue;
     }

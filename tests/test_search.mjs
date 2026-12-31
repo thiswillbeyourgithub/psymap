@@ -288,6 +288,55 @@ test("searchStructures by sector code without department", () => {
   assert.deepEqual(searchStructures(idx, "g").sectors, []);
 });
 
+test("searchStructures: a sector code among other words filters those sectors (\"cmp g14\")", () => {
+  const g14 = ["75G14", "77G14", "78G14", "91G14", "93G14", "95G14"];
+  // "g14" alone: the sectors; "cmp g14": the same cards, CMPs only.
+  assert.deepEqual(searchStructures(idx, "g14").sectors, g14);
+  assert.deepEqual(searchStructures(idx, "g14").kinds, []);
+  const cmp = searchStructures(idx, "cmp g14");
+  assert.deepEqual([cmp.sectors, cmp.kinds, cmp.bySector], [g14, ["cmp"], true]);
+  // Word order and case do not matter, a department makes it one sector.
+  assert.deepEqual(searchStructures(idx, "G14 CMP").sectors, g14);
+  assert.deepEqual(searchStructures(idx, "cmp 75g14").sectors, ["75G14"]);
+  assert.deepEqual(searchStructures(idx, "75g14").sectors, ["75G14"]);
+  // Kind words: labels, codes and aliases (kind-filter.js KIND_ALIASES),
+  // the longest phrase first.
+  assert.deepEqual(searchStructures(idx, "hopital de jour g14").kinds, ["hdj"]);
+  assert.deepEqual(searchStructures(idx, "hospitalisation de jour g14").kinds, ["hdj"]);
+  assert.deepEqual(searchStructures(idx, "hospitalisation g14").kinds, ["hosp"]);
+  assert.deepEqual(searchStructures(idx, "cmp cattp i05").kinds, ["cmp", "cattp"]);
+  // A joint sector by its code, in every department.
+  assert.ok(searchStructures(idx, "cmp g20-21").sectors.includes("75G20-21"));
+  // Other words search the names within those sectors and kinds.
+  assert.deepEqual(names("g16 javel"), ["CMP (centre médico-psychologique) Javel"]);
+  assert.deepEqual(names("cmp g17 javel"), [], "Javel is in 75G16");
+  assert.deepEqual(searchStructures(idx, "g16 javel").sectors, []);
+  // One digit is not a sector code yet ("cmp g1" while typing "cmp g14").
+  assert.equal(searchStructures(idx, "cmp g1").bySector, false);
+});
+
+test("searchStructures: kind words without a sector code still search names", () => {
+  // "cmp javel" is unchanged, and says it names a kind (results.js then
+  // ignores the saved type filter for this query).
+  const r = searchStructures(idx, "cmp javel");
+  assert.equal(r.structures[0].name, "CMP (centre médico-psychologique) Javel");
+  assert.deepEqual([r.sectors, r.kinds, r.bySector], [[], ["cmp"], false]);
+  assert.equal(names("hdj").length > 0, true);
+});
+
+test("sector codes and kind words leave the address search alone", () => {
+  // Same address results as before the "cmp g14" queries, and no sector
+  // or kind read from an address ("Étampes" still finds the CMP of that
+  // name, as a name search).
+  for (const q of ["14 rue de la paix", "75014", "12 rue Lecourbe 75015", "Étampes", "paris 14e"]) {
+    const r = searchStructures(idx, q);
+    assert.deepEqual([r.sectors, r.kinds, r.bySector], [[], [], false], q);
+  }
+  assert.equal(first("12 rue Lecourbe 75015").label, "Lecourbe rue");
+  assert.ok(search(idx, "75014").communes.length || search(idx, "75014").groups.length);
+  assert.ok(search(idx, "Étampes").communes.some((c) => c.name === "Étampes"));
+});
+
 test("searchStructures by name, acronym and meaning", () => {
   assert.equal(names("cmp javel")[0], "CMP (centre médico-psychologique) Javel");
   assert.equal(names("CATTP rochefort")[0], "CATTP (centre d'accueil thérapeutique à temps partiel) Rochefort");
@@ -384,6 +433,11 @@ test("zone fr with france.jsonl: Corsican sector codes in either case", () => {
   assert.deepEqual(searchStructures(idxAll, "2ag01").sectors, ["2AG01"]);
   assert.ok(searchStructures(idxAll, "2BI").sectors.every((c) => c.startsWith("2BI")));
   assert.deepEqual(searchStructures(idxAll, "13G11").sectors, ["13G11"]);
+});
+
+test("zone fr with france.jsonl: \"hdj 13g01\" filters one sector by kind", () => {
+  const r = searchStructures(idxAll, "hdj 13g01");
+  assert.deepEqual([r.sectors, r.kinds, r.bySector], [["13G01"], ["hdj"], true]);
 });
 
 test("zone fr with france.jsonl: ANAP communes are found, IDF ones unchanged", () => {

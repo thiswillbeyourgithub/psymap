@@ -23,6 +23,7 @@ import { adaptiveDebounce, RECENT_MAX, RECENT_TTL_MS, pruneRecent, addRecent, na
 import { statusHtml } from "../web/status.js";
 import {
   KINDS_KEY, allKinds, applyKindFilter, hiddenKinds, kindFilterSummary, kindShown, loadKindFilter, saveKindFilter,
+  KIND_ALIASES, kindWords, kindPhrases, queryKindFilter,
 } from "../web/kind-filter.js";
 import "../web/logger.js";
 
@@ -719,6 +720,33 @@ test("the type filter survives a reload and tolerates any saved value", () => {
     assert.deepEqual(loadKindFilter(g), allKinds(), bad);
   }
   assert.deepEqual(loadKindFilter({}), allKinds(), "no storage at all");
+});
+
+test("kindWords reads the labels of meta.stkinds and the aliases, longest phrase first", () => {
+  const phrases = kindWords(STKINDS);
+  const words = (kind) => phrases.filter((p) => p.kind === kind).map((p) => p.words.join(" "));
+  assert.deepEqual(words("hdj"), ["hopital de jour", "hospitalisation de jour", "hdj", "hj"]);
+  assert.deepEqual(words("cmp"), ["cmp"], "code and label are the same word once normalized");
+  assert.ok(phrases.every((p, i) => !i || phrases[i - 1].words.length >= p.words.length));
+  // Aliases of a kind the data does not have are not read.
+  assert.ok(KIND_ALIASES.cattp && !phrases.some((p) => p.kind === "cattp"));
+});
+
+test("kindPhrases takes the kind words out of a query", () => {
+  const phrases = kindWords(STKINDS);
+  assert.deepEqual(kindPhrases(["cmp", "javel"], phrases), { kinds: ["cmp"], rest: ["javel"] });
+  // "hospitalisation de jour" is a day hospital, not "hospitalisation" + "de jour".
+  assert.deepEqual(kindPhrases(["hospitalisation", "de", "jour", "g14"], phrases), { kinds: ["hdj"], rest: ["g14"] });
+  assert.deepEqual(kindPhrases(["hospitalisation", "paris"], phrases), { kinds: ["hosp"], rest: ["paris"] });
+  assert.deepEqual(kindPhrases(["hdj", "cmp", "hj"], phrases), { kinds: ["hdj", "cmp"], rest: [] });
+  assert.deepEqual(kindPhrases(["rue", "de", "la", "paix"], phrases), { kinds: [], rest: ["rue", "de", "la", "paix"] });
+});
+
+test("queryKindFilter: kind words of the query override the saved filter", () => {
+  const saved = { off: new Set(["cmp"]), none: true };
+  assert.equal(queryKindFilter(saved, [], true, STKINDS), saved, "no kind word: the saved filter");
+  assert.deepEqual(queryKindFilter(saved, ["cmp"], false, STKINDS), allKinds(), "name search: nothing hidden");
+  assert.deepEqual(queryKindFilter(saved, ["cmp", "hdj"], true, STKINDS), { off: new Set(["hosp", "addicto", "mobile"]), none: false });
 });
 
 test("the page scripts reach Web Storage only through storageGet/storageSet", () => {

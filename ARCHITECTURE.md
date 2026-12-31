@@ -129,14 +129,14 @@ Analytics settings live in `.env` (see `env.example`), never in the repository.
 | `web/search.js` | Search engine and autocompletion (pure functions) |
 | `web/streets.js` | Street-name matching of the search engine: normalization, typo-tolerant scoring, house-number ranges |
 | `web/idf-streets.js` | IdF street list of the search (`streets-idf.jsonl`): communes of a street typed without its commune, street completions of the main field |
-| `web/structure-search.js` | Search of sectors by code and structures by name or acronym (glossary from the `"acronyms"` meta record) |
+| `web/structure-search.js` | Search of sectors by code and structures by name or acronym (glossary from the `"acronyms"` meta record); in a query, sector words ("g14" = every code ending in G14, "75g14" = that sector) and kind words (`kindWords` of `kind-filter.js`) act as filters: « cmp g14 » lists the CMP of the G14 sectors |
 | `web/common.js` | Data loading, shared rendering, zone filter |
 | `web/page.js` | Start-up of every page (umami tag, service worker, update check), Web Storage access, error banners, log formatting |
 | `web/changelog.js` | Release notes helpers ("Nouveautés") |
 | `web/searchbox.js` | Search box helpers: typing debounce, recent searches, keyboard navigation (pure functions) |
 | `web/app.js`, `web/index.html` | Search page, phone first |
 | `web/results.js` | HTML of the search results: commune, street and sector cards, structures found by name |
-| `web/kind-filter.js` | Structure-type filter of « Réglages avancés » (kinds of `meta.stkinds`, plus the uncategorised ones), its storage and the summary above the results (pure functions) |
+| `web/kind-filter.js` | Structure-type filter of « Réglages avancés » (kinds of `meta.stkinds`, plus the uncategorised ones), its storage and the summary above the results; kind words of a query (labels of `meta.stkinds` plus the `KIND_ALIASES` table) and `queryKindFilter`, by which they override the saved filter (pure functions) |
 | `web/selection.js` | Print selection of the search page and its bottom bar |
 | `web/autocomplete.js` | Accessible autocomplete list of the main and advanced search fields |
 | `web/status.js`, `web/status/index.html` | "État des sources" page (`/status/`): gauges of the totals, reliability of each department (best tier first), all inconsistencies, communes missing from the sources. Not cached offline |
