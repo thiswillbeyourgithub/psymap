@@ -173,13 +173,13 @@ def test_editions_age() -> None:
 
 
 def test_coverage_round_trip(tmp_path: Path) -> None:
-    """coverage, tiers and kinds survive write_data/read_data, and
+    """coverage, tiers, kinds and stkinds survive write_data/read_data, and
     merge_data joins the coverage of both files."""
     empty = {"sectors": {}, "communes": [], "streets": [], "units": [], "issues": [], "guides": {}, "cpoa": {}}
-    base = empty | {"generated": "2026-12-14", "coverage": {"75": {"tier": "ok"}}, "tiers": TIERS, "kinds": {"k": "K"}}
+    base = empty | {"generated": "2026-12-14", "coverage": {"75": {"tier": "ok"}}, "tiers": TIERS, "kinds": {"k": "K"}, "stkinds": {"cmp": "CMP"}}
     write_data(base, tmp_path / "a.jsonl")
     back = read_data(tmp_path / "a.jsonl")
-    assert (back["coverage"], back["tiers"], back["kinds"]) == (base["coverage"], TIERS, {"k": "K"})
+    assert (back["coverage"], back["tiers"], back["kinds"], back["stkinds"]) == (base["coverage"], TIERS, {"k": "K"}, {"cmp": "CMP"})
     merged = merge_data(back, empty | {"generated": "2026-12-14", "coverage": {"01": {"tier": "unchecked"}}})
     assert set(merged["coverage"]) == {"75", "01"}
 

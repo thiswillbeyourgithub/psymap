@@ -20,7 +20,7 @@ import pytest
 
 from commune_documents import COMMUNE_TOOLS, read_check_rows
 from departments import sector_dept
-from structure_names import is_cmp_name, is_hospital_unit
+from structure_names import STRUCTURE_KINDS, is_cmp_name, is_hospital_unit, kind_of
 from pdf_sources import PDF_SOURCES
 from sector_assembly import read_structure_notes
 from transcribed_cmps import read_transcribed_cmps
@@ -376,6 +376,21 @@ def test_cmp_listed_first(data: dict) -> None:
         has_cmp = [is_cmp_name(n) for n in names]
         if any(has_cmp):
             assert has_cmp[0], (code, names[:3])
+
+
+def test_built_kinds(data: dict, france: dict) -> None:
+    """Every structure of both files has the kind of its name (tag_kinds
+    ran on the final names), and both meta records carry the labels of all
+    the kinds, which the app shows on the sector cards."""
+    labels = {k: label for k, (label, _) in STRUCTURE_KINDS.items()}
+    kinds = set()
+    for d in (data, france):
+        assert d["stkinds"] == labels
+        for rec in [*d["sectors"].values(), *d["units"]]:
+            for s in rec["st"]:
+                assert s.get("kd") == kind_of(s["n"]), s["n"]
+                kinds.add(s.get("kd"))
+    assert kinds == {*labels, None}
 
 
 def test_every_sector_is_used(data: dict) -> None:

@@ -10,7 +10,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import {
   esc, structure, extrasHtml, sectorWebHtml, structureKey, parseKeys, parseDataJsonl, holder, unitCode,
   sectorKind, unitKinds, unitLabel, src, sourceLink, placeIssues, issuesHtml, issueText, tierBadge, tierHtml,
-  mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, inseeDept,
+  mergeData, sourcesText, zoneData, cpoaHtml, IDF_DEPTS, inseeDept, kindsSummary,
 } from "../web/common.js";
 import {
   injectAnalytics, showVersion, showError, LOAD_ERROR, parseConfigVersion, isNewDeploy, watchForUpdates,
@@ -51,6 +51,13 @@ test("structure of a site unit keeps the site name and address", () => {
     src: "ghu-paris-guide-2024",
     kind: "cmp",
   });
+});
+
+test("kindsSummary: labels from the data, most frequent first, no kind left out", () => {
+  const list = [{ kind: "hdj" }, { kind: "cattp" }, { kind: "" }, { kind: "cattp" }];
+  assert.equal(kindsSummary(data, list), "CATTP ou CATTG (2), Hôpital de jour");
+  assert.equal(kindsSummary(data, [{ kind: "" }]), "");
+  assert.equal(kindsSummary({}, list), "");
 });
 
 test("structure fills the optional fields omitted by data.jsonl", () => {

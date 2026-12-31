@@ -16,7 +16,7 @@ import { structureId } from "./structure-search.js";
 import {
   esc, tel, sourceLink, placeIssues, issuesHtml, tierHtml, cpoaHtml, src, structure,
   extrasHtml, structureKey, holder, sectorKind, unitCode, unitKinds, unitLabel, UNIT_LABELS,
-  sectorWebHtml,
+  sectorWebHtml, kindsSummary,
 } from "./common.js";
 import { storageGet, storageSet } from "./page.js";
 import { selected } from "./selection.js";
@@ -144,6 +144,8 @@ function sectorHtml(code, kind, alone = false) {
   const first = cmp.length ? cmp : all.slice(0, 1);
   const main = [...first, ...all.filter((x) => !first.includes(x) && x.kind === "hosp")];
   const rest = all.filter((x) => !main.includes(x));
+  // What is folded, e.g. "3 autre(s) structure(s) : CATTP ou CATTG (2), Hôpital de jour".
+  const restKinds = kindsSummary(idx.data, rest);
   const st = (x) => structureLi(code, x);
   const notes = [];
   if (s.shared.length) notes.push(`Bloc commun avec ${s.shared.map(esc).join(", ")}.`);
@@ -159,7 +161,7 @@ function sectorHtml(code, kind, alone = false) {
     ${s.att ? `<div class="att">${esc(s.att)}</div>` : ""}
     ${sectorWebHtml(s.w)}
     <ul class="st">${main.map(st).join("")}</ul>
-    ${rest.length ? `<details><summary>${rest.length} autre(s) structure(s)</summary><ul class="st">${rest.map(st).join("")}</ul></details>` : ""}
+    ${rest.length ? `<details><summary>${rest.length} autre(s) structure(s)${restKinds ? ` : ${esc(restKinds)}` : ""}</summary><ul class="st">${rest.map(st).join("")}</ul></details>` : ""}
     ${unitsHtml(code, kind, s)}
     ${notes.length ? `<p class="note">${notes.join(" ")}</p>` : ""}
     ${issuesAt({ code })}

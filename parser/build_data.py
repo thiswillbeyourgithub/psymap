@@ -125,8 +125,10 @@ stay small because the whole file is loaded by the browser:
             # "k" group number shared by the copies of a structure printed
             # several times, in sectors and units alike (the CPOA of every
             # guide), which the app shows once (see identity.py)
-            # "kd" "cmp" or "hosp" (full-time unit), which the app shows
-            # first (finess_parser.tag_kinds)
+            # "kd" kind read from the name, a key of
+            # structure_names.STRUCTURE_KINDS ("cmp", "hosp", "hdj",
+            # "cattp"...): the app shows the CMP and full-time units first
+            # (structure_names.tag_kinds)
             {"n": "CMP Javel", "site": "CMP Centre Eugène Millon",
              "a": "3-5, rue Eugène Millon, 75015 Paris",
              "p": ["01 45 65 61 11"], "f": ["01 45 65 61 10"]}
@@ -187,7 +189,9 @@ stay small because the whole file is loaded by the browser:
                "sectors": 23, "cmp": 23}
       },
       "tiers": {"ok": ["Vérifié", "Source officielle récente ..."], ...},
-      "kinds": {"overlap": "Quartier attribué à plusieurs secteurs", ...}
+      "kinds": {"overlap": "Quartier attribué à plusieurs secteurs", ...},
+      # labels of the structure kinds "kd" (structure_names.STRUCTURE_KINDS)
+      "stkinds": {"cmp": "CMP", "hosp": "Hospitalisation complète", ...}
     }
 
 Streets are arrays rather than objects because there are about 7000 of them
@@ -214,7 +218,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.990.0"
+__version__ = "0.991.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -488,7 +492,7 @@ def build() -> None:
     # group numbers follow the order of the data file.
     sectors = dict(sorted(sectors.items()))
     logger.info(f"{dedupe_numbers([*sectors.values(), *units])} phone or fax numbers listed twice in a structure, dropped")
-    logger.info(f"{tag_kinds([*sectors.values(), *units])} structures tagged CMP or full-time unit (key \"kd\")")
+    logger.info(f"{tag_kinds([*sectors.values(), *units])} structures tagged with a kind (key \"kd\")")
     groups = assign_identities(sectors=sectors, units=units)
     logger.info(f"{groups} groups of structures printed several times (key \"k\")")
     # The notes of data/structure-notes.csv, after the identities: the

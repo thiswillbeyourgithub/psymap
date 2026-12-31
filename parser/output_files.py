@@ -12,7 +12,11 @@ from coverage import TIERS
 from finess_parser import NOTE_PREFIX as FINESS_NOTE
 from issues import KINDS
 from paths import FRANCE_FILE, OUT_FILE
+from structure_names import STRUCTURE_KINDS
 from guides import CPOA
+
+# The labels of the structure kinds ("kd"), for the web app.
+STKINDS = {k: label for k, (label, _) in STRUCTURE_KINDS.items()}
 
 
 def record_source(record: dict) -> str:
@@ -113,6 +117,7 @@ def split_files(
             "coverage": {d: c for d, c in coverage.items() if d in local},
             "tiers": TIERS,
             "kinds": KINDS,
+            "stkinds": STKINDS,
         },
         FRANCE_FILE: {
             "generated": today,
@@ -129,6 +134,7 @@ def split_files(
             "coverage": {d: c for d, c in coverage.items() if d not in local},
             "tiers": TIERS,
             "kinds": KINDS,
+            "stkinds": STKINDS,
         },
     }
     return files

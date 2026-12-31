@@ -391,9 +391,32 @@ export function structure(sector, i) {
     group: x.k ?? null,
     web: x.w || "",
     src: x.g || "",
-    // "cmp" or "hosp" (full-time unit), from parser/finess_parser.py tag_kinds
+    // "cmp", "hosp" (full-time unit), "hdj"... read from the name by
+    // parser/structure_names.py tag_kinds, labels in data.stkinds
     kind: x.kd || "",
   };
+}
+
+/**
+ * What a list of structures holds, by kind (labels of the meta record,
+ * parser/structure_names.py STRUCTURE_KINDS), most frequent first, for the
+ * summary of the structures folded on a sector card. Structures of no kind
+ * are left out.
+ * @param {object} data parsed data, with the "stkinds" labels
+ * @param {Array<{kind: string}>} list structures, as given by structure()
+ * @returns {string} e.g. "CATTP ou CATTG (2), Hôpital de jour", "" when none
+ *   has a kind
+ */
+export function kindsSummary(data, list) {
+  const counts = new Map();
+  for (const { kind } of list) {
+    const label = data.stkinds?.[kind];
+    if (label) counts.set(label, (counts.get(label) ?? 0) + 1);
+  }
+  return [...counts]
+    .sort((a, b) => b[1] - a[1])
+    .map(([label, n]) => (n > 1 ? `${label} (${n})` : label))
+    .join(", ");
 }
 
 /**
