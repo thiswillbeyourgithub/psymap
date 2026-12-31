@@ -1473,6 +1473,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 48,"place Francois Mitterrand, 48400 Florac Trois Rivières",44.32295,3.59335,0.95,street,Place Francois Mitterrand,48400,Florac Trois Rivières,Florac,48061
 48,"rue de l'hôpital, 48120 Saint Alban sur Limagnole",44.78119,3.38958,0.95,street,Rue de l’Hôpital,48120,Saint-Alban-sur-Limagnole,,48132
 49,"1 chemin du Stade, 49500 Segré-en-Anjou Bleu",47.68807,-0.86806,0.96,housenumber,Chemin du Stade,49500,Segré-en-Anjou Bleu,Segré,49331
+49,"1 route de Fontevraud, 49400 Saumur",47.24723,-0.06032,0.97,housenumber,Route de Fontevraud,49400,Saumur,Saumur,49328
 49,"1, chemin du Stade, 49500 Segré-en-Anjou Bleu",47.68807,-0.86806,0.96,housenumber,Chemin du Stade,49500,Segré-en-Anjou Bleu,Segré,49331
 49,"13, rue Saint Gilles, 49120 Chemillé",47.20840,-0.72459,0.96,housenumber,Rue Saint-Gilles,49120,Chemillé-en-Anjou,Chemillé,49092
 49,"24 rue Mont de Vie, 49600 Beaupréau",47.20500,-0.98758,0.97,housenumber,Rue Mont de Vie,49600,Beaupréau-en-Mauges,Beaupréau,49023
@@ -1504,7 +1505,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 49,"Centre Roger Misès, 33 rue de la Charnasserie, 49100 Angers",47.49091,-0.55435,0.97,housenumber,Rue de la Charnasserie,49100,Angers,,49007
 49,"Espace Winnicott - 106 rue du Mouton, 49400 Saumur",47.25193,-0.07848,0.96,housenumber,Rue du Mouton,49400,Saumur,Saumur,49328
 49,"Maison de santé pluridisciplinaire - 8 boulevard du Maréchal Foch, 49150 Baugé-en-Anjou",47.53815,-0.10533,0.96,housenumber,Boulevard du Maréchal Foch,49150,Baugé-en-Anjou,Baugé,49018
-49,"Route de Fontevraud, 49403 Saumur",47.24579,-0.06540,0.86,street,Route de Fontevraud,49400,Saumur,Saumur,49328
 50,"102-104 Avenue de Normandie, 50130 CHERBOURG-EN-COTENTIN",49.62858,-1.62379,0.90,housenumber,Avenue de Normandie,50130,Cherbourg-en-Cotentin,Cherbourg-Octeville,50129
 50,"112, impasse des Trémailleurs, 50400 Granville",48.83316,-1.55172,0.95,housenumber,Impasse des Tremailleurs,50400,Granville,,50218
 50,"112, impasse des trémailleurs, Granville",48.83316,-1.55172,0.95,housenumber,Impasse des Tremailleurs,50400,Granville,,50218

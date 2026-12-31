@@ -1,7 +1,7 @@
 {
   "ch-saumur-psychiatrie-adulte": {
     "doc": "ch-saumur-psychiatrie-adulte: transcribed_cmps.py (Maine-et-Loire, a web page).",
-    "note": "Maine-et-Loire, CH de Saumur. Its adult psychiatry page names sector 49G10 and gives its CMP.",
+    "note": "Maine-et-Loire, CH de Saumur. Its adult psychiatry page names sector 49G10 and gives its CMP and, for the patients of 49G10, the full-time admission unit « LOIRE » (first phone of its secretariat), which replaces the ARS Pays de la Loire guide of November 2019 (row note).",
     "name": "Page « Psychiatrie adulte », site du CH de Saumur, décembre 2026",
     "title": "CH de Saumur, psychiatrie adulte",
     "edition": "décembre 2026",
@@ -314,18 +314,6 @@
     "pinned": "archive",
     "sha256": "8b4fd3ef87ebb1334eb7d3f2d43b5b8fef49fa54217e429435f46a59fa35ec4b",
     "file": "cesame-livret-accueil-enfant-2026.pdf",
-    "append": true
-  },
-  "ars-pdl-guide-sante-mentale-49-2019": {
-    "note": "Maine-et-Loire, ARS Pays de la Loire practical guide (« Actualisé nov 2019 »): under « SECTEUR 10 - ADULTES », the CH de Saumur's short-stay full-time unit Loire (Batiment le Vigneau, its phone), the only short-stay unit of the single adult sector 49G10; the unit Le Thouet is rehabilitation, left out.",
-    "name": "« Guide pratique en santé mentale à destination des usagers, Maine-et-Loire », ARS Pays de la Loire, novembre 2019",
-    "title": "Guide pratique en santé mentale, Maine-et-Loire",
-    "edition": "novembre 2019",
-    "url": "https://www.pays-de-la-loire.ars.sante.fr/system/files/2020-02/Guide_pratique_en_sante_mentale_usagers-maine-et-loire.pdf",
-    "archive": "https://web.archive.org/web/20261231022135id_/https://www.pays-de-la-loire.ars.sante.fr/system/files/2020-02/Guide_pratique_en_sante_mentale_usagers-maine-et-loire.pdf",
-    "pinned": "archive",
-    "sha256": "1af1af60779ebdec2dea5ea28ee18cc6c4755163889c4d47c7d91a7d02817505",
-    "file": "ars-pdl-guide-sante-mentale-49-2019.pdf",
     "append": true
   }
 }
