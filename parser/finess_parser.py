@@ -282,6 +282,10 @@ FINESS_SOURCE: dict[str, str] = {
 # PSYCHIATRIE GENERALE" (04 74 52 28 13, deduced 01G01 and 01I01) and "CATTG
 # ADULTES FERNEY-VOLTAIRE" (04 74 52 27 81), kept as notes of the transcribed
 # rows (01G01 and 01G03).
+# FINESS "CMPI ENFANTS PERICLES" (4 allée de la Mandallaz, Epagny Metz-Tessy,
+# no phone, 74I01) is the CMPI Le Périclès of the CH Annecy Genevois page
+# (May 2026, 04 85 52 29 00), transcribed under 74I01 without a house number:
+# "" drops it, its address kept as a note of the page row.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -372,6 +376,7 @@ SECTORS: dict[str, str] = {
     "110002995": "",
     "440063949": "",
     "290034792": "",
+    "740019666": "",
 }
 
 # Start of the note of every FINESS unit, before its number (attach).

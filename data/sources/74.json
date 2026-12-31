@@ -226,6 +226,16 @@
     "file": "sante-fr-cmp-adultes-thones-2026.html",
     "keep_finess": true
   },
+  "sante-fr-point-consultations-enfants-thones": {
+    "note": "Haute-Savoie, 74I01: Santé.fr fiche of the CH Annecy Genevois children's consultation point in Thônes (modified 2026-12-07, patients up to 18), rue Jean-Jacques Rousseau like FINESS, 04 50 63 70 50 (no phone in FINESS): transcribed under 74I01.",
+    "name": "Fiche « Point consultations enfants Thônes », Santé.fr, décembre 2026",
+    "title": "Santé.fr, Point consultations enfants Thônes",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/thones/point-consultations-enfants-thones/point-consultations-enfants-thones",
+    "archive_pending": true,
+    "sha256": "da29c87e4817ef01eff672e1afdf3e428f27de61f3ca1910da115c1402c7ac8b",
+    "file": "sante-fr-point-consultations-enfants-thones-2026.html"
+  },
   "cglpl-annecy-2018": {
     "name": "CGLPL",
     "title": "CGLPL, rapport de visite du pôle santé mentale du CH Annecy Genevois (mai 2018)",

@@ -2302,7 +2302,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 74,3 avenue de la Dame 74200 Thonon-les-Bains,46.36071,6.47804,0.97,housenumber,Avenue de la Dame,74200,Thonon-les-Bains,,74281
 74,"30, route d'Albertville, Pole Medico-Social, 74210 Faverges-Seythenex",45.74709,6.29707,0.70,housenumber,Route d'Albertville,74210,Faverges-Seythenex,Faverges,74123
 74,4 allée de la Mandallaz 74370 Epagny Metz-Tessy,45.93536,6.11669,0.88,housenumber,Allée de la Mandallaz,74330,Epagny Metz-Tessy,Metz-Tessy,74112
-74,"4, allée de la Mandallaz, 74370 Epagny Metz-Tessy",45.93536,6.11669,0.88,housenumber,Allée de la Mandallaz,74330,Epagny Metz-Tessy,Metz-Tessy,74112
 74,"41, rue du Val Vert, Seynod, 74600 Annecy",45.89053,6.11044,0.80,housenumber,Rue du Val Vert,74600,Annecy,Seynod,74010
 74,"410 Rue du Manet, 74130 Bonneville",46.08321,6.40731,0.97,housenumber,Rue du manet,74130,Bonneville,,74042
 74,"410 rue du Manet, 74130 Bonneville",46.08321,6.40731,0.97,housenumber,Rue du manet,74130,Bonneville,,74042
@@ -2320,9 +2319,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 74,Impasse Henri Becquerel 74100 Vétraz-Monthoux,46.18082,6.24747,0.96,street,Impasse Henri Becquerel,74100,Vétraz-Monthoux,,74298
 74,La Roche-sur-Foron,46.05313,6.29625,0.95,municipality,,74800,La Roche-sur-Foron,,74224
 74,"Maison du canton, 74230 Thones",45.89820,6.34222,0.40,street,Chemin des Maisons Fleuries,74230,Thônes,,74280
+74,"Rue jean-jacques rousseau, 74230 Thônes",45.88232,6.32652,0.96,street,Rue Jean-Jacques Rousseau,74230,Thônes,,74280
 74,"Totem C, niveau 1, Annecy",,,0.00,,,,,,
 74,"impasse Henri Becquerel, 74100 Vétraz-Monthoux",46.18082,6.24747,0.96,street,Impasse Henri Becquerel,74100,Vétraz-Monthoux,,74298
-74,"rue Jean Jacques Rousseau, 74230 Thônes",45.88232,6.32652,0.96,street,Rue Jean-Jacques Rousseau,74230,Thônes,,74280
 75,"1 rue Cabanis, 75014",48.83023,2.34045,0.79,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"1, place du Parvis de Notre Dame, 75004 Paris",48.85393,2.34835,0.65,housenumber,Parvis Notre-Dame Place Jean-Paul II,75004,Paris,,75104
 75,"1, place du Parvis de Notre-Dame, 75004 Paris",48.85393,2.34835,0.65,housenumber,Parvis Notre-Dame Place Jean-Paul II,75004,Paris,,75104
