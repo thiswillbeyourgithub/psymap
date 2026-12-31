@@ -27,6 +27,9 @@ ch-pyrenees-mauleon,0,64G05,CMP de Mauléon,"Rue Jeanne Sibas – 64130 MAULEON"
 ch-pyrenees-cmpea-nay,0,64I02,CMPEA-HJ de Nay,"Place Berchon – 64800 NAY",05 59 80 75 50,"Secteur ANAP de la commune, la page ne donne pas de code."
 dac64-cmpea-bayonne,0,64I03,CMPEA de Bayonne,"16 Chemin Abbé Edouard Cestac 64100 Bayonne",05 59 44 39 54,"Secteur ANAP de la commune, la fiche ne donne pas de code."
 dac64-cmpea-saint-jean-pied-de-port,0,64I03,CMPEA de Saint-Jean-Pied-de-Port / Garazi,"17 Avenue Renaud 64220 Saint-Jean-Pied-de-Port",05 59 37 26 36,"Secteur ANAP de la commune, la fiche ne donne pas de code."
+chcb-anglet,0,64I03,CMP Anglet,4 rue de Quesnel - 64600 Anglet,05 59 03 96 77,"Unité adultes selon le CH de la Côte Basque (« Secteur 7 »), aussi affichée en 64G07. FINESS (mai 2026) la range en 64I03, sans téléphone."
+sante-fr-cmp-biarritz-ch-cote-basque,0,64I03,CMP Biarritz (CH de la Côte Basque),"5 Allée des Chênes, 64200 Biarritz",05 59 22 64 65,"Unité adultes selon la fiche (patients à partir de 18 ans) et le CH de la Côte Basque (CMP / CATTP de Biarritz, « Secteur 7 », 4 allée des chênes), aussi affichée en 64G07. FINESS (mai 2026) la range en 64I03, sans téléphone."
+chcb-hasparren,0,64I03,CMP Hasparren,Centre Elgar - 64240 Hasparren,05 59 29 12 90,"Unité adultes selon le CH de la Côte Basque (« Secteur 7 »), aussi affichée en 64G07. FINESS (mai 2026) la range en 64I03, sans téléphone."
 chcb-la-rhune,0,64G06,Unité d'hospitalisation complète La Rhune (CH de la Côte Basque),Avenue de Cam de prats – 64100 Bayonne,05 59 44 42 62,
 chcb-usop,0,64G07,Unité d'hospitalisation complète USOP (CH de la Côte Basque),Avenue de Cam de prats – 64100 Bayonne,05 59 44 42 92,
 chcb-urtxoa,0,64G08,Unité d'hospitalisation complète Urtxoa (CH de la Côte Basque),Avenue de Cam de prats – 64100 Bayonne,05 59 44 42 32,

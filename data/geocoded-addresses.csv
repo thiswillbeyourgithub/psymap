@@ -2002,12 +2002,10 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 64,4 allée des chênes - 64600 Biarritz,43.48106,-1.54353,0.85,housenumber,Allée des Chênes,64200,Biarritz,,64122
 64,4 avenue des Pyrénées 64260 Arudy,43.10317,-0.42741,0.96,housenumber,Avenue des Pyrénées,64260,Arudy,,64062
 64,4 rue de Quesnel - 64600 Anglet,43.47945,-1.52265,0.97,housenumber,Rue de Quesnel,64600,Anglet,,64024
-64,"4, rue de Quesnel, 64600 Anglet",43.47945,-1.52265,0.97,housenumber,Rue de Quesnel,64600,Anglet,,64024
-64,"5, allée des Chenes, 64200 Biarritz",43.48112,-1.54329,0.96,housenumber,Allée des Chênes,64200,Biarritz,,64122
+64,"5 Allée des Chênes, 64200 Biarritz",43.48112,-1.54329,0.96,housenumber,Allée des Chênes,64200,Biarritz,,64122
 64,6 rue Blanche Hennebutte - 64100 Bayonne,43.50637,-1.47347,0.97,housenumber,Rue Blanche Hennebutte,64100,Bayonne,,64102
 64,"6, rue Blanche Hennebutte, 64100 Bayonne",43.50637,-1.47347,0.97,housenumber,Rue Blanche Hennebutte,64100,Bayonne,,64102
 64,"60, rue de la Passerelle – 64300 ORTHEZ",43.48204,-0.76544,0.95,housenumber,Rue de la passerelle,64300,Orthez,,64430
-64,64240 Hasparren,43.39927,-1.31507,0.94,municipality,,64240,Hasparren,,64256
 64,Avenue de Cam de prats – 64100 Bayonne,43.48409,-1.46369,0.97,street,Avenue de Cam de Prats,64100,Bayonne,,64102
 64,Boulevard des Remparts – 64330 GARLIN,43.56231,-0.27190,0.95,street,Boulevard des Remparts,64330,Garlin,,64233
 64,Boulevard des remparts – 64330 GARLIN,43.56231,-0.27190,0.95,street,Boulevard des Remparts,64330,Garlin,,64233

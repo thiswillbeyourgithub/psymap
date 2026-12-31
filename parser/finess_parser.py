@@ -286,6 +286,10 @@ FINESS_SOURCE: dict[str, str] = {
 # no phone, 74I01) is the CMPI Le Périclès of the CH Annecy Genevois page
 # (May 2026, 04 85 52 29 00), transcribed under 74I01 without a house number:
 # "" drops it, its address kept as a note of the page row.
+# FINESS "CENTRE MEDICO PSYCHOLOGIQUE D'HASPARREN" (Centre Elgar, no street,
+# no phone, 64I03) is the CMP Hasparren of the CH de la Côte Basque page
+# (05 59 29 12 90), transcribed under 64I03 like FINESS: "" drops the copy
+# the page row cannot absorb without a street.
 SECTORS: dict[str, str] = {
     "370017410": "37G01",
     "870016649": "87G04",
@@ -377,6 +381,7 @@ SECTORS: dict[str, str] = {
     "440063949": "",
     "290034792": "",
     "740019666": "",
+    "640019329": "",
 }
 
 # Start of the note of every FINESS unit, before its number (attach).

@@ -143,6 +143,16 @@
     "sha256": "54b4884c7c0fbae10975f9465356c3ef635b4e48ecb2829a2f6d254895c7281d",
     "file": "chcb-biarritz-2025.html"
   },
+  "sante-fr-cmp-biarritz-ch-cote-basque": {
+    "note": "Pyrénées-Atlantiques, 64I03: Santé.fr fiche of the CH de la Côte Basque adult CMP of Biarritz (modified 2026-07-31, patients from 18), 5 allée des Chênes like FINESS (the CH page, shown in 64G07, says 4 allée des chênes), phone (no phone in FINESS): transcribed under 64I03, where FINESS puts the unit.",
+    "name": "Fiche « Cmp biarritz - ch cote basque », Santé.fr, juillet 2026",
+    "title": "Santé.fr, CMP Biarritz (CH de la Côte Basque)",
+    "edition": "juillet 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/biarritz/cmp-biarritz-ch-cote-basque/cmp-centre-medico-psychologique-bil-tokia-biarritz",
+    "archive_pending": true,
+    "sha256": "80aa9b654a1735c8c01fed4264fc66b1efd69dc2dcabbecaa59bc4907afb2770",
+    "file": "sante-fr-cmp-biarritz-ch-cote-basque-2026.html"
+  },
   "chcb-hasparren": {
     "doc": "chcb-hasparren: transcribed_cmps.py (Pyrénées-Atlantiques, web page).",
     "name": "Centre hospitalier de la Côte Basque",
