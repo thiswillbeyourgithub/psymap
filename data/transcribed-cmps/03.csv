@@ -26,6 +26,7 @@ sante-fr-cmp-adultes-varennes-sur-allier,0,03G04,CMP adultes de Varennes-sur-All
 sante-fr-cmp-adultes-commentry,0,03G06,CMP adultes de Commentry,"5 Place Martenot, 03600 Commentry",04 70 02 30 30,Standard du CH de Montluçon : la fiche ne donne pas de numéro direct.
 sante-fr-cmp-enfants-gannat,0,03I02,CMP enfants de Gannat,"1 Rue du Stade, 03800 Gannat",04 70 35 77 77,
 sante-fr-cmp-enfants-lapalisse,0,03I02,CMP enfants de Lapalisse,"Boulevard de l’Hotel de Ville, 03120 Lapalisse",04 70 97 33 33,Standard du CH de Vichy : la fiche ne donne pas de numéro direct.
+sante-fr-cmp-infanto-le-mayet-de-montagne,0,03I02,CMP infanto Le Mayet-de-Montagne,"Rue Roger Dégoulange, 03250 Le Mayet-de-Montagne",04 70 59 36 67,"Patients jusqu'à 16 ans selon la fiche, qui donne ensuite le standard du CH de Vichy. FINESS (mai 2026) ne donne pas de téléphone."
 sante-fr-maison-des-adolescents-montlucon,0,03I03,Maison des adolescents de Montluçon,"18 Avenue du 8 Mai 1945, 03100 Montluçon",04 70 02 41 93,
 ch-montlucon-livret-accueil,4,03G05,CATTP adultes du secteur Est (site des Forges),"34 Rue des Forges, 03100 Montluçon",04 70 02 17 90,
 ch-montlucon-livret-accueil,4,03G05,CATTP adultes du secteur Ouest (site Lakanal),"10 Rue Lakanal, 03100 Montluçon",04 70 02 81 10,"FINESS met ce CATTP du secteur Ouest en 03G05."

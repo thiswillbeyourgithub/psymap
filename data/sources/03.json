@@ -236,6 +236,16 @@
     "file": "sante-fr-cmp-adultes-le-mayet-de-montagne-2026.html",
     "keep_finess": true
   },
+  "sante-fr-cmp-infanto-le-mayet-de-montagne": {
+    "note": "Allier, 03I02: Santé.fr fiche of the CH de Vichy child CMP in Le Mayet-de-Montagne (modified 2026-12-08, patients up to 16), rue Roger Dégoulange like FINESS, 04 70 59 36 67 then the CH de Vichy switchboard (no phone in FINESS): transcribed under 03I02.",
+    "name": "Fiche « CMP infanto Le Mayet-de-Montagne », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP infanto Le Mayet-de-Montagne",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/le-mayet-de-montagne/cmp-infanto-le-mayet-de-montagne/cmp-infanto-le-mayet-de-montagne",
+    "archive_pending": true,
+    "sha256": "bfa2f09c75c36985cdb4fc9972978ba69563479dec421451ce8ae9b0285c596b",
+    "file": "sante-fr-cmp-infanto-le-mayet-de-montagne-2026.html"
+  },
   "sante-fr-cmp-adultes-varennes-sur-allier": {
     "note": "Santé.fr (ROR) page of the adult CMP of Varennes-sur-Allier, without sector code (03G04 in FINESS). Gives the phone the FINESS unit lacks.",
     "name": "Fiche « Cmp adultes varennes sur allier » (Varennes-sur-Allier), Santé.fr, consultée en décembre 2026",

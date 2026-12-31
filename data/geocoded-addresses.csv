@@ -91,7 +91,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 03,"Rue de la Gendarmerie, 03150 Varennes-sur-Allier",46.31545,3.39760,0.95,street,Rue de la Gendarmerie,03150,Varennes-sur-Allier,,03298
 03,"route de Gennetines, Bp 23, 03401 Yzeure",46.57544,3.34729,0.86,street,Route de Gennetines,03400,Yzeure,,03321
 03,"rue Denis Papin, 03000 Moulins",46.56512,3.34140,0.96,street,Rue Denis Papin,03000,Moulins,,03190
-03,"rue Roger Degoulange, 03250 Le Mayet-de-Montagne",46.07129,3.66434,0.95,street,Rue Roger Dégoulange,03250,Le Mayet-de-Montagne,,03165
 04,"1 avenue du Docteur Casimir Caire, 04300 Forcalquier",43.96082,5.77737,0.92,street,Avenue du Docteur Casimir Caire,04300,Forcalquier,,04088
 04,"118, rue des Plantiers, MANOSQUE 04100",43.82298,5.78418,0.91,housenumber,Rue des Plantiers,04100,Manosque,,04112
 04,"15, rue Alphonse Richard, DIGNE-LES-BAINS, 04000",44.09479,6.23390,0.90,street,Rue Alphonse Richard,04000,Digne-les-Bains,,04070
