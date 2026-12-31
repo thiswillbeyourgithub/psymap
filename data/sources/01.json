@@ -1,7 +1,7 @@
 {
   "sante-mentale-ain-nous-orienter": {
     "doc": "sante-mentale-ain-nous-orienter: transcribed_cmps.py (Ain, web page, keep_finess).",
-    "note": "Ain, Centre psychothérapique de l'Ain. La page « Nous orienter » liste les CMP par territoire, sans code : chaque CMP prend le secteur de l'unité FINESS à la même adresse. Les CMP de Ferney-Voltaire, Bellegarde et Oyonnax (enfants) n'y figurent pas, d'où keep_finess. Ardèche, CHSM de Privas : la page « Où consulter ? » liste ses CMP adultes et infanto-juvéniles, sectorisés comme les unités FINESS. Web pages.",
+    "note": "Ain, Centre psychothérapique de l'Ain. La page « Nous orienter » liste les CMP par territoire, sans code : chaque CMP prend le secteur de l'unité FINESS à la même adresse. Les CMP de Ferney-Voltaire, Bellegarde et Oyonnax (enfants) n'y figurent pas, d'où keep_finess. Ardèche, CHSM de Privas : la page « Où consulter ? » liste ses CMP adultes et infanto-juvéniles, sectorisés comme les unités FINESS. Web pages. 01G05 et 01G06, codes ANAP faits de communes déléguées ou fusionnées, suivent la recherche par commune du CPA (cpa01-communes) : Chavannes-sur-Suran et Pressiat (01G05) y vont au CMP Bourg-en-Bresse, Le Poizat-Lalleyriat (Le Poizat, 01G06) au CMP Oyonnax. Le CATTP de Valserhône, à l'adresse du CMP de Bellegarde (sante-fr-cmp-adultes-bellegarde), prend ses secteurs 01G03 et 01G06.",
     "name": "Centre psychothérapique de l'Ain (Santé mentale Ain)",
     "title": "Nous orienter",
     "edition": "juillet 2026",
@@ -52,6 +52,16 @@
     "archive_pending": true,
     "sha256": "4dc683888128c6ea902d8b663ca0ce23ca5155cba6863812331d0a352acdb48a",
     "file": "sante-fr-cattg-uae-bourg-2026.html"
+  },
+  "sante-fr-cmp-adultes-bellegarde": {
+    "note": "Ain, Santé.fr (ROR) fiche of the CPA adult CMP of Bellegarde, Valserhône (content date 7 December 2026). The CPA commune search (cpa01-communes) gives CMP Bellegarde-sur-Valserine the sector 01G03 and sends it Châtillon-en-Michaille, Lancrans and Surjoux, three of the four communes of 01G06 on the ANAP map, so it goes in both. Its FINESS unit 010786754 is dropped by finess_parser.attach because Valserhône spans 01G03 and 01G06.",
+    "name": "Fiche « Cmp adultes de bellegarde », Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP adultes de Bellegarde (Valserhône)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/valserhone/cmp-adultes-bellegarde/cmp-adultes-de-bellegarde",
+    "archive_pending": true,
+    "sha256": "cec2030ec44cd23e81af99f03729f4f68f6ac3a008c8639965d116b6cba15009",
+    "file": "sante-fr-cmp-adultes-bellegarde-2026.html"
   },
   "cpa01-cattg-ferney-voltaire": {
     "note": "CPA page of the Ferney-Voltaire adult CATTG (WordPress modified date 13 October 2026, copy saved in December 2026 while cpa01.fr was unreachable): 04 74 52 27 17, newer than FINESS 010008050 (May 2026 extract, 04 74 52 27 81), dropped in finess_parser.SECTORS and cited in the note.",

@@ -21,7 +21,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 01,"31, rue des Plattes, 01500 Ambérieu-en-Bugey",45.95913,5.35972,0.96,housenumber,Rue des plattes,01500,Ambérieu-en-Bugey,,01004
 01,"330, avenue Charles de Gaulle, 01400 Châtillon-sur-Chalaronne",46.12477,4.95936,0.96,housenumber,Avenue Charles de Gaulle,01400,Châtillon-sur-Chalaronne,,01093
 01,"4, rue Cuvier, 01000 Bourg-en-Bresse",46.21903,5.22858,0.78,housenumber,rue georges cuvier,01000,Bourg-en-Bresse,,01053
+01,"6 Rue du Docteur Jean Malet, 01200 Valserhône",46.10755,5.82810,0.96,housenumber,Rue du Docteur Jean Malet,01200,Valserhône,Bellegarde-sur-Valserine,01033
 01,6 bis rue Gabriel Vicaire 01000 Bourg-en-Bresse,46.20786,5.22488,0.91,housenumber,rue gabriel vicaire,01000,Bourg-en-Bresse,,01053
+01,6 rue Jean Mallet 01200 Valserhône,46.10755,5.82810,0.71,housenumber,Rue du Docteur Jean Malet,01200,Valserhône,Bellegarde-sur-Valserine,01033
 01,6 rue du Dr Farjon 01100 Oyonnax,46.26077,5.65584,0.78,housenumber,Rue du Docteur Farjon,01100,Oyonnax,,01283
 01,"6, rue du Docteur Farjon, 01100 Oyonnax",46.26077,5.65584,0.95,housenumber,Rue du Docteur Farjon,01100,Oyonnax,,01283
 01,60 rue Aristide Briand 01500 Ambérieu-en-Bugey,45.95822,5.35191,0.97,housenumber,Rue Aristide Briand,01500,Ambérieu-en-Bugey,,01004
