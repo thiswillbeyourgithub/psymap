@@ -178,12 +178,12 @@ def test_pdf_entries_are_clean(ghu_entries: list[GhuEntry]) -> None:
 def test_real_aliases(ghu_entries: list[GhuEntry], data: dict) -> None:
     aliases = match_aliases(ghu_entries, data["sectors"])
     assert aliases
-    amsterdam = [
+    uhpb = [
         names
         for (code, i), names in aliases.items()
-        if "75G05" in code and data["sectors"][code]["st"][i]["a"].startswith("7, rue de Bucarest")
+        if code == "75I03" and data["sectors"][code]["st"][i]["a"].startswith("4, avenue de la Porte de Saint-Ouen")
     ]
-    assert amsterdam and any("Amsterdam" in n for n in amsterdam[0])
+    assert uhpb and any("Mère-Bébé" in n for n in uhpb[0])
 
     for (code, i), names in aliases.items():
         structure = data["sectors"][code]["st"][i]

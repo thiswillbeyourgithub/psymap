@@ -1,0 +1,5 @@
+# 0.965.0 (2026-12-31)
+
+## Données
+
+- Paris : le « Guide des structures » du GHU Paris (janvier 2024) remplace le guide Psycom 2021 pour les unités autres que les CMP des secteurs du GHU (hospitalisation, hôpitaux de jour, CATTP, accueil familial thérapeutique, équipes mobiles, foyers de postcure), soit 119 lignes nouvelles avec leur page, et les lignes Psycom citées seulement par le guide de 2021 passent de 148 à 69. Les unités qui ont une page du GHU plus récente gardent cette page. Corrections du guide de 2021 : 18, rue Rémy de Gourmont en 75019 (et non 75018, selon la Base adresse nationale), rue Marcadet (et non Mercadet), allée Darius Milhaud (et non Mihaud), unités des secteurs 75G20 et 75G21 au 1er étage de l'hôpital Henri Ey, téléphone de l'unité d'accueil thérapeutique de 75G27 (01 44 64 30 78) ; les anciennes valeurs restent en note. Le CMP du 17, rue d'Armaillé quitte 75G19 (le guide de 2024 le donne à 75G20-21) et le CMP Amsterdam (7, rue de Bucarest) prend son nom en 75G05-06. Les unités absentes du guide de 2024 (hôpital de jour Eugène Millon, Psydom, CATTP Rochefort, UIA, équipes ELIAHS 18 et 19, secteur 75G29) gardent leur ligne de 2021.

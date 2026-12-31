@@ -322,12 +322,12 @@ test("searchStructures finds units by name and by list heading", () => {
 // still works, data.jsonl just has no "al", so the test is skipped.
 const hasAliases = Object.values(data.sectors).some((s) => s.st.some((x) => x.al));
 test("searchStructures finds a Paris structure by its GHU alias", { skip: !hasAliases && "no GHU aliases in data.jsonl" }, () => {
-  // The Psycom guide only says "CMP" (7 rue de Bucarest), the GHU guide
-  // calls it "CMP Amsterdam".
-  const r = searchStructures(idx, "cmp amsterdam").structures[0];
-  assert.equal(r.name, "CMP");
-  assert.deepEqual(r.hits.map((h) => h.code), ["75G05-06"]);
-  assert.match(data.sectors["75G05-06"].st[r.hits[0].i].a, /7,? rue de Bucarest/);
+  // The GHU guide's 75I03 page says "Unité d'Hospitalisation Parents-Bébé
+  // (UHPB)", its list of intersector units "Unité d'Hospitalisation Mère-Bébé".
+  const r = searchStructures(idx, "unité d'hospitalisation mère-bébé").structures[0];
+  assert.match(r.name, /^Unité d’hospitalisation parents-bébé \(UHPB\)/);
+  assert.deepEqual(r.hits.map((h) => h.code), ["75I03"]);
+  assert.match(data.sectors["75I03"].st[r.hits[0].i].a, /Porte de Saint-Ouen/);
 });
 
 test("unitIndex ties units to sectors, zones and departments", () => {

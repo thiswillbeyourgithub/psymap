@@ -2317,12 +2317,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 74,"Totem C, niveau 1, Annecy",,,0.00,,,,,,
 74,"impasse Henri Becquerel, 74100 Vétraz-Monthoux",46.18082,6.24747,0.96,street,Impasse Henri Becquerel,74100,Vétraz-Monthoux,,74298
 74,"rue Jean Jacques Rousseau, 74230 Thônes",45.88232,6.32652,0.96,street,Rue Jean-Jacques Rousseau,74230,Thônes,,74280
+75,"1 rue Cabanis, 75014",48.83023,2.34045,0.79,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"1 unité par secteur, 129, rue d’Avron, 75020 Paris",48.85329,2.40891,0.59,housenumber,Rue d'Avron,75020,Paris,,75120
 75,"1, place du Parvis de Notre Dame, 75004 Paris",48.85393,2.34835,0.65,housenumber,Parvis Notre-Dame Place Jean-Paul II,75004,Paris,,75104
 75,"1, place du Parvis de Notre-Dame, 75004 Paris",48.85393,2.34835,0.65,housenumber,Parvis Notre-Dame Place Jean-Paul II,75004,Paris,,75104
 75,"1, rue Cabanis, 75014 Paris",48.83023,2.34045,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"1, rue Cabanis, Bâtiment G, 75014 Paris",48.83023,2.34045,0.69,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"1, rue Cabanis, Pavillon G - RDC, 75014 Paris",48.83023,2.34045,0.62,housenumber,Rue Cabanis,75014,Paris,,75114
+75,"1, rue Cabanis, Pavillon H, 75014 Paris",48.83023,2.34045,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"1-3, passage des Taillandiers, 75011 Paris",48.85395,2.37494,0.92,housenumber,Passage des Taillandiers,75011,Paris,,75111
 75,"10 -18, rue des Terres au curé, 75013 Paris",48.82432,2.37219,0.91,housenumber,Rue des Terres au Curé,75013,Paris,,75113
 75,"10 rue Riquet, 75019 Paris",48.88836,2.37599,0.98,housenumber,Rue Riquet,75019,Paris,,75119
@@ -2332,7 +2334,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"10, rue du Sentier, 75002 Paris",48.86883,2.34578,0.97,housenumber,Rue du Sentier,75002,Paris,,75102
 75,"10-12, rue de la Solidarité, 75019 Paris",48.88372,2.39143,0.90,housenumber,Rue de la Solidarité,75019,Paris,,75119
 75,"10-14, rue du Général Lasalle, 75019 Paris",48.87408,2.38010,0.90,housenumber,Rue du Général Lasalle,75019,Paris,,75119
-75,"10-14, rue du Général Lasalle, 75019 Paris, Secteurs 75G25 / 75G26 :",48.87408,2.38010,0.61,housenumber,Rue du Général Lasalle,75019,Paris,,75119
 75,"102, avenue du Général Leclerc, 75014 Paris",48.82660,2.32614,0.98,housenumber,Avenue du Général Leclerc,75014,Paris,,75114
 75,"107, avenue Parmentier, 75011 Paris",48.86738,2.37280,0.98,housenumber,Avenue Parmentier,75011,Paris,,75111
 75,"11 Rue du Télégraphe, 75020 Paris",48.87190,2.39967,0.98,housenumber,Rue du Télégraphe,75020,Paris,,75120
@@ -2359,7 +2360,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"12, rue des Hospitalières Saint-Gervais, 75004 Paris",48.85813,2.35923,0.96,housenumber,Rue des Hospitalières Saint-Gervais,75004,Paris,,75104
 75,"12, rue du Val d’Osne (entrée bleue), Bâtiment P - Porte P28, 94410 Saint-Maurice",48.82023,2.42344,0.97,housenumber,Rue du Val d'Osne,94410,Saint-Maurice,,94069
 75,"12, rue du Val d’Osne, 94410 Saint-Maurice",48.82023,2.42344,0.97,housenumber,Rue du Val d'Osne,94410,Saint-Maurice,,94069
-75,"12-14 Cité Falguière, 75015 Paris",48.84087,2.31203,0.88,housenumber,Cité Falguière,75015,Paris,,75115
+75,"12-14, cité Falguière, 75015 Paris",48.84087,2.31203,0.88,housenumber,Cité Falguière,75015,Paris,,75115
 75,"120, quai de Jemmapes, 75010 Paris",48.87521,2.36410,0.98,housenumber,Quai de Jemmapes,75010,Paris,,75110
 75,"123, boulevard de Port-Royal, 75014 Paris",48.83913,2.33793,0.97,housenumber,Boulevard de Port-Royal,75014,Paris,,75114
 75,"124, boulevard Ney, 75018 Paris",48.89807,2.34109,0.98,housenumber,Boulevard Ney,75018,Paris,,75118
@@ -2388,6 +2389,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"14, boulevard de Vaugirard, 75015 Paris",48.84194,2.31930,0.98,housenumber,Boulevard de Vaugirard,75015,Paris,,75115
 75,"14, rue Brantôme, 75003 Paris",48.86245,2.35322,0.96,housenumber,Rue Brantôme,75003,Paris,,75103
 75,"14, rue Mademoiselle, 75015 Paris",48.84354,2.29518,0.98,housenumber,Rue Mademoiselle,75015,Paris,,75115
+75,"14, rue de Thionville, 75019 Paris",48.88849,2.38192,0.98,housenumber,Rue de Thionville,75019,Paris,,75119
 75,"14, rue de la Fontaine-à-Mulard, 75013 Paris",48.82326,2.34914,0.98,housenumber,Rue de la Fontaine à Mulard,75013,Paris,,75113
 75,"14, rue des Tourelles, 75020 Paris",48.87461,2.40410,0.98,housenumber,Rue des Tourelles,75020,Paris,,75120
 75,"145 bis rue d’Alésia, 75014 Paris",48.82994,2.32057,0.79,housenumber,Rue d'Alésia,75014,Paris,,75114
@@ -2419,7 +2421,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"17, rue Léon Frapié, 75020 Paris",48.87397,2.41213,0.97,housenumber,Rue Léon Frapié,75020,Paris,,75120
 75,"17, rue Robert Houdin, 75011 Paris",48.87105,2.37526,0.97,housenumber,Rue Robert-Houdin,75011,Paris,,75111
 75,"17, rue des Fillettes, 75018 Paris",48.89460,2.36333,0.97,housenumber,Rue des Fillettes,75018,Paris,,75118
-75,"17, rue d’Armaillé, 75017 Paris",48.87811,2.29138,0.97,housenumber,Rue d'Armaillé,75017,Paris,,75117
 75,"171, rue Vercingétorix, 75014 Paris",48.83185,2.31028,0.98,housenumber,Rue Vercingétorix,75014,Paris,,75114
 75,"178, rue de Vaugirard, 75015 Paris",48.84226,2.31016,0.99,housenumber,Rue de Vaugirard,75015,Paris,,75115
 75,"18 Rue Salneuve, 75017 Paris",48.88548,2.31438,0.97,housenumber,Rue Salneuve,75017,Paris,,75117
@@ -2427,7 +2428,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"18 rue Rémy de Gourmont, 75018 Paris",48.87748,2.37672,0.87,housenumber,Rue Rémy de Gourmont,75019,Paris,,75119
 75,"18, rue Cadet, 75009 Paris",48.87509,2.34321,0.97,housenumber,Rue Cadet,75009,Paris,,75109
 75,"18, rue Georges Thill, 75019 Paris, 59, rue Riquet, 75019 Paris",48.88705,2.38895,0.56,housenumber,Rue Georges Thill,75019,Paris,,75119
-75,"18, rue Rémy de Gourmont, 75018 Paris",48.87748,2.37672,0.87,housenumber,Rue Rémy de Gourmont,75019,Paris,,75119
+75,"18, rue Rémy de Gourmont, 75019 Paris",48.87748,2.37672,0.97,housenumber,Rue Rémy de Gourmont,75019,Paris,,75119
 75,"18, rue de Varize, 75016 Paris",48.84221,2.25732,0.97,housenumber,Rue de Varize,75016,Paris,,75116
 75,"18, rue de la Convention, 75015 Paris",48.84511,2.27882,0.99,housenumber,Rue de la Convention,75015,Paris,,75115
 75,"18-20, rue d’Auvergne, 4e étage, 75009 Paris",48.87839,2.33553,0.63,housenumber,Rue d'Aumale,75009,Paris,,75109
@@ -2486,7 +2487,6 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"24, rue Ramponeau, 75020 Paris",48.87117,2.37988,0.98,housenumber,Rue Ramponeau,75020,Paris,,75120
 75,"24, rue de Maubeuge, 75009 Paris",48.87719,2.34282,0.97,housenumber,Rue de Maubeuge,75009,Paris,,75109
 75,"24, rue des petits Hôtels, 75010 Paris",48.87754,2.35327,0.97,housenumber,Rue des Petits Hôtels,75010,Paris,,75110
-75,"24-26 rue d’Hauteville, 75010 paris",48.87266,2.35027,0.89,housenumber,Rue d'Hauteville,75010,Paris,,75110
 75,"24-26, rue d’Hauteville, 75010 Paris",48.87266,2.35027,0.89,housenumber,Rue d'Hauteville,75010,Paris,,75110
 75,"25 Rue Servan, 75011 Paris",48.86029,2.38326,0.98,housenumber,Rue Servan,75011,Paris,,75111
 75,"25, boulevard de l’Hôpital, 75013 Paris",48.84105,2.36368,0.98,housenumber,Boulevard de l'Hôpital,75013,Paris,,75113
@@ -2498,10 +2498,8 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"25, rue du docteur Finlay, 75015 Paris",48.85206,2.28924,0.98,housenumber,Rue du Docteur Finlay,75015,Paris,,75115
 75,"25, rue d’Alsace, 75010 Paris",48.87799,2.35822,0.97,housenumber,Rue d'Alsace,75010,Paris,,75110
 75,"258, rue Marcadet, 75018 Paris",48.89280,2.32907,0.98,housenumber,Rue Marcadet,75018,Paris,,75118
-75,"258, rue Mercadet, 75018 Paris",48.89280,2.32907,0.86,housenumber,Rue Marcadet,75018,Paris,,75118
+75,"26 bd Paris Brune, 75014",48.82697,2.30777,0.61,housenumber,Boulevard Brune,75014,Paris,,75114
 75,"26, avenue du docteur Netter, 75012 Paris",48.84275,2.40536,0.84,housenumber,Avenue du Docteur Arnold Netter,75012,Paris,,75112
-75,"26, boulevard Brune, 4e étage, 75014 Paris",48.82697,2.30777,0.77,housenumber,Boulevard Brune,75014,Paris,,75114
-75,"26, boulevard Brune, 5e et 6e étages, 75014 Paris",48.82697,2.30777,0.66,housenumber,Boulevard Brune,75014,Paris,,75114
 75,"26, boulevard Brune, 75014 Paris",48.82697,2.30777,0.98,housenumber,Boulevard Brune,75014,Paris,,75114
 75,"265, rue Saint-Jacques, 75005 Paris",48.84181,2.34136,0.98,housenumber,Rue Saint-Jacques,75005,Paris,,75105
 75,"27, rue Levert, 75020 Paris",48.87461,2.39155,0.98,housenumber,Rue Levert,75020,Paris,,75120
@@ -2518,6 +2516,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"29, boulevard Bessières, 75017 Paris",48.89736,2.32534,0.98,housenumber,Boulevard Bessières,75017,Paris,,75117
 75,"29, rue Félicien David, 75016 Paris",48.84866,2.27363,0.98,housenumber,Rue Félicien David,75016,Paris,,75116
 75,"29, rue Navarin, 75009 Paris",48.87984,2.33781,0.87,housenumber,Rue de Navarin,75009,Paris,,75109
+75,"29, rue Saint-Didier, 75016 Paris",48.86630,2.28582,0.98,housenumber,Rue Saint-Didier,75116,Paris,,75116
 75,"29, rue du Faubourg Saint-Antoine, 75011 Paris",48.85262,2.37168,0.98,housenumber,Rue du Faubourg Saint-Antoine,75011,Paris,,75111
 75,"3, Cité Angoulême, 75011 Paris",48.86669,2.37473,0.91,housenumber,Cité d'Angoulême,75011,Paris,,75111
 75,"3, avenue Jean Jaurès, 93330 Neuilly-sur-Marne",48.86286,2.54563,0.97,housenumber,Avenue Jean Jaures,93330,Neuilly-sur-Marne,,93050
@@ -2535,6 +2534,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"3-5 rue Lespagnol, 75020 Paris",48.85857,2.39251,0.90,housenumber,Rue Lespagnol,75020,Paris,,75120
 75,"3-5, rue Eugène Millon, 75015 Paris",48.83808,2.29362,0.92,housenumber,Rue Eugène Millon,75015,Paris,,75115
 75,"3-5, rue Lespagnol, 75020 Paris",48.85857,2.39251,0.90,housenumber,Rue Lespagnol,75020,Paris,,75120
+75,"3/5 rue Lespagnol, 2ème étage, 75020 Paris",48.85857,2.39251,0.90,housenumber,Rue Lespagnol,75020,Paris,,75120
 75,"30, rue Mogador, 75009 Paris",48.87568,2.33133,0.87,housenumber,Rue de Mogador,75009,Paris,,75109
 75,"30, rue Pascal, 75005 Paris",48.83734,2.34900,0.97,housenumber,Rue Pascal,75005,Paris,,75105
 75,"31, rue de Liège, 75008 Paris",48.87939,2.32599,0.97,housenumber,Rue de Liège,75008,Paris,,75108
@@ -2544,7 +2544,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"32, avenue Corentin Cariou, 75019 Paris",48.89729,2.38564,0.98,housenumber,Avenue Corentin Cariou,75019,Paris,,75119
 75,"32, rue de Paradis, 75010 Paris",48.87526,2.35172,0.98,housenumber,Rue de Paradis,75010,Paris,,75110
 75,"32, rue des Couronnes, 75020 Paris",48.86968,2.38252,0.98,housenumber,Rue des Couronnes,75020,Paris,,75120
-75,"32-38, allée Darius Mihaud, 75019 Paris",48.88423,2.38915,0.84,housenumber,Allée Darius Milhaud,75019,Paris,,75119
+75,"32-38, allée Darius Milhaud, 75019 Paris",48.88423,2.38915,0.91,housenumber,Allée Darius Milhaud,75019,Paris,,75119
 75,"33 Rue Henri Rochefort, 75017 Paris",48.88258,2.30840,0.97,housenumber,Rue Henri Rochefort,75017,Paris,,75117
 75,"33, rue Lafayette, 75009 Paris",48.87434,2.33769,0.88,housenumber,Rue la Fayette,75009,Paris,,75109
 75,"34, rue Stephenson, 75018 Paris",48.88723,2.35646,0.98,housenumber,Rue Stephenson,75018,Paris,,75118
@@ -2563,7 +2563,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"39, rue Balard, 75015 Paris",48.84290,2.27768,0.98,housenumber,Rue Balard,75015,Paris,,75115
 75,"39, rue de Varenne, 75007 Paris",48.85412,2.32311,0.97,housenumber,Rue de Varenne,75007,Paris,,75107
 75,"4 bis, rue des Prêtres Saint-Séverin, 75005 Paris",48.85202,2.34510,0.85,street,Rue des Prêtres Saint-Séverin,75005,Paris,,75105
-75,"4, avenue de la Porte de Saint-Ouen, 6e étage, 75018 Paris",48.89828,2.32951,0.82,housenumber,Avenue de la Porte de Saint-Ouen,75018,Paris,,75118
+75,"4, avenue de la Porte de Saint-Ouen, 6ème étage, 75018 Paris",48.89828,2.32951,0.97,housenumber,Avenue de la Porte de Saint-Ouen,75018,Paris,,75118
 75,"4, avenue de la Porte de Saint-Ouen, 75018 Paris",48.89828,2.32951,0.97,housenumber,Avenue de la Porte de Saint-Ouen,75018,Paris,,75118
 75,"4, boulevard Auguste Blanqui, 75013 Paris",48.83125,2.35392,0.98,housenumber,Boulevard Auguste Blanqui,75013,Paris,,75113
 75,"4, passage Geoffroy Didelot, 75017 Paris",48.88215,2.31743,0.90,housenumber,Passage Geffroy-Didelot,75017,Paris,,75117
@@ -2596,9 +2596,11 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"48, boulevard Sérurier, 75019 Paris",48.87864,2.40257,0.98,housenumber,Boulevard Sérurier,75019,Paris,,75119
 75,"49, rue du Faubourg Poissonnière, 75009 Paris",48.87435,2.34787,0.97,housenumber,Rue du Faubourg Poissonnière,75009,Paris,,75109
 75,"5 rue Lebouteux, 75017 Paris",48.88350,2.31628,0.97,housenumber,Rue Lebouteux,75017,Paris,,75117
+75,"5, cour de La Métairie, 75020 Paris",48.87357,2.38576,0.97,housenumber,Cour de la Métairie,75020,Paris,,75120
 75,"5, cour de la Métairie, 75020 Paris",48.87357,2.38576,0.97,housenumber,Cour de la Métairie,75020,Paris,,75120
 75,"5, place des Fêtes, 75019 Paris",48.87748,2.39313,0.97,housenumber,Place des Fêtes,75019,Paris,,75119
 75,"5, rue Charles Baudelaire, 75012 Paris",48.84970,2.37686,0.97,housenumber,Rue Charles Baudelaire,75012,Paris,,75112
+75,"5, rue Clauzel, 75009 Paris",48.87895,2.33930,0.97,housenumber,Rue Clauzel,75009,Paris,,75109
 75,"5, rue Delaître, 75020 Paris",48.86723,2.38743,0.97,housenumber,Rue Delaitre,75020,Paris,,75120
 75,"5, rue Jean-Sébastien Bach, 75013 Paris",48.83068,2.36536,0.97,housenumber,Rue Jean-Sébastien Bach,75013,Paris,,75113
 75,"5, rue des Beaux-Arts, 75006 Paris",48.85629,2.33595,0.97,housenumber,Rue des Beaux-Arts,75006,Paris,,75106
@@ -2717,22 +2719,17 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 75,"Site Fernand Widal, 200, rue du Faubourg Saint-Denis, 75010 Paris",48.88170,2.35848,0.98,housenumber,Rue du Faubourg Saint-Denis,75010,Paris,,75110
 75,"Site Hauteville, 24-26 rue d’Hauteville, 75010 Paris",48.87266,2.35027,0.89,housenumber,Rue d'Hauteville,75010,Paris,,75110
 75,"Site Henri Ey, 15, avenue de la Porte de Choisy, 1er étage, 75013 Paris",48.81864,2.36558,0.80,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
-75,"Site Henri Ey, 15, avenue de la Porte de Choisy, 3e étage, 75013 Paris",48.81864,2.36558,0.81,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
-75,"Site Henri Ey, 15, avenue de la Porte de Choisy, 4e étage, 75013 Paris",48.81864,2.36558,0.97,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
-75,"Site Henri Ey, 15, avenue de la Porte de Choisy, 5e étage, 75013 Paris",48.81864,2.36558,0.97,housenumber,Avenue de la Porte de Choisy,75013,Paris,,75113
 75,"Site Lariboisière, 2, rue Ambroise Paré, 75010 Paris",48.88190,2.35376,0.97,housenumber,Rue Ambroise Paré,75010,Paris,,75110
 75,"Site Levert, 27, rue Levert, 75020 Paris",48.87461,2.39155,0.98,housenumber,Rue Levert,75020,Paris,,75120
 75,"Site Saint-Louis, 1, avenue Claude Vellefaux, 75010 Paris",48.87291,2.36979,0.97,housenumber,Avenue Claude Vellefaux,75010,Paris,,75110
+75,"Site Sainte-Anne (Pavillon I), 1, rue Cabanis, 75014 Paris",48.83023,2.34045,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, 1, rue Cabanis, 75014 Paris",48.83023,2.34045,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, 1, rue Cabanis, Bâtiment F, 75014 Paris",48.83023,2.34045,0.69,housenumber,Rue Cabanis,75014,Paris,,75114
-75,"Site Sainte-Anne, 1, rue Cabanis, Bâtiment Jean Delay, 75014 Paris",48.83023,2.34045,0.56,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, 1, rue Cabanis, Bâtiment Levy Valensi, 75014 Paris",48.83023,2.34045,0.54,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, 1, rue Cabanis, Bâtiment Lévy-Valensi, 75014 Paris",48.83023,2.34045,0.54,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, 1, rue Cabanis, Pavillon Benjamin Ball, 2e étage, 75014 Paris",48.83023,2.34045,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
-75,"Site Sainte-Anne, 1, rue Cabanis, Pavillon E, 75014 Paris",48.83023,2.34045,0.69,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, 1, rue Cabanis, Pavillon F, 75014 Paris",48.83023,2.34045,0.69,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, 1, rue Cabanis, Pavillon H, 75014 Paris",48.83023,2.34045,0.69,housenumber,Rue Cabanis,75014,Paris,,75114
-75,"Site Sainte-Anne, 1, rue Cabanis, Pavillon I, 75014 Paris",48.83023,2.34045,0.69,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, 1, rue Cabanis, ou entrée par le 2, rue d’Alésia, 75014 Paris",48.82640,2.34137,0.48,housenumber,Rue d'Alésia,75014,Paris,,75114
 75,"Site Sainte-Anne, 7, rue Cabanis, 75014 Paris",48.83028,2.33792,0.97,housenumber,Rue Cabanis,75014,Paris,,75114
 75,"Site Sainte-Anne, 7, rue Cabanis, Bâtiment Jean Delay, 75014 Paris",48.83028,2.33792,0.56,housenumber,Rue Cabanis,75014,Paris,,75114

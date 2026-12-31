@@ -277,7 +277,7 @@
   },
   "ghu-paris-guide-2024": {
     "doc": "ghu-paris-guide-2024: transcribed_cmps.py (Paris, PDF, first) and ghu_parser.py (search aliases).",
-    "note": "Paris, GHU Paris « Guide des structures » (janvier 2024, 44 pages), also the source of the search aliases (ghu_parser.GHU_GUIDE is this entry). It lists the same CMPs as the 2021 Psycom guide, so its CMPs come first in place of the guide's ones (a newer dated source for the same data). Left out: the sectors whose CMP has a Santé.fr fiche, except 75G18, where both are kept: the guide gives 29 rue Saint-Didier the phone 01 45 65 61 23, the fiche 01 47 55 63 48. 75G27: 3-5 rue Lespagnol like FINESS, where the 2021 guide says 35 (same phone). The CMPs of 75G14-G16 keep the guide's site « CMP Centre Eugène Millon » (build_data.append_structures). The GHU website answers 403 to non-browser user agents (fetch_pdf sends a Firefox one) and sometimes cuts the response short (http.client.IncompleteRead after ~4 MB out of 4320720 bytes): retry, and compare the hash. An older Wayback snapshot (20261214113241) is such a cut file (3.9 MB); the pinned one has the full hash.",
+    "note": "Paris, GHU Paris « Guide des structures » (janvier 2024, 44 pages), also the source of the search aliases (ghu_parser.GHU_GUIDE is this entry). It lists the same CMPs as the 2021 Psycom guide, so its CMPs come first in place of the guide's ones (a newer dated source for the same data). Left out: the sectors whose CMP has a Santé.fr fiche, except 75G18, where both are kept: the guide gives 29 rue Saint-Didier the phone 01 45 65 61 23, the fiche 01 47 55 63 48. 75G27: 3-5 rue Lespagnol like FINESS, where the 2021 guide says 35 (same phone). The CMPs of 75G14-G16 keep the guide's site « CMP Centre Eugène Millon » (build_data.append_structures). The GHU website answers 403 to non-browser user agents (fetch_pdf sends a Firefox one) and sometimes cuts the response short (http.client.IncompleteRead after ~4 MB out of 4320720 bytes): retry, and compare the hash. An older Wayback snapshot (20261214113241) is such a cut file (3.9 MB); the pinned one has the full hash. The other units of each GHU sector (hospitalisation, HDJ, CATTP, AFT, mobile teams, postcure) are transcribed too, in place of the 2021 guide's lines (\"drops\": the guide's names differ), except those with a newer GHU page (75G03 CATTG Saint Jacques, 75G05-06 Henri Ey wards and CREHAPS, 75G13 HDJ Alésia, 75G20-21 CATTG Lebouteux, 75G23 Club 18, 75G25 La Comète, 75G27-28 AFT and ELIAHS 20, 75I09 HDJ Compoint, 75I11 Goubet and Henri Michaux). Also transcribed: the CMP Amsterdam of 75G05-06 and the 75G24 CMP at 18 rue Rémy de Gourmont (no Santé.fr fiche of their own), and the 2021 guide's 75G19 « CMP » at 17 rue d'Armaillé is dropped: this guide gives it to 75G20-21 (CMP Etoile). Dropped without a 2024 line: 75G05-06 « Site Hauteville » (this guide still puts the 75G06 ward at Hauteville, the August 2026 GHU page puts the sector's wards at Henri Ey). Kept from the 2021 guide because this one lacks them: 75G14-16 HJ Centre Eugène Millon, 75G17-18 Psydom, 75G19 CATTP Rochefort (printed without phone), 75G19 and 75G20-21 UIA, the ELIAHS 18 and 19, every 75G29 line (no 75G29 page). Pages with two sectors and units without a sector (75G03-04 foyer de postcure and AFT, 75G19 and 75G20-21 HDJs, 75G25-26 NineTeen) put them in both. Pavilion and floor details are in the row notes; the 75I06 CAREPCI and UPPEA keep the printed « 26 bd Paris Brune, 75014 » (the page glues « Paris3ème »).",
     "name": "« Guide des structures », GHU Paris psychiatrie et neurosciences, janvier 2024",
     "title": "GHU Paris, guide des structures",
     "edition": "janvier 2024",
@@ -286,7 +286,121 @@
     "pinned": "archive",
     "sha256": "0f9aed27a0e221f6ec2b2a4da7ea9f9392029f0360909f680de2478a5d19c0b8",
     "file": "Guide des structures GHU_2024.pdf",
-    "first": true
+    "first": true,
+    "drops": {
+      "75G03": [
+        "HJ",
+        "Unité d’hospitalisation"
+      ],
+      "75G04": [
+        "HJ",
+        "Unité d’hospitalisation"
+      ],
+      "75G05-06": [
+        "CMP",
+        "Site Hauteville"
+      ],
+      "75G07": [
+        "CATTP Denise Grey",
+        "Unité d’hospitalisation",
+        "AFT"
+      ],
+      "75G13": [
+        "Unité d’hospitalisation",
+        "Centre de réhabilitation et de rétablissement Équipe mobile de maintien à domicile (EMMAD) Institut Paris Brune",
+        "Centre de réhabilitation et de rétablissement Centre de jour Institut Paris Brune",
+        "Centre de réhabilitation et de rétablissement Unité de stabilisation (US) Foyer de postcure Institut Paris Brune"
+      ],
+      "75G14": [
+        "CATTP et HJ Centre de jour",
+        "Unités d’hospitalisation",
+        "Centre Eugène Millon Foyer de postcure",
+        "Équipe mobile d’intervention et de liaison intersectorielle (EMILI)"
+      ],
+      "75G15": [
+        "CATTP et HJ Centre de jour",
+        "Unités d’hospitalisation",
+        "Centre Eugène Millon Foyer de postcure",
+        "Équipe mobile d’intervention et de liaison intersectorielle (EMILI)"
+      ],
+      "75G16": [
+        "CATTP et HJ Centre de jour",
+        "Unités d’hospitalisation",
+        "Centre Eugène Millon Foyer de postcure",
+        "Équipe mobile d’intervention et de liaison intersectorielle (EMILI)"
+      ],
+      "75G17": [
+        "Unité de soins psycho-sociaux HJ Institut Paris Brune",
+        "Unité d’hospitalisation",
+        "AFT"
+      ],
+      "75G18": [
+        "Unité de soins psycho-sociaux HJ Institut Paris Brune",
+        "Unité d’hospitalisation",
+        "AFT"
+      ],
+      "75G19": [
+        "CMP",
+        "HJ",
+        "Unités d’hospitalisation"
+      ],
+      "75G20-21": [
+        "HJ",
+        "Unités d’hospitalisation (secteur 75G20)",
+        "Unités d’hospitalisation (secteur 75G21)",
+        "Foyer de postcure Lemercier"
+      ],
+      "75G22": [
+        "Unités d’hospitalisation (Enceinte de l’hôpital Bichat - Maison Blanche)"
+      ],
+      "75G23": [
+        "Unités d’hospitalisation (Enceinte de l’hôpital Bichat - Maison Blanche)"
+      ],
+      "75G24": [
+        "Unités d’hospitalisation (Enceinte de l’hôpital Bichat - Maison Blanche)"
+      ],
+      "75G25": [
+        "Équipe mobile de rétablissement et AFT du 19e arrondissement",
+        "Unités d’hospitalisation - Unité d’accueil intersectorielle",
+        "pour une durée inférieure à 24 heures."
+      ],
+      "75G26": [
+        "Équipe mobile de rétablissement et AFT du 19e arrondissement",
+        "Unités d’hospitalisation - Unité d’accueil intersectorielle",
+        "Unités d’hospitalisation"
+      ],
+      "75G27": [
+        "CAC Unité d’accueil thérapeutique intersectorielle",
+        "CATTP",
+        "Unités d’hospitalisation",
+        "Centre de postcure La Métairie"
+      ],
+      "75G28": [
+        "CAC Unité d’accueil thérapeutique intersectorielle",
+        "CATTP",
+        "Unités d’hospitalisation",
+        "Centre de postcure La Métairie"
+      ],
+      "75I03": [
+        "Unité mobile périnatalité et petite enfance (CATTP)",
+        "CATTP",
+        "Club thérapeutique Jardin de maternelle",
+        "Unité d’hospitalisation parents-bébés (UHPB) Hôpital Bichat",
+        "AFT et service de suite de l’AFT"
+      ],
+      "75I06": [
+        "CATTP petite et grande enfance",
+        "Groupe scolaire thérapeutique"
+      ],
+      "75I08": [
+        "CATTP Enfance"
+      ],
+      "75I11": [
+        "CATTP - Jardin thérapeutique",
+        "HJ La Pomme",
+        "AFT"
+      ]
+    }
   },
   "imm-psychiatrie-75i02": {
     "doc": "imm-psychiatrie-75i02: transcribed_cmps.py (Paris, web page, first).",
@@ -412,7 +526,7 @@
     "file": "ghu-cmp-lucien-sampaix-75g07-2025.html"
   },
   "ghu-aft-75g17-18": {
-    "note": "GHU page of the 75G17-18 family care unit (sitemap lastmod July 2021): 29 rue Saint Didier, 01 45 65 61 23. Same year as the 2021 Paris guide (1, rue Cabanis, 01 45 65 87 14), whose line stays shown with this page cited in a structure note.",
+    "note": "GHU page of the 75G17-18 family care unit (sitemap lastmod July 2021): 29 rue Saint Didier, 01 45 65 61 23. Older than the January 2024 GHU guide (1, rue Cabanis, 01 45 65 87 14, like the 2021 Paris guide), whose line stays shown with this page cited in a structure note.",
     "name": "Page « Accueil familial thérapeutique » (75G17-18, Paris), annuaire du GHU Paris psychiatrie et neurosciences, juillet 2021",
     "title": "GHU Paris, Accueil familial thérapeutique (75G17-18)",
     "edition": "juillet 2021",
@@ -492,6 +606,7 @@
     "first": true
   },
   "ghu-cespa-club-18-75g23": {
+    "note": "The CeSPA (centre de soins post-aigus) and CATTG Club 18 at 18 rue Rémy de Gourmont replace the 2021 guide's « Foyer de postcure » there (01 53 38 21 40), which the January 2024 GHU guide calls « Foyer de postcure et CATTP Club 18 »: one unit.",
     "name": "Page « CeSPA et CATTG Club 18 » (75G23, Paris), annuaire du GHU Paris psychiatrie et neurosciences, avril 2026",
     "title": "GHU Paris, CeSPA et CATTG Club 18 (75G23)",
     "edition": "avril 2026",
@@ -499,7 +614,12 @@
     "archive_pending": true,
     "sha256": "9b8e24e683c6fe163d7720ec08c1851c82e08da54156c19c842a5465ab35c64b",
     "file": "ghu-cespa-club-18-75g23-2026.html",
-    "first": true
+    "first": true,
+    "drops": {
+      "75G23": [
+        "Foyer de postcure"
+      ]
+    }
   },
   "ghu-hdj-frida-kahlo-75g27": {
     "name": "Page « Hôpital de jour Frida Kahlo » (75G27, 75G28, Paris), annuaire du GHU Paris psychiatrie et neurosciences, mars 2026",

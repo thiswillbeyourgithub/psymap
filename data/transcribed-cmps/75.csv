@@ -25,24 +25,143 @@ sante-fr-cmp-demours-75i09,0,75I09,CMP Demours,"15 Rue Pierre Demours, 75017 Par
 sante-fr-cmp-compoint-75i09,0,75I09,CMP Compoint,"20 Villa Compoint, 75017 Paris",01 42 29 45 45,"La page du GHU (avril 2026), plus ancienne, donne le 01 80 52 93 00."
 sante-fr-cmp-chomel-75i09-sud,0,75I09-Sud,CMP Chomel,"12 Rue Chomel, 75007 Paris",01 42 22 70 70,
 ghu-paris-guide-2024,22,75G04,CMP,"39, rue de Varenne, 75007 Paris",01 45 65 64 00,
+ghu-paris-guide-2024,22,75G03,"Hospitalisation, bâtiment Levy Valensi (1er étage)","1, rue Cabanis, 75014 Paris",01 45 65 84 19,"Le centre d’accueil et de crise « Ginette Amado » du pôle (CAC, pavillon F, ouvert 24 h/24) répond au 01 45 65 63 13."
+ghu-paris-guide-2024,22,75G04,"Hospitalisation, pavillons E et F","1, rue Cabanis, 75014 Paris",01 45 65 83 80,"Le centre d’accueil et de crise « Ginette Amado » du pôle (CAC, pavillon F, ouvert 24 h/24) répond au 01 45 65 63 13."
+ghu-paris-guide-2024,22,75G03,Hôpital de jour (HDJ),"12-14, cité Falguière, 75015 Paris",01 45 65 61 16,
+ghu-paris-guide-2024,22,75G03,Hôpital de jour (HDJ) intersectoriel 75G03-04,"39, rue de Varenne, 75007 Paris",01 45 65 64 50,
+ghu-paris-guide-2024,22,75G04,Hôpital de jour (HDJ) intersectoriel 75G03-04,"39, rue de Varenne, 75007 Paris",01 45 65 64 50,
+ghu-paris-guide-2024,22,75G03,Foyer de postcure,"8 bis, rue Caillaux, 75013 Paris",01 45 65 63 42,
+ghu-paris-guide-2024,22,75G04,Foyer de postcure,"8 bis, rue Caillaux, 75013 Paris",01 45 65 63 42,
+ghu-paris-guide-2024,22,75G03,Unité de gérontopsychiatrie,"24 A, rue des Fossés Saint-Jacques, 75005 Paris",01 45 65 62 80,
+ghu-paris-guide-2024,22,75G04,Équipe mobile psychiatrie du sujet âgé (EMPSA),"39, rue de Varenne, 75007 Paris",01 45 65 64 08,
+ghu-paris-guide-2024,22,75G03,Accueil familial thérapeutique (AFT) et appartements associatifs,"24 A, rue des Fossés Saint-Jacques, 75005 Paris",01 45 65 63 83,
+ghu-paris-guide-2024,22,75G04,Accueil familial thérapeutique (AFT) et appartements associatifs,"24 A, rue des Fossés Saint-Jacques, 75005 Paris",01 45 65 63 83,
+ghu-paris-guide-2024,23,75G05-06,CMP Amsterdam,"7, rue de Bucarest, 75008 Paris",01 48 78 05 21,
+ghu-paris-guide-2024,23,75G05-06,"Unité intersectorielle de soins intensifs (UISI), Hôpital Henri Ey","15, avenue de la Porte de Choisy, 75013 Paris",01 69 25 43 96,"Au 6e étage, transfert au 1er étage annoncé par le guide."
+ghu-paris-guide-2024,24,75G05-06,Centre d’accueil permanent (CAP) Hauteville,"24-26, rue d’Hauteville, 75010 Paris",01 40 22 13 02,
+ghu-paris-guide-2024,24,75G05-06,CATTP Les Cariatides d’Abbeville,"11, rue d’Abbeville, 75010 Paris",01 53 20 41 80,
+ghu-paris-guide-2024,24,75G05-06,Équipe mobile psychiatrie du sujet âgé (EMPSA) intersectorielle Hauteville,"24-26, rue d’Hauteville, 75010 Paris",01 40 22 13 57,
+ghu-paris-guide-2024,25,75G07,Hospitalisation Hauteville,"24-26, rue d’Hauteville, 75010 Paris",01 40 22 12 69,
+ghu-paris-guide-2024,25,75G07,Centre d’accueil permanent (CAP) Hauteville,"24-26, rue d’Hauteville, 75010 Paris",01 40 22 13 02,
+ghu-paris-guide-2024,25,75G07,"Centre « La Passerelle », hôpital de jour (HDJ) intersectoriel","21-23, rue Lucien Sampaix, 75010 Paris",01 56 41 80 62,
+ghu-paris-guide-2024,25,75G07,CATTP,"21-23, rue Lucien Sampaix, 75010 Paris",01 56 41 80 62,
+ghu-paris-guide-2024,25,75G07,Atelier thérapeutique,"21-23, rue Lucien Sampaix, 75010 Paris",01 56 41 80 62,
+ghu-paris-guide-2024,25,75G07,CATTP personnes âgées Denise Grey,"7-13, rue du Buisson Saint-Louis, 75010 Paris",01 42 06 43 78,
+ghu-paris-guide-2024,25,75G07,Équipe mobile psychiatrie du sujet âgé (EMPSA) intersectorielle Hauteville,"24-26, rue d’Hauteville, 75010 Paris",01 40 22 13 57,
+ghu-paris-guide-2024,25,75G07,Accueil familial thérapeutique (AFT) Hauteville,"24-26, rue d’Hauteville, 75010 Paris",01 40 22 13 04,
 ghu-paris-guide-2024,26,75G13,Centre Médico-Psychologique (CMP),"145 bis, rue d’Alésia, 75014 Paris",01 45 65 61 01,
+ghu-paris-guide-2024,26,75G13,"Hospitalisation, site Sainte-Anne","1, rue Cabanis, 75014 Paris",01 45 65 83 18,
+ghu-paris-guide-2024,26,75G13,CATTP,"145 bis, rue d’Alésia, 75014 Paris",01 45 65 61 00,
+ghu-paris-guide-2024,26,75G13,"Unité de stabilisation (USB) / Foyer postcure, Institut Paris Brune","26, boulevard Brune, 75014 Paris",01 80 52 67 11,"Centre de réhabilitation et de rétablissement, 5e et 6e étages."
+ghu-paris-guide-2024,26,75G13,"Centre de jour, Institut Paris Brune","26, boulevard Brune, 75014 Paris",01 80 52 67 26,"Centre de réhabilitation et de rétablissement, 4e étage."
+ghu-paris-guide-2024,26,75G13,"Unité passerelle pour adolescents et jeunes adultes (UPAJA), Institut Paris Brune","26, boulevard Brune, 75014 Paris",01 80 52 67 26,"Centre de réhabilitation et de rétablissement, 4e étage."
+ghu-paris-guide-2024,26,75G13,"Équipe mobile de maintien à domicile (EMMAD), Institut Paris Brune","26, boulevard Brune, 75014 Paris",01 80 52 67 26,"Centre de réhabilitation et de rétablissement, 4e étage."
 ghu-paris-guide-2024,27,75G14,CMP Vaugirard,"3-5, rue Eugène Millon, 75015 Paris",01 45 65 61 19,
 ghu-paris-guide-2024,27,75G15,CMP Grenelle,"3-5, rue Eugène Millon, 75015 Paris",01 45 65 61 21,
 ghu-paris-guide-2024,27,75G16,CMP Javel,"3-5, rue Eugène Millon, 75015 Paris",01 45 65 61 11,
+ghu-paris-guide-2024,27,75G14,"Hospitalisation, unité protégée (site Sainte-Anne)","1, rue Cabanis, 75014 Paris",01 45 65 97 98,
+ghu-paris-guide-2024,27,75G14,"Hospitalisation, unité secteur (site Sainte-Anne)","1, rue Cabanis, 75014 Paris",01 45 65 81 77,
+ghu-paris-guide-2024,27,75G14,"Hospitalisation, unité hospitalo-universitaire (site Sainte-Anne)","1, rue Cabanis, 75014 Paris",01 45 65 88 13,
+ghu-paris-guide-2024,27,75G14,"Hospitalisation, unité de semaine (site Sainte-Anne)","1, rue Cabanis, 75014 Paris",01 45 65 81 54,
+ghu-paris-guide-2024,27,75G15,"Hospitalisation, USI protégée (site Sainte-Anne)","1, rue Cabanis, 75014 Paris",01 45 65 85 94,
+ghu-paris-guide-2024,27,75G15,"Hospitalisation, unité ouverte (site Sainte-Anne)","1, rue Cabanis, 75014 Paris",01 45 65 84 49,
+ghu-paris-guide-2024,27,75G16,"Hospitalisation, unité protégée pavillon J (site Sainte-Anne)","1, rue Cabanis, 75014 Paris",01 45 65 80 99,
+ghu-paris-guide-2024,27,75G16,"Hospitalisation, unité ouverte pavillon K (site Sainte-Anne)","1, rue Cabanis, 75014 Paris",01 45 65 81 18,
+ghu-paris-guide-2024,27,75G14,Centre de jour polaire (HDJ et CATTP),"26, boulevard Brune, 75014 Paris",01 45 65 61 10,
+ghu-paris-guide-2024,27,75G15,Centre de jour polaire (HDJ et CATTP),"26, boulevard Brune, 75014 Paris",01 45 65 61 10,
+ghu-paris-guide-2024,27,75G16,Centre de jour polaire (HDJ et CATTP),"26, boulevard Brune, 75014 Paris",01 45 65 61 10,
+ghu-paris-guide-2024,27,75G14,Équipe mobile d’intervention et de liaison intersectorielle,"26, boulevard Brune, 75014 Paris",01 45 65 62 67,
+ghu-paris-guide-2024,27,75G15,Équipe mobile d’intervention et de liaison intersectorielle,"26, boulevard Brune, 75014 Paris",01 45 65 62 67,
+ghu-paris-guide-2024,27,75G16,Équipe mobile d’intervention et de liaison intersectorielle,"26, boulevard Brune, 75014 Paris",01 45 65 62 67,
+ghu-paris-guide-2024,27,75G14,"Policlinique 15ème (foyer postcure polaire), Centre Eugène Millon","3-5, rue Eugène Millon, 75015 Paris",01 45 65 61 20,
+ghu-paris-guide-2024,27,75G15,"Policlinique 15ème (foyer postcure polaire), Centre Eugène Millon","3-5, rue Eugène Millon, 75015 Paris",01 45 65 61 20,
+ghu-paris-guide-2024,27,75G16,"Policlinique 15ème (foyer postcure polaire), Centre Eugène Millon","3-5, rue Eugène Millon, 75015 Paris",01 45 65 61 20,
 ghu-paris-guide-2024,28,75G17,CMP,"2 bis, square Lamartine, 75016 Paris",01 45 65 61 06,
+ghu-paris-guide-2024,28,75G17,"Hospitalisation complète, bâtiment Benjamin Ball","1, rue Cabanis, 75014 Paris",01 45 65 80 75,
+ghu-paris-guide-2024,28,75G18,"Hospitalisation complète, bâtiment Benjamin Ball","1, rue Cabanis, 75014 Paris",01 45 65 80 75,
+ghu-paris-guide-2024,28,75G17,"Hôpital de semaine, bâtiment Pinel","1, rue Cabanis, 75014 Paris",01 45 65 87 78,
+ghu-paris-guide-2024,28,75G18,"Hôpital de semaine, bâtiment Pinel","1, rue Cabanis, 75014 Paris",01 45 65 87 78,
+ghu-paris-guide-2024,28,75G17,"Hôpital de jour (HDJ), Institut Paris Brune","26, boulevard Brune, 75014 Paris",01 45 65 61 18,
+ghu-paris-guide-2024,28,75G18,"Hôpital de jour (HDJ), Institut Paris Brune","26, boulevard Brune, 75014 Paris",01 45 65 61 18,
+ghu-paris-guide-2024,28,75G17,CATTP,"2 bis, square Lamartine, 75016 Paris",01 45 65 61 06,
+ghu-paris-guide-2024,28,75G18,CATTP,"29, rue Saint-Didier, 75016 Paris",01 45 65 61 23,
+ghu-paris-guide-2024,28,75G17,Accueil familial thérapeutique intersectoriel (AFT),"1, rue Cabanis, 75014 Paris",01 45 65 87 14,
+ghu-paris-guide-2024,28,75G18,Accueil familial thérapeutique intersectoriel (AFT),"1, rue Cabanis, 75014 Paris",01 45 65 87 14,
+ghu-paris-guide-2024,29,75G19,"Hospitalisation, Hôpital Henri Ey (3e étage)","15, avenue de la Porte de Choisy, 75013 Paris",01 69 25 44 00,
+ghu-paris-guide-2024,29,75G20-21,"Hospitalisation secteur 75G20, Hôpital Henri Ey (1er étage)","15, avenue de la Porte de Choisy, 75013 Paris",01 69 25 44 11,Le guide de 2021 place l’unité au 4e étage.
+ghu-paris-guide-2024,29,75G20-21,"Hospitalisation secteur 75G21, Hôpital Henri Ey (1er étage)","15, avenue de la Porte de Choisy, 75013 Paris",01 69 25 44 21,Le guide de 2021 place l’unité au 5e étage.
+ghu-paris-guide-2024,29,75G19,Hôpital de jour de réhabilitation psycho-sociale (HDJRPS 17),"28, rue Pouchet, 75017 Paris",01 53 06 37 57,
+ghu-paris-guide-2024,29,75G20-21,Hôpital de jour de réhabilitation psycho-sociale (HDJRPS 17),"28, rue Pouchet, 75017 Paris",01 53 06 37 57,
+ghu-paris-guide-2024,29,75G19,Hôpital de jour Armaillé,"17, rue Armaillé, 75017 Paris",01 56 68 70 13,"Le guide donne aussi le 01 56 68 70 22, seul numéro du guide de 2021."
+ghu-paris-guide-2024,29,75G20-21,Hôpital de jour Armaillé,"17, rue Armaillé, 75017 Paris",01 56 68 70 13,"Le guide donne aussi le 01 56 68 70 22, seul numéro du guide de 2021."
+ghu-paris-guide-2024,29,75G20-21,Foyer de postcure,"110, rue Lemercier, 75017 Paris",01 42 26 84 46,
 ghu-paris-guide-2024,30,75G22,CMP,"8, rue Jean Dollfus, 75018 Paris",01 42 28 83 63,
+ghu-paris-guide-2024,30,75G22,Hospitalisation (enceinte de l’hôpital Bichat - Maison Blanche),"4, avenue de la Porte de Saint-Ouen, 75018 Paris",01 53 11 12 72,
+ghu-paris-guide-2024,30,75G23,Hospitalisation (enceinte de l’hôpital Bichat - Maison Blanche),"4, avenue de la Porte de Saint-Ouen, 75018 Paris",01 53 11 12 63,
+ghu-paris-guide-2024,30,75G24,Hospitalisation (enceinte de l’hôpital Bichat - Maison Blanche),"4, avenue de la Porte de Saint-Ouen, 75018 Paris",01 53 11 12 84,
+ghu-paris-guide-2024,30,75G24,CMP,"18, rue Rémy de Gourmont, 75019 Paris",01 53 38 21 21,"Le guide de 2021 écrit 75018 ; la Base adresse nationale place le 18, rue Rémy de Gourmont dans le 19e (75019)."
+ghu-paris-guide-2024,30,75G22,CATTP,"8, rue Jean Dollfus, 75018 Paris",01 42 28 83 63,
+ghu-paris-guide-2024,30,75G23,CATTP,"258, rue Marcadet, 75018 Paris",01 42 63 38 00,Le guide de 2021 écrit « rue Mercadet ».
+ghu-paris-guide-2024,30,75G24,CATTP,"18, rue Rémy de Gourmont, 75019 Paris",01 53 38 21 30,"Le guide de 2021 écrit 75018 ; la Base adresse nationale place le 18, rue Rémy de Gourmont dans le 19e (75019)."
+ghu-paris-guide-2024,30,75G22,Centre de jour,"8, rue Jean Dollfus, 75018 Paris",01 42 28 83 63,
+ghu-paris-guide-2024,30,75G23,Consultations d’ethnopsychiatrie et de thérapie familiale,"258, rue Marcadet, 75018 Paris",01 42 59 83 40,
+ghu-paris-guide-2024,30,75G24,Consultations d’ethnopsychiatrie et de thérapie familiale,"18, rue Rémy de Gourmont, 75019 Paris",01 53 38 21 21,
+ghu-paris-guide-2024,31,75G25,Hospitalisation,"10-14, rue du Général Lasalle, 75019 Paris",01 80 96 55 00,
+ghu-paris-guide-2024,31,75G26,Hospitalisation,"10-14, rue du Général Lasalle, 75019 Paris",01 80 96 55 00,
+ghu-paris-guide-2024,31,75G25,Unité d’accueil intersectorielle (2 lits d’hospitalité),"10-14, rue du Général Lasalle, 75019 Paris",01 80 96 55 30,
+ghu-paris-guide-2024,31,75G26,Unité d’accueil intersectorielle (2 lits d’hospitalité),"10-14, rue du Général Lasalle, 75019 Paris",01 80 96 55 30,
+ghu-paris-guide-2024,31,75G26,CATTP,"32-38, allée Darius Milhaud, 75019 Paris",01 42 02 27 94,Le guide de 2021 écrit « allée Darius Mihaud ».
+ghu-paris-guide-2024,31,75G25,NineTeen,"14, rue de Thionville, 75019 Paris",06 31 76 75 87,
+ghu-paris-guide-2024,31,75G26,NineTeen,"14, rue de Thionville, 75019 Paris",06 31 76 75 87,
+ghu-paris-guide-2024,31,75G25,Équipe mobile de rétablissement et accueil familial thérapeutique (AFT) du 19e arrondissement,"10-14, rue du Général Lasalle, 75019 Paris",01 80 96 55 00,
+ghu-paris-guide-2024,31,75G26,Équipe mobile de rétablissement et accueil familial thérapeutique (AFT) du 19e arrondissement,"10-14, rue du Général Lasalle, 75019 Paris",01 80 96 55 00,
 ghu-paris-guide-2024,32,75G27,CMP,"3-5, rue Lespagnol, 75020 Paris",01 43 58 18 65,
+ghu-paris-guide-2024,32,75G27,Hospitalisation Avron,"129, rue d’Avron, 75020 Paris",01 44 64 34 62,
+ghu-paris-guide-2024,32,75G28,Hospitalisation Avron,"129, rue d’Avron, 75020 Paris",01 44 64 34 50,
+ghu-paris-guide-2024,32,75G27,CATTP intersectoriels,"14, rue des Tourelles, 75020 Paris",01 40 30 02 98,
+ghu-paris-guide-2024,32,75G28,CATTP intersectoriels,"14, rue des Tourelles, 75020 Paris",01 40 30 02 98,
+ghu-paris-guide-2024,32,75G27,Centre de postcure intersectoriel « La Métairie »,"5, cour de La Métairie, 75020 Paris",01 44 62 16 16,Rattaché au secteur 75G27.
+ghu-paris-guide-2024,32,75G28,Centre de postcure intersectoriel « La Métairie »,"5, cour de La Métairie, 75020 Paris",01 44 62 16 16,Rattaché au secteur 75G27.
+ghu-paris-guide-2024,32,75G27,"Unité d’accueil thérapeutique intersectorielle (UAT), Hôpital Avron","129, rue d’Avron, 75020 Paris",01 44 64 30 78,Rattachée au secteur 75G27. Le guide de 2021 donne le 01 44 64 34 50 (celui de l’hospitalisation du secteur 75G28) et le 01 44 64 34 65.
+ghu-paris-guide-2024,32,75G28,"Unité d’accueil thérapeutique intersectorielle (UAT), Hôpital Avron","129, rue d’Avron, 75020 Paris",01 44 64 30 78,Rattachée au secteur 75G27. Le guide de 2021 donne le 01 44 64 34 50 (celui de l’hospitalisation du secteur 75G28) et le 01 44 64 34 65.
+ghu-paris-guide-2024,32,75G28,Atelier thérapeutique Hubert Mignot,"12, rue des Hospitalières Saint-Gervais, 75004 Paris",01 48 87 04 22,
+ghu-paris-guide-2024,34,75I09-Sud,Hôpital de jour (HDJ),"164, rue de Grenelle, 75007 Paris",01 45 51 86 87,
+ghu-paris-guide-2024,34,75I09-Sud,CATTP,"164, rue de Grenelle, 75007 Paris",01 45 51 86 87,
 ghu-paris-guide-2024,35,75I03,Guidance infantile - CMP,"20, rue de la Tour d’Auvergne, 75009 Paris",01 42 81 25 50,
 ghu-paris-guide-2024,35,75I03,CMP Périnatalité et Petite Enfance,"20, rue de la Tour d’Auvergne, 75009 Paris",01 42 81 05 41,
 ghu-paris-guide-2024,35,75I03,Guidance infantile - CMP,"120, quai de Jemmapes, 75010 Paris",01 42 00 05 05,
 ghu-paris-guide-2024,35,75I03,CMP,"3, rue de Lisbonne, 75008 Paris",01 44 90 76 85,
+ghu-paris-guide-2024,35,75I03,"Unité d’hospitalisation parents-bébé (UHPB), service Bichat","4, avenue de la Porte de Saint-Ouen, 6ème étage, 75018 Paris",01 81 69 91 73,
+ghu-paris-guide-2024,35,75I03,CATTP Unité mobile périnatalité et petite enfance,"20, rue de la Tour d’Auvergne, 75009 Paris",01 42 81 03 30,
+ghu-paris-guide-2024,35,75I03,CATTP Unité mobile périnatalité et petite enfance,"120, quai de Jemmapes, 75010 Paris",01 42 00 05 05,
+ghu-paris-guide-2024,35,75I03,Club thérapeutique 3-7 ans - Jardin de maternelle,"20, rue de la Tour d’Auvergne, 75009 Paris",01 42 81 25 50,
+ghu-paris-guide-2024,35,75I03,"Espace de prévention, d’accueil et de soins pour adolescent(e)s","5, rue Clauzel, 75009 Paris",01 44 53 07 39,
+ghu-paris-guide-2024,35,75I03,AFT - Service de suite de l’accueil familial thérapeutique,"3, avenue Jean Jaurès, 93330 Neuilly-sur-Marne",01 49 44 33 04,
+ghu-paris-guide-2024,35,75I03,AFT - Service de suite de l’accueil familial thérapeutique,"20, rue de la Tour d’Auvergne, 75009 Paris",01 42 81 25 50,
 ghu-paris-guide-2024,36,75I06,CMP Unité Petite et Jeune Enfance (UPJE),"Institut Paris Brune, 26 boulevard Brune, 3ème étage, 75014 Paris",01 45 65 81 25,
 ghu-paris-guide-2024,36,75I06,CMP Corentin Grande Enfance,"Institut Paris Brune, 26 boulevard Brune, 3ème étage, 75014 Paris",01 45 65 61 15,
 ghu-paris-guide-2024,36,75I06,CMP Ridder Adolescents,"Institut Paris Brune, 26 boulevard Brune, 3ème étage, 75014 Paris",01 45 65 61 09,13-18 ans
+ghu-paris-guide-2024,36,75I06,"CATTP jeune enfance et enfance, intégration scolaire","Site Sainte-Anne (Pavillon I), 1, rue Cabanis, 75014 Paris",01 45 65 81 23,
+ghu-paris-guide-2024,36,75I06,Groupe scolaire thérapeutique (GST),"1, rue Cabanis, 75014 Paris",01 45 65 81 23,"Pavillon I du site Sainte-Anne, comme le CATTP."
+ghu-paris-guide-2024,36,75I06,Centre d’accompagnement recherche et évaluation de l’enfance et des parentalités complexes et internationales (CAREPCI),"26 bd Paris Brune, 75014",01 45 65 74 99,"Au 3e étage de l’Institut Paris Brune (26, boulevard Brune)."
+ghu-paris-guide-2024,36,75I06,Unité de psychopathologie de l’enfant et de l’adolescent (UPPEA),"26 bd Paris Brune, 75014",01 45 65 80 69,"Centre référent pour les troubles des apprentissages et du langage oral et écrit, au 3e étage de l’Institut Paris Brune (26, boulevard Brune)."
 ghu-paris-guide-2024,37,75I08,CMP,"6, rue Picot, 75016 Paris",01 45 65 61 05,
 ghu-paris-guide-2024,37,75I08,CMP,"11, rue du Général Niox, 75016 Paris",01 45 65 61 24,
+ghu-paris-guide-2024,37,75I08,"Hospitalisation, site Sainte-Anne (pavillon H)","1, rue Cabanis, Pavillon H, 75014 Paris",01 45 65 87 74,
+ghu-paris-guide-2024,37,75I08,Hôpital de jour (HDJ),"6, rue Picot, 75016 Paris",01 45 65 61 05,
+ghu-paris-guide-2024,37,75I08,Centre de jour pour les enfants avec trouble envahissant du développement,"26, boulevard Brune, 75014 Paris",01 40 44 39 32,
+ghu-paris-guide-2024,37,75I08,CATTP,"11, rue du Général Niox, 75016 Paris",01 45 65 61 24,"Le guide écrit « 11, avenue du Général Niox » pour le CATTP et « rue » pour le CMP de la même adresse (rue selon la Base adresse nationale)."
+ghu-paris-guide-2024,37,75I08,ATRAP - Accueil d’adolescents parisiens,"3/5 rue Lespagnol, 2ème étage, 75020 Paris",01 45 65 45 83,
+ghu-paris-guide-2024,37,75I08,Unité 10-15 (pavillon D),"1 rue Cabanis, 75014",01 80 52 67 48,Pavillon D du site Sainte-Anne.
+ghu-paris-guide-2024,38,75I09,Centre intersectoriel d’accueil pour adolescents (CIAPA),"56, rue du Simplon, 75018 Paris",01 45 65 63 70,
 ghu-paris-guide-2024,39,75I11,CMP,"45, rue Rébéval, 75019 Paris",01 42 49 06 07,
 ghu-paris-guide-2024,39,75I11,CMP,"114, avenue de Flandre, 75019 Paris",01 40 05 62 80,
+ghu-paris-guide-2024,39,75I11,CATTP Jardin d’enfants thérapeutique (moins de 6 ans),"114, avenue de Flandre, 75019 Paris",01 40 05 62 85,
+ghu-paris-guide-2024,39,75I11,Espace A+ - Centre Henri Michaux,"114, avenue de Flandre, 75019 Paris",01 40 05 62 86,
+ghu-paris-guide-2024,39,75I11,CATTP Club Solo,"10-12, rue de la Solidarité, 75019 Paris",01 48 03 28 65,
+ghu-paris-guide-2024,39,75I11,Antenne de direction et accueil familial thérapeutique (AFT),"36-42, rue de la Villette, 75019 Paris",01 42 02 20 77,
+ghu-paris-guide-2024,39,75I11,"Hôpital de jour « La Pomme » (HDJ), centre de pédopsychiatrie de 4 à 12 ans","4, rue Charles Lauth, 75018 Paris",01 40 37 50 99,
+ghu-paris-guide-2024,39,75I11,Centre intersectoriel d’accueil pour adolescents (CIAPA),"56, rue du Simplon, 75018 Paris",01 53 09 27 90,
 imm-psychiatrie-75i02,0,75I02,CMP de la Harpe,"45, rue de la Harpe, 75005 Paris",01 44 41 10 01,5e et 6e arrondissements
 asm13-cmp-paumelle-75g12,0,75G12,CMP Centre Philippe Paumelle,"11, rue Albert Bayet, 75013 Paris",01 40 77 44 00,
 sante-fr-cmp-enfants-robert-debre-75i12,0,75I12,CMP enfants Robert Debré,"15 Square des Cardeurs, 75020 Paris",01 43 79 63 55,
