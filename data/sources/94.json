@@ -239,8 +239,9 @@
     "title": "Santé.fr, hôpital de jour de psychiatrie 94G09",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-ch/villeneuve-saint-georges/chi-de-villeneuve-st-georges-chiv/hopital-de-jour-de-psychiatrie-94g09",
-    "archive_pending": true,
-    "sha256": "c186fe43aaa3620180028f1fa2fb7763873f568a0fe5d6e51dbbb6f65fc54361",
+    "archive": "https://web.archive.org/web/20261231034352id_/https://www.sante.fr/centre-hospitalier-ch/villeneuve-saint-georges/chi-de-villeneuve-st-georges-chiv/hopital-de-jour-de-psychiatrie-94g09",
+    "pinned": "archive",
+    "sha256": "2e4e8e4ea08daecf447f29d738239023fd4f96bda6fd8ffe7402ba5e9f299119",
     "file": "sante-fr-hdj-94g09-2026.html",
     "first": true
   },
