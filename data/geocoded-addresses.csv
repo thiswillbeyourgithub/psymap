@@ -836,7 +836,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 30,"1, rue Sainte-Anne, 30000 Nîmes",43.83436,4.35070,0.97,housenumber,Rue Sainte-Anne,30900,Nîmes,,30189
 30,"10 rue Pasteur, 30300 Beaucaire",43.80519,4.63892,0.96,housenumber,Rue Pasteur,30300,Beaucaire,,30032
 30,"10, rue Pasteur, 30300 Beaucaire",43.80519,4.63892,0.96,housenumber,Rue Pasteur,30300,Beaucaire,,30032
-30,"12, rue Farciennes, 30300 Beaucaire",43.81094,4.63630,0.74,housenumber,Avenue de Farciennes,30300,Beaucaire,,30032
+30,"12 r farciennes, 30300 Beaucaire",43.81094,4.63630,0.70,housenumber,Avenue de Farciennes,30300,Beaucaire,,30032
 30,"171 route de Sauve, 30900 Nîmes",43.83961,4.32098,0.98,housenumber,Route de Sauve,30900,Nîmes,,30189
 30,"190 rue du 19 Mars 1962, 30200 Bagnols-sur-Cèze",44.15445,4.62020,0.96,housenumber,Rue du 19 Mars 1962,30200,Bagnols-sur-Cèze,,30028
 30,22 Grand Rue Jean Moulin – 30100 ALES,44.12338,4.07347,0.97,housenumber,Grand Rue Jean Moulin,30100,Alès,,30007
@@ -857,14 +857,14 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 30,"79 La Figuière, 30140 Anduze",44.04417,3.98375,0.95,housenumber,La Figuière,30140,Anduze,,30010
 30,"79, chemin de la Figuiere, 30140 Anduze",44.04417,3.98375,0.70,housenumber,La Figuière,30140,Anduze,,30010
 30,"811 Avenue du Docteur Jean Goubert, 30100 Alès",44.14510,4.09553,0.97,housenumber,Avenue du Docteur Jean Goubert,30100,Alès,,30007
-30,"9 bis, rue de l'Ancien Pont, 30210 Remoulins",43.93826,4.55958,0.89,housenumber,Rue de l'Ancien Pont,30210,Remoulins,,30212
 30,"95 Rue du Professeur Claude Gateff, 30100 Alès",44.13020,4.11101,0.67,housenumber,Rue Claude Gateff,30100,Alès,,30007
+30,"9bis Rue de l’Ancien Pont, 30210 Remoulins",43.93826,4.55958,0.95,housenumber,Rue de l'Ancien Pont,30210,Remoulins,,30212
+30,"Avenue du Mont Aigoual, 34190 Ganges",43.93109,3.70688,0.95,street,Avenue du Mont Aigoual,34190,Ganges,,34111
 30,"Chemin du Paradis, 30700 Uzès",44.00808,4.41145,0.96,street,Chemin du Paradis,30700,Uzès,,30334
 30,"Clinique Psychiatrie, 585, chemin du Mas de Lauze, 30900 Nîmes",43.82886,4.31213,0.88,street,Chemin du Mas de Lauze,30900,Nîmes,,30189
 30,"Clinique Psychiatrie, Niveau 1, 585, chemin du Mas de Lauze, 30900 Nîmes",43.82886,4.31213,0.88,street,Chemin du Mas de Lauze,30900,Nîmes,,30189
 30,"Clinique Psychiatrie, Niveau 2, 585, chemin du Mas de Lauze, 30900 Nîmes",43.82886,4.31213,0.88,street,Chemin du Mas de Lauze,30900,Nîmes,,30189
-30,"Immeuble Alzon 2e étage, place des Cordeliers, 30700 Uzès",44.01291,4.41595,0.55,street,Place des Cordeliers,30700,Uzès,,30334
-30,"Maison des Services, avenue du Mont Aigoual, 34190 Ganges",43.93109,3.70688,0.95,street,Avenue du Mont Aigoual,34190,Ganges,,34111
+30,"Place des Cordeliers, 30700 Uzès",44.01291,4.41595,0.96,street,Place des Cordeliers,30700,Uzès,,30334
 30,"Route de Ganges, 30170 Saint-Hippolyte-du-Fort",43.96068,3.84527,0.96,street,Route de Ganges,30170,Saint-Hippolyte-du-Fort,,30263
 30,"Rue Hoche, 30000 Nîmes",43.84708,4.36741,0.97,street,Rue Hoche,30000,Nîmes,,30189
 30,"Rue Montaury, 30900 Nîmes",43.83400,4.34380,0.98,street,Rue Montaury,30900,Nîmes,,30189

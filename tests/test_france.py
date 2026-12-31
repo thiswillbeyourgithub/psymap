@@ -294,14 +294,14 @@ def test_marchant_cmps(france: dict) -> None:
 def test_grouped_cmps_cite_their_own_page(france: dict) -> None:
     """A sector cites the page of its first CMP; a CMP transcribed from
     another page cites that one ("g"), so the app links each CMP to its
-    own source: 30G07 cites the 2018 Unafam guide, its Ganges CMP the
-    December 2026 Santé.fr fiche confirming it, the Anduze one its
-    September 2026 fiche."""
+    own source: 30G07 cites the Santé.fr fiche of its Anduze CMP (so that
+    CMP carries no "g"), its Ganges and Le Vigan CMPs their own fiches."""
     s = france["sectors"]["30G07"]
-    assert s["g"] == "unafam-gard-guide"
+    assert s["g"] == "sante-fr-cmp-adulte-anduze-30g07"
     by_name = {x["n"]: x.get("g") for x in s["st"]}
-    assert by_name["CMP adulte de Ganges (CH Le Mas Careiron)"] == "sante-fr-cmp-adultes-ganges-30g07"
-    assert by_name["CMP adulte d'Anduze (CH Le Mas Careiron)"] == "sante-fr-cmp-adulte-anduze-30g07"
+    assert by_name["CMP adulte d'Anduze (CH Le Mas Careiron)"] is None
+    assert by_name["CMP adultes de Ganges"] == "sante-fr-cmp-adultes-ganges-30g07"
+    assert by_name["CMP adulte du Vigan (CH Le Mas Careiron)"] == "sante-fr-cmp-adulte-le-vigan"
     assert {x["g"] for v in france["sectors"].values() for x in v["st"] if "g" in x} <= set(france["guides"])
 
 

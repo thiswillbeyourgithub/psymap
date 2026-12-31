@@ -8,10 +8,6 @@ ch-ales-psychiatrie-adulte-2026,0,30G04,CMP Alès,22 Grand Rue Jean Moulin – 3
 ch-ales-psychiatrie-enfant-2026,0,30I02,CMPEA Alès,"95 Rue du Professeur Claude Gateff, 30100 Alès",04 66 78 78 92,"Psychiatrie de l'enfant et de l'adolescent du CH Alès-Cévennes (30I02, unité FINESS à la même adresse). Le livret d'accueil 2023 donne le 93 rue Claude Gateff."
 ch-ales-psychiatrie-enfant-2026,0,30I02,CMP Adolescents Alès,"34 B, avenue Jean Baptiste Dumas 30100 Alès",04 66 91 20 25,"Psychiatrie de l'enfant et de l'adolescent du CH Alès-Cévennes (30I02, unité FINESS à la même adresse). Pour les adolescents de plus de 13 ans scolarisés à Alès."
 ch-ales-livret-2023,25,30I02,CMPEA Les Mages (CH Alès-Cévennes),"chemin des Truquailles – 30960 LES MAGES",04 66 78 78 92,"Livret sans secteur ; Les Mages n'est couverte que par 30I02 (carte ANAP). Même numéro que le CMPEA d'Alès."
-unafam-gard-guide,18,30G05,CMP adulte d'Uzès (CH Le Mas Careiron),"Immeuble Alzon 2e étage, place des Cordeliers, 30700 Uzès",04 66 74 70 18,Guide sans secteur ; code du secteur de la commune (carte ANAP).
-unafam-gard-guide,18,30G05,CMP adulte de Beaucaire (CH Le Mas Careiron),"12, rue Farciennes, 30300 Beaucaire",04 66 74 70 20,Guide sans secteur ; code du secteur de la commune (carte ANAP).
-unafam-gard-guide,18,30G05,CMP adulte de Remoulins (CH Le Mas Careiron),"9 bis, rue de l'Ancien Pont, 30210 Remoulins",04 66 74 70 15,Guide sans secteur ; code du secteur de la commune (carte ANAP).
-unafam-gard-guide,18,30G07,CMP adulte de Ganges (CH Le Mas Careiron),"Maison des Services, avenue du Mont Aigoual, 34190 Ganges",04 67 73 86 43,"Guide sans secteur ; Ganges est dans l'Hérault, secteur 30G07 d'après FINESS."
 sante-fr-cmp-adulte-anduze-30g07,0,30G07,CMP adulte d'Anduze (CH Le Mas Careiron),"79 La Figuière, 30140 Anduze",04 66 74 62 55,FINESS donne le 04 66 61 70 67.
 sante-fr-cmp-adulte-le-vigan,0,30G07,CMP adulte du Vigan (CH Le Mas Careiron),"29 Avenue Emmanuel d'Alzon, 30120 Le Vigan",04 66 74 62 58,Fiche sans code ; 30G07 d'après la fiche Santé.fr du CATTP au même endroit et FINESS.
 chu-nimes-psychiatrie-enfant,0,30I03,CMPEA Unité Ouest de Montaury (CHU de Nîmes),"Rue Montaury, 30900 Nîmes",04 66 68 75 20,4-16 ans. Page sans secteur ; Nîmes n'est couverte que par 30I03 (carte ANAP).
@@ -23,8 +19,8 @@ cigalieres-cmpea-le-bosquet,0,30I03,CMPEA Le Bosquet (Cigalières),"171 route de
 sante-fr-cmp-adultes-bagnols-sur-ceze-30g06,0,30G06,CMP adultes de Bagnols-sur-Cèze,"1 Rue de la Citadelle, 30200 Bagnols-sur-Cèze",04 66 74 62 47,
 sante-fr-cmp-adulte-beaucaire-30g05,0,30G05,CMP adulte de Beaucaire,"12 r farciennes, 30300 Beaucaire",04 66 74 70 20,
 sante-fr-cmp-adultes-remoulins-30g05,0,30G05,CMP adultes de Remoulins,"9bis Rue de l’Ancien Pont, 30210 Remoulins",04 66 74 70 15,
-sante-fr-cmp-adultes-uzes-30g05,0,30G05,CMP adultes d'Uzès,"Place des Cordeliers, 30700 Uzès",04 66 74 70 18,
-sante-fr-cmp-adultes-ganges-30g07,0,30G07,CMP adultes de Ganges,"Avenue du Mont Aigoual, 34190 Ganges",04 67 73 86 43,
+sante-fr-cmp-adultes-uzes-30g05,0,30G05,CMP adultes d'Uzès,"Place des Cordeliers, 30700 Uzès",04 66 74 70 18,Le guide UNAFAM du Gard (2018) précise « Immeuble Alzon 2e étage ».
+sante-fr-cmp-adultes-ganges-30g07,0,30G07,CMP adultes de Ganges,"Avenue du Mont Aigoual, 34190 Ganges",04 67 73 86 43,Le guide UNAFAM du Gard (2018) précise « Maison des Services ».
 sante-fr-cmp-adulte-st-hippolyte-du-fort-30g07,0,30G07,CMP adulte de Saint-Hippolyte-du-Fort,"Route de Ganges, 30170 Saint-Hippolyte-du-Fort",04 66 74 70 16,
 sante-fr-mas-careiron-cmpea-uzes-30i01,0,30I01,CMPEA Uzès (CH Le Mas Careiron),"Chemin du Paradis, 30700 Uzès",04 66 74 62 51,"3-16 ans. Fiche codée 30i03 : numérotation du Mas Careiron, dont l'ANAP nomme le secteur 30I01 (communes d'Uzès, Bagnols, Beaucaire). Second numéro de la fiche : 04 66 62 69 00 ; FINESS : 04 66 22 21 36."
 sante-fr-mas-careiron-cmpea-bagnols-sur-ceze-30i01,0,30I01,CMPEA Bagnols-sur-Cèze (CH Le Mas Careiron),"190 rue du 19 Mars 1962, 30200 Bagnols-sur-Cèze",04 66 74 70 22,"3-16 ans. Fiche codée 30i03 : numérotation du Mas Careiron, dont l'ANAP nomme le secteur 30I01 (communes d'Uzès, Bagnols, Beaucaire). FINESS : 04 66 89 49 80."
