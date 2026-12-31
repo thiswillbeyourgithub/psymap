@@ -52,7 +52,8 @@ STRUCTURE_NOTES_FILE : Path
     Versioned table of the notes on a structure of a Psycom guide or of the
     F2RSM annuaire that an older or same-dated official page gives another
     address or phone, or whose phones a newer page giving only phones
-    replaces (sector_assembly.read_structure_notes), keyed by sector code,
+    replaces, or phones reported by someone working there
+    (sector_assembly.read_structure_notes), keyed by sector code,
     name and, for one of several structures of that name, address.
 SOURCES_DIR : Path
     Versioned directory of the downloaded documents other than the Psycom

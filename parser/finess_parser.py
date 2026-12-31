@@ -696,7 +696,14 @@ def read_finess(path: Path) -> list[dict[str, str]]:
 SECTOR_CODE = r"(\d{2}|2[AB])[GI]\d{2}"
 
 
-def read_note_table(path: Path, key_fields: tuple[str, ...], optional: tuple[str, ...] = ()) -> dict[tuple[str, ...], dict[str, str]]:
+# The evidence_url of a note whose value was reported to the maintainer by
+# someone working at the structure, with no public page to cite: accepted
+# only where read_note_table is told so (sector_assembly.read_structure_notes,
+# for phones), the note saying who reported it and when.
+REPORTED = "signalement"
+
+
+def read_note_table(path: Path, key_fields: tuple[str, ...], optional: tuple[str, ...] = (), reported: bool = False) -> dict[tuple[str, ...], dict[str, str]]:
     """
     The rows of a hand-written note table, each a note on one displayed
     structure with the official page behind it: data/finess-notes.csv
@@ -713,6 +720,9 @@ def read_note_table(path: Path, key_fields: tuple[str, ...], optional: tuple[str
     optional : tuple[str, ...]
         Columns ending the key that may be empty, e.g. ``("address",)`` to
         tell apart structures of one name only when needed.
+    reported : bool
+        Whether REPORTED (« signalement ») is accepted in place of an
+        evidence_url.
 
     Returns
     -------
@@ -726,7 +736,8 @@ def read_note_table(path: Path, key_fields: tuple[str, ...], optional: tuple[str
     ------
     ValueError
         On a key listed twice, an empty key field, a malformed sector code,
-        an empty note or an evidence_url that is not http(s).
+        an empty note or an evidence_url that is not http(s) (nor REPORTED,
+        when accepted).
     """
     out: dict[tuple[str, ...], dict[str, str]] = {}
     with path.open(newline="", encoding="utf-8") as f:
@@ -736,7 +747,7 @@ def read_note_table(path: Path, key_fields: tuple[str, ...], optional: tuple[str
                 raise ValueError(f"{path.name}: {key} listed twice")
             if not all(r[k].strip() for k in key_fields) or not re.fullmatch(SECTOR_CODE, r["code"]):
                 raise ValueError(f"{path.name}: {key} needs every key field and a sector code like 64I03")
-            if not r["note"].strip() or not r["evidence_url"].startswith(("https://", "http://")):
+            if not r["note"].strip() or not (r["evidence_url"].startswith(("https://", "http://")) or reported and r["evidence_url"] == REPORTED):
                 raise ValueError(f"{path.name}: {key} needs a note and an http(s) evidence_url")
             out[key] = {**r, "note": r["note"].strip()}
     return out

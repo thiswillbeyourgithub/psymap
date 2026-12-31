@@ -14,7 +14,7 @@ import pytest
 
 import finess_parser
 import sector_assembly
-from finess_parser import attach, read_notes, same_structure, unmatched_notes
+from finess_parser import REPORTED, attach, read_notes, same_structure, unmatched_notes
 from hdf_parser import Cmp
 from pdf_sources import PDF_SOURCES
 from paths import FINESS_FILE, FINESS_NOTES_FILE, STRUCTURE_NOTES_FILE
@@ -339,6 +339,8 @@ def test_no_c1_characters() -> None:
         ["640019303,64I03, ,https://x"],
         ["640019303,64I03,a,www.x.fr"],
         [" ,64I03,a,https://x"],
+        # a direct report is only for the phones of data/structure-notes.csv
+        ["640019303,64I03,a,signalement"],
     ],
 )
 def test_read_notes_refuses(tmp_path: Path, rows: list[str]) -> None:
@@ -377,6 +379,9 @@ def test_built_finess_notes_shown(data: dict, france: dict) -> None:
         # url of one source entry (here none)
         ["60G02,CMP,,0123,a,https://x"],
         ["60G02,CMP,,01 23 45 67 89,a,https://x"],
+        # a direct report gives phones, never a note alone
+        ["60G02,CMP,,,a,signalement"],
+        ["60G02,CMP,,01 23 45 67 89,a,Signalement"],
     ],
 )
 def test_read_structure_notes_refuses(tmp_path: Path, rows: list[str]) -> None:
@@ -386,9 +391,19 @@ def test_read_structure_notes_refuses(tmp_path: Path, rows: list[str]) -> None:
         read_structure_notes(path)
 
 
+def test_read_structure_notes_reported(tmp_path: Path) -> None:
+    """Phones reported by someone working at the structure, with no public
+    page (75G14 closed unit of Sainte-Anne), have the evidence_url
+    « signalement »: no source key, so the structure keeps citing its own."""
+    path = tmp_path / "notes.csv"
+    path.write_text("code,name,address,phones,note,evidence_url\n75G14,Unité,,01 45 65 88 66,Numéro signalé par un soignant.,signalement\n", encoding="utf-8")
+    assert read_structure_notes(path) == {("75G14", "Unité", ""): {"note": "Numéro signalé par un soignant.", "phones": ["01 45 65 88 66"], "source": ""}}
+
+
 def test_structure_notes_cite_sources() -> None:
-    """Every evidence_url of data/structure-notes.csv is the url of a source entry (data/sources)."""
-    urls = {s.get("url") for s in PDF_SOURCES.values()}
+    """Every evidence_url of data/structure-notes.csv is the url of a source
+    entry (data/sources), or « signalement » for reported phones."""
+    urls = {s.get("url") for s in PDF_SOURCES.values()} | {REPORTED}
     with STRUCTURE_NOTES_FILE.open(encoding="utf-8", newline="") as f:
         assert [r["evidence_url"] for r in csv.DictReader(f) if r["evidence_url"] not in urls] == []
 
@@ -412,7 +427,7 @@ def test_built_structure_phones_replaced(data: dict, france: dict) -> None:
     """A row of data/structure-notes.csv with phones (77G09 CATTG Coulommiers:
     01 64 65 38 74 from the GHEF page) replaces the phones of its structure
     and of its copies in other sectors and units (same identity "k"), which
-    then cite the page."""
+    then cite the page (reported phones: their own source stays)."""
     sectors = {**data["sectors"], **france["sectors"]}
     every = [s for sector in sectors.values() for s in sector["st"]] + [s for u in data["units"] + france["units"] for s in u["st"]]
     wrong = []
@@ -420,5 +435,5 @@ def test_built_structure_phones_replaced(data: dict, france: dict) -> None:
         if row["phones"]:
             (named,) = [s for s in sectors[code]["st"] if s["n"] == name and address in ("", s["a"])]
             copies = [s for s in every if s is named or ("k" in named and s.get("k") == named["k"])]
-            wrong += [f"{code} {s['n']} {s['p']} {s.get('g')}" for s in copies if (s["p"], s.get("g")) != (row["phones"], row["source"])]
+            wrong += [f"{code} {s['n']} {s['p']} {s.get('g')}" for s in copies if (s["p"], s.get("g") if row["source"] else "") != (row["phones"], row["source"])]
     assert wrong == []
