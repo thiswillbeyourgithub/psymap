@@ -1,7 +1,7 @@
 {
   "chu-nantes-psychiatrie-secteur-1": {
     "doc": "chu-nantes-*: transcribed_cmps.py (Loire-Atlantique, web pages).",
-    "note": "Loire-Atlantique, CHU de Nantes. Its sectors are numbered 1 to 5, not coded: sector 1 (Saint-Herblain, Indre, Couëron) is 44G01 on the ANAP map (which puts Couëron in 44G02), and the towns of sector 2 are those of 44G03 and 44G04 together. The CMP Jules Verne page sends sectors 1, 4 and 5 (with Orvault and Couëron) to CMP Beaumanoir, so 44G02 (Orvault, Couëron, part of Nantes) gets it too. 44G05 and 44G06 (Nantes only) are left out: nothing says which of sectors 3 to 5 each one is.",
+    "note": "Loire-Atlantique, CHU de Nantes. Its sectors are numbered 1 to 5, not coded: sector 1 (Saint-Herblain, Indre, Couëron) is 44G01 on the ANAP map (which puts Couëron in 44G02), and the towns of sector 2 are those of 44G03 and 44G04 together. The CMP Jules Verne page sends sectors 1, 4 and 5 (with Orvault and Couëron) to CMP Beaumanoir, so 44G02 (Orvault, Couëron, part of Nantes) gets it too. 44G05 and 44G06, the two ANAP codes made of Nantes alone, match by the same commune rule sectors 4 and 5, the only ones inside Nantes on the CHU map of September 2019 (sector 3 also takes Sainte-Luce-sur-Loire): both go to CMP Beaumanoir, so which code is which does not matter.",
     "name": "Page « Psychiatrie adulte - Secteur 1 », site du CHU de Nantes, décembre 2026",
     "title": "CHU de Nantes, psychiatrie secteur 1",
     "edition": "décembre 2026",
@@ -31,6 +31,26 @@
     "pinned": "archive",
     "sha256": "b5031138329d04106358838b74601b15a749dbef4189f939e493dfc359d08131",
     "file": "chu-nantes-cmp-jules-verne-2026.html"
+  },
+  "chu-nantes-cmp-beaumanoir": {
+    "note": "The CMP page of sectors 1, 4 and 5 (Couëron, Indre, Orvault-ville, Saint-Herblain, Nantes centre-ville, Nantes Nord), undated: rows of 44G05 and 44G06.",
+    "name": "Page « Psychiatrie secteurs 1, 4 et 5 - Centre médico-psychologique Beaumanoir (CMP) », site du CHU de Nantes, consultée en décembre 2026",
+    "title": "CHU de Nantes, CMP Beaumanoir",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.chu-nantes.fr/psychiatrie-secteurs-1-4-et-5-centre-medico-psychologique-beaumanoir-cmp",
+    "archive_pending": true,
+    "sha256": "a3da983d454b86fc3149995e5b0c8ef88c52bcfa756f2a50e8919293a180edcf",
+    "file": "chu-nantes-cmp-beaumanoir-2026.html"
+  },
+  "chu-nantes-sectorisation-adulte-2019": {
+    "note": "Map of the five adult sectors of the CHU, linked from its page « Identifier votre secteur » (https://www.chu-nantes.fr/identifier-votre-secteur): sectors 4 (north and north-west) and 5 (west and south-west) lie inside Nantes alone, sector 3 (east) also takes Sainte-Luce-sur-Loire. Evidence for the 44G05 and 44G06 rows, no row of its own.",
+    "name": "Carte « Sectorisation de la psychiatrie, CHU de Nantes, filière adulte », mise à jour en septembre 2019",
+    "title": "CHU de Nantes, carte des secteurs adultes",
+    "edition": "septembre 2019",
+    "url": "https://www.chu-nantes.fr/medias/fichier/sectorisation-psychiatrie-adulte_1770629005238-pdf?ID_FICHE=44909&INLINE=FALSE",
+    "archive_pending": true,
+    "sha256": "2b8a37e045c101309fbbf89a841e96a0b59ce594909fc2b8469b6c9905eecadb",
+    "file": "chu-nantes-sectorisation-adulte-2019.pdf"
   },
   "guide-sante-mentale-nantes-metropole-2026": {
     "name": "« Le guide santé mentale », Nantes Métropole, mars 2026",
