@@ -454,6 +454,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 14,"la  Haute Folie, 14200 Hérouville-Saint-Clair",49.19939,-0.34103,0.96,street,La Haute Folie,14200,Hérouville-Saint-Clair,,14327
 14,"rue d'Argouges, 14400 Bayeux",49.28744,-0.70791,0.96,street,Rue d'Argouges,14400,Bayeux,,14047
 14,"rue de Canteloup, 14600 Honfleur",49.40831,0.24664,0.77,locality,,14600,Honfleur,,14333
+15,"1 Rue du Docteur Lionnet, 15100 Saint-Flour",45.03357,3.08449,0.96,housenumber,Rue du Docteur Lionnet,15100,Saint-Flour,,15187
 15,"1, rue du Docteur Lionnet, 15100 Saint-Flour",45.03357,3.08449,0.96,housenumber,Rue du Docteur Lionnet,15100,Saint-Flour,,15187
 15,27 place de l’Europe – 15600 MAURS,44.71304,2.19886,0.95,housenumber,Place de l’Europe,15600,Maurs,,15122
 15,"34 Rue Sorel, 15100 Saint-Flour",45.03444,3.09226,0.96,housenumber,Rue Sorel,15100,Saint-Flour,,15187
