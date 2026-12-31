@@ -136,5 +136,16 @@
     "sha256": "6c95544f07a09f8b969cd844995d8941477878ab7102a63cf8810913ae8707c5",
     "file": "chssm-pedopsychiatrie-77i03-2026.html",
     "first": true
+  },
+  "provins-sante-mentale-extra-77g08": {
+    "note": "Outpatient mental health page of the CH Léon Binet, Provins (schema.org dateModified 2026-08-20, no Wayback capture), newer than 2025 Paris-region guide. Hospital's one adult sector is 77G08: its pole flyer « 20 ans d'évolution » (September 2024, https://www.ch-provins.fr/app/uploads/2025/01/Flyer-20-ans-pole-psy.pdf) writes « secteur 77G08 » for the Provins CMP. Only its CMP has an address (4, rue Christophe Opoix, same phone as guide), confirming guide line. Day hospital, CATTP, rehabilitation unit, therapeutic flats and mobile team for older adults come with phones only: guide lines of the day hospital and CATTG stay, as do hospitalisation lines (inpatient page does not write sector).",
+    "name": "Page « Santé mentale extra-hospitalière », Centre hospitalier Léon Binet (Provins), mise à jour en août 2026",
+    "title": "CH Léon Binet (Provins), santé mentale extra-hospitalière (77G08)",
+    "edition": "août 2026",
+    "url": "https://www.ch-provins.fr/services/sante-mentale-extra-hospitaliere/",
+    "archive_pending": true,
+    "sha256": "0d7f67ce5fb655fa337200e30ac6e0a2d70005a582ca398f3b98f0ecbe258269",
+    "file": "provins-sante-mentale-extra-77g08-2026.html",
+    "first": true
   }
 }
