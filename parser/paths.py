@@ -34,6 +34,10 @@ BAN_STREETS_FILE : Path
     Île-de-France departments with its commune, for the completion and
     suggestions of the search (ban_streets.py, written by `build_data.py
     fetch-ban`).
+GHU_FILE : Path
+    Versioned polygons of the adult sectors of the Paris arrondissements
+    that follow the map of the GHU Paris rather than the street index
+    (ghu_map.py, written by `build_data.py ghu-map`).
 GEOCODE_FILE : Path
     Versioned table of the addresses of the structures with their GPS
     position from the BAN geocoder (geocode.py, written by `build_data.py
@@ -161,6 +165,7 @@ ANAP_MOVES_FILE = ROOT / "data" / "anap-insee-moves.csv"
 ANAP_RESTORED_FILE = ROOT / "data" / "anap-insee-restored.csv"
 BAN_FILE = ROOT / "data" / "ban-voies.csv"
 BAN_STREETS_FILE = ROOT / "data" / "ban-voies-idf.csv"
+GHU_FILE = ROOT / "data" / "ghu-secteurs.csv"
 GEOCODE_FILE = ROOT / "data" / "geocoded-addresses.csv"
 GEOCODE_OVERRIDES_FILE = ROOT / "data" / "geocode-overrides.csv"
 FINESS_FILE = ROOT / "data" / "finess-cmp.csv"

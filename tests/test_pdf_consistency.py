@@ -37,8 +37,16 @@ from sector_parser import extract_phones, is_section_end, page_lines  # noqa: E4
 def rows_per_page(data: dict) -> collections.Counter:
     """Counter({(dept, pdf page): street + commune index rows})."""
     out: collections.Counter = collections.Counter()
+    # The pieces of a guide row split by the GHU Paris map (ghu_map.py,
+    # "q": the guide's qualifier) count as that one row.
+    split = set()
     for s in data["streets"]:
-        out[(data["communes"][s[1]]["d"], s[6])] += 1
+        key = (data["communes"][s[1]]["d"], s[6])
+        if len(s) > 7 and "q" in s[7]:
+            if (key, s[0], s[7]["q"]) in split:
+                continue
+            split.add((key, s[0], s[7]["q"]))
+        out[key] += 1
     for c in data["communes"]:
         if "g" in c:
             continue

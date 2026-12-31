@@ -11,7 +11,7 @@ import hashlib
 import gzip
 import csv
 
-from ban import BAN_SOURCE, MAX_SECTORS, Voie, approx_voies, ban_key, in_ranges, match_label, read_ban_csv
+from ban import BAN_SOURCE, MAX_SECTORS, Voie, approx_voies, in_ranges, match_label, read_ban_csv, voies_by_words
 from ban_streets import read_streets, street_names, streets_jsonl, write_streets
 from paths import BAN_FILE, BAN_STREETS_FILE
 
@@ -28,10 +28,7 @@ def write_ban_file(path, rows: list[list[str]]) -> None:
 
 def by_core(voies: list[Voie]) -> dict:
     """Streets by significant words, as approx_voies gives match_label."""
-    out: dict = {}
-    for v in voies:
-        out.setdefault(ban_key(v.name)[1], []).append(v)
-    return out
+    return voies_by_words(voies, place=lambda _: "").get("", {})
 
 
 def test_match_label_reads_the_type_last():

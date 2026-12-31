@@ -63,7 +63,7 @@ def _records(data: dict) -> Iterator[dict]:
         yield {"t": "commune", **commune}
     for street in data["streets"]:
         # Streets stay arrays (about 7000 of them, mostly Paris): repeating
-        # their 7 keys on every line would double the file size.
+        # their 7 or 8 keys on every line would double the file size.
         yield {"t": "street", "r": street}
     # .get: a data dict built by a test may have no voies nor issues.
     for voie in data.get("voies", []):

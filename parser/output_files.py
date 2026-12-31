@@ -98,6 +98,8 @@ def split_files(
     # The approximate streets cite the BAN (all in Paris and the 93).
     if voies:
         local_guides.add("ban")
+    # The street rows whose adult sector comes from a map (ghu_map.py).
+    local_guides |= {s[7]["g"] for s in streets if len(s) > 7}
     france_guides |= {key for i in france_issues for key, *_ in i["src"]}
     # And the documents confirming communes of the map (commune_checks.py).
     for e in cited:

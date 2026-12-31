@@ -410,6 +410,23 @@ test("caps lifted by the Afficher tout button (cap = Infinity in app.js)", () =>
   assert.equal(sAll.more, 0);
 });
 
+// The adult sectors of the Paris 17e come from the GHU Paris map
+// (parser/ghu_map.py), with a note where the 2021 guide said otherwise.
+test("Paris 17e: the adult sector follows the GHU map, the guide's one in a note", () => {
+  for (const q of ["1 boulevard berthier 75017", "1 bd berthier paris 17"]) {
+    const r = first(q).best[0];
+    assert.deepEqual([r.label, r.adult, r.child, r.g, r.note], ["Berthier bd", "75G19", "75I09", "ghu-carte-secteurs", "Le guide Psycom 2021 donnait 75G20-21."], q);
+  }
+  // Same sector on the map as in the guide: no note.
+  const b = first("10 rue brochant 75017").best[0];
+  assert.deepEqual([b.adult, b.g, b.note], ["75G20-21", "ghu-carte-secteurs", undefined]);
+  // A row the map cuts in two: number 63 is in 75G19, 101 in 75G20-21.
+  assert.equal(first("63 rue cardinet 75017").best[0].adult, "75G19");
+  assert.equal(first("101 rue cardinet 75017").best[0].adult, "75G20-21");
+  // Elsewhere in Paris the guide stays the only source.
+  assert.equal(first("rue de rivoli 75001").best[0].g, undefined);
+});
+
 // Streets missing from the street indexes but known to the Base Adresse
 // Nationale (parser/ban.py, search.js approxVoies).
 test("a street missing from the index gets the sector of its nearest indexed street, flagged approximate", () => {

@@ -49,9 +49,12 @@ const ORDINAL_RE = /^(\d{1,2})(?:e|er|eme|ieme)$/;
  */
 export function buildIndex(data) {
   const streets = data.streets.map((s, i) => {
-    const [label, commune, qualifier, ranges, adult, child, page] = s;
+    // The 8th element: the source of the adult sector when it is not the
+    // index (the GHU Paris map, parser/ghu_map.py), with the guide's sector
+    // in its note when they differ.
+    const [label, commune, qualifier, ranges, adult, child, page, extra = {}] = s;
     return {
-      i, label, commune, qualifier, ranges, adult, child, page,
+      i, label, commune, qualifier, ranges, adult, child, page, g: extra.g, note: extra.n,
       key: streetParts(norm(label).split(" "), false),
     };
   });

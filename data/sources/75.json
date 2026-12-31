@@ -900,5 +900,34 @@
         "Unités d’hospitalisation"
       ]
     }
+  },
+  "ghu-carte-secteurs": {
+    "doc": "ghu-carte-secteurs, ghu-carte-secteur-105, ghu-carte-secteur-104: ghu_map.py (the Paris arrondissements of ghu_map.APPLIED follow this map rather than the street index of the Psycom 2021 guide; polygons copied to data/ghu-secteurs.csv by `build_data.py ghu-map`).",
+    "note": "Map of the adult sectors of the GHU Paris, which the CPOA tells caregivers to use for the 17e. The page draws the polygons from one GeoJSON per sector (the entries below, ids of its sector select, ghu_map.GHU_IDS); it gives no street list.",
+    "name": "Carte des secteurs, annuaire des structures médicales du GHU Paris psychiatrie et neurosciences, consultée en décembre 2026",
+    "title": "GHU Paris, carte des secteurs",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ghu-paris.fr/fr/annuaire-des-structures-medicales/carte",
+    "archive_pending": true,
+    "sha256": "a744a0741b40ef234be17fb9f940d367113a706111121e07f6315063e82892d6",
+    "file": "ghu-carte-secteurs-2026.html"
+  },
+  "ghu-carte-secteur-105": {
+    "name": "Contour du secteur 75G19 (Paris 17e), carte des secteurs du GHU Paris psychiatrie et neurosciences, consultée en décembre 2026",
+    "title": "GHU Paris, contour du secteur 75G19",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ghu-paris.fr/fr/stratis-common/get-sector-kml/105",
+    "archive_pending": true,
+    "sha256": "ca6b9737cac7617732b90bb7d96b1be156cbc4abd4d3a418c4c0abb1b4a362f4",
+    "file": "ghu-carte-secteur-105-2026.json"
+  },
+  "ghu-carte-secteur-104": {
+    "name": "Contour du secteur 75G20-21 (Paris 17e), carte des secteurs du GHU Paris psychiatrie et neurosciences, consultée en décembre 2026",
+    "title": "GHU Paris, contour du secteur 75G20-21",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.ghu-paris.fr/fr/stratis-common/get-sector-kml/104",
+    "archive_pending": true,
+    "sha256": "450d829155adacefeda983c4e321fe3248d6675ca9a8eb2ce8c1d1576722094e",
+    "file": "ghu-carte-secteur-104-2026.json"
   }
 }

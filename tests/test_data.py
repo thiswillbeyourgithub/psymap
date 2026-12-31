@@ -119,7 +119,8 @@ def test_every_department_is_indexed(data: dict) -> None:
     # (parser/ban.py).
     # The pages giving only the phones of a structure (data/structure-notes.csv).
     phone_pages = {row["source"] for (code, *_), row in read_structure_notes().items() if row["source"] and sector_dept(code) in PSYCOM_DEPTS | HDF_DEPTS}
-    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES | FIRST_SOURCES | CHECK_SOURCES | phone_pages | {"anap", "ban", "finess"}
+    # "ghu-carte-secteurs": the adult sectors of the 17e (parser/ghu_map.py).
+    assert set(data["guides"]) == PSYCOM_DEPTS | HDF_SOURCES | FIRST_SOURCES | CHECK_SOURCES | phone_pages | {"anap", "ban", "finess", "ghu-carte-secteurs"}
 
 
 def test_idf_communes_come_first(data: dict) -> None:
@@ -190,7 +191,11 @@ def test_street_sectors_exist(data: dict) -> None:
 def test_street_rows_are_well_formed(data: dict) -> None:
     n_communes = len(data["communes"])
     for s in data["streets"]:
-        assert len(s) == 7, s
+        # An 8th element when the adult sector comes from another source
+        # than the index (the GHU Paris map, parser/ghu_map.py): its key,
+        # the guide's sector in a note when it differs, the guide's
+        # qualifier of a split row.
+        assert len(s) == 7 or (len(s) == 8 and s[7]["g"] in data["guides"] and set(s[7]) <= {"g", "n", "q"}), s
         assert s[STREET_LABEL].strip() and not re.match(r"^\d+-", s[STREET_LABEL]), s
         assert 0 <= s[STREET_COMMUNE] < n_communes, s
         assert data["communes"][s[STREET_COMMUNE]]["streets"], s

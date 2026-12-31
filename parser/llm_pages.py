@@ -498,14 +498,19 @@ def render_commune(c: dict, streets: list[list], data: dict) -> str:
             "|---|---|---|---|---|",
         ]
         guide = data["guides"][src_key(c)]
-        for label, _, qual, _, adult, child, page in streets:
+        for label, _, qual, _, adult, child, page, *extra in streets:
             # A street table (street_tables) links each street's result
             # in the hospital's tool, a Psycom index its PDF page.
             url = link_url(guide, page) if "link" in guide else f"{guide['url']}#page={page}"
             # The child sector of some Toulouse numbers is blank in the source.
             child_cell = f"[{child}]({sector_href(child)})" if child else "non précisé"
+            adult_cell = f"[{adult}]({sector_href(adult)})"
+            # An adult sector from another source than the index (the GHU
+            # Paris map, ghu_map.py), with the guide's when it differs.
+            for x in extra:
+                adult_cell += f" ({esc_cell(source_link(data, x['g'], 0))}{esc_cell('. ' + x['n']) if 'n' in x else ''})"
             lines.append(
-                f"| {esc_cell(label)} | {esc_cell(qual)} | [{adult}]({sector_href(adult)}) | {child_cell} "
+                f"| {esc_cell(label)} | {esc_cell(qual)} | {adult_cell} | {child_cell} "
                 f"| [{page}]({url}) |"
             )
         where = "résultat de chaque voie dans l'" if "link" in guide else "index des rues du "

@@ -312,6 +312,8 @@ export function zoneData(data, zone) {
     ...issues.flatMap((i) => i.src.map(([key]) => key)),
     ...[...Object.values(sectors), ...data.units].flatMap((s) => [s.g, ...(s.st ?? []).map((x) => x.g)]),
     ...communes.flatMap((c) => [c.g, ...c.parts.map((p) => p.g), ...(c.chk ?? []).map(([, key]) => key)]),
+    // The street rows whose adult sector comes from a map (the GHU Paris one).
+    ...data.streets.map((s) => s[7]?.g),
   ]);
   return {
     ...data,

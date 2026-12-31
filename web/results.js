@@ -243,7 +243,9 @@ function rowHtml(r, withSectors, head = "") {
   return `<div class="row">
     <div class="rh">${head}<span class="cm">${esc(c.name)}</span>${r.qualifier ? ` <span class="ql">n° ${esc(r.qualifier)}</span>` : ` <span class="ql">toute la voie</span>`}</div>
     ${withSectors ? sectorsHtml(r.adult, r.child) : `<div class="codes">${esc(r.adult)} / ${esc(r.child)}</div>`}
-    ${srcLink(src(c), r.page, "Secteurs de la voie (index des rues)")}
+    ${r.note ? `<p class="note">${esc(r.note)}</p>` : ""}
+    ${r.g ? srcLink(r.g, 0, "Secteur adulte de la voie (carte du GHU Paris)") : ""}
+    ${srcLink(src(c), r.page, r.g ? "Secteur enfant de la voie (index des rues)" : "Secteurs de la voie (index des rues)")}
   </div>`;
 }
 

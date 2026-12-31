@@ -168,7 +168,13 @@ stay small because the whole file is loaded by the browser:
       ],
       "streets": [
         # [label, commune index, qualifier, ranges, adult, child, index page]
-        ["Abbé Groult rue", 14, "1-49", [[1, 1, 49]], "75G16", "75I07", 247]
+        # plus, when the adult sector comes from another source (the GHU
+        # Paris map, see ghu_map.py), {"g": its key, "n": the guide's
+        # sector when it differs, "q": the guide's qualifier of a row split
+        # in several sectors}
+        ["Abbé Groult rue", 14, "1-49", [[1, 1, 49]], "75G16", "75I07", 247],
+        ["Berthier bd", 16, "1-13", [[1, 1, 13]], "75G19", "75I09", 254,
+         {"g": "ghu-carte-secteurs", "n": "Le guide Psycom 2021 donnait 75G20-21."}]
       ],
       "voies": [                             # see ban.py
         # streets absent from the street indexes (BAN name, commune index,
@@ -211,8 +217,10 @@ from __future__ import annotations
 import datetime as dt
 import functools
 import http.server
+import json
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 import click
@@ -222,7 +230,7 @@ from loguru import logger
 # both pages through site-config.js (window.PSYMAP_CONFIG.version, see
 # site_config_js), so bumping it only needs a restart of `serve` or a deploy,
 # not a rebuild of web/data.jsonl. "bump" means +0.1.0.
-__version__ = "0.992.0"
+__version__ = "0.993.0"
 
 # The parser modules live next to this script. Added explicitly so that the
 # script also works when run with `python -I` (isolated mode drops the
@@ -252,9 +260,10 @@ from commune_follow import decisive_keys, follow, follow_documents, follow_issue
 from coverage import TIERS, dept_coverage  # noqa: E402
 from ban import BAN_CSV_URL, BAN_SOURCE, STREET_COMMUNES, approx_voies, read_ban_csv, read_extract, write_extract  # noqa: E402
 from ban_streets import read_streets, street_names, streets_jsonl, write_streets  # noqa: E402
+from ghu_map import APPLIED, GHU_IDS, GHU_SHA256, GHU_URL, MAP_KEY, compare_rows, geojson_key, map_rows, read_geojson, read_polygons, write_polygons  # noqa: E402
 from issues import anap_mismatches, finess_unlisted  # noqa: E402
 # Module globals of build_data, so the tests can monkeypatch them here.
-from paths import ANAP_FILE, ANAP_MOVES_FILE, ANAP_RESTORED_FILE, ARCHIVE_LOG_FILE, BAN_FILE, BAN_STREETS_FILE, FRANCE_FILE, GEOCODE_FILE, GEOCODE_OVERRIDES_FILE, OUT_FILE, SOURCES_DIR, STREETS_FILE, STRUCTURE_NOTES_FILE, WEB_DIR, WEBSITES_FILE  # noqa: E402
+from paths import ANAP_FILE, ANAP_MOVES_FILE, ANAP_RESTORED_FILE, ARCHIVE_LOG_FILE, BAN_FILE, BAN_STREETS_FILE, FRANCE_FILE, GEOCODE_FILE, GHU_FILE, GEOCODE_OVERRIDES_FILE, OUT_FILE, SOURCES_DIR, STREETS_FILE, STRUCTURE_NOTES_FILE, WEB_DIR, WEBSITES_FILE  # noqa: E402
 from site_files import umami_config, site_config_js, SiteHandler, generated_files, served_paths  # noqa: E402
 # guide_path and FINESS_PHONE_NOTE are also imported from here by the tests.
 from guides import GUIDES, guide_path  # noqa: E402, F401
@@ -343,6 +352,39 @@ def fetch_ban() -> None:
     )
 
 
+@cli.command("ghu-map")
+def ghu_map_cmd() -> None:
+    """Write data/ghu-secteurs.csv from the pinned GeoJSON files of the GHU Paris map (see ghu_map.py)."""
+    polygons: dict[str, dict] = {}
+    for insee in APPLIED:
+        for sector, ghu_id in GHU_IDS[insee].items():
+            key = geojson_key(ghu_id)
+            get_pdf(label=key, path=source_path(key), meta=PDF_SOURCES[key])
+            if not source_path(key).exists():
+                raise click.ClickException(f"{key}: {source_path(key)} missing (archive_pending): copy the pinned file there")
+            polygons.setdefault(insee, {})[sector] = read_geojson(json.loads(source_path(key).read_text(encoding="utf-8")))
+    write_polygons(polygons=polygons, path=GHU_FILE)
+    logger.info(f"wrote {GHU_FILE} ({sum(map(len, polygons.values()))} sectors), SHA-256 {sha256(GHU_FILE)}: review the diff, then update ghu_map.GHU_SHA256")
+
+
+@cli.command("ghu-compare")
+@click.argument("insee", type=click.Choice(sorted(GHU_IDS)))
+@click.option("--dir", "folder", required=True, type=click.Path(file_okay=False, path_type=Path), help="Folder of the GeoJSON files (sector_<id>.json), the missing ones downloaded there 4 s apart.")
+def ghu_compare(insee: str, folder: Path) -> None:
+    """Print the street index rows of a Paris arrondissement (INSEE code) that the GHU Paris map would change, from web/data.jsonl (see ghu_map.py)."""
+    folder.mkdir(parents=True, exist_ok=True)
+    polygons = {}
+    for sector, ghu_id in GHU_IDS[insee].items():
+        path = folder / f"sector_{ghu_id}.json"
+        if not path.exists():
+            # Gentle with the GHU server: one file at a time.
+            time.sleep(4)
+            path.write_bytes(fetch_bytes(url=GHU_URL.format(ghu_id)))
+        polygons[sector] = read_geojson(json.loads(path.read_text(encoding="utf-8")))
+    data = read_data(OUT_FILE)
+    print("\n".join(compare_rows(streets=data["streets"], entries=data["communes"], voies=read_extract(BAN_FILE), insee=insee, polygons=polygons)))
+
+
 @cli.command("fetch-geocode")
 @click.option("--all", "everything", is_flag=True, help="Send every address again (after a change of geocode.query_text).")
 def fetch_geocode(everything: bool) -> None:
@@ -377,6 +419,21 @@ def build() -> None:
     official = load_communes()
     table = CommuneTable(official)
     sectors, units, streets, guides = read_guides(table, official)
+    # The Paris arrondissements whose adult sectors follow the GHU Paris
+    # map rather than the street index of the guide (ghu_map.py), from the
+    # house numbers of the BAN extract (also used below for the streets
+    # missing from the indexes). Both checked like the ANAP extract.
+    check_pdf(path=BAN_FILE, expected=BAN_SOURCE["sha256"], label="BAN")
+    ban_voies = read_extract(BAN_FILE)
+    check_pdf(path=GHU_FILE, expected=GHU_SHA256, label="GHU map")
+    streets, ghu_stats = map_rows(streets=streets, entries=table.entries, voies=ban_voies, polygons=read_polygons(GHU_FILE))
+    guides[MAP_KEY] = guide_entry(MAP_KEY)
+    for insee, st in ghu_stats.items():
+        logger.info(
+            f"GHU map, {insee}: {st['changed']} of {st['rows']} index rows change sector ({st['split']} split, "
+            f"{st['kept']} kept without BAN number), BAN numbers moved: "
+            f"{ {f'{a} -> {b}': n for (a, b), n in st['moved'].items() if a != b} }"
+        )
 
     # After the Psycom guides: the Hauts-de-France communes come after the
     # IDF ones in `table` anyway (see fetch_official_communes).
@@ -486,8 +543,7 @@ def build() -> None:
     unlisted = sorted({table.entries[s[1]]["insee"] for s in streets} - STREET_COMMUNES)
     if unlisted:
         raise click.ClickException(f"communes with a street index missing from ban.STREET_COMMUNES: {unlisted}")
-    check_pdf(path=BAN_FILE, expected=BAN_SOURCE["sha256"], label="BAN")
-    voies = approx_voies(voies=read_extract(BAN_FILE), streets=streets, entries=table.entries)
+    voies = approx_voies(voies=ban_voies, streets=streets, entries=table.entries)
     guides["ban"] = {k: BAN_SOURCE[k] for k in SOURCE_KEYS}
     logger.info(f"BAN: {len(voies)} streets absent from the indexes, with their nearest indexed streets")
 

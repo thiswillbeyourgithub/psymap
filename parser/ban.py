@@ -58,7 +58,7 @@ import gzip
 import math
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Iterator
+from typing import Callable, Iterator
 
 from communes import normalize_name
 
@@ -285,6 +285,27 @@ def match_label(label: str, voies: dict[tuple[str, ...], list[Voie]]) -> Voie | 
     return None
 
 
+def voies_by_words(
+    voies: list[Voie], place: Callable[[Voie], str] = lambda v: v.insee
+) -> dict[str, dict[tuple[str, ...], list[Voie]]]:
+    """
+    The streets of each place (by default the commune) by significant
+    words (ban_key), the lookup of match_label.
+
+    Examples
+    --------
+    >>> v = [Voie(id="a", insee="75117", name="Rue Bayard", points=[]), Voie(id="b", insee="75108", name="Rue Bayard", points=[])]
+    >>> {k: {w: [x.id for x in xs] for w, xs in d.items()} for k, d in voies_by_words(v).items()}
+    {'75117': {('bayard',): ['a']}, '75108': {('bayard',): ['b']}}
+    >>> [x.id for x in voies_by_words(v, place=lambda x: x.insee[:2])["75"][("bayard",)]]
+    ['a', 'b']
+    """
+    out: dict[str, dict[tuple[str, ...], list[Voie]]] = {}
+    for v in voies:
+        out.setdefault(place(v), {}).setdefault(ban_key(v.name)[1], []).append(v)
+    return out
+
+
 def in_ranges(ranges: list[list[int | None]] | None, n: int) -> bool:
     """
     Whether a house number is in the ranges of an index row.
@@ -395,11 +416,8 @@ def approx_voies(*, voies: list[Voie], streets: list[list], entries: list[dict])
     # Streets by significant words, per commune and per city ("75" for all
     # of Paris, else the commune itself).
     city = lambda insee: "75" if insee.startswith("75") else insee  # noqa: E731
-    by_insee: dict[str, dict[tuple[str, ...], list[Voie]]] = {}
-    by_city: dict[str, dict[tuple[str, ...], list[Voie]]] = {}
-    for v in voies:
-        by_insee.setdefault(v.insee, {}).setdefault(ban_key(v.name)[1], []).append(v)
-        by_city.setdefault(city(v.insee), {}).setdefault(ban_key(v.name)[1], []).append(v)
+    by_insee = voies_by_words(voies)
+    by_city = voies_by_words(voies, place=lambda v: city(v.insee))
     # The significant words of every indexed street per city, and the house
     # numbers of the rows placed on the map (grids, per commune).
     indexed: set[tuple[str, tuple[str, ...]]] = set()
