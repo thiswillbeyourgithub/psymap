@@ -393,9 +393,9 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 13,Place du Marché 13270 Fos-sur-Mer,43.43978,4.94481,0.95,street,Place du Marche,13270,Fos-sur-Mer,,13039
 13,Quartier Les Heures Claires BP 70 13800 Istres,43.49465,4.99892,0.75,street,les Heures Claires,13800,Istres,,13047
 13,"Rue Neuve, 13150 Tarascon",43.80350,4.65902,0.96,street,Rue Neuve,13150,Tarascon,,13108
+13,"Rue Sainte-Barbe, 13002 Marseille",43.30020,5.37420,0.96,street,Rue sainte barbe,13002,Marseille,,13202
 13,"Rue francis de pressense, 13001 Marseille",43.30082,5.37669,0.97,street,Rue francis de pressense,13001,Marseille,,13201
 13,"Rue félix Pyat, 13530 Trets",43.44698,5.68543,0.96,street,Rue Felix Pyat,13530,Trets,,13110
-13,"ZAC Sainte Barbe, 13002 Marseille",43.30020,5.37420,0.80,street,Rue sainte barbe,13002,Marseille,,13202
 13,"ZAC de Sainte Barbe, 13002 Marseille 2e",43.30020,5.37420,0.73,street,Rue sainte barbe,13002,Marseille,,13202
 13,"avenue des Soeurs Gastine, 13400 Aubagne",43.29111,5.56435,0.97,street,Avenue des Soeurs Gastine,13400,Aubagne,,13005
 13,"boulevard Lamartine, 13600 La Ciotat",43.17954,5.60775,0.97,street,Boulevard Lamartine,13600,La Ciotat,,13028

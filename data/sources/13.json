@@ -195,6 +195,26 @@
     "file": "sante-fr-cmp-intersecteur-13i05-saint-louis-13i05-2026.html",
     "keep_finess": true
   },
+  "sante-fr-cmp-intersecteur-13i06-pytheas": {
+    "name": "Fiche « CMP intersecteur 13i06 - Pythéas » du CHS Édouard Toulouse, Santé.fr, décembre 2026",
+    "title": "Santé.fr, CMP Pythéas (13I06)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-pytheas-chs-edouard-toulouse/cmp-intersecteur-13i06-pytheas",
+    "sha256": "d0c1d69177ca6168b7aeb3f0ae47f561798c76b2ad1cade26b5ad23026ba013f",
+    "file": "sante-fr-cmp-intersecteur-13i06-pytheas-2026.html",
+    "keep_finess": true,
+    "archive_pending": true
+  },
+  "sante-fr-buttes-des-carmes-antenne-pytheas-13i06": {
+    "name": "Fiche « Buttes des Carmes, antenne du CMP Pythéas - secteur 13i06 » du CHS Édouard Toulouse, Santé.fr, décembre 2026",
+    "title": "Santé.fr, Buttes des Carmes, antenne du CMP Pythéas (13I06)",
+    "edition": "décembre 2026",
+    "url": "https://www.sante.fr/centre-medico-psychologique-cmp/marseille/cmp-les-carmes-chs-edouard-toulouse/buttes-des-carmes-antenne-du-cmp-pytheas-secteur-13i06",
+    "sha256": "1870d4978b581a84b342e110ae61bf8328e2b568bae1c5fe0607a1bd471b57a8",
+    "file": "sante-fr-buttes-des-carmes-antenne-pytheas-13i06-2026.html",
+    "keep_finess": true,
+    "archive_pending": true
+  },
   "montperrin-arcade": {
     "doc": "montperrin-arcade: transcribed_cmps.py (Bouches-du-Rhône, web page, keep_finess).",
     "note": "CH Montperrin CMP pages (2021-2026 captures) and the CH d'Arles child sector page (2024). Montperrin's recent pages say « Aix Gardanne Trets » or « Pédopsychiatrie Est/Ouest » instead of a code, so the code comes from the ANAP commune; La Rose des Sables and the Arles page give theirs. The other FINESS units stay listed (keep_finess).",
