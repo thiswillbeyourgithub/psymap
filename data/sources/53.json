@@ -134,6 +134,18 @@
     "file": "sante-fr-cmp-grez-en-bouere-53g04-2026.html",
     "keep_finess": true
   },
+  "sante-fr-uhp-haut-anjou-53g04": {
+    "doc": "sante-fr-uhp-haut-anjou-53g04: transcribed_cmps.py (Mayenne, web page, append).",
+    "note": "Santé.fr (ROR) page of the adult full-time psychiatric unit (UHP) of the CH du Haut-Anjou in Château-Gontier-sur-Mayenne, titled with the sector label 53Gsud. The hospital holds the single southern adult sector of the department, 53G04 (fourth sector of southern Mayenne in the CGLPL report of its 2017 visit, December 2018, p10; single adult sector in its April 2024 CMP leaflet, see sante-fr-cmp-craon-53g04), so 53Gsud is written 53G04. The phone it gives is the hospital switchboard. Replaces the CGLPL 2017 row. Appended to the sector's structures.",
+    "name": "Fiche « Unité d'hospitalisation complète de psychiatrie (uhp) adultes - 53gsud », Santé.fr, consultée en décembre 2026",
+    "title": "Santé.fr, UHP adultes du CH du Haut-Anjou (53Gsud)",
+    "edition": "consultée en décembre 2026",
+    "url": "https://www.sante.fr/centre-hospitalier-ch/chateau-gontier-sur-mayenne/ch-haut-anjou-site-chateau-gontier/unite-dhospitalisation-complete-de-psychiatrie-uhp-adultes-53gsud",
+    "archive_pending": true,
+    "sha256": "05d66e097adc250a550be41b9b1fb4031d5c1784bdb544fb7e97488e51483622",
+    "file": "sante-fr-uhp-haut-anjou-53g04-2026.html",
+    "append": true
+  },
   "chl-pedopsychiatrie-mayenne": {
     "doc": "chl-pedopsychiatrie-mayenne: commune_checks.py (Mayenne, data/commune-checks.csv, whole department, hospital level).",
     "name": "Page « Pédopsychiatrie », CH de Laval, février 2026",
@@ -154,18 +166,5 @@
     "pinned": "archive",
     "sha256": "75548ac17820fee8032dbbfc77782da6b3f4a79798138ce84285ce7766059f90",
     "file": "ars-pdl-annuaire-acteurs-53-2022.pdf"
-  },
-  "cglpl-ch-haut-anjou-2017": {
-    "doc": "cglpl-ch-haut-anjou-2017: transcribed_cmps.py (Mayenne, PDF, append).",
-    "note": "Mayenne, CH du Haut-Anjou. Rapport du CGLPL (visite du 10 au 12 juillet 2017, PDF de décembre 2018) : p.10, le pôle psychiatrie « couvre le quatrième secteur du Sud de la Mayenne » (53G04) avec vingt-cinq lits d'hospitalisation complète, tous dans l'unité d'hospitalisation en psychiatrie (UHP). La page imprime l'hôpital sans rue : l'adresse de l'hôpital Saint-Julien (page ch-haut-anjou-psychiatrie) est une surcharge de géocodage. PDF.",
-    "name": "« Rapport de visite : Centre hospitalier du Haut Anjou (Mayenne) », Contrôleur général des lieux de privation de liberté, décembre 2018",
-    "title": "CGLPL, CH du Haut-Anjou, visite de 2017",
-    "edition": "décembre 2018",
-    "url": "https://www.cglpl.fr/app/uploads/2018/12/Rapport-de-visite-du-centre-hospitalier-du-Haut-Anjou-%C3%A0-Ch%C3%A2teau-Gontier-Mayenne.pdf",
-    "archive": "https://web.archive.org/web/20261229001352id_/https://www.cglpl.fr/app/uploads/2018/12/Rapport-de-visite-du-centre-hospitalier-du-Haut-Anjou-%C3%A0-Ch%C3%A2teau-Gontier-Mayenne.pdf",
-    "pinned": "archive",
-    "sha256": "9de7d3f4840b13246da52bdc76b158023e58d2a386716ed64d9ffbc5856ffdb8",
-    "file": "cglpl-ch-haut-anjou-2017.pdf",
-    "append": true
   }
 }

@@ -1582,7 +1582,7 @@ d,a,lat,lon,score,type,street,postcode,city,oldcity,citycode
 52,Centre Hospitalier - rue de la Pitié Joinville,48.43812,5.13690,0.56,street,Rue de la Pitié,52300,Joinville,,52250
 52,"avenue du Capitaine Baudoin, 52200 Langres",47.85450,5.32976,0.96,street,Avenue du Capitaine Baudoin,52200,Langres,Langres,52269
 52,"route de Nancy, 52200 Langres",47.86817,5.32860,0.77,street,Rue de Nancy,52200,Langres,Langres,52269
-53,"1 quai du Docteur Georges Lefèvre, 53200 Château-Gontier-sur-Mayenne",47.82603,-0.70138,0.84,housenumber,Quai du Docteur Lefevre,53200,Château-Gontier-sur-Mayenne,Château-Gontier,53062
+53,"1 Quai du Docteur Lefevre, 53200 Château-Gontier-sur-Mayenne",47.82603,-0.70138,0.95,housenumber,Quai du Docteur Lefevre,53200,Château-Gontier-sur-Mayenne,Château-Gontier,53062
 53,"1, quai du Docteur Georges Lefèvre 53200 CHÂTEAU-GONTIER SUR MAYENNE",47.82603,-0.70138,0.84,housenumber,Quai du Docteur Lefevre,53200,Château-Gontier-sur-Mayenne,Château-Gontier,53062
 53,"13, impasse Garnier, 53200 Château-Gontier-sur-Mayenne",47.82286,-0.70640,0.91,street,Impasse Garnier,53200,Château-Gontier-sur-Mayenne,Château-Gontier,53062
 53,"130 Rue Jacques Prévert, 53230 Cossé-le-Vivien",47.94514,-0.90818,0.95,housenumber,rue Jacques Prévert,53230,Cossé-le-Vivien,,53077
