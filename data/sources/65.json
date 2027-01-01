@@ -76,8 +76,9 @@
     "title": "Hôpitaux de Lannemezan, annuaire santé mentale",
     "edition": "décembre 2026",
     "url": "https://www.ch-lannemezan.fr/annuaire/sante-mentale/",
-    "archive_pending": true,
-    "sha256": "c8864b19658ede6293d4aef7d0da02225376bb76160109d85817e3df7072a492",
+    "archive": "https://web.archive.org/web/20270101001049id_/https://www.ch-lannemezan.fr/annuaire/sante-mentale/",
+    "pinned": "archive",
+    "sha256": "af7206e35f21cbaee4ce3a24531152fb2d450cb47b5fa8e75634d4f01f0db690",
     "file": "ch-lannemezan-annuaire-sante-mentale-2026.html",
     "keep_finess": true
   },

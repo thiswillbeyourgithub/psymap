@@ -331,8 +331,9 @@
     "title": "Santé.fr, hospitalisation complète pavillon d'entrée Carbillet (03G01)",
     "edition": "décembre 2026",
     "url": "https://www.sante.fr/centre-hospitalier-ch/yzeure/ch-specialise-yzeure/hospitalisation-complete-pavillon-dentree-carbillet-secteur-03g01",
-    "archive_pending": true,
-    "sha256": "8156f6b9815fa3abc972152b791b4260ebf7118567849bf35cd0e6dffc2ebcc3",
+    "archive": "https://web.archive.org/web/20270101001135id_/https://www.sante.fr/centre-hospitalier-ch/yzeure/ch-specialise-yzeure/hospitalisation-complete-pavillon-dentree-carbillet-secteur-03g01",
+    "pinned": "archive",
+    "sha256": "43ab2ba43a243ae78ac322171df293d43327d0e2ab821ab7647ff32825f88943",
     "file": "sante-fr-hc-carbillet-03g01-2026.html",
     "append": true
   },

@@ -161,8 +161,9 @@
     "title": "GHT de psychiatrie du Nord - Pas-de-Calais, CMP et CATTG d'Hazebrouck",
     "edition": "décembre 2026",
     "url": "https://www.ghtpsy-npdc.fr/structure/epsm-fl/cmp-et-cattg-dhazebrouck",
-    "archive_pending": true,
-    "sha256": "2def588998b96cf43c5a7800a0148875bb9f0577be139680afce0650d4df17c1",
+    "archive": "https://web.archive.org/web/20270101000334id_/https://www.ghtpsy-npdc.fr/structure/epsm-fl/cmp-et-cattg-dhazebrouck",
+    "pinned": "archive",
+    "sha256": "825014963c9f8b156d1918fc48c35503dc769be4d6be2a08500752ed7ea5a7c2",
     "file": "ghtpsy-cmp-hazebrouck-59g05-2026.html"
   },
   "epsm-lm-csm-trieste-59g18": {
@@ -200,8 +201,9 @@
     "title": "EPSM-AL, CMP 59I04 Nouveau Siècle",
     "edition": "décembre 2026",
     "url": "https://www.epsm-al.fr/structure/cmp-59i04-nouveau-siecle",
-    "archive_pending": true,
-    "sha256": "ddb436e38f2f7c18d867956959745188b15ccd2cfe95466c0f1b7e8b907a5231",
+    "archive": "https://web.archive.org/web/20270101000519id_/https://www.epsm-al.fr/structure/cmp-59i04-nouveau-siecle",
+    "pinned": "archive",
+    "sha256": "794866354b98aaf2c89d91bb7e786414fe6b62061f079473a56769fc8dcc5816",
     "file": "epsm-al-cmp-59i04-nouveau-siecle-2026.html"
   },
   "chvalenciennes-cmp-adultes-2026": {
@@ -210,8 +212,9 @@
     "title": "CH de Valenciennes, CMP adultes",
     "edition": "décembre 2026",
     "url": "https://www.ch-valenciennes.fr/charges/centres-medico-psychologiques-2/",
-    "archive_pending": true,
-    "sha256": "10439f72a543718591513c92f9a2b0d5c7a4673d45aa82481b65a6930d6a3b59",
+    "archive": "https://web.archive.org/web/20270101000601id_/https://www.ch-valenciennes.fr/charges/centres-medico-psychologiques-2/",
+    "pinned": "archive",
+    "sha256": "d380232f804c5b37fc85883be4d8f64b0170c039e87fbf101c2f49cb68b6ca11",
     "file": "chvalenciennes-cmp-adultes-2026.html"
   },
   "chvalenciennes-cmp-enfants-2026": {
@@ -219,8 +222,9 @@
     "title": "CH de Valenciennes, CMP enfants",
     "edition": "décembre 2026",
     "url": "https://www.ch-valenciennes.fr/charges/centres-medico-psychologiques/",
-    "archive_pending": true,
-    "sha256": "adf89a14a2e50fe5f7cb147ddfda27e296f6e9da763ce91c4a84f9e1c6f9cf30",
+    "archive": "https://web.archive.org/web/20270101000740id_/https://www.ch-valenciennes.fr/charges/centres-medico-psychologiques/",
+    "pinned": "archive",
+    "sha256": "ca8a743fddd55f0821a9850c08eb268182876637fe72eb92ac0f248c996b0c8b",
     "file": "chvalenciennes-cmp-enfants-2026.html"
   },
   "chdenain-livret-2026": {
@@ -229,7 +233,8 @@
     "title": "CH de Denain, livret d'accueil 2026",
     "edition": "mars 2026",
     "url": "https://www.ch-denain.fr/app/uploads/2026/03/CHDenain_2026_Livret-Accueil-1.pdf",
-    "archive_pending": true,
+    "archive": "https://web.archive.org/web/20270101000859id_/https://www.ch-denain.fr/app/uploads/2026/03/CHDenain_2026_Livret-Accueil-1.pdf",
+    "pinned": "archive",
     "sha256": "8906d55a14b7bca38a29cba8b2435f4598317c3dafc482ac2d6735c08c4fd122",
     "file": "chdenain-livret-2026.pdf"
   },

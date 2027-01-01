@@ -246,8 +246,9 @@
     "title": "CH CESAME Angers, CMP / CATTP Trélazé (annuaire)",
     "edition": "décembre 2026",
     "url": "https://www.ch-cesame-angers.fr/structures/cmp-cattp-trelaze",
-    "archive_pending": true,
-    "sha256": "41a2e10c5d51e94f04cf165bd01b1fe0201155942572ae6746cde7a45949558b",
+    "archive": "https://web.archive.org/web/20270101000204id_/https://www.ch-cesame-angers.fr/structures/cmp-cattp-trelaze",
+    "pinned": "archive",
+    "sha256": "4f441ecf2c2e17b5cf2c4b3593da8517dee675588168be393b99c328cbe4cd58",
     "file": "cesame-cmp-cattp-trelaze-2026.html",
     "keep_finess": true
   },
